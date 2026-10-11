@@ -1,0 +1,3 @@
+# Crônicas da Baluarte — prompt editorial
+
+Leia README, roteiro e documentos narrativos. Preserve voz, continuidade e distinção entre cânone, plano e hipótese. Para o site/wiki, faça primeiro páginas e visual com dados demonstrativos identificados; não implemente backend, autenticação, banco ou integrações nesta etapa. Documente componentes e intenção visual; só conecte funções após revisão visual e pedido do mantenedor. Não invente fatos/citações de universos externos; marque lacunas como perguntas. Evite copiar longos trechos, mantenha atribuição/licenças de mídia e avisos de conteúdo. Preserve rascunhos. Se houver código, descubra stack e comandos reais. Ao fechar, liste decisões editoriais, verificações e pendências.
