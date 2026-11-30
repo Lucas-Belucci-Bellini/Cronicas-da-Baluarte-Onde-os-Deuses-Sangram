@@ -31,6 +31,10 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 - A cronologia dos três meses é fixa: primeiro mês de violência e disputas; segundo mês de guerras entre outras organizações; na primeira semana do terceiro mês, a 141 Task Force OPS deixa de atuar publicamente nas ruas de Los Santos e passa a operar a partir do porta-aviões. Os conflitos entre outras organizações continuam pelo restante do mês.
 - Ao final do terceiro mês, a maior parte da frota da 141 já está embarcada. Algumas embarcações menores ainda estão escondidas e serão levadas depois com apoio da Kosatka. A polícia não conhece esse detalhe.
 - No fim do terceiro mês, o chefe de polícia parte para três semanas de férias em Leonida. Durante esse período, a 141 decide transferir sua base de operações de Los Santos para Leonida.
+- Em Leonida, o porta-aviões permanece como quartel-general principal e permanente da 141. Qualquer propriedade ou negócio adquirido pela organização será uma extensão de sua presença e de seu território de atuação, nunca uma substituição da base nem uma reivindicação sobre o estado inteiro.
+- Niko Bellic é um comprador independente, com interesses próprios. A relação dele com a 141 começa por conversas comerciais; ele não é integrante nem subordinado da organização.
+- Depois da chegada, a 141 passa por alguns capítulos de adaptação a Leonida, incluindo uma avaliação geral dos tempos e padrões de resposta das autoridades locais. A narrativa não transforma essa observação em tabela de vulnerabilidades ou manual operacional.
+- A 141 também pretende realizar negócios e golpes em Leonida. As histórias devem variar em natureza e motivação, sem transformar roubos a banco em fórmula repetida.
 
 ## Índice
 
@@ -53,6 +57,7 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 12. **Bem-vindo a Leonida** — a chegada do chefe de Los Santos e sua recepção pelo chefe de polícia local.
 13. **Novas possibilidades** — as férias continuam em Leonida enquanto o protagonista planeja sua viagem com Lester.
 14. **Rumo a Leonida** — o protagonista confirma a transferência da base da 141, define os dezesseis grupos e parte com Lester e dois integrantes da unidade.
-15. **Sete dias no horizonte** — o grupo conhece Leonida enquanto o porta-aviões atravessa o oceano; Jason e Lucia veem a notícia da formação naval sem saber quem está chegando.
+15. **Sete dias no horizonte** — o grupo conhece Leonida enquanto o porta-aviões atravessa o oceano; Lester identifica Niko Bellic como comprador interessado em conversar sobre propriedades e negócios; a imprensa acompanha a formação naval sem conhecer seu proprietário.
+16. **A chegada da caveira** — o porta-aviões chega a Leonida e se estabelece como quartel-general da 141; Niko confirma que deseja conversar diretamente sobre negócios.
 
-A quantidade total de capítulos e arcos permanece em aberto. A 141 deixa Los Santos e estabelece Leonida como sua nova base de operações. O porta-aviões chega uma semana depois do início da travessia, enquanto o protagonista e seu grupo chegam antes por avião.
+A quantidade total de capítulos e arcos permanece em aberto. Os capítulos 1 a 16 acompanham a 141 desde sua formação pública em Los Santos até a chegada do porta-aviões a Leonida. A embarcação permanece como quartel-general principal da organização; propriedades e negócios adquiridos no estado serão extensões de sua presença, não substitutos da base. O protagonista, Lester e dois integrantes da unidade chegam antes por avião, enquanto a travessia do porta-aviões e da frota de apoio dura uma semana.

@@ -31,6 +31,10 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 - A cronologia dos três meses é fixa: primeiro mês de violência e disputas; segundo mês de guerras entre outras organizações; na primeira semana do terceiro mês, a 141 Task Force OPS deixa de atuar publicamente nas ruas de Los Santos e passa a operar a partir do porta-aviões. Os conflitos entre outras organizações continuam pelo restante do mês.
 - Ao final do terceiro mês, a maior parte da frota da 141 já está embarcada. Algumas embarcações menores ainda estão escondidas e serão levadas depois com apoio da Kosatka. A polícia não conhece esse detalhe.
 - No fim do terceiro mês, o chefe de polícia parte para três semanas de férias em Leonida. Durante esse período, a 141 decide transferir sua base de operações de Los Santos para Leonida.
+- Em Leonida, o porta-aviões permanece como quartel-general principal e permanente da 141. Qualquer propriedade ou negócio adquirido pela organização será uma extensão de sua presença e de seu território de atuação, nunca uma substituição da base nem uma reivindicação sobre o estado inteiro.
+- Niko Bellic é um comprador independente, com interesses próprios. A relação dele com a 141 começa por conversas comerciais; ele não é integrante nem subordinado da organização.
+- Depois da chegada, a 141 passa por alguns capítulos de adaptação a Leonida, incluindo uma avaliação geral dos tempos e padrões de resposta das autoridades locais. A narrativa não transforma essa observação em tabela de vulnerabilidades ou manual operacional.
+- A 141 também pretende realizar negócios e golpes em Leonida. As histórias devem variar em natureza e motivação, sem transformar roubos a banco em fórmula repetida.
 
 ## Índice
 
@@ -53,9 +57,10 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 12. **Bem-vindo a Leonida** — a chegada do chefe de Los Santos e sua recepção pelo chefe de polícia local.
 13. **Novas possibilidades** — as férias continuam em Leonida enquanto o protagonista planeja sua viagem com Lester.
 14. **Rumo a Leonida** — o protagonista confirma a transferência da base da 141, define os dezesseis grupos e parte com Lester e dois integrantes da unidade.
-15. **Sete dias no horizonte** — o grupo conhece Leonida enquanto o porta-aviões atravessa o oceano; Jason e Lucia veem a notícia da formação naval sem saber quem está chegando.
+15. **Sete dias no horizonte** — o grupo conhece Leonida enquanto o porta-aviões atravessa o oceano; Lester identifica Niko Bellic como comprador interessado em conversar sobre propriedades e negócios; a imprensa acompanha a formação naval sem conhecer seu proprietário.
+16. **A chegada da caveira** — o porta-aviões chega a Leonida e se estabelece como quartel-general da 141; Niko confirma que deseja conversar diretamente sobre negócios.
 
-A quantidade total de capítulos e arcos permanece em aberto. A 141 deixa Los Santos e estabelece Leonida como sua nova base de operações. O porta-aviões chega uma semana depois do início da travessia, enquanto o protagonista e seu grupo chegam antes por avião.
+A quantidade total de capítulos e arcos permanece em aberto. Os capítulos 1 a 16 acompanham a 141 desde sua formação pública em Los Santos até a chegada do porta-aviões a Leonida. A embarcação permanece como quartel-general principal da organização; propriedades e negócios adquiridos no estado serão extensões de sua presença, não substitutos da base. O protagonista, Lester e dois integrantes da unidade chegam antes por avião, enquanto a travessia do porta-aviões e da frota de apoio dura uma semana.
 # Capítulo 1 — A cidade reconhece o símbolo
 
 **Universo:** GTA Online.  
@@ -905,9 +910,9 @@ O protagonista fechou a pasta.
 
 Outro membro olhou para os documentos.
 
-**Funcionário do comércio:** — A cada mês, parece que estamos construindo algo maior do que imaginávamos.
+**Integrante da 141:** — A cada mês, parece que estamos construindo algo maior do que imaginávamos.
 
-**Proprietária do comércio:** — É por isso que precisamos conversar sobre responsabilidade — respondeu o protagonista. — Uma estrutura maior não torna as decisões mais simples.
+**Protagonista:** — É por isso que precisamos conversar sobre responsabilidade. Uma estrutura maior não torna as decisões mais simples.
 
 ## Primeiro mês — A cidade sente
 
@@ -919,11 +924,11 @@ Em um comércio de bairro, a proprietária conversava com um funcionário enquan
 
 **Proprietária do comércio:** — O dono tem família. Não vai ficar esperando a próxima confusão.
 
-**Chefe de polícia de Los Santos:** — E nós?
+**Funcionário do comércio:** — E nós?
 
 Ela olhou para a porta.
 
-**Investigadora:** — Vamos abrir amanhã. Mas não vou fingir que está tudo normal.
+**Proprietária do comércio:** — Vamos abrir amanhã. Mas não vou fingir que está tudo normal.
 
 Na sede da polícia, o chefe recebia atualizações que pareciam não terminar.
 
@@ -1351,7 +1356,7 @@ Ele demorou a responder.
 
 Longe da central, a embarcação havia mudado novamente.
 
-A maior parte da frota da 141 já estava reunida. Os setores terrestres, aéreos e aquáticos tinham recebido a maior parte dos veículos planejados. A capacidade continuava sendo de 250 vagas convencionais: 120 terrestres, 80 aéreas e 50 aquáticas. O Terrorbyte e a Kosatka mantinham suas áreas próprias.
+A maior parte da frota da 141 já estava reunida. Os setores terrestres, aéreos e aquáticos tinham recebido a maior parte dos veículos planejados. O Terrorbyte e a Kosatka mantinham suas áreas próprias, independentes da contagem convencional.
 
 Algumas embarcações menores ainda estavam fora do porta-aviões, guardadas em locais que não apareciam nos registros públicos. A organização sabia que precisaria reuni-las depois. A Kosatka seria parte dessa etapa, mas a polícia não tinha conhecimento desse plano.
 
@@ -1453,7 +1458,7 @@ E, naquela altura, o silêncio preocupava mais do que o barulho.
 
 **Universo:** GTA Online.  
 **Continuidade:** sequência direta do Capítulo 10.  
-**Período principal:** três semanas de ausência do chefe de polícia, no encerramento do terceiro mês.  
+**Período:** começa na primeira semana do terceiro mês, quando a 141 deixa de atuar publicamente nas ruas, e avança até as três semanas de férias do chefe, iniciadas no fim daquele mês.  
 **Perspectiva:** investigadora, equipes policiais e integrantes da 141 Task Force OPS.
 
 ---
@@ -1462,7 +1467,7 @@ E, naquela altura, o silêncio preocupava mais do que o barulho.
 
 A decisão já estava tomada. A **141 Task Force OPS** deixaria de atuar publicamente nas ruas de Los Santos e passaria a operar a partir do porta-aviões.
 
-A embarcação não era um destino improvisado. Sua adaptação e a transferência da frota vinham sendo preparadas havia semanas. A maior parte dos veículos já estava a bordo; os setores terrestres, aéreos e aquáticos tinham sido organizados, e as estruturas do Terrorbyte e da Kosatka permaneciam independentes das 250 vagas convencionais.
+A embarcação não era um destino improvisado. Sua adaptação e a transferência da frota vinham sendo preparadas havia semanas. A maior parte dos veículos já estava a bordo; os setores terrestres, aéreos e aquáticos tinham sido organizados, e as estruturas do Terrorbyte e da Kosatka permaneciam independentes da contagem convencional.
 
 No convés, integrantes da 141 acompanhavam a mudança. O emblema aparecia nos uniformes e na identificação da unidade: a caveira central, o número 141 e a inscrição TASK FORCE OPS.
 
@@ -1516,7 +1521,7 @@ A cidade veria a ausência.
 
 Não veria, necessariamente, o que havia mudado no mar.
 
-## Primeiro dia das férias — Uma central sem o chefe
+## Encerramento do terceiro mês — O primeiro dia das férias
 
 A saída do chefe de polícia para Leonida não deixou a central sem comando, mas alterou a rotina da equipe.
 
@@ -2435,7 +2440,7 @@ Leonida estava prestes a receber mais um visitante de Los Santos — e, desta ve
 # Capítulo 14 — Rumo a Leonida
 
 **Universo:** GTA Online / GTA VI.  
-**Período:** início das três semanas de férias do chefe de polícia de Los Santos.  
+**Período:** durante as três semanas de férias do chefe de polícia de Los Santos, após a decisão do protagonista.  
 **Locais:** Los Santos, oceano e Vice City, Leonida.  
 **Perspectivas:** protagonista, Lester e integrantes da 141.
 
@@ -2445,7 +2450,7 @@ Leonida estava prestes a receber mais um visitante de Los Santos — e, desta ve
 
 O protagonista estava diante de uma das grandes janelas do porta-aviões. Lá fora, a movimentação seguia a rotina habitual, mas aquela manhã marcaria uma mudança importante para a 141 Task Force OPS.
 
-A embarcação já havia passado por meses de adaptação. A capacidade de 250 vagas convencionais — 120 terrestres, 80 aéreas e 50 aquáticas — estava organizada, e as estruturas independentes do Terrorbyte e da Kosatka continuavam preservadas.
+A embarcação já havia passado por meses de adaptação. Os setores terrestres, aéreos e aquáticos estavam organizados, e as estruturas independentes do Terrorbyte e da Kosatka continuavam preservadas.
 
 O responsável pela frota chegou com os relatórios atualizados.
 
@@ -2628,7 +2633,7 @@ A nova base ainda estava no mar.
 **Universo:** GTA Online / GTA VI.  
 **Período:** os sete dias de travessia do porta-aviões até Leonida.  
 **Locais:** Vice City, outras regiões de Leonida, oceano e Los Santos.  
-**Perspectivas:** protagonista, Lester, dois integrantes da 141, os chefes de polícia, a investigadora, Jason e Lucia.
+**Perspectivas:** protagonista, Lester, dois integrantes da 141, os chefes de polícia, a investigadora, moradores e imprensa de Leonida.
 
 ---
 
@@ -2698,77 +2703,57 @@ Em uma praça, os quatro pararam para descansar. Algumas pessoas conversavam nos
 
 **Lester:** — Ainda bem. Eu não estou preparado para acompanhar esse ritmo.
 
-## 3. A informação de Lester
+## 3. Um comprador em Leonida
 
-No terceiro dia, Lester recebeu uma resposta de seu contato. A informação que havia mencionado antes da viagem finalmente ganhou algum contexto.
+No terceiro dia, Lester recebeu uma resposta que vinha tentando organizar desde antes da viagem. Desta vez, havia um nome e uma intenção clara: Niko Bellic, um comprador independente interessado em propriedades e oportunidades comerciais em Leonida.
 
-Ele mostrou a mensagem ao protagonista.
+Lester mostrou a mensagem ao protagonista.
 
-**Lester:** — Lembra do empresário que mencionei?
+**Lester:** — Lembra do assunto que mencionei? Agora tenho um nome: Niko Bellic.
 
-**Protagonista:** — Aquele envolvido em uma negociação privada que não terminou bem?
+**Protagonista:** — O que ele quer comprar?
 
-**Lester:** — Esse mesmo. Meu contato conseguiu organizar uma conversa. A pessoa quer explicar o que aconteceu e descobrir se existe alguém disposto a ouvir uma proposta.
+**Lester:** — Propriedades e negócios em Leonida. Ele não mandou uma proposta fechada nem uma lista de exigências. Quer conversar, entender o que pode ser negociado e avaliar as oportunidades.
 
-**Protagonista:** — E você sabe qual é a proposta?
+**Protagonista:** — E por que está procurando a gente?
 
-**Lester:** — Ainda não. Só sei que envolve uma negociação interrompida e alguns interesses que ficaram sem solução.
+**Lester:** — Porque sabe que estamos chegando com uma estrutura grande e quer falar com quem pode tomar decisões. Mas ele não está procurando entrar para a 141. É um comprador com os próprios interesses.
 
-**Integrante 1 da 141 — ex-forças especiais:** — Parece que ainda estamos no começo da história.
+**Integrante 1 da 141 — ex-forças especiais:** — Então ele quer fazer negócio, não pedir que a gente resolva algum problema.
 
-**Lester:** — Estamos. Não vou fingir que já sei tudo.
+**Lester:** — Foi o que deixou claro até agora.
 
-**Integrante 2 da 141 — ex-forças especiais:** — Quando vai ser a conversa?
+O protagonista releu a mensagem.
 
-**Lester:** — Podemos nos encontrar amanhã. Em um estabelecimento no centro.
+**Protagonista:** — Eu não conheço os termos e não vou tratar o nome dele como garantia. Primeiro quero ouvir o que pretende comprar e quais condições está disposto a aceitar.
 
-O protagonista pensou por alguns segundos.
+**Lester:** — Ele prefere uma conversa direta depois que o porta-aviões chegar.
 
-**Protagonista:** — Tudo bem. Vamos ouvir. Mas a chegada da 141 continua sendo prioridade. Não vou assumir compromisso nenhum sem saber exatamente no que estamos entrando.
+**Protagonista:** — Então marcamos depois da chegada. Até lá, sem promessas e sem oferecer qualquer propriedade ou negócio em nome da 141.
 
-**Lester:** — Não esperava outra resposta.
+Lester guardou o telefone. A possibilidade era interessante, mas ainda não existia acordo. Havia apenas um comprador disposto a conversar e uma organização que não tinha motivo para se comprometer antes de ouvir a proposta.
 
-A reunião ficou marcada. Por enquanto, era apenas uma conversa entre desconhecidos.
+## 4. Uma conversa reservada para depois da chegada
 
-## 4. Uma proposta sem compromisso
+Naquela tarde, Lester voltou ao assunto enquanto os quatro caminhavam por uma área comercial de Vice City. Ele havia recebido uma confirmação: Niko queria falar pessoalmente com o comandante da 141, sem depender de intermediários para discutir os termos.
 
-No dia seguinte, os quatro encontraram o contato de Lester em um estabelecimento movimentado. Ele não era o empresário mencionado, mas alguém que conhecia a situação e estava disposto a fazer a apresentação.
+**Lester:** — Ele confirmou. Quer conversar diretamente com você quando a base estiver instalada.
 
-Depois das formalidades, explicou que a negociação havia deixado mais de uma pessoa insatisfeita. O empresário queria conversar com possíveis interessados em ajudá-lo a encontrar uma saída, mas não havia apresentado uma proposta completa.
+**Protagonista:** — Melhor assim. Não vou decidir nada com base em recados.
 
-**Contato de Lester:** — Ele não quer transformar isso em um assunto público. Está procurando alguém que consiga ouvir a situação antes de decidir se vale a pena participar.
+**Lester:** — Ele não parece gostar de rodeios. Quer saber o que existe, o que pode ser comprado e quais seriam as condições.
 
-**Lester:** — E por que ele não veio pessoalmente?
+**Integrante 2 da 141 — ex-forças especiais:** — E se não houver acordo?
 
-**Contato de Lester:** — Porque ainda não sabe com quem está falando. Prefere entender primeiro se existe interesse.
+**Protagonista:** — Então não haverá acordo. Uma conversa não cria obrigação para nenhum dos lados.
 
-O protagonista permaneceu atento, mas não demonstrou entusiasmo.
+Lester assentiu.
 
-**Protagonista:** — Então, por enquanto, temos apenas sua versão.
+**Lester:** — Ele também deixou claro que está procurando comprar propriedades e negócios, não participar da estrutura da 141.
 
-**Contato de Lester:** — É justo dizer isso.
+**Protagonista:** — Ótimo. Niko continua com a independência dele, e nós continuamos responsáveis pelas decisões da organização. É assim que uma negociação deve começar.
 
-**Protagonista:** — Quando ele estiver disposto a explicar tudo diretamente, podemos conversar. Não vou aceitar nada baseado em recados.
-
-O contato assentiu.
-
-**Contato de Lester:** — Vou transmitir sua resposta.
-
-**Lester:** — Agradecemos pelo tempo.
-
-A conversa terminou sem acordo, pagamento ou promessa. O protagonista não tinha viajado até Leonida para aceitar a primeira oportunidade que aparecesse.
-
-Do lado de fora, Lester caminhou ao lado dele.
-
-**Lester:** — Poderia ser interessante.
-
-**Protagonista:** — Poderia. Também poderia ser uma perda de tempo.
-
-**Lester:** — Você sempre vê os dois lados.
-
-**Protagonista:** — É melhor do que ver só o lado que você quer mostrar.
-
-Os dois riram e seguiram em direção aos outros integrantes.
+O grupo não prolongou a conversa. A reunião ficaria para depois da chegada do porta-aviões. Até lá, Niko seria apenas um potencial comprador, não um parceiro confirmado nem alguém com autoridade sobre a 141.
 
 ## 5. Dezesseis grupos para conhecer Leonida
 
@@ -2824,7 +2809,7 @@ O chefe de Los Santos sorriu.
 
 Os dois riram e continuaram o almoço.
 
-Nenhum deles tinha conhecimento da mudança de base da 141. Para o chefe de Los Santos, a unidade continuava sendo uma organização que havia deixado de aparecer publicamente nas ruas de sua cidade. Ele não sabia que o porta-aviões estava cruzando o oceano em direção a Leonida.
+Nenhum deles sabia que a base da 141 estava sendo transferida para Leonida. O chefe de Los Santos já tinha conhecimento de que a unidade passara a operar a partir de uma embarcação na região de Los Santos, mas não sabia que o porta-aviões e a frota de apoio estavam cruzando o oceano para estabelecer o novo quartel-general em Leonida.
 
 ## 7. O último dia da travessia
 
@@ -2856,65 +2841,366 @@ A poucos quilômetros dali, moradores continuavam suas rotinas sem imaginar que 
 
 ## 8. Uma notícia no oceano
 
-Naquela noite, em outro lugar de Leonida, Jason e Lucia estavam diante de uma televisão ligada. A programação foi interrompida por uma notícia que rapidamente chamou a atenção dos dois.
+Naquela noite, imagens de uma formação naval começaram a circular pelos noticiários de Leonida. A filmagem era distante, mas mostrava uma embarcação muito maior do que os navios de apoio que a acompanhavam.
 
-**Apresentador do noticiário:** — Interrompemos a programação para uma atualização sobre uma movimentação incomum no oceano. Imagens recebidas nas últimas horas mostram uma formação naval de grande porte se deslocando em direção à região de Leonida.
+**Apresentador do noticiário:** — Recebemos novas imagens de uma formação naval que se aproxima da região. No centro está um porta-aviões, acompanhado por diversas embarcações. Até o momento, não há confirmação sobre o proprietário ou sobre o objetivo da chegada.
 
-A tela mostrou imagens distantes de várias embarcações. No centro da formação, um enorme porta-aviões podia ser visto.
+Em uma lanchonete próxima à orla, alguns clientes acompanhavam a transmissão.
 
-**Apresentador do noticiário:** — A formação inclui um porta-aviões e diversas embarcações de apoio. Até o momento, nenhuma autoridade confirmou quem é o proprietário da embarcação ou qual é o objetivo de sua chegada. Também não há uma declaração oficial sobre a identidade dos responsáveis pela frota.
+**Moradora de Vice City:** — Você já viu uma coisa dessas por aqui?
 
-Jason aumentou um pouco o volume.
+**Atendente:** — Não desse tamanho. Mas ainda não sabemos quem está chegando.
 
-**Jason:** — Um porta-aviões?
+**Moradora de Vice City:** — Parece que a cidade inteira vai descobrir antes de a gente.
 
-**Lucia:** — Parece que sim.
+A reportagem mudou para uma imagem mais aberta do oceano. Nenhum emblema era visível naquela distância, e os apresentadores não tinham informações suficientes para identificar a organização.
 
-As imagens mudaram para uma vista mais ampla do oceano.
+A notícia despertou curiosidade, mas não trouxe respostas. A formação continuava se aproximando de Leonida, e o nome de quem estava por trás dela permanecia desconhecido.
 
-**Apresentador do noticiário:** — A movimentação está sendo acompanhada, mas ainda não existem informações suficientes para identificar a origem da formação. A chegada à região poderá acontecer em breve.
+**A frota estava no horizonte. A identidade de seus responsáveis ainda não era pública.**
 
-Lucia cruzou os braços.
+# Capítulo 16 — A chegada da caveira
 
-**Lucia:** — Ninguém sabe de quem é?
+**Universo:** GTA Online / GTA V / GTA VI.  
+**Período:** o oitavo dia desde a partida do porta-aviões de Los Santos; a travessia de sete dias foi concluída.  
+**Locais:** Vice City, costa de Leonida, porta-aviões da 141 e Los Santos.  
+**Perspectivas:** protagonista, Lester, dois integrantes da 141, os chefes de polícia, a investigadora e Niko Bellic.
 
-**Jason:** — É o que estão dizendo.
+---
 
-**Lucia:** — E alguém simplesmente aparece com um porta-aviões perto de Leonida?
+## 1. O horizonte muda
 
-**Jason:** — Pelo visto, alguém tem dinheiro e motivos para viajar.
+A manhã começou diferente em Vice City.
 
-Lucia olhou novamente para a televisão.
+Desde a noite anterior, as imagens da formação naval circulavam pelos noticiários e pelas redes sociais. O assunto já havia deixado de ser apenas uma curiosidade: moradores discutiam a chegada, turistas tentavam fotografar o horizonte e jornalistas procuravam informações sobre a embarcação.
 
-**Lucia:** — Você acha que isso vai dar problema?
+Na hospedagem, o protagonista recebeu uma mensagem confirmando que o porta-aviões e a frota de apoio haviam alcançado a região de Leonida.
 
-Jason demorou um pouco para responder.
+Ele se levantou e mostrou a atualização aos outros três.
 
-**Jason:** — Não faço ideia. Mas duvido que uma coisa dessas passe despercebida por muito tempo.
+**Protagonista:** — Chegaram.
 
-A transmissão continuou mostrando as imagens da formação naval. Nenhum símbolo conhecido aparecia, e ninguém no estúdio tinha uma resposta definitiva.
+**Lester:** — Finalmente. Uma semana inteira olhando para o telefone esperando essa notícia.
 
-Jason e Lucia não sabiam quem estava chegando.
+**Integrante 1 da 141 — ex-forças especiais:** — A frota está na região?
 
-Não sabiam que o porta-aviões seria a nova base da 141 Task Force OPS.
+**Protagonista:** — Sim. Agora começa a parte que estávamos esperando.
 
-E muito menos que, em algum lugar de Vice City, o comandante daquela organização já caminhava pela cidade acompanhado de Lester e dois integrantes da unidade.
+**Integrante 2 da 141 — ex-forças especiais:** — Então vamos até lá?
 
-**A frota estava a caminho de Leonida. E, pela primeira vez, o estado começava a perceber que algo grande estava chegando.**
+**Protagonista:** — Vamos acompanhar a chegada. Mas sem transformar isso em um espetáculo.
 
-## Registro de continuidade — capítulos 1 a 15
+Lester pegou seus pertences.
+
+**Lester:** — Uma frota inteira chegando, um porta-aviões enorme e você preocupado em não chamar atenção.
+
+**Protagonista:** — Não precisamos chamar atenção. Já temos atenção suficiente.
+
+Os quatro deixaram a hospedagem. Do lado de fora, a cidade continuava com seu movimento habitual, mas havia algo diferente no comportamento das pessoas. Alguns olhavam para o mar; outros acompanhavam as notícias nos celulares.
+
+A chegada da frota já fazia parte da conversa de Vice City.
+
+## 2. Uma nova base em águas de Leonida
+
+Mais tarde, imagens ao vivo mostraram o porta-aviões se aproximando da região costeira, acompanhado pelas embarcações de apoio.
+
+A formação não avançou como se estivesse tentando ocupar a cidade. A embarcação permaneceu em uma área adequada para a chegada e a organização da nova base, enquanto os contatos necessários com as autoridades locais eram realizados.
+
+O porta-aviões era grande o bastante para dominar o horizonte. Mesmo à distância, sua presença chamava atenção.
+
+Em terra, repórteres tentavam obter informações.
+
+**Repórter:** — Estamos acompanhando a chegada de uma embarcação de proporções incomuns. O porta-aviões está acompanhado por diversos navios de apoio, e ainda há dúvidas sobre a finalidade dessa estrutura em Leonida.
+
+A câmera se aproximou lentamente da lateral da embarcação. Por alguns instantes, uma marca ficou visível.
+
+Uma caveira.
+
+Logo abaixo, o número 141 e a inscrição TASK FORCE OPS.
+
+**Repórter:** — Conseguimos identificar um símbolo na estrutura do navio. A marca parece indicar o nome de uma organização: 141 Task Force OPS. Ainda estamos tentando confirmar a natureza dessa entidade e o motivo de sua transferência para a região.
+
+A notícia começou a se espalhar.
+
+Pela primeira vez, o nome da organização aparecia publicamente em Leonida.
+
+## 3. Os dezesseis grupos
+
+Enquanto a chegada era acompanhada pelos noticiários, o protagonista recebeu uma atualização dos responsáveis pela organização.
+
+Os dezesseis grupos estavam preparados para iniciar a nova etapa. Cada um participaria da circulação por diferentes regiões de Leonida, conhecendo as cidades, os estabelecimentos e a rotina de seus moradores.
+
+O grupo do protagonista continuava sendo um dos dezesseis.
+
+**Responsável pela organização:** — A chegada foi confirmada. A estrutura está na região e os grupos estão prontos para começar a adaptação.
+
+**Protagonista:** — Quero que todos entendam que não estamos aqui para marcar território.
+
+**Responsável pela organização:** — A orientação foi repassada.
+
+**Protagonista:** — Vamos conhecer Leonida. As cidades têm moradores, comerciantes e suas próprias histórias. Não quero que a primeira impressão seja a de uma organização chegando para impor alguma coisa.
+
+**Integrante 1 da 141 — ex-forças especiais:** — Os grupos vão precisar de tempo para conhecer as regiões.
+
+**Protagonista:** — E vão ter esse tempo. Não precisamos correr.
+
+**Integrante 2 da 141 — ex-forças especiais:** — Nosso grupo continua em Vice City?
+
+**Protagonista:** — Por enquanto, sim. Ainda temos bastante coisa para conhecer aqui.
+
+Lester, que acompanhava a conversa, resolveu participar.
+
+**Lester:** — E eu continuo sendo o passageiro que não pertence oficialmente à organização?
+
+**Protagonista:** — Exatamente.
+
+**Lester:** — Pelo menos não preciso decorar algum regulamento.
+
+**Integrante 2 da 141 — ex-forças especiais:** — Ainda bem. Você provavelmente tentaria encontrar uma maneira de contornar metade dele.
+
+**Lester:** — Eu prefiro chamar isso de criatividade.
+
+O protagonista encerrou a comunicação.
+
+O planejamento estava mantido: dezesseis grupos, uma base em Leonida e uma nova etapa para a 141.
+
+## 4. O encontro com a nova base
+
+Quando o protagonista chegou ao ponto de recepção combinado, a movimentação ao redor era maior do que nos dias anteriores.
+
+Integrantes da organização já estavam envolvidos na organização da chegada. A estrutura principal seria utilizada como base de operações, enquanto os grupos manteriam suas atividades de circulação pelo estado.
+
+O protagonista observou a embarcação por alguns instantes.
+
+Durante meses, aquele porta-aviões havia sido uma aquisição, depois um projeto de adaptação e, finalmente, uma estrutura preparada para transportar a organização até outro estado.
+
+Agora estava ali.
+
+**Integrante 1 da 141 — ex-forças especiais:** — É estranho ver tudo isso depois de acompanhar a preparação em Los Santos.
+
+**Integrante 2 da 141 — ex-forças especiais:** — Lá parecia que ainda faltava muito para essa mudança acontecer.
+
+**Protagonista:** — Agora não falta mais.
+
+Lester observou a embarcação e depois olhou para o protagonista.
+
+**Lester:** — Admito que você não economizou quando decidiu mudar de cidade.
+
+**Protagonista:** — Não foi só uma mudança de cidade.
+
+**Lester:** — Eu sei. É uma mudança de casa, de rotina e provavelmente de problemas.
+
+**Protagonista:** — Os problemas costumam encontrar a gente em qualquer lugar.
+
+Os quatro seguiram para a embarcação.
+
+A recepção foi discreta. Não houve discurso público ou cerimônia para as câmeras. A chegada representava uma etapa importante para a organização, mas, para quem estava ali, o mais importante era finalmente estabelecer a estrutura que sustentaria os próximos meses.
+
+O protagonista observou os espaços preparados para a rotina dos integrantes, a estrutura de apoio e as áreas destinadas às atividades da organização.
+
+Tudo aquilo agora fazia parte de Leonida.
+
+**Integrante 2 da 141 — ex-forças especiais:** — Então esta é oficialmente nossa nova base.
+
+**Protagonista:** — Sim. A partir de agora, é daqui que vamos organizar nossa presença no estado.
+
+**Lester:** — E eu suponho que ainda vamos precisar encontrar um lugar para guardar minhas coisas.
+
+**Protagonista:** — Você veio como convidado, Lester.
+
+**Lester:** — Um convidado que ajudou a atravessar metade do caminho.
+
+**Protagonista:** — Você veio de avião.
+
+**Lester:** — Detalhes.
+
+Os dois integrantes riram.
+
+Pela primeira vez desde a partida de Los Santos, o grupo estava reunido na nova base.
+
+## 5. O nome que voltou a aparecer
+
+Em Vice City, a notícia já havia alcançado diferentes bairros. O nome 141 Task Force OPS começava a ser comentado por pessoas que nunca tinham ouvido falar da organização.
+
+Em um restaurante, o chefe de polícia de Leonida acompanhava a reportagem enquanto almoçava com o chefe de polícia de Los Santos.
+
+A televisão exibia novamente a imagem da caveira.
+
+O chefe de Los Santos parou de comer por um instante.
+
+**Chefe de polícia de Leonida:** — Você reconhece essa marca?
+
+O chefe de Los Santos continuou olhando para a tela.
+
+**Chefe de polícia de Los Santos:** — Reconheço.
+
+**Chefe de polícia de Leonida:** — Quem são eles?
+
+**Chefe de polícia de Los Santos:** — 141 Task Force OPS. Uma organização que esteve envolvida em alguns acontecimentos de Los Santos.
+
+**Chefe de polícia de Leonida:** — E agora estão aqui?
+
+**Chefe de polícia de Los Santos:** — Pelo que a reportagem está mostrando, parece que sim.
+
+O chefe de Leonida apoiou os braços sobre a mesa.
+
+**Chefe de polícia de Leonida:** — Você sabia que eles estavam vindo?
+
+**Chefe de polícia de Los Santos:** — Não. Eu sabia que a organização havia deixado de aparecer publicamente nas ruas de Los Santos, mas não tinha conhecimento de que o destino seria Leonida.
+
+**Chefe de polícia de Leonida:** — Isso muda um pouco nossa rotina.
+
+**Chefe de polícia de Los Santos:** — Talvez. Mas não podemos concluir nada apenas pela chegada de um navio.
+
+**Chefe de polícia de Leonida:** — Concordo. Ainda assim, vou pedir que minha equipe acompanhe as informações.
+
+O chefe de Los Santos voltou a olhar para a televisão.
+
+Ele havia vindo a Leonida para descansar, mas a organização que conhecia de Los Santos agora estava a poucos quilômetros de onde passava suas férias.
+
+**Chefe de polícia de Los Santos:** — Parece que minhas férias acabaram de ficar um pouco mais interessantes.
+
+**Chefe de polícia de Leonida:** — Espero que você não esteja pensando em voltar ao trabalho.
+
+**Chefe de polícia de Los Santos:** — Não. Ainda tenho alguns dias.
+
+Os dois continuaram o almoço, embora o assunto tivesse mudado.
+
+Nenhum deles sabia onde estava o comandante da 141 naquele momento.
+
+## 6. Uma notícia do outro lado do mapa
+
+Em Los Santos, a investigadora também acompanhava as notícias.
+
+A equipe continuava trabalhando, e os relatórios sobre a situação da cidade ainda ocupavam boa parte de sua rotina. Quando as imagens da embarcação apareceram na tela, ela reconheceu o símbolo.
+
+Não era uma marca desconhecida.
+
+A 141 havia sido parte de uma série de acontecimentos que marcaram a cidade. Agora, a organização estava sendo associada publicamente a uma nova região.
+
+Um dos integrantes da equipe se aproximou.
+
+**Integrante da equipe:** — Você está acompanhando essa notícia?
+
+**Investigadora:** — Estou.
+
+**Integrante da equipe:** — Então é verdade que eles foram para Leonida?
+
+**Investigadora:** — Aparentemente, sim.
+
+**Integrante da equipe:** — Isso significa que não vamos mais vê-los por aqui?
+
+A investigadora observou novamente a imagem do porta-aviões.
+
+**Investigadora:** — Não significa que tudo o que aconteceu em Los Santos deixou de existir. Mas a presença deles aqui parece ter chegado ao fim por enquanto.
+
+**Integrante da equipe:** — E o chefe?
+
+**Investigadora:** — Está de férias. Ele provavelmente já viu a notícia.
+
+Ela voltou aos documentos sobre a mesa.
+
+A investigadora não tinha informações suficientes para dizer o que a 141 pretendia fazer em Leonida. Também não tinha motivos para transformar a chegada em uma nova crise.
+
+Por enquanto, havia apenas uma mudança de endereço.
+
+Mas uma mudança daquela proporção dificilmente seria ignorada.
+
+## 7. O comprador
+
+Em um escritório comercial de Vice City, Niko Bellic acompanhava a cobertura da chegada da formação naval. Sobre a mesa havia documentos de propriedades e negócios que ele vinha avaliando. O tamanho do porta-aviões chamou sua atenção, mas foi o emblema na lateral — a caveira, o número 141 e a inscrição TASK FORCE OPS — que confirmou a informação que esperava.
+
+Seu telefone tocou. Era Lester.
+
+**Niko Bellic:** — Você disse que a embarcação chegaria esta semana.
+
+**Lester:** — Chegou. A 141 está em Leonida.
+
+**Niko Bellic:** — Então é com vocês que vou conversar.
+
+**Lester:** — O comandante está cuidando da instalação da base. Não vai sair correndo para uma reunião no meio da chegada.
+
+**Niko Bellic:** — Não pedi que saísse. Quero uma conversa quando ele estiver disponível. E quero falar diretamente com quem decide.
+
+**Lester:** — Ele sabe que você está interessado em comprar propriedades e negócios. Ainda não existe compromisso de nenhum lado.
+
+**Niko Bellic:** — É assim que deve ser. Eu não compro promessa, e não espero que alguém me entregue uma propriedade só porque apareci com dinheiro. Quero saber o que está disponível, ouvir as condições e decidir se vale a pena fazer uma oferta.
+
+Lester fez uma pausa.
+
+**Lester:** — Você continua direto.
+
+**Niko Bellic:** — Aprendi que conversa enrolada costuma custar caro. E deixa uma coisa clara: não estou procurando entrar para a 141. Tenho meus próprios interesses e quero manter meus negócios independentes.
+
+**Lester:** — Ninguém está oferecendo isso.
+
+**Niko Bellic:** — Ótimo. Quando o comandante estiver pronto, marque a conversa. Se encontrarmos um acordo, cada lado cumpre sua parte. Se não encontrarmos, apertamos as mãos e seguimos em frente.
+
+A ligação terminou. Niko voltou aos documentos sobre a mesa. A chegada da 141 podia abrir uma possibilidade comercial, mas ele não tinha intenção de entregar sua autonomia nem de aceitar condições que ainda não conhecia.
+
+Ele queria comprar. A 141 decidiria o que estava disposta a negociar. A conversa ainda nem havia começado.
+
+## 8. A primeira noite na nova base
+
+Mais tarde, o protagonista estava em uma área da embarcação de onde era possível observar Leonida à distância.
+
+Lester se aproximou com uma bebida na mão.
+
+**Lester:** — Então, o que achou da chegada?
+
+**Protagonista:** — A base está onde deveria estar. Agora começa o trabalho de verdade.
+
+**Lester:** — Niko já está pronto para conversar.
+
+**Protagonista:** — Eu também. Ele vem como comprador, com os interesses dele. Nós vamos ouvir a proposta e decidir o que faz sentido para a 141. Uma conversa não transforma ninguém em sócio nem em integrante da organização.
+
+**Lester:** — Ele parece ter entendido isso.
+
+**Protagonista:** — Melhor. Quero negócios claros, sem confundir uma negociação com uma aliança.
+
+Lester olhou para a cidade.
+
+**Lester:** — E os dezesseis grupos?
+
+**Protagonista:** — Começam a conhecer Leonida. Vamos circular, conversar com as pessoas, entender as cidades e estudar a região. Também vamos avaliar, ao longo dos próximos capítulos, como as autoridades e a polícia respondem às ocorrências e como esses tempos de resposta diferem da realidade de Los Santos. Não quero conclusões precipitadas nem uma tabela de supostos pontos fracos.
+
+**Lester:** — Uma fase de adaptação antes de ampliar as atividades.
+
+**Protagonista:** — Exatamente. A 141 vai continuar fazendo negócios e golpes por aqui, mas não vamos transformar todo trabalho em outro roubo a banco. Existem propriedades, empresas, contratos, recuperação de ativos, negociações e disputas entre organizações. Cada oportunidade precisa ter uma história própria.
+
+**Lester:** — E o porta-aviões?
+
+**Protagonista:** — Continua sendo nosso quartel-general. Isso não muda. Qualquer propriedade que a 141 adquirir em Leonida será uma extensão da nossa presença e do nosso território de atuação, não uma substituição da base. E não estamos dizendo que Leonida inteira nos pertence.
+
+Os dois permaneceram em silêncio por alguns instantes.
+
+A cidade continuava iluminada. Em terra, moradores comentavam a chegada da embarcação; a imprensa tentava compreender a identidade da organização; em Los Santos, a investigadora acompanhava as notícias; e, em Vice City, Niko já se preparava para uma negociação que ainda não tinha termos definidos.
+
+A 141 havia deixado Los Santos e estabelecido seu quartel-general em Leonida. Os dezesseis grupos começariam a circular pelo estado, enquanto o porta-aviões permaneceria como centro permanente da organização.
+
+O protagonista sabia que a mudança não terminaria naquela noite. Primeiro viriam a adaptação, o conhecimento da região e as conversas comerciais. Depois, com o tempo, a 141 encontraria novas oportunidades.
+
+**A caveira havia chegado a Leonida. E agora começava a construir sua presença, sem abandonar a base que a trouxe até ali.**
+
+## Registro de continuidade — capítulos 1 a 16
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
-- Os diálogos dos capítulos 1 a 15 identificam cada fala pelo papel de quem fala. Os dois integrantes que acompanham o protagonista são diferenciados como integrantes da 141 com passado nas forças especiais, sem nomes inventados.
-- O porta-aviões foi adquirido no Capítulo 3 e adaptado no Capítulo 4. Sua capacidade é de 250 vagas convencionais: 120 terrestres, 80 aéreas e 50 aquáticas. Terrorbyte e Kosatka possuem estruturas próprias, fora dessa contagem.
-- A 141 decidiu transferir sua base de operações de Los Santos para Leonida. O porta-aviões permanecerá na região de Leonida e será a nova base da organização.
-- A travessia do porta-aviões e da frota de apoio leva uma semana. O protagonista, Lester e dois integrantes da 141 com passado nas forças especiais chegam antes, por avião.
-- O grupo que acompanha o protagonista é um dos dezesseis grupos previstos para circular por Leonida. Não é um grupo adicional.
-- O plano estabelece dezesseis grupos da 141 circulando por diferentes regiões de Leonida, conhecendo as cidades e a rotina local. A presença não deve ser tratada como desfile ou demonstração de domínio territorial.
-- Lester acompanha o protagonista, mas não é apresentado como integrante formal da 141.
-- Lester tem uma informação preliminar sobre uma negociação privada em Leonida. O protagonista aceita ouvir a proposta, mas nenhum contrato, golpe ou compromisso foi assumido até o fim do Capítulo 15.
-- O chefe de polícia de Los Santos continua de férias em Leonida, acompanhado pelo chefe de polícia local. Eles ainda não encontraram o protagonista, Lester ou os integrantes da 141.
-- A investigadora continua em Los Santos. A polícia e o público ainda não sabem quem controla o porta-aviões que está se aproximando de Leonida.
-- No fim do Capítulo 15, Jason e Lucia veem uma reportagem sobre uma formação naval com um porta-aviões e embarcações de apoio. A identidade do proprietário permanece desconhecida.
+- Os diálogos dos capítulos identificam cada fala pelo papel de quem fala. Os dois integrantes que acompanham o protagonista em Leonida têm passado nas forças especiais e continuam sem nomes inventados.
+- O porta-aviões foi adquirido no Capítulo 3 e adaptado no Capítulo 4. Sua capacidade é de 250 vagas convencionais: 120 terrestres, 80 aéreas e 50 aquáticas. Terrorbyte e Kosatka possuem estruturas próprias, fora dessa contagem. Equipamentos e suprimentos militares não consomem essas vagas.
+- O bunker continua ativo; apenas parte de seus equipamentos e suprimentos é destinada ao porta-aviões.
+- A cronologia dos três meses permanece fixa: primeiro mês de violência e disputas; segundo mês de guerras entre outras organizações; na primeira semana do terceiro mês, a 141 deixa de atuar publicamente nas ruas de Los Santos e passa a operar a partir do porta-aviões. Os conflitos entre outras organizações continuam pelo restante do mês.
+- Ao final do terceiro mês, a maior parte da frota da 141 já está embarcada. Algumas embarcações menores ainda estão escondidas e serão reunidas depois com apoio da Kosatka. A polícia não conhece esse detalhe.
+- No fim do terceiro mês, o chefe de polícia de Los Santos parte para três semanas de férias em Leonida. Ele sabe que a 141 passou a operar a partir de um porta-aviões na região de Los Santos, mas não sabe que a organização está transferindo sua base para Leonida até a chegada pública da embarcação, no Capítulo 16.
+- Durante esse período de férias, a 141 decide transferir sua base de operações para Leonida. A travessia do porta-aviões e da frota de apoio leva uma semana; o protagonista, Lester e dois integrantes da 141 chegam antes, por avião.
+- O porta-aviões permanece como quartel-general principal e permanente da 141 em Leonida. Nenhuma propriedade adquirida no estado substitui essa base.
+- Qualquer propriedade ou negócio adquirido pela 141 em Leonida será uma extensão de sua presença e de seu território de atuação. Isso não significa reivindicar Leonida inteira ou sua soberania.
+- O plano estabelece dezesseis grupos da 141 circulando por diferentes regiões de Leonida, conhecendo as cidades e a rotina local. O grupo do protagonista é um desses dezesseis, não uma unidade adicional.
+- Lester acompanha o protagonista, mas não é integrante formal da 141.
+- Niko Bellic é um comprador independente, com interesses próprios, interessado em adquirir propriedades e negócios em Leonida. Ele não é integrante nem subordinado da 141. Ao fim do Capítulo 16, a conversa comercial direta com o protagonista ainda está por acontecer; nenhum imóvel, negócio ou contrato foi fechado.
+- A 141 pretende continuar fazendo negócios e golpes em Leonida. As operações futuras devem variar em escala, natureza e motivação; roubos a banco não devem virar fórmula repetitiva.
+- Nos próximos capítulos, os grupos da 141 passam por uma fase de adaptação e avaliam de maneira geral as respostas das autoridades e da polícia de Leonida, comparando a experiência com Los Santos sem expor tempos específicos, vulnerabilidades ou procedimentos de evasão.
+- O chefe de polícia de Los Santos e o chefe de polícia de Leonida ainda não encontraram o protagonista, Lester ou os integrantes da 141. No Capítulo 16, o chefe de Los Santos reconhece publicamente o emblema e informa o colega local sobre a organização.
+- A investigadora permanece em Los Santos. Ela acompanha as notícias sobre a chegada da 141, mas não teve contato com o protagonista ou com a unidade.
+- A identidade da organização e sua associação com o porta-aviões agora são públicas. Suas atividades futuras, intenções e duração da permanência em Leonida ainda não estão esclarecidas publicamente.
 - Os valores financeiros do protagonista permanecem ficcionais: GTA$ 680 milhões em reservas disponíveis e patrimônio pessoal e empresarial estimado em GTA$ 2,3 bilhões.
