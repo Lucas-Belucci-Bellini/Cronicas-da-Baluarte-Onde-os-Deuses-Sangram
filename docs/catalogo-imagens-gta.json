@@ -1,0 +1,3825 @@
+{
+ "resumo": {
+  "arquivos": 267,
+  "copias_identicas": 46,
+  "prints_unicas": 219,
+  "emblemas": 2,
+  "veiculos": 107,
+  "confirmado": 40,
+  "provável": 52,
+  "a identificar": 15
+ },
+ "veiculos": [
+  {
+   "nome": "Albany Cavalcade (2ª geração)",
+   "tipos": [
+    "SUV"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "rua do centro de Los Santos"
+   ],
+   "prints": [
+    "20261129020137_1.jpg"
+   ]
+  },
+  {
+   "nome": "Annis Elegy Retrô Personalizado",
+   "tipos": [
+    "esportivo"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "estrada no interior (Blaine County)",
+    "showroom/garagem de exposição (a identificar)"
+   ],
+   "prints": [
+    "20261128142329_1.jpg",
+    "20261129015026_1.jpg",
+    "20261129015038_1.jpg"
+   ]
+  },
+  {
+   "nome": "Avenger",
+   "tipos": [
+    "avião VTOL/base aérea móvel"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129013956_1.jpg",
+    "20261129014202_1.jpg"
+   ]
+  },
+  {
+   "nome": "B-11 Strikeforce",
+   "tipos": [
+    "avião de ataque"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Hangar"
+   ],
+   "prints": [
+    "20261129013236_1.jpg"
+   ]
+  },
+  {
+   "nome": "BF Dune FAV (Dune de Combate)",
+   "tipos": [
+    "buggy armado"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022021_1.jpg"
+   ]
+  },
+  {
+   "nome": "Benefactor Terrorbyte",
+   "tipos": [
+    "caminhão/centro de comando"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Boate (o Terrorbyte fica na Boate)"
+   ],
+   "prints": [
+    "20261129015355_1.jpg"
+   ]
+  },
+  {
+   "nome": "Bravado Gauntlet Hellfire",
+   "tipos": [
+    "muscle"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem (a identificar)",
+    "navegador do celular/computador"
+   ],
+   "prints": [
+    "20261129014802_1.jpg",
+    "20261129014810_1.jpg",
+    "20261129014856_1.jpg",
+    "20261129032112_1.jpg"
+   ]
+  },
+  {
+   "nome": "Bravado Gauntlet Interceptor",
+   "tipos": [
+    "muscle de polícia"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129210005_1.jpg",
+    "20261129210015_1.jpg"
+   ]
+  },
+  {
+   "nome": "Bravado Youga Personalizado",
+   "tipos": [
+    "vans"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022041_1.jpg"
+   ]
+  },
+  {
+   "nome": "Brute Brickade",
+   "tipos": [
+    "caminhão blindado"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129014345_1.jpg"
+   ]
+  },
+  {
+   "nome": "Brute Pony",
+   "tipos": [
+    "van"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022117_1.jpg"
+   ]
+  },
+  {
+   "nome": "Buckingham Volatus",
+   "tipos": [
+    "helicóptero"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "residência/heliponto (provável Mansão)"
+   ],
+   "prints": [
+    "20261129015107_1.jpg"
+   ]
+  },
+  {
+   "nome": "Canis Kamacho",
+   "tipos": [
+    "off-road",
+    "vários"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem pessoal (a identificar; sessão 'Convite')"
+   ],
+   "prints": [
+    "20261129033709_1.jpg",
+    "20261129034004_1.jpg",
+    "20261129034254_1.jpg"
+   ]
+  },
+  {
+   "nome": "Cargobob",
+   "tipos": [
+    "helicóptero de carga"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "pista de base aérea (Fort Zancudo, provável)"
+   ],
+   "prints": [
+    "20261129013321_1.jpg"
+   ]
+  },
+  {
+   "nome": "Centro de Operações Móvel (MOC)",
+   "tipos": [
+    "caminhão/base móvel"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Bunker (o MOC é guardado no Bunker)"
+   ],
+   "prints": [
+    "20261129013839_1.jpg"
+   ]
+  },
+  {
+   "nome": "Chernobog",
+   "tipos": [
+    "militar (lança-mísseis)"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129014314_1.jpg",
+    "20261129172449_1.jpg"
+   ]
+  },
+  {
+   "nome": "DH-7 Iron Mule",
+   "tipos": [
+    "helicóptero de carga"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "navegador"
+   ],
+   "prints": [
+    "20261129032739_1.jpg"
+   ]
+  },
+  {
+   "nome": "Deathbike (Arena War)",
+   "tipos": [
+    "moto de arena"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "em frente à Arena Maze Bank"
+   ],
+   "prints": [
+    "20261129012439_1.jpg"
+   ]
+  },
+  {
+   "nome": "Declasse Burrito Bugstars",
+   "tipos": [
+    "van"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+    "West Vinewood, Eclipse Boulevard (texto do jogo)"
+   ],
+   "prints": [
+    "20261128014243_1.jpg",
+    "20261129042137_1.jpg"
+   ]
+  },
+  {
+   "nome": "Declasse Rancher XL",
+   "tipos": [
+    "off-road"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "La Mesa, San Andreas Avenue (texto do jogo)",
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261128193245_1.jpg",
+    "20261129020956_1.jpg"
+   ]
+  },
+  {
+   "nome": "Declasse Sabre Turbo",
+   "tipos": [
+    "muscle"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem de apartamento (a identificar)",
+    "garagem pessoal (a identificar; sessão 'Convite')",
+    "rua de Los Santos (região de Strawberry/La Puerta)"
+   ],
+   "prints": [
+    "20261129012548_1.jpg",
+    "20261129021200_1.jpg",
+    "20261129033355_1.jpg"
+   ]
+  },
+  {
+   "nome": "Declasse Tampa Armado",
+   "tipos": [
+    "muscle armado"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129014335_1.jpg",
+    "20261129172512_1.jpg"
+   ]
+  },
+  {
+   "nome": "Declasse Vigero ZX",
+   "tipos": [
+    "muscle"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Mansão (provável)",
+    "Mansão (provável: mesma casa das bolas de pedra)",
+    "cidade do interior com caixa d'água e galpão \"Jetsam\" (Blaine County)"
+   ],
+   "prints": [
+    "20261129024948_1.jpg",
+    "20261129024955_1.jpg",
+    "20261129030107_1.jpg"
+   ]
+  },
+  {
+   "nome": "Dewbauchee Rapid GT",
+   "tipos": [
+    "esportivo"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "avenida do centro de Los Santos (Pillbox Hill)"
+   ],
+   "prints": [
+    "20261129020102_1.jpg"
+   ]
+  },
+  {
+   "nome": "Dinka Akuma",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá"
+   ],
+   "prints": [
+    "20261129042152_1.jpg"
+   ]
+  },
+  {
+   "nome": "Dinka Blista",
+   "tipos": [
+    "compacto"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "residência (a identificar)"
+   ],
+   "prints": [
+    "20261129015417_1.jpg"
+   ]
+  },
+  {
+   "nome": "Enus Jubilee",
+   "tipos": [
+    "SUV de luxo"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Escritório (CEO)"
+   ],
+   "prints": [
+    "20261129020251_1.jpg"
+   ]
+  },
+  {
+   "nome": "Enus Paragon R",
+   "tipos": [
+    "esportivo"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022101_1.jpg"
+   ]
+  },
+  {
+   "nome": "Enus Paragon R (Blindado)",
+   "tipos": [
+    "esportivo blindado"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261128213101_1.jpg"
+   ]
+  },
+  {
+   "nome": "Enus Stafford",
+   "tipos": [
+    "sedã de luxo clássico"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022108_1.jpg"
+   ]
+  },
+  {
+   "nome": "Enus Windsor Drop",
+   "tipos": [
+    "-"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022405_1.jpg",
+    "20261129022409_1.jpg"
+   ]
+  },
+  {
+   "nome": "FH-1 Hunter",
+   "tipos": [
+    "helicóptero de ataque"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Hangar"
+   ],
+   "prints": [
+    "20261129013222_1.jpg"
+   ]
+  },
+  {
+   "nome": "Grotti Furia",
+   "tipos": [
+    "supercarro"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem do Clube Vinewood (GTA+), provável",
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129021808_1.jpg",
+    "20261129161447_1.jpg",
+    "20261129161844_1.jpg",
+    "20261129161856_1.jpg"
+   ]
+  },
+  {
+   "nome": "HVY Barrage",
+   "tipos": [
+    "militar (buggy armado)"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129172502_1.jpg"
+   ]
+  },
+  {
+   "nome": "HVY Menacer",
+   "tipos": [
+    "militar (blindado com metralhadora)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129014251_1.jpg"
+   ]
+  },
+  {
+   "nome": "HVY Nightshark",
+   "tipos": [
+    "SUV blindado"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Instalação (Facility)",
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129014328_1.jpg",
+    "20261129014918_1.jpg",
+    "20261129172521_1.jpg",
+    "20261129172523_1.jpg"
+   ]
+  },
+  {
+   "nome": "HVY Picape Insurgent Personalizada",
+   "tipos": [
+    "militar (blindado com torreta)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129014321_1.jpg"
+   ]
+  },
+  {
+   "nome": "Imponte Deluxo",
+   "tipos": [
+    "esportivo clássico (voador)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129014924_1.jpg"
+   ]
+  },
+  {
+   "nome": "Imponte Duke O'Death",
+   "tipos": [
+    "muscle blindado"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129014746_1.jpg"
+   ]
+  },
+  {
+   "nome": "Imponte Phoenix",
+   "tipos": [
+    "muscle",
+    "vários"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem de apartamento (a identificar)",
+    "garagem pessoal (a identificar; sessão 'Convite')"
+   ],
+   "prints": [
+    "20261129021154_1.jpg",
+    "20261129033349_1.jpg",
+    "20261129033351_1.jpg",
+    "20261129034254_1.jpg"
+   ]
+  },
+  {
+   "nome": "Karin Everon",
+   "tipos": [
+    "picape off-road",
+    "picapes"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem do Clube Vinewood (GTA+), provável",
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129021836_1.jpg",
+    "20261129162018_1.jpg",
+    "20261129162442_1.jpg",
+    "20261129162643_1.jpg",
+    "20261129162648_1.jpg"
+   ]
+  },
+  {
+   "nome": "Karin Kuruma",
+   "tipos": [
+    "sedã esportivo"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá"
+   ],
+   "prints": [
+    "20261129042201_1.jpg"
+   ]
+  },
+  {
+   "nome": "Karin Kuruma (Blindado)",
+   "tipos": [
+    "sedã blindado"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129014300_1.jpg"
+   ]
+  },
+  {
+   "nome": "Maibatsu Frogger",
+   "tipos": [
+    "helicóptero"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Escritório (heliponto do prédio)",
+    "sobre o centro de Los Santos"
+   ],
+   "prints": [
+    "20261129020336_1.jpg",
+    "20261129020353_1.jpg"
+   ]
+  },
+  {
+   "nome": "Maibatsu Mule",
+   "tipos": [
+    "caminhão leve"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "avenida do centro de Los Santos"
+   ],
+   "prints": [
+    "20261129020148_1.jpg"
+   ]
+  },
+  {
+   "nome": "Maibatsu Mule Personalizado",
+   "tipos": [
+    "caminhão blindado"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Boate (Nightclub), provável",
+    "rua de Strawberry/Davis com o centro ao fundo"
+   ],
+   "prints": [
+    "20261129020708_1.jpg",
+    "20261129020735_1.jpg"
+   ]
+  },
+  {
+   "nome": "Maibatsu Penumbra",
+   "tipos": [
+    "esportivo"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022405_1.jpg",
+    "20261129022409_1.jpg",
+    "20261129022430_1.jpg"
+   ]
+  },
+  {
+   "nome": "Mammoth F-160 Raiju",
+   "tipos": [
+    "avião militar",
+    "avião militar (caça VTOL)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Hangar",
+    "Pillbox Hill (texto do jogo), ao lado do Maze Bank Tower",
+    "sobre a área da Arena Maze Bank / porto (texto do jogo)",
+    "sobre o porto de Los Santos"
+   ],
+   "prints": [
+    "20261129012949_1.jpg",
+    "20261129013011_1.jpg",
+    "20261129013211_1.jpg",
+    "20261129172909_1.jpg"
+   ]
+  },
+  {
+   "nome": "Mammoth Patriot Mil-Spec",
+   "tipos": [
+    "SUV blindado"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129014819_1.jpg"
+   ]
+  },
+  {
+   "nome": "Mammoth Squaddie",
+   "tipos": [
+    "militar (caminhão de tropa)"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá"
+   ],
+   "prints": [
+    "20261129042146_1.jpg"
+   ]
+  },
+  {
+   "nome": "Mammoth Thruster (jetpack)",
+   "tipos": [
+    "jetpack"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129014231_1.jpg"
+   ]
+  },
+  {
+   "nome": "Nagasaki Chimera",
+   "tipos": [
+    "triciclo"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Clubhouse de MC (provável)"
+   ],
+   "prints": [
+    "20261129021421_1.jpg"
+   ]
+  },
+  {
+   "nome": "Nagasaki Stryder",
+   "tipos": [
+    "triciclo"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem pessoal (a identificar; sessão 'Convite')"
+   ],
+   "prints": [
+    "20261129033359_1.jpg",
+    "20261129033544_1.jpg"
+   ]
+  },
+  {
+   "nome": "Obey Omnis",
+   "tipos": [
+    "carro de rali"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "East Vinewood (texto do jogo)",
+    "East Vinewood (texto do jogo), estacionamento ao lado de prédio de fachada vazada",
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá"
+   ],
+   "prints": [
+    "20261129042128_1.jpg",
+    "20261129163207_1.jpg",
+    "20261129163213_1.jpg"
+   ]
+  },
+  {
+   "nome": "Ocelot F620",
+   "tipos": [
+    "cupê"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "cruzamento com \"STOP\" pintado (Los Santos)"
+   ],
+   "prints": [
+    "20261129015931_1.jpg"
+   ]
+  },
+  {
+   "nome": "P-996 LAZER",
+   "tipos": [
+    "avião militar (caça)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Fort Zancudo (torre e cercas)"
+   ],
+   "prints": [
+    "20261129013533_1.jpg"
+   ]
+  },
+  {
+   "nome": "Pegassi Ignus",
+   "tipos": [
+    "supercarro"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129014835_1.jpg"
+   ]
+  },
+  {
+   "nome": "Pegassi Oppressor Mk II",
+   "tipos": [
+    "moto voadora"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "residência (mesma das fotos 014729)"
+   ],
+   "prints": [
+    "20261129040236_1.jpg"
+   ]
+  },
+  {
+   "nome": "Pegassi Reaper",
+   "tipos": [
+    "-"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129210005_1.jpg"
+   ]
+  },
+  {
+   "nome": "Pegassi Ruffian",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Peaceful Street (texto do jogo)",
+    "rua de Vinewood/Downtown Vinewood"
+   ],
+   "prints": [
+    "20261129021617_1.jpg",
+    "20261129021645_1.jpg"
+   ]
+  },
+  {
+   "nome": "Pegassi Tempesta",
+   "tipos": [
+    "supercarro"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem do Clube Vinewood (GTA+), provável",
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129014757_1.jpg",
+    "20261129021800_1.jpg",
+    "20261129161251_1.jpg",
+    "20261129161404_1.jpg",
+    "20261129161410_1.jpg",
+    "20261129161413_1.jpg"
+   ]
+  },
+  {
+   "nome": "Pegassi Toreador",
+   "tipos": [
+    "esportivo clássico (anfíbio)"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "estacionamento com jardim (Los Santos)",
+    "gramado com o centro de Los Santos ao fundo"
+   ],
+   "prints": [
+    "20261129163544_1.jpg",
+    "20261129163631_1.jpg"
+   ]
+  },
+  {
+   "nome": "Pegassi Vortex",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Clubhouse de MC (provável)",
+    "navegador do celular/computador"
+   ],
+   "prints": [
+    "20261129021430_1.jpg",
+    "20261129032230_1.jpg"
+   ]
+  },
+  {
+   "nome": "Pegassi Zentorno",
+   "tipos": [
+    "supercarro"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129014850_1.jpg"
+   ]
+  },
+  {
+   "nome": "Principe Diabolus",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "residência (mesma de 040236)"
+   ],
+   "prints": [
+    "20261129014729_1.jpg"
+   ]
+  },
+  {
+   "nome": "Principe Diabolus Personalizada",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Vinewood, em frente ao Diamond Casino & Resort",
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261128214008_1.jpg",
+    "20261129014932_1.jpg",
+    "20261129014953_1.jpg"
+   ]
+  },
+  {
+   "nome": "Principe Lectro",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem pessoal (a identificar; sessão 'Convite')"
+   ],
+   "prints": [
+    "20261129033552_1.jpg",
+    "20261129033655_1.jpg",
+    "20261129033702_1.jpg"
+   ]
+  },
+  {
+   "nome": "Rhino (tanque)",
+   "tipos": [
+    "militar (tanque)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "centro de Los Santos"
+   ],
+   "prints": [
+    "20261127194625_1.jpg"
+   ]
+  },
+  {
+   "nome": "Shitzu Defiler",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá"
+   ],
+   "prints": [
+    "20261129042154_1.jpg"
+   ]
+  },
+  {
+   "nome": "TM-02 Khanjali",
+   "tipos": [
+    "militar (tanque)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Instalação (Facility)"
+   ],
+   "prints": [
+    "20261129014245_1.jpg"
+   ]
+  },
+  {
+   "nome": "Titan",
+   "tipos": [
+    "avião de carga"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Hangar"
+   ],
+   "prints": [
+    "20261129013202_1.jpg"
+   ]
+  },
+  {
+   "nome": "Titan 250 D",
+   "tipos": [
+    "avião de carga armado"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "navegador"
+   ],
+   "prints": [
+    "20261129032451_1.jpg"
+   ]
+  },
+  {
+   "nome": "Truffade Nero Personalizado",
+   "tipos": [
+    "supercarro"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022004_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Bullet",
+   "tipos": [
+    "supercarro"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "residência (a identificar)"
+   ],
+   "prints": [
+    "20261129015411_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Caracara (blindada)",
+   "tipos": [
+    "picape armada"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem do Clube Vinewood (GTA+), provável",
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129021848_1.jpg",
+    "20261129162824_1.jpg",
+    "20261129162837_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Caracara 4x4",
+   "tipos": [
+    "off-road",
+    "picape off-road",
+    "vários"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem pessoal (a identificar; sessão 'Convite')"
+   ],
+   "prints": [
+    "20261129033349_1.jpg",
+    "20261129033351_1.jpg",
+    "20261129033709_1.jpg",
+    "20261129034004_1.jpg",
+    "20261129034012_1.jpg",
+    "20261129034254_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Contender",
+   "tipos": [
+    "picape",
+    "picapes"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Burton, Rockford Drive (texto do jogo)",
+    "Garagem do Clube Vinewood (GTA+), provável",
+    "garagem (a identificar)",
+    "praça de prédio histórico em Rockford Hills, à noite"
+   ],
+   "prints": [
+    "20261129021826_1.jpg",
+    "20261129162018_1.jpg",
+    "20261129162236_1.jpg",
+    "20261129162253_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Dominator",
+   "tipos": [
+    "carro de arena"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "navegador"
+   ],
+   "prints": [
+    "20261129032713_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Dominator Futuraço",
+   "tipos": [
+    "carro de arena"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129015007_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Dominator GT",
+   "tipos": [
+    "muscle"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "estacionamento sob viaduto (Los Santos)",
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129005426_1.jpg",
+    "20261129014844_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Ellie",
+   "tipos": [
+    "muscle"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+    "Pillbox Hill (texto do jogo), à noite",
+    "praça de prédios de vidro em Pillbox Hill, à noite"
+   ],
+   "prints": [
+    "20261129042133_1.jpg",
+    "20261129161116_1.jpg",
+    "20261129161153_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Peyote Personalizado",
+   "tipos": [
+    "lowrider/clássico conversível"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261128213123_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Police Cruiser",
+   "tipos": [
+    "polícia (viatura)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "avenida arborizada de Los Santos, à noite"
+   ],
+   "prints": [
+    "20261129015647_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Sandking XL",
+   "tipos": [
+    "off-road"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "em frente à Arena Maze Bank"
+   ],
+   "prints": [
+    "20261129012516_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Slamtruck",
+   "tipos": [
+    "caminhão leve (plataforma)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Eclipse Boulevard (texto do jogo), em frente à loja Eight-Ball",
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129021024_1.jpg",
+    "20261129021039_1.jpg"
+   ]
+  },
+  {
+   "nome": "Vapid Speedo Personalizado",
+   "tipos": [
+    "van armada"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Boate (Nightclub), provável"
+   ],
+   "prints": [
+    "20261129020702_1.jpg"
+   ]
+  },
+  {
+   "nome": "Western Daemon",
+   "tipos": [
+    "moto (chopper)"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "Clubhouse de MC (provável)"
+   ],
+   "prints": [
+    "20261129021435_1.jpg"
+   ]
+  },
+  {
+   "nome": "Western Reever",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Escritório (CEO)",
+    "navegador"
+   ],
+   "prints": [
+    "20261129020323_1.jpg",
+    "20261129032408_1.jpg"
+   ]
+  },
+  {
+   "nome": "Zirconium Journey II",
+   "tipos": [
+    "motorhome/van",
+    "vans"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022041_1.jpg",
+    "20261129022051_1.jpg"
+   ]
+  },
+  {
+   "nome": "buggy de chassi aberto, vermelho (a identificar)",
+   "tipos": [
+    "buggy/off-road"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "estacionamento ao lado de um muro, à noite"
+   ],
+   "prints": [
+    "20261129033246_1.jpg"
+   ]
+  },
+  {
+   "nome": "carro com pintura HAO Special Works (a identificar)",
+   "tipos": [
+    "esportivo/tuner"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129021918_1.jpg"
+   ]
+  },
+  {
+   "nome": "conversível vermelho (a identificar)",
+   "tipos": [
+    "esportivo conversível"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "avenida arborizada de Los Santos"
+   ],
+   "prints": [
+    "20261129160012_1.jpg"
+   ]
+  },
+  {
+   "nome": "cupê prata (a identificar)",
+   "tipos": [
+    "esportivo"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "avenida do centro de Los Santos",
+    "rua do centro de Los Santos"
+   ],
+   "prints": [
+    "20261129020114_1.jpg",
+    "20261129020125_1.jpg"
+   ]
+  },
+  {
+   "nome": "drone (habilidade Choque)",
+   "tipos": [
+    "drone"
+   ],
+   "identificacao": "provável",
+   "onde": [
+    "escritório com centro de controle"
+   ],
+   "prints": [
+    "20261126114938_1.jpg"
+   ]
+  },
+  {
+   "nome": "hatch/SUV pequeno camuflado (a identificar)",
+   "tipos": [
+    "compacto/SUV"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022124_1.jpg"
+   ]
+  },
+  {
+   "nome": "iate Aquarius",
+   "tipos": [
+    "iate"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "Iate (modelo Aquarius)"
+   ],
+   "prints": [
+    "20261130002239_1.jpg"
+   ]
+  },
+  {
+   "nome": "moto naked vermelha (a identificar)",
+   "tipos": [
+    "moto"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "garagem (a identificar)"
+   ],
+   "prints": [
+    "20261129021014_1.jpg"
+   ]
+  },
+  {
+   "nome": "muscle roxo com \"33\" (a identificar)",
+   "tipos": [
+    "muscle"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "Oficina (Auto Shop, provável)"
+   ],
+   "prints": [
+    "20261128143824_1.jpg"
+   ]
+  },
+  {
+   "nome": "picape azul de cabine simples (a identificar)",
+   "tipos": [
+    "picape"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022443_1.jpg"
+   ]
+  },
+  {
+   "nome": "picape prata e rosa (a identificar)",
+   "tipos": [
+    "picape"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "concessionária (loja)"
+   ],
+   "prints": [
+    "20261129020009_1.jpg"
+   ]
+  },
+  {
+   "nome": "picape preta de 6 rodas com torreta (a identificar)",
+   "tipos": [
+    "picape armada"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "Diamond Casino & Resort"
+   ],
+   "prints": [
+    "20261129163408_1.jpg"
+   ]
+  },
+  {
+   "nome": "sedã dos anos 80 (a identificar)",
+   "tipos": [
+    "sedã"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "avenida de Los Santos, à noite"
+   ],
+   "prints": [
+    "20261129015716_1.jpg"
+   ]
+  },
+  {
+   "nome": "sedã escuro (a identificar)",
+   "tipos": [
+    "sedã"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "avenida de Los Santos, à noite",
+    "rua comercial de Los Santos"
+   ],
+   "prints": [
+    "20261129015726_1.jpg",
+    "20261129020204_1.jpg"
+   ]
+  },
+  {
+   "nome": "sedã quadrado dos anos 80, verde-água (a identificar)",
+   "tipos": [
+    "sedã"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "avenida de Los Santos"
+   ],
+   "prints": [
+    "20261129020214_1.jpg"
+   ]
+  },
+  {
+   "nome": "sedã verde-acinzentado (a identificar)",
+   "tipos": [
+    "sedã"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "concessionária (loja)"
+   ],
+   "prints": [
+    "20261129020003_1.jpg"
+   ]
+  },
+  {
+   "nome": "van cinza com bagageiro (a identificar)",
+   "tipos": [
+    "van"
+   ],
+   "identificacao": "a identificar",
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ],
+   "prints": [
+    "20261129022436_1.jpg"
+   ]
+  },
+  {
+   "nome": "Överflöd Entity MT",
+   "tipos": [
+    "supercarro"
+   ],
+   "identificacao": "confirmado",
+   "onde": [
+    "garagem (a identificar)",
+    "navegador"
+   ],
+   "prints": [
+    "20261129014826_1.jpg",
+    "20261129032623_1.jpg"
+   ]
+  }
+ ],
+ "prints": [
+  {
+   "arquivo": "20261126113934_1.jpg",
+   "cena": "jogador na varanda de uma casa",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "Vinewood Hills (texto do jogo)",
+   "propriedade": "residência nas colinas (provável Mansão)",
+   "obs": "aviso \"ofereceu contratar amigos como Associados\" (CEO/VIP); HUD com nome, rank e dinheiro",
+   "copias": []
+  },
+  {
+   "arquivo": "20261126114938_1.jpg",
+   "cena": "missão: drone com \"Choque\" num escritório",
+   "veiculo": "drone (habilidade Choque)",
+   "tipo": "drone",
+   "lugar": "escritório com centro de controle",
+   "propriedade": "-",
+   "obs": "legenda: \"garantir que o código não mude antes de invadir o Kortz Center\"; código de acesso 57-52-75",
+   "copias": []
+  },
+  {
+   "arquivo": "20261127174847_1.jpg",
+   "cena": "quadro de planejamento do Golpe do Cassino",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "porão de planejamento",
+   "propriedade": "Fliperama (Arcade)",
+   "obs": "custo de preparação $25.000; ganhos potenciais $1.450.500; 4 jogadores",
+   "copias": []
+  },
+  {
+   "arquivo": "20261127181833_1.jpg",
+   "cena": "menu de pausa (lista de jogadores)",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "rua de Los Santos (fundo)",
+   "propriedade": "-",
+   "obs": "crew 141 Task Force OPS; rank 2506; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261127181928_1.jpg",
+   "cena": "menu de pausa (lista de jogadores)",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "rua de Los Santos (fundo)",
+   "propriedade": "-",
+   "obs": "igual à anterior, outra sessão",
+   "copias": []
+  },
+  {
+   "arquivo": "20261127194625_1.jpg",
+   "cena": "evento \"Destruição em Massa (Dano Causado)\"",
+   "veiculo": "tanque Rhino (provável)",
+   "tipo": "militar (tanque)",
+   "lugar": "centro de Los Santos",
+   "propriedade": "-",
+   "obs": "placar com 6 jogadores; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261127214555_1.jpg",
+   "cena": "lobby O Golpe do Cassino - Trapaça",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "tela de lobby",
+   "propriedade": "Fliperama (Arcade)",
+   "obs": "4 jogadores; contato Lester",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128014243_1.jpg",
+   "cena": "Golpe do Cassino (Trapaça) em andamento",
+   "veiculo": "Declasse Burrito Bugstars (texto do jogo)",
+   "tipo": "van",
+   "lugar": "West Vinewood, Eclipse Boulevard (texto do jogo)",
+   "propriedade": "-",
+   "obs": "disfarce de dedetizador",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128014358_1.jpg",
+   "cena": "tela final do golpe",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "-",
+   "propriedade": "-",
+   "obs": "ganhos potenciais $4.711.930; ranking Platina/Ouro/Prata/Bronze",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128142329_1.jpg",
+   "cena": "carro na estrada",
+   "veiculo": "Annis Elegy Retrô Personalizado",
+   "tipo": "esportivo",
+   "lugar": "estrada no interior (Blaine County)",
+   "propriedade": "-",
+   "obs": "= 45.jpg; pintura branca/azul",
+   "copias": [
+    "45.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261128143824_1.jpg",
+   "cena": "carro numa oficina à noite",
+   "veiculo": "muscle roxo com \"33\" (a identificar)",
+   "tipo": "muscle",
+   "lugar": "pátio com placa \"Auto Repairs\"",
+   "propriedade": "Oficina (Auto Shop, provável)",
+   "obs": "mensagem de spam de outro jogador no celular",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128150101_1.jpg",
+   "cena": "lobby O Golpe do Cassino - Ofensiva",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "tela de lobby",
+   "propriedade": "Fliperama (Arcade)",
+   "obs": "4 jogadores",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128193245_1.jpg",
+   "cena": "Golpe do Cassino (Furtiva) em andamento",
+   "veiculo": "Declasse Rancher XL (texto do jogo)",
+   "tipo": "off-road",
+   "lugar": "La Mesa, San Andreas Avenue (texto do jogo)",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128202236_1.jpg",
+   "cena": "lobby O Golpe do Cassino - Furtiva",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "tela de lobby",
+   "propriedade": "Fliperama (Arcade)",
+   "obs": "4 jogadores",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128213101_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Enus Paragon R (Blindado) (texto do jogo)",
+   "tipo": "esportivo blindado",
+   "lugar": "garagem de concreto com rampas",
+   "propriedade": "garagem (a identificar)",
+   "obs": "Nightshark ao fundo; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128213123_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Vapid Peyote Personalizado (texto do jogo)",
+   "tipo": "lowrider/clássico conversível",
+   "lugar": "garagem de concreto com porta de enrolar",
+   "propriedade": "garagem (a identificar)",
+   "obs": "pintura de chamas; Dominator Futuraço ao lado; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261128214008_1.jpg",
+   "cena": "moto parada na rua ao pôr do sol",
+   "veiculo": "Principe Diabolus Personalizada",
+   "tipo": "moto",
+   "lugar": "Vinewood, em frente ao Diamond Casino & Resort",
+   "propriedade": "-",
+   "obs": "= 44.jpg",
+   "copias": [
+    "44.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129005426_1.jpg",
+   "cena": "carro à noite num estacionamento",
+   "veiculo": "Vapid Dominator GT",
+   "tipo": "muscle",
+   "lugar": "estacionamento sob viaduto (Los Santos)",
+   "propriedade": "-",
+   "obs": "= 43.jpg; neon roxo, emblema da 141",
+   "copias": [
+    "43.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129012439_1.jpg",
+   "cena": "moto de arena na rua",
+   "veiculo": "Deathbike (Arena War)",
+   "tipo": "moto de arena",
+   "lugar": "em frente à Arena Maze Bank",
+   "propriedade": "-",
+   "obs": "= 42.jpg; dica \"ativar nitro / saltar\"",
+   "copias": [
+    "42.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129012516_1.jpg",
+   "cena": "picape na rua",
+   "veiculo": "Vapid Sandking XL",
+   "tipo": "off-road",
+   "lugar": "em frente à Arena Maze Bank",
+   "propriedade": "-",
+   "obs": "= 41.jpg; preta e vermelha, emblema da 141",
+   "copias": [
+    "41.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129012548_1.jpg",
+   "cena": "carro na rua",
+   "veiculo": "Declasse Sabre Turbo (texto do jogo)",
+   "tipo": "muscle",
+   "lugar": "rua de Los Santos (região de Strawberry/La Puerta)",
+   "propriedade": "-",
+   "obs": "= 40.jpg",
+   "copias": [
+    "40.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129012949_1.jpg",
+   "cena": "caça em voo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar (caça VTOL)",
+   "lugar": "sobre o porto de Los Santos",
+   "propriedade": "-",
+   "obs": "= 39.jpg",
+   "copias": [
+    "39.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013011_1.jpg",
+   "cena": "caça em voo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar (caça VTOL)",
+   "lugar": "sobre a área da Arena Maze Bank / porto (texto do jogo)",
+   "propriedade": "-",
+   "obs": "= 38.jpg",
+   "copias": [
+    "38.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013202_1.jpg",
+   "cena": "avião estacionado",
+   "veiculo": "Titan",
+   "tipo": "avião de carga",
+   "lugar": "interior de hangar",
+   "propriedade": "Hangar",
+   "obs": "= 37.jpg; camuflagem cinza",
+   "copias": [
+    "37.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013211_1.jpg",
+   "cena": "caça estacionado",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "interior de hangar (\"Rescue Area\")",
+   "propriedade": "Hangar",
+   "obs": "= 36.jpg",
+   "copias": [
+    "36.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013222_1.jpg",
+   "cena": "helicóptero estacionado",
+   "veiculo": "FH-1 Hunter",
+   "tipo": "helicóptero de ataque",
+   "lugar": "interior de hangar",
+   "propriedade": "Hangar",
+   "obs": "= 35.jpg",
+   "copias": [
+    "35.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013236_1.jpg",
+   "cena": "avião estacionado",
+   "veiculo": "B-11 Strikeforce",
+   "tipo": "avião de ataque",
+   "lugar": "interior de hangar",
+   "propriedade": "Hangar",
+   "obs": "= 34.jpg",
+   "copias": [
+    "34.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013321_1.jpg",
+   "cena": "helicóptero na pista",
+   "veiculo": "Cargobob (provável)",
+   "tipo": "helicóptero de carga",
+   "lugar": "pista de base aérea (Fort Zancudo, provável)",
+   "propriedade": "-",
+   "obs": "= 33.jpg; branco",
+   "copias": [
+    "33.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013533_1.jpg",
+   "cena": "caça na pista",
+   "veiculo": "P-996 LAZER",
+   "tipo": "avião militar (caça)",
+   "lugar": "Fort Zancudo (torre e cercas)",
+   "propriedade": "-",
+   "obs": "= 32.jpg",
+   "copias": [
+    "32.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013839_1.jpg",
+   "cena": "caminhão no terreno",
+   "veiculo": "Centro de Operações Móvel (MOC)",
+   "tipo": "caminhão/base móvel",
+   "lugar": "terreno de terra perto da rodovia (Blaine County)",
+   "propriedade": "Bunker (o MOC é guardado no Bunker)",
+   "obs": "= 31.jpg",
+   "copias": [
+    "31.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129013956_1.jpg",
+   "cena": "avião pousado na terra",
+   "veiculo": "Avenger",
+   "tipo": "avião VTOL/base aérea móvel",
+   "lugar": "perto de Fort Zancudo (torre ao fundo)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 30.jpg",
+   "copias": [
+    "30.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014202_1.jpg",
+   "cena": "avião saindo do silo",
+   "veiculo": "Avenger",
+   "tipo": "avião VTOL/base aérea móvel",
+   "lugar": "silo da Instalação",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 01.jpg",
+   "copias": [
+    "01.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014231_1.jpg",
+   "cena": "mochila a jato num pedestal",
+   "veiculo": "Mammoth Thruster (jetpack)",
+   "tipo": "jetpack",
+   "lugar": "interior da Instalação",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 29.jpg; dados da conta (README: não publicar)",
+   "copias": [
+    "29.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129040236_1.jpg",
+   "cena": "moto voadora parada num pátio",
+   "veiculo": "Pegassi Oppressor Mk II",
+   "tipo": "moto voadora",
+   "lugar": "pátio de casa moderna (bolas de pedra, cerca de madeira)",
+   "propriedade": "residência (mesma das fotos 014729)",
+   "obs": "= 12344.jpg; aviso: \"Omnis foi entregue na sua Garagem da Penthouse\"",
+   "copias": [
+    "12344.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014245_1.jpg",
+   "cena": "veículo estacionado",
+   "veiculo": "TM-02 Khanjali",
+   "tipo": "militar (tanque)",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 28.jpg; camuflagem digital verde",
+   "copias": [
+    "28.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014251_1.jpg",
+   "cena": "veículo estacionado",
+   "veiculo": "HVY Menacer",
+   "tipo": "militar (blindado com metralhadora)",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 27.jpg; camuflagem digital bege",
+   "copias": [
+    "27.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014300_1.jpg",
+   "cena": "carro estacionado",
+   "veiculo": "Karin Kuruma (Blindado)",
+   "tipo": "sedã blindado",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 26.jpg; bege, emblema da 141",
+   "copias": [
+    "26.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014314_1.jpg",
+   "cena": "veículo estacionado",
+   "veiculo": "Chernobog",
+   "tipo": "militar (lança-mísseis)",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 25.jpg; número 28",
+   "copias": [
+    "25.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014321_1.jpg",
+   "cena": "picape estacionada",
+   "veiculo": "HVY Picape Insurgent Personalizada",
+   "tipo": "militar (blindado com torreta)",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 24.jpg; verde, emblema da 141",
+   "copias": [
+    "24.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014328_1.jpg",
+   "cena": "veículo estacionado",
+   "veiculo": "HVY Nightshark",
+   "tipo": "SUV blindado",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 23.jpg; bege",
+   "copias": [
+    "23.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014335_1.jpg",
+   "cena": "carro estacionado",
+   "veiculo": "Declasse Tampa Armado",
+   "tipo": "muscle armado",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 22.jpg",
+   "copias": [
+    "22.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014345_1.jpg",
+   "cena": "caminhão estacionado",
+   "veiculo": "Brute Brickade",
+   "tipo": "caminhão blindado",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "= 21.jpg; camuflagem bege",
+   "copias": [
+    "21.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014729_1.jpg",
+   "cena": "moto à noite num pátio",
+   "veiculo": "Principe Diabolus",
+   "tipo": "moto",
+   "lugar": "pátio de casa moderna (bolas de pedra, cerca de madeira)",
+   "propriedade": "residência (mesma de 040236)",
+   "obs": "= 20.jpg",
+   "copias": [
+    "20.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014746_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Imponte Duke O'Death",
+   "tipo": "muscle blindado",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 19.jpg; logo \"Imponte\" na grade",
+   "copias": [
+    "19.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014757_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Pegassi Tempesta",
+   "tipo": "supercarro",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 18.jpg; vermelho",
+   "copias": [
+    "18.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014802_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Bravado Gauntlet Hellfire",
+   "tipo": "muscle",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 17.jpg; vermelho com faixas pretas e para-choque de impulsão",
+   "copias": [
+    "17.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014810_1.jpg",
+   "cena": "carros na garagem",
+   "veiculo": "Bravado Gauntlet Hellfire (cinza, à direita)",
+   "tipo": "muscle",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 16.jpg; Gauntlet Hellfire vermelho com emblema da 141 à esquerda",
+   "copias": [
+    "16.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014819_1.jpg",
+   "cena": "SUV na garagem",
+   "veiculo": "Mammoth Patriot Mil-Spec",
+   "tipo": "SUV blindado",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 15.jpg; verde-oliva, pneus All Terrain",
+   "copias": [
+    "15.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014826_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Överflöd Entity MT",
+   "tipo": "supercarro",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 14.jpg; branco com faixas pretas",
+   "copias": [
+    "14.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014835_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Pegassi Ignus",
+   "tipo": "supercarro",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 13.jpg; preto e amarelo",
+   "copias": [
+    "13.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014844_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Vapid Dominator GT",
+   "tipo": "muscle",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 12.jpg; preto com emblema da 141 e aerofólio",
+   "copias": [
+    "12.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014850_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Pegassi Zentorno",
+   "tipo": "supercarro",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 11.jpg; preto com detalhes vermelhos",
+   "copias": [
+    "11.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014856_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Bravado Gauntlet Hellfire (provável)",
+   "tipo": "muscle",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 10.jpg; amarelo com faixa preta; Zentorno ao lado",
+   "copias": [
+    "10.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014918_1.jpg",
+   "cena": "SUV na garagem",
+   "veiculo": "HVY Nightshark",
+   "tipo": "SUV blindado",
+   "lugar": "garagem de concreto branco (mesmo prédio, outro andar)",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 09.jpg; preto com torreta; aviso da renda diária no cofre do escritório",
+   "copias": [
+    "09.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014924_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Imponte Deluxo",
+   "tipo": "esportivo clássico (voador)",
+   "lugar": "garagem de concreto branco (mesmo prédio, outro andar)",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 08.jpg; cinza",
+   "copias": [
+    "08.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014932_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Principe Diabolus Personalizada (texto do jogo)",
+   "tipo": "moto",
+   "lugar": "garagem de concreto branco (mesmo prédio, outro andar)",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 07.jpg; dados da conta (README: não publicar)",
+   "copias": [
+    "07.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129014953_1.jpg",
+   "cena": "moto na garagem",
+   "veiculo": "Principe Diabolus Personalizada",
+   "tipo": "moto",
+   "lugar": "garagem de concreto branco (mesmo prédio, outro andar)",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 06.jpg; pintura de chamas vermelhas",
+   "copias": [
+    "06.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129015007_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Vapid Dominator Futuraço",
+   "tipo": "carro de arena",
+   "lugar": "garagem de concreto branco (mesmo prédio, outro andar)",
+   "propriedade": "garagem (a identificar)",
+   "obs": "= 05.jpg; vermelho e preto",
+   "copias": [
+    "05.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129015026_1.jpg",
+   "cena": "carro em exposição",
+   "veiculo": "Annis Elegy Retrô Personalizado",
+   "tipo": "esportivo",
+   "lugar": "sala de exposição com paredes de madeira e escritório de vidro",
+   "propriedade": "showroom/garagem de exposição (a identificar)",
+   "obs": "= 04.jpg; dados da conta (README: não publicar)",
+   "copias": [
+    "04.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129015038_1.jpg",
+   "cena": "carro em exposição",
+   "veiculo": "Annis Elegy Retrô Personalizado",
+   "tipo": "esportivo",
+   "lugar": "sala de exposição com paredes de madeira e escritório de vidro",
+   "propriedade": "showroom/garagem de exposição (a identificar)",
+   "obs": "= 03.jpg; quadro da 141 na parede",
+   "copias": [
+    "03.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129015107_1.jpg",
+   "cena": "helicóptero no heliponto à noite",
+   "veiculo": "Buckingham Volatus",
+   "tipo": "helicóptero",
+   "lugar": "heliponto de casa nas colinas (luzes da cidade ao fundo)",
+   "propriedade": "residência/heliponto (provável Mansão)",
+   "obs": "= 02.jpg; azul e preto",
+   "copias": [
+    "02.jpg"
+   ]
+  },
+  {
+   "arquivo": "20261129015355_1.jpg",
+   "cena": "caminhão à noite",
+   "veiculo": "Benefactor Terrorbyte (texto do jogo)",
+   "tipo": "caminhão/centro de comando",
+   "lugar": "estrada de terra nas colinas de Vinewood, à noite",
+   "propriedade": "Boate (o Terrorbyte fica na Boate)",
+   "obs": "dica \"entrar no Centro Nervoso / scanner de jogador\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129015411_1.jpg",
+   "cena": "carros numa entrada de casa à noite",
+   "veiculo": "Vapid Bullet (vermelho)",
+   "tipo": "supercarro",
+   "lugar": "entrada de casa em estilo espanhol, nas colinas",
+   "propriedade": "residência (a identificar)",
+   "obs": "Blista laranja ao fundo",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129015417_1.jpg",
+   "cena": "carro na frente de uma casa",
+   "veiculo": "Dinka Blista",
+   "tipo": "compacto",
+   "lugar": "frente de casa em estilo espanhol com garagem",
+   "propriedade": "residência (a identificar)",
+   "obs": "laranja",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129015531_1.jpg",
+   "cena": "roda de armas, rua à noite",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "calçada residencial de Los Santos, à noite",
+   "propriedade": "-",
+   "obs": "aviso de \"Estado mental\" alto; 2 estrelas de procurado",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129015647_1.jpg",
+   "cena": "viatura parada na rua à noite",
+   "veiculo": "Vapid Police Cruiser",
+   "tipo": "polícia (viatura)",
+   "lugar": "avenida arborizada de Los Santos, à noite",
+   "propriedade": "-",
+   "obs": "3 estrelas de procurado",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129015716_1.jpg",
+   "cena": "sedã antigo na rua à noite",
+   "veiculo": "sedã dos anos 80 (a identificar)",
+   "tipo": "sedã",
+   "lugar": "avenida de Los Santos, à noite",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129015726_1.jpg",
+   "cena": "sedã na rua à noite",
+   "veiculo": "sedã escuro (a identificar)",
+   "tipo": "sedã",
+   "lugar": "avenida de Los Santos, à noite",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129015931_1.jpg",
+   "cena": "cupê na rua",
+   "veiculo": "Ocelot F620",
+   "tipo": "cupê",
+   "lugar": "cruzamento com \"STOP\" pintado (Los Santos)",
+   "propriedade": "-",
+   "obs": "prata",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020003_1.jpg",
+   "cena": "carro exposto na vitrine",
+   "veiculo": "sedã verde-acinzentado (a identificar)",
+   "tipo": "sedã",
+   "lugar": "vitrine da Luxury Autos (Rockford Hills)",
+   "propriedade": "concessionária (loja)",
+   "obs": "marcas na vitrine: Pfister, Enus, Pegassi, Buckingham",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020009_1.jpg",
+   "cena": "picape exposta na vitrine",
+   "veiculo": "picape prata e rosa (a identificar)",
+   "tipo": "picape",
+   "lugar": "vitrine da Luxury Autos (Rockford Hills)",
+   "propriedade": "concessionária (loja)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020102_1.jpg",
+   "cena": "cupê na rua",
+   "veiculo": "Dewbauchee Rapid GT",
+   "tipo": "esportivo",
+   "lugar": "avenida do centro de Los Santos (Pillbox Hill)",
+   "propriedade": "-",
+   "obs": "vermelho",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020114_1.jpg",
+   "cena": "cupê ao lado de um caminhão",
+   "veiculo": "cupê prata (a identificar)",
+   "tipo": "esportivo",
+   "lugar": "rua do centro de Los Santos",
+   "propriedade": "-",
+   "obs": "caminhão \"Good Aids Pharmacy\" ao lado",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020125_1.jpg",
+   "cena": "cupê de traseira",
+   "veiculo": "cupê prata (a identificar)",
+   "tipo": "esportivo",
+   "lugar": "avenida do centro de Los Santos",
+   "propriedade": "-",
+   "obs": "SUV Cavalcade ao lado",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020137_1.jpg",
+   "cena": "SUV na rua",
+   "veiculo": "Albany Cavalcade (2ª geração)",
+   "tipo": "SUV",
+   "lugar": "rua do centro de Los Santos",
+   "propriedade": "-",
+   "obs": "prata",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020148_1.jpg",
+   "cena": "caminhão baú na rua",
+   "veiculo": "Maibatsu Mule",
+   "tipo": "caminhão leve",
+   "lugar": "avenida do centro de Los Santos",
+   "propriedade": "-",
+   "obs": "dados da conta na tela",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020204_1.jpg",
+   "cena": "sedã estacionado na calçada",
+   "veiculo": "sedã escuro (a identificar)",
+   "tipo": "sedã",
+   "lugar": "rua comercial de Los Santos",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020214_1.jpg",
+   "cena": "sedã antigo na rua",
+   "veiculo": "sedã quadrado dos anos 80, verde-água (a identificar)",
+   "tipo": "sedã",
+   "lugar": "avenida de Los Santos",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020251_1.jpg",
+   "cena": "SUV na garagem",
+   "veiculo": "Enus Jubilee (provável)",
+   "tipo": "SUV de luxo",
+   "lugar": "garagem do escritório (piso de grade metálica; placas 'Reserved Parking For Visitors/Staff')",
+   "propriedade": "Escritório (CEO)",
+   "obs": "carro laranja ao lado",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020323_1.jpg",
+   "cena": "moto na garagem",
+   "veiculo": "Western Reever (texto do jogo)",
+   "tipo": "moto",
+   "lugar": "garagem do escritório (piso de grade metálica; placas 'Reserved Parking For Visitors/Staff')",
+   "propriedade": "Escritório (CEO)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020336_1.jpg",
+   "cena": "helicóptero sobre o heliponto",
+   "veiculo": "Maibatsu Frogger",
+   "tipo": "helicóptero",
+   "lugar": "heliponto no topo de um arranha-céu do centro",
+   "propriedade": "Escritório (heliponto do prédio)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020353_1.jpg",
+   "cena": "helicóptero em voo",
+   "veiculo": "Maibatsu Frogger",
+   "tipo": "helicóptero",
+   "lugar": "sobre o centro de Los Santos",
+   "propriedade": "-",
+   "obs": "verde e preto",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020702_1.jpg",
+   "cena": "van na garagem",
+   "veiculo": "Vapid Speedo Personalizado",
+   "tipo": "van armada",
+   "lugar": "garagem subterrânea com nível 'B1' na parede",
+   "propriedade": "Boate (Nightclub), provável",
+   "obs": "camuflagem bege",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020708_1.jpg",
+   "cena": "caminhão na garagem",
+   "veiculo": "Maibatsu Mule Personalizado",
+   "tipo": "caminhão blindado",
+   "lugar": "garagem subterrânea com nível 'B1' na parede",
+   "propriedade": "Boate (Nightclub), provável",
+   "obs": "preto",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020735_1.jpg",
+   "cena": "caminhão na rua",
+   "veiculo": "Maibatsu Mule Personalizado",
+   "tipo": "caminhão blindado",
+   "lugar": "rua de Strawberry/Davis com o centro ao fundo",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129020956_1.jpg",
+   "cena": "picape antiga na garagem",
+   "veiculo": "Declasse Rancher XL",
+   "tipo": "off-road",
+   "lugar": "garagem subterrânea escura com luminárias de tubo em tripé",
+   "propriedade": "garagem (a identificar)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021014_1.jpg",
+   "cena": "moto na garagem",
+   "veiculo": "moto naked vermelha (a identificar)",
+   "tipo": "moto",
+   "lugar": "garagem subterrânea escura com luminárias de tubo em tripé",
+   "propriedade": "garagem (a identificar)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021024_1.jpg",
+   "cena": "guincho-plataforma na garagem",
+   "veiculo": "Vapid Slamtruck",
+   "tipo": "caminhão leve (plataforma)",
+   "lugar": "garagem subterrânea escura com luminárias de tubo em tripé",
+   "propriedade": "garagem (a identificar)",
+   "obs": "escrito \"Mufflers · Tune ups · Tires\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021039_1.jpg",
+   "cena": "guincho-plataforma na rua",
+   "veiculo": "Vapid Slamtruck",
+   "tipo": "caminhão leve (plataforma)",
+   "lugar": "Eclipse Boulevard (texto do jogo), em frente à loja Eight-Ball",
+   "propriedade": "-",
+   "obs": "azul e branco",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021154_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Imponte Phoenix (texto do jogo)",
+   "tipo": "muscle",
+   "lugar": "garagem de paredes brancas com prateleiras, armários e pneus",
+   "propriedade": "garagem de apartamento (a identificar)",
+   "obs": "bege com faixas pretas e emblema da 141",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021200_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Declasse Sabre Turbo",
+   "tipo": "muscle",
+   "lugar": "garagem de paredes brancas com prateleiras, armários e pneus",
+   "propriedade": "garagem de apartamento (a identificar)",
+   "obs": "azul e verde, motor exposto",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021421_1.jpg",
+   "cena": "triciclo na oficina",
+   "veiculo": "Nagasaki Chimera",
+   "tipo": "triciclo",
+   "lugar": "oficina com pneus, peças e piso com faixas vermelhas",
+   "propriedade": "Clubhouse de MC (provável)",
+   "obs": "dica \"modificar o veículo de cliente / comprar o veículo\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021430_1.jpg",
+   "cena": "moto na oficina",
+   "veiculo": "Pegassi Vortex (texto do jogo)",
+   "tipo": "moto",
+   "lugar": "oficina com pneus, peças e piso com faixas vermelhas",
+   "propriedade": "Clubhouse de MC (provável)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021435_1.jpg",
+   "cena": "moto na oficina",
+   "veiculo": "Western Daemon",
+   "tipo": "moto (chopper)",
+   "lugar": "oficina com pneus, peças e piso com faixas vermelhas",
+   "propriedade": "Clubhouse de MC (provável)",
+   "obs": "laranja",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021617_1.jpg",
+   "cena": "moto na rua",
+   "veiculo": "Pegassi Ruffian (texto do jogo)",
+   "tipo": "moto",
+   "lugar": "rua de Vinewood/Downtown Vinewood",
+   "propriedade": "-",
+   "obs": "vermelha",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021645_1.jpg",
+   "cena": "moto na rua",
+   "veiculo": "Pegassi Ruffian",
+   "tipo": "moto",
+   "lugar": "Peaceful Street (texto do jogo)",
+   "propriedade": "-",
+   "obs": "van Bison azul ao fundo",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021800_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Pegassi Tempesta",
+   "tipo": "supercarro",
+   "lugar": "garagem de concreto com textura de madeira e letras grandes na parede",
+   "propriedade": "garagem (a identificar)",
+   "obs": "amarelo e preto; dica \"para sair da garagem\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021808_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Grotti Furia",
+   "tipo": "supercarro",
+   "lugar": "garagem de concreto com textura de madeira e letras grandes na parede",
+   "propriedade": "garagem (a identificar)",
+   "obs": "amarelo; convite do Martin para \"Sumô (Remix)\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021826_1.jpg",
+   "cena": "picape na garagem",
+   "veiculo": "Vapid Contender",
+   "tipo": "picape",
+   "lugar": "garagem de concreto com textura de madeira e letras grandes na parede",
+   "propriedade": "garagem (a identificar)",
+   "obs": "preta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021836_1.jpg",
+   "cena": "picape na garagem",
+   "veiculo": "Karin Everon",
+   "tipo": "picape off-road",
+   "lugar": "garagem de concreto com textura de madeira e letras grandes na parede",
+   "propriedade": "garagem (a identificar)",
+   "obs": "preta com chamas verdes",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021848_1.jpg",
+   "cena": "picape armada na garagem",
+   "veiculo": "Vapid Caracara (blindada)",
+   "tipo": "picape armada",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "enferrujada, com metralhadora",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129021918_1.jpg",
+   "cena": "carro de corrida na garagem (setor 1C)",
+   "veiculo": "carro com pintura HAO Special Works (a identificar)",
+   "tipo": "esportivo/tuner",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "candidatos pela lista da garagem: Castigator ou Firebolt ASP",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022004_1.jpg",
+   "cena": "carro na garagem (setor 2A)",
+   "veiculo": "Truffade Nero Personalizado",
+   "tipo": "supercarro",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "vermelho e branco, aerofólio",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022021_1.jpg",
+   "cena": "buggy na garagem",
+   "veiculo": "BF Dune FAV (Dune de Combate)",
+   "tipo": "buggy armado",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "camuflagem amarela",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022041_1.jpg",
+   "cena": "vans na garagem (setor 2C)",
+   "veiculo": "Bravado Youga Personalizado (preto) e Zirconium Journey II (laranja)",
+   "tipo": "vans",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "Journey II com pintura \"Love/Peace\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022051_1.jpg",
+   "cena": "trailer na garagem (setor 2C)",
+   "veiculo": "Zirconium Journey II",
+   "tipo": "motorhome/van",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "laranja com flores; Paragon R ao fundo",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022101_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Enus Paragon R",
+   "tipo": "esportivo",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "prata com verde",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022108_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Enus Stafford",
+   "tipo": "sedã de luxo clássico",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "roxo e prata",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022117_1.jpg",
+   "cena": "van na garagem",
+   "veiculo": "Brute Pony (pintura Smoke on the Water)",
+   "tipo": "van",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022124_1.jpg",
+   "cena": "carro na garagem (setor 2C)",
+   "veiculo": "hatch/SUV pequeno camuflado (a identificar)",
+   "tipo": "compacto/SUV",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "candidatos: Castigator ou Firebolt ASP",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022405_1.jpg",
+   "cena": "carros na garagem (setor 3C)",
+   "veiculo": "Enus Windsor Drop (dourado) e Penumbra (branco)",
+   "tipo": "conversível de luxo / esportivo",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022409_1.jpg",
+   "cena": "carros na garagem (setor 3C)",
+   "veiculo": "Enus Windsor Drop e Maibatsu Penumbra",
+   "tipo": "conversível de luxo / esportivo",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "quase igual à anterior",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022430_1.jpg",
+   "cena": "carro na garagem (setor 3C)",
+   "veiculo": "Maibatsu Penumbra",
+   "tipo": "esportivo",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "branco; van cinza ao fundo",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022436_1.jpg",
+   "cena": "van na garagem",
+   "veiculo": "van cinza com bagageiro (a identificar)",
+   "tipo": "van",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "candidato: Speedo Personalizado (está na lista da garagem)",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129022443_1.jpg",
+   "cena": "picape na garagem",
+   "veiculo": "picape azul de cabine simples (a identificar)",
+   "tipo": "picape",
+   "lugar": "garagem de vários andares, concreto com textura de madeira, setores pintados na parede (1C, 2A, 2C, 3C)",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024502_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo' (mover veículo entre vagas), à noite numa estrada de terra nas colinas",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "lista (20/20): Firebolt ASP, Speedo Personalizado, Penumbra, Windsor Drop",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024506_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo' (mover veículo entre vagas), à noite numa estrada de terra nas colinas",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "lista (20/20): Castigator, Pony, Stafford, Paragon R, Journey II, Youga Personalizado",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024507_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo' (mover veículo entre vagas), à noite numa estrada de terra nas colinas",
+   "propriedade": "garagem de vários andares (provável Eclipse Boulevard Garage)",
+   "obs": "lista (1/20): Nero pers., Dune de Combate",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024510_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista (1/20): Furia, Tempesta, Caracara (blindado), Barrage",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024511_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista (20/20): Everon, Contender, Turismo Classic, Oppressor Mk II, Kuruma (Blindado), Deluxo",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024515_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista: Oppressor Mk II (3 vezes), Vortex, Daemon",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024518_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista: Winky",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024523_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista (1/20): Dominator, Zentorno, Dominator GTX, Ignus Armado, Duke O'Death, Reaper, Gauntlet Hellfire, Dominator GT, Patriot Militar, Entity MT",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024524_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista (20/20): Vigero ZX, Elegy Retro pers., Dominator Futuraço, Picape Insurgent Custom, Deluxo, Oppressor Mk II, Diabolus Personalizada",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024533_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista (1/20): Deluxo, Phoenix",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024536_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista: Deluxo, Phoenix, Sabre Turbo",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024538_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista: Deluxo, Diabolus, Slamtruck",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024542_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista: Glendale, Deathbike Futuraço, Guardian, Dominator",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024547_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "garagens do jogador (menu)",
+   "obs": "lista: Peyote personalizado Conv., Paragon R (Blindado)",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024550_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "Instalação (lista de 11 vagas)",
+   "obs": "lista (1/11): Barrage, Nightshark, Tampa Armado, Kuruma (Blindado), Menacer, Veículo antitumulto, Chernobog, TM-02 Khanjali",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024551_1.jpg",
+   "cena": "menu da garagem",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "menu 'Selecionar veículo', à noite numa estrada de terra nas colinas",
+   "propriedade": "Instalação (lista de 11 vagas)",
+   "obs": "lista (11/11): mesma lista + Thruster",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024948_1.jpg",
+   "cena": "carro na garagem coberta de uma casa",
+   "veiculo": "Declasse Vigero ZX",
+   "tipo": "muscle",
+   "lugar": "Vinewood Hills (texto do jogo), garagem coberta de casa moderna",
+   "propriedade": "Mansão (provável: mesma casa das bolas de pedra)",
+   "obs": "amarelo e preto; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129024955_1.jpg",
+   "cena": "carro na garagem coberta de uma casa",
+   "veiculo": "Declasse Vigero ZX (texto do jogo)",
+   "tipo": "muscle",
+   "lugar": "casa moderna em Vinewood Hills",
+   "propriedade": "Mansão (provável)",
+   "obs": "dica \"acessar a oficina de veículos\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129030107_1.jpg",
+   "cena": "carro na rua",
+   "veiculo": "Declasse Vigero ZX",
+   "tipo": "muscle",
+   "lugar": "cidade do interior com caixa d'água e galpão \"Jetsam\" (Blaine County)",
+   "propriedade": "-",
+   "obs": "Procurando Serviço",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129032112_1.jpg",
+   "cena": "site Southern San Andreas Super Autos",
+   "veiculo": "Bravado Gauntlet Hellfire (página da loja)",
+   "tipo": "muscle",
+   "lugar": "navegador do celular/computador",
+   "propriedade": "-",
+   "obs": "texto cita \"Oficinas de Veículos de Mansões (GTA+)\" e \"Garagem do Clube Vinewood\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129032230_1.jpg",
+   "cena": "site Southern San Andreas Super Autos",
+   "veiculo": "Pegassi Vortex (página da loja)",
+   "tipo": "moto",
+   "lugar": "navegador do celular/computador",
+   "propriedade": "-",
+   "obs": "verde",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129032408_1.jpg",
+   "cena": "site Legendary Motorsport",
+   "veiculo": "Western Reever (página da loja)",
+   "tipo": "moto",
+   "lugar": "navegador",
+   "propriedade": "-",
+   "obs": "preço $1.900.000",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129032451_1.jpg",
+   "cena": "site Warstock Cache and Carry",
+   "veiculo": "Titan 250 D (página da loja)",
+   "tipo": "avião de carga armado",
+   "lugar": "navegador",
+   "propriedade": "-",
+   "obs": "preço $3.652.500",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129032623_1.jpg",
+   "cena": "site Legendary Motorsport",
+   "veiculo": "Överflöd Entity MT (página da loja)",
+   "tipo": "supercarro",
+   "lugar": "navegador",
+   "propriedade": "-",
+   "obs": "preço $2.355.000; cita \"Oficinas de Veículos de Mansões (GTA+)\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129032713_1.jpg",
+   "cena": "site Arena War",
+   "veiculo": "Vapid Dominator (página da Arena War, prévia Futuraço)",
+   "tipo": "carro de arena",
+   "lugar": "navegador",
+   "propriedade": "-",
+   "obs": "preço de fábrica $26.250",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129032739_1.jpg",
+   "cena": "site Warstock Cache and Carry",
+   "veiculo": "DH-7 Iron Mule (página da loja)",
+   "tipo": "helicóptero de carga",
+   "lugar": "navegador",
+   "propriedade": "-",
+   "obs": "preço $1.758.750",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033246_1.jpg",
+   "cena": "buggy num estacionamento à noite",
+   "veiculo": "buggy de chassi aberto, vermelho (a identificar)",
+   "tipo": "buggy/off-road",
+   "lugar": "estacionamento ao lado de um muro, à noite",
+   "propriedade": "-",
+   "obs": "candidato: Maxwell Vagrant",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033349_1.jpg",
+   "cena": "cartões de veículos na garagem",
+   "veiculo": "Imponte Phoenix e Vapid Caracara 4x4 (texto do jogo)",
+   "tipo": "muscle / picape off-road",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033351_1.jpg",
+   "cena": "cartões de veículos na garagem",
+   "veiculo": "Imponte Phoenix e Vapid Caracara 4x4 (texto do jogo)",
+   "tipo": "muscle / picape off-road",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033355_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Declasse Sabre Turbo (texto do jogo, \"Sem seguro\")",
+   "tipo": "muscle",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033359_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Nagasaki Stryder (texto do jogo)",
+   "tipo": "triciclo",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033544_1.jpg",
+   "cena": "triciclo na garagem",
+   "veiculo": "Nagasaki Stryder",
+   "tipo": "triciclo",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "preto e vermelho",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033552_1.jpg",
+   "cena": "moto na garagem",
+   "veiculo": "Principe Lectro (texto do jogo)",
+   "tipo": "moto",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033655_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Principe Lectro (texto do jogo)",
+   "tipo": "moto",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033702_1.jpg",
+   "cena": "moto na garagem",
+   "veiculo": "Principe Lectro",
+   "tipo": "moto",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129033709_1.jpg",
+   "cena": "jipe na garagem",
+   "veiculo": "Canis Kamacho (texto do jogo) e cartão Vapid Caracara 4x4",
+   "tipo": "off-road",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "laranja; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129034004_1.jpg",
+   "cena": "picapes na garagem",
+   "veiculo": "Canis Kamacho e Vapid Caracara 4x4",
+   "tipo": "off-road",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "Kamacho preto e vermelho com emblema da 141",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129034012_1.jpg",
+   "cena": "câmera presa no teto",
+   "veiculo": "Vapid Caracara 4x4 (texto do jogo)",
+   "tipo": "picape off-road",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "foto sem enquadramento (câmera atrás de uma escada)",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129034254_1.jpg",
+   "cena": "visão geral da garagem",
+   "veiculo": "Imponte Phoenix, Vapid Caracara 4x4, Canis Kamacho e um esportivo laranja",
+   "tipo": "vários",
+   "lugar": "garagem de paredes brancas com prateleiras de pneus e banners Atomic e Grease Nation",
+   "propriedade": "garagem pessoal (a identificar; sessão 'Convite')",
+   "obs": "dica \"modificar o seu veículo\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129042128_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Obey Omnis (texto do jogo)",
+   "tipo": "carro de rali",
+   "lugar": "estacionamento subterrâneo com pilares amarelos",
+   "propriedade": "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+   "obs": "vermelho com pintura de rali; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129042133_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Vapid Ellie (texto do jogo)",
+   "tipo": "muscle",
+   "lugar": "estacionamento subterrâneo com pilares amarelos",
+   "propriedade": "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+   "obs": "van Bugstars ao lado; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129042137_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Declasse Burrito Bugstars (texto do jogo)",
+   "tipo": "van",
+   "lugar": "estacionamento subterrâneo com pilares amarelos",
+   "propriedade": "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129042146_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Mammoth Squaddie (texto do jogo)",
+   "tipo": "militar (caminhão de tropa)",
+   "lugar": "estacionamento subterrâneo com pilares amarelos",
+   "propriedade": "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129042152_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Dinka Akuma (texto do jogo)",
+   "tipo": "moto",
+   "lugar": "estacionamento subterrâneo com pilares amarelos",
+   "propriedade": "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129042154_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Shitzu Defiler (texto do jogo)",
+   "tipo": "moto",
+   "lugar": "estacionamento subterrâneo com pilares amarelos",
+   "propriedade": "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129042201_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Karin Kuruma (texto do jogo)",
+   "tipo": "sedã esportivo",
+   "lugar": "estacionamento subterrâneo com pilares amarelos",
+   "propriedade": "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+   "obs": "azul; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129131701_1.jpg",
+   "cena": "lobby O Golpe do Cassino - Furtiva",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "tela de lobby",
+   "propriedade": "Fliperama (Arcade)",
+   "obs": "4 jogadores",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129153144_1.jpg",
+   "cena": "Golpe do Cassino em andamento",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "interior do Diamond Casino (área de segurança)",
+   "propriedade": "-",
+   "obs": "disfarce de segurança; \"vá até um dos leitores de acesso\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129160012_1.jpg",
+   "cena": "conversível na rua",
+   "veiculo": "conversível vermelho (a identificar)",
+   "tipo": "esportivo conversível",
+   "lugar": "avenida arborizada de Los Santos",
+   "propriedade": "-",
+   "obs": "candidato: Obey 9F Cabrio",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161116_1.jpg",
+   "cena": "carro na rua à noite",
+   "veiculo": "Vapid Ellie (texto do jogo)",
+   "tipo": "muscle",
+   "lugar": "Pillbox Hill (texto do jogo), à noite",
+   "propriedade": "-",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161153_1.jpg",
+   "cena": "carro numa praça à noite",
+   "veiculo": "Vapid Ellie",
+   "tipo": "muscle",
+   "lugar": "praça de prédios de vidro em Pillbox Hill, à noite",
+   "propriedade": "-",
+   "obs": "neon roxo",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161251_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Pegassi Tempesta (texto do jogo)",
+   "tipo": "supercarro",
+   "lugar": "garagem de concreto com grande luminária redonda no teto",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "amarelo e preto; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161404_1.jpg",
+   "cena": "carro na oficina",
+   "veiculo": "Pegassi Tempesta",
+   "tipo": "supercarro",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "preto e vermelho",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161410_1.jpg",
+   "cena": "carro na oficina",
+   "veiculo": "Pegassi Tempesta (texto do jogo)",
+   "tipo": "supercarro",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161413_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Pegassi Tempesta (texto do jogo)",
+   "tipo": "supercarro",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "emblema da 141; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161447_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Grotti Furia (texto do jogo)",
+   "tipo": "supercarro",
+   "lugar": "garagem de concreto com grande luminária redonda no teto",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "amarelo; dica \"modificar o seu veículo\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161844_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Grotti Furia (texto do jogo)",
+   "tipo": "supercarro",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "preto com emblema da 141; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129161856_1.jpg",
+   "cena": "carro na oficina",
+   "veiculo": "Grotti Furia",
+   "tipo": "supercarro",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "preto com faixas brancas e vermelhas",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129162018_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Vapid Contender (texto do jogo) e Karin Everon",
+   "tipo": "picapes",
+   "lugar": "garagem de concreto com grande luminária redonda e letras grandes na parede",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129162236_1.jpg",
+   "cena": "picape na rua à noite",
+   "veiculo": "Vapid Contender (texto do jogo)",
+   "tipo": "picape",
+   "lugar": "Burton, Rockford Drive (texto do jogo)",
+   "propriedade": "-",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129162253_1.jpg",
+   "cena": "picape à noite em frente a prédio público",
+   "veiculo": "Vapid Contender",
+   "tipo": "picape",
+   "lugar": "praça de prédio histórico em Rockford Hills, à noite",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129162442_1.jpg",
+   "cena": "picape vista de cima na oficina",
+   "veiculo": "Karin Everon (texto do jogo)",
+   "tipo": "picape off-road",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "chamas verdes",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129162643_1.jpg",
+   "cena": "picape na oficina",
+   "veiculo": "Karin Everon",
+   "tipo": "picape off-road",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "preta com emblema da 141",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129162648_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Karin Everon (texto do jogo)",
+   "tipo": "picape off-road",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129162824_1.jpg",
+   "cena": "cartão do veículo",
+   "veiculo": "Vapid Caracara (blindado) (texto do jogo)",
+   "tipo": "picape armada",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129162837_1.jpg",
+   "cena": "picape armada na oficina",
+   "veiculo": "Vapid Caracara (blindada)",
+   "tipo": "picape armada",
+   "lugar": "oficina com elevadores Hardstand e piso brilhante",
+   "propriedade": "Garagem do Clube Vinewood (GTA+), provável",
+   "obs": "enferrujada",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129163207_1.jpg",
+   "cena": "carro num estacionamento",
+   "veiculo": "Obey Omnis",
+   "tipo": "carro de rali",
+   "lugar": "East Vinewood (texto do jogo), estacionamento ao lado de prédio de fachada vazada",
+   "propriedade": "-",
+   "obs": "pintura Globe Oil nº 1; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129163213_1.jpg",
+   "cena": "carro num estacionamento",
+   "veiculo": "Obey Omnis (texto do jogo)",
+   "tipo": "carro de rali",
+   "lugar": "East Vinewood (texto do jogo)",
+   "propriedade": "-",
+   "obs": "dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129163408_1.jpg",
+   "cena": "veículo do pódio do cassino",
+   "veiculo": "picape preta de 6 rodas com torreta (a identificar)",
+   "tipo": "picape armada",
+   "lugar": "saguão do Diamond Casino (pódio, placa \"Inside Track\")",
+   "propriedade": "Diamond Casino & Resort",
+   "obs": "veículo do pódio da semana; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129163544_1.jpg",
+   "cena": "carro estacionado",
+   "veiculo": "Pegassi Toreador (texto do jogo)",
+   "tipo": "esportivo clássico (anfíbio)",
+   "lugar": "estacionamento com jardim (Los Santos)",
+   "propriedade": "-",
+   "obs": "preto e vermelho",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129163631_1.jpg",
+   "cena": "carro na grama",
+   "veiculo": "Pegassi Toreador",
+   "tipo": "esportivo clássico (anfíbio)",
+   "lugar": "gramado com o centro de Los Santos ao fundo",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129172449_1.jpg",
+   "cena": "rampa de saída",
+   "veiculo": "Chernobog (texto do jogo)",
+   "tipo": "militar (lança-mísseis)",
+   "lugar": "rampa da garagem da Instalação",
+   "propriedade": "Instalação (Facility)",
+   "obs": "dica \"acessar a Oficina de Veículos do seu Complexo\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129172502_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "HVY Barrage (texto do jogo)",
+   "tipo": "militar (buggy armado)",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "dica \"entrar no Avenger com este veículo\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129172512_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Declasse Tampa Armado (texto do jogo)",
+   "tipo": "muscle armado",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "Nightshark ao lado",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129172521_1.jpg",
+   "cena": "SUV na garagem",
+   "veiculo": "HVY Nightshark (texto do jogo)",
+   "tipo": "SUV blindado",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "bege com emblema da 141",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129172523_1.jpg",
+   "cena": "SUV na garagem",
+   "veiculo": "HVY Nightshark (texto do jogo)",
+   "tipo": "SUV blindado",
+   "lugar": "garagem de veículos da Instalação (sala redonda de paredes acolchoadas)",
+   "propriedade": "Instalação (Facility)",
+   "obs": "Picape Insurgent ao lado; neon roxo",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129172909_1.jpg",
+   "cena": "caça em voo entre prédios",
+   "veiculo": "caça VTOL branco (provável Mammoth F-160 Raiju)",
+   "tipo": "avião militar",
+   "lugar": "Pillbox Hill (texto do jogo), ao lado do Maze Bank Tower",
+   "propriedade": "-",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129200747_1.jpg",
+   "cena": "roda de armas num túnel",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "túnel do metrô de Los Santos",
+   "propriedade": "-",
+   "obs": "Procurando Serviço",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129210005_1.jpg",
+   "cena": "cartões de veículos na garagem",
+   "veiculo": "Bravado Gauntlet Interceptor (texto do jogo) e Pegassi Reaper",
+   "tipo": "muscle de polícia / supercarro",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "pintura de polícia; dados da conta",
+   "copias": []
+  },
+  {
+   "arquivo": "20261129210015_1.jpg",
+   "cena": "carro na garagem",
+   "veiculo": "Bravado Gauntlet Interceptor",
+   "tipo": "muscle de polícia",
+   "lugar": "garagem de concreto com ripado de madeira clara e pilares",
+   "propriedade": "garagem (a identificar)",
+   "obs": "-",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001345_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Oficina de Tuning em Burton",
+   "obs": "estilo \"Pelado\", pintura 1, emblema do comando, 2 funcionários, elevador de carro, dormitório, afiliação",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001348_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Sede (Clubhouse de MC) em Hawick",
+   "obs": "clube \"BALUARTE\", mural 1, armário de armas, oficina de motos",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001350_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Fliperama Eight-Bit - Vinewood",
+   "obs": "mural \"Irreverente\", arte neon \"conteúdo adulto\", dormitório, garagem",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001353_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "propriedade em Del Perro (estilo \"Vintage penal\", 2 agentes)",
+   "obs": "dormitório, armário de armas, blindagem",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001356_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Boate em Vespucci Canals (\"Tony's Fun House\")",
+   "obs": "armazém do 1º ao 3º nível; garagem do 1º ao 5º nível; gelo seco",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001359_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Loja de maconha Smoke on the Water",
+   "obs": "pintura 1",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001402_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Higgins Helitours",
+   "obs": "pintura 8",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001407_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Lava-rápido Hands On",
+   "obs": "pintura 4",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001410_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Fábrica de Roupas (Darnell Bros)",
+   "obs": "texto de apresentação da propriedade",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001417_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Complexo (Instalação) Lago Zancudo",
+   "obs": "estilo Perícia, canhão espacial, sala de segurança, lounge e dormitório Premier",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001420_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Hangar A2 de Fort Zancudo",
+   "obs": "estilo tipo 1, iluminação vibrante, escritório moderno, oficina",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001424_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures (mapa de propriedades)",
+   "propriedade": "Bunker Lago Zancudo",
+   "obs": "dormitório, estande de tiro, armário de armas, transporte \"Carrinho 1\"",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130001429_1.jpg",
+   "cena": "ficha de propriedade",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site Maze Bank Foreclosures",
+   "propriedade": "Hangar da Pista de Pouso McKenzie",
+   "obs": "texto de apresentação",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002005_1.jpg",
+   "cena": "site do Diamond Casino (opções de suíte)",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "site The Diamond Casino & Resort",
+   "propriedade": "Penthouse do Diamond Casino",
+   "obs": "planta baixa e extras opcionais",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002013_1.jpg",
+   "cena": "site Prix Luxury Real Estate",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "mapa das mansões",
+   "propriedade": "Mansão Richman Villa (West Vinewood Hills)",
+   "obs": "outras no mapa: Mansão Tongva Estate e Mansão Vinewood Residence",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002022_1.jpg",
+   "cena": "site Dynasty 8 Executive",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "mapa de escritórios",
+   "propriedade": "Agência em Little Seoul",
+   "obs": "arte \"Poder e grana\", papel floral, arsenal, acomodação, oficina de veículos",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002217_1.jpg",
+   "cena": "site Arena War (estilo do escritório)",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "personalização da Oficina da Arena",
+   "propriedade": "Oficina da Arena (Arena Workshop)",
+   "obs": "estilo \"Moderno\" escolhido; mecânico e dormitório marcados",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002239_1.jpg",
+   "cena": "site DockTease",
+   "veiculo": "iate Aquarius (página da loja)",
+   "tipo": "iate",
+   "lugar": "navegador",
+   "propriedade": "Iate (modelo Aquarius)",
+   "obs": "iate de 64 metros, dois heliportos",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002328_1.jpg",
+   "cena": "mapa do jogo",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "West Vinewood",
+   "propriedade": "mapa de pausa do jogo (legenda de propriedades)",
+   "obs": "legenda: Cassino, Cayo Perico, Central de Detenção, Clube de Carros Vinewood, Escritório BALUARTE, Garagem da Eclipse Boulevard (31/66)",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002336_1.jpg",
+   "cena": "mapa do jogo",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "Downtown Vinewood",
+   "propriedade": "mapa de pausa do jogo (legenda de propriedades)",
+   "obs": "legenda: Fábrica Darnell Bros, Garagem da Eclipse Boulevard, Garagem do Clube Vinewood, Hangar McKenzie, Higgins Helitours, Lava-rápido Hands On, Mansão, Oficina da Arena, Oficina de Tuning, Plantação de maconha",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002343_1.jpg",
+   "cena": "mapa do jogo",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "Textile City",
+   "propriedade": "mapa de pausa do jogo (legenda de propriedades)",
+   "obs": "Escritório de falsificação de documentos selecionado (25/66)",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002359_1.jpg",
+   "cena": "mapa do jogo",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "Del Perro",
+   "propriedade": "mapa de pausa do jogo (legenda de propriedades)",
+   "obs": "Seu Apartamento (2/2) selecionado; Sede BALUARTE na legenda",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002402_1.jpg",
+   "cena": "mapa do jogo",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "Pillbox Hill",
+   "propriedade": "mapa de pausa do jogo (legenda de propriedades)",
+   "obs": "Seu Apartamento (1/2) selecionado",
+   "copias": []
+  },
+  {
+   "arquivo": "20261130002418_1.jpg",
+   "cena": "mapa do jogo",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "Pillbox Hill",
+   "propriedade": "mapa de pausa do jogo (legenda de propriedades)",
+   "obs": "Escritório BALUARTE selecionado (Maze Bank Tower ou arranha-céu de Pillbox Hill)",
+   "copias": []
+  },
+  {
+   "arquivo": "Emblema Tático 141 Task Force Ops.png",
+   "cena": "emblema da crew",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "-",
+   "propriedade": "-",
+   "obs": "caveira, mapa-múndi, asas vermelhas, \"141 Task Force Ops · GTA Online\"; fundo transparente",
+   "copias": []
+  },
+  {
+   "arquivo": "Emblema Tático 141 Task Force Ops (1).png",
+   "cena": "emblema da crew",
+   "veiculo": "-",
+   "tipo": "-",
+   "lugar": "-",
+   "propriedade": "-",
+   "obs": "mesmo emblema, versão com fundo preto",
+   "copias": []
+  }
+ ]
+}

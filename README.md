@@ -358,7 +358,7 @@ cd site && npx vite preview
 
 Depois de editar um original em `originais/`, rode `./build.sh --separar` para refazer as partes; o build para se a verificação falhar. A página **Integridade** do site mostra o resultado.
 
-Também em `docs/`: [inventário do repositório heistcrew](docs/inventario-heistcrew.md).
+Também em `docs/`: [inventário do repositório heistcrew](docs/inventario-heistcrew.md) e [catálogo das imagens do GTA Online](docs/catalogo-imagens-gta.md).
 
 # 🗺️ Como começar a ler
 
