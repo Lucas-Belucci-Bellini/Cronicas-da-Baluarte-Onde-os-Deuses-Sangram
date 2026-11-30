@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 138153,
-      "linhas": 2904,
-      "sha256": "6c006525bf604335375e94798f247a27876188145b258f2b3eafd9761d18c6ea",
+      "bytes": 140762,
+      "linhas": 2922,
+      "sha256": "964bca7e4b26c224aafb28c23b6f189b89fd079b8fa80c7375528dd41338ce2b",
       "partes": [
         {
           "ordem": 0,
@@ -519,19 +519,19 @@
           "titulo": "Abertura",
           "tipo": "texto",
           "linha_inicial": 1,
-          "linhas": 56,
-          "bytes": 5453,
-          "sha256": "194f600d4662ca17fef2f2c4d1ddbfec720f5040c333dc19bfbf219dfffec245"
+          "linhas": 59,
+          "bytes": 5866,
+          "sha256": "8b64e5ee236f4e4542cd955736a367a738b11a6d84274e8c90d84cd02b58c4b5"
         },
         {
           "ordem": 1,
           "arquivo": "01-capitulos-1-a-15.md",
           "titulo": "Capítulos 1 a 15",
           "tipo": "texto",
-          "linha_inicial": 54,
-          "linhas": 2845,
-          "bytes": 132287,
-          "sha256": "c5f8a78961a80677a41db1386722b87a1eb7487f62dff2339cf87ce8bfa7324c"
+          "linha_inicial": 57,
+          "linhas": 2863,
+          "bytes": 134896,
+          "sha256": "ef7ef7582f2faceb8804869dbfab284ef83ea2f500ab40312a43cdf4ce41caa3"
         }
       ]
     }
