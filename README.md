@@ -324,13 +324,41 @@ A lista de personagens não é considerada fechada.
 
 # 📚 Estrutura do repositório
 
-Atualmente, o repositório possui três arquivos principais:
+Os três textos originais ficam intactos em `originais/` e também separados em pastas, por arco ou equipe, em `historias/`:
 
-| Arquivo | Função |
-|---|---|
-| **Crônicas de Baluarte_ Onde os Deuses Sangram.md.md** | Corpo principal da história |
-| **Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e Sierra.md** | Informações e material relacionado às equipes da Baluarte |
-| **roteiro.md** | Roteiros, diálogos, planejamento e desenvolvimento de cenas |
+| Original (`originais/`) | Separado em | Função |
+|---|---|---|
+| **Crônicas de Baluarte_ Onde os Deuses Sangram.md.md** | `historias/cronicas-da-baluarte/` (25 arcos) | Corpo principal da história |
+| **Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e Sierra.md** | `historias/equipes-da-baluarte/` (Nave de transporte + ALFA a SIERRA + imagens) | Informações e material relacionado às equipes da Baluarte |
+| **roteiro.md** | `historias/roteiro/` | Roteiros, diálogos, planejamento e desenvolvimento de cenas |
+
+Os pontos de corte ficam em `historias/plano.json`; os tamanhos e SHA-256 de cada parte, em `historias/manifesto.json`.
+
+# 🖥️ Site de leitura (Biblioteca Baluarte)
+
+Um leitor no navegador para as histórias, com um capítulo por página, busca sem acento, tamanho de letra, temas noite/sépia/dia e "continuar de onde parei".
+
+| Linguagem | Onde | O que faz |
+|---|---|---|
+| **Rust** | `ferramentas/separador` | Separa os originais em pastas e **verifica que nenhum byte se perdeu** (as partes juntas têm o mesmo SHA-256 do original); exporta as imagens embutidas |
+| **C++** | `ferramentas/estatisticas/estatisticas.cpp` | Conta palavras, capítulos e tempo de leitura de cada parte |
+| **Assembly x86-64** | `ferramentas/estatisticas/contador.S` | O laço de contagem de palavras e caracteres UTF-8 chamado pelo C++ |
+| **Assembly WebAssembly** | `site/wasm/contador.wat` | Escrito à mão; conta palavras do capítulo aberto e ocorrências da busca no navegador |
+| **TypeScript** | `site/src`, `site/scripts` | O site (Vite) e uma terceira verificação de integridade antes de cada build |
+
+Para construir (precisa de Rust, g++ e Node 22+):
+
+```bash
+./build.sh
+```
+
+```bash
+cd site && npx vite preview
+```
+
+Depois de editar um original em `originais/`, rode `./build.sh --separar` para refazer as partes; o build para se a verificação falhar. A página **Integridade** do site mostra o resultado.
+
+Também em `docs/`: [inventário do repositório heistcrew](docs/inventario-heistcrew.md) e [catálogo das imagens do GTA Online](docs/catalogo-imagens-gta.md).
 
 # 🗺️ Como começar a ler
 
@@ -340,7 +368,7 @@ Se você chegou agora ao projeto, a recomendação é:
 
 Leia:
 
-**Crônicas de Baluarte_ Onde os Deuses Sangram.md.md**
+**Crônicas de Baluarte_ Onde os Deuses Sangram.md.md** (em `originais/`, ou arco por arco em `historias/cronicas-da-baluarte/` e no site)
 
 É o material principal da narrativa.
 
@@ -348,7 +376,7 @@ Leia:
 
 Depois, consulte:
 
-**Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e Sierra.md**
+**Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e Sierra.md** (em `originais/`, ou por equipe em `historias/equipes-da-baluarte/`)
 
 Esse arquivo ajuda a entender a dimensão militar da Baluarte.
 
@@ -356,7 +384,7 @@ Esse arquivo ajuda a entender a dimensão militar da Baluarte.
 
 O arquivo:
 
-**roteiro.md**
+**roteiro.md** (em `originais/`)
 
 contém ideias, diálogos, cenas planejadas e desenvolvimento de partes da história.
 

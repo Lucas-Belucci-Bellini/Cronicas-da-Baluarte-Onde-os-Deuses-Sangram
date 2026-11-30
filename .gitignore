@@ -1,0 +1,10 @@
+# Saídas de build (refeitas por ./build.sh)
+ferramentas/separador/target/
+ferramentas/estatisticas/estatisticas
+ferramentas/estatisticas/*.o
+site/node_modules/
+site/dist/
+site/public/historias/
+site/public/imagens/
+site/public/dados/
+site/public/contador.wasm
