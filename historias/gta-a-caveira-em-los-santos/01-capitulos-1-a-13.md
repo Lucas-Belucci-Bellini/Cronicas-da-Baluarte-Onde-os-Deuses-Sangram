@@ -2002,9 +2002,11 @@ A unidade, não.
 
 ---
 
-## 1. Uma manhã em Leonida
+## 1. Uma manhã sem relatórios
 
-O sol já havia tomado conta de Vice City quando o chefe de polícia de Los Santos deixou o hotel. Pela primeira vez em muito tempo, não havia uma reunião esperando por ele, nenhum relatório urgente ou uma equipe aguardando instruções. Seu telefone continuava no bolso, mas ele havia decidido não olhar para a tela a cada poucos minutos.
+O sol já havia tomado conta de Vice City quando o chefe de polícia de Los Santos deixou o hotel. Pela primeira vez em muito tempo, não havia uma reunião esperando por ele, nenhum relatório urgente sobre a mesa e nenhuma equipe aguardando instruções logo pela manhã.
+
+O telefone continuava no bolso. Ele ainda tinha o hábito de conferir a tela, mas estava tentando não transformar as férias em mais um expediente fora do escritório.
 
 Na entrada, encontrou o chefe de polícia de Leonida esperando próximo a um veículo.
 
@@ -2016,7 +2018,7 @@ Na entrada, encontrou o chefe de polícia de Leonida esperando próximo a um ve�
 
 **Chefe de polícia de Los Santos:** — O quê?
 
-**Chefe de polícia de Leonida:** — Caminhar pela cidade sem procurar uma ocorrência em cada esquina.
+**Chefe de polícia de Leonida:** — Sair para conhecer a cidade sem procurar uma ocorrência em cada esquina.
 
 O visitante sorriu.
 
@@ -2030,13 +2032,15 @@ Os dois seguiram em direção à região central. O anfitrião havia escolhido l
 
 **Chefe de polícia de Los Santos:** — É justamente o que procuro.
 
-**Chefe de polícia de Leonida:** — Então hoje você vai conhecer um pouco da rotina daqui.
+**Chefe de polícia de Leonida:** — Então hoje você vai conhecer um pouco da rotina daqui. Sem cerimônia e sem reunião oficial.
+
+**Chefe de polícia de Los Santos:** — Está bem. Por algumas horas, vou tentar ser apenas um visitante.
 
 ## 2. Vice City tem seu próprio ritmo
 
 Vice City parecia funcionar em um ritmo próprio. As avenidas estavam movimentadas, os estabelecimentos começavam a receber clientes e os turistas dividiam espaço com moradores que pareciam não ter tempo para observar nada além do próprio destino.
 
-O chefe de Los Santos olhou pela janela.
+O chefe de Los Santos acompanhava a paisagem pela janela.
 
 **Chefe de polícia de Los Santos:** — É uma cidade grande.
 
@@ -2060,17 +2064,23 @@ O anfitrião apresentou o visitante.
 
 **Chefe de polícia de Los Santos:** — Prazer. Espero que goste daqui.
 
-O comerciante voltou ao trabalho, e os dois continuaram caminhando.
+**Comerciante:** — Seja bem-vindo. Só não escolha o horário do trânsito para passear.
+
+Os três riram. O comerciante voltou ao trabalho, e os dois chefes continuaram caminhando.
 
 **Chefe de polícia de Los Santos:** — Você conhece muita gente por aqui.
 
-**Chefe de polícia de Leonida:** — Faz parte do trabalho. A cidade não é feita apenas de delegacias e relatórios. São essas pessoas que vivem com as consequências das decisões que tomamos.
+**Chefe de polícia de Leonida:** — Tento conhecer. A cidade não é feita apenas de delegacias e relatórios. São essas pessoas que vivem com as consequências das decisões que tomamos.
 
-**Chefe de polícia de Los Santos:** — Você fala como alguém que realmente conhece seus bairros.
+**Chefe de polícia de Los Santos:** — Em Los Santos, às vezes parece que a cidade muda de assunto antes mesmo de terminarmos de resolver o anterior.
 
-**Chefe de polícia de Leonida:** — Tento conhecer. Nem sempre consigo.
+**Chefe de polícia de Leonida:** — Imagino. Mas aqui também não faltam problemas.
 
-## 3. A cidade depois do pôr do sol
+**Chefe de polícia de Los Santos:** — Não pensei que faltassem.
+
+A caminhada prosseguiu por algumas ruas comerciais. O visitante observou o movimento, as fachadas, os turistas e os moradores que seguiam com seus compromissos. Não era uma cidade tranquila, mas havia algo nela que o fazia esquecer, por alguns instantes, a pressão de Los Santos.
+
+## 3. Uma conversa longe do trabalho
 
 A tarde passou mais rápido do que o visitante esperava. Depois de conhecer alguns estabelecimentos e áreas movimentadas, os dois decidiram encerrar o passeio em uma região próxima à orla.
 
@@ -2102,23 +2112,29 @@ Os dois riram.
 
 **Chefe de polícia de Leonida:** — Vamos tentar aproveitar cada uma delas.
 
-## 4. Uma ligação que atravessa o estado
+O chefe de Los Santos apoiou o telefone sobre a mesa, com a tela virada para baixo.
 
-Enquanto isso, em Los Santos, a investigadora estava encerrando uma reunião com alguns agentes. A equipe tinha atualizado os registros das ocorrências mais recentes. As disputas entre organizações criminosas continuavam, embora sem a mesma intensidade dos primeiros meses. Ainda assim, não havia motivo para relaxar.
+**Chefe de polícia de Los Santos:** — Acho que é disso que eu precisava. Uma conversa que não termina com alguém pedindo uma decisão.
 
-Um dos agentes se aproximou.
+**Chefe de polícia de Leonida:** — Então hoje não vamos tomar nenhuma decisão. Amanhã vemos o que a cidade oferece.
+
+## 4. Los Santos continua sem respostas
+
+Enquanto isso, em Los Santos, a investigadora estava encerrando uma reunião com alguns agentes. A equipe tinha atualizado os registros das ocorrências mais recentes. As disputas entre organizações criminosas continuavam, embora algumas regiões apresentassem uma redução na quantidade de incidentes. Ainda assim, não havia motivo para relaxar.
+
+Um dos agentes se aproximou com uma pasta.
 
 **Agente policial:** — Chegaram as atualizações das ocorrências mais recentes.
 
 **Investigadora:** — Alguma novidade sobre a 141?
 
-**Agente policial:** — Nada confirmado. Nenhuma aparição pública, nenhum registro confiável do emblema.
+**Agente policial:** — Nada confirmado. Nenhuma aparição pública, nenhum registro confiável do emblema nas ruas.
 
 **Investigadora:** — E os demais conflitos?
 
-**Agente policial:** — Continuam. Algumas regiões estão mais tranquilas, outras ainda apresentam problemas.
+**Agente policial:** — Continuam. Algumas regiões estão mais tranquilas, outras ainda apresentam problemas. Não parece que todas as organizações tenham decidido parar ao mesmo tempo.
 
-**Investigadora:** — Certo. Atualize os registros e mantenha as equipes informadas.
+**Investigadora:** — Não esperava que isso acontecesse. Atualize os registros e mantenha as equipes informadas.
 
 O agente hesitou antes de perguntar:
 
@@ -2126,7 +2142,11 @@ O agente hesitou antes de perguntar:
 
 **Investigadora:** — Ele está de férias, não desaparecido. Vamos enviar o relatório normal, mas não precisamos transformar cada atualização em uma emergência.
 
-Ela preparou uma mensagem. Em Leonida, o chefe de Los Santos estava terminando o jantar quando recebeu a notificação. Leu o resumo e respondeu:
+Ela revisou os documentos mais uma vez. A ausência pública da 141 continuava chamando atenção, mas não havia evidência de que a unidade tivesse deixado a região. A equipe não sabia onde estava a maior parte de sua estrutura, nem tinha informações suficientes para concluir o que acontecia a bordo do porta-aviões.
+
+A investigadora preferiu não preencher essas lacunas com suposições.
+
+Mais tarde, enviou o resumo ao chefe. Em Leonida, ele estava terminando o jantar quando recebeu a notificação. Leu o texto e respondeu:
 
 **Chefe de polícia de Los Santos:** — Recebido. Continuem acompanhando as ocorrências. Não tirem conclusões sobre a 141 apenas porque ela deixou de aparecer nas ruas.
 
@@ -2134,63 +2154,23 @@ Pouco depois, guardou o telefone.
 
 **Chefe de polícia de Leonida:** — Problemas?
 
-**Chefe de polícia de Los Santos:** — Nada fora do esperado.
+**Chefe de polícia de Los Santos:** — Nada fora do esperado. As disputas continuam, e a equipe ainda não conseguiu entender o que aconteceu com a presença pública da 141.
 
-**Chefe de polícia de Leonida:** — Então guarde esse telefone um pouco.
+**Chefe de polícia de Leonida:** — Você está de férias, mas ainda parece estar no escritório.
 
-O visitante sorriu e colocou o aparelho sobre a mesa.
+**Chefe de polícia de Los Santos:** — É um hábito difícil de abandonar.
+
+**Chefe de polícia de Leonida:** — Então faça um esforço. Sua equipe está cuidando da cidade.
+
+O visitante olhou para o telefone por um instante, depois o colocou no bolso.
 
 **Chefe de polícia de Los Santos:** — Está bem. Pelo menos até amanhã.
 
-## 5. Uma conversa sobre responsabilidades
+## 5. A rotina a bordo
 
-Na manhã seguinte, os dois chefes voltaram a se encontrar. Dessa vez, o anfitrião escolheu um lugar mais tranquilo, longe do movimento intenso do centro.
+Na região de Los Santos, a rotina a bordo do porta-aviões continuava. A 141 Task Force OPS havia se adaptado à nova base. A mudança de operação pública para a estrutura embarcada alterara a rotina dos integrantes, mas não a identidade da unidade. A caveira, o número 141 e a inscrição TASK FORCE OPS continuavam presentes nos uniformes e nos espaços oficiais da organização.
 
-**Chefe de polícia de Los Santos:** — É diferente do que imaginei.
-
-**Chefe de polícia de Leonida:** — Melhor ou pior?
-
-**Chefe de polícia de Los Santos:** — Nenhum dos dois. Só diferente.
-
-**Chefe de polícia de Leonida:** — Essa é uma resposta diplomática.
-
-**Chefe de polícia de Los Santos:** — É uma resposta de alguém que ainda está conhecendo o lugar.
-
-O chefe de Leonida assentiu.
-
-**Chefe de polícia de Leonida:** — Quando recebi sua mensagem sobre as férias, achei interessante. Não é comum alguém na sua posição conseguir se afastar por três semanas.
-
-**Chefe de polícia de Los Santos:** — Eu também não achava que conseguiria.
-
-**Chefe de polícia de Leonida:** — Então o que mudou?
-
-O visitante ficou pensativo por alguns segundos.
-
-**Chefe de polícia de Los Santos:** — Acho que percebi que estava começando a confundir responsabilidade com a obrigação de estar presente em absolutamente tudo.
-
-**Chefe de polícia de Leonida:** — Conheço essa sensação.
-
-**Chefe de polícia de Los Santos:** — A cidade continua funcionando mesmo quando não estou no escritório. Talvez eu precisasse lembrar disso.
-
-O chefe de Leonida apoiou os braços na mesa.
-
-**Chefe de polícia de Leonida:** — Uma equipe preparada não deve depender de uma única pessoa para continuar trabalhando.
-
-**Chefe de polícia de Los Santos:** — Concordo. Só espero que a minha equipe também concorde.
-
-Os dois sorriram.
-
-**Chefe de polícia de Leonida:** — Quando suas férias terminarem, talvez você volte com uma perspectiva diferente.
-
-**Chefe de polícia de Los Santos:** — Espero voltar pelo menos descansado.
-
-**Chefe de polícia de Leonida:** — Isso também já seria uma vitória.
-
-## 6. A rotina da 141
-
-Na região de Los Santos, a rotina a bordo do porta-aviões continuava. A 141 Task Force OPS havia se adaptado à nova base. A mudança de operação pública para a estrutura embarcada alterara a rotina dos integrantes, mas não a identidade da unidade. Os uniformes continuavam exibindo a caveira, o número 141 e a inscrição TASK FORCE OPS.
-
-No convés, dois integrantes conversavam enquanto acompanhavam a movimentação da embarcação.
+No convés, dois integrantes conversavam enquanto observavam a movimentação da embarcação.
 
 **Integrante 1 da 141:** — Faz um tempo que não vemos a cidade daqui.
 
@@ -2204,51 +2184,69 @@ A conversa foi interrompida quando o protagonista apareceu.
 
 **Protagonista:** — Como está a organização?
 
-**Integrante da 141:** — Tudo em ordem. As equipes estão adaptadas à rotina daqui.
-
-O protagonista observou o convés.
+**Integrante 1 da 141:** — A rotina está estável. As equipes já se acostumaram à estrutura.
 
 **Protagonista:** — E os setores?
 
-**Integrante da 141:** — Funcionando normalmente. Ainda temos algumas coisas para resolver, mas nada que comprometa a estrutura.
+**Integrante 2 da 141:** — Funcionando normalmente. Ainda existem ajustes pendentes, mas nada que comprometa o funcionamento da embarcação.
 
-Ele assentiu.
+O protagonista assentiu e observou o movimento no convés.
 
 **Protagonista:** — Quero que a unidade continue funcionando sem depender da minha presença em cada decisão.
 
-**Integrante da 141:** — Vai sair por alguns dias?
-
-O protagonista não respondeu imediatamente.
+**Integrante 1 da 141:** — Está pensando em sair por alguns dias?
 
 **Protagonista:** — Estou considerando uma viagem.
 
-**Integrante da 141:** — Para onde?
+**Integrante 2 da 141:** — Para onde?
 
 **Protagonista:** — Leonida.
 
-O integrante pareceu surpreso.
+Os dois se entreolharam, surpresos.
 
-**Integrante da 141:** — Vai sair da região?
+**Integrante 1 da 141:** — Vai sair da região?
 
-**Protagonista:** — Não estou falando de mudar a base da 141. A unidade permanece aqui. Estou pensando em conhecer o lugar pessoalmente.
+**Protagonista:** — Estou falando de uma viagem pessoal. A base da 141 continua aqui. Não haverá deslocamento da força.
 
-**Integrante da 141:** — Entendido.
+**Integrante 2 da 141:** — Entendido.
 
-**Protagonista:** — Não haverá deslocamento da força. Quero tudo funcionando normalmente enquanto estiver fora.
+**Protagonista:** — Quero tudo funcionando normalmente enquanto eu estiver fora. A unidade não pode depender de uma única pessoa para manter a rotina.
 
-**Integrante da 141:** — Pode deixar.
+**Integrante 1 da 141:** — Pode deixar. Vamos cuidar disso.
 
-O protagonista olhou uma última vez para o convés. A 141 estava organizada. A mudança de base havia sido concluída, e os integrantes já começavam a tratar o porta-aviões como parte de sua rotina.
+O protagonista olhou uma última vez para o convés. A mudança de base havia sido concluída meses antes, e os integrantes já começavam a tratar o porta-aviões como parte natural do cotidiano. A embarcação permanecia na região de Los Santos. A cidade continuava ao alcance dos olhos, mesmo que a 141 já não circulasse publicamente por suas ruas.
 
-Talvez fosse o momento de olhar um pouco além de Los Santos.
+## 6. Uma fortuna que não cabe em um saldo
 
-## 7. Uma oportunidade em Leonida
+Mais tarde, em um espaço reservado do porta-aviões, o protagonista revisava alguns documentos pessoais e empresariais. Não era um relatório da 141, nem um balanço que seria apresentado à polícia ou a qualquer outra organização. Era uma visão privada de tudo o que havia acumulado ao longo dos anos.
 
-Mais tarde, o protagonista estava em um dos espaços internos do porta-aviões, observando algumas informações sobre Leonida.
+Na tela, os números estavam muito distantes do que alguém poderia imaginar ao observar apenas o dinheiro que ele costumava carregar.
 
-Não era uma decisão operacional. Também não havia qualquer ordem para movimentar a 141. Era uma vontade pessoal.
+As reservas disponíveis ultrapassavam **GTA$ 680 milhões**. Quando propriedades, participações empresariais, investimentos, estruturas comerciais e outros ativos eram considerados em conjunto, o patrimônio pessoal e empresarial chegava a aproximadamente **GTA$ 2,3 bilhões**.
 
-Depois de tanto tempo em Los Santos, conhecer outro lugar parecia uma boa ideia. Leonida estava crescendo em seu interesse, e havia algo atraente em visitar a região sem precisar organizar uma operação inteira para isso.
+A diferença entre o dinheiro disponível e o patrimônio total era importante. Nem tudo podia ser convertido imediatamente em dinheiro, e nem tudo estava concentrado em uma única conta. Ainda assim, a dimensão dos recursos colocava o protagonista em uma posição que poucos em Los Santos poderiam imaginar.
+
+Ele percorreu os registros sem demonstrar surpresa. Para ele, os números eram resultado de anos de negócios, riscos, oportunidades e decisões que nem sempre haviam sido simples.
+
+O protagonista fechou um dos documentos e observou por alguns segundos a vista para o mar.
+
+Aquela fortuna não significava que tudo estivesse resolvido. Administrar recursos daquele tamanho também exigia atenção, e a 141 tinha suas próprias necessidades. O porta-aviões, os veículos, os equipamentos, os contratos e a manutenção da organização não poderiam depender de decisões impulsivas.
+
+Mesmo assim, havia uma diferença clara entre ter dinheiro suficiente para sustentar a própria vida e possuir recursos para escolher o que fazer com os próximos anos.
+
+**Protagonista:** — Pelo menos não preciso transformar cada viagem em uma reunião de orçamento.
+
+Ele sorriu sozinho e fechou a tela.
+
+Não havia intenção de exibir aqueles números. A polícia não conhecia aquela dimensão de seu patrimônio, e os integrantes da 141 não precisavam receber uma apresentação financeira para entender que a organização tinha condições de continuar funcionando.
+
+Naquela noite, o dinheiro era apenas uma das razões pelas quais o protagonista podia considerar uma viagem sem comprometer a rotina da unidade.
+
+## 7. Uma ligação inesperada
+
+O protagonista voltou a observar algumas informações sobre Leonida. Não era uma decisão operacional, e também não havia qualquer ordem para movimentar a 141. Era uma vontade pessoal.
+
+Depois de tanto tempo em Los Santos, conhecer outro lugar parecia uma boa ideia. Leonida despertava sua curiosidade, e havia algo atraente em visitar a região sem precisar organizar uma operação inteira para isso.
 
 Ele pegou o telefone e começou a verificar algumas possibilidades de viagem.
 
@@ -2334,7 +2332,7 @@ O protagonista sorriu.
 
 A ligação terminou.
 
-## 8. Dois planos, uma viagem
+## 8. Dois caminhos em direção a Leonida
 
 O protagonista guardou o telefone e saiu para o convés. Lá fora, encontrou um dos integrantes da 141.
 
@@ -2364,25 +2362,28 @@ O protagonista assentiu.
 
 Ao longe, Los Santos continuava visível. A cidade que havia ocupado seus últimos meses ainda tinha problemas, conflitos e perguntas sem respostas. Mas, pela primeira vez em algum tempo, ele estava pensando em conhecer outro lugar.
 
-Em Leonida, o chefe de polícia de Los Santos ainda aproveitava suas férias, acompanhado pelo colega que o havia recebido.
+Em Leonida, o chefe de polícia de Los Santos ainda aproveitava suas férias, acompanhado pelo colega que o havia recebido. Os dois continuavam conhecendo a região, sem imaginar que outro visitante de Los Santos começava a organizar sua própria viagem.
 
-Em Los Santos, a investigadora continuava conduzindo a equipe e tentando entender o desaparecimento público da 141.
+A investigadora permanecia à frente da equipe em Los Santos. Os conflitos entre outras organizações não haviam desaparecido, e a ausência pública da 141 continuava sem uma explicação completa para a polícia.
 
-E, a bordo do porta-aviões, o comandante acabara de decidir que sua próxima viagem seria diferente.
+A bordo do porta-aviões, a 141 seguia na região de Los Santos. A unidade não havia abandonado a cidade, não estava se transferindo para Leonida e não acompanharia o protagonista naquela viagem pessoal.
 
-**Lester iria com ele.**
+A viagem ainda não tinha começado.
 
-Os dois não estavam indo apenas para conhecer uma cidade nova. Estavam indo para descobrir que tipo de oportunidade poderiam encontrar em Leonida.
+Mas agora Lester iria junto.
+
+Leonida estava prestes a receber mais um visitante de Los Santos — e, desta vez, a viagem poderia trazer oportunidades que nenhum dos dois havia planejado por completo.
 
 ## Registro de continuidade — capítulos 1 a 13
 
-- A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: uma caveira central, o número 141 e a inscrição TASK FORCE OPS. Não existe uma organização separada com esse símbolo.
+- A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: uma caveira central, o número 141 e a inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes.
 - Os diálogos dos capítulos 1 a 13 identificam cada fala pelo papel de quem fala. Personagens secundários sem nome são diferenciados por função ou posição na cena, sem inventar nomes próprios.
 - O porta-aviões é a estrutura principal da 141. Foi adquirido no Capítulo 3, adaptado no Capítulo 4 e recebeu a frota gradualmente.
 - Capacidade: 250 vagas convencionais, divididas em 120 terrestres, 80 aéreas e 50 aquáticas. Terrorbyte e Kosatka possuem estruturas próprias, fora dessa contagem.
 - Veículos integrados organicamente: Pegassi Tempesta, Vapid Ellie, Karin Everon, HVY Nightshark, Oppressor Mk II, Pegassi Toreador, Chernobog, Tampa Armado, HVY Barrage, Brute RCV e TM-02 Khanjali. O Titan permanece no planejamento do setor aéreo.
 - O bunker continua ativo. Parte dos equipamentos, armamentos e suprimentos foi destinada ao porta-aviões.
+- Os valores financeiros do protagonista foram fortemente ficcionalizados para a narrativa: GTA$ 680 milhões em reservas disponíveis e patrimônio pessoal e empresarial estimado em GTA$ 2,3 bilhões. Esses números são cânone ficcional da história e não representam necessariamente a conta, o saldo ou as estatísticas reais do autor no GTA Online.
 - A violência dos três meses não é atribuída automaticamente à 141. O segundo mês é marcado por guerras entre outras organizações criminosas.
 - Na primeira semana do terceiro mês, a 141 deixa de atuar publicamente nas ruas de Los Santos e passa a operar a partir do porta-aviões.
 - A mudança de base não significa que a 141 tenha abandonado a região de Los Santos ou se transferido para Leonida. A unidade continua operando a partir do porta-aviões na região.
