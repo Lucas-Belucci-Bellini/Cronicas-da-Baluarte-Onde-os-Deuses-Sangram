@@ -1,0 +1,25 @@
+{
+  "name": "biblioteca-baluarte",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Site de leitura das fanfics da Baluarte (TypeScript + WebAssembly; ferramentas em Rust e C++/Assembly).",
+  "scripts": {
+    "preparar": "node --experimental-strip-types --no-warnings scripts/preparar.ts",
+    "dev": "npm run preparar && vite",
+    "build": "npm run preparar && tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --no-warnings --test testes/*.test.ts",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dompurify": "3.2.6",
+    "marked": "15.0.12"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "typescript": "5.8.3",
+    "vite": "6.3.5",
+    "wabt": "1.0.37"
+  }
+}

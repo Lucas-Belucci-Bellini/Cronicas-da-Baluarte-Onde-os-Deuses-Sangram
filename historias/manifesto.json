@@ -1,0 +1,508 @@
+{
+  "sobre": "Gerado por ferramentas/separador. Juntar as partes na ordem reproduz o original (mesmo SHA-256). Confira com: separador verificar",
+  "historias": [
+    {
+      "id": "cronicas-da-baluarte",
+      "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
+      "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
+      "pasta": "historias/cronicas-da-baluarte",
+      "bytes": 5544030,
+      "linhas": 59950,
+      "sha256": "88d103858c1602cc623f3f29a829d09b7e9a0937cd149655242be13682c581c1",
+      "partes": [
+        {
+          "ordem": 0,
+          "arquivo": "01-a-chegada-do-caos.md",
+          "titulo": "A Chegada do Caos",
+          "tipo": "texto",
+          "linha_inicial": 1,
+          "linhas": 1486,
+          "bytes": 115561,
+          "sha256": "f47f8ea2470d3edef824563566a3ef5adde289214696d8236267f110e86ec469"
+        },
+        {
+          "ordem": 1,
+          "arquivo": "02-a-lenda-dos-cinco.md",
+          "titulo": "A Lenda dos Cinco",
+          "tipo": "texto",
+          "linha_inicial": 1487,
+          "linhas": 833,
+          "bytes": 66045,
+          "sha256": "063108399e53fed6984f551f8c3c3ab32d6ae63f5c01ad7520d1f91d2fcbcf05"
+        },
+        {
+          "ordem": 2,
+          "arquivo": "03-a-guerra-do-graal.md",
+          "titulo": "A Guerra do Graal",
+          "tipo": "texto",
+          "linha_inicial": 2320,
+          "linhas": 2562,
+          "bytes": 192631,
+          "sha256": "7efe976ad4db31aa0f980c3de855c05fb6cd018fb8954efd63e555eff94deedc"
+        },
+        {
+          "ordem": 3,
+          "arquivo": "04-ruptura-dimensional.md",
+          "titulo": "Ruptura Dimensional",
+          "tipo": "texto",
+          "linha_inicial": 4882,
+          "linhas": 984,
+          "bytes": 83433,
+          "sha256": "d54111a317a1e4defc9b2901e854bb337f110bea341fe62061b169e3a31f3161"
+        },
+        {
+          "ordem": 4,
+          "arquivo": "05-guerra-multiversal-o-renascimento-de-cybertron.md",
+          "titulo": "Guerra Multiversal: O Renascimento de Cybertron",
+          "tipo": "texto",
+          "linha_inicial": 5866,
+          "linhas": 2502,
+          "bytes": 208351,
+          "sha256": "ebf78a0633b4a92df6eecc8a392bf9ec7f5e4caf528739917a6d22b85276e455"
+        },
+        {
+          "ordem": 5,
+          "arquivo": "06-era-godzilla.md",
+          "titulo": "Era Godzilla",
+          "tipo": "texto",
+          "linha_inicial": 8368,
+          "linhas": 1561,
+          "bytes": 135005,
+          "sha256": "3b8c0295bf80e0e653bea0a14e5ee9e73dcaf5be03eeed97688ffef8c1630376"
+        },
+        {
+          "ordem": 6,
+          "arquivo": "07-sombras-de-1944.md",
+          "titulo": "Sombras de 1944",
+          "tipo": "texto",
+          "linha_inicial": 9929,
+          "linhas": 928,
+          "bytes": 99865,
+          "sha256": "5a3fda7782714ac0d4fa819fe6afe57c9f7aeec1210e60124cc53ac1b9177435"
+        },
+        {
+          "ordem": 7,
+          "arquivo": "08-o-crepusculo-da-ilha.md",
+          "titulo": "O Crepúsculo da Ilha",
+          "tipo": "texto",
+          "linha_inicial": 10857,
+          "linhas": 768,
+          "bytes": 67129,
+          "sha256": "e26d1546f9672a2ff25c8b92ae0ecfcaab79eb4e1340735c436c1f04666abbf3"
+        },
+        {
+          "ordem": 8,
+          "arquivo": "09-o-amanhecer-da-nova-era.md",
+          "titulo": "O Amanhecer da Nova Era",
+          "tipo": "texto",
+          "linha_inicial": 11625,
+          "linhas": 804,
+          "bytes": 101873,
+          "sha256": "add77523ba3fe88d05c9e1d5846ef3fda8bf86706f3f8957b0088a4e0e3a86bf"
+        },
+        {
+          "ordem": 9,
+          "arquivo": "10-o-ultimo-bastiao.md",
+          "titulo": "O Último Bastião",
+          "tipo": "texto",
+          "linha_inicial": 12429,
+          "linhas": 1441,
+          "bytes": 169727,
+          "sha256": "7c477d89184863fc55cf8fb0588ffd600ec7cec7d33b10d789e459d89ac5a350"
+        },
+        {
+          "ordem": 10,
+          "arquivo": "11-a-porta-do-desconhecido.md",
+          "titulo": "A Porta do Desconhecido",
+          "tipo": "texto",
+          "linha_inicial": 13870,
+          "linhas": 2085,
+          "bytes": 196436,
+          "sha256": "2236d971459d23ca25c8703c7d1a21ab0777fe8b30ffa4353ffb3f804c0ccda4"
+        },
+        {
+          "ordem": 11,
+          "arquivo": "12-o-comeco-do-fim.md",
+          "titulo": "O Começo do Fim",
+          "tipo": "texto",
+          "linha_inicial": 15955,
+          "linhas": 1672,
+          "bytes": 152196,
+          "sha256": "edc30758102517e6fc94fb3a10c23d49f22e2720bc2438887c2b993b8299e526"
+        },
+        {
+          "ordem": 12,
+          "arquivo": "13-o-reino-desconhecido.md",
+          "titulo": "O Reino Desconhecido",
+          "tipo": "texto",
+          "linha_inicial": 17627,
+          "linhas": 1616,
+          "bytes": 163565,
+          "sha256": "fac387ed556b8994af3c629d03e9a8d6d2bb419d5ed6754635e54eb24450c10f"
+        },
+        {
+          "ordem": 13,
+          "arquivo": "14-despertar-do-martelo.md",
+          "titulo": "Despertar do Martelo",
+          "tipo": "texto",
+          "linha_inicial": 19243,
+          "linhas": 1813,
+          "bytes": 201585,
+          "sha256": "4a5fcc1e776f7abd028416fee13ea324fa20d89d36747667f3be818be05f5d9d"
+        },
+        {
+          "ordem": 14,
+          "arquivo": "15-as-cinzas-do-amanha.md",
+          "titulo": "As Cinzas do Amanhã",
+          "tipo": "texto",
+          "linha_inicial": 21056,
+          "linhas": 1364,
+          "bytes": 116924,
+          "sha256": "f36f71cfd94ccd40873f0bf3322633b9d9f02429f5bc18a04af3bd6666ec427e"
+        },
+        {
+          "ordem": 15,
+          "arquivo": "16-operacao-ceu-em-ambar.md",
+          "titulo": "Operação Céu em Âmbar",
+          "tipo": "texto",
+          "linha_inicial": 22420,
+          "linhas": 1418,
+          "bytes": 138220,
+          "sha256": "dc09f5a3de4ad8e4f9d580021ab4151fa0df8cd0ddd61ece0043030199cd6345"
+        },
+        {
+          "ordem": 16,
+          "arquivo": "17-a-ilusao-de-itogami.md",
+          "titulo": "A Ilusão de Itogami",
+          "tipo": "texto",
+          "linha_inicial": 23838,
+          "linhas": 3659,
+          "bytes": 373695,
+          "sha256": "54d2decfef811f6427b75c5ebe837251b6305763ed4735db6a6963a83d9f7987"
+        },
+        {
+          "ordem": 17,
+          "arquivo": "18-a-invasao-a-tortus.md",
+          "titulo": "A Invasão a Tortus",
+          "tipo": "texto",
+          "linha_inicial": 27497,
+          "linhas": 1886,
+          "bytes": 201481,
+          "sha256": "8ccff1d2fe311309ab72a4378027932e8778782870b8532372fea54d0c47597a"
+        },
+        {
+          "ordem": 18,
+          "arquivo": "19-o-limiar-do-infinito.md",
+          "titulo": "O Limiar do Infinito",
+          "tipo": "texto",
+          "linha_inicial": 29383,
+          "linhas": 3016,
+          "bytes": 283098,
+          "sha256": "6f5caf8aa95f8022ab63c166421ab3a982f1f8edff25c2fce82f5306cb590cee"
+        },
+        {
+          "ordem": 19,
+          "arquivo": "20-sombras-de-aco-sobre-fenrir.md",
+          "titulo": "Sombras de Aço sobre Fenrir",
+          "tipo": "texto",
+          "linha_inicial": 32399,
+          "linhas": 2045,
+          "bytes": 190997,
+          "sha256": "b9f856d50ab0620e438b657949c46d4e9f341254d38e0b090a18e253a7ff47f0"
+        },
+        {
+          "ordem": 20,
+          "arquivo": "21-a-reconquista-de-mato.md",
+          "titulo": "A Reconquista de Mato",
+          "tipo": "texto",
+          "linha_inicial": 34444,
+          "linhas": 1929,
+          "bytes": 177789,
+          "sha256": "bacbc50b8b51f4a732829d2a6fca85910c709b0826903e56bfdb1a51ae0eb89a"
+        },
+        {
+          "ordem": 21,
+          "arquivo": "22-o-despertar-do-ferro.md",
+          "titulo": "O Despertar do Ferro",
+          "tipo": "texto",
+          "linha_inicial": 36373,
+          "linhas": 1384,
+          "bytes": 128067,
+          "sha256": "2aaa32d0483d4ac77a9df1393a5c9535d3e0bb40e0b1cf8cb81a7e0733ce2790"
+        },
+        {
+          "ordem": 22,
+          "arquivo": "23-tempestade-de-aco-e-magia.md",
+          "titulo": "Tempestade de Aço e Magia",
+          "tipo": "texto",
+          "linha_inicial": 37757,
+          "linhas": 3168,
+          "bytes": 298588,
+          "sha256": "891fc2ef24fdaa00c1d06bdccd6b1714c84828fa29e1657025f7840dee842e7c"
+        },
+        {
+          "ordem": 23,
+          "arquivo": "24-o-despertar-do-monarca.md",
+          "titulo": "O Despertar do Monarca",
+          "tipo": "texto",
+          "linha_inicial": 40925,
+          "linhas": 10668,
+          "bytes": 1132937,
+          "sha256": "4917858a35cbeed5aeee4cc8295d99756a90a852c294510f56e44bdfcbde4324"
+        },
+        {
+          "ordem": 24,
+          "arquivo": "25-a-nevoa-e-o-aco.md",
+          "titulo": "A Névoa e o Aço",
+          "tipo": "texto",
+          "linha_inicial": 51593,
+          "linhas": 8358,
+          "bytes": 548832,
+          "sha256": "bcad63ae79cfe5072a8d9cd0add7ebde09fd14d973f772a283a1c57028610be9"
+        }
+      ]
+    },
+    {
+      "id": "equipes-da-baluarte",
+      "titulo": "Equipes da Baluarte: ALFA a SIERRA",
+      "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
+      "pasta": "historias/equipes-da-baluarte",
+      "bytes": 11189222,
+      "linhas": 2557,
+      "sha256": "c77f5eaf0f9202a0311576a0cb99f4b4360f921f7f1f7a681439f6ed65bb7e48",
+      "partes": [
+        {
+          "ordem": 0,
+          "arquivo": "01-nave-de-transporte.md",
+          "titulo": "Nave de transporte",
+          "tipo": "texto",
+          "linha_inicial": 1,
+          "linhas": 1315,
+          "bytes": 82624,
+          "sha256": "3b6f29c998e45d62c6c119c34d17cdb94ee60ef71aec9c12a7cef9193216affa"
+        },
+        {
+          "ordem": 1,
+          "arquivo": "02-alfa.md",
+          "titulo": "ALFA",
+          "tipo": "texto",
+          "linha_inicial": 1316,
+          "linhas": 186,
+          "bytes": 5927,
+          "sha256": "65eb86d9388803df28c2fa050e13b4e4b5b9747db22643a8faa411fee086d648"
+        },
+        {
+          "ordem": 2,
+          "arquivo": "03-bravo.md",
+          "titulo": "BRAVO",
+          "tipo": "texto",
+          "linha_inicial": 1502,
+          "linhas": 58,
+          "bytes": 1157,
+          "sha256": "2c1ffde5d3fe8e3a5897746c8acf33b28f92ef0ff36302063ca5f5ace17d6d25"
+        },
+        {
+          "ordem": 3,
+          "arquivo": "04-charlie.md",
+          "titulo": "CHARLIE",
+          "tipo": "texto",
+          "linha_inicial": 1560,
+          "linhas": 76,
+          "bytes": 2031,
+          "sha256": "433a8a3a155a7ee1174c7609e4db0ed5eac8503752708de1eb380ef32132d048"
+        },
+        {
+          "ordem": 4,
+          "arquivo": "05-delta.md",
+          "titulo": "DELTA",
+          "tipo": "texto",
+          "linha_inicial": 1636,
+          "linhas": 72,
+          "bytes": 1401,
+          "sha256": "721a1c30ed8ef0386cc3ef79f6c52387a0e020653749c9b31af41cfcace13f3f"
+        },
+        {
+          "ordem": 5,
+          "arquivo": "06-echo.md",
+          "titulo": "ECHO",
+          "tipo": "texto",
+          "linha_inicial": 1708,
+          "linhas": 34,
+          "bytes": 329,
+          "sha256": "5f6013b324b3b78db8d8e2e70d61b5f674719a63703c23b00d86a01994adf416"
+        },
+        {
+          "ordem": 6,
+          "arquivo": "07-foxtrott.md",
+          "titulo": "FOXTROTT",
+          "tipo": "texto",
+          "linha_inicial": 1742,
+          "linhas": 56,
+          "bytes": 370,
+          "sha256": "f26ccc8c60e87e75bbb72817c10a15706cb283955ab50f8ac12c65d9163be735"
+        },
+        {
+          "ordem": 7,
+          "arquivo": "08-golf.md",
+          "titulo": "GOLF",
+          "tipo": "texto",
+          "linha_inicial": 1798,
+          "linhas": 54,
+          "bytes": 401,
+          "sha256": "1f7d9dfee03382f80e84b07fab75d4579144030f58fc011847c627a5bd147214"
+        },
+        {
+          "ordem": 8,
+          "arquivo": "09-hotel.md",
+          "titulo": "HOTEL",
+          "tipo": "texto",
+          "linha_inicial": 1852,
+          "linhas": 58,
+          "bytes": 282,
+          "sha256": "a8c4e3c7f99269b739ad724483a04763bd4bac1b480035d85c1bb3f80ceacfcc"
+        },
+        {
+          "ordem": 9,
+          "arquivo": "10-india.md",
+          "titulo": "INDIA",
+          "tipo": "texto",
+          "linha_inicial": 1910,
+          "linhas": 10,
+          "bytes": 995,
+          "sha256": "3f93a883c827ec91a6cbcc7e9ef6fab4108d06096d31abecfdfcc5233d39bd3b"
+        },
+        {
+          "ordem": 10,
+          "arquivo": "11-juliett.md",
+          "titulo": "JULIETT",
+          "tipo": "texto",
+          "linha_inicial": 1920,
+          "linhas": 14,
+          "bytes": 1011,
+          "sha256": "6fa5e9087de2f26df27588811abc447d954dee4425510e9efc63cf7b36220102"
+        },
+        {
+          "ordem": 11,
+          "arquivo": "12-kilo.md",
+          "titulo": "KILO",
+          "tipo": "texto",
+          "linha_inicial": 1934,
+          "linhas": 14,
+          "bytes": 929,
+          "sha256": "ffb6a6c38c1bb82cc6c15828a225c8d0fb16f1d198e34273d8b879865a7abf39"
+        },
+        {
+          "ordem": 12,
+          "arquivo": "13-lima.md",
+          "titulo": "LIMA",
+          "tipo": "texto",
+          "linha_inicial": 1948,
+          "linhas": 17,
+          "bytes": 581,
+          "sha256": "b2666e44ddce8e5a5f65c4a55aa24d3b1895e925df467deba4ed5baceb1164e3"
+        },
+        {
+          "ordem": 13,
+          "arquivo": "14-mike.md",
+          "titulo": "MIKE",
+          "tipo": "texto",
+          "linha_inicial": 1965,
+          "linhas": 146,
+          "bytes": 2278,
+          "sha256": "a34b247de24800f1373489a6f0ccea6a941e9be7119e173979298c25098736bb"
+        },
+        {
+          "ordem": 14,
+          "arquivo": "15-november.md",
+          "titulo": "NOVEMBER",
+          "tipo": "texto",
+          "linha_inicial": 2111,
+          "linhas": 10,
+          "bytes": 81,
+          "sha256": "fcfc89d96fd69fb8ac2cf6c68974b81d75b230291342d113860ce5680c149d8e"
+        },
+        {
+          "ordem": 15,
+          "arquivo": "16-oscar.md",
+          "titulo": "OSCAR",
+          "tipo": "texto",
+          "linha_inicial": 2121,
+          "linhas": 208,
+          "bytes": 6906,
+          "sha256": "1dcdb0819fe30b7d0b2060926632db2565028bc363ca8449afdfaa1a94e3247d"
+        },
+        {
+          "ordem": 16,
+          "arquivo": "17-papa.md",
+          "titulo": "PAPA",
+          "tipo": "texto",
+          "linha_inicial": 2329,
+          "linhas": 20,
+          "bytes": 366,
+          "sha256": "45b5a0913e4b13bba2337a791b5f1cb2a0ba6d5472e38dcd8dd28aa90451c515"
+        },
+        {
+          "ordem": 17,
+          "arquivo": "18-quebec.md",
+          "titulo": "QUEBEC",
+          "tipo": "texto",
+          "linha_inicial": 2349,
+          "linhas": 36,
+          "bytes": 2644,
+          "sha256": "e2b43575d9787733e2be7e6bf6258bb98dad39276408b130a8e88253f3c0707c"
+        },
+        {
+          "ordem": 18,
+          "arquivo": "19-romeo.md",
+          "titulo": "ROMEO",
+          "tipo": "texto",
+          "linha_inicial": 2385,
+          "linhas": 92,
+          "bytes": 3084,
+          "sha256": "8a1435f08f53570ca1fd0f65e5e4440c111b8ff564599b376a365a606a853eb9"
+        },
+        {
+          "ordem": 19,
+          "arquivo": "20-sierra.md",
+          "titulo": "SIERRA",
+          "tipo": "texto",
+          "linha_inicial": 2477,
+          "linhas": 48,
+          "bytes": 335,
+          "sha256": "1db3738c52cf0f8fd47b141e117aeacab478f2bde31e97215ba790f63a365e4a"
+        },
+        {
+          "ordem": 20,
+          "arquivo": "21-imagens-dados-embutidos.md",
+          "titulo": "Imagens (dados embutidos)",
+          "tipo": "imagens",
+          "linha_inicial": 2525,
+          "linhas": 33,
+          "bytes": 11075490,
+          "sha256": "4462ff875d14127747902e26b42d88387c221b18b53b0adf3954767edea1a3d3"
+        }
+      ]
+    },
+    {
+      "id": "roteiro",
+      "titulo": "Roteiro",
+      "original": "originais/roteiro.md",
+      "pasta": "historias/roteiro",
+      "bytes": 23496,
+      "linhas": 578,
+      "sha256": "ba468c2ba6fca7b67b1e515bd7c1308d02e272e96f04682c2bb33951d07c5623",
+      "partes": [
+        {
+          "ordem": 0,
+          "arquivo": "01-roteiro.md",
+          "titulo": "Roteiro",
+          "tipo": "texto",
+          "linha_inicial": 1,
+          "linhas": 578,
+          "bytes": 23496,
+          "sha256": "ba468c2ba6fca7b67b1e515bd7c1308d02e272e96f04682c2bb33951d07c5623"
+        }
+      ]
+    }
+  ]
+}
