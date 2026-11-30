@@ -2430,26 +2430,461 @@ Mas agora Lester iria junto.
 
 Leonida estava prestes a receber mais um visitante de Los Santos — e, desta vez, a viagem poderia trazer oportunidades que nenhum dos dois havia planejado por completo.
 
-## Registro de continuidade — capítulos 1 a 13
+# Capítulo 14 — A viagem começa
 
-- A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: uma caveira central, o número 141 e a inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
-- O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes.
-- Os diálogos dos capítulos 1 a 13 identificam cada fala pelo papel de quem fala. Personagens secundários sem nome são diferenciados por função ou posição na cena, sem inventar nomes próprios.
-- O porta-aviões é a estrutura principal da 141. Foi adquirido no Capítulo 3, adaptado no Capítulo 4 e recebeu a frota gradualmente.
-- Capacidade: 250 vagas convencionais, divididas em 120 terrestres, 80 aéreas e 50 aquáticas. Terrorbyte e Kosatka possuem estruturas próprias, fora dessa contagem.
-- Veículos integrados organicamente: Pegassi Tempesta, Vapid Ellie, Karin Everon, HVY Nightshark, Oppressor Mk II, Pegassi Toreador, Chernobog, Tampa Armado, HVY Barrage, Brute RCV e TM-02 Khanjali. O Titan permanece no planejamento do setor aéreo.
-- O bunker continua ativo. Parte dos equipamentos, armamentos e suprimentos foi destinada ao porta-aviões.
-- Os valores financeiros do protagonista foram fortemente ficcionalizados para a narrativa: GTA$ 680 milhões em reservas disponíveis e patrimônio pessoal e empresarial estimado em GTA$ 2,3 bilhões. Esses números são cânone ficcional da história e não representam necessariamente a conta, o saldo ou as estatísticas reais do autor no GTA Online.
-- A violência dos três meses não é atribuída automaticamente à 141. O segundo mês é marcado por guerras entre outras organizações criminosas.
-- Na primeira semana do terceiro mês, a 141 deixa de atuar publicamente nas ruas de Los Santos e passa a operar a partir do porta-aviões.
-- A mudança de base não significa que a 141 tenha abandonado a região de Los Santos ou se transferido para Leonida. A unidade continua operando a partir do porta-aviões na região.
-- Ao final do terceiro mês, a maior parte da frota da 141 já está embarcada. Algumas embarcações menores permanecem fora da embarcação e serão reunidas depois com apoio da Kosatka. A polícia não conhece esse plano.
-- Durante as três semanas de férias do chefe em Leonida, a 141 permanece ativa no porta-aviões, mas não apresenta movimentação pública conhecida em Los Santos.
-- A polícia sabe que a 141 deixou as ruas; não conhece a extensão de sua estrutura a bordo nem seus planos futuros.
-- Os conflitos entre outras organizações continuam durante o período.
-- No início das três semanas de férias, o chefe de polícia de Los Santos viaja para Leonida e é recebido pessoalmente pelo chefe de polícia local no aeroporto.
-- Os dois chefes estabelecem uma relação cordial. O encontro começa como uma recepção pessoal, não como uma reunião oficial de trabalho.
-- O Capítulo 13 acompanha a permanência do chefe de Los Santos em Leonida e o cotidiano da região, em paralelo à rotina da investigadora e da 141.
-- O protagonista decide fazer uma viagem pessoal a Leonida. Isso não representa mudança de base nem deslocamento da 141: a unidade permanece no porta-aviões, na região de Los Santos.
-- Lester telefona ao protagonista, pede para acompanhá-lo a Leonida e sugere que os dois procurem oportunidades para fazer aquilo em que são bons. O protagonista aceita a companhia.
-- Ao fim do Capítulo 13, a viagem do protagonista e de Lester ainda não começou. O encontro entre eles, o chefe de Los Santos e o chefe de Leonida não aconteceu.
+**Universo:** GTA Online / GTA VI.  
+**Período:** durante as três semanas de férias do chefe de polícia de Los Santos.  
+**Locais:** Los Santos, porta-aviões da 141 e Vice City, Leonida.  
+**Perspectivas:** protagonista, Lester, integrantes da 141 e os dois chefes de polícia.
+
+---
+
+## 1. Uma despedida temporária
+
+A manhã começou normalmente a bordo do porta-aviões. As equipes estavam em seus setores, os responsáveis pela manutenção acompanhavam as tarefas do dia e os integrantes da 141 seguiam a rotina estabelecida desde a transferência da unidade para a embarcação.
+
+Mas, para o protagonista, aquele dia seria diferente.
+
+Em um dos espaços de comando, ele observava os últimos relatórios antes de sair. Não havia nenhuma crise dentro da organização que exigisse sua presença constante. A estrutura estava funcionando e os responsáveis por cada setor conheciam suas atribuições.
+
+Um integrante entrou com uma pasta.
+
+**Integrante da 141:** — Os relatórios estão atualizados. Os responsáveis pelos setores já receberam as informações sobre sua ausência.
+
+**Protagonista:** — E a rotina?
+
+**Integrante da 141:** — Continua normalmente. Não temos nada pendente que precise esperar pelo seu retorno.
+
+O protagonista fechou a pasta.
+
+**Protagonista:** — Quero que continue assim. Não estou saindo para deixar um problema para vocês resolverem depois.
+
+**Integrante da 141:** — Entendido.
+
+**Protagonista:** — A 141 continua aqui, na região de Los Santos. O porta-aviões permanece como nossa base. Minha viagem não muda nada disso.
+
+**Integrante da 141:** — Ninguém está tratando a viagem como uma transferência, comandante.
+
+O protagonista sorriu discretamente.
+
+**Protagonista:** — Ótimo. E não precisam me ligar por qualquer coisa pequena. Usem o bom senso. Se realmente precisarem de mim, sabem como me encontrar.
+
+**Integrante da 141:** — Pode deixar.
+
+O integrante se retirou. O protagonista ficou alguns segundos observando o ambiente. A caveira com o número 141 e a inscrição TASK FORCE OPS estava presente em um dos painéis da sala.
+
+A organização havia passado por muita coisa nos últimos meses. A compra do porta-aviões, a adaptação da embarcação, a transferência da frota e a mudança da rotina pública haviam transformado a maneira como a unidade funcionava.
+
+Agora, ele podia se afastar por alguns dias sem que tudo dependesse de sua presença.
+
+E, pela primeira vez em bastante tempo, não estava saindo para resolver um problema.
+
+Estava indo conhecer outro lugar.
+
+## 2. Um passageiro inesperado no aeroporto
+
+Algumas horas depois, o protagonista já estava em Los Santos, longe da embarcação. A viagem havia sido organizada com antecedência e o transporte até Leonida estava reservado.
+
+Ele não pretendia levar uma comitiva, veículos da organização ou integrantes da 141. Era uma viagem pessoal, e queria que continuasse sendo assim.
+
+No terminal reservado para voos fretados, o protagonista conferiu o horário mais uma vez.
+
+Lester ainda não havia chegado.
+
+Não demorou muito até que ele aparecesse carregando uma pequena bagagem. Caminhava com sua expressão habitual, observando o movimento ao redor como se já estivesse procurando alguma coisa interessante.
+
+**Lester:** — Espero que não tenha saído sem mim.
+
+**Protagonista:** — Pensei nisso por alguns segundos.
+
+**Lester:** — Muito engraçado.
+
+**Protagonista:** — Você está atrasado.
+
+**Lester:** — Estou dentro do horário. Existe uma diferença entre chegar atrasado e fazer alguém esperar o suficiente para perceber que a viagem começou.
+
+O protagonista olhou para a bagagem de Lester.
+
+**Protagonista:** — Só isso?
+
+**Lester:** — Não estamos nos mudando. São alguns dias fora, talvez um pouco mais, dependendo do que encontrarmos.
+
+**Protagonista:** — Você fala como se já estivesse planejando alguma coisa.
+
+**Lester:** — Estou apenas sendo otimista.
+
+**Protagonista:** — Quando você diz isso, normalmente significa que alguém vai acabar tendo muito trabalho.
+
+Lester soltou uma risada curta.
+
+**Lester:** — E é exatamente por isso que achei melhor viajar com você.
+
+Os dois seguiram para o balcão de atendimento. O funcionário conferiu os dados da reserva e confirmou que estava tudo certo.
+
+**Funcionário do terminal:** — Senhores, a aeronave está preparada. Assim que concluirmos a conferência, poderão embarcar.
+
+**Protagonista:** — Perfeito.
+
+**Lester:** — Quanto tempo de viagem?
+
+**Funcionário do terminal:** — O percurso até Vice City deve levar algumas horas. O piloto informará qualquer alteração.
+
+Lester olhou para o protagonista.
+
+**Lester:** — Algumas horas. Tempo suficiente para começar a pensar no que vamos fazer.
+
+**Protagonista:** — Ou para você ficar quieto por alguns minutos.
+
+**Lester:** — Não faça exigências impossíveis logo no primeiro dia.
+
+O protagonista sorriu e entregou os documentos ao funcionário.
+
+A viagem estava oficialmente prestes a começar.
+
+## 3. Deixando Los Santos para trás — por enquanto
+
+A aeronave deixou o terminal e começou a ganhar altitude.
+
+Pela janela, Los Santos foi ficando menor. Os prédios, as avenidas e o litoral que haviam feito parte da rotina do protagonista durante tanto tempo começaram a desaparecer na distância.
+
+Lester observava a paisagem, aparentemente satisfeito com a decisão de viajar.
+
+**Lester:** — Você realmente precisava sair um pouco de lá.
+
+**Protagonista:** — Los Santos não é exatamente um lugar silencioso.
+
+**Lester:** — Essa é uma maneira educada de descrever a cidade.
+
+**Protagonista:** — E você não ajudou muito a torná-la mais tranquila ao longo dos anos.
+
+**Lester:** — Não sei do que está falando.
+
+**Protagonista:** — Claro que não.
+
+Lester ajeitou-se no assento.
+
+**Lester:** — Mas falando sério, você passou muito tempo concentrado na 141. O porta-aviões, os veículos, os integrantes, os negócios... É bastante coisa para administrar.
+
+**Protagonista:** — A organização precisava de uma estrutura melhor. Agora ela tem.
+
+**Lester:** — E você finalmente resolveu aproveitar um pouco disso.
+
+**Protagonista:** — Não é só por causa do dinheiro.
+
+**Lester:** — Não? Porque, considerando os números que você me contou, acho que podemos descartar a possibilidade de estar viajando por falta de dinheiro.
+
+O protagonista riu.
+
+**Protagonista:** — Não pretendo passar a viagem falando de patrimônio.
+
+**Lester:** — Ainda bem. Seria uma conversa bastante longa.
+
+**Protagonista:** — Você foi quem pediu para vir.
+
+**Lester:** — E continuo achando que foi uma excelente ideia.
+
+Por alguns minutos, os dois ficaram observando a paisagem.
+
+**Lester:** — Você já esteve em Vice City?
+
+**Protagonista:** — Não dessa maneira.
+
+**Lester:** — Então temos alguma coisa em comum. Um lugar novo para conhecer.
+
+**Protagonista:** — Não acredito que você tenha comprado uma passagem para fazer turismo.
+
+**Lester:** — Não estou dizendo que seja apenas turismo.
+
+O protagonista virou o rosto na direção dele.
+
+**Protagonista:** — Lá vem.
+
+**Lester:** — Não estou falando de um plano fechado. Só conheço algumas informações sobre Leonida e sei que existem oportunidades interessantes por lá.
+
+**Protagonista:** — Oportunidades de que tipo?
+
+**Lester:** — Ainda não tenho uma resposta que valha a pena apresentar.
+
+**Protagonista:** — Finalmente uma resposta honesta.
+
+**Lester:** — Estou tentando melhorar minha imagem.
+
+**Protagonista:** — Não está funcionando muito bem.
+
+Os dois riram. A conversa mudou de assunto, mas a curiosidade sobre Leonida continuou presente.
+
+## 4. A chegada a Vice City
+
+O anúncio de aproximação interrompeu a conversa. Do lado de fora, a paisagem começava a mudar. O litoral de Leonida aparecia sob a luz do dia, e, mais adiante, a região urbana de Vice City ocupava o horizonte.
+
+Lester se aproximou da janela.
+
+**Lester:** — Bem... parece que chegamos.
+
+**Protagonista:** — Pelo menos dessa vez você não precisou convencer ninguém a fugir de uma situação complicada para conseguir viajar.
+
+**Lester:** — Não estrague o momento.
+
+A aeronave iniciou a aproximação e, pouco depois, pousou.
+
+Os dois desembarcaram e seguiram pelo terminal. O movimento era diferente daquele que conheciam em Los Santos. Havia turistas, trabalhadores, famílias e pessoas que pareciam estar com pressa para chegar a algum lugar.
+
+Um funcionário do aeroporto conferiu a documentação e indicou a saída.
+
+**Funcionário do aeroporto:** — Bem-vindos a Vice City. O transporte reservado está aguardando na área externa.
+
+**Protagonista:** — Obrigado.
+
+Ao atravessarem as portas, sentiram o calor e ouviram o barulho característico da cidade. Motores, conversas, anúncios e música se misturavam em uma recepção bastante diferente da que haviam deixado para trás.
+
+Lester olhou ao redor.
+
+**Lester:** — Preciso admitir que é interessante.
+
+**Protagonista:** — Ainda estamos no aeroporto.
+
+**Lester:** — E já é mais interessante do que algumas reuniões que tive em Los Santos.
+
+**Protagonista:** — Isso não é uma medida muito difícil de superar.
+
+O transporte reservado os aguardava. O motorista abriu o porta-malas para acomodar a bagagem.
+
+**Motorista:** — Boa tarde. Para onde vamos?
+
+O protagonista informou o endereço da hospedagem.
+
+**Motorista:** — Certo. O trajeto deve levar alguns minutos, dependendo do trânsito.
+
+**Lester:** — Espero que o trânsito daqui seja melhor do que o de Los Santos.
+
+O motorista sorriu.
+
+**Motorista:** — Então talvez seja melhor não criar expectativas muito altas.
+
+Lester olhou para o protagonista.
+
+**Lester:** — Já estamos encontrando semelhanças.
+
+## 5. Uma cidade que não espera pelos visitantes
+
+Durante o trajeto, Vice City se revelou aos poucos.
+
+As avenidas eram movimentadas, os edifícios apareciam entre estabelecimentos comerciais e a presença de turistas era evidente. Havia carros de luxo, veículos comuns, motocicletas e pessoas atravessando as ruas como se o movimento da cidade não tivesse qualquer interesse em esperar por quem acabara de chegar.
+
+O protagonista observava tudo com atenção.
+
+**Protagonista:** — É maior do que eu imaginava.
+
+**Lester:** — E ainda não vimos quase nada.
+
+**Protagonista:** — Você já está pensando em sair procurando alguma coisa?
+
+**Lester:** — Estou pensando em conhecer o terreno.
+
+**Protagonista:** — Você acabou de dizer que não tinha um plano.
+
+**Lester:** — E continuo sem ter. Conhecer um lugar não significa necessariamente estar preparando alguma coisa.
+
+O motorista entrou em uma avenida mais movimentada.
+
+**Motorista:** — Primeira vez em Vice City?
+
+**Protagonista:** — Sim.
+
+**Motorista:** — Então recomendo que não tentem conhecer tudo em um único dia. A cidade tem muita coisa para oferecer.
+
+**Lester:** — Estamos com tempo.
+
+**Motorista:** — Isso é bom. Muita gente chega aqui achando que consegue conhecer tudo em um fim de semana.
+
+O protagonista sorriu.
+
+**Protagonista:** — Não temos essa pressa.
+
+O veículo passou por uma sequência de estabelecimentos e áreas comerciais. Em uma esquina, alguns turistas tiravam fotografias, enquanto um comerciante organizava as mesas de seu estabelecimento.
+
+Mais adiante, uma viatura passou pela avenida. O motorista reduziu a velocidade para dar passagem.
+
+Lester acompanhou o veículo com os olhos.
+
+**Lester:** — Polícia local.
+
+**Protagonista:** — Também temos em Los Santos.
+
+**Lester:** — Eu sei. Só estou dizendo que estamos em outro estado, com outras pessoas e outras regras.
+
+**Protagonista:** — E não viemos procurar problemas com a polícia.
+
+**Lester:** — Não disse que viemos.
+
+O protagonista voltou a olhar pela janela.
+
+Aquela viagem não tinha qualquer relação com a mudança de base da 141. A unidade continuava em Los Santos, e ninguém de Leonida precisava saber quem ele era ou qual era a dimensão de sua organização.
+
+Naquele momento, eram apenas dois visitantes chegando a uma cidade nova.
+
+## 6. A primeira noite
+
+A hospedagem escolhida ficava em uma região movimentada, mas suficientemente afastada das principais avenidas para permitir algum descanso.
+
+Depois de realizar o check-in, os dois subiram e deixaram a bagagem nos quartos.
+
+Lester foi o primeiro a aparecer novamente no corredor.
+
+**Lester:** — Então, qual é o plano para hoje?
+
+**Protagonista:** — Comer alguma coisa e descansar.
+
+**Lester:** — Só isso?
+
+**Protagonista:** — Você acabou de viajar algumas horas. Eu também. Amanhã podemos começar a conhecer a cidade.
+
+**Lester:** — Está bem. Mas quero deixar registrado que não atravessei o estado para passar a noite inteira no hotel.
+
+**Protagonista:** — Pode registrar.
+
+Os dois saíram e encontraram um estabelecimento próximo. Escolheram uma mesa e fizeram o pedido.
+
+Enquanto esperavam, Lester observou as pessoas ao redor. Havia moradores conversando depois do trabalho, turistas tentando decidir o que fazer durante a noite e funcionários organizando o salão.
+
+**Lester:** — Olhe só. Pessoas normais tendo uma noite normal.
+
+**Protagonista:** — Você parece surpreso.
+
+**Lester:** — Estou apenas observando.
+
+**Protagonista:** — Tente fazer isso sem procurar uma oportunidade em cada pessoa que passa.
+
+**Lester:** — Não prometo nada.
+
+A comida chegou, e os dois passaram algum tempo conversando sobre a viagem, as diferenças entre as cidades e o que gostariam de conhecer nos próximos dias.
+
+Em determinado momento, Lester ficou mais sério.
+
+**Lester:** — Sabe, não é só sobre encontrar um golpe.
+
+**Protagonista:** — Não?
+
+**Lester:** — Não exatamente. Faz tempo que não saímos de Los Santos sem ter alguém esperando uma decisão nossa. Achei que seria interessante mudar um pouco o ambiente.
+
+O protagonista observou Lester por alguns segundos.
+
+**Protagonista:** — Você poderia ter dito isso quando me ligou.
+
+**Lester:** — E perder a oportunidade de fazer parecer que tinha uma grande oportunidade esperando por nós?
+
+**Protagonista:** — Você realmente não muda.
+
+**Lester:** — Algumas coisas não precisam mudar.
+
+O protagonista sorriu.
+
+A conversa seguiu sem pressa. Pela primeira vez em muito tempo, os dois não precisavam resolver nada naquela noite.
+
+## 7. Enquanto isso, em Leonida...
+
+Em outra região de Vice City, o chefe de polícia de Los Santos continuava aproveitando suas férias.
+
+Naquela tarde, ele havia conhecido mais alguns pontos da cidade acompanhado pelo chefe de polícia de Leonida. O passeio terminou em um estabelecimento tranquilo, onde os dois decidiram fazer uma pausa antes de voltar ao hotel.
+
+**Chefe de polícia de Leonida:** — Está começando a se acostumar com a cidade?
+
+**Chefe de polícia de Los Santos:** — Um pouco. Ainda tenho a sensação de que estou esperando alguém me chamar de volta para Los Santos.
+
+**Chefe de polícia de Leonida:** — Talvez seja justamente por isso que você precisava vir.
+
+**Chefe de polícia de Los Santos:** — Talvez.
+
+O chefe de Leonida apoiou a xícara sobre a mesa.
+
+**Chefe de polícia de Leonida:** — E a equipe? Está conseguindo cuidar das coisas sem você?
+
+**Chefe de polícia de Los Santos:** — Até agora, sim. A investigadora está conduzindo os relatórios e as equipes continuam acompanhando as ocorrências.
+
+**Chefe de polícia de Leonida:** — Então aproveite. Você não precisa resolver tudo daqui.
+
+O visitante olhou para a rua.
+
+**Chefe de polícia de Los Santos:** — Estou tentando aprender isso.
+
+Os dois continuaram conversando. Nenhum deles sabia que outro visitante de Los Santos havia chegado à cidade naquele mesmo dia.
+
+Não havia motivo para que soubessem.
+
+O chefe estava aproveitando suas férias, enquanto o protagonista e Lester começavam a descobrir Vice City por conta própria.
+
+Os caminhos ainda não haviam se cruzado.
+
+## 8. A primeira pista
+
+Na manhã seguinte, Lester acordou antes do protagonista.
+
+Quando o outro apareceu, encontrou-o sentado próximo à janela, observando algumas informações no telefone.
+
+**Protagonista:** — Já está trabalhando?
+
+**Lester:** — Depende do que você considera trabalho.
+
+**Protagonista:** — Conhecendo você, provavelmente é alguma coisa que vai me dar dor de cabeça.
+
+**Lester:** — Encontrei uma informação interessante.
+
+O protagonista puxou uma cadeira.
+
+**Protagonista:** — Sobre o quê?
+
+**Lester:** — Ainda é cedo para dizer. Antes de chegarmos, eu tinha algumas referências sobre pessoas e negócios que operam por aqui. Ontem, enquanto estávamos na cidade, consegui confirmar que pelo menos uma dessas informações merece atenção.
+
+**Protagonista:** — Você já tinha isso antes da viagem e não me contou?
+
+**Lester:** — Eu tinha informações incompletas. Não queria apresentar algo como uma oportunidade quando poderia ser apenas um boato.
+
+**Protagonista:** — E agora?
+
+**Lester:** — Agora temos um motivo para investigar melhor. Mas não estou dizendo que devemos aceitar qualquer coisa só porque parece interessante.
+
+O protagonista ficou em silêncio por alguns segundos.
+
+**Protagonista:** — Certo. Primeiro quero conhecer a cidade. Depois você me mostra o que encontrou.
+
+**Lester:** — Justo.
+
+**Protagonista:** — E nada de assumir compromissos em meu nome.
+
+**Lester:** — Eu jamais faria isso.
+
+O protagonista lançou um olhar desconfiado.
+
+**Lester:** — Está bem. Não faria sem conversar antes.
+
+**Protagonista:** — Melhorou.
+
+Lester guardou o telefone.
+
+**Lester:** — Então temos o dia livre. Podemos conhecer algumas regiões, observar como a cidade funciona e, mais tarde, conversamos sobre aquela informação.
+
+**Protagonista:** — É um começo.
+
+Os dois se prepararam para sair.
+
+Pela janela, Vice City já estava movimentada. Os estabelecimentos abriam, os veículos ocupavam as avenidas e os moradores seguiam com suas rotinas.
+
+Em Los Santos, a 141 continuava funcionando a partir do porta-aviões. A investigadora permanecia responsável pelo acompanhamento das ocorrências, e o chefe de polícia ainda tinha parte de suas férias pela frente.
+
+O protagonista e Lester finalmente estavam em Leonida.
+
+Ainda não havia golpe, acordo ou compromisso assumido. Havia apenas uma cidade nova, algumas informações incompletas e a possibilidade de encontrar algo que justificasse aquela viagem.
+
+**A viagem havia começado. E Leonida ainda não sabia o que os dois visitantes estavam procurando.**
+
+
+## Registro de continuidade — capítulos 1 a 14
+
+- A 141 Task Force OPS permanece no porta-aviões, na região de Los Santos. A viagem do protagonista não representa mudança de base nem transferência da unidade.
+- Antes de partir, o protagonista confirma que os responsáveis pela 141 manterão a rotina durante sua ausência.
+- O protagonista viaja a Leonida acompanhado por Lester. A viagem é pessoal; nenhum integrante da 141 acompanha os dois.
+- O protagonista e Lester chegam a Vice City, hospedam-se e começam a conhecer a cidade. Não assumem compromisso nem iniciam um golpe no Capítulo 14.
+- Lester menciona informações preliminares sobre pessoas e negócios em Leonida. A possível oportunidade ainda precisa ser investigada.
+- O chefe de polícia de Los Santos continua de férias e mantém contato cordial com o chefe de polícia de Leonida. Os dois ainda não encontraram o protagonista ou Lester.
+- A investigadora permanece em Los Santos, acompanhando a equipe e as ocorrências enquanto o chefe está ausente.
+- O Capítulo 14 termina com o protagonista e Lester prestes a explorar Vice City e investigar a informação preliminar de Lester.
