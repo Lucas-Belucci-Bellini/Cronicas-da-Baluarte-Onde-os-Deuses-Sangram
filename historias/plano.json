@@ -69,6 +69,23 @@
       "original": "originais/roteiro.md",
       "pasta": "historias/roteiro",
       "cortes": []
+    },
+    {
+      "id": "gta-a-caveira-em-los-santos",
+      "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
+      "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
+      "pasta": "historias/gta-a-caveira-em-los-santos",
+      "cortes": [
+        { "linha": "# Capítulo 1 — A cidade reconhece o símbolo", "titulo": "Capítulo 1 — A cidade reconhece o símbolo" },
+        { "linha": "# Capítulo 2 — O homem por trás do símbolo", "titulo": "Capítulo 2 — O homem por trás do símbolo" },
+        { "linha": "# Capítulo 3 — O território tem dono?", "titulo": "Capítulo 3 — O território tem dono?" },
+        { "linha": "# Capítulo 4 — A frota encontra seu lugar", "titulo": "Capítulo 4 — A frota encontra seu lugar" },
+        { "linha": "# Capítulo 5 — O peso de uma frota", "titulo": "Capítulo 5 — O peso de uma frota" },
+        { "linha": "# Capítulo 6 — Operações nas sombras", "titulo": "Capítulo 6 — Operações nas sombras" },
+        { "linha": "# Capítulo 7 — Quando os outros começam a olhar", "titulo": "Capítulo 7 — Quando os outros começam a olhar" },
+        { "linha": "# Capítulo 8 — Três meses de fumaça", "titulo": "Capítulo 8 — Três meses de fumaça" },
+        { "linha": "## Referências e histórico", "titulo": "Referências e como manter o documento" }
+      ]
     }
   ]
 }

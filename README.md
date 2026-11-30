@@ -324,13 +324,14 @@ A lista de personagens não é considerada fechada.
 
 # 📚 Estrutura do repositório
 
-Os três textos originais ficam intactos em `originais/` e também separados em pastas, por arco ou equipe, em `historias/`:
+Os textos originais ficam intactos em `originais/` e também separados em pastas, por arco ou equipe, em `historias/`:
 
 | Original (`originais/`) | Separado em | Função |
 |---|---|---|
 | **Crônicas de Baluarte_ Onde os Deuses Sangram.md.md** | `historias/cronicas-da-baluarte/` (25 arcos) | Corpo principal da história |
 | **Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e Sierra.md** | `historias/equipes-da-baluarte/` (Nave de transporte + ALFA a SIERRA + imagens) | Informações e material relacionado às equipes da Baluarte |
 | **roteiro.md** | `historias/roteiro/` | Roteiros, diálogos, planejamento e desenvolvimento de cenas |
+| **História completa — GTA Online, GTA V e GTA VI (issue 13).md** | `historias/gta-a-caveira-em-los-santos/` (abertura, capítulos 1 a 8 e referências) | Fanfic nova, escrita na [issue #13](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/13); continuidade própria de GTA, sem crossover com a Baluarte |
 
 Os pontos de corte ficam em `historias/plano.json`; os tamanhos e SHA-256 de cada parte, em `historias/manifesto.json`.
 
@@ -357,6 +358,18 @@ cd site && npx vite preview
 ```
 
 Depois de editar um original em `originais/`, rode `./build.sh --separar` para refazer as partes; o build para se a verificação falhar. A página **Integridade** do site mostra o resultado.
+
+A fanfic de GTA é escrita na issue #13. Para trazer a versão mais nova da issue para o repositório:
+
+```bash
+ferramentas/puxar-issue.sh 13 "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md"
+```
+
+```bash
+./build.sh --separar
+```
+
+Se um capítulo novo for acrescentado na issue, inclua a linha do título dele em `historias/plano.json` para virar uma parte própria (sem isso ele fica junto do capítulo anterior, sem perder nada).
 
 Também em `docs/`: [inventário do repositório heistcrew](docs/inventario-heistcrew.md) e [catálogo das imagens do GTA Online](docs/catalogo-imagens-gta.md).
 
