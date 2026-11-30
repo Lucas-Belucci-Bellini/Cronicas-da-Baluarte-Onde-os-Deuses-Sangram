@@ -49,5 +49,8 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 10. **A última semana: o fim da fumaça?** — o encerramento do terceiro mês e a partida do chefe para Leonida.
 11. **O silêncio que não combina** — a mudança da 141 para o porta-aviões e as três semanas em que seu emblema deixa de aparecer nas ruas.
 
-A quantidade total de capítulos e arcos ainda não está definida. O Capítulo 12 poderá acompanhar o retorno do chefe de polícia e a reação ao relatório sobre a ausência pública da 141.
+### Arco III — Leonida em perspectiva
+12. **Bem-vindo a Leonida** — a chegada do chefe de Los Santos e sua recepção pelo chefe de polícia local.
+13. **Novas possibilidades** — as férias continuam em Leonida enquanto o protagonista planeja sua própria viagem com Lester.
 
+A quantidade total de capítulos e arcos permanece em aberto. O Arco III aproxima a narrativa de Leonida sem antecipar o encontro do protagonista com personagens locais nem sugerir que a 141 tenha mudado sua base.
