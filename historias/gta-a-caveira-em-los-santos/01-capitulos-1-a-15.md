@@ -2843,3 +2843,20 @@ Não sabiam que o porta-aviões seria a nova base da 141 Task Force OPS.
 E muito menos que, em algum lugar de Vice City, o comandante daquela organização já caminhava pela cidade acompanhado de Lester e dois integrantes da unidade.
 
 **A frota estava a caminho de Leonida. E, pela primeira vez, o estado começava a perceber que algo grande estava chegando.**
+
+## Registro de continuidade — capítulos 1 a 15
+
+- A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
+- O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
+- Os diálogos dos capítulos 1 a 15 identificam cada fala pelo papel de quem fala. Os dois integrantes que acompanham o protagonista são diferenciados como integrantes da 141 com passado nas forças especiais, sem nomes inventados.
+- O porta-aviões foi adquirido no Capítulo 3 e adaptado no Capítulo 4. Sua capacidade é de 250 vagas convencionais: 120 terrestres, 80 aéreas e 50 aquáticas. Terrorbyte e Kosatka possuem estruturas próprias, fora dessa contagem.
+- A 141 decidiu transferir sua base de operações de Los Santos para Leonida. O porta-aviões permanecerá na região de Leonida e será a nova base da organização.
+- A travessia do porta-aviões e da frota de apoio leva uma semana. O protagonista, Lester e dois integrantes da 141 com passado nas forças especiais chegam antes, por avião.
+- O grupo que acompanha o protagonista é um dos dezesseis grupos previstos para circular por Leonida. Não é um grupo adicional.
+- O plano estabelece dezesseis grupos da 141 circulando por diferentes regiões de Leonida, conhecendo as cidades e a rotina local. A presença não deve ser tratada como desfile ou demonstração de domínio territorial.
+- Lester acompanha o protagonista, mas não é apresentado como integrante formal da 141.
+- Lester tem uma informação preliminar sobre uma negociação privada em Leonida. O protagonista aceita ouvir a proposta, mas nenhum contrato, golpe ou compromisso foi assumido até o fim do Capítulo 15.
+- O chefe de polícia de Los Santos continua de férias em Leonida, acompanhado pelo chefe de polícia local. Eles ainda não encontraram o protagonista, Lester ou os integrantes da 141.
+- A investigadora continua em Los Santos. A polícia e o público ainda não sabem quem controla o porta-aviões que está se aproximando de Leonida.
+- No fim do Capítulo 15, Jason e Lucia veem uma reportagem sobre uma formação naval com um porta-aviões e embarcações de apoio. A identidade do proprietário permanece desconhecida.
+- Os valores financeiros do protagonista permanecem ficcionais: GTA$ 680 milhões em reservas disponíveis e patrimônio pessoal e empresarial estimado em GTA$ 2,3 bilhões.
