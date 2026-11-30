@@ -30,7 +30,7 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 - O bunker continua ativo; apenas parte de seus equipamentos e suprimentos é destinada ao porta-aviões.
 - A cronologia dos três meses é fixa: primeiro mês de violência e disputas; segundo mês de guerras entre outras organizações; na primeira semana do terceiro mês, a 141 Task Force OPS deixa de atuar publicamente nas ruas de Los Santos e passa a operar a partir do porta-aviões. Os conflitos entre outras organizações continuam pelo restante do mês.
 - Ao final do terceiro mês, a maior parte da frota da 141 já está embarcada. Algumas embarcações menores ainda estão escondidas e serão levadas depois com apoio da Kosatka. A polícia não conhece esse detalhe.
-- No fim do terceiro mês, o chefe de polícia parte para três semanas de férias em Leonida. Isso não significa que personagens de GTA VI já conheçam o protagonista.
+- No fim do terceiro mês, o chefe de polícia parte para três semanas de férias em Leonida. Durante esse período, a 141 decide transferir sua base de operações de Los Santos para Leonida.
 
 ## Índice
 
@@ -51,6 +51,8 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 
 ### Arco III — Leonida em perspectiva
 12. **Bem-vindo a Leonida** — a chegada do chefe de Los Santos e sua recepção pelo chefe de polícia local.
-13. **Novas possibilidades** — as férias continuam em Leonida enquanto o protagonista planeja sua própria viagem com Lester.
+13. **Novas possibilidades** — as férias continuam em Leonida enquanto o protagonista planeja sua viagem com Lester.
+14. **Rumo a Leonida** — o protagonista confirma a transferência da base da 141, define os dezesseis grupos e parte com Lester e dois integrantes da unidade.
+15. **Sete dias no horizonte** — o grupo conhece Leonida enquanto o porta-aviões atravessa o oceano; Jason e Lucia veem a notícia da formação naval sem saber quem está chegando.
 
-A quantidade total de capítulos e arcos permanece em aberto. O Arco III aproxima a narrativa de Leonida sem antecipar o encontro do protagonista com personagens locais nem sugerir que a 141 tenha mudado sua base.
+A quantidade total de capítulos e arcos permanece em aberto. A 141 deixa Los Santos e estabelece Leonida como sua nova base de operações. O porta-aviões chega uma semana depois do início da travessia, enquanto o protagonista e seu grupo chegam antes por avião.
