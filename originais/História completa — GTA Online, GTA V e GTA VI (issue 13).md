@@ -1,2086 +1,863 @@
 # História completa — GTA Online → GTA V → GTA VI
 
-Este é o **documento central da história inteira**. Todos os capítulos serão reunidos aqui, em ordem, para que a narrativa tenha uma única referência de continuidade. Cada novo capítulo será acrescentado neste Issue conforme for escrito e aprovado.
+Este é o documento central da história. Os capítulos são publicados em sequência e reunidos no leitor do projeto para preservar a continuidade.
 
-A história começa no universo de **GTA Online**, acompanha a trajetória do protagonista e, no desenvolvimento futuro, conecta acontecimentos e personagens de **GTA V** e **GTA VI**.
+A narrativa começa em **GTA Online**, acompanha o protagonista e sua organização em Los Santos e, mais adiante, poderá avançar para os acontecimentos e personagens de **GTA V** e **GTA VI**. A chegada a esses períodos será gradual: nenhum encontro, vínculo ou acontecimento futuro será antecipado sem construção narrativa.
 
-## Premissa geral
+## Premissa
 
-O protagonista é o personagem controlado pelo jogador no GTA Online. Ele é o centro da narrativa e continuará sendo o protagonista ao longo da história. Os personagens oficiais de GTA Online, GTA V e GTA VI poderão cruzar seu caminho e interagir com ele à medida que a cronologia avançar.
+O protagonista é o personagem controlado pelo autor no GTA Online. Ele lidera uma organização identificada pelo símbolo de uma caveira, mas permanece sem nome, idade, aparência ou passado definidos. A organização também continua sem nome oficial.
 
-A narrativa não começa diretamente em GTA V ou GTA VI: primeiro vamos construir a trajetória do protagonista em GTA Online, sua organização, seus relacionamentos, seus veículos, seus negócios e sua influência em Los Santos.
+A história é independente de Crônicas da Baluarte e de outros universos ficcionais externos. A 141 Task Force OPS faz parte desta continuidade como uma força própria; sua relação institucional com os demais grupos será mostrada pelos acontecimentos, sem presumir subordinação ou fusão.
 
-## Estrutura de continuidade
+## Regras de continuidade
 
-1. **GTA Online — início da história:** apresentação do protagonista, da organização, do símbolo da caveira e da sua trajetória em Los Santos.
-2. **Transição e acontecimentos de GTA V:** personagens e eventos de GTA V passam a integrar a continuidade quando a história chegar a esse período. Michael, Franklin, Trevor e outros personagens poderão interagir com o protagonista de forma coerente com suas personalidades e histórias.
-3. **GTA VI — expansão para Leonida:** a narrativa avança até o universo de GTA VI. Personagens de GTA V, GTA VI e GTA Online poderão se encontrar e interagir com o protagonista e entre si.
-
-A ordem e os acontecimentos específicos dessas fases serão definidos capítulo a capítulo. Não antecipar encontros, relações ou eventos antes de serem estabelecidos na narrativa.
-
-## Regras permanentes da história
-
-- O personagem do jogador é o protagonista central; não será substituído por personagens oficiais.
 - O protagonista permanece sem nome até decisão expressa do autor.
-- Os personagens oficiais devem manter personalidades, objetivos e interesses próprios. Não serão tratados automaticamente como subordinados do protagonista.
-- Alianças, rivalidades, amizades, conflitos e traições devem ser construídos ao longo da narrativa, sem presumir relações prévias.
-- A história começa em GTA Online e evolui gradualmente para GTA V e GTA VI.
-- Os veículos da coleção pessoal do autor no GTA Online devem ser integrados organicamente às cenas. Não transformar capítulos em listas de veículos.
-- Não atribuir ao protagonista veículos, propriedades ou recursos cuja posse não esteja confirmada.
-- O símbolo da caveira está associado à organização, mas seu significado definitivo permanece em aberto até ser desenvolvido na história.
-- A caracterização do chefe de polícia será ajustada conforme as decisões do autor. Não inventar nome, passado ou motivações antes dessa definição.
-- A história é uma continuidade própria dentro dos universos de GTA. Não estabelecer crossover com Baluarte ou outros universos ficcionais externos.
-- Preservar consequências e continuidade entre capítulos. Informações ainda não decididas devem permanecer em aberto, sem serem tratadas como fatos.
-- Dar voz própria aos personagens por meio de diálogos naturais: as falas devem revelar dúvidas, preocupações, discordâncias, personalidade e diferentes interpretações dos acontecimentos, e não servir apenas para transmitir informações ao leitor.
-- Manter diferenças de voz sem inventar nomes ou biografias ainda não aprovados: o protagonista tende a falar de forma direta e ponderada; o chefe de polícia é exigente e desconfiado de conclusões sem provas; a investigadora é analítica e questionadora; os integrantes da organização podem demonstrar opiniões, receios e prioridades diferentes.
-- Incluir, quando fizer sentido, a perspectiva de pessoas afetadas pelos acontecimentos, para que a cidade não seja apenas um cenário e suas consequências sejam percebidas pelos leitores.
+- O chefe de polícia e a investigadora também permanecem sem nomes e sem biografias inventadas.
+- Personagens oficiais de GTA devem manter personalidade, objetivos e interesses próprios quando entrarem na história.
+- Alianças, rivalidades e relações são construídas em cena; não são presumidas.
+- Veículos e propriedades confirmados são integrados organicamente, sem transformar capítulos em inventários.
+- A caveira identifica a organização, mas seu significado definitivo continua em aberto.
+- A polícia não pode transformar rumores, semelhanças ou coincidências em provas.
+- Os diálogos devem diferenciar as vozes, revelar preocupações e permitir discordâncias reais.
+- Los Santos precisa continuar parecendo uma cidade habitada: moradores, comerciantes, trabalhadores e policiais também sentem as consequências.
+- A violência é narrada pelo impacto humano e pelas consequências, não por métodos ou procedimentos replicáveis.
+- A capacidade do porta-aviões é de **250 vagas convencionais**: 120 terrestres, 80 aéreas e 50 aquáticas. O Terrorbyte e a Kosatka possuem estruturas próprias, fora dessa contagem. Equipamentos e suprimentos militares não consomem essas vagas.
+- O bunker continua ativo; apenas parte de seus equipamentos e suprimentos é destinada ao porta-aviões.
+- A cronologia dos três meses é fixa: primeiro mês de violência e disputas; segundo mês de guerras entre organizações; na primeira semana do terceiro mês, a 141 Task Force OPS deixa de atuar publicamente em Los Santos e passa a operar a partir do porta-aviões; os conflitos entre outras organizações continuam pelo restante do mês.
+- Ao final do terceiro mês, a maior parte da frota da caveira já está embarcada. Algumas embarcações menores ainda estão escondidas e serão levadas depois com apoio da Kosatka. A polícia não conhece esse detalhe.
+- No fim do terceiro mês, o chefe de polícia parte para três semanas de férias em Leonida. Isso não significa que personagens de GTA VI já conheçam o protagonista.
 
-## Índice de capítulos
+## Índice
 
-### Arco inicial — A caveira em Los Santos
+### Arco I — A caveira em Los Santos
+1. **A cidade reconhece o símbolo** — os primeiros avistamentos e a reação da cidade.
+2. **O homem por trás do símbolo** — a investigação procura uma liderança; a organização mostra sua rotina.
+3. **O território tem dono?** — compra do porta-aviões e definição de sua capacidade.
+4. **A frota encontra seu lugar** — conclusão da adaptação e início do embarque.
+5. **O peso de uma frota** — chegada gradual dos veículos especiais.
+6. **Operações nas sombras** — atividades da organização sem exibir a caveira em todos os veículos.
+7. **Quando os outros começam a olhar** — outras organizações percebem a expansão.
 
-- **Capítulo 1 — A cidade reconhece o símbolo:** os primeiros avistamentos e o surgimento da identidade visual.
-- **Capítulo 2 — O homem por trás do símbolo:** a investigação começa a procurar uma liderança e a organização estabelece sua rotina interna.
+### Arco II — Três meses de fumaça
+8. **Três meses de fumaça** — expansão da estrutura militar em paralelo à crise de Los Santos e à saída da 141.
+9. **A primeira semana: uma cidade fora de controle** — a primeira semana do período pela perspectiva policial.
+10. **A última semana: o fim da fumaça?** — o encerramento do terceiro mês e a partida do chefe para Leonida.
 
-### Arco de expansão — A frota e as operações
-
-- **Capítulo 3 — O território tem dono?:** compra do porta-aviões e definição da capacidade e dos setores.
-- **Capítulo 4 — A frota encontra seu lugar:** conclusão da adaptação e início do embarque.
-- **Capítulo 5 — O peso de uma frota:** continuidade da transferência e organização dos veículos especiais.
-- **Capítulo 6 — Operações nas sombras:** atividades da organização em Los Santos e uso de veículos comuns que não exibem a caveira.
-- **Capítulo 7 — Quando os outros começam a olhar:** outros grupos percebem a expansão, enquanto a investigação policial tenta entender suas consequências.
-- **Capítulo 8 — Três meses de fumaça:** a organização inicia a transferência de parte dos recursos militares do bunker, enquanto Los Santos atravessa um período de violência e instabilidade.
-
-### Direção futura — Leonida
-
-A quantidade total de capítulos e arcos ainda não está definida. O autor sugeriu que, por volta do **Capítulo 10**, o chefe de polícia viaje a Leonida para tirar férias. A ideia fica registrada como planejamento futuro; o motivo, a duração e os acontecimentos durante a estadia serão definidos quando a história chegar a esse ponto. Não antecipar encontros ou consequências antes disso.
-
+O Capítulo 11 será desenvolvido somente depois da revisão e consolidação destes dez capítulos.
 
 # Capítulo 1 — A cidade reconhece o símbolo
 
-**Status:** revisão de voz e continuidade; versão ainda sujeita a futuras decisões autorais.  
 **Universo:** GTA Online.  
-**Local principal:** Los Santos.  
-**Perspectiva:** terceira pessoa, acompanhando a cidade, a investigação policial e os primeiros passos da organização.
+**Período:** início da história.  
+**Perspectiva:** terceira pessoa, alternando entre a cidade, a investigação e a organização.
 
 ---
 
-Los Santos nunca foi uma cidade silenciosa.
+Los Santos não precisava de um motivo para fazer barulho. O trânsito, as obras intermináveis, a música que escapava das casas noturnas e as sirenes que atravessavam os bairros já compunham a trilha sonora habitual da cidade.
 
-Mesmo durante a madrugada, quando boa parte da população tentava dormir, havia motores acelerando nas avenidas, helicópteros cruzando o céu, sirenes cortando os bairros e luzes permanecendo acesas nos prédios que dominavam o centro.
-
-Era uma cidade de oportunidades. Pelo menos era assim que os anúncios turísticos gostavam de descrevê-la.
-
-Na realidade, Los Santos também era uma cidade de interesses, disputas e pessoas que haviam aprendido a transformar qualquer oportunidade em dinheiro.
-
-Havia criminosos que controlavam esquinas, empresários que escondiam negócios ilegais atrás de fachadas respeitáveis e organizações que preferiam trabalhar longe dos olhos da população. Algumas duravam poucos meses. Outras conseguiam permanecer por anos, até que alguém cometesse um erro ou surgisse um adversário disposto a tomar tudo.
-
-A polícia conhecia aquele ciclo.
-
-O que ainda não conhecia era o grupo que começava a aparecer em diferentes partes da cidade.
-
-Tudo começou com um símbolo.
+Ainda assim, naquela semana, algumas pessoas começaram a reparar em uma coisa diferente.
 
 Uma caveira.
 
-### O primeiro avistamento
+O primeiro registro apareceu em uma gravação noturna. Um carro esportivo cruzava uma avenida e sumia entre os faróis. A imagem não permitia identificar o motorista, mas o desenho na lateral era nítido o bastante para chamar atenção.
 
-O primeiro registro relevante chegou durante a noite.
+O veículo era um **Pegassi Tempesta**.
 
-Uma câmera de segurança havia capturado um carro esportivo atravessando uma avenida de Los Santos. Nada de extraordinário: veículos caros eram comuns naquela região, e motoristas imprudentes faziam parte da rotina da cidade.
+Na manhã seguinte, uma testemunha relatou ter visto o mesmo símbolo em um **Vapid Ellie**. Pouco depois, outro registro mostrava uma **Karin Everon** estacionada em uma região diferente. Os modelos não tinham muito em comum. A marca, sim.
 
-O detalhe estava na lateral do automóvel.
+Na central, a investigadora colocou as imagens sobre a mesa do chefe de polícia.
 
-Uma caveira.
+— Três veículos diferentes, três lugares diferentes e o mesmo emblema — resumiu ela.
 
-O investigador responsável pelo registro inicialmente tratou aquilo como uma possível identificação de grupo. Não havia motivo suficiente para abrir uma investigação maior por causa de uma pintura, mas a situação mudou quando outra equipe encontrou o mesmo símbolo em um segundo veículo.
+O chefe examinou a fotografia do Tempesta.
 
-Era um Pegassi Tempesta.
+— Isso prova que alguém gosta de caveiras.
 
-O carro passou pelo centro sem parar. Não houve perseguição, colisão ou qualquer ocorrência que justificasse uma abordagem. Apenas seguiu seu caminho, misturando-se ao trânsito e desaparecendo entre os prédios.
+— Também pode indicar que existe uma ligação entre os proprietários.
 
-Algum tempo depois, outro relato chegou à central.
+— Pode. Mas ainda não prova.
 
-Dessa vez, um Vapid Ellie havia sido visto em uma região diferente. A descrição mencionava novamente a caveira.
+A investigadora puxou uma cadeira.
 
-Na manhã seguinte, havia mais registros.
+— O senhor sempre diz que precisamos olhar para o conjunto. Agora temos um conjunto.
 
-Uma picape Karin Everon. Outro esportivo. Um grupo de veículos seguindo pela mesma avenida. Em todos os relatos, aparecia alguma referência àquele mesmo desenho.
+— Temos três registros. Um conjunto começa a existir quando conseguimos demonstrar que as peças pertencem à mesma história.
 
-Os investigadores começaram a comparar os horários e as imagens.
+Ela soltou o ar pelo nariz, contrariada, mas não discutiu.
 
-Não era possível afirmar que todos os veículos pertenciam à mesma pessoa. Também não havia provas suficientes para determinar o tamanho da organização. Mas a repetição do símbolo era difícil de ignorar.
+— Então vou procurar a ligação.
 
-A cidade estava começando a perceber alguma coisa.
+— Procure. Só não escreva a conclusão antes de encontrá-la.
 
-E a polícia precisava descobrir o quê.
+### O outro lado da cidade
 
-### Uma investigação sem nome
+Em uma sala reservada, as mesmas imagens circulavam entre alguns integrantes da organização.
 
-Na central, as fotografias foram organizadas sobre uma mesa. Placas, horários, locais e descrições estavam reunidos em relatórios que ainda não ofereciam uma conclusão.
+Um deles estava incomodado.
 
-O chefe de polícia recebeu o material durante uma reunião.
+— A polícia já está juntando as fotografias. Não demorou nem uma semana.
 
-— Quantos registros temos até agora?
+O homem diante da mesa não desviou os olhos do relatório.
 
-— Confirmados, oito. Existem outros relatos, mas ainda estamos verificando se realmente estão relacionados.
+— A cidade tem câmeras em todo lugar. Não seria razoável esperar que ninguém percebesse.
 
-— E o símbolo?
+— Tem gente perguntando quem somos.
 
-— O mesmo em todos os casos em que conseguimos imagens.
+— E alguém respondeu?
 
-Uma fotografia foi colocada diante do chefe. Nela, o Pegassi Tempesta aparecia parcialmente iluminado por um poste. A caveira podia ser vista na lateral.
+— Cada um conta uma coisa. Alguns dizem que somos uma gangue nova. Outros acham que é só uma coleção de carros.
 
-— Identificaram o proprietário?
+Um terceiro integrante soltou uma risada curta.
 
-— Ainda não de maneira confiável. Alguns registros estão associados a nomes diferentes. Estamos verificando as informações.
+— Pelo menos ainda não decidiram que somos donos da cidade.
 
-O chefe observou as outras fotografias.
+O primeiro não achou graça.
 
-— Temos um grupo de veículos, um símbolo repetido e nenhum responsável identificado.
+— Não estou preocupado com o que dizem. Estou preocupado com o que podem descobrir.
 
-— É o que temos até agora.
+O protagonista finalmente fechou o relatório.
 
-— Então descubram se existe uma organização por trás disso. Não quero que uma suposição seja tratada como prova.
+— Então vamos separar as duas coisas. O que as pessoas imaginam não é o mesmo que sabem. Quero informações verificáveis, não uma sala inteira repetindo boatos.
 
-A reunião continuou.
+— E os veículos? — perguntou o terceiro.
 
-— Senhor, posso dizer o que me incomoda? — perguntou a investigadora quando os outros começaram a recolher os documentos.
+— Continuam sendo nossos. Não vou mudar tudo porque alguém tirou uma fotografia.
 
-— Deve.
+O primeiro integrante cruzou os braços.
 
-— O símbolo aparece em lugares diferentes, mas não temos uma ligação segura entre os proprietários. Estamos tentando montar um grupo a partir de fotografias.
+— Só não quero que a caveira atraia alguém que procure confusão.
 
-O chefe voltou os olhos para ela.
+— Também não quero. A marca representa a organização. Não é uma autorização para cada pessoa agir como quiser.
 
-— E você acha que estamos forçando a conclusão?
+A conversa terminou sem comemoração. O protagonista guardou as fotografias e saiu. Para ele, a atenção da cidade era um dado a ser acompanhado, não uma vitória.
 
-— Acho que estamos perto de fazer isso. A repetição merece atenção, mas ainda não nos diz quem está por trás dela.
+### O que a cidade enxerga
 
-Ele ficou alguns segundos em silêncio.
+Em uma lanchonete, dois clientes discutiam um vídeo que havia circulado nas redes.
 
-— Então escreva exatamente isso. Não quero que a primeira impressão vire a conclusão da investigação.
+— É o mesmo carro que vi perto da praia — disse um deles.
 
-A investigadora recolheu a pasta. Não parecia satisfeita, mas agora sabia qual seria o limite do relatório.
+— Você viu um carro preto. Metade de Los Santos tem carro preto.
 
-A polícia não sabia se estava diante de uma facção recém-criada, de um grupo já estabelecido ou de pessoas que haviam decidido adotar uma identidade em comum. Também não sabia se os veículos estavam circulando para chamar atenção ou simplesmente porque seus proprietários não tinham interesse em esconder a associação.
+— Tinha uma caveira na porta.
 
-Uma coisa, porém, estava evidente: a caveira já não aparecia por acaso.
+— Então talvez seja o mesmo. E daí?
 
-### Do outro lado da cidade
+O primeiro olhou pela janela.
 
-Enquanto a polícia tentava encontrar respostas, os responsáveis pelos veículos acompanhavam a repercussão.
+— Não sei. Só não gosto quando gente armada começa a aparecer por aqui.
 
-Em um local reservado, longe das movimentadas avenidas de Los Santos, algumas pessoas conversavam sobre os registros que começavam a circular.
+— Você viu alguém armado?
 
-Não havia comemoração.
+— Não. Mas é assim que os boatos começam.
 
-A atenção da cidade não significava necessariamente sucesso. Também podia atrair curiosos, concorrentes e autoridades interessadas em descobrir quem estava por trás da movimentação.
+A conversa foi interrompida pelo atendente, que pediu espaço para passar com uma bandeja. A cidade continuou funcionando, mas a pequena dúvida já havia encontrado lugar na rotina dos moradores.
 
-Sobre uma mesa estavam algumas fotografias dos veículos.
+Na central, a investigadora voltou a observar as fotografias. Não havia um rosto, um nome ou uma prova de comando. Havia apenas uma marca que se repetia e uma pergunta que ainda não tinha resposta.
 
-O Pegassi Tempesta aparecia em uma delas. Em outra, o Vapid Ellie estava estacionado próximo a um conjunto de prédios. Havia também uma imagem da Karin Everon, fotografada durante um deslocamento.
+O chefe passou atrás dela.
 
-Um dos integrantes interrompeu a conversa:
+— Alguma novidade?
 
-— A polícia já começou a juntar os registros.
+— Ainda não. Mas os relatos continuam chegando.
 
-O homem que estava próximo à mesa continuou observando as fotografias.
+— Então registre o que temos. Não o que as pessoas acham que viram.
 
-— Era questão de tempo.
+Ela olhou novamente para a caveira.
 
-— Estão tentando descobrir quem está por trás da caveira.
+— E se isso for só o começo?
 
-— E o que mais?
+— Então teremos tempo de descobrir. Não vamos transformar uma possibilidade em certeza antes da hora.
 
-— Por enquanto, nada confirmado. Mas já estão procurando uma ligação entre os veículos.
+Do outro lado da cidade, o protagonista recebia uma atualização semelhante. A caveira estava sendo reconhecida, mas ninguém fora de seu círculo sabia exatamente quem a carregava.
 
-O homem pegou uma das fotografias e a examinou por alguns segundos.
+Los Santos havia percebido o símbolo.
 
-Não parecia interessado em saber quantas pessoas haviam comentado sobre o símbolo. Queria saber o que estava acontecendo e quais informações já haviam chegado às autoridades.
-
-— Temos algum problema?
-
-— Não que tenha sido comunicado.
-
-— Então não inventem um.
-
-O integrante assentiu.
-
-O homem colocou a fotografia de volta sobre a mesa.
-
-A organização ainda estava construindo sua presença em Los Santos. Havia pessoas com diferentes responsabilidades, veículos espalhados pela cidade e recursos que não estavam disponíveis para qualquer grupo criminoso.
-
-Mas aquilo não significava que todos compreendiam o que estavam construindo.
-
-O símbolo poderia ser reconhecido por qualquer pessoa. O que existia por trás dele era outra história.
-
-— E os comentários? — perguntou o líder.
-
-— Tem gente curiosa. Alguns acham que somos uma gangue nova. Outros dizem que estamos tentando dominar a cidade.
-
-— A cidade fala demais.
-
-— Quer que a gente pare de circular?
-
-O líder demorou alguns segundos para responder.
-
-— Não vamos mudar tudo porque alguém começou a fazer perguntas. Mas ninguém deve confundir nossa presença com uma oportunidade para agir por conta própria.
-
-A conversa terminou sem discursos.
-
-Naquele lugar, não era necessário anunciar quem tomava as decisões.
-
-Todos sabiam.
-
-### A cidade começa a falar
-
-Nos dias seguintes, o símbolo apareceu em conversas, fotografias e relatos espalhados por Los Santos.
-
-Algumas pessoas diziam ter visto os veículos próximos a estabelecimentos comerciais. Outras afirmavam que haviam cruzado com pequenos grupos de carros durante a noite.
-
-As histórias começaram a crescer.
-
-Em uma lanchonete, dois clientes comentavam as imagens que tinham aparecido nas redes.
-
-— Você viu aquele carro com a caveira? — perguntou um deles.
-
-— Vi. E daí?
-
-— Dizem que tem um monte deles. Que estão montando alguma coisa.
-
-O outro olhou pela janela antes de responder.
-
-— Em Los Santos, sempre tem alguém montando alguma coisa. Só espero que não resolvam fazer isso na rua onde eu moro.
-
-A conversa terminou quando o atendente chamou o próximo pedido. Para eles, a caveira ainda era um rumor distante. Mas a possibilidade de que aquele grupo crescesse já começava a incomodar quem não tinha qualquer envolvimento com ele.
-
-Havia quem acreditasse que a caveira pertencia a uma organização internacional. Outros diziam que era apenas uma coleção de veículos personalizados. Também existiam aqueles que confundiam qualquer carro parecido com os modelos fotografados e passavam a aumentar os números sem qualquer confirmação.
-
-Em uma cidade como Los Santos, um boato podia atravessar bairros inteiros antes mesmo de alguém verificar sua origem.
-
-A polícia acompanhava a movimentação.
-
-Os investigadores analisavam os registros disponíveis, mas ainda não conseguiam estabelecer uma ligação definitiva entre os motoristas. A ausência de uma identidade confirmada dificultava entender a estrutura do grupo.
-
-O que mais chamava atenção não era a quantidade de veículos.
-
-Era a variedade.
-
-Um esportivo como o Tempesta transmitia uma imagem muito diferente de uma picape como a Everon. O Ellie tinha outra presença nas ruas. Cada automóvel parecia pertencer a um universo próprio, mas o símbolo criava uma ligação visual entre eles.
-
-Não era uma frota uniforme.
-
-Era uma coleção de veículos diferentes, reunidos por uma mesma identidade.
-
-E isso levantava uma pergunta: quem tinha recursos suficientes para manter aquela estrutura?
-
-### O homem por trás da caveira
-
-Naquela mesma noite, o líder recebeu um novo relatório.
-
-O documento reunia as informações que haviam sido consideradas relevantes: locais dos avistamentos, imagens disponíveis e observações sobre os veículos.
-
-Não havia uma conclusão definitiva.
-
-Ele leu o material em silêncio.
-
-— A polícia está tentando descobrir quem somos — comentou um dos integrantes.
-
-— Natural.
-
-— Eles já estão falando em uma facção.
-
-O líder deixou o relatório sobre a mesa.
-
-— Falar não significa saber.
-
-— E se começarem a investigar nossos contatos?
-
-— Eles vão investigar o que conseguirem encontrar.
-
-O integrante ficou em silêncio por um instante.
-
-— A cidade está percebendo nossa presença.
-
-O líder olhou para uma das fotografias.
-
-A caveira aparecia novamente. Um desenho simples, mas que agora começava a ser associado a um grupo que ainda não tinha apresentado seu nome oficialmente.
-
-— Então já perceberam o suficiente para fazer perguntas — respondeu.
-
-Ele se afastou da mesa.
-
-Não havia necessidade de transformar aquele momento em uma declaração pública. A organização não precisava explicar sua existência para toda Los Santos. Ainda havia muito a ser construído, e o líder não parecia disposto a permitir que a curiosidade externa determinasse o ritmo de seus próximos passos.
-
-Antes de sair, deu uma última orientação:
-
-— Quero saber o que estão falando sobre nós. Não apenas o que a polícia registra. A cidade inteira está observando, e nós também precisamos entender o que ela está enxergando.
-
-Ninguém contestou.
-
-O homem deixou a sala sem revelar qualquer informação que pudesse identificá-lo fora daquele círculo.
-
-Seu nome continuava desconhecido para a polícia.
-
-E, por enquanto, também para o restante de Los Santos.
-
-### O símbolo permanece
-
-Perto do fim da noite, uma nova gravação chegou à central.
-
-A imagem mostrava alguns veículos atravessando uma das avenidas movimentadas. Primeiro, um carro esportivo. Depois, outro veículo. Por último, uma picape.
-
-A caveira estava presente em mais de um deles.
-
-O investigador responsável pelo material chamou o chefe de polícia.
-
-— Senhor, encontramos outro registro.
-
-O chefe aproximou-se da tela.
-
-— É o mesmo grupo?
-
-— Ainda não podemos afirmar. Mas os veículos correspondem a modelos que já apareceram nos relatórios anteriores.
-
-O vídeo foi reproduzido novamente.
-
-Os automóveis seguiram pela avenida e desapareceram do enquadramento.
-
-Nenhum confronto aconteceu. Ninguém foi perseguido. Não havia uma ocorrência que explicasse, por si só, a movimentação.
-
-Mas a repetição começava a formar uma imagem.
-
-— Continuem cruzando as informações — determinou o chefe. — Quero saber quem são essas pessoas e o que existe por trás desse símbolo.
-
-O investigador confirmou e saiu.
-
-O chefe permaneceu diante do monitor por mais alguns instantes.
-
-Los Santos já tinha visto organizações surgirem antes. Algumas tentaram conquistar a cidade pela força. Outras compraram influência, construíram negócios e permaneceram escondidas até que fosse tarde demais para ignorá-las.
-
-Ainda era cedo para determinar em qual categoria aquela nova organização se encaixava.
-
-A polícia tinha fotografias.
-
-A cidade tinha rumores.
-
-E a organização tinha uma identidade que começava a ser reconhecida.
-
-Em algum lugar de Los Santos, o homem por trás da caveira continuava conduzindo seus próprios planos. Seu rosto ainda não estava nos relatórios, seu nome ainda não circulava nas investigações e suas intenções permaneciam desconhecidas.
-
-Mas uma coisa já havia mudado.
-
-A caveira não era mais apenas um desenho em alguns veículos.
-
-**Los Santos havia reconhecido o símbolo. Agora precisava descobrir quem o carregava.**
+Ainda não conhecia o homem por trás dele.
 
 ---
 
 # Capítulo 2 — O homem por trás do símbolo
 
-**Status:** revisão de voz e continuidade; versão ainda sujeita a futuras decisões autorais.  
 **Universo:** GTA Online.  
-**Continuidade:** começa após os acontecimentos do Capítulo 1.  
+**Continuidade:** sequência direta do Capítulo 1.  
 **Perspectiva:** terceira pessoa, alternando entre a investigação policial e a rotina do protagonista.
 
 ---
 
-A manhã seguinte não trouxe respostas para Los Santos.
+A caveira continuava aparecendo, mas a investigação já não se limitava aos veículos. A polícia começava a ouvir relatos sobre uma pessoa que coordenaria o grupo.
 
-Trouxe mais perguntas.
+A informação era vaga. Ainda assim, mudou a forma como o chefe de polícia observava os registros.
 
-A caveira continuava aparecendo em conversas, fotografias e relatos. Os veículos não formavam uma frota permanente, nem permaneciam concentrados em um único bairro. Às vezes eram vistos separados; em outras ocasiões, atravessavam as mesmas avenidas em sequência.
+— As testemunhas estão falando de um líder — explicou a investigadora.
 
-Para quem observava de longe, aquilo podia parecer uma demonstração de força.
+— As mesmas testemunhas que não conseguem identificar os motoristas?
 
-Para a polícia, ainda era um conjunto de peças sem uma imagem completa.
+— Algumas. Outras ouviram a informação de pessoas diferentes.
 
-O chefe de polícia voltou a analisar os relatórios. As fotografias do Pegassi Tempesta, do Vapid Ellie e da Karin Everon estavam entre as primeiras. Agora havia registros de outros veículos e novos relatos de pessoas que afirmavam conhecer alguém ligado ao grupo.
+— Então temos um rumor repetido.
 
-Nenhuma dessas informações, isoladamente, identificava o responsável.
-
-— O que mudou desde ontem? — perguntou.
-
-A investigadora abriu a pasta.
-
-— Temos mais relatos e algumas testemunhas. Ainda não conseguimos confirmar a ligação entre todos os veículos, mas os depoimentos apontam para a existência de uma organização.
-
-— Apontam ou comprovam?
-
-— Apontam, senhor.
-
-Ele assentiu.
-
-— Então continuamos sem uma confirmação.
-
-— Sim. Mas há uma diferença: as pessoas não estão falando somente de carros. Estão falando de alguém que estaria coordenando o grupo.
-
-O chefe ergueu os olhos.
-
-— Um líder.
-
-— É o que os relatos sugerem.
-
-Ele voltou às fotografias.
-
-Até aquele momento, a caveira havia sido o ponto em comum. Agora, pela primeira vez, a investigação começava a procurar algo por trás dela: uma pessoa capaz de reunir diferentes integrantes e manter algum tipo de organização.
-
-— Quero descobrir se essa pessoa existe — disse. — Não quero um nome inventado a partir de comentários. Quero fatos que possam ser verificados.
-
-A investigadora anotou a orientação.
-
-A busca estava mudando. Já não bastava encontrar o próximo veículo com o símbolo. Era necessário entender quem tomava as decisões.
-
-## Uma noite que não terminava com as luzes
-
-Em Vespucci Canals, a boate Tony's Fun House tinha sua própria rotina.
-
-Durante a noite, o estabelecimento recebia clientes, funcionários circulavam entre os ambientes e a música preenchia os espaços. Do lado de fora, a região seguia com o movimento habitual de Los Santos. Para quem passava pela entrada, era apenas mais uma casa noturna da cidade.
-
-Quando o movimento diminuía, porém, algumas atividades continuavam.
-
-Em uma área reservada, longe do salão principal, o protagonista examinava relatórios e conversava com pessoas responsáveis por diferentes partes de sua estrutura. Não precisava transformar cada assunto em uma reunião formal. Alguns problemas eram resolvidos com uma conversa breve; outros exigiam ouvir mais de uma pessoa antes de decidir.
-
-Naquela manhã, o responsável pela frota trouxe uma atualização.
-
-— Os veículos continuam sendo comentados. Tem gente tentando reconhecer cada modelo e descobrir quem está usando.
-
-O protagonista terminou de ler uma página antes de responder.
-
-— E o que conseguimos confirmar?
-
-— Que a repercussão aumentou. Sobre os rumores, ainda não temos como separar tudo o que é verdade do que as pessoas estão inventando.
-
-— Então não trate rumor como informação.
-
-O responsável assentiu.
-
-A boate não era a única parte da estrutura. Havia veículos, propriedades e pessoas com responsabilidades diferentes. Algumas atividades tinham relação direta com o funcionamento do estabelecimento; outras pertenciam a uma organização muito maior do que qualquer visitante conseguiria enxergar.
-
-O protagonista não precisava explicar tudo a todos.
-
-Precisava garantir que cada pessoa soubesse qual era sua responsabilidade.
-
-— A polícia está perguntando sobre a caveira — comentou outro integrante.
-
-— A polícia está fazendo o trabalho dela.
-
-— E nós?
-
-— Continuamos fazendo o nosso. Mas ninguém vai usar o símbolo como desculpa para criar confusão.
-
-O homem pareceu querer acrescentar alguma coisa, mas desistiu.
-
-O protagonista percebeu.
-
-— Fale.
-
-— Alguns acham que deveríamos mostrar que não estamos preocupados com a investigação.
-
-— Não estar preocupado não significa agir sem pensar.
-
-Ele fechou o relatório e o colocou sobre a mesa.
-
-— Não quero demonstrações feitas para alimentar conversa de rua. Não quero gente falando em nome da organização sem ter responsabilidade para isso. E não quero que alguém transforme a caveira em um convite para procurar problemas.
-
-Um dos integrantes, que até então permanecia calado, apoiou as mãos na mesa.
-
-— E se alguém achar que estamos recuando?
-
-O protagonista olhou para ele.
-
-— Então essa pessoa ainda não entendeu a diferença entre cautela e medo.
-
-— Tem gente que só respeita quem faz barulho.
-
-— E tem gente que confunde barulho com força. Não vamos organizar nossa vida para convencer esse tipo de pessoa.
-
-O integrante desviou os olhos para as fotografias.
-
-— Só não quero que a equipe pense que estamos ignorando o que acontece lá fora.
-
-— Não estamos ignorando. Estou pedindo que pensem antes de agir. São coisas diferentes.
-
-A orientação foi recebida sem discussão, mas não sem reflexão.
-
-O símbolo começava a representar algo para pessoas de fora. Dentro da organização, entretanto, ainda precisava existir uma compreensão comum sobre o que significava carregá-lo.
-
-## A estrutura que a cidade não via
-
-Mais tarde, o protagonista desceu até a garagem.
-
-Entre os veículos estava o Benefactor Terrorbyte. O grande veículo de comando ocupava um espaço próprio, longe da movimentação do salão. A Oppressor Mk II permanecia acomodada em seu compartimento, parte de um conjunto de recursos que não precisava aparecer nas avenidas para ser conhecido por quem trabalhava com ele.
-
-O protagonista observou os dois por alguns instantes.
-
-Em outro ponto da cidade, um HVY Nightshark também fazia parte de sua coleção. Era um veículo de presença imponente, diferente dos esportivos que haviam chamado a atenção nos primeiros relatos.
-
-A coleção dizia muito sobre os recursos disponíveis, mas não explicava a organização por inteiro.
-
-Carros podiam ser comprados. Garagens podiam ser preenchidas. Equipamentos podiam ser reunidos. Nada disso, por si só, criava confiança entre pessoas ou fazia uma estrutura funcionar.
-
-Um dos responsáveis se aproximou.
-
-— Está tudo em ordem?
-
-— Está.
-
-— O pessoal quer saber se os veículos devem continuar circulando.
-
-O protagonista olhou mais uma vez para o Terrorbyte.
-
-— Os veículos não são a organização. São parte dela.
-
-— Entendi.
-
-— Quero que isso fique claro para todos.
-
-O responsável confirmou e se afastou.
-
-O protagonista sabia que a cidade estava começando a associar a caveira aos automóveis. Era natural que as pessoas tentassem medir o tamanho do grupo pela quantidade de carros que viam nas ruas.
-
-Mas a parte mais importante não estava estacionada em uma avenida.
-
-Estava nas relações entre os integrantes, nas responsabilidades que cada um assumia e na capacidade de manter as decisões organizadas mesmo quando a cidade inteira começava a prestar atenção.
-
-## O que a polícia realmente procura
-
-Na central, a investigação também avançava.
-
-A equipe havia separado os relatos em grupos. Alguns mencionavam apenas veículos. Outros falavam de pessoas que pareciam se conhecer. Havia ainda testemunhas que descreviam encontros, embora nenhuma conseguisse oferecer uma identificação segura.
-
-A investigadora colocou uma nova folha sobre a mesa.
-
-— Conseguimos reunir depoimentos que parecem apontar para uma hierarquia.
-
-— Como assim?
-
-— Em mais de um relato, as pessoas descrevem alguém que chega e os outros passam a aguardar sua decisão. Não sabemos quem é, mas o comportamento sugere que existe uma liderança.
-
-O chefe leu o documento.
-
-— As testemunhas identificaram essa pessoa?
-
-— Não de forma confiável. Algumas não viram o rosto. Outras não têm certeza se estavam falando do mesmo indivíduo.
-
-— Então ainda não temos identidade.
-
-— Não, senhor.
-
-Ele deixou a folha junto às outras.
-
-— Mas temos uma direção melhor do que ontem.
-
-A investigadora concordou.
-
-O chefe caminhou até o quadro. A caveira aparecia em diversas fotografias, mas agora havia anotações sobre possíveis relações entre os ocupantes dos veículos. Os investigadores tentavam separar os membros do grupo de pessoas que apenas haviam cruzado seu caminho.
-
-A diferença era importante.
-
-Uma organização não era formada por todos que apareciam em uma fotografia. Era formada por quem participava de suas decisões, assumia responsabilidades e respondia a uma liderança.
-
-— Não quero que a investigação transforme qualquer pessoa que esteve perto de um desses carros em suspeita automática — disse o chefe. — Descubram quem tem ligação real com o grupo.
-
-— E o líder?
-
-— É o que estamos tentando encontrar.
-
-A investigadora fechou a pasta, mas não se levantou.
-
-— Há outra coisa, senhor. Algumas testemunhas parecem assustadas. Não sabem se querem voltar a falar conosco.
-
-— Assustadas com a organização?
-
-— Talvez. Ou com a ideia de se envolver em algo que não compreendem. Não podemos presumir o motivo.
+— Ou uma pista inicial.
 
 O chefe apoiou as mãos na mesa.
 
-— Então não as trate como números de um relatório. Quero depoimentos confiáveis, mas ninguém vai ser pressionado a preencher as lacunas que nós ainda temos.
+— Eu não disse para ignorar. Disse para não transformar isso em fato.
 
-A investigadora assentiu. Pela primeira vez naquela manhã, pareceu menos preocupada com a quantidade de páginas e mais com as pessoas que estavam por trás delas.
+Ela colocou outra fotografia à frente dele. Mostrava a fachada iluminada da **Tony's Fun House**, em Vespucci Canals.
 
-Ele voltou a observar o quadro.
+— O nome do estabelecimento apareceu em dois depoimentos. Não sabemos se existe uma ligação com o grupo, mas vale entender por que as pessoas o mencionam.
 
-— Até agora, a cidade nos mostrou o símbolo. Agora precisamos descobrir a estrutura que existe por trás dele.
+— Investigue o local sem tratar cada cliente como suspeito.
 
-## A primeira cobrança
+— Entendido.
 
-No fim da tarde, uma nova reunião aconteceu na boate.
+### Depois que a música termina
 
-Dessa vez, o protagonista não pediu apenas um resumo das notícias. Queria ouvir os responsáveis sobre o funcionamento da própria organização.
+A Tony's Fun House tinha o movimento de qualquer casa noturna conhecida de Los Santos. Clientes entravam e saíam, funcionários cuidavam do salão e a música cobria boa parte das conversas.
 
-Um deles falou sobre a movimentação dos veículos. Outro apresentou informações sobre a rotina do estabelecimento. Um terceiro comentou que algumas pessoas de fora estavam tentando se aproximar, curiosas para descobrir quem comandava o grupo.
+Em uma área reservada, longe do público, o protagonista reunia alguns responsáveis pela organização. Não era uma cerimônia. Era uma reunião de trabalho.
 
-O protagonista ouviu todos antes de responder.
+Sobre a mesa havia relatórios, fotografias e informações sobre os veículos.
 
-— Estamos confundindo atenção com resultado.
+— A repercussão aumentou — disse um integrante. — Já estão tentando associar a boate à caveira.
 
-Um dos integrantes cruzou os braços.
+— A boate tem clientes. Isso não significa que todos façam parte da organização — respondeu o protagonista.
 
-— A cidade está falando de nós. Isso pode ajudar.
+Outro membro, mais impaciente, interrompeu:
 
-— Pode. Também pode atrapalhar.
+— Talvez seja hora de mostrar que não estamos escondidos.
 
-— Então o que devemos fazer?
+O responsável pela frota olhou para ele.
 
-— Trabalhar. Cada um precisa saber o que está sob sua responsabilidade. Se houver um problema, quero saber dele antes de ouvir uma versão aumentada na rua.
+— A gente não está escondido. Só não precisa transformar cada saída em uma apresentação.
 
-O homem que havia falado sobre a curiosidade externa tomou a palavra:
+— Parece que você está com medo da polícia.
 
-— Algumas pessoas querem saber como entrar.
+— E parece que você confunde prudência com medo.
 
-— Não é a cidade que decide isso.
+O protagonista levantou uma mão, encerrando a troca.
 
-— E se forem úteis?
+— Não vamos discutir para decidir quem é mais corajoso. A polícia está fazendo perguntas porque é o trabalho dela. Nós vamos continuar atentos, sem criar espetáculo para alimentar as conversas.
 
-— Ser útil não é a mesma coisa que ser confiável.
+### Recursos e responsabilidades
 
-A resposta encerrou o assunto por alguns segundos.
+Mais tarde, o protagonista passou por uma área de garagem. O **Benefactor Terrorbyte** estava reservado para as funções de apoio da organização. Perto dali, a **Oppressor Mk II** e o **HVY Nightshark** lembravam que a coleção não se resumia aos carros que apareciam nas ruas.
 
-O protagonista não parecia interessado em formar um grupo cada vez maior apenas para impressionar os outros. A quantidade de integrantes não significava estabilidade, assim como uma coleção de veículos não significava poder ilimitado.
+Um dos integrantes observou o Terrorbyte.
 
-— Não vou prometer espaço para quem só quer aparecer perto da caveira — continuou. — Quem estiver conosco precisa entender que existe responsabilidade. Não basta querer fazer parte quando tudo está tranquilo.
+— Tem gente que olha para isso e acha que já entendeu o tamanho da nossa estrutura.
 
-A reunião seguiu por mais algum tempo.
+— E você acha que entendeu? — perguntou o protagonista.
 
-Não houve anúncio público, juramento ou apresentação de um nome oficial para a organização. O grupo continuava sendo conhecido pelo símbolo, enquanto sua estrutura permanecia restrita às pessoas que faziam parte dela.
+— Acho que ainda estamos descobrindo.
 
-## Dois lados da mesma cidade
+— Essa é uma resposta melhor.
 
-Ao anoitecer, a investigadora voltou à sala do chefe de polícia.
+O integrante sorriu discretamente.
 
-— Temos uma nova avaliação.
+— O senhor não gosta muito quando alguém tenta impressionar.
 
-Ele afastou alguns documentos.
+— Gosto quando alguém sabe do que está falando. É diferente.
 
-— Pode falar.
+### Uma hipótese, não uma identidade
 
-— A organização parece ter mais recursos do que os primeiros registros sugeriam. Os veículos são apenas uma parte. Há sinais de uma estrutura com diferentes responsabilidades e alguém coordenando as decisões.
+Na central, a investigadora apresentou o resultado inicial das consultas sobre a Tony's Fun House.
 
-— Conseguimos chegar a essa pessoa?
+— O estabelecimento existe, tem movimento regular e não temos uma ocorrência que justifique tratá-lo como fachada criminosa.
 
-— Ainda não.
+— E o líder?
 
-O chefe olhou para o quadro.
+— Continuamos sem identificação confiável. Há referências a uma pessoa que toma decisões, mas ninguém nos deu um nome que possamos confirmar.
 
-— Então o título da investigação continua o mesmo: o homem por trás da caveira.
+O chefe voltou a olhar as imagens.
 
-— Por enquanto.
+— Então sabemos que talvez exista alguém coordenando o grupo. Não sabemos quem é, onde fica ou quantas pessoas respondem a ele.
 
-Ele permaneceu em silêncio.
+— É pouco.
 
-A cidade estava procurando um rosto para associar ao símbolo. Mas o chefe sabia que encontrar uma pessoa não significaria compreender automaticamente tudo o que ela comandava.
+— É o que temos. Não vou preencher os espaços vazios com imaginação.
 
-Do outro lado de Los Santos, o protagonista recebeu uma atualização semelhante: a polícia havia deixado de perguntar apenas sobre os veículos e começara a procurar uma liderança.
+A investigadora recolheu os documentos.
 
-Um dos integrantes comentou:
+— O senhor parece mais preocupado com o que ainda não sabemos do que com o que encontramos.
 
-— Agora estão tentando encontrar o senhor.
+— Porque o que encontramos pode ser verificado. O que não sabemos costuma virar lenda.
 
-O protagonista não respondeu de imediato.
+Naquela noite, o protagonista recebeu mais uma atualização. A polícia procurava uma liderança, mas ainda não tinha um rosto para associar à caveira.
 
-Olhou para a cidade através da janela. As luzes de Vespucci refletiam nos canais, enquanto o movimento da noite começava a ocupar novamente as ruas.
+Ele desligou a tela e se levantou.
 
-— Era inevitável — disse finalmente.
+A cidade começava a procurar um homem.
 
-— Isso muda alguma coisa?
-
-— Muda a pergunta que eles estão fazendo.
-
-O integrante esperou.
-
-— Antes, queriam saber por que havia carros com a caveira. Agora querem saber quem decide o que acontece com eles.
-
-O protagonista se afastou da janela.
-
-— Continue acompanhando o que chega até nós. Quero informações, não especulações.
-
-A conversa terminou.
-
-A polícia ainda não tinha um nome. A organização ainda não havia apresentado sua identidade oficial. E a cidade continuava tentando descobrir se a caveira pertencia a uma simples reunião de motoristas ou a uma estrutura muito maior.
-
-Mas uma diferença já existia.
-
-No primeiro momento, Los Santos tinha visto os veículos.
-
-Agora começava a perceber que havia pessoas, responsabilidades e decisões por trás deles.
-
-O homem continuava sem rosto nos relatórios.
-
-Mas a investigação finalmente tinha entendido o que precisava encontrar.
-
-**A caveira havia dado um símbolo à organização. Agora Los Santos procurava o homem que dava as ordens.**
+Por enquanto, continuava encontrando apenas o símbolo.
 
 ---
 
-## Registro de continuidade e decisões em aberto
-
-- O protagonista continua sem nome, idade, biografia ou aparência definitiva.
-- O capítulo mostra mais de sua postura como líder: organizado, reservado e exigente com as responsabilidades dos integrantes. Essas características ainda poderão ser ajustadas pelo autor.
-- A facção continua sem nome oficial. A caveira permanece como símbolo, sem significado definitivo.
-- A investigação policial começa a procurar uma liderança e uma estrutura, mas ainda não identifica o protagonista.
-- A boate Tony's Fun House, em Vespucci Canals, aparece como cenário; o Benefactor Terrorbyte e a Oppressor Mk II são apresentados na garagem. O HVY Nightshark também é mencionado como parte da coleção confirmada.
-- Nenhum desses veículos é usado para iniciar um confronto neste capítulo.
-- O capítulo não estabelece controle territorial, guerra com a polícia ou domínio de bairros.
-- A caracterização definitiva do chefe de polícia continua pendente das decisões do autor.
-- A história permanece na fase GTA Online. Personagens de GTA V e GTA VI ainda não entram nesta etapa.
-
 # Capítulo 3 — O território tem dono?
 
-**Status:** revisão de voz e continuidade; versão ainda sujeita a futuras decisões autorais.  
 **Universo:** GTA Online.  
-**Continuidade:** sequência direta dos capítulos 1 e 2.  
+**Continuidade:** sequência direta dos capítulos anteriores.  
 **Local principal:** Los Santos e o litoral de San Andreas.
 
 ---
 
-Los Santos estava acostumada a ver dinheiro mudar de mãos.
+Los Santos estava acostumada a ver dinheiro mudar de mãos. Mansões eram compradas, empresas trocavam de proprietário e garagens recebiam veículos que custavam mais do que muitos imóveis.
 
-Mansões surgiam nas colinas, empresas trocavam de proprietário, garagens recebiam carros que custavam mais do que muitos apartamentos e novos negócios apareciam nas regiões mais movimentadas da cidade. Para a população, quase tudo podia ser explicado de uma maneira simples: alguém tinha dinheiro suficiente para comprar.
-
-Mas, naquela semana, surgiu uma notícia que nem os rumores habituais conseguiram explicar de imediato.
+Mas a notícia que começou a circular naquela semana não envolvia um prédio ou uma propriedade comum.
 
 Um porta-aviões havia sido comprado.
 
-Não era uma embarcação pequena, nem um iate de luxo que pudesse ser confundido com mais um símbolo de riqueza. Era uma estrutura naval de grandes dimensões, adquirida para passar por uma transformação completa e se tornar uma base particular no mar.
+A informação chegou à polícia por meio de registros e comentários de pessoas que acompanhavam o movimento no litoral. A embarcação era grande demais para passar despercebida, mas ninguém conhecia o plano de seu novo proprietário.
 
-O comprador não havia anunciado planos para a embarcação. Também não existia uma apresentação pública, uma cerimônia ou qualquer declaração que explicasse por que alguém precisaria de uma estrutura daquele tamanho.
+— Um porta-aviões? — repetiu o chefe, olhando para a fotografia.
 
-Ainda assim, a notícia chegou a Los Santos.
+— Compra privada — respondeu a investigadora. — Ainda estamos verificando a estrutura que ficará responsável pela embarcação.
 
-E, para algumas pessoas, ela tinha um significado muito maior do que uma simples compra.
+— E a caveira?
 
-## Uma aquisição fora do comum
+— Não temos ligação confirmada.
 
-A decisão havia sido tomada longe dos olhos da cidade.
+O chefe devolveu a imagem.
 
-Em uma sala reservada, o protagonista analisava os documentos finais da negociação. Sobre a mesa estavam as plantas da embarcação, os registros de capacidade e os primeiros estudos de adaptação dos espaços internos.
+— Então não misture as duas notícias só porque aconteceram na mesma cidade.
 
-Um dos responsáveis pela operação aguardava sua decisão.
+### Uma decisão no mar
 
-— A negociação foi concluída. A embarcação passa oficialmente para o controle do senhor.
+Em uma sala reservada, o protagonista analisava os documentos da compra. Ao lado dele estavam dois responsáveis pela organização, cada um com uma planta da embarcação.
 
-O protagonista examinou uma das páginas.
+— A negociação foi concluída — informou o primeiro. — O porta-aviões passa oficialmente para o nosso controle.
 
-— E a estrutura interna?
+O segundo observou o tamanho da planta.
 
-— Pode ser reorganizada. O projeto prevê espaço para duzentos e cinquenta veículos, além de uma área separada para as propriedades móveis.
+— É uma decisão enorme. Não estamos falando de comprar uma garagem maior.
 
-Ele ergueu os olhos.
+— Eu sei — respondeu o protagonista.
 
-— Quero os setores definidos antes de trazer qualquer coisa para bordo.
+O responsável pela frota apontou para a divisão prevista.
 
-O responsável abriu uma planta maior.
+— A capacidade será organizada em duzentas e cinquenta vagas convencionais: cento e vinte terrestres, oitenta aéreas e cinquenta aquáticas.
 
-— Dividimos a capacidade em três áreas principais: veículos terrestres, aéreos e aquáticos. As unidades móveis terão instalações próprias.
+— E as propriedades móveis? — perguntou outro integrante.
 
-O protagonista aproximou a planta.
+— Terão estruturas independentes. O Terrorbyte não será contado como um caminhão comum, e a Kosatka terá sua própria área de atracação e apoio.
 
-— Mostre.
+O protagonista acompanhou a explicação.
 
-A proposta ficou organizada da seguinte maneira:
+— Quero essa separação respeitada. Não adianta criar capacidade no papel e depois transformar a embarcação em um lugar onde ninguém consegue trabalhar.
 
-| Setor | Capacidade | Organização |
-|---|---:|---|
-| Terrestres | 120 | Carros, motos, veículos off-road, blindados e especiais |
-| Aéreos | 80 | Aviões, helicópteros e aeronaves de outras categorias |
-| Aquáticos | 50 | Barcos, motos aquáticas e veículos submersíveis menores |
-| **Total de veículos** | **250** | |
- 
-A área destinada às propriedades móveis ficaria fora dessa contagem. Seria um setor próprio, preparado para receber unidades que funcionavam como instalações e bases móveis, e não como veículos convencionais de garagem.
+O integrante mais jovem parecia impressionado.
 
-O Benefactor Terrorbyte teria um espaço reservado para suas funções de comando. A Kosatka receberia uma área de atracação e apoio própria, separada das vagas destinadas às embarcações menores. Também seriam previstas instalações para futuras unidades móveis que viessem a integrar a estrutura.
+— Duzentos e cinquenta veículos. Parece exagero.
 
-— Não quero que misturem essas áreas — disse o protagonista. — Um carro não ocupa o mesmo espaço que uma instalação móvel. E uma embarcação de apoio não pode bloquear o acesso ao restante da frota.
+— Parece grande porque é grande — respondeu o responsável pela frota. — Mas ainda precisamos descobrir como administrar tudo isso.
 
-— Vamos manter os setores independentes.
+O protagonista fechou a planta.
 
-— E quero uma relação de tudo que entrar e sair. Cada unidade precisa ter um lugar definido.
+— A compra não significa que controlamos Los Santos. Significa que teremos uma nova estrutura para cuidar. Não confundam as duas coisas.
 
-O responsável confirmou.
+### A cidade reage
 
-O protagonista voltou a observar a planta.
+A notícia chegou aos jornais locais antes que qualquer anúncio oficial fosse feito.
 
-A compra não era apenas uma demonstração de riqueza. Era uma decisão que mudaria a maneira como sua organização guardava, administrava e movimentava seus recursos. Pela primeira vez, a estrutura poderia reunir em um só lugar uma parte significativa de sua coleção terrestre, aérea e aquática, sem abandonar os espaços próprios para suas unidades móveis.
+Em um programa de rádio, um comentarista especulava sobre o comprador. No cais, trabalhadores discutiam se a embarcação permaneceria na região. Um pescador, menos interessado em teorias, reclamava que a movimentação poderia alterar a rotina de quem vivia do mar.
 
-— Quando começamos a transferência? — perguntou.
+Na central, a investigadora acompanhava as primeiras informações.
 
-— Assim que as áreas estiverem preparadas.
+— O tamanho da embarcação chamou atenção — disse ela.
 
-— Então preparem.
+— Chamou a atenção de quem? — perguntou o chefe.
 
-O responsável não fechou a pasta imediatamente.
+— Da imprensa, de trabalhadores do litoral e de outras pessoas que acompanham esse tipo de aquisição.
 
-— Posso fazer uma pergunta?
+— E de nós?
 
-— Pode.
+— Também. Mas não temos um proprietário que possamos relacionar à caveira.
 
-— O senhor tem certeza de que precisamos de uma estrutura desse tamanho agora? Não estou questionando a compra. Só quero saber se todos entendem o que significa manter uma embarcação assim.
+— Então registre como uma aquisição relevante. Se houver ligação, os fatos vão aparecer.
 
-O protagonista voltou a olhar para a planta.
+A investigadora hesitou.
 
-— É justamente por isso que estamos planejando antes de ocupar os espaços. Não quero uma aquisição que pareça grandiosa por fora e vire um problema por dentro.
+— O senhor não considera que uma embarcação assim pode mudar o equilíbrio da cidade?
 
-— Algumas pessoas vão achar que estamos tentando impressionar a cidade.
+— Pode mudar muita coisa. Mas ainda não sabemos quem pretende usá-la, nem para quê.
 
-— Deixe que pensem. Quem vai trabalhar aqui precisa entender o propósito. O resto é conversa.
+### O primeiro passo de uma estrutura maior
 
-O responsável finalmente fechou a pasta.
+No fim do dia, o protagonista voltou a observar a embarcação. A escala do projeto era diferente de tudo que a organização havia administrado até então.
 
-O documento foi fechado.
+O responsável pela frota aproximou-se.
 
-A compra estava concluída. Agora começava o trabalho de transformar uma embarcação enorme em algo que realmente pudesse ser utilizado.
+— Ainda acha que foi a decisão certa?
 
-## Um novo endereço no mar
+— Perguntar isso agora não muda a compra.
 
-O porta-aviões foi levado até a área escolhida para sua adaptação.
+— Não foi o que perguntei.
 
-Visto de longe, parecia deslocado em relação à paisagem de Los Santos. Os prédios, as praias e as estradas pertenciam à rotina da cidade. A embarcação, por outro lado, criava uma presença que não dependia de nenhum bairro.
+O protagonista ficou alguns segundos em silêncio.
 
-No interior, equipes trabalhavam para organizar os espaços.
+— Foi uma decisão grande. Só vamos saber se foi boa quando conseguirmos fazer a estrutura funcionar.
 
-O setor terrestre começou a receber os primeiros veículos. O Pegassi Tempesta e o Vapid Ellie, já conhecidos pelos registros que haviam despertado a atenção da polícia, estavam entre os carros destinados à nova estrutura. A Karin Everon também foi incluída na primeira relação de transferência.
+O responsável olhou para a água.
 
-Outros veículos seriam distribuídos conforme suas categorias e necessidades de espaço. A ideia era que cada unidade pudesse ser localizada sem transformar a embarcação em um estacionamento desorganizado.
+— E se a cidade entender isso como uma ameaça?
 
-No setor aéreo, os hangares e as áreas de preparação receberam as primeiras marcações. A Oppressor Mk II teria um lugar entre os veículos aéreos leves, enquanto as aeronaves maiores teriam espaços próprios.
+— A cidade pode entender de várias maneiras. Não vamos decidir o que ela pensa por ela.
 
-A área aquática exigia uma organização diferente. Barcos e veículos menores seriam acomodados nas estruturas destinadas à frota marítima, mantendo espaço para entrada, saída e manutenção.
+Ao longe, Los Santos continuava brilhando como se nada tivesse mudado. Mas a notícia já se espalhava.
 
-Mas havia uma parte que não fazia parte dos duzentos e cinquenta espaços.
+A caveira ainda não tinha sido ligada à compra.
 
-O setor de propriedades móveis.
-
-Ali, o Terrorbyte não seria tratado como mais um caminhão. A Kosatka não seria colocada na mesma categoria de uma lancha. Essas unidades tinham funções próprias e exigiam áreas específicas.
-
-O protagonista acompanhou a primeira inspeção.
-
-— Quantos veículos já foram relacionados?
-
-— A transferência ainda está no começo. Temos a capacidade dividida e os primeiros espaços identificados.
-
-— Não quero que preencham tudo só para dizer que está cheio.
-
-O responsável olhou para a planta.
-
-— O senhor prefere manter vagas livres?
-
-— Prefiro ter espaço para o que realmente importa. A capacidade existe para organizar a coleção, não para obrigar alguém a ocupá-la.
-
-Ele caminhou pelo interior da embarcação.
-
-O porta-aviões ainda estava longe de ficar pronto. Havia áreas em adaptação, espaços que precisavam de ajustes e setores que só poderiam ser utilizados depois da conclusão dos trabalhos. Mesmo assim, a dimensão do projeto já era evidente.
-
-Não era uma garagem maior.
-
-Era uma nova base.
-
-## A notícia chega à polícia
-
-Na central, o chefe de polícia recebeu a informação no início da tarde.
-
-A investigadora colocou uma reportagem impressa sobre a mesa.
-
-— O senhor viu isso?
-
-Ele leu a manchete.
-
-— Um porta-aviões?
-
-— Comprado por um grupo privado. A embarcação deve passar por adaptações antes de começar a operar como uma instalação particular.
-
-O chefe levantou os olhos.
-
-— Quem comprou?
-
-— Os registros iniciais apontam para uma estrutura empresarial. Ainda estamos verificando quem está por trás da operação e qual será o uso real da embarcação.
-
-Ele voltou à reportagem.
-
-— Isso tem alguma relação confirmada com a caveira?
-
-— Não. Mas a escala da aquisição chamou nossa atenção. A organização que estamos investigando parece ter recursos consideráveis, e agora temos uma compra que pode representar uma nova base para alguém com muito dinheiro.
-
-O chefe não respondeu imediatamente.
-
-A investigação havia começado com carros circulando por Los Santos. Depois, surgiram relatos sobre integrantes, hierarquia e uma possível liderança. Agora, uma embarcação de grandes dimensões aparecia no cenário.
-
-— Não quero que a gente ligue tudo só porque aconteceu na mesma semana — disse ele.
-
-— Entendido.
-
-— Mas também não vamos ignorar. Verifiquem os vínculos que puderem ser confirmados. Quero saber quem comprou o navio e qual é a relação dessa pessoa com os veículos que estamos acompanhando.
-
-A investigadora anotou a orientação.
-
-— Acha que pretendem usar o porta-aviões como base?
-
-— É uma possibilidade. Mas ainda não sabemos para quê.
-
-Ele olhou novamente para a imagem da embarcação.
-
-Um bairro podia ser disputado. Uma rua podia mudar de mãos. Um prédio podia representar influência em uma região. Mas um porta-aviões era diferente: podia concentrar recursos em uma estrutura que não pertencia a um endereço comum.
-
-— Los Santos não está ficando menor — comentou a investigadora.
-
-— Não. Mas alguém está encontrando novas maneiras de ocupar espaço.
-
-## Uma frota, quatro frentes
-
-Quando o primeiro planejamento completo foi apresentado, o protagonista reuniu os responsáveis pelos setores.
-
-A capacidade de duzentos e cinquenta veículos precisava deixar de ser apenas um número em uma planta. Era necessário organizar a frota de maneira que cada categoria tivesse uma área reconhecível.
-
-O responsável pela divisão terrestre explicou que as cento e vinte vagas seriam destinadas aos carros, motos, veículos off-road, blindados e modelos especiais. Não seriam todas iguais: os espaços precisavam respeitar o tamanho e a função de cada veículo.
-
-A divisão aérea contaria com oitenta espaços, distribuídos entre aviões, helicópteros e outras aeronaves. A estrutura deveria permitir que a coleção crescesse sem misturar aeronaves de portes diferentes em áreas inadequadas.
-
-Os cinquenta espaços aquáticos seriam destinados às embarcações e aos veículos menores que pudessem ser armazenados nos setores marítimos. As unidades submersíveis menores também teriam uma área prevista.
-
-— E as propriedades móveis? — perguntou o protagonista.
-
-Outro responsável assumiu a apresentação.
-
-— Permanecem fora das duzentas e cinquenta vagas. Terão instalações próprias. A Kosatka contará com seu espaço de atracação e apoio; o Terrorbyte terá uma área de operação e manutenção. O projeto também manterá espaço reservado para outras unidades móveis que venham a ser incorporadas.
-
-— Certo. Quero que isso apareça separado em todos os registros. Não quero que alguém some uma propriedade móvel à capacidade dos veículos e depois apresente um total errado.
-
-— Vai ficar separado.
-
-O protagonista observou a planta completa.
-
-Terrestres. Aéreos. Aquáticos. Propriedades móveis.
-
-Quatro frentes diferentes, reunidas em uma única estrutura.
-
-A organização não precisava colocar tudo no mesmo lugar para provar que possuía recursos. Precisava saber onde cada coisa estava e como aquela estrutura se conectava ao restante de suas atividades.
-
-— É isso — concluiu. — Agora temos um projeto que pode ser administrado.
-
-## O território tem dono?
-
-No fim do dia, o protagonista subiu até o convés.
-
-O litoral de San Andreas se estendia ao longe. Los Santos continuava movimentada, com suas luzes, seus prédios e suas avenidas. Vista daquela distância, a cidade parecia quase tranquila.
-
-Ele sabia que não era.
-
-Aquela aquisição não significava que Los Santos pertencia a ele. Não significava que todos os bairros estavam sob seu controle, nem que as outras organizações haviam desaparecido.
-
-Mas o porta-aviões representava algo novo.
-
-Um espaço que não dependia de uma rua específica. Uma base capaz de acompanhar sua frota e reunir recursos que antes ficavam distribuídos por diferentes propriedades.
-
-Um dos integrantes se aproximou.
-
-— A cidade já está comentando a compra.
-
-— Imaginei.
-
-— Tem gente dizendo que o senhor quer construir seu próprio território.
-
-O protagonista continuou olhando para o horizonte.
-
-— E você acredita nisso?
-
-— Não sei. Um porta-aviões desse tamanho muda muita coisa.
-
-— Muda nossa estrutura. Não muda o dono de Los Santos.
-
-O integrante ficou em silêncio.
-
-— A cidade não pertence a uma pessoa só — continuou o protagonista. — Mas podemos decidir o que vamos construir e onde vamos manter nossos recursos.
-
-Ele se afastou da amurada.
-
-— Terminamos quando os setores estiverem prontos. Até lá, ninguém anuncia nada e ninguém trata o projeto como se já estivesse concluído.
-
-— Entendido.
-
-A ordem foi transmitida aos responsáveis.
-
-Na central, o chefe de polícia ainda tentava descobrir se a compra tinha relação com o homem que procurava. Nas ruas, a caveira continuava aparecendo em alguns veículos. E, no litoral, uma nova estrutura começava a tomar forma.
-
-A organização havia deixado de pensar apenas em como circular por Los Santos.
-
-Agora estava construindo uma base capaz de reunir sua frota em um único lugar.
-
-O porta-aviões ainda precisava ser adaptado. Os duzentos e cinquenta espaços ainda seriam preenchidos e as propriedades móveis precisavam de suas próprias instalações. Mas a decisão já tinha sido tomada.
-
-A cidade podia continuar disputando suas ruas.
-
-O mar, agora, tinha um novo endereço para aquela organização.
-
-**Los Santos ainda não tinha dono. Mas a caveira acabava de conquistar um território que não precisava de ruas para existir.**
+O porta-aviões, porém, havia colocado uma nova pergunta no horizonte: quem precisava de uma estrutura daquele tamanho?
 
 ---
 
-## Registro de continuidade e decisões em aberto
-
-- O protagonista continua sem nome, idade, biografia ou aparência definitiva.
-- A organização permanece sem nome oficial; a caveira continua sendo seu símbolo.
-- O protagonista compra um porta-aviões e inicia sua adaptação como base móvel particular.
-- A capacidade de veículos fica definida em **250 vagas**:
-  - 120 terrestres;
-  - 80 aéreos;
-  - 50 aquáticos.
-- As propriedades móveis ficam em um setor separado, fora das 250 vagas.
-- O Terrorbyte e a Kosatka recebem espaços próprios no setor de propriedades móveis.
-- O Pegassi Tempesta, o Vapid Ellie e a Karin Everon são incorporados à primeira relação de veículos terrestres. A Oppressor Mk II é colocada entre as unidades aéreas leves.
-- A compra chama a atenção da polícia, mas ainda não existe confirmação pública de que o comprador seja o líder da organização.
-- A aquisição do porta-aviões não significa que o protagonista controla Los Santos ou qualquer bairro.
-- O chefe de polícia continua sem caracterização definitiva, aguardando as decisões do autor.
-- A história permanece na fase GTA Online, sem introduzir ainda os personagens de GTA V ou GTA VI.
-
 # Capítulo 4 — A frota encontra seu lugar
 
-**Status:** revisão de voz e continuidade; versão ainda sujeita a futuras decisões autorais.  
 **Universo:** GTA Online.  
 **Continuidade:** sequência direta do Capítulo 3.  
 **Local principal:** porta-aviões e litoral de San Andreas.
 
 ---
 
-O porta-aviões já não parecia o mesmo.
+O porta-aviões já não parecia uma aquisição abandonada à espera de um destino. A adaptação avançava, os setores tinham sido definidos e as equipes começavam a tratar a embarcação como uma instalação que precisaria funcionar todos os dias.
 
-Durante os últimos dias, equipes trabalharam para transformar a embarcação comprada pelo protagonista em uma base capaz de receber parte significativa de sua coleção. Os espaços internos foram reorganizados, as áreas de circulação receberam identificação e os setores destinados aos veículos passaram por uma última inspeção.
+A divisão de capacidade permanecia inalterada: 120 espaços terrestres, 80 aéreos e 50 aquáticos. As áreas do Terrorbyte e da Kosatka continuavam separadas das vagas convencionais.
 
-O projeto estava perto de deixar de ser uma planta sobre uma mesa.
+O responsável pela frota esperava o protagonista diante de um painel atualizado.
 
-Agora tinha corredores, áreas delimitadas e lugares definidos para cada categoria.
+— A adaptação principal está concluída. Ainda existem ajustes de rotina, mas os setores podem começar a receber os primeiros veículos.
 
-Ainda faltava uma etapa importante: levar a frota para bordo.
+— Quero ver antes de autorizar a mudança.
 
-E, antes disso, a organização precisava estar pronta.
+— Por isso estamos aqui.
 
-## Antes do primeiro embarque
+### Os primeiros espaços ocupados
 
-A reunião começou cedo.
+A equipe percorreu a área terrestre. O **Pegassi Tempesta**, o **Vapid Ellie** e a **Karin Everon** estavam entre os primeiros veículos preparados para a transferência. O **HVY Nightshark** também tinha um espaço reservado.
 
-O protagonista chegou acompanhado de alguns responsáveis pela frota e encontrou a equipe reunida diante de um painel com a planta atualizada do porta-aviões. A divisão de capacidade permanecia a mesma: cento e vinte espaços terrestres, oitenta aéreos e cinquenta aquáticos.
+O protagonista parou ao lado do Tempesta.
 
-As propriedades móveis continuavam fora dessa contagem.
+— Foi um dos primeiros carros que fizeram a cidade olhar para a caveira.
 
-— Quero uma última conferência de cada setor — disse o protagonista. — Não vamos descobrir que falta espaço depois que os veículos estiverem chegando.
+— E agora vai ficar aqui — comentou um integrante.
 
-O responsável pela área terrestre apresentou a situação.
+— Não é só sobre onde ele vai ficar. Quero que a gente saiba o que está sob nossa responsabilidade.
 
-— As cento e vinte posições estão marcadas. A área foi dividida por tamanho e categoria. Carros, motos, veículos off-road, blindados e modelos especiais terão espaços próprios.
+O responsável pela frota confirmou.
 
-O responsável pelo setor aéreo continuou:
+No setor aéreo leve, a **Oppressor Mk II** tinha uma área própria. No setor aquático, o **Pegassi Toreador** seria acomodado sem comprometer a área de atracação destinada à Kosatka.
 
-— Os oitenta espaços também estão identificados. As áreas para aeronaves maiores estão separadas das posições destinadas às unidades menores. A Oppressor Mk II já aparece na relação inicial.
+— A Kosatka não entra nas cinquenta vagas? — perguntou um dos membros.
 
-— E a área aquática?
+— Não. Ela tem estrutura própria, assim como o Terrorbyte — respondeu o responsável.
 
-— Cinquenta posições previstas. O Pegassi Toreador está entre os primeiros veículos relacionados. As demais vagas permanecem disponíveis para a coleção.
+— Melhor deixar isso bem claro antes que alguém faça a conta errada.
 
-O protagonista observou o painel.
+O protagonista concordou.
 
-— E as propriedades móveis?
+— A capacidade existe para organizar, não para fingir que tudo cabe em qualquer lugar.
 
-Um terceiro responsável abriu uma planta diferente.
+### A primeira reação da polícia
 
-— O setor está separado. O Terrorbyte terá sua área própria de operação e manutenção. A Kosatka ficará em uma posição de atracação independente, ligada à estrutura de apoio do porta-aviões, sem ocupar nenhuma das duzentas e cinquenta vagas.
+A movimentação no litoral não passou despercebida. Fotografias feitas à distância mostravam veículos próximos à embarcação, mas não permitiam entender o que estava sendo transferido.
 
-— Certo. Quero que continue assim. Não misturem as propriedades móveis com a frota convencional.
+A investigadora apresentou as imagens ao chefe.
 
-O homem confirmou.
+— A embarcação começou a receber veículos.
 
-O protagonista percorreu o painel com os olhos. Não estava interessado apenas em saber se todas as vagas existiam. Queria que a estrutura pudesse ser administrada sem confusão, mesmo depois de receber dezenas de veículos.
+— Conseguimos identificar algum?
 
-— E os registros?
-
-— Cada unidade terá identificação, categoria e posição designada. A relação será atualizada a cada etapa do embarque.
-
-— Então podemos começar.
-
-Um dos funcionários mais jovens olhou para o painel e depois para os responsáveis mais experientes.
-
-— Parece maior quando a gente vê tudo junto — comentou.
-
-O responsável terrestre respondeu sem tirar os olhos da planta:
-
-— No papel, duzentas e cinquenta vagas são só um número. Aqui, cada espaço vai precisar funcionar.
-
-— E se a frota crescer mais?
-
-— Então será uma conversa para outro dia. Hoje precisamos fazer direito o que já foi decidido.
-
-O protagonista ouviu a troca.
-
-— Não quero ninguém tentando antecipar o futuro antes de concluir o presente.
-
-O jovem assentiu, um pouco constrangido. O responsável mais experiente apenas fechou a prancheta.
-
-A reunião terminou com uma ordem simples: nenhuma transferência aconteceria antes de cada setor confirmar que estava pronto.
-
-## Um porta-aviões, uma organização inteira
-
-A preparação não envolvia somente os veículos.
-
-Pessoas foram designadas para acompanhar cada área. Os responsáveis precisavam saber quais unidades estavam previstas, quais já tinham sido relacionadas e quais ainda dependiam de uma decisão do proprietário.
-
-A equipe de apoio também precisava se organizar. Havia documentos para conferir, espaços para liberar e equipamentos que deveriam chegar antes da frota. A embarcação teria de funcionar como uma instalação permanente, não como um depósito improvisado.
-
-Na boate Tony's Fun House, o protagonista reuniu novamente seus principais integrantes.
-
-Dessa vez, a conversa não era sobre os rumores da cidade ou a investigação policial. Era sobre a própria organização.
-
-— O porta-aviões está quase pronto — anunciou. — Agora precisamos preparar todo mundo para a mudança.
-
-Um dos integrantes perguntou:
-
-— Vamos transferir tudo de uma vez?
-
-— Não. O embarque será feito por etapas. Quero saber o que entrou, o que ainda está fora e o que falta conferir.
-
-Outro integrante consultou suas anotações.
-
-— Algumas pessoas estão perguntando quando poderão conhecer a embarcação.
-
-— Quando estiver pronta para receber visitas. Antes disso, não quero circulação desnecessária.
-
-— E a apresentação pública?
-
-O protagonista olhou para ele.
-
-— Primeiro precisamos ter algo pronto para apresentar.
-
-A resposta encerrou a discussão.
-
-A organização estava acostumada a administrar diferentes recursos em Los Santos. Mas reunir uma frota em uma única base exigia uma preparação maior. Não bastava levar veículos até o litoral. Era necessário que os integrantes compreendessem a nova estrutura e soubessem respeitar a divisão de responsabilidades.
-
-O porta-aviões não seria apenas mais uma propriedade.
-
-Seria o lugar onde uma parte importante da coleção passaria a ficar reunida.
-
-## A última inspeção
-
-No dia seguinte, o protagonista voltou à embarcação.
-
-A equipe responsável pela adaptação acompanhou a inspeção final. Os setores estavam identificados, os corredores principais estavam livres e os espaços reservados para as categorias maiores tinham sido conferidos.
-
-O responsável pela área terrestre mostrou a primeira parte do compartimento.
-
-— Aqui ficarão os carros e as motos. Os veículos maiores terão posições próprias, sem ocupar os espaços destinados aos modelos menores.
-
-O protagonista observou a área.
-
-— E os blindados?
-
-— Também estão previstos. A divisão permite acomodá-los sem misturar as categorias.
-
-Em seguida, passaram pelo setor aéreo.
-
-O espaço era mais amplo, preparado para receber aeronaves de diferentes tamanhos. A equipe havia deixado posições reservadas para futuras aquisições, evitando que a capacidade fosse ocupada antes de a coleção estar completamente definida.
-
-— Não quero preencher os oitenta espaços só para completar a contagem — disse o protagonista.
-
-— As vagas livres ficarão registradas.
-
-O setor aquático também estava pronto para receber seus primeiros veículos. O Pegassi Toreador aparecia na relação inicial, enquanto as outras posições permaneciam vazias.
-
-Por último, chegaram à área das propriedades móveis.
-
-O Terrorbyte teria um espaço de apoio separado. A Kosatka, por sua vez, permaneceria em sua área de atracação própria, conectada à operação marítima da estrutura.
-
-— São setores diferentes — explicou o responsável. — Nenhum deles entra na contagem das duzentas e cinquenta vagas.
-
-O protagonista conferiu a planta mais uma vez.
-
-— É exatamente assim que deve funcionar.
-
-A inspeção terminou sem alterações importantes.
-
-Pela primeira vez desde a compra, o porta-aviões estava pronto para receber a frota.
-
-## A chegada dos primeiros veículos
-
-O embarque começou de maneira discreta.
-
-Os primeiros veículos chegaram ao ponto de transferência em horários diferentes. Não havia uma cerimônia, discursos ou uma multidão acompanhando. Era uma mudança interna, organizada para que cada unidade fosse encaminhada ao setor correspondente.
-
-O Pegassi Tempesta foi um dos primeiros carros a ocupar seu espaço. Logo depois, o Vapid Ellie chegou à área terrestre. A Karin Everon foi encaminhada para uma posição adequada aos veículos maiores, e o HVY Nightshark também entrou na relação inicial.
-
-Cada chegada era registrada.
-
-Os responsáveis conferiam a categoria, a posição destinada e a situação da unidade antes de atualizar o painel. O objetivo não era apenas saber quantos veículos estavam a bordo, mas garantir que a organização mantivesse uma visão clara de sua própria coleção.
-
-Em outro momento, a Oppressor Mk II foi encaminhada para o setor aéreo leve.
-
-O Terrorbyte não entrou na contagem das vagas convencionais. Sua área de apoio foi preparada separadamente, como estava previsto desde o projeto inicial.
-
-A Kosatka também não ocupou um dos cinquenta espaços aquáticos. Ela permaneceu vinculada à área de atracação independente, destinada às propriedades móveis.
-
-O protagonista acompanhou parte da transferência.
-
-Um dos responsáveis se aproximou com a primeira atualização.
-
-— As primeiras unidades já estão posicionadas. Nenhuma divergência na relação.
-
-— Quantas vagas foram ocupadas?
-
-O homem informou o número atualizado.
-
-O protagonista observou o painel.
-
-— E quanto ainda falta?
-
-— Bastante. Estamos apenas começando.
-
-— Ótimo. Continuem no mesmo ritmo.
-
-Ele não parecia incomodado com os espaços vazios. A embarcação havia sido preparada para comportar uma coleção grande, e não para receber tudo de uma vez.
-
-O importante era que cada veículo encontrasse seu lugar.
-
-Um dos funcionários acompanhou a entrada do último veículo daquela etapa.
-
-— Engraçado — comentou. — Antes, eu via esses carros espalhados pela cidade. Agora parece que estamos reunindo pedaços de uma história.
-
-O colega ao lado respondeu:
-
-— Talvez seja isso mesmo. Só espero que a gente não esqueça que ainda tem muita coisa para fazer.
-
-O primeiro olhou para os espaços vazios.
-
-— Pelo menos agora dá para enxergar o tamanho do trabalho.
-
-## A cidade percebe a mudança
-
-A movimentação no litoral não passou completamente despercebida.
-
-Algumas pessoas começaram a comentar que veículos conhecidos de Los Santos estavam sendo transferidos para a embarcação. Fotografias de longe mostravam partes do processo, mas não ofereciam uma visão completa do que estava acontecendo.
-
-A notícia chegou à central de polícia.
-
-A investigadora entrou na sala do chefe com uma atualização.
-
-— Temos novos relatos sobre o porta-aviões.
-
-— O que aconteceu?
-
-— Alguns veículos associados aos registros da caveira foram vistos seguindo em direção à área de embarque. Não conseguimos identificar todos, mas há correspondência com alguns dos modelos que já acompanhamos.
-
-O chefe de polícia examinou as imagens.
-
-— Então a embarcação realmente está recebendo veículos.
-
-— Parece que sim.
+— Alguns modelos são compatíveis com os registros anteriores. Mas a distância não permite afirmar que todos pertencem ao mesmo proprietário.
 
 — E o comprador?
 
-A investigadora demorou antes de responder.
+— Continua sem identificação confirmada.
 
-— Ainda não temos confirmação independente. E há outra dificuldade: saber quem comprou uma embarcação não prova, por si só, que ela pertence à organização que estamos investigando.
+O chefe cruzou os braços.
 
-— Você acha que estamos misturando duas coisas?
+— Não quero uma apresentação de hipóteses. Quero saber o que conseguimos provar.
 
-— Acho que estamos tentados a fazer isso porque a coincidência chama atenção. Mas coincidência não é evidência.
+— Então, por enquanto, sabemos que o porta-aviões está sendo preparado para receber uma frota.
 
-O chefe olhou novamente para a fotografia.
+— Isso já é uma informação. Não precisa virar três.
 
-— Continue procurando. E continue duvidando dos próprios relatórios.
+### Um lugar para cada coisa
 
-— Essa parte eu já faço, senhor.
+No fim do dia, o protagonista caminhou pelo convés. Os primeiros espaços ocupados davam à embarcação uma aparência diferente. Ainda havia áreas vazias, mas a mudança já era visível.
 
-Ele quase sorriu, mas voltou ao documento.
+Um integrante parou ao lado dele.
 
-— Ótimo. É por isso que confio no seu trabalho.
+— Achei que veria mais comemoração.
 
-Ele deixou as imagens sobre a mesa.
+— Por quê?
 
-A aquisição deixava de ser apenas uma notícia sobre uma embarcação. Agora havia sinais de que ela poderia funcionar como uma base para a coleção de veículos ligada à organização.
+— A adaptação terminou. Os primeiros veículos chegaram.
 
-— Quero que continuem verificando o que pode ser confirmado — disse. — Mas não vou tratar uma transferência de veículos como prova de atividade criminosa por si só.
+— Isso não termina o trabalho.
 
-A investigadora assentiu.
+— O senhor nunca comemora?
 
-— O senhor acha que isso muda a dimensão da organização?
+O protagonista olhou para a embarcação.
 
-O chefe voltou a observar a fotografia.
+— Comemoro quando uma etapa está concluída. Mas não confundo uma etapa com o projeto inteiro.
 
-— Muda o que precisamos entender. Ainda não sabemos o tamanho dela, mas agora sabemos que alguém está investindo em uma estrutura que vai muito além de alguns carros circulando pela cidade.
+O integrante aceitou a resposta, embora parecesse esperar algo mais.
 
-Ele guardou as imagens.
+O porta-aviões estava pronto para receber a frota. A transferência havia começado.
 
-A investigação continuava sem um rosto.
-
-Mas a caveira agora estava associada a algo que podia ser visto de longe, mesmo por quem não conhecia os nomes dos integrantes.
-
-## O primeiro balanço
-
-Ao final da primeira etapa de transferência, o protagonista recebeu o relatório atualizado.
-
-Parte da frota já estava a bordo. Outras unidades ainda permaneciam em suas garagens e propriedades, aguardando as próximas etapas.
-
-A capacidade continuava dividida em cento e vinte posições terrestres, oitenta aéreas e cinquenta aquáticas. O setor das propriedades móveis permanecia independente.
-
-O relatório não apresentava a embarcação como concluída em sua ocupação. Havia espaço de sobra para novas unidades e algumas categorias ainda estavam praticamente vazias.
-
-Um dos responsáveis comentou:
-
-— A primeira etapa foi concluída. Os veículos relacionados estão nos setores definidos.
-
-— Algum problema?
-
-— Nenhum que tenha impedido a transferência.
-
-— E o restante?
-
-— Vamos continuar conforme a lista.
-
-O protagonista fechou o relatório.
-
-— Então ainda não terminamos.
-
-— Não, senhor.
-
-Ele caminhou até uma das áreas de observação.
-
-Do convés, era possível enxergar a costa e, ao longe, parte de Los Santos. A cidade continuava seguindo sua rotina, sem saber exatamente o que aquela aquisição representaria nos próximos meses.
-
-O protagonista não tinha pressa de anunciar uma frota completa. Ainda havia veículos para transferir, espaços para preencher e decisões sobre o futuro da embarcação.
-
-Mas a mudança já havia começado.
-
-A coleção que antes estava distribuída por diferentes locais passava a ter um novo centro.
-
-E a organização, pela primeira vez, precisava pensar não apenas em administrar suas atividades em terra, mas também em manter uma estrutura própria no mar.
-
-A caveira já era reconhecida nas ruas.
-
-Agora, começava a ser associada a uma embarcação que crescia a cada etapa de transferência.
-
-**O porta-aviões estava pronto. A frota havia começado a chegar. E a organização finalmente tinha um lugar para reunir aquilo que antes estava espalhado por Los Santos.**
+E, pela primeira vez, os veículos que antes apareciam separados pelas ruas de Los Santos começavam a encontrar um lugar em comum.
 
 ---
 
-## Registro de continuidade e decisões em aberto
-
-- O porta-aviões concluiu a etapa principal de adaptação e está pronto para receber a frota.
-- O embarque começou, mas a transferência de todos os veículos ainda não terminou.
-- A capacidade continua definida em 250 veículos: 120 terrestres, 80 aéreos e 50 aquáticos.
-- As propriedades móveis permanecem em instalações separadas, fora das 250 vagas.
-- O Benefactor Terrorbyte possui área própria de apoio.
-- A Kosatka permanece em atracação independente, sem ocupar as vagas aquáticas convencionais.
-- Pegassi Tempesta, Vapid Ellie, Karin Everon e HVY Nightshark aparecem entre os primeiros veículos terrestres transferidos.
-- A Oppressor Mk II aparece no setor aéreo leve.
-- O Pegassi Toreador permanece relacionado à área aquática.
-- A polícia percebe a movimentação, mas ainda não confirma oficialmente a identidade do comprador nem a extensão da organização.
-- O protagonista permanece sem nome, e a facção continua sem nome oficial.
-- A história segue na fase GTA Online; a viagem do chefe de polícia a Leonida fica reservada como possibilidade futura, por volta do Capítulo 10.
-
-
 # Capítulo 5 — O peso de uma frota
 
-**Status:** revisão de voz e continuidade; versão ainda sujeita a futuras decisões autorais.  
 **Universo:** GTA Online.  
 **Continuidade:** sequência direta do Capítulo 4.  
 **Local principal:** porta-aviões, litoral de San Andreas e Los Santos.
 
 ---
 
-A primeira etapa havia terminado, mas o porta-aviões ainda estava longe de mostrar tudo o que poderia abrigar.
+Os primeiros veículos haviam encontrado seu lugar, mas o porta-aviões ainda estava longe de mostrar a dimensão completa da coleção.
 
-Os primeiros veículos já tinham encontrado seus lugares. O Pegassi Tempesta, o Vapid Ellie, a Karin Everon e o HVY Nightshark estavam entre as unidades terrestres transferidas. A Oppressor Mk II ocupava sua posição no setor aéreo leve, enquanto o Pegassi Toreador fazia parte da relação da área aquática.
+A equipe responsável pela frota passou a lidar com modelos que exigiam atenção diferente dos carros convencionais. A embarcação tinha capacidade para 250 veículos, mas a existência de vagas não significava que todas as unidades poderiam ser tratadas da mesma maneira.
 
-A embarcação, antes uma estrutura em adaptação, começava a ganhar a aparência de uma base particular.
+Na sala de planejamento, o responsável pela frota apresentou a atualização.
 
-Mas uma frota não se organiza apenas quando os veículos chegam. Era preciso conferir cada espaço, manter os setores identificados e garantir que a capacidade planejada continuasse fazendo sentido conforme novas unidades fossem incorporadas.
+— A próxima etapa inclui veículos que não podem ser considerados comuns.
 
-O protagonista sabia que a parte mais trabalhosa começava justamente agora.
+O protagonista examinou as imagens.
 
-## A segunda etapa
+— Quais já estão confirmados?
 
-O relatório da manhã indicava que a próxima transferência poderia começar.
+— O Chernobog, o Tampa Armado, o HVY Barrage, o Brute RCV e o TM-02 Khanjali estão na relação.
 
-Na sala de coordenação, os responsáveis apresentaram a lista atualizada. Os veículos terrestres ainda formavam a maior parte da movimentação. Entre eles estavam unidades de categorias bastante diferentes: esportivos, motos, veículos especiais e modelos blindados.
+Um integrante observou a lista.
 
-O Chernobog, o Tampa Armado, o HVY Barrage, o Brute RCV e o TM-02 Khanjali exigiam atenção especial na organização dos espaços. Não seriam acomodados como se fossem carros comuns. Cada um precisava de uma posição compatível com seu porte e com a função que desempenhava dentro da coleção.
+— Isso muda a aparência da embarcação.
 
-Um dos responsáveis observou a lista com uma expressão preocupada.
+— Muda a responsabilidade — corrigiu o responsável pela frota. — A aparência vem depois.
 
-— Esses modelos vão mudar a sensação do setor terrestre. Não são veículos que passam despercebidos.
+O protagonista apontou para a divisão dos setores.
 
-— A embarcação não é uma exposição pública — respondeu o protagonista. — Mas também não vou fingir que nossa coleção é pequena.
+— Eles continuam dentro da capacidade terrestre, mas precisam de espaços compatíveis. Não quero que a gente trate cada vaga como se fosse intercambiável.
 
-— E se o espaço ficar apertado?
+— A organização já está considerando isso — respondeu o responsável.
 
-— Então paramos e revisamos. Não vamos sacrificar a organização para dizer que terminamos mais rápido.
+### O que significa carregar uma frota
 
-O responsável assentiu. A resposta não eliminava o trabalho, mas deixava claro que ninguém seria cobrado por uma contagem que não fechasse.
+No convés, alguns integrantes acompanhavam a chegada das novas unidades. Não havia celebração. Havia curiosidade e uma percepção crescente de que a embarcação estava se tornando algo muito maior do que uma garagem flutuante.
 
-— Quero confirmar a distribuição antes de autorizar a próxima etapa — disse o protagonista.
+— Quando tudo estiver aqui, vai parecer uma cidade — comentou um membro.
 
-O responsável pela frota abriu o registro.
+— Uma cidade precisa de pessoas que saibam cuidar dela — respondeu outro.
 
-— Os espaços terrestres continuam divididos por categoria. Os veículos maiores estão separados dos carros e das motos. Não vamos ocupar uma posição inadequada só para acelerar a transferência.
+— Você fala como se fosse trabalho de escritório.
 
-— E as vagas restantes?
+— É trabalho. E, se ninguém fizer direito, o problema aparece para todo mundo.
 
-— Permanecem reservadas. A capacidade total continua em cento e vinte veículos terrestres.
+O primeiro riu, mas não insistiu.
 
-O protagonista percorreu a lista.
+O protagonista ouviu parte da conversa ao se aproximar.
 
-— Então prossigam. E atualizem o registro a cada chegada.
+— Ele está certo — disse. — Ter recursos não significa saber administrá-los.
 
-A equipe recebeu a autorização.
+Um dos integrantes apontou para o setor aquático.
 
-A transferência não seria concluída em um único dia. Havia veículos em propriedades diferentes, e a organização precisava manter suas atividades normais enquanto preparava o porta-aviões para receber mais unidades.
+— E a Kosatka?
 
-A nova base estava se tornando o centro da coleção, mas ainda não era o único lugar onde os recursos do protagonista estavam guardados.
+— Continua com a área própria — respondeu o responsável. — Não ocupa uma das cinquenta vagas convencionais.
 
-## O setor aéreo
+— E o Terrorbyte?
 
-A área aérea também começou a receber mais atenção.
+— Também permanece fora da contagem, com sua estrutura de apoio.
 
-A equipe responsável apresentou uma revisão das posições destinadas às aeronaves. O espaço total continuava limitado a oitenta unidades, mas nem todas as vagas precisavam ser preenchidas imediatamente.
+O protagonista acrescentou:
 
-A Oppressor Mk II já estava relacionada entre as unidades leves. As demais posições seriam ocupadas conforme a coleção fosse transferida e os espaços fossem conferidos.
+— Quero que ninguém confunda capacidade com organização. Duzentas e cinquenta vagas não resolvem nada se não soubermos o que existe em cada setor.
 
-— Não quero que o setor aéreo vire uma área improvisada — afirmou o protagonista. — Cada aeronave precisa ter uma posição definida.
+### A polícia tenta entender a escala
 
-— O registro vai separar as unidades por porte e categoria.
+Na central, a investigadora atualizava o quadro com as novas imagens.
 
-— Ótimo. E não confundam capacidade disponível com veículos já embarcados.
+— Os relatos sobre a embarcação continuam aumentando. Há referências a veículos especiais e a uma estrutura de apoio separada.
 
-O responsável confirmou.
+— Temos confirmação? — perguntou o chefe.
 
-A diferença parecia simples, mas era importante. O porta-aviões tinha capacidade para duzentos e cinquenta veículos convencionais. Isso não significava que todos já estivessem a bordo, nem que a organização precisasse preencher cada espaço imediatamente.
+— Parcial. Conseguimos reconhecer alguns modelos, mas não podemos afirmar que tudo pertence ao mesmo grupo.
 
-O projeto tinha sido pensado para crescer.
+— E o símbolo?
 
-E ainda havia muito espaço para isso.
+— Aparece em registros anteriores. Nas imagens mais recentes, nem sempre conseguimos vê-lo.
 
-## O mar também faz parte da coleção
+O chefe analisou a fotografia do Chernobog.
 
-No setor aquático, o Pegassi Toreador estava entre as primeiras unidades relacionadas.
+— A embarcação está se tornando uma questão maior do que a primeira investigação.
 
-A equipe revisava a área destinada às embarcações menores e aos veículos aquáticos convencionais. Os cinquenta espaços daquele setor continuavam separados das instalações reservadas às propriedades móveis.
+— A caveira e o porta-aviões podem estar ligados.
 
-A distinção era especialmente importante por causa da Kosatka.
+— Podem. E você sabe o que vou dizer.
 
-Ela não seria contabilizada como uma das cinquenta vagas. Sua atracação e seu apoio permaneceriam em uma área independente, assim como o Terrorbyte teria suas próprias instalações.
+A investigadora fechou a pasta.
 
-Um dos responsáveis apresentou a atualização.
+— Que precisamos provar.
 
-— A área aquática está pronta para receber novas unidades. A Kosatka permanece fora da contagem, conforme o projeto.
+— Exatamente.
 
-— E o acesso?
+### Uma conversa sem entusiasmo
 
-— A equipe manteve a área de apoio separada das posições convencionais.
+Mais tarde, o protagonista recebeu um integrante que vinha demonstrando preocupação desde o início da expansão.
 
-O protagonista assentiu.
+— Posso perguntar uma coisa?
 
-— Continuem assim. Não quero que uma instalação móvel seja tratada como se fosse apenas mais um veículo.
+— Pode.
 
-A organização estava construindo algo que precisava funcionar por muito tempo. Uma decisão tomada para facilitar uma transferência naquele dia não poderia criar um problema para toda a estrutura depois.
+— Quando tudo estiver no porta-aviões, o que muda para quem trabalha aqui?
 
-## Uma coleção que chama atenção
+— A quantidade de coisas pelas quais somos responsáveis.
 
-Em Los Santos, a movimentação começava a alimentar novas conversas.
+— Não foi isso que perguntei.
 
-Alguns moradores comentavam sobre os veículos que haviam desaparecido de garagens conhecidas. Outros diziam ter visto transportes e equipes trabalhando na região costeira. As informações eram incompletas, mas a história do porta-aviões já havia se espalhado.
+O protagonista percebeu a insatisfação.
 
-Na central de polícia, a investigadora apresentou um novo resumo.
+— Você acha que estamos crescendo sem saber por quê.
 
-— Os relatos continuam chegando. Há mais veículos relacionados à caveira sendo associados à embarcação.
+— Acho que estamos crescendo muito rápido. Tem gente que está animada com os veículos, mas não fala sobre a responsabilidade.
 
-O chefe de polícia observou as imagens.
+O protagonista ficou em silêncio por um momento.
 
-— Temos confirmação de que todos pertencem ao mesmo proprietário?
+— Não vou fingir que é simples. Se alguém está preocupado, precisa falar. Não quero que a única opinião que chegue até mim seja a de quem concorda.
 
-— Não de todos. Alguns modelos correspondem aos registros anteriores, mas ainda estamos verificando os vínculos.
+— Então ainda posso discordar?
 
-— Então mantenha essa distinção nos relatórios.
+— Principalmente quando tiver motivo.
 
-A investigadora colocou outra fotografia sobre a mesa.
+O integrante pareceu menos tenso.
 
-— O que chama atenção é a variedade. Não estamos falando apenas de carros esportivos. Existem veículos especiais e blindados na coleção.
-
-O chefe examinou a imagem por alguns segundos.
-
-— Isso sugere recursos. Não prova, por si só, o que pretendem fazer com eles.
-
-A investigadora cruzou os braços.
-
-— A cada semana, a pergunta fica maior. Primeiro eram os carros, depois a embarcação, agora os veículos especiais.
-
-— E a resposta continua a mesma — disse o chefe. — Ainda não sabemos o que pretendem fazer.
-
-— É frustrante trabalhar com tantas peças e tão poucas certezas.
-
-— É. Mas prefiro uma investigação lenta a uma conclusão rápida e errada.
-
-A investigadora concordou, embora a expressão mostrasse que a espera começava a pesar.
-
-— Concordo.
-
-Ele se afastou da mesa.
-
-A investigação já não podia ignorar a escala da aquisição. Ainda assim, o chefe não queria transformar cada movimentação em uma acusação. O trabalho era descobrir quem estava por trás da organização e compreender suas atividades, não construir uma conclusão antes de ter provas.
-
-— Continuem acompanhando os fatos confirmados — determinou. — Quero saber se essa embarcação será apenas um local de armazenamento ou se terá outras funções para o grupo.
-
-A investigadora anotou a pergunta.
-
-Pela primeira vez, a polícia começava a considerar que o porta-aviões poderia representar mais do que uma garagem flutuante.
-
-## O que ainda falta
-
-No fim da tarde, o protagonista recebeu um relatório consolidado.
-
-A primeira etapa estava registrada. A segunda havia avançado, mas ainda existiam veículos aguardando transferência. As posições terrestres estavam sendo ocupadas gradualmente, enquanto os setores aéreo e aquático mantinham espaços reservados para as próximas unidades.
-
-O setor de propriedades móveis permanecia separado. O Terrorbyte e a Kosatka continuavam com suas instalações próprias, sem entrar no total de duzentas e cinquenta vagas.
-
-— Temos uma previsão para terminar? — perguntou o protagonista.
-
-— Ainda não queremos estabelecer uma data definitiva. Algumas unidades dependem da preparação dos espaços e da sequência de transferência.
-
-— Prefiro uma previsão realista a uma promessa que não vamos cumprir.
-
-O responsável concordou.
-
-O protagonista fechou o relatório e olhou para a planta da embarcação.
-
-Cento e vinte posições terrestres. Oitenta aéreas. Cinquenta aquáticas. Duzentas e cinquenta vagas no total, além das áreas destinadas às propriedades móveis.
-
-A estrutura era grande, mas a coleção também.
-
-— Continuem com a segunda etapa. Quando ela terminar, quero uma conferência geral antes de avançarmos.
-
-— Será feito.
-
-## Uma pergunta diferente
-
-Naquela noite, o chefe de polícia voltou a olhar para a fotografia do porta-aviões.
-
-A caveira tinha começado como um símbolo repetido em alguns veículos. Depois, a investigação encontrou indícios de uma liderança. Agora, havia uma embarcação de grande porte recebendo parte de uma coleção que parecia muito maior do que os primeiros registros sugeriam.
-
-Ele chamou a investigadora.
-
-— Estamos fazendo a pergunta certa?
-
-— Qual delas?
-
-— Passamos os últimos dias tentando descobrir quem é o homem por trás da caveira. Mas talvez também precisemos entender o que ele está construindo.
-
-A investigadora observou as imagens.
-
-— Uma organização com uma base no mar.
-
-— Talvez. Mas ainda não sabemos até onde isso vai.
-
-Ele guardou a fotografia.
-
-A cidade continuava com seus próprios problemas. Os bairros não haviam mudado de dono, as outras organizações continuavam existindo e a polícia ainda não tinha identificado o líder.
-
-Mas a investigação tinha ganhado uma nova dimensão.
-
-Já não se tratava apenas de descobrir quem dirigia os carros.
-
-Era preciso compreender por que alguém estava reunindo tantos recursos em uma única estrutura.
-
-## O próximo espaço
-
-No porta-aviões, as equipes encerravam mais um dia de trabalho.
-
-Alguns veículos já estavam acomodados. Outros aguardavam sua vez. Os setores permaneciam organizados, e o painel de controle mostrava a diferença entre capacidade total, posições ocupadas e vagas ainda disponíveis.
-
-O protagonista passou pela área terrestre e observou os espaços que começavam a receber a coleção. Depois, conferiu a área aérea e a seção aquática.
-
-Ainda não estava tudo ali.
-
-E era justamente por isso que o projeto continuava.
-
-Um dos integrantes se aproximou.
-
-— A cidade está falando cada vez mais sobre o porta-aviões.
-
-— Deixe que fale.
-
-— Acha que isso vai atrair mais atenção?
-
-— Já atraiu.
-
-O integrante olhou para os veículos.
-
-— E quando a frota estiver completa?
-
-O protagonista observou o painel.
-
-— Primeiro vamos terminar o que começamos. Depois decidimos o próximo passo.
-
-Ele continuou caminhando.
-
-A embarcação ainda tinha espaços vazios, a transferência não estava concluída e a organização precisava manter a disciplina necessária para administrar uma estrutura daquela dimensão.
-
-Mas uma coisa já era diferente.
-
-O porta-aviões não era mais uma promessa registrada em documentos. A frota estava chegando, os setores estavam sendo ocupados e a cidade começava a compreender que aquela compra teria consequências para a presença da caveira em Los Santos.
-
-**O porta-aviões estava ganhando peso. Não apenas pelo tamanho da embarcação, mas por tudo aquilo que começava a reunir dentro dela.**
+A frota continuava crescendo. Mas o peso do projeto não estava apenas no aço dos veículos ou no tamanho da embarcação. Estava nas decisões que precisariam ser tomadas para manter tudo aquilo funcionando.
 
 ---
 
-## Registro de continuidade
-
-- A transferência da frota continua em andamento; não declarar o porta-aviões completamente carregado.
-- A capacidade permanece em 250 veículos: 120 terrestres, 80 aéreos e 50 aquáticos.
-- As propriedades móveis continuam fora das 250 vagas.
-- Entre os veículos terrestres relacionados para a transferência estão Chernobog, Tampa Armado, HVY Barrage, Brute RCV e TM-02 Khanjali.
-- Oppressor Mk II permanece relacionada ao setor aéreo leve.
-- Pegassi Toreador permanece relacionado ao setor aquático.
-- Terrorbyte e Kosatka mantêm instalações próprias.
-- A polícia percebe a dimensão da coleção, mas não confirma a identidade do proprietário nem atribui atividades criminosas apenas pela aquisição.
-- O protagonista continua sem nome e a organização continua sem nome oficial.
-- A história permanece em GTA Online. A viagem do chefe de polícia a Leonida continua planejada como possibilidade para o Capítulo 10, sem antecipar seus acontecimentos.
-
-
 # Capítulo 6 — Operações nas sombras
 
-**Status:** revisão de voz e continuidade; versão ainda sujeita a futuras decisões autorais.  
 **Universo:** GTA Online.  
 **Continuidade:** sequência direta do Capítulo 5.  
 **Local principal:** Los Santos e as instalações da organização.
 
 ---
 
-A caveira já era conhecida em Los Santos.
+A caveira já era reconhecida em Los Santos. A compra do porta-aviões havia alimentado rumores, e a transferência da frota começava a ser comentada por pessoas que observavam o litoral.
 
-Os veículos que carregavam o símbolo haviam despertado curiosidade, a compra do porta-aviões alimentava conversas e a polícia começava a enxergar uma estrutura maior por trás dos primeiros registros.
+Mas a organização não usava o mesmo símbolo em tudo o que fazia.
 
-Mas a cidade ainda não conhecia toda a rotina da organização.
+Em diferentes pontos da cidade, veículos comuns continuavam circulando sem pinturas ou marcas que os ligassem à caveira. Para quem via de longe, eram apenas carros de uso cotidiano, parte do trânsito que nunca parava.
 
-Nem tudo o que acontecia em seu nome aparecia nas ruas com uma marca visível.
+A diferença estava no que acontecia depois.
 
-## Uma rotina que não aparecia nas fotografias
+O protagonista acompanhava uma atualização na Tony's Fun House. O responsável por algumas atividades colocou uma pasta sobre a mesa.
 
-Na Tony's Fun House, uma reunião começou depois que o movimento da boate diminuiu.
+— Os registros públicos não mostram a mesma associação que aparece nos veículos da caveira.
 
-Sobre a mesa estavam relatórios de atividades realizadas em diferentes regiões de Los Santos. Eram operações no estilo dos grandes golpes conhecidos no submundo da cidade: trabalhos com objetivos distintos, equipes diferentes e resultados que precisavam ser avaliados depois de cada missão.
+— Isso significa que ninguém está associando? — perguntou o protagonista.
 
-O protagonista analisou os documentos sem transformar a reunião em uma comemoração.
+— Significa que não temos confirmação de que estejam.
 
-— Como foi o resultado geral?
+Outro integrante pareceu satisfeito.
 
-Um dos responsáveis apresentou o balanço.
+— Então estamos fora do radar.
 
-— As atividades previstas foram concluídas. Cada equipe entregou seu relatório. Ainda estamos conferindo alguns resultados antes de fechar o registro.
+Uma integrante que acompanhava a repercussão pública discordou:
 
-— Então não tratem estimativas como números finais.
+— Não existe isso de estar fora do radar. Existe não ter sido identificado ainda.
 
-— Entendido.
+O primeiro olhou para ela.
 
-Outro integrante colocou algumas fotografias sobre a mesa. Não havia nelas os esportivos e veículos com a caveira que a cidade já começava a reconhecer. As imagens mostravam automóveis comuns, sem pintura especial ou identificação da organização.
+— Você vê problema em tudo.
 
-— Esses veículos também apareceram nos relatos — comentou o integrante.
+— Não. Só vejo problema em achar que ausência de prova significa ausência de risco.
 
-O protagonista examinou as fotografias.
+O protagonista encerrou a conversa antes que virasse uma disputa pessoal.
 
-— Eles não precisam carregar nosso símbolo.
+— Ela tem razão. Não quero ninguém confundindo um veículo comum com uma garantia de invisibilidade. E não quero que alguém use isso para agir sem responsabilidade.
 
-— Algumas pessoas podem não entender por que usamos carros tão diferentes.
+### A cidade não sabe quem está passando
 
-— Não estamos tentando construir uma coleção de fotografias para a cidade. Existem momentos em que a organização aparece. Existem outros em que o trabalho acontece sem que a caveira esteja estampada em tudo.
+Na central, o chefe recebeu uma atualização sobre ocorrências que envolviam veículos comuns.
 
-O integrante assentiu.
+— Alguns casos aconteceram em regiões onde já vimos veículos com a caveira — informou a investigadora.
 
-A organização possuía veículos que representavam sua identidade, mas nem todo automóvel utilizado em suas atividades precisava fazer parte da coleção pessoal do protagonista ou exibir o mesmo emblema. Os carros comuns vistos nas imagens eram recursos de uso das equipes, não novas aquisições atribuídas automaticamente ao líder.
+— Isso não basta.
 
-O protagonista devolveu as fotografias.
+— Eu sei. Mas a coincidência está chamando atenção.
 
-— Quero que todos entendam a diferença. O símbolo representa a organização. Não precisa estar em cada coisa que ela utiliza.
+— Coincidência chama atenção. Prova exige mais.
 
-Um integrante mais inquieto não pareceu convencido.
+Ela colocou duas fotografias lado a lado.
 
-— E se as pessoas começarem a dizer que qualquer carro comum pertence a nós?
+— Se a organização estiver usando outros veículos, podemos estar deixando de reconhecer parte da atividade.
 
-— Vão dizer — respondeu o protagonista. — Não temos como controlar tudo o que falam.
+— E, se não estiver, podemos começar a suspeitar de qualquer pessoa que dirija um sedã escuro.
 
-— Isso pode colocar gente que não tem nada a ver conosco no meio dos rumores.
+A investigadora não respondeu imediatamente.
 
-O protagonista ficou sério.
+— Então precisamos de outro tipo de ligação.
 
-— Então não alimentem esses rumores. Não apontem para desconhecidos e não atribuam a eles uma ligação que não existe. Uma coisa é o que fazemos. Outra é o que a cidade inventa.
+— Precisamos de fatos que não dependam da pintura de um carro.
 
-O integrante assentiu. Pela primeira vez, parecia ter entendido que o problema não era apenas a reputação do grupo, mas também as pessoas que poderiam ser arrastadas para uma história que não era delas.
+### O preço de não aparecer
 
-## A cidade vê apenas partes
+Em uma conversa posterior, um integrante relatou que pessoas de fora estavam perguntando por que a caveira não aparecia em todos os veículos.
 
-Nos dias seguintes, atividades da organização continuaram acontecendo em diferentes pontos de Los Santos.
+— Alguns acham que estamos tentando esconder alguma coisa — disse ele.
 
-Para quem observava de fora, os acontecimentos pareciam desconectados. Um relato mencionava um veículo comum. Outro falava de uma movimentação incomum em uma região comercial. Em outro lugar, pessoas comentavam sobre mais um golpe que teria movimentado dinheiro entre grupos que já atuavam na cidade.
+— E você respondeu o quê? — perguntou o protagonista.
 
-Nem todos os relatos eram confiáveis, e nem todos tinham relação comprovada entre si.
+— Que nem tudo precisa carregar uma marca.
 
-Dentro da organização, porém, os responsáveis mantinham os registros das atividades e apresentavam seus resultados ao protagonista. Ele acompanhava os balanços, cobrava informações que ainda faltavam e evitava transformar qualquer sucesso pontual em motivo para descuidar do restante da estrutura.
+Outro membro, mais desconfiado, acrescentou:
 
-Em uma noite, ele acompanhou parte de uma atividade ao lado de integrantes da organização. Estava em um automóvel comum, sem a identidade visual que já começava a ser associada à caveira.
+— Isso também pode fazer as pessoas acharem que qualquer coisa está ligada a nós.
 
-Não houve anúncio, desfile ou demonstração para a cidade.
+— Então não vamos alimentar esse erro — respondeu o protagonista. — A caveira identifica a organização. Não transforma todos os carros da cidade em nossos.
 
-Quando a atividade terminou, o protagonista recebeu um resumo do que havia acontecido e ouviu a avaliação dos envolvidos.
+A resposta encerrou a reunião.
 
-— Foi diferente das outras vezes — comentou um dos integrantes.
+Los Santos conhecia o símbolo, mas ainda não sabia reconhecer as pessoas que trabalhavam por trás dele. A polícia continuava tentando separar associação de coincidência.
 
-— Por quê?
-
-— Ninguém estava olhando para o símbolo. Para quem viu de fora, éramos apenas mais alguns carros na cidade.
-
-O protagonista observou o movimento ao redor.
-
-— A caveira não precisa aparecer em todos os lugares para que a organização saiba quem é.
-
-A conversa não durou muito. Havia outros assuntos para resolver e novos relatórios para conferir.
-
-## O que a polícia consegue relacionar
-
-Na central, a investigadora apresentou uma atualização ao chefe de polícia.
-
-— Temos novos registros de atividades em diferentes regiões. Alguns envolvem veículos que não apareceram nas fotografias da caveira.
-
-— Conseguimos ligar esses veículos à organização?
-
-— Ainda não de maneira confiável. Existem relatos, mas os automóveis descritos são comuns. Não há um elemento que permita afirmar que pertencem ao mesmo grupo.
-
-O chefe examinou as anotações.
-
-— Então não vamos transformar qualquer sedã ou SUV em suspeito por causa de uma investigação.
-
-— Não foi o que fizemos. Estamos separando os casos confirmados dos relatos que ainda precisam ser verificados.
-
-Ele assentiu.
-
-O chefe sabia que a investigação tinha avançado desde os primeiros avistamentos. A polícia já procurava uma liderança, acompanhava a notícia do porta-aviões e tentava compreender o tamanho da estrutura. Ainda assim, não podia presumir que toda ocorrência envolvendo um veículo comum tivesse relação com a caveira.
-
-— Continuem procurando conexões reais — disse. — Se houver uma ligação, ela precisa aparecer nas evidências. Não nos nossos palpites.
-
-A investigadora recolheu os relatórios.
-
-— Às vezes parece que estamos tentando enxergar uma organização inteira através de fragmentos.
-
-— É exatamente o que estamos fazendo.
-
-— E se os fragmentos estiverem nos levando para o lado errado?
-
-O chefe olhou para ela.
-
-— Então espero que você seja a primeira a me dizer.
-
-Ela assentiu.
-
-— Vou ser.
-
-A investigadora registrou a orientação.
-
-A polícia começava a perceber que o símbolo era apenas uma parte visível daquela organização. Mas ainda não tinha informações suficientes para compreender todas as suas atividades.
-
-## A frota continua chegando
-
-Enquanto as operações aconteciam pela cidade, o porta-aviões permanecia em processo de ocupação.
-
-A capacidade continuava definida em duzentas e cinquenta vagas convencionais: cento e vinte terrestres, oitenta aéreas e cinquenta aquáticas. As propriedades móveis permaneciam fora dessa contagem.
-
-A transferência avançava por etapas. Os veículos que já haviam chegado continuavam registrados em seus setores, enquanto outras unidades aguardavam a sequência de conferências e deslocamentos. A relação de veículos especiais apresentada no capítulo anterior ainda fazia parte do trabalho de organização; não significava que todos já estivessem a bordo.
-
-A Oppressor Mk II permanecia no setor aéreo leve, e o Pegassi Toreador continuava relacionado à área aquática. O Terrorbyte mantinha seu espaço próprio de apoio, enquanto a Kosatka seguia na atracação independente.
-
-Um responsável apresentou a atualização ao protagonista.
-
-— A transferência continua dentro do planejamento. Ainda há unidades fora da embarcação e posições que não foram ocupadas.
-
-— E os registros?
-
-— Atualizados conforme cada etapa. Não estamos contando uma unidade antes de confirmar sua chegada.
-
-O protagonista observou o painel.
-
-— Ótimo. A capacidade existe para organizar a frota, não para fingir que já está completa.
-
-O responsável fechou o relatório.
-
-A embarcação continuava crescendo, mas a organização ainda tinha trabalho pela frente.
-
-## O símbolo e as pessoas
-
-Mais tarde, na boate, o protagonista voltou a analisar os relatórios das operações.
-
-Um dos integrantes comentou que algumas pessoas na cidade já pareciam procurar a caveira em qualquer lugar onde acontecesse algo fora do comum.
-
-— Isso pode virar um problema — disse ele.
-
-— Para quem?
-
-— Para nós. Estão começando a associar nosso nome a qualquer história.
-
-O protagonista corrigiu a observação com calma:
-
-— Não temos um nome público definido. Temos um símbolo que algumas pessoas reconheceram. Não deixe que os rumores decidam quem somos.
-
-O integrante ficou em silêncio.
-
-A organização continuaria utilizando sua identidade onde isso fizesse sentido. Em outras atividades, os veículos seriam comuns e não exibiriam qualquer marca. Isso não mudava a estrutura interna nem transformava cada automóvel visto pela cidade em parte da coleção do protagonista.
-
-— Quero relatórios claros — concluiu o líder. — O que aconteceu, o que foi confirmado e o que ainda é apenas comentário. Não misturem essas coisas.
-
-A orientação foi transmitida aos responsáveis.
-
-Los Santos conhecia a caveira. Começava a ouvir histórias sobre as atividades do grupo. Mas ainda não sabia reconhecer, em meio à rotina da cidade, todas as pessoas que trabalhavam por trás daquele símbolo.
-
-**A caveira já era conhecida. As pessoas por trás dela continuavam escondidas em meio à cidade.**
+E a organização começava a perceber que ser reconhecida era apenas uma parte do problema. A outra era decidir o que fazer quando ninguém sabia que ela estava presente.
 
 ---
 
-## Registro de continuidade
-
-- A organização realiza atividades e golpes em diferentes regiões de Los Santos, apresentados em nível narrativo, sem detalhar métodos ou procedimentos.
-- Algumas equipes utilizam veículos comuns que não exibem a caveira. Esses veículos não devem ser tratados automaticamente como parte da coleção pessoal do protagonista.
-- O protagonista continua sem nome; a organização continua sem nome oficial.
-- Tony's Fun House permanece como cenário de reuniões.
-- A polícia recebe relatos sobre atividades e veículos comuns, mas não liga automaticamente esses casos à organização.
-- O porta-aviões continua recebendo a frota gradualmente. A capacidade permanece em 250 vagas: 120 terrestres, 80 aéreas e 50 aquáticas.
-- A lista de veículos especiais do Capítulo 5 não significa que todos já estejam embarcados.
-- Oppressor Mk II permanece no setor aéreo leve; Pegassi Toreador continua relacionado ao setor aquático.
-- Terrorbyte e Kosatka mantêm instalações próprias, fora das 250 vagas convencionais.
-- A história permanece em GTA Online. Não há introdução de personagens de GTA V ou GTA VI neste capítulo.
-
-
-
 # Capítulo 7 — Quando os outros começam a olhar
 
-**Status:** revisão de voz e continuidade; versão ainda sujeita a futuras decisões autorais.  
 **Universo:** GTA Online.  
 **Continuidade:** sequência direta do Capítulo 6.  
 **Local principal:** Los Santos, Tony's Fun House e o porta-aviões.
 
 ---
 
-Los Santos nunca foi uma cidade que aceitava ficar em segundo plano.
+A organização da caveira não era mais um rumor restrito às redes sociais. A compra do porta-aviões e a movimentação da frota haviam chegado aos ouvidos de outros grupos criminosos.
 
-Durante muito tempo, a organização da caveira havia crescido sem precisar anunciar sua presença. Seus negócios se espalhavam, seus veículos circulavam pela cidade e suas atividades aconteciam em diferentes regiões. Para a maioria dos moradores, tudo aquilo ainda era apenas mais uma parte da rotina caótica de Los Santos.
+As reações não eram iguais.
 
-Mas, para quem vivia daquele mundo, as coisas estavam começando a mudar.
+Em uma sala discreta, três representantes discutiam a notícia.
 
-A compra do porta-aviões já havia despertado curiosidade. A movimentação de veículos para a embarcação, somada às atividades cada vez mais frequentes da organização, começou a chamar a atenção de grupos que até então preferiam cuidar dos próprios interesses.
+— Um porta-aviões particular não é uma compra comum — disse o primeiro. — Se essa estrutura estiver ligada à caveira, precisamos entender o que pretendem fazer com ela.
 
-E alguns deles não estavam gostando do que viam.
+O segundo deu de ombros.
 
-## Uma cidade cheia de perguntas
+— Talvez só tenham dinheiro demais.
 
-Em uma das noites mais movimentadas de Los Santos, Tony's Fun House recebia mais uma reunião.
+— Dinheiro demais não explica tudo.
 
-O ambiente continuava funcionando normalmente para quem estava do lado de fora. Música, funcionários, clientes e toda a movimentação habitual da boate. Mas, em uma área reservada, o assunto era outro.
+A terceira pessoa, que até então permanecia em silêncio, apoiou uma pasta na mesa.
 
-O protagonista observava alguns relatórios sobre as atividades recentes.
+— Vocês estão discutindo como se já soubéssemos o que acontece lá dentro. Não sabemos. Pode ser uma demonstração, pode ser armazenamento, pode ser outra coisa.
 
-— Estamos começando a chamar atenção demais — comentou um dos integrantes.
+— E você prefere esperar?
 
-— A cidade sempre prestou atenção — respondeu outro. — A diferença é que agora não somos os únicos observando.
+— Prefiro não começar uma guerra com alguém que ainda não conhecemos.
 
-O protagonista permaneceu alguns segundos em silêncio.
+O primeiro não pareceu convencido.
 
-Ele sabia que o crescimento da organização inevitavelmente produziria consequências. Não era possível reunir tantos recursos, propriedades e pessoas sem despertar curiosidade.
+— Esperar também é uma escolha.
 
-— Não estamos aqui para provocar uma guerra com cada grupo que ouvir falar de nós — disse finalmente. — Nosso trabalho continua. Não precisamos transformar toda provocação em uma resposta.
+— Sim. E, por enquanto, é a menos estúpida.
 
-A reunião prosseguiu.
+Não houve acordo. Mas todos deixaram a sala com a mesma certeza: a expansão da caveira já não podia ser ignorada.
 
-A ordem era clara: manter a organização funcionando, evitar conflitos desnecessários e não permitir que a expansão se transformasse em descontrole.
+### Uma reunião na Tony's Fun House
 
-## Os concorrentes percebem a mudança
+O protagonista recebeu um relatório sobre os comentários que circulavam entre outros grupos.
 
-Em outro ponto da cidade, representantes de uma organização criminosa conversavam sobre os rumores que circulavam.
+— Alguns estão curiosos — informou um integrante. — Outros estão tratando a embarcação como ameaça.
 
-O porta-aviões era um dos assuntos.
+— Alguém fez contato? — perguntou o protagonista.
 
-A compra de uma embarcação daquele porte não era uma aquisição comum, mesmo para os padrões de Los Santos. E, embora ninguém tivesse informações completas sobre o proprietário, a movimentação ao redor dela havia despertado especulações.
+— Ainda não de maneira clara.
 
-— Quem compra uma coisa dessas não está pensando pequeno — comentou um dos homens.
+Um membro mais impulsivo se inclinou para a frente.
 
-— Talvez queira mostrar que tem dinheiro.
+— Se estão nos observando, talvez seja melhor mostrar que não temos medo.
 
-— Ou talvez esteja construindo alguma coisa que ainda não entendemos.
+O responsável pela frota fechou a pasta.
 
-Eles não tinham certeza de quem estava por trás da compra. Também não sabiam exatamente o tamanho da organização.
+— Você está confundindo curiosidade com provocação.
 
-Mas já haviam começado a prestar atenção.
+— E você está tratando tudo como se ninguém fosse fazer nada.
 
-Um dos representantes parecia impressionado.
+O protagonista interveio.
 
-— Uma embarcação daquele tamanho muda a conversa. Talvez devêssemos descobrir quem está por trás dela antes de tirar conclusões.
+— Os dois podem estar errados. Não vou transformar uma conversa de terceiros em uma guerra. Se alguém quiser falar, vamos ouvir. Se alguém quiser provocar, vamos entender o que aconteceu antes de responder.
 
-O outro balançou a cabeça.
+O integrante impulsivo não escondeu a insatisfação.
 
-— Ou talvez seja exatamente isso que ele quer: que todo mundo fale sobre ele.
+— E se esperarmos demais?
 
-— Você acha que é uma provocação?
+— Então teremos de lidar com a consequência de esperar. Mas não vou deixar que outra organização escolha nosso próximo passo só porque decidiu falar de nós.
 
-— Acho que não sabemos. E não gosto de tomar decisões quando não sei com quem estou lidando.
+A reunião seguiu para outros assuntos. A discordância, porém, não desapareceu.
 
-O primeiro ficou pensativo.
+### A polícia observa as reações
 
-— Então vamos observar.
+Na central, a investigadora apresentou relatos de conversas entre grupos rivais.
 
-— Por enquanto. Mas não confunda curiosidade com confiança.
+— A aquisição do porta-aviões virou assunto entre outras organizações.
 
-Para alguns grupos, a expansão representava uma oportunidade de aproximação. Para outros, era uma ameaça potencial. Havia ainda aqueles que simplesmente esperavam para descobrir até onde aquilo chegaria.
+— Temos nomes? — perguntou o chefe.
 
-## O chefe de polícia perde a paciência
+— Temos referências, mas nada que possa ser tratado como uma aliança ou ameaça confirmada.
 
-Na sede do Departamento de Polícia de Los Santos, a investigação também avançava.
+— Então ainda não sabemos se existe um problema entre eles.
 
-O chefe de polícia estava diante de uma mesa coberta por documentos, fotografias e relatórios.
+— Sabemos que estão prestando atenção.
 
-A organização da caveira aparecia em diferentes registros. Algumas ocorrências envolviam veículos identificados; outras mencionavam atividades suspeitas; e algumas sequer apresentavam uma ligação comprovada.
+O chefe olhou para o quadro.
 
-O problema era justamente esse: havia cada vez mais informações, mas poucas respostas definitivas.
+— Isso é diferente de estarem se preparando para uma guerra.
 
-— Estamos acompanhando essa organização há algum tempo — disse um dos investigadores. — E agora temos relatos de que outros grupos começaram a comentar a mesma movimentação.
+— Eu sei. Mas a cidade não precisa de uma guerra nova.
 
-O chefe examinou os documentos.
+— Nem a polícia precisa inventar uma.
 
-— Eles estão entrando em conflito?
+A investigadora sorriu de leve.
 
-— Ainda não temos confirmação. Por enquanto, são comentários e observações que chegaram até nós.
+— Às vezes parece que o senhor tem medo de qualquer conclusão.
 
-— Então não escreva isso como se fosse um fato.
+— Tenho medo de conclusões erradas. As certas costumam se sustentar sozinhas.
 
-A investigadora, que acompanhava a conversa, interveio:
+### O que cresce com a embarcação
 
-— Senhor, se esperarmos por uma ligação perfeita entre todos os casos, podemos deixar passar alguma coisa importante.
+No porta-aviões, a transferência prosseguia. O responsável pela frota mostrou ao protagonista a ocupação parcial dos setores.
 
-O chefe virou-se para ela.
+— Ainda temos espaços livres. A transferência não terminou.
 
-— E se presumirmos a ligação cedo demais, podemos perder tempo perseguindo a pessoa errada.
+— E a organização dos setores?
 
-— Não estou pedindo para concluir. Estou pedindo para não descartar.
+— Está funcionando. As áreas do Terrorbyte e da Kosatka continuam independentes.
 
-Ele considerou a resposta.
+O protagonista observou o convés.
 
-— Justo. Registre como hipótese, não como fato. É para isso que servem as duas palavras.
+— Não quero que a pressa de ocupar espaço atrapalhe o que já está funcionando.
 
-O investigador assentiu.
+— Alguns integrantes perguntam quando estará tudo pronto.
 
-O chefe fechou uma das pastas.
+— Diga que a gente não vai declarar uma etapa concluída só para agradar quem está impaciente.
 
-— Quero saber quem está por trás dessa estrutura. Não quero uma lista de suspeitos baseada em boatos. Se existe uma organização crescendo diante de nós, precisamos entender o que realmente está acontecendo.
+O responsável concordou.
 
-A investigação havia mudado de dimensão.
+Naquela noite, outras organizações continuaram discutindo a caveira. A polícia continuou investigando. E a embarcação seguiu recebendo veículos.
 
-Antes, a preocupação era identificar o significado da caveira. Agora, o departamento precisava compreender como aquela organização se relacionava com o restante do submundo de Los Santos.
+A expansão começava a atrair olhares que não vinham apenas das autoridades.
 
-## O porta-aviões continua crescendo
+Los Santos estava deixando de perguntar se a caveira era real.
 
-Enquanto a cidade fazia suas próprias especulações, a embarcação seguia recebendo atenção.
-
-A adaptação dos espaços estava concluída, mas a transferência da frota ainda não havia terminado.
-
-Os setores continuavam organizados conforme o planejamento original:
-
-- **120 vagas terrestres**
-- **80 vagas aéreas**
-- **50 vagas aquáticas**
-
-As propriedades móveis permaneciam em áreas independentes, fora das 250 vagas convencionais.
-
-O Terrorbyte tinha seu próprio espaço de apoio e manutenção. A Kosatka continuava com sua estrutura de atracação independente.
-
-O protagonista acompanhava o andamento da transferência.
-
-Alguns veículos já estavam acomodados. Outros ainda permaneciam nas propriedades espalhadas por Los Santos e Blaine County.
-
-— Ainda temos bastante espaço — comentou um integrante.
-
-— Espaço não é o problema — respondeu o protagonista. — Quero tudo organizado. Não adianta encher a embarcação e depois descobrir que ninguém sabe onde encontrar o que precisa.
-
-O porta-aviões estava deixando de ser apenas uma aquisição impressionante.
-
-Aos poucos, começava a se transformar em uma parte importante da estrutura da organização.
-
-## Uma conversa sobre o futuro
-
-Mais tarde, o protagonista ficou sozinho por alguns instantes, observando a embarcação.
-
-A cidade estava distante, mas suas consequências continuavam presentes.
-
-A organização havia crescido. Seus recursos eram maiores, suas atividades alcançavam diferentes regiões e agora outros grupos começavam a prestar atenção.
-
-Mas havia uma diferença entre crescer e estar preparado para o que viria depois.
-
-Um dos integrantes aproximou-se.
-
-— Acha que eles vão tentar alguma coisa?
-
-O protagonista olhou novamente para a embarcação.
-
-— Alguns vão querer conversar. Outros vão querer testar nossos limites. E alguns simplesmente vão esperar para ver o que acontece.
-
-— E nós?
-
-— Continuamos trabalhando. Não construímos tudo isso para começar a agir por impulso.
-
-— E se eles não esperarem? — perguntou o integrante. — E se algum grupo decidir testar a gente antes de entender quem somos?
-
-O protagonista demorou a responder.
-
-— Então vamos descobrir quem realmente quer conversar e quem só quer provocar. Mas não vou transformar uma possibilidade em uma guerra.
-
-— Tem gente aqui que está nervosa.
-
-— Eu também tenho motivos para estar. A diferença é que não posso deixar que o nervosismo decida por todos.
-
-O integrante concordou, mas saiu da conversa ainda pensativo.
-
-A conversa terminou sem grandes discursos.
-
-Não havia necessidade.
-
-## A cidade observa
-
-Naquela mesma noite, três lugares diferentes de Los Santos apresentavam a mesma inquietação.
-
-Na sede da polícia, investigadores tentavam descobrir quem estava por trás da caveira.
-
-Em reuniões discretas, outras organizações discutiam o crescimento de um grupo que ainda conheciam pouco.
-
-E, longe dos olhares da cidade, o protagonista continuava acompanhando a construção de uma estrutura que ainda estava longe de alcançar seu potencial completo.
-
-A caveira já não era apenas um símbolo associado a alguns veículos.
-
-Era o sinal de uma organização que estava crescendo e que, mesmo sem controlar Los Santos, começava a ocupar um espaço cada vez mais difícil de ignorar.
-
-Mas crescer também significava atrair problemas.
-
-E Los Santos estava começando a fazer perguntas que, cedo ou tarde, alguém tentaria responder.
-
-**A cidade já reconhecia a caveira. Agora, outras organizações começavam a observar quem estava por trás dela.**
+Agora queria saber o que ela pretendia se tornar.
 
 ---
 
-## Registro de continuidade
-
-- Outras organizações criminosas começam a perceber a expansão da organização da caveira, principalmente por rumores sobre a compra do porta-aviões e pela movimentação observada no litoral.
-- Não há guerra declarada, aliança confirmada ou encontro direto entre essas organizações e o protagonista.
-- Alguns grupos demonstram curiosidade; outros podem enxergar a expansão como ameaça, mas suas intenções ainda não estão definidas.
-- A polícia amplia a investigação, mas ainda não identifica o protagonista nem confirma todas as relações mencionadas nos relatos.
-- O chefe de polícia exige evidências concretas; comentários sobre rivalidades não são tratados como fatos.
-- O porta-aviões continua recebendo a frota gradualmente. As 250 vagas ainda não foram declaradas completas.
-- A divisão permanece: 120 terrestres, 80 aéreas e 50 aquáticas.
-- Kosatka e Terrorbyte permanecem em estruturas próprias, fora da contagem convencional.
-- O protagonista continua sem nome, e a organização continua sem nome oficial.
-- A história permanece no período de GTA Online. A viagem do chefe de polícia a Leonida continua reservada como possibilidade futura para o Capítulo 10, sem antecipar seus acontecimentos.
-
-
-
-
 # Capítulo 8 — Três meses de fumaça
 
-**Status:** revisão de voz e continuidade; versão ainda sujeita a futuras decisões autorais.  
 **Universo:** GTA Online.  
 **Continuidade:** sequência direta do Capítulo 7.  
 **Local principal:** Los Santos, bunker e porta-aviões.  
@@ -2088,389 +865,589 @@ E Los Santos estava começando a fazer perguntas que, cedo ou tarde, alguém ten
 
 ---
 
-Los Santos estava começando a se acostumar com a presença da caveira.
+Los Santos entrou em um período que ninguém conseguiu explicar de uma só vez. Ocorrências graves começaram a se acumular, disputas entre organizações ganharam espaço e a violência passou a afetar bairros que, até então, acompanhavam o crime organizado apenas pelos noticiários.
 
-O porta-aviões continuava recebendo veículos. Outras organizações já observavam o crescimento daquele grupo, e a polícia tentava compreender o que estava sendo construído longe das ruas.
+Enquanto a cidade tentava compreender o que acontecia, a organização da caveira continuava ampliando sua estrutura. Parte dos equipamentos, armamentos e suprimentos do bunker seria destinada ao porta-aviões. O bunker, porém, permaneceria ativo.
 
-Mas havia uma parte da estrutura que ainda não tinha sido levada para o mar.
+A crise da cidade e a expansão da embarcação aconteciam no mesmo período. Isso não significava que todas as ocorrências tivessem a mesma origem.
 
-As armas, os equipamentos e os suprimentos do bunker.
+## O que segue para o mar
 
-A ideia de transferir parte desse material para o porta-aviões já estava sobre a mesa. O que ninguém ignorava era que uma movimentação dessa dimensão chamaria atenção. O protagonista e seus responsáveis sabiam que aquela decisão teria consequências dentro e fora da organização.
+Na Tony's Fun House, o responsável pela estrutura militar apresentou a divisão dos recursos.
 
-## O próximo passo
+— Parte do material ficará no bunker. Outra parte será incorporada ao porta-aviões.
 
-A reunião aconteceu em uma área reservada.
+— Quero a instalação funcionando — respondeu o protagonista. — Não vamos esvaziar um lugar para tentar fortalecer outro.
 
-Sobre a mesa havia duas plantas: uma do bunker e outra do porta-aviões. O responsável pela estrutura militar apresentou o inventário previsto para a nova fase.
+Um integrante observou a planta.
 
-— A parte dos veículos está avançando — começou. — Mas a embarcação ainda não tem tudo o que o senhor considera necessário para funcionar como nossa principal instalação.
+— E o setor aéreo?
 
-O protagonista olhou para a relação.
+— O Titan continua no planejamento — explicou o responsável. — Ele será considerado na organização da área aérea, junto com os recursos de apoio.
 
-— Estamos falando do material do bunker.
+— E as duzentas e cinquenta vagas?
 
-— Sim. Armamentos, equipamentos e suprimentos. Parte pode ser destinada ao porta-aviões, mas não podemos tratar o bunker como se tivesse deixado de ser importante.
-
-Outro integrante, sentado no fim da mesa, franziu a testa.
-
-— Então vamos dividir os recursos entre as duas instalações?
-
-— Vamos manter o bunker ativo — respondeu o responsável. — A proposta não é esvaziá-lo.
-
-O protagonista deixou a lista sobre a mesa.
-
-— Quero que essa distinção fique clara. O porta-aviões vai ampliar nossa estrutura. Não vai apagar o que já construímos.
-
-Um dos membros apontou para a planta da embarcação.
-
-— E as aeronaves maiores?
-
-— Também fazem parte do planejamento — respondeu o responsável.
-
-— O Titan? — perguntou o protagonista.
-
-— Está na relação proposta. O setor aéreo tem uma posição prevista para ele.
-
-O integrante que havia feito a primeira pergunta continuava olhando para a planta.
-
-— A cada mês, parece que estamos construindo uma organização diferente.
-
-O protagonista respondeu sem levantar a voz:
-
-— Não estamos mudando quem somos. Estamos aumentando o que precisamos administrar.
-
-A reunião terminou sem uma sensação de vitória. O que havia sobre a mesa era uma nova responsabilidade.
-
-## Três meses de fumaça
-
-A proposta seguinte foi recebida com menos entusiasmo.
-
-A organização planejava atravessar os três meses seguintes em meio a uma onda de atividades criminosas e violência em Los Santos. Roubos, destruição de propriedades, confrontos e mortes fariam parte de um período que colocaria a cidade sob pressão constante.
-
-O objetivo interno era que a atenção pública e policial se dividisse enquanto a organização preparava a expansão de seus recursos militares.
-
-Um dos integrantes não escondeu a preocupação.
-
-— Três meses disso vão deixar marcas.
-
-Outro respondeu:
-
-— A cidade já vive assim. Só não percebe o quanto pode piorar.
-
-— Isso não torna a decisão mais leve.
-
-O protagonista escutou os dois antes de falar.
-
-— Ninguém aqui deve fingir que não haverá consequências.
-
-— Então por que continuar? — perguntou o primeiro.
-
-O silêncio na sala durou alguns segundos.
-
-— Porque a decisão foi tomada — respondeu o protagonista. — Mas não quero ninguém confundindo isso com liberdade para agir sem limite ou transformar qualquer pessoa em alvo.
-
-O integrante sustentou o olhar.
-
-— E quando as consequências chegarem até nós?
-
-— Vamos ter que responder por elas.
-
-A conversa terminou sem acordo emocional. Alguns aceitaram a decisão. Outros saíram com dúvidas que não tinham sido resolvidas.
-
-## O primeiro mês — A cidade sente
-
-As primeiras semanas foram marcadas por ocorrências graves em diferentes regiões.
-
-Os noticiários passaram a apresentar uma sequência de roubos, incêndios, propriedades destruídas e confrontos. Nem todos os casos tinham uma ligação comprovada entre si, mas a sensação de insegurança crescia.
-
-Em um pequeno comércio, o proprietário conversava com uma funcionária enquanto observava a rua pela porta.
-
-— Ontem fecharam mais cedo lá na esquina — comentou ela.
-
-— Eu sei. O dono disse que não vai abrir à noite por enquanto.
-
-— E a gente?
-
-O homem olhou para o caixa e depois para a rua vazia.
-
-— A gente tenta aguentar. Mas não dá para trabalhar como se nada estivesse acontecendo.
-
-Na central, o chefe de polícia recebia atualizações.
-
-— Quantas equipes ainda estão ocupadas com os casos de ontem? — perguntou.
-
-A investigadora consultou os registros.
-
-— Várias. E ainda estamos recebendo novos chamados. Algumas ocorrências podem estar relacionadas, mas outras parecem independentes.
-
-— E a investigação da caveira?
-
-— Continua aberta. Mas os recursos estão sendo divididos.
-
-O chefe fechou os olhos por um instante.
-
-— Eu sei que a cidade não vai esperar nossa investigação terminar para continuar tendo problemas.
-
-A investigadora respondeu:
-
-— As pessoas querem respostas agora.
-
-— Eu também. Mas não vou inventar uma resposta só para parecer que estamos no controle.
-
-Ela colocou mais uma pasta sobre a mesa.
-
-— Então precisamos decidir o que conseguimos acompanhar sem perder de vista a investigação maior.
-
-— Exatamente.
-
-A pressão não vinha apenas dos relatórios. Vinha das pessoas que esperavam que a polícia estivesse presente em todos os lugares ao mesmo tempo.
-
-## O segundo mês — O bunker e a nova estrutura
-
-Enquanto Los Santos enfrentava a instabilidade, o bunker continuava sendo uma instalação importante.
-
-Parte do material armazenado estava destinada à nova estrutura do porta-aviões. Os responsáveis revisavam os registros de equipamentos, armamentos e suprimentos que poderiam fazer parte da expansão.
-
-O protagonista recebeu uma atualização.
-
-— A relação está consolidada. Parte do material continuará no bunker, e outra parte foi designada para a embarcação.
-
-— Não quero que o bunker fique sem condições de funcionar — respondeu.
-
-— Não vai acontecer. A instalação permanece ativa.
-
-Outro integrante entrou na conversa.
-
-— Tem gente perguntando por que precisamos de tudo isso no porta-aviões.
-
-O protagonista não pareceu surpreso.
-
-— E o que você respondeu?
-
-— Que a estrutura está crescendo. Mas acho que eles querem saber o que vem depois.
-
-O protagonista observou a planta.
-
-— Então diga que ainda estamos construindo. Não prometa uma finalidade que não foi anunciada.
-
-O responsável militar acrescentou:
-
-— O Titan também está na relação. Ele será uma das aeronaves de maior porte do setor.
-
-— Quero que a posição dele seja considerada no planejamento geral — disse o protagonista.
-
-O responsável confirmou.
-
-O assunto parecia administrativo, mas todos compreendiam que a embarcação estava assumindo uma função diferente. Já não seria apenas o lugar onde os veículos ficariam guardados. Começava a reunir equipamentos e recursos que ampliavam a capacidade da organização.
-
-## O chefe de polícia percebe uma mudança
-
-No fim do segundo mês, a investigadora voltou à sala do chefe.
-
-— Algumas ocorrências diminuíram em determinadas regiões. Em outras, ainda temos casos pendentes.
-
-— E a organização?
-
-— Não temos uma ligação comprovada com todos esses acontecimentos. Mas a movimentação em torno do porta-aviões continua.
-
-O chefe passou os olhos pelo relatório.
-
-— Você acha que estamos deixando alguma coisa escapar?
-
-— Acho que estamos tentando responder a muitas perguntas ao mesmo tempo.
-
-— Essa não é uma resposta.
-
-— É a mais honesta que tenho hoje.
-
-Ele levantou os olhos.
-
-A investigadora não parecia desafiá-lo. Parecia cansada.
-
-— Eu sei — respondeu ele. — E prefiro que me diga isso a inventar uma certeza.
-
-Ela fechou a pasta.
-
-— Então não vamos abandonar a investigação da caveira.
-
-— Não. Mas também não vamos fingir que a cidade inteira cabe em uma única investigação.
-
-## O terceiro mês — O preço da decisão
-
-O terceiro mês começou com uma cidade cansada.
-
-Moradores estavam assustados com a quantidade de ocorrências. Comerciantes reclamavam da instabilidade. As autoridades enfrentavam pressão pública, e a imprensa continuava tentando encontrar uma explicação para a sequência de acontecimentos.
-
-Dentro da organização, a decisão também começava a pesar.
-
-Na Tony's Fun House, o protagonista recebeu um relatório sobre a expansão.
-
-— O porta-aviões está recebendo os recursos previstos — informou o responsável.
-
-— E o bunker?
-
-— Continua ativo. A relação de materiais destinados a cada instalação está sendo atualizada.
-
-Um dos integrantes interrompeu:
-
-— E as pessoas lá fora? Estamos falando dos três meses como se fossem só números.
-
-O responsável pela frota olhou para ele.
-
-— Ninguém disse que são só números.
-
-— Mas é assim que parece quando a gente só olha para relatórios.
-
-O protagonista permaneceu em silêncio por alguns instantes.
-
-— Você acha que eu não sei o que está acontecendo?
-
-— Acho que todos aqui precisam olhar para isso de frente.
-
-A resposta não foi agressiva, mas também não foi fácil de ouvir.
+— Continuam reservadas para os veículos convencionais. Equipamentos e suprimentos militares não entram nessa contagem.
 
 O protagonista fechou a pasta.
 
-— Então vamos olhar. Não vou dizer que a cidade não sofreu. Não vou chamar isso de vitória.
+— Então mantenham os registros separados. Quero saber o que está em cada instalação, não apenas o que saiu de uma e chegou à outra.
 
-Outro integrante perguntou:
+Outro membro olhou para os documentos.
 
-— E o que fazemos agora?
+— A cada mês, parece que estamos construindo algo maior do que imaginávamos.
 
-— Terminamos de organizar o que já foi decidido e avaliamos o que essa decisão provocou. Não vamos fingir que três meses de caos desaparecem porque uma transferência foi concluída.
+— É por isso que precisamos conversar sobre responsabilidade — respondeu o protagonista. — Uma estrutura maior não torna as decisões mais simples.
 
-Pela primeira vez naquela reunião, ninguém tentou responder imediatamente.
+## Primeiro mês — A cidade sente
 
-## Uma nova estrutura militar
+As primeiras semanas foram marcadas por roubos, incêndios, danos a propriedades e confrontos em diferentes regiões. Nem todos os casos tinham ligação comprovada. Ainda assim, a sequência criou uma sensação de que Los Santos estava perdendo o controle.
 
-Mais tarde, o protagonista voltou ao porta-aviões.
+Em um comércio de bairro, a proprietária conversava com um funcionário enquanto observava a rua.
 
-A embarcação parecia diferente daquela que havia comprado meses antes.
+— A loja da esquina fechou cedo de novo — disse ele.
 
-Os setores estavam mais ocupados. As áreas de apoio começavam a receber parte dos equipamentos destinados à nova fase. O setor aéreo também passava a considerar aeronaves maiores.
+— O dono tem família. Não vai ficar esperando a próxima confusão.
 
-O Titan estava incluído no planejamento, com armamentos e capacidade de transporte de suprimentos dentro da estrutura fictícia da organização.
+— E nós?
 
-Um dos responsáveis se aproximou.
+Ela olhou para a porta.
 
-— A estrutura militar está começando a tomar forma.
+— Vamos abrir amanhã. Mas não vou fingir que está tudo normal.
 
-— Ainda falta muito.
+Na sede da polícia, o chefe recebia atualizações que pareciam não terminar.
 
-— O senhor pretende transformar o porta-aviões em nossa principal instalação?
+— Quantas ocorrências continuam pendentes? — perguntou.
 
-— Ele será uma das partes mais importantes da organização. Mas não vamos depender de um único lugar para tudo.
+A investigadora consultou a tela.
 
-O responsável olhou para o convés.
+— Mais do que conseguimos resolver hoje. Algumas equipes estão acompanhando casos que podem estar ligados; outras estão lidando com situações sem qualquer relação confirmada.
 
-— E quando a cidade descobrir o tamanho disso?
+— E a caveira?
 
-O protagonista acompanhou o olhar dele.
+— Continua sendo investigada. Mas não temos base para associar o grupo a tudo o que está acontecendo.
 
-— Talvez já tenha descoberto uma parte. Mas ainda não entende o conjunto.
+O chefe ficou em silêncio por alguns segundos.
 
-— Isso preocupa o senhor?
+— A cidade vai querer uma explicação.
 
-— Seria estranho se não preocupasse.
+— Já está querendo.
 
-O responsável não esperava aquela resposta. Por alguns segundos, os dois ficaram observando a embarcação sem falar.
+— Então vamos dar a única que podemos: ainda estamos verificando.
 
-## A cidade não esquece
+Ela apoiou a mão na mesa.
 
-Na sede da polícia, o chefe recebeu mais um relatório.
+— As pessoas não vão gostar.
 
-A investigadora apresentou o resumo dos últimos três meses.
+— Eu também não gosto de não ter respostas. Mas não vou inventar uma.
 
-— Algumas ocorrências continuam sem conclusão. A pressão sobre as equipes diminuiu em certos pontos, mas a cidade ainda está cobrando respostas.
+## Segundo mês — As guerras dos outros
 
-— E a organização da caveira?
+O segundo mês trouxe uma mudança. Algumas disputas deixaram de ser episódios isolados e passaram a se parecer com guerras entre organizações criminosas. Os conflitos se espalharam, as ameaças ficaram mais abertas e os moradores passaram a reconhecer nomes de grupos que antes só apareciam em conversas discretas.
 
-— Continua sob investigação. Existem sinais de que sua estrutura cresceu, mas ainda não conseguimos identificar o líder nem provar a ligação com todos os casos recentes.
+Na central, a investigadora mostrou ao chefe uma sequência de relatos.
+
+— Agora temos confrontos entre organizações que já conhecíamos. Algumas parecem estar disputando influência; outras estão respondendo a acontecimentos anteriores.
+
+— E a caveira?
+
+— Continua sendo observada, mas não temos prova de participação nesses conflitos.
+
+— Então não a coloque no centro de uma guerra que ainda não conseguimos explicar.
+
+A investigadora respirou fundo.
+
+— Estamos perdendo a capacidade de acompanhar tudo.
+
+— Não estamos aqui para parecer onipresentes. Estamos aqui para fazer o que conseguimos com responsabilidade.
+
+Enquanto isso, o bunker seguia ativo. Parte dos equipamentos e suprimentos previstos para a nova estrutura já estava sendo incorporada ao planejamento do porta-aviões. O Titan continuava na organização do setor aéreo.
+
+Um integrante questionou a expansão.
+
+— Com tudo acontecendo na cidade, ainda faz sentido continuar?
+
+O protagonista olhou para ele.
+
+— A embarcação não vai parar de existir porque Los Santos está em crise. Mas isso não significa que devemos agir como se a crise não importasse.
+
+— Tem gente que acha que a gente está aproveitando o caos.
+
+— E você acredita nisso?
+
+— Não sei o que acreditar. Só sei o que as pessoas estão dizendo.
+
+O protagonista não respondeu imediatamente.
+
+— Então não repita o que não sabe. A cidade está cheia de gente tentando transformar rumores em explicações. Não precisamos fazer parte disso.
+
+## Terceiro mês — A saída da 141
+
+A primeira semana do terceiro mês trouxe uma notícia diferente das disputas entre organizações: a **141 Task Force OPS** deixaria de atuar publicamente em Los Santos.
+
+A decisão não foi acompanhada de uma explicação pública detalhada. Para quem observava de fora, a força simplesmente encerrava sua presença ativa nas ruas e se preparava para uma nova etapa.
+
+Na estrutura do porta-aviões, a chegada da 141 foi tratada como uma mudança de fase. Seus integrantes deixariam de operar a partir da cidade e passariam a utilizar a embarcação como ponto de apoio. Não foi anunciada uma fusão com a organização da caveira, nem uma mudança de identidade da Task Force. A 141 continuava sendo reconhecida pelo próprio nome.
+
+Um integrante da força olhou para o convés.
+
+— Então é aqui que começa a próxima etapa?
+
+— É aqui que vamos trabalhar agora — respondeu outro.
+
+— Los Santos vai perceber nossa ausência.
+
+— Talvez. Mas não precisamos transformar a saída em um anúncio.
+
+A conversa terminou quando os demais começaram a se reunir. Não havia clima de comemoração. Deixar a cidade também significava deixar para trás uma rotina e uma presença que já tinham feito parte daquele período.
+
+Na primeira semana, a 141 deixou de estar ativa nas ruas e passou a operar a partir do porta-aviões.
+
+A polícia não conseguiu explicar imediatamente a mudança. E, enquanto tentava entender a ausência da Task Force, as guerras entre outras organizações continuavam.
+
+## O restante do terceiro mês
+
+A saída da 141 não encerrou os conflitos. Outras organizações continuaram disputando influência, e a cidade seguiu acumulando consequências.
+
+No porta-aviões, a maior parte dos veículos da organização da caveira já havia sido transferida. O responsável pela frota apresentou uma atualização ao protagonista.
+
+— A ocupação avançou bastante. A maior parte da coleção prevista já está a bordo.
+
+— E o que falta?
+
+— Algumas embarcações menores ainda não foram reunidas. Estão fora da embarcação.
+
+— Não quero que isso seja tratado como se a transferência tivesse falhado — respondeu o protagonista. — Vamos concluir essa etapa quando for possível, sem confundir pressa com organização.
+
+O responsável assentiu.
+
+O bunker continuava ativo. Parte dos suprimentos e equipamentos militares já estava destinada à estrutura do mar, e o Titan permanecia previsto para o setor aéreo. A capacidade convencional do porta-aviões continuava em 250 veículos: 120 terrestres, 80 aéreos e 50 aquáticos. Terrorbyte e Kosatka mantinham suas estruturas próprias.
+
+Na cidade, a investigadora voltou à sala do chefe.
+
+— A saída da 141 continua sem uma explicação que possamos confirmar. E os conflitos entre outros grupos não diminuíram o suficiente para aliviar as equipes.
+
+— E a caveira?
+
+— A presença pública caiu. Ainda não sei se isso significa alguma mudança ou apenas uma pausa.
+
+O chefe olhou para ela.
+
+— Não transforme ausência de informação em informação.
+
+— Eu sei. Mas não gosto do silêncio.
+
+— Nem eu.
+
+Três meses haviam mudado Los Santos. A cidade estava cansada, as organizações rivais ainda disputavam espaço e a polícia continuava procurando respostas.
+
+No mar, o porta-aviões havia deixado de ser um projeto distante. A maior parte da frota já estava reunida, e a chegada da 141 marcava uma nova etapa da embarcação.
+
+Mas a cidade ainda não sabia o que aquela nova etapa significava.
+
+---
+
+# Capítulo 9 — A primeira semana: uma cidade fora de controle
+
+**Universo:** GTA Online.  
+**Continuidade:** acontece em paralelo ao início do período apresentado no Capítulo 8.  
+**Período:** primeira semana do primeiro mês.  
+**Perspectiva:** chefe de polícia, investigadora e equipes de Los Santos.
+
+---
+
+Na segunda-feira, a central recebeu mais chamados do que a equipe esperava para o começo de uma semana.
+
+O primeiro relatório tratava de uma propriedade danificada. O segundo, de um roubo. Antes que a investigadora terminasse de ler, outro agente entrou com uma atualização sobre um confronto em uma região diferente.
+
+O chefe observou a sequência de documentos.
+
+— Isso tudo aconteceu durante a mesma madrugada?
+
+— Sim, senhor.
+
+— Temos ligação entre os casos?
+
+— Ainda não. Alguns relatos apontam para disputas locais, mas outros não têm qualquer relação aparente.
+
+Ele passou a mão pelo rosto.
+
+— Então não vamos chamar de uma única onda organizada até termos evidências.
+
+A investigadora puxou uma cadeira.
+
+— A cidade não vai esperar a gente descobrir como chamar isso.
+
+— Eu sei. Mas os relatórios vão esperar até estarem corretos.
+
+### Terça-feira — A cidade começa a sentir
+
+Em um mercado, a proprietária conversava com um fornecedor que acabara de chegar.
+
+— Você vai continuar vindo esta semana? — perguntou ela.
+
+— Enquanto a rua estiver aberta.
+
+— Não é isso que eu perguntei.
+
+O homem deixou a caixa no balcão.
+
+— Eu sei. Mas também não tenho uma resposta melhor.
+
+Ela olhou para a porta.
+
+— Meu filho perguntou ontem se a gente ia fechar para sempre.
+
+— E o que você disse?
+
+— Que não. Mas não sei se acreditei em mim mesma.
+
+Na central, a investigadora apresentou novos depoimentos.
+
+— A imprensa já está falando em uma guerra entre grupos.
+
+— A imprensa pode falar o que quiser — respondeu o chefe. — Nós precisamos saber o que aconteceu.
+
+— Os moradores estão pedindo mais patrulhas.
+
+— E têm razão em pedir segurança. Mas não temos equipes suficientes para estar em todos os lugares ao mesmo tempo.
+
+A investigadora não tentou suavizar.
+
+— Então vamos precisar escolher prioridades.
+
+— Vamos precisar explicar por que estamos fazendo essas escolhas.
+
+### Quarta-feira — O símbolo volta ao quadro
+
+No meio da semana, um novo registro da caveira chegou à investigação. A fotografia mostrava um veículo em uma região que já havia aparecido em relatórios anteriores.
+
+A investigadora colocou a imagem no quadro.
+
+— Mais um.
+
+O chefe olhou para o emblema.
+
+— A ocorrência tem alguma ligação com os casos de ontem?
+
+— Não encontramos nenhuma. O veículo passou pelo local, mas não temos evidência de participação em confronto ou dano a propriedade.
+
+— Então não misture as coisas.
+
+Ela assentiu, mas não retirou a fotografia.
+
+— A presença do grupo continua chamando atenção, mesmo com tudo acontecendo.
+
+— É por isso que precisamos manter as investigações separadas. A caveira não pode virar a resposta automática para cada problema da cidade.
+
+### Quinta-feira — O peso sobre as equipes
+
+Um policial entrou na sala com o uniforme amarrotado e uma expressão de cansaço.
+
+— Chefe, a equipe do sul pediu reforço. Estão acompanhando dois casos e ainda não conseguiram terminar os relatórios.
+
+— Quanto tempo estão na rua?
+
+— Desde antes do amanhecer.
+
+A investigadora interrompeu:
+
+— Eles precisam descansar. Uma equipe exausta também comete erros.
+
+O chefe olhou para o agente.
+
+— Reorganize os turnos. Não quero ninguém tentando compensar falta de efetivo trabalhando até não conseguir pensar.
+
+— Sim, senhor.
+
+Quando o policial saiu, a investigadora fechou a pasta.
+
+— O senhor sabe que isso não resolve a falta de pessoal.
+
+— Não resolve. Mas impede que a gente transforme a falta de recursos em mais um problema.
+
+### Sexta-feira — A pergunta errada
+
+A imprensa aguardava uma declaração do departamento. Os jornalistas queriam saber se as ocorrências estavam relacionadas à organização da caveira.
+
+O chefe recebeu a pergunta antes da entrevista.
+
+— Eles vão perguntar se a caveira está por trás de tudo — disse a investigadora.
+
+— E você quer que eu responda o quê?
+
+— Que não temos provas.
+
+— Então é isso que vou dizer.
+
+Durante a coletiva, um repórter insistiu:
+
+— O departamento acredita que existe uma organização coordenando os ataques?
+
+O chefe manteve a expressão firme.
+
+— O departamento está investigando várias ocorrências. Algumas podem ter ligação entre si, outras não. Não vamos atribuir tudo a um grupo apenas porque ele está sendo investigado em paralelo.
+
+Outro jornalista perguntou sobre o símbolo.
+
+— A investigação continua — respondeu ele. — Mas a existência de uma investigação não é uma declaração de culpa.
+
+A resposta não encerrou as especulações. Mas deixou claro que a polícia não pretendia substituir evidências por manchetes.
+
+### Sábado e domingo — Uma semana não termina com um relatório
+
+No sábado, a investigadora passou pela área de descanso e encontrou dois colegas discutindo baixinho.
+
+— Minha filha quer saber por que eu chego tão tarde — disse um deles.
+
+— E o que você fala?
+
+— Que é trabalho.
+
+— Ela já deve saber que é mais do que isso.
+
+O policial ficou olhando para o café.
+
+— Não quero que ela pense que a cidade é só o que aparece nos noticiários.
+
+A investigadora ouviu sem interromper. Depois colocou uma pasta sobre a mesa.
+
+— Temos novas ocorrências.
+
+O colega soltou uma risada sem humor.
+
+— Claro que temos.
+
+No domingo, o chefe recebeu o resumo da semana. Havia casos em aberto, depoimentos contraditórios, danos materiais e famílias preocupadas. A investigação da caveira continuava, mas não havia prova que ligasse a organização à onda inteira de violência.
+
+— Uma semana — disse ele.
+
+A investigadora olhou para o relatório.
+
+— Parece mais longa.
+
+— Para quem está esperando respostas, deve parecer ainda mais.
+
+Ela apontou para o quadro.
+
+— A caveira continua ali. Mas os outros conflitos estão ocupando quase todo o espaço.
 
 O chefe fechou a pasta.
 
-— Então ainda não terminamos.
+— Então não vamos perder a investigação. Só precisamos lembrar que ela não é a única história acontecendo em Los Santos.
 
-— Não, senhor.
+A primeira semana terminou sem uma explicação definitiva.
 
-Ele caminhou até a janela.
+A cidade, porém, já havia entendido que algo estava mudando.
 
-— As pessoas não vão esquecer esses três meses só porque os noticiários encontraram outro assunto.
+---
 
-A investigadora se aproximou.
+# Capítulo 10 — A última semana: o fim da fumaça?
 
-— O senhor acha que a organização conseguiu o que queria?
+**Universo:** GTA Online.  
+**Continuidade:** encerramento do terceiro mês apresentado no Capítulo 8.  
+**Período:** última semana do terceiro mês.  
+**Perspectiva:** chefe de polícia, investigadora e equipe.
+
+---
+
+A última semana do terceiro mês começou sem a sensação de alívio que o chefe esperava encontrar.
+
+Os confrontos entre organizações ainda apareciam nos relatórios. Algumas disputas pareciam perder intensidade, outras continuavam provocando ocorrências, e a cidade ainda tentava contabilizar os danos dos meses anteriores.
+
+Mas havia outra mudança.
+
+A caveira estava desaparecendo das ruas.
+
+A investigadora entrou na sala do chefe com uma pasta fina.
+
+— Temos menos registros do símbolo.
+
+— Menos ou nenhum?
+
+— Nenhum avistamento confirmado nos últimos dias. Há relatos antigos que voltaram a circular, mas não encontramos novos registros confiáveis.
+
+O chefe olhou para o quadro. As fotografias do Pegassi Tempesta, do Vapid Ellie e da Karin Everon permaneciam ali.
+
+— Isso não significa que a organização deixou de existir.
+
+— Eu não disse que significa.
+
+— Mas está pensando nisso.
+
+A investigadora apoiou a pasta na mesa.
+
+— Estou pensando que passamos meses tentando entender onde eles estavam e agora não conseguimos nem confirmar se continuam circulando.
+
+— Então vamos acompanhar. Sem inventar uma conclusão para preencher o silêncio.
+
+### O que aconteceu com a 141?
+
+Outro relatório aguardava na mesa.
+
+— A 141 Task Force OPS também não voltou à atividade pública em Los Santos — explicou a investigadora. — A saída da primeira semana do terceiro mês continua sendo a última mudança confirmada.
+
+— Conseguimos descobrir o motivo?
+
+— Não. Sabemos que deixaram de atuar nas ruas e que passaram a operar a partir de uma estrutura no mar, mas não temos elementos para afirmar o que motivou a decisão.
+
+O chefe releu o documento.
+
+— A 141 e a caveira são coisas diferentes.
+
+— Sim, senhor.
+
+— Então quero que continuem sendo investigadas como coisas diferentes. A coincidência de estarem associadas ao mesmo período não prova que tenham a mesma liderança ou os mesmos objetivos.
+
+A investigadora concordou.
+
+— Mas a saída da 141 e o desaparecimento da caveira aconteceram em um intervalo curto.
+
+— É uma pergunta. Ainda não é uma resposta.
+
+### Uma cidade que continua em guerra
+
+Do lado de fora, Los Santos não havia voltado ao normal. As guerras entre outras organizações continuavam, mesmo depois da saída da 141. Comerciantes ainda fechavam mais cedo, policiais permaneciam sobrecarregados e moradores tentavam recuperar alguma rotina.
+
+Em uma cafeteria, dois funcionários conversavam enquanto organizavam as mesas.
+
+— Você acha que acabou? — perguntou o mais novo.
+
+— O quê?
+
+— Tudo isso.
+
+A colega olhou para a rua.
+
+— Não. Acho que só estamos cansados demais para continuar falando disso.
+
+— E quando voltar?
+
+— Então a gente vai ter que lidar de novo. Mas eu queria uma semana em que ninguém precisasse perguntar se a loja vai abrir amanhã.
+
+Na central, o chefe ouviu o resumo das ocorrências.
+
+— Os conflitos ainda estão acontecendo — disse a investigadora. — Não podemos dizer que a cidade está segura.
+
+— Nem vou dizer. Mas também não vou ignorar que algumas regiões estão começando a respirar.
+
+— O senhor acha que a pior parte passou?
 
 Ele demorou a responder.
 
-— Acho que alguém acreditou que a cidade ficaria ocupada demais para perceber o que acontecia em outro lugar. Mas uma cidade não é uma mesa de relatórios. As consequências continuam existindo depois que os papéis são arquivados.
+— Acho que a pior parte de uma crise é acreditar que ela terminou antes de realmente terminar.
 
-Ela ficou em silêncio.
+### O porta-aviões
 
-O chefe voltou para a mesa.
+Longe da central, a embarcação havia mudado novamente.
 
-— Vamos continuar.
+A maior parte da frota da organização da caveira já estava reunida. Os setores terrestres, aéreos e aquáticos tinham recebido a maior parte dos veículos planejados. A capacidade continuava sendo de 250 vagas convencionais: 120 terrestres, 80 aéreas e 50 aquáticas. O Terrorbyte e a Kosatka mantinham suas áreas próprias.
+
+Algumas embarcações menores ainda estavam fora do porta-aviões, guardadas em locais que não apareciam nos registros públicos. A organização sabia que precisaria reuni-las depois. A Kosatka seria parte dessa etapa, mas a polícia não tinha conhecimento desse plano.
+
+O responsável pela frota encontrou o protagonista perto de um dos setores.
+
+— A maior parte está aqui.
+
+— E o que falta?
+
+— Algumas embarcações menores. Ainda não foram trazidas para a estrutura.
+
+— Então não vamos anunciar que terminou.
+
+— A embarcação já parece outra coisa.
+
+O protagonista observou o convés.
+
+— Ela passou a ser outra coisa. Mas isso não significa que o trabalho acabou.
+
+O responsável olhou para a área onde os integrantes da 141 estavam reunidos.
+
+— E a Task Force?
+
+— Eles estão começando a nova etapa deles.
+
+— A cidade vai perceber que saíram.
+
+— Talvez já tenha percebido. Não cabe a nós decidir o que a cidade vai concluir.
+
+A conversa terminou quando outro integrante chamou o responsável pela frota. O protagonista permaneceu no convés por mais alguns instantes.
+
+### Três semanas
+
+Na central, o chefe organizava os documentos que ficariam sob responsabilidade da equipe durante sua ausência.
+
+A investigadora percebeu a movimentação.
+
+— O senhor vai mesmo viajar?
+
+— Três semanas. Já está decidido.
+
+— Leonida?
+
+— Sim. Preciso de alguns dias longe da central.
+
+Ela olhou para o quadro.
+
+— Justo agora?
+
+— Não existe uma semana perfeita para sair de férias. E eu não vou fingir que minha presença resolve tudo.
+
+— Não é isso que estou dizendo.
+
+— Eu sei. Você está preocupada com o que pode acontecer.
+
+A investigadora cruzou os braços.
+
+— A caveira desapareceu, a 141 deixou as atividades públicas e as guerras entre os outros grupos continuam. Não parece uma boa hora para deixar a cidade.
+
+O chefe olhou para os relatórios.
+
+— Não parece. Mas também não vou deixar vocês sem orientação. Quero saber quem assume cada responsabilidade, quais casos exigem atenção imediata e o que deve ser comunicado se a situação mudar.
+
+— E se descobrirmos alguma coisa sobre a caveira?
+
+— Registrem. Verifiquem. Não esperem por mim para fazer o trabalho, mas também não transformem uma hipótese em operação.
+
+Ela assentiu.
+
+O chefe reuniu a equipe no fim do expediente.
+
+— Quero todo mundo preparado para as próximas três semanas. Não sabemos o que Los Santos vai nos apresentar, e não vou deixar que a minha ausência pegue ninguém de surpresa.
+
+Ninguém respondeu de imediato.
+
+O chefe continuou:
+
+— A cidade ainda tem problemas. As guerras não acabaram, a investigação da caveira continua aberta e a saída da 141 ainda precisa ser compreendida. Não quero que ninguém trate meu período fora como uma pausa no trabalho.
+
+A investigadora respondeu primeiro:
+
+— Vamos manter tudo sob controle dentro do que for possível.
+
+— Não prometam o que não podem garantir. Prometam que vão olhar para os fatos.
+
+A reunião terminou. O chefe deixou a central, enquanto a equipe permaneceu diante do quadro.
+
+As fotografias da caveira continuavam ali. Mas, nas ruas, os registros recentes haviam desaparecido.
+
+A 141 já estava no porta-aviões. A maior parte da frota também. Os conflitos entre outras organizações continuavam, e o chefe estava prestes a passar três semanas em Leonida.
+
+A cidade parecia estar ficando em silêncio.
+
+E, naquela altura, o silêncio preocupava mais do que o barulho.
 
 ---
 
-Naquela noite, o protagonista recebeu a última atualização do período.
+## Registro de continuidade — capítulos 1 a 10
 
-Três meses haviam passado.
-
-O bunker continuava ativo. O porta-aviões recebia uma estrutura militar cada vez maior, e o Titan fazia parte da nova fase do setor aéreo. Parte dos equipamentos e suprimentos destinados à embarcação já estava incorporada ao planejamento e às instalações.
-
-Mas não existia uma vitória limpa.
-
-As mortes não desapareceriam dos registros. As propriedades destruídas não voltariam ao estado anterior. E a cidade continuaria lembrando daqueles três meses.
-
-O protagonista observou a embarcação em silêncio.
-
-Um integrante se aproximou.
-
-— Terminou?
-
-— Essa etapa, sim.
-
-— E agora?
-
-O protagonista olhou para a cidade distante.
-
-— Agora vamos descobrir o que fizemos com tudo isso.
-
-A caveira havia crescido.
-
-Mas agora carregava também o peso de suas próprias decisões.
-
-**Durante três meses, Los Santos olhou para a fumaça. No mar, a organização ampliou sua estrutura. Mas a cidade não esqueceu o preço.**
-
----
-
-## Registro de continuidade
-
-- A organização inicia uma nova fase de expansão: destinar parte dos armamentos, equipamentos e suprimentos do bunker ao porta-aviões.
-- O bunker continua ativo; não foi abandonado nem completamente esvaziado.
-- O Titan passa a integrar o planejamento do setor aéreo, com armamentos e capacidade de transporte de suprimentos na narrativa.
-- A capacidade original permanece em 250 vagas convencionais: 120 terrestres, 80 aéreas e 50 aquáticas.
-- A transferência de equipamentos militares não consome as vagas destinadas aos veículos.
-- A organização provoca um período de três meses de violência e criminalidade em Los Santos, com consequências graves para moradores, comerciantes e autoridades. O capítulo não detalha métodos, rotas ou procedimentos de ataques.
-- A polícia fica sob pressão e precisa dividir sua atenção, mas ainda não consegue provar a ligação entre todas as ocorrências e a organização.
-- O chefe de polícia continua sem nome ou passado definido.
-- O protagonista permanece sem nome e a organização continua conhecida pelo símbolo da caveira.
-- A história continua em GTA Online. A ida do chefe de polícia a Leonida permanece reservada para o Capítulo 10.
-
-
-## Referências e histórico
-
-- [Issue #12 — documento mestre anterior dos capítulos 1–3](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/12)
-- [Capítulo 1 original](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/5)
-- [Capítulo 2 original](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/6)
-- [Capítulo 3 original](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/7)
-- Catálogo de imagens e veículos: consultar a documentação do repositório antes de inserir novos veículos ou propriedades.
-
-## Como manter este documento
-
-- Acrescentar os novos capítulos abaixo do índice, mantendo a ordem cronológica.
-- Quando um capítulo for revisado, substituir seu rascunho pela versão aprovada e atualizar seu status.
-- Registrar decisões importantes de personagens, cronologia, veículos e acontecimentos para evitar contradições.
-- Manter este Issue como referência central; Issues antigos permanecem como histórico das versões anteriores.
+- A organização da caveira permanece sem nome oficial; o protagonista e o chefe de polícia também permanecem sem nomes.
+- O porta-aviões foi comprado no Capítulo 3, adaptado no Capítulo 4 e recebeu a frota gradualmente nos capítulos seguintes.
+- Capacidade: 250 vagas convencionais, divididas em 120 terrestres, 80 aéreas e 50 aquáticas. Terrorbyte e Kosatka possuem estruturas próprias, fora dessa contagem.
+- Veículos integrados organicamente: Pegassi Tempesta, Vapid Ellie, Karin Everon, HVY Nightshark, Oppressor Mk II, Pegassi Toreador, Chernobog, Tampa Armado, HVY Barrage, Brute RCV e TM-02 Khanjali. O Titan permanece no planejamento da estrutura aérea.
+- O bunker continua ativo. Parte dos equipamentos, armamentos e suprimentos foi destinada ao porta-aviões.
+- A violência dos três meses não é atribuída automaticamente à organização da caveira. O segundo mês é marcado por guerras entre outras organizações.
+- Na primeira semana do terceiro mês, a 141 Task Force OPS deixa a atividade pública em Los Santos e passa a operar a partir do porta-aviões. Não há fusão ou subordinação declarada em relação à organização da caveira.
+- No final do terceiro mês, a maior parte da frota da caveira já está embarcada. Algumas embarcações menores permanecem escondidas; a organização planeja reuni-las depois com apoio da Kosatka. A polícia não conhece esse plano.
+- A caveira deixa de aparecer publicamente no fim do período; a polícia não sabe se isso significa encerramento, pausa ou preparação para outra etapa.
+- O chefe de polícia viaja para Leonida por três semanas. Nenhum encontro com personagens de GTA VI foi estabelecido ainda.

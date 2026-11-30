@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 117945,
-      "linhas": 2476,
-      "sha256": "17844280a3f4aec99617300b88facd682080f22d4a19b29dfbcae7ed96268020",
+      "bytes": 59907,
+      "linhas": 1453,
+      "sha256": "cd347721b1e0031b08df903fce2e2418e153b7b7f56b11f30303d784a5ef9064",
       "partes": [
         {
           "ordem": 0,
@@ -519,99 +519,19 @@
           "titulo": "Abertura",
           "tipo": "texto",
           "linha_inicial": 1,
-          "linhas": 58,
-          "bytes": 5839,
-          "sha256": "7c56da5e397757f8c9eb2b184bdbb4f01c9c801ef238bde29bc062c6c5037a4d"
+          "linhas": 48,
+          "bytes": 4462,
+          "sha256": "df0dfe3aded10eb525d243c9d8e5a367ce330ac431a5e33288ad59b25974fadf"
         },
         {
           "ordem": 1,
-          "arquivo": "01-capitulo-1-a-cidade-reconhece-o-simbolo.md",
-          "titulo": "Capítulo 1 — A cidade reconhece o símbolo",
+          "arquivo": "01-historia-principal-capitulos-1-a-10.md",
+          "titulo": "Capítulos 1 a 10",
           "tipo": "texto",
-          "linha_inicial": 59,
-          "linhas": 321,
-          "bytes": 14022,
-          "sha256": "60c0386dd0ec9d2fc8a48e69fa96d1dd7eeb9d6d1cd1b64f279f81d634faa9d8"
-        },
-        {
-          "ordem": 2,
-          "arquivo": "02-capitulo-2-o-homem-por-tras-do-simbolo.md",
-          "titulo": "Capítulo 2 — O homem por trás do símbolo",
-          "tipo": "texto",
-          "linha_inicial": 380,
-          "linhas": 349,
-          "bytes": 15638,
-          "sha256": "bf52acc3e9fb1d3ece253efca204ddbf9a4c914c49e51977aec316765238e795"
-        },
-        {
-          "ordem": 3,
-          "arquivo": "03-capitulo-3-o-territorio-tem-dono.md",
-          "titulo": "Capítulo 3 — O território tem dono?",
-          "tipo": "texto",
-          "linha_inicial": 729,
-          "linhas": 307,
-          "bytes": 15479,
-          "sha256": "916044ae21c5b67efa98ff9befa62fb72525c8e3385f12d472d971c52cb900e8"
-        },
-        {
-          "ordem": 4,
-          "arquivo": "04-capitulo-4-a-frota-encontra-seu-lugar.md",
-          "titulo": "Capítulo 4 — A frota encontra seu lugar",
-          "tipo": "texto",
-          "linha_inicial": 1036,
-          "linhas": 341,
-          "bytes": 15793,
-          "sha256": "3debf4d7fa2902d1b8cb3a274422f79cb0201e26babc678ed1a5ab6bae85600e"
-        },
-        {
-          "ordem": 5,
-          "arquivo": "05-capitulo-5-o-peso-de-uma-frota.md",
-          "titulo": "Capítulo 5 — O peso de uma frota",
-          "tipo": "texto",
-          "linha_inicial": 1377,
-          "linhas": 267,
-          "bytes": 13210,
-          "sha256": "09ab1e956872a059f2024ed489061d073d3dd4bdeab431b4957fdeccdb706b0d"
-        },
-        {
-          "ordem": 6,
-          "arquivo": "06-capitulo-6-operacoes-nas-sombras.md",
-          "titulo": "Capítulo 6 — Operações nas sombras",
-          "tipo": "texto",
-          "linha_inicial": 1644,
-          "linhas": 210,
-          "bytes": 11154,
-          "sha256": "c3434b04c3d8c284aec32128f5555177bb1c89d33c6756b2d2c48e3a5777c48d"
-        },
-        {
-          "ordem": 7,
-          "arquivo": "07-capitulo-7-quando-os-outros-comecam-a-olhar.md",
-          "titulo": "Capítulo 7 — Quando os outros começam a olhar",
-          "tipo": "texto",
-          "linha_inicial": 1854,
-          "linhas": 227,
-          "bytes": 10832,
-          "sha256": "c949cdbfab33300854feae6c166bfde82b3ee3d3332a2b2af980f1b8dbb1e4e7"
-        },
-        {
-          "ordem": 8,
-          "arquivo": "08-capitulo-8-tres-meses-de-fumaca.md",
-          "titulo": "Capítulo 8 — Três meses de fumaça",
-          "tipo": "texto",
-          "linha_inicial": 2081,
-          "linhas": 382,
-          "bytes": 14846,
-          "sha256": "3a2a935b1ac858368bc398bcd0acc92dab9be8c8c13a8dc9771ae2700b1d4cdf"
-        },
-        {
-          "ordem": 9,
-          "arquivo": "09-referencias-e-como-manter-o-documento.md",
-          "titulo": "Referências e como manter o documento",
-          "tipo": "texto",
-          "linha_inicial": 2463,
-          "linhas": 14,
-          "bytes": 1132,
-          "sha256": "4087d587b2868dbd49d55b2bcb3f08678e1a962adbd839e4d9f8aa6bc1e18a89"
+          "linha_inicial": 49,
+          "linhas": 1405,
+          "bytes": 55445,
+          "sha256": "edcdc7666ba9b0d4a0f307811492b02a82af3fd3f05404f5408dbf3274f17ee9"
         }
       ]
     }

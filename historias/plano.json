@@ -7,31 +7,106 @@
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
       "cortes": [
-        { "linha": "# A Chegada do Caos", "titulo": "A Chegada do Caos" },
-        { "linha": "# A Lenda dos Cinco", "titulo": "A Lenda dos Cinco" },
-        { "linha": "# A Guerra Do Graal", "titulo": "A Guerra do Graal" },
-        { "linha": "# Ruptura Dimensional", "titulo": "Ruptura Dimensional" },
-        { "linha": "# GUERRA MULTIVERSAL", "titulo": "Guerra Multiversal: O Renascimento de Cybertron" },
-        { "linha": "# Era Godzilla", "titulo": "Era Godzilla" },
-        { "linha": "# Sombras de 1944", "titulo": "Sombras de 1944" },
-        { "linha": "# O Crepúsculo da Ilha", "titulo": "O Crepúsculo da Ilha" },
-        { "linha": "# O Amanhecer da Nova Era", "titulo": "O Amanhecer da Nova Era" },
-        { "linha": "# O Último Bastião", "titulo": "O Último Bastião" },
-        { "linha": "# A Porta do Desconhecido", "titulo": "A Porta do Desconhecido" },
-        { "linha": "# O Começo Do Fim", "titulo": "O Começo do Fim" },
-        { "linha": "# O Reino desconhecido", "titulo": "O Reino Desconhecido" },
-        { "linha": "# Despertar do Martelo", "titulo": "Despertar do Martelo" },
-        { "linha": "# As Cinzas do Amanhã", "titulo": "As Cinzas do Amanhã" },
-        { "linha": "# Operação Céu em Âmbar", "titulo": "Operação Céu em Âmbar" },
-        { "linha": "# A Ilusão de Itogami", "titulo": "A Ilusão de Itogami" },
-        { "linha": "# A Invasão A Tortus", "titulo": "A Invasão a Tortus" },
-        { "linha": "# O Limiar do Infinito", "titulo": "O Limiar do Infinito" },
-        { "linha": "# Sombras de Aço sobre Fenrir", "titulo": "Sombras de Aço sobre Fenrir" },
-        { "linha": "# A Reconquista de Mato", "titulo": "A Reconquista de Mato" },
-        { "linha": "# O Despertar do Ferro", "titulo": "O Despertar do Ferro" },
-        { "linha": "# Tempestade de Aço e Magia", "titulo": "Tempestade de Aço e Magia" },
-        { "linha": "# O Despertar do Monarca", "titulo": "O Despertar do Monarca" },
-        { "linha": "# A Névoa e o Aço", "titulo": "A Névoa e o Aço" }
+        {
+          "linha": "# A Chegada do Caos",
+          "titulo": "A Chegada do Caos"
+        },
+        {
+          "linha": "# A Lenda dos Cinco",
+          "titulo": "A Lenda dos Cinco"
+        },
+        {
+          "linha": "# A Guerra Do Graal",
+          "titulo": "A Guerra do Graal"
+        },
+        {
+          "linha": "# Ruptura Dimensional",
+          "titulo": "Ruptura Dimensional"
+        },
+        {
+          "linha": "# GUERRA MULTIVERSAL",
+          "titulo": "Guerra Multiversal: O Renascimento de Cybertron"
+        },
+        {
+          "linha": "# Era Godzilla",
+          "titulo": "Era Godzilla"
+        },
+        {
+          "linha": "# Sombras de 1944",
+          "titulo": "Sombras de 1944"
+        },
+        {
+          "linha": "# O Crepúsculo da Ilha",
+          "titulo": "O Crepúsculo da Ilha"
+        },
+        {
+          "linha": "# O Amanhecer da Nova Era",
+          "titulo": "O Amanhecer da Nova Era"
+        },
+        {
+          "linha": "# O Último Bastião",
+          "titulo": "O Último Bastião"
+        },
+        {
+          "linha": "# A Porta do Desconhecido",
+          "titulo": "A Porta do Desconhecido"
+        },
+        {
+          "linha": "# O Começo Do Fim",
+          "titulo": "O Começo do Fim"
+        },
+        {
+          "linha": "# O Reino desconhecido",
+          "titulo": "O Reino Desconhecido"
+        },
+        {
+          "linha": "# Despertar do Martelo",
+          "titulo": "Despertar do Martelo"
+        },
+        {
+          "linha": "# As Cinzas do Amanhã",
+          "titulo": "As Cinzas do Amanhã"
+        },
+        {
+          "linha": "# Operação Céu em Âmbar",
+          "titulo": "Operação Céu em Âmbar"
+        },
+        {
+          "linha": "# A Ilusão de Itogami",
+          "titulo": "A Ilusão de Itogami"
+        },
+        {
+          "linha": "# A Invasão A Tortus",
+          "titulo": "A Invasão a Tortus"
+        },
+        {
+          "linha": "# O Limiar do Infinito",
+          "titulo": "O Limiar do Infinito"
+        },
+        {
+          "linha": "# Sombras de Aço sobre Fenrir",
+          "titulo": "Sombras de Aço sobre Fenrir"
+        },
+        {
+          "linha": "# A Reconquista de Mato",
+          "titulo": "A Reconquista de Mato"
+        },
+        {
+          "linha": "# O Despertar do Ferro",
+          "titulo": "O Despertar do Ferro"
+        },
+        {
+          "linha": "# Tempestade de Aço e Magia",
+          "titulo": "Tempestade de Aço e Magia"
+        },
+        {
+          "linha": "# O Despertar do Monarca",
+          "titulo": "O Despertar do Monarca"
+        },
+        {
+          "linha": "# A Névoa e o Aço",
+          "titulo": "A Névoa e o Aço"
+        }
       ]
     },
     {
@@ -40,27 +115,92 @@
       "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
       "pasta": "historias/equipes-da-baluarte",
       "cortes": [
-        { "linha": "# Nave de transporte", "titulo": "Nave de transporte" },
-        { "linha": "# TODAS AS EQUIPES", "titulo": "ALFA" },
-        { "linha": "# BRAVO", "titulo": "BRAVO" },
-        { "linha": "# CHARLIE", "titulo": "CHARLIE" },
-        { "linha": "# DELTA", "titulo": "DELTA" },
-        { "linha": "# ECHO", "titulo": "ECHO" },
-        { "linha": "# FOXTROTT", "titulo": "FOXTROTT" },
-        { "linha": "# GOLF", "titulo": "GOLF" },
-        { "linha": "# HOTEL", "titulo": "HOTEL" },
-        { "linha": "# INDIA", "titulo": "INDIA" },
-        { "linha": "# Juliett", "titulo": "JULIETT" },
-        { "linha": "# Kilo", "titulo": "KILO" },
-        { "linha": "# Lima", "titulo": "LIMA" },
-        { "linha": "# Mike", "titulo": "MIKE" },
-        { "linha": "# November", "titulo": "NOVEMBER" },
-        { "linha": "# Oscar", "titulo": "OSCAR" },
-        { "linha": "# Papa", "titulo": "PAPA" },
-        { "linha": "# Quebec", "titulo": "QUEBEC" },
-        { "linha": "# ROMEO", "titulo": "ROMEO" },
-        { "linha": "# Sierra", "titulo": "SIERRA" },
-        { "linha": "[image1]: <data:image/", "titulo": "Imagens (dados embutidos)", "tipo": "imagens", "prefixo": true }
+        {
+          "linha": "# Nave de transporte",
+          "titulo": "Nave de transporte"
+        },
+        {
+          "linha": "# TODAS AS EQUIPES",
+          "titulo": "ALFA"
+        },
+        {
+          "linha": "# BRAVO",
+          "titulo": "BRAVO"
+        },
+        {
+          "linha": "# CHARLIE",
+          "titulo": "CHARLIE"
+        },
+        {
+          "linha": "# DELTA",
+          "titulo": "DELTA"
+        },
+        {
+          "linha": "# ECHO",
+          "titulo": "ECHO"
+        },
+        {
+          "linha": "# FOXTROTT",
+          "titulo": "FOXTROTT"
+        },
+        {
+          "linha": "# GOLF",
+          "titulo": "GOLF"
+        },
+        {
+          "linha": "# HOTEL",
+          "titulo": "HOTEL"
+        },
+        {
+          "linha": "# INDIA",
+          "titulo": "INDIA"
+        },
+        {
+          "linha": "# Juliett",
+          "titulo": "JULIETT"
+        },
+        {
+          "linha": "# Kilo",
+          "titulo": "KILO"
+        },
+        {
+          "linha": "# Lima",
+          "titulo": "LIMA"
+        },
+        {
+          "linha": "# Mike",
+          "titulo": "MIKE"
+        },
+        {
+          "linha": "# November",
+          "titulo": "NOVEMBER"
+        },
+        {
+          "linha": "# Oscar",
+          "titulo": "OSCAR"
+        },
+        {
+          "linha": "# Papa",
+          "titulo": "PAPA"
+        },
+        {
+          "linha": "# Quebec",
+          "titulo": "QUEBEC"
+        },
+        {
+          "linha": "# ROMEO",
+          "titulo": "ROMEO"
+        },
+        {
+          "linha": "# Sierra",
+          "titulo": "SIERRA"
+        },
+        {
+          "linha": "[image1]: <data:image/",
+          "titulo": "Imagens (dados embutidos)",
+          "tipo": "imagens",
+          "prefixo": true
+        }
       ]
     },
     {
@@ -76,15 +216,14 @@
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
       "cortes": [
-        { "linha": "# Capítulo 1 — A cidade reconhece o símbolo", "titulo": "Capítulo 1 — A cidade reconhece o símbolo" },
-        { "linha": "# Capítulo 2 — O homem por trás do símbolo", "titulo": "Capítulo 2 — O homem por trás do símbolo" },
-        { "linha": "# Capítulo 3 — O território tem dono?", "titulo": "Capítulo 3 — O território tem dono?" },
-        { "linha": "# Capítulo 4 — A frota encontra seu lugar", "titulo": "Capítulo 4 — A frota encontra seu lugar" },
-        { "linha": "# Capítulo 5 — O peso de uma frota", "titulo": "Capítulo 5 — O peso de uma frota" },
-        { "linha": "# Capítulo 6 — Operações nas sombras", "titulo": "Capítulo 6 — Operações nas sombras" },
-        { "linha": "# Capítulo 7 — Quando os outros começam a olhar", "titulo": "Capítulo 7 — Quando os outros começam a olhar" },
-        { "linha": "# Capítulo 8 — Três meses de fumaça", "titulo": "Capítulo 8 — Três meses de fumaça" },
-        { "linha": "## Referências e histórico", "titulo": "Referências e como manter o documento" }
+        {
+          "linha": "# História completa — GTA Online → GTA VI",
+          "titulo": "Abertura"
+        },
+        {
+          "linha": "# Capítulo 1 — A cidade reconhece o símbolo",
+          "titulo": "Capítulos 1 a 10"
+        }
       ]
     }
   ]
