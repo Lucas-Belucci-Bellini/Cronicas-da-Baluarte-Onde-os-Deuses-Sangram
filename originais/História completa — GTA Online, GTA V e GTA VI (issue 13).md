@@ -1757,18 +1757,311 @@ E o emblema que antes aparecia em diferentes regiões havia desaparecido das rua
 
 **A 141 não havia deixado de existir. Los Santos é que já não conseguia vê-la.**
 
-## Registro de continuidade — capítulos 1 a 11
+# Capítulo 12 — Bem-vindo a Leonida
+
+**Universo:** GTA Online / GTA VI.  
+**Período:** início das três semanas de férias do chefe de polícia de Los Santos, em paralelo aos acontecimentos do Capítulo 11.  
+**Locais:** Los Santos e Leonida.  
+**Perspectivas:** chefe de polícia de Los Santos, chefe de polícia de Leonida e equipe policial de Los Santos.
+
+---
+
+## 1. Uma cidade ficando para trás
+
+O dia ainda estava começando quando o chefe de polícia de Los Santos terminou de fechar a mala.
+
+Três semanas.
+
+Era o tempo que havia reservado para se afastar da cidade, respirar e tentar esquecer, pelo menos por alguns dias, os relatórios intermináveis, as reuniões e as ocorrências que pareciam se multiplicar a cada noite.
+
+Antes de sair, recebeu uma última ligação da investigadora responsável pela equipe.
+
+— Está tudo organizado por aqui — ela informou. — Os relatórios estão atualizados, as equipes sabem quem procurar e ninguém vai ficar esperando sua autorização para resolver uma emergência.
+
+— E a investigação?
+
+Houve uma pequena pausa.
+
+— Continua sem respostas. Nenhum sinal confirmado da 141.
+
+Ele olhou pela janela do escritório. Los Santos parecia tranquila naquela manhã, mas já havia aprendido a desconfiar daquela aparência.
+
+— Não quero que vocês transformem a ausência deles em uma conclusão. Se aparecer alguma coisa, investiguem. Se não aparecer, continuem trabalhando.
+
+— Entendido.
+
+— E tente descansar também. Você não precisa resolver tudo sozinha.
+
+A investigadora soltou uma risada discreta.
+
+— Vou tentar, chefe.
+
+A ligação terminou.
+
+Ele pegou a mala, conferiu se havia levado os documentos pessoais e saiu.
+
+Pela primeira vez em muito tempo, não estava indo para uma ocorrência.
+
+Estava indo embora de férias.
+
+## 2. A chegada a Leonida
+
+O avião pousou em Leonida algumas horas depois.
+
+O calor foi a primeira coisa que percebeu ao sair do terminal. Era diferente de Los Santos. O ar parecia mais úmido, a paisagem tinha outra personalidade e, mesmo sem conhecer muito da região, ele percebeu que havia chegado a um lugar bastante diferente de casa.
+
+Pegou a mala e seguiu em direção à área de desembarque.
+
+Foi quando notou um homem esperando próximo à saída, acompanhado por outro funcionário.
+
+O homem segurava uma pequena placa com seu sobrenome e, ao perceber sua aproximação, deu alguns passos à frente.
+
+— Chefe de polícia de Los Santos?
+
+— Sou eu.
+
+— Bem-vindo a Leonida. Sou o chefe de polícia daqui.
+
+Os dois apertaram as mãos.
+
+— Finalmente conseguimos nos encontrar pessoalmente — comentou o chefe de Leonida.
+
+— Confesso que não esperava uma recepção oficial nas minhas férias.
+
+O outro sorriu.
+
+— Não se preocupe. Hoje você não está aqui como chefe de polícia. Está aqui como convidado.
+
+— É exatamente o que eu precisava ouvir.
+
+Os dois riram.
+
+O chefe de Leonida pegou a mala menor e indicou o caminho até o estacionamento.
+
+— Preparei um transporte para você. Imaginei que, depois de uma viagem dessas, não estaria com vontade de procurar um carro alugado.
+
+— Foi uma boa decisão.
+
+Enquanto caminhavam, o visitante observava o movimento ao redor. Policiais, funcionários do aeroporto, turistas e moradores seguiam suas rotinas.
+
+Leonida parecia movimentada, mas ainda não tinha como saber o que encontraria nas próximas semanas.
+
+## 3. Dois chefes, duas cidades
+
+Durante o trajeto, os dois começaram a conversar.
+
+— Então, como está Los Santos? — perguntou o chefe de Leonida.
+
+O visitante olhou pela janela.
+
+— Complicada. Tivemos meses difíceis. Conflitos entre organizações, disputas territoriais, pressão sobre as equipes e uma quantidade absurda de ocorrências.
+
+— Imagino. Aqui também temos nossos problemas.
+
+— Toda cidade tem. A diferença está no tipo de problema que aparece primeiro.
+
+O chefe de Leonida assentiu.
+
+— E você conseguiu deixar tudo organizado antes de viajar?
+
+— Tanto quanto possível. Minha equipe está preparada. A investigadora que ficou responsável pelo acompanhamento conhece os casos melhor do que ninguém.
+
+— Então você confia nela.
+
+— Confio. E espero que ela não precise provar isso durante a minha ausência.
+
+O chefe de Leonida riu.
+
+— Você fala como alguém que ainda está trabalhando.
+
+— É um hábito difícil de abandonar.
+
+O carro seguiu por uma avenida movimentada.
+
+Por alguns instantes, os dois ficaram em silêncio, observando a cidade.
+
+— Quero conhecer Leonida sem transformar cada passeio em uma inspeção — disse o visitante.
+
+— Então vamos fazer isso direito. Nos próximos dias, posso mostrar alguns lugares. Praias, restaurantes, bairros históricos e regiões que os turistas normalmente não conhecem.
+
+— Parece um bom começo.
+
+— E, se quiser conhecer a estrutura da nossa polícia, podemos organizar uma visita. Mas somente se você tiver interesse.
+
+— Talvez mais para frente. Por enquanto, quero ser apenas um turista.
+
+— Combinado.
+
+## 4. Enquanto isso, em Los Santos
+
+O escritório do chefe de polícia continuava funcionando normalmente.
+
+A investigadora estava diante de uma mesa coberta por relatórios recentes. Um dos agentes entrou carregando uma pasta.
+
+— Chegaram as atualizações das últimas ocorrências.
+
+— Alguma coisa relacionada à 141?
+
+— Nada confirmado.
+
+Ela abriu a pasta e começou a conferir os documentos.
+
+— E as outras organizações?
+
+— Algumas continuam envolvidas em conflitos. Tivemos registros de movimentações e novas ocorrências durante a madrugada.
+
+— Então a cidade continua seguindo seu próprio ritmo.
+
+O agente concordou.
+
+— O chefe já chegou a Leonida?
+
+— Pelo horário, provavelmente está chegando ou acabou de chegar.
+
+— Espero que consiga descansar.
+
+Ela fechou a pasta.
+
+— Ele merece. E nós temos trabalho suficiente para mantê-lo longe daqui por três semanas.
+
+O agente sorriu.
+
+— Isso parece quase uma ordem.
+
+— É exatamente o que é.
+
+Ela voltou aos relatórios.
+
+A ausência do chefe não significava que Los Santos havia ficado sem comando. Mas também não significava que os problemas tinham desaparecido.
+
+## 5. Um convite inesperado
+
+Mais tarde, o chefe de polícia de Los Santos chegou ao local onde ficaria hospedado.
+
+O ambiente era tranquilo, com uma vista que contrastava bastante com a paisagem urbana que estava acostumado a observar do escritório.
+
+Deixou a mala no quarto e saiu para a varanda.
+
+O telefone vibrou.
+
+Era uma mensagem do chefe de Leonida.
+
+*“Quando estiver acomodado, me avise. Podemos jantar juntos hoje. Conheço um lugar onde você vai entender um pouco melhor a cidade.”*
+
+Ele respondeu:
+
+*“Estou instalado. O jantar parece uma boa ideia.”*
+
+Poucos minutos depois, recebeu outra mensagem:
+
+*“E não precisa falar de trabalho durante a refeição.”*
+
+Ele soltou uma risada.
+
+— Vamos ver se consigo.
+
+Guardou o telefone e voltou a observar a paisagem.
+
+Pela primeira vez em meses, não havia sirenes ao fundo, agentes esperando instruções ou relatórios sobre a mesa.
+
+Apenas Leonida.
+
+E três semanas pela frente.
+
+## 6. Uma conversa entre colegas
+
+Naquela noite, os dois chefes se encontraram em um restaurante próximo à região costeira.
+
+O lugar estava movimentado. Casais conversavam, famílias ocupavam algumas mesas e a música ambiente se misturava ao barulho da cidade.
+
+Depois de fazerem os pedidos, o chefe de Leonida ergueu o copo.
+
+— Às férias.
+
+— Às férias — respondeu o visitante.
+
+Os dois brindaram.
+
+A conversa começou com assuntos simples: o clima, a viagem, os lugares que ele gostaria de conhecer e as diferenças entre as duas cidades.
+
+Mas, em algum momento, o assunto acabou voltando ao trabalho.
+
+— Você mencionou uma unidade que deixou de aparecer publicamente em Los Santos — comentou o chefe de Leonida.
+
+O visitante apoiou o copo na mesa.
+
+— A 141 Task Force OPS. É uma força organizada, com identidade própria. Durante um período, esteve bastante presente na cidade. Depois, deixou de atuar publicamente nas ruas.
+
+— E vocês sabem onde estão?
+
+— O que sabemos é que mudaram sua base operacional para uma embarcação de grande porte. Mas isso não significa que tenham deixado a região de Los Santos.
+
+O chefe de Leonida demonstrou curiosidade.
+
+— Uma força inteira operando a partir de um porta-aviões?
+
+— É uma situação incomum. Mas não é o único problema que temos. Outras organizações continuam disputando espaço em Los Santos, e não podemos atribuir todos os conflitos à 141.
+
+— Pelo menos você parece ter uma equipe que entende isso.
+
+— Estou tentando garantir que continue assim.
+
+O chefe de Leonida tomou um gole antes de responder.
+
+— Vou lhe dizer uma coisa: às vezes, ficar longe da cidade ajuda a enxergar os problemas de outra maneira.
+
+— Espero que três semanas sejam suficientes.
+
+— Não tenha tanta pressa. Leonida tem bastante coisa para oferecer.
+
+O visitante sorriu.
+
+— Então vou tentar aproveitar.
+
+## 7. Três semanas pela frente
+
+Quando retornou ao local onde estava hospedado, já era tarde.
+
+Ele deixou o telefone sobre a mesa e conferiu as mensagens recebidas.
+
+Havia uma atualização da investigadora:
+
+*“Tudo tranquilo por enquanto. Nenhuma ocorrência nova relacionada à 141. As equipes continuam acompanhando os conflitos restantes.”*
+
+Ele respondeu:
+
+*“Obrigado pelo relatório. Continuem seguindo o planejamento. Aproveitem para descansar quando possível.”*
+
+Depois, desligou a tela.
+
+Em Los Santos, a investigadora continuaria tentando entender por que uma força tão presente havia desaparecido das ruas.
+
+Em Leonida, o chefe local havia recebido um colega que, pela primeira vez em muito tempo, estava disposto a deixar o trabalho de lado.
+
+E, enquanto as duas cidades seguiam suas próprias rotinas, a 141 permanecia baseada no porta-aviões, ainda na região de Los Santos.
+
+O comandante havia viajado.
+
+A unidade, não.
+
+**As férias tinham começado. Mas as perguntas que ele deixara para trás continuavam esperando por respostas.**
+
+## Registro de continuidade — capítulos 1 a 12
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: uma caveira central, o número 141 e a inscrição TASK FORCE OPS. Não existe uma organização separada com esse símbolo.
-- O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia e a investigadora também permanecem sem nomes.
+- O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes.
 - O porta-aviões é a estrutura principal da 141. Foi adquirido no Capítulo 3, adaptado no Capítulo 4 e recebeu a frota gradualmente.
 - Capacidade: 250 vagas convencionais, divididas em 120 terrestres, 80 aéreas e 50 aquáticas. Terrorbyte e Kosatka possuem estruturas próprias, fora dessa contagem.
 - Veículos integrados organicamente: Pegassi Tempesta, Vapid Ellie, Karin Everon, HVY Nightshark, Oppressor Mk II, Pegassi Toreador, Chernobog, Tampa Armado, HVY Barrage, Brute RCV e TM-02 Khanjali. O Titan permanece no planejamento do setor aéreo.
 - O bunker continua ativo. Parte dos equipamentos, armamentos e suprimentos foi destinada ao porta-aviões.
 - A violência dos três meses não é atribuída automaticamente à 141. O segundo mês é marcado por guerras entre outras organizações criminosas.
 - Na primeira semana do terceiro mês, a 141 deixa de atuar publicamente nas ruas de Los Santos e passa a operar a partir do porta-aviões.
+- A mudança de base não significa que a 141 tenha abandonado a região de Los Santos ou se transferido para Leonida. A unidade continua operando a partir do porta-aviões na região.
 - Ao final do terceiro mês, a maior parte da frota da 141 já está embarcada. Algumas embarcações menores permanecem fora da embarcação e serão reunidas depois com apoio da Kosatka. A polícia não conhece esse plano.
 - Durante as três semanas de férias do chefe em Leonida, a 141 permanece ativa no porta-aviões, mas não apresenta movimentação pública conhecida em Los Santos.
 - A polícia sabe que a 141 deixou as ruas; não conhece a extensão de sua estrutura a bordo nem seus planos futuros.
 - Os conflitos entre outras organizações continuam durante o período.
-- O Capítulo 12 poderá começar com o retorno do chefe de polícia e a apresentação do relatório sobre a mudança de base da 141 e o desaparecimento de seu emblema das ruas.
+- No início das três semanas de férias, o chefe de polícia de Los Santos viaja para Leonida e é recebido pessoalmente pelo chefe de polícia local no aeroporto.
+- Os dois chefes estabelecem uma relação cordial. O encontro começa como uma recepção pessoal, não como uma reunião oficial de trabalho.
+- Durante um jantar, o chefe de Los Santos comenta em termos gerais sobre a 141 e sua mudança de base. Ele esclarece que a unidade não deixou a região de Los Santos.
+- O Capítulo 12 acompanha a chegada e os primeiros momentos das férias em paralelo à ausência do chefe vista pela equipe de Los Santos no Capítulo 11.
