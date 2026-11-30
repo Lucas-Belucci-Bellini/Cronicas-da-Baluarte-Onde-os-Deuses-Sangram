@@ -511,7 +511,7 @@
       "pasta": "historias/gta-a-caveira-em-los-santos",
       "bytes": 73733,
       "linhas": 1774,
-      "sha256": "a1e1e0ad2b04322f8c1edd7471b826f75b258986fdf0acd92a3f0616a0978d48",
+      "sha256": "c0492d8173923ea3bd68ecdabc88896085f7a93efe99b4d953fe2f94680a46fe",
       "partes": [
         {
           "ordem": 0,
@@ -521,7 +521,7 @@
           "linha_inicial": 1,
           "linhas": 53,
           "bytes": 5153,
-          "sha256": "33df87f59f456f3ec911814adc9a9625ade82dca380a824e24e3b0b28df2456b"
+          "sha256": "e7516dd7bb0acb22f255ee24a1d0ec667b35b4f634589feaaf6ac496bb4fe783"
         },
         {
           "ordem": 1,
@@ -531,7 +531,7 @@
           "linha_inicial": 54,
           "linhas": 1721,
           "bytes": 68580,
-          "sha256": "ddcda24bf9958c8b9a87c981b21674bb059d5641b524957c9dc1db23ab25d04c"
+          "sha256": "e2d6b1ed3fd18f4f550aa7c2b535c8f49d73905355229d06f9f0ac21a11abe78"
         }
       ]
     }
