@@ -1356,7 +1356,7 @@ Ele demorou a responder.
 
 Longe da central, a embarcação havia mudado novamente.
 
-A maior parte da frota da 141 já estava reunida. Os setores terrestres, aéreos e aquáticos tinham recebido a maior parte dos veículos planejados. A capacidade continuava sendo de 250 vagas convencionais: 120 terrestres, 80 aéreas e 50 aquáticas. O Terrorbyte e a Kosatka mantinham suas áreas próprias.
+A maior parte da frota da 141 já estava reunida. Os setores terrestres, aéreos e aquáticos tinham recebido a maior parte dos veículos planejados. O Terrorbyte e a Kosatka mantinham suas áreas próprias, independentes da contagem convencional.
 
 Algumas embarcações menores ainda estavam fora do porta-aviões, guardadas em locais que não apareciam nos registros públicos. A organização sabia que precisaria reuni-las depois. A Kosatka seria parte dessa etapa, mas a polícia não tinha conhecimento desse plano.
 
@@ -1467,7 +1467,7 @@ E, naquela altura, o silêncio preocupava mais do que o barulho.
 
 A decisão já estava tomada. A **141 Task Force OPS** deixaria de atuar publicamente nas ruas de Los Santos e passaria a operar a partir do porta-aviões.
 
-A embarcação não era um destino improvisado. Sua adaptação e a transferência da frota vinham sendo preparadas havia semanas. A maior parte dos veículos já estava a bordo; os setores terrestres, aéreos e aquáticos tinham sido organizados, e as estruturas do Terrorbyte e da Kosatka permaneciam independentes das 250 vagas convencionais.
+A embarcação não era um destino improvisado. Sua adaptação e a transferência da frota vinham sendo preparadas havia semanas. A maior parte dos veículos já estava a bordo; os setores terrestres, aéreos e aquáticos tinham sido organizados, e as estruturas do Terrorbyte e da Kosatka permaneciam independentes da contagem convencional.
 
 No convés, integrantes da 141 acompanhavam a mudança. O emblema aparecia nos uniformes e na identificação da unidade: a caveira central, o número 141 e a inscrição TASK FORCE OPS.
 
@@ -2450,7 +2450,7 @@ Leonida estava prestes a receber mais um visitante de Los Santos — e, desta ve
 
 O protagonista estava diante de uma das grandes janelas do porta-aviões. Lá fora, a movimentação seguia a rotina habitual, mas aquela manhã marcaria uma mudança importante para a 141 Task Force OPS.
 
-A embarcação já havia passado por meses de adaptação. A capacidade de 250 vagas convencionais — 120 terrestres, 80 aéreas e 50 aquáticas — estava organizada, e as estruturas independentes do Terrorbyte e da Kosatka continuavam preservadas.
+A embarcação já havia passado por meses de adaptação. Os setores terrestres, aéreos e aquáticos estavam organizados, e as estruturas independentes do Terrorbyte e da Kosatka continuavam preservadas.
 
 O responsável pela frota chegou com os relatórios atualizados.
 
