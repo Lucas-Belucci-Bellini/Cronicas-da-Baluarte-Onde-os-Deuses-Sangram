@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 21
+## Registro de continuidade — capítulos 1 a 22
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -41,3 +41,8 @@
 - O Capítulo 21 termina com a governadora e um general discutindo o IAA Black Site em Grassrivers como possível instalação terrestre para a 141. A sugestão ainda está em avaliação; não houve oferta à organização, autorização, transferência, cessão ou acordo.
 - O governo de Leonida reconhece que precisa verificar a situação jurídica e a autoridade competente sobre o antigo IAA Black Site antes de qualquer decisão, pois a instalação pertenceu à IAA. A governadora também determina que a situação das ocupações existentes seja considerada.
 - Ao final do Capítulo 21, o comandante e a 141 ainda não sabem que Grassrivers foi sugerido internamente pelo general.
+- O Capítulo 22 continua a análise interna do governo sobre Grassrivers. O general informa que o IAA Black Site deixou de ter operação regular, mas que abandono físico não significa disponibilidade jurídica: a titularidade e a autoridade federal responsável precisam ser confirmadas.
+- No Capítulo 22, a governadora determina que o estado inicie consultas formais à autoridade federal competente antes de prometer qualquer transferência ou autorização de uso. Possíveis instrumentos de uso ou cooperação são apenas caminhos a estudar, não acordos existentes.
+- O Capítulo 22 estabelece que a recuperação de Grassrivers deve considerar a condição física e ambiental do complexo, além das ocupações atuais. Pessoas em situação precária devem ser tratadas separadamente de grupos envolvidos em atividades ilegais; a governadora não autoriza remoção indiscriminada.
+- O Capítulo 22 reforça que, mesmo em uma eventual instalação terrestre da 141, a organização não receberá poderes policiais nem autoridade pública sobre moradores, municípios ou vias de Leonida. O porta-aviões continuará sendo seu quartel-general principal.
+- Ao final do Capítulo 22, ainda não houve consulta respondida, autorização federal, oferta à 141, transferência, cessão, convocação ou acordo. O comandante e a organização continuam sem saber que o governo discute Grassrivers.
