@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 523217,
-      "linhas": 8865,
-      "sha256": "1128054ad07f2cc92d2b63411069708b3e97e238826aa2b8a1684e69cbb122e8",
+      "bytes": 545124,
+      "linhas": 9435,
+      "sha256": "46fa0873eadc8a23e1ba89782b50ee8a55cb27e1f20eb1b70326a35850d78522",
       "partes": [
         {
           "ordem": 0,
@@ -755,13 +755,23 @@
         },
         {
           "ordem": 25,
-          "arquivo": "44-registro-de-continuidade-capitulos-1-a-39.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 39",
+          "arquivo": "45-capitulo-40-o-homem-que-conhece-o-jogo.md",
+          "titulo": "Capítulo 40 — O homem que conhece o jogo",
           "tipo": "texto",
           "linha_inicial": 8648,
-          "linhas": 219,
-          "bytes": 52841,
-          "sha256": "d818e5135f37f678a35be415b59de2c04e96deabd4b4a371b73fbf854ed03fe6"
+          "linhas": 553,
+          "bytes": 17738,
+          "sha256": "83f581abcf15ffbe8ffa1c80c1c061297a41bddd1c75c514f3951e9e27409151"
+        },
+        {
+          "ordem": 26,
+          "arquivo": "46-registro-de-continuidade-capitulos-1-a-40.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 40",
+          "tipo": "texto",
+          "linha_inicial": 9202,
+          "linhas": 235,
+          "bytes": 57009,
+          "sha256": "76286f3c54e921477f46352742c4ddda6d3b5030498237cee0bb668f7eec14fc"
         }
       ]
     }
