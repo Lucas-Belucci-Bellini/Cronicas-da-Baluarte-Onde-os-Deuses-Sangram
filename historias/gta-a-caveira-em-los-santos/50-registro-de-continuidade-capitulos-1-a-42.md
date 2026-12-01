@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 41
+## Registro de continuidade — capítulos 1 a 42
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
