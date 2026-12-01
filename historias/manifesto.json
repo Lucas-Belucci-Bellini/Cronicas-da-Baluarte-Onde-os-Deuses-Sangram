@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 283861,
-      "linhas": 4936,
-      "sha256": "257269cb0efa85f9f6f46b2f6b1177b3afa377c5661977640e4942d38164a142",
+      "bytes": 304884,
+      "linhas": 5256,
+      "sha256": "b66492334b49df07e8526d340282a8ff1246658b6d7680274ee525c1bef904d4",
       "partes": [
         {
           "ordem": 0,
@@ -605,13 +605,23 @@
         },
         {
           "ordem": 9,
-          "arquivo": "14-registro-de-continuidade-capitulos-1-a-24.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 24",
+          "arquivo": "15-capitulo-25-o-acordo-de-grassrivers.md",
+          "titulo": "Capítulo 25 — O acordo de Grassrivers",
           "tipo": "texto",
           "linha_inicial": 4877,
-          "linhas": 60,
-          "bytes": 14735,
-          "sha256": "c4c710d4c483c8a1e274e69f9a95494f33d7f14843ec0602749351499e2dbce1"
+          "linhas": 312,
+          "bytes": 18821,
+          "sha256": "73645c7af60248a385e288954a9f2c6d7e5f9d914b320d1d3fb0b36f42eb20c8"
+        },
+        {
+          "ordem": 10,
+          "arquivo": "16-registro-de-continuidade-capitulos-1-a-25.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 25",
+          "tipo": "texto",
+          "linha_inicial": 5189,
+          "linhas": 68,
+          "bytes": 16937,
+          "sha256": "4a56a6b5c9ff6c3d50405cf2a558328571d3a2e72bb8a6e71779c34dbb93fed4"
         }
       ]
     }

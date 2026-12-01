@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 24
+## Registro de continuidade — capítulos 1 a 25
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -58,3 +58,11 @@
 - O comandante manifesta interesse em continuar conhecendo a proposta, condicionado à definição da área, das responsabilidades institucionais, do acesso e da autorização legal. Esse interesse não constitui compromisso ou aceitação de Grassrivers.
 - O Capítulo 24 reforça que a 141 não recebe soberania, poderes policiais ou autoridade pública sobre moradores, municípios ou vias de Leonida. O porta-aviões permanece como quartel-general principal e permanente.
 - Ao final do Capítulo 24, governo e 141 concordam apenas em continuar o diálogo caso a autoridade federal permita avançar. Grassrivers continua sem nova destinação, autorização de ocupação, transferência ou acordo.
+- O Capítulo 25 estabelece que a autoridade federal competente responde à consulta e autoriza formalmente a preparação de um instrumento de uso temporário e condicionado para o antigo IAA Black Site. A titularidade da propriedade permanece federal.
+- No Capítulo 25, a governadora formaliza com a 141 a responsabilidade pela área patrimonial delimitada do complexo de Grassrivers, incluindo conservação, recuperação, administração do uso e segurança patrimonial. A cessão não inclui propriedades vizinhas, comunidades ou territórios além dos limites oficiais.
+- O acordo do Capítulo 25 preserva os direitos de fiscalização federal e as competências públicas estaduais. A 141 não recebe soberania, autoridade policial, poder público sobre moradores ou controle sobre as estradas e municípios de Leonida.
+- O Capítulo 25 estabelece como obrigação da 141 construir uma ligação rodoviária entre a estrada principal e o complexo, mediante projetos e aprovações técnicas, ambientais e administrativas. O acesso não será exclusivo: governo, fiscalização, serviços públicos, manutenção, emergência e outros veículos autorizados poderão utilizar a ligação.
+- O Capítulo 25 determina que a recuperação física e a utilização plena do complexo dependem de avaliação das estruturas e das restrições existentes. A assinatura não significa que todas as instalações estejam prontas para uso imediato.
+- O estado continuará coordenando as questões sociais e administrativas que forem de sua competência em relação às ocupações existentes. A 141 não fará remoções indiscriminadas nem substituirá as autoridades públicas no tratamento de atividades ilegais.
+- A 141 aceita as condições e assume responsabilidade pela área delimitada do antigo IAA Black Site. Grassrivers passa a ser formalmente sua instalação terrestre complementar, enquanto o porta-aviões permanece como quartel-general principal e permanente.
+- Ao final do Capítulo 25, o acordo está formalizado, mas a recuperação e a construção da ligação rodoviária ainda não começaram. O próximo estágio será organizar a avaliação e preparar o início dos trabalhos.
