@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 20
+## Registro de continuidade — capítulos 1 a 21
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -36,3 +36,8 @@
 - No Capítulo 20, Jason interpreta que o retorno dos veículos aéreos pode indicar que a 141 não considera necessário manter aquela estrutura exposta em Leonida ou não espera ameaças vindas de cima. Isso é apenas uma impressão dele, não uma informação oficial sobre as intenções da organização.
 - No Capítulo 20, as imagens mostram doze veículos com aparência de viaturas policiais acompanhando a movimentação terrestre. Não há confirmação de que pertençam à 141, às autoridades locais ou a outra estrutura; também não está confirmado se a 141 possui uma força policial própria.
 - Ao final do Capítulo 20, Jason e Lucia continuam sem contato com Niko, com o comandante ou com qualquer integrante da 141. O capítulo não mostra cenas internas da organização nem a chegada de Niko ao porta-aviões.
+- O Capítulo 21 confirma que Lester continua independente e não integra formalmente a 141. Ele decide cuidar dos próprios assuntos e diz que avisará o comandante caso encontre algo interessante; a conversa não representa uma despedida definitiva nem define seu próximo destino.
+- No Capítulo 21, o porta-aviões continua sendo o quartel-general da 141 em Leonida. O comandante afirma que a organização não tomará decisões precipitadas sobre uma instalação terrestre e que a reunião com a governadora abriu um canal institucional, mas não criou um acordo sobre propriedades.
+- O Capítulo 21 termina com a governadora e um general discutindo o IAA Black Site em Grassrivers como possível instalação terrestre para a 141. A sugestão ainda está em avaliação; não houve oferta à organização, autorização, transferência, cessão ou acordo.
+- O governo de Leonida reconhece que precisa verificar a situação jurídica e a autoridade competente sobre o antigo IAA Black Site antes de qualquer decisão, pois a instalação pertenceu à IAA. A governadora também determina que a situação das ocupações existentes seja considerada.
+- Ao final do Capítulo 21, o comandante e a 141 ainda não sabem que Grassrivers foi sugerido internamente pelo general.
