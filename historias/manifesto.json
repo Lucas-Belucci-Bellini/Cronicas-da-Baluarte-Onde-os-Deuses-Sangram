@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 168080,
-      "linhas": 3227,
-      "sha256": "946f36414cc9aad367554d70f2a0700f4518378d151e652ed6b6317058307ac7",
+      "bytes": 192667,
+      "linhas": 3507,
+      "sha256": "664aa8bbf7a52f922754e888c79e44de50a456b19a03d0f206ef1a51acf61881",
       "partes": [
         {
           "ordem": 0,
@@ -519,19 +519,39 @@
           "titulo": "Abertura",
           "tipo": "texto",
           "linha_inicial": 1,
-          "linhas": 66,
-          "bytes": 7939,
-          "sha256": "81c3065c8cc7c86b0614dec5a2b09b084838309ecdc2308325e16c69157e619c"
+          "linhas": 67,
+          "bytes": 8186,
+          "sha256": "4fa7105e4a487ce569ff73befb87decc28c11f5fecb01bd9a4475dc7ea7e3a41"
         },
         {
           "ordem": 1,
           "arquivo": "01-capitulos-1-a-17.md",
           "titulo": "Capítulos 1 a 17",
           "tipo": "texto",
-          "linha_inicial": 67,
-          "linhas": 3161,
-          "bytes": 160141,
-          "sha256": "9bd4af81c9d65168a58ac419f153f7a9577620ce450dfabd8585b5ab5cdc83af"
+          "linha_inicial": 68,
+          "linhas": 3134,
+          "bytes": 154344,
+          "sha256": "3a48a2865a0314b548208592d23b4649b1ebf5db1f982735949445c79a547363"
+        },
+        {
+          "ordem": 2,
+          "arquivo": "02-capitulo-18-quando-a-espera-termina.md",
+          "titulo": "Capítulo 18 — Quando a Espera Termina",
+          "tipo": "texto",
+          "linha_inicial": 3202,
+          "linhas": 253,
+          "bytes": 18587,
+          "sha256": "497e6a453398357d5c49a321c49172ec1f69011a570e8546110d655df91f4366"
+        },
+        {
+          "ordem": 3,
+          "arquivo": "03-registro-de-continuidade-capitulos-1-a-18.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 18",
+          "tipo": "texto",
+          "linha_inicial": 3455,
+          "linhas": 53,
+          "bytes": 11550,
+          "sha256": "1fcb307b147bc81c1dbd350ba114e806ecbbd405bf21fedfb47f71eac74dc809"
         }
       ]
     }

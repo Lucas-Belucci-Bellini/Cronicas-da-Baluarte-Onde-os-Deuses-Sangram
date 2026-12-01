@@ -331,7 +331,7 @@ Os textos originais ficam intactos em `originais/` e também separados em pastas
 | **Crônicas de Baluarte_ Onde os Deuses Sangram.md.md** | `historias/cronicas-da-baluarte/` (25 arcos) | Corpo principal da história |
 | **Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e Sierra.md** | `historias/equipes-da-baluarte/` (Nave de transporte + ALFA a SIERRA + imagens) | Informações e material relacionado às equipes da Baluarte |
 | **roteiro.md** | `historias/roteiro/` | Roteiros, diálogos, planejamento e desenvolvimento de cenas |
-| **História completa — GTA Online, GTA V e GTA VI (issue 13).md** | `historias/gta-a-caveira-em-los-santos/` (abertura e capítulos 1 a 17) | Fanfic nova, escrita na [issue #13](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/13); continuidade própria de GTA, sem crossover com a Baluarte |
+| **História completa — GTA Online, GTA V e GTA VI (issue 13).md** | `historias/gta-a-caveira-em-los-santos/` (abertura, capítulos 1 a 17 e capítulo 18 em página própria) | Fanfic nova, escrita na [issue #13](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/13); continuidade própria de GTA, sem crossover com a Baluarte |
 
 Os pontos de corte ficam em `historias/plano.json`; os tamanhos e SHA-256 de cada parte, em `historias/manifesto.json`.
 
