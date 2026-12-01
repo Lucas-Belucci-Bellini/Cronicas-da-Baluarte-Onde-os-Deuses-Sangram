@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 40
+## Registro de continuidade — capítulos 1 a 41
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -232,4 +232,15 @@
 - Lester apresenta a visita como uma porta de entrada para oportunidades comerciais, investimentos e operações que podem gerar dinheiro. Ele não entrega ainda uma proposta completa nem define um golpe específico; primeiro quer conhecer a capacidade e a disposição do trio.
 - O Capítulo 40 marca o primeiro contato presencial de Jason, Lucia e Cal com uma instalação interna da 141 e a primeira colaboração direta deles com Lester. Eles ainda não conhecem o comandante nem passam a integrar a organização.
 - Ao final do Capítulo 40, Jason, Lucia e Cal permanecem em Grassrivers, convidados por Lester a conversar sobre oportunidades no dia seguinte. O próximo capítulo poderá desenvolver a primeira proposta concreta, preservando a autonomia do trio e o fato de Lester não ser membro da 141.
+- O Capítulo 41 permanece durante o Capítulo 3 de GTA VI e apresenta o primeiro encontro presencial entre o comandante/protagonista da 141 e Jason, Lucia e Cal. O protagonista continua sem nome próprio; os personagens o identificam pelo posto de comandante.
+- O comandante conversa com o trio na instalação subterrânea de Grassrivers, depois do encontro inicial organizado por Lester no Capítulo 40. Lester permanece independente e não se torna integrante formal da 141.
+- Jason, Lucia e Cal são apresentados como visitantes e possíveis parceiros externos para oportunidades específicas. O comandante deixa claro que não está oferecendo alistamento nem cargos na 141; os três mantêm sua independência e não assumem compromisso com qualquer trabalho neste capítulo.
+- O protagonista explica que a 141 possui negócios, propriedades, empresas, oficinas e uma estrutura logística e que procura retorno financeiro sustentável. A organização não é retratada como instituição filantrópica; oportunidades futuras dependerão de interesse e acordo entre as partes.
+- Durante uma visita interna, Jason, Lucia e Cal observam partes da estrutura de Grassrivers, incluindo áreas administrativas, serviços de apoio, manutenção e veículos transferidos de Los Santos. O porta-aviões continua sendo o quartel-general principal e permanente; Grassrivers é a grande instalação terrestre.
+- O trio chega a um amplo setor ferroviário e Jason pergunta para que serve a linha e por que ela é tão extensa. O protagonista explica que o projeto pretende conectar Los Santos, em San Andreas, com Leonida por ferrovia.
+- O objetivo principal apresentado para a ligação ferroviária é transportar veículos e equipamentos entre as duas regiões. O protagonista chama os veículos da organização de **“propriedades móveis”**, pois os considera parte do patrimônio que a 141 compra, mantém e pode transferir entre suas estruturas.
+- A conexão ferroviária entre Los Santos e Leonida é apresentada como um projeto maior em desenvolvimento; o capítulo não afirma que toda a ligação já esteja concluída ou operando integralmente. A viagem que trouxe o trio do restaurante até Grassrivers percorreu uma parte da infraestrutura privada já conhecida por Lester.
+- O comandante oferece a Jason, Lucia e Cal a possibilidade de conhecer Los Santos e ver parte das propriedades e da estrutura que a 141 mantém lá. É apenas um convite; a visita ainda não acontece no Capítulo 41.
+- Ao final do Capítulo 41, o trio demonstra interesse em conhecer Los Santos. Nenhuma viagem foi iniciada, nenhum golpe foi definido e nenhum acordo comercial foi fechado. O próximo capítulo poderá desenvolver a preparação ou realização dessa visita, conforme a direção do autor.
+- Jason, Lucia e Cal agora conhecem pessoalmente o comandante, mas não integram a 141 e ainda não sabem toda a extensão das propriedades, atividades ou rede de transporte da organização.
 
