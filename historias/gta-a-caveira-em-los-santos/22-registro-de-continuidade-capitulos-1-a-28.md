@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 27
+## Registro de continuidade — capítulos 1 a 28
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -83,3 +83,15 @@
 - O conceito arquitetônico definido no Capítulo 26 continua valendo para a base ampliada e para um eventual porto: aparência militar inspirada na Segunda Guerra Mundial, com trincheiras e identidade histórica, mas equipamentos, materiais e capacidade modernos fornecidos pela 141.
 - A proposta portuária não substitui o porta-aviões como quartel-general principal e permanente. O objetivo é aproximar a embarcação de Grassrivers e integrar melhor a estrutura naval à instalação terrestre.
 - Ao final do Capítulo 27, os primeiros recursos continuam chegando e a avaliação inicial do complexo segue em andamento. A estrada de ligação ainda não foi construída, a pista de pouso permanece em fase de planejamento, os sistemas antiaéreos não foram instalados e a ampliação costeira ainda aguarda análise e autorização.
+
+- O Capítulo 28 inicia a recuperação física de Grassrivers dentro do perímetro já autorizado no Capítulo 25. Os Iron Mules continuam transportando recursos do porta-aviões, mas a chegada dos materiais não significa que o complexo esteja concluído ou pronto para uso integral.
+- A avaliação inicial separa estruturas que podem receber conservação, setores que exigem recuperação adicional e áreas que permanecem interditadas até conclusão das análises. A estrutura subterrânea não é liberada automaticamente.
+- Elementos antigos e possíveis componentes de valor histórico devem ser registrados antes de alterações. A identidade arquitetônica continua inspirada nas instalações militares da Segunda Guerra Mundial, mas materiais, equipamentos e sistemas serão modernos; o antigo IAA Black Site não é apresentado como uma construção da Segunda Guerra.
+- As trincheiras continuam previstas como parte permanente do conceito, mas sua execução depende da avaliação das condições do terreno e das aprovações aplicáveis.
+- O Capítulo 28 reforça que a situação das pessoas que ainda ocupam partes da região permanece sob coordenação dos órgãos estaduais competentes. A 141 trabalha somente nas áreas liberadas e não realiza remoções indiscriminadas nem assume funções públicas.
+- Os primeiros trabalhos de conservação e limpeza começam em uma parte autorizada do conjunto principal. A recuperação é gradual e não significa que toda a instalação esteja pronta.
+- A análise costeira preliminar identifica canais naturais, áreas alagadas e setores que precisam ser preservados. Ainda não há localização portuária aprovada, concessão de terreno costeiro ou autorização para construir.
+- O estudo diferencia um porto de apoio para embarcações menores e movimentação logística da possibilidade muito mais exigente de aproximar ou atracar o porta-aviões. A viabilidade de cada opção precisa ser avaliada separadamente.
+- O comandante aceita considerar uma solução portuária que seja compatível com as condições reais da região, mas mantém como objetivo estudar a maior aproximação possível do porta-aviões e obter espaço adicional para o conjunto da base.
+- A governadora informa publicamente que a ampliação costeira continua em análise. O acordo vigente permanece limitado à área original, e qualquer expansão depende da confirmação da titularidade, das avaliações ambientais e das autorizações e instrumentos adicionais.
+- Ao final do Capítulo 28, Grassrivers começa a mudar dentro dos limites já concedidos. A estrada de ligação ainda não foi construída, a pista permanece em planejamento, os sistemas antiaéreos não foram instalados e o porto continua sendo apenas uma proposta.
