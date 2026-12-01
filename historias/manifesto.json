@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 727309,
-      "linhas": 12288,
-      "sha256": "96f5563def737d307cd4f6d8947f21823bd1da2a72c4af323e2c6d3f41404c3d",
+      "bytes": 827967,
+      "linhas": 13004,
+      "sha256": "fa2f38041ac06aee31d62f9b695996e881f4cbb814845abd02a2d98fae4e97db",
       "partes": [
         {
           "ordem": 0,
@@ -852,6 +852,26 @@
           "linhas": 325,
           "bytes": 78443,
           "sha256": "ee6f4ffd6c8269016d58d296b77fdd910f3025ce6d7983f350c6e717362abf1a"
+        },
+        {
+          "ordem": 34,
+          "arquivo": "61-capitulo-48-nao-e-apenas-uma-organizacao-militar.md",
+          "titulo": "Capítulo 48 — Não é apenas uma organização militar",
+          "tipo": "texto",
+          "linha_inicial": 12289,
+          "linhas": 373,
+          "bytes": 18247,
+          "sha256": "8186b8bf7dcb7554cd3d7d548f3a3736fda96f7b3377131a04508a96a9c82319"
+        },
+        {
+          "ordem": 35,
+          "arquivo": "62-registro-de-continuidade-capitulos-1-a-48.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 48",
+          "tipo": "texto",
+          "linha_inicial": 12662,
+          "linhas": 343,
+          "bytes": 82411,
+          "sha256": "2075de10976fcd52426ce1840899a2eaf62e05801b17a919dfae08a192fd23e0"
         }
       ]
     }
