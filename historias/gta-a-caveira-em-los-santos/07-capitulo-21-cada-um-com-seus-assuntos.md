@@ -204,3 +204,6 @@ Agora, pela primeira vez, o governo começava a discutir algo diferente:
 
 **Onde aquela organização poderia estabelecer sua presença em terra — sem deixar de responder às leis e instituições do estado.**
 
+
+
+---
