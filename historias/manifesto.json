@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 562213,
-      "linhas": 9789,
-      "sha256": "0b8cc4b92a62190b91c0e89d0d432e963077297bbeebf8928cbd0a0b56ebe0fb",
+      "bytes": 727309,
+      "linhas": 12288,
+      "sha256": "96f5563def737d307cd4f6d8947f21823bd1da2a72c4af323e2c6d3f41404c3d",
       "partes": [
         {
           "ordem": 0,
@@ -782,6 +782,76 @@
           "linhas": 246,
           "bytes": 60585,
           "sha256": "77eca4edf0c6c3805bb5a5dda4d59a4f4311e1d7ad198ffd1cc5dbdc7e902a77"
+        },
+        {
+          "ordem": 27,
+          "arquivo": "49-capitulo-42-uma-visita-a-los-santos.md",
+          "titulo": "Capítulo 42 — Uma visita a Los Santos",
+          "tipo": "texto",
+          "linha_inicial": 9790,
+          "linhas": 305,
+          "bytes": 12585,
+          "sha256": "53fb2231ebedb891983b3e61856d5ce380d0c7b827f3a7b1c840d156aef1ef58"
+        },
+        {
+          "ordem": 28,
+          "arquivo": "51-capitulo-43-preparando-a-viagem.md",
+          "titulo": "Capítulo 43 — Preparando a viagem",
+          "tipo": "texto",
+          "linha_inicial": 10095,
+          "linhas": 337,
+          "bytes": 12988,
+          "sha256": "a67327133c0a0efb0e7f72af160e4f3f1a1e9ac598ec4d3744370df493eac44d"
+        },
+        {
+          "ordem": 29,
+          "arquivo": "53-capitulo-44-de-volta-a-san-andreas.md",
+          "titulo": "Capítulo 44 — De volta a San Andreas",
+          "tipo": "texto",
+          "linha_inicial": 10432,
+          "linhas": 355,
+          "bytes": 13040,
+          "sha256": "09417248039ec54b644a404869269f6cb8311efd08ce1127303796f898cd3824"
+        },
+        {
+          "ordem": 30,
+          "arquivo": "55-capitulo-45-a-cidade-da-141.md",
+          "titulo": "Capítulo 45 — A cidade da 141",
+          "tipo": "texto",
+          "linha_inicial": 10787,
+          "linhas": 415,
+          "bytes": 16674,
+          "sha256": "bfd216eab29725358dee2fa6d5ac41b68e64bd4d00a5380739483ff2afc89d18"
+        },
+        {
+          "ordem": 31,
+          "arquivo": "57-capitulo-46-o-que-ficou-para-tras.md",
+          "titulo": "Capítulo 46 — O que ficou para trás",
+          "tipo": "texto",
+          "linha_inicial": 11202,
+          "linhas": 357,
+          "bytes": 14966,
+          "sha256": "ddc4d35be25aea308838fc4098162b69e37250d885595b95a38f42e5d2c2cd3e"
+        },
+        {
+          "ordem": 32,
+          "arquivo": "59-capitulo-47-uma-cidade-cheia-de-oportunidades.md",
+          "titulo": "Capítulo 47 — Uma cidade cheia de oportunidades",
+          "tipo": "texto",
+          "linha_inicial": 11559,
+          "linhas": 405,
+          "bytes": 16400,
+          "sha256": "fba0dd27027046fb4f89960069c706c51a764aff7bea7e63a18014f132eefe7c"
+        },
+        {
+          "ordem": 33,
+          "arquivo": "60-registro-de-continuidade-capitulos-1-a-47.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 47",
+          "tipo": "texto",
+          "linha_inicial": 11964,
+          "linhas": 325,
+          "bytes": 78443,
+          "sha256": "ee6f4ffd6c8269016d58d296b77fdd910f3025ce6d7983f350c6e717362abf1a"
         }
       ]
     }
