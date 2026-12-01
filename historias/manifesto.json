@@ -511,17 +511,17 @@
       "pasta": "historias/gta-a-caveira-em-los-santos",
       "bytes": 236324,
       "linhas": 4230,
-      "sha256": "04c73cd7d1216ad2ed0733e89ff004aca888c026080a266d1c37b585eee0ae11",
+      "sha256": "c58626c52ca374dcec5be74e5503637ef0ae84b5e5960051669ba2a978fc98da",
       "partes": [
         {
           "ordem": 0,
           "arquivo": "00-abertura.md",
           "titulo": "Abertura",
           "tipo": "texto",
-          "linha_inicial": 1,
+          "linha_inicial": 2,
           "linhas": 68,
           "bytes": 8384,
-          "sha256": "2c87e7f1f21b11c9ab287376fc72a26fc12a5f4a3cb38f856c21c241158aec26"
+          "sha256": "57f4c15d42d5e957d77fa74b9026b161b0de021f16670f9b454bd2c45776771e"
         },
         {
           "ordem": 1,
@@ -531,7 +531,7 @@
           "linha_inicial": 69,
           "linhas": 3134,
           "bytes": 154344,
-          "sha256": "26d37c4d044ca4abfcbb97592d9494a2450af3f4b4851cc86d7805995d88f3d2"
+          "sha256": "3a48a2865a0314b548208592d23b4649b1ebf5db1f982735949445c79a547363"
         },
         {
           "ordem": 2,
@@ -541,7 +541,7 @@
           "linha_inicial": 3203,
           "linhas": 255,
           "bytes": 18589,
-          "sha256": "0adefe19aeda61551c656463e436c31a30046412299e1513019dda4bf3714a81"
+          "sha256": "b087f7804926308971c87e210f6e60fad1fd95ae92c2c62a7b8a2daadced6c3d"
         },
         {
           "ordem": 3,
@@ -551,7 +551,7 @@
           "linha_inicial": 3458,
           "linhas": 288,
           "bytes": 19103,
-          "sha256": "59b8bf081be7300edd6bb545d27b142e4f4fe90b0ac9e74d5efce25219aa2687"
+          "sha256": "f5c0b9096509a3454afa5ad92e198e5132aa6383e37aa23979250c812a7f7012"
         },
         {
           "ordem": 4,
@@ -561,7 +561,7 @@
           "linha_inicial": 3746,
           "linhas": 233,
           "bytes": 13389,
-          "sha256": "b039cd3457231e12538f7b6ee21e2f57d7ecac08ff974c910dca16d131d06222"
+          "sha256": "d2a7946720e699f943f9c6370acf7ab4d8123a6a68dab87e5d3cd2fa60e83ab1"
         },
         {
           "ordem": 5,
@@ -571,7 +571,7 @@
           "linha_inicial": 3979,
           "linhas": 209,
           "bytes": 12174,
-          "sha256": "23574e55725e43425d7ec1d7db6d0326c873f0d41cbc3bfe0ac3b61e3b53e73f"
+          "sha256": "5660af278399da8d18d882fc218fa601072b3137a0b022dd2876033ce51a7bd7"
         },
         {
           "ordem": 6,
@@ -581,7 +581,7 @@
           "linha_inicial": 4188,
           "linhas": 43,
           "bytes": 10341,
-          "sha256": "c17b7f1e8d81f588e63ab2d8fa880cf960f1d36bfb9e3585ea2e9489035e0600"
+          "sha256": "6d0faf52744b58bcbe34a3bc9826377548562ac58fe7eff1cd190d09365215cf"
         }
       ]
     }
