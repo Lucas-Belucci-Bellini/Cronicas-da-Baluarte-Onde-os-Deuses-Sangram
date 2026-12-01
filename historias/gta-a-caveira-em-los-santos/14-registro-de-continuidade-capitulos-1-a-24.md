@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 23
+## Registro de continuidade — capítulos 1 a 24
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -51,3 +51,10 @@
 - A coletiva do Capítulo 23 esclarece que o porta-aviões continua sendo o quartel-general principal da 141 e que uma eventual instalação em Grassrivers seria complementar. A organização não receberá poderes policiais nem autoridade pública.
 - O Capítulo 23 reforça que a situação das pessoas que ocupam partes do complexo deverá ser avaliada com responsabilidade, sem remoção indiscriminada e distinguindo pessoas vulneráveis de eventuais atividades criminosas.
 - Ao final do Capítulo 23, a notícia sobre Grassrivers já circula pelos veículos de imprensa de Leonida. A 141 e o comandante ainda não foram convocados, não receberam uma proposta oficial e não sabem de qualquer decisão sobre o destino do complexo.
+- O Capítulo 24 confirma que a governadora convoca formalmente o comandante da 141 para uma reunião institucional sobre o antigo IAA Black Site, em Grassrivers. A convocação não representa oferta, autorização de uso ou transferência.
+- No Capítulo 24, o comandante comparece pessoalmente acompanhado por uma representação da 141 em um comboio exclusivamente terrestre. Não há aeronaves acompanhando o deslocamento ou participando da reunião.
+- O Capítulo 24 confirma que a governadora e o general apresentam a situação inicial do complexo, incluindo sua estrutura subterrânea, hangar, áreas degradadas, equipamentos antigos e ocupações existentes. As condições físicas e sociais ainda precisam ser avaliadas.
+- No Capítulo 24, a governadora esclarece que a consulta federal recebeu apenas confirmação de recebimento e que o estado não possui autorização para transferir, ceder ou permitir o uso da propriedade. Nenhum acordo é assinado e nenhuma chave é entregue.
+- O comandante manifesta interesse em continuar conhecendo a proposta, condicionado à definição da área, das responsabilidades institucionais, do acesso e da autorização legal. Esse interesse não constitui compromisso ou aceitação de Grassrivers.
+- O Capítulo 24 reforça que a 141 não recebe soberania, poderes policiais ou autoridade pública sobre moradores, municípios ou vias de Leonida. O porta-aviões permanece como quartel-general principal e permanente.
+- Ao final do Capítulo 24, governo e 141 concordam apenas em continuar o diálogo caso a autoridade federal permita avançar. Grassrivers continua sem nova destinação, autorização de ocupação, transferência ou acordo.
