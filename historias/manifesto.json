@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 545124,
-      "linhas": 9435,
-      "sha256": "46fa0873eadc8a23e1ba89782b50ee8a55cb27e1f20eb1b70326a35850d78522",
+      "bytes": 560237,
+      "linhas": 9764,
+      "sha256": "303c3dc7235de20745d03dcc11ff2b423a9c04af557160fba5e3cd7a930842e2",
       "partes": [
         {
           "ordem": 0,
@@ -765,13 +765,23 @@
         },
         {
           "ordem": 26,
-          "arquivo": "46-registro-de-continuidade-capitulos-1-a-40.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 40",
+          "arquivo": "47-capitulo-41-propriedades-moveis.md",
+          "titulo": "Capítulo 41 — Propriedades móveis",
           "tipo": "texto",
           "linha_inicial": 9202,
-          "linhas": 235,
-          "bytes": 57009,
-          "sha256": "76286f3c54e921477f46352742c4ddda6d3b5030498237cee0bb668f7eec14fc"
+          "linhas": 317,
+          "bytes": 12125,
+          "sha256": "d6922a2b490434fb852c5beccb825ad97ca3267e7d784e9fe499d6a3de936ffc"
+        },
+        {
+          "ordem": 27,
+          "arquivo": "48-registro-de-continuidade-capitulos-1-a-41.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 41",
+          "tipo": "texto",
+          "linha_inicial": 9520,
+          "linhas": 246,
+          "bytes": 59996,
+          "sha256": "16e17193d561a4ea37a42d98a2cfa362d13dcf67c4cd68ac11dd177eee91efa4"
         }
       ]
     }
