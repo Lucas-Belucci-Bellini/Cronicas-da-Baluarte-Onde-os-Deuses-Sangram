@@ -23,6 +23,8 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 - Alianças, rivalidades e relações são construídas em cena; não são presumidas.
 - Veículos e propriedades confirmados são integrados organicamente, sem transformar capítulos em inventários.
 - A polícia não pode transformar rumores, semelhanças ou coincidências em provas.
+- Jason e Lucia conhecem a 141 inicialmente apenas pelas notícias; não devem ter contato direto com o protagonista ou com a organização antes de uma aproximação construída em capítulos futuros.
+- A governadora de Leonida reage à presença pública da 141 sob pressão política e da imprensa, mas não declara a organização criminosa ou inimiga sem fatos confirmados.
 - Os diálogos devem diferenciar as vozes, revelar preocupações e permitir discordâncias reais.
 - Los Santos precisa continuar parecendo uma cidade habitada: moradores, comerciantes, trabalhadores e policiais também sentem as consequências.
 - A violência é narrada pelo impacto humano e pelas consequências, não por métodos ou procedimentos replicáveis.
@@ -57,8 +59,8 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 12. **Bem-vindo a Leonida** — a chegada do chefe de Los Santos e sua recepção pelo chefe de polícia local.
 13. **Novas possibilidades** — as férias continuam em Leonida enquanto o protagonista planeja sua viagem com Lester.
 14. **Rumo a Leonida** — o protagonista confirma a transferência da base da 141, define os dezesseis grupos e parte com Lester e dois integrantes da unidade.
-15. **Sete dias no horizonte** — o grupo conhece Leonida enquanto o porta-aviões atravessa o oceano; Lester identifica Niko Bellic como comprador interessado em conversar sobre propriedades e negócios; a imprensa acompanha a formação naval sem conhecer seu proprietário.
-16. **A chegada da caveira** — o porta-aviões chega a Leonida e se estabelece como quartel-general da 141; Niko confirma que deseja conversar diretamente sobre negócios.
-17. **O peso de esperar** — a 141 passa as primeiras semanas em Leonida conhecendo a região, conversa diretamente com Niko e adia os golpes enquanto se adapta.
+15. **Sete dias no horizonte** — o grupo conhece Leonida enquanto o porta-aviões atravessa o oceano; Niko Bellic demonstra interesse comercial; Jason e Lucia veem a notícia sobre uma formação naval ainda sem identificação.
+16. **A chegada da caveira** — a identidade da 141 torna-se pública, a governadora é pressionada a responder e Jason e Lucia descobrem o nome da organização.
+17. **O peso de esperar** — a governadora enfrenta novas cobranças, Jason e Lucia discutem a chegada da 141, Niko conversa diretamente com o comandante e a organização continua sua adaptação sem iniciar golpes.
 
 A quantidade total de capítulos e arcos permanece em aberto. Os capítulos 1 a 17 acompanham a 141 desde sua formação pública em Los Santos até a chegada do porta-aviões a Leonida e as primeiras semanas de adaptação. A embarcação permanece como quartel-general principal da organização, acompanhada pela frota de apoio; propriedades e negócios adquiridos no estado serão extensões de sua presença, não substitutos da base. O protagonista, Lester e dois integrantes da unidade chegaram antes por avião, enquanto a travessia do porta-aviões e da frota de apoio durou uma semana.
