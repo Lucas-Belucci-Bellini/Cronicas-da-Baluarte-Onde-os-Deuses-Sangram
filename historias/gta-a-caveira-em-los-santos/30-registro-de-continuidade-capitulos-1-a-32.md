@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 31
+## Registro de continuidade — capítulos 1 a 32
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -125,3 +125,13 @@
 - Jason e Lucia continuam sem contato com o comandante, com integrantes da 141 ou com a governadora. Não conhecem o funcionamento interno da organização, seu cronograma privado, decisões logísticas ou planos além dos fatos divulgados publicamente.
 - O Capítulo 31 não avança a campanha além do Capítulo 3 de GTA VI, *Tits Ass Drug Money*. A perspectiva permanece restrita ao que Jason e Lucia podem ver, ouvir ou interpretar a partir da cobertura pública.
 - Ao final do Capítulo 31, a faixa costeira está incluída condicionalmente no projeto de Grassrivers, mas o porto não foi construído e continua dependendo das licenças ambientais, marítimas e administrativas. A autorização de área não deve ser confundida com licença de obra.
+
+- O Capítulo 32 permanece durante o Capítulo 3 de GTA VI, *Tits Ass Drug Money*, e continua exclusivamente na perspectiva de Jason e Lucia. Eles acompanham Grassrivers por reportagens, imagens públicas, entrevistas e interpretações próprias; não têm contato com a 141 nem acesso a decisões internas.
+- A imprensa começa a exibir mudanças visíveis nas partes terrestres autorizadas de Grassrivers: limpeza de áreas externas, conservação inicial de fachadas e movimentação de materiais. Isso representa recuperação inicial, não conclusão da base.
+- O governo informa publicamente que a faixa costeira incluída no instrumento complementar ainda depende de licenças ambientais, marítimas e administrativas. Não há porto em construção ou em funcionamento no Capítulo 32.
+- A ligação rodoviária entre Grassrivers e a rede existente entra em fase de avaliação e preparação. A conexão deverá atender à 141, aos veículos governamentais e a outros serviços autorizados, conforme as condições do acordo. Nenhuma estrada concluída é apresentada no capítulo.
+- A proposta arquitetônica inspirada em instalações militares da Segunda Guerra Mundial começa a ser discutida pela imprensa. O antigo IAA Black Site continua identificado como instalação moderna; a referência histórica diz respeito ao conceito arquitetônico futuro, não à origem do complexo.
+- Jason e Lucia veem entrevistas com moradores e comerciantes que apresentam reações variadas: expectativa de oportunidades, curiosidade, preocupação com circulação, acesso público, impacto ambiental e fiscalização governamental. Eles não tratam essas opiniões como consenso de toda a população.
+- As reportagens deixam claro que Grassrivers ainda está incompleta: estruturas subterrâneas continuam sob avaliação, a pista de pouso não está pronta, os sistemas antiaéreos não estão operacionais e o porto ainda depende de licenças.
+- O Capítulo 32 não revela cronogramas privados, organização logística interna, medidas de segurança ou decisões da 141. Jason e Lucia conhecem somente o que aparece publicamente.
+- Ao final do Capítulo 32, a recuperação terrestre é visível e a preparação da ligação rodoviária está em andamento, mas a base permanece em construção. A área costeira foi incluída condicionalmente no projeto, porém nenhuma obra portuária começou.

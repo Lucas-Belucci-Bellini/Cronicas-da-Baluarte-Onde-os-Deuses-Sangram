@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 403085,
-      "linhas": 6823,
-      "sha256": "137a1d9646e2ebc9d2bb3b4842dfba615bfe63496eb53802c8c9b3a406456655",
+      "bytes": 418057,
+      "linhas": 7089,
+      "sha256": "a8e841e923d9e0e109b16ca8c9d1f11dc67631b0e862b8498bb4e6759a946d4a",
       "partes": [
         {
           "ordem": 0,
@@ -675,13 +675,23 @@
         },
         {
           "ordem": 17,
-          "arquivo": "28-registro-de-continuidade-capitulos-1-a-31.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 31",
+          "arquivo": "29-capitulo-32-o-terreno-comeca-a-mudar.md",
+          "titulo": "Capítulo 32 — O terreno começa a mudar",
           "tipo": "texto",
-          "linha_inicial": 6697,
-          "linhas": 127,
-          "bytes": 30866,
-          "sha256": "4e5108429f6455d2e2efa6446875ac86208b6dcf6e2c405c9d024162da6c0ca7"
+          "linha_inicial": 6696,
+          "linhas": 255,
+          "bytes": 12566,
+          "sha256": "5c60a993dc7c4193c7e87a584bbcdf727c0a2ed371f8530007a0796beb3fdab6"
+        },
+        {
+          "ordem": 18,
+          "arquivo": "30-registro-de-continuidade-capitulos-1-a-32.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 32",
+          "tipo": "texto",
+          "linha_inicial": 6953,
+          "linhas": 137,
+          "bytes": 33271,
+          "sha256": "6d14b28b7e892c329ab183d7cd91186553a6d9a6729ae30f8543f27a7f0516cd"
         }
       ]
     }
