@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 22
+## Registro de continuidade — capítulos 1 a 23
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -46,3 +46,8 @@
 - O Capítulo 22 estabelece que a recuperação de Grassrivers deve considerar a condição física e ambiental do complexo, além das ocupações atuais. Pessoas em situação precária devem ser tratadas separadamente de grupos envolvidos em atividades ilegais; a governadora não autoriza remoção indiscriminada.
 - O Capítulo 22 reforça que, mesmo em uma eventual instalação terrestre da 141, a organização não receberá poderes policiais nem autoridade pública sobre moradores, municípios ou vias de Leonida. O porta-aviões continuará sendo seu quartel-general principal.
 - Ao final do Capítulo 22, ainda não houve consulta respondida, autorização federal, oferta à 141, transferência, cessão, convocação ou acordo. O comandante e a organização continuam sem saber que o governo discute Grassrivers.
+- O Capítulo 23 estabelece que a consulta formal sobre o antigo IAA Black Site foi protocolada às autoridades federais competentes e que houve apenas confirmação de recebimento. Não existe resposta decisória, autorização de uso ou transferência de propriedade.
+- No Capítulo 23, a governadora decide falar publicamente sobre a possibilidade de recuperação de Grassrivers. Ela informa que a 141 está entre as possíveis usuárias futuras, mas deixa explícito que ainda não houve oferta, convocação, autorização de ocupação ou acordo.
+- A coletiva do Capítulo 23 esclarece que o porta-aviões continua sendo o quartel-general principal da 141 e que uma eventual instalação em Grassrivers seria complementar. A organização não receberá poderes policiais nem autoridade pública.
+- O Capítulo 23 reforça que a situação das pessoas que ocupam partes do complexo deverá ser avaliada com responsabilidade, sem remoção indiscriminada e distinguindo pessoas vulneráveis de eventuais atividades criminosas.
+- Ao final do Capítulo 23, a notícia sobre Grassrivers já circula pelos veículos de imprensa de Leonida. A 141 e o comandante ainda não foram convocados, não receberam uma proposta oficial e não sabem de qualquer decisão sobre o destino do complexo.

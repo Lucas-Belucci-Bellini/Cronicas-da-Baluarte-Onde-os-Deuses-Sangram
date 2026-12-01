@@ -509,16 +509,16 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 249625,
-      "linhas": 4430,
-      "sha256": "18b8f4849426f9443f68f944f633d6adc49eaa6ca6289efadd9222f9c3636e25",
+      "bytes": 266002,
+      "linhas": 4668,
+      "sha256": "35541d04a60ecb57f67b8f8388e8ab135a7586980ec35fddc2aefe3140559ab9",
       "partes": [
         {
           "ordem": 0,
           "arquivo": "00-abertura.md",
           "titulo": "Abertura",
           "tipo": "texto",
-          "linha_inicial": 1,
+          "linha_inicial": 2,
           "linhas": 68,
           "bytes": 8384,
           "sha256": "57f4c15d42d5e957d77fa74b9026b161b0de021f16670f9b454bd2c45776771e"
@@ -585,13 +585,23 @@
         },
         {
           "ordem": 7,
-          "arquivo": "10-registro-de-continuidade-capitulos-1-a-22.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 22",
+          "arquivo": "11-capitulo-23-grassrivers-no-noticiario.md",
+          "titulo": "Capítulo 23 — Grassrivers no Noticiário",
           "tipo": "texto",
           "linha_inicial": 4383,
-          "linhas": 48,
-          "bytes": 11746,
-          "sha256": "7561ee04239165c4949cbfc2adb7e080b33e29ef7478fbe9fff4555ded295fd0"
+          "linhas": 233,
+          "bytes": 15086,
+          "sha256": "7d48b8d9ec3520caaad97eac761da6e14c9aa6677803e0a0c0dd9f94038712ca"
+        },
+        {
+          "ordem": 8,
+          "arquivo": "12-registro-de-continuidade-capitulos-1-a-23.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 23",
+          "tipo": "texto",
+          "linha_inicial": 4616,
+          "linhas": 53,
+          "bytes": 13037,
+          "sha256": "c814650c5a511ed7789aec2723e4966593b4476bd30cf444c0444e50a2329de2"
         }
       ]
     }
