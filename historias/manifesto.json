@@ -509,19 +509,19 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 236320,
-      "linhas": 4229,
-      "sha256": "c9a6aa7df6785dab9560cc95a6845f6f44b3b81bcd50f43c40f2bd87b39dcbe1",
+      "bytes": 236324,
+      "linhas": 4230,
+      "sha256": "04c73cd7d1216ad2ed0733e89ff004aca888c026080a266d1c37b585eee0ae11",
       "partes": [
         {
           "ordem": 0,
           "arquivo": "00-abertura.md",
           "titulo": "Abertura",
           "tipo": "texto",
-          "linha_inicial": 2,
+          "linha_inicial": 1,
           "linhas": 68,
           "bytes": 8384,
-          "sha256": "57f4c15d42d5e957d77fa74b9026b161b0de021f16670f9b454bd2c45776771e"
+          "sha256": "2c87e7f1f21b11c9ab287376fc72a26fc12a5f4a3cb38f856c21c241158aec26"
         },
         {
           "ordem": 1,
@@ -531,7 +531,7 @@
           "linha_inicial": 69,
           "linhas": 3134,
           "bytes": 154344,
-          "sha256": "3a48a2865a0314b548208592d23b4649b1ebf5db1f982735949445c79a547363"
+          "sha256": "26d37c4d044ca4abfcbb97592d9494a2450af3f4b4851cc86d7805995d88f3d2"
         },
         {
           "ordem": 2,
@@ -541,7 +541,7 @@
           "linha_inicial": 3203,
           "linhas": 255,
           "bytes": 18589,
-          "sha256": "b087f7804926308971c87e210f6e60fad1fd95ae92c2c62a7b8a2daadced6c3d"
+          "sha256": "0adefe19aeda61551c656463e436c31a30046412299e1513019dda4bf3714a81"
         },
         {
           "ordem": 3,
@@ -551,7 +551,7 @@
           "linha_inicial": 3458,
           "linhas": 288,
           "bytes": 19103,
-          "sha256": "f5c0b9096509a3454afa5ad92e198e5132aa6383e37aa23979250c812a7f7012"
+          "sha256": "59b8bf081be7300edd6bb545d27b142e4f4fe90b0ac9e74d5efce25219aa2687"
         },
         {
           "ordem": 4,
@@ -559,29 +559,29 @@
           "titulo": "Capítulo 20 — Uma Presença que Permanece",
           "tipo": "texto",
           "linha_inicial": 3746,
-          "linhas": 234,
-          "bytes": 13390,
-          "sha256": "87cce34a62e913acb27acf543f53a192bbbe78ef65ae96d5c1f617fc09a932b1"
+          "linhas": 233,
+          "bytes": 13389,
+          "sha256": "b039cd3457231e12538f7b6ee21e2f57d7ecac08ff974c910dca16d131d06222"
         },
         {
           "ordem": 5,
           "arquivo": "07-capitulo-21-cada-um-com-seus-assuntos.md",
           "titulo": "Capítulo 21 — Cada Um com Seus Assuntos",
           "tipo": "texto",
-          "linha_inicial": 3980,
-          "linhas": 207,
-          "bytes": 12169,
-          "sha256": "a040643b724cf10374aca02b532337ecff3dab89c284bd823ac8933e58a0b8d4"
+          "linha_inicial": 3979,
+          "linhas": 209,
+          "bytes": 12174,
+          "sha256": "23574e55725e43425d7ec1d7db6d0326c873f0d41cbc3bfe0ac3b61e3b53e73f"
         },
         {
           "ordem": 6,
           "arquivo": "08-registro-de-continuidade-capitulos-1-a-21.md",
           "titulo": "Registro de continuidade — capítulos 1 a 21",
           "tipo": "texto",
-          "linha_inicial": 4187,
+          "linha_inicial": 4188,
           "linhas": 43,
           "bytes": 10341,
-          "sha256": "6d0faf52744b58bcbe34a3bc9826377548562ac58fe7eff1cd190d09365215cf"
+          "sha256": "c17b7f1e8d81f588e63ab2d8fa880cf960f1d36bfb9e3585ea2e9489035e0600"
         }
       ]
     }
