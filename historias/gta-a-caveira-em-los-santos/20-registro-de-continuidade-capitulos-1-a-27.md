@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 26
+## Registro de continuidade — capítulos 1 a 27
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -74,3 +74,12 @@
 - O plano também prevê uma pista de pouso e instalações para helicópteros, destinadas a aeronaves militares e civis autorizadas. A finalidade é institucional e não um aeroporto comercial aberto ao público; operação e construção dependem de estudos e autorizações de aviação.
 - Os Iron Mules começam a transportar recursos do porta-aviões para Grassrivers, dando início à presença logística terrestre da 141. O porta-aviões permanece como quartel-general principal e permanente.
 - Ao final do Capítulo 26, Grassrivers ainda não foi transformada: a estrada de ligação não foi construída, a pista é apenas uma proposta e as estruturas existentes aguardam avaliação. O projeto tem direção definida, mas sua execução ainda está no início.
+
+- O Capítulo 27 identifica a ausência de um porto como uma limitação importante da logística de Grassrivers: os primeiros transportes dos Iron Mules já chegam à instalação, mas a movimentação futura de materiais e equipamentos ficaria dependente de etapas intermediárias.
+- O comandante propõe estudar a ampliação formal da área destinada à 141 até uma faixa costeira, incluindo um porto militar e logístico e instalações de apoio naval. A intenção é facilitar o recebimento de recursos e permitir que o porta-aviões permaneça muito mais próximo da base.
+- O mapa apresentado no Capítulo 27 mostra litoral, canais naturais e áreas alagadas. A narrativa não presume profundidade, navegabilidade ou viabilidade portuária; a localização e o projeto dependem de estudos técnicos, ambientais e patrimoniais.
+- A ampliação não está autorizada. O acordo vigente continua limitado ao perímetro definido no Capítulo 25. A governadora aceita iniciar avaliações e consultas para uma eventual ampliação, mas não concede terreno costeiro nem autoriza a construção ou utilização de um porto.
+- A eventual área adicional deverá ser delimitada e negociada formalmente, respeitando a titularidade dos terrenos, as autorizações federais aplicáveis, as exigências ambientais e os direitos de acesso público que precisem ser preservados.
+- O conceito arquitetônico definido no Capítulo 26 continua valendo para a base ampliada e para um eventual porto: aparência militar inspirada na Segunda Guerra Mundial, com trincheiras e identidade histórica, mas equipamentos, materiais e capacidade modernos fornecidos pela 141.
+- A proposta portuária não substitui o porta-aviões como quartel-general principal e permanente. O objetivo é aproximar a embarcação de Grassrivers e integrar melhor a estrutura naval à instalação terrestre.
+- Ao final do Capítulo 27, os primeiros recursos continuam chegando e a avaliação inicial do complexo segue em andamento. A estrada de ligação ainda não foi construída, a pista de pouso permanece em fase de planejamento, os sistemas antiaéreos não foram instalados e a ampliação costeira ainda aguarda análise e autorização.
