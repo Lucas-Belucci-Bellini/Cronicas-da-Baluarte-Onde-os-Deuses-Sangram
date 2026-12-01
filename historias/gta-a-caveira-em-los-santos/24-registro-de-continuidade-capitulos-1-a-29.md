@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 28
+## Registro de continuidade — capítulos 1 a 29
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -95,3 +95,14 @@
 - O comandante aceita considerar uma solução portuária que seja compatível com as condições reais da região, mas mantém como objetivo estudar a maior aproximação possível do porta-aviões e obter espaço adicional para o conjunto da base.
 - A governadora informa publicamente que a ampliação costeira continua em análise. O acordo vigente permanece limitado à área original, e qualquer expansão depende da confirmação da titularidade, das avaliações ambientais e das autorizações e instrumentos adicionais.
 - Ao final do Capítulo 28, Grassrivers começa a mudar dentro dos limites já concedidos. A estrada de ligação ainda não foi construída, a pista permanece em planejamento, os sistemas antiaéreos não foram instalados e o porto continua sendo apenas uma proposta.
+
+- O Capítulo 29 registra avanços visíveis na recuperação de Grassrivers dentro do perímetro já autorizado: materiais abandonados são retirados e partes das estruturas externas começam a receber conservação. Os Iron Mules continuam transportando recursos do porta-aviões.
+- As estruturas subterrâneas seguem sob avaliação; as trincheiras ainda não foram construídas e as instalações de aviação e defesa continuam dependendo das próximas etapas e autorizações. Grassrivers não está concluída nem plenamente operacional.
+- Uma nova visita conjunta de representantes ambientais, patrimoniais, jurídicos e da 141 identifica um trecho costeiro que merece estudo aprofundado para uma eventual ampliação. A visita não concede acesso, posse ou autorização de uso da área.
+- O relatório separa a possibilidade de um porto militar e logístico de apoio da possibilidade de receber diretamente o porta-aviões. Um porto de apoio não garante que a costa possa comportar a embarcação; aproximação e eventual atracação exigem avaliação própria.
+- O comandante aceita planejar o projeto em etapas: primeiro avaliar uma instalação portuária de apoio que integre a costa e a base; em separado, continuar os estudos sobre a maior aproximação possível do porta-aviões. O projeto inicial não deve impedir uma possível etapa posterior.
+- A ampliação costeira deverá ser delimitada, preservando áreas ambientais e direitos de acesso público que forem aplicáveis. A área atual de Grassrivers continua regida pelo instrumento anterior; a faixa costeira exige novo procedimento e participação das autoridades responsáveis.
+- O governo prepara uma proposta formal de ampliação e a encaminha às autoridades federais para análise. O documento contempla uma área costeira delimitada, uma instalação portuária de apoio e estudos adicionais sobre a estrutura naval.
+- O envio da proposta não representa concessão, transferência, autorização de ocupação, construção ou operação. Até o final do Capítulo 29, a área costeira ainda não foi destinada à 141 e o porto não foi aprovado nem construído.
+- O porta-aviões continua sendo o quartel-general principal e permanente da 141. A intenção de aproximá-lo de Grassrivers permanece, mas nenhuma decisão de atracação foi tomada.
+- Ao final do Capítulo 29, a recuperação prossegue somente dentro da área terrestre já autorizada. A estrada de ligação ainda não foi construída, a pista de pouso permanece em planejamento, os sistemas antiaéreos não foram instalados e a proposta de ampliação costeira aguarda análise federal.
