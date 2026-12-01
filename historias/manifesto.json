@@ -509,16 +509,16 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 236324,
-      "linhas": 4230,
-      "sha256": "c58626c52ca374dcec5be74e5503637ef0ae84b5e5960051669ba2a978fc98da",
+      "bytes": 249625,
+      "linhas": 4430,
+      "sha256": "18b8f4849426f9443f68f944f633d6adc49eaa6ca6289efadd9222f9c3636e25",
       "partes": [
         {
           "ordem": 0,
           "arquivo": "00-abertura.md",
           "titulo": "Abertura",
           "tipo": "texto",
-          "linha_inicial": 1,
+          "linha_inicial": 2,
           "linhas": 68,
           "bytes": 8384,
           "sha256": "57f4c15d42d5e957d77fa74b9026b161b0de021f16670f9b454bd2c45776771e"
@@ -575,13 +575,23 @@
         },
         {
           "ordem": 6,
-          "arquivo": "08-registro-de-continuidade-capitulos-1-a-21.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 21",
+          "arquivo": "09-capitulo-22-a-area-e-a-autoridade.md",
+          "titulo": "Capítulo 22 — A Área e a Autoridade",
           "tipo": "texto",
           "linha_inicial": 4188,
-          "linhas": 43,
-          "bytes": 10341,
-          "sha256": "6d0faf52744b58bcbe34a3bc9826377548562ac58fe7eff1cd190d09365215cf"
+          "linhas": 195,
+          "bytes": 11896,
+          "sha256": "f2c2d25e8c56d82ed5121eba23e9946ad520248663cfabbdbf31925acbdbe8b2"
+        },
+        {
+          "ordem": 7,
+          "arquivo": "10-registro-de-continuidade-capitulos-1-a-22.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 22",
+          "tipo": "texto",
+          "linha_inicial": 4383,
+          "linhas": 48,
+          "bytes": 11746,
+          "sha256": "7561ee04239165c4949cbfc2adb7e080b33e29ef7478fbe9fff4555ded295fd0"
         }
       ]
     }
