@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 931240,
-      "linhas": 13738,
-      "sha256": "7fe34c0e99fd5713e3f696c6c7836d19333801e2bb25c257bc59bf9312684591",
+      "bytes": 1040994,
+      "linhas": 14526,
+      "sha256": "bdebbf3e8a1bc9c21c9761d6dbe2e9598a8ff2784919bae48e512ba51d71033e",
       "partes": [
         {
           "ordem": 0,
@@ -892,6 +892,26 @@
           "linhas": 359,
           "bytes": 85789,
           "sha256": "ee94f16af60060a64dd60bea8ffc5674cdda0ce841a5fae0deb56228b592a912"
+        },
+        {
+          "ordem": 38,
+          "arquivo": "65-capitulo-50-o-tamanho-da-operacao.md",
+          "titulo": "Capítulo 50 — O tamanho da operação",
+          "tipo": "texto",
+          "linha_inicial": 13739,
+          "linhas": 410,
+          "bytes": 21154,
+          "sha256": "f6f4eefe413b12eea554200971f50c7075ab3f717dcb1ba2a88301fa1e890261"
+        },
+        {
+          "ordem": 39,
+          "arquivo": "66-registro-de-continuidade-capitulos-1-a-50.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 50",
+          "tipo": "texto",
+          "linha_inicial": 14149,
+          "linhas": 372,
+          "bytes": 88588,
+          "sha256": "e255f99603482a80ce6de3cd46915f65d2495338de51af4b80f9f64d96ea55cc"
         }
       ]
     }
