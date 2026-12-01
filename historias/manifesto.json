@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 447936,
-      "linhas": 7587,
-      "sha256": "5dd0ada8470a6e2844c898c9523b16e6e89195289d74f4427ebda36683e9e755",
+      "bytes": 461221,
+      "linhas": 7819,
+      "sha256": "f1cfd278c99927274b31f69ffe6e6437b54582aea712a1bbccef9516a806d1f8",
       "partes": [
         {
           "ordem": 0,
@@ -705,13 +705,23 @@
         },
         {
           "ordem": 20,
-          "arquivo": "34-registro-de-continuidade-capitulos-1-a-34.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 34",
+          "arquivo": "35-capitulo-35-uma-proposta-maior.md",
+          "titulo": "Capítulo 35 — Uma proposta maior",
           "tipo": "texto",
-          "linha_inicial": 7431,
-          "linhas": 157,
-          "bytes": 38183,
-          "sha256": "13352041879dd81a79e424457f61a916d50c73686986082a0ff76340ab0d4abc"
+          "linha_inicial": 7430,
+          "linhas": 221,
+          "bytes": 11259,
+          "sha256": "28b1f8202bb8ab82800af8119f0ccde3f5ad3c699a68caf679c2129554fddd46"
+        },
+        {
+          "ordem": 21,
+          "arquivo": "36-registro-de-continuidade-capitulos-1-a-35.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 35",
+          "tipo": "texto",
+          "linha_inicial": 7653,
+          "linhas": 167,
+          "bytes": 40208,
+          "sha256": "dcf01b2a7490619d43b34803e9005676ad2d8b5b96b38149a5b3947af597dccf"
         }
       ]
     }
