@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 356645,
-      "linhas": 6041,
-      "sha256": "613386732cd4987905639875c0c74567dfd333be2f82aca41e412e05bec6567e",
+      "bytes": 373087,
+      "linhas": 6301,
+      "sha256": "61e5d5a75ae85b63f7297939ad3ce34670adc8b277c1dc7aa304bf5fa827c92a",
       "partes": [
         {
           "ordem": 0,
@@ -645,13 +645,23 @@
         },
         {
           "ordem": 14,
-          "arquivo": "22-registro-de-continuidade-capitulos-1-a-28.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 28",
+          "arquivo": "23-capitulo-29-a-costa-entra-no-mapa.md",
+          "titulo": "Capítulo 29 — A costa entra no mapa",
           "tipo": "texto",
-          "linha_inicial": 5945,
-          "linhas": 97,
-          "bytes": 23810,
-          "sha256": "a49aa4aad5f1aad97bde8d446482a36ceae92ac86b6f40abd657ebc2910f877a"
+          "linha_inicial": 5946,
+          "linhas": 246,
+          "bytes": 13792,
+          "sha256": "6e2eee4a0fa2a5feed2b0b4e0d91b44dd0c3b12681c1072ade1a21412a2e48f6"
+        },
+        {
+          "ordem": 15,
+          "arquivo": "24-registro-de-continuidade-capitulos-1-a-29.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 29",
+          "tipo": "texto",
+          "linha_inicial": 6194,
+          "linhas": 108,
+          "bytes": 26457,
+          "sha256": "31a5f62c951a02ef7a5378f2536b2c11f0c17da3faedb317b7b1aa0471dc6939"
         }
       ]
     }
