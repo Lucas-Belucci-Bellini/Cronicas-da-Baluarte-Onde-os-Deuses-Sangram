@@ -256,3 +256,6 @@ O porta-aviões continuava sendo o quartel-general da 141. O antigo IAA Black Si
 
 **A 141 estava interessada. Agora, a responsabilidade de transformar aquela possibilidade em algo legalmente viável continuava nas mãos das autoridades competentes.**
 
+
+
+---
