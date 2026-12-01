@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 373087,
-      "linhas": 6301,
-      "sha256": "61e5d5a75ae85b63f7297939ad3ce34670adc8b277c1dc7aa304bf5fa827c92a",
+      "bytes": 387884,
+      "linhas": 6545,
+      "sha256": "fc8db4c6299b673739207c4acbf33a0bf7f495dbcdb8755f695e46e8193171b0",
       "partes": [
         {
           "ordem": 0,
@@ -655,13 +655,23 @@
         },
         {
           "ordem": 15,
-          "arquivo": "24-registro-de-continuidade-capitulos-1-a-29.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 29",
+          "arquivo": "25-capitulo-30-a-autorizacao-para-avancar.md",
+          "titulo": "Capítulo 30 — A autorização para avançar",
           "tipo": "texto",
-          "linha_inicial": 6194,
-          "linhas": 108,
-          "bytes": 26457,
-          "sha256": "31a5f62c951a02ef7a5378f2536b2c11f0c17da3faedb317b7b1aa0471dc6939"
+          "linha_inicial": 6192,
+          "linhas": 234,
+          "bytes": 12508,
+          "sha256": "6f4a89a8931500ee0328e3c69d0f467bb6ff082fdbd4b3cc5b494bff4bfb5122"
+        },
+        {
+          "ordem": 16,
+          "arquivo": "26-registro-de-continuidade-capitulos-1-a-30.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 30",
+          "tipo": "texto",
+          "linha_inicial": 6428,
+          "linhas": 118,
+          "bytes": 28746,
+          "sha256": "8e4ab212d4488e44d3e46528db2d466f7dc381b9e1b7cb7078500c9c29485998"
         }
       ]
     }
