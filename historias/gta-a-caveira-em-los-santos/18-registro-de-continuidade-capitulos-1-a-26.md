@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 25
+## Registro de continuidade — capítulos 1 a 26
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -66,3 +66,11 @@
 - O estado continuará coordenando as questões sociais e administrativas que forem de sua competência em relação às ocupações existentes. A 141 não fará remoções indiscriminadas nem substituirá as autoridades públicas no tratamento de atividades ilegais.
 - A 141 aceita as condições e assume responsabilidade pela área delimitada do antigo IAA Black Site. Grassrivers passa a ser formalmente sua instalação terrestre complementar, enquanto o porta-aviões permanece como quartel-general principal e permanente.
 - Ao final do Capítulo 25, o acordo está formalizado, mas a recuperação e a construção da ligação rodoviária ainda não começaram. O próximo estágio será organizar a avaliação e preparar o início dos trabalhos.
+
+- O Capítulo 26 define a identidade de Grassrivers como uma base militar moderna inspirada visual e arquitetonicamente nas instalações da Segunda Guerra Mundial. O antigo IAA Black Site continua reconhecido como uma instalação mais recente; a narrativa não falsifica sua origem histórica.
+- A proposta da 141 preserva elementos históricos que forem efetivamente identificados no complexo e combina a estrutura subterrânea existente com novas construções de aparência histórica, condicionadas à avaliação e à segurança das estruturas.
+- As trincheiras passam a ser uma característica permanente prevista no conceito da base, não apenas decoração cenográfica. Sua concepção e execução permanecem sujeitas aos projetos e aprovações aplicáveis.
+- O plano de Grassrivers inclui sistemas de defesa antiaérea como infraestrutura defensiva da instalação. O Capítulo 26 não define modelos, quantidades, posicionamento ou parâmetros operacionais; a implementação dependerá de equipes habilitadas e das autorizações e coordenação com as autoridades competentes.
+- O plano também prevê uma pista de pouso e instalações para helicópteros, destinadas a aeronaves militares e civis autorizadas. A finalidade é institucional e não um aeroporto comercial aberto ao público; operação e construção dependem de estudos e autorizações de aviação.
+- Os Iron Mules começam a transportar recursos do porta-aviões para Grassrivers, dando início à presença logística terrestre da 141. O porta-aviões permanece como quartel-general principal e permanente.
+- Ao final do Capítulo 26, Grassrivers ainda não foi transformada: a estrada de ligação não foi construída, a pista é apenas uma proposta e as estruturas existentes aguardam avaliação. O projeto tem direção definida, mas sua execução ainda está no início.
