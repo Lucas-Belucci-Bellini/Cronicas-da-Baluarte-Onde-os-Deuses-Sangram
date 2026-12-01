@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 32
+## Registro de continuidade — capítulos 1 a 33
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -135,3 +135,13 @@
 - As reportagens deixam claro que Grassrivers ainda está incompleta: estruturas subterrâneas continuam sob avaliação, a pista de pouso não está pronta, os sistemas antiaéreos não estão operacionais e o porto ainda depende de licenças.
 - O Capítulo 32 não revela cronogramas privados, organização logística interna, medidas de segurança ou decisões da 141. Jason e Lucia conhecem somente o que aparece publicamente.
 - Ao final do Capítulo 32, a recuperação terrestre é visível e a preparação da ligação rodoviária está em andamento, mas a base permanece em construção. A área costeira foi incluída condicionalmente no projeto, porém nenhuma obra portuária começou.
+
+- O Capítulo 33 permanece durante o Capítulo 3 de GTA VI, *Tits Ass Drug Money*, e continua exclusivamente na perspectiva de Jason e Lucia. Eles conhecem os desdobramentos de Grassrivers apenas por notícias, debates públicos, entrevistas e conversas presenciadas; não têm contato com a 141 nem acesso a seus assuntos internos.
+- A cobertura pública começa a discutir os possíveis efeitos econômicos da expansão: demanda por fornecedores, transporte, alimentação, manutenção e serviços. O capítulo não afirma que contratos específicos foram fechados ou que empresas locais já foram selecionadas.
+- Empresários e associações comerciais pedem transparência e oportunidade de participação em eventuais processos. A narrativa não estabelece prioridade automática para empresas locais nem garante que elas receberão contratos.
+- A governadora declara publicamente que os custos e responsabilidades atribuídos à 141 seguem o instrumento complementar e que qualquer participação de recursos públicos deverá observar regras orçamentárias e administrativas aplicáveis. A organização não recebe controle sobre a economia local, serviços públicos ou decisões das comunidades.
+- Moradores e comerciantes apresentam opiniões variadas: expectativa de empregos e atividade econômica, preocupação com benefícios temporários, acesso, participação local e fiscalização. Essas declarações são exemplos de opiniões individuais e não representam consenso de toda a população.
+- A ligação rodoviária continua em avaliação e preparação. O capítulo não apresenta obra concluída nem data de entrega; o acesso deverá respeitar as condições do acordo e atender às necessidades públicas nele previstas.
+- O porto permanece sem licença de construção ou operação e não há contratos de obras portuárias confirmados publicamente. A área costeira está autorizada de forma condicionada para o projeto, mas a execução depende das licenças ambientais, marítimas e administrativas.
+- Jason e Lucia continuam sem conhecer o comandante ou os integrantes da 141. Não recebem convite, contato ou informação privilegiada e não visitam a base; todas as conclusões deles vêm do debate público.
+- Ao final do Capítulo 33, Grassrivers segue em recuperação e planejamento. Sua presença já provoca discussão econômica, política e social em Leonida, mas não há base concluída nem porto em funcionamento.
