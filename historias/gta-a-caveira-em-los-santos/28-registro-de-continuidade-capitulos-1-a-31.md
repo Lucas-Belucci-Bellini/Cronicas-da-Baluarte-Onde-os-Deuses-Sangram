@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 30
+## Registro de continuidade — capítulos 1 a 31
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -116,3 +116,12 @@
 - A recuperação do complexo original prossegue dentro da área previamente autorizada. A área costeira entra no planejamento, mas ainda depende dos procedimentos necessários para execução de obras.
 - A estrada de ligação, a pista de pouso e as estruturas de apoio permanecem em desenvolvimento e sujeitas às aprovações próprias. Os sistemas antiaéreos continuam apenas no planejamento, sem instalação operacional.
 - Ao final do Capítulo 30, a 141 possui autorização administrativa condicionada para incluir uma faixa costeira delimitada no projeto de Grassrivers. A construção e a operação do porto ainda não foram autorizadas.
+
+- O Capítulo 31 retorna exclusivamente à perspectiva de Jason e Lucia durante o Capítulo 3 de GTA VI, *Tits Ass Drug Money*. Eles não participam de reuniões, não recebem contato da 141 e não têm acesso a informações internas; tudo o que sabem chega por reportagens, entrevistas, imagens e documentos públicos.
+- A partir da cobertura pública, Jason e Lucia ficam sabendo que uma autorização federal condicionada permitiu incluir uma faixa costeira delimitada no projeto de Grassrivers e desenvolver a proposta de uma instalação portuária. Eles entendem que isso não significa autorização para construir ou operar o porto.
+- A imprensa esclarece que a autorização é limitada ao perímetro definido, não entrega toda a costa, não altera a soberania de Leonida e não concede poderes de segurança pública à 141.
+- As notícias também distinguem o porto de apoio da possibilidade de atracar o porta-aviões. Jason e Lucia não sabem se a embarcação poderá se aproximar diretamente da instalação; a cobertura pública confirma que isso ainda depende de avaliação própria.
+- Jason interpreta o projeto terrestre e costeiro como indício de que a 141 pretende permanecer em Leonida por bastante tempo. Lucia é mais cautelosa e lembra que um projeto autorizado não equivale a uma instalação pronta ou a uma presença sem limites.
+- Jason e Lucia continuam sem contato com o comandante, com integrantes da 141 ou com a governadora. Não conhecem o funcionamento interno da organização, seu cronograma privado, decisões logísticas ou planos além dos fatos divulgados publicamente.
+- O Capítulo 31 não avança a campanha além do Capítulo 3 de GTA VI, *Tits Ass Drug Money*. A perspectiva permanece restrita ao que Jason e Lucia podem ver, ouvir ou interpretar a partir da cobertura pública.
+- Ao final do Capítulo 31, a faixa costeira está incluída condicionalmente no projeto de Grassrivers, mas o porto não foi construído e continua dependendo das licenças ambientais, marítimas e administrativas. A autorização de área não deve ser confundida com licença de obra.
