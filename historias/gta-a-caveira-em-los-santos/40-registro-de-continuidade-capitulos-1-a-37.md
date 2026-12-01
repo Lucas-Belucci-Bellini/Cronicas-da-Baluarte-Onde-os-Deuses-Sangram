@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 36
+## Registro de continuidade — capítulos 1 a 37
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -177,3 +177,16 @@
 - Ao final do Capítulo 36, a decisão interna é favorável à expansão em princípio, mas ainda não existe instrumento definitivo assinado nem ativação completa da nova zona. A formalização com o governo e a estruturação logística ficam para os capítulos seguintes.
 - O Capítulo 36 não antecipa a operação logística plena, a grande transformação física de Grassrivers ou a transferência de propriedade planejadas para os capítulos 37 e 38.
 - Jason e Lucia não participam deste capítulo e não recebem informação privilegiada. A perspectiva segue restrita ao protagonista e ao alto comando da 141.
+
+- O Capítulo 37 permanece durante o Capítulo 3 de GTA VI e acompanha o protagonista e integrantes da 141. A logística terrestre de Grassrivers passa de preparação para operação integrada.
+- A proposta de expansão apresentada no Capítulo 35 e aceita em princípio no Capítulo 36 é formalizada por instrumento complementar. A nova zona de responsabilidade privada e contratual compreende a área entre a Xero Gas Station, em Capri, e Watson Bay, somada às áreas anteriormente acordadas.
+- A formalização não transfere soberania nem atribuições públicas. A polícia continua responsável pela segurança pública e os órgãos governamentais mantêm suas competências. A 141 responde pelas propriedades, instalações e serviços abrangidos pelas obrigações formalizadas e mantém comunicação com o governo.
+- Veículos, equipamentos, materiais e pessoal de apoio vindos de Los Santos começam a ser incorporados a Grassrivers. A transferência continua, mas o complexo já consegue receber, organizar e manter uma parte substancial da estrutura terrestre.
+- As principais oficinas entram em funcionamento para receber, inspecionar e manter veículos da organização. As áreas de armazenamento e os setores administrativos também passam a operar de forma organizada.
+- A estrutura própria de energia e processamento entra em operação dentro da capacidade prevista para esta etapa, atendendo parte das necessidades internas do complexo. Permanecem acompanhamento, manutenção e ajustes.
+- Pontes e acessos internos passam a integrar a circulação cotidiana entre áreas do complexo. A ligação rodoviária externa segue em etapas próprias e conforme autorizações e compromissos públicos; não é apresentada como concluída.
+- Grassrivers passa a contar com serviços de apoio, alimentação, alojamentos e estruturas administrativas que sustentam a permanência dos integrantes. A instalação continua em expansão e ainda possui obras em andamento.
+- A logística terrestre integrada é considerada operacional ao final do capítulo, embora nem todas as instalações estejam concluídas. O porta-aviões continua sendo o quartel-general permanente da 141; Grassrivers é sua grande instalação terrestre.
+- O Capítulo 37 não concede à 141 propriedade imobiliária adicional. A formalização de responsabilidades e a propriedade do núcleo de Grassrivers são assuntos distintos; eventual reconhecimento de propriedade permanece para o Capítulo 38.
+- A perspectiva permanece no protagonista e nos integrantes da 141. Jason e Lucia não aparecem e não recebem informações internas sobre a expansão.
+- Ao final do Capítulo 37, Grassrivers funciona como um complexo logístico e administrativo permanente em crescimento, começando a adquirir escala de uma pequena cidade militar. O Capítulo 38 poderá tratar do reconhecimento formal da propriedade do núcleo da instalação.

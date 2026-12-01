@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 475108,
-      "linhas": 8033,
-      "sha256": "ba3303c7e37ea172ce36b545a227f50b72645cc0c5bac6a03f67de8a7fe920d9",
+      "bytes": 489363,
+      "linhas": 8270,
+      "sha256": "a99112843a9e91ae90c2d45738ce6e1a116b5f7518dcc51ab75f914d133da2ec",
       "partes": [
         {
           "ordem": 0,
@@ -725,13 +725,23 @@
         },
         {
           "ordem": 22,
-          "arquivo": "38-registro-de-continuidade-capitulos-1-a-36.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 36",
+          "arquivo": "39-capitulo-37-a-maquina-comeca-a-funcionar.md",
+          "titulo": "Capítulo 37 — A máquina começa a funcionar",
           "tipo": "texto",
-          "linha_inicial": 7855,
-          "linhas": 179,
-          "bytes": 42709,
-          "sha256": "950e778df5d9a11d3bb7bd347d72b524f2ce8457c55f63ecd2b861c21ab14b80"
+          "linha_inicial": 7854,
+          "linhas": 223,
+          "bytes": 11330,
+          "sha256": "f853f910a90c019fb1340c8e08f70f4ef3962a1a981977717d1657a4de2add25"
+        },
+        {
+          "ordem": 23,
+          "arquivo": "40-registro-de-continuidade-capitulos-1-a-37.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 37",
+          "tipo": "texto",
+          "linha_inicial": 8079,
+          "linhas": 192,
+          "bytes": 45633,
+          "sha256": "c767d4b9d31dd9f670c039e053db43fa889cbd893cf292a1a2b773987c3cb929"
         }
       ]
     }
