@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 35
+## Registro de continuidade — capítulos 1 a 36
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -165,3 +165,15 @@
 - O protagonista não aceita nem rejeita a proposta durante a reunião. Ele leva os documentos para avaliação do alto comando, considerando custos, capacidade, infraestrutura e responsabilidades.
 - Ao final do Capítulo 35, a nova zona Capri–Watson Bay é apenas uma proposta formal em avaliação. A decisão interna da 141 fica para o Capítulo 36.
 - A narrativa continua durante o Capítulo 3 de GTA VI. A perspectiva do Capítulo 35 é do protagonista e da governadora; Jason e Lucia ainda não participam deste acontecimento.
+
+- O Capítulo 36 permanece durante o Capítulo 3 de GTA VI e acompanha o protagonista e o alto comando da 141 em uma reunião interna sobre a proposta apresentada pela governadora no Capítulo 35.
+- O alto comando avalia a expansão da zona de responsabilidade privada e contratual de Xero Gas Station, em Capri, até Watson Bay, somada às áreas anteriormente acordadas.
+- A 141 aceita a proposta em princípio, mas sua execução permanece condicionada à formalização dos limites, descrição precisa das obrigações, custos e separação clara entre responsabilidades privadas e atribuições públicas.
+- A organização decide avaliar os estabelecimentos com os quais mantém relações comerciais, seus fornecedores, parceiros e propriedades, com o objetivo de evitar envolvimento financeiro ou contratual com lavagem de dinheiro, comércio ilegal, empresas de fachada ou outras atividades criminosas.
+- Essa avaliação é de natureza comercial e contratual. A 141 não recebe poderes de polícia, busca, fiscalização pública ou controle sobre negócios independentes. Suspeitas de atividade criminosa que ultrapassem seus próprios contratos e propriedades serão encaminhadas às autoridades competentes.
+- A 141 decide planejar instalações próprias de apoio em propriedades ou pontos formalmente incluídos no acordo e autorizados. Não existem novos postos em funcionamento neste capítulo, nem uma lista de locais ou procedimentos operacionais definidos.
+- Grassrivers permanece como prioridade estrutural. A expansão não pode comprometer os recursos destinados à conclusão da base e de sua infraestrutura.
+- O protagonista deixa claro que a 141 busca retorno e sustentabilidade econômica; a expansão não é apresentada como ato de caridade. A organização pretende proteger seus investimentos e desenvolver sua presença empresarial em Leonida.
+- Ao final do Capítulo 36, a decisão interna é favorável à expansão em princípio, mas ainda não existe instrumento definitivo assinado nem ativação completa da nova zona. A formalização com o governo e a estruturação logística ficam para os capítulos seguintes.
+- O Capítulo 36 não antecipa a operação logística plena, a grande transformação física de Grassrivers ou a transferência de propriedade planejadas para os capítulos 37 e 38.
+- Jason e Lucia não participam deste capítulo e não recebem informação privilegiada. A perspectiva segue restrita ao protagonista e ao alto comando da 141.
