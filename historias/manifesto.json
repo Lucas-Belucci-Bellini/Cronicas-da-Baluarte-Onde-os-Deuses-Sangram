@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 207990,
-      "linhas": 3778,
-      "sha256": "77e8b650d285d3ef74e325a40440f16ac761a60b0e88fd351b34d9c4132b10db",
+      "bytes": 222869,
+      "linhas": 4016,
+      "sha256": "40fba28a0a5d3cffcb157220838a1ef6c1ef8d6398371160999f136cd8775a9a",
       "partes": [
         {
           "ordem": 0,
@@ -555,13 +555,23 @@
         },
         {
           "ordem": 4,
-          "arquivo": "04-registro-de-continuidade-capitulos-1-a-19.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 19",
+          "arquivo": "05-capitulo-20-uma-presenca-que-permanece.md",
+          "titulo": "Capítulo 20 — Uma Presença que Permanece",
           "tipo": "texto",
           "linha_inicial": 3746,
-          "linhas": 33,
-          "bytes": 7570,
-          "sha256": "1fc97b12acf93c9fc19c402916740d2a9435cb468104a1ca3f2c37ea41102a94"
+          "linhas": 233,
+          "bytes": 13389,
+          "sha256": "d2a7946720e699f943f9c6370acf7ab4d8123a6a68dab87e5d3cd2fa60e83ab1"
+        },
+        {
+          "ordem": 5,
+          "arquivo": "06-registro-de-continuidade-capitulos-1-a-20.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 20",
+          "tipo": "texto",
+          "linha_inicial": 3979,
+          "linhas": 38,
+          "bytes": 9060,
+          "sha256": "37d6dc57c93b7def93999239a5788b74a2bddb8d2a4b64ac1cf94feeb1e971d2"
         }
       ]
     }
