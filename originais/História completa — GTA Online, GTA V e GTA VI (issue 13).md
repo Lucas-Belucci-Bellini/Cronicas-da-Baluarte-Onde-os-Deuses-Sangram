@@ -9427,6 +9427,30 @@ Cal começou a entender.
 
 **Protagonista:** — O projeto é grande porque a distância também é grande. A ideia é conectar nossas estruturas e facilitar a movimentação do patrimônio da 141 entre os dois estados.
 
+Jason voltou a olhar para a extensão dos trilhos.
+
+**Jason:** — Estamos falando de quantas milhas náuticas?
+
+**Protagonista:** — É uma ligação de escala interestadual. A extensão é medida em milhas náuticas porque boa parte do percurso atravessa o ambiente marítimo.
+
+**Lucia:** — Espera. Você está dizendo que essa ferrovia passa por baixo do mar?
+
+**Protagonista:** — Sim. O projeto prevê um corredor ferroviário submerso, instalado próximo ao leito marinho. A intenção é manter a infraestrutura fora da vista na superfície e evitar que apareça como uma linha convencional nos sistemas comuns de acompanhamento.
+
+**Cal:** — Então ninguém vai ver um trem cruzando o oceano?
+
+**Protagonista:** — Não haverá uma ferrovia exposta na superfície. O trajeto foi pensado para ser discreto e dedicado ao transporte privado da organização. Não é uma rota pública, nem uma atração para visitantes.
+
+**Jason:** — E tudo isso para levar carros?
+
+**Protagonista:** — Para transportar nossas propriedades móveis: veículos, máquinas e equipamentos que fazem parte do patrimônio da 141. Não precisamos comprar outra frota em Leonida se podemos integrar o que já temos em Los Santos.
+
+Jason soltou uma risada, ainda impressionado.
+
+**Jason:** — Vocês realmente pensam grande.
+
+**Protagonista:** — Precisamos pensar na escala da organização.
+
 Lester observava a reação dos três.
 
 **Lucia:** — Então vocês estão construindo uma ligação entre as duas cidades para transportar os seus próprios veículos.
@@ -9757,8 +9781,9 @@ E agora tinham recebido uma proposta inesperada.
 - O protagonista explica que a 141 possui negócios, propriedades, empresas, oficinas e uma estrutura logística e que procura retorno financeiro sustentável. A organização não é retratada como instituição filantrópica; oportunidades futuras dependerão de interesse e acordo entre as partes.
 - Durante uma visita interna, Jason, Lucia e Cal observam partes da estrutura de Grassrivers, incluindo áreas administrativas, serviços de apoio, manutenção e veículos transferidos de Los Santos. O porta-aviões continua sendo o quartel-general principal e permanente; Grassrivers é a grande instalação terrestre.
 - O trio chega a um amplo setor ferroviário e Jason pergunta para que serve a linha e por que ela é tão extensa. O protagonista explica que o projeto pretende conectar Los Santos, em San Andreas, com Leonida por ferrovia.
-- O objetivo principal apresentado para a ligação ferroviária é transportar veículos e equipamentos entre as duas regiões. O protagonista chama os veículos da organização de **“propriedades móveis”**, pois os considera parte do patrimônio que a 141 compra, mantém e pode transferir entre suas estruturas.
-- A conexão ferroviária entre Los Santos e Leonida é apresentada como um projeto maior em desenvolvimento; o capítulo não afirma que toda a ligação já esteja concluída ou operando integralmente. A viagem que trouxe o trio do restaurante até Grassrivers percorreu uma parte da infraestrutura privada já conhecida por Lester.
+- O objetivo principal apresentado para a ligação ferroviária é transportar veículos e equipamentos entre as duas regiões. O protagonista chama esses ativos de “propriedades móveis”, pois integram o patrimônio da 141 e podem ser transferidos entre Los Santos e Leonida. O protagonista chama os veículos da organização de **“propriedades móveis”**, pois os considera parte do patrimônio que a 141 compra, mantém e pode transferir entre suas estruturas.
+- A conexão ferroviária entre Los Santos e Leonida é apresentada como um projeto maior em desenvolvimento, com extensão expressa em milhas náuticas. O protagonista explica que o corredor atravessará o ambiente marítimo em uma estrutura submersa próxima ao leito marinho, concebida para permanecer fora da vista da superfície e não aparecer como uma ferrovia convencional nos sistemas comuns de acompanhamento. A narrativa não detalha engenharia, profundidade, materiais, parâmetros de detecção ou métodos técnicos de ocultação. O capítulo não afirma que toda a ligação já esteja concluída ou operando integralmente. A viagem que trouxe o trio do restaurante até Grassrivers percorreu uma parte da infraestrutura privada já conhecida por Lester.
 - O comandante oferece a Jason, Lucia e Cal a possibilidade de conhecer Los Santos e ver parte das propriedades e da estrutura que a 141 mantém lá. É apenas um convite; a visita ainda não acontece no Capítulo 41.
 - Ao final do Capítulo 41, o trio demonstra interesse em conhecer Los Santos. Nenhuma viagem foi iniciada, nenhum golpe foi definido e nenhum acordo comercial foi fechado. O próximo capítulo poderá desenvolver a preparação ou realização dessa visita, conforme a direção do autor.
 - Jason, Lucia e Cal agora conhecem pessoalmente o comandante, mas não integram a 141 e ainda não sabem toda a extensão das propriedades, atividades ou rede de transporte da organização.
+

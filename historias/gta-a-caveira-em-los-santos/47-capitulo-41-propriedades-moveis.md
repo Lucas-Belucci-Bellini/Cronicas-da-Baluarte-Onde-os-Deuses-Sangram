@@ -226,6 +226,30 @@ Cal começou a entender.
 
 **Protagonista:** — O projeto é grande porque a distância também é grande. A ideia é conectar nossas estruturas e facilitar a movimentação do patrimônio da 141 entre os dois estados.
 
+Jason voltou a olhar para a extensão dos trilhos.
+
+**Jason:** — Estamos falando de quantas milhas náuticas?
+
+**Protagonista:** — É uma ligação de escala interestadual. A extensão é medida em milhas náuticas porque boa parte do percurso atravessa o ambiente marítimo.
+
+**Lucia:** — Espera. Você está dizendo que essa ferrovia passa por baixo do mar?
+
+**Protagonista:** — Sim. O projeto prevê um corredor ferroviário submerso, instalado próximo ao leito marinho. A intenção é manter a infraestrutura fora da vista na superfície e evitar que apareça como uma linha convencional nos sistemas comuns de acompanhamento.
+
+**Cal:** — Então ninguém vai ver um trem cruzando o oceano?
+
+**Protagonista:** — Não haverá uma ferrovia exposta na superfície. O trajeto foi pensado para ser discreto e dedicado ao transporte privado da organização. Não é uma rota pública, nem uma atração para visitantes.
+
+**Jason:** — E tudo isso para levar carros?
+
+**Protagonista:** — Para transportar nossas propriedades móveis: veículos, máquinas e equipamentos que fazem parte do patrimônio da 141. Não precisamos comprar outra frota em Leonida se podemos integrar o que já temos em Los Santos.
+
+Jason soltou uma risada, ainda impressionado.
+
+**Jason:** — Vocês realmente pensam grande.
+
+**Protagonista:** — Precisamos pensar na escala da organização.
+
 Lester observava a reação dos três.
 
 **Lucia:** — Então vocês estão construindo uma ligação entre as duas cidades para transportar os seus próprios veículos.
