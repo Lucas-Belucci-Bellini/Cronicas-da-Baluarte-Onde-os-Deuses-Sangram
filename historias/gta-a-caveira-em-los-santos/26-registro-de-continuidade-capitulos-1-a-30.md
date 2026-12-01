@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 29
+## Registro de continuidade — capítulos 1 a 30
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -106,3 +106,13 @@
 - O envio da proposta não representa concessão, transferência, autorização de ocupação, construção ou operação. Até o final do Capítulo 29, a área costeira ainda não foi destinada à 141 e o porto não foi aprovado nem construído.
 - O porta-aviões continua sendo o quartel-general principal e permanente da 141. A intenção de aproximá-lo de Grassrivers permanece, mas nenhuma decisão de atracação foi tomada.
 - Ao final do Capítulo 29, a recuperação prossegue somente dentro da área terrestre já autorizada. A estrada de ligação ainda não foi construída, a pista de pouso permanece em planejamento, os sistemas antiaéreos não foram instalados e a proposta de ampliação costeira aguarda análise federal.
+
+- O Capítulo 30 registra a conclusão favorável, mas condicionada, da análise federal sobre a ampliação costeira de Grassrivers. Um instrumento complementar autoriza a inclusão de uma área costeira delimitada no perímetro de responsabilidade da 141 e permite desenvolver formalmente o projeto portuário.
+- A autorização complementar não transfere soberania, não cria território independente e não concede poderes públicos à 141. A destinação administrativa fica restrita à área delimitada e à finalidade aprovada; setores ambientais protegidos e áreas públicas fora do perímetro permanecem sujeitos às regras aplicáveis.
+- A incorporação da faixa costeira não equivale a uma licença de construção. O porto ainda depende de licenças ambientais, autorizações marítimas e aprovações administrativas específicas. Nenhuma obra portuária começa no Capítulo 30.
+- A 141 assume os custos e as responsabilidades estabelecidos no instrumento complementar. O projeto atualizado deverá integrar a área terrestre e costeira como uma única instalação, preservando a identidade militar inspirada na Segunda Guerra Mundial, com materiais e equipamentos modernos.
+- O porto será uma instalação militar e logística de apoio. Sua existência não garante que o cais possa receber diretamente o porta-aviões. A eventual aproximação da embarcação será avaliada separadamente, de acordo com as condições marítimas e autorizações necessárias.
+- O porta-aviões continua sendo o quartel-general principal e permanente da 141. Grassrivers é sua extensão terrestre e costeira, não um substituto.
+- A recuperação do complexo original prossegue dentro da área previamente autorizada. A área costeira entra no planejamento, mas ainda depende dos procedimentos necessários para execução de obras.
+- A estrada de ligação, a pista de pouso e as estruturas de apoio permanecem em desenvolvimento e sujeitas às aprovações próprias. Os sistemas antiaéreos continuam apenas no planejamento, sem instalação operacional.
+- Ao final do Capítulo 30, a 141 possui autorização administrativa condicionada para incluir uma faixa costeira delimitada no projeto de Grassrivers. A construção e a operação do porto ainda não foram autorizadas.
