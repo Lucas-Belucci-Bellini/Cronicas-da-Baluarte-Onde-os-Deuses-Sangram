@@ -3976,7 +3976,6 @@ A parte aérea estava retornando ao porta-aviões. A presença terrestre permane
 **Leonida não estava se despedindo da 141. Estava começando a conviver com ela.**
 
 ---
-
 # Capítulo 21 — Cada Um com Seus Assuntos
 
 **Universo:** GTA VI — Leonida.  
@@ -4184,6 +4183,8 @@ Agora, pela primeira vez, o governo começava a discutir algo diferente:
 **Onde aquela organização poderia estabelecer sua presença em terra — sem deixar de responder às leis e instituições do estado.**
 
 
+
+---
 ## Registro de continuidade — capítulos 1 a 21
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
