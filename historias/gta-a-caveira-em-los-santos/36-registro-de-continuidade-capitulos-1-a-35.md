@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 34
+## Registro de continuidade — capítulos 1 a 35
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -155,3 +155,13 @@
 - A recuperação terrestre de Grassrivers continua visível. A ligação rodoviária segue em avaliação e preparação, sem obra concluída. A parte costeira permanece em fase de discussão e avaliação, sem construção do porto.
 - Jason e Lucia continuam sem visitar Grassrivers, ver o porta-aviões de perto, conhecer o comandante ou estabelecer contato com a 141. Suas conclusões ficam limitadas ao que é divulgado publicamente.
 - Ao final do Capítulo 34, Grassrivers permanece em desenvolvimento gradual: a terra está em recuperação, a estrada ainda precisa ser construída e a costa aguarda decisões e licenças. A cronologia continua no Capítulo 3 de GTA VI.
+
+- O Capítulo 35 marca o início do arco de expansão da 141. A governadora visita Grassrivers e percebe a escala crescente da infraestrutura, inclusive o início de obras em estruturas subterrâneas; ela nota a construção, mas não exige detalhes nem transforma esse assunto no motivo da visita.
+- A governadora reconhece a organização demonstrada pela 141 na execução das responsabilidades anteriores, na recuperação do complexo e no desenvolvimento da área costeira. Ela não afirma que todos os problemas foram eliminados.
+- A governadora apresenta uma proposta, ainda não aceita, para ampliar a zona de responsabilidade da 141. A nova referência geográfica vai da Xero Gas Station, em Capri, até Watson Bay, somando-se às áreas já acordadas.
+- A proposta contempla responsabilidades privadas e contratuais delimitadas, como acompanhamento da área, proteção das instalações e atividades sob responsabilidade da organização, conservação dos espaços incluídos e comunicação com os órgãos públicos diante de problemas.
+- A proposta não transfere soberania nem concede autoridade policial, poder de fiscalização pública ou controle geral sobre moradores e estabelecimentos. Polícia, órgãos de fiscalização e governo mantêm suas atribuições.
+- A governadora espera relatórios, limites transparentes, definição de custos e condições formalizadas. Ela não anuncia uma concessão concluída nem apresenta a expansão como decisão já tomada.
+- O protagonista não aceita nem rejeita a proposta durante a reunião. Ele leva os documentos para avaliação do alto comando, considerando custos, capacidade, infraestrutura e responsabilidades.
+- Ao final do Capítulo 35, a nova zona Capri–Watson Bay é apenas uma proposta formal em avaliação. A decisão interna da 141 fica para o Capítulo 36.
+- A narrativa continua durante o Capítulo 3 de GTA VI. A perspectiva do Capítulo 35 é do protagonista e da governadora; Jason e Lucia ainda não participam deste acontecimento.
