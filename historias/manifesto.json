@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 560237,
-      "linhas": 9764,
-      "sha256": "303c3dc7235de20745d03dcc11ff2b423a9c04af557160fba5e3cd7a930842e2",
+      "bytes": 562213,
+      "linhas": 9789,
+      "sha256": "0b8cc4b92a62190b91c0e89d0d432e963077297bbeebf8928cbd0a0b56ebe0fb",
       "partes": [
         {
           "ordem": 0,
@@ -769,9 +769,9 @@
           "titulo": "Capítulo 41 — Propriedades móveis",
           "tipo": "texto",
           "linha_inicial": 9202,
-          "linhas": 317,
-          "bytes": 12125,
-          "sha256": "d6922a2b490434fb852c5beccb825ad97ca3267e7d784e9fe499d6a3de936ffc"
+          "linhas": 341,
+          "bytes": 13511,
+          "sha256": "59852eb5f36fffe106af96ed0d85c04dd68940787387e3f383d42a5b453a509b"
         },
         {
           "ordem": 27,
@@ -780,8 +780,8 @@
           "tipo": "texto",
           "linha_inicial": 9520,
           "linhas": 246,
-          "bytes": 59996,
-          "sha256": "16e17193d561a4ea37a42d98a2cfa362d13dcf67c4cd68ac11dd177eee91efa4"
+          "bytes": 60585,
+          "sha256": "77eca4edf0c6c3805bb5a5dda4d59a4f4311e1d7ad198ffd1cc5dbdc7e902a77"
         }
       ]
     }
