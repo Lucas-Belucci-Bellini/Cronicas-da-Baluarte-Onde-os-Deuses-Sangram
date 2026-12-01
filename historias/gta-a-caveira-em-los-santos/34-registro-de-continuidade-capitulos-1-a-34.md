@@ -1,4 +1,4 @@
-## Registro de continuidade — capítulos 1 a 33
+## Registro de continuidade — capítulos 1 a 34
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -145,3 +145,13 @@
 - O porto permanece sem licença de construção ou operação e não há contratos de obras portuárias confirmados publicamente. A área costeira está autorizada de forma condicionada para o projeto, mas a execução depende das licenças ambientais, marítimas e administrativas.
 - Jason e Lucia continuam sem conhecer o comandante ou os integrantes da 141. Não recebem convite, contato ou informação privilegiada e não visitam a base; todas as conclusões deles vêm do debate público.
 - Ao final do Capítulo 33, Grassrivers segue em recuperação e planejamento. Sua presença já provoca discussão econômica, política e social em Leonida, mas não há base concluída nem porto em funcionamento.
+
+- O Capítulo 34 permanece durante o Capítulo 3 de GTA VI, *Tits Ass Drug Money*, e continua exclusivamente na perspectiva de Jason e Lucia. Tudo o que sabem sobre a 141 vem de notícias, entrevistas, debates e conversas públicas; não têm contato com integrantes da organização nem acesso a decisões internas.
+- O foco público desloca-se para a expansão costeira de Grassrivers. A faixa costeira permanece incluída de forma condicionada no projeto, mas isso não equivale a uma licença de construção portuária.
+- Não há autorização confirmada para iniciar obras do porto, projeto definitivo divulgado, contratos de construção confirmados ou cronograma público de execução. As avaliações e licenças ambientais, marítimas e administrativas continuam pendentes.
+- A capacidade e a finalidade específicas do futuro porto ainda não estão definidas publicamente. Não existe confirmação de que a estrutura poderá receber o porta-aviões da 141. Apoio logístico e capacidade para atender uma embarcação daquele porte são questões distintas.
+- Reportagens e debates apresentam preocupações variadas de pescadores, moradores, comerciantes, especialistas e representantes políticos sobre atividades existentes, áreas naturais, circulação da água, acesso público, fiscalização, transparência e responsabilidades. Essas falas são perspectivas individuais, não consenso comunitário.
+- A governadora afirma publicamente que a inclusão da costa não elimina exigências ambientais, marítimas ou administrativas e que nenhuma obra portuária pode começar apenas com base no instrumento de expansão. Ela não promete antecipadamente uso público, capacidade ou configuração de uma instalação ainda não projetada e licenciada.
+- A recuperação terrestre de Grassrivers continua visível. A ligação rodoviária segue em avaliação e preparação, sem obra concluída. A parte costeira permanece em fase de discussão e avaliação, sem construção do porto.
+- Jason e Lucia continuam sem visitar Grassrivers, ver o porta-aviões de perto, conhecer o comandante ou estabelecer contato com a 141. Suas conclusões ficam limitadas ao que é divulgado publicamente.
+- Ao final do Capítulo 34, Grassrivers permanece em desenvolvimento gradual: a terra está em recuperação, a estrada ainda precisa ser construída e a costa aguarda decisões e licenças. A cronologia continua no Capítulo 3 de GTA VI.
