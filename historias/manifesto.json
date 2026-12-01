@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 418057,
-      "linhas": 7089,
-      "sha256": "a8e841e923d9e0e109b16ca8c9d1f11dc67631b0e862b8498bb4e6759a946d4a",
+      "bytes": 432616,
+      "linhas": 7335,
+      "sha256": "ddf5585856937532c2d630b2ce84950e9d9d39e5a01b35ff6192296a348d29d2",
       "partes": [
         {
           "ordem": 0,
@@ -684,14 +684,24 @@
           "sha256": "5c60a993dc7c4193c7e87a584bbcdf727c0a2ed371f8530007a0796beb3fdab6"
         },
         {
-          "ordem": 18,
-          "arquivo": "30-registro-de-continuidade-capitulos-1-a-32.md",
-          "titulo": "Registro de continuidade — capítulos 1 a 32",
+          "ordem": 19,
+          "arquivo": "31-capitulo-33-quando-a-mudanca-chega-a-cidade.md",
+          "titulo": "Capítulo 33 — Quando a mudança chega à cidade",
           "tipo": "texto",
-          "linha_inicial": 6953,
-          "linhas": 137,
-          "bytes": 33271,
-          "sha256": "6d14b28b7e892c329ab183d7cd91186553a6d9a6729ae30f8543f27a7f0516cd"
+          "linha_inicial": 6952,
+          "linhas": 235,
+          "bytes": 12095,
+          "sha256": "7950d963e7f4565539567988ffe789b28f6665e402a5118602ac25d1890bf963"
+        },
+        {
+          "ordem": 20,
+          "arquivo": "32-registro-de-continuidade-capitulos-1-a-33.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 33",
+          "tipo": "texto",
+          "linha_inicial": 7189,
+          "linhas": 147,
+          "bytes": 35734,
+          "sha256": "000a18d37866e935a049b0d9fd2332b0331f770373c48d573d4ba3ac5138f056"
         }
       ]
     }
