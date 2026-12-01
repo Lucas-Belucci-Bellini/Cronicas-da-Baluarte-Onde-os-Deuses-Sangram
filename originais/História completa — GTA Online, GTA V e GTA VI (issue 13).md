@@ -63,8 +63,9 @@ A história é independente de Crônicas da Baluarte e de outros universos ficci
 16. **A chegada da caveira** — a identidade da 141 torna-se pública, a governadora é pressionada a responder e Jason e Lucia descobrem o nome da organização.
 17. **O peso de esperar** — a governadora enfrenta novas cobranças, Jason e Lucia discutem a chegada da 141, Niko conversa diretamente com o comandante e a organização continua sua adaptação sem iniciar golpes.
 18. **Quando a Espera Termina** — os dezesseis grupos encerram a adaptação inicial, Niko encontra uma oportunidade comercial concreta e a 141 aceita conversar oficialmente com a governadora.
+19. **A Reunião e o Comboio** — o comandante encontra a governadora pessoalmente, enquanto a 141 organiza sua proteção e apresenta ao governo a escala da sua estrutura.
 
-A quantidade total de capítulos e arcos permanece em aberto. Os capítulos 1 a 18 acompanham a 141 desde sua formação pública em Los Santos até a chegada do porta-aviões a Leonida, o encerramento da adaptação inicial e o início do diálogo formal com o governo local. A embarcação permanece como quartel-general principal da organização, acompanhada pela frota de apoio; propriedades e negócios adquiridos no estado serão extensões de sua presença, não substitutos da base. O protagonista, Lester e dois integrantes da unidade chegaram antes por avião, enquanto a travessia do porta-aviões e da frota de apoio durou uma semana.
+A quantidade total de capítulos e arcos permanece em aberto. Os capítulos 1 a 19 acompanham a 141 desde sua formação pública em Los Santos até a chegada do porta-aviões a Leonida, o encerramento da adaptação inicial e a primeira reunião oficial entre o comandante e a governadora do estado. A embarcação permanece como quartel-general principal da organização, acompanhada pela frota de apoio; propriedades e negócios adquiridos no estado serão extensões de sua presença, não substitutos da base. O protagonista, Lester e dois integrantes da unidade chegaram antes por avião, enquanto a travessia do porta-aviões e da frota de apoio durou uma semana.
 # Capítulo 1 — A cidade reconhece o símbolo
 
 **Universo:** GTA Online.  
@@ -3452,7 +3453,297 @@ Os três deixaram a sala. A 141 continuava no começo de sua história em Leonid
 A espera tinha terminado. A nova etapa estava começando.
 
 ---
-## Registro de continuidade — capítulos 1 a 18
+
+
+# Capítulo 19 — A Reunião e o Comboio
+
+**Universo:** GTA VI — Leonida.  
+**Período:** após o encerramento da adaptação inicial da 141 em Leonida.  
+**Perspectiva:** comandante da 141 Task Force OPS, governadora de Leonida, chefe de polícia local, Lester, Jason e Lucia.
+
+---
+
+## 1. A resposta do comandante
+
+A solicitação oficial da governadora chegou ao porta-aviões no fim do dia. O comandante já havia confirmado que aceitaria a reunião, mas agora havia uma data, um local e uma lista de assuntos que o governo pretendia discutir.
+
+A reunião seria no centro administrativo de Leonida. O convite pedia a presença do responsável pela 141, acompanhado apenas pelas pessoas necessárias para representá-lo. A governadora queria uma conversa direta, sem transformar o encontro em uma coletiva improvisada.
+
+Lester leu o documento duas vezes.
+
+**Lester:** — Então chegou a hora de descobrir se a governadora é tão paciente pessoalmente quanto parece na televisão.
+
+**Protagonista:** — Ela está tentando administrar um problema que não pediu. Um porta-aviões e uma frota inteira aparecem no estado, e todo mundo espera que ela tenha uma resposta no mesmo dia.
+
+**Lester:** — E você vai pessoalmente.
+
+**Protagonista:** — Claro. Eu comando a 141. Não vou mandar alguém falar em meu lugar quando o governo quer saber quem responde pela organização.
+
+Um dos integrantes que acompanhavam o comandante desde a chegada observou a agenda.
+
+**Integrante 1 da 141 — ex-forças especiais:** — A equipe do governo confirmou que haverá segurança local no edifício.
+
+**Protagonista:** — Ótimo. Mas não vamos entregar toda a responsabilidade pela segurança do comandante a outra instituição.
+
+Lester levantou os olhos.
+
+**Lester:** — Você acha que a governadora não consegue proteger uma reunião dentro da própria sede?
+
+**Protagonista:** — Não é uma acusação contra ela. É responsabilidade nossa. O governo cuida do governo, e a 141 responde pelos seus integrantes. Não vou aparecer em uma reunião oficial e fingir que nossa própria segurança deixou de ser assunto nosso.
+
+O comandante pediu uma avaliação geral da viagem. A diferença entre o aeroporto e o centro administrativo precisava ser considerada, e ele não queria que o deslocamento dependesse apenas de uma única estrutura de proteção. A proposta da 141 seria estabelecer um raio de coordenação de 25 quilômetros em torno da reunião, suficiente para que as equipes envolvidas soubessem que havia uma agenda oficial em andamento e pudessem tratar de qualquer ocorrência sem improviso.
+
+Não seria uma área de exclusão, uma reivindicação territorial ou uma autorização para controlar ruas e moradores. O raio serviria como limite administrativo de coordenação daquela visita. A 141 não pretendia transformar parte de Leonida em território próprio.
+
+**Protagonista:** — Quero quatro esquadras das Strike Forces disponíveis para essa missão. A força principal vai desembarcar em uma área costeira previamente definida, longe do centro da reunião. O comboio de deslocamento vai buscar o comandante no aeroporto, e o apoio ficará fora do espaço civil da cerimônia.
+
+**Integrante 2 da 141 — ex-forças especiais:** — E a governadora?
+
+**Protagonista:** — Vai saber o que estamos levando e por quê. Não quero que veja uma movimentação dessas pela janela e pense que escondemos alguma coisa.
+
+## 2. A composição da missão
+
+O responsável pela frota apresentou a relação de veículos confirmados. A primeira coluna seria dedicada ao deslocamento e à recepção do comandante. O objetivo era levar o representante da 141 até a reunião sem transformar o centro administrativo em uma exposição de veículos pesados.
+
+A relação da coluna de transporte ficou assim:
+
+- **4 Mammoth Patriot Mil-Spec**
+- **12 Bravado Gauntlet Interceptor**
+- **2 Declasse Vigero ZX**
+- **2 Bravado Gauntlet Hellfire**
+- **2 Vapid Dominator GT**
+- **1 Överflöd Entity MT**, reservado ao comandante
+- **4 Pegassi Ignus Armado**, incluídos como escolta armada da coluna
+
+Os quatro Ignus Armado foram identificados separadamente dos veículos de deslocamento. O Entity MT seria o carro do protagonista; não haveria troca de veículo ou substituição de motorista durante a apresentação pública do comandante.
+
+**Responsável pela frota:** — A coluna de recepção está confirmada. O Entity MT será o veículo do comandante, e os quatro Ignus Armado aparecem no manifesto como escolta. O restante é composto pelos modelos de transporte e deslocamento que o senhor solicitou.
+
+**Protagonista:** — Certo. Quero que a chegada seja organizada, não uma demonstração para assustar quem estiver passando.
+
+O apoio terrestre pesado teria sua própria relação:
+
+- **2 TM-02 Khanjali**
+- **8 HVY Nightshark**, com integrantes da 141
+- **4 HVY Menacer**
+- **6 HVY Barrage**
+- **6 Chernobog**
+
+A parte aérea reuniria:
+
+- **6 FH-1 Hunter**
+- **1 Avenger**, responsável pelo transporte aéreo do comandante até o aeroporto
+- **8 Mammoth F-160 Raiju**
+- **6 B-11 Strikeforce**
+- **1 Titan 250 D**
+
+As quatro esquadras das Strike Forces integrariam a missão de proteção da 141. A relação de veículos e aeronaves seria tratada como inventário de apoio da visita, não como autorização para controlar o espaço público de Leonida.
+
+O responsável pela frota encerrou a apresentação.
+
+**Responsável pela frota:** — Tudo confirmado. A força principal será recebida na área costeira designada, e o comboio leve ficará responsável pelo deslocamento do comandante entre o aeroporto e a reunião.
+
+**Lester:** — Você percebe que, para uma reunião em que todos querem conversar, estamos levando uma quantidade considerável de gente e máquinas?
+
+**Protagonista:** — Percebo. Por isso mesmo a governadora vai receber a relação antes. Não estou tentando esconder o tamanho da 141.
+
+**Lester:** — Pelo menos ninguém vai confundir a chegada com uma visita de cortesia.
+
+**Protagonista:** — É uma reunião oficial. Vamos tratá-la como tal.
+
+## 3. A chegada a Leonida
+
+Na manhã marcada, o porta-aviões confirmou que a missão havia começado. O Avenger transportava o comandante até o aeroporto, enquanto Lester permanecia com ele durante a viagem.
+
+A força principal da 141 desembarcou na área costeira previamente combinada. Os veículos pesados e as aeronaves de apoio permaneceriam reunidos fora do centro administrativo, sem ocupar as ruas destinadas à rotina dos moradores. As quatro esquadras das Strike Forces estavam oficialmente designadas para a proteção da delegação.
+
+O movimento não passou despercebido. Imagens do desembarque começaram a circular entre jornalistas e moradores. O tamanho da estrutura era impossível de esconder, mas a 141 havia informado ao governo o caráter da movimentação e o objetivo da visita.
+
+No aeroporto, o Avenger pousou e o comandante desembarcou acompanhado por Lester. O comboio de recepção já estava preparado para levá-lo ao centro administrativo.
+
+O Överflöd Entity MT estava reservado para o protagonista. Os demais veículos da coluna formavam uma chegada que chamava atenção, mas a presença dos quatro Ignus Armado deixava claro que a 141 não havia enviado apenas automóveis de passeio.
+
+Lester olhou para a movimentação ao redor.
+
+**Lester:** — Você queria que soubessem que chegamos. Acho que conseguiu.
+
+**Protagonista:** — Não viemos escondidos. Mas também não precisamos transformar cada esquina em um palco.
+
+A viagem até o centro administrativo ocorreu sem incidentes. A segurança do governo permaneceu responsável pelo edifício e pela recepção institucional, enquanto a 141 mantinha sua própria delegação sob responsabilidade da organização.
+
+O raio de 25 quilômetros funcionou como área de coordenação da visita, não como uma faixa isolada da cidade. Não houve bloqueio geral de vias, controle de moradores ou tentativa de impor autoridade da 141 sobre a região.
+
+## 4. A governadora recebe o comandante
+
+A governadora aguardava em uma sala de reuniões. Ao lado dela estavam o chefe de polícia de Leonida e duas assessoras. Quando o comandante entrou, a conversa paralela terminou.
+
+**Governadora de Leonida:** — Comandante. Finalmente podemos conversar sem depender de uma reportagem.
+
+**Protagonista:** — Governadora. Agradeço por nos receber.
+
+Lester cumprimentou os presentes e se sentou ao lado do comandante. A governadora indicou as cadeiras.
+
+**Governadora de Leonida:** — Antes de começarmos, quero falar sobre a chegada de hoje. Fui informada de que a 141 mobilizou quatro esquadras das Strike Forces e uma estrutura considerável de veículos e aeronaves.
+
+**Protagonista:** — Sim. Eu decidi comparecer pessoalmente e não vou deixar a segurança da minha equipe inteiramente nas mãos de outra instituição. Isso não significa que eu desconfie da sua equipe.
+
+**Governadora de Leonida:** — A questão não é apenas confiança. Uma mobilização desse tamanho pode ser interpretada como uma demonstração de força contra o próprio governo.
+
+**Protagonista:** — Entendo a preocupação. Por isso enviamos a relação antes da reunião. O raio de 25 quilômetros é uma área de coordenação da visita, não uma zona de exclusão. Não estamos reivindicando controle sobre ruas, bairros ou propriedades. A força principal permanece em uma área de apoio fora do centro administrativo.
+
+O chefe de polícia de Leonida observou o comandante por alguns segundos antes de falar.
+
+**Chefe de polícia de Leonida:** — E como pretende evitar que essa estrutura interfira na rotina da população?
+
+**Protagonista:** — Mantendo a missão limitada à visita. A 141 protege sua própria delegação e seus integrantes. O governo mantém a responsabilidade pela sede e pelos serviços públicos. Não vamos transformar a passagem do comandante em uma justificativa para controlar quem vive aqui.
+
+**Governadora de Leonida:** — Essa distinção é importante. Leonida não pode ter uma força privada criando regras próprias para o espaço público.
+
+**Protagonista:** — Concordo. A presença da 141 não substitui as instituições locais.
+
+A governadora abriu a pasta com as perguntas preparadas.
+
+**Governadora de Leonida:** — Então vamos ao que realmente interessa. O que a 141 pretende fazer em Leonida?
+
+**Protagonista:** — Estabelecer nossa base, desenvolver atividades próprias e avaliar oportunidades comerciais. O porta-aviões continuará sendo nosso quartel-general principal. Não estamos procurando substituir essa estrutura por uma propriedade em terra, nem reivindicar o estado inteiro.
+
+**Governadora de Leonida:** — E as atividades da organização? Estamos falando de uma força que se apresenta como Task Force, utiliza equipamentos militares e chegou com um porta-aviões. A população quer saber se isso representa uma ameaça.
+
+**Protagonista:** — Não vou pedir que a população confie em nós apenas porque eu disse que somos confiáveis. A confiança precisa ser construída. Posso afirmar que a 141 pretende manter um canal de comunicação com as autoridades e que não está aqui para tomar o lugar do governo.
+
+**Chefe de polícia de Leonida:** — A polícia também precisa saber com quem falar quando houver uma questão envolvendo integrantes da organização.
+
+**Protagonista:** — O comandante da unidade será o responsável pela comunicação institucional. Podemos indicar um canal oficial para que as solicitações não dependam de contatos pessoais ou de mensagens pela imprensa.
+
+**Governadora de Leonida:** — Isso já seria um começo.
+
+## 5. Uma conversa que não resolve tudo
+
+A reunião avançou por mais algum tempo. A governadora perguntou sobre a duração da permanência da 141, os negócios que pretendia desenvolver e a relação entre o porta-aviões e as futuras propriedades em terra.
+
+O comandante repetiu que a embarcação era a base permanente da organização. Qualquer propriedade adquirida seria uma extensão de suas atividades, não uma substituição do quartel-general ou uma declaração de domínio sobre Leonida.
+
+A governadora também deixou claro que a 141 não receberia autoridade pública por causa de seu tamanho ou de sua estrutura. A organização poderia manter sua segurança e administrar suas instalações, mas isso não a colocaria acima das leis locais.
+
+**Governadora de Leonida:** — Não estou pedindo que a 141 deixe de existir ou que desmonte sua estrutura. Estou dizendo que a presença de vocês tem consequências para o estado, e meu governo precisa poder conversar com quem toma as decisões.
+
+**Protagonista:** — E eu estou dizendo que não pretendo fugir dessa responsabilidade. Foi por isso que vim pessoalmente.
+
+Lester, que havia passado boa parte da reunião ouvindo, decidiu entrar na conversa.
+
+**Lester:** — Talvez ajude separar duas coisas. A 141 tem uma estrutura própria, e o governo tem suas responsabilidades. Uma não precisa fingir que a outra não existe. O problema começa quando alguém tenta resolver tudo por meio de manchetes.
+
+A governadora olhou para Lester.
+
+**Governadora de Leonida:** — E o senhor representa a organização?
+
+**Lester:** — Não. Acompanho o comandante e posso ajudar em algumas conversas, mas não sou integrante formal da 141. A responsabilidade pela organização é dele.
+
+**Protagonista:** — Isso mesmo. Qualquer compromisso oficial será assumido por mim ou por alguém que eu indicar formalmente.
+
+A governadora fechou a pasta.
+
+**Governadora de Leonida:** — Não sairemos daqui com todas as respostas. Mas agora temos um contato direto e sabemos quem procuraremos quando surgir uma questão institucional.
+
+**Protagonista:** — É um começo razoável.
+
+O chefe de polícia de Leonida levantou a mão discretamente.
+
+**Chefe de polícia de Leonida:** — Também gostaria de registrar que esta é nossa primeira conversa direta. Minha equipe não pretende tratar a presença da 141 como prova automática de crime, mas precisamos manter uma comunicação clara.
+
+**Protagonista:** — Não espero tratamento especial. Só espero que a organização seja avaliada pelo que fizer, não pelo tamanho do navio.
+
+O chefe assentiu. A primeira conversa pessoal entre ele e o comandante havia ocorrido sem confronto. Não significava confiança plena, mas encerrava a fase em que ambos conheciam o outro apenas por relatórios.
+
+## 6. O que a cidade viu
+
+Quando a reunião terminou, a imprensa já tinha imagens do comboio e da movimentação na área costeira. A maioria das emissoras não conhecia os detalhes da conversa, mas todas sabiam que a governadora havia recebido pessoalmente o comandante da 141.
+
+Em Vice City, Jason assistiu à reportagem enquanto Lucia observava as imagens dos veículos.
+
+**Jason:** — Isso é o comboio de uma reunião?
+
+**Lucia:** — Pelo visto, para eles é.
+
+**Jason:** — Tem mais carro aí do que em muito encontro de gente rica.
+
+**Lucia:** — E chegaram com um porta-aviões. Acho que a palavra discreto não está no vocabulário deles.
+
+Jason prestou atenção à imagem do Entity MT.
+
+**Jason:** — Então aquele é o comandante?
+
+**Lucia:** — Não sabemos. A reportagem mostrou o carro, não quem estava dentro.
+
+**Jason:** — A governadora conseguiu o que queria?
+
+**Lucia:** — Conseguiu falar com ele. Isso não significa que resolveu o problema.
+
+**Jason:** — Pelo menos agora ela sabe quem vai atender quando ligar.
+
+Lucia olhou para a tela mais uma vez.
+
+**Lucia:** — E agora nós sabemos que a 141 não pretende ficar só assistindo às notícias.
+
+Jason desligou a televisão.
+
+**Jason:** — Vamos ver o que acontece depois.
+
+Os dois continuavam sem contato com o comandante. Não tinham recebido convite, proposta ou qualquer comunicação da organização. A reunião apenas tornou a presença da 141 mais concreta para quem acompanhava Leonida.
+
+## 7. Uma oportunidade continua em aberto
+
+Quando o comandante retornou ao porta-aviões, Lester recebeu uma mensagem relacionada a Niko Bellic. O proprietário da oficina independente havia aceitado uma conversa inicial com o comprador.
+
+**Lester:** — Niko conseguiu uma resposta. O proprietário aceita receber uma visita e apresentar o negócio.
+
+**Protagonista:** — Ótimo. Mas a negociação é dele.
+
+**Lester:** — Ele sabe. Quer avaliar os números, conversar com os funcionários e entender o que está comprando.
+
+**Protagonista:** — Então deixe os dois conversarem. A 141 não tem participação nisso.
+
+Lester guardou o telefone.
+
+**Lester:** — Pelo menos uma coisa em Leonida parece mais simples do que organizar a segurança de uma reunião com a governadora.
+
+**Protagonista:** — Não comemore antes da assinatura. Niko ainda pode olhar os números e desistir.
+
+**Lester:** — Você está começando a falar como ele.
+
+O comandante soltou uma risada curta.
+
+A oficina continuava pertencendo ao proprietário. Niko ainda não havia feito uma oferta formal, e nenhum contrato ou pagamento existia. A conversa apenas avançaria para uma avaliação direta entre comprador e vendedor.
+
+## 8. O próximo passo
+
+No fim do dia, o comandante recebeu um resumo da equipe sobre a reunião. A visita havia terminado sem incidentes, o governo tinha um contato oficial e a 141 havia demonstrado que poderia comparecer a uma conversa institucional sem abandonar sua própria responsabilidade pela segurança.
+
+A força principal retornaria ao porta-aviões conforme o encerramento da missão. Os veículos de recepção também seriam recolhidos, e a movimentação deixaria de ser o assunto principal da cidade assim que as emissoras encontrassem outra notícia.
+
+O comandante observou o emblema da caveira, o número 141 e a inscrição TASK FORCE OPS em um painel próximo à sala.
+
+**Lester:** — Então? Valeu a pena?
+
+**Protagonista:** — Sim. Não resolvemos tudo, mas agora existe uma relação direta. A governadora sabe o que pode cobrar de mim, e eu sei o que ela espera da organização.
+
+**Lester:** — E os próximos projetos?
+
+**Protagonista:** — Agora que a conversa com o governo começou, podemos avançar com mais clareza. Os grupos continuam procurando oportunidades legítimas de negócio. Niko vai avaliar a oficina. E a 141 precisa decidir qual será sua primeira atividade de maior importância em Leonida.
+
+Lester levantou-se.
+
+**Lester:** — Parece que a espera realmente acabou.
+
+**Protagonista:** — Acabou. Agora começa a parte em que nossas decisões deixam de ser apenas promessas.
+
+A reunião não transformou a 141 em aliada do governo, não eliminou a desconfiança pública e não deu à organização qualquer autoridade sobre Leonida. Mas estabeleceu uma coisa que não existia antes: um canal direto entre a governadora e o comandante.
+
+E, para uma organização que acabara de chegar com um porta-aviões, uma frota de apoio e dezesseis grupos espalhados pelo estado, aquela conversa poderia ser tão importante quanto qualquer negócio futuro.
+
+---
+
+## Registro de continuidade — capítulos 1 a 19
 
 - A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
 - O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
@@ -3476,32 +3767,12 @@ A espera tinha terminado. A nova etapa estava começando.
 - Jason e Lucia continuam conhecendo a 141 apenas pelas notícias. No Capítulo 18, acompanham a notícia da solicitação do governo e especulam sobre a possível resposta, mas ainda não têm contato com o protagonista ou com a organização.
 - O chefe de polícia de Los Santos e o chefe de polícia de Leonida ainda não tiveram encontro pessoal com o protagonista, Lester ou os integrantes da 141. A reunião com a governadora também ainda não aconteceu.
 - A investigadora permanece em Los Santos e não teve contato com o protagonista ou com a unidade.
-- Os valores financeiros do protagonista permanecem ficcionais: GTA$ 680 milhões em reservas disponíveis e patrimônio pessoal e empresarial estimado em GTA$ 2,3 bilhões.
-
-## Registro de continuidade — capítulos 1 a 18
-
-- A **141 Task Force OPS** é a unidade identificada pelo emblema enviado pelo autor: caveira central, número 141 e inscrição TASK FORCE OPS. Não existe uma organização separada com o mesmo símbolo.
-- O protagonista é o comandante da 141 e permanece sem nome. O chefe de polícia de Los Santos, o chefe de polícia de Leonida e a investigadora também permanecem sem nomes próprios.
-- Os diálogos dos capítulos identificam cada fala pelo papel de quem fala. Os dois integrantes que acompanham o protagonista em Leonida têm passado nas forças especiais e continuam sem nomes inventados.
-- O porta-aviões foi adquirido no Capítulo 3 e adaptado no Capítulo 4. Sua capacidade é de 250 vagas convencionais: 120 terrestres, 80 aéreas e 50 aquáticas. Terrorbyte e Kosatka possuem estruturas próprias, fora dessa contagem. Equipamentos e suprimentos militares não consomem essas vagas.
-- O bunker continua ativo; apenas parte de seus equipamentos e suprimentos é destinada ao porta-aviões.
-- A cronologia dos três meses permanece fixa: primeiro mês de violência e disputas; segundo mês de guerras entre outras organizações; na primeira semana do terceiro mês, a 141 deixa de atuar publicamente nas ruas de Los Santos e passa a operar a partir do porta-aviões. Os conflitos entre outras organizações continuam pelo restante do mês.
-- Ao final do terceiro mês, a maior parte da frota da 141 já está embarcada. Algumas embarcações menores ainda estão escondidas e serão reunidas depois com apoio da Kosatka. A polícia não conhece esse detalhe.
-- No fim do terceiro mês, o chefe de polícia de Los Santos parte para três semanas de férias em Leonida. Ele sabe que a 141 passou a operar a partir de um porta-aviões na região de Los Santos, mas não sabe que a organização está transferindo sua base para Leonida até a chegada pública da embarcação, no Capítulo 16.
-- Durante esse período de férias, a 141 decide transferir sua base de operações para Leonida. A travessia do porta-aviões e da frota de apoio leva uma semana; o protagonista, Lester e dois integrantes da 141 chegam antes, por avião.
-- O porta-aviões permanece como quartel-general principal e permanente da 141 em Leonida, sempre acompanhado por sua frota de apoio. A Kosatka integra a frota como elemento submarino; sua ausência em algumas imagens públicas não significa que a chegada do porta-aviões tenha passado despercebida. Nenhuma propriedade adquirida no estado substitui essa base.
-- Qualquer propriedade ou negócio adquirido pela 141 em Leonida será uma extensão de sua presença e de seu território de atuação. Isso não significa reivindicar Leonida inteira ou sua soberania.
-- O plano estabelece dezesseis grupos da 141 circulando por diferentes regiões de Leonida, conhecendo as cidades e a rotina local. O grupo do protagonista é um desses dezesseis, não uma unidade adicional.
-- Lester acompanha o protagonista, mas não é integrante formal da 141.
-- Niko Bellic é um comprador independente, com interesses próprios, interessado em adquirir propriedades e negócios em Leonida. Ele não é integrante nem subordinado da 141. No Capítulo 17, encontra-se diretamente com o protagonista para discutir possibilidades comerciais; nenhuma proposta foi aceita, e nenhum imóvel, negócio, pagamento, sociedade ou contrato foi fechado.
-- A 141 pretende continuar fazendo negócios e golpes em Leonida. As operações futuras devem variar em escala, natureza e motivação; roubos a banco não devem virar fórmula repetitiva.
-- O Capítulo 17 estabelece que as primeiras semanas em Leonida serão dedicadas a conversas, reuniões, adaptação e conhecimento da região. Não haverá golpes nesse período. Os grupos avaliam de maneira geral as respostas das autoridades e da polícia de Leonida, comparando a experiência com Los Santos sem expor tempos específicos, vulnerabilidades ou procedimentos de evasão.
-- O chefe de polícia de Los Santos e o chefe de polícia de Leonida ainda não encontraram o protagonista, Lester ou os integrantes da 141. No Capítulo 16, o chefe de Los Santos reconhece publicamente o emblema e informa o colega local sobre a organização.
-- A investigadora permanece em Los Santos. Ela acompanha a notícia da transferência da 141 para Leonida, mas não teve contato com o protagonista ou com a unidade.
-- A identidade da 141 e sua associação com o porta-aviões tornam-se públicas no Capítulo 16. Suas atividades futuras, intenções e duração da permanência em Leonida ainda não estão esclarecidas publicamente.
-- No Capítulo 15, Jason e Lucia veem pela televisão uma formação naval ainda sem identificação. Eles não sabem que a embarcação pertence à 141.
-- No Capítulo 16, a imprensa identifica a 141 Task Force OPS na lateral do porta-aviões. Jason e Lucia descobrem o nome da organização pelas notícias, mas ainda não têm contato com ela.
-- A governadora de Leonida é pressionada pela imprensa e pela população a explicar a presença da 141. Sua posição inicial é exigir informações e transparência, sem declarar a organização criminosa ou inimiga antes de conhecer os fatos.
-- No Capítulo 17, Jason e Lucia continuam formando suas impressões apenas a partir das notícias. A governadora mantém a cobrança por respostas; não há encontro entre ela e o protagonista.
-- O chefe de polícia de Los Santos e o chefe de polícia de Leonida continuam sem contato pessoal com o protagonista, Lester ou os integrantes da 141 durante os capítulos 16 e 17.
-- Os valores financeiros do protagonista permanecem ficcionais: GTA$ 680 milhões em reservas disponíveis e patrimônio pessoal e empresarial estimado em GTA$ 2,3 bilhões.
+- Os valores financeiros do protagonista permanecem ficcionais: GTA$ 680 milhões em reservas disponíveis e patrimônio pessoal e empresarial estimado em GTA$ 2,3 bilhões.- O Capítulo 19 estabelece que o comandante comparece pessoalmente à reunião com a governadora de Leonida. Lester o acompanha, mas continua sem integrar formalmente a 141.
+- Para a visita, a 141 designa quatro esquadras das Strike Forces. O raio de 25 quilômetros é uma área de coordenação e segurança da visita, não uma zona de exclusão, ocupação ou reivindicação territorial.
+- A coluna de recepção e deslocamento inclui 4 Mammoth Patriot Mil-Spec, 12 Bravado Gauntlet Interceptor, 2 Declasse Vigero ZX, 2 Bravado Gauntlet Hellfire, 2 Vapid Dominator GT e 1 Överflöd Entity MT reservado ao protagonista; 4 Pegassi Ignus Armado integram a escolta da coluna.
+- O apoio terrestre relacionado à visita inclui 2 TM-02 Khanjali, 8 HVY Nightshark com integrantes da 141, 4 HVY Menacer, 6 HVY Barrage e 6 Chernobog.
+- O apoio aéreo relacionado à visita inclui 6 FH-1 Hunter, 1 Avenger para transportar o comandante até o aeroporto, 8 Mammoth F-160 Raiju, 6 B-11 Strikeforce e 1 Titan 250 D.
+- A força principal desembarca em uma área costeira previamente definida, fora do centro administrativo. A movimentação é comunicada ao governo; não há bloqueio geral de vias, controle de moradores ou tentativa de impor autoridade da 141 sobre Leonida.
+- No Capítulo 19, a governadora e o comandante estabelecem um canal de comunicação institucional. O governo mantém suas competências públicas, e a 141 continua responsável por sua própria organização e seus integrantes.
+- No Capítulo 19, o chefe de polícia de Leonida conversa pessoalmente com o comandante pela primeira vez. A conversa é institucional e não representa aliança ou tratamento especial.
+- Jason e Lucia acompanham a movimentação e a reunião pelas notícias. Continuam sem contato direto com o comandante ou com a 141.
