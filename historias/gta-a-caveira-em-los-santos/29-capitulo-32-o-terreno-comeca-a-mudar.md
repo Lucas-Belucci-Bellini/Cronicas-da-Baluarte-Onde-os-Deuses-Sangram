@@ -253,3 +253,4 @@ Ainda não era a grande base que a 141 imaginava, mas já não era apenas um com
 **E, enquanto a 141 reconstruía Grassrivers, Leonida começava a descobrir como seria conviver com uma organização que parecia cada vez menos interessada em partir.**
 
 ---
+

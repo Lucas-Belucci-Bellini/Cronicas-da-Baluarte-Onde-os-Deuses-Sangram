@@ -219,3 +219,4 @@ Mas, pela primeira vez, a governadora estava oferecendo à 141 algo muito maior 
 **Estava oferecendo a possibilidade de se tornar uma presença permanente em quase toda aquela parte da região.**
 
 ---
+

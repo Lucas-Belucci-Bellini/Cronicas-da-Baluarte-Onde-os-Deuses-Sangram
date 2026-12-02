@@ -221,3 +221,4 @@ O protagonista sabia que o próximo passo seria transformar aquela estrutura fun
 **Grassrivers já não era apenas uma base em construção. Era uma instalação em funcionamento, e começava a ganhar tamanho suficiente para se parecer com uma cidade.**
 
 ---
+

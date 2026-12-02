@@ -313,3 +313,4 @@ Mas agora conseguia entender por que tantas pessoas estavam falando sobre ela.
 **Grassrivers havia se tornado uma cidade militar em crescimento. E a região ao redor já não parecia a mesma de quando a 141 chegou.**
 
 ---
+
