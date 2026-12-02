@@ -370,3 +370,6 @@
 - Jason, Lucia e Cal continuam visitantes independentes; não recebem proposta, emprego, contrato, pagamento, cargo ou convite de recrutamento. Lester continua independente e fora da estrutura formal da 141.
 - O Capítulo 50 não altera a condição do porta-aviões como quartel-general principal e permanente, de Grassrivers como instalação terrestre, do bunker em Los Santos ou da ferrovia submarina, que permanece em desenvolvimento e sem operação confirmada.
 - O capítulo encerra a apresentação geral da escala administrativa. A visita a Los Santos continua, sem antecipar um acordo, uma parceria ou uma decisão dos visitantes.
+
+---
+
