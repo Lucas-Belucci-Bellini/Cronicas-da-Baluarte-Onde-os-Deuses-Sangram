@@ -357,3 +357,6 @@
 - Jason, Lucia e Cal continuam visitantes independentes. Não recebem proposta, contrato, pagamento, cargo ou convite de recrutamento no Capítulo 49. Lester permanece independente e não integra formalmente a 141.
 - Ao final do Capítulo 49, a visita a Los Santos continua. O próximo capítulo poderá aprofundar a visão de escala da estrutura e as responsabilidades de manter negócios e patrimônio distribuídos entre duas regiões.
 - O Capítulo 49 não cria novas propriedades, empresas, veículos, quantidades de frota, autorizações públicas ou mudanças de jurisdição. Também não altera as condições do porta-aviões, Grassrivers, bunker ou ferrovia submarina, que permanece em desenvolvimento.
+
+---
+
