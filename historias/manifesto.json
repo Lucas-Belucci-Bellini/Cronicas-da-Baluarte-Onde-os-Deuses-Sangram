@@ -889,26 +889,26 @@
           "titulo": "Registro de continuidade — capítulos 1 a 49",
           "tipo": "texto",
           "linha_inicial": 13380,
-          "linhas": 359,
-          "bytes": 85789,
-          "sha256": "ee94f16af60060a64dd60bea8ffc5674cdda0ce841a5fae0deb56228b592a912"
+          "linhas": 362,
+          "bytes": 85795,
+          "sha256": "734beb83c7507ae98e01bb8deb04727e22d733d92b538d18c066578e2787d042"
         },
         {
           "ordem": 38,
           "arquivo": "65-capitulo-50-o-tamanho-da-operacao.md",
           "titulo": "Capítulo 50 — O tamanho da operação",
           "tipo": "texto",
-          "linha_inicial": 13739,
-          "linhas": 410,
-          "bytes": 21154,
-          "sha256": "f6f4eefe413b12eea554200971f50c7075ab3f717dcb1ba2a88301fa1e890261"
+          "linha_inicial": 13742,
+          "linhas": 413,
+          "bytes": 21160,
+          "sha256": "760bf39261a751cf439c6315271253ef45f2f39e3d023b9c0e42e46e3fdfbcf7"
         },
         {
           "ordem": 39,
           "arquivo": "66-registro-de-continuidade-capitulos-1-a-50.md",
           "titulo": "Registro de continuidade — capítulos 1 a 50",
           "tipo": "texto",
-          "linha_inicial": 14149,
+          "linha_inicial": 14155,
           "linhas": 372,
           "bytes": 88588,
           "sha256": "e255f99603482a80ce6de3cd46915f65d2495338de51af4b80f9f64d96ea55cc"
