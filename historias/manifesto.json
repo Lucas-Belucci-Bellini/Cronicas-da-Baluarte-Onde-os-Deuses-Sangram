@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 1040994,
-      "linhas": 14526,
-      "sha256": "bdebbf3e8a1bc9c21c9761d6dbe2e9598a8ff2784919bae48e512ba51d71033e",
+      "bytes": 1154525,
+      "linhas": 15392,
+      "sha256": "c90ca9143a117e4905dd46be4b70d86537a9d83c3b3561cc55ca9e63f232d435",
       "partes": [
         {
           "ordem": 0,
@@ -909,9 +909,29 @@
           "titulo": "Registro de continuidade — capítulos 1 a 50",
           "tipo": "texto",
           "linha_inicial": 14167,
-          "linhas": 372,
-          "bytes": 88588,
-          "sha256": "e255f99603482a80ce6de3cd46915f65d2495338de51af4b80f9f64d96ea55cc"
+          "linhas": 375,
+          "bytes": 88594,
+          "sha256": "73dbe4a88a264d48d144f5bcf1bfa03d4f30f5449265948c714b1dbdd503723a"
+        },
+        {
+          "ordem": 40,
+          "arquivo": "67-capitulo-51-os-velhos-contatos.md",
+          "titulo": "Capítulo 51 — Os velhos contatos",
+          "tipo": "texto",
+          "linha_inicial": 14542,
+          "linhas": 479,
+          "bytes": 22062,
+          "sha256": "40e66a71f501e1e7b668ee452c40951af0909d45bc495dca74cf356a5a9f79de"
+        },
+        {
+          "ordem": 41,
+          "arquivo": "68-registro-de-continuidade-capitulos-1-a-51.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 51",
+          "tipo": "texto",
+          "linha_inicial": 15021,
+          "linhas": 384,
+          "bytes": 91463,
+          "sha256": "35d1d2290cbc0172df55d0f61dea31b73e711e8e76f63df2c4a9fee6760aa4fe"
         }
       ]
     }
