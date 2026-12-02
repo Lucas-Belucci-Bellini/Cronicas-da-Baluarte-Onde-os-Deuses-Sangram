@@ -239,3 +239,4 @@ Era uma questão econômica, ambiental e política para Leonida.
 **A terra começava a mudar. A estrada ainda precisava nascer. E o mar continuava esperando uma decisão.**
 
 ---
+
