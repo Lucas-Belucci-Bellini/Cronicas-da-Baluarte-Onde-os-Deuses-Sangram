@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 1154525,
-      "linhas": 15392,
-      "sha256": "c90ca9143a117e4905dd46be4b70d86537a9d83c3b3561cc55ca9e63f232d435",
+      "bytes": 1268137,
+      "linhas": 16251,
+      "sha256": "92a06a495dbfa7906b67a7e578793969800688d9fc8eca4aab0a5fb4cf3965a4",
       "partes": [
         {
           "ordem": 0,
@@ -929,9 +929,29 @@
           "titulo": "Registro de continuidade — capítulos 1 a 51",
           "tipo": "texto",
           "linha_inicial": 15021,
-          "linhas": 384,
-          "bytes": 91463,
-          "sha256": "35d1d2290cbc0172df55d0f61dea31b73e711e8e76f63df2c4a9fee6760aa4fe"
+          "linhas": 387,
+          "bytes": 91469,
+          "sha256": "8376798a75324903efec9b3345898f8e9de4270109ad5ed5f485266b9169724f"
+        },
+        {
+          "ordem": 42,
+          "arquivo": "69-capitulo-52-uma-oportunidade-diferente.md",
+          "titulo": "Capítulo 52 — Uma oportunidade diferente",
+          "tipo": "texto",
+          "linha_inicial": 15408,
+          "linhas": 464,
+          "bytes": 19852,
+          "sha256": "fa2eae466a7d4a23cb34afa79c8859e4e14bf1e9e3d400dd99c1238819c5c798"
+        },
+        {
+          "ordem": 43,
+          "arquivo": "70-registro-de-continuidade-capitulos-1-a-52.md",
+          "titulo": "Registro de continuidade — capítulos 1 a 52",
+          "tipo": "texto",
+          "linha_inicial": 15872,
+          "linhas": 392,
+          "bytes": 93754,
+          "sha256": "3fd408b109f02fa5dcf30805ed81b463b4e0caa598dea31d35138800ee65d169"
         }
       ]
     }

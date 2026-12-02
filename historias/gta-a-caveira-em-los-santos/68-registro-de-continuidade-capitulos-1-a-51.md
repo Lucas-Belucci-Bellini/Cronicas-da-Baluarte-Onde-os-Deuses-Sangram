@@ -382,3 +382,6 @@
 - O capítulo não cria novos integrantes, funcionários nomeados, empresas, propriedades, veículos, contratos, missões ou estruturas organizacionais. A oficina independente mencionada no Capítulo 18, a possível negociação de Niko Bellic e sua condição de comprador independente não são alteradas: não há venda, pagamento ou contrato confirmado.
 - A base principal da 141 continua em Leonida, e Los Santos continua abrigando parte das atividades e do patrimônio da organização. Não há mudança de jurisdição, soberania ou autoridade pública.
 - O capítulo termina com uma indicação comercial ainda não confirmada, que poderá ser apresentada no Capítulo 52 se a pessoa responsável aceitar conversar. Nenhum acordo ou decisão é antecipado.
+
+---
+
