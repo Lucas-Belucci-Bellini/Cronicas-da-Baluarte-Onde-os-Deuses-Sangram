@@ -1296,7 +1296,7 @@ async function paginaArsenal(filtroSecao: string) {
   const cartao = (i: ArsenalItem) => `<article class="item${i.foto ? ' com-foto' : ''}" data-busca="${esc(normalizar(`${i.nome} ${i.desc} ${i.detalhes.map((d) => d.join(' ')).join(' ')}`))}">
       ${
         i.foto
-          ? `<figure class="item-foto"><img src="${BASE}arsenal/${i.foto.arquivo}" alt="${esc(i.nome)} (foto real de referência)" loading="lazy" decoding="async"><figcaption><a href="${esc(i.foto.fonte)}" target="_blank" rel="noopener">Foto: ${esc(i.foto.autor)} · ${esc(i.foto.licenca)}</a></figcaption></figure>`
+          ? `<figure class="item-foto"><img src="${BASE}arsenal/${i.foto.arquivo}" alt="${esc(i.nome)} (foto real de referência)" loading="lazy" decoding="async"><figcaption><a href="${esc(i.foto.fonte)}" target="_blank" rel="noopener">Imagem: ${esc(i.foto.autor)} · ${esc(i.foto.licenca)}</a></figcaption></figure>`
           : ''
       }
       <header>
