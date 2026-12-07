@@ -1,21 +1,41 @@
 {
  "resumo": {
-  "arquivos": 267,
+  "arquivos": 370,
   "copias_identicas": 46,
-  "prints_unicas": 219,
+  "prints_unicas": 322,
   "emblemas": 2,
-  "veiculos": 104,
+  "veiculos": 120,
   "identificacao": {
-   "provável": 45,
-   "confirmado (Lucas)": 4,
-   "confirmado (tela do jogo)": 40,
+   "confirmado (tela do jogo)": 65,
+   "provável": 35,
+   "confirmado (Lucas)": 5,
    "a identificar": 15
   },
-  "ajudaram_a_reconhecer": 107,
-  "boas_para_o_site": 102,
-  "com_dados_da_conta": 36
+  "ajudaram_a_reconhecer": 154,
+  "boas_para_o_site": 161,
+  "com_dados_da_conta": 79,
+  "atualizado": "2026-12-07 (lote 8: 23 prints novas, jatos e helicópteros)"
  },
  "veiculos": [
+  {
+   "nome": "Akula",
+   "tipos": [
+    "helicóptero de ataque furtivo"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207163218_1.jpg",
+   "fotos_boas": [
+    "20261207163218_1.jpg",
+    "20261207163241_1.jpg"
+   ],
+   "prints": [
+    "20261207163218_1.jpg",
+    "20261207163241_1.jpg"
+   ],
+   "onde": [
+    "praia de Del Perro (texto do jogo: \"Akula, Helicópteros\")"
+   ]
+  },
   {
    "nome": "Albany Cavalcade (2ª geração)",
    "tipos": [
@@ -42,16 +62,57 @@
    "melhor_foto": "20261128142329_1.jpg",
    "fotos_boas": [
     "20261128142329_1.jpg",
-    "20261129015038_1.jpg"
+    "20261129015038_1.jpg",
+    "20261207160720_1.jpg"
    ],
    "prints": [
     "20261128142329_1.jpg",
     "20261129015026_1.jpg",
-    "20261129015038_1.jpg"
+    "20261129015038_1.jpg",
+    "20261207160720_1.jpg"
    ],
    "onde": [
     "estrada no interior (Blaine County)",
-    "showroom/garagem de exposição (a identificar)"
+    "showroom/garagem de exposição (a identificar)",
+    "garagem de exposição (a identificar)"
+   ]
+  },
+  {
+   "nome": "Annis Euros",
+   "tipos": [
+    "esportivo"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207161716_1.jpg",
+   "fotos_boas": [
+    "20261207161716_1.jpg",
+    "20261207161722_1.jpg"
+   ],
+   "prints": [
+    "20261207161704_1.jpg",
+    "20261207161716_1.jpg",
+    "20261207161722_1.jpg"
+   ],
+   "onde": [
+    "garagem (a identificar)"
+   ]
+  },
+  {
+   "nome": "Annis ZR380 Futuraço",
+   "tipos": [
+    "carro de arena"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207162230_1.jpg",
+   "fotos_boas": [
+    "20261207162230_1.jpg"
+   ],
+   "prints": [
+    "20261207162222_1.jpg",
+    "20261207162230_1.jpg"
+   ],
+   "onde": [
+    "Oficina da Arena (Arena War)"
    ]
   },
   {
@@ -78,15 +139,20 @@
    "tipos": [
     "avião de ataque"
    ],
-   "identificacao": "provável",
-   "melhor_foto": "20261129013236_1.jpg",
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207164727_1.jpg",
    "fotos_boas": [
-    "20261129013236_1.jpg"
+    "20261129013236_1.jpg",
+    "20261207164727_1.jpg"
    ],
    "prints": [
-    "20261129013236_1.jpg"
+    "20261129013236_1.jpg",
+    "20261207164709_1.jpg",
+    "20261207164727_1.jpg"
    ],
    "onde": [
+    "sobre Fort Zancudo",
+    "Fort Zancudo, Hangar A2",
     "Hangar"
    ]
   },
@@ -108,6 +174,42 @@
    ]
   },
   {
+   "nome": "Benefactor Bruiser Futuraço",
+   "tipos": [
+    "carro de arena (6x6)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207162207_1.jpg",
+   "fotos_boas": [
+    "20261207162207_1.jpg"
+   ],
+   "prints": [
+    "20261207162200_1.jpg",
+    "20261207162207_1.jpg"
+   ],
+   "onde": [
+    "Oficina da Arena (Arena War)"
+   ]
+  },
+  {
+   "nome": "Benefactor Schlagen GT",
+   "tipos": [
+    "esportivo"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207161645_1.jpg",
+   "fotos_boas": [
+    "20261207161645_1.jpg"
+   ],
+   "prints": [
+    "20261207161639_1.jpg",
+    "20261207161645_1.jpg"
+   ],
+   "onde": [
+    "garagem (a identificar)"
+   ]
+  },
+  {
    "nome": "Benefactor Terrorbyte",
    "tipos": [
     "caminhão/centro de comando"
@@ -125,6 +227,24 @@
    ]
   },
   {
+   "nome": "Bravado Banshee GTS",
+   "tipos": [
+    "esportivo"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207161734_1.jpg",
+   "fotos_boas": [
+    "20261207161734_1.jpg"
+   ],
+   "prints": [
+    "20261207161727_1.jpg",
+    "20261207161734_1.jpg"
+   ],
+   "onde": [
+    "garagem (a identificar)"
+   ]
+  },
+  {
    "nome": "Bravado Gauntlet Hellfire",
    "tipos": [
     "muscle"
@@ -134,13 +254,16 @@
    "fotos_boas": [
     "20261129014802_1.jpg",
     "20261129014810_1.jpg",
-    "20261129014856_1.jpg"
+    "20261129014856_1.jpg",
+    "20261207160958_1.jpg"
    ],
    "prints": [
     "20261129014802_1.jpg",
     "20261129014810_1.jpg",
     "20261129014856_1.jpg",
-    "20261129032112_1.jpg"
+    "20261129032112_1.jpg",
+    "20261207160930_1.jpg",
+    "20261207160958_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)",
@@ -155,11 +278,32 @@
    "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129210015_1.jpg",
    "fotos_boas": [
-    "20261129210015_1.jpg"
+    "20261129210015_1.jpg",
+    "20261207161026_1.jpg"
    ],
    "prints": [
     "20261129210005_1.jpg",
-    "20261129210015_1.jpg"
+    "20261129210015_1.jpg",
+    "20261207161016_1.jpg",
+    "20261207161026_1.jpg"
+   ],
+   "onde": [
+    "garagem (a identificar)"
+   ]
+  },
+  {
+   "nome": "Bravado Rumpo Personalizado",
+   "tipos": [
+    "van off-road"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207162910_1.jpg",
+   "fotos_boas": [
+    "20261207162910_1.jpg"
+   ],
+   "prints": [
+    "20261207162845_1.jpg",
+    "20261207162910_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)"
@@ -242,15 +386,24 @@
    "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129034004_1.jpg",
    "fotos_boas": [
-    "20261129034004_1.jpg"
+    "20261129034004_1.jpg",
+    "20261207161326_1.jpg",
+    "20261207162610_1.jpg",
+    "20261207162614_1.jpg"
    ],
    "prints": [
     "20261129033709_1.jpg",
     "20261129034004_1.jpg",
-    "20261129034254_1.jpg"
+    "20261129034254_1.jpg",
+    "20261207162525_1.jpg",
+    "20261207161326_1.jpg",
+    "20261207162610_1.jpg",
+    "20261207162614_1.jpg"
    ],
    "onde": [
-    "garagem pessoal (a identificar; sessão 'Convite')"
+    "garagem pessoal (a identificar; sessão 'Convite')",
+    "Vinewood Hills (texto do jogo)",
+    "garagem (a identificar)"
    ]
   },
   {
@@ -311,30 +464,23 @@
     "helicóptero de carga"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
-   "prints": [
-    "20261129032739_1.jpg"
-   ],
-   "onde": [
-    "navegador"
-   ]
-  },
-  {
-   "nome": "Deathbike (Arena War)",
-   "tipos": [
-    "moto de arena"
-   ],
-   "identificacao": "provável",
-   "melhor_foto": "20261129012439_1.jpg",
+   "melhor_foto": "20261207165252_1.jpg",
    "fotos_boas": [
-    "20261129012439_1.jpg"
+    "20261207165252_1.jpg",
+    "20261207165308_1.jpg",
+    "20261207165312_1.jpg"
    ],
    "prints": [
-    "20261129012439_1.jpg"
+    "20261129032739_1.jpg",
+    "20261207165234_1.jpg",
+    "20261207165252_1.jpg",
+    "20261207165300_1.jpg",
+    "20261207165308_1.jpg",
+    "20261207165312_1.jpg"
    ],
    "onde": [
-    "em frente à Arena Maze Bank"
+    "praia de Pacific Bluffs",
+    "praia de Pacific Bluffs (menu Solicitar Aeronave)"
    ]
   },
   {
@@ -423,17 +569,21 @@
    "melhor_foto": "20261129024955_1.jpg",
    "fotos_boas": [
     "20261129024955_1.jpg",
-    "20261129030107_1.jpg"
+    "20261129030107_1.jpg",
+    "20261207161127_1.jpg"
    ],
    "prints": [
     "20261129024948_1.jpg",
     "20261129024955_1.jpg",
-    "20261129030107_1.jpg"
+    "20261129030107_1.jpg",
+    "20261207161121_1.jpg",
+    "20261207161127_1.jpg"
    ],
    "onde": [
     "Mansão (provável)",
     "Mansão (provável: mesma casa das bolas de pedra)",
-    "cidade do interior com caixa d'água e galpão \"Jetsam\" (Blaine County)"
+    "cidade do interior com caixa d'água e galpão \"Jetsam\" (Blaine County)",
+    "garagem (a identificar)"
    ]
   },
   {
@@ -459,13 +609,18 @@
     "moto"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261207161825_1.jpg",
+   "fotos_boas": [
+    "20261207161825_1.jpg"
+   ],
    "prints": [
-    "20261129042152_1.jpg"
+    "20261129042152_1.jpg",
+    "20261207161820_1.jpg",
+    "20261207161825_1.jpg"
    ],
    "onde": [
-    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá"
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+    "garagem (a identificar)"
    ]
   },
   {
@@ -575,15 +730,20 @@
    "tipos": [
     "helicóptero de ataque"
    ],
-   "identificacao": "provável",
-   "melhor_foto": "20261129013222_1.jpg",
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207164619_1.jpg",
    "fotos_boas": [
-    "20261129013222_1.jpg"
+    "20261129013222_1.jpg",
+    "20261207164619_1.jpg",
+    "20261207164629_1.jpg"
    ],
    "prints": [
-    "20261129013222_1.jpg"
+    "20261129013222_1.jpg",
+    "20261207164619_1.jpg",
+    "20261207164629_1.jpg"
    ],
    "onde": [
+    "Fort Zancudo, sobre o Hangar A2",
     "Hangar"
    ]
   },
@@ -671,17 +831,56 @@
    ]
   },
   {
+   "nome": "HVY Picape Insurgent Custom",
+   "tipos": [
+    "militar (picape blindada armada)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207161658_1.jpg",
+   "fotos_boas": [
+    "20261207161658_1.jpg"
+   ],
+   "prints": [
+    "20261207161651_1.jpg",
+    "20261207161658_1.jpg"
+   ],
+   "onde": [
+    "garagem (a identificar)"
+   ]
+  },
+  {
+   "nome": "HVY Scarab Futuraço",
+   "tipos": [
+    "carro de arena (blindado de esteira)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207162139_1.jpg",
+   "fotos_boas": [
+    "20261207162139_1.jpg"
+   ],
+   "prints": [
+    "20261207162129_1.jpg",
+    "20261207162139_1.jpg"
+   ],
+   "onde": [
+    "Oficina da Arena (Arena War)"
+   ]
+  },
+  {
    "nome": "Imponte Deluxo",
    "tipos": [
     "esportivo clássico (voador)"
    ],
-   "identificacao": "provável",
+   "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129014924_1.jpg",
    "fotos_boas": [
-    "20261129014924_1.jpg"
+    "20261129014924_1.jpg",
+    "20261207160812_1.jpg"
    ],
    "prints": [
-    "20261129014924_1.jpg"
+    "20261129014924_1.jpg",
+    "20261207160803_1.jpg",
+    "20261207160812_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)"
@@ -695,10 +894,12 @@
    "identificacao": "provável",
    "melhor_foto": "20261129014746_1.jpg",
    "fotos_boas": [
-    "20261129014746_1.jpg"
+    "20261129014746_1.jpg",
+    "20261207160819_1.jpg"
    ],
    "prints": [
-    "20261129014746_1.jpg"
+    "20261129014746_1.jpg",
+    "20261207160819_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)"
@@ -783,6 +984,24 @@
    ]
   },
   {
+   "nome": "MTL Cerberus Futuraço",
+   "tipos": [
+    "carro de arena (caminhão)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207162152_1.jpg",
+   "fotos_boas": [
+    "20261207162152_1.jpg"
+   ],
+   "prints": [
+    "20261207162146_1.jpg",
+    "20261207162152_1.jpg"
+   ],
+   "onde": [
+    "Oficina da Arena (Arena War)"
+   ]
+  },
+  {
    "nome": "Maibatsu Frogger",
    "tipos": [
     "helicóptero"
@@ -864,19 +1083,26 @@
     "avião militar",
     "avião militar (caça VTOL)"
    ],
-   "identificacao": "provável",
-   "melhor_foto": "20261129012949_1.jpg",
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207165033_1.jpg",
    "fotos_boas": [
     "20261129012949_1.jpg",
     "20261129013011_1.jpg",
     "20261129013211_1.jpg",
-    "20261129172909_1.jpg"
+    "20261129172909_1.jpg",
+    "20261207165033_1.jpg",
+    "20261207165111_1.jpg"
    ],
    "prints": [
     "20261129012949_1.jpg",
     "20261129013011_1.jpg",
     "20261129013211_1.jpg",
-    "20261129172909_1.jpg"
+    "20261129172909_1.jpg",
+    "20261207165018_1.jpg",
+    "20261207165027_1.jpg",
+    "20261207165029_1.jpg",
+    "20261207165033_1.jpg",
+    "20261207165111_1.jpg"
    ],
    "onde": [
     "Hangar",
@@ -890,13 +1116,16 @@
    "tipos": [
     "SUV blindado"
    ],
-   "identificacao": "provável",
+   "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129014819_1.jpg",
    "fotos_boas": [
-    "20261129014819_1.jpg"
+    "20261129014819_1.jpg",
+    "20261207160907_1.jpg"
    ],
    "prints": [
-    "20261129014819_1.jpg"
+    "20261129014819_1.jpg",
+    "20261207160857_1.jpg",
+    "20261207160907_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)"
@@ -922,9 +1151,11 @@
    "tipos": [
     "jetpack"
    ],
-   "identificacao": "provável",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "identificacao": "confirmado (Lucas)",
+   "melhor_foto": "20261129014231_1.jpg",
+   "fotos_boas": [
+    "20261129014231_1.jpg"
+   ],
    "prints": [
     "20261129014231_1.jpg"
    ],
@@ -957,14 +1188,18 @@
    "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129033544_1.jpg",
    "fotos_boas": [
-    "20261129033544_1.jpg"
+    "20261129033544_1.jpg",
+    "20261207161852_1.jpg"
    ],
    "prints": [
     "20261129033359_1.jpg",
-    "20261129033544_1.jpg"
+    "20261129033544_1.jpg",
+    "20261207161848_1.jpg",
+    "20261207161852_1.jpg"
    ],
    "onde": [
-    "garagem pessoal (a identificar; sessão 'Convite')"
+    "garagem pessoal (a identificar; sessão 'Convite')",
+    "garagem (a identificar)"
    ]
   },
   {
@@ -1028,10 +1263,31 @@
    "identificacao": "confirmado (Lucas)",
    "melhor_foto": "20261129014835_1.jpg",
    "fotos_boas": [
-    "20261129014835_1.jpg"
+    "20261129014835_1.jpg",
+    "20261207161046_1.jpg"
    ],
    "prints": [
-    "20261129014835_1.jpg"
+    "20261129014835_1.jpg",
+    "20261207161034_1.jpg",
+    "20261207161046_1.jpg"
+   ],
+   "onde": [
+    "garagem (a identificar)"
+   ]
+  },
+  {
+   "nome": "Pegassi Oppressor",
+   "tipos": [
+    "moto (com asas e foguete)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207161924_1.jpg",
+   "fotos_boas": [
+    "20261207161924_1.jpg"
+   ],
+   "prints": [
+    "20261207161921_1.jpg",
+    "20261207161924_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)"
@@ -1046,15 +1302,18 @@
    "melhor_foto": "20261129040236_1.jpg",
    "fotos_boas": [
     "20261129040236_1.jpg",
-    "20261129014729_1.jpg"
+    "20261129014729_1.jpg",
+    "20261207161221_1.jpg"
    ],
    "prints": [
     "20261129040236_1.jpg",
-    "20261129014729_1.jpg"
+    "20261129014729_1.jpg",
+    "20261207161221_1.jpg"
    ],
    "onde": [
     "residência (mesma das fotos 014729)",
-    "residência (mesma de 040236)"
+    "residência (mesma de 040236)",
+    "Ace Jones Drive (texto do jogo)"
    ]
   },
   {
@@ -1063,10 +1322,14 @@
     "supercarro"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261207161012_1.jpg",
+   "fotos_boas": [
+    "20261207161012_1.jpg"
+   ],
    "prints": [
-    "20261129210005_1.jpg"
+    "20261129210005_1.jpg",
+    "20261207161004_1.jpg",
+    "20261207161012_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)"
@@ -1145,15 +1408,19 @@
    "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129021430_1.jpg",
    "fotos_boas": [
-    "20261129021430_1.jpg"
+    "20261129021430_1.jpg",
+    "20261207161834_1.jpg"
    ],
    "prints": [
     "20261129021430_1.jpg",
-    "20261129032230_1.jpg"
+    "20261129032230_1.jpg",
+    "20261207161831_1.jpg",
+    "20261207161834_1.jpg"
    ],
    "onde": [
     "Clubhouse de MC (provável)",
-    "navegador do celular/computador"
+    "navegador do celular/computador",
+    "garagem (a identificar)"
    ]
   },
   {
@@ -1161,13 +1428,16 @@
    "tipos": [
     "supercarro"
    ],
-   "identificacao": "provável",
+   "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129014850_1.jpg",
    "fotos_boas": [
-    "20261129014850_1.jpg"
+    "20261129014850_1.jpg",
+    "20261207161116_1.jpg"
    ],
    "prints": [
-    "20261129014850_1.jpg"
+    "20261129014850_1.jpg",
+    "20261207161112_1.jpg",
+    "20261207161116_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)"
@@ -1182,12 +1452,15 @@
    "melhor_foto": "20261128214008_1.jpg",
    "fotos_boas": [
     "20261128214008_1.jpg",
-    "20261129014953_1.jpg"
+    "20261129014953_1.jpg",
+    "20261207161904_1.jpg"
    ],
    "prints": [
     "20261128214008_1.jpg",
     "20261129014932_1.jpg",
-    "20261129014953_1.jpg"
+    "20261129014953_1.jpg",
+    "20261207161856_1.jpg",
+    "20261207161904_1.jpg"
    ],
    "onde": [
     "Vinewood, em frente ao Diamond Casino & Resort",
@@ -1202,15 +1475,43 @@
    "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129033702_1.jpg",
    "fotos_boas": [
-    "20261129033702_1.jpg"
+    "20261129033702_1.jpg",
+    "20261207161843_1.jpg"
    ],
    "prints": [
     "20261129033552_1.jpg",
     "20261129033655_1.jpg",
-    "20261129033702_1.jpg"
+    "20261129033702_1.jpg",
+    "20261207161839_1.jpg",
+    "20261207161843_1.jpg"
    ],
    "onde": [
-    "garagem pessoal (a identificar; sessão 'Convite')"
+    "garagem pessoal (a identificar; sessão 'Convite')",
+    "garagem (a identificar)"
+   ]
+  },
+  {
+   "nome": "RO-86 Alkonost",
+   "tipos": [
+    "avião militar (bombardeiro furtivo)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207164350_1.jpg",
+   "fotos_boas": [
+    "20261207164346_1.jpg",
+    "20261207164350_1.jpg",
+    "20261207164444_1.jpg"
+   ],
+   "prints": [
+    "20261207164346_1.jpg",
+    "20261207164350_1.jpg",
+    "20261207164420_1.jpg",
+    "20261207164444_1.jpg"
+   ],
+   "onde": [
+    "sobre a costa de Los Santos",
+    "Oceano Pacífico",
+    "praia de Vespucci"
    ]
   },
   {
@@ -1219,13 +1520,18 @@
     "moto"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261207161915_1.jpg",
+   "fotos_boas": [
+    "20261207161915_1.jpg"
+   ],
    "prints": [
-    "20261129042154_1.jpg"
+    "20261129042154_1.jpg",
+    "20261207161911_1.jpg",
+    "20261207161915_1.jpg"
    ],
    "onde": [
-    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá"
+    "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
+    "garagem (a identificar)"
    ]
   },
   {
@@ -1270,13 +1576,20 @@
     "avião de carga armado"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261207164903_1.jpg",
+   "fotos_boas": [
+    "20261207164855_1.jpg",
+    "20261207164903_1.jpg"
+   ],
    "prints": [
-    "20261129032451_1.jpg"
+    "20261129032451_1.jpg",
+    "20261207164828_1.jpg",
+    "20261207164855_1.jpg",
+    "20261207164903_1.jpg"
    ],
    "onde": [
-    "navegador"
+    "Lago Zancudo",
+    "Fort Zancudo"
    ]
   },
   {
@@ -1344,7 +1657,8 @@
    "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129034004_1.jpg",
    "fotos_boas": [
-    "20261129034004_1.jpg"
+    "20261129034004_1.jpg",
+    "20261207162734_1.jpg"
    ],
    "prints": [
     "20261129033349_1.jpg",
@@ -1352,10 +1666,13 @@
     "20261129033709_1.jpg",
     "20261129034004_1.jpg",
     "20261129034012_1.jpg",
-    "20261129034254_1.jpg"
+    "20261129034254_1.jpg",
+    "20261207162634_1.jpg",
+    "20261207162734_1.jpg"
    ],
    "onde": [
-    "garagem pessoal (a identificar; sessão 'Convite')"
+    "garagem pessoal (a identificar; sessão 'Convite')",
+    "garagem (a identificar)"
    ]
   },
   {
@@ -1368,13 +1685,16 @@
    "melhor_foto": "20261129021826_1.jpg",
    "fotos_boas": [
     "20261129021826_1.jpg",
-    "20261129162253_1.jpg"
+    "20261129162253_1.jpg",
+    "20261207162822_1.jpg"
    ],
    "prints": [
     "20261129021826_1.jpg",
     "20261129162018_1.jpg",
     "20261129162236_1.jpg",
-    "20261129162253_1.jpg"
+    "20261129162253_1.jpg",
+    "20261207162749_1.jpg",
+    "20261207162822_1.jpg"
    ],
    "onde": [
     "Burton, Rockford Drive (texto do jogo)",
@@ -1386,16 +1706,20 @@
   {
    "nome": "Vapid Dominator",
    "tipos": [
-    "carro de arena"
+    "muscle"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261207160836_1.jpg",
+   "fotos_boas": [
+    "20261207160836_1.jpg"
+   ],
    "prints": [
-    "20261129032713_1.jpg"
+    "20261129032713_1.jpg",
+    "20261207160826_1.jpg",
+    "20261207160836_1.jpg"
    ],
    "onde": [
-    "navegador"
+    "garagem (a identificar)"
    ]
   },
   {
@@ -1403,16 +1727,20 @@
    "tipos": [
     "carro de arena"
    ],
-   "identificacao": "provável",
+   "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129015007_1.jpg",
    "fotos_boas": [
-    "20261129015007_1.jpg"
+    "20261129015007_1.jpg",
+    "20261207162218_1.jpg"
    ],
    "prints": [
-    "20261129015007_1.jpg"
+    "20261129015007_1.jpg",
+    "20261207162213_1.jpg",
+    "20261207162218_1.jpg"
    ],
    "onde": [
-    "garagem (a identificar)"
+    "garagem (a identificar)",
+    "Oficina da Arena (Arena War)"
    ]
   },
   {
@@ -1420,18 +1748,39 @@
    "tipos": [
     "muscle"
    ],
-   "identificacao": "provável",
+   "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129005426_1.jpg",
    "fotos_boas": [
     "20261129005426_1.jpg",
-    "20261129014844_1.jpg"
+    "20261129014844_1.jpg",
+    "20261207160925_1.jpg"
    ],
    "prints": [
     "20261129005426_1.jpg",
-    "20261129014844_1.jpg"
+    "20261129014844_1.jpg",
+    "20261207160912_1.jpg",
+    "20261207160925_1.jpg"
    ],
    "onde": [
     "estacionamento sob viaduto (Los Santos)",
+    "garagem (a identificar)"
+   ]
+  },
+  {
+   "nome": "Vapid Dominator GTX",
+   "tipos": [
+    "muscle"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207161100_1.jpg",
+   "fotos_boas": [
+    "20261207161100_1.jpg"
+   ],
+   "prints": [
+    "20261207161053_1.jpg",
+    "20261207161100_1.jpg"
+   ],
+   "onde": [
     "garagem (a identificar)"
    ]
   },
@@ -1454,6 +1803,42 @@
     "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
     "Pillbox Hill (texto do jogo), à noite",
     "praça de prédios de vidro em Pillbox Hill, à noite"
+   ]
+  },
+  {
+   "nome": "Vapid Guardian",
+   "tipos": [
+    "caminhão pesado"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207162952_1.jpg",
+   "fotos_boas": [
+    "20261207162952_1.jpg"
+   ],
+   "prints": [
+    "20261207162928_1.jpg",
+    "20261207162952_1.jpg"
+   ],
+   "onde": [
+    "garagem (a identificar)"
+   ]
+  },
+  {
+   "nome": "Vapid Imperator Futuraço",
+   "tipos": [
+    "carro de arena"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207162246_1.jpg",
+   "fotos_boas": [
+    "20261207162246_1.jpg"
+   ],
+   "prints": [
+    "20261207162239_1.jpg",
+    "20261207162246_1.jpg"
+   ],
+   "onde": [
+    "Oficina da Arena (Arena War)"
    ]
   },
   {
@@ -1543,6 +1928,26 @@
    ]
   },
   {
+   "nome": "Volatol",
+   "tipos": [
+    "avião militar (bombardeiro)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207163756_1.jpg",
+   "fotos_boas": [
+    "20261207163756_1.jpg",
+    "20261207163904_1.jpg"
+   ],
+   "prints": [
+    "20261207163756_1.jpg",
+    "20261207163904_1.jpg"
+   ],
+   "onde": [
+    "sobre Vespucci/centro de Los Santos",
+    "praia"
+   ]
+  },
+  {
    "nome": "Western Daemon",
    "tipos": [
     "moto (chopper)"
@@ -1560,6 +1965,27 @@
    ]
   },
   {
+   "nome": "Western Deathbike Futuraço",
+   "tipos": [
+    "moto de arena"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261129012439_1.jpg",
+   "fotos_boas": [
+    "20261129012439_1.jpg",
+    "20261207161312_1.jpg"
+   ],
+   "prints": [
+    "20261129012439_1.jpg",
+    "20261207161300_1.jpg",
+    "20261207161312_1.jpg"
+   ],
+   "onde": [
+    "em frente à Arena Maze Bank",
+    "garagem (a identificar)"
+   ]
+  },
+  {
    "nome": "Western Reever",
    "tipos": [
     "moto"
@@ -1574,8 +2000,7 @@
     "20261129032408_1.jpg"
    ],
    "onde": [
-    "Escritório (CEO)",
-    "navegador"
+    "Escritório (CEO)"
    ]
   },
   {
@@ -1864,15 +2289,18 @@
    "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129014826_1.jpg",
    "fotos_boas": [
-    "20261129014826_1.jpg"
+    "20261129014826_1.jpg",
+    "20261207161214_1.jpg"
    ],
    "prints": [
     "20261129014826_1.jpg",
-    "20261129032623_1.jpg"
+    "20261129032623_1.jpg",
+    "20261207161154_1.jpg",
+    "20261207161214_1.jpg"
    ],
    "onde": [
     "garagem (a identificar)",
-    "navegador"
+    "Vinewood Hills (texto do jogo)"
    ]
   }
  ],
@@ -2320,12 +2748,13 @@
    "tipo": "jetpack",
    "lugar": "interior da Instalação",
    "propriedade": "Instalação (Facility)",
-   "obs": "= 29.jpg; dados da conta (README: não publicar)",
+   "obs": "= 29.jpg; dados da conta só na faixa de cima: publicada com recorte (recorte_topo)",
    "copias": [
     "29.jpg"
    ],
    "ajudou_a_reconhecer": [],
-   "boa_para_o_site": false
+   "boa_para_o_site": true,
+   "recorte_topo": 0.12
   },
   {
    "arquivo": "20261129040236_1.jpg",
@@ -4839,6 +5268,1416 @@
    "copias": [],
    "ajudou_a_reconhecer": [],
    "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207160720_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Annis Elegy Retrô Personalizado",
+   "tipo": "esportivo",
+   "lugar": "garagem de exposição (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160803_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Imponte Deluxo",
+   "tipo": "esportivo clássico (voador)",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160812_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Imponte Deluxo",
+   "tipo": "esportivo clássico (voador)",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160819_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Imponte Duke O'Death",
+   "tipo": "muscle blindado",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160826_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Vapid Dominator",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160836_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Vapid Dominator",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160857_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Mammoth Patriot Mil-Spec",
+   "tipo": "SUV blindado",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160907_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Mammoth Patriot Mil-Spec",
+   "tipo": "SUV blindado",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160912_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Vapid Dominator GT",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160925_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Vapid Dominator GT",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160930_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Bravado Gauntlet Hellfire",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207160958_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Bravado Gauntlet Hellfire",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161004_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Pegassi Reaper",
+   "tipo": "supercarro",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161012_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Pegassi Reaper",
+   "tipo": "supercarro",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161016_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Bravado Gauntlet Interceptor",
+   "tipo": "muscle de polícia",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161026_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Bravado Gauntlet Interceptor",
+   "tipo": "muscle de polícia",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161034_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Pegassi Ignus Armado",
+   "tipo": "supercarro armado",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161046_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Pegassi Ignus Armado",
+   "tipo": "supercarro armado",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161053_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Vapid Dominator GTX",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161100_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Vapid Dominator GTX",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161112_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Pegassi Zentorno",
+   "tipo": "supercarro",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161116_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Pegassi Zentorno",
+   "tipo": "supercarro",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161121_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Declasse Vigero ZX",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161127_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Declasse Vigero ZX",
+   "tipo": "muscle",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161154_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Överflöd Entity MT",
+   "tipo": "supercarro",
+   "lugar": "Vinewood Hills (texto do jogo)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161214_1.jpg",
+   "cena": "veículo na rua",
+   "veiculo": "Överflöd Entity MT",
+   "tipo": "supercarro",
+   "lugar": "Vinewood Hills (texto do jogo)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161221_1.jpg",
+   "cena": "veículo na rua",
+   "veiculo": "Pegassi Oppressor Mk II",
+   "tipo": "moto voadora",
+   "lugar": "Ace Jones Drive (texto do jogo)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161300_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Western Deathbike Futuraço",
+   "tipo": "moto de arena",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161312_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Western Deathbike Futuraço",
+   "tipo": "moto de arena",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162525_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Canis Kamacho",
+   "tipo": "off-road",
+   "lugar": "Vinewood Hills (texto do jogo); garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161326_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Canis Kamacho",
+   "tipo": "off-road",
+   "lugar": "Vinewood Hills (texto do jogo); garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162610_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Canis Kamacho",
+   "tipo": "off-road",
+   "lugar": "Vinewood Hills (texto do jogo); garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162614_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Canis Kamacho",
+   "tipo": "off-road",
+   "lugar": "Vinewood Hills (texto do jogo); garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161639_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Benefactor Schlagen GT",
+   "tipo": "esportivo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161645_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Benefactor Schlagen GT",
+   "tipo": "esportivo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161651_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "HVY Picape Insurgent Custom",
+   "tipo": "militar (picape blindada armada)",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161658_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "HVY Picape Insurgent Custom",
+   "tipo": "militar (picape blindada armada)",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161704_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Annis Euros",
+   "tipo": "esportivo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161716_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Annis Euros",
+   "tipo": "esportivo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161722_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Annis Euros",
+   "tipo": "esportivo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161727_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Bravado Banshee GTS",
+   "tipo": "esportivo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161734_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Bravado Banshee GTS",
+   "tipo": "esportivo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161820_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Dinka Akuma",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161825_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Dinka Akuma",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161831_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Pegassi Vortex",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161834_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Pegassi Vortex",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161839_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Principe Lectro",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161843_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Principe Lectro",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161848_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Nagasaki Stryder",
+   "tipo": "triciclo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161852_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Nagasaki Stryder",
+   "tipo": "triciclo",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161856_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Principe Diabolus Personalizada",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161904_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Principe Diabolus Personalizada",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161911_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Shitzu Defiler",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161915_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Shitzu Defiler",
+   "tipo": "moto",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161921_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Pegassi Oppressor",
+   "tipo": "moto (com asas e foguete)",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207161924_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Pegassi Oppressor",
+   "tipo": "moto (com asas e foguete)",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162129_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "HVY Scarab Futuraço",
+   "tipo": "carro de arena (blindado de esteira)",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162139_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "HVY Scarab Futuraço",
+   "tipo": "carro de arena (blindado de esteira)",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162146_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "MTL Cerberus Futuraço",
+   "tipo": "carro de arena (caminhão)",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162152_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "MTL Cerberus Futuraço",
+   "tipo": "carro de arena (caminhão)",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162200_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Benefactor Bruiser Futuraço",
+   "tipo": "carro de arena (6x6)",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162207_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Benefactor Bruiser Futuraço",
+   "tipo": "carro de arena (6x6)",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162213_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Vapid Dominator Futuraço",
+   "tipo": "carro de arena",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162218_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Vapid Dominator Futuraço",
+   "tipo": "carro de arena",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162222_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Annis ZR380 Futuraço",
+   "tipo": "carro de arena",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162230_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Annis ZR380 Futuraço",
+   "tipo": "carro de arena",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162239_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Vapid Imperator Futuraço",
+   "tipo": "carro de arena",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162246_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Vapid Imperator Futuraço",
+   "tipo": "carro de arena",
+   "lugar": "Oficina da Arena (Arena War)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162634_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Vapid Caracara 4x4",
+   "tipo": "off-road",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162734_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Vapid Caracara 4x4",
+   "tipo": "off-road",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162749_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Vapid Contender",
+   "tipo": "picape",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162822_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Vapid Contender",
+   "tipo": "picape",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162845_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Bravado Rumpo Personalizado",
+   "tipo": "van off-road",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162910_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Bravado Rumpo Personalizado",
+   "tipo": "van off-road",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162928_1.jpg",
+   "cena": "cartão do veículo na garagem",
+   "veiculo": "Vapid Guardian",
+   "tipo": "caminhão pesado",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "nome no cartão do jogo; HUD com dados da conta",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "cartão do veículo"
+   ],
+   "boa_para_o_site": false,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207162952_1.jpg",
+   "cena": "veículo na garagem",
+   "veiculo": "Vapid Guardian",
+   "tipo": "caminhão pesado",
+   "lugar": "garagem (a identificar)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207163218_1.jpg",
+   "cena": "veículo na rua",
+   "veiculo": "Akula",
+   "tipo": "helicóptero de ataque furtivo",
+   "lugar": "praia de Del Perro (texto do jogo: \"Akula, Helicópteros\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207163241_1.jpg",
+   "cena": "veículo na rua",
+   "veiculo": "Akula",
+   "tipo": "helicóptero de ataque furtivo",
+   "lugar": "praia de Del Perro (texto do jogo: \"Akula, Helicópteros\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 7
+  },
+  {
+   "arquivo": "20261207163756_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Volatol",
+   "tipo": "avião militar (bombardeiro)",
+   "lugar": "praia (texto do jogo: \"Volatol, Aviões\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207163904_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Volatol",
+   "tipo": "avião militar (bombardeiro)",
+   "lugar": "sobre Vespucci/centro de Los Santos",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164346_1.jpg",
+   "cena": "veículo",
+   "veiculo": "RO-86 Alkonost",
+   "tipo": "avião militar (bombardeiro furtivo)",
+   "lugar": "praia de Vespucci (texto do jogo: \"RO-86 Alkonost, Aviões\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164350_1.jpg",
+   "cena": "veículo",
+   "veiculo": "RO-86 Alkonost",
+   "tipo": "avião militar (bombardeiro furtivo)",
+   "lugar": "praia de Vespucci (texto do jogo)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164420_1.jpg",
+   "cena": "veículo",
+   "veiculo": "RO-86 Alkonost",
+   "tipo": "avião militar (bombardeiro furtivo)",
+   "lugar": "Oceano Pacífico (texto do jogo)",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164444_1.jpg",
+   "cena": "veículo",
+   "veiculo": "RO-86 Alkonost",
+   "tipo": "avião militar (bombardeiro furtivo)",
+   "lugar": "sobre a costa de Los Santos",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164619_1.jpg",
+   "cena": "veículo",
+   "veiculo": "FH-1 Hunter",
+   "tipo": "helicóptero de ataque",
+   "lugar": "Hangar (texto do jogo: \"FH-1 Hunter, Helicópteros\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164629_1.jpg",
+   "cena": "veículo",
+   "veiculo": "FH-1 Hunter",
+   "tipo": "helicóptero de ataque",
+   "lugar": "Fort Zancudo, sobre o Hangar A2",
+   "propriedade": "-",
+   "obs": "aviso do cofre do escritório no canto: publicada com recorte",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8,
+   "recorte_esquerda": 0.23
+  },
+  {
+   "arquivo": "20261207164709_1.jpg",
+   "cena": "veículo",
+   "veiculo": "B-11 Strikeforce",
+   "tipo": "avião de ataque",
+   "lugar": "Fort Zancudo, Hangar A2 (texto do jogo)",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164727_1.jpg",
+   "cena": "veículo",
+   "veiculo": "B-11 Strikeforce",
+   "tipo": "avião de ataque",
+   "lugar": "sobre Fort Zancudo",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164828_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Titan 250 D",
+   "tipo": "avião de carga armado",
+   "lugar": "Fort Zancudo (texto do jogo: \"Eberhard Titan 250 D, Aviões\")",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164855_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Titan 250 D",
+   "tipo": "avião de carga armado",
+   "lugar": "Lago Zancudo (texto do jogo cita o Canhão 40mm)",
+   "propriedade": "-",
+   "obs": "aviso do cofre da Agência no canto: publicada com recorte",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8,
+   "recorte_esquerda": 0.26
+  },
+  {
+   "arquivo": "20261207164903_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Titan 250 D",
+   "tipo": "avião de carga armado",
+   "lugar": "Oceano Pacífico",
+   "propriedade": "-",
+   "obs": "aviso do cofre da Agência no canto: publicada com recorte",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8,
+   "recorte_esquerda": 0.23
+  },
+  {
+   "arquivo": "20261207165018_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "Fort Zancudo (texto do jogo: \"F-160 Raiju, Aviões\")",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165027_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "Lago Zancudo",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165029_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "Lago Zancudo",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165033_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "Oceano Pacífico, perto de Fort Zancudo",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165111_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "sobre um iate no mar",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165234_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "praia de Pacific Bluffs (menu Solicitar Aeronave)",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165252_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "praia de Pacific Bluffs (texto do jogo: \"Buckingham DH-7 Iron Mule, Helicópteros\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165300_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "Pacific Bluffs, Del Perro Freeway (texto do jogo)",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165308_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "praia de Pacific Bluffs",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165312_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "praia de Pacific Bluffs",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
   }
  ]
 }

@@ -346,6 +346,24 @@ Um leitor no navegador para as histórias, feito para ler capítulos longos com 
 - **Páginas das histórias** com capas geradas, números e capítulos agrupados por arco; anotações de continuidade ficam escondidas até pedir.
 - **Busca** em todas as histórias, sem acento; o resultado abre o capítulo já no trecho marcado.
 
+### 🧑‍🤝‍🧑 Fotos dos personagens (Equipes da Baluarte)
+
+A página das Equipes mostra o elenco de cada equipe (124 personagens, lista em
+`site/src/personagens.ts`) e o leitor põe a foto ao lado do nome quando o personagem aparece.
+Sem foto, aparecem as iniciais. Para pôr a foto, salve a imagem em `site/public/personagens/`
+com o nome do personagem em minúsculas e sem acento (`doom-slayer.jpg`, `saber.png`,
+`yoji-itami.webp`) ou cole um link em `site/public/personagens/fotos.json`. Detalhes no
+`LEIA-ME.md` daquela pasta.
+
+## 📱 App para celular
+
+O site publicado na Vercel (https://site-woad-five-52.vercel.app) é também um **app instalável** (PWA):
+
+- **Android (Chrome):** abra o site e toque em **Instalar app** (ou menu ⋮ › Instalar app).
+- **iPhone (Safari):** Compartilhar › **Adicionar à Tela de Início**.
+
+O app **se atualiza sozinho com base no site**: toda vez que abre com internet, busca a versão mais nova (cada merge na `main` é publicado pela Vercel) e avisa quando chegam capítulos novos. Sem internet, abre os capítulos já lidos e as histórias baixadas com **Baixar para ler offline**. Arquivos: `site/public/manifest.webmanifest`, `site/public/sw.js` e `site/public/icones/`; instruções completas na página **App** do site.
+
 Se o texto novo for escrito direto nas partes em `historias/`, rode `ferramentas/separador/target/release/separador juntar .` para refazer os originais e o manifesto sem renomear nada.
 
 | Linguagem | Onde | O que faz |
@@ -381,6 +399,20 @@ ferramentas/puxar-issue.sh 13 "originais/História completa — GTA Online, GTA 
 Se um capítulo novo for acrescentado na issue, inclua a linha do título dele em `historias/plano.json` para virar uma parte própria (sem isso ele fica junto do capítulo anterior, sem perder nada).
 
 Também em `docs/`: [inventário do repositório heistcrew](docs/inventario-heistcrew.md) e [catálogo das imagens do GTA Online](docs/catalogo-imagens-gta.md).
+
+**Garagem da 141 (GTA Online), na página Arsenal:** os veículos vêm de `docs/catalogo-imagens-gta.json` e as fotos de `site/public/garagem/`. Quando chegarem prints novas (ex.: os jatos) na branch `imagens-gta-online` do heistcrew, atualize o catálogo (nome, tipo e `fotos_boas`, só prints **sem** nome/rank/dinheiro na tela) e rode:
+
+```bash
+git -C ../heistcrew archive origin/imagens-gta-online "imagens gta onlline" | tar -x -C /tmp
+python3 ferramentas/garagem/fotos.py "/tmp/imagens gta onlline"
+./build.sh
+```
+
+O armamento de cada veículo fica em `site/src/garagem.ts` (`ITENS`).
+
+**Fotos reais no Arsenal da Baluarte:** `python3 ferramentas/arsenal/imagens.py` busca no Wikimedia Commons a foto dos itens que existem de verdade (caças, helicópteros, tanques, fuzis, supercarros…) e só aceita licença livre (domínio público, CC0, CC BY/BY-SA, OGL). Cada cartão mostra autor e licença com link para o original. Para incluir outro item, acrescente a linha `"Nome no arsenal": "Artigo da Wikipédia em inglês"` em `ARTIGOS` e rode de novo.
+
+Os itens de **ficção** (Jaegers, Titãs, Halo, ARMA 3, Godzilla, God Eater, Doom) usam `python3 ferramentas/arsenal/ficcao.py`, que pega a imagem principal da página na wiki da franquia (Fandom). Os direitos continuam com os donos: a imagem vai pequena (640 px), com "© dono · uso de fã, sem fins comerciais" e link para a origem, e é retirada se o dono pedir (apague o .webp e a entrada em `site/public/arsenal/fotos.json`).
 
 # 🗺️ Como começar a ler
 
@@ -449,3 +481,11 @@ Se você está procurando um crossover que mistura:
 ## 🔗 Repositório
 
 [GitHub — Crônicas da Baluarte: Onde os Deuses Sangram](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram)
+
+## ⚔️ Arsenal da Baluarte
+
+A página **Arsenal** (`#/arsenal`, no menu do site) mostra o que a Infinity Dreadnought leva a
+bordo: Jaegers, Titãs, naves, caças, helicópteros, tanques, armas, explosivos e os setores da
+nave, com quantidades e detalhes, além das imagens da Equipe Quebec. Os itens são tirados
+automaticamente do texto `historias/equipes-da-baluarte/01-nave-de-transporte.md` no build
+(`site/src/arsenal.ts`): ao mudar o texto, a página muda junto.

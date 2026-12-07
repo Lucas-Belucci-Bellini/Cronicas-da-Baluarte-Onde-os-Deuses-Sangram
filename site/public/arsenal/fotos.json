@@ -1,0 +1,632 @@
+{
+ "Equipe ECHO (Multifuncional)": {
+  "arquivo": "lockheed-martin-f-35-lightning-ii.webp",
+  "autor": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg"
+ },
+ "Equipe FOXTROTT (Superioridade)": {
+  "arquivo": "lockheed-martin-f-22-raptor.webp",
+  "autor": "F-22_Raptor.JPG: Master Sgt. Andy Dunaway",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_edit1_(cropped).jpg"
+ },
+ "Equipe GOLF (Ataque ao Solo)": {
+  "arquivo": "fairchild-republic-a-10-thunderbolt-ii.webp",
+  "autor": "Master Sgt. William Greer, U.S. Air Force",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Fairchild_Republic_A-10_Thunderbolt_II_-_32156159151.jpg"
+ },
+ "Equipe HOTEL (Interceptação)": {
+  "arquivo": "sukhoi-su-57.webp",
+  "autor": "Anna Zvereva from Tallinn, Estonia",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Sukhoi_Design_Bureau,_054,_Sukhoi_T-50_(Su-57_prototype)_(49581303977).jpg"
+ },
+ "Lockheed Martin F-35C (Versão para porta-aviões)": {
+  "arquivo": "lockheed-martin-f-35-lightning-ii.webp",
+  "autor": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg"
+ },
+ "Lockheed Martin F-22 Raptor": {
+  "arquivo": "lockheed-martin-f-22-raptor.webp",
+  "autor": "F-22_Raptor.JPG: Master Sgt. Andy Dunaway",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_edit1_(cropped).jpg"
+ },
+ "Fairchild Republic A-10C \"Warthog\"": {
+  "arquivo": "fairchild-republic-a-10-thunderbolt-ii.webp",
+  "autor": "Master Sgt. William Greer, U.S. Air Force",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Fairchild_Republic_A-10_Thunderbolt_II_-_32156159151.jpg"
+ },
+ "Sukhoi Su-57 \"Felon\"": {
+  "arquivo": "sukhoi-su-57.webp",
+  "autor": "Anna Zvereva from Tallinn, Estonia",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Sukhoi_Design_Bureau,_054,_Sukhoi_T-50_(Su-57_prototype)_(49581303977).jpg"
+ },
+ "UH-60 Black Hawks": {
+  "arquivo": "sikorsky-uh-60-black-hawk.webp",
+  "autor": "147th Aviation Regiment",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg"
+ },
+ "UH-60 Black Hawk": {
+  "arquivo": "sikorsky-uh-60-black-hawk.webp",
+  "autor": "147th Aviation Regiment",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg"
+ },
+ "AH-64 Apache Guardian": {
+  "arquivo": "boeing-ah-64-apache.webp",
+  "autor": "\"Photo Courtesy of U.S. Army\" - by Tech. Sgt. Andy Dunaway",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:AH-64D_Apache_Longbow.jpg"
+ },
+ "V-22 Osprey": {
+  "arquivo": "bell-boeing-v-22-osprey.webp",
+  "autor": "FOX 52",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:MV-22_mcas_Miramar_2014.JPG"
+ },
+ "CH-47 Chinook": {
+  "arquivo": "boeing-ch-47-chinook.webp",
+  "autor": "Sgt. Steven Galimore",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:CH-47_assigned_to_3rd_General_Support_Aviation_Battalion,_82nd_Combat_Aviation_Brigade.jpg"
+ },
+ "AH-1Z Viper": {
+  "arquivo": "bell-ah-1z-viper.webp",
+  "autor": "Cpl. Jonathan L. Gonzalez",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:AH-1Z_attack_helicopter_with_Marine_Light_Attack_Helicopter_Squadron_775_Group_41,_execute_pre-flight_checks_and_procedures_(cropped).jpg"
+ },
+ "Little Bird": {
+  "arquivo": "md-helicopters-mh-6-little-bird.webp",
+  "autor": "US Army",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:MH-6_little-bird_arch._1994.jpg"
+ },
+ "Drones Ala (Loyal Wingman)": {
+  "arquivo": "boeing-mq-28-ghost-bat.webp",
+  "autor": "U.S. Air Force photo by Senior Airman Adrien Tran",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:MQ-28_Ghost_Bat_prepares_to_conduct_a_taxi_test_during_Exercise_Valiant_Shield_2026_at_Rota.jpg"
+ },
+ "M1114 (Blindagem Reforçada)": {
+  "arquivo": "humvee.webp",
+  "autor": "U.S. Marine Corps photo by Lance Cpl. Olivia G. Ortiz/Released",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2015_MCAS_Beaufort_Air_Show_041215-M-CG676-161.jpg"
+ },
+ "M1117 Guardian (ASV)": {
+  "arquivo": "m1117-armored-security-vehicle.webp",
+  "autor": "Spc. Micah E. Clare, U.S. Army",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:M1117_Armored_Security_Vehicle.jpg"
+ },
+ "HMMWV Avenger (Defesa Aérea)": {
+  "arquivo": "an-twq-1-avenger.webp",
+  "autor": "Wikimedia Commons",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Avenger_missile.jpg"
+ },
+ "HMMWV Avenger": {
+  "arquivo": "an-twq-1-avenger.webp",
+  "autor": "Wikimedia Commons",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Avenger_missile.jpg"
+ },
+ "Oshkosh M-ATV": {
+  "arquivo": "oshkosh-m-atv.webp",
+  "autor": "https://oshkoshdefense.com/photo-gallery/?category=Vehicles",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:M-ATV_LiveFireDemo_Photo3.jpg"
+ },
+ "M1120 HEMTT (Cavalos Mecânicos)": {
+  "arquivo": "heavy-expanded-mobility-tactical-truck.webp",
+  "autor": "Staff Sgt. Charles Rivezzo",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:HEMTT_M1120A4_in_B-kit_configuration.jpg"
+ },
+ "M1A2 Abrams SEPv4": {
+  "arquivo": "m1-abrams.webp",
+  "autor": "Spc. Kali Ecton",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg"
+ },
+ "T-14 Armata": {
+  "arquivo": "t-14-armata.webp",
+  "autor": "Vitaly V. Kuzmin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:VDayRehearsal05052016-28.jpg"
+ },
+ "T-90MS \"Proryv\"": {
+  "arquivo": "t-90.webp",
+  "autor": "Ministry of Defence of the Russian Federation",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:T-90M.jpg"
+ },
+ "M104 Wolverine": {
+  "arquivo": "m104-wolverine.webp",
+  "autor": "20th Engineers Bn",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:M104_Wolverine.jpg"
+ },
+ "Veículos de Recuperação M88A2": {
+  "arquivo": "m88-recovery-vehicle.webp",
+  "autor": "baku13",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:M88_Armored_Recovery_Vehicle_in_pm.jpg"
+ },
+ "M2A4 Bradley (EUA)": {
+  "arquivo": "m2-bradley.webp",
+  "autor": "SGT. Brian Cumper",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg"
+ },
+ "Stryker ICV": {
+  "arquivo": "stryker.webp",
+  "autor": "U.S. Army",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Stryker_ICV_front_q.jpg"
+ },
+ "BMP-3 (Rússia)": {
+  "arquivo": "bmp-3.webp",
+  "autor": "Vitaly V. Kuzmin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Army2016demo-011.jpg"
+ },
+ "BTR-82A": {
+  "arquivo": "btr-80.webp",
+  "autor": "Vitaly V. Kuzmin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2011_Moscow_Victory_Day_Parade_(360-06)_(cropped).jpg"
+ },
+ "Sistemas M6 Linebacker": {
+  "arquivo": "m6-linebacker.webp",
+  "autor": "Sgt. Eric Garland",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Decisive_Action_Rotation_13-04_130218-A-ML570-001.jpg"
+ },
+ "HK416 & M4A1 (Mod. Baluarte)": {
+  "arquivo": "heckler-koch-hk416.webp",
+  "autor": "Dybdal.",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:HK416N.png"
+ },
+ "SCAR-H (7.62mm)": {
+  "arquivo": "fn-scar.webp",
+  "autor": "United States Special Operations Command",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:FN_SCAR-L_and_SCAR-H.png"
+ },
+ "Barrett M82 / M107 (.50 BMG)": {
+  "arquivo": "barrett-m82.webp",
+  "autor": "MathKnight and Zachi Evenor",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Barrett-M82A1-Independence-Day-2017-IZE-048-white.jpg"
+ },
+ "L115A3 (AWM)": {
+  "arquivo": "accuracy-international-awm.webp",
+  "autor": "Source: Vitaly V. KuzminDerivative: User:MathKnight",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:AWM-338-white.jpg"
+ },
+ "M249 SAW & M240B": {
+  "arquivo": "m249-light-machine-gun.webp",
+  "autor": "Photo Courtesy of PEO Soldier",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:PEO_M249_Para_ACOG.jpg"
+ },
+ "M134 Minigun": {
+  "arquivo": "m134-minigun.webp",
+  "autor": "Noah Wulf",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:HH-60G_M134.jpg"
+ },
+ "M32 MGL (Lançador Múltiplo)": {
+  "arquivo": "milkor-mgl.webp",
+  "autor": "Armémuseum",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:40_mm_granatrevolver_Armscor_MGL_(1)_(cropped).jpg"
+ },
+ "M320 GL": {
+  "arquivo": "m320-grenade-launcher-module.webp",
+  "autor": "Photo Courtesy of PEO Soldier",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:PEO_M320_Grenade_Launcher.jpg"
+ },
+ "Granadas de Fragmentação M67": {
+  "arquivo": "m67-grenade.webp",
+  "autor": "Wikimedia Commons",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:M67b.jpg"
+ },
+ "Flashbangs e Fumígenas": {
+  "arquivo": "stun-grenade.webp",
+  "autor": "US DOD",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:M-84-Flash-Bang-Grenade.jpg"
+ },
+ "Cargas de C4 (Composição 4)": {
+  "arquivo": "c-4-explosive.webp",
+  "autor": "Senior Airman Rusty Frank",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Exploding_pumpkins_131106-F-YU668-233.jpg"
+ },
+ "Minas Terrestres e Sensores de Proximidade": {
+  "arquivo": "m18-claymore-mine.webp",
+  "autor": "Wikimedia Commons",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:US_M18a1_claymore_mine.jpg"
+ },
+ "GPNVG-18 (Visão Quádrupla)": {
+  "arquivo": "night-vision-device.webp",
+  "autor": "Photo Courtesy of PEO Soldier.\n\nOriginal uploader was Koalorka at en.wikipedia",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:PEO_ANAVS-6_NVG.jpg"
+ },
+ "B-52H Stratofortress": {
+  "arquivo": "boeing-b-52-stratofortress.webp",
+  "autor": "Airman 1st Class Victor J. Caputo",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_(cropped).jpg"
+ },
+ "B-21 Raider": {
+  "arquivo": "northrop-grumman-b-21-raider.webp",
+  "autor": "USAF",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:B-21-in-flight.jpg"
+ },
+ "Classe AC-130 \"Starship\"": {
+  "arquivo": "lockheed-ac-130.webp",
+  "autor": "MSgt Christopher Boitz",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:AC-130_(5872).jpg"
+ },
+ "Submarinos de Ataque e Escolta": {
+  "arquivo": "virginia-class-submarine.webp",
+  "autor": "U.S. Navy photo by General Dynamics Electric Boat",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg"
+ },
+ "SDV": {
+  "arquivo": "seal-delivery-vehicle.webp",
+  "autor": "U.S. Navy photo by Chief Photographer's Mate Andrew McKaskle",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:US_Navy_050505-N-3093M-007_Members_of_SEAL_Delivery_Vehicle_Team_Two_(SDVT-2)_prepare_to_launch_one_of_the_team%27s_SEAL_Delivery_Vehicles_(SDV)_from_the_back_of_the_Los_Angeles-class_attack_submarine_USS_Philadelphia_(SSN_690).jpg"
+ },
+ "UUV - Drones Subaquáticos": {
+  "arquivo": "unmanned-underwater-vehicle.webp",
+  "autor": "Olivier Dugornay (IFREMER, Pôle Images, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Campagne_ESSULYX22-A_-_Le_sous-marin_autonome_Ulyx_affleurant_la_surface_(Ifremer_00765-87749_-_46651).jpg"
+ },
+ "Mustang GT Baluarte Edition": {
+  "arquivo": "ford-mustang-sixth-generation.webp",
+  "autor": "Vauxford",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2019_Ford_Mustang_GT_5.0_facelift.jpg"
+ },
+ "Bugatti Bolide (Baluarte Spec)": {
+  "arquivo": "bugatti-bolide.webp",
+  "autor": "Mr.choppers",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2025_Bugatti_Bolide_in_Black,_front_left_(Miller).jpg"
+ },
+ "Koenigsegg Jesko Absolut": {
+  "arquivo": "koenigsegg-jesko.webp",
+  "autor": "Matti Blume",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:GIMS_2019,_Le_Grand-Saconnex_(GIMS0833).jpg"
+ },
+ "Rimac Nevera (Elétrico/Argent)": {
+  "arquivo": "rimac-nevera.webp",
+  "autor": "MrWalkr",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rimac_Nevera.jpg"
+ },
+ "Lamborghini Urus (Militarizada)": {
+  "arquivo": "lamborghini-urus.webp",
+  "autor": "Alexander Migl",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg"
+ },
+ "Agricultura Hidropônica": {
+  "arquivo": "vertical-farming.webp",
+  "autor": "Valcenteu",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:VertiCrop.jpg"
+ },
+ "B-2 Spirit": {
+  "arquivo": "northrop-b-2-spirit.webp",
+  "autor": "Royal Air Force",
+  "licenca": "OGL v1.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg"
+ },
+ "Gipsy Danger & Gipsy Avenger": {
+  "arquivo": "ficcao-gipsy-danger.webp",
+  "autor": "Pacific Rim Wiki (Fandom)",
+  "licenca": "© Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://pacificrim.fandom.com/wiki/Gipsy_Danger_(Jaeger)"
+ },
+ "Striker Eureka": {
+  "arquivo": "ficcao-striker-eureka.webp",
+  "autor": "Pacific Rim Wiki (Fandom)",
+  "licenca": "© Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://pacificrim.fandom.com/wiki/Striker_Eureka_(Jaeger)"
+ },
+ "Cherno Alpha": {
+  "arquivo": "ficcao-cherno-alpha.webp",
+  "autor": "Pacific Rim Wiki (Fandom)",
+  "licenca": "© Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://pacificrim.fandom.com/wiki/Cherno_Alpha_(Jaeger)"
+ },
+ "Crimson Typhoon": {
+  "arquivo": "ficcao-crimson-typhoon.webp",
+  "autor": "Pacific Rim Wiki (Fandom)",
+  "licenca": "© Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://pacificrim.fandom.com/wiki/Crimson_Typhoon_(Jaeger)"
+ },
+ "Coyote Tango & Tacit Ronin": {
+  "arquivo": "ficcao-coyote-tango.webp",
+  "autor": "Pacific Rim Wiki (Fandom)",
+  "licenca": "© Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://pacificrim.fandom.com/wiki/Coyote_Tango_(Jaeger)"
+ },
+ "Classe Imperator (Magnificat Bellum)": {
+  "arquivo": "ficcao-imperator-titan.webp",
+  "autor": "Warhammer 40k Wiki (Fandom)",
+  "licenca": "© Games Workshop · uso de fã, sem fins comerciais",
+  "fonte": "https://warhammer40k.fandom.com/wiki/Imperator-class_Titan"
+ },
+ "Classes Warlord e Reaver": {
+  "arquivo": "ficcao-warlord-titan.webp",
+  "autor": "Warhammer 40k Wiki (Fandom)",
+  "licenca": "© Games Workshop · uso de fã, sem fins comerciais",
+  "fonte": "https://warhammer40k.fandom.com/wiki/Warlord-class_Titan"
+ },
+ "Classe Warhound": {
+  "arquivo": "ficcao-warhound-titan.webp",
+  "autor": "Warhammer 40k Wiki (Fandom)",
+  "licenca": "© Games Workshop · uso de fã, sem fins comerciais",
+  "fonte": "https://warhammer40k.fandom.com/wiki/Warhound-class_Titan"
+ },
+ "Thunderhawk Gunships": {
+  "arquivo": "ficcao-thunderhawk.webp",
+  "autor": "Warhammer 40k Wiki (Fandom)",
+  "licenca": "© Games Workshop · uso de fã, sem fins comerciais",
+  "fonte": "https://warhammer40k.fandom.com/wiki/Thunderhawk"
+ },
+ "Orion Assault Transports (Adeptus Custodes)": {
+  "arquivo": "ficcao-orion-assault-dropship.webp",
+  "autor": "Warhammer 40k Wiki (Fandom)",
+  "licenca": "© Games Workshop · uso de fã, sem fins comerciais",
+  "fonte": "https://warhammer40k.fandom.com/wiki/Orion_Assault_Dropship"
+ },
+ "Stormhawk Interceptors": {
+  "arquivo": "ficcao-stormhawk-interceptor.webp",
+  "autor": "Warhammer 40k Wiki (Fandom)",
+  "licenca": "© Games Workshop · uso de fã, sem fins comerciais",
+  "fonte": "https://warhammer40k.fandom.com/wiki/Stormhawk_Interceptor"
+ },
+ "BT-7274": {
+  "arquivo": "ficcao-bt-7274.webp",
+  "autor": "Titanfall Wiki (Fandom)",
+  "licenca": "© Respawn Entertainment / EA · uso de fã, sem fins comerciais",
+  "fonte": "https://titanfall.fandom.com/wiki/BT-7274"
+ },
+ "Canhões MAC de Super-Densidade": {
+  "arquivo": "ficcao-magnetic-accelerator-cannon.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/Magnetic_Accelerator_Cannon"
+ },
+ "Baterias de Mísseis Archer (Saturação Global)": {
+  "arquivo": "ficcao-archer-missile.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/Archer_Missile"
+ },
+ "Fragatas de Classe Strident (UNSC)": {
+  "arquivo": "ficcao-strident-class-heavy-frigate.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/Strident-Class_Heavy_Frigate"
+ },
+ "D77-TC Pelicans": {
+  "arquivo": "ficcao-d77-tc-pelican.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/D77-TC_Pelican"
+ },
+ "Cápsulas SOEIV (Human Entry Vehicles)": {
+  "arquivo": "ficcao-single-occupant-exoatmospheric-insertion-vehicle.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/Single_Occupant_Exoatmospheric_Insertion_Vehicle"
+ },
+ "M12 Warthog (FAV)": {
+  "arquivo": "ficcao-m12-force-application-vehicle.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/M12_Force_Application_Vehicle"
+ },
+ "M274 Mongoose": {
+  "arquivo": "ficcao-m274-ultra-light-all-terrain-vehicle.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/M274_Ultra-Light_All-Terrain_Vehicle"
+ },
+ "M808 Scorpion": {
+  "arquivo": "ficcao-m808-scorpion.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/M808_Main_Battle_Tank"
+ },
+ "M850 Grizzly": {
+  "arquivo": "ficcao-m850-grizzly.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/M850_Main_Battle_Tank"
+ },
+ "M850 Grizzly (Apoio de Infantaria)": {
+  "arquivo": "ficcao-m850-grizzly.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/M850_Main_Battle_Tank"
+ },
+ "M510 Mammoth": {
+  "arquivo": "ficcao-m510-mammoth.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/M510_Siegework/Ultra-Heavy_Mobile_Anti-Aircraft_Weapons_Platform"
+ },
+ "MA5D Individual Combat Weapon System (UNSC)": {
+  "arquivo": "ficcao-ma5d-individual-combat-weapon-system.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/MA5D_Individual_Combat_Weapon_System"
+ },
+ "BR55 Battle Rifle (Halo)": {
+  "arquivo": "ficcao-br55-battle-rifle.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/BR55_Service_Rifle"
+ },
+ "Lançadores M41 SPNKr": {
+  "arquivo": "ficcao-m41-rocket-launcher.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/M41_Surface-to-Surface_Rocket_Medium_Anti-Vehicle/Assault_Weapon"
+ },
+ "Granadas de Plasma (Covenant Tech)": {
+  "arquivo": "ficcao-type-1-antipersonnel-grenade.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/Type-1_Antipersonnel_Grenade"
+ },
+ "Cortana (Defesa e Tática)": {
+  "arquivo": "ficcao-cortana.webp",
+  "autor": "Halo Wiki (Fandom)",
+  "licenca": "© Microsoft / Halo Studios · uso de fã, sem fins comerciais",
+  "fonte": "https://halo.fandom.com/wiki/Cortana"
+ },
+ "Hunter (MRAP)": {
+  "arquivo": "ficcao-hunter-mrap.webp",
+  "autor": "ARMA Wiki (Fandom)",
+  "licenca": "© Bohemia Interactive · uso de fã, sem fins comerciais",
+  "fonte": "https://armedassault.fandom.com/wiki/Hunter"
+ },
+ "Ifrit": {
+  "arquivo": "ficcao-ifrit.webp",
+  "autor": "ARMA Wiki (Fandom)",
+  "licenca": "© Bohemia Interactive · uso de fã, sem fins comerciais",
+  "fonte": "https://armedassault.fandom.com/wiki/Ifrit"
+ },
+ "Strider": {
+  "arquivo": "ficcao-strider.webp",
+  "autor": "ARMA Wiki (Fandom)",
+  "licenca": "© Bohemia Interactive · uso de fã, sem fins comerciais",
+  "fonte": "https://armedassault.fandom.com/wiki/Strider"
+ },
+ "T-100 Varsuk": {
+  "arquivo": "ficcao-t-100-varsuk.webp",
+  "autor": "ARMA Wiki (Fandom)",
+  "licenca": "© Bohemia Interactive · uso de fã, sem fins comerciais",
+  "fonte": "https://armedassault.fandom.com/wiki/T-100_Varsuk"
+ },
+ "MBT-52 Kuma": {
+  "arquivo": "ficcao-mbt-52-kuma.webp",
+  "autor": "ARMA Wiki (Fandom)",
+  "licenca": "© Bohemia Interactive · uso de fã, sem fins comerciais",
+  "fonte": "https://armedassault.fandom.com/wiki/MBT-52_Kuma"
+ },
+ "AMV-7 Marshall": {
+  "arquivo": "ficcao-amv-7-marshall.webp",
+  "autor": "ARMA Wiki (Fandom)",
+  "licenca": "© Bohemia Interactive · uso de fã, sem fins comerciais",
+  "fonte": "https://armedassault.fandom.com/wiki/AMV-7_Marshall"
+ },
+ "AFV Gorgon": {
+  "arquivo": "ficcao-afv-4-gorgon.webp",
+  "autor": "ARMA Wiki (Fandom)",
+  "licenca": "© Bohemia Interactive · uso de fã, sem fins comerciais",
+  "fonte": "https://armedassault.fandom.com/wiki/AFV-4_Gorgon"
+ },
+ "IFV-6c Panther": {
+  "arquivo": "ficcao-ifv-6c-panther.webp",
+  "autor": "ARMA Wiki (Fandom)",
+  "licenca": "© Bohemia Interactive · uso de fã, sem fins comerciais",
+  "fonte": "https://armedassault.fandom.com/wiki/IFV-6c_Panther"
+ },
+ "Godzilla": {
+  "arquivo": "ficcao-godzilla-monsterverse.webp",
+  "autor": "Godzilla Wiki (Fandom)",
+  "licenca": "© Toho / Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://godzilla.fandom.com/wiki/Godzilla_(MonsterVerse)"
+ },
+ "Kong": {
+  "arquivo": "ficcao-kong-monsterverse.webp",
+  "autor": "Godzilla Wiki (Fandom)",
+  "licenca": "© Toho / Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://godzilla.fandom.com/wiki/King_Kong_(MonsterVerse)"
+ },
+ "Shimo": {
+  "arquivo": "ficcao-shimo.webp",
+  "autor": "Godzilla Wiki (Fandom)",
+  "licenca": "© Toho / Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://godzilla.fandom.com/wiki/Shimo"
+ },
+ "Mothra": {
+  "arquivo": "ficcao-mothra-monsterverse.webp",
+  "autor": "Godzilla Wiki (Fandom)",
+  "licenca": "© Toho / Legendary Pictures · uso de fã, sem fins comerciais",
+  "fonte": "https://godzilla.fandom.com/wiki/Mothra_(MonsterVerse)"
+ },
+ "God Arcs Adaptativas (New-Type)": {
+  "arquivo": "ficcao-god-arc.webp",
+  "autor": "God Eater Wiki (Fandom)",
+  "licenca": "© Bandai Namco · uso de fã, sem fins comerciais",
+  "fonte": "https://godeater.fandom.com/wiki/God_Arc"
+ },
+ "Modelos Adaptativos (New-Type)": {
+  "arquivo": "ficcao-new-type-god-arc.webp",
+  "autor": "God Eater Wiki (Fandom)",
+  "licenca": "© Bandai Namco · uso de fã, sem fins comerciais",
+  "fonte": "https://godeater.fandom.com/wiki/God_Arc"
+ },
+ "Armas Especiais do Slayer": {
+  "arquivo": "ficcao-bfg-9000.webp",
+  "autor": "Doom Wiki (Fandom)",
+  "licenca": "© id Software / Bethesda · uso de fã, sem fins comerciais",
+  "fonte": "https://doom.fandom.com/wiki/BFG9000"
+ },
+ "Super Shotgun (Slayer)": {
+  "arquivo": "ficcao-super-shotgun.webp",
+  "autor": "Doom Wiki (Fandom)",
+  "licenca": "© id Software / Bethesda · uso de fã, sem fins comerciais",
+  "fonte": "https://doom.fandom.com/wiki/Super_shotgun"
+ },
+ "O Crisol (Doom Slayer)": {
+  "arquivo": "ficcao-crucible.webp",
+  "autor": "Doom Wiki (Fandom)",
+  "licenca": "© id Software / Bethesda · uso de fã, sem fins comerciais",
+  "fonte": "https://doom.fandom.com/wiki/Crucible"
+ },
+ "O Crisol e a Lâmina de Sentinela": {
+  "arquivo": "ficcao-crucible.webp",
+  "autor": "Doom Wiki (Fandom)",
+  "licenca": "© id Software / Bethesda · uso de fã, sem fins comerciais",
+  "fonte": "https://doom.fandom.com/wiki/Crucible"
+ },
+ "VEGA (Processamento de Dados)": {
+  "arquivo": "ficcao-vega.webp",
+  "autor": "Doom Wiki (Fandom)",
+  "licenca": "© id Software / Bethesda · uso de fã, sem fins comerciais",
+  "fonte": "https://doom.fandom.com/wiki/VEGA"
+ }
+}
