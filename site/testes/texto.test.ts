@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { dividirCapitulos, ehCapitulo, limparTitulos, normalizar, trechos, trocarImagens } from '../src/texto.ts';
+import { contarPalavras, dividirCapitulos, ehCapitulo, ehExtra, limparTitulos, normalizar, separarTitulo, tirarTitulosDoTopo, trechos, trocarImagens } from '../src/texto.ts';
 
 const historias = join(import.meta.dirname, '../../historias');
 
@@ -28,6 +28,27 @@ test('dividir em capítulos não perde nenhum caractere de nenhuma parte', () =>
       assert.equal(caps.map((c) => c.markdown).join(''), md, `${pasta.name}/${arq}`);
     }
   }
+});
+
+test('separa número e nome do capítulo nos formatos usados', () => {
+  assert.deepEqual(separarTitulo('Cap 1  Círculo de Fogo: A Chegada do Caos'), {
+    numero: '1', nome: 'Círculo de Fogo: A Chegada do Caos', completo: 'Capítulo 1 — Círculo de Fogo: A Chegada do Caos',
+  });
+  assert.equal(separarTitulo('Capítulo 18 — Quando a Espera Termina').nome, 'Quando a Espera Termina');
+  assert.equal(separarTitulo('Capítulo 3: O Fantasma').numero, '3');
+  assert.equal(separarTitulo('Nave de transporte').numero, null);
+});
+
+test('tira só os títulos repetidos do topo do capítulo', () => {
+  const md = '# A Chegada do Caos\n## **Cap 1  Círculo de Fogo**\n\n### ** O Gênesis**\n\nTexto.';
+  assert.equal(tirarTitulosDoTopo(md, ['A Chegada do Caos', 'Cap 1 Círculo de Fogo']), '### ** O Gênesis**\n\nTexto.');
+  assert.equal(tirarTitulosDoTopo('Texto direto.', ['X']), 'Texto direto.');
+});
+
+test('partes de apoio e contagem de palavras', () => {
+  assert.ok(ehExtra('Registro de continuidade — capítulos 1 a 52'));
+  assert.ok(!ehExtra('Capítulo 52 — Uma oportunidade diferente'));
+  assert.equal(contarPalavras(' — Olá,  mundo!\n'), 3);
 });
 
 test('limpa negrito quebrado só em títulos', () => {

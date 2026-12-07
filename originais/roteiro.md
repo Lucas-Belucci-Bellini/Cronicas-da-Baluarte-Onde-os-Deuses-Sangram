@@ -12,6 +12,8 @@
 
 **(quando eu falo as equipes da baluarte eu falo de todos então tirando os veiculos de transportes, todos de alfa a sierra e autobots e bt andam juntos, os veiculos normalmente ficam na Infinity Dreadnought)**
 
+**()**
+
 **(escreve aqui, nada de criar documento)**
 
 **(O Arthur e sylvie só se comunicam pela mente tá, o mesmo para Slayer e serrat)**
@@ -572,7 +574,106 @@ O conjurador abaixa o braço abruptamente e estala os dedos, ou aponta o dedo in
 **Arthur:**
 **"Pronto, agora tem uma coruja no meu ombro "**
 
-(A )
+**Gideon:**
+**"Oho, Parece Que A Diretora Goodsky Está te chamando, Eu acho que vc não poder acompanhar o resto da minha aula, pode ir moleque"**
+
+**Arthur se levanta para ir embora**
+
+**Gideon:**
+**"Ah, verdade antes que eu esqueça avisa para o slayer que não tem material aqui que sirva de saco de pancadas para ele, a menos que vc encontre algo que aguente mais 500 toneladas, ai sim eu consigo contruir um boneco de treino para ele"**
 
 **Arthur:**
-**""**
+**"Blz eu aviso"**
+
+<!-- fora da sala
+    no corredor
+
+-->
+
+**Arthur:**
+**"Por Quanto tempo vcs vão continuar Brigado?, eu recomendo que os 2 parem"**
+
+<!-- 
+
+o arthur olha para a pessoa saindo da sala da diretora e era a Kathyln
+
+-->
+
+**Arthur:**
+**Pensando "Agora fudeu"**
+
+**Arthur:**
+**"Me Chamou Diretora Goodsky?"**
+
+**Arthur:**
+**Pensando "Merda ela deva estar puta tmb"**
+
+**Goodsky:**
+**"Por Favor, sente se"**
+
+**Arthur:**
+**"Olha sobre a minha luta com o Professor Geist, eu passei um pouco do limite, mas eu só fiz isso porque el..."**
+
+**Goodsky:**
+**"Não te chamei aqui Para falar Sobre o Professor Geist, mesmo que vc tenha casualmente levado a sala inteira para outro lugar, que literalemente estava em guerra"**
+
+**Arthur:**
+**"Então..."**
+
+**Goodsky:**
+**"Hmmm..."**
+
+**Arthur:**
+**"....???, então?"**
+
+**Goodsky:**
+**"Gostaria de Ser O Professor interino Para sua Disciplina De manipulação pratica de mana?"**
+
+<!--
+Um silencio absurdo durou 30 segundos ai o arthur solta
+-->
+
+**Arthur:**
+**"Tem alguem atrás de mim?"**
+
+**Goodsky:**
+**"Estou falando com vc, querido"**
+
+**Arthur:**
+**"O que Exatamente a kathyln te disse para chegar nesse ponto?"**
+
+**Goodsky:**
+**"Está chamando a princesa pelo primeiro nome agora, não é?, vai ser um problema se vc roubar o coração das duas princesas, arthur , não quero ver uma guerra civil causada por vc "**
+
+**Arthur:**
+**"não vamos brincar com essas coisas..., de qualquer forma estava brincando, né? sou um estudante que nem terminou seu primeiro dia de aula, e é possivel ser estudante e professor ao mesmo tempo?"**
+
+
+**Goodsky:**
+**"Corrigindo, vc é um membro da baluarte no primeiro dia de aula, mas a verdade é bem simples, se é permitido? é , contanto que eu diga , já houve casos de veternaos muito qualificados ensinarem materias basicas, vc não é tão especial , na verdade é mas não é o primeiro a fazer isso "**
+
+**Arthur:**
+**"e sobre o Geist?"**
+
+**Goodsky:**
+**"Acabamos de demitir o professor Geist da academia, não fique surpresso, comecei uma investigação assim que fiquei sabendo... e com a ajuda da princesa kathyln, geist não teve como se defender, inclusive eu nunca vi a princessa tão brava como estava hj, com esse caso"**
+
+**Arthur:**
+**"é mesmo, bom de qualquer forma, eu não entendo porque vc está..."**
+
+
+**Goodsky:**
+**"Abriu uma vaga e eu quero que vc a preencha, não tenho segundas intenções dessa vez, Arthur, então precisa ficar desconfiado, mas acredito que seja uma boa oportunidade de construir sua reputação sem precisar sair por aí derrotando meus professores, vc ficaria em evidencia até certo ponto, mas vou estar atenta para te defender, se isso for necessario"**
+
+**Arthur:**
+**"vai ter pais reclamando"**
+
+**Goodsky:**
+**"Podem reclamar o quanto quiserem, e a diretora sou eu, alem disso é mais facil do que simplesmente cancelar uma materia"**
+
+**Arthur:**
+**"Blz, mas eu preciso de um favor coloca o wade wilson ou melhor o deadpool na minha com presença obrigatoria, prefiro ficar de olho nele"**
+
+**Goodsky:**
+**"Tenho certeza que vc fará um trabalho  excelente"**
+

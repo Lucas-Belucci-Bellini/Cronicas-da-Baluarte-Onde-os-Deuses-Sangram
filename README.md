@@ -337,7 +337,16 @@ Os pontos de corte ficam em `historias/plano.json`; os tamanhos e SHA-256 de cad
 
 # 🖥️ Site de leitura (Biblioteca Baluarte)
 
-Um leitor no navegador para as histórias, com um capítulo por página, busca sem acento, tamanho de letra, temas noite/sépia/dia e "continuar de onde parei".
+Um leitor no navegador para as histórias, feito para ler capítulos longos com conforto:
+
+- **Leitor sem distrações**: coluna de texto confortável, barra que some ao rolar, progresso do capítulo, capitular, falas destacadas (com o nome de quem fala quando o texto usa `**Nome:** —`) e separador de cena.
+- **Painel "Aa"**: temas noite, preto (OLED), sépia e papel; letra Literata, Inter ou hiperlegível; tamanho, espaço entre linhas, largura da coluna e texto justificado.
+- **Sumário lateral** com filtro, **próximo capítulo** em destaque no fim, atalhos <kbd>←</kbd> <kbd>→</kbd> <kbd>S</kbd> <kbd>A</kbd>.
+- **Progresso salvo** por capítulo (marca de lido, "continuar lendo" na biblioteca, porcentagem por história).
+- **Páginas das histórias** com capas geradas, números e capítulos agrupados por arco; anotações de continuidade ficam escondidas até pedir.
+- **Busca** em todas as histórias, sem acento; o resultado abre o capítulo já no trecho marcado.
+
+Se o texto novo for escrito direto nas partes em `historias/`, rode `ferramentas/separador/target/release/separador juntar .` para refazer os originais e o manifesto sem renomear nada.
 
 | Linguagem | Onde | O que faz |
 |---|---|---|

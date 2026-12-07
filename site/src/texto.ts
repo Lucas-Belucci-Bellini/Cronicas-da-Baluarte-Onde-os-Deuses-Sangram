@@ -87,6 +87,58 @@ export function trocarImagens(markdown: string, mapa: Record<string, string>, ba
   );
 }
 
+export interface TituloCapitulo {
+  numero: string | null;
+  nome: string;
+  completo: string;
+}
+
+/** "Cap 1  Círculo de Fogo" / "Capítulo 3: X" / "Capítulo 18 — X" -> número e nome. */
+export function separarTitulo(titulo: string): TituloCapitulo {
+  const t = titulo.replace(/\s+/g, ' ').trim();
+  const m = t.match(/^(?:Cap(?:[íi]tulo)?\.?)\s*(\d+)\s*(?:[:\-–—.]\s*)?(.*)$/i);
+  if (m) {
+    const nome = m[2].trim();
+    return {
+      numero: m[1],
+      nome: nome || `Capítulo ${m[1]}`,
+      completo: nome ? `Capítulo ${m[1]} — ${nome}` : `Capítulo ${m[1]}`,
+    };
+  }
+  return { numero: null, nome: t, completo: t };
+}
+
+/** Partes de apoio (registros, referências, abertura) aparecem mais discretas no índice. */
+export function ehExtra(titulo: string): boolean {
+  return /registro de continuidade|refer[eê]ncias|^abertura|imagens/i.test(titulo);
+}
+
+const chave = (s: string) => normalizar(tituloLimpo(s)).replace(/[^a-z0-9]/g, '');
+
+/**
+ * Só para exibir: tira do começo do capítulo os títulos que já aparecem no cabeçalho
+ * da página (o nome do arco e o do capítulo), para não ler o mesmo título três vezes.
+ * Para no primeiro parágrafo ou título diferente. O arquivo não é alterado.
+ */
+export function tirarTitulosDoTopo(markdown: string, titulos: string[]): string {
+  const alvos = new Set(titulos.map(chave).filter(Boolean));
+  const linhas = markdown.split('\n');
+  let i = 0;
+  while (i < linhas.length) {
+    const l = linhas[i].trim();
+    if (l === '') { i++; continue; }
+    if (/^#{1,6}\s/.test(l) && alvos.has(chave(l))) { i++; continue; }
+    break;
+  }
+  return linhas.slice(i).join('\n');
+}
+
+/** Mesma regra do contador em Assembly/WebAssembly: palavra = bytes sem espaço ASCII. */
+export function contarPalavras(texto: string): number {
+  const m = texto.match(/[^ \t\n\v\f\r]+/g);
+  return m ? m.length : 0;
+}
+
 export interface Trecho {
   pos: number;
   trecho: string;

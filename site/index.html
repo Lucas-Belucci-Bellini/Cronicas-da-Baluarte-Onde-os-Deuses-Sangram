@@ -4,15 +4,24 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#0f1115">
     <title>Biblioteca Baluarte</title>
-    <meta name="description" content="Leitor das fanfics da Baluarte: Crônicas da Baluarte, Equipes ALFA a SIERRA e Roteiro.">
+    <meta name="description" content="Leitor das fanfics do Lucas: Crônicas da Baluarte, A Caveira em Los Santos, Equipes da Baluarte e Roteiro.">
     <meta name="robots" content="noindex">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z' fill='%23e0b35a'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Inter:wght@400;500;600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      // Aplica o tema salvo antes de desenhar a página (evita piscar em branco/preto).
+      try {
+        var p = JSON.parse(localStorage.getItem('baluarte:prefs-v2') || '{}');
+        if (p.tema) document.documentElement.dataset.tema = p.tema;
+      } catch (e) {}
+    </script>
   </head>
   <body>
-    <div id="app"><p style="padding:2rem;font-family:system-ui">Carregando a biblioteca…</p></div>
+    <div id="app"><p style="padding:2rem;font-family:system-ui;color:#9da3ae">Carregando a biblioteca…</p></div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

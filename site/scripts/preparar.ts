@@ -2,13 +2,15 @@
 //  1. confere de novo (em TypeScript, independente do Rust) que as partes juntas = originais;
 //  2. copia as partes de texto para public/historias e grava public/dados/catalogo.json;
 //  3. compila wasm/contador.wat (WebAssembly escrito à mão) para public/contador.wasm.
-// Estatísticas (C++/Assembly) e imagens (Rust) são geradas pelo ../build.sh.
+//  4. monta o índice de capítulos e, se o Rust não rodou, exporta as imagens embutidas.
+// Estatísticas (C++/Assembly) e imagens (Rust) também são geradas pelo ../build.sh.
 
 import { createHash } from 'node:crypto';
-import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import wabt from 'wabt';
+import { contarPalavras, dividirCapitulos, ehExtra, separarTitulo } from '../src/texto.ts';
 
 interface Parte {
   ordem: number;
@@ -77,14 +79,42 @@ const catalogo = {
     sha256: h.sha256,
     partes: h.partes
       .filter((p) => p.tipo === 'texto')
-      .map(({ arquivo, titulo, bytes, linhas, linha_inicial, sha256 }) => ({
-        arquivo, titulo, bytes, linhas, linha_inicial, sha256,
-      })),
+      .map(({ arquivo, titulo, bytes, linhas, linha_inicial, sha256 }) => {
+        // Índice de capítulos (título, número, palavras), para o site montar sumário e
+        // progresso sem baixar o texto inteiro.
+        const md = readFileSync(join(raiz, h.pasta, arquivo), 'utf8');
+        const capitulos = dividirCapitulos(md, titulo).map((c) => {
+          const t = separarTitulo(c.titulo);
+          return { t: t.completo, n: t.numero, p: contarPalavras(c.markdown), x: ehExtra(c.titulo) || ehExtra(titulo) };
+        });
+        return { arquivo, titulo, bytes, linhas, linha_inicial, sha256, extra: ehExtra(titulo), capitulos };
+      }),
     partesOcultas: h.partes.filter((p) => p.tipo !== 'texto').map((p) => p.arquivo),
   })),
   verificacao: { quando: new Date().toISOString(), por: 'site/scripts/preparar.ts', historias: verificadas },
 };
 writeFileSync(join(publico, 'dados/catalogo.json'), JSON.stringify(catalogo, null, 2));
+
+// Imagens embutidas (base64): o build.sh exporta em Rust. Quando o site é montado sem o
+// Rust (por exemplo na Vercel), exporta aqui mesmo, para as imagens não sumirem.
+for (const h of manifesto.historias) {
+  const partes = h.partes.filter((p) => p.tipo === 'imagens');
+  const destino = join(publico, 'imagens', h.id);
+  if (!partes.length || existsSync(join(destino, 'imagens.json'))) continue;
+  mkdirSync(destino, { recursive: true });
+  const mapa: Record<string, string> = {};
+  for (const p of partes) {
+    for (const linha of readFileSync(join(raiz, h.pasta, p.arquivo), 'utf8').split('\n')) {
+      const m = linha.match(/^\[([^\]]+)\]:\s*<data:image\/([a-z+]+);base64,([^>]+)>/);
+      if (!m) continue;
+      const arquivo = `${m[1]}.${m[2].replace('svg+xml', 'svg')}`;
+      writeFileSync(join(destino, arquivo), Buffer.from(m[3], 'base64'));
+      mapa[m[1]] = arquivo;
+    }
+  }
+  writeFileSync(join(destino, 'imagens.json'), JSON.stringify(mapa, null, 2));
+  console.log(`[${h.id}] ${Object.keys(mapa).length} imagens exportadas (TypeScript)`);
+}
 
 const w = await wabt();
 const modulo = w.parseWat('contador.wat', readFileSync(join(site, 'wasm/contador.wat'), 'utf8'));

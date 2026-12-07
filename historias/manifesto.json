@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 5544030,
-      "linhas": 59950,
-      "sha256": "88d103858c1602cc623f3f29a829d09b7e9a0937cd149655242be13682c581c1",
+      "bytes": 5614638,
+      "linhas": 61297,
+      "sha256": "f2a62bafc406efd1f2c67fd98ca71494b4d4aec555e6182584ab145c334ecc9c",
       "partes": [
         {
           "ordem": 0,
@@ -256,9 +256,9 @@
           "titulo": "A Névoa e o Aço",
           "tipo": "texto",
           "linha_inicial": 51593,
-          "linhas": 8358,
-          "bytes": 548832,
-          "sha256": "bcad63ae79cfe5072a8d9cd0add7ebde09fd14d973f772a283a1c57028610be9"
+          "linhas": 9705,
+          "bytes": 619440,
+          "sha256": "627175670ee5f07dd6e95447ffd845855b13c5a6d56e61f8cf6827e5664ee55a"
         }
       ]
     },
@@ -488,9 +488,9 @@
       "titulo": "Roteiro",
       "original": "originais/roteiro.md",
       "pasta": "historias/roteiro",
-      "bytes": 23496,
-      "linhas": 578,
-      "sha256": "ba468c2ba6fca7b67b1e515bd7c1308d02e272e96f04682c2bb33951d07c5623",
+      "bytes": 27056,
+      "linhas": 679,
+      "sha256": "170ecffc56a10e4ea7941dcd9c36515021a17b5ac8ba1195030285cdcf2592ee",
       "partes": [
         {
           "ordem": 0,
@@ -498,9 +498,9 @@
           "titulo": "Roteiro",
           "tipo": "texto",
           "linha_inicial": 1,
-          "linhas": 578,
-          "bytes": 23496,
-          "sha256": "ba468c2ba6fca7b67b1e515bd7c1308d02e272e96f04682c2bb33951d07c5623"
+          "linhas": 679,
+          "bytes": 27056,
+          "sha256": "170ecffc56a10e4ea7941dcd9c36515021a17b5ac8ba1195030285cdcf2592ee"
         }
       ]
     },
@@ -518,7 +518,7 @@
           "arquivo": "00-abertura.md",
           "titulo": "Abertura",
           "tipo": "texto",
-          "linha_inicial": 2,
+          "linha_inicial": 1,
           "linhas": 68,
           "bytes": 8384,
           "sha256": "57f4c15d42d5e957d77fa74b9026b161b0de021f16670f9b454bd2c45776771e"
@@ -648,7 +648,7 @@
           "arquivo": "23-capitulo-29-a-costa-entra-no-mapa.md",
           "titulo": "Capítulo 29 — A costa entra no mapa",
           "tipo": "texto",
-          "linha_inicial": 5947,
+          "linha_inicial": 5946,
           "linhas": 246,
           "bytes": 13792,
           "sha256": "6e2eee4a0fa2a5feed2b0b4e0d91b44dd0c3b12681c1072ade1a21412a2e48f6"
@@ -658,7 +658,7 @@
           "arquivo": "25-capitulo-30-a-autorizacao-para-avancar.md",
           "titulo": "Capítulo 30 — A autorização para avançar",
           "tipo": "texto",
-          "linha_inicial": 6193,
+          "linha_inicial": 6192,
           "linhas": 234,
           "bytes": 12508,
           "sha256": "6f4a89a8931500ee0328e3c69d0f467bb6ff082fdbd4b3cc5b494bff4bfb5122"
@@ -668,7 +668,7 @@
           "arquivo": "27-capitulo-31-uma-presenca-que-cria-raizes.md",
           "titulo": "Capítulo 31 — Uma presença que cria raízes",
           "tipo": "texto",
-          "linha_inicial": 6427,
+          "linha_inicial": 6426,
           "linhas": 270,
           "bytes": 13082,
           "sha256": "9cfbd21801ee4fa9db070a7b47227d79b2bb55a88c86d4507f2ea20c6a03c8ab"
@@ -678,7 +678,7 @@
           "arquivo": "29-capitulo-32-o-terreno-comeca-a-mudar.md",
           "titulo": "Capítulo 32 — O terreno começa a mudar",
           "tipo": "texto",
-          "linha_inicial": 6698,
+          "linha_inicial": 6696,
           "linhas": 256,
           "bytes": 12567,
           "sha256": "3d78fdb52177d328844bc187daa7c62a2a5242ef97f2dc50cd4ca42c78dad5b7"
@@ -688,7 +688,7 @@
           "arquivo": "31-capitulo-33-quando-a-mudanca-chega-a-cidade.md",
           "titulo": "Capítulo 33 — Quando a mudança chega à cidade",
           "tipo": "texto",
-          "linha_inicial": 6955,
+          "linha_inicial": 6952,
           "linhas": 236,
           "bytes": 12096,
           "sha256": "44feab9534bc247a673c310f87651cd6c38f139d2433a8c567de18d119b43ca1"
@@ -698,7 +698,7 @@
           "arquivo": "33-capitulo-34-a-costa-ainda-espera.md",
           "titulo": "Capítulo 34 — A costa ainda espera",
           "tipo": "texto",
-          "linha_inicial": 7192,
+          "linha_inicial": 7188,
           "linhas": 242,
           "bytes": 12871,
           "sha256": "421783cc41ef85442a24c8df7ae89feb8667fece13efe5a8fcdf8e5b2441599e"
@@ -708,7 +708,7 @@
           "arquivo": "35-capitulo-35-uma-proposta-maior.md",
           "titulo": "Capítulo 35 — Uma proposta maior",
           "tipo": "texto",
-          "linha_inicial": 7435,
+          "linha_inicial": 7430,
           "linhas": 222,
           "bytes": 11260,
           "sha256": "1b1830acacee4c66ee650264d3898e674a1fde1e4af23399ad2f913cbc5f264f"
@@ -718,7 +718,7 @@
           "arquivo": "37-capitulo-36-se-a-regiao-e-nossa-responsabilidade.md",
           "titulo": "Capítulo 36 — Se a região é nossa responsabilidade",
           "tipo": "texto",
-          "linha_inicial": 7658,
+          "linha_inicial": 7652,
           "linhas": 202,
           "bytes": 11386,
           "sha256": "541718c12add9729d07fdf529feb175f07a75b0e1dbf8d8f0d1a192b5fac7813"
@@ -728,7 +728,7 @@
           "arquivo": "39-capitulo-37-a-maquina-comeca-a-funcionar.md",
           "titulo": "Capítulo 37 — A máquina começa a funcionar",
           "tipo": "texto",
-          "linha_inicial": 7861,
+          "linha_inicial": 7854,
           "linhas": 224,
           "bytes": 11331,
           "sha256": "a2f0e7009b83df5f543ba527508702bb55816e1ccb797952e9fa1db1fcad7055"
@@ -738,7 +738,7 @@
           "arquivo": "41-capitulo-38-uma-propriedade-para-permanecer.md",
           "titulo": "Capítulo 38 — Uma propriedade para permanecer",
           "tipo": "texto",
-          "linha_inicial": 8086,
+          "linha_inicial": 8078,
           "linhas": 254,
           "bytes": 13148,
           "sha256": "aad9a85bb5800fc7aef90c58307dc3dfb9d57f54430a2d9de5af0700708e6ded"
@@ -748,7 +748,7 @@
           "arquivo": "43-capitulo-39-a-regiao-mudou.md",
           "titulo": "Capítulo 39 — A região mudou",
           "tipo": "texto",
-          "linha_inicial": 8341,
+          "linha_inicial": 8332,
           "linhas": 316,
           "bytes": 13500,
           "sha256": "f1c6b6703f6e4fe6d5c8910ae4cdf8957d81e41fc4a56864414cd83e4e3a8708"
@@ -758,7 +758,7 @@
           "arquivo": "45-capitulo-40-o-homem-que-conhece-o-jogo.md",
           "titulo": "Capítulo 40 — O homem que conhece o jogo",
           "tipo": "texto",
-          "linha_inicial": 8658,
+          "linha_inicial": 8648,
           "linhas": 554,
           "bytes": 17739,
           "sha256": "6bc6aea95d990f03b9cd3fea487dccb5147f09890af22e0bff57137cd31e1912"
@@ -768,7 +768,7 @@
           "arquivo": "47-capitulo-41-propriedades-moveis.md",
           "titulo": "Capítulo 41 — Propriedades móveis",
           "tipo": "texto",
-          "linha_inicial": 9213,
+          "linha_inicial": 9202,
           "linhas": 342,
           "bytes": 13512,
           "sha256": "649a44a66846589a9665ca4767b1af98e819d73d8a0f557d46002d661e35f947"
@@ -778,7 +778,7 @@
           "arquivo": "48-registro-de-continuidade-capitulos-1-a-41.md",
           "titulo": "Registro de continuidade — capítulos 1 a 41",
           "tipo": "texto",
-          "linha_inicial": 9532,
+          "linha_inicial": 9544,
           "linhas": 246,
           "bytes": 60585,
           "sha256": "77eca4edf0c6c3805bb5a5dda4d59a4f4311e1d7ad198ffd1cc5dbdc7e902a77"
@@ -788,7 +788,7 @@
           "arquivo": "49-capitulo-42-uma-visita-a-los-santos.md",
           "titulo": "Capítulo 42 — Uma visita a Los Santos",
           "tipo": "texto",
-          "linha_inicial": 9802,
+          "linha_inicial": 9790,
           "linhas": 305,
           "bytes": 12585,
           "sha256": "53fb2231ebedb891983b3e61856d5ce380d0c7b827f3a7b1c840d156aef1ef58"
@@ -798,7 +798,7 @@
           "arquivo": "51-capitulo-43-preparando-a-viagem.md",
           "titulo": "Capítulo 43 — Preparando a viagem",
           "tipo": "texto",
-          "linha_inicial": 10107,
+          "linha_inicial": 10095,
           "linhas": 337,
           "bytes": 12988,
           "sha256": "a67327133c0a0efb0e7f72af160e4f3f1a1e9ac598ec4d3744370df493eac44d"
@@ -808,7 +808,7 @@
           "arquivo": "53-capitulo-44-de-volta-a-san-andreas.md",
           "titulo": "Capítulo 44 — De volta a San Andreas",
           "tipo": "texto",
-          "linha_inicial": 10444,
+          "linha_inicial": 10432,
           "linhas": 355,
           "bytes": 13040,
           "sha256": "09417248039ec54b644a404869269f6cb8311efd08ce1127303796f898cd3824"
@@ -818,7 +818,7 @@
           "arquivo": "55-capitulo-45-a-cidade-da-141.md",
           "titulo": "Capítulo 45 — A cidade da 141",
           "tipo": "texto",
-          "linha_inicial": 10799,
+          "linha_inicial": 10787,
           "linhas": 415,
           "bytes": 16674,
           "sha256": "bfd216eab29725358dee2fa6d5ac41b68e64bd4d00a5380739483ff2afc89d18"
@@ -828,7 +828,7 @@
           "arquivo": "57-capitulo-46-o-que-ficou-para-tras.md",
           "titulo": "Capítulo 46 — O que ficou para trás",
           "tipo": "texto",
-          "linha_inicial": 11214,
+          "linha_inicial": 11202,
           "linhas": 357,
           "bytes": 14966,
           "sha256": "ddc4d35be25aea308838fc4098162b69e37250d885595b95a38f42e5d2c2cd3e"
@@ -838,7 +838,7 @@
           "arquivo": "59-capitulo-47-uma-cidade-cheia-de-oportunidades.md",
           "titulo": "Capítulo 47 — Uma cidade cheia de oportunidades",
           "tipo": "texto",
-          "linha_inicial": 11571,
+          "linha_inicial": 11559,
           "linhas": 405,
           "bytes": 16400,
           "sha256": "fba0dd27027046fb4f89960069c706c51a764aff7bea7e63a18014f132eefe7c"
@@ -848,7 +848,7 @@
           "arquivo": "60-registro-de-continuidade-capitulos-1-a-47.md",
           "titulo": "Registro de continuidade — capítulos 1 a 47",
           "tipo": "texto",
-          "linha_inicial": 11976,
+          "linha_inicial": 11964,
           "linhas": 325,
           "bytes": 78443,
           "sha256": "ee6f4ffd6c8269016d58d296b77fdd910f3025ce6d7983f350c6e717362abf1a"
@@ -858,7 +858,7 @@
           "arquivo": "61-capitulo-48-nao-e-apenas-uma-organizacao-militar.md",
           "titulo": "Capítulo 48 — Não é apenas uma organização militar",
           "tipo": "texto",
-          "linha_inicial": 12301,
+          "linha_inicial": 12289,
           "linhas": 373,
           "bytes": 18247,
           "sha256": "8186b8bf7dcb7554cd3d7d548f3a3736fda96f7b3377131a04508a96a9c82319"
@@ -868,7 +868,7 @@
           "arquivo": "62-registro-de-continuidade-capitulos-1-a-48.md",
           "titulo": "Registro de continuidade — capítulos 1 a 48",
           "tipo": "texto",
-          "linha_inicial": 12674,
+          "linha_inicial": 12662,
           "linhas": 343,
           "bytes": 82411,
           "sha256": "2075de10976fcd52426ce1840899a2eaf62e05801b17a919dfae08a192fd23e0"
@@ -878,7 +878,7 @@
           "arquivo": "63-capitulo-49-as-propriedades-moveis.md",
           "titulo": "Capítulo 49 — As propriedades móveis",
           "tipo": "texto",
-          "linha_inicial": 13017,
+          "linha_inicial": 13005,
           "linhas": 375,
           "bytes": 17484,
           "sha256": "5bcc55b6c8aaf5c9d2da8c388413ad0aa18a78561d3dcabb72194d0eb5ad96af"
@@ -888,7 +888,7 @@
           "arquivo": "64-registro-de-continuidade-capitulos-1-a-49.md",
           "titulo": "Registro de continuidade — capítulos 1 a 49",
           "tipo": "texto",
-          "linha_inicial": 13392,
+          "linha_inicial": 13380,
           "linhas": 362,
           "bytes": 85795,
           "sha256": "734beb83c7507ae98e01bb8deb04727e22d733d92b538d18c066578e2787d042"
@@ -898,7 +898,7 @@
           "arquivo": "65-capitulo-50-o-tamanho-da-operacao.md",
           "titulo": "Capítulo 50 — O tamanho da operação",
           "tipo": "texto",
-          "linha_inicial": 13754,
+          "linha_inicial": 13742,
           "linhas": 413,
           "bytes": 21160,
           "sha256": "760bf39261a751cf439c6315271253ef45f2f39e3d023b9c0e42e46e3fdfbcf7"
@@ -908,7 +908,7 @@
           "arquivo": "66-registro-de-continuidade-capitulos-1-a-50.md",
           "titulo": "Registro de continuidade — capítulos 1 a 50",
           "tipo": "texto",
-          "linha_inicial": 14167,
+          "linha_inicial": 14155,
           "linhas": 375,
           "bytes": 88594,
           "sha256": "73dbe4a88a264d48d144f5bcf1bfa03d4f30f5449265948c714b1dbdd503723a"
@@ -918,7 +918,7 @@
           "arquivo": "67-capitulo-51-os-velhos-contatos.md",
           "titulo": "Capítulo 51 — Os velhos contatos",
           "tipo": "texto",
-          "linha_inicial": 14542,
+          "linha_inicial": 14530,
           "linhas": 479,
           "bytes": 22062,
           "sha256": "40e66a71f501e1e7b668ee452c40951af0909d45bc495dca74cf356a5a9f79de"
@@ -928,7 +928,7 @@
           "arquivo": "68-registro-de-continuidade-capitulos-1-a-51.md",
           "titulo": "Registro de continuidade — capítulos 1 a 51",
           "tipo": "texto",
-          "linha_inicial": 15021,
+          "linha_inicial": 15009,
           "linhas": 387,
           "bytes": 91469,
           "sha256": "8376798a75324903efec9b3345898f8e9de4270109ad5ed5f485266b9169724f"
@@ -938,7 +938,7 @@
           "arquivo": "69-capitulo-52-uma-oportunidade-diferente.md",
           "titulo": "Capítulo 52 — Uma oportunidade diferente",
           "tipo": "texto",
-          "linha_inicial": 15408,
+          "linha_inicial": 15396,
           "linhas": 464,
           "bytes": 19852,
           "sha256": "fa2eae466a7d4a23cb34afa79c8859e4e14bf1e9e3d400dd99c1238819c5c798"
@@ -948,7 +948,7 @@
           "arquivo": "70-registro-de-continuidade-capitulos-1-a-52.md",
           "titulo": "Registro de continuidade — capítulos 1 a 52",
           "tipo": "texto",
-          "linha_inicial": 15872,
+          "linha_inicial": 15860,
           "linhas": 392,
           "bytes": 93754,
           "sha256": "3fd408b109f02fa5dcf30805ed81b463b4e0caa598dea31d35138800ee65d169"
