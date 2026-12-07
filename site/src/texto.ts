@@ -35,7 +35,8 @@ export function tituloLimpo(linha: string): string {
  */
 export function ehCapitulo(linha: string): boolean {
   if (!linha.startsWith('#')) return false;
-  const resto = linha.replace(/^[#\s*]+/, '');
+  // Emojis/símbolos antes do título ("## **📜 Capítulo 9") também valem.
+  const resto = linha.replace(/^[#\s*]+/, '').replace(/^[^\p{L}\p{N}]+/u, '');
   // "Cap 1", "Cap. 2", "Capítulo 3", "CAPÍTULO 4" — mas não "Capitão", "Capital"...
   return /^cap(?:[íi]tulo)?(?=[\s.:\d]|$)/i.test(resto);
 }
@@ -100,7 +101,7 @@ export interface TituloCapitulo {
 /** "Cap 1  Círculo de Fogo" / "Capítulo 3: X" / "Capítulo 18 — X" -> número e nome. */
 export function separarTitulo(titulo: string): TituloCapitulo {
   const t = titulo.replace(/\s+/g, ' ').trim();
-  const m = t.match(/^(?:Cap(?:[íi]tulo)?\.?)\s*(\d+)\s*(?:[:\-–—.]\s*)?(.*)$/i);
+  const m = t.replace(/^[^\p{L}\p{N}]+/u, '').match(/^(?:Cap(?:[íi]tulo)?\.?)\s*(\d+)\s*(?:[:\-–—.]\s*)?(.*)$/i);
   if (m) {
     const nome = m[2].trim();
     return {

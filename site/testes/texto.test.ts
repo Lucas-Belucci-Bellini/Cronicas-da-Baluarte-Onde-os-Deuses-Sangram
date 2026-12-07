@@ -18,6 +18,10 @@ test('reconhece títulos de capítulo', () => {
   assert.ok(ehCapitulo('# **Capítulo 3: O Fantasma no Fluxo**'));
   assert.ok(!ehCapitulo('# Capacete de combate'));
   assert.ok(!ehCapitulo('# **Capitão do STARS (1996–1998)**'));
+  // Emoji antes do título (arco 03): "## **📜 Capítulo 9: ..." também é capítulo.
+  assert.ok(ehCapitulo('## **📜 Capítulo 9: A Convergência Cósmica e o Efeito Esponja**'));
+  assert.ok(!ehCapitulo('### **🏙️ Os Novos Vizinhos**'));
+  assert.equal(separarTitulo('📜 Capítulo 9: A Convergência').completo, 'Capítulo 9 — A Convergência');
   assert.ok(!ehCapitulo('## Capital de Leonida'));
   assert.ok(ehCapitulo('# CAPÍTULO 7'));
   assert.ok(!ehCapitulo('Capítulo 1 sem cerquilha'));

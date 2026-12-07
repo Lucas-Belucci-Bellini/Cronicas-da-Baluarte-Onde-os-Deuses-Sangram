@@ -49,6 +49,13 @@ std::string ler_arquivo(const fs::path& caminho) {
 bool titulo_de_capitulo(const std::string& linha) {
     std::size_t i = 0;
     while (i < linha.size() && (linha[i] == '#' || linha[i] == ' ' || linha[i] == '*')) ++i;
+    // Pula emojis/símbolos antes do título ("## **📜 Capítulo 9"): bytes que não são
+    // letra/dígito ASCII nem início de letra acentuada latina (0xC3).
+    while (i < linha.size()) {
+        const auto b = static_cast<unsigned char>(linha[i]);
+        if (std::isalnum(b) || b == 0xC3) break;
+        ++i;
+    }
     auto igual = [&](const char* palavra) {
         std::size_t j = i;
         for (const char* k = palavra; *k; ++k, ++j) {
