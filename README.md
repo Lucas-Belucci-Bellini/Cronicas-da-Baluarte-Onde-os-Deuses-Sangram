@@ -346,6 +346,15 @@ Um leitor no navegador para as histórias, feito para ler capítulos longos com 
 - **Páginas das histórias** com capas geradas, números e capítulos agrupados por arco; anotações de continuidade ficam escondidas até pedir.
 - **Busca** em todas as histórias, sem acento; o resultado abre o capítulo já no trecho marcado.
 
+### 📱 App para celular
+
+O site publicado na Vercel (https://site-woad-five-52.vercel.app) é também um **app instalável** (PWA):
+
+- **Android (Chrome):** abra o site e toque em **Instalar app** (ou menu ⋮ › Instalar app).
+- **iPhone (Safari):** Compartilhar › **Adicionar à Tela de Início**.
+
+O app **se atualiza sozinho com base no site**: toda vez que abre com internet, busca a versão mais nova (cada merge na `main` é publicado pela Vercel) e avisa quando chegam capítulos novos. Sem internet, abre os capítulos já lidos e as histórias baixadas com **Baixar para ler offline**. Arquivos: `site/public/manifest.webmanifest`, `site/public/sw.js` e `site/public/icones/`; instruções completas na página **App** do site.
+
 Se o texto novo for escrito direto nas partes em `historias/`, rode `ferramentas/separador/target/release/separador juntar .` para refazer os originais e o manifesto sem renomear nada.
 
 | Linguagem | Onde | O que faz |

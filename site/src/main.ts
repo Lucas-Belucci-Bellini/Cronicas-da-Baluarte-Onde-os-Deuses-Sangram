@@ -211,7 +211,105 @@ const ICONES = {
   fechar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   escudo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>',
+  celular: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>',
+  baixar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>',
 };
+
+// ============================================================ app (PWA)
+
+const modoApp = () =>
+  matchMedia('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
+interface EventoInstalar extends Event {
+  prompt(): Promise<void>;
+  userChoice: Promise<{ outcome: string }>;
+}
+let pedidoInstalar: EventoInstalar | null = null;
+const CACHE_TEXTOS = 'baluarte-textos-v1';
+
+function aviso(texto: string, acao?: { rotulo: string; href?: string; clique?: () => void }) {
+  document.querySelector('.toast')?.remove();
+  const t = document.createElement('div');
+  t.className = 'toast';
+  t.setAttribute('role', 'status');
+  t.innerHTML = `<span>${texto}</span>${acao ? `<a class="toast-acao" href="${acao.href ?? '#'}">${esc(acao.rotulo)}</a>` : ''}<button type="button" aria-label="Fechar">${icone('fechar')}</button>`;
+  t.querySelector('button')!.addEventListener('click', () => t.remove());
+  if (acao?.clique) t.querySelector('.toast-acao')!.addEventListener('click', (e) => { e.preventDefault(); acao.clique!(); t.remove(); });
+  else t.querySelector('.toast-acao')?.addEventListener('click', () => t.remove());
+  document.body.append(t);
+  setTimeout(() => t.remove(), 9000);
+}
+
+/** Compara o catálogo novo com o último visto e avisa quando chegam capítulos novos. */
+function avisarNovidades() {
+  const total = catalogo.historias.reduce((s, h) => s + capsDe(h).filter((c) => !c.info.x).length, 0);
+  const visto = guardar.lerBruto<{ total: number; quando: string } | null>('versao-vista', null);
+  guardar.gravar('versao-vista', { total, quando: catalogo.verificacao.quando });
+  if (!visto) return;
+  const novos = total - visto.total;
+  if (novos > 0) aviso(`${novos} ${novos === 1 ? 'capítulo novo chegou' : 'capítulos novos chegaram'} na biblioteca.`, { rotulo: 'Ver', href: '#/' });
+  else if (visto.quando !== catalogo.verificacao.quando) aviso('Biblioteca atualizada com a versão mais nova do site.');
+}
+
+async function registrarApp() {
+  if (!('serviceWorker' in navigator) || !isSecureContext) return;
+  try {
+    await navigator.serviceWorker.register(`${BASE}sw.js`, { scope: BASE });
+  } catch {
+    /* sem service worker: o site continua funcionando normalmente */
+  }
+  addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    pedidoInstalar = e as EventoInstalar;
+    document.querySelectorAll<HTMLElement>('[data-instalar]').forEach((b) => (b.hidden = false));
+  });
+  addEventListener('appinstalled', () => {
+    pedidoInstalar = null;
+    aviso('App instalado. Ele abre direto da tela inicial.');
+  });
+  addEventListener('offline', () => aviso('Sem internet. Os capítulos já baixados continuam abrindo.'));
+  addEventListener('online', () => aviso('Internet de volta.'));
+}
+
+async function instalar() {
+  if (!pedidoInstalar) return;
+  await pedidoInstalar.prompt();
+  await pedidoInstalar.userChoice;
+  pedidoInstalar = null;
+  document.querySelectorAll<HTMLElement>('[data-instalar]').forEach((b) => (b.hidden = true));
+}
+
+const urlsHistoria = (h: HistoriaC) => h.partes.map((p) => new URL(`${BASE}historias/${h.id}/${encodeURIComponent(p.arquivo)}`, location.href).href);
+
+async function estadoOffline(h: HistoriaC): Promise<number> {
+  if (!('caches' in window)) return 0;
+  const cache = await caches.open(CACHE_TEXTOS);
+  const urls = urlsHistoria(h);
+  let tem = 0;
+  for (const u of urls) if (await cache.match(u)) tem++;
+  return urls.length ? tem / urls.length : 0;
+}
+
+async function baixarHistoria(h: HistoriaC, botao: HTMLButtonElement) {
+  const cache = await caches.open(CACHE_TEXTOS);
+  const urls = urlsHistoria(h);
+  const mapa = await mapaImagens(h.id);
+  for (const arq of Object.values(mapa)) urls.push(new URL(`${BASE}imagens/${h.id}/${arq}`, location.href).href);
+  botao.disabled = true;
+  let feitos = 0;
+  for (const u of urls) {
+    try {
+      const r = await fetch(u, { cache: 'no-cache' });
+      if (r.ok) await cache.put(u, r);
+    } catch {
+      /* segue com os outros */
+    }
+    feitos++;
+    botao.innerHTML = `${icone('baixar')} Baixando… ${Math.round((feitos / urls.length) * 100)}%`;
+  }
+  botao.innerHTML = `${icone('check')} Disponível offline`;
+  botao.classList.add('pronto');
+  aviso(`${meta(h).curto} está guardada no aparelho para ler sem internet.`);
+}
 const icone = (nome: keyof typeof ICONES) => ICONES[nome];
 
 function capsDe(h: HistoriaC): Cap[] {
@@ -282,7 +380,7 @@ function capa(h: HistoriaC, tamanho: 'p' | 'g' = 'p') {
 
 // ============================================================ moldura geral
 
-function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade' | '' = '') {
+function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade' | 'app' | '' = '') {
   document.body.classList.remove('modo-leitura');
   app.innerHTML = `
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -291,13 +389,13 @@ function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade'
       <nav class="nav-principal" aria-label="Principal">
         <a href="#/" ${ativo === 'biblioteca' ? 'aria-current="page"' : ''}>Biblioteca</a>
         <a href="#/busca" ${ativo === 'busca' ? 'aria-current="page"' : ''}>${icone('busca')}<span>Buscar</span></a>
-        <a href="#/integridade" ${ativo === 'integridade' ? 'aria-current="page"' : ''}>Integridade</a>
+        <a href="#/app" ${ativo === 'app' ? 'aria-current="page"' : ''} class="${modoApp() ? 'so-leitor' : ''}">${icone('celular')}<span>App</span></a>
       </nav>
       <button type="button" class="botao-icone" data-acao="tema" aria-label="Trocar tema">${rotuloTema()}</button>
     </header>
     <main id="conteudo" tabindex="-1">${conteudo}</main>
     <footer class="rodape">
-      <span>Biblioteca Baluarte · fanfics do Lucas</span>
+      <span>Biblioteca Baluarte · fanfics do Lucas · <a href="#/integridade">Integridade</a></span>
       <a href="#/integridade">${catalogo.verificacao.historias.every((v) => v.ok) ? 'Nenhum conteúdo perdido' : 'Verificar integridade'}</a>
     </footer>`;
   app.querySelector('[data-acao="tema"]')!.addEventListener('click', (e) => {
@@ -442,6 +540,7 @@ function paginaHistoria(id: string) {
           <div class="acoes">
             ${proximo ? `<a class="botao principal" href="${linkCap(proximo)}">${pr.feitos || ultimo?.historia === id ? 'Continuar' : 'Começar a ler'} ${icone('avancar')}</a>` : ''}
             <a class="botao" href="#/busca?h=${h.id}">${icone('busca')} Buscar nesta história</a>
+            ${'caches' in window ? `<button type="button" class="botao" data-offline>${icone('baixar')} Baixar para ler offline</button>` : ''}
           </div>
         </div>
       </section>
@@ -473,6 +572,16 @@ function paginaHistoria(id: string) {
     });
     app.querySelector<HTMLElement>('.vazio')!.hidden = algum;
   });
+  const botaoOffline = app.querySelector<HTMLButtonElement>('[data-offline]');
+  if (botaoOffline) {
+    estadoOffline(h).then((f) => {
+      if (f >= 1) {
+        botaoOffline.innerHTML = `${icone('check')} Disponível offline · atualizar`;
+        botaoOffline.classList.add('pronto');
+      }
+    });
+    botaoOffline.addEventListener('click', () => baixarHistoria(h, botaoOffline));
+  }
   app.querySelector<HTMLInputElement>('#anotacoes')?.addEventListener('change', (e) => {
     prefs.anotacoes = (e.target as HTMLInputElement).checked;
     aplicarPrefs();
@@ -920,6 +1029,55 @@ function paginaIntegridade() {
   );
 }
 
+function paginaApp() {
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const instalado = modoApp();
+  moldura(
+    `<div class="pagina pagina-estreita">
+      <section class="app-topo">
+        <img src="${BASE}icones/icone-192.png" alt="" width="96" height="96">
+        <div>
+          <span class="rotulo">Aplicativo</span>
+          <h1>Baluarte no celular</h1>
+          <p class="ficha-sub">${instalado ? 'Você já está usando o app.' : 'Instale o site como app: ícone na tela inicial, tela cheia e leitura sem internet.'}</p>
+          <div class="acoes">
+            <button type="button" class="botao principal" data-instalar ${pedidoInstalar ? '' : 'hidden'}>${icone('baixar')} Instalar app</button>
+          </div>
+        </div>
+      </section>
+      <div class="passos-app">
+        <section class="${ios ? '' : 'destaque'}">
+          <h2>Android (Chrome)</h2>
+          <ol>
+            <li>Abra <b>${esc(location.host)}</b> no Chrome.</li>
+            <li>Toque em <b>Instalar app</b> (aqui em cima) ou no menu <b>⋮ › Instalar app</b>.</li>
+            <li>O ícone da Baluarte aparece na tela inicial.</li>
+          </ol>
+        </section>
+        <section class="${ios ? 'destaque' : ''}">
+          <h2>iPhone e iPad (Safari)</h2>
+          <ol>
+            <li>Abra <b>${esc(location.host)}</b> no Safari.</li>
+            <li>Toque em <b>Compartilhar</b> (o quadrado com a seta para cima).</li>
+            <li>Escolha <b>Adicionar à Tela de Início</b> e confirme.</li>
+          </ol>
+        </section>
+      </div>
+      <section class="como-atualiza">
+        <h2>Como o app se atualiza</h2>
+        <ul>
+          <li><b>Sozinho.</b> Sempre que o app abre com internet, ele busca a versão mais nova do site. Capítulo novo publicado no site aparece no app, sem baixar nada da loja.</li>
+          <li><b>Avisa as novidades.</b> Quando chegam capítulos novos, aparece um aviso na tela.</li>
+          <li><b>Sem internet.</b> Os capítulos que você já abriu ficam guardados. Na página de cada história, <b>Baixar para ler offline</b> guarda a história inteira.</li>
+          <li><b>Seu progresso</b> (capítulos lidos e onde parou) fica guardado no aparelho.</li>
+        </ul>
+      </section>
+    </div>`,
+    'app',
+  );
+  app.querySelector<HTMLButtonElement>('[data-instalar]')?.addEventListener('click', instalar);
+}
+
 function paginaNaoAchada() {
   moldura(`<div class="pagina pagina-estreita"><section class="busca-topo"><h1>Página não encontrada</h1><p><a class="botao" href="#/">Voltar à biblioteca</a></p></section></div>`);
 }
@@ -974,6 +1132,9 @@ async function rotear() {
       case 'integridade':
         paginaIntegridade();
         break;
+      case 'app':
+        paginaApp();
+        break;
       default:
         paginaNaoAchada();
     }
@@ -999,7 +1160,9 @@ async function iniciar() {
     const c = capPorChave(antigo.historia, `${antigo.arquivo}#${antigo.capitulo}`);
     if (c) ultimo = { historia: c.hist.id, chave: c.chave, arquivo: c.parte.arquivo, capitulo: c.iCap, fracao: 0, quando: Date.now() };
   }
+  registrarApp();
   await avisoDeConteudo();
+  avisarNovidades();
   addEventListener('hashchange', rotear);
   addEventListener('pagehide', () => pararLeitor?.());
   await rotear();
