@@ -751,6 +751,37 @@ a.pers:hover { border-color: var(--linha-forte); transform: translateY(-1px); }
 .galeria a { display: block; aspect-ratio: 1; border-radius: 12px; overflow: hidden; border: 1px solid var(--linha); background: var(--painel); }
 .galeria img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.2s; }
 .galeria a:hover img { transform: scale(1.04); }
+/* Garagem da 141 (GTA Online) */
+.ficha-filtro.destaque:not([aria-pressed='true']) { border-color: color-mix(in srgb, var(--destaque) 55%, var(--linha-forte)); color: var(--texto-forte); }
+.garagem { --cor: #e0a43a; }
+.garagem > .dica { max-width: 48rem; margin: -0.4rem 0 0.9rem; line-height: 1.55; }
+.garagem-fichas { flex-wrap: wrap; margin-bottom: 1.25rem; }
+.itens.veiculos { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.8rem; }
+.veiculo { padding: 0 0 1rem; overflow: hidden; }
+.veiculo > :not(.veiculo-foto) { margin-inline: 1rem; }
+.veiculo-foto { margin: 0 0 0.35rem; display: grid; gap: 0.35rem; }
+.veiculo-foto > a { display: block; aspect-ratio: 16 / 9; background: #0b0d10; overflow: hidden; }
+.veiculo-foto > a img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s; }
+.veiculo-foto > a:hover img { transform: scale(1.03); }
+.veiculo-foto.sem-foto {
+  aspect-ratio: 16 / 9;
+  place-items: center;
+  background: repeating-linear-gradient(135deg, var(--painel), var(--painel) 12px, color-mix(in srgb, var(--linha) 60%, var(--painel)) 12px, color-mix(in srgb, var(--linha) 60%, var(--painel)) 24px);
+  color: var(--texto-fraco);
+  font: 500 0.8rem/1 Inter, system-ui, sans-serif;
+}
+.veiculo-miniaturas { display: flex; gap: 0.3rem; padding: 0 0.6rem; overflow-x: auto; scrollbar-width: none; }
+.veiculo-miniaturas button { flex: none; width: 3.4rem; aspect-ratio: 16 / 9; padding: 0; border: 2px solid transparent; border-radius: 6px; overflow: hidden; background: none; cursor: pointer; opacity: 0.65; }
+.veiculo-miniaturas button[aria-pressed='true'] { border-color: var(--destaque); opacity: 1; }
+.veiculo-miniaturas img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.selo { flex: none; padding: 0.15rem 0.5rem; border-radius: 999px; font: 600 0.68rem/1.4 Inter, system-ui, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; }
+.selo.ok { background: color-mix(in srgb, #3fb26b 18%, transparent); color: #3fb26b; }
+.selo.talvez { background: color-mix(in srgb, var(--texto-fraco) 16%, transparent); color: var(--texto-fraco); }
+.item .veiculo-tipo { color: var(--texto-fraco); font-size: 0.82rem; margin-top: -0.2rem; }
+.veiculo-itens { margin: 0.15rem 1rem 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.veiculo-itens li { padding: 0.2rem 0.55rem; border-radius: 6px; background: color-mix(in srgb, var(--cor) 14%, transparent); color: var(--texto-forte); font: 500 0.76rem/1.35 Inter, system-ui, sans-serif; }
+.item .veiculo-onde { color: var(--texto-fraco); font-size: 0.8rem; }
+.garagem .credito { margin-top: 1rem; color: var(--texto-fraco); font: 400 0.78rem/1.5 Inter, system-ui, sans-serif; }
 @media (max-width: 600px) {
   .arsenal-ferramentas { top: 56px; }
   .nav-principal a[href='#/arsenal'] span { display: none; }

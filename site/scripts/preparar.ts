@@ -12,6 +12,7 @@ import { fileURLToPath } from 'node:url';
 import wabt from 'wabt';
 import { contarPalavras, dividirCapitulos, ehExtra, separarTitulo } from '../src/texto.ts';
 import { extrairArsenal } from '../src/arsenal.ts';
+import { GRUPOS, montarGaragem } from '../src/garagem.ts';
 
 interface Parte {
   ordem: number;
@@ -144,6 +145,18 @@ for (const h of manifesto.historias) {
   const secoes = existsSync(nave) ? extrairArsenal(readFileSync(nave, 'utf8')) : [];
   writeFileSync(join(publico, 'dados/arsenal.json'), JSON.stringify({ fonte: 'equipes-da-baluarte/01-nave-de-transporte.md', secoes }));
   console.log(`${secoes.reduce((n, x) => n + x.grupos.reduce((m, g) => m + g.itens.length, 0), 0)} itens no arsenal`);
+}
+
+// Garagem da 141 (GTA Online), dentro da página do Arsenal: catálogo das prints + fotos convertidas.
+{
+  const cat = join(raiz, 'docs/catalogo-imagens-gta.json');
+  const mapa = join(publico, 'garagem/fotos.json');
+  const catalogoGta = existsSync(cat) ? JSON.parse(readFileSync(cat, 'utf8')) : { veiculos: [] };
+  const fotosGta = existsSync(mapa) ? JSON.parse(readFileSync(mapa, 'utf8')) : {};
+  const veiculos = montarGaragem(catalogoGta.veiculos ?? [], fotosGta);
+  const grupos = GRUPOS.filter((g) => veiculos.some((v) => v.grupo === g.id));
+  writeFileSync(join(publico, 'dados/garagem.json'), JSON.stringify({ atualizado: catalogoGta.resumo?.atualizado ?? null, grupos, veiculos }));
+  console.log(`${veiculos.length} veículos na Garagem da 141 (${veiculos.filter((v) => v.fotos.length).length} com foto)`);
 }
 
 const w = await wabt();

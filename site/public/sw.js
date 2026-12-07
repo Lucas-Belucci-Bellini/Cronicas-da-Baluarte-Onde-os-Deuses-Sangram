@@ -79,7 +79,7 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(redePrimeiro(req, './'));
   } else if (caminho.includes('/assets/')) {
     e.respondWith(guardadoPrimeiro(req, ESTATICOS));
-  } else if (caminho.includes('/historias/') || caminho.includes('/imagens/')) {
+  } else if (caminho.includes('/historias/') || caminho.includes('/imagens/') || caminho.includes('/garagem/')) {
     e.respondWith(cacheEntao(req, TEXTOS));
   } else if (caminho.includes('/dados/') || caminho.endsWith('.wasm') || caminho.endsWith('.webmanifest')) {
     e.respondWith(redePrimeiro(req));

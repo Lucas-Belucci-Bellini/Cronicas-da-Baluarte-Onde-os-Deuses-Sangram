@@ -1237,11 +1237,50 @@ const nomeCurtoSecao = (t: string) =>
 
 let arsenal: ArsenalSecao[] | null = null;
 
+interface VeiculoGta { nome: string; grupo: string; tipo: string; confirmado: boolean; onde: string[]; fotos: string[]; itens: string[] }
+let garagem: { atualizado: string | null; grupos: { id: string; nome: string }[]; veiculos: VeiculoGta[] } | null = null;
+
+const cartaoVeiculo = (v: VeiculoGta) => {
+  const foto = (f: string) => `${BASE}garagem/${f}`;
+  return `<article class="item veiculo" data-grupo="${v.grupo}" data-busca="${esc(normalizar(`${v.nome} ${v.tipo} ${v.itens.join(' ')} ${v.onde.join(' ')}`))}">
+    ${
+      v.fotos.length
+        ? `<figure class="veiculo-foto">
+            <a href="${foto(v.fotos[0])}" target="_blank" rel="noopener"><img src="${foto(v.fotos[0])}" alt="${esc(v.nome)} no GTA Online" loading="lazy" decoding="async" width="1280" height="720"></a>
+            ${
+              v.fotos.length > 1
+                ? `<div class="veiculo-miniaturas">${v.fotos
+                    .map((f, i) => `<button type="button" data-foto="${foto(f)}" aria-pressed="${i === 0}" aria-label="Foto ${i + 1} de ${v.fotos.length}"><img src="${foto(f)}" alt="" loading="lazy" decoding="async"></button>`)
+                    .join('')}</div>`
+                : ''
+            }
+          </figure>`
+        : `<div class="veiculo-foto sem-foto">Foto em breve</div>`
+    }
+    <header>
+      <h4>${esc(v.nome)}</h4>
+      <span class="selo ${v.confirmado ? 'ok' : 'talvez'}" title="${v.confirmado ? 'Nome confirmado na tela do jogo' : 'Reconhecido pela aparência; falta confirmar no jogo'}">${v.confirmado ? 'confirmado' : 'provável'}</span>
+    </header>
+    ${v.tipo ? `<p class="veiculo-tipo">${esc(v.tipo[0].toUpperCase() + v.tipo.slice(1))}</p>` : ''}
+    ${v.itens.length ? `<ul class="veiculo-itens">${v.itens.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
+    ${v.onde.length ? `<p class="veiculo-onde">Fica em: ${esc(v.onde.join(' · '))}</p>` : ''}
+  </article>`;
+};
+
 async function paginaArsenal(filtroSecao: string) {
   if (!arsenal) {
     const r = await fetch(`${BASE}dados/arsenal.json`);
     arsenal = r.ok ? ((await r.json()) as { secoes: ArsenalSecao[] }).secoes : [];
   }
+  if (!garagem) {
+    try {
+      const r = await fetch(`${BASE}dados/garagem.json`);
+      garagem = r.ok ? await r.json() : null;
+    } catch {
+      garagem = null;
+    }
+  }
+  const gar = garagem?.veiculos.length ? garagem : null;
   const secoes = arsenal;
   const total = secoes.reduce((n, x) => n + x.grupos.reduce((m, g) => m + g.itens.length, 0), 0);
   const unidades = secoes
@@ -1275,9 +1314,11 @@ async function paginaArsenal(filtroSecao: string) {
           <div><dt>Itens</dt><dd>${fmt(total)}</dd></div>
           <div><dt>Unidades contadas</dt><dd>${fmt(unidades)}</dd></div>
           <div><dt>Setores</dt><dd>${secoes.length}</dd></div>
+          ${gar ? `<div><dt>Garagem da 141</dt><dd>${gar.veiculos.length}</dd></div>` : ''}
         </dl>
         <div class="acoes">
           ${nave ? `<a class="botao" href="${linkCap(nave)}">${icone('lista')} Ler a ficha completa da nave</a>` : ''}
+          ${gar ? `<a class="botao" href="#/arsenal?s=garagem">Garagem da 141 (GTA Online)</a>` : ''}
         </div>
       </section>
       <div class="arsenal-ferramentas">
@@ -1286,6 +1327,7 @@ async function paginaArsenal(filtroSecao: string) {
           <button type="button" class="ficha-filtro" data-secao="" aria-pressed="${!filtroSecao}">Tudo</button>
           ${secoes.map((x) => `<button type="button" class="ficha-filtro" data-secao="${x.numero}" aria-pressed="${filtroSecao === String(x.numero)}">${esc(nomeCurtoSecao(x.titulo))}</button>`).join('')}
           ${imagens.length ? `<button type="button" class="ficha-filtro" data-secao="galeria" aria-pressed="${filtroSecao === 'galeria'}">Imagens</button>` : ''}
+          ${gar ? `<button type="button" class="ficha-filtro destaque" data-secao="garagem" aria-pressed="${filtroSecao.split(':')[0] === 'garagem'}">Garagem da 141</button>` : ''}
         </div>
       </div>
       ${secoes
@@ -1303,6 +1345,29 @@ async function paginaArsenal(filtroSecao: string) {
           </section>`,
         )
         .join('')}
+      ${
+        gar
+          ? `<section class="arsenal-secao garagem" data-secao="garagem" id="garagem">
+              <h2><span>GTA</span> Garagem da 141 — GTA Online</h2>
+              <p class="dica">Os veículos do Lucas no GTA Online, com fotos tiradas no jogo e o que cada um leva de armamento e equipamento. <strong>Confirmado</strong> = o nome apareceu na tela do jogo; <strong>provável</strong> = reconhecido pela aparência.</p>
+              <div class="fichas garagem-fichas" role="group" aria-label="Tipos de veículo">
+                <button type="button" class="ficha-filtro" data-secao="garagem" aria-pressed="${filtroSecao === 'garagem'}">Todos (${gar.veiculos.length})</button>
+                ${gar.grupos
+                  .map((g) => `<button type="button" class="ficha-filtro" data-secao="garagem:${g.id}" aria-pressed="${filtroSecao === `garagem:${g.id}`}">${esc(g.nome)} (${gar.veiculos.filter((v) => v.grupo === g.id).length})</button>`)
+                  .join('')}
+              </div>
+              ${gar.grupos
+                .map(
+                  (g) => `<div class="arsenal-grupo" data-grupo="${g.id}">
+                    <h3>${esc(g.nome)}</h3>
+                    <div class="itens veiculos">${gar.veiculos.filter((v) => v.grupo === g.id).map(cartaoVeiculo).join('')}</div>
+                  </div>`,
+                )
+                .join('')}
+              <p class="credito">Capturas feitas pela 141 no GTA Online, só as que não mostram dados da conta. GTA Online © Rockstar Games / Take-Two; uso sem fins comerciais.${gar.atualizado ? ` Atualizado em ${esc(gar.atualizado.split('-').reverse().join('/'))}.` : ''}</p>
+            </section>`
+          : ''
+      }
       ${
         imagens.length
           ? `<section class="arsenal-secao" data-secao="galeria">
@@ -1325,10 +1390,11 @@ async function paginaArsenal(filtroSecao: string) {
     const q = normalizar(campo.value.trim());
     let algum = false;
     app.querySelectorAll<HTMLElement>('.arsenal-secao').forEach((sec) => {
-      const naSecao = !secaoAtiva || sec.dataset.secao === secaoAtiva;
+      const [secaoBase, grupoAtivo] = secaoAtiva.split(':');
+      const naSecao = !secaoAtiva || sec.dataset.secao === secaoBase;
       let visiveis = 0;
       sec.querySelectorAll<HTMLElement>('.item').forEach((it) => {
-        const ok = naSecao && (!q || (it.dataset.busca ?? '').includes(q));
+        const ok = naSecao && (!grupoAtivo || it.dataset.grupo === grupoAtivo) && (!q || (it.dataset.busca ?? '').includes(q));
         it.hidden = !ok;
         if (ok) visiveis++;
       });
@@ -1343,14 +1409,27 @@ async function paginaArsenal(filtroSecao: string) {
   app.querySelectorAll<HTMLButtonElement>('.ficha-filtro').forEach((b) =>
     b.addEventListener('click', () => {
       secaoAtiva = b.dataset.secao ?? '';
-      app.querySelectorAll('.ficha-filtro').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      app.querySelectorAll<HTMLElement>('.ficha-filtro').forEach((o) =>
+        o.setAttribute('aria-pressed', String(o === b || (!o.closest('.garagem') && o.dataset.secao === secaoAtiva.split(':')[0] && !!o.dataset.secao))),
+      );
       history.replaceState(null, '', secaoAtiva ? `#/arsenal?s=${secaoAtiva}` : '#/arsenal');
       aplicar();
       const alvo = app.querySelector<HTMLElement>('.arsenal-secao:not([hidden])');
       if (alvo && alvo.getBoundingClientRect().top < 0) alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }),
   );
+  // Miniaturas da garagem: trocam a foto grande do cartão.
+  app.querySelectorAll<HTMLButtonElement>('.veiculo-miniaturas button').forEach((b) =>
+    b.addEventListener('click', () => {
+      const fig = b.closest('.veiculo-foto')!;
+      const a = fig.querySelector<HTMLAnchorElement>('a')!;
+      a.href = b.dataset.foto!;
+      a.querySelector('img')!.src = b.dataset.foto!;
+      fig.querySelectorAll('.veiculo-miniaturas button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    }),
+  );
   aplicar();
+  if (filtroSecao.startsWith('garagem')) app.querySelector('#garagem')?.scrollIntoView({ block: 'start' });
 }
 
 async function iniciar() {

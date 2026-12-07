@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import { contarPalavras, dividirCapitulos, ehCapitulo, ehExtra, limparTitulos, normalizar, separarTitulo, tirarTitulosDoTopo, trechos, trocarImagens } from '../src/texto.ts';
 import { extrairArsenal } from '../src/arsenal.ts';
+import { grupoDe, montarGaragem } from '../src/garagem.ts';
 import { ELENCO, personagemNoInicio, slugDe } from '../src/personagens.ts';
 
 const historias = join(import.meta.dirname, '../../historias');
@@ -116,4 +117,32 @@ test('arsenal: tira os itens do texto da nave', () => {
   const real = extrairArsenal(readFileSync(join(import.meta.dirname, '../../historias/equipes-da-baluarte/01-nave-de-transporte.md'), 'utf8'));
   const nomes = real.flatMap((x) => x.grupos.flatMap((g) => g.itens.map((i) => i.nome)));
   for (const n of ['DEUS IRAE (160 metros)', 'D77-TC Pelicans', 'M808 Scorpion', 'BT-7274', 'Godzilla']) assert.ok(nomes.includes(n), n);
+  const itens = real.flatMap((x) => x.grupos.flatMap((g) => g.itens));
+  const god = itens.find((i) => i.nome === 'God Arcs Adaptativas (New-Type)')!;
+  assert.equal(god.qtd, '5.000');
+  assert.match(god.desc, /^Estas armas/, 'a quantidade sai da frase sem cortar a descrição no meio');
+  const lazer = itens.find((i) => i.nome === 'Lazer e Cultura')!;
+  assert.deepEqual(lazer.detalhes.map(([k]) => k), ['O Coliseu Virtual', 'Distrito Comercial'], 'bullets recuados viram detalhes do item de cima');
+  assert.ok(!nomes.includes('O Coliseu Virtual'));
+  assert.ok(itens.every((i) => i.desc || !i.detalhes.length), 'nenhum cartão com detalhes fica sem descrição');
+});
+
+test('garagem: agrupa os veículos do GTA Online e junta fotos e armamento', () => {
+  assert.equal(grupoDe('TM-02 Khanjali', ['militar (tanque)']), 'militares');
+  assert.equal(grupoDe('Akula', ['helicóptero de ataque furtivo']), 'aeronaves');
+  assert.equal(grupoDe('Vapid Dominator Futuraço', ['carro de arena']), 'arena');
+  assert.equal(grupoDe('Pegassi Oppressor Mk II', ['moto voadora']), 'motos');
+  const g = montarGaragem(
+    [
+      { nome: 'Pegassi Zentorno', tipos: ['supercarro'], identificacao: 'confirmado (tela do jogo)', onde: ['garagem (a identificar)'] },
+      { nome: 'TM-02 Khanjali', tipos: ['militar (tanque)'], identificacao: 'provável', onde: ['Instalação (Facility)'] },
+      { nome: 'sedã escuro (a identificar)', tipos: ['sedã'], identificacao: 'a identificar' },
+    ],
+    { 'Pegassi Zentorno': ['pegassi-zentorno-1.webp'] },
+  );
+  assert.deepEqual(g.map((v) => v.nome), ['TM-02 Khanjali', 'Pegassi Zentorno'], 'militares primeiro; sem nome fica de fora');
+  assert.ok(g[0].itens.some((i) => /railgun/.test(i)));
+  assert.equal(g[0].confirmado, false);
+  assert.deepEqual(g[1].onde, [], '"garagem (a identificar)" não aparece');
+  assert.deepEqual(g[1].fotos, ['pegassi-zentorno-1.webp']);
 });

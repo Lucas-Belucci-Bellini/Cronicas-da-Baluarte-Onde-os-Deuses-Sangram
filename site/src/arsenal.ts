@@ -53,7 +53,8 @@ export function extrairArsenal(markdown: string, primeiraSecao = 3): Secao[] {
   const secoes: Secao[] = [];
   let secao: Secao | null = null;
   let grupo: Grupo | null = null;
-  let bullets: [string, string][] = [];
+  // [rótulo, texto, recuado?]: um bullet recuado sob "Lazer e Cultura:" detalha o item de cima.
+  let bullets: [string, string, boolean?][] = [];
   let soltos: string[] = [];
 
   const fecharGrupo = () => {
@@ -68,22 +69,42 @@ export function extrairArsenal(markdown: string, primeiraSecao = 3): Secao[] {
         nome: nomeModelo && nomeModelo.length < 50 ? nomeModelo.replace(/\.$/, '') : nomeDaSubsecao(grupo.titulo),
         qtd: q ? (q[1].match(/\d[\d.]*/)?.[0] ?? null) : null,
         desc: bullets.find(([k]) => /^fun[cç][aã]o|^uso$/i.test(k))?.[1] ?? soltos[0] ?? '',
-        detalhes: bullets.filter(([k]) => !/^quantidade$|^modelo$|^fun[cç][aã]o$|^uso$/i.test(k)),
+        detalhes: bullets.filter(([k]) => !/^quantidade$|^modelo$|^fun[cç][aã]o$|^uso$/i.test(k)).map(([k, v]): [string, string] => [k, v]),
       });
       const it = grupo.itens[grupo.itens.length - 1];
       // Sem "Função": o primeiro campo vira a descrição ("Sustentação: ...").
       if (!it.desc && it.detalhes.length) it.desc = it.detalhes.shift()![1];
     } else {
       let ultimo: Item | null = null;
-      for (const [k, v] of bullets) {
+      let pai: Item | null = null;
+      for (const [k, v, recuado] of bullets) {
+        if (recuado && pai) {
+          pai.detalhes.push([k, v]);
+          continue;
+        }
+        pai = null;
         if (CAMPO.test(k) && ultimo) {
           ultimo.detalhes.push([k, v]);
           continue;
         }
         if (CAMPO.test(k)) continue;
         const { nome, qtd } = separarQtd(k);
-        ultimo = { nome, qtd: qtd ?? qtdDoTexto(v), desc: v.replace(/^\d[\d.]*\s+unidades\.?\s*/i, ''), detalhes: [] };
+        // "5.000 unidades em estoque. Estas armas..." -> a quantidade vai para o selo e a frase segue inteira.
+        ultimo = { nome, qtd: qtd ?? qtdDoTexto(v), desc: v.replace(/^\d[\d.]*\s+unidades\b[^.]*\.?\s*/i, ''), detalhes: [] };
+        if (!v) pai = ultimo;
         grupo.itens.push(ultimo);
+      }
+      // Sem descrição própria: usa a "Função" (ou o primeiro detalhe) para o cartão não ficar vazio.
+      for (const it of grupo.itens) {
+        it.detalhes = it.detalhes.filter(([, v]) => v);
+        if (it.desc || !it.detalhes.length) continue;
+        const f = it.detalhes.findIndex(([k]) => /^fun[cç][aã]o$|^uso$/i.test(k));
+        if (f >= 0) it.desc = it.detalhes.splice(f, 1)[0][1];
+        else if (it.detalhes.length > 1) it.desc = it.detalhes.map(([k]) => k).join(' · ');
+        else {
+          const [k, v] = it.detalhes.pop()!;
+          it.desc = `${k}: ${v}`;
+        }
       }
     }
     if (grupo.itens.length) secao.grupos.push(grupo);
@@ -114,11 +135,11 @@ export function extrairArsenal(markdown: string, primeiraSecao = 3): Secao[] {
       continue;
     }
     if (!grupo) continue;
-    const b = linha.match(/^\s*[*-]\s+(.+)$/);
+    const b = linha.match(/^(\s*)[*-]\s+(.+)$/);
     if (b) {
-      const texto = limpar(b[1]);
+      const texto = limpar(b[2]);
       const m = texto.match(/^([^:]{2,80}?):\s*(.*)$/);
-      if (m) bullets.push([m[1].trim(), m[2].trim()]);
+      if (m) bullets.push([m[1].trim(), m[2].trim(), b[1].length > 0]);
       else soltos.push(texto);
     } else if (t && !bullets.length) soltos.push(t);
   }

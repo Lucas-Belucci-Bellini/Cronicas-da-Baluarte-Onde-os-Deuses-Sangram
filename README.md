@@ -400,6 +400,16 @@ Se um capítulo novo for acrescentado na issue, inclua a linha do título dele e
 
 Também em `docs/`: [inventário do repositório heistcrew](docs/inventario-heistcrew.md) e [catálogo das imagens do GTA Online](docs/catalogo-imagens-gta.md).
 
+**Garagem da 141 (GTA Online), na página Arsenal:** os veículos vêm de `docs/catalogo-imagens-gta.json` e as fotos de `site/public/garagem/`. Quando chegarem prints novas (ex.: os jatos) na branch `imagens-gta-online` do heistcrew, atualize o catálogo (nome, tipo e `fotos_boas`, só prints **sem** nome/rank/dinheiro na tela) e rode:
+
+```bash
+git -C ../heistcrew archive origin/imagens-gta-online "imagens gta onlline" | tar -x -C /tmp
+python3 ferramentas/garagem/fotos.py "/tmp/imagens gta onlline"
+./build.sh
+```
+
+O armamento de cada veículo fica em `site/src/garagem.ts` (`ITENS`).
+
 # 🗺️ Como começar a ler
 
 Se você chegou agora ao projeto, a recomendação é:
