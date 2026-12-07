@@ -1149,7 +1149,7 @@ async function rotear() {
         paginaApp();
         break;
       case 'arsenal':
-        await paginaArsenal(params.get('s') ?? '');
+        await paginaArsenal(params.get('s') ?? '', params.get('i') ?? '');
         break;
       default:
         paginaNaoAchada();
@@ -1240,36 +1240,34 @@ let arsenal: ArsenalSecao[] | null = null;
 interface VeiculoGta { nome: string; grupo: string; tipo: string; confirmado: boolean; onde: string[]; fotos: string[]; itens: string[]; ilustracao?: string }
 let garagem: { atualizado: string | null; grupos: { id: string; nome: string }[]; veiculos: VeiculoGta[] } | null = null;
 
-const cartaoVeiculo = (v: VeiculoGta) => {
-  const foto = (f: string) => `${BASE}garagem/${f}`;
-  return `<article class="item veiculo" data-grupo="${v.grupo}" data-busca="${esc(normalizar(`${v.nome} ${v.tipo} ${v.itens.join(' ')} ${v.onde.join(' ')}`))}">
-    ${
-      v.fotos.length
-        ? `<figure class="veiculo-foto">
-            <a href="${foto(v.fotos[0])}" target="_blank" rel="noopener"><img src="${foto(v.fotos[0])}" alt="${esc(v.nome)} no GTA Online" loading="lazy" decoding="async" width="1280" height="720"></a>
-            ${
-              v.fotos.length > 1
-                ? `<div class="veiculo-miniaturas">${v.fotos
-                    .map((f, i) => `<button type="button" data-foto="${foto(f)}" aria-pressed="${i === 0}" aria-label="Foto ${i + 1} de ${v.fotos.length}"><img src="${foto(f)}" alt="" loading="lazy" decoding="async"></button>`)
-                    .join('')}</div>`
-                : ''
-            }
-          </figure>`
-        : v.ilustracao
-          ? `<figure class="veiculo-foto ilustracao"><img src="${foto(v.ilustracao)}" alt="Ilustração: ${esc(v.nome)}" loading="lazy" decoding="async" width="640" height="360"><figcaption>Ilustração — o drone é pilotado em primeira pessoa e não aparece nas prints.</figcaption></figure>`
-          : `<div class="veiculo-foto sem-foto">Foto em breve</div>`
-    }
-    <header>
-      <h4>${esc(v.nome)}</h4>
-      <span class="selo ${v.confirmado ? 'ok' : 'talvez'}" title="${v.confirmado ? 'Nome confirmado na tela do jogo' : 'Reconhecido pela aparência; falta confirmar no jogo'}">${v.confirmado ? 'confirmado' : 'provável'}</span>
-    </header>
-    ${v.tipo ? `<p class="veiculo-tipo">${esc(v.tipo[0].toUpperCase() + v.tipo.slice(1))}</p>` : ''}
-    ${v.itens.length ? `<ul class="veiculo-itens">${v.itens.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
-    ${v.onde.length ? `<p class="veiculo-onde">Fica em: ${esc(v.onde.join(' · '))}</p>` : ''}
-  </article>`;
-};
+/** Uma entrada do arsenal que abre na ficha: item do texto ou veículo da garagem. */
+type EntradaArsenal =
+  | { tipo: 'item'; id: string; i: ArsenalItem; secao: ArsenalSecao; grupo: string }
+  | { tipo: 'veiculo'; id: string; v: VeiculoGta; grupo: string };
 
-async function paginaArsenal(filtroSecao: string) {
+const slugArsenal = (s: string) => normalizar(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** url() para variável CSS: absoluta, porque relativa seria lida a partir de assets/. */
+const urlCss = (s: string | null | undefined) => (s ? `url('${new URL(s, location.href).href}')` : 'none');
+const maiuscula = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
+/** Cor de cada setor, para os cartões sem imagem não ficarem todos iguais. */
+const matizSetor = (n: number) => (n * 47 + 200) % 360;
+/** "DEUS IRAE (160 metros)" -> "DI". */
+const sigla = (nome: string) =>
+  nome
+    .replace(/\(.*?\)/g, ' ')
+    .split(/[\s/&-]+/)
+    .filter((p) => /^[A-Za-zÀ-ú0-9]/.test(p) && !/^(de|da|do|das|dos|e|o|a|os|as)$/i.test(p))
+    .slice(0, 2)
+    .map((p) => p[0].toUpperCase())
+    .join('') || '◆';
+
+/** Capa de cartão/ficha: a imagem inteira sobre um fundo borrado dela mesma, ou um emblema do setor. */
+const capaArsenal = (src: string | null, alt: string, matiz: number, rotulo: string, extra = '', classe = 'arm-capa') =>
+  src
+    ? `<div class="${classe}" style="--img:${urlCss(src)}"><img src="${src}" alt="${esc(alt)}" loading="lazy" decoding="async">${extra}</div>`
+    : `<div class="${classe} sem-imagem" style="--h:${matiz}" aria-hidden="true"><span class="arm-sigla">${esc(sigla(alt))}</span><span class="arm-rotulo">${esc(rotulo)}</span>${extra}</div>`;
+
+async function paginaArsenal(filtroSecao: string, abrirId = '') {
   if (!arsenal) {
     const r = await fetch(`${BASE}dados/arsenal.json`);
     arsenal = r.ok ? ((await r.json()) as { secoes: ArsenalSecao[] }).secoes : [];
@@ -1284,68 +1282,146 @@ async function paginaArsenal(filtroSecao: string) {
   }
   const gar = garagem?.veiculos.length ? garagem : null;
   const secoes = arsenal;
-  const total = secoes.reduce((n, x) => n + x.grupos.reduce((m, g) => m + g.itens.length, 0), 0);
-  const unidades = secoes
-    .flatMap((x) => x.grupos.flatMap((g) => g.itens))
-    .reduce((n, i) => n + (i.qtd ? Number(i.qtd.replace(/\./g, '')) : 0), 0);
+  const fotoItem = (i: ArsenalItem) => (i.foto ? `${BASE}arsenal/${i.foto.arquivo}` : null);
+  const fotoVeiculo = (v: VeiculoGta) => (v.fotos[0] ? `${BASE}garagem/${v.fotos[0]}` : v.ilustracao ? `${BASE}garagem/${v.ilustracao}` : null);
+
+  // Todas as entradas, com id estável para o link direto (#/arsenal?i=...).
+  const entradas = new Map<string, EntradaArsenal>();
+  const novoId = (base: string) => {
+    let id = base, n = 2;
+    while (entradas.has(id)) id = `${base}-${n++}`;
+    return id;
+  };
+  const porSecao = secoes.map((secao) => ({
+    secao,
+    grupos: secao.grupos.map((g) => ({
+      titulo: g.titulo,
+      itens: g.itens.map((i) => {
+        const e: EntradaArsenal = { tipo: 'item', id: novoId(`${secao.numero}-${slugArsenal(i.nome)}`), i, secao, grupo: g.titulo };
+        entradas.set(e.id, e);
+        return e;
+      }),
+    })),
+  }));
+  const veiculos = (gar?.veiculos ?? []).map((v) => {
+    const e: EntradaArsenal = { tipo: 'veiculo', id: novoId(`gta-${slugArsenal(v.nome)}`), v, grupo: gar!.grupos.find((g) => g.id === v.grupo)?.nome ?? '' };
+    entradas.set(e.id, e);
+    return e;
+  });
+
+  const todosItens = secoes.flatMap((x) => x.grupos.flatMap((g) => g.itens));
+  const total = todosItens.length;
+  const comImagem = todosItens.filter((i) => i.foto).length;
+  const unidades = todosItens.reduce((n, i) => n + (i.qtd ? Number(i.qtd.replace(/\./g, '')) : 0), 0);
   const equipes = historia(EQUIPES);
   const nave = equipes && capsDe(equipes).find((c) => c.parte.arquivo === '01-nave-de-transporte.md');
   const mapa = equipes ? await mapaImagens(EQUIPES) : {};
   const imagens = Object.values(mapa);
 
-  const cartao = (i: ArsenalItem) => `<article class="item${i.foto ? ' com-foto' : ''}" data-busca="${esc(normalizar(`${i.nome} ${i.desc} ${i.detalhes.map((d) => d.join(' ')).join(' ')}`))}">
-      ${
-        i.foto
-          ? `<figure class="item-foto"><img src="${BASE}arsenal/${i.foto.arquivo}" alt="${esc(i.nome)} (foto real de referência)" loading="lazy" decoding="async"><figcaption><a href="${esc(i.foto.fonte)}" target="_blank" rel="noopener">Imagem: ${esc(i.foto.autor)} · ${esc(i.foto.licenca)}</a></figcaption></figure>`
-          : ''
-      }
-      <header>
-        <h4>${esc(i.nome)}</h4>
-        ${i.qtd ? `<span class="item-qtd" title="unidades">×${esc(i.qtd)}</span>` : ''}
-      </header>
-      ${i.desc ? `<p>${esc(i.desc[0].toUpperCase() + i.desc.slice(1))}</p>` : ''}
-      ${
-        i.detalhes.length
-          ? `<details><summary>Detalhes</summary><dl>${i.detalhes.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>`
-          : ''
-      }
+  // Mosaico do topo: a primeira imagem de cada setor, e duas da garagem.
+  const mosaico = [
+    ...secoes.map((x) => x.grupos.flatMap((g) => g.itens).find((i) => i.foto)).filter((i): i is ArsenalItem => !!i).map(fotoItem),
+    ...(gar?.veiculos.filter((v) => v.fotos.length).slice(0, 3).map(fotoVeiculo) ?? []),
+  ].filter((s): s is string => !!s).slice(0, 12);
+
+  const cartao = (e: Extract<EntradaArsenal, { tipo: 'item' }>) => {
+    const { i, secao } = e;
+    const origem = i.foto ? `<span class="item-origem">${i.foto.licenca.startsWith('©') ? 'Arte oficial' : 'Foto real'}</span>` : '';
+    const qtd = i.qtd ? `<span class="item-qtd" title="${esc(i.qtd)} unidades">×${esc(i.qtd)}</span>` : '';
+    return `<article class="item" data-id="${e.id}" data-foto="${i.foto ? 1 : 0}" data-busca="${esc(normalizar(`${i.nome} ${i.desc} ${e.grupo} ${i.detalhes.map((d) => d.join(' ')).join(' ')}`))}">
+      ${capaArsenal(fotoItem(i), i.nome, matizSetor(secao.numero), nomeCurtoSecao(secao.titulo), qtd + origem)}
+      <div class="item-corpo">
+        <h4><button type="button" class="item-abrir">${esc(i.nome)}</button></h4>
+        ${i.desc ? `<p>${esc(maiuscula(i.desc))}</p>` : ''}
+        <span class="item-mais">${i.detalhes.length ? `${i.detalhes.length} ${i.detalhes.length > 1 ? 'detalhes' : 'detalhe'} · ` : ''}Abrir ficha</span>
+      </div>
     </article>`;
+  };
+
+  const cartaoVeiculo = (e: Extract<EntradaArsenal, { tipo: 'veiculo' }>) => {
+    const { v } = e;
+    const extra = `${v.fotos.length > 1 ? `<span class="item-qtd">${v.fotos.length} fotos</span>` : ''}<span class="selo ${v.confirmado ? 'ok' : 'talvez'}">${v.confirmado ? 'confirmado' : 'provável'}</span>`;
+    return `<article class="item veiculo" data-id="${e.id}" data-grupo="${v.grupo}" data-foto="${v.fotos.length || v.ilustracao ? 1 : 0}" data-busca="${esc(normalizar(`${v.nome} ${v.tipo} ${v.itens.join(' ')} ${v.onde.join(' ')}`))}">
+      ${capaArsenal(fotoVeiculo(v), v.nome, 38, 'Foto em breve', extra)}
+      <div class="item-corpo">
+        <h4><button type="button" class="item-abrir">${esc(v.nome)}</button></h4>
+        ${v.tipo ? `<p class="veiculo-tipo">${esc(maiuscula(v.tipo))}</p>` : ''}
+        ${v.itens.length ? `<ul class="veiculo-itens">${v.itens.slice(0, 3).map((x) => `<li>${esc(x)}</li>`).join('')}${v.itens.length > 3 ? `<li class="mais">+${v.itens.length - 3}</li>` : ''}</ul>` : ''}
+      </div>
+    </article>`;
+  };
+
+  const capaSetor = (x: ArsenalSecao) => x.grupos.flatMap((g) => g.itens).find((i) => i.foto);
+  const cartaoSetor = (x: ArsenalSecao) => {
+    const itens = x.grupos.flatMap((g) => g.itens);
+    const c = capaSetor(x);
+    return `<button type="button" class="setor" data-ir="${x.numero}" style="--h:${matizSetor(x.numero)}${c ? `;--img:${urlCss(fotoItem(c))}` : ''}">
+      <span class="setor-n">${String(x.numero).padStart(2, '0')}</span>
+      <span class="setor-nome">${esc(nomeCurtoSecao(x.titulo))}</span>
+      <span class="setor-conta">${itens.length} ${itens.length > 1 ? 'itens' : 'item'}${itens.some((i) => i.qtd) ? ` · ${fmt(itens.reduce((n, i) => n + (i.qtd ? Number(i.qtd.replace(/\./g, '')) : 0), 0))} un.` : ''}</span>
+    </button>`;
+  };
+
+  const vista = guardar.lerBruto<'grade' | 'lista'>('arsenal-vista', 'grade');
 
   moldura(
-    `<div class="pagina arsenal">
-      <section class="arsenal-topo">
-        <a class="voltar" href="#/h/${EQUIPES}">${icone('voltar')} Equipes da Baluarte</a>
-        <h1>Arsenal da Baluarte</h1>
-        <p>Tudo o que a <strong>Infinity Dreadnought</strong> leva a bordo — Jaegers, Titãs, naves, caças, tanques, armas e os setores da nave — tirado direto do texto das Equipes, para conhecer a Baluarte antes (ou depois) de ler.</p>
-        <dl class="numeros">
-          <div><dt>Itens</dt><dd>${fmt(total)}</dd></div>
-          <div><dt>Unidades contadas</dt><dd>${fmt(unidades)}</dd></div>
-          <div><dt>Setores</dt><dd>${secoes.length}</dd></div>
-          ${gar ? `<div><dt>Garagem da 141</dt><dd>${gar.veiculos.length}</dd></div>` : ''}
-        </dl>
-        <div class="acoes">
-          ${nave ? `<a class="botao" href="${linkCap(nave)}">${icone('lista')} Ler a ficha completa da nave</a>` : ''}
-          ${gar ? `<a class="botao" href="#/arsenal?s=garagem">Garagem da 141 (GTA Online)</a>` : ''}
+    `<div class="pagina arsenal" data-vista="${vista}">
+      <section class="arsenal-heroi">
+        <div class="mosaico" aria-hidden="true">${mosaico.map((s) => `<img src="${s}" alt="" decoding="async">`).join('')}</div>
+        <div class="heroi-conteudo">
+          <a class="voltar" href="#/h/${EQUIPES}">${icone('voltar')} Equipes da Baluarte</a>
+          <p class="rotulo">Infinity Dreadnought · inventário de bordo</p>
+          <h1>Arsenal da Baluarte</h1>
+          <p class="heroi-texto">Jaegers, Titãs, naves, caças, tanques, armas e os setores da nave, tirados direto do texto das Equipes. Toque em qualquer item para abrir a ficha completa.</p>
+          <dl class="placar">
+            <div><dt>Itens</dt><dd>${fmt(total)}</dd></div>
+            <div><dt>Com imagem</dt><dd>${fmt(comImagem)}</dd></div>
+            <div><dt>Unidades a bordo</dt><dd>${fmt(unidades)}</dd></div>
+            <div><dt>Setores</dt><dd>${secoes.length}</dd></div>
+            ${gar ? `<div><dt>Veículos GTA</dt><dd>${gar.veiculos.length}</dd></div>` : ''}
+          </dl>
+          <div class="acoes">
+            ${nave ? `<a class="botao principal" href="${linkCap(nave)}">${icone('lista')} Ler a ficha completa da nave</a>` : ''}
+            ${gar ? `<button type="button" class="botao" data-ir="garagem">Garagem da 141 (GTA Online)</button>` : ''}
+          </div>
         </div>
       </section>
+
+      <section class="setores" aria-labelledby="setores-titulo">
+        <h2 id="setores-titulo" class="rotulo">Setores da nave</h2>
+        <div class="setores-grade">
+          ${secoes.map(cartaoSetor).join('')}
+          ${gar ? `<button type="button" class="setor garagem-setor" data-ir="garagem" style="--h:38${mosaico.length ? `;--img:${urlCss(fotoVeiculo(gar.veiculos[0]))}` : ''}"><span class="setor-n">GTA</span><span class="setor-nome">Garagem da 141</span><span class="setor-conta">${gar.veiculos.length} veículos do GTA Online</span></button>` : ''}
+        </div>
+      </section>
+
       <div class="arsenal-ferramentas">
-        <label class="filtro"><span class="so-leitor">Procurar no arsenal</span>${icone('busca')}<input type="search" placeholder="Procurar: Pelican, Abrams, God Arc…" id="filtro-arsenal"></label>
+        <div class="ferramentas-linha">
+          <label class="filtro"><span class="so-leitor">Procurar no arsenal</span>${icone('busca')}<input type="search" placeholder="Procurar: Pelican, Abrams, God Arc…" id="filtro-arsenal" autocomplete="off"></label>
+          <button type="button" class="alternar" id="so-imagem" aria-pressed="false">Só com imagem</button>
+          <div class="vistas" role="group" aria-label="Modo de ver">
+            <button type="button" data-vista="grade" aria-pressed="${vista === 'grade'}" title="Grade"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span class="so-leitor">Grade</span></button>
+            <button type="button" data-vista="lista" aria-pressed="${vista === 'lista'}" title="Lista">${icone('lista')}<span class="so-leitor">Lista</span></button>
+          </div>
+        </div>
         <div class="fichas" role="group" aria-label="Setores">
           <button type="button" class="ficha-filtro" data-secao="" aria-pressed="${!filtroSecao}">Tudo</button>
           ${secoes.map((x) => `<button type="button" class="ficha-filtro" data-secao="${x.numero}" aria-pressed="${filtroSecao === String(x.numero)}">${esc(nomeCurtoSecao(x.titulo))}</button>`).join('')}
           ${imagens.length ? `<button type="button" class="ficha-filtro" data-secao="galeria" aria-pressed="${filtroSecao === 'galeria'}">Imagens</button>` : ''}
           ${gar ? `<button type="button" class="ficha-filtro destaque" data-secao="garagem" aria-pressed="${filtroSecao.split(':')[0] === 'garagem'}">Garagem da 141</button>` : ''}
         </div>
+        <p class="contagem" aria-live="polite"></p>
       </div>
-      ${secoes
+
+      ${porSecao
         .map(
-          (x) => `<section class="arsenal-secao" data-secao="${x.numero}">
+          ({ secao: x, grupos }) => `<section class="arsenal-secao" data-secao="${x.numero}" style="--h:${matizSetor(x.numero)}">
             <h2><span>${String(x.numero).padStart(2, '0')}</span> ${esc(x.titulo)}</h2>
-            ${x.grupos
+            ${grupos
               .map(
                 (g) => `<div class="arsenal-grupo">
-                  ${g.itens.length > 1 || g.itens[0]?.nome !== g.titulo ? `<h3>${esc(g.titulo)}</h3>` : ''}
-                  <div class="itens">${g.itens.map(cartao).join('')}</div>
+                  ${g.itens.length > 1 || g.itens[0]?.tipo === 'item' && g.itens[0].i.nome !== g.titulo ? `<h3>${esc(g.titulo)}</h3>` : ''}
+                  <div class="itens">${g.itens.map((e) => cartao(e as Extract<EntradaArsenal, { tipo: 'item' }>)).join('')}</div>
                 </div>`,
               )
               .join('')}
@@ -1367,7 +1443,7 @@ async function paginaArsenal(filtroSecao: string) {
                 .map(
                   (g) => `<div class="arsenal-grupo" data-grupo="${g.id}">
                     <h3>${esc(g.nome)}</h3>
-                    <div class="itens veiculos">${gar.veiculos.filter((v) => v.grupo === g.id).map(cartaoVeiculo).join('')}</div>
+                    <div class="itens veiculos">${veiculos.filter((e) => e.tipo === 'veiculo' && e.v.grupo === g.id).map((e) => cartaoVeiculo(e as Extract<EntradaArsenal, { tipo: 'veiculo' }>)).join('')}</div>
                   </div>`,
                 )
                 .join('')}
@@ -1386,57 +1462,198 @@ async function paginaArsenal(filtroSecao: string) {
             </section>`
           : ''
       }
-      <p class="vazio" hidden>Nada no arsenal com esse nome.</p>
+      <div class="vazio" hidden><p>Nada no arsenal com esse nome.</p><button type="button" class="botao" id="limpar-arsenal">Limpar a busca</button></div>
+      <button type="button" class="subir" aria-label="Voltar ao topo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+      <dialog class="arm-ficha" aria-labelledby="ficha-titulo"></dialog>
     </div>`,
     'arsenal',
   );
 
+  const pagina = app.querySelector<HTMLElement>('.arsenal')!;
   const campo = app.querySelector<HTMLInputElement>('#filtro-arsenal')!;
+  const soImagem = app.querySelector<HTMLButtonElement>('#so-imagem')!;
+  const contagem = app.querySelector<HTMLElement>('.contagem')!;
+  const setores = app.querySelector<HTMLElement>('.setores')!;
   let secaoAtiva = filtroSecao;
+  let abertoId = '';
+
+  const url = () => {
+    const p = new URLSearchParams();
+    if (secaoAtiva) p.set('s', secaoAtiva);
+    if (abertoId) p.set('i', abertoId);
+    const q = p.toString().replace(/%3A/g, ':');
+    history.replaceState(null, '', q ? `#/arsenal?${q}` : '#/arsenal');
+  };
+
   const aplicar = () => {
     const q = normalizar(campo.value.trim());
+    const soFoto = soImagem.getAttribute('aria-pressed') === 'true';
     let algum = false;
+    let n = 0;
     app.querySelectorAll<HTMLElement>('.arsenal-secao').forEach((sec) => {
       const [secaoBase, grupoAtivo] = secaoAtiva.split(':');
       const naSecao = !secaoAtiva || sec.dataset.secao === secaoBase;
       let visiveis = 0;
       sec.querySelectorAll<HTMLElement>('.item').forEach((it) => {
-        const ok = naSecao && (!grupoAtivo || it.dataset.grupo === grupoAtivo) && (!q || (it.dataset.busca ?? '').includes(q));
+        const ok = naSecao && (!grupoAtivo || it.dataset.grupo === grupoAtivo) && (!soFoto || it.dataset.foto === '1') && (!q || (it.dataset.busca ?? '').includes(q));
         it.hidden = !ok;
         if (ok) visiveis++;
       });
+      n += visiveis;
       sec.querySelectorAll<HTMLElement>('.arsenal-grupo').forEach((g) => (g.hidden = !g.querySelector('.item:not([hidden])')));
       const galeria = sec.dataset.secao === 'galeria';
-      sec.hidden = galeria ? !naSecao || !!q : visiveis === 0;
+      sec.hidden = galeria ? !naSecao || !!q || soFoto : visiveis === 0;
       if (!sec.hidden) algum = true;
     });
+    setores.hidden = !!secaoAtiva || !!q;
+    contagem.textContent = secaoAtiva === 'galeria' ? `${imagens.length} imagens` : `${fmt(n)} ${n === 1 ? 'item' : 'itens'}${q ? ` para “${campo.value.trim()}”` : ''}`;
     app.querySelector<HTMLElement>('.arsenal .vazio')!.hidden = algum;
   };
+
+  const irPara = (secao: string, rolar = true) => {
+    secaoAtiva = secao;
+    app.querySelectorAll<HTMLElement>('.ficha-filtro').forEach((o) =>
+      o.setAttribute('aria-pressed', String(o.dataset.secao === secaoAtiva || (!o.closest('.garagem') && !!o.dataset.secao && o.dataset.secao === secaoAtiva.split(':')[0]))),
+    );
+    url();
+    aplicar();
+    app.querySelector<HTMLElement>('.fichas [aria-pressed="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+    if (rolar) {
+      const alvo = app.querySelector<HTMLElement>('.arsenal-ferramentas')!;
+      if (alvo.getBoundingClientRect().top < 0 || secao) scrollTo({ top: alvo.offsetTop - 64, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+  };
+
   campo.addEventListener('input', aplicar);
-  app.querySelectorAll<HTMLButtonElement>('.ficha-filtro').forEach((b) =>
+  soImagem.addEventListener('click', () => {
+    soImagem.setAttribute('aria-pressed', String(soImagem.getAttribute('aria-pressed') !== 'true'));
+    aplicar();
+  });
+  app.querySelector('#limpar-arsenal')!.addEventListener('click', () => {
+    campo.value = '';
+    soImagem.setAttribute('aria-pressed', 'false');
+    irPara('', false);
+    campo.focus();
+  });
+  app.querySelectorAll<HTMLButtonElement>('.ficha-filtro').forEach((b) => b.addEventListener('click', () => irPara(b.dataset.secao ?? '')));
+  app.querySelectorAll<HTMLButtonElement>('[data-ir]').forEach((b) => b.addEventListener('click', () => irPara(b.dataset.ir ?? '')));
+  app.querySelectorAll<HTMLButtonElement>('.vistas button').forEach((b) =>
     b.addEventListener('click', () => {
-      secaoAtiva = b.dataset.secao ?? '';
-      app.querySelectorAll<HTMLElement>('.ficha-filtro').forEach((o) =>
-        o.setAttribute('aria-pressed', String(o === b || (!o.closest('.garagem') && o.dataset.secao === secaoAtiva.split(':')[0] && !!o.dataset.secao))),
-      );
-      history.replaceState(null, '', secaoAtiva ? `#/arsenal?s=${secaoAtiva}` : '#/arsenal');
-      aplicar();
-      const alvo = app.querySelector<HTMLElement>('.arsenal-secao:not([hidden])');
-      if (alvo && alvo.getBoundingClientRect().top < 0) alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      pagina.dataset.vista = b.dataset.vista;
+      app.querySelectorAll('.vistas button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      guardar.gravar('arsenal-vista', b.dataset.vista);
     }),
   );
-  // Miniaturas da garagem: trocam a foto grande do cartão.
-  app.querySelectorAll<HTMLButtonElement>('.veiculo-miniaturas button').forEach((b) =>
-    b.addEventListener('click', () => {
-      const fig = b.closest('.veiculo-foto')!;
-      const a = fig.querySelector<HTMLAnchorElement>('a')!;
-      a.href = b.dataset.foto!;
-      a.querySelector('img')!.src = b.dataset.foto!;
-      fig.querySelectorAll('.veiculo-miniaturas button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
-    }),
-  );
+
+  // Botão de voltar ao topo: aparece quando o topo da página sai da tela.
+  const subir = app.querySelector<HTMLButtonElement>('.subir')!;
+  subir.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+  new IntersectionObserver(([e]) => (subir.hidden = e.isIntersecting)).observe(app.querySelector('.arsenal-heroi')!);
+
+  // ---------------------------------------------------------------- ficha (tela cheia)
+  const ficha = app.querySelector<HTMLDialogElement>('dialog.arm-ficha')!;
+  const visiveis = () => [...app.querySelectorAll<HTMLElement>('.item:not([hidden])')].map((el) => el.dataset.id!).filter((id) => entradas.has(id));
+
+  const htmlFicha = (e: EntradaArsenal) => {
+    if (e.tipo === 'item') {
+      const { i, secao } = e;
+      const src = fotoItem(i);
+      return `${capaArsenal(src, i.nome, matizSetor(secao.numero), nomeCurtoSecao(secao.titulo), '', 'ficha-midia')}
+        <div class="ficha-info">
+          <p class="rotulo">Setor ${String(secao.numero).padStart(2, '0')} · ${esc(nomeCurtoSecao(secao.titulo))}</p>
+          <h2 id="ficha-titulo">${esc(i.nome)}</h2>
+          ${e.grupo && e.grupo !== i.nome ? `<p class="ficha-grupo">${esc(e.grupo)}</p>` : ''}
+          ${i.qtd ? `<p class="ficha-qtd"><strong>×${esc(i.qtd)}</strong> unidades a bordo</p>` : ''}
+          ${i.desc ? `<p class="ficha-desc">${esc(maiuscula(i.desc))}</p>` : ''}
+          ${i.detalhes.length ? `<dl class="ficha-detalhes">${i.detalhes.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
+          ${
+            i.foto
+              ? `<p class="ficha-credito">${i.foto.licenca.startsWith('©') ? 'Arte oficial de referência' : 'Foto real de referência'} · <a href="${esc(i.foto.fonte)}" target="_blank" rel="noopener">${esc(i.foto.autor)}</a> · ${esc(i.foto.licenca)}</p>`
+              : `<p class="ficha-credito">Item próprio da Baluarte: ainda sem imagem.</p>`
+          }
+        </div>`;
+    }
+    const { v } = e;
+    const fotos = v.fotos.map((f) => `${BASE}garagem/${f}`);
+    return `${capaArsenal(fotoVeiculo(v), v.nome, 38, 'Foto em breve', '', 'ficha-midia')}
+      ${fotos.length > 1 ? `<div class="ficha-miniaturas">${fotos.map((f, n) => `<button type="button" data-foto="${f}" aria-pressed="${n === 0}" aria-label="Foto ${n + 1} de ${fotos.length}"><img src="${f}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}
+      <div class="ficha-info">
+        <p class="rotulo">Garagem da 141 · ${esc(e.grupo)}</p>
+        <h2 id="ficha-titulo">${esc(v.nome)}</h2>
+        <p><span class="selo ${v.confirmado ? 'ok' : 'talvez'}">${v.confirmado ? 'confirmado no jogo' : 'provável'}</span>${v.tipo ? ` <span class="ficha-grupo">${esc(maiuscula(v.tipo))}</span>` : ''}</p>
+        ${v.itens.length ? `<h3>Armamento e equipamento</h3><ul class="veiculo-itens">${v.itens.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+        ${v.onde.length ? `<h3>Fica em</h3><p class="ficha-desc">${esc(v.onde.join(' · '))}</p>` : ''}
+        <p class="ficha-credito">${v.fotos.length ? 'Capturas da 141 no GTA Online' : v.ilustracao ? 'Ilustração: o drone é pilotado em primeira pessoa e não aparece nas prints' : 'Ainda sem foto'} · GTA Online © Rockstar Games</p>
+      </div>`;
+  };
+
+  const abrir = (id: string) => {
+    const e = entradas.get(id);
+    if (!e) return;
+    abertoId = id;
+    const lista = visiveis();
+    const pos = lista.indexOf(id);
+    ficha.innerHTML = `<div class="ficha-corpo">${htmlFicha(e)}</div>
+      <div class="ficha-barra">
+        <button type="button" class="botao-icone" data-passo="-1" aria-label="Anterior" ${pos <= 0 ? 'disabled' : ''}>${icone('voltar')}</button>
+        <span>${pos >= 0 ? `${pos + 1} de ${lista.length}` : ''}</span>
+        <button type="button" class="botao-icone" data-passo="1" aria-label="Próximo" ${pos < 0 || pos >= lista.length - 1 ? 'disabled' : ''}>${icone('avancar')}</button>
+        <button type="button" class="botao-icone ficha-fechar" aria-label="Fechar" autofocus>${icone('fechar')}</button>
+      </div>`;
+    ficha.querySelectorAll<HTMLButtonElement>('[data-passo]').forEach((b) => b.addEventListener('click', () => passo(Number(b.dataset.passo))));
+    ficha.querySelector('.ficha-fechar')!.addEventListener('click', () => ficha.close());
+    ficha.querySelectorAll<HTMLButtonElement>('.ficha-miniaturas button').forEach((b) =>
+      b.addEventListener('click', () => {
+        const m = ficha.querySelector<HTMLElement>('.ficha-midia')!;
+        m.style.setProperty('--img', `${urlCss(b.dataset.foto)}`);
+        m.querySelector('img')!.src = b.dataset.foto!;
+        ficha.querySelectorAll('.ficha-miniaturas button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      }),
+    );
+    if (!ficha.open) ficha.showModal();
+    ficha.querySelector<HTMLElement>('.ficha-corpo')!.scrollTop = 0;
+    url();
+  };
+  const passo = (d: number) => {
+    const lista = visiveis();
+    const prox = lista[lista.indexOf(abertoId) + d];
+    if (prox) abrir(prox);
+  };
+  ficha.addEventListener('close', () => {
+    const id = abertoId;
+    abertoId = '';
+    url();
+    app.querySelector<HTMLElement>(`.item[data-id="${CSS.escape(id)}"] .item-abrir`)?.focus({ preventScroll: true });
+  });
+  ficha.addEventListener('click', (ev) => {
+    if (ev.target === ficha) ficha.close();
+  });
+  ficha.addEventListener('keydown', (ev) => {
+    if (ev.key === 'ArrowLeft') passo(-1);
+    else if (ev.key === 'ArrowRight') passo(1);
+  });
+  // Arrastar para o lado no celular passa de item.
+  let x0 = 0;
+  ficha.addEventListener('touchstart', (ev) => (x0 = ev.touches[0].clientX), { passive: true });
+  ficha.addEventListener('touchend', (ev) => {
+    const dx = ev.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 70) passo(dx < 0 ? 1 : -1);
+  });
+
+  app.querySelector('.arsenal')!.addEventListener('click', (ev) => {
+    const alvo = ev.target as HTMLElement;
+    if (alvo.closest('a, dialog')) return;
+    const card = alvo.closest<HTMLElement>('.item[data-id]');
+    if (card) abrir(card.dataset.id!);
+  });
+
   aplicar();
-  if (filtroSecao.startsWith('garagem')) app.querySelector('#garagem')?.scrollIntoView({ block: 'start' });
+  if (filtroSecao) {
+    irPara(filtroSecao, false);
+    // depois do scrollTo(0, 0) do roteador
+    setTimeout(() => scrollTo({ top: app.querySelector<HTMLElement>('.arsenal-ferramentas')!.offsetTop - 64 }), 0);
+  }
+  if (abrirId) abrir(abrirId);
 }
 
 async function iniciar() {
@@ -1464,7 +1681,7 @@ async function iniciar() {
   // (o 'load' de imagem não chega à window, por isso o ouvinte fica no document)
   document.addEventListener('load', (e) => {
     const img = e.target;
-    if (!(img instanceof HTMLImageElement) || !img.closest('.item-foto') || !img.naturalHeight) return;
+    if (!(img instanceof HTMLImageElement) || !img.closest('.arm-capa, .ficha-midia') || !img.naturalHeight) return;
     const r = img.naturalWidth / img.naturalHeight;
     img.classList.toggle('inteira', r > 2.1 || r < 1.25);
   }, true);
