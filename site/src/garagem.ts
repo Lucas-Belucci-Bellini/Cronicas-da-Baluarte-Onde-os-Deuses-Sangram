@@ -18,6 +18,8 @@ export interface Veiculo {
   onde: string[];
   fotos: string[];
   itens: string[];
+  /** Desenho próprio (em garagem/ilustracoes/) para o que não dá para fotografar no jogo. */
+  ilustracao?: string;
 }
 
 export const GRUPOS: { id: string; nome: string }[] = [
@@ -75,6 +77,11 @@ export const ITENS: Record<string, string[]> = {
   'HVY Scarab Futuraço': ['Canhão de torreta', 'Metralhadoras', 'Minas da Arena'],
 };
 
+/** O drone é pilotado em primeira pessoa: não aparece em nenhuma print, então vai um desenho. */
+export const ILUSTRACOES: Record<string, string> = {
+  'drone (habilidade Choque)': 'ilustracoes/drone-choque.svg',
+};
+
 const ARENA = ['Armas da Arena (metralhadoras, mísseis, minas, lâminas e aríete, conforme a configuração)'];
 
 export function grupoDe(nome: string, tipos: string[]): string {
@@ -108,12 +115,13 @@ export function montarGaragem(catalogo: VeiculoCatalogo[], fotos: Record<string,
         onde: (v.onde ?? []).filter(ondeUtil).map((o) => o.replace(/\s*\(texto do jogo[^)]*\)/i, '').replace(/,\s*prov[aá]vel:.*$/i, ' (provável)')).slice(0, 2),
         fotos: fotos[v.nome] ?? [],
         itens: ITENS[v.nome] ?? (grupo === 'arena' ? ARENA : []),
+        ...(ILUSTRACOES[v.nome] ? { ilustracao: ILUSTRACOES[v.nome] } : {}),
       };
     })
     .sort(
       (a, b) =>
         ordem.indexOf(a.grupo) - ordem.indexOf(b.grupo) ||
-        Number(!a.fotos.length) - Number(!b.fotos.length) ||
+        Number(!a.fotos.length && !a.ilustracao) - Number(!b.fotos.length && !b.ilustracao) ||
         a.nome.localeCompare(b.nome, 'pt'),
     );
 }

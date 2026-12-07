@@ -763,6 +763,8 @@ a.pers:hover { border-color: var(--linha-forte); transform: translateY(-1px); }
 .veiculo-foto > a { display: block; aspect-ratio: 16 / 9; background: #0b0d10; overflow: hidden; }
 .veiculo-foto > a img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s; }
 .veiculo-foto > a:hover img { transform: scale(1.03); }
+.veiculo-foto.ilustracao img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.veiculo-foto.ilustracao figcaption { padding: 0 1rem; color: var(--texto-fraco); font: italic 400 0.75rem/1.4 Inter, system-ui, sans-serif; }
 .veiculo-foto.sem-foto {
   aspect-ratio: 16 / 9;
   place-items: center;

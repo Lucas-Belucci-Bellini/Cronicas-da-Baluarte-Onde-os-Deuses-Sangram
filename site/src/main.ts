@@ -1237,7 +1237,7 @@ const nomeCurtoSecao = (t: string) =>
 
 let arsenal: ArsenalSecao[] | null = null;
 
-interface VeiculoGta { nome: string; grupo: string; tipo: string; confirmado: boolean; onde: string[]; fotos: string[]; itens: string[] }
+interface VeiculoGta { nome: string; grupo: string; tipo: string; confirmado: boolean; onde: string[]; fotos: string[]; itens: string[]; ilustracao?: string }
 let garagem: { atualizado: string | null; grupos: { id: string; nome: string }[]; veiculos: VeiculoGta[] } | null = null;
 
 const cartaoVeiculo = (v: VeiculoGta) => {
@@ -1255,7 +1255,9 @@ const cartaoVeiculo = (v: VeiculoGta) => {
                 : ''
             }
           </figure>`
-        : `<div class="veiculo-foto sem-foto">Foto em breve</div>`
+        : v.ilustracao
+          ? `<figure class="veiculo-foto ilustracao"><img src="${foto(v.ilustracao)}" alt="Ilustração: ${esc(v.nome)}" loading="lazy" decoding="async" width="640" height="360"><figcaption>Ilustração — o drone é pilotado em primeira pessoa e não aparece nas prints.</figcaption></figure>`
+          : `<div class="veiculo-foto sem-foto">Foto em breve</div>`
     }
     <header>
       <h4>${esc(v.nome)}</h4>
