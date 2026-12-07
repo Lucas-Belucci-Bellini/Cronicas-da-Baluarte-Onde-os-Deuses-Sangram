@@ -410,6 +410,8 @@ python3 ferramentas/garagem/fotos.py "/tmp/imagens gta onlline"
 
 O armamento de cada veículo fica em `site/src/garagem.ts` (`ITENS`).
 
+**Fotos reais no Arsenal da Baluarte:** `python3 ferramentas/arsenal/imagens.py` busca no Wikimedia Commons a foto dos itens que existem de verdade (caças, helicópteros, tanques, fuzis, supercarros…) e só aceita licença livre (domínio público, CC0, CC BY/BY-SA, OGL). Cada cartão mostra autor e licença com link para o original. Itens de ficção (Jaegers, Halo, Warhammer, God Arcs) não têm foto, porque a arte deles tem direitos autorais. Para incluir outro item, acrescente a linha `"Nome no arsenal": "Artigo da Wikipédia em inglês"` em `ARTIGOS` e rode de novo.
+
 # 🗺️ Como começar a ler
 
 Se você chegou agora ao projeto, a recomendação é:

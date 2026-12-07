@@ -751,6 +751,14 @@ a.pers:hover { border-color: var(--linha-forte); transform: translateY(-1px); }
 .galeria a { display: block; aspect-ratio: 1; border-radius: 12px; overflow: hidden; border: 1px solid var(--linha); background: var(--painel); }
 .galeria img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.2s; }
 .galeria a:hover img { transform: scale(1.04); }
+/* Fotos reais (Wikimedia Commons) nos itens do arsenal */
+.item.com-foto { padding-top: 0; overflow: hidden; }
+.item-foto { margin: 0 -1rem 0.3rem; }
+.item-foto img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #0b0d10; }
+.item-foto img.inteira { object-fit: contain; background: #eef0f2; }
+.item-foto figcaption { padding: 0.3rem 1rem 0; font: 400 0.68rem/1.35 Inter, system-ui, sans-serif; }
+.item-foto figcaption a { color: var(--texto-fraco); text-decoration: none; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.item-foto figcaption a:hover { text-decoration: underline; }
 /* Garagem da 141 (GTA Online) */
 .ficha-filtro.destaque:not([aria-pressed='true']) { border-color: color-mix(in srgb, var(--destaque) 55%, var(--linha-forte)); color: var(--texto-forte); }
 .garagem { --cor: #e0a43a; }

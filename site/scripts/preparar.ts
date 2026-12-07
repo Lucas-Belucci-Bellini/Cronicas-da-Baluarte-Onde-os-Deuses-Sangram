@@ -143,6 +143,12 @@ for (const h of manifesto.historias) {
 {
   const nave = join(raiz, 'historias/equipes-da-baluarte/01-nave-de-transporte.md');
   const secoes = existsSync(nave) ? extrairArsenal(readFileSync(nave, 'utf8')) : [];
+  // Fotos reais com licença livre (ferramentas/arsenal/imagens.py), com crédito do autor.
+  const fotosArsenal = join(publico, 'arsenal/fotos.json');
+  if (existsSync(fotosArsenal)) {
+    const mapa = JSON.parse(readFileSync(fotosArsenal, 'utf8')) as Record<string, object>;
+    for (const it of secoes.flatMap((x) => x.grupos.flatMap((g) => g.itens))) if (mapa[it.nome]) Object.assign(it, { foto: mapa[it.nome] });
+  }
   writeFileSync(join(publico, 'dados/arsenal.json'), JSON.stringify({ fonte: 'equipes-da-baluarte/01-nave-de-transporte.md', secoes }));
   console.log(`${secoes.reduce((n, x) => n + x.grupos.reduce((m, g) => m + g.itens.length, 0), 0)} itens no arsenal`);
 }
@@ -155,7 +161,8 @@ for (const h of manifesto.historias) {
   const fotosGta = existsSync(mapa) ? JSON.parse(readFileSync(mapa, 'utf8')) : {};
   const veiculos = montarGaragem(catalogoGta.veiculos ?? [], fotosGta);
   const grupos = GRUPOS.filter((g) => veiculos.some((v) => v.grupo === g.id));
-  writeFileSync(join(publico, 'dados/garagem.json'), JSON.stringify({ atualizado: catalogoGta.resumo?.atualizado ?? null, grupos, veiculos }));
+  const atualizado = String(catalogoGta.resumo?.atualizado ?? '').match(/^\d{4}-\d{2}-\d{2}/)?.[0] ?? null;
+  writeFileSync(join(publico, 'dados/garagem.json'), JSON.stringify({ atualizado, grupos, veiculos }));
   console.log(`${veiculos.length} veículos na Garagem da 141 (${veiculos.filter((v) => v.fotos.length).length} com foto)`);
 }
 

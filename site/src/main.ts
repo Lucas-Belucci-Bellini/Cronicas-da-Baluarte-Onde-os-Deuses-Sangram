@@ -1228,7 +1228,7 @@ function enfeitarElenco(cap: Cap) {
 
 // ============================================================ arsenal da Baluarte
 
-interface ArsenalItem { nome: string; qtd: string | null; desc: string; detalhes: [string, string][] }
+interface ArsenalItem { nome: string; qtd: string | null; desc: string; detalhes: [string, string][]; foto?: { arquivo: string; autor: string; licenca: string; fonte: string } }
 interface ArsenalSecao { numero: number; titulo: string; grupos: { titulo: string; itens: ArsenalItem[] }[] }
 
 /** "Divisão de Blindados Pesados (Main Battle Tanks)" -> "Blindados Pesados". */
@@ -1293,7 +1293,12 @@ async function paginaArsenal(filtroSecao: string) {
   const mapa = equipes ? await mapaImagens(EQUIPES) : {};
   const imagens = Object.values(mapa);
 
-  const cartao = (i: ArsenalItem) => `<article class="item" data-busca="${esc(normalizar(`${i.nome} ${i.desc} ${i.detalhes.map((d) => d.join(' ')).join(' ')}`))}">
+  const cartao = (i: ArsenalItem) => `<article class="item${i.foto ? ' com-foto' : ''}" data-busca="${esc(normalizar(`${i.nome} ${i.desc} ${i.detalhes.map((d) => d.join(' ')).join(' ')}`))}">
+      ${
+        i.foto
+          ? `<figure class="item-foto"><img src="${BASE}arsenal/${i.foto.arquivo}" alt="${esc(i.nome)} (foto real de referência)" loading="lazy" decoding="async"><figcaption><a href="${esc(i.foto.fonte)}" target="_blank" rel="noopener">Foto: ${esc(i.foto.autor)} · ${esc(i.foto.licenca)}</a></figcaption></figure>`
+          : ''
+      }
       <header>
         <h4>${esc(i.nome)}</h4>
         ${i.qtd ? `<span class="item-qtd" title="unidades">×${esc(i.qtd)}</span>` : ''}
@@ -1455,6 +1460,14 @@ async function iniciar() {
     const c = capPorChave(antigo.historia, `${antigo.arquivo}#${antigo.capitulo}`);
     if (c) ultimo = { historia: c.hist.id, chave: c.chave, arquivo: c.parte.arquivo, capitulo: c.iCap, fracao: 0, quando: Date.now() };
   }
+  // Fotos do arsenal muito compridas (fuzis) ou altas (granadas): mostra inteira em vez de cortar.
+  // (o 'load' de imagem não chega à window, por isso o ouvinte fica no document)
+  document.addEventListener('load', (e) => {
+    const img = e.target;
+    if (!(img instanceof HTMLImageElement) || !img.closest('.item-foto') || !img.naturalHeight) return;
+    const r = img.naturalWidth / img.naturalHeight;
+    img.classList.toggle('inteira', r > 2.1 || r < 1.25);
+  }, true);
   // Foto que não carrega (link quebrado): fica o avatar de iniciais.
   addEventListener('error', (e) => {
     if (e.target instanceof HTMLImageElement && e.target.closest('.avatar')) e.target.remove();
