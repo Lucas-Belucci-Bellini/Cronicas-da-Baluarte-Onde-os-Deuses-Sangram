@@ -9703,3 +9703,888 @@ Sylvie, enrolada no travesseiro dele, falou em sua mente com a voz mais satisfei
 *"Vai ser um semestre longo, papai."*
 
 *"Nem me fala, Sylv. Nem me fala."*
+
+## Capítulo 24 — Conquista, a Fera Desperta e a Enfermaria
+
+O terceiro dia na Academia Xyrus começou com Arthur andando pelos corredores da ala avançada como quem atravessa território inimigo: com o passe especial da diretora Goodsky no bolso, Sylvie enrolada no ombro e a nítida sensação de que todo mundo ali era dois, três, quatro anos mais velho do que ele. Ou, pelo menos, mais velho do que o corpo dele.
+
+As salas da ala avançada eram diferentes. Os corredores eram mais largos, as paredes tinham runas de contenção gravadas em prata, e o próprio ar parecia carregado de mana condensada, resquício de anos de treinos que nenhum calouro tinha permissão de assistir.
+
+*"Papai, aqui tem cheiro de gente forte"*, disse Sylvie na mente dele, as orelhinhas de raposa girando para os lados.
+
+*"Gente forte para o padrão daqui, Sylv. Fica de olho mesmo assim."*
+
+---
+
+### Rostos Conhecidos na Ala Avançada
+
+— Ah, não esperava te ver em uma aula avançada, Arthur!
+
+Claire Bladeheart surgiu ao lado dele com o passo firme de quem treinou a vida inteira, o rabo de cavalo balançando, o uniforme de maga de combate do sexto ano com as mangas dobradas até o cotovelo.
+
+— Bom te ver, Arthur. Não vamos envergonhar o comitê disciplinar, certo?
+
+— V-vou fazer o meu melhor — respondeu Arthur, e não sabia bem por que tinha gaguejado. Talvez porque, naquele exato segundo, o passe no bolso parecia um bilhete de entrada para uma emboscada.
+
+Ele olhou ao redor do pátio de treino ao ar livre onde a aula aconteceria: um campo enorme, gramado, cercado por arquibancadas de pedra, com pilares rúnicos espalhados em pontos estratégicos e duas plataformas elevadas, uma em cada extremidade.
+
+— Essa é a turma toda? — perguntou.
+
+Havia talvez uns vinte alunos espalhados, conversando em grupos.
+
+— Devem ter mais alguns... — Curtis Glayder apareceu do outro lado, com Grawder trotando atrás dele (o leão mundial, aliás, desviou os olhos assim que viu Sylvie, o que fez Curtis ficar ligeiramente envergonhado). — Ah! Ali estão eles!
+
+Do outro lado do pátio vinham os membros do conselho estudantil. À frente, Tessia Eralith, com o cabelo prateado preso em uma trança lateral e a postura impecável de presidente. Atrás dela, Clive Graves, que ao ver Arthur instintivamente levou a mão ao cóccix.
+
+Os olhos de Tessia encontraram os de Arthur, e por um segundo o rosto dela se iluminou. Ela até ergueu a mão para acenar.
+
+E foi exatamente nesse segundo que Claire Bladeheart passou o braço pelo pescoço de Arthur, puxando-o para perto como se fossem velhos companheiros de quartel.
+
+— Boa tarde, princesa Tessia! — disse Claire, alegre.
+
+— E-ei... — Arthur tentou se soltar.
+
+A mão erguida de Tessia desceu devagar. O sorriso dela congelou, depois rachou, depois virou algo bem mais gelado.
+
+— Hmph! Prazer.
+
+E ela passou direto, com Clive atrás, sem olhar para trás.
+
+Claire piscou, o braço ainda em volta do pescoço de Arthur.
+
+— Hã? Ela está de mau humor hoje.
+
+*"Papai"*, disse Sylvie, com uma voz que parecia estar segurando uma risada. *"A Tess ficou com cara de quem comeu limão."*
+
+*"Eu percebi, Sylv. Obrigado."*
+
+— A gente devia ir para lá também — disse Curtis, apontando para o centro do pátio, onde os alunos começavam a se reunir.
+
+---
+
+### Um Rosto Indesejado
+
+Arthur se soltou de Claire e começou a andar. E então parou.
+
+Passando a menos de três metros dele, cercado por dois capangas, estava Lucas Wykes.
+
+O meio-elfo não olhou para ele. Não havia reconhecimento nenhum nos olhos dele, nenhuma lembrança da dungeon, do guardião de elderwood, de Oliver, Brald, Reginald e Kriol mortos. Sung Jin Woo tinha feito um trabalho perfeito. Para Lucas, Arthur Leywin era só mais um calouro.
+
+Mas Arthur se lembrava. Lembrava de cada detalhe.
+
+Lucas parou perto de um aluno do segundo ano, um garoto franzino de cabelos castanhos com o emblema de Darv no uniforme, e empurrou o ombro dele com desprezo.
+
+— Sai da frente, anão de segunda.
+
+O garoto cambaleou e quase caiu.
+
+O olho esquerdo de Arthur tremeu. Ele levou dois dedos ao comunicador escondido atrás da orelha.
+
+— Slayer, na escuta?
+
+A resposta veio quase instantaneamente, a voz grave e metálica com um leve chiado de estática.
+
+— Na escuta, Arthur. O que você precisa?
+
+— Autorização para matar o Lucas Wykes.
+
+Silêncio de meio segundo.
+
+— Essa porra está na academia? — A voz do Slayer ganhou um tom que faria qualquer demônio do inferno recuar. — Espera aí que a gente resolve isso...
+
+— Não — cortou Arthur, observando Lucas rir com os capangas. — Pra que gastar munição? Vamos só jogar ele em algum mundo do Império da Humanidade e deixar ele lá. Tem um perfeito pra ele. Krieg.
+
+Do outro lado da linha, Arthur quase conseguiu ouvir o Slayer sorrindo por baixo do capacete.
+
+— Concordo. Espera um pouco, que eu estou chegando. Dante, Vergil e Sung Jin Woo estão vindo juntos também.
+
+— Copiado.
+
+*"Papai vai mandar o fedido para longe?"*, perguntou Sylvie.
+
+*"Bem longe, Sylv. Bem longe mesmo."*
+
+---
+
+### A Professora Glory
+
+Um grito agudo cortou o céu.
+
+Todos os alunos olharam para cima ao mesmo tempo. Descendo em espiral, com asas enormes batendo e levantando uma ventania que achatou a grama do pátio, vinha um grifo de penas douradas. Montada nele, com uma postura de veterana de guerra, estava uma mulher de cabelos curtos e vermelhos, cicatrizes finas no queixo e um olhar que não perdia nada.
+
+E pousado no ombro dela, com penas que tremeluziam como brasas vivas, havia um falcão.
+
+O grifo tocou o chão. A mulher desceu com um salto leve e olhou para a turma com um sorriso de canto de boca.
+
+— Bem-vindos! Eu sou a professora Glory e serei a instrutora de Mecânicas de Combate em Equipe I. — Ela ergueu o braço, e o falcão abriu as asas, soltando faíscas no ar. — E esse falcão labareda é o meu vínculo, Torch.
+
+Torch soltou um grito curto e orgulhoso.
+
+Arthur estreitou os olhos. Discretamente, tocou a lateral do traje, e uma camada fina de dados apareceu na lente interna, invisível para qualquer outra pessoa. O scanner da Baluarte começou a varrer a professora: densidade de núcleo, fluxo de mana, afinidade elemental.
+
+*Vamos ver o quão forte você é...*
+
+A cabeça de Glory girou na direção dele. Não para os alunos ao redor. Direto para ele, como se tivesse sentido o scanner tocá-la.
+
+— Olha só — disse ela, com um sorriso que ficou mais largo. — Se não é o meu mais novo colega de trabalho, Arthur Leywin. É um prazer te conhecer.
+
+Vinte cabeças se viraram ao mesmo tempo.
+
+*Sentiu o scanner*, pensou Arthur, desligando o aparelho. *Ela é boa.*
+
+---
+
+### "Colega de Trabalho"
+
+Um aluno do terceiro ano de cabelo loiro espetado foi o primeiro a falar.
+
+— Professora Glory, é verdade mesmo?
+
+— Sim... — Glory cruzou os braços. — Arthur não é só um calouro do comitê disciplinar. Ele também é o novo professor designado para as aulas de Manipulação Prática de Mana, aquelas que vocês tiveram quando eram calouros. Mesmo que seja interino, ainda digo que é impressionante pra caramba.
+
+O pátio explodiu em murmúrios.
+
+— O quê? — O loiro espetado arregalou os olhos. — Não pode estar falando sério, professora!
+
+— Como isso é possível? — gritou outro, um garoto alto com o emblema de uma casa nobre menor. — Até alguns veteranos não chegam a lecionar, mas esse calouro magrelo vai?!
+
+*"Papai não é magrelo"*, rosnou Sylvie mentalmente. *"Papai é compacto."*
+
+*"Valeu, Sylv."*
+
+Foi então que o chão vibrou.
+
+Não muito. Só o suficiente para os pilares rúnicos zumbirem. Quatro figuras atravessaram o portão leste do pátio caminhando lado a lado, e a turma inteira prendeu a respiração.
+
+À frente, o Doom Slayer, com a armadura Praetor verde-oliva arranhada por séculos de guerra, o capacete com o visor escuro refletindo o céu. À direita dele, Dante, com o casaco vermelho aberto, a Rebellion presa às costas e as mãos nos bolsos, mastigando alguma coisa. À esquerda, Vergil, impecável no casaco azul, a Yamato embainhada na mão esquerda, o rosto sem nenhuma expressão. E, ligeiramente atrás, Sung Jin Woo, de casaco preto, com as mãos nos bolsos e uma sombra que, para quem prestasse atenção, se mexia de um jeito estranho demais para ser só uma sombra.
+
+— Tomara que não tenha estragado a sua festa, Arthur — disse o Slayer, parando ao lado dele.
+
+— Imagina, Slayer. — Arthur não tirou os olhos dos alunos. — Isso aqui tá mais pra começo de briga do que pra festa.
+
+— Briga? — Dante abriu um sorriso enorme. — Eu nunca me metia em enrascadas.
+
+Vergil nem virou a cabeça.
+
+— Mente mais.
+
+Sung Jin Woo se inclinou na direção do Slayer e falou baixo, mas não tão baixo que Arthur não ouvisse:
+
+— Slayer, já teleportei o merda para um mundo de batalha de Krieg.
+
+Arthur olhou na direção onde Lucas Wykes estava segundos antes. Os dois capangas dele estavam parados, olhando confusos um para o outro, como se tivessem esquecido o que estavam fazendo ali. Do Lucas, nem sinal. Nem uma pegada.
+
+— Um problema a menos — disse o Slayer. — Agora...
+
+---
+
+### O Desafio
+
+Glory observou os quatro recém-chegados com um brilho de interesse genuíno.
+
+— Olha quem decidiu aparecer. A Baluarte. — Ela fez uma pequena reverência de cabeça. — É um prazer ter vocês aqui na minha aula.
+
+— O prazer é nosso, professora — respondeu Dante, fazendo uma reverência exagerada que quase derrubou a Rebellion.
+
+Glory se virou de novo para a turma.
+
+— Bem, vamos acreditar na decisão da diretora. Arthur se provou capaz, até certo ponto... ao derrotar o professor que lecionava a disciplina antes dele.
+
+— Tch! — O garoto alto da casa menor deu um passo à frente. — Derrotar um professor de calouros não significa merda nenhuma!
+
+— A maioria de nós consegue derrotar um! — gritou outro. — Ainda mais um que era um aventureiro valentão!
+
+E um coro de seis, sete, oito vozes se ergueu atrás deles:
+
+— É ISSO AÍ!
+
+Glory sorriu como uma raposa que acabou de ver a porta do galinheiro aberta.
+
+— Vocês me parecem bem animados. Então, por que não testam sua força contra o novo professor de Manipulação Prática de Mana hoje?
+
+Arthur soltou um suspiro longo.
+
+— Obrigado pela oferta, mas a diretora Goodsky me falou para pegar leve nas aulas das turmas avançadas até eu me acostumar com a academia, já que hoje é meu primeiro dia aqui.
+
+— Ah, vamos lá... — Glory abriu os braços. — Vai ser divertido! Você é um calouro em uma turma avançada. Não há tratamento especial aqui. Só precisa demonstrar suas qualificações com uma demonstração, é apenas o que é justo. Certo, turma?
+
+— ISSO AÍ! — gritaram quinze vozes de uma vez.
+
+Arthur fechou os olhos por um instante. Respirou fundo. Abriu.
+
+— Tá bom. — Ele virou a cabeça para o lado. — Slayer, chama umas cinco equipes médicas. Vai precisar.
+
+— Já estou chamando. — O Slayer levou a mão ao lado do capacete. — VEGA, cinco equipes médicas para o pátio de treino da ala avançada. Prioridade dois. Leves e rápidas.
+
+*"Confirmado, Slayer"*, respondeu a voz sintética de VEGA no comunicador. *"Equipes Médicas 1 a 5 a caminho. Tempo estimado: quarenta segundos."*
+
+Os alunos riram, achando que era piada.
+
+Quarenta segundos depois, cinco portais verdes se abriram na borda do pátio, e de cada um saíram quatro soldados de branco com cruzes vermelhas nos ombros, macas dobráveis, kits de trauma e drones médicos flutuando ao lado deles. Eles se posicionaram nas arquibancadas em silêncio absoluto.
+
+As risadas pararam.
+
+---
+
+### Escolhendo os Times
+
+— O que está pensando, professora Glory? — perguntou Arthur.
+
+— Gosto de começar o semestre com um jogo casual e divertido. — Glory girou o dedo no ar, e os pilares rúnicos do pátio se acenderam um a um. — Que tal Conquista? Duas bases, um cristal em cada uma. O primeiro time a quebrar o cristal do outro vence. Barreiras ativas, feitiços letais proibidos, quem tiver a barreira pessoal quebrada está fora. O que acham, crianças?
+
+Curtis já estava levantando a mão, provavelmente para sugerir como dividir os times.
+
+Arthur levantou a dele primeiro.
+
+*Se o Curtis escolher os times, ele vai jogar calouros arrogantes contra a gente*, pensou Arthur. *E um deles vai acabar morto. Não por maldade da Baluarte. Por acidente. Um soco do Slayer mal calculado, um corte do Vergil meio centímetro mais fundo. Eu preciso colocar do outro lado gente que aguente.*
+
+— Como seu colega de trabalho, eu aconselho fazer o seguinte — disse ele, apontando um por um. — Curtis Glayder, Claire Bladeheart, Tessia Eralith, Clive Graves e Jin Mori contra eu, Slayer, Dante, Vergil e Sung Jin Woo. Vai ser um cinco contra cinco. Se quiser, pode pegar todos os alunos e colocar do lado deles, que pode ficar até um quinze contra cinco. Tá tranquilo.
+
+— Jin Mori? — Glory ergueu uma sobrancelha. — Não tenho nenhum aluno com esse...
+
+— Aqui.
+
+Encostado em um dos pilares, com as mãos nos bolsos e um sorriso tranquilo, estava Jin Mori. Ninguém tinha visto ele chegar. O macaco de jade, o Rei Macaco renascido, piscou para o Slayer.
+
+— Vi o Slayer vindo pra cá e pensei: "Isso vai ser divertido". Não ia perder.
+
+— Você vai ficar do outro lado — disse o Slayer, sem emoção.
+
+— Esse era o plano. — Jin Mori se espreguiçou. — Faz tempo que eu quero uma revanche.
+
+Glory olhou de um para o outro, depois para a turma, depois para o Slayer, avaliando. Então deu de ombros.
+
+— Bom, se você diz, eu suponho que seja uma boa oportunidade de avaliar suas habilidades. — Ela bateu palmas. — Muito bem, todo mundo que quiser participar, peguem os equipamentos! Time do Arthur na base norte. Time do Curtis, e todo mundo que quiser se juntar a eles, na base sul!
+
+Doze dos alunos que tinham gritado correram para o lado de Curtis. Três hesitaram, olharam para as equipes médicas nas arquibancadas, e foram sentar.
+
+— Quinze contra cinco — disse Dante, contando nos dedos. — Ainda acho injusto.
+
+— Para eles — completou Vergil.
+
+---
+
+### Estratégia
+
+Na base norte, os cinco se reuniram em volta do cristal, um octaedro azul do tamanho de uma criança, pulsando dentro de uma barreira fina.
+
+— Regras da casa — disse Arthur, sério. — Nada de magia antiga. Nada de armas lendárias ativadas. Nada que quebre a dimensão. Slayer, só punho. Dante, nada de Devil Trigger. Vergil, a Yamato fica embainhada, só a bainha. Jin Woo, só as sombras básicas, nada de soldado de classe general.
+
+— Que chatice — reclamou Dante.
+
+— Você quer explicar pra Goodsky porque o pátio virou uma cratera? — perguntou Arthur.
+
+Dante pensou.
+
+— ...Só punho, então.
+
+— Jin Woo, você segura a base — continuou Arthur. — Dois cavaleiros de sombra no cristal. Dante e Vergil, flancos leste e oeste. Slayer, o Jin Mori vai vir direto pra você, então segura ele no meio. Eu vou atrás do cristal deles.
+
+— E a Tessia? — perguntou Sung Jin Woo, com o tom neutro de sempre.
+
+Arthur hesitou por uma fração de segundo.
+
+— Eu cuido da Tessia.
+
+*"Papai"*, disse Sylvie. *"Alguma coisa está estranha com a Tess. A mana dela está... agitada."*
+
+Arthur olhou para o outro lado do campo. Tessia estava junto do time dela, mas com os ombros tensos, a mão apertando o próprio braço, a respiração um pouco rápida demais. Clive falava com ela, e ela respondia, mas os olhos estavam distantes.
+
+*Deve ser a raiva de mais cedo*, pensou ele. *Ou nervoso.*
+
+Ele não sabia. Ainda não.
+
+---
+
+### O Início da Conquista
+
+— Barreiras ativadas! — gritou Glory, de cima do grifo, sobrevoando o campo. Torch voava em círculos acima dela. — Três... dois... um... CONQUISTA!
+
+O campo explodiu.
+
+Do lado sul, quinze alunos avançaram ao mesmo tempo: uma linha de conjuradores atrás lançando bolas de fogo, lanças de gelo e jatos de água, e uma linha de ampliadores na frente, correndo com espadas, lanças e manoplas reforçadas por mana.
+
+Grawder rugiu, e Curtis montou nele.
+
+— AVANTE! — gritou o príncipe.
+
+Do lado norte, ninguém se mexeu. Por dois segundos inteiros.
+
+E então o Slayer deu um passo à frente, e o chão afundou embaixo da bota dele.
+
+Jin Mori já estava no ar. Ele vinha voando por cima dos outros alunos, rindo, girando um bastão comum de treino como se fosse a Yeoui.
+
+— SLAYER!
+
+O Slayer não disse nada. Só ergueu o punho.
+
+O choque entre os dois gerou uma onda de ar que derrubou os quatro alunos mais próximos de costas no chão. As barreiras pessoais deles piscaram em vermelho, mas aguentaram. Na arquibancada, os médicos da Baluarte se inclinaram para a frente ao mesmo tempo.
+
+— Você ficou mais forte — disse Jin Mori, sorrindo, os pés deslizando dois metros para trás na grama.
+
+— Você não — respondeu o Slayer.
+
+— Ai, essa doeu mais que o soco.
+
+---
+
+### Flanco Leste: Dante
+
+Três ampliadores do terceiro ano correram para o flanco leste, achando que era o ponto fraco.
+
+Encontraram Dante sentado em uma pedra, comendo um pedaço de pizza que ninguém sabia de onde tinha saído.
+
+— Ei, ei, ei — disse ele, de boca cheia. — Pausa pro lanche.
+
+— Ele está... comendo?! — O loiro espetado parou, incrédulo.
+
+— Pizza de pepperoni. — Dante mostrou a fatia. — Quer?
+
+— Isso é um insulto! — rugiu o loiro, avançando com a espada envolvida em chamas.
+
+Dante segurou a pizza com a boca, desviou da espada com um giro preguiçoso de quadril, pegou o pulso do loiro com a mão livre, girou ele no ar e o largou de costas na grama. A barreira piscou.
+
+— Hmmf hmm hmmf — disse Dante, com a pizza na boca.
+
+— O quê?! — gritou o segundo, avançando com uma lança.
+
+Dante tirou a pizza da boca.
+
+— Eu disse: "Primeiro".
+
+Ele chutou a lança para o alto, pegou ela no ar, girou e bateu com o cabo na barriga do segundo, que voou três metros para trás. A barreira dele estourou.
+
+O terceiro olhou para os dois companheiros no chão, olhou para Dante, olhou para a pizza.
+
+— ...Ainda tem pizza?
+
+— Agora você está pensando. — Dante jogou a última fatia pra ele. — Fora do jogo, garoto. Vai lá comer com os médicos.
+
+O garoto pegou a pizza e saiu andando para a arquibancada, sem olhar para trás.
+
+---
+
+### Flanco Oeste: Vergil
+
+Do outro lado, a situação era menos engraçada e muito mais assustadora.
+
+Quatro alunos tinham ido para o flanco oeste, incluindo dois conjuradores de vento que levantaram um redemoinho em volta de Vergil.
+
+Ele ficou parado no centro do redemoinho, com a Yamato embainhada na mão esquerda, os olhos fechados.
+
+— Ele nem está se mexendo! — riu um dos conjuradores. — Prendam ele!
+
+Vergil abriu os olhos.
+
+Ninguém viu ele se mover. Só ouviram quatro estalos secos, como galhos quebrando, em sequência perfeita. Quando piscaram, Vergil estava exatamente no mesmo lugar, na mesma posição, e as quatro barreiras pessoais estavam estilhaçadas ao mesmo tempo, os alunos caídos de joelhos com marcas vermelhas da bainha na nuca.
+
+O redemoinho se desfez sozinho.
+
+— Lentos — disse Vergil.
+
+Um dos conjuradores levantou a cabeça, tremendo.
+
+— Você... você nem desembainhou...
+
+— Se eu tivesse desembainhado — respondeu Vergil, se virando —, você não estaria fazendo essa pergunta.
+
+---
+
+### A Base: Sung Jin Woo
+
+Dois alunos espertos tinham dado a volta pelo campo enquanto todos lutavam, se esgueirando até a base norte para atacar o cristal.
+
+Encontraram Sung Jin Woo parado em frente a ele, de braços cruzados.
+
+— Ele está sozinho! — sussurrou um deles. — Vamos juntos!
+
+Os dois atacaram ao mesmo tempo.
+
+— Levantem-se — disse Sung Jin Woo, calmamente.
+
+A sombra dele se espalhou pelo chão como tinta derramada, e de dentro dela emergiram dois cavaleiros de armadura negra, olhos de fogo roxo, espadas na mão. Eles interceptaram os dois alunos sem esforço, desarmaram cada um com um movimento e os seguraram pela gola no ar.
+
+— Fora do jogo — disse Sung Jin Woo. — Sentem na arquibancada.
+
+Os cavaleiros de sombra largaram os alunos, que saíram correndo.
+
+Sung Jin Woo voltou a cruzar os braços e olhou para o centro do campo, onde o Slayer e Jin Mori ainda trocavam socos que faziam a grama inteira se curvar.
+
+— Sem sangue até agora — murmurou ele. — O Arthur escolheu bem.
+
+---
+
+### O Avanço de Arthur
+
+Arthur corria pelo meio do campo, Sylvie no ombro, desviando de feitiços sem nem olhar. Uma bola de fogo passou rente à orelha esquerda. Uma lança de gelo, rente à direita. Ele não diminuiu.
+
+— Ele vem pro cristal! — gritou Clive, da base sul. — Barreira! Agora!
+
+Três conjuradores ergueram uma parede de terra em frente ao cristal sul. Arthur nem tentou atravessar. Ele pisou na parede, subiu correndo pela vertical como se a gravidade fosse só uma sugestão, e pulou por cima dela.
+
+— Gravidade... — Clive arregalou os olhos. — Isso foi gravidade?!
+
+Do alto, Arthur viu Claire Bladeheart esperando por ele em frente ao cristal, a espada na mão, uma camada de vento rodopiando em volta da lâmina.
+
+— Sabia que você viria direto pra cá! — gritou ela, sorrindo. — Meu tio me ensinou a esperar o adversário no ponto que ele mais quer!
+
+— O seu tio é um bom professor! — Arthur caiu na frente dela, girando a Música do Amanhecer na mão. — Mas ele não te ensinou a esperar a Sylvie.
+
+Claire franziu o cenho.
+
+— Quem?
+
+Sylvie pulou do ombro de Arthur, cresceu meio metro no ar e caiu em cima do cristal sul, mostrando os dentes para os conjuradores ao redor, que recuaram três passos em pânico.
+
+— AH! — gritou Claire. — Truque sujo!
+
+— Isso é Conquista — respondeu Arthur, avançando. — Não tem truque sujo.
+
+As lâminas se cruzaram. A técnica de Claire era limpa, precisa, cheia de golpes de vento que lembravam muito Kaspian: cortes rápidos que estendiam o alcance da espada com lâminas de ar. Ela era boa. Muito boa para uma aluna.
+
+Arthur bloqueou o primeiro corte, o segundo, desviou do terceiro inclinando o corpo e respondeu com um golpe de baixo para cima que obrigou Claire a recuar.
+
+— Você é rápido! — disse ela, ofegante, sorrindo de verdade. — Agora entendo por que o tio Kaspian ficou nervoso naquele exame!
+
+— Ele contou isso?
+
+— Ele contou que nunca suou tanto na vida.
+
+Arthur não conseguiu segurar uma risada.
+
+---
+
+### O Príncipe e a Fera
+
+Um rugido sacudiu o campo.
+
+Grawder vinha correndo na direção de Arthur, com Curtis montado nele, a espada do príncipe erguida e envolta em chamas.
+
+— ARTHUR! — gritou Curtis. — PREPARE-SE!
+
+*"Papai"*, disse Sylvie, ainda sobre o cristal. *"Eu cuido do gatinho."*
+
+*"Sylv, não machuca ele."*
+
+*"Eu não vou machucar. Só vou lembrar ele quem manda."*
+
+Sylvie pulou do cristal, cresceu mais um pouco no ar e soltou um único rosnado. Não alto. Não feroz. Só... antigo. Um som que vinha de uma linhagem de dragões que dominou os céus quando os ancestrais dos leões mundiais ainda eram gatos de pântano.
+
+Grawder parou tão bruscamente que Curtis voou por cima da cabeça dele e rolou pela grama até parar de costas, olhando para o céu.
+
+O leão mundial se deitou, com a barriga para cima.
+
+— Grawder! — gritou Curtis, indignado, do chão. — De novo?!
+
+Grawder, deitado, desviou os olhos com uma expressão que, num leão, só podia ser vergonha.
+
+— Desculpa, Curtis — disse Arthur, estendendo a mão para ajudar o príncipe a se levantar. — Ela é meio... dominante.
+
+— Percebi. — Curtis aceitou a mão e se levantou, limpando a grama do uniforme. Então ergueu a espada de novo, rindo. — Mas eu ainda não estou fora!
+
+---
+
+### O Peso da Vontade
+
+E então o campo ficou silencioso.
+
+Não por falta de luta. O Slayer e Jin Mori ainda trocavam golpes no centro, Dante ainda provocava os alunos no flanco leste, Claire ainda estava na frente de Arthur com a espada erguida. Mas o ar mudou. Ficou mais pesado. Mais verde. O cheiro de terra úmida e casca de árvore velha invadiu o pátio.
+
+Arthur sentiu antes de ver.
+
+Ele conhecia aquela mana.
+
+Conhecia porque tinha lutado contra ela nas tumbas, com sangue escorrendo pelo rosto e os companheiros morrendo ao redor. Conhecia porque tinha arrancado ela do peito do guardião de elderwood e entregue, com as próprias mãos, a uma amiga de infância numa noite tranquila na frente dos dormitórios.
+
+Ele se virou.
+
+No meio do campo, Tessia Eralith estava ajoelhada na grama, as duas mãos apertando o peito, o corpo tremendo. Clive estava agachado ao lado dela, pálido.
+
+— Presidente! Presidente, o que foi?!
+
+Ao redor de Tessia, a grama começou a crescer. Rápido. Rápido demais. Raízes brotaram do chão, grossas como braços, se retorcendo no ar. Marcas verdes se acenderam na pele dela, subindo pelo pescoço como veias de folha, e quando ela levantou o rosto, os olhos de Tessia não eram mais os dela.
+
+Eram verdes. Totalmente verdes. Sem pupila. Brilhando como musgo ao luar.
+
+— Não... — Arthur deu um passo à frente. — Não, não, não...
+
+*"Papai!"*, gritou Sylvie na mente dele. *"É a vontade da árvore grande! Ela está acordando!"*
+
+— A vontade bestial... — murmurou Arthur. — Ela está no estágio de assimilação. O corpo dela não está aguentando.
+
+— Arthur? — Claire baixou a espada, confusa. — O que está acontecendo com a princesa?
+
+---
+
+### Fera Desperta
+
+Tessia gritou.
+
+Não era um grito humano, nem élfico. Era o mesmo rangido profundo que o guardião de elderwood soltara nas tumbas, saindo da garganta de uma garota de treze anos.
+
+As raízes explodiram para fora.
+
+Dezenas delas, grossas como troncos, rasgando o chão do pátio, arremessando terra e grama para todos os lados. Uma acertou Clive em cheio, e a barreira pessoal dele estourou como bolha de sabão. Ele voou dez metros e caiu na arquibancada, onde dois médicos da Baluarte o seguraram.
+
+— TODOS PARA TRÁS! — gritou Glory, de cima do grifo, mergulhando. — PAREM O JOGO! PAREM...
+
+Uma raiz se ergueu como um chicote e acertou a asa do grifo. O animal guinchou e desviou bruscamente, e Torch soltou um jato de fogo contra a raiz, que só se encolheu por um instante antes de voltar a crescer.
+
+— Ela não está respondendo! — Glory puxou as rédeas do grifo. — Princesa Tessia! Me escute!
+
+Tessia não escutava. As raízes se ergueram em volta dela, formando uma cúpula viva. Os alunos corriam em todas as direções. Um garoto do segundo ano tropeçou, e uma raiz desceu sobre ele...
+
+E foi partida no meio.
+
+Vergil estava parado na frente do garoto, a Yamato desembainhada pela primeira vez no dia, e a raiz se desfazendo em serragem atrás dele.
+
+— Saia daqui — disse ele ao garoto. — Agora.
+
+O garoto saiu.
+
+— DANTE! — gritou Arthur. — EVACUA OS ALUNOS! JIN WOO, SOMBRAS EM TODO MUNDO!
+
+— Já estou nisso! — Dante agarrou dois alunos pelos colarinhos e os arremessou em direção aos médicos com precisão perfeita. — PEGUEM!
+
+As sombras de Sung Jin Woo se espalharam pelo campo, e cavaleiros negros brotaram ao lado de cada aluno, cobrindo-os com escudos, puxando-os para longe das raízes.
+
+— Slayer! — Jin Mori parou no meio do soco, olhando para Tessia. — Isso não é mais jogo!
+
+— Não. — O Slayer abaixou o punho. — Não é.
+
+---
+
+### O Feitiço
+
+No centro da cúpula de raízes, Tessia ergueu os braços.
+
+Toda a mana verde do campo começou a ser sugada para ela. As raízes, a grama, até as folhas das árvores ao redor do pátio murcharam ao mesmo tempo, como se alguém tivesse arrancado a vida delas de uma vez. Acima da cabeça de Tessia, uma forma começou a se condensar: uma lança colossal de madeira viva e vento comprimido, girando, com espinhos crescendo e recuando ao longo do corpo dela como dentes.
+
+— Ela está juntando tudo em um único feitiço — disse Sung Jin Woo, a voz tensa pela primeira vez. — Se aquilo cair, vai atravessar as arquibancadas.
+
+Arthur olhou para onde a lança estava apontando.
+
+Para as arquibancadas. Para os médicos. Para Clive, ainda caído, inconsciente. Para os alunos que Dante tinha acabado de arremessar para lá. Para Curtis, que corria na direção deles para ajudar.
+
+— Slayer — disse Arthur, já se movendo. — Cobre as arquibancadas.
+
+— E você?
+
+— Eu vou buscar ela.
+
+— Arthur, espera...
+
+Ele não esperou.
+
+---
+
+### Mergulho
+
+Arthur atravessou o campo em linha reta. Uma raiz desceu sobre ele, e ele cortou com a Música do Amanhecer sem diminuir. Outra veio por baixo, e ele pisou nela e usou como rampa. A gravidade se dobrou embaixo das botas dele e ele subiu pela cúpula de raízes como se estivesse correndo no chão.
+
+*"PAPAI!"*, gritou Sylvie. *"VOCÊ VAI SE MACHUCAR!"*
+
+*"Fica com o Slayer, Sylv! Protege as arquibancadas!"*
+
+*"MAS..."*
+
+*"VAI!"*
+
+Ele chegou no topo da cúpula. Lá embaixo, no centro, Tessia estava com os braços erguidos, lágrimas verdes escorrendo dos olhos vazios. Acima dela, a lança estava completa. Começando a descer.
+
+Arthur sentiu a própria vontade bestial pulsar no peito, a vontade de Sylvia, a dragoa. Os cabelos dele começaram a clarear nas pontas, as runas começaram a brilhar sob a pele.
+
+*Não*, pensou. *Se eu entrar na Fase 2 aqui, a pressão vai bater na dela. Duas vontades bestiais em choque desse tamanho, nesse campo... eu posso matar ela.*
+
+Ele soltou a vontade bestial de volta. Deixou só um fio, o suficiente para tocar a dela. Para ressoar.
+
+E pulou.
+
+Não para cima da lança. Para dentro da trajetória dela. Entre a lança e as arquibancadas.
+
+— ARTHUR! — gritaram três vozes ao mesmo tempo: Curtis, Claire e Glory.
+
+A lança desceu.
+
+Arthur ergueu as duas mãos, e todo o mana do núcleo dele explodiu para fora em uma barreira dos quatro elementos de uma vez: fogo, água, terra e vento, girando juntos numa esfera instável na frente dele.
+
+A ponta da lança bateu na esfera.
+
+O mundo ficou branco.
+
+---
+
+### O Choque
+
+O som chegou depois. Um estrondo que fez as janelas da ala avançada inteira estourarem ao mesmo tempo, que derrubou os alunos nas arquibancadas mesmo atrás da barreira que o Slayer, Sung Jin Woo e Vergil tinham erguido juntos.
+
+A esfera de Arthur rachou no primeiro segundo.
+
+No segundo, ele sentiu os ossos do antebraço esquerdo cederem.
+
+No terceiro, ele parou de tentar segurar a lança e fez a coisa mais idiota que poderia fazer: estendeu a mão e agarrou a madeira viva, deixando os espinhos rasgarem a palma, e empurrou o fio da própria vontade bestial para dentro dela, até o núcleo do feitiço, até a vontade do guardião que ainda morava ali.
+
+*Chega*, disse ele, não com palavras, mas com tudo o que era. *Você já morreu uma vez. Ela não é você. Ela não vai ser sua. Chega.*
+
+Por um instante, a lança hesitou.
+
+E então se desfez. Não explodiu. Desmanchou, como uma árvore que finalmente se deita depois de séculos de pé, virando folhas e serragem e vento que se espalharam pelo campo devastado.
+
+No centro da cúpula, as raízes caíram ao mesmo tempo. Os olhos de Tessia voltaram ao normal, piscando, confusos, cheios de lágrimas de verdade.
+
+— ...Art?
+
+Ela viu Arthur caindo do céu, de costas, o braço esquerdo dobrado num ângulo que não deveria existir, a palma direita em carne viva, sangue escorrendo do nariz e dos ouvidos.
+
+— ART!
+
+Ele bateu no chão a três metros dela. Não se mexeu.
+
+---
+
+### Depois
+
+O pátio ficou em silêncio.
+
+E então explodiu de movimento.
+
+— EQUIPE MÉDICA! — rugiu o Slayer, a voz amplificada pelo capacete fazendo a terra tremer. — AGORA!
+
+As cinco equipes já estavam correndo antes de ele terminar a frase. Dois médicos chegaram em Arthur ao mesmo tempo, drones médicos zumbindo sobre ele, escaneando, injetando. Outros dois foram até Tessia, que tentava se arrastar até Arthur e desmaiou no meio do caminho.
+
+— Fratura exposta de rádio e ulna esquerdos — disse um médico, a voz rápida e calma. — Queimaduras de mana de terceiro grau na palma direita. Núcleo... núcleo em esgotamento crítico. Sangramento interno leve.
+
+— Ele está respirando? — Sylvie tinha voltado para o tamanho de raposa e estava em cima do peito de Arthur, rosnando para qualquer um que chegasse perto, até os médicos.
+
+Um dos médicos, uma mulher de cabelo curto, se ajoelhou devagar ao lado da raposa e falou baixo:
+
+— Ele está respirando, pequena. Eu prometo. Me deixa cuidar dele.
+
+Sylvie hesitou. Depois desceu do peito dele e se encolheu ao lado do pescoço, sem tirar os olhos do rosto de Arthur.
+
+Glory pousou o grifo com a asa machucada perto deles. Desceu, pálida.
+
+— Eu... — ela olhou para Arthur, depois para Tessia sendo carregada numa maca, depois para o campo destruído. — Eu não sabia. Ninguém me disse que ela tinha uma vontade bestial em assimilação.
+
+— Agora você sabe — disse o Slayer, sem olhar para ela.
+
+Curtis estava parado na beira do campo, com as mãos tremendo. Claire ao lado dele, com a espada caída na grama.
+
+— Ele pulou na frente daquilo — murmurou Claire. — Ele pulou na frente daquilo por nós.
+
+— Ele sempre faz isso — disse Dante, aparecendo ao lado deles, sem nenhum sorriso dessa vez. — Esse é o problema dele.
+
+Jin Mori olhou para o Slayer.
+
+— A revanche fica pra depois.
+
+— Fica — respondeu o Slayer.
+
+---
+
+### A Enfermaria
+
+Arthur acordou com um peso no peito.
+
+Abriu os olhos devagar. O teto era branco. Havia cheiro de ervas medicinais misturado com o cheiro antisséptico que ele conhecia da enfermaria da Infinity Dreadnought. O braço esquerdo estava imobilizado em uma tala de metal da Baluarte, com pequenas luzes azuis piscando ao longo dela. A mão direita estava enfaixada até o pulso.
+
+E em cima do peito dele, com as quatro patas plantadas e a cara a dois centímetros do nariz dele, estava Sylvie.
+
+*"Hmmm..."*
+
+— O... o que...? — murmurou Arthur, a voz rouca.
+
+*"O papai é um idiota!"*, explodiu a voz dela na mente dele, tão alta que ele fez uma careta. *"Acha que é muito forte, mas continua quase morrendo sempre! O que a Sylvie faria sem o papai?!"*
+
+Os olhinhos dela estavam úmidos. Raposas não deveriam conseguir chorar. Dragões também não. Mas ali estava ela.
+
+— Sylvie... eu...
+
+Ele levantou a mão enfaixada, devagar, e tocou a cabeça dela. Sylvie empurrou o focinho contra a palma dele, com cuidado para não apertar o curativo.
+
+*"Promete que vai parar de pular na frente das coisas."*
+
+*"...Eu não posso prometer isso, Sylv."*
+
+*"Eu sei"*, disse ela, e se deitou no peito dele, enrolando a cauda sobre o próprio focinho. *"Mas eu queria que você pudesse."*
+
+— Admite, Arthur.
+
+A voz veio do canto do quarto. O Slayer estava sentado numa cadeira que parecia pequena demais para ele, com o capacete no colo. Era uma das raras vezes que Arthur via ele sem o capacete, e mesmo assim o rosto dele estava na sombra.
+
+— Você foi idiota de se jogar em cima do feitiço. Podia ter jogado um feitiço de proteção de longe. Podia ter chamado a gente. Podia ter deixado o Vergil cortar aquela lança no ar.
+
+— E se o Vergil cortasse a lança — respondeu Arthur, rouco —, a vontade bestial ia continuar dentro da Tess. Ia continuar descontrolada. Alguém precisava tocar o núcleo do feitiço e acalmar a vontade do guardião. Eu era o único com uma vontade bestial no campo.
+
+O Slayer ficou em silêncio por um longo momento.
+
+— Ainda foi idiota.
+
+— Eu sei.
+
+— Ainda fui obrigado a ver você cair do céu.
+
+Arthur olhou para ele.
+
+— ...Desculpa, Slayer.
+
+O Slayer não respondeu. Só apoiou a mão enorme na beira da cama, perto da mão boa de Arthur, e deixou ela lá.
+
+---
+
+### Visita
+
+O Slayer levantou a cabeça de repente, como um lobo farejando o vento.
+
+— Parece que você tem visita.
+
+E então, com um único movimento, ele colocou o capacete de volta e ficou parado. A armadura começou a tremeluzir e sumir, a camuflagem óptica da Baluarte cobrindo cada placa até não restar nada além de uma cadeira aparentemente vazia. Nos cantos do quarto, outras três distorções sutis no ar entregavam onde Dante, Vergil e Sung Jin Woo estavam, para quem soubesse procurar.
+
+Bateram na porta.
+
+— Pode entrar — disse Arthur.
+
+A porta se abriu, e a diretora Cynthia Goodsky entrou carregando uma xícara de chá e uma expressão que tentava ser leve, mas não conseguia esconder as olheiras.
+
+— Eu não esperava uma resposta — disse ela. — Mas vejo que já está acordado. Como se sente?
+
+— Um pouco preocupado de estar vendo a diretora da minha escola com tanta frequência.
+
+Cynthia soltou uma risada curta e cansada, e se sentou na beira da cama vazia ao lado.
+
+— Se já consegue ser tão atrevido, tenho certeza de que você vai ficar bem.
+
+— Como está a Tessia?
+
+O sorriso de Cynthia diminuiu.
+
+— Bem, a boa notícia é que a Tessia está bem melhor do que você. Por enquanto...
+
+— É a vontade bestial, certo? — Arthur olhou para o teto. — O corpo dela não consegue suportar.
+
+Cynthia ficou imóvel.
+
+— Como sabia?
+
+— Porque quem deu aquela vontade bestial para ela fui eu. — Arthur fechou os olhos. — O núcleo do guardião de elderwood que a gente matou nas tumbas. Eu deveria ajudá-la com a assimilação. Mas não acho que consigo, nesse estado.
+
+Cynthia colocou a xícara de chá na mesinha de cabeceira com cuidado.
+
+— Não. Você fez mais do que o suficiente. — Ela respirou fundo. — A culpa é minha. Eu mantive a vontade bestial da Tessia em segredo. Ela está no estágio de assimilação, que é quando se fica mais vulnerável. Pressão emocional, combate intenso, mana externa agressiva... qualquer uma dessas coisas pode acordar a vontade antes do corpo estar pronto. Se eu tivesse pelo menos avisado a professora Glory, isso poderia ter sido evitado.
+
+— Eu também deveria ter impedido — disse Arthur. — Mas eu não sabia que estava tão ruim. A Sylvie sentiu a mana dela agitada antes do jogo começar, e eu achei que era nervoso. — Ele abriu os olhos. — Mas era isso: ou eu escolhia os times, ou o Curtis escolhia, e a gente ia acabar com um bando de calouros arrogantes contra a Baluarte. E eu ia acabar, sem querer, matando alguém. Coloquei os mais fortes do outro lado justamente pra isso não acontecer. Só não contava com a Tess.
+
+Cynthia o observou em silêncio.
+
+— Bom — disse ela, por fim. — Quando se junta cinco da Baluarte, pode ter certeza de que vai ter um show. E fico feliz que vocês se contiveram.
+
+Ela olhou para a cadeira vazia no canto do quarto.
+
+— E obrigada por se sacrificar para salvar minha aprendiz. — Uma pausa. — E Slayer, obrigada por confiar em nós.
+
+A cadeira não respondeu. Mas o ar em cima dela tremeluziu, só um pouco, como alguém que inclina a cabeça.
+
+---
+
+### "Férias"
+
+— A propósito — continuou Cynthia, com uma casualidade que não enganava ninguém —, vocês viram para onde o Lucas Wykes foi? A gente procurou ele pela academia inteira depois do incidente e não achou. Os dois amigos dele não lembram nem de ter andado com ele hoje. — Ela fez uma pausa. — Dante, Vergil e Sung Jin Woo sabem de algo?
+
+Silêncio.
+
+Um dos cantos do quarto tremeluziu, e a camuflagem de Sung Jin Woo se desfez parcialmente, o suficiente para mostrar o rosto dele.
+
+— Então, né...
+
+O canto oposto se desfez também. Dante, com a mão na nuca.
+
+— É complicado.
+
+E Vergil, de braços cruzados, perto da janela:
+
+— Digamos que ele foi tirar férias.
+
+— Só que bem, bem longe — completou Arthur.
+
+Cynthia olhou de um para o outro, lentamente.
+
+— Calma aí. Ele está nesse continente?
+
+O Slayer desativou a camuflagem por completo, a armadura reaparecendo na cadeira.
+
+— Então, diretora. — Ele entrelaçou os dedos. — Promete não ficar brava?
+
+— Por quê? — Cynthia estreitou os olhos. — Para onde vocês, lunáticos, mandaram ele? Eu sei que ele tem o costume idiota de ameaçar os outros sem necessidade, mas para onde vocês mandaram ele?
+
+— Ele foi convidado a fazer uma visita a Krieg — disse o Slayer, como quem informa a previsão do tempo. — Um mundo de batalha do Império da Humanidade. Lá tem ondas intermináveis de orks. Então eu acho que a Inquisição vai fazer ele ter um pouco mais de respeito pelos mais velhos.
+
+Cynthia ficou em silêncio por cinco segundos inteiros.
+
+— ...Bom. Fico feliz que ele não morreu.
+
+— Ainda — disse Arthur.
+
+A diretora virou a cabeça devagar para ele.
+
+— Por que o "ainda", Arthur?
+
+— Porque o Wykes não tem respeito nenhum. — Arthur ajeitou a cabeça no travesseiro. — E elfos, lá, são quase a mesma coisa que heresia. E heresia, para eles, é igual a matar quem não é humano ou não serve ao Império do Imperador da Humanidade. Ele é meio-elfo. Conhecendo o Lucas, ele vai abrir a boca na frente de um oficial de alto escalão, vai chamar alguém de "plebeu inferior", e vai acabar morrendo.
+
+Cynthia apoiou a testa na mão.
+
+— Eu vou fingir que ele fugiu da escola — disse ela, devagar, como quem escreve um relatório na cabeça —, e se desmatriculou sozinho para voltar a ser aventureiro, e sumiu. Assim eu fico sem problemas com a casa Wykes.
+
+— Ótimo plano — disse Dante.
+
+— Não é um plano — respondeu Cynthia, se levantando. — É uma mentira que eu vou ter que sustentar na frente do irmão de uma das Lanças. — Ela pegou a xícara de chá, olhou para ela, e devolveu à mesinha sem beber. — Estou indo. E, por favor, tentem não matar ninguém, tá?
+
+— A gente nunca mata ninguém — disse Dante.
+
+Vergil olhou para ele.
+
+— ...Dentro da academia — corrigiu Dante.
+
+Cynthia saiu sem responder.
+
+---
+
+### Do Lado de Fora
+
+No corredor da enfermaria, encostada na parede ao lado da porta, estava Tessia Eralith.
+
+Ela usava um roupão de enfermaria por cima do uniforme, os cabelos soltos e desarrumados, uma faixa de curativo no pescoço onde as marcas verdes tinham queimado a pele. Os olhos estavam vermelhos e inchados. Ela tinha uma mão erguida, a centímetros da maçaneta, e estava parada assim havia vinte minutos.
+
+Cynthia fechou a porta atrás de si e olhou para a aprendiz.
+
+— Tem certeza de que não quer entrar?
+
+Tessia baixou a mão.
+
+— A-ainda não... — Ela mordeu o lábio. — Não acho que posso. Eu... eu quase matei ele, mestra. Eu vi ele cair. Eu vi o braço dele... — A voz falhou. — Além disso, ele precisa descansar.
+
+Cynthia olhou para a porta, depois para a garota. Pensou na cadeira que não estava vazia, nas três distorções nos cantos do quarto, na lealdade silenciosa de uma organização militar inteira montando guarda em volta de um menino de doze anos que nunca pediria para ninguém ficar.
+
+*Eles não vão sair de perto dele tão cedo*, pensou. *E a Tessia não precisa saber disso agora. Ela já tem culpa demais para carregar.*
+
+Ela passou o braço pelos ombros de Tessia e a afastou da porta, gentilmente.
+
+— Então... — disse a diretora, com a voz mais leve que conseguiu. — Vamos nos deliciar com aquelas sobremesas maravilhosas que trouxeram enquanto você cria coragem.
+
+— Sobremesas? — Tessia fungou.
+
+— Alguém da Baluarte deixou uma caixa inteira de tortas na minha mesa. Com um bilhete que dizia "para a presidente, quando ela parar de chorar". — Cynthia sorriu. — Não tinha assinatura. Mas a letra parecia muito com a de um certo rapaz de casaco vermelho.
+
+Tessia soltou uma risada molhada, meio soluço.
+
+— ...Dante.
+
+— Eu não disse nada.
+
+As duas desceram o corredor juntas.
+
+E, atrás da porta fechada, Arthur Leywin olhava para o teto com Sylvie dormindo no peito, o Slayer sentado em silêncio ao lado dele, e o coração batendo um pouco mais rápido do que deveria, porque, mesmo de olhos fechados, mesmo com o núcleo esgotado, ele tinha sentido a mana dela parada do outro lado da porta.
+
+Tinha sentido. E fingiu que não, para que ela não precisasse entrar antes de estar pronta.
+
+
+
