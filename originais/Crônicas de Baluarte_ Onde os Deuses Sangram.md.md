@@ -59946,5 +59946,1352 @@ E então, batidas soaram à porta.
 
 — Boa noite, Arthur. — veio a voz da diretora Cynthia Goodsky do outro lado. — Posso entrar?
 
+## Capítulo 22 — Atenção, a Lua e o Comitê Disciplinar
 
+A porta do quarto se abriu, e a diretora da Academia Xyrus entrou — uma mulher cuja aparência serena escondia décadas de poder e política acumulados. Elijah, que abrira a porta, ficou paralisado por um segundo antes de se recompor.
 
+— Diretora Goodsky?! — exclamou ele, endireitando a postura. — É uma honra conhecê-la pessoalmente!
+
+— Elijah, não é? — Cynthia sorriu com a cordialidade de quem sabia exatamente com quem estava falando. — Ouvi grandes coisas do Vincent sobre você.
+
+— Por favor, entre, diretora Goodsky — disse Arthur, do interior do quarto.
+
+— Vou buscar uma bebida para a gente lá embaixo — ofereceu Elijah.
+
+— Ah, obrigada, querido — respondeu Cynthia.
+
+---
+
+### Velhos Conhecidos
+
+Arthur e Cynthia se acomodaram, e a diretora foi direto ao ponto com a familiaridade de quem já dispensara formalidades havia muito tempo.
+
+— Te falei para me chamar de Cynthia — disse ela.
+
+— E te falei que não iria — respondeu Arthur.
+
+— Parece que o seu laço não é o único que mudou. — Ela o estudou com o olhar treinado de quem enxergava mana onde outros só viam pessoas. — Seu núcleo de mana está diferente.
+
+— É que todo mundo das equipes Alfa a Sierra conseguiu chegar no éter antes de vir para a escola — explicou Arthur, com naturalidade. — Além disso, a gente tem que limpar o lixo problemático dessa escola antes que ele invente criar raízes.
+
+Cynthia soltou uma risada.
+
+— Kkkk. Chamar o irmão de uma das Lanças, e de uma das famílias militares mais influentes, de "lixo problemático"... — Ela balançou a cabeça. — Fico preocupada com quem vão ser seus verdadeiros inimigos no futuro.
+
+— Ele nunca vai saber, porque a gente apagou a memória dele — disse Arthur, com displicência. — E além disso, que coisa sinistra para se falar para um pré-adolescente que acabou de começar a sua vida escolar.
+
+— Está certo, me perdoe. — Cynthia riu de novo, mas então parou. — Espera. Como vocês apagaram a memória dele?
+
+Arthur a fitou com um meio sorriso enigmático.
+
+— Cynthia, tem coisas nesse mundo que são melhores ficarem sem respostas.
+
+— Kkkkk, está certo.
+
+---
+
+### O Pedido
+
+— Mas sobre a vida escolar — Arthur mudou de assunto —, preciso da sua ajuda com outra coisa.
+
+— Hmm? — Cynthia inclinou a cabeça. — E o que seria?
+
+— Quero ter aulas teóricas do nível mais alto de mana. — disse ele. — Especialmente sobre divergentes.
+
+— Isso não seria difícil de fazer — considerou Cynthia. — Mas pensei que um dos principais motivos para entrar nessa academia era para se enquadrar na idade da turma.
+
+— Eu teria essas aulas além de assistir às habituais com os estudantes da minha idade. — explicou Arthur. — Só estou um pouco impaciente para aprender mais sobre manipulação de mana divergente, já que meu crescimento nessa área estagnou recentemente.
+
+— Muito bem, vou fazer acontecer. — Cynthia assentiu. — Posso até te dar um passe para observar as lutas-treino dos magos de elite das turmas avançadas.
+
+— Uau. — Arthur estreitou os olhos. — Ok, então qual é o truque?
+
+Foi nesse momento que Elijah retornou com as bebidas, e ouviu apenas o suficiente para se escandalizar.
+
+— Arthur Leywin! — repreendeu ele. — Você está sendo rude com a diretora! Como pode confundir a bondade dela com segundas intenções?!
+
+— Não, não — disse Cynthia, com calma. — Eu tenho segundas intenções.
+
+— Ah... — Elijah murchou.
+
+Arthur observou as garrafas que Elijah trouxera.
+
+— Elijah, quem te deu essas garrafas?
+
+— Foi o Deadpool. — respondeu Elijah. — Por quê?
+
+— Nada.
+
+*Ótimo momento para ficar bêbado,* pensou Arthur, com resignação, sabendo exatamente o tipo de bebida que o Deadpool escolheria distribuir.
+
+---
+
+### O Comitê Disciplinar
+
+— Você sabe do conselho estudantil, certo? — começou Cynthia.
+
+Arthur assentiu.
+
+— Eles são o que deveriam ser chamados de escudos dessa escola. — continuou ela. — Esse ano, decidi criar as espadas. Quero que você se junte ao comitê disciplinar.
+
+— O quê? — Arthur ergueu uma sobrancelha.
+
+— Como viu com os próprios olhos — disse Cynthia —, uma academia cheia de magos na flor da idade causou o pensamento de que eles valem o peso deles em ouro. E isso leva com frequência a problemas.
+
+Arthur se levantou e caminhou até o armário de armas, abrindo-o.
+
+— Vai saber — comentou ele, displicente.
+
+— O comitê disciplinar será responsável por manter a paz e aplicar as regras no nosso pequeno campus — explicou Cynthia.
+
+Arthur voltou a se sentar na cadeira.
+
+— Hã? — disse ele. — Isso é algo que um calouro deveria fazer parte? Não sou nem um mago de batalha.
+
+— Minha escola, minhas regras — respondeu Cynthia, simplesmente.
+
+— Deixa pra lá. — Arthur deu de ombros. — Não preciso das aulas teóricas. Vou aprender sozinho com os livros da biblioteca.
+
+— Aqueles livros não são acessíveis para calouros. — Cynthia sorriu, jogando sua carta. — E mesmo se você fosse um veterano, precisaria provar ser um divergente... e acho que não é algo que você queira fazer agora. Estou certa?
+
+Do canto, Elijah observava a troca com crescente perplexidade.
+
+*Por que esses dois parecem velhos amigos ao invés de diretora e estudante?* — pensou ele.
+
+— Além disso — continuou Cynthia —, os membros do comitê disciplinar são escolhidos pela força. Então você terá rivais para lutar e aprender regularmente. Vou até fornecer acesso a um local de treinamento privado.
+
+Arthur ficou em silêncio por um momento, processando.
+
+— Você disse que os membros são escolhidos pela força — observou ele. — Isso quer dizer que...
+
+— Mesmo com a casa Wykes insistindo em ter uma vaga para o Lucas — disse Cynthia —, eu avisei que ele mexeu com alguém da Baluarte, e que o que eu poderia fazer era deixar ele entrar como aluno, e apenas isso. E também, mesmo que ele não tivesse feito nada, eu ainda iria rejeitar todos os pedidos... na esperança de que você aceitasse.
+
+Arthur a encarou.
+
+— Você realmente preparou tudo, não é...?
+
+— É contra você que estou indo, no fim das contas... — disse Cynthia, com um sorriso.
+
+Arthur suspirou.
+
+— Tudo bem. — cedeu ele. — Mas é melhor que esse local de treinamento seja um desses ricos em mana, e que a Baluarte possa acessar o local onde ele fica. E além disso, eu quero poder aplicar a ordem dentro da academia. Você disse que estão com problemas? Vamos ajudar.
+
+— Já está feito. — Cynthia estendeu a mão. — Já tomei a liberdade de mandar um uniforme do comitê disciplinar ser feito para você. Se bem que duvido que você vá usá-lo, já que tem trajes que nem eu consigo sentir a sua presença.
+
+Ela se levantou para sair, mas parou à porta.
+
+— Ah, e Arthur — disse ela. — Por favor, faça as pazes com a presidente do conselho estudantil, a Tessia, logo. Não é legal ficar bravinho com sua... amiga de infância.
+
+Do outro lado do quarto, Elijah engasgou.
+
+— Tessia Eralith é sua amiga de infância?!
+
+---
+
+### A Deusa Lunar
+
+Arthur, Elijah e Sylvie seguiram para comer no refeitório.
+
+— Desculpa. — disse Arthur, enquanto caminhavam. — Eu ia te contar em algum momento. Acabou que as coisas terminaram desse jeito.
+
+— Tudo bem... — Elijah suspirou. — Eu também tenho o que você pode chamar de "amiga de infância"... O nome dela era Helgarth.
+
+— Entendi. — Arthur assentiu. — Ela parece uma garotinha adorável...
+
+— Lilia, a princesa Kathlyn, e agora até a princesa Tessia. — Elijah listou, exasperado. — Quem é o próximo? Vai começar a flertar com os deuses?
+
+— Ei! — protestou Arthur. — Nunca flertei com ninguém!
+
+— Pior ainda! — Elijah apontou para ele. — Você expele feromônios atrativos?
+
+Os dois estavam pegando a comida quando Elijah continuou.
+
+— Cara, eu queria ter essa sorte que você tem.
+
+Foi quando Arthur notou que praticamente todo o refeitório havia se voltado para olhá-lo.
+
+— Parece que os rumores sobre você já se espalharam — comentou Elijah.
+
+— Ser popular é difícil — disse Arthur, com um suspiro.
+
+— Você é esquisito — retrucou Elijah.
+
+Os dois se sentaram para comer. Mas a paz durou pouco.
+
+---
+
+### A Casa Ravenpor
+
+Um jovem de porte arrogante se aproximou da mesa deles.
+
+— Notei que você está perdendo seu tempo com alguém inferior. — disse ele, dirigindo-se a Arthur. — Meu nome é Charles Ravenpor II, da famosa casa Ravenpor. Com certeza já ouviu falar, certo?
+
+Ele estufou o peito.
+
+— Bom, estou me sentindo meio generoso hoje. Vou te permitir se juntar ao meu grupo. Posso te garantir que não vai se arrepender.
+
+— Hã? — Elijah franziu o cenho. — Casa Revenporra?
+
+Arthur cuspiu a água que estava tomando.
+
+— Tenho certeza que não dariam o nome de uma família como ejaculação de uma ave.
+
+— Ah, desculpa. — Elijah manteve a cara séria. — Devo ter escutado errado então.
+
+— Chega! — explodiu Charles. — Ousa zombar da nobreza?! Saio do meu caminho para te convidar para o meu grupo, para que você não precise se rebaixar ao nível desse lixo erudito que gosta de causar problemas, mas você cospe na minha cara?!
+
+— Por que eu iria acompanhar alguém que subestima o meu melhor amigo na cara? — retrucou Elijah, levantando-se. — Além disso, somos todos magos nessa academia, então abaixa esse topete!
+
+— Disse que somos todos magos? — zombou um dos capangas de Charles. — Você deve ter crescido em uma caverna ou algo assim para não saber a diferença entre nós e eles.
+
+— Eu morei em uma caverna! — retrucou Elijah, com honestidade brutal. — Até o conselho estudantil está falando que a gente não deveria tratar uns aos outros com diferenças!
+
+— Claro que falariam isso. — sorriu Charles, com desdém. — É tudo política e aparência, mas essa não é a realidade. Parece que o único jeito de você perceber a diferença é vendo com os próprios olhos!
+
+E ele avançou. Mas antes que pudesse fazer qualquer coisa, Arthur o acertou — tão rápido que a mão dele pareceu nem ter saído do lugar.
+
+*O que me acertou?* — pensou Charles, cambaleando. *Nem consegui ver.*
+
+E foi então que, de longe, vinhas irromperam do chão e prenderam Charles no lugar.
+
+— O-o que é isso?! — gritou ele. — Me solta!
+
+*Essas vinhas...* — pensou Charles, em pânico. *Tem um estudante capaz de usar magia divergente poderosa dessas? Ou é um professor...?*
+
+— Ei! — insistiu ele. — Me solta!
+
+Arthur se levantou, olhou para trás, e viu — o cabelo inconfundível de Tessia, observando de longe.
+
+*Agora, o que faço com ele?* — pensou Arthur. *Usar magia faria o Elijah e eu termos problemas. Mas não isso.*
+
+Ele apertou um botão. E, por todo o campus, várias televisões apareceram.
+
+---
+
+### A Lição
+
+— Acha que vai se safar dessa?! — bradou Charles, ainda preso pelas vinhas. — Espere até eu contar para a minha m...
+
+— Moleques de casas nobres como vocês adoram bater no peito e se gabar sobre o quanto são ricos e poderosos... — disse Arthur, a voz calma mas carregando pelo campus através dos telões. — Tudo o que estão fazendo é envergonhar suas famílias fazendo isso.
+
+— Hah! — riu Charles. — Não tem nada de vergonhoso em colocar um lixo como você no devido lugar! Meus pais ficariam orgulhosos!
+
+*O que eu faço?* — pensou Elijah, tenso. *Parece que o Arthur está prestes a apelar. Devo entrar no meio?*
+
+— É mesmo? — Arthur deu um passo à frente. — Então me conceda a honra de te ensinar uma lição importante.
+
+— Estou desarmado e amarrado. — zombou Charles. — O que pode fazer com tanta gente olhando? Hein?
+
+— Algo ainda mais cruel para moleques como vocês do que ferimentos físicos... — disse Arthur.
+
+— Acha que um zé ninguém como você pode escapar usando magia em... — começou Charles.
+
+E Arthur, com um único movimento, abaixou as calças de Charles.
+
+E o campus inteiro viu — nos telões, em tempo real.
+
+— CALEM A BOCA! — berrou Charles, o rosto explodindo de vermelho. — Todo mundo calado! N-n-não olhem!
+
+— Volto já — disse Arthur, virando-se.
+
+— Hã? — Elijah piscou. — Ah, sim, claro...
+
+---
+
+### A Reconciliação
+
+Do lado de fora do refeitório, Tessia estava sentada sozinha num banco.
+
+Arthur se aproximou e se sentou ao lado dela.
+
+— Obrigado pela ajuda naquela hora — disse ele.
+
+— Você sabe que não precisava — respondeu Tessia, sem olhar para ele.
+
+— Mesmo assim... — Arthur inclinou-se levemente. — Você salvou eu e meu amigo de termos problemas pela segunda vez hoje.
+
+Ele respirou fundo.
+
+— Me descul...
+
+— Me desculpa, Arth... — disse Tessia ao mesmo tempo, virando-se para ele.
+
+E as testas dos dois colidiram com força.
+
+— Ai!!! — Tessia levou as mãos ao rosto.
+
+— Acho que meu queixo quebrou — resmungou Arthur, esfregando o próprio.
+
+Ele então notou as lágrimas nos olhos dela.
+
+— Está chorando?
+
+— Cala a boca... — fungou Tessia. — É porque está doendo.
+
+— Doeu tanto assim?
+
+— Sim! — Ela mostrou a testa. — Olha como está inchado!
+
+E, ainda choramingando, ela se apoiou de leve no ombro dele.
+
+— Pensei que me odiava... — murmurou ela.
+
+Arthur ficou muito quieto por um momento.
+
+— Mesmo que eu fique bravo com você às vezes — disse ele, com uma gentileza rara —, eu nunca te odiaria, Tess.
+
+— Eu... — Tessia hesitou. — Não quero isso também.
+
+— Hm?
+
+— Não quero que fique bravo comigo.
+
+— Bem, dessa vez eu estava errado. — admitiu Arthur. — Eu sabia que você estava preocupada comigo, e não devia ter sido tão duro com você.
+
+— Não, eu estava errada também. — disse Tessia. — Não devia ter te chamado na frente de todo mundo. — Ela suspirou. — Acho que ainda estou tentando me acostumar com toda essa coisa de presidente do conselho estudantil...
+
+Foi nesse exato momento que Elijah saiu procurando Arthur.
+
+— O Ravenporra conseguiu se soltar das vinhas e subir as calças de volta! — riu ele. — Haha, você devia ter visto a cara dele...
+
+Ele parou. Ao ver Arthur e Tessia juntos, próximos, ela apoiada no ombro dele.
+
+Arthur, notando o olhar de Elijah, pensou com resignação:
+
+*O que esse idiota tá pensando agora...?*
+
+Arthur se levantou e estendeu a mão para Tessia.
+
+— Quer dar uma volta? — perguntou.
+
+---
+
+### A Caminhada
+
+Algum tempo depois, os dois caminhavam pelo campus ao entardecer.
+
+— Não acredito que tudo isso aconteceu enquanto você era um aventureiro — disse Tessia, ouvindo os relatos dele.
+
+— E eu não fazia ideia que a diretora Goodsky era tão próxima do vovô — disse Arthur. — Não é surpresa ela saber tanto sobre mim.
+
+— Sim, esse é um dos motivos de eu conseguir virar uma discípula dela — comentou Tessia.
+
+— Tenho certeza que suas habilidades pesaram mais para isso — disse Arthur.
+
+Tessia olhou para ele de soslaio, e a mente dela vagou.
+
+*Ele mudou tanto desde a última vez que o vi,* pensava ela. *Até o jeito que ele anda... parece tão... objetivo. E o rosto dele... Droga... estou com tanta inveja daquela moça chamada Jasmine. Queria poder me aventurar com o Art por dois anos.*
+
+— Algo errado? — perguntou Arthur, notando o silêncio.
+
+— N-não! — Tessia se sobressaltou. — Nada mesmo, haha!
+
+— Parece que chegamos nos dormitórios — disse Arthur.
+
+— Sim...
+
+— Ah! — Arthur parou. — Antes que eu me esqueça.
+
+Ele puxou o núcleo bestial do guardião de elderwood de dentro do anel dimensional.
+
+— É... é que... — Tessia hesitou. — Eu ouvi da mestra Goodsky, mas...
+
+— Aqui está um presentinho por se tornar uma maga de dois elementos — disse Arthur, estendendo o núcleo.
+
+— E-eu não posso aceitar isso, Art... — Tessia arregalou os olhos diante do valor incalculável do objeto.
+
+— Não consegui pensar em um presente melhor do que isso — disse ele, simplesmente.
+
+— Art... — Ela olhou do núcleo para ele, sem palavras.
+
+— De qualquer forma, amanhã nós dois temos um longo dia pela frente. — Arthur começou a se virar. — Descanse bem, te vejo depois.
+
+*Sério mesmo...* — pensou Tessia, segurando o núcleo com as duas mãos. *Ele me deu algo tão valioso tão casualmente...*
+
+---
+
+### A Deusa Lunar (parte 2)
+
+Arthur entrou no quarto, onde Elijah o esperava enrolado num cobertor com uma expressão de interrogatório.
+
+— Bem-vindo de volta — disse Elijah, num tom sério demais.
+
+— Meu irmão, tu tá bem? — perguntou Arthur.
+
+— Por favor, se sente, senhor. — Elijah apontou para a cadeira. — E faça a gentileza de explicar o que presenciei mais cedo hoje.
+
+— Tudo bem... — Arthur suspirou.
+
+Algum tempo depois, com a história contada, Elijah balançava a cabeça.
+
+— Mesmo que vocês dois sejam amigos de infância — disse ele —, não consigo acreditar que a Deusa Lunar estava com a cabeça apoiada no seu ombro.
+
+— Deusa Lunar? — Arthur ergueu uma sobrancelha. — Tá chapando, né? Tu acabou de inventar isso?
+
+— Não. — Elijah balançou a cabeça. — É o apelido que os estudantes dessa academia deram para a nossa presidente do conselho estudantil.
+
+— Tá... — Arthur cruzou os braços. — Mas por que Deusa Lunar?
+
+— Porque ela é como a lua, Arthur, seu idiota. — disse Elijah, com dramaticidade. — A lua parece estar tão perto, a ponto de você pegar, mas não importa o quanto tente, nunca é possível. — Ele apontou um dedo acusador. — Mas você! Você encostou na lua! E você estava confortável com a lua!
+
+— Vai dormir — disse Arthur.
+
+---
+
+### Preparativos
+
+Arthur se levantou e abriu o guarda-roupa — aquele que a Baluarte havia abastecido.
+
+— Deixa eu ver. — murmurou ele, avaliando o arsenal. — Duas Glocks e seis facas, um fuzil MK18 devem ser o suficiente. Deixa eu colocar isso no meu anel dimensional. Pronto. Vamos, Sylvie.
+
+Algum tempo depois, Arthur parou diante da porta da sala onde os membros do comitê disciplinar aguardavam.
+
+— Parece que chegamos, Sylv — disse ele. — É aqui. Vamos ver como os tão chamados estudantes mais fortes da Academia de Xyrus se parecem.
+
+Ao abrir a porta, um rugido o recebeu — Grawder, o leão mundial, rosnando para Arthur e Sylvie.
+
+Mas Sylvie apenas pulou do ombro de Arthur e, com um único golpe, colocou o enorme leão de mana de classe A em seu devido lugar — deixando-o instantaneamente submisso.
+
+---
+
+### O Comitê
+
+— Bom... — disse um jovem de cabelos claros, observando a cena. — Isso com certeza não saiu como o planejado.
+
+— Devo pensar que isso é algum tipo de plano para ver o quanto minha pele é grossa? — perguntou Arthur.
+
+— Hmm, podemos dizer que sim. — O jovem sorriu. — Parece que a diretora Goodsky escolheu alguém interessante. Pode ser baseado em méritos, ou talvez... uma conexão diferente? O sangue não mente...
+
+— Como é? — Arthur estreitou os olhos.
+
+— Nada, é só um velho ditado. — O jovem descartou o assunto. — De qualquer forma, meu nome é Kai Crestless, quarto ano. Mas pode me chamar de Kai.
+
+— Arthur Leywin, Baluarte. — respondeu Arthur. — É um prazer te conhecer. E esse é o meu laço, Sylvie.
+
+— Ah, entendi... — disse Kai, observando a pequena criatura que dominara Grawder sem esforço.
+
+*Que tipo de besta consegue fazer o Grawder ficar tão submisso?* — pensou ele.
+
+— Ah, outro garoto bonito e delicado — comentou uma jovem, avaliando Arthur de cima a baixo. — Por que não tem mais homens de verdade nesse comitê?
+
+*Por favor, Arthur, eles são crianças ainda,* pensou Arthur para si mesmo. *Não mata ninguém.*
+
+— Oi. — disse ele. — Então, quem seria você?
+
+— Meu nome é Doradrea Oreguard, primeiro ano — respondeu ela.
+
+— Ah, prazer em te conhecer, Doradrea. — disse Arthur. — Como sou do primeiro ano, como você, vamos nos dar...
+
+— Pare de ser tão formal! — cortou Doradrea.
+
+— Vamos — chamou Kai. — Os outros oficiais estão esperando na outra sala. A diretora Goodsky não nos falou seu nome, nem nos passou nenhum detalhe, então todo mundo está bem curioso.
+
+*Ele tá andando muito devagar,* pensou Doradrea. *Já sei.* — E puxou Arthur pelo braço, arrastando-o para a sala ao lado. — Pessoal, o último cara acabou de chegar!
+
+---
+
+### Rostos Conhecidos
+
+— Sabia! — exclamou Curtis Glayder, ao vê-lo. — Aí está o motivo da diretora guardar tanto segredo. É mesmo você, Arthur!
+
+— Curtis. — Arthur sorriu. — Por que não estou tão surpreso?
+
+— Sei que o Kai levou o Grawder para te testar — disse Curtis —, mas... não parece que aconteceu o oposto?
+
+— Ah, então esse era o seu laço?! — Arthur se deu conta. — Espera, esse é o mesmo leão mundial que você comprou quando nos conhecemos?
+
+— É sim! — Curtis sorriu com orgulho. — Formamos um contrato de igualdade ano passado, depois que ele chegou na classe A.
+
+— Parabéns. — disse Arthur. — É bom te ver de novo.
+
+— Digo o mesmo. — respondeu Curtis. — É bem-vindo ao comitê disciplinar! Tomara que, por eu estar perto, eu não gere nenhum problema diplomático.
+
+— Kkkkk. — riu Arthur. — Fica tranquilo, a gente é amigo. Isso não vai acontecer.
+
+— Vocês dois já se conhecem? — perguntou Doradrea.
+
+— É... — Uma voz feminina se pronunciou. — Bom te ver de novo, Arthur.
+
+Ele reconheceu Kathlyn Glayder, a irmã de Curtis.
+
+— É bom te ver também, Kathlyn — respondeu Arthur.
+
+— Não está se esquecendo de ninguém? — disse outra voz, com fingida indignação. — Há quanto tempo, Arthur.
+
+Arthur olhou para o elfo à sua frente, e não reconheceu.
+
+— Desculpa. — disse ele. — Eu te conheço?
+
+— Feyrith Ivysaar III! — anunciou o elfo.
+
+— Ahh! — Arthur estalou os dedos. — Lembrei! Tu é o tal do Feyfey!
+
+— FEYRITH!!! — corrigiu ele, exasperado. — Posso estar no primeiro ano como você, mas ainda sou alguns anos mais velho, então me trate com respeito, por favor.
+
+— Claro, claro! — disse Arthur.
+
+— Nem parece que foi ontem que o Arthur te nocauteou com um soco. — comentou uma voz muito familiar. — Bons tempos.
+
+Arthur virou-se de uma vez.
+
+— Como, caralhos, você entrou aqui, Deadpool?! — exclamou ele. — Eu nem percebi você!
+
+---
+
+### Os Líderes
+
+— Parece que nós somos os únicos desconhecidos, hein, Theo? — disse uma jovem confiante, de postura de líder.
+
+Ela deu um passo à frente.
+
+— Eu sou Claire Bladeheart, estudante de mago de combate do sexto ano, e também a líder desse pequeno grupo fodido.
+
+— Bladeheart? — Arthur ergueu uma sobrancelha. — Por acaso você possui alguma relação com o Kaspian Bladeheart?
+
+— Oh, você conhece meu tio? — perguntou Claire.
+
+— Podemos dizer que sim. — disse Arthur. — Aliás, eu tenho que mostrar como aprendi algumas linguagens.
+
+— Bem, meu tio começou a me treinar assim que despertei — disse Claire —, então várias técnicas minhas são parecidas com as dele. Espera. — Ela o estudou. — Eu vi você nos telões. Você é da Baluarte?
+
+— Sou o que você chamaria de oficial de alto ranking. — respondeu Arthur. — Mas sim, faço parte da organização militar conhecida como Baluarte.
+
+— Então foram vocês que meu tio disse que quase destruíram a arena de admissão de aventureiros, levando a sério até demais! — Claire riu. — De qualquer forma, estou feliz por você reconhecer meu nome!
+
+Ao lado dela, um jovem de expressão séria avaliava Arthur com frieza.
+
+— Então você é da Baluarte — disse Theodore Maxwell. — Parece que o comitê disciplinar se rebaixou o suficiente para deixar militares entrarem para resolver os problemas dos alunos.
+
+Ele estendeu a mão para Arthur — e, ao apertá-la, ativou magia gravitacional, tentando esmagar a mão dele com o próprio peso.
+
+*Isso é magia gravitacional, legal,* pensou Arthur, sem esboçar a menor reação. *Parece que encontrei um divergente aqui. Ele está me testando. Me desculpa, mas o soco do Slayer é bem mais forte que isso.*
+
+Theodore franziu o cenho ao ver que Arthur nem piscou.
+
+— Nada mal. — admitiu ele, soltando a mão. — Nem usou magia.
+
+— Parece que o Arthur é mais do que um rostinho bonito! — riu Kai. — O Feyfey ali caiu de cara no chão quando o Theo fez isso com ele.
+
+— Eu sou um conjurador, e o Arthur é um ampliador! — protestou Feyrith. — E ele foi treinado para a guerra, por gente que realmente queria matar ele nos treinos! Não me compare com um bruto como ele!
+
+— Ora, ora! — Claire bateu as mãos. — Chega de brincadeiras! Precisamos colocar nossas caras a tapa durante o anúncio do recrutamento dos clubes. Essa vai ser a primeira vez que os oficiais do comitê disciplinar mostram a cara para o corpo estudantil!
+
+— Espera. — Arthur piscou. — Eu não estava sabendo disso. Não me preparei nada.
+
+— Nem precisa se preparar. — disse Curtis. — O conselho estudantil vai fazer o anúncio. Tudo que precisamos fazer é andar e parecer durões. No seu caso, Arthur, você só precisa olhar para os alunos.
+
+— Então acho que ter uma besta de mana gigante de classe A do nosso lado vai ajudar — disse Arthur, olhando para Grawder, ainda submisso perto de Sylvie.
+
+— Muito bem, então! — Claire sorriu. — Vamos mostrar a todos os intitulados estudantes lá fora contra quem eles vão estar se quebrarem as regras!
+
+---
+
+### A Apresentação
+
+No auditório, diante de todo o corpo estudantil reunido para o recrutamento dos clubes, Tessia Eralith assumiu o microfone com a postura presidencial que já lhe era natural.
+
+— Agora que todas as regras para o recrutamento dos clubes foram esclarecidas — anunciou ela —, o conselho estudantil gostaria de apresentá-los formalmente ao comitê, que foi escolhido a dedo pela diretora para resolver e prevenir conflitos entre os estudantes.
+
+Ela fez uma pausa, e o auditório inteiro prendeu a respiração.
+
+— Assim como para aplicar as punições para os encrenqueiros, pelo bem da manutenção da paz e segurança de todos os estudantes... — Ela ergueu a voz. — Por favor, deem as boas-vindas a eles... o comitê disciplinar!
+
+E enquanto as portas se abriam e o comitê disciplinar entrava — Claire e Theodore à frente, seguidos por Kai, Curtis com Grawder, Kathlyn, Doradrea, Feyrith, e por fim Arthur com Sylvie no ombro e a presença inconfundível de quem não pertencia àquele mundo de crianças —, o corpo estudantil compreendeu, num único e coletivo instante, que a Academia Xyrus daquele ano não seria como nenhum ano anterior.
+
+## Capítulo 23 — Fundamentos, Trincheiras e o Professor Interino
+
+O segundo dia da Academia Xyrus amanheceu com a falsa calma de quem ainda não sabia o que estava prestes a acontecer.
+
+Os corredores fervilhavam de estudantes carregando livros, cristais de mana e as fofocas frescas do dia anterior. E, inevitavelmente, todas as fofocas tinham um nome em comum.
+
+---
+
+### Fundamentos da Mana
+
+A sala de aula de Fundamentos da Mana era um anfiteatro em degraus, com janelas altas por onde a luz da manhã caía em faixas douradas sobre as mesas de madeira escura. Arthur escolheu um lugar no fundo, perto da janela, com Sylvie enrolada no colo em sua forma pequena de raposa. Elijah se jogou na cadeira ao lado com um sorriso que não prometia nada de bom.
+
+— Olha só — disse Elijah, com uma reverência exagerada. — O senhor ficou bem popular, senhor membro do comitê disciplinar.
+
+— Não fode, Elijah — respondeu Arthur, sem levantar os olhos. — Tu acha que eu me importo com fama? Eu quero mais é que se foda.
+
+— Relaxa, Arthur. — Elijah se recostou. — Você ia acabar chamando atenção uma hora ou outra, fazendo parte da Baluarte. — Então ele estreitou os olhos, apontando para o antebraço direito do amigo, onde a manga do traje deixava entrever um mecanismo metálico discreto. — Além disso, por que caralhos você está com essa arma no braço direito?
+
+— Só agora percebeu que era uma arma? — Arthur girou o pulso, e a lâmina oculta que Gideon forjara permaneceu recolhida, silenciosa. — Falando nisso, cadê o professor?
+
+Os olhos dele passearam pela sala e pararam num ponto vazio perto do quadro.
+
+*Nossa, que legal,* pensou. *Um conjurador. Consegue esconder bem a presença... só que não vai funcionar comigo.*
+
+E, de fato, o ar naquele ponto tremeluziu, e um homem esguio de túnica azul-acinzentada surgiu como se sempre estivesse estado ali. Metade da turma soltou exclamações de susto. Arthur apenas apoiou o queixo na mão.
+
+— Agora que tenho a atenção de todos — disse o homem, com um sorriso satisfeito pelo efeito —, me permitam dar as boas-vindas à matéria de Fundamentos da Mana. Eu sou o professor Avius.
+
+Ele caminhou até o centro do tablado, as mãos cruzadas às costas.
+
+— Mesmo imaginando que possa haver outros assuntos nos quais vocês estejam focando sem parar, eu gostaria da atenção de vocês durante a aula. Mesmo esta sendo, tecnicamente, uma aula introdutória, acredito que seja imperativo que saibam quais assuntos vamos abordar durante o semestre. E, para enfatizar isso, vou ter a certeza de passar vários projetos e tarefas divertidas durante o nosso percurso.
+
+*Como eu queria estar sendo torturado agora,* pensou Arthur. *"Tarefas divertidas". Fala que vai passar tarefa e pronto, porra. E pronto, agora vai começar o monólogo da desgraça.*
+
+— Tendo em vista as mudanças que ocorreram este ano — continuou Avius —, acho apropriado discutirmos o que realmente deu origem ao preconceito de que "conjuradores são melhores que ampliadores".
+
+Um murmúrio percorreu a sala. Era um tema delicado — ainda mais numa academia que, pela primeira vez, recebia elfos e anões em peso, e que tinha um comitê disciplinar recém-criado justamente para lidar com esse tipo de atrito.
+
+— Antigamente — explicou Avius —, quando atingir o núcleo laranja era considerado extremamente difícil, conjuradores tinham uma enorme vantagem contra ampliadores. Fisiologicamente, conjuradores possuem veias de mana muito mais desenvolvidas, responsáveis por absorver a mana ambiente e transportá-la para o núcleo. Enquanto isso, ampliadores naturalmente possuem mais canais de mana, responsáveis pela distribuição da mana do núcleo para o resto do corpo.
+
+Ele desenhou dois diagramas no ar com fios de luz azul: um corpo com veias densas ao redor do núcleo, outro com uma rede de canais espalhada pelos membros.
+
+— Por causa do quanto conjuradores conseguem ser mais eficientes em absorver a mana ao seu redor, é muito mais fácil para eles alcançarem níveis maiores no núcleo. Mas, à medida que os dois tipos de mago sobem de nível, essa distinção fica cada vez menor.
+
+No meio da explicação, duas garotas na fileira da frente cochichavam e riam baixinho de alguma coisa no caderno.
+
+*Olha lá as duas minas conversando no meio dessa explicação chata da porra,* observou Arthur. *Pelo menos alguém está se divertindo.*
+
+— Conjuradores vão sempre conseguir distribuir a mana mais facilmente pelo corpo — disse Avius —, enquanto ampliadores terão melhor controle na manipulação de mana à distância. Então, turma, me digam... — Ele abriu os braços. — No fim, dois magos, um conjurador e um ampliador, ambos no estágio de núcleo prata. Quem teria vantagem?
+
+O silêncio caiu. Ninguém queria arriscar uma resposta errada no segundo dia.
+
+*Será que eu respondo?* Arthur suspirou. *Ah, quer saber? Foda-se.*
+
+Ele ergueu a mão.
+
+— Essa resposta, professor, depende muito de quem treinou mais, e das outras habilidades além das de ser mago. — A sala inteira se virou para o fundo. — Temos um ditado na Baluarte: "se você precisa, você aprende". Quando a necessidade chega, todo mundo tem que se virar com o que tem. E nem sempre vai ter tanta mana no ambiente. Lugares fechados, cavernas, dungeons, uma cela... são cenários a se considerar. Um conjurador que depende da mana ambiente numa sala vazia de mana é só um homem de túnica. Um ampliador que nunca aprendeu a lutar sem reforço é só um homem com músculos. Quem ganha é quem se preparou para o pior cenário.
+
+Avius ficou um momento calado, os lábios apertados como quem engole algo amargo.
+
+— Por mais que eu odeie admitir — disse, por fim —, o sr. Leywin está certo. O núcleo nem sempre define o vencedor.
+
+Elijah cutucou Arthur com o cotovelo, rindo baixo.
+
+— Você não consegue ficar quieto, né?
+
+— Ele perguntou — retrucou Arthur, dando de ombros.
+
+O resto da aula transcorreu sem grandes incidentes — o que, considerando a presença de Arthur, já era quase um milagre.
+
+---
+
+### Uma Aula Mais Interessante
+
+Na saída, Elijah parou no cruzamento dos corredores.
+
+— Bom, minha próxima aula é por aqui. — Apontou para a ala leste. — Eu te vejo no dormitório. Arthur, tenta não matar ninguém.
+
+— Não fode, Elijah. Eu não vou enguiçar ninguém hoje.
+
+Famosas últimas palavras.
+
+A sala de Manipulação Prática de Mana era bem diferente da anterior: no centro, rebaixada, havia uma arena circular cercada por pilares rúnicos que sustentavam uma barreira de proteção, e ao redor dela as arquibancadas de pedra subiam em círculos concêntricos. Já estava lotada quando Arthur chegou.
+
+*Essa aula parece ser um pouco mais interessante que as outras,* pensou, escolhendo um lugar mais alto, de onde via toda a arena.
+
+Mal se sentou, uma sombra parou ao lado dele.
+
+— Eu posso me sentar aqui?
+
+Era Kathyln Glayder. Postura impecável, voz baixa, cabelos escuros presos com simplicidade elegante.
+
+*Mesmo tendo outros lugares?* Arthur olhou para os vários assentos vagos ao redor. — Pode, sim.
+
+— Obrigada. — Kathyln se sentou com precisão de quem foi treinada para isso desde o berço. Então seus olhos pousaram em Sylvie, enrolada no colo de Arthur, e algo na expressão de gelo dela derreteu por meio segundo. — ...Fofa.
+
+Sylvie abriu um olho, avaliou a princesa e, aparentemente aprovando, voltou a dormir.
+
+— Olha quem temos aqui!
+
+A voz soou do lado oposto. Arthur fechou os olhos.
+
+*Se eu pegar uma equação de matemática é melhor do que aturar ele. Dá até vontade de passar ele pra frente.*
+
+Feyrith Ivysaar III se aproximou com o cabelo impecável e o queixo erguido.
+
+— Se não é a princesa Kathyln e meu rival, Arthur Lew—
+
+— Já pra se falar de rival — cortou Arthur —, tenta passar do treinamento do Slayer sem quase morrer. Quando você conseguir isso, eu deixo você me chamar de rival.
+
+Feyrith abriu a boca, fechou, e então se sentou ao lado de Arthur mesmo assim, como se a conversa nunca tivesse acontecido.
+
+*Por que ele tá se sentando do meu lado também?* Arthur encarou o teto. *Eu estou cercado.*
+
+---
+
+### O Professor Leôncio Geist
+
+As portas laterais da arena se abriram com estrondo, e um homem entrou caminhando como se fosse dono do lugar. Alto, ombros largos, barba por fazer e um sorriso de vendedor. O cheiro de álcool chegou às primeiras fileiras antes dele.
+
+— Eu sabia que minha aula seria popular — disse, abrindo os braços —, mas caramba! Temos muitos alunos aqui!
+
+*Pronto,* pensou Arthur. *O tal bêbado folgado tá aqui.*
+
+Ele reconhecia aquele homem. Leôncio Geist, ampliador, ex-aventureiro de estágio prata, com histórico de "demonstrações" que deixavam alunos na enfermaria e reclamações que misteriosamente nunca chegavam à diretoria.
+
+— Como todos sabem — continuou Geist —, esta matéria é a Manipulação Prática de Mana, o que significa que vamos fazer coisas bem práticas. E com isso quero dizer: por meio de exemplos. Porque que jeito melhor para você aprender do que fazendo você mesmo, certo?
+
+Os olhos dele percorreram as arquibancadas, demorando-se em algumas alunas mais do que deveriam.
+
+*Tem várias gatinhas aqui...* pensou Geist, e então seu olhar encontrou Arthur no alto. *E aquele moleque que me encarou no corredor ontem tá aqui também. Ótimo. Vou me aproveitar disso.*
+
+— E ainda é uma honra poder ensinar para o comitê disciplinar — acrescentou, com um tom que não tinha nada de honrado.
+
+*Pronto,* pensou Arthur. *O bêbado folgado tá querendo morrer.*
+
+— Mas não devo ser o único a estar curioso sobre as habilidades do recém-formado comitê disciplinar — disse Geist, erguendo a voz para a sala inteira. — Eles podem se gabar um pouco, certo? Afinal, vão ser responsáveis pela proteção dos estudantes desta academia!
+
+*Que tipo de idiota cairia numa provocação tão óbvia des—*
+
+— Eu me voluntario!
+
+Feyrith já estava de pé.
+
+*...Acho que esse tipo de idiota.*
+
+---
+
+### Feyrith na Arena
+
+— Meu nome é Feyrith Ivysaar III — anunciou o elfo, descendo os degraus com a capa ondulando. — Estou mais que disposto, por parte do comitê disciplinar, cujos membros foram escolhidos pessoalmente pela diretora Goodsky, a demonstrar nossas habilidades.
+
+*Que fácil!* Geist sorriu por dentro. *É disso que o povo gosta!*
+
+— Feyrith, certo? Desça até a arena!
+
+— É uma honra receber a sua tutela. — Feyrith parou no centro do círculo e fez uma reverência. — E, pelo fato de que não posso sentir o nível do seu núcleo, assumo que deva estar um pouco acima do meu.
+
+— Mesmo eu sendo um ampliador — disse Geist, com falsa modéstia —, vou usar apenas ataques de longa distância nesta demonstração. Dessa forma, mesmo que eu perca, pelo menos vou ter uma desculpa.
+
+Algumas risadas nervosas na plateia.
+
+— Com a barreira ativada, vamos começar?
+
+Os pilares rúnicos zumbiram, e uma cúpula translúcida se ergueu ao redor da arena.
+
+— O prazer é todo meu! — Feyrith ergueu as mãos. — Água, por favor, me apoie!
+
+O chão da arena escureceu, úmido, e uma névoa fina subiu do piso, carregando o ar de umidade.
+
+*Uma magia de alta classe que ajusta o território para ser mais vantajoso para o usuário...* Arthur se inclinou para a frente, genuinamente surpreso. *Não pensei que o Feyrith saberia uma magia de domínio.*
+
+— Reúna-se e cresça — entoou Feyrith, a água subindo em espiral ao redor dele —, tome a forma e a vida de uma besta ameaçadora! Serpente de água!
+
+Uma serpente líquida colossal se ergueu, mandíbulas abertas, e mergulhou na direção de Geist.
+
+— Fácil demais! — riu o professor.
+
+Ele estalou os dedos, e chamas azuis explodiram de sua palma — não o laranja comum do fogo, mas um azul intenso, quente o suficiente para fazer o ar ondular. A serpente de água evaporou em vapor sibilante antes de chegar à metade do caminho, e as chamas seguiram em frente, cercando Feyrith num anel abrasador.
+
+*Acho que o bebum não é só conversa,* admitiu Arthur. *Consegue conjurar chamas azuis.*
+
+O anel se fechou. Feyrith recuou até sentir o calor nas costas, o rosto banhado em suor.
+
+— Se rende? — perguntou Geist, saboreando cada sílaba.
+
+— Eu... — Feyrith olhou para a plateia, para Kathyln, para Arthur. A humilhação queimava mais que o fogo. — Eu desisto.
+
+As chamas sumiram. Feyrith subiu as arquibancadas de cabeça baixa.
+
+*Ele está tentando inflar o ego humilhando o Feyrith de propósito?* Arthur observou o sorriso de Geist. *Sim. Está.*
+
+Quando Feyrith passou por ele, Arthur falou baixo, sem ironia:
+
+— Você foi bem, Feyrith. A magia de domínio foi de verdade.
+
+O elfo piscou, surpreso, e por um instante não soube o que responder.
+
+— Que isso seja uma lição para todos vocês! — proclamou Geist. — Eu presumi que, por ter vantagem elemental, o sr. Ivysaar conseguiria se proteger do meu feitiço. Claramente eu estava errado. — Ele bateu as mãos. — Mais alguém do comitê discipli—
+
+— Eu gostaria de me voluntariar.
+
+---
+
+### Kathyln
+
+A sala congelou. Kathyln Glayder já estava de pé.
+
+— Kath...? — Feyrith se virou, alarmado.
+
+— Oho? — Geist ergueu as sobrancelhas.
+
+*Tch,* pensou o professor. *Não imaginei que a garota iria se voluntariar também.*
+
+*Kathyln possui afinidade com magia de gelo,* pensou Arthur, os olhos estreitando. *Ela acabou de presenciar o elemento de fogo do Geist, e mesmo assim...*
+
+— Kathyln! Talvez seja melhor não... — tentou Feyrith.
+
+Ela já descia os degraus.
+
+— É uma grande honra, princesa — disse Geist, com uma reverência teatral. — Independente de qual seja o resultado desta "demonstração", por favor, não se segure.
+
+Kathyln não respondeu. Apenas parou no centro da arena e ergueu a mão.
+
+*Me deixou falando sozinho, né?* Geist sorriu, os dentes à mostra. *Não importa!*
+
+— Vamos continuar!
+
+— Disparar.
+
+Três lanças de gelo se formaram no ar e voaram em sequência perfeita. Geist as derreteu com um gesto, mas teve que dar um passo para trás.
+
+— Impressionante! Como esperado da nossa princesa!
+
+— Disparar.
+
+Mais cinco lanças. Geist as interceptou com uma parede de chamas azuis, e então começou a concentrar mana na palma da mão — uma bola de fogo comprimida, densa, pulsante, cada vez mais brilhante.
+
+*Não foi esse o feitiço que o Lucas usou durante o exame de rank?* Arthur se endireitou na cadeira, o corpo inteiro em alerta. *Não. É uma versão mais forte. Ele está concentrando demais pra uma demonstração.*
+
+— Estilhaçar!
+
+As lanças de Kathyln explodiram no meio do caminho em dezenas de fragmentos afiados, um enxame de mísseis de gelo.
+
+*Garota inteligente,* pensou Geist, a esfera de fogo crescendo. *Quebrando as lanças para fazer mísseis menores! Mas isso não vai funcionar comigo.*
+
+Os fragmentos derreteram no calor da esfera. E Kathyln, em vez de recuar, abriu os braços.
+
+— Tornado de gelo!
+
+O ar da arena girou, cristais de gelo subindo num vórtice branco que cercou a princesa — e consumiu toda a mana dela num único golpe. Era ofensivo. Não deixava nenhuma reserva para defesa.
+
+— O que ela está fa...? — Feyrith se levantou.
+
+*Droga,* pensou Arthur. *Eu não queria ter que intervir.*
+
+Geist já tinha soltado a esfera. Ela rasgou o tornado de gelo como papel e seguiu direto na direção de Kathyln, que estava exausta, de joelhos, sem barreira nenhuma.
+
+*Merda!* O sorriso de Geist se desfez. *Ela não está se defendendo?!*
+
+— KATHYLN!!! — gritou Feyrith.
+
+Arthur já estava se movendo.
+
+Seis granadas de fumaça voaram das mãos dele em arco, explodindo pela arena numa cortina cinza espessa que engoliu tudo — a barreira, a esfera, a princesa. A plateia gritou. Um borrão negro atravessou a cúpula de proteção como se ela não existisse.
+
+Quando a fumaça começou a se dissipar, a esfera de fogo havia se chocado contra o chão, deixando uma cratera fumegante no ponto exato onde Kathyln estivera um segundo antes.
+
+*Onde ela está?* Geist girou a cabeça. *Onde ela está?*
+
+Do outro lado da arena, de pé, com Kathyln no colo e Sylvie no ombro eriçada, estava Arthur Leywin.
+
+— Acredito que esse seu joguinho já foi longe demais — disse ele, a voz baixa e plana. — Não concorda?
+
+---
+
+### "Sob Controle"
+
+Geist recuperou o sorriso rápido demais.
+
+— Mesmo admirando sua preocupação pela princesa, foi desnecessário. Eu tinha tudo sob controle.
+
+— Sob controle?
+
+— Com certeza! — Geist abriu os braços para a plateia. — Acha mesmo que eu, um professor desta renomada academia, colocaria meus alunos em perigo? Eu estava prestes a cancelar o feitiço antes de atingi-la.
+
+*Filho da puta mentiroso,* pensou Arthur, colocando Kathyln de pé com cuidado. *É impossível cancelar aquele feitiço depois de totalmente manifestado. Mas... a Kathyln não se feriu. E eu não tenho provas.*
+
+Ele olhou para a cratera, depois para o professor.
+
+*Então terei que forçá-lo a me enfrentar.*
+
+— Então que seja — disse Arthur. — Nesse caso, permita-me tomar o lugar de minha colega nessa demonstração.
+
+— Bem, já que você insiste... — Geist estalou o pescoço. — Parece que a princesa está cansada de qualquer forma. Por favor, não me leve a mal, princesa. Eu nunca te machucaria.
+
+Kathyln nem olhou para ele.
+
+— Você está bem? — perguntou Arthur, baixo.
+
+— Sua assistência foi desnecessária — respondeu Kathyln, ajeitando o vestido com as mãos ainda trêmulas. Então, mais baixo ainda: — ...Mas agradeço mesmo assim.
+
+Ela subiu os degraus. Feyrith desceu correndo para ampará-la.
+
+Arthur se virou para o centro da arena.
+
+— Agora.
+
+Ele caminhou até ficar a dez metros de Geist.
+
+— Já vou te dizendo que não vou pegar leve só porque você é professor.
+
+— E eu digo o mesmo — rosnou Geist.
+
+— Então vamos começar. — Arthur enfiou a mão no bolso do traje. — Mas, como não quero ter que pagar pela destruição da sala de aula, deixa eu me mostrar um pouco.
+
+— Como assim, se mostrar um pouco?
+
+---
+
+### Domínio de Aço: O Front Esquecido
+
+Arthur tirou do bolso uma velha cápsula de bala de fuzil, latão gasto, deflagrada. Deixou-a cair.
+
+Ela não quicou. Ao tocar o chão de pedra da arena, afundou como se o piso fosse água, e uma onda de choque silenciosa se espalhou — fumaça densa, neblina, e o cheiro inconfundível de pólvora queimada invadindo toda a sala, cobrindo a arena, as arquibancadas, os alunos, tudo.
+
+E então Arthur falou. A voz era baixa, quase um lamento militar, mas ecoava pela neblina como se a própria sala falasse com ele:
+
+— *Zarnok vrenk rathok vextar, krin vech toxar vek tramok. Trelk ozan xer vark, vek dorak zhern vark tarok. For the ghosts of the Great War, zhin torak kresk vrenk. Vek zarnok tolak vrenk.*
+
+*(Onde o mundo abandonou sua compaixão, nós resolveremos nossos pecados. Que o aço seja nosso juiz e a terra morta o nosso palco. Pelos fantasmas da grande guerra, eu fecho as cortinas da realidade. Bem-vindo às trincheiras.)*
+
+Ele bateu a sola da bota contra o chão.
+
+O som estridente de uma sirene de ataque aéreo rasgou o silêncio.
+
+O teto da sala desapareceu, substituído por nuvens cinzentas e pesadas. As paredes se dissolveram em ruínas de prédios bombardeados. As arquibancadas viraram barrancos de lama. A arena se tornou um campo devastado cortado por trincheiras, arame farpado e carcaças de tanques fumegando sob uma chuva fina e constante. Ao longe, a artilharia começou a rugir, e o chão tremia a cada impacto.
+
+Flutuando no céu, um relógio de bolso fantasmagórico começou a contar: *30:00*.
+
+— Mas que porra está acontecendo com a sala?! — berrou Geist, girando no lugar, a lama até os tornozelos.
+
+Kathyln e Feyrith, agachados atrás de um muro em ruínas, trocaram um olhar e tiveram exatamente o mesmo pensamento:
+
+*Perdemos o professor no primeiro dia de aula.*
+
+Os outros alunos se espremiam nas trincheiras, aterrorizados, cobrindo as cabeças a cada explosão distante.
+
+— Arthur! — Kathyln gritou por cima do barulho. — Onde a gente tá?!
+
+— Em outro mundo, por assim dizer — respondeu ele, tocando o comunicador na orelha. — Só que numa guerra. E acho melhor a gente dar um apoio para nossos aliados. Slayer, na escuta?
+
+A voz do Doom Slayer veio pelo canal, com estática:
+
+— Onde você está, Arthur? Perdemos o seu sinal no radar.
+
+— Estou em outro mundo. Consegue me enviar uma força de ataque pelos portais? Tem uma guerra aqui. Acho que duzentas e cinquenta mil tropas está mais que o suficiente. Isso inclui blindados, transportes, carros, você sabe. O suficiente pra montar uma base e ficar recebendo coisas do QG na Terra Oca.
+
+Uma pausa de meio segundo.
+
+— Blz. Mandando.
+
+E o céu se rasgou.
+
+Portais verdes se abriram em fileiras por todo o horizonte cinzento. Deles começaram a sair colunas de soldados da Baluarte, blindados rugindo, caminhões de transporte, veículos de comando. Em minutos, atrás das linhas aliadas, uma base avançada brotava da lama: muros de proteção, torres de vigia, barracas médicas. Esquadrões se espalharam pelas trincheiras onde os alunos estavam, cobrindo-os com escudos, erguendo barreiras e posicionando-se como uma muralha de aço entre os estudantes e o front.
+
+— Fiquem abaixados e perto dos soldados! — ordenou um sargento da Baluarte a um grupo de alunos chorando. — Ninguém encosta em vocês enquanto a gente estiver aqui!
+
+Arthur girou o pescoço até estalar.
+
+— Pronto. Vamos continuar, professor.
+
+---
+
+### Veredito do Aço Negro
+
+Geist estava pálido, mas o orgulho falou mais alto. Chamas azuis brotaram ao redor dos braços dele, evaporando a chuva num chiado.
+
+— Espero que você possa aguentar isso — rosnou, concentrando uma nova esfera, maior que a anterior.
+
+— Já que você está levando isso a sério — disse Arthur —, eu também vou levar. Um pouco.
+
+Ele ergueu um braço e espalmou a mão para o céu. As nuvens acima dele começaram a gotejar um líquido escuro e denso, como metal derretido. Arthur fechou a mão lentamente, e as gotas congelaram no ar, alongando-se violentamente até virarem lanças de três metros, negras como recortes de puro vazio — o aço negro absorvia até a luz das explosões ao redor.
+
+O ar caiu de temperatura. Os olhos de Arthur ganharam um brilho frio.
+
+— *Klarum vektraz of zynthar, kri'la vek nultra sha'rax elen. Voz thal krezok vek zynthar joltak vek trin'la. Vek zyn sha'tak. Vek zyn ha'trax.*
+
+*(Da fornalha do abismo, onde a luz morre e a esperança gela. Que o peso das sombras se torne a lâmina do meu julgamento. Não haverá fuga. Não haverá misericórdia.)*
+
+Dezenas de lanças flutuavam ao redor dele, todas apontadas para Geist.
+
+— Que caralhos de língua é essa que você tá falando, moleque?! — Geist recuou um passo. — Você é humano?!
+
+— O que eu sou ou deixo de ser não diz respeito a você.
+
+— Você tem ideia de que isso aqui é uma guerra?!
+
+— Não só tenho — respondeu Arthur — como também sei que, se eu errar, vou acertar os inimigos.
+
+— Como assim errar?!
+
+Arthur baixou o braço e apontou um dedo.
+
+— 钻头.
+
+*(Zuàntóu — Perfurem.)*
+
+As lanças dispararam em uníssono com um assobio agudo que cortou até o som da artilharia. Geist se jogou para o lado, rolou na lama, e a tempestade de aço negro passou por cima dele, atravessando a terra de ninguém e explodindo contra a linha inimiga além das trincheiras. Gavinhas escuras brotaram das hastes onde elas cravaram, prendendo o que encontravam.
+
+— Merda — disse Arthur, sem muita emoção. — Eu errei. Mas acertei vinte e cinco nazistas.
+
+Geist se levantou coberto de lama, ofegante.
+
+— Por acaso quer me matar, garoto?!
+
+— Isso aqui é só uma demonstração. — Arthur inclinou a cabeça. — Não é verdade, professor?
+
+---
+
+### A Demonstração
+
+— Vamos continuar — disse Arthur.
+
+Geist rugiu e avançou, abandonando a promessa de usar só ataques à distância. As chamas azuis envolveram os punhos dele, e ele atravessou a lama numa explosão de velocidade de ampliador estágio prata.
+
+— Você disse que ia usar só ataques à distância — comentou Arthur, desviando do primeiro soco por um palmo.
+
+— Mudança de planos, moleque!
+
+— Professor que muda o plano no meio da prova. — Arthur bloqueou o segundo golpe com o antebraço, e o choque fez a lama ao redor espirrar em arco. — Que exemplo para a turma.
+
+— Cala a boca! — Geist girou e soltou um jato de fogo azul à queima-roupa.
+
+Arthur se agachou. As chamas passaram rente aos cabelos dele e incendiaram um rolo de arame farpado atrás.
+
+— Calor bom — disse, ainda agachado. — Pena que é desperdiçado num bêbado.
+
+— Eu sou um aventureiro de estágio prata! Eu sobrevivi a dungeons que te fariam mijar nas calças!
+
+— Eu sobrevivi ao treinamento do Slayer. — A lâmina oculta saltou do pulso direito de Arthur com um clique metálico. — Você não tem ideia do que é medo.
+
+Geist recuou um passo ao ver a lâmina.
+
+— Uma faca escondida? Isso é coisa de assassino, não de mago!
+
+— Já disse. — Arthur avançou. — Se você precisa, você aprende.
+
+A lâmina riscou o ar. Geist desviou, mas um corte fino abriu sua manga. Ele recuou mais, o pânico começando a vazar nos olhos.
+
+— Você não vai me matar na frente de toda a turma! — gritou, olhando para as trincheiras, onde os alunos assistiam protegidos pelos soldados.
+
+— Não. — Arthur parou. — Matar você seria um favor. Você vai ter que olhar pra eles amanhã.
+
+Uma explosão de artilharia sacudiu o chão perto dali. Geist aproveitou para concentrar tudo o que tinha numa última esfera azul, imensa, a mana dele drenada até o limite.
+
+— Então engole isso!
+
+— Ah, agora é o golpe que você ia "cancelar" na princesa? — Arthur ergueu a mão esquerda, e uma única lança de aço negro se formou nela. — Vamos ver se você consegue cancelar o seu agora.
+
+Geist soltou a esfera. Arthur arremessou a lança.
+
+O aço negro atravessou o centro da esfera azul, e o feitiço inteiro implodiu, sugado pela lança como água por um ralo. A onda de choque arremessou Geist de costas contra a carcaça de um tanque.
+
+Ele tentou se levantar. Gavinhas negras brotaram do chão ao redor dele, prendendo seus braços e pernas, drenando o que sobrara de mana.
+
+— Isso... isso é impossível... — murmurou Geist, a voz fraca. — Você é um calouro...
+
+— Sou. — Arthur se aproximou e se agachou na frente dele. — E você é um professor que quase matou uma aluna para inflar o próprio ego. Qual dos dois é mais impossível?
+
+Geist abriu a boca para responder, mas os olhos dele rolaram para trás, e ele desabou, inconsciente.
+
+Arthur se levantou e olhou para o relógio fantasmagórico no céu.
+
+*12:47.*
+
+— Demonstração encerrada — disse, e estalou os dedos.
+
+---
+
+### De Volta
+
+A chuva parou. As nuvens se desfizeram. As trincheiras viraram arquibancadas de pedra; a lama, piso de arena. A artilharia silenciou de uma vez. Os soldados da Baluarte acenaram para os alunos e foram sumindo junto com o cenário, de volta à base que agora permanecia lá, naquele outro mundo, sob o comando do Slayer.
+
+A Sala de Manipulação Prática de Mana estava exatamente como antes. Intacta. Nem um arranhão nas paredes.
+
+Mas os alunos não estavam intactos. Muitos tremiam, outros choravam em silêncio, abraçados. Alguns olhavam para as próprias mãos como se esperassem ver lama nelas. Pela primeira vez na vida, tinham visto o que era guerra de verdade — não a guerra das histórias e canções, mas o barulho, o cheiro, o medo.
+
+Kathyln estava muito quieta, com os olhos fixos em Arthur. Feyrith tinha o rosto branco como papel.
+
+No centro da arena, Geist gemeu e abriu os olhos.
+
+— Acabou...? — balbuciou. — Voltamos?
+
+— Acordou, professor? — Arthur ajeitou a manga sobre a lâmina oculta. — Achei que tinha morrido. Bom, obrigado pelos ensinamentos.
+
+E saiu da sala sem olhar para trás, com Sylvie bocejando no ombro.
+
+---
+
+### Princípios Básicos de Artefatos
+
+O corredor até a próxima aula foi estranhamente vazio. As pessoas abriam caminho quando ele passava.
+
+*A próxima aula deve ser bem mais interessante,* pensou Arthur. *Princípios básicos de artefatos. Manipular e codificar mana em objetos para usos específicos... Já estou vendo os usos militares para isso. É algo que não existia no meu antigo mundo.*
+
+A sala de artefatos era uma oficina de verdade: bancadas cheias de engrenagens, cristais, ferramentas de gravação rúnica, frascos de pó metálico. Arthur escolheu uma bancada no meio.
+
+— Com licença... esse lugar está ocupado?
+
+Uma garota de óculos grossos, cabelos castanhos presos de qualquer jeito e mãos cheias de pequenos cortes e manchas de graxa estava parada ao lado dele, abraçando uma pasta de projetos.
+
+— Se estiver, posso sentar em outro lugar — acrescentou rápido.
+
+— Não está. Pode se sentar, se quiser.
+
+— Obrigada... — Ela se sentou, ajeitou os óculos. — Eu sou Emily, é um prazer te conhecer...
+
+— C-como é? — Arthur, distraído, não tinha ouvido direito.
+
+— A-aaahhh! — Emily ficou vermelha até as orelhas. — M-meu nome é Emily! E-Emily Watsken! Eeeh... por favor, pode ser meu amigo? Quero dizer, prazer em te conhecer!
+
+Arthur segurou o riso.
+
+— Sou o Arthur. E, vendo que é a primeira vez que nos encontramos, que tal a gente se conhecer?
+
+Ele estendeu a mão. Emily a apertou, e logo recolheu a dela como se tivesse queimado.
+
+— Ah, desculpa... provavelmente você está enojado, né? Minhas mãos...
+
+— Não, está tudo bem. — Arthur virou a própria palma para cima. Calos sobre calos, grossos, endurecidos por anos de espada, adagas, armas da Baluarte e o treinamento brutal do Slayer. — Afinal, eu tenho calos também. Viu?
+
+— Ah, uau! — Os olhos de Emily brilharam atrás dos óculos. — Você deve treinar muito! Não é surpresa você estar no comitê disciplinar. Eu realmente admiro isso. Quanto a mim, adoro artefatos, então acabo passando muito tempo com um monte de aparelhos! Infelizmente... isso deixa as minhas mãos bem ásperas.
+
+— Sério? Na verdade, sinto até inveja por você ter tanta paixão por artefatos. — Arthur olhou para as próprias mãos. — Lutando, você só fica melhor em destruir e matar. Mas com artefatos... quanto melhor você for, melhores serão as coisas que criar.
+
+Emily ficou em silêncio por um instante.
+
+— E-eu nunca pensei assim... — disse, baixinho. — Mas é impressionante vindo de alguém com doze anos.
+
+— Você fala como se não tivesse doze também.
+
+— É verdade... — Ela riu, sem graça. — Mesmo que já faça um tempo desde que alguém tenha dito isso. Ainda mais depois que criei o artefato de projeção.
+
+*Puta merda,* pensou Arthur. *Com quantos anos ela tinha quando criou aquilo?* O artefato de projeção era a base das transmissões que tinham levado o anúncio das três raças para todo o continente.
+
+— Bem — disse ele —, devo dizer que é uma honra estar na presença de um gênio como você.
+
+— Ah, para! — Emily acenou as mãos, nervosa. — Isso vindo de um calouro humano misterioso, sem antecedentes, que possui uma besta de mana que parece uma raposa e tem habilidade suficiente para derrotar e destruir completamente não só um professor, mas também um aventureiro no estágio prata intermediário... e, além de tudo isso, você apareceu na transmissão dentro da sala de operações da Baluarte durante o anúncio da união das raças. Não me faça rir.
+
+Arthur ficou imóvel.
+
+— Não fique tão surpreso — disse Emily, ajustando os óculos com um sorrisinho. — Afinal, esta é uma academia de magia. As notícias se espalham rápido. E as fofocas, mais rápido ainda.
+
+*Faz dez minutos,* pensou Arthur. *Dez minutos.*
+
+---
+
+### O Professor Gideon
+
+A porta da oficina se abriu com um chute.
+
+— Saudações, plebeus!
+
+Um homem de jaleco chamuscado, cabelos espetados para todos os lados e óculos de proteção na testa entrou como se estivesse subindo num palco.
+
+— Vocês podem agradecer por terem a honra de ter... o professor Gideon como seu professor desta matéria!
+
+Ele parou. Fez uma pausa dramática. Seus olhos varreram a sala e pararam, com precisão cirúrgica, em Arthur — porque Gideon era o tipo de filho da puta que adorava fazer os amigos passarem vergonha em público.
+
+— Quuuêêê?! — Gideon apontou o dedo com teatralidade absurda. — Olha, se não é o Arthur Leywin?! Eu não fazia ideia de que você estaria na minha aula!
+
+Trinta cabeças se viraram ao mesmo tempo para Arthur.
+
+*Eu juro,* pensou Arthur, deslizando na cadeira, *que vou te matar, seu corno.*
+
+Emily olhou de um para o outro, boquiaberta.
+
+— Você... conhece o *mestre Gideon*?
+
+— Infelizmente — murmurou Arthur.
+
+Gideon já tinha esquecido dele e começado a andar de um lado para o outro.
+
+— Vinte anos atrás, fui eu quem inventou o estabilizador rúnico de núcleo! Três anos depois, descobri e implementei o método de gravação por ressonância! Também já mencionei que fui o responsável pelo navio que vai cruzar o oceano, o Dicatheous?
+
+— Mencionou — disse Arthur, baixinho. — Umas oito vezes nas últimas semanas.
+
+Gideon fingiu não ouvir.
+
+Foi quando uma coruja de penas cinzentas entrou voando pela janela aberta, deu duas voltas na sala e pousou, com toda a dignidade do mundo, no ombro de Arthur. Sylvie abriu um olho e a encarou com desconfiança.
+
+— Pronto — disse Arthur, sem emoção. — Agora tem uma coruja no meu ombro.
+
+— Oho! — Gideon cruzou os braços, reconhecendo o familiar. — Parece que a diretora Goodsky está te chamando. Eu acho que você não vai poder acompanhar o resto da minha aula. Pode ir, moleque.
+
+Arthur se levantou e recolheu as coisas. Emily acenou timidamente.
+
+— Ah, verdade! — Gideon o chamou antes que ele chegasse à porta. — Antes que eu esqueça: avisa o Slayer que não tem material aqui que sirva de saco de pancadas pra ele. A menos que você encontre algo que aguente mais de quinhentas toneladas. Aí sim eu consigo construir um boneco de treino pra ele.
+
+A sala inteira ficou em silêncio absoluto, tentando processar "quinhentas toneladas" e "saco de pancadas" na mesma frase.
+
+— Blz, eu aviso — disse Arthur, e saiu.
+
+---
+
+### O Corredor da Diretoria
+
+No corredor que levava à sala da diretora, dois estudantes mais velhos estavam discutindo aos berros, um deles já com mana acumulando nas mãos. Ambos usavam emblemas de casas nobres rivais.
+
+— Por quanto tempo vocês vão continuar brigando? — disse Arthur, sem parar de andar. — Eu recomendo que os dois parem.
+
+Os dois se viraram para retrucar. Viram quem era. Viram a coruja da diretora no ombro dele. E se lembraram, aparentemente, do que tinha acontecido com o professor Geist uma hora antes.
+
+Ambos encontraram, de repente, motivos urgentes para estar em outro lugar.
+
+A porta da sala da diretora se abriu antes que Arthur batesse, e de dentro saiu Kathyln Glayder. Os olhos dela encontraram os dele por um segundo, firmes, e então ela passou sem dizer nada.
+
+*Agora fudeu,* pensou Arthur.
+
+Ele entrou.
+
+---
+
+### Uma Proposta Inesperada
+
+A sala de Cynthia Goodsky era clara, cheia de livros e plantas, com uma janela ampla que dava para o campus. A diretora estava sentada atrás da mesa, as mãos entrelaçadas, a expressão impossível de ler.
+
+— Me chamou, diretora Goodsky?
+
+*Merda,* pensou Arthur. *Ela deve estar puta também.*
+
+— Por favor, sente-se.
+
+Arthur se sentou. A coruja voou do ombro dele para um poleiro ao lado da janela.
+
+— Olha — começou ele —, sobre a minha luta com o professor Geist, eu passei um pouco do limite, mas eu só fiz isso porque el—
+
+— Não te chamei aqui para falar sobre o professor Geist — interrompeu C
+
+ynthia, com calma. — Mesmo que você tenha, casualmente, levado a sala inteira para outro lugar que literalmente estava em guerra.
+
+Arthur abriu a boca. Fechou. Abriu de novo.
+
+— Então...
+
+— Hmmm... — Cynthia o observou por cima das mãos entrelaçadas, como quem avalia uma peça rara antes de comprá-la.
+
+O silêncio se estendeu. A coruja piscou no poleiro. Sylvie, no ombro de Arthur, inclinou a cabeça.
+
+— ...??? — Arthur ergueu uma sobrancelha. — Então?
+
+— Gostaria de ser o professor interino da sua disciplina de Manipulação Prática de Mana?
+
+---
+
+### Trinta Segundos
+
+O silêncio que se seguiu durou trinta segundos inteiros.
+
+Trinta segundos em que Arthur Leywin — veterano de duas vidas, rei de outro mundo, membro da equipe Alfa da Baluarte, sobrevivente do treinamento do Doom Slayer, espadachim mascarado que subiu à classe S em dois anos — ficou completamente sem reação.
+
+Lá fora, um pássaro cantou. Em algum lugar do campus, alguém riu. A coruja ajeitou as penas.
+
+Então Arthur virou lentamente a cabeça e olhou por cima do próprio ombro.
+
+— Tem alguém atrás de mim?
+
+— Estou falando com você, querido — disse Cynthia, com a paciência de uma avó.
+
+Arthur voltou a encará-la, estreitando os olhos.
+
+— O que exatamente a Kathyln te disse para chegar nesse ponto?
+
+Um sorriso lento e perigoso se abriu no rosto da diretora.
+
+— Está chamando a princesa pelo primeiro nome agora, não é? — Ela apoiou o queixo na mão. — Vai ser um problema se você roubar o coração das duas princesas, Arthur. Não quero ver uma guerra civil causada por você.
+
+— Não vamos brincar com essas coisas... — Arthur passou a mão no rosto. — De qualquer forma, você estava brincando, né? Sou um estudante que nem terminou o primeiro dia de aula. E é possível ser estudante e professor ao mesmo tempo?
+
+---
+
+### As Regras da Diretora
+
+— Corrigindo — disse Cynthia, erguendo um dedo. — Você é um membro da Baluarte no primeiro dia de aula. Mas a verdade é bem simples. Se é permitido? É, contanto que eu diga. Já houve casos de veteranos muito qualificados ensinarem matérias básicas. Você não é tão especial. — Ela fez uma pausa. — Na verdade, é. Mas não é o primeiro a fazer isso.
+
+— E o Geist?
+
+O sorriso de Cynthia desapareceu, substituído por algo mais frio.
+
+— Acabamos de demitir o professor Geist da academia. Não fique surpreso. Comecei uma investigação assim que soube do ocorrido... e, com a ajuda da princesa Kathyln, Geist não teve como se defender. — Ela se recostou na cadeira. — Inclusive, eu nunca vi a princesa tão brava quanto estava hoje.
+
+Arthur pensou nos olhos firmes de Kathyln no corredor. Não era raiva dele. Era raiva *por* ele.
+
+— Ela trouxe testemunhos de metade da turma — continuou Cynthia. — E dos reclamos antigos que, curiosamente, nunca chegaram à minha mesa. Já estou investigando quem os segurava. Geist tinha amigos na administração.
+
+— É mesmo... — Arthur se acomodou na cadeira. — Bom, de qualquer forma, eu não entendo por que você está...
+
+— Abriu uma vaga, e eu quero que você a preencha. — Cynthia o olhou diretamente nos olhos. — Não tenho segundas intenções dessa vez, Arthur, então não precisa ficar desconfiado. Mas acredito que seja uma boa oportunidade de construir sua reputação sem precisar sair por aí derrotando meus professores. Você ficaria em evidência até certo ponto, mas vou estar atenta para te defender, se for necessário.
+
+— Vai ter pais reclamando — avisou Arthur. — Muitos. Um calouro dando aula para filhos de nobres? Vão chover cartas.
+
+— Podem reclamar o quanto quiserem. — Cynthia fez um gesto displicente com a mão. — A diretora sou eu. Além disso, é mais fácil do que simplesmente cancelar uma matéria no meio do semestre. E, sejamos honestos... — ela inclinou a cabeça — depois de hoje, quantos pais você acha que vão ter coragem de reclamar *pessoalmente* com o garoto que fechou as cortinas da realidade na frente dos filhos deles?
+
+Arthur não conseguiu segurar um meio sorriso.
+
+*Ela tem razão nisso.*
+
+Sylvie se esticou no ombro dele e a voz dela ecoou em sua mente, sonolenta e divertida:
+
+*"Papai vai ser professor. Posso ser a assistente?"*
+
+*"Você vai ser a mascote,"* respondeu Arthur mentalmente.
+
+*"Mascote é assistente com mais respeito."*
+
+---
+
+### A Condição
+
+Arthur ficou em silêncio por um momento, pensando. A matéria era prática. Ele podia ensinar o que realmente importava — não truques de exibição, mas como sobreviver, como controlar mana sob pressão, como não morrer na primeira dungeon. Podia fazer daqueles alunos algo melhor do que Geist jamais faria.
+
+E, se fosse honesto, depois do que eles viram nas trincheiras, alguém precisava ensinar a eles como lidar com aquilo.
+
+— Blz — disse, por fim. — Mas eu preciso de um favor.
+
+— Diga.
+
+— Coloca o Wade Wilson — ele fez uma careta —, ou melhor, o Deadpool, na minha turma. Com presença obrigatória. Prefiro ficar de olho nele.
+
+Cynthia arqueou as sobrancelhas.
+
+— O... senhor de vermelho que apareceu na sala do comitê disciplinar ontem sem ninguém perceber?
+
+— Esse mesmo.
+
+— Ele... não é aluno desta academia.
+
+— Ele também não era membro do comitê disciplinar e estava lá — disse Arthur, sério. — Diretora, confia em mim. Deadpool solto é encrenca. Deadpool solto *numa academia de magia cheia de adolescentes* é encrenca nível catástrofe continental. Se ele vai estar por aqui de qualquer jeito, e vai, eu prefiro que esteja sentado numa cadeira onde eu possa ver.
+
+Cynthia ficou em silêncio, avaliando. Então pegou uma pena e escreveu algo num pergaminho.
+
+— Matrícula especial, ouvinte obrigatório: Wade Wilson. — Ela soprou a tinta. — Feito.
+
+Em algum lugar do campus, muito longe dali, uma voz gritou "EU VOU PRA ESCOLA, MÃE!" e uma explosão de confete foi ouvida.
+
+Arthur fechou os olhos.
+
+— Ele já sabe.
+
+— Como ele—
+
+— Não pergunta. Sério. Tem coisas nesse mundo que são melhores ficarem sem resposta.
+
+Cynthia riu, baixinho, e estendeu a mão por cima da mesa.
+
+— Tenho certeza de que você fará um trabalho excelente, professor Leywin.
+
+Arthur olhou para a mão dela por um segundo. Então a apertou.
+
+— Só não me chama assim na frente do Elijah. Ele nunca mais vai me deixar em paz.
+
+---
+
+### Epílogo: Notícias Correm
+
+Naquela noite, no dormitório, Arthur abriu a porta do quarto e encontrou Elijah sentado na cama, de braços cruzados, com a expressão mais solene que já tinha usado na vida.
+
+— Por favor — disse Elijah —, sente-se, *professor*.
+
+Arthur fechou a porta. Contou até dez.
+
+— Quem te contou?
+
+— A academia inteira está falando. — Elijah ergueu um dedo. — Primeiro: você levou uma sala inteira para uma guerra de outro mundo. Segundo: você mandou duzentas e cinquenta mil tropas por portais. Terceiro: você derrubou um professor estágio prata. Quarto: o professor foi demitido. Quinto: *você é o novo professor*. — Ele respirou fundo. — Eu saí da sala por *quatro horas*, Arthur. Quatro horas.
+
+— Você mandou eu não matar ninguém. — Arthur se jogou na cadeira. — Eu não matei ninguém.
+
+— Você matou vinte e cinco nazistas!
+
+— Isso não conta. Era outro mundo. E eram nazistas.
+
+Elijah abriu a boca para protestar, pensou melhor, e fechou de novo.
+
+— ...É, nazista não conta mesmo.
+
+Do lado de fora da janela, uma voz conhecida cantarolou:
+
+— Amanhã eu tenho aula com o Arthuuuur! Vou levar maçã pro professor! E uma granada! Mas a granada é pra mim!
+
+Arthur encostou a testa na mesa.
+
+Sylvie, enrolada no travesseiro dele, falou em sua mente com a voz mais satisfeita do mundo:
+
+*"Vai ser um semestre longo, papai."*
+
+*"Nem me fala, Sylv. Nem me fala."*

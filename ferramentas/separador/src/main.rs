@@ -78,6 +78,7 @@ fn main() -> ExitCode {
     let resultado = match comando {
         "separar" => separar(&raiz).and_then(|_| verificar(&raiz)),
         "verificar" => verificar(&raiz),
+        "juntar" => juntar(&raiz).and_then(|_| verificar(&raiz)),
         "exportar-imagens" => {
             let destino = args
                 .get(3)
@@ -86,7 +87,7 @@ fn main() -> ExitCode {
             exportar_imagens(&raiz, &destino)
         }
         _ => {
-            eprintln!("uso: separador <separar|verificar|exportar-imagens> [raiz] [destino]");
+            eprintln!("uso: separador <separar|juntar|verificar|exportar-imagens> [raiz] [destino]");
             return ExitCode::from(2);
         }
     };
@@ -256,6 +257,46 @@ fn separar(raiz: &Path) -> Resultado<()> {
         sobre: "Gerado por ferramentas/separador. Juntar as partes na ordem reproduz o original (mesmo SHA-256). Confira com: separador verificar".into(),
         historias,
     };
+    let json = serde_json::to_string_pretty(&manifesto).map_err(|e| e.to_string())?;
+    fs::write(raiz.join("historias/manifesto.json"), json + "\n").map_err(|e| e.to_string())?;
+    Ok(())
+}
+
+/// O caminho inverso de `separar`: quando o texto novo é escrito direto nas partes,
+/// refaz cada original juntando as partes na ordem do manifesto e atualiza os SHA-256.
+/// Os nomes das partes não mudam. Arquivos .md fora do manifesto continuam sendo apontados
+/// pelo `verificar` (decida se viram parte nova no plano ou vão para uma subpasta).
+fn juntar(raiz: &Path) -> Resultado<()> {
+    let mut manifesto = ler_manifesto(raiz)?;
+    for h in &mut manifesto.historias {
+        let mut juntado = Vec::new();
+        for p in &mut h.partes {
+            let bytes = ler(&raiz.join(&h.pasta).join(&p.arquivo))?;
+            let novo = sha256(&bytes);
+            if novo != p.sha256 {
+                println!("[{}] {} mudou ({} -> {} bytes)", h.id, p.arquivo, p.bytes, bytes.len());
+                p.sha256 = novo;
+                p.bytes = bytes.len() as u64;
+            }
+            juntado.extend_from_slice(&bytes);
+        }
+        // Recalcula linha inicial e número de linhas de cada parte.
+        let mut linha = 1;
+        for p in &mut h.partes {
+            let bytes = ler(&raiz.join(&h.pasta).join(&p.arquivo))?;
+            p.linha_inicial = linha;
+            p.linhas = inicios_de_linha(&bytes).len();
+            linha += bytes.iter().filter(|b| **b == b'\n').count();
+        }
+        let atual = fs::read(raiz.join(&h.original)).unwrap_or_default();
+        if atual != juntado {
+            fs::write(raiz.join(&h.original), &juntado).map_err(|e| e.to_string())?;
+            println!("[{}] original refeito: {} -> {} bytes", h.id, atual.len(), juntado.len());
+        }
+        h.bytes = juntado.len() as u64;
+        h.linhas = inicios_de_linha(&juntado).len();
+        h.sha256 = sha256(&juntado);
+    }
     let json = serde_json::to_string_pretty(&manifesto).map_err(|e| e.to_string())?;
     fs::write(raiz.join("historias/manifesto.json"), json + "\n").map_err(|e| e.to_string())?;
     Ok(())
