@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { contarPalavras, dividirCapitulos, ehCapitulo, ehExtra, limparTitulos, normalizar, separarTitulo, tirarTitulosDoTopo, trechos, trocarImagens } from '../src/texto.ts';
+import { ELENCO, personagemNoInicio, slugDe } from '../src/personagens.ts';
 
 const historias = join(import.meta.dirname, '../../historias');
 
@@ -15,6 +16,9 @@ test('reconhece títulos de capítulo', () => {
   assert.ok(ehCapitulo('## **Cap 1  Círculo de Fogo**'));
   assert.ok(ehCapitulo('# **Capítulo 3: O Fantasma no Fluxo**'));
   assert.ok(!ehCapitulo('# Capacete de combate'));
+  assert.ok(!ehCapitulo('# **Capitão do STARS (1996–1998)**'));
+  assert.ok(!ehCapitulo('## Capital de Leonida'));
+  assert.ok(ehCapitulo('# CAPÍTULO 7'));
   assert.ok(!ehCapitulo('Capítulo 1 sem cerquilha'));
 });
 
@@ -64,4 +68,26 @@ test('trechos acha termo sem acento e sem caixa', () => {
   const r = trechos('O Marechal Stacker Pentecost liderava a defesa.', 'pentecóst');
   assert.equal(r.length, 1);
   assert.match(r[0].trecho, /Pentecost/);
+});
+
+test('títulos vazios somem e "# ---" vira separador', () => {
+  assert.equal(limparTitulos('# **A**\n# \n## ** **\n# ---\ntexto'), '# A\n\n\n---\ntexto');
+});
+
+test('acha o personagem que abre um título ou item das Equipes', () => {
+  const todos = ELENCO.flatMap((e) => e.personagens);
+  const nome = (t: string) => personagemNoInicio(t, todos)?.nome ?? null;
+  assert.equal(nome('Doom Slayer: O comandante de campo e força imparável.'), 'Doom Slayer');
+  assert.equal(nome('Saber (Artoria Pendragon): Portadora da Excalibur.'), 'Saber');
+  assert.equal(nome('Sargento Primeira Classe Shino Kuribayashi, Sexo: Feminino'), 'Shino Kuribayashi');
+  assert.equal(nome('Primeiro Tenente Yōji Itami, Sexo: Masculino'), 'Yōji Itami');
+  assert.equal(nome('Capitão John Price: Liderança tática veterana.'), 'John Price');
+  assert.equal(nome('Yue'), 'Yue');
+  assert.equal(nome('Yuenglish'), null);
+  assert.equal(nome('Capitão do STARS (1996–1998)'), null);
+  assert.equal(slugDe('Leonhard "Leo" Saijou'), 'leonhard-leo-saijou');
+  assert.equal(slugDe('Yōji Itami'), 'yoji-itami');
+  assert.equal(slugDe('Vorn II (Leon)'), 'vorn-ii');
+  const slugs = todos.map((p) => slugDe(p.nome));
+  assert.equal(new Set(slugs).size, slugs.length, 'cada personagem tem um slug único');
 });

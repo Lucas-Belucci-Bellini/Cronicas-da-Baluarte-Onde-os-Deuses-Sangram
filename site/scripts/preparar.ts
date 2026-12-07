@@ -6,7 +6,7 @@
 // Estatísticas (C++/Assembly) e imagens (Rust) também são geradas pelo ../build.sh.
 
 import { createHash } from 'node:crypto';
-import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import wabt from 'wabt';
@@ -114,6 +114,27 @@ for (const h of manifesto.historias) {
   }
   writeFileSync(join(destino, 'imagens.json'), JSON.stringify(mapa, null, 2));
   console.log(`[${h.id}] ${Object.keys(mapa).length} imagens exportadas (TypeScript)`);
+}
+
+// Fotos dos personagens das Equipes: arquivos em public/personagens/<slug>.<ext> e links
+// em public/personagens/fotos.json. O site lê o resultado em dados/fotos-personagens.json.
+{
+  const pasta = join(publico, 'personagens');
+  const fotos: Record<string, string> = {};
+  if (existsSync(pasta)) {
+    for (const arq of readdirSync(pasta)) {
+      const m = arq.match(/^([a-z0-9-]+)\.(webp|jpe?g|png|avif|gif)$/i);
+      if (m) fotos[m[1]] = `personagens/${arq}`;
+    }
+    const links = join(pasta, 'fotos.json');
+    if (existsSync(links)) {
+      for (const [slug, url] of Object.entries(JSON.parse(readFileSync(links, 'utf8')) as Record<string, string>)) {
+        if (!slug.startsWith('_') && typeof url === 'string' && /^https:\/\//.test(url)) fotos[slug] ??= url;
+      }
+    }
+  }
+  writeFileSync(join(publico, 'dados/fotos-personagens.json'), JSON.stringify(fotos, null, 2));
+  console.log(`${Object.keys(fotos).length} fotos de personagens`);
 }
 
 const w = await wabt();

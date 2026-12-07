@@ -1,0 +1,4 @@
+{
+  "_como_usar": "Cole aqui o link (https://...) de uma imagem para cada personagem, usando o slug do nome. Ex.: \"doom-slayer\": \"https://exemplo.com/doom.jpg\". Ou salve o arquivo nesta pasta como doom-slayer.jpg/.png/.webp — arquivo na pasta tem prioridade sobre link.",
+  "_exemplo-doom-slayer": "https://exemplo.com/doom-slayer.jpg"
+}

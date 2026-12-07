@@ -346,7 +346,16 @@ Um leitor no navegador para as histórias, feito para ler capítulos longos com 
 - **Páginas das histórias** com capas geradas, números e capítulos agrupados por arco; anotações de continuidade ficam escondidas até pedir.
 - **Busca** em todas as histórias, sem acento; o resultado abre o capítulo já no trecho marcado.
 
-### 📱 App para celular
+### 🧑‍🤝‍🧑 Fotos dos personagens (Equipes da Baluarte)
+
+A página das Equipes mostra o elenco de cada equipe (124 personagens, lista em
+`site/src/personagens.ts`) e o leitor põe a foto ao lado do nome quando o personagem aparece.
+Sem foto, aparecem as iniciais. Para pôr a foto, salve a imagem em `site/public/personagens/`
+com o nome do personagem em minúsculas e sem acento (`doom-slayer.jpg`, `saber.png`,
+`yoji-itami.webp`) ou cole um link em `site/public/personagens/fotos.json`. Detalhes no
+`LEIA-ME.md` daquela pasta.
+
+## 📱 App para celular
 
 O site publicado na Vercel (https://site-woad-five-52.vercel.app) é também um **app instalável** (PWA):
 

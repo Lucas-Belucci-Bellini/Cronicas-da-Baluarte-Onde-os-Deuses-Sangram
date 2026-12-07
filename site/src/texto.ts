@@ -36,7 +36,8 @@ export function tituloLimpo(linha: string): string {
 export function ehCapitulo(linha: string): boolean {
   if (!linha.startsWith('#')) return false;
   const resto = linha.replace(/^[#\s*]+/, '');
-  return /^(Cap|CAP)([\s.\dÍíIi]|$)/.test(resto);
+  // "Cap 1", "Cap. 2", "Capítulo 3", "CAPÍTULO 4" — mas não "Capitão", "Capital"...
+  return /^cap(?:[íi]tulo)?(?=[\s.:\d]|$)/i.test(resto);
 }
 
 /**
@@ -75,9 +76,12 @@ export function dividirCapitulos(markdown: string, tituloPadrao: string): Capitu
  * dentro ("** O Gênesis**") e que o Markdown não entende. O arquivo não é alterado.
  */
 export function limparTitulos(markdown: string): string {
-  return markdown.replace(/^(#{1,6}[ \t]+)(.*)$/gm, (_l, marca: string, resto: string) =>
-    marca + resto.replace(/\*\*/g, '').trim(),
-  );
+  return markdown
+    // "# ---" (separador escrito como título) vira separador de cena de verdade.
+    .replace(/^#{1,6}[ \t]*(?:\*\*)?[ \t]*-{3,}[ \t]*(?:\*\*)?[ \t]*$/gm, '---')
+    // Títulos vazios ("# ", "# ** **") só abriam buracos no texto.
+    .replace(/^#{1,6}[ \t]*(?:\*\*[ \t]*)*$/gm, '')
+    .replace(/^(#{1,6}[ \t]+)(.*)$/gm, (_l, marca: string, resto: string) => marca + resto.replace(/\*\*/g, '').trim());
 }
 
 /** Troca `![][image1]` (imagem por referência do Google Docs) pelo arquivo exportado. */

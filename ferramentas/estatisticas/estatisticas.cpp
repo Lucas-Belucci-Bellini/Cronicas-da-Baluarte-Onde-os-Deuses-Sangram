@@ -5,6 +5,7 @@
 //
 // uso: estatisticas <pasta-historias> <saida.json>
 
+#include <cctype>
 #include <algorithm>
 #include <cstdint>
 #include <cstdio>
@@ -42,16 +43,29 @@ std::string ler_arquivo(const fs::path& caminho) {
     return ss.str();
 }
 
-// Um título é capítulo quando, depois de '#', espaços e '*', vem "Cap" e então
-// espaço, ponto, dígito ou o "í" de "Capítulo".
+// Um título é capítulo quando, depois de '#', espaços e '*', vem "Cap" ou "Capítulo"
+// (sem distinguir maiúsculas) e então espaço, ponto, dois-pontos, dígito ou o fim.
+// "Capitão" e "Capital" não contam. Mesma regra de site/src/texto.ts (ehCapitulo).
 bool titulo_de_capitulo(const std::string& linha) {
     std::size_t i = 0;
     while (i < linha.size() && (linha[i] == '#' || linha[i] == ' ' || linha[i] == '*')) ++i;
-    if (linha.compare(i, 3, "Cap") != 0 && linha.compare(i, 3, "CAP") != 0) return false;
-    i += 3;
-    if (i >= linha.size()) return false;
-    const unsigned char c = static_cast<unsigned char>(linha[i]);
-    return c == ' ' || c == '.' || (c >= '0' && c <= '9') || c == 0xC3 || c == 'i' || c == 'I';
+    auto igual = [&](const char* palavra) {
+        std::size_t j = i;
+        for (const char* k = palavra; *k; ++k, ++j) {
+            if (j >= linha.size() || std::tolower(static_cast<unsigned char>(linha[j])) != *k) return std::size_t{0};
+        }
+        return j;
+    };
+    auto fecha = [&](std::size_t j) {
+        if (j >= linha.size()) return true;
+        const char c = linha[j];
+        return c == ' ' || c == '\t' || c == '.' || c == ':' || (c >= '0' && c <= '9');
+    };
+    if (std::size_t j = igual("cap\xc3\xadtulo"); j && fecha(j)) return true;  // "capítulo" (UTF-8)
+    if (std::size_t j = igual("capitulo"); j && fecha(j)) return true;
+    if (std::size_t j = igual("cap\xc3\x8dtulo"); j && fecha(j)) return true;  // "CAPÍTULO"
+    const std::size_t j = igual("cap");
+    return j && fecha(j);
 }
 
 Contagem analisar(const std::string& texto) {

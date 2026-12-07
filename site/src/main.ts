@@ -9,6 +9,7 @@ import {
   trechos,
   trocarImagens,
 } from './texto.ts';
+import { ELENCO, corDe, iniciais, personagemNoInicio, slugDe, type Personagem } from './personagens.ts';
 import './estilo.css';
 
 // ============================================================ dados do build
@@ -69,6 +70,7 @@ interface Meta {
   cor: string;
   sigla: string;
   grupo: string; // como chamar as partes ("Arco", "Equipe"...)
+  agrupar: boolean; // índice dividido por partes (arcos) ou lista corrida de capítulos
 }
 const META: Record<string, Meta> = {
   'cronicas-da-baluarte': {
@@ -78,6 +80,7 @@ const META: Record<string, Meta> = {
     cor: '#d6a24a',
     sigla: 'CB',
     grupo: 'Arco',
+    agrupar: true,
   },
   'gta-a-caveira-em-los-santos': {
     curto: 'A Caveira em Los Santos',
@@ -86,6 +89,7 @@ const META: Record<string, Meta> = {
     cor: '#e0584b',
     sigla: '141',
     grupo: 'Parte',
+    agrupar: false,
   },
   'equipes-da-baluarte': {
     curto: 'Equipes da Baluarte',
@@ -94,6 +98,7 @@ const META: Record<string, Meta> = {
     cor: '#6aa5d8',
     sigla: 'EQ',
     grupo: 'Equipe',
+    agrupar: false,
   },
   roteiro: {
     curto: 'Roteiro',
@@ -102,10 +107,13 @@ const META: Record<string, Meta> = {
     cor: '#a3a9b4',
     sigla: 'RT',
     grupo: 'Parte',
+    agrupar: false,
   },
 };
+/** Só as Crônicas são divididas em arcos; as outras são uma história corrida. */
+const agrupa = (h: HistoriaC) => meta(h).agrupar && h.partes.length > 1;
 const meta = (h: HistoriaC): Meta =>
-  META[h.id] ?? { curto: h.titulo, subtitulo: '', desc: '', cor: '#d6a24a', sigla: h.titulo.slice(0, 2).toUpperCase(), grupo: 'Parte' };
+  META[h.id] ?? { curto: h.titulo, subtitulo: '', desc: '', cor: '#d6a24a', sigla: h.titulo.slice(0, 2).toUpperCase(), grupo: 'Parte', agrupar: true };
 
 // ============================================================ estado e preferências
 
@@ -485,15 +493,15 @@ function paginaHistoria(id: string) {
     leitura.find((c) => estadoCap(c) !== 'lido') ||
     leitura[0];
 
-  // Agrupa por parte quando as partes têm vários capítulos (os arcos das Crônicas).
-  const agrupar = h.partes.some((p) => p.capitulos.length > 1) && h.partes.length > 1;
+  // Crônicas: por arco. GTA, Equipes e Roteiro: uma lista só, numerada em sequência.
+  const agrupar = agrupa(h);
   const visiveis = capsLeitura(h);
-  const linha = (c: Cap) => {
+  const linha = (c: Cap, i: number) => {
     const e = estadoCap(c);
     const t = tituloCap(c);
     return `<li class="cap cap-${e} ${c.info.x ? 'cap-extra' : ''}" data-busca="${esc(normalizar(c.info.t))}">
       <a href="${linkCap(c)}">
-        <span class="cap-num">${t.numero ?? '·'}</span>
+        <span class="cap-num">${t.numero ?? i + 1}</span>
         <span class="cap-nome">${esc(t.nome)}</span>
         <span class="cap-min">${minutos(c.info.p)} min</span>
         <span class="cap-estado" aria-label="${e === 'lido' ? 'lido' : e === 'lendo' ? 'em andamento' : 'não lido'}">${e === 'lido' ? icone('check') : ''}</span>
@@ -553,6 +561,7 @@ function paginaHistoria(id: string) {
         ${lista}
         <p class="vazio" hidden>Nenhum capítulo com esse título.</p>
       </section>
+      ${h.id === EQUIPES ? galeriaElenco(h) : ''}
     </div>`,
   );
 
@@ -602,7 +611,7 @@ const tituloCap = (c: Cap) => {
 function rotuloCap(c: Cap) {
   const t = tituloCap(c);
   const grupo = meta(c.hist).grupo;
-  const parte = c.parte.capitulos.length > 1 && c.hist.partes.length > 1 ? `${grupo} ${c.iParte + 1}: ${c.parte.titulo}` : '';
+  const parte = agrupa(c.hist) && c.parte.capitulos.length > 1 ? `${grupo} ${c.iParte + 1}: ${c.parte.titulo}` : '';
   return [parte, t.numero ? `Capítulo ${t.numero}` : ''].filter(Boolean).join(' · ') || meta(c.hist).curto;
 }
 
@@ -639,7 +648,7 @@ async function paginaLeitura(id: string, arquivo: string, iCap: number, busca: s
   const t = tituloCap(cap);
   const posicao = idx >= 0 ? `${idx + 1} de ${lista.length}` : '';
   const grupoSeguinte =
-    seguinte && seguinte.iParte !== cap.iParte && seguinte.parte.capitulos.length > 1 ? ` · ${esc(m.grupo)} ${seguinte.iParte + 1}` : '';
+    agrupa(h) && seguinte && seguinte.iParte !== cap.iParte && seguinte.parte.capitulos.length > 1 ? ` · ${esc(m.grupo)} ${seguinte.iParte + 1}` : '';
 
   app.innerHTML = `
     <a class="pular" href="#texto">Pular para o texto</a>
@@ -693,10 +702,10 @@ async function paginaLeitura(id: string, arquivo: string, iCap: number, busca: s
           .map((c, i) => {
             const e = estadoCap(c);
             const tt = tituloCap(c);
-            const novoGrupo = c.parte.capitulos.length > 1 && h.partes.length > 1 && (i === 0 || lista[i - 1].iParte !== c.iParte);
+            const novoGrupo = agrupa(h) && c.parte.capitulos.length > 1 && (i === 0 || lista[i - 1].iParte !== c.iParte);
             return `${novoGrupo ? `<li class="caps-grupo">${esc(m.grupo)} ${c.iParte + 1} · ${esc(c.parte.titulo)}</li>` : ''}
               <li class="cap cap-${e}" data-busca="${esc(normalizar(c.info.t))}"><a href="${linkCap(c)}" ${c === cap ? 'aria-current="page"' : ''}>
-                <span class="cap-num">${tt.numero ?? '·'}</span><span class="cap-nome">${esc(tt.nome)}</span>
+                <span class="cap-num">${tt.numero ?? i + 1}</span><span class="cap-nome">${esc(tt.nome)}</span>
                 <span class="cap-estado">${e === 'lido' ? icone('check') : ''}</span></a></li>`;
           })
           .join('')}
@@ -730,6 +739,7 @@ async function paginaLeitura(id: string, arquivo: string, iCap: number, busca: s
     </aside>`;
 
   marcarFalas();
+  if (id === EQUIPES) enfeitarElenco(cap);
   if (busca) destacarBusca(busca);
   ligarLeitor(cap, anterior, seguinte, busca);
 
@@ -1145,9 +1155,80 @@ async function rotear() {
   document.querySelector<HTMLElement>('#conteudo, #texto')?.focus({ preventScroll: true });
 }
 
+// ============================================================ elenco (Equipes da Baluarte)
+
+let fotos: Record<string, string> = {};
+const EQUIPES = 'equipes-da-baluarte';
+
+function avatar(pe: Personagem, tam: 'p' | 'm' | 'g' = 'm') {
+  const slug = slugDe(pe.nome);
+  const foto = fotos[slug];
+  const src = foto ? (/^https:/.test(foto) ? foto : `${BASE}${foto}`) : '';
+  return `<span class="avatar avatar-${tam}" style="--fundo:${corDe(pe.nome)}" title="${esc(pe.nome)} · foto: ${slug}">${
+    src ? `<img src="${esc(src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''
+  }<span aria-hidden="true">${esc(iniciais(pe.nome))}</span></span>`;
+}
+
+function cartaoPersonagem(pe: Personagem, href?: string) {
+  const dentro = `${avatar(pe, 'g')}<span class="pers-texto"><strong>${esc(pe.nome)}</strong><span class="pers-origem">${esc(pe.origem)}</span>${
+    pe.papel ? `<span class="pers-papel">${esc(pe.papel)}</span>` : ''
+  }</span>`;
+  return href ? `<a class="pers" href="${href}">${dentro}</a>` : `<div class="pers">${dentro}</div>`;
+}
+
+/** Galeria da página das Equipes: todos os personagens, por equipe. */
+function galeriaElenco(h: HistoriaC) {
+  const total = ELENCO.reduce((s, e) => s + e.personagens.length, 0);
+  const blocos = ELENCO.map((e) => {
+    const c = capsDe(h).find((x) => x.parte.arquivo === e.arquivo);
+    if (!c) return '';
+    return `<section class="elenco-equipe">
+      <h3><a href="${linkCap(c)}">${esc(c.parte.titulo)}</a> <span>${e.personagens.length}</span></h3>
+      <div class="elenco-grade">${e.personagens.map((pe) => cartaoPersonagem(pe, linkCap(c))).join('')}</div>
+    </section>`;
+  }).join('');
+  return `<section class="elenco" aria-labelledby="t-elenco">
+    <div class="indice-topo"><h2 id="t-elenco" class="titulo-secao">Personagens</h2><span class="elenco-total">${total} nas equipes</span></div>
+    ${blocos}
+    <p class="dica">Para trocar as iniciais por fotos, salve as imagens em <code>site/public/personagens/</code> (veja o LEIA-ME de lá).</p>
+  </section>`;
+}
+
+/**
+ * No leitor das Equipes: faixa com o elenco da equipe no topo, e foto ao lado do nome
+ * sempre que um personagem é apresentado (título, item de lista, parágrafo ou tabela).
+ */
+function enfeitarElenco(cap: Cap) {
+  const equipe = ELENCO.find((e) => e.arquivo === cap.parte.arquivo);
+  if (!equipe) return;
+  const corpo = app.querySelector<HTMLElement>('.corpo')!;
+  const vistos = new Set<string>();
+  corpo.querySelectorAll<HTMLElement>('h1, h2, h3, h4, h5, h6, li, p, td:first-child').forEach((el) => {
+    if (el.closest('.pers-linha') || (el.tagName === 'P' && el.closest('li'))) return;
+    const pe = personagemNoInicio(el.textContent ?? '', equipe.personagens);
+    if (!pe || vistos.has(pe.nome)) return;
+    vistos.add(pe.nome);
+    el.classList.add('pers-linha', /^H\d$/.test(el.tagName) ? 'pers-titulo' : 'pers-item');
+    el.insertAdjacentHTML('afterbegin', avatar(pe, /^H\d$/.test(el.tagName) ? 'm' : 'p'));
+  });
+  corpo.insertAdjacentHTML(
+    'afterbegin',
+    `<aside class="elenco-faixa" aria-label="Personagens desta equipe">
+      <span class="elenco-rotulo">Personagens</span>
+      <div class="elenco-grade compacta">${equipe.personagens.map((pe) => cartaoPersonagem(pe)).join('')}</div>
+    </aside>`,
+  );
+}
+
 async function iniciar() {
   aplicarPrefs();
   catalogo = await (await fetch(`${BASE}dados/catalogo.json`)).json();
+  try {
+    const r = await fetch(`${BASE}dados/fotos-personagens.json`);
+    if (r.ok && r.headers.get('content-type')?.includes('json')) fotos = await r.json();
+  } catch {
+    fotos = {};
+  }
   try {
     const r = await fetch(`${BASE}dados/estatisticas.json`);
     if (r.ok && r.headers.get('content-type')?.includes('json')) estatisticas = await r.json();
@@ -1160,6 +1241,10 @@ async function iniciar() {
     const c = capPorChave(antigo.historia, `${antigo.arquivo}#${antigo.capitulo}`);
     if (c) ultimo = { historia: c.hist.id, chave: c.chave, arquivo: c.parte.arquivo, capitulo: c.iCap, fracao: 0, quando: Date.now() };
   }
+  // Foto que não carrega (link quebrado): fica o avatar de iniciais.
+  addEventListener('error', (e) => {
+    if (e.target instanceof HTMLImageElement && e.target.closest('.avatar')) e.target.remove();
+  }, true);
   registrarApp();
   await avisoDeConteudo();
   avisarNovidades();
