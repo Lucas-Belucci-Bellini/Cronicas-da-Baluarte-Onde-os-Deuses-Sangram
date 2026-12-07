@@ -11,6 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import wabt from 'wabt';
 import { contarPalavras, dividirCapitulos, ehExtra, separarTitulo } from '../src/texto.ts';
+import { extrairArsenal } from '../src/arsenal.ts';
 
 interface Parte {
   ordem: number;
@@ -135,6 +136,14 @@ for (const h of manifesto.historias) {
   }
   writeFileSync(join(publico, 'dados/fotos-personagens.json'), JSON.stringify(fotos, null, 2));
   console.log(`${Object.keys(fotos).length} fotos de personagens`);
+}
+
+// Arsenal da Baluarte (página #/arsenal): itens tirados do texto da nave das Equipes.
+{
+  const nave = join(raiz, 'historias/equipes-da-baluarte/01-nave-de-transporte.md');
+  const secoes = existsSync(nave) ? extrairArsenal(readFileSync(nave, 'utf8')) : [];
+  writeFileSync(join(publico, 'dados/arsenal.json'), JSON.stringify({ fonte: 'equipes-da-baluarte/01-nave-de-transporte.md', secoes }));
+  console.log(`${secoes.reduce((n, x) => n + x.grupos.reduce((m, g) => m + g.itens.length, 0), 0)} itens no arsenal`);
 }
 
 const w = await wabt();

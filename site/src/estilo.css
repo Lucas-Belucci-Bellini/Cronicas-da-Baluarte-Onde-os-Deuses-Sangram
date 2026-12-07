@@ -669,3 +669,89 @@ a.pers:hover { border-color: var(--linha-forte); transform: translateY(-1px); }
   .elenco-grade.compacta .pers { gap: 0.5rem; }
   .elenco-grade.compacta .pers-texto strong { font-size: 0.82rem; }
 }
+
+/* ============================================================ arsenal */
+.arsenal { --cor: #6aa5d8; }
+.arsenal-topo { padding-block: 1.5rem 1rem; max-width: 52rem; }
+.arsenal-topo h1 { margin: 0.6rem 0 0.5rem; font: 700 clamp(2rem, 1.4rem + 2.6vw, 3.1rem)/1.05 Fraunces, Georgia, serif; color: var(--texto-forte); }
+.arsenal-topo > p { color: var(--texto-fraco); font-size: 1.05rem; line-height: 1.6; }
+.arsenal-ferramentas {
+  position: sticky;
+  top: 64px;
+  z-index: 5;
+  display: grid;
+  gap: 0.7rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0.75rem 0;
+  background: color-mix(in srgb, var(--fundo) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--linha);
+}
+.arsenal-ferramentas .filtro { max-width: 28rem; }
+.fichas { display: flex; gap: 0.4rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.fichas::-webkit-scrollbar { display: none; }
+.ficha-filtro {
+  flex: none;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--linha-forte);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--texto-fraco);
+  font: 500 0.82rem/1.2 Inter, system-ui, sans-serif;
+  cursor: pointer;
+}
+.ficha-filtro:hover { color: var(--texto-forte); }
+.ficha-filtro[aria-pressed='true'] { background: var(--destaque); border-color: var(--destaque); color: var(--destaque-texto); }
+.arsenal-secao { margin-bottom: 2.75rem; scroll-margin-top: 10rem; }
+.arsenal-secao h2 {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  margin: 0 0 1rem;
+  font: 600 clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem)/1.2 Fraunces, Georgia, serif;
+  color: var(--texto-forte);
+}
+.arsenal-secao h2 span { color: var(--destaque); font: 600 0.85rem/1 Inter, system-ui, sans-serif; letter-spacing: 0.1em; }
+.arsenal-grupo { margin-bottom: 1.25rem; }
+.arsenal-grupo h3 {
+  margin: 0 0 0.6rem;
+  color: var(--texto-fraco);
+  font: 600 0.75rem/1.3 Inter, system-ui, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.itens { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.6rem; }
+.item {
+  display: grid;
+  align-content: start;
+  gap: 0.4rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--linha);
+  border-top: 2px solid color-mix(in srgb, var(--cor) 60%, var(--linha));
+  border-radius: 14px;
+  background: var(--painel);
+}
+.item header { display: flex; justify-content: space-between; align-items: start; gap: 0.6rem; }
+.item h4 { margin: 0; color: var(--texto-forte); font: 600 1rem/1.3 Inter, system-ui, sans-serif; }
+.item-qtd {
+  flex: none;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--destaque) 16%, transparent);
+  color: var(--destaque);
+  font: 700 0.75rem/1.4 Inter, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.item p { margin: 0; color: var(--texto); font: 400 0.88rem/1.5 Inter, system-ui, sans-serif; }
+.item details summary { cursor: pointer; color: var(--texto-fraco); font: 500 0.8rem/1.4 Inter, system-ui, sans-serif; }
+.item dl { margin: 0.5rem 0 0; display: grid; gap: 0.35rem; }
+.item dt { color: var(--destaque); font: 600 0.7rem/1.3 Inter, system-ui, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; }
+.item dd { margin: 0; color: var(--texto); font: 400 0.84rem/1.45 Inter, system-ui, sans-serif; }
+.galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 11rem), 1fr)); gap: 0.6rem; }
+.galeria a { display: block; aspect-ratio: 1; border-radius: 12px; overflow: hidden; border: 1px solid var(--linha); background: var(--painel); }
+.galeria img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.2s; }
+.galeria a:hover img { transform: scale(1.04); }
+@media (max-width: 600px) {
+  .arsenal-ferramentas { top: 56px; }
+  .nav-principal a[href='#/arsenal'] span { display: none; }
+}

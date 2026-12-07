@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { contarPalavras, dividirCapitulos, ehCapitulo, ehExtra, limparTitulos, normalizar, separarTitulo, tirarTitulosDoTopo, trechos, trocarImagens } from '../src/texto.ts';
+import { extrairArsenal } from '../src/arsenal.ts';
 import { ELENCO, personagemNoInicio, slugDe } from '../src/personagens.ts';
 
 const historias = join(import.meta.dirname, '../../historias');
@@ -90,4 +91,25 @@ test('acha o personagem que abre um título ou item das Equipes', () => {
   assert.equal(slugDe('Vorn II (Leon)'), 'vorn-ii');
   const slugs = todos.map((p) => slugDe(p.nome));
   assert.equal(new Set(slugs).size, slugs.length, 'cada personagem tem um slug único');
+});
+
+test('arsenal: tira os itens do texto da nave', () => {
+  const md = [
+    '# **3\\. Divisão de Colossos**',
+    '## **3.1 Hangar**',
+    '* **Gipsy Danger: Reator Argent.**  ',
+    '* **50 Classe Warhound: reconhecimento.**',
+    '## **9.1 Transporte Tático (UH-60 Black Hawk)**',
+    '# **9\\. Asas Rotativas**',
+    '## **9.1 Transporte Tático (UH-60 Black Hawk)**',
+    '* **Quantidade: 400 unidades.**',
+    '* **Função: MedEvac.**',
+  ].join('\n');
+  const s = extrairArsenal(md);
+  assert.deepEqual(s.map((x) => x.numero), [3, 9]);
+  assert.deepEqual(s[0].grupos[0].itens.map((i) => [i.nome, i.qtd]), [['Gipsy Danger', null], ['Classe Warhound', '50']]);
+  assert.deepEqual(s[1].grupos[0].itens.map((i) => [i.nome, i.qtd, i.desc]), [['UH-60 Black Hawk', '400', 'MedEvac.']]);
+  const real = extrairArsenal(readFileSync(join(import.meta.dirname, '../../historias/equipes-da-baluarte/01-nave-de-transporte.md'), 'utf8'));
+  const nomes = real.flatMap((x) => x.grupos.flatMap((g) => g.itens.map((i) => i.nome)));
+  for (const n of ['DEUS IRAE (160 metros)', 'D77-TC Pelicans', 'M808 Scorpion', 'BT-7274', 'Godzilla']) assert.ok(nomes.includes(n), n);
 });

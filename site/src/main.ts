@@ -219,6 +219,7 @@ const ICONES = {
   fechar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   escudo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>',
+  arsenal: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M4 20l3.5-3.5M12 6l6 6"/></svg>',
   celular: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>',
   baixar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>',
 };
@@ -388,7 +389,7 @@ function capa(h: HistoriaC, tamanho: 'p' | 'g' = 'p') {
 
 // ============================================================ moldura geral
 
-function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade' | 'app' | '' = '') {
+function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade' | 'app' | 'arsenal' | '' = '') {
   document.body.classList.remove('modo-leitura');
   app.innerHTML = `
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -397,6 +398,7 @@ function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade'
       <nav class="nav-principal" aria-label="Principal">
         <a href="#/" ${ativo === 'biblioteca' ? 'aria-current="page"' : ''}>Biblioteca</a>
         <a href="#/busca" ${ativo === 'busca' ? 'aria-current="page"' : ''}>${icone('busca')}<span>Buscar</span></a>
+        <a href="#/arsenal" ${ativo === 'arsenal' ? 'aria-current="page"' : ''}>${icone('arsenal')}<span>Arsenal</span></a>
         <a href="#/app" ${ativo === 'app' ? 'aria-current="page"' : ''} class="${modoApp() ? 'so-leitor' : ''}">${icone('celular')}<span>App</span></a>
       </nav>
       <button type="button" class="botao-icone" data-acao="tema" aria-label="Trocar tema">${rotuloTema()}</button>
@@ -548,6 +550,7 @@ function paginaHistoria(id: string) {
           <div class="acoes">
             ${proximo ? `<a class="botao principal" href="${linkCap(proximo)}">${pr.feitos || ultimo?.historia === id ? 'Continuar' : 'Começar a ler'} ${icone('avancar')}</a>` : ''}
             <a class="botao" href="#/busca?h=${h.id}">${icone('busca')} Buscar nesta história</a>
+            ${h.id === EQUIPES ? `<a class="botao" href="#/arsenal">${icone('arsenal')} Arsenal da Baluarte</a>` : ''}
             ${'caches' in window ? `<button type="button" class="botao" data-offline>${icone('baixar')} Baixar para ler offline</button>` : ''}
           </div>
         </div>
@@ -1145,6 +1148,9 @@ async function rotear() {
       case 'app':
         paginaApp();
         break;
+      case 'arsenal':
+        await paginaArsenal(params.get('s') ?? '');
+        break;
       default:
         paginaNaoAchada();
     }
@@ -1218,6 +1224,133 @@ function enfeitarElenco(cap: Cap) {
       <div class="elenco-grade compacta">${equipe.personagens.map((pe) => cartaoPersonagem(pe)).join('')}</div>
     </aside>`,
   );
+}
+
+// ============================================================ arsenal da Baluarte
+
+interface ArsenalItem { nome: string; qtd: string | null; desc: string; detalhes: [string, string][] }
+interface ArsenalSecao { numero: number; titulo: string; grupos: { titulo: string; itens: ArsenalItem[] }[] }
+
+/** "Divisão de Blindados Pesados (Main Battle Tanks)" -> "Blindados Pesados". */
+const nomeCurtoSecao = (t: string) =>
+  t.replace(/\s*\(.*?\)\s*/g, ' ').replace(/^(Divis[aã]o|Divis[oõ]es|Setor|N[uú]cleo|Frota|Sistemas) (de |do |da |dos |das )?/i, '').split(':')[0].trim();
+
+let arsenal: ArsenalSecao[] | null = null;
+
+async function paginaArsenal(filtroSecao: string) {
+  if (!arsenal) {
+    const r = await fetch(`${BASE}dados/arsenal.json`);
+    arsenal = r.ok ? ((await r.json()) as { secoes: ArsenalSecao[] }).secoes : [];
+  }
+  const secoes = arsenal;
+  const total = secoes.reduce((n, x) => n + x.grupos.reduce((m, g) => m + g.itens.length, 0), 0);
+  const unidades = secoes
+    .flatMap((x) => x.grupos.flatMap((g) => g.itens))
+    .reduce((n, i) => n + (i.qtd ? Number(i.qtd.replace(/\./g, '')) : 0), 0);
+  const equipes = historia(EQUIPES);
+  const nave = equipes && capsDe(equipes).find((c) => c.parte.arquivo === '01-nave-de-transporte.md');
+  const mapa = equipes ? await mapaImagens(EQUIPES) : {};
+  const imagens = Object.values(mapa);
+
+  const cartao = (i: ArsenalItem) => `<article class="item" data-busca="${esc(normalizar(`${i.nome} ${i.desc} ${i.detalhes.map((d) => d.join(' ')).join(' ')}`))}">
+      <header>
+        <h4>${esc(i.nome)}</h4>
+        ${i.qtd ? `<span class="item-qtd" title="unidades">×${esc(i.qtd)}</span>` : ''}
+      </header>
+      ${i.desc ? `<p>${esc(i.desc[0].toUpperCase() + i.desc.slice(1))}</p>` : ''}
+      ${
+        i.detalhes.length
+          ? `<details><summary>Detalhes</summary><dl>${i.detalhes.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>`
+          : ''
+      }
+    </article>`;
+
+  moldura(
+    `<div class="pagina arsenal">
+      <section class="arsenal-topo">
+        <a class="voltar" href="#/h/${EQUIPES}">${icone('voltar')} Equipes da Baluarte</a>
+        <h1>Arsenal da Baluarte</h1>
+        <p>Tudo o que a <strong>Infinity Dreadnought</strong> leva a bordo — Jaegers, Titãs, naves, caças, tanques, armas e os setores da nave — tirado direto do texto das Equipes, para conhecer a Baluarte antes (ou depois) de ler.</p>
+        <dl class="numeros">
+          <div><dt>Itens</dt><dd>${fmt(total)}</dd></div>
+          <div><dt>Unidades contadas</dt><dd>${fmt(unidades)}</dd></div>
+          <div><dt>Setores</dt><dd>${secoes.length}</dd></div>
+        </dl>
+        <div class="acoes">
+          ${nave ? `<a class="botao" href="${linkCap(nave)}">${icone('lista')} Ler a ficha completa da nave</a>` : ''}
+        </div>
+      </section>
+      <div class="arsenal-ferramentas">
+        <label class="filtro"><span class="so-leitor">Procurar no arsenal</span>${icone('busca')}<input type="search" placeholder="Procurar: Pelican, Abrams, God Arc…" id="filtro-arsenal"></label>
+        <div class="fichas" role="group" aria-label="Setores">
+          <button type="button" class="ficha-filtro" data-secao="" aria-pressed="${!filtroSecao}">Tudo</button>
+          ${secoes.map((x) => `<button type="button" class="ficha-filtro" data-secao="${x.numero}" aria-pressed="${filtroSecao === String(x.numero)}">${esc(nomeCurtoSecao(x.titulo))}</button>`).join('')}
+          ${imagens.length ? `<button type="button" class="ficha-filtro" data-secao="galeria" aria-pressed="${filtroSecao === 'galeria'}">Imagens</button>` : ''}
+        </div>
+      </div>
+      ${secoes
+        .map(
+          (x) => `<section class="arsenal-secao" data-secao="${x.numero}">
+            <h2><span>${String(x.numero).padStart(2, '0')}</span> ${esc(x.titulo)}</h2>
+            ${x.grupos
+              .map(
+                (g) => `<div class="arsenal-grupo">
+                  ${g.itens.length > 1 || g.itens[0]?.nome !== g.titulo ? `<h3>${esc(g.titulo)}</h3>` : ''}
+                  <div class="itens">${g.itens.map(cartao).join('')}</div>
+                </div>`,
+              )
+              .join('')}
+          </section>`,
+        )
+        .join('')}
+      ${
+        imagens.length
+          ? `<section class="arsenal-secao" data-secao="galeria">
+              <h2><span>✦</span> Imagens da Equipe Quebec</h2>
+              <p class="dica">Armas, armaduras e veículos que estão no documento das Equipes.</p>
+              <div class="galeria">${imagens
+                .map((a) => `<a href="${BASE}imagens/${EQUIPES}/${a}" target="_blank" rel="noopener"><img src="${BASE}imagens/${EQUIPES}/${a}" alt="Imagem da Equipe Quebec" loading="lazy" decoding="async"></a>`)
+                .join('')}</div>
+            </section>`
+          : ''
+      }
+      <p class="vazio" hidden>Nada no arsenal com esse nome.</p>
+    </div>`,
+    'arsenal',
+  );
+
+  const campo = app.querySelector<HTMLInputElement>('#filtro-arsenal')!;
+  let secaoAtiva = filtroSecao;
+  const aplicar = () => {
+    const q = normalizar(campo.value.trim());
+    let algum = false;
+    app.querySelectorAll<HTMLElement>('.arsenal-secao').forEach((sec) => {
+      const naSecao = !secaoAtiva || sec.dataset.secao === secaoAtiva;
+      let visiveis = 0;
+      sec.querySelectorAll<HTMLElement>('.item').forEach((it) => {
+        const ok = naSecao && (!q || (it.dataset.busca ?? '').includes(q));
+        it.hidden = !ok;
+        if (ok) visiveis++;
+      });
+      sec.querySelectorAll<HTMLElement>('.arsenal-grupo').forEach((g) => (g.hidden = !g.querySelector('.item:not([hidden])')));
+      const galeria = sec.dataset.secao === 'galeria';
+      sec.hidden = galeria ? !naSecao || !!q : visiveis === 0;
+      if (!sec.hidden) algum = true;
+    });
+    app.querySelector<HTMLElement>('.arsenal .vazio')!.hidden = algum;
+  };
+  campo.addEventListener('input', aplicar);
+  app.querySelectorAll<HTMLButtonElement>('.ficha-filtro').forEach((b) =>
+    b.addEventListener('click', () => {
+      secaoAtiva = b.dataset.secao ?? '';
+      app.querySelectorAll('.ficha-filtro').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      history.replaceState(null, '', secaoAtiva ? `#/arsenal?s=${secaoAtiva}` : '#/arsenal');
+      aplicar();
+      const alvo = app.querySelector<HTMLElement>('.arsenal-secao:not([hidden])');
+      if (alvo && alvo.getBoundingClientRect().top < 0) alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }),
+  );
+  aplicar();
 }
 
 async function iniciar() {

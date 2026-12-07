@@ -467,3 +467,11 @@ Se você está procurando um crossover que mistura:
 ## 🔗 Repositório
 
 [GitHub — Crônicas da Baluarte: Onde os Deuses Sangram](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram)
+
+## ⚔️ Arsenal da Baluarte
+
+A página **Arsenal** (`#/arsenal`, no menu do site) mostra o que a Infinity Dreadnought leva a
+bordo: Jaegers, Titãs, naves, caças, helicópteros, tanques, armas, explosivos e os setores da
+nave, com quantidades e detalhes, além das imagens da Equipe Quebec. Os itens são tirados
+automaticamente do texto `historias/equipes-da-baluarte/01-nave-de-transporte.md` no build
+(`site/src/arsenal.ts`): ao mudar o texto, a página muda junto.
