@@ -1,20 +1,20 @@
 {
  "resumo": {
-  "arquivos": 347,
+  "arquivos": 370,
   "copias_identicas": 46,
-  "prints_unicas": 299,
+  "prints_unicas": 322,
   "emblemas": 2,
-  "veiculos": 118,
+  "veiculos": 120,
   "identificacao": {
-   "confirmado (tela do jogo)": 60,
-   "provável": 39,
+   "confirmado (tela do jogo)": 65,
+   "provável": 36,
    "confirmado (Lucas)": 4,
    "a identificar": 15
   },
-  "ajudaram_a_reconhecer": 142,
-  "boas_para_o_site": 145,
-  "com_dados_da_conta": 71,
-  "atualizado": "2026-12-07 (lote 7: 80 prints novas)"
+  "ajudaram_a_reconhecer": 154,
+  "boas_para_o_site": 160,
+  "com_dados_da_conta": 79,
+  "atualizado": "2026-12-07 (lote 8: 23 prints novas, jatos e helicópteros)"
  },
  "veiculos": [
   {
@@ -139,16 +139,38 @@
    "tipos": [
     "avião de ataque"
    ],
-   "identificacao": "provável",
-   "melhor_foto": "20261129013236_1.jpg",
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207164727_1.jpg",
    "fotos_boas": [
-    "20261129013236_1.jpg"
+    "20261129013236_1.jpg",
+    "20261207164727_1.jpg"
    ],
    "prints": [
-    "20261129013236_1.jpg"
+    "20261129013236_1.jpg",
+    "20261207164709_1.jpg",
+    "20261207164727_1.jpg"
    ],
    "onde": [
+    "sobre Fort Zancudo",
+    "Fort Zancudo, Hangar A2",
     "Hangar"
+   ]
+  },
+  {
+   "nome": "BF Dune FAV (Dune de Combate)",
+   "tipos": [
+    "buggy armado"
+   ],
+   "identificacao": "provável",
+   "melhor_foto": "20261129022021_1.jpg",
+   "fotos_boas": [
+    "20261129022021_1.jpg"
+   ],
+   "prints": [
+    "20261129022021_1.jpg"
+   ],
+   "onde": [
+    "garagem de vários andares (provável Eclipse Boulevard Garage)"
    ]
   },
   {
@@ -202,23 +224,6 @@
    ],
    "onde": [
     "Boate (o Terrorbyte fica na Boate)"
-   ]
-  },
-  {
-   "nome": "BF Dune FAV (Dune de Combate)",
-   "tipos": [
-    "buggy armado"
-   ],
-   "identificacao": "provável",
-   "melhor_foto": "20261129022021_1.jpg",
-   "fotos_boas": [
-    "20261129022021_1.jpg"
-   ],
-   "prints": [
-    "20261129022021_1.jpg"
-   ],
-   "onde": [
-    "garagem de vários andares (provável Eclipse Boulevard Garage)"
    ]
   },
   {
@@ -454,6 +459,31 @@
    ]
   },
   {
+   "nome": "DH-7 Iron Mule",
+   "tipos": [
+    "helicóptero de carga"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207165252_1.jpg",
+   "fotos_boas": [
+    "20261207165252_1.jpg",
+    "20261207165308_1.jpg",
+    "20261207165312_1.jpg"
+   ],
+   "prints": [
+    "20261129032739_1.jpg",
+    "20261207165234_1.jpg",
+    "20261207165252_1.jpg",
+    "20261207165300_1.jpg",
+    "20261207165308_1.jpg",
+    "20261207165312_1.jpg"
+   ],
+   "onde": [
+    "praia de Pacific Bluffs",
+    "praia de Pacific Bluffs (menu Solicitar Aeronave)"
+   ]
+  },
+  {
    "nome": "Declasse Burrito Bugstars",
    "tipos": [
     "van"
@@ -571,21 +601,6 @@
    ],
    "onde": [
     "avenida do centro de Los Santos (Pillbox Hill)"
-   ]
-  },
-  {
-   "nome": "DH-7 Iron Mule",
-   "tipos": [
-    "helicóptero de carga"
-   ],
-   "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
-   "prints": [
-    "20261129032739_1.jpg"
-   ],
-   "onde": [
-    "navegador"
    ]
   },
   {
@@ -715,15 +730,20 @@
    "tipos": [
     "helicóptero de ataque"
    ],
-   "identificacao": "provável",
-   "melhor_foto": "20261129013222_1.jpg",
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207164619_1.jpg",
    "fotos_boas": [
-    "20261129013222_1.jpg"
+    "20261129013222_1.jpg",
+    "20261207164619_1.jpg",
+    "20261207164629_1.jpg"
    ],
    "prints": [
-    "20261129013222_1.jpg"
+    "20261129013222_1.jpg",
+    "20261207164619_1.jpg",
+    "20261207164629_1.jpg"
    ],
    "onde": [
+    "Fort Zancudo, sobre o Hangar A2",
     "Hangar"
    ]
   },
@@ -964,6 +984,24 @@
    ]
   },
   {
+   "nome": "MTL Cerberus Futuraço",
+   "tipos": [
+    "carro de arena (caminhão)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207162152_1.jpg",
+   "fotos_boas": [
+    "20261207162152_1.jpg"
+   ],
+   "prints": [
+    "20261207162146_1.jpg",
+    "20261207162152_1.jpg"
+   ],
+   "onde": [
+    "Oficina da Arena (Arena War)"
+   ]
+  },
+  {
    "nome": "Maibatsu Frogger",
    "tipos": [
     "helicóptero"
@@ -1045,19 +1083,26 @@
     "avião militar",
     "avião militar (caça VTOL)"
    ],
-   "identificacao": "provável",
-   "melhor_foto": "20261129012949_1.jpg",
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207165033_1.jpg",
    "fotos_boas": [
     "20261129012949_1.jpg",
     "20261129013011_1.jpg",
     "20261129013211_1.jpg",
-    "20261129172909_1.jpg"
+    "20261129172909_1.jpg",
+    "20261207165033_1.jpg",
+    "20261207165111_1.jpg"
    ],
    "prints": [
     "20261129012949_1.jpg",
     "20261129013011_1.jpg",
     "20261129013211_1.jpg",
-    "20261129172909_1.jpg"
+    "20261129172909_1.jpg",
+    "20261207165018_1.jpg",
+    "20261207165027_1.jpg",
+    "20261207165029_1.jpg",
+    "20261207165033_1.jpg",
+    "20261207165111_1.jpg"
    ],
    "onde": [
     "Hangar",
@@ -1114,24 +1159,6 @@
    ],
    "onde": [
     "Instalação (Facility)"
-   ]
-  },
-  {
-   "nome": "MTL Cerberus Futuraço",
-   "tipos": [
-    "carro de arena (caminhão)"
-   ],
-   "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": "20261207162152_1.jpg",
-   "fotos_boas": [
-    "20261207162152_1.jpg"
-   ],
-   "prints": [
-    "20261207162146_1.jpg",
-    "20261207162152_1.jpg"
-   ],
-   "onde": [
-    "Oficina da Arena (Arena War)"
    ]
   },
   {
@@ -1462,6 +1489,30 @@
    ]
   },
   {
+   "nome": "RO-86 Alkonost",
+   "tipos": [
+    "avião militar (bombardeiro furtivo)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207164350_1.jpg",
+   "fotos_boas": [
+    "20261207164346_1.jpg",
+    "20261207164350_1.jpg",
+    "20261207164444_1.jpg"
+   ],
+   "prints": [
+    "20261207164346_1.jpg",
+    "20261207164350_1.jpg",
+    "20261207164420_1.jpg",
+    "20261207164444_1.jpg"
+   ],
+   "onde": [
+    "sobre a costa de Los Santos",
+    "Oceano Pacífico",
+    "praia de Vespucci"
+   ]
+  },
+  {
    "nome": "Shitzu Defiler",
    "tipos": [
     "moto"
@@ -1479,6 +1530,25 @@
    "onde": [
     "Garagem da Penthouse (Diamond Casino), provável: o jogo avisou que o Omnis foi entregue lá",
     "garagem (a identificar)"
+   ]
+  },
+  {
+   "nome": "TM-02 Khanjali",
+   "tipos": [
+    "militar (tanque)"
+   ],
+   "identificacao": "confirmado (Lucas)",
+   "melhor_foto": "20261129014245_1.jpg",
+   "fotos_boas": [
+    "20261129014245_1.jpg"
+   ],
+   "prints": [
+    "20261127194625_1.jpg",
+    "20261129014245_1.jpg"
+   ],
+   "onde": [
+    "Instalação (Facility)",
+    "centro de Los Santos"
    ]
   },
   {
@@ -1504,32 +1574,20 @@
     "avião de carga armado"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
-   "prints": [
-    "20261129032451_1.jpg"
-   ],
-   "onde": [
-    "navegador"
-   ]
-  },
-  {
-   "nome": "TM-02 Khanjali",
-   "tipos": [
-    "militar (tanque)"
-   ],
-   "identificacao": "confirmado (Lucas)",
-   "melhor_foto": "20261129014245_1.jpg",
+   "melhor_foto": "20261207164903_1.jpg",
    "fotos_boas": [
-    "20261129014245_1.jpg"
+    "20261207164855_1.jpg",
+    "20261207164903_1.jpg"
    ],
    "prints": [
-    "20261127194625_1.jpg",
-    "20261129014245_1.jpg"
+    "20261129032451_1.jpg",
+    "20261207164828_1.jpg",
+    "20261207164855_1.jpg",
+    "20261207164903_1.jpg"
    ],
    "onde": [
-    "Instalação (Facility)",
-    "centro de Los Santos"
+    "Lago Zancudo",
+    "Fort Zancudo"
    ]
   },
   {
@@ -1659,7 +1717,6 @@
     "20261207160836_1.jpg"
    ],
    "onde": [
-    "navegador",
     "garagem (a identificar)"
    ]
   },
@@ -1869,6 +1926,26 @@
    ]
   },
   {
+   "nome": "Volatol",
+   "tipos": [
+    "avião militar (bombardeiro)"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261207163756_1.jpg",
+   "fotos_boas": [
+    "20261207163756_1.jpg",
+    "20261207163904_1.jpg"
+   ],
+   "prints": [
+    "20261207163756_1.jpg",
+    "20261207163904_1.jpg"
+   ],
+   "onde": [
+    "sobre Vespucci/centro de Los Santos",
+    "praia"
+   ]
+  },
+  {
    "nome": "Western Daemon",
    "tipos": [
     "moto (chopper)"
@@ -1921,8 +1998,7 @@
     "20261129032408_1.jpg"
    ],
    "onde": [
-    "Escritório (CEO)",
-    "navegador"
+    "Escritório (CEO)"
    ]
   },
   {
@@ -1942,29 +2018,6 @@
    ],
    "onde": [
     "garagem de vários andares (provável Eclipse Boulevard Garage)"
-   ]
-  },
-  {
-   "nome": "Överflöd Entity MT",
-   "tipos": [
-    "supercarro"
-   ],
-   "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": "20261129014826_1.jpg",
-   "fotos_boas": [
-    "20261129014826_1.jpg",
-    "20261207161214_1.jpg"
-   ],
-   "prints": [
-    "20261129014826_1.jpg",
-    "20261129032623_1.jpg",
-    "20261207161154_1.jpg",
-    "20261207161214_1.jpg"
-   ],
-   "onde": [
-    "garagem (a identificar)",
-    "navegador",
-    "Vinewood Hills (texto do jogo)"
    ]
   },
   {
@@ -2224,6 +2277,28 @@
    ],
    "onde": [
     "garagem de vários andares (provável Eclipse Boulevard Garage)"
+   ]
+  },
+  {
+   "nome": "Överflöd Entity MT",
+   "tipos": [
+    "supercarro"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261129014826_1.jpg",
+   "fotos_boas": [
+    "20261129014826_1.jpg",
+    "20261207161214_1.jpg"
+   ],
+   "prints": [
+    "20261129014826_1.jpg",
+    "20261129032623_1.jpg",
+    "20261207161154_1.jpg",
+    "20261207161214_1.jpg"
+   ],
+   "onde": [
+    "garagem (a identificar)",
+    "Vinewood Hills (texto do jogo)"
    ]
   }
  ],
@@ -6274,6 +6349,332 @@
    "ajudou_a_reconhecer": [],
    "boa_para_o_site": true,
    "lote": 7
+  },
+  {
+   "arquivo": "20261207163756_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Volatol",
+   "tipo": "avião militar (bombardeiro)",
+   "lugar": "praia (texto do jogo: \"Volatol, Aviões\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207163904_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Volatol",
+   "tipo": "avião militar (bombardeiro)",
+   "lugar": "sobre Vespucci/centro de Los Santos",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164346_1.jpg",
+   "cena": "veículo",
+   "veiculo": "RO-86 Alkonost",
+   "tipo": "avião militar (bombardeiro furtivo)",
+   "lugar": "praia de Vespucci (texto do jogo: \"RO-86 Alkonost, Aviões\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164350_1.jpg",
+   "cena": "veículo",
+   "veiculo": "RO-86 Alkonost",
+   "tipo": "avião militar (bombardeiro furtivo)",
+   "lugar": "praia de Vespucci (texto do jogo)",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164420_1.jpg",
+   "cena": "veículo",
+   "veiculo": "RO-86 Alkonost",
+   "tipo": "avião militar (bombardeiro furtivo)",
+   "lugar": "Oceano Pacífico (texto do jogo)",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164444_1.jpg",
+   "cena": "veículo",
+   "veiculo": "RO-86 Alkonost",
+   "tipo": "avião militar (bombardeiro furtivo)",
+   "lugar": "sobre a costa de Los Santos",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164619_1.jpg",
+   "cena": "veículo",
+   "veiculo": "FH-1 Hunter",
+   "tipo": "helicóptero de ataque",
+   "lugar": "Hangar (texto do jogo: \"FH-1 Hunter, Helicópteros\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164629_1.jpg",
+   "cena": "veículo",
+   "veiculo": "FH-1 Hunter",
+   "tipo": "helicóptero de ataque",
+   "lugar": "Fort Zancudo, sobre o Hangar A2",
+   "propriedade": "-",
+   "obs": "aviso do cofre do escritório no canto: publicada com recorte",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8,
+   "recorte_esquerda": 0.23
+  },
+  {
+   "arquivo": "20261207164709_1.jpg",
+   "cena": "veículo",
+   "veiculo": "B-11 Strikeforce",
+   "tipo": "avião de ataque",
+   "lugar": "Fort Zancudo, Hangar A2 (texto do jogo)",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164727_1.jpg",
+   "cena": "veículo",
+   "veiculo": "B-11 Strikeforce",
+   "tipo": "avião de ataque",
+   "lugar": "sobre Fort Zancudo",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164828_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Titan 250 D",
+   "tipo": "avião de carga armado",
+   "lugar": "Fort Zancudo (texto do jogo: \"Eberhard Titan 250 D, Aviões\")",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207164855_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Titan 250 D",
+   "tipo": "avião de carga armado",
+   "lugar": "Lago Zancudo (texto do jogo cita o Canhão 40mm)",
+   "propriedade": "-",
+   "obs": "aviso do cofre da Agência no canto: publicada com recorte",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8,
+   "recorte_esquerda": 0.26
+  },
+  {
+   "arquivo": "20261207164903_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Titan 250 D",
+   "tipo": "avião de carga armado",
+   "lugar": "Oceano Pacífico",
+   "propriedade": "-",
+   "obs": "aviso do cofre da Agência no canto: publicada com recorte",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8,
+   "recorte_esquerda": 0.23
+  },
+  {
+   "arquivo": "20261207165018_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "Fort Zancudo (texto do jogo: \"F-160 Raiju, Aviões\")",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165027_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "Lago Zancudo",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165029_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "Lago Zancudo",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165033_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "Oceano Pacífico, perto de Fort Zancudo",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165111_1.jpg",
+   "cena": "veículo",
+   "veiculo": "Mammoth F-160 Raiju",
+   "tipo": "avião militar",
+   "lugar": "sobre um iate no mar",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165234_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "praia de Pacific Bluffs (menu Solicitar Aeronave)",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165252_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "praia de Pacific Bluffs (texto do jogo: \"Buckingham DH-7 Iron Mule, Helicópteros\")",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165300_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "Pacific Bluffs, Del Perro Freeway (texto do jogo)",
+   "propriedade": "-",
+   "obs": "mostra dados da conta (nome/rank/dinheiro): não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome do veículo na tela"
+   ],
+   "boa_para_o_site": false,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165308_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "praia de Pacific Bluffs",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
+  },
+  {
+   "arquivo": "20261207165312_1.jpg",
+   "cena": "veículo",
+   "veiculo": "DH-7 Iron Mule",
+   "tipo": "helicóptero de carga",
+   "lugar": "praia de Pacific Bluffs",
+   "propriedade": "-",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true,
+   "lote": 8
   }
  ]
 }

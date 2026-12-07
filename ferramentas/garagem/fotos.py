@@ -8,6 +8,9 @@ Uso (as prints ficam na branch imagens-gta-online do heistcrew, fora deste repos
     python3 ferramentas/garagem/fotos.py "<pasta com as prints>"
 
 Rodar de novo quando chegarem prints novas: só converte o que ainda não existe.
+Se a melhor foto de um veículo mudar, apague os .webp dele antes (os nomes seguem a ordem).
+Uma print com "recorte_esquerda" no catálogo (ex.: 0.23) perde essa fração da largura
+à esquerda: tira avisos do jogo com valores de cofre, mantendo o veículo.
 """
 
 import json
@@ -36,6 +39,7 @@ def main() -> None:
     pasta = Path(sys.argv[1])
     catalogo = json.loads(CATALOGO.read_text(encoding="utf-8"))
     SAIDA.mkdir(parents=True, exist_ok=True)
+    recortes = {p["arquivo"]: p["recorte_esquerda"] for p in catalogo["prints"] if p.get("recorte_esquerda")}
     mapa: dict[str, list[str]] = {}
     faltando = []
     for v in catalogo["veiculos"]:
@@ -53,6 +57,8 @@ def main() -> None:
                     continue
                 with Image.open(origem) as img:
                     img = img.convert("RGB")
+                    if foto in recortes:
+                        img = img.crop((round(img.width * recortes[foto]), 0, img.width, img.height))
                     img.thumbnail((LARGURA, LARGURA))
                     img.save(destino, "WEBP", quality=QUALIDADE, method=6)
             arquivos.append(destino.name)

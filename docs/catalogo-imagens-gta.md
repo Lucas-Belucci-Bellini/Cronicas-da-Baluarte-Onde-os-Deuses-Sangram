@@ -4,6 +4,8 @@ Fonte: branch `imagens-gta-online` do heistcrew (pasta `imagens gta onlline/`). 
 
 ## Resumo
 
+> **Lote 8 (2026-12-07, 23 prints de jatos e helicópteros):** 370 arquivos, **120 veículos** (65 confirmado (tela do jogo), 4 confirmado (Lucas), 36 provável, 15 a identificar), 160 prints boas para o site. Novos: **Volatol** e **RO-86 Alkonost**; o **DH-7 Iron Mule** ganhou fotos; **FH-1 Hunter** e **B-11 Strikeforce** passaram a confirmados (nome na tela). Três prints com aviso de cofre no canto (164629, 164855, 164903) entram no site recortadas (`recorte_esquerda`); 8 com nome/rank/dinheiro ficaram de fora.
+
 > **Atualização de 2026-12-07 (lote 7, 80 prints novas):** agora são **347 arquivos** (299 prints únicas), **118 veículos** (**60 confirmado (tela do jogo)**, 4 confirmado (Lucas), 39 provável, 15 a identificar), **145 prints boas para o site** e **71 com dados da conta** (não publicar). Novos no lote 7: Dominator GTX, Schlagen GT, Insurgent Custom, Euros, Banshee GTS, Rumpo Personalizado, Guardian, Oppressor (original) e Akula, mais os 6 veículos Futuraço da Oficina da Arena. Os números abaixo são do lote 6; a lista completa e atualizada está em `catalogo-imagens-gta.json`. As fotos do site saem dele com `python3 ferramentas/garagem/fotos.py "<pasta das prints>"` e aparecem na **Garagem da 141**, na página Arsenal.
 
 - **267 arquivos**: 265 JPG e 2 PNG (emblema da 141). Os 46 JPG numerados (01–45 e 12344) são **cópias idênticas** de prints com data, então são **219 prints únicas**.
