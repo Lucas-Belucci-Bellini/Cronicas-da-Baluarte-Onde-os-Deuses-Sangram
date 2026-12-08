@@ -8,3 +8,7 @@ site/public/historias/
 site/public/imagens/
 site/public/dados/
 site/public/contador.wasm
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
