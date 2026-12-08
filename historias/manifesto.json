@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 5614638,
-      "linhas": 61297,
-      "sha256": "f2a62bafc406efd1f2c67fd98ca71494b4d4aec555e6182584ab145c334ecc9c",
+      "bytes": 5658626,
+      "linhas": 62182,
+      "sha256": "286111cf94e17a7b33766723e1bac5d37ed33c4ad566e9e569c6cb6d61495cda",
       "partes": [
         {
           "ordem": 0,
@@ -256,9 +256,9 @@
           "titulo": "A Névoa e o Aço",
           "tipo": "texto",
           "linha_inicial": 51593,
-          "linhas": 9705,
-          "bytes": 619440,
-          "sha256": "627175670ee5f07dd6e95447ffd845855b13c5a6d56e61f8cf6827e5664ee55a"
+          "linhas": 10590,
+          "bytes": 663428,
+          "sha256": "7e615bc7f43243577375aaceb55e618a0c68799f0e6791781e71cd1e90f3e3d7"
         }
       ]
     },
@@ -267,9 +267,9 @@
       "titulo": "Equipes da Baluarte: ALFA a SIERRA",
       "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
       "pasta": "historias/equipes-da-baluarte",
-      "bytes": 11189222,
-      "linhas": 2557,
-      "sha256": "c77f5eaf0f9202a0311576a0cb99f4b4360f921f7f1f7a681439f6ed65bb7e48",
+      "bytes": 11196586,
+      "linhas": 2710,
+      "sha256": "05aa0717987c999419c49df9c353916b4dc3fff16a32e58b33425780956b66b4",
       "partes": [
         {
           "ordem": 0,
@@ -277,16 +277,16 @@
           "titulo": "Nave de transporte",
           "tipo": "texto",
           "linha_inicial": 1,
-          "linhas": 1315,
-          "bytes": 82624,
-          "sha256": "3b6f29c998e45d62c6c119c34d17cdb94ee60ef71aec9c12a7cef9193216affa"
+          "linhas": 1468,
+          "bytes": 89988,
+          "sha256": "f416fd8c9569fd27d66dfb55b1486cf4ba215702cbf01f6ef3ea774dbc6cd0e2"
         },
         {
           "ordem": 1,
           "arquivo": "02-alfa.md",
           "titulo": "ALFA",
           "tipo": "texto",
-          "linha_inicial": 1316,
+          "linha_inicial": 1469,
           "linhas": 186,
           "bytes": 5927,
           "sha256": "65eb86d9388803df28c2fa050e13b4e4b5b9747db22643a8faa411fee086d648"
@@ -296,7 +296,7 @@
           "arquivo": "03-bravo.md",
           "titulo": "BRAVO",
           "tipo": "texto",
-          "linha_inicial": 1502,
+          "linha_inicial": 1655,
           "linhas": 58,
           "bytes": 1157,
           "sha256": "2c1ffde5d3fe8e3a5897746c8acf33b28f92ef0ff36302063ca5f5ace17d6d25"
@@ -306,7 +306,7 @@
           "arquivo": "04-charlie.md",
           "titulo": "CHARLIE",
           "tipo": "texto",
-          "linha_inicial": 1560,
+          "linha_inicial": 1713,
           "linhas": 76,
           "bytes": 2031,
           "sha256": "433a8a3a155a7ee1174c7609e4db0ed5eac8503752708de1eb380ef32132d048"
@@ -316,7 +316,7 @@
           "arquivo": "05-delta.md",
           "titulo": "DELTA",
           "tipo": "texto",
-          "linha_inicial": 1636,
+          "linha_inicial": 1789,
           "linhas": 72,
           "bytes": 1401,
           "sha256": "721a1c30ed8ef0386cc3ef79f6c52387a0e020653749c9b31af41cfcace13f3f"
@@ -326,7 +326,7 @@
           "arquivo": "06-echo.md",
           "titulo": "ECHO",
           "tipo": "texto",
-          "linha_inicial": 1708,
+          "linha_inicial": 1861,
           "linhas": 34,
           "bytes": 329,
           "sha256": "5f6013b324b3b78db8d8e2e70d61b5f674719a63703c23b00d86a01994adf416"
@@ -336,7 +336,7 @@
           "arquivo": "07-foxtrott.md",
           "titulo": "FOXTROTT",
           "tipo": "texto",
-          "linha_inicial": 1742,
+          "linha_inicial": 1895,
           "linhas": 56,
           "bytes": 370,
           "sha256": "f26ccc8c60e87e75bbb72817c10a15706cb283955ab50f8ac12c65d9163be735"
@@ -346,7 +346,7 @@
           "arquivo": "08-golf.md",
           "titulo": "GOLF",
           "tipo": "texto",
-          "linha_inicial": 1798,
+          "linha_inicial": 1951,
           "linhas": 54,
           "bytes": 401,
           "sha256": "1f7d9dfee03382f80e84b07fab75d4579144030f58fc011847c627a5bd147214"
@@ -356,7 +356,7 @@
           "arquivo": "09-hotel.md",
           "titulo": "HOTEL",
           "tipo": "texto",
-          "linha_inicial": 1852,
+          "linha_inicial": 2005,
           "linhas": 58,
           "bytes": 282,
           "sha256": "a8c4e3c7f99269b739ad724483a04763bd4bac1b480035d85c1bb3f80ceacfcc"
@@ -366,7 +366,7 @@
           "arquivo": "10-india.md",
           "titulo": "INDIA",
           "tipo": "texto",
-          "linha_inicial": 1910,
+          "linha_inicial": 2063,
           "linhas": 10,
           "bytes": 995,
           "sha256": "3f93a883c827ec91a6cbcc7e9ef6fab4108d06096d31abecfdfcc5233d39bd3b"
@@ -376,7 +376,7 @@
           "arquivo": "11-juliett.md",
           "titulo": "JULIETT",
           "tipo": "texto",
-          "linha_inicial": 1920,
+          "linha_inicial": 2073,
           "linhas": 14,
           "bytes": 1011,
           "sha256": "6fa5e9087de2f26df27588811abc447d954dee4425510e9efc63cf7b36220102"
@@ -386,7 +386,7 @@
           "arquivo": "12-kilo.md",
           "titulo": "KILO",
           "tipo": "texto",
-          "linha_inicial": 1934,
+          "linha_inicial": 2087,
           "linhas": 14,
           "bytes": 929,
           "sha256": "ffb6a6c38c1bb82cc6c15828a225c8d0fb16f1d198e34273d8b879865a7abf39"
@@ -396,7 +396,7 @@
           "arquivo": "13-lima.md",
           "titulo": "LIMA",
           "tipo": "texto",
-          "linha_inicial": 1948,
+          "linha_inicial": 2101,
           "linhas": 17,
           "bytes": 581,
           "sha256": "b2666e44ddce8e5a5f65c4a55aa24d3b1895e925df467deba4ed5baceb1164e3"
@@ -406,7 +406,7 @@
           "arquivo": "14-mike.md",
           "titulo": "MIKE",
           "tipo": "texto",
-          "linha_inicial": 1965,
+          "linha_inicial": 2118,
           "linhas": 146,
           "bytes": 2278,
           "sha256": "a34b247de24800f1373489a6f0ccea6a941e9be7119e173979298c25098736bb"
@@ -416,7 +416,7 @@
           "arquivo": "15-november.md",
           "titulo": "NOVEMBER",
           "tipo": "texto",
-          "linha_inicial": 2111,
+          "linha_inicial": 2264,
           "linhas": 10,
           "bytes": 81,
           "sha256": "fcfc89d96fd69fb8ac2cf6c68974b81d75b230291342d113860ce5680c149d8e"
@@ -426,7 +426,7 @@
           "arquivo": "16-oscar.md",
           "titulo": "OSCAR",
           "tipo": "texto",
-          "linha_inicial": 2121,
+          "linha_inicial": 2274,
           "linhas": 208,
           "bytes": 6906,
           "sha256": "1dcdb0819fe30b7d0b2060926632db2565028bc363ca8449afdfaa1a94e3247d"
@@ -436,7 +436,7 @@
           "arquivo": "17-papa.md",
           "titulo": "PAPA",
           "tipo": "texto",
-          "linha_inicial": 2329,
+          "linha_inicial": 2482,
           "linhas": 20,
           "bytes": 366,
           "sha256": "45b5a0913e4b13bba2337a791b5f1cb2a0ba6d5472e38dcd8dd28aa90451c515"
@@ -446,7 +446,7 @@
           "arquivo": "18-quebec.md",
           "titulo": "QUEBEC",
           "tipo": "texto",
-          "linha_inicial": 2349,
+          "linha_inicial": 2502,
           "linhas": 36,
           "bytes": 2644,
           "sha256": "e2b43575d9787733e2be7e6bf6258bb98dad39276408b130a8e88253f3c0707c"
@@ -456,7 +456,7 @@
           "arquivo": "19-romeo.md",
           "titulo": "ROMEO",
           "tipo": "texto",
-          "linha_inicial": 2385,
+          "linha_inicial": 2538,
           "linhas": 92,
           "bytes": 3084,
           "sha256": "8a1435f08f53570ca1fd0f65e5e4440c111b8ff564599b376a365a606a853eb9"
@@ -466,7 +466,7 @@
           "arquivo": "20-sierra.md",
           "titulo": "SIERRA",
           "tipo": "texto",
-          "linha_inicial": 2477,
+          "linha_inicial": 2630,
           "linhas": 48,
           "bytes": 335,
           "sha256": "1db3738c52cf0f8fd47b141e117aeacab478f2bde31e97215ba790f63a365e4a"
@@ -476,7 +476,7 @@
           "arquivo": "21-imagens-dados-embutidos.md",
           "titulo": "Imagens (dados embutidos)",
           "tipo": "imagens",
-          "linha_inicial": 2525,
+          "linha_inicial": 2678,
           "linhas": 33,
           "bytes": 11075490,
           "sha256": "4462ff875d14127747902e26b42d88387c221b18b53b0adf3954767edea1a3d3"
@@ -488,9 +488,9 @@
       "titulo": "Roteiro",
       "original": "originais/roteiro.md",
       "pasta": "historias/roteiro",
-      "bytes": 27056,
-      "linhas": 679,
-      "sha256": "170ecffc56a10e4ea7941dcd9c36515021a17b5ac8ba1195030285cdcf2592ee",
+      "bytes": 10820,
+      "linhas": 299,
+      "sha256": "3be7e23bbd67d1342a942b621a649778e4fe12668cebaac7dec5c744ac38cb0e",
       "partes": [
         {
           "ordem": 0,
@@ -498,9 +498,9 @@
           "titulo": "Roteiro",
           "tipo": "texto",
           "linha_inicial": 1,
-          "linhas": 679,
-          "bytes": 27056,
-          "sha256": "170ecffc56a10e4ea7941dcd9c36515021a17b5ac8ba1195030285cdcf2592ee"
+          "linhas": 299,
+          "bytes": 10820,
+          "sha256": "3be7e23bbd67d1342a942b621a649778e4fe12668cebaac7dec5c744ac38cb0e"
         }
       ]
     },
