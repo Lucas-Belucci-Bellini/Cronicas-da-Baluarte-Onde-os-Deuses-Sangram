@@ -1245,7 +1245,7 @@ function enfeitarElenco(cap: Cap) {
 
 // ============================================================ arsenal da Baluarte
 
-interface ArsenalItem { nome: string; qtd: string | null; desc: string; detalhes: [string, string][]; foto?: { arquivo: string; autor: string; licenca: string; fonte: string } }
+interface ArsenalItem { nome: string; qtd: string | null; desc: string; detalhes: [string, string][]; foto?: { arquivo: string; autor: string; licenca: string; fonte: string; origem?: string } }
 interface ArsenalSecao { numero: number; titulo: string; grupos: { titulo: string; itens: ArsenalItem[] }[] }
 
 /** "Divisão de Blindados Pesados (Main Battle Tanks)" -> "Blindados Pesados". */
@@ -1343,7 +1343,7 @@ async function paginaArsenal(filtroSecao: string, abrirId = '') {
 
   const cartao = (e: Extract<EntradaArsenal, { tipo: 'item' }>) => {
     const { i, secao } = e;
-    const origem = i.foto ? `<span class="item-origem">${i.foto.licenca.startsWith('©') ? 'Arte oficial' : 'Foto real'}</span>` : '';
+    const origem = i.foto ? `<span class="item-origem">${esc(i.foto.origem ?? (i.foto.licenca.startsWith('©') ? 'Arte oficial' : 'Foto real'))}</span>` : '';
     const qtd = i.qtd ? `<span class="item-qtd" title="${esc(i.qtd)} unidades">×${esc(i.qtd)}</span>` : '';
     return `<article class="item" data-id="${e.id}" data-foto="${i.foto ? 1 : 0}" data-busca="${esc(normalizar(`${i.nome} ${i.desc} ${e.grupo} ${i.detalhes.map((d) => d.join(' ')).join(' ')}`))}">
       ${capaArsenal(fotoItem(i), i.nome, matizSetor(secao.numero), nomeCurtoSecao(secao.titulo), qtd + origem)}
@@ -1585,7 +1585,7 @@ async function paginaArsenal(filtroSecao: string, abrirId = '') {
           ${i.detalhes.length ? `<dl class="ficha-detalhes">${i.detalhes.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
           ${
             i.foto
-              ? `<p class="ficha-credito">${i.foto.licenca.startsWith('©') ? 'Arte oficial de referência' : 'Foto real de referência'} · <a href="${esc(i.foto.fonte)}" target="_blank" rel="noopener">${esc(i.foto.autor)}</a> · ${esc(i.foto.licenca)}</p>`
+              ? `<p class="ficha-credito">${i.foto.origem ? esc(i.foto.origem) : i.foto.licenca.startsWith('©') ? 'Arte oficial de referência' : 'Foto real de referência'} · ${i.foto.fonte ? `<a href="${esc(i.foto.fonte)}" target="_blank" rel="noopener">${esc(i.foto.autor)}</a>` : esc(i.foto.autor)} · ${esc(i.foto.licenca)}</p>`
               : `<p class="ficha-credito">Item próprio da Baluarte: ainda sem imagem.</p>`
           }
         </div>`;
