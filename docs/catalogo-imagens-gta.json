@@ -1,20 +1,20 @@
 {
  "resumo": {
-  "arquivos": 370,
+  "arquivos": 384,
   "copias_identicas": 46,
-  "prints_unicas": 322,
+  "prints_unicas": 336,
   "emblemas": 2,
-  "veiculos": 120,
+  "veiculos": 121,
   "identificacao": {
-   "confirmado (tela do jogo)": 65,
-   "provável": 35,
+   "confirmado (tela do jogo)": 68,
+   "provável": 33,
    "confirmado (Lucas)": 5,
    "a identificar": 15
   },
   "ajudaram_a_reconhecer": 154,
-  "boas_para_o_site": 161,
-  "com_dados_da_conta": 79,
-  "atualizado": "2026-12-07 (lote 8: 23 prints novas, jatos e helicópteros)"
+  "boas_para_o_site": 167,
+  "com_dados_da_conta": 87,
+  "atualizado": "2026-12-08 (lote 9: 14 prints novas, veículos de entrega da Boate; corrigido o Pounder Personalizado)"
  },
  "veiculos": [
   {
@@ -109,7 +109,8 @@
    ],
    "prints": [
     "20261207162222_1.jpg",
-    "20261207162230_1.jpg"
+    "20261207162230_1.jpg",
+    "20261207162225_1.jpg"
    ],
    "onde": [
     "Oficina da Arena (Arena War)"
@@ -215,15 +216,20 @@
     "caminhão/centro de comando"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": "20261129015355_1.jpg",
+   "melhor_foto": "20261207221722_1.jpg",
    "fotos_boas": [
-    "20261129015355_1.jpg"
+    "20261129015355_1.jpg",
+    "20261207221722_1.jpg",
+    "20261207221725_1.jpg"
    ],
    "prints": [
-    "20261129015355_1.jpg"
+    "20261129015355_1.jpg",
+    "20261207221715_1.jpg",
+    "20261207221722_1.jpg",
+    "20261207221725_1.jpg"
    ],
    "onde": [
-    "Boate (o Terrorbyte fica na Boate)"
+    "Boate (Nightclub), garagem B1"
    ]
   },
   {
@@ -398,7 +404,8 @@
     "20261207162525_1.jpg",
     "20261207161326_1.jpg",
     "20261207162610_1.jpg",
-    "20261207162614_1.jpg"
+    "20261207162614_1.jpg",
+    "20261207161417_1.jpg"
    ],
    "onde": [
     "garagem pessoal (a identificar; sessão 'Convite')",
@@ -1002,6 +1009,28 @@
    ]
   },
   {
+   "nome": "MTL Pounder Personalizado",
+   "tipos": [
+    "caminhão blindado"
+   ],
+   "identificacao": "confirmado (tela do jogo)",
+   "melhor_foto": "20261129020735_1.jpg",
+   "fotos_boas": [
+    "20261129020735_1.jpg",
+    "20261207221609_1.jpg"
+   ],
+   "prints": [
+    "20261129020735_1.jpg",
+    "20261207221553_1.jpg",
+    "20261207221600_1.jpg",
+    "20261207221609_1.jpg"
+   ],
+   "onde": [
+    "Boate (Nightclub), garagem B1",
+    "rua de Strawberry/Davis com o centro ao fundo"
+   ]
+  },
+  {
    "nome": "Maibatsu Frogger",
    "tipos": [
     "helicóptero"
@@ -1041,19 +1070,20 @@
    "tipos": [
     "caminhão blindado"
    ],
-   "identificacao": "provável",
+   "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129020708_1.jpg",
    "fotos_boas": [
     "20261129020708_1.jpg",
-    "20261129020735_1.jpg"
+    "20261207221538_1.jpg"
    ],
    "prints": [
     "20261129020708_1.jpg",
-    "20261129020735_1.jpg"
+    "20261207221525_1.jpg",
+    "20261207221538_1.jpg",
+    "20261207221543_1.jpg"
    ],
    "onde": [
-    "Boate (Nightclub), provável",
-    "rua de Strawberry/Davis com o centro ao fundo"
+    "Boate (Nightclub), garagem B1"
    ]
   },
   {
@@ -1915,16 +1945,21 @@
    "tipos": [
     "van armada"
    ],
-   "identificacao": "provável",
+   "identificacao": "confirmado (tela do jogo)",
    "melhor_foto": "20261129020702_1.jpg",
    "fotos_boas": [
-    "20261129020702_1.jpg"
+    "20261129020702_1.jpg",
+    "20261207221631_1.jpg",
+    "20261207221633_1.jpg"
    ],
    "prints": [
-    "20261129020702_1.jpg"
+    "20261129020702_1.jpg",
+    "20261207221619_1.jpg",
+    "20261207221631_1.jpg",
+    "20261207221633_1.jpg"
    ],
    "onde": [
-    "Boate (Nightclub), provável"
+    "Boate (Nightclub), garagem B1"
    ]
   },
   {
@@ -3445,11 +3480,11 @@
   {
    "arquivo": "20261129020735_1.jpg",
    "cena": "caminhão na rua",
-   "veiculo": "Maibatsu Mule Personalizado",
+   "veiculo": "MTL Pounder Personalizado",
    "tipo": "caminhão blindado",
    "lugar": "rua de Strawberry/Davis com o centro ao fundo",
    "propriedade": "-",
-   "obs": "-",
+   "obs": "-; corrigido em 2026-12-08: é o Pounder Personalizado (confirmado pelas prints da Boate)",
    "copias": [],
    "ajudou_a_reconhecer": [],
    "boa_para_o_site": true
@@ -6678,6 +6713,194 @@
    "ajudou_a_reconhecer": [],
    "boa_para_o_site": true,
    "lote": 8
+  },
+  {
+   "arquivo": "20261207161417_1.jpg",
+   "cena": "picape à noite vista de cima",
+   "veiculo": "Canis Kamacho (texto do jogo)",
+   "tipo": "off-road",
+   "lugar": "Vinewood Hills (texto do jogo)",
+   "propriedade": "-",
+   "obs": "HUD com nome, rank e dinheiro: não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207162225_1.jpg",
+   "cena": "carro de arena na garagem",
+   "veiculo": "Annis ZR380 Futuraço (cartão do jogo)",
+   "tipo": "carro de arena",
+   "lugar": "garagem com \"G\" na parede",
+   "propriedade": "-",
+   "obs": "HUD com nome, rank e dinheiro: não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207221525_1.jpg",
+   "cena": "caminhão na garagem",
+   "veiculo": "Maibatsu Mule Personalizado (cartão do jogo)",
+   "tipo": "caminhão blindado",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "HUD com nome, rank e dinheiro: não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207221538_1.jpg",
+   "cena": "os três veículos de entrega lado a lado",
+   "veiculo": "Maibatsu Mule Personalizado; MTL Pounder Personalizado; Vapid Speedo Personalizado",
+   "tipo": "veículos de entrega",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true
+  },
+  {
+   "arquivo": "20261207221543_1.jpg",
+   "cena": "os três veículos de entrega",
+   "veiculo": "Maibatsu Mule Personalizado (texto do jogo)",
+   "tipo": "caminhão blindado",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "HUD com nome, rank e dinheiro: não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207221553_1.jpg",
+   "cena": "caminhão pesado na garagem",
+   "veiculo": "MTL Pounder Personalizado (cartão do jogo)",
+   "tipo": "caminhão blindado",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "HUD com nome, rank e dinheiro: não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207221600_1.jpg",
+   "cena": "caminhões na oficina",
+   "veiculo": "MTL Pounder Personalizado (texto do jogo)",
+   "tipo": "caminhão blindado",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "HUD com nome, rank e dinheiro: não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207221609_1.jpg",
+   "cena": "visão geral da garagem",
+   "veiculo": "MTL Pounder Personalizado",
+   "tipo": "caminhão blindado",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true
+  },
+  {
+   "arquivo": "20261207221619_1.jpg",
+   "cena": "van na garagem",
+   "veiculo": "Vapid Speedo Personalizado (cartão do jogo)",
+   "tipo": "van armada",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "HUD com nome, rank e dinheiro: não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207221631_1.jpg",
+   "cena": "van na garagem",
+   "veiculo": "Vapid Speedo Personalizado (texto do jogo)",
+   "tipo": "van armada",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": true
+  },
+  {
+   "arquivo": "20261207221633_1.jpg",
+   "cena": "van na garagem",
+   "veiculo": "Vapid Speedo Personalizado (texto do jogo)",
+   "tipo": "van armada",
+   "lugar": "garagem da Boate, nível B1",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": true
+  },
+  {
+   "arquivo": "20261207221715_1.jpg",
+   "cena": "caminhão na garagem",
+   "veiculo": "Benefactor Terrorbyte",
+   "tipo": "caminhão/centro de comando",
+   "lugar": "garagem da Boate",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "HUD com nome, rank e dinheiro: não publicar",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": false
+  },
+  {
+   "arquivo": "20261207221722_1.jpg",
+   "cena": "caminhão na garagem",
+   "veiculo": "Benefactor Terrorbyte (texto do jogo)",
+   "tipo": "caminhão/centro de comando",
+   "lugar": "garagem da Boate, nível B5",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [
+    "nome na tela (cartão ou texto do jogo)"
+   ],
+   "boa_para_o_site": true
+  },
+  {
+   "arquivo": "20261207221725_1.jpg",
+   "cena": "caminhão na garagem",
+   "veiculo": "Benefactor Terrorbyte",
+   "tipo": "caminhão/centro de comando",
+   "lugar": "garagem da Boate",
+   "propriedade": "Boate (Nightclub), garagem B1",
+   "obs": "sem dados da conta (só minimapa)",
+   "copias": [],
+   "ajudou_a_reconhecer": [],
+   "boa_para_o_site": true
   }
  ]
 }
