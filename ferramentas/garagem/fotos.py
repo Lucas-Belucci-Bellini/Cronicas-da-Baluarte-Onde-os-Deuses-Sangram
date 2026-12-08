@@ -12,6 +12,8 @@ Se a melhor foto de um veículo mudar, apague os .webp dele antes (os nomes segu
 Uma print com "recorte_esquerda" no catálogo (ex.: 0.23) perde essa fração da largura
 à esquerda: tira avisos do jogo com valores de cofre, mantendo o veículo. Com
 "recorte_topo" (ex.: 0.12) perde a faixa de cima, onde ficam nome, rank e dinheiro.
+Com "borrar" (lista de caixas [x0, y0, x1, y1] em frações da print original) essas áreas
+ficam borradas: tira o nome do jogador do cartão do veículo sem perder o carro.
 """
 
 import json
@@ -20,7 +22,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageFilter
 
 RAIZ = Path(__file__).resolve().parents[2]
 CATALOGO = RAIZ / "docs" / "catalogo-imagens-gta.json"
@@ -41,6 +43,7 @@ def main() -> None:
     catalogo = json.loads(CATALOGO.read_text(encoding="utf-8"))
     SAIDA.mkdir(parents=True, exist_ok=True)
     recortes = {p["arquivo"]: (p.get("recorte_esquerda", 0), p.get("recorte_topo", 0)) for p in catalogo["prints"] if p.get("recorte_esquerda") or p.get("recorte_topo")}
+    borroes = {p["arquivo"]: p["borrar"] for p in catalogo["prints"] if p.get("borrar")}
     mapa: dict[str, list[str]] = {}
     faltando = []
     for v in catalogo["veiculos"]:
@@ -58,6 +61,9 @@ def main() -> None:
                     continue
                 with Image.open(origem) as img:
                     img = img.convert("RGB")
+                    for x0, y0, x1, y1 in borroes.get(foto, []):
+                        caixa = (round(img.width * x0), round(img.height * y0), round(img.width * x1), round(img.height * y1))
+                        img.paste(img.crop(caixa).filter(ImageFilter.GaussianBlur(40)), caixa[:2])
                     if foto in recortes:
                         esq, topo = recortes[foto]
                         img = img.crop((round(img.width * esq), round(img.height * topo), img.width, img.height))

@@ -496,8 +496,10 @@
     "van"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261129042137_1.jpg",
+   "fotos_boas": [
+    "20261129042137_1.jpg"
+   ],
    "prints": [
     "20261128014243_1.jpg",
     "20261129042137_1.jpg"
@@ -687,8 +689,10 @@
     "esportivo blindado"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261128213101_1.jpg",
+   "fotos_boas": [
+    "20261128213101_1.jpg"
+   ],
    "prints": [
     "20261128213101_1.jpg"
    ],
@@ -964,8 +968,10 @@
     "sedã esportivo"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261129042201_1.jpg",
+   "fotos_boas": [
+    "20261129042201_1.jpg"
+   ],
    "prints": [
     "20261129042201_1.jpg"
    ],
@@ -1056,8 +1062,10 @@
     "caminhão leve"
    ],
    "identificacao": "provável",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261129020148_1.jpg",
+   "fotos_boas": [
+    "20261129020148_1.jpg"
+   ],
    "prints": [
     "20261129020148_1.jpg"
    ],
@@ -1167,8 +1175,10 @@
     "militar (caminhão de tropa)"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261129042146_1.jpg",
+   "fotos_boas": [
+    "20261129042146_1.jpg"
+   ],
    "prints": [
     "20261129042146_1.jpg"
    ],
@@ -1238,8 +1248,12 @@
     "carro de rali"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261129042128_1.jpg",
+   "fotos_boas": [
+    "20261129042128_1.jpg",
+    "20261129163207_1.jpg",
+    "20261129163213_1.jpg"
+   ],
    "prints": [
     "20261129042128_1.jpg",
     "20261129163207_1.jpg",
@@ -1877,8 +1891,10 @@
     "lowrider/clássico conversível"
    ],
    "identificacao": "confirmado (tela do jogo)",
-   "melhor_foto": null,
-   "fotos_boas": [],
+   "melhor_foto": "20261128213123_1.jpg",
+   "fotos_boas": [
+    "20261128213123_1.jpg"
+   ],
    "prints": [
     "20261128213123_1.jpg"
    ],
@@ -2532,7 +2548,22 @@
    "ajudou_a_reconhecer": [
     "cartão do veículo na tela"
    ],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13,
+   "borrar": [
+    [
+     0.16,
+     0.07,
+     0.42,
+     0.37
+    ],
+    [
+     0.46,
+     0.11,
+     0.58,
+     0.25
+    ]
+   ]
   },
   {
    "arquivo": "20261128213123_1.jpg",
@@ -2546,7 +2577,16 @@
    "ajudou_a_reconhecer": [
     "cartão do veículo na tela"
    ],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13,
+   "borrar": [
+    [
+     0.47,
+     0.2,
+     0.62,
+     0.4
+    ]
+   ]
   },
   {
    "arquivo": "20261128214008_1.jpg",
@@ -3377,7 +3417,8 @@
    "obs": "dados da conta na tela",
    "copias": [],
    "ajudou_a_reconhecer": [],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13
   },
   {
    "arquivo": "20261129020204_1.jpg",
@@ -4405,7 +4446,8 @@
    "ajudou_a_reconhecer": [
     "cartão do veículo na tela"
    ],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13
   },
   {
    "arquivo": "20261129042133_1.jpg",
@@ -4433,7 +4475,8 @@
    "ajudou_a_reconhecer": [
     "cartão do veículo na tela"
    ],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13
   },
   {
    "arquivo": "20261129042146_1.jpg",
@@ -4447,7 +4490,8 @@
    "ajudou_a_reconhecer": [
     "cartão do veículo na tela"
    ],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13
   },
   {
    "arquivo": "20261129042152_1.jpg",
@@ -4489,7 +4533,8 @@
    "ajudou_a_reconhecer": [
     "cartão do veículo na tela"
    ],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13
   },
   {
    "arquivo": "20261129131701_1.jpg",
@@ -4767,7 +4812,8 @@
    "ajudou_a_reconhecer": [
     "nome do lugar na tela"
    ],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13
   },
   {
    "arquivo": "20261129163213_1.jpg",
@@ -4782,7 +4828,8 @@
     "nome do veículo na tela",
     "nome do lugar na tela"
    ],
-   "boa_para_o_site": false
+   "boa_para_o_site": false,
+   "recorte_topo": 0.13
   },
   {
    "arquivo": "20261129163408_1.jpg",
