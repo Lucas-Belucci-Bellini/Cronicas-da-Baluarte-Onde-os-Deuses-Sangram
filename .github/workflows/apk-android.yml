@@ -1,0 +1,67 @@
+# Monta o APK da Biblioteca Baluarte e publica no GitHub Releases.
+#
+# O app abre o site publicado na Vercel, então capítulos novos aparecem sozinhos no app.
+# Este workflow só roda quando o próprio app muda (pasta android/) ou quando alguém aperta
+# "Run workflow" na aba Actions. Cada execução vira a release app-v<número>, e o app
+# avisa na abertura que tem versão nova.
+#
+# Link fixo do APK mais novo:
+# https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/releases/latest/download/biblioteca-baluarte.apk
+
+name: APK Android
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - '.github/workflows/apk-android.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk-android
+  cancel-in-progress: false
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # Opcional: se o segredo ANDROID_KEYSTORE (a chave em base64) existir, usa ela no lugar
+      # da chave que está no repositório.
+      - name: Chave de assinatura (segredo)
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+        if: env.KEYSTORE != ''
+        run: echo "$KEYSTORE" | base64 -d > android/app/baluarte.jks
+
+      - name: Montar o APK
+        working-directory: android
+        env:
+          VERSAO_CODIGO: ${{ github.run_number }}
+          ANDROID_KEYSTORE_SENHA: ${{ secrets.ANDROID_KEYSTORE_SENHA }}
+        run: |
+          [ -n "$ANDROID_KEYSTORE_SENHA" ] || unset ANDROID_KEYSTORE_SENHA
+          ./gradlew assembleRelease --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk ../biblioteca-baluarte.apk
+
+      - name: Publicar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.run_number }}
+        run: |
+          gh release create "app-v$N" biblioteca-baluarte.apk \
+            --title "App Baluarte 1.$N" \
+            --latest \
+            --notes "APK da Biblioteca Baluarte para Android, montado a partir de ${GITHUB_SHA::7}. Os capítulos se atualizam sozinhos pelo site; instale este APK só se o app avisar que tem versão nova."

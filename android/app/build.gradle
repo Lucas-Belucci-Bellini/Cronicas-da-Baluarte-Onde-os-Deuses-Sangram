@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+// No GitHub Actions o número da versão é o número da execução do workflow,
+// para cada APK novo instalar por cima do anterior.
+def codigo = (System.getenv('VERSAO_CODIGO') ?: '1').toInteger()
+
+android {
+    namespace 'com.baluarte.biblioteca'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.baluarte.biblioteca'
+        minSdk 24
+        targetSdk 34
+        versionCode codigo
+        versionName "1.${codigo}"
+        buildConfigField 'String', 'SITE', '"https://site-woad-five-52.vercel.app/"'
+        buildConfigField 'String', 'REPO', '"Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram"'
+    }
+
+    signingConfigs {
+        release {
+            // Chave fixa: sem ela o Android recusa instalar a versão nova por cima da antiga.
+            // Se o segredo ANDROID_KEYSTORE existir no GitHub, o workflow grava a chave dele aqui.
+            storeFile file('baluarte.jks')
+            storePassword System.getenv('ANDROID_KEYSTORE_SENHA') ?: 'baluarte-app'
+            keyAlias 'baluarte'
+            keyPassword System.getenv('ANDROID_KEYSTORE_SENHA') ?: 'baluarte-app'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

@@ -1042,8 +1042,12 @@ function paginaIntegridade() {
   );
 }
 
+/** APK mais novo, montado pelo workflow .github/workflows/apk-android.yml. */
+const APK_ANDROID = 'https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/releases/latest/download/biblioteca-baluarte.apk';
+
 function paginaApp() {
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const noApk = /BibliotecaBaluarteApp/.test(navigator.userAgent);
   const instalado = modoApp();
   moldura(
     `<div class="pagina pagina-estreita">
@@ -1055,10 +1059,23 @@ function paginaApp() {
           <p class="ficha-sub">${instalado ? 'Você já está usando o app.' : 'Instale o site como app: ícone na tela inicial, tela cheia e leitura sem internet.'}</p>
           <div class="acoes">
             <button type="button" class="botao principal" data-instalar ${pedidoInstalar ? '' : 'hidden'}>${icone('baixar')} Instalar app</button>
+            ${!ios && !noApk ? `<a class="botao" href="${APK_ANDROID}">${icone('baixar')} Baixar APK (Android)</a>` : ''}
           </div>
         </div>
       </section>
       <div class="passos-app">
+        ${
+          ios || noApk
+            ? ''
+            : `<section>
+          <h2>Android (APK)</h2>
+          <ol>
+            <li>Toque em <b><a href="${APK_ANDROID}">Baixar APK</a></b>.</li>
+            <li>Abra o arquivo baixado. Se o Android pedir, permita instalar apps desta fonte.</li>
+            <li>Os capítulos novos aparecem sozinhos. Quando o próprio app mudar, ele avisa ao abrir.</li>
+          </ol>
+        </section>`
+        }
         <section class="${ios ? '' : 'destaque'}">
           <h2>Android (Chrome)</h2>
           <ol>
