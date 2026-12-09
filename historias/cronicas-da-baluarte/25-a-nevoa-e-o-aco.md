@@ -9166,7 +9166,7 @@ Geist já tinha soltado a esfera. Ela rasgou o tornado de gelo como papel e segu
 
 *Merda!* O sorriso de Geist se desfez. *Ela não está se defendendo?!*
 
-— KATHYLN!!! — gritou Feyrith.
+— Kathyln! — gritou Feyrith.
 
 Arthur já estava se movendo.
 
@@ -9416,7 +9416,7 @@ A sala de artefatos era uma oficina de verdade: bancadas cheias de engrenagens, 
 
 — Com licença... esse lugar está ocupado?
 
-Uma garota de óculos grossos, cabelos castanhos presos de qualquer jeito e mãos cheias de pequenos cortes e manchas de graxa estava parada ao lado dele, abraçando uma pasta de projetos.
+Uma garota de óculos grandes e redondos, cabelo verde preso num coque desarrumado e mãos cheias de pequenos cortes e manchas de graxa estava parada ao lado dele, abraçando uma pasta de projetos.
 
 — Se estiver, posso sentar em outro lugar — acrescentou rápido.
 
@@ -9544,9 +9544,7 @@ Arthur se sentou. A coruja voou do ombro dele para um poleiro ao lado da janela.
 
 — Olha — começou ele —, sobre a minha luta com o professor Geist, eu passei um pouco do limite, mas eu só fiz isso porque el—
 
-— Não te chamei aqui para falar sobre o professor Geist — interrompeu C
-
-ynthia, com calma. — Mesmo que você tenha, casualmente, levado a sala inteira para outro lugar que literalmente estava em guerra.
+— Não te chamei aqui para falar sobre o professor Geist — interrompeu Cynthia, com calma. — Mesmo que você tenha, casualmente, levado a sala inteira para outro lugar que literalmente estava em guerra.
 
 Arthur abriu a boca. Fechou. Abriu de novo.
 
@@ -9616,11 +9614,11 @@ Arthur não conseguiu segurar um meio sorriso.
 
 Sylvie se esticou no ombro dele e a voz dela ecoou em sua mente, sonolenta e divertida:
 
-*"Papai vai ser professor. Posso ser a assistente?"*
+*Papai vai ser professor. Posso ser a assistente?*
 
-*"Você vai ser a mascote,"* respondeu Arthur mentalmente.
+*Você vai ser a mascote,* respondeu Arthur mentalmente.
 
-*"Mascote é assistente com mais respeito."*
+*Mascote é assistente com mais respeito.*
 
 ---
 
@@ -9644,13 +9642,13 @@ Cynthia arqueou as sobrancelhas.
 
 — Ele... não é aluno desta academia.
 
-— Ele também não era membro do comitê disciplinar e estava lá — disse Arthur, sério. — Diretora, confia em mim. Deadpool solto é encrenca. Deadpool solto *numa academia de magia cheia de adolescentes* é encrenca nível catástrofe continental. Se ele vai estar por aqui de qualquer jeito, e vai, eu prefiro que esteja sentado numa cadeira onde eu possa ver.
+— Ele também não era membro do comitê disciplinar e estava lá — disse Arthur, sério. — Diretora, confia em mim. Deadpool solto é encrenca. Deadpool solto *numa academia de magia cheia de adolescentes* é encrenca de nível catástrofe continental. Se ele vai estar por aqui de qualquer jeito, e vai, eu prefiro que esteja sentado numa cadeira onde eu possa ver.
 
 Cynthia ficou em silêncio, avaliando. Então pegou uma pena e escreveu algo num pergaminho.
 
 — Matrícula especial, ouvinte obrigatório: Wade Wilson. — Ela soprou a tinta. — Feito.
 
-Em algum lugar do campus, muito longe dali, uma voz gritou "EU VOU PRA ESCOLA, MÃE!" e uma explosão de confete foi ouvida.
+Em algum lugar do campus, muito longe dali, uma voz gritou "Eu vou pra escola, mãe!" e uma explosão de confete foi ouvida.
 
 Arthur fechou os olhos.
 
@@ -9700,9 +9698,9 @@ Arthur encostou a testa na mesa.
 
 Sylvie, enrolada no travesseiro dele, falou em sua mente com a voz mais satisfeita do mundo:
 
-*"Vai ser um semestre longo, papai."*
+*Vai ser um semestre longo, papai.*
 
-*"Nem me fala, Sylv. Nem me fala."*
+*Nem me fala, Sylv. Nem me fala.*
 
 ## Capítulo 24 — Conquista, a Fera Desperta e a Enfermaria
 
@@ -9710,9 +9708,9 @@ O terceiro dia na Academia Xyrus começou com Arthur andando pelos corredores da
 
 As salas da ala avançada eram diferentes. Os corredores eram mais largos, as paredes tinham runas de contenção gravadas em prata, e o próprio ar parecia carregado de mana condensada, resquício de anos de treinos que nenhum calouro tinha permissão de assistir.
 
-*"Papai, aqui tem cheiro de gente forte"*, disse Sylvie na mente dele, as orelhinhas de raposa girando para os lados.
+*Papai, aqui tem cheiro de gente forte*, disse Sylvie na mente dele, as orelhinhas de raposa girando para os lados.
 
-*"Gente forte para o padrão daqui, Sylv. Fica de olho mesmo assim."*
+*Gente forte para o padrão daqui, Sylv. Fica de olho mesmo assim.*
 
 ---
 
@@ -9754,9 +9752,9 @@ Claire piscou, o braço ainda em volta do pescoço de Arthur.
 
 — Hã? Ela está de mau humor hoje.
 
-*"Papai"*, disse Sylvie, com uma voz que parecia estar segurando uma risada. *"A Tess ficou com cara de quem comeu limão."*
+*Papai*, disse Sylvie, com uma voz que parecia estar segurando uma risada. *A Tess ficou com cara de quem comeu limão.*
 
-*"Eu percebi, Sylv. Obrigado."*
+*Eu percebi, Sylv. Obrigado.*
 
 — A gente devia ir para lá também — disse Curtis, apontando para o centro do pátio, onde os alunos começavam a se reunir.
 
@@ -9800,9 +9798,9 @@ Do outro lado da linha, Arthur quase conseguiu ouvir o Slayer sorrindo por baixo
 
 — Copiado.
 
-*"Papai vai mandar o fedido para longe?"*, perguntou Sylvie.
+*Papai vai mandar o fedido para longe?*, perguntou Sylvie.
 
-*"Bem longe, Sylv. Bem longe mesmo."*
+*Bem longe, Sylv. Bem longe mesmo.*
 
 ---
 
@@ -9848,9 +9846,9 @@ O pátio explodiu em murmúrios.
 
 — Como isso é possível? — gritou outro, um garoto alto com o emblema de uma casa nobre menor. — Até alguns veteranos não chegam a lecionar, mas esse calouro magrelo vai?!
 
-*"Papai não é magrelo"*, rosnou Sylvie mentalmente. *"Papai é compacto."*
+*Papai não é magrelo*, rosnou Sylvie mentalmente. *Papai é compacto.*
 
-*"Valeu, Sylv."*
+*Valeu, Sylv.*
 
 Foi então que o chão vibrou.
 
@@ -9896,7 +9894,7 @@ Glory se virou de novo para a turma.
 
 E um coro de seis, sete, oito vozes se ergueu atrás deles:
 
-— É ISSO AÍ!
+— É isso aí!
 
 Glory sorriu como uma raposa que acabou de ver a porta do galinheiro aberta.
 
@@ -9908,15 +9906,15 @@ Arthur soltou um suspiro longo.
 
 — Ah, vamos lá... — Glory abriu os braços. — Vai ser divertido! Você é um calouro em uma turma avançada. Não há tratamento especial aqui. Só precisa demonstrar suas qualificações com uma demonstração, é apenas o que é justo. Certo, turma?
 
-— ISSO AÍ! — gritaram quinze vozes de uma vez.
+— Isso aí! — gritaram quinze vozes de uma vez.
 
 Arthur fechou os olhos por um instante. Respirou fundo. Abriu.
 
 — Tá bom. — Ele virou a cabeça para o lado. — Slayer, chama umas cinco equipes médicas. Vai precisar.
 
-— Já estou chamando. — O Slayer levou a mão ao lado do capacete. — VEGA, cinco equipes médicas para o pátio de treino da ala avançada. Prioridade dois. Leves e rápidas.
+— Já estou chamando. — O Slayer levou a mão ao lado do capacete. — Vega, cinco equipes médicas para o pátio de treino da ala avançada. Prioridade dois. Leves e rápidas.
 
-*"Confirmado, Slayer"*, respondeu a voz sintética de VEGA no comunicador. *"Equipes Médicas 1 a 5 a caminho. Tempo estimado: quarenta segundos."*
+— Confirmado, Slayer — respondeu a voz sintética de Vega no comunicador. — Equipes médicas 1 a 5 a caminho. Tempo estimado: quarenta segundos.
 
 Os alunos riram, achando que era piada.
 
@@ -9986,7 +9984,7 @@ Arthur hesitou por uma fração de segundo.
 
 — Eu cuido da Tessia.
 
-*"Papai"*, disse Sylvie. *"Alguma coisa está estranha com a Tess. A mana dela está... agitada."*
+*Papai*, disse Sylvie. *Alguma coisa está estranha com a Tess. A mana dela está... agitada.*
 
 Arthur olhou para o outro lado do campo. Tessia estava junto do time dela, mas com os ombros tensos, a mão apertando o próprio braço, a respiração um pouco rápida demais. Clive falava com ela, e ela respondia, mas os olhos estavam distantes.
 
@@ -9998,7 +9996,7 @@ Ele não sabia. Ainda não.
 
 ### O Início da Conquista
 
-— Barreiras ativadas! — gritou Glory, de cima do grifo, sobrevoando o campo. Torch voava em círculos acima dela. — Três... dois... um... CONQUISTA!
+— Barreiras ativadas! — gritou Glory, de cima do grifo, sobrevoando o campo. Torch voava em círculos acima dela. — Três... dois... um... Conquista!
 
 O campo explodiu.
 
@@ -10006,7 +10004,7 @@ Do lado sul, quinze alunos avançaram ao mesmo tempo: uma linha de conjuradores 
 
 Grawder rugiu, e Curtis montou nele.
 
-— AVANTE! — gritou o príncipe.
+— Avante! — gritou o príncipe.
 
 Do lado norte, ninguém se mexeu. Por dois segundos inteiros.
 
@@ -10014,7 +10012,7 @@ E então o Slayer deu um passo à frente, e o chão afundou embaixo da bota dele
 
 Jin Mori já estava no ar. Ele vinha voando por cima dos outros alunos, rindo, girando um bastão comum de treino como se fosse a Yeoui.
 
-— SLAYER!
+— Slayer!
 
 O Slayer não disse nada. Só ergueu o punho.
 
@@ -10160,13 +10158,13 @@ Um rugido sacudiu o campo.
 
 Grawder vinha correndo na direção de Arthur, com Curtis montado nele, a espada do príncipe erguida e envolta em chamas.
 
-— ARTHUR! — gritou Curtis. — PREPARE-SE!
+— Arthur! — gritou Curtis. — Prepare-se!
 
-*"Papai"*, disse Sylvie, ainda sobre o cristal. *"Eu cuido do gatinho."*
+*Papai*, disse Sylvie, ainda sobre o cristal. *Eu cuido do gatinho.*
 
-*"Sylv, não machuca ele."*
+*Sylv, não machuca ele.*
 
-*"Eu não vou machucar. Só vou lembrar ele quem manda."*
+*Eu não vou machucar. Só vou lembrar ele quem manda.*
 
 Sylvie pulou do cristal, cresceu mais um pouco no ar e soltou um único rosnado. Não alto. Não feroz. Só... antigo. Um som que vinha de uma linhagem de dragões que dominou os céus quando os ancestrais dos leões mundiais ainda eram gatos de pântano.
 
@@ -10208,7 +10206,7 @@ Eram verdes. Totalmente verdes. Sem pupila. Brilhando como musgo ao luar.
 
 — Não... — Arthur deu um passo à frente. — Não, não, não...
 
-*"Papai!"*, gritou Sylvie na mente dele. *"É a vontade da árvore grande! Ela está acordando!"*
+*Papai!*, gritou Sylvie na mente dele. *É a vontade da árvore grande! Ela está acordando!*
 
 — A vontade bestial... — murmurou Arthur. — Ela está no estágio de assimilação. O corpo dela não está aguentando.
 
@@ -10226,7 +10224,7 @@ As raízes explodiram para fora.
 
 Dezenas delas, grossas como troncos, rasgando o chão do pátio, arremessando terra e grama para todos os lados. Uma acertou Clive em cheio, e a barreira pessoal dele estourou como bolha de sabão. Ele voou dez metros e caiu na arquibancada, onde dois médicos da Baluarte o seguraram.
 
-— TODOS PARA TRÁS! — gritou Glory, de cima do grifo, mergulhando. — PAREM O JOGO! PAREM...
+— Todos para trás! — gritou Glory, de cima do grifo, mergulhando. — Parem o jogo! Parem...
 
 Uma raiz se ergueu como um chicote e acertou a asa do grifo. O animal guinchou e desviou bruscamente, e Torch soltou um jato de fogo contra a raiz, que só se encolheu por um instante antes de voltar a crescer.
 
@@ -10242,9 +10240,9 @@ Vergil estava parado na frente do garoto, a Yamato desembainhada pela primeira v
 
 O garoto saiu.
 
-— DANTE! — gritou Arthur. — EVACUA OS ALUNOS! JIN WOO, SOMBRAS EM TODO MUNDO!
+— Dante! — gritou Arthur. — Evacua os alunos! Jin Woo, sombras em todo mundo!
 
-— Já estou nisso! — Dante agarrou dois alunos pelos colarinhos e os arremessou em direção aos médicos com precisão perfeita. — PEGUEM!
+— Já estou nisso! — Dante agarrou dois alunos pelos colarinhos e os arremessou em direção aos médicos com precisão perfeita. — Peguem!
 
 As sombras de Sung Jin Woo se espalharam pelo campo, e cavaleiros negros brotaram ao lado de cada aluno, cobrindo-os com escudos, puxando-os para longe das raízes.
 
@@ -10282,13 +10280,13 @@ Ele não esperou.
 
 Arthur atravessou o campo em linha reta. Uma raiz desceu sobre ele, e ele cortou com a Música do Amanhecer sem diminuir. Outra veio por baixo, e ele pisou nela e usou como rampa. A gravidade se dobrou embaixo das botas dele e ele subiu pela cúpula de raízes como se estivesse correndo no chão.
 
-*"PAPAI!"*, gritou Sylvie. *"VOCÊ VAI SE MACHUCAR!"*
+*Papai!*, gritou Sylvie. *Você vai se machucar!*
 
-*"Fica com o Slayer, Sylv! Protege as arquibancadas!"*
+*Fica com o Slayer, Sylv! Protege as arquibancadas!*
 
-*"MAS..."*
+*Mas...*
 
-*"VAI!"*
+*Vai!*
 
 Ele chegou no topo da cúpula. Lá embaixo, no centro, Tessia estava com os braços erguidos, lágrimas verdes escorrendo dos olhos vazios. Acima dela, a lança estava completa. Começando a descer.
 
@@ -10302,7 +10300,7 @@ E pulou.
 
 Não para cima da lança. Para dentro da trajetória dela. Entre a lança e as arquibancadas.
 
-— ARTHUR! — gritaram três vozes ao mesmo tempo: Curtis, Claire e Glory.
+— Arthur! — gritaram três vozes ao mesmo tempo: Curtis, Claire e Glory.
 
 A lança desceu.
 
@@ -10336,7 +10334,7 @@ No centro da cúpula, as raízes caíram ao mesmo tempo. Os olhos de Tessia volt
 
 Ela viu Arthur caindo do céu, de costas, o braço esquerdo dobrado num ângulo que não deveria existir, a palma direita em carne viva, sangue escorrendo do nariz e dos ouvidos.
 
-— ART!
+— Art!
 
 Ele bateu no chão a três metros dela. Não se mexeu.
 
@@ -10348,7 +10346,7 @@ O pátio ficou em silêncio.
 
 E então explodiu de movimento.
 
-— EQUIPE MÉDICA! — rugiu o Slayer, a voz amplificada pelo capacete fazendo a terra tremer. — AGORA!
+— Equipe médica! — rugiu o Slayer, a voz amplificada pelo capacete fazendo a terra tremer. — Agora!
 
 As cinco equipes já estavam correndo antes de ele terminar a frase. Dois médicos chegaram em Arthur ao mesmo tempo, drones médicos zumbindo sobre ele, escaneando, injetando. Outros dois foram até Tessia, que tentava se arrastar até Arthur e desmaiou no meio do caminho.
 
@@ -10390,11 +10388,11 @@ Abriu os olhos devagar. O teto era branco. Havia cheiro de ervas medicinais mist
 
 E em cima do peito dele, com as quatro patas plantadas e a cara a dois centímetros do nariz dele, estava Sylvie.
 
-*"Hmmm..."*
+*Hmmm...*
 
 — O... o que...? — murmurou Arthur, a voz rouca.
 
-*"O papai é um idiota!"*, explodiu a voz dela na mente dele, tão alta que ele fez uma careta. *"Acha que é muito forte, mas continua quase morrendo sempre! O que a Sylvie faria sem o papai?!"*
+*O papai é um idiota!*, explodiu a voz dela na mente dele, tão alta que ele fez uma careta. *Acha que é muito forte, mas continua quase morrendo sempre! O que a Sylvie faria sem o papai?!*
 
 Os olhinhos dela estavam úmidos. Raposas não deveriam conseguir chorar. Dragões também não. Mas ali estava ela.
 
@@ -10402,11 +10400,11 @@ Os olhinhos dela estavam úmidos. Raposas não deveriam conseguir chorar. Dragõ
 
 Ele levantou a mão enfaixada, devagar, e tocou a cabeça dela. Sylvie empurrou o focinho contra a palma dele, com cuidado para não apertar o curativo.
 
-*"Promete que vai parar de pular na frente das coisas."*
+*Promete que vai parar de pular na frente das coisas.*
 
-*"...Eu não posso prometer isso, Sylv."*
+*...Eu não posso prometer isso, Sylv.*
 
-*"Eu sei"*, disse ela, e se deitou no peito dele, enrolando a cauda sobre o próprio focinho. *"Mas eu queria que você pudesse."*
+*Eu sei*, disse ela, e se deitou no peito dele, enrolando a cauda sobre o próprio focinho. *Mas eu queria que você pudesse.*
 
 — Admite, Arthur.
 
@@ -10629,7 +10627,7 @@ Um clarão tomou conta do quarto.
 
 Por um instante, Arthur não soube sequer onde estava. Sua visão ficou completamente branca, e o barulho o fez apertar os olhos com força.
 
-— DEADPOOL, SEU FILHO DA PUTA!
+— Deadpool, seu filho da puta!
 
 Deadpool guardou o equipamento, satisfeito com o resultado.
 
@@ -11257,7 +11255,7 @@ A Baluarte não era uma pequena companhia de aventureiros, nem uma força milita
 
 E todos eles estavam ali.
 
-As equipes ALFA a SIERRA haviam acompanhado a operação, junto dos Autobots e dos BTs. Os veículos de transporte permaneciam normalmente na Infinity Dreadnought, mas o restante do efetivo estava reunido ao redor da academia e da enfermaria.
+As equipes Alfa a Sierra haviam acompanhado a operação, junto dos Autobots e dos BTs. Os veículos de transporte permaneciam normalmente na Infinity Dreadnought, mas o restante do efetivo estava reunido ao redor da academia e da enfermaria.
 
 A presença deles não era uma pequena escolta.
 
@@ -13671,7 +13669,7 @@ Tinha quase dois metros de altura, o corpo feito de placas de metal escuro encai
 
 O golem inclinou a cabeça para o outro lado.
 
-— Ele não fala — disse Gideon. — Ainda. Mas aprende. É um golem de treinamento de nível sete. Foi feito para servir de adversário para os alunos aumentadores das turmas avançadas, com mana de núcleo próprio, uma camada de proteção de mana e um padrão de combate que se adapta ao oponente. Eu passei dois anos nele. — Ele finalmente levantou os olhos. — E eu preciso que você quebre ele.
+— Ele não fala — disse Gideon. — Ainda. Mas aprende. É um golem de treinamento de nível sete. Foi feito para servir de adversário para os alunos ampliadores das turmas avançadas, com mana de núcleo próprio, uma camada de proteção de mana e um padrão de combate que se adapta ao oponente. Eu passei dois anos nele. — Ele finalmente levantou os olhos. — E eu preciso que você quebre ele.
 
 — Quebrar?
 
@@ -13759,11 +13757,11 @@ Gideon estava olhando para os dois golens sentados na grama. Depois para Arthur.
 
 Arthur enxugou o rosto, devolveu a toalha para Elijah, pegou a bengala de volta e se apoiou nela antes de responder.
 
-— Primeiro, as juntas. Elas são o ponto mais fraco dele. Todo aumentador experiente vai mirar nas juntas, porque é onde as placas se encontram e onde a proteção de mana fica mais fina. Se o senhor reforçar as juntas, o Tobi vai durar o triplo.
+— Primeiro, as juntas. Elas são o ponto mais fraco dele. Todo ampliador experiente vai mirar nas juntas, porque é onde as placas se encontram e onde a proteção de mana fica mais fina. Se o senhor reforçar as juntas, o Tobi vai durar o triplo.
 
 Gideon anotou.
 
-— Segundo, o Tobi não consegue lançar magia elemental de ataque. Ele só bate. Isso é bom para treinar aumentadores, mas qualquer aluno conjurador vai ficar a dez metros de distância lançando feitiço até ele cair, e o Tobi nunca vai conseguir responder.
+— Segundo, o Tobi não consegue lançar magia elemental de ataque. Ele só bate. Isso é bom para treinar ampliadores, mas qualquer aluno conjurador vai ficar a dez metros de distância lançando feitiço até ele cair, e o Tobi nunca vai conseguir responder.
 
 Gideon anotou de novo, um pouco mais devagar.
 
@@ -13781,7 +13779,7 @@ Elijah olhou para Gideon. Depois para Cynthia. Depois para os dois golens sentad
 
 Gideon levantou a cabeça devagar.
 
-— Sabe, pirralho... eu pensava que o Tobi ia treinar com um aumentador. Não com a encarnação do diabo. — Ele fez uma pausa longa. — Algo mais?
+— Sabe, pirralho... eu pensava que o Tobi ia treinar com um ampliador. Não com a encarnação do diabo. — Ele fez uma pausa longa. — Algo mais?
 
 Arthur ia responder que não quando percebeu que ninguém estava mais olhando para os golens.
 
@@ -14377,7 +14375,7 @@ Ela congelou no meio do caminho e voltou a se levantar.
 
 Arthur se virou para o quadro e desenhou duas figuras simples, lado a lado. Dentro de cada uma, um círculo no lugar do esterno. Na figura da esquerda, desenhou linhas finas saindo do círculo e se espalhando pelo corpo. Na da direita, desenhou linhas que vinham de fora do corpo e entravam por ele.
 
-— Sim. Como todos vocês sabem, a diferença entre aumentadores e conjuradores está no fato de que a maioria dos aumentadores usa a mana do próprio núcleo, distribuída pelo corpo através dos canais de mana. — Ele bateu o giz na figura da esquerda. — Já os conjuradores usam diretamente a mana da atmosfera ao redor, através das veias de mana. — Bateu na da direita. — Sendo assim, por que os dois tipos de magos precisam meditar e absorver mana para o núcleo, se apenas os aumentadores usam principalmente a mana que absorvem?
+— Sim. Como todos vocês sabem, a diferença entre ampliadores e conjuradores está no fato de que a maioria dos ampliadores usa a mana do próprio núcleo, distribuída pelo corpo através dos canais de mana. — Ele bateu o giz na figura da esquerda. — Já os conjuradores usam diretamente a mana da atmosfera ao redor, através das veias de mana. — Bateu na da direita. — Sendo assim, por que os dois tipos de magos precisam meditar e absorver mana para o núcleo, se apenas os ampliadores usam principalmente a mana que absorvem?
 
 Silêncio.
 
@@ -14393,7 +14391,7 @@ Arthur sorriu.
 
 Lyra se sentou, ainda vermelha, mas com um brilho novo nos olhos.
 
-— O que os conjuradores estão fazendo, essencialmente — continuou Arthur, desenhando uma seta da figura da direita para fora dela —, é usar a própria mana, que eles codificaram com um feitiço específico, para dizer à mana do ambiente como ela deve se comportar. A mana do núcleo é a ordem. A mana do ar é o exército. — Ele largou o giz. — Dito isso, se os conjuradores usam menos mana do núcleo do que os aumentadores quando lançam um feitiço, a cor do núcleo de um mago é realmente um método preciso para medir o nível dele?
+— O que os conjuradores estão fazendo, essencialmente — continuou Arthur, desenhando uma seta da figura da direita para fora dela —, é usar a própria mana, que eles codificaram com um feitiço específico, para dizer à mana do ambiente como ela deve se comportar. A mana do núcleo é a ordem. A mana do ar é o exército. — Ele largou o giz. — Dito isso, se os conjuradores usam menos mana do núcleo do que os ampliadores quando lançam um feitiço, a cor do núcleo de um mago é realmente um método preciso para medir o nível dele?
 
 Dessa vez, a turma não ficou em silêncio.
 
@@ -14415,7 +14413,7 @@ Na fileira da frente, Clive Graves fingia não estar interessado.
 
 Estava.
 
-— Enquanto vocês guardam essa dúvida na cabeça — disse Arthur, e a turma ficou em silêncio de novo —, eu vou precisar de seis voluntários que tenham afinidade elemental. Desçam aqui e façam uma fila. Conjuradores à minha esquerda. Aumentadores à minha direita.
+— Enquanto vocês guardam essa dúvida na cabeça — disse Arthur, e a turma ficou em silêncio de novo —, eu vou precisar de seis voluntários que tenham afinidade elemental. Desçam aqui e façam uma fila. Conjuradores à minha esquerda. Ampliadores à minha direita.
 
 ### Absorver o que se lançou
 
@@ -14431,9 +14429,9 @@ Feyrith se levantou logo em seguida, quase tropeçando no próprio livro, e desc
 
 Depois deles, vieram outros quatro.
 
-Um menino pequeno do primeiro ano, de óculos redondos, conjurador de terra, tão nervoso que a voz dele saiu fina quando disse o próprio nome. Um elfo do segundo ano de cabelo escuro e olhar entediado, aumentador de fogo, que desceu as escadas com as mãos nos bolsos, como se estivesse fazendo um favor ao professor. Um garoto de cabelo espetado, também aumentador de fogo, que estalava os dedos o tempo todo. E Lyra Thornwell, a do rabo de cavalo, que desceu por último, aumentadora de fogo, com as mãos cheias de cicatrizes fechadas em punho.
+Um menino pequeno do primeiro ano, de óculos redondos, conjurador de terra, tão nervoso que a voz dele saiu fina quando disse o próprio nome. Um elfo do segundo ano de cabelo escuro e olhar entediado, ampliador de fogo, que desceu as escadas com as mãos nos bolsos, como se estivesse fazendo um favor ao professor. Um garoto de cabelo espetado, também ampliador de fogo, que estalava os dedos o tempo todo. E Lyra Thornwell, a do rabo de cavalo, que desceu por último, ampliadora de fogo, com as mãos cheias de cicatrizes fechadas em punho.
 
-Três conjuradores à esquerda. Três aumentadores à direita.
+Três conjuradores à esquerda. Três ampliadores à direita.
 
 E Deadpool, que também tinha descido e estava parado no meio da fila, exatamente entre os dois grupos.
 
@@ -14459,9 +14457,9 @@ Arthur se virou para os seis.
 
 Kathyln assentiu e estendeu a mão. Uma pequena esfera de água se formou acima da palma dela, girando devagar, perfeitamente redonda. Feyrith fez o mesmo, com uma esfera um pouco maior e um pouco menos estável. O menino de óculos fechou os olhos com força e, depois de três tentativas, conseguiu fazer uma pedrinha do tamanho de uma noz flutuar acima dos dedos.
 
-Do outro lado, os três aumentadores acenderam pequenas chamas nas mãos.
+Do outro lado, os três ampliadores acenderam pequenas chamas nas mãos.
 
-— Ótimo — disse Arthur. — Agora... aumentadores, lancem os feitiços. Na direção da parede da arena.
+— Ótimo — disse Arthur. — Agora... ampliadores, lancem os feitiços. Na direção da parede da arena.
 
 Os três se entreolharam e obedeceram. Três bolas de fogo do tamanho de um punho cruzaram a arena e se desfizeram contra a parede de pedra, com pequenos estalos de faísca, sem nem acender as runas de proteção.
 
@@ -14507,7 +14505,7 @@ Mas, antes que ela pudesse fazer a pergunta, a plateia começou a protestar.
 
 — Isso é impossível!
 
-— Além disso, todo mundo sabe que só aumentadores de alto nível conseguem lançar feitiços de longa distância! Por que a gente estaria treinando isso?
+— Além disso, todo mundo sabe que só ampliadores de alto nível conseguem lançar feitiços de longa distância! Por que a gente estaria treinando isso?
 
 Arthur não respondeu.
 
@@ -14515,7 +14513,7 @@ Estendeu a mão livre, a que não segurava a bengala, e fez um pequeno movimento
 
 O elfo de cabelo escuro, que continuava com as mãos nos bolsos, soltou uma risada curta pelo nariz.
 
-— Você acha mesmo que a gente vai ficar impressionado só com isso? — Ele inclinou a cabeça. — Quando chegam no núcleo laranja, a maioria dos aumentadores consegue fazer isso.
+— Você acha mesmo que a gente vai ficar impressionado só com isso? — Ele inclinou a cabeça. — Quando chegam no núcleo laranja, a maioria dos ampliadores consegue fazer isso.
 
 — Está certo — concordou Arthur, olhando para o redemoinho. — Isso não foi tão difícil.
 
@@ -14539,7 +14537,7 @@ O cabelo de Feyrith ficou em pé.
 
 O elfo de cabelo escuro tinha tirado as mãos dos bolsos.
 
-— ...Dos aumentadores de núcleo laranja — disse Arthur, abaixando a mão —, vocês nunca viram alguém capaz disso.
+— ...Dos ampliadores de núcleo laranja — disse Arthur, abaixando a mão —, vocês nunca viram alguém capaz disso.
 
 Ninguém respondeu.
 
