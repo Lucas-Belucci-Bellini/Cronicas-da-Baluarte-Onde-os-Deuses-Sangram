@@ -70,16 +70,17 @@ def main():
                           'paineis': ps, 'prontos': sum(1 for x in ps if x['img'])})
         arcos.append({'n': meta['n'], 'titulo': meta['titulo'], 'caps': lista})
         # Página de teste: só painéis que já existem, com o texto copiado do capítulo original.
-        for t in sorted(pasta.glob('teste-cap-*.json')):
+        for t in sorted(pasta.glob('teste-cap-*.json')) + sorted(pasta.glob('cap-*/pagina.json')):
             dados = json.loads(t.read_text(encoding='utf-8'))
             por_id = {x['id']: x for ps in caps.values() for x in ps}
             tps = []
             for q in dados['paineis']:
-                base = por_id[q['id']]
-                tps.append({'id': q['id'], 'ar': base['ar'],
-                            'img': None if q.get('fora') or base['fora'] else base['img'],
+                base = por_id.get(q['id'], {'ar': q.get('ar', '16:9'), 'img': None, 'fora': ''})
+                img = (CDN + q['img'] + '.png') if q.get('img') else base['img']
+                tps.append({'id': q['id'], 'ar': q.get('ar', base['ar']),
+                            'img': None if q.get('fora') or base['fora'] else img,
                             'fora': q.get('fora', ''), 'textos': q['textos']})
-            testes.append({'arco': meta['n'], 'id': t.stem.replace('teste-cap-', ''),
+            testes.append({'arco': meta['n'], 'id': t.stem.replace('teste-cap-', '') if t.stem != 'pagina' else t.parent.name,
                            'titulo': dados['titulo'], 'nota': dados.get('nota', ''), 'paineis': tps})
     destino = RAIZ / 'site/public/manhwa/indice.json'
     destino.parent.mkdir(parents=True, exist_ok=True)
