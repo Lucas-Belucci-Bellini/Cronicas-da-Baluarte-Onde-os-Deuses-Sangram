@@ -15,8 +15,8 @@
       {"tipo": "n", "txt": "Raleigh e Mako se conectaram. Desta vez, não houve incidentes. O Drift foi profundo e, apesar do vislumbre do trauma de Mako, a conexão foi perfeita."}]},
     {"id": "c01p05", "textos": [
       {"tipo": "caixa", "txt": "ALERTA! ALERTA DE INTRUSÃO KAIJU! Classificação: Desconhecida! Posição: 15 km a Leste do Shatterdome. Assinatura: Energia dimensional maciça. Sem precedentes!"},
-      {"tipo": "caixa", "txt": "ALERTA DE INTRUSÃO KAIJU! Classificação: Desconhecida! 15 km a Leste", "pos": [17.5, 30, 20.5, 19]},
-      {"tipo": "f", "quem": "Marechal Pentecost", "txt": "Não pode ser. Onde está o sinal da Fenda? Este é um portal totalmente novo!", "pos": [68, 2, 30, 28]}]},
+      {"tipo": "caixa", "txt": "Alerta de intrusão Kaiju! 15 km a Leste", "pos": [17, 29, 22, 20]},
+      {"tipo": "f", "quem": "Marechal Pentecost", "txt": "Não pode ser. Onde está o sinal da Fenda? Este é um portal totalmente novo!", "pos": [66, 0, 34, 35]}]},
     {"id": "c01p06", "textos": [
       {"tipo": "n", "txt": "Todos os pilotos foram imediatamente para a área de lançamento, um heliponto maciço na cobertura do Shatterdome."},
       {"tipo": "f", "quem": "Chuck Hansen", "txt": "O que é aquilo? Não parece vir da Fenda. Parece... mais antigo. Mais cruel."}]},
@@ -34,7 +34,7 @@
       {"tipo": "f", "quem": "Raleigh Becket (para Mako)", "txt": "O que ele está fazendo? Ele vai... ele vai lutar com a coisa corpo a corpo?"}]},
     {"id": "c01p12", "textos": [
       {"tipo": "n", "txt": "Com um rugido mecânico que parecia uma sentença de morte, o braço esquerdo do DEUS IRAE se estendeu, materializando o que só podia ser descrito como uma Motosserra do Gênesis."},
-      {"tipo": "sfx", "txt": "AAAAHH!", "pos": [44, 60, 16, 17]}]},
+      {"tipo": "sfx", "txt": "AAAHH!", "pos": [43, 59, 18, 18]}]},
     {"id": "c01p13", "textos": [
       {"tipo": "f", "quem": "Raleigh Becket", "txt": "Isso... isso não é uma máquina de defesa. Isso é uma... máquina de caça."},
       {"tipo": "f", "quem": "Mako Mori", "txt": "Ele... ele fez um 'Glory Kill' com um robô de 160 metros."},

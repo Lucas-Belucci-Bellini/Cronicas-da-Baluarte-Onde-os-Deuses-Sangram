@@ -1095,11 +1095,11 @@ dialog.arm-ficha::backdrop { background: rgb(3 4 6 / 0.78); backdrop-filter: blu
 .mh-tele { background: #fff7da; border: 2px solid #d6a24a; box-shadow: 0 0 14px #d6a24a; }
 .mh-nota { margin: 12px auto 0; max-width: 560px; color: var(--texto-fraco); font: 400 14px/1.5 var(--fonte-ui); }
 .mh-so-texto { padding: 18px 0 6px; background: #000; }
-.mh-sobre { position: absolute; margin: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 2%; overflow: hidden; font: 700 clamp(9px, 2.1vw, 15px)/1.25 var(--fonte-ui); }
+.mh-sobre { position: absolute; margin: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 2%; overflow: hidden; font: 700 clamp(8px, 1.75vw, 13px)/1.2 var(--fonte-ui); }
 .mh-sobre b { display: block; font-size: 0.75em; color: #6b6b6b; }
-.mh-sobre-f { background: #fff; color: #111; border: 2px solid #111; border-radius: 50%; padding: 4% 6%; }
+.mh-sobre-f { background: #fff; color: #111; border: 2px solid #111; border-radius: 46%; padding: 3% 7%; }
 .mh-sobre-caixa { background: #2a0608; color: #ffd34d; border: 2px solid #ff3b30; text-transform: uppercase; }
-.mh-sobre-sfx { color: #e8f4ff; font: 900 clamp(16px, 5vw, 40px)/1 Impact, 'Arial Black', sans-serif; -webkit-text-stroke: 1.5px #0b1a33; text-shadow: 2px 2px 0 #12306b; transform: rotate(-8deg); background: radial-gradient(closest-side, rgba(20,22,40,.95), rgba(20,22,40,.85) 70%, transparent); }
+.mh-sobre-sfx { color: #e8f4ff; font: 900 clamp(14px, 3.6vw, 30px)/1 Impact, 'Arial Black', sans-serif; overflow: visible; white-space: nowrap; -webkit-text-stroke: 1.5px #0b1a33; text-shadow: 2px 2px 0 #12306b; transform: rotate(-8deg); background: radial-gradient(closest-side, rgba(20,22,40,.95), rgba(20,22,40,.85) 70%, transparent); }
 .mh-nav { display: flex; justify-content: space-between; gap: 10px; padding: 18px 14px 0; }
 .mh-nav .botao { min-width: 0; }
 @media (max-width: 600px) { .mh-balao { font-size: 15px; max-width: 94%; } }
