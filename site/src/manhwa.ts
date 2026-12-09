@@ -7,11 +7,16 @@ export interface TextoPainel {
   tipo: 'n' | 'f' | 'sfx' | 'caixa' | 'pensa' | 'grito' | 'tele';
   quem?: string;
   txt: string;
+  /** Posição sobre a imagem, em % do quadro: [esquerda, topo, largura, altura]. Serve para cobrir texto
+   *  que veio desenhado na imagem (ex.: em coreano) sem mexer no arquivo original. */
+  pos?: [number, number, number, number];
 }
 export interface Painel {
   id: string;
   ar: string;
   img: string | null;
+  /** Motivo de o painel existir mas ficar fora da leitura (só o texto aparece). */
+  fora?: string;
   textos: TextoPainel[];
 }
 export interface CapManhwa {
@@ -26,7 +31,19 @@ export interface ArcoManhwa {
   caps: CapManhwa[];
 }
 
-let indice: { arcos: ArcoManhwa[] } | null = null;
+export interface TesteManhwa {
+  arco: number;
+  id: string;
+  titulo: string;
+  nota: string;
+  paineis: Painel[];
+}
+export interface IndiceManhwa {
+  arcos: ArcoManhwa[];
+  testes?: TesteManhwa[];
+}
+
+let indice: IndiceManhwa | null = null;
 
 export async function carregarManhwa(base: string) {
   if (!indice) {
@@ -47,24 +64,40 @@ function balao(t: TextoPainel, esc: Esc) {
   return `<p class="mh-${t.tipo}">${esc(t.txt)}</p>`;
 }
 
+function sobre(t: TextoPainel, esc: Esc) {
+  const [x, y, w, h] = t.pos!;
+  const quem = t.quem ? `<b>${esc(t.quem)}</b>` : '';
+  return `<p class="mh-sobre mh-sobre-${t.tipo}" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%">${quem}${esc(t.txt)}</p>`;
+}
+
 function painel(p: Painel, esc: Esc) {
-  const cima = p.textos.filter((t) => t.tipo === 'n' || t.tipo === 'caixa');
-  const meio = p.textos.filter((t) => t.tipo === 'sfx');
-  const baixo = p.textos.filter((t) => !cima.includes(t) && !meio.includes(t));
+  const livres = p.textos.filter((t) => !t.pos);
+  const fixos = p.textos.filter((t) => t.pos);
+  if (!p.img && p.fora) {
+    return `<figure class="mh-painel mh-so-texto" id="${esc(p.id)}">
+      <div class="mh-topo">${livres.map((t) => balao(t, esc)).join('')}</div>
+    </figure>`;
+  }
+  const cima = livres.filter((t) => t.tipo === 'n' || t.tipo === 'caixa');
+  const meio = livres.filter((t) => t.tipo === 'sfx');
+  const baixo = livres.filter((t) => !cima.includes(t) && !meio.includes(t));
   const figura = p.img
     ? `<img src="${esc(p.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
     : `<span class="mh-falta">Painel ainda não gerado</span>`;
   return `<figure class="mh-painel" id="${esc(p.id)}">
     ${cima.length ? `<div class="mh-topo">${cima.map((t) => balao(t, esc)).join('')}</div>` : ''}
-    <div class="mh-quadro" style="aspect-ratio:${proporcao(p.ar)}">${figura}${meio.map((t) => balao(t, esc)).join('')}</div>
+    <div class="mh-quadro" style="aspect-ratio:${proporcao(p.ar)}">${figura}${meio.map((t) => balao(t, esc)).join('')}${fixos.map((t) => sobre(t, esc)).join('')}</div>
     ${baixo.length ? `<figcaption class="mh-falas">${baixo.map((t) => balao(t, esc)).join('')}</figcaption>` : ''}
   </figure>`;
 }
 
 /** Índice: todos os arcos e capítulos, com quantos painéis já têm imagem. */
-export function htmlIndiceManhwa(d: { arcos: ArcoManhwa[] }, esc: Esc) {
+export function htmlIndiceManhwa(d: IndiceManhwa, esc: Esc) {
   if (!d.arcos.length) return `<p>Nenhum arco adaptado ainda.</p>`;
-  return d.arcos
+  const testes = (d.testes ?? [])
+    .map((t) => `<p><a class="botao" href="#/manhwa/teste/${t.arco}-${encodeURIComponent(t.id)}">${esc(t.titulo)}</a></p>`)
+    .join('');
+  return testes + d.arcos
     .map((a) => {
       const tot = a.caps.reduce((s, c) => s + c.paineis.length, 0);
       const ok = a.caps.reduce((s, c) => s + c.prontos, 0);
@@ -83,7 +116,7 @@ export function htmlIndiceManhwa(d: { arcos: ArcoManhwa[] }, esc: Esc) {
 }
 
 /** Um capítulo em rolagem vertical, com navegação para o anterior e o próximo. */
-export function htmlCapManhwa(d: { arcos: ArcoManhwa[] }, nArco: number, idCap: string, esc: Esc) {
+export function htmlCapManhwa(d: IndiceManhwa, nArco: number, idCap: string, esc: Esc) {
   const arco = d.arcos.find((a) => a.n === nArco);
   const i = arco ? arco.caps.findIndex((c) => c.id === idCap) : -1;
   if (!arco || i < 0) return null;
@@ -99,5 +132,17 @@ export function htmlCapManhwa(d: { arcos: ArcoManhwa[] }, nArco: number, idCap: 
     <header class="mh-cabeca"><p>Arco ${arco.n} · ${esc(arco.titulo)}</p><h1>${esc(cap.titulo)}</h1></header>
     ${cap.paineis.map((p) => painel(p, esc)).join('')}
     ${nav}
+  </article>`;
+}
+
+/** Página de teste: só painéis que já existem, com o texto copiado do capítulo original. */
+export function htmlTesteManhwa(d: IndiceManhwa, chave: string, esc: Esc) {
+  const t = (d.testes ?? []).find((x) => `${x.arco}-${x.id}` === chave);
+  if (!t) return null;
+  return `<article class="mh-leitor">
+    <header class="mh-cabeca"><p>Arco ${t.arco} · teste de montagem</p><h1>${esc(t.titulo)}</h1>
+    ${t.nota ? `<p class="mh-nota">${esc(t.nota)}</p>` : ''}</header>
+    ${t.paineis.map((p) => painel(p, esc)).join('')}
+    <nav class="mh-nav" aria-label="Manhwa"><span></span><a class="botao" href="#/manhwa">Índice</a><span></span></nav>
   </article>`;
 }

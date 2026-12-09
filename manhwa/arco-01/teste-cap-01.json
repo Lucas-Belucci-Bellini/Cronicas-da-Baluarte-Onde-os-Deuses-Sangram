@@ -1,0 +1,53 @@
+{
+  "titulo": "Página de teste: Cap 1, Círculo de Fogo: A Chegada do Caos",
+  "nota": "Só painéis que já existiam, sem gerar nem redesenhar nada. Narração e falas copiadas do capítulo 1 original (historias/cronicas-da-baluarte/01-a-chegada-do-caos.md). Três painéis ficaram de fora porque reproduzem o design oficial de personagens de franquia; no lugar deles entra só o texto do capítulo.",
+  "paineis": [
+    {"id": "c01p01", "textos": [
+      {"tipo": "n", "txt": "A história humana havia mudado para sempre no dia 10 de agosto de 2013, quando o primeiro Kaiju emergiu da Fenda, uma fissura interdimensional no fundo do Oceano Pacífico."},
+      {"tipo": "n", "txt": "O monstro, nomeado Trespasser, varreu San Francisco, revelando que a Terra não estava sozinha e que éramos frágeis."}]},
+    {"id": "c01p02", "textos": [
+      {"tipo": "n", "txt": "A resposta da humanidade foi o Programa Jaeger. O mundo uniu recursos e mentes para construir guerreiros de 80 metros de altura, titãs pilotados por dois tripulantes conectados por uma \"ponte mental\" chamada Drift."}]},
+    {"id": "c01p03", "fora": "O Jaeger destruído na imagem é o Gipsy Danger do filme.", "textos": [
+      {"tipo": "n", "txt": "Mas o inimigo se adaptou. Os Kaiju se tornaram maiores, mais fortes, e a escala dos ataques aumentou. Em 2020, em Anchorage, Alasca, a tragédia atingiu os irmãos Yancy e Raleigh Becket: um Kaiju de Categoria 3, Knifehead, destruiu o Gipsy Danger e matou Yancy, forçando Raleigh a uma aposentadoria amarga."},
+      {"tipo": "n", "txt": "Quatro anos depois, em Sydney, Austrália, o Marechal Stacker Pentecost liderava a defesa. [...] Ele encontrou Raleigh Becket."}]},
+    {"id": "c01p04", "textos": [
+      {"tipo": "n", "txt": "Raleigh foi levado para o Shatterdome de Hong Kong, o último bastião de resistência da PPDC."},
+      {"tipo": "n", "txt": "Raleigh e Mako se conectaram. Desta vez, não houve incidentes. O Drift foi profundo e, apesar do vislumbre do trauma de Mako, a conexão foi perfeita."}]},
+    {"id": "c01p05", "textos": [
+      {"tipo": "caixa", "txt": "ALERTA! ALERTA DE INTRUSÃO KAIJU! Classificação: Desconhecida! Posição: 15 km a Leste do Shatterdome. Assinatura: Energia dimensional maciça. Sem precedentes!"},
+      {"tipo": "caixa", "txt": "ALERTA DE INTRUSÃO KAIJU! Classificação: Desconhecida! 15 km a Leste", "pos": [17.5, 30, 20.5, 19]},
+      {"tipo": "f", "quem": "Marechal Pentecost", "txt": "Não pode ser. Onde está o sinal da Fenda? Este é um portal totalmente novo!", "pos": [68, 2, 30, 28]}]},
+    {"id": "c01p06", "textos": [
+      {"tipo": "n", "txt": "Todos os pilotos foram imediatamente para a área de lançamento, um heliponto maciço na cobertura do Shatterdome."},
+      {"tipo": "f", "quem": "Chuck Hansen", "txt": "O que é aquilo? Não parece vir da Fenda. Parece... mais antigo. Mais cruel."}]},
+    {"id": "c01p07", "textos": [
+      {"tipo": "n", "txt": "O Kaiju – na verdade, o Campeão do Inferno – ergueu uma de suas garras, que parecia poder cobrir um quarteirão inteiro, e soltou um rugido que fez o ar vibrar."}]},
+    {"id": "c01p08", "textos": [
+      {"tipo": "n", "txt": "Então, o inesperado aconteceu."},
+      {"tipo": "n", "txt": "Não era verde, nem azul, mas um brilho carmesim e branco puro, como a fúria concentrada de um bilhão de sóis."}]},
+    {"id": "c01p09", "textos": [
+      {"tipo": "n", "txt": "A aterrissagem foi um evento sísmico."},
+      {"tipo": "n", "txt": "O DEUS IRAE, o Titan de 160 metros do Doom Slayer, cravou suas botas reforçadas de metal na Baía de Hong Kong, bem na frente do Campeão do Inferno."}]},
+    {"id": "c01p10", "fora": "Mostra o Doom Slayer com a armadura oficial do jogo.", "textos": [
+      {"tipo": "n", "txt": "A escotilha de acesso no peito abriu com um hiss hidráulico, e o Doom Slayer, em sua armadura demoníaca (o Praetor Suit), estava no cockpit. Ele não perdeu tempo."}]},
+    {"id": "c01p11", "textos": [
+      {"tipo": "f", "quem": "Raleigh Becket (para Mako)", "txt": "O que ele está fazendo? Ele vai... ele vai lutar com a coisa corpo a corpo?"}]},
+    {"id": "c01p12", "textos": [
+      {"tipo": "n", "txt": "Com um rugido mecânico que parecia uma sentença de morte, o braço esquerdo do DEUS IRAE se estendeu, materializando o que só podia ser descrito como uma Motosserra do Gênesis."},
+      {"tipo": "sfx", "txt": "AAAAHH!", "pos": [44, 60, 16, 17]}]},
+    {"id": "c01p13", "textos": [
+      {"tipo": "f", "quem": "Raleigh Becket", "txt": "Isso... isso não é uma máquina de defesa. Isso é uma... máquina de caça."},
+      {"tipo": "f", "quem": "Mako Mori", "txt": "Ele... ele fez um 'Glory Kill' com um robô de 160 metros."},
+      {"tipo": "f", "quem": "Chuck Hansen", "txt": "Pai, olhe para aquilo. Aquele metal nem mesmo arranhou. É uma Categoria 5, e ele está brincando com ela. E o arsenal? De onde vieram aqueles... lançadores de mísseis gigantes que ele acabou de tirar da coxa?"},
+      {"tipo": "f", "quem": "Sasha Kaidanovsky (em russo)", "txt": "O inimigo do meu inimigo. Ele não se importa com a cidade. Ele se importa com a matança."}]},
+    {"id": "c01p14", "fora": "O gigante da imagem usa a armadura oficial do Doom Slayer.", "textos": [
+      {"tipo": "n", "txt": "O braço direito agarrou a metade superior do demônio. O braço esquerdo agarrou a metade inferior."},
+      {"tipo": "n", "txt": "Com uma exibição de força que teria destruído um Jaeger humano em pedaços, o Doom Slayer, através do DEUS IRAE, separou o corpo do Campeão do Inferno em dois pedaços imundos."}]},
+    {"id": "c01p15", "textos": [
+      {"tipo": "n", "txt": "A ameaça, maior do que um Categoria 4, estava morta em menos de noventa segundos."},
+      {"tipo": "pensa", "txt": "Ele olhou para o Shatterdome, seu olhar invisível transmitindo uma única mensagem: Se afaste do meu caminho."}]},
+    {"id": "c01p16", "textos": [
+      {"tipo": "n", "txt": "O Marechal Pentecost respirou fundo no Control Room. Ele acabara de testemunhar o poder de um verdadeiro predador."},
+      {"tipo": "f", "quem": "Marechal Pentecost", "txt": "Isso muda tudo. Descubram o que é aquela máquina. E descubram o que ele quer."}]}
+  ]
+}

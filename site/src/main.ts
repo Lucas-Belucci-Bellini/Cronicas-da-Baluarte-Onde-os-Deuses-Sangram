@@ -10,7 +10,7 @@ import {
   trocarImagens,
 } from './texto.ts';
 import { ELENCO, corDe, iniciais, personagemNoInicio, slugDe, type Personagem } from './personagens.ts';
-import { carregarManhwa, htmlCapManhwa, htmlIndiceManhwa } from './manhwa.ts';
+import { carregarManhwa, htmlCapManhwa, htmlIndiceManhwa, htmlTesteManhwa } from './manhwa.ts';
 import './estilo.css';
 
 // ============================================================ dados do build
@@ -1190,7 +1190,7 @@ async function rotear() {
         paginaApp();
         break;
       case 'manhwa':
-        await paginaManhwa(Number(partes[1] ?? 0), partes[2] ?? '');
+        await paginaManhwa(partes[1] ?? '', partes[2] ?? '');
         break;
       case 'arsenal':
         await paginaArsenal(params.get('s') ?? '', params.get('i') ?? '');
@@ -1207,9 +1207,11 @@ async function rotear() {
 
 // ============================================================ manhwa
 
-async function paginaManhwa(nArco: number, idCap: string) {
+async function paginaManhwa(p1: string, p2: string) {
   const d = await carregarManhwa(BASE);
-  const leitor = nArco && idCap ? htmlCapManhwa(d, nArco, idCap, esc) : null;
+  const nArco = Number(p1);
+  const leitor =
+    p1 === 'teste' ? htmlTesteManhwa(d, p2, esc) : nArco && p2 ? htmlCapManhwa(d, nArco, p2, esc) : null;
   if (leitor) {
     moldura(leitor, 'manhwa');
     return;
