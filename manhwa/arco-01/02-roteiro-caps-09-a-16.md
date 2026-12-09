@@ -17,7 +17,7 @@ P2 [16:9] (F06) / Vergil: "Ele usa a força com tática. Razoável." / Dante: "V
 P3 [3:4] (F06,F03) / Chief: "Marechal, o Gipsy não devia resistir àquele ácido. Ele está melhorando suas defesas sem avisar." / Pentecost: "Aceito o risco, Chief. Estamos vivos."
 P4 [9:16] (F01) O Deus Irae vira a cabeça para a cidade, o Otachi ao longe. / Slayer: "Entendido. A caçada começou."
 
-## Cap 10b A Caçada Urbana  (seção sem número no texto)
+### Cap 10, segunda parte: A Securitização do Espécime e a Caçada Urbana
 P1 [16:9] (F01,F05) O titã esmaga a perna do Leatherback na articulação. SFX: "KRUNCH" / Slayer: "Essa coisa ainda tem braços e pernas. Risco de fuga."
 P2 [4:5] (F04) Cherno e Crimson cercando o Kaiju inerte. / Slayer: "Guardem isso. É uma amostra viva." / Sasha: "Entendido."
 P3 [16:9] (F01) / Slayer: "Naves da UNSC: se o Otachi levantar voo, derrubem-no. Eu o quero no chão."
