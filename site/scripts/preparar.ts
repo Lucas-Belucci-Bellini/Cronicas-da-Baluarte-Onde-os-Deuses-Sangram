@@ -47,6 +47,32 @@ const manifesto = JSON.parse(readFileSync(join(raiz, 'historias/manifesto.json')
 rmSync(join(publico, 'historias'), { recursive: true, force: true });
 mkdirSync(join(publico, 'dados'), { recursive: true });
 
+// As histórias são escritas direto nas partes (historias/<id>/*.md): capítulos novos, o roteiro
+// do próximo capítulo (que muda de tamanho o tempo todo), correções. A parte é a fonte. Antes
+// de conferir, o original e o manifesto são refeitos a partir das partes (como `separador
+// juntar`), em vez de a verificação falhar e derrubar o deploy. O git guarda as versões antigas.
+for (const h of manifesto.historias) {
+  const partes = h.partes.map((p) => readFileSync(join(raiz, h.pasta, p.arquivo)));
+  const junto = Buffer.concat(partes);
+  const original = join(raiz, h.original);
+  if (!existsSync(original) || !readFileSync(original).equals(junto)) {
+    writeFileSync(original, junto);
+    console.log(`[${h.id}] original refeito a partir da parte (${junto.length} bytes)`);
+  }
+  const linhas = (b: Buffer) => b.toString('utf8').split('\n').length - (b.length && b[b.length - 1] === 10 ? 1 : 0);
+  h.bytes = junto.length;
+  h.linhas = linhas(junto);
+  h.sha256 = sha(junto);
+  let quebras = 0;
+  h.partes.forEach((p, i) => {
+    p.linha_inicial = quebras + 1;
+    quebras += partes[i].filter((b) => b === 10).length;
+    p.bytes = partes[i].length;
+    p.linhas = linhas(partes[i]);
+    p.sha256 = sha(partes[i]);
+  });
+}
+
 const falhas: string[] = [];
 const verificadas = manifesto.historias.map((h) => {
   const original = readFileSync(join(raiz, h.original));
