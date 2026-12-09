@@ -64651,9 +64651,19 @@ Gideon recolheu as esferas, ainda resmungando sozinho sobre recalibrar os sensor
 
 Arthur pensou por um instante.
 
-— Uma versão dele. Mais simples.
+— Não. Eles ainda não estão prontos para isso. Vou ensinar o que vem antes.
 
-— Ótimo. — Gideon assentiu, satisfeito. — Assim eles vão entender a diferença entre ter mana e saber usar mana. É uma diferença que a maioria dos professores desta academia nunca conseguiu explicar.
+— E o que vem antes?
+
+— Desfazer o que eles mesmos lançaram. Puxar um feitiço de volta para a mão depois que ele já saiu.
+
+Gideon parou de resmungar.
+
+— Absorver um feitiço já lançado? Isso é coisa de mago de núcleo branco, pirralho.
+
+— É coisa de quem entende de onde a mana vem. — Arthur deu de ombros. — Ninguém vai conseguir na primeira aula. Mas todo mundo vai sair pensando.
+
+— Ótimo. — Gideon assentiu, satisfeito, apesar de tudo. — Assim eles vão entender a diferença entre ter mana e saber usar mana. É uma diferença que a maioria dos professores desta academia nunca conseguiu explicar.
 
 E saiu, ainda resmungando, deixando o estojo esquecido sobre a mesa de apoio.
 
@@ -65033,11 +65043,11 @@ Provavelmente o Deadpool.
 
 Ele pegou um caderno em branco e uma pena e começou a escrever o plano da aula do dia seguinte. Não um plano de exibição, cheio de feitiços impressionantes. Um plano de verdade.
 
-Primeiro: mostrar a diferença entre quantidade e controle.
+Primeiro: fazer uma pergunta que todos achassem que sabiam responder.
 
-Segundo: mostrar que ele era capaz de ensinar aquilo, porque nenhum deles ia acreditar num calouro só porque a diretora mandou.
+Segundo: mostrar que a resposta estava incompleta, porque nenhum deles ia acreditar num calouro só porque a diretora mandou.
 
-Terceiro: dar a eles um exercício que pudessem levar para a vida inteira.
+Terceiro: dar a eles um exercício que só fosse fazer sentido daqui a alguns anos, e que eles pudessem levar para a vida inteira.
 
 *Papai?*
 
@@ -65103,11 +65113,19 @@ Arthur acordou antes do sol.
 
 Não foi de propósito. Simplesmente abriu os olhos no escuro, com a cabeça já funcionando, repassando o plano da aula como quem repassa uma estratégia de batalha. Sylvie dormia enrolada no travesseiro, com o rabo cobrindo o focinho, e Elijah roncava do outro lado do quarto com um braço pendurado para fora da cama.
 
-Arthur se levantou sem fazer barulho, lavou o rosto na bacia e vestiu o uniforme.
+Arthur se levantou sem fazer barulho, lavou o rosto na bacia e vestiu o uniforme. O ombro esquerdo ainda estava enfaixado por baixo da camisa, e as pernas pareciam pertencer a outra pessoa, alguém que tinha passado três dias deitado e depois resolvido treinar até meia-noite noventa metros abaixo da terra.
 
-Depois parou diante do pequeno espelho da parede.
+Encostada na parede, ao lado da porta, estava a bengala.
 
-O uniforme era o mesmo de sempre, o dos alunos do primeiro ano. Mas, presa no peito, havia agora uma segunda insígnia, entregue por Cynthia na noite anterior junto com a lista de alunos: um pequeno broche de prata com o símbolo da academia e uma barra horizontal embaixo.
+Ratchet a tinha deixado ali na véspera, com um bilhete preso no cabo: *Use. Ou eu quebro a outra perna para você ter um motivo.*
+
+Arthur olhou para a bengala com profundo ressentimento.
+
+Depois pegou a bengala.
+
+Parou diante do pequeno espelho da parede.
+
+O uniforme era o mesmo de sempre, preto, o dos alunos do primeiro ano. Mas, preso no peito, havia agora uma segunda insígnia, entregue por Cynthia na noite anterior junto com a lista de alunos: um pequeno broche de prata com o símbolo da academia e uma barra horizontal embaixo.
 
 A marca de professor.
 
@@ -65127,13 +65145,15 @@ Sylvie tinha levantado a cabeça e estava olhando para ele com os olhos ainda me
 
 *Você está parecendo um professor.*
 
-*Eu estou parecendo um aluno com dois broches.*
+*Eu estou parecendo um aluno de bengala com dois broches.*
 
-*Um aluno professor.*
+*Um professor de bengala.*
 
-*Isso nem existe.*
+*Isso não melhora muito.*
 
-*Agora existe.*
+*Professores velhos usam bengala. Então você está parecendo um professor muito experiente.*
+
+Arthur não teve como discutir com aquela lógica.
 
 Elijah se mexeu na cama, abriu um olho e o fixou em Arthur.
 
@@ -65171,41 +65191,267 @@ Arthur pegou a maçã e deu uma mordida.
 
 — Eu nem estou na sua turma!
 
-— Então obrigado, ex-colega de quarto.
+— Então obrigado, colega de quarto.
 
-— Ex? Por que ex?
+Foi nesse momento que alguém bateu na porta. Duas batidas curtas, educadas, e depois o som de passos se afastando pelo corredor.
 
-— Porque, se você fizer mais uma piada dessas, eu vou pedir transferência.
+Quando Arthur abriu, não havia ninguém. Só um envelope no chão, com o selo da diretoria da academia.
 
-Elijah riu, voltou a se jogar na cama e puxou o cobertor até o queixo.
+Dentro, uma folha com a letra caprichada de Cynthia Goodsky:
 
-— Boa sorte, Arthur. Sério.
+*Arthur. Campo de treinamento da diretoria, ao nascer do sol. O professor Gideon tem um aluno novo que precisa de um adversário. Traga a bengala. Eu soube que agora você tem uma. — C.G.*
 
-— Obrigado.
+Arthur leu duas vezes.
 
-— E não mata ninguém.
+— Até ela sabe da bengala.
 
-— Eu não vou matar ninguém.
+— Todo mundo sabe da bengala — disse Elijah, já tirando uma toalha limpa do armário e jogando-a sobre o ombro. — O robô médico contou para a enfermeira-chefe, a enfermeira-chefe contou para a cozinheira do refeitório, e a cozinheira do refeitório conta tudo para todo mundo.
 
-— E não leva ninguém para nenhuma guerra de outro mundo.
+— Por que você está pegando uma toalha?
 
-— Não é parte do plano.
+— Porque eu vou junto.
 
-— Da última vez também não era.
+— Você não foi chamado.
 
-Arthur não teve como responder àquilo.
+— Eu sou o seu assistente pessoal não oficial. — Elijah calçou as botas, uma delas do pé errado. — Alguém precisa segurar a toalha. Alguém precisa segurar a maçã. E alguém precisa estar lá para te carregar de volta quando você fizer alguma coisa idiota com um ombro enfaixado.
 
-Quando saiu do dormitório, com Sylvie no ombro e o caderno do plano de aula debaixo do braço, o céu começava a clarear sobre a cidade flutuante. O ar estava frio, e o campus ainda estava quase vazio, a não ser por alguns alunos madrugadores indo para a biblioteca e um zelador varrendo as folhas do caminho principal.
+*Papai, o tio Elijah tem razão.*
 
-E por uma figura vermelha sentada no muro do jardim, balançando as pernas, com uma mochila de unicórnio nas costas.
+*O tio Elijah nunca tem razão.*
+
+*Hoje ele tem.*
+
+Arthur suspirou, pegou Sylvie no colo e saiu do quarto apoiado na bengala, com Elijah atrás dele trocando a bota de pé enquanto pulava num pé só pelo corredor.
+
+### Tobi, nível sete
+
+O campo de treinamento particular da diretoria ficava atrás de uma porta que Arthur só tinha visto uma vez, no fim de um corredor do prédio administrativo que quase ninguém usava.
+
+Era uma porta simples, de madeira escura, emoldurada por um batente dourado coberto de runas. Quando Arthur encostou a mão na maçaneta, as runas acenderam uma de cada vez, reconhecendo a autorização que Cynthia tinha deixado para ele, e a porta se abriu sozinha.
+
+Do outro lado, não havia uma sala.
+
+Havia um campo.
+
+Grama verde e baixa, um céu claro começando a ficar dourado, árvores nos limites do terreno e, cobrindo tudo, uma barreira de mana tão grande que caía do alto como uma cachoeira, uma cortina transparente e fluida que escorria pelas bordas do campo e desaparecia no chão sem fazer barulho. Por trás dela, a cidade flutuante de Xyrus parecia uma pintura vista através da água.
+
+— Uau — disse Elijah.
+
+*Uau,* disse Sylvie.
+
+Arthur não disse nada, mas pensou exatamente a mesma coisa.
+
+No centro do campo, havia três figuras esperando.
+
+A primeira era Cynthia Goodsky, a diretora, vestida com o manto roxo de sempre e o chapéu pontudo que a fazia parecer, como os alunos do primeiro ano gostavam de cochichar, a bruxa de algum conto de fadas antigo. Ela estava com as mãos cruzadas na frente do corpo e um sorriso tranquilo no rosto.
+
+A segunda era Gideon, de óculos de proteção na testa e uma prancheta na mão, com o cabelo ainda mais desgrenhado do que o normal, como se tivesse dormido dentro de uma oficina. O que, Arthur desconfiou, provavelmente tinha acontecido.
+
+A terceira não era uma pessoa.
+
+Era um golem.
+
+Tinha quase dois metros de altura, o corpo feito de placas de metal escuro encaixadas umas nas outras, juntas reforçadas com cristais de mana e um rosto liso sem boca, com dois olhos que brilhavam num tom azul-claro. Quando Arthur se aproximou, os olhos giraram na direção dele com um zumbido baixo, e o golem inclinou a cabeça, como se estivesse curioso.
+
+— Arthur — disse Cynthia. — Bom dia. Obrigada por ter vindo tão cedo.
+
+— Bom dia, diretora.
+
+— Pirralho. — Gideon nem levantou os olhos da prancheta. — Esse é o Tobi.
+
+— Oi, Tobi.
+
+O golem inclinou a cabeça para o outro lado.
+
+— Ele não fala — disse Gideon. — Ainda. Mas aprende. É um golem de treinamento de nível sete. Foi feito para servir de adversário para os alunos aumentadores das turmas avançadas, com mana de núcleo próprio, uma camada de proteção de mana e um padrão de combate que se adapta ao oponente. Eu passei dois anos nele. — Ele finalmente levantou os olhos. — E eu preciso que você quebre ele.
+
+— Quebrar?
+
+— Encontrar os defeitos. Toda criação tem defeitos. Eu quero saber os do Tobi antes que um aluno do terceiro ano descubra da pior maneira.
+
+Arthur olhou para o golem. Depois para a bengala na mão dele. Depois para o ombro enfaixado.
+
+— O senhor sabe que eu ainda não me recuperei totalmente, não sabe?
+
+— Sei. Por isso eu ia te pedir para lutar contra só um.
+
+— Só um?
+
+Gideon estalou os dedos.
+
+Um segundo golem, idêntico ao primeiro, saiu de trás de uma das árvores na borda do campo e veio caminhando até o centro com passos pesados.
+
+— Eu fiz dois — disse Gideon. — Para o caso de você quebrar o primeiro rápido demais.
+
+Arthur fechou os olhos por um instante.
+
+*Papai, você vai lutar contra os dois?*
+
+*Pelo jeito, sim.*
+
+*Com a bengala?*
+
+*Sem a bengala.*
+
+Ele entregou a bengala para Elijah, que a pegou com uma expressão de quem tinha acabado de receber uma relíquia sagrada, colocou Sylvie no chão e caminhou até o centro do campo. Cynthia estendeu a mão, e uma espada de treinamento sem fio surgiu flutuando diante dele.
+
+Arthur a pegou.
+
+O peso era bom. O ombro reclamou. Ele ignorou o ombro.
+
+— Quando quiser, pirralho.
+
+Os dois Tobis avançaram ao mesmo tempo.
+
+Arthur sabia que não estava em condições.
+
+Ele sentiu isso no primeiro passo, quando a perna esquerda demorou meio segundo a mais para obedecer, e no primeiro golpe que aparou, quando o impacto subiu pela espada até o ombro e fez a visão dele piscar de branco por um instante.
+
+Mas Arthur também tinha lutado em condições muito piores, em vidas que ninguém naquele campo conhecia.
+
+Então ele parou de lutar como alguém que estava inteiro e começou a lutar como alguém que não estava.
+
+Deixou de bloquear e passou a desviar. Deixou de avançar e passou a girar. Usou o peso dos golens contra eles, fazendo um tropeçar no outro, reforçando apenas as pernas e o braço direito com mana, economizando o resto. Os passos dele eram irregulares, às vezes quase desajeitados, mas cada um terminava exatamente onde precisava terminar.
+
+O primeiro Tobi tentou um golpe horizontal. Arthur se abaixou, sentiu o vento do punho de metal passar por cima da cabeça e bateu com a lâmina sem fio na junta do joelho do golem. Uma, duas, três vezes, sempre no mesmo lugar.
+
+Na terceira vez, a camada de mana que protegia o golem tremeu.
+
+Na quarta, ela rachou.
+
+Na quinta, o joelho dobrou para o lado errado, e o Tobi caiu sentado na grama com um estrondo metálico, os olhos azuis piscando em confusão.
+
+O segundo Tobi aprendeu com o primeiro. Parou de atacar de frente e começou a girar em volta de Arthur, procurando o lado esquerdo, o lado do ombro machucado.
+
+*Esperto,* pensou Arthur.
+
+Ele deixou o golem achar o lado esquerdo.
+
+Quando o punho de metal veio, Arthur girou para dentro do golpe em vez de fugir dele, passou por baixo do braço estendido e bateu com o cabo da espada na junta do cotovelo, depois na do ombro, depois na do pescoço, quatro golpes no espaço de um único segundo, sempre nos pontos em que as placas de metal se encontravam.
+
+A camada de mana do segundo Tobi rachou igual à do primeiro.
+
+Ele cambaleou, deu dois passos para trás e se sentou ao lado do irmão, com um zumbido que parecia, de algum jeito, ofendido.
+
+Arthur ficou parado no meio do campo, respirando pesado, a espada baixa, o suor escorrendo pela testa e o ombro latejando como se alguém tivesse acendido uma fogueira dentro dele.
+
+Elijah correu com a toalha.
+
+— Isso foi incrível! Você estava todo torto e mesmo assim... foi incrível!
+
+— Obrigado — disse Arthur, pegando a toalha. — Eu acho.
+
+Gideon estava olhando para os dois golens sentados na grama. Depois para Arthur. Depois para a prancheta.
+
+— Tem certeza que você tá machucado, pirralho? — perguntou ele, estreitando os olhos. — Ou está conspirando com a diretora Goodsky para acabar com a minha carreira?
+
+— Você não viu meu trabalho de pés desengonçado?
+
+— Pensei que você estava dançando para o rei de Sapin. — Gideon bufou, mas havia alguma coisa parecida com respeito no canto da boca dele. — Algum feedback?
+
+Arthur enxugou o rosto, devolveu a toalha para Elijah, pegou a bengala de volta e se apoiou nela antes de responder.
+
+— Primeiro, as juntas. Elas são o ponto mais fraco dele. Todo aumentador experiente vai mirar nas juntas, porque é onde as placas se encontram e onde a proteção de mana fica mais fina. Se o senhor reforçar as juntas, o Tobi vai durar o triplo.
+
+Gideon anotou.
+
+— Segundo, o Tobi não consegue lançar magia elemental de ataque. Ele só bate. Isso é bom para treinar aumentadores, mas qualquer aluno conjurador vai ficar a dez metros de distância lançando feitiço até ele cair, e o Tobi nunca vai conseguir responder.
+
+Gideon anotou de novo, um pouco mais devagar.
+
+— E terceiro. — Arthur apontou com a bengala para o primeiro golem. — A camada de proteção de mana dele é uma só. Uma barreira inteira, cobrindo o corpo todo. Isso é forte contra golpes espalhados, mas é fraco contra golpes repetidos no mesmo lugar. Quando uma parte racha, a barreira inteira começa a ceder, e ele precisa gastar uma quantidade enorme de mana do núcleo para levantar outra do zero.
+
+— E o que você sugere? — perguntou Gideon, sem tirar os olhos da prancheta.
+
+— Em vez de uma barreira só, várias placas pequenas de mana. Hexagonais, encaixadas umas nas outras como um favo de mel. Cada placa conectada às vizinhas, mas independente. — Arthur desenhou um pequeno hexágono no ar com a ponta da bengala, e um fio de mana de vento o seguiu, deixando o contorno brilhando por um segundo. — Se uma placa quebrar, só ela quebra. O resto continua de pé. E o golem pode consertar só aquela placa, sem ter que desperdiçar quantidades excessivas de mana do núcleo dele para conjurar novamente uma barreira completamente nova.
+
+Gideon parou de escrever.
+
+Elijah olhou para Gideon. Depois para Cynthia. Depois para os dois golens sentados na grama.
+
+— Oof — disse ele, baixinho. — Pobre Tobi.
+
+Gideon levantou a cabeça devagar.
+
+— Sabe, pirralho... eu pensava que o Tobi ia treinar com um aumentador. Não com a encarnação do diabo. — Ele fez uma pausa longa. — Algo mais?
+
+Arthur ia responder que não quando percebeu que ninguém estava mais olhando para os golens.
+
+Gideon estava olhando para ele.
+
+Cynthia estava olhando para ele.
+
+Até Elijah estava olhando para ele, com a toalha esquecida nas mãos.
+
+— Po-por que vocês estão me olhando desse jeito?
+
+— Você está dizendo — falou Gideon, muito devagar — que você é capaz de conjurar uma barreira de mana daquele jeito? Em placas? Separadas e conectadas ao mesmo tempo?
+
+Arthur hesitou por meio segundo.
+
+— Sim.
+
+O silêncio que se seguiu foi tão completo que dava para ouvir a cachoeira de mana da barreira escorrendo pelas bordas do campo.
+
+Quem quebrou o silêncio foi Cynthia.
+
+— Intrigante — disse ela, e os olhos dela brilhavam como os de uma aluna que acabou de descobrir um livro novo na biblioteca. — Ao passo que a conjuração inicial de uma barreira assim possa demorar mais, ainda ofereceria muito mais flexibilidade do que o escudo de mana tradicional que os magos usam hoje em dia. E muito mais economia. — Ela juntou as mãos. — Eu devo encaminhar isso para a Guilda dos Magos e ver o que eles têm a dizer! Obrigada, Arthur!
+
+E, antes que Arthur pudesse responder qualquer coisa, a diretora da academia de magia mais prestigiosa de Dicathen deu meia-volta, segurou o chapéu com uma das mãos e saiu do campo quase correndo, com o manto roxo esvoaçando atrás dela.
+
+A porta de moldura dourada se fechou com um clique.
+
+Arthur ficou olhando para a porta.
+
+— Ela vai mandar isso para a Guilda dos Magos.
+
+— Vai — disse Gideon.
+
+— Com o meu nome.
+
+— Provavelmente.
+
+Arthur suspirou.
+
+Quando se virou de novo, Gideon estava a um palmo do rosto dele, com os óculos de proteção abaixados sobre os olhos, curvado para a frente e encarando o peito de Arthur com uma intensidade perturbadora.
+
+Arthur deu um passo para trás.
+
+— ...O que que você tá fazendo?
+
+— Dando uma checada — disse Gideon, sem se mexer — pra ver que tipo de ouro você tem escondido aí dentro.
+
+*Papai, o vovô Gideon está olhando para o seu núcleo.*
+
+*Eu percebi, Sylv.*
+
+*É educado olhar para o núcleo dos outros?*
+
+*Não.*
+
+*Posso morder ele?*
+
+*Ainda não.*
+
+Felizmente, Elijah salvou a situação. Ele se colocou entre os dois, enrolou a toalha no pescoço de Arthur como se fosse um cachecol e o empurrou na direção da porta.
+
+— Vamos, professor. Você vai se atrasar para o seu primeiro dia.
+
+### O pato de borracha
+
+Elijah se despediu na frente do prédio de Teoria de Artefatos, onde tinha a primeira aula da manhã, e Arthur seguiu sozinho pelo caminho principal, apoiado na bengala, com Sylvie no ombro e o caderno do plano de aula debaixo do braço.
+
+O céu já tinha clareado por completo sobre a cidade flutuante. O ar ainda estava frio, e o campus começava a se encher de alunos sonolentos indo para as primeiras aulas, de um zelador varrendo as folhas do caminho e de mensageiros correndo com pacotes debaixo do braço.
+
+E de uma figura vermelha sentada no muro do jardim, balançando as pernas, com uma mochila de unicórnio nas costas.
 
 Arthur parou.
 
 — Bom dia, professor! — Deadpool acenou com as duas mãos. — Vim cedo para pegar um bom lugar! Na frente! Do lado da janela! Onde a luz bate bonito e eu posso fazer cara de aluno dedicado!
 
-— A aula é daqui a duas horas.
+— A aula é daqui a meia hora.
 
-— Eu sei. Estou criando expectativa.
+— Eu sei. Estou criando expectativa. — Deadpool apontou para a bengala. — Ah, que lindo! Você veio fantasiado de professor velho! Eu devia ter trazido a minha também. Eu tenho uma que vira espada. E uma que vira guarda-chuva. E uma que vira outra bengala, mas essa eu nunca entendi pra que serve.
 
 — Você dormiu aqui?
 
@@ -65289,729 +65535,675 @@ Arthur parou de andar.
 
 — Wade.
 
-— É brincadeira! É só uma maçã! — Deadpool ergueu as mãos. — Credo. Professor desconfiado.
+— É brincadeira! É só uma maçã! — Deadpool ergueu as mãos. — Credo. Professor desconfiado. — E então, sem nenhum aviso, saiu correndo na frente. — Vou guardar o seu lugar! Quer dizer, o meu lugar! Quer dizer, o lugar onde eu vou sentar pra assistir você!
 
-### A sala de Manipulação Prática de Mana
+E sumiu na esquina do prédio de ciências práticas.
 
-A sala de aula ficava no segundo andar do prédio de ciências práticas.
+### Um tropeço no corredor
 
-Não era uma sala comum, com fileiras de mesas e um quadro na parede. Era um anfiteatro em semicírculo, com bancos de pedra dispostos em degraus que desciam até uma arena circular no centro, cercada por runas de contenção. Era ali que Geist costumava dar suas "demonstrações". Era ali que Feyrith tinha sido humilhado, e que Kathyln tinha descido para enfrentar o professor de fogo azul.
+O corredor que levava ao anfiteatro de Manipulação Prática de Mana era longo, de pedra clara, com janelas altas de um lado e retratos de antigos diretores do outro.
 
-As runas da arena ainda tinham marcas de queimado.
+Arthur nunca tinha reparado em quanto ele era longo.
 
-Arthur chegou meia hora antes do horário e ficou parado no centro da arena, olhando para os degraus vazios.
+A cada passo, a perna esquerda pesava um pouco mais. O ombro, que tinha se comportado razoavelmente bem durante a caminhada, decidiu cobrar a luta da manhã de uma vez só, com uma dor surda que descia até o cotovelo. A bengala batia no chão de pedra num ritmo irregular, *toc, toc... toc*, como um relógio com defeito.
 
-Era estranho estar ali embaixo.
+*Talvez eu não devesse ter lutado contra dois Tobis de nível sete quando ainda não me recuperei totalmente,* pensou ele.
 
-Da última vez, ele estava sentado lá em cima, com Sylvie no colo, observando. Agora, cada um dos trinta e dois alunos ia olhar para baixo e vê-lo exatamente onde Geist ficava.
+*Pelo menos você sabe...* respondeu Sylvie, do ombro dele, num tom que lembrava muito o de Ratchet.
 
-*Papai, você está pensando no professor feio.*
+*Desde quando você fica do lado do Ratchet?*
 
-*Estou pensando em como não ser ele.*
+*Desde que ele me deu um biscoito.*
 
-*Isso é fácil. Você é bonito.*
+*Traidora.*
 
-*Não era bem isso que eu quis dizer, Sylv.*
+*Uma traidora bem alimentada.*
 
-Ele usou os minutos que tinha para fazer duas coisas.
+Arthur ia responder alguma coisa quando a ponta da bengala escorregou numa parte do chão que o zelador tinha acabado de encerar.
 
-A primeira foi limpar as marcas de queimado das runas da arena, com um fio de mana de água tão fino que nem levantou umidade no ar. Não queria começar a aula em cima das cicatrizes que Geist tinha deixado.
+O mundo se inclinou.
 
-A segunda foi desenhar no chão, bem no centro da arena, um círculo simples, com giz, de mais ou menos um metro de diâmetro.
+Ele sentiu o corpo pender para a esquerda, para o lado do ombro machucado, e teve tempo suficiente para pensar *isso vai doer* antes que alguma coisa segurasse o braço dele com firmeza.
 
-Depois se sentou na beirada da arena e esperou.
+Uma mão fria.
 
-Os alunos começaram a chegar aos poucos.
+Arthur parou a meio caminho do chão, apoiado num braço fino que, de algum jeito, tinha força suficiente para sustentá-lo.
 
-Primeiro, em grupos de dois ou três, conversando baixo, olhando para baixo com curiosidade. Depois, em grupos maiores, já sabendo quem iam encontrar ali. Alguns riram baixinho quando viram Arthur sentado na beirada da arena, as pernas balançando, uma raposinha branca no ombro. Outros ficaram sérios. Uns poucos pareciam francamente irritados.
+— Desculpe por iss... — Ele levantou os olhos. — Kathyln?
 
-Arthur reconheceu alguns rostos.
+A princesa de Sapin estava ali, segurando o braço dele com as duas mãos, com o uniforme impecável, o cabelo preto preso com uma fita azul e a mesma expressão serena de sempre, como se segurar professores caindo no corredor fosse uma atividade perfeitamente comum para uma manhã de aula.
 
-Kathyln Glayder entrou com a postura impecável de sempre e se sentou na terceira fileira, no mesmo lugar de antes. Quando os olhos dela encontraram os de Arthur, ela inclinou a cabeça num cumprimento discreto.
+— Uhh, o que você tá...
 
-Feyrith Ivysaar III entrou logo atrás, com o cabelo impecável e o queixo erguido, parou ao ver Arthur no centro da arena, abriu a boca, fechou, e se sentou ao lado de Kathyln com uma expressão que tentava ser de indiferença, mas que denunciava uma curiosidade enorme.
+— Você deveria ter descansado mais — disse Kathyln.
 
-Clive Graves entrou acompanhado por dois amigos do terceiro ano, todos de famílias nobres de Sapin, todos com aquele ar de quem achava que o mundo inteiro lhes devia alguma coisa. Clive olhou para Arthur, soltou uma risada curta e se sentou na última fileira, os braços cruzados.
+Ela não soltou o braço dele.
 
-E, por fim, entrou Deadpool.
+Arthur tentou se endireitar sozinho, mas a perna esquerda escolheu exatamente aquele momento para protestar, e ele acabou se apoiando nela de novo.
 
-Ele desceu os degraus correndo, sentou-se na primeira fileira, bem na frente, exatamente ao lado da janela, abriu o caderno de unicórnio, colocou o estojo de purpurina sobre a mesa, alinhou três lápis com borracha de dinossauro e cruzou as mãos sobre o caderno com a postura de um aluno exemplar.
+Kathyln ajustou a posição, passou o braço dele pelo dela e, sem dizer mais nada, começou a caminhar com ele pelo corredor na direção do anfiteatro.
 
-A sala inteira ficou olhando para ele.
+— Kathyln, você não precisa...
 
-Deadpool sorriu por baixo da máscara.
+— Nós estamos indo para a mesma sala.
 
-— Bom dia, colegas! Eu sou o Wade! Sou novo aqui! Gosto de chimichangas, caminhadas na praia e violência desnecessária!
+— Sim, mas...
+
+— Então não faz diferença.
+
+Arthur abriu a boca para argumentar.
+
+Olhou para o rosto dela, tranquilo e decidido.
+
+Fechou a boca.
+
+*Papai,* disse Sylvie, com uma alegria muito suspeita. *Você está de braço dado com a princesa do gelo.*
+
+*Eu estou sendo carregado pela princesa do gelo.*
+
+*É a mesma coisa.*
+
+*Não é a mesma coisa.*
+
+*Vamos ver o que os outros acham.*
+
+Arthur não gostou nem um pouco do tom daquela frase.
+
+### Antes do professor chegar
+
+O anfiteatro de Manipulação Prática de Mana estava lotado.
+
+Era uma sala grande, em forma de meia-lua, com fileiras de bancos de madeira subindo em degraus até o fundo e, lá embaixo, uma arena circular de pedra polida, cercada por runas de proteção que acendiam um brilho azul fraco sempre que alguém lançava um feitiço perto demais delas. Na parede atrás da arena, havia um quadro-negro enorme e uma mesa de professor que ninguém tinha usado desde que o antigo professor tinha sido demitido.
+
+Normalmente, a turma tinha trinta e dois alunos.
+
+Naquela manhã, havia quase o dobro.
+
+Alunos do primeiro ano sentados nos lugares certos. Alunos do segundo e do terceiro ano sentados nos degraus, encostados nas paredes, espremidos nas pontas dos bancos. Alguns nem eram da turma. Tinham vindo só para ver.
+
+E todos estavam falando ao mesmo tempo.
+
+— Você ouviu? Nosso novo professor está finalmente vindo hoje.
+
+— Novo professor? Eu só vim pra ver se aquele primeiranista aparece mesmo.
+
+— Eu ouvi dizer que ele derrotou o professor anterior no primeiro dia de aula.
+
+— Eu ouvi dizer que ele levou a sala inteira para uma guerra.
+
+— Isso é mentira.
+
+— Meu primo estava na sala.
+
+— E o que o seu primo disse?
+
+— Nada. Ele não lembra de nada. Ninguém lembra de nada. Só que todo mundo acorda gritando de noite.
+
+Na terceira fileira, sentado com a postura perfeita de um nobre élfico, Feyrith Ivysaar III fingia ler um livro.
+
+Não estava lendo.
+
+*É impróprio bisbilhotar a conversa alheia,* pensou ele, virando uma página sem nem olhar para ela. *Um Ivysaar não bisbilhota. Mas Arthur é meu rival e meu companheiro de equipe no comitê disciplinar. É meu dever saber o que estão falando dele.*
+
+Ele inclinou a orelha pontuda um pouco mais para trás.
+
+*E, depois de juntar todas essas informações,* concluiu, fechando o livro com um suspiro dramático, *tudo o que eu posso dizer é... que os deuses estejam com você, meu rival.*
+
+Duas fileiras acima, um grupo de alunos do segundo ano ria alto.
+
+— Eu quero ver o primeiranista tentando ensinar. Vai ser muito engraçado assistir ele gaguejar na frente de todo mundo.
+
+— Eu comecei a ter um veterano como mentor esse ano. Vou perguntar coisas que o primeiranista não saberia nem como responder.
+
+— Pergunta sobre a teoria das veias de mana. Ninguém do primeiro ano sabe isso.
+
+— Pergunta a cor do núcleo dele.
+
+— Ele não vai responder.
+
+— Então a gente fica sabendo que é baixa.
+
+No centro desse grupo, de pernas abertas e braços cruzados, estava um garoto grande do segundo ano, de cabelo raspado nas laterais e um sorriso que dizia que ele nunca tinha perdido uma briga na vida, porque nunca tinha brigado com ninguém maior do que ele.
+
+Lester.
+
+Ele não disse nada. Só ficou olhando para a arena lá embaixo, estalando os dedos um de cada vez.
+
+E, na fileira da frente, sentado sozinho num banco inteiro, porque ninguém queria sentar perto dele, estava um aluno do terceiro ano com um uniforme feito sob medida, um anel de família em cada mão e o penteado tão impecável que parecia ter sido esculpido.
+
+Clive Graves.
+
+O vice-presidente do conselho estudantil olhava para a mesa do professor com o nariz um pouco erguido demais.
+
+— Meu pai doa alguns milhares de moedas de ouro para esta academia todos os anos — disse ele, alto o bastante para as três fileiras de trás ouvirem. — Todos os anos. E eles ainda estão usando calouros como professores. Que vergonha.
+
+Um aluno ao lado dele, que claramente estava ali porque o pai dele trabalhava para o pai de Clive, se inclinou e mostrou alguma coisa escondida na manga. Era um pequeno cristal facetado, preso numa armação de prata.
+
+— Eu peguei escondido o artefato de gravação do seu pai — sussurrou o garoto. — Pra que você possa mostrar a ele o que estão fazendo com o dinheiro da família.
+
+Clive sorriu, pegou o cristal e o colocou sobre o banco, virado para a arena.
+
+— Excelente.
+
+E, sentado no lugar exato que tinha prometido, na fileira da frente, do lado da janela, onde a luz batia bonito, estava Deadpool. Com o caderno de unicórnio aberto, o lápis de dinossauro na mão e a maçã polida sobre o banco, ele se virou para trás e acenou para a turma inteira.
+
+— Oi, gente! Eu sou o Wade! Sou aluno ouvinte obrigatório! Matrícula especial! O professor me ama!
 
 Ninguém respondeu.
 
-— Vou considerar isso um "bem-vindo, Wade".
+— Tudo bem. Ele me ama o suficiente por todos vocês.
 
-Os sinos da torre da academia começaram a tocar.
+Um sino tocou em algum lugar do prédio.
 
-Arthur se levantou.
+E, ao mesmo tempo, a porta lateral do anfiteatro se abriu.
 
-E, antes que ele pudesse dizer qualquer coisa, a porta lá de cima se abriu de novo.
+### Uma entrada
 
-Vanesy Glory entrou, acenou de leve para Arthur e se sentou na última fileira, a algumas cadeiras de Clive, com um caderno de anotações no colo.
+A primeira coisa que a turma viu foi a bengala.
 
-Arthur entendeu.
+A segunda foi o broche de professor.
 
-Cynthia não ia deixá-lo sozinho no primeiro dia. Mas também não ia mandar alguém para tomar a aula dele. Glory estava ali para observar. Só observar.
+A terceira foi a princesa Kathyln Glayder, a princesa do gelo, a garota que nunca sorria, nunca tocava em ninguém e nunca falava mais do que o necessário, entrando no anfiteatro de braço dado com o novo professor.
 
-Ele respirou fundo.
+O barulho parou de uma vez.
 
-E começou.
+Durante um segundo inteiro, setenta alunos ficaram em silêncio absoluto, olhando para os dois.
+
+E depois a sala explodiu.
+
+— A princesa?!
+
+— De braço dado?!
+
+— Com o primeiranista?!
+
+— Eles estão juntos?!
+
+— Ela está sorrindo? Ela está sorrindo! Alguém viu? Ela...
+
+— Ela não está sorrindo, idiota, essa é a cara normal dela!
+
+Alguém lá no fundo soltou um assobio. Outra pessoa começou a bater palmas, sem saber muito bem por quê. Uma aluna do segundo ano apertou as duas mãos contra o peito e olhou para a cena como se estivesse vendo o final de um romance de cavalaria, e, por um instante, Arthur teve a impressão absurda de que havia flores flutuando ao redor deles.
+
+Na terceira fileira, Feyrith tinha ficado pálido.
+
+— Co-como esperado do meu rival — murmurou ele, apertando o livro contra o peito.
+
+— Ele com certeza sabe como fazer uma entrada — disse alguém ao lado dele.
+
+Arthur parou no meio do caminho até a arena, olhou para a plateia e depois para a garota de braço dado com ele.
+
+*Por que eles estão fazendo uma barulheira tão grande por causa disso?*
+
+Kathyln continuava com a mesma expressão serena, como se não tivesse percebido nada.
+
+E então a ficha caiu.
+
+*Merda. Eu esqueci que essa garota também era uma princesa.*
+
+*Papai,* disse Sylvie, com a voz de quem estava se divertindo muito. *Eu te avisei.*
+
+Arthur soltou o braço de Kathyln com toda a delicadeza que conseguiu reunir, apoiou o peso na bengala e se endireitou.
+
+— Acho que eu vou ficar bem sozinho agora. Obrigado.
+
+Kathyln assentiu uma vez, como se ele tivesse acabado de comentar sobre o tempo, e subiu tranquilamente até o lugar dela na segunda fileira, ignorando completamente os quarenta pares de olhos que a seguiram.
+
+Arthur desceu os últimos degraus até a arena sozinho.
+
+*Toc. Toc. Toc.*
+
+Colocou o caderno na mesa do professor, Sylvie em cima do caderno e se virou para a turma.
 
 ### Apresentação
 
 — Bom dia.
 
-A voz de Arthur não era alta, mas a arena tinha sido construída para carregar o som até o último degrau.
+Ninguém respondeu.
 
-— Meu nome é Arthur Leywin. A partir de hoje, sou o professor interino desta disciplina, Manipulação Prática de Mana, até que a diretoria encontre um substituto permanente, ou até que eu seja expulso por um de vocês, o que vier primeiro.
+Arthur não esperava que respondessem.
 
-Alguns alunos riram. Poucos.
+— Meu nome é Arthur Leywin. — Ele apoiou as duas mãos no cabo da bengala. — Eu sou um membro do comitê disciplinar, o filho de dois magos incríveis, um irmão amoroso e o novo professor de vocês.
 
-— Eu sei o que vocês estão pensando — continuou Arthur. — Que eu sou um aluno do primeiro ano. Que tenho doze anos. Que a maioria de vocês é mais velha do que eu e que alguns já estavam nesta academia quando eu ainda aprendia a andar.
+O silêncio durou exatamente um segundo.
 
-— Exatamente — disse uma voz da última fileira.
+Depois as vaias começaram.
 
-Clive Graves tinha se levantado.
+— Sai daqui!
 
-Ele era alto, com cabelo loiro penteado para trás e a postura de quem tinha aprendido desde cedo que podia interromper qualquer pessoa a qualquer momento. Os dois amigos ao lado dele sorriram.
+— Isso só pode ser piada!
 
-— Exatamente isso que estamos pensando, Leywin. Você é um aluno. Eu estou no terceiro ano. Meu núcleo está no estágio amarelo escuro. Não sei qual é o seu, mas, considerando que você ficou três dias desmaiado numa cama de enfermaria depois de uma aula de combate do primeiro ano, imagino que não seja grande coisa.
+— O que te faz pensar que eu gastaria meu dinheiro para aprender com um primeiranista?!
 
-Murmúrios se espalharam pelos degraus.
+— Que tipo de brincadeira é essa? Eu vou preencher uma reclamação!
 
-Kathyln fechou os olhos devagar, como quem tenta não perder a paciência.
+— Eu também!
 
-Feyrith se virou para trás e abriu a boca para responder, mas Arthur levantou a mão, e ele parou.
+— Meu pai vai saber disso!
 
-— Pode continuar, Graves.
+Lá da frente, Clive Graves cruzou os braços e sorriu, olhando para o cristal de gravação como quem olha para uma conta bancária.
 
-Clive pareceu ligeiramente surpreso com a calma da resposta, mas não perdeu o ritmo.
+Deadpool se levantou do banco, virou para trás e começou a vaiar junto com todo mundo.
 
-— O que eu quero dizer é simples. Minha família paga uma fortuna para que eu tenha os melhores professores do continente. Não paga para que eu tenha aula com uma criança só porque ela tem amigos poderosos.
+— Uuuuuh! Sai daqui! — Ele parou. Olhou para Arthur. — Desculpa. Força do hábito. Eu estou do seu lado. — E voltou a vaiar. — Uuuuuh!
 
-— Amigos poderosos? — repetiu Arthur.
+Arthur não se mexeu.
 
-— Todo mundo sabe. Aquelas criaturas de armadura. Aquele... — Clive fez um gesto vago — ...exército. Se não fosse por eles, você seria só mais um calouro.
+*Pelo menos eles são cheios de energia, não é, Sylv?*
 
-Do alto da última fileira, Glory parou de escrever e levantou os olhos.
+Sylvie, que estava deitada em cima do caderno, abriu um olho, olhou para a plateia e fechou de novo.
 
-Na primeira fileira, Deadpool levantou a mão.
+*Eles são barulhentos.*
+
+*Isso também.*
+
+Enquanto as vaias continuavam, Arthur deixou o pensamento correr, frio e claro, por baixo da expressão tranquila.
+
+*Tudo isso poderia ter sido evitado se a diretora Goodsky ou algum outro professor tivesse vindo comigo para me apresentar.* Ele olhou para a porta lateral, por onde nenhum outro professor ia entrar. *Mas eu não ficaria surpreso se descobrisse que ela fez isso de propósito.*
+
+Foi então que alguém pulou.
+
+Lá de cima, da quinta fileira, Lester saltou por cima de dois bancos e de três alunos que gritaram, girou no ar com mais habilidade do que Arthur esperava e caiu dentro da arena com um baque que fez as runas de proteção piscarem.
+
+*Tum.*
+
+A turma inteira prendeu a respiração. Depois começou a gritar mais alto ainda.
+
+Lester se endireitou devagar, estalou o pescoço para um lado e para o outro e olhou para Arthur de cima, porque era quase uma cabeça e meia mais alto.
+
+— O que você pensa que está fazendo? — perguntou Arthur, sem levantar a voz.
+
+— Nada de mais. — Lester abriu um sorriso largo. — Eu só acabei de sentir que eu também quero ser professor agora. E, pelo que me contaram, tudo o que eu preciso fazer é a mesma coisa que você fez: socar o professor até ele desmaiar. Certo?
+
+A plateia urrou.
+
+— Mostra pra ele quem manda, Lester!
+
+— Acaba com ele!
+
+— Dá a ele um gostinho do que um segundanista sabe fazer!
+
+Lester ergueu os braços, como um campeão de arena, e se virou para a plateia.
+
+— Não vai demorar! — gritou ele. — Só se preparem para me chamar de "professor"!
+
+Deadpool, na fileira da frente, levantou a mão.
+
+— Professor Arthur, posso jogar a maçã nele?
+
+— Não.
+
+— Nem uma mordidinha?
+
+— Não.
+
+Deadpool abaixou a mão, emburrado, e anotou alguma coisa no caderno de unicórnio.
 
 Arthur suspirou.
 
-— Sim, Wade.
+Depois deixou a bengala de lado, encostada na mesa, e olhou para Lester.
 
-— Posso falar uma coisa?
+Não fez mais nada.
 
-— Se for rápido.
+Não lançou feitiço. Não reforçou o corpo. Não deu um passo.
 
-Deadpool se levantou, virou-se para Clive e colocou as mãos na cintura.
+Apenas deixou escapar, por um instante, uma fração muito pequena de uma coisa que ele carregava desde outra vida. Uma coisa que tinha aprendido em campos de batalha que nenhum daqueles alunos conseguiria imaginar, ao lado de soldados que tinham visto o fim do mundo e voltado para contar.
 
-— Cara, eu vi esse menino desligar o céu na semana passada. Desligar. O céu. Tipo um interruptor. Click. E aí ele ainda pulou na frente de uma princesa elfa transformada em monstro com o núcleo vazio. Eu morro e volto à vida por profissão e nem eu faria isso.
+Intenção assassina.
 
-— Ninguém pediu sua opinião — retrucou Clive.
+O ar dentro da arena ficou pesado.
 
-— Ninguém nunca pede. Eu dou mesmo assim. É um serviço público.
+Uma aura fria, de um azul-esverdeado pálido, se desprendeu do corpo de Arthur como névoa e se espalhou pela pedra polida. As runas de proteção da arena acenderam todas ao mesmo tempo, sem que ninguém tivesse lançado um único feitiço. Na primeira fileira, três alunos se encolheram sem saber por quê. Sylvie abriu os dois olhos e ficou completamente imóvel em cima do caderno.
 
-— Wade, senta.
+Lester parou de sorrir.
 
-— Sentando, professor!
+Não foi uma decisão. O sorriso simplesmente sumiu do rosto dele, do mesmo jeito que a cor sumiu, e o corpo dele inteiro ficou rígido, como o de um animal que acabou de perceber que não está no topo da cadeia alimentar.
 
-Deadpool se sentou de novo, alinhou os lápis e cruzou as mãos sobre o caderno.
+Arthur falou baixo. Quase gentil.
 
-Arthur voltou a olhar para Clive.
+— Você. Sente-se.
 
-— Você tem razão em uma coisa, Graves.
+As pernas de Lester cederam.
 
-Clive estreitou os olhos.
+Ele caiu sentado no chão da arena, com um som seco, os olhos arregalados, as mãos tremendo apoiadas na pedra.
 
-— Tenho?
+E Arthur recolheu a intenção, tão rápido quanto a tinha deixado sair.
 
-— Tem. Você tem o direito de duvidar de mim. Todos vocês têm. Se eu estivesse no lugar de vocês, também ia duvidar. Ninguém deveria confiar num professor só porque a diretora mandou.
+O ar voltou a ser leve. As runas se apagaram. Na plateia, setenta alunos soltaram a respiração que nem sabiam que estavam segurando, e o silêncio que ficou no anfiteatro era tão completo que dava para ouvir Deadpool mastigando a maçã.
 
-A sala ficou em silêncio.
+— Ops — disse Deadpool, com a boca cheia. — Desculpa. Foi tensão.
 
-— Então eu vou fazer o seguinte. Vou mostrar para vocês por que estou aqui. Se, depois disso, algum de vocês ainda achar que não tenho nada para ensinar, pode sair da sala, e eu mesmo assino a transferência para outra turma. Sem nenhuma penalidade.
+Arthur pegou a bengala de volta, apoiou o peso nela e se virou para a plateia.
 
-— E se a gente não sair? — perguntou um dos amigos de Clive.
+— A diretora Goodsky não se preocupou em me dar nenhum documento oficial — disse ele, com a voz calma e clara, que chegava até a última fileira sem precisar subir de tom. — Mas, sendo assim ou não, eu vou ensinar esta matéria. Se alguém tiver um problema com isso, sinta-se livre para sair. Eu não vou impedir.
 
-— Aí vocês ficam e aprendem.
+Ninguém se mexeu.
 
-Clive cruzou os braços.
+— Na verdade — continuou Arthur —, eu vou até autorizar que vocês sejam transferidos para outra matéria da escolha de vocês. Sem perguntas. Sem reclamações no histórico.
 
-— E como exatamente você pretende mostrar isso?
+Ninguém se mexeu de novo.
 
-Arthur deu um passo para trás e entrou no círculo de giz que tinha desenhado no centro da arena.
+Arthur deixou o silêncio durar mais um segundo.
 
-— Todos contra mim.
+— Entretanto, se algum de vocês estiver, mesmo que só um pouco, curioso para saber como esse garotinho de bengala conseguiu se tornar professor na academia de magia mais prestigiosa de Dicathen... — Ele sorriu, pela primeira vez desde que tinha entrado. — Eu encorajo vocês a ficarem e aprenderem.
 
-### Quantidade não é controle
+Na fileira da frente, Clive Graves descruzou os braços devagar.
 
-O silêncio que se seguiu foi completamente diferente do anterior.
+Olhou para o cristal de gravação.
 
-— Todos? — perguntou uma aluna da segunda fileira, uma garota de cabelo ruivo preso em tranças. — Todos nós?
+Depois para Arthur.
 
-— Todos vocês. Trinta e dois alunos. — Arthur olhou para a primeira fileira. — Trinta e três, contando com o Wade.
+E não disse nada.
 
-— Eba!
+### Uma pergunta prática
 
-— Sem armas de fogo, Wade.
+Lester continuava sentado no chão da arena.
 
-— Eu não tenho mais nenhuma. Vocês confiscaram todas.
+Arthur olhou para ele, soltou um suspiro e bateu a ponta da bengala na pedra, ao lado da mão do garoto.
 
-— Sem armas de fogo que você ainda não me mostrou.
+— Você vai ficar aí? Saia da sala ou volte para o seu lugar.
 
-Deadpool ficou em silêncio por um segundo.
+Lester se levantou num pulo, tão rápido que quase caiu de novo.
 
-— ...Tá bom.
+— Sim, professor! Com licença!
 
-Arthur se virou para a turma inteira.
+E saiu correndo pela porta lateral, sem nem olhar para trás, enquanto os amigos dele na quinta fileira afundavam nos próprios bancos, tentando ficar invisíveis.
 
-— As regras são simples. Este círculo tem um metro de diâmetro. Eu não vou sair dele. Vocês vão me atacar com tudo o que tiverem, do jeito que quiserem, quantas vezes quiserem, por cinco minutos. Se em algum momento um pé meu sair do círculo, eu perco, e a disciplina fica sem professor até a diretora encontrar outro.
+Arthur olhou para a plateia.
 
-— E se você não sair? — perguntou Clive.
+Ninguém mais estava saindo. Ninguém mais estava vaiando. Os alunos que tinham vindo só para assistir continuavam sentados nos degraus, e alguns tinham tirado cadernos da mochila.
 
-— Aí eu ganho.
+*Hoje a aula está cheia,* pensou ele.
 
-— E o que você ganha?
+*Papai, você assustou todo mundo.*
+
+*Só um pouquinho.*
+
+*Você assustou até eu.*
+
+*Desculpa, Sylv.*
+
+*Tudo bem. Foi muito legal.*
+
+Arthur pegou um pedaço de giz na mesa, virou-se para o quadro e escreveu uma única palavra em letras grandes: *MANA.*
+
+Depois se virou de novo.
+
+— Agora — disse ele —, já que esta é uma aula prática de manipulação de mana, eu vou fazer uma pergunta prática para vocês. — Ele bateu com o giz na palavra escrita. — Qual é a melhor maneira de usar a mana atmosférica ao redor de vocês?
+
+A turma se entreolhou.
+
+— Você sabe? — cochichou alguém.
+
+— Eu achava que era...
+
+— É óbvio, não é?
+
+— Então responde.
+
+— Responde você.
+
+Arthur esperou alguns segundos. Depois apontou com o giz para uma aluna na quarta fileira, uma garota do primeiro ano de cabelo ruivo preso num rabo de cavalo alto, sardas no nariz e mãos grandes demais para alguém tão magra, cheias de pequenas cicatrizes de queimadura nas costas dos dedos.
+
+— Você. A estudante com o rabo de cavalo.
+
+A garota ficou vermelha até as orelhas, mas se levantou.
+
+— Lyra Thornwell, professor. Do primeiro ano.
+
+— Pode responder, Lyra.
+
+Ela respirou fundo.
+
+— A melhor maneira de usar mana é absorver a mana naturalmente formada na atmosfera para o núcleo de mana. A mana absorvida é condensada e purificada, para que possa ser usada ao conjurar feitiços ou técnicas.
+
+Ela disse aquilo como quem recita uma lição decorada de um livro. E era, Arthur sabia. Estava em todos os livros de teoria básica do continente.
+
+— Essa é uma boa resposta — disse ele.
+
+Lyra soltou o ar e começou a se sentar.
+
+— Fique de pé mais um pouco, por favor.
+
+Ela congelou no meio do caminho e voltou a se levantar.
+
+Arthur se virou para o quadro e desenhou duas figuras simples, lado a lado. Dentro de cada uma, um círculo no lugar do esterno. Na figura da esquerda, desenhou linhas finas saindo do círculo e se espalhando pelo corpo. Na da direita, desenhou linhas que vinham de fora do corpo e entravam por ele.
+
+— Sim. Como todos vocês sabem, a diferença entre aumentadores e conjuradores está no fato de que a maioria dos aumentadores usa a mana do próprio núcleo, distribuída pelo corpo através dos canais de mana. — Ele bateu o giz na figura da esquerda. — Já os conjuradores usam diretamente a mana da atmosfera ao redor, através das veias de mana. — Bateu na da direita. — Sendo assim, por que os dois tipos de magos precisam meditar e absorver mana para o núcleo, se apenas os aumentadores usam principalmente a mana que absorvem?
+
+Silêncio.
+
+Arthur olhou para Lyra.
+
+A garota mordeu o lábio, pensou por um momento e respondeu, mais devagar dessa vez, sem a voz de lição decorada.
+
+— Porque... embora o conjurador raramente converta mana na forma de um ataque físico, ele ainda precisa usar a própria mana para manipular a mana da atmosfera. Para formar o feitiço. Sem a mana dele, a mana do ar não faz nada.
 
 Arthur sorriu.
 
-— A atenção de vocês.
+— Certo. Pode se sentar.
 
-Clive olhou para os amigos. Depois para o resto da turma. Depois de volta para Arthur.
+Lyra se sentou, ainda vermelha, mas com um brilho novo nos olhos.
 
-— Você está falando sério.
+— O que os conjuradores estão fazendo, essencialmente — continuou Arthur, desenhando uma seta da figura da direita para fora dela —, é usar a própria mana, que eles codificaram com um feitiço específico, para dizer à mana do ambiente como ela deve se comportar. A mana do núcleo é a ordem. A mana do ar é o exército. — Ele largou o giz. — Dito isso, se os conjuradores usam menos mana do núcleo do que os aumentadores quando lançam um feitiço, a cor do núcleo de um mago é realmente um método preciso para medir o nível dele?
 
-— Estou.
+Dessa vez, a turma não ficou em silêncio.
 
-— Você vai ficar parado dentro de um círculo de giz enquanto trinta e três alunos te atacam ao mesmo tempo.
+— É, não é?
 
-— Trinta e dois e um Deadpool.
+— Sempre foi.
 
-— Isso é loucura.
+— Com o que mais você mediria o nível de um mago, então?
 
-— Então vai ser fácil para vocês.
+— Pela força dos feitiços?
 
-Lá de cima, Glory se inclinou para a frente. Ela não disse nada, mas apertou o caderno nas mãos com um pouco mais de força.
+— Mas a força dos feitiços depende do núcleo...
 
-Kathyln se levantou.
+— Depende mesmo?
 
-— Professor Leywin.
+Arthur deixou a discussão correr por alguns segundos. Na segunda fileira, Kathyln estava com a testa franzida, os olhos fixos no desenho do quadro. Na terceira, Feyrith tinha aberto o livro de novo e agora estava lendo de verdade, folheando as páginas com pressa, procurando alguma coisa que claramente não estava lá.
 
-Arthur olhou para ela.
+Na fileira da frente, Clive Graves fingia não estar interessado.
 
-— Sim, Kathyln?
+Estava.
 
-A sala inteira prestou atenção ao fato de ele ter chamado a princesa pelo primeiro nome.
+— Enquanto vocês guardam essa dúvida na cabeça — disse Arthur, e a turma ficou em silêncio de novo —, eu vou precisar de seis voluntários que tenham afinidade elemental. Desçam aqui e façam uma fila. Conjuradores à minha esquerda. Aumentadores à minha direita.
 
-Kathyln não pareceu se importar.
+### Absorver o que se lançou
 
-— Seu braço esquerdo ainda está se recuperando.
+Por um momento, ninguém se levantou.
 
-— Está.
+Depois alguém se levantou.
 
-— Não vai usá-lo?
+Kathyln desceu os degraus em silêncio e parou à esquerda de Arthur, sem dizer nada.
 
-— Não vou precisar.
+Feyrith se levantou logo em seguida, quase tropeçando no próprio livro, e desceu atrás dela, ajeitando o cabelo.
 
-Kathyln ficou olhando para ele por um segundo. Depois assentiu, devagar.
+— Como membro do comitê disciplinar, é meu dever dar o exemplo — anunciou ele, para ninguém em particular.
 
-— Entendido.
+Depois deles, vieram outros quatro.
 
-E ergueu a mão direita, onde uma névoa gelada já começava a se formar.
+Um menino pequeno do primeiro ano, de óculos redondos, conjurador de terra, tão nervoso que a voz dele saiu fina quando disse o próprio nome. Um elfo do segundo ano de cabelo escuro e olhar entediado, aumentador de fogo, que desceu as escadas com as mãos nos bolsos, como se estivesse fazendo um favor ao professor. Um garoto de cabelo espetado, também aumentador de fogo, que estalava os dedos o tempo todo. E Lyra Thornwell, a do rabo de cavalo, que desceu por último, aumentadora de fogo, com as mãos cheias de cicatrizes fechadas em punho.
 
-Feyrith também se levantou, com a postura de quem não podia ficar para trás.
+Três conjuradores à esquerda. Três aumentadores à direita.
 
-— Pela honra do comitê disciplinar!
-
-— O comitê disciplinar não tem nada a ver com isso, Feyrith.
-
-— Pela honra do comitê disciplinar mesmo assim!
-
-Um a um, os alunos se levantaram.
-
-Alguns com hesitação. Outros com entusiasmo. Clive com um sorriso confiante. A garota de tranças ruivas com os olhos brilhando de expectativa.
-
-Arthur levantou o braço direito e mostrou o bracelete limitador de Gideon no pulso.
-
-— Mais uma coisa. Estou usando um limitador. Ele restringe a quantidade de mana que posso usar de uma vez. Para vocês terem uma ideia, com ele, meu núcleo está funcionando com o equivalente a um mago do estágio laranja claro.
-
-Clive arregalou os olhos.
-
-— Laranja claro? Isso é... isso é menos do que a metade da turma!
-
-— Exatamente.
-
-Arthur abaixou o braço.
-
-— Quantidade não é controle. É isso que eu vou mostrar para vocês. Comecem quando quiserem.
-
-Por um segundo inteiro, ninguém se moveu.
-
-Então Clive gritou.
-
-— Agora!
-
-### Todos contra um
-
-Foi uma tempestade.
-
-Fogo veio da esquerda, em três rajadas simultâneas, dos amigos de Clive. Água veio da direita, numa onda que Feyrith ergueu da própria mana. Pedras voaram da segunda fileira. Lâminas de vento cortaram o ar da quarta. Raios crepitaram da quinta. A garota de tranças ruivas soltou uma sequência de pequenas esferas de fogo que zumbiam como abelhas.
-
-E, no meio de tudo, Clive Graves lançou uma lança de fogo amarela, grossa como um braço, direto no peito de Arthur.
-
-Glory se levantou da cadeira lá de cima.
-
-Deadpool soltou um "uuuuuh" de expectativa.
-
-Arthur não se moveu.
-
-Pelo menos, não da forma que todos esperavam.
-
-Ele ergueu a mão direita e girou o pulso. Só isso. Um único gesto, pequeno, quase preguiçoso.
-
-E as três rajadas de fogo da esquerda se curvaram.
-
-Não foram bloqueadas. Não foram destruídas. Simplesmente mudaram de direção, como água encontrando uma pedra no rio, e passaram ao redor dele, uma pela direita, outra pela esquerda e a terceira por cima, para explodir inofensivamente contra as runas de contenção da arena.
-
-A onda de água de Feyrith chegou meio segundo depois.
-
-Arthur estendeu dois dedos na direção dela. Um fio de vento, fino como uma linha, atravessou a onda bem no meio. A água se partiu em duas metades perfeitas que passaram pelos lados do círculo de giz sem molhar nem a sola do sapato dele.
-
-As pedras vieram em seguida.
-
-Arthur bateu de leve o pé direito no chão, dentro do círculo. Uma vibração mínima de mana de terra subiu pelo piso da arena, e as pedras, ainda no ar, colidiram umas com as outras, desviadas pela própria trajetória, e caíram em volta dele como uma chuva de cascalho.
-
-As lâminas de vento ele simplesmente deixou passar. Virou o corpo de lado, um centímetro para a esquerda, depois dois para a direita, e todas cortaram o ar onde ele tinha estado.
-
-Os raios ele puxou.
-
-Abriu a palma da mão, e os relâmpagos, que vinham em linhas tortas da quinta fileira, mudaram de rota no meio do caminho e convergiram para a mão dele, como se tivessem encontrado um para-raios. Arthur fechou os dedos. Os raios desapareceram dentro da palma dele, absorvidos, dispersos, desfeitos.
-
-As abelhas de fogo da garota de tranças ruivas ele contou.
-
-Eram onze.
-
-Ele desviou dez delas com pequenos sopros de vento. A décima primeira, ele deixou chegar até perto do rosto, estendeu o indicador e a apagou com a ponta do dedo, como quem apaga uma vela.
-
-E, por último, chegou a lança de fogo de Clive.
-
-Era o ataque mais forte da sala. Amarela, densa, rápida, com mana suficiente para atravessar uma parede de pedra.
-
-Arthur não desviou.
-
-Ele esperou até que a ponta da lança estivesse a meio palmo do peito dele.
-
-Então tocou a lateral dela com as costas da mão.
-
-Um toque leve.
-
-Um único fio de mana de água, frio, preciso, aplicado exatamente no ponto onde a estrutura do feitiço era mais frágil, o lugar onde a mana de Clive mudava de densidade entre a ponta e o corpo da lança.
-
-A lança se desfez.
-
-Não explodiu. Não se apagou. Desmanchou-se em mil fagulhas que se espalharam no ar como pólen dourado e desapareceram antes de tocar o chão.
-
-Tudo aquilo durou menos de quatro segundos.
-
-A sala inteira ficou em silêncio.
-
-Clive estava com a mão ainda estendida, a boca aberta.
-
-— Isso... — começou. — Isso foi...
-
-— Esses foram quatro segundos — disse Arthur. — Vocês ainda têm quatro minutos e cinquenta e seis.
-
-Ninguém se moveu.
-
-— Não vão mais atacar?
-
-A garota de tranças ruivas foi a primeira a reagir. Ela soltou uma risada nervosa, fechou os punhos e lançou outra sequência de abelhas de fogo, dessa vez vinte delas, em trajetórias diferentes.
-
-Arthur as desfez com um gesto circular da mão direita.
-
-— Melhor — disse ele. — Mais rápidas. Mais espalhadas. Mas você está colocando a mesma quantidade de mana em todas. As que vêm pela frente precisam de mais. As que vêm pelos lados podem ter menos. Pensa nisso.
-
-A garota ficou olhando para ele, boquiaberta.
-
-— Você... você está me dando aula no meio da luta?
-
-— Estou. É para isso que eu estou aqui.
-
-A turma inteira voltou a atacar.
-
-Dessa vez, com mais vontade. Com mais estratégia. Alguns se organizaram em pequenos grupos, combinando elementos. Feyrith e outros dois alunos de água tentaram prender os pés de Arthur numa poça. Kathyln esperou, observou, e lançou uma única agulha de gelo, fina e precisa, no momento exato em que ele estava ocupado com outra coisa.
-
-Arthur pegou a agulha de gelo entre dois dedos.
-
-Olhou para Kathyln.
-
-— Ótimo. Esse foi o melhor ataque até agora.
-
-Kathyln não sorriu. Mas a bochecha dela ficou levemente rosada.
-
-— Por quê? — perguntou ela.
-
-— Porque você não atacou quando todo mundo atacou. Esperou o momento em que eu estava distraído. E usou só a mana que precisava. Nem mais, nem menos.
-
-Ele jogou a agulha de gelo para cima. Ela derreteu no ar.
-
-— Isso é controle.
-
-A poça de Feyrith tentou subir pelos tornozelos dele. Arthur esquentou a sola dos sapatos com um fio de mana de fogo, e a água evaporou num chiado.
-
-— Feyrith, a magia de domínio que você usou contra o Geist foi muito boa. Mas você está tentando fazer domínio sem antes controlar a área. Primeiro, sinta o chão. Depois, mova a água. Se fizer ao contrário, ela vai escapar pelos lados, como está escapando agora.
-
-Feyrith parou de atacar e olhou para a poça, que de fato estava escorrendo pelas bordas da arena.
-
-— Isso... faz sentido — murmurou ele, quase com raiva de admitir.
-
-Clive voltou a atacar.
-
-Dessa vez, sem pensar. Lança atrás de lança. Rajadas de fogo cada vez maiores, cada vez mais desesperadas. O rosto dele estava vermelho, e as mãos tremiam.
-
-Arthur desviou todas.
-
-— Graves. Pare.
-
-Clive não parou.
-
-— Graves.
-
-Outra lança. Mais fraca que a anterior.
-
-Arthur a desfez com a ponta do dedo.
-
-— Seu núcleo está ficando vazio. Se continuar assim, você vai desmaiar em trinta segundos.
-
-— Eu... não... vou... perder para... um calouro...
-
-Ele ergueu as duas mãos e reuniu toda a mana que tinha. Uma esfera de fogo amarelo, enorme, instável, crepitando, começou a se formar acima da cabeça dele.
-
-Arthur franziu a testa.
-
-Aquilo era perigoso. Não para ele. Para os alunos sentados perto de Clive.
-
-Ele deu um passo.
-
-Não para fora do círculo. Só um passo para o lado, dentro dele. E, ao mesmo tempo, girou o pulso direito.
-
-Um fio de vento subiu da mão dele, atravessou a arena, subiu os degraus e se enrolou ao redor da esfera de fogo acima da cabeça de Clive. O fio era tão fino que quase ninguém viu. Mas todos viram o que ele fez.
-
-O vento apertou a esfera.
-
-Devagar. Com cuidado. Como quem tira o ar de um balão.
-
-A esfera de fogo encolheu. Do tamanho de uma carruagem para o tamanho de uma cadeira. Do tamanho de uma cadeira para o tamanho de uma cabeça. Do tamanho de uma cabeça para o tamanho de uma noz.
-
-E então, com um pequeno "pof", se apagou.
-
-Clive ficou parado, as mãos ainda erguidas, o rosto pálido.
-
-Depois as pernas dele cederam, e ele se sentou pesadamente no banco de pedra.
-
-O amigo dele o segurou pelo ombro.
-
-Arthur abaixou a mão.
-
-— Esse é o erro mais comum de quem tem muita mana — disse, com a voz calma. — Achar que, quando a técnica falha, a solução é usar mais força. Não é. Quando a técnica falha, a solução é usar menos força, com mais precisão. A força bruta tem limite. A precisão, não.
-
-A sala inteira ficou em silêncio.
-
-Arthur olhou ao redor.
-
-— Mais alguém?
-
-Ninguém respondeu.
-
-Bom, quase ninguém.
-
-Deadpool levantou a mão.
-
-— Eu ainda não fui.
-
-### O último atacante
-
-Arthur suspirou.
-
-— Vai, Wade.
-
-Deadpool se levantou, estalou os dedos, estalou o pescoço, estalou as costas, alongou as pernas, deu três pulinhos no lugar e assumiu uma pose de artes marciais com as mãos abertas e um pé levantado.
-
-— Preparado, professor?
-
-— Sempre.
-
-Deadpool atacou.
-
-Mas não com mana.
-
-Ele correu, pulou os degraus de dois em dois, deu um mortal no ar, aterrissou na beirada da arena e tirou de algum lugar do uniforme, um lugar que Arthur tinha certeza de ter revistado, uma maçã.
-
-Uma maçã vermelha, brilhante, perfeita.
-
-E a jogou.
-
-Arthur a pegou com a mão direita.
-
-A maçã começou a apitar.
+E Deadpool, que também tinha descido e estava parado no meio da fila, exatamente entre os dois grupos.
 
 — Wade.
 
-— É só um barulhinho!
+— Eu sou ambidestro.
 
-O apito ficou mais rápido.
+— Volte para o seu lugar.
 
-— Wade!
+— Eu tenho afinidade com explosões.
 
-— Tá bom, é um barulhinho com uma pequena carga de confete!
+— Isso não é um elemento.
 
-Arthur olhou para a maçã. Depois para a turma. Depois para a maçã de novo.
+— Na minha família é.
 
-Ele envolveu a maçã com um fio de mana de vento, fino e denso, e a lançou para cima.
+— Wade.
 
-A maçã subiu até o teto da arena, a dez metros do chão.
+Deadpool voltou para o banco, arrastando os pés.
 
-E explodiu.
+Arthur se virou para os seis.
 
-Num estouro de confetes coloridos, serpentinas e pequenos papéis brilhantes que caíram sobre a sala inteira como neve de festa. No meio dos confetes, uma faixa de papel se desenrolou no ar, flutuando devagar até o chão.
+— Para este exercício, eu quero que todos vocês iniciem o feitiço mais básico da afinidade de vocês. O mais simples que souberem. — Ele olhou para os três da esquerda. — Conjuradores, sem varinha.
 
-"BEM-VINDO, PROFESSOR!"
+Kathyln assentiu e estendeu a mão. Uma pequena esfera de água se formou acima da palma dela, girando devagar, perfeitamente redonda. Feyrith fez o mesmo, com uma esfera um pouco maior e um pouco menos estável. O menino de óculos fechou os olhos com força e, depois de três tentativas, conseguiu fazer uma pedrinha do tamanho de uma noz flutuar acima dos dedos.
 
-A turma inteira ficou olhando para a faixa.
+Do outro lado, os três aumentadores acenderam pequenas chamas nas mãos.
 
-Depois para Deadpool.
+— Ótimo — disse Arthur. — Agora... aumentadores, lancem os feitiços. Na direção da parede da arena.
 
-Depois para Arthur, ainda de pé dentro do círculo de giz, com confetes no cabelo e uma raposinha branca no ombro que tentava, sem sucesso, pegar as serpentinas com as patinhas.
+Os três se entreolharam e obedeceram. Três bolas de fogo do tamanho de um punho cruzaram a arena e se desfizeram contra a parede de pedra, com pequenos estalos de faísca, sem nem acender as runas de proteção.
 
-*Papai! Tem papel brilhante caindo do céu!*
+— E conjuradores — continuou Arthur, como se estivesse pedindo a coisa mais simples do mundo —, absorvam o feitiço de volta para as mãos de vocês.
 
-*Eu sei, Sylv.*
+Silêncio.
 
-*Posso pegar?*
+— Hã?! — disseram os seis, ao mesmo tempo.
 
-*Pode.*
+— Hã?! — disse a plateia inteira, meio segundo depois.
 
-Sylvie pulou do ombro dele e começou a correr pela arena atrás dos confetes, saltando, rolando, mordendo as serpentinas, com o rabinho balançando de felicidade.
-
-E a turma começou a rir.
-
-Primeiro, a garota de tranças ruivas. Depois, os alunos da segunda fileira. Depois, Feyrith, que tentou disfarçar e não conseguiu. Até Kathyln cobriu a boca com a mão, mas os ombros dela tremiam.
-
-Clive, sentado no banco, olhou para os confetes, para a faixa, para Arthur.
-
-E não riu.
-
-Mas também não se levantou para sair.
-
-Arthur olhou para Deadpool.
-
-— Isso foi o seu ataque?
-
-— Foi o meu presente. — Deadpool cruzou os braços com orgulho. — O ataque foi o barulhinho. Você tinha que ver a sua cara.
-
-— Eu estava tranquilo.
-
-— Você estava suando confete.
-
-Arthur passou a mão no cabelo, tirando um punhado de papel brilhante.
-
-— Tempo — disse, olhando para o relógio de areia que havia colocado na beirada da arena. — Cinco minutos.
-
-Ele olhou para os próprios pés.
-
-Os dois continuavam dentro do círculo de giz.
-
-— Alguém ainda quer pedir transferência?
-
-Ninguém levantou a mão.
-
-Nem Clive.
-
-### O exercício
-
-— Muito bem — disse Arthur, saindo do círculo pela primeira vez desde o começo da aula. — Agora que vocês já tentaram me acertar, vamos aprender alguma coisa.
-
-Ele fez um gesto, e os alunos se sentaram de volta nos bancos. Alguns ainda estavam com os rostos vermelhos de esforço. Outros tiravam confetes das roupas. Todos estavam prestando atenção.
-
-Arthur caminhou até o centro da arena.
-
-— Quando vocês me atacaram, a maioria fez a mesma coisa: juntou o máximo de mana que conseguia e jogou na minha direção. Isso funciona contra a maioria dos inimigos. Funciona contra uma besta de mana comum, contra um bandido, contra um aluno do mesmo nível que vocês. Mas não funciona contra alguém que entende como a mana se move.
-
-Ele ergueu a mão direita.
-
-Um fio de mana de vento surgiu na ponta do dedo indicador dele, fino como uma linha de costura, visível apenas pelo leve tremor que provocava no ar.
-
-— Isso é tudo o que eu usei para desfazer a lança do Graves.
-
-A sala inteira se inclinou para a frente.
-
-— Isso? — perguntou a garota de tranças ruivas.
-
-— Isso. Um fio. A mana de vocês, quando forma um feitiço, tem uma estrutura. Como uma casa tem paredes, vigas e um telhado. Se vocês souberem onde ficam as vigas, não precisam derrubar a casa inteira. Só precisam tirar uma viga.
-
-— E como a gente sabe onde ficam as vigas? — perguntou um garoto da quarta fileira.
-
-— Sentindo. — Arthur abaixou a mão. — Mas, antes de aprender a sentir a mana dos outros, vocês precisam aprender a sentir a própria. E é isso que vamos fazer hoje.
-
-Ele se virou para a turma inteira.
-
-— Todos de pé. Estendam a mão dominante, com a palma para cima.
-
-Os alunos obedeceram. Até Clive, devagar, com o rosto ainda pálido.
-
-— Agora, reúnam mana na palma da mão. Não um feitiço. Só mana pura, sem elemento.
-
-Uma a uma, as palmas começaram a brilhar levemente. Algumas com intensidade, outras de forma fraca e trêmula.
-
-— Ótimo. Agora, a parte difícil. Peguem essa mana e transformem num fio. Um fio só. Do centro da palma até a ponta do dedo indicador.
-
-Foi aí que começou o caos.
-
-A mana de alguns simplesmente se desfez. A de outros explodiu numa pequena faísca. Um aluno da quinta fileira conseguiu formar um fio, mas tão grosso quanto uma corda, que balançou como uma cobra e acertou o colega ao lado no nariz.
-
-— Desculpa!
+O menino de óculos se assustou tanto que perdeu o controle da pedrinha. Ela subiu, girou e caiu bem no meio da testa do garoto de cabelo espetado, com um *toc* que ecoou pelo anfiteatro inteiro.
 
 — Ai!
 
-A garota de tranças ruivas fechou os olhos com força e conseguiu formar algo que parecia um fio, mas que se dissolveu antes de chegar ao dedo.
+— Desculpa! Desculpa! Desculpa!
 
-— É impossível!
+Feyrith tentou. Fechou os olhos, concentrou-se, puxou a esfera de água na direção da palma da mão. A esfera tremeu, se esticou, perdeu a forma e se desfez num jato que molhou a manga do uniforme dele até o cotovelo.
 
-— Não é impossível — disse Arthur. — É difícil. Tem uma diferença.
+Ele ficou olhando para a manga molhada com uma expressão de profunda traição.
 
-Ele subiu os degraus e começou a passar entre os alunos.
+E Kathyln...
 
-Com a garota de tranças ruivas, ele se ajoelhou ao lado dela.
+Kathyln olhou para a esfera de água acima da mão dela por um longo momento. Depois, muito devagar, fechou os dedos.
 
-— Qual é o seu nome?
+A esfera encolheu.
 
-— Lyra. Lyra Thornwell. Sou de uma família de ferreiros de Ashber.
+Não se desfez. Não explodiu. Encolheu, aos poucos, girando cada vez mais devagar, até desaparecer completamente dentro da palma da mão dela, sem deixar uma gota.
 
-— Lyra. Você está tentando empurrar a mana. Não empurre. Deixe ela escorrer, como água descendo por um cano. Você só escolhe o caminho.
+Kathyln abriu a mão. Estava seca.
 
-Lyra respirou fundo, fechou os olhos de novo e tentou outra vez.
+Ela levantou os olhos para Arthur, com a testa franzida, e ele percebeu na hora que ela não estava satisfeita. Estava confusa. Tinha conseguido, mas não sabia exatamente o que tinha feito.
 
-Dessa vez, um fio fino e trêmulo de mana se formou na palma dela e, devagar, muito devagar, chegou até a ponta do dedo indicador.
+*Oh,* pensou Arthur. *Eu acho que a Kathyln tem uma pergunta.*
 
-Ela abriu os olhos.
+Mas, antes que ela pudesse fazer a pergunta, a plateia começou a protestar.
 
-— Eu... eu consegui.
+— Professor?! Isso é demais!
 
-— Conseguiu.
+— A gente tem que absorver com as mãos os feitiços que já lançamos?!
 
-— Eu consegui! — Ela se virou para a colega ao lado. — Eu consegui!
+— Sim — respondeu Arthur.
 
-O fio se desfez na mesma hora.
+— Isso é impossível!
 
-— Eu perdi.
+— Além disso, todo mundo sabe que só aumentadores de alto nível conseguem lançar feitiços de longa distância! Por que a gente estaria treinando isso?
 
-— Mas conseguiu. — Arthur sorriu. — Agora tenta de novo. E, dessa vez, não comemore até terminar.
+Arthur não respondeu.
 
-Com Feyrith, ele parou e observou por um tempo. O elfo tinha conseguido formar o fio na primeira tentativa, mas o fio vibrava, instável, ondulando como a superfície da água.
+Estendeu a mão livre, a que não segurava a bengala, e fez um pequeno movimento com os dedos. Um redemoinho de vento do tamanho de uma maçã se formou acima da palma dele, girando rápido, com um assobio baixo.
 
-— Você está acostumado demais com água, Feyrith. Está tentando fazer o fio fluir como uma correnteza. Mas um fio não é uma correnteza. É uma linha. Imagine que ele está parado e só a ponta dele se move.
+O elfo de cabelo escuro, que continuava com as mãos nos bolsos, soltou uma risada curta pelo nariz.
 
-Feyrith olhou para ele de canto de olho.
+— Você acha mesmo que a gente vai ficar impressionado só com isso? — Ele inclinou a cabeça. — Quando chegam no núcleo laranja, a maioria dos aumentadores consegue fazer isso.
 
-— Você fala como se fosse simples.
+— Está certo — concordou Arthur, olhando para o redemoinho. — Isso não foi tão difícil.
 
-— Não é simples. Mas você é bom o bastante para isso.
+Ele virou a mão na direção da parede da arena.
 
-Feyrith piscou. Depois voltou a olhar para a própria mão, e, dessa vez, o fio parou de ondular.
+— Mas...
 
-Com Kathyln, ele não precisou dizer quase nada.
+O redemoinho disparou.
 
-O fio dela era perfeito na primeira tentativa. Fino, frio, estável, com uma leve névoa de gelo ao redor.
+Não foi uma bala de vento. Foi um canhão.
 
-— Excelente.
+O ar dentro do anfiteatro inteiro foi puxado de uma vez na direção da mão de Arthur e disparado num único golpe comprimido, tão rápido que ninguém viu o feitiço atravessar a arena. Só viram o resultado. As runas de proteção acenderam todas de uma vez, brilharam de branco, piscaram, e a parede de pedra atrás delas rachou com um estrondo que fez o chão tremer, uma rachadura enorme em forma de teia que subiu do chão até quase o teto.
 
-Kathyln olhou para ele.
+Pedrinhas caíram da parede.
 
-— Mas não é perfeito.
+Poeira desceu devagar, iluminada pela luz da janela.
 
-— Não. Você está deixando a mana escapar pelas laterais. É por isso que tem essa névoa em volta. Se o fio estivesse perfeito, não teria névoa nenhuma.
+Os papéis de todos os alunos das três primeiras fileiras voaram para trás.
 
-Kathyln observou a névoa ao redor do próprio dedo.
+O cabelo de Feyrith ficou em pé.
 
-— Como você faz para não ter?
+O elfo de cabelo escuro tinha tirado as mãos dos bolsos.
 
-Arthur ergueu a mão e formou um fio de mana de gelo.
+— ...Dos aumentadores de núcleo laranja — disse Arthur, abaixando a mão —, vocês nunca viram alguém capaz disso.
 
-Sem névoa nenhuma. Nem um floco.
+Ninguém respondeu.
 
-— Eu pratico.
+Arthur se apoiou na bengala e se agachou devagar, até ficar na altura dos seis voluntários, com o ombro reclamando e um sorriso pequeno no rosto.
 
-— Há quanto tempo?
+— Eu não posso mostrar a vocês agora exatamente o que acontece quando um mago aprende a absorver o feitiço que ele mesmo lançou — disse ele. — Mas isso definitivamente vai ajudar vocês no futuro. Acreditem nisso. — Ele olhou para a plateia. — Aqueles que quiserem tentar, venham aqui.
 
-Arthur pensou na pergunta. Pensou em duas vidas, em reinos, em guerras, em noites em claro meditando sozinho, e em um homem de armadura verde gritando para ele levantar do chão pela centésima vez.
+Por um segundo, ninguém se mexeu.
 
-— Há tempo demais para dizer em voz alta.
+Depois, Lyra foi a primeira a acender uma chama na mão de novo.
 
-Kathyln ficou olhando para ele. E, por um momento, pareceu entender mais do que ele tinha dito.
+Depois o menino de óculos.
 
-Por fim, Arthur parou na frente de Clive.
+Depois, um a um, alunos começaram a descer os degraus. Primeiro os do primeiro ano. Depois alguns do segundo. Depois, para a surpresa de quase todo mundo, Clive Graves se levantou, deixou o cristal de gravação no banco e desceu até a arena com o queixo erguido, como se estivesse fazendo um favor à humanidade.
 
-Clive estava de pé, com a mão estendida, tentando formar o fio. O rosto dele estava concentrado, e as mãos ainda tremiam um pouco.
+Arthur não disse nada para ele.
 
-O fio se desfazia toda vez.
+Só abriu espaço.
 
-— Graves.
+A meia hora seguinte foi uma confusão de esferas de água desmanchando, chamas apagando, pedrinhas caindo em cabeças e alunos xingando baixinho. Ninguém conseguiu fazer o que Kathyln tinha feito. Ninguém chegou nem perto. Mas todo mundo tentou.
 
-Clive não olhou para ele.
+Até Deadpool.
 
-— O que foi? Veio rir de mim?
+Ele acendeu um pequeno explosivo na mão, olhou para ele com muita concentração, tentou puxá-lo de volta para dentro da palma e...
 
-— Não. Vim te dizer que você está tentando com o núcleo vazio. Não vai conseguir hoje.
+*Bum.*
 
-Clive apertou os dentes.
+Uma nuvem de fumaça rosa cobriu metade da arena.
 
-— Eu vou conseguir.
+Quando a fumaça baixou, Deadpool estava parado no mesmo lugar, sem a mão direita, olhando para o toco do pulso com interesse acadêmico.
 
-— Não vai. E não tem problema nenhum nisso.
+— Hum — disse ele. — Acho que eu fiz alguma coisa errada.
 
-Clive finalmente olhou para ele.
+Três alunas do primeiro ano desmaiaram.
 
-Arthur continuou, com a voz baixa o bastante para que só os dois ouvissem.
+— Ela cresce de volta! — avisou Deadpool, erguendo o toco. — Cresce de volta! Gente! Gente, fica calma, ela cresce de volta!
 
-— Aquela esfera de fogo. A última. Se eu não tivesse desfeito, ela ia explodir em cima dos alunos ao seu lado. Você sabia disso?
+*Papai.*
 
-O rosto de Clive ficou ainda mais pálido.
+*Eu sei, Sylv.*
 
-— Eu... não pensei...
+*Ele escondeu uma bomba de fumaça rosa.*
 
-— Eu sei. Por isso estou falando agora, e não na frente de todo mundo. — Arthur se endireitou. — Volte amanhã com o núcleo cheio. E, quando tentar o exercício, não pense em me vencer. Pense só no fio.
+*Eu sei, Sylv.*
 
-Ele começou a se afastar.
+*Os soldados não pegaram todas.*
 
-— Leywin.
+*Eu sei, Sylv.*
 
-Arthur parou.
+O sino tocou.
 
-Clive estava olhando para a própria mão, sem conseguir levantar os olhos.
+Os alunos foram saindo devagar, ainda olhando para a rachadura na parede, ainda falando todos ao mesmo tempo, mas agora sobre outra coisa.
 
-— Por que você não me humilhou? Na frente de todo mundo. Você podia ter feito isso.
+— Como ele fez aquilo?
 
-Arthur pensou na pergunta.
+— Talvez ele tenha usado um artefato?
 
-Pensou em Geist, e no fogo azul, e em Feyrith subindo os degraus de cabeça baixa.
+— Que artefato? Ele estava segurando uma bengala!
 
-— Porque a humilhação não ensina nada — respondeu. — Só ensina a ter medo. E um mago com medo usa mais força, não menos.
+— A bengala é o artefato!
 
-Ele subiu mais um degrau.
+— Droga, eu quase consegui também. A minha chama ficou menor. Juro que ficou menor.
 
-— Até amanhã, Graves.
+— Ficou menor porque você apagou ela sem querer.
 
-Clive não respondeu.
+— Mas ficou menor!
 
-Mas, quando Arthur voltou para o centro da arena, viu pelo canto do olho que ele tinha se sentado e estava tentando de novo, com as mãos tremendo, um fio de mana que nunca chegava ao dedo.
+Clive Graves foi um dos últimos a sair.
+
+Ele pegou o cristal de gravação no banco, olhou para ele por um instante, olhou para Arthur, que estava ajudando o menino de óculos a juntar os papéis do chão, e saiu sem dizer nada.
+
+Arthur nem percebeu.
 
 ### Enquanto isso, noventa metros abaixo
 
@@ -66023,17 +66215,25 @@ Mas havia um canal de áudio aberto. O do comunicador de pulso de Arthur.
 
 Slayer estava de pé ao lado dela, de braços cruzados.
 
-— Ele colocou trinta e três alunos para atacar ele ao mesmo tempo — disse V. — Com um limitador. Com o braço que estava quebrado há quatro dias.
+— Ele mandou um segundanista se sentar — disse V. — Só com o olhar. O garoto tinha o dobro do tamanho dele.
 
 — Eu ouvi.
 
-— E não saiu do círculo.
+— Intenção assassina. Numa sala de aula. No primeiro dia.
+
+— Controlada — disse Slayer. — Ele soltou e recolheu em menos de três segundos. Ninguém lá dentro vai saber explicar o que sentiu.
+
+— E depois rachou a parede do anfiteatro com uma bala de vento. — V jogou um amendoim na boca. — De bengala.
 
 — Eu ouvi.
 
-— E depois deu aula pra eles no meio da luta.
+— E a princesa do gelo absorveu o próprio feitiço de primeira.
 
 — Eu ouvi.
+
+— E o Deadpool explodiu a própria mão.
+
+— Isso eu ouvi duas vezes. Ele narrou.
 
 V virou a cabeça para ele.
 
@@ -66047,13 +66247,13 @@ Slayer não respondeu.
 
 — Quais?
 
-— Deixou a última agulha de gelo da princesa chegar perto demais. E deixou o Deadpool chegar até a beirada da arena.
+— Deixou o garoto pular até a arena. Devia ter parado ele no ar. — Slayer fez uma pausa. — E entrou na sala de braço dado com uma princesa. Metade da academia vai falar disso até o fim do mês.
 
-— Ninguém consegue impedir o Deadpool de chegar em lugar nenhum.
+— Isso não é um erro de combate.
 
-— Isso não é desculpa.
+— É um erro de inteligência. Ele acabou de dar para cada família nobre de Sapin um motivo para olhar para ele.
 
-V riu e jogou um amendoim na boca.
+V riu e jogou outro amendoim na boca.
 
 — Você está orgulhoso.
 
@@ -66069,7 +66269,7 @@ V parou de comer.
 
 — Você acha que vai ter problema?
 
-— Acho que a notícia vai correr. — Slayer parou na beirada da plataforma. — Um aluno de doze anos que derrota um professor, desliga o céu, sobrevive a uma fera elfa e agora ensina trinta alunos a desfazer feitiços com um fio de mana. Algumas famílias nobres vão querer saber quem ele é. Outras vão querer saber o que ele quer. E algumas vão querer que ele desapareça.
+— Acho que a notícia vai correr. — Slayer parou na beirada da plataforma. — Um aluno de doze anos que derrota um professor, desliga o céu, sobrevive a uma fera elfa, quebra dois golens antes do café da manhã e agora ensina alunos do segundo e do terceiro ano a absorver os próprios feitiços. Algumas famílias nobres vão querer saber quem ele é. Outras vão querer saber o que ele quer. E algumas vão querer que ele desapareça.
 
 — E aí?
 
@@ -66089,305 +66289,571 @@ Slayer não respondeu.
 
 Mas também não negou.
 
-### Depois da aula
+### Um banco no jardim
 
-Os sinos da torre tocaram de novo quando faltavam dez minutos para o fim do exercício.
+Arthur não esperou a aula seguinte começar.
 
-Arthur bateu palmas.
+Assim que o último aluno saiu, ele recolheu o caderno, colocou Sylvie no ombro, olhou para a rachadura na parede com alguma culpa e saiu pela porta lateral, apoiado na bengala, na direção do jardim que ficava atrás do prédio.
 
-— Por hoje é só. Tarefa para a próxima aula: dez minutos de exercício do fio por dia, todos os dias. De manhã, antes de comer. Não à noite, quando o núcleo está cansado. Na próxima aula, vamos ver quem consegue manter o fio por trinta segundos.
+*Como você acha que eu fui, Sylv?*
 
-— Trinta segundos? — protestou alguém.
+Sylvie bocejou.
 
-— Trinta segundos. E, se alguém conseguir um minuto, ganha uma aula particular.
+*Eu não sei. Eu estava dormindo.*
 
-— Com você? — perguntou Lyra, os olhos brilhando.
+*Você estava acordada quando eu rachei a parede.*
 
-— Com o Wade.
+*Eu acordei com o barulho. Depois dormi de novo.*
 
-— Ah. — Lyra pensou nisso. — Então eu vou fazer só trinta segundos.
+*E quando o Deadpool explodiu a mão?*
 
-— Ei! — protestou Deadpool. — Eu sou um ótimo professor!
+*Acordei. Dormi de novo.*
 
-— Você explodiu uma maçã na primeira aula.
+*Você é uma péssima assistente.*
 
-— E foi educativo! Todo mundo aprendeu que maçã pode explodir!
+*Eu sou uma ótima filha.*
 
-Os alunos começaram a sair, conversando entre si, ainda tirando confetes das roupas. Alguns ainda tentavam o exercício do fio enquanto subiam os degraus. Um deles tropeçou porque estava olhando para a própria mão em vez de olhar para onde pisava.
+Arthur não teve como discordar.
 
-Lyra parou na porta e se virou.
+O jardim estava quase vazio àquela hora. Havia canteiros de flores azuis, uma fonte pequena no centro, alguns bancos de pedra à sombra de árvores antigas e uma brisa leve que trazia o cheiro de grama cortada. Arthur escolheu o banco mais afastado, sentou-se com um suspiro longo e encostou a bengala ao lado.
 
-— Professor Leywin!
+Sylvie pulou do ombro dele para a grama e saiu correndo atrás de uma borboleta amarela.
 
-Arthur levantou os olhos.
+Arthur esticou as pernas e olhou para o céu.
 
-— Obrigada!
+— Eu acho que essa é a parte boa de ser professor — disse ele, para ninguém. — Eu posso terminar a aula na hora que eu quiser.
 
-E saiu correndo antes que ele pudesse responder.
+— Este lugar está ocupado?
 
-*Papai, ela gostou de você.*
+Arthur virou a cabeça.
 
-*Ela gostou da aula, Sylv.*
+Kathyln estava parada ao lado do banco, com os livros nos braços e a mesma expressão serena de sempre.
 
-*Ela gostou de você.*
+Arthur olhou para o banco vazio ao lado dele. Depois para ela.
 
-*Sylv.*
+— Sim, está.
 
-*Tá bom. Ela gostou da aula.*
+Kathyln piscou.
 
-Feyrith passou por ele sem dizer nada, mas parou no último degrau.
+Ficou olhando para o banco.
 
-— A explicação sobre o domínio — disse, sem se virar. — Foi útil.
+Ficou olhando para ele.
 
-— Fico feliz.
+E, pela primeira vez desde que Arthur a conhecia, a expressão perfeita da princesa do gelo se desmanchou numa confusão completa e absoluta, com as sobrancelhas franzidas e a boca levemente aberta, como se ela estivesse tentando resolver uma equação que não tinha solução.
 
-— Isso não significa que deixamos de ser rivais.
+— T-tô brincando — disse Arthur, rápido, chegando para o lado. — Pode sentar.
 
-— Claro que não.
+Kathyln se sentou.
 
-— Ótimo.
+Com as costas retas, os livros no colo e os olhos fixos na fonte.
 
-E saiu, com o queixo erguido.
+Arthur ficou olhando para o perfil dela.
 
-Kathyln foi a última aluna a sair.
+*Eu nunca consigo saber o que essa garota está pensando.*
 
-Ela desceu os degraus devagar, até a beirada da arena, e parou na frente de Arthur.
+— Foi uma boa aula — disse Kathyln.
 
-— Professor Leywin.
-
-— Pode me chamar de Arthur, Kathyln. Fora da aula, pelo menos.
-
-Ela pensou nisso.
-
-— Arthur.
-
-— Sim?
-
-— O que você fez hoje. Com o Graves. — Ela olhou para os degraus de cima, onde Clive tinha ficado até o fim, tentando o exercício. — Foi diferente do que o professor Geist faria.
-
-— Essa era a ideia.
-
-— Eu sei. — Kathyln fez uma pausa. — Mas foi diferente do que eu esperava de você também.
-
-— O que você esperava?
-
-— Que você fosse humilhá-lo. Ele mereceu.
-
-— Talvez tenha merecido. Mas não ia aprender nada com isso.
-
-Kathyln ficou em silêncio por um momento.
-
-— A minha família sempre me ensinou que a força serve para manter os outros no lugar deles.
-
-— E o que você acha?
-
-Ela olhou para a arena, para o círculo de giz que ainda estava desenhado no chão, para os confetes espalhados por todos os lados.
-
-— Acho que hoje eu aprendi uma coisa diferente.
-
-Ela fez uma pequena reverência.
-
-— Até a próxima aula, Arthur.
-
-— Até, Kathyln.
-
-E saiu.
-
-Quando a porta se fechou, a sala ficou vazia.
-
-Quase vazia.
-
-Vanesy Glory desceu os degraus devagar, com o caderno de anotações fechado debaixo do braço.
-
-— Bom — disse ela, parando ao lado da arena. — Isso foi... diferente.
-
-— Diferente bom ou diferente ruim?
-
-Glory abriu o caderno e olhou para as próprias anotações. Depois o fechou.
-
-— Eu dou aula há onze anos, Arthur. Já vi muitos professores tentarem conquistar uma turma difícil. Alguns usam autoridade. Outros, medo. Outros, simpatia. — Ela fez uma pausa. — Eu nunca tinha visto alguém usar as três coisas ao mesmo tempo, num período de cinco minutos, dentro de um círculo de giz.
-
-— Eu não usei medo.
-
-— Você deixou trinta e três alunos te atacarem e não saiu do lugar. Acredite, eles ficaram com medo. Um medo saudável. Do tipo que faz prestar atenção.
-
-Arthur pensou nisso.
-
-— Justo.
-
-— E o Graves.
-
-— O que tem ele?
-
-Glory olhou para cima, para o lugar vazio onde Clive tinha estado.
-
-— Você salvou a dignidade dele. E salvou os alunos ao lado dele. E ainda conseguiu que ele ficasse até o fim, tentando. — Ela balançou a cabeça. — A diretora vai querer um relatório. Eu vou escrever que o professor interino tem métodos pouco convencionais, uma relação preocupante com explosivos de confete e um talento natural para ensinar que eu não vejo há muito tempo.
-
-— Os explosivos foram culpa do Wade.
-
-— Vou colocar uma nota de rodapé.
-
-Ela se virou para subir as escadas, mas parou no segundo degrau.
-
-— Ah. E Arthur.
-
-— Sim?
-
-— Torch está melhor. A asa dele. A equipe médica da Baluarte fez um ótimo trabalho. Agradeça a eles por mim.
-
-— Pode deixar.
-
-Glory sorriu e saiu.
-
-### Uma conversa na porta
-
-Arthur passou mais alguns minutos na sala, sozinho, juntando os confetes com pequenos sopros de vento e apagando o círculo de giz do chão. Sylvie dormia num monte de serpentinas no canto da arena, exausta de tanto correr atrás dos papéis brilhantes.
-
-*Papai, foi a melhor aula do mundo,* tinha dito ela, antes de fechar os olhos.
-
-*Você só gostou dos confetes.*
-
-*Os confetes eram a melhor parte da aula do mundo.*
-
-Ele pegou a raposinha no colo, com cuidado para não acordá-la, e subiu os degraus.
-
-Quando abriu a porta, alguém estava encostado na parede do corredor, do lado de fora.
-
-Tessia.
-
-Ela estava com os livros apertados contra o peito e o olhar fixo no chão. Quando a porta se abriu, levantou a cabeça de uma vez, como quem foi pega fazendo alguma coisa errada.
-
-— Ah. Art.
-
-— Tess.
+— Obrigado.
 
 Silêncio.
 
-Os dois ficaram olhando um para o outro.
+A borboleta amarela pousou na fonte. Sylvie saltou atrás dela, errou e caiu dentro da água com um *splash*.
 
-Era a primeira vez que se viam desde a enfermaria. Desde aquela noite. Desde o beijo.
+— ...É isso? — perguntou Arthur.
 
-Arthur sentiu o rosto esquentar.
+— Arthur.
 
-Tessia sentiu o dela esquentar mais ainda.
+— Sim?!
 
-— Eu... eu estava passando — disse ela.
+Kathyln virou o rosto para ele.
 
-— Passando.
+— Tem uma coisa que eu quero te dizer há um tempo.
 
-— É. Eu tenho aula no andar de cima. E aí eu passei. Por aqui. Por acaso.
+### Em nome da família Glayder
 
-— A escada para o andar de cima fica do outro lado do prédio.
+Arthur sentiu o próprio coração dar um salto completamente desnecessário.
 
-Tessia abriu a boca. Fechou. Abriu de novo.
+*Espera aí. Será que é aquilo...?*
 
-— Eu gosto de dar a volta.
+Kathyln continuava olhando para ele, com os olhos escuros sérios e as mãos apertando os livros no colo.
 
-— Claro.
+*A Kathyln também vai se confessar para mim?*
 
-Mais silêncio.
+A cabeça dele, que tinha sobrevivido a guerras, reinos e vidas inteiras, começou a correr em pânico.
 
-Sylvie se mexeu no colo de Arthur, abriu um olho, viu Tessia, abriu o outro olho, olhou de um para o outro, e Arthur sentiu na mente dele uma presença absolutamente satisfeita.
+*E se as duas começarem uma guerra por minha causa? A princesa de Elenoir e a princesa de Sapin? A diretora Goodsky disse que não queria ver uma guerra civil causada por mim. O que eu vou fazer? O que eu vou falar? O Slayer vai rir de mim por uma década...*
 
-*Papai, a tia Tessia está vermelha.*
+*Papai, você está suando,* disse Sylvie, de dentro da fonte.
 
-*Sylv, volta a dormir.*
+*Fica quieta, Sylv.*
 
-*Você também está vermelho.*
+Kathyln se levantou do banco.
 
-*Sylv.*
+Ficou de pé diante dele, colocou os livros de lado, juntou as mãos na frente do corpo e se curvou. Uma reverência profunda e perfeita, do tipo que a realeza só fazia diante de outros reis.
 
-*Vocês dois estão vermelhos.*
+— Art — disse ela, com a cabeça baixa —, em nome da minha família, eu peço as minhas sinceras desculpas. Tanto pelo que aconteceu com o Sebastian na casa de leilões quanto pelo comportamento inadequado do meu pai depois disso. E também pelo mal-entendido que aconteceu naquele beco, quando o meu irmão agiu de maneira errada na situação... Enfim, a nossa família, de várias maneiras, prejudicou...
 
-*Sylvie!*
+— O que você está fazendo?
 
-Ela fechou os olhos de novo, mas Arthur teve a nítida impressão de que ela estava fingindo.
+Kathyln levantou a cabeça.
 
-Tessia apertou os livros contra o peito.
+Arthur estava olhando para ela com uma expressão que ela não soube interpretar. Uma mistura de alívio, vergonha e alguma coisa que parecia muito com vontade de rir.
 
-— Eu ouvi falar da sua aula. A sala inteira está comentando. Disseram que você ficou parado num círculo e trinta pessoas te atacaram.
+— Eu estou pedindo desculpas.
 
-— Trinta e três.
+— Ah! Nada demais...! Quer dizer... — Arthur esfregou a nuca. — De qualquer modo, eu fiquei um pouco surpreso que você ainda se lembre de acontecimentos tão pouco importantes de quatro anos atrás.
 
-— E que você não saiu do círculo.
+— Não foram pouco importantes.
 
-— Não saí.
+Kathyln voltou a se sentar. Dessa vez, um pouco mais perto.
 
-— E que o Deadpool explodiu uma maçã.
+— Eu sempre tratei o meu pai com respeito — disse ela, olhando para as próprias mãos. — Mas... naquele dia, eu fiquei decepcionada com ele.
 
-— Isso também aconteceu.
+Arthur ficou em silêncio por um momento.
 
-Tessia soltou uma pequena risada. Depois pareceu lembrar por que estava ali e ficou séria de novo.
+— Mesmo assim, você não precisa pedir desculpas em nome da sua família.
 
-— Art, sobre aquela noite...
+— Entretanto, eu pensei que seria melhor assim... — Ela levantou os olhos para ele. — Porque nós somos amigos.
 
-Arthur sentiu o coração acelerar.
+Arthur piscou.
 
-— Tess...
+— Amigos? É isso que nós somos?
 
-— Eu não quero que fique estranho — disse ela, rápido, sem respirar. — Entre a gente. Eu não sei por que fiz aquilo. Quer dizer, eu sei. Mais ou menos. Mas não quero que você fique me evitando, nem que fique sem saber o que falar, nem que...
+— O meu irmão me disse que compartilhar contato físico só é feito com amigos. — Kathyln falou aquilo com a seriedade de quem cita um tratado diplomático. — E hoje de manhã eu segurei o seu braço por quatro minutos e meio.
 
-— Eu não estou te evitando.
+— Haa... — Arthur passou a mão no rosto. — Entendo...
 
-— Você está segurando a Sylvie como um escudo.
+*O Curtis,* pensou ele. *Eu vou ter uma conversa com o Curtis.*
 
-Arthur olhou para baixo. De fato, estava segurando Sylvie na frente do peito, com as duas mãos.
+Kathyln ficou em silêncio de novo, mas não era o mesmo silêncio de antes. Era um silêncio de quem estava pensando muito.
 
-Ele a ajeitou no ombro.
+*Estranho,* pensou ela, olhando para o garoto ao lado dela, que agora tentava tirar uma raposinha encharcada de dentro da fonte com a ponta da bengala. *Eu cresci culpando a minha linhagem. A minha magia. Até a minha aparência. Culpando tudo isso por ter roubado a minha liberdade. Por ninguém se aproximar de mim de verdade.*
 
-— Não está estranho — disse ele. — Quer dizer, está um pouco. Mas não de um jeito ruim.
+— Eu não sei se ajudar as pessoas é o bastante para que elas virem amigas — disse Arthur, puxando Sylvie para fora da água pela cauda e recebendo uma sacudida de água fria bem na cara.
 
-Tessia olhou para ele.
+*E, mesmo assim,* continuou Kathyln, olhando para ele, *como pode um garoto tão talentoso e tão requisitado, tão investigado e tão julgado por todo mundo, ser tão... brilhante?*
 
-— Não?
+Arthur, encharcado, com uma raposinha pingando no colo e uma bengala na mão, a olhou com a expressão mais derrotada do mundo.
 
-— Não.
+Kathyln riu.
 
-Ela ficou em silêncio por um momento. Depois um pequeno sorriso apareceu no rosto dela. Tímido, mas verdadeiro.
+Foi um som pequeno. Curto. Quase uma tosse. Mas foi uma risada.
 
-— Ótimo. Então... tá.
+Arthur ficou completamente imóvel.
 
-— Tá.
+— Espera. Eu ouvi errado? — Ele se inclinou para a frente, olhando para o rosto dela. — Kathyln! A famosa princesa do gelo acabou de rir?
 
-— Eu vou para a minha aula agora.
+Kathyln desviou o rosto, e as orelhas dela ficaram levemente cor-de-rosa.
 
-— No andar de cima.
+— De qualquer forma — disse ela, rápido demais —, a aula de hoje foi muito produtiva. Como os resultados de dois feitiços de bala de vento puderam ser tão diferentes? O primeiro era pequeno, mas o segundo...
 
-— Do outro lado do prédio.
+Arthur estreitou os olhos.
 
-— Pela volta.
+— Então o seu objetivo desde o começo era perguntar sobre a aula?
 
-— Pela volta.
+— N-não! — Kathyln se virou para ele, e pela primeira vez a voz dela subiu meio tom. — Você entendeu errado! Eu só estava mudando o assunto da conversa!
 
-Ela começou a andar. Parou depois de três passos. Virou-se.
+— Relaxa, princesa. Eu estava brincando.
 
-— Art?
+Arthur se levantou, sacudiu a água do uniforme, pegou a bengala e se apoiou nela.
 
-— Hum?
+— Mas seria injusto da minha parte dar uma dica tão importante assim, de graça, para a melhor aluna da minha turma. — Ele piscou para ela. — Pensa mais um pouco. Você já fez a metade do caminho hoje de manhã. Só não percebeu ainda.
 
-— Parabéns. Pela aula. Eu sabia que você ia ser um bom professor.
+E foi embora pelo caminho do jardim, *toc, toc, toc*, deixando Kathyln sentada no banco com a boca levemente aberta.
 
-E saiu, quase correndo, pelo corredor.
+Sylvie, no entanto, não foi com ele.
 
-Arthur ficou olhando para ela até que virasse a esquina.
+A raposinha ficou sentada na grama, pingando, ao lado do pé de Kathyln, olhando para a princesa com a cabeça inclinada.
 
-*Papai.*
+Kathyln olhou para ela.
 
-*Eu sei que você está acordada, Sylv.*
+Depois, devagar, estendeu a mão e fez um carinho atrás das orelhas molhadas.
 
-*Eu gosto da tia Tessia.*
+— Fofa — disse ela, baixinho.
 
-Arthur suspirou.
+Sylvie fechou os olhos, satisfeita.
+
+*Papai,* disse ela, na mente de Arthur, que já estava do outro lado do jardim. *Eu gosto da tia Kathyln.*
 
 *Eu também, Sylv.*
 
-Ele só percebeu o que tinha pensado depois de pensar.
+*Mais do que da tia Tessia?*
 
-Sylvie não disse mais nada. Mas ronronou baixinho, satisfeita, durante todo o caminho até o fim do corredor.
+Arthur tropeçou na bengala.
+
+*Vem logo, Sylv.*
+
+### A aula do Gideon
+
+A aula seguinte era Princípios Básicos de Artefatos, num laboratório do prédio de pesquisa cheio de bancadas de pedra, prateleiras de cristais, ferramentas que Arthur não conhecia e um cheiro permanente de metal quente e tinta de runa.
+
+Quando ele entrou, apoiado na bengala, com Sylvie ainda úmida no ombro, a sala inteira cochichou.
+
+— É ele.
+
+— O primeiranista professor.
+
+— Dizem que ele rachou a parede do anfiteatro.
+
+— Dizem que ele entrou de braço dado com a princesa Kathyln.
+
+— Dizem que a princesa riu.
+
+— Isso é mentira. A princesa não ri.
+
+Arthur ignorou todo mundo e se sentou no lugar de sempre, ao lado de uma garota de cabelo verde preso num coque desarrumado, com óculos grandes e redondos e as mãos manchadas de tinta de runa até os pulsos.
+
+Emily Watsken se inclinou na direção dele assim que ele se sentou.
+
+— Ei... — sussurrou ela, olhando para a bengala. — Eu ouvi dizer que você se machucou no primeiro dia de aula... Está tudo bem?
+
+— Agora estou melhor.
+
+— Como você se machucou?
+
+Arthur abriu a boca para responder alguma coisa vaga.
+
+Um pedaço de giz cruzou a sala zunindo e acertou a bancada entre os dois, a dois dedos da mão de Emily, se quebrando em três pedaços.
+
+Lá na frente, Gideon estava com o braço ainda estendido e os óculos de proteção na testa.
+
+— Ei, senhorita Watsken. — Ele não levantou a voz. Não precisava. — A senhorita poderia descrever, para a turma, os principais componentes de um artefato de geração de luz?
+
+Emily ficou em pé num pulo, ajeitou os óculos no nariz e respondeu sem nem respirar.
+
+— Sim, professor. Os artefatos geradores de luz são feitos de cristais de mana e fluorenita, que são os materiais básicos. A fluorenita é muito extraída fora de Sapin, mas também é encontrada no reino de Darv, nas minas do sul, e é ela que converte a mana do cristal em luminosidade constante, enquanto a matriz rúnica regula a intensidade e a...
+
+— Ok, ok, ok! — Gideon levantou as duas mãos. — Eu só perguntei o básico! Senta!
+
+Emily se sentou, vermelha.
+
+Gideon olhou para Arthur por cima dos óculos.
+
+— E você, pirralho. Pare de distrair os meus alunos com a sua bengala trágica.
+
+— Eu não fiz nada.
+
+— Você existe. Já é distração suficiente.
+
+A turma riu.
+
+Arthur afundou um pouco na cadeira.
+
+O resto da aula foi uma explicação longa e apaixonada, quase gritada, sobre matrizes rúnicas, condutores de mana e os dezessete jeitos diferentes de um artefato explodir na cara de quem o constrói. Gideon desenhou no quadro com tanta força que quebrou quatro pedaços de giz. Ao final, anunciou, com um sorriso perverso, que cada aluno teria que entregar um artefato gerador de luz funcional até o fim do mês.
+
+A turma inteira gemeu.
+
+Quando o sino tocou, Emily jogou a cabeça para trás na cadeira.
+
+— Ufa, aquele velhote! Já está mandando projeto nas primeiras aulas!
+
+— Ele é sempre assim?
+
+— Sempre. — Emily começou a guardar as ferramentas numa bolsa cheia de bolsinhos. — Mas tudo bem. Eu já montei alguns LPAs, sabe? Artefatos produtores de luz. Para passar o tédio nas férias. — Ela hesitou, olhando para ele de lado. — Como você faltou algumas aulas por causa do... do machucado... eu posso te dar um dos meus.
+
+Arthur se virou para ela.
+
+— Sério?
+
+— S-sim! Eu deixei eles no meu dormitório, então vou lá pegar e...
+
+— Obrigado! — Arthur segurou as duas mãos dela, manchadas de tinta. — Você é a minha salvadora!
+
+Emily ficou da cor de um tomate maduro.
+
+Sylvie, no ombro de Arthur, abriu um olho.
+
+*Você tem que fazer as lições sozinho, papai!*
+
+*Eu vou fazer. Eu só vou estudar o modelo dela.*
+
+*Isso é cola.*
+
+*Isso é pesquisa.*
+
+*É cola com uniforme.*
+
+Arthur parou.
+
+*Você andou passando tempo demais com o Deadpool.*
+
+Antes que ele pudesse soltar as mãos de Emily, a porta do laboratório se abriu de uma vez.
+
+— Ah, você estava aqui! — Elijah entrou, um pouco ofegante, com os óculos tortos e um envelope na mão. — Eu te procurei pelo campus inteiro! A diretora Goodsky...
+
+Ele parou.
+
+Olhou para Arthur. Olhou para Emily. Olhou para as mãos dos dois.
+
+Emily soltou as mãos de Arthur como se estivessem pegando fogo.
+
+— Oh! O-oi!
+
+Elijah ajeitou os óculos.
+
+— Oi.
+
+Silêncio.
+
+Arthur olhou de um para o outro. Elijah, de óculos, cabelo desgrenhado, a camisa do uniforme meio para fora da calça e um livro de Teoria de Artefatos debaixo do braço. Emily, de óculos, cabelo desgrenhado, as mãos cheias de tinta e uma bolsa cheia de ferramentas pendurada no ombro.
+
+*Os dois são muito parecidos...*
+
+— Elijah, esta aqui é a Emily — disse Arthur. — Emily, este é o Elijah. Meu colega de quarto.
+
+— Pra-prazer em te conhecer! — disse Emily.
+
+— O prazer é todo meu! — disse Elijah, rápido demais, estendendo a mão.
+
+Emily olhou para a mão dele. Depois para as próprias mãos manchadas de tinta. Hesitou.
+
+Elijah percebeu, olhou para a própria mão, que tinha uma queimadura antiga de ferro de solda no dedão, e sorriu.
+
+— Eu também mexo com artefatos.
+
+Emily apertou a mão dele.
+
+Arthur sentiu uma satisfação muito grande e muito silenciosa.
+
+— Então, Elijah. A diretora?
+
+— Verdade! — Elijah se virou para ele, sem soltar a mão de Emily. — A diretora Goodsky te chamou para ir até a sala de treinamento. Agora.
+
+— Entendi. — Arthur pegou a bengala, colocou a bolsa no ombro e foi até a porta. — Então espero que vocês dois se conheçam melhor. Até logo.
+
+— Até... — começou Emily.
+
+— Até! — completou Elijah.
+
+E, quando Arthur fechou a porta do laboratório atrás de si, ainda ouviu a voz de Emily perguntando, tímida:
+
+— Você conhece fluorenita de Darv?
+
+E a de Elijah, empolgada demais:
+
+— Eu tenho uma pedra inteira debaixo da cama!
+
+### O campo de treinamento da diretoria
+
+Uma das criadas da diretoria estava esperando por ele no corredor do prédio administrativo.
+
+Era uma mulher mais velha, de uniforme cinza e expressão neutra, que não disse uma palavra durante todo o caminho. Ela o levou até a mesma porta da manhã, a de moldura dourada coberta de runas, abriu-a com uma chave de cristal, fez uma reverência curta e foi embora.
+
+Arthur atravessou a porta.
+
+O campo estava diferente à tarde. O sol caía de lado, deixando a grama dourada e as sombras das árvores compridas. A barreira continuava escorrendo pelas bordas como uma cachoeira silenciosa, agora tingida de laranja pela luz. Ao longe, perto das árvores, um dos Tobis caminhava em círculos lentos, com o joelho visivelmente remendado, carregando uma pilha de alvos de treino de um lado para o outro como um jardineiro de metal.
+
+E, no centro do campo, sentada de pernas cruzadas sobre a grama, de olhos fechados, estava Tessia.
+
+Ela vestia um manto branco de meditação, simples, com o cabelo cor de prata solto sobre os ombros. As mãos estavam apoiadas nos joelhos, e, ao redor dela, a mana do ar se movia devagar, em espirais verdes e quase invisíveis, como folhas carregadas pelo vento.
+
+Sylvie levantou a cabeça no ombro de Arthur.
+
+*Tia Tessia!*
+
+Tessia abriu os olhos.
+
+Ela não podia ouvir Sylvie. Ninguém podia, a não ser Arthur. Mas viu a raposinha balançando o rabo no ombro dele e sorriu.
+
+— Oi, Sylvie.
+
+Depois olhou para Arthur, e o sorriso ficou um pouco mais tímido.
+
+— Oi, Art.
+
+— Oie.
+
+Arthur olhou ao redor. Para a grama, para as árvores, para o Tobi carregando alvos.
+
+— Onde está a diretora Goodsky?
+
+— Surgiu alguma coisa, e ela saiu às pressas agora há pouco. — Tessia apontou para a porta dourada. — Disse para começarmos sem ela.
+
+Arthur ficou em silêncio por um momento.
+
+*Hmm,* pensou ele. *Eu fui pego numa armadilha.*
+
+— De qualquer modo — disse Tessia, ajeitando o manto e voltando a fechar os olhos —, vamos começar?
+
+---
+
+Assimilar a vontade de uma fera não era algo que um mago pudesse fazer sozinho, trancado num quarto, como um eremita meditando no alto de uma montanha.
+
+Era uma luta.
+
+A vontade do guardião da floresta de Elderwood, que Arthur tinha entregado a Tessia anos antes, era antiga, orgulhosa e selvagem. Ela não queria ser parte de alguém. Queria ser o alguém. E, cada vez que Tessia tentava trazê-la para dentro de si, a vontade empurrava de volta, tentando assumir o controle do corpo dela, da mana dela, da mente dela.
+
+Era exatamente isso que tinha acontecido na aula da professora Glory. A vontade tinha empurrado com força demais, num momento em que o corpo de Tessia estava cansado demais para resistir.
+
+Um mago com o mesmo atributo da fera podia aliviar esse fardo, até certo ponto. Podia servir de âncora. De ponte.
+
+E Arthur não tinha um atributo só. Tinha os quatro.
+
+Ele se sentou na grama diante dela, de pernas cruzadas, com a bengala de lado, e estendeu as duas mãos. Tessia colocou as dela sobre as dele, com as palmas para baixo.
+
+Arthur fechou os olhos.
+
+E deixou a própria mana fluir.
+
+Não muita. Um fio. Um fio de mana pura, refinada, passada através das mãos dele para as dela, como água limpa sendo derramada num copo. A mana dele entrou nos canais de Tessia, encontrou a vontade da fera se debatendo dentro deles e, em vez de lutar contra ela, envolveu-a. Acalmou-a. Mostrou a ela um caminho, como quem guia um cavalo assustado pela rédea.
+
+Ao mesmo tempo, o resto da mana dele funcionava como uma bateria, reforçando o corpo de Tessia por dentro, sustentando os músculos e os canais dela, para que a vontade do guardião não encontrasse nenhum ponto fraco onde se agarrar.
+
+Tessia apertou as mãos dele.
+
+As espirais verdes ao redor dela ficaram mais fortes. Folhas de verdade se soltaram das árvores na borda do campo e vieram girando pelo ar até eles, dançando em círculos lentos ao redor dos dois. O cabelo prateado de Tessia se ergueu, como se estivesse debaixo d'água, e, por um instante, marcas finas e verdes, parecidas com veios de folhas, surgiram na pele dos braços dela, brilharam e desapareceram.
+
+Sylvie ficou deitada na grama ao lado, observando, sem dizer nada.
+
+Passou uma hora.
+
+Depois, outra.
+
+Quando o sol já tocava a borda da barreira, Arthur abriu os olhos e retirou as mãos devagar.
+
+— Hoje vamos parar por aqui.
+
+Tessia abriu os olhos também. Estava suada, com o rosto corado e a respiração acelerada, mas os olhos estavam claros. Mais claros do que Arthur tinha visto em semanas.
+
+— Obrigada.
+
+Ela continuou sentada.
+
+Arthur começou a se levantar, apoiando-se na bengala.
+
+— Então, Art...
+
+Ele parou no meio do movimento.
+
+— Sim?
+
+Tessia estava olhando para a grama, torcendo a ponta do manto entre os dedos.
+
+— Você ficou bravo comigo porque eu te beijei?
+
+### O que não pode ser dito
+
+O vento parou.
+
+Pelo menos, foi o que pareceu para Arthur.
+
+— Hm?
+
+— Você ficou bravo — repetiu Tessia, ainda sem olhar para ele. — Por causa da enfermaria. Por causa daquela noite.
+
+Arthur se sentou de novo, devagar, apoiando a bengala na grama.
+
+— Não. Eu não fiquei bravo. — Ele procurou as palavras. — É óbvio que eu fiquei surpreso. Mas não a ponto de ficar com raiva.
+
+Tessia levantou os olhos.
+
+— Então por que, depois daquilo, você tem me ignorado?
+
+Arthur abriu a boca.
+
+E, pela primeira vez em muito tempo, não soube o que dizer.
+
+Porque era verdade. Ele não tinha decidido ignorá-la. Mas, desde aquela noite, sempre que a via no corredor, encontrava um motivo para ir para o outro lado. Sempre que ela aparecia na porta da enfermaria, ele estava dormindo, ou fingindo estar. Tinha passado três dias no Nível Baluarte, noventa metros abaixo da terra, e nenhuma vez tinha pensado em subir para procurá-la.
+
+*Papai,* disse Sylvie, baixinho, na mente dele. *Você tem ignorado a tia Tessia.*
+
+*Eu sei, Sylv.*
+
+— Ei, qual é, Tess. — Arthur sorriu, e o sorriso saiu do jeito errado, leve demais, rápido demais. — A gente ainda é jovem. E eu te conheço desde que você era uma criancinha. — Ele coçou a nuca. — Ah... claro que, como você é uma nobre, uma garota da sua idade já pode se casar, mas acontece que eu não sou da realeza, hehe.
+
+O rosto de Tessia mudou.
+
+— Você só está inventando uma desculpa esfarrapada.
+
+— Tess...
+
+— Não é que eu queira me casar com você! — Ela se levantou de uma vez. As folhas que ainda giravam ao redor deles caíram todas no chão. — Até você sabe disso! Eu sei que teve partes da história em que eu errei, mas... — A voz dela falhou. — Eu só queria "avançar" um pouco o nosso relacionamento. Só isso.
+
+Arthur também se levantou, apoiado na bengala.
+
+E, porque não sabia o que mais fazer, fez a coisa mais errada possível.
+
+Fez uma piada.
+
+— Ei, para com isso. Você não é mais aquela princesinha que chorava por tudo. — Ele sorriu de novo. — Se a gente comparar com oito anos atrás, nós avançamos bastante na nossa intimidade, não acha?
+
+Tessia ficou olhando para ele.
+
+E Arthur viu, com a clareza terrível de quem já tinha visto aquele olhar antes em outra vida, o exato momento em que alguma coisa dentro dela se fechou.
+
+— Para de falar.
+
+— Tess...
+
+— Para de falar! — Ela apertou os punhos. — Não é que eu esperasse uma boa resposta de você. Eu só achei... eu só achei que você ia levar os meus sentimentos em consideração. — Ela riu, e a risada saiu quebrada. — Acho que eu esperei demais de você.
+
+Ela se virou e andou na direção da porta dourada.
+
+— Tessia, espera!
+
+Ela parou com a mão na maçaneta.
+
+Não se virou.
+
+— Você também deveria saber, Art. — A voz dela estava baixa agora, e trêmula, mas cada palavra saía firme. — Muitas pessoas confiam em você. Você é muito bom em magia. No humor. No combate. A razão de você estar sempre tão confiante é que você faz tudo muito bem.
+
+Ela apertou a maçaneta.
+
+— Mas quer saber? Você também tem coisas que não consegue fazer sozinho. E as pessoas ao seu redor sempre fingem que está tudo bem, que está tudo feliz, só para não te incomodar. Você não percebe? Nesse ponto, você não acha que é mimado? — Ela finalmente se virou, e os olhos dela estavam cheios d'água. — Mesmo agora, você brinca com os sentimentos dos outros. Com os meus! Igual a quando você empurrou a Lilia!
+
+A porta dourada se abriu.
+
+E se fechou.
+
+E Arthur ficou sozinho no campo, com o sol se pondo atrás da cachoeira de mana e o Tobi, ao longe, parado com a pilha de alvos nos braços, olhando para ele com a cabeça inclinada.
+
+*Como ela sabia disso?*
+
+Ele ficou olhando para a porta.
+
+*Será que ela ouviu de alguém? Ou a Lilia contou para a Tess?*
+
+Lilia. A filha dos Helstea, que tinha crescido com ele, que tinha confessado o que sentia anos atrás, e que ele tinha afastado com cuidado, com gentileza, com todas as palavras certas e todos os motivos certos.
+
+Ou pelo menos foi o que ele tinha achado na época.
+
+*Papai...*
+
+Sylvie se aproximou devagar e encostou o focinho na mão dele.
+
+Arthur não respondeu.
+
+Ele se ajoelhou na grama, devagar, e, de repente, sem aviso, socou o chão com o punho direito. Uma vez. Com força o bastante para afundar a terra e espalhar grama arrancada ao redor.
+
+— Droga.
+
+Socou de novo.
+
+— O que você quer que eu faça, Tess?
+
+A terceira vez, ele não socou. Só deixou o punho ali, enterrado na grama.
+
+*Eu não posso te contar sobre o meu passado,* pensou ele. *Não posso te contar que eu já vivi uma vida inteira antes desta. Que eu fui rei. Que eu morri. Que, por dentro, eu sou muito mais velho do que você imagina, e que toda vez que você me olha daquele jeito, uma parte de mim se sente um mentiroso.*
+
+*E também a minha idade...*
+
+Ele se deixou cair de costas na grama, na encosta suave que descia até as árvores, e ficou olhando para o céu, que escurecia devagar através da cachoeira de mana.
+
+Sylvie se deitou em cima do peito dele.
+
+Não disse nada.
+
+Só ficou ali, quente e pequena, subindo e descendo com a respiração dele.
+
+E Arthur Leywin, professor, membro do alto escalão da Baluarte, sobrevivente de duas vidas e de mais guerras do que conseguia contar, ficou deitado na grama do campo de treinamento da diretora até as estrelas aparecerem, sem saber como consertar a única coisa que nenhuma arma, nenhum feitiço e nenhum exército conseguiria consertar por ele.
 
 ### A mesa da diretora
 
-No fim da tarde, Arthur foi chamado à sala da diretora.
+Já tinha anoitecido quando a coruja da diretora pousou na grama ao lado dele, com um bilhete preso na pata.
+
+*Minha sala. Agora. — C.G.*
+
+Arthur ainda tinha grama nos nós dos dedos quando entrou na sala da diretora.
 
 Cynthia estava sentada atrás da mesa, como sempre, com a coruja empoleirada ao lado da janela. Mas, dessa vez, a mesa não estava cheia de livros e documentos.
 
@@ -66409,13 +66875,13 @@ Ele se sentou. Sylvie, já acordada, pulou do ombro dele para a mesa e começou 
 
 Cynthia pegou um monte da esquerda.
 
-— Estas são reclamações. Sessenta e três. Pais que acham inaceitável que um aluno do primeiro ano dê aula para os filhos deles. — Ela pegou uma carta do topo. — Esta aqui é da família Graves. Exige a sua demissão imediata e um pedido de desculpas formal por ter, cito, "exposto o herdeiro da casa a uma situação humilhante e perigosa".
+— Estas são reclamações. Sessenta e três. Pais que acham inaceitável que um aluno do primeiro ano dê aula para os filhos deles. — Ela pegou uma carta do topo. — Esta aqui é da família Graves. Exige a sua demissão imediata e a devolução das doações deste ano, porque a academia, cito, "desperdiçou o ouro da casa Graves colocando um calouro de bengala para lecionar". Veio com um cristal de gravação anexado, como prova.
 
 Arthur suspirou.
 
-— Eu não humilhei o Clive.
+— Eu nem falei com o Clive.
 
-— Eu sei. A professora Glory me entregou o relatório antes do almoço. Inclusive com a nota de rodapé sobre a maçã. — Cynthia colocou a carta de volta no monte. — E é por isso que eu vou responder à família Graves que o herdeiro da casa foi tratado com mais respeito do que merecia, e que, se ele quiser trocar de turma, a porta está aberta.
+— Eu sei. Eu assisti à gravação. — Cynthia colocou a carta de volta no monte, e havia um brilho divertido nos olhos dela. — Ela mostra um professor que ensinou mais em uma hora do que muitos ensinam num semestre, um aluno do segundo ano saindo da sala correndo sem ninguém ter encostado nele e uma parede que eu vou ter que mandar consertar. E é por isso que eu vou responder à família Graves agradecendo pelo registro tão completo da aula, e dizendo que, se o herdeiro da casa quiser trocar de turma, a porta está aberta.
 
 — Ele não vai querer.
 
@@ -66431,7 +66897,7 @@ A diretora ficou olhando para ele por um momento. Depois pegou o segundo monte, 
 
 — Quarenta e um?
 
-— Quarenta e dois, contando com a carta da família Ivysaar, que chegou meia hora atrás. Eles não pedem transferência, porque o filho deles já está na sua turma. Pedem apenas que eu transmita os agradecimentos da família pelo, cito, "conselho valioso sobre a magia de domínio".
+— Quarenta e dois, contando com a carta da família Ivysaar, que chegou meia hora atrás. Eles não pedem transferência, porque o filho deles já está na sua turma. Pedem apenas que eu transmita os agradecimentos da família pela, cito, "lição valiosa sobre a absorção de feitiços, que o nosso filho já pratica no dormitório, para o desespero dos colegas de quarto".
 
 Arthur não conseguiu segurar um pequeno sorriso.
 
@@ -66453,7 +66919,13 @@ Arthur ficou olhando para a frase.
 
 — Quando isso chegou?
 
-— Hoje à tarde. Ninguém viu quem entregou. Estava em cima da minha mesa quando voltei do almoço.
+— Hoje à tarde. Uma das barreiras desta sala tremeu enquanto eu me preparava para ir ao campo de treinamento. Foi por isso que eu saí às pressas e deixei você e a Tessia sozinhos. — Cynthia apertou os lábios. — Quando cheguei aqui, não havia ninguém. Só isto, em cima da minha mesa. Ninguém viu quem entregou.
+
+Arthur ficou em silêncio por um instante.
+
+*Então não foi uma armadilha,* pensou ele. *Ela não saiu de propósito.*
+
+A ideia deveria ter sido um alívio. Não foi.
 
 Arthur levantou os olhos.
 
@@ -66607,7 +67079,7 @@ Todos ficaram em silêncio.
 
 Deadpool olhou para a carta. Depois para Arthur. Depois para o teto, como se estivesse olhando para alguém muito acima dele.
 
-— Num lugar que ainda não aconteceu — disse. — Mas vai acontecer. E, quando acontecer, professor, você vai querer estar com o círculo de giz bem desenhado.
+— Num lugar que ainda não aconteceu — disse. — Mas vai acontecer. E, quando acontecer, professor, você vai querer que os seus alunos já saibam desfazer o que eles mesmos lançaram.
 
 E desceu do armário, atravessou a parede e desapareceu.
 
@@ -66665,7 +67137,7 @@ Depois descruzou os braços.
 
 — Sim?
 
-— Traz o círculo de giz.
+— Traz a bengala.
 
 Arthur sorriu.
 
@@ -66701,7 +67173,19 @@ Arthur riu baixinho.
 
 *E comer.*
 
-*Então tá bom.*
+*Então tá bom.* Ela ficou quieta por um momento. *Papai?*
+
+*Hum?*
+
+*E a tia Tessia?*
+
+Arthur não respondeu logo.
+
+*Eu ainda não sei o que dizer para ela, Sylv.*
+
+*Você sempre sabe o que dizer.*
+
+*Não dessa vez.*
 
 Ela se enrolou no pescoço dele e fechou os olhos.
 
