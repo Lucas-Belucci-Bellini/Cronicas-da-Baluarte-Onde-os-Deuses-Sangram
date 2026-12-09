@@ -34,7 +34,7 @@
       {"tipo": "f", "quem": "Raleigh Becket (para Mako)", "txt": "O que ele está fazendo? Ele vai... ele vai lutar com a coisa corpo a corpo?"}]},
     {"id": "c01p12", "textos": [
       {"tipo": "n", "txt": "Com um rugido mecânico que parecia uma sentença de morte, o braço esquerdo do DEUS IRAE se estendeu, materializando o que só podia ser descrito como uma Motosserra do Gênesis."},
-      {"tipo": "sfx", "txt": "AAAHH!", "pos": [43, 59, 18, 18]}]},
+      {"tipo": "sfx", "txt": "AAAHH!", "pos": [64, 58, 19, 18]}]},
     {"id": "c01p13", "textos": [
       {"tipo": "f", "quem": "Raleigh Becket", "txt": "Isso... isso não é uma máquina de defesa. Isso é uma... máquina de caça."},
       {"tipo": "f", "quem": "Mako Mori", "txt": "Ele... ele fez um 'Glory Kill' com um robô de 160 metros."},
