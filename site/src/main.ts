@@ -10,6 +10,7 @@ import {
   trocarImagens,
 } from './texto.ts';
 import { ELENCO, corDe, iniciais, personagemNoInicio, slugDe, type Personagem } from './personagens.ts';
+import { carregarManhwa, htmlCapManhwa, htmlIndiceManhwa } from './manhwa.ts';
 import './estilo.css';
 
 // ============================================================ dados do build
@@ -220,6 +221,7 @@ const ICONES = {
   check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   escudo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>',
   arsenal: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5l6 6-9 9H5.5v-6z"/><path d="M4 20l3.5-3.5M12 6l6 6"/></svg>',
+  manhwa: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 9h14M5 15h14"/></svg>',
   celular: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>',
   baixar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>',
 };
@@ -410,7 +412,7 @@ function capa(h: HistoriaC, tamanho: 'p' | 'g' = 'p') {
 
 // ============================================================ moldura geral
 
-function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade' | 'app' | 'arsenal' | '' = '') {
+function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade' | 'app' | 'arsenal' | 'manhwa' | '' = '') {
   document.body.classList.remove('modo-leitura');
   app.innerHTML = `
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -420,6 +422,7 @@ function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade'
         <a href="#/" ${ativo === 'biblioteca' ? 'aria-current="page"' : ''}>Biblioteca</a>
         <a href="#/busca" ${ativo === 'busca' ? 'aria-current="page"' : ''}>${icone('busca')}<span>Buscar</span></a>
         <a href="#/arsenal" ${ativo === 'arsenal' ? 'aria-current="page"' : ''}>${icone('arsenal')}<span>Arsenal</span></a>
+        <a href="#/manhwa" ${ativo === 'manhwa' ? 'aria-current="page"' : ''}>${icone('manhwa')}<span>Manhwa</span></a>
         <a href="#/app" ${ativo === 'app' ? 'aria-current="page"' : ''} class="${modoApp() ? 'so-leitor' : ''}">${icone('celular')}<span>App</span></a>
       </nav>
       <button type="button" class="botao-icone" data-acao="tema" aria-label="Trocar tema">${rotuloTema()}</button>
@@ -1186,6 +1189,9 @@ async function rotear() {
       case 'app':
         paginaApp();
         break;
+      case 'manhwa':
+        await paginaManhwa(Number(partes[1] ?? 0), partes[2] ?? '');
+        break;
       case 'arsenal':
         await paginaArsenal(params.get('s') ?? '', params.get('i') ?? '');
         break;
@@ -1197,6 +1203,25 @@ async function rotear() {
   }
   if (partes[0] !== 'l') scrollTo(0, 0);
   document.querySelector<HTMLElement>('#conteudo, #texto')?.focus({ preventScroll: true });
+}
+
+// ============================================================ manhwa
+
+async function paginaManhwa(nArco: number, idCap: string) {
+  const d = await carregarManhwa(BASE);
+  const leitor = nArco && idCap ? htmlCapManhwa(d, nArco, idCap, esc) : null;
+  if (leitor) {
+    moldura(leitor, 'manhwa');
+    return;
+  }
+  moldura(
+    `<div class="pagina pagina-estreita">
+      <section class="busca-topo"><h1>Manhwa da Baluarte</h1>
+      <p>A história em quadrinhos coloridos, para ler rolando a tela. Um arco por vez, a partir do arco 1.</p></section>
+      ${htmlIndiceManhwa(d, esc)}
+    </div>`,
+    'manhwa',
+  );
 }
 
 // ============================================================ elenco (Equipes da Baluarte)

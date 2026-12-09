@@ -1065,3 +1065,34 @@ dialog.arm-ficha::backdrop { background: rgb(3 4 6 / 0.78); backdrop-filter: blu
   .item p { font-size: 0.8rem; -webkit-line-clamp: 2; }
   .itens.veiculos { grid-template-columns: 1fr; }
 }
+
+/* ---------------------------------------------------------------- manhwa (leitor vertical) */
+.mh-arco { margin: 0 0 36px; }
+.mh-arco h2 { font: 600 clamp(22px, 3vw, 30px)/1.15 var(--fonte-titulo, serif); color: var(--texto-forte); margin: 0 0 14px; }
+.mh-arco h2 span { display: block; margin-top: 6px; font: 500 14px var(--fonte-ui); color: var(--texto-fraco); }
+.mh-caps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 8px; }
+.mh-caps a { display: flex; justify-content: space-between; gap: 12px; align-items: center; min-height: 52px; padding: 10px 16px; border-radius: 12px; border: 1px solid var(--linha); background: var(--painel); color: var(--texto); text-decoration: none; }
+.mh-caps a:hover, .mh-caps a:focus-visible { border-color: var(--destaque); }
+.mh-conta { flex: none; font: 500 13px var(--fonte-ui); color: var(--texto-fraco); }
+.mh-leitor { max-width: 720px; margin: 0 auto; padding: 0 0 48px; background: #08090b; }
+.mh-cabeca { padding: 28px 18px 18px; text-align: center; }
+.mh-cabeca p { margin: 0 0 6px; color: var(--texto-fraco); font: 500 14px var(--fonte-ui); }
+.mh-cabeca h1 { margin: 0; color: #f6f1e6; font: 600 clamp(24px, 4vw, 34px)/1.1 var(--fonte-titulo, serif); text-wrap: balance; }
+.mh-painel { margin: 0 0 26px; }
+.mh-quadro { position: relative; width: 100%; background: #15171c; overflow: hidden; }
+.mh-quadro img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mh-falta { position: absolute; inset: 0; display: grid; place-items: center; color: #6d727c; font: 500 14px var(--fonte-ui); }
+.mh-topo { padding: 0 14px 10px; display: flex; flex-direction: column; gap: 6px; }
+.mh-n, .mh-caixa { margin: 0; padding: 10px 14px; background: #f3ead2; color: #1d1a14; font: 500 15px/1.45 var(--fonte-ui); border-radius: 2px; box-shadow: 3px 3px 0 #000; max-width: 92%; }
+.mh-caixa { background: #ffd34d; font-weight: 700; }
+.mh-pensa { margin: 0; padding: 10px 14px; background: #0b0d0b; color: #d6f5c8; border: 2px solid #4b8f3a; font: italic 500 15px/1.45 var(--fonte-ui); }
+.mh-sfx { position: absolute; right: 4%; bottom: 6%; margin: 0; max-width: 80%; color: #fff1c9; font: 900 clamp(26px, 7vw, 52px)/1 Impact, 'Arial Black', sans-serif; letter-spacing: 0.02em; transform: rotate(-6deg); -webkit-text-stroke: 2px #1a0d00; text-shadow: 3px 3px 0 #b3261e; pointer-events: none; }
+.mh-falas { padding: 12px 14px 0; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.mh-balao { position: relative; margin: 0; padding: 10px 16px 12px; max-width: 88%; background: #fff; color: #111; border-radius: 20px; font: 500 16px/1.4 var(--fonte-ui); box-shadow: 0 2px 0 #000; }
+.mh-balao:nth-child(even) { align-self: flex-end; }
+.mh-balao b { display: block; font: 700 12px var(--fonte-ui); color: #6b6b6b; margin-bottom: 2px; }
+.mh-grito { border-radius: 4px; border: 3px solid #111; font-weight: 800; clip-path: polygon(0 8%, 6% 0, 14% 7%, 24% 0, 34% 6%, 46% 0, 58% 7%, 70% 0, 82% 6%, 94% 0, 100% 9%, 96% 50%, 100% 92%, 90% 100%, 78% 93%, 64% 100%, 50% 93%, 36% 100%, 22% 93%, 8% 100%, 0 90%, 4% 50%); padding: 16px 22px; }
+.mh-tele { background: #fff7da; border: 2px solid #d6a24a; box-shadow: 0 0 14px #d6a24a; }
+.mh-nav { display: flex; justify-content: space-between; gap: 10px; padding: 18px 14px 0; }
+.mh-nav .botao { min-width: 0; }
+@media (max-width: 600px) { .mh-balao { font-size: 15px; max-width: 94%; } }
