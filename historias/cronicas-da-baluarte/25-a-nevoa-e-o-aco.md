@@ -10813,13 +10813,17 @@ Alice ainda parecia tentar compreender o que havia acabado de ouvir.
 
 — Mãe!
 
-Dante começou a rir.
-
-— Pesou o clima, Slayer. Olha sua mãe. Ela entrou em choque.
-
-Arthur virou o rosto para o outro lado.
+Arthur virou o rosto para o outro lado, procurando desesperadamente uma saída.
 
 — Deviam ter visto como o outro cara ficou. Ficou só o pó.
+
+A piada caiu no quarto como uma pedra num lago parado.
+
+Alice levou a mão à boca. Reynolds ficou rígido. Eleanor arregalou os olhos.
+
+Dante começou a rir.
+
+— Pesou o clima, pô. Olha a tua mãe, Arthur. Ela entrou em choque.
 
 — Você está tentando mudar de assunto? — perguntou Eleanor.
 
@@ -11272,6 +11276,8 @@ Virion, que raramente ficava sem palavras, observou o emblema com atenção.
 Cynthia também parecia ter sido pega de surpresa, apesar de conhecer a dimensão da organização.
 
 Vanesy Glory, que havia acabado de chegar à porta, parou no mesmo instante.
+
+Ela entendeu antes de qualquer outra pessoa o tamanho daquilo. Um aluno do primeiro ano, deitado numa cama de enfermaria, acabava de receber mais poder do que qualquer rei, rainha ou lança daquele continente inteiro.
 
 Arthur olhou para Slayer.
 

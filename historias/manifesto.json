@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 5658626,
-      "linhas": 62182,
-      "sha256": "286111cf94e17a7b33766723e1bac5d37ed33c4ad566e9e569c6cb6d61495cda",
+      "bytes": 5696929,
+      "linhas": 63614,
+      "sha256": "194daf7936f82f11cd1a465b941bf7e013a3f37f8cd7d5bfbd681847295a03e1",
       "partes": [
         {
           "ordem": 0,
@@ -256,9 +256,9 @@
           "titulo": "A Névoa e o Aço",
           "tipo": "texto",
           "linha_inicial": 51593,
-          "linhas": 10590,
-          "bytes": 663428,
-          "sha256": "7e615bc7f43243577375aaceb55e618a0c68799f0e6791781e71cd1e90f3e3d7"
+          "linhas": 12022,
+          "bytes": 701731,
+          "sha256": "4c7258c7235b2ea2060628a00b3227a960957cce1bdc5dc35542092fcff70ee3"
         }
       ]
     },
