@@ -353,9 +353,30 @@ async function texto(h: HistoriaC, arquivo: string): Promise<string> {
   const chave = `${h.id}/${arquivo}`;
   let t = cacheTexto.get(chave);
   if (t === undefined) {
-    const r = await fetch(`${BASE}historias/${h.id}/${encodeURIComponent(arquivo)}`);
+    const url = new URL(`${BASE}historias/${h.id}/${encodeURIComponent(arquivo)}`, location.href).href;
+    const r = await fetch(url);
     if (!r.ok) throw new Error(`não achei ${chave}`);
     t = await r.text();
+    // O app guarda os textos no aparelho e abre a cópia guardada na hora. Se o capítulo foi
+    // escrito ou mudou depois disso, a cópia não bate com o catálogo (que vem sempre da rede):
+    // busca a versão nova e troca a guardada, para não abrir o capítulo anterior no lugar.
+    const esperado = h.partes.find((p) => p.arquivo === arquivo)?.bytes;
+    if (esperado !== undefined && new TextEncoder().encode(t).length !== esperado) {
+      try {
+        const novo = await fetch(`${url}?v=${esperado}-${Date.now()}`, { cache: 'no-store' });
+        if (novo.ok) {
+          const corpo = await novo.text();
+          t = corpo;
+          if ('caches' in window) {
+            const cache = await caches.open(CACHE_TEXTOS);
+            await cache.put(url, new Response(corpo, { headers: { 'content-type': 'text/markdown; charset=utf-8' } }));
+            for (const k of await cache.keys()) if (k.url.startsWith(`${url}?v=`)) await cache.delete(k);
+          }
+        }
+      } catch {
+        /* sem internet: fica com a cópia guardada */
+      }
+    }
     cacheTexto.set(chave, t);
   }
   return t;
