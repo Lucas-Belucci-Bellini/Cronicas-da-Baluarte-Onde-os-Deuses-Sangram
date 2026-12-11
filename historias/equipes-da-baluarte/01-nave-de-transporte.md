@@ -32,7 +32,7 @@
 * **Docas Secundárias (Categoria 2): 3.500 baias (Para Pelicans, caças F-22/F-35 e veículos de ARMA 3).**  
 * **Docas de Fragatas (Ventral): 50 slots magnéticos para Fragatas Classe Strident (575m cada). Elas funcionam como "armas descartáveis" ou naves de escolta rápida.**  
 * **Baía de Submarinos: 1 slot especializado para o Baluarte One (Submarino de 1,5 km), localizado na quilha inferior.**  
-* **Docas de Categoria 3 (Garagem Automatizada): 250.000 vagas em torres de estacionamento nos Conveses 40 a 44, para a frota da Garagem da 141 (Seção 21).**
+* **Docas de Categoria 3 (Garagem Automatizada): 310.000 vagas em torres de estacionamento nos Conveses 40 a 44, para a frota da Garagem da 141 (Seção 21).**
 
 ### **1.5 Sistemas de Propulsão e Energia**
 
@@ -956,7 +956,7 @@
 
 ## **21\. Garagem da 141: Distrito Los Santos (Frota GTA Online)**
 
-**Os veículos que a 141 Task Force OPS trouxe de Los Santos, replicados pela Forja (Seção 13.4) até 2.500 unidades de cada modelo. São 106 modelos e 265.000 unidades no total. Ocupam os Conveses 40 a 44, a meia-nau, ligados ao Hangar de Saída por rampas próprias e ao MagLev por uma estação exclusiva.**
+**Os veículos que a 141 Task Force OPS trouxe de Los Santos, replicados pela Forja (Seção 13.4) até 2.500 unidades de cada modelo. São 124 modelos e 310.000 unidades no total. Ocupam os Conveses 40 a 44, a meia-nau, ligados ao Hangar de Saída por rampas próprias e ao MagLev por uma estação exclusiva.**
 
 ### **21.1 Militares e armados**
 
@@ -965,8 +965,10 @@
 * **2.500 Brute RCV \(Veículo antitumulto\): caminhão antitumulto blindado.**  
 * **2.500 Centro de Operações Móvel \(MOC\): caminhão/base móvel.**  
 * **2.500 Chernobog: militar \(lança\-mísseis\).**  
+* **2.500 Declasse Scramjet: supercarro armado.**  
 * **2.500 Declasse Tampa Armado: muscle armado.**  
 * **2.500 Enus Paragon R \(Blindado\): esportivo blindado.**  
+* **2.500 HVY APC: militar \(blindado anfíbio\).**  
 * **2.500 HVY Barrage: militar \(buggy armado\).**  
 * **2.500 HVY Menacer: militar \(blindado com metralhadora\).**  
 * **2.500 HVY Nightshark: SUV blindado.**  
@@ -985,6 +987,8 @@
 ### **21.2 Aeronaves**
 
 * **2.500 Akula: helicóptero de ataque furtivo.**  
+* **2.500 Annihilator Furtivo: helicóptero de ataque furtivo.**  
+* **2.500 Buckingham Conada Armado: helicóptero de ataque.**  
 * **2.500 Buckingham Valkyrie: helicóptero de ataque e transporte (canhão de 40 mm no nariz e duas miniguns laterais).**  
 * **2.500 B\-11 Strikeforce: avião de ataque.**  
 * **2.500 Buckingham Volatus: helicóptero.**  
@@ -994,15 +998,21 @@
 * **2.500 Maibatsu Frogger: helicóptero.**  
 * **2.500 Mammoth F\-160 Raiju: avião militar, avião militar \(caça VTOL\).**  
 * **2.500 Mammoth Thruster \(jetpack\): jetpack.**  
+* **2.500 Mammoth Tula: avião anfíbio VTOL armado.**  
 * **2.500 P\-996 LAZER: avião militar \(caça\).**  
 * **2.500 drone \(habilidade Choque\): drone.**  
 
 ### **21.3 Supercarros**
 
+* **2.500 Coil Cyclone: supercarro.**  
+* **2.500 Dewbauchee Champion: supercarro.**  
 * **2.500 Grotti Furia: supercarro.**  
 * **2.500 Pegassi Reaper: supercarro.**  
+* **2.500 Pegassi Ignus Pursuit: supercarro de polícia.**  
 * **2.500 Pegassi Tempesta: supercarro.**  
 * **2.500 Pegassi Zentorno: supercarro.**  
+* **2.500 Progen Itali GTB Personalizado: supercarro.**  
+* **2.500 Progen T20: supercarro.**  
 * **2.500 Truffade Nero Personalizado: supercarro.**  
 * **2.500 Vapid Bullet: supercarro.**  
 * **2.500 Överflöd Entity MT: supercarro.**  
@@ -1012,23 +1022,29 @@
 * **2.500 Annis Elegy Retrô Personalizado: esportivo.**  
 * **2.500 Annis Euros: esportivo.**  
 * **2.500 Benefactor Schlagen GT: esportivo.**  
+* **2.500 Bollokan Envisage: esportivo.**  
 * **2.500 Bravado Banshee GTS: esportivo.**  
 * **2.500 Dewbauchee Rapid GT: esportivo.**  
 * **2.500 Enus Paragon R: esportivo.**  
 * **2.500 Imponte Deluxo: esportivo clássico \(voador\).**  
+* **2.500 Invetero Coquette D10: esportivo.**  
 * **2.500 Karin Kuruma: sedã esportivo.**  
+* **2.500 Karin Sultan RS Clássico: esportivo.**  
 * **2.500 Maibatsu Penumbra: esportivo.**  
 * **2.500 Ocelot F620: cupê.**  
+* **2.500 Ocelot Stromberg: esportivo clássico \(anfíbio\).**  
 * **2.500 Pegassi Toreador: esportivo clássico \(anfíbio\).**  
 
 ### **21.5 Muscle**
 
+* **2.500 Bravado Buffalo STX Pursuit: muscle de polícia.**  
 * **2.500 Bravado Gauntlet Hellfire: muscle.**  
 * **2.500 Bravado Gauntlet Interceptor: muscle de polícia.**  
 * **2.500 Declasse Sabre Turbo: muscle.**  
 * **2.500 Declasse Vigero ZX: muscle.**  
 * **2.500 Imponte Phoenix: muscle, vários.**  
 * **2.500 Vapid Dominator: muscle.**  
+* **2.500 Vapid Dominator ASP: muscle.**  
 * **2.500 Vapid Dominator GT: muscle.**  
 * **2.500 Vapid Dominator GTX: muscle.**  
 * **2.500 Vapid Ellie: muscle.**  
@@ -1062,6 +1078,7 @@
 * **2.500 Karin Everon: picape off\-road, picapes.**  
 * **2.500 Maibatsu Mule: caminhão leve.**  
 * **2.500 Vapid Caracara 4x4: off\-road, picape off\-road, vários.**  
+* **2.500 Vapid Caracara Pursuit: picape de polícia.**  
 * **2.500 Vapid Contender: picape, picapes.**  
 * **2.500 Vapid Guardian: caminhão pesado.**  
 * **2.500 Vapid Sandking XL: off\-road.**  
@@ -1079,6 +1096,7 @@
 
 ### **21.9 Sedãs, clássicos e outros**
 
+* **2.500 Declasse DR1: roda exposta \(fórmula\).**  
 * **2.500 Dinka Blista: compacto.**  
 * **2.500 Enus Stafford: sedã de luxo clássico.**  
 * **2.500 Enus Windsor Drop: conversível de luxo.**  
@@ -1098,13 +1116,13 @@
 
 ### **21.11 Infraestrutura da Garagem da 141**
 
-* **Docas de Categoria 3: 250.000 vagas em torres de estacionamento automatizadas de 80 andares, onde braços robóticos guardam e entregam qualquer veículo em menos de 90 segundos.**  
+* **Docas de Categoria 3: 310.000 vagas em torres de estacionamento automatizadas de 80 andares, onde braços robóticos guardam e entregam qualquer veículo em menos de 90 segundos.**  
 * **Oficina Los Santos Customs: Linhas de pintura, blindagem e tuning operadas pela Seção 13, com os mesmos kits de armamento do GTA Online.**  
 * **Rampas de Desembarque: 40 rampas que levam do Distrito Los Santos direto ao Hangar de Saída (Seção 7.6).**
 
 ---
 
-> **Estatística de Frota: Com a Garagem da 141, a Infinity Dreadnought passa a carregar cerca de 315.000 veículos. Só a frota de Los Santos é cinco vezes maior que todo o resto da garagem da nave.**
+> **Estatística de Frota: Com a Garagem da 141, a Infinity Dreadnought passa a carregar cerca de 360.000 veículos. Só a frota de Los Santos é mais de seis vezes maior que todo o resto da garagem da nave.**
 
 ### **1 \- Especificações Gerais da Nave**
 
@@ -1112,8 +1130,8 @@
 * **Comprimento: 26.000 metros (26 km)**  
 * **Capacidade de Carga Total: 25.000.000 de Toneladas.**  
 * **Pessoal (Tripulação e Tropa): 1.500.000 (Militares, Cientistas e Civis de suporte).**  
-* **Capacidade de Veículos (Total): \~315.000 unidades (50.000 da frota original + 265.000 da Garagem da 141).**  
-* **Baias de Hangar: 1.200 Docas Primárias (Categoria 1\), 3.500 Docas Secundárias e 250.000 vagas de Categoria 3 (Garagem da 141).**  
+* **Capacidade de Veículos (Total): \~360.000 unidades (50.000 da frota original + 310.000 da Garagem da 141).**  
+* **Baias de Hangar: 1.200 Docas Primárias (Categoria 1\), 3.500 Docas Secundárias e 310.000 vagas de Categoria 3 (Garagem da 141).**  
 * **Naves Subjacentes: Capacidade para 50 Fragatas de Classe Strident no ventre.**  
 * **Sistemas de Energia: 4 Núcleos de Antimatéria Sincronizados \+ Reatores Argent.**
 

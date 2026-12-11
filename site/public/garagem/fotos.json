@@ -6,6 +6,9 @@
  "Albany Cavalcade (2ª geração)": [
   "albany-cavalcade-2a-geracao-1.webp"
  ],
+ "Annihilator Furtivo": [
+  "annihilator-furtivo-1.webp"
+ ],
  "Annis Elegy Retrô Personalizado": [
   "annis-elegy-retro-personalizado-1.webp",
   "annis-elegy-retro-personalizado-2.webp",
@@ -26,9 +29,6 @@
   "b-11-strikeforce-1.webp",
   "b-11-strikeforce-2.webp"
  ],
- "BF Dune FAV (Dune de Combate)": [
-  "bf-dune-fav-dune-de-combate-1.webp"
- ],
  "Benefactor Bruiser Futuraço": [
   "benefactor-bruiser-futuraco-1.webp"
  ],
@@ -40,8 +40,19 @@
   "benefactor-terrorbyte-2.webp",
   "benefactor-terrorbyte-3.webp"
  ],
+ "BF Dune FAV (Dune de Combate)": [
+  "bf-dune-fav-dune-de-combate-1.webp"
+ ],
+ "Bollokan Envisage": [
+  "bollokan-envisage-1.webp",
+  "bollokan-envisage-2.webp"
+ ],
  "Bravado Banshee GTS": [
   "bravado-banshee-gts-1.webp"
+ ],
+ "Bravado Buffalo STX Pursuit": [
+  "bravado-buffalo-stx-pursuit-1.webp",
+  "bravado-buffalo-stx-pursuit-2.webp"
  ],
  "Bravado Gauntlet Hellfire": [
   "bravado-gauntlet-hellfire-1.webp",
@@ -65,6 +76,10 @@
  "Brute RCV (Veículo antitumulto)": [
   "brute-rcv-veiculo-antitumulto-1.webp"
  ],
+ "Buckingham Conada Armado": [
+  "buckingham-conada-armado-1.webp",
+  "buckingham-conada-armado-2.webp"
+ ],
  "Buckingham Volatus": [
   "buckingham-volatus-1.webp"
  ],
@@ -83,13 +98,17 @@
  "Chernobog": [
   "chernobog-1.webp"
  ],
- "DH-7 Iron Mule": [
-  "dh-7-iron-mule-1.webp",
-  "dh-7-iron-mule-2.webp",
-  "dh-7-iron-mule-3.webp"
+ "Coil Cyclone": [
+  "coil-cyclone-1.webp",
+  "coil-cyclone-2.webp",
+  "coil-cyclone-3.webp"
  ],
  "Declasse Burrito Bugstars": [
   "declasse-burrito-bugstars-1.webp"
+ ],
+ "Declasse DR1": [
+  "declasse-dr1-1.webp",
+  "declasse-dr1-2.webp"
  ],
  "Declasse Rancher XL": [
   "declasse-rancher-xl-1.webp"
@@ -97,6 +116,9 @@
  "Declasse Sabre Turbo": [
   "declasse-sabre-turbo-1.webp",
   "declasse-sabre-turbo-2.webp"
+ ],
+ "Declasse Scramjet": [
+  "declasse-scramjet-1.webp"
  ],
  "Declasse Tampa Armado": [
   "declasse-tampa-armado-1.webp",
@@ -107,8 +129,19 @@
   "declasse-vigero-zx-2.webp",
   "declasse-vigero-zx-3.webp"
  ],
+ "Dewbauchee Champion": [
+  "dewbauchee-champion-1.webp",
+  "dewbauchee-champion-2.webp",
+  "dewbauchee-champion-3.webp",
+  "dewbauchee-champion-4.webp"
+ ],
  "Dewbauchee Rapid GT": [
   "dewbauchee-rapid-gt-1.webp"
+ ],
+ "DH-7 Iron Mule": [
+  "dh-7-iron-mule-1.webp",
+  "dh-7-iron-mule-2.webp",
+  "dh-7-iron-mule-3.webp"
  ],
  "Dinka Akuma": [
   "dinka-akuma-1.webp"
@@ -142,6 +175,10 @@
   "grotti-furia-2.webp",
   "grotti-furia-3.webp"
  ],
+ "HVY APC": [
+  "hvy-apc-1.webp",
+  "hvy-apc-2.webp"
+ ],
  "HVY Barrage": [
   "hvy-barrage-1.webp",
   "hvy-barrage-2.webp"
@@ -172,6 +209,10 @@
  "Imponte Phoenix": [
   "imponte-phoenix-1.webp"
  ],
+ "Invetero Coquette D10": [
+  "invetero-coquette-d10-1.webp",
+  "invetero-coquette-d10-2.webp"
+ ],
  "Karin Everon": [
   "karin-everon-1.webp",
   "karin-everon-2.webp"
@@ -182,12 +223,9 @@
  "Karin Kuruma (Blindado)": [
   "karin-kuruma-blindado-1.webp"
  ],
- "MTL Cerberus Futuraço": [
-  "mtl-cerberus-futuraco-1.webp"
- ],
- "MTL Pounder Personalizado": [
-  "mtl-pounder-personalizado-1.webp",
-  "mtl-pounder-personalizado-2.webp"
+ "Karin Sultan RS Clássico": [
+  "karin-sultan-rs-classico-1.webp",
+  "karin-sultan-rs-classico-2.webp"
  ],
  "Maibatsu Frogger": [
   "maibatsu-frogger-1.webp",
@@ -223,6 +261,16 @@
  "Mammoth Thruster (jetpack)": [
   "mammoth-thruster-jetpack-1.webp"
  ],
+ "Mammoth Tula": [
+  "mammoth-tula-1.webp"
+ ],
+ "MTL Cerberus Futuraço": [
+  "mtl-cerberus-futuraco-1.webp"
+ ],
+ "MTL Pounder Personalizado": [
+  "mtl-pounder-personalizado-1.webp",
+  "mtl-pounder-personalizado-2.webp"
+ ],
  "Nagasaki Chimera": [
   "nagasaki-chimera-1.webp"
  ],
@@ -238,12 +286,18 @@
  "Ocelot F620": [
   "ocelot-f620-1.webp"
  ],
+ "Ocelot Stromberg": [
+  "ocelot-stromberg-1.webp"
+ ],
  "P-996 LAZER": [
   "p-996-lazer-1.webp"
  ],
  "Pegassi Ignus Armado": [
   "pegassi-ignus-armado-1.webp",
   "pegassi-ignus-armado-2.webp"
+ ],
+ "Pegassi Ignus Pursuit": [
+  "pegassi-ignus-pursuit-1.webp"
  ],
  "Pegassi Oppressor": [
   "pegassi-oppressor-1.webp"
@@ -286,6 +340,15 @@
   "principe-lectro-1.webp",
   "principe-lectro-2.webp"
  ],
+ "Progen Itali GTB Personalizado": [
+  "progen-itali-gtb-personalizado-1.webp",
+  "progen-itali-gtb-personalizado-2.webp",
+  "progen-itali-gtb-personalizado-3.webp"
+ ],
+ "Progen T20": [
+  "progen-t20-1.webp",
+  "progen-t20-2.webp"
+ ],
  "RO-86 Alkonost": [
   "ro-86-alkonost-1.webp",
   "ro-86-alkonost-2.webp",
@@ -294,15 +357,15 @@
  "Shitzu Defiler": [
   "shitzu-defiler-1.webp"
  ],
- "TM-02 Khanjali": [
-  "tm-02-khanjali-1.webp"
- ],
  "Titan": [
   "titan-1.webp"
  ],
  "Titan 250 D": [
   "titan-250-d-1.webp",
   "titan-250-d-2.webp"
+ ],
+ "TM-02 Khanjali": [
+  "tm-02-khanjali-1.webp"
  ],
  "Truffade Nero Personalizado": [
   "truffade-nero-personalizado-1.webp"
@@ -318,6 +381,10 @@
   "vapid-caracara-4x4-1.webp",
   "vapid-caracara-4x4-2.webp"
  ],
+ "Vapid Caracara Pursuit": [
+  "vapid-caracara-pursuit-1.webp",
+  "vapid-caracara-pursuit-2.webp"
+ ],
  "Vapid Contender": [
   "vapid-contender-1.webp",
   "vapid-contender-2.webp",
@@ -325,6 +392,10 @@
  ],
  "Vapid Dominator": [
   "vapid-dominator-1.webp"
+ ],
+ "Vapid Dominator ASP": [
+  "vapid-dominator-asp-1.webp",
+  "vapid-dominator-asp-2.webp"
  ],
  "Vapid Dominator Futuraço": [
   "vapid-dominator-futuraco-1.webp",
