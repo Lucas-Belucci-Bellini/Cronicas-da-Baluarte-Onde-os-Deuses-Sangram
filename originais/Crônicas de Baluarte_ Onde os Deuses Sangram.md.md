@@ -63611,3584 +63611,8050 @@ Estava pensando em Tessia.
 
 E isso, de alguma maneira, parecia assustá-lo muito mais do que deveria.
 
-## Capítulo 26 — O presente do Slayer e o Nível Baluarte
+## Capítulo 26 — O nível Baluarte e o professor Leywin
 
-### Três dias de cama
+### Os rumores sobre o novo professor
 
-Arthur passou os três dias seguintes descobrindo que existia um tipo de tortura que nenhum inimigo jamais tinha conseguido aplicar nele.
+<!-- Em um dos corredores da Academia Xyrus, duas alunas conversavam enquanto aguardavam o início das atividades do dia. -->
 
-Ficar parado.
+**Alina Voss:**
 
-Na primeira manhã, ele tentou se sentar sozinho e foi impedido por duas enfermeiras da academia, uma médica da Baluarte e Sylvie, que se jogou em cima do peito dele com a delicadeza de uma pedra caindo de um telhado.
+"Ouvi dizer que ele conseguiu o posto derrotando o antigo professor."
 
-*Papai, o tio Slayer falou para você não levantar sozinho.*
+**Mirelle Daven:**
 
-*Eu não estava levantando. Estava só... me ajeitando.*
+"Sem chance! Acha que, se eu derrotar esse calouro, também poderei ser professora?"
 
-*Você estava levantando.*
+**Alina Voss:**
 
-*Estava me ajeitando com intenção de levantar. É diferente.*
+"Vc com certeza deveria tentar."
 
-Sylvie encostou a cabecinha no queixo dele e não saiu dali pelo resto da manhã.
+**Mirelle Daven:**
 
-Na segunda manhã, a porta da enfermaria se abriu e Ratchet entrou, ou pelo menos uma parte dele entrou. O médico dos Autobots tinha adotado uma plataforma holográfica de tamanho humano para circular dentro da academia, porque o corpo verdadeiro não caberia em corredor nenhum daquele prédio. A projeção tinha o mesmo rosto anguloso, os mesmos olhos azuis e o mesmo mau humor de sempre.
+"Estou falando sério! Se ele conseguiu, por que eu não conseguiria?"
 
-— Então esse é o paciente que pulou na frente de um feitiço de elfa-fera com o núcleo vazio — disse Ratchet, olhando para a prancheta que a enfermeira-chefe tinha entregado. — Brilhante. Eu devia escrever um artigo sobre você. Título: "Como não fazer absolutamente nada".
+**Alina Voss:**
 
-— Bom dia para você também, Ratchet.
+"Talvez porque vc não tenha experiência suficiente para ensinar uma disciplina inteira?"
 
-— Não estou aqui para dizer bom dia. Estou aqui porque o Slayer pediu, o Optimus pediu, e a sua mãe me olhou daquele jeito que só as mães olham.
+**Mirelle Daven:**
 
-Arthur sorriu, mesmo sem querer.
+"Detalhes."
 
-— Ela faz isso com todo mundo.
+<!-- Alina soltou uma risada, balançando a cabeça. -->
 
-— Percebi. Funcionou comigo, e eu tenho nove milhões de anos.
+**Alina Voss:**
 
-Ratchet passou um feixe de luz azul por cima do braço quebrado de Arthur. Pequenos números flutuaram no ar ao lado da cama, acompanhados de um modelo tridimensional dos ossos, dos músculos e das veias de mana que corriam pelo corpo do garoto.
+"Mas, falando sério, não é todo dia que um aluno do primeiro ano recebe autorização para lecionar. Ainda mais alguém tão novo."
 
-A enfermeira-chefe da academia ficou olhando aquilo com a boca entreaberta.
+**Mirelle Daven:**
 
-— Isso... isso é uma magia de diagnóstico?
+"É justamente isso que não entendo. Dizem que ele é membro do comitê disciplinar, que pertence à Baluarte e que derrotou o antigo professor, mas ninguém parece saber exatamente o que aconteceu."
 
-— É um scanner — respondeu Ratchet. — Magia de diagnóstico é o que vocês têm. Isso aqui é o que vocês vão ter daqui a alguns séculos, se tiverem sorte.
+**Alina Voss:**
 
-— Ratchet — disse Arthur.
+"Talvez descubra quando assistir à aula."
 
-— Que foi? Eu fui educado. Eu disse "se tiverem sorte".
+**Mirelle Daven:**
 
-O médico ajustou alguma coisa no ar com o dedo holográfico.
+"Pode apostar que vou assistir. Quero ver se esse tal de Arthur Leywin é realmente tudo isso."
 
-— Rádio fraturado em dois pontos, ulna trincada, três dedos com microfissuras, queimadura de mana na palma e um núcleo funcionando a trinta e um por cento. — Ele bufou. — Se fosse um soldado da Baluarte, eu daria duas semanas de licença.
+<!-- As duas continuaram conversando, sem imaginar que o próprio Arthur provavelmente estava menos preocupado com a reputação de professor do que com a possibilidade de encontrar Deadpool novamente. -->
 
-— E como eu não sou um soldado da Baluarte?
+### Um despertar pouco agradável
 
-Ratchet levantou os olhos.
+<!-- Em uma das áreas residenciais da Baluarte, localizada no subsolo da academia, Arthur estava deitado em seu quarto. A sala de treinamento principal ficava logo abaixo do dormitório, formando parte do complexo subterrâneo. Era um espaço amplo, compartilhado pelos integrantes da organização, mas cujo acesso permanecia restrito ao pessoal autorizado. -->
 
-— Você foi promovido a alto escalão anteontem, garoto. Agora você é. — Ele fez uma pausa. — Então vou te dar duas semanas de licença.
+<!-- A luz do quarto começou a incomodar Arthur, que abriu lentamente os olhos. -->
 
-— Eu tenho aula para dar.
+**Arthur:**
 
-— Eu sei. A diretora me avisou. Por isso eu trouxe isso.
+"Caramba... Deadpool, eu ainda mato vc. Meus olhos ainda não voltaram..."
 
-Ele estalou os dedos, e um pequeno drone médico, do tamanho de um punho fechado, entrou voando pela porta. O aparelho pairou sobre o braço de Arthur e soltou uma névoa prateada que se espalhou pela pele e pela tala improvisada.
+<!-- Ele tentou se sentar, mas seu corpo reclamou imediatamente. Depois dos últimos acontecimentos, ainda não estava completamente recuperado. -->
 
-Arthur sentiu um formigamento quente subir pelo braço.
+<!-- Sylvie estava deitada perto dele, observando-o com curiosidade. -->
 
-— Nanorreparo de baixa intensidade — explicou Ratchet. — Combinado com o tratamento de mana que a equipe da academia já está aplicando, seus ossos vão estar firmes em três dias. Não vão estar perfeitos. Vão estar firmes. Se você bater com esse braço em alguma coisa antes de uma semana, eu mesmo quebro de novo para você aprender.
+**Arthur:**
 
-— Você não faria isso.
+"Bom dia para vc também, Sylvie."
 
-— Experimenta.
+<!-- Antes que pudesse continuar, a porta do quarto foi aberta com um chute. -->
 
-A enfermeira-chefe tinha começado a anotar tudo o que Ratchet dizia, com uma letra cada vez mais apressada.
+**Dante:**
 
-— Senhor... Ratchet, certo? Se não for incômodo, eu poderia...
+"Vamo acordar, porra! O Slayer, a diretora e aquele velho chato do Gideon estão te esperando lá embaixo!"
 
-— Fazer perguntas? — Ratchet olhou para ela. Por um segundo, Arthur achou que ele fosse responder com alguma grosseria. Mas o médico apenas suspirou. — Pode. Mas faça perguntas boas.
+**Arthur:**
 
-Ela fez. Por quarenta minutos.
+"Vc sabe que existem portas, né?"
 
-E, quando Ratchet finalmente saiu, Arthur teve a nítida impressão de que o médico tinha gostado da conversa muito mais do que admitiria em voz alta.
+**Dante:**
 
-Elijah apareceu no fim da tarde com uma bolsa cheia de livros e um sorriso irritante.
+"Sei. Mas essa aqui estava demorando muito para abrir."
 
-— Trouxe os materiais da semana para você não ficar para trás — disse, jogando a bolsa ao pé da cama. — Porque eu sou um bom amigo.
+**Arthur:**
 
-— Obrigado.
+"Claro. Faz todo sentido."
 
-— E porque eu quero que você corrija minhas tarefas de Teoria de Artefatos.
+**Dante:**
 
-— Aí está.
+"Levanta logo. Temos coisas para fazer."
 
-— Não sou um santo, Arthur. Sou um estudante.
+**Arthur:**
 
-Elijah puxou a cadeira e se sentou ao lado da cama, apoiando os pés na beirada.
+"Antes, uma pergunta. Por que recebi mensagens dizendo que estamos aumentando nosso arsenal?"
 
-— Então. Como estão as coisas?
+**Dante:**
 
-— O braço está melhor. O núcleo está voltando. O Ratchet ameaçou quebrar meu braço de novo.
+"Porque estamos."
 
-— Não, não, não. — Elijah balançou o dedo. — Como estão as *coisas*.
+**Arthur:**
 
-Arthur olhou para ele.
+"Isso não respondeu muita coisa."
 
-— Que coisas?
+**Dante:**
 
-Elijah se inclinou para a frente, com a expressão de quem estava prestes a contar o maior segredo do continente.
+"Arthur, estamos aumentando o arsenal. É exatamente isso. Mais equipamentos, mais suprimentos e mais algumas coisas que o pessoal pediu. Agora levanta e se arruma."
 
-— A princesa Tessia passou na frente desta porta seis vezes hoje. Seis. Eu contei. Ela chega até aqui, para, ajeita o cabelo, olha para a maçaneta e vai embora.
+**Arthur:**
 
-Arthur ficou em silêncio por tempo demais.
+"Tá bom, tá bom."
 
-Elijah arregalou os olhos.
+<!-- Arthur se levantou com cuidado, arrumou a cama e pegou suas roupas. Sylvie acompanhou cada movimento, certificando-se de que ele não tentaria fazer algum esforço desnecessário. -->
 
-— Aconteceu alguma coisa.
+<!-- Antes de sair, Arthur passou pelo armário onde estavam alguns equipamentos pessoais. Ele encontrou uma caixa com cinco flashbangs e ficou olhando para ela por alguns segundos. -->
 
-— Não aconteceu nada.
+**Arthur:**
 
-— Aconteceu alguma coisa!
+"...Acho que isso vai ser útil."
 
-— Elijah.
+<!-- Ele pegou as cinco e as guardou para entregar a uma pessoa muito especial. -->
 
-— Você ficou vermelho! O Arthur Leywin ficou vermelho! O cara que entrou numa guerra de outro mundo com um sorriso no rosto ficou vermelho!
+**Sylvie (mentalmente):**
 
-*Papai, por que o tio Elijah está gritando?*
+*Papai, o que vc está planejando?*
 
-*Porque o tio Elijah vai ser jogado pela janela daqui a pouco.*
+**Arthur (mentalmente):**
 
-*Posso ajudar?*
+*Nada demais, Sylv. Apenas um pequeno presente para alguém que merece.*
 
-*Fica preparada.*
+**Sylvie (mentalmente):**
 
-Elijah, felizmente para a própria saúde, percebeu o olhar de Arthur e se recostou na cadeira, levantando as mãos.
+*Isso parece suspeito.*
 
-— Tá, tá. Não vou perguntar. — Ele esperou dois segundos. — Mas, se quiser falar, eu sou um ótimo ouvinte.
+**Arthur (mentalmente):**
 
-— Você é um péssimo ouvinte.
+*Vc está aprendendo rápido demais a desconfiar de mim.*
 
-— Eu sou um péssimo ouvinte — concordou Elijah. — Mas sou seu amigo.
+<!-- Arthur terminou de se arrumar e saiu com Sylvie no ombro. -->
 
-Arthur soltou o ar devagar, e um pequeno sorriso escapou.
+### A reunião no nível Baluarte
 
-— Obrigado, Elijah.
+<!-- No salão principal do complexo, Gideon aguardava perto de uma das plataformas de acesso. Doom Slayer estava alguns metros adiante, conversando com Cynthia Goodsky. Outros integrantes da Baluarte circulavam pelo local. -->
 
-— De nada. Agora corrige minha tarefa.
+**Gideon:**
 
-No terceiro dia, quando a médica da Baluarte retirou a tala e Arthur conseguiu fechar a mão esquerda sem sentir uma pontada subir até o ombro, ele se sentou na beirada da cama, olhou para o emblema da Sentinela da Noite que estava sobre a mesa ao lado e pegou o comunicador.
+"Esse moleque ainda vai demorar?"
 
-— Slayer, na escuta?
+<!-- Antes que alguém respondesse, um ruído abafado vindo do corredor chamou a atenção dos presentes. -->
 
-A resposta veio no mesmo segundo, como sempre vinha.
+**Doom Slayer:**
 
-— Na escuta.
+"Parece que ele foi descontar o que o Deadpool fez com ele ontem."
 
-— Estou em condições de caminhar.
+**Gideon:**
 
-Houve um breve silêncio do outro lado.
+"Espero que não tenha trazido mais problemas para dentro da minha instalação."
 
-— Então suba. Estamos esperando você na ponte de comando.
+**Dante:**
 
-### A ponte de comando
+"Problemas? Ele? Imagina."
 
-A Porta de Teletransporte da academia ficava no antigo depósito de equipamentos do campo leste, cedido por Cynthia logo na chegada da Baluarte. Por fora, continuava parecendo um depósito comum, com paredes de pedra, telhado de ardósia e uma placa desbotada que dizia "Material de treino — somente pessoal autorizado".
+<!-- Slayer olhou para Dante. -->
 
-Por dentro, havia um arco de metal negro de seis metros de altura, gravado com runas que brilhavam num azul-esverdeado, e dois soldados da equipe Bravo guardando a entrada.
+**Doom Slayer:**
 
-Os dois bateram continência quando viram o emblema no peito de Arthur.
+"Vc não é exatamente a pessoa certa para falar isso."
 
-Arthur quase olhou para trás para ver para quem era.
+**Dante:**
 
-*Papai, eles estão saudando você.*
+"Eu prefiro chamar de experiência."
 
-*Eu sei, Sylv. Só não estou acostumado.*
+<!-- Arthur finalmente apareceu, acompanhado de Sylvie. -->
 
-*Eu acho bonito.*
+**Arthur:**
 
-*Você acha tudo bonito.*
+"Bom dia, Slayer. Bom dia, Goodsky. Bom dia, Gideon."
 
-*Não acho o tio Deadpool bonito.*
+**Cynthia Goodsky:**
 
-*Justo.*
+"Bom dia, Arthur. Vejo que conseguiu sair da cama."
 
-O arco zumbiu quando Arthur se aproximou. A superfície no meio dele se transformou numa cortina de luz Argent, ondulando como água vertical.
+**Arthur:**
 
-Ele atravessou.
+"Com alguma dificuldade."
 
-Do outro lado, a academia desapareceu.
+**Gideon:**
 
-Arthur estava num corredor de metal escuro tão largo que três tanques poderiam passar lado a lado. O teto ficava a uma altura absurda, cruzado por vigas e trilhos por onde deslizavam guindastes automáticos. Ao longe, era possível ouvir o ronco grave dos reatores, um som tão profundo que parecia vir de dentro dos próprios ossos.
+"Isso é ótimo. Significa que ainda consegue andar."
 
-A Infinity Dreadnought.
+**Arthur:**
 
-Vinte e seis quilômetros de metal negro, runas e tecnologia de cem mundos diferentes.
+"Obrigado pela preocupação, Gideon. É muito reconfortante."
 
-Arthur já tinha estado ali antes. Mesmo assim, cada vez que atravessava aquele portal, sentia a mesma coisa: a sensação de ser muito pequeno dentro de algo que tinha sido feito para carregar exércitos entre realidades.
+**Arthur:**
 
-Bumblebee estava esperando ao lado do portal, em sua forma robótica, encostado na parede com os braços cruzados. Quando viu Arthur, o rádio no peito dele chiou e tocou um trecho de música antiga, uma fanfarra de desfile.
+"Então, onde fica a sala de treino?"
 
-— Também é bom te ver, Bee.
+**Doom Slayer:**
 
-O Autobot fez um sinal de positivo e apontou para uma plataforma de transporte que flutuava a alguns metros do chão.
+"É aqui embaixo. Vamos pegar o elevador."
 
-— *Próxima parada... ponte de comando... segurem-se, senhoras e senhores!* — disse o rádio, misturando três vozes diferentes.
+<!-- O grupo caminhou até a plataforma. As portas se abriram e todos entraram. O elevador começou a descer, deixando para trás os níveis residenciais. -->
 
-A plataforma subiu.
+**Cynthia Goodsky:**
 
-Arthur atravessou andares inteiros da nave. Passou por cima do hangar principal, onde Jaegers do tamanho de prédios estavam presos em berços de manutenção. Passou ao lado da Garagem da 141, onde fileiras intermináveis de veículos estavam estacionadas com uma organização quase obsessiva: carros esportivos, caminhões, motos, helicópteros, aviões e coisas que Arthur ainda não sabia nomear. Passou por um setor inteiro de treinamento, onde um grupo da equipe Charlie trocava tiros de paintball contra um esquadrão de Spartans.
+"Ouvi dizer que amanhã será seu primeiro dia lecionando."
 
-E, por fim, chegou à ponte de comando.
+**Arthur:**
 
-A ponte era um anfiteatro de vidro e metal virado para o céu. Na parede da frente, uma janela panorâmica mostrava Dicathen vista de cima, com o continente coberto de nuvens e a curva azul do planeta desenhada contra a escuridão. Dezenas de estações de trabalho se espalhavam em níveis, ocupadas por operadores de várias equipes.
+"Sim. Para ser sincero, ainda estou tentando entender como consegui esse cargo."
 
-No centro, ao redor de uma mesa holográfica, estavam esperando por ele.
+**Cynthia Goodsky:**
 
-O Doom Slayer, de capacete.
+"Vc derrotou o professor anterior, demonstrou capacidade de manipulação de mana e recebeu a recomendação necessária. Não vejo por que deveria estar tão surpreso."
 
-Master Chief, imóvel como uma estátua verde.
+**Arthur:**
 
-O capitão Price, com o chapéu de sempre e um charuto apagado no canto da boca.
+"Considerando que recebi alta do hospital ontem, provavelmente não tive tempo suficiente para preparar um material decente."
 
-Optimus Prime, ajoelhado para que a cabeça ficasse na altura da mesa.
+**Gideon:**
 
-E, sentado de lado numa cadeira de operador, girando de um lado para o outro como uma criança entediada, Dante.
+"Então vai improvisar?"
 
-— Olha ele aí! — Dante abriu os braços. — O alto escalão! O chefe! O patrão! Devo me ajoelhar? Beijar o anel?
+**Arthur:**
 
-— Eu não tenho anel.
+"Vou me virar. Não seria a primeira vez."
 
-— Então vamos providenciar um.
+**Cynthia Goodsky:**
 
-— Dante — disse Optimus, com a voz grave e calma de sempre.
+"Espero que tenha consciência de que não pode tratar uma aula como uma operação militar."
 
-— Tô só celebrando, grandão.
+**Arthur:**
 
-Vergil estava encostado na parede mais afastada, com a Yamato apoiada no ombro e os olhos fechados. Abriu um deles quando Arthur chegou, fez um aceno de cabeça quase imperceptível e voltou a fechar.
+"Eu sei, diretora."
 
-Para Vergil, aquilo era praticamente um abraço.
+**Doom Slayer:**
 
-Slayer olhou para Arthur por um longo momento. O visor do capacete não revelava nada, mas Arthur sabia que estava sendo avaliado dos pés à cabeça. O braço, a postura, o núcleo.
+"Depende da turma."
 
-— Como está o braço?
+**Cynthia Goodsky:**
 
-— Firme. Não perfeito.
+"Slayer..."
 
-— O Ratchet disse a mesma coisa.
+**Doom Slayer:**
 
-— O Ratchet também disse que ia quebrar de novo se eu fizesse besteira.
+"Estou brincando."
 
-— Então não faça besteira.
+<!-- Arthur olhou para Slayer por um instante. -->
 
-Price tirou o charuto da boca.
+**Arthur:**
 
-— Bom conselho. Ninguém nesta nave segue, mas é um bom conselho.
+"Não tenho certeza se acredito nisso."
 
-Optimus inclinou a cabeça na direção de Arthur.
+<!-- O elevador continuou descendo. -->
 
-— Arthur Leywin. Em nome dos Autobots, quero dizer que ficamos honrados com o que você fez no campo de treinamento. Você colocou a vida dos seus colegas acima da sua. É assim que um líder age.
+**Arthur:**
 
-Arthur sentiu o rosto esquentar um pouco.
+"Diretora, aproveitando que estamos todos aqui... como a Tessia está indo com a assimilação? Algum problema?"
 
-— Eu só fiz o que tinha que fazer.
+**Cynthia Goodsky:**
 
-— É exatamente isso que os verdadeiros líderes sempre dizem.
+"Vc sempre pode ir visitá-la pessoalmente, se está tão preocupado."
 
-Dante apontou para Optimus com as duas mãos.
+**Arthur:**
 
-— Viu? Até o caminhão concorda.
+"Certo."
 
-Slayer deu um passo à frente e colocou a mão sobre a mesa holográfica.
+**Cynthia Goodsky:**
 
-— Eu disse que você ia receber um presente.
+"A assimilação está correndo bem. O avô dela, Virion, tem acompanhado o processo e está ajudando bastante. Entretanto, ele precisará voltar para Elenoir em breve."
 
-— Disse.
+**Arthur:**
 
-— Antes, quero que você se lembre de uma coisa.
+"Entendi. Espero que ela continue evoluindo bem."
 
-A mesa se iluminou. Um mapa tridimensional da Academia Xyrus surgiu no ar, flutuando acima deles: as torres, os dormitórios, os campos de treinamento, o lago, a biblioteca, os prédios das salas de aula, tudo reproduzido em linhas de luz azul.
+**Cynthia Goodsky:**
 
-— No dia em que você aceitou dar aulas aqui — disse Slayer —, eu disse ao Price que não gostava da ideia de você ficar dentro de uma escola sem ter a Baluarte a menos de trinta segundos de distância.
+"Ela está se esforçando muito. Acho que ficará feliz em saber que vc perguntou."
 
-Price confirmou com a cabeça.
+**Arthur:**
 
-— Ele disse. Palavra por palavra. E depois disse que queria um corredor só nosso embaixo dessa escola, para a gente poder dar suporte nos seus treinos sem precisar atravessar o campus inteiro de armadura.
+"Vou tentar visitá-la quando tiver um tempo."
 
-— E eu disse que era exagero — completou Dante. — E depois eu fui voto vencido. Como sempre.
+**Doom Slayer:**
 
-— Você votou a favor — disse Vergil, sem abrir os olhos.
+"Bom, isso não será um problema."
 
-— Votei a favor depois de ser voto vencido. É diferente.
+**Arthur:**
 
-Slayer ignorou os dois.
+"Como assim, Slayer?"
 
-— Depois do que aconteceu com a Tessia, deixei de achar que era só uma preferência. A Baluarte precisava de um ponto de resposta rápida dentro da academia. Não em cima. Não ao lado. Dentro.
+<!-- O elevador começou a diminuir a velocidade. -->
 
-Ele girou a mão sobre a mesa.
+**Doom Slayer:**
 
-O mapa da academia desceu.
+"Vc está prestes a descobrir."
 
-O chão do campus ficou transparente, e Arthur viu o que havia embaixo dele: as fundações dos prédios, os encanamentos antigos, os depósitos subterrâneos, as galerias de pedra que a academia usava para armazenar artefatos. E, abaixo de tudo isso, muito mais fundo do que qualquer construção da academia jamais tinha alcançado, havia algo novo.
+<!-- As portas começaram a se abrir. -->
 
-Uma estrutura inteira.
+### Uma instalação à altura da Baluarte
 
-Andares, galerias, salões e corredores, desenhados em linhas douradas, ocupando o subsolo de quase todo o campus.
+<!-- Do outro lado das portas havia um complexo subterrâneo gigantesco. O salão principal possuía vários níveis, plataformas elevadas, corredores laterais e acessos para diferentes setores. A iluminação Argent espalhada pelo teto fazia parecer que estavam em uma instalação construída muito acima da superfície, não dezenas de metros abaixo dela. -->
 
-Arthur ficou olhando aquilo em silêncio.
+<!-- Os integrantes das equipes ALFA a SIERRA estavam reunidos no complexo, acompanhados pelos Autobots e pelas unidades BT. Havia soldados, cientistas, engenheiros e especialistas circulando entre os setores. Os veículos de transporte e a maior parte da frota continuavam na Infinity Dreadnought. -->
 
-— Isso é...
+<!-- Algumas pessoas carregavam equipamentos. Outras conversavam diante de painéis holográficos. Mais adiante, engenheiros trabalhavam em uma plataforma de manutenção. O lugar era movimentado, mas cada setor parecia funcionar de maneira organizada. -->
 
-— Seu presente — disse Slayer. — O Nível Baluarte.
+**Arthur:**
 
-### Um corredor só nosso
+"...Caramba."
 
-Por alguns segundos, Arthur não disse nada.
+**Doom Slayer:**
 
-Sylvie esticou o pescoço no ombro dele, com as orelhinhas viradas para a frente, olhando o mapa dourado girar devagar no ar.
+"Bem-vindo ao nível Baluarte."
 
-*Papai... isso é uma casa?*
+**Arthur:**
 
-*É uma base, Sylv.*
+"Isso tudo fica embaixo do dormitório?"
 
-*É uma casa embaixo da escola?*
+**Gideon:**
 
-*É uma base embaixo da escola.*
+"Naturalmente. Vc achou que construiríamos uma instalação desse tamanho na superfície e deixaríamos qualquer pessoa entrar?"
 
-*Então é uma casa com armas.*
+**Arthur:**
 
-Arthur não conseguiu discordar.
+"Considerando algumas das suas decisões, eu não descartaria essa possibilidade."
 
-— Quando vocês fizeram isso?
+**Gideon:**
 
-— Começamos na noite do incidente — respondeu Price. — Enquanto você estava apagado na enfermaria, as equipes de engenharia da Lima e da Mike desceram. A Golf cuidou da segurança. O Gordon Freeman cuidou da estabilidade do terreno para nenhum prédio da sua escola afundar. Terminamos a estrutura principal ontem à noite.
+"Engraçadinho."
 
-— Em três dias?
+**Doom Slayer:**
 
-— Em dois dias e meio — corrigiu Master Chief. Era a primeira coisa que ele dizia. — O meio dia restante foi de inspeção.
+"Agora vc tem uma instalação de treinamento construída para atender às nossas necessidades. Shockwave e Gideon trabalharam juntos no projeto. Existem áreas de treinamento, laboratórios, um arsenal, salas de planejamento e outros setores."
 
-— Vocês construíram uma base subterrânea embaixo da academia mais famosa do continente em dois dias e meio.
+**Arthur:**
 
-— Sim — respondeu Slayer.
+"Então esse é o lugar onde vou poder treinar sem preocupar com o espaço?"
 
-— E ninguém percebeu?
+**Doom Slayer:**
 
-Dante sorriu.
+"Exatamente. Também poderá acessar a Infinity Dreadnought diretamente daqui."
 
-— Algumas pessoas perceberam.
+**Arthur:**
 
-Slayer virou levemente a cabeça na direção da porta lateral da ponte.
+"Isso é muito melhor do que eu esperava."
 
-Sung Jin Woo estava ali.
+<!-- Arthur caminhou um pouco pelo salão, observando a estrutura. Em uma das paredes havia uma enorme placa com a identificação dos setores. -->
 
-Arthur não tinha ouvido ele chegar. Ninguém nunca ouvia. O Monarca das Sombras estava parado de mãos nos bolsos, com o casaco escuro e aquela expressão tranquila de quem nunca tinha pressa para nada.
+**Arthur:**
 
-— Três zeladores, um professor de geologia arcana que estava fazendo pesquisa noturna nas galerias e dois alunos do quarto ano que tinham descido para namorar no depósito velho — disse Jin Woo. — Ninguém se machucou. Eu só apaguei as lembranças da obra. O resto da noite deles continua intacto.
+"Espera um pouco..."
 
-— Inclusive a parte do namoro? — perguntou Dante.
+<!-- Ele olhou para uma área lateral onde havia uma adega e um espaço preparado para churrasco. -->
 
-— Inclusive a parte do namoro.
+**Arthur:**
 
-— Você é um homem bom, Jin Woo.
+"Sério que vc teve que colocar uma adega e um ambiente para fazer churrasco aqui?"
 
-— E a diretora? — perguntou Arthur.
+**Doom Slayer:**
 
-— A diretora sabe de tudo — respondeu Slayer. — Ela autorizou. Assinou a cessão do subsolo e escolheu pessoalmente quem da academia pode saber da existência do nível. Até agora, a lista tem três nomes: ela, o Gideon e você.
+"São instalações úteis."
 
-— O Gideon?
+**Arthur:**
 
-— Ela disse que ele ia descobrir de qualquer jeito — explicou Price. — E que era melhor ele descobrir por convite do que por um buraco no chão do laboratório dele.
+"Úteis? Slayer, vc sabe o que vai acontecer se, por acaso, 'aquilo' se repetir?"
 
-Arthur não conseguiu segurar uma risada.
+**Doom Slayer:**
 
-— Ela tem razão.
+"Pode ficar tranquilo. Aquele tal evento não vai acontecer aqui."
 
-Slayer passou o dedo pelo mapa, e uma linha vermelha se acendeu, ligando um ponto do prédio dos professores até o coração da estrutura dourada.
+**Arthur:**
 
-— Aqui está o corredor. Começa na sua sala de treinamento pessoal, a que a diretora reservou para você. Atrás da parede leste, existe um elevador que responde apenas à sua assinatura de mana, à minha e à de quem você autorizar. Ele desce noventa metros. Lá embaixo, começa o corredor.
+"Foi exatamente isso que eu pensei que vc diria."
 
-— O corredor da Baluarte — murmurou Arthur.
+**Dante:**
 
-— Para dar suporte aos seus treinos — confirmou Slayer. — E para que, se alguma coisa acontecer dentro desta academia de novo, a Baluarte esteja a trinta segundos de você. Não a cinco minutos. Não a uma hora. Trinta segundos.
+"Eu ainda acho que o evento de Itogami foi uma obra-prima."
 
-O tom dele não mudou. Mas Arthur entendeu o que havia por baixo daquelas palavras.
+**Arthur:**
 
-Slayer não tinha gostado nada de ver o garoto caído no campo de treinamento.
+"Uma obra-prima? Vcs montaram praticamente uma zona fantasma só para conseguir realizar aquele evento histórico!"
 
-Nenhum deles tinha.
+**Dante:**
 
-Arthur olhou para o mapa, para a linha vermelha, para os andares dourados. Depois olhou para Slayer.
+"E deu certo."
 
-— Obrigado.
+**Arthur:**
 
-— Ainda não viu nada.
+"Esse não é o ponto!"
 
-— Já vi o suficiente para agradecer.
+**Doom Slayer:**
 
-Optimus se levantou, e a ponte inteira pareceu ficar menor.
+"Arthur, não precisa se preocupar. Aprendemos com aquela experiência."
 
-— Então vamos mostrar o resto para ele.
+**Arthur:**
 
-### A descida
+"Essa frase não me tranquiliza nem um pouco."
 
-Arthur voltou para a academia pelo portal e atravessou o campus com Sylvie no ombro, tentando parecer um estudante comum que estava indo para uma sala de estudos qualquer.
+<!-- Cynthia, que observava os dois, franziu a testa. -->
 
-Não funcionou muito bem.
+**Cynthia Goodsky:**
 
-Três alunos do segundo ano pararam de conversar quando ele passou. Uma garota do primeiro ano deixou cair os livros. Um professor de Teoria Elemental o cumprimentou com um aceno nervoso de cabeça, como quem cumprimenta um colega mais velho, e depois pareceu perceber que estava cumprimentando um garoto de doze anos e ficou visivelmente confuso.
+"Do que vcs estão falando?"
 
-*Papai, todo mundo está olhando.*
+<!-- Por alguns segundos, ninguém respondeu. Integrantes de ALFA a SIERRA, Autobots e BTs que estavam próximos olharam discretamente uns para os outros. -->
 
-*Eu sei.*
+**Todos:**
 
-*Por quê?*
+"Nada não, diretora."
 
-*Porque eu sou o calouro que vai dar aula, que saiu da enfermaria hoje, que tem uma organização militar de outro mundo atrás dele e que, pelo que dizem por aí, desligou o céu durante um combate.*
+**Cynthia Goodsky:**
 
-Sylvie pensou nisso.
+"...Certo."
 
-*Faz sentido.*
+<!-- Ela decidiu não insistir. Por enquanto. -->
 
-A sala de treinamento pessoal que Cynthia havia reservado para ele ficava no último andar do subsolo do prédio dos professores, no fim de um corredor de pedra com tochas mágicas penduradas nas paredes. A porta era de madeira escura reforçada com faixas de metal e tinha o nome dele gravado numa pequena placa de bronze.
+**Doom Slayer:**
 
-"Arthur Leywin — Professor Interino."
+"Voltando ao assunto. Aqui é onde vc vai treinar. Se precisar, pode acessar a Infinity Dreadnought diretamente pelo portal. Também temos um arsenal, laboratórios e outras instalações que não precisam ser apresentadas agora."
 
-Arthur ficou olhando para a placa por alguns segundos.
+**Arthur:**
 
-*É estranho, Sylv.*
+"Entendi."
 
-*O quê?*
+**Doom Slayer:**
 
-*Ver isso escrito.*
+"Gideon quer mostrar sua sala pessoal e a área de treinamento que foi preparada para vc. Eu vou ajudar com os suprimentos para deixar tudo pronto. Depois me encontre, porque quero conversar com vc."
 
-*Você não gosta?*
+**Arthur:**
 
-*Não sei ainda.*
+"Beleza."
 
-Ele abriu a porta.
+### O quarto e a sala de treino de Arthur
 
-A sala era maior do que ele esperava. Um quadrado amplo de piso de pedra polida, com paredes cobertas de runas de contenção, prateleiras com bastões de treino, alvos encantados num canto e uma mesa encostada na parede onde estava o estojo metálico que Gideon tinha mostrado na enfermaria. A luz vinha de cristais presos no teto, numa claridade branca e uniforme.
+<!-- Gideon começou a conduzir Arthur por um corredor lateral, passando por portas reforçadas e salas de equipamentos. Algumas estavam abertas, revelando bancadas de trabalho, ferramentas e dispositivos que Arthur ainda não conhecia. -->
 
-Slayer estava esperando lá dentro, encostado na parede leste.
+**Gideon:**
 
-Arthur parou.
+"Esta área foi planejada para que vc tenha acesso rápido aos equipamentos necessários. A sala principal é compartilhada, mas existem espaços reservados para treinamento individual."
 
-— Como você chegou antes de mim?
+**Arthur:**
 
-— Pelo corredor.
+"Então não preciso disputar espaço com todo mundo?"
 
-— Claro.
+**Gideon:**
 
-Slayer bateu de leve com os nós dos dedos na parede atrás dele. Por um segundo, nada aconteceu. Depois, as runas de contenção que cobriam aquela parte da pedra começaram a se apagar, uma por uma, revelando por baixo delas uma segunda camada de runas, muito mais complexas, desenhadas num brilho Argent esverdeado.
+"Não quando estiver usando sua sala pessoal. Ela possui isolamento, regulagem de ambiente e equipamentos de monitoramento. Shockwave também instalou alguns sistemas que vc provavelmente vai gostar."
 
-— Coloque a mão aqui.
+**Arthur:**
 
-Arthur obedeceu.
+"Isso parece interessante."
 
-A pedra estava fria. Ele sentiu um leve puxão no núcleo, como se alguma coisa estivesse lendo a forma da mana dele, cada curva e cada fluxo.
+<!-- Gideon abriu uma porta. Dentro havia uma sala organizada, com uma bancada, armários, equipamentos de treino e uma área reservada para guardar materiais. Ao fundo, outra porta dava acesso à sala de treinamento individual. -->
 
-Então a parede se abriu.
+**Gideon:**
 
-Não deslizou nem girou. Simplesmente deixou de estar ali. A pedra se dobrou para dentro de si mesma em placas geométricas que se recolheram para os lados, revelando um elevador de metal escuro, largo o bastante para dez pessoas, iluminado por faixas de luz azul no chão.
+"E aqui está seu espaço."
 
-Sylvie soltou um pequeno ruído de admiração.
+**Arthur:**
 
-*Papai! A parede comeu a si mesma!*
+"Não ficou nada mal."
 
-*Ela não comeu a si mesma, Sylv. Ela se recolheu.*
+**Gideon:**
 
-*Parece que comeu.*
+"Naturalmente. Eu participei do projeto."
 
-Eles entraram. A parede se fechou atrás deles, recompondo as runas da academia como se nada tivesse acontecido.
+**Arthur:**
 
-O elevador começou a descer.
+"Vc não perde uma oportunidade de se elogiar, né?"
 
-Não houve tranco nem barulho. Apenas a sensação suave de estar descendo, e um pequeno painel na parede mostrando números que subiam devagar.
+**Gideon:**
 
-Dez metros.
+"É importante reconhecer o próprio trabalho."
 
-Trinta.
+<!-- Arthur entrou e começou a observar os equipamentos. Enquanto ele examinava uma das bancadas, Gideon abriu um dos armários e começou a olhar seu conteúdo. -->
 
-Cinquenta.
+**Arthur:**
 
-— Por que tão fundo? — perguntou Arthur.
+"...O que vc está fazendo?"
 
-— Duas razões — respondeu Slayer. — A primeira: nenhuma magia de detecção da academia alcança essa profundidade. Nem a da diretora. Ela testou pessoalmente.
+**Gideon:**
 
-— E a segunda?
+"Dando uma checada para ver que tipo de ouro vc tem escondido aí dentro."
 
-— Se alguma coisa explodir lá embaixo, não quero que o refeitório desabe em cima dos alunos.
+**Arthur:**
 
-— Você está planejando explodir alguma coisa?
+"Vc está procurando ouro no meu armário?"
 
-— Estou planejando que o Dante esteja lá embaixo.
+**Gideon:**
 
-Arthur pensou nisso.
+"Estou verificando se existe algo que possa ser utilizado para melhorar a instalação."
 
-— É, faz sentido.
+**Arthur:**
 
-Noventa metros.
+"Isso é uma maneira muito bonita de dizer que está mexendo nas minhas coisas."
+
+**Gideon:**
+
+"Vc deveria agradecer."
+
+**Arthur:**
+
+"Vou pensar sobre isso."
+
+<!-- Gideon fechou o armário e apontou para a porta da sala individual. -->
+
+**Gideon:**
+
+"De qualquer forma, a estrutura está pronta. Ainda faltam alguns ajustes, mas nada que impeça o uso."
+
+**Arthur:**
+
+"Obrigado. De verdade."
+
+**Gideon:**
+
+"Não precisa agradecer. Só tente não destruir tudo na primeira semana."
+
+**Arthur:**
+
+"Não prometo nada."
+
+**Gideon:**
+
+"Eu sabia."
+
+### O primeiro dia de professor
+
+<!-- Na manhã seguinte, Arthur já estava vestido e pronto para sair. Sylvie estava em seu ombro, enquanto Elijah terminava de organizar os próprios materiais. -->
+
+**Elijah:**
+
+"Vamos, professor, ou vc vai se atrasar para o seu primeiro dia de aula."
+
+**Arthur:**
+
+"Fica tranquilo. Os alunos entram por uma sala diferente, mas o caminho é o mesmo."
+
+**Elijah:**
+
+"Mesmo assim, vc deveria parar de enrolar."
+
+**Arthur:**
+
+"Engraçado ouvir isso de vc."
+
+**Elijah:**
+
+"Eu nunca me atraso."
+
+**Arthur:**
+
+"Vc estava dormindo quando eu acordei."
+
+**Elijah:**
+
+"Detalhes."
+
+<!-- Arthur pegou a bengala que Ratchet havia deixado próxima à porta. Olhou para ela com uma expressão de desgosto. -->
+
+**Arthur:**
+
+"Eu realmente odeio isso."
+
+**Elijah:**
+
+"Então pare de precisar dela."
+
+**Arthur:**
+
+"Obrigado pela sugestão."
+
+<!-- Os dois saíram. A área residencial da Baluarte tinha acesso controlado, separado das instalações destinadas aos estudantes da academia. O caminho até o portal era o mesmo utilizado pela equipe, mas os alunos possuíam uma rota própria, sem acesso aos dormitórios e aos setores restritos. -->
+
+<!-- Enquanto caminhavam, Arthur sentiu uma leve tontura. -->
+
+**Arthur (mentalmente):**
+
+*Talvez eu não devesse ter lutado contra dois Tobis de nível 7 quando ainda não tinha me recuperado totalmente.*
+
+**Sylvie (mentalmente):**
+
+*Pelo menos vc sabe...*
+
+**Arthur (mentalmente):**
+
+*Não precisa ficar repetindo isso.*
+
+**Sylvie (mentalmente):**
+
+*Alguém precisa lembrar o papai de que ele não é invencível.*
+
+**Arthur (mentalmente):**
+
+*Eu nunca disse que era.*
+
+**Sylvie (mentalmente):**
+
+*Vc age como se fosse.*
+
+**Arthur (mentalmente):**
+
+*...*
+
+**Sylvie (mentalmente):**
+
+*Foi o que pensei.*
+
+<!-- Arthur tentou continuar caminhando normalmente, mas a ponta da bengala escorregou ligeiramente no piso. Seu corpo inclinou para o lado, e ele quase perdeu o equilíbrio. -->
+
+**Arthur:**
+
+"Ah..."
+
+<!-- Antes que caísse, alguém segurou seu braço. -->
+
+**Arthur:**
+
+"Desculpe por iss... Kathyln?"
+
+<!-- Kathyln Glayder estava ao seu lado. Ela segurou o braço dele com firmeza e o ajudou a se apoiar, passando o braço de Arthur sobre os próprios ombros. -->
+
+**Kathyln:**
+
+"Vc deveria ter descansado mais."
+
+**Arthur:**
+
+"Eu estou bem."
+
+**Kathyln:**
+
+"Vc quase caiu."
+
+**Arthur:**
+
+"Foi só um desequilíbrio."
+
+**Kathyln:**
+
+"Um desequilíbrio que teria terminado com vc no chão."
+
+**Arthur:**
+
+"...Não posso discutir com isso."
+
+**Kathyln:**
+
+"Então pare de tentar."
+
+<!-- Arthur soltou um pequeno suspiro. -->
+
+**Arthur:**
+
+"Eu consigo andar sozinho. Não precisa me acompanhar."
+
+**Kathyln:**
+
+"Eu sei. Mas, pelo visto, hoje vc não deveria."
+
+**Arthur:**
+
+"Obrigado, Kathyln."
+
+**Kathyln:**
+
+"Não precisa agradecer."
+
+<!-- Os estudantes que chegavam à sala observaram a cena. Alguns reconheceram Arthur imediatamente. Outros ficaram surpresos ao ver a princesa Kathyln ajudando um aluno que também era professor. -->
+
+**Alina Voss:**
+
+"É ele?"
+
+**Mirelle Daven:**
+
+"Deve ser. O professor novo."
+
+**Alina Voss:**
+
+"Mas... a princesa Kathyln está ajudando ele?"
+
+**Mirelle Daven:**
+
+"Eu não esperava que o primeiro dia fosse começar assim."
+
+**Aluno 01:**
+
+"Então aquele é o calouro que derrotou o antigo professor?"
+
+**Aluno 02:**
+
+"Ele parece mais novo do que eu."
+
+**Aluno 03:**
+
+"Talvez seja por isso que a diretora permitiu que ele lecionasse. Aposto que é algum tipo de teste."
+
+<!-- Arthur percebeu os olhares e tentou se afastar um pouco de Kathyln. -->
+
+**Arthur:**
+
+"Acho que vou ficar bem sozinho agora. Obrigado."
+
+**Kathyln:**
+
+"Tem certeza?"
+
+**Arthur:**
+
+"Tenho. E obrigado por me ajudar."
+
+**Kathyln:**
+
+"Então não force seu corpo durante a aula."
+
+**Arthur:**
+
+"Vou tentar."
+
+**Kathyln:**
+
+"Não foi uma sugestão."
+
+**Arthur:**
+
+"Estou começando a perceber que ninguém aqui aceita minhas respostas."
+
+<!-- Kathyln soltou um pequeno sorriso antes de entrar na sala. Arthur respirou fundo e seguiu para a área reservada ao professor. -->
+
+### Bem-vindos à Infinity Dreadnought
+
+<!-- A sala de aula ficava em um dos setores preparados para treinamento e instrução dentro da Infinity Dreadnought. O ambiente possuía uma camuflagem visual que fazia o lugar parecer uma instalação comum da academia. As paredes e o cenário projetado escondiam a verdadeira dimensão da nave. -->
+
+<!-- Arthur entrou, colocou seus materiais sobre a mesa e observou os alunos se acomodando. Sylvie ficou próxima dele, em um lugar onde pudesse acompanhar a aula sem chamar atenção. -->
+
+**Arthur:**
+
+"Bom, vamos lá. Jarvis, ativa o sistema de som da sala."
+
+**Jarvis:**
+
+"Sistema de som ativado, professor Leywin."
+
+**Arthur:**
+
+"Ótimo. Antes de começarmos, deixem-me me apresentar. Meu nome é Arthur Leywin. Sou membro do comitê disciplinar, membro da Baluarte, filho de dois magos incríveis, irmão amoroso e, a partir de hoje, o novo professor de vocês."
+
+<!-- Alguns estudantes começaram a cochichar. Arthur ergueu uma das mãos, pedindo silêncio. -->
+
+**Arthur:**
+
+"E já vou avisando: antes que alguém comece a gritar que este lugar é claramente Dicathen, preciso informar que não estamos no continente."
+
+**Aluno 01:**
+
+"O que está falando? Isso aqui é claramente o continente de Dicathen."
+
+**Arthur:**
+
+"Desculpa. Eu pedi para ativarem uma camuflagem, mas acho que ela ficou convincente demais."
+
+<!-- Arthur olhou para um dos painéis da sala. -->
+
+**Arthur:**
+
+"Jarvis, pode revelar a localização atual?"
+
+**Jarvis:**
+
+"Certamente. Estamos atualmente sobre Los Santos. Esta região pertence a outro universo. A Infinity Dreadnought está realizando uma operação logística para recuperar e reposicionar alguns veículos do arsenal. Além disso, o comandante Doom Slayer solicita a presença do professor Leywin na ponte de comando assim que a aula terminar."
+
+<!-- A sala ficou em silêncio. Alguns alunos olharam para as janelas, onde a camuflagem começou a desaparecer, revelando parte da enorme cidade abaixo deles. -->
+
+**Aluno 02:**
+
+"Espera... estamos voando?"
+
+**Aluno 03:**
+
+"Isso é uma nave?"
+
+**Aluno 04:**
+
+"Como assim outro universo?"
+
+**Aluno 01:**
+
+"Isso é algum tipo de ilusão!"
+
+**Arthur:**
+
+"Não é uma ilusão. Bem-vindos à Infinity Dreadnought."
+
+**Aluno 02:**
+
+"Mas como uma nave desse tamanho..."
+
+**Arthur:**
+
+"É uma longa história. E, infelizmente, não temos tempo para contar tudo agora."
+
+<!-- Arthur olhou para o horário exibido no painel. -->
+
+**Arthur:**
+
+"Legal. Como vcs podem ver, a agenda do dia está louca."
+
+### Uma pequena demonstração de autoridade
+
+<!-- Um dos estudantes, que já demonstrava irritação desde o início da apresentação, levantou-se de forma abrupta e avançou na direção de Arthur. -->
+
+**Aluno 05 — Daren Holt:**
+
+"Então é isso? Vc espera que a gente aceite tudo isso só porque é o professor?"
+
+<!-- Um soldado da Baluarte deu um passo à frente. Um disparo de advertência ecoou pela sala e atingiu uma placa de contenção vazia, longe dos estudantes. O barulho fez todos se calarem. -->
+
+**Arthur:**
+
+"Não precisa."
+
+<!-- Arthur olhou diretamente para o aluno. -->
+
+**Arthur:**
+
+"O que vc está fazendo?"
+
+**Daren Holt:**
+
+"Eu só acabei de sentir que também quero ser professor agora. Tudo que tenho que fazer é a mesma coisa que vc fez, certo? Socar o professor até ele desmaiar."
+
+<!-- Alguns amigos de Daren começaram a rir e a apoiá-lo. -->
+
+**Aluno 06:**
+
+"É isso aí!"
+
+**Aluno 07:**
+
+"Mostra para ele!"
+
+**Aluno 08:**
+
+"Quero ver se esse calouro consegue aguentar!"
+
+<!-- Arthur permaneceu parado. Ele não parecia particularmente impressionado. Em vez disso, aproximou a mão de um pequeno painel de controle instalado ao lado da mesa. -->
+
+**Arthur:**
+
+"Vou explicar uma coisa antes que vc faça alguma besteira."
+
+<!-- Ele apertou o comando. O sistema de defesa da sala entrou em alerta. As torretas automáticas instaladas nas laterais se moveram e travaram a posição do aluno. Indicadores luminosos apareceram nos painéis, mas nenhum sistema disparou. -->
+
+<!-- A torcida que apoiava Daren desapareceu quase imediatamente. -->
+
+**Arthur:**
+
+"Eu tenho o mesmo nível Baluarte que qualquer integrante das equipes de ALFA a SIERRA. Minha autoridade dentro desta nave não depende da minha idade, da minha aparência ou da opinião de alguém nesta sala."
+
+**Daren Holt:**
+
+"..."
+
+**Arthur:**
+
+"Qualquer ação hostil com intenção de matar será interpretada como uma ameaça. A nave possui seus próprios sistemas de defesa e vai responder de acordo com os protocolos estabelecidos."
+
+**Arthur:**
+
+"E outra coisa: as regras desta sala são claras. Respeito aos professores e aos colegas. Não haverá ataques, ameaças ou tentativas de intimidação. A entrada é liberada apenas para os alunos inscritos na turma, e eu posso retirar qualquer um de vcs da lista."
+
+<!-- Arthur desligou o alerta. As torretas voltaram à posição original. -->
+
+**Arthur:**
+
+"Então, gostaria de repetir alguma coisa?"
+
+<!-- Daren olhou ao redor. Os amigos que estavam apoiando sua ideia agora pareciam muito interessados em seus próprios cadernos. -->
+
+**Daren Holt:**
+
+"Não."
+
+**Arthur:**
+
+"Ótimo."
+
+<!-- Doom Slayer, que acompanhava a situação por um dos acessos laterais, deu um passo à frente. -->
+
+**Doom Slayer:**
+
+"Parece que esses jovens não têm o mínimo de respeito pelos próprios professores."
+
+<!-- Slayer encarou Daren. -->
+
+**Doom Slayer:**
+
+"Sente-se. Ou eu faço vc sentar da minha forma."
+
+<!-- Daren sentou imediatamente. A turma inteira ficou quieta. -->
+
+**Arthur:**
+
+"Obrigado, Slayer."
+
+**Doom Slayer:**
+
+"Continue."
+
+**Arthur:**
+
+"Com prazer."
+
+### A primeira aula de manipulação prática de mana
+
+<!-- Arthur caminhou até o quadro e escreveu uma única palavra: MANA. Depois se virou para a turma. -->
+
+**Arthur:**
+
+"Agora que conseguimos resolver a apresentação, vamos começar de verdade."
+
+**Arthur:**
+
+"Esta disciplina não é uma competição para ver quem consegue produzir a maior explosão. Também não é uma aula para descobrir quem consegue lançar o feitiço mais destrutivo."
+
+**Aluno 01:**
+
+"Mas não é justamente isso que define a força de um mago?"
+
+**Arthur:**
+
+"Não. Isso pode definir o poder de saída de um mago, mas não a qualidade do controle dele."
+
+**Aluno 01:**
+
+"Qual é a diferença?"
+
+**Arthur:**
+
+"É simples. Imagine dois magos. O primeiro consegue liberar uma quantidade enorme de mana, mas perde o controle assim que começa a moldar um feitiço. O segundo consegue manipular uma quantidade menor, mas mantém a forma, a direção e a estabilidade do que está criando."
+
+**Arthur:**
+
+"Qual dos dois vcs acham que terá mais facilidade para executar uma técnica complexa?"
+
+**Aluno 02:**
+
+"O segundo?"
+
+**Arthur:**
+
+"Exatamente. A quantidade de mana disponível importa, mas não resolve tudo."
+
+<!-- Arthur levantou a mão direita. Um pequeno ponto de mana apareceu sobre a palma. Em seguida, outro surgiu ao lado, e depois um terceiro. Os três começaram a girar lentamente ao redor de seu dedo. -->
+
+**Arthur:**
+
+"Observem com atenção. Eu não estou tentando produzir uma grande quantidade de energia. Estou mantendo pequenas porções de mana em posições diferentes, controlando a distância e a velocidade de cada uma."
+
+<!-- Os três pontos começaram a se aproximar até formarem uma pequena esfera estável. -->
+
+**Arthur:**
+
+"Manipular mana significa controlar o que vcs estão utilizando. Não adianta conseguir produzir energia se não conseguem manter a forma que desejam."
+
+**Mirelle Daven:**
+
+"Então o objetivo é fazer a mana obedecer ao formato que queremos?"
+
+**Arthur:**
+
+"Isso é parte do objetivo. Mas também precisamos controlar a direção, a densidade e a estabilidade. Uma forma bonita que se desfaz depois de dois segundos não serve para muita coisa."
+
+**Alina Voss:**
+
+"E isso vale tanto para conjuradores quanto para ampliadores?"
+
+**Arthur:**
+
+"Sim. A maneira de aplicar a mana pode mudar, mas o princípio de controle continua importante para os dois."
+
+<!-- Arthur caminhou até uma das plataformas de demonstração. Uma estrutura circular se ergueu do chão, com pequenos anéis suspensos em diferentes alturas. -->
+
+**Arthur:**
+
+"Vamos fazer um exercício simples. Primeiro, vcs vão formar uma pequena esfera de mana. Depois, vão tentar conduzi-la pelos anéis sem tocar nas bordas."
+
+**Aluno 03:**
+
+"Só isso?"
+
+**Arthur:**
+
+"Por enquanto."
+
+**Aluno 03:**
+
+"Parece fácil."
+
+**Arthur:**
+
+"Ótimo. Assim vc vai ter menos desculpas quando falhar."
+
+<!-- Alguns estudantes riram. Arthur apontou para a estrutura. -->
+
+**Arthur:**
+
+"Podem começar."
+
+<!-- Os alunos começaram a concentrar mana nas mãos. Algumas pequenas esferas apareceram rapidamente, enquanto outras demoraram a se formar. Um estudante produziu uma esfera instável que oscilava a cada movimento. Outro conseguiu formar uma estrutura perfeita, mas não conseguiu movê-la sem perder o controle. -->
+
+**Arthur:**
+
+"Calma. Não tentem empurrar tudo de uma vez."
+
+**Aluno 04:**
+
+"Mas, quando tento mover, ela perde a forma!"
+
+**Arthur:**
+
+"Porque vc está tentando movimentar toda a esfera ao mesmo tempo. Primeiro mantenha a forma. Depois conduza a mana aos poucos."
+
+**Aluno 04:**
+
+"Assim?"
+
+**Arthur:**
+
+"Melhor. Agora faça o movimento menor."
+
+<!-- A esfera atravessou o primeiro anel. -->
+
+**Aluno 04:**
+
+"Consegui!"
+
+**Arthur:**
+
+"Conseguiu. Agora repita."
+
+**Aluno 04:**
+
+"De novo?"
+
+**Arthur:**
+
+"Até conseguir fazer isso sem precisar olhar para a própria mão."
+
+<!-- O estudante voltou ao exercício. -->
+
+**Kathyln:**
+
+"Professor, posso tentar?"
+
+**Arthur:**
+
+"Claro."
+
+<!-- Kathyln se levantou. Uma esfera de água surgiu sobre sua mão e começou a girar com precisão. Arthur observou o resultado por alguns segundos. -->
+
+**Arthur:**
+
+"Seu controle é bom. Agora reduza o tamanho da esfera e tente manter a mesma estabilidade."
+
+**Kathyln:**
+
+"Reduzir?"
+
+**Arthur:**
+
+"Quanto menor a estrutura, mais fácil fica perceber pequenas falhas de controle. Não adianta manter uma esfera grande se vc não consegue manipular uma pequena com precisão."
+
+<!-- Kathyln concentrou-se novamente. A esfera diminuiu, mantendo a forma. -->
+
+**Arthur:**
+
+"Muito bem. Agora conduza pelos anéis."
+
+<!-- Ela iniciou o movimento. A esfera atravessou o primeiro, depois o segundo, e finalmente chegou ao último sem tocar nas bordas. -->
+
+**Aluno 05:**
+
+"Ela conseguiu!"
+
+**Arthur:**
+
+"Bom trabalho, Kathyln."
+
+**Kathyln:**
+
+"Obrigada."
+
+**Arthur:**
+
+"Mas não pense que terminou. Quero que repita o exercício utilizando uma quantidade menor de mana."
+
+**Kathyln:**
+
+"Entendido."
+
+<!-- Arthur voltou a observar a turma. Daren também tentava executar o exercício, mas estava concentrando força demais na esfera. -->
+
+**Arthur:**
+
+"Daren."
+
+**Daren Holt:**
+
+"O quê?"
+
+**Arthur:**
+
+"Vc está tentando vencer o exercício na força."
+
+**Daren Holt:**
+
+"Estou fazendo do jeito que sempre fiz."
+
+**Arthur:**
+
+"Então talvez seja hora de aprender outra maneira."
+
+**Daren Holt:**
+
+"Minha mana é suficiente."
+
+**Arthur:**
+
+"Não estou dizendo que não seja. Estou dizendo que vc não está conseguindo controlar o que produz."
+
+<!-- A esfera de Daren oscilou e se desfez. -->
+
+**Arthur:**
+
+"Viu?"
+
+**Daren Holt:**
+
+"Isso foi um erro."
+
+**Arthur:**
+
+"Exatamente. E erros são parte da aprendizagem. O problema é continuar repetindo o mesmo erro e esperar um resultado diferente."
+
+**Daren Holt:**
+
+"Então o que eu faço?"
+
+**Arthur:**
+
+"Comece com menos mana. Não tente impressionar ninguém. Forme uma esfera pequena, estabilize e só depois tente movimentá-la."
+
+<!-- Daren respirou fundo e tentou novamente. A esfera surgiu menor, mas permaneceu estável por mais tempo. -->
+
+**Arthur:**
+
+"Melhor. Agora mova."
+
+<!-- Daren conduziu a esfera lentamente. Ela atravessou o primeiro anel e quase tocou a borda do segundo. -->
+
+**Arthur:**
+
+"Pare. Volte um pouco. Vc está acelerando antes de estabilizar a direção."
+
+**Daren Holt:**
+
+"Assim?"
+
+**Arthur:**
+
+"Isso. Continue."
+
+<!-- A esfera atravessou o segundo anel e chegou ao terceiro. -->
+
+**Daren Holt:**
+
+"...Consegui."
+
+**Arthur:**
+
+"Conseguiu."
+
+<!-- O aluno olhou para Arthur, aparentemente surpreso por não receber uma provocação depois do que havia acontecido anteriormente. -->
+
+**Arthur:**
+
+"Não precisa gostar de mim para aprender. Mas precisa estar disposto a reconhecer quando está fazendo algo errado."
+
+**Daren Holt:**
+
+"...Entendi."
+
+<!-- A aula continuou por mais algum tempo. Arthur circulou entre os estudantes, corrigindo movimentos, explicando técnicas de concentração e demonstrando maneiras diferentes de conduzir a mana. -->
+
+<!-- Alguns alunos descobriram que conseguiam fazer pequenas estruturas com muito mais precisão quando diminuíam a quantidade de energia utilizada. Outros perceberam que o problema não era a força, mas a dificuldade de manter a forma durante o movimento. -->
+
+**Alina Voss:**
+
+"Professor, então podemos dizer que controlar a mana é mais importante do que simplesmente ter uma grande quantidade dela?"
+
+**Arthur:**
+
+"Eu diria que as duas coisas precisam trabalhar juntas. Ter muita mana sem controle pode desperdiçar potencial. Ter controle sem energia suficiente também estabelece limites. O objetivo é desenvolver as duas capacidades."
+
+**Mirelle Daven:**
+
+"Isso significa que vamos ter aulas assim sempre?"
+
+**Arthur:**
+
+"Vamos começar com exercícios básicos e aumentar a dificuldade conforme vcs evoluírem."
+
+**Aluno 02:**
+
+"E quando vamos aprender técnicas de combate?"
+
+**Arthur:**
+
+"Quando conseguirem controlar o que estão fazendo sem colocar os colegas em perigo."
+
+<!-- Alguns alunos olharam discretamente para Daren. -->
+
+**Daren Holt:**
+
+"Não precisa olhar para mim."
+
+**Arthur:**
+
+"Eu não falei seu nome."
+
+**Daren Holt:**
+
+"Mas olhou para mim."
+
+**Arthur:**
+
+"Então parece que vc está prestando atenção."
+
+<!-- Alguns estudantes riram. Até Kathyln deixou escapar um pequeno sorriso. -->
+
+**Arthur:**
+
+"Bom, por hoje é suficiente. Quero que pratiquem o exercício dos anéis e registrem as dificuldades que encontraram. Na próxima aula, vamos trabalhar a estabilidade da mana durante mudanças de direção."
+
+**Arthur:**
+
+"Podem ir."
+
+<!-- Os estudantes começaram a recolher os materiais. Alguns ainda conversavam sobre a aula, enquanto outros tentavam repetir o exercício antes de sair. -->
+
+### Uma visita discreta
+
+<!-- Depois que todos saíram, Arthur permaneceu alguns minutos na sala, organizando os materiais. Sylvie estava deitada sobre a mesa, observando os hologramas desligarem um a um. -->
+
+**Arthur:**
+
+"Jarvis, envie o registro da aula para a diretoria."
+
+**Jarvis:**
+
+"Registro enviado, professor."
+
+**Arthur:**
+
+"Obrigado."
+
+<!-- Arthur saiu da sala e seguiu para seu quarto na Infinity Dreadnought. O caminho passava por corredores de acesso restrito. Poucas pessoas tinham autorização para entrar na área residencial da Baluarte, e os estudantes da academia não podiam circular livremente por ali. -->
+
+<!-- Arthur percebeu passos atrás dele. Não eram passos de soldados e também não pareciam pertencer a alguém que estivesse apenas passando pelo corredor. Ele continuou andando por alguns metros antes de parar. -->
+
+**Arthur:**
+
+"Pode sair. Eu sei que tem alguém me seguindo."
+
+<!-- Houve uma pequena pausa. Kathyln apareceu na curva do corredor. -->
+
+**Kathyln:**
+
+"...Como percebeu?"
+
+**Arthur:**
+
+"Se eu disser que foi por instinto, vc acredita?"
+
+**Kathyln:**
+
+"Não."
+
+**Arthur:**
+
+"Então foi porque vc não estava exatamente tentando esconder seus passos."
+
+**Kathyln:**
+
+"Entendi."
+
+**Arthur:**
+
+"Posso perguntar por que está me seguindo?"
+
+**Kathyln:**
+
+"Queria saber se vc estava bem."
+
+**Arthur:**
+
+"Estou."
+
+**Kathyln:**
+
+"Vc quase caiu antes da aula."
+
+**Arthur:**
+
+"Mas não caí."
+
+**Kathyln:**
+
+"Isso não muda o fato de que quase aconteceu."
+
+**Arthur:**
+
+"É, acho que não."
+
+<!-- Kathyln olhou para a porta do quarto de Arthur, depois para o corredor. -->
+
+**Kathyln:**
+
+"Não deveria estar aqui, certo?"
+
+**Arthur:**
+
+"Não é exatamente uma área aberta aos estudantes. Sua autorização temporária permite que acompanhe as atividades relacionadas ao treinamento, mas não significa que possa circular livremente pelo alojamento."
+
+**Kathyln:**
+
+"Eu sei. Não pretendia entrar sem permissão."
+
+**Arthur:**
+
+"Imaginei. Pode ficar tranquila."
+
+**Kathyln:**
+
+"Como foi a aula?"
+
+**Arthur:**
+
+"Melhor do que eu esperava. Alguns alunos estavam curiosos, outros não gostaram muito da situação, mas conseguimos começar."
+
+**Kathyln:**
+
+"Vc conseguiu controlar a turma."
+
+**Arthur:**
+
+"Com uma pequena ajuda do Slayer."
+
+**Kathyln:**
+
+"Ele não precisou fazer muita coisa."
+
+**Arthur:**
+
+"Isso é verdade. Acho que a presença dele já foi suficiente."
+
+**Kathyln:**
+
+"Os estudantes ficaram assustados."
+
+**Arthur:**
+
+"Talvez precisassem entender que a Baluarte não é parte da academia e que existem regras que precisam respeitar quando estão a bordo."
+
+**Kathyln:**
+
+"Vc não parece gostar muito de assustar as pessoas."
+
+**Arthur:**
+
+"Não gosto de fazer isso sem necessidade. Quero que aprendam, não que tenham medo de entrar na sala."
+
+**Kathyln:**
+
+"Então acho que foi uma boa aula."
+
+**Arthur:**
+
+"Obrigado."
+
+<!-- Kathyln percebeu que Arthur estava apoiando mais peso em uma das pernas. -->
+
+**Kathyln:**
+
+"Vc ainda está sentindo dor?"
+
+**Arthur:**
+
+"Um pouco."
+
+**Kathyln:**
+
+"Então deveria descansar."
+
+**Arthur:**
+
+"Tenho outras coisas para fazer."
+
+**Kathyln:**
+
+"Vc sempre tem outras coisas para fazer."
+
+**Arthur:**
+
+"Isso é uma acusação?"
+
+**Kathyln:**
+
+"É uma observação."
+
+<!-- Arthur soltou uma risada curta. -->
+
+**Arthur:**
+
+"Bom, obrigado por se preocupar. Mas acho que vou conseguir descansar um pouco antes da próxima atividade."
+
+**Kathyln:**
+
+"Espero que sim."
+
+**Arthur:**
+
+"Vc deveria voltar. Não quero que tenha problemas por estar em uma área restrita."
+
+**Kathyln:**
+
+"Tem razão. Até mais, Arthur."
+
+**Arthur:**
+
+"Até mais, Kathyln."
+
+<!-- Ela se despediu e retornou pelo corredor. Arthur esperou até que seus passos desaparecessem antes de entrar no quarto. -->
+
+**Arthur:**
+
+"Tenho que ir à ponte depois da aula para ver o que o Slayer precisa. E agora ainda tenho a aula daquele velho chato do Gideon."
+
+**Sylvie (mentalmente):**
+
+*Papai, vc não gosta muito dele, né?*
+
+**Arthur (mentalmente):**
+
+*Eu gosto do Gideon. Só não gosto das aulas dele.*
+
+**Sylvie (mentalmente):**
+
+*Isso parece a mesma coisa.*
+
+**Arthur (mentalmente):**
+
+*Não é.*
+
+**Sylvie (mentalmente):**
+
+*Parece.*
+
+**Arthur (mentalmente):**
+
+*Vamos mudar de assunto.*
+
+### A aula daquele velho chato
+
+<!-- Mais tarde, Arthur chegou ao laboratório destinado à disciplina de Princípios Básicos de Artefatos. O ambiente possuía bancadas de pedra, prateleiras repletas de cristais e instrumentos de análise. Havia também vários artefatos em diferentes estágios de montagem. -->
+
+<!-- Arthur entrou apoiado na bengala. Alguns alunos começaram a cochichar assim que o reconheceram. -->
+
+**Aluno 01:**
+
+"É ele."
+
+**Aluno 02:**
+
+"O novo professor."
+
+**Aluno 03:**
+
+"Dizem que quase caiu no corredor."
+
+**Aluno 04:**
+
+"Também dizem que a princesa Kathyln estava com ele."
+
+**Aluno 02:**
+
+"Vc não consegue ficar cinco minutos sem falar dela?"
+
+<!-- Arthur ignorou os cochichos e seguiu até seu lugar. Ao lado da bancada estava Emily Watsken, uma garota de cabelo verde preso em um coque desarrumado, óculos grandes e redondos e as mãos manchadas de tinta de runa. -->
+
+**Emily Watsken:**
+
+"Oi, Arthur."
+
+**Arthur:**
+
+"Oi, Emily."
+
+**Emily Watsken:**
+
+"Ouvi dizer que vc já começou a dar aulas."
+
+**Arthur:**
+
+"Comecei."
+
+**Emily Watsken:**
+
+"Como foi?"
+
+**Arthur:**
+
+"Até agora, sobrevivi."
+
+**Emily Watsken:**
+
+"Isso parece promissor."
+
+<!-- Arthur se sentou, colocando a bengala ao lado da bancada. -->
+
+**Emily Watsken:**
+
+"Vc está melhor?"
+
+**Arthur:**
+
+"Estou. Obrigado por perguntar."
+
+<!-- Um pedaço de giz atravessou o laboratório e atingiu a bancada entre os dois. -->
+
+**Gideon:**
+
+"Senhorita Watsken."
+
+<!-- Emily se endireitou imediatamente. -->
+
+**Emily Watsken:**
+
+"Sim, professor?"
+
+**Gideon:**
+
+"Já que parece ter bastante energia para conversar, poderia explicar para a turma os componentes básicos de um artefato de geração de luz?"
+
+**Emily Watsken:**
+
+"Sim, professor. Os componentes principais são o cristal de mana, o material de conversão e a matriz rúnica responsável por regular o fluxo de energia."
+
+**Gideon:**
+
+"E a função da matriz?"
+
+**Emily Watsken:**
+
+"Ela controla a quantidade de mana direcionada para o componente de conversão, evitando que o artefato receba energia em excesso ou perca estabilidade."
+
+**Gideon:**
+
+"Muito bem. Pode se sentar."
+
+<!-- Emily voltou à cadeira e olhou discretamente para Arthur. -->
+
+**Emily Watsken:**
+
+"Ele ainda está de mau humor."
+
+**Arthur:**
+
+"Quando ele não está?"
+
+<!-- Gideon ouviu. -->
+
+**Gideon:**
+
+"Arthur Leywin."
+
+**Arthur:**
+
+"Sim, professor?"
+
+**Gideon:**
+
+"Já que está tão interessado na minha aula, talvez possa nos explicar uma coisa."
+
+**Arthur:**
+
+"Depende da pergunta."
+
+**Gideon:**
+
+"Um artefato simples apresenta uma perda constante de mana durante seu funcionamento. A matriz rúnica parece estar intacta e o cristal ainda possui energia suficiente. O que vc verificaria primeiro?"
+
+**Arthur:**
+
+"Dependeria do tipo de perda."
+
+**Gideon:**
+
+"Explique."
+
+**Arthur:**
+
+"Se a perda for uniforme, eu verificaria a eficiência da matriz de conversão e as conexões entre os componentes. Se houver oscilações, procuraria uma instabilidade no fluxo. Também verificaria se existe algum ponto em que a mana esteja sendo desviada antes de alcançar o componente principal."
+
+**Gideon:**
+
+"Uma resposta razoável. E como faria isso?"
+
+**Arthur:**
+
+"Isolaria o fluxo por etapas e verificaria cada parte separadamente. Assim seria possível identificar onde a energia está sendo perdida."
+
+**Gideon:**
+
+"Não é uma resposta ruim."
+
+**Arthur:**
+
+"Obrigado."
+
+**Gideon:**
+
+"Não terminei. Vc explicou o que faria, mas não como evitaria que o artefato falhasse durante o teste."
+
+**Arthur:**
+
+"Usaria uma quantidade limitada de mana durante a análise, mantendo o fluxo estável."
+
+**Gideon:**
+
+"Melhor."
+
+<!-- Gideon caminhou até uma das bancadas e colocou um pequeno artefato diante da turma. -->
+
+**Gideon:**
+
+"Este dispositivo foi desenvolvido para demonstrar justamente esse problema. Ele possui uma matriz de conversão que deveria manter uma emissão constante de luz. Entretanto, quando recebe mana, começa a oscilar."
+
+<!-- O professor ativou o artefato. A luz acendeu, oscilou e apagou. -->
+
+**Gideon:**
+
+"Quero que observem o comportamento. Não tentem simplesmente aumentar a quantidade de mana. O problema não está necessariamente na energia disponível."
+
+**Arthur:**
+
+"Posso olhar?"
+
+**Gideon:**
+
+"Desde que não quebre."
+
+**Arthur:**
+
+"Vou tentar me controlar."
+
+<!-- Arthur se aproximou da bancada e observou a matriz. Em vez de tocar nos componentes, manteve a mão próxima, analisando o fluxo de mana. -->
+
+**Arthur:**
+
+"A distribuição está irregular."
+
+**Gideon:**
+
+"Continue."
+
+**Arthur:**
+
+"Parece que a matriz está direcionando uma parte do fluxo para uma conexão secundária antes de estabilizar a emissão."
+
+**Gideon:**
+
+"Isso é uma possibilidade."
+
+**Arthur:**
+
+"Se ajustarmos a ordem de distribuição, talvez consigamos estabilizar a saída."
+
+**Gideon:**
+
+"Talvez. Mas não faça isso ainda."
+
+<!-- Gideon desativou o artefato e chamou a atenção da turma. -->
+
+**Gideon:**
+
+"Este é o tipo de problema que quero que aprendam a identificar. Um artefato não deixa de funcionar apenas porque o cristal está vazio. Existem inúmeros pontos de falha que precisam ser analisados."
+
+**Arthur:**
+
+"Então a quantidade de mana não resolve o problema."
+
+**Gideon:**
+
+"Exatamente. Parece que até vc consegue aprender alguma coisa."
+
+**Arthur:**
+
+"Fico feliz em ouvir isso do senhor."
+
+<!-- Alguns alunos riram. Gideon fingiu não perceber. -->
+
+**Gideon:**
+
+"Agora, formem duplas. Cada grupo receberá um pequeno artefato com uma falha diferente. Quero que identifiquem o problema antes de tentar corrigi-lo."
+
+<!-- A aula prosseguiu com os estudantes analisando os dispositivos. Gideon circulava entre as bancadas, fazendo perguntas e corrigindo os erros. Arthur trabalhou junto de Emily, que tinha muito mais familiaridade com as matrizes rúnicas do que ele. -->
+
+**Emily Watsken:**
+
+"Olha, acho que a falha está aqui."
+
+**Arthur:**
+
+"Essa conexão?"
+
+**Emily Watsken:**
+
+"Sim. A matriz está recebendo energia, mas não está distribuindo de maneira uniforme."
+
+**Arthur:**
+
+"Então vc já encontrou o problema."
+
+**Emily Watsken:**
+
+"Talvez. Preciso testar."
+
+**Arthur:**
+
+"Faça isso."
+
+<!-- Emily ajustou cuidadosamente a matriz. Arthur observou o fluxo de mana, pronto para interromper o teste caso o artefato começasse a oscilar novamente. -->
+
+**Emily Watsken:**
+
+"Agora!"
+
+<!-- O pequeno artefato acendeu. Dessa vez, a luz permaneceu estável. -->
+
+**Emily Watsken:**
+
+"Funcionou!"
+
+**Arthur:**
+
+"Bom trabalho."
+
+**Gideon:**
+
+"Finalmente alguém prestou atenção nas instruções."
+
+**Arthur:**
+
+"Ela que fez a correção."
+
+**Gideon:**
+
+"Eu sei, Leywin. Não precisa me explicar."
+
+### O corredor depois da aula
+
+<!-- Quando a aula terminou, os estudantes começaram a deixar o laboratório. Arthur guardou seus materiais e se levantou com cuidado. Gideon estava recolhendo alguns instrumentos quando o chamou. -->
+
+**Gideon:**
+
+"Arthur."
+
+**Arthur:**
+
+"Sim?"
+
+**Gideon:**
+
+"Não se esqueça de que vc também continua sendo aluno. Não quero que comece a faltar às disciplinas porque agora tem uma turma para ensinar."
+
+**Arthur:**
+
+"Eu sei, professor."
+
+**Gideon:**
+
+"E tente não se machucar mais. Eu não quero ter que adaptar todas as minhas aulas para alguém que não consegue ficar em pé."
+
+**Arthur:**
+
+"Vou considerar."
+
+**Gideon:**
+
+"Considere seriamente."
+
+**Arthur:**
+
+"Até amanhã, professor."
+
+**Gideon:**
+
+"Até amanhã, Leywin."
+
+<!-- Arthur saiu para o corredor. Elijah estava esperando perto de uma das janelas. -->
+
+**Elijah:**
+
+"Finalmente! Achei que Gideon fosse te prender no laboratório."
+
+**Arthur:**
+
+"Ele tentou."
+
+**Elijah:**
+
+"E vc sobreviveu?"
+
+**Arthur:**
+
+"Por pouco."
+
+**Elijah:**
+
+"Então como foi o dia de professor?"
+
+**Arthur:**
+
+"Foi melhor do que eu esperava. Os alunos conseguiram fazer os exercícios e ninguém destruiu a sala."
+
+**Elijah:**
+
+"Isso é um bom começo."
+
+**Arthur:**
+
+"Também tive a aula de Gideon."
+
+**Elijah:**
+
+"Ah. Meus pêsames."
+
+**Arthur:**
+
+"Obrigado."
+
+<!-- Os dois começaram a caminhar pelo corredor. Alguns alunos que passavam cumprimentaram Arthur, outros apenas o observaram com curiosidade. -->
+
+**Elijah:**
+
+"Parece que vc já está ficando famoso."
+
+**Arthur:**
+
+"Eu preferia que isso não acontecesse."
+
+**Elijah:**
+
+"Não adianta. Vc derrotou um professor, virou professor e ainda apareceu na frente da turma com a princesa Kathyln."
+
+**Arthur:**
+
+"Eu quase caí no corredor."
+
+**Elijah:**
+
+"É, mas essa parte não é tão interessante para eles."
+
+**Arthur:**
+
+"Ótimo. Exatamente o tipo de coisa que eu precisava."
+
+<!-- Arthur olhou para o comunicador. Havia uma mensagem de Slayer solicitando que comparecesse à ponte assim que terminasse suas atividades. -->
+
+**Arthur:**
+
+"Tenho que ir à ponte depois. Slayer quer conversar comigo."
+
+**Elijah:**
+
+"Então não vai descansar?"
+
+**Arthur:**
+
+"Vou tentar resolver tudo antes."
+
+**Elijah:**
+
+"Vc sabe que isso não é descansar, né?"
+
+**Arthur:**
+
+"Estou começando a perceber."
+
+<!-- Arthur mudou de direção, seguindo para o acesso controlado do alojamento da Baluarte. -->
+
+### Um treinamento reservado
+
+<!-- A sala de treinamento pessoal de Arthur ficava dentro do setor residencial da Baluarte, em uma área de acesso restrito. Poucas pessoas tinham autorização para entrar no alojamento, e Tessia possuía uma permissão temporária para acompanhar seus exercícios de assimilação e treinamento. -->
+
+<!-- Quando Arthur chegou, encontrou Tessia treinando no centro da sala. Algumas folhas flutuavam ao redor dela, acompanhando o movimento de sua mana. A vontade bestial ainda exigia concentração, mas o controle estava melhorando. -->
+
+**Arthur:**
+
+"Está conseguindo manter o fluxo estável?"
+
+**Tessia:**
+
+"Estou tentando. Ainda sinto uma resistência quando tento movimentar a mana em certas direções."
+
+**Arthur:**
+
+"Não tente forçar. Deixe o fluxo se ajustar antes de mudar a direção."
+
+**Tessia:**
+
+"Assim?"
+
+**Arthur:**
+
+"Exatamente. Agora mantenha por alguns segundos."
+
+<!-- Tessia respirou fundo. A mana continuou circulando ao redor de seus braços e as folhas mantiveram sua posição. -->
+
+**Arthur:**
+
+"Muito melhor."
+
+**Tessia:**
+
+"Virion disse que estou progredindo."
+
+**Arthur:**
+
+"Ele tem razão."
+
+**Tessia:**
+
+"Mas ainda tenho muito a aprender."
+
+**Arthur:**
+
+"Isso vale para todos nós."
+
+<!-- Arthur passou o restante do tempo orientando Tessia. Em alguns momentos, demonstrava como controlar a mana; em outros, apenas observava e indicava pequenas correções. Ele tomou cuidado para não exigir demais de seu próprio corpo e também para não forçar a assimilação dela. -->
+
+<!-- Depois de mais uma tentativa, Tessia conseguiu manter o fluxo estável por um período maior. -->
+
+**Arthur:**
+
+"Hoje vamos parar por aqui."
+
+**Tessia:**
+
+"Obrigada!"
+
+<!-- Tessia se afastou alguns passos, pegando uma toalha para limpar o suor do rosto. Arthur começou a guardar alguns dos equipamentos utilizados durante o treinamento. Por alguns instantes, os dois ficaram em silêncio, até que Tessia pareceu tomar coragem para falar. -->
+
+### O que Arthur precisava contar
+
+**Tessia:**
+
+"Então, Art..."
+
+**Arthur:**
+
+"Sim?"
+
+**Tessia:**
+
+"Vc está bravo comigo por causa daquele beijo?"
+
+<!-- Arthur parou o que estava fazendo. A pergunta não chegou a surpreendê-lo completamente, mas ainda assim ele demorou alguns segundos para responder. -->
+
+**Arthur:**
+
+"Não, Tessia. Eu não estou bravo com vc."
+
+**Tessia:**
+
+"Então por que está me evitando?"
+
+**Arthur:**
+
+"..."
+
+**Tessia:**
+
+"Desde aquele dia vc quase não conversa comigo direito. Sempre que tento falar com vc, parece que está procurando uma desculpa para ir embora. Eu pensei que talvez tivesse feito alguma coisa errada, mas não consigo entender o quê."
+
+**Arthur:**
+
+"Vc não fez nada de errado."
+
+**Tessia:**
+
+"Então me explica, por favor. Porque eu realmente não estou entendendo."
+
+<!-- Arthur soltou um suspiro e apoiou uma das mãos sobre a bancada. Ele sabia que aquela conversa aconteceria em algum momento. Na verdade, vinha adiando aquilo desde que Tessia o beijou. O problema era que não se tratava apenas de não saber como responder aos sentimentos dela. Havia uma parte de sua história que nunca havia contado para ninguém daquele mundo. -->
+
+**Arthur:**
+
+"Não é por causa do beijo. Eu só... não sabia como conversar com vc depois daquilo."
+
+**Tessia:**
+
+"Por quê?"
+
+**Arthur:**
+
+"Porque existem algumas coisas sobre mim que vc não sabe. Coisas que nunca contei para ninguém daqui."
+
+**Tessia:**
+
+"Que tipo de coisas?"
+
+<!-- Arthur ficou alguns segundos em silêncio. Olhou para Tessia, tentando encontrar uma maneira de começar. -->
+
+**Arthur:**
+
+"Antes de explicar, preciso perguntar uma coisa. Vc acredita em reencarnação?"
+
+**Tessia:**
+
+"Reencarnação?"
+
+**Arthur:**
+
+"Sim. A ideia de alguém morrer e nascer novamente em outro corpo."
+
+**Tessia:**
+
+"Já ouvi algumas histórias sobre isso. Existem até algumas crenças antigas relacionadas a esse assunto, mas nunca conheci alguém que realmente tivesse passado por isso. Por quê?"
+
+**Arthur:**
+
+"Porque foi exatamente isso que aconteceu comigo."
+
+**Tessia:**
+
+"...Como assim?"
+
+<!-- Tessia olhou para Arthur, esperando que ele explicasse melhor. Ela não sabia se ele estava falando sério ou se havia alguma outra coisa por trás daquela pergunta. -->
+
+**Arthur:**
+
+"Antes de ser Arthur Leywin, eu vivi em outro mundo. Naquela vida, meu nome era Grey."
+
+**Tessia:**
+
+"Grey?"
+
+**Arthur:**
+
+"Sim. Eu não nasci em Dicathen. Na verdade, nem sequer nasci neste mundo. Eu vivi uma vida inteira em outro lugar, muito diferente daqui."
+
+**Tessia:**
+
+"Vc está dizendo que já teve outra vida antes de nascer como Arthur?"
+
+**Arthur:**
+
+"Exatamente."
+
+**Tessia:**
+
+"Mas como isso é possível?"
+
+**Arthur:**
+
+"Eu não sei explicar como aconteceu. Não sei quem ou o que tornou isso possível. Só sei que minha vida naquele mundo chegou ao fim. Eu morri."
+
+<!-- Arthur fez uma pequena pausa antes de continuar. Falar sobre aquilo em voz alta era diferente de simplesmente carregar aquelas lembranças sozinho. -->
+
+**Arthur:**
+
+"Mas minha história não terminou ali. Minha alma e minha consciência vieram para este mundo. Não foi outra pessoa recebendo minhas lembranças, nem alguém copiando minha personalidade. Era eu. O mesmo Grey que havia vivido naquele mundo."
+
+**Tessia:**
+
+"Então... vc morreu e nasceu novamente?"
+
+**Arthur:**
+
+"Sim. Eu renasci como filho de Reynolds e Alice Leywin. Meu corpo nasceu neste mundo, mas a consciência que passou a habitá-lo era a mesma que havia vivido como Grey."
+
+**Tessia:**
+
+"Espera um pouco... isso significa que vc já sabia de tudo desde que nasceu?"
+
+**Arthur:**
+
+"Não exatamente. Meu corpo era o de um bebê. Eu não tinha como compreender ou expressar tudo aquilo da mesma maneira que faria depois."
+
+**Tessia:**
+
+"Então quando vc começou a lembrar?"
+
+**Arthur:**
+
+"Quando completei cinco anos, eu despertei. E, naquele momento, todas as minhas lembranças estavam lá."
+
+**Tessia:**
+
+"Todas?"
+
+**Arthur:**
+
+"Todas. Não foi como se eu tivesse começado a lembrar de algumas coisas e depois recuperado outras com o passar do tempo. Quando despertei aos cinco anos, eu já sabia quem tinha sido, onde havia vivido, o que havia feito e tudo o que tinha acontecido naquela vida."
+
+**Tessia:**
+
+"Então, com apenas cinco anos, vc já se lembrava de ter vivido como outra pessoa?"
+
+**Arthur:**
+
+"Sim. Imagine ser uma criança de cinco anos e compreender que já viveu uma vida inteira antes daquela. Saber que teve outro nome, outra família, outro mundo e que tudo aquilo realmente aconteceu. Não era um sonho ou uma história que alguém tinha me contado. Eram minhas próprias lembranças."
+
+**Tessia:**
+
+"Isso deve ter sido muito estranho..."
+
+**Arthur:**
+
+"Foi. Eu precisava entender onde estava, quem eram aquelas pessoas ao meu redor e o que havia acontecido comigo. Também precisava aprender a viver naquele corpo. Afinal, eu tinha as lembranças e experiências de Grey, mas agora era uma criança chamada Arthur Leywin."
+
+**Tessia:**
+
+"Mas vc continuava sendo Grey?"
+
+**Arthur:**
+
+"Eu era Grey. E também era Arthur. Não existia um segundo Grey vivendo em algum lugar daquele mundo. Aquele homem morreu. A mesma consciência que viveu como ele renasceu aqui."
+
+**Tessia:**
+
+"Então vc não é uma cópia?"
+
+**Arthur:**
+
+"Não. Não sou uma cópia de Grey, Tessia. Sou a mesma pessoa que viveu aquela vida, mas que teve a oportunidade de começar outra."
+
+<!-- Tessia desviou o olhar por um instante. Ela parecia estar tentando organizar todas aquelas informações. -->
+
+**Tessia:**
+
+"Vc disse que seu nome era Grey. Quem exatamente vc era naquele mundo?"
+
+**Arthur:**
+
+"Eu fui rei."
+
+**Tessia:**
+
+"Rei?!"
+
+**Arthur:**
+
+"Sim. Meu título era Rei Grey. Eu cheguei ao topo daquele mundo, possuía poder, riqueza e autoridade. As pessoas me conheciam pelo nome e pelo título."
+
+**Tessia:**
+
+"Então vc era um rei de verdade? Não era apenas algum tipo de apelido?"
+
+**Arthur:**
+
+"Era um título de verdade. Eu governava um país e tinha responsabilidades que não eram muito diferentes das que vc imagina quando pensa em um monarca."
+
+**Tessia:**
+
+"Isso é... muito difícil de acreditar."
+
+**Arthur:**
+
+"Eu sei. Por isso nunca soube como contar."
+
+**Tessia:**
+
+"Mas por que nunca contou para sua família? Para Alice e Reynolds?"
+
+**Arthur:**
+
+"Porque não sabia como eles reagiriam. Eles me amaram desde o primeiro dia. Foram meus pais nesta vida, cuidaram de mim e me deram coisas que Grey nunca teve."
+
+**Tessia:**
+
+"Como assim?"
+
+**Arthur:**
+
+"Naquela vida, eu tinha poder e era respeitado por muitas pessoas. Mas isso não significava que eu tivesse uma família como a que tenho agora. Não tinha alguém esperando por mim em casa, nem pessoas que me amassem simplesmente por eu ser quem sou."
+
+<!-- Arthur olhou para as próprias mãos por alguns instantes. -->
+
+**Arthur:**
+
+"Reynolds e Alice me deram uma família. Ellie me deu uma irmã para proteger. E existem outras pessoas que conheci nesta vida que se tornaram importantes para mim. Eu não trocaria isso por tudo o que tinha como Grey."
+
+**Tessia:**
+
+"Então vc gosta mais desta vida?"
+
+**Arthur:**
+
+"Não acho que precise comparar as duas. Aquela vida aconteceu e faz parte de mim. Mas esta também é real. Eu cresci aqui, conheci pessoas aqui e construí relações que não existiriam se eu ainda estivesse naquele mundo."
+
+**Tessia:**
+
+"Então vc não deixou de ser Grey?"
+
+**Arthur:**
+
+"Não. Mas também não deixei de ser Arthur. Uma vida não apaga a outra. Eu não quero esquecer quem fui, mas também não quero viver preso ao passado."
+
+<!-- Tessia ficou em silêncio por alguns segundos. Havia muitas perguntas que queria fazer, mas uma delas parecia incomodá-la mais do que as outras. -->
+
+**Tessia:**
+
+"Art... isso significa que vc já era adulto quando tinha cinco anos?"
+
+**Arthur:**
+
+"Eu carregava as lembranças e experiências de alguém que já havia vivido como adulto. Mas meu corpo continuava sendo o de uma criança. Precisei aprender a crescer novamente, mesmo já tendo passado por muita coisa antes."
+
+**Tessia:**
+
+"Então, quando vc brincava com a gente, quando treinava ou quando fazia aquelas coisas que pareciam muito além da sua idade..."
+
+**Arthur:**
+
+"Parte disso vinha da experiência que eu carregava. Mas não pense que eu sabia tudo ou que conseguia fazer qualquer coisa. Eu também tive que aprender muita coisa neste mundo. Minhas experiências anteriores não me deram todas as respostas."
+
+**Tessia:**
+
+"Agora algumas coisas fazem mais sentido..."
+
+**Arthur:**
+
+"Como o quê?"
+
+**Tessia:**
+
+"Às vezes vc fala como alguém muito mais velho. Outras vezes, parece que não sabe lidar nem com as situações mais simples."
+
+**Arthur:**
+
+"Essa segunda parte provavelmente é apenas minha personalidade."
+
+<!-- Tessia soltou uma pequena risada, mas logo voltou a olhar para Arthur. A curiosidade ainda estava ali, misturada com o espanto. -->
+
+**Tessia:**
+
+"Vc sente falta daquele mundo?"
+
+**Arthur:**
+
+"De algumas coisas, sim. Existem lembranças que ainda guardo comigo. Pessoas que conheci, lugares onde estive e momentos que fizeram parte daquela vida. Não posso fingir que nada daquilo teve importância."
+
+**Tessia:**
+
+"Então gostaria de voltar?"
+
+**Arthur:**
+
+"Não."
+
+**Tessia:**
+
+"Nem mesmo para rever as pessoas que conheceu?"
+
+**Arthur:**
+
+"Seria bom poder encontrar algumas delas novamente. Mas voltar significaria abandonar tudo o que construí aqui. E não quero fazer isso."
+
+**Tessia:**
+
+"Por causa da sua família?"
+
+**Arthur:**
+
+"Por causa da minha família, dos meus amigos e de todas as pessoas que passaram a fazer parte da minha vida. Não quero perder nada disso."
+
+**Tessia:**
+
+"E nós também fazemos parte dessas pessoas?"
+
+**Arthur:**
+
+"Claro que sim, Tessia."
+
+<!-- Arthur respondeu sem hesitar. Tessia abaixou um pouco a cabeça, parecendo mais tranquila com aquela resposta. -->
+
+**Tessia:**
+
+"Então... foi por isso que vc começou a me evitar?"
+
+**Arthur:**
+
+"Em parte."
+
+**Tessia:**
+
+"Como assim?"
+
+**Arthur:**
+
+"Depois daquele beijo, comecei a pensar em como deveria agir com vc. Eu não queria fingir que nada tinha acontecido, mas também não sabia como responder. E, ao mesmo tempo, percebi que estava escondendo uma parte muito importante da minha história."
+
+**Tessia:**
+
+"Vc achou que eu não conseguiria aceitar?"
+
+**Arthur:**
+
+"Eu não sabia como vc reagiria. Talvez ficasse assustada, talvez começasse a me enxergar de maneira diferente. Talvez pensasse que tudo o que conhecia sobre mim era mentira."
+
+**Tessia:**
+
+"Mas vc não mentiu sobre tudo, Art."
+
+**Arthur:**
+
+"Eu sei. Mas omitir uma coisa tão importante também não é exatamente ser sincero."
+
+**Tessia:**
+
+"Vc poderia ter confiado em mim."
+
+**Arthur:**
+
+"Eu deveria ter feito isso."
+
+**Tessia:**
+
+"Então por que não fez?"
+
+**Arthur:**
+
+"Porque fiquei com medo. Não de vc, mas de perder a maneira como as pessoas me enxergam. Passei tanto tempo tentando viver esta vida sem deixar que o passado controlasse tudo que, em algum momento, comecei a tratar essa parte de mim como algo que precisava ficar escondido."
+
+**Tessia:**
+
+"Mas ela faz parte de vc."
+
+**Arthur:**
+
+"Sim. E vc tinha o direito de saber, principalmente depois de tudo o que aconteceu entre nós."
+
+<!-- Tessia cruzou os braços, ainda pensativa. -->
+
+**Tessia:**
+
+"Tem outra coisa que eu quero perguntar."
+
+**Arthur:**
+
+"Pode perguntar."
+
+**Tessia:**
+
+"Quando vc diz que viveu uma vida inteira antes desta... isso significa que tem muito mais experiência do que eu?"
+
+**Arthur:**
+
+"Tenho experiências que vc ainda não teve. Mas isso não significa que eu saiba o que é melhor para vc ou que possa decidir seus sentimentos por vc."
+
+**Tessia:**
+
+"Então vc não acha que sou uma criança que não entende o que está fazendo?"
+
+**Arthur:**
+
+"Não. Seus sentimentos são seus, Tessia. Eu não vou tratá-los como se não fossem importantes só porque minha história é diferente."
+
+**Tessia:**
+
+"Então por que parece tão difícil conversar comigo sobre aquilo?"
+
+**Arthur:**
+
+"Porque eu também estou tentando entender meus próprios sentimentos. Não quero usar o que vivi como Grey para fingir que tenho todas as respostas. E não quero responder ao que aconteceu entre nós apenas para evitar uma conversa difícil."
+
+**Tessia:**
+
+"Vc está dizendo que não sabe o que sente por mim?"
+
+<!-- Arthur desviou o olhar por um instante. Não queria mentir para Tessia, mas também não queria dar uma resposta precipitada. -->
+
+**Arthur:**
+
+"Estou dizendo que preciso pensar com honestidade sobre isso. O beijo não me deixou bravo, e vc não fez nada de errado. Mas existem coisas que preciso entender antes de conseguir conversar sobre isso da maneira que vc merece."
+
+**Tessia:**
+
+"Eu só queria que vc tivesse me contado em vez de se afastar."
+
+**Arthur:**
+
+"Vc tem razão. Eu errei nisso."
+
+**Tessia:**
+
+"Errou mesmo."
+
+**Arthur:**
+
+"Desculpa."
+
+<!-- Arthur falou sem tentar justificar o próprio comportamento. Tessia percebeu que, desta vez, ele não estava tentando mudar de assunto ou fazer uma brincadeira para escapar da conversa. -->
+
+**Tessia:**
+
+"Eu ainda não sei muito bem o que pensar. É estranho descobrir que alguém que conheço desde criança já viveu outra vida, foi um rei e morreu antes de nascer aqui."
+
+**Arthur:**
+
+"Imagino que seja muita coisa para processar."
+
+**Tessia:**
+
+"É. E provavelmente vou ter mais perguntas depois."
+
+**Arthur:**
+
+"Pode perguntar. Não precisa entender tudo agora."
+
+**Tessia:**
+
+"Vc promete que não vai voltar a me evitar?"
+
+**Arthur:**
+
+"Prometo que não vou fugir de uma conversa com vc novamente."
+
+**Tessia:**
+
+"Mesmo quando for uma conversa difícil?"
+
+**Arthur:**
+
+"Principalmente quando for uma conversa difícil."
+
+<!-- Tessia ficou em silêncio por alguns instantes. Depois, sua expressão começou a ficar um pouco mais tranquila. -->
+
+**Tessia:**
+
+"Obrigada por confiar em mim, Art."
+
+**Arthur:**
+
+"Eu é que deveria agradecer por vc ter me escutado."
+
+**Tessia:**
+
+"Mas ainda vou querer saber mais sobre esse tal de Rei Grey."
+
+**Arthur:**
+
+"Eu já estava esperando por isso."
+
+**Tessia:**
+
+"Quero saber como era seu mundo, como vc se tornou rei e como era sua vida por lá."
+
+**Arthur:**
+
+"Não sei se todas essas histórias são interessantes."
+
+**Tessia:**
+
+"Isso eu decido."
+
+**Arthur:**
+
+"Justo."
+
+**Tessia:**
+
+"E outra coisa..."
+
+**Arthur:**
+
+"Mais uma?"
+
+**Tessia:**
+
+"Sim. Vc ainda não me respondeu completamente sobre aquele beijo."
+
+**Arthur:**
+
+"...Eu sabia que essa conversa não terminaria tão facilmente."
+
+**Tessia:**
+
+"Não vai mesmo. Mas não precisa responder agora. Só não quero que fique fingindo que nada aconteceu."
+
+**Arthur:**
+
+"Não vou fazer isso."
+
+**Tessia:**
+
+"Ótimo."
+
+<!-- Tessia deu um pequeno sorriso e começou a caminhar em direção à saída da sala de treinamento. Arthur a acompanhou, ainda pensando em tudo o que havia acabado de contar. -->
+
+<!-- Pela primeira vez, ele havia explicado a alguém daquele mundo quem realmente era e o que havia acontecido antes de se tornar Arthur Leywin. Não tinha contado todos os detalhes de sua antiga vida, mas havia revelado a parte mais importante: Grey não era apenas alguém de quem Arthur se lembrava. Grey era a vida que ele próprio havia vivido. -->
+
+<!-- Tessia ainda tinha muitas dúvidas. Ela provavelmente precisaria de tempo para compreender tudo aquilo, mas pelo menos agora sabia por que Arthur vinha se afastando. E, principalmente, sabia que ele não estava bravo com ela. -->
+
+<!-- Pelo vínculo mental, Sylvie falou com Arthur. -->
+
+**Sylvie (mentalmente):**
+
+*Papai... vc contou.*
+
+**Arthur (mentalmente):**
+
+*Contei, Sylv.*
+
+**Sylvie (mentalmente):**
+
+*Está tudo bem?*
+
+**Arthur (mentalmente):**
+
+*Não sei ainda. Mas acho que foi a coisa certa a fazer.*
+
+**Sylvie (mentalmente):**
+
+*A tia Tessia parece estar melhor.*
+
+**Arthur (mentalmente):**
+
+*Ela ainda tem muitas perguntas.*
+
+**Sylvie (mentalmente):**
+
+*Vc vai responder?*
+
+**Arthur (mentalmente):**
+
+*Vou. Não quero esconder isso dela novamente.*
+
+<!-- Sylvie se acomodou no ombro de Arthur. -->
+
+**Tessia:**
+
+"Art?"
+
+**Arthur:**
+
+"Oi?"
+
+**Tessia:**
+
+"Da próxima vez que alguma coisa estiver te incomodando, conversa comigo. Não precisa carregar tudo sozinho."
+
+**Arthur:**
+
+"Vou tentar."
+
+**Tessia:**
+
+"Não foi uma pergunta."
+
+**Arthur:**
+
+"Percebi."
+
+<!-- Os dois continuaram caminhando juntos. A conversa não tinha resolvido tudo, mas havia colocado fim ao silêncio que os separava desde aquele beijo. E, para Arthur, isso já era um começo. -->
+
+<!-- essa parte foi desenvolvida em colaboração com o ChatGPT; a decisão final e a aprovação da direção narrativa pertencem ao autor. -->
+
+<!-- fim do capítulo 26 -->
+
+## capítulo 27 — a festa histórica do nível Baluarte
+
+### no dia seguinte — uma decisão muito questionável
+
+O dia havia começado normalmente na Academia de Xyrus.
+
+Ou, pelo menos, tão normalmente quanto era possível quando uma organização multiversal inteira ocupava uma instalação secreta sob o alojamento dos estudantes, com guerreiros de incontáveis mundos, tecnologias que desafiavam a compreensão dos maiores pesquisadores de Dicathen e uma frota inteira estacionada a bordo da Infinity Dreadnought.
+
+Arthur Leywin estava sentado na beirada da cama, terminando de ajustar as botas. Sylvie permanecia próxima à janela, observando o movimento do lado de fora.
+
+A manhã estava tranquila.
+
+Tranquila demais.
+
+A porta abriu-se sem qualquer cerimônia.
+
+**Ghost:**
+
+"Bora, Arthur. Vamos descer lá para baixo. Tá tendo festa, não tá sabendo, não?"
+
+Arthur ergueu os olhos.
+
+**Arthur:**
+
+"Já? Bora, então, Ghost."
+
+**Elijah:**
+
+"Arthur, mas a gente não tem aula?"
+
+Arthur parou de amarrar a bota.
+
+Olhou para Elijah.
+
+Depois olhou para Ghost.
+
+Um sorriso apareceu lentamente no rosto dele.
+
+**Arthur:**
+
+"Tive uma ideia."
+
+**Elijah:**
+
+"Quando você começa uma frase dessas, normalmente alguém acaba tendo um problema."
+
+Arthur ergueu a mão e deixou a mana circular pelos dedos. Uma pequena quantidade de energia percorreu o chão, formando uma estrutura de madeira que começou a crescer diante deles.
+
+Em poucos segundos, uma figura humana estava de pé no quarto.
+
+Era Arthur.
+
+Mesmo rosto, mesmo cabelo, mesma altura, mesma expressão e até a mesma maneira de ficar com os braços cruzados.
+
+O clone virou a cabeça.
+
+**Clone de Arthur:**
+
+"Bom dia."
+
+Elijah olhou para a cópia.
+
+Depois olhou para o original.
+
+Depois voltou a olhar para a cópia.
+
+**Elijah:**
+
+"Isso é ridículo."
+
+**Arthur:**
+
+"Obrigado."
+
+**Elijah:**
+
+"Não foi um elogio."
+
+**Arthur:**
+
+"Pronto. Quero ver o professor perceber a diferença."
+
+O clone ajeitou o uniforme e pegou os materiais que Arthur deveria levar para a aula.
+
+**Clone de Arthur:**
+
+"Vou presumir que também devo fingir interesse na explicação."
+
+**Arthur:**
+
+"Exatamente. E tenta não fazer nenhuma pergunta que eu faria."
+
+**Clone de Arthur:**
+
+"Isso elimina aproximadamente metade das perguntas."
+
+**Arthur:**
+
+"Tá vendo? Já está aprendendo."
+
+Elijah passou a mão pelo rosto.
+
+**Elijah:**
+
+"Só não deixa a Tessia saber disso."
+
+Arthur abriu um sorriso despreocupado.
+
+**Arthur:**
+
+"Fica tranquilo. Ela nem vai notar."
+
+Sylvie virou a cabeça lentamente na direção dele.
+
+**Sylvie (mentalmente):**
+
+*Você realmente acredita nisso?*
+
+Arthur olhou para ela.
+
+**Arthur (mentalmente):**
+
+*Confiança é a base de qualquer plano.*
+
+**Sylvie (mentalmente):**
+
+*E a sua capacidade de criar problemas é a base de qualquer desastre.*
+
+Arthur ignorou o comentário.
+
+O clone saiu acompanhado de Elijah, seguindo na direção das salas de aula.
+
+O verdadeiro Arthur esperou até os dois desaparecerem pelo corredor. Depois pegou uma jaqueta, colocou-a sobre os ombros e olhou para Ghost.
+
+**Arthur:**
+
+"Então, soldado, onde está a festa?"
+
+Ghost apontou para o elevador.
+
+**Ghost:**
+
+"Depois de você."
+
+**Arthur:**
+
+"Agora você está falando minha língua."
+
+Sylvie saltou para o ombro dele.
+
+Os dois seguiram Ghost.
+
+Naquele momento, Arthur ainda acreditava que seria apenas uma manhã de diversão.
+
+Ele estava muito enganado.
+
+### o nível A — a recepção
+
+O elevador desceu.
+
+Enquanto os números diminuíam, a música começou a ficar perceptível. Primeiro era apenas um ruído distante. Depois se transformou em uma batida grave que fazia as estruturas do elevador vibrarem discretamente.
+
+Arthur ergueu uma sobrancelha.
+
+**Arthur:**
+
+"Caralho. Já começaram sem mim."
+
+**Ghost:**
+
+"Você ainda nem viu nada."
 
 As portas se abriram.
 
-### O corredor da Baluarte
+O nível A da Baluarte estava completamente diferente do habitual.
 
-O corredor era exatamente o que Slayer tinha prometido.
+A enorme sala de treinamento havia sido reorganizada. Parte do espaço estava ocupada por mesas, sofás, equipamentos de som e estruturas de iluminação. A área de combate permanecia disponível, mas agora havia uma pista improvisada no centro, uma enorme mesa de sinuca, várias mesas de jogos e uma área destinada à comida.
 
-Um túnel largo e alto, com paredes de metal escuro reforçado por vigas gravadas com runas Argent. Faixas de luz azul corriam pelo chão e pelo teto, apontando sempre para a frente. A cada vinte metros, havia uma comporta blindada aberta, e em cada uma delas dois soldados montavam guarda.
+O lugar parecia uma mistura de festival, salão de festas e quartel-general depois de uma semana inteira sem qualquer supervisão.
 
-Equipe Bravo. Equipe Echo. Equipe Hotel.
+E, considerando quem estava presente, essa descrição era provavelmente correta.
 
-Todos se viraram para Arthur quando ele passou. Todos fizeram uma saudação.
+Todas as equipes da Baluarte estavam ali.
 
-Arthur respondeu cada uma.
+ALFA, BRAVO, CHARLIE, DELTA, ECHO, FOXTROTT, GOLF, HOTEL, INDIA, JULIETT, KILO, MIKE, NOVEMBER, OSCAR, PAPA, QUEBEC, ROMEO e SIERRA.
 
-Na terceira comporta, o soldado da equipe Hotel, um homem enorme com uma cicatriz atravessando o rosto, sorriu por baixo do capacete aberto.
+Não havia uma equipe inteira de prontidão em outro lugar enquanto o restante se divertia. Os integrantes tinham se reunido, e os membros dos Autobots e das unidades BT também estavam presentes.
 
-— Bem-vindo ao seu corredor, senhor.
+Optimus Prime conversava com alguns integrantes das equipes enquanto Bumblebee alternava entre suas formas, acompanhando o ritmo da música. BT-7274 estava em uma das extremidades do salão, com Jack Cooper próximo à sua plataforma, observando tudo.
 
-— Meu corredor?
+Os grandes veículos de transporte e os demais recursos que não precisavam estar naquele ambiente permaneciam na Infinity Dreadnought. Ninguém tinha a intenção de transformar a festa em uma operação de deslocamento de frota.
 
-— O comandante deixou claro. Ele foi construído por sua causa. Então é seu.
+Arthur parou na entrada.
 
-Arthur olhou para Slayer, que não comentou nada e continuou andando.
+**Arthur:**
 
-O corredor tinha quase trezentos metros. Ao longo dele, Arthur viu portas laterais marcadas com símbolos: um raio, uma cruz, uma espada, uma engrenagem. Viu painéis com mapas da academia que mostravam, em tempo real, pontos de luz se movendo pelo campus, cada um representando um aluno ou professor.
+"Porra..."
 
-— Vocês estão vigiando a academia inteira?
+Ghost olhou para ele.
 
-— Estamos vigiando o perímetro e os pontos de acesso — respondeu uma voz no fim do corredor. — Ninguém aqui está espiando o banho de ninguém, se é isso que você está pensando.
+**Ghost:**
 
-Arthur olhou para a frente.
+"Gostou?"
 
-Encostada numa das comportas, com uma jaqueta de couro, implantes metálicos brilhando nas têmporas e um sorriso de canto, estava V.
+**Arthur:**
 
-— Vocês tinham que ver a cara de cada um quando eu instalei o sistema de monitoramento — disse ela. — A Golf queria pôr câmeras dentro das salas de aula. Eu disse que não. Privacidade é privacidade, até para adolescente mago.
+"Isso aqui está muito melhor do que eu esperava."
 
-— Obrigado, V.
+Uma voz surgiu atrás deles.
 
-— Não agradece. Ainda vou te cobrar uma bebida quando você tiver idade.
+**Dante:**
 
-— Isso vai demorar.
-
-— Eu sou paciente. — Ela apontou com o queixo para o fim do corredor. — Vai lá. Eles estão esperando.
-
-No fim do corredor, havia uma última comporta, maior do que todas as outras, com um símbolo gravado no centro: o escudo da Baluarte, cercado por uma coroa de runas.
-
-A comporta se abriu.
-
-E Arthur entrou no Nível Baluarte.
-
-### Nível Baluarte
-
-O primeiro salão era tão grande que a academia inteira caberia nele.
-
-Arthur parou na entrada e simplesmente olhou.
-
-O teto ficava a dezenas de metros de altura, sustentado por colunas colossais de metal negro. Do alto delas pendiam cristais de iluminação Argent, que projetavam uma claridade constante, tão parecida com a luz do dia que era fácil esquecer que estavam a quase cem metros abaixo do chão.
-
-O salão tinha vários níveis, conectados por escadas, rampas e elevadores abertos. Em cada nível, havia movimento: soldados passando com caixas de munição, engenheiros ajustando painéis, operadores sentados diante de telas, drones carregando ferramentas de um lado para o outro.
-
-Bem no centro, havia uma plataforma elevada, circular, cercada por estações de trabalho em formato de anel.
-
-— O centro de operações — explicou Slayer. — De lá, qualquer equipe da Baluarte pode coordenar uma resposta dentro da academia ou da cidade de Xyrus. Ele está ligado à ponte de comando da Dreadnought e ao posto avançado da cidade. Se a academia for atacada, a primeira ordem sai daqui.
-
-Arthur subiu a rampa até a plataforma. As estações estavam ocupadas por operadores de várias equipes, e todos se levantaram quando ele chegou. Ele fez um gesto para que continuassem sentados, e eles obedeceram, mas não antes de lançar olhares curiosos para o garoto de doze anos com uma raposinha branca no ombro e o emblema de alto escalão no peito.
-
-Uma das telas mostrava a academia vista de cima. Outra mostrava a cidade flutuante inteira. Outra, a lista das equipes e do efetivo presente.
-
-Arthur leu os nomes.
-
-Equipes de Alfa a Sierra. Autobots. BTs.
-
-Todas as equipes da Baluarte, sempre juntas.
-
-E, numa linha separada, uma observação: "Veículos de transporte: Infinity Dreadnought — acesso pelo portal do nível 4."
-
-— Vamos — disse Slayer. — Tem mais.
-
-Tinha muito mais.
-
-No segundo nível, ficava o arsenal.
-
-Era uma galeria comprida, dividida em setores, cada um com suas prateleiras e seus suportes. Arthur caminhou devagar por ela, tentando não deixar o queixo cair.
-
-Fuzis de dezenas de mundos diferentes. Lâminas encantadas. Escudos de energia dobrados como guarda-chuvas. Granadas em caixas etiquetadas com cores e avisos em quatro idiomas. Armaduras penduradas em suportes, das mais leves até exoesqueletos completos. Um setor inteiro só para as armas do Slayer, com a Super Shotgun, a BFG e outras que Arthur nem conseguia reconhecer, todas guardadas atrás de vidro reforçado como peças de museu.
-
-E, no fim da galeria, um setor menor, com uma placa diferente.
-
-"Equipamento pessoal — Arthur Leywin."
-
-Arthur se aproximou.
-
-Havia uma armadura leve, preta com detalhes em verde, feita de placas finas e flexíveis, ajustada exatamente para o tamanho dele. Havia um cinto com bolsos de munição para as pistolas que ele já usava. Havia um comunicador de pulso, mais moderno que o que carregava agora. E havia um suporte vazio, de formato alongado, claramente feito para uma espada.
-
-— O suporte é para a Dawn's Ballad — explicou Slayer. — Quando você quiser guardar ela aqui, ela vai estar mais protegida do que em qualquer cofre deste continente.
-
-Arthur passou a mão pela armadura.
-
-— Vocês pensaram em tudo.
-
-— A equipe Kilo pensou na armadura. O Shirou ajudou com os encantamentos de reforço. A Rin colocou três joias de proteção dentro das placas do peito.
-
-— A Rin fez isso?
-
-— Ela disse que, se você morresse usando uma armadura que ela ajudou a fazer, ela ia ficar com a reputação manchada.
-
-Arthur riu.
-
-— É a cara dela.
-
-No terceiro nível, ficavam a enfermaria e os alojamentos.
-
-A enfermaria era uma versão menor da que existia na Dreadnought, com leitos, cápsulas de regeneração e uma sala de cirurgia que fazia o melhor hospital de Dicathen parecer uma barraca de feira. Ratchet estava lá, dessa vez no corpo verdadeiro, num espaço de pé-direito altíssimo construído especialmente para ele, recalibrando um equipamento com uma ferramenta que soltava faíscas.
-
-— Ah. O paciente. — Ratchet não parou o trabalho. — Já está andando por aí. Ótimo. Se cair de alguma escada, pelo menos agora a enfermaria fica a trinta segundos de distância.
-
-— Também senti sua falta, Ratchet.
-
-— Hunf.
-
-Os alojamentos ocupavam uma ala inteira, com dormitórios para a força de resposta rápida, refeitório, sala de descanso e até uma pequena área com uma mesa de sinuca, um fliperama antigo e uma máquina de café que alguém tinha decorado com adesivos.
-
-A Força Tarefa 141 estava lá.
-
-Soap MacTavish jogava sinuca contra Gaz. Ghost estava sentado num canto, com a máscara de caveira, limpando uma faca. Price tinha descido pelo portal e agora estava de pé ao lado da máquina de café, servindo-se de uma xícara com a calma de um homem em casa.
-
-— A força de resposta rápida fica aqui o tempo todo — explicou Price. — Revezamos as equipes por semana. Essa semana é a 141. Semana que vem, a Delta. Depois, a Foxtrot. Tudo coordenado para que nunca falte gente.
-
-Soap acertou uma bola e se virou para Arthur, apontando o taco para ele.
-
-— Então você é o garoto que pulou na frente do feitiço.
-
-— Sou.
-
-— Corajoso. Burro, mas corajoso.
-
-— Já me disseram isso.
-
-— Gostei dele, Price.
-
-— Todo mundo gosta dele — respondeu Price, bebendo o café. — Esse é o problema.
-
-Ghost levantou os olhos da faca.
-
-— Se alguém tocar nesse garoto de novo, a gente sobe.
-
-Não foi uma frase dita com emoção. Foi dita como um relatório. Mas Arthur sentiu o peso dela do mesmo jeito.
-
-— Obrigado, Ghost.
-
-Ghost voltou a limpar a faca.
-
-Ao lado dos alojamentos, havia um hangar.
-
-Não um hangar como o da Dreadnought, que guardava Jaegers e naves. Um hangar menor, ainda assim gigantesco, onde BT-7274 estava ajoelhado ao lado de Jack Cooper, e onde dois Autobots faziam a manutenção um do outro numa conversa cheia de chiados metálicos.
-
-BT ergueu a cabeça quando Arthur entrou.
-
-— Arthur Leywin. Protocolo um: ligar-se ao piloto. Protocolo dois: cumprir a missão. Protocolo três: proteger o piloto. — Ele fez uma pequena pausa. — Embora você não seja meu piloto, adicionei um protocolo quatro aos meus registros.
-
-— Qual é?
-
-— Proteger o Arthur.
-
-Jack Cooper riu e deu um tapa amigável na perna metálica do titã.
-
-— Ele passou a noite inteira pensando em como dizer isso.
-
-— Não é verdade. Calculei a frase em 0,03 segundos.
-
-— E depois passou a noite inteira ensaiando.
-
-BT ficou em silêncio por um instante.
-
-— Isso é confidencial, piloto.
-
-### O portal
-
-O quarto nível não era um salão.
-
-Era uma única câmara circular, de paredes lisas e escuras, sem nenhum equipamento além de um arco no centro. Mas não era um arco como o da Porta de Teletransporte do depósito. Era maior, muito maior, com quase quinze metros de altura, feito de um metal que parecia absorver a luz ao redor, gravado com runas que se moviam devagar por sua superfície, como peixes num aquário.
-
-Quando eles entraram, o arco estava apagado.
-
-— Esse é o portal de acesso direto à Infinity Dreadnought — disse Slayer. — A porta do depósito serve para entrar e sair sem levantar suspeitas. Essa aqui serve para mover tropas e veículos. Se for necessário, podemos trazer um batalhão inteiro da nave para a academia em menos de um minuto.
-
-— Um batalhão?
-
-— Ou veículos da Garagem da 141. Ou um Jaeger, se ele se abaixar bastante.
-
-— Vocês estão preparados para uma guerra aqui embaixo.
-
-— Estamos preparados para que não precise haver uma guerra aqui em cima.
-
-Arthur olhou para o arco apagado.
-
-— Posso ver ele funcionando?
-
-Slayer fez um gesto para o operador que estava na pequena cabine de controle embutida na parede. O operador digitou alguma coisa.
-
-O arco despertou.
-
-Primeiro, as runas pararam de se mover. Depois, começaram a brilhar, uma por uma, num tom de verde que foi ficando cada vez mais intenso. O ar dentro da câmara começou a vibrar. Arthur sentiu a mana ao redor se agitar, puxada na direção do arco como água descendo por um ralo.
-
-E então, com um estrondo grave que Arthur sentiu nos dentes, o espaço dentro do arco se rasgou.
-
-Do outro lado, estava o hangar principal da Infinity Dreadnought.
-
-Arthur conseguia ver os berços dos Jaegers, os guindastes, os operadores andando de um lado para o outro. Conseguia ouvir o ronco dos reatores. Conseguia até sentir o cheiro de óleo e metal quente vindo pelo portal.
-
-Sylvie ficou completamente parada no ombro dele.
-
-*Papai... é a nave grande.*
-
-*É, Sylv.*
-
-*A nave grande está embaixo da escola?*
-
-*A porta para a nave grande está embaixo da escola.*
-
-*Então a gente pode ir para a nave grande sempre que quiser?*
-
-*Sempre que for preciso.*
-
-*Isso é um sim.*
-
-*Isso é um "quando for preciso".*
-
-*Isso é um sim.*
-
-Arthur suspirou mentalmente.
-
-Do outro lado do portal, uma figura enorme se aproximou.
-
-Era Optimus Prime, em tamanho real. Ele se abaixou o suficiente para que seu rosto aparecesse no meio do arco.
-
-— Teste de conexão concluído. A estabilidade é de noventa e nove vírgula oito por cento.
-
-— E os zero vírgula dois? — perguntou Arthur.
-
-— São o Dante.
-
-Do fundo do hangar, ouviu-se uma voz distante.
-
-— Eu ouvi isso!
-
-Optimus se ergueu de volta.
-
-— A Baluarte está a um passo de você, Arthur. Sempre.
-
-O operador desligou o arco. O espaço se fechou devagar, como uma cortina caindo, e a câmara voltou ao silêncio.
-
-Arthur ficou olhando para o lugar onde o portal tinha estado.
-
-Por muito tempo, ele tinha se acostumado a carregar tudo sozinho. Na vida anterior, como rei, tinha aprendido que ninguém viria salvá-lo, que cada decisão era só dele, e que o poder sempre trazia solidão.
-
-E agora havia uma porta, embaixo da escola onde ele estudava, que levava direto para um exército inteiro disposto a atravessá-la por ele.
-
-— Slayer.
-
-— Hum.
-
-— Isso é demais.
-
-— Não é.
-
-— É uma base militar inteira.
-
-— É um corredor que ficou um pouco maior do que o planejado.
-
-Arthur olhou para ele.
-
-— Um pouco?
-
-Slayer não respondeu.
-
-Mas Arthur teve quase certeza de que, por baixo do capacete, ele estava sorrindo.
-
-### O inventor e o buraco no chão
-
-Gideon chegou meia hora depois, acompanhado por dois soldados da equipe Golf e com uma expressão que Arthur nunca tinha visto no rosto dele.
-
-Pura e absoluta admiração.
-
-O inventor parou na entrada do primeiro salão, olhou para o teto, olhou para as colunas, olhou para os drones voando de um lado para o outro, e por um longo tempo não disse nada.
-
-Depois disse muitas coisas.
-
-— Isso é... isso é uma estrutura de sustentação sem nenhuma magia de reforço? Só metal? Que liga é essa? Quanto peso ela aguenta? Como vocês resolveram o problema da ventilação a essa profundidade? Aquilo é um cristal ou uma lâmpada? Existe diferença? Aquele drone é movido a quê? Aquele ali está carregando o quê? Por que ninguém me deixa tocar em nada?
-
-— Porque você vai desmontar — respondeu um dos soldados da Golf.
-
-— Eu vou montar de volta!
-
-— Não é isso que diz o seu histórico.
-
-Gideon se virou para Arthur com o dedo levantado.
-
-— Você. Você sabia disso.
-
-— Fiquei sabendo hoje.
-
-— Mentira.
-
-— Juro. Eu estava na enfermaria.
-
-Gideon estreitou os olhos.
-
-— Hmpf. — Ele olhou ao redor de novo. — A diretora me disse que eu tinha sido convidado. Pensei que fosse para uma sala de reuniões. Não para... isso.
-
-— Ela disse que era melhor você descobrir por convite do que por um buraco no chão do seu laboratório.
-
-— Ela não está errada. — Gideon cruzou os braços. — Eu ia descobrir. Mais cedo ou mais tarde, meus instrumentos iam registrar alguma vibração estranha no subsolo. E aí eu ia cavar.
-
-— Por isso ela te convidou.
-
-— Por isso ela me convidou. — Ele soltou um suspiro dramático. — Inteligente demais, aquela mulher.
-
-Slayer se aproximou.
-
-— Você pode trabalhar aqui embaixo, se quiser.
-
-Gideon congelou.
-
-— O quê?
-
-— Um laboratório. No terceiro nível. Com acesso supervisionado aos materiais. A equipe Lima e o Gordon Freeman vão trabalhar com você.
-
-Gideon olhou para Slayer como se ele tivesse oferecido as chaves do próprio paraíso.
-
-— Supervisionado quanto?
-
-— Muito.
-
-— Posso tocar nas coisas?
-
-— Algumas.
-
-— Posso desmontar alguma coisa?
-
-— Uma por semana.
-
-Gideon ficou em silêncio por três segundos inteiros.
-
-— Aceito.
-
-— Eu sabia — disse Arthur.
-
-— Cala a boca, você me deve uma. — Gideon se virou para ele, recuperando a postura. — E por falar nisso, você ainda não experimentou os meus artefatos.
-
-— Eu estava indo para isso.
-
-— Então vamos. Agora. Antes que eu me distraia com aquela coluna.
-
-### A sala de treino reforçada
-
-A sala de treino do Nível Baluarte ficava atrás do arsenal.
-
-Era uma câmara retangular, enorme, com paredes de metal reforçado cobertas por uma película de energia que brilhava levemente quando alguém se aproximava. O chão era de um material escuro e levemente acolchoado, que absorvia o impacto dos passos. No alto, uma galeria de observação de vidro permitia que quem estivesse lá em cima acompanhasse o treino sem correr riscos.
-
-— Escudo cinético de absorção de mana — explicou Slayer, apontando para as paredes. — O Gordon calibrou. Aguenta disparos diretos de feitiços de estágio branco. E o Vergil testou com a Yamato.
-
-— E aguentou?
-
-— Na quarta tentativa.
-
-Do alto da galeria, Vergil, que tinha descido junto com eles sem que ninguém percebesse, comentou:
-
-— As três primeiras foram aquecimento.
-
-Gideon abriu o estojo metálico sobre uma mesa de apoio. Dentro dele, havia seis pequenas esferas de cristal azulado, cada uma do tamanho de um ovo, e um bracelete fino de metal prateado.
-
-— Muito bem — disse o inventor, ajeitando os óculos. — Prestem atenção, porque eu não vou repetir. Essas esferas são sensores de fluxo. Elas flutuam ao redor de quem estiver treinando e reagem à mana que passa perto delas. Se você usar mana de forma desperdiçada, elas ficam vermelhas. Se usar de forma precisa, ficam azuis. Se usar de forma perfeita... — Ele fez uma pausa dramática. — Elas ficam transparentes.
-
-— Transparentes? — perguntou Arthur.
-
-— Transparentes. Porque, se a mana for usada com perfeição absoluta, não sobra nenhum resíduo para elas reagirem. Teoricamente, isso é impossível.
-
-— Teoricamente.
-
-— Teoricamente. — Gideon pegou o bracelete. — E isso aqui é um limitador. Ele restringe a quantidade de mana que pode sair do seu núcleo de uma só vez. A diretora me disse que você tem o hábito de resolver as coisas com mais força do que precisa.
-
-— Ela disse isso?
-
-— Ela disse "o Arthur tem o hábito de resolver as coisas como um martelo resolve um prego, só que o prego é uma montanha".
-
-Dante, que tinha acabado de chegar à galeria de observação com um saco de pipoca na mão, gargalhou.
-
-— Ela te conhece bem!
-
-Arthur colocou o bracelete no pulso direito. Imediatamente, sentiu a diferença. Era como respirar por um canudo. O núcleo continuava ali, a mana continuava fluindo, mas a saída tinha ficado estreita, controlada, limitada.
-
-— Com isso, você vai ser obrigado a usar cada gota com precisão — disse Gideon. — E com o braço do jeito que está, é exatamente disso que você precisa. Nada de exercício físico pesado. Só controle.
-
-— Faz sentido.
-
-— Claro que faz. Eu que fiz.
-
-Gideon ativou as esferas. Elas se ergueram do estojo e começaram a flutuar ao redor de Arthur, girando devagar em órbitas irregulares, cada uma brilhando num tom neutro de branco.
-
-— Comece quando quiser.
-
-Arthur respirou fundo.
-
-E começou.
-
-### Primeiro treino
-
-A primeira coisa que ele fez foi simples.
-
-Ergueu a mão direita, a boa, e reuniu um fio de mana de vento na ponta do dedo indicador. Só um fio. Fino como uma linha de costura.
-
-Duas esferas ficaram vermelhas.
-
-Gideon cruzou os braços com satisfação.
-
-— Desperdício.
-
-— Eu sei.
-
-Arthur fechou os olhos.
-
-Ele não estava acostumado àquilo. Na vida anterior, como Grey, tinha lutado com ki, não com mana. Nesta vida, desde os três anos, tinha aprendido a usar a mana como uma ferramenta poderosa, às vezes como uma arma de destruição em massa. Mas raramente tinha precisado pensar nela como algo tão delicado.
-
-Ele recolheu o fio. Tentou de novo.
-
-Uma esfera vermelha.
-
-De novo.
-
-Nenhuma vermelha. Todas brancas.
-
-De novo.
-
-Uma esfera azul.
-
-*Papai, ela ficou azul!*
-
-*Eu vi, Sylv.*
-
-*Faz de novo!*
-
-Arthur fez de novo.
-
-Duas azuis.
-
-Três.
-
-Ele passou a mover o fio de vento de um dedo para outro, da ponta do indicador para a do dedo médio, do médio para o anelar, sem deixar que ele se desfizesse. Depois o fez descer pela palma, subir pelo pulso, contornar o bracelete limitador e voltar para a ponta do dedo.
-
-Cinco esferas azuis.
-
-Gideon descruzou os braços.
-
-— Hum.
-
-Arthur trocou o elemento. O fio de vento virou um fio de água, depois uma minúscula chama, do tamanho de uma semente, depois um grão de terra que flutuava sobre a unha.
-
-As seis esferas ficaram azuis.
-
-— Hum — repetiu Gideon, mais sério.
-
-Do alto da galeria, Dante parou de comer pipoca.
-
-— Ele está fazendo isso com o braço quebrado e um limitador no pulso?
-
-— Com o braço consertado — corrigiu Vergil. — E sim.
-
-— Isso é irritante.
-
-— Concordo.
-
-Arthur abriu os olhos.
-
-Então tentou algo diferente.
-
-Ele estendeu os dois braços, mesmo sentindo o esquerdo protestar com uma pontada leve, e dividiu a mana em quatro fios, um para cada elemento. Os quatro fios começaram a girar ao redor das mãos dele, entrelaçando-se sem se tocar, como as cordas de uma trança.
-
-A sala ficou em silêncio.
-
-As esferas pararam de girar e ficaram flutuando imóveis no ar, como se estivessem prestando atenção.
-
-Uma delas, a mais próxima da mão esquerda, ficou vermelha. O braço ferido ainda tremia um pouco, e a mana daquele lado escapava.
-
-As outras cinco ficaram azuis.
-
-E então uma delas, a mais próxima da mão direita, ficou transparente.
-
-Só por um segundo.
-
-Depois voltou a ficar azul.
-
-Gideon deu dois passos para a frente.
-
-— Faz de novo.
-
-— Não consigo agora. — Arthur desfez os fios e baixou os braços, respirando fundo. Uma gota de suor escorria pela têmpora dele. — Esse foi o máximo.
-
-— Você deixou uma esfera transparente.
-
-— Por um segundo.
-
-— Por um segundo! — Gideon passou as mãos no cabelo, deixando-o ainda mais desgrenhado. — Eu calculei essas esferas para que nenhum mago deste continente conseguisse isso, nem por um segundo! Eu calibrei os sensores com a diretora Goodsky! Ela conseguiu deixar duas azuis! Duas!
-
-— A diretora usou o limitador?
-
-— ...Não. Ela não usou o limitador.
-
-Dante soltou um assobio no alto da galeria.
-
-— É oficial. O garoto é um problema.
-
-Slayer, que tinha passado o treino inteiro em silêncio, encostado na parede, finalmente se aproximou.
-
-— O braço.
-
-— Está doendo um pouco.
-
-— Então chega por hoje.
-
-— Mas eu mal comecei.
-
-— Você deixou uma esfera transparente com o braço que estava quebrado há três dias. Chega por hoje.
-
-Arthur abriu a boca para protestar.
-
-Slayer não disse nada. Apenas olhou para ele.
-
-Arthur fechou a boca.
-
-*Papai perdeu.*
-
-*Eu não perdi. Eu escolhi não discutir.*
-
-*Papai perdeu.*
-
-Gideon recolheu as esferas, ainda resmungando sozinho sobre recalibrar os sensores, refazer os cálculos e repensar a própria carreira. Antes de sair, porém, parou ao lado de Arthur.
-
-— Esse exercício. O dos fios. Você vai ensinar isso para os seus alunos?
-
-Arthur pensou por um instante.
-
-— Não. Eles ainda não estão prontos para isso. Vou ensinar o que vem antes.
-
-— E o que vem antes?
-
-— Desfazer o que eles mesmos lançaram. Puxar um feitiço de volta para a mão depois que ele já saiu.
-
-Gideon parou de resmungar.
-
-— Absorver um feitiço já lançado? Isso é coisa de mago de núcleo branco, pirralho.
-
-— É coisa de quem entende de onde a mana vem. — Arthur deu de ombros. — Ninguém vai conseguir na primeira aula. Mas todo mundo vai sair pensando.
-
-— Ótimo. — Gideon assentiu, satisfeito, apesar de tudo. — Assim eles vão entender a diferença entre ter mana e saber usar mana. É uma diferença que a maioria dos professores desta academia nunca conseguiu explicar.
-
-E saiu, ainda resmungando, deixando o estojo esquecido sobre a mesa de apoio.
-
-### Uma demonstração para o professor
-
-Arthur estava sentado num banco ao lado da sala de treino, com uma toalha no pescoço e Sylvie enrolada no colo, quando Dante desceu da galeria com um salto e aterrissou no meio da câmara, sem fazer barulho nenhum.
-
-— Bom. Você terminou. Agora é a minha vez.
-
-— Sua vez de quê?
-
-— De mostrar como se faz. — Dante girou a Rebellion nas costas e a apoiou no ombro. — Você vai ser professor, né? Então tem que ter uma referência. Alguém que mostre como se ensina com estilo.
-
-Vergil desceu logo depois, sem pressa, pela escada.
-
-— Ou alguém que mostre como não se ensina.
-
-— Ninguém te convidou, irmãozinho.
-
-— Ninguém precisa me convidar para corrigir os seus erros.
-
-Os dois se encararam.
-
-Arthur olhou para Slayer.
-
-— Eles vão brigar aqui dentro?
-
-— Eles vão testar as paredes.
-
-— As paredes aguentam?
-
-— As paredes aguentaram a Yamato na quarta tentativa.
-
-— Então isso é um não.
-
-— Isso é um talvez.
-
-Os gêmeos não esperaram mais.
-
-Dante avançou primeiro, como sempre. A Rebellion desceu num arco largo, e Vergil a bloqueou com a bainha da Yamato sem nem desembainhar a espada. O impacto fez a película de energia das paredes ondular como a superfície de um lago.
-
-E então começou.
-
-Arthur tinha visto os dois lutarem antes, no campo de treinamento da academia e nas trincheiras de outro mundo. Mas nunca assim, de tão perto, num espaço fechado, sem precisar conter nada para proteger ninguém.
-
-Dante era caos. Saltava, girava, trocava de arma no meio do golpe, disparava com Ebony e Ivory enquanto ainda estava de cabeça para baixo, ria no meio dos ataques. Cada movimento parecia improvisado, mas nenhum era desperdiçado.
-
-Vergil era o oposto. Cada passo era medido. Cada corte, perfeito. Ele mal se movia, e mesmo assim estava sempre onde precisava estar. Os cortes dimensionais da Yamato abriam linhas brilhantes no ar, que se fechavam meio segundo depois, deixando apenas o eco do som.
-
-As esferas de Gideon, que ainda estavam no estojo aberto sobre a mesa de apoio, ficaram todas vermelhas ao mesmo tempo e começaram a vibrar.
-
-Arthur prestou atenção.
-
-Não à força dos golpes. À forma.
-
-Dante gastava energia como um rio que transbordava, mas sempre na direção certa. Vergil quase não gastava nada, e cada gota que usava ia exatamente para onde precisava ir.
-
-*Sylv, está vendo?*
-
-*Estou vendo os tios brigando.*
-
-*Olha para a forma como eles usam a energia. O tio Dante usa muita, mas não perde o controle. O tio Vergil usa pouca, mas cada vez que usa, usa por inteiro.*
-
-*Isso é bom?*
-
-*Os dois são bons. São jeitos diferentes de chegar no mesmo lugar.*
-
-*E qual é o seu jeito, papai?*
-
-Arthur pensou nisso enquanto os gêmeos se separavam no meio da sala, cada um num canto, respirando sem pressa.
-
-*Eu ainda estou descobrindo.*
-
-— Empate — declarou Dante, girando a Rebellion e colocando-a de volta nas costas.
-
-— Eu estava ganhando — disse Vergil.
-
-— Você estava *pensando* que estava ganhando. É diferente.
-
-— Não é.
-
-Dante se virou para Arthur, abrindo os braços.
-
-— E aí, professor? Aprendeu alguma coisa?
-
-Arthur se levantou, ainda com a toalha no pescoço.
-
-— Aprendi que vocês dois deviam dar aula também.
-
-Os gêmeos se olharam.
-
-— Não — disseram ao mesmo tempo.
-
-### A diretora desce
-
-Cynthia Goodsky desceu ao Nível Baluarte pela primeira vez naquela noite.
-
-Ela chegou pelo elevador da sala de treinamento de Arthur, acompanhada por sua coruja e por Jin Woo, que tinha ido buscá-la pessoalmente. Usava a capa de diretora por cima de um vestido simples, e caminhava com aquele passo calmo e firme que Arthur conhecia tão bem.
-
-Mas, quando entrou no primeiro salão, ela parou.
-
-E, por um momento, a diretora da Academia Xyrus pareceu apenas uma mulher olhando para algo grande demais para caber na própria cabeça.
-
-— Eu vi os projetos — disse ela, baixinho. — O Slayer me mostrou tudo antes de começarem. Eu assinei cada página.
-
-Arthur se aproximou dela.
-
-— E?
-
-— E ver no papel não é a mesma coisa.
-
-Ela caminhou devagar pelo salão, com Arthur ao lado e Jin Woo alguns passos atrás. Passou pelo centro de operações, onde os operadores se levantaram para cumprimentá-la. Passou pelo arsenal, onde parou diante do setor das armas do Slayer e ficou olhando para a BFG por um longo tempo, sem dizer nada.
-
-— O que é aquilo?
-
-— É melhor a senhora não saber — respondeu Arthur.
-
-— Eu sou a diretora desta academia, Arthur. Tenho o direito de saber o que está guardado embaixo dela.
-
-Slayer, que vinha um pouco mais atrás, respondeu.
-
-— É uma arma que só vai ser usada se o mundo estiver acabando.
-
-Cynthia o olhou.
-
-— E se o mundo estiver acabando?
-
-— Aí ela vai ser usada.
-
-A diretora respirou fundo.
-
-— Certo. Prefiro não saber mesmo.
-
-Eles terminaram o percurso na enfermaria, onde Ratchet, para surpresa de Arthur, foi extremamente educado com ela. Mostrou as cápsulas de regeneração, explicou o funcionamento da sala de cirurgia e se ofereceu para treinar a equipe médica da academia uma vez por semana.
-
-— Isso seria muito generoso da sua parte — disse Cynthia.
-
-— Não é generosidade. É autodefesa. Se eu tiver que consertar mais um aluno desta escola por causa de um tratamento mal feito, vou acabar perdendo a paciência.
-
-— Ratchet — disse Arthur.
-
-— O que foi? Eu fui educado. Disse "por causa de um tratamento mal feito", não "por causa de um bando de curandeiros incompetentes".
-
-Cynthia riu. Uma risada verdadeira, que surpreendeu até ela mesma.
-
-— Eu aceito a oferta.
-
-Quando voltaram ao centro de operações, a diretora se virou para Slayer.
-
-— Quero deixar claras algumas regras.
-
-— Diga.
-
-— Primeiro: nenhum aluno desta academia pode descer até aqui sem a autorização do Arthur ou a minha. Nenhum.
-
-— Concordo.
-
-— Segundo: se alguma coisa acontecer lá em cima, a Baluarte me avisa antes de agir. A não ser que não haja tempo.
-
-— Concordo, com a ressalva.
-
-— Terceiro. — Ela olhou para Arthur. — O Arthur continua sendo um aluno. Não quero que esta base vire uma desculpa para ele faltar às aulas ou para que ele assuma responsabilidades que ainda não precisa assumir.
-
-Slayer ficou em silêncio por um momento.
-
-— Ele é um membro de alto escalão da Baluarte.
-
-— E é um garoto de doze anos que quase morreu na semana passada. As duas coisas são verdade, Slayer.
-
-Slayer olhou para Arthur. Depois para Cynthia.
-
-— Concordo.
-
-Arthur olhou de um para o outro.
-
-— Eu estou aqui, sabiam?
-
-— Sabemos — responderam os dois, ao mesmo tempo.
-
-Jin Woo, ao fundo, soltou uma risada curta.
-
-Cynthia se virou para ele.
-
-— E o senhor Sung. Quero agradecer pela discrição com os zeladores e o professor.
-
-— Não foi nada.
-
-— Eles estão bem?
-
-— Estão ótimos. O professor de geologia arcana acordou achando que tinha sonhado com um túnel de metal. Escreveu um artigo sobre isso. Vai ser publicado na revista da academia no mês que vem.
-
-— Um artigo?
-
-— Sobre sonhos premonitórios em ambientes de alta concentração de mana. É muito bom, na verdade. Eu li.
-
-Cynthia levou a mão à testa.
-
-— Esta academia nunca mais vai ser a mesma.
-
-— Não — concordou Arthur. — Não vai.
-
-### Um visitante que não estava na lista
-
-Já era tarde quando Arthur voltou à sala de treino para buscar o estojo que Gideon tinha esquecido na mesa de apoio.
-
-O Nível Baluarte tinha mudado de ritmo. As luzes estavam um pouco mais baixas, simulando a noite, e o movimento era menor. Alguns operadores continuavam nos postos, e os soldados de guarda trocavam de turno nas comportas do corredor.
-
-Arthur entrou na sala de treino.
-
-E parou.
-
-Havia alguém sentado na mesa de apoio, de pernas cruzadas, com o estojo de Gideon aberto no colo, brincando com uma das esferas de cristal.
-
-Alguém de roupa vermelha.
-
-— Oi, professor!
-
-Arthur fechou os olhos.
-
-— Deadpool.
-
-— O próprio! O único! O original! Pelo menos neste universo. Tem um com sotaque australiano em outro, mas ele é um impostor.
-
-— Como você entrou aqui?
-
-— Pela porta.
-
-— Que porta?
-
-Deadpool apontou para a parede.
-
-— Aquela ali.
-
-— Aquela é uma parede.
-
-— Para você, talvez.
-
-Arthur abriu os olhos e pegou o comunicador.
-
-— V, você tem o Deadpool no sistema?
-
-A resposta veio depois de dois segundos de silêncio.
-
-— ...Não tenho. — Outro silêncio. — Como assim eu não tenho? Ele não passou por nenhum sensor. Nem pelo elevador. Nem pelo corredor. Ele simplesmente *está* aí.
-
-— É o que estou vendo.
-
-— Eu vou rever o sistema inteiro.
-
-— Não adianta — disse Deadpool, alto o suficiente para o comunicador captar. — Eu tenho um contrato com a narrativa. Ela me deixa entrar onde for engraçado.
-
-— Ele está falando com quem? — perguntou V.
-
-— Com ninguém. Ele faz isso.
-
-— Eu faço isso — confirmou Deadpool.
-
-Arthur se aproximou e tirou a esfera da mão dele, colocando-a de volta no estojo.
-
-— Isso é do Gideon.
-
-— Eu sei! Eu estava testando. Olha.
-
-Deadpool pegou outra esfera, ergueu a mão e se concentrou.
-
-A esfera ficou vermelha.
-
-Depois laranja.
-
-Depois roxa.
-
-Depois começou a tocar uma música.
-
-Arthur ficou olhando para ela.
-
-— Isso não deveria ser possível.
-
-— Muitas coisas que eu faço não deveriam ser possíveis. É meu charme.
-
-Arthur tirou a segunda esfera da mão dele também e fechou o estojo.
-
-— O que você quer, Wade?
-
-Deadpool se ajeitou na mesa, apoiando o queixo nas mãos.
-
-— Quero saber se amanhã tem chamada.
-
-— Tem.
-
-— Ótimo. Eu já comprei o material. Caderno com capa de unicórnio. Estojo com purpurina. Lápis com borracha de dinossauro. E uma maçã para o professor.
-
-— E uma granada.
-
-— E uma granada. Mas a granada é minha.
-
-— Você não vai levar uma granada para a minha aula.
-
-Deadpool colocou a mão no peito, fingindo choque.
-
-— Que tipo de professor proíbe os alunos de levarem os próprios pertences?
-
-— O tipo de professor que não quer que a sala exploda.
-
-— Ah, mas ela não vai explodir. — Deadpool desceu da mesa num pulo. — Provavelmente.
-
-Arthur suspirou.
-
-— Wade.
-
-— Tá bom, tá bom. Sem granada. — Ele fez uma pausa. — Uma granada pequena?
-
-— Wade.
-
-— Uma granada de fumaça? É praticamente um perfume.
-
-— Nenhuma granada.
-
-— Você é muito rígido, professor. Os alunos vão te odiar.
-
-— Os alunos vão sobreviver.
-
-Deadpool caminhou até a parede, aquela pela qual tinha entrado, e parou antes de atravessá-la.
-
-— Ei, Arthur.
-
-— O quê?
-
-A voz dele mudou. Só um pouco. Ficou um tom mais baixa, um tom mais séria.
-
-— Foi legal o que você fez. Pela princesinha elfa. Eu vi.
-
-Arthur ficou em silêncio por um momento.
-
-— Obrigado.
-
-— E foi muito idiota também.
-
-— Eu sei.
-
-— Ótimo. Só queria confirmar que você sabia.
-
-E Deadpool atravessou a parede.
-
-Simplesmente atravessou, como se ela fosse feita de névoa.
-
-O comunicador chiou.
-
-— Ele acabou de atravessar uma parede de metal reforçado de dois metros de espessura? — perguntou V.
-
-— Acabou.
-
-— Eu vou precisar de uma bebida.
-
-— Vai ter que esperar eu ter idade.
-
-— Engraçadinho.
-
-### Antes da primeira aula
-
-Arthur voltou para o dormitório perto da meia-noite.
-
-Elijah estava dormindo de boca aberta, com um livro de Teoria de Artefatos aberto sobre o rosto. Arthur tirou o livro com cuidado, colocou-o na mesa e se sentou na própria cama, com Sylvie se enrolando no travesseiro ao lado.
-
-Sobre a escrivaninha dele, havia um pergaminho que não estava ali de manhã.
-
-Era a lista de alunos da turma de Manipulação Prática de Mana.
-
-Trinta e dois nomes. A maioria de famílias nobres, alguns de famílias de comerciantes, pouquíssimos plebeus. Kathyln Glayder estava na lista. Feyrith Ivysaar III também. E, no fim da página, escrito com uma letra diferente, claramente acrescentado depois:
-
-"Wade Wilson — ouvinte obrigatório (matrícula especial)."
-
-Ao lado do nome, alguém tinha desenhado uma carinha sorridente com tinta vermelha.
-
-Arthur não sabia se tinha sido a diretora ou o próprio Deadpool.
-
-Provavelmente o Deadpool.
-
-Ele pegou um caderno em branco e uma pena e começou a escrever o plano da aula do dia seguinte. Não um plano de exibição, cheio de feitiços impressionantes. Um plano de verdade.
-
-Primeiro: fazer uma pergunta que todos achassem que sabiam responder.
-
-Segundo: mostrar que a resposta estava incompleta, porque nenhum deles ia acreditar num calouro só porque a diretora mandou.
-
-Terceiro: dar a eles um exercício que só fosse fazer sentido daqui a alguns anos, e que eles pudessem levar para a vida inteira.
-
-*Papai?*
-
-Sylvie estava com um olho aberto, olhando para ele.
-
-*Hum?*
-
-*Você está nervoso?*
-
-Arthur parou de escrever.
-
-Ele tinha sido rei. Tinha discursado para exércitos, negociado com nações, enfrentado inimigos que poderiam destruir cidades. Tinha atravessado guerras em outros mundos ao lado de lendas.
-
-E, mesmo assim, a ideia de entrar numa sala cheia de adolescentes e dizer "bom dia, turma" fazia algo se revirar no estômago dele.
-
-*Um pouco.*
-
-*Por quê?*
-
-*Porque, numa batalha, eu sei o que fazer. Numa sala de aula, eu só sei o que espero fazer.*
-
-Sylvie pensou nisso.
-
-*Você vai ser um bom professor, papai.*
-
-*Como você sabe?*
-
-*Porque você me ensinou a falar. E eu falo muito bem.*
-
-Arthur sorriu.
-
-*Isso é verdade.*
-
-*E você me ensinou a voar.*
-
-*Você aprendeu sozinha a voar.*
-
-*Você me ensinou a não ter medo de cair.*
-
-Arthur ficou em silêncio por um momento.
-
-Depois estendeu a mão e coçou atrás das orelhas dela.
-
-*Dorme, Sylv. Amanhã vai ser um dia longo.*
-
-*Boa noite, professor papai.*
-
-Ele voltou ao caderno.
-
-Escreveu até a vela quase se apagar.
-
-E, quando finalmente se deitou, o plano estava pronto, o braço não doía tanto e, noventa metros abaixo dos pés dele, a Baluarte inteira mantinha a vigília.
-
-A trinta segundos de distância.
-
-Como Slayer tinha prometido.
-
-## Capítulo 27 — Professor Leywin
-
-### Uma manhã de professor
-
-Arthur acordou antes do sol.
-
-Não foi de propósito. Simplesmente abriu os olhos no escuro, com a cabeça já funcionando, repassando o plano da aula como quem repassa uma estratégia de batalha. Sylvie dormia enrolada no travesseiro, com o rabo cobrindo o focinho, e Elijah roncava do outro lado do quarto com um braço pendurado para fora da cama.
-
-Arthur se levantou sem fazer barulho, lavou o rosto na bacia e vestiu o uniforme. O ombro esquerdo ainda estava enfaixado por baixo da camisa, e as pernas pareciam pertencer a outra pessoa, alguém que tinha passado três dias deitado e depois resolvido treinar até meia-noite noventa metros abaixo da terra.
-
-Encostada na parede, ao lado da porta, estava a bengala.
-
-Ratchet a tinha deixado ali na véspera, com um bilhete preso no cabo: *Use. Ou eu quebro a outra perna para você ter um motivo.*
-
-Arthur olhou para a bengala com profundo ressentimento.
-
-Depois pegou a bengala.
-
-Parou diante do pequeno espelho da parede.
-
-O uniforme era o mesmo de sempre, preto, o dos alunos do primeiro ano. Mas, preso no peito, havia agora uma segunda insígnia, entregue por Cynthia na noite anterior junto com a lista de alunos: um pequeno broche de prata com o símbolo da academia e uma barra horizontal embaixo.
-
-A marca de professor.
-
-Logo abaixo dele, discreto, estava o emblema da Sentinela da Noite.
-
-Arthur ficou olhando para os dois por um tempo.
-
-*Papai?*
-
-Sylvie tinha levantado a cabeça e estava olhando para ele com os olhos ainda meio fechados.
-
-*Bom dia, Sylv.*
-
-*Você está bonito.*
-
-*Obrigado.*
-
-*Você está parecendo um professor.*
-
-*Eu estou parecendo um aluno de bengala com dois broches.*
-
-*Um professor de bengala.*
-
-*Isso não melhora muito.*
-
-*Professores velhos usam bengala. Então você está parecendo um professor muito experiente.*
-
-Arthur não teve como discutir com aquela lógica.
-
-Elijah se mexeu na cama, abriu um olho e o fixou em Arthur.
-
-— Que horas são?
-
-— Cedo.
-
-— Quão cedo?
-
-— Cedo o bastante para você voltar a dormir.
-
-Elijah abriu o outro olho. Viu o broche de professor. Sentou-se de uma vez, completamente acordado.
-
-— É hoje.
-
-— É hoje.
-
-— Você vai dar aula hoje.
-
-— Vou.
-
-Elijah pulou da cama, correu até o armário, tirou de lá uma maçã vermelha e brilhante e a estendeu na direção de Arthur com as duas mãos e uma reverência exagerada.
-
-— Para o professor.
-
-Arthur olhou para a maçã. Depois para Elijah.
-
-— Você comprou isso só para fazer essa piada?
-
-— Comprei ontem à tarde. Fiquei guardando. Valeu cada moeda.
-
-Arthur pegou a maçã e deu uma mordida.
-
-— Obrigado, aluno.
-
-— Eu nem estou na sua turma!
-
-— Então obrigado, colega de quarto.
-
-Foi nesse momento que alguém bateu na porta. Duas batidas curtas, educadas, e depois o som de passos se afastando pelo corredor.
-
-Quando Arthur abriu, não havia ninguém. Só um envelope no chão, com o selo da diretoria da academia.
-
-Dentro, uma folha com a letra caprichada de Cynthia Goodsky:
-
-*Arthur. Campo de treinamento da diretoria, ao nascer do sol. O professor Gideon tem um aluno novo que precisa de um adversário. Traga a bengala. Eu soube que agora você tem uma. — C.G.*
-
-Arthur leu duas vezes.
-
-— Até ela sabe da bengala.
-
-— Todo mundo sabe da bengala — disse Elijah, já tirando uma toalha limpa do armário e jogando-a sobre o ombro. — O robô médico contou para a enfermeira-chefe, a enfermeira-chefe contou para a cozinheira do refeitório, e a cozinheira do refeitório conta tudo para todo mundo.
-
-— Por que você está pegando uma toalha?
-
-— Porque eu vou junto.
-
-— Você não foi chamado.
-
-— Eu sou o seu assistente pessoal não oficial. — Elijah calçou as botas, uma delas do pé errado. — Alguém precisa segurar a toalha. Alguém precisa segurar a maçã. E alguém precisa estar lá para te carregar de volta quando você fizer alguma coisa idiota com um ombro enfaixado.
-
-*Papai, o tio Elijah tem razão.*
-
-*O tio Elijah nunca tem razão.*
-
-*Hoje ele tem.*
-
-Arthur suspirou, pegou Sylvie no colo e saiu do quarto apoiado na bengala, com Elijah atrás dele trocando a bota de pé enquanto pulava num pé só pelo corredor.
-
-### Tobi, nível sete
-
-O campo de treinamento particular da diretoria ficava atrás de uma porta que Arthur só tinha visto uma vez, no fim de um corredor do prédio administrativo que quase ninguém usava.
-
-Era uma porta simples, de madeira escura, emoldurada por um batente dourado coberto de runas. Quando Arthur encostou a mão na maçaneta, as runas acenderam uma de cada vez, reconhecendo a autorização que Cynthia tinha deixado para ele, e a porta se abriu sozinha.
-
-Do outro lado, não havia uma sala.
-
-Havia um campo.
-
-Grama verde e baixa, um céu claro começando a ficar dourado, árvores nos limites do terreno e, cobrindo tudo, uma barreira de mana tão grande que caía do alto como uma cachoeira, uma cortina transparente e fluida que escorria pelas bordas do campo e desaparecia no chão sem fazer barulho. Por trás dela, a cidade flutuante de Xyrus parecia uma pintura vista através da água.
-
-— Uau — disse Elijah.
-
-*Uau,* disse Sylvie.
-
-Arthur não disse nada, mas pensou exatamente a mesma coisa.
-
-No centro do campo, havia três figuras esperando.
-
-A primeira era Cynthia Goodsky, a diretora, vestida com o manto roxo de sempre e o chapéu pontudo que a fazia parecer, como os alunos do primeiro ano gostavam de cochichar, a bruxa de algum conto de fadas antigo. Ela estava com as mãos cruzadas na frente do corpo e um sorriso tranquilo no rosto.
-
-A segunda era Gideon, de óculos de proteção na testa e uma prancheta na mão, com o cabelo ainda mais desgrenhado do que o normal, como se tivesse dormido dentro de uma oficina. O que, Arthur desconfiou, provavelmente tinha acontecido.
-
-A terceira não era uma pessoa.
-
-Era um golem.
-
-Tinha quase dois metros de altura, o corpo feito de placas de metal escuro encaixadas umas nas outras, juntas reforçadas com cristais de mana e um rosto liso sem boca, com dois olhos que brilhavam num tom azul-claro. Quando Arthur se aproximou, os olhos giraram na direção dele com um zumbido baixo, e o golem inclinou a cabeça, como se estivesse curioso.
-
-— Arthur — disse Cynthia. — Bom dia. Obrigada por ter vindo tão cedo.
-
-— Bom dia, diretora.
-
-— Pirralho. — Gideon nem levantou os olhos da prancheta. — Esse é o Tobi.
-
-— Oi, Tobi.
-
-O golem inclinou a cabeça para o outro lado.
-
-— Ele não fala — disse Gideon. — Ainda. Mas aprende. É um golem de treinamento de nível sete. Foi feito para servir de adversário para os alunos ampliadores das turmas avançadas, com mana de núcleo próprio, uma camada de proteção de mana e um padrão de combate que se adapta ao oponente. Eu passei dois anos nele. — Ele finalmente levantou os olhos. — E eu preciso que você quebre ele.
-
-— Quebrar?
-
-— Encontrar os defeitos. Toda criação tem defeitos. Eu quero saber os do Tobi antes que um aluno do terceiro ano descubra da pior maneira.
-
-Arthur olhou para o golem. Depois para a bengala na mão dele. Depois para o ombro enfaixado.
-
-— O senhor sabe que eu ainda não me recuperei totalmente, não sabe?
-
-— Sei. Por isso eu ia te pedir para lutar contra só um.
-
-— Só um?
-
-Gideon estalou os dedos.
-
-Um segundo golem, idêntico ao primeiro, saiu de trás de uma das árvores na borda do campo e veio caminhando até o centro com passos pesados.
-
-— Eu fiz dois — disse Gideon. — Para o caso de você quebrar o primeiro rápido demais.
-
-Arthur fechou os olhos por um instante.
-
-*Papai, você vai lutar contra os dois?*
-
-*Pelo jeito, sim.*
-
-*Com a bengala?*
-
-*Sem a bengala.*
-
-Ele entregou a bengala para Elijah, que a pegou com uma expressão de quem tinha acabado de receber uma relíquia sagrada, colocou Sylvie no chão e caminhou até o centro do campo. Cynthia estendeu a mão, e uma espada de treinamento sem fio surgiu flutuando diante dele.
-
-Arthur a pegou.
-
-O peso era bom. O ombro reclamou. Ele ignorou o ombro.
-
-— Quando quiser, pirralho.
-
-Os dois Tobis avançaram ao mesmo tempo.
-
-Arthur sabia que não estava em condições.
-
-Ele sentiu isso no primeiro passo, quando a perna esquerda demorou meio segundo a mais para obedecer, e no primeiro golpe que aparou, quando o impacto subiu pela espada até o ombro e fez a visão dele piscar de branco por um instante.
-
-Mas Arthur também tinha lutado em condições muito piores, em vidas que ninguém naquele campo conhecia.
-
-Então ele parou de lutar como alguém que estava inteiro e começou a lutar como alguém que não estava.
-
-Deixou de bloquear e passou a desviar. Deixou de avançar e passou a girar. Usou o peso dos golens contra eles, fazendo um tropeçar no outro, reforçando apenas as pernas e o braço direito com mana, economizando o resto. Os passos dele eram irregulares, às vezes quase desajeitados, mas cada um terminava exatamente onde precisava terminar.
-
-O primeiro Tobi tentou um golpe horizontal. Arthur se abaixou, sentiu o vento do punho de metal passar por cima da cabeça e bateu com a lâmina sem fio na junta do joelho do golem. Uma, duas, três vezes, sempre no mesmo lugar.
-
-Na terceira vez, a camada de mana que protegia o golem tremeu.
-
-Na quarta, ela rachou.
-
-Na quinta, o joelho dobrou para o lado errado, e o Tobi caiu sentado na grama com um estrondo metálico, os olhos azuis piscando em confusão.
-
-O segundo Tobi aprendeu com o primeiro. Parou de atacar de frente e começou a girar em volta de Arthur, procurando o lado esquerdo, o lado do ombro machucado.
-
-*Esperto,* pensou Arthur.
-
-Ele deixou o golem achar o lado esquerdo.
-
-Quando o punho de metal veio, Arthur girou para dentro do golpe em vez de fugir dele, passou por baixo do braço estendido e bateu com o cabo da espada na junta do cotovelo, depois na do ombro, depois na do pescoço, quatro golpes no espaço de um único segundo, sempre nos pontos em que as placas de metal se encontravam.
-
-A camada de mana do segundo Tobi rachou igual à do primeiro.
-
-Ele cambaleou, deu dois passos para trás e se sentou ao lado do irmão, com um zumbido que parecia, de algum jeito, ofendido.
-
-Arthur ficou parado no meio do campo, respirando pesado, a espada baixa, o suor escorrendo pela testa e o ombro latejando como se alguém tivesse acendido uma fogueira dentro dele.
-
-Elijah correu com a toalha.
-
-— Isso foi incrível! Você estava todo torto e mesmo assim... foi incrível!
-
-— Obrigado — disse Arthur, pegando a toalha. — Eu acho.
-
-Gideon estava olhando para os dois golens sentados na grama. Depois para Arthur. Depois para a prancheta.
-
-— Tem certeza que você tá machucado, pirralho? — perguntou ele, estreitando os olhos. — Ou está conspirando com a diretora Goodsky para acabar com a minha carreira?
-
-— Você não viu meu trabalho de pés desengonçado?
-
-— Pensei que você estava dançando para o rei de Sapin. — Gideon bufou, mas havia alguma coisa parecida com respeito no canto da boca dele. — Algum feedback?
-
-Arthur enxugou o rosto, devolveu a toalha para Elijah, pegou a bengala de volta e se apoiou nela antes de responder.
-
-— Primeiro, as juntas. Elas são o ponto mais fraco dele. Todo ampliador experiente vai mirar nas juntas, porque é onde as placas se encontram e onde a proteção de mana fica mais fina. Se o senhor reforçar as juntas, o Tobi vai durar o triplo.
-
-Gideon anotou.
-
-— Segundo, o Tobi não consegue lançar magia elemental de ataque. Ele só bate. Isso é bom para treinar ampliadores, mas qualquer aluno conjurador vai ficar a dez metros de distância lançando feitiço até ele cair, e o Tobi nunca vai conseguir responder.
-
-Gideon anotou de novo, um pouco mais devagar.
-
-— E terceiro. — Arthur apontou com a bengala para o primeiro golem. — A camada de proteção de mana dele é uma só. Uma barreira inteira, cobrindo o corpo todo. Isso é forte contra golpes espalhados, mas é fraco contra golpes repetidos no mesmo lugar. Quando uma parte racha, a barreira inteira começa a ceder, e ele precisa gastar uma quantidade enorme de mana do núcleo para levantar outra do zero.
-
-— E o que você sugere? — perguntou Gideon, sem tirar os olhos da prancheta.
-
-— Em vez de uma barreira só, várias placas pequenas de mana. Hexagonais, encaixadas umas nas outras como um favo de mel. Cada placa conectada às vizinhas, mas independente. — Arthur desenhou um pequeno hexágono no ar com a ponta da bengala, e um fio de mana de vento o seguiu, deixando o contorno brilhando por um segundo. — Se uma placa quebrar, só ela quebra. O resto continua de pé. E o golem pode consertar só aquela placa, sem ter que desperdiçar quantidades excessivas de mana do núcleo dele para conjurar novamente uma barreira completamente nova.
-
-Gideon parou de escrever.
-
-Elijah olhou para Gideon. Depois para Cynthia. Depois para os dois golens sentados na grama.
-
-— Oof — disse ele, baixinho. — Pobre Tobi.
-
-Gideon levantou a cabeça devagar.
-
-— Sabe, pirralho... eu pensava que o Tobi ia treinar com um ampliador. Não com a encarnação do diabo. — Ele fez uma pausa longa. — Algo mais?
-
-Arthur ia responder que não quando percebeu que ninguém estava mais olhando para os golens.
-
-Gideon estava olhando para ele.
-
-Cynthia estava olhando para ele.
-
-Até Elijah estava olhando para ele, com a toalha esquecida nas mãos.
-
-— Po-por que vocês estão me olhando desse jeito?
-
-— Você está dizendo — falou Gideon, muito devagar — que você é capaz de conjurar uma barreira de mana daquele jeito? Em placas? Separadas e conectadas ao mesmo tempo?
-
-Arthur hesitou por meio segundo.
-
-— Sim.
-
-O silêncio que se seguiu foi tão completo que dava para ouvir a cachoeira de mana da barreira escorrendo pelas bordas do campo.
-
-Quem quebrou o silêncio foi Cynthia.
-
-— Intrigante — disse ela, e os olhos dela brilhavam como os de uma aluna que acabou de descobrir um livro novo na biblioteca. — Ao passo que a conjuração inicial de uma barreira assim possa demorar mais, ainda ofereceria muito mais flexibilidade do que o escudo de mana tradicional que os magos usam hoje em dia. E muito mais economia. — Ela juntou as mãos. — Eu devo encaminhar isso para a Guilda dos Magos e ver o que eles têm a dizer! Obrigada, Arthur!
-
-E, antes que Arthur pudesse responder qualquer coisa, a diretora da academia de magia mais prestigiosa de Dicathen deu meia-volta, segurou o chapéu com uma das mãos e saiu do campo quase correndo, com o manto roxo esvoaçando atrás dela.
-
-A porta de moldura dourada se fechou com um clique.
-
-Arthur ficou olhando para a porta.
-
-— Ela vai mandar isso para a Guilda dos Magos.
-
-— Vai — disse Gideon.
-
-— Com o meu nome.
-
-— Provavelmente.
-
-Arthur suspirou.
-
-Quando se virou de novo, Gideon estava a um palmo do rosto dele, com os óculos de proteção abaixados sobre os olhos, curvado para a frente e encarando o peito de Arthur com uma intensidade perturbadora.
-
-Arthur deu um passo para trás.
-
-— ...O que que você tá fazendo?
-
-— Dando uma checada — disse Gideon, sem se mexer — pra ver que tipo de ouro você tem escondido aí dentro.
-
-*Papai, o vovô Gideon está olhando para o seu núcleo.*
-
-*Eu percebi, Sylv.*
-
-*É educado olhar para o núcleo dos outros?*
-
-*Não.*
-
-*Posso morder ele?*
-
-*Ainda não.*
-
-Felizmente, Elijah salvou a situação. Ele se colocou entre os dois, enrolou a toalha no pescoço de Arthur como se fosse um cachecol e o empurrou na direção da porta.
-
-— Vamos, professor. Você vai se atrasar para o seu primeiro dia.
-
-### O pato de borracha
-
-Elijah se despediu na frente do prédio de Teoria de Artefatos, onde tinha a primeira aula da manhã, e Arthur seguiu sozinho pelo caminho principal, apoiado na bengala, com Sylvie no ombro e o caderno do plano de aula debaixo do braço.
-
-O céu já tinha clareado por completo sobre a cidade flutuante. O ar ainda estava frio, e o campus começava a se encher de alunos sonolentos indo para as primeiras aulas, de um zelador varrendo as folhas do caminho e de mensageiros correndo com pacotes debaixo do braço.
-
-E de uma figura vermelha sentada no muro do jardim, balançando as pernas, com uma mochila de unicórnio nas costas.
-
-Arthur parou.
-
-— Bom dia, professor! — Deadpool acenou com as duas mãos. — Vim cedo para pegar um bom lugar! Na frente! Do lado da janela! Onde a luz bate bonito e eu posso fazer cara de aluno dedicado!
-
-— A aula é daqui a meia hora.
-
-— Eu sei. Estou criando expectativa. — Deadpool apontou para a bengala. — Ah, que lindo! Você veio fantasiado de professor velho! Eu devia ter trazido a minha também. Eu tenho uma que vira espada. E uma que vira guarda-chuva. E uma que vira outra bengala, mas essa eu nunca entendi pra que serve.
-
-— Você dormiu aqui?
-
-— Eu não durmo. Eu só fecho os olhos e espero o próximo capítulo.
-
-Arthur decidiu não perguntar.
-
-— O que tem na mochila?
-
-Deadpool abriu a mochila com orgulho.
-
-— Caderno de unicórnio. Estojo de purpurina. Lápis com borracha de dinossauro. Uma maçã para o professor. Um sanduíche de atum para o intervalo. E...
-
-— Wade.
-
-— E nada mais.
-
-— Wade.
-
-Deadpool suspirou dramaticamente, enfiou a mão no fundo da mochila e tirou de lá uma granada.
-
-Arthur estendeu a mão.
-
-Deadpool entregou a granada.
-
-Arthur estendeu a mão de novo.
-
-Deadpool tirou mais duas granadas e uma pequena bomba de fumaça rosa.
-
-Arthur continuou com a mão estendida.
-
-— Ah, qual é! — Deadpool tirou um último objeto do bolso da cintura. Era um pato de borracha. — Isso aqui não é arma!
-
-— O que ele faz?
-
-— Ele explode.
-
-Arthur pegou o pato.
-
-Pegou o comunicador.
-
-— Ghost, na escuta?
-
-— Na escuta.
-
-— Tenho três granadas, uma bomba de fumaça rosa e um pato explosivo para recolher no jardim principal.
-
-Silêncio.
-
-— Um pato?
-
-— Um pato.
-
-— ...Mando alguém em trinta segundos.
-
-Exatamente trinta segundos depois, um soldado da equipe Echo apareceu andando pelo jardim com uma caixa blindada, recolheu os explosivos sem dizer uma palavra, olhou para Deadpool com profunda desaprovação e foi embora pelo mesmo caminho.
-
-Deadpool cruzou os braços.
-
-— Isso é censura.
-
-— Isso é segurança.
-
-— É censura com uniforme.
-
-Arthur voltou a andar.
-
-Deadpool pulou do muro e foi atrás dele.
-
-— Eu ainda tenho a maçã, sabia?
-
-— Pode ficar com ela.
-
-— Ela não explode.
-
-— Fico mais tranquilo.
-
-— Ela só faz um barulhinho.
-
-Arthur parou de andar.
-
-— Wade.
-
-— É brincadeira! É só uma maçã! — Deadpool ergueu as mãos. — Credo. Professor desconfiado. — E então, sem nenhum aviso, saiu correndo na frente. — Vou guardar o seu lugar! Quer dizer, o meu lugar! Quer dizer, o lugar onde eu vou sentar pra assistir você!
-
-E sumiu na esquina do prédio de ciências práticas.
-
-### Um tropeço no corredor
-
-O corredor que levava ao anfiteatro de Manipulação Prática de Mana era longo, de pedra clara, com janelas altas de um lado e retratos de antigos diretores do outro.
-
-Arthur nunca tinha reparado em quanto ele era longo.
-
-A cada passo, a perna esquerda pesava um pouco mais. O ombro, que tinha se comportado razoavelmente bem durante a caminhada, decidiu cobrar a luta da manhã de uma vez só, com uma dor surda que descia até o cotovelo. A bengala batia no chão de pedra num ritmo irregular, *toc, toc... toc*, como um relógio com defeito.
-
-*Talvez eu não devesse ter lutado contra dois Tobis de nível sete quando ainda não me recuperei totalmente,* pensou ele.
-
-*Pelo menos você sabe...* respondeu Sylvie, do ombro dele, num tom que lembrava muito o de Ratchet.
-
-*Desde quando você fica do lado do Ratchet?*
-
-*Desde que ele me deu um biscoito.*
-
-*Traidora.*
-
-*Uma traidora bem alimentada.*
-
-Arthur ia responder alguma coisa quando a ponta da bengala escorregou numa parte do chão que o zelador tinha acabado de encerar.
-
-O mundo se inclinou.
-
-Ele sentiu o corpo pender para a esquerda, para o lado do ombro machucado, e teve tempo suficiente para pensar *isso vai doer* antes que alguma coisa segurasse o braço dele com firmeza.
-
-Uma mão fria.
-
-Arthur parou a meio caminho do chão, apoiado num braço fino que, de algum jeito, tinha força suficiente para sustentá-lo.
-
-— Desculpe por iss... — Ele levantou os olhos. — Kathyln?
-
-A princesa de Sapin estava ali, segurando o braço dele com as duas mãos, com o uniforme impecável, o cabelo preto preso com uma fita azul e a mesma expressão serena de sempre, como se segurar professores caindo no corredor fosse uma atividade perfeitamente comum para uma manhã de aula.
-
-— Uhh, o que você tá...
-
-— Você deveria ter descansado mais — disse Kathyln.
-
-Ela não soltou o braço dele.
-
-Arthur tentou se endireitar sozinho, mas a perna esquerda escolheu exatamente aquele momento para protestar, e ele acabou se apoiando nela de novo.
-
-Kathyln ajustou a posição, passou o braço dele pelo dela e, sem dizer mais nada, começou a caminhar com ele pelo corredor na direção do anfiteatro.
-
-— Kathyln, você não precisa...
-
-— Nós estamos indo para a mesma sala.
-
-— Sim, mas...
-
-— Então não faz diferença.
-
-Arthur abriu a boca para argumentar.
-
-Olhou para o rosto dela, tranquilo e decidido.
-
-Fechou a boca.
-
-*Papai,* disse Sylvie, com uma alegria muito suspeita. *Você está de braço dado com a princesa do gelo.*
-
-*Eu estou sendo carregado pela princesa do gelo.*
-
-*É a mesma coisa.*
-
-*Não é a mesma coisa.*
-
-*Vamos ver o que os outros acham.*
-
-Arthur não gostou nem um pouco do tom daquela frase.
-
-### Antes do professor chegar
-
-O anfiteatro de Manipulação Prática de Mana estava lotado.
-
-Era uma sala grande, em forma de meia-lua, com fileiras de bancos de madeira subindo em degraus até o fundo e, lá embaixo, uma arena circular de pedra polida, cercada por runas de proteção que acendiam um brilho azul fraco sempre que alguém lançava um feitiço perto demais delas. Na parede atrás da arena, havia um quadro-negro enorme e uma mesa de professor que ninguém tinha usado desde que o antigo professor tinha sido demitido.
-
-Normalmente, a turma tinha trinta e dois alunos.
-
-Naquela manhã, havia quase o dobro.
-
-Alunos do primeiro ano sentados nos lugares certos. Alunos do segundo e do terceiro ano sentados nos degraus, encostados nas paredes, espremidos nas pontas dos bancos. Alguns nem eram da turma. Tinham vindo só para ver.
-
-E todos estavam falando ao mesmo tempo.
-
-— Você ouviu? Nosso novo professor está finalmente vindo hoje.
-
-— Novo professor? Eu só vim pra ver se aquele primeiranista aparece mesmo.
-
-— Eu ouvi dizer que ele derrotou o professor anterior no primeiro dia de aula.
-
-— Eu ouvi dizer que ele levou a sala inteira para uma guerra.
-
-— Isso é mentira.
-
-— Meu primo estava na sala.
-
-— E o que o seu primo disse?
-
-— Nada. Ele não lembra de nada. Ninguém lembra de nada. Só que todo mundo acorda gritando de noite.
-
-Na terceira fileira, sentado com a postura perfeita de um nobre élfico, Feyrith Ivysaar III fingia ler um livro.
-
-Não estava lendo.
-
-*É impróprio bisbilhotar a conversa alheia,* pensou ele, virando uma página sem nem olhar para ela. *Um Ivysaar não bisbilhota. Mas Arthur é meu rival e meu companheiro de equipe no comitê disciplinar. É meu dever saber o que estão falando dele.*
-
-Ele inclinou a orelha pontuda um pouco mais para trás.
-
-*E, depois de juntar todas essas informações,* concluiu, fechando o livro com um suspiro dramático, *tudo o que eu posso dizer é... que os deuses estejam com você, meu rival.*
-
-Duas fileiras acima, um grupo de alunos do segundo ano ria alto.
-
-— Eu quero ver o primeiranista tentando ensinar. Vai ser muito engraçado assistir ele gaguejar na frente de todo mundo.
-
-— Eu comecei a ter um veterano como mentor esse ano. Vou perguntar coisas que o primeiranista não saberia nem como responder.
-
-— Pergunta sobre a teoria das veias de mana. Ninguém do primeiro ano sabe isso.
-
-— Pergunta a cor do núcleo dele.
-
-— Ele não vai responder.
-
-— Então a gente fica sabendo que é baixa.
-
-No centro desse grupo, de pernas abertas e braços cruzados, estava um garoto grande do segundo ano, de cabelo raspado nas laterais e um sorriso que dizia que ele nunca tinha perdido uma briga na vida, porque nunca tinha brigado com ninguém maior do que ele.
-
-Lester.
-
-Ele não disse nada. Só ficou olhando para a arena lá embaixo, estalando os dedos um de cada vez.
-
-E, na fileira da frente, sentado sozinho num banco inteiro, porque ninguém queria sentar perto dele, estava um aluno do terceiro ano com um uniforme feito sob medida, um anel de família em cada mão e o penteado tão impecável que parecia ter sido esculpido.
-
-Clive Graves.
-
-O vice-presidente do conselho estudantil olhava para a mesa do professor com o nariz um pouco erguido demais.
-
-— Meu pai doa alguns milhares de moedas de ouro para esta academia todos os anos — disse ele, alto o bastante para as três fileiras de trás ouvirem. — Todos os anos. E eles ainda estão usando calouros como professores. Que vergonha.
-
-Um aluno ao lado dele, que claramente estava ali porque o pai dele trabalhava para o pai de Clive, se inclinou e mostrou alguma coisa escondida na manga. Era um pequeno cristal facetado, preso numa armação de prata.
-
-— Eu peguei escondido o artefato de gravação do seu pai — sussurrou o garoto. — Pra que você possa mostrar a ele o que estão fazendo com o dinheiro da família.
-
-Clive sorriu, pegou o cristal e o colocou sobre o banco, virado para a arena.
-
-— Excelente.
-
-E, sentado no lugar exato que tinha prometido, na fileira da frente, do lado da janela, onde a luz batia bonito, estava Deadpool. Com o caderno de unicórnio aberto, o lápis de dinossauro na mão e a maçã polida sobre o banco, ele se virou para trás e acenou para a turma inteira.
-
-— Oi, gente! Eu sou o Wade! Sou aluno ouvinte obrigatório! Matrícula especial! O professor me ama!
-
-Ninguém respondeu.
-
-— Tudo bem. Ele me ama o suficiente por todos vocês.
-
-Um sino tocou em algum lugar do prédio.
-
-E, ao mesmo tempo, a porta lateral do anfiteatro se abriu.
-
-### Uma entrada
-
-A primeira coisa que a turma viu foi a bengala.
-
-A segunda foi o broche de professor.
-
-A terceira foi a princesa Kathyln Glayder, a princesa do gelo, a garota que nunca sorria, nunca tocava em ninguém e nunca falava mais do que o necessário, entrando no anfiteatro de braço dado com o novo professor.
-
-O barulho parou de uma vez.
-
-Durante um segundo inteiro, setenta alunos ficaram em silêncio absoluto, olhando para os dois.
-
-E depois a sala explodiu.
-
-— A princesa?!
-
-— De braço dado?!
-
-— Com o primeiranista?!
-
-— Eles estão juntos?!
-
-— Ela está sorrindo? Ela está sorrindo! Alguém viu? Ela...
-
-— Ela não está sorrindo, idiota, essa é a cara normal dela!
-
-Alguém lá no fundo soltou um assobio. Outra pessoa começou a bater palmas, sem saber muito bem por quê. Uma aluna do segundo ano apertou as duas mãos contra o peito e olhou para a cena como se estivesse vendo o final de um romance de cavalaria, e, por um instante, Arthur teve a impressão absurda de que havia flores flutuando ao redor deles.
-
-Na terceira fileira, Feyrith tinha ficado pálido.
-
-— Co-como esperado do meu rival — murmurou ele, apertando o livro contra o peito.
-
-— Ele com certeza sabe como fazer uma entrada — disse alguém ao lado dele.
-
-Arthur parou no meio do caminho até a arena, olhou para a plateia e depois para a garota de braço dado com ele.
-
-*Por que eles estão fazendo uma barulheira tão grande por causa disso?*
-
-Kathyln continuava com a mesma expressão serena, como se não tivesse percebido nada.
-
-E então a ficha caiu.
-
-*Merda. Eu esqueci que essa garota também era uma princesa.*
-
-*Papai,* disse Sylvie, com a voz de quem estava se divertindo muito. *Eu te avisei.*
-
-Arthur soltou o braço de Kathyln com toda a delicadeza que conseguiu reunir, apoiou o peso na bengala e se endireitou.
-
-— Acho que eu vou ficar bem sozinho agora. Obrigado.
-
-Kathyln assentiu uma vez, como se ele tivesse acabado de comentar sobre o tempo, e subiu tranquilamente até o lugar dela na segunda fileira, ignorando completamente os quarenta pares de olhos que a seguiram.
-
-Arthur desceu os últimos degraus até a arena sozinho.
-
-*Toc. Toc. Toc.*
-
-Colocou o caderno na mesa do professor, Sylvie em cima do caderno e se virou para a turma.
-
-### Apresentação
-
-— Bom dia.
-
-Ninguém respondeu.
-
-Arthur não esperava que respondessem.
-
-— Meu nome é Arthur Leywin. — Ele apoiou as duas mãos no cabo da bengala. — Eu sou um membro do comitê disciplinar, o filho de dois magos incríveis, um irmão amoroso e o novo professor de vocês.
-
-O silêncio durou exatamente um segundo.
-
-Depois as vaias começaram.
-
-— Sai daqui!
-
-— Isso só pode ser piada!
-
-— O que te faz pensar que eu gastaria meu dinheiro para aprender com um primeiranista?!
-
-— Que tipo de brincadeira é essa? Eu vou preencher uma reclamação!
-
-— Eu também!
-
-— Meu pai vai saber disso!
-
-Lá da frente, Clive Graves cruzou os braços e sorriu, olhando para o cristal de gravação como quem olha para uma conta bancária.
-
-Deadpool se levantou do banco, virou para trás e começou a vaiar junto com todo mundo.
-
-— Uuuuuh! Sai daqui! — Ele parou. Olhou para Arthur. — Desculpa. Força do hábito. Eu estou do seu lado. — E voltou a vaiar. — Uuuuuh!
-
-Arthur não se mexeu.
-
-*Pelo menos eles são cheios de energia, não é, Sylv?*
-
-Sylvie, que estava deitada em cima do caderno, abriu um olho, olhou para a plateia e fechou de novo.
-
-*Eles são barulhentos.*
-
-*Isso também.*
-
-Enquanto as vaias continuavam, Arthur deixou o pensamento correr, frio e claro, por baixo da expressão tranquila.
-
-*Tudo isso poderia ter sido evitado se a diretora Goodsky ou algum outro professor tivesse vindo comigo para me apresentar.* Ele olhou para a porta lateral, por onde nenhum outro professor ia entrar. *Mas eu não ficaria surpreso se descobrisse que ela fez isso de propósito.*
-
-Foi então que alguém pulou.
-
-Lá de cima, da quinta fileira, Lester saltou por cima de dois bancos e de três alunos que gritaram, girou no ar com mais habilidade do que Arthur esperava e caiu dentro da arena com um baque que fez as runas de proteção piscarem.
-
-*Tum.*
-
-A turma inteira prendeu a respiração. Depois começou a gritar mais alto ainda.
-
-Lester se endireitou devagar, estalou o pescoço para um lado e para o outro e olhou para Arthur de cima, porque era quase uma cabeça e meia mais alto.
-
-— O que você pensa que está fazendo? — perguntou Arthur, sem levantar a voz.
-
-— Nada de mais. — Lester abriu um sorriso largo. — Eu só acabei de sentir que eu também quero ser professor agora. E, pelo que me contaram, tudo o que eu preciso fazer é a mesma coisa que você fez: socar o professor até ele desmaiar. Certo?
-
-A plateia urrou.
-
-— Mostra pra ele quem manda, Lester!
-
-— Acaba com ele!
-
-— Dá a ele um gostinho do que um segundanista sabe fazer!
-
-Lester ergueu os braços, como um campeão de arena, e se virou para a plateia.
-
-— Não vai demorar! — gritou ele. — Só se preparem para me chamar de "professor"!
-
-Deadpool, na fileira da frente, levantou a mão.
-
-— Professor Arthur, posso jogar a maçã nele?
-
-— Não.
-
-— Nem uma mordidinha?
-
-— Não.
-
-Deadpool abaixou a mão, emburrado, e anotou alguma coisa no caderno de unicórnio.
-
-Arthur suspirou.
-
-Depois deixou a bengala de lado, encostada na mesa, e olhou para Lester.
-
-Não fez mais nada.
-
-Não lançou feitiço. Não reforçou o corpo. Não deu um passo.
-
-Apenas deixou escapar, por um instante, uma fração muito pequena de uma coisa que ele carregava desde outra vida. Uma coisa que tinha aprendido em campos de batalha que nenhum daqueles alunos conseguiria imaginar, ao lado de soldados que tinham visto o fim do mundo e voltado para contar.
-
-Intenção assassina.
-
-O ar dentro da arena ficou pesado.
-
-Uma aura fria, de um azul-esverdeado pálido, se desprendeu do corpo de Arthur como névoa e se espalhou pela pedra polida. As runas de proteção da arena acenderam todas ao mesmo tempo, sem que ninguém tivesse lançado um único feitiço. Na primeira fileira, três alunos se encolheram sem saber por quê. Sylvie abriu os dois olhos e ficou completamente imóvel em cima do caderno.
-
-Lester parou de sorrir.
-
-Não foi uma decisão. O sorriso simplesmente sumiu do rosto dele, do mesmo jeito que a cor sumiu, e o corpo dele inteiro ficou rígido, como o de um animal que acabou de perceber que não está no topo da cadeia alimentar.
-
-Arthur falou baixo. Quase gentil.
-
-— Você. Sente-se.
-
-As pernas de Lester cederam.
-
-Ele caiu sentado no chão da arena, com um som seco, os olhos arregalados, as mãos tremendo apoiadas na pedra.
-
-E Arthur recolheu a intenção, tão rápido quanto a tinha deixado sair.
-
-O ar voltou a ser leve. As runas se apagaram. Na plateia, setenta alunos soltaram a respiração que nem sabiam que estavam segurando, e o silêncio que ficou no anfiteatro era tão completo que dava para ouvir Deadpool mastigando a maçã.
-
-— Ops — disse Deadpool, com a boca cheia. — Desculpa. Foi tensão.
-
-Arthur pegou a bengala de volta, apoiou o peso nela e se virou para a plateia.
-
-— A diretora Goodsky não se preocupou em me dar nenhum documento oficial — disse ele, com a voz calma e clara, que chegava até a última fileira sem precisar subir de tom. — Mas, sendo assim ou não, eu vou ensinar esta matéria. Se alguém tiver um problema com isso, sinta-se livre para sair. Eu não vou impedir.
-
-Ninguém se mexeu.
-
-— Na verdade — continuou Arthur —, eu vou até autorizar que vocês sejam transferidos para outra matéria da escolha de vocês. Sem perguntas. Sem reclamações no histórico.
-
-Ninguém se mexeu de novo.
-
-Arthur deixou o silêncio durar mais um segundo.
-
-— Entretanto, se algum de vocês estiver, mesmo que só um pouco, curioso para saber como esse garotinho de bengala conseguiu se tornar professor na academia de magia mais prestigiosa de Dicathen... — Ele sorriu, pela primeira vez desde que tinha entrado. — Eu encorajo vocês a ficarem e aprenderem.
-
-Na fileira da frente, Clive Graves descruzou os braços devagar.
-
-Olhou para o cristal de gravação.
-
-Depois para Arthur.
-
-E não disse nada.
-
-### Uma pergunta prática
-
-Lester continuava sentado no chão da arena.
-
-Arthur olhou para ele, soltou um suspiro e bateu a ponta da bengala na pedra, ao lado da mão do garoto.
-
-— Você vai ficar aí? Saia da sala ou volte para o seu lugar.
-
-Lester se levantou num pulo, tão rápido que quase caiu de novo.
-
-— Sim, professor! Com licença!
-
-E saiu correndo pela porta lateral, sem nem olhar para trás, enquanto os amigos dele na quinta fileira afundavam nos próprios bancos, tentando ficar invisíveis.
-
-Arthur olhou para a plateia.
-
-Ninguém mais estava saindo. Ninguém mais estava vaiando. Os alunos que tinham vindo só para assistir continuavam sentados nos degraus, e alguns tinham tirado cadernos da mochila.
-
-*Hoje a aula está cheia,* pensou ele.
-
-*Papai, você assustou todo mundo.*
-
-*Só um pouquinho.*
-
-*Você assustou até eu.*
-
-*Desculpa, Sylv.*
-
-*Tudo bem. Foi muito legal.*
-
-Arthur pegou um pedaço de giz na mesa, virou-se para o quadro e escreveu uma única palavra em letras grandes: *MANA.*
-
-Depois se virou de novo.
-
-— Agora — disse ele —, já que esta é uma aula prática de manipulação de mana, eu vou fazer uma pergunta prática para vocês. — Ele bateu com o giz na palavra escrita. — Qual é a melhor maneira de usar a mana atmosférica ao redor de vocês?
-
-A turma se entreolhou.
-
-— Você sabe? — cochichou alguém.
-
-— Eu achava que era...
-
-— É óbvio, não é?
-
-— Então responde.
-
-— Responde você.
-
-Arthur esperou alguns segundos. Depois apontou com o giz para uma aluna na quarta fileira, uma garota do primeiro ano de cabelo ruivo preso num rabo de cavalo alto, sardas no nariz e mãos grandes demais para alguém tão magra, cheias de pequenas cicatrizes de queimadura nas costas dos dedos.
-
-— Você. A estudante com o rabo de cavalo.
-
-A garota ficou vermelha até as orelhas, mas se levantou.
-
-— Lyra Thornwell, professor. Do primeiro ano.
-
-— Pode responder, Lyra.
-
-Ela respirou fundo.
-
-— A melhor maneira de usar mana é absorver a mana naturalmente formada na atmosfera para o núcleo de mana. A mana absorvida é condensada e purificada, para que possa ser usada ao conjurar feitiços ou técnicas.
-
-Ela disse aquilo como quem recita uma lição decorada de um livro. E era, Arthur sabia. Estava em todos os livros de teoria básica do continente.
-
-— Essa é uma boa resposta — disse ele.
-
-Lyra soltou o ar e começou a se sentar.
-
-— Fique de pé mais um pouco, por favor.
-
-Ela congelou no meio do caminho e voltou a se levantar.
-
-Arthur se virou para o quadro e desenhou duas figuras simples, lado a lado. Dentro de cada uma, um círculo no lugar do esterno. Na figura da esquerda, desenhou linhas finas saindo do círculo e se espalhando pelo corpo. Na da direita, desenhou linhas que vinham de fora do corpo e entravam por ele.
-
-— Sim. Como todos vocês sabem, a diferença entre ampliadores e conjuradores está no fato de que a maioria dos ampliadores usa a mana do próprio núcleo, distribuída pelo corpo através dos canais de mana. — Ele bateu o giz na figura da esquerda. — Já os conjuradores usam diretamente a mana da atmosfera ao redor, através das veias de mana. — Bateu na da direita. — Sendo assim, por que os dois tipos de magos precisam meditar e absorver mana para o núcleo, se apenas os ampliadores usam principalmente a mana que absorvem?
-
-Silêncio.
-
-Arthur olhou para Lyra.
-
-A garota mordeu o lábio, pensou por um momento e respondeu, mais devagar dessa vez, sem a voz de lição decorada.
-
-— Porque... embora o conjurador raramente converta mana na forma de um ataque físico, ele ainda precisa usar a própria mana para manipular a mana da atmosfera. Para formar o feitiço. Sem a mana dele, a mana do ar não faz nada.
-
-Arthur sorriu.
-
-— Certo. Pode se sentar.
-
-Lyra se sentou, ainda vermelha, mas com um brilho novo nos olhos.
-
-— O que os conjuradores estão fazendo, essencialmente — continuou Arthur, desenhando uma seta da figura da direita para fora dela —, é usar a própria mana, que eles codificaram com um feitiço específico, para dizer à mana do ambiente como ela deve se comportar. A mana do núcleo é a ordem. A mana do ar é o exército. — Ele largou o giz. — Dito isso, se os conjuradores usam menos mana do núcleo do que os ampliadores quando lançam um feitiço, a cor do núcleo de um mago é realmente um método preciso para medir o nível dele?
-
-Dessa vez, a turma não ficou em silêncio.
-
-— É, não é?
-
-— Sempre foi.
-
-— Com o que mais você mediria o nível de um mago, então?
-
-— Pela força dos feitiços?
-
-— Mas a força dos feitiços depende do núcleo...
-
-— Depende mesmo?
-
-Arthur deixou a discussão correr por alguns segundos. Na segunda fileira, Kathyln estava com a testa franzida, os olhos fixos no desenho do quadro. Na terceira, Feyrith tinha aberto o livro de novo e agora estava lendo de verdade, folheando as páginas com pressa, procurando alguma coisa que claramente não estava lá.
-
-Na fileira da frente, Clive Graves fingia não estar interessado.
-
-Estava.
-
-— Enquanto vocês guardam essa dúvida na cabeça — disse Arthur, e a turma ficou em silêncio de novo —, eu vou precisar de seis voluntários que tenham afinidade elemental. Desçam aqui e façam uma fila. Conjuradores à minha esquerda. Ampliadores à minha direita.
-
-### Absorver o que se lançou
-
-Por um momento, ninguém se levantou.
-
-Depois alguém se levantou.
-
-Kathyln desceu os degraus em silêncio e parou à esquerda de Arthur, sem dizer nada.
-
-Feyrith se levantou logo em seguida, quase tropeçando no próprio livro, e desceu atrás dela, ajeitando o cabelo.
-
-— Como membro do comitê disciplinar, é meu dever dar o exemplo — anunciou ele, para ninguém em particular.
-
-Depois deles, vieram outros quatro.
-
-Um menino pequeno do primeiro ano, de óculos redondos, conjurador de terra, tão nervoso que a voz dele saiu fina quando disse o próprio nome. Um elfo do segundo ano de cabelo escuro e olhar entediado, ampliador de fogo, que desceu as escadas com as mãos nos bolsos, como se estivesse fazendo um favor ao professor. Um garoto de cabelo espetado, também ampliador de fogo, que estalava os dedos o tempo todo. E Lyra Thornwell, a do rabo de cavalo, que desceu por último, ampliadora de fogo, com as mãos cheias de cicatrizes fechadas em punho.
-
-Três conjuradores à esquerda. Três ampliadores à direita.
-
-E Deadpool, que também tinha descido e estava parado no meio da fila, exatamente entre os dois grupos.
-
-— Wade.
-
-— Eu sou ambidestro.
-
-— Volte para o seu lugar.
-
-— Eu tenho afinidade com explosões.
-
-— Isso não é um elemento.
-
-— Na minha família é.
-
-— Wade.
-
-Deadpool voltou para o banco, arrastando os pés.
-
-Arthur se virou para os seis.
-
-— Para este exercício, eu quero que todos vocês iniciem o feitiço mais básico da afinidade de vocês. O mais simples que souberem. — Ele olhou para os três da esquerda. — Conjuradores, sem varinha.
-
-Kathyln assentiu e estendeu a mão. Uma pequena esfera de água se formou acima da palma dela, girando devagar, perfeitamente redonda. Feyrith fez o mesmo, com uma esfera um pouco maior e um pouco menos estável. O menino de óculos fechou os olhos com força e, depois de três tentativas, conseguiu fazer uma pedrinha do tamanho de uma noz flutuar acima dos dedos.
-
-Do outro lado, os três ampliadores acenderam pequenas chamas nas mãos.
-
-— Ótimo — disse Arthur. — Agora... ampliadores, lancem os feitiços. Na direção da parede da arena.
-
-Os três se entreolharam e obedeceram. Três bolas de fogo do tamanho de um punho cruzaram a arena e se desfizeram contra a parede de pedra, com pequenos estalos de faísca, sem nem acender as runas de proteção.
-
-— E conjuradores — continuou Arthur, como se estivesse pedindo a coisa mais simples do mundo —, absorvam o feitiço de volta para as mãos de vocês.
-
-Silêncio.
-
-— Hã?! — disseram os seis, ao mesmo tempo.
-
-— Hã?! — disse a plateia inteira, meio segundo depois.
-
-O menino de óculos se assustou tanto que perdeu o controle da pedrinha. Ela subiu, girou e caiu bem no meio da testa do garoto de cabelo espetado, com um *toc* que ecoou pelo anfiteatro inteiro.
-
-— Ai!
-
-— Desculpa! Desculpa! Desculpa!
-
-Feyrith tentou. Fechou os olhos, concentrou-se, puxou a esfera de água na direção da palma da mão. A esfera tremeu, se esticou, perdeu a forma e se desfez num jato que molhou a manga do uniforme dele até o cotovelo.
-
-Ele ficou olhando para a manga molhada com uma expressão de profunda traição.
-
-E Kathyln...
-
-Kathyln olhou para a esfera de água acima da mão dela por um longo momento. Depois, muito devagar, fechou os dedos.
-
-A esfera encolheu.
-
-Não se desfez. Não explodiu. Encolheu, aos poucos, girando cada vez mais devagar, até desaparecer completamente dentro da palma da mão dela, sem deixar uma gota.
-
-Kathyln abriu a mão. Estava seca.
-
-Ela levantou os olhos para Arthur, com a testa franzida, e ele percebeu na hora que ela não estava satisfeita. Estava confusa. Tinha conseguido, mas não sabia exatamente o que tinha feito.
-
-*Oh,* pensou Arthur. *Eu acho que a Kathyln tem uma pergunta.*
-
-Mas, antes que ela pudesse fazer a pergunta, a plateia começou a protestar.
-
-— Professor?! Isso é demais!
-
-— A gente tem que absorver com as mãos os feitiços que já lançamos?!
-
-— Sim — respondeu Arthur.
-
-— Isso é impossível!
-
-— Além disso, todo mundo sabe que só ampliadores de alto nível conseguem lançar feitiços de longa distância! Por que a gente estaria treinando isso?
-
-Arthur não respondeu.
-
-Estendeu a mão livre, a que não segurava a bengala, e fez um pequeno movimento com os dedos. Um redemoinho de vento do tamanho de uma maçã se formou acima da palma dele, girando rápido, com um assobio baixo.
-
-O elfo de cabelo escuro, que continuava com as mãos nos bolsos, soltou uma risada curta pelo nariz.
-
-— Você acha mesmo que a gente vai ficar impressionado só com isso? — Ele inclinou a cabeça. — Quando chegam no núcleo laranja, a maioria dos ampliadores consegue fazer isso.
-
-— Está certo — concordou Arthur, olhando para o redemoinho. — Isso não foi tão difícil.
-
-Ele virou a mão na direção da parede da arena.
-
-— Mas...
-
-O redemoinho disparou.
-
-Não foi uma bala de vento. Foi um canhão.
-
-O ar dentro do anfiteatro inteiro foi puxado de uma vez na direção da mão de Arthur e disparado num único golpe comprimido, tão rápido que ninguém viu o feitiço atravessar a arena. Só viram o resultado. As runas de proteção acenderam todas de uma vez, brilharam de branco, piscaram, e a parede de pedra atrás delas rachou com um estrondo que fez o chão tremer, uma rachadura enorme em forma de teia que subiu do chão até quase o teto.
-
-Pedrinhas caíram da parede.
-
-Poeira desceu devagar, iluminada pela luz da janela.
-
-Os papéis de todos os alunos das três primeiras fileiras voaram para trás.
-
-O cabelo de Feyrith ficou em pé.
-
-O elfo de cabelo escuro tinha tirado as mãos dos bolsos.
-
-— ...Dos ampliadores de núcleo laranja — disse Arthur, abaixando a mão —, vocês nunca viram alguém capaz disso.
-
-Ninguém respondeu.
-
-Arthur se apoiou na bengala e se agachou devagar, até ficar na altura dos seis voluntários, com o ombro reclamando e um sorriso pequeno no rosto.
-
-— Eu não posso mostrar a vocês agora exatamente o que acontece quando um mago aprende a absorver o feitiço que ele mesmo lançou — disse ele. — Mas isso definitivamente vai ajudar vocês no futuro. Acreditem nisso. — Ele olhou para a plateia. — Aqueles que quiserem tentar, venham aqui.
-
-Por um segundo, ninguém se mexeu.
-
-Depois, Lyra foi a primeira a acender uma chama na mão de novo.
-
-Depois o menino de óculos.
-
-Depois, um a um, alunos começaram a descer os degraus. Primeiro os do primeiro ano. Depois alguns do segundo. Depois, para a surpresa de quase todo mundo, Clive Graves se levantou, deixou o cristal de gravação no banco e desceu até a arena com o queixo erguido, como se estivesse fazendo um favor à humanidade.
-
-Arthur não disse nada para ele.
-
-Só abriu espaço.
-
-A meia hora seguinte foi uma confusão de esferas de água desmanchando, chamas apagando, pedrinhas caindo em cabeças e alunos xingando baixinho. Ninguém conseguiu fazer o que Kathyln tinha feito. Ninguém chegou nem perto. Mas todo mundo tentou.
-
-Até Deadpool.
-
-Ele acendeu um pequeno explosivo na mão, olhou para ele com muita concentração, tentou puxá-lo de volta para dentro da palma e...
-
-*Bum.*
-
-Uma nuvem de fumaça rosa cobriu metade da arena.
-
-Quando a fumaça baixou, Deadpool estava parado no mesmo lugar, sem a mão direita, olhando para o toco do pulso com interesse acadêmico.
-
-— Hum — disse ele. — Acho que eu fiz alguma coisa errada.
-
-Três alunas do primeiro ano desmaiaram.
-
-— Ela cresce de volta! — avisou Deadpool, erguendo o toco. — Cresce de volta! Gente! Gente, fica calma, ela cresce de volta!
-
-*Papai.*
-
-*Eu sei, Sylv.*
-
-*Ele escondeu uma bomba de fumaça rosa.*
-
-*Eu sei, Sylv.*
-
-*Os soldados não pegaram todas.*
-
-*Eu sei, Sylv.*
-
-O sino tocou.
-
-Os alunos foram saindo devagar, ainda olhando para a rachadura na parede, ainda falando todos ao mesmo tempo, mas agora sobre outra coisa.
-
-— Como ele fez aquilo?
-
-— Talvez ele tenha usado um artefato?
-
-— Que artefato? Ele estava segurando uma bengala!
-
-— A bengala é o artefato!
-
-— Droga, eu quase consegui também. A minha chama ficou menor. Juro que ficou menor.
-
-— Ficou menor porque você apagou ela sem querer.
-
-— Mas ficou menor!
-
-Clive Graves foi um dos últimos a sair.
-
-Ele pegou o cristal de gravação no banco, olhou para ele por um instante, olhou para Arthur, que estava ajudando o menino de óculos a juntar os papéis do chão, e saiu sem dizer nada.
-
-Arthur nem percebeu.
-
-### Enquanto isso, noventa metros abaixo
-
-No centro de operações do Nível Baluarte, V estava com os pés em cima da estação de trabalho, comendo amendoim de um pacote e olhando para uma das telas.
-
-A tela mostrava o perímetro do prédio de ciências práticas. Apenas o perímetro. Pontos de luz se movendo, representando os alunos dentro do anfiteatro. Nenhuma imagem de dentro da sala, como ela tinha prometido.
-
-Mas havia um canal de áudio aberto. O do comunicador de pulso de Arthur.
-
-Slayer estava de pé ao lado dela, de braços cruzados.
-
-— Ele mandou um segundanista se sentar — disse V. — Só com o olhar. O garoto tinha o dobro do tamanho dele.
-
-— Eu ouvi.
-
-— Intenção assassina. Numa sala de aula. No primeiro dia.
-
-— Controlada — disse Slayer. — Ele soltou e recolheu em menos de três segundos. Ninguém lá dentro vai saber explicar o que sentiu.
-
-— E depois rachou a parede do anfiteatro com uma bala de vento. — V jogou um amendoim na boca. — De bengala.
-
-— Eu ouvi.
-
-— E a princesa do gelo absorveu o próprio feitiço de primeira.
-
-— Eu ouvi.
-
-— E o Deadpool explodiu a própria mão.
-
-— Isso eu ouvi duas vezes. Ele narrou.
-
-V virou a cabeça para ele.
-
-— Você está orgulhoso.
-
-Slayer não respondeu.
-
-— Você está orgulhoso — repetiu V, sorrindo. — Admite.
-
-— Ele cometeu dois erros.
-
-— Quais?
-
-— Deixou o garoto pular até a arena. Devia ter parado ele no ar. — Slayer fez uma pausa. — E entrou na sala de braço dado com uma princesa. Metade da academia vai falar disso até o fim do mês.
-
-— Isso não é um erro de combate.
-
-— É um erro de inteligência. Ele acabou de dar para cada família nobre de Sapin um motivo para olhar para ele.
-
-V riu e jogou outro amendoim na boca.
-
-— Você está orgulhoso.
-
-Slayer descruzou os braços e se virou para sair.
-
-— Avise o Price. Quero a 141 de prontidão no horário da próxima aula dele.
-
-— Por quê?
-
-— Porque, se ele continuar ensinando desse jeito, alguém vai querer conhecer o professor. E nem todo mundo vai bater na porta.
-
-V parou de comer.
-
-— Você acha que vai ter problema?
-
-— Acho que a notícia vai correr. — Slayer parou na beirada da plataforma. — Um aluno de doze anos que derrota um professor, desliga o céu, sobrevive a uma fera elfa, quebra dois golens antes do café da manhã e agora ensina alunos do segundo e do terceiro ano a absorver os próprios feitiços. Algumas famílias nobres vão querer saber quem ele é. Outras vão querer saber o que ele quer. E algumas vão querer que ele desapareça.
-
-— E aí?
-
-— E aí estamos a trinta segundos.
-
-Ele desceu a rampa.
-
-Em algum lugar distante, numa ala da Infinity Dreadnought, Serrat, o dragão do Slayer, ergueu a cabeça no seu ninho de metal e soltou um rosnado baixo.
-
-*Ele está crescendo,* disse Serrat, na mente do Slayer.
-
-*Está.*
-
-*Você está orgulhoso.*
-
-Slayer não respondeu.
-
-Mas também não negou.
-
-### Um banco no jardim
-
-Arthur não esperou a aula seguinte começar.
-
-Assim que o último aluno saiu, ele recolheu o caderno, colocou Sylvie no ombro, olhou para a rachadura na parede com alguma culpa e saiu pela porta lateral, apoiado na bengala, na direção do jardim que ficava atrás do prédio.
-
-*Como você acha que eu fui, Sylv?*
-
-Sylvie bocejou.
-
-*Eu não sei. Eu estava dormindo.*
-
-*Você estava acordada quando eu rachei a parede.*
-
-*Eu acordei com o barulho. Depois dormi de novo.*
-
-*E quando o Deadpool explodiu a mão?*
-
-*Acordei. Dormi de novo.*
-
-*Você é uma péssima assistente.*
-
-*Eu sou uma ótima filha.*
-
-Arthur não teve como discordar.
-
-O jardim estava quase vazio àquela hora. Havia canteiros de flores azuis, uma fonte pequena no centro, alguns bancos de pedra à sombra de árvores antigas e uma brisa leve que trazia o cheiro de grama cortada. Arthur escolheu o banco mais afastado, sentou-se com um suspiro longo e encostou a bengala ao lado.
-
-Sylvie pulou do ombro dele para a grama e saiu correndo atrás de uma borboleta amarela.
-
-Arthur esticou as pernas e olhou para o céu.
-
-— Eu acho que essa é a parte boa de ser professor — disse ele, para ninguém. — Eu posso terminar a aula na hora que eu quiser.
-
-— Este lugar está ocupado?
+"Bom dia, Bela Adormecida."
 
 Arthur virou a cabeça.
 
-Kathyln estava parada ao lado do banco, com os livros nos braços e a mesma expressão serena de sempre.
+Dante estava encostado perto da mesa de sinuca, com um sorriso provocador e uma garrafa na mão.
 
-Arthur olhou para o banco vazio ao lado dele. Depois para ela.
+**Arthur:**
 
-— Sim, está.
+"Cala a boca e me manda uma garrafa de cerveja sem álcool."
 
-Kathyln piscou.
+**Dante:**
 
-Ficou olhando para o banco.
+"Nem um bom dia para o seu anfitrião?"
 
-Ficou olhando para ele.
+**Arthur:**
 
-E, pela primeira vez desde que Arthur a conhecia, a expressão perfeita da princesa do gelo se desmanchou numa confusão completa e absoluta, com as sobrancelhas franzidas e a boca levemente aberta, como se ela estivesse tentando resolver uma equação que não tinha solução.
+"Bom dia. Agora manda a versão sem álcool."
 
-— T-tô brincando — disse Arthur, rápido, chegando para o lado. — Pode sentar.
+Dante riu e jogou uma garrafa para ele.
 
-Kathyln se sentou.
+Arthur pegou-a no ar.
 
-Com as costas retas, os livros no colo e os olhos fixos na fonte.
+**Arthur:**
 
-Arthur ficou olhando para o perfil dela.
+"Finalmente alguém que entende minhas necessidades."
 
-*Eu nunca consigo saber o que essa garota está pensando.*
+**Doom Slayer:**
 
-— Foi uma boa aula — disse Kathyln.
+"Arthur."
 
-— Obrigado.
+A voz do Slayer veio de uma posição próxima à área de treinamento. Ele estava com os braços cruzados, observando a movimentação.
 
-Silêncio.
+**Arthur:**
 
-A borboleta amarela pousou na fonte. Sylvie saltou atrás dela, errou e caiu dentro da água com um *splash*.
+"Fala."
 
-— ...É isso? — perguntou Arthur.
+**Doom Slayer:**
 
-— Arthur.
+"A gente teve que trazer aquele merda do Lucas Wykes de volta, já que o irmão dele está vindo para cá."
 
-— Sim?!
+Arthur tomou um gole.
 
-Kathyln virou o rosto para ele.
+Fez uma expressão pensativa.
 
-— Tem uma coisa que eu quero te dizer há um tempo.
+**Arthur:**
 
-### Em nome da família Glayder
+"Sério? Tomara que ele tenha aprendido alguma coisa em Krieg, porque, se não, eu espanco ele. E foda-se se o irmão dele é um Lance."
 
-Arthur sentiu o próprio coração dar um salto completamente desnecessário.
+Ghost soltou uma risada abafada.
 
-*Espera aí. Será que é aquilo...?*
+**Doom Slayer:**
 
-Kathyln continuava olhando para ele, com os olhos escuros sérios e as mãos apertando os livros no colo.
+"Você vai ter oportunidade de descobrir."
 
-*A Kathyln também vai se confessar para mim?*
+**Arthur:**
 
-A cabeça dele, que tinha sobrevivido a guerras, reinos e vidas inteiras, começou a correr em pânico.
+"Ótimo. Estava mesmo precisando de um motivo para sair dessa festa."
 
-*E se as duas começarem uma guerra por minha causa? A princesa de Elenoir e a princesa de Sapin? A diretora Goodsky disse que não queria ver uma guerra civil causada por mim. O que eu vou fazer? O que eu vou falar? O Slayer vai rir de mim por uma década...*
+**Dante:**
 
-*Papai, você está suando,* disse Sylvie, de dentro da fonte.
+"Você acabou de chegar e já está falando em sair?"
 
-*Fica quieta, Sylv.*
+**Arthur:**
 
-Kathyln se levantou do banco.
+"Eu falei que precisava de um motivo. Não falei que precisava ser hoje."
 
-Ficou de pé diante dele, colocou os livros de lado, juntou as mãos na frente do corpo e se curvou. Uma reverência profunda e perfeita, do tipo que a realeza só fazia diante de outros reis.
+Deadpool apareceu entre os dois.
 
-— Art — disse ela, com a cabeça baixa —, em nome da minha família, eu peço as minhas sinceras desculpas. Tanto pelo que aconteceu com o Sebastian na casa de leilões quanto pelo comportamento inadequado do meu pai depois disso. E também pelo mal-entendido que aconteceu naquele beco, quando o meu irmão agiu de maneira errada na situação... Enfim, a nossa família, de várias maneiras, prejudicou...
+**Deadpool:**
 
-— O que você está fazendo?
+"Esse é o nosso Arthur! Chegou, pediu cerveja sem álcool, ameaçou um Wykes e já está pronto para cometer decisões financeiras questionáveis."
 
-Kathyln levantou a cabeça.
+Arthur apontou a garrafa para ele.
 
-Arthur estava olhando para ela com uma expressão que ela não soube interpretar. Uma mistura de alívio, vergonha e alguma coisa que parecia muito com vontade de rir.
+**Arthur:**
 
-— Eu estou pedindo desculpas.
+"Falando nisso, cadê o restante das bebidas?"
 
-— Ah! Nada demais...! Quer dizer... — Arthur esfregou a nuca. — De qualquer modo, eu fiquei um pouco surpreso que você ainda se lembre de acontecimentos tão pouco importantes de quatro anos atrás.
+Deadpool colocou a mão no peito, fingindo estar ofendido.
 
-— Não foram pouco importantes.
+**Deadpool:**
 
-Kathyln voltou a se sentar. Dessa vez, um pouco mais perto.
+"Você nem perguntou como eu estou."
 
-— Eu sempre tratei o meu pai com respeito — disse ela, olhando para as próprias mãos. — Mas... naquele dia, eu fiquei decepcionada com ele.
+**Arthur:**
 
-Arthur ficou em silêncio por um momento.
+"Como você está?"
 
-— Mesmo assim, você não precisa pedir desculpas em nome da sua família.
+**Deadpool:**
 
-— Entretanto, eu pensei que seria melhor assim... — Ela levantou os olhos para ele. — Porque nós somos amigos.
+"Emocionado. Obrigado por perguntar. Agora, sobre a princesa..."
 
-Arthur piscou.
+O sorriso de Arthur desapareceu.
 
-— Amigos? É isso que nós somos?
+**Arthur:**
 
-— O meu irmão me disse que compartilhar contato físico só é feito com amigos. — Kathyln falou aquilo com a seriedade de quem cita um tratado diplomático. — E hoje de manhã eu segurei o seu braço por quatro minutos e meio.
+"Nem vem. Não vou entrar nesse assunto."
 
-— Haa... — Arthur passou a mão no rosto. — Entendo...
+Soap, que estava próximo de Ghost, ouviu a conversa.
 
-*O Curtis,* pensou ele. *Eu vou ter uma conversa com o Curtis.*
+**Soap:**
 
-Kathyln ficou em silêncio de novo, mas não era o mesmo silêncio de antes. Era um silêncio de quem estava pensando muito.
+"Ah, não fode, Arthur. Fala logo. Vocês ficaram quase duas horas naquela sala de treinamento e ela saiu toda feliz."
 
-*Estranho,* pensou ela, olhando para o garoto ao lado dela, que agora tentava tirar uma raposinha encharcada de dentro da fonte com a ponta da bengala. *Eu cresci culpando a minha linhagem. A minha magia. Até a minha aparência. Culpando tudo isso por ter roubado a minha liberdade. Por ninguém se aproximar de mim de verdade.*
+**Dante:**
 
-— Eu não sei se ajudar as pessoas é o bastante para que elas virem amigas — disse Arthur, puxando Sylvie para fora da água pela cauda e recebendo uma sacudida de água fria bem na cara.
+"Não vai falar que perdeu a virgindade ontem, né?"
 
-*E, mesmo assim,* continuou Kathyln, olhando para ele, *como pode um garoto tão talentoso e tão requisitado, tão investigado e tão julgado por todo mundo, ser tão... brilhante?*
+Arthur quase engasgou com a bebida.
 
-Arthur, encharcado, com uma raposinha pingando no colo e uma bengala na mão, a olhou com a expressão mais derrotada do mundo.
+**Arthur:**
 
-Kathyln riu.
+"Porra, Dante! Ela tem o quê? Quinze anos. É lógico que não."
 
-Foi um som pequeno. Curto. Quase uma tosse. Mas foi uma risada.
+Dante ergueu as mãos.
 
-Arthur ficou completamente imóvel.
+**Dante:**
 
-— Espera. Eu ouvi errado? — Ele se inclinou para a frente, olhando para o rosto dela. — Kathyln! A famosa princesa do gelo acabou de rir?
+"Calma, garoto. Só estou perguntando."
 
-Kathyln desviou o rosto, e as orelhas dela ficaram levemente cor-de-rosa.
+**Arthur:**
 
-— De qualquer forma — disse ela, rápido demais —, a aula de hoje foi muito produtiva. Como os resultados de dois feitiços de bala de vento puderam ser tão diferentes? O primeiro era pequeno, mas o segundo...
+"Pergunta outra coisa."
 
-Arthur estreitou os olhos.
+**Deadpool:**
 
-— Então o seu objetivo desde o começo era perguntar sobre a aula?
+"Então vocês ficaram duas horas fazendo o quê? Aula de matemática?"
 
-— N-não! — Kathyln se virou para ele, e pela primeira vez a voz dela subiu meio tom. — Você entendeu errado! Eu só estava mudando o assunto da conversa!
+**Arthur:**
 
-— Relaxa, princesa. Eu estava brincando.
+"Treinando."
 
-Arthur se levantou, sacudiu a água do uniforme, pegou a bengala e se apoiou nela.
+**Soap:**
 
-— Mas seria injusto da minha parte dar uma dica tão importante assim, de graça, para a melhor aluna da minha turma. — Ele piscou para ela. — Pensa mais um pouco. Você já fez a metade do caminho hoje de manhã. Só não percebeu ainda.
+"Duas horas?"
 
-E foi embora pelo caminho do jardim, *toc, toc, toc*, deixando Kathyln sentada no banco com a boca levemente aberta.
+**Arthur:**
 
-Sylvie, no entanto, não foi com ele.
+"Sim."
 
-A raposinha ficou sentada na grama, pingando, ao lado do pé de Kathyln, olhando para a princesa com a cabeça inclinada.
+**Dante:**
 
-Kathyln olhou para ela.
+"Com a porta fechada?"
 
-Depois, devagar, estendeu a mão e fez um carinho atrás das orelhas molhadas.
+**Arthur:**
 
-— Fofa — disse ela, baixinho.
+"Sim."
 
-Sylvie fechou os olhos, satisfeita.
+**Deadpool:**
 
-*Papai,* disse ela, na mente de Arthur, que já estava do outro lado do jardim. *Eu gosto da tia Kathyln.*
+"E ela saiu sorrindo?"
 
-*Eu também, Sylv.*
+**Arthur:**
 
-*Mais do que da tia Tessia?*
+"Sim."
 
-Arthur tropeçou na bengala.
+Os três ficaram em silêncio por alguns segundos.
 
-*Vem logo, Sylv.*
+**Deadpool:**
 
-### A aula do Gideon
+"Interessante."
 
-A aula seguinte era Princípios Básicos de Artefatos, num laboratório do prédio de pesquisa cheio de bancadas de pedra, prateleiras de cristais, ferramentas que Arthur não conhecia e um cheiro permanente de metal quente e tinta de runa.
+**Arthur:**
 
-Quando ele entrou, apoiado na bengala, com Sylvie ainda úmida no ombro, a sala inteira cochichou.
+"Eu odeio vocês."
 
-— É ele.
+Dante começou a rir.
 
-— O primeiranista professor.
+**Arthur:**
 
-— Dizem que ele rachou a parede do anfiteatro.
+"Não estou a fim de avançar tão rápido no nosso relacionamento. Ela já sabe que eu sou um reincarnado e, por enquanto, isso já é coisa demais para ela guardar como segredo e também processar."
 
-— Dizem que ele entrou de braço dado com a princesa Kathyln.
+O tom dele ficou um pouco mais sério.
 
-— Dizem que a princesa riu.
+**Arthur:**
 
-— Isso é mentira. A princesa não ri.
+"Eu não vou pressionar a Tessia. Ela já está tentando entender uma coisa enorme sobre mim. Não preciso transformar isso numa segunda montanha para ela escalar."
 
-Arthur ignorou todo mundo e se sentou no lugar de sempre, ao lado de uma garota de cabelo verde preso num coque desarrumado, com óculos grandes e redondos e as mãos manchadas de tinta de runa até os pulsos.
+Soap assentiu.
 
-Emily Watsken se inclinou na direção dele assim que ele se sentou.
+**Soap:**
 
-— Ei... — sussurrou ela, olhando para a bengala. — Eu ouvi dizer que você se machucou no primeiro dia de aula... Está tudo bem?
+"Tá certo."
 
-— Agora estou melhor.
+Deadpool levantou um dedo.
 
-— Como você se machucou?
+**Deadpool:**
 
-Arthur abriu a boca para responder alguma coisa vaga.
+"Anotado. Nosso Arthur está desenvolvendo maturidade emocional."
 
-Um pedaço de giz cruzou a sala zunindo e acertou a bancada entre os dois, a dois dedos da mão de Emily, se quebrando em três pedaços.
+**Arthur:**
 
-Lá na frente, Gideon estava com o braço ainda estendido e os óculos de proteção na testa.
+"Vai tomar no cu."
 
-— Ei, senhorita Watsken. — Ele não levantou a voz. Não precisava. — A senhorita poderia descrever, para a turma, os principais componentes de um artefato de geração de luz?
+**Dante:**
 
-Emily ficou em pé num pulo, ajeitou os óculos no nariz e respondeu sem nem respirar.
+"Essa parte continua igual."
 
-— Sim, professor. Os artefatos geradores de luz são feitos de cristais de mana e fluorenita, que são os materiais básicos. A fluorenita é muito extraída fora de Sapin, mas também é encontrada no reino de Darv, nas minas do sul, e é ela que converte a mana do cristal em luminosidade constante, enquanto a matriz rúnica regula a intensidade e a...
+Arthur terminou de abrir a garrafa.
 
-— Ok, ok, ok! — Gideon levantou as duas mãos. — Eu só perguntei o básico! Senta!
+**Arthur:**
 
-Emily se sentou, vermelha.
+"Mas, deixando isso de lado, cadê as bebidas dessa porra?"
 
-Gideon olhou para Arthur por cima dos óculos.
+Doom Slayer virou a cabeça na direção de uma mesa.
 
-— E você, pirralho. Pare de distrair os meus alunos com a sua bengala trágica.
+Havia várias caixas empilhadas.
 
-— Eu não fiz nada.
+**Doom Slayer:**
 
-— Você existe. Já é distração suficiente.
+"Lá."
 
-A turma riu.
+Arthur olhou.
 
-Arthur afundou um pouco na cadeira.
+E sorriu.
 
-O resto da aula foi uma explicação longa e apaixonada, quase gritada, sobre matrizes rúnicas, condutores de mana e os dezessete jeitos diferentes de um artefato explodir na cara de quem o constrói. Gideon desenhou no quadro com tanta força que quebrou quatro pedaços de giz. Ao final, anunciou, com um sorriso perverso, que cada aluno teria que entregar um artefato gerador de luz funcional até o fim do mês.
+**Arthur:**
 
-A turma inteira gemeu.
+"Agora sim."
 
-Quando o sino tocou, Emily jogou a cabeça para trás na cadeira.
+### a música aumenta — e a situação piora
 
-— Ufa, aquele velhote! Já está mandando projeto nas primeiras aulas!
+Do outro lado do salão, Kojou Akatsuki estava diante de um enorme painel de som.
 
-— Ele é sempre assim?
+Ele segurava um dispositivo conectado ao sistema musical da base. Na tela estavam abertas as duas playlists que Arthur havia separado como referência para a festa.
 
-— Sempre. — Emily começou a guardar as ferramentas numa bolsa cheia de bolsinhos. — Mas tudo bem. Eu já montei alguns LPAs, sabe? Artefatos produtores de luz. Para passar o tédio nas férias. — Ela hesitou, olhando para ele de lado. — Como você faltou algumas aulas por causa do... do machucado... eu posso te dar um dos meus.
+Kojou olhou para a multidão.
 
-Arthur se virou para ela.
+**Kojou Akatsuki:**
 
-— Sério?
+"Tá liberada a putaria!"
 
-— S-sim! Eu deixei eles no meu dormitório, então vou lá pegar e...
+Algumas pessoas começaram a gritar.
 
-— Obrigado! — Arthur segurou as duas mãos dela, manchadas de tinta. — Você é a minha salvadora!
+Kojou abriu a mistura das playlists e deixou a sequência preparada.
 
-Emily ficou da cor de um tomate maduro.
+**Kojou Akatsuki:**
 
-Sylvie, no ombro de Arthur, abriu um olho.
+"Ninguém vai dormir nessa porra hoje, entendido?"
 
-*Você tem que fazer as lições sozinho, papai!*
+A resposta veio em um coro de gritos, assobios e gargalhadas.
 
-*Eu vou fazer. Eu só vou estudar o modelo dela.*
+A música começou.
 
-*Isso é cola.*
+O volume subiu.
 
-*Isso é pesquisa.*
+As luzes mudaram.
 
-*É cola com uniforme.*
+As paredes receberam projeções que acompanhavam o ritmo, e o salão inteiro pareceu se transformar em um festival.
 
-Arthur parou.
+Arthur olhou para o painel.
 
-*Você andou passando tempo demais com o Deadpool.*
+**Arthur:**
 
-Antes que ele pudesse soltar as mãos de Emily, a porta do laboratório se abriu de uma vez.
+"Se é para fazer merda, faz direito! Bota essa porra no talo, aumenta o som no máximo!"
 
-— Ah, você estava aqui! — Elijah entrou, um pouco ofegante, com os óculos tortos e um envelope na mão. — Eu te procurei pelo campus inteiro! A diretora Goodsky...
+Kojou ergueu o polegar.
+
+**Arthur:**
+
+"E, Dante, me joga mais uma garrafa de cerveja sem álcool!"
+
+**Dante:**
+
+"Você acabou de pegar uma!"
+
+**Arthur:**
+
+"Essa já está quase acabando!"
+
+**Soap:**
+
+"Bora curtir, Ghost! Puxa uma garrafa de cerveja aí, pô!"
+
+Ghost olhou para Soap.
+
+**Ghost:**
+
+"Você sabe que isso vai terminar mal."
+
+**Soap:**
+
+"É exatamente por isso que eu vim."
+
+Nas mesas, os integrantes das equipes começaram a ocupar os espaços.
+
+Uma disputa de cartas se formou perto da área de descanso. Em outra mesa, alguns membros das equipes de reconhecimento discutiam quem conseguiria vencer uma competição de reflexos. Os integrantes das equipes mecanizadas acompanhavam as brincadeiras, enquanto Optimus Prime tentava manter um mínimo de organização.
+
+Não conseguiu.
+
+Bumblebee já estava dançando.
+
+BT observava a movimentação.
+
+**BT-7274:**
+
+"Jack Cooper. A atividade social atual parece apresentar uma probabilidade elevada de decisões irracionais."
+
+**Jack Cooper:**
+
+"Você está começando a entender como funciona uma festa."
+
+**BT-7274:**
+
+"Compreendido. Devo participar de uma decisão irracional?"
+
+Jack olhou para a mesa de jogos.
+
+**Jack Cooper:**
+
+"Começa tentando ganhar no jogo de cartas."
+
+BT inclinou a cabeça.
+
+**BT-7274:**
+
+"Analisando as regras."
+
+Alguns segundos depois, BT estava segurando as cartas com uma precisão mecânica absurda.
+
+Ninguém conseguiu vencer.
+
+### a investigação no andar de cima
+
+Enquanto o nível A se transformava em uma zona de completa desordem, a situação no andar superior era bem diferente.
+
+Tessia estava sentada perto da janela, acompanhando parte da aula, mas sua atenção havia começado a se desviar.
+
+Ela olhou para Arthur.
+
+Ou, pelo menos, para aquilo que acreditava ser Arthur.
+
+O clone estava sentado em seu lugar, acompanhando a aula com uma expressão mais séria do que a habitual.
+
+Tessia franziu a testa.
+
+Alguma coisa não parecia certa.
+
+Ela se aproximou um pouco.
+
+**Tessia:**
+
+"Arthur?"
+
+O clone virou a cabeça.
+
+**Clone de Arthur:**
+
+"Sim?"
+
+**Tessia:**
+
+"Você está bem?"
+
+**Clone de Arthur:**
+
+"Estou. Por quê?"
+
+**Tessia:**
+
+"Não sei. Você parece diferente."
+
+**Clone de Arthur:**
+
+"Estou prestando atenção na aula."
+
+Tessia piscou.
+
+**Tessia:**
+
+"Isso é o que está me preocupando."
+
+O clone ficou em silêncio por um instante.
+
+**Clone de Arthur:**
+
+"Você tem alguma reclamação sobre minha conduta acadêmica?"
+
+Tessia cruzou os braços.
+
+**Tessia:**
+
+"Você está sendo educado demais."
+
+O clone olhou para o professor.
+
+**Clone de Arthur:**
+
+"Estou tentando melhorar."
+
+Tessia não pareceu convencida.
+
+A professora Glory também havia percebido algo.
+
+Ela observou Arthur por alguns segundos.
+
+**Professora Glory:**
+
+"Tessia, o Arthur está estranho, não está?"
+
+Tessia olhou para a professora.
+
+**Tessia:**
+
+"Agora que você falou, estou sentindo que ele está um pouco mais fraco. E a Sylvie não está com ele também. Espera... será que ele está matando aula?"
+
+**Professora Glory:**
+
+"Como ele iria matar aula se está aqui?"
+
+**Tessia:**
+
+"A Baluarte é quase uma biblioteca infinita de técnicas de outros mundos e do nosso também."
+
+Glory ergueu uma sobrancelha.
+
+**Professora Glory:**
+
+"Você acha que ele iria fugir de uma aula assim?"
+
+Tessia olhou para o clone mais uma vez.
+
+**Tessia:**
+
+"Bom... você quer ir lá conferir?"
+
+**Professora Glory:**
+
+"Estou começando a achar que você está procurando um motivo para não prestar atenção na aula."
+
+**Tessia:**
+
+"Talvez."
+
+Nesse momento, Claire Bladeheart se aproximou.
+
+**Claire Bladeheart:**
+
+"Aonde vocês duas estão indo?"
+
+**Tessia:**
+
+"Vou procurar o Arthur. Acho que ele está fugindo da aula."
+
+Claire olhou na direção do clone.
+
+**Claire Bladeheart:**
+
+"Mas ele está ali."
+
+**Tessia:**
+
+"Eu sei. É justamente isso que está estranho."
+
+Claire observou o rapaz.
+
+**Claire Bladeheart:**
+
+"Também vou. Ele é meio estranho quando se fala em técnicas. Talvez esteja fazendo alguma coisa."
+
+Curtis Glayder, que havia escutado a conversa, se aproximou.
+
+**Curtis Glayder:**
+
+"Ah, também vou junto. Ficar aqui esperando não faz meu tipo."
+
+A professora Glory suspirou.
+
+**Professora Glory:**
+
+"Vocês estão me arrastando para uma investigação durante o horário de aula."
+
+**Tessia:**
+
+"A senhora não quer descobrir?"
+
+Glory ficou em silêncio.
+
+Depois sorriu.
+
+**Professora Glory:**
+
+"Quero."
+
+### o elevador e o som do desastre
+
+Enquanto os quatro seguiam na direção do alojamento da Baluarte, o caos lá embaixo já estava em outro nível.
+
+O som havia aumentado tanto que Elijah, ao retornar para buscar um material que havia esquecido, conseguiu escutá-lo antes mesmo de entrar no corredor.
 
 Ele parou.
 
-Olhou para Arthur. Olhou para Emily. Olhou para as mãos dos dois.
+Olhou para o elevador.
 
-Emily soltou as mãos de Arthur como se estivessem pegando fogo.
+Olhou para a escada.
 
-— Oh! O-oi!
+**Elijah:**
 
-Elijah ajeitou os óculos.
+"Não..."
 
-— Oi.
+A porta abriu.
 
-Silêncio.
+Tessia apareceu acompanhada de Claire, Curtis e Glory.
 
-Arthur olhou de um para o outro. Elijah, de óculos, cabelo desgrenhado, a camisa do uniforme meio para fora da calça e um livro de Teoria de Artefatos debaixo do braço. Emily, de óculos, cabelo desgrenhado, as mãos cheias de tinta e uma bolsa cheia de ferramentas pendurada no ombro.
+**Tessia:**
 
-*Os dois são muito parecidos...*
+"Oi, Elijah. Você viu o Arthur?"
 
-— Elijah, esta aqui é a Emily — disse Arthur. — Emily, este é o Elijah. Meu colega de quarto.
+Elijah ficou imóvel por um breve instante.
 
-— Pra-prazer em te conhecer! — disse Emily.
+**Elijah:**
 
-— O prazer é todo meu! — disse Elijah, rápido demais, estendendo a mão.
+"Não. Eu acabei de chegar para buscar um material que tinha esquecido."
 
-Emily olhou para a mão dele. Depois para as próprias mãos manchadas de tinta. Hesitou.
+**Tessia:**
 
-Elijah percebeu, olhou para a própria mão, que tinha uma queimadura antiga de ferro de solda no dedão, e sorriu.
+"Você sabe onde ele está?"
 
-— Eu também mexo com artefatos.
+**Elijah:**
 
-Emily apertou a mão dele.
+"Não. Mas tenho uma ideia de onde ele pode estar."
 
-Arthur sentiu uma satisfação muito grande e muito silenciosa.
+**Claire Bladeheart:**
 
-— Então, Elijah. A diretora?
+"Isso não é exatamente uma resposta."
 
-— Verdade! — Elijah se virou para ele, sem soltar a mão de Emily. — A diretora Goodsky te chamou para ir até a sala de treinamento. Agora.
+**Elijah:**
 
-— Entendi. — Arthur pegou a bengala, colocou a bolsa no ombro e foi até a porta. — Então espero que vocês dois se conheçam melhor. Até logo.
+"É a melhor que tenho."
 
-— Até... — começou Emily.
+Tessia olhou na direção do elevador.
 
-— Até! — completou Elijah.
+**Tessia:**
 
-E, quando Arthur fechou a porta do laboratório atrás de si, ainda ouviu a voz de Emily perguntando, tímida:
+"Então vamos descobrir."
 
-— Você conhece fluorenita de Darv?
+Todos seguiram para as portas.
 
-E a de Elijah, empolgada demais:
+Quando o elevador começou a descer, a música ficou cada vez mais alta.
 
-— Eu tenho uma pedra inteira debaixo da cama!
+Primeiro, Curtis tentou identificar o ritmo.
 
-### O campo de treinamento da diretoria
+Depois desistiu.
 
-Uma das criadas da diretoria estava esperando por ele no corredor do prédio administrativo.
+**Curtis Glayder:**
 
-Era uma mulher mais velha, de uniforme cinza e expressão neutra, que não disse uma palavra durante todo o caminho. Ela o levou até a mesma porta da manhã, a de moldura dourada coberta de runas, abriu-a com uma chave de cristal, fez uma reverência curta e foi embora.
+"Mas que música é essa?"
 
-Arthur atravessou a porta.
+**Professora Glory:**
 
-O campo estava diferente à tarde. O sol caía de lado, deixando a grama dourada e as sombras das árvores compridas. A barreira continuava escorrendo pelas bordas como uma cachoeira silenciosa, agora tingida de laranja pela luz. Ao longe, perto das árvores, um dos Tobis caminhava em círculos lentos, com o joelho visivelmente remendado, carregando uma pilha de alvos de treino de um lado para o outro como um jardineiro de metal.
+"Não faço ideia, mas, pelo nível do barulho, parece que está acontecendo uma festa."
 
-E, no centro do campo, sentada de pernas cruzadas sobre a grama, de olhos fechados, estava Tessia.
+**Tessia:**
 
-Ela vestia um manto branco de meditação, simples, com o cabelo cor de prata solto sobre os ombros. As mãos estavam apoiadas nos joelhos, e, ao redor dela, a mana do ar se movia devagar, em espirais verdes e quase invisíveis, como folhas carregadas pelo vento.
+"Não sei se é festa ou o que caramba está acontecendo, mas, se o Arthur estiver no meio disso, eu vou matar ele."
 
-Sylvie levantou a cabeça no ombro de Arthur.
+Claire olhou para o chão.
 
-*Tia Tessia!*
+**Claire Bladeheart:**
 
-Tessia abriu os olhos.
+"Tô sentindo cheiro de álcool."
 
-Ela não podia ouvir Sylvie. Ninguém podia, a não ser Arthur. Mas viu a raposinha balançando o rabo no ombro dele e sorriu.
+Tessia fechou os olhos.
 
-— Oi, Sylvie.
+**Tessia:**
 
-Depois olhou para Arthur, e o sorriso ficou um pouco mais tímido.
+"Tomara que ele não esteja no meio disso."
 
-— Oi, Art.
+Elijah não respondeu.
 
-— Oie.
+O elevador continuou descendo.
 
-Arthur olhou ao redor. Para a grama, para as árvores, para o Tobi carregando alvos.
+A música aumentou mais uma vez.
 
-— Onde está a diretora Goodsky?
+E então as portas se abriram.
 
-— Surgiu alguma coisa, e ela saiu às pressas agora há pouco. — Tessia apontou para a porta dourada. — Disse para começarmos sem ela.
+### a porta se abre — bem-vindos ao inferno
 
-Arthur ficou em silêncio por um momento.
+O primeiro impacto foi sonoro.
 
-*Hmm,* pensou ele. *Eu fui pego numa armadilha.*
+A música atingiu os quatro como se alguém tivesse aberto a porta de um festival inteiro dentro de uma sala.
 
-— De qualquer modo — disse Tessia, ajeitando o manto e voltando a fechar os olhos —, vamos começar?
+O segundo impacto foi visual.
 
----
+Luzes atravessavam o salão. Havia pessoas dançando, mesas ocupadas, jogos acontecendo simultaneamente e uma quantidade absurda de comida espalhada pelo espaço.
 
-Assimilar a vontade de uma fera não era algo que um mago pudesse fazer sozinho, trancado num quarto, como um eremita meditando no alto de uma montanha.
+O terceiro impacto foi perceber que ninguém parecia preocupado com a própria dignidade.
 
-Era uma luta.
+Perto da mesa de sinuca, Arthur estava discutindo com Dante.
 
-A vontade do guardião da floresta de Elderwood, que Arthur tinha entregado a Tessia anos antes, era antiga, orgulhosa e selvagem. Ela não queria ser parte de alguém. Queria ser o alguém. E, cada vez que Tessia tentava trazê-la para dentro de si, a vontade empurrava de volta, tentando assumir o controle do corpo dela, da mana dela, da mente dela.
+**Arthur:**
 
-Era exatamente isso que tinha acontecido na aula da professora Glory. A vontade tinha empurrado com força demais, num momento em que o corpo de Tessia estava cansado demais para resistir.
+"Dante, seu filho da puta, joga direito sinuca!"
 
-Um mago com o mesmo atributo da fera podia aliviar esse fardo, até certo ponto. Podia servir de âncora. De ponte.
+**Dante:**
 
-E Arthur não tinha um atributo só. Tinha os quatro.
+"Tu que é ruim e fica reclamando!"
 
-Ele se sentou na grama diante dela, de pernas cruzadas, com a bengala de lado, e estendeu as duas mãos. Tessia colocou as dela sobre as dele, com as palmas para baixo.
+**Arthur:**
+
+"Deadpool, traz mais uma dose de refrigerante aqui, porque eu preciso vencer esse corno!"
+
+Deadpool ergueu uma garrafa.
+
+**Deadpool:**
+
+"MANDANDO UMA FRESQUINHA!"
+
+Arthur apontou para Dante.
+
+**Arthur:**
+
+"QUEIMA, SUA PUTA!"
+
+Deadpool começou a rir.
+
+**Deadpool:**
+
+"Jogou Battlefield 4, né, seu puto?"
+
+**Arthur:**
+
+"É lógico! Vamos apostar 15k que eu ganho de tu, Dante!"
+
+Dante colocou algumas fichas sobre a mesa.
+
+**Dante:**
+
+"Sério? Só isso? Então aqui vão 25k na mesa!"
+
+Os quatro que haviam saído do elevador permaneceram parados.
+
+Tessia olhou para Claire.
+
+Claire olhou para Curtis.
+
+Curtis olhou para Glory.
+
+A professora olhou novamente para Arthur.
+
+**Tessia:**
+
+"Meu Deus do céu... o que está acontecendo aqui?"
+
+**Claire Bladeheart:**
+
+"Tá explicado por que o Arthur faltou."
+
+**Professora Glory:**
+
+"Será que é tranquilo a gente ficar só olhando?"
+
+**Tessia:**
+
+"Ah, mas eu não vou ficar olhando, não!"
+
+Ela começou a caminhar na direção dele.
+
+Arthur, concentrado na mesa de sinuca, inclinou-se para observar uma jogada.
+
+Dante tentou posicionar uma bola.
+
+Arthur percebeu.
+
+**Arthur:**
+
+"Olha a mensagem!"
+
+Ele se levantou e deu uma voadora no ar, fazendo uma movimentação exagerada na direção de Dante, que recuou por puro reflexo.
+
+**Dante:**
+
+"EU NEM TINHA TRAPACEADO!"
+
+**Arthur:**
+
+"Nem fode! Eu vi você tentando jogar a bola no buraco!"
+
+**Dante:**
+
+"Isso se chama estratégia!"
+
+**Arthur:**
+
+"Isso se chama roubo!"
+
+Deadpool se aproximou da mesa.
+
+**Deadpool:**
+
+"Senhoras e senhores, estamos presenciando uma disputa jurídica de alto nível. De um lado, o acusado Dante, conhecido por manipulação de resultados. Do outro, Arthur, conhecido por resolver problemas com chutes no ar."
+
+Tessia finalmente chegou perto.
+
+**Tessia:**
+
+"Arthur, você está bem?"
+
+Arthur virou a cabeça.
+
+Por um segundo, pareceu tentar entender por que ela estava ali.
+
+Depois abriu um sorriso.
+
+**Arthur:**
+
+"Tô bem sim, amor."
+
+Antes que Tessia pudesse responder, ele se aproximou e a beijou na boca.
+
+Foi um gesto impulsivo, sem qualquer preparação.
+
+Tessia ficou surpresa.
+
+Ela recuou um pouco, levando os dedos aos próprios lábios.
+
+Arthur piscou algumas vezes, como se a própria ação tivesse levado alguns segundos para chegar à consciência dele.
+
+**Arthur:**
+
+"Bora ganhar essa porra agora, é questão de honra!"
+
+Tessia continuou olhando para ele, ainda surpresa.
+
+Claire aproximou-se discretamente.
+
+**Claire Bladeheart:**
+
+"Arthur..."
+
+A professora Glory cruzou os braços.
+
+**Professora Glory:**
+
+"Tô começando a achar que o Arthur está fora de si."
+
+Dante observou a cena.
+
+**Dante:**
+
+"Eu acho que ele está tendo uma manhã produtiva."
+
+**Tessia:**
+
+"Dante, não ajuda."
+
+**Deadpool:**
+
+"Eu não vi nada. Sou apenas uma testemunha de acontecimentos históricos."
+
+Tessia olhou novamente para Arthur.
+
+Ele já estava tentando reorganizar as bolas de sinuca.
+
+**Tessia:**
+
+"Depois nós vamos conversar."
+
+**Arthur:**
+
+"Claro, amor."
+
+Ela fechou os olhos.
+
+**Tessia:**
+
+"Não começa."
+
+### a repetição de um evento histórico
+
+Anos Voldigoad observava a situação de longe.
+
+Tinha uma taça na mão e a expressão de alguém que já havia previsto o desastre, mas não tinha vontade nenhuma de impedir.
+
+**Anos Voldigoad:**
+
+"Eu sabia que ia dar merda se a gente repetisse outro evento histórico."
+
+Doom Slayer estava perto de uma das mesas.
+
+**Doom Slayer:**
+
+"Esse aqui está mais calmo que o outro. A gente ainda não transformou Xyrus inteira em neblina para zoar."
+
+Leon S. Kennedy ergueu a cabeça.
+
+**Leon S. Kennedy:**
+
+"Nisso o Slayer tem razão. Aliás, quando vai começar a competição de verdade ou desafio com shot?"
+
+Gilgamesh virou lentamente a cabeça.
+
+**Gilgamesh:**
+
+"Era isso que você estava preocupado? Então beleza. Que comece a baixaria nível 10!"
+
+Ele ergueu uma das mãos.
+
+Atrás dele, uma sequência de mesas foi reorganizada. Sobre elas estavam 150 garrafas de bebidas sem álcool e mais de 50 caixas de reposição.
+
+Alguns convidados começaram a assobiar.
+
+**Gilgamesh:**
+
+"Aqui temos uma mesa com 150 garrafas e mais de 50 caixas para repor tudo isso. Bora ver quem consegue continuar de pé! Regras?"
+
+Kratos, que estava próximo à churrasqueira, respondeu com a mesma seriedade com que daria uma ordem em combate.
+
+As bebidas da mesa do jogo eram sucos, refrigerantes e coquetéis sem álcool. As bebidas alcoólicas ficaram numa área separada, reservada aos adultos; os estudantes receberam apenas as opções sem álcool. Qualquer pessoa podia passar a vez sem pressão, e Ratchet interromperia o jogo se alguém precisasse descansar.
+
+**Kratos:**
+
+"Mentiu? Dois goles de suco. Verdade? Aponta alguém. Se essa pessoa não quiser responder, toma cinco goles de uma bebida sem álcool. Se for desafio, são dez."
+
+Arthur levantou a garrafa.
+
+**Arthur:**
+
+"Gostei disso! Mas sobe, duplica tudo para duas vezes!"
+
+Dante olhou para ele.
+
+**Dante:**
+
+"Você acabou de chegar."
+
+**Arthur:**
+
+"E já estou contribuindo."
+
+**Deadpool:**
+
+"Uma contribuição financeira, emocional e hepática."
+
+Arthur ignorou.
+
+**Arthur:**
+
+"Quer participar, professora? Eu mando um clone lá para cima se você quiser. Isso vale para todo mundo também."
+
+Glory olhou para a mesa.
+
+Depois olhou para os estudantes que a acompanhavam.
+
+**Professora Glory:**
+
+"Você está oferecendo clones para substituir as pessoas nas aulas?"
+
+**Arthur:**
+
+"Sim."
+
+**Curtis Glayder:**
+
+"Isso funcionaria?"
+
+**Arthur:**
+
+"Funcionou comigo."
+
+Elijah olhou para Arthur.
+
+**Elijah:**
+
+"Eu não diria que funcionou. Eu diria que ainda estamos esperando a Tessia descobrir."
+
+**Tessia:**
+
+"Descobrir o quê?"
+
+Elijah ficou imóvel.
+
+**Arthur:**
+
+"Nada."
+
+**Deadpool:**
+
+"Essa resposta foi tão convincente quanto uma placa dizendo 'não entre' em uma sala pegando fogo."
+
+Glory começou a sorrir.
+
+**Professora Glory:**
+
+"Arthur, você consegue fazer um clone meu?"
+
+**Arthur:**
+
+"Consigo."
+
+**Professora Glory:**
+
+"E um do Curtis?"
+
+**Arthur:**
+
+"Também."
+
+Curtis ergueu uma sobrancelha.
+
+**Curtis Glayder:**
+
+"Isso parece conveniente demais."
+
+**Professora Glory:**
+
+"Então vamos aproveitar."
+
+Tessia olhou para a professora.
+
+**Tessia:**
+
+"A senhora vai mesmo participar disso?"
+
+**Professora Glory:**
+
+"Eu sou professora, não uma estátua."
+
+Arthur estalou os dedos.
+
+Dois clones de madeira surgiram, assumindo as aparências de Glory e Curtis.
+
+Os dois estavam tão semelhantes aos originais que, à primeira vista, seria impossível distingui-los.
+
+**Clone de Glory:**
+
+"Vou retornar para a sala."
+
+**Clone de Curtis:**
+
+"Eu também."
+
+Curtis olhou para a própria cópia.
+
+**Curtis Glayder:**
+
+"É estranho ouvir minha voz vindo de outra pessoa."
+
+**Arthur:**
+
+"Você se acostuma."
+
+**Professora Glory:**
+
+"Ótimo. Agora alguém me explica onde fica a comida."
+
+Tessia suspirou.
+
+Ela sabia que aquele dia tinha acabado de sair completamente do controle.
+
+### a primeira rodada — perguntas que ninguém deveria fazer
+
+Deadpool subiu em uma das mesas e pegou um microfone.
+
+A música diminuiu um pouco.
+
+**Deadpool:**
+
+"ATENÇÃO, SEUS DESASTRES INTERDIMENSIONAIS! Está oficialmente aberta a primeira rodada do jogo mais perigoso desta sala: verdade ou desafio!"
+
+Uma sequência de aplausos e assobios respondeu.
+
+**Deadpool:**
+
+"As regras foram duplicadas por ordem do nosso querido Arthur. Mentiu? Quatro goles. Recusou verdade? Dez goles. Desafio? Vinte goles. As bebidas desta mesa não têm álcool, e ninguém precisa aceitar um desafio. Ninguém vai destruir a base nem transformar uma brincadeira em uma operação de resgate. Ratchet está aqui e já deixou claro que vai encerrar qualquer rodada se alguém passar mal."
+
+Ratchet ergueu a cabeça de uma mesa próxima.
+
+**Ratchet:**
+
+"Finalmente alguém demonstrou inteligência."
+
+**Deadpool:**
+
+"Ele está feliz. Acho que isso é um elogio."
+
+**Ratchet:**
+
+"Não é."
+
+**Deadpool:**
+
+"Viram? Ele me ama."
+
+Arthur pegou uma cadeira e sentou-se ao contrário nela.
+
+**Arthur:**
+
+"Começa logo!"
+
+Deadpool apontou para Leon.
+
+**Deadpool:**
+
+"Leon Kennedy! Verdade ou desafio?"
+
+**Leon:**
+
+"Verdade."
+
+**Deadpool:**
+
+"Você já passou por uma operação inteira pensando que estava no controle e descobriu depois que era o único idiota que não sabia o que estava acontecendo?"
+
+Leon olhou para ele.
+
+Ficou em silêncio.
+
+**Leon:**
+
+"Isso não é uma pergunta. É uma descrição de carreira."
+
+A sala inteira riu.
+
+**Chris Redfield:**
+
+"Ele não está mentindo."
+
+**Leon:**
+
+"Você está fora dessa."
+
+Deadpool virou-se para Chris.
+
+**Deadpool:**
+
+"Chris! Verdade ou desafio?"
+
+**Chris:**
+
+"Verdade."
+
+**Deadpool:**
+
+"Você já ficou preso em algum lugar por causa de uma porta?"
+
+Chris olhou para Leon.
+
+Leon começou a rir.
+
+**Chris:**
+
+"Não vou responder."
+
+**Deadpool:**
+
+"Então são dez!"
+
+Chris balançou a cabeça, pegando a bebida.
+
+**Chris:**
+
+"Eu deveria ter escolhido desafio."
+
+**Leon:**
+
+"Não teria sido melhor."
+
+A rodada continuou.
+
+Dante foi escolhido.
+
+**Arthur:**
+
+"Verdade ou desafio, seu corno?"
+
+**Dante:**
+
+"Desafio."
+
+Arthur apontou para a mesa de sinuca.
+
+**Arthur:**
+
+"Vai jogar contra mim de novo. Só que agora sem trapacear."
+
+**Dante:**
+
+"Isso não é um desafio. É uma revanche."
+
+**Arthur:**
+
+"Tem medo?"
+
+Dante sorriu.
+
+**Dante:**
+
+"Você vai perder dinheiro."
+
+Os dois voltaram para a mesa.
+
+A partida começou.
+
+Dante fez a primeira jogada.
+
+Arthur fez a segunda.
+
+Na terceira, Dante tentou usar um ângulo que parecia impossível.
+
+A bola bateu em duas laterais, passou por trás de outra e caiu no buraco.
+
+Arthur ficou olhando.
+
+**Arthur:**
+
+"Isso foi sorte."
+
+**Dante:**
+
+"Foi talento."
+
+**Arthur:**
+
+"Foi uma tentativa de fraude."
+
+Vergil, sentado próximo, finalmente resolveu participar.
+
+**Vergil:**
+
+"Ele treinou essa jogada."
+
+Arthur virou-se.
+
+**Arthur:**
+
+"Você está defendendo ele?"
+
+**Vergil:**
+
+"Não. Estou dizendo que ele é tão desonesto que precisou treinar."
+
+Dante abriu os braços.
+
+**Dante:**
+
+"Família é uma coisa linda."
+
+### as histórias que deveriam permanecer esquecidas
+
+A segunda parte da rodada foi dedicada às histórias vergonhosas.
+
+Deadpool havia preparado uma lista.
+
+Ninguém sabia de onde tinha conseguido as informações.
+
+Ninguém quis perguntar.
+
+**Deadpool:**
+
+"Agora chegou o momento mais importante da noite. Histórias que os envolvidos gostariam de apagar da existência."
+
+Arthur ergueu a garrafa.
+
+**Arthur:**
+
+"Isso parece interessante."
+
+**Deadpool:**
+
+"Começaremos com Adam Krensh e Jasmine Flamesworth!"
+
+Adam, que estava sentado próximo a uma das mesas, virou-se imediatamente.
+
+**Adam Krensh:**
+
+"Não."
+
+Jasmine começou a rir.
+
+**Jasmine Flamesworth:**
+
+"Ah, não. Agora eu quero ouvir."
+
+**Deadpool:**
+
+"Senhoras e senhores, apresento o lendário incidente da toupeira com chifre!"
+
+Uma gargalhada percorreu o salão.
+
+Adam fechou os olhos.
+
+**Adam Krensh:**
+
+"Eu vou matar alguém."
+
+**Jasmine Flamesworth:**
+
+"Você não vai matar ninguém. Vai contar a história."
+
+Deadpool abriu os braços.
+
+**Deadpool:**
+
+"Em uma determinada exploração de masmorra, uma criatura extremamente perigosa apareceu. Era pequena, tinha um chifre e, aparentemente, possuía uma habilidade especial: fazer um guerreiro experiente esquecer como se usa as pernas."
+
+Arthur começou a rir.
+
+**Arthur:**
+
+"Não..."
+
+**Jasmine Flamesworth:**
+
+"Sim."
+
+Adam apontou para ela.
+
+**Adam Krensh:**
+
+"Você prometeu que nunca mais ia falar disso."
+
+**Jasmine Flamesworth:**
+
+"Eu prometi não contar para pessoas que não conheciam a história. Agora estamos entre amigos."
+
+**Adam Krensh:**
+
+"Isso não é uma defesa."
+
+**Jasmine Flamesworth:**
+
+"A toupeira apareceu. Adam olhou. A criatura avançou alguns centímetros. Ele deu um passo para trás, perdeu o equilíbrio e caiu sentado."
+
+**Deadpool:**
+
+"E não foi só isso!"
+
+Jasmine estava quase sem conseguir falar de tanto rir.
+
+**Jasmine Flamesworth:**
+
+"Ele se assustou tanto que..."
+
+Adam levantou-se.
+
+**Adam Krensh:**
+
+"Chega."
+
+**Arthur:**
+
+"Não, não, não. Agora termina."
+
+**Jasmine Flamesworth:**
+
+"Ele fez xixi nas calças."
+
+O salão explodiu em gargalhadas.
+
+Dante caiu contra a mesa.
+
+Soap precisou apoiar a mão no ombro de Ghost.
+
+Deadpool bateu no próprio joelho.
+
+**Deadpool:**
+
+"UMA TOUPEIRA! UMA TOUPEIRA COM CHIFRE!"
+
+**Adam Krensh:**
+
+"Eu estava em uma situação de risco!"
+
+**Arthur:**
+
+"Você estava em risco de ser atacado por um animal que provavelmente caberia dentro de uma mochila!"
+
+**Adam Krensh:**
+
+"Você não estava lá!"
+
+**Arthur:**
+
+"E ainda bem! Eu teria tirado uma foto!"
+
+Jasmine não conseguia parar de rir.
+
+**Jasmine Flamesworth:**
+
+"Ele passou o resto da exploração tentando convencer todo mundo de que tinha sido uma reação tática."
+
+**Deadpool:**
+
+"Retirada estratégica por via urinária!"
+
+Adam sentou-se novamente e escondeu o rosto nas mãos.
+
+**Adam Krensh:**
+
+"Eu odeio esta organização."
+
+**Doom Slayer:**
+
+"Todos nós."
+
+### Sylvie apresenta sua versão dos fatos
+
+A próxima vítima foi Arthur.
+
+Deadpool virou-se lentamente para ele.
+
+**Deadpool:**
+
+"Ah, agora temos uma história muito especial."
+
+Arthur estreitou os olhos.
+
+**Arthur:**
+
+"Não."
+
+**Deadpool:**
+
+"Sim."
+
+**Arthur:**
+
+"Não."
+
+**Deadpool:**
+
+"Senhoras e senhores, todos conhecem Sylvie. Uma criatura poderosa, extremamente inteligente e capaz de assustar pessoas muito mais fortes do que ela."
+
+Sylvie estava próxima de Arthur.
+
+Ela olhou para Deadpool.
+
+**Deadpool:**
+
+"Mas poucas pessoas conhecem o episódio do banho."
+
+Arthur congelou.
+
+**Arthur:**
+
+"Você não vai fazer isso."
+
+**Dante:**
+
+"Que banho?"
+
+**Soap:**
+
+"Que história?"
+
+**Arthur:**
+
+"Não tem história nenhuma."
+
+Deadpool ignorou.
+
+**Deadpool:**
+
+"Em determinado momento, nosso protagonista decidiu que seria uma boa ideia dar banho em Sylvie."
+
+Arthur colocou a mão sobre o rosto.
+
+**Deadpool:**
+
+"O problema é que Sylvie não estava particularmente interessada em participar da experiência."
+
+Sylvie virou o rosto para Arthur.
+
+**Sylvie (mentalmente):**
+
+*Você está pensando em contar essa história?*
+
+Arthur respondeu imediatamente.
+
+**Arthur (mentalmente):**
+
+*Não fui eu que comecei.*
+
+**Sylvie (mentalmente):**
+
+*Você foi quem caiu dentro da bacia.*
 
 Arthur fechou os olhos.
 
-E deixou a própria mana fluir.
+**Arthur (mentalmente):**
 
-Não muita. Um fio. Um fio de mana pura, refinada, passada através das mãos dele para as dela, como água limpa sendo derramada num copo. A mana dele entrou nos canais de Tessia, encontrou a vontade da fera se debatendo dentro deles e, em vez de lutar contra ela, envolveu-a. Acalmou-a. Mostrou a ela um caminho, como quem guia um cavalo assustado pela rédea.
+*Obrigado pela colaboração.*
 
-Ao mesmo tempo, o resto da mana dele funcionava como uma bateria, reforçando o corpo de Tessia por dentro, sustentando os músculos e os canais dela, para que a vontade do guardião não encontrasse nenhum ponto fraco onde se agarrar.
+**Sylvie (mentalmente):**
 
-Tessia apertou as mãos dele.
+*De nada.*
 
-As espirais verdes ao redor dela ficaram mais fortes. Folhas de verdade se soltaram das árvores na borda do campo e vieram girando pelo ar até eles, dançando em círculos lentos ao redor dos dois. O cabelo prateado de Tessia se ergueu, como se estivesse debaixo d'água, e, por um instante, marcas finas e verdes, parecidas com veios de folhas, surgiram na pele dos braços dela, brilharam e desapareceram.
+Deadpool continuou.
 
-Sylvie ficou deitada na grama ao lado, observando, sem dizer nada.
+**Deadpool:**
 
-Passou uma hora.
+"Segundo informações altamente confiáveis, Sylvie tentou escapar, Arthur perdeu o equilíbrio e acabou dentro da própria bacia."
 
-Depois, outra.
+**Dante:**
 
-Quando o sol já tocava a borda da barreira, Arthur abriu os olhos e retirou as mãos devagar.
+"Espera. Você caiu dentro da bacia?"
 
-— Hoje vamos parar por aqui.
+**Arthur:**
 
-Tessia abriu os olhos também. Estava suada, com o rosto corado e a respiração acelerada, mas os olhos estavam claros. Mais claros do que Arthur tinha visto em semanas.
+"Foi um acidente."
 
-— Obrigada.
+**Soap:**
 
-Ela continuou sentada.
+"Você caiu dentro de uma bacia tentando dar banho em um dragão?"
 
-Arthur começou a se levantar, apoiando-se na bengala.
+**Arthur:**
 
-— Então, Art...
+"Sim, porra!"
 
-Ele parou no meio do movimento.
+**Deadpool:**
 
-— Sim?
+"Uma operação de higiene que terminou com um humano adulto em espírito e uma criança em corpo sendo derrotado por uma criatura que não queria tomar banho."
 
-Tessia estava olhando para a grama, torcendo a ponta do manto entre os dedos.
+**Arthur:**
 
-— Você ficou bravo comigo porque eu te beijei?
+"Eu vou quebrar esse microfone na sua cabeça."
 
-### O que não pode ser dito
+**Dante:**
 
-O vento parou.
+"Essa é uma das melhores histórias que já ouvi."
 
-Pelo menos, foi o que pareceu para Arthur.
+Sylvie continuou olhando para Arthur.
 
-— Hm?
+Ele percebeu que havia mais alguma coisa.
 
-— Você ficou bravo — repetiu Tessia, ainda sem olhar para ele. — Por causa da enfermaria. Por causa daquela noite.
+**Sylvie (mentalmente):**
 
-Arthur se sentou de novo, devagar, apoiando a bengala na grama.
+*Você também escorregou porque estava tentando me segurar com uma mão e pegar o sabonete com a outra.*
 
-— Não. Eu não fiquei bravo. — Ele procurou as palavras. — É óbvio que eu fiquei surpreso. Mas não a ponto de ficar com raiva.
+Arthur quase engasgou.
 
-Tessia levantou os olhos.
+**Arthur (mentalmente):**
 
-— Então por que, depois daquilo, você tem me ignorado?
+*Não precisa acrescentar detalhes.*
+
+**Sylvie (mentalmente):**
+
+*Eu só estou corrigindo a história.*
+
+Arthur pegou a bebida e desviou o olhar.
+
+**Arthur:**
+
+"Próximo!"
+
+### o rei, o capacete e a máquina de vendas
+
+Deadpool caminhou até Master Chief.
+
+**Deadpool:**
+
+"John-117. Verdade ou desafio?"
+
+**Master Chief:**
+
+"Verdade."
+
+**Deadpool:**
+
+"Você já tirou o capacete para comer pizza?"
+
+Chief permaneceu em silêncio.
+
+A pergunta foi tão inesperada que algumas pessoas pararam de conversar.
+
+**Master Chief:**
+
+"Não."
+
+**Deadpool:**
+
+"Essa resposta parece ensaiada."
+
+**Master Chief:**
+
+"Não foi."
+
+**Dante:**
+
+"Então como você come?"
+
+**Master Chief:**
+
+"Não é relevante."
+
+**Arthur:**
+
+"É relevante para a ciência."
+
+**Deadpool:**
+
+"É relevante para a humanidade."
+
+Chief olhou para os dois.
+
+**Master Chief:**
+
+"Próxima pergunta."
+
+**Deadpool:**
+
+"Ele está escondendo alguma coisa!"
+
+**Master Chief:**
+
+"Estou escondendo minha paciência."
+
+A sala riu.
+
+Na outra mesa, Gilgamesh havia começado uma discussão com uma máquina de vendas.
+
+A máquina estava funcionando normalmente.
+
+O problema era que Gilgamesh queria um produto que não estava no compartimento visível.
+
+**Gilgamesh:**
+
+"Você está me dizendo que não possui o item?"
+
+A máquina emitiu um bipe.
+
+**Gilgamesh:**
+
+"Absurdo."
+
+BT virou a cabeça na direção dele.
+
+**BT-7274:**
+
+"Jack Cooper. O indivíduo parece estar discutindo com um equipamento de distribuição automática."
+
+**Jack Cooper:**
+
+"Sim."
+
+**BT-7274:**
+
+"Devo intervir?"
+
+**Jack Cooper:**
+
+"Não. Quero ver até onde isso vai."
+
+Gilgamesh bateu levemente na lateral da máquina.
+
+**Gilgamesh:**
+
+"Eu sou o Rei dos Heróis. Não aceitarei ser derrotado por uma caixa."
+
+A máquina emitiu outro bipe.
+
+**Gilgamesh:**
+
+"Como ousa?"
+
+Arthur começou a rir.
+
+**Arthur:**
+
+"Gilgamesh, você está discutindo com uma máquina de refrigerante!"
+
+**Gilgamesh:**
+
+"Ela começou."
+
+**Arthur:**
+
+"Ela não tem boca!"
+
+**Gilgamesh:**
+
+"Exatamente. É uma adversária covarde."
+
+### uma competição de dança que nunca deveria ter acontecido
+
+Kojou percebeu que a música havia mudado.
+
+Olhou para o painel.
+
+Depois para a pista improvisada.
+
+**Kojou Akatsuki:**
+
+"Temos um novo desafio!"
+
+Deadpool voltou ao microfone.
+
+**Deadpool:**
+
+"Quem aqui acredita que consegue vencer uma competição de dança contra Dante?"
+
+Dante levantou uma mão.
+
+**Dante:**
+
+"Eu."
+
+Vergil fechou o livro que estava segurando.
+
+**Vergil:**
+
+"Ridículo."
+
+**Dante:**
+
+"Está com medo?"
+
+**Vergil:**
+
+"Não."
+
+**Dante:**
+
+"Então vem."
+
+Vergil levantou-se.
+
+A multidão abriu espaço.
+
+Arthur observou a cena.
+
+**Arthur:**
+
+"Isso vai ser bom."
+
+Dante começou com uma sequência exagerada de movimentos, misturando passos de dança, movimentos de combate e gestos que não pareciam pertencer a nenhuma coreografia conhecida.
+
+Bumblebee começou a acompanhar o ritmo.
+
+Vergil esperou a música entrar na parte seguinte.
+
+Então se moveu.
+
+A sequência foi tão precisa que parecia uma coreografia treinada durante anos.
+
+Dante olhou para ele.
+
+**Dante:**
+
+"Desde quando você sabe dançar?"
+
+**Vergil:**
+
+"Desde que você começou a fazer isso errado."
+
+A multidão começou a gritar.
+
+Arthur estava quase dobrado de rir.
+
+**Arthur:**
+
+"ELE ESTAVA ESCONDENDO ISSO!"
+
+Dante tentou acompanhar.
+
+Vergil girou, mudou de direção e terminou a sequência com uma elegância absurda.
+
+O salão explodiu em aplausos.
+
+Dante ficou parado.
+
+Depois apontou para o irmão.
+
+**Dante:**
+
+"Você ensaiou."
+
+**Vergil:**
+
+"Não preciso."
+
+**Dante:**
+
+"Eu vou descobrir onde você treinou."
+
+**Vergil:**
+
+"Boa sorte."
+
+### os desafios continuam
+
+O jogo prosseguiu.
+
+O microfone passou por várias mãos, e cada rodada parecia encontrar uma maneira nova de comprometer a dignidade de alguém.
+
+Anos Voldigoad foi escolhido.
+
+**Deadpool:**
+
+"Anos! Verdade ou desafio?"
+
+**Anos Voldigoad:**
+
+"Verdade."
+
+**Deadpool:**
+
+"Você já usou teletransporte para escapar de uma situação constrangedora?"
+
+Anos olhou para ele.
+
+**Anos Voldigoad:**
+
+"Não."
+
+Uma pausa.
+
+**Arthur:**
+
+"Mentiu."
+
+Anos virou a cabeça.
+
+**Anos Voldigoad:**
+
+"Você não tem provas."
+
+**Arthur:**
+
+"Eu vi você aparecer dentro de um armário porque não queria participar de uma reunião."
+
+A sala começou a rir.
+
+**Anos Voldigoad:**
+
+"Era uma posição estratégica."
+
+**Dante:**
+
+"Você estava escondido dentro de um armário!"
+
+**Anos Voldigoad:**
+
+"Um armário com excelente cobertura."
+
+Deadpool quase derrubou o microfone.
+
+**Deadpool:**
+
+"ELE TRANSFORMOU UM ARMÁRIO EM FORTALEZA!"
+
+Anos pegou a bebida sem demonstrar qualquer emoção.
+
+**Anos Voldigoad:**
+
+"Próximo."
+
+Sung Jin-Woo foi chamado depois.
+
+**Deadpool:**
+
+"Jin-Woo! Desafio!"
+
+**Sung Jin-Woo:**
+
+"Qual?"
+
+**Deadpool:**
+
+"Faça suas sombras dançarem."
+
+Jin-Woo olhou para o chão.
+
+As sombras começaram a se mover.
+
+Primeiro uma.
+
+Depois outra.
+
+Em seguida, dezenas delas apareceram atrás dos participantes, formando uma coreografia perfeitamente sincronizada.
+
+A multidão começou a gritar.
+
+As sombras fizeram uma sequência de passos, giraram e terminaram com uma pose coletiva.
+
+Arthur bateu palmas.
+
+**Arthur:**
+
+"Isso foi muito bom!"
+
+Jin-Woo olhou para ele.
+
+**Sung Jin-Woo:**
+
+"Você pediu para elas aprenderem?"
+
+**Arthur:**
+
+"Não."
+
+**Sung Jin-Woo:**
+
+"Então alguém ensinou."
+
+Deadpool apontou para uma das sombras.
+
+**Deadpool:**
+
+"Essa ali tem mais coordenação que eu!"
+
+A sombra pareceu inclinar a cabeça.
+
+**Arthur:**
+
+"Ela concordou."
+
+### Kratos e a canção proibida
+
+A próxima rodada caiu sobre Kratos.
+
+**Deadpool:**
+
+"Kratos! Verdade ou desafio?"
+
+**Kratos:**
+
+"Desafio."
+
+**Deadpool:**
+
+"Você deve cantar uma música infantil."
+
+O salão ficou em silêncio.
+
+Arthur virou lentamente a cabeça.
+
+**Arthur:**
+
+"Não..."
+
+Dante abriu um sorriso.
+
+**Dante:**
+
+"Isso eu quero ver."
+
+Kratos permaneceu imóvel por alguns segundos.
+
+Depois olhou para Deadpool.
+
+**Kratos:**
+
+"Você escolheu mal."
+
+**Deadpool:**
+
+"Eu escolhi perfeitamente."
+
+Kratos respirou fundo.
+
+E começou a cantar.
+
+Era uma canção simples, com uma melodia tranquila, cantada em um tom grave e sério.
+
+A cena era tão contraditória que ninguém conseguiu manter a compostura.
+
+Arthur estava segurando a mesa para não cair.
+
+Soap tinha se sentado no chão.
+
+Ghost tentava esconder o rosto.
+
+Dante bateu com a mão na própria testa.
+
+Quando Kratos terminou, ficou em silêncio.
+
+**Arthur:**
+
+"Eu nunca mais vou conseguir olhar para você do mesmo jeito."
+
+**Kratos:**
+
+"Melhor assim."
+
+**Deadpool:**
+
+"Precisamos gravar isso."
+
+**Kratos:**
+
+"Não."
+
+**Deadpool:**
+
+"Já foi gravado."
+
+Kratos virou a cabeça lentamente.
+
+Deadpool escondeu o dispositivo atrás das costas.
+
+**Deadpool:**
+
+"Brincadeira."
+
+### Optimus, Bumblebee e uma mensagem importante
+
+Do outro lado do salão, Optimus Prime havia sido chamado para participar.
+
+**Kojou Akatsuki:**
+
+"Optimus! Verdade ou desafio?"
+
+**Optimus Prime:**
+
+"Verdade."
+
+**Kojou Akatsuki:**
+
+"Você já tentou transmitir uma mensagem importante e acabou tocando música no lugar?"
+
+Optimus permaneceu em silêncio.
+
+Bumblebee começou a emitir sons pelo rádio.
+
+A música que saiu dos alto-falantes era claramente uma gravação antiga de uma festa.
+
+Dante começou a rir.
+
+**Dante:**
+
+"Isso é verdade?"
+
+**Bumblebee:**
+
+"Não fui eu!"
+
+**Optimus Prime:**
+
+"Foi um erro de configuração."
+
+**Arthur:**
+
+"Um erro de configuração que tocou música?"
+
+**Optimus Prime:**
+
+"Sim."
+
+**Deadpool:**
+
+"Qual música?"
+
+Bumblebee respondeu pelo rádio.
+
+O trecho musical começou a tocar.
+
+O salão inteiro acompanhou.
+
+Optimus olhou para o teto.
+
+**Optimus Prime:**
+
+"Eu deveria ter permanecido em silêncio."
+
+### BT-7274 e o problema da porta
+
+Jack Cooper foi chamado para um desafio.
+
+**Deadpool:**
+
+"Jack! Faça BT participar de uma brincadeira."
+
+Jack olhou para o Titã.
+
+**Jack Cooper:**
+
+"Isso é fácil."
+
+BT inclinou a cabeça.
+
+**BT-7274:**
+
+"Estou preparado."
+
+Jack apontou para uma passagem lateral.
+
+**Jack Cooper:**
+
+"Passe por aquela porta sem bater em nada."
+
+BT olhou para a porta.
+
+Depois para o próprio corpo.
+
+**BT-7274:**
+
+"Dimensões incompatíveis."
+
+**Jack Cooper:**
+
+"É por isso que é um desafio."
+
+BT tentou se abaixar.
+
+A estrutura da porta rangeu discretamente.
+
+Todos ficaram olhando.
+
+**BT-7274:**
+
+"Conclusão: a porta não foi projetada para minha estrutura."
+
+**Jack Cooper:**
+
+"Você conseguiu."
+
+**BT-7274:**
+
+"Não atravessei."
+
+**Jack Cooper:**
+
+"Mas não derrubou nada."
+
+Arthur levantou a garrafa.
+
+**Arthur:**
+
+"Vitória técnica!"
+
+BT virou a cabeça.
+
+**BT-7274:**
+
+"Vitória aceita."
+
+### a chegada dos convidados inesperados
+
+O elevador abriu novamente.
+
+Dessa vez, um pequeno grupo apareceu.
+
+Kathyln Glayder foi a primeira a sair.
+
+Ela observou o salão, depois procurou o irmão.
+
+Assim que viu Curtis, caminhou diretamente até ele.
+
+**Kathyln Glayder:**
+
+"Você nem me convidou!"
+
+Curtis fechou os olhos por um instante.
+
+**Curtis Glayder:**
+
+"Kathyln..."
+
+**Kathyln:**
+
+"Não, não começa. Você estava aqui e nem se deu ao trabalho de me avisar?"
+
+**Curtis:**
+
+"Eu não sabia que você queria vir."
+
+**Kathyln:**
+
+"Agora você sabe."
+
+Atrás dela estavam Feyrith Ivsaar III, Theodore Maxwell, Doradrea Oreguard e Lilia Helstea.
+
+Arthur olhou para o grupo.
+
+**Arthur:**
+
+"Olha só. A festa está ganhando convidados."
+
+**Lilia Helstea:**
+
+"Eu ouvi a música do outro lado do alojamento."
+
+**Theodore Maxwell:**
+
+"Eu ouvi uma discussão sobre uma toupeira."
+
+Adam, que estava perto da mesa, virou a cabeça imediatamente.
+
+**Adam Krensh:**
+
+"Quem contou?"
+
+**Theodore:**
+
+"Não sei. Mas parece uma história excelente."
+
+Jasmine começou a rir novamente.
+
+**Kathyln:**
+
+"Que história?"
+
+**Arthur:**
+
+"Você chegou na hora certa."
+
+**Curtis Glayder:**
+
+"Não encoraja."
+
+Feyrith olhou para a decoração.
+
+**Feyrith Ivsaar III:**
+
+"Devo admitir que a organização deste evento é bastante impressionante."
+
+Deadpool apareceu atrás dele.
+
+**Deadpool:**
+
+"Você está preparado para perder a dignidade?"
+
+Feyrith endireitou a postura.
+
+**Feyrith Ivsaar III:**
+
+"Não vejo por que isso aconteceria."
+
+**Arthur:**
+
+"Essa frase vai envelhecer muito mal."
+
+Doradrea observou a mesa de jogos.
+
+**Doradrea Oreguard:**
+
+"Existe alguma competição?"
+
+**Deadpool:**
+
+"Agora existe."
+
+Lilia aproximou-se de Arthur.
+
+**Lilia Helstea:**
+
+"Você está mesmo bem?"
+
+Arthur olhou para ela.
+
+**Arthur:**
+
+"Estou ótimo."
+
+Lilia olhou para a garrafa.
+
+**Lilia:**
+
+"Não parece."
+
+**Arthur:**
+
+"É o meu rosto normal."
+
+Tessia, que ainda estava tentando processar o beijo, aproximou-se do grupo.
+
+Kathyln percebeu.
+
+**Kathyln:**
+
+"Você está bem, Tessia?"
+
+**Tessia:**
+
+"Estou. Só estou tentando entender como essa festa começou."
+
+**Arthur:**
+
+"Com uma ideia excelente."
+
+**Elijah:**
+
+"Uma ideia péssima."
+
+**Arthur:**
+
+"Você está convidado a discordar em silêncio."
+
+### a rodada dos estudantes
+
+Deadpool anunciou uma nova rodada.
+
+**Deadpool:**
+
+"Agora vamos descobrir se os estudantes de Xyrus têm coragem!"
+
+Kathyln cruzou os braços.
+
+**Kathyln:**
+
+"Eu tenho."
+
+**Curtis:**
+
+"Você não precisa provar nada."
+
+**Kathyln:**
+
+"Não estou provando. Estou participando."
+
+Feyrith foi o primeiro escolhido.
+
+**Deadpool:**
+
+"Verdade ou desafio?"
+
+**Feyrith:**
+
+"Desafio."
+
+Deadpool apontou para a pista.
+
+**Deadpool:**
+
+"Uma dança. Sem magia, sem truques e sem pedir ajuda para ninguém."
+
+Feyrith olhou para a pista.
+
+Depois ajeitou a roupa.
+
+**Feyrith:**
+
+"Isso será simples."
+
+A música começou.
+
+Feyrith deu os primeiros passos com uma elegância impecável. Por alguns segundos, parecia que o desafio seria fácil.
+
+Então a música mudou.
+
+O ritmo ficou completamente diferente.
+
+Feyrith tentou acompanhar.
+
+Seu primeiro passo foi certo.
+
+O segundo também.
+
+No terceiro, ele girou para o lado errado e quase esbarrou em uma cadeira.
+
+Kathyln levou a mão à boca.
+
+**Kathyln:**
+
+"Não acredito."
+
+**Lilia:**
+
+"Ele está tentando."
+
+**Theodore:**
+
+"Está tentando muito."
+
+Feyrith terminou com uma reverência exagerada.
+
+A plateia aplaudiu.
+
+**Feyrith:**
+
+"Foi uma apresentação experimental."
+
+**Arthur:**
+
+"Foi uma apresentação."
+
+**Deadpool:**
+
+"Uma apresentação de alguém que acabou de descobrir a gravidade."
+
+Theodore foi o próximo.
+
+**Deadpool:**
+
+"Verdade ou desafio?"
+
+**Theodore Maxwell:**
+
+"Verdade."
+
+**Deadpool:**
+
+"Você já fingiu entender alguma coisa durante uma explicação para não parecer perdido?"
+
+Theodore olhou para todos.
+
+**Theodore:**
+
+"Isso é praticamente uma habilidade acadêmica."
+
+Tessia começou a rir.
+
+**Claire Bladeheart:**
+
+"Finalmente alguém respondeu com sinceridade."
+
+Doradrea escolheu desafio.
+
+Teve de atravessar a pista equilibrando três objetos enquanto o restante tentava distraí-la com perguntas.
+
+Ela conseguiu.
+
+**Arthur:**
+
+"Boa!"
+
+**Doradrea Oreguard:**
+
+"Eu não vim aqui para perder."
+
+Kathyln recebeu a vez.
+
+**Deadpool:**
+
+"Verdade ou desafio?"
+
+**Kathyln:**
+
+"Verdade."
+
+**Deadpool:**
+
+"Você está realmente irritada porque Curtis não te convidou ou só queria ter o direito de reclamar?"
+
+Kathyln olhou para o irmão.
+
+**Kathyln:**
+
+"Os dois."
+
+Curtis suspirou.
+
+**Curtis Glayder:**
+
+"Eu sabia."
+
+Lilia foi a última.
+
+**Deadpool:**
+
+"Verdade ou desafio?"
+
+**Lilia Helstea:**
+
+"Desafio."
+
+Deadpool pensou por um instante.
+
+Depois apontou para a mesa de sinuca.
+
+**Deadpool:**
+
+"Você vai jogar uma partida contra Arthur."
+
+Lilia olhou para Arthur.
+
+Arthur ergueu uma sobrancelha.
+
+**Arthur:**
+
+"Tem certeza?"
+
+**Lilia:**
+
+"Tenho."
+
+Arthur entregou o taco para ela.
+
+**Arthur:**
+
+"Então vamos lá."
+
+A partida começou.
+
+Arthur tentou jogar de maneira controlada, mas Lilia acabou acertando uma bola em uma sequência inesperada.
+
+A bola caiu no buraco.
+
+O salão reagiu.
+
+**Arthur:**
+
+"Espera."
+
+Lilia sorriu.
+
+**Lilia:**
+
+"Foi sorte?"
+
+Arthur olhou para a mesa.
+
+**Arthur:**
+
+"Não. Foi talento."
+
+**Dante:**
+
+"Ela ganhou de você."
+
+**Arthur:**
+
+"Eu não disse que ganhei."
+
+**Dante:**
+
+"Mas está com cara de quem quer culpar a mesa."
+
+**Arthur:**
+
+"Essa mesa está claramente sabotando minha carreira."
+
+### a festa ultrapassa o limite da normalidade
+
+O tempo passou.
+
+A música mudou várias vezes.
+
+As brincadeiras começaram a se espalhar pelo salão, e as pessoas já não conseguiam acompanhar quantos desafios haviam sido realizados.
+
+A pista de dança estava ocupada. A mesa de sinuca tinha recebido uma fila de participantes. A churrasqueira de Kratos funcionava sem parar, e Ratchet havia organizado uma área médica para qualquer pessoa que precisasse descansar.
+
+As equipes de ALFA a SIERRA estavam reunidas.
+
+Não havia ninguém ficando de fora por causa do nome da equipe, da origem ou do mundo de onde veio.
+
+Os Autobots também participavam.
+
+BT e Jack haviam encontrado uma atividade que envolvia pontuação e precisão.
+
+Alguns membros das equipes de reconhecimento competiam para descobrir quem conseguia identificar mudanças na música antes dos outros.
+
+Outros organizavam desafios de memória.
+
+A Baluarte havia transformado o nível A em um festival interno.
+
+**Kojou Akatsuki:**
+
+"Agora vamos aumentar o nível!"
+
+**Arthur:**
+
+"Finalmente alguém falou algo inteligente!"
+
+**Dante:**
+
+"Você não deveria incentivar."
+
+**Arthur:**
+
+"Eu não incentivo. Eu apoio."
+
+Deadpool voltou ao microfone.
+
+**Deadpool:**
+
+"Desafio especial! Cada participante terá de escolher uma pessoa para contar uma história vergonhosa sobre alguém presente!"
+
+Uma sequência de protestos começou.
+
+**Adam Krensh:**
+
+"Eu não vou participar."
+
+**Jasmine Flamesworth:**
+
+"Vai sim."
+
+**Master Chief:**
+
+"Isso parece uma má ideia."
+
+**Doom Slayer:**
+
+"Concordo."
+
+**Deadpool:**
+
+"Dois votos contra. Excelente. Continuem."
+
+Arthur foi escolhido novamente.
+
+**Deadpool:**
+
+"Arthur, escolha alguém."
+
+Arthur olhou em volta.
+
+Depois apontou para Dante.
+
+**Arthur:**
+
+"Dante."
+
+**Dante:**
+
+"Você escolheu errado."
+
+**Arthur:**
+
+"Você já tentou fingir que sabia cozinhar para impressionar alguém e terminou queimando a comida?"
+
+Dante ficou em silêncio.
+
+Vergil ergueu a cabeça.
+
+**Vergil:**
+
+"Sim."
+
+Dante virou-se imediatamente.
+
+**Dante:**
+
+"Você não estava lá!"
+
+**Vergil:**
+
+"Eu estava."
+
+**Arthur:**
+
+"Conta."
+
+**Vergil:**
+
+"Ele afirmou que dominava a preparação de uma refeição simples. Depois de alguns minutos, a cozinha estava coberta de fumaça, a comida estava carbonizada e ele insistia que era uma receita tradicional."
+
+**Dante:**
+
+"Era uma receita tradicional!"
+
+**Vergil:**
+
+"De carvão."
+
+Arthur bateu na mesa.
+
+**Arthur:**
+
+"EU SABIA!"
+
+Dante apontou para Vergil.
+
+**Dante:**
+
+"Você é meu irmão. Deveria me defender."
+
+**Vergil:**
+
+"Não de algo tão vergonhoso."
+
+### o desafio de Miyuki e a xícara de chá
+
+Tatsuya Shiba estava perto de uma mesa lateral, observando os sistemas de iluminação.
+
+Miyuki aproximou-se dele.
+
+**Miyuki Shiba:**
+
+"Oni-sama, você ainda não tomou seu chá."
+
+Tatsuya olhou para a xícara que ela estava segurando.
+
+**Tatsuya Shiba:**
+
+"Agora não é um bom momento."
+
+**Miyuki:**
+
+"Você disse isso há uma hora."
+
+Arthur viu a cena.
+
+**Arthur:**
+
+"Espera. Tatsuya, você está sendo chamado para tomar chá no meio de uma festa?"
+
+**Tatsuya:**
+
+"Estou."
+
+**Arthur:**
+
+"E você vai?"
+
+**Tatsuya:**
+
+"Sim."
+
+Deadpool apareceu.
+
+**Deadpool:**
+
+"Temos um novo desafio! Tatsuya precisa terminar o chá sem olhar para o painel de controle!"
+
+Tatsuya olhou para o painel.
+
+Depois para a xícara.
+
+**Tatsuya:**
+
+"Isso não é um desafio."
+
+**Arthur:**
+
+"É sim."
+
+Miyuki sorriu.
+
+**Miyuki:**
+
+"Eu gostaria que ele participasse."
+
+Tatsuya pegou a xícara.
+
+**Tatsuya:**
+
+"Muito bem."
+
+Ele bebeu o chá.
+
+Sem olhar para nenhum painel.
+
+Deadpool ficou impressionado.
+
+**Deadpool:**
+
+"Impossível. Ele conseguiu."
+
+**Arthur:**
+
+"Isso é treinamento militar?"
+
+**Tatsuya:**
+
+"Não."
+
+**Deadpool:**
+
+"Então é talento."
+
+### a neblina de Xyrus
+
+O salão estava em seu ponto mais alto de agitação quando Anos observou um dos painéis.
+
+Um sorriso discreto apareceu em seu rosto.
+
+**Anos Voldigoad:**
+
+"Slayer."
+
+O Doom Slayer virou a cabeça.
+
+**Doom Slayer:**
+
+"O quê?"
+
+**Anos:**
+
+"Você disse que ainda não havíamos transformado Xyrus inteira em neblina."
+
+O Slayer olhou para ele.
+
+Depois olhou para o painel.
+
+**Doom Slayer:**
+
+"Disse."
+
+**Anos:**
+
+"Podemos corrigir isso."
+
+Arthur escutou a conversa.
+
+**Arthur:**
+
+"Espera. Vocês estão falando sério?"
+
+Tony Stark surgiu em uma das telas holográficas.
+
+**Tony Stark:**
+
+"Eu sabia que alguém acabaria pedindo."
+
+Tatsuya olhou para o sistema de controle.
+
+**Tatsuya Shiba:**
+
+"O campo de ocultação está disponível. A névoa pode ser mantida dentro dos limites de segurança. Não haverá interferência perigosa nas rotas de circulação."
+
+**Arthur:**
+
+"Então por que ainda estamos esperando?"
+
+Ratchet levantou a cabeça.
+
+**Ratchet:**
+
+"Porque vocês estão tentando transformar uma festa em um incidente de proporções administrativas."
+
+**Deadpool:**
+
+"Incidente administrativo é um nome muito triste para uma festa."
+
+**Doom Slayer:**
+
+"Ativem o protocolo de ocultação."
+
+As luzes do painel mudaram.
+
+Uma camada de névoa branca começou a se formar nos limites da instalação e se expandiu através dos sistemas de ilusão da Baluarte.
+
+Não era uma fumaça tóxica nem uma substância perigosa. Era uma cortina mágica e tecnológica, cuidadosamente delimitada e monitorada, criada para ocultar a atividade da base e transformar o ambiente externo em uma paisagem branca.
+
+A névoa avançou pelos arredores de Xyrus.
+
+As construções ficaram parcialmente ocultas.
+
+As luzes das ruas tornaram-se pontos difusos.
+
+A cidade parecia ter sido mergulhada em um inverno repentino.
+
+Os sistemas de orientação mantinham as passagens seguras, enquanto as ilusões impediam que curiosos encontrassem o acesso à base.
+
+Dentro do nível A, as telas mostraram a cidade envolta em branco.
+
+Arthur abriu um sorriso enorme.
+
+**Arthur:**
+
+"AGORA SIM!"
+
+**Dante:**
+
+"Isso ficou bonito."
+
+**Kojou:**
+
+"Senhoras e senhores, temos uma cidade inteira coberta por névoa!"
+
+**Deadpool:**
+
+"É o festival do branco! Ninguém enxerga nada e todo mundo está devendo explicações para alguém!"
+
+**Anos:**
+
+"É por isso que eu disse que repetir um evento histórico daria errado."
+
+**Doom Slayer:**
+
+"Agora está melhor."
+
+### o lado de fora — a cidade tenta entender
+
+Em diferentes pontos de Xyrus, a névoa surpreendeu os moradores.
+
+Os estudantes que caminhavam pelos arredores diminuíram o passo.
+
+Alguns professores observaram as janelas.
+
+Outros começaram a procurar explicações para a mudança repentina no ambiente.
+
+A Academia recebeu alertas sobre a alteração das condições de visibilidade.
+
+Mas os sistemas de segurança da Baluarte já estavam cuidando para que ninguém se perdesse ou sofresse algum acidente.
+
+O fenômeno parecia uma anomalia climática.
+
+Na verdade, era uma enorme cortina de ocultação criada para proteger a privacidade da comemoração e impedir que a movimentação do nível A fosse percebida.
+
+Dentro da base, a festa continuava.
+
+E, naquele momento, ninguém parecia interessado em descobrir como explicar aquilo depois.
+
+### o desafio do silêncio absoluto
+
+Deadpool recuperou o microfone.
+
+**Deadpool:**
+
+"Agora que a cidade inteira está parecendo um freezer, vamos continuar!"
+
+Arthur ergueu a garrafa.
+
+**Arthur:**
+
+"Eu quero um desafio!"
+
+**Deadpool:**
+
+"Você sempre quer."
+
+**Arthur:**
+
+"Então faz."
+
+Deadpool pensou por alguns segundos.
+
+Depois apontou para Doom Slayer.
+
+**Deadpool:**
+
+"Arthur contra Slayer. Desafio: quem consegue ficar sem falar por mais tempo?"
+
+A sala ficou em silêncio.
+
+Dante olhou para Arthur.
+
+**Dante:**
+
+"Isso é injusto."
+
+**Arthur:**
+
+"Por quê?"
+
+**Dante:**
+
+"Porque o Slayer já começa com vantagem."
+
+O Doom Slayer permaneceu imóvel.
+
+Arthur cruzou os braços.
+
+O cronômetro começou.
+
+Dez segundos.
+
+Vinte.
+
+Trinta.
+
+Arthur continuava quieto.
+
+O Slayer também.
+
+Deadpool começou a andar ao redor dos dois.
+
+**Deadpool:**
+
+"Arthur, a Tessia está perguntando por você."
+
+Arthur não reagiu.
+
+**Deadpool:**
+
+"Dante acabou de dizer que você não sabe jogar sinuca."
+
+Nada.
+
+**Deadpool:**
+
+"Elijah está contando para todo mundo que você foi derrotado por uma toupeira."
+
+Arthur apertou os olhos.
+
+O Slayer continuou imóvel.
+
+**Deadpool:**
+
+"Você perdeu para uma toupeira."
 
 Arthur abriu a boca.
 
-E, pela primeira vez em muito tempo, não soube o que dizer.
+**Arthur:**
 
-Porque era verdade. Ele não tinha decidido ignorá-la. Mas, desde aquela noite, sempre que a via no corredor, encontrava um motivo para ir para o outro lado. Sempre que ela aparecia na porta da enfermaria, ele estava dormindo, ou fingindo estar. Tinha passado três dias no Nível Baluarte, noventa metros abaixo da terra, e nenhuma vez tinha pensado em subir para procurá-la.
+"Eu nunca perdi para uma toupeira!"
 
-*Papai,* disse Sylvie, baixinho, na mente dele. *Você tem ignorado a tia Tessia.*
+O cronômetro parou.
 
-*Eu sei, Sylv.*
+A sala explodiu em gargalhadas.
 
-— Ei, qual é, Tess. — Arthur sorriu, e o sorriso saiu do jeito errado, leve demais, rápido demais. — A gente ainda é jovem. E eu te conheço desde que você era uma criancinha. — Ele coçou a nuca. — Ah... claro que, como você é uma nobre, uma garota da sua idade já pode se casar, mas acontece que eu não sou da realeza, hehe.
+**Deadpool:**
 
-O rosto de Tessia mudou.
+"VITÓRIA DO SLAYER!"
 
-— Você só está inventando uma desculpa esfarrapada.
+Arthur olhou para ele.
 
-— Tess...
+**Arthur:**
 
-— Não é que eu queira me casar com você! — Ela se levantou de uma vez. As folhas que ainda giravam ao redor deles caíram todas no chão. — Até você sabe disso! Eu sei que teve partes da história em que eu errei, mas... — A voz dela falhou. — Eu só queria "avançar" um pouco o nosso relacionamento. Só isso.
+"Isso foi manipulação."
 
-Arthur também se levantou, apoiado na bengala.
+**Doom Slayer:**
 
-E, porque não sabia o que mais fazer, fez a coisa mais errada possível.
+"Foi uma competição."
 
-Fez uma piada.
+**Arthur:**
 
-— Ei, para com isso. Você não é mais aquela princesinha que chorava por tudo. — Ele sorriu de novo. — Se a gente comparar com oito anos atrás, nós avançamos bastante na nossa intimidade, não acha?
+"Foi uma armadilha."
 
-Tessia ficou olhando para ele.
+### o jogo da verdade — perguntas que criam problemas
 
-E Arthur viu, com a clareza terrível de quem já tinha visto aquele olhar antes em outra vida, o exato momento em que alguma coisa dentro dela se fechou.
+A rodada seguinte foi organizada por Gilgamesh.
 
-— Para de falar.
+Ele colocou uma série de cartões sobre uma mesa.
 
-— Tess...
+Cada participante deveria escolher um, responder e apontar a próxima pessoa.
 
-— Para de falar! — Ela apertou os punhos. — Não é que eu esperasse uma boa resposta de você. Eu só achei... eu só achei que você ia levar os meus sentimentos em consideração. — Ela riu, e a risada saiu quebrada. — Acho que eu esperei demais de você.
+Algumas perguntas eram simples.
 
-Ela se virou e andou na direção da porta dourada.
+Outras pareciam ter sido escritas por alguém que odiava a tranquilidade.
 
-— Tessia, espera!
+**Gilgamesh:**
 
-Ela parou com a mão na maçaneta.
+"Comecemos."
 
-Não se virou.
+Ele escolheu um cartão e leu.
 
-— Você também deveria saber, Art. — A voz dela estava baixa agora, e trêmula, mas cada palavra saía firme. — Muitas pessoas confiam em você. Você é muito bom em magia. No humor. No combate. A razão de você estar sempre tão confiante é que você faz tudo muito bem.
+**Gilgamesh:**
 
-Ela apertou a maçaneta.
+"Qual foi a maior humilhação que você já sofreu diante de alguém que respeitava?"
 
-— Mas quer saber? Você também tem coisas que não consegue fazer sozinho. E as pessoas ao seu redor sempre fingem que está tudo bem, que está tudo feliz, só para não te incomodar. Você não percebe? Nesse ponto, você não acha que é mimado? — Ela finalmente se virou, e os olhos dela estavam cheios d'água. — Mesmo agora, você brinca com os sentimentos dos outros. Com os meus! Igual a quando você empurrou a Lilia!
+O silêncio durou alguns segundos.
 
-A porta dourada se abriu.
+Dante apontou para Vergil.
 
-E se fechou.
+**Dante:**
 
-E Arthur ficou sozinho no campo, com o sol se pondo atrás da cachoeira de mana e o Tobi, ao longe, parado com a pilha de alvos nos braços, olhando para ele com a cabeça inclinada.
+"Ele."
 
-*Como ela sabia disso?*
+Vergil olhou para ele.
 
-Ele ficou olhando para a porta.
+**Vergil:**
 
-*Será que ela ouviu de alguém? Ou a Lilia contou para a Tess?*
+"Você não respondeu."
 
-Lilia. A filha dos Helstea, que tinha crescido com ele, que tinha confessado o que sentia anos atrás, e que ele tinha afastado com cuidado, com gentileza, com todas as palavras certas e todos os motivos certos.
+**Dante:**
 
-Ou pelo menos foi o que ele tinha achado na época.
+"Eu respondi. Foi ele."
 
-*Papai...*
+**Arthur:**
 
-Sylvie se aproximou devagar e encostou o focinho na mão dele.
+"Isso não funciona assim!"
 
-Arthur não respondeu.
+**Gilgamesh:**
 
-Ele se ajoelhou na grama, devagar, e, de repente, sem aviso, socou o chão com o punho direito. Uma vez. Com força o bastante para afundar a terra e espalhar grama arrancada ao redor.
+"Então responda corretamente."
 
-— Droga.
+Dante bufou.
 
-Socou de novo.
+**Dante:**
 
-— O que você quer que eu faça, Tess?
+"Uma vez, durante um treinamento, eu tentei fazer uma entrada dramática e bati a cabeça numa estrutura."
 
-A terceira vez, ele não socou. Só deixou o punho ali, enterrado na grama.
+Vergil assentiu.
 
-*Eu não posso te contar sobre o meu passado,* pensou ele. *Não posso te contar que eu já vivi uma vida inteira antes desta. Que eu fui rei. Que eu morri. Que, por dentro, eu sou muito mais velho do que você imagina, e que toda vez que você me olha daquele jeito, uma parte de mim se sente um mentiroso.*
+**Vergil:**
 
-*E também a minha idade...*
+"Foi uma entrada muito dramática."
 
-Ele se deixou cair de costas na grama, na encosta suave que descia até as árvores, e ficou olhando para o céu, que escurecia devagar através da cachoeira de mana.
+**Arthur:**
 
-Sylvie se deitou em cima do peito dele.
+"Você caiu?"
 
-Não disse nada.
+**Dante:**
 
-Só ficou ali, quente e pequena, subindo e descendo com a respiração dele.
+"Não."
 
-E Arthur Leywin, professor, membro do alto escalão da Baluarte, sobrevivente de duas vidas e de mais guerras do que conseguia contar, ficou deitado na grama do campo de treinamento da diretora até as estrelas aparecerem, sem saber como consertar a única coisa que nenhuma arma, nenhum feitiço e nenhum exército conseguiria consertar por ele.
+**Vergil:**
 
-### A mesa da diretora
+"Caiu."
 
-Já tinha anoitecido quando a coruja da diretora pousou na grama ao lado dele, com um bilhete preso na pata.
+Dante apontou para o irmão.
 
-*Minha sala. Agora. — C.G.*
+**Dante:**
 
-Arthur ainda tinha grama nos nós dos dedos quando entrou na sala da diretora.
+"Você está se divertindo demais."
 
-Cynthia estava sentada atrás da mesa, como sempre, com a coruja empoleirada ao lado da janela. Mas, dessa vez, a mesa não estava cheia de livros e documentos.
+A próxima pergunta foi para Saber.
 
-Estava cheia de cartas.
+**Gilgamesh:**
 
-Dezenas delas. Talvez centenas. Empilhadas em montes desiguais, algumas com selos de cera de casas nobres, outras dobradas de forma simples, algumas ainda fechadas.
+"Qual foi a situação mais embaraçosa em que você foi confundida com uma pessoa que não sabia o que estava fazendo?"
 
-Arthur parou na porta.
+Saber refletiu.
 
-— Isso é...
+**Saber:**
 
-— Correspondência — disse Cynthia, sem levantar os olhos. — Chegaram ao longo do dia. A maior parte, depois do almoço. Aparentemente, as notícias da sua aula correram mais rápido do que os mensageiros da academia.
+"Em uma ocasião, alguém presumiu que eu não sabia cozinhar."
 
-— São reclamações?
+Shirou olhou para ela.
 
-— Sente-se, Arthur.
+**Shirou Emiya:**
 
-Ele se sentou. Sylvie, já acordada, pulou do ombro dele para a mesa e começou a farejar as cartas com curiosidade.
+"Você queimou a panela."
 
-Cynthia pegou um monte da esquerda.
+**Saber:**
 
-— Estas são reclamações. Sessenta e três. Pais que acham inaceitável que um aluno do primeiro ano dê aula para os filhos deles. — Ela pegou uma carta do topo. — Esta aqui é da família Graves. Exige a sua demissão imediata e a devolução das doações deste ano, porque a academia, cito, "desperdiçou o ouro da casa Graves colocando um calouro de bengala para lecionar". Veio com um cristal de gravação anexado, como prova.
+"Foi um acidente."
 
-Arthur suspirou.
+**Rin Tohsaka:**
 
-— Eu nem falei com o Clive.
+"Foi uma panela inteira."
 
-— Eu sei. Eu assisti à gravação. — Cynthia colocou a carta de volta no monte, e havia um brilho divertido nos olhos dela. — Ela mostra um professor que ensinou mais em uma hora do que muitos ensinam num semestre, um aluno do segundo ano saindo da sala correndo sem ninguém ter encostado nele e uma parede que eu vou ter que mandar consertar. E é por isso que eu vou responder à família Graves agradecendo pelo registro tão completo da aula, e dizendo que, se o herdeiro da casa quiser trocar de turma, a porta está aberta.
+**Archer:**
 
-— Ele não vai querer.
+"E uma cozinha."
 
-Cynthia ergueu uma sobrancelha.
+Saber cruzou os braços.
 
-— Não?
+**Saber:**
 
-— Ele ficou até o fim. Tentando o exercício.
+"Não vejo necessidade de prolongar o assunto."
 
-A diretora ficou olhando para ele por um momento. Depois pegou o segundo monte, o do meio.
+Arthur começou a rir.
 
-— Estes são pedidos. Quarenta e um. — Ela abriu uma das cartas. — Pais de alunos de outras turmas, pedindo transferência para a sua. Um deles ofereceu uma doação para a biblioteca da academia em troca de uma vaga. Outro escreveu três páginas sobre como o filho dele, e cito novamente, "sempre teve um talento oculto para a manipulação de mana que nenhum professor jamais soube reconhecer".
+**Arthur:**
 
-— Quarenta e um?
+"Todo mundo aqui tem uma história de cozinha!"
 
-— Quarenta e dois, contando com a carta da família Ivysaar, que chegou meia hora atrás. Eles não pedem transferência, porque o filho deles já está na sua turma. Pedem apenas que eu transmita os agradecimentos da família pela, cito, "lição valiosa sobre a absorção de feitiços, que o nosso filho já pratica no dormitório, para o desespero dos colegas de quarto".
+**Shirou:**
 
-Arthur não conseguiu segurar um pequeno sorriso.
+"Não é uma competição."
 
-— O Feyrith escreveu para os pais?
+**Arthur:**
 
-— Aparentemente, logo depois da aula.
+"É agora."
 
-Cynthia pegou o terceiro monte, o da direita. Era o menor.
+### a festa ganha seu próprio campeonato
 
-— E estas são as que eu não sei classificar.
+Com o passar das horas, os desafios passaram a ser organizados em pequenas competições.
 
-Ela entregou a primeira para Arthur.
+Uma mesa foi reservada para jogos de precisão.
 
-Era um envelope de papel grosso, sem selo, sem nome do remetente. Dentro, havia uma única folha com uma única frase, escrita com uma caligrafia elegante e fria:
+Outra recebeu uma competição de memória.
 
-"Um professor tão jovem deveria tomar cuidado com quem escolhe ensinar."
+A pista de dança ganhou uma disputa entre grupos.
 
-Arthur ficou olhando para a frase.
+Alguns integrantes das equipes resolveram testar quem conseguia construir a estrutura mais absurda usando blocos de madeira, sem usar magia nem tecnologia.
 
-— Quando isso chegou?
+Gordon Freeman participou de uma competição de engenharia com peças aleatórias.
 
-— Hoje à tarde. Uma das barreiras desta sala tremeu enquanto eu me preparava para ir ao campo de treinamento. Foi por isso que eu saí às pressas e deixei você e a Tessia sozinhos. — Cynthia apertou os lábios. — Quando cheguei aqui, não havia ninguém. Só isto, em cima da minha mesa. Ninguém viu quem entregou.
+Ele não disse uma palavra durante todo o processo.
 
-Arthur ficou em silêncio por um instante.
+Quando terminou, havia construído uma pequena estrutura que parecia impossível de equilibrar.
 
-*Então não foi uma armadilha,* pensou ele. *Ela não saiu de propósito.*
+Deadpool ficou olhando.
 
-A ideia deveria ter sido um alívio. Não foi.
+**Deadpool:**
 
-Arthur levantou os olhos.
+"Você fez isso sem falar?"
 
-— Em cima da sua mesa. Dentro da sua sala.
+Gordon apenas assentiu.
 
-— Sim.
+**Arthur:**
 
-— Que tem barreiras de proteção que só a senhora consegue desfazer.
+"Ele venceu."
 
-— Sim.
+G-Man observou a construção.
 
-Sylvie parou de farejar as cartas e ficou olhando para o envelope, com as orelhas baixas.
+**G-Man:**
 
-Arthur dobrou a folha com cuidado e a guardou no bolso.
+"Uma demonstração interessante de capacidade."
 
-— Posso ficar com ela?
+Deadpool virou-se.
 
-— Já esperava que você pedisse.
+**Deadpool:**
 
-Ele pegou o comunicador.
+"Você também vai participar?"
 
-— Slayer, na escuta?
+G-Man sorriu discretamente.
 
-— Na escuta.
+**G-Man:**
 
-— Tenho uma carta para a equipe da V analisar. Ninguém viu quem entregou. Apareceu dentro da sala da diretora, atrás das barreiras dela.
+"Prefiro observar."
 
-Houve um breve silêncio.
+**Arthur:**
 
-— Traga para baixo. E Arthur.
+"Ele sempre prefere observar."
 
-— Sim?
+G-Man olhou para Arthur.
 
-— Eu disse que alguém ia querer conhecer o professor.
+Arthur imediatamente voltou para a bebida.
 
-Arthur olhou para Cynthia. A diretora tinha ouvido tudo, e a expressão dela estava séria.
+Em outra mesa, V e alguns integrantes das equipes de infiltração organizaram uma competição de reflexos usando luzes projetadas.
 
-— Disse — respondeu ele.
+Os participantes precisavam tocar apenas os pontos indicados, sem atingir os falsos.
 
-— A 141 vai estar de prontidão na sua próxima aula. E o Jin Woo vai deixar uma sombra na sala da diretora a partir de hoje à noite.
+A velocidade de alguns deles era absurda.
 
-Cynthia ergueu as sobrancelhas.
+Até os integrantes mais experientes começaram a errar.
 
-— Uma sombra?
+**V:**
 
-— Uma das minhas, diretora — disse uma voz tranquila, vinda do canto mais escuro da sala.
+"Isso é mais difícil do que parece."
 
-Cynthia quase deu um pulo na cadeira.
+**Soap:**
 
-Sung Jin Woo estava encostado na parede, ao lado da estante, as mãos nos bolsos. Ninguém o tinha visto entrar.
+"Agora você sabe como é ser um humano normal."
 
-— Há quanto tempo o senhor está aí? — perguntou a diretora.
+Ghost olhou para ele.
 
-— Desde que o Arthur entrou. — Ele inclinou a cabeça. — Desculpe. É um hábito.
+**Ghost:**
 
-— É um hábito muito perturbador.
+"Você não é exatamente um exemplo de normalidade."
 
-— Me disseram isso algumas vezes.
+**Soap:**
 
-Jin Woo estalou os dedos. Uma mancha de escuridão se desprendeu da sombra dele no chão, deslizou pelo tapete como tinta derramada e se acomodou embaixo da mesa da diretora, desaparecendo na sombra natural do móvel.
+"Obrigado."
 
-— Ela não vai incomodar. Não vai falar. Não vai aparecer. A não ser que alguém tente entrar aqui sem a sua permissão.
+Na área de comida, Kratos continuava trabalhando na churrasqueira.
 
-Cynthia olhou para a sombra embaixo da mesa. Depois para Jin Woo. Depois para Arthur.
+Wolverine abria embalagens e latas com uma naturalidade quase ofensiva.
 
-— Esta academia — disse ela, devagar — tinha muito menos coisas escondidas embaixo do chão há um mês.
+Chris Redfield e Leon estavam encarregados de manter a fila organizada.
 
-— Eu sei — respondeu Arthur. — Desculpa.
+A fila não permaneceu organizada por muito tempo.
 
-— Não precisa pedir desculpa. — Cynthia se recostou na cadeira e soltou um suspiro longo. — Eu prefiro saber que tem um exército embaixo do chão e uma sombra embaixo da minha mesa do que descobrir que tinha alguém entrando aqui sem que eu soubesse.
+### a rodada que Arthur não deveria ter aceitado
 
-Ela olhou para o monte de reclamações, para o monte de pedidos e para o envelope vazio sobre a mesa.
+A música mudou novamente.
 
-— Vá, Arthur. Leve a carta para baixo. Descanse. Amanhã você tem outra aula.
+Deadpool voltou para o centro.
 
-Arthur se levantou, pegou Sylvie no colo e foi até a porta.
+**Deadpool:**
 
-— Diretora?
+"Temos um desafio especial para nosso protagonista!"
 
-— Hum?
+Arthur olhou para ele.
 
-— Obrigado por ter me dado essa chance.
+**Arthur:**
 
-Cynthia ficou olhando para ele por um longo momento. Depois sorriu. Um sorriso cansado, mas verdadeiro.
+"Por quê?"
 
-— Obrigada por ter aceitado, professor Leywin.
+**Deadpool:**
 
-### Noventa metros abaixo, de novo
+"Porque você ainda não perdeu o suficiente."
 
-Naquela noite, o Nível Baluarte estava mais movimentado do que na noite anterior.
+**Arthur:**
 
-A carta estava sobre uma mesa de análise no laboratório da equipe de V, cercada por scanners, sensores e um pequeno exército de drones de investigação. Gideon estava ao lado, de óculos de proteção, com uma lupa na mão, tão concentrado que nem tinha reclamado de não poder tocar em nada.
+"Eu não perdi nada."
 
-— A tinta é comum — disse V, olhando para uma tela. — O papel também. Vendido em qualquer papelaria de Xyrus. Nenhuma impressão digital. Nenhum resíduo de mana. Nada.
+Dante levantou a mão.
 
-— Nada? — perguntou Arthur.
+**Dante:**
 
-— Nada. É como se tivesse sido escrita por alguém que não deixa marca nenhuma no mundo.
+"Perdeu na sinuca."
 
-Gideon abaixou a lupa.
+**Arthur:**
 
-— Isso é impossível. Todo mago deixa resíduo. Até a diretora deixa. Até você deixa.
+"Vai tomar no cu."
 
-— Eu sei.
+**Deadpool:**
 
-— Então quem escreveu isso não é mago.
-
-— Ou é um mago bom o bastante para não deixar resíduo — disse Slayer, de braços cruzados ao lado da mesa.
-
-O laboratório ficou em silêncio.
-
-Arthur olhou para a frase de novo.
-
-"Um professor tão jovem deveria tomar cuidado com quem escolhe ensinar."
-
-— Não é uma ameaça direta — disse ele, devagar. — É um aviso. Ou um teste.
-
-— Ou as duas coisas — completou Slayer.
-
-— Ou um fã muito tímido — disse uma voz atrás deles.
-
-Todos se viraram.
-
-Deadpool estava sentado em cima de um dos armários do laboratório, comendo um sanduíche de atum.
-
-V jogou as mãos para o alto.
-
-— Como? Como você entrou aqui de novo? Eu refiz o sistema inteiro hoje de manhã!
-
-— Pela porta.
-
-— Que porta?
-
-Deadpool apontou com o sanduíche para a parede.
-
-V soltou um grito de frustração e enterrou o rosto nas mãos.
-
-Arthur suspirou.
-
-— Wade. O que você quer?
-
-Deadpool mastigou devagar. Engoliu. Limpou a boca com a manga.
-
-E, pela segunda vez em dois dias, a voz dele ficou séria.
-
-— Essa letra. Eu já vi ela antes.
-
-Todos ficaram em silêncio.
-
-— Onde? — perguntou Slayer.
-
-Deadpool olhou para a carta. Depois para Arthur. Depois para o teto, como se estivesse olhando para alguém muito acima dele.
-
-— Num lugar que ainda não aconteceu — disse. — Mas vai acontecer. E, quando acontecer, professor, você vai querer que os seus alunos já saibam desfazer o que eles mesmos lançaram.
-
-E desceu do armário, atravessou a parede e desapareceu.
-
-O laboratório ficou em silêncio por um longo tempo.
-
-V levantou o rosto das mãos.
-
-— Alguém entendeu o que ele disse?
-
-— Não — respondeu Gideon.
-
-— Não — respondeu Slayer.
-
-Arthur olhou para a carta.
-
-Depois a dobrou, guardou no bolso e se virou para a saída.
-
-— Slayer.
-
-— Hum.
-
-— Amanhã eu tenho aula. Quero a 141 de prontidão, como você disse.
-
-— Já está.
-
-— E quero treinar aqui embaixo depois da aula. Todos os dias.
-
-Slayer olhou para ele por um longo momento.
-
-— O braço.
-
-— Vai estar melhor amanhã.
-
-— A diretora disse que você continua sendo um aluno.
-
-— E eu continuo sendo um aluno. — Arthur olhou para a própria mão, onde um fio de mana de vento surgiu na ponta do dedo, fino, estável, perfeito. — Mas também sou um professor agora. E membro do alto escalão da Baluarte. E alguém acabou de deixar uma carta numa sala que ninguém consegue entrar.
-
-O fio de mana ficou transparente.
-
-Não azul. Transparente.
-
-E ficou assim por três segundos inteiros, antes de se desfazer.
-
-Gideon deixou a lupa cair.
-
-Slayer não disse nada por um tempo.
-
-Depois descruzou os braços.
-
-— Amanhã, depois da aula. Sala de treino reforçada. Dezoito horas.
-
-— Combinado.
-
-— E Arthur.
-
-— Sim?
-
-— Traz a bengala.
+"Arthur, você vai participar de uma sequência de três desafios. Primeiro: verdade. Segundo: desafio físico. Terceiro: desafio de memória."
 
 Arthur sorriu.
 
-*Papai?*
+**Arthur:**
 
-Sylvie estava no ombro dele, olhando para a carta no bolso com as orelhas ainda baixas.
+"Pode mandar."
 
-*Hum?*
+A primeira pergunta foi lida.
 
-*Eu não gosto dessa carta.*
+**Deadpool:**
 
-*Eu também não, Sylv.*
+"Você já usou um clone para escapar de alguma obrigação?"
 
-*O que a gente vai fazer?*
+Arthur olhou para Elijah.
 
-Arthur olhou ao redor. Para o laboratório. Para Slayer, Gideon e V. Para o corredor do lado de fora, onde soldados de equipes de Alfa a Sierra trocavam de turno nas comportas. Para o hangar onde BT estava ajoelhado ao lado de Jack Cooper. Para o portal apagado no quarto nível, que levava direto para a nave onde Serrat dormia e onde Autobots, Jaegers e uma garagem inteira esperavam.
+Elijah olhou para Arthur.
 
-Todas as equipes da Baluarte. Sempre juntas.
+O silêncio foi suficiente.
 
-A trinta segundos de distância.
+**Arthur:**
 
-*A gente vai fazer o que sempre faz, Sylv.*
+"Sim."
 
-*O quê?*
+A sala começou a rir.
 
-*Treinar. Ensinar. E ficar de olho.*
+**Deadpool:**
 
-Sylvie pensou nisso.
+"UMA CONFISSÃO!"
 
-*E comer?*
+**Elijah:**
 
-Arthur riu baixinho.
+"Eu sabia."
 
-*E comer.*
+Tessia virou a cabeça lentamente.
 
-*Então tá bom.* Ela ficou quieta por um momento. *Papai?*
+**Tessia:**
 
-*Hum?*
+"Arthur..."
 
-*E a tia Tessia?*
+Arthur abriu um sorriso sem graça.
 
-Arthur não respondeu logo.
+**Arthur:**
 
-*Eu ainda não sei o que dizer para ela, Sylv.*
+"Eu posso explicar."
 
-*Você sempre sabe o que dizer.*
+**Tessia:**
 
-*Não dessa vez.*
+"Você usou um clone hoje?"
 
-Ela se enrolou no pescoço dele e fechou os olhos.
+Elijah fechou os olhos.
 
-E Arthur Leywin, aluno do primeiro ano, professor interino de Manipulação Prática de Mana e membro do alto escalão da Baluarte, subiu os noventa metros de elevador até a sala de treinamento pessoal, atravessou o campus escuro em silêncio e voltou para o dormitório, onde Elijah dormia de novo com um livro aberto sobre o rosto.
+**Arthur:**
 
-Lá fora, as luzes da cidade flutuante brilhavam sob as estrelas.
+"Talvez."
 
-E, em algum lugar entre elas, alguém que não deixava marca nenhuma no mundo estava observando.
+**Tessia:**
+
+"Arthur!"
+
+**Arthur:**
+
+"Era uma solução temporária!"
+
+**Professora Glory:**
+
+"Eu sabia que tinha alguma coisa errada."
+
+Curtis olhou para o clone de Arthur que ainda estava registrado no sistema de presença.
+
+**Curtis Glayder:**
+
+"Então esse tempo todo..."
+
+**Elijah:**
+
+"Sim."
+
+Arthur colocou as mãos para cima.
+
+**Arthur:**
+
+"Mas funcionou!"
+
+Tessia cruzou os braços.
+
+**Tessia:**
+
+"Vamos conversar depois."
+
+Arthur apontou para Deadpool.
+
+**Arthur:**
+
+"Próximo desafio."
+
+A segunda etapa era uma prova física.
+
+Arthur precisava atravessar uma sequência de obstáculos criados por vários integrantes da Baluarte.
+
+No começo, parecia simples.
+
+Depois os obstáculos começaram a mudar de posição.
+
+Uma plataforma se moveu.
+
+Uma passagem abriu.
+
+Outra fechou.
+
+Arthur desviou, saltou, rolou e conseguiu terminar o percurso.
+
+A multidão aplaudiu.
+
+**Arthur:**
+
+"Fácil!"
+
+Dante apontou para o terceiro desafio.
+
+**Dante:**
+
+"Não comemora ainda."
+
+A última etapa era de memória.
+
+Uma tela exibiu uma sequência de objetos e símbolos por poucos segundos.
+
+Arthur precisava lembrar a ordem.
+
+Ele acertou quase tudo.
+
+Errou justamente o último.
+
+**Deadpool:**
+
+"ELIMINADO!"
+
+**Arthur:**
+
+"Não!"
+
+**Deadpool:**
+
+"SIM!"
+
+Arthur olhou para a tela.
+
+**Arthur:**
+
+"Esse símbolo estava invertido!"
+
+**Tatsuya:**
+
+"Não estava."
+
+**Arthur:**
+
+"Estava sim."
+
+**Tatsuya:**
+
+"Tenho o registro."
+
+Arthur sentou-se.
+
+**Arthur:**
+
+"Eu odeio tecnologia."
+
+Tony Stark apareceu no painel.
+
+**Tony Stark:**
+
+"Você acabou de perder para uma tela."
+
+**Arthur:**
+
+"Eu vou quebrar essa tela."
+
+**Tony Stark:**
+
+"Não vai."
+
+**Arthur:**
+
+"Não prometo."
+
+### o fim da tarde — ninguém sabe mais quem está ganhando
+
+O sol começou a desaparecer no horizonte de Xyrus.
+
+A névoa continuava cobrindo a cidade, mantida pelos sistemas de ocultação e pelas barreiras mágicas.
+
+No nível A, a festa já havia se transformado em algo muito maior do que uma simples comemoração.
+
+Os integrantes das equipes estavam misturados.
+
+As competições continuavam.
+
+A música não parava.
+
+Alguns haviam desistido dos desafios e estavam apenas conversando. Outros continuavam participando como se estivessem em uma final de campeonato.
+
+Tessia estava sentada perto de Claire e Lilia.
+
+Ela observava Arthur de longe.
+
+Ele estava conversando com Dante, Deadpool e Soap, gesticulando como se estivesse explicando uma teoria extremamente importante.
+
+**Claire Bladeheart:**
+
+"Você está preocupada com ele?"
+
+**Tessia:**
+
+"Um pouco."
+
+**Lilia Helstea:**
+
+"Ele parece estar se divertindo."
+
+**Tessia:**
+
+"Esse é o problema."
+
+Claire riu.
+
+**Claire Bladeheart:**
+
+"Ele sempre foi assim?"
+
+**Tessia:**
+
+"Não."
+
+Ela observou Arthur novamente.
+
+**Tessia:**
+
+"Quer dizer... talvez."
+
+Glory aproximou-se com uma bandeja de comida.
+
+**Professora Glory:**
+
+"Vocês estão muito sérias para uma festa."
+
+**Tessia:**
+
+"Professora, a senhora está mesmo se divertindo?"
+
+Glory colocou a bandeja sobre a mesa.
+
+**Professora Glory:**
+
+"Estou. E, sinceramente, não lembro da última vez que vi tantos guerreiros poderosos tentando decidir quem dança melhor."
+
+Kathyln aproximou-se.
+
+**Kathyln:**
+
+"Meu irmão está tentando convencer o Arthur a jogar sinuca novamente."
+
+Curtis apareceu logo atrás.
+
+**Curtis Glayder:**
+
+"Porque ele está devendo uma revanche."
+
+**Tessia:**
+
+"Arthur não vai aceitar."
+
+Arthur surgiu atrás deles.
+
+**Arthur:**
+
+"Quem disse?"
+
+Tessia virou a cabeça.
+
+**Tessia:**
+
+"Você deveria descansar."
+
+**Arthur:**
+
+"Eu estou ótimo."
+
+Claire observou a garrafa na mão dele.
+
+**Claire:**
+
+"Essa frase não inspira confiança."
+
+**Arthur:**
+
+"Vocês estão todos contra mim."
+
+**Kathyln:**
+
+"Talvez porque você esteja fazendo escolhas ruins."
+
+**Arthur:**
+
+"Isso é uma conspiração."
+
+### uma segunda rodada de desafios
+
+Deadpool anunciou uma nova rodada.
+
+Dessa vez, o desafio envolvia grupos.
+
+Cada equipe deveria escolher representantes para uma competição de improviso.
+
+As equipes de ALFA a SIERRA participaram, e os Autobots também decidiram entrar.
+
+A proposta era simples: cada grupo receberia uma situação absurda e deveria encenar uma solução.
+
+O grupo que recebesse mais aplausos venceria.
+
+O primeiro cenário foi apresentado.
+
+**Deadpool:**
+
+"Vocês estão em uma missão importantíssima. O objetivo é salvar o mundo. Porém, o único veículo disponível é uma carroça com uma roda quebrada."
+
+Doom Slayer olhou para Master Chief.
+
+Master Chief olhou para Titus.
+
+Titus olhou para Dante.
+
+Dante começou a rir.
+
+**Doom Slayer:**
+
+"Isso é uma missão?"
+
+**Deadpool:**
+
+"É."
+
+**Master Chief:**
+
+"Podemos requisitar outro veículo."
+
+**Deadpool:**
+
+"Não."
+
+**Titus:**
+
+"Podemos reconstruir a carroça."
+
+**Deadpool:**
+
+"Não."
+
+**Dante:**
+
+"Podemos colocar uma espada no chão e empurrar."
+
+**Arthur:**
+
+"Isso não é uma solução!"
+
+**Dante:**
+
+"É uma solução."
+
+Optimus Prime ergueu a mão.
+
+**Optimus Prime:**
+
+"Podemos simplesmente carregar a carroça."
+
+A sala começou a aplaudir.
+
+BT inclinou a cabeça.
+
+**BT-7274:**
+
+"Proposta eficiente."
+
+Jack Cooper assentiu.
+
+**Jack Cooper:**
+
+"Finalmente alguém resolveu."
+
+A próxima situação foi ainda pior.
+
+**Deadpool:**
+
+"Vocês estão em uma reunião formal com um rei. Porém, alguém esqueceu de avisar que a reunião era hoje."
+
+Gilgamesh levantou-se.
+
+**Gilgamesh:**
+
+"Quem ousaria cometer tal erro?"
+
+Arthur apontou para Deadpool.
+
+**Arthur:**
+
+"Ele."
+
+Deadpool colocou a mão no peito.
+
+**Deadpool:**
+
+"Eu sou inocente."
+
+**Anos Voldigoad:**
+
+"Você não é."
+
+A plateia aplaudiu novamente.
+
+### a madrugada se aproxima
+
+A festa continuou.
+
+A música foi ficando mais alta.
+
+As luzes mudaram várias vezes.
+
+A névoa de Xyrus permanecia do lado de fora, enquanto a área interna estava protegida por sistemas de ventilação e controle ambiental.
+
+Ratchet passou a circular com maior frequência.
+
+Alguns participantes já precisavam descansar.
+
+Outros estavam simplesmente sentados, conversando.
+
+Arthur, porém, parecia determinado a não abandonar a festa.
+
+Dante encontrou-o perto de uma das mesas.
+
+**Dante:**
+
+"Você ainda está aqui?"
+
+**Arthur:**
+
+"Claro."
+
+**Dante:**
+
+"Não está cansado?"
+
+**Arthur:**
+
+"Não."
+
+**Deadpool:**
+
+"Ele está no modo automático."
+
+**Soap:**
+
+"Isso vai terminar mal."
+
+**Arthur:**
+
+"Vocês falam como se eu não soubesse me cuidar."
+
+Os sinais no visor mostravam exaustão depois de horas acordado, dançando e usando mana. Arthur não havia consumido álcool; Ratchet ainda assim decidiu encerrar a participação dele e mantê-lo sob observação.
+
+Ratchet apareceu imediatamente.
+
+**Ratchet:**
+
+"Você não sabe."
+
+Arthur olhou para ele.
+
+**Arthur:**
+
+"Ratchet, eu estou bem."
+
+**Ratchet:**
+
+"Você já repetiu essa frase várias vezes."
+
+**Arthur:**
+
+"Porque eu continuo bem."
+
+Ratchet olhou para a garrafa.
+
+Depois olhou para os sinais vitais projetados no visor.
+
+**Ratchet:**
+
+"Você vai diminuir o ritmo."
+
+**Arthur:**
+
+"Eu vou considerar."
+
+**Ratchet:**
+
+"Não foi uma sugestão."
+
+Dante começou a rir.
+
+**Dante:**
+
+"Finalmente alguém que consegue mandar nele."
+
+Arthur apontou para Dante.
+
+**Arthur:**
+
+"Você é o próximo."
+
+### uma conversa que não poderia esperar
+
+Tessia encontrou Arthur sentado em um dos sofás.
+
+Ele estava olhando para a cidade coberta pela névoa através da projeção da janela.
+
+Ela se aproximou.
+
+**Tessia:**
+
+"Arthur."
+
+Ele virou a cabeça.
+
+**Arthur:**
+
+"Oi."
+
+**Tessia:**
+
+"Quero conversar sobre mais cedo."
+
+Arthur demorou um pouco para responder.
+
+**Arthur:**
+
+"Sobre o beijo?"
+
+Tessia assentiu.
+
+**Tessia:**
+
+"Sim."
+
+Ele deixou a garrafa sobre a mesa.
+
+**Arthur:**
+
+"Eu fui impulsivo."
+
+**Tessia:**
+
+"Foi."
+
+**Arthur:**
+
+"Desculpa. Eu não deveria ter feito isso sem pensar."
+
+Tessia observou o rosto dele.
+
+**Tessia:**
+
+"Eu fiquei surpresa."
+
+**Arthur:**
+
+"Eu percebi."
+
+**Tessia:**
+
+"Não quero que você use o que aconteceu hoje como se isso resolvesse alguma coisa entre nós."
+
+Arthur assentiu.
+
+**Arthur:**
+
+"Não vou. Eu já te disse que não quero apressar nada."
+
+Ela ficou em silêncio por alguns segundos.
+
+**Tessia:**
+
+"Então conversa comigo quando tiver descansado e a festa tiver acabado."
+
+Arthur tentou sorrir.
+
+**Arthur:**
+
+"Combinado."
+
+**Tessia:**
+
+"E tenta não cair de uma cadeira até lá."
+
+Arthur olhou para a cadeira.
+
+**Arthur:**
+
+"Não prometo."
+
+Tessia acabou sorrindo.
+
+**Tessia:**
+
+"Você é impossível."
+
+Ela se afastou para conversar com Claire e Lilia.
+
+Arthur ficou observando a névoa.
+
+Sylvie aproximou-se dele.
+
+**Sylvie (mentalmente):**
+
+*Você deveria descansar.*
+
+**Arthur (mentalmente):**
+
+*Estou bem.*
+
+**Sylvie (mentalmente):**
+
+*Essa frase está ficando repetitiva.*
+
+**Arthur (mentalmente):**
+
+*Todo mundo resolveu usar a mesma frase hoje?*
+
+**Sylvie (mentalmente):**
+
+*Talvez porque todos estejam percebendo a mesma coisa.*
+
+Arthur olhou para ela.
+
+Sylvie inclinou a cabeça.
+
+**Sylvie (mentalmente):**
+
+*Você não precisa provar nada para ninguém.*
+
+Arthur ficou em silêncio por um momento.
+
+Depois assentiu discretamente.
+
+### o último grande desafio
+
+Deadpool voltou ao centro do salão.
+
+**Deadpool:**
+
+"ÚLTIMA RODADA!"
+
+Algumas pessoas começaram a gritar.
+
+**Deadpool:**
+
+"Agora teremos o desafio final da noite. Cada participante deverá escolher alguém e contar uma história que essa pessoa provavelmente gostaria de esquecer!"
+
+Arthur ergueu a mão.
+
+**Arthur:**
+
+"Eu escolho Soap."
+
+Soap olhou para ele.
+
+**Soap:**
+
+"Não."
+
+**Arthur:**
+
+"Sim."
+
+**Arthur:**
+
+"Uma vez, durante um treinamento, Soap estava tão concentrado em preparar uma demonstração que esqueceu completamente de verificar o equipamento."
+
+Ghost virou a cabeça.
+
+**Ghost:**
+
+"Eu lembro."
+
+**Soap:**
+
+"Não."
+
+**Arthur:**
+
+"Ele começou a explicar tudo com a maior confiança do mundo. Quando chegou a hora de demonstrar, percebeu que havia preparado o equipamento errado."
+
+Deadpool começou a rir.
+
+**Ghost:**
+
+"Ele tentou improvisar."
+
+**Soap:**
+
+"Eu resolvi a situação."
+
+**Arthur:**
+
+"Depois de quase meia hora."
+
+**Soap:**
+
+"Foi uma solução técnica."
+
+**Ghost:**
+
+"Foi uma gambiarra."
+
+A plateia riu.
+
+Soap apontou para Ghost.
+
+**Soap:**
+
+"Você está fora."
+
+Deadpool entregou o microfone para Ghost.
+
+**Deadpool:**
+
+"Agora você escolhe."
+
+Ghost observou a sala.
+
+Depois apontou para Arthur.
+
+**Ghost:**
+
+"Arthur."
+
+Arthur fechou os olhos.
+
+**Arthur:**
+
+"Eu sabia."
+
+**Ghost:**
+
+"Você já tentou fingir que não estava com sono durante uma operação e acabou dormindo sentado?"
+
+Arthur olhou para ele.
+
+**Arthur:**
+
+"Isso não aconteceu."
+
+Soap começou a rir.
+
+**Soap:**
+
+"Aconteceu."
+
+**Arthur:**
+
+"Não aconteceu."
+
+**Ghost:**
+
+"Aconteceu."
+
+**Dante:**
+
+"Conta!"
+
+Ghost cruzou os braços.
+
+**Ghost:**
+
+"Ele insistiu que estava completamente acordado. Alguns minutos depois, estava sentado, com os olhos fechados e respondendo às perguntas com frases sem sentido."
+
+**Arthur:**
+
+"Eu estava pensando."
+
+**Deadpool:**
+
+"Você estava dormindo."
+
+**Arthur:**
+
+"Pensando de olhos fechados."
+
+**Ghost:**
+
+"Você roncou."
+
+A sala inteira explodiu em gargalhadas.
+
+Arthur colocou a mão no rosto.
+
+**Arthur:**
+
+"Eu odeio essa festa."
+
+**Dante:**
+
+"Você pediu para duplicar as regras!"
+
+**Arthur:**
+
+"Eu me arrependo."
+
+### o grande encerramento — o caos precisa de organização
+
+A noite avançou.
+
+A festa finalmente começou a perder parte de sua intensidade.
+
+As pessoas estavam cansadas.
+
+Alguns tinham adormecido nos sofás. Outros conversavam em pequenos grupos. As competições foram encerradas, e a música passou a tocar em um volume mais baixo.
+
+A névoa continuava cobrindo Xyrus, mas os sistemas já estavam preparados para dissipá-la gradualmente.
+
+O Slayer observou o salão.
+
+**Doom Slayer:**
+
+"Hora de encerrar."
+
+Deadpool levantou a mão.
+
+**Deadpool:**
+
+"Eu discordo."
+
+Ratchet apareceu ao lado dele.
+
+**Ratchet:**
+
+"Você não tem direito de discordar."
+
+**Deadpool:**
+
+"Tenho direito à liberdade de expressão."
+
+**Ratchet:**
+
+"Você tem direito a uma avaliação médica."
+
+Deadpool abaixou a mão.
+
+**Deadpool:**
+
+"Encerramos."
+
+Dante começou a recolher algumas garrafas.
+
+Kratos cuidou da área de comida.
+
+Optimus Prime ajudou a reorganizar os móveis.
+
+Bumblebee recolheu parte dos equipamentos de som.
+
+BT e Jack Cooper cuidaram da estrutura maior.
+
+Os integrantes de ALFA a SIERRA começaram a limpar o salão e devolver os equipamentos aos locais apropriados.
+
+Não havia uma equipe responsável por fazer tudo sozinha. Todos participaram.
+
+A Baluarte podia transformar uma instalação inteira em um festival, mas também sabia reorganizar tudo quando chegava a hora.
+
+Tony Stark e Tatsuya acompanharam o encerramento do protocolo de ocultação.
+
+A névoa começou a desaparecer de forma gradual.
+
+As luzes de Xyrus voltaram a ficar visíveis.
+
+A cidade recuperou sua aparência normal.
+
+### o segredo permanece
+
+Enquanto o salão era reorganizado, Sung Jin-Woo observava os registros de acesso.
+
+Algumas pessoas fora da instalação haviam percebido a movimentação de energia e a névoa, mas nenhuma delas tinha descoberto o caminho para o alojamento secreto.
+
+Jin-Woo verificou os registros.
+
+**Sung Jin-Woo:**
+
+"Não há necessidade de alterar as memórias dos participantes."
+
+Arthur, que estava próximo, ouviu.
+
+**Arthur:**
+
+"Concordo. Ninguém precisa esquecer a festa."
+
+**Sung Jin-Woo:**
+
+"Se alguém tiver identificado um acesso reservado, posso remover apenas essa informação. Não é necessário apagar o restante."
+
+**Arthur:**
+
+"Faz isso somente se for preciso. Não quero que ninguém perca as lembranças de hoje."
+
+Jin-Woo assentiu.
+
+A habilidade dele permitia selecionar memórias específicas e agir à distância, mas não havia motivo para usá-la indiscriminadamente.
+
+A festa era parte da história da Baluarte.
+
+E todos que participaram tinham o direito de lembrar dela.
+
+### Arthur finalmente perde a batalha
+
+A maioria já estava se preparando para descansar.
+
+Arthur, porém, continuava sentado.
+
+Dante aproximou-se.
+
+**Dante:**
+
+"Vamos, Bela Adormecida. Está na hora."
+
+**Arthur:**
+
+"Eu estou bem."
+
+Dante olhou para ele.
+
+**Dante:**
+
+"Você está falando isso há horas."
+
+**Arthur:**
+
+"Porque continuo bem."
+
+Arthur tentou levantar.
+
+Não conseguiu na primeira tentativa.
+
+Tentou novamente.
+
+Conseguiu ficar de pé, mas precisou apoiar a mão no sofá.
+
+Ratchet apareceu imediatamente.
+
+**Ratchet:**
+
+"Acabou."
+
+**Arthur:**
+
+"Eu consigo andar."
+
+**Ratchet:**
+
+"Não estou perguntando."
+
+**Arthur:**
+
+"Ratchet..."
+
+**Ratchet:**
+
+"Arthur."
+
+Os dois ficaram olhando um para o outro.
+
+Dante começou a rir.
+
+**Dante:**
+
+"Boa sorte, garoto."
+
+Ratchet ajudou Arthur a se acomodar em uma área de descanso, verificou seus sinais vitais e determinou que ele permaneceria sob observação.
+
+Sylvie pousou perto dele.
+
+**Sylvie (mentalmente):**
+
+*Eu avisei.*
+
+Arthur tentou responder.
+
+Mas as palavras saíram confusas.
+
+**Arthur (mentalmente):**
+
+*Só... mais cinco minutos.*
+
+**Sylvie (mentalmente):**
+
+*Você já teve mais de cinco minutos.*
+
+Arthur fechou os olhos.
+
+**Arthur (mentalmente):**
+
+*Boa noite.*
+
+Sylvie permaneceu ao lado dele.
+
+Ratchet continuou monitorando seu estado, garantindo que estivesse seguro e que ninguém o incomodasse.
+
+Deadpool apareceu na entrada da área.
+
+**Deadpool:**
+
+"Ele apagou?"
+
+**Ratchet:**
+
+"Ele está dormindo."
+
+**Deadpool:**
+
+"Então oficialmente temos um vencedor."
+
+**Dante:**
+
+"Quem?"
+
+**Deadpool:**
+
+"A festa."
+
+### o dia seguinte — o mundo continua girando
+
+A manhã seguinte chegou.
+
+A base estava limpa.
+
+Os equipamentos haviam sido recolocados.
+
+As equipes retornaram às suas atividades.
+
+A Infinity Dreadnought continuava com os veículos e recursos de transporte sob controle, enquanto a instalação de Xyrus voltava à rotina.
+
+Alguns integrantes ainda comentavam as histórias da noite anterior.
+
+Adam Krensh tentou convencer Jasmine a não repetir a história da toupeira.
+
+Não conseguiu.
+
+Dante continuava provocando Vergil por causa da competição de dança.
+
+Deadpool já havia começado a preparar uma edição das melhores partes da festa.
+
+Ratchet proibiu a divulgação de qualquer registro sem autorização dos envolvidos.
+
+A proibição foi ignorada por Deadpool durante aproximadamente onze segundos.
+
+Depois Ratchet apareceu atrás dele.
+
+O material foi apagado.
+
+Tessia passou parte da manhã conversando com Claire e Lilia.
+
+Arthur continuava dormindo.
+
+No início da tarde, Ghost foi até a área de descanso.
+
+**Ghost:**
+
+"Ele ainda está dormindo?"
+
+Ratchet confirmou.
+
+**Ratchet:**
+
+"Sim."
+
+**Ghost:**
+
+"Caralho."
+
+Dante apareceu atrás dele.
+
+**Dante:**
+
+"Eu falei que ele ia perder."
+
+**Ghost:**
+
+"Perder o quê?"
+
+**Dante:**
+
+"A batalha contra a própria festa."
+
+### a noite seguinte — o despertar da Bela Adormecida
+
+E então veio a noite do dia seguinte.
+
+O relógio marcava aproximadamente nove horas.
+
+Arthur abriu os olhos lentamente.
+
+A primeira coisa que percebeu foi o silêncio.
+
+A segunda foi uma dor de cabeça extremamente desagradável.
+
+A terceira foi Sylvie observando-o de perto.
+
+Arthur ficou alguns segundos olhando para ela.
+
+**Arthur:**
+
+"...que dia é hoje?"
+
+Sylvie inclinou a cabeça.
+
+**Sylvie (mentalmente):**
+
+*O dia seguinte.*
+
+Arthur fechou os olhos novamente.
+
+**Arthur:**
+
+"Porra..."
+
+**Sylvie (mentalmente):**
+
+*Você dormiu bastante.*
+
+**Arthur:**
+
+"Quanto?"
+
+**Sylvie (mentalmente):**
+
+*Desde ontem.*
+
+Arthur tentou se sentar.
+
+Ratchet apareceu quase imediatamente.
+
+**Ratchet:**
+
+"Devagar."
+
+**Arthur:**
+
+"Que horas são?"
+
+**Ratchet:**
+
+"Pouco depois das nove da noite."
+
+Arthur olhou para ele.
+
+Depois olhou para Sylvie.
+
+Depois voltou a olhar para Ratchet.
+
+**Arthur:**
+
+"Eu dormi o dia inteiro?"
+
+**Ratchet:**
+
+"Sim."
+
+Arthur passou a mão pelo rosto.
+
+**Arthur:**
+
+"Caralho."
+
+Dante apareceu na porta.
+
+**Dante:**
+
+"Olha quem resolveu voltar ao mundo dos vivos!"
+
+Arthur olhou para ele sem expressão.
+
+**Arthur:**
+
+"Cala a boca."
+
+Deadpool surgiu logo atrás.
+
+**Deadpool:**
+
+"A Bela Adormecida despertou! Tragam a coroa!"
+
+**Arthur:**
+
+"Eu vou matar vocês."
+
+**Dante:**
+
+"Depois de dormir mais um dia?"
+
+**Arthur:**
+
+"Vai tomar no cu."
+
+Soap começou a rir.
+
+**Soap:**
+
+"Você perdeu a festa inteira de hoje."
+
+Arthur olhou para ele.
+
+**Arthur:**
+
+"Teve outra?"
+
+**Ghost:**
+
+"Não. Mas estamos pensando em organizar."
+
+Arthur ficou em silêncio por alguns segundos.
+
+Depois olhou para Ratchet.
+
+**Arthur:**
+
+"Eu não vou beber nunca mais."
+
+Ratchet cruzou os braços.
+
+**Ratchet:**
+
+"Anotado."
+
+**Deadpool:**
+
+"Ele disse isso com tanta convicção que eu acredito por aproximadamente vinte minutos."
+
+Sylvie aproximou-se.
+
+**Sylvie (mentalmente):**
+
+*Você deveria ter me ouvido.*
+
+Arthur respirou fundo.
+
+**Arthur (mentalmente):**
+
+*Eu sei.*
+
+**Sylvie (mentalmente):**
+
+*E ainda tentou dizer que estava bem.*
+
+**Arthur (mentalmente):**
+
+*Eu sei.*
+
+**Sylvie (mentalmente):**
+
+*E caiu sentado tentando levantar.*
+
+Arthur olhou para o teto.
+
+**Arthur:**
+
+"Eu não quero falar sobre isso."
+
+Dante começou a rir novamente.
+
+**Dante:**
+
+"Então vamos falar da sinuca."
+
+**Arthur:**
+
+"Não."
+
+**Deadpool:**
+
+"Da toupeira?"
+
+**Arthur:**
+
+"Não."
+
+**Soap:**
+
+"Da competição de dança?"
+
+**Arthur:**
+
+"Não."
+
+**Ghost:**
+
+"Da Tessia?"
+
+Arthur ficou imediatamente em silêncio.
+
+Dante abriu um sorriso.
+
+**Dante:**
+
+"Ah, essa é boa."
+
+Arthur olhou para os quatro.
+
+**Arthur:**
+
+"Vocês não têm mais nada para fazer?"
+
+**Deadpool:**
+
+"Temos. Mas isso é muito mais divertido."
+
+Arthur cobriu o rosto com as mãos.
+
+Sylvie observou a cena.
+
+**Sylvie (mentalmente):**
+
+*Bem-vindo de volta, Arthur.*
+
+Ele soltou um suspiro.
+
+**Arthur (mentalmente):**
+
+*Obrigado. Eu acho.*
+
+A porta se abriu mais uma vez.
+
+Tessia apareceu.
+
+Ela olhou para Arthur, depois para Ratchet.
+
+**Tessia:**
+
+"Ele acordou?"
+
+**Ratchet:**
+
+"Acabou de acordar."
+
+Tessia aproximou-se.
+
+**Tessia:**
+
+"Oi."
+
+Arthur ergueu a cabeça.
+
+**Arthur:**
+
+"Oi."
+
+Ela observou a expressão dele.
+
+**Tessia:**
+
+"Você está melhor?"
+
+**Arthur:**
+
+"Um pouco."
+
+**Tessia:**
+
+"Ótimo. Quando estiver completamente recuperado, nós vamos conversar."
+
+Arthur assentiu.
+
+**Arthur:**
+
+"Eu lembro."
+
+**Tessia:**
+
+"Espero que sim."
+
+Ela deu um pequeno sorriso e se afastou.
+
+Dante esperou até ela sair.
+
+Depois aproximou-se de Arthur.
+
+**Dante:**
+
+"Então..."
+
+**Arthur:**
+
+"Não."
+
+**Dante:**
+
+"Eu nem falei nada."
+
+**Arthur:**
+
+"Eu já sei."
+
+Deadpool ergueu o microfone que havia escondido atrás das costas.
+
+**Deadpool:**
+
+"Senhoras e senhores, o protagonista sobreviveu à festa histórica do nível Baluarte!"
+
+Arthur pegou um travesseiro e jogou na direção dele.
+
+Deadpool desviou.
+
+O travesseiro acertou Dante.
+
+Dante olhou para Arthur.
+
+Arthur olhou para Dante.
+
+**Arthur:**
+
+"Foi mal."
+
+**Dante:**
+
+"Você está morto."
+
+**Arthur:**
+
+"Acabei de acordar."
+
+**Dante:**
+
+"Não importa."
+
+A sala começou a rir.
+
+Arthur se recostou novamente, tentando ignorar a dor de cabeça.
+
+Lá fora, Xyrus havia voltado à normalidade.
+
+A névoa tinha desaparecido.
+
+A Academia estava de pé.
+
+A base estava organizada.
+
+As equipes da Baluarte estavam novamente distribuídas entre suas atividades.
+
+Mas uma coisa era certa: aquela festa entraria para a história.
+
+E, considerando a quantidade de pessoas que tinham participado, as histórias vergonhosas ainda renderiam assunto durante muito tempo.
+
+Arthur fechou os olhos por alguns segundos.
+
+Sylvie permaneceu ao lado dele.
+
+**Sylvie (mentalmente):**
+
+*Da próxima vez, talvez seja melhor ficar na aula.*
+
+Arthur abriu um olho.
+
+**Arthur (mentalmente):**
+
+*Não exagera.*
+
+**Sylvie (mentalmente):**
+
+*Você passou quase dois dias dormindo.*
+
+Arthur fechou o olho novamente.
+
+**Arthur:**
+
+"Boa noite."
+
+E, pela primeira vez desde o começo da festa, ninguém tentou convencê-lo a participar de mais um desafio.
+
+O protagonista havia passado o dia seguinte inteiro dormindo.
+
+E a Baluarte, mais uma vez, tinha conseguido transformar uma comemoração simples em um acontecimento histórico.
+
+## capítulo 28 — a marca sob as pedras
+
+### no corredor — a noite depois da festa
+
+A Academia Xyrus estava mais quieta naquela noite. O salão da Baluarte havia sido limpo, as equipes tinham retomado suas atividades e os últimos vestígios da festa desapareciam dos corredores.
+
+Arthur caminhava com Ghost, Dante e Doom Slayer. Sylvie estava acomodada em seu ombro. Ele ainda parecia cansado, mas já conseguia andar sem a bengala que usara depois do incidente anterior.
+
+**Ghost:**
+
+"Ontem foi louco, né?"
+
+**Arthur:**
+
+"Eu que não quero nem pensar em repetir aquilo tão cedo."
+
+O Slayer virou o capacete na direção dele.
+
+**Doom Slayer:**
+
+"O que foi? Não aguentou?"
+
+**Arthur:**
+
+"Que nada. A festa foi de boa. A bebida foi de boa. Só a Tessia que me chamou para uma conversa de duas horas hoje de manhã."
+
+Dante ergueu as sobrancelhas.
+
+**Dante:**
+
+"Nem eu quero saber como deve ter sido isso."
+
+**Arthur:**
+
+"Resumidamente? Torturante."
+
+Sylvie encostou o focinho na orelha dele.
+
+**Sylvie (mentalmente):**
+
+*Você podia ter escutado a tia Tessia ontem.*
+
+**Arthur (mentalmente):**
+
+*Eu escutei. Só não sabia que a conversa ia durar duas horas.*
+
+**Sylvie (mentalmente):**
+
+*Ela tinha bastante coisa para falar.*
+
+Arthur soltou um suspiro, mas Ghost ergueu a mão antes que ele pudesse responder. Três estudantes vinham na direção deles: Lucas Wykes, Charles Ravenpor II e Percival Greystone, que os amigos chamavam de Percy.
+
+Lucas acabara de voltar de Krieg. Tentava manter o mesmo ar arrogante de sempre, mas seus olhos percorriam o corredor com inquietação. Charles caminhava ao lado dele, desconfortável com a atenção que recebia desde o incidente anterior. Percy, por outro lado, parecia convencido de que qualquer espaço em que entrasse lhe pertencia.
+
+### três estudantes e uma provocação
+
+**Arthur:**
+
+"Sabe, a gente pode estar batendo papo, mas você poderia ter tentado algo pelo menos óbvio, Lucas Wykes."
+
+Charles olhou para Lucas e depois para Arthur.
+
+**Charles Ravenpor II:**
+
+"A gente só está acompanhando ele até o dormitório."
+
+**Percy:**
+
+"Até na Academia Xyrus pode acontecer alguma coisa perigosa."
+
+Arthur inclinou a cabeça.
+
+**Arthur:**
+
+"Perigosa como o quê? Alguém vir atrás de mim para abaixar minhas calças?"
+
+Dante soltou uma risada curta. Ghost tentou esconder o sorriso atrás da máscara.
+
+Charles ficou vermelho.
+
+**Charles Ravenpor II:**
+
+"Você está me zoando? Por sua causa, a escola inteira—"
+
+Lucas agarrou a parte de trás do uniforme dele e o puxou para trás.
+
+**Lucas Wykes:**
+
+"Pare de ficar falando asneiras."
+
+**Arthur:**
+
+"Até você percebeu que ele ia terminar a frase com uma coisa ruim?"
+
+Lucas ignorou a provocação. Olhou para Arthur com um sorriso torto.
+
+**Lucas Wykes:**
+
+"Com toda certeza você ganhou daquela elfa por causa dela, não é? Quem era mesmo? Ah, sim. A princesa Tessia."
+
+O sorriso de Arthur desapareceu.
+
+**Lucas Wykes:**
+
+"E deve ter usado o mesmo truque com a princesa Kathyln. Você sempre encontra um jeito de fazer os outros resolverem seus problemas."
+
+Percy riu, ansioso para entrar na conversa.
+
+**Percy:**
+
+"M-mas que sorrateiro. Com o mesmo truque, você deve ter seduzido a princesa Kathyln também!"
+
+**Doom Slayer:**
+
+"Garoto, se contenha. Você está passando dos limites."
+
+Percy virou-se para o Slayer.
+
+**Percy:**
+
+"Cala a boca. Vocês até podem ser bonitinhos, mas não passam de uns caras quaisquer."
+
+Dante apoiou a mão no cabo da Rebellion. O Slayer ficou imóvel, mas a postura dele endureceu. Ghost deixou uma das mãos perto do coldre, sem sacar a pistola. Arthur sentiu a mana de Percy mudar de ritmo.
+
+**Dante:**
+
+"Nossa. Esse moleque tem coragem."
+
+Charles percebeu a alteração e recuou um passo.
+
+**Charles Ravenpor II:**
+
+"Ei, sua mana está fluindo."
+
+**Percy:**
+
+"Cala a boca! Esses desgraçados têm que aprender o lugar deles aqui."
+
+**Charles Ravenpor II:**
+
+"Você enlouqueceu? Se a gente lutar aqui, vai ser punido!"
+
+Lucas ergueu uma mão.
+
+**Lucas Wykes:**
+
+"Apenas deixe o—"
+
+**Percy:**
+
+"A princesa Kathyln tem que conhecer alguém melhor! Uma pessoa com linhagem nobre como eu!"
+
+Arthur sentiu a mana crescer depressa demais, pressionando o ar do corredor.
+
+**Arthur:**
+
+"Slayer, isso está me cheirando a problema."
+
+**Doom Slayer:**
+
+"Também estou sentindo que vai dar merda."
+
+### a marca desperta
+
+Um pulso de mana atravessou o corredor. As lâmpadas tremularam, e os estudantes próximos se afastaram. Percy levou as mãos às costas e gritou. Sob o uniforme, linhas luminosas formaram um desenho irregular entre os ombros.
+
+Charles correu para longe. Lucas ficou parado por um instante, olhando para Percy. Quando o rapaz se virou na direção do grupo, Lucas escolheu fugir. Charles disparou atrás dele.
+
+**Arthur:**
+
+"Eles vão fugir assim mesmo?"
+
+Ghost deu um passo para persegui-los, mas o Slayer ergueu o braço.
+
+**Doom Slayer:**
+
+"Primeiro vamos conter o garoto. Depois rastreamos os outros."
+
+Pedras pequenas se desprenderam do piso e giraram ao redor de Percy. A mana cobriu os braços, o peito e as costas dele, formando placas cinzentas. A transformação parecia uma armadura de rocha, mas as rachaduras brilhantes que surgiam entre as placas lembravam uma ferida aberta.
+
+Percy levantou a cabeça. Seus olhos já não acompanhavam os movimentos ao redor.
+
+**Percy:**
+
+"MORRAM!"
+
+Ele avançou. O Slayer desviou do primeiro golpe, segurou Percy pelo ombro e usou o impulso dele para derrubá-lo. O impacto fez o corredor estremecer. O Slayer o manteve no chão, controlando os movimentos até a equipe médica chegar.
+
+**Doom Slayer:**
+
+"Dorme."
+
+Percy perdeu a consciência. As pedras caíram ao redor dele, mas a marca continuou brilhando por alguns segundos.
+
+Claire Bladeheart surgiu correndo, atraída pela descarga de mana.
+
+**Claire Bladeheart:**
+
+"Arthur! Pessoal, vocês estão bem? Eu senti uma quantidade enorme de mana. O que aconteceu aqui?"
+
+**Arthur:**
+
+"Eu que me pergunto."
+
+**Dante:**
+
+"Esse lunático começou a enlouquecer e pulou em cima da gente."
+
+**Doom Slayer:**
+
+"Está dormindo. Agora quero saber por que enlouqueceu."
+
+Ghost se aproximou sem tocar em Percy.
+
+**Ghost:**
+
+"Estou ficando louco ou tem um brilho nas costas dele?"
+
+Com a faca, abriu apenas o tecido externo do uniforme. Sob ele havia uma marca escura, cercada por linhas avermelhadas que pulsavam junto com a mana do estudante.
+
+Dante perdeu o sorriso.
+
+**Dante:**
+
+"Mas que porra é essa?"
+
+Claire empalideceu.
+
+**Claire Bladeheart:**
+
+"Droga... de novo isso."
+
+Arthur olhou para ela.
+
+**Arthur:**
+
+"Já aconteceu com outra pessoa?"
+
+Claire observou a marca.
+
+**Claire Bladeheart:**
+
+"Houve um caso enquanto você ainda estava se recuperando na enfermaria. Na época, a gente não sabia se era uma maldição, uma reação de mana ou outra coisa."
+
+**Arthur:**
+
+"E ninguém me contou?"
+
+**Claire Bladeheart:**
+
+"O comitê ainda estava tentando entender o que tinha acontecido. Não queríamos transformar uma suspeita em certeza. Agora apareceu outra marca, e precisamos comparar os dois casos."
+
+Sylvie examinou as linhas luminosas.
+
+**Sylvie (mentalmente):**
+
+*Papai, essa marca não parece natural.*
+
+**Arthur (mentalmente):**
+
+*Também acho. Mas vamos esperar a Claire e o Ratchet examinarem antes de tirar conclusões.*
+
+Claire chamou a equipe médica e pediu que ninguém tocasse na marca.
+
+**Arthur:**
+
+"A liberação de mana foi ridiculamente alta. E aquela marca apareceu de novo."
+
+**Claire Bladeheart:**
+
+"Vou avisar o comitê. Primeiro vamos levar Percy para a enfermaria e informar a diretora Goodsky. Imagino que vocês tenham perguntas sobre o primeiro caso."
+
+**Doom Slayer:**
+
+"Pode apostar que sim. E essa conversa vai ser hoje."
+
+Percy foi levado para avaliação, acompanhado por Claire e dois médicos da Baluarte. Arthur observou o corredor por onde Lucas havia fugido.
+
+### o relatório para goodsky
+
+A resposta da diretora chegou pelo comunicador pouco depois.
+
+**Goodsky:**
+
+"Sim, pode entrar."
+
+Bairon Wykes e Alea Triscan já estavam no escritório. Goodsky fechou os documentos sobre a mesa e olhou para o grupo.
+
+**Doom Slayer:**
+
+"Boa noite, diretora."
+
+**Goodsky:**
+
+"Boa noite, Slayer. Arthur, Ghost, Dante, Claire. O que aconteceu?"
+
+**Doom Slayer:**
+
+"Antes de explicar, convoque o conselho disciplinar e o conselho estudantil. Quero os dois no pátio, em frente ao nosso dormitório, daqui a trinta minutos."
+
+Goodsky cruzou os braços.
+
+**Goodsky:**
+
+"Você está pedindo uma reunião de emergência, mas ainda não me contou o motivo."
+
+**Doom Slayer:**
+
+"Houve outro incidente envolvendo uma marca de mana. Um estudante perdeu o controle e atacou a equipe. Vamos explicar tudo no pátio."
+
+O rosto de Goodsky ficou sério.
+
+**Goodsky:**
+
+"Vou chamar os conselhos. Mas a reunião será conduzida pela direção junto com você. A Academia não é uma base militar."
+
+**Doom Slayer:**
+
+"Entendido."
+
+O Slayer virou-se para Bairon.
+
+**Doom Slayer:**
+
+"A presença do Bairon facilita uma parte do trabalho. Até segunda ordem, você ficará sob supervisão da Baluarte. Se tentar se aproximar do Lucas sem autorização, teremos problemas."
+
+Bairon levantou-se.
+
+**Bairon Wykes:**
+
+"O que você disse?"
+
+**Doom Slayer:**
+
+"Você ouviu. Lucas desapareceu depois de ser visto com Percy. Não vou permitir que alguém interfira na investigação."
+
+**Bairon Wykes:**
+
+"Ele é meu irmão. Isso não quer dizer que eu saiba onde ele está."
+
+Claire interveio antes que a discussão aumentasse.
+
+**Claire Bladeheart:**
+
+"Slayer, o que você está planejando?"
+
+**Doom Slayer:**
+
+"Uma escolta temporária no campus até entendermos o que aconteceu."
+
+**Goodsky:**
+
+"Uma escolta visível e registrada, autorizada pela direção. Nada de rastreador escondido, nada de confinamento e nada de tratar Bairon como culpado por ser irmão do Lucas."
+
+O Slayer sustentou o olhar da diretora por um segundo.
+
+**Doom Slayer:**
+
+"Concordo. A prioridade é impedir que alguém se machuque."
+
+Bairon sentou-se de novo, ainda irritado.
+
+**Bairon Wykes:**
+
+"Senhor, com todo respeito, eu posso chamar as outras Lanças."
+
+**Doom Slayer:**
+
+"Alea, quero todas as Lanças no pátio. Goodsky, avise o conselho estudantil. Claire, acorde o comitê disciplinar e leve o relatório do primeiro caso."
+
+O Slayer acionou o comunicador.
+
+**Doom Slayer:**
+
+"G-Man."
+
+**G-Man:**
+
+"Pois não, Lorde Slayer?"
+
+**Doom Slayer:**
+
+"Mantenha Bairon acompanhado nos termos autorizados pela diretora. Nenhuma medida escondida, nenhuma restrição além do necessário."
+
+**G-Man:**
+
+"Entendido."
+
+Goodsky pegou o comunicador.
+
+**Goodsky:**
+
+"E eu estarei presente no pátio. Quero ouvir o relatório completo antes de qualquer ordem."
+
+**Doom Slayer:**
+
+"Era o que eu esperava."
+
+### trinta minutos de preparação
+
+No corredor, o Slayer chamou Shockwave.
+
+**Doom Slayer:**
+
+"Shockwave, como estão as patrulhas?"
+
+**Shockwave:**
+
+"A maioria dos setores está coberta por ao menos três equipes. Os veículos estão em pontos estratégicos, junto aos postos de resposta rápida. Drones monitoram os acessos e as áreas externas."
+
+**Goodsky:**
+
+"Sem câmeras nas salas de aula ou nos dormitórios. A gente precisa proteger os alunos, não transformar a escola numa prisão."
+
+**Shockwave:**
+
+"Entendido. Vou ajustar as rotas para cobrir os acessos públicos."
+
+**Doom Slayer:**
+
+"As equipes não apontam armas para os estudantes. Se alguém detectar outra marca, chamem Claire e Ratchet. Os veículos de transporte ficam na Infinity Dreadnought."
+
+**Shockwave:**
+
+"Confirmado."
+
+As equipes de ALFA a SIERRA se organizaram pelo campus junto dos Autobots e das unidades BT. Os veículos e os equipamentos maiores permaneceram na Infinity Dreadnought. Os postos foram posicionados longe das salas para não atrapalhar as aulas.
+
+Arthur observou a movimentação.
+
+**Arthur:**
+
+"Slayer, isso está ficando bem maior do que uma ocorrência no corredor."
+
+**Doom Slayer:**
+
+"Já houve um caso antes. Agora temos outro, e Lucas desapareceu. Não vou esperar uma terceira pessoa se machucar para fazer perguntas."
+
+**Arthur:**
+
+"Só não deixa a suspeita virar sentença antes de termos provas."
+
+**Doom Slayer:**
+
+"Suspeita orienta a investigação. Não substitui prova."
+
+### a reunião no pátio
+
+Quando os trinta minutos terminaram, os representantes do conselho estudantil chegaram ao pátio. Tessia veio com eles e encontrou Arthur perto da entrada.
+
+**Arthur:**
+
+"Oi, Tessia. Todo mundo chegou?"
+
+**Tessia:**
+
+"Quase. O que está acontecendo? Eu vi drones no caminho inteiro."
+
+**Arthur:**
+
+"Vamos esperar o pessoal do comitê disciplinar. Depois o Slayer explica."
+
+Ela olhou para as patrulhas.
+
+**Tessia:**
+
+"Tá, mas por que todas as equipes estão aqui?"
+
+**Arthur:**
+
+"Isso o Slayer vai explicar."
+
+Claire chegou com os membros disponíveis do comitê. A professora Glory veio logo depois, ainda ajeitando o casaco que colocara por cima das roupas de dormir.
+
+**Claire Bladeheart:**
+
+"Slayer, era uma coisa simples. Não precisava mobilizar o campus inteiro."
+
+**Doom Slayer:**
+
+"Simples ou não, aconteceu na nossa presença. E já houve outro caso. Vamos contar o que sabemos antes de decidir qualquer coisa."
+
+Alea apareceu acompanhada de Varay, Aya, Olfred e Mica.
+
+**Alea Triscan:**
+
+"Trouxe as Lanças que consegui encontrar. Onde está Bairon?"
+
+Mica olhou em volta.
+
+**Mica:**
+
+"Eu procurei por ele, mas não encontrei. É como se tivesse desaparecido."
+
+**Doom Slayer:**
+
+"Ele está com a diretora. Não desapareceu. Está acompanhado por G-Man dentro das condições que ela autorizou."
+
+Goodsky chegou junto de Bairon.
+
+**Goodsky:**
+
+"Ele está aqui. Agora vamos ouvir o relatório antes de tirar conclusões."
+
+O Slayer contou o que acontecera no corredor. Ghost descreveu a marca; Claire explicou que já havia visto algo semelhante enquanto Arthur estava na enfermaria. Goodsky perguntou sobre as marcas de sangue observadas no primeiro caso e pediu que cada pessoa separasse o que viu daquilo que apenas suspeitava.
+
+**Goodsky:**
+
+"As duas marcas são iguais?"
+
+**Claire Bladeheart:**
+
+"Ainda não posso confirmar. Preciso comparar os registros médicos. A marca de Percy estava ativa quando chegamos, e a mana dele saiu do controle. Isso não prova quem colocou aquilo nele."
+
+**Arthur:**
+
+"E a liberação de magia foi absurdamente alta. A marca pode estar interferindo no núcleo dele?"
+
+**Claire Bladeheart:**
+
+"Pode. Mas isso continua sendo uma hipótese. Ratchet vai examinar Percy e comparar os resultados com o primeiro caso."
+
+Varay cruzou os braços.
+
+**Varay:**
+
+"Então alguém pode estar usando alunos para testar uma maldição."
+
+**Doom Slayer:**
+
+"É uma possibilidade. Até descobrirmos o que as marcas fazem, como foram aplicadas e quem está envolvido, a segurança do campus ficará sob coordenação conjunta da diretora e da Baluarte."
+
+**Goodsky:**
+
+"Coordenação conjunta. Quero os horários das patrulhas, os nomes das equipes e o registro de cada intervenção. A Academia continua funcionando."
+
+**Doom Slayer:**
+
+"Você terá os relatórios. Também vamos abrir um canal para estudantes e funcionários relatarem qualquer coisa fora do normal. Relatar uma suspeita de boa-fé não torna ninguém culpado."
+
+Bairon encarou o Slayer.
+
+**Bairon Wykes:**
+
+"E Lucas? Você já decidiu que ele é culpado?"
+
+**Doom Slayer:**
+
+"Não. Ele estava com Percy, tentou interromper a conversa e fugiu quando Percy atacou. Precisamos encontrá-lo e ouvi-lo. Isso não prova que tenha criado a marca."
+
+**Arthur:**
+
+"E Bairon não vira suspeito só por ser irmão dele. Se quiser ajudar, a gente escuta. Se não souber de nada, isso também fica registrado."
+
+Bairon permaneceu em silêncio. A raiva ainda estava no rosto dele, mas a postura ficou menos defensiva.
+
+**Bairon Wykes:**
+
+"Eu não sei onde ele está. Mas, se descobrir alguma coisa, vou avisar a diretora."
+
+Goodsky assentiu.
+
+**Doom Slayer:**
+
+"As patrulhas vão entregar relatórios a cada vinte e quatro horas. Se alguém omitir informação importante, vamos investigar. Mas ninguém vai ser chamado de conivente só por não saber o que aconteceu."
+
+Claire e Ratchet ficariam responsáveis pelos exames. As Lanças ajudariam a analisar a mana; as equipes da Baluarte reconstruiriam o trajeto dos estudantes usando os registros de acesso. Goodsky determinou que entrevistas com alunos fossem conduzidas com a presença da escola e que nenhum quarto fosse revistado sem motivo e autorização.
+
+A reunião terminou com uma lista de tarefas e responsáveis. Xyrus continuaria sob vigilância, mas o pátio não se transformou num campo de ocupação.
+
+### uma conversa pendente
+
+As pessoas começaram a deixar o pátio. Alea, porém, esperou Arthur guardar o comunicador.
+
+**Alea Triscan:**
+
+"Arthur, pode ficar um minuto? Preciso falar com você em particular."
+
+**Arthur:**
+
+"Claro. É sobre Percy?"
+
+Alea olhou para as equipes que ainda recolhiam os mapas.
+
+**Alea Triscan:**
+
+"Também. Mas quero perguntar sobre a marca e sobre o que aconteceu no primeiro caso."
+
+Arthur assentiu.
+
+**Arthur:**
+
+"Tudo bem. Vamos conversar."
+
+**Doom Slayer:**
+
+"Avise se precisar de apoio."
+
+**Arthur:**
+
+"Aviso."
+
+Sylvie encostou a testa na dele.
+
+**Sylvie (mentalmente):**
+
+*Eu fico com você.*
+
+**Arthur (mentalmente):**
+
+*Eu sei, Sylv.*
+
+Arthur acompanhou Alea para um corredor mais reservado. Atrás deles, as patrulhas retomaram seus postos. Lucas continuava desaparecido, Percy aguardava avaliação médica e a marca ainda não revelava quem a havia colocado — nem quantos outros estudantes poderiam carregá-la.
+
+<!-- fim do capítulo 28 -->

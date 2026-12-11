@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 5696929,
-      "linhas": 63614,
-      "sha256": "194daf7936f82f11cd1a465b941bf7e013a3f37f8cd7d5bfbd681847295a03e1",
+      "bytes": 5920260,
+      "linhas": 71660,
+      "sha256": "4009ca4301e1da50eb745dd2af947a34c205bf1ec31bf6ae71c0fbdb3322c339",
       "partes": [
         {
           "ordem": 0,
@@ -17,8 +17,8 @@
           "tipo": "texto",
           "linha_inicial": 1,
           "linhas": 1486,
-          "bytes": 115561,
-          "sha256": "f47f8ea2470d3edef824563566a3ef5adde289214696d8236267f110e86ec469"
+          "bytes": 117047,
+          "sha256": "843713271de4d524adf801a23d237ae93b9cbc2143338f05df4815dfcd5de24d"
         },
         {
           "ordem": 1,
@@ -27,8 +27,8 @@
           "tipo": "texto",
           "linha_inicial": 1487,
           "linhas": 833,
-          "bytes": 66045,
-          "sha256": "063108399e53fed6984f551f8c3c3ab32d6ae63f5c01ad7520d1f91d2fcbcf05"
+          "bytes": 66878,
+          "sha256": "eb7305b35eb90abea0eef74b4f27678a1d5fbb8bfe187fa6be4776d9fd1b4dd4"
         },
         {
           "ordem": 2,
@@ -37,8 +37,8 @@
           "tipo": "texto",
           "linha_inicial": 2320,
           "linhas": 2562,
-          "bytes": 192631,
-          "sha256": "7efe976ad4db31aa0f980c3de855c05fb6cd018fb8954efd63e555eff94deedc"
+          "bytes": 195193,
+          "sha256": "fddad6217ff2a8ca4a22a04622f05bdddcb4d72cfe604793c6618c7418a32eca"
         },
         {
           "ordem": 3,
@@ -47,8 +47,8 @@
           "tipo": "texto",
           "linha_inicial": 4882,
           "linhas": 984,
-          "bytes": 83433,
-          "sha256": "d54111a317a1e4defc9b2901e854bb337f110bea341fe62061b169e3a31f3161"
+          "bytes": 84417,
+          "sha256": "9c109c2c198afd3646be489bead04305126ba5bb913ff18b3d0e880b4d6237fc"
         },
         {
           "ordem": 4,
@@ -57,8 +57,8 @@
           "tipo": "texto",
           "linha_inicial": 5866,
           "linhas": 2502,
-          "bytes": 208351,
-          "sha256": "ebf78a0633b4a92df6eecc8a392bf9ec7f5e4caf528739917a6d22b85276e455"
+          "bytes": 210853,
+          "sha256": "01891d6781cd1305d4feeccdc2a4b2b8903b33869aee6cb52fdbd535596a82c0"
         },
         {
           "ordem": 5,
@@ -67,8 +67,8 @@
           "tipo": "texto",
           "linha_inicial": 8368,
           "linhas": 1561,
-          "bytes": 135005,
-          "sha256": "3b8c0295bf80e0e653bea0a14e5ee9e73dcaf5be03eeed97688ffef8c1630376"
+          "bytes": 136566,
+          "sha256": "648f2c1301601efe42706dd1456af45c01e31fc923e7a1e0d678d91122521ae2"
         },
         {
           "ordem": 6,
@@ -77,8 +77,8 @@
           "tipo": "texto",
           "linha_inicial": 9929,
           "linhas": 928,
-          "bytes": 99865,
-          "sha256": "5a3fda7782714ac0d4fa819fe6afe57c9f7aeec1210e60124cc53ac1b9177435"
+          "bytes": 100793,
+          "sha256": "34a486bf8307e94f782f5eb5620b4f0eb73a957491ebf5d568f977ebf3fcd25e"
         },
         {
           "ordem": 7,
@@ -87,8 +87,8 @@
           "tipo": "texto",
           "linha_inicial": 10857,
           "linhas": 768,
-          "bytes": 67129,
-          "sha256": "e26d1546f9672a2ff25c8b92ae0ecfcaab79eb4e1340735c436c1f04666abbf3"
+          "bytes": 67897,
+          "sha256": "ccd5449d7fc6882c0d5bf7aae853f5621ea7dfe415f7f2976bca8a5f97b97764"
         },
         {
           "ordem": 8,
@@ -97,8 +97,8 @@
           "tipo": "texto",
           "linha_inicial": 11625,
           "linhas": 804,
-          "bytes": 101873,
-          "sha256": "add77523ba3fe88d05c9e1d5846ef3fda8bf86706f3f8957b0088a4e0e3a86bf"
+          "bytes": 102677,
+          "sha256": "5d3e4bfcde5ff90ddc2589e7fa4a0a8496e2d3628088632a8f72dcc215ae581a"
         },
         {
           "ordem": 9,
@@ -107,8 +107,8 @@
           "tipo": "texto",
           "linha_inicial": 12429,
           "linhas": 1441,
-          "bytes": 169727,
-          "sha256": "7c477d89184863fc55cf8fb0588ffd600ec7cec7d33b10d789e459d89ac5a350"
+          "bytes": 171168,
+          "sha256": "bef5b5ba7447ffd1e7634a7a933afc390c376665ef6c4d1269428ba0cb83812a"
         },
         {
           "ordem": 10,
@@ -117,8 +117,8 @@
           "tipo": "texto",
           "linha_inicial": 13870,
           "linhas": 2085,
-          "bytes": 196436,
-          "sha256": "2236d971459d23ca25c8703c7d1a21ab0777fe8b30ffa4353ffb3f804c0ccda4"
+          "bytes": 198521,
+          "sha256": "38cd569b594f81bb85d797cdea1f34db4bd0821c5b0547fcc477a6d585b79202"
         },
         {
           "ordem": 11,
@@ -127,8 +127,8 @@
           "tipo": "texto",
           "linha_inicial": 15955,
           "linhas": 1672,
-          "bytes": 152196,
-          "sha256": "edc30758102517e6fc94fb3a10c23d49f22e2720bc2438887c2b993b8299e526"
+          "bytes": 153868,
+          "sha256": "d12c08793450896bb4351631db3f20af54860835e6e99e9e51b044cbd3edf6aa"
         },
         {
           "ordem": 12,
@@ -137,8 +137,8 @@
           "tipo": "texto",
           "linha_inicial": 17627,
           "linhas": 1616,
-          "bytes": 163565,
-          "sha256": "fac387ed556b8994af3c629d03e9a8d6d2bb419d5ed6754635e54eb24450c10f"
+          "bytes": 165181,
+          "sha256": "447b2cb5b9771d3c895f1a8f46e374f7c0bcf62317a1c2a2e14543a903ab4587"
         },
         {
           "ordem": 13,
@@ -147,8 +147,8 @@
           "tipo": "texto",
           "linha_inicial": 19243,
           "linhas": 1813,
-          "bytes": 201585,
-          "sha256": "4a5fcc1e776f7abd028416fee13ea324fa20d89d36747667f3be818be05f5d9d"
+          "bytes": 203398,
+          "sha256": "919764ceb1501c8f031b7c18d88bd6757f4f99b72df991ccf077f662d8cb5823"
         },
         {
           "ordem": 14,
@@ -157,8 +157,8 @@
           "tipo": "texto",
           "linha_inicial": 21056,
           "linhas": 1364,
-          "bytes": 116924,
-          "sha256": "f36f71cfd94ccd40873f0bf3322633b9d9f02429f5bc18a04af3bd6666ec427e"
+          "bytes": 118288,
+          "sha256": "a5de6a94d2185c2d73c420ca55800cf749e636c9bd3d027c536679ef796170fd"
         },
         {
           "ordem": 15,
@@ -167,8 +167,8 @@
           "tipo": "texto",
           "linha_inicial": 22420,
           "linhas": 1418,
-          "bytes": 138220,
-          "sha256": "dc09f5a3de4ad8e4f9d580021ab4151fa0df8cd0ddd61ece0043030199cd6345"
+          "bytes": 139638,
+          "sha256": "30a036683a0c136ad4553398e19f925db7cd08f902616c18d6223603730f4bf0"
         },
         {
           "ordem": 16,
@@ -177,8 +177,8 @@
           "tipo": "texto",
           "linha_inicial": 23838,
           "linhas": 3659,
-          "bytes": 373695,
-          "sha256": "54d2decfef811f6427b75c5ebe837251b6305763ed4735db6a6963a83d9f7987"
+          "bytes": 377354,
+          "sha256": "ef7fa814b433ebedf52e865c8ca49f344539e9923a18fbb4c492da40d268d66e"
         },
         {
           "ordem": 17,
@@ -187,8 +187,8 @@
           "tipo": "texto",
           "linha_inicial": 27497,
           "linhas": 1886,
-          "bytes": 201481,
-          "sha256": "8ccff1d2fe311309ab72a4378027932e8778782870b8532372fea54d0c47597a"
+          "bytes": 203367,
+          "sha256": "0a24cb1f7c440e0bbd6acd57a0d39e56c159ff292d0281f7c7ea9745f453ad2f"
         },
         {
           "ordem": 18,
@@ -197,8 +197,8 @@
           "tipo": "texto",
           "linha_inicial": 29383,
           "linhas": 3016,
-          "bytes": 283098,
-          "sha256": "6f5caf8aa95f8022ab63c166421ab3a982f1f8edff25c2fce82f5306cb590cee"
+          "bytes": 286114,
+          "sha256": "8385e19b7caf58211a4719decb230cb1ab82119d58cb00e1180b10b67751ac3b"
         },
         {
           "ordem": 19,
@@ -207,8 +207,8 @@
           "tipo": "texto",
           "linha_inicial": 32399,
           "linhas": 2045,
-          "bytes": 190997,
-          "sha256": "b9f856d50ab0620e438b657949c46d4e9f341254d38e0b090a18e253a7ff47f0"
+          "bytes": 193042,
+          "sha256": "1ff90df135ed200b88d6ce2525883e7cce4d809ecb50027d7b35c915579a8c6c"
         },
         {
           "ordem": 20,
@@ -217,8 +217,8 @@
           "tipo": "texto",
           "linha_inicial": 34444,
           "linhas": 1929,
-          "bytes": 177789,
-          "sha256": "bacbc50b8b51f4a732829d2a6fca85910c709b0826903e56bfdb1a51ae0eb89a"
+          "bytes": 179718,
+          "sha256": "22b698bf3e5bf46615b5e46c0e70706a1181783f5bf68b18306a035545082ab6"
         },
         {
           "ordem": 21,
@@ -227,8 +227,8 @@
           "tipo": "texto",
           "linha_inicial": 36373,
           "linhas": 1384,
-          "bytes": 128067,
-          "sha256": "2aaa32d0483d4ac77a9df1393a5c9535d3e0bb40e0b1cf8cb81a7e0733ce2790"
+          "bytes": 129451,
+          "sha256": "27e5b6fb6f18f5be624b08a399058452f8740d36301777e54ef8ef91d2ca65a8"
         },
         {
           "ordem": 22,
@@ -237,8 +237,8 @@
           "tipo": "texto",
           "linha_inicial": 37757,
           "linhas": 3168,
-          "bytes": 298588,
-          "sha256": "891fc2ef24fdaa00c1d06bdccd6b1714c84828fa29e1657025f7840dee842e7c"
+          "bytes": 301756,
+          "sha256": "032807cc5557df8862f4278bdb9ed00160ca55323fa9c422ae61b88cdda6a3bf"
         },
         {
           "ordem": 23,
@@ -247,8 +247,8 @@
           "tipo": "texto",
           "linha_inicial": 40925,
           "linhas": 10668,
-          "bytes": 1132937,
-          "sha256": "4917858a35cbeed5aeee4cc8295d99756a90a852c294510f56e44bdfcbde4324"
+          "bytes": 1143605,
+          "sha256": "791a91c7aa05c8891677616aeb88b335f17ce88f3baf40c964d4f7b0bf85b0a1"
         },
         {
           "ordem": 24,
@@ -256,9 +256,9 @@
           "titulo": "A Névoa e o Aço",
           "tipo": "texto",
           "linha_inicial": 51593,
-          "linhas": 12022,
-          "bytes": 701731,
-          "sha256": "4c7258c7235b2ea2060628a00b3227a960957cce1bdc5dc35542092fcff70ee3"
+          "linhas": 20068,
+          "bytes": 873470,
+          "sha256": "2292e3f7ed110f7146b1ef11506288ad2ba67e0c46302d1f42dbdb86d6229c3c"
         }
       ]
     },
@@ -488,9 +488,9 @@
       "titulo": "Roteiro",
       "original": "originais/roteiro.md",
       "pasta": "historias/roteiro",
-      "bytes": 10820,
+      "bytes": 11118,
       "linhas": 299,
-      "sha256": "3be7e23bbd67d1342a942b621a649778e4fe12668cebaac7dec5c744ac38cb0e",
+      "sha256": "29512a2ef120a68eb72568ca752426beac53f4519392ecb2ddfb196f8f492767",
       "partes": [
         {
           "ordem": 0,
@@ -499,8 +499,8 @@
           "tipo": "texto",
           "linha_inicial": 1,
           "linhas": 299,
-          "bytes": 10820,
-          "sha256": "3be7e23bbd67d1342a942b621a649778e4fe12668cebaac7dec5c744ac38cb0e"
+          "bytes": 11118,
+          "sha256": "29512a2ef120a68eb72568ca752426beac53f4519392ecb2ddfb196f8f492767"
         }
       ]
     },
@@ -509,9 +509,9 @@
       "titulo": "GTA: A Caveira em Los Santos (GTA Online → GTA V → GTA VI)",
       "original": "originais/História completa — GTA Online, GTA V e GTA VI (issue 13).md",
       "pasta": "historias/gta-a-caveira-em-los-santos",
-      "bytes": 1268137,
+      "bytes": 1284388,
       "linhas": 16251,
-      "sha256": "92a06a495dbfa7906b67a7e578793969800688d9fc8eca4aab0a5fb4cf3965a4",
+      "sha256": "d5830c1e8e539a35e5471b06ef7a0caf719aa0c34eca06c53db7dadc6fdf0aa1",
       "partes": [
         {
           "ordem": 0,
@@ -520,8 +520,8 @@
           "tipo": "texto",
           "linha_inicial": 1,
           "linhas": 68,
-          "bytes": 8384,
-          "sha256": "57f4c15d42d5e957d77fa74b9026b161b0de021f16670f9b454bd2c45776771e"
+          "bytes": 8452,
+          "sha256": "d7c119cff29e6997fde61e1a26dc3801b322eba72181220836000fdbc04945f4"
         },
         {
           "ordem": 1,
@@ -530,8 +530,8 @@
           "tipo": "texto",
           "linha_inicial": 69,
           "linhas": 3134,
-          "bytes": 154344,
-          "sha256": "3a48a2865a0314b548208592d23b4649b1ebf5db1f982735949445c79a547363"
+          "bytes": 157478,
+          "sha256": "16730f5a67eaf9e47b5eac03f1c2577dd95f69c037751c231e2b75e36288076a"
         },
         {
           "ordem": 2,
@@ -540,8 +540,8 @@
           "tipo": "texto",
           "linha_inicial": 3203,
           "linhas": 255,
-          "bytes": 18589,
-          "sha256": "b087f7804926308971c87e210f6e60fad1fd95ae92c2c62a7b8a2daadced6c3d"
+          "bytes": 18844,
+          "sha256": "b8686c4ac6b1e0a0062a7dd3621c91b6f2c17af657a01e936dc0f628efd734ce"
         },
         {
           "ordem": 3,
@@ -550,8 +550,8 @@
           "tipo": "texto",
           "linha_inicial": 3458,
           "linhas": 288,
-          "bytes": 19103,
-          "sha256": "f5c0b9096509a3454afa5ad92e198e5132aa6383e37aa23979250c812a7f7012"
+          "bytes": 19391,
+          "sha256": "fc0403feee896ea388a4ba8f1cb62abdebb2c8de2d1d577b0c6c5a89cf37f180"
         },
         {
           "ordem": 4,
@@ -560,8 +560,8 @@
           "tipo": "texto",
           "linha_inicial": 3746,
           "linhas": 233,
-          "bytes": 13389,
-          "sha256": "d2a7946720e699f943f9c6370acf7ab4d8123a6a68dab87e5d3cd2fa60e83ab1"
+          "bytes": 13622,
+          "sha256": "ca791ed049a99081d4aa5ca23f291733c0d1c0e0805ef1034160ae3273943776"
         },
         {
           "ordem": 5,
@@ -570,8 +570,8 @@
           "tipo": "texto",
           "linha_inicial": 3979,
           "linhas": 209,
-          "bytes": 12174,
-          "sha256": "5660af278399da8d18d882fc218fa601072b3137a0b022dd2876033ce51a7bd7"
+          "bytes": 12383,
+          "sha256": "bca533ec29b7bfbae7606dda726c1b6dacd6e94de80ec3cf0b79301ccd369bad"
         },
         {
           "ordem": 6,
@@ -580,8 +580,8 @@
           "tipo": "texto",
           "linha_inicial": 4188,
           "linhas": 195,
-          "bytes": 11896,
-          "sha256": "f2c2d25e8c56d82ed5121eba23e9946ad520248663cfabbdbf31925acbdbe8b2"
+          "bytes": 12091,
+          "sha256": "9163549a624075919809e6f04e3758ef2b813cba528ced05824393762f592f04"
         },
         {
           "ordem": 7,
@@ -590,8 +590,8 @@
           "tipo": "texto",
           "linha_inicial": 4383,
           "linhas": 233,
-          "bytes": 15086,
-          "sha256": "7d48b8d9ec3520caaad97eac761da6e14c9aa6677803e0a0c0dd9f94038712ca"
+          "bytes": 15319,
+          "sha256": "8026a068628c7f2b11fd6653969cf792ca0b0d57d792d69bbd481ba0f302009a"
         },
         {
           "ordem": 8,
@@ -600,8 +600,8 @@
           "tipo": "texto",
           "linha_inicial": 4616,
           "linhas": 261,
-          "bytes": 16161,
-          "sha256": "7fdafb24ddca33ac79177502ed4765870912672ee384a9b02961d2d863b7d243"
+          "bytes": 16422,
+          "sha256": "ae1cd74a347ea5490641034cafaa147d8680eed39d42e7496559c6cde869d3ff"
         },
         {
           "ordem": 9,
@@ -610,8 +610,8 @@
           "tipo": "texto",
           "linha_inicial": 4877,
           "linhas": 312,
-          "bytes": 18821,
-          "sha256": "73645c7af60248a385e288954a9f2c6d7e5f9d914b320d1d3fb0b36f42eb20c8"
+          "bytes": 19133,
+          "sha256": "38c33fa023eb319634b34c6dd5d253116fffd0eaebea826140f379ed9e10e52d"
         },
         {
           "ordem": 10,
@@ -620,8 +620,8 @@
           "tipo": "texto",
           "linha_inicial": 5189,
           "linhas": 208,
-          "bytes": 12733,
-          "sha256": "9c970ff32977b99fb32c72285ccca1d7539efa436132c462a5e38be3433a2baf"
+          "bytes": 12941,
+          "sha256": "ebfbc0f3a4a38d2162b51ce8009c16631a41f6bcedc70639bf3644798993d299"
         },
         {
           "ordem": 11,
@@ -630,8 +630,8 @@
           "tipo": "texto",
           "linha_inicial": 5397,
           "linhas": 285,
-          "bytes": 17163,
-          "sha256": "1a6f7e623596760192bd13c593521cb3c0215ff2553e4f293617b46ca616faff"
+          "bytes": 17448,
+          "sha256": "1d20d0269a58e4868ba4a488007c6f3db84152993f149c95c585350bdecb6e9e"
         },
         {
           "ordem": 13,
@@ -640,8 +640,8 @@
           "tipo": "texto",
           "linha_inicial": 5682,
           "linhas": 264,
-          "bytes": 14993,
-          "sha256": "fbdf700c1add9ffa268e993c59ef778e4d42d813db15afa3391832bedc8f744c"
+          "bytes": 15257,
+          "sha256": "38388fc9226fb4ebe9ee1af9b59d70926e9dbc2c784e60cf3f26651699365109"
         },
         {
           "ordem": 14,
@@ -650,8 +650,8 @@
           "tipo": "texto",
           "linha_inicial": 5946,
           "linhas": 246,
-          "bytes": 13792,
-          "sha256": "6e2eee4a0fa2a5feed2b0b4e0d91b44dd0c3b12681c1072ade1a21412a2e48f6"
+          "bytes": 14038,
+          "sha256": "8d530793d0a7935f0f153fad12a9ea6710fbd2c4836f2f79c2370dff552ce4f6"
         },
         {
           "ordem": 15,
@@ -660,8 +660,8 @@
           "tipo": "texto",
           "linha_inicial": 6192,
           "linhas": 234,
-          "bytes": 12508,
-          "sha256": "6f4a89a8931500ee0328e3c69d0f467bb6ff082fdbd4b3cc5b494bff4bfb5122"
+          "bytes": 12742,
+          "sha256": "711a8980953c5b9f47f75063fb6214637547d5aafd028cec4027f509424b2f7b"
         },
         {
           "ordem": 16,
@@ -670,8 +670,8 @@
           "tipo": "texto",
           "linha_inicial": 6426,
           "linhas": 270,
-          "bytes": 13082,
-          "sha256": "9cfbd21801ee4fa9db070a7b47227d79b2bb55a88c86d4507f2ea20c6a03c8ab"
+          "bytes": 13352,
+          "sha256": "bd704d75b4c2910f706cb63624d134621babd37019efe5d0b132217eabb266f0"
         },
         {
           "ordem": 17,
@@ -680,8 +680,8 @@
           "tipo": "texto",
           "linha_inicial": 6696,
           "linhas": 256,
-          "bytes": 12567,
-          "sha256": "3d78fdb52177d328844bc187daa7c62a2a5242ef97f2dc50cd4ca42c78dad5b7"
+          "bytes": 12823,
+          "sha256": "76694657a4a642b511405af44bdff97b0c762e10a08087c395fcb793e41e83d6"
         },
         {
           "ordem": 18,
@@ -690,8 +690,8 @@
           "tipo": "texto",
           "linha_inicial": 6952,
           "linhas": 236,
-          "bytes": 12096,
-          "sha256": "44feab9534bc247a673c310f87651cd6c38f139d2433a8c567de18d119b43ca1"
+          "bytes": 12332,
+          "sha256": "ccb56e2755a76df238a37c939e4f4d3fae0976de2a5a5cbed0205d1cf968ab0c"
         },
         {
           "ordem": 19,
@@ -700,8 +700,8 @@
           "tipo": "texto",
           "linha_inicial": 7188,
           "linhas": 242,
-          "bytes": 12871,
-          "sha256": "421783cc41ef85442a24c8df7ae89feb8667fece13efe5a8fcdf8e5b2441599e"
+          "bytes": 13113,
+          "sha256": "11ddd142fffe4d6073f0974af7169985909c828f3eace3018f01836d7be86970"
         },
         {
           "ordem": 20,
@@ -710,8 +710,8 @@
           "tipo": "texto",
           "linha_inicial": 7430,
           "linhas": 222,
-          "bytes": 11260,
-          "sha256": "1b1830acacee4c66ee650264d3898e674a1fde1e4af23399ad2f913cbc5f264f"
+          "bytes": 11482,
+          "sha256": "dcc03f62d5ff79ef05d5478c7c130fef1e468afd5e7dc7785bc6fb3224aa2f86"
         },
         {
           "ordem": 21,
@@ -720,8 +720,8 @@
           "tipo": "texto",
           "linha_inicial": 7652,
           "linhas": 202,
-          "bytes": 11386,
-          "sha256": "541718c12add9729d07fdf529feb175f07a75b0e1dbf8d8f0d1a192b5fac7813"
+          "bytes": 11588,
+          "sha256": "7832da77d071fa3529b2491b96e64ba2a1f7e430ad4a4f2e68a514c719dd445d"
         },
         {
           "ordem": 22,
@@ -730,8 +730,8 @@
           "tipo": "texto",
           "linha_inicial": 7854,
           "linhas": 224,
-          "bytes": 11331,
-          "sha256": "a2f0e7009b83df5f543ba527508702bb55816e1ccb797952e9fa1db1fcad7055"
+          "bytes": 11555,
+          "sha256": "85f3223eb7d8a77e5d8e28d39dede3d8c0af82c0b5bcb6648d2b998f04a57160"
         },
         {
           "ordem": 23,
@@ -740,8 +740,8 @@
           "tipo": "texto",
           "linha_inicial": 8078,
           "linhas": 254,
-          "bytes": 13148,
-          "sha256": "aad9a85bb5800fc7aef90c58307dc3dfb9d57f54430a2d9de5af0700708e6ded"
+          "bytes": 13402,
+          "sha256": "3b8a76213faaf412cbd068593bd9c95533f1c35e082d1cfd1624d263ad6ea9cb"
         },
         {
           "ordem": 24,
@@ -750,8 +750,8 @@
           "tipo": "texto",
           "linha_inicial": 8332,
           "linhas": 316,
-          "bytes": 13500,
-          "sha256": "f1c6b6703f6e4fe6d5c8910ae4cdf8957d81e41fc4a56864414cd83e4e3a8708"
+          "bytes": 13816,
+          "sha256": "5bcda06a6f878bc593bc877ce190e43df550987feea834e2a20b98cd248aa6cf"
         },
         {
           "ordem": 25,
@@ -760,8 +760,8 @@
           "tipo": "texto",
           "linha_inicial": 8648,
           "linhas": 554,
-          "bytes": 17739,
-          "sha256": "6bc6aea95d990f03b9cd3fea487dccb5147f09890af22e0bff57137cd31e1912"
+          "bytes": 18293,
+          "sha256": "1b50068cd44846f9f51a7c7e3fc536aa2c1c999de3dd129662f9ceb5fc83d673"
         },
         {
           "ordem": 26,
@@ -770,8 +770,8 @@
           "tipo": "texto",
           "linha_inicial": 9202,
           "linhas": 342,
-          "bytes": 13512,
-          "sha256": "649a44a66846589a9665ca4767b1af98e819d73d8a0f557d46002d661e35f947"
+          "bytes": 13854,
+          "sha256": "f54ee5410d32f37ecd11b9c846e7f352a94d5a56a47fd47ae8d0398488ac2ee6"
         },
         {
           "ordem": 27,
@@ -780,8 +780,8 @@
           "tipo": "texto",
           "linha_inicial": 9544,
           "linhas": 246,
-          "bytes": 60585,
-          "sha256": "77eca4edf0c6c3805bb5a5dda4d59a4f4311e1d7ad198ffd1cc5dbdc7e902a77"
+          "bytes": 60831,
+          "sha256": "37f758a760cae78895fe6eb1ca619c76a403beb3ab701aadc2c4241e5619f236"
         },
         {
           "ordem": 27,
@@ -790,8 +790,8 @@
           "tipo": "texto",
           "linha_inicial": 9790,
           "linhas": 305,
-          "bytes": 12585,
-          "sha256": "53fb2231ebedb891983b3e61856d5ce380d0c7b827f3a7b1c840d156aef1ef58"
+          "bytes": 12890,
+          "sha256": "134da4443e3db3c2909bf37112213497b25d00e14455a2382a63d212bef99b49"
         },
         {
           "ordem": 28,
@@ -800,8 +800,8 @@
           "tipo": "texto",
           "linha_inicial": 10095,
           "linhas": 337,
-          "bytes": 12988,
-          "sha256": "a67327133c0a0efb0e7f72af160e4f3f1a1e9ac598ec4d3744370df493eac44d"
+          "bytes": 13325,
+          "sha256": "e9e549ef742b860bb4f3cd61ca1ef8712c9dec57124524733e7084129c665738"
         },
         {
           "ordem": 29,
@@ -810,8 +810,8 @@
           "tipo": "texto",
           "linha_inicial": 10432,
           "linhas": 355,
-          "bytes": 13040,
-          "sha256": "09417248039ec54b644a404869269f6cb8311efd08ce1127303796f898cd3824"
+          "bytes": 13395,
+          "sha256": "dea9e72bcc9d4ef4256cc207fea04a451a14b6bb1be5a47caa5775402c18c842"
         },
         {
           "ordem": 30,
@@ -820,8 +820,8 @@
           "tipo": "texto",
           "linha_inicial": 10787,
           "linhas": 415,
-          "bytes": 16674,
-          "sha256": "bfd216eab29725358dee2fa6d5ac41b68e64bd4d00a5380739483ff2afc89d18"
+          "bytes": 17089,
+          "sha256": "24f802a4218dabb01b2895e197ee3d724fe62f26108baa7df68ab8e0b75f399f"
         },
         {
           "ordem": 31,
@@ -830,8 +830,8 @@
           "tipo": "texto",
           "linha_inicial": 11202,
           "linhas": 357,
-          "bytes": 14966,
-          "sha256": "ddc4d35be25aea308838fc4098162b69e37250d885595b95a38f42e5d2c2cd3e"
+          "bytes": 15323,
+          "sha256": "902ced250250a63682f04f36cd7ba4964a9315584227ed3ab784ce85f7d6faec"
         },
         {
           "ordem": 32,
@@ -840,8 +840,8 @@
           "tipo": "texto",
           "linha_inicial": 11559,
           "linhas": 405,
-          "bytes": 16400,
-          "sha256": "fba0dd27027046fb4f89960069c706c51a764aff7bea7e63a18014f132eefe7c"
+          "bytes": 16805,
+          "sha256": "9ae2e5942f3a8ad8d649417dae5035af8c017260f56b98ff3664503eb3dcd294"
         },
         {
           "ordem": 33,
@@ -850,8 +850,8 @@
           "tipo": "texto",
           "linha_inicial": 11964,
           "linhas": 325,
-          "bytes": 78443,
-          "sha256": "ee6f4ffd6c8269016d58d296b77fdd910f3025ce6d7983f350c6e717362abf1a"
+          "bytes": 78768,
+          "sha256": "4b139fb018ed5d2b42b928dbb930d4e135cd837524e576fcdf9dbc7537175a4a"
         },
         {
           "ordem": 34,
@@ -860,8 +860,8 @@
           "tipo": "texto",
           "linha_inicial": 12289,
           "linhas": 373,
-          "bytes": 18247,
-          "sha256": "8186b8bf7dcb7554cd3d7d548f3a3736fda96f7b3377131a04508a96a9c82319"
+          "bytes": 18620,
+          "sha256": "9fa31d95796745c0b412bc9e53754ddd55e29726a6d9d29c094a7e8d6f56f02d"
         },
         {
           "ordem": 35,
@@ -870,8 +870,8 @@
           "tipo": "texto",
           "linha_inicial": 12662,
           "linhas": 343,
-          "bytes": 82411,
-          "sha256": "2075de10976fcd52426ce1840899a2eaf62e05801b17a919dfae08a192fd23e0"
+          "bytes": 82754,
+          "sha256": "f7de9509ac01079c4146c516a1aeece2daab83f178085af80726636629ec0a03"
         },
         {
           "ordem": 36,
@@ -880,8 +880,8 @@
           "tipo": "texto",
           "linha_inicial": 13005,
           "linhas": 375,
-          "bytes": 17484,
-          "sha256": "5bcc55b6c8aaf5c9d2da8c388413ad0aa18a78561d3dcabb72194d0eb5ad96af"
+          "bytes": 17859,
+          "sha256": "8d717e9690ce4c096debfc9de98dab43ac11170c7b7e97af01ca57134ece1011"
         },
         {
           "ordem": 37,
@@ -890,8 +890,8 @@
           "tipo": "texto",
           "linha_inicial": 13380,
           "linhas": 362,
-          "bytes": 85795,
-          "sha256": "734beb83c7507ae98e01bb8deb04727e22d733d92b538d18c066578e2787d042"
+          "bytes": 86157,
+          "sha256": "c93a85abbe0f6426feadda8b0c0c42b7986028fb9c433655a14f87c9bb8f0eef"
         },
         {
           "ordem": 38,
@@ -900,8 +900,8 @@
           "tipo": "texto",
           "linha_inicial": 13742,
           "linhas": 413,
-          "bytes": 21160,
-          "sha256": "760bf39261a751cf439c6315271253ef45f2f39e3d023b9c0e42e46e3fdfbcf7"
+          "bytes": 21573,
+          "sha256": "06b7fd0b19b9c97816fe7aa60f9bb7342305e888db68d8858bfdbf612e39c117"
         },
         {
           "ordem": 39,
@@ -910,8 +910,8 @@
           "tipo": "texto",
           "linha_inicial": 14155,
           "linhas": 375,
-          "bytes": 88594,
-          "sha256": "73dbe4a88a264d48d144f5bcf1bfa03d4f30f5449265948c714b1dbdd503723a"
+          "bytes": 88969,
+          "sha256": "67b1484f143ad60e33e0f5bc30d298901160ef1491854b6c80c85aef4b432d71"
         },
         {
           "ordem": 40,
@@ -920,8 +920,8 @@
           "tipo": "texto",
           "linha_inicial": 14530,
           "linhas": 479,
-          "bytes": 22062,
-          "sha256": "40e66a71f501e1e7b668ee452c40951af0909d45bc495dca74cf356a5a9f79de"
+          "bytes": 22541,
+          "sha256": "4e7a5135d85150ea65bd4e9c7b55f10e1464efc8e49cfd1703a3b0ae8879e94e"
         },
         {
           "ordem": 41,
@@ -930,8 +930,8 @@
           "tipo": "texto",
           "linha_inicial": 15009,
           "linhas": 387,
-          "bytes": 91469,
-          "sha256": "8376798a75324903efec9b3345898f8e9de4270109ad5ed5f485266b9169724f"
+          "bytes": 91856,
+          "sha256": "36575dd6670e2cd911151e6b346517a7b69b164fe8034ec5b0e95e0a9c0406a4"
         },
         {
           "ordem": 42,
@@ -940,8 +940,8 @@
           "tipo": "texto",
           "linha_inicial": 15396,
           "linhas": 464,
-          "bytes": 19852,
-          "sha256": "fa2eae466a7d4a23cb34afa79c8859e4e14bf1e9e3d400dd99c1238819c5c798"
+          "bytes": 20316,
+          "sha256": "87228f3d0395e3ca0bae4b9d59cc22e72bf949df81005c592a6674307c6db59b"
         },
         {
           "ordem": 43,
@@ -950,8 +950,8 @@
           "tipo": "texto",
           "linha_inicial": 15860,
           "linhas": 392,
-          "bytes": 93754,
-          "sha256": "3fd408b109f02fa5dcf30805ed81b463b4e0caa598dea31d35138800ee65d169"
+          "bytes": 94146,
+          "sha256": "7c1e57c821bc44457d94ae3a6b9b53ae521f6993788b7b781c0ef1515cc2a698"
         }
       ]
     }
