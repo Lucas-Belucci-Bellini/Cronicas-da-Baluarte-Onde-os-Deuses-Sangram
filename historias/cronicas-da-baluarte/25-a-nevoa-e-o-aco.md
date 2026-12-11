@@ -14603,7 +14603,7 @@ E isso, de alguma maneira, parecia assustá-lo muito mais do que deveria.
 
 <!-- fim do capítulo 26 -->
 
-## capítulo 27 — a festa histórica do nível Baluarte
+## Capítulo 27 — A festa histórica do nível Baluarte
 
 ### no dia seguinte — uma decisão muito questionável
 
@@ -19451,7 +19451,7 @@ O protagonista havia passado o dia seguinte inteiro dormindo.
 
 E a Baluarte, mais uma vez, tinha conseguido transformar uma comemoração simples em um acontecimento histórico.
 
-## capítulo 28 — a marca sob as pedras
+## Capítulo 28 — A marca sob as pedras
 
 ### no corredor — a noite depois da festa
 
@@ -19501,9 +19501,9 @@ Sylvie encostou o focinho na orelha dele.
 
 *Ela tinha bastante coisa para falar.*
 
-Arthur soltou um suspiro, mas Ghost ergueu a mão antes que ele pudesse responder. Três estudantes vinham na direção deles: Lucas Wykes, Charles Ravenpor II e Percival Greystone, que os amigos chamavam de Percy.
+Arthur soltou um suspiro, mas Ghost ergueu a mão antes que ele pudesse responder. Três estudantes vinham na direção deles: Lucas Wykes, Charles Ravenpor II e Marcois Greystone.
 
-Lucas acabara de voltar de Krieg. Tentava manter o mesmo ar arrogante de sempre, mas seus olhos percorriam o corredor com inquietação. Charles caminhava ao lado dele, desconfortável com a atenção que recebia desde o incidente anterior. Percy, por outro lado, parecia convencido de que qualquer espaço em que entrasse lhe pertencia.
+Lucas acabara de voltar de Krieg. Tentava manter o mesmo ar arrogante de sempre, mas seus olhos percorriam o corredor com inquietação. Charles caminhava ao lado dele, desconfortável com a atenção que recebia desde o incidente anterior. Marcois, por outro lado, parecia convencido de que qualquer espaço em que entrasse lhe pertencia.
 
 ### três estudantes e uma provocação
 
@@ -19517,7 +19517,7 @@ Charles olhou para Lucas e depois para Arthur.
 
 "A gente só está acompanhando ele até o dormitório."
 
-**Percy:**
+**Marcois:**
 
 "Até na Academia Xyrus pode acontecer alguma coisa perigosa."
 
@@ -19557,9 +19557,9 @@ O sorriso de Arthur desapareceu.
 
 "E deve ter usado o mesmo truque com a princesa Kathyln. Você sempre encontra um jeito de fazer os outros resolverem seus problemas."
 
-Percy riu, ansioso para entrar na conversa.
+Marcois riu, ansioso para entrar na conversa.
 
-**Percy:**
+**Marcois:**
 
 "M-mas que sorrateiro. Com o mesmo truque, você deve ter seduzido a princesa Kathyln também!"
 
@@ -19567,13 +19567,13 @@ Percy riu, ansioso para entrar na conversa.
 
 "Garoto, se contenha. Você está passando dos limites."
 
-Percy virou-se para o Slayer.
+Marcois virou-se para o Slayer.
 
-**Percy:**
+**Marcois:**
 
 "Cala a boca. Vocês até podem ser bonitinhos, mas não passam de uns caras quaisquer."
 
-Dante apoiou a mão no cabo da Rebellion. O Slayer ficou imóvel, mas a postura dele endureceu. Ghost deixou uma das mãos perto do coldre, sem sacar a pistola. Arthur sentiu a mana de Percy mudar de ritmo.
+Dante apoiou a mão no cabo da Rebellion. O Slayer ficou imóvel, mas a postura dele endureceu. Ghost deixou uma das mãos perto do coldre, sem sacar a pistola. Arthur sentiu a mana de Marcois mudar de ritmo.
 
 **Dante:**
 
@@ -19585,7 +19585,7 @@ Charles percebeu a alteração e recuou um passo.
 
 "Ei, sua mana está fluindo."
 
-**Percy:**
+**Marcois:**
 
 "Cala a boca! Esses desgraçados têm que aprender o lugar deles aqui."
 
@@ -19599,7 +19599,7 @@ Lucas ergueu uma mão.
 
 "Apenas deixe o—"
 
-**Percy:**
+**Marcois:**
 
 "A princesa Kathyln tem que conhecer alguém melhor! Uma pessoa com linhagem nobre como eu!"
 
@@ -19615,9 +19615,9 @@ Arthur sentiu a mana crescer depressa demais, pressionando o ar do corredor.
 
 ### a marca desperta
 
-Um pulso de mana atravessou o corredor. As lâmpadas tremularam, e os estudantes próximos se afastaram. Percy levou as mãos às costas e gritou. Sob o uniforme, linhas luminosas formaram um desenho irregular entre os ombros.
+Um pulso de mana atravessou o corredor. As lâmpadas tremularam, e os estudantes próximos se afastaram. Marcois levou as mãos às costas e gritou. Sob o uniforme, linhas luminosas formaram um desenho irregular entre os ombros.
 
-Charles correu para longe. Lucas ficou parado por um instante, olhando para Percy. Quando o rapaz se virou na direção do grupo, Lucas escolheu fugir. Charles disparou atrás dele.
+Charles correu para longe. Lucas ficou parado por um instante, olhando para Marcois. Quando o rapaz se virou na direção do grupo, Lucas escolheu fugir. Charles disparou atrás dele.
 
 **Arthur:**
 
@@ -19629,21 +19629,21 @@ Ghost deu um passo para persegui-los, mas o Slayer ergueu o braço.
 
 "Primeiro vamos conter o garoto. Depois rastreamos os outros."
 
-Pedras pequenas se desprenderam do piso e giraram ao redor de Percy. A mana cobriu os braços, o peito e as costas dele, formando placas cinzentas. A transformação parecia uma armadura de rocha, mas as rachaduras brilhantes que surgiam entre as placas lembravam uma ferida aberta.
+Pedras pequenas se desprenderam do piso e giraram ao redor de Marcois. A mana cobriu os braços, o peito e as costas dele, formando placas cinzentas. A transformação parecia uma armadura de rocha, mas as rachaduras brilhantes que surgiam entre as placas lembravam uma ferida aberta.
 
-Percy levantou a cabeça. Seus olhos já não acompanhavam os movimentos ao redor.
+Marcois levantou a cabeça. Seus olhos já não acompanhavam os movimentos ao redor.
 
-**Percy:**
+**Marcois:**
 
 "MORRAM!"
 
-Ele avançou. O Slayer desviou do primeiro golpe, segurou Percy pelo ombro e usou o impulso dele para derrubá-lo. O impacto fez o corredor estremecer. O Slayer o manteve no chão, controlando os movimentos até a equipe médica chegar.
+Ele avançou. O Slayer desviou do primeiro golpe, segurou Marcois pelo ombro e usou o impulso dele para derrubá-lo. O impacto fez o corredor estremecer. O Slayer o manteve no chão, controlando os movimentos até a equipe médica chegar.
 
 **Doom Slayer:**
 
 "Dorme."
 
-Percy perdeu a consciência. As pedras caíram ao redor dele, mas a marca continuou brilhando por alguns segundos.
+Marcois perdeu a consciência. As pedras caíram ao redor dele, mas a marca continuou brilhando por alguns segundos.
 
 Claire Bladeheart surgiu correndo, atraída pela descarga de mana.
 
@@ -19663,7 +19663,7 @@ Claire Bladeheart surgiu correndo, atraída pela descarga de mana.
 
 "Está dormindo. Agora quero saber por que enlouqueceu."
 
-Ghost se aproximou sem tocar em Percy.
+Ghost se aproximou sem tocar em Marcois.
 
 **Ghost:**
 
@@ -19721,13 +19721,13 @@ Claire chamou a equipe médica e pediu que ninguém tocasse na marca.
 
 **Claire Bladeheart:**
 
-"Vou avisar o comitê. Primeiro vamos levar Percy para a enfermaria e informar a diretora Goodsky. Imagino que vocês tenham perguntas sobre o primeiro caso."
+"Vou avisar o comitê. Primeiro vamos levar Marcois para a enfermaria e informar a diretora Goodsky. Imagino que vocês tenham perguntas sobre o primeiro caso."
 
 **Doom Slayer:**
 
 "Pode apostar que sim. E essa conversa vai ser hoje."
 
-Percy foi levado para avaliação, acompanhado por Claire e dois médicos da Baluarte. Arthur observou o corredor por onde Lucas havia fugido.
+Marcois foi levado para avaliação, acompanhado por Claire e dois médicos da Baluarte. Arthur observou o corredor por onde Lucas havia fugido.
 
 ### o relatório para goodsky
 
@@ -19785,7 +19785,7 @@ Bairon levantou-se.
 
 **Doom Slayer:**
 
-"Você ouviu. Lucas desapareceu depois de ser visto com Percy. Não vou permitir que alguém interfira na investigação."
+"Você ouviu. Lucas desapareceu depois de ser visto com Marcois. Não vou permitir que alguém interfira na investigação."
 
 **Bairon Wykes:**
 
@@ -19963,7 +19963,7 @@ O Slayer contou o que acontecera no corredor. Ghost descreveu a marca; Claire ex
 
 **Claire Bladeheart:**
 
-"Ainda não posso confirmar. Preciso comparar os registros médicos. A marca de Percy estava ativa quando chegamos, e a mana dele saiu do controle. Isso não prova quem colocou aquilo nele."
+"Ainda não posso confirmar. Preciso comparar os registros médicos. A marca de Marcois estava ativa quando chegamos, e a mana dele saiu do controle. Isso não prova quem colocou aquilo nele."
 
 **Arthur:**
 
@@ -19971,7 +19971,7 @@ O Slayer contou o que acontecera no corredor. Ghost descreveu a marca; Claire ex
 
 **Claire Bladeheart:**
 
-"Pode. Mas isso continua sendo uma hipótese. Ratchet vai examinar Percy e comparar os resultados com o primeiro caso."
+"Pode. Mas isso continua sendo uma hipótese. Ratchet vai examinar Marcois e comparar os resultados com o primeiro caso."
 
 Varay cruzou os braços.
 
@@ -19999,7 +19999,7 @@ Bairon encarou o Slayer.
 
 **Doom Slayer:**
 
-"Não. Ele estava com Percy, tentou interromper a conversa e fugiu quando Percy atacou. Precisamos encontrá-lo e ouvi-lo. Isso não prova que tenha criado a marca."
+"Não. Ele estava com Marcois, tentou interromper a conversa e fugiu quando Marcois atacou. Precisamos encontrá-lo e ouvi-lo. Isso não prova que tenha criado a marca."
 
 **Arthur:**
 
@@ -20031,7 +20031,7 @@ As pessoas começaram a deixar o pátio. Alea, porém, esperou Arthur guardar o 
 
 **Arthur:**
 
-"Claro. É sobre Percy?"
+"Claro. É sobre Marcois?"
 
 Alea olhou para as equipes que ainda recolhiam os mapas.
 
@@ -20063,6 +20063,1054 @@ Sylvie encostou a testa na dele.
 
 *Eu sei, Sylv.*
 
-Arthur acompanhou Alea para um corredor mais reservado. Atrás deles, as patrulhas retomaram seus postos. Lucas continuava desaparecido, Percy aguardava avaliação médica e a marca ainda não revelava quem a havia colocado — nem quantos outros estudantes poderiam carregá-la.
+Arthur acompanhou Alea para um corredor mais reservado. Atrás deles, as patrulhas retomaram seus postos. Lucas continuava desaparecido, Marcois aguardava avaliação médica e a marca ainda não revelava quem a havia colocado — nem quantos outros estudantes poderiam carregá-la.
 
 <!-- fim do capítulo 28 -->
+
+## Capítulo 29 — O que a marca escondia
+
+### A pergunta de Alea
+
+O corredor ficou para trás quando Alea conduziu Arthur até uma galeria lateral, longe do pátio e das conversas que ainda se espalhavam pela Academia. As janelas altas davam para o alojamento da Baluarte. Do outro lado do vidro, luzes se moviam na Infinity Dreadnought, mas nenhum veículo havia deixado a nave.
+
+Sylvie continuava no ombro de Arthur. Seus olhos acompanhavam Alea com atenção, embora a dragonesa mantivesse o silêncio.
+
+**Alea Triscan:**
+
+— Posso fazer a pergunta que ficou faltando na reunião?
+
+**Arthur:**
+
+— Se for sobre o Lucas, ainda não sei onde ele está.
+
+**Alea:**
+
+— Não é isso. Quero saber qual é o seu nível real de núcleo.
+
+Arthur inclinou a cabeça.
+
+**Arthur:**
+
+— Por que a pergunta?
+
+**Alea:**
+
+— Porque você está na minha frente e, mesmo assim, é como se não estivesse. Eu sinto a presença do Slayer. Sinto a mana de Dante e a energia que vem da Sylvie. Mas, quando tento perceber você, encontro um espaço vazio. Não é uma presença fraca. É como se alguma coisa escondesse o sinal antes que ele chegasse até mim.
+
+Arthur passou os dedos pela nuca. Não parecia surpreso; apenas avaliava quanto podia explicar sem transformar a conversa numa aula sobre coisas que Alea ainda não conhecia.
+
+**Arthur:**
+
+— É o éter. Ele não funciona como mana, e eu também aprendi a ocultar minha presença. Tenho um núcleo branco, mas a cor não conta a história toda.
+
+**Alea:**
+
+— Então você esconde até isso?
+
+**Arthur:**
+
+— Não o núcleo. A presença. São coisas diferentes. O núcleo continua aqui; eu só aprendi a não anunciar cada passo que dou.
+
+**Alea:**
+
+— E aprendeu isso com quem?
+
+Arthur pensou por um instante. O rosto de Grey passou pela memória, junto com pessoas de uma vida que não cabia naquela resposta.
+
+**Arthur:**
+
+— Com gente que sabia sobreviver sem ser percebida. Não vou entrar nos detalhes agora. Mas não foi uma técnica que aprendi na Academia.
+
+Alea percebeu a fronteira que ele tinha colocado na conversa e não insistiu.
+
+**Alea:**
+
+— Entendo. Acho que também não preciso saber tudo hoje.
+
+Ela olhou para o próprio comunicador. A reunião havia terminado fazia poucos minutos, e mesmo assim as tarefas já começavam a se acumular.
+
+**Alea:**
+
+— É difícil olhar para vocês e continuar pensando em humanos, elfos, anões e magos como se essas categorias explicassem alguma coisa. Alguns de vocês parecem ter deixado de pertencer a qualquer limite que eu conheça.
+
+**Arthur:**
+
+— Depende de quem você está olhando. Tem gente na Baluarte que ainda se preocupa com coisas bem normais. Comida, sono, quem deixou a bagunça no alojamento...
+
+**Sylvie (mentalmente):**
+
+*E quem roubou o último pedaço de bolo.*
+
+Arthur conteve um sorriso.
+
+**Arthur (mentalmente):**
+
+*Isso foi uma acusação?*
+
+**Sylvie (mentalmente):**
+
+*Foi uma lembrança.*
+
+Alea notou o sorriso, mas não ouviu a conversa silenciosa entre os dois.
+
+**Alea:**
+
+— O que foi?
+
+**Arthur:**
+
+— A Sylvie está lembrando de uma questão muito séria envolvendo sobremesa.
+
+**Alea:**
+
+— Imagino que seja melhor eu não me meter.
+
+**Arthur:**
+
+— Provavelmente.
+
+Alea riu baixo. A tensão que a reunião havia deixado nos ombros dela diminuiu um pouco.
+
+**Alea:**
+
+— E você? Vai viver para sempre?
+
+**Arthur:**
+
+— Não sei se chamaria assim. A máquina divina que o Slayer usou em mim mudou a forma como meu corpo envelhece. Ele ainda vai crescer até chegar à idade adulta. Depois disso, o tempo não deve me levar do mesmo jeito que levaria uma pessoa comum.
+
+**Alea:**
+
+— Então você poderia viver mais do que um elfo?
+
+**Arthur:**
+
+— Se eu quiser continuar por aqui, sim. Mas isso não significa que eu saiba o que fazer com todo esse tempo.
+
+**Alea:**
+
+— Eu não sei se isso parece uma bênção ou um peso.
+
+**Arthur:**
+
+— Às vezes, as duas coisas.
+
+Alea ficou em silêncio, considerando a resposta. Em vez de fazer outra pergunta, estendeu a mão para ele.
+
+**Alea:**
+
+— O Slayer queria que eu recebesse um comunicador. Acho que ele se esqueceu de entregar no meio da reunião.
+
+**Arthur:**
+
+— Ou achou que eu poderia fazer isso por ele. Aqui. Com isso você consegue falar com a diretoria e com o canal de emergência da Baluarte.
+
+**Alea:**
+
+— Obrigada, Arthur.
+
+**Arthur:**
+
+— Se aparecer qualquer coisa estranha, avisa. Não precisa descobrir sozinha o que significa.
+
+**Alea:**
+
+— Eu aviso. E você tenta não resolver tudo sozinho também.
+
+Arthur olhou para Sylvie.
+
+**Arthur:**
+
+— Vou tentar.
+
+**Sylvie (mentalmente):**
+
+*Ele está mentindo um pouco.*
+
+**Arthur (mentalmente):**
+
+*Eu disse que vou tentar.*
+
+### A notícia na enfermaria
+
+Naquela noite, Marcois continuou sob observação. Claire acompanhava os registros da enfermaria, enquanto Ratchet examinava as leituras de mana. Shockwave não se afastou do leito por muito tempo: sensores e monitores da Baluarte registravam cada oscilação, mas a marca nas costas do estudante não correspondia a nenhum padrão conhecido.
+
+Quando Marcois despertou de repente, a equipe inteira percebeu a mudança antes mesmo que ele se levantasse. A mana avançou pelo quarto em pulsos irregulares. Os aparelhos apitaram, uma luminária estourou e Shockwave teve de recuar para não ser atingido por um golpe cego.
+
+O Doom Slayer conteve Marcois antes que ele alcançasse a porta. Ratchet e os médicos agiram juntos para estabilizá-lo; nenhum deles tentou remover a marca. Depois de alguns minutos, a respiração do estudante voltou a um ritmo mais estável e os sinais vitais deixaram de oscilar.
+
+Por algumas horas, pareceu que o pior havia passado.
+
+Então, perto da madrugada, os monitores registraram uma nova descarga. A mana de Marcois subiu de uma vez, como se alguma força tivesse aberto uma comporta dentro dele. Ratchet chamou os médicos. Shockwave iniciou outro conjunto de leituras. Mesmo com a equipe ao redor, não conseguiram impedir que o corpo do estudante entrasse em colapso.
+
+Pouco antes do amanhecer, Marcois morreu.
+
+### O que os médicos conseguiram confirmar
+
+Arthur acordou na Infinity Dreadnought com o comunicador vibrando ao lado da cama. A luz da manhã atravessava a janela. Ele sentou depressa, e a dor no corpo lembrou que ainda não estava completamente recuperado.
+
+**Arthur:**
+
+— Jarvis, o que aconteceu?
+
+**Jarvis:**
+
+— O senhor recebeu uma atualização da enfermaria da Academia Xyrus. Shockwave solicitou sua presença na sala de comando médico.
+
+Sylvie ergueu a cabeça no travesseiro.
+
+**Sylvie (mentalmente):**
+
+*Tem alguma coisa errada.*
+
+**Arthur (mentalmente):**
+
+*Eu sei. Vamos descobrir.*
+
+Quando Arthur chegou à sala de comando médico, Shockwave estava diante de uma tela com leituras do núcleo de Marcois. Ratchet permanecia ao lado dele. Claire, dois médicos da Baluarte e uma equipe de cientistas analisavam os registros em camadas diferentes: imagens da marca, picos de mana, sinais vitais e os efeitos dos sedativos.
+
+Ninguém ali tratava aquilo como uma conclusão simples. A maldição ainda era uma hipótese de trabalho. O que tinham eram dados, uma vítima e uma série de perguntas sem resposta.
+
+**Arthur:**
+
+— O que aconteceu?
+
+Claire apertou os lábios antes de responder.
+
+**Claire Bladeheart:**
+
+— É o Marcois. Ele morreu durante a madrugada.
+
+Arthur parou. Por um segundo, o ruído dos monitores pareceu mais alto do que as palavras.
+
+**Arthur:**
+
+— O Shockwave me avisou quando eu acordei. Eu só não sabia que...
+
+**Ratchet:**
+
+— A equipe conseguiu mantê-lo estável por algumas horas. A piora foi súbita. Ainda não temos uma explicação completa para a falha dos sinais vitais.
+
+**Shockwave:**
+
+— As leituras confirmam que o fluxo de mana estava aumentando sem que Marcois conseguisse controlá-lo. A sedação reduziu os movimentos, mas não interrompeu a descarga. Quando ele despertou, atacou de forma desorientada. Não há evidência de que estivesse tomando uma decisão consciente naquele momento.
+
+Arthur olhou para o registro da marca. O desenho continuava estranho mesmo congelado na tela.
+
+**Arthur:**
+
+— Vocês conseguiram descobrir se a marca causou a descarga?
+
+**Ratchet:**
+
+— Ainda não. A sequência sugere uma relação, mas correlação não é prova. Estamos comparando a assinatura da marca com a do primeiro caso.
+
+**Cientista da Baluarte:**
+
+— A equipe de Shockwave reuniu dados que não estavam disponíveis no incidente anterior. Vamos comparar os horários dos picos, a resposta do núcleo à sedação e os traços residuais que ficaram no tecido. Se a marca for a mesma, talvez encontremos uma regularidade.
+
+**Shockwave:**
+
+— Eu, Ratchet, os médicos e os cientistas vamos continuar a análise em conjunto. Não haverá tentativa de remover a marca de outro estudante sem avaliação médica e autorização da diretora.
+
+Claire respirou fundo. A culpa aparecia no rosto dela, embora ninguém tivesse dito que era culpa de alguém.
+
+**Claire:**
+
+— O primeiro caso aconteceu enquanto você ainda estava se recuperando. Eu devia ter reunido o comitê antes.
+
+**Arthur:**
+
+— Agora a gente tem duas ocorrências para investigar. Não adianta transformar isso numa acusação contra você. Precisamos entender o padrão e impedir que aconteça de novo.
+
+**Claire:**
+
+— Mesmo assim, eu devia ter percebido que podia se repetir.
+
+**Ratchet:**
+
+— Perceber uma possibilidade não é o mesmo que conhecer a causa. Vamos registrar o que sabemos e o que ainda não sabemos.
+
+O silêncio que veio depois não apagou a notícia. Apenas deu a todos um instante para aceitá-la.
+
+**Arthur:**
+
+— A diretora precisa receber o relatório. E o comitê também.
+
+**Shockwave:**
+
+— Já enviei um resumo preliminar à diretora Goodsky. Os dados completos ficarão disponíveis para ela, para Ratchet e para a equipe médica. Os cientistas terão acesso às leituras anonimizadas necessárias para a comparação.
+
+**Arthur:**
+
+— Então vamos à reunião. A gente precisa organizar a resposta sem transformar cada aluno em suspeito.
+
+### O comitê se reúne outra vez
+
+Goodsky abriu a reunião na sala do comitê disciplinar. A diretora pediu que as cadeiras fossem ocupadas antes de qualquer discussão. Claire estava ao lado de Ratchet; Shockwave projetou apenas os dados médicos indispensáveis. Tessia, Kathyln, Curtis, Theodore, Feyrith e os outros representantes do comitê ouviram em silêncio.
+
+**Goodsky:**
+
+— Antes de começarmos, quero deixar uma coisa clara: a morte de Marcois será investigada, mas ninguém vai ser responsabilizado por rumores. O que temos até agora são ocorrências que precisam ser comparadas.
+
+**Curtis:**
+
+— Existe alguma chance de a marca ter sido colocada depois que ele chegou à Academia?
+
+**Ratchet:**
+
+— Existe. Também existe a possibilidade de a marca ter sido aplicada antes, de ter sido ocultada por magia ou de não ser uma marca no sentido comum. Ainda não temos uma resposta.
+
+**Theodore:**
+
+— E a mudança de comportamento? Ele parecia não reconhecer ninguém.
+
+**Shockwave:**
+
+— O relato da equipe médica é compatível com perda de controle durante uma descarga intensa de mana. Isso não prova que ele tenha se tornado outra coisa. Também não prova que estivesse tentando atacar alguém por vontade própria.
+
+**Tessia:**
+
+— Então, se alguém vir uma pessoa passando mal, não deve tentar segurá-la sozinho.
+
+**Ratchet:**
+
+— Exatamente. Chamem a equipe médica e afastem os demais estudantes. Não tentem remover a marca nem forcem a pessoa a acordar.
+
+Goodsky assentiu e olhou para o Slayer.
+
+**Goodsky:**
+
+— E a segurança do campus?
+
+**Doom Slayer:**
+
+— A Academia e a Baluarte vão coordenar a resposta. A escola continua funcionando, mas vamos fechar os pontos cegos e registrar qualquer ocorrência.
+
+**Goodsky:**
+
+— Quero saber como isso vai funcionar na prática.
+
+Shockwave abriu um mapa simples da Academia. Não havia veículos sobre o campus; a frota e os equipamentos maiores permaneciam na Infinity Dreadnought. As equipes alfabéticas, Autobots e unidades BT se mantinham reunidos no ponto de coordenação da Baluarte. Soldados regulares faziam as rondas por setor.
+
+**Shockwave:**
+
+— Cada patrulha será formada por soldados da Baluarte. Os grupos de quatro Space Marines cobrirão os setores de maior risco em turnos. Cada patrulha responderá pelo canal à equipe alfabética responsável pelo setor e entregará a ela os registros. As equipes coordenam a segurança e a investigação; seus integrantes não fazem as rondas.
+
+**Goodsky:**
+
+— Sem câmeras nas salas de aula nem nos dormitórios. Os estudantes precisam continuar tendo privacidade.
+
+**Shockwave:**
+
+— Confirmado. Os sensores cobrirão acessos públicos, corredores autorizados e perímetros externos. Não haverá gravação de áreas privadas.
+
+**Doom Slayer:**
+
+— Nenhum soldado vai apontar arma para estudante. Se uma patrulha encontrar outra marca, chama Ratchet e Claire. Se houver risco imediato, primeiro protege as pessoas e pede apoio.
+
+**Arthur:**
+
+— E qualquer hipótese fica marcada como hipótese. O relatório separa o que alguém viu do que imagina que aconteceu.
+
+**Goodsky:**
+
+— Também quero um canal para funcionários e estudantes avisarem se encontrarem algo fora do normal. Um relato honesto não torna ninguém culpado.
+
+**Doom Slayer:**
+
+— Os soldados enviarão atualizações imediatas quando houver emergência e um relatório completo a cada vinte e quatro horas. Os responsáveis das equipes alfabéticas vão consolidar as informações com a Academia.
+
+**Alea Triscan:**
+
+— As Lanças podem ajudar a comparar as assinaturas de mana, desde que a equipe médica acompanhe qualquer exame.
+
+**Ratchet:**
+
+— Concordo. A prioridade é não agravar o estado de outro estudante.
+
+Bairon Wykes permanecia perto da porta. Goodsky tinha insistido para que ele participasse, mas deixara claro que não seria tratado como suspeito por ser irmão de Lucas.
+
+**Bairon Wykes:**
+
+— E o Lucas? Vocês decidiram que ele fez isso?
+
+**Doom Slayer:**
+
+— Não. Ele estava com Marcois, tentou interromper a conversa e fugiu quando o ataque começou. Isso é motivo para encontrá-lo e ouvir o que sabe. Não prova que tenha criado a marca.
+
+**Arthur:**
+
+— E você não vira suspeito por ser irmão dele. Se souber de algo, pode contar. Se não souber, isso também vai ficar registrado.
+
+Bairon continuou sério, mas deixou os ombros baixarem.
+
+**Bairon:**
+
+— Eu não sei onde ele está. Se descobrir alguma coisa, aviso a diretora.
+
+**Goodsky:**
+
+— E qualquer conversa com alunos será acompanhada por alguém da Academia. Nada de interrogatórios escondidos ou buscas sem motivo.
+
+O Slayer não discutiu. O plano era menos rápido do que ele gostaria, mas ninguém na sala confundiu cautela com inércia. Antes de encerrar, Goodsky dividiu as tarefas: Ratchet, Shockwave, os médicos e os cientistas continuariam a análise da maldição; as Lanças ajudariam nas leituras de mana; o comitê registraria relatos; e as patrulhas da Baluarte enviariam suas observações aos canais de comando estabelecidos.
+
+### Uma conversa no corredor
+
+Quando a reunião acabou, Kathyln alcançou Arthur perto da escada. Feyrith vinha alguns passos atrás, com um relatório dobrado na mão.
+
+**Kathyln:**
+
+— Você vai ficar de plantão durante a noite?
+
+**Arthur:**
+
+— Vou acompanhar o centro de coordenação. Os soldados da Baluarte fazem as rondas; as equipes ficam reunidas para receber os relatórios e decidir como responder.
+
+**Kathyln:**
+
+— Então não é você que vai andar pelo campus inteiro com uma lanterna?
+
+**Arthur:**
+
+— Não. Se eu fizer isso, alguém vai concluir que o centro de comando ficou vazio e vai começar a improvisar.
+
+Feyrith olhou para Kathyln.
+
+**Feyrith:**
+
+— Ela está perguntando porque fomos designados para uma ronda?
+
+**Arthur:**
+
+— Vocês vão atuar como representantes do comitê nos horários combinados. A patrulha continua sendo dos soldados da Baluarte. Se virem alguma coisa, informem a equipe responsável pelo setor. Não tentem perseguir ninguém por conta própria.
+
+**Kathyln:**
+
+— E se o relatório indicar uma área que não aparece nos mapas?
+
+**Arthur:**
+
+— A gente verifica com os registros da Academia antes de entrar. Há partes antigas que foram fechadas, passagens de serviço e salas que mudaram de função. Uma lacuna no mapa é uma pergunta, não prova de que exista um culto.
+
+**Feyrith:**
+
+— Você acha mesmo que há alguém usando os estudantes?
+
+**Arthur:**
+
+— Acho que temos dois casos graves e não conhecemos a causa. Pode haver alguém por trás disso. Também pode haver uma explicação que ainda não encontramos. Até aparecer uma prova, ninguém ganha o direito de escolher a resposta que mais combina com a própria suspeita.
+
+Kathyln assentiu.
+
+**Kathyln:**
+
+— Entendi. Vou ficar com o pessoal do comitê e seguir o protocolo.
+
+**Arthur:**
+
+— E, quando eu disser “Delta”, vocês deixam o setor e vão para o alojamento da Baluarte. Não é um convite para investigar mais um corredor no caminho.
+
+**Feyrith:**
+
+— Você está esperando que alguma coisa aconteça?
+
+**Arthur:**
+
+— Estou esperando que a gente esteja preparado caso aconteça. É diferente.
+
+**Kathyln:**
+
+— Certo. Se ouvirmos “Delta”, voltamos direto.
+
+**Arthur:**
+
+— E avisam o comitê. Sem tentar bancar os heróis.
+
+Feyrith ergueu o relatório.
+
+**Feyrith:**
+
+— Acho que essa parte da conversa foi direcionada a mim.
+
+**Arthur:**
+
+— Se serviu, então sim.
+
+Feyrith suspirou, mas não discutiu. Kathyln seguiu para a sala do comitê. Arthur permaneceu no corredor por alguns segundos, sentindo o peso da palavra “Delta” antes mesmo de precisar usá-la.
+
+### Uma pergunta para a turma
+
+Na aula seguinte, Arthur escreveu uma pergunta no quadro antes de os estudantes entrarem:
+
+**A cor do núcleo de mana mede com precisão a força de um mago?**
+
+Os alunos tomaram seus lugares. Alguns leram a pergunta e começaram a cochichar; outros olharam para os colegas, tentando adivinhar se havia uma resposta certa escondida nela.
+
+**Arthur:**
+
+— Quero ouvir vocês antes de responder. Feyrith?
+
+Feyrith se levantou, ajeitando o uniforme.
+
+**Feyrith:**
+
+— A cor está ligada ao estágio de refinamento do núcleo. Quanto mais avançado o estágio, mais mana o mago costuma conseguir armazenar e controlar. Também indica o tempo e o esforço que ele dedicou ao próprio desenvolvimento. Por isso, eu diria que é uma medida importante do potencial e da força.
+
+**Arthur:**
+
+— Uma medida importante. Mas é uma medida completa?
+
+Feyrith hesitou.
+
+**Feyrith:**
+
+— Não necessariamente. Ainda existem técnica, experiência e controle.
+
+**Arthur:**
+
+— Certo. A cor do núcleo informa sobre o estágio do núcleo. Ela pode dizer muito sobre refinamento e reserva de mana. Mas não mede sozinha a velocidade de reação, a leitura do campo, a precisão, o conhecimento de feitiços ou a capacidade de manter a calma quando o plano dá errado.
+
+Ele desenhou dois círculos no quadro, um maior e outro menor.
+
+**Arthur:**
+
+— Julgar um guerreiro apenas pelo tamanho dos músculos seria parecido. O tamanho pode indicar força física, mas não mostra se ele sabe se posicionar, se consegue prever um golpe ou se vai perder a cabeça no primeiro susto. Do mesmo jeito, um núcleo avançado não garante que o dono dele saiba lutar melhor do que alguém com menos mana.
+
+**Broznean Boor:**
+
+— Então qual é a melhor forma de medir a capacidade mágica de um oponente?
+
+**Arthur:**
+
+— Se você estiver numa luta, não perca tempo tentando encontrar uma medida perfeita. Assuma que o adversário pode ser mais perigoso do que parece. Observe o que ele faz, proteja seus pontos fracos e ajuste sua estratégia conforme a luta muda.
+
+**Broznean:**
+
+— Mesmo se o núcleo dele for claramente inferior?
+
+**Arthur:**
+
+— Principalmente nesse caso. Se você decidir que já venceu antes de entender o que o outro sabe fazer, vai baixar a guarda. E, se o adversário for mesmo mais fraco, tratar a situação com seriedade não vai prejudicar você. Tirar sarro e dar espaço para ele encontrar uma abertura pode.
+
+Alguns estudantes olharam para o lugar vazio de Lucas. Outros desviaram os olhos para o próprio caderno.
+
+**Arthur:**
+
+— Essa regra vale para todos aqui. Não usem a cor do núcleo de outra pessoa para decidir que ela é incapaz. E não usem a própria cor como desculpa para parar de treinar.
+
+Feyrith sentou-se devagar.
+
+**Feyrith:**
+
+— Então minha resposta estava incompleta.
+
+**Arthur:**
+
+— Estava no caminho certo. Agora você sabe onde ela termina.
+
+O burburinho aumentou por um instante. Arthur deixou que os alunos discutissem entre si antes de continuar a aula. Pela primeira vez desde o relatório da manhã, a conversa voltou a ser sobre magia e não sobre a marca nas costas de alguém.
+
+### Uma conversa que não precisava correr
+
+Depois das aulas, Arthur voltou à sala de treino reservada da Baluarte. Tessia já estava lá, terminando os exercícios que Virion havia deixado para ela. A porta permanecia aberta e um soldado da Baluarte aguardava do lado de fora, conforme o protocolo para visitantes no alojamento.
+
+**Arthur:**
+
+— Como foi hoje?
+
+**Tessia:**
+
+— Melhor do que ontem. Não senti a vontade bestial tentando tomar conta de mim.
+
+**Arthur:**
+
+— E durante o treino?
+
+**Tessia:**
+
+— Também não. Se eu sentir qualquer mudança, aviso a Claire e a você.
+
+Arthur observou o movimento da mana dela enquanto Tessia repetia o exercício. O fluxo parecia estável. Ele não tentou examiná-la sem permissão; apenas ficou por perto, pronto para interromper o treino se ela pedisse.
+
+**Arthur:**
+
+— Hoje vamos parar por aqui. Você já treinou bastante.
+
+**Tessia:**
+
+— Obrigada.
+
+Ela pegou uma toalha para limpar o suor do rosto. Arthur guardou os equipamentos e conferiu se a sala estava livre para o próximo horário. O silêncio entre eles durou pouco.
+
+**Tessia:**
+
+— Art...
+
+**Arthur:**
+
+— Sim?
+
+**Tessia:**
+
+— Eu ainda estou pensando no que você me contou. Sobre o Grey, sobre a sua outra vida. E também no beijo.
+
+Arthur fechou o armário devagar.
+
+**Arthur:**
+
+— Eu não quero que você sinta que precisa decidir alguma coisa agora.
+
+**Tessia:**
+
+— Eu sei. Mas também não quero que você decida por mim que é melhor se afastar.
+
+**Arthur:**
+
+— Eu não estou tentando fazer isso.
+
+**Tessia:**
+
+— Às vezes parece.
+
+Arthur respirou fundo. Ele tinha passado tempo demais tentando resolver por Tessia uma conversa que deveria ter tido com ela.
+
+**Arthur:**
+
+— Eu gosto de você, Tessia. Quero ver onde isso pode chegar. Só não quero apressar as coisas, nem fingir que o beijo resolveu tudo o que ainda precisamos conversar.
+
+Tessia baixou os olhos por um instante, mas o sorriso apareceu antes que ela conseguisse escondê-lo.
+
+**Tessia:**
+
+— Eu também gosto de você. E não estou pedindo uma promessa para o resto da vida. Só quero que a gente pare de fugir da conversa.
+
+**Arthur:**
+
+— Então vamos conversar. Um passo de cada vez.
+
+**Tessia:**
+
+— Um passo de cada vez.
+
+Ela estendeu a mão. Arthur a segurou, sem puxá-la para perto nem transformar o gesto em outra coisa. Os dois ficaram assim por um momento, até a tensão da semana ceder um pouco.
+
+**Sylvie (mentalmente):**
+
+*Isso foi muito mais simples do que você estava imaginando.*
+
+**Arthur (mentalmente):**
+
+*Você estava ouvindo?*
+
+**Sylvie (mentalmente):**
+
+*Eu estava no seu ombro.*
+
+**Arthur (mentalmente):**
+
+*Isso não responde à pergunta.*
+
+**Sylvie (mentalmente):**
+
+*Responde o suficiente.*
+
+Tessia olhou para ele.
+
+**Tessia:**
+
+— A Sylvie está rindo de você?
+
+Arthur olhou para a dragonesa. Ela manteve a expressão mais inocente que conseguiu.
+
+**Arthur:**
+
+— Um pouco.
+
+**Tessia:**
+
+— Então estamos quites. Você também já riu de mim.
+
+**Arthur:**
+
+— Eu não lembro disso.
+
+**Tessia:**
+
+— Claro que não.
+
+Ela soltou a mão dele e foi até a porta. Antes de sair, olhou para trás.
+
+**Tessia:**
+
+— Amanhã a gente continua?
+
+**Arthur:**
+
+— Amanhã.
+
+### Uma fantasia que Tessia não contou a ninguém
+
+No quarto, Tessia fechou a porta e apoiou as costas nela. A conversa tinha sido curta, mas o coração ainda batia como se ela tivesse acabado de correr pelo pátio.
+
+**Tessia:**
+
+— Ele disse que gosta de mim.
+
+Ela repetiu a frase baixinho, como se precisasse conferir se tinha ouvido direito. Depois cobriu o rosto com as mãos.
+
+**Tessia:**
+
+— Foi só um beijo... e agora estamos indo devagar. Isso é bom. É muito bom.
+
+Por alguns segundos, tentou pensar na reunião, em Marcois e na investigação. O sorriso, porém, voltou à cabeça antes que ela conseguisse se concentrar.
+
+Na imaginação dela, Arthur aparecia mais alto, com a mesma expressão séria de sempre e uma criança pequena nos braços. A criança tinha o cabelo claro de Tessia, os olhos atentos de Arthur e uma pequena Sylvie enroscada no ombro dos dois. Outra criança corria pela sala atrás de uma bola, enquanto Arthur tentava explicar que aquela sala não era lugar para treinar espada.
+
+**Tessia:**
+
+— Espera. Para ter filhos, eu e o Art teríamos que...
+
+O rosto dela ficou vermelho. Tessia enterrou o rosto no travesseiro e soltou um som abafado.
+
+**Tessia:**
+
+— Não. Não vou pensar tão longe. Um passo de cada vez.
+
+Ela puxou o cobertor até o queixo. Mesmo assim, a imagem da criança com a pequena Sylvie no ombro continuou aparecendo sempre que fechava os olhos.
+
+### A noite sob observação
+
+Naquela noite, os integrantes das equipes alfabéticas permaneceram reunidos no ponto de coordenação da Baluarte. Autobots e unidades BT estavam com eles. A Infinity Dreadnought mantinha os veículos de transporte e o equipamento pesado. No campus, quem percorria os setores eram os soldados da Baluarte, em turnos e grupos definidos.
+
+Arthur acompanhava as comunicações ao lado de Ghost, Dante, Wesker e Leon. Eles não substituíam as patrulhas: recebiam os relatos, verificavam os mapas e decidiam o tipo de apoio que cada ocorrência exigia.
+
+**Leon:**
+
+— Está tudo tranquilo demais.
+
+**Arthur:**
+
+— Você acabou de dizer isso em voz alta. Agora alguma coisa vai acontecer.
+
+**Dante:**
+
+— Se acontecer, pelo menos vai interromper a parte mais chata do turno.
+
+**Wesker:**
+
+— Um relatório de patrulha acabou de chegar. Dois estudantes foram vistos com latas de tinta no corredor leste.
+
+**Arthur:**
+
+— A patrulha já chegou até eles?
+
+**Soldado da Baluarte (pelo comunicador):**
+
+— Sim, senhor. Os dois estão seguros. Escreveram uma frase ofensiva na parede e foram contidos sem ferimentos. O representante do comitê disciplinar está a caminho para acompanhar o encaminhamento à diretoria.
+
+Arthur se levantou.
+
+**Arthur:**
+
+— Vamos até o local. A patrulha continua responsável pelo setor; nós só vamos acompanhar o relatório e garantir que ninguém transforme uma infração em briga.
+
+Quando chegaram ao corredor, as palavras “ELFOS E ANÕES, VAZEM” cobriam parte da parede. Dois alunos aguardavam ao lado de uma dupla de soldados, sem armas apontadas para eles. Theodore se aproximava com um membro do comitê.
+
+**Arthur:**
+
+— Parece divertido. Posso participar?
+
+Os dois estudantes olharam para ele, confusos.
+
+**Aluno 1:**
+
+— Droga. É alguém do comitê disciplinar.
+
+**Ghost:**
+
+— E vocês estão fora do dormitório depois do toque de recolher. A patrulha vai levá-los até a diretoria para explicar o que fizeram.
+
+**Leon:**
+
+— Sem corrida, sem empurrão e sem tentar transformar isso numa perseguição. Vocês vão ser ouvidos.
+
+Um dos soldados consultou o comunicador.
+
+**Soldado da Baluarte:**
+
+— A patrulha do setor vai registrar a ocorrência e entregar o relatório à equipe responsável. A equipe médica não é necessária; nenhum dos dois está ferido.
+
+**Arthur:**
+
+— Obrigado. Theodore, acompanha o encaminhamento com os soldados. Se houver qualquer problema, chama o centro. Não precisa resolver sozinho.
+
+**Theodore:**
+
+— Entendido.
+
+Arthur e os outros voltaram ao ponto de coordenação. O caso era sério o bastante para exigir uma resposta da Academia, mas não tinha relação comprovada com a marca. A equipe registrou a frase, os horários e quem havia encontrado os estudantes.
+
+Pouco depois, uma segunda chamada apareceu no canal. Uma patrulha na parte norte do campus havia detectado um estudante correndo por um telhado baixo. Um sensor de mana registrara uma pulsação irregular sob o uniforme dele.
+
+**Wesker:**
+
+— A patrulha não consegue confirmar se é a mesma marca. A leitura é incompleta.
+
+**Arthur:**
+
+— Ninguém dispara contra ele. Mantenham a distância, acompanhem com o drone e avisem o centro se ele entrar numa área fechada.
+
+**Ghost:**
+
+— Vou coordenar o rastreio pelo canal. A patrulha mantém o perímetro.
+
+O grupo acompanhou a imagem do drone. O estudante desceu do telhado e cruzou um pátio lateral. No instante em que Arthur e os outros chegaram ao ponto de observação, Kai apareceu no corredor oposto.
+
+**Kai:**
+
+— Arthur!
+
+O estudante olhou na direção do grito. Por um segundo, o drone captou a parte de trás do uniforme: linhas escuras, parecidas com as que tinham sido vistas em Marcois. Depois, o rapaz desapareceu por uma passagem coberta.
+
+**Dante:**
+
+— Discrição impecável.
+
+**Ghost:**
+
+— A posição de todo mundo foi anunciada para o campus inteiro.
+
+**Kai:**
+
+— Eu só estava dando oi!
+
+**Arthur:**
+
+— Eu sei. Mas agora ele sabe que foi visto. A patrulha fica no perímetro; o drone acompanha pelo lado de fora. Ninguém entra sozinho.
+
+O sinal do estudante enfraqueceu quando ele cruzou a passagem. O drone perdeu a imagem por alguns segundos, mas uma patrulha do setor seguinte confirmou que ele havia saído perto da ala antiga.
+
+**Wesker:**
+
+— Temos uma ocorrência compatível com a marca de Marcois, mas não sabemos quem é o estudante.
+
+**Arthur:**
+
+— Registrem como suspeita de marca e possível emergência médica. Não como culpado.
+
+Antes que pudessem retomar o rastreio, o comunicador de Shockwave abriu outro canal.
+
+**Shockwave:**
+
+— Arthur, Theodore foi encontrado inconsciente perto da passagem de serviço. Os estudantes que estavam sendo encaminhados à diretoria não estão com ele.
+
+Arthur ficou imóvel.
+
+**Arthur:**
+
+— A equipe médica já está a caminho?
+
+**Shockwave:**
+
+— Ratchet e dois médicos estão indo. A patrulha isolou o corredor. Há sinais de uma luta curta, mas ainda não localizamos os estudantes.
+
+**Arthur:**
+
+— Mantenham o local protegido. Ninguém altera a cena até a equipe médica e a diretora chegarem.
+
+O grupo deixou o ponto de observação e foi até a passagem, acompanhado por soldados da Baluarte. Theodore estava de lado, respirando, mas não respondia. Um dos médicos se ajoelhou para examiná-lo enquanto Ratchet verificava se havia risco imediato.
+
+**Leon:**
+
+— O que aconteceu com ele?
+
+**Ratchet:**
+
+— Ainda não sabemos. Ele está inconsciente e exausto, mas a primeira leitura não indica uma lesão fatal. Não mexam nele até terminarmos a avaliação.
+
+Theodore abriu os olhos por um instante. Tentou se levantar, mas Ratchet apoiou a mão no ombro dele.
+
+**Theodore:**
+
+— Os alunos... eles sumiram.
+
+**Arthur:**
+
+— Não força. A gente vai encontrá-los.
+
+**Theodore:**
+
+— Eu estava levando os dois para a diretoria. Alguém veio por trás. Eu ouvi um barulho, virei e depois não lembro de mais nada.
+
+**Wesker:**
+
+— Algum deles estava com a marca?
+
+**Theodore:**
+
+— Eu não vi. Eles estavam na minha frente.
+
+**Arthur:**
+
+— Então não vamos afirmar que eram os mesmos estudantes do telhado. Temos duas ocorrências e uma testemunha ferida. Primeiro cuidamos do Theodore; depois seguimos as pistas.
+
+Um soldado da Baluarte se aproximou do grupo.
+
+**Soldado da Baluarte:**
+
+— Senhor, o setor está isolado e os registros de acesso estão sendo preservados. Os relatórios serão enviados à equipe responsável e à diretoria.
+
+**Arthur:**
+
+— Obrigado. Reforce a vigilância com os grupos de quatro Space Marines previstos para o setor, sem deslocar as equipes alfabéticas. Se houver outro sinal, chamem a equipe médica e o comando.
+
+**Soldado da Baluarte:**
+
+— Sim, senhor.
+
+Arthur olhou para a passagem escura. Um dos alunos tinha sido visto com uma marca. Dois outros haviam sumido durante o ataque a um representante do comitê. A coincidência podia ser uma pista; ainda não era uma resposta.
+
+**Doom Slayer:**
+
+— Aumentamos a cobertura dos soldados e mantemos todos os relatos. Ninguém sai caçando aluno sozinho.
+
+**Arthur:**
+
+— E ninguém é declarado culpado só porque estava perto do problema.
+
+O Slayer assentiu.
+
+Naquela noite, Theodore foi levado para avaliação. Os relatórios das patrulhas chegaram ao centro de coordenação, e as equipes da Baluarte continuaram reunidas, organizando as respostas em conjunto. Os veículos permaneceram na Infinity Dreadnought. O campus, porém, já não parecia apenas silencioso: agora cada corredor escondia uma pergunta.
+
+### Um aviso do conselho
+
+Na manhã seguinte, Glory encontrou Arthur perto da sala de aula. Ele já tinha passado pelo centro de comando e recebido a atualização médica de Theodore. O membro do comitê havia recuperado a consciência, mas ainda estava sob observação.
+
+**Arthur:**
+
+— Aconteceu alguma coisa?
+
+**Glory:**
+
+— O conselho suspendeu as excursões para quase todas as dungeons onde costumo levar a turma. As Lanças estão investigando os incidentes e, por enquanto, ninguém quer estudantes longe da Academia.
+
+O Slayer chegou pelo corredor, acompanhado por Goodsky.
+
+**Doom Slayer:**
+
+— O conselho não me informou sobre a suspensão. Vou pedir autorização para acompanhar uma aula em uma dungeon, mas não prometo que vão aceitar.
+
+**Glory:**
+
+— Obrigada. Eu também prefiro esperar a autorização antes de levar a turma.
+
+**Arthur:**
+
+— Então encerramos por hoje. Quero todo mundo nos canais certos e sem sair da área autorizada.
+
+Os estudantes começaram a deixar a sala. Tessia ficou para trás e esperou Arthur guardar os materiais.
+
+**Tessia:**
+
+— Obrigada por hoje.
+
+**Arthur:**
+
+— Você quer fazer mais um exercício leve ou prefere parar?
+
+**Tessia:**
+
+— Posso fazer mais um. Como tenho me sentido? Bem. Nenhum sinal da vontade bestial desde aquele treino com a professora Glory. Se aparecer alguma coisa, eu aviso.
+
+Arthur observou a expressão dela antes de responder.
+
+**Arthur:**
+
+— Combinado. A gente para no primeiro sinal estranho.
+
+O exercício durou poucos minutos. Tessia repetiu movimentos simples de controle de mana enquanto Arthur acompanhava de perto, sem exigir que ela forçasse o núcleo. Quando terminaram, ela pegou uma pequena bacia de água que os alunos usavam para resfriar as mãos depois do treino.
+
+**Tessia:**
+
+— Você também precisa parar de ficar com essa cara de quem está esperando uma explosão.
+
+**Arthur:**
+
+— Depois desta semana, acho que tenho motivos.
+
+Tessia molhou os dedos e sacudiu algumas gotas na direção dele.
+
+**Tessia:**
+
+— Então toma. Uma explosão de água.
+
+Arthur ergueu a mão para se proteger, mas a água acertou o ombro. Ele olhou para ela, fingindo indignação.
+
+**Arthur:**
+
+— Isso foi um ataque deliberado.
+
+**Tessia:**
+
+— Foi uma resposta proporcional.
+
+Ele pegou um pano úmido e devolveu algumas gotas. Tessia desviou, rindo. Por um breve momento, a sala voltou a ser apenas uma sala de treino, sem relatórios ou marcas escondidas.
+
+Goodsky apareceu à porta.
+
+**Goodsky:**
+
+— Vocês dois parecem estar se divertindo.
+
+**Arthur:**
+
+— Diretora Goodsky...
+
+Antes de terminar a frase, Sylvie enrijeceu no ombro dele.
+
+**Sylvie (mentalmente):**
+
+*Arthur. A mana dela mudou.*
+
+Arthur olhou para Tessia. O sorriso tinha desaparecido. Uma linha de luz atravessava por um instante a pele perto do ombro dela, no mesmo lugar onde a vontade bestial se manifestara antes. A mana que até então seguia um fluxo calmo se contraiu e voltou a se expandir, como se alguma coisa respondesse de dentro do núcleo.
+
+**Arthur:**
+
+— Tessia, para. Não tenta controlar isso sozinha.
+
+**Tessia:**
+
+— Eu não estou fazendo nada. Arthur, eu não consigo...
+
+O pulso atravessou a sala. A bacia caiu no chão, e a água se espalhou pelas pedras. Goodsky deu um passo para dentro. Arthur colocou-se ao lado de Tessia, sem segurá-la à força.
+
+**Arthur:**
+
+— Jarvis, chama a equipe médica da Baluarte agora. Avisa o Ratchet e o Shockwave. Quero todas as equipes, de ALFA a SIERRA, reunidas no ponto de coordenação com os Autobots e as unidades BT. Ninguém leva veículo para o campus; o apoio médico vem primeiro.
+
+**Jarvis:**
+
+— Ordem recebida. Equipe médica acionada. Convocação geral transmitida às equipes alfabéticas e às unidades reunidas na Infinity Dreadnought.
+
+**Goodsky:**
+
+— Arthur, o que está acontecendo com ela?
+
+Arthur manteve os olhos em Tessia. A luz havia desaparecido, mas o núcleo dela ainda pulsava fora do ritmo.
+
+**Arthur:**
+
+— Ainda não sei. E desta vez não vamos esperar para descobrir sozinhos.
+
+Sylvie aproximou a cabeça do rosto de Tessia.
+
+**Sylvie (mentalmente):**
+
+*A marca não está nela. Mas alguma coisa ouviu a mana dela responder.*
+
+Arthur olhou para a porta, onde os passos da equipe médica já se aproximavam.
+
+Então o núcleo de Tessia pulsou outra vez, forte o bastante para apagar as luzes da sala por um segundo. No comunicador, as equipes responderam ao chamado em sequência. Ninguém sabia se aquilo vinha da vontade bestial, da marca ou de algo que ainda não tinha nome — mas, desta vez, a Baluarte inteira estava alerta.
+
+<!-- fim do capítulo 29 -->
