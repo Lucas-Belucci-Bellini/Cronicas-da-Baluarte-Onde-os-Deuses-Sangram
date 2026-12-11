@@ -19549,13 +19549,13 @@ Lucas ignorou a provocação. Olhou para Arthur com um sorriso torto.
 
 **Lucas Wykes:**
 
-"Com toda certeza você ganhou daquela elfa por causa dela, não é? Quem era mesmo? Ah, sim. A princesa Tessia."
+"Foi aquela elfa que te ajudou a vencer, não foi? Como era mesmo o nome dela? Ah, sim... a princesa Tessia."
 
 O sorriso de Arthur desapareceu.
 
 **Lucas Wykes:**
 
-"E deve ter usado o mesmo truque com a princesa Kathyln. Você sempre encontra um jeito de fazer os outros resolverem seus problemas."
+"E agora anda atrás da princesa Kathyln também? Você realmente gosta de se aproximar de princesas, não é?"
 
 Marcois riu, ansioso para entrar na conversa.
 
