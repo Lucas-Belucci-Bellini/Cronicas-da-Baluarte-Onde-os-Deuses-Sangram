@@ -21111,6 +21111,10 @@ Sylvie aproximou a cabeça do rosto de Tessia.
 
 Arthur olhou para a porta, onde os passos da equipe médica já se aproximavam.
 
-Então o núcleo de Tessia pulsou outra vez, forte o bastante para apagar as luzes da sala por um segundo. No comunicador, as equipes responderam ao chamado em sequência. Ninguém sabia se aquilo vinha da vontade bestial, da marca ou de algo que ainda não tinha nome — mas, desta vez, a Baluarte inteira estava alerta.
+Então o núcleo de Tessia pulsou outra vez, forte o bastante para apagar as luzes da sala por um segundo. A equipe médica entrou logo depois, com Ratchet e Shockwave à frente. Os cientistas da Baluarte já recebiam os primeiros registros para começar a análise junto com os dois, sem tirar Tessia do acompanhamento de Goodsky e Arthur.
+
+No ponto de coordenação da Academia, as equipes de ALFA a SIERRA se reuniram com os Autobots e as unidades BT para responder ao chamado em conjunto. Nenhum grupo foi espalhado pelo campus para fazer ronda: essa tarefa continuava com os soldados da Baluarte, que enviariam qualquer observação pelos canais de comando. Os veículos e transportes permaneceram na Infinity Dreadnought.
+
+A marca de Marcois, o desaparecimento dos estudantes e a mudança no núcleo de Tessia ainda podiam ser problemas diferentes. Por enquanto, ninguém tinha prova de uma ligação entre eles. Mas agora Ratchet, Shockwave, os médicos e os cientistas investigariam a maldição em conjunto, enquanto Arthur permanecia ao lado de Tessia. A próxima decisão dependeria do que a equipe médica encontrasse.
 
 <!-- fim do capítulo 29 -->
