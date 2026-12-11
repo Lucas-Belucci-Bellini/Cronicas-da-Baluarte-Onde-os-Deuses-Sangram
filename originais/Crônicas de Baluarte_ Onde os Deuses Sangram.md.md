@@ -71469,7 +71469,7 @@ No corredor, o Slayer chamou Shockwave.
 
 "Confirmado."
 
-As equipes de ALFA a SIERRA se organizaram pelo campus junto dos Autobots e das unidades BT. Os veículos e os equipamentos maiores permaneceram na Infinity Dreadnought. Os postos foram posicionados longe das salas para não atrapalhar as aulas.
+As equipes de ALFA a SIERRA permaneceram reunidas com os Autobots e as unidades BT, atuando na coordenação da segurança. As rondas pelo campus eram feitas por soldados da Baluarte, organizados por setor e subordinados às equipes alfabéticas responsáveis. Eles comunicavam as ocorrências e entregavam seus relatórios a essas equipes; os integrantes das equipes não faziam as rondas. Os veículos e os equipamentos maiores permaneceram na Infinity Dreadnought. Os postos foram posicionados longe das salas para não atrapalhar as aulas.
 
 Arthur observou a movimentação.
 
