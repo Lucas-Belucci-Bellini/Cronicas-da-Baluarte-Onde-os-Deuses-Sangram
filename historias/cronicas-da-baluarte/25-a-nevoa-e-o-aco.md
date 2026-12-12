@@ -18,7 +18,7 @@ Sung Jin-Woo dissipou as sombras ao seu redor, espalhando seus soldados formigas
 
 O plano era complexo, pois não podiam simplesmente destruir a floresta para abrir espaço. As três equipes se revezaram cirurgicamente para descarregar o material pesado que começava a descer. Doze V-22 Ospreys camuflados baixavam caixas de suprimentos, geradores de Éter e estruturas modulares através das aberturas naturais das copas.
 
-Apesar da dificuldade do terreno, a eficiência militar e divina da Baluarte prevaleceu. Em poucas horas, uma colossal Porta de Teletransporte conectada diretamente à *Infinity Dreadnought* foi erguida e estabilizada. O arco zumbiu com energia Argent azulada. As comportas se abriram, e uma torrente de lendas silenciosas marchou para a floresta: as Equipes ALFA, BRAVO, CHARLIE, DELTA, ECHO, FOXTROTT, GOLF, HOTEL, INDIA, JULIETT, KILO, MIKE, NOVEMBER, OSCAR, PAPA, QUEBEC, ROMEO e a recém-formada SIERRA.
+Apesar da dificuldade do terreno, a eficiência militar e divina da Baluarte prevaleceu. Em poucas horas, uma colossal Porta de Teletransporte conectada diretamente à *Infinity Dreadnought* foi erguida e estabilizada. O arco zumbiu com energia Argent vermelha. As comportas se abriram, e uma torrente de lendas silenciosas marchou para a floresta: as Equipes ALFA, BRAVO, CHARLIE, DELTA, ECHO, FOXTROTT, GOLF, HOTEL, INDIA, JULIETT, KILO, MIKE, NOVEMBER, OSCAR, PAPA, QUEBEC, ROMEO e a recém-formada SIERRA.
 
 O Doom Slayer desceu pelo portal, inspecionando o posto avançado improvisado que se erguia entre as raízes gigantes. — Agora que estamos aqui, a coisa é simples — ordenou o Algoz, sua voz transmitida pelos comunicadores internos de todos os soldados. — Vamos fazer de tudo para descobrir quando eles vão chegar. Construam uma base grande o suficiente para a gente ficar um tempo considerável aqui, mas façam um portal grande também para aumentar a saída de veículos, entrada de equipamento pesado e suprimentos logísticos. Ninguém é detectado até eu mandar.
 
@@ -324,7 +324,7 @@ Arthur travou, surpreso com a franqueza e o peso da proposta. — Então, você 
 
 — Você está realmente falando sério? — perguntou Arthur, desconfiado de que houvesse alguma armadilha política ou motivo oculto naquilo.
 
-Antes que Virion pudesse confirmar, o ar atrás deles zumbiu com uma energia estática e pesada. Uma fenda dimensional se rasgou no meio do pátio, irradiando uma luz azulada de energia Argent. Botas pesadas de metal esmagaram a grama quando o Doom Slayer saiu do portal, a Super Shotgun cruzada no peito e a armadura Praetor exalando uma presença esmagadora.
+Antes que Virion pudesse confirmar, o ar atrás deles zumbiu com uma energia estática e pesada. Uma fenda dimensional se rasgou no meio do pátio, irradiando uma luz vermelha de energia Argent. Botas pesadas de metal esmagaram a grama quando o Doom Slayer saiu do portal, a Super Shotgun cruzada no peito e a armadura Praetor exalando uma presença esmagadora.
 
 — Se eu fosse você, garoto, eu aceitaria — disse o Slayer, a voz grave e distorcida pelo modulador ecoando no jardim silencioso.
 
@@ -1974,7 +1974,7 @@ Alice soltou uma risada leve, balançando a cabeça.
 
 — É que eu já iria falar exatamente a mesma coisa para chamar a...
 
-Antes que Alice pudesse terminar a frase, o espaço no centro da sala de jantar começou a distorcer de forma violenta. A luz ao redor pareceu ser sugada por uma fração de segundo e uma fenda dimensional de plasma azul e faíscas avermelhadas rasgou o tecido da realidade com um estrondo controlado.
+Antes que Alice pudesse terminar a frase, o espaço no centro da sala de jantar começou a distorcer de forma violenta. A luz ao redor pareceu ser sugada por uma fração de segundo e uma fenda dimensional de plasma vermelho e faíscas alaranjadas rasgou o tecido da realidade com um estrondo controlado.
 
 De dentro do portal, três figuras colossais e de presenças esmagadoras pisaram no assoalho da mansão Helstea, fazendo com que a pressão gravitacional do ambiente fizesse o estômago de Vincent e das crianças revirar.
 
@@ -4538,7 +4538,7 @@ Jin Mori girou o bastão que carregava, e o objeto começou a crescer — estica
 
 — *Sunpea thep Yeoui* — **CRESÇA, BASTÃO YEOUI.**
 
-O Doom Slayer ergueu a mão, e a energia Argent — verde, luminosa, com aquela qualidade que desafiava a estrutura natural da realidade — concentrou-se ao redor dele. As palavras que pronunciou na língua primordial carregavam o peso de éons de guerra:
+O Doom Slayer ergueu a mão, e a energia Argent — vermelha, luminosa, com aquela qualidade que desafiava a estrutura natural da realidade — concentrou-se ao redor dele. As palavras que pronunciou na língua primordial carregavam o peso de éons de guerra:
 
 — *ᚦᚳᛡᛤᛞᚫ ᚻᚦçᚦ ᛏᚪᛤ ᚩ ᛤᚠᛈᚦçᚩ ᚫᛤᛉᛈᚩ ᛤ ᚦᚠ ᛟᚱᛉᛤᛞᚠõᛤᚠ ᚠᛤ ᚸᚩᛞᚫᚳᚩçᚦᛉ* — **ARGENT, FAÇA QUE O ESPAÇO, O TEMPO E AS DIMENSÕES SE CONTORÇAM... LÂMINA DO EXECUTOR.**
 
@@ -30151,7 +30151,7 @@ O Slayer assentiu.
 
 *Não. Não desce.*
 
-Ele se levantou nas costas de Sylvie. Ficou de pé, com o vento batendo nele, a mais de cem metros de altura. Esticou o braço esquerdo. E, com um estalo metálico, a lâmina escondida no antebraço dele, o dispositivo que Tessia tinha visto depois do treino, saltou para fora, comprida, fina, brilhando com uma luz verde-clara. A luz do Argent. A marca do Slayer.
+Ele se levantou nas costas de Sylvie. Ficou de pé, com o vento batendo nele, a mais de cem metros de altura. Esticou o braço esquerdo. E, com um estalo metálico, a lâmina escondida no antebraço dele, o dispositivo que Tessia tinha visto depois do treino, saltou para fora, comprida, fina, brilhando com uma luz vermelha. A luz do Argent. A marca do Slayer.
 
 **Sylvie (mentalmente):**
 
@@ -32967,7 +32967,7 @@ Depois a nave inteira vibrou.
 
 Não como vibrava quando os motores ligavam. Não como vibrava quando os drop pods eram lançados. Era uma vibração mais profunda. Mais grave. Uma vibração que não vinha das paredes nem do chão, mas de alguma coisa no centro da nave, no coração dela, muito abaixo da ponte, e que subia pelas pernas de todo mundo até os dentes.
 
-As luzes da ponte se apagaram. Todas. E se acenderam de novo, não em azul, nem em branco, nem em vermelho. Em verde. Um verde intenso, vivo, quase dourado nas bordas. A cor do Argent.
+As luzes da ponte se apagaram. Todas. E se acenderam de novo, não em azul, nem em branco, nem em verde. Em vermelho. Um vermelho intenso, vivo, quase laranja nas bordas. A cor do Argent.
 
 **Jarvis:**
 
@@ -32979,7 +32979,7 @@ As placas de blindagem da frente da nave, cada uma do tamanho de um prédio, com
 
 Era uma arma.
 
-Windsom soube que era uma arma no mesmo instante em que a viu, mesmo sem nunca ter visto nada parecido. Era longa, mais longa do que a própria ponte, feita de um metal que não refletia a luz das estrelas, mas a engolia. Em volta dela, anéis concêntricos giravam, cada um num sentido, cada um coberto de símbolos que não pertenciam a nenhuma língua de Epheotus, nem de Dicathen, nem de Alacrya. Símbolos que pareciam ter sido gravados por mãos que não eram mãos. E, no centro dela, na ponta, uma luz começou a se acumular. Verde. Dourada. Branca. Uma luz que crescia, crescia, crescia.
+Windsom soube que era uma arma no mesmo instante em que a viu, mesmo sem nunca ter visto nada parecido. Era longa, mais longa do que a própria ponte, feita de um metal que não refletia a luz das estrelas, mas a engolia. Em volta dela, anéis concêntricos giravam, cada um num sentido, cada um coberto de símbolos que não pertenciam a nenhuma língua de Epheotus, nem de Dicathen, nem de Alacrya. Símbolos que pareciam ter sido gravados por mãos que não eram mãos. E, no centro dela, na ponta, uma luz começou a se acumular. Vermelha. Dourada. Branca. Uma luz que crescia, crescia, crescia.
 
 E Windsom sentiu.
 
@@ -33019,7 +33019,7 @@ A luz na ponta da arma chegou ao máximo.
 
 A arma disparou.
 
-Não houve som. Não podia haver som, porque o que saiu daquela arma não era luz, nem fogo, nem energia. Era a ausência de tudo isso. Um feixe verde e dourado, fino como um fio de cabelo no começo e largo como uma montanha no fim, que atravessou o céu na frente da Infinity e acertou...
+Não houve som. Não podia haver som, porque o que saiu daquela arma não era luz, nem fogo, nem energia. Era a ausência de tudo isso. Um feixe vermelho e dourado, fino como um fio de cabelo no começo e largo como uma montanha no fim, que atravessou o céu na frente da Infinity e acertou...
 
 Nada.
 
@@ -33027,7 +33027,7 @@ Acertou o nada. O espaço vazio. O céu.
 
 E o céu rachou.
 
-Rachou como vidro. As rachaduras se espalharam a partir do ponto de impacto, em todas as direções, brilhando em verde e dourado. E, por entre elas, Windsom viu o que nenhum mortal deveria ver. A trama do mundo. As camadas. As fronteiras que os clãs tinham erguido havia milênios. Viu tudo isso se rasgar como papel molhado. Viu a realidade sendo quebrada, não aberta, não atravessada, mas quebrada, partida, despedaçada, por uma arma feita por mãos que não eram mãos.
+Rachou como vidro. As rachaduras se espalharam a partir do ponto de impacto, em todas as direções, brilhando em vermelho e dourado. E, por entre elas, Windsom viu o que nenhum mortal deveria ver. A trama do mundo. As camadas. As fronteiras que os clãs tinham erguido havia milênios. Viu tudo isso se rasgar como papel molhado. Viu a realidade sendo quebrada, não aberta, não atravessada, mas quebrada, partida, despedaçada, por uma arma feita por mãos que não eram mãos.
 
 E, do outro lado das rachaduras, ele viu Epheotus.
 
@@ -33039,7 +33039,7 @@ Windsom deu um passo para trás. Depois outro. As costas dele bateram no corrim�
 
 Ele olhou para a arma. Para a rachadura no céu. Para Epheotus, lá do outro lado.
 
-E então olhou para o Slayer, parado no centro da ponte, com as mãos no console, banhado em luz verde, olhando para a frente com a mesma calma de sempre.
+E então olhou para o Slayer, parado no centro da ponte, com as mãos no console, banhado em luz vermelha, olhando para a frente com a mesma calma de sempre.
 
 E, pela primeira vez em mais de mil anos de existência, Windsom entendeu uma coisa.
 
@@ -33083,7 +33083,7 @@ Ele deu uma mordida na pizza.
 
 A Infinity Dreadnought atravessou a rachadura devagar.
 
-Não tinha pressa. Não precisava ter. O buraco que a arma dos Maykrs tinha aberto no céu continuava ali, as bordas ainda brilhando em verde e dourado, as rachaduras se espalhando pelo nada como teias de luz. E a nave passou por ele como um navio passa por baixo de uma ponte: com cuidado, com calma, com a proa na frente e o resto vindo atrás, quilômetro depois de quilômetro de metal escuro deslizando de um mundo para o outro.
+Não tinha pressa. Não precisava ter. O buraco que a arma dos Maykrs tinha aberto no céu continuava ali, as bordas ainda brilhando em vermelho e dourado, as rachaduras se espalhando pelo nada como teias de luz. E a nave passou por ele como um navio passa por baixo de uma ponte: com cuidado, com calma, com a proa na frente e o resto vindo atrás, quilômetro depois de quilômetro de metal escuro deslizando de um mundo para o outro.
 
 Na ponte, ninguém falava.
 
@@ -34237,7 +34237,7 @@ Ele respirou fundo.
 
 Kezess ficou em silêncio.
 
-Olhou para cima. Pelo teto de cristal, dava para ver a Infinity Dreadnought. Lá no alto. Imensa. Escura. Parada no céu de Epheotus como se o céu fosse dela. Pela janela lateral, dava para ver o lugar onde a rachadura tinha se aberto, já quase fechada, um risco fino de luz verde no azul.
+Olhou para cima. Pelo teto de cristal, dava para ver a Infinity Dreadnought. Lá no alto. Imensa. Escura. Parada no céu de Epheotus como se o céu fosse dela. Pela janela lateral, dava para ver o lugar onde a rachadura tinha se aberto, já quase fechada, um risco fino de luz vermelha no azul.
 
 Uma nave que tinha quebrado o céu dele. Que podia quebrar de novo quando quisesse.
 
