@@ -70955,7 +70955,7 @@ Do lado esquerdo dele vinha Charles Ravenpor II, o mesmo garoto que tinha sido a
 
 Do lado direito vinha alguém que Arthur não conhecia.
 
-Era alto, de ombros largos, cabelos castanhos penteados para trás com um cuidado quase ofensivo. Tinha um broche de família preso na gola, uma pedra cinzenta engastada em prata. Andava como se o corredor tivesse sido construído para ele passar. Percival Marcois Greystone, segundo filho de uma casa nobre de Etistin com afinidade de terra. Os amigos o chamavam de Percy. Os professores e os registros da academia o chamavam de Marcois.
+Era alto, de ombros largos, cabelos castanhos penteados para trás com um cuidado quase ofensivo. Tinha um broche de família preso na gola, uma pedra cinzenta engastada em prata. Andava como se o corredor tivesse sido construído para ele passar. Marcois Greystone, segundo filho de uma casa nobre de Etistin com afinidade de terra.
 
 Os três pararam a alguns passos do grupo.
 
@@ -70979,7 +70979,7 @@ Lucas ficou vermelho. Charles se adiantou, rápido demais.
 
 — A gente apenas estava te acompanhando até o dormitório.
 
-**Percy:**
+**Marcois:**
 
 — Até na Academia Xyrus pode acontecer algo perigoso!
 
@@ -71057,9 +71057,9 @@ Sylvie se levantou no ombro de Arthur, e os pelos dela se arrepiaram. Arthur col
 
 *Eu ouvi.*
 
-Percy riu. Uma risada alta, forçada, que ecoou no corredor.
+Marcois riu. Uma risada alta, forçada, que ecoou no corredor.
 
-**Percy:**
+**Marcois:**
 
 — M-mas que sorrateiro! Com o mesmo truque você deve ter "seduzido" a princesa Kathyln!
 
@@ -71071,9 +71071,9 @@ A maçã de Dante parou a meio caminho da boca.
 
 A voz do Slayer não subiu. Não precisava. Era grave, metálica, e fazia o vidro das janelas vibrar levemente. Qualquer estudante com o mínimo de instinto de sobrevivência teria pedido desculpas e ido embora.
 
-Percy não fez isso.
+Marcois não fez isso.
 
-**Percy:**
+**Marcois:**
 
 — Cala a boca! Vocês até podem ser bonitinhos, porém não passam de uns caras quaisquer!
 
@@ -71091,15 +71091,15 @@ Arthur não se mexeu de forma visível, mas sentiu o mecanismo da hidden blade s
 
 ### a mana que não deveria estar ali
 
-Charles se levantou com a mão na parede. Estava olhando para Percy, não para o grupo.
+Charles se levantou com a mão na parede. Estava olhando para Marcois, não para o grupo.
 
 **Charles Ravenpor II:**
 
 — Ei... a sua mana está fluindo.
 
-Arthur também sentiu. Começou como uma pressão leve, a sensação de quando alguém prepara um feitiço por reflexo. Mas não parou ali. A mana de Percy subia em ondas desiguais, como água forçando uma represa rachada. As pedras do piso, debaixo dos pés dele, começaram a tremer.
+Arthur também sentiu. Começou como uma pressão leve, a sensação de quando alguém prepara um feitiço por reflexo. Mas não parou ali. A mana de Marcois subia em ondas desiguais, como água forçando uma represa rachada. As pedras do piso, debaixo dos pés dele, começaram a tremer.
 
-**Percy:**
+**Marcois:**
 
 — Cale a boca! Esses desgraçados têm que saber os seus lugares aqui!
 
@@ -71113,11 +71113,11 @@ Lucas deu um passo para trás. Depois outro.
 
 — Apenas deixe ele.
 
-Não ficou claro se ele estava falando com Charles ou com Percy. Talvez nem ele soubesse.
+Não ficou claro se ele estava falando com Charles ou com Marcois. Talvez nem ele soubesse.
 
-Percy cerrou os punhos. As veias do pescoço dele estavam saltadas, e havia um brilho fraco, alaranjado, aparecendo pelo tecido do uniforme, entre as escápulas.
+Marcois cerrou os punhos. As veias do pescoço dele estavam saltadas, e havia um brilho fraco, alaranjado, aparecendo pelo tecido do uniforme, entre as escápulas.
 
-**Percy:**
+**Marcois:**
 
 — A princesa Kathyln tem que conhecer um cara melhor! Uma pessoa com uma linhagem nobre como eu!
 
@@ -71137,11 +71137,11 @@ Percy cerrou os punhos. As veias do pescoço dele estavam saltadas, e havia um b
 
 *Eu sei. Fica no meu ombro e não solta.*
 
-O brilho nas costas de Percy ficou mais forte. Ele levou as mãos às costas e gritou. Não era um grito de raiva. Era de dor.
+O brilho nas costas de Marcois ficou mais forte. Ele levou as mãos às costas e gritou. Não era um grito de raiva. Era de dor.
 
 As lanternas do corredor piscaram. As janelas tremeram nas molduras. Um vaso de flores no parapeito caiu e se espatifou no chão.
 
-Lucas olhou para Percy por meio segundo. Arthur viu o rosto dele: não era surpresa. Era medo de quem reconhece alguma coisa.
+Lucas olhou para Marcois por meio segundo. Arthur viu o rosto dele: não era surpresa. Era medo de quem reconhece alguma coisa.
 
 E então Lucas Wykes se virou e correu.
 
@@ -71165,13 +71165,13 @@ Ghost já tinha dado um passo na direção da escada. O Slayer estendeu o braço
 
 — Entendido.
 
-Pedras se soltaram do piso e giraram em volta de Percy, cada vez mais rápidas. Uma camada cinzenta subiu pelas pernas dele, pelos braços, pelo peito, cobrindo a pele como uma crosta. Não era o feitiço de armadura de terra que os alunos aprendiam no segundo ano. Era irregular, rachado, com fendas por onde a luz alaranjada vazava como sangue por uma ferida. O rosto dele ficou cinza, a pele repuxada, os lábios rachados. Os olhos perderam o foco e ficaram leitosos.
+Pedras se soltaram do piso e giraram em volta de Marcois, cada vez mais rápidas. Uma camada cinzenta subiu pelas pernas dele, pelos braços, pelo peito, cobrindo a pele como uma crosta. Não era o feitiço de armadura de terra que os alunos aprendiam no segundo ano. Era irregular, rachado, com fendas por onde a luz alaranjada vazava como sangue por uma ferida. O rosto dele ficou cinza, a pele repuxada, os lábios rachados. Os olhos perderam o foco e ficaram leitosos.
 
 Parecia um cadáver que alguém tinha tentado remendar com rocha.
 
 Ele levantou a cabeça para o grupo, e a voz que saiu da garganta dele não parecia mais a de um garoto de dezessete anos.
 
-**Percy:**
+**Marcois:**
 
 — MORRAM!
 
@@ -71181,13 +71181,13 @@ Foi rápido. Rápido demais para um estudante. O primeiro passo rachou o piso, o
 
 O Slayer não desviou.
 
-Esperou o braço descer, segurou a cabeça de Percy com uma só mão, como quem pega uma bola, e a levou até o chão.
+Esperou o braço descer, segurou a cabeça de Marcois com uma só mão, como quem pega uma bola, e a levou até o chão.
 
 **Doom Slayer:**
 
 — Dorme.
 
-O impacto fez o corredor inteiro tremer. As pedras que giravam no ar caíram de uma vez, batendo no chão como granizo. A crosta cinzenta rachou do rosto até o peito, e Percy ficou imóvel, a cara afundada num buraco no piso.
+O impacto fez o corredor inteiro tremer. As pedras que giravam no ar caíram de uma vez, batendo no chão como granizo. A crosta cinzenta rachou do rosto até o peito, e Marcois ficou imóvel, a cara afundada num buraco no piso.
 
 Por alguns segundos, só se ouviu o barulho de poeira caindo.
 
@@ -71201,7 +71201,7 @@ Dante assobiou baixo.
 
 — Ele tá vivo?
 
-O Slayer manteve a mão na cabeça do garoto mais um instante. Depois a tirou, e Arthur viu que o peito de Percy ainda subia e descia. O Slayer tinha usado força suficiente para apagar, e não um grama a mais.
+O Slayer manteve a mão na cabeça do garoto mais um instante. Depois a tirou, e Arthur viu que o peito de Marcois ainda subia e descia. O Slayer tinha usado força suficiente para apagar, e não um grama a mais.
 
 **Doom Slayer:**
 
@@ -71757,7 +71757,7 @@ Arthur hesitou só um segundo.
 
 — Marcois Greystone.
 
-Kathyln ficou em silêncio. Ela conhecia o nome. Arthur percebeu, pelo jeito como os olhos dela se desviaram, que conhecia bem até demais. Percy vivia mandando flores para ela, bilhetes, convites para jantares de família que ela nunca aceitava.
+Kathyln ficou em silêncio. Ela conhecia o nome. Arthur percebeu, pelo jeito como os olhos dela se desviaram, que conhecia bem até demais. Marcois vivia mandando flores para ela, bilhetes, convites para jantares de família que ela nunca aceitava.
 
 **Kathyln Glayder:**
 
