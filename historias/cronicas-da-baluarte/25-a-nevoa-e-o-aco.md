@@ -31924,3 +31924,1155 @@ E empurrou. De leve.
 — Vai. Eles estão esperando.
 
 <!-- fim do capítulo 35 -->
+
+## Capítulo 36 — Duas vidas, uma mãe
+
+### A clareira da Rinia
+
+Arthur atravessou o portal.
+
+Do outro lado, o ar era diferente. Na ponte da Infinity, o ar tinha cheiro de metal, ozônio e café requentado. Ali, na clareira, tinha cheiro de terra úmida, de musgo, de flores noturnas, de fumaça de lenha. E de outra coisa, mais forte do que tudo, que vinha da porta aberta da casinha de madeira e fez o estômago dele roncar tão alto que Sylvie, no ombro dele, levantou as orelhas.
+
+Ensopado. Ensopado de carne com batata, cenoura e aquelas ervas que a mãe dele colocava em tudo, desde que ele era pequeno, numa cozinha de Ashber que parecia ter ficado a uma vida inteira de distância.
+
+Ele não tinha comido nada desde a noite anterior. Tinha atravessado o espaço com uma divindade, salvado uma princesa, visto a Sylvie virar dragoa, pulado de cem metros em cima de um traidor, assistido o Slayer chutar um rei. E só agora o corpo dele lembrou que estava com fome.
+
+**Arthur:**
+
+— Que cheiro bom! Tem pra mim também?
+
+A pergunta saiu antes que ele pensasse. E foi a coisa certa a dizer, porque, na porta, Alice Leywin soltou uma risada que era metade choro, e Ellie não esperou mais nada.
+
+**Ellie:**
+
+— Irmão!!!
+
+Ela saiu correndo da porta, atravessou a clareira de pijama e pés descalços, com o arco batendo nas costas, e se jogou em cima dele com tanta força que Arthur deu dois passos para trás e quase caiu de volta no portal. Sylvie pulou do ombro dele no último segundo.
+
+Atrás de Ellie vieram Alice e Reynolds. A mãe chegou primeiro e abraçou os dois filhos ao mesmo tempo, Arthur e Ellie juntos, apertando como se tivesse medo de que eles fossem evaporar. Reynolds chegou logo depois e abraçou os três, com os braços compridos, o queixo apoiado em cima da cabeça da esposa.
+
+Por um momento, ninguém disse nada. Ficaram ali, os quatro, no meio da clareira, embolados num abraço desajeitado, com a luz amarela da porta batendo neles e a luz verde do portal brilhando atrás.
+
+Arthur fechou os olhos.
+
+Ele sentiu o cheiro do cabelo da mãe. Sentiu a barba por fazer do pai raspando na testa dele. Sentiu os braços finos da irmã apertando a cintura dele. E sentiu alguma coisa dentro do peito, que estava apertada desde a hora em que o Windsom tinha feito aquela pergunta na ponte, se soltar um pouco.
+
+Foi Ellie quem quebrou o abraço. Soltou o irmão, se abaixou e pegou Sylvie no colo, apertando a raposinha contra o peito.
+
+**Ellie:**
+
+— Sylvie! Como você está?! Você está bem? Você comeu? Eles te trataram direito naquela nave?
+
+Sylvie soltou um som curto, satisfeito, e lambeu o queixo dela.
+
+Arthur olhou para a irmã. Depois para a raposa. Depois para a irmã de novo.
+
+**Arthur:**
+
+— Por que você não perguntou como eu estou também?
+
+Ellie olhou para ele como se ele tivesse feito a pergunta mais boba do mundo.
+
+**Ellie:**
+
+— Você sempre volta vivo mesmo.
+
+**Arthur:**
+
+— ...Isso é um elogio ou uma reclamação?
+
+**Ellie:**
+
+— Os dois.
+
+Reynolds riu alto. Alice deu um tapa de leve no braço da filha, mas também estava rindo, com as lágrimas ainda escorrendo.
+
+**Alice:**
+
+— Eleanor Leywin. O seu irmão sumiu por dias, quase morreu sabe-se lá quantas vezes, e você pergunta da raposa primeiro?
+
+**Ellie:**
+
+— A raposa é mais fofa.
+
+**Sylvie (mentalmente):**
+
+*Eu gosto dela.*
+
+**Arthur (pensando):**
+
+*Claro que gosta.*
+
+E então eles sentiram.
+
+Foi como uma mudança no ar. Como quando uma tempestade está chegando e a pressão cai de repente, e os ouvidos doem, e o corpo inteiro fica pesado sem saber por quê. A risada de Reynolds parou no meio. Alice levou a mão ao peito. Ellie apertou Sylvie com mais força e deu um passo para trás, os olhos arregalados.
+
+Windsom tinha atravessado o portal.
+
+Ele estava parado logo atrás de Arthur, na beira da clareira, com as mãos cruzadas nas costas e a túnica branca e cinza balançando de leve. Não estava fazendo nada. Não estava ameaçando ninguém. Mas era um asura. Um asura de mais de mil anos, servo direto do soberano de Epheotus. E a presença dele, mesmo parado, mesmo quieto, pesava sobre a clareira como uma montanha. Para Arthur, que tinha passado os últimos dias perto dele, já era quase normal. Para três pessoas comuns, um ex-aventureiro, uma curandeira e uma menina, era como ter o céu inteiro desabando em cima da cabeça.
+
+Os joelhos de Ellie tremeram. Alice segurou a filha pelos ombros, pálida. Reynolds se colocou na frente das duas por puro instinto, mesmo sem saber de quê estava protegendo elas.
+
+Até as árvores em volta da clareira pareceram se encolher.
+
+E então o Slayer atravessou o portal.
+
+Ele parou ao lado de Windsom. Olhou para a família Leywin. Olhou para Ellie, tremendo. Olhou para Windsom.
+
+E deixou de se segurar.
+
+Não foi muito. Foi só um pouco. Uma fração do que ele carregava dentro da armadura, do que tinha feito demônios fugirem por milênios, do que tinha feito um rei de Sapin se encolher na cadeira e um filho dos Vritra parar de rugir. Mas foi o suficiente.
+
+A pressão de Windsom sumiu. Não diminuiu. Sumiu. Engolida, esmagada, empurrada para dentro do próprio asura como água sendo empurrada de volta para dentro de uma garrafa. Windsom deu meio passo para trás, sem querer. Os olhos dele se arregalaram.
+
+**Doom Slayer:**
+
+— Windsom. Se eu fosse você, me controlava. Você está assustando os três.
+
+Windsom piscou. Olhou para a família Leywin. Para Ellie, ainda agarrada em Sylvie. Para Alice, pálida. Para Reynolds, na frente das duas, com os punhos fechados.
+
+E, pela primeira vez desde que Arthur o conhecia, o asura pareceu constrangido.
+
+**Windsom:**
+
+— Perdão. Eu... não tinha percebido.
+
+Ele fechou os olhos por um segundo. Quando abriu, o ar da clareira estava leve de novo. Os pássaros noturnos, que tinham se calado, voltaram a cantar.
+
+O Slayer também recolheu o que tinha soltado. E a clareira voltou a ser só uma clareira.
+
+Ellie soltou o ar que estava segurando. Alice também. Reynolds abriu os punhos devagar.
+
+**Arthur:**
+
+— Obrigado, Slayer. Por suprimir a aura dele.
+
+O Slayer deu de ombros, como se não tivesse sido nada.
+
+Arthur se virou para a família.
+
+**Arthur:**
+
+— Pessoal, conheçam o Windsom. Ele é um amigo.
+
+Ellie olhou para Windsom com muita desconfiança.
+
+**Ellie:**
+
+— Amigo?
+
+**Arthur:**
+
+— Agora é.
+
+**Ellie:**
+
+— E antes?
+
+Arthur pensou em como responder aquilo.
+
+**Arthur:**
+
+— Antes era complicado.
+
+### O jantar
+
+Foi Rinia quem salvou o momento.
+
+A velha elfa desceu os degraus da porta, apoiada na bengala, e atravessou a clareira devagar, com os olhos cegos fixos em Windsom como se pudesse enxergá-lo melhor do que qualquer um ali. Parou na frente dele. Ele era quase duas vezes mais alto do que ela. Ela não pareceu se importar.
+
+E fez uma reverência. Pequena. Exata. Com a cabeça inclinada no ângulo certo.
+
+**Rinia:**
+
+— Bem-vindo, mestre Windsom.
+
+Windsom ergueu as sobrancelhas.
+
+**Windsom:**
+
+— A senhora me conhece.
+
+**Rinia:**
+
+— Conheço o seu cheiro. Senti ele uma vez, há muito tempo, quando era menina, numa câmara embaixo de Zestier. E vi o seu rosto em sonho algumas vezes desde então. Achei que ia demorar mais para o senhor aparecer na minha porta.
+
+Ela se endireitou.
+
+**Rinia:**
+
+— Mas eu sempre acho que as coisas vão demorar mais do que demoram. É um defeito de quem enxerga o futuro. A gente esquece que ele chega.
+
+Windsom ficou olhando para ela por um momento. Depois inclinou a cabeça também. Uma reverência de verdade.
+
+**Windsom:**
+
+— É um prazer conhecê-los.
+
+Ele olhou para Rinia. Depois para Reynolds, Alice e Ellie.
+
+**Windsom:**
+
+— Todos vocês.
+
+Alice, que ainda segurava os ombros da filha, respirou fundo. Arrumou o avental. E fez a única coisa que uma mãe sabe fazer quando a casa se enche de gente estranha e assustadora no meio da noite.
+
+**Alice:**
+
+— Por que vocês não se sentam e comem alguma coisa? Tem ensopado. Tem pão. Tem bastante.
+
+Ela olhou para o Slayer. Para a armadura. Para o tamanho.
+
+**Alice:**
+
+— ...Acho que tem bastante.
+
+**Arthur:**
+
+— Bom, deixa eu comer alguma coisa...
+
+Ele já estava andando para a porta antes de terminar a frase.
+
+A casa de Rinia era pequena por fora e parecia ainda menor por dentro, com tanta gente. Tinha uma sala só, com uma lareira acesa num canto, uma mesa de madeira grossa no centro, prateleiras cheias de potes de ervas, frascos coloridos, livros velhos e coisas que ninguém sabia para que serviam. Uma bacia de pedra com água prateada ficava num pedestal perto da janela, a mesma em que Arthur tinha se inclinado anos antes, quando era criança, para ver o rosto dos pais pela primeira vez desde que tinha se perdido deles.
+
+Na mesa, uma panela de ferro enorme fumegava. Ao lado dela, uma cesta de pão, uma tábua de queijo, um jarro de suco de alguma fruta roxa que Ellie jurava que era a melhor coisa que já tinha bebido.
+
+Arthur se sentou e comeu.
+
+Comeu como não comia havia semanas. Duas tigelas de ensopado. Três pedaços de pão. Um pedaço de queijo tão grande que Ellie reclamou. Alice ficou de pé ao lado dele o tempo todo, servindo, enchendo a tigela antes de ela esvaziar, passando a mão no cabelo dele de vez em quando como se ele ainda tivesse seis anos. Reynolds se sentou do outro lado da mesa, com uma caneca de cerveja que Rinia tinha tirado de algum lugar, e ficou olhando para o filho comer com um sorriso que não saía do rosto.
+
+Ellie se sentou ao lado de Arthur, com Sylvie no colo, dando pedacinhos de carne para a raposa por baixo da mesa e achando que ninguém estava vendo.
+
+**Alice:**
+
+— Ellie, não dá comida pra raposa na mesa.
+
+**Ellie:**
+
+— Não estou dando.
+
+**Alice:**
+
+— Eu estou vendo.
+
+**Ellie:**
+
+— Ela que está pegando. Eu só estou segurando a carne perto da boca dela.
+
+**Reynolds:**
+
+— Isso é dar comida, Ellie.
+
+**Ellie:**
+
+— É uma questão de interpretação.
+
+Arthur engasgou com o ensopado de tanto rir.
+
+E, por um tempo, foi só isso. Uma família jantando. Rindo. Brigando por besteira. Como se não houvesse guerra nenhuma, nem continente do outro lado do mar, nem divindades decidindo o destino do mundo.
+
+Do lado de fora, pela janela, Arthur via o portal verde ainda aberto na beira da clareira. E via o Slayer e Windsom, parados ao lado dele, no escuro, conversando baixo.
+
+### Quantos anos
+
+O Slayer não tinha entrado na casa. Não cabia direito, e, mesmo que coubesse, ele não teria entrado. Aquele momento não era dele.
+
+Windsom ficou do lado de fora com ele.
+
+Os dois estavam encostados numa árvore enorme, na beira da clareira, olhando para a janela iluminada da casa, onde dava para ver a família Leywin em volta da mesa. Alice servindo. Reynolds rindo. Ellie escondendo carne. Arthur comendo como se o mundo fosse acabar.
+
+Por um longo tempo, nenhum dos dois falou.
+
+Depois Windsom quebrou o silêncio. A voz dele era baixa, quase um sussurro, para não chegar até a casa.
+
+**Windsom:**
+
+— Slayer. Pergunta besta.
+
+**Doom Slayer:**
+
+— Fala.
+
+**Windsom:**
+
+— Quantos anos você tem?
+
+O Slayer virou o capacete para ele. Devagar.
+
+**Doom Slayer:**
+
+— De onde surgiu essa curiosidade?
+
+**Windsom:**
+
+— Não sei.
+
+E era verdade. Ele não sabia. Talvez fosse o jeito como o Slayer tinha esmagado a aura dele sem esforço nenhum, como quem apaga uma vela entre os dedos. Talvez fosse o que tinha visto na estrada da academia. O fogo dos Vritra atravessado como névoa. A lâmina vermelha que tinha matado um criador. Talvez fosse só o jeito como aquele homem ficava parado, quieto, olhando para a janela de uma casa onde uma família jantava, com uma paciência que Windsom só tinha visto nos asuras mais antigos de Epheotus.
+
+**Windsom:**
+
+— Em Epheotus, a idade importa muito. Os mais velhos são os mais respeitados. Os mais poderosos, quase sempre. Lorde Indrath tem mais idade do que qualquer outro ser vivo que eu conheço. E, ainda assim, quando eu olho para você...
+
+Ele não terminou a frase.
+
+O Slayer ficou em silêncio por um tempo. Olhando para a janela.
+
+**Doom Slayer:**
+
+— Acho que tenho uns bilhões de anos.
+
+Windsom virou a cabeça para ele tão rápido que quase bateu na árvore.
+
+**Windsom:**
+
+— Bilhões.
+
+**Doom Slayer:**
+
+— Uns bilhões. Perdi a conta em algum momento. O tempo passa diferente quando você está preso no Inferno, ou dormindo num sarcófago, ou lutando numa guerra que não acaba.
+
+**Windsom:**
+
+— Como...?
+
+**Doom Slayer:**
+
+— A Máquina Divina.
+
+Ele disse aquilo como quem diz o nome de uma cidade onde já morou. Sem orgulho. Sem peso. Só fato.
+
+**Doom Slayer:**
+
+— Muito tempo atrás, quando eu ainda era só um homem, uns seres que se achavam deuses me colocaram numa máquina. A Máquina Divina. Ela me deu a imortalidade. Eu não pedi. Não queria. Mas foi o que me deram. E, desde então, eu não envelheço, eu não paro e eu não morro.
+
+Windsom ficou em silêncio por muito tempo.
+
+Ele pensou em Epheotus. Nos clãs. Nos asuras que viviam milhares de anos, às vezes dezenas de milhares, e que mesmo assim um dia envelheciam, um dia enfraqueciam, um dia morriam. Pensou em Lorde Indrath, que, com toda a idade e todo o poder dele, ainda carregava aquele medo antigo no fundo dos olhos, o medo de todo ser vivo diante do fim.
+
+E pensou no que tinha ouvido na ponte da Infinity, na primeira noite, quando o Slayer tinha falado da máquina pela primeira vez. Da tecnologia que a Baluarte guardava. E tinha dito, sem levantar a voz, que nenhum asura jamais colocaria as mãos nela.
+
+Agora ele entendia.
+
+**Windsom:**
+
+— Agora eu entendo por que você disse que nenhum asura vai ter ela.
+
+O Slayer não respondeu.
+
+**Windsom:**
+
+— Poder viver eternamente é muito para qualquer ser. Se alguém como Agrona colocasse as mãos numa coisa assim...
+
+**Doom Slayer:**
+
+— Não ia ser só o Agrona.
+
+Windsom ficou quieto.
+
+Ele sabia que era verdade. Sabia que, se Lorde Indrath ouvisse falar daquela máquina, ia querer. Se os outros clãs ouvissem, iam querer. E, no fim, não importava quem conseguisse primeiro. Ia ser o fim de tudo.
+
+**Windsom:**
+
+— Eu não vou contar isso ao meu mestre.
+
+O Slayer virou o capacete para ele.
+
+**Windsom:**
+
+— Vou contar sobre a Baluarte. Sobre a nave. Sobre a batalha. Sobre o homem das sombras e sobre você. Mas não sobre isso.
+
+Ele olhou de volta para a janela.
+
+**Windsom:**
+
+— Algumas coisas é melhor que nenhum deus saiba.
+
+O Slayer ficou em silêncio por um momento. Depois assentiu. Uma vez.
+
+Era a primeira vez que ele concordava com Windsom sem nenhuma condição.
+
+### Em particular
+
+Quando a terceira tigela de ensopado ficou vazia, Arthur percebeu que estava enrolando.
+
+Ele tinha comido. Tinha rido. Tinha contado para a família, em linhas gerais, o que tinha acontecido na academia. A Baluarte descendo do céu. A batalha. Sylvie virando dragoa, o que fez Ellie gritar tão alto que Rinia derrubou um pote de ervas. Tinha falado do Windsom, de Epheotus, do convite para treinar lá. Tinha falado de tudo.
+
+De tudo, menos da única coisa que tinha vindo dizer.
+
+Ele olhou pela janela. O Slayer e Windsom ainda estavam lá fora, encostados na árvore. O Slayer não estava olhando para ele. Mas Arthur sabia que estava esperando.
+
+Ele respirou fundo.
+
+**Arthur:**
+
+— Anciã Rinia.
+
+Rinia, sentada perto da lareira com uma xícara de chá nas mãos, virou os olhos cegos para ele. E, pela expressão dela, Arthur teve certeza de que ela já sabia o que ele ia pedir. Talvez soubesse havia anos.
+
+**Arthur:**
+
+— Tudo bem se eu conversar com os meus pais em particular?
+
+**Rinia:**
+
+— A casa é sua pelo tempo que precisar, garoto.
+
+Ela se levantou, pegou a bengala e estendeu a mão para Ellie.
+
+**Rinia:**
+
+— Vem, menina. Vou te mostrar as corujas de mana que fazem ninho no telhado. Elas só aparecem à noite.
+
+**Ellie:**
+
+— Corujas de mana?! Agora?
+
+**Rinia:**
+
+— Agora. Antes que elas mudem de ideia.
+
+Ellie olhou para Arthur. Depois para os pais. Depois para Rinia. Os olhos dela se estreitaram de um jeito que deixou claro que ela sabia que estava sendo tirada da sala de propósito. Mas as corujas de mana venceram. Ela colocou Sylvie no chão e saiu atrás de Rinia, olhando para trás duas vezes antes de a porta se fechar.
+
+Sylvie não foi com ela. Ficou sentada no chão, ao lado da cadeira de Arthur, olhando para ele.
+
+**Sylvie (mentalmente):**
+
+*Eu fico. Se você quiser.*
+
+**Arthur (pensando):**
+
+*Fica.*
+
+Agora eram só os três. Arthur, Alice e Reynolds, em volta da mesa, com a lareira estalando no canto e a panela vazia entre eles.
+
+Reynolds olhou para a janela. Para o Slayer e o Windsom, lá fora.
+
+**Reynolds Leywin:**
+
+— O Slayer não deveria vir junto? Ou o Windsom?
+
+**Arthur:**
+
+— Não.
+
+A palavra saiu mais firme do que ele esperava.
+
+Alice puxou uma cadeira e se sentou na frente dele. Segurou as mãos dele por cima da mesa.
+
+**Alice Leywin:**
+
+— Arthur, querido. Você está nos preocupando.
+
+**Arthur:**
+
+— Eu sei.
+
+Ele olhou para as mãos dela, segurando as dele. Mãos de curandeira, pequenas, quentes, com os calos de anos lavando roupa, cortando legumes, segurando filhos.
+
+**Arthur:**
+
+— Eu sei que preocupei bastante vocês. Desde sempre. E sei que vou preocupar mais ainda, porque tem mais uma coisa que eu preciso fazer. Eu vou para Epheotus, e vou ficar lá um bom tempo. Mas, antes de ir, eu vou contar tudo para vocês.
+
+Ele respirou fundo.
+
+**Arthur:**
+
+— Só que, antes de começar, tem uma coisa que eu estive pensando por muito tempo em falar. Desde que eu vim para esse mundo.
+
+Alice franziu a testa.
+
+**Alice Leywin:**
+
+— O quê? "Vim para esse mundo"? Está falando de quando nasceu?
+
+**Arthur:**
+
+— Bem... algo assim. Mas não.
+
+**Alice Leywin:**
+
+— Eu não entendi.
+
+Arthur olhou para o pai. Reynolds estava quieto, com os braços cruzados em cima da mesa, olhando para o filho com uma atenção que Arthur raramente via nele. A atenção de um homem que, um dia, tinha sido aventureiro, e que sabia reconhecer quando alguém estava prestes a dizer uma coisa que ia mudar tudo.
+
+**Arthur:**
+
+— Confiem em mim. Eu me lembro melhor do que qualquer um do momento em que nasci.
+
+Alice abriu a boca. Fechou.
+
+**Arthur:**
+
+— Naquela época... alguma coisa aconteceu no meu mundo. E eu reencarnei aqui. De alguma forma, alguma coisa aconteceu, e eu vim do meu mundo para esse.
+
+Silêncio.
+
+A lareira estalou. Lá fora, uma coruja piou, e Ellie soltou um "uau" abafado.
+
+Reynolds foi o primeiro a falar.
+
+**Reynolds Leywin:**
+
+— Espera um minuto, filho. Você vai ter que voltar um pouco.
+
+**Alice Leywin:**
+
+— Art, do que você está falando? Outro mundo? Está tudo bem com você?
+
+Ela apertou as mãos dele com mais força. A voz dela começou a subir.
+
+**Alice Leywin:**
+
+— Por que você está falando essas coisas? Foi a Baluarte que te disse isso? Foi aquele asura? Ele fez alguma coisa com a sua cabeça? Porque, se ele fez, eu juro que...
+
+**Arthur:**
+
+— Não, mãe. Ninguém me disse nada. Na verdade, só o alto escalão da Baluarte sabe. E agora vocês sabem também. E tem a Tessia.
+
+**Alice Leywin:**
+
+— A Tessia sabe?
+
+**Arthur:**
+
+— Eu contei para ela há algumas semanas.
+
+Alice soltou as mãos dele. Levou as duas mãos ao rosto. Os ombros dela começaram a tremer.
+
+**Alice Leywin:**
+
+— Isso não faz sentido. Isso não faz sentido nenhum. Você é meu filho. Eu te carreguei. Eu te dei à luz. Eu estava lá. Eu me lembro de você chorando, de você mamando, de você aprendendo a andar...
+
+**Arthur:**
+
+— Eu também me lembro, mãe.
+
+**Alice Leywin:**
+
+— Então como...
+
+**Reynolds Leywin:**
+
+— Querida.
+
+Reynolds pousou a mão no ombro dela. Firme. Calmo.
+
+**Reynolds Leywin:**
+
+— Deixa o garoto falar.
+
+Alice olhou para o marido. Os olhos dela estavam vermelhos. Ela respirou fundo uma vez. Duas. E assentiu, com a mão na boca.
+
+E Arthur começou a contar.
+
+### Rei Grey
+
+Ele contou tudo.
+
+Contou sobre o mundo de onde tinha vindo. Um mundo sem mana, mas com ki, uma energia que vinha de dentro do corpo e que as pessoas aprendiam a usar desde crianças. Um mundo de cidades enormes, de máquinas, de guerras decididas não por exércitos, mas por duelos entre reis.
+
+Contou sobre o orfanato onde tinha crescido. Sobre a diretora que tinha cuidado dele, a única pessoa que tinha cuidado dele naquela vida. Sobre os anos de treino, de luta, de subir cada degrau sozinho, sem ninguém para segurar a mão dele.
+
+Contou sobre o dia em que tinha se tornado rei.
+
+Rei Grey. O homem mais forte de um mundo inteiro. O homem que todo mundo temia e ninguém amava. Que vivia num palácio enorme e vazio, cercado de guardas e de inimigos que sorriam para ele. Que tinha tudo e não tinha nada.
+
+Contou sobre a morte. Sobre a traição. Sobre o último momento, a escuridão, o silêncio.
+
+E sobre o primeiro momento depois.
+
+A luz. O frio. Uma voz de mulher chorando de alegria. Um homem rindo alto. Mãos quentes segurando ele. E um rosto, que ele viu pela primeira vez através de olhos de bebê, embaçados, sem foco, e que nunca mais tinha esquecido.
+
+**Arthur:**
+
+— Era você, mãe. A primeira coisa que eu vi nessa vida foi você.
+
+Alice estava chorando sem parar agora. Mas não tinha mais as mãos no rosto. Estava olhando para ele. Só olhando.
+
+Reynolds estava pálido. Tinha passado o relato inteiro em silêncio, de braços cruzados, com os olhos fixos no filho, e só agora pareceu juntar as peças.
+
+**Reynolds Leywin:**
+
+— Rei Grey...
+
+Ele balançou a cabeça devagar.
+
+**Reynolds Leywin:**
+
+— Então as lutas. O seu talento com magia. A forma como você segurava uma espada de madeira com três anos, como se já tivesse segurado mil espadas de verdade. O jeito como você despertou o núcleo antes de qualquer criança que eu já conheci...
+
+**Arthur:**
+
+— Sim. O sistema de ki no meu antigo mundo funcionava de um jeito parecido com certos aspectos da mana daqui. Foi por isso que eu consegui aprender tão rápido. E, quanto às lutas...
+
+Ele deu de ombros.
+
+**Arthur:**
+
+— Você já entendeu.
+
+Reynolds soltou uma risada curta, incrédula, meio sem ar.
+
+**Reynolds Leywin:**
+
+— Eu te ensinei a segurar uma espada. Eu achei que tinha te ensinado. Eu ficava tão orgulhoso quando você aprendia rápido. E você... você estava sendo educado comigo. Estava fingindo que aprendia.
+
+**Arthur:**
+
+— Não, pai. Eu aprendi. Não a segurar a espada, isso eu já sabia. Mas a segurar do jeito que você segurava. Com calma. Rindo. Sem medo de errar. Ninguém nunca tinha me ensinado a lutar sem medo.
+
+Reynolds ficou em silêncio. Os olhos dele brilharam.
+
+Alice se mexeu na cadeira. Limpou as lágrimas com as costas das mãos. E, quando olhou de novo para Arthur, havia alguma coisa completamente diferente no rosto dela. Não era mais medo. Não era mais confusão.
+
+Era cálculo.
+
+**Alice Leywin:**
+
+— Espera. Espera um pouco.
+
+Arthur ficou tenso.
+
+**Alice Leywin:**
+
+— Quantos anos você tem de verdade?
+
+**Arthur:**
+
+— Acho que uns vinte e cinco. Ou trinta. Por quê?
+
+Alice ficou olhando para ele por alguns segundos. Em silêncio. Sem piscar.
+
+Sylvie, no chão, recuou um passo.
+
+**Sylvie (mentalmente):**
+
+*Pai. Eu conheço essa cara. É a cara que você faz antes de o Slayer brigar com você.*
+
+**Alice Leywin:**
+
+— Você é tão velho e ainda não tem nem a responsabilidade de não se meter em encrenca?!
+
+**Arthur:**
+
+— Mãe, não é exatamente assim...
+
+**Alice Leywin:**
+
+— Não é assim?!
+
+Ela se levantou da cadeira.
+
+**Alice Leywin:**
+
+— Você se mete em guerras! Enfrenta monstros! Desaparece por dias! Aparece com uma nave gigantesca no céu! Volta com uma raposa que vira dragão! Traz uma divindade para jantar! E ainda quer que eu fique tranquila?!
+
+**Arthur:**
+
+— Bom, quando você coloca desse jeito...
+
+**Alice Leywin:**
+
+— Tem outro jeito de colocar?!
+
+Reynolds estava olhando para o filho com a testa franzida, contando nos dedos.
+
+**Reynolds Leywin:**
+
+— Espera. Ele tem quantos anos mesmo? Porque, se ele tem trinta, mais os anos dessa vida... ele é mais velho que eu?
+
+**Arthur:**
+
+— Tecnicamente...
+
+**Reynolds Leywin:**
+
+— Eu sou mais novo que o meu filho?
+
+E, da janela, uma vozinha.
+
+**Ellie:**
+
+— Então o meu irmão é um velhinho?!
+
+Os três se viraram ao mesmo tempo. Ellie estava pendurada na janela pelo lado de fora, com o queixo apoiado no parapeito e os olhos arregalados. Atrás dela, Rinia estava parada com a bengala na mão e uma expressão de quem tinha desistido de tentar segurar a menina havia pelo menos dez minutos.
+
+**Rinia:**
+
+— Eu tentei.
+
+**Ellie:**
+
+— As corujas eram chatas. Isso aqui é muito mais legal!
+
+**Alice Leywin:**
+
+— Eleanor Leywin! Desde quando você está aí?
+
+**Ellie:**
+
+— Desde o rei Grey.
+
+Arthur deixou a cabeça cair em cima da mesa com um baque.
+
+**Arthur:**
+
+— Eu realmente não precisava dessa conversa...
+
+**Alice Leywin:**
+
+— Precisava, sim! E, aparentemente, faz uns trinta anos que você precisa aprender a se cuidar!
+
+**Ellie:**
+
+— Velhinho! Meu irmão é um velhinho!
+
+**Arthur:**
+
+— Eu não sou velhinho!
+
+**Ellie:**
+
+— Você tem trinta anos!
+
+**Arthur:**
+
+— Isso não é velhinho!
+
+**Ellie:**
+
+— Pra mim é!
+
+**Reynolds Leywin:**
+
+— Pra mim também, e olha que eu sou o pai.
+
+Lá fora, na beira da clareira, Windsom virou a cabeça para o Slayer.
+
+**Windsom:**
+
+— Eles estão gritando.
+
+**Doom Slayer:**
+
+— Estão.
+
+**Windsom:**
+
+— Isso é bom ou ruim?
+
+O Slayer olhou para a janela, onde Ellie ainda estava pendurada e Alice gesticulava com as duas mãos.
+
+**Doom Slayer:**
+
+— Bom. É a mãe dele brigando com ele porque ama ele. Se ela estivesse quieta, aí seria ruim.
+
+### Ninguém esconde nada de uma mãe
+
+Quando os gritos acabaram, e Ellie foi convencida a descer da janela e entrar pela porta como uma pessoa normal, e Reynolds terminou de fazer as contas e chegou à conclusão de que era, de fato, mais novo que o próprio filho, e decidiu que ia fingir que não sabia disso pelo resto da vida, Alice voltou para perto de Arthur.
+
+Ele ainda estava sentado na cadeira. Ela ficou de pé na frente dele.
+
+E o abraçou.
+
+Não como tinha abraçado na clareira, apertado, com medo de que ele sumisse. Foi diferente. Mais devagar. Mais firme. Ela puxou a cabeça dele contra o peito, como fazia quando ele era pequeno e tinha pesadelos, e apoiou o queixo no topo da cabeça dele.
+
+**Alice Leywin:**
+
+— Não importa quantas vidas você teve. Nem quantos anos você tem.
+
+A voz dela estava calma agora.
+
+**Alice Leywin:**
+
+— Você continua sendo meu filho.
+
+Arthur fechou os olhos.
+
+Em toda a vida de Grey, ninguém tinha dito aquilo para ele. Ninguém tinha dito que ele era filho de alguém. Ele tinha sido órfão, aluno, lutador, rei. Nunca filho. Nunca de ninguém.
+
+E agora, numa casinha de madeira no meio da Clareira das Bestas, com cheiro de ensopado e lenha queimada, uma mulher de avental dizia aquilo como se fosse a coisa mais simples e óbvia do mundo.
+
+Ele a abraçou de volta. E não disse nada, porque não precisava.
+
+Reynolds se levantou e se juntou ao abraço. Ellie veio correndo e se enfiou no meio. Sylvie pulou para o colo de Arthur e ficou ali, espremida entre todos eles.
+
+Ficaram assim por um bom tempo.
+
+Depois Alice se afastou um pouco. Segurou o rosto de Arthur com as duas mãos e olhou nos olhos dele.
+
+**Alice Leywin:**
+
+— Espera. Se você vai sair, pelo menos toma juízo. Eu não te criei para ser menino. Eu te criei para ser homem. E, pelo que eu percebo, você aprendeu mais nessa vida do que na outra.
+
+Arthur sorriu.
+
+**Arthur:**
+
+— Aprendi, mãe. Muito mais.
+
+Reynolds balançou a cabeça, ainda meio atordoado, passando a mão no cabelo.
+
+**Reynolds Leywin:**
+
+— Não acredito.
+
+**Arthur:**
+
+— Em quê?
+
+**Reynolds Leywin:**
+
+— Em nada disso. Em tudo isso. Você é um rei de outro mundo. A sua raposa é a neta de uma divindade. O seu melhor amigo tem uma nave do tamanho de uma montanha. E a sua mãe acabou de te dar uma bronca de trinta anos de atraso como se fosse terça-feira.
+
+Ele olhou para Alice.
+
+**Reynolds Leywin:**
+
+— E você nem pareceu surpresa. Quer dizer, pareceu. Mas não tanto quanto eu.
+
+Alice deu de ombros. Ajeitou o avental. E deu um sorriso pequeno, quase misterioso.
+
+**Alice Leywin:**
+
+— Ninguém esconde nada de uma mãe.
+
+Arthur olhou para ela.
+
+**Arthur:**
+
+— Você sabia?
+
+**Alice Leywin:**
+
+— Não sabia o quê. Mas sabia que tinha alguma coisa. Desde que você abriu os olhos pela primeira vez e olhou para mim como se já me conhecesse de algum lugar. Nenhum bebê olha assim.
+
+Ela passou a mão no cabelo dele.
+
+**Alice Leywin:**
+
+— Eu só esperei você estar pronto para me contar.
+
+### Pronto
+
+Quando eles saíram da casa, a lua já estava alta no céu.
+
+O Slayer continuava encostado na árvore, na beira da clareira, no mesmo lugar onde estava desde que tinha chegado. Windsom estava ao lado dele. O portal verde ainda brilhava, aberto, pulsando devagar.
+
+O Slayer se desencostou da árvore quando viu Arthur.
+
+**Doom Slayer:**
+
+— Pronto?
+
+Arthur olhou para trás. Para a mãe, de avental, com os olhos ainda vermelhos. Para o pai, com a mão no ombro dela. Para Ellie, com o arco nas costas e Sylvie no colo, devolvendo a raposa de má vontade. Para Rinia, parada na porta, apoiada na bengala, sorrindo.
+
+**Arthur:**
+
+— Sim.
+
+Alice deu um passo à frente. Andou até o Slayer. Parou na frente dele. Era tão menor que ele que precisou inclinar a cabeça para trás para olhar para o visor do capacete.
+
+Ela não pareceu ter medo nenhum.
+
+**Alice Leywin:**
+
+— Slayer. Cuida do meu filho.
+
+O Slayer abriu a boca para responder. Windsom respondeu primeiro.
+
+**Windsom:**
+
+— Pode apostar que ele vai cuidar. Eu quase morri por tentar levar o seu filho para conversar a sós no nosso primeiro encontro.
+
+Alice olhou para Windsom. Depois para o Slayer. Depois de volta para Windsom.
+
+**Alice Leywin:**
+
+— Quase morreu?
+
+**Windsom:**
+
+— Um homem de casaco azul cortou o espaço-tempo para chegar até nós. O Slayer me fez três perguntas com a minha vida em jogo. Um homem das sombras ficou com a sombra encostada no meu pé por uma hora inteira. E eu ainda tive que sentar numa cadeira de metal muito desconfortável.
+
+Alice ficou em silêncio por um segundo. E então sorriu.
+
+**Alice Leywin:**
+
+— Então eu fico mais tranquila.
+
+O Slayer olhou para ela. Depois para Reynolds. Depois para Ellie.
+
+**Doom Slayer:**
+
+— Enquanto eu estiver lá, eu trago ele inteiro. Fiquem tranquilos.
+
+Ele levantou a mão. Ao lado do portal verde, o ar se rasgou de novo, num portal menor, dourado e negro. E, de dentro dele, saíram figuras.
+
+Primeiro, cinco. Altos, de armadura negra fosca com detalhes em ouro escuro, capas longas que se arrastavam no chão sem fazer barulho, elmos sem rosto com uma única fenda nos olhos. Os mesmos que tinham parado as Lanças de Dicathen com a simples presença na estrada da academia.
+
+Os Shadowkeepers.
+
+Depois deles, mais oito. Esses eram diferentes. As armaduras eram prateadas, brilhantes, cobertas de inscrições sagradas e selos de cera com tiras de pergaminho penduradas. Carregavam espadas largas, alabardas e bastões que zumbiam com uma energia branca e azulada, pura, que fazia o ar em volta deles parecer mais limpo. Os elmos tinham viseiras estreitas, e, por trás delas, olhos que brilhavam com uma luz que não era de mana, nem de ki, nem de nada que existisse naquele mundo.
+
+**Doom Slayer:**
+
+— Tem cinco Shadowkeepers para proteger vocês. E mais oito Grey Knights.
+
+Reynolds deu um passo para trás. Ellie arregalou os olhos. Rinia, na porta, ergueu as sobrancelhas, e pela primeira vez naquela noite pareceu genuinamente surpresa.
+
+**Ellie:**
+
+— Cavaleiros cinzentos! Que nem o irmão! Grey!
+
+**Arthur:**
+
+— Não é por causa de mim, Ellie.
+
+**Ellie:**
+
+— Pode ser um pouco por causa de você.
+
+Os treze guerreiros se espalharam pela borda da clareira, em silêncio, em volta da casa de Rinia, como estátuas que alguém tinha colocado ali de propósito. Os Shadowkeepers nas sombras das árvores. Os Grey Knights nos pontos abertos, onde a luz da lua batia.
+
+**Rinia:**
+
+— A minha barreira já protegia esse lugar, sabe.
+
+**Doom Slayer:**
+
+— Eu sei. Agora protege mais.
+
+Rinia bateu a bengala no chão. Era difícil saber se estava irritada ou satisfeita.
+
+**Rinia:**
+
+— Grosseiro.
+
+**Doom Slayer:**
+
+— Sou.
+
+Arthur se virou para a família.
+
+Abraçou a mãe primeiro. Demorado. Ela apertou ele de volta, e cochichou alguma coisa no ouvido dele que ninguém mais ouviu, e que fez ele sorrir e assentir.
+
+Depois abraçou Ellie, que se pendurou no pescoço dele e disse que, se ele não voltasse, ela ia até Epheotus buscar ele com o arco. E que, se ele voltasse velhinho de verdade, ela ia rir dele para sempre.
+
+Depois abraçou o pai. Reynolds o segurou com força e bateu duas vezes nas costas dele, do jeito que os homens da família Leywin faziam quando não sabiam o que dizer.
+
+**Reynolds Leywin:**
+
+— Volta, filho.
+
+**Arthur:**
+
+— Volto, pai.
+
+**Reynolds Leywin:**
+
+— E, quando voltar, a gente vai treinar de novo. Agora que eu sei a verdade, eu quero ver o que o rei Grey sabe fazer.
+
+**Arthur:**
+
+— Você vai se arrepender.
+
+**Reynolds Leywin:**
+
+— Provavelmente. Mas eu quero ver mesmo assim.
+
+Sylvie pulou para o ombro de Arthur. Arthur deu um passo para trás. Depois outro. Depois se virou e atravessou o portal verde, com o Slayer e Windsom atrás dele.
+
+A última coisa que ele viu, antes de a luz verde engolir tudo, foi a família dele parada na clareira, acenando. A mãe. O pai. A irmã. E, atrás deles, treze guardiões de armadura, imóveis sob a lua.
+
+### Assim
+
+Do outro lado do portal, a ponte da Infinity Dreadnought estava silenciosa.
+
+Era madrugada. A maior parte das estações estava em modo noturno, com as telas escuras e as luzes do chão num azul fraco. Só alguns operadores continuavam nos consoles. Jarvis zumbia baixo nos alto-falantes. E, pela janela principal, lá embaixo, Dicathen dormia, coberto de nuvens, com as luzes de Xyrus brilhando fracas ao longe.
+
+O portal se fechou atrás deles.
+
+Arthur ficou parado por um momento, no meio da ponte, com Sylvie no ombro. Não disse nada. Não precisava. O Slayer passou por ele e, de passagem, deu um tapinha no ombro dele. Só isso.
+
+Foi o suficiente.
+
+Windsom foi até a janela principal e ficou olhando para fora. Para o céu. Para as estrelas, que naquela altura apareciam muito mais nítidas do que lá embaixo.
+
+**Windsom:**
+
+— Agora.
+
+Ele se virou para o Slayer.
+
+**Windsom:**
+
+— Como é que a gente vai chegar em Epheotus?
+
+Ele cruzou as mãos atrás das costas, já se preparando para explicar.
+
+**Windsom:**
+
+— Epheotus não fica neste mundo. Não exatamente. Fica numa camada acima dele, separada por barreiras que os próprios clãs ergueram há milênios. Só existem duas formas de atravessar. Pelos portais antigos, como o que está embaixo do palácio de Zestier, que só aceitam asuras e quem eles levarem pela mão. Ou pela vontade direta de Lorde Indrath. Uma nave deste tamanho não passa por nenhum dos dois. Eu posso levar o Arthur e a Lady Sylvie pelo portal de Zestier, mas o resto de vocês...
+
+O Slayer não estava ouvindo.
+
+Ele tinha ido até o console central da ponte e apoiado as duas mãos nele.
+
+**Doom Slayer:**
+
+— Jarvis.
+
+**Jarvis:**
+
+— Sim, Slayer.
+
+**Doom Slayer:**
+
+— As coordenadas que o Shockwave rastreou toda vez que o Windsom dobrou o espaço para entrar e sair desta nave.
+
+Windsom se virou devagar.
+
+**Windsom:**
+
+— Vocês rastrearam o quê?
+
+**Jarvis:**
+
+— Coordenadas carregadas. Camada dimensional superior, assinatura de mana compatível com o perfil de Lorde Kezess Indrath. Distância relativa: incalculável por meios convencionais.
+
+**Doom Slayer:**
+
+— Então não vamos usar meios convencionais.
+
+Ele olhou para Windsom.
+
+**Doom Slayer:**
+
+— Você perguntou como a gente vai chegar em Epheotus.
+
+**Windsom:**
+
+— Sim...
+
+**Doom Slayer:**
+
+— Assim.
+
+E apertou um botão.
+
+Por um segundo, nada aconteceu.
+
+Depois a nave inteira vibrou.
+
+Não como vibrava quando os motores ligavam. Não como vibrava quando os drop pods eram lançados. Era uma vibração mais profunda. Mais grave. Uma vibração que não vinha das paredes nem do chão, mas de alguma coisa no centro da nave, no coração dela, muito abaixo da ponte, e que subia pelas pernas de todo mundo até os dentes.
+
+As luzes da ponte se apagaram. Todas. E se acenderam de novo, não em azul, nem em branco, nem em vermelho. Em verde. Um verde intenso, vivo, quase dourado nas bordas. A cor do Argent.
+
+**Jarvis:**
+
+— Modo de travessia ativado. Proa abrindo.
+
+Pela janela principal, Windsom viu a proa da Infinity Dreadnought se abrir.
+
+As placas de blindagem da frente da nave, cada uma do tamanho de um prédio, começaram a se separar, deslizar, se dobrar para os lados como as pétalas de uma flor de metal. E, de dentro delas, saiu alguma coisa.
+
+Era uma arma.
+
+Windsom soube que era uma arma no mesmo instante em que a viu, mesmo sem nunca ter visto nada parecido. Era longa, mais longa do que a própria ponte, feita de um metal que não refletia a luz das estrelas, mas a engolia. Em volta dela, anéis concêntricos giravam, cada um num sentido, cada um coberto de símbolos que não pertenciam a nenhuma língua de Epheotus, nem de Dicathen, nem de Alacrya. Símbolos que pareciam ter sido gravados por mãos que não eram mãos. E, no centro dela, na ponta, uma luz começou a se acumular. Verde. Dourada. Branca. Uma luz que crescia, crescia, crescia.
+
+E Windsom sentiu.
+
+Não com os olhos. Não com o núcleo. Com alguma coisa mais antiga dentro dele. Alguma coisa que todo asura tinha, lá no fundo, desde o nascimento. O sentido que os fazia perceber o tecido do mundo. As camadas. As fronteiras. A trama invisível que separava um lugar de outro, uma realidade de outra, a existência do nada.
+
+E aquela trama estava tremendo.
+
+Em volta da ponta da arma, o espaço estava se curvando. As estrelas atrás dela se esticavam, como imagens num espelho torto. A luz se dobrava. O próprio vazio parecia se encolher, como um animal acuado.
+
+**Windsom:**
+
+— O que... o que é isso?
+
+**Shockwave (pelo alto-falante, do laboratório):**
+
+— Tecnologia dos Maykrs, adaptada. Os mesmos seres que construíram a Máquina Divina. Lógico, não? Se eles conseguiam construir uma máquina capaz de criar um deus, era questão de tempo até alguém usar a mesma tecnologia para construir uma arma capaz de abrir caminho até onde os deuses moram.
+
+**Windsom:**
+
+— Uma arma. Para atravessar dimensões.
+
+**Shockwave (pelo alto-falante):**
+
+— Não. Atravessar é o que os seus portais fazem. Isso não atravessa.
+
+Uma pausa.
+
+**Shockwave (pelo alto-falante):**
+
+— Isso quebra.
+
+A luz na ponta da arma chegou ao máximo.
+
+**Jarvis:**
+
+— Disparo em três. Dois. Um.
+
+A arma disparou.
+
+Não houve som. Não podia haver som, porque o que saiu daquela arma não era luz, nem fogo, nem energia. Era a ausência de tudo isso. Um feixe verde e dourado, fino como um fio de cabelo no começo e largo como uma montanha no fim, que atravessou o céu na frente da Infinity e acertou...
+
+Nada.
+
+Acertou o nada. O espaço vazio. O céu.
+
+E o céu rachou.
+
+Rachou como vidro. As rachaduras se espalharam a partir do ponto de impacto, em todas as direções, brilhando em verde e dourado. E, por entre elas, Windsom viu o que nenhum mortal deveria ver. A trama do mundo. As camadas. As fronteiras que os clãs tinham erguido havia milênios. Viu tudo isso se rasgar como papel molhado. Viu a realidade sendo quebrada, não aberta, não atravessada, mas quebrada, partida, despedaçada, por uma arma feita por mãos que não eram mãos.
+
+E, do outro lado das rachaduras, ele viu Epheotus.
+
+As montanhas flutuantes. Os rios de luz. Os palácios de cristal sobre as nuvens. A terra onde ele tinha nascido, onde tinha vivido mais de mil anos, que ele sempre tinha acreditado ser o lugar mais seguro, mais alto, mais intocável de toda a existência.
+
+Estava ali. Do outro lado de um buraco no céu. Ao alcance da Infinity Dreadnought.
+
+Windsom deu um passo para trás. Depois outro. As costas dele bateram no corrimão da plataforma de comando, e ele se segurou nele, com as duas mãos, como Arthur tinha feito na primeira noite.
+
+Ele olhou para a arma. Para a rachadura no céu. Para Epheotus, lá do outro lado.
+
+E então olhou para o Slayer, parado no centro da ponte, com as mãos no console, banhado em luz verde, olhando para a frente com a mesma calma de sempre.
+
+E, pela primeira vez em mais de mil anos de existência, Windsom entendeu uma coisa.
+
+Ele tinha vindo a Dicathen achando que ia encontrar um grupo de mercenários poderosos. Fortes, sim. Perigosos, talvez. Mas mortais. Uma organização que os asuras poderiam observar, avaliar, talvez usar, como usavam todo o resto.
+
+Estava errado.
+
+Não era uma organização que os asuras podiam usar.
+
+Era uma organização que podia quebrar o céu dos asuras com o apertar de um botão. E que, até aquele momento, simplesmente tinha escolhido não fazer isso.
+
+**Windsom (num sussurro):**
+
+— Lorde Indrath... o que foi que nós deixamos entrar neste mundo?
+
+Atrás dele, Dante, que tinha entrado na ponte em algum momento com um pedaço de pizza na mão, parou ao lado de Arthur e olhou para o buraco no céu.
+
+**Dante:**
+
+— Ah. Eles ligaram o abridor de latas.
+
+**Arthur:**
+
+— Isso tem nome?
+
+**Dante:**
+
+— Deve ter. O Shockwave deve ter dado um nome com quinze sílabas. Eu chamo de abridor de latas.
+
+Ele deu uma mordida na pizza.
+
+**Dante:**
+
+— Bem-vindo a Epheotus, garoto.
+
+<!-- fim do capítulo 36 -->
