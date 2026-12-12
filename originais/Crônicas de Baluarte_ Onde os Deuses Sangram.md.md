@@ -67025,4851 +67025,3817 @@ E, para Arthur, isso já era um começo.
 
 ## Capítulo 27 — A festa histórica do nível Baluarte
 
-### no dia seguinte — uma decisão muito questionável
+### no dia seguinte
 
-O dia havia começado normalmente na Academia de Xyrus.
+O sol mal tinha passado das torres da Academia Xyrus quando Ghost bateu na porta do quarto de Arthur.
 
-Ou, pelo menos, tão normalmente quanto era possível quando uma organização multiversal inteira ocupava uma instalação secreta sob o alojamento dos estudantes, com guerreiros de incontáveis mundos, tecnologias que desafiavam a compreensão dos maiores pesquisadores de Dicathen e uma frota inteira estacionada a bordo da Infinity Dreadnought.
+Não foi uma batida educada. Foram três pancadas secas, no ritmo exato de quem já tinha arrombado portas demais na vida e estava se segurando para não arrombar mais uma.
 
-Arthur Leywin estava sentado na beirada da cama, terminando de ajustar as botas. Sylvie permanecia próxima à janela, observando o movimento do lado de fora.
+Arthur abriu ainda com o cabelo bagunçado, a camisa do uniforme meio abotoada e Sylvie pendurada no ombro feito um cachecol de pelo branco, na forma de raposa. Elijah estava sentado na cama do outro lado do quarto, amarrando os sapatos, com a pasta de material já arrumada no colo.
 
-A manhã estava tranquila.
-
-Tranquila demais.
-
-A porta abriu-se sem qualquer cerimônia.
+Ghost estava encostado no batente, a máscara de caveira virada para Arthur, o polegar apontando para o chão.
 
 **Ghost:**
 
-"Bora, Arthur. Vamos descer lá para baixo. Tá tendo festa, não tá sabendo, não?"
+— Bora, Arthur, vamos descer lá para baixo. Tá tendo festa, não tá sabendo não?
 
-Arthur ergueu os olhos.
+Arthur nem piscou.
 
 **Arthur:**
 
-"Já? Bora, então, Ghost."
+— Já. Bora, então, Ghost.
+
+Elijah parou com o cadarço no meio do laço.
 
 **Elijah:**
 
-"Arthur, mas a gente não tem aula?"
+— Arthur, mas a gente não tem aula?
 
-Arthur parou de amarrar a bota.
-
-Olhou para Elijah.
-
-Depois olhou para Ghost.
-
-Um sorriso apareceu lentamente no rosto dele.
+Arthur ficou parado um segundo na porta, olhando para o nada, com a cara de quem estava resolvendo uma equação muito mais importante do que qualquer prova de teoria de mana.
 
 **Arthur:**
 
-"Tive uma ideia."
-
-**Elijah:**
-
-"Quando você começa uma frase dessas, normalmente alguém acaba tendo um problema."
-
-Arthur ergueu a mão e deixou a mana circular pelos dedos. Uma pequena quantidade de energia percorreu o chão, formando uma estrutura de madeira que começou a crescer diante deles.
-
-Em poucos segundos, uma figura humana estava de pé no quarto.
-
-Era Arthur.
-
-Mesmo rosto, mesmo cabelo, mesma altura, mesma expressão e até a mesma maneira de ficar com os braços cruzados.
-
-O clone virou a cabeça.
-
-**Clone de Arthur:**
-
-"Bom dia."
-
-Elijah olhou para a cópia.
-
-Depois olhou para o original.
-
-Depois voltou a olhar para a cópia.
-
-**Elijah:**
-
-"Isso é ridículo."
-
-**Arthur:**
-
-"Obrigado."
-
-**Elijah:**
-
-"Não foi um elogio."
-
-**Arthur:**
-
-"Pronto. Quero ver o professor perceber a diferença."
-
-O clone ajeitou o uniforme e pegou os materiais que Arthur deveria levar para a aula.
-
-**Clone de Arthur:**
-
-"Vou presumir que também devo fingir interesse na explicação."
-
-**Arthur:**
-
-"Exatamente. E tenta não fazer nenhuma pergunta que eu faria."
-
-**Clone de Arthur:**
-
-"Isso elimina aproximadamente metade das perguntas."
-
-**Arthur:**
-
-"Tá vendo? Já está aprendendo."
-
-Elijah passou a mão pelo rosto.
-
-**Elijah:**
-
-"Só não deixa a Tessia saber disso."
-
-Arthur abriu um sorriso despreocupado.
-
-**Arthur:**
-
-"Fica tranquilo. Ela nem vai notar."
-
-Sylvie virou a cabeça lentamente na direção dele.
+— Tive uma ideia.
 
 **Sylvie (mentalmente):**
 
-*Você realmente acredita nisso?*
+*Toda vez que você fala isso com essa cara, alguém termina gritando.*
 
-Arthur olhou para ela.
+**Arthur (pensando):**
 
-**Arthur (mentalmente):**
-
-*Confiança é a base de qualquer plano.*
+*Dessa vez ninguém vai gritar. Confia.*
 
 **Sylvie (mentalmente):**
 
-*E a sua capacidade de criar problemas é a base de qualquer desastre.*
+*Eu confio. É por isso que eu tô com medo.*
 
-Arthur ignorou o comentário.
+Arthur estendeu a mão aberta para o meio do quarto. A mana subiu pelo braço dele, devagar, e o piso de madeira estalou. Fibras finas brotaram das tábuas como raízes procurando luz, se enroscando umas nas outras, subindo, engrossando, ganhando forma. Primeiro as pernas. Depois o tronco. Depois os ombros, o pescoço, o rosto.
 
-O clone saiu acompanhado de Elijah, seguindo na direção das salas de aula.
+Em menos de dez segundos, havia dois Arthurs no quarto.
 
-O verdadeiro Arthur esperou até os dois desaparecerem pelo corredor. Depois pegou uma jaqueta, colocou-a sobre os ombros e olhou para Ghost.
+O segundo era perfeito. A mesma altura, o mesmo cabelo castanho-avermelhado caindo na testa, o mesmo jeito preguiçoso de apoiar o peso numa perna só. Até a camisa estava abotoada errado no mesmo botão. A única diferença era que o clone estava com a postura um pouquinho reta demais, como aluno exemplar de cartaz da academia.
+
+Elijah largou o sapato.
+
+**Elijah:**
+
+— Puta que pariu.
+
+O clone virou a cabeça para ele e sorriu de um jeito educado.
+
+**Clone de Arthur:**
+
+— Bom dia, Elijah. Você esqueceu o caderno de runas embaixo da cama.
+
+Elijah olhou para baixo. O caderno estava lá.
+
+**Elijah:**
+
+— Ele é mais organizado que você.
 
 **Arthur:**
 
-"Então, soldado, onde está a festa?"
+— Detalhe técnico.
 
-Ghost apontou para o elevador.
+Ghost se inclinou para dentro do quarto, analisou o clone de cima a baixo, deu uma volta inteira ao redor dele e cutucou o ombro de madeira com o dedo.
 
 **Ghost:**
 
-"Depois de você."
+— Nada mal. Se ele não abrir a boca, passa.
 
 **Arthur:**
 
-"Agora você está falando minha língua."
+— Pronto. Quero ver o professor perceber a diferença.
 
-Sylvie saltou para o ombro dele.
+Elijah pegou o caderno, enfiou na pasta e apontou para Arthur com uma cara de profeta do apocalipse.
 
-Os dois seguiram Ghost.
+**Elijah:**
 
-Naquele momento, Arthur ainda acreditava que seria apenas uma manhã de diversão.
+— Só não deixa a Tessia saber disso.
 
-Ele estava muito enganado.
-
-### o nível A — a recepção
-
-O elevador desceu.
-
-Enquanto os números diminuíam, a música começou a ficar perceptível. Primeiro era apenas um ruído distante. Depois se transformou em uma batida grave que fazia as estruturas do elevador vibrarem discretamente.
-
-Arthur ergueu uma sobrancelha.
+Arthur deu um tapinha nas costas do clone, que respondeu com um aceno cordial.
 
 **Arthur:**
 
-"Caralho. Já começaram sem mim."
+— Fica tranquilo, ela nem vai notar.
+
+**Sylvie (mentalmente):**
+
+*Ela vai notar em cinco minutos.*
+
+**Arthur (pensando):**
+
+*Dez.*
+
+**Sylvie (mentalmente):**
+
+*Eu aposto cinco. E eu não vou junto com o clone. Se eu ficar longe de você, ela percebe na hora.*
+
+**Arthur (pensando):**
+
+*Então vem comigo. Você também merece uma folga.*
+
+Sylvie esticou o pescoço, satisfeita, e se acomodou melhor no ombro dele.
+
+O clone pegou a pasta de Arthur na escrivaninha, ajeitou a gravata que o verdadeiro Arthur nunca ajeitava e saiu pelo corredor ao lado de Elijah, conversando sobre a aula de controle de mana como se estivesse ansioso por ela. Elijah ia olhando de lado para ele, com a expressão de alguém andando ao lado de um fantasma muito simpático.
+
+O verdadeiro Arthur foi na direção contrária, com Ghost ao lado, descendo para o alojamento da Baluarte. Para o nível A. Para a sala de treinamento dele, que naquela manhã tinha deixado de ser sala de treinamento.
+
+### bom dia, bela adormecida
+
+O elevador da Baluarte desceu os primeiros andares em silêncio. No quarto subsolo, o chão começou a vibrar. No quinto, Arthur sentiu o grave da música batendo no peito. No sexto, Sylvie colou as orelhas de raposa na cabeça.
+
+**Sylvie (mentalmente):**
+
+*Isso não é festa. Isso é bombardeio.*
+
+As portas se abriram no nível A.
+
+A sala de treinamento de Arthur era um galpão de metal reforçado do tamanho de um estádio pequeno, feito para aguentar o impacto de feitiços de grau quatro e de soldados que não sabiam o significado da palavra limite. Naquela manhã, alguém tinha decidido que aquilo era desperdício de espaço.
+
+Os bonecos de treino tinham sido empurrados para um canto e vestidos com chapéus de festa. Os alvos de tiro viraram suporte para luzes de discoteca. Um palco improvisado de contêineres empilhados ocupava a parede do fundo, com caixas de som do tamanho de geladeiras e cabos atravessando o chão como serpentes. Havia mesas de sinuca, mesas de pôquer, um alvo de dardos cravado de facas de combate, um barril de cerveja do tamanho de um carro e uma máquina de fumaça que já tinha deixado o teto com cara de nuvem de tempestade.
+
+E gente. Muita gente.
+
+As equipes da Baluarte estavam ali praticamente inteiras. ALFA, BRAVO, CHARLIE e DELTA ocupavam as mesas perto do bar. ECHO, FOXTROT, GOLF e HOTEL disputavam o espaço da pista. JULIETT, KILO e LIMA tinham tomado o canto das mesas de jogos. MIKE estava organizando a comida. NOVEMBER, OSCAR, PAPA, QUEBEC, ROMEO e SIERRA se espalhavam pelo resto, alguns ainda de farda, outros já sem a parte de cima da armadura. Os Autobots estavam no fundo, em modo robô, cada um ocupando o espaço de um ônibus. Bumblebee balançava a cabeça no ritmo da batida. BT-7274 estava parado perto da parede com Jack Cooper sentado no ombro dele, os dois assistindo a tudo com a mesma calma de quem já tinha sobrevivido a coisas piores. Só os veículos tinham ficado para trás, guardados na Infinity Dreadnought, porque até a Baluarte tinha um limite e esse limite era estacionar um tanque dentro de uma festa.
+
+Dante estava jogado num sofá de couro que ninguém sabia de onde tinha saído, com as botas em cima da mesa de centro e uma garrafa na mão. Quando viu Arthur, abriu um sorriso de orelha a orelha.
+
+**Dante:**
+
+— Bom dia, Bela Adormecida.
+
+**Arthur:**
+
+— Cala a boca e me manda uma garrafa de cerveja.
+
+Dante jogou a garrafa sem nem olhar. Arthur pegou no ar, abriu com o polegar e deu o primeiro gole antes de terminar de sair do elevador.
+
+O Doom Slayer apareceu do meio da fumaça, ocupando o caminho inteiro. Estava de armadura completa, como sempre, mas alguém tinha colado um chapéu de festa pontudo e dourado no topo do capacete. Ninguém tinha tido coragem de avisar.
+
+**Doom Slayer:**
+
+— Arthur, a gente teve que trazer aquele merda do Lucas Wykes de volta, já que o irmão dele está vindo para cá.
+
+Arthur parou com a garrafa a meio caminho da boca.
+
+**Arthur:**
+
+— Sério? Tomara que ele tenha aprendido alguma coisa em Krieg, porque, se não, eu espanco ele. E foda-se se o irmão dele é um Lance.
+
+**Doom Slayer:**
+
+— Chegou ontem à noite. Está no dormitório. Quieto.
+
+**Arthur:**
+
+— Quieto como?
+
+**Doom Slayer:**
+
+— Quieto demais.
+
+Ghost virou a máscara na direção do Slayer.
 
 **Ghost:**
 
-"Você ainda nem viu nada."
+— Quer que alguém fique de olho?
 
-As portas se abriram.
+**Doom Slayer:**
 
-O nível A da Baluarte estava completamente diferente do habitual.
+— Jarvis já está. Hoje ninguém trabalha. Amanhã a gente vê.
 
-A enorme sala de treinamento havia sido reorganizada. Parte do espaço estava ocupada por mesas, sofás, equipamentos de som e estruturas de iluminação. A área de combate permanecia disponível, mas agora havia uma pista improvisada no centro, uma enorme mesa de sinuca, várias mesas de jogos e uma área destinada à comida.
-
-O lugar parecia uma mistura de festival, salão de festas e quartel-general depois de uma semana inteira sem qualquer supervisão.
-
-E, considerando quem estava presente, essa descrição era provavelmente correta.
-
-Todas as equipes da Baluarte estavam ali.
-
-ALFA, BRAVO, CHARLIE, DELTA, ECHO, FOXTROTT, GOLF, HOTEL, INDIA, JULIETT, KILO, MIKE, NOVEMBER, OSCAR, PAPA, QUEBEC, ROMEO e SIERRA.
-
-Não havia uma equipe inteira de prontidão em outro lugar enquanto o restante se divertia. Os integrantes tinham se reunido, e os membros dos Autobots e das unidades BT também estavam presentes.
-
-Optimus Prime conversava com alguns integrantes das equipes enquanto Bumblebee alternava entre suas formas, acompanhando o ritmo da música. BT-7274 estava em uma das extremidades do salão, com Jack Cooper próximo à sua plataforma, observando tudo.
-
-Os grandes veículos de transporte e os demais recursos que não precisavam estar naquele ambiente permaneciam na Infinity Dreadnought. Ninguém tinha a intenção de transformar a festa em uma operação de deslocamento de frota.
-
-Arthur parou na entrada.
+O Slayer se virou e voltou para dentro da fumaça. O chapéu dourado balançou junto.
 
 **Arthur:**
 
-"Porra..."
-
-Ghost olhou para ele.
+— Ninguém vai falar do chapéu?
 
 **Ghost:**
 
-"Gostou?"
+— Foi o Deadpool. Ele ainda está vivo. Eu não sei como.
 
-**Arthur:**
-
-"Isso aqui está muito melhor do que eu esperava."
-
-Uma voz surgiu atrás deles.
-
-**Dante:**
-
-"Bom dia, Bela Adormecida."
-
-Arthur virou a cabeça.
-
-Dante estava encostado perto da mesa de sinuca, com um sorriso provocador e uma garrafa na mão.
-
-**Arthur:**
-
-"Cala a boca e me manda uma garrafa de cerveja sem álcool."
-
-**Dante:**
-
-"Nem um bom dia para o seu anfitrião?"
-
-**Arthur:**
-
-"Bom dia. Agora manda a versão sem álcool."
-
-Dante riu e jogou uma garrafa para ele.
-
-Arthur pegou-a no ar.
-
-**Arthur:**
-
-"Finalmente alguém que entende minhas necessidades."
-
-**Doom Slayer:**
-
-"Arthur."
-
-A voz do Slayer veio de uma posição próxima à área de treinamento. Ele estava com os braços cruzados, observando a movimentação.
-
-**Arthur:**
-
-"Fala."
-
-**Doom Slayer:**
-
-"A gente teve que trazer aquele merda do Lucas Wykes de volta, já que o irmão dele está vindo para cá."
-
-Arthur tomou um gole.
-
-Fez uma expressão pensativa.
-
-**Arthur:**
-
-"Sério? Tomara que ele tenha aprendido alguma coisa em Krieg, porque, se não, eu espanco ele. E foda-se se o irmão dele é um Lance."
-
-Ghost soltou uma risada abafada.
-
-**Doom Slayer:**
-
-"Você vai ter oportunidade de descobrir."
-
-**Arthur:**
-
-"Ótimo. Estava mesmo precisando de um motivo para sair dessa festa."
-
-**Dante:**
-
-"Você acabou de chegar e já está falando em sair?"
-
-**Arthur:**
-
-"Eu falei que precisava de um motivo. Não falei que precisava ser hoje."
-
-Deadpool apareceu entre os dois.
+Deadpool surgiu do lado de Arthur como se tivesse sido invocado pelo próprio nome, com uma camisa havaiana por cima do uniforme vermelho, um colar de flores no pescoço e dois copos de cerveja em cada mão.
 
 **Deadpool:**
 
-"Esse é o nosso Arthur! Chegou, pediu cerveja sem álcool, ameaçou um Wykes e já está pronto para cometer decisões financeiras questionáveis."
-
-Arthur apontou a garrafa para ele.
+— Esse é o nosso Arthur! Aliás, você já tá em que nível com a princesa?
 
 **Arthur:**
 
-"Falando nisso, cadê o restante das bebidas?"
+— Nem vem, não vou entrar nesse assunto.
 
-Deadpool colocou a mão no peito, fingindo estar ofendido.
-
-**Deadpool:**
-
-"Você nem perguntou como eu estou."
-
-**Arthur:**
-
-"Como você está?"
-
-**Deadpool:**
-
-"Emocionado. Obrigado por perguntar. Agora, sobre a princesa..."
-
-O sorriso de Arthur desapareceu.
-
-**Arthur:**
-
-"Nem vem. Não vou entrar nesse assunto."
-
-Soap, que estava próximo de Ghost, ouviu a conversa.
+Soap MacTavish saiu de trás de Deadpool com o moicano já despenteado e uma garrafa de uísque escocês debaixo do braço, como se fosse um bebê.
 
 **Soap:**
 
-"Ah, não fode, Arthur. Fala logo. Vocês ficaram quase duas horas naquela sala de treinamento e ela saiu toda feliz."
-
-**Dante:**
-
-"Não vai falar que perdeu a virgindade ontem, né?"
-
-Arthur quase engasgou com a bebida.
-
-**Arthur:**
-
-"Porra, Dante! Ela tem o quê? Quinze anos. É lógico que não."
-
-Dante ergueu as mãos.
-
-**Dante:**
-
-"Calma, garoto. Só estou perguntando."
-
-**Arthur:**
-
-"Pergunta outra coisa."
+— Ah, não fode, Arthur. Fala logo. Vocês ficaram quase duas horas naquela sala de treinamento e ela saiu toda feliz.
 
 **Deadpool:**
 
-"Então vocês ficaram duas horas fazendo o quê? Aula de matemática?"
+— Toda feliz! Saltitando! Tinha passarinho cantando em volta dela!
+
+Dante se levantou do sofá, chegou perto e apoiou o braço no ombro de Arthur, sério de repente, com cara de padrinho.
+
+**Dante:**
+
+— Não vai falar que perdeu a virgindade ontem, né?
+
+Arthur engasgou com a cerveja.
 
 **Arthur:**
 
-"Treinando."
+— Porra, Dante, ela tem o quê? Quinze anos. É lógico que não.
+
+**Dante:**
+
+— Nosso garoto é certinho demais para fazer isso nessa idade.
+
+**Deadpool:**
+
+— Que decepção. Eu já tinha até feito a faixa de parabéns.
+
+Ele puxou do bolso um pedaço de pano enrolado. Arthur arrancou da mão dele e jogou no lixo sem abrir.
+
+**Arthur:**
+
+— Não tô a fim de avançar tão rápido no nosso relacionamento. Ela já sabe que eu sou um reincarnado e, por enquanto, isso já é demais para ela guardar como segredo e também processar.
+
+Por um segundo, o grupo ficou quieto. Soap baixou a garrafa. Ghost cruzou os braços. Até Deadpool parou de mexer as mãos.
 
 **Soap:**
 
-"Duas horas?"
-
-**Arthur:**
-
-"Sim."
-
-**Dante:**
-
-"Com a porta fechada?"
-
-**Arthur:**
-
-"Sim."
-
-**Deadpool:**
-
-"E ela saiu sorrindo?"
-
-**Arthur:**
-
-"Sim."
-
-Os três ficaram em silêncio por alguns segundos.
-
-**Deadpool:**
-
-"Interessante."
-
-**Arthur:**
-
-"Eu odeio vocês."
-
-Dante começou a rir.
-
-**Arthur:**
-
-"Não estou a fim de avançar tão rápido no nosso relacionamento. Ela já sabe que eu sou um reincarnado e, por enquanto, isso já é coisa demais para ela guardar como segredo e também processar."
-
-O tom dele ficou um pouco mais sério.
-
-**Arthur:**
-
-"Eu não vou pressionar a Tessia. Ela já está tentando entender uma coisa enorme sobre mim. Não preciso transformar isso numa segunda montanha para ela escalar."
-
-Soap assentiu.
-
-**Soap:**
-
-"Tá certo."
-
-Deadpool levantou um dedo.
-
-**Deadpool:**
-
-"Anotado. Nosso Arthur está desenvolvendo maturidade emocional."
-
-**Arthur:**
-
-"Vai tomar no cu."
-
-**Dante:**
-
-"Essa parte continua igual."
-
-Arthur terminou de abrir a garrafa.
-
-**Arthur:**
-
-"Mas, deixando isso de lado, cadê as bebidas dessa porra?"
-
-Doom Slayer virou a cabeça na direção de uma mesa.
-
-Havia várias caixas empilhadas.
-
-**Doom Slayer:**
-
-"Lá."
-
-Arthur olhou.
-
-E sorriu.
-
-**Arthur:**
-
-"Agora sim."
-
-### a música aumenta — e a situação piora
-
-Do outro lado do salão, Kojou Akatsuki estava diante de um enorme painel de som.
-
-Ele segurava um dispositivo conectado ao sistema musical da base. Na tela estavam abertas as duas playlists que Arthur havia separado como referência para a festa.
-
-Kojou olhou para a multidão.
-
-**Kojou Akatsuki:**
-
-"Tá liberada a putaria!"
-
-Algumas pessoas começaram a gritar.
-
-Kojou abriu a mistura das playlists e deixou a sequência preparada.
-
-**Kojou Akatsuki:**
-
-"Ninguém vai dormir nessa porra hoje, entendido?"
-
-A resposta veio em um coro de gritos, assobios e gargalhadas.
-
-A música começou.
-
-O volume subiu.
-
-As luzes mudaram.
-
-As paredes receberam projeções que acompanhavam o ritmo, e o salão inteiro pareceu se transformar em um festival.
-
-Arthur olhou para o painel.
-
-**Arthur:**
-
-"Se é para fazer merda, faz direito! Bota essa porra no talo, aumenta o som no máximo!"
-
-Kojou ergueu o polegar.
-
-**Arthur:**
-
-"E, Dante, me joga mais uma garrafa de cerveja sem álcool!"
-
-**Dante:**
-
-"Você acabou de pegar uma!"
-
-**Arthur:**
-
-"Essa já está quase acabando!"
-
-**Soap:**
-
-"Bora curtir, Ghost! Puxa uma garrafa de cerveja aí, pô!"
-
-Ghost olhou para Soap.
+— Isso aí é coisa séria, mano.
 
 **Ghost:**
 
-"Você sabe que isso vai terminar mal."
+— Fez certo.
 
-**Soap:**
+**Dante:**
 
-"É exatamente por isso que eu vim."
+— Olha só. O garoto cresceu.
 
-Nas mesas, os integrantes das equipes começaram a ocupar os espaços.
+**Sylvie (mentalmente):**
 
-Uma disputa de cartas se formou perto da área de descanso. Em outra mesa, alguns membros das equipes de reconhecimento discutiam quem conseguiria vencer uma competição de reflexos. Os integrantes das equipes mecanizadas acompanhavam as brincadeiras, enquanto Optimus Prime tentava manter um mínimo de organização.
+*Cresceu nada. Ontem ele passou meia hora ensaiando o que ia falar na frente do espelho.*
 
-Não conseguiu.
+**Arthur (pensando):**
 
-Bumblebee já estava dançando.
+*Sylvie.*
 
-BT observava a movimentação.
+**Sylvie (mentalmente):**
 
-**BT-7274:**
+*E errou o nome dela duas vezes.*
 
-"Jack Cooper. A atividade social atual parece apresentar uma probabilidade elevada de decisões irracionais."
+Arthur virou o resto da garrafa num gole só, bateu o vidro vazio na mesa e abriu os braços para o salão.
 
-**Jack Cooper:**
+**Arthur:**
 
-"Você está começando a entender como funciona uma festa."
+— Mas, deixando isso de lado, cadê as bebidas dessa porra?
 
-**BT-7274:**
+O salão inteiro respondeu com um urro.
 
-"Compreendido. Devo participar de uma decisão irracional?"
+E foi ali, oficialmente, que a putaria começou a sair do controle.
 
-Jack olhou para a mesa de jogos.
+### enquanto isso, no andar de cima
 
-**Jack Cooper:**
+A sala de aula da professora Glory ficava no terceiro andar do prédio de combate, com janelas altas que davam para os jardins flutuantes de Xyrus. A luz da manhã entrava em faixas douradas sobre as carteiras, e a professora andava entre elas com as mãos atrás das costas, explicando a diferença entre reforço de mana em ataque e reforço de mana em defesa.
 
-"Começa tentando ganhar no jogo de cartas."
+O clone de Arthur estava sentado na terceira fileira, ao lado de Elijah, com o caderno aberto, a pena na mão e a postura de quem nunca tinha matado uma aula na vida.
 
-BT inclinou a cabeça.
+Ele anotava tudo. Absolutamente tudo. Inclusive a parte em que Glory tossiu.
 
-**BT-7274:**
-
-"Analisando as regras."
-
-Alguns segundos depois, BT estava segurando as cartas com uma precisão mecânica absurda.
-
-Ninguém conseguiu vencer.
-
-### a investigação no andar de cima
-
-Enquanto o nível A se transformava em uma zona de completa desordem, a situação no andar superior era bem diferente.
-
-Tessia estava sentada perto da janela, acompanhando parte da aula, mas sua atenção havia começado a se desviar.
-
-Ela olhou para Arthur.
-
-Ou, pelo menos, para aquilo que acreditava ser Arthur.
-
-O clone estava sentado em seu lugar, acompanhando a aula com uma expressão mais séria do que a habitual.
-
-Tessia franziu a testa.
-
-Alguma coisa não parecia certa.
-
-Ela se aproximou um pouco.
-
-**Tessia:**
-
-"Arthur?"
-
-O clone virou a cabeça.
-
-**Clone de Arthur:**
-
-"Sim?"
-
-**Tessia:**
-
-"Você está bem?"
-
-**Clone de Arthur:**
-
-"Estou. Por quê?"
-
-**Tessia:**
-
-"Não sei. Você parece diferente."
-
-**Clone de Arthur:**
-
-"Estou prestando atenção na aula."
-
-Tessia piscou.
-
-**Tessia:**
-
-"Isso é o que está me preocupando."
-
-O clone ficou em silêncio por um instante.
-
-**Clone de Arthur:**
-
-"Você tem alguma reclamação sobre minha conduta acadêmica?"
-
-Tessia cruzou os braços.
-
-**Tessia:**
-
-"Você está sendo educado demais."
-
-O clone olhou para o professor.
-
-**Clone de Arthur:**
-
-"Estou tentando melhorar."
-
-Tessia não pareceu convencida.
-
-A professora Glory também havia percebido algo.
-
-Ela observou Arthur por alguns segundos.
+Tessia estava duas carteiras atrás. Fazia uns cinco minutos que tinha parado de prestar atenção na aula e começado a prestar atenção na nuca dele.
 
 **Professora Glory:**
 
-"Tessia, o Arthur está estranho, não está?"
+— Leywin. Qual a principal desvantagem de concentrar reforço só nos membros?
 
-Tessia olhou para a professora.
+O clone se levantou. Se levantou. Arthur nunca se levantava para responder nada.
 
-**Tessia:**
+**Clone de Arthur:**
 
-"Agora que você falou, estou sentindo que ele está um pouco mais fraco. E a Sylvie não está com ele também. Espera... será que ele está matando aula?"
+— O núcleo do tronco fica exposto, professora. Um golpe de impacto bem colocado no esterno interrompe a circulação e o reforço dos membros cai em seguida. Por isso o ideal é manter uma camada fina de base no corpo inteiro e concentrar só no momento do contato.
 
-**Professora Glory:**
+Silêncio.
 
-"Como ele iria matar aula se está aqui?"
+Era a resposta certa. Era uma resposta perfeita. Era exatamente a resposta que Arthur daria, se Arthur respondesse as coisas sem fazer uma piada no meio, sem bocejar antes e sem perguntar se podia demonstrar em alguém.
 
-**Tessia:**
-
-"A Baluarte é quase uma biblioteca infinita de técnicas de outros mundos e do nosso também."
-
-Glory ergueu uma sobrancelha.
+Glory ficou olhando para ele por um tempo um pouco longo demais.
 
 **Professora Glory:**
 
-"Você acha que ele iria fugir de uma aula assim?"
+— ...Correto. Pode sentar.
 
-Tessia olhou para o clone mais uma vez.
+**Clone de Arthur:**
 
-**Tessia:**
+— Obrigado, professora.
 
-"Bom... você quer ir lá conferir?"
+Ele se sentou e voltou a escrever.
+
+Elijah afundou na cadeira até quase sumir debaixo da carteira.
+
+Quando o sinal da troca de período tocou, Glory esperou os alunos começarem a se levantar e foi direto até a carteira de Tessia, abaixando a voz.
 
 **Professora Glory:**
 
-"Estou começando a achar que você está procurando um motivo para não prestar atenção na aula."
+— Tessia, o Arthur está estranho, não está?
+
+Tessia não tirou os olhos do clone, que agora organizava as penas por tamanho.
 
 **Tessia:**
 
-"Talvez."
+— Agora que você falou, tô sentindo que ele está um pouco mais fraco e a Sylvie não está com ele também. Espera... será que ele tá matando aula?
 
-Nesse momento, Claire Bladeheart se aproximou.
+**Professora Glory:**
+
+— Como ele iria matar aula se está aqui?
+
+Tessia apertou os olhos. A elfa sentia mana do jeito que outras pessoas sentiam cheiro, e aquele cheiro estava errado. A presença do Arthur de verdade era densa, pesada, girava ao redor dele como um redemoinho que puxava tudo. Aquela coisa sentada na terceira fileira tinha uma assinatura de mana bonita, organizada e... rasa. Como um desenho de um rio, em vez do rio.
+
+**Tessia:**
+
+— A Baluarte é quase uma biblioteca infinita de técnicas de outros mundos e do nosso também.
+
+**Professora Glory:**
+
+— Você acha que ele iria fugir de uma aula assim?
+
+Tessia olhou para a professora. A professora olhou para Tessia. As duas pensaram no mesmo garoto que já tinha dormido de olho aberto numa palestra do diretor, que tinha transformado a aula de etiqueta num debate sobre a melhor forma de derrubar um portão e que tinha respondido "depende de quantos explosivos eu tenho" numa prova escrita.
+
+**Tessia:**
+
+— Bom... você quer ir lá conferir?
+
+Glory pegou o casaco do encosto da cadeira.
+
+Claire Bladeheart estava passando pelo corredor entre as carteiras com a espada embainhada no quadril e parou ao ver as duas se levantando com cara de missão.
 
 **Claire Bladeheart:**
 
-"Aonde vocês duas estão indo?"
+— Aonde vocês duas estão indo?
 
 **Tessia:**
 
-"Vou procurar o Arthur. Acho que ele está fugindo da aula."
+— Atrás do Arthur, que provavelmente tá fugindo da aula.
 
-Claire olhou na direção do clone.
-
-**Claire Bladeheart:**
-
-"Mas ele está ali."
-
-**Tessia:**
-
-"Eu sei. É justamente isso que está estranho."
-
-Claire observou o rapaz.
+Claire olhou por cima do ombro. O clone de Arthur estava ajudando uma colega a recolher papéis que tinham caído no chão. Pedindo licença. Sorrindo.
 
 **Claire Bladeheart:**
 
-"Também vou. Ele é meio estranho quando se fala em técnicas. Talvez esteja fazendo alguma coisa."
+— Mas ele está ali...
 
-Curtis Glayder, que havia escutado a conversa, se aproximou.
+Ela ficou mais um segundo olhando. O clone devolveu os papéis, fez uma pequena reverência e disse "tenha um bom dia".
+
+**Claire Bladeheart:**
+
+— Também vou. Ele é meio estranho quando se fala em técnicas.
+
+Curtis Glayder, que estava encostado na parede do fundo esperando a próxima aula com a cara de quem preferia estar em qualquer outro lugar, desencostou na hora.
 
 **Curtis Glayder:**
 
-"Ah, também vou junto. Ficar aqui esperando não faz meu tipo."
-
-A professora Glory suspirou.
+— Ah, também vou junto. Ficar aqui esperando não faz meu tipo.
 
 **Professora Glory:**
 
-"Vocês estão me arrastando para uma investigação durante o horário de aula."
-
-**Tessia:**
-
-"A senhora não quer descobrir?"
-
-Glory ficou em silêncio.
-
-Depois sorriu.
-
-**Professora Glory:**
-
-"Quero."
-
-### o elevador e o som do desastre
-
-Enquanto os quatro seguiam na direção do alojamento da Baluarte, o caos lá embaixo já estava em outro nível.
-
-O som havia aumentado tanto que Elijah, ao retornar para buscar um material que havia esquecido, conseguiu escutá-lo antes mesmo de entrar no corredor.
-
-Ele parou.
-
-Olhou para o elevador.
-
-Olhou para a escada.
-
-**Elijah:**
-
-"Não..."
-
-A porta abriu.
-
-Tessia apareceu acompanhada de Claire, Curtis e Glory.
-
-**Tessia:**
-
-"Oi, Elijah. Você viu o Arthur?"
-
-Elijah ficou imóvel por um breve instante.
-
-**Elijah:**
-
-"Não. Eu acabei de chegar para buscar um material que tinha esquecido."
-
-**Tessia:**
-
-"Você sabe onde ele está?"
-
-**Elijah:**
-
-"Não. Mas tenho uma ideia de onde ele pode estar."
-
-**Claire Bladeheart:**
-
-"Isso não é exatamente uma resposta."
-
-**Elijah:**
-
-"É a melhor que tenho."
-
-Tessia olhou na direção do elevador.
-
-**Tessia:**
-
-"Então vamos descobrir."
-
-Todos seguiram para as portas.
-
-Quando o elevador começou a descer, a música ficou cada vez mais alta.
-
-Primeiro, Curtis tentou identificar o ritmo.
-
-Depois desistiu.
+— Glayder, você tem aula de história agora.
 
 **Curtis Glayder:**
 
-"Mas que música é essa?"
+— E a senhora tem aula do segundo ano. A gente se protege.
+
+Glory abriu a boca para responder e fechou de novo. Não tinha argumento.
+
+Os quatro saíram da sala em direção ao alojamento da Baluarte.
+
+Lá embaixo, enquanto eles atravessavam o pátio, o caos já estava em outro nível.
+
+### a festa começa a sair do controle
+
+Kojou Akatsuki subiu no palco de contêineres com um headset de DJ pendurado no pescoço, os olhos vermelhos de vampiro brilhando debaixo das luzes estroboscópicas e um sorriso que mostrava as presas inteiras.
+
+Ele bateu no microfone duas vezes. O estalo atravessou o galpão como um tiro de canhão.
+
+**Kojou Akatsuki:**
+
+— Tá liberada a putaria!
+
+E apertou o play.
+
+O que saiu das caixas de som não foi uma música. Foi uma agressão. Uma mistura de funk proibidão, metal industrial, eletrônica pesada, trilha sonora de anime e alguma coisa que parecia um coral gregoriano gritando por cima de um grave tão forte que fez as garrafas na mesa de Gilgamesh pularem um centímetro. Asagi Aiba, sentada no canto do palco com o notebook no colo, ia trocando as faixas de uma playlist para a outra com a precisão de uma hacker invadindo um banco. Cada transição era pior do que a anterior. Ninguém reclamou.
+
+**Kojou Akatsuki:**
+
+— Ninguém vai dormir nessa porra hoje, entendido?
+
+Arthur subiu em cima de uma mesa de sinuca, com a segunda garrafa na mão e Sylvie agarrada no ombro.
+
+**Arthur:**
+
+— Se é para fazer merda, faz direito! Bota essa porra no talo, aumenta o som no máximo e, Dante, me joga mais uma garrafa de cerveja!
+
+**Dante:**
+
+— Você ainda não acabou essa!
+
+Arthur virou a garrafa inteira de uma vez e mostrou o fundo vazio.
+
+**Arthur:**
+
+— Acabei!
+
+Dante jogou outra. Arthur pegou. O galpão aplaudiu como se fosse um gol.
+
+Soap passou correndo pela pista e puxou Ghost pelo colete.
+
+**Soap:**
+
+— Bora curtir, Ghost! Puxa uma garrafa de cerveja aí, pô!
+
+Ghost ficou parado. Olhou para a garrafa que Soap estendia. Olhou para a pista. Olhou para Soap de novo.
+
+E levantou a máscara de caveira só até o nariz, o suficiente para virar a garrafa inteira de uma vez, num movimento tão rápido que ninguém conseguiu ver o rosto dele. Depois baixou a máscara e devolveu o vidro vazio.
+
+**Soap:**
+
+— ISSO, PORRA!
+
+Nem dá para descrever direito a merda que estava acontecendo naquele momento. Mas dá para tentar.
+
+Na pista, os irmãos Kaidonovsky tinham levantado Thomas Andre, o homem mais forte da SIERRA, e estavam jogando ele para o alto como se fosse um boneco, enquanto o resto da guilda gritava a contagem. Na mesa do bar, Leon S. Kennedy explicava para três integrantes da DELTA como fazer um drinque com licor de ervas, vodca e alguma coisa azul que Ratchet tinha identificado como "provavelmente não radioativa". Wesker estava sentado sozinho numa poltrona no canto, de óculos escuros dentro de um galpão escuro, bebendo vinho tinto numa taça de cristal e julgando todo mundo em silêncio. Vergil estava de pé ao lado dele, de braços cruzados, julgando o Wesker.
+
+Os Autobots tinham montado uma pista de dança própria no fundo, onde Bumblebee fazia passos de robô que eram, tecnicamente, passos de robô de verdade. Jazz, que tinha conseguido convencer Ironhide a dançar, estava dando uma aula. Ironhide estava odiando cada segundo e não parava.
+
+Sung Jin-Woo estava sentado num banquinho perto da parede, bebendo um copo de soju, tranquilo, enquanto três soldados das sombras do tamanho de um homem carregavam bandejas de petiscos pelo salão como garçons de restaurante caro.
+
+E, no meio de tudo, Arthur Leywin estava em cima de uma mesa de sinuca, regendo o salão com uma garrafa na mão como se fosse um maestro, enquanto Sylvie, no ombro dele, mordia a ponta de um espetinho de carne que alguém tinha deixado ao alcance.
+
+**Sylvie (mentalmente):**
+
+*Eu retiro o que eu disse. Isso é melhor que a aula de etiqueta.*
+
+**Arthur (pensando):**
+
+*Eu te falei.*
+
+**Sylvie (mentalmente):**
+
+*Não fala de boca cheia. Mesmo de cabeça.*
+
+### a investigação de Tessia
+
+Elijah tinha voltado ao alojamento para buscar o livro de runas avançadas que tinha esquecido em cima da escrivaninha. Na pressa de sair com um Arthur de madeira do lado, tinha pegado o caderno e deixado o livro. Estava saindo do quarto, com o livro debaixo do braço, quando deu de cara com quatro pessoas paradas no corredor.
+
+Tessia na frente. A professora Glory logo atrás. Claire Bladeheart com a mão no punho da espada, por hábito. Curtis Glayder com cara de quem estava se divertindo mais do que deveria.
+
+Elijah gelou.
+
+**Tessia:**
+
+— Oi, Elijah. Você viu o Arthur?
+
+**Elijah:**
+
+— Não, acabei de chegar para buscar um material que tinha esquecido.
+
+Ele levantou o livro como prova. Era uma prova verdadeira. Ele se agarrou nela como num bote salva-vidas.
+
+**Tessia:**
+
+— Você sabe onde ele está?
+
+Elijah olhou para Tessia. Tessia estava sorrindo. Era o sorriso mais perigoso que ele já tinha visto num rosto élfico, e ele tinha visto Feyrith perder uma discussão.
+
+Pensou no Arthur. Pensou na amizade dos dois. Pensou em todas as vezes em que Arthur tinha salvado a vida dele.
+
+Depois pensou na Tessia sorrindo daquele jeito.
+
+**Elijah:**
+
+— Não. Mas eu tenho uma ideia de onde ele pode estar.
+
+**Sylvie, lá embaixo, mastigando um espetinho (mentalmente, para Arthur):**
+
+*Acabei de sentir uma traição no ar.*
+
+Elijah guiou os quatro pelo corredor até o fim da ala da Baluarte, onde a parede de pedra da academia virava metal escovado e uma porta de elevador blindada esperava com um painel de leitura biométrica. A porta reconheceu Tessia na hora; ela tinha acesso desde a noite em que Arthur a levara para conhecer o nível. As luzes do painel ficaram verdes.
+
+E, assim que as luzes acenderam, eles começaram a escutar.
+
+Era baixo no começo. Um tum, tum, tum ritmado vindo de dentro do poço do elevador, como se o coração da montanha tivesse acelerado. Depois veio um grave mais forte, que fez as unhas de Claire vibrarem contra o punho da espada. Depois uma guitarra. Depois alguém gritando "ISSO, PORRA!".
+
+**Tessia:**
+
+— Que porra tá acontecendo lá embaixo?
+
+Glory virou a cabeça para ela devagar.
 
 **Professora Glory:**
 
-"Não faço ideia, mas, pelo nível do barulho, parece que está acontecendo uma festa."
+— Senhorita Eralith. Linguajar.
 
 **Tessia:**
 
-"Não sei se é festa ou o que caramba está acontecendo, mas, se o Arthur estiver no meio disso, eu vou matar ele."
-
-Claire olhou para o chão.
-
-**Claire Bladeheart:**
-
-"Tô sentindo cheiro de álcool."
-
-Tessia fechou os olhos.
-
-**Tessia:**
-
-"Tomara que ele não esteja no meio disso."
-
-Elijah não respondeu.
-
-O elevador continuou descendo.
-
-A música aumentou mais uma vez.
-
-E então as portas se abriram.
-
-### a porta se abre — bem-vindos ao inferno
-
-O primeiro impacto foi sonoro.
-
-A música atingiu os quatro como se alguém tivesse aberto a porta de um festival inteiro dentro de uma sala.
-
-O segundo impacto foi visual.
-
-Luzes atravessavam o salão. Havia pessoas dançando, mesas ocupadas, jogos acontecendo simultaneamente e uma quantidade absurda de comida espalhada pelo espaço.
-
-O terceiro impacto foi perceber que ninguém parecia preocupado com a própria dignidade.
-
-Perto da mesa de sinuca, Arthur estava discutindo com Dante.
-
-**Arthur:**
-
-"Dante, seu filho da puta, joga direito sinuca!"
-
-**Dante:**
-
-"Tu que é ruim e fica reclamando!"
-
-**Arthur:**
-
-"Deadpool, traz mais uma dose de refrigerante aqui, porque eu preciso vencer esse corno!"
-
-Deadpool ergueu uma garrafa.
-
-**Deadpool:**
-
-"MANDANDO UMA FRESQUINHA!"
-
-Arthur apontou para Dante.
-
-**Arthur:**
-
-"QUEIMA, SUA PUTA!"
-
-Deadpool começou a rir.
-
-**Deadpool:**
-
-"Jogou Battlefield 4, né, seu puto?"
-
-**Arthur:**
-
-"É lógico! Vamos apostar 15k que eu ganho de tu, Dante!"
-
-Dante colocou algumas fichas sobre a mesa.
-
-**Dante:**
-
-"Sério? Só isso? Então aqui vão 25k na mesa!"
-
-Os quatro que haviam saído do elevador permaneceram parados.
-
-Tessia olhou para Claire.
-
-Claire olhou para Curtis.
-
-Curtis olhou para Glory.
-
-A professora olhou novamente para Arthur.
-
-**Tessia:**
-
-"Meu Deus do céu... o que está acontecendo aqui?"
-
-**Claire Bladeheart:**
-
-"Tá explicado por que o Arthur faltou."
+— Desculpa, professora. Que caralho tá acontecendo lá embaixo?
 
 **Professora Glory:**
 
-"Será que é tranquilo a gente ficar só olhando?"
+— Melhorou muito.
 
-**Tessia:**
+**Elijah:**
 
-"Ah, mas eu não vou ficar olhando, não!"
+— Eu não sei, mas só descendo para descobrir.
 
-Ela começou a caminhar na direção dele.
+Tessia apertou o botão do elevador com mais força do que o botão merecia.
 
-Arthur, concentrado na mesa de sinuca, inclinou-se para observar uma jogada.
+A porta abriu. Os cinco entraram. A porta fechou.
 
-Dante tentou posicionar uma bola.
+E o elevador começou a descer.
 
-Arthur percebeu.
+### o elevador
 
-**Arthur:**
+Cada andar que passava, o volume aumentava.
 
-"Olha a mensagem!"
+No primeiro subsolo, era só um eco abafado. No segundo, já dava para distinguir a batida. No terceiro, as paredes do elevador começaram a vibrar. No quarto, uma garrafa de cerveja vazia que alguém tinha esquecido no canto da cabine começou a andar sozinha pelo chão no ritmo do grave.
 
-Ele se levantou e deu uma voadora no ar, fazendo uma movimentação exagerada na direção de Dante, que recuou por puro reflexo.
+Curtis ficou olhando para a garrafa andando.
 
-**Dante:**
+**Curtis Glayder:**
 
-"EU NEM TINHA TRAPACEADO!"
-
-**Arthur:**
-
-"Nem fode! Eu vi você tentando jogar a bola no buraco!"
-
-**Dante:**
-
-"Isso se chama estratégia!"
-
-**Arthur:**
-
-"Isso se chama roubo!"
-
-Deadpool se aproximou da mesa.
-
-**Deadpool:**
-
-"Senhoras e senhores, estamos presenciando uma disputa jurídica de alto nível. De um lado, o acusado Dante, conhecido por manipulação de resultados. Do outro, Arthur, conhecido por resolver problemas com chutes no ar."
-
-Tessia finalmente chegou perto.
-
-**Tessia:**
-
-"Arthur, você está bem?"
-
-Arthur virou a cabeça.
-
-Por um segundo, pareceu tentar entender por que ela estava ali.
-
-Depois abriu um sorriso.
-
-**Arthur:**
-
-"Tô bem sim, amor."
-
-Antes que Tessia pudesse responder, ele se aproximou e a beijou na boca.
-
-Foi um gesto impulsivo, sem qualquer preparação.
-
-Tessia ficou surpresa.
-
-Ela recuou um pouco, levando os dedos aos próprios lábios.
-
-Arthur piscou algumas vezes, como se a própria ação tivesse levado alguns segundos para chegar à consciência dele.
-
-**Arthur:**
-
-"Bora ganhar essa porra agora, é questão de honra!"
-
-Tessia continuou olhando para ele, ainda surpresa.
-
-Claire aproximou-se discretamente.
-
-**Claire Bladeheart:**
-
-"Arthur..."
-
-A professora Glory cruzou os braços.
+— Mas que música é essa?
 
 **Professora Glory:**
 
-"Tô começando a achar que o Arthur está fora de si."
+— Não faço ideia, mas, pelo nível do barulho, parece que está acontecendo uma festa.
 
-Dante observou a cena.
+**Claire Bladeheart:**
 
-**Dante:**
+— Numa terça-feira de manhã?
 
-"Eu acho que ele está tendo uma manhã produtiva."
+**Professora Glory:**
 
-**Tessia:**
+— É a Baluarte, Claire. O calendário deles deve ser diferente do nosso.
 
-"Dante, não ajuda."
-
-**Deadpool:**
-
-"Eu não vi nada. Sou apenas uma testemunha de acontecimentos históricos."
-
-Tessia olhou novamente para Arthur.
-
-Ele já estava tentando reorganizar as bolas de sinuca.
+Tessia estava de braços cruzados, o pé batendo no chão. O pé dela estava fora do ritmo da música. Por pura teimosia.
 
 **Tessia:**
 
-"Depois nós vamos conversar."
+— Não sei se é festa ou o que caramba está acontecendo, mas, se o Arthur estiver no meio disso, eu vou matar ele.
+
+Claire franziu o nariz.
+
+**Claire Bladeheart:**
+
+— Tô sentindo cheiro de álcool.
+
+Curtis cheirou o ar também.
+
+**Curtis Glayder:**
+
+— E carne assada. E... isso é pólvora?
+
+**Elijah:**
+
+— Com a Baluarte, sempre tem pólvora.
+
+**Tessia:**
+
+— Tomara que ele não esteja no meio disso.
+
+**Elijah (baixinho):**
+
+— Ele é o meio disso.
+
+**Tessia:**
+
+— O quê?
+
+**Elijah:**
+
+— Nada.
+
+No quinto subsolo, a luz da cabine piscou. No sexto, o painel do elevador começou a tremer na parede. Glory segurou o corrimão. Curtis ajeitou a gola do uniforme, como se estivesse indo para um baile.
+
+O elevador parou com um tranco.
+
+Um segundo de silêncio.
+
+E a porta se abriu.
+
+### a porta do elevador se abre
+
+O caos que apareceu diante deles era muito maior do que qualquer um poderia imaginar.
+
+A primeira coisa foi o som, que bateu neles como um vento quente. A segunda foi a fumaça colorida, rosa e verde e azul, girando debaixo de luzes que piscavam em mil direções. A terceira foram as pessoas: centenas delas, soldados de armadura aberta, guerreiros de outros mundos, robôs gigantes dançando, um homem de óculos escuros bebendo vinho com uma elegância insuportável, um espartano careca de barba ruiva assando uma costela do tamanho de um cavalo numa churrasqueira de ferro forjado, sombras carregando bandejas.
+
+E a quarta foi a mesa de sinuca, bem na frente do elevador.
+
+Arthur estava curvado sobre ela com o taco na mão, a camisa do uniforme aberta até o meio do peito, o cabelo grudado na testa de suor e uma garrafa equilibrada na borda da mesa. Sylvie estava enrolada no lustre logo acima, assistindo de cabeça para baixo. Do outro lado, Dante, com o casaco vermelho jogado numa cadeira, girava o taco entre os dedos como se fosse a Rebellion.
 
 **Arthur:**
 
-"Claro, amor."
+— Dante, seu filho da puta, joga direito sinuca!
 
-Ela fechou os olhos.
+**Dante:**
+
+— Tu que é ruim e fica reclamando!
+
+**Arthur:**
+
+— Deadpool, traz mais uma aqui, porque eu preciso de uma dose para vencer esse corno!
+
+Deadpool atravessou o salão deslizando de joelhos pelo chão encerado, com uma garrafa levantada acima da cabeça como um troféu.
+
+**Deadpool:**
+
+— MANDANDO UMA FRESQUINHA!
+
+Ele arremessou a garrafa. Arthur pegou com uma mão, abriu com os dentes, cuspiu a tampa longe, deu um gole e apontou o taco para a bola branca.
+
+**Arthur:**
+
+— QUEIMA, SUA PUTA!
+
+A tacada foi tão forte que a bola branca acertou a bola oito, que acertou a borda, que acertou outra bola, que voou para fora da mesa e quebrou um copo na mão de um integrante da HOTEL do outro lado do salão.
+
+**Integrante da HOTEL:**
+
+— EI!
+
+**Deadpool:**
+
+— Jogou Battlefield 4, né, seu puto?
+
+**Arthur:**
+
+— É lógico! Vamos apostar 15k que eu ganho de tu, Dante!
+
+Dante abriu um sorriso lento.
+
+**Dante:**
+
+— Sério? Só isso? Então aqui vão 25k na mesa!
+
+Ele bateu um maço de notas na borda da mesa. Arthur, que não tinha 25 mil de nada no bolso, bateu a mão em cima do maço do Dante, como se isso resolvesse.
+
+**Arthur:**
+
+— Fechado!
+
+Os cinco continuavam parados na porta do elevador. Ninguém tinha percebido eles ainda.
+
+Tessia estava com a boca aberta. Claire também. Elijah tinha fechado os olhos, como se não ver fosse diminuir a culpa. Curtis estava com um sorriso enorme. E Glory tinha inclinado a cabeça de leve, olhando o salão com a expressão de uma cientista diante de um fenômeno natural que desafiava a teoria.
 
 **Tessia:**
 
-"Não começa."
+— Meu Deus do céu... o que está acontecendo aqui?
 
-### a repetição de um evento histórico
+**Claire Bladeheart:**
 
-Anos Voldigoad observava a situação de longe.
+— Tá explicado por que o Arthur faltou.
 
-Tinha uma taça na mão e a expressão de alguém que já havia previsto o desastre, mas não tinha vontade nenhuma de impedir.
+**Professora Glory:**
+
+— Será que é tranquilo a gente ficar só olhando?
+
+**Curtis Glayder:**
+
+— Eu voto que sim.
+
+**Tessia:**
+
+— Ah, mas eu não vou ficar olhando, não!
+
+Ela deu o primeiro passo para fora do elevador.
+
+E foi exatamente nesse momento que Dante, achando que ninguém estava vendo, encostou o dedo de leve na bola sete, que estava parada a dois centímetros da caçapa, e empurrou.
+
+A bola caiu.
+
+Arthur viu.
+
+**Arthur:**
+
+— OLHA A MENSAGEM!
+
+Ele largou o taco, pisou na borda da mesa, se impulsionou com reforço de mana nas pernas e deu uma voadora no ar na direção de Dante, com as duas pernas esticadas, o cabelo voando e a garrafa ainda na mão, sem derramar uma gota.
+
+Dante recebeu a voadora no peito e foi parar dentro do sofá de couro, que tombou para trás com ele dentro.
+
+**Dante:**
+
+— EU NEM TINHA TRAPACEADO!
+
+**Arthur:**
+
+— Nem fode! Eu vi você tentando jogar a bola no buraco!
+
+**Vergil (de longe, sem levantar os olhos):**
+
+— Ele trapaceou.
+
+**Dante:**
+
+— VERGIL!
+
+Tessia chegou até a mesa de sinuca no meio da discussão. Arthur estava em pé no chão, ofegante, apontando para o sofá tombado, e virou a cabeça quando sentiu a mão dela no braço.
+
+**Tessia:**
+
+— Arthur, você está bem?
+
+Arthur olhou para ela. Os olhos dele estavam brilhando, meio vidrados, as bochechas vermelhas, e o sorriso que ele abriu foi o sorriso mais idiota e mais sincero que Tessia já tinha visto no rosto dele.
+
+**Arthur:**
+
+— Tô bem sim, amor. Bora ganhar essa porra agora, é questão de honra!
+
+E, antes que ela pudesse responder qualquer coisa, ele segurou o rosto dela com a mão livre e a beijou na boca.
+
+Foi rápido. Impulsivo. Com gosto de cerveja e de churrasco. Arthur nem pensou. Simplesmente fez, como quem pega uma garrafa no ar.
+
+Tessia ficou parada. Os olhos arregalados. As orelhas pontudas ficando vermelhas do lóbulo até a ponta.
+
+Arthur soltou o rosto dela, sorriu de novo como se nada tivesse acontecido, pegou o taco do chão e se virou para a mesa.
+
+**Arthur:**
+
+— DANTE! LEVANTA DESSE SOFÁ E VEM PERDER!
+
+O salão, que tinha visto tudo, explodiu em assobios. Deadpool subiu numa cadeira e começou a gritar "BEIJA! BEIJA!" atrasado, porque o beijo já tinha acabado. Soap batia na mesa. Ghost aplaudia devagar. Do lustre, Sylvie cobriu os olhos com as patas.
+
+**Sylvie (mentalmente):**
+
+*Arthur. Você chamou ela de amor.*
+
+**Arthur (pensando):**
+
+*Chamei?*
+
+**Sylvie (mentalmente):**
+
+*E beijou. Na frente da professora.*
+
+**Arthur (pensando):**
+
+*Ah. É. Beijei.*
+
+Ele pensou um segundo.
+
+**Arthur (pensando):**
+
+*Foi bom.*
+
+**Sylvie (mentalmente):**
+
+*Amanhã você vai querer morrer.*
+
+Tessia continuava parada ao lado da mesa, com a mão na boca. Não era raiva. Não era alegria. Era uma mistura de susto, vergonha, alguma coisa quente no peito e a certeza absoluta de que aquilo não contava, de que um beijo dado por um bêbado no meio de uma aposta de sinuca não definia nada entre eles, e de que ela ia lembrar dele pelo resto da vida mesmo assim.
+
+Glory chegou ao lado dela, olhando para Arthur, que agora estava discutindo com Dante qual dos dois tinha a vez.
+
+**Professora Glory:**
+
+— Tô começando a achar que o Arthur está fora de si.
+
+**Tessia (ainda com a mão na boca):**
+
+— Ele... ele me chamou de amor.
+
+**Claire Bladeheart:**
+
+— E te beijou na frente de duzentas pessoas.
+
+**Curtis Glayder:**
+
+— Trezentas. Eu contei.
+
+**Tessia:**
+
+— Eu vou matar ele.
+
+**Elijah:**
+
+— Você disse isso no elevador.
+
+**Tessia:**
+
+— Agora eu vou matar ele com mais vontade.
+
+Mas ela não se mexeu. E não tirou a mão da boca.
+
+### a ideia de repetir um evento histórico
+
+Num canto mais tranquilo do salão, longe das caixas de som, havia uma mesa redonda onde os pesos pesados da Baluarte tinham se reunido. Anos Voldigoad estava sentado de pernas cruzadas numa cadeira que, de alguma forma, parecia um trono. Gilgamesh estava ao lado dele, com uma taça de ouro na mão, observando o salão como um rei que tinha acabado de ser informado de que os súditos estavam se divertindo sem a permissão dele. O Doom Slayer estava em pé, de braços cruzados, ainda com o chapéu dourado no capacete. Kratos estava sentado na ponta, comendo uma costela inteira com as mãos.
+
+Anos assistiu à voadora de Arthur, ao beijo, ao sofá tombando e à cara de Tessia, e suspirou.
 
 **Anos Voldigoad:**
 
-"Eu sabia que ia dar merda se a gente repetisse outro evento histórico."
+— Eu sabia que ia dar merda se a gente repetisse outro evento histórico.
 
-Doom Slayer estava perto de uma das mesas.
+O Slayer nem virou o capacete.
 
 **Doom Slayer:**
 
-"Esse aqui está mais calmo que o outro. A gente ainda não transformou Xyrus inteira em neblina para zoar."
+— Esse aqui tá mais calmo que o outro. A gente não transformou Xyrus inteira em neblina para zoar.
 
-Leon S. Kennedy ergueu a cabeça.
+**Anos Voldigoad:**
+
+— Ainda.
+
+**Doom Slayer:**
+
+— Ainda.
+
+Leon S. Kennedy chegou na mesa com um copo em cada mão, puxou uma cadeira com o pé e sentou de frente para o encosto, como um policial de filme.
 
 **Leon S. Kennedy:**
 
-"Nisso o Slayer tem razão. Aliás, quando vai começar a competição de verdade ou desafio com shot?"
+— Nisso o Slayer tem razão. Aliás, quando vai começar a competição de verdade ou desafio com shot?
 
-Gilgamesh virou lentamente a cabeça.
-
-**Gilgamesh:**
-
-"Era isso que você estava preocupado? Então beleza. Que comece a baixaria nível 10!"
-
-Ele ergueu uma das mãos.
-
-Atrás dele, uma sequência de mesas foi reorganizada. Sobre elas estavam 150 garrafas de bebidas sem álcool e mais de 50 caixas de reposição.
-
-Alguns convidados começaram a assobiar.
+Gilgamesh virou a cabeça para ele devagar, como se Leon tivesse finalmente dito alguma coisa digna de um rei.
 
 **Gilgamesh:**
 
-"Aqui temos uma mesa com 150 garrafas e mais de 50 caixas para repor tudo isso. Bora ver quem consegue continuar de pé! Regras?"
+— Era isso que você estava preocupado? Então beleza, que comece a baixaria nível 10!
 
-Kratos, que estava próximo à churrasqueira, respondeu com a mesma seriedade com que daria uma ordem em combate.
+Ele estalou os dedos.
 
-As bebidas da mesa do jogo eram sucos, refrigerantes e coquetéis sem álcool. As bebidas alcoólicas ficaram numa área separada, reservada aos adultos; os estudantes receberam apenas as opções sem álcool. Qualquer pessoa podia passar a vez sem pressão, e Ratchet interromperia o jogo se alguém precisasse descansar.
+O ar atrás dele se rasgou em dezenas de portais dourados, cada um do tamanho de uma janela, girando como moedas. O Portão da Babilônia, o tesouro do Rei dos Heróis, onde ele guardava armas lendárias de todas as eras da humanidade, abriu-se no meio de uma festa de escola para despejar garrafas.
+
+E despejou.
+
+Garrafas de vidro verde, garrafas de cristal lapidado, garrafas de barro com selo de cera, garrafas que pareciam ter sido enterradas com faraós. Elas saíram dos portais em fila, flutuaram pelo ar e pousaram uma a uma numa mesa comprida que tinha se materializado sozinha no centro do salão, toda de ouro com pés em forma de leão. Depois vieram as caixas. Caixas de madeira, caixas de metal, caixas com inscrições em línguas que ninguém ali falava. Empilhadas atrás da mesa até formar uma muralha.
+
+O salão inteiro parou para olhar.
+
+**Gilgamesh:**
+
+— Aqui temos uma mesa com 150 garrafas e mais de 50 caixas para repor tudo isso. Bora ver quem consegue continuar de pé! Regras?
+
+Kratos limpou as mãos na barba, se levantou, foi até a mesa e encostou o dedo grosso na madeira dourada, como se estivesse ditando lei a um povo inteiro.
 
 **Kratos:**
 
-"Mentiu? Dois goles de suco. Verdade? Aponta alguém. Se essa pessoa não quiser responder, toma cinco goles de uma bebida sem álcool. Se for desafio, são dez."
+— Mentiu? Bebe dois. Verdade? Aponta alguém e, se essa pessoa não quiser responder, bebe cinco. Se for desafio, são dez.
 
-Arthur levantou a garrafa.
+O salão murmurou. Dez doses daquela mesa eram uma sentença de morte para qualquer mortal. Para metade dos presentes, era uma terça-feira.
 
-**Arthur:**
-
-"Gostei disso! Mas sobe, duplica tudo para duas vezes!"
-
-Dante olhou para ele.
-
-**Dante:**
-
-"Você acabou de chegar."
+Arthur, que tinha ouvido as regras do outro lado do salão, largou o taco, saiu correndo, pulou por cima de um integrante da GOLF que estava deitado no chão por motivos desconhecidos e chegou na mesa dourada derrapando.
 
 **Arthur:**
 
-"E já estou contribuindo."
+— Gostei disso! Mas sobe, duplica tudo para 2x!
 
-**Deadpool:**
+Kratos olhou para ele.
 
-"Uma contribuição financeira, emocional e hepática."
+**Kratos:**
 
-Arthur ignorou.
+— Garoto.
 
 **Arthur:**
 
-"Quer participar, professora? Eu mando um clone lá para cima se você quiser. Isso vale para todo mundo também."
+— Quatro se mentir. Dez se recusar. Vinte no desafio. Quem é homem fica, quem não é vai para a mesa do suco.
 
-Glory olhou para a mesa.
+**Deadpool (do fundo):**
 
-Depois olhou para os estudantes que a acompanhavam.
+— APOIADO!
+
+**Dante (de dentro do sofá):**
+
+— APOIADO!
+
+**Soap:**
+
+— APOIADÍSSIMO!
+
+O salão gritou junto. Kratos olhou para o salão, depois para Arthur, depois para Gilgamesh.
+
+**Gilgamesh:**
+
+— O garoto tem a ambição de um rei. E a sensatez de um bêbado. Aceito.
+
+**Kratos:**
+
+— Que seja. As consequências são de vocês.
+
+**Doom Slayer:**
+
+— As consequências são do Ratchet.
+
+Do outro lado do salão, Ratchet levantou a cabeça de uma maleta de primeiros socorros do tamanho de uma geladeira.
+
+**Ratchet:**
+
+— Eu ouvi isso!
+
+Arthur se virou e encontrou Glory, Claire, Curtis e Elijah, que tinham acompanhado Tessia até a mesa dourada e agora estavam parados ali, no meio da festa, como turistas perdidos.
+
+Ele abriu os braços.
+
+**Arthur:**
+
+— Quer participar, professora? Eu mando um clone lá para cima se você quiser. Isso vale para todo mundo também.
+
+Glory piscou.
 
 **Professora Glory:**
 
-"Você está oferecendo clones para substituir as pessoas nas aulas?"
+— Um clone. Meu.
 
 **Arthur:**
 
-"Sim."
-
-**Curtis Glayder:**
-
-"Isso funcionaria?"
-
-**Arthur:**
-
-"Funcionou comigo."
-
-Elijah olhou para Arthur.
-
-**Elijah:**
-
-"Eu não diria que funcionou. Eu diria que ainda estamos esperando a Tessia descobrir."
+— Igualzinho. Vai dar aula para o segundo ano, corrigir prova, dar bronca em aluno. Ninguém vai perceber.
 
 **Tessia:**
 
-"Descobrir o quê?"
+— Eu percebi o seu em cinco minutos.
 
-Elijah ficou imóvel.
+**Sylvie (mentalmente, do lustre):**
 
-**Arthur:**
-
-"Nada."
-
-**Deadpool:**
-
-"Essa resposta foi tão convincente quanto uma placa dizendo 'não entre' em uma sala pegando fogo."
-
-Glory começou a sorrir.
-
-**Professora Glory:**
-
-"Arthur, você consegue fazer um clone meu?"
+*Cinco. Eu ganhei.*
 
 **Arthur:**
 
-"Consigo."
+— Você é você, Tessia. Você me conhece. Os alunos do segundo ano não conhecem a professora Glory desse jeito.
+
+Glory ficou um segundo em silêncio, olhando para a mesa dourada, para as cento e cinquenta garrafas, para os portais de Gilgamesh ainda girando no ar, para Kratos e para a costela do tamanho de um cavalo.
+
+E então ela tirou o casaco, dobrou com cuidado e colocou no encosto de uma cadeira.
 
 **Professora Glory:**
 
-"E um do Curtis?"
+— Leywin, se esse clone der uma resposta errada na minha aula, você vai fazer limpeza da arena por um mês.
 
 **Arthur:**
 
-"Também."
+— Fechado!
 
-Curtis ergueu uma sobrancelha.
+Ele estendeu a mão. O chão de metal não tinha madeira, então ele puxou uma tábua do tampo de uma mesa quebrada ali perto e fez a mana correr por ela. As fibras se esticaram, se dobraram, cresceram, e em segundos havia uma segunda professora Glory em pé ao lado da primeira, com a mesma trança, o mesmo casaco dobrado no braço e a mesma expressão de quem já tinha visto alunos demais fazendo besteira.
 
-**Curtis Glayder:**
-
-"Isso parece conveniente demais."
+A Glory verdadeira deu uma volta ao redor do clone, analisou, ajeitou uma mecha de cabelo na cabeça da cópia.
 
 **Professora Glory:**
 
-"Então vamos aproveitar."
-
-Tessia olhou para a professora.
-
-**Tessia:**
-
-"A senhora vai mesmo participar disso?"
-
-**Professora Glory:**
-
-"Eu sou professora, não uma estátua."
-
-Arthur estalou os dedos.
-
-Dois clones de madeira surgiram, assumindo as aparências de Glory e Curtis.
-
-Os dois estavam tão semelhantes aos originais que, à primeira vista, seria impossível distingui-los.
+— Minha postura é melhor que isso.
 
 **Clone de Glory:**
 
-"Vou retornar para a sala."
-
-**Clone de Curtis:**
-
-"Eu também."
-
-Curtis olhou para a própria cópia.
-
-**Curtis Glayder:**
-
-"É estranho ouvir minha voz vindo de outra pessoa."
-
-**Arthur:**
-
-"Você se acostuma."
+— Minha postura é perfeita, obrigada.
 
 **Professora Glory:**
 
-"Ótimo. Agora alguém me explica onde fica a comida."
+— ...Tá, ficou bom.
 
-Tessia suspirou.
+O clone saiu em direção ao elevador com passos firmes. Curtis já estava com a mão levantada.
 
-Ela sabia que aquele dia tinha acabado de sair completamente do controle.
+**Curtis Glayder:**
 
-### a primeira rodada — perguntas que ninguém deveria fazer
-
-Deadpool subiu em uma das mesas e pegou um microfone.
-
-A música diminuiu um pouco.
-
-**Deadpool:**
-
-"ATENÇÃO, SEUS DESASTRES INTERDIMENSIONAIS! Está oficialmente aberta a primeira rodada do jogo mais perigoso desta sala: verdade ou desafio!"
-
-Uma sequência de aplausos e assobios respondeu.
-
-**Deadpool:**
-
-"As regras foram duplicadas por ordem do nosso querido Arthur. Mentiu? Quatro goles. Recusou verdade? Dez goles. Desafio? Vinte goles. As bebidas desta mesa não têm álcool, e ninguém precisa aceitar um desafio. Ninguém vai destruir a base nem transformar uma brincadeira em uma operação de resgate. Ratchet está aqui e já deixou claro que vai encerrar qualquer rodada se alguém passar mal."
-
-Ratchet ergueu a cabeça de uma mesa próxima.
-
-**Ratchet:**
-
-"Finalmente alguém demonstrou inteligência."
-
-**Deadpool:**
-
-"Ele está feliz. Acho que isso é um elogio."
-
-**Ratchet:**
-
-"Não é."
-
-**Deadpool:**
-
-"Viram? Ele me ama."
-
-Arthur pegou uma cadeira e sentou-se ao contrário nela.
+— Eu também. Por favor. Se a minha irmã descobrir que eu matei aula sem ter um clone na sala, eu vou ouvir sobre isso até a morte.
 
 **Arthur:**
 
-"Começa logo!"
+— Feito.
 
-Deadpool apontou para Leon.
+O clone de Curtis saiu pelo elevador logo atrás do de Glory, ajeitando a gola do uniforme exatamente como o original fazia.
 
-**Deadpool:**
+Claire hesitou. Olhou para a festa. Olhou para Curtis. Olhou para a mesa dourada.
 
-"Leon Kennedy! Verdade ou desafio?"
+**Claire Bladeheart:**
 
-**Leon:**
-
-"Verdade."
-
-**Deadpool:**
-
-"Você já passou por uma operação inteira pensando que estava no controle e descobriu depois que era o único idiota que não sabia o que estava acontecendo?"
-
-Leon olhou para ele.
-
-Ficou em silêncio.
-
-**Leon:**
-
-"Isso não é uma pergunta. É uma descrição de carreira."
-
-A sala inteira riu.
-
-**Chris Redfield:**
-
-"Ele não está mentindo."
-
-**Leon:**
-
-"Você está fora dessa."
-
-Deadpool virou-se para Chris.
-
-**Deadpool:**
-
-"Chris! Verdade ou desafio?"
-
-**Chris:**
-
-"Verdade."
-
-**Deadpool:**
-
-"Você já ficou preso em algum lugar por causa de uma porta?"
-
-Chris olhou para Leon.
-
-Leon começou a rir.
-
-**Chris:**
-
-"Não vou responder."
-
-**Deadpool:**
-
-"Então são dez!"
-
-Chris balançou a cabeça, pegando a bebida.
-
-**Chris:**
-
-"Eu deveria ter escolhido desafio."
-
-**Leon:**
-
-"Não teria sido melhor."
-
-A rodada continuou.
-
-Dante foi escolhido.
+— Eu sou a presidente do comitê disciplinar. Eu não posso estar aqui.
 
 **Arthur:**
 
-"Verdade ou desafio, seu corno?"
+— Você não está aqui. Você está lá em cima, organizando a escala de patrulha.
+
+Claire mordeu o lábio.
+
+**Claire Bladeheart:**
+
+— ...Faz o clone com o cabelo preso. Eu sempre prendo o cabelo de manhã.
+
+Arthur fez. Elijah, que ainda segurava o livro de runas, olhou para o clone de Claire saindo pelo elevador e depois para o próprio livro.
+
+**Elijah:**
+
+— Eu já tenho um Arthur de madeira na minha sala. Acho que a minha aula está bem representada.
+
+E colocou o livro em cima de uma caixa de som.
+
+Só Tessia não pediu clone.
+
+**Arthur:**
+
+— Tessia?
+
+**Tessia:**
+
+— Eu vou ficar. Alguém precisa ficar de olho em você.
+
+**Arthur:**
+
+— Isso é um sim?
+
+**Tessia:**
+
+— É um "eu vou ficar de olho em você". E eu não vou beber.
+
+Arthur sorriu daquele jeito idiota de novo. Tessia desviou o olhar antes que ele resolvesse fazer qualquer outra coisa impulsiva.
+
+**Gilgamesh:**
+
+— Os estudantes terão uma mesa própria. Sem álcool. Não pretendo passar a noite ouvindo os sermões do médico de metal.
+
+**Ratchet (de longe):**
+
+— Obrigado!
+
+**Arthur:**
+
+— E eu?
+
+**Gilgamesh:**
+
+— Você é membro da Baluarte. Você está na mesa dourada.
+
+**Tessia:**
+
+— Ele tem quinze anos!
+
+**Arthur:**
+
+— Trinta e poucos, se for somar as duas vidas.
+
+**Tessia:**
+
+— ARTHUR.
+
+**Doom Slayer:**
+
+— Ele bebe. Eu fico de olho. Se passar do limite, eu corto.
+
+**Arthur:**
+
+— Você não vai cortar nada.
+
+**Doom Slayer:**
+
+— Vou.
+
+Toda a Baluarte estava bebendo. Gilgamesh ergueu a taça de ouro. Kratos ergueu um chifre de hidromel. Anos ergueu um copo de vinho que tinha surgido do nada na mão dele. Leon ergueu os dois copos que segurava. E Arthur subiu na mesa dourada, chutou sem querer três garrafas, que Dante pegou no ar uma a uma, e levantou a garrafa dele acima da cabeça.
+
+**Arthur:**
+
+— QUE COMECE A BAIXARIA!
+
+E começou uma sequência de desafios que prometia dar muita merda.
+
+### primeira rodada: o capacete
+
+A primeira vítima foi escolhida por sorteio. Deadpool tinha escrito o nome de todo mundo em pedaços de papel e jogado dentro de um capacete de Space Marine emprestado à força de um integrante da OSCAR, que agora assistia à festa com a cabeça descoberta e uma expressão de profunda ofensa.
+
+Deadpool enfiou a mão no capacete, mexeu, mexeu, tirou um papel e leu em voz alta, com a voz de apresentador de bingo.
+
+**Deadpool:**
+
+— E o primeiro sortudo da noite é... LEON S. KENNEDY!
+
+**Leon S. Kennedy:**
+
+— Eu que pedi o jogo. Justo.
+
+Leon olhou ao redor da mesa dourada como um caçador escolhendo a presa. O olhar dele passou por Dante, por Kratos, por Gilgamesh, e parou num canto onde uma figura de armadura verde, enorme, de visor dourado, estava em pé segurando um copo de cerveja que ele, aparentemente, não tinha como beber.
+
+**Leon S. Kennedy:**
+
+— Master Chief. Verdade. Você já tirou o capacete para comer pizza?
+
+O salão inteiro ficou em silêncio. Até o som baixou, porque Kojou tinha tirado a mão do controle para ouvir.
+
+Master Chief virou o visor para Leon.
+
+**Master Chief:**
+
+— Essa é uma pergunta séria?
+
+**Leon S. Kennedy:**
+
+— É uma pergunta histórica.
+
+**Deadpool:**
+
+— Uma questão que atormenta a humanidade há gerações! Os filósofos gregos morreram sem saber!
+
+**Arthur:**
+
+— RESPONDE!
+
+Master Chief ficou parado por quatro segundos. Cinco. Seis. O salão inteiro segurou a respiração. Bumblebee fez um barulhinho de tambor com o rádio.
+
+**Master Chief:**
+
+— Sim.
+
+O salão explodiu em gritos. Copos foram levantados. Deadpool caiu de joelhos com as mãos para o céu.
+
+**Deadpool:**
+
+— ELE CONFIRMOU! O HOMEM TEM BOCA!
 
 **Dante:**
 
-"Desafio."
-
-Arthur apontou para a mesa de sinuca.
+— Eu sabia! Eu sempre soube!
 
 **Arthur:**
 
-"Vai jogar contra mim de novo. Só que agora sem trapacear."
+— Mas como? Como você come? Você tira inteiro? Levanta só a parte de baixo? Usa um canudo?
+
+**Master Chief:**
+
+— Com as mãos.
+
+**Leon S. Kennedy:**
+
+— Essa não era a pergunta.
+
+**Master Chief:**
+
+— Foi a resposta.
+
+**Soap:**
+
+— Eu só queria saber se ele tira o capacete pra comer, porra.
+
+**Master Chief:**
+
+— Não vou responder a uma segunda pergunta.
+
+**Arthur:**
+
+— Ele está protegendo a identidade da pizza!
+
+**Kratos:**
+
+— A verdade foi dita. Ele não bebe.
+
+Master Chief levantou o copo de cerveja que segurava, olhou para ele, olhou para o salão, e colocou o copo de volta na mesa sem nenhum comentário. Ninguém nunca descobriu como ele planejava beber aquilo.
+
+### segunda rodada: o exército que dança
+
+O papel seguinte saiu com o nome de Arthur.
+
+**Arthur:**
+
+— Finalmente!
+
+Ele girou na cadeira, apontou a garrafa para Sung Jin-Woo, que continuava tranquilo no banquinho perto da parede, e sorriu.
+
+**Arthur:**
+
+— Jin-Woo. Verdade. Qual foi a coisa mais vergonhosa que os seus soldados das sombras já fizeram?
+
+Jin-Woo olhou para Arthur. Depois olhou para uma sombra parada perto da parede. Depois olhou para Arthur de novo.
+
+**Sung Jin-Woo:**
+
+— Não sei do que está falando.
+
+**Arthur:**
+
+— Isso foi uma resposta muito suspeita.
+
+**Kratos:**
+
+— Mentiu. Quatro.
+
+**Sung Jin-Woo:**
+
+— Eu não menti.
+
+**Deadpool:**
+
+— Eu tenho provas.
+
+Jin-Woo virou a cabeça para ele bem devagar.
+
+**Sung Jin-Woo:**
+
+— Wade.
+
+**Deadpool:**
+
+— Relaxa. Eu não vou mostrar nada.
+
+Deadpool tirou do bolso um controle remoto que ninguém sabia para que servia, apertou um botão, e Kojou, lá do palco, trocou a música para um k-pop tão grudento que fez Vergil fechar os olhos de dor.
+
+As sombras no chão reagiram na hora.
+
+Um soldado das sombras saiu do piso. Depois outro. Depois mais dez. Em cinco segundos, havia vinte soldados negros de olhos azuis brilhantes alinhados no meio da pista em três fileiras perfeitas.
+
+E então, na batida exata do refrão, eles começaram a dançar.
+
+Era uma coreografia completa. Giro, deslizada para o lado, braço para cima, rebolada, braço para baixo, troca de fileira, pirueta em grupo. Igris, o cavaleiro de capa vermelha, estava na frente de todos, puxando os movimentos com uma seriedade militar. Beru, a formiga gigante, estava no fundo, fazendo o passo com as quatro mãos, meio atrasado, mas com muita vontade. No final, os vinte terminaram na mesma pose, com uma mão no quadril e a outra apontando para o teto.
+
+O salão inteiro ficou em silêncio por um segundo.
+
+E depois veio o maior grito da noite até então.
+
+**Deadpool:**
+
+— EU SABIA! EU FILMEI ELES ENSAIANDO NO HANGAR TRÊS!
+
+**Arthur:**
+
+— Você treinou o seu exército para dançar?
+
+Jin-Woo estava com a mão no rosto.
+
+**Sung Jin-Woo:**
+
+— Foi uma atividade de coordenação.
 
 **Dante:**
 
-"Isso não é um desafio. É uma revanche."
+— Coordenação?
+
+**Sung Jin-Woo:**
+
+— Treinamento de sincronia de tropa.
 
 **Arthur:**
 
-"Tem medo?"
+— Você colocou o seu exército inteiro para ensaiar coreografia de k-pop!
+
+**Sung Jin-Woo:**
+
+— Retornem.
+
+Os soldados afundaram no chão na mesma hora. Todos, menos Beru, que ficou mais um segundo, fez uma última pirueta sozinho e só então mergulhou na sombra.
+
+**Deadpool:**
+
+— Até o último segundo, o sujeito estava comprometido com a arte!
+
+Jin-Woo pegou o copo e virou quatro doses seguidas sem mudar de expressão, porque Kratos tinha apontado para ele com uma costela.
+
+**Sung Jin-Woo:**
+
+— Ainda não foi mentira.
+
+**Kratos:**
+
+— Bebeu do mesmo jeito.
+
+### terceira rodada: a porta pequena demais
+
+**Deadpool:**
+
+— Próximo papel... JACK COOPER!
+
+Cooper, que estava sentado no ombro de BT-7274 desde o começo da festa, olhou para baixo.
+
+**Jack Cooper:**
+
+— Por que eu?
+
+**Deadpool:**
+
+— Porque o papel disse. O papel é sagrado.
+
+**Arthur:**
+
+— Desafio ou verdade, Cooper?
+
+**Jack Cooper:**
+
+— Verdade. Desafio aqui é vinte doses e eu ainda quero lembrar do meu nome amanhã.
+
+**Arthur:**
+
+— Conta a maior burrada que você já fez com o BT.
+
+**Jack Cooper:**
+
+— Eu não fiz nenhuma burrada com o BT.
+
+**BT-7274:**
+
+— Posso confirmar que o piloto Cooper já esteve envolvido em diversas situações questionáveis.
+
+Cooper olhou para o Titã como se tivesse sido apunhalado pelas costas.
+
+**Jack Cooper:**
+
+— BT?
+
+**BT-7274:**
+
+— Estou apenas fornecendo dados. A regra diz que mentir custa quatro doses. Estou protegendo o seu fígado, piloto.
+
+**Arthur:**
+
+— Conta uma, BT.
+
+BT demorou dois segundos, o olho azul piscando enquanto ele acessava a memória.
+
+**BT-7274:**
+
+— Durante uma operação de reconhecimento, o piloto Cooper afirmou conhecer um caminho alternativo.
+
+**Jack Cooper:**
+
+— Eu conhecia.
+
+**BT-7274:**
+
+— O caminho terminava em uma passagem estreita demais para a minha estrutura.
+
+**Jack Cooper:**
+
+— Era uma passagem para pessoas. Você podia ter dado a volta.
+
+**BT-7274:**
+
+— Sou um Titã.
+
+**Arthur:**
+
+— Você mandou um robô de oito metros entrar numa porta de gente?
+
+**Jack Cooper:**
+
+— Eu não sabia que era tão estreita!
+
+**BT-7274:**
+
+— Foi necessário recuar, girar noventa graus e atravessar uma parede secundária. O piloto Cooper estava dentro do meu cockpit gritando "vai, vai, vai, cabe, cabe".
+
+**Jack Cooper:**
+
+— ERA A OPÇÃO MAIS RÁPIDA!
+
+**BT-7274:**
+
+— Não era.
+
+Arthur quase caiu da cadeira de tanto rir. Dante teve que se segurar na mesa.
+
+**Arthur:**
+
+— BT, você acabou de destruir a reputação do seu piloto.
+
+**BT-7274:**
+
+— Estou feliz em ajudar.
+
+**Jack Cooper:**
+
+— Eu vou te desligar.
+
+**BT-7274:**
+
+— Protocolo 3: proteger o piloto. Inclusive da própria dignidade, quando possível. Neste caso, não foi possível.
+
+### quarta rodada: o rádio do líder
+
+O papel seguinte saiu com o nome de Bumblebee, que bateu palmas de metal tão alto que o integrante da OSCAR sem capacete deu um pulo. Bumblebee não falava muito com a própria voz; falava por trechos de rádio e de filmes, emendando frases como um mosaico. Ele girou o tronco e apontou o dedo enorme para Optimus Prime, que estava parado no fundo do salão com a postura de um monumento, segurando um copo de energon que parecia um dedal na mão dele.
+
+**Bumblebee (pelo rádio, em trechos):**
+
+— *Agora quero ver...* — *o grande líder...* — *responder!*
+
+**Optimus Prime:**
+
+— Qual é a pergunta, Bumblebee?
+
+Kojou se inclinou no microfone do palco.
+
+**Kojou Akatsuki:**
+
+— Verdade. Qual foi o momento mais constrangedor que você já teve por causa de um sistema de comunicação?
+
+Optimus ficou em silêncio. Bumblebee começou a emitir uma sequência de risadas gravadas de programa de auditório.
+
+**Optimus Prime:**
+
+— Durante uma transmissão de rotina para as tropas, houve uma falha no canal de áudio.
+
+**Arthur:**
+
+— E?
+
+**Optimus Prime:**
+
+— O sistema substituiu a minha mensagem por uma sequência musical.
+
+**Deadpool:**
+
+— Que música?
+
+Bumblebee não esperou. Os alto-falantes do peito dele se abriram, e uma música romântica dos anos oitenta, cheia de saxofone, começou a tocar a todo volume pelo salão.
+
+Optimus virou a cabeça para ele, muito devagar.
+
+**Optimus Prime:**
+
+— Bumblebee.
+
+**Bumblebee (pelo rádio):**
+
+— *Foi essa!* — *Exatamente essa!*
+
+**Arthur:**
+
+— Você estava dando uma ordem militar e saiu isso?
+
+**Optimus Prime:**
+
+— Eu disse "Autobots, avançar". A tropa ouviu um solo de saxofone de três minutos.
+
+**Dante:**
+
+— E eles avançaram?
+
+**Optimus Prime:**
+
+— Eles avançaram. Dançando.
+
+O salão inteiro se dobrou de rir. Ironhide, que estava perto da pista, levantou a mão.
+
+**Ironhide:**
+
+— Eu estava lá. Eu fui um dos que dançou. E não me arrependo.
+
+**Optimus Prime:**
+
+— Não foi um momento particularmente agradável.
+
+**Bumblebee (pelo rádio):**
+
+— *Foi para mim!*
+
+### quinta rodada: o rei e a máquina
+
+Quando o papel saiu com o nome de Gilgamesh, o salão inteiro ficou animado e assustado ao mesmo tempo. Ninguém sabia se o Rei dos Heróis ia aceitar perder uma rodada ou se ia transformar o galpão numa cratera.
+
+Arthur pediu a vez de perguntar. Gilgamesh, divertido demais para recusar, concedeu.
+
+**Arthur:**
+
+— Verdade. Qual foi a sua maior derrota contra uma tecnologia moderna?
+
+Gilgamesh ergueu uma sobrancelha.
+
+**Gilgamesh:**
+
+— Derrota? Eu sou o Rei dos Heróis. Eu não conheço derrota.
+
+**Kratos:**
+
+— Mentiu. Quatro.
+
+**Gilgamesh:**
+
+— Espartano, eu ainda não terminei de falar.
+
+Ele girou a taça. Olhou para o teto. Bufou.
+
+**Gilgamesh:**
+
+— Uma máquina de vendas.
+
+O salão ficou em silêncio.
+
+**Dante:**
+
+— Uma máquina de quê?
+
+**Gilgamesh:**
+
+— Ela se recusou a aceitar a minha moeda.
+
+Arthur levou a mão à boca.
+
+**Arthur:**
+
+— Você brigou com uma máquina de refrigerante?
+
+**Gilgamesh:**
+
+— Ela rejeitou o meu pagamento. Uma moeda de ouro maciço da Mesopotâmia, cunhada em meu nome, com o meu perfil. A máquina cuspiu de volta. Três vezes.
+
+**Deadpool:**
+
+— Ele tentou comprar um refrigerante e foi humilhado pelo capitalismo!
+
+**Gilgamesh:**
+
+— Eu poderia ter destruído aquela máquina com um único disparo do Portão.
+
+**Arthur:**
+
+— E por que não destruiu?
+
+Gilgamesh virou o rosto.
+
+**Gilgamesh:**
+
+— Havia uma fila.
+
+**Dante:**
+
+— Você respeitou a fila?
+
+**Gilgamesh:**
+
+— Não abuse da minha paciência, mestiço.
+
+**Arthur:**
+
+— O Rei dos Heróis respeitou a fila de uma máquina de refrigerante!
+
+**Anos Voldigoad:**
+
+— E o que você fez depois?
+
+**Gilgamesh:**
+
+— Eu comprei a fábrica.
+
+O salão urrou. Gilgamesh, que não tinha mentido em nenhum momento, bebeu cinco doses só por orgulho, para provar que podia.
+
+### sexta rodada: a música proibida
+
+O papel seguinte foi de Misha Necron, da LIMA, que tinha passado a festa inteira sentada quieta ao lado de Anos e Sasha, com um copo de suco de uva que ela segurava com as duas mãos. Ela olhou ao redor com os olhos grandes e calmos e parou em Kratos.
+
+**Misha Necron:**
+
+— Verdade. Você já passou por alguma situação constrangedora aqui na Baluarte?
+
+Kratos olhou para ela.
+
+**Kratos:**
+
+— Sim.
+
+A resposta foi tão curta que todo mundo esperou a continuação.
+
+Nada veio.
+
+**Arthur:**
+
+— Qual?
+
+**Kratos:**
+
+— Não importa.
+
+**Sasha Necron:**
+
+— Agora importa.
+
+**Kratos:**
+
+— Não.
+
+**Deadpool:**
+
+— Isso é exatamente o que uma pessoa que tem uma história vergonhosa diria.
+
+**Kratos:**
+
+— Então eu bebo dez.
+
+**Arthur:**
+
+— DEZ? Você prefere beber dez do que contar?
+
+Kratos olhou para as dez doses alinhadas na frente dele. Olhou para o salão. Respirou fundo.
+
+E as dez doses, por algum motivo, pareceram pesadas demais até para um deus da guerra.
+
+**Kratos:**
+
+— Uma vez, fui convidado para participar de uma atividade de integração.
+
+**Arthur:**
+
+— Tá.
+
+**Kratos:**
+
+— Disseram que cada um deveria escolher uma música.
+
+**Dante:**
+
+— Tá ficando bom.
+
+**Kratos:**
+
+— Eu escolhi uma.
+
+**Anos Voldigoad:**
+
+— E o que aconteceu?
+
+**Kratos:**
+
+— Colocaram uma música infantil no lugar. Um erro do sistema.
+
+O salão ficou quieto.
+
+**Arthur:**
+
+— Não.
+
+**Kratos:**
+
+— Sim.
+
+**Dante:**
+
+— Você dançou?
+
+Kratos olhou para Dante com os olhos de quem já tinha matado o panteão inteiro de um país.
+
+**Kratos:**
+
+— Não.
+
+**Dante:**
+
+— Então qual é a vergonha?
+
+Kratos pegou o chifre de hidromel, olhou para dentro dele e falou baixo.
+
+**Kratos:**
+
+— Eu conhecia a música inteira.
+
+A gargalhada foi tão alta que até Master Chief inclinou o capacete. Arthur escorregou da cadeira e caiu no chão rindo. Dante bateu tanto na mesa que uma garrafa caiu e Gilgamesh pegou no ar sem olhar.
+
+**Arthur (do chão):**
+
+— KRATOS!
+
+**Kratos:**
+
+— Não repita.
+
+**Deadpool:**
+
+— ELE SABIA A MÚSICA!
+
+**Kratos:**
+
+— Eu disse para não repetir.
+
+**Deadpool:**
+
+— Era a do patinho? A do sapo? Canta um pedaço! Só o refrão!
+
+Kratos colocou a mão no cabo das Lâminas do Caos. Deadpool parou de falar na hora. Mas, quando Kojou, lá do palco, tocou as três primeiras notas de uma música infantil qualquer como teste, todo mundo viu. Todo mundo viu o pé do Kratos bater no chão no tempo certo, uma única vez, antes de ele perceber e parar.
+
+Ninguém falou nada. Mas ninguém nunca esqueceu.
+
+### você nem me convidou!
+
+A rodada ainda estava nas risadas quando a porta do elevador se abriu de novo.
+
+**Kathyln Glayder:**
+
+— Curtis!
+
+Curtis virou a cabeça tão rápido que quase derrubou o copo de suco.
+
+Kathyln estava parada na entrada do galpão com os braços cruzados, a postura impecável de princesa de Sapin e uma expressão que misturava indignação, curiosidade e a vontade mal disfarçada de também estar ali. Ao lado dela estavam Feyrith Ivsaar III, de cabelo perfeitamente penteado e nariz empinado; Theodore Maxwell, enorme, de olhos arregalados para a costela do Kratos; Doradrea Oreguard, a anã de braços cruzados e sobrancelhas franzidas; e Lilia Helstea, um passo atrás de todos, olhando o salão como quem entra num livro de aventura.
+
+**Kathyln Glayder:**
+
+— Você nem me convidou!
+
+Curtis olhou para ela. Depois olhou para Claire. Depois para a professora Glory, que estava sentada à mesa dourada com um copo de cerveja na mão e as bochechas já cor-de-rosa.
+
+**Curtis Glayder:**
+
+— Eu não sabia que você queria vir.
+
+**Kathyln Glayder:**
+
+— E precisava saber? Você sumiu da sala, está aqui embaixo e nem avisou a sua própria irmã?
+
+**Curtis Glayder:**
+
+— Eu não sumi. O meu clone está na sala.
+
+Kathyln ficou em silêncio. Olhou para ele.
+
+**Kathyln Glayder:**
+
+— O seu quê?
+
+**Curtis Glayder:**
+
+— Clone.
+
+**Kathyln Glayder:**
+
+— É por isso que você agradeceu o professor de história pela aula. Você nunca agradeceu um professor na vida. Eu achei que você estava doente.
+
+**Feyrith Ivsaar III:**
+
+— Devo admitir que estou impressionado. A ideia é extremamente conveniente.
+
+**Doradrea Oreguard:**
+
+— É uma ideia idiota.
+
+**Theodore Maxwell:**
+
+— Mas uma ideia idiota muito eficiente.
+
+Lilia já tinha visto Arthur, que estava se levantando do chão depois da história do Kratos.
+
+**Lilia Helstea:**
+
+— Oi, Art.
+
+**Arthur:**
+
+— Lilia? O que você tá fazendo aqui?
+
+**Lilia Helstea:**
+
+— A Kathyln percebeu que o Curtis estava estranho e quis investigar. Aí a gente foi atrás. E o andar da Baluarte lá em cima estava... vazio.
+
+**Theodore Maxwell:**
+
+— Vazio de verdade. Fantasma. Os quartos abertos, o refeitório da ala sem ninguém, as luzes acesas e nenhuma pessoa. Nenhum guarda. Nenhum soldado. Nem aqueles robôs pequenos que ficam limpando o chão.
+
+**Doradrea Oreguard:**
+
+— A gente achou que tinha acontecido um ataque. O Theodore já estava pegando uma cadeira para usar de arma.
+
+**Theodore Maxwell:**
+
+— Era uma cadeira resistente.
+
+**Feyrith Ivsaar III:**
+
+— E então ouvimos o barulho vindo do poço do elevador. Uma música que, se me permite dizer, ofende a tradição musical élfica em pelo menos sete níveis.
+
+**Kathyln Glayder:**
+
+— E aí descemos. E encontramos isso.
+
+Ela abriu os braços para o salão. Para os robôs dançando, para os soldados das sombras servindo petiscos, para o barril do tamanho de um carro, para a mesa de ouro com pés de leão, para Kratos e a costela, para Sylvie pendurada no lustre, para a professora Glory segurando uma cerveja.
+
+**Kathyln Glayder:**
+
+— Professora Glory?
+
+**Professora Glory:**
+
+— Senhorita Glayder. Eu estou dando aula para o segundo ano neste exato momento.
+
+**Kathyln Glayder:**
+
+— A senhora está aqui.
+
+**Professora Glory:**
+
+— Eu estou em dois lugares. É uma técnica avançada. Não tente em casa.
+
+Arthur abriu os braços.
+
+**Arthur:**
+
+— Bom, já que chegaram, sejam bem-vindos! Querem clone?
+
+**Kathyln Glayder:**
+
+— Eu...
+
+Ela olhou para Curtis. Curtis sorriu para ela do jeito que irmão mais velho sorri quando sabe que ganhou.
+
+**Kathyln Glayder:**
+
+— ...Quero.
+
+Em dois minutos, cinco estudantes de madeira subiam pelo elevador para suas respectivas salas de aula. O clone de Feyrith saiu ajeitando o cabelo no reflexo da porta. O de Theodore bateu a cabeça no batente. O de Doradrea saiu reclamando. Os originais ficaram olhando.
+
+**Doradrea Oreguard:**
+
+— Eu não reclamo tanto assim.
+
+**Theodore, Feyrith, Kathyln e Lilia, juntos:**
+
+— Reclama.
+
+Arthur apontou para a mesa dos estudantes que Gilgamesh tinha mandado montar ao lado da mesa dourada: uma mesa de prata, menor, cheia de jarras de suco, refrigerante de várias cores, doces de três mundos diferentes e um baralho de cartas com desafios escritos à mão por Misha e Sasha.
+
+**Arthur:**
+
+— Só não mexam nas coisas com luz vermelha.
+
+Theodore já estava com a mão estendida em direção a uma caixa de metal com luz vermelha encostada na parede.
+
+**Theodore Maxwell:**
+
+— Por quê?
+
+**Arthur:**
+
+— Porque o Ratchet fica muito irritado.
+
+**Ratchet (do outro lado do salão, sem levantar a cabeça):**
+
+— NÃO ENCOSTEM NOS MEUS EQUIPAMENTOS!
+
+Theodore recolheu a mão como se tivesse levado um choque.
+
+**Theodore Maxwell:**
+
+— Entendido.
+
+Lilia se aproximou de Tessia, que estava sentada na mesa de prata com um copo de suco de laranja e os olhos grudados em Arthur. As duas trocaram um olhar rápido.
+
+**Tessia:**
+
+— Oi, Lilia.
+
+**Lilia Helstea:**
+
+— Oi, Tessia. Ele tá bem?
+
+**Tessia:**
+
+— Ele me chamou de amor e me beijou na frente de trezentas pessoas.
+
+Lilia arregalou os olhos.
+
+**Lilia Helstea:**
+
+— Ele tá muito bem, então.
+
+**Tessia:**
+
+— Ele tá muito bêbado.
+
+**Lilia Helstea:**
+
+— Dá no mesmo, com o Arthur.
+
+Tessia quase riu. Quase.
+
+### protocolo de ocultação: Xyrus desaparece
+
+Lá pelo meio da tarde, a festa tinha crescido tanto que o galpão parecia pequeno. E o barulho tinha crescido junto.
+
+Jarvis foi o primeiro a avisar, pela voz calma que saía de todos os alto-falantes do nível ao mesmo tempo, por baixo da música.
+
+**Jarvis:**
+
+— *Senhor Slayer, permita-me uma observação. Os sensores de superfície estão registrando vibrações no pátio leste da academia. Dois guardas da cidade pararam perto da entrada da ala da Baluarte para encostar o ouvido no chão. Um deles disse, e eu cito, "acho que tem um dragão preso aqui embaixo".*
+
+**Sylvie (mentalmente, do lustre):**
+
+*Não fui eu.*
+
+O Slayer, que estava em pé ao lado da mesa dourada, virou o capacete para o palco.
+
+Kojou já estava olhando de volta. E Asagi já estava com o notebook aberto, com três janelas de mapa e um sorriso que dava medo.
+
+**Kojou Akatsuki:**
+
+— Você tá pensando no mesmo que eu?
+
+**Asagi Aiba:**
+
+— Depende. Você tá pensando em transformar a festa num evento de escala urbana?
+
+**Kojou Akatsuki:**
+
+— Exatamente.
+
+**Asagi Aiba:**
+
+— Eu sabia. Eu já deixei o roteiro de Itogami pronto desde ontem.
+
+Kojou chamou Tatsuya Shiba, que estava na mesa da JULIETT bebendo chá enquanto a irmã, Miyuki, servia a xícara dele com uma delicadeza perigosa. Tatsuya chamou Tony Stark, que estava no bar tentando ensinar um integrante da ECHO a fazer um martíni do jeito certo. Em três minutos, os quatro estavam em volta de um mapa holográfico de Xyrus projetado em cima da mesa de pôquer, empurrando fichas de lado.
+
+**Tony Stark:**
+
+— Então, deixa eu entender. Vocês querem recriar o evento de Itogami. Numa cidade flutuante. Cheia de magos.
+
+**Kojou Akatsuki:**
+
+— Com algumas melhorias.
+
+**Asagi Aiba:**
+
+— Ele quer dizer muitas melhorias.
+
+**Tatsuya Shiba:**
+
+— Xyrus não é Itogami. Precisamos considerar a população civil, o fluxo de ar das montanhas e as barreiras da academia. E a cidade flutua. Se a névoa ficar pesada demais, ela escorre pelas bordas.
+
+**Tony Stark:**
+
+— Então a gente faz ela leve. Nitrogênio resfriado, mas não criogênico. Nada que congele nariz de ninguém. A Asagi controla a dispersão pelos bueiros e pelas calhas, o Tatsuya estabiliza com magia para ela não descer pela borda da cidade, e eu coloco um campo de cancelamento acústico em cada prédio aleatório de Xyrus. Se todo prédio emitir o mesmo vazio sonoro, a nossa festa vira só mais um vazio no mapa.
+
+**Asagi Aiba:**
+
+— A gente esconde a nossa anomalia dentro de uma anomalia ainda maior.
+
+**Deadpool:**
+
+— Eu voto para colocar um dragão holográfico no céu.
+
+**Tony Stark:**
+
+— Você não vota.
+
+**Deadpool:**
+
+— Ditadura tecnológica!
+
+O Slayer chegou na mesa de pôquer. O chapéu dourado ainda estava no capacete. Ninguém comentou.
+
+**Doom Slayer:**
+
+— Qual é o plano?
+
+**Kojou Akatsuki:**
+
+— Névoa na cidade inteira. Isolamento acústico. Sons falsos espalhados pelos bairros. Ninguém consegue achar a origem do barulho, e o pátio da Baluarte vira só mais um lugar onde não dá para ver nada.
+
+**Doom Slayer:**
+
+— Sem colocar nenhum civil em risco.
+
+**Tatsuya Shiba:**
+
+— Não há risco. Temperatura acima de dez graus, oxigênio normal, nenhuma propriedade tóxica. As carruagens vão parar, as aulas vão ser suspensas, e no máximo alguém vai tropeçar num banco de praça.
+
+**Tony Stark:**
+
+— Eu coloco drones da BRAVO acompanhando qualquer pessoa que fique perdida na rua. Ninguém se machuca.
+
+**Arthur (pendurado no ombro do Dante, de longe):**
+
+— Então tá decidido?
+
+**Doom Slayer:**
+
+— Não.
+
+**Arthur:**
+
+— Por quê?
+
+**Doom Slayer:**
+
+— Porque você está proibido de coordenar qualquer coisa hoje.
+
+**Arthur:**
+
+— Eu nem fiz nada!
+
+**Dante:**
+
+— Essa é a parte preocupante.
+
+O Slayer ficou olhando o mapa por alguns segundos. Depois olhou para Anos, que tinha acompanhado tudo da mesa dourada com um sorriso no canto da boca.
+
+**Anos Voldigoad:**
+
+— Você disse que esse aqui estava mais calmo que o outro.
+
+**Doom Slayer:**
+
+— Estava.
+
+**Anos Voldigoad:**
+
+— Você disse que a gente não tinha transformado Xyrus inteira em neblina.
+
+**Doom Slayer:**
+
+— Não tinha.
+
+Ele se virou para Kojou.
+
+**Doom Slayer:**
+
+— Autorizado. Se algum civil for colocado em perigo, acaba na hora.
+
+**Deadpool:**
+
+— Que discurso bonito. Quase chorei.
+
+**Doom Slayer:**
+
+— Você está na lista de pessoas que vão limpar o salão sozinhas amanhã.
+
+**Deadpool:**
+
+— Agora chorei de verdade.
+
+As equipes técnicas da Baluarte saíram da festa como se tivessem sido chamadas para uma operação de verdade, e de certa forma tinham sido. Integrantes da ALFA e da CHARLIE subiram pelo elevador de carga com cilindros de nitrogênio disfarçados de caixas de manutenção. A BRAVO soltou drones do tamanho de pardais pelos dutos de ventilação. A JULIETT, com Tatsuya na frente, assumiu as runas de estabilização nas bordas da cidade. A KILO, com Asagi no comando, entrou nos sistemas de iluminação pública de Xyrus por uma porta lógica que ela jurava ter achado "sem querer". Nenhum veículo saiu da Infinity Dreadnought. Não precisava.
+
+Às quatro e meia da tarde, nos relógios de rua de Xyrus, nas calhas dos telhados, nas grades dos bueiros e nas fontes da praça central, um silvo baixo começou a sair.
+
+E a névoa veio.
+
+Branca, densa, fria sem ser gelada, subindo das ruas como leite derramado. Em dois minutos, as torres da academia viraram silhuetas. Em cinco, as lanternas mágicas da avenida principal eram só manchas amarelas suspensas no nada. Em dez, não dava para ver a própria mão esticada na frente do rosto. As carruagens pararam. Os comerciantes fecharam as portas. Um mago de terceiro ano tentou dissipar a névoa com uma rajada de vento e ela voltou em segundos, como se tivesse vontade própria. E, por cima de tudo, de pontos diferentes da cidade, começaram a vir sons: um estrondo no bairro norte, um sino no bairro sul, o que parecia uma banda de metais tocando ao longe numa praça vazia.
+
+Ninguém conseguia dizer de onde vinha nada.
+
+Seis andares abaixo do pátio leste da Academia Xyrus, Kratos colocou mais lenha na churrasqueira.
+
+### o prédio fantasma
+
+Na diretoria da academia, Cynthia Goodsky estava de pé diante da janela, olhando para o branco absoluto do lado de fora.
+
+Os relatórios chegavam em papéis apressados, trazidos por funcionários de cabelo úmido de névoa. As carruagens estavam paradas. Os portões da cidade tinham fechado por segurança. Os sensores de mana da academia não mostravam nada. Nenhum feitiço de grande escala. Nenhuma assinatura de criatura. Nenhum ataque.
+
+Só névoa.
+
+**Funcionário:**
+
+— Diretora, não conseguimos identificar a origem. Os sensores mostram uma alteração atmosférica na cidade inteira, mas nenhuma anomalia de mana convencional. É como se o próprio céu tivesse decidido descer.
+
+**Cynthia Goodsky:**
+
+— E os alunos?
+
+**Funcionário:**
+
+— Nas salas, diretora. Todos presentes. As aulas da tarde foram suspensas por segurança e os alunos estão sendo encaminhados aos dormitórios.
+
+Cynthia ficou em silêncio. Os alunos estavam todos presentes. Tudo em ordem. Nada fora do lugar.
+
+Era exatamente isso que a incomodava.
+
+**Cynthia Goodsky:**
+
+— E a ala da Baluarte?
+
+O funcionário mexeu nos papéis.
+
+**Funcionário:**
+
+— Um dos guardas foi até lá há meia hora, diretora. Disse que estava... vazia. Corredores acesos, quartos abertos, nenhuma pessoa. Ele bateu em algumas portas e ninguém respondeu.
+
+**Cynthia Goodsky:**
+
+— Vazia.
+
+**Funcionário:**
+
+— Ele também disse que ouviu um dragão. Mas depois disse que podia ter sido o estômago dele.
+
+Cynthia fechou os olhos por um instante e massageou as têmporas.
+
+**Cynthia Goodsky:**
+
+— Arthur...
+
+Ela não sabia por que tinha falado o nome dele. Não tinha nenhuma prova. Tinha só um pressentimento muito ruim, um cheiro estranho de carne assada vindo de algum lugar que ela não conseguia identificar, e a certeza de quem já tinha sido diretora tempo suficiente para saber quando estava sendo enganada com perfeição.
+
+### a revelação no salão
+
+No galpão, Asagi projetou na parede do fundo uma imagem ao vivo de Xyrus vista de cima, captada por um drone da BRAVO acima das nuvens. A cidade flutuante inteira tinha desaparecido num algodão branco. Só a ponta das torres mais altas da academia aparecia, como mastros de navio afundado.
+
+O salão aplaudiu. Kojou fez uma reverência.
+
+A professora Glory ficou olhando para a projeção com o copo parado a meio caminho da boca.
+
+**Professora Glory:**
+
+— Vocês... cobriram Xyrus inteira?
+
+**Kojou Akatsuki:**
+
+— Exatamente.
+
+**Professora Glory:**
+
+— Isso é uma brincadeira?
+
+**Asagi Aiba:**
+
+— É uma recriação histórica.
+
+**Claire Bladeheart:**
+
+— Isso não é uma resposta.
+
+**Curtis Glayder:**
+
+— É uma resposta muito típica da Baluarte.
+
+Kathyln estava olhando a projeção com os olhos arregalados.
+
+**Kathyln Glayder:**
+
+— Meu irmão veio para cá para fugir de uma aula e acabou participando de um evento que sumiu com a cidade inteira.
+
+**Curtis Glayder:**
+
+— Eu não sabia que isso ia acontecer.
+
+**Kathyln Glayder:**
+
+— Você nunca sabe de nada.
+
+**Feyrith Ivsaar III:**
+
+— Devo admitir que jamais imaginei que uma organização pudesse transformar uma capital inteira em cenário de festa.
+
+**Doradrea Oreguard:**
+
+— Isso vai dar problema.
+
+**Theodore Maxwell:**
+
+— Provavelmente.
+
+**Lilia Helstea:**
+
+— Mas é lindo.
+
+Era lindo. Visto de cima, o branco brilhava dourado com o sol da tarde, e as torres da academia pareciam sair de um mar de nuvens.
+
+Tessia se virou para Arthur, que estava sentado em cima do encosto do sofá, com Sylvie de volta ao ombro dele.
+
+**Tessia:**
+
+— Você sabia que eles iam fazer isso?
+
+Arthur abriu um sorriso.
+
+**Arthur:**
+
+— Não.
+
+**Tessia:**
+
+— Arthur.
+
+**Arthur:**
+
+— Tá bom, talvez.
+
+**Tessia:**
+
+— Você tá envolvido.
+
+**Arthur:**
+
+— Eu sou apenas um participante.
+
+**Claire Bladeheart:**
+
+— Ele tá envolvido.
+
+**Elijah:**
+
+— Ele tá muito envolvido.
+
+**Arthur:**
+
+— Traidores. Todos vocês.
+
+**Sylvie (mentalmente):**
+
+*Você sugeriu o dragão holográfico ontem à noite. Eu ouvi.*
+
+**Arthur (pensando):**
+
+*E o Stark vetou. Então tecnicamente eu não fiz nada.*
+
+### o banquete
+
+Com a cidade escondida e o barulho disfarçado, a Baluarte parou de se segurar.
+
+A equipe MIKE trouxe a comida. Não era um jantar. Era uma invasão de comida. Mesas e mais mesas foram se enchendo de carne assada, espetos de monstros de mana que a SIERRA tinha caçado nas montanhas da Muralha, pães redondos de Dicathen, arroz frito de outro mundo, tacos, pizzas que Master Chief olhava com um interesse muito suspeito, bolos de três andares, frutas que brilhavam no escuro e uma panela de ensopado tão grande que Theodore teria cabido dentro.
+
+E, no centro de tudo, havia Kratos.
+
+O espartano tinha forjado ele mesmo a churrasqueira numa tarde qualquer da semana anterior, com metal que ninguém sabia de onde vinha, e agora estava diante dela como um ferreiro diante da bigorna. Usava as Lâminas do Caos para fatiar costelas de uma besta de mana de classe A que a SIERRA tinha abatido na Clareira das Bestas. Virava a carne com as correntes. Temperava com sal grosso que jogava de uma altura absurda. E não falava com ninguém.
+
+**Dante:**
+
+— Kratos, você tá levando isso muito a sério.
+
+**Kratos:**
+
+— Carne mal preparada é um insulto à besta que morreu por ela.
+
+**Arthur:**
+
+— Concordo.
+
+**Dante:**
+
+— Você concorda com qualquer coisa que envolva comida.
+
+**Arthur:**
+
+— Exatamente.
+
+Kratos estendeu um pedaço de costela espetado na ponta de uma das lâminas. Arthur pegou, mordeu, fechou os olhos e gemeu.
+
+**Arthur:**
+
+— Kratos. Casa comigo.
+
+**Kratos:**
+
+— Não.
+
+**Arthur:**
+
+— Pensa com carinho.
+
+**Kratos:**
+
+— Não.
+
+Theodore Maxwell se aproximou da churrasqueira com o prato estendido e a reverência de um peregrino diante de um templo. Kratos olhou para ele. Olhou para o tamanho dele. Olhou para o prato.
+
+E colocou uma costela inteira no prato do garoto, que quase caiu de joelhos com o peso.
+
+**Kratos:**
+
+— Coma. Você está fraco.
+
+**Theodore Maxwell (com lágrimas nos olhos):**
+
+— Sim, senhor.
+
+Do outro lado do salão, Thomas Andre tinha começado uma competição de quem comia mais espetos com os irmãos Kaidonovsky, e Liu Zhigang tentava, sem sucesso, explicar que três pessoas com corpos daquele tamanho não deveriam disputar nada que envolvesse estômago. Raleigh Becket e Mako Mori discutiam qual carne tinha ficado melhor. Sung Jin-Woo, discretamente, dava pedaços de carne para uma sombra no chão que mastigava com um barulho alegre. Gilgamesh comia sentado numa cadeira de ouro, com guardanapo de seda no colo. Wesker comia uma salada.
+
+E Sylvie desceu do ombro de Arthur, foi até a churrasqueira, sentou na frente de Kratos e olhou para ele com os olhos amarelos enormes.
+
+Kratos olhou para baixo.
+
+Sylvie continuou olhando.
+
+Kratos suspirou e colocou uma costela inteira na frente dela.
+
+**Sylvie (mentalmente):**
+
+*Eu gosto dele.*
+
+**Arthur (pensando):**
+
+*Todo mundo gosta do Kratos quando ele dá comida.*
+
+### o festival da consciência residual
+
+Quando a noite chegou, Deadpool subiu no balcão principal usando um avental manchado de gordura que dizia "BEIJE O COZINHEIRO (OU ME DÊ UMA CHIMICHANGA)" e um megafone que Stark tinha ligado num amplificador de cinquenta mil watts sem que ninguém autorizasse.
+
+**Deadpool:**
+
+— ATENÇÃO, SEUS DEGENERADOS INTERDIMENSIONAIS!
+
+O teto vibrou. Um pedaço de confete caiu de um cano.
+
+**Deadpool:**
+
+— Dou início ao evento principal da noite! O DESAFIO DA CONSCIÊNCIA RESIDUAL! O objetivo é simples: quem beber mais e continuar consciente o suficiente para lembrar amanhã de todas as merdas que fez, GANHA! Teremos quedas de braço entre panteões! Pôquer de alto risco! E o verdadeiro ou desafio continua valendo, com as regras dobradas do nosso querido Arthur!
+
+**Arthur:**
+
+— OBRIGADO!
+
+**Doom Slayer:**
+
+— Não agradeça. Isso não foi elogio.
+
+**Deadpool:**
+
+— Primeira etapa: queda de braço! E os primeiros desafiantes são... um meio-demônio que fala demais contra um deus que fala de menos!
+
+Dante já estava de pé, estalando o pescoço.
+
+**Dante:**
+
+— Uma queda de braço. Vamos ver se o grandão ainda consegue vencer alguma coisa além de monstros.
+
+Kratos largou as lâminas na grelha, limpou as mãos na tanga e foi até a mesa que Tatsuya e Stark tinham reforçado com placas de liga metálica da Infinity.
+
+**Kratos:**
+
+— Tem certeza de que deseja isso?
+
+**Dante:**
+
+— Completamente.
+
+**Arthur:**
+
+— EU QUERO VER!
+
+**Vergil:**
+
+— Você deveria estar sentado.
+
+**Arthur:**
+
+— Eu estou sentado por dentro.
+
+**Dante:**
+
+— Essa frase não faz sentido.
+
+**Arthur:**
+
+— Nem a sua cara.
+
+Os dois apoiaram os cotovelos na mesa. As mãos se apertaram. Gilgamesh, como árbitro autoproclamado, colocou a taça de ouro em cima das mãos dos dois.
+
+**Gilgamesh:**
+
+— Comecem.
+
+Por alguns segundos, nada aconteceu.
+
+Depois a mesa começou a gemer. As placas de liga da Infinity, feitas para aguentar disparo de canhão, foram se curvando para baixo no ponto onde os cotovelos estavam. Uma rachadura fina correu pelo tampo. As luzes do salão piscaram.
 
 Dante sorriu.
 
 **Dante:**
 
-"Você vai perder dinheiro."
+— Tá sentindo?
 
-Os dois voltaram para a mesa.
-
-A partida começou.
-
-Dante fez a primeira jogada.
-
-Arthur fez a segunda.
-
-Na terceira, Dante tentou usar um ângulo que parecia impossível.
-
-A bola bateu em duas laterais, passou por trás de outra e caiu no buraco.
-
-Arthur ficou olhando.
-
-**Arthur:**
-
-"Isso foi sorte."
+Kratos não respondeu.
 
 **Dante:**
 
-"Foi talento."
+— É o medo.
 
-**Arthur:**
+**Kratos:**
 
-"Foi uma tentativa de fraude."
+— Não.
 
-Vergil, sentado próximo, finalmente resolveu participar.
+Dante forçou. As veias do pescoço dele saltaram. O olho dele brilhou vermelho por um segundo, a parte demoníaca subindo à superfície. A rachadura na mesa se abriu em três.
 
-**Vergil:**
+Kratos continuou imóvel. Imóvel por um minuto. Por dois. Por cinco. O salão inteiro gritava, metade torcendo por Dante, metade por Kratos, e Deadpool narrando como locutor de luta de boxe.
 
-"Ele treinou essa jogada."
+No décimo minuto, Kratos respirou fundo, uma única vez, e empurrou.
 
-Arthur virou-se.
+A mão de Dante bateu na mesa, e a mesa partiu ao meio.
 
-**Arthur:**
-
-"Você está defendendo ele?"
-
-**Vergil:**
-
-"Não. Estou dizendo que ele é tão desonesto que precisou treinar."
-
-Dante abriu os braços.
+As duas metades caíram para os lados. Dante ficou ajoelhado no meio dos destroços, com a mão ainda presa na do Kratos.
 
 **Dante:**
 
-"Família é uma coisa linda."
-
-### as histórias que deveriam permanecer esquecidas
-
-A segunda parte da rodada foi dedicada às histórias vergonhosas.
-
-Deadpool havia preparado uma lista.
-
-Ninguém sabia de onde tinha conseguido as informações.
-
-Ninguém quis perguntar.
-
-**Deadpool:**
-
-"Agora chegou o momento mais importante da noite. Histórias que os envolvidos gostariam de apagar da existência."
-
-Arthur ergueu a garrafa.
+— EU TAVA TESTANDO!
 
 **Arthur:**
 
-"Isso parece interessante."
+— HAHAHAHA! TESTANDO O QUÊ? A MESA?
 
-**Deadpool:**
+**Vergil:**
 
-"Começaremos com Adam Krensh e Jasmine Flamesworth!"
+— Você perdeu.
 
-Adam, que estava sentado próximo a uma das mesas, virou-se imediatamente.
+**Dante:**
 
-**Adam Krensh:**
+— Eu sei!
 
-"Não."
-
-Jasmine começou a rir.
-
-**Jasmine Flamesworth:**
-
-"Ah, não. Agora eu quero ouvir."
-
-**Deadpool:**
-
-"Senhoras e senhores, apresento o lendário incidente da toupeira com chifre!"
-
-Uma gargalhada percorreu o salão.
-
-Adam fechou os olhos.
-
-**Adam Krensh:**
-
-"Eu vou matar alguém."
-
-**Jasmine Flamesworth:**
-
-"Você não vai matar ninguém. Vai contar a história."
-
-Deadpool abriu os braços.
-
-**Deadpool:**
-
-"Em uma determinada exploração de masmorra, uma criatura extremamente perigosa apareceu. Era pequena, tinha um chifre e, aparentemente, possuía uma habilidade especial: fazer um guerreiro experiente esquecer como se usa as pernas."
-
-Arthur começou a rir.
+E então, sem nenhum motivo aparente, Dante pulou de pé, pegou um barril inteiro de cerveja nórdica, levantou acima da cabeça, virou dentro da boca e, quando terminou, começou a tocar uma guitarra imaginária em cima dos destroços da mesa, como se tivesse ganhado.
 
 **Arthur:**
 
-"Não..."
+— Ele perdeu e tá comemorando!
 
-**Jasmine Flamesworth:**
+**Vergil:**
 
-"Sim."
-
-Adam apontou para ela.
-
-**Adam Krensh:**
-
-"Você prometeu que nunca mais ia falar disso."
-
-**Jasmine Flamesworth:**
-
-"Eu prometi não contar para pessoas que não conheciam a história. Agora estamos entre amigos."
-
-**Adam Krensh:**
-
-"Isso não é uma defesa."
-
-**Jasmine Flamesworth:**
-
-"A toupeira apareceu. Adam olhou. A criatura avançou alguns centímetros. Ele deu um passo para trás, perdeu o equilíbrio e caiu sentado."
-
-**Deadpool:**
-
-"E não foi só isso!"
-
-Jasmine estava quase sem conseguir falar de tanto rir.
-
-**Jasmine Flamesworth:**
-
-"Ele se assustou tanto que..."
-
-Adam levantou-se.
-
-**Adam Krensh:**
-
-"Chega."
+— É o que ele sempre faz.
 
 **Arthur:**
 
-"Não, não, não. Agora termina."
+— Kratos! Revanche! Eu contra você!
 
-**Jasmine Flamesworth:**
+Kratos olhou para Arthur. Olhou para o braço dele.
 
-"Ele fez xixi nas calças."
+**Kratos:**
 
-O salão explodiu em gargalhadas.
-
-Dante caiu contra a mesa.
-
-Soap precisou apoiar a mão no ombro de Ghost.
-
-Deadpool bateu no próprio joelho.
-
-**Deadpool:**
-
-"UMA TOUPEIRA! UMA TOUPEIRA COM CHIFRE!"
-
-**Adam Krensh:**
-
-"Eu estava em uma situação de risco!"
+— Não.
 
 **Arthur:**
 
-"Você estava em risco de ser atacado por um animal que provavelmente caberia dentro de uma mochila!"
+— Nem tentei!
 
-**Adam Krensh:**
+**Kratos:**
 
-"Você não estava lá!"
+— Não.
+
+### a segunda etapa: o pôquer dos pilotos
+
+A segunda etapa era o pôquer. Kojou, que tinha passado a tarde inteira se gabando de que um Quarto Progenitor não perdia em jogo nenhum, sentou na mesa redonda de feltro verde de frente para os pilotos dos Jaegers: Raleigh Becket, Mako Mori, os irmãos Kaidonovsky e Herc Hansen.
+
+**Kojou Akatsuki:**
+
+— Agora eu quero ver quem joga pôquer de verdade.
+
+**Raleigh Becket:**
+
+— Tem certeza?
+
+**Kojou Akatsuki:**
+
+— Tenho. Eu sou o Quarto Progenitor. Eu não vou perder para um jogo de cartas.
 
 **Arthur:**
 
-"E ainda bem! Eu teria tirado uma foto!"
+— Foi exatamente o que o Dante disse antes de perder a queda de braço.
 
-Jasmine não conseguia parar de rir.
+**Dante:**
 
-**Jasmine Flamesworth:**
+— Cala a boca!
 
-"Ele passou o resto da exploração tentando convencer todo mundo de que tinha sido uma reação tática."
+A partida durou uma hora. Kojou ganhou as primeiras mãos e começou a cantar vitória. Depois perdeu duas. Depois ganhou uma. E então, numa mão com o pote cheio de fichas, Mako Mori olhou para ele por cima das cartas, sem mudar nada no rosto, e subiu tudo.
 
-**Deadpool:**
+Kojou pagou.
 
-"Retirada estratégica por via urinária!"
+Mako virou as cartas. Um par de dois.
 
-Adam sentou-se novamente e escondeu o rosto nas mãos.
+Kojou virou as dele. Nada.
 
-**Adam Krensh:**
+Ele ficou olhando.
 
-"Eu odeio esta organização."
+**Kojou Akatsuki:**
+
+— Você tava blefando.
+
+**Mako Mori:**
+
+— Sim.
+
+**Kojou Akatsuki:**
+
+— E eu caí.
+
+**Raleigh Becket:**
+
+— Bem-vindo ao jogo.
+
+**Arthur:**
+
+— HAHAHAHA! O Progenitor foi derrotado por um par de dois!
+
+**Kojou Akatsuki:**
+
+— Eu ainda posso recuperar!
+
+**Mako Mori:**
+
+— Pode tentar.
+
+Ele tentou. Perdeu de novo. Deadpool prometeu registrar a derrota em todos os arquivos da Baluarte, com cópia para a Asagi, que já estava gravando.
+
+### a Baluarte não esquece
+
+Lá pelas dez da noite, o jogo já tinha deixado de ser competição de bebida e virado um tribunal de histórias vergonhosas.
+
+A mesa dourada estava cercada por gente de todas as equipes. Agente 47 estava sentado em silêncio, careca brilhando debaixo das luzes, com um copo de água com gás. Lindow Amamiya, da QUEBEC, tentava manter alguma organização e já tinha perdido a batalha havia duas horas. Hajime Nagumo observava tudo ao lado de Yue, com um braço apoiado no encosto da cadeira dela. Rokuro Enmado e Benio Adashino, da PAPA, discutiam qual dos dois tinha mais histórias constrangedoras do outro.
+
+Arthur bateu a garrafa na mesa.
+
+**Arthur:**
+
+— Beleza. Agora eu quero uma história de cada equipe.
 
 **Doom Slayer:**
 
-"Todos nós."
-
-### Sylvie apresenta sua versão dos fatos
-
-A próxima vítima foi Arthur.
-
-Deadpool virou-se lentamente para ele.
-
-**Deadpool:**
-
-"Ah, agora temos uma história muito especial."
-
-Arthur estreitou os olhos.
+— Não.
 
 **Arthur:**
 
-"Não."
-
-**Deadpool:**
-
-"Sim."
-
-**Arthur:**
-
-"Não."
-
-**Deadpool:**
-
-"Senhoras e senhores, todos conhecem Sylvie. Uma criatura poderosa, extremamente inteligente e capaz de assustar pessoas muito mais fortes do que ela."
-
-Sylvie estava próxima de Arthur.
-
-Ela olhou para Deadpool.
-
-**Deadpool:**
-
-"Mas poucas pessoas conhecem o episódio do banho."
-
-Arthur congelou.
-
-**Arthur:**
-
-"Você não vai fazer isso."
-
-**Dante:**
-
-"Que banho?"
-
-**Soap:**
-
-"Que história?"
-
-**Arthur:**
-
-"Não tem história nenhuma."
-
-Deadpool ignorou.
-
-**Deadpool:**
-
-"Em determinado momento, nosso protagonista decidiu que seria uma boa ideia dar banho em Sylvie."
-
-Arthur colocou a mão sobre o rosto.
-
-**Deadpool:**
-
-"O problema é que Sylvie não estava particularmente interessada em participar da experiência."
-
-Sylvie virou o rosto para Arthur.
-
-**Sylvie (mentalmente):**
-
-*Você está pensando em contar essa história?*
-
-Arthur respondeu imediatamente.
-
-**Arthur (mentalmente):**
-
-*Não fui eu que comecei.*
-
-**Sylvie (mentalmente):**
-
-*Você foi quem caiu dentro da bacia.*
-
-Arthur fechou os olhos.
-
-**Arthur (mentalmente):**
-
-*Obrigado pela colaboração.*
-
-**Sylvie (mentalmente):**
-
-*De nada.*
-
-Deadpool continuou.
-
-**Deadpool:**
-
-"Segundo informações altamente confiáveis, Sylvie tentou escapar, Arthur perdeu o equilíbrio e acabou dentro da própria bacia."
-
-**Dante:**
-
-"Espera. Você caiu dentro da bacia?"
-
-**Arthur:**
-
-"Foi um acidente."
-
-**Soap:**
-
-"Você caiu dentro de uma bacia tentando dar banho em um dragão?"
-
-**Arthur:**
-
-"Sim, porra!"
-
-**Deadpool:**
-
-"Uma operação de higiene que terminou com um humano adulto em espírito e uma criança em corpo sendo derrotado por uma criatura que não queria tomar banho."
-
-**Arthur:**
-
-"Eu vou quebrar esse microfone na sua cabeça."
-
-**Dante:**
-
-"Essa é uma das melhores histórias que já ouvi."
-
-Sylvie continuou olhando para Arthur.
-
-Ele percebeu que havia mais alguma coisa.
-
-**Sylvie (mentalmente):**
-
-*Você também escorregou porque estava tentando me segurar com uma mão e pegar o sabonete com a outra.*
-
-Arthur quase engasgou.
-
-**Arthur (mentalmente):**
-
-*Não precisa acrescentar detalhes.*
-
-**Sylvie (mentalmente):**
-
-*Eu só estou corrigindo a história.*
-
-Arthur pegou a bebida e desviou o olhar.
-
-**Arthur:**
-
-"Próximo!"
-
-### o rei, o capacete e a máquina de vendas
-
-Deadpool caminhou até Master Chief.
-
-**Deadpool:**
-
-"John-117. Verdade ou desafio?"
-
-**Master Chief:**
-
-"Verdade."
-
-**Deadpool:**
-
-"Você já tirou o capacete para comer pizza?"
-
-Chief permaneceu em silêncio.
-
-A pergunta foi tão inesperada que algumas pessoas pararam de conversar.
-
-**Master Chief:**
-
-"Não."
-
-**Deadpool:**
-
-"Essa resposta parece ensaiada."
-
-**Master Chief:**
-
-"Não foi."
-
-**Dante:**
-
-"Então como você come?"
-
-**Master Chief:**
-
-"Não é relevante."
-
-**Arthur:**
-
-"É relevante para a ciência."
-
-**Deadpool:**
-
-"É relevante para a humanidade."
-
-Chief olhou para os dois.
-
-**Master Chief:**
-
-"Próxima pergunta."
-
-**Deadpool:**
-
-"Ele está escondendo alguma coisa!"
-
-**Master Chief:**
-
-"Estou escondendo minha paciência."
-
-A sala riu.
-
-Na outra mesa, Gilgamesh havia começado uma discussão com uma máquina de vendas.
-
-A máquina estava funcionando normalmente.
-
-O problema era que Gilgamesh queria um produto que não estava no compartimento visível.
-
-**Gilgamesh:**
-
-"Você está me dizendo que não possui o item?"
-
-A máquina emitiu um bipe.
-
-**Gilgamesh:**
-
-"Absurdo."
-
-BT virou a cabeça na direção dele.
-
-**BT-7274:**
-
-"Jack Cooper. O indivíduo parece estar discutindo com um equipamento de distribuição automática."
-
-**Jack Cooper:**
-
-"Sim."
-
-**BT-7274:**
-
-"Devo intervir?"
-
-**Jack Cooper:**
-
-"Não. Quero ver até onde isso vai."
-
-Gilgamesh bateu levemente na lateral da máquina.
-
-**Gilgamesh:**
-
-"Eu sou o Rei dos Heróis. Não aceitarei ser derrotado por uma caixa."
-
-A máquina emitiu outro bipe.
-
-**Gilgamesh:**
-
-"Como ousa?"
-
-Arthur começou a rir.
-
-**Arthur:**
-
-"Gilgamesh, você está discutindo com uma máquina de refrigerante!"
-
-**Gilgamesh:**
-
-"Ela começou."
-
-**Arthur:**
-
-"Ela não tem boca!"
-
-**Gilgamesh:**
-
-"Exatamente. É uma adversária covarde."
-
-### uma competição de dança que nunca deveria ter acontecido
-
-Kojou percebeu que a música havia mudado.
-
-Olhou para o painel.
-
-Depois para a pista improvisada.
-
-**Kojou Akatsuki:**
-
-"Temos um novo desafio!"
-
-Deadpool voltou ao microfone.
-
-**Deadpool:**
-
-"Quem aqui acredita que consegue vencer uma competição de dança contra Dante?"
-
-Dante levantou uma mão.
-
-**Dante:**
-
-"Eu."
-
-Vergil fechou o livro que estava segurando.
-
-**Vergil:**
-
-"Ridículo."
-
-**Dante:**
-
-"Está com medo?"
-
-**Vergil:**
-
-"Não."
-
-**Dante:**
-
-"Então vem."
-
-Vergil levantou-se.
-
-A multidão abriu espaço.
-
-Arthur observou a cena.
-
-**Arthur:**
-
-"Isso vai ser bom."
-
-Dante começou com uma sequência exagerada de movimentos, misturando passos de dança, movimentos de combate e gestos que não pareciam pertencer a nenhuma coreografia conhecida.
-
-Bumblebee começou a acompanhar o ritmo.
-
-Vergil esperou a música entrar na parte seguinte.
-
-Então se moveu.
-
-A sequência foi tão precisa que parecia uma coreografia treinada durante anos.
-
-Dante olhou para ele.
-
-**Dante:**
-
-"Desde quando você sabe dançar?"
-
-**Vergil:**
-
-"Desde que você começou a fazer isso errado."
-
-A multidão começou a gritar.
-
-Arthur estava quase dobrado de rir.
-
-**Arthur:**
-
-"ELE ESTAVA ESCONDENDO ISSO!"
-
-Dante tentou acompanhar.
-
-Vergil girou, mudou de direção e terminou a sequência com uma elegância absurda.
-
-O salão explodiu em aplausos.
-
-Dante ficou parado.
-
-Depois apontou para o irmão.
-
-**Dante:**
-
-"Você ensaiou."
-
-**Vergil:**
-
-"Não preciso."
-
-**Dante:**
-
-"Eu vou descobrir onde você treinou."
-
-**Vergil:**
-
-"Boa sorte."
-
-### os desafios continuam
-
-O jogo prosseguiu.
-
-O microfone passou por várias mãos, e cada rodada parecia encontrar uma maneira nova de comprometer a dignidade de alguém.
-
-Anos Voldigoad foi escolhido.
-
-**Deadpool:**
-
-"Anos! Verdade ou desafio?"
-
-**Anos Voldigoad:**
-
-"Verdade."
-
-**Deadpool:**
-
-"Você já usou teletransporte para escapar de uma situação constrangedora?"
-
-Anos olhou para ele.
-
-**Anos Voldigoad:**
-
-"Não."
-
-Uma pausa.
-
-**Arthur:**
-
-"Mentiu."
-
-Anos virou a cabeça.
-
-**Anos Voldigoad:**
-
-"Você não tem provas."
-
-**Arthur:**
-
-"Eu vi você aparecer dentro de um armário porque não queria participar de uma reunião."
-
-A sala começou a rir.
-
-**Anos Voldigoad:**
-
-"Era uma posição estratégica."
-
-**Dante:**
-
-"Você estava escondido dentro de um armário!"
-
-**Anos Voldigoad:**
-
-"Um armário com excelente cobertura."
-
-Deadpool quase derrubou o microfone.
-
-**Deadpool:**
-
-"ELE TRANSFORMOU UM ARMÁRIO EM FORTALEZA!"
-
-Anos pegou a bebida sem demonstrar qualquer emoção.
-
-**Anos Voldigoad:**
-
-"Próximo."
-
-Sung Jin-Woo foi chamado depois.
-
-**Deadpool:**
-
-"Jin-Woo! Desafio!"
-
-**Sung Jin-Woo:**
-
-"Qual?"
-
-**Deadpool:**
-
-"Faça suas sombras dançarem."
-
-Jin-Woo olhou para o chão.
-
-As sombras começaram a se mover.
-
-Primeiro uma.
-
-Depois outra.
-
-Em seguida, dezenas delas apareceram atrás dos participantes, formando uma coreografia perfeitamente sincronizada.
-
-A multidão começou a gritar.
-
-As sombras fizeram uma sequência de passos, giraram e terminaram com uma pose coletiva.
-
-Arthur bateu palmas.
-
-**Arthur:**
-
-"Isso foi muito bom!"
-
-Jin-Woo olhou para ele.
-
-**Sung Jin-Woo:**
-
-"Você pediu para elas aprenderem?"
-
-**Arthur:**
-
-"Não."
-
-**Sung Jin-Woo:**
-
-"Então alguém ensinou."
-
-Deadpool apontou para uma das sombras.
-
-**Deadpool:**
-
-"Essa ali tem mais coordenação que eu!"
-
-A sombra pareceu inclinar a cabeça.
-
-**Arthur:**
-
-"Ela concordou."
-
-### Kratos e a canção proibida
-
-A próxima rodada caiu sobre Kratos.
-
-**Deadpool:**
-
-"Kratos! Verdade ou desafio?"
-
-**Kratos:**
-
-"Desafio."
-
-**Deadpool:**
-
-"Você deve cantar uma música infantil."
-
-O salão ficou em silêncio.
-
-Arthur virou lentamente a cabeça.
-
-**Arthur:**
-
-"Não..."
-
-Dante abriu um sorriso.
-
-**Dante:**
-
-"Isso eu quero ver."
-
-Kratos permaneceu imóvel por alguns segundos.
-
-Depois olhou para Deadpool.
-
-**Kratos:**
-
-"Você escolheu mal."
-
-**Deadpool:**
-
-"Eu escolhi perfeitamente."
-
-Kratos respirou fundo.
-
-E começou a cantar.
-
-Era uma canção simples, com uma melodia tranquila, cantada em um tom grave e sério.
-
-A cena era tão contraditória que ninguém conseguiu manter a compostura.
-
-Arthur estava segurando a mesa para não cair.
-
-Soap tinha se sentado no chão.
-
-Ghost tentava esconder o rosto.
-
-Dante bateu com a mão na própria testa.
-
-Quando Kratos terminou, ficou em silêncio.
-
-**Arthur:**
-
-"Eu nunca mais vou conseguir olhar para você do mesmo jeito."
-
-**Kratos:**
-
-"Melhor assim."
-
-**Deadpool:**
-
-"Precisamos gravar isso."
-
-**Kratos:**
-
-"Não."
-
-**Deadpool:**
-
-"Já foi gravado."
-
-Kratos virou a cabeça lentamente.
-
-Deadpool escondeu o dispositivo atrás das costas.
-
-**Deadpool:**
-
-"Brincadeira."
-
-### Optimus, Bumblebee e uma mensagem importante
-
-Do outro lado do salão, Optimus Prime havia sido chamado para participar.
-
-**Kojou Akatsuki:**
-
-"Optimus! Verdade ou desafio?"
-
-**Optimus Prime:**
-
-"Verdade."
-
-**Kojou Akatsuki:**
-
-"Você já tentou transmitir uma mensagem importante e acabou tocando música no lugar?"
-
-Optimus permaneceu em silêncio.
-
-Bumblebee começou a emitir sons pelo rádio.
-
-A música que saiu dos alto-falantes era claramente uma gravação antiga de uma festa.
-
-Dante começou a rir.
-
-**Dante:**
-
-"Isso é verdade?"
-
-**Bumblebee:**
-
-"Não fui eu!"
-
-**Optimus Prime:**
-
-"Foi um erro de configuração."
-
-**Arthur:**
-
-"Um erro de configuração que tocou música?"
-
-**Optimus Prime:**
-
-"Sim."
-
-**Deadpool:**
-
-"Qual música?"
-
-Bumblebee respondeu pelo rádio.
-
-O trecho musical começou a tocar.
-
-O salão inteiro acompanhou.
-
-Optimus olhou para o teto.
-
-**Optimus Prime:**
-
-"Eu deveria ter permanecido em silêncio."
-
-### BT-7274 e o problema da porta
-
-Jack Cooper foi chamado para um desafio.
-
-**Deadpool:**
-
-"Jack! Faça BT participar de uma brincadeira."
-
-Jack olhou para o Titã.
-
-**Jack Cooper:**
-
-"Isso é fácil."
-
-BT inclinou a cabeça.
-
-**BT-7274:**
-
-"Estou preparado."
-
-Jack apontou para uma passagem lateral.
-
-**Jack Cooper:**
-
-"Passe por aquela porta sem bater em nada."
-
-BT olhou para a porta.
-
-Depois para o próprio corpo.
-
-**BT-7274:**
-
-"Dimensões incompatíveis."
-
-**Jack Cooper:**
-
-"É por isso que é um desafio."
-
-BT tentou se abaixar.
-
-A estrutura da porta rangeu discretamente.
-
-Todos ficaram olhando.
-
-**BT-7274:**
-
-"Conclusão: a porta não foi projetada para minha estrutura."
-
-**Jack Cooper:**
-
-"Você conseguiu."
-
-**BT-7274:**
-
-"Não atravessei."
-
-**Jack Cooper:**
-
-"Mas não derrubou nada."
-
-Arthur levantou a garrafa.
-
-**Arthur:**
-
-"Vitória técnica!"
-
-BT virou a cabeça.
-
-**BT-7274:**
-
-"Vitória aceita."
-
-### a chegada dos convidados inesperados
-
-O elevador abriu novamente.
-
-Dessa vez, um pequeno grupo apareceu.
-
-Kathyln Glayder foi a primeira a sair.
-
-Ela observou o salão, depois procurou o irmão.
-
-Assim que viu Curtis, caminhou diretamente até ele.
-
-**Kathyln Glayder:**
-
-"Você nem me convidou!"
-
-Curtis fechou os olhos por um instante.
-
-**Curtis Glayder:**
-
-"Kathyln..."
-
-**Kathyln:**
-
-"Não, não começa. Você estava aqui e nem se deu ao trabalho de me avisar?"
-
-**Curtis:**
-
-"Eu não sabia que você queria vir."
-
-**Kathyln:**
-
-"Agora você sabe."
-
-Atrás dela estavam Feyrith Ivsaar III, Theodore Maxwell, Doradrea Oreguard e Lilia Helstea.
-
-Arthur olhou para o grupo.
-
-**Arthur:**
-
-"Olha só. A festa está ganhando convidados."
-
-**Lilia Helstea:**
-
-"Eu ouvi a música do outro lado do alojamento."
-
-**Theodore Maxwell:**
-
-"Eu ouvi uma discussão sobre uma toupeira."
-
-Adam, que estava perto da mesa, virou a cabeça imediatamente.
-
-**Adam Krensh:**
-
-"Quem contou?"
-
-**Theodore:**
-
-"Não sei. Mas parece uma história excelente."
-
-Jasmine começou a rir novamente.
-
-**Kathyln:**
-
-"Que história?"
-
-**Arthur:**
-
-"Você chegou na hora certa."
-
-**Curtis Glayder:**
-
-"Não encoraja."
-
-Feyrith olhou para a decoração.
-
-**Feyrith Ivsaar III:**
-
-"Devo admitir que a organização deste evento é bastante impressionante."
-
-Deadpool apareceu atrás dele.
-
-**Deadpool:**
-
-"Você está preparado para perder a dignidade?"
-
-Feyrith endireitou a postura.
-
-**Feyrith Ivsaar III:**
-
-"Não vejo por que isso aconteceria."
-
-**Arthur:**
-
-"Essa frase vai envelhecer muito mal."
-
-Doradrea observou a mesa de jogos.
-
-**Doradrea Oreguard:**
-
-"Existe alguma competição?"
-
-**Deadpool:**
-
-"Agora existe."
-
-Lilia aproximou-se de Arthur.
-
-**Lilia Helstea:**
-
-"Você está mesmo bem?"
-
-Arthur olhou para ela.
-
-**Arthur:**
-
-"Estou ótimo."
-
-Lilia olhou para a garrafa.
-
-**Lilia:**
-
-"Não parece."
-
-**Arthur:**
-
-"É o meu rosto normal."
-
-Tessia, que ainda estava tentando processar o beijo, aproximou-se do grupo.
-
-Kathyln percebeu.
-
-**Kathyln:**
-
-"Você está bem, Tessia?"
-
-**Tessia:**
-
-"Estou. Só estou tentando entender como essa festa começou."
-
-**Arthur:**
-
-"Com uma ideia excelente."
-
-**Elijah:**
-
-"Uma ideia péssima."
-
-**Arthur:**
-
-"Você está convidado a discordar em silêncio."
-
-### a rodada dos estudantes
-
-Deadpool anunciou uma nova rodada.
-
-**Deadpool:**
-
-"Agora vamos descobrir se os estudantes de Xyrus têm coragem!"
-
-Kathyln cruzou os braços.
-
-**Kathyln:**
-
-"Eu tenho."
-
-**Curtis:**
-
-"Você não precisa provar nada."
-
-**Kathyln:**
-
-"Não estou provando. Estou participando."
-
-Feyrith foi o primeiro escolhido.
-
-**Deadpool:**
-
-"Verdade ou desafio?"
-
-**Feyrith:**
-
-"Desafio."
-
-Deadpool apontou para a pista.
-
-**Deadpool:**
-
-"Uma dança. Sem magia, sem truques e sem pedir ajuda para ninguém."
-
-Feyrith olhou para a pista.
-
-Depois ajeitou a roupa.
-
-**Feyrith:**
-
-"Isso será simples."
-
-A música começou.
-
-Feyrith deu os primeiros passos com uma elegância impecável. Por alguns segundos, parecia que o desafio seria fácil.
-
-Então a música mudou.
-
-O ritmo ficou completamente diferente.
-
-Feyrith tentou acompanhar.
-
-Seu primeiro passo foi certo.
-
-O segundo também.
-
-No terceiro, ele girou para o lado errado e quase esbarrou em uma cadeira.
-
-Kathyln levou a mão à boca.
-
-**Kathyln:**
-
-"Não acredito."
-
-**Lilia:**
-
-"Ele está tentando."
-
-**Theodore:**
-
-"Está tentando muito."
-
-Feyrith terminou com uma reverência exagerada.
-
-A plateia aplaudiu.
-
-**Feyrith:**
-
-"Foi uma apresentação experimental."
-
-**Arthur:**
-
-"Foi uma apresentação."
-
-**Deadpool:**
-
-"Uma apresentação de alguém que acabou de descobrir a gravidade."
-
-Theodore foi o próximo.
-
-**Deadpool:**
-
-"Verdade ou desafio?"
-
-**Theodore Maxwell:**
-
-"Verdade."
-
-**Deadpool:**
-
-"Você já fingiu entender alguma coisa durante uma explicação para não parecer perdido?"
-
-Theodore olhou para todos.
-
-**Theodore:**
-
-"Isso é praticamente uma habilidade acadêmica."
-
-Tessia começou a rir.
-
-**Claire Bladeheart:**
-
-"Finalmente alguém respondeu com sinceridade."
-
-Doradrea escolheu desafio.
-
-Teve de atravessar a pista equilibrando três objetos enquanto o restante tentava distraí-la com perguntas.
-
-Ela conseguiu.
-
-**Arthur:**
-
-"Boa!"
-
-**Doradrea Oreguard:**
-
-"Eu não vim aqui para perder."
-
-Kathyln recebeu a vez.
-
-**Deadpool:**
-
-"Verdade ou desafio?"
-
-**Kathyln:**
-
-"Verdade."
-
-**Deadpool:**
-
-"Você está realmente irritada porque Curtis não te convidou ou só queria ter o direito de reclamar?"
-
-Kathyln olhou para o irmão.
-
-**Kathyln:**
-
-"Os dois."
-
-Curtis suspirou.
-
-**Curtis Glayder:**
-
-"Eu sabia."
-
-Lilia foi a última.
-
-**Deadpool:**
-
-"Verdade ou desafio?"
-
-**Lilia Helstea:**
-
-"Desafio."
-
-Deadpool pensou por um instante.
-
-Depois apontou para a mesa de sinuca.
-
-**Deadpool:**
-
-"Você vai jogar uma partida contra Arthur."
-
-Lilia olhou para Arthur.
-
-Arthur ergueu uma sobrancelha.
-
-**Arthur:**
-
-"Tem certeza?"
-
-**Lilia:**
-
-"Tenho."
-
-Arthur entregou o taco para ela.
-
-**Arthur:**
-
-"Então vamos lá."
-
-A partida começou.
-
-Arthur tentou jogar de maneira controlada, mas Lilia acabou acertando uma bola em uma sequência inesperada.
-
-A bola caiu no buraco.
-
-O salão reagiu.
-
-**Arthur:**
-
-"Espera."
-
-Lilia sorriu.
-
-**Lilia:**
-
-"Foi sorte?"
-
-Arthur olhou para a mesa.
-
-**Arthur:**
-
-"Não. Foi talento."
-
-**Dante:**
-
-"Ela ganhou de você."
-
-**Arthur:**
-
-"Eu não disse que ganhei."
-
-**Dante:**
-
-"Mas está com cara de quem quer culpar a mesa."
-
-**Arthur:**
-
-"Essa mesa está claramente sabotando minha carreira."
-
-### a festa ultrapassa o limite da normalidade
-
-O tempo passou.
-
-A música mudou várias vezes.
-
-As brincadeiras começaram a se espalhar pelo salão, e as pessoas já não conseguiam acompanhar quantos desafios haviam sido realizados.
-
-A pista de dança estava ocupada. A mesa de sinuca tinha recebido uma fila de participantes. A churrasqueira de Kratos funcionava sem parar, e Ratchet havia organizado uma área médica para qualquer pessoa que precisasse descansar.
-
-As equipes de ALFA a SIERRA estavam reunidas.
-
-Não havia ninguém ficando de fora por causa do nome da equipe, da origem ou do mundo de onde veio.
-
-Os Autobots também participavam.
-
-BT e Jack haviam encontrado uma atividade que envolvia pontuação e precisão.
-
-Alguns membros das equipes de reconhecimento competiam para descobrir quem conseguia identificar mudanças na música antes dos outros.
-
-Outros organizavam desafios de memória.
-
-A Baluarte havia transformado o nível A em um festival interno.
-
-**Kojou Akatsuki:**
-
-"Agora vamos aumentar o nível!"
-
-**Arthur:**
-
-"Finalmente alguém falou algo inteligente!"
-
-**Dante:**
-
-"Você não deveria incentivar."
-
-**Arthur:**
-
-"Eu não incentivo. Eu apoio."
-
-Deadpool voltou ao microfone.
-
-**Deadpool:**
-
-"Desafio especial! Cada participante terá de escolher uma pessoa para contar uma história vergonhosa sobre alguém presente!"
-
-Uma sequência de protestos começou.
-
-**Adam Krensh:**
-
-"Eu não vou participar."
-
-**Jasmine Flamesworth:**
-
-"Vai sim."
-
-**Master Chief:**
-
-"Isso parece uma má ideia."
+— Sim.
 
 **Doom Slayer:**
 
-"Concordo."
+— Não.
+
+**Arthur:**
+
+— Slayer, isso é uma atividade de integração.
+
+**Doom Slayer:**
+
+— Isso é uma emboscada.
 
 **Deadpool:**
 
-"Dois votos contra. Excelente. Continuem."
+— Ele aprende rápido.
 
-Arthur foi escolhido novamente.
-
-**Deadpool:**
-
-"Arthur, escolha alguém."
-
-Arthur olhou em volta.
-
-Depois apontou para Dante.
+Arthur apontou para a BRAVO.
 
 **Arthur:**
 
-"Dante."
+— BRAVO primeiro!
 
-**Dante:**
+Agente 47 levantou os olhos devagar.
 
-"Você escolheu errado."
+**Agente 47:**
 
-**Arthur:**
+— Eu não tenho histórias constrangedoras.
 
-"Você já tentou fingir que sabia cozinhar para impressionar alguém e terminou queimando a comida?"
+**Kratos:**
 
-Dante ficou em silêncio.
+— Mentiu. Quatro.
 
-Vergil ergueu a cabeça.
+**Agente 47:**
 
-**Vergil:**
+— Eu ainda não terminei.
 
-"Sim."
+Um integrante da BRAVO ao lado dele levantou a mão.
 
-Dante virou-se imediatamente.
+**Integrante da BRAVO:**
 
-**Dante:**
+— Uma vez ele ficou quinze minutos esperando do lado de fora de uma sala, imóvel, porque não percebeu que a porta estava aberta.
 
-"Você não estava lá!"
+**Agente 47:**
 
-**Vergil:**
-
-"Eu estava."
+— Eu estava verificando o ambiente.
 
 **Arthur:**
 
-"Conta."
+— Claro. Verificação de maçaneta.
 
-**Vergil:**
+O Agente 47 bebeu as quatro doses sem mudar de expressão. Aquilo foi, de certa forma, a coisa mais assustadora da noite.
 
-"Ele afirmou que dominava a preparação de uma refeição simples. Depois de alguns minutos, a cozinha estava coberta de fumaça, a comida estava carbonizada e ele insistia que era uma receita tradicional."
+**Arthur:**
 
-**Dante:**
+— LIMA!
 
-"Era uma receita tradicional!"
+Sasha Necron sorriu na hora.
 
-**Vergil:**
+**Sasha Necron:**
 
-"De carvão."
+— O Anos uma vez tentou usar um feitiço de teletransporte para aparecer numa reunião antes de todo mundo.
+
+**Anos Voldigoad:**
+
+— Não vejo problema.
+
+**Misha Necron:**
+
+— Ele apareceu dentro de um armário.
 
 Arthur bateu na mesa.
 
 **Arthur:**
 
-"EU SABIA!"
-
-Dante apontou para Vergil.
-
-**Dante:**
-
-"Você é meu irmão. Deveria me defender."
-
-**Vergil:**
-
-"Não de algo tão vergonhoso."
-
-### o desafio de Miyuki e a xícara de chá
-
-Tatsuya Shiba estava perto de uma mesa lateral, observando os sistemas de iluminação.
-
-Miyuki aproximou-se dele.
-
-**Miyuki Shiba:**
-
-"Oni-sama, você ainda não tomou seu chá."
-
-Tatsuya olhou para a xícara que ela estava segurando.
-
-**Tatsuya Shiba:**
-
-"Agora não é um bom momento."
-
-**Miyuki:**
-
-"Você disse isso há uma hora."
-
-Arthur viu a cena.
-
-**Arthur:**
-
-"Espera. Tatsuya, você está sendo chamado para tomar chá no meio de uma festa?"
-
-**Tatsuya:**
-
-"Estou."
-
-**Arthur:**
-
-"E você vai?"
-
-**Tatsuya:**
-
-"Sim."
-
-Deadpool apareceu.
-
-**Deadpool:**
-
-"Temos um novo desafio! Tatsuya precisa terminar o chá sem olhar para o painel de controle!"
-
-Tatsuya olhou para o painel.
-
-Depois para a xícara.
-
-**Tatsuya:**
-
-"Isso não é um desafio."
-
-**Arthur:**
-
-"É sim."
-
-Miyuki sorriu.
-
-**Miyuki:**
-
-"Eu gostaria que ele participasse."
-
-Tatsuya pegou a xícara.
-
-**Tatsuya:**
-
-"Muito bem."
-
-Ele bebeu o chá.
-
-Sem olhar para nenhum painel.
-
-Deadpool ficou impressionado.
-
-**Deadpool:**
-
-"Impossível. Ele conseguiu."
-
-**Arthur:**
-
-"Isso é treinamento militar?"
-
-**Tatsuya:**
-
-"Não."
-
-**Deadpool:**
-
-"Então é talento."
-
-### a neblina de Xyrus
-
-O salão estava em seu ponto mais alto de agitação quando Anos observou um dos painéis.
-
-Um sorriso discreto apareceu em seu rosto.
+— NÃO!
 
 **Anos Voldigoad:**
 
-"Slayer."
-
-O Doom Slayer virou a cabeça.
-
-**Doom Slayer:**
-
-"O quê?"
-
-**Anos:**
-
-"Você disse que ainda não havíamos transformado Xyrus inteira em neblina."
-
-O Slayer olhou para ele.
-
-Depois olhou para o painel.
-
-**Doom Slayer:**
-
-"Disse."
-
-**Anos:**
-
-"Podemos corrigir isso."
-
-Arthur escutou a conversa.
+— Foi um erro de coordenadas.
 
 **Arthur:**
 
-"Espera. Vocês estão falando sério?"
+— O Rei Demônio da Tirania ficou preso num armário!
 
-Tony Stark surgiu em uma das telas holográficas.
+**Anos Voldigoad:**
 
-**Tony Stark:**
+— Por alguns segundos.
 
-"Eu sabia que alguém acabaria pedindo."
+**Sasha Necron:**
 
-Tatsuya olhou para o sistema de controle.
+— E depois ele disse que tinha sido uma entrada planejada.
 
-**Tatsuya Shiba:**
+**Anos Voldigoad:**
 
-"O campo de ocultação está disponível. A névoa pode ser mantida dentro dos limites de segurança. Não haverá interferência perigosa nas rotas de circulação."
+— Era uma entrada planejada.
 
 **Arthur:**
 
-"Então por que ainda estamos esperando?"
+— Planejada para dentro do armário!
 
-Ratchet levantou a cabeça.
+**Arthur:**
 
-**Ratchet:**
+— NOVEMBER!
 
-"Porque vocês estão tentando transformar uma festa em um incidente de proporções administrativas."
+Hajime apontou para Yue com o queixo.
+
+**Hajime Nagumo:**
+
+— Ela ficou tão irritada comigo uma vez que congelou toda a minha comida. Inclusive a comida que estava dentro da minha boca.
+
+**Yue:**
+
+— Você mereceu.
+
+**Shea Haulia:**
+
+— Eu lembro! E aí você tentou descongelar com o lança-chamas e derreteu a mesa!
+
+**Hajime Nagumo:**
+
+— Não era uma mesa importante.
+
+**Arthur:**
+
+— QUEBEC!
+
+**Lindow Amamiya:**
+
+— Não vou falar nada.
+
+**Kota Fujiki:**
+
+— Eu tenho uma história!
+
+**Lindow Amamiya:**
+
+— Kota.
+
+**Kota Fujiki:**
+
+— Uma vez o Lindow tentou fazer uma entrada dramática na frente da equipe nova e tropeçou no próprio God Arc.
+
+**Lindow Amamiya:**
+
+— Era um teste de movimentação.
+
+**Arthur:**
+
+— TODO MUNDO AQUI USA ESSA DESCULPA!
+
+**Arthur:**
+
+— PAPA!
+
+**Rokuro Enmado:**
+
+— A Benio uma vez tentou esconder que tinha quebrado uma cadeira.
+
+**Benio Adashino:**
+
+— Porque você tava sentado nela.
+
+**Rokuro Enmado:**
+
+— Eu tava testando a resistência.
+
+**Arthur:**
+
+— DE NOVO ESSA DESCULPA!
+
+E então o resto das equipes começou a entrar sem ser chamado. A ECHO e a FOXTROT contaram a vez em que um piloto tentou fazer um pouso triunfal numa demonstração e desceu no telhado do prédio errado, em cima do galinheiro de uma fazenda. A GOLF lembrou de um treino de simulação em que alguém confundiu o canal de rádio e transmitiu, para a base inteira, uma declaração de amor para a namorada. A HOTEL contou de uma aposta perdida que obrigou um sargento a usar uniforme cor-de-rosa durante uma semana. A CHARLIE revelou que um dos transportes da Infinity tinha recebido o apelido de "Batata Voadora" e que nem o próprio Optimus conseguia mais chamar o veículo pelo nome oficial. A SIERRA não demorou a entrar: Thomas Andre tentou impedir a guilda de contar a história da vez em que ele ficou preso num elevador de serviço por ser largo demais, e perdeu a discussão para os próprios companheiros.
+
+Em poucos minutos, ninguém mais estava a salvo. Nem os mais poderosos.
+
+### a lenda da toupeira
+
+Deadpool estava procurando a próxima vítima quando encontrou Adam Krensh perto da mesa de comida, conversando com Jasmine Flamesworth e Durden Walker. Os três tinham descido mais tarde, depois do turno de patrulha, e ainda estavam de roupa de aventureiro.
 
 **Deadpool:**
 
-"Incidente administrativo é um nome muito triste para uma festa."
+— Senhoras e senhores, acho que chegou a hora de recuperar uma história clássica.
 
-**Doom Slayer:**
+Adam levantou o rosto.
 
-"Ativem o protocolo de ocultação."
+**Adam Krensh:**
 
-As luzes do painel mudaram.
+— Não.
 
-Uma camada de névoa branca começou a se formar nos limites da instalação e se expandiu através dos sistemas de ilusão da Baluarte.
+**Jasmine Flamesworth:**
 
-Não era uma fumaça tóxica nem uma substância perigosa. Era uma cortina mágica e tecnológica, cuidadosamente delimitada e monitorada, criada para ocultar a atividade da base e transformar o ambiente externo em uma paisagem branca.
+— Sim.
 
-A névoa avançou pelos arredores de Xyrus.
+Durden começou a rir antes mesmo de saber o que ia ser contado.
 
-As construções ficaram parcialmente ocultas.
+**Adam Krensh:**
 
-As luzes das ruas tornaram-se pontos difusos.
-
-A cidade parecia ter sido mergulhada em um inverno repentino.
-
-Os sistemas de orientação mantinham as passagens seguras, enquanto as ilusões impediam que curiosos encontrassem o acesso à base.
-
-Dentro do nível A, as telas mostraram a cidade envolta em branco.
-
-Arthur abriu um sorriso enorme.
+— Eu não vou participar disso.
 
 **Arthur:**
 
-"AGORA SIM!"
+— Agora eu quero saber.
+
+Jasmine cruzou os braços. Arthur conhecia aquele sorriso dela. Ele tinha passado meses viajando com os Chifres Gêmeos quando era criança.
+
+**Jasmine Flamesworth:**
+
+— Adam, você lembra daquela masmorra?
+
+Adam ficou pálido.
+
+**Adam Krensh:**
+
+— Qual delas?
+
+**Jasmine Flamesworth:**
+
+— Aquela em que uma toupeira com chifre saiu do chão embaixo de você.
+
+Arthur levou a mão à boca. Ele lembrava.
+
+**Arthur:**
+
+— Não acredito.
+
+**Jasmine Flamesworth:**
+
+— Você ficou tão assustado que caiu para trás e...
+
+**Adam Krensh:**
+
+— Não termina.
+
+**Jasmine Flamesworth:**
+
+— ...se mijou inteiro.
+
+O salão explodiu. Durden precisou se apoiar na mesa. Dante quase caiu da cadeira. Deadpool se jogou no chão segurando a barriga e rolou.
+
+**Deadpool:**
+
+— É A LENDA! A LENDA DA TOUPEIRA!
+
+**Adam Krensh:**
+
+— EU ERA MAIS NOVO!
+
+**Jasmine Flamesworth:**
+
+— Você tinha vinte e dois anos.
+
+**Adam Krensh:**
+
+— ERA MAIS NOVO DO QUE AGORA!
+
+**Arthur:**
+
+— Adam, irmão, sinto muito. Mas a sua dignidade acabou de ser enterrada de novo. E dessa vez com a Baluarte inteira de testemunha.
+
+**Durden Walker:**
+
+— Eu não consigo respirar!
+
+**Adam Krensh:**
+
+— Durden, você também tava lá!
+
+**Durden Walker:**
+
+— Eu sei! Por isso que eu tô rindo!
+
+Jasmine ergueu o copo.
+
+**Jasmine Flamesworth:**
+
+— À memória que nunca morre.
+
+**Arthur:**
+
+— À toupeira!
+
+**O salão inteiro:**
+
+— À TOUPEIRA!
+
+Adam escondeu o rosto nas mãos.
+
+**Adam Krensh:**
+
+— Eu odeio todos vocês.
+
+### o banho da Sylvie
+
+Arthur ainda estava rindo quando Dante apontou para ele.
 
 **Dante:**
 
-"Isso ficou bonito."
-
-**Kojou:**
-
-"Senhoras e senhores, temos uma cidade inteira coberta por névoa!"
-
-**Deadpool:**
-
-"É o festival do branco! Ninguém enxerga nada e todo mundo está devendo explicações para alguém!"
-
-**Anos:**
-
-"É por isso que eu disse que repetir um evento histórico daria errado."
-
-**Doom Slayer:**
-
-"Agora está melhor."
-
-### o lado de fora — a cidade tenta entender
-
-Em diferentes pontos de Xyrus, a névoa surpreendeu os moradores.
-
-Os estudantes que caminhavam pelos arredores diminuíram o passo.
-
-Alguns professores observaram as janelas.
-
-Outros começaram a procurar explicações para a mudança repentina no ambiente.
-
-A Academia recebeu alertas sobre a alteração das condições de visibilidade.
-
-Mas os sistemas de segurança da Baluarte já estavam cuidando para que ninguém se perdesse ou sofresse algum acidente.
-
-O fenômeno parecia uma anomalia climática.
-
-Na verdade, era uma enorme cortina de ocultação criada para proteger a privacidade da comemoração e impedir que a movimentação do nível A fosse percebida.
-
-Dentro da base, a festa continuava.
-
-E, naquele momento, ninguém parecia interessado em descobrir como explicar aquilo depois.
-
-### o desafio do silêncio absoluto
-
-Deadpool recuperou o microfone.
-
-**Deadpool:**
-
-"Agora que a cidade inteira está parecendo um freezer, vamos continuar!"
-
-Arthur ergueu a garrafa.
+— Agora é a sua vez, garoto.
 
 **Arthur:**
 
-"Eu quero um desafio!"
-
-**Deadpool:**
-
-"Você sempre quer."
-
-**Arthur:**
-
-"Então faz."
-
-Deadpool pensou por alguns segundos.
-
-Depois apontou para Doom Slayer.
-
-**Deadpool:**
-
-"Arthur contra Slayer. Desafio: quem consegue ficar sem falar por mais tempo?"
-
-A sala ficou em silêncio.
-
-Dante olhou para Arthur.
+— Minha vez de quê?
 
 **Dante:**
 
-"Isso é injusto."
+— Você passou a noite inteira fazendo pergunta para todo mundo. Verdade: qual é a sua história mais vergonhosa?
 
 **Arthur:**
 
-"Por quê?"
+— Eu não tenho.
 
-**Dante:**
+Sylvie, que estava sentada na mesa dourada comendo um bolinho, ergueu a cabeça.
 
-"Porque o Slayer já começa com vantagem."
+**Sylvie (mentalmente):**
 
-O Doom Slayer permaneceu imóvel.
+*Tem, sim.*
 
-Arthur cruzou os braços.
+Arthur parou.
 
-O cronômetro começou.
+**Arthur (pensando):**
 
-Dez segundos.
+*Não começa.*
 
-Vinte.
+**Sylvie (mentalmente):**
 
-Trinta.
+*Você lembra do banho?*
 
-Arthur continuava quieto.
+**Arthur (pensando):**
 
-O Slayer também.
+*Sylvie, por favor.*
 
-Deadpool começou a andar ao redor dos dois.
+**Sylvie (mentalmente):**
 
-**Deadpool:**
+*Você passou uma tarde inteira tentando me dar banho e quase destruiu a casa dos Helstea.*
 
-"Arthur, a Tessia está perguntando por você."
+**Kratos:**
 
-Arthur não reagiu.
-
-**Deadpool:**
-
-"Dante acabou de dizer que você não sabe jogar sinuca."
-
-Nada.
-
-**Deadpool:**
-
-"Elijah está contando para todo mundo que você foi derrotado por uma toupeira."
-
-Arthur apertou os olhos.
-
-O Slayer continuou imóvel.
-
-**Deadpool:**
-
-"Você perdeu para uma toupeira."
-
-Arthur abriu a boca.
+— Ele hesitou. Está escondendo algo.
 
 **Arthur:**
 
-"Eu nunca perdi para uma toupeira!"
+— Não tô.
 
-O cronômetro parou.
+**Kratos:**
 
-A sala explodiu em gargalhadas.
+— Mentiu. Quatro.
 
-**Deadpool:**
+Arthur bebeu quatro. Sylvie balançou a cauda.
 
-"VITÓRIA DO SLAYER!"
+**Sylvie (mentalmente):**
 
-Arthur olhou para ele.
+*Eu lembro de você escorregando no sabão.*
 
-**Arthur:**
+**Arthur (pensando):**
 
-"Isso foi manipulação."
+*Eu vou lembrar disso.*
 
-**Doom Slayer:**
+**Sylvie (mentalmente):**
 
-"Foi uma competição."
+*E de você caindo dentro da bacia. De cabeça. E de a Lilia entrando no quarto bem na hora.*
 
-**Arthur:**
-
-"Foi uma armadilha."
-
-### o jogo da verdade — perguntas que criam problemas
-
-A rodada seguinte foi organizada por Gilgamesh.
-
-Ele colocou uma série de cartões sobre uma mesa.
-
-Cada participante deveria escolher um, responder e apontar a próxima pessoa.
-
-Algumas perguntas eram simples.
-
-Outras pareciam ter sido escritas por alguém que odiava a tranquilidade.
-
-**Gilgamesh:**
-
-"Comecemos."
-
-Ele escolheu um cartão e leu.
-
-**Gilgamesh:**
-
-"Qual foi a maior humilhação que você já sofreu diante de alguém que respeitava?"
-
-O silêncio durou alguns segundos.
-
-Dante apontou para Vergil.
-
-**Dante:**
-
-"Ele."
-
-Vergil olhou para ele.
-
-**Vergil:**
-
-"Você não respondeu."
-
-**Dante:**
-
-"Eu respondi. Foi ele."
-
-**Arthur:**
-
-"Isso não funciona assim!"
-
-**Gilgamesh:**
-
-"Então responda corretamente."
-
-Dante bufou.
-
-**Dante:**
-
-"Uma vez, durante um treinamento, eu tentei fazer uma entrada dramática e bati a cabeça numa estrutura."
-
-Vergil assentiu.
-
-**Vergil:**
-
-"Foi uma entrada muito dramática."
-
-**Arthur:**
-
-"Você caiu?"
-
-**Dante:**
-
-"Não."
-
-**Vergil:**
-
-"Caiu."
-
-Dante apontou para o irmão.
-
-**Dante:**
-
-"Você está se divertindo demais."
-
-A próxima pergunta foi para Saber.
-
-**Gilgamesh:**
-
-"Qual foi a situação mais embaraçosa em que você foi confundida com uma pessoa que não sabia o que estava fazendo?"
-
-Saber refletiu.
-
-**Saber:**
-
-"Em uma ocasião, alguém presumiu que eu não sabia cozinhar."
-
-Shirou olhou para ela.
-
-**Shirou Emiya:**
-
-"Você queimou a panela."
-
-**Saber:**
-
-"Foi um acidente."
-
-**Rin Tohsaka:**
-
-"Foi uma panela inteira."
-
-**Archer:**
-
-"E uma cozinha."
-
-Saber cruzou os braços.
-
-**Saber:**
-
-"Não vejo necessidade de prolongar o assunto."
-
-Arthur começou a rir.
-
-**Arthur:**
-
-"Todo mundo aqui tem uma história de cozinha!"
-
-**Shirou:**
-
-"Não é uma competição."
-
-**Arthur:**
-
-"É agora."
-
-### a festa ganha seu próprio campeonato
-
-Com o passar das horas, os desafios passaram a ser organizados em pequenas competições.
-
-Uma mesa foi reservada para jogos de precisão.
-
-Outra recebeu uma competição de memória.
-
-A pista de dança ganhou uma disputa entre grupos.
-
-Alguns integrantes das equipes resolveram testar quem conseguia construir a estrutura mais absurda usando blocos de madeira, sem usar magia nem tecnologia.
-
-Gordon Freeman participou de uma competição de engenharia com peças aleatórias.
-
-Ele não disse uma palavra durante todo o processo.
-
-Quando terminou, havia construído uma pequena estrutura que parecia impossível de equilibrar.
-
-Deadpool ficou olhando.
-
-**Deadpool:**
-
-"Você fez isso sem falar?"
-
-Gordon apenas assentiu.
-
-**Arthur:**
-
-"Ele venceu."
-
-G-Man observou a construção.
-
-**G-Man:**
-
-"Uma demonstração interessante de capacidade."
-
-Deadpool virou-se.
-
-**Deadpool:**
-
-"Você também vai participar?"
-
-G-Man sorriu discretamente.
-
-**G-Man:**
-
-"Prefiro observar."
-
-**Arthur:**
-
-"Ele sempre prefere observar."
-
-G-Man olhou para Arthur.
-
-Arthur imediatamente voltou para a bebida.
-
-Em outra mesa, V e alguns integrantes das equipes de infiltração organizaram uma competição de reflexos usando luzes projetadas.
-
-Os participantes precisavam tocar apenas os pontos indicados, sem atingir os falsos.
-
-A velocidade de alguns deles era absurda.
-
-Até os integrantes mais experientes começaram a errar.
-
-**V:**
-
-"Isso é mais difícil do que parece."
-
-**Soap:**
-
-"Agora você sabe como é ser um humano normal."
-
-Ghost olhou para ele.
-
-**Ghost:**
-
-"Você não é exatamente um exemplo de normalidade."
-
-**Soap:**
-
-"Obrigado."
-
-Na área de comida, Kratos continuava trabalhando na churrasqueira.
-
-Wolverine abria embalagens e latas com uma naturalidade quase ofensiva.
-
-Chris Redfield e Leon estavam encarregados de manter a fila organizada.
-
-A fila não permaneceu organizada por muito tempo.
-
-### a rodada que Arthur não deveria ter aceitado
-
-A música mudou novamente.
-
-Deadpool voltou para o centro.
-
-**Deadpool:**
-
-"Temos um desafio especial para nosso protagonista!"
-
-Arthur olhou para ele.
-
-**Arthur:**
-
-"Por quê?"
-
-**Deadpool:**
-
-"Porque você ainda não perdeu o suficiente."
-
-**Arthur:**
-
-"Eu não perdi nada."
-
-Dante levantou a mão.
-
-**Dante:**
-
-"Perdeu na sinuca."
-
-**Arthur:**
-
-"Vai tomar no cu."
-
-**Deadpool:**
-
-"Arthur, você vai participar de uma sequência de três desafios. Primeiro: verdade. Segundo: desafio físico. Terceiro: desafio de memória."
-
-Arthur sorriu.
-
-**Arthur:**
-
-"Pode mandar."
-
-A primeira pergunta foi lida.
-
-**Deadpool:**
-
-"Você já usou um clone para escapar de alguma obrigação?"
-
-Arthur olhou para Elijah.
-
-Elijah olhou para Arthur.
-
-O silêncio foi suficiente.
-
-**Arthur:**
-
-"Sim."
-
-A sala começou a rir.
-
-**Deadpool:**
-
-"UMA CONFISSÃO!"
-
-**Elijah:**
-
-"Eu sabia."
-
-Tessia virou a cabeça lentamente.
-
-**Tessia:**
-
-"Arthur..."
-
-Arthur abriu um sorriso sem graça.
-
-**Arthur:**
-
-"Eu posso explicar."
-
-**Tessia:**
-
-"Você usou um clone hoje?"
-
-Elijah fechou os olhos.
-
-**Arthur:**
-
-"Talvez."
-
-**Tessia:**
-
-"Arthur!"
-
-**Arthur:**
-
-"Era uma solução temporária!"
-
-**Professora Glory:**
-
-"Eu sabia que tinha alguma coisa errada."
-
-Curtis olhou para o clone de Arthur que ainda estava registrado no sistema de presença.
-
-**Curtis Glayder:**
-
-"Então esse tempo todo..."
-
-**Elijah:**
-
-"Sim."
-
-Arthur colocou as mãos para cima.
-
-**Arthur:**
-
-"Mas funcionou!"
-
-Tessia cruzou os braços.
-
-**Tessia:**
-
-"Vamos conversar depois."
-
-Arthur apontou para Deadpool.
-
-**Arthur:**
-
-"Próximo desafio."
-
-A segunda etapa era uma prova física.
-
-Arthur precisava atravessar uma sequência de obstáculos criados por vários integrantes da Baluarte.
-
-No começo, parecia simples.
-
-Depois os obstáculos começaram a mudar de posição.
-
-Uma plataforma se moveu.
-
-Uma passagem abriu.
-
-Outra fechou.
-
-Arthur desviou, saltou, rolou e conseguiu terminar o percurso.
-
-A multidão aplaudiu.
-
-**Arthur:**
-
-"Fácil!"
-
-Dante apontou para o terceiro desafio.
-
-**Dante:**
-
-"Não comemora ainda."
-
-A última etapa era de memória.
-
-Uma tela exibiu uma sequência de objetos e símbolos por poucos segundos.
-
-Arthur precisava lembrar a ordem.
-
-Ele acertou quase tudo.
-
-Errou justamente o último.
-
-**Deadpool:**
-
-"ELIMINADO!"
-
-**Arthur:**
-
-"Não!"
-
-**Deadpool:**
-
-"SIM!"
-
-Arthur olhou para a tela.
-
-**Arthur:**
-
-"Esse símbolo estava invertido!"
-
-**Tatsuya:**
-
-"Não estava."
-
-**Arthur:**
-
-"Estava sim."
-
-**Tatsuya:**
-
-"Tenho o registro."
-
-Arthur sentou-se.
-
-**Arthur:**
-
-"Eu odeio tecnologia."
-
-Tony Stark apareceu no painel.
-
-**Tony Stark:**
-
-"Você acabou de perder para uma tela."
-
-**Arthur:**
-
-"Eu vou quebrar essa tela."
-
-**Tony Stark:**
-
-"Não vai."
-
-**Arthur:**
-
-"Não prometo."
-
-### o fim da tarde — ninguém sabe mais quem está ganhando
-
-O sol começou a desaparecer no horizonte de Xyrus.
-
-A névoa continuava cobrindo a cidade, mantida pelos sistemas de ocultação e pelas barreiras mágicas.
-
-No nível A, a festa já havia se transformado em algo muito maior do que uma simples comemoração.
-
-Os integrantes das equipes estavam misturados.
-
-As competições continuavam.
-
-A música não parava.
-
-Alguns haviam desistido dos desafios e estavam apenas conversando. Outros continuavam participando como se estivessem em uma final de campeonato.
-
-Tessia estava sentada perto de Claire e Lilia.
-
-Ela observava Arthur de longe.
-
-Ele estava conversando com Dante, Deadpool e Soap, gesticulando como se estivesse explicando uma teoria extremamente importante.
-
-**Claire Bladeheart:**
-
-"Você está preocupada com ele?"
-
-**Tessia:**
-
-"Um pouco."
+Arthur colocou as duas mãos no rosto. Lilia, da mesa de prata, arregalou os olhos e começou a rir sozinha, porque ela lembrava.
 
 **Lilia Helstea:**
 
-"Ele parece estar se divertindo."
+— Ai, meu Deus. O banho.
+
+**Dante:**
+
+— QUE BANHO?
+
+**Arthur:**
+
+— Filha da...
 
 **Tessia:**
 
-"Esse é o problema."
+— Arthur?
 
-Claire riu.
+Ele olhou para ela.
 
-**Claire Bladeheart:**
+**Arthur:**
 
-"Ele sempre foi assim?"
+— Nada, amor.
 
-**Tessia:**
+Dante arregalou os olhos.
 
-"Não."
+**Dante:**
 
-Ela observou Arthur novamente.
+— Ele chamou de amor DE NOVO!
 
-**Tessia:**
+**Deadpool:**
 
-"Quer dizer... talvez."
+— ANOTEM! SEGUNDO REGISTRO OFICIAL!
 
-Glory aproximou-se com uma bandeja de comida.
+Tessia ficou vermelha até a ponta das orelhas e enfiou a cara no copo de suco.
 
 **Professora Glory:**
 
-"Vocês estão muito sérias para uma festa."
+— Eu realmente deveria ter ficado na sala. Ah, espera. Eu fiquei.
 
-**Tessia:**
+**Arthur:**
 
-"Professora, a senhora está mesmo se divertindo?"
+— Tá bom! Tá bom! Uma vez eu tive uma pequena dificuldade para dar banho na Sylvie!
 
-Glory colocou a bandeja sobre a mesa.
+**Dante:**
+
+— Uma pequena dificuldade?
+
+**Lilia Helstea:**
+
+— Ele ficou pendurado no lustre do quarto. A Sylvie tava no chão, sequinha. A água tava no teto.
+
+**Deadpool:**
+
+— ELA É UM DRAGÃO!
+
+**Arthur:**
+
+— EU SEI!
+
+**Vergil:**
+
+— Você perdeu uma luta contra um dragão bebê.
+
+**Arthur:**
+
+— Não foi uma luta!
+
+**Sylvie (mentalmente):**
+
+*Foi. E eu ganhei.*
+
+### a professora entra no jogo
+
+A professora Glory estava na quarta cerveja e, a essa altura, tinha parado de fingir que estava ali só para investigar. Estava sentada entre Curtis e Claire, rindo de cada história, com o coque meio desmanchado e os pés em cima de uma caixa de garrafas.
 
 **Professora Glory:**
 
-"Estou. E, sinceramente, não lembro da última vez que vi tantos guerreiros poderosos tentando decidir quem dança melhor."
+— Confesso que nunca imaginei que a Baluarte tivesse tantas histórias desse tipo.
 
-Kathyln aproximou-se.
+**Deadpool:**
 
-**Kathyln:**
+— Professora, isso aqui é só a superfície. Tem um arquivo inteiro na Infinity. Com índice remissivo.
 
-"Meu irmão está tentando convencer o Arthur a jogar sinuca novamente."
+Arthur virou a cadeira para ela.
 
-Curtis apareceu logo atrás.
+**Arthur:**
+
+— Professora, verdade ou desafio?
+
+**Professora Glory:**
+
+— Verdade. Eu sou adulta, Leywin. Eu não aceito desafio de aluno bêbado.
+
+**Arthur:**
+
+— Qual foi a situação mais constrangedora que a senhora já passou dando aula?
+
+Glory pensou por alguns segundos.
+
+**Professora Glory:**
+
+— Uma vez, um aluno tentou demonstrar uma técnica de controle de mana que não dominava. Ele acabou fazendo o próprio cabelo ficar em pé.
+
+Curtis já estava rindo.
+
+**Professora Glory:**
+
+— E não conseguiu desfazer por três horas. Eu precisei dar aula para ele daquele jeito até o fim do período.
+
+**Deadpool:**
+
+— Professora, isso é bullying?
+
+**Professora Glory:**
+
+— Não. É uma consequência pedagógica.
+
+**Arthur:**
+
+— Vou guardar essa frase.
+
+**Professora Glory:**
+
+— Não recomendo.
+
+Curtis ergueu a mão.
 
 **Curtis Glayder:**
 
-"Porque ele está devendo uma revanche."
+— Eu tenho uma história sobre a professora.
 
-**Tessia:**
+Glory virou a cabeça para ele.
 
-"Arthur não vai aceitar."
+**Professora Glory:**
 
-Arthur surgiu atrás deles.
+— Curtis.
+
+**Curtis Glayder:**
+
+— Qual foi o nome do aluno do cabelo em pé, professora?
+
+Glory ficou imóvel. O salão percebeu na hora. Kratos apontou para ela com o chifre.
+
+**Kratos:**
+
+— Se não responder, bebe dez.
+
+Glory olhou para as dez doses. Olhou para Curtis. Olhou para o salão.
+
+**Professora Glory:**
+
+— ...Era eu. No meu segundo ano. O professor fez eu assistir aula daquele jeito.
+
+O salão urrou. Glory virou a quinta cerveja de uma vez, com dignidade.
+
+**Professora Glory:**
+
+— Glayder, você vai ter prova surpresa amanhã.
+
+**Curtis Glayder:**
+
+— O meu clone vai adorar.
+
+### a mesa de prata
+
+Na mesa dos estudantes, a competição sem álcool tinha ficado tão séria quanto a outra. Misha e Sasha tinham escrito as cartas, e as cartas eram cruéis.
+
+Feyrith pegou uma e leu em voz alta.
+
+**Feyrith Ivsaar III:**
+
+— Desafio: fazer uma declaração dramática para alguém que você considera seu rival.
+
+Ele olhou para Arthur. Arthur, na mesa dourada ao lado, olhou de volta.
+
+**Feyrith Ivsaar III:**
+
+— Arthur Leywin.
 
 **Arthur:**
 
-"Quem disse?"
+— Eu?
 
-Tessia virou a cabeça.
+Feyrith se levantou, colocou a mão no peito e ergueu o queixo.
 
-**Tessia:**
+**Feyrith Ivsaar III:**
 
-"Você deveria descansar."
-
-**Arthur:**
-
-"Eu estou ótimo."
-
-Claire observou a garrafa na mão dele.
-
-**Claire:**
-
-"Essa frase não inspira confiança."
+— Um dia, Leywin, eu superarei suas habilidades e provarei que o talento de um elfo não deve ser subestimado por um humano!
 
 **Arthur:**
 
-"Vocês estão todos contra mim."
+— Você ensaiou isso?
 
-**Kathyln:**
+**Feyrith Ivsaar III:**
 
-"Talvez porque você esteja fazendo escolhas ruins."
+— Não.
+
+**Doradrea Oreguard:**
+
+— Ensaiou.
+
+**Theodore Maxwell:**
+
+— Ensaiou. Eu ouvi pela parede do quarto.
+
+**Feyrith Ivsaar III:**
+
+— Isso é uma conspiração!
 
 **Arthur:**
 
-"Isso é uma conspiração."
+— Eu aceito o seu desafio, Feyrith. Quando você conseguir acertar uma tacada de sinuca sem reclamar, talvez eu reconheça a sua grandeza.
 
-### uma segunda rodada de desafios
+**Feyrith Ivsaar III:**
 
-Deadpool anunciou uma nova rodada.
+— Eu não reclamo!
 
-Dessa vez, o desafio envolvia grupos.
+**Doradrea Oreguard:**
 
-Cada equipe deveria escolher representantes para uma competição de improviso.
+— Reclama bastante.
 
-As equipes de ALFA a SIERRA participaram, e os Autobots também decidiram entrar.
+**Kathyln Glayder:**
 
-A proposta era simples: cada grupo receberia uma situação absurda e deveria encenar uma solução.
+— Principalmente quando perde.
 
-O grupo que recebesse mais aplausos venceria.
+**Theodore Maxwell:**
 
-O primeiro cenário foi apresentado.
+— Ou quando ganha e ninguém elogia.
 
-**Deadpool:**
+Lilia pegou a carta seguinte. Leu em silêncio. Depois olhou para Arthur.
 
-"Vocês estão em uma missão importantíssima. O objetivo é salvar o mundo. Porém, o único veículo disponível é uma carroça com uma roda quebrada."
+**Lilia Helstea:**
 
-Doom Slayer olhou para Master Chief.
+— Desafio: fazer uma pergunta para alguém que você nunca teve coragem de fazer.
 
-Master Chief olhou para Titus.
+O grupo ao redor percebeu que aquela pergunta era diferente das outras antes mesmo de ela abrir a boca.
 
-Titus olhou para Dante.
+**Lilia Helstea:**
 
-Dante começou a rir.
+— Art, você é feliz aqui?
+
+Arthur olhou para Lilia. A menina que tinha crescido do lado dele na casa dos Helstea, que tinha visto ele ir embora, que tinha esperado. Depois olhou para Tessia. Depois para Sylvie. Depois para o salão inteiro, para aquela família absurda de soldados, deuses e robôs que tinha caído na vida dele.
+
+**Arthur:**
+
+— Sou. Às vezes é complicado. Mas sou.
+
+Lilia sorriu, pequeno.
+
+**Lilia Helstea:**
+
+— Que bom.
+
+Tessia observou os dois e não disse nada. Mas, por baixo da mesa, ela empurrou o copo de suco de laranja dela na direção de Lilia, que estava com o copo vazio. Lilia entendeu o gesto. E sorriu para ela também.
+
+### os três Arthurs
+
+Perto da meia-noite, o Slayer decidiu que Arthur tinha chegado no limite.
+
+Ele não decidiu por nenhuma conta de doses. Decidiu porque viu Arthur tentando convencer Gilgamesh a abrir um portal para o reino dos deuses nórdicos "só para buscar mais hidromel", e Gilgamesh estava considerando.
+
+O Slayer atravessou o salão, pegou a garrafa da mão de Arthur e colocou longe.
 
 **Doom Slayer:**
 
-"Isso é uma missão?"
-
-**Deadpool:**
-
-"É."
-
-**Master Chief:**
-
-"Podemos requisitar outro veículo."
-
-**Deadpool:**
-
-"Não."
-
-**Titus:**
-
-"Podemos reconstruir a carroça."
-
-**Deadpool:**
-
-"Não."
-
-**Dante:**
-
-"Podemos colocar uma espada no chão e empurrar."
+— Chega.
 
 **Arthur:**
 
-"Isso não é uma solução!"
-
-**Dante:**
-
-"É uma solução."
-
-Optimus Prime ergueu a mão.
-
-**Optimus Prime:**
-
-"Podemos simplesmente carregar a carroça."
-
-A sala começou a aplaudir.
-
-BT inclinou a cabeça.
-
-**BT-7274:**
-
-"Proposta eficiente."
-
-Jack Cooper assentiu.
-
-**Jack Cooper:**
-
-"Finalmente alguém resolveu."
-
-A próxima situação foi ainda pior.
-
-**Deadpool:**
-
-"Vocês estão em uma reunião formal com um rei. Porém, alguém esqueceu de avisar que a reunião era hoje."
-
-Gilgamesh levantou-se.
-
-**Gilgamesh:**
-
-"Quem ousaria cometer tal erro?"
-
-Arthur apontou para Deadpool.
-
-**Arthur:**
-
-"Ele."
-
-Deadpool colocou a mão no peito.
-
-**Deadpool:**
-
-"Eu sou inocente."
-
-**Anos Voldigoad:**
-
-"Você não é."
-
-A plateia aplaudiu novamente.
-
-### a madrugada se aproxima
-
-A festa continuou.
-
-A música foi ficando mais alta.
-
-As luzes mudaram várias vezes.
-
-A névoa de Xyrus permanecia do lado de fora, enquanto a área interna estava protegida por sistemas de ventilação e controle ambiental.
-
-Ratchet passou a circular com maior frequência.
-
-Alguns participantes já precisavam descansar.
-
-Outros estavam simplesmente sentados, conversando.
-
-Arthur, porém, parecia determinado a não abandonar a festa.
-
-Dante encontrou-o perto de uma das mesas.
-
-**Dante:**
-
-"Você ainda está aqui?"
-
-**Arthur:**
-
-"Claro."
-
-**Dante:**
-
-"Não está cansado?"
-
-**Arthur:**
-
-"Não."
-
-**Deadpool:**
-
-"Ele está no modo automático."
-
-**Soap:**
-
-"Isso vai terminar mal."
-
-**Arthur:**
-
-"Vocês falam como se eu não soubesse me cuidar."
-
-Os sinais no visor mostravam exaustão depois de horas acordado, dançando e usando mana. Arthur não havia consumido álcool; Ratchet ainda assim decidiu encerrar a participação dele e mantê-lo sob observação.
-
-Ratchet apareceu imediatamente.
-
-**Ratchet:**
-
-"Você não sabe."
-
-Arthur olhou para ele.
-
-**Arthur:**
-
-"Ratchet, eu estou bem."
-
-**Ratchet:**
-
-"Você já repetiu essa frase várias vezes."
-
-**Arthur:**
-
-"Porque eu continuo bem."
-
-Ratchet olhou para a garrafa.
-
-Depois olhou para os sinais vitais projetados no visor.
-
-**Ratchet:**
-
-"Você vai diminuir o ritmo."
-
-**Arthur:**
-
-"Eu vou considerar."
-
-**Ratchet:**
-
-"Não foi uma sugestão."
-
-Dante começou a rir.
-
-**Dante:**
-
-"Finalmente alguém que consegue mandar nele."
-
-Arthur apontou para Dante.
-
-**Arthur:**
-
-"Você é o próximo."
-
-### uma conversa que não poderia esperar
-
-Tessia encontrou Arthur sentado em um dos sofás.
-
-Ele estava olhando para a cidade coberta pela névoa através da projeção da janela.
-
-Ela se aproximou.
-
-**Tessia:**
-
-"Arthur."
-
-Ele virou a cabeça.
-
-**Arthur:**
-
-"Oi."
-
-**Tessia:**
-
-"Quero conversar sobre mais cedo."
-
-Arthur demorou um pouco para responder.
-
-**Arthur:**
-
-"Sobre o beijo?"
-
-Tessia assentiu.
-
-**Tessia:**
-
-"Sim."
-
-Ele deixou a garrafa sobre a mesa.
-
-**Arthur:**
-
-"Eu fui impulsivo."
-
-**Tessia:**
-
-"Foi."
-
-**Arthur:**
-
-"Desculpa. Eu não deveria ter feito isso sem pensar."
-
-Tessia observou o rosto dele.
-
-**Tessia:**
-
-"Eu fiquei surpresa."
-
-**Arthur:**
-
-"Eu percebi."
-
-**Tessia:**
-
-"Não quero que você use o que aconteceu hoje como se isso resolvesse alguma coisa entre nós."
-
-Arthur assentiu.
-
-**Arthur:**
-
-"Não vou. Eu já te disse que não quero apressar nada."
-
-Ela ficou em silêncio por alguns segundos.
-
-**Tessia:**
-
-"Então conversa comigo quando tiver descansado e a festa tiver acabado."
-
-Arthur tentou sorrir.
-
-**Arthur:**
-
-"Combinado."
-
-**Tessia:**
-
-"E tenta não cair de uma cadeira até lá."
-
-Arthur olhou para a cadeira.
-
-**Arthur:**
-
-"Não prometo."
-
-Tessia acabou sorrindo.
-
-**Tessia:**
-
-"Você é impossível."
-
-Ela se afastou para conversar com Claire e Lilia.
-
-Arthur ficou observando a névoa.
-
-Sylvie aproximou-se dele.
-
-**Sylvie (mentalmente):**
-
-*Você deveria descansar.*
-
-**Arthur (mentalmente):**
-
-*Estou bem.*
-
-**Sylvie (mentalmente):**
-
-*Essa frase está ficando repetitiva.*
-
-**Arthur (mentalmente):**
-
-*Todo mundo resolveu usar a mesma frase hoje?*
-
-**Sylvie (mentalmente):**
-
-*Talvez porque todos estejam percebendo a mesma coisa.*
-
-Arthur olhou para ela.
-
-Sylvie inclinou a cabeça.
-
-**Sylvie (mentalmente):**
-
-*Você não precisa provar nada para ninguém.*
-
-Arthur ficou em silêncio por um momento.
-
-Depois assentiu discretamente.
-
-### o último grande desafio
-
-Deadpool voltou ao centro do salão.
-
-**Deadpool:**
-
-"ÚLTIMA RODADA!"
-
-Algumas pessoas começaram a gritar.
-
-**Deadpool:**
-
-"Agora teremos o desafio final da noite. Cada participante deverá escolher alguém e contar uma história que essa pessoa provavelmente gostaria de esquecer!"
-
-Arthur ergueu a mão.
-
-**Arthur:**
-
-"Eu escolho Soap."
-
-Soap olhou para ele.
-
-**Soap:**
-
-"Não."
-
-**Arthur:**
-
-"Sim."
-
-**Arthur:**
-
-"Uma vez, durante um treinamento, Soap estava tão concentrado em preparar uma demonstração que esqueceu completamente de verificar o equipamento."
-
-Ghost virou a cabeça.
-
-**Ghost:**
-
-"Eu lembro."
-
-**Soap:**
-
-"Não."
-
-**Arthur:**
-
-"Ele começou a explicar tudo com a maior confiança do mundo. Quando chegou a hora de demonstrar, percebeu que havia preparado o equipamento errado."
-
-Deadpool começou a rir.
-
-**Ghost:**
-
-"Ele tentou improvisar."
-
-**Soap:**
-
-"Eu resolvi a situação."
-
-**Arthur:**
-
-"Depois de quase meia hora."
-
-**Soap:**
-
-"Foi uma solução técnica."
-
-**Ghost:**
-
-"Foi uma gambiarra."
-
-A plateia riu.
-
-Soap apontou para Ghost.
-
-**Soap:**
-
-"Você está fora."
-
-Deadpool entregou o microfone para Ghost.
-
-**Deadpool:**
-
-"Agora você escolhe."
-
-Ghost observou a sala.
-
-Depois apontou para Arthur.
-
-**Ghost:**
-
-"Arthur."
-
-Arthur fechou os olhos.
-
-**Arthur:**
-
-"Eu sabia."
-
-**Ghost:**
-
-"Você já tentou fingir que não estava com sono durante uma operação e acabou dormindo sentado?"
-
-Arthur olhou para ele.
-
-**Arthur:**
-
-"Isso não aconteceu."
-
-Soap começou a rir.
-
-**Soap:**
-
-"Aconteceu."
-
-**Arthur:**
-
-"Não aconteceu."
-
-**Ghost:**
-
-"Aconteceu."
-
-**Dante:**
-
-"Conta!"
-
-Ghost cruzou os braços.
-
-**Ghost:**
-
-"Ele insistiu que estava completamente acordado. Alguns minutos depois, estava sentado, com os olhos fechados e respondendo às perguntas com frases sem sentido."
-
-**Arthur:**
-
-"Eu estava pensando."
-
-**Deadpool:**
-
-"Você estava dormindo."
-
-**Arthur:**
-
-"Pensando de olhos fechados."
-
-**Ghost:**
-
-"Você roncou."
-
-A sala inteira explodiu em gargalhadas.
-
-Arthur colocou a mão no rosto.
-
-**Arthur:**
-
-"Eu odeio essa festa."
-
-**Dante:**
-
-"Você pediu para duplicar as regras!"
-
-**Arthur:**
-
-"Eu me arrependo."
-
-### o grande encerramento — o caos precisa de organização
-
-A noite avançou.
-
-A festa finalmente começou a perder parte de sua intensidade.
-
-As pessoas estavam cansadas.
-
-Alguns tinham adormecido nos sofás. Outros conversavam em pequenos grupos. As competições foram encerradas, e a música passou a tocar em um volume mais baixo.
-
-A névoa continuava cobrindo Xyrus, mas os sistemas já estavam preparados para dissipá-la gradualmente.
-
-O Slayer observou o salão.
+— Isso é perseguição.
 
 **Doom Slayer:**
 
-"Hora de encerrar."
-
-Deadpool levantou a mão.
+— Isso é prevenção.
 
 **Deadpool:**
 
-"Eu discordo."
-
-Ratchet apareceu ao lado dele.
-
-**Ratchet:**
-
-"Você não tem direito de discordar."
-
-**Deadpool:**
-
-"Tenho direito à liberdade de expressão."
-
-**Ratchet:**
-
-"Você tem direito a uma avaliação médica."
-
-Deadpool abaixou a mão.
-
-**Deadpool:**
-
-"Encerramos."
-
-Dante começou a recolher algumas garrafas.
-
-Kratos cuidou da área de comida.
-
-Optimus Prime ajudou a reorganizar os móveis.
-
-Bumblebee recolheu parte dos equipamentos de som.
-
-BT e Jack Cooper cuidaram da estrutura maior.
-
-Os integrantes de ALFA a SIERRA começaram a limpar o salão e devolver os equipamentos aos locais apropriados.
-
-Não havia uma equipe responsável por fazer tudo sozinha. Todos participaram.
-
-A Baluarte podia transformar uma instalação inteira em um festival, mas também sabia reorganizar tudo quando chegava a hora.
-
-Tony Stark e Tatsuya acompanharam o encerramento do protocolo de ocultação.
-
-A névoa começou a desaparecer de forma gradual.
-
-As luzes de Xyrus voltaram a ficar visíveis.
-
-A cidade recuperou sua aparência normal.
-
-### o segredo permanece
-
-Enquanto o salão era reorganizado, Sung Jin-Woo observava os registros de acesso.
-
-Algumas pessoas fora da instalação haviam percebido a movimentação de energia e a névoa, mas nenhuma delas tinha descoberto o caminho para o alojamento secreto.
-
-Jin-Woo verificou os registros.
-
-**Sung Jin-Woo:**
-
-"Não há necessidade de alterar as memórias dos participantes."
-
-Arthur, que estava próximo, ouviu.
+— Ele pode tomar água em dobro!
 
 **Arthur:**
 
-"Concordo. Ninguém precisa esquecer a festa."
+— Vai se foder, Wade.
 
-**Sung Jin-Woo:**
+**Doom Slayer:**
 
-"Se alguém tiver identificado um acesso reservado, posso remover apenas essa informação. Não é necessário apagar o restante."
+— Você participa dos desafios. Não bebe mais.
+
+Arthur cruzou os braços, fez bico, sentou numa cadeira. E, dez minutos depois, o Slayer olhou para o outro lado do salão e viu Arthur no bar virando um copo de uísque com Soap.
+
+O Slayer olhou para a cadeira. Arthur ainda estava lá, de braços cruzados.
+
+Olhou para o bar. Arthur estava lá também.
+
+Olhou para a mesa de sinuca. Um terceiro Arthur estava jogando contra Dante.
+
+**Doom Slayer:**
+
+— Arthur.
+
+Três cabeças se viraram ao mesmo tempo.
+
+**Arthur da cadeira:**
+
+— Fala.
+
+**Arthur do bar:**
+
+— Que foi?
+
+**Arthur da sinuca:**
+
+— Boa noite, senhor.
+
+O Slayer ficou imóvel.
+
+**Doom Slayer:**
+
+— Qual de vocês é o verdadeiro?
+
+Os três apontaram uns para os outros.
+
+**Arthur da cadeira:**
+
+— Ele.
+
+**Arthur do bar:**
+
+— Não, é aquele.
+
+**Arthur da sinuca:**
+
+— Eu sou uma testemunha independente.
+
+Deadpool caiu de joelhos rindo. O Slayer foi até o bar, pegou o Arthur pelo colarinho e levantou do chão.
+
+**Doom Slayer:**
+
+— Você.
+
+**Arthur do bar:**
+
+— Como sabe?
+
+**Doom Slayer:**
+
+— O clone da sinuca disse "senhor". Você nunca me chamou de senhor na vida. E o da cadeira não está reclamando.
+
+Arthur abriu a boca. Fechou. Os dois clones se desfizeram em lascas de madeira.
 
 **Arthur:**
 
-"Faz isso somente se for preciso. Não quero que ninguém perca as lembranças de hoje."
+— ...Justo.
 
-Jin-Woo assentiu.
+O Slayer colocou ele no chão. Não tirou o copo da mão dele. Só ficou olhando, com o chapéu dourado torto no capacete, e Arthur entendeu que aquele era o último.
 
-A habilidade dele permitia selecionar memórias específicas e agir à distância, mas não havia motivo para usá-la indiscriminadamente.
+Por enquanto.
 
-A festa era parte da história da Baluarte.
+### uma conversa que não podia esperar
 
-E todos que participaram tinham o direito de lembrar dela.
+Lá pela uma da manhã, Arthur saiu do galpão para respirar.
 
-### Arthur finalmente perde a batalha
+O corredor do nível A era de metal escovado e luz branca, comprido, silencioso perto do resto. A música chegava abafada pelas paredes. Ele encostou a testa na parede fria e fechou os olhos. O mundo girava devagar, como um carrossel.
 
-A maioria já estava se preparando para descansar.
-
-Arthur, porém, continuava sentado.
-
-Dante aproximou-se.
-
-**Dante:**
-
-"Vamos, Bela Adormecida. Está na hora."
-
-**Arthur:**
-
-"Eu estou bem."
-
-Dante olhou para ele.
-
-**Dante:**
-
-"Você está falando isso há horas."
-
-**Arthur:**
-
-"Porque continuo bem."
-
-Arthur tentou levantar.
-
-Não conseguiu na primeira tentativa.
-
-Tentou novamente.
-
-Conseguiu ficar de pé, mas precisou apoiar a mão no sofá.
-
-Ratchet apareceu imediatamente.
-
-**Ratchet:**
-
-"Acabou."
-
-**Arthur:**
-
-"Eu consigo andar."
-
-**Ratchet:**
-
-"Não estou perguntando."
-
-**Arthur:**
-
-"Ratchet..."
-
-**Ratchet:**
-
-"Arthur."
-
-Os dois ficaram olhando um para o outro.
-
-Dante começou a rir.
-
-**Dante:**
-
-"Boa sorte, garoto."
-
-Ratchet ajudou Arthur a se acomodar em uma área de descanso, verificou seus sinais vitais e determinou que ele permaneceria sob observação.
-
-Sylvie pousou perto dele.
-
-**Sylvie (mentalmente):**
-
-*Eu avisei.*
-
-Arthur tentou responder.
-
-Mas as palavras saíram confusas.
-
-**Arthur (mentalmente):**
-
-*Só... mais cinco minutos.*
-
-**Sylvie (mentalmente):**
-
-*Você já teve mais de cinco minutos.*
-
-Arthur fechou os olhos.
-
-**Arthur (mentalmente):**
-
-*Boa noite.*
-
-Sylvie permaneceu ao lado dele.
-
-Ratchet continuou monitorando seu estado, garantindo que estivesse seguro e que ninguém o incomodasse.
-
-Deadpool apareceu na entrada da área.
-
-**Deadpool:**
-
-"Ele apagou?"
-
-**Ratchet:**
-
-"Ele está dormindo."
-
-**Deadpool:**
-
-"Então oficialmente temos um vencedor."
-
-**Dante:**
-
-"Quem?"
-
-**Deadpool:**
-
-"A festa."
-
-### o dia seguinte — o mundo continua girando
-
-A manhã seguinte chegou.
-
-A base estava limpa.
-
-Os equipamentos haviam sido recolocados.
-
-As equipes retornaram às suas atividades.
-
-A Infinity Dreadnought continuava com os veículos e recursos de transporte sob controle, enquanto a instalação de Xyrus voltava à rotina.
-
-Alguns integrantes ainda comentavam as histórias da noite anterior.
-
-Adam Krensh tentou convencer Jasmine a não repetir a história da toupeira.
-
-Não conseguiu.
-
-Dante continuava provocando Vergil por causa da competição de dança.
-
-Deadpool já havia começado a preparar uma edição das melhores partes da festa.
-
-Ratchet proibiu a divulgação de qualquer registro sem autorização dos envolvidos.
-
-A proibição foi ignorada por Deadpool durante aproximadamente onze segundos.
-
-Depois Ratchet apareceu atrás dele.
-
-O material foi apagado.
-
-Tessia passou parte da manhã conversando com Claire e Lilia.
-
-Arthur continuava dormindo.
-
-No início da tarde, Ghost foi até a área de descanso.
-
-**Ghost:**
-
-"Ele ainda está dormindo?"
-
-Ratchet confirmou.
-
-**Ratchet:**
-
-"Sim."
-
-**Ghost:**
-
-"Caralho."
-
-Dante apareceu atrás dele.
-
-**Dante:**
-
-"Eu falei que ele ia perder."
-
-**Ghost:**
-
-"Perder o quê?"
-
-**Dante:**
-
-"A batalha contra a própria festa."
-
-### a noite seguinte — o despertar da Bela Adormecida
-
-E então veio a noite do dia seguinte.
-
-O relógio marcava aproximadamente nove horas.
-
-Arthur abriu os olhos lentamente.
-
-A primeira coisa que percebeu foi o silêncio.
-
-A segunda foi uma dor de cabeça extremamente desagradável.
-
-A terceira foi Sylvie observando-o de perto.
-
-Arthur ficou alguns segundos olhando para ela.
-
-**Arthur:**
-
-"...que dia é hoje?"
-
-Sylvie inclinou a cabeça.
-
-**Sylvie (mentalmente):**
-
-*O dia seguinte.*
-
-Arthur fechou os olhos novamente.
-
-**Arthur:**
-
-"Porra..."
-
-**Sylvie (mentalmente):**
-
-*Você dormiu bastante.*
-
-**Arthur:**
-
-"Quanto?"
-
-**Sylvie (mentalmente):**
-
-*Desde ontem.*
-
-Arthur tentou se sentar.
-
-Ratchet apareceu quase imediatamente.
-
-**Ratchet:**
-
-"Devagar."
-
-**Arthur:**
-
-"Que horas são?"
-
-**Ratchet:**
-
-"Pouco depois das nove da noite."
-
-Arthur olhou para ele.
-
-Depois olhou para Sylvie.
-
-Depois voltou a olhar para Ratchet.
-
-**Arthur:**
-
-"Eu dormi o dia inteiro?"
-
-**Ratchet:**
-
-"Sim."
-
-Arthur passou a mão pelo rosto.
-
-**Arthur:**
-
-"Caralho."
-
-Dante apareceu na porta.
-
-**Dante:**
-
-"Olha quem resolveu voltar ao mundo dos vivos!"
-
-Arthur olhou para ele sem expressão.
-
-**Arthur:**
-
-"Cala a boca."
-
-Deadpool surgiu logo atrás.
-
-**Deadpool:**
-
-"A Bela Adormecida despertou! Tragam a coroa!"
-
-**Arthur:**
-
-"Eu vou matar vocês."
-
-**Dante:**
-
-"Depois de dormir mais um dia?"
-
-**Arthur:**
-
-"Vai tomar no cu."
-
-Soap começou a rir.
-
-**Soap:**
-
-"Você perdeu a festa inteira de hoje."
-
-Arthur olhou para ele.
-
-**Arthur:**
-
-"Teve outra?"
-
-**Ghost:**
-
-"Não. Mas estamos pensando em organizar."
-
-Arthur ficou em silêncio por alguns segundos.
-
-Depois olhou para Ratchet.
-
-**Arthur:**
-
-"Eu não vou beber nunca mais."
-
-Ratchet cruzou os braços.
-
-**Ratchet:**
-
-"Anotado."
-
-**Deadpool:**
-
-"Ele disse isso com tanta convicção que eu acredito por aproximadamente vinte minutos."
-
-Sylvie aproximou-se.
-
-**Sylvie (mentalmente):**
-
-*Você deveria ter me ouvido.*
-
-Arthur respirou fundo.
-
-**Arthur (mentalmente):**
-
-*Eu sei.*
-
-**Sylvie (mentalmente):**
-
-*E ainda tentou dizer que estava bem.*
-
-**Arthur (mentalmente):**
-
-*Eu sei.*
-
-**Sylvie (mentalmente):**
-
-*E caiu sentado tentando levantar.*
-
-Arthur olhou para o teto.
-
-**Arthur:**
-
-"Eu não quero falar sobre isso."
-
-Dante começou a rir novamente.
-
-**Dante:**
-
-"Então vamos falar da sinuca."
-
-**Arthur:**
-
-"Não."
-
-**Deadpool:**
-
-"Da toupeira?"
-
-**Arthur:**
-
-"Não."
-
-**Soap:**
-
-"Da competição de dança?"
-
-**Arthur:**
-
-"Não."
-
-**Ghost:**
-
-"Da Tessia?"
-
-Arthur ficou imediatamente em silêncio.
-
-Dante abriu um sorriso.
-
-**Dante:**
-
-"Ah, essa é boa."
-
-Arthur olhou para os quatro.
-
-**Arthur:**
-
-"Vocês não têm mais nada para fazer?"
-
-**Deadpool:**
-
-"Temos. Mas isso é muito mais divertido."
-
-Arthur cobriu o rosto com as mãos.
-
-Sylvie observou a cena.
-
-**Sylvie (mentalmente):**
-
-*Bem-vindo de volta, Arthur.*
-
-Ele soltou um suspiro.
-
-**Arthur (mentalmente):**
-
-*Obrigado. Eu acho.*
-
-A porta se abriu mais uma vez.
-
-Tessia apareceu.
-
-Ela olhou para Arthur, depois para Ratchet.
+Passos leves chegaram atrás dele.
 
 **Tessia:**
 
-"Ele acordou?"
+— Você tá bem?
 
-**Ratchet:**
+**Arthur:**
 
-"Acabou de acordar."
+— Tô ótimo. Tô girando um pouquinho. Mas tô ótimo.
 
-Tessia aproximou-se.
+Tessia encostou na parede do lado dele, de braços cruzados. Ficou um tempo calada.
 
 **Tessia:**
 
-"Oi."
-
-Arthur ergueu a cabeça.
+— Você me beijou.
 
 **Arthur:**
 
-"Oi."
-
-Ela observou a expressão dele.
+— Eu sei. Eu tava lá.
 
 **Tessia:**
 
-"Você está melhor?"
-
-**Arthur:**
-
-"Um pouco."
-
-**Tessia:**
-
-"Ótimo. Quando estiver completamente recuperado, nós vamos conversar."
-
-Arthur assentiu.
-
-**Arthur:**
-
-"Eu lembro."
-
-**Tessia:**
-
-"Espero que sim."
-
-Ela deu um pequeno sorriso e se afastou.
-
-Dante esperou até ela sair.
-
-Depois aproximou-se de Arthur.
-
-**Dante:**
-
-"Então..."
-
-**Arthur:**
-
-"Não."
-
-**Dante:**
-
-"Eu nem falei nada."
-
-**Arthur:**
-
-"Eu já sei."
-
-Deadpool ergueu o microfone que havia escondido atrás das costas.
-
-**Deadpool:**
-
-"Senhoras e senhores, o protagonista sobreviveu à festa histórica do nível Baluarte!"
-
-Arthur pegou um travesseiro e jogou na direção dele.
-
-Deadpool desviou.
-
-O travesseiro acertou Dante.
-
-Dante olhou para Arthur.
-
-Arthur olhou para Dante.
-
-**Arthur:**
-
-"Foi mal."
-
-**Dante:**
-
-"Você está morto."
-
-**Arthur:**
-
-"Acabei de acordar."
-
-**Dante:**
-
-"Não importa."
-
-A sala começou a rir.
-
-Arthur se recostou novamente, tentando ignorar a dor de cabeça.
-
-Lá fora, Xyrus havia voltado à normalidade.
-
-A névoa tinha desaparecido.
-
-A Academia estava de pé.
-
-A base estava organizada.
-
-As equipes da Baluarte estavam novamente distribuídas entre suas atividades.
-
-Mas uma coisa era certa: aquela festa entraria para a história.
-
-E, considerando a quantidade de pessoas que tinham participado, as histórias vergonhosas ainda renderiam assunto durante muito tempo.
-
-Arthur fechou os olhos por alguns segundos.
-
-Sylvie permaneceu ao lado dele.
-
-**Sylvie (mentalmente):**
-
-*Da próxima vez, talvez seja melhor ficar na aula.*
+— Na frente de todo mundo. Bêbado. No meio de uma aposta de sinuca.
 
 Arthur abriu um olho.
 
-**Arthur (mentalmente):**
+**Arthur:**
 
-*Não exagera.*
+— Foi ruim?
 
-**Sylvie (mentalmente):**
+**Tessia:**
 
-*Você passou quase dois dias dormindo.*
-
-Arthur fechou o olho novamente.
+— Não é essa a questão.
 
 **Arthur:**
 
-"Boa noite."
+— Então foi bom.
 
-E, pela primeira vez desde o começo da festa, ninguém tentou convencê-lo a participar de mais um desafio.
+**Tessia:**
 
-O protagonista havia passado o dia seguinte inteiro dormindo.
+— Arthur, eu tô falando sério.
 
-E a Baluarte, mais uma vez, tinha conseguido transformar uma comemoração simples em um acontecimento histórico.
+Ele se virou de costas para a parede e olhou para ela. Mesmo bêbado, mesmo com o mundo girando, Arthur ainda era Arthur, e alguma coisa no tom dela fez a névoa da cabeça dele recuar um pouco.
+
+**Arthur:**
+
+— Desculpa.
+
+**Tessia:**
+
+— Eu não quero desculpa. Eu quero que, se você for me chamar de amor, você esteja sóbrio. E que você lembre no dia seguinte.
+
+Arthur ficou quieto. Depois sorriu, mais devagar.
+
+**Arthur:**
+
+— Isso é um sim?
+
+**Tessia:**
+
+— É um "a gente conversa amanhã". Com você sóbrio.
+
+**Arthur:**
+
+— Amanhã eu vou estar sóbrio.
+
+**Tessia:**
+
+— Amanhã você vai estar morto. O Kratos disse que a última rodada vai ser com vinho do tesouro do Gilgamesh.
+
+**Arthur:**
+
+— Eu sobrevivo.
+
+**Tessia:**
+
+— Eu vou estar do seu lado quando você acordar. E aí a gente conversa.
+
+Ela se afastou da parede e voltou na direção da porta do galpão. Parou na metade do caminho, sem se virar.
+
+**Tessia:**
+
+— E foi bom.
+
+E entrou.
+
+Arthur ficou sozinho no corredor por mais um minuto, encostado na parede, sorrindo para o teto como um idiota.
+
+**Sylvie (mentalmente, do ombro dele):**
+
+*Você vai esquecer essa conversa amanhã.*
+
+**Arthur (pensando):**
+
+*Não vou.*
+
+**Sylvie (mentalmente):**
+
+*Vai. Mas eu vou lembrar por você.*
+
+### a diretora e o cheiro de churrasco
+
+Às três da manhã, a névoa ainda cobria Xyrus.
+
+Cynthia Goodsky tinha passado a noite tentando achar a origem. Tinha subido na torre mais alta da academia e lançado um feitiço de detecção em todas as direções. Tinha andado pelas ruas da cidade com uma lanterna mágica. Tinha mandado os guardas verificarem os geradores de mana da cidade, os poços de ventilação, as fontes. Nada. Nenhuma assinatura. Os sensores só mostravam branco e temperatura de outono.
+
+E havia o cheiro. Desde o meio da tarde. Um cheiro bom, gordo, defumado, de carne de qualidade, que vinha de algum lugar no pátio leste e que nenhum incêndio comum tinha.
+
+**Cynthia Goodsky (para si mesma):**
+
+— Isso é carne de besta de mana. De classe alta. Assada por alguém que sabe o que está fazendo.
+
+Ela fechou o casaco e começou a andar pelo pátio, guiada pelo nariz, como uma caçadora.
+
+No nível A, Jarvis falou baixo, só no canal da liderança.
+
+**Jarvis:**
+
+— *Senhor Slayer. A diretora Goodsky está a cento e vinte metros da entrada da ala da Baluarte e se aproximando. A pé. Aparentemente guiada pelo olfato. E dois guardas da cidade encontraram o poço de ventilação do galpão às duas e quarenta. Eles ouviram o karaokê.*
+
+O Slayer olhou para Sung Jin-Woo, do outro lado do salão.
+
+Jin-Woo, que estava sentado no mesmo banquinho de antes, fechou os olhos por meio segundo.
+
+Lá em cima, na névoa, dois guardas da cidade de Xyrus, que estavam encostados na grade do poço de ventilação ouvindo um homem de garras de metal cantar uma música de princesa com a voz embargada, piscaram. Olharam um para o outro. E não lembraram por que estavam ali. Só lembraram que estavam com fome e que o turno tinha sido longo. Foram embora para o quartel conversando sobre a esposa de um deles.
+
+**Sung Jin-Woo:**
+
+— Só a última meia hora. Nada além disso.
+
+**Doom Slayer:**
+
+— Bom.
+
+**Deadpool:**
+
+— Pode apagar a minha memória de ter perdido o karaokê para o Wolverine?
+
+**Sung Jin-Woo:**
+
+— Não.
+
+**Deadpool:**
+
+— Mas você acabou de fazer!
+
+**Sung Jin-Woo:**
+
+— Conseguir não significa que eu vou fazer.
+
+**Arthur:**
+
+— Apaga a memória dele de ter nascido.
+
+**Deadpool:**
+
+— ISSO É UMA VIOLAÇÃO DE DIREITOS HUMANOS!
+
+O Slayer se virou para o salão inteiro. Não precisou levantar a voz. Quando ele falava daquele jeito, até as caixas de som pareciam baixar sozinhas.
+
+**Doom Slayer:**
+
+— A diretora está vindo. Temos vinte minutos. Última rodada e limpeza.
+
+**Arthur:**
+
+— Última rodada é minha!
+
+### a última rodada antes do amanhecer
+
+Gilgamesh abriu um único portal dourado. De dentro dele saiu uma garrafa de cristal escuro, antiga, com um selo de ouro tão gasto que já não dava para ler.
+
+**Gilgamesh:**
+
+— Vinho das vinhas de Uruk. Envelhecido desde antes do dilúvio. Um gole derruba um herói. Três goles derrubam um deus menor.
+
+**Arthur:**
+
+— Desafio. Vinte goles.
+
+O salão ficou em silêncio.
+
+**Kratos:**
+
+— Garoto.
+
+**Arthur:**
+
+— As regras são as regras. Fui eu que dobrei. Desafio vale vinte. Eu escolho desafio.
+
+**Doom Slayer:**
+
+— Arthur.
+
+**Arthur:**
+
+— Slayer. Por favor. É questão de honra.
+
+O Slayer ficou olhando para ele. Depois olhou para Ratchet, que já estava de pé, com a maleta aberta e uma expressão de profunda resignação.
+
+**Ratchet:**
+
+— Eu tenho soro, antídoto e um balde. Pode ir.
+
+**Tessia:**
+
+— Arthur, não.
+
+**Arthur:**
+
+— Tessia. Amanhã você vai estar do meu lado. Você prometeu.
+
+Tessia abriu a boca. Fechou. Cruzou os braços.
+
+**Tessia:**
+
+— Eu odeio você.
+
+**Arthur:**
+
+— Não odeia.
+
+Gilgamesh serviu o primeiro gole numa taça de ouro. Arthur bebeu.
+
+O vinho desceu como fogo líquido. As luzes do salão ficaram mais bonitas. O teto ficou mais alto.
+
+Segundo gole. Terceiro. No quinto, Arthur começou a falar com Sylvie em voz alta, esquecendo que eles só conversavam por mente, e Sylvie teve que morder a orelha dele para ele parar. No oitavo, ele declarou que amava o Kratos, o Dante, o Slayer e a churrasqueira, nessa ordem. No décimo, ele contou para o salão inteiro que tinha sido rei numa vida passada, e todo mundo aplaudiu achando que era piada. Jin-Woo, discretamente, apagou aquela frase da memória dos estudantes de Xyrus sentados na mesa de prata, menos de Tessia, que já sabia. No décimo segundo, ele tentou fazer um clone e saiu uma cadeira com a cara dele. No décimo quinto, ele subiu na mesa dourada e cantou o hino de um reino que não existia mais, numa língua que ninguém ali conhecia, com a voz embargada e os olhos molhados. Ninguém riu daquilo. Só Sylvie e Tessia entenderam o que era.
+
+No décimo nono, ele olhou para a taça, olhou para Gilgamesh, olhou para o Slayer.
+
+**Arthur:**
+
+— Slayer.
+
+**Doom Slayer:**
+
+— Arthur.
+
+**Arthur:**
+
+— Esse chapéu fica muito bem em você.
+
+E caiu para trás.
+
+O Slayer pegou ele antes de ele bater no chão, com uma mão só, como quem pega uma garrafa no ar.
+
+O salão ficou em silêncio por três segundos.
+
+**Gilgamesh:**
+
+— Dezenove goles de vinho de Uruk. Nenhum mortal passou de quatro. Esse garoto tem a resistência de um rei.
+
+**Kratos:**
+
+— E o juízo de um bêbado.
+
+**Dante:**
+
+— Ele não chegou no vinte. Ele perdeu.
+
+**Vergil:**
+
+— Ele bebeu dezenove goles do vinho que derruba deuses, Dante.
+
+**Dante:**
+
+— ...Ele ganhou.
+
+O Slayer levantou Arthur nos braços, desacordado, roncando de leve, com um sorriso bobo no rosto. Ratchet já estava do lado com um scanner.
+
+**Ratchet:**
+
+— Sinais vitais estáveis. Mana estável. Núcleo intacto. Ele vai dormir umas dezoito horas e acordar querendo morrer. Mas vai acordar.
+
+Tessia tirou o casaco da professora Glory do encosto da cadeira, sem pedir, e jogou por cima de Arthur no colo do Slayer.
+
+**Tessia:**
+
+— Eu levo ele.
+
+**Doom Slayer:**
+
+— Ele é pesado.
+
+**Tessia:**
+
+— Eu levo ele.
+
+O Slayer olhou para ela por um segundo. E então passou Arthur para os braços dela. Tessia reforçou o corpo com mana e carregou ele pelo corredor como se ele não pesasse nada, com Sylvie andando atrás, de cabeça baixa e rabo arrastando, e Elijah do outro lado segurando a porta.
+
+### a limpeza do prédio fantasma
+
+O que aconteceu em seguida foi uma operação de nível tático que entrou para os registros da Baluarte como o "Protocolo Vassoura".
+
+As equipes de ALFA a SIERRA se moveram como sombras coordenadas. A MIKE recolheu a comida em quatro minutos. A OSCAR, com os Space Marines de armadura, carregou a mesa dourada de volta ao Portão da Babilônia, que Gilgamesh abriu com um bocejo. A HOTEL e a GOLF juntaram as garrafas em caixas. Os soldados das sombras de Jin-Woo varreram o confete, inclusive de dentro dos dutos de ventilação, onde Beru teve que entrar de cabeça. Os Autobots desmontaram o palco de contêineres e devolveram as caixas de som para o hangar. BT-7274 levantou o sofá de couro tombado, com Dante ainda dormindo dentro dele, e carregou o sofá inteiro para o hangar dois. Kratos apagou a churrasqueira com um único balde de água e a levou nas costas.
+
+Lá em cima, Tatsuya e Asagi inverteram o fluxo. Os bueiros de Xyrus pararam de silvar. Os campos de cancelamento acústico se desligaram um por um. E, quando o sol começou a nascer atrás das montanhas, a névoa foi se desfazendo devagar, das bordas para o centro, como se a cidade estivesse acordando de um sonho muito estranho.
+
+Os clones de madeira, que tinham passado a noite deitados nas camas dos dormitórios fingindo dormir, voltaram a ser madeira e foram recolhidos por drones da BRAVO antes que algum colega de quarto acordasse. Os estudantes de verdade subiram pelo elevador de serviço e entraram nos quartos em silêncio, de sapatos na mão. Kathyln arrastou Curtis pela gola. Feyrith ajeitou o cabelo antes de entrar, por hábito. Doradrea reclamou da escada. Theodore levou uma costela embrulhada num guardanapo.
+
+A professora Glory foi a última a subir. Parou na porta do elevador e olhou para o galpão já vazio.
+
+**Professora Glory:**
+
+— Vocês fazem isso sempre?
+
+**Deadpool (de vassoura na mão, porque o Slayer tinha cumprido a ameaça):**
+
+— Só em eventos históricos, professora. Uma vez a cada arco.
+
+**Professora Glory:**
+
+— Me avisem no próximo.
+
+E a porta fechou.
+
+### o álibi da exaustão
+
+Às cinco e quinze da manhã, Cynthia Goodsky chegou à porta da ala da Baluarte, com o casaco úmido de névoa, o cabelo desarrumado e o nariz ainda apontando para o cheiro de carne, que agora já quase não existia.
+
+O corredor estava aceso. As portas estavam fechadas. Tudo limpo. Tudo silencioso.
+
+Ela bateu na porta do quarto mais próximo.
+
+Depois de alguns segundos, Ghost abriu. Estava de calça de moletom, regata e máscara de caveira. Ninguém nunca soube se ele dormia de máscara ou se tinha colocado só para abrir a porta.
+
+**Cynthia Goodsky:**
+
+— Onde estavam todos vocês ontem?
+
+Ghost inclinou a cabeça.
+
+**Ghost:**
+
+— Dormindo, diretora.
+
+**Cynthia Goodsky:**
+
+— A cidade inteira foi engolida por uma névoa sem origem. Ouvimos explosões e música a noite toda. Um guarda veio aqui e encontrou esta ala completamente vazia.
+
+**Ghost:**
+
+— Com essa névoa e as aulas suspensas, todo mundo apagou cedo. O pessoal tava cansado do treino. Explosão deve ter sido um transformador estourando. O som ecoa estranho na neblina.
+
+Atrás dele, a porta do quarto do lado se abriu e o Doom Slayer apareceu no corredor. De armadura completa, como sempre. Sem chapéu dourado. Alguém finalmente tinha tirado.
+
+**Doom Slayer:**
+
+— Diretora.
+
+**Cynthia Goodsky:**
+
+— Comandante. Você também estava dormindo?
+
+**Doom Slayer:**
+
+— Eu não durmo.
+
+**Cynthia Goodsky:**
+
+— Então você deve ter visto alguma coisa.
+
+**Doom Slayer:**
+
+— Vi névoa.
+
+Cynthia ficou olhando para o capacete dele por muito tempo. Depois olhou para o fim do corredor, onde uma porta estava entreaberta. Dava para ver um pedaço de cama, um garoto de cabelo castanho-avermelhado deitado de bruços, roncando alto, um braço pendurado para fora, e uma elfa de cabelo prateado sentada numa cadeira ao lado, de braços cruzados, dormindo também, com a cabeça encostada na parede. Uma raposinha branca, que era um dragão, estava enrolada nos pés dele.
+
+Era a cena mais inocente do mundo.
+
+Era exatamente o que ela tinha esperado encontrar, e foi por isso mesmo que ela não acreditou em nada.
+
+**Cynthia Goodsky:**
+
+— O senhor Leywin está bem?
+
+**Ghost:**
+
+— Gripe. Pegou na névoa.
+
+**Cynthia Goodsky:**
+
+— A névoa começou ontem à tarde.
+
+**Ghost:**
+
+— Pegou rápido.
+
+Cynthia respirou fundo, devagar, como alguém contando até dez em três idiomas.
+
+**Cynthia Goodsky:**
+
+— Comandante. Eu não tenho nenhuma prova. Não tenho nenhuma assinatura de mana, nenhuma testemunha, nenhum vestígio. Tenho só um cheiro de churrasco que me acompanhou a noite inteira e quarenta anos de experiência com alunos.
+
+**Doom Slayer:**
+
+— Entendo.
+
+**Cynthia Goodsky:**
+
+— Da próxima vez, me mande um prato.
+
+Ela se virou e foi embora pelo corredor. O Slayer ficou olhando até ela sumir na escada.
+
+**Ghost:**
+
+— Ela sabe.
+
+**Doom Slayer:**
+
+— Sabe.
+
+**Ghost:**
+
+— E vai deixar passar?
+
+**Doom Slayer:**
+
+— Hoje.
+
+### o servidor Baluarte
+
+Dez minutos depois, no corredor do nível A, os líderes das equipes que ainda estavam de pé se reuniram em volta de Tony Stark, que segurava um tablet holográfico com um sorriso cansado.
+
+**Doom Slayer:**
+
+— A bebida acabou. A névoa acabou. A diretora está de olho.
+
+**Tony Stark:**
+
+— Então eu tenho uma ideia para manter esses deuses ocupados sem derrubar a cidade. Servidor de Minecraft.
+
+**Tatsuya Shiba:**
+
+— Duzentos e cinquenta e seis gigas de memória dedicados. Modpack pesado. Mais mil mods customizados com magia de Dicathen, tecnologia rúnica e armas que eu não vou descrever.
+
+**Kojou Akatsuki:**
+
+— Isso é muito mais seguro do que beber com o Kratos.
+
+Em uma hora, mais de cem integrantes da Baluarte estavam conectados ao mesmo tempo, sem um milissegundo de atraso. Kratos minerava montanhas inteiras com uma picareta encantada que ele chamou de "Leviatã Quadrado". Dante e Vergil disputavam quem construía a torre de obsidiana mais alta do mapa, trocando golpes no meio. Master Chief organizava uma base subterrânea automatizada. E o avatar do Doom Slayer estava parado na frente do dragão do Fim, enfrentando a criatura só com os punhos, enquanto o chat do servidor repetia sem parar:
+
+***DoomSlayer has achieved: The End. Again.***
+
+Lá em cima, Xyrus acordava sem névoa, e ninguém conseguia explicar por quê.
+
+### a noite seguinte
+
+Arthur acordou com a sensação de que alguém tinha enfiado a cabeça dele dentro de um sino e batido com um martelo.
+
+Abriu os olhos. Estava escuro. A lanterna mágica da mesa de cabeceira estava acesa no mínimo. Pela janela, dava para ver estrelas. Não era manhã. Era noite. Ele tinha certeza de que tinha fechado os olhos de madrugada.
+
+**Arthur:**
+
+— Que horas são?
+
+**Tessia:**
+
+— Nove da noite.
+
+Ele virou a cabeça, devagar, porque a cabeça doía em direções que ele não sabia que existiam. Tessia estava sentada na cadeira ao lado da cama, com um livro fechado no colo e uma expressão que ele não conseguia ler.
+
+**Arthur:**
+
+— Nove da noite de que dia?
+
+**Tessia:**
+
+— Do dia seguinte. Você dormiu quase dezoito horas.
+
+Arthur fechou os olhos de novo.
+
+**Arthur:**
+
+— O que eu fiz?
+
+**Tessia:**
+
+— Você quer a lista resumida ou a completa?
+
+**Arthur:**
+
+— Resumida.
+
+**Tessia:**
+
+— Você matou aula com um clone. Bebeu metade do estoque da Baluarte. Deu uma voadora no Dante. Me chamou de amor duas vezes. Me beijou na frente de trezentas pessoas. Ajudou a esconder Xyrus inteira numa névoa. Contou para a festa que tinha sido rei numa vida passada. Cantou o hino desse reino em cima de uma mesa de ouro. E bebeu dezenove goles de um vinho que derruba deuses.
+
+Silêncio.
+
+**Arthur:**
+
+— Essa é a resumida?
+
+**Tessia:**
+
+— É.
+
+**Sylvie (mentalmente, dos pés da cama):**
+
+*Ela esqueceu da parte em que você disse que o chapéu do Slayer ficava bonito nele.*
+
+**Arthur (pensando):**
+
+*Eu disse isso?*
+
+**Sylvie (mentalmente):**
+
+*Disse. Ele guardou o chapéu.*
+
+Arthur cobriu o rosto com o travesseiro.
+
+**Arthur (abafado):**
+
+— Eu quero morrer.
+
+**Tessia:**
+
+— Ainda não.
+
+Ela se levantou, foi até a porta, abriu, e parou com a mão na maçaneta. Arthur tirou o travesseiro do rosto e olhou para ela.
+
+**Arthur:**
+
+— Tessia. Do corredor... da conversa no corredor. Eu lembro de um pedaço.
+
+Tessia não se virou.
+
+**Tessia:**
+
+— Que pedaço?
+
+**Arthur:**
+
+— Você disse que ia estar do meu lado quando eu acordasse.
+
+**Tessia:**
+
+— E eu tô.
+
+**Arthur:**
+
+— E disse que a gente ia conversar.
+
+**Tessia:**
+
+— Amanhã de manhã. Sete horas. No pátio do lado do lago. Você, eu e nenhuma garrafa.
+
+**Arthur:**
+
+— Quanto tempo vai durar essa conversa?
+
+Tessia finalmente olhou para ele por cima do ombro. E sorriu. Um sorriso doce, gentil e absolutamente aterrorizante.
+
+**Tessia:**
+
+— O tempo que for preciso.
+
+A porta fechou.
+
+Arthur ficou olhando para o teto.
+
+**Arthur (pensando):**
+
+*Sylvie.*
+
+**Sylvie (mentalmente):**
+
+*Sim?*
+
+**Arthur (pensando):**
+
+*Foi a melhor festa da minha vida, né?*
+
+**Sylvie (mentalmente):**
+
+*Foi.*
+
+**Arthur (pensando):**
+
+*E amanhã vai ser a pior manhã da minha vida.*
+
+**Sylvie (mentalmente):**
+
+*Vai.*
+
+Arthur fechou os olhos e, apesar da dor de cabeça, apesar da vergonha, apesar da conversa que esperava por ele no pátio do lago, dormiu sorrindo.
+
+<!-- fim do capítulo 27 -->
 
 ## Capítulo 28 — A marca sob as pedras
 
@@ -71983,7 +70949,7 @@ No fim do corredor, saindo da escada que levava ao dormitório masculino, vinham
 
 O primeiro era Lucas Wykes.
 
-Fazia semanas que ninguém o via na academia. Os boatos diziam que a família o tinha mandado para Krieg depois da humilhação no duelo, para "aprender disciplina" longe dos olhos dos colegas. Se tinha aprendido alguma coisa, não aparecia no rosto. Os cabelos estavam mais curtos, o uniforme impecável, o queixo erguido do mesmo jeito arrogante de sempre. Mas os olhos não paravam. Iam do Slayer para o Ghost, do Ghost para a Rebellion, da Rebellion para Arthur, e voltavam para o chão.
+Fazia semanas que ninguém o via na academia, desde que a Baluarte o despachara para um mundo de batalha de Krieg depois da humilhação no duelo. O Slayer tinha mandado trazê-lo de volta na véspera da festa, porque o irmão dele, um Lance, estava a caminho de Xyrus, e desde então Lucas não tinha saído do dormitório. Se tinha aprendido alguma coisa, não aparecia no rosto. Os cabelos estavam mais curtos, o uniforme impecável, o queixo erguido do mesmo jeito arrogante de sempre. Mas os olhos não paravam. Iam do Slayer para o Ghost, do Ghost para a Rebellion, da Rebellion para Arthur, e voltavam para o chão.
 
 Do lado esquerdo dele vinha Charles Ravenpor II, o mesmo garoto que tinha sido arremessado para fora da arena de duelos na frente da escola inteira. Desde então, alguns alunos tinham passado a chamá-lo de "Reven porra" pelos corredores, e o apelido grudara nele como lama. Charles andava encolhido, com os ombros para dentro, como se esperasse uma piada a cada esquina.
 
@@ -72899,7 +71865,7 @@ Goodsky chegou nesse momento, ainda de capa, com dois professores atrás dela. O
 
 O Slayer contou o que tinha acontecido no corredor. Não enfeitou nada.
 
-Contou do encontro com Lucas Wykes, que tinha voltado de Krieg sem que ninguém da Baluarte fosse avisado. Contou que ele estava acompanhado de Charles Ravenpor e de Marcois Greystone, e que Marcois tinha começado a provocar o grupo até a mana dele sair do controle.
+Contou do encontro com Lucas Wykes, que a Baluarte tinha trazido de volta de Krieg na véspera da festa e que, até aquela noite, não tinha posto o pé fora do dormitório. Contou que ele estava acompanhado de Charles Ravenpor e de Marcois Greystone, e que Marcois tinha começado a provocar o grupo até a mana dele sair do controle.
 
 Ghost contou da marca. Descreveu as linhas, a luz alaranjada, os pontos de sangue em volta, o jeito como a mana corria para fora do núcleo em vez de circular. Mostrou as imagens que a câmera do colete tinha gravado. Kathyln desviou os olhos. Theodore ficou verde.
 
