@@ -71873,607 +71873,1409 @@ E a Baluarte, mais uma vez, tinha conseguido transformar uma comemoração simpl
 
 ## Capítulo 28 — A marca sob as pedras
 
-### no corredor — a noite depois da festa
+### o corredor na noite seguinte
 
-A Academia Xyrus estava mais quieta naquela noite. O salão da Baluarte havia sido limpo, as equipes tinham retomado suas atividades e os últimos vestígios da festa desapareciam dos corredores.
+A Academia Xyrus tinha voltado ao normal, ou ao que os alunos chamavam de normal desde que a Baluarte se instalara no campus.
 
-Arthur caminhava com Ghost, Dante e Doom Slayer. Sylvie estava acomodada em seu ombro. Ele ainda parecia cansado, mas já conseguia andar sem a bengala que usara depois do incidente anterior.
+O salão do nível Baluarte já estava limpo. Os Autobots tinham passado a madrugada recolhendo garrafas, desmontando o palco improvisado e tirando confete de lugares onde confete não deveria caber. Ratchet tinha distribuído remédio para dor de cabeça a meia escola sem fazer perguntas, e Jarvis tinha apagado das câmeras internas pelo menos três vídeos que, segundo ele, "não contribuíam para a reputação de ninguém".
+
+Agora era noite outra vez. As lanternas mágicas dos corredores tinham sido acesas, e o vento que vinha das janelas abertas trazia o cheiro frio das montanhas ao redor da cidade flutuante.
+
+Arthur caminhava com as mãos nos bolsos do uniforme. Ghost ia do lado esquerdo dele, a máscara de caveira virada para a frente, as botas fazendo menos barulho do que deveriam para alguém daquele tamanho. Dante vinha logo atrás, a Rebellion presa às costas, o casaco vermelho aberto e uma maçã meio comida na mão. O Doom Slayer fechava o grupo, ocupando metade do corredor, o capacete verde escuro refletindo a luz das lanternas.
+
+Sylvie estava enrolada no ombro de Arthur, em sua forma pequena, com o rabo balançando contra o pescoço dele.
 
 **Ghost:**
 
-"Ontem foi louco, né?"
+— Ontem foi louco, né?
 
 **Arthur:**
 
-"Eu que não quero nem pensar em repetir aquilo tão cedo."
+— Eu que não quero nem pensar em repetir aquilo de novo.
 
 O Slayer virou o capacete na direção dele.
 
 **Doom Slayer:**
 
-"O que foi? Não aguentou?"
+— O que foi? Não aguentou?
 
 **Arthur:**
 
-"Que nada. A festa foi de boa. A bebida foi de boa. Só a Tessia que me chamou para uma conversa de duas horas hoje de manhã."
+— Que nada. A festa foi de boa, a bebida foi de boa. Só a Tessia que me chamou para uma conversa de duas horas hoje de manhã.
 
-Dante ergueu as sobrancelhas.
+Dante parou de mastigar.
 
 **Dante:**
 
-"Nem eu quero saber como deve ter sido isso."
+— Nem eu quero saber como deve ter sido isso.
 
 **Arthur:**
 
-"Resumidamente? Torturante."
+— Bom... resumidamente, foi torturante.
 
-Sylvie encostou o focinho na orelha dele.
+Ghost soltou uma risada curta por trás da máscara.
+
+**Ghost:**
+
+— Duas horas. Eu já fui interrogado por menos tempo.
+
+**Arthur:**
+
+— Você foi interrogado por gente que queria uma informação. A Tessia queria uma explicação para cada coisa que eu fiz desde que chegamos na academia. Por que eu sumi na semana passada, por que eu não contei da enfermaria, por que eu deixei o Deadpool chegar perto da mesa de bebidas, por que eu dancei com a Kathyln...
+
+**Dante:**
+
+— Ah, esse último foi o crime, então.
+
+**Arthur:**
+
+— Eu dancei uma música. Uma.
+
+**Doom Slayer:**
+
+— E perdeu duas horas.
+
+**Arthur:**
+
+— Perdi duas horas e uma parte da minha alma.
+
+Sylvie esfregou o focinho na orelha dele.
 
 **Sylvie (mentalmente):**
 
-*Você podia ter escutado a tia Tessia ontem.*
+*Você podia ter escutado a tia Tessia ontem, quando ela tentou falar com você na varanda.*
 
 **Arthur (mentalmente):**
 
-*Eu escutei. Só não sabia que a conversa ia durar duas horas.*
+*Eu escutei. Só não sabia que a conversa ia virar uma análise completa da minha vida.*
 
 **Sylvie (mentalmente):**
 
-*Ela tinha bastante coisa para falar.*
+*Ela tinha muita coisa para falar. E você tem muita coisa que não conta.*
 
-Arthur soltou um suspiro, mas Ghost ergueu a mão antes que ele pudesse responder. Três estudantes vinham na direção deles: Lucas Wykes, Charles Ravenpor II e Marcois Greystone.
+**Arthur (mentalmente):**
 
-Lucas acabara de voltar de Krieg. Tentava manter o mesmo ar arrogante de sempre, mas seus olhos percorriam o corredor com inquietação. Charles caminhava ao lado dele, desconfortável com a atenção que recebia desde o incidente anterior. Marcois, por outro lado, parecia convencido de que qualquer espaço em que entrasse lhe pertencia.
+*De que lado você está?*
 
-### três estudantes e uma provocação
+**Sylvie (mentalmente):**
+
+*Do lado de quem me dá doce. Hoje foi ela.*
+
+Arthur bufou, e Dante olhou para ele com o canto do olho.
+
+**Dante:**
+
+— A raposinha tá tirando sarro de você, né? Dá para ver na sua cara.
 
 **Arthur:**
 
-"Sabe, a gente pode estar batendo papo, mas você poderia ter tentado algo pelo menos óbvio, Lucas Wykes."
+— Ela é uma dragoa.
 
-Charles olhou para Lucas e depois para Arthur.
+**Dante:**
 
-**Charles Ravenpor II:**
+— Dragoa, raposa, tanto faz. Tá tirando sarro.
 
-"A gente só está acompanhando ele até o dormitório."
+O Slayer não respondeu. O capacete dele tinha parado de se mover. Ghost percebeu um segundo depois, e a mão dele desceu um pouco, para perto do coldre da coxa.
 
-**Marcois:**
+No fim do corredor, saindo da escada que levava ao dormitório masculino, vinham três estudantes.
 
-"Até na Academia Xyrus pode acontecer alguma coisa perigosa."
+### três estudantes e uma provocação
+
+O primeiro era Lucas Wykes.
+
+Fazia semanas que ninguém o via na academia. Os boatos diziam que a família o tinha mandado para Krieg depois da humilhação no duelo, para "aprender disciplina" longe dos olhos dos colegas. Se tinha aprendido alguma coisa, não aparecia no rosto. Os cabelos estavam mais curtos, o uniforme impecável, o queixo erguido do mesmo jeito arrogante de sempre. Mas os olhos não paravam. Iam do Slayer para o Ghost, do Ghost para a Rebellion, da Rebellion para Arthur, e voltavam para o chão.
+
+Do lado esquerdo dele vinha Charles Ravenpor II, o mesmo garoto que tinha sido arremessado para fora da arena de duelos na frente da escola inteira. Desde então, alguns alunos tinham passado a chamá-lo de "Reven porra" pelos corredores, e o apelido grudara nele como lama. Charles andava encolhido, com os ombros para dentro, como se esperasse uma piada a cada esquina.
+
+Do lado direito vinha alguém que Arthur não conhecia.
+
+Era alto, de ombros largos, cabelos castanhos penteados para trás com um cuidado quase ofensivo. Tinha um broche de família preso na gola, uma pedra cinzenta engastada em prata. Andava como se o corredor tivesse sido construído para ele passar. Percival Marcois Greystone, segundo filho de uma casa nobre de Etistin com afinidade de terra. Os amigos o chamavam de Percy. Os professores e os registros da academia o chamavam de Marcois.
+
+Os três pararam a alguns passos do grupo.
+
+Por alguns segundos, ninguém disse nada. Lucas abriu a boca, fechou de novo, e fingiu olhar pela janela, como se tivesse encontrado o grupo por acaso.
 
 Arthur inclinou a cabeça.
 
 **Arthur:**
 
-"Perigosa como o quê? Alguém vir atrás de mim para abaixar minhas calças?"
+— Sabe... a gente pode estar batendo papo, mas...
 
-Dante soltou uma risada curta. Ghost tentou esconder o sorriso atrás da máscara.
+Ele deixou a frase no ar e olhou direto para o garoto do meio.
 
-Charles ficou vermelho.
+**Arthur:**
+
+— Você poderia ter tentado algo pelo menos óbvio... Lucas Wykes.
+
+Lucas ficou vermelho. Charles se adiantou, rápido demais.
 
 **Charles Ravenpor II:**
 
-"Você está me zoando? Por sua causa, a escola inteira—"
+— A gente apenas estava te acompanhando até o dormitório.
 
-Lucas agarrou a parte de trás do uniforme dele e o puxou para trás.
+**Percy:**
 
-**Lucas Wykes:**
+— Até na Academia Xyrus pode acontecer algo perigoso!
 
-"Pare de ficar falando asneiras."
+Ghost olhou para o Slayer. O Slayer não se mexeu. Dante deu mais uma mordida na maçã, devagar, saboreando a cena.
+
+Arthur deu um meio sorriso.
 
 **Arthur:**
 
-"Até você percebeu que ele ia terminar a frase com uma coisa ruim?"
+— Por quê? Vocês acham que alguém viria atrás de mim para abaixar as minhas calças?
 
-Lucas ignorou a provocação. Olhou para Arthur com um sorriso torto.
+Dante engasgou com a maçã. Ghost virou o rosto para a parede, e os ombros dele tremeram.
 
-**Lucas Wykes:**
-
-"Foi aquela elfa que te ajudou a vencer, não foi? Como era mesmo o nome dela? Ah, sim... a princesa Tessia."
-
-O sorriso de Arthur desapareceu.
-
-**Lucas Wykes:**
-
-"E agora anda atrás da princesa Kathyln também? Você realmente gosta de se aproximar de princesas, não é?"
-
-Marcois riu, ansioso para entrar na conversa.
-
-**Marcois:**
-
-"M-mas que sorrateiro. Com o mesmo truque, você deve ter seduzido a princesa Kathyln também!"
-
-**Doom Slayer:**
-
-"Garoto, se contenha. Você está passando dos limites."
-
-Marcois virou-se para o Slayer.
-
-**Marcois:**
-
-"Cala a boca. Vocês até podem ser bonitinhos, mas não passam de uns caras quaisquer."
-
-Dante apoiou a mão no cabo da Rebellion. O Slayer ficou imóvel, mas a postura dele endureceu. Ghost deixou uma das mãos perto do coldre, sem sacar a pistola. Arthur sentiu a mana de Marcois mudar de ritmo.
-
-**Dante:**
-
-"Nossa. Esse moleque tem coragem."
-
-Charles percebeu a alteração e recuou um passo.
+Charles ficou pálido e depois vermelho, numa velocidade impressionante. A lembrança do duelo voltou inteira para ele: a arena, a plateia, o uniforme rasgado, as risadas.
 
 **Charles Ravenpor II:**
 
-"Ei, sua mana está fluindo."
+— Você está me zoando?! Por sua causa a escola inteira...
 
-**Marcois:**
+Ele não terminou.
 
-"Cala a boca! Esses desgraçados têm que aprender o lugar deles aqui."
-
-**Charles Ravenpor II:**
-
-"Você enlouqueceu? Se a gente lutar aqui, vai ser punido!"
-
-Lucas ergueu uma mão.
+Lucas o agarrou pela gola e o jogou no chão. Charles caiu sentado, de costas contra a parede, os olhos arregalados, sem entender.
 
 **Lucas Wykes:**
 
-"Apenas deixe o—"
+— Pare de ficar falando asneiras.
 
-**Marcois:**
-
-"A princesa Kathyln tem que conhecer alguém melhor! Uma pessoa com linhagem nobre como eu!"
-
-Arthur sentiu a mana crescer depressa demais, pressionando o ar do corredor.
-
-**Arthur:**
-
-"Slayer, isso está me cheirando a problema."
-
-**Doom Slayer:**
-
-"Também estou sentindo que vai dar merda."
-
-### a marca desperta
-
-Um pulso de mana atravessou o corredor. As lâmpadas tremularam, e os estudantes próximos se afastaram. Marcois levou as mãos às costas e gritou. Sob o uniforme, linhas luminosas formaram um desenho irregular entre os ombros.
-
-Charles correu para longe. Lucas ficou parado por um instante, olhando para Marcois. Quando o rapaz se virou na direção do grupo, Lucas escolheu fugir. Charles disparou atrás dele.
-
-**Arthur:**
-
-"Eles vão fugir assim mesmo?"
-
-Ghost deu um passo para persegui-los, mas o Slayer ergueu o braço.
-
-**Doom Slayer:**
-
-"Primeiro vamos conter o garoto. Depois rastreamos os outros."
-
-Pedras pequenas se desprenderam do piso e giraram ao redor de Marcois. A mana cobriu os braços, o peito e as costas dele, formando placas cinzentas. A transformação parecia uma armadura de rocha, mas as rachaduras brilhantes que surgiam entre as placas lembravam uma ferida aberta.
-
-Marcois levantou a cabeça. Seus olhos já não acompanhavam os movimentos ao redor.
-
-**Marcois:**
-
-"MORRAM!"
-
-Ele avançou. O Slayer desviou do primeiro golpe, segurou Marcois pelo ombro e usou o impulso dele para derrubá-lo. O impacto fez o corredor estremecer. O Slayer o manteve no chão, controlando os movimentos até a equipe médica chegar.
-
-**Doom Slayer:**
-
-"Dorme."
-
-Marcois perdeu a consciência. As pedras caíram ao redor dele, mas a marca continuou brilhando por alguns segundos.
-
-Claire Bladeheart surgiu correndo, atraída pela descarga de mana.
-
-**Claire Bladeheart:**
-
-"Arthur! Pessoal, vocês estão bem? Eu senti uma quantidade enorme de mana. O que aconteceu aqui?"
-
-**Arthur:**
-
-"Eu que me pergunto."
-
-**Dante:**
-
-"Esse lunático começou a enlouquecer e pulou em cima da gente."
-
-**Doom Slayer:**
-
-"Está dormindo. Agora quero saber por que enlouqueceu."
-
-Ghost se aproximou sem tocar em Marcois.
-
-**Ghost:**
-
-"Estou ficando louco ou tem um brilho nas costas dele?"
-
-Com a faca, abriu apenas o tecido externo do uniforme. Sob ele havia uma marca escura, cercada por linhas avermelhadas que pulsavam junto com a mana do estudante.
-
-Dante perdeu o sorriso.
-
-**Dante:**
-
-"Mas que porra é essa?"
-
-Claire empalideceu.
-
-**Claire Bladeheart:**
-
-"Droga... de novo isso."
-
-Arthur olhou para ela.
-
-**Arthur:**
-
-"Já aconteceu com outra pessoa?"
-
-Claire observou a marca.
-
-**Claire Bladeheart:**
-
-"Houve um caso enquanto você ainda estava se recuperando na enfermaria. Na época, a gente não sabia se era uma maldição, uma reação de mana ou outra coisa."
-
-**Arthur:**
-
-"E ninguém me contou?"
-
-**Claire Bladeheart:**
-
-"O comitê ainda estava tentando entender o que tinha acontecido. Não queríamos transformar uma suspeita em certeza. Agora apareceu outra marca, e precisamos comparar os dois casos."
-
-Sylvie examinou as linhas luminosas.
+O corredor ficou em silêncio. Dois alunos do primeiro ano que vinham descendo a escada pararam no último degrau e voltaram de costas, sem fazer barulho.
 
 **Sylvie (mentalmente):**
 
-*Papai, essa marca não parece natural.*
+*Ele empurrou o próprio amigo.*
 
 **Arthur (mentalmente):**
 
-*Também acho. Mas vamos esperar a Claire e o Ratchet examinarem antes de tirar conclusões.*
+*Não é amigo. É plateia. Ele só precisa de alguém para ficar do lado dele.*
 
-Claire chamou a equipe médica e pediu que ninguém tocasse na marca.
+Lucas ajeitou a manga do uniforme, como se tivesse acabado de tirar um cisco. Quando voltou a olhar para Arthur, o sorriso estava de volta, mas tremia nas pontas.
+
+**Lucas Wykes:**
+
+— Você acha que eu esqueci, Leywin? Fica me evitando. Quando eu me aproximo, simplesmente me ignora. E no duelo, um dos seus fugiu da batalha no meio da luta. Você acha que eu esqueci essa humilhação?
 
 **Arthur:**
 
-"A liberação de mana foi ridiculamente alta. E aquela marca apareceu de novo."
+— Ninguém fugiu. Você que não conseguiu acompanhar.
+
+**Lucas Wykes:**
+
+— Ninguém ganha de um Wykes daquele jeito sem ajuda. Ninguém.
+
+Ele deu um passo para a frente. O Slayer também deu um, e Lucas parou na mesma hora.
+
+**Lucas Wykes:**
+
+— Com toda certeza você ganhou ele daquela elfa, não é? Quem era mesmo?
+
+Ele estalou os dedos, fingindo lembrar.
+
+**Lucas Wykes:**
+
+— Ah, sim. A princesa Tessia.
+
+Sylvie se levantou no ombro de Arthur, e os pelos dela se arrepiaram. Arthur colocou dois dedos nas costas dela, devagar.
+
+**Arthur (mentalmente):**
+
+*Calma. É exatamente isso que ele quer.*
+
+**Sylvie (mentalmente):**
+
+*Ele falou da tia Tessia como se ela fosse um prêmio.*
+
+**Arthur (mentalmente):**
+
+*Eu ouvi.*
+
+Percy riu. Uma risada alta, forçada, que ecoou no corredor.
+
+**Percy:**
+
+— M-mas que sorrateiro! Com o mesmo truque você deve ter "seduzido" a princesa Kathyln!
+
+A maçã de Dante parou a meio caminho da boca.
+
+**Doom Slayer:**
+
+— Garoto, se contenha. Você está passando dos limites.
+
+A voz do Slayer não subiu. Não precisava. Era grave, metálica, e fazia o vidro das janelas vibrar levemente. Qualquer estudante com o mínimo de instinto de sobrevivência teria pedido desculpas e ido embora.
+
+Percy não fez isso.
+
+**Percy:**
+
+— Cala a boca! Vocês até podem ser bonitinhos, porém não passam de uns caras quaisquer!
+
+**Dante:**
+
+— Nossa. Esse moleque tem coragem.
+
+Ele jogou o que restava da maçã por cima do ombro. A mão direita foi parar no cabo da Rebellion, sem pressa, quase preguiçosa.
+
+O Slayer apoiou a mão na Super Shotgun presa à coxa.
+
+Ghost puxou a faca de combate com a mão esquerda e a Glock com a direita, os dois braços baixos, apontados para o chão, prontos para subir.
+
+Arthur não se mexeu de forma visível, mas sentiu o mecanismo da hidden blade se encaixar debaixo da manga, com um clique tão baixo que só Sylvie ouviu.
+
+### a mana que não deveria estar ali
+
+Charles se levantou com a mão na parede. Estava olhando para Percy, não para o grupo.
+
+**Charles Ravenpor II:**
+
+— Ei... a sua mana está fluindo.
+
+Arthur também sentiu. Começou como uma pressão leve, a sensação de quando alguém prepara um feitiço por reflexo. Mas não parou ali. A mana de Percy subia em ondas desiguais, como água forçando uma represa rachada. As pedras do piso, debaixo dos pés dele, começaram a tremer.
+
+**Percy:**
+
+— Cale a boca! Esses desgraçados têm que saber os seus lugares aqui!
+
+**Charles Ravenpor II:**
+
+— Você enlouqueceu? Se lutarmos aqui, seremos punidos!
+
+Lucas deu um passo para trás. Depois outro.
+
+**Lucas Wykes:**
+
+— Apenas deixe ele.
+
+Não ficou claro se ele estava falando com Charles ou com Percy. Talvez nem ele soubesse.
+
+Percy cerrou os punhos. As veias do pescoço dele estavam saltadas, e havia um brilho fraco, alaranjado, aparecendo pelo tecido do uniforme, entre as escápulas.
+
+**Percy:**
+
+— A princesa Kathyln tem que conhecer um cara melhor! Uma pessoa com uma linhagem nobre como eu!
+
+**Arthur:**
+
+— Slayer... isso tá me cheirando a problema.
+
+**Doom Slayer:**
+
+— Também tô sentindo que vai dar merda isso aí.
+
+**Sylvie (mentalmente):**
+
+*Papai, a mana dele está errada. Não é dele. Tem alguma coisa empurrando de dentro.*
+
+**Arthur (mentalmente):**
+
+*Eu sei. Fica no meu ombro e não solta.*
+
+O brilho nas costas de Percy ficou mais forte. Ele levou as mãos às costas e gritou. Não era um grito de raiva. Era de dor.
+
+As lanternas do corredor piscaram. As janelas tremeram nas molduras. Um vaso de flores no parapeito caiu e se espatifou no chão.
+
+Lucas olhou para Percy por meio segundo. Arthur viu o rosto dele: não era surpresa. Era medo de quem reconhece alguma coisa.
+
+E então Lucas Wykes se virou e correu.
+
+**Charles Ravenpor II:**
+
+— Lucas! Espera!
+
+Charles disparou atrás dele, tropeçando no primeiro degrau da escada e subindo de quatro antes de conseguir ficar de pé.
+
+**Arthur:**
+
+— Eles vão fugir assim mesmo?
+
+Ghost já tinha dado um passo na direção da escada. O Slayer estendeu o braço na frente dele.
+
+**Doom Slayer:**
+
+— Primeiro o garoto. Os outros não saem desta ilha.
+
+**Ghost:**
+
+— Entendido.
+
+Pedras se soltaram do piso e giraram em volta de Percy, cada vez mais rápidas. Uma camada cinzenta subiu pelas pernas dele, pelos braços, pelo peito, cobrindo a pele como uma crosta. Não era o feitiço de armadura de terra que os alunos aprendiam no segundo ano. Era irregular, rachado, com fendas por onde a luz alaranjada vazava como sangue por uma ferida. O rosto dele ficou cinza, a pele repuxada, os lábios rachados. Os olhos perderam o foco e ficaram leitosos.
+
+Parecia um cadáver que alguém tinha tentado remendar com rocha.
+
+Ele levantou a cabeça para o grupo, e a voz que saiu da garganta dele não parecia mais a de um garoto de dezessete anos.
+
+**Percy:**
+
+— MORRAM!
+
+Ele avançou.
+
+Foi rápido. Rápido demais para um estudante. O primeiro passo rachou o piso, o segundo arrancou uma placa de pedra do chão. Ele veio com o braço direito erguido, transformado numa massa de rocha do tamanho de uma marreta, mirando direto no Slayer.
+
+O Slayer não desviou.
+
+Esperou o braço descer, segurou a cabeça de Percy com uma só mão, como quem pega uma bola, e a levou até o chão.
+
+**Doom Slayer:**
+
+— Dorme.
+
+O impacto fez o corredor inteiro tremer. As pedras que giravam no ar caíram de uma vez, batendo no chão como granizo. A crosta cinzenta rachou do rosto até o peito, e Percy ficou imóvel, a cara afundada num buraco no piso.
+
+Por alguns segundos, só se ouviu o barulho de poeira caindo.
+
+Dante assobiou baixo.
+
+**Dante:**
+
+— Isso que é colocar para dormir.
+
+**Ghost:**
+
+— Ele tá vivo?
+
+O Slayer manteve a mão na cabeça do garoto mais um instante. Depois a tirou, e Arthur viu que o peito de Percy ainda subia e descia. O Slayer tinha usado força suficiente para apagar, e não um grama a mais.
+
+**Doom Slayer:**
+
+— Tá vivo. Vai acordar com dor de cabeça.
+
+**Arthur:**
+
+— Vai acordar com a cara do formato do chão.
+
+**Doom Slayer:**
+
+— Melhor do que não acordar.
+
+### a segunda marca
+
+Passos apressados ecoaram pela escada do outro lado. Claire Bladeheart apareceu correndo, a espada na mão, o cabelo vermelho preso de qualquer jeito, ainda de camisola por baixo do casaco do comitê disciplinar.
 
 **Claire Bladeheart:**
 
-"Vou avisar o comitê. Primeiro vamos levar Marcois para a enfermaria e informar a diretora Goodsky. Imagino que vocês tenham perguntas sobre o primeiro caso."
+— Arthur! Pessoal, vocês estão bem? Eu estava perambulando por aí até que senti uma quantidade enorme de mana. O que aconteceu aqui?
+
+Ela parou ao ver o buraco no chão, as pedras espalhadas e o estudante deitado no meio de tudo.
+
+**Arthur:**
+
+— Eu que me pergunto.
+
+**Dante:**
+
+— Esse lunático começou a enlouquecer e pulou em cima da gente.
 
 **Doom Slayer:**
 
-"Pode apostar que sim. E essa conversa vai ser hoje."
+— Bom, eu fiz ele dormir. Agora, por que ele enlouqueceu, eu queria saber.
 
-Marcois foi levado para avaliação, acompanhado por Claire e dois médicos da Baluarte. Arthur observou o corredor por onde Lucas havia fugido.
-
-### o relatório para goodsky
-
-A resposta da diretora chegou pelo comunicador pouco depois.
-
-**Goodsky:**
-
-"Sim, pode entrar."
-
-Bairon Wykes e Alea Triscan já estavam no escritório. Goodsky fechou os documentos sobre a mesa e olhou para o grupo.
-
-**Doom Slayer:**
-
-"Boa noite, diretora."
-
-**Goodsky:**
-
-"Boa noite, Slayer. Arthur, Ghost, Dante, Claire. O que aconteceu?"
-
-**Doom Slayer:**
-
-"Antes de explicar, convoque o conselho disciplinar e o conselho estudantil. Quero os dois no pátio, em frente ao nosso dormitório, daqui a trinta minutos."
-
-Goodsky cruzou os braços.
-
-**Goodsky:**
-
-"Você está pedindo uma reunião de emergência, mas ainda não me contou o motivo."
-
-**Doom Slayer:**
-
-"Houve outro incidente envolvendo uma marca de mana. Um estudante perdeu o controle e atacou a equipe. Vamos explicar tudo no pátio."
-
-O rosto de Goodsky ficou sério.
-
-**Goodsky:**
-
-"Vou chamar os conselhos. Mas a reunião será conduzida pela direção junto com você. A Academia não é uma base militar."
-
-**Doom Slayer:**
-
-"Entendido."
-
-O Slayer virou-se para Bairon.
-
-**Doom Slayer:**
-
-"A presença do Bairon facilita uma parte do trabalho. Até segunda ordem, você ficará sob supervisão da Baluarte. Se tentar se aproximar do Lucas sem autorização, teremos problemas."
-
-Bairon levantou-se.
-
-**Bairon Wykes:**
-
-"O que você disse?"
-
-**Doom Slayer:**
-
-"Você ouviu. Lucas desapareceu depois de ser visto com Marcois. Não vou permitir que alguém interfira na investigação."
-
-**Bairon Wykes:**
-
-"Ele é meu irmão. Isso não quer dizer que eu saiba onde ele está."
-
-Claire interveio antes que a discussão aumentasse.
+Claire se ajoelhou ao lado do garoto e virou o rosto dele com cuidado. Reconheceu na hora.
 
 **Claire Bladeheart:**
 
-"Slayer, o que você está planejando?"
+— Marcois Greystone. Terceiro ano, turma de manipulação de terra. Ele é arrogante, mas nunca foi violento. Nunca.
 
-**Doom Slayer:**
+**Ghost:**
 
-"Uma escolta temporária no campus até entendermos o que aconteceu."
+— Tô ficando louco ou tem um brilho nas costas dele?
 
-**Goodsky:**
+Ninguém respondeu. Ghost se ajoelhou do outro lado, passou a faca por baixo da gola do uniforme e rasgou o tecido de cima a baixo, pelas costas.
 
-"Uma escolta visível e registrada, autorizada pela direção. Nada de rastreador escondido, nada de confinamento e nada de tratar Bairon como culpado por ser irmão do Lucas."
+A crosta de pedra já estava se desfazendo, caindo em lascas. Por baixo dela, entre as escápulas, havia uma marca.
 
-O Slayer sustentou o olhar da diretora por um segundo.
+Não era uma tatuagem, nem uma cicatriz. Parecia ter sido queimada por dentro para fora. Um círculo irregular, escuro como carvão, com linhas finas que saíam dele e se espalhavam pelas costas como raízes, ou como veias. As linhas pulsavam numa luz alaranjada fraca, no mesmo ritmo da respiração do garoto. Em volta da marca, a pele estava arroxeada, e havia pequenos pontos de sangue seco, como se alguma coisa tivesse tentado sair.
 
-**Doom Slayer:**
+Dante perdeu o sorriso de vez.
 
-"Concordo. A prioridade é impedir que alguém se machuque."
+**Dante:**
 
-Bairon sentou-se de novo, ainda irritado.
+— Mas que porra é essa?
 
-**Bairon Wykes:**
-
-"Senhor, com todo respeito, eu posso chamar as outras Lanças."
-
-**Doom Slayer:**
-
-"Alea, quero todas as Lanças no pátio. Goodsky, avise o conselho estudantil. Claire, acorde o comitê disciplinar e leve o relatório do primeiro caso."
-
-O Slayer acionou o comunicador.
-
-**Doom Slayer:**
-
-"G-Man."
-
-**G-Man:**
-
-"Pois não, Lorde Slayer?"
-
-**Doom Slayer:**
-
-"Mantenha Bairon acompanhado nos termos autorizados pela diretora. Nenhuma medida escondida, nenhuma restrição além do necessário."
-
-**G-Man:**
-
-"Entendido."
-
-Goodsky pegou o comunicador.
-
-**Goodsky:**
-
-"E eu estarei presente no pátio. Quero ouvir o relatório completo antes de qualquer ordem."
-
-**Doom Slayer:**
-
-"Era o que eu esperava."
-
-### trinta minutos de preparação
-
-No corredor, o Slayer chamou Shockwave.
-
-**Doom Slayer:**
-
-"Shockwave, como estão as patrulhas?"
-
-**Shockwave:**
-
-"A maioria dos setores está coberta por ao menos três equipes. Os veículos estão em pontos estratégicos, junto aos postos de resposta rápida. Drones monitoram os acessos e as áreas externas."
-
-**Goodsky:**
-
-"Sem câmeras nas salas de aula ou nos dormitórios. A gente precisa proteger os alunos, não transformar a escola numa prisão."
-
-**Shockwave:**
-
-"Entendido. Vou ajustar as rotas para cobrir os acessos públicos."
-
-**Doom Slayer:**
-
-"As equipes não apontam armas para os estudantes. Se alguém detectar outra marca, chamem Claire e Ratchet. Os veículos de transporte ficam na Infinity Dreadnought."
-
-**Shockwave:**
-
-"Confirmado."
-
-As equipes de ALFA a SIERRA permaneceram reunidas com os Autobots e as unidades BT, atuando na coordenação da segurança. As rondas pelo campus eram feitas por soldados da Baluarte, organizados por setor e subordinados às equipes alfabéticas responsáveis. Eles comunicavam as ocorrências e entregavam seus relatórios a essas equipes; os integrantes das equipes não faziam as rondas. Os veículos e os equipamentos maiores permaneceram na Infinity Dreadnought. Os postos foram posicionados longe das salas para não atrapalhar as aulas.
-
-Arthur observou a movimentação.
-
-**Arthur:**
-
-"Slayer, isso está ficando bem maior do que uma ocorrência no corredor."
-
-**Doom Slayer:**
-
-"Já houve um caso antes. Agora temos outro, e Lucas desapareceu. Não vou esperar uma terceira pessoa se machucar para fazer perguntas."
-
-**Arthur:**
-
-"Só não deixa a suspeita virar sentença antes de termos provas."
-
-**Doom Slayer:**
-
-"Suspeita orienta a investigação. Não substitui prova."
-
-### a reunião no pátio
-
-Quando os trinta minutos terminaram, os representantes do conselho estudantil chegaram ao pátio. Tessia veio com eles e encontrou Arthur perto da entrada.
-
-**Arthur:**
-
-"Oi, Tessia. Todo mundo chegou?"
-
-**Tessia:**
-
-"Quase. O que está acontecendo? Eu vi drones no caminho inteiro."
-
-**Arthur:**
-
-"Vamos esperar o pessoal do comitê disciplinar. Depois o Slayer explica."
-
-Ela olhou para as patrulhas.
-
-**Tessia:**
-
-"Tá, mas por que todas as equipes estão aqui?"
-
-**Arthur:**
-
-"Isso o Slayer vai explicar."
-
-Claire chegou com os membros disponíveis do comitê. A professora Glory veio logo depois, ainda ajeitando o casaco que colocara por cima das roupas de dormir.
+Claire ficou branca.
 
 **Claire Bladeheart:**
 
-"Slayer, era uma coisa simples. Não precisava mobilizar o campus inteiro."
+— Droga... de novo isso...
+
+Arthur se virou para ela devagar.
+
+**Arthur:**
+
+— Calma aí. Teve um caso igual a ele?
+
+**Claire Bladeheart:**
+
+— Bem... houve apenas um caso. Aconteceu enquanto você ainda estava se recuperando na enfermaria.
+
+**Arthur:**
+
+— E ninguém me contou.
+
+**Claire Bladeheart:**
+
+— Você mal conseguia ficar de pé, Arthur. E a gente nem sabia o que era. Podia ser uma maldição, podia ser um acidente com algum artefato, podia ser alguma coisa que ele mesmo tinha feito. O professor Glory pediu sigilo até ter certeza.
+
+Sylvie desceu do ombro de Arthur e foi até perto da marca, farejando o ar sem encostar.
+
+**Sylvie (mentalmente):**
+
+*Isso não nasceu nele, papai. Alguém colocou. Tem cheiro de coisa velha. De coisa morta.*
+
+**Arthur (mentalmente):**
+
+*Não toca. A gente não sabe se passa para quem encosta.*
+
+**Sylvie (mentalmente):**
+
+*Eu não sou burra.*
+
+Arthur se agachou ao lado de Claire. Não tocou no garoto. Só olhou a marca por um bom tempo, sentindo a mana em volta dela. Era densa, pegajosa, e corria na direção errada, puxando a mana do núcleo para fora em vez de circular.
+
+**Arthur:**
+
+— O que será que aconteceu com ele? A liberação de magia foi ridiculamente alta. Um aluno do terceiro ano não solta essa quantidade de mana nem se quiser. E aquela marca estranha nas costas de novo...
+
+**Claire Bladeheart:**
+
+— Eu vou contar mais sobre isso na próxima reunião do comitê. De todo modo, devo informar os outros membros da equipe também.
+
+Ela se levantou, guardou a espada e passou a mão no rosto.
+
+**Claire Bladeheart:**
+
+— Por enquanto, vamos relatar à diretora Goodsky sobre essa situação. E eu acho que vocês têm perguntas sobre o primeiro caso, não têm?
 
 **Doom Slayer:**
 
-"Simples ou não, aconteceu na nossa presença. E já houve outro caso. Vamos contar o que sabemos antes de decidir qualquer coisa."
+— Pode apostar que sim. E essa conversa vai ser hoje.
 
-Alea apareceu acompanhada de Varay, Aya, Olfred e Mica.
+Ghost já estava com o rádio na mão.
+
+**Ghost:**
+
+— Ratchet, aqui é Ghost. Preciso de uma equipe médica no corredor leste do terceiro andar, perto da escada do dormitório masculino. Um estudante inconsciente, com uma marca nas costas que pode ser uma maldição. Ninguém encosta nele sem proteção.
+
+**Ratchet (rádio):**
+
+— *Uma maldição. Claro. Por que seria uma ressaca comum? Estou mandando duas unidades e o Shockwave. Não mexam nele.*
+
+**Ghost:**
+
+— Ninguém tá mexendo.
+
+**Ratchet (rádio):**
+
+— *O Dante está aí?*
+
+**Dante:**
+
+— Ei!
+
+**Ratchet (rádio):**
+
+— *Então alguém vai mexer. Dois minutos.*
+
+O Slayer tocou a lateral do capacete.
+
+**Doom Slayer:**
+
+— Jarvis. Lucas Wykes e Charles Ravenpor II saíram correndo pela escada do dormitório masculino há três minutos. Quero os dois localizados. Câmeras, drones, sensores. Não quero ninguém encostando neles ainda. Só quero saber onde estão.
+
+**Jarvis (rádio):**
+
+— *Já estou rastreando, senhor. Charles Ravenpor entrou no próprio quarto, no segundo andar, e trancou a porta. Lucas Wykes, porém, desceu até o subsolo da ala oeste e saiu do alcance das câmeras perto do antigo depósito de material de alquimia. Os drones não encontraram sinal térmico dele depois disso.*
+
+**Doom Slayer:**
+
+— Como assim, não encontraram?
+
+**Jarvis (rádio):**
+
+— *Ele simplesmente não está mais lá, senhor. Ou há um ponto da academia que não aparece nas minhas plantas.*
+
+O Slayer ficou em silêncio por um instante.
+
+**Doom Slayer:**
+
+— Mantenha um drone no quarto do Charles. E coloque duas equipes vasculhando a ala oeste.
+
+**Jarvis (rádio):**
+
+— *Imediatamente.*
+
+Arthur olhou para o buraco no piso, depois para a escada por onde Lucas tinha fugido.
+
+**Arthur (mentalmente):**
+
+*Ele sabia, Sylv. Ele viu a marca acender e não ficou surpreso. Ficou com medo.*
+
+**Sylvie (mentalmente):**
+
+*Medo de quê?*
+
+**Arthur (mentalmente):**
+
+*É isso que eu quero descobrir.*
+
+### a sala da diretora
+
+A diretoria ficava no último andar da torre central, e o caminho até lá era longo o bastante para que a notícia corresse na frente deles. Quando chegaram à porta de carvalho entalhada, vários quadros de antigos diretores pareciam acompanhá-los com os olhos.
+
+Claire bateu duas vezes.
+
+**Goodsky:**
+
+— Sim, pode entrar.
+
+A sala de Cynthia Goodsky era ampla, cheia de estantes de livros, instrumentos de medição de mana e janelas altas que davam para o céu noturno. Havia um bule de chá na mesa, ainda fumegando, e três xícaras.
+
+A diretora não estava sozinha.
+
+Sentado numa poltrona perto da lareira estava Bairon Wykes, uma das seis Lanças de Dicathen, com o uniforme militar e a capa azul, os braços cruzados e a expressão de quem estava ali por obrigação. Do outro lado, encostada na janela, estava Alea Triscan, também Lança, os cabelos escuros presos e um olhar curioso, mas atento, que examinou cada um que entrava.
+
+Goodsky pousou a xícara.
+
+**Doom Slayer:**
+
+— Olá, diretora. E boa noite.
+
+**Goodsky:**
+
+— Boa noite, Slayer. Arthur, Ghost, Dante, Claire. O que traz vocês aqui hoje?
+
+O olhar dela foi para a camisola debaixo do casaco de Claire, para a poeira no casaco de Dante, para a faca ainda presa no colete de Ghost. Ela já sabia que não era boa coisa.
+
+**Doom Slayer:**
+
+— Antes de falar, convoque os seguintes departamentos desta escola: o conselho disciplinar e o conselho estudantil. Quero que eles se encontrem comigo daqui a trinta minutos no pátio da academia, na frente do nosso dormitório.
+
+Goodsky franziu a testa.
+
+**Goodsky:**
+
+— A essa hora? Slayer, metade desses alunos já está dormindo.
+
+**Doom Slayer:**
+
+— Então acorde eles. Um estudante acabou de se transformar num monstro de pedra no corredor leste e tentou nos matar. Ele tinha uma marca nas costas. A Claire me disse que não é a primeira vez.
+
+A xícara de Goodsky parou no ar. Alea se desencostou da janela. Bairon descruzou os braços.
+
+**Goodsky:**
+
+— Quem?
+
+**Claire Bladeheart:**
+
+— Marcois Greystone, diretora. Terceiro ano. Ele está vivo. Ratchet e Shockwave já estão levando ele para a ala médica da Baluarte.
+
+Goodsky fechou os olhos por um instante. Quando os abriu, a diretora gentil tinha sumido. Era a mulher que comandava a maior academia de magia do continente.
+
+**Goodsky:**
+
+— Trinta minutos. Eu estarei lá.
+
+O Slayer virou o capacete para a poltrona perto da lareira.
+
+**Doom Slayer:**
+
+— Bom, aproveitando a presença do Bairon aqui... isso simplifica o meu trabalho em muitas vezes.
+
+Claire olhou para ele, alarmada.
+
+**Claire Bladeheart:**
+
+— Slayer, o que você vai...
+
+**Doom Slayer:**
+
+— Bairon Wykes. Você, até segunda ordem, está sob o meu comando. Se eu souber que você chegou perto do Lucas Wykes, teremos problemas. Entendido?
+
+Bairon se levantou de uma vez. A mana dele estalou no ar, e por um instante pequenos arcos de eletricidade correram pelos dedos dele.
+
+**Bairon Wykes:**
+
+— O QUE VOCÊ DISSE?
+
+O Slayer não se mexeu. Ghost também não. Dante sorriu.
+
+**Doom Slayer:**
+
+— Tô achando que eu não fui claro o suficiente. Você não vai poder chegar perto do seu irmão. Eu vou injetar um rastreador em você. Se você chegar perto do seu irmão, eu vou saber.
+
+**Bairon Wykes:**
+
+— Eu tô ficando louco, ou... por que você está dizendo que eu tenho que...
+
+**Doom Slayer:**
+
+— A sua família já tem problemas demais para se explicar.
+
+Ele levantou um dedo da manopla.
+
+**Doom Slayer:**
+
+— Um: o seu irmão, Lucas Wykes, foi visto perto do incidente de um aluno com marcas nas costas que ficou enlouquecido.
+
+Levantou o segundo.
+
+**Doom Slayer:**
+
+— Dois: ele fugiu assim que esse aluno focou em nos atacar. Não pediu ajuda, não tentou segurar o colega, não chamou um professor. Correu. E sumiu num ponto da academia que nem as minhas câmeras conseguem ver.
+
+Ele deu um passo na direção de Bairon. A lareira pareceu encolher.
+
+**Doom Slayer:**
+
+— Quer que eu crie mais um motivo para te confinar numa sala da Infinity?
+
+Os arcos elétricos nos dedos de Bairon se apagaram. Ele olhou para Goodsky, procurando apoio. A diretora não disse nada. Olhou para Alea. Alea desviou os olhos.
+
+**Bairon Wykes:**
+
+— ...Não, senhor.
+
+**Doom Slayer:**
+
+— Então você vai me acompanhar. Diretora, trate de avisar o conselho estudantil para me encontrar no local que eu designei. Claire, me desculpa, mas você vai ter que acordar também todo o conselho disciplinar.
+
+**Claire Bladeheart:**
+
+— Eu já imaginava.
+
+**Doom Slayer:**
+
+— Arthur e Alea, chamem todas as Lanças para virem até mim.
+
+Alea ergueu as sobrancelhas, mas assentiu.
 
 **Alea Triscan:**
 
-"Trouxe as Lanças que consegui encontrar. Onde está Bairon?"
-
-Mica olhou em volta.
-
-**Mica:**
-
-"Eu procurei por ele, mas não encontrei. É como se tivesse desaparecido."
+— Todas?
 
 **Doom Slayer:**
 
-"Ele está com a diretora. Não desapareceu. Está acompanhado por G-Man dentro das condições que ela autorizou."
+— Todas.
 
-Goodsky chegou junto de Bairon.
+Bairon deu um passo à frente.
+
+**Bairon Wykes:**
+
+— Senhor, com todo respeito, eu posso chamar eles...
+
+O Slayer ficou em silêncio por um segundo inteiro. Depois virou o capacete para Goodsky.
+
+**Doom Slayer:**
+
+— Às vezes, diretora, eu não entendo. As pessoas não sabem seguir ordens.
+
+Ele não levantou a voz.
+
+**Doom Slayer:**
+
+— G-Man.
+
+O ar ao lado da lareira se dobrou, como uma página sendo virada. Não houve som, nem luz. Num instante havia apenas o tapete. No outro, havia um homem magro, de terno azul e maleta na mão, a gravata perfeitamente alinhada, como se tivesse estado ali o tempo todo.
+
+Alea deu um passo para trás. Goodsky derrubou um pouco de chá no pires.
+
+**G-Man:**
+
+— Pois não... Slayer?
+
+**Doom Slayer:**
+
+— Faz o seguinte. Prende esse puto em alguma dimensão que você tenha controle, e eu aviso quando for para libertar ele.
+
+Bairon abriu a boca.
+
+**G-Man:**
+
+— Entendido... lorde Slayer.
+
+O G-Man ajeitou a gravata. Bairon Wykes, Lança de Dicathen, mago de núcleo branco, sumiu da sala no meio de uma palavra. Não houve luta, nem flash, nem grito. A poltrona perto da lareira ficou vazia, ainda com a marca do corpo dele no estofado.
+
+O G-Man inclinou a cabeça para a diretora, educadamente.
+
+**G-Man:**
+
+— Diretora. Senhorita Triscan.
+
+E sumiu também.
+
+Por um bom tempo, ninguém falou. Alea olhava para a poltrona vazia como se esperasse que Bairon fosse reaparecer ali.
+
+**Alea Triscan:**
+
+— Ele... ele está bem?
+
+**Doom Slayer:**
+
+— Está num lugar onde não pode fazer besteira. Daqui a pouco ele volta.
 
 **Goodsky:**
 
-"Ele está aqui. Agora vamos ouvir o relatório antes de tirar conclusões."
+— Slayer. Isso é uma Lança de Dicathen. O Conselho vai...
 
-O Slayer contou o que acontecera no corredor. Ghost descreveu a marca; Claire explicou que já havia visto algo semelhante enquanto Arthur estava na enfermaria. Goodsky perguntou sobre as marcas de sangue observadas no primeiro caso e pediu que cada pessoa separasse o que viu daquilo que apenas suspeitava.
+**Doom Slayer:**
 
-**Goodsky:**
+— O Conselho vai receber um relatório. E se o Conselho quiser discutir, ele pode discutir comigo.
 
-"As duas marcas são iguais?"
+Ele foi até a porta e parou com a mão na maçaneta.
 
-**Claire Bladeheart:**
+**Doom Slayer:**
 
-"Ainda não posso confirmar. Preciso comparar os registros médicos. A marca de Marcois estava ativa quando chegamos, e a mana dele saiu do controle. Isso não prova quem colocou aquilo nele."
+— Bom. Espero ver a diretora também lá.
+
+E saiu.
+
+Dante passou por Goodsky, pegou um biscoito do prato ao lado do bule e deu uma piscadela.
+
+**Dante:**
+
+— Desculpa pelo tapete, diretora. Ele é assim mesmo.
+
+Ghost saiu sem dizer nada. Claire foi atrás, já pegando o cristal de comunicação do comitê.
+
+Arthur ficou por último. Alea ainda estava parada perto da janela.
 
 **Arthur:**
 
-"E a liberação de magia foi absurdamente alta. A marca pode estar interferindo no núcleo dele?"
+— Você vem? Temos quatro Lanças para acordar.
+
+Alea respirou fundo.
+
+**Alea Triscan:**
+
+— Vocês sempre fazem as coisas desse jeito?
+
+**Arthur:**
+
+— Isso foi ele sendo educado.
+
+**Sylvie (mentalmente):**
+
+*É verdade.*
+
+### trinta minutos
+
+Os trinta minutos nunca foram para dar tempo aos conselhos de acordar.
+
+Arthur entendeu isso quando chegou ao pátio, quinze minutos depois.
+
+O gramado na frente do dormitório da Baluarte, onde de manhã os alunos costumavam ler debaixo das árvores, tinha virado um posto de comando. Tendas de lona escura subiam em fileiras. Mesas dobráveis estavam cobertas de mapas da academia, telas holográficas e rádios. Geradores zumbiam baixo. Holofotes presos em postes portáteis iluminavam tudo com uma luz branca que fazia a noite parecer dia.
+
+E as tropas chegavam.
+
+Saíam de portais azulados abertos na beira do pátio, em colunas: soldados da ALFA, da BRAVO e da CHARLIE com fuzis e equipamento noturno; a equipe de Ghost, da 141, já se dividindo em duplas; homens de armadura pesada da QUEBEC; os Space Marines da OSCAR, gigantes de armadura cinza e azul que faziam o chão tremer a cada passo; e, entre eles, figuras douradas que pareciam estátuas vivas, com lanças de energia nas mãos e elmos altos que escondiam os rostos.
+
+Os Custodes do Imperador.
+
+Arthur parou para olhar. Até ele, que já tinha visto aquilo antes, sentiu um arrepio.
+
+Por cima da academia, drones cruzavam o céu em silêncio, cada um com uma luzinha vermelha piscando. Na entrada principal, BT estava ajoelhado, com Cooper ao lado, conversando com dois sentinelas da DELTA. Bumblebee e Ironhide tinham se posicionado nos dois extremos do pátio, em modo robô, e Optimus Prime estava de pé perto das tendas, alto como uma torre, conversando em voz baixa com Thomas Andre.
+
+O Slayer estava no centro de tudo, de frente para uma mesa holográfica. Shockwave estava ao lado dele, o olho vermelho único brilhando sobre a projeção.
+
+**Doom Slayer:**
+
+— Shockwave, como andam as patrulhas?
+
+**Shockwave:**
+
+— Slayer, até o momento, quase todos os setores têm pelo menos três ou mais equipes para monitorar tudo. Os nossos veículos estão parados em pontos estratégicos, assim como tanques e postos de resposta rápida.
+
+Ele moveu a mão sobre a projeção, e o mapa da academia se acendeu em pontos verdes, azuis e vermelhos.
+
+**Shockwave:**
+
+— Setor norte: ALFA e BRAVO, com dois blindados na entrada do bosque. Setor sul, perto dos dormitórios femininos: CHARLIE e ECHO, com Arcee. Setor leste, onde o incidente ocorreu: a 141 e a FOXTROT isolaram o corredor e estão coletando amostras de mana. Setor oeste: GOLF e HOTEL vasculhando o subsolo, onde o rastro de Lucas Wykes desaparece. Ala médica: Ratchet, com a INDIA e quatro Custodes. Torre central e diretoria: dois Custodes e uma esquadra da OSCAR. Os veículos de transporte e a artilharia pesada permanecem na Infinity Dreadnought, prontos para descer em menos de dois minutos.
+
+**Doom Slayer:**
+
+— E o subsolo?
+
+**Shockwave:**
+
+— Inconsistente. As medições de densidade não batem com as plantas da academia. Há espaços vazios onde deveria haver pedra. Preciso de mais tempo.
+
+**Doom Slayer:**
+
+— Você terá.
+
+Arthur chegou ao lado deles com o comunicador na mão.
+
+**Arthur:**
+
+— Slayer, o pessoal do conselho estudantil chegou.
+
+**Doom Slayer:**
+
+— Beleza. Vai receber eles.
+
+### o conselho estudantil
+
+Eles vinham do caminho de pedra que ligava os dormitórios ao pátio, em pequenos grupos, de pijama e capa, ou de uniforme vestido às pressas. Alguns ainda esfregavam os olhos. Todos paravam no mesmo ponto, na beira da luz dos holofotes, e ficavam olhando para os Space Marines com a boca aberta.
+
+Tessia vinha na frente. Estava de uniforme completo, o cabelo prateado preso, e mesmo àquela hora tinha a postura de presidente do conselho estudantil. Atrás dela vinham Clive Graves, o vice-presidente, com os óculos tortos, Kathyln Glayder, de rosto sério, e mais alguns representantes do terceiro e do quarto ano.
+
+Arthur foi até eles.
+
+**Arthur:**
+
+— Oi, Tessia. Tá todo mundo aqui?
+
+Tessia não respondeu à pergunta. Olhava para trás dele, para as tendas, para os drones, para um Custode que passava a menos de dez metros, com a lança dourada brilhando.
+
+**Tessia:**
+
+— Arthur, o que está acontecendo? Por que tem tropas por toda a escola? Eu vi drones voando no caminho até aqui. Tinha um tanque parado na frente da biblioteca. Um tanque, Arthur. O que está acontecendo?
+
+**Arthur:**
+
+— Vamos esperar o pessoal do comitê disciplinar chegar para dizer.
+
+**Tessia:**
+
+— Tá, mas por que todas as equipes estão aqui?
+
+**Arthur:**
+
+— Isso o Slayer vai explicar.
+
+Ela estreitou os olhos. Arthur conhecia aquele olhar. Era o mesmo das duas horas daquela manhã.
+
+**Tessia:**
+
+— Você sabe o que é.
+
+**Arthur:**
+
+— Sei.
+
+**Tessia:**
+
+— E não vai me dizer.
+
+**Arthur:**
+
+— Vou. Daqui a cinco minutos, junto com todo mundo. Não quero contar a mesma coisa três vezes e deixar alguma coisa de fora.
+
+**Sylvie (mentalmente):**
+
+*Ela vai ficar brava de novo.*
+
+**Arthur (mentalmente):**
+
+*Ela já está brava. Pelo menos dessa vez eu vou contar.*
+
+Kathyln se aproximou, o rosto calmo, mas com as mãos apertadas na frente do corpo.
+
+**Kathyln Glayder:**
+
+— Arthur. Tem alguém ferido?
+
+Arthur hesitou só um segundo.
+
+**Arthur:**
+
+— Ferido, não. Mas tem um aluno na ala médica.
+
+**Kathyln Glayder:**
+
+— Quem?
+
+**Arthur:**
+
+— Marcois Greystone.
+
+Kathyln ficou em silêncio. Ela conhecia o nome. Arthur percebeu, pelo jeito como os olhos dela se desviaram, que conhecia bem até demais. Percy vivia mandando flores para ela, bilhetes, convites para jantares de família que ela nunca aceitava.
+
+**Kathyln Glayder:**
+
+— O que aconteceu com ele?
+
+**Arthur:**
+
+— É isso que a gente vai descobrir.
+
+### o comitê disciplinar e as Lanças
+
+O comitê disciplinar chegou logo depois, guiado por Claire, que tinha trocado a camisola por um uniforme e o humor por uma determinação seca. Atrás dela vinham Curtis Glayder, Theodore Maxwell, Feyrith Ivsaar III, Doradrea Oreguard e Kai Crescent. Theodore ainda estava com a marca do travesseiro no rosto. Feyrith tinha arrumado o cabelo antes de sair, porque era Feyrith.
+
+Claire foi direto até o Slayer.
 
 **Claire Bladeheart:**
 
-"Pode. Mas isso continua sendo uma hipótese. Ratchet vai examinar Marcois e comparar os resultados com o primeiro caso."
+— Slayer, era uma coisa simples. Não precisava de tudo isso.
+
+Ela apontou para o pátio inteiro com um movimento de mão. Os tanques, os drones, os Space Marines, o Optimus.
+
+**Doom Slayer:**
+
+— Simples ou não, conseguiram fazer isso na nossa presença.
+
+Claire ia responder, mas parou.
+
+**Doom Slayer:**
+
+— Tem gente da Baluarte em cada andar desta academia, Claire. Tem drone em cada torre. Tem Autobot na entrada. E alguém, debaixo do nosso nariz, colocou uma maldição nas costas de um aluno e esperou ele explodir no corredor. Se conseguiram isso com o que tínhamos, eu vou colocar o dobro. E se for preciso, o triplo.
+
+Claire ficou quieta. Depois de um tempo, assentiu.
+
+**Claire Bladeheart:**
+
+— Tudo bem. Mas os alunos não podem achar que estão presos aqui dentro.
+
+**Doom Slayer:**
+
+— Eles não estão presos. Estão protegidos. Quem tem que se sentir preso é quem fez isso.
+
+Do outro lado do pátio, um portal de luz branca se abriu, e Alea saiu por ele. Atrás dela vieram as outras Lanças.
+
+Varay Aurae, a Lança de gelo, alta e de cabelos brancos, olhando para as tropas com um interesse frio, de quem avalia ameaças. Aya Grephin, a elfa, de vestido verde e sorriso discreto, que parou para observar BT com mais curiosidade do que medo. Olfred Warend, o anão, baixo e largo, de barba trançada e martelo nas costas, resmungando alguma coisa sobre "acordar um anão no meio da noite". E Mica Earthborn, a menor de todas, com o martelo de pedra quase do tamanho dela, os olhos arregalados para os Custodes.
+
+**Alea Triscan:**
+
+— Trouxe as Lanças.
+
+O pátio ficou em silêncio. Os alunos nunca tinham visto cinco Lanças juntas. A maioria nunca tinha visto nem uma.
+
+Mica foi a primeira a falar, apontando para trás com o polegar.
+
+**Mica Earthborn:**
+
+— Eu sei que você pediu para todas as Lanças virem, mas eu não encontrei o Bairon em lugar nenhum. É como se ele tivesse desaparecido. A Mica procurou na torre, no quarto, na sala do Conselho... nada. Nem rastro de mana.
+
+**Doom Slayer:**
+
+— É porque ele sumiu mesmo.
+
+As Lanças se entreolharam. Varay estreitou os olhos.
+
+**Varay Aurae:**
+
+— Explique.
+
+**Doom Slayer:**
+
+— Daqui a pouco. G-Man, traz ele de volta. E fica você também, que eu quero que fique a par disso.
+
+O ar ao lado da mesa holográfica se dobrou de novo. O G-Man estava ali, com a maleta na mão. Ao lado dele, de pé, estava Bairon Wykes.
+
+Ele parecia inteiro. Não tinha um arranhão. Mas os olhos estavam arregalados, e o rosto, pálido. Tentou dar um passo e não conseguiu. Tentou erguer o braço, e o braço subiu devagar, como se estivesse debaixo d'água.
+
+**G-Man:**
+
+— Beleza... mas eu limitei os movimentos dele... por precaução.
+
+**Bairon Wykes:**
+
+— O que... o que foi aquilo? Onde eu estava?
+
+**G-Man:**
+
+— Num lugar... muito tranquilo, senhor Wykes. Onde o tempo passa... de outra maneira.
+
+Olfred deu uma gargalhada rouca.
+
+**Olfred Warend:**
+
+— Pelas barbas dos meus ancestrais, o rapaz parece que viu um fantasma.
+
+**Aya Grephin:**
+
+— Talvez tenha visto.
+
+Goodsky chegou nesse momento, ainda de capa, com dois professores atrás dela. Olhou para Bairon, para o G-Man, para o Slayer.
+
+**Goodsky:**
+
+— Por que tudo isso, Slayer?
+
+### o relatório
+
+O Slayer contou o que tinha acontecido no corredor. Não enfeitou nada.
+
+Contou do encontro com Lucas Wykes, que tinha voltado de Krieg sem que ninguém da Baluarte fosse avisado. Contou que ele estava acompanhado de Charles Ravenpor e de Marcois Greystone, e que Marcois tinha começado a provocar o grupo até a mana dele sair do controle.
+
+Ghost contou da marca. Descreveu as linhas, a luz alaranjada, os pontos de sangue em volta, o jeito como a mana corria para fora do núcleo em vez de circular. Mostrou as imagens que a câmera do colete tinha gravado. Kathyln desviou os olhos. Theodore ficou verde.
+
+Dante contou da transformação.
+
+**Dante:**
+
+— Não era um feitiço. Eu já vi gente fazer armadura de pedra. Aquilo não era armadura. Era como se a pedra estivesse comendo o garoto por dentro e saindo pela pele. E os olhos dele... ele não estava mais lá. Não tinha ninguém em casa.
+
+Arthur contou de Lucas.
+
+**Arthur:**
+
+— Quando a marca acendeu, o Lucas não ficou surpreso. Eu olhei para a cara dele. Ele ficou com medo, mas não foi o medo de quem vê uma coisa estranha pela primeira vez. Foi o medo de quem sabe o que vem depois. E aí ele correu. Não para pedir ajuda. Para longe.
+
+Bairon apertou os punhos, o máximo que o corpo dele permitia.
+
+**Bairon Wykes:**
+
+— Meu irmão é um idiota. Mas não é um...
+
+**Doom Slayer:**
+
+— Eu não terminei.
+
+Bairon calou a boca.
+
+Claire deu um passo à frente.
+
+**Claire Bladeheart:**
+
+— O primeiro caso foi há três semanas, enquanto o Arthur estava na enfermaria. Um aluno do segundo ano, Elias Tharn, foi encontrado de madrugada no campo de treino norte. Ele tinha destruído metade do campo e estava inconsciente no meio dos destroços. Tinha a mesma marca nas costas. Talvez não a mesma. Parecida. Os professores conseguiram estabilizar o núcleo dele, mas ele nunca acordou direito. A família o levou para Etistin há dez dias. Não tivemos mais notícias.
+
+**Goodsky:**
+
+— E as marcas de sangue?
+
+Todos se viraram para ela. Goodsky tinha os olhos fixos em Claire.
+
+**Goodsky:**
+
+— No relatório do caso Tharn, havia marcas de sangue no chão em volta dele. Um padrão. Os professores acharam que era do próprio rapaz, que tinha se cortado nos destroços. Eu quero saber se havia sangue em volta de Marcois também.
+
+Ghost respondeu antes de Claire.
+
+**Ghost:**
+
+— Nas costas dele, em volta da marca. Pontos pequenos, secos. Como se alguma coisa tivesse tentado sair, ou entrar. No chão, não. Mas a gente não estava procurando.
+
+**Shockwave:**
+
+— A FOXTROT está coletando amostras do corredor agora. Se houver um padrão, eu vou encontrar.
+
+Goodsky fechou os olhos.
+
+**Goodsky:**
+
+— Então não foi um acidente. Nem no primeiro caso.
+
+**Doom Slayer:**
+
+— Não. Alguém está usando alunos desta academia como cobaias. Está colocando uma maldição neles, vendo o que acontece, e anotando. O primeiro sobreviveu e foi embora. O segundo explodiu num corredor cheio de gente. O terceiro, se a gente não fizer nada, vai explodir num refeitório.
+
+Ninguém disse nada. Tessia estava com a mão na boca.
+
+**Doom Slayer:**
+
+— Então, a partir de agora, a segurança desta escola está sob responsabilidade da Baluarte. Até descobrirmos o que essas maldições fazem, como elas são feitas e quem está participando disso, as nossas equipes não saem daqui.
+
+Goodsky abriu os olhos.
+
+**Goodsky:**
+
+— A academia continua funcionando, Slayer. Aulas, horários, tudo.
+
+**Doom Slayer:**
+
+— Continua. As aulas não param. Mas cada corredor vai ter alguém da Baluarte. Cada torre vai ter um drone. A ala médica vai ficar com o Ratchet e o Shockwave, que vão estudar a marca do Marcois até descobrir como ela funciona. As Lanças vão ajudar a analisar a mana. E as minhas equipes vão vasculhar cada centímetro desta ilha, inclusive os centímetros que não aparecem nas plantas.
+
+### a jurisdição
+
+O Slayer deu um passo à frente, e o pátio inteiro pareceu se inclinar na direção dele.
+
+**Doom Slayer:**
+
+— Agora prestem atenção, porque eu não vou repetir.
+
+Ele não precisou levantar a voz. Os holofotes iluminavam a armadura dele de cima, e a sombra que ela fazia no chão cobria metade dos alunos.
+
+**Doom Slayer:**
+
+— Até que se prove o contrário, o Lucas Wykes, e aqueles que têm alguma relação de afeto por ele, como o Bairon, estarão sob jurisdição da Baluarte.
+
+Bairon tentou dar um passo à frente. O G-Man pousou dois dedos no ombro dele, e Bairon ficou onde estava.
+
+**Doom Slayer:**
+
+— Porque, a partir do ataque do colega que estava com ele, o Lucas Wykes, percebendo a oportunidade, correu para algum lugar. Até que a gente saiba para onde ele foi, os métodos para a gente conseguir essas respostas não serão nada gentis. Ele é o principal suspeito. Sumiu faz um tempo, voltou sem avisar ninguém e, no primeiro dia de volta, um aluno ao lado dele virou um monstro.
+
+**Bairon Wykes:**
+
+— Ele é meu irmão!
+
+**Doom Slayer:**
+
+— E é por isso que você está sob jurisdição. Não porque eu acho que você fez alguma coisa. Porque eu sei que, se ele bater na sua porta pedindo ajuda, você vai abrir. Qualquer irmão abriria.
+
+Bairon abriu a boca e não conseguiu responder.
+
+**Doom Slayer:**
+
+— Eu vou dizer uma vez. Agora, a diretora e eu temos um canal para vocês reportarem qualquer coisa fora do normal. Qualquer coisa. Um aluno que anda com a camisa fechada no calor. Um colega que sumiu de madrugada. Uma porta que não estava ali ontem. Um professor que tá agindo estranho. Um cheiro, um barulho, um sonho esquisito. Qualquer coisa.
+
+Ele virou o capacete devagar, passando pelos rostos de cada aluno do conselho estudantil, cada membro do comitê disciplinar.
+
+**Doom Slayer:**
+
+— E se não reportarem, os relatórios das rondas de vinte e quatro horas das nossas equipes podem constar que vocês foram coniventes ou não. Reportar honestamente o que aconteceu tira o de vocês da reta. Não fazer isso permite que a gente desconfie que vocês estão escondendo algo.
+
+O silêncio no pátio era tão grande que dava para ouvir os drones lá em cima.
+
+Goodsky deu um passo à frente e ficou ao lado do Slayer.
+
+**Goodsky:**
+
+— O canal fica na diretoria e no dormitório da Baluarte. Vocês podem falar comigo, com o Slayer, com a Claire ou com o Arthur. Ninguém vai ser punido por ter falado a verdade. Eu dou a minha palavra.
+
+**Doom Slayer:**
+
+— E eu dou a minha.
+
+Tessia levantou a mão, devagar.
+
+**Tessia:**
+
+— E os alunos? O que a gente fala para eles amanhã de manhã, quando acordarem e virem um tanque na frente da biblioteca?
+
+**Doom Slayer:**
+
+— A verdade. Que um aluno foi atacado por uma maldição e que a Baluarte está aqui para garantir que não aconteça de novo. Sem nomes. Sem detalhes da marca. Quem quiser saber mais, que venha falar comigo.
+
+**Arthur:**
+
+— Você e eu vamos fazer a ponte, Tessia. O conselho estudantil e o comitê disciplinar. Tudo que for relatado passa pela gente.
+
+Tessia olhou para ele por um bom tempo. Depois assentiu.
+
+**Tessia:**
+
+— Tudo bem. Mas dessa vez você me conta tudo. Tudo, Arthur.
+
+**Arthur:**
+
+— Tudo.
+
+**Sylvie (mentalmente):**
+
+*Mentiroso.*
+
+**Arthur (mentalmente):**
+
+*Quase tudo.*
+
+### a escolta das Lanças
 
 Varay cruzou os braços.
 
-**Varay:**
+**Varay Aurae:**
 
-"Então alguém pode estar usando alunos para testar uma maldição."
+— E as Lanças? Você nos chamou aqui no meio da noite para ouvir um discurso, Slayer? Ou tem algo para nós?
 
 **Doom Slayer:**
 
-"É uma possibilidade. Até descobrirmos o que as marcas fazem, como foram aplicadas e quem está envolvido, a segurança do campus ficará sob coordenação conjunta da diretora e da Baluarte."
+— Tenho.
+
+Ele fez um sinal, e da linha de tropas atrás dele se destacaram dezenas de figuras.
+
+Space Marines, em grupos de cinco, com as armaduras cinza e azul da OSCAR. E, para cada grupo, dois Custodes, em ouro, com as lanças em pé.
+
+**Doom Slayer:**
+
+— A partir de hoje, cada Lança vai ser acompanhada por cinco Space Marines e dois Custodes. Vinte e quatro horas por dia.
+
+**Olfred Warend:**
+
+— Escolta? Para nós? Rapaz, eu sou uma Lança. Eu não preciso de babá.
+
+**Doom Slayer:**
+
+— Não é babá. Vocês são os magos mais fortes do continente. Se alguém está colocando maldições em alunos para ver o que acontece, o próximo passo lógico é testar em alguém mais forte. Eu não quero descobrir o que acontece se uma Lança perder o controle no meio de Xyrus.
+
+Olfred resmungou alguma coisa na barba, mas não discutiu.
+
+Mica olhou para cima, para o Space Marine que tinha parado na frente dela. Ele tinha quase três metros de altura. Ela mal chegava ao cinto dele.
+
+**Mica Earthborn:**
+
+— A Mica gosta desse. Ele é grande.
+
+O Marine olhou para baixo, para ela, e inclinou a cabeça respeitosamente.
+
+**Aya Grephin:**
+
+— E se a gente recusar?
+
+**Doom Slayer:**
+
+— Vocês não vão recusar.
+
+Aya sorriu, como se tivesse esperado exatamente aquela resposta.
+
+Diante de Alea pararam cinco Marines, liderados por um sargento de capacete com uma faixa branca.
+
+**Sargento Varro:**
+
+— Lança Triscan. Sargento Varro, Primeira Esquadra da OSCAR. Estes são os irmãos Lucan e Decimus, e os irmãos Aurel e Sabinus. Estaremos ao seu lado até o comandante nos chamar de volta.
+
+Alea olhou para os cinco gigantes, e depois para os dois Custodes que pararam atrás deles.
+
+**Alea Triscan:**
+
+— Vocês... dormem?
+
+**Sargento Varro:**
+
+— Às vezes, senhora. Em turnos.
+
+**Alea Triscan:**
+
+— Isso não me tranquiliza tanto quanto você imagina.
+
+Por último, o Slayer virou o capacete para Bairon.
+
+**Doom Slayer:**
+
+— No caso do Bairon Wykes, serão cinco Custodes e dez Space Marines.
+
+Bairon ficou vermelho.
+
+**Bairon Wykes:**
+
+— Isso é um insulto.
+
+**Doom Slayer:**
+
+— É uma precaução. E o rastreador fica. Se você chegar perto do seu irmão, eu vou saber. Se o seu irmão chegar perto de você, eu vou saber também. E aí, talvez, a gente consiga pegar ele sem ninguém se machucar.
+
+Bairon olhou para os cinco Custodes que se posicionaram ao redor dele, em silêncio, e para os dez Marines que fecharam um círculo maior em volta.
+
+**Bairon Wykes:**
+
+— E se ele não for culpado?
+
+**Doom Slayer:**
+
+— Então ele vai ter a chance de provar. Mas para isso ele precisa parar de correr.
+
+Bairon desviou os olhos. Pela primeira vez naquela noite, ele não pareceu com raiva. Pareceu cansado.
+
+O G-Man ajeitou a gravata.
+
+**G-Man:**
+
+— Eu vou liberar... os movimentos do senhor Wykes agora, lorde Slayer. Acredito que ele... compreendeu a situação.
+
+**Doom Slayer:**
+
+— Libera.
+
+Bairon cambaleou quando o corpo voltou ao normal. Um dos Custodes segurou o braço dele, firme, sem violência, até ele recuperar o equilíbrio.
+
+### a caça
+
+A reunião acabou pouco depois da meia-noite.
+
+Os alunos do conselho estudantil voltaram para os dormitórios em grupos, escoltados por soldados da CHARLIE. O comitê disciplinar ficou mais um pouco, recebendo de Claire a lista de turnos para as rondas noturnas. As Lanças se dispersaram, cada uma com sua escolta de gigantes atrás. Olfred ainda reclamava. Mica tinha subido no ombro do Marine dela e estava fazendo perguntas sobre a armadura.
+
+Goodsky ficou no pátio, olhando para a torre central.
 
 **Goodsky:**
 
-"Coordenação conjunta. Quero os horários das patrulhas, os nomes das equipes e o registro de cada intervenção. A Academia continua funcionando."
+— Eu dirijo esta academia há muitos anos, Slayer. Nunca tinha visto nada assim.
 
 **Doom Slayer:**
 
-"Você terá os relatórios. Também vamos abrir um canal para estudantes e funcionários relatarem qualquer coisa fora do normal. Relatar uma suspeita de boa-fé não torna ninguém culpado."
+— E não vai ver de novo, se eu puder impedir.
 
-Bairon encarou o Slayer.
+**Goodsky:**
 
-**Bairon Wykes:**
+— Os métodos que você mencionou, para encontrar o Lucas. "Não serão nada gentis." Eu preciso saber até onde isso vai.
 
-"E Lucas? Você já decidiu que ele é culpado?"
-
-**Doom Slayer:**
-
-"Não. Ele estava com Marcois, tentou interromper a conversa e fugiu quando Marcois atacou. Precisamos encontrá-lo e ouvi-lo. Isso não prova que tenha criado a marca."
-
-**Arthur:**
-
-"E Bairon não vira suspeito só por ser irmão dele. Se quiser ajudar, a gente escuta. Se não souber de nada, isso também fica registrado."
-
-Bairon permaneceu em silêncio. A raiva ainda estava no rosto dele, mas a postura ficou menos defensiva.
-
-**Bairon Wykes:**
-
-"Eu não sei onde ele está. Mas, se descobrir alguma coisa, vou avisar a diretora."
-
-Goodsky assentiu.
+O Slayer ficou em silêncio por um momento.
 
 **Doom Slayer:**
 
-"As patrulhas vão entregar relatórios a cada vinte e quatro horas. Se alguém omitir informação importante, vamos investigar. Mas ninguém vai ser chamado de conivente só por não saber o que aconteceu."
+— Até onde for preciso para que nenhum outro aluno acorde com uma marca nas costas.
 
-Claire e Ratchet ficariam responsáveis pelos exames. As Lanças ajudariam a analisar a mana; as equipes da Baluarte reconstruiriam o trajeto dos estudantes usando os registros de acesso. Goodsky determinou que entrevistas com alunos fossem conduzidas com a presença da escola e que nenhum quarto fosse revistado sem motivo e autorização.
+Goodsky não respondeu. Olhou para ele mais um tempo e depois foi embora, com os dois professores atrás.
 
-A reunião terminou com uma lista de tarefas e responsáveis. Xyrus continuaria sob vigilância, mas o pátio não se transformou num campo de ocupação.
+No alto da torre de comunicação, Jarvis falou baixo no rádio do Slayer.
+
+**Jarvis (rádio):**
+
+— *Senhor, as equipes GOLF e HOTEL encontraram uma parede no subsolo da ala oeste com marcas de ferramenta recentes. Não há porta. Mas o Shockwave detectou um espaço vazio atrás dela.*
+
+**Doom Slayer:**
+
+— Não abram ainda. Quero saber o que tem do outro lado antes de bater na porta.
+
+**Jarvis (rádio):**
+
+— *Entendido. E, senhor, o Charles Ravenpor ainda está trancado no quarto. Está chorando.*
+
+**Doom Slayer:**
+
+— Deixa ele chorar. Amanhã a gente conversa.
+
+O Slayer desligou o rádio e olhou para o céu, onde a Infinity Dreadnought era só uma sombra escondida atrás das nuvens.
+
+A caça tinha começado. E o caçador não ia parar até encontrar aquele chacal.
 
 ### uma conversa pendente
 
-As pessoas começaram a deixar o pátio. Alea, porém, esperou Arthur guardar o comunicador.
+As tropas foram se espalhando pelo campus. Os holofotes se apagaram um a um, deixando só as luzes das tendas. Ghost saiu com a 141 para o setor leste. Dante disse que ia "dar uma olhada no subsolo", o que todo mundo sabia que significava procurar alguma coisa para quebrar.
+
+Arthur guardou o comunicador e se espreguiçou. Sylvie bocejou no ombro dele.
+
+**Sylvie (mentalmente):**
+
+*Eu quero dormir.*
+
+**Arthur (mentalmente):**
+
+*Eu também. A gente vai.*
+
+Ele se virou para ir embora e encontrou Alea Triscan parada no caminho, com os cinco Marines de Varro esperando a alguns metros de distância e os dois Custodes atrás deles, imóveis como estátuas.
+
+Ela tinha ficado no pátio enquanto as outras Lanças iam embora.
 
 **Alea Triscan:**
 
-"Arthur, pode ficar um minuto? Preciso falar com você em particular."
+— Arthur. Pode ficar um minuto? Preciso falar com você. Em particular.
+
+Arthur olhou para os Marines.
 
 **Arthur:**
 
-"Claro. É sobre Marcois?"
+— Em particular, com quinze pessoas em volta?
 
-Alea olhou para as equipes que ainda recolhiam os mapas.
+Alea sorriu de leve, pela primeira vez naquela noite.
 
 **Alea Triscan:**
 
-"Também. Mas quero perguntar sobre a marca e sobre o que aconteceu no primeiro caso."
+— Eles ficam longe. Prometeram.
 
-Arthur assentiu.
+**Sargento Varro:**
 
-**Arthur:**
-
-"Tudo bem. Vamos conversar."
-
-**Doom Slayer:**
-
-"Avise se precisar de apoio."
+— A vinte metros, senhora. Nem um a menos.
 
 **Arthur:**
 
-"Aviso."
+— É sobre o Marcois?
 
-Sylvie encostou a testa na dele.
+**Alea Triscan:**
+
+— Também. Mas não é só isso.
+
+Arthur olhou para ela por um momento. Havia alguma coisa no jeito como ela o observava. Não era desconfiança. Era como se estivesse tentando enxergar alguma coisa e não conseguisse.
+
+**Sylvie (mentalmente):**
+
+*Ela está tentando sentir a sua mana, papai. Desde a sala da diretora. E não consegue.*
+
+**Arthur (mentalmente):**
+
+*Eu percebi.*
 
 **Sylvie (mentalmente):**
 
@@ -72483,7 +73285,17 @@ Sylvie encostou a testa na dele.
 
 *Eu sei, Sylv.*
 
-Arthur acompanhou Alea para um corredor mais reservado. Atrás deles, as patrulhas retomaram seus postos. Lucas continuava desaparecido, Marcois aguardava avaliação médica e a marca ainda não revelava quem a havia colocado — nem quantos outros estudantes poderiam carregá-la.
+Ao longe, o Slayer olhou na direção deles por um segundo e voltou para a mesa holográfica. Não disse nada. Não precisava.
+
+**Arthur:**
+
+— Tudo bem. Vamos conversar.
+
+Ele e Alea seguiram pelo caminho de pedra até um corredor coberto, mais afastado das tendas, onde as lanternas mágicas eram poucas e o vento das montanhas entrava pelos arcos abertos. Os cinco Marines os seguiram a vinte metros, nem um a menos.
+
+Atrás deles, a Academia Xyrus dormia debaixo de drones, tanques e gigantes de armadura. Na ala médica, Marcois Greystone respirava devagar, com a marca ainda pulsando nas costas. No subsolo da ala oeste, uma parede sem porta escondia um espaço que não deveria existir.
+
+E em algum lugar daquela ilha flutuante, Lucas Wykes continuava escondido.
 
 <!-- fim do capítulo 28 -->
 
@@ -73949,7 +74761,7 @@ Algumas horas antes de a turma de Glory atravessar a entrada, outra equipe já h
 
 Depois do briefing na Infinity Dreadnought, Alea Triscan pediu para verificar os andares inferiores pessoalmente. A Lança conhecia aquela região melhor do que qualquer pessoa da Baluarte e não queria que os estudantes entrassem num lugar que ninguém tinha visto por dentro. O Slayer aceitou com uma condição: ela não iria sozinha.
 
-Cinco Space Marines da OSCAR foram designados para acompanhá-la. O sargento Varro, os irmãos Lucan e Decimus, Aurel e Sabinus. Gigantes de armadura cinza e azul, com bolters presos ao peito e espadas-serra nas costas, que andavam pelos túneis de pedra como se a montanha tivesse sido construída para eles.
+Os cinco Space Marines da OSCAR que formavam a escolta dela desde a noite do incidente com Marcois desceram junto; os dois Custodes ficaram guardando a entrada, por ordem do Slayer. O sargento Varro, os irmãos Lucan e Decimus, Aurel e Sabinus. Gigantes de armadura cinza e azul, com bolters presos ao peito e espadas-serra nas costas, que andavam pelos túneis de pedra como se a montanha tivesse sido construída para eles.
 
 **Alea:**
 
