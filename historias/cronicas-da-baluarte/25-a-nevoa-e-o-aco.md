@@ -21118,3 +21118,405 @@ No ponto de coordenação da Academia, as equipes de ALFA a SIERRA se reuniram c
 A marca de Marcois, o desaparecimento dos estudantes e a mudança no núcleo de Tessia ainda podiam ser problemas diferentes. Por enquanto, ninguém tinha prova de uma ligação entre eles. Mas agora Ratchet, Shockwave, os médicos e os cientistas investigariam a maldição em conjunto, enquanto Arthur permanecia ao lado de Tessia. A próxima decisão dependeria do que a equipe médica encontrasse.
 
 <!-- fim do capítulo 29 -->
+
+## Capítulo 30 — A passagem sob a montanha
+
+### Depois do pulso
+
+A equipe médica chegou antes que as luzes da sala voltassem por completo.
+
+Ratchet entrou primeiro, seguido por Shockwave, dois médicos da Baluarte e uma equipe de cientistas com os equipamentos portáteis. Arthur continuou ao lado de Tessia. Goodsky pediu que os alunos que ainda estavam no corredor se afastassem e liberassem a entrada.
+
+**Ratchet:**
+
+— Tessia, consegue me ouvir? Está sentindo dor?
+
+**Tessia:**
+
+— Não. Só parece que meu núcleo ainda está tremendo por dentro.
+
+Ratchet não tentou tocá-la sem avisar. Primeiro comparou a leitura do núcleo com os sinais que os monitores captavam. Shockwave observou o padrão de mana à distância, projetando as oscilações num visor que Arthur não reconhecia.
+
+**Shockwave:**
+
+— Não encontrei a mesma assinatura da marca de Marcois. A alteração é irregular, mas está diminuindo.
+
+**Arthur:**
+
+— Isso quer dizer que ela está fora de perigo?
+
+**Ratchet:**
+
+— Quer dizer que a descarga passou. Não vou afirmar mais que isso antes dos exames. Ela precisa ficar em repouso e ser observada durante a noite.
+
+Tessia olhou para Arthur.
+
+**Tessia:**
+
+— Eu estou bem. Não precisa fazer essa cara.
+
+**Arthur:**
+
+— Essa é a minha cara normal.
+
+**Sylvie (mentalmente):**
+
+*Não é.*
+
+Arthur ignorou a observação silenciosa. Goodsky ficou com Tessia enquanto Ratchet e os médicos repetiam as leituras. Não havia marca visível, lesão no núcleo ou sinal que permitisse ligar a reação dela à maldição de Marcois. A equipe registrou o episódio como uma alteração de mana ainda sem causa identificada.
+
+Antes de sair, Ratchet pediu que Arthur não tentasse provocar outra resposta no núcleo de Tessia por conta própria. Arthur concordou. Sylvie permaneceu com eles, falando apenas com Arthur pelo vínculo mental.
+
+Na manhã seguinte, Tessia já podia se levantar. Os médicos ainda recomendavam cautela, mas a oscilação não havia voltado. A pergunta sobre o que acontecera continuava sem resposta.
+
+### Uma visita inesperada
+
+Arthur voltou à sala de treinamento para buscar os materiais da aula. Encontrou Goodsky sentada num banco, com uma faixa no antebraço e um arranhão perto da têmpora. Tessia estava diante dela, preocupada.
+
+**Tessia:**
+
+— O que aconteceu, mestra?
+
+**Goodsky:**
+
+— Nada que exija alarme. Passei na Guilda dos Magos e aceitei um duelo amistoso. Foi mais intenso do que eu esperava.
+
+**Arthur:**
+
+— Jarvis, cancela o alerta médico. A diretora confirmou que está bem.
+
+O comunicador respondeu com um sinal curto. Goodsky olhou para Arthur com um sorriso cansado.
+
+**Goodsky:**
+
+— Você realmente pediu para a nave confirmar?
+
+**Arthur:**
+
+— O Jarvis demorou porque queria que eu confirmasse. Eu só segui o protocolo.
+
+**Goodsky:**
+
+— Claro. E eu não posso parar por cinco minutos para aliviar o estresse?
+
+Tessia cruzou os braços, sem parecer convencida.
+
+**Tessia:**
+
+— Pode. Só não devia exagerar até voltar ferida.
+
+**Goodsky:**
+
+— Vou me lembrar disso na próxima.
+
+A diretora voltou os olhos para Arthur.
+
+**Goodsky:**
+
+— Sua próxima aula começa logo, certo? Queria usar esta sala para uma aula da turma hoje à noite. Se não for atrapalhar.
+
+**Arthur:**
+
+— Pode usar. A Tessia e eu já terminamos o exercício de assimilação por hoje.
+
+**Tessia:**
+
+— Obrigada, Art. Te vejo amanhã.
+
+Ela se despediu e saiu com Goodsky. Antes de cruzar a porta, porém, Tessia olhou para Arthur outra vez. Ele segurava um estojo estreito junto ao corpo; por baixo da manga, uma peça metálica aparecia perto do pulso.
+
+Goodsky percebeu o olhar dela.
+
+**Tessia:**
+
+— O Arthur está distante.
+
+**Goodsky:**
+
+— Distante como?
+
+**Tessia:**
+
+— Desde o caso do Marcois, ele está sempre com aquele dispositivo por perto. Parece uma lâmina. Eu só reparei quando ele tirou a camisa de manga comprida. Ele está escondendo alguma coisa. E parece com medo.
+
+Goodsky pensou antes de responder.
+
+**Goodsky:**
+
+— Depois de uma emergência como a da noite passada, é compreensível que ele fique alerta. A Baluarte se sente responsável por não ter percebido o perigo antes. Isso não significa que ele esteja escondendo algo de você.
+
+**Tessia:**
+
+— Mas ele não conta quando está preocupado.
+
+**Goodsky:**
+
+— Isso eu não vou negar. Uma coisa que sei é que ele tem medo de perder você. Talvez esteja tentando carregar tudo sozinho porque acha que assim consegue proteger os outros.
+
+Tessia ficou vermelha e desviou o olhar para a porta por onde Arthur saíra.
+
+### O que a enfermaria confirmou
+
+Na Infinity Dreadnought, Shockwave reuniu Ratchet, os médicos e os cientistas que acompanhavam o caso de Marcois. Optimus Prime também estava presente. Os resultados foram projetados sobre a mesa: leituras do núcleo, registros da descarga, imagens da marca e a comparação com as medições anteriores.
+
+**Doom Slayer:**
+
+— Descobriu alguma coisa, Shockwave?
+
+**Shockwave:**
+
+— Descobri o que os dados permitem afirmar. O padrão não corresponde a nenhuma maldição conhecida, e os testes comparativos não reproduziram o comportamento de Marcois.
+
+**Optimus Prime:**
+
+— Então não podemos chamar isso de maldição?
+
+**Shockwave:**
+
+— Ainda não. Não conhecemos a natureza das marcas. Posso dizer que não correspondem às maldições que testamos. Também não encontrei evidência de possessão.
+
+Ratchet apontou para uma sequência de leituras.
+
+**Ratchet:**
+
+— O núcleo dele recebeu uma quantidade de mana muito acima do que o corpo conseguia processar. A descarga não foi apenas uma reserva que se esgotou. O organismo estava usando a própria força vital como parte do processo.
+
+A sala ficou em silêncio.
+
+**Doom Slayer:**
+
+— Ele trocou a força vital por mana?
+
+**Shockwave:**
+
+— Essa é a hipótese que melhor explica os registros. A conversão elevou a mana, mas o corpo não suportou o fluxo. O núcleo perdeu a capacidade de conter a energia, e a marca parece ter acompanhado ou facilitado essa vazão. Ainda não sabemos qual das duas coisas veio primeiro.
+
+**Optimus Prime:**
+
+— E a morte?
+
+Ratchet baixou a projeção.
+
+**Ratchet:**
+
+— Os médicos fizeram o possível. Quando o colapso começou, o dano já avançava pelo núcleo e pelos sistemas vitais. A recuperação de mana não teria reconstruído o que estava sendo destruído.
+
+O Slayer manteve os braços cruzados, mas não interrompeu a equipe.
+
+**Shockwave:**
+
+— Para entender a marca, teremos que comparar amostras e simulações. Não vou testar isso em estudantes nem em organismos conscientes. Podemos usar modelos artificiais e tecidos de laboratório, sob supervisão médica.
+
+**Ratchet:**
+
+— E qualquer resultado precisa passar por revisão conjunta. Uma hipótese útil não é autorização para repetir o que aconteceu com Marcois.
+
+Shockwave inclinou a cabeça.
+
+**Shockwave:**
+
+— Concordo. Minha prioridade é descobrir se a marca é um mecanismo, um efeito colateral ou apenas um sinal deixado pelo processo.
+
+**Doom Slayer:**
+
+— Continuem juntos. Médicos, cientistas, Ratchet e você. Quero os limites dos testes registrados e nenhum experimento em alguém sem consentimento e autorização.
+
+A investigação não tinha encontrado o autor das marcas nem a razão de alguém transformar força vital em mana. Ao menos, agora havia uma hipótese concreta para orientar as próximas análises.
+
+### Uma aula sem respostas falsas
+
+Na Academia, Avius começou a aula falando com os estudantes sem revelar conclusões que ainda não estavam confirmadas.
+
+**Avius:**
+
+— Muitos de vocês ouviram o que aconteceu com Marcois. Outras pessoas estão investigando o caso. Sei que gostariam de receber uma explicação completa, mas ainda não existe uma resposta definitiva.
+
+Um aluno levantou a mão.
+
+**Aluno:**
+
+— Mas ele não tinha sobrevivido ao primeiro surto? Achei que os médicos conseguiriam tratar o núcleo com elixires.
+
+Avius apoiou as mãos na mesa.
+
+**Avius:**
+
+— Marcois foi estabilizado depois do primeiro surto. A morte aconteceu horas mais tarde, quando houve uma nova descarga e os danos se agravaram. Elixires podem ajudar em certas situações, mas não apagam lesões graves nem garantem que um núcleo consiga suportar qualquer quantidade de mana.
+
+Arthur permaneceu perto da janela, ouvindo. Como membro da Baluarte e estudante da Academia, não tinha autorização para falar sobre os exames ainda em andamento.
+
+**Avius:**
+
+— Pensem no núcleo como um órgão que precisa ser treinado, mas não confundam isso com um músculo comum. Forçá-lo além do limite pode causar danos. Às vezes, o corpo se recupera. Em outras, as lesões permanecem. E há situações em que o dano é fatal.
+
+**Aluna:**
+
+— Então os elixires que aumentam a reserva também podem ser perigosos?
+
+**Avius:**
+
+— Podem, se forem usados sem orientação ou se alguém tentar forçar um aumento que o núcleo não suporta. Mas não quero que saiam daqui tratando todo elixir como ameaça. A dose, a condição do usuário e a origem do problema importam.
+
+Arthur pediu a palavra.
+
+**Arthur:**
+
+— E o que sabemos sobre a causa do caso de Marcois?
+
+**Avius:**
+
+— Apenas o que foi confirmado: ele liberou uma quantidade de mana que o corpo não conseguiu suportar. A razão por trás disso continua sendo investigada. Não vou preencher as lacunas com um palpite.
+
+Arthur assentiu. A resposta não explicava a marca nem o comportamento violento, mas evitava que um boato virasse diagnóstico.
+
+### Uma demonstração prática
+
+Na aula seguinte, Arthur pediu que os estudantes observassem uma demonstração de controle de mana. Não queria que ninguém imitasse o que acontecera com Marcois; a intenção era mostrar como uma técnica podia parecer simples e ainda exigir precisão.
+
+**Arthur:**
+
+— Antes de começar: ninguém vai tentar aumentar o próprio núcleo para acompanhar um colega. A demonstração é sobre controle e leitura do movimento. Se sentirem dor, tontura ou perda de sensibilidade, param e avisam o professor.
+
+Lester se ofereceu para ajudar. Arthur conferiu se ele estava bem e escolheu um exercício que não exigia uma descarga alta. Uma lâmina de treino foi colocada entre os dois.
+
+Arthur mostrou como uma pequena mudança no fluxo de mana podia redirecionar um golpe, sem bloquear a força com força bruta. Lester repetiu o movimento. Na primeira tentativa, perdeu o equilíbrio. Na segunda, conseguiu acompanhar o ritmo, mas ainda deixou a guarda aberta.
+
+A turma se aproximou, fazendo perguntas sobre o momento em que Arthur mudava o fluxo e sobre a diferença entre força e precisão.
+
+**Aluno:**
+
+— Então alguém com um núcleo de cor mais avançada sempre venceria alguém com um núcleo inferior?
+
+**Arthur:**
+
+— Não. A cor dá uma indicação sobre o núcleo, mas não resume tudo o que alguém sabe fazer. Técnica, experiência, leitura do adversário e controle também contam. Se vocês olharem só para a cor, vão perder o instante em que o outro muda de estratégia.
+
+Elijah observou o exercício com atenção.
+
+**Elijah:**
+
+— Você treinou esse tipo de leitura antes de vir para Xyrus?
+
+**Arthur:**
+
+— Em lugares diferentes e por motivos diferentes. Não existe um único caminho para aprender a lutar.
+
+**Elijah:**
+
+— Ainda quero saber mais sobre isso.
+
+**Arthur:**
+
+— Talvez outro dia. Por enquanto, presta atenção no pé de apoio do Lester. Ele avisa o que vem antes do golpe.
+
+O exercício continuou por alguns minutos. Arthur interrompeu assim que Lester mostrou cansaço. A turma entendeu o ponto sem precisar de outra explosão: saber parar também fazia parte do treinamento.
+
+### Uma pista na passagem
+
+Na Infinity Dreadnought, uma equipe de reconhecimento apresentou as leituras de uma dungeon que havia entrado na rota de uma excursão autorizada. O mapa mostrava um túnel natural sob a montanha. Perto da entrada, uma criatura alongada permanecia imóvel, envolvendo parte da passagem.
+
+**Doom Slayer:**
+
+— O que temos?
+
+**Oficial de reconhecimento:**
+
+— Uma criatura de mana está protegendo o túnel. Ela não atacou a distância, mas se moveu sempre que a equipe tentou se aproximar. A concentração de mana aumenta depois da curva e segue para o interior da montanha.
+
+Alea examinou as leituras.
+
+**Alea:**
+
+— Pode ser uma fonte de mana?
+
+**Shockwave:**
+
+— É uma possibilidade. A criatura pode estar protegendo um ponto de concentração, usando o túnel como abrigo ou reagindo à presença de mana alheia. Os dados ainda não permitem escolher uma explicação.
+
+**Ratchet:**
+
+— Então a primeira meta é observar e manter os estudantes fora do alcance até sabermos como ela reage.
+
+Glory conferiu a lista de alunos que participariam da excursão. A atividade tinha sido autorizada como aula prática, mas a presença da Baluarte mudava o nível de preparação.
+
+**Glory:**
+
+— A turma vai ficar com os acompanhantes designados. Quero os alunos informados sobre os limites antes de sairmos. Se a situação sair do previsto, voltamos. Não existe exercício escolar que justifique alguém ignorar uma ordem de retirada.
+
+O Slayer concordou. Em vez de levar todas as equipes para dentro da dungeon, selecionou um grupo de apoio compatível com a missão: ALFA, BRAVO, LIMA e QUEBEC, além do esquadrão Wolf. As outras equipes permaneceriam agrupadas na Infinity Dreadnought, disponíveis para coordenação e apoio, sem cercar a entrada nem ocupar o caminho dos estudantes.
+
+**Doom Slayer:**
+
+— O grupo de exploração é pequeno. A missão é acompanhar a turma, observar a criatura e localizar a origem da concentração de mana. Se a passagem ficar instável, recuamos.
+
+**Arthur:**
+
+— E sem transformar a excursão numa operação de conquista. A gente precisa saber o que existe lá dentro antes de decidir qualquer coisa.
+
+**Doom Slayer:**
+
+— Concordo.
+
+Os veículos de transporte permaneceram na Infinity Dreadnought, posicionada no espaço aéreo da região. O grupo selecionado seguiu a pé até o ponto de encontro, enquanto os soldados regulares cuidavam da segurança do perímetro e reportavam qualquer alteração pelos canais das equipes responsáveis.
+
+### A entrada
+
+Quando chegaram à área da dungeon, Glory reuniu os alunos antes da descida. A passagem era larga o bastante para a turma entrar em grupos, mas a curva escura escondia o que havia além. O ar carregava umidade e uma pressão de mana que os sensores registravam em intervalos irregulares.
+
+O Slayer se colocou ao lado da professora.
+
+**Doom Slayer:**
+
+— A partir daqui, acompanham a turma ALFA, BRAVO, LIMA, QUEBEC e o esquadrão Wolf. O restante permanece na Infinity Dreadnought e mantém o canal aberto.
+
+**Glory:**
+
+— Fiquem com os grupos designados. Ninguém se afasta para olhar uma parede, uma criatura ou qualquer coisa que brilhe.
+
+**Clive:**
+
+— Ainda nem decidimos quem vai liderar a turma.
+
+Os alunos olharam para o Slayer.
+
+**Alunos:**
+
+— Vai ser o Slayer!
+
+Glory suspirou.
+
+**Glory:**
+
+— O responsável pelos alunos continua sendo um professor. Mas, neste caso, aceito que ele conduza a formação junto comigo. E ninguém aqui vai transformar isso num convite para entrar em combate.
+
+**Doom Slayer:**
+
+— Entendido.
+
+Ela conferiu os últimos equipamentos e olhou para a turma.
+
+**Glory:**
+
+— Prontos?
+
+As respostas vieram quase ao mesmo tempo. Arthur observou a abertura da caverna. O pulso de Tessia, a morte de Marcois e a criatura que guardava o túnel ainda eram perguntas diferentes. Ele não tinha motivo para misturá-las antes de encontrar uma ligação.
+
+Sylvie permaneceu junto dele, atenta à mana que se acumulava além da entrada.
+
+**Sylvie (mentalmente):**
+
+*Tem alguma coisa lá dentro.*
+
+**Arthur (mentalmente):**
+
+*Eu sei. Fica perto de mim.*
+
+O Slayer fez um sinal para a equipe avançar.
+
+**Doom Slayer:**
+
+— Vamos.
+
+A turma entrou na dungeon. Atrás deles, a luz da entrada ainda alcançava o chão. À frente, o túnel descia até a fonte que a criatura parecia proteger.
+
+<!-- fim do capítulo 30 -->
