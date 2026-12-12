@@ -34308,3 +34308,3470 @@ Ele tinha vivido milênios. Tinha construído Epheotus. Tinha visto impérios na
 E nunca, em nenhum desses milênios, dez dias tinham parecido tão curtos.
 
 <!-- fim do capítulo 37 -->
+
+## Capítulo 38 — Dez dias
+
+### A primeira noite
+
+O castelo Indrath nunca tinha ficado tão quieto.
+
+Os servos andavam pelos corredores na ponta dos pés. Os conselheiros tinham se trancado nos próprios aposentos, cada um numa torre diferente, e nenhum deles tinha mandado chamar ninguém. Os guardas do portão tinham sido trocados duas vezes antes do pôr do sol, porque Signiz pediu para sair do turno mais cedo, e Lyriel, que ficou no lugar dele, passou a tarde inteira olhando para cima, para a sombra imensa que cobria o céu.
+
+E, no corredor que levava ao salão do trono, as duas folhas da porta continuavam cravadas na parede.
+
+Ninguém tinha tido coragem de tirá-las.
+
+Um dos servos mais velhos, um asura de cabelos brancos que cuidava do castelo havia mais de três mil anos, tinha chegado perto delas com dois ajudantes e uma escada, no fim da tarde. Olhou para a madeira escura. Olhou para o dragão branco partido ao meio, uma metade em cada folha. Olhou para as rachaduras na pedra em volta delas, finas como teias, espalhadas por quase dois metros de parede.
+
+E desceu da escada sem tocar em nada.
+
+**Servo mais velho:**
+
+— Deixem aí.
+
+**Ajudante:**
+
+— Mas, senhor, o lorde vai passar por esse corredor amanhã de manhã. Ele vai ver.
+
+**Servo mais velho:**
+
+— Ele já viu. E, se ele quiser que tire, ele manda tirar. Eu é que não vou mexer na mensagem que aquele homem deixou.
+
+Os ajudantes olharam um para o outro. Depois para a porta. E foram embora junto com ele, levando a escada.
+
+Lá dentro, no salão do trono, Kezess Indrath ainda estava sentado na cadeira de pedra branca.
+
+Não tinha se mexido desde que Windsom saiu. Já era noite. O teto de cristal mostrava o céu de Epheotus cheio de estrelas, e, entre as estrelas, uma mancha enorme onde não havia estrela nenhuma. Um recorte escuro, comprido, imóvel. A Infinity Dreadnought, parada no céu, com algumas luzes vermelhas piscando devagar ao longo do casco, como os olhos de um animal enorme deitado no escuro.
+
+Kezess olhava para ela.
+
+O rosto dele tinha parado de sangrar fazia horas. Mas a marca continuava ali. Roxa agora, quase preta nas bordas, do lado esquerdo, da maçã do rosto até a mandíbula. Ele poderia ter apagado aquilo com um pensamento. Qualquer asura do clã Indrath conseguia curar um machucado daqueles em segundos. Ele mesmo já tinha curado ferimentos muito piores, em guerras muito antigas, sem nem precisar parar de lutar.
+
+Não tinha curado.
+
+Não sabia explicar direito por quê. Talvez porque, cada vez que levantava a mão para fazer isso, lembrava do punho. Da velocidade. Do fato de que não tinha visto o homem se mexer. E alguma coisa dentro dele dizia que apagar a marca seria fingir que aquilo não tinha acontecido.
+
+E aquilo tinha acontecido.
+
+Ele tocou o rosto. Doeu. Ele quase sorriu com isso. Fazia milênios que nada doía.
+
+### Myre
+
+A porta lateral do salão se abriu sem barulho.
+
+Era uma porta pequena, escondida atrás de uma das colunas, que só três pessoas em todo Epheotus usavam. Kezess não precisou olhar para saber quem era. Conhecia aqueles passos havia mais tempo do que a maioria das montanhas flutuantes existia.
+
+**Kezess:**
+
+— Você não devia estar aqui.
+
+**Myre:**
+
+— E você não devia estar sentado no escuro há seis horas olhando para o teto como um filhote que levou bronca.
+
+Myre Indrath atravessou o salão devagar. Era alta, de cabelos longos, prateados, presos de um jeito simples, e usava um vestido claro, sem nenhum enfeite. Os olhos dela eram de um lilás mais suave que os do marido, quase cinza. Ela parecia tão jovem quanto ele, mas havia alguma coisa no jeito como andava, como olhava as coisas, que fazia qualquer um que estivesse perto dela se sentir muito, muito novo.
+
+Ela parou no pé do estrado e olhou para o rosto dele.
+
+**Myre:**
+
+— Você não curou.
+
+**Kezess:**
+
+— Não.
+
+**Myre:**
+
+— Por quê?
+
+**Kezess:**
+
+— Não sei.
+
+Myre ficou em silêncio por um momento. Depois subiu os três degraus, sentou-se no braço do trono, coisa que ninguém mais em Epheotus ousaria fazer, e pegou o queixo dele com dois dedos, virando o rosto para a luz das estrelas.
+
+**Myre:**
+
+— Um soco.
+
+**Kezess:**
+
+— Um soco.
+
+**Myre:**
+
+— Os conselheiros estão dizendo que você atravessou o salão inteiro.
+
+**Kezess:**
+
+— Os conselheiros estão certos.
+
+**Myre:**
+
+— E que ficou preso na parede.
+
+Kezess não respondeu. Myre olhou para o fundo do salão, para a cratera na pedra branca com veios dourados, do tamanho de uma carruagem. Depois olhou para o chão embaixo dela, para o mármore afundado onde ele tinha caído de cara.
+
+**Myre:**
+
+— E que caiu de cara.
+
+**Kezess:**
+
+— Myre.
+
+**Myre:**
+
+— Só estou confirmando.
+
+Ela soltou o queixo dele. Passou a mão de leve pela marca, sem curar, só tocando. E, por um segundo, o rosto dela deixou de ser o de uma rainha e virou o de uma esposa. Preocupada. Cansada. Com medo.
+
+**Myre:**
+
+— Eu senti, sabia? Daqui de cima. Da torre leste. Eu senti a presença dele quando ele parou na ponte. E depois senti de novo, aqui dentro, quando ele te acertou. Eu vivi tempo demais para me assustar com qualquer coisa, Kezess. E eu me assustei.
+
+**Kezess:**
+
+— Eu também.
+
+Foi a primeira vez em muito tempo que ele disse isso em voz alta. Myre percebeu. Não comentou.
+
+**Myre:**
+
+— O Windsom te contou tudo antes de eles chegarem, não contou?
+
+**Kezess:**
+
+— Contou.
+
+**Myre:**
+
+— As três perguntas.
+
+**Kezess:**
+
+— Sim.
+
+**Myre:**
+
+— A terceira.
+
+**Kezess:**
+
+— Sim.
+
+**Myre:**
+
+— E mesmo assim você tirou a menina dos braços do garoto.
+
+Kezess fechou os olhos.
+
+**Kezess:**
+
+— Ela é nossa neta, Myre. É a filha da Sylvia. É o último pedaço da Sylvia que sobrou nesse mundo. E eu entrei no meu próprio salão e vi aquele pedaço da minha filha no colo de um humano, sendo carregada como um animal de estimação, cercada de soldados de outro mundo que eu não conheço, armados com coisas que eu não entendo. O que você queria que eu fizesse?
+
+**Myre:**
+
+— Que você escutasse.
+
+Ele abriu os olhos.
+
+**Myre:**
+
+— Que você escutasse o Windsom. Que escutasse a terceira pergunta. Que escutasse a própria menina, que, pelo que os guardas disseram, estava gritando pelo pai dentro da cabeça de todo mundo que estava perto o bastante para ouvir.
+
+Kezess não disse nada.
+
+**Myre:**
+
+— Ela não estava sendo carregada como um animal de estimação, Kezess. Ela estava sendo carregada como uma filha. E você tirou ela do pai dela. Na frente de todo mundo. Usando a sua pressão para obrigar o garoto a se ajoelhar.
+
+Ela se levantou do braço do trono.
+
+**Myre:**
+
+— Eu não estou dizendo que aquele homem de armadura verde estava certo em te socar. Eu não sei o que ele é. Eu não sei de onde ele veio. Mas eu sei o que você fez. E eu sei o que eu sentiria se alguém tivesse tirado a Sylvia do meu colo quando ela era pequena.
+
+Ela desceu os três degraus. No meio do salão, parou e olhou para trás.
+
+**Myre:**
+
+— Cura esse rosto quando você entender por que levou o soco. Não antes.
+
+E saiu pela mesma porta pequena por onde tinha entrado.
+
+Kezess ficou sozinho de novo.
+
+Olhou para cima. Para a sombra da nave entre as estrelas.
+
+E não curou o rosto naquela noite.
+
+### O que Epheotus estava dizendo
+
+De manhã, a notícia já tinha dado a volta em Epheotus.
+
+Ela correu do jeito que as notícias correm entre seres que vivem para sempre e não têm muito o que fazer: rápido, exagerada e cheia de versões. Entre os titãs, na montanha das forjas, contaram que o soberano tinha sido jogado do alto da torre mais alta do castelo. Nas florestas suspensas do oeste, contaram que o homem de armadura verde tinha arrancado o trono do chão e jogado pela janela. No clã Vritra... não. O clã Vritra não existia mais em Epheotus. Mas alguém, num canto de alguma taverna de alguma cidade de cristal, lembrou disso em voz baixa, e todo mundo que estava perto parou de falar por um tempo.
+
+E em todas as versões, em todos os clãs, tinha uma parte que não mudava.
+
+Um único golpe.
+
+O soberano de Epheotus, o dragão mais antigo e mais poderoso do mundo, o asura que tinha vencido a guerra contra os Vritra e expulsado os traidores para o outro lado do oceano, tinha caído com um único golpe. Na frente dos próprios conselheiros. Dentro do próprio castelo.
+
+E não tinha revidado.
+
+Windsom ouviu todas essas versões no caminho entre os aposentos dele e o salão do trono. Ouviu dos servos que cochichavam nas escadas. Ouviu de dois guardas que pararam de conversar quando ele passou. Ouviu, por telepatia, de um velho conhecido de outro clã, que mandou uma mensagem curta, sem cumprimento nenhum:
+
+*Windsom. É verdade?*
+
+Ele não respondeu.
+
+Quando chegou ao corredor do salão, parou na frente da porta cravada na parede. O sol da manhã entrava pela janela do outro lado e batia em cheio nas duas folhas de madeira escura, deixando as rachaduras na pedra em volta delas brilhando como fios de ouro. O dragão branco, partido ao meio, parecia ainda mais partido à luz do dia.
+
+Windsom ficou olhando para aquilo por um bom tempo.
+
+Depois entrou no salão.
+
+Kezess estava de pé, na frente da janela maior, com as mãos nas costas. Ainda com a marca roxa no rosto. Ainda com a mesma túnica branca do dia anterior. Ele não se virou quando Windsom entrou.
+
+**Kezess:**
+
+— O que estão dizendo?
+
+Windsom pensou em mentir. Pensou em suavizar. Pensou em todas as formas educadas de responder que tinha aprendido em mais de mil anos servindo àquele homem.
+
+Não usou nenhuma.
+
+**Windsom:**
+
+— Que o senhor apanhou, milorde. E que não revidou.
+
+Kezess ficou em silêncio.
+
+**Windsom:**
+
+— Alguns estão dizendo que o senhor não revidou porque está planejando alguma coisa. Que está esperando o momento certo. Outros estão dizendo que o senhor não revidou porque não conseguiu.
+
+**Kezess:**
+
+— E você? O que você diz?
+
+**Windsom:**
+
+— Eu digo que o senhor não revidou porque, pela primeira vez em muito tempo, o senhor entendeu que não ia ganhar.
+
+Kezess se virou.
+
+Os dois se olharam por um longo momento. Era o tipo de coisa que, um dia antes, teria custado a Windsom o cargo, a posição, talvez muito mais. Mas um dia antes Kezess Indrath ainda não tinha atravessado o próprio salão voando.
+
+**Kezess:**
+
+— Senta, Windsom.
+
+Ele apontou para uma das cadeiras que ficavam ao longo da parede, as cadeiras dos conselheiros. Windsom hesitou. Em mil anos, nunca tinha sentado naquele salão na presença do mestre.
+
+Sentou.
+
+Kezess puxou outra cadeira e sentou na frente dele. Não no trono. Na cadeira de um conselheiro, igual à de Windsom, na mesma altura.
+
+**Kezess:**
+
+— Me conta tudo de novo. Desde o começo. E dessa vez eu vou escutar.
+
+### Tudo de novo
+
+Windsom contou.
+
+Contou de quando tinha ido a Dicathen, meses antes, procurar o garoto humano que tinha o ovo da Sylvia. De como, em vez de um garoto sozinho, tinha encontrado um garoto cercado de gente que não pertencia àquele mundo. De como tinha tentado observá-los de longe, discretamente, como os asuras sempre faziam com os mortais.
+
+**Windsom:**
+
+— Eles me viram no primeiro dia, milorde. No primeiro. Eu estava escondido numa dobra de espaço que nenhum mago de Dicathen conseguiria perceber nem em mil anos. E eles me viram. Tinha um deles, um homem que eles chamam de Shockwave, que é uma máquina. Uma máquina que pensa. Ele mapeou cada dobra de espaço que eu fiz. Cada uma. Foi assim que eles chegaram aqui. Seguindo as minhas pegadas.
+
+Kezess franziu a testa.
+
+**Kezess:**
+
+— Você trouxe eles.
+
+**Windsom:**
+
+— Eu não trouxe. Eu deixei um rastro. Eles seguiram. E, se eu não tivesse deixado, eles teriam achado outro jeito. Eu vi aquela arma, milorde. A arma que quebrou o céu. Ela não precisava das minhas pegadas para funcionar. Precisava só saber para onde apontar.
+
+Contou das três perguntas. Palavra por palavra, de novo, como tinha contado antes. Mas dessa vez Kezess não interrompeu. Não fez cara de tédio. Não olhou pela janela. Ficou parado, de mãos cruzadas no colo, escutando.
+
+**Windsom:**
+
+— A terceira pergunta foi a mais importante. Ele disse que a Sylvie é parte da Baluarte. Que não é propriedade dos asuras, nem objeto de estudo, nem uma peça que a gente pode reivindicar por causa da linhagem dela. E que, se alguém da nossa raça tentasse levá-la à força, contra a vontade dela e do Arthur, seria considerado uma agressão contra a Baluarte inteira.
+
+**Kezess:**
+
+— E eu fiz exatamente isso.
+
+**Windsom:**
+
+— Exatamente isso, milorde. Com plateia.
+
+Contou do que tinha visto em Xyrus. Da academia invadida por feras corrompidas e alunos drogados. Dos soldados descendo do céu em cápsulas de metal que caíam como meteoros, os drop pods, e de como ele mesmo, que podia se transportar sozinho para onde quisesse, tinha entrado num daqueles ao lado do Slayer, só porque o Slayer perguntou se ele vinha.
+
+**Windsom:**
+
+— Eu já atravessei tempestades de mana, milorde. Já estive no meio de batalhas entre clãs. Mas aquilo... aquilo é coisa de maluco. Eles fazem isso de propósito. Rindo. Tinha um homem de vermelho, um tal de Deadpool, reclamando no rádio durante a descida inteira porque ninguém quis dividir o pod com ele.
+
+**Kezess:**
+
+— Reclamando.
+
+**Windsom:**
+
+— Disse que queria registrado que tinha se sentido rejeitado. Eu caí do céu dentro de uma cápsula de metal pegando fogo, milorde, ouvindo um homem reclamar de solidão.
+
+Contou da guerra. De Alacrya, que tinha cruzado o oceano com soldados, com magos marcados, com bestas. Do homem da máscara pintada, Draneeve, servo dos Vritra, que tinha aberto os túneis de Darv e que agora estava morto. De Sung Jin-Woo, que tinha lido a mente de Draneeve como quem lê um livro aberto e arrancado de lá os nomes de cada traidor de Dicathen.
+
+**Kezess:**
+
+— Ele lê mentes.
+
+**Windsom:**
+
+— Lê. E apaga memórias, se quiser. Escolhe quais. E faz isso de longe.
+
+Kezess ficou em silêncio por um momento.
+
+**Kezess:**
+
+— Ele leu a minha?
+
+**Windsom:**
+
+— Eu não sei, milorde. Mas ele leu a minha. Na nave, antes de descermos. Eu demorei um segundo para responder se tinha entregado as perguntas ao senhor, e ele leu. Ele me disse isso ontem, quando saiu do salão. Disse que eu não estava mentindo. Que eu só estava com medo de que o senhor não fosse escutar.
+
+Ele olhou para Kezess.
+
+**Windsom:**
+
+— E ele estava certo.
+
+Kezess não respondeu.
+
+Windsom contou da família do garoto. De como a Baluarte tinha levado os pais e a irmã de Arthur para um lugar seguro, e de como o homem de armadura verde tinha deixado guardas com eles. Guardas que Windsom tinha visto de perto, no refúgio da vidente Rinia. Cinco figuras escuras, encapuzadas, que eles chamavam de Shadowkeepers, e oito cavaleiros de armadura prateada, os Grey Knights, que não falavam, não comiam e, até onde Windsom tinha percebido, não piscavam.
+
+**Windsom:**
+
+— Eles protegem os deles, milorde. Isso é a primeira coisa que o senhor precisa entender sobre a Baluarte. Eles protegem os deles. Não importa o tamanho do inimigo. Não importa o custo. Eles atravessaram um oceano por causa de uma menina élfica sequestrada. Desceram do céu por causa de uma escola. Quebraram o céu de Epheotus por causa de um garoto humano e da filha dele. E o senhor tocou na filha.
+
+### A pergunta que Windsom não respondeu
+
+Quando Windsom terminou, o sol já estava alto.
+
+Kezess se levantou da cadeira e andou devagar pelo salão. Parou na cratera da parede. Passou a mão pela borda dela, pelas pedras quebradas.
+
+**Kezess:**
+
+— Ele é humano?
+
+**Windsom:**
+
+— Ele diz que já foi.
+
+**Kezess:**
+
+— E agora?
+
+**Windsom:**
+
+— Agora eu não sei o que ele é.
+
+**Kezess:**
+
+— Quantos anos ele tem?
+
+Windsom hesitou.
+
+Lembrou da clareira da Rinia. Da conversa ao redor da mesa. Da pergunta que ele mesmo tinha feito ao Slayer e da resposta que tinha ouvido. *Bilhões de anos.* E da máquina. A Máquina Divina. E da promessa que tinha feito naquela mesma noite, com Arthur e a família do garoto olhando: não contar nada sobre aquilo para Kezess.
+
+**Windsom:**
+
+— Muitos, milorde. Mais do que o senhor. Mais do que qualquer um de nós.
+
+**Kezess:**
+
+— Quantos?
+
+**Windsom:**
+
+— Eu prometi que não ia contar.
+
+Kezess se virou devagar.
+
+**Kezess:**
+
+— Você prometeu. A ele.
+
+**Windsom:**
+
+— Sim.
+
+**Kezess:**
+
+— Você serve a mim há mais de mil anos, Windsom. E fez uma promessa a ele.
+
+**Windsom:**
+
+— Fiz. E vou cumprir.
+
+Silêncio.
+
+Era o tipo de silêncio que, em outros tempos, terminava com alguém sendo mandado para muito longe de Epheotus. Windsom sabia disso. Sentiu as mãos ficarem frias. Mas não abaixou os olhos.
+
+Kezess ficou olhando para ele por muito tempo.
+
+E então, para surpresa de Windsom, fez uma coisa que não fazia havia séculos.
+
+Riu.
+
+Não alto. Não muito. Uma risada curta, quase um suspiro, que doeu no rosto machucado e que ele levou a mão ao rosto para conter.
+
+**Kezess:**
+
+— Um dia. Um dia com eles e você já está assim.
+
+**Windsom:**
+
+— Assim como, milorde?
+
+**Kezess:**
+
+— Me dizendo não. Na minha cara. Na frente do meu trono. Faz quanto tempo que ninguém me diz não, Windsom?
+
+Windsom pensou.
+
+**Windsom:**
+
+— Ontem, milorde. Ele disse. Bem alto.
+
+Kezess parou de rir.
+
+E depois, devagar, riu de novo.
+
+### O segundo dia
+
+No segundo dia, Kezess mandou chamar os registros.
+
+Não os registros dos clãs, nem as crônicas da guerra contra os Vritra, nem os tratados antigos. Mandou chamar tudo que Windsom tinha escrito sobre a Baluarte desde que tinha chegado a Dicathen. Cada relatório. Cada observação. Cada nota que ele tinha mandado para o castelo, meses antes, e que Kezess tinha recebido, lido por cima e deixado numa pilha sem dar importância.
+
+A pilha era maior do que ele lembrava.
+
+Ele passou o dia inteiro lendo. Sozinho, numa biblioteca pequena no alto da torre oeste, com a janela aberta para a sombra da nave. Leu sobre o desembarque em Elenoir. Sobre a guilda dos aventureiros. Sobre o leilão dos Helstea, onde o homem de armadura verde tinha ameaçado queimar o reino de Sapin inteiro se alguém tocasse no garoto. Sobre a academia. Sobre a festa no subsolo onde os soldados tinham bebido até de madrugada, cantando juntos, mais de mil deles, e onde o garoto humano tinha dançado com a princesa élfica. Sobre o sargento de armadura cinza e azul, Varro, que tinha descido com os irmãos numa masmorra chamada Cripta da Viúva para buscar uma das Lanças de Dicathen, e que tinha morrido de braços abertos, na frente de três sobreviventes, com o corpo coberto de espinhos, protegendo eles até o último segundo.
+
+Kezess leu essa parte duas vezes.
+
+Depois fechou o relatório e ficou olhando pela janela.
+
+**Kezess (para si mesmo):**
+
+— Ele morreu por gente que não era dele.
+
+Não era uma pergunta. Mas, se fosse, a resposta estaria no relatório seguinte, que contava como o gigante de metal vermelho e azul, aquele que eles chamavam de Optimus Prime, tinha ficado parado diante do corpo do sargento por um longo tempo, e depois abaixado a cabeça. E como, naquela noite, a nave inteira tinha ficado em silêncio.
+
+À tarde, Myre subiu até a biblioteca com uma bandeja. Chá. Frutas. Pão. Colocou tudo em cima da mesa, ao lado da pilha de relatórios, e sentou na frente dele sem dizer nada.
+
+Ele pegou um pedaço de pão. Comeu sem perceber.
+
+**Kezess:**
+
+— Eles são uma família.
+
+**Myre:**
+
+— Quem?
+
+**Kezess:**
+
+— A Baluarte. Eu achei que fosse um exército. Uma organização. Mercenários com armas melhores do que as nossas. Mas não é isso. Olha.
+
+Ele empurrou alguns relatórios para ela.
+
+**Kezess:**
+
+— Eles se chamam de família. Os soldados. Os gigantes de metal. Os demônios. Aquele homem de vermelho que come o tempo inteiro. Os dois irmãos. O garoto. Todos. Eles brigam, eles bebem, eles fazem piada uns dos outros, e quando um deles cai, os outros param tudo para enterrar ele. E quando alguém de fora toca em um deles...
+
+Ele tocou o rosto machucado.
+
+**Kezess:**
+
+— Eles respondem.
+
+Myre leu alguns relatórios em silêncio. Depois olhou para ele.
+
+**Myre:**
+
+— Igual a nós, quando a Sylvia morreu.
+
+Kezess ficou parado.
+
+**Myre:**
+
+— Você declarou guerra ao clã Vritra inteiro por causa dela, Kezess. Expulsou eles de Epheotus. Até hoje você não consegue dizer o nome do Agrona sem que as paredes tremam. Você fez isso porque tocaram na sua filha.
+
+Ela empurrou os relatórios de volta para ele.
+
+**Myre:**
+
+— Aquele homem fez a mesma coisa. Só que mais rápido. E com um soco só.
+
+### O terceiro dia
+
+No terceiro dia, Kezess mandou chamar Windsom de novo.
+
+Dessa vez não no salão do trono. No jardim. Um jardim suspenso numa varanda enorme do lado sul do castelo, com árvores de folhas prateadas, uma fonte de água que subia em vez de cair e uma vista inteira do vale lá embaixo. E da nave lá em cima.
+
+Kezess estava sentado num banco de pedra, de frente para a Infinity. Tinha uma folha de papel no colo e uma pena na mão. A folha estava cheia de palavras riscadas.
+
+**Kezess:**
+
+— Senta.
+
+Windsom sentou ao lado dele.
+
+**Kezess:**
+
+— Ele me deu dez dias para repensar o que eu fiz. E disse que, se eu tivesse certeza de que estava arrependido, era para pedir que você me levasse até a nave. Certo?
+
+**Windsom:**
+
+— Certo, milorde.
+
+**Kezess:**
+
+— E disse que, se a resposta não fosse a que ele imaginava, eu morria.
+
+**Windsom:**
+
+— Também certo.
+
+**Kezess:**
+
+— Então eu preciso descobrir qual é a resposta que ele imagina.
+
+Ele levantou a folha.
+
+**Kezess:**
+
+— Eu estou tentando escrever desde ontem à noite. Não consigo. Tudo o que eu escrevo parece... um tratado. Uma negociação entre clãs. "O clã Indrath reconhece a soberania da organização denominada Baluarte sobre a custódia da descendente Sylvie Indrath." Olha isso.
+
+Windsom olhou. Leu a primeira linha. Fez uma careta.
+
+**Windsom:**
+
+— Milorde. Com todo o respeito. Se o senhor subir naquela nave e ler isso em voz alta, ele vai te socar de novo.
+
+**Kezess:**
+
+— Eu imaginei.
+
+Ele amassou a folha. Ficou com ela na mão.
+
+**Kezess:**
+
+— Então me ajuda. Você conviveu com eles. O que eles querem ouvir?
+
+Windsom pensou um pouco. Olhou para a nave.
+
+**Windsom:**
+
+— Eles não querem ouvir nada bonito, milorde. Eles não ligam para títulos, nem para tratados, nem para palavras difíceis. Eu vi o homem de armadura verde conversar com reis de Dicathen. Com o rei de Sapin, com o rei élfico, com os anões. Ele trata todo mundo do mesmo jeito. Fala curto. Fala direto. E espera que respondam igual.
+
+**Kezess:**
+
+— Direto.
+
+**Windsom:**
+
+— Direto. Ele vai querer ouvir três coisas, eu acho. A primeira é simples: que o senhor errou. Sem desculpa. Sem "eu não achei que vocês fossem ficar tão irritados". Só que errou.
+
+Kezess franziu a testa ao ouvir as próprias palavras de volta. Mas não discutiu.
+
+**Windsom:**
+
+— A segunda é sobre a Sylvie. Que ela fica com o pai dela. Não "sob a custódia de". Com o pai dela. E que nenhum asura, de nenhum clã, vai tentar levar ela embora. Nem o senhor.
+
+**Kezess:**
+
+— E a terceira?
+
+Windsom demorou um pouco para responder.
+
+**Windsom:**
+
+— A terceira não é para ele, milorde. É para o garoto. E para a menina.
+
+**Kezess:**
+
+— O que é?
+
+**Windsom:**
+
+— Um pedido de desculpas. De verdade. Olhando para eles. O senhor forçou o Arthur a se ajoelhar na frente de todo mundo e arrancou a filha do colo dele. Ele aguentou sem gritar, sem chorar, com os joelhos sangrando no seu mármore. E a menina... a menina gritou pelo pai dentro da cabeça de todos nós. O senhor ouviu, não ouviu?
+
+Kezess ficou em silêncio.
+
+Tinha ouvido. Tinha ouvido muito bem. *Papai! PAPAI!* Uma voz pequena, desesperada, dentro da cabeça dele, enquanto ele segurava o corpo dela contra o peito e sentia ela tremer.
+
+Ele tinha ouvido. E tinha continuado segurando.
+
+**Kezess (em voz baixa):**
+
+— Ouvi.
+
+**Windsom:**
+
+— Então é isso. O resto o senhor pode até escrever num papel. Mas isso o senhor vai ter que dizer olhando para eles.
+
+### O que um dragão pode oferecer
+
+Kezess pegou uma folha nova.
+
+Dessa vez não escreveu um tratado. Escreveu uma lista. Curta.
+
+Windsom olhou por cima do ombro dele enquanto ele escrevia.
+
+*Errei.*
+
+*A Sylvie fica com o pai.*
+
+*Nenhum clã toca nela.*
+
+*Pedir desculpas ao garoto. Olhando para ele.*
+
+*Pedir desculpas a ela.*
+
+Kezess olhou para a lista por um tempo. Depois acrescentou mais uma linha, embaixo.
+
+*O que eu posso oferecer?*
+
+**Windsom:**
+
+— Oferecer, milorde?
+
+**Kezess:**
+
+— Ele disse que não queria um inimigo. Disse que queria saber se a gente ia ser amigo ou inimigo da Baluarte. Isso estava nas suas anotações. "Elas vão definir se vocês vão ser amigos ou inimigos da Baluarte." Ele disse isso, não disse?
+
+**Windsom:**
+
+— Disse.
+
+**Kezess:**
+
+— Então um pedido de desculpas não basta. Um pedido de desculpas apaga o que eu fiz. Não constrói nada. Se eu quero que eles me vejam como amigo, eu preciso chegar com alguma coisa na mão além de uma cara machucada.
+
+Windsom pensou nisso.
+
+**Windsom:**
+
+— Eles não precisam de nada, milorde. Eles têm tudo. Tem uma nave do tamanho de um continente. Tem armas que quebram o céu. Tem gigantes, deuses, demônios, máquinas que pensam.
+
+**Kezess:**
+
+— Eles não têm o que a gente sabe sobre esse mundo.
+
+Ele começou a escrever de novo.
+
+*Conhecimento sobre os Vritra. Sobre Agrona. Sobre Alacrya. Sobre as runas, as marcas, os experimentos.*
+
+*Treinamento para o garoto. Mana, éter, as artes dos asuras. Ele tem um núcleo branco e não sabe metade do que pode fazer com ele.*
+
+*Treinamento para a Sylvie. Ela é uma Indrath. Tem coisas no sangue dela que só um dragão pode ensinar.*
+
+*Acesso. Epheotus aberto para eles, quando quiserem, sem precisar quebrar o céu.*
+
+Windsom leu a lista inteira. Duas vezes.
+
+**Windsom:**
+
+— Quem vai treinar o garoto?
+
+Kezess olhou para ele.
+
+**Kezess:**
+
+— A Myre. Se ela aceitar. E se ele aceitar.
+
+**Windsom:**
+
+— E a Sylvie?
+
+**Kezess:**
+
+— Eu.
+
+Ele fez uma pausa.
+
+**Kezess:**
+
+— Se ela aceitar. E se o pai dela deixar.
+
+Windsom ficou olhando para o mestre dele. Para o rosto machucado. Para a lista na mão dele, escrita com uma letra que não tremia, mas que também não tinha a firmeza de antes.
+
+E pensou que, em mil anos, nunca tinha ouvido Kezess Indrath dizer "se ele deixar" sobre ninguém.
+
+### A quarta noite
+
+Na quarta noite, Kezess subiu sozinho até o alto da torre mais alta do castelo.
+
+Era um lugar onde ninguém ia. Um terraço pequeno, redondo, sem parapeito, aberto para o vento, no topo de uma torre tão alta que as nuvens passavam embaixo dela. Era o lugar onde ele costumava ir, milênios antes, quando ainda tinha dúvidas. Fazia tanto tempo que não subia ali que o chão estava coberto de uma camada fina de poeira de mana, prateada, intocada.
+
+Ele se sentou na borda, com as pernas para fora, olhando para cima.
+
+A Infinity Dreadnought estava ali. Mais perto, daquele ponto. Tão perto que ele conseguia ver detalhes no casco. As placas de blindagem. As luzes vermelhas ao longo das bordas. As torres de armas, recolhidas. A proa, agora fechada, por onde tinha saído a arma que quebrou o céu dele. E, de vez em quando, pequenos pontos de luz que saíam da nave ou entravam nela. Aviões. Patrulhas. Gente indo e vindo, vivendo, trabalhando, lá dentro, como se Epheotus fosse só mais um lugar onde estacionar.
+
+Ele ficou olhando por muito tempo.
+
+Tentou imaginar como era lá dentro. Não conseguia. Windsom tinha descrito a ponte, os corredores, os hangares. Mas descrições eram só descrições. Ele tentou imaginar mil soldados cantando juntos numa festa. Tentou imaginar um gigante de metal abaixando a cabeça diante de um corpo. Tentou imaginar um garoto humano de núcleo branco dormindo num quarto de metal, com uma raposa enrolada no peito.
+
+Não conseguia imaginar nada disso.
+
+E percebeu que não conseguia porque nunca tinha tentado. Em milênios, nunca tinha tentado imaginar como era a vida de quem estava embaixo dele.
+
+Passos na escada. Leves. Ele não se virou.
+
+**Myre:**
+
+— Achei que você tinha esquecido que essa torre existia.
+
+**Kezess:**
+
+— Eu também.
+
+Ela se sentou ao lado dele. Na borda. Com as pernas para fora. Do mesmo jeito que se sentavam ali quando eram jovens, antes de Epheotus ser Epheotus, antes de existirem clãs, tratados e tronos.
+
+Ficaram em silêncio por um tempo.
+
+**Myre:**
+
+— O Windsom me mostrou a sua lista.
+
+**Kezess:**
+
+— Claro que mostrou.
+
+**Myre:**
+
+— Você colocou o meu nome nela.
+
+**Kezess:**
+
+— Coloquei.
+
+**Myre:**
+
+— Sem me perguntar.
+
+**Kezess:**
+
+— Eu ia perguntar.
+
+**Myre:**
+
+— Quando?
+
+Kezess olhou para ela.
+
+**Kezess:**
+
+— Agora.
+
+Myre sorriu. O primeiro sorriso em quatro dias.
+
+**Myre:**
+
+— Eu aceito. Se o garoto quiser. E se aquele homem de armadura verde deixar eu chegar perto dele sem achar que eu vou roubar alguma coisa.
+
+**Kezess:**
+
+— Ele vai achar.
+
+**Myre:**
+
+— Então eu vou ter que provar que não.
+
+Ela olhou para a nave. Depois para o rosto do marido. A marca roxa estava começando a ficar amarelada nas bordas, do jeito que ficam os machucados quando começam a sarar sozinhos, devagar, sem ajuda.
+
+**Myre:**
+
+— Você ainda não curou.
+
+**Kezess:**
+
+— Não.
+
+**Myre:**
+
+— Já entendeu por que levou o soco?
+
+Kezess ficou em silêncio por um longo tempo.
+
+**Kezess:**
+
+— Porque eu tirei uma filha do colo do pai dela. Porque fiz o pai se ajoelhar. Porque ouvi ela gritando e continuei segurando. Porque eu achei que era dono dela só porque o sangue dela é o meu.
+
+Ele olhou para as próprias mãos.
+
+**Kezess:**
+
+— E porque eu fiz isso na frente de gente que tinha avisado, com todas as letras, o que ia acontecer se eu fizesse. E eu fiz mesmo assim. Porque eu achei que ninguém, em nenhum mundo, ia ter coragem de fazer alguma coisa contra mim.
+
+**Myre:**
+
+— E alguém teve.
+
+**Kezess:**
+
+— Alguém teve.
+
+Ele levantou a mão até o rosto.
+
+Por um segundo, Myre achou que ele ia curar. Que ia passar a mão por cima da marca e fazer ela sumir, como se nunca tivesse existido.
+
+Mas ele só tocou. Do mesmo jeito que ela tinha tocado, na primeira noite.
+
+**Kezess:**
+
+— Vou deixar sarar sozinho.
+
+**Myre:**
+
+— Por quê?
+
+**Kezess:**
+
+— Porque eu quero lembrar.
+
+### Pronto
+
+Windsom estava no corredor, do lado de fora do salão do trono, quando Kezess desceu da torre.
+
+Era quase meia-noite. Windsom não estava dormindo. Ninguém no castelo estava dormindo muito naqueles dias. Ele estava parado na frente da porta cravada na parede, de novo, olhando para o dragão branco partido ao meio, quando ouviu os passos do mestre no fim do corredor.
+
+Kezess parou ao lado dele. Olhou para a porta também.
+
+**Kezess:**
+
+— Ninguém tirou.
+
+**Windsom:**
+
+— Ninguém teve coragem, milorde. O servo mais velho disse que não ia mexer na mensagem que aquele homem deixou.
+
+Kezess olhou para a madeira escura por um tempo.
+
+**Kezess:**
+
+— Ele está certo. Deixa aí.
+
+**Windsom:**
+
+— Para sempre?
+
+**Kezess:**
+
+— Até eu merecer tirar.
+
+Windsom olhou para ele, surpreso.
+
+Kezess tirou do bolso da túnica a folha dobrada. A lista. Desdobrou, leu de novo, uma linha de cada vez, movendo os lábios sem som, como alguém que decora um texto. Depois dobrou de volta e guardou.
+
+Respirou fundo.
+
+E, pela primeira vez em quatro dias, Windsom viu no rosto do mestre uma coisa que não era raiva, nem orgulho, nem medo. Era uma coisa mais simples. Mais humana, se é que essa palavra servia para um dragão de milênios.
+
+Era decisão.
+
+**Kezess:**
+
+— Windsom.
+
+**Windsom:**
+
+— Milorde.
+
+**Kezess:**
+
+— Ainda faltam seis dias para o prazo dele.
+
+**Windsom:**
+
+— Sim, milorde.
+
+**Kezess:**
+
+— Eu não vou precisar deles.
+
+Ele olhou para cima, pela janela do corredor. Para a sombra da nave entre as estrelas. Para as luzes vermelhas piscando devagar ao longo do casco.
+
+**Kezess:**
+
+— Acho que estou pronto para ir conversar com eles.
+
+Uma pausa.
+
+**Kezess:**
+
+— E conhecer essa nave.
+
+<!-- fim do capítulo 38 -->
+## Capítulo 39 — De joelhos no metal
+
+### Enquanto isso, lá em cima
+
+Na Infinity Dreadnought, os quatro dias tinham passado de um jeito bem diferente.
+
+Ninguém tinha ficado sentado no escuro olhando para o teto. Ninguém tinha subido em torre nenhuma. A nave tinha continuado funcionando exatamente como sempre funcionava, com a única diferença de que agora estava estacionada sobre a casa dos deuses de outro mundo.
+
+As patrulhas saíam e voltavam. Os Ospreys e os Black Hawks faziam rondas largas em volta da montanha do castelo, sempre longe o bastante para não serem uma provocação e perto o bastante para ninguém esquecer que estavam ali. Os drones da BRAVO mapeavam Epheotus inteiro, montanha por montanha, rio por rio, e mandavam tudo para o laboratório de Shockwave, que passava os dias e as noites resmungando coisas como "gravidade localizada, fascinante" e "esse rio sobe a encosta em ângulo de quarenta e sete graus, ilógico, adorei".
+
+No refeitório, a lasanha continuava sendo servida às terças.
+
+E, no primeiro dia, Arthur não saiu do quarto.
+
+Não que estivesse trancado. A porta ficou aberta o tempo todo. Mas ele não quis sair, e ninguém insistiu. Sylvie ficou enrolada no peito dele a manhã inteira, na forma de raposa, sem dormir, só respirando. De vez em quando, mandava uma pergunta pela mente.
+
+**Sylvie (mentalmente):**
+
+*Papai. Você tá aí?*
+
+**Arthur (mentalmente):**
+
+*Tô.*
+
+Um minuto depois, de novo.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+**Arthur (mentalmente):**
+
+*Tô aqui, Sylvie.*
+
+E assim foi a manhã inteira. Ele nunca reclamou de responder. Teria respondido mil vezes.
+
+À tarde, a porta ainda aberta, apareceu Ghost. Não bateu. Só se encostou no batente, com a máscara de caveira virada para dentro.
+
+**Ghost:**
+
+— Joelho?
+
+**Arthur:**
+
+— Tá bom. O Ratchet passou um gel. Já nem dói.
+
+**Ghost:**
+
+— Não perguntei se dói.
+
+Arthur ficou em silêncio. Ghost entrou, puxou a cadeira da escrivaninha, virou ao contrário e sentou com os braços apoiados no encosto.
+
+**Ghost:**
+
+— Primeira vez que alguém te põe de joelho?
+
+**Arthur:**
+
+— Nessa vida, sim.
+
+**Ghost:**
+
+— E na outra?
+
+**Arthur:**
+
+— Na outra, eu era rei. Ninguém tinha coragem.
+
+Ghost ficou um tempo calado.
+
+**Ghost:**
+
+— Eu já fiquei de joelho. Várias vezes. Com saco na cabeça, com arma na nuca, com gente rindo em volta. Uma vez fiquei três dias. E eu vou te falar uma coisa que eu aprendi em todas elas.
+
+**Arthur:**
+
+— O quê?
+
+**Ghost:**
+
+— Quem te põe de joelho não decide o que você é quando levanta.
+
+Ele se levantou da cadeira. Bateu de leve no ombro de Arthur, uma vez, e na cabeça de Sylvie, com dois dedos, com um cuidado que não combinava com o tamanho da mão.
+
+**Ghost:**
+
+— Você levantou. Com ela no colo. Isso é o que conta.
+
+E saiu.
+
+Sylvie ficou olhando para a porta por um tempo.
+
+**Sylvie (mentalmente):**
+
+*Eu gosto dele.*
+
+**Arthur (mentalmente):**
+
+*Eu também.*
+
+No segundo dia, Arthur saiu do quarto. Treinou com Jin Mori na área de combate do nível Baluarte até não conseguir mais levantar os braços. No terceiro, Kathyln passou a tarde inteira com ele na biblioteca da nave, os dois sentados no chão, entre estantes, ela lendo em voz alta um livro de história de Dicathen e ele fingindo que não estava dormindo. No quarto, Deadpool organizou um campeonato de queda de braço no refeitório "para levantar o moral da tropa", perdeu para Bumblebee em modo robô, acusou Bumblebee de trapaça por ser feito de metal e foi expulso do refeitório pela própria MIKE, que cuidava da comida e não tinha paciência para ele.
+
+E Sylvie, aos poucos, voltou a dormir.
+
+### O chamado
+
+Na manhã do quinto dia, Jarvis falou na ponte.
+
+**Jarvis:**
+
+— Slayer. Assinatura espacial se formando a dois quilômetros da proa. Padrão compatível com as dobras de espaço do Windsom.
+
+O Slayer estava de pé no centro da ponte, olhando um mapa de Epheotus que Shockwave tinha montado durante a noite. Não levantou a cabeça.
+
+**Doom Slayer:**
+
+— Quantos?
+
+**Jarvis:**
+
+— Três assinaturas. Windsom. Uma assinatura de altíssima densidade, compatível com a de Kezess Indrath. E uma terceira, desconhecida, de densidade parecida.
+
+**Doom Slayer:**
+
+— Hm.
+
+**Shockwave (pelo alto-falante, do laboratório):**
+
+— A terceira assinatura tem características dracônicas semelhantes às do Kezess. Probabilidade de ser alguém da família direta dele: oitenta e nove por cento.
+
+**Dante (sentado num console que não era dele, com os pés em cima de outro console que também não era dele):**
+
+— Ele trouxe a mãe?
+
+**Vergil:**
+
+— Ele tem milhares de anos, idiota. A mãe dele, se existiu, deve ter virado montanha.
+
+**Dante:**
+
+— Então trouxe a esposa. Clássico. Homem faz besteira, leva a esposa junto pra pedir desculpa. Eu já vi isso em sitcom.
+
+**Vergil:**
+
+— Você assiste sitcom?
+
+**Dante:**
+
+— Eu assisto tudo. Tenho tempo.
+
+A dobra de espaço se abriu no céu, a dois quilômetros da proa. Pela janela principal, todo mundo viu: um rasgo fino, prateado, no ar, como um corte de papel. E três figuras paradas dentro dele, flutuando, sem se aproximar.
+
+Esperando.
+
+**Jarvis:**
+
+— Eles não estão avançando. Parecem aguardar autorização.
+
+O Slayer finalmente levantou a cabeça. Olhou pela janela.
+
+**Doom Slayer:**
+
+— Quanto tempo faz?
+
+**Jarvis:**
+
+— Do prazo? Quatro dias e dezesseis horas. Faltam cinco dias e oito horas.
+
+**Doom Slayer:**
+
+— Ele veio antes.
+
+**Anos Voldigoad (de braços cruzados, ao lado do trono de Gilgamesh, como na outra vez):**
+
+— Isso costuma ser bom sinal. Quem vem para negociar chega no último dia. Quem vem para se desculpar chega antes.
+
+**Gilgamesh:**
+
+— Ou quem vem para atacar chega cedo para pegar a gente de surpresa.
+
+**Anos Voldigoad:**
+
+— Ele está parado a dois quilômetros esperando autorização, Gilgamesh. Ninguém ataca de surpresa pedindo licença.
+
+**Gilgamesh:**
+
+— Um rei de verdade não pede licença para nada.
+
+**Anos Voldigoad:**
+
+— Exato. Por isso eu acho que ele finalmente entendeu que não é um.
+
+Gilgamesh pensou nisso por um segundo. E sorriu, satisfeito.
+
+**Gilgamesh:**
+
+— Hm. Aceitável.
+
+O Slayer ligou o comunicador da nave inteira.
+
+**Doom Slayer:**
+
+— Todas as equipes. Kezess Indrath está subindo. Hangar principal. Ninguém atira, ninguém provoca, ninguém faz piada.
+
+Uma pausa.
+
+**Doom Slayer:**
+
+— Deadpool, isso inclui você.
+
+**Deadpool (pelo comunicador, de algum lugar da nave):**
+
+— Por que todo mundo sempre fala meu nome no final? É perseguição!
+
+**Doom Slayer:**
+
+— Porque você sempre faz piada.
+
+**Deadpool:**
+
+— ...Justo.
+
+O Slayer desligou o comunicador geral e abriu um canal só para a ponte.
+
+**Doom Slayer:**
+
+— Jarvis. Abre o caminho de aproximação. Hangar principal. Avisa o Windsom que ele pode trazer os dois.
+
+**Jarvis:**
+
+— Transmitindo.
+
+Ele se virou para a porta lateral da ponte. Arthur estava parado ali. Não tinha sido chamado. Tinha chegado sozinho, como se tivesse sentido. Sylvie estava no ombro dele, na forma de raposa, com as orelhas em pé e os olhos fixos na janela.
+
+**Doom Slayer:**
+
+— Você não precisa estar lá.
+
+**Arthur:**
+
+— Eu sei.
+
+**Doom Slayer:**
+
+— Se quiser, eu resolvo tudo, e você nem precisa ver a cara dele.
+
+**Arthur:**
+
+— Eu sei. Mas eu quero ver.
+
+O Slayer olhou para ele por um momento. Depois para Sylvie.
+
+**Doom Slayer:**
+
+— E você?
+
+Sylvie demorou um pouco para responder. Quando respondeu, foi pela mente. Para o pai. Mas Arthur repetiu em voz alta, palavra por palavra.
+
+**Arthur:**
+
+— Ela disse que também quer ver. Disse que, se ele vai pedir desculpas, ela quer ver a cara dele fazendo isso.
+
+O Slayer fez um aceno curto com a cabeça. Quase aprovação.
+
+**Doom Slayer:**
+
+— Então vamos.
+
+### O hangar principal
+
+O hangar principal da Infinity Dreadnought não era um hangar. Era uma cidade.
+
+Windsom já sabia disso. Tinha estado ali, na noite da descida em Xyrus, quando milhares de soldados se enfileiraram para entrar nos drop pods. Mas, para Kezess e Myre, que saíram da dobra de espaço no meio dele, foi como sair de uma porta e cair dentro de outro mundo.
+
+O teto ficava tão alto que nuvens finas se formavam lá em cima, perto das luzes, por causa da diferença de temperatura. As paredes eram tão distantes umas das outras que, de um lado, não dava para ver o outro com clareza. E o chão... o chão estava cheio.
+
+Naves. Dezenas delas. Algumas pequenas, do tamanho de uma carruagem, com asas dobradas e canhões embaixo do nariz. Outras enormes, do tamanho de uma casa, de um castelo, pintadas de cinza e preto, com o símbolo da Baluarte nas laterais. Pelicans. Ospreys. Black Hawks. Coisas que nenhum dos três asuras sabia nomear. E, entre elas, enfileirados em plataformas de manutenção, os Titãs. Gigantes de metal de nove metros, ajoelhados, com escadas encostadas no peito e mecânicos subindo e descendo por elas.
+
+E soldados.
+
+Não estavam em formação. O Slayer não tinha mandado formar. Estavam trabalhando, do jeito que trabalhavam todo dia: carregando caixas, consertando motores, limpando armas, discutindo em volta de mesas holográficas. Mas, quando a dobra de espaço se abriu no meio do hangar, todos pararam ao mesmo tempo.
+
+Milhares de cabeças viraram.
+
+Ninguém falou. Ninguém se mexeu. Ninguém levantou arma nenhuma. Só olharam.
+
+E Kezess Indrath, que tinha passado a vida inteira sendo olhado, sentiu, pela primeira vez, como era ser olhado por gente que não tinha medo dele.
+
+Não era o olhar dos asuras nas varandas, curiosos e cautelosos. Não era o olhar dos servos do castelo, baixo, respeitoso. Era o olhar de quem tinha visto o soberano de Epheotus voar até a parede e cair de cara no chão. De quem sabia exatamente o que ele tinha feito com um dos seus. E de quem estava esperando, com toda a calma do mundo, para ver o que ele ia fazer agora.
+
+Myre segurou o braço do marido. De leve.
+
+**Myre (baixinho):**
+
+— Respira.
+
+**Kezess (baixinho):**
+
+— Eu estou respirando.
+
+**Myre:**
+
+— Não está. Você parou de respirar quando a dobra abriu.
+
+Kezess respirou.
+
+Windsom deu um passo à frente. Já conhecia o caminho.
+
+**Windsom:**
+
+— Por aqui, milorde. Milady. Eles vão nos esperar na ponte.
+
+Começaram a andar.
+
+E, enquanto andavam, os soldados abriam caminho. Não por respeito. Não por medo. Só abriam, do jeito que se abre caminho para alguém passar numa rua cheia. E, assim que os três passavam, voltavam ao que estavam fazendo. Como se dissessem, sem dizer nada: *a gente viu você. A gente sabe quem você é. E a gente tem mais o que fazer.*
+
+### Os que esperavam no caminho
+
+No meio do hangar, alguém estava esperando.
+
+Kratos.
+
+Estava parado ao lado de uma plataforma de carga, com os braços cruzados sobre o peito largo, a pele pálida coberta de cinzas e tatuagens vermelhas, a barba cinzenta, o machado preso às costas. Não estava ali por acaso. Ninguém fica parado exatamente no meio de um caminho por acaso.
+
+Windsom parou. Kezess parou. Myre parou.
+
+Kratos olhou para Kezess. Demorou. Olhou da cabeça aos pés. Parou no rosto, na marca roxa já amarelando nas bordas.
+
+**Kratos:**
+
+— Você não curou.
+
+Kezess sentiu Myre apertar o braço dele, discretamente.
+
+**Kezess:**
+
+— Não.
+
+**Kratos:**
+
+— Por quê?
+
+Era a mesma pergunta que Myre tinha feito na primeira noite. Kezess respondeu do mesmo jeito que tinha respondido a ela na torre.
+
+**Kezess:**
+
+— Porque eu quero lembrar.
+
+Kratos ficou em silêncio. Olhou para ele mais um tempo. Depois descruzou os braços.
+
+**Kratos:**
+
+— Eu também fui um deus que tirou coisas de quem não devia. Pai. Filho. Família. Eu tirei tudo de todos, por muito tempo, achando que era meu direito.
+
+Ele deu um passo para o lado. Saiu do caminho.
+
+**Kratos:**
+
+— Lembrar é o começo. Não é o fim. Não esqueça disso, rei dos dragões.
+
+E se afastou, sem esperar resposta.
+
+Kezess ficou olhando para as costas dele enquanto ele ia embora. Para o machado, para as cicatrizes, para as tatuagens vermelhas.
+
+**Kezess (baixinho):**
+
+— Quem é ele?
+
+**Windsom:**
+
+— Eles chamam de Kratos, milorde. Dizem que matou o próprio panteão inteiro. Os deuses de um mundo. Todos.
+
+**Kezess:**
+
+— Todos?
+
+**Windsom:**
+
+— Todos. E depois matou os de outro.
+
+Kezess não disse mais nada pelo resto do caminho até o elevador.
+
+### O dragão que não era de Epheotus
+
+Mas, antes do elevador, teve mais uma coisa.
+
+Do lado do hangar, numa área separada, com o chão de metal coberto de arranhões fundos e uma abertura enorme para o céu, um dragão estava deitado.
+
+Kezess parou na hora.
+
+Era grande. Escuro, de escamas cinza-chumbo com reflexos avermelhados, as asas dobradas junto ao corpo, a cabeça apoiada nas patas da frente como um cachorro enorme descansando. Tinha cicatrizes no focinho e no pescoço, e um dos chifres era menor que o outro, quebrado numa luta antiga. E os olhos estavam abertos. Amarelos. Fixos em Kezess.
+
+**Kezess:**
+
+— Isso é um dragão.
+
+**Windsom:**
+
+— É, milorde.
+
+**Kezess:**
+
+— Um dragão. Aqui. Numa nave. Com eles.
+
+**Windsom:**
+
+— O nome dele é Serrat. Ele é do Slayer.
+
+Kezess se virou para Windsom.
+
+**Kezess:**
+
+— Do Slayer? Como assim, do Slayer? Dragões não pertencem a ninguém.
+
+**Windsom:**
+
+— Eu disse o mesmo, milorde, quando vi pela primeira vez. O Slayer me disse que domou ele em outro mundo. Era o dragão mais selvagem de uma ordem de cavaleiros de lá, um que nenhum cavaleiro conseguia montar. Quando o Slayer apareceu, o dragão reconheceu nele alguém mais forte. E agora os dois se falam pela mente. Igual ao garoto e à Sylvie.
+
+Kezess olhou para o dragão de novo.
+
+Não era um dragão de Epheotus. Não era um asura, não era um Indrath, não tinha uma gota do sangue dele. Era um dragão de outro mundo, de outra história, que nunca tinha ouvido falar dos oito clãs. Para os asuras, uma criatura assim não passaria de um animal. Uma besta grande, forte, selvagem. O tipo de coisa que eles nem consideravam parente.
+
+E aquele animal estava olhando para Kezess Indrath, o soberano dos dragões, sem abaixar a cabeça.
+
+Kezess deu um passo na direção dele.
+
+Serrat levantou a cabeça das patas. Devagar. Mostrou os dentes. E soltou um rosnado baixo, grave, que fez o chão de metal vibrar embaixo dos pés de todo mundo em volta.
+
+Não era um ataque. Era um aviso.
+
+Kezess parou.
+
+E então os alto-falantes do hangar estalaram. A voz que saiu deles era a do Slayer, lá da ponte. Ele tinha sentido, pelo vínculo com o dragão, exatamente o que estava acontecendo.
+
+**Doom Slayer (pelos alto-falantes do hangar):**
+
+— Ele lembra o que você fez com a Sylvie. Eu também. Sobe logo.
+
+Kezess ficou parado por um segundo.
+
+Depois se virou e seguiu para o elevador sem dizer nada.
+
+Atrás dele, Serrat abaixou a cabeça de volta nas patas. E fechou os olhos.
+
+### A ponte
+
+O elevador subiu por tanto tempo que Myre começou a contar os andares e desistiu no trigésimo.
+
+Quando as portas se abriram, Windsom saiu primeiro, por hábito. Kezess e Myre vieram atrás.
+
+A ponte da Infinity Dreadnought estava cheia.
+
+O Slayer estava no centro, de pé, de costas para a janela principal, com Epheotus inteiro atrás dele, as montanhas flutuantes, o castelo, o céu azul. Os braços soltos ao lado do corpo. Imóvel. Exatamente como tinha ficado no meio do salão do trono, antes de contar os dez segundos.
+
+Do lado direito dele, Arthur. Com Sylvie no ombro.
+
+Do lado esquerdo, Gilgamesh, no trono dourado que ninguém sabia de onde vinha, com um copo na mão e uma expressão de quem estava esperando o começo de uma peça de teatro. Anos, de pé ao lado dele. Dante, ainda sentado no console errado. Vergil, encostado na parede, com a mão no Yamato. Sung Jin-Woo, perto da janela, de mãos nos bolsos, a sombra parada no chão.
+
+E, espalhados pelos cantos, outros. Price e a 141. Master Chief. Optimus Prime, que tinha descido do hangar em forma de caminhão e se transformado ali mesmo, e agora ocupava metade da parede do fundo, com os olhos azuis fixos nos recém-chegados. Ratchet, ao lado dele. Shockwave, que tinha subido do laboratório pessoalmente, coisa rara, e observava tudo com o único olho vermelho brilhando.
+
+Ninguém falou.
+
+Kezess andou até o meio da ponte. Parou a cinco passos do Slayer. A mesma distância que tinha ficado de Arthur no salão do trono, antes de estender as mãos.
+
+Ele sabia disso. Todo mundo ali sabia disso.
+
+Myre parou dois passos atrás dele. Windsom ficou do lado, um pouco afastado. Não ia apartar nada. Já tinha decidido isso fazia quatro dias.
+
+O Slayer olhou para Kezess.
+
+**Doom Slayer:**
+
+— Cinco dias antes do prazo.
+
+**Kezess:**
+
+— Eu não precisei deles.
+
+**Doom Slayer:**
+
+— Hm.
+
+Silêncio.
+
+**Doom Slayer:**
+
+— Fala.
+
+### Errei
+
+Kezess tinha passado quatro dias pensando no que ia dizer.
+
+Tinha escrito, riscado, reescrito, amassado. Tinha ensaiado na torre, no jardim, no corredor da porta partida. Tinha uma folha dobrada no bolso da túnica, com uma lista curta escrita com a própria letra.
+
+Não tirou a folha do bolso.
+
+**Kezess:**
+
+— Errei.
+
+A palavra caiu na ponte como uma pedra numa água parada. Dante, no console, parou de balançar o pé.
+
+**Kezess:**
+
+— O Windsom me entregou as suas três perguntas. Palavra por palavra. Eu li. Eu entendi. E eu ignorei. Porque achei que nada do que você dissesse ia ter consequência para mim. Porque em milênios nada nunca teve.
+
+Ele não desviou os olhos do capacete do Slayer.
+
+**Kezess:**
+
+— Eu entrei no meu salão, vi a minha neta no colo de um humano e decidi que ela era minha. Usei a minha pressão para forçar o pai dela a se ajoelhar. Tirei ela dos braços dele. Ela gritou, e eu ouvi, e continuei segurando. E quando você me mandou devolver, eu perguntei quem você achava que era.
+
+Uma pausa.
+
+**Kezess:**
+
+— Você me respondeu. Eu mereci a resposta.
+
+O Slayer não disse nada. Não se mexeu.
+
+**Kezess:**
+
+— A Sylvie fica com o pai dela. Não sob custódia. Não sob guarda. Com o pai dela. Do jeito que foi acordado na sua terceira pergunta. E eu vou garantir, pessoalmente, diante dos oito clãs, que nenhum asura, de nenhum clã, nunca, vai tentar tirar ela dele.
+
+Ele respirou.
+
+**Kezess:**
+
+— Inclusive eu.
+
+Silêncio.
+
+Gilgamesh tomou um gole do copo. Devagar. Sem tirar os olhos de Kezess.
+
+O Slayer continuou parado por mais alguns segundos. Depois inclinou a cabeça, só um pouco. Para o lado. Na direção de Arthur.
+
+**Doom Slayer:**
+
+— Não é comigo que você tem que terminar.
+
+Kezess entendeu.
+
+### O dragão de joelhos
+
+Ele se virou para Arthur.
+
+O garoto estava parado no mesmo lugar, com Sylvie no ombro. Não tinha mudado de expressão desde que Kezess saiu do elevador. Não tinha raiva no rosto dele. Não tinha medo. Tinha só uma atenção quieta, inteira, de alguém que já tinha vivido duas vidas e aprendido a esperar o fim de uma frase antes de decidir o que achava dela.
+
+Kezess deu dois passos na direção dele. Parou a três passos. Perto o bastante para falar baixo. Longe o bastante para não assustar a raposa.
+
+E então fez uma coisa que nenhum asura em Epheotus jamais acreditaria, mesmo se visse.
+
+Ajoelhou.
+
+Não foi um gesto ensaiado. Não foi uma reverência elegante de corte. Ele simplesmente dobrou os dois joelhos e os colocou no chão de metal da ponte, na frente do garoto humano, um de cada vez, como um homem velho se ajoelha. O chão estava frio. Ele sentiu o frio pela túnica.
+
+Na ponte inteira, ninguém respirou.
+
+Myre levou a mão à boca. Windsom ficou branco. Até Gilgamesh abaixou o copo.
+
+Kezess olhou para cima. Para Arthur. Agora era ele quem estava embaixo.
+
+**Kezess:**
+
+— Arthur Leywin.
+
+Era a primeira vez que dizia o nome dele.
+
+**Kezess:**
+
+— Eu fiz você se ajoelhar no meu salão. Na frente de todo mundo. Usei um poder que você não tinha como enfrentar, para tirar de você a coisa que você mais ama. Eu fiz isso porque achei que tinha o direito. Porque o sangue dela é o meu.
+
+Ele balançou a cabeça devagar.
+
+**Kezess:**
+
+— Mas sangue não faz um pai. O Windsom me disse isso. A minha esposa me disse isso. Aquele homem de armadura verde me disse isso com o punho. E eu levei quatro dias para entender o que ela mesma estava gritando dentro da minha cabeça enquanto eu segurava ela.
+
+Ele olhou para Sylvie.
+
+**Kezess:**
+
+— Você é o pai dela. E eu sinto muito. Eu sinto muito por ter te feito ajoelhar. Sinto muito por ter tirado ela de você. Sinto muito por ter achado que podia.
+
+Arthur não respondeu.
+
+Ficou olhando para o dragão mais antigo do mundo ajoelhado na frente dele. Pensou em muitas coisas. Pensou na sua outra vida, quando era rei, e em quantas vezes tinha visto gente se ajoelhar na frente dele pedindo perdão. Pensou em quantas dessas vezes tinha sido sincero. Poucas. Muito poucas.
+
+Pensou nos joelhos sangrando no mármore. Na voz de Sylvie gritando. No soco.
+
+E olhou no rosto de Kezess. Na marca roxa que ele não tinha curado.
+
+**Arthur (mentalmente):**
+
+*Sylvie. É com você também.*
+
+Sylvie ficou quieta por um momento.
+
+Depois desceu do ombro do pai.
+
+Pulou para o chão. Andou devagar, as patas fazendo um barulhinho leve no metal, até ficar na frente de Kezess. A um passo dele. Ela era tão pequena, na forma de raposa, que, mesmo com ele ajoelhado, precisava levantar a cabeça para olhar nos olhos dele.
+
+E olhou.
+
+Os olhos dela, amarelos na forma de raposa, encontraram os olhos lilás do avô.
+
+Ninguém na ponte se mexeu.
+
+E então Sylvie falou. Pela mente. Mas não só para o pai. Para todo mundo na ponte. Do jeito que tinha falado no salão do trono, quando gritou.
+
+**Sylvie (mentalmente, para todos):**
+
+*Você me machucou.*
+
+Kezess fechou os olhos por um segundo.
+
+**Kezess:**
+
+— Eu sei.
+
+**Sylvie (mentalmente, para todos):**
+
+*Não no corpo. Você não me machucou no corpo. Mas eu achei que nunca mais ia ver o meu pai. Por um segundo inteiro, eu achei isso. É o pior segundo que eu já tive.*
+
+**Kezess:**
+
+— Eu sei.
+
+**Sylvie (mentalmente, para todos):**
+
+*Você é meu avô. O Windsom me contou. Você é o pai da minha mãe. Eu nunca conheci a minha mãe. Ela me deixou num ovo numa caverna e morreu. E quando eu vi você no salão, eu senti uma coisa. Uma coisa no meu sangue. Como se você fosse parte da minha casa.*
+
+Ela deu um passo para trás.
+
+**Sylvie (mentalmente, para todos):**
+
+*E aí você me tirou do meu pai.*
+
+Kezess abaixou a cabeça. Ficou assim. De joelhos. De cabeça baixa. Diante de uma raposa do tamanho de um gato.
+
+E, pela primeira vez em milênios, os ombros do soberano de Epheotus tremeram.
+
+Sylvie olhou para ele por um longo tempo.
+
+Depois olhou para trás. Para o pai.
+
+**Sylvie (mentalmente, só para Arthur):**
+
+*Papai. Ele tá chorando?*
+
+**Arthur (mentalmente):**
+
+*Acho que sim.*
+
+**Sylvie (mentalmente):**
+
+*Dragões choram?*
+
+**Arthur (mentalmente):**
+
+*Parece que esse chora.*
+
+Sylvie voltou a olhar para Kezess.
+
+E então chegou mais perto. Um passo. Dois. Até encostar o focinho na mão dele, que estava apoiada no joelho.
+
+Kezess abriu os olhos. Olhou para baixo.
+
+**Sylvie (mentalmente, para todos):**
+
+*Eu ainda tô brava.*
+
+**Kezess (com a voz rouca):**
+
+— Eu sei.
+
+**Sylvie (mentalmente, para todos):**
+
+*Mas se você prometer que nunca mais vai fazer isso... eu deixo você me conhecer. Devagar. Com o meu pai perto.*
+
+Kezess olhou para Arthur por cima da cabeça da raposa.
+
+Arthur sustentou o olhar. E, depois de um tempo, fez que sim com a cabeça. Uma vez só.
+
+**Kezess:**
+
+— Eu prometo.
+
+### A resposta que ele imaginava
+
+Kezess se levantou devagar. Os joelhos estalaram no metal. Sylvie voltou para o ombro do pai com um pulo só.
+
+E Kezess se virou para o Slayer.
+
+O Slayer não tinha se mexido durante toda a cena. Continuava no mesmo lugar, de costas para a janela, com Epheotus inteiro atrás dele.
+
+**Kezess:**
+
+— Você disse que, se a resposta não fosse a que você imaginava, eu morria.
+
+**Doom Slayer:**
+
+— Disse.
+
+**Kezess:**
+
+— Foi a que você imaginava?
+
+O Slayer ficou em silêncio por um tempo. Um tempo longo. Longo o bastante para Windsom começar a suar.
+
+**Doom Slayer:**
+
+— Não.
+
+Kezess ficou parado.
+
+Windsom fechou os olhos. Myre deu um passo à frente sem perceber.
+
+**Doom Slayer:**
+
+— Eu imaginava que você ia subir aqui com um papel. Ler uma lista de condições. Falar em nome de clã, de linhagem, de tratado. Tentar negociar. Eu imaginava que ia ter que te socar de novo.
+
+Ele deu um passo na direção de Kezess.
+
+**Doom Slayer:**
+
+— Eu não imaginava que você ia se ajoelhar na frente do garoto.
+
+Outro passo. Agora estavam a um braço de distância. A mesma distância do soco.
+
+Kezess não recuou.
+
+**Doom Slayer:**
+
+— Foi melhor do que eu imaginava.
+
+E estendeu a mão.
+
+Kezess olhou para ela. Uma mão de metal verde, cheia de arranhões, de marcas de batalhas em mundos que ele nem sabia que existiam. A mesma mão que tinha acertado o rosto dele.
+
+Ele apertou.
+
+Na ponte inteira, alguém soltou o ar. Foi Dante. E, logo depois, Dante falou, porque Dante sempre falava.
+
+**Dante:**
+
+— Ah, finalmente. Eu achei que vocês iam ficar se olhando até o prazo acabar.
+
+**Vergil:**
+
+— Cala a boca, Dante.
+
+**Dante:**
+
+— Não, sério, foi lindo. Eu quase chorei. O dragão chorou, a raposa perdoou, o Slayer apertou a mão. Só faltou música.
+
+**Deadpool (pelo comunicador, que aparentemente não estava tão desligado assim):**
+
+— EU POSSO COLOCAR MÚSICA!
+
+**Doom Slayer:**
+
+— Não pode.
+
+**Deadpool:**
+
+— ...Tá.
+
+E alguma coisa na ponte se soltou. Não muito. Mas o bastante. Price acendeu um charuto. Soap soltou uma risada curta. Optimus Prime, lá no fundo, abaixou os ombros de metal alguns centímetros, como quem relaxa depois de um longo tempo parado. Gilgamesh voltou a beber.
+
+**Gilgamesh:**
+
+— Um rei falso que se ajoelha diante de quem ofendeu. Hm. Talvez ele ainda vire um rei de verdade um dia. Daqui a alguns milênios.
+
+**Anos Voldigoad:**
+
+— Isso foi um elogio?
+
+**Gilgamesh:**
+
+— Foi o máximo que ele vai ter de mim.
+
+### Myre
+
+Foi aí que Myre deu um passo à frente.
+
+Até aquele momento, ela tinha ficado quieta, dois passos atrás do marido. Mas agora andou até ficar ao lado dele, e o Slayer virou a cabeça para ela pela primeira vez.
+
+**Myre:**
+
+— Eu sou Myre. Esposa dele. Avó dela.
+
+**Doom Slayer:**
+
+— Eu sei. O Shockwave identificou você antes de você sair da dobra.
+
+**Shockwave (do fundo da ponte):**
+
+— Oitenta e nove por cento de probabilidade. Agora cem.
+
+Myre olhou para Shockwave. Para o olho vermelho único. Para o corpo de metal roxo e cinza. Não demonstrou surpresa. Já tinha visto coisas estranhas demais naquele dia para se surpreender com uma máquina que fazia contas.
+
+Ela voltou a olhar para o Slayer.
+
+**Myre:**
+
+— Eu não vim aqui para pedir desculpas. Não fui eu que errei. Eu vim porque o meu marido me pediu. E porque eu queria olhar para o homem que fez ele entender, em um soco, o que eu tento fazer ele entender há milênios.
+
+**Doom Slayer:**
+
+— E?
+
+**Myre:**
+
+— E eu queria agradecer.
+
+Silêncio.
+
+Dante abriu a boca. Vergil chutou o console onde ele estava sentado. Dante fechou a boca.
+
+**Myre:**
+
+— Mas também vim oferecer uma coisa.
+
+Ela se virou para Arthur.
+
+**Myre:**
+
+— Você tem um núcleo branco. O Windsom me contou. É raro. Muito raro. Em Dicathen, quase ninguém sabe o que fazer com um. Em Epheotus, poucos sabem. Eu sou uma dessas poucas. E, se você quiser, e se ele deixar...
+
+Ela olhou para o Slayer.
+
+**Myre:**
+
+— Eu posso te ensinar. Não as coisas que se aprendem em academias de mortais. As coisas que os asuras aprendem. Mana. Éter. As camadas do mundo. O que um núcleo como o seu pode fazer quando alguém mostra o caminho.
+
+Arthur ficou parado.
+
+Ele sabia o que aquilo significava. Sabia melhor do que qualquer um naquela ponte, talvez com exceção do Slayer. Na outra vida, como rei, ele tinha passado décadas tentando entender o que vinha depois do limite. E agora uma asura, uma dragoa de milênios, estava oferecendo mostrar o caminho.
+
+Ele olhou para o Slayer.
+
+O Slayer olhou para ele. Depois para Myre. Depois para Kezess.
+
+**Doom Slayer:**
+
+— A gente conversa sobre isso.
+
+Ele se virou para a janela principal. Para Epheotus lá fora.
+
+**Doom Slayer:**
+
+— Mais tarde. No jantar. Com todo mundo.
+
+**Kezess:**
+
+— No jantar?
+
+**Doom Slayer:**
+
+— Você veio pedir desculpas. Pediu. Ela aceitou. Ele aceitou. Eu aceitei. Isso tá resolvido.
+
+Ele se virou de novo para Kezess.
+
+**Doom Slayer:**
+
+— Mas o Windsom me disse que você queria conhecer a nave.
+
+Kezess olhou para Windsom. Windsom deu de ombros, discretamente, como quem diz *eu falei que ele lia tudo*.
+
+**Kezess:**
+
+— Eu... sim. Eu queria.
+
+**Doom Slayer:**
+
+— Então vai conhecer.
+
+Ele levantou a mão. Não para Kezess. Para o teto.
+
+**Doom Slayer:**
+
+— Jarvis.
+
+**Jarvis:**
+
+— Pois não.
+
+**Doom Slayer:**
+
+— Abre tudo.
+
+**Jarvis:**
+
+— Tudo, senhor?
+
+**Doom Slayer:**
+
+— Quase tudo.
+
+Uma pausa.
+
+**Doom Slayer:**
+
+— O que eu não quero que ele veja, ele não vai saber que existe.
+
+**Jarvis:**
+
+— Entendido. Rota de visita completa preparada. Tempo estimado de percurso: um dia inteiro, se ninguém parar para comer.
+
+**Dante:**
+
+— Alguém sempre para pra comer.
+
+**Jarvis:**
+
+— Por isso eu disse "se ninguém".
+
+O Slayer olhou para Kezess uma última vez.
+
+**Doom Slayer:**
+
+— Bem-vindo à Infinity Dreadnought.
+
+E, pela segunda vez naquela semana, Kezess Indrath sentiu que o chão embaixo dele era muito maior do que ele.
+
+<!-- fim do capítulo 39 -->
+## Capítulo 40 — A casa de metal
+
+### O guia
+
+O Slayer não foi junto.
+
+**Doom Slayer:**
+
+— Tenho o que fazer.
+
+E foi embora da ponte, de volta para o mapa de Epheotus, como se tivesse acabado de mandar alguém buscar café. Kezess ficou olhando para as costas dele, sem saber se aquilo era desprezo ou confiança. Windsom, ao lado, se inclinou um pouco.
+
+**Windsom (baixinho):**
+
+— É confiança, milorde. Se ele não confiasse, ia junto.
+
+Quem foi junto foram outros.
+
+Arthur, porque o Slayer olhou para ele antes de sair e fez um aceno curto com a cabeça, e Arthur entendeu que aquilo era uma ordem disfarçada de sugestão. Sylvie, porque onde Arthur ia, Sylvie ia. Optimus Prime, que se ofereceu com a voz grave e calma de sempre:
+
+**Optimus Prime:**
+
+— Eu acompanho. Conheço cada corredor desta nave. E acho que nossos convidados vão ter perguntas que só quem vive aqui sabe responder.
+
+E Dante, que ninguém convidou.
+
+**Dante:**
+
+— Eu vou também.
+
+**Arthur:**
+
+— Por quê?
+
+**Dante:**
+
+— Porque eu já sei que essa visita vai passar pelo refeitório em algum momento. E eu quero estar lá quando passar.
+
+**Vergil:**
+
+— Ele vai comer, Arthur. Só isso. Não procure um motivo mais profundo.
+
+**Dante:**
+
+— Comer é um motivo profundo.
+
+E Jarvis. Que não precisava ir a lugar nenhum, porque estava em todos os lugares.
+
+**Jarvis:**
+
+— Bom dia, Lorde Kezess. Lady Myre. Ancião Windsom. Eu sou Jarvis, a inteligência que administra os sistemas da Infinity Dreadnought. Vou acompanhar a visita pelos alto-falantes e pelas telas. Se tiverem alguma pergunta, é só falar em voz alta. Eu escuto tudo.
+
+Kezess olhou para o teto, procurando de onde vinha a voz.
+
+**Kezess:**
+
+— Tudo?
+
+**Jarvis:**
+
+— Tudo, milorde. Inclusive o senhor Dante reclamando de fome daqui a aproximadamente doze minutos.
+
+**Dante:**
+
+— Onze.
+
+**Jarvis:**
+
+— Onze. Corrigido.
+
+### A garagem
+
+A primeira parada foi a garagem.
+
+Optimus explicou no caminho que a Infinity tinha vários hangares, e que cada um tinha uma função. O principal, onde eles tinham chegado, era para naves de transporte, Titãs e drop pods. Havia hangares para caças, para tanques, para veículos de cerco. E havia aquele.
+
+Quando as portas se abriram, Kezess parou.
+
+Era um salão comprido, de chão de metal polido, iluminado por fileiras de luzes brancas no teto. E estava cheio de carros.
+
+Não carruagens. Carros. Centenas deles, alinhados em fileiras perfeitas, como cavalos num estábulo infinito. Uns baixos e largos, de cores berrantes, laranja, amarelo, verde-limão, com rodas enormes e a frente pontuda. Outros altos e pesados, pretos, com placas de metal parafusadas nas laterais. Motos de todos os tamanhos. Caminhonetes. Uma coisa que parecia um carro mas tinha hélices. Outra que parecia uma moto mas tinha asas.
+
+**Myre:**
+
+— O que são essas coisas?
+
+**Optimus Prime:**
+
+— Veículos terrestres. A maior parte veio de um mundo chamado Los Santos. A Baluarte passou um tempo lá. E, digamos, alguns membros da equipe se apegaram ao arsenal local.
+
+**Dante:**
+
+— "Alguns membros". Ele tá falando do Deadpool.
+
+Como se tivesse sido chamado, uma das portas de um carro esportivo vermelho, baixo, brilhante, se abriu no fundo da garagem, e Deadpool pulou para fora, de máscara, de braços abertos.
+
+**Deadpool:**
+
+— VISITA! FINALMENTE! Ninguém nunca visita a minha garagem!
+
+**Optimus Prime:**
+
+— Não é a sua garagem, Wade.
+
+**Deadpool:**
+
+— É emocionalmente minha.
+
+Ele correu até o grupo, parou na frente de Kezess e ficou olhando para o rosto dele por um segundo. Para a marca roxa.
+
+**Deadpool:**
+
+— Uau. Ainda tá roxo. Fazia tempo que eu não via um soco do grandão tão bem preservado. Posso tirar foto?
+
+**Arthur:**
+
+— Wade.
+
+**Deadpool:**
+
+— Tá, tá. Sem foto. O Slayer mandou não fazer piada. Eu tô me controlando. Isso foi um elogio, tá? Eu não tô zoando. É sério. Respeito. Levou na cara e veio pedir desculpa. Isso é mais do que muita gente faz.
+
+Kezess olhou para ele sem saber o que responder. Windsom, ao lado, fez um gesto discreto de *deixa pra lá, milorde, é sempre assim*.
+
+**Deadpool:**
+
+— Querem dar uma volta?
+
+**Kezess:**
+
+— Uma volta?
+
+**Deadpool:**
+
+— Num desses aqui. A garagem tem uma pista de teste lá no fundo. Três quilômetros. Com curva e tudo.
+
+Kezess olhou para o carro vermelho. Baixo, quase encostando no chão, com o motor que, mesmo desligado, parecia estar rosnando.
+
+Ele já tinha voado mais rápido que o som. Já tinha atravessado tempestades no céu de Epheotus em forma de dragão. Nada que andasse no chão poderia assustá-lo.
+
+**Kezess:**
+
+— Por que não.
+
+Três minutos depois, o carro vermelho fez a primeira curva da pista de teste a uma velocidade que fez Myre levar as duas mãos ao rosto. Lá dentro, no banco do passageiro, o soberano de Epheotus segurava a alça do teto com uma mão e o banco com a outra, e Deadpool gritava de felicidade no volante.
+
+**Deadpool (lá de longe):**
+
+— SEGURA, VOVÔ DRAGÃO!
+
+Quando o carro voltou e parou na frente do grupo com um cantar de pneus, Kezess saiu dele devagar. Arrumou a túnica. Ajeitou o cabelo, que estava completamente desgrenhado.
+
+E disse, com toda a dignidade que conseguiu reunir:
+
+**Kezess:**
+
+— Interessante.
+
+Dante estava chorando de rir, encostado numa caminhonete. Até Optimus soltou um som baixo que parecia uma risada. E Sylvie, no ombro de Arthur, mandou uma frase só para o pai.
+
+**Sylvie (mentalmente):**
+
+*Papai. O meu avô ficou com medo de um carro.*
+
+**Arthur (mentalmente):**
+
+*Não fala isso pra ele.*
+
+**Sylvie (mentalmente):**
+
+*Eu vou lembrar disso pra sempre.*
+
+### BT
+
+A parada seguinte foi a área dos Titãs.
+
+Ficava num canto do hangar principal, separada do resto por uma linha amarela pintada no chão. Os Titãs estavam ajoelhados em plataformas, lado a lado, cada um com nove metros de metal, armas presas nas costas, o olho único no centro do peito brilhando em azul. Mecânicos subiam e desciam por escadas encostadas neles. Pilotos conversavam sentados nos pés deles.
+
+E, no meio deles, BT-7274 estava de pé. Jack Cooper estava sentado no ombro dele, comendo uma maçã.
+
+**Jack Cooper:**
+
+— Optimus. Arthur. Ah. E vocês devem ser os dragões.
+
+**BT-7274:**
+
+— Piloto. O senhor está sentado em cima da minha unidade de sensores.
+
+**Jack Cooper:**
+
+— Desculpa, BT.
+
+Ele se mexeu dois centímetros para o lado e continuou comendo.
+
+Kezess olhou para o Titã de cima a baixo. Não era tão grande quanto Optimus, mas tinha alguma coisa diferente. Uma calma. Um jeito de estar parado que lembrava um soldado, e não uma máquina.
+
+**Kezess:**
+
+— Ele pensa? Como o outro, o Shockwave?
+
+**BT-7274:**
+
+— Eu penso, sim. Mas não como o Shockwave. O Shockwave pensa em tudo. Eu penso no meu piloto.
+
+**Kezess:**
+
+— No seu piloto.
+
+**BT-7274:**
+
+— Eu tenho três protocolos principais. O primeiro: conectar-me ao piloto. O segundo: cumprir a missão. O terceiro: proteger o piloto.
+
+Ele virou a cabeça para Jack Cooper, que continuava comendo a maçã.
+
+**BT-7274:**
+
+— O terceiro protocolo é o mais importante.
+
+Kezess ficou em silêncio.
+
+**Myre:**
+
+— Por que o terceiro é o mais importante, se a missão vem antes?
+
+**BT-7274:**
+
+— Porque, sem o piloto, a missão não tem sentido. Uma vez, há muito tempo, eu me sacrifiquei para que ele vivesse. Ele me trouxe de volta. Não sei como. Ele nunca explicou direito. Mas trouxe.
+
+**Jack Cooper:**
+
+— Eu explico sempre, BT. Você é que não acredita.
+
+**BT-7274:**
+
+— Sua explicação envolve "muita teimosia" e "uns amigos esquisitos". Não é uma explicação técnica.
+
+**Jack Cooper:**
+
+— Mas é verdade.
+
+O Titã voltou a olhar para Kezess. E, depois, para Sylvie, no ombro de Arthur.
+
+**BT-7274:**
+
+— Eu acredito que a ligação entre o piloto e o Titã seja semelhante à ligação entre o Arthur e a Sylvie. Ou entre o Slayer e o Serrat. Não é posse. É vínculo. O piloto não é meu dono. Eu não sou dono do piloto. Nós somos... um.
+
+Ele fez uma pausa.
+
+**BT-7274:**
+
+— Se alguém tentasse tirar o meu piloto de mim, eu reagiria. Com todas as armas disponíveis.
+
+Kezess entendeu a mensagem. Era difícil não entender. O Titã tinha falado com a mesma voz plana com que falaria do tempo.
+
+**Kezess:**
+
+— Eu entendi.
+
+**BT-7274:**
+
+— Ótimo. Eu fico satisfeito em ter sido claro.
+
+**Jack Cooper (mastigando):**
+
+— Ele faz isso. Ele é muito educado pra ameaçar.
+
+### O chefe dos Autobots
+
+Optimus levou o grupo pelos corredores até uma área maior. Um salão de teto altíssimo, onde os Autobots ficavam quando não estavam em missão. Não era um quartel. Era mais parecido com uma praça, com bancos de metal do tamanho de casas, telas enormes nas paredes, uma estação de reabastecimento de energon brilhando em azul num canto.
+
+Bumblebee estava lá, em modo robô, conversando com Ironhide por uma série de bipes e trechos de rádio. Quando viu o grupo, acenou animado e soltou um trecho de música antiga pelo alto-falante do peito.
+
+**Bumblebee (pelo rádio):**
+
+— *"Welcome... to the jungle!"*
+
+**Optimus Prime:**
+
+— Bumblebee.
+
+**Bumblebee (pelo rádio):**
+
+— *"...Sorry, sorry, sorry!"*
+
+Kezess olhou para as telas na parede. Mostravam imagens de um planeta. Um planeta inteiro de metal, com cidades que eram torres, torres que eram montanhas, tudo prateado, tudo brilhando. E depois mostravam o mesmo planeta em ruínas. Rachado. Queimado. Escuro.
+
+**Kezess:**
+
+— Que lugar é esse?
+
+Optimus parou ao lado dele. Ficou olhando para as telas também.
+
+**Optimus Prime:**
+
+— Cybertron. A minha casa.
+
+**Kezess:**
+
+— O que aconteceu?
+
+**Optimus Prime:**
+
+— Uma guerra. Entre os da minha espécie. Durante milhões de anos. Um lado queria que todos fossem livres. O outro achava que os mais fortes tinham o direito de governar os mais fracos.
+
+Ele se virou e olhou para Kezess. Os olhos azuis, grandes, calmos.
+
+**Optimus Prime:**
+
+— O líder do outro lado se chamava Megatron. No começo, ele não era mau. Ele era um gladiador. Lutava em arenas para divertir os que estavam no topo. Ele viu a injustiça e quis mudar as coisas. Mas, em algum momento, decidiu que a única forma de acabar com quem governava pela força era governar pela força no lugar deles.
+
+Kezess não disse nada.
+
+**Optimus Prime:**
+
+— Eu aprendi com essa guerra uma coisa que tento lembrar todos os dias, Lorde Kezess. A liberdade é um direito de todos os seres sencientes. Não importa o tamanho. Não importa a força. Não importa a idade. Um ser que pensa e sente tem o direito de decidir a própria vida.
+
+Ele fez uma pausa.
+
+**Optimus Prime:**
+
+— Inclusive uma raposa do tamanho de um gato.
+
+Sylvie levantou as orelhas no ombro de Arthur.
+
+Kezess ficou olhando para a tela, para o planeta destruído, por muito tempo.
+
+**Kezess:**
+
+— Os seus mais fortes destruíram o próprio mundo.
+
+**Optimus Prime:**
+
+— Os dois lados destruíram. Mas foi o lado que achava que tinha direito a tudo que começou.
+
+Silêncio.
+
+**Kezess:**
+
+— Os meus também já começaram uma guerra assim. Contra os Vritra. Eles achavam que tinham direito a tudo. Eu também achava que tinha direito a tudo. A diferença é que eu ganhei.
+
+**Optimus Prime:**
+
+— E o que o senhor fez depois de ganhar?
+
+Kezess abriu a boca para responder. E percebeu que não tinha uma resposta boa.
+
+Optimus colocou a mão enorme, de metal, no ombro dele. Com cuidado. Uma mão que poderia esmagar um prédio, encostada no ombro do soberano dos dragões com a delicadeza de quem toca uma flor.
+
+**Optimus Prime:**
+
+— Ainda há tempo para decidir.
+
+### O nome na parede
+
+O corredor seguinte era mais estreito. Mais quieto.
+
+As paredes eram de metal escuro, sem telas, sem luzes coloridas, só uma faixa fina de luz branca no chão iluminando o caminho. Os passos do grupo ecoavam diferente ali. Até Dante parou de falar.
+
+No fim do corredor havia uma porta simples. Sem enfeite. Optimus parou na frente dela e, pela primeira vez durante a visita, hesitou.
+
+**Optimus Prime:**
+
+— Este lugar não estava na rota do Jarvis.
+
+**Jarvis:**
+
+— Não estava. O senhor Optimus pediu para incluir ontem à noite.
+
+**Arthur:**
+
+— Optimus...
+
+**Optimus Prime:**
+
+— Eu acho que ele deve ver, Arthur.
+
+A porta se abriu.
+
+Era uma sala pequena, comparada com o resto da nave. Redonda, de teto baixo, com luzes fracas e quentes. No centro, um pedestal de pedra escura. E, nas paredes, em toda a volta, do chão até o teto, havia nomes.
+
+Milhares de nomes.
+
+Gravados no metal, um embaixo do outro, em dezenas de alfabetos diferentes. Alguns tinham símbolos do lado. Uma estrela. Uma caveira. Uma águia de duas cabeças. Um símbolo dos Autobots. Um capacete. E alguns tinham só o nome, sem mais nada.
+
+**Optimus Prime:**
+
+— Este é o memorial da Baluarte. Todos os que caíram estão aqui. De todos os mundos. De todas as guerras.
+
+Kezess entrou devagar.
+
+Andou junto à parede, olhando os nomes. Não conseguia ler a maioria. Eram de línguas que ele não conhecia, de mundos que ele não conhecia, de guerras que ele não conhecia. Mas entendia o que eram.
+
+E então, num ponto da parede, mais perto da porta, viu três nomes que conseguia ler. Escritos recentemente. O metal em volta deles ainda estava mais brilhante que o resto.
+
+*Sargento Varro.*
+
+*Irmão Lucan.*
+
+*Irmão Decimus.*
+
+E, embaixo, numa letra menor:
+
+*Cripta da Viúva, Dicathen. Foram buscar a nossa Lança. Trouxeram ela de volta.*
+
+Kezess parou na frente deles.
+
+**Kezess:**
+
+— Esse é o sargento do relatório. O que morreu de braços abertos.
+
+**Arthur:**
+
+— É.
+
+Arthur se aproximou. Ficou ao lado dele. Olhando para os mesmos três nomes.
+
+**Arthur:**
+
+— Eu estava lá quando acharam ele. Ele tinha mais de vinte espinhos no corpo. Estava de pé. Morreu de pé, na frente de três pessoas que ele nem conhecia direito. Uma delas era uma Lança. As outras duas eram aventureiros comuns. Ninguém importante.
+
+Ele fez uma pausa.
+
+**Arthur:**
+
+— Pra ele, todo mundo era importante.
+
+Kezess ficou em silêncio por muito tempo.
+
+Depois levantou a mão e encostou a ponta dos dedos no nome de Varro. O metal estava frio. Igual ao chão da ponte, quando ele se ajoelhou.
+
+**Kezess:**
+
+— Em Epheotus, não existe isso.
+
+**Myre:**
+
+— Kezess.
+
+**Kezess:**
+
+— Não existe, Myre. A gente não grava nomes. A gente não lembra dos que caem. Os asuras que morrem na guerra viram história, viram canção, viram tapeçaria na parede de algum castelo. Mas o nome deles, o nome de verdade, ninguém guarda. E os mortais... os mortais que morreram nas nossas guerras, a gente nunca nem soube o nome.
+
+Ele tirou a mão da parede.
+
+**Kezess:**
+
+— Quantos mortais de Dicathen morreram por causa de decisões que eu tomei lá de cima, sem nem descer para ver?
+
+Ninguém respondeu. Não tinha resposta.
+
+Atrás deles, Dante, que tinha ficado na porta, falou baixo. Sem piada nenhuma.
+
+**Dante:**
+
+— A gente também tem gente nossa nessa parede, sabe? Eu e o Vergil. Gente que a gente perdeu. Gente que a gente matou sem querer. Gente que a gente devia ter salvo e não salvou.
+
+Ele olhou para o chão.
+
+**Dante:**
+
+— A parede não serve pra fazer a gente se sentir culpado. Serve pra gente lembrar por que a gente continua.
+
+Kezess olhou para ele. E, pela primeira vez, viu Dante sem sorriso.
+
+Ficaram ali mais um tempo. Depois saíram, em silêncio. E Kezess foi o último a sair, e, antes de a porta fechar, olhou para trás, para os três nomes brilhando no metal.
+
+### O laboratório
+
+O laboratório de Shockwave era o lugar mais frio da nave.
+
+Não de temperatura. De sensação. Tudo era limpo, organizado, iluminado por uma luz azulada que não deixava sombra em lugar nenhum. Tanques de vidro cheios de líquidos coloridos. Braços mecânicos pendurados do teto. Telas holográficas mostrando cadeias de dados que se moviam rápido demais para olhos comuns acompanharem. E, no centro, numa mesa de metal, uma projeção tridimensional de um corpo humano. As costas do corpo estavam marcadas com linhas finas, brilhantes, que se cruzavam formando um desenho.
+
+Shockwave estava de pé ao lado da mesa. Já tinha descido da ponte antes deles.
+
+**Shockwave:**
+
+— Lorde Kezess. Bem-vindo. Eu queria muito que o senhor visse isto.
+
+Ele apontou para a projeção.
+
+**Shockwave:**
+
+— Marcois Greystone. Terceiro ano da Academia Xyrus. Morto há algumas semanas. A causa foi esta marca nas costas dele. Ela converte a força vital em mana. Aumenta o poder temporariamente. E depois consome o portador até não sobrar nada.
+
+Kezess se aproximou da mesa.
+
+E parou.
+
+Ficou olhando para as linhas nas costas do garoto. Para o desenho. Para o jeito como as linhas se cruzavam e se dobravam umas sobre as outras.
+
+O rosto dele mudou.
+
+**Myre:**
+
+— Kezess?
+
+**Kezess:**
+
+— Eu conheço isso.
+
+Shockwave virou o olho vermelho para ele. Pela primeira vez, havia algo parecido com interesse de verdade naquele olho.
+
+**Shockwave:**
+
+— Explique.
+
+**Kezess:**
+
+— Essas runas. Não é magia de Dicathen. Nem de Alacrya, não exatamente. É uma adaptação. Uma imitação grosseira das runas que os Vritra usavam em Epheotus, há milênios, antes de serem expulsos. Runas de sangue. Eles usavam para marcar servos. Para dar poder a quem não tinha. E para controlar.
+
+Ele chegou mais perto da projeção.
+
+**Kezess:**
+
+— Isso aqui... isso é trabalho do Agrona. Ou de alguém que aprendeu com ele. Ele sempre gostou de experimentar com mortais. Sempre achou que podia transformar os inferiores em armas. Foi um dos motivos da guerra.
+
+Shockwave ficou em silêncio por um segundo inteiro, o que, para ele, era muito tempo.
+
+**Shockwave:**
+
+— O senhor tem informações sobre a estrutura completa dessas runas? A origem? O método de aplicação? A forma de neutralizar?
+
+**Kezess:**
+
+— Tenho. Algumas. Os registros da guerra ficam no castelo. Alguns só eu posso ler.
+
+**Shockwave:**
+
+— Eu passei semanas tentando entender isso. Testei em clones cultivados do tecido do garoto. Testei todas as maldições conhecidas em todos os bancos de dados da Baluarte. Cheguei perto. Mas faltava uma peça.
+
+Ele inclinou a cabeça.
+
+**Shockwave:**
+
+— O senhor é a peça.
+
+Kezess olhou para ele. Depois para Arthur. Depois para a projeção do garoto morto.
+
+**Kezess:**
+
+— Quantos?
+
+**Shockwave:**
+
+— Quantos o quê?
+
+**Kezess:**
+
+— Quantos garotos como esse.
+
+**Arthur:**
+
+— Na academia, naquela noite, metade da escola foi drogada. Vários tinham marcas parecidas. Alguns morreram. Outros a gente conseguiu salvar. Mas um dos alunos, Lucas Wykes, irmão de uma das Lanças, tinha a marca mais forte. Ele aguentou mais do que os outros. E usou para tentar matar todo mundo.
+
+Kezess fechou os olhos.
+
+**Kezess:**
+
+— O Agrona mandou crianças marcadas para dentro de uma escola.
+
+**Shockwave:**
+
+— Correto.
+
+**Kezess:**
+
+— E eu estava lá em cima. Olhando.
+
+Ninguém disse nada.
+
+Quando Kezess abriu os olhos de novo, tinha alguma coisa diferente neles. Não era culpa. Era uma coisa mais dura. Mais antiga.
+
+**Kezess:**
+
+— Shockwave. Hoje à noite, no jantar, eu vou contar tudo o que sei sobre o Agrona. Tudo. E amanhã eu mando trazer os registros da guerra do castelo. Os que só eu posso ler, eu leio em voz alta para você.
+
+**Shockwave:**
+
+— Aceitável.
+
+Ele fez uma pausa.
+
+**Shockwave:**
+
+— Na verdade, mais do que aceitável. Ótimo.
+
+**Dante (baixinho, para Arthur):**
+
+— O Shockwave disse "ótimo". Isso é tipo ele dar um abraço.
+
+### O médico
+
+Ratchet estava esperando na porta da ala médica. De braços cruzados. Com uma expressão de quem tinha sido interrompido no meio de alguma coisa importante.
+
+**Ratchet:**
+
+— Então você é o famoso dragão que levou o soco.
+
+**Kezess:**
+
+— Sou.
+
+Ratchet se aproximou e, sem pedir licença, se inclinou até o rosto dele. Um scanner saiu do braço dele, passou uma luz verde pela marca roxa de cima a baixo.
+
+**Ratchet:**
+
+— Contusão profunda. Microfraturas na maçã do rosto, já se recuperando. Inchaço reduzido. Você podia ter curado isso em dois segundos. Por que não curou?
+
+**Kezess:**
+
+— Todos me perguntam isso.
+
+**Ratchet:**
+
+— E todos recebem a mesma resposta?
+
+**Kezess:**
+
+— Porque eu quero lembrar.
+
+Ratchet guardou o scanner. Olhou para ele por um tempo.
+
+**Ratchet:**
+
+— Hm. Teimoso. Gostei.
+
+Ele se virou para entrar de volta na ala médica.
+
+**Ratchet:**
+
+— Se mudar de ideia, eu tenho um gel que tira isso em uma hora. O mesmo que eu passei nos joelhos do garoto.
+
+Kezess olhou para Arthur. Para os joelhos dele.
+
+Arthur deu de ombros.
+
+**Arthur:**
+
+— Funciona bem.
+
+### O nível Baluarte
+
+A última parada da tarde foi o nível Baluarte. O andar dos treinos.
+
+Myre pediu para ir. Disse que queria ver o garoto lutar antes de decidir se ia mesmo treinar ele. Arthur concordou. E Jin Mori, que estava na área de combate quando o grupo chegou, girando o bastão com uma mão enquanto comia um sanduíche com a outra, concordou mais ainda.
+
+**Jin Mori:**
+
+— Luta? Agora? Com plateia de dragão? Claro!
+
+Os dois se enfrentaram no centro da área de combate. Uma arena circular, com piso que absorvia impacto, cercada de arquibancadas onde vários soldados da Baluarte pararam de treinar para assistir.
+
+Sylvie desceu do ombro do pai e foi sentar no colo de Myre, na primeira fila. Myre ficou tão surpresa que não se mexeu por um tempo. Depois, muito devagar, passou a mão pelas costas da neta. Sylvie deixou.
+
+**Sylvie (mentalmente, só para Arthur):**
+
+*Ela é diferente dele.*
+
+**Arthur (mentalmente):**
+
+*Diferente como?*
+
+**Sylvie (mentalmente):**
+
+*Ela tem a mão quente.*
+
+A luta durou quase dez minutos.
+
+Jin Mori não pegou leve. Arthur não pediu que pegasse. O bastão cresceu, encolheu, girou. Arthur desviou, contra-atacou, usou mana nos pés para mudar de direção no meio do ar, transformou o chão em madeira e cresceu um galho embaixo de Jin Mori para desequilibrá-lo. Jin Mori pulou o galho, riu, acertou Arthur nas costelas com a ponta do bastão. Arthur caiu, rolou, levantou, voltou.
+
+No fim, Jin Mori ganhou. Como quase sempre ganhava. Mas Arthur tinha acertado ele duas vezes, coisa que poucos na nave conseguiam.
+
+Myre ficou em silêncio durante a luta inteira. Não tirou os olhos de Arthur nem uma vez. Quando acabou, ela falou baixo, para o marido.
+
+**Myre:**
+
+— Ele tem um núcleo branco e luta como se tivesse um núcleo amarelo.
+
+**Kezess:**
+
+— É ruim?
+
+**Myre:**
+
+— É desperdício. Ele está usando talvez um quinto do que pode. E está usando muito bem esse um quinto, o que me diz que é um garoto que já lutou muito. Mais do que a idade dele explica.
+
+Ela olhou para Arthur, que estava sentado no chão da arena, ofegante, rindo de alguma coisa que Jin Mori tinha dito.
+
+**Myre:**
+
+— Eu vou treinar ele. Se ele quiser.
+
+Antes que Kezess pudesse responder, a sombra no chão da arquibancada se mexeu.
+
+Se esticou. Se juntou. E, de dentro dela, alguma coisa subiu.
+
+Era uma criatura enorme, de carapaça preta e brilhante, com garras longas, asas dobradas nas costas e uma cabeça de inseto com olhos vermelhos. Subiu da sombra devagar, até ficar em pé. E então, para espanto dos três asuras, fez uma reverência profunda.
+
+Não para Kezess.
+
+Para Sylvie.
+
+**Sung Jin-Woo (de algum lugar atrás deles, das sombras da arquibancada):**
+
+— Esse é o Beru. Ele gosta da Sylvie. Desde a festa. As minhas sombras fizeram uma coreografia no meio da pista, e ela assistiu tudo pendurada no lustre, torcendo por ele.
+
+**Kezess:**
+
+— As suas sombras... dançaram?
+
+**Sung Jin-Woo:**
+
+— Dançaram. Ele foi o último a sair da pista. Fez uma pirueta sozinho só pra ela ver.
+
+Beru se endireitou. Olhou para Kezess. E, sem aviso, deu uma pequena pirueta no lugar. Uma só. Elegante. Absurda. E voltou a ficar parado, com as garras cruzadas na frente do corpo, como um mordomo esperando ordens.
+
+Kezess ficou olhando para ele.
+
+Sylvie, no colo de Myre, mandou uma frase para todo mundo.
+
+**Sylvie (mentalmente, para todos):**
+
+*Oi, Beru.*
+
+Beru soltou um som baixo, um chiado quase doce, e afundou de volta na sombra, devagar, até sumir.
+
+Kezess ficou parado mais um tempo, olhando para o chão onde a criatura tinha desaparecido.
+
+**Kezess:**
+
+— Windsom.
+
+**Windsom:**
+
+— Sim, milorde.
+
+**Kezess:**
+
+— Você escreveu nos relatórios que eles tinham um exército de sombras.
+
+**Windsom:**
+
+— Escrevi.
+
+**Kezess:**
+
+— Você não escreveu que as sombras dançavam.
+
+**Windsom:**
+
+— Eu achei que o senhor não ia acreditar.
+
+### A porta que não estava na rota
+
+No caminho de volta para o refeitório, aconteceu uma coisa pequena.
+
+O grupo passava por um corredor largo, de teto alto, num dos andares do meio da nave. Jarvis narrava pelo alto-falante as funções das salas por onde passavam: armazém de munição, central de comunicações, depósito de peças dos Autobots.
+
+E então passaram por uma porta.
+
+Era diferente das outras. Maior. Mais grossa. De um metal escuro que não refletia a luz, igual à arma que tinha quebrado o céu. Não tinha placa, não tinha número, não tinha nada. E Jarvis, que tinha nomeado cada porta do caminho até ali, não disse nada sobre ela.
+
+Kezess parou.
+
+Não porque viu alguma coisa. Porque sentiu.
+
+Atrás daquela porta, muito longe, muito fundo, havia alguma coisa. Uma presença. Não viva, exatamente. Mas antiga. Mais antiga que Epheotus. Mais antiga que os clãs. Mais antiga, talvez, que ele próprio. Uma coisa que puxava a mana em volta dela como um poço puxa a água, e que tinha uma assinatura que ele nunca tinha sentido antes em toda a sua existência.
+
+**Kezess:**
+
+— O que tem aí dentro?
+
+**Jarvis:**
+
+— Essa área não faz parte da rota de visita, milorde.
+
+**Kezess:**
+
+— Eu perguntei o que tem aí dentro.
+
+**Jarvis:**
+
+— E eu respondi que não faz parte da rota.
+
+Kezess se virou para Arthur. Arthur sustentou o olhar dele sem dizer nada. Sylvie, de volta ao ombro do pai, também ficou quieta.
+
+Ele se virou para Optimus. Optimus olhou para ele com os olhos azuis calmos e não disse nada.
+
+Ele se virou para Dante. Dante deu de ombros.
+
+**Dante:**
+
+— Não olha pra mim. Eu nem sei a senha.
+
+E, por fim, se virou para Windsom.
+
+Windsom estava parado um pouco atrás do grupo. Pálido. Com as mãos cruzadas na frente do corpo, apertadas. Olhando para o chão.
+
+E Kezess entendeu.
+
+Lembrou do salão do trono. Da pergunta que tinha feito. *Quantos anos ele tem?* E da resposta. *Eu prometi que não ia contar.*
+
+Era isso. O que estava atrás daquela porta era o motivo. O segredo que Windsom tinha prometido guardar.
+
+Kezess ficou olhando para a porta por mais alguns segundos.
+
+Ele poderia insistir. Poderia usar a percepção dele, de dragão, para tentar enxergar através do metal. Poderia pressionar Windsom até ele contar. Quatro dias antes, teria feito as três coisas ao mesmo tempo, sem pensar duas vezes. Teria achado que tinha direito.
+
+Lembrou do Slayer, na ponte. *O que eu não quero que ele veja, ele não vai saber que existe.*
+
+Mas o Slayer tinha deixado ele passar na frente da porta. Tinha deixado ele sentir. Não tinha escondido que existia. Só tinha escolhido não mostrar.
+
+E Kezess percebeu que aquilo também era um teste.
+
+Ele se virou de costas para a porta.
+
+**Kezess:**
+
+— Tudo bem. Não faz parte da rota.
+
+E voltou a andar.
+
+Windsom levantou os olhos do chão, surpreso. Arthur olhou para Optimus. Optimus fez um aceno muito leve com a cabeça.
+
+E Jarvis, que escutava tudo, não disse nada. Mas, lá na ponte, numa tela pequena do console principal, uma linha de texto apareceu na frente do Slayer.
+
+*Ele perguntou duas vezes. Depois desistiu sozinho.*
+
+O Slayer leu. Ficou olhando para a frase por um momento.
+
+**Doom Slayer:**
+
+— Hm.
+
+E voltou para o mapa.
+
+### Hora do jantar
+
+A visita terminou no fim da tarde.
+
+Quando o grupo chegou ao último corredor, o que levava ao salão principal do nível Baluarte, o sol de Epheotus já estava se pondo do lado de fora das janelas, pintando as montanhas flutuantes de laranja e rosa. O cheiro de comida vinha do fim do corredor. Forte. Gostoso. Um cheiro de casa.
+
+**Dante:**
+
+— Lasanha.
+
+**Arthur:**
+
+— Hoje não é terça.
+
+**Dante:**
+
+— A MIKE fez lasanha especial. Pelos convidados. Eu sei porque eu perguntei. Três vezes.
+
+Kezess parou na frente da porta do salão. Do outro lado dela, dava para ouvir vozes. Muitas. Centenas. Rindo, discutindo, batendo pratos, arrastando cadeiras.
+
+Ele olhou para Myre. Ela olhou para ele.
+
+**Myre:**
+
+— Nervoso?
+
+**Kezess:**
+
+— Eu passei o dia num carro que quase me matou, conversei com um gigante de metal que me ameaçou com educação, ouvi uma máquina me explicar que a liberdade é um direito de todos, li o nome de um homem que morreu por gente que não era dele, vi uma sombra dançar e virei as costas para um segredo.
+
+Ele respirou fundo.
+
+**Kezess:**
+
+— Um jantar não vai me assustar.
+
+A porta se abriu.
+
+E o barulho de centenas de vozes parou de uma vez.
+
+<!-- fim do capítulo 40 -->
+## Capítulo 41 — A mesa dos que não se ajoelham
+
+### O salão
+
+O salão principal do nível Baluarte estava cheio.
+
+Mais cheio do que na noite da festa. Mais cheio do que em qualquer noite desde que a nave tinha chegado a Dicathen. As mesas compridas tinham sido juntadas umas nas outras até formar fileiras que iam de uma parede até a outra, e mesmo assim tinha gente sentada nas escadas, nos parapeitos, em caixas de munição viradas de cabeça para baixo.
+
+Estavam todos ali. ALFA, BRAVO, CHARLIE e DELTA, nas mesas perto do bar. ECHO, FOXTROT, GOLF e HOTEL, no meio. INDIA, JULIETT, KILO e LIMA, perto das janelas. MIKE, que tinha cozinhado tudo, ocupava a mesa mais perto da cozinha, para poder levantar e reabastecer as travessas sem perder a conversa. NOVEMBER, OSCAR, PAPA, QUEBEC, ROMEO e SIERRA se espalhavam pelo resto. Os Autobots, em modo robô, estavam no fundo, sentados no chão, porque nenhuma cadeira aguentaria. BT-7274 estava encostado na parede com Jack Cooper no ombro, de novo, como se aquele fosse o lugar natural dele no mundo. Os Space Marines da OSCAR estavam todos juntos, numa mesa reforçada com placas de metal, e tinham deixado três lugares vazios na ponta, com três canecas cheias na frente deles, que ninguém tocava.
+
+E todo mundo estava olhando para a porta.
+
+Kezess ficou parado ali por um segundo. Atrás dele, Myre. Windsom. Arthur, com Sylvie no ombro. Optimus, que precisou se abaixar para passar pela porta. Dante, que passou por baixo do braço de Optimus e foi direto para a mesa da lasanha sem esperar ninguém.
+
+O silêncio durou três segundos.
+
+Depois alguém, lá do fundo, da mesa da ECHO, gritou:
+
+**Soldado da ECHO:**
+
+— ELE VEIO MESMO!
+
+E o salão explodiu.
+
+Não em aplauso. Não em vaia. Em barulho. O barulho de centenas de pessoas que tinham passado quatro dias apostando se o dragão ia aparecer ou não, e agora estavam acertando as contas. Dinheiro mudando de mão. Gente batendo na mesa. Gente rindo. Gente reclamando.
+
+**Soldado da GOLF:**
+
+— Eu falei que ele vinha antes do prazo! Paga!
+
+**Soldado da HOTEL:**
+
+— Você falou sétimo dia! Hoje é o quinto!
+
+**Soldado da GOLF:**
+
+— Eu falei "antes do prazo"! O sétimo era só um palpite!
+
+Kezess olhou para Windsom.
+
+**Kezess:**
+
+— Eles estavam apostando... em mim?
+
+**Windsom:**
+
+— Em tudo, milorde. Eu fiquei sabendo ontem que tinha uma aposta sobre se o senhor ia chorar.
+
+**Kezess:**
+
+— E quem ganhou?
+
+Windsom olhou para a mesa da 141. Soap estava recolhendo uma pilha de notas de várias moedas diferentes, com um sorriso enorme. Ghost, ao lado dele, estava contando as dele em silêncio.
+
+**Windsom:**
+
+— Acho que foram eles, milorde.
+
+### A cadeira
+
+Price se levantou da mesa da 141 e veio até a porta.
+
+Não falou nada de imediato. Tirou o charuto da boca. Olhou para Kezess de cima a baixo. Depois apontou com o charuto para uma mesa no meio do salão, onde havia três cadeiras vazias.
+
+**Price:**
+
+— Ali. Do lado da ALFA. Eles não mordem. Quase nunca.
+
+**Kezess:**
+
+— Não tem uma mesa... separada?
+
+**Price:**
+
+— Pra quê?
+
+Kezess abriu a boca. Fechou.
+
+Em Epheotus, nos banquetes do castelo, havia sempre uma mesa separada. Mais alta. Num estrado. Onde ele se sentava, com Myre e os conselheiros mais antigos, olhando para baixo, para os outros. Ele nunca tinha sentado numa mesa no mesmo nível que alguém que não fosse da família ou do conselho. Nunca. Em milênios.
+
+**Price:**
+
+— Aqui ninguém senta em mesa separada. Nem o Slayer.
+
+Ele apontou com o charuto para o fundo do salão. E lá estava o Slayer. Sentado numa mesa comum, perto da cozinha, junto da MIKE, com um prato de lasanha na frente dele. De costas para a porta. O capacete estava em cima da mesa, ao lado do prato.
+
+Kezess parou.
+
+Não conseguia ver o rosto dele. Só a nuca, o cabelo curto e escuro, e cicatrizes antigas descendo pelo pescoço até sumir dentro da armadura. Mas era a primeira vez que via o Slayer sem o capacete. E, por algum motivo, aquilo era mais estranho do que tudo que tinha visto no dia inteiro. Aquele homem que tinha atravessado o salão do trono mais rápido do que o olho de um dragão conseguia seguir estava ali, de costas, comendo lasanha, como qualquer soldado depois de um dia de trabalho.
+
+**Price:**
+
+— Ele só tira o capacete aqui. Na mesa. Com a família. E senta sempre de costas pra porta, que é o jeito dele de dizer que confia em quem está sentado aqui dentro.
+
+Ele colocou o charuto de volta na boca.
+
+**Price:**
+
+— Senta, dragão. A lasanha esfria.
+
+### A mesa da ALFA
+
+Kezess sentou.
+
+Myre sentou do lado dele. Windsom do outro. Arthur foi para a mesa da 141, com Sylvie, mas escolheu o lugar da ponta, de onde dava para ver o avô.
+
+Os soldados da ALFA olharam para os três asuras por alguns segundos, em silêncio. Eram vinte, talvez mais. Homens e mulheres de vários tamanhos, várias raças, alguns humanos, alguns claramente não. Uma mulher de cabelo raspado com uma tatuagem de serpente no pescoço. Um homem enorme, de pele cinzenta, que parecia esculpido em rocha. Um garoto magro, que não parecia ter mais de dezoito anos, com óculos e uma cicatriz atravessando a sobrancelha.
+
+Foi o garoto que falou primeiro.
+
+**Soldado da ALFA (o garoto de óculos):**
+
+— É verdade que você vira dragão?
+
+**Kezess:**
+
+— É.
+
+**Soldado da ALFA:**
+
+— Grande?
+
+Kezess pensou um pouco.
+
+**Kezess:**
+
+— Maior que esse salão.
+
+A mesa inteira se inclinou para a frente ao mesmo tempo.
+
+**Mulher da tatuagem:**
+
+— Maior que o Serrat?
+
+**Kezess:**
+
+— Muito maior.
+
+**Homem de pele cinzenta:**
+
+— Cospe fogo?
+
+**Kezess:**
+
+— Não exatamente. Os Indrath manipulam o éter. O tempo, o espaço, a própria estrutura das coisas. O fogo é para dragões mais... simples.
+
+**Soldado da ALFA:**
+
+— Então você manipula o tempo?
+
+**Kezess:**
+
+— Um pouco.
+
+**Soldado da ALFA:**
+
+— Então por que você não voltou no tempo e desviou do soco?
+
+A mesa ficou em silêncio.
+
+Myre cobriu a boca com a mão. Windsom fechou os olhos.
+
+Kezess olhou para o garoto. Para os óculos, para a cicatriz, para a cara de pura curiosidade, sem nenhuma maldade.
+
+**Kezess:**
+
+— Porque eu não vi ele vindo.
+
+O garoto ficou parado por um segundo. Depois assentiu, muito sério.
+
+**Soldado da ALFA:**
+
+— Faz sentido. Ninguém vê. Eu já vi ele treinar e também não vejo.
+
+E a mesa voltou a fazer barulho, como se aquilo tivesse sido a resposta mais normal do mundo.
+
+MIKE apareceu com uma travessa enorme de lasanha e colocou na frente de Kezess. Cortou um pedaço gigante, colocou no prato dele, colocou outro no prato de Myre, outro no de Windsom, sem perguntar se eles queriam.
+
+**Soldado da MIKE:**
+
+— Come. Tá quente.
+
+Kezess olhou para a lasanha. Camadas de massa, molho vermelho, queijo derretido escorrendo pelos lados. Ele nunca tinha visto aquilo. Em Epheotus, a comida era leve, elegante, servida em porções pequenas em pratos de cristal.
+
+Ele pegou o garfo. Comeu um pedaço.
+
+Parou.
+
+Comeu outro.
+
+**Myre:**
+
+— E então?
+
+**Kezess:**
+
+— ...Eu entendo por que o homem de vermelho fala disso o tempo inteiro.
+
+**Dante (de três mesas de distância, com a boca cheia):**
+
+— EU OUVI ISSO!
+
+### Os que contam histórias
+
+O jantar foi longo.
+
+E, como em todo jantar da Baluarte, foi cheio de histórias.
+
+A ECHO e a FOXTROT contaram, de novo, a história do piloto que tentou fazer um pouso triunfal e desceu em cima do galinheiro errado. A GOLF contou a vez em que um soldado novato se perdeu dentro da própria nave por dois dias, porque entrou num elevador que só tinha um botão e o botão era para cima. A NOVEMBER contou a história de uma missão num mundo de gelo, onde metade da equipe ficou congelada num bloco por uma semana e foi descongelada com secadores de cabelo.
+
+Kezess ouvia.
+
+Não entendia metade das palavras. Não conhecia nenhum dos mundos. Mas ouvia. E, em algum momento, percebeu que estava sorrindo.
+
+E então Thomas Andre, enorme, sentado sozinho numa ponta de mesa que ocupava inteira, levantou a caneca e gritou para o salão.
+
+**Thomas Andre:**
+
+— E O DRAGÃO? O DRAGÃO NÃO TEM HISTÓRIA PRA CONTAR?
+
+O salão ficou quieto. Todo mundo olhou para Kezess.
+
+Kezess pensou em recusar. Pensou em todas as razões pelas quais o soberano de Epheotus não contava histórias para soldados num refeitório.
+
+E então lembrou do carro. Da garagem. Do Titã. Da parede de nomes. Do garoto de óculos perguntando por que ele não tinha voltado no tempo.
+
+Ele se levantou.
+
+**Kezess:**
+
+— Uma vez, há muito tempo, antes de Epheotus ser Epheotus, quando eu era só um dragão jovem e burro...
+
+**Deadpool (de algum lugar):**
+
+— "Era"?
+
+**Doom Slayer (do fundo, sem levantar a cabeça do prato):**
+
+— Wade.
+
+**Deadpool:**
+
+— Desculpa! Desculpa. Continua, vovô dragão.
+
+Kezess olhou para o fundo do salão. O Slayer continuava comendo. Mas Kezess teve a impressão, por um segundo, de que o canto da boca dele tinha se mexido.
+
+**Kezess:**
+
+— ...Quando eu era só um dragão jovem, eu quis impressionar uma dragoa. Ela era a mais bonita de todas. A mais inteligente. A mais forte. E eu resolvi mostrar que era digno dela voando até o topo da montanha mais alta do mundo, onde nenhum dragão tinha chegado.
+
+Myre baixou a cabeça. Estava ficando vermelha.
+
+**Kezess:**
+
+— Eu voei por três dias. Sem parar. Cheguei no topo. Estava exausto, mas cheguei. E fiquei lá em cima, de asas abertas, esperando que ela me visse.
+
+**Soldado da ALFA (o garoto de óculos):**
+
+— E ela viu?
+
+**Kezess:**
+
+— Ela estava sentada lá em cima. No topo. Tinha chegado dois dias antes de mim. Estava me esperando, com uma cara de tédio que eu nunca mais esqueci.
+
+Ele apontou para Myre.
+
+**Kezess:**
+
+— E eu me casei com ela.
+
+O salão explodiu de novo. Dessa vez em gargalhada. Soldados batendo na mesa. Bumblebee tocando uma marcha nupcial pelo rádio. Thomas Andre rindo tão alto que a caneca dele derramou. Myre escondendo o rosto nas mãos e rindo junto.
+
+Na mesa da 141, Sylvie olhou para o pai.
+
+**Sylvie (mentalmente):**
+
+*Papai. A minha avó ganhou do meu avô numa corrida.*
+
+**Arthur (mentalmente):**
+
+*Acho que ela ganha dele em tudo.*
+
+**Sylvie (mentalmente):**
+
+*Eu gosto dela.*
+
+### Agrona
+
+Foi depois da sobremesa que a conversa mudou.
+
+O Slayer se levantou da mesa perto da cozinha. Colocou o capacete de volta antes de se virar. Andou pelo salão até a mesa da ALFA, puxou uma cadeira da mesa do lado e sentou de frente para Kezess. O salão inteiro, sem que ninguém mandasse, foi baixando o volume. Não totalmente. Mas o bastante.
+
+**Doom Slayer:**
+
+— O Shockwave disse que você conhece as marcas.
+
+**Kezess:**
+
+— Conheço.
+
+**Doom Slayer:**
+
+— Fala.
+
+Kezess colocou o garfo no prato. Olhou para o visor do capacete, a um braço de distância.
+
+**Kezess:**
+
+— O nome dele é Agrona Vritra. Ele era o líder do clã Vritra. Os basiliscos. Um dos oito grandes clãs de Epheotus. Por milênios, foi um dos meus conselheiros. Um dos mais inteligentes que eu já conheci. E um dos mais curiosos.
+
+Ele fez uma pausa.
+
+**Kezess:**
+
+— A curiosidade dele não tinha limite. Ele estudava tudo. A mana. O éter. Os corpos. Os mortais. Principalmente os mortais. Ele achava que os mortais eram... material. Matéria-prima. Que dava para misturar o sangue dos asuras com o deles e criar alguma coisa nova. Mais forte.
+
+**Doom Slayer:**
+
+— E criou.
+
+**Kezess:**
+
+— Criou. Alacrya é isso. Um continente inteiro de mortais misturados com o sangue dos Vritra, marcados com runas desde crianças, separados em castas pelo poder que conseguem aguentar. Os mais fortes viram os Foices dele. Os Retentores. Os outros viram soldados. E os que não aguentam...
+
+Ele olhou para Arthur, na mesa da 141.
+
+**Kezess:**
+
+— Os que não aguentam viram o garoto daquela projeção no laboratório.
+
+O salão estava em silêncio agora. Completamente.
+
+**Kezess:**
+
+— Quando eu descobri o que ele estava fazendo, houve uma guerra. Eu ganhei. Expulsei o clã Vritra de Epheotus. Eles foram para Alacrya, para o outro lado do oceano, e eu deixei que ficassem lá. Achei que era o bastante.
+
+**Doom Slayer:**
+
+— Não era.
+
+**Kezess:**
+
+— Não era.
+
+Ele respirou fundo.
+
+**Kezess:**
+
+— Existe um tratado. Entre os asuras e os Vritra. Nenhum asura de Epheotus pode interferir diretamente na guerra dos mortais. Se eu mandar um exército de dragões para Dicathen, o Agrona responde com os basiliscos dele. E aí não é mais uma guerra de mortais. É uma guerra entre deuses, no chão de um continente cheio de gente que não tem como se defender. Os dois continentes queimam. Foi por isso que eu fiquei lá em cima. Olhando.
+
+Ele olhou para as próprias mãos.
+
+**Kezess:**
+
+— Eu me convenci de que ficar olhando era o melhor que eu podia fazer. Hoje eu li o nome de um sargento numa parede e não tenho mais certeza disso.
+
+O Slayer ficou em silêncio por um tempo.
+
+**Doom Slayer:**
+
+— Esse tratado.
+
+**Kezess:**
+
+— Sim.
+
+**Doom Slayer:**
+
+— É entre os asuras e os Vritra.
+
+**Kezess:**
+
+— Sim.
+
+**Doom Slayer:**
+
+— Eu não sou asura.
+
+Kezess olhou para ele.
+
+**Doom Slayer:**
+
+— Ninguém nesse salão é asura. Tirando vocês três. Ninguém aqui assinou nada.
+
+Silêncio.
+
+Kezess entendeu. E, pela primeira vez naquela noite, o rosto dele ficou realmente sério.
+
+**Kezess:**
+
+— O Agrona não sabe o que vocês são.
+
+**Doom Slayer:**
+
+— Ainda não.
+
+**Kezess:**
+
+— Quando descobrir, ele vai vir atrás de vocês. Com tudo. E ele vai vir atrás do garoto e da Sylvie primeiro. Não por vingança. Por curiosidade. Um garoto humano com núcleo branco que não deveria existir. Uma Indrath criada por um humano, fora de Epheotus, longe de mim. São exatamente o tipo de coisa que ele passaria séculos querendo abrir para ver como funciona por dentro.
+
+Na mesa da 141, Arthur ficou imóvel. Sylvie se encolheu um pouco no ombro dele.
+
+O Slayer não se mexeu.
+
+**Doom Slayer:**
+
+— Que venha.
+
+Ele disse isso do mesmo jeito que dizia tudo. Plano. Sem raiva. Sem pressa.
+
+**Doom Slayer:**
+
+— Se ele tocar em um dos meus, ele vai descobrir o que você descobriu.
+
+Kezess olhou para ele por um longo tempo.
+
+E então, devagar, tocou a marca no próprio rosto.
+
+**Kezess:**
+
+— Que pena que eu não vou estar lá para ver.
+
+**Doom Slayer:**
+
+— Quem disse que não vai?
+
+### O acordo
+
+O acordo foi feito ali. Na mesa da ALFA. Com lasanha fria nos pratos e trezentos soldados ouvindo.
+
+Não teve papel. Não teve tratado. Não teve selo de clã. Kezess tirou a folha dobrada do bolso da túnica, aquela que tinha escrito no jardim, e leu em voz alta. Uma linha de cada vez. E o Slayer respondeu cada linha com uma palavra.
+
+**Kezess:**
+
+— A Sylvie fica com o pai dela. Nenhum asura, de nenhum clã, toca nela. Eu anuncio isso diante dos oito clãs, assim que voltar.
+
+**Doom Slayer:**
+
+— Certo.
+
+**Kezess:**
+
+— Os registros da guerra contra os Vritra vão para o laboratório do Shockwave. Tudo que eu sei sobre as runas, sobre as marcas, sobre o Agrona, sobre Alacrya. O que só eu posso ler, eu leio em voz alta.
+
+**Shockwave (de algum lugar do salão, que ninguém tinha visto chegar):**
+
+— Certo.
+
+**Doom Slayer:**
+
+— Ele já respondeu.
+
+**Kezess:**
+
+— A Myre treina o Arthur. Em Epheotus. Onde a mana é mais densa e o núcleo dele pode crescer mais rápido. Quando ele quiser, pelo tempo que ele quiser.
+
+O Slayer não respondeu de imediato. Virou a cabeça para a mesa da 141.
+
+**Doom Slayer:**
+
+— Arthur.
+
+Arthur se levantou.
+
+Tinha pensado nisso a tarde inteira. Desde a arena. Desde que viu Myre olhando para ele com aquela atenção de quem enxerga mais fundo do que a pele. Na outra vida, tinha passado décadas procurando alguém que pudesse mostrar o que existia depois do limite. Nunca tinha encontrado.
+
+E agora o limite estava sentado na mesa da ALFA, comendo lasanha.
+
+**Arthur:**
+
+— Eu quero.
+
+Uma pausa.
+
+**Arthur:**
+
+— Mas não agora. Tem uma guerra em Dicathen. Tem a minha família no refúgio da Rinia. Tem a Tessia, a Kathyln, a academia, o Curtis treinando com a ALFA. Eu não vou sumir para Epheotus enquanto as pessoas que eu amo estão lá embaixo.
+
+Ele olhou para Myre.
+
+**Arthur:**
+
+— Quando der, eu vou. Com a Sylvie. E com alguém da Baluarte junto.
+
+Myre sorriu. Um sorriso de verdade, pequeno, quente.
+
+**Myre:**
+
+— É a resposta que eu queria ouvir. Quem foge da própria família para ficar forte não merece ficar forte.
+
+**Doom Slayer:**
+
+— Certo.
+
+**Kezess:**
+
+— E a última.
+
+Ele olhou para a folha. Depois para Sylvie. Hesitou.
+
+**Kezess:**
+
+— Eu queria ensinar a Sylvie. As coisas que só um Indrath pode ensinar. O éter. A forma verdadeira dela. Como ela pode ser mais do que uma raposa e mais do que uma dragoa. Com o pai dela do lado. Sempre.
+
+Ele fez uma pausa.
+
+**Kezess:**
+
+— Se ela quiser.
+
+Todo mundo olhou para Sylvie.
+
+Sylvie olhou para o pai. O pai olhou para ela. E não disse nada, nem pela mente. Deixou a decisão com ela.
+
+Sylvie ficou quieta por um tempo. Depois desceu do ombro de Arthur, atravessou o salão, entre as pernas das cadeiras e dos soldados, até a mesa da ALFA. Subiu numa cadeira vazia do lado de Kezess. E dali para a mesa, sentando bem na frente dele, entre o prato de lasanha e a folha dobrada.
+
+**Sylvie (mentalmente, para todos):**
+
+*Eu quero.*
+
+Kezess soltou o ar devagar.
+
+**Sylvie (mentalmente, para todos):**
+
+*Mas eu ainda tô brava.*
+
+**Kezess:**
+
+— Eu sei.
+
+**Sylvie (mentalmente, para todos):**
+
+*E você vai ter que me levar pra andar naquele carro do Deadpool. Comigo no colo. Pra eu ver a sua cara de medo de perto.*
+
+O salão inteiro caiu na gargalhada.
+
+Kezess fechou os olhos. Respirou fundo. E, quando abriu, estava sorrindo.
+
+**Kezess:**
+
+— Combinado.
+
+**Deadpool (lá do fundo):**
+
+— EU DIRIJO!
+
+**Doom Slayer:**
+
+— Certo.
+
+E então, depois de cada linha da lista ter recebido a sua palavra, o Slayer se levantou da cadeira.
+
+**Doom Slayer:**
+
+— Mais uma coisa.
+
+Kezess olhou para ele.
+
+**Doom Slayer:**
+
+— Epheotus fica aberto pra gente. Sem precisar quebrar o céu toda vez. O Windsom faz a ponte.
+
+Windsom, que estava bebendo água, engasgou.
+
+**Windsom:**
+
+— Eu?
+
+**Doom Slayer:**
+
+— Você.
+
+**Windsom:**
+
+— Por que eu?
+
+**Doom Slayer:**
+
+— Porque você entregou as três perguntas. Palavra por palavra. E não apartou.
+
+Windsom olhou para Kezess. Kezess olhou de volta para ele e, para espanto de Windsom, fez que sim com a cabeça.
+
+**Kezess:**
+
+— Ele tem razão. Você é o único asura em quem os dois lados confiam.
+
+Windsom ficou parado com o copo de água na mão por vários segundos. Depois colocou o copo na mesa, devagar.
+
+**Windsom:**
+
+— Eu vou precisar de uma cadeira melhor naquela ponte.
+
+**Dante (de longe):**
+
+— Eu te dou a minha!
+
+**Vergil:**
+
+— Aquela cadeira não é sua, Dante.
+
+**Dante:**
+
+— Exatamente. Então eu posso dar.
+
+### A janela
+
+Já era quase meia-noite quando Kezess foi até a janela.
+
+O salão ainda estava cheio. Ninguém tinha ido dormir. Thomas Andre tinha desafiado Kratos para uma queda de braço e Kratos tinha recusado com um único olhar, e agora Thomas Andre estava desafiando Optimus. Bumblebee tocava música. A MIKE servia a terceira rodada de sobremesa. Deadpool estava tentando ensinar o garoto de óculos da ALFA a fazer malabarismo com facas, e o garoto estava, inexplicavelmente, aprendendo.
+
+Kezess ficou na janela. Olhando para fora.
+
+Lá embaixo, Epheotus brilhava. As cidades de cristal estavam acesas nas encostas das montanhas, pontinhos de luz dourada no escuro. Os rios que subiam as encostas refletiam as estrelas. E, no centro de tudo, a montanha do castelo. A torre mais alta. O terraço sem parapeito onde ele tinha sentado com Myre quatro noites antes.
+
+Windsom chegou ao lado dele. Ficou olhando também.
+
+**Windsom:**
+
+— Daqui parece pequeno, não parece, milorde?
+
+**Kezess:**
+
+— Parece.
+
+Silêncio.
+
+**Kezess:**
+
+— Durante milênios, eu olhei para baixo daquela torre e achei que estava vendo o mundo inteiro. Hoje eu olhei para cima e vi uma casa de metal cheia de gente que eu nunca imaginei que existisse. Gente que perdeu mundos inteiros. Que morre por quem nem conhece. Que aposta se um dragão vai chorar e depois dá lasanha para ele.
+
+Ele balançou a cabeça devagar.
+
+**Kezess:**
+
+— Eu estava olhando para o lado errado esse tempo todo, Windsom.
+
+Windsom não respondeu. Não precisava.
+
+Kezess levantou a mão até o rosto. Até a marca. Que agora estava amarela, quase toda, com só um pouco de roxo ainda no centro, perto da maçã do rosto.
+
+Ficou com os dedos ali por um tempo.
+
+E então, pela primeira vez em cinco dias, deixou o éter correr.
+
+Foi rápido. Uma luz fraca, lilás, que passou pela pele do rosto e sumiu. E, quando sumiu, a marca tinha ido junto. O rosto estava limpo de novo. Jovem. Perfeito. Igual ao de antes.
+
+Windsom olhou para ele, surpreso.
+
+**Windsom:**
+
+— O senhor curou.
+
+**Kezess:**
+
+— Curei.
+
+**Windsom:**
+
+— O senhor disse que queria lembrar.
+
+Kezess olhou para trás. Para o salão. Para os soldados rindo. Para as três canecas cheias na ponta da mesa da OSCAR, que ninguém tinha tocado a noite inteira. Para Sylvie, dormindo enrolada no colo de Myre. Para Arthur, sentado ao lado delas, de olhos meio fechados, com a cabeça encostada na parede.
+
+**Kezess:**
+
+— Eu não preciso mais da marca para lembrar, Windsom.
+
+Ele voltou a olhar para a janela.
+
+**Kezess:**
+
+— Eu tenho uma parede de nomes.
+
+### Do outro lado do oceano
+
+Muito longe dali, do outro lado de um oceano, do outro lado do céu, num castelo de pedra negra no alto de uma montanha de Alacrya, alguém estava lendo um relatório.
+
+Era uma sala grande, escura, iluminada só por chamas roxas que queimavam em braseiros de ferro. As paredes eram cobertas de estantes, e as estantes eram cobertas de livros, frascos, instrumentos, coisas em potes de vidro que se mexiam sozinhas. No centro da sala, numa cadeira alta de encosto entalhado, estava sentado um homem.
+
+Tinha chifres. Longos, escuros, curvados para trás, cobertos de anéis e correntes de ouro que tilintavam quando ele mexia a cabeça. O cabelo era preto e liso. O rosto era bonito, de um jeito afiado, como uma lâmina. E os olhos eram vermelhos.
+
+Agrona Vritra leu o relatório até o fim.
+
+Depois leu de novo.
+
+Na frente dele, de joelhos, uma das Foices esperava. Não levantou a cabeça. Não ousava.
+
+**Agrona:**
+
+— Repita a parte do soco.
+
+**Foice:**
+
+— Nossos observadores na fronteira de Epheotus relataram, senhor, que um homem de armadura verde entrou no castelo Indrath há cinco dias. E que... derrubou Kezess Indrath. Com um golpe. Dentro do salão do trono.
+
+**Agrona:**
+
+— Um golpe.
+
+**Foice:**
+
+— Um, senhor.
+
+Agrona ficou em silêncio.
+
+E então riu.
+
+Foi uma risada longa, alta, satisfeita, que ecoou pelas estantes e fez os frascos tremerem. Ele jogou a cabeça para trás, e as correntes de ouro dos chifres tilintaram como sinos.
+
+**Agrona:**
+
+— Kezess. O grande, o poderoso, o eterno Kezess Indrath. De cara no chão. Na frente dos próprios conselheiros.
+
+Ele enxugou o canto do olho.
+
+**Agrona:**
+
+— Eu daria um continente inteiro para ter visto isso.
+
+A Foice continuou de joelhos, sem se mexer.
+
+Agrona continuou rindo por mais alguns segundos.
+
+E então parou.
+
+Não aos poucos. De uma vez. Como uma chama apagada. O rosto dele ficou imóvel. Os olhos vermelhos voltaram para o relatório. Para uma linha específica, perto do fim, que ele tinha lido duas vezes sem prestar atenção.
+
+*O homem de armadura verde pertence à mesma organização que interveio em Xyrus, Elenoir e Darv. A organização chamada Baluarte. A mesma que eliminou Draneeve.*
+
+Ele ficou olhando para aquela linha por muito tempo.
+
+**Agrona:**
+
+— Quem.
+
+**Foice:**
+
+— Senhor?
+
+Agrona levantou os olhos do papel. Não havia mais nenhum traço de riso no rosto dele.
+
+**Agrona:**
+
+— Quem é esse homem?
+
+As chamas roxas dos braseiros tremeram, como se até elas estivessem esperando a resposta.
+
+Ninguém naquela sala sabia responder.
+
+<!-- fim do capítulo 41 -->
