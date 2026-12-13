@@ -45659,6 +45659,62 @@ O Leon e o Chris, lado a lado. E atrás deles, em fila, sem falar com ninguém, 
 
 E a ALFA. Inteira. Em formação. Com quatro figuras de capa escura e elmo sem rosto no meio da fila, cada uma com um emblema impresso no braço: o lobo cinza da ALFA.
 
+E, por último, saindo do portal que ainda brilhava na beira do lago, um homem que ninguém ali conhecia.
+
+Alto, magro, de roupa de treino escura com o lobo bordado no peito, igual a qualquer soldado da Baluarte. O rosto coberto por uma máscara lisa, cinza, sem nenhum desenho. Só os olhos aparecendo pelas fendas. Olhos de uma cor que não existia em Dicathen. Lavanda.
+
+Lá em cima, o teto da caverna, rachado pela queda do mutante, cedeu. Um pedaço de rocha do tamanho de uma casa despencou em cima dos feridos dos Chifres Gêmeos, onde o Adam ainda estava caído com a perna aberta.
+
+O homem de máscara levantou dois dedos.
+
+A rocha parou no ar.
+
+Não parou porque alguém segurou. Parou porque, em volta dela, o tempo tinha ficado mais lento. A poeira que caía junto ficou suspensa, cada grão brilhando no lugar. O Adam, embaixo, olhou para cima com a boca aberta, e conseguiu ver a rocha descendo um milímetro por segundo, como se o mundo inteiro tivesse decidido esperar por ele.
+
+**Durden:**
+
+— Adam! Sai daí!
+
+O Durden puxou o Adam pela gola. Só quando os dois estavam longe, o homem de máscara abaixou os dedos. A rocha caiu, inteira, de uma vez, no lugar vazio.
+
+Os três alacryanos, que tinham começado a se arrastar para a beira do lago, pararam também. Não por escolha. Os corpos deles estavam se movendo, mas tão devagar que cada passo ia levar uma hora.
+
+O Doom Slayer olhou para o homem de máscara. O homem de máscara olhou de volta.
+
+**Doom Slayer:**
+
+— Eu disse que codinome se ganha.
+
+**Homem de máscara:**
+
+— Disse.
+
+**Doom Slayer:**
+
+— Ganhou.
+
+Ele virou o visor para a caverna inteira. Para o Drogo, para os Chifres Gêmeos, para o grupo da Tessia, para os cento e tantos soldados de Dicathen que ainda não tinham entendido nada.
+
+**Doom Slayer:**
+
+— Esse é o Ampulheta. Soldado da Baluarte. Equipe ALFA.
+
+O Ampulheta inclinou a cabeça, de leve, como um soldado diante do comandante. Atrás da máscara, ninguém em Dicathen podia ver que o asura mais poderoso de Epheotus estava sorrindo.
+
+O Arthur olhou para ele de canto de olho.
+
+**Arthur (mentalmente):**
+
+*Você não devia estar aqui.*
+
+**Sylvie (mentalmente):**
+
+*O vovô veio escondido, papai.*
+
+**Ampulheta:**
+
+— Eu disse que ia querer uma revanche. Não disse onde.
+
 O silêncio na caverna era total.
 
 O Drogo abriu a boca. Fechou. Abriu de novo.
