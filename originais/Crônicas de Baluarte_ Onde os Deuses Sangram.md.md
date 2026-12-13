@@ -94704,7 +94704,7 @@ Ele levantou do bloco.
 
 **Doom Slayer:**
 
-— E outra coisa. Teu corpo aqui dentro envelhece igual lá fora. Um ano. Isso o Shockwave resolveu. A cabeça não. A cabeça vai guardar cada dia. Cada golpe. Cada queda. Daqui a cinquenta anos você vai lembrar desse terceiro dia como lembra da tua primeira palavra.
+— E outra coisa. Teu corpo aqui dentro não vai envelhecer cem anos. O Shockwave segurou isso. Vai envelhecer seis. Você entrou com quatorze e sai com vinte. A cabeça não. A cabeça vai guardar cada dia. Cada golpe. Cada queda. Daqui a cinquenta anos você vai lembrar desse terceiro dia como lembra da tua primeira palavra.
 
 **Arthur:**
 
@@ -96024,7 +96024,7 @@ O Arthur ouviu o número sentado no chão branco, de pernas cruzadas, com os olh
 
 Cinquenta anos.
 
-O corpo dele ainda era de um garoto de quatorze, quase quinze. O Shockwave tinha cumprido o que prometeu: lá dentro, a carne envelhecia no ritmo de fora. As mãos eram as mesmas. A altura, quase a mesma. Só os calos tinham mudado.
+O corpo dele tinha uns dezessete. O Shockwave tinha cumprido o que prometeu: lá dentro, a carne envelhecia devagar, seis anos para cada cem. Ele tinha crescido, os ombros tinham alargado, a voz tinha engrossado no ano vinte e o Dante tinha rido por uma semana. Mas ainda era um corpo jovem.
 
 Mas a cabeça tinha vivido cinquenta anos de branco. E o Arthur sentia isso no jeito como respirava, no jeito como escutava, no jeito como esperava. A paciência que o rei Grey levou uma vida inteira para aprender, ele tinha reaprendido em metade do tempo. E tinha ido além.
 
@@ -96062,7 +96062,7 @@ O Kordri tinha saído no ano vinte e cinco. Antes de ir, lutou com o Arthur por 
 
 Quem mais tinha mudado, no entanto, era a Sylvie.
 
-O corpo dela também envelhecia no ritmo de fora. Mas a dragoa de oito metros que tinha entrado no branco já não se movia do mesmo jeito. Ela não corria mais. Ela aparecia. Os portais de spatium, que no começo eram do tamanho de uma noz, agora cabiam um Autobot. Ela abria um atrás de um Shadowkeeper, mordia e sumia de novo, antes de ele virar a cabeça.
+O corpo dela também envelhecia devagar, como o dele. Mas a dragoa de oito metros que tinha entrado no branco já não se movia do mesmo jeito. Ela não corria mais. Ela aparecia. Os portais de spatium, que no começo eram do tamanho de uma noz, agora cabiam um Autobot. Ela abria um atrás de um Shadowkeeper, mordia e sumia de novo, antes de ele virar a cabeça.
 
 **Sylvie (mentalmente):**
 
@@ -96984,7 +96984,7 @@ A luz de fora entrou. Uma luz amarela, de lâmpada de corredor, que depois de ce
 
 Do outro lado estava o Kezess Indrath. De roupa de treino escura, com o lobo bordado no peito. De braços cruzados. Exatamente onde tinha prometido estar.
 
-Ele olhou para o Arthur. Para o cabelo loiro. Para o jeito como o garoto estava parado.
+Ele olhou para o Arthur. Para o cabelo loiro. Para o rapaz de vinte anos que tinha entrado ali com quatorze.
 
 E deu um passo para trás.
 
@@ -97199,9 +97199,9 @@ A cabeça do mutante escorregou do pescoço.
 
 Devagar. Primeiro um centímetro. Depois outro. Depois caiu inteira, rolando pela pilha de ossos, e o corpo gigantesco caiu atrás, levando os três tronos e os três alacryanos junto, e o barulho da queda fez o lago preto subir em ondas.
 
-E em cima da cabeça do mutante, de pé, com uma mão no bolso e a outra aberta, sem espada nenhuma, estava um garoto.
+E em cima da cabeça do mutante, de pé, com uma mão no bolso e a outra aberta, sem espada nenhuma, estava um rapaz.
 
-Quinze anos. Roupa escura de treino da Baluarte, rasgada no ombro. Uma pedra escura pendurada no pescoço, numa tira de couro, pulsando como um coração. Uma raposa de pelo preto no ombro dele, mastigando alguma coisa brilhante que parecia muito um núcleo de besta.
+Vinte anos. Mais alto do que a Tessia lembrava, ombros largos, o rosto sem nada do menino que tinha ido para Epheotus. Roupa escura de treino da Baluarte, rasgada no ombro. Uma pedra escura pendurada no pescoço, numa tira de couro, pulsando como um coração. Uma raposa de pelo preto no ombro dele, mastigando alguma coisa brilhante que parecia muito um núcleo de besta.
 
 E o cabelo loiro. Loiro claro, quase dourado.
 
@@ -97211,7 +97211,7 @@ A Tessia ficou olhando para ele. A vontade bestial desceu pela espinha dela sozi
 
 — Art?
 
-O garoto pulou da cabeça do mutante e caiu de pé no chão de ossos, do lado do Calado. Abaixou. Pegou o elmo rachado do chão e colocou de volta na cabeça do Shadowkeeper, com cuidado, sem olhar para o rosto.
+O rapaz pulou da cabeça do mutante e caiu de pé no chão de ossos, do lado do Calado. Abaixou. Pegou o elmo rachado do chão e colocou de volta na cabeça do Shadowkeeper, com cuidado, sem olhar para o rosto.
 
 **Arthur:**
 
@@ -97287,11 +97287,11 @@ A Tessia deu um passo para a frente. Depois outro. Os olhos dela estavam cheios,
 
 **Tessia:**
 
-— Você tá loiro.
+— Você tá loiro. E alto. E... velho.
 
 **Arthur:**
 
-— Longa história.
+— Vinte. Longa história.
 
 **Tessia:**
 
