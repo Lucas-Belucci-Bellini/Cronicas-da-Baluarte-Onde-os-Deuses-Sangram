@@ -50210,3 +50210,7557 @@ Atrás dele, o Doom Slayer apagou o Crucible. Virou o visor para os três alacry
 — Agora vocês vão contar pro Agrona quem é esse garoto.
 
 <!-- fim do capítulo 60 -->
+## Capítulo 61 — Vinte
+
+### O primeiro soco
+
+A Tessia bateu nele.
+
+Não foi forte. Não foi um soco de guerreira, com mana, com a vontade bestial, com tudo que ela tinha aprendido em nove meses de masmorra. Foi um soco de menina, no peito, com o punho fechado e o braço tremendo. Depois outro. Depois mais um.
+
+O Arthur não se mexeu. Deixou.
+
+**Tessia:**
+
+— Um ano.
+
+Outro soco.
+
+**Tessia:**
+
+— Um ano sem uma carta. Sem um recado. Sem nada. O Aldir vinha toda semana e dizia "ele está treinando", como se isso fosse resposta. Eu não sabia se você tava vivo. Ninguém sabia.
+
+**Arthur:**
+
+— Eu sei.
+
+**Tessia:**
+
+— Você não sabe!
+
+Ela parou. O punho ficou encostado no peito dele, fechado, em cima da pedra escura que pulsava na tira de couro.
+
+**Tessia:**
+
+— Eu achei que você tinha morrido, Art. Teve noite que eu achei. E eu não podia contar pra ninguém, porque se eu contasse, ia virar verdade.
+
+O Arthur levantou a mão devagar. Encostou na cabeça dela. Do jeito que fazia quando os dois eram crianças, em Elenoir, e ela chorava escondida atrás das árvores do palácio.
+
+**Arthur:**
+
+— Pra mim foram cem anos.
+
+A Tessia levantou o rosto.
+
+**Tessia:**
+
+— O quê?
+
+**Arthur:**
+
+— Cem anos. Num lugar branco, sem céu, sem noite. Com o Slayer e mais um monte de gente que você vai conhecer. Eu lembrei de você todos os dias. Do jeito que você franze o nariz quando tá brava.
+
+Ela franziu o nariz. Sem querer. Ele sorriu.
+
+**Arthur:**
+
+— Esse.
+
+**Tessia:**
+
+— Cem anos?
+
+**Arthur:**
+
+— Cem anos.
+
+**Tessia:**
+
+— E você ainda lembrava?
+
+**Arthur:**
+
+— Cada coisa.
+
+Ela ficou olhando para ele por um tempo muito longo. Para o cabelo loiro. Para os ombros largos. Para os olhos, que eram os mesmos olhos azuis de sempre, mas que tinham alguma coisa no fundo que antes não estava lá. Uma coisa quieta. Velha. Como os olhos do Aldir, ou do avô dela quando ele achava que ninguém estava olhando.
+
+**Tessia:**
+
+— Você ficou velho.
+
+**Arthur:**
+
+— Eu tenho vinte.
+
+**Tessia:**
+
+— Por dentro. Você ficou velho por dentro.
+
+**Arthur:**
+
+— Um pouco.
+
+**Tessia:**
+
+— Mais velho que o vovô?
+
+O Arthur pensou.
+
+**Arthur:**
+
+— Na outra vida, como rei Grey, eu morri com quarenta e poucos. Mais cem anos no branco. Mais vinte aqui.
+
+**Tessia:**
+
+— Art. Você tem quase cento e setenta anos.
+
+**Arthur:**
+
+— Não fala isso alto. O Darvus tá ouvindo.
+
+Ela riu. No meio do choro, ela riu, e o som ecoou pela caverna de ossos, e o Arthur pensou que tinha valido a pena. Os cem anos. A mesa do Price. As noites no fundo do branco com a bota do Slayer nas costelas. Tudo. Só por aquele som.
+
+Atrás deles, o Darvus Clarell, ainda segurando o único machado que tinha sobrado, cochichou para a Caria.
+
+**Darvus:**
+
+— Ele tá falando de mim.
+
+**Caria:**
+
+— Todo mundo nessa caverna ouviu, Darvus.
+
+**Darvus:**
+
+— Cento e setenta anos. Ele disse cento e setenta anos?
+
+**Stannard:**
+
+— Ela disse. Ele só não negou.
+
+**Darvus:**
+
+— Isso explica muita coisa. Isso explica tudo, na verdade. Ninguém de vinte anos fica parado em cima da cabeça de um mutante daquele jeito.
+
+### O que sobrou da horda
+
+A caverna ficou em silêncio por um tempo. Depois foi se enchendo de barulho, devagar, do jeito que um lugar se enche depois de uma tragédia que não aconteceu.
+
+Os curandeiros correram para os feridos. A Albreda, que tinha passado a batalha inteira ajoelhada atrás da parede de terra do Durden, levantou gritando com o ajudante dela antes mesmo de olhar em volta. O Drogo andava entre os soldados, contando cabeças, com a voz falhando a cada número.
+
+**Drogo:**
+
+— Oitenta e sete. Oitenta e oito. Oitenta e nove.
+
+E então ele parou, e olhou para o Doom Slayer, que estava de pé na beira do lago preto, de costas para todo mundo.
+
+**Drogo:**
+
+— Noventa e quatro. Noventa e quatro vivos. A gente entrou com cento e quatro.
+
+O Slayer não virou.
+
+**Doom Slayer:**
+
+— Os dez da emboscada de ontem.
+
+**Drogo:**
+
+— Os dez de ontem.
+
+**Doom Slayer:**
+
+— Então ninguém morreu hoje.
+
+O Drogo abriu a boca para responder. Fechou. Olhou em volta. Para os milhares de corpos de gnoll e orc caídos de uma ponta à outra da caverna. Para o mutante sem cabeça. Para os noventa e quatro soldados de Dicathen que tinham entrado ali achando que iam morrer, e que estavam de pé.
+
+E se sentou no chão de ossos, porque as pernas dele não aguentaram mais.
+
+O Optimus Prime se abaixou do lado dele. Mesmo agachado, era três vezes maior que o Drogo.
+
+**Optimus Prime:**
+
+— Comandante. O senhor está ferido?
+
+**Drogo:**
+
+— Não. Não, eu só... eu achei que ia ter que escrever cento e quatro cartas.
+
+**Optimus Prime:**
+
+— Hoje não vai precisar.
+
+O Drogo começou a rir. Uma risada sem ar, de homem cansado. O Optimus ficou do lado dele até a risada acabar.
+
+Do outro lado da caverna, a ALFA já tinha se espalhado em formação, verificando os corpos da horda um por um, do jeito que fazia em todas as masmorras desde a academia. O capitão da ALFA dava ordens curtas pelo rádio. Os quatro Shadowkeepers novos andavam no meio deles, de capa escura e lobo cinza impresso no braço, e quando um gnoll ainda vivo tentava levantar no meio dos mortos, um dos quatro estava sempre lá antes de qualquer outro soldado chegar perto.
+
+O Jin-Woo estava sentado numa pedra, de olhos fechados. A sombra dele tinha se espalhado pela caverna inteira como água, e dentro dela, os soldados das sombras iam afundando, um por um, de volta para onde tinham saído.
+
+**Soap:**
+
+— Chefe. A gente faz o quê com os três de manto?
+
+Os três alacryanos continuavam de joelhos no chão de ossos, onde o Doom Slayer tinha deixado eles. Não tinham tentado fugir. Tinham tentado, na verdade, por um tempo, mas cada passo que davam levava um minuto inteiro, por causa do homem de máscara cinza parado alguns metros atrás deles, com dois dedos levantados.
+
+Agora o Ampulheta tinha abaixado os dedos. E os três continuavam ali. Porque tinham entendido que fugir não ia adiantar nada.
+
+**Price:**
+
+— Algema. Leva pro Shockwave.
+
+**Alacryano:**
+
+— Vocês... vocês não sabem com quem estão mexendo.
+
+O Price acendeu o charuto, devagar, com a chama pequena de um isqueiro velho, sem olhar para ele.
+
+**Price:**
+
+— Engraçado. Eu ia dizer exatamente a mesma coisa pra você, filho.
+
+### Os Chifres Gêmeos
+
+A Helen Shard foi a primeira dos Chifres Gêmeos a chegar perto do Arthur.
+
+Ela andou devagar, com o arco de mana apagado na mão, e parou a dois passos dele. Ficou olhando. O Arthur deixou ela olhar.
+
+**Helen:**
+
+— Arthur.
+
+**Arthur:**
+
+— Helen.
+
+**Helen:**
+
+— Você tá... diferente.
+
+**Arthur:**
+
+— Eu sei.
+
+**Helen:**
+
+— Você tá loiro.
+
+**Arthur:**
+
+— Isso eu também sei.
+
+Ela riu. E então fez uma coisa que nunca tinha feito em todos os anos que conhecia ele. Puxou ele para um abraço, com o arco ainda na mão, apertado.
+
+**Helen:**
+
+— O seu pai vai ter um ataque.
+
+**Arthur:**
+
+— A minha mãe já mandou cortar o cabelo. Pelo comunicador.
+
+**Helen:**
+
+— Isso é a cara da Alice.
+
+Atrás dela vinham os outros. O Durden, enorme e calmo, que colocou a mão pesada no ombro do Arthur e não disse nada, porque o Durden nunca precisava dizer nada. A Angela Rose, que pulou nas costas dele e quase derrubou os dois. O Adam, carregado por dois soldados da LIMA, com a perna enfaixada do joelho ao tornozelo.
+
+**Adam:**
+
+— Ei, pirralho.
+
+**Arthur:**
+
+— Adam.
+
+**Adam:**
+
+— Aquele cara de máscara cinza. Ele parou uma pedra do tamanho de uma casa em cima de mim. Parou no ar. Eu vi a pedra descendo um milímetro por segundo. Quem é ele?
+
+O Arthur olhou de canto de olho para o Ampulheta, que estava de pé alguns metros atrás, de braços cruzados, olhando para a névoa vermelha do teto como se não estivesse ouvindo nada.
+
+**Arthur:**
+
+— Um soldado da Baluarte. Equipe ALFA.
+
+**Adam:**
+
+— Isso não é resposta.
+
+**Arthur:**
+
+— É a única que eu posso te dar.
+
+O Adam olhou para ele por um tempo. Depois deu de ombros, o que, carregado por dois soldados, foi meio desajeitado.
+
+**Adam:**
+
+— Tá. Fala pra ele que eu devo uma.
+
+**Ampulheta:**
+
+— Ele ouviu.
+
+O Adam deu um pulo nos braços dos soldados. O Ampulheta não tinha se mexido. Não tinha olhado. A voz tinha vindo baixa, de trás da máscara cinza, como se ele tivesse falado do lado do ouvido do Adam.
+
+**Adam:**
+
+— ...Certo. Eu não gosto dele.
+
+E por último veio a Jasmine.
+
+Ela parou na frente do Arthur e não abraçou, não sorriu, não fez nada. Só ficou olhando, com as adagas na cintura e o rosto fechado, do jeito que sempre ficava.
+
+O Arthur esperou.
+
+**Jasmine:**
+
+— A Tessia me perguntou se você ia continuar sendo você quando voltasse.
+
+**Arthur:**
+
+— E o que você disse?
+
+**Jasmine:**
+
+— Que tem coisa que é osso. Que fica.
+
+Ela olhou para o Calado, sentado agora numa pedra, com o elmo rachado de volta na cabeça e um soldado da LIMA tentando, sem sucesso, convencer ele a deixar olhar o ombro.
+
+**Jasmine:**
+
+— A primeira coisa que você fez quando desceu da cabeça daquele bicho foi pegar o elmo do chão e colocar de volta nele. Sem olhar pro rosto.
+
+**Arthur:**
+
+— Ele não queria que ninguém visse.
+
+**Jasmine:**
+
+— Eu sei. Eu vi você saber.
+
+Ela virou para ir embora. Parou.
+
+**Jasmine:**
+
+— Osso, Arthur. Eu tava certa.
+
+### As perguntas do Drogo
+
+Quando o Drogo conseguiu levantar, ele foi direto até o Arthur. Tinha o rosto vermelho, a barba grisalha suja de cinza e sangue de gnoll, e a voz de quem estava tentando manter a autoridade numa caverna cheia de coisas que ele não entendia.
+
+**Drogo:**
+
+— Leywin.
+
+**Arthur:**
+
+— Comandante.
+
+**Drogo:**
+
+— Eu preciso fazer um relatório. Para o comandante Virion. Para o conselho. E eu não faço a menor ideia do que escrever.
+
+**Arthur:**
+
+— Escreve que a toca foi limpa e o mutante morreu.
+
+**Drogo:**
+
+— Isso eu consigo escrever. O resto, não.
+
+Ele apontou para a caverna inteira.
+
+**Drogo:**
+
+— Como? Como milhares de feras caíram ao mesmo tempo? Eu não vi ninguém atacar. Eu não vi luz, não vi feitiço, não vi nada. Num segundo elas estavam pulando em cima da gente, no outro estavam no chão.
+
+O Arthur olhou para trás. Para os que tinham vindo com ele.
+
+O Vergil estava encostado numa coluna de costela, com o Yamato na bainha, de olhos fechados. O Dante estava do lado dele, comendo a última fatia de pizza. O Slayer, na beira do lago, de costas. O Wesker, sozinho, ajeitando os óculos. O Jin-Woo, na pedra, com as mãos nos bolsos.
+
+**Arthur:**
+
+— Foi um segundo.
+
+**Drogo:**
+
+— Um segundo?
+
+**Arthur:**
+
+— A gente tinha um segundo. E usou.
+
+O Drogo olhou para ele como se ele tivesse falado em outra língua.
+
+**Drogo:**
+
+— E quem fez?
+
+**Arthur:**
+
+— Todo mundo. Um pouco cada um.
+
+Não era mentira. O Vergil tinha cortado o espaço da caverna em linhas que ninguém via. O Jin-Woo tinha mandado as sombras para baixo de cada fera, segurando as patas no chão. O Wesker tinha atravessado a horda inteira de uma ponta à outra mais rápido do que o olho conseguia seguir. O Dante tinha rido. E o Slayer... o Slayer tinha feito o que o Slayer fazia, que ninguém nunca conseguia explicar direito depois.
+
+E o Arthur tinha ficado no meio de tudo isso, e tinha visto cada linha de mana, cada sombra, cada fera, cada fio que ligava a horda ao mutante. E tinha cortado o fio.
+
+Um só.
+
+**Drogo:**
+
+— Isso não vai caber no relatório.
+
+**Arthur:**
+
+— Escreve "Baluarte". Eles vão entender.
+
+O Drogo ficou quieto um momento. Depois coçou a barba.
+
+**Drogo:**
+
+— Última pergunta. A princesa. Ela vai querer continuar no meu acampamento? Ou vai embora com você?
+
+O Arthur olhou para a Tessia. Ela estava ajoelhada do lado do Stannard, ajudando a enfaixar o braço dele, que tinha tremido até ficar roxo depois do último feitiço. O Darvus estava do outro lado, reclamando que ninguém enfaixava o braço dele. A Caria estava dizendo que o braço dele não tinha nada.
+
+**Arthur:**
+
+— Pergunta pra ela. Não pra mim.
+
+O Drogo olhou para ele com uma cara estranha. Depois, devagar, ele sorriu por baixo da barba.
+
+**Drogo:**
+
+— Você é mesmo diferente dos outros nobres.
+
+**Arthur:**
+
+— Eu não sou nobre.
+
+**Drogo:**
+
+— Pior ainda. É por isso que ela fala tanto de você.
+
+### O ombro
+
+O soldado da LIMA desistiu depois da quinta tentativa.
+
+**Soldado da LIMA:**
+
+— Ele não deixa eu olhar. Toda vez que eu chego perto do ombro, ele vira.
+
+A Tessia foi até a pedra onde o Calado estava sentado. Ficou parada na frente dele, com as mãos na cintura, do jeito que a Merial ficava quando a Tessia era pequena e não queria tomar remédio.
+
+**Tessia:**
+
+— Deixa ele olhar.
+
+O Calado virou o elmo rachado para ela.
+
+**Tessia:**
+
+— Você ficou na frente de um jato de fogo preto por mim. Agora você vai deixar um soldado olhar o seu ombro. Por mim também.
+
+Silêncio. Do jeito de sempre.
+
+E então, devagar, o Calado tirou a ombreira escura do lado esquerdo e deixou o braço cair, solto, para o soldado da LIMA chegar perto. Não tirou o elmo. Não mostrou o rosto. Mas deixou.
+
+O soldado da LIMA olhou o ombro e ficou pálido.
+
+**Soldado da LIMA:**
+
+— Isso... isso devia ter arrancado o braço dele.
+
+**Arthur:**
+
+— Mas não arrancou.
+
+O Arthur tinha chegado sem fazer barulho. Ajoelhou do lado da pedra e encostou a mão perto da ferida, sem tocar. O Realmheart acendeu nos olhos dele por um segundo. Ele viu a mana preta do fogo do mutante ainda grudada na carne, como piche, se espalhando devagar.
+
+Puxou. Um fio de cada vez. Do jeito que tinha puxado as linhas das runas da porta.
+
+O piche saiu. Virou fumaça no ar.
+
+O Calado ficou parado o tempo todo. Quando o Arthur terminou, ele virou o elmo para a Tessia.
+
+**Tessia:**
+
+— Viu? Não doeu.
+
+O Calado não respondeu. Mas, quando o soldado da LIMA terminou de enfaixar, ele colocou a ombreira de volta sozinho, com cuidado. E amarrou em volta do braço, por cima dela, a única coisa que tinha sobrado da capa velha depois do fogo: uma tira queimada da barra. Com a linha verde.
+
+### O caminho de volta
+
+Voltaram pelo portal do Sayer no fim da tarde. Ou o que devia ser o fim da tarde lá em cima, porque dentro da masmorra não tinha tarde nem manhã.
+
+O Sayer estava esperando do outro lado, no acampamento da vanguarda, magro, com os pés enfaixados, sentado num caixote do lado do portal. Quando viu os soldados saindo, um atrás do outro, vivos, levantou tão rápido que quase caiu.
+
+**Sayer:**
+
+— Quantos? Quantos voltaram?
+
+**Drogo:**
+
+— Noventa e quatro.
+
+O Sayer sentou de novo no caixote. Cobriu o rosto com as mãos. Ficou assim um tempo.
+
+O Arthur passou do lado dele. Parou.
+
+**Arthur:**
+
+— Você correu dias sem comer pra avisar eles.
+
+O Sayer levantou o rosto.
+
+**Arthur:**
+
+— Se você não tivesse corrido, a gente não tinha chegado a tempo. O portal que você instalou perto da porta foi o que o Shockwave usou pra calcular onde abrir o nosso.
+
+**Sayer:**
+
+— Eu... eu fiquei pra trás. Eu briguei com o meu grupo e fiquei pra trás. Por isso eu tô vivo.
+
+**Arthur:**
+
+— Você ficou pra trás. Depois voltou. Isso é o que importa.
+
+Ele seguiu andando. O Sayer ficou olhando as costas dele, com os olhos molhados, até o Arthur sumir no meio da multidão.
+
+O acampamento da vanguarda tinha virado outra coisa enquanto eles estavam lá embaixo. Alguém tinha mandado avisar pelo rádio da SIERRA, e o acampamento inteiro tinha saído para a entrada da caverna. Cozinheiros, ferreiros, curandeiros que não tinham descido, soldados feridos de missões antigas. E quando viram os noventa e quatro saindo, começaram a gritar.
+
+Não gritos de guerra. Gritos de gente que achou que ia perder alguém e não perdeu.
+
+O velho cozinheiro do acampamento, aquele que a Tessia sempre dizia que chamava qualquer coisa de comida, veio correndo com uma panela na mão e abraçou o Drogo com panela e tudo.
+
+O Darvus levantou o machado no ar e gritou o próprio nome. Ninguém sabia por quê. Todo mundo gritou junto mesmo assim.
+
+E a SIERRA, os quatro, ensanguentados, mancando, um deles sem o escudo, sentaram no chão na entrada da caverna, encostados uns nos outros, e acenderam cigarros. O mais alto deles, o de cabelo raspado, olhou para o Arthur quando ele passou.
+
+**Soldado da SIERRA:**
+
+— Você demorou, rei.
+
+**Arthur:**
+
+— Desculpa.
+
+**Soldado da SIERRA:**
+
+— Tudo bem. A gente aguentou.
+
+Ele deu uma tragada.
+
+**Soldado da SIERRA:**
+
+— Eu disse que a gente aguentava mais.
+
+### O Ampulheta e a princesa
+
+Já era noite quando a Tessia achou o homem de máscara cinza.
+
+Ele estava sozinho, na beira do acampamento, olhando o céu. Era a primeira vez em dias que alguém ali via o céu de verdade, e ele olhava para as estrelas de Dicathen com uma atenção estranha, como quem lê um livro numa língua que conhece mal.
+
+**Tessia:**
+
+— Com licença.
+
+Ele virou a cabeça. Os olhos cor de lavanda brilharam pelas fendas da máscara.
+
+**Tessia:**
+
+— Eu queria agradecer. Pelo Adam. Pela pedra.
+
+**Ampulheta:**
+
+— Não precisa.
+
+**Tessia:**
+
+— Precisa, sim. O Adam é um chato. Mas é o nosso chato.
+
+Ele ficou olhando para ela um tempo. Por trás da máscara, a Tessia não conseguia ver nada. Mas teve a impressão estranha de que ele estava sorrindo.
+
+**Ampulheta:**
+
+— Você é a neta do Virion Eralith.
+
+**Tessia:**
+
+— Sou. Como você sabe?
+
+**Ampulheta:**
+
+— Você tem os olhos dele. E a teimosia.
+
+**Tessia:**
+
+— Você conhece o meu avô?
+
+O Ampulheta demorou a responder.
+
+**Ampulheta:**
+
+— Eu conheço muita gente. Faz muito tempo.
+
+**Tessia:**
+
+— Você fala como o mestre Aldir.
+
+Ele ficou parado. Completamente parado. A Tessia teve a impressão, só por um segundo, de que até o vento em volta deles tinha parado junto.
+
+**Ampulheta:**
+
+— É mesmo?
+
+**Tessia:**
+
+— É. Ele também fala como se tivesse vivido mil anos e estivesse cansado de todos eles.
+
+O vento voltou a soprar.
+
+**Ampulheta:**
+
+— Sábio, esse Aldir.
+
+**Tessia:**
+
+— Ele é meu mestre. Às vezes. Quando não tá ocupado sendo general.
+
+**Ampulheta:**
+
+— Então você está em boas mãos.
+
+Ele voltou a olhar as estrelas. A Tessia entendeu que a conversa tinha acabado. Deu um passo para ir embora.
+
+**Ampulheta:**
+
+— Princesa.
+
+**Tessia:**
+
+— Não me chama de...
+
+**Ampulheta:**
+
+— Tessia.
+
+Ela parou.
+
+**Ampulheta:**
+
+— O garoto. O Arthur. Ele passou cem anos num lugar sem céu. Ele vai demorar para se acostumar com o céu de novo. Com o barulho. Com gente que não sabe quem ele é. Com gente que vai querer coisas dele.
+
+**Tessia:**
+
+— Eu sei.
+
+**Ampulheta:**
+
+— Não sabe. Mas vai saber. Quando souber, não deixa ele carregar sozinho.
+
+A Tessia olhou para ele. Para a máscara cinza, sem nenhum desenho, que não mostrava nada.
+
+**Tessia:**
+
+— Quem é você?
+
+**Ampulheta:**
+
+— Um soldado da Baluarte. Equipe ALFA.
+
+**Tessia:**
+
+— Você fala que nem ele. O Arthur. Quando ele não quer responder.
+
+**Ampulheta:**
+
+— Eu aprendi com ele.
+
+E, dessa vez, ela teve certeza de que ele estava sorrindo.
+
+### A noite do acampamento
+
+Ninguém dormiu cedo naquela noite.
+
+O velho cozinheiro fez a melhor comida que o acampamento já tinha visto, o que, segundo a Tessia, não queria dizer muito. Mas o Leon foi para trás das panelas sem ninguém pedir, e depois de uma hora o cheiro que saía da cozinha fez soldados de Dicathen que nunca tinham visto o Leon na vida ficarem em fila só para perguntar o que era.
+
+**Leon:**
+
+— Ração de cem anos, só que com tempero de verdade.
+
+**Chris:**
+
+— Ele nunca vai parar de falar disso.
+
+**Leon:**
+
+— Cem anos, Chris.
+
+O Dante achou um barril de alguma coisa alcoólica na barraca de suprimentos e passou a noite inteira tentando convencer o Vergil a provar. O Vergil passou a noite inteira dizendo não. No fim, quando todo mundo estava dormindo, o Calado viu o Vergil sozinho do lado do barril, enchendo um copo, devagar, e bebendo de uma vez só, com cara de quem estava sofrendo.
+
+O Calado não contou para ninguém.
+
+O Jin-Woo deixou a sombra pequena brincar com as crianças de dois ferreiros que viviam no acampamento. As crianças acharam que era um gato preto. A sombra, que segundo o Jin-Woo não tinha vontade própria, deixou elas acreditarem.
+
+A Sylvie, de raposa, dormiu enrolada no colo da Caria, que não sabia que ela era uma dragoa e passou a noite inteira chamando ela de "bebê".
+
+**Sylvie (mentalmente):**
+
+*Papai. Ela me chamou de bebê.*
+
+**Arthur (mentalmente):**
+
+*Você tem quase cem anos de branco e é filha de uma deusa dragão.*
+
+**Sylvie (mentalmente):**
+
+*Eu sei. Mas eu gostei.*
+
+E o Arthur ficou sentado na beira da fogueira, do lado da Tessia, sem falar nada, ouvindo o barulho do acampamento. Os gritos. As risadas. O Darvus contando pela décima vez como ele tinha quase morrido. As botas na terra. O vento.
+
+Barulho.
+
+Depois de cem anos de branco, o barulho era a coisa mais bonita que ele já tinha ouvido.
+
+**Tessia:**
+
+— Você tá quieto.
+
+**Arthur:**
+
+— Tô ouvindo.
+
+**Tessia:**
+
+— O quê?
+
+**Arthur:**
+
+— Tudo.
+
+Ela encostou a cabeça no ombro dele. Ele deixou.
+
+Do outro lado do acampamento, sentado num caixote de munição, de costas para a fogueira, o Doom Slayer olhava para o escuro. O Calado estava de pé do lado dele. Nenhum dos dois falava.
+
+Mas, quando a fogueira baixou, foi o Calado quem buscou lenha e colocou no fogo dos dois. E o Slayer, sem virar, inclinou a cabeça. Do mesmo jeito que os Shadowkeepers inclinavam.
+
+<!-- fim do capítulo 61 -->
+## Capítulo 62 — O quarto e mais atraente
+
+### O desafio
+
+O Darvus esperou o sol nascer para fazer a coisa mais idiota da vida dele.
+
+Ele não dormiu. Passou a noite inteira sentado do lado do machado que tinha sobrado, olhando para a fogueira, ensaiando as palavras. A Caria acordou duas vezes e viu ele ali, sentado, mexendo a boca sem som, e nas duas vezes voltou a dormir sem perguntar. Ela conhecia o Darvus desde que os dois tinham cinco anos. Sabia quando ele ia fazer uma coisa idiota. E sabia que não adiantava nada tentar parar.
+
+Quando o Arthur saiu da barraca, de manhã, com o cabelo loiro todo desarrumado e a Sylvie de raposa enrolada no pescoço como um cachecol, o Darvus já estava de pé na frente dele.
+
+**Darvus:**
+
+— Leywin.
+
+**Arthur:**
+
+— Clarell.
+
+**Darvus:**
+
+— Eu quero um duelo.
+
+O acampamento inteiro, que estava acordando devagar, parou.
+
+O cozinheiro deixou cair a colher. Dois soldados de Dicathen que estavam lavando o rosto num balde ficaram com a água pingando do queixo. Do outro lado do acampamento, a Tessia, que estava saindo da barraca dela com a escova de cabelo na mão, fechou os olhos e respirou fundo, do jeito de quem já sabia que aquilo ia acontecer.
+
+**Arthur:**
+
+— Por quê?
+
+**Darvus:**
+
+— Porque eu passei nove meses ouvindo a Tessia falar de você. Nove meses. Arthur isso, Arthur aquilo, o Arthur salvou não sei quem, o Arthur matou não sei o quê. E ontem você apareceu em cima da cabeça de um mutante classe S, sem espada, com uma raposa no ombro, e todo mundo ficou olhando pra você como se você fosse um deus.
+
+**Arthur:**
+
+— Eu não sou um deus.
+
+**Darvus:**
+
+— Eu sei! É exatamente isso! Eu quero saber o que você é. E o único jeito que eu sei de descobrir o que alguém é, é lutando com ele.
+
+O Arthur olhou para ele um tempo. Para o machado na mão. Para os olhos vermelhos de quem não tinha dormido. Para o queixo levantado, teimoso, de quem tinha passado a vida inteira sendo o quarto filho de uma casa importante e nunca tinha sido o primeiro em nada.
+
+E, por algum motivo, lembrou do Dante, no ano cinco, pedindo para o Vergil lutar com ele "só uma vez, irmão, só pra ver".
+
+**Arthur:**
+
+— Tá bom.
+
+**Darvus:**
+
+— ...Tá bom?
+
+**Arthur:**
+
+— Tá bom. Um duelo.
+
+O Darvus piscou. Claramente não esperava que fosse tão fácil.
+
+**Darvus:**
+
+— Certo. Ótimo. Regras?
+
+**Arthur:**
+
+— Você escolhe.
+
+**Darvus:**
+
+— Sem matar. Sem aleijar. Até um dos dois desistir ou não conseguir mais levantar.
+
+**Arthur:**
+
+— Combinado. E mais uma.
+
+**Darvus:**
+
+— Qual?
+
+**Arthur:**
+
+— Eu não vou usar arma.
+
+O acampamento inteiro fez um barulho. Não chegou a ser uma palavra. Foi mais uma respiração presa de cem pessoas ao mesmo tempo.
+
+**Darvus:**
+
+— Você tá me ofendendo.
+
+**Arthur:**
+
+— Não. Eu tô sendo justo. Se eu usar arma, a luta acaba antes de você aprender alguma coisa.
+
+O Darvus ficou vermelho até a raiz do cabelo.
+
+**Darvus:**
+
+— Agora você me ofendeu.
+
+### A plateia
+
+Em dez minutos, o acampamento inteiro estava em volta do pedaço de terra batida na frente da caverna.
+
+Os soldados de Dicathen nas primeiras fileiras, sentados no chão. Os Chifres Gêmeos num caixote, com o Adam deitado com a perna em cima de uma pedra. O Drogo de pé, de braços cruzados, com a cara de comandante que não aprovava aquilo e queria muito assistir. A Albreda, com as ervas prontas, resmungando que os jovens de hoje em dia não tinham juízo.
+
+E a Baluarte.
+
+Ninguém tinha avisado. Mas, um por um, eles tinham saído das barracas e se espalhado em volta do círculo, nas bordas, sem chamar atenção. O Price, com o charuto. O Ghost e o Soap, encostados num poste. O Gaz, contando alguma coisa num caderno. O Dante, sentado num barril, com o Vergil de pé do lado dele.
+
+**Dante:**
+
+— Aposto dez que o garoto loiro termina em menos de um minuto.
+
+**Gaz:**
+
+— Ninguém aposta contra você nessa, Dante.
+
+**Dante:**
+
+— Aposto que o de machado chora.
+
+**Soap:**
+
+— Aí eu aposto contra. O de machado é teimoso. Não vai chorar. Vai ficar com raiva.
+
+**Ghost:**
+
+— Os dois.
+
+O Price tirou o charuto da boca.
+
+**Price:**
+
+— Ninguém aposta nada. Isso não é uma briga de bar. É um garoto querendo saber onde ele está no mundo.
+
+Todo mundo ficou quieto.
+
+O Ampulheta estava sentado sozinho numa pedra, um pouco mais longe. Olhava o círculo com os olhos lavanda pelas fendas da máscara, com uma atenção estranha. Como quem já tinha visto aquele tipo de coisa acontecer milhares de vezes, em milhares de lugares, e ainda achava interessante.
+
+E o Slayer não estava em lugar nenhum.
+
+Mas o Arthur sabia que ele estava vendo.
+
+A Tessia passou por entre os soldados até chegar na beira do círculo. Parou do lado da Caria.
+
+**Tessia:**
+
+— Você deixou ele fazer isso?
+
+**Caria:**
+
+— Você já tentou impedir o Darvus de alguma coisa?
+
+**Tessia:**
+
+— Ele vai se machucar.
+
+**Caria:**
+
+— Eu sei. Mas eu acho que ele precisa. Faz nove meses que ele tá com isso entalado. Se não sair agora, vai sair num túnel, numa hora errada.
+
+A Tessia olhou para a Caria. A Caria olhou de volta.
+
+**Tessia:**
+
+— Você é mais esperta do que deixa parecer.
+
+**Caria:**
+
+— Alguém tem que ser. Nesse grupo.
+
+### O primeiro minuto
+
+O Darvus começou com tudo.
+
+Ele não era bobo. Tinha visto o que o Arthur tinha feito na caverna. Sabia que não adiantava ir devagar, testar, medir. Se fosse para perder, ele ia perder com tudo.
+
+O machado subiu numa curva e desceu na diagonal, rápido, pesado, com a mana do núcleo amarelo sólido do Darvus correndo pelo cabo até a lâmina e fazendo o metal brilhar. Era o golpe da casa Clarell. O que o pai dele ensinava aos filhos antes deles aprenderem a ler. Já tinha partido escudos, armaduras, pedras.
+
+O Arthur deu meio passo para o lado.
+
+O machado passou pelo ar. O Darvus girou o corpo, aproveitando o peso, e trouxe a lâmina de volta na horizontal, na altura da cintura. O Arthur deu meio passo para trás. O machado passou de novo.
+
+**Darvus:**
+
+— Para de desviar!
+
+**Arthur:**
+
+— Você me disse pra lutar. Não disse pra apanhar.
+
+O Darvus gritou e atacou de novo. E de novo. E de novo. Golpes de cima, de baixo, de lado, girando, saltando, usando o cabo para empurrar, usando o pé para chutar terra nos olhos. Tudo que ele sabia. Tudo que nove meses de masmorra tinham ensinado.
+
+E o Arthur desviava. Sempre meio passo. Nunca mais que meio passo. As mãos nas costas. A Sylvie no pescoço dele, de olho fechado, como se estivesse dormindo.
+
+**Soap:**
+
+— Ele não tá nem suando.
+
+**Ghost:**
+
+— Ele tá lendo.
+
+**Soap:**
+
+— Lendo o quê?
+
+**Ghost:**
+
+— Tudo. O ombro. O pé. A mana. O Darvus pensa num golpe, e antes de mandar o golpe pro braço, o Arthur já sabe.
+
+**Gaz:**
+
+— Isso é meio injusto.
+
+**Price:**
+
+— É. É exatamente por isso que o garoto aceitou. Ele quer que o rapaz entenda uma coisa.
+
+**Gaz:**
+
+— O quê?
+
+**Price:**
+
+— Olha.
+
+No meio do círculo, o Darvus estava parado. Respirando pesado. O suor escorrendo do cabelo. O machado na mão, apontado para o chão.
+
+**Darvus:**
+
+— Você não vai atacar.
+
+**Arthur:**
+
+— Não ainda.
+
+**Darvus:**
+
+— Por quê?
+
+**Arthur:**
+
+— Porque você ainda não me mostrou a coisa que você tá escondendo.
+
+O Darvus ficou parado.
+
+**Arthur:**
+
+— Você luta com um machado só. Mas segura o cabo como quem luta com dois. A mão esquerda fica procurando alguma coisa. Toda vez que você gira, ela abre, como se quisesse pegar outro cabo.
+
+O Darvus olhou para a própria mão esquerda.
+
+**Arthur:**
+
+— Você perdeu o outro machado ontem, na toca. Mas não é isso. Você luta assim desde sempre. Com dois. E alguém te fez lutar com um só, porque é o jeito da casa Clarell. Um machado, dois braços, o golpe da família.
+
+**Darvus:**
+
+— ...O meu pai.
+
+**Arthur:**
+
+— Ele te ensinou o jeito dele. Mas o seu jeito é outro.
+
+O Darvus ficou em silêncio. Os soldados em volta do círculo também.
+
+**Arthur:**
+
+— Caria.
+
+A Caria levou um susto.
+
+**Caria:**
+
+— Eu?
+
+**Arthur:**
+
+— Você tem o outro machado dele. Pegou na toca quando ele deixou cair. Tá na sua mochila. Eu vi.
+
+A Caria abriu a boca. Fechou. Depois abriu a mochila, devagar, e tirou o segundo machado do Darvus, com a lâmina lascada e o cabo sujo de sangue de gnoll.
+
+**Caria:**
+
+— Eu ia te devolver depois. Quando você estivesse menos idiota.
+
+Ela jogou. O Darvus pegou no ar com a mão esquerda.
+
+E, pela primeira vez desde que o duelo tinha começado, a postura dele mudou.
+
+### O segundo minuto
+
+Com dois machados, o Darvus era outra pessoa.
+
+Não era mais o golpe pesado, largo, de cima para baixo, da casa Clarell. Era outra coisa. Um redemoinho. Os dois machados giravam em volta dele como as pás de um moinho, um sempre cobrindo o espaço que o outro deixava aberto, e a mana do núcleo dele, em vez de ir toda para uma lâmina só, se dividia e corria pelas duas, leve, rápida.
+
+O Arthur deu o primeiro passo para trás de verdade.
+
+**Dante:**
+
+— Opa.
+
+**Vergil:**
+
+— Hum.
+
+**Dante:**
+
+— Tá vendo? Até você ficou interessado.
+
+**Vergil:**
+
+— Ele tem talento. Mal usado. Mas tem.
+
+O Darvus avançou. O machado da direita veio por cima, o da esquerda por baixo, ao mesmo tempo, e não tinha meio passo que resolvesse aquilo. O Arthur tirou as mãos das costas.
+
+Não pegou nada. Só levantou as mãos abertas.
+
+E quando os dois machados chegaram perto, a um palmo do corpo dele, ele encostou dois dedos em cada um dos pulsos do Darvus. De leve. Do mesmo jeito que o Calado tinha encostado dois dedos nas costas do Darvus, meses antes, na caverna.
+
+Mas não foi igual.
+
+O Arthur viu a mana do Darvus correndo do núcleo para os braços, dos braços para as mãos, das mãos para as lâminas. Linhas amarelas, rápidas, organizadas. E, nos dois pulsos, ele empurrou um fio da própria mana para dentro daquelas linhas. Só um fio. Do tamanho de um fio de cabelo.
+
+Na direção contrária.
+
+As linhas amarelas do Darvus bateram no fio do Arthur e se embolaram. Como água de um rio batendo numa pedra que não estava lá antes. Por um instante, só um instante, a mana do Darvus parou de correr para os braços.
+
+E os dois machados ficaram pesados demais para segurar.
+
+O Darvus caiu de joelhos, com os dois machados no chão, um de cada lado, e os braços tremendo como se tivessem carregado pedras o dia inteiro.
+
+O círculo inteiro ficou em silêncio.
+
+**Darvus:**
+
+— O que... o que você fez?
+
+**Arthur:**
+
+— Eu atrapalhei o caminho.
+
+**Darvus:**
+
+— Que caminho?
+
+**Arthur:**
+
+— O da sua mana. Do núcleo até as mãos. Toda mana anda por um caminho. A sua anda rápido e bonito, mas anda sempre pelo mesmo lugar. Quem souber ver, sabe onde colocar uma pedra.
+
+O Darvus olhou para os próprios braços. Para as mãos, que ainda tremiam.
+
+**Darvus:**
+
+— Quanto tempo isso dura?
+
+**Arthur:**
+
+— Uns dez segundos. Daqui a pouco passa.
+
+**Darvus:**
+
+— E num campo de batalha?
+
+**Arthur:**
+
+— Num campo de batalha, dez segundos é muito tempo.
+
+### O que o Darvus aprendeu
+
+O Darvus ficou de joelhos até a mana voltar. Ninguém falou nada. Nem o Dante.
+
+Quando conseguiu, ele pegou os dois machados do chão. Levantou. Ficou de pé na frente do Arthur, ainda respirando pesado.
+
+**Darvus:**
+
+— Eu perdi.
+
+**Arthur:**
+
+— Perdeu.
+
+**Darvus:**
+
+— Você nem usou arma.
+
+**Arthur:**
+
+— Não.
+
+**Darvus:**
+
+— Nem a raposa acordou.
+
+A Sylvie abriu um olho no pescoço do Arthur.
+
+**Sylvie (mentalmente):**
+
+*Eu tava acordada o tempo todo.*
+
+**Arthur:**
+
+— Ela tava acordada o tempo todo.
+
+O Darvus riu. Uma risada curta, cansada, sem raiva nenhuma.
+
+**Darvus:**
+
+— Claro que tava.
+
+Ele olhou para os dois machados nas mãos.
+
+**Darvus:**
+
+— Ninguém nunca me disse aquilo. Do segundo machado. O meu pai dizia que eu lutava errado. Que um Clarell luta com um machado e dois braços, e que eu era o filho que não aprendia. Os meus irmãos riam. Eu passei a vida achando que era só preguiçoso.
+
+**Arthur:**
+
+— Você não é preguiçoso. Você só tava lutando do jeito de outra pessoa.
+
+O Darvus ficou quieto.
+
+**Darvus:**
+
+— Você vai me ensinar?
+
+**Arthur:**
+
+— O quê?
+
+**Darvus:**
+
+— Aquilo. O caminho da mana. A pedra.
+
+O Arthur pensou. Olhou para a Tessia, na beira do círculo. Para a Caria, do lado dela, com os olhos brilhando de um jeito que ela tentava esconder e não conseguia. Para o Stannard, com o braço enfaixado. Para o Calado, de pé atrás deles, com a tira de capa queimada amarrada no braço.
+
+**Arthur:**
+
+— Não.
+
+O Darvus murchou.
+
+**Arthur:**
+
+— Mas eu conheço alguém que vai.
+
+Ele virou a cabeça para o lado. O Vergil, do lado do barril do Dante, levantou uma sobrancelha.
+
+**Vergil:**
+
+— Não.
+
+**Dante:**
+
+— Ah, vai sim, irmão. Vai sim.
+
+**Vergil:**
+
+— Eu não ensino crianças.
+
+**Dante:**
+
+— Você ensinou o loiro por cem anos.
+
+**Vergil:**
+
+— O loiro tinha cento e quarenta anos por dentro. Era praticamente um velho.
+
+**Dante:**
+
+— Esse aí luta com duas armas. Igual a mim. Você vai deixar ele crescer lutando igual a mim? Sério? Vai deixar o mundo ter mais um eu?
+
+O Vergil olhou para o Darvus. Para os dois machados. Para o Dante.
+
+E suspirou. Um suspiro longo, profundo, de quem sabe que perdeu uma discussão que nem começou.
+
+**Vergil:**
+
+— Amanhã. No nascer do sol. Se chegar um segundo atrasado, não precisa vir mais.
+
+O Darvus abriu a boca para responder. A Caria tapou a boca dele com a mão antes de sair qualquer coisa.
+
+**Caria:**
+
+— Ele vai estar lá. Eu levo ele pela orelha.
+
+O círculo foi se desfazendo. Os soldados de Dicathen voltaram para as barracas cochichando, uns imitando o meio passo do Arthur, outros imitando a cara do Darvus caindo de joelhos. O Drogo foi embora balançando a cabeça. A Albreda guardou as ervas, decepcionada por ninguém ter se machucado de verdade.
+
+O Darvus ficou parado no meio do círculo vazio, com os dois machados na mão, olhando para eles.
+
+A Caria parou do lado dele.
+
+**Caria:**
+
+— Tá tudo bem?
+
+**Darvus:**
+
+— Eu perdi feio.
+
+**Caria:**
+
+— Perdeu.
+
+**Darvus:**
+
+— Na frente de todo mundo.
+
+**Caria:**
+
+— Na frente de todo mundo.
+
+**Darvus:**
+
+— E eu nunca me senti tão bem na vida.
+
+A Caria olhou para ele. Depois deu um soco no braço dele, de leve, com a manopla rachada.
+
+**Caria:**
+
+— Idiota.
+
+**Darvus:**
+
+— O quarto e mais atraente idiota.
+
+**Caria:**
+
+— Isso.
+
+### O que a Tessia escolheu
+
+Mais tarde, quando o acampamento voltou ao normal, o Drogo chamou a Tessia na barraca de comando.
+
+O Arthur esperou do lado de fora. Não porque alguém mandou. Porque sabia que aquela conversa não era dele.
+
+Mas ouviu mesmo assim. As paredes da barraca eram finas.
+
+**Drogo:**
+
+— Princesa. Líder. O comandante Virion vai mandar a ordem de recolher a vanguarda pra Etistin. A frota desembarcou. Todo mundo que segura uma arma vai ser necessário na costa.
+
+**Tessia:**
+
+— Eu sei.
+
+**Drogo:**
+
+— Os Chifres vão com a gente. A SIERRA vai com a gente. A questão é você. O seu grupo. Vocês podem ir com a vanguarda, sob o meu comando. Ou...
+
+Ele não terminou.
+
+**Tessia:**
+
+— Ou com a Baluarte.
+
+**Drogo:**
+
+— Ou com o garoto.
+
+A Tessia ficou um tempo em silêncio.
+
+**Tessia:**
+
+— Drogo. Você lembra quando me passou o comando? Depois do túnel desabado?
+
+**Drogo:**
+
+— Lembro.
+
+**Tessia:**
+
+— Você disse que eu era boa pra trazer quatro de volta. Que mandar cem num corredor era outra coisa.
+
+**Drogo:**
+
+— Disse.
+
+**Tessia:**
+
+— Eu quero continuar trazendo os meus quatro de volta. Do lado de quem for preciso. Se o meu avô mandar a gente pra costa com você, a gente vai com você. Se mandar com a Baluarte, a gente vai com a Baluarte. Mas eu não vou escolher pelo Arthur. Nem ele vai escolher por mim.
+
+O Drogo ficou quieto. Depois o Arthur ouviu ele rir. Uma risada grossa, de barriga.
+
+**Drogo:**
+
+— Pelos deuses. Vocês dois. É a mesma resposta. Ele me disse pra perguntar pra você e não pra ele. E você me diz que não vai escolher por ele.
+
+**Tessia:**
+
+— Ele disse isso?
+
+**Drogo:**
+
+— Ontem, na toca. Com aquela cara de quem tem cem anos.
+
+Silêncio do lado de dentro da barraca.
+
+Do lado de fora, o Arthur olhou para o céu e fingiu que não estava ouvindo nada. A Sylvie, no pescoço dele, abriu um olho.
+
+**Sylvie (mentalmente):**
+
+*Papai. Você tá vermelho.*
+
+**Arthur (mentalmente):**
+
+*Não tô.*
+
+**Sylvie (mentalmente):**
+
+*Tá sim. Até as orelhas.*
+
+### O braço do Stannard
+
+O Stannard estava sentado sozinho atrás da barraca de suprimentos, com o braço enfaixado no colo e a bandoleira vazia do lado.
+
+Vinte e quatro buracos. Vinte e quatro núcleos de fera que ele tinha levado meses para encher, um feitiço de cada vez, à noite, enquanto os outros dormiam. Todos gastos em dois dias.
+
+O Arthur sentou do lado dele.
+
+**Stannard:**
+
+— Você veio me dizer que eu luto errado também?
+
+**Arthur:**
+
+— Não. Vim ver o seu núcleo.
+
+O Stannard ficou tenso.
+
+**Stannard:**
+
+— Ele é deformado. Todo mundo sabe. Os curandeiros da academia disseram que eu nunca ia passar do amarelo escuro.
+
+**Arthur:**
+
+— Posso?
+
+O Stannard hesitou. Depois fez que sim.
+
+O Realmheart acendeu. O Arthur olhou para dentro do peito do Stannard, para a esfera de mana amarela escura que girava lá dentro. Tinha uma rachadura. Uma linha fina, torta, que deixava a mana escapar devagar, como água de uma jarra lascada.
+
+**Arthur:**
+
+— Não é deformado.
+
+**Stannard:**
+
+— Não?
+
+**Arthur:**
+
+— É rachado. É diferente. Deformado é de nascença. Rachado é ferida. Alguma coisa bateu em você quando você era pequeno. Forte.
+
+O Stannard ficou quieto um tempo.
+
+**Stannard:**
+
+— Uma fera. Na minha vila. Eu tinha seis anos.
+
+**Arthur:**
+
+— Ferida pode fechar. Devagar. Com ajuda. Não te prometo que vai, mas pode.
+
+O Stannard olhou para ele como quem não sabia se podia acreditar.
+
+**Arthur:**
+
+— E outra coisa. O que você faz com os núcleos, guardar feitiços inteiros dentro deles, ninguém em Dicathen faz. Eu conheço um clã de asuras que passa milênios estudando como guardar mana dentro de coisas. Se eles vissem a sua bandoleira, iam querer te sequestrar pra estudar.
+
+**Stannard:**
+
+— ...Isso é um elogio?
+
+**Arthur:**
+
+— É o maior que eu sei dar.
+
+Ele levantou e encostou dois dedos atrás da orelha.
+
+**Arthur:**
+
+— Shockwave. Tem um mago aqui que guarda feitiços dentro de núcleos de fera. Ele precisa de uma bandoleira que aguente mais carga. E de alguém que olhe um núcleo rachado.
+
+**Shockwave (pelo comunicador):**
+
+— Interessante. Mande ele para a Infinity quando houver oportunidade. O Ratchet vai querer ver o núcleo. Eu vou querer ver o resto.
+
+O Stannard ficou de boca aberta.
+
+**Stannard:**
+
+— Aquilo... aquilo era a nave? A nave que fica no céu?
+
+**Arthur:**
+
+— Era.
+
+**Stannard:**
+
+— Eu vou entrar na nave?
+
+**Arthur:**
+
+— Se você quiser.
+
+O Stannard olhou para a bandoleira vazia. Depois, pela primeira vez desde a toca, sorriu.
+
+### O nome no relatório
+
+À tarde, o Shockwave chamou pelo comunicador.
+
+**Shockwave (pelo comunicador):**
+
+— Arthur Leywin. Doom Slayer. Interrogatório dos três prisioneiros alacryanos concluído.
+
+O Arthur estava sentado com a Tessia na beira do acampamento. O Slayer apareceu do lado dele sem fazer barulho, como sempre.
+
+**Doom Slayer:**
+
+— Fala.
+
+**Shockwave (pelo comunicador):**
+
+— Os três são magos de Vechor, um dos domínios de Alacrya. Foram enviados para controlar o mutante e transformar a toca numa armadilha para os esquadrões de Dicathen. Não sabiam da existência da Baluarte. Achavam que a Baluarte era uma lenda que os dicathianos tinham inventado para se sentir melhor.
+
+**Arthur:**
+
+— E agora?
+
+**Shockwave (pelo comunicador):**
+
+— Agora acreditam. O Wesker participou do interrogatório.
+
+O Arthur não perguntou o que aquilo queria dizer.
+
+**Shockwave (pelo comunicador):**
+
+— Informação relevante. As ordens deles vinham de um retentor. Um dos servos diretos das Foices de Alacrya. O nome dele aparece três vezes nas falas dos prisioneiros, sempre com medo.
+
+Pausa.
+
+**Shockwave (pelo comunicador):**
+
+— Uto.
+
+O Arthur sentiu a temperatura mudar do lado dele. Não era frio. Era outra coisa. Como se o ar em volta do Slayer tivesse ficado mais pesado. A Tessia sentiu também. Encolheu os ombros sem saber por quê.
+
+**Doom Slayer:**
+
+— Onde ele está?
+
+**Shockwave (pelo comunicador):**
+
+— Os prisioneiros não sabem. Mas sabem que ele desembarcou com a frota. Na costa oeste.
+
+O Slayer ficou em silêncio. Muito tempo.
+
+**Arthur:**
+
+— Slayer.
+
+**Doom Slayer:**
+
+— Eu ouvi.
+
+**Arthur:**
+
+— Pele cinza. Chifres.
+
+**Doom Slayer:**
+
+— O que matou o Varro. O Lucan. O Decimus.
+
+A Tessia olhou de um para o outro.
+
+**Tessia:**
+
+— Quem é Varro?
+
+O Arthur não respondeu logo. Olhou para o horizonte, para o oeste, onde ficava o mar e, depois do mar, uma praia cheia de navios.
+
+**Arthur:**
+
+— Um sargento. Que desceu numa masmorra na frente de todo mundo, sabendo exatamente quem estava atrás dele.
+
+O Slayer virou e foi embora. Não disse para onde.
+
+Mas naquela noite, quando o acampamento inteiro dormia, o Calado viu ele sentado sozinho na entrada da caverna, com o Crucible no colo, apagado, passando um pano na lâmina. Devagar. Do mesmo jeito que o Aurel e o Sabinus limpavam os nomes no muro de Etistin.
+
+Um nome de cada vez.
+
+<!-- fim do capítulo 62 -->
+## Capítulo 63 — Ouro e sombra
+
+### Um segundo atrasado
+
+O sol nasceu às cinco e quarenta e dois.
+
+O Darvus chegou às cinco e quarenta e dois. Exatamente. Com a Caria puxando ele pela orelha, do jeito que ela tinha prometido, e os dois machados pendurados nas costas, batendo um no outro a cada passo.
+
+O Vergil já estava lá. Parado no meio do pedaço de terra batida onde o duelo tinha acontecido, com o Yamato na cintura, de olhos fechados. Parecia que estava ali desde a noite anterior. Talvez estivesse.
+
+**Darvus:**
+
+— Cheguei.
+
+**Vergil:**
+
+— Eu vi.
+
+**Darvus:**
+
+— Na hora.
+
+**Vergil:**
+
+— Na hora não é cedo.
+
+O Darvus abriu a boca. A Caria pisou no pé dele.
+
+**Vergil:**
+
+— Tira os machados.
+
+O Darvus tirou. Segurou um em cada mão. O Vergil abriu os olhos e olhou para os machados como quem olha para duas pedras sujas.
+
+**Vergil:**
+
+— Não. Tira. Coloca no chão.
+
+**Darvus:**
+
+— Mas eu vim aprender a lutar com eles.
+
+**Vergil:**
+
+— Você veio aprender a esperar. Lutar com eles você já sabe. Mal. Mas sabe.
+
+O Darvus colocou os machados no chão. O Vergil apontou com o queixo para um ponto na terra, a três metros dele.
+
+**Vergil:**
+
+— Fica ali. Parado. Olhando pra mim.
+
+**Darvus:**
+
+— E depois?
+
+**Vergil:**
+
+— Depois nada. Fica.
+
+O Darvus ficou.
+
+Ficou dez minutos. Depois vinte. Depois meia hora. O sol subiu. O acampamento acordou em volta deles. Os soldados passavam, olhavam, riam baixinho, iam embora. A Caria sentou num caixote e começou a apertar as tiras das manoplas.
+
+Na primeira hora, o Darvus começou a se mexer. Coçou o nariz. Mudou o peso de um pé para o outro.
+
+**Vergil:**
+
+— De novo. Do começo.
+
+**Darvus:**
+
+— Do começo o quê?
+
+**Vergil:**
+
+— A hora. Você se mexeu. Começa de novo.
+
+**Darvus:**
+
+— Você tá brincando.
+
+O Vergil não respondeu. Fechou os olhos.
+
+O Arthur, que estava passando com uma caneca de café na mão, parou do lado da Caria.
+
+**Caria:**
+
+— Ele fez isso com você também?
+
+**Arthur:**
+
+— Por três anos.
+
+**Caria:**
+
+— Três anos parado?
+
+**Arthur:**
+
+— Três anos errando. No quarto, eu acertei uma vez.
+
+**Caria:**
+
+— Acertou o quê?
+
+**Arthur:**
+
+— O milésimo de segundo em que ele ia sacar.
+
+A Caria olhou para o Darvus. Para o Vergil. Para o Darvus de novo, que tinha acabado de espirrar e estava ouvindo "de novo, do começo" pela terceira vez.
+
+**Caria:**
+
+— Ele vai enlouquecer.
+
+**Arthur:**
+
+— Vai. Depois vai melhorar.
+
+### O portal para Etistin
+
+A ordem do Virion chegou no meio da manhã, num pergaminho trazido por um mensageiro elfo que tinha cavalgado a noite inteira e chegou tão cansado que caiu do cavalo.
+
+Recolher a vanguarda. Todo mundo para Etistin. A frota estava na praia, e os trinta e dois navios que ainda estavam no mar iam chegar a qualquer hora.
+
+**Drogo:**
+
+— A cavalo, são quatro dias.
+
+**Shockwave (pelo comunicador):**
+
+— Por portal, são quatro segundos.
+
+O Drogo olhou para o comunicador que a SIERRA tinha emprestado para ele. Depois para o céu. Depois para o Arthur.
+
+**Drogo:**
+
+— Ele sempre fala assim?
+
+**Arthur:**
+
+— Sempre.
+
+O portal se abriu na entrada da caverna. Grande, oval, com bordas de luz azul. Do outro lado, dava para ver campos verdes, tendas cinza, contêineres empilhados, e lá longe, depois de tudo, o brilho do mar.
+
+Os soldados de Dicathen ficaram parados na frente dele. Ninguém queria ser o primeiro.
+
+**Darvus:**
+
+— Ninguém vai?
+
+**Caria:**
+
+— Vai você, então.
+
+**Darvus:**
+
+— Eu tô cansado. Fiquei três horas parado.
+
+O Calado passou pelo meio deles. Atravessou o portal sem diminuir o passo. Do outro lado, parou, virou, e ficou esperando.
+
+A Tessia foi a segunda. Depois o grupo dela. Depois os Chifres. Depois, em fila, os noventa e quatro soldados de Dicathen, alguns de olhos fechados, alguns rezando baixinho, todos saindo do outro lado com cara de quem esperava que doesse e não doeu.
+
+O último foi o Sayer. Parou na frente do portal, mancando, com os pés enfaixados.
+
+**Sayer:**
+
+— É seguro?
+
+**Soldado da SIERRA:**
+
+— Mais seguro que correr quatro dias sem comer.
+
+O Sayer riu. E atravessou.
+
+### O acampamento cinza
+
+O acampamento da Baluarte em Etistin era maior do que qualquer coisa que a Tessia já tinha visto. E ela já tinha visto.
+
+Tinha crescido. Nos nove meses em que ela estava nas masmorras, o acampamento tinha engolido o campo inteiro ao norte da cidade e mais um pedaço do bosque. Fileiras e fileiras de tendas cinza. Hangares de metal para as Ospreys. Uma pista de pouso comprida, pintada de branco, onde um Pelicano estava descendo naquele momento. Torres de vigia em cada canto. Antenas apontando para o céu. E, no meio de tudo, a tenda de comando, maior que um salão, com a bandeira cinza da Baluarte balançando no alto.
+
+E gente. Muita gente. Soldados de todas as equipes andando de um lado para o outro, carregando caixas, consertando veículos, treinando em campos abertos. Os Autobots em modo de veículo estacionados numa fila na beira da estrada. O BT parado no portão norte. Ao longe, na praia, a fumaça da batalha que não tinha parado desde o desembarque.
+
+**Stannard:**
+
+— Isso... isso é um exército.
+
+**Darvus:**
+
+— Isso é uma cidade.
+
+**Caria:**
+
+— Isso é as duas coisas.
+
+O Arthur passou do lado deles. Parou. Ficou olhando também.
+
+Fazia um ano para eles. Para ele, fazia cem. Na última vez que tinha estado num acampamento da Baluarte em Dicathen, era na academia, antes de tudo. Antes da cripta. Antes de Epheotus. Antes do branco.
+
+**Sylvie (mentalmente):**
+
+*Papai. Tá cheirando a óleo de motor e comida.*
+
+**Arthur (mentalmente):**
+
+*Tá cheirando a casa.*
+
+### Os oito
+
+Foi no portão do acampamento que aconteceu.
+
+Eles estavam ali. Oito Custodes, em fila, na frente do portão. Ninguém tinha mandado. Ninguém tinha avisado que o grupo da vanguarda ia chegar por aquele lado. Mas eles estavam ali, do jeito que estavam sempre, imóveis, com as armaduras douradas brilhando no sol da manhã e as lanças de guardião apoiadas no chão.
+
+Os oito Custodes que tinham descido de Epheotus com as equipes da Baluarte. Os mesmos que tinham ficado meses na beira das masmorras da Clareira, segurando corredores sozinhos, sem dormir, sem reclamar. Os mesmos dois que tinham guardado a entrada da Cripta da Viúva enquanto o Varro descia.
+
+Os soldados de Dicathen pararam. Nunca tinham visto um Custode de perto. Ninguém tinha. Eram gigantes, maiores ainda que os Space Marines, de armadura dourada coberta de detalhes tão finos que pareciam joias, capas vermelhas compridas, rostos escondidos atrás de elmos altos com plumas.
+
+**Darvus (baixinho):**
+
+— São estátuas?
+
+**Caria (baixinho):**
+
+— Estátuas não respiram.
+
+**Darvus (baixinho):**
+
+— Eles tão respirando?
+
+**Caria (baixinho):**
+
+— Não sei. Mas não são estátuas.
+
+O Calado tinha parado. Do lado da Tessia. Olhando para os oito.
+
+E atrás dele, saindo do portal, em fila, de capa escura e lobo cinza impresso no braço, vieram os outros quatro. Os quatro Shadowkeepers que tinham entrado para a ALFA no branco. Eles também pararam. Do lado do Calado.
+
+Cinco de um lado. Oito do outro.
+
+Ninguém se mexeu.
+
+**Tessia (baixinho):**
+
+— Art. O que tá acontecendo?
+
+**Arthur (baixinho):**
+
+— Eu não sei.
+
+E era verdade. Em cem anos de branco, ele nunca tinha visto os Shadowkeepers e os Custodes no mesmo lugar. Os Custodes tinham ficado em Dicathen. Os Shadowkeepers, ou guardando a família dele no refúgio, ou dentro do branco.
+
+O Custode do meio deu um passo à frente.
+
+Era o mais alto dos oito. A armadura dele tinha uma faixa vermelha no peito, e a pluma do elmo era mais comprida que a dos outros. Ele andou até ficar a dois metros do Calado. E parou.
+
+Os dois se olharam. O Custode, de cima, por trás de um elmo dourado. O Shadowkeeper, de baixo, por trás de um elmo rachado.
+
+**Custode:**
+
+— Vigias da Noite.
+
+A voz dele era funda. Ressoava dentro do peito de quem ouvia, como um sino grande tocado longe.
+
+**Custode:**
+
+— Guardiões do Matador. Os que ficaram nas sombras dele quando mais ninguém ficou.
+
+O Calado não respondeu. Mas a cabeça dele se inclinou. Um centímetro.
+
+O Custode levantou a lança de guardião. Devagar. Até a lâmina apontar para o céu. Depois bateu o cabo no chão, uma vez.
+
+O barulho ecoou pelo acampamento inteiro.
+
+E atrás dele, os outros sete fizeram o mesmo. Sete lanças subindo ao mesmo tempo. Sete cabos batendo no chão, num único som.
+
+**Custode:**
+
+— Nós servimos ao Imperador. Não nos ajoelhamos a ninguém que não seja Ele. Não baixamos a lança a ninguém que não seja Ele.
+
+Ele tirou a mão direita da lança. E colocou ela, fechada em punho, no próprio peito, em cima do coração. Em cima da faixa vermelha.
+
+**Custode:**
+
+— Mas nós reconhecemos quem guarda.
+
+Os sete atrás dele fizeram o mesmo. Oito punhos fechados no peito dourado.
+
+**Custode:**
+
+— Na Cripta da Viúva, dois de nós guardaram a porta enquanto os filhos do Imperador desceram. Nós ouvimos o sargento Varro morrer pelo rádio, e não pudemos descer, porque a ordem era guardar a porta. Nós guardamos. É o que fazemos.
+
+Ele olhou para o Calado. Para a tira de capa queimada, com a linha verde, amarrada no braço dele.
+
+**Custode:**
+
+— Na toca do mutante, um de vocês ficou na frente de um fogo que derreteria a nossa armadura. Não tinha ordem. Não tinha porta. Ficou porque escolheu.
+
+Silêncio.
+
+**Custode:**
+
+— Isso é guardar.
+
+E então, devagar, o Custode do meio abaixou a cabeça. Não ajoelhou. Não baixou a lança. Só abaixou a cabeça, o elmo alto com a pluma vermelha inclinando para a frente.
+
+Os sete atrás dele também.
+
+O Calado ficou parado. Os quatro da ALFA, do lado dele, também.
+
+E então, os cinco Shadowkeepers fizeram uma coisa que ninguém no acampamento da Baluarte tinha visto em todos os anos de guerra, de dimensão em dimensão.
+
+Tiraram a mão do cabo das lâminas. E colocaram ela, fechada em punho, no peito.
+
+Do mesmo jeito que os Custodes.
+
+Ficaram assim, os treze, por um tempo que ninguém soube medir. Ouro de um lado. Sombra do outro. Os soldados de Dicathen em volta, sem respirar. O acampamento inteiro parado, porque alguém tinha avisado no rádio, e mais gente tinha vindo ver, e mais gente, até a entrada do portão estar cheia de soldados da Baluarte em silêncio.
+
+Depois, ao mesmo tempo, sem ninguém dar o sinal, os treze levantaram a cabeça.
+
+O Custode do meio voltou para a fila. Os oito pegaram as lanças e voltaram a ficar imóveis, como estátuas.
+
+E o Calado voltou para trás da Tessia. Do jeito de sempre.
+
+A Tessia olhou para ele.
+
+**Tessia (baixinho):**
+
+— O que foi isso?
+
+O Calado não respondeu.
+
+Mas, pela primeira vez desde que ela tinha conhecido ele, a Tessia viu as mãos dele tremerem. Só um pouco. Só por um segundo.
+
+### O nono olhar
+
+Só o Arthur viu o resto.
+
+Quando os oito Custodes voltaram para a fila, o do meio, o de faixa vermelha, não olhou para a frente de novo. Olhou para trás dos Shadowkeepers. Para o último homem que tinha saído do portal.
+
+Alto. Magro. Máscara cinza lisa, sem nenhum desenho. Olhos lavanda pelas fendas.
+
+O Custode ficou olhando para ele. Muito tempo. Mais tempo do que tinha olhado para o Calado.
+
+Os Custodes tinham ficado meses na base da Baluarte em frente ao castelo Indrath, antes de descer para Dicathen. Tinham visto o senhor dos dragões de perto, mais de uma vez. Tinham visto ele treinar com a ALFA, de roupa escura e lobo bordado no peito. Tinham visto ele perder para um garoto humano de catorze anos e pedir "posso tentar?".
+
+O Ampulheta parou. Olhou de volta para o Custode.
+
+E levantou um dedo. Devagar. Até a frente da máscara, na altura da boca.
+
+O Custode não se mexeu. Ficou parado mais um segundo. Depois, muito de leve, tão de leve que só quem estivesse olhando exatamente para ele teria visto, a pluma vermelha do elmo dele se inclinou para baixo. Um centímetro.
+
+E ele voltou a olhar para a frente.
+
+O Ampulheta seguiu andando pelo acampamento como qualquer soldado da ALFA, com as mãos atrás das costas.
+
+**Arthur (mentalmente):**
+
+*Sylv. Você viu?*
+
+**Sylvie (mentalmente):**
+
+*Vi. O moço dourado sabe quem é o vovô.*
+
+**Arthur (mentalmente):**
+
+*E não vai contar.*
+
+**Sylvie (mentalmente):**
+
+*Eles são bons em guardar coisa, papai. Portas. Gente. Segredo. É tudo a mesma coisa pra eles.*
+
+### O que o Arthur não sabia
+
+**Arthur:**
+
+— Ratchet.
+
+O Ratchet estava na tenda médica, a cinquenta metros do portão. Tinha visto tudo pela janela. Ainda estava olhando para lá quando o Arthur entrou.
+
+**Ratchet:**
+
+— Garoto. Você voltou. Loiro, ainda por cima. A Alice vai ter um infarto.
+
+**Arthur:**
+
+— Ratchet. O que foi aquilo?
+
+O Ratchet desligou a ferramenta que estava segurando. Se virou devagar.
+
+**Ratchet:**
+
+— Você sabe quantos anos os Custodes têm?
+
+**Arthur:**
+
+— Não.
+
+**Ratchet:**
+
+— Nem eu. Ninguém sabe. Eles são feitos pra durar. Pra servir a um homem que está sentado num trono de ouro há dez mil anos, num mundo que ninguém daqui conhece. Eles nunca baixam a cabeça. Nunca. Nem pro Slayer. Eles respeitam o Slayer, lutam do lado dele, obedecem as ordens dele em campo. Mas a cabeça, eles só baixam pro Imperador.
+
+**Arthur:**
+
+— E pros Shadowkeepers?
+
+**Ratchet:**
+
+— Agora, pelo visto, pros Shadowkeepers também.
+
+Ele olhou de novo pela janela.
+
+**Ratchet:**
+
+— Eu tô com a Baluarte há muito tempo, garoto. Mais do que você imagina. E nunca vi isso.
+
+**Arthur:**
+
+— Por que agora?
+
+O Ratchet pensou.
+
+**Ratchet:**
+
+— Porque um deles escolheu. Os Shadowkeepers sempre foram do Slayer. Guardavam ele, iam aonde ele ia, faziam o que ele mandava. Igual aos Custodes com o Imperador. Mas aquele lá, o de linha verde no braço, foi com a princesa sem ninguém mandar. E ficou na frente de um fogo sem ninguém mandar.
+
+Ele voltou a pegar a ferramenta.
+
+**Ratchet:**
+
+— Pra quem passou dez mil anos obedecendo, ver alguém escolher deve ser a coisa mais bonita do mundo.
+
+### O muro
+
+A Tessia pediu para ver o muro antes de qualquer outra coisa.
+
+O soldado alto da SIERRA levou ela. O Arthur foi junto. O Calado também.
+
+O muro estava do jeito que o Kratos tinha visto, meses antes. Chapas de metal soldadas, da altura de dois homens, cheias de nomes. Alguns gravados fundo, com cuidado. Outros riscados às pressas, com a ponta de uma faca. Nomes de muitos mundos. Nomes que a Tessia não conseguia ler, em letras que ela nunca tinha visto.
+
+E, do lado deles, como sempre, dois Space Marines da OSCAR, com panos na mão.
+
+O Aurel e o Sabinus pararam de limpar quando viram o Arthur.
+
+**Aurel:**
+
+— Leywin.
+
+**Arthur:**
+
+— Aurel. Sabinus.
+
+Ninguém falou mais nada por um tempo.
+
+O Arthur foi até a chapa do meio e encostou os dedos nos três nomes. VARRO. LUCAN. DECIMUS. O metal estava frio. Igual da última vez.
+
+**Sabinus:**
+
+— A gente soube. Que você lutava por ele. O espartano contou.
+
+**Arthur:**
+
+— Todo dia. Por cem anos.
+
+**Aurel:**
+
+— Ele ia dizer que você é um idiota. Que um homem não luta pelo morto. Luta pelo vivo que o morto deixou.
+
+**Arthur:**
+
+— Eu sei. Eu aprendi isso no ano noventa.
+
+O Sabinus riu. Um som estranho, saindo de dentro de uma armadura daquele tamanho.
+
+**Sabinus:**
+
+— Ele ia gostar de você.
+
+A Tessia tirou o papel dobrado do bolso de dentro da armadura. Os dez nomes. Escritos com carvão, na letra mais bonita que ela sabia.
+
+**Tessia:**
+
+— Eles não eram da Baluarte.
+
+O Aurel olhou para o papel. Depois para ela.
+
+**Tessia:**
+
+— Eram de Dicathen. Morreram na emboscada dos gnolls, um dia antes da toca. O soldado da SIERRA disse que podia...
+
+**Aurel:**
+
+— Morreram do nosso lado?
+
+**Tessia:**
+
+— Morreram.
+
+**Aurel:**
+
+— Contra a mesma coisa?
+
+**Tessia:**
+
+— Contra a mesma coisa.
+
+O Aurel pegou o papel. Com cuidado. A mão dele era tão grande que o papel parecia um selo. Ele leu os dez nomes, um por um, mexendo os lábios.
+
+Depois tirou uma faca do cinto. Uma faca de combate, comprida, de lâmina escura. E entregou para a Tessia, com o cabo virado para ela.
+
+**Aurel:**
+
+— Então grava você.
+
+A Tessia olhou para a faca.
+
+**Tessia:**
+
+— Eu?
+
+**Aurel:**
+
+— Você trouxe eles. Você grava. É assim que a gente faz.
+
+Ela pegou a faca. Era pesada. Muito mais pesada do que parecia.
+
+E, numa chapa nova, embaixo dos nomes de Varro, Lucan e Decimus, a Tessia Eralith gravou dez nomes de Dicathen. Devagar. Um de cada vez. Com a mão tremendo no primeiro, menos no segundo, firme a partir do terceiro.
+
+Teo foi o último.
+
+Quando terminou, ela devolveu a faca. O Aurel guardou no cinto. O Sabinus passou o pano em cima dos nomes novos, tirando a poeira de metal.
+
+**Sabinus:**
+
+— Pronto. Agora eles são nossos também.
+
+A Tessia não conseguiu responder. O Arthur colocou a mão no ombro dela. Ela deixou.
+
+Atrás deles, o Calado ficou olhando para os nomes por muito tempo. Depois levantou a mão e encostou os dedos no último deles. Teo. Do mesmo jeito que o Arthur tinha encostado em Varro.
+
+### A QUEBEC e a BRAVO
+
+A Kathyln achou o Arthur antes que ele achasse ela.
+
+Ele estava saindo do muro, com a Tessia, quando um vento frio passou pelo meio dos dois. Frio de inverno, no meio de uma tarde quente. O Arthur virou a cabeça antes do frio chegar, e viu a princesa de Sapin parada no meio da rua do acampamento, de uniforme cinza, cabelo curto, com o floco de neve atravessado por uma faca no braço.
+
+**Kathyln:**
+
+— Arthur.
+
+**Arthur:**
+
+— Kathyln. Você cortou o cabelo.
+
+**Kathyln:**
+
+— Você pintou o seu.
+
+**Arthur:**
+
+— Não pintei. Foi o tempo.
+
+A Kathyln levantou uma sobrancelha. Era um gesto tão parecido com o do Vergil que o Arthur quase riu.
+
+**Kathyln:**
+
+— Um ano deixa alguém loiro?
+
+**Arthur:**
+
+— Cem deixam.
+
+Ela ficou quieta um momento. Depois estendeu a mão, do jeito formal, de princesa, que ela fazia na academia. O Arthur apertou. A mão dela estava gelada.
+
+**Kathyln:**
+
+— Seja bem-vindo de volta, comandante.
+
+**Arthur:**
+
+— Eu não sou comandante de ninguém.
+
+**Kathyln:**
+
+— Na QUEBEC dizem que vai ser. Ninguém sabe do quê. Mas dizem.
+
+Atrás dela, correndo, sujo de lama até os joelhos, vinha o Curtis Glayder. Parou do lado da irmã, respirando pesado, com o emblema da BRAVO no braço e um olho roxo.
+
+**Curtis:**
+
+— Arthur! Eu soube! Eu soube no rádio! A BRAVO toda soube!
+
+**Arthur:**
+
+— Curtis. Que olho é esse?
+
+**Curtis:**
+
+— Treino. O capitão da BRAVO diz que eu sou o pior aluno que ele já teve.
+
+**Arthur:**
+
+— E você?
+
+**Curtis:**
+
+— Eu digo que ainda não desisti.
+
+O Arthur olhou para ele. O príncipe que tinha brigado com ele na academia, mimado, orgulhoso, com medo de tudo. Agora coberto de lama, com um olho roxo, sorrindo como se o olho roxo fosse uma medalha.
+
+**Arthur:**
+
+— Isso é a coisa mais BRAVO que eu já ouvi.
+
+O Curtis ficou tão vermelho que o olho roxo quase sumiu.
+
+### A promessa do Chief
+
+O Master Chief estava na tenda de comando, de pé na frente da mesa holográfica, do jeito de sempre. A Tessia entrou sozinha.
+
+**Tessia:**
+
+— Chief.
+
+O capacete dourado virou para ela.
+
+**Master Chief:**
+
+— Tessia.
+
+**Tessia:**
+
+— Você prometeu que ia me avisar. Antes de todo mundo.
+
+**Master Chief:**
+
+— Prometi.
+
+**Tessia:**
+
+— Ele mesmo avisou. Na toca. No meio de uma horda inteira. Disse "Tess", do meu lado, como se fosse uma terça-feira qualquer.
+
+O Master Chief ficou em silêncio um momento.
+
+**Master Chief:**
+
+— Eu disse ao Shockwave que, se eu não conseguisse, ele mesmo avisava.
+
+**Tessia:**
+
+— Então você cumpriu.
+
+**Master Chief:**
+
+— Cumpri do jeito que deu.
+
+A Tessia sorriu.
+
+**Tessia:**
+
+— Foi o melhor jeito.
+
+Ela virou para sair. Parou na porta.
+
+**Tessia:**
+
+— Chief. Obrigada pelo comunicador. Eu usei. Numa noite. Pra uma coisa pequena.
+
+**Master Chief:**
+
+— Eu sei. O Shockwave apagou o registro.
+
+**Tessia:**
+
+— Então como você sabe?
+
+**Master Chief:**
+
+— Porque ele ficou três dias mais quieto do que o normal.
+
+### O espartano
+
+O Kratos chegou da praia no fim da tarde.
+
+Estava sujo de areia e de sangue que não era dele. O Leviatã nas costas. A cara de sempre, fechada, de quem não tinha dormido. Entrou no acampamento pelo portão oeste, passou pela tenda de comando sem parar, e foi direto para onde o Arthur estava, sentado com a Tessia na beira de um campo de treino.
+
+Parou na frente dele.
+
+O Arthur levantou.
+
+Os dois ficaram se olhando. O Kratos de cima a baixo. Para o cabelo loiro. Para os ombros. Para a pedra no pescoço. Para os olhos.
+
+**Kratos:**
+
+— Por que você luta?
+
+O Arthur não precisou pensar.
+
+**Arthur:**
+
+— Porque eu posso. E porque, se eu não lutar, alguém que não pode vai ter que lutar no meu lugar.
+
+**Kratos:**
+
+— Ainda é suficiente?
+
+**Arthur:**
+
+— Ainda.
+
+O Kratos ficou parado mais um momento. Depois colocou a mão no ombro do Arthur. Uma mão enorme, pesada, que cobria o ombro inteiro.
+
+**Kratos:**
+
+— Bom.
+
+E foi tudo. Ele tirou a mão e foi embora, na direção do refeitório.
+
+A Tessia ficou olhando, sem entender.
+
+**Tessia:**
+
+— Só isso?
+
+**Arthur:**
+
+— Só isso.
+
+**Tessia:**
+
+— Ele não te via fazia um ano. Você não via ele fazia... noventa e oito anos? E só isso?
+
+O Arthur sorriu.
+
+**Arthur:**
+
+— Pro Kratos, isso foi um abraço de meia hora.
+
+Lá longe, já quase entrando no refeitório, o Kratos parou. Virou meio corpo.
+
+**Kratos:**
+
+— A sua mãe mandou cortar o cabelo.
+
+**Arthur:**
+
+— Eu sei!
+
+**Kratos:**
+
+— Corta.
+
+E entrou.
+
+<!-- fim do capítulo 63 -->
+## Capítulo 64 — O general de três olhos
+
+### O velho elfo
+
+O Virion mandou chamar o Arthur na manhã seguinte.
+
+Não mandou mensageiro. Mandou a Varay. A Lança atravessou o acampamento da Baluarte a pé, sozinha, de armadura branca e cabelo preso, e os soldados abriam caminho para ela sem precisar de ordem, porque todo mundo ali sabia quem ela era. Ela achou o Arthur no campo de treino, assistindo o Darvus ficar parado na frente do Vergil pela segunda manhã seguida.
+
+**Varay:**
+
+— Leywin.
+
+**Arthur:**
+
+— General.
+
+A Varay olhou para ele de cima a baixo. Demorou no cabelo.
+
+**Varay:**
+
+— A princesa Kathyln me disse que você tinha voltado diferente. Ela não disse que era tanto.
+
+**Arthur:**
+
+— Ninguém diz.
+
+**Varay:**
+
+— O comandante quer te ver.
+
+**Arthur:**
+
+— Agora?
+
+**Varay:**
+
+— Ele não dormiu. Desde que o rádio da Baluarte avisou que você saiu. Acho que agora.
+
+O castelo flutuante estava do mesmo jeito. Os corredores de pedra branca, as janelas altas, os guardas elfos que olhavam para o Arthur e depois olhavam de novo, sem acreditar no que estavam vendo. A Varay levou ele até a porta do escritório do Virion, bateu duas vezes, e foi embora sem entrar.
+
+O Arthur abriu a porta.
+
+O Virion Eralith estava de pé na frente da janela, de costas, com as mãos cruzadas atrás do corpo. Parecia mais magro. Mais velho. O cabelo, que sempre tinha sido branco, estava mais ralo nas têmporas. O manto de comandante estava pendurado numa cadeira, como se ele tivesse tirado e esquecido de colocar de novo.
+
+Ele virou.
+
+E ficou parado.
+
+Os dois se olharam por muito tempo. O velho elfo que tinha ensinado o Arthur a usar a vontade de besta, quando ele tinha oito anos, numa clareira de Elenoir, batendo nele com um galho toda vez que ele errava. E o rapaz de vinte anos, loiro, com a pedra pulsando no peito, que tinha vivido mais anos do que o velho elfo.
+
+**Virion:**
+
+— Arthur.
+
+**Arthur:**
+
+— Vovô Virion.
+
+O Virion fechou os olhos. Quando abriu de novo, estavam molhados.
+
+**Virion:**
+
+— Fazia muito tempo que você não me chamava assim.
+
+**Arthur:**
+
+— Fazia cem anos.
+
+O Virion riu. Um riso curto, quebrado. Depois atravessou o escritório em três passos e abraçou o Arthur. Forte. Do jeito que abraçava a Tessia quando ela era pequena e voltava de algum lugar perigoso.
+
+**Virion:**
+
+— Cem anos. O Aldir me disse. Eu não acreditei. Achei que era uma das coisas impossíveis daquele homem de armadura verde.
+
+**Arthur:**
+
+— Era uma das coisas impossíveis dele.
+
+**Virion:**
+
+— E você sobreviveu.
+
+**Arthur:**
+
+— Com muita ajuda.
+
+O Virion se afastou. Segurou o Arthur pelos ombros, com os braços esticados, e olhou para ele como quem olha um quadro.
+
+**Virion:**
+
+— Você tá parecendo o seu pai. Quando ele era jovem. Antes de ficar gordo.
+
+**Arthur:**
+
+— Ele não ficou gordo.
+
+**Virion:**
+
+— Ficou um pouco.
+
+**Arthur:**
+
+— Um pouco.
+
+Os dois riram. E, pela primeira vez desde que tinha saído do branco, o Arthur sentiu uma coisa que não tinha sentido nem com a Tessia, nem com os Chifres, nem com o Kratos. Sentiu que tinha um avô. Não de sangue. Mas tinha.
+
+### O que o comandante perguntou
+
+Sentaram. O Virion serviu chá. O Arthur bebeu, e era o primeiro chá de verdade que ele tomava em cem anos, e quase chorou por causa disso.
+
+**Virion:**
+
+— A minha neta está viva por sua causa.
+
+**Arthur:**
+
+— Ela tá viva por causa de um Shadowkeeper que escolheu ir com ela. E de quatro soldados da SIERRA que seguraram uma linha de cinquenta metros. E dos Chifres. E dela mesma, que é teimosa demais pra morrer.
+
+**Virion:**
+
+— Mas você chegou.
+
+**Arthur:**
+
+— Cheguei.
+
+O Virion girou a xícara nas mãos.
+
+**Virion:**
+
+— Eu deixei ela ir. Para as masmorras. Depois de mostrar uma gravação de duzentos soldados morrendo. Ela viu tudo e disse que queria ir mesmo assim.
+
+**Arthur:**
+
+— Eu sei. O Kratos me contou. Disse que foi conselho dele.
+
+**Virion:**
+
+— Foi. O espartano subiu na minha varanda e me disse que, se eu não deixasse, ela ia sem eu deixar. E que ia sem ninguém do lado.
+
+Ele tomou um gole de chá.
+
+**Virion:**
+
+— Ele estava certo. E eu odiei ele por estar certo durante nove meses.
+
+**Arthur:**
+
+— O Kratos tem esse efeito.
+
+O Virion colocou a xícara na mesa.
+
+**Virion:**
+
+— Arthur. Eu preciso te perguntar uma coisa. Como comandante, não como avô.
+
+**Arthur:**
+
+— Pergunta.
+
+**Virion:**
+
+— O que você é agora?
+
+O Arthur ficou quieto.
+
+**Virion:**
+
+— Eu não pergunto do cabelo. Nem da idade. Eu pergunto da guerra. A frota de Alacrya está na nossa praia. Trinta e dois navios ainda no mar. As masmorras cheias de mutantes. Os anões em rebelião. E eu tenho uma armada de outro mundo acampada fora da minha cidade, que não responde a mim, e um garoto que voltou de cem anos de treino com o homem mais perigoso que eu já vi. Eu preciso saber. Você vai lutar por Dicathen? Ou vai lutar pela Baluarte?
+
+O Arthur pensou. Pensou de verdade, do jeito que o Kratos tinha ensinado. Ficando quieto até a resposta vir sozinha.
+
+**Arthur:**
+
+— Eu vou lutar pela minha família. Pela Tessia. Por você. Pela Ellie, que tem dez anos e quer ser arqueira. Pelos noventa e quatro que voltaram da toca e pelos dez que não voltaram.
+
+Ele olhou pela janela. Lá embaixo, depois da cidade, dava para ver o acampamento cinza.
+
+**Arthur:**
+
+— Isso é Dicathen. E a Baluarte tá lutando pela mesma coisa. Eu não preciso escolher. Ninguém lá embaixo vai me pedir pra escolher.
+
+O Virion ficou olhando para ele muito tempo.
+
+**Virion:**
+
+— Você parece aquele homem. O Optimus. O grande, de metal. Ele me disse uma coisa parecida, uma vez. Que a Baluarte não luta por um lado. Luta pelos que não podem lutar.
+
+**Arthur:**
+
+— Ele me disse isso também. Muitas vezes.
+
+**Virion:**
+
+— Então ele ensinou bem.
+
+### O conselho
+
+À tarde, o conselho se reuniu.
+
+A mesma sala de antes, a mesma mesa. O rei Blaine e a rainha Priscilla de um lado. O rei Alduin e a rainha Merial do outro. O Virion na cabeceira. As Lanças que estavam na cidade: a Varay, o Bairon. O Gideon, dessa vez de roupa limpa e cabelo menos chamuscado.
+
+E encostados na parede do fundo, ocupando mais espaço do que todo o resto junto: o Master Chief, o Kratos, o Optimus Prime, abaixado para caber, e o Doom Slayer.
+
+E, um pouco afastado deles, quase no canto, um soldado de máscara cinza, de braços cruzados.
+
+O Arthur estava sentado do lado do Virion. Era a primeira vez que ele sentava naquela mesa. Os reis olhavam para ele de um jeito que ele conhecia bem, da outra vida. O jeito de quem está tentando medir quanto vale uma peça nova no tabuleiro.
+
+**Blaine:**
+
+— Então esse é o garoto.
+
+**Virion:**
+
+— Esse é o Arthur Leywin.
+
+**Blaine:**
+
+— O garoto que matou um mutante classe S sem espada.
+
+**Arthur:**
+
+— Eu não matei sozinho.
+
+**Blaine:**
+
+— Os relatórios dizem que você ficou em cima da cabeça dele.
+
+**Arthur:**
+
+— Depois que ela caiu. Eu precisava de um lugar alto pra ver se todo mundo tava vivo.
+
+O rei Blaine ficou olhando para ele, sem saber se aquilo era uma piada. A rainha Priscilla escondeu um sorriso atrás da mão.
+
+**Alduin:**
+
+— Leywin. A minha filha me escreveu ontem à noite. Pela primeira vez em nove meses, a carta tinha mais de três linhas.
+
+**Arthur:**
+
+— Majestade.
+
+**Alduin:**
+
+— Ela disse que você chegou na hora.
+
+**Arthur:**
+
+— Eu cheguei quarenta minutos atrasado. Se o Shadowkeeper não tivesse ficado na frente daquele fogo, eu ia ter chegado tarde demais.
+
+O Alduin ficou quieto. A Merial, do lado dele, colocou a mão em cima da dele, na mesa.
+
+**Merial:**
+
+— Então nós devemos a ele também.
+
+**Arthur:**
+
+— Ele não vai querer. Ele não fala. Mas a Tessia costurou a capa dele uma vez. Acho que isso já pagou tudo.
+
+A Merial olhou para ele com uma cara que ele não conseguiu ler. Depois, devagar, sorriu.
+
+**Merial:**
+
+— Eu ensinei ela a costurar.
+
+**Arthur:**
+
+— Eu sei. Ela me contou.
+
+O rei Blaine bateu os dedos na mesa, impaciente.
+
+**Blaine:**
+
+— Tudo isso é muito bonito. Mas eu tenho trinta e dois navios chegando na minha praia. Eu quero saber o que a Baluarte vai fazer com eles.
+
+Todo mundo olhou para a parede do fundo.
+
+O Doom Slayer não se mexeu. Não respondeu. O visor continuou virado para a janela, para o mar.
+
+O silêncio ficou tão comprido que o rei Blaine começou a ficar vermelho.
+
+**Master Chief:**
+
+— Ele já respondeu, majestade.
+
+**Blaine:**
+
+— Ele não disse nada!
+
+**Master Chief:**
+
+— Exatamente.
+
+O rei Blaine abriu a boca. A rainha Priscilla colocou a mão no braço dele. Ele fechou.
+
+### Três olhos
+
+O Aldir chegou no meio da reunião.
+
+A porta abriu sem ninguém bater, e ele entrou do jeito que sempre entrava, sem pressa, como se o tempo dos outros não fosse problema dele. Alto, com o terceiro olho na testa fechado, como quase sempre. A capa de general nas costas.
+
+**Aldir:**
+
+— Perdão pelo atraso. A costa sul precisava de mim.
+
+**Virion:**
+
+— Aldir. O Arthur voltou.
+
+**Aldir:**
+
+— Eu soube.
+
+Ele olhou para o Arthur. Um olhar longo, de cima a baixo, que demorou no cabelo, na pedra, nos olhos. O Arthur sentiu o olhar dele como uma mão passando pela pele. O Aldir estava lendo. Do mesmo jeito que o Kezess tinha ensinado o Arthur a ler.
+
+**Aldir:**
+
+— Cem anos.
+
+**Arthur:**
+
+— Cem anos.
+
+**Aldir:**
+
+— Funcionou.
+
+**Arthur:**
+
+— Funcionou.
+
+O Aldir assentiu. E então, enquanto atravessava a sala para ocupar o lugar dele atrás da cadeira do Virion, ele virou a cabeça para a parede do fundo. Para a Baluarte. Para o Master Chief, o Kratos, o Optimus, o Slayer.
+
+E para o soldado de máscara cinza no canto.
+
+O Aldir parou.
+
+Parou no meio do passo, com um pé no ar, por um instante tão curto que ninguém na sala percebeu. Ninguém, menos o Arthur. E o Slayer.
+
+E o terceiro olho, na testa do Aldir, que estava fechado havia meses, abriu.
+
+Só por um segundo. Uma fenda dourada, brilhante, olhando direto para os olhos lavanda atrás da máscara cinza.
+
+Depois fechou.
+
+O Aldir terminou o passo. Chegou atrás da cadeira do Virion. Cruzou as mãos nas costas.
+
+E, pelo resto da reunião, que durou mais duas horas, não falou mais nenhuma palavra.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+**Arthur (mentalmente):**
+
+*Eu vi.*
+
+**Sylvie (mentalmente):**
+
+*Ele sabe.*
+
+**Arthur (mentalmente):**
+
+*Claro que sabe. Ele serviu o Kezess por milhares de anos.*
+
+**Sylvie (mentalmente):**
+
+*E o que ele vai fazer?*
+
+O Arthur olhou para o Slayer. O Slayer não tinha se mexido. Mas o visor estava virado para o Aldir. E a mão de luva verde estava apoiada, de leve, no cabo do Crucible.
+
+**Arthur (mentalmente):**
+
+*Eu não sei.*
+
+### O telhado
+
+A reunião acabou ao pôr do sol.
+
+O Aldir saiu primeiro. Não foi para os aposentos dele. Subiu. Pela escada estreita que levava ao telhado do castelo flutuante, o lugar mais alto de Etistin, onde o vento batia tão forte que nenhum guarda ficava.
+
+O Ampulheta subiu atrás dele, um minuto depois.
+
+O Arthur subiu atrás dos dois, dois minutos depois. Não por desconfiança. Por causa do olhar do Slayer, quando a reunião acabou, que tinha dito sem palavras: vai.
+
+Ele parou na porta do telhado, escondido na sombra da escada. Não precisou chegar mais perto. O vento trazia as vozes.
+
+O Aldir estava de joelhos.
+
+No telhado de pedra branca, com a capa de general batendo no vento, de cabeça baixa, com uma mão no chão e a outra no peito. O terceiro olho aberto. Os outros dois fechados.
+
+**Aldir:**
+
+— Senhor Indrath.
+
+O Ampulheta ficou parado na frente dele. Não tirou a máscara.
+
+**Ampulheta:**
+
+— Levanta.
+
+**Aldir:**
+
+— Senhor...
+
+**Ampulheta:**
+
+— Levanta, Aldir. Aqui eu não sou o senhor de ninguém.
+
+O Aldir levantou a cabeça. Mas não levantou do chão.
+
+**Aldir:**
+
+— O tratado. O senhor assinou o tratado com Agrona. Nenhum asura entra na guerra de Dicathen. Eu estou aqui porque o senhor me mandou para observar, e só para observar. E agora o senhor...
+
+**Ampulheta:**
+
+— O tratado diz que nenhum asura entra na guerra.
+
+Ele cruzou os braços.
+
+**Ampulheta:**
+
+— Não diz nada sobre soldados da Baluarte.
+
+O Aldir ficou olhando para ele.
+
+**Aldir:**
+
+— Isso é...
+
+**Ampulheta:**
+
+— Uma brecha. Eu sei. Foi o Slayer quem achou. Na base em frente ao meu castelo. Ele disse que um soldado da Baluarte não tem clã, não tem raça e não tem nome. Só tem codinome. E que codinome se ganha.
+
+Ele levantou a mão e tocou a máscara cinza.
+
+**Ampulheta:**
+
+— Eu ganhei o meu numa toca de mutante, segurando uma pedra em cima de um humano de perna quebrada. Ninguém em Epheotus sabe que eu saí. Para eles, o senhor dos dragões está meditando na torre mais alta do castelo Indrath. O Windsom cuida disso.
+
+O Aldir fechou os três olhos. Respirou fundo.
+
+**Aldir:**
+
+— Se o Agrona descobrir...
+
+**Ampulheta:**
+
+— O Agrona vai descobrir muitas coisas nos próximos dias. Essa vai ser a menor delas.
+
+Silêncio. Só o vento.
+
+**Aldir:**
+
+— Por quê, senhor? Depois de milênios. Por que agora?
+
+O Ampulheta demorou para responder. Olhou para o horizonte, para o mar, para os navios na praia, para a fumaça.
+
+**Ampulheta:**
+
+— Porque um garoto humano de catorze anos me "matou" num treino. E depois sentou do meu lado e me perguntou se eu estava bem.
+
+Ele baixou a mão.
+
+**Ampulheta:**
+
+— Porque a minha neta, a Sylvie, escolheu ele. E ele escolheu ela. E eu passei a vida inteira escolhendo por todo mundo. Achei que era hora de aprender como é ser escolhido.
+
+O Aldir não respondeu. Ficou de joelhos mais um tempo, olhando para o chão de pedra. Depois, devagar, levantou.
+
+**Aldir:**
+
+— O que o senhor quer de mim?
+
+**Ampulheta:**
+
+— Que você não me chame de senhor.
+
+**Aldir:**
+
+— E?
+
+**Ampulheta:**
+
+— E que continue fazendo o que faz. General das Lanças. Mestre da princesa. Observador de Epheotus. Nada mudou.
+
+**Aldir:**
+
+— Tudo mudou.
+
+**Ampulheta:**
+
+— Para mim. Não para você.
+
+O Aldir olhou para a máscara cinza por muito tempo. Depois fez uma coisa que o Arthur nunca tinha visto ele fazer.
+
+Sorriu.
+
+**Aldir:**
+
+— Ampulheta.
+
+**Ampulheta:**
+
+— Ampulheta.
+
+**Aldir:**
+
+— Combina.
+
+Ele passou pelo Ampulheta e foi até a escada. Parou do lado do Arthur, na sombra, sem olhar para ele.
+
+**Aldir:**
+
+— Você ouviu tudo.
+
+**Arthur:**
+
+— Ouvi.
+
+**Aldir:**
+
+— Então você também guarda.
+
+**Arthur:**
+
+— Guardo.
+
+O Aldir desceu. O Arthur ficou na sombra da escada. Lá fora, no telhado, o Ampulheta continuava olhando para o mar, com as mãos atrás das costas.
+
+### A aluna
+
+Na manhã seguinte, o Aldir foi até o acampamento da Baluarte.
+
+Era a primeira vez que ele pisava ali. Os soldados da Baluarte olharam para ele com curiosidade, mas sem medo. Já tinham visto asuras de perto. Tinham passado meses morando na frente do castelo de um.
+
+Ele achou a Tessia no campo de treino, do lado do grupo dela. O Darvus estava parado na frente do Vergil de novo. A Caria e o Stannard estavam assistindo. O Calado, atrás deles, do jeito de sempre.
+
+**Aldir:**
+
+— Princesa.
+
+A Tessia levantou tão rápido que quase derrubou o Stannard.
+
+**Tessia:**
+
+— Mestre Aldir.
+
+**Aldir:**
+
+— Você usou a segunda fase da sua vontade na toca.
+
+A Tessia ficou pálida.
+
+**Tessia:**
+
+— Eu... eu comecei a usar. Não terminei. O Arthur chegou antes.
+
+**Aldir:**
+
+— Eu senti daqui. Da costa sul. Senti a vontade de besta da guardiã da madeira anciã subir pela sua espinha. Por um segundo.
+
+**Tessia:**
+
+— Eu não tinha escolha. O Calado ia morrer. Todo mundo ia morrer.
+
+**Aldir:**
+
+— Eu sei.
+
+Ele olhou para ela. Os dois olhos normais. O terceiro fechado.
+
+**Aldir:**
+
+— Por isso eu vim. Até agora, eu te ensinei nas horas vagas. Quando a guerra deixava. Uma lição aqui, outra ali, sempre dizendo para você não usar o que ainda não controla.
+
+**Tessia:**
+
+— Eu lembro.
+
+**Aldir:**
+
+— Isso acabou. A guerra não vai mais deixar horas vagas. E você não vai poder escolher não usar. Então você vai aprender a controlar.
+
+A Tessia ficou parada.
+
+**Tessia:**
+
+— O senhor... o senhor vai me treinar? De verdade?
+
+**Aldir:**
+
+— Toda manhã. Antes do sol. Aqui, no acampamento da Baluarte, onde ninguém vai se assustar quando a madeira anciã acordar. Até a guerra acabar ou até você não precisar mais de mim.
+
+Ele virou a cabeça. Olhou para o Vergil, parado na frente do Darvus.
+
+**Aldir:**
+
+— O espadachim de azul pode emprestar o campo. Imagino.
+
+**Vergil:**
+
+— Não.
+
+**Dante (de longe):**
+
+— Pode sim!
+
+**Vergil:**
+
+— ...Pode.
+
+A Tessia olhou para o Arthur, que estava sentado num caixote, assistindo tudo com uma caneca de café na mão.
+
+**Tessia:**
+
+— Você sabia?
+
+**Arthur:**
+
+— Não.
+
+**Tessia:**
+
+— Mentiroso.
+
+**Arthur:**
+
+— Eu não sabia que ele ia vir hoje. Eu sabia que ele ia vir.
+
+O Aldir já estava indo embora. Parou do lado do caixote do Arthur.
+
+**Aldir (baixinho):**
+
+— Um soldado de máscara cinza me disse ontem que eu devia continuar fazendo o que eu faço. Mestre da princesa, entre outras coisas.
+
+**Arthur (baixinho):**
+
+— E você vai obedecer?
+
+**Aldir (baixinho):**
+
+— Ele disse que não era o senhor de ninguém. Então não é ordem.
+
+Ele olhou para a Tessia, que estava contando para o grupo, rápido, de olhos brilhando, que ia treinar com o general das Lanças.
+
+**Aldir (baixinho):**
+
+— É só uma boa ideia.
+
+### O mago na nave
+
+O Stannard subiu para a Infinity no fim da tarde, num Pelicano, sentado entre dois soldados da LIMA, segurando a bandoleira vazia no colo como quem segura uma criança.
+
+Ele não falou nada durante a subida. Ficou com o rosto colado na janela, vendo Etistin ficar pequena lá embaixo, depois a costa, depois o mar inteiro, até o céu ficar azul-escuro e as estrelas aparecerem no meio da tarde.
+
+E então a Infinity.
+
+Ela apareceu na frente do Pelicano como uma montanha deitada no céu. Cinza, comprida, tão grande que a janela não conseguia mostrar ela inteira. Luzes acesas ao longo do casco. Hangares abertos, com naves menores entrando e saindo como abelhas numa colmeia.
+
+**Stannard:**
+
+— Ela é maior que Xyrus.
+
+**Soldado da LIMA:**
+
+— Ela é maior que muita coisa.
+
+O Ratchet estava esperando no hangar. Olhou para o Stannard de cima a baixo, com o olho de médico que não perdia nada.
+
+**Ratchet:**
+
+— Você é o mago do núcleo rachado.
+
+**Stannard:**
+
+— Sou.
+
+**Ratchet:**
+
+— E o da bandoleira.
+
+**Stannard:**
+
+— Também.
+
+**Ratchet:**
+
+— Ótimo. Eu fico com o núcleo. O Shockwave fica com a bandoleira. Não briguem por você.
+
+O exame durou duas horas. O Stannard ficou deitado numa maca de metal, com luzes azuis passando pelo peito dele, ouvindo o Ratchet resmungar sozinho. No fim, o Ratchet desligou a máquina e ficou olhando para uma tela por muito tempo.
+
+**Ratchet:**
+
+— O garoto Leywin tinha razão. Não é deformação. É uma cicatriz. Uma fera bateu em você com mana quando você era pequeno, e o núcleo cresceu em volta da ferida, torto.
+
+**Stannard:**
+
+— Dá pra consertar?
+
+**Ratchet:**
+
+— Consertar, não. Mas dá pra ajudar a fechar. Devagar. Uma sessão por semana, durante um ano, talvez dois. No fim, você vai guardar mais mana do que guarda hoje. Não sei quanto. Mas mais.
+
+O Stannard ficou quieto. Depois cobriu o rosto com o braço que não estava enfaixado.
+
+**Stannard:**
+
+— Ninguém nunca disse "dá pra ajudar".
+
+**Ratchet:**
+
+— Então ninguém nunca olhou direito.
+
+Quando ele saiu da sala, o Shockwave estava esperando no corredor, com a bandoleira dele na mão. Os vinte e quatro buracos estavam diferentes. O couro tinha sido trocado por um material cinza, flexível, e em volta de cada buraco tinha um anel de metal fino, gravado com linhas que brilhavam fraco.
+
+**Shockwave:**
+
+— Cada anel estabiliza o núcleo dentro dele. Você vai poder guardar feitiços com o dobro da carga sem risco de explosão prematura. E o coice no seu braço vai diminuir quarenta por cento.
+
+O Stannard pegou a bandoleira. As mãos dele tremiam.
+
+**Stannard:**
+
+— Quanto eu te devo?
+
+O olho vermelho do Shockwave piscou devagar.
+
+**Shockwave:**
+
+— Mostre os seus cálculos de armazenamento de feitiço. Eu nunca vi ninguém fazer isso sem tecnologia. Isso basta.
+
+### O corte
+
+Naquela noite, o Gaz cortou o cabelo do Arthur.
+
+Foi na frente da tenda da ALFA, com uma tesoura que ninguém sabia de onde tinha saído, o Arthur sentado num balde virado e metade da 141 em volta dando palpite.
+
+**Soap:**
+
+— Mais curto do lado.
+
+**Ghost:**
+
+— Deixa comprido em cima.
+
+**Price:**
+
+— Corta tudo, Gaz. A mãe dele mandou.
+
+**Dante:**
+
+— Não corta! O loiro é marca registrada agora!
+
+**Gaz:**
+
+— Se todo mundo calar a boca, eu corto direito.
+
+Ninguém calou a boca. O Gaz cortou mesmo assim. Quando terminou, o cabelo estava curto nos lados e um pouco mais comprido em cima, ainda loiro, mas sem cair nos olhos.
+
+O Arthur passou a mão na cabeça.
+
+**Arthur:**
+
+— Ficou bom?
+
+**Gaz:**
+
+— Ficou loiro.
+
+**Arthur:**
+
+— Isso eu sei.
+
+**Gaz:**
+
+— Então ficou bom.
+
+O Shockwave tirou uma foto pelo drone que estava pairando em cima do acampamento e mandou para o comunicador da Alice Leywin.
+
+A resposta veio três segundos depois.
+
+**Shockwave (pelo comunicador):**
+
+— Mensagem do refúgio. Cito: "Melhorou. Agora traz ele pra casa."
+
+O Arthur olhou para o Slayer, que estava sentado num caixote de munição perto da tenda, de costas para todo mundo, como sempre.
+
+**Arthur:**
+
+— Slayer.
+
+**Doom Slayer:**
+
+— Amanhã.
+
+**Arthur:**
+
+— Eu nem perguntei.
+
+**Doom Slayer:**
+
+— Não precisava.
+
+<!-- fim do capítulo 64 -->
+## Capítulo 65 — Em casa
+
+### O portão de pedra
+
+O portal abriu na beira da clareira, no meio da manhã, e o Arthur ficou parado do outro lado dele por um tempo antes de atravessar.
+
+**Sylvie (mentalmente):**
+
+*Papai. Você tá com medo.*
+
+**Arthur (mentalmente):**
+
+*Um pouco.*
+
+**Sylvie (mentalmente):**
+
+*Você matou um mutante classe S. Você ficou parado na frente do Crucible do tio Slayer. Você tá com medo da vovó Alice?*
+
+**Arthur (mentalmente):**
+
+*Tô com medo dela olhar pra mim e não ver o filho dela.*
+
+A Sylvie não respondeu. Desceu do ombro dele, virou raposa no chão, e encostou o focinho na perna dele. Do jeito que fazia quando era pequena, num ovo, numa caverna, e ele era um menino de quatro anos.
+
+O Slayer estava atrás dele. Não falou nada. Mas também não atravessou primeiro. Esperou.
+
+O Arthur atravessou.
+
+A clareira estava do mesmo jeito que ele lembrava. As árvores altas de Elshire, com a névoa fina entre os troncos. A casa pequena, encravada nas raízes de uma árvore tão grande que o tronco parecia uma parede. A fumaça saindo da chaminé. O portão de pedra coberto de musgo.
+
+E os guardas.
+
+Os oito Grey Knights, nos pontos abertos, prateados, imóveis. Quando o Arthur passou, os oito viraram a cabeça para ele ao mesmo tempo, com o barulho de metal raspando em metal. E abaixaram a cabeça. Todos.
+
+E os quatro Shadowkeepers, nas sombras das árvores. Os quatro que tinham ficado quando o Calado foi com a Tessia. Eles não abaixaram a cabeça. Mas saíram das sombras. Os quatro. Pela primeira vez desde que o Arthur conhecia eles, saíram da sombra no meio do dia, e ficaram de pé na luz, em fila, do lado do caminho que levava até a porta da casa.
+
+Como uma guarda de honra.
+
+O Arthur parou no meio do caminho.
+
+**Arthur:**
+
+— Obrigado.
+
+O primeiro Shadowkeeper inclinou a cabeça.
+
+**Shadowkeeper:**
+
+— Ela fez pão hoje. Três vezes.
+
+O Arthur não entendeu.
+
+**Shadowkeeper:**
+
+— Errou as duas primeiras. Queimou. Estava olhando pra porta.
+
+O Arthur engoliu em seco.
+
+### A irmã
+
+A porta abriu antes dele chegar.
+
+Não foi a mãe. Foi a Ellie.
+
+Ela saiu correndo, do jeito que sempre saía correndo, com o arco pendurado nas costas e a Boo atrás dela, a ursa de mana grande demais para passar pela porta ao mesmo tempo que ela. Correu três passos. Quatro. E parou.
+
+Parou no meio do caminho, a dez metros do Arthur, com os olhos arregalados.
+
+Ela tinha crescido. Não muito. Um palmo, talvez. O cabelo estava mais comprido, preso numa trança torta que ela mesma devia ter feito. Tinha uma cicatriz pequena no queixo que não estava lá antes. Tinha onze anos agora. Ele tinha perdido o aniversário dela.
+
+E estava olhando para ele como quem olha para um estranho.
+
+**Ellie:**
+
+— ...Irmão?
+
+O Arthur não conseguiu responder.
+
+A Ellie deu um passo para a frente. Depois outro. Devagar. Olhando para o cabelo. Para os ombros. Para a altura. Ele estava quase duas cabeças mais alto do que ela lembrava.
+
+**Ellie:**
+
+— Você tá loiro.
+
+**Arthur:**
+
+— Tô.
+
+**Ellie:**
+
+— E alto.
+
+**Arthur:**
+
+— Também.
+
+**Ellie:**
+
+— E a sua voz tá diferente.
+
+**Arthur:**
+
+— Engrossou. No ano vinte.
+
+**Ellie:**
+
+— Que ano vinte?
+
+Ele não respondeu. Ela chegou perto. Parou na frente dele. Teve que levantar a cabeça para olhar no rosto dele.
+
+E então ela fez uma coisa que ele não esperava.
+
+Enfiou a mão no bolso do vestido e tirou um pedaço de papel dobrado. Velho. Amassado. Com uma mancha de terra num canto.
+
+**Ellie:**
+
+— Eu escrevi outra. Pra quando você voltasse. Pra você ler na minha frente.
+
+O Arthur pegou o papel. Abriu.
+
+A letra torta da Ellie. Mais firme que a da primeira carta, mas ainda torta.
+
+"Irmão. Se você tá lendo isso, você voltou. Eu sabia. A mamãe chorou muito, mas eu não chorei, porque eu sabia. A Boo comeu mais dois sapatos do papai. Eu acertei um alvo a sessenta metros. Você me deve um aniversário."
+
+O Arthur dobrou o papel. Guardou no bolso do peito, do lado esquerdo. Junto com a outra. A primeira carta da Ellie, que o Ghost tinha guardado por ele no branco, e que ele carregava ali havia noventa e três anos.
+
+A Ellie viu.
+
+**Ellie:**
+
+— Você guardou a outra?
+
+**Arthur:**
+
+— Guardei.
+
+**Ellie:**
+
+— Esse tempo todo?
+
+**Arthur:**
+
+— Esse tempo todo.
+
+Ela ficou olhando para o bolso dele. Depois para ele. E o rosto dela se desfez de uma vez, como gelo derretendo, e ela pulou no pescoço dele, e ele segurou ela no colo, mesmo ela sendo grande demais para isso.
+
+**Ellie:**
+
+— Eu não chorei. Eu não chorei, irmão. Eu juro.
+
+**Arthur:**
+
+— Eu sei.
+
+**Ellie:**
+
+— Eu tô chorando agora, mas antes eu não chorei.
+
+**Arthur:**
+
+— Eu sei, Ellie. Eu sei.
+
+A Boo chegou perto. Cheirou o Arthur, do cabelo até a bota, devagar, com o focinho enorme. Depois sentou no chão do lado dos dois e encostou a cabeça nas costas dele.
+
+### A mãe
+
+A Alice estava parada na porta.
+
+Não tinha corrido. Estava encostada no batente, com um pano de prato na mão e farinha até os cotovelos, de novo, do jeito que o Kratos tinha encontrado ela meses antes. Olhando.
+
+O Arthur colocou a Ellie no chão. Ficou de pé. Olhou para a mãe.
+
+Ela não se mexeu. Ficou olhando para ele do jeito que ele tinha medo. Do cabelo até os pés. Medindo. Procurando.
+
+O Arthur não sabia o que fazer. Cem anos de branco, cem anos aprendendo a ler o inimigo antes do inimigo se mexer, e ele não conseguia ler o rosto da própria mãe.
+
+E então ela falou o nome dele.
+
+**Alice:**
+
+— Arthur.
+
+Só isso.
+
+E foi como o Price tinha dito, no ano sete, na beira do poço da vila de mentira. Foi como se ele nunca tivesse ido.
+
+Ele lembrou da voz dela. De uma vez. Inteira. A voz que ele tinha esquecido no ano sete e que tinha passado noventa e três anos tentando lembrar. A voz que cantava para ele quando ele tinha febre. A voz que gritava com o pai quando o pai fazia alguma besteira. A voz que tinha dito "volta inteiro" na última vez que ele saiu de casa.
+
+Estava ali. Na porta.
+
+**Arthur:**
+
+— Mãe.
+
+A Alice largou o pano de prato. Atravessou o caminho. E colocou as duas mãos no rosto dele, sujas de farinha, uma de cada lado, do jeito que fazia quando ele era pequeno e ela queria ver se ele estava com febre.
+
+**Alice:**
+
+— Você tá quente.
+
+**Arthur:**
+
+— Eu tô bem.
+
+**Alice:**
+
+— Você tá magro.
+
+**Arthur:**
+
+— Eu tô mais pesado que antes. São músculos.
+
+**Alice:**
+
+— Você tá magro, Arthur. Eu sou sua mãe. Eu sei quando o meu filho tá magro.
+
+Ele começou a rir. E ela também. E os dois ficaram ali, no meio do caminho de pedra, rindo e chorando ao mesmo tempo, com as mãos dela no rosto dele, deixando marca branca de farinha na bochecha.
+
+**Alice:**
+
+— O cabelo ficou bonito.
+
+**Arthur:**
+
+— Você mandou cortar.
+
+**Alice:**
+
+— Mandei cortar. Não mandei ficar feio. Ficou bonito.
+
+**Arthur:**
+
+— O Gaz cortou.
+
+**Alice:**
+
+— Eu não sei quem é Gaz. Mas agradece ele.
+
+### O pai
+
+O Reynolds estava atrás dela. Tinha chegado sem fazer barulho, o que era estranho, porque o Reynolds Leywin nunca chegava sem fazer barulho.
+
+Estava parado na porta da casa, com a espada de treino pendurada na cintura, os braços cruzados, e a cara de quem estava tentando muito, muito mesmo, não chorar na frente de todo mundo.
+
+A Alice soltou o rosto do Arthur. Deu um passo para o lado.
+
+O Arthur e o pai ficaram se olhando.
+
+**Reynolds:**
+
+— Você tá mais alto que eu.
+
+**Arthur:**
+
+— Um pouco.
+
+**Reynolds:**
+
+— Um palmo.
+
+**Arthur:**
+
+— Meio palmo.
+
+**Reynolds:**
+
+— Um palmo, Arthur. Eu tô vendo.
+
+Ele descruzou os braços. Andou até o filho. Parou na frente dele. Teve que levantar um pouco a cabeça, e o Arthur viu no rosto dele que aquilo doeu e alegrou ao mesmo tempo.
+
+**Reynolds:**
+
+— A Alice me disse que você ficou cem anos lá.
+
+**Arthur:**
+
+— Fiquei.
+
+**Reynolds:**
+
+— Eu passei um ano inteiro achando que um ano era muito.
+
+Ele colocou a mão no ombro do Arthur. Apertou.
+
+**Reynolds:**
+
+— Você tá com quantos anos? De verdade?
+
+**Arthur:**
+
+— Pai...
+
+**Reynolds:**
+
+— Não. Eu quero saber. Juntando tudo. A outra vida, o branco, essa aqui.
+
+O Arthur hesitou.
+
+**Arthur:**
+
+— Uns cento e sessenta e poucos.
+
+O Reynolds ficou quieto. A Alice cobriu a boca com a mão. A Ellie, que estava do lado da Boo, arregalou os olhos.
+
+**Ellie:**
+
+— Você é mais velho que a vó Rinia?
+
+**Rinia (de dentro da casa):**
+
+— Ninguém é mais velho que a vó Rinia, menina!
+
+O Reynolds começou a rir. Primeiro devagar. Depois alto. Depois puxou o Arthur pelo pescoço, num abraço desajeitado de quem é mais baixo, e bateu nas costas dele com a mão aberta, forte, três vezes.
+
+**Reynolds:**
+
+— Cento e sessenta anos, e ainda é meu filho.
+
+**Arthur:**
+
+— Ainda.
+
+**Reynolds:**
+
+— Vai ser pra sempre. Você pode ter mil anos. Ainda vai ser.
+
+### A mesa da casa
+
+O almoço foi a coisa mais barulhenta que o Arthur ouvia desde a mesa do Price.
+
+A Alice tinha feito comida para dez pessoas, mesmo sendo cinco, mais uma ursa, mais uma raposa. Ensopado de carne. Pão, o da terceira tentativa, que não estava queimado. Batata assada. Uma torta de frutas vermelhas que ela tinha feito de madrugada, escondida, porque não conseguia dormir.
+
+A Ellie não parou de falar nem um minuto.
+
+**Ellie:**
+
+— E aí o Shadowkeeper do meio, aquele mais alto, ele me ensinou a respirar antes de soltar a flecha. Ele não fala quase nada, mas quando fala, é tipo... é tipo uma coisa muito importante. Ele disse "devagar". Só isso. "Devagar". E eu acertei!
+
+**Arthur:**
+
+— Eles te ensinaram?
+
+**Ellie:**
+
+— Todos os dias! Bom, não todos. Às vezes eles ficam parados olhando pras árvores o dia inteiro. Mas quase todos. E os cavaleiros prateados me deixam subir neles.
+
+**Alice:**
+
+— Ellie.
+
+**Ellie:**
+
+— Só um deles! O do portão! Ele gosta.
+
+O Arthur olhou pela janela. Lá fora, no portão de pedra, um Grey Knight estava imóvel, prateado, com a lança na mão. E, se ele olhasse bem, dava para ver as marcas de sapato pequeno na armadura dele, na altura do joelho.
+
+**Reynolds:**
+
+— E você? O que você fez lá? No branco?
+
+O Arthur pensou em como contar. Cem anos não cabiam num almoço.
+
+**Arthur:**
+
+— Eu apanhei.
+
+**Reynolds:**
+
+— Apanhou?
+
+**Arthur:**
+
+— Muito. Dos Shadowkeepers, nos primeiros dez anos. Do Vergil, por cinquenta. Do Wesker, sempre. O Slayer só me bateu no último dia. Por três horas.
+
+**Alice:**
+
+— Arthur!
+
+**Arthur:**
+
+— Mas eu também aprendi. E comi junto com todo mundo, toda noite, numa mesa que o Price inventou. E o Optimus me perguntava como eu tava, toda noite. E o Leon cozinhava. E o Dante comia pizza fria.
+
+**Ellie:**
+
+— Que é pizza?
+
+O Arthur parou.
+
+**Arthur:**
+
+— É... é uma comida do mundo do Dante. Redonda. Com queijo em cima.
+
+**Ellie:**
+
+— Eu quero.
+
+**Arthur:**
+
+— O Dante tá me devendo uma. Quando a guerra acabar, ele vai trazer. Eu divido com você.
+
+**Ellie:**
+
+— Promete?
+
+**Arthur:**
+
+— Prometo.
+
+A Alice colocou mais ensopado no prato dele, sem perguntar. Era a terceira vez.
+
+**Alice:**
+
+— Come.
+
+**Arthur:**
+
+— Mãe, eu já comi duas vezes.
+
+**Alice:**
+
+— Come a terceira. Você comeu comida de soldado por cem anos.
+
+O Arthur comeu a terceira.
+
+### A espada de madeira
+
+No meio da tarde, o Reynolds chamou o Arthur para o riacho atrás da casa.
+
+Estava com duas espadas de treino na mão. Duas espadas de madeira, velhas, gastas no cabo. O Arthur reconheceu as duas na hora. Eram as mesmas. As que o pai tinha feito para ele em Ashber, quando ele tinha três anos e ainda não conseguia segurar uma direito.
+
+**Arthur:**
+
+— Você trouxe elas.
+
+**Reynolds:**
+
+— A sua mãe trouxe. Quando a gente fugiu pro refúgio. Ela pegou as cartas, as roupas da Ellie, e essas duas. Não pegou mais nada.
+
+Ele jogou uma para o Arthur. O Arthur pegou. Era tão pequena na mão dele agora que parecia brinquedo.
+
+**Reynolds:**
+
+— Vamos.
+
+**Arthur:**
+
+— Pai.
+
+**Reynolds:**
+
+— Eu sei. Eu sei que você vai me derrubar em um segundo. Eu vi o que o rádio disse. Mutante classe S. Cento e sessenta anos. Eu sei.
+
+Ele levantou a espada de madeira.
+
+**Reynolds:**
+
+— Vamos mesmo assim.
+
+O Arthur levantou a dele.
+
+E não derrubou o pai em um segundo. Não derrubou o pai nem em um minuto. Lutou do jeito que lutava quando tinha quatro anos, no quintal de Ashber, com o pai de joelhos para ficar da altura dele. Devagar. Errando de propósito. Deixando o pai acertar uma vez, de leve, no ombro.
+
+O Reynolds parou.
+
+**Reynolds:**
+
+— Você tá me deixando ganhar.
+
+**Arthur:**
+
+— Um pouco.
+
+**Reynolds:**
+
+— Para com isso.
+
+O Arthur parou. E dessa vez lutou de verdade. Não com tudo. Mas de verdade. E o Reynolds caiu sentado no riacho, com a água até a cintura, em menos de três segundos, sem nem ver de onde o golpe tinha vindo.
+
+Ficou ali, sentado na água fria, olhando para o filho.
+
+Depois começou a rir.
+
+**Reynolds:**
+
+— Pelos deuses. Pelos deuses, Arthur.
+
+**Arthur:**
+
+— Desculpa.
+
+**Reynolds:**
+
+— Não pede desculpa! Eu pedi!
+
+Ele estendeu a mão. O Arthur puxou ele da água. O Reynolds ficou de pé, encharcado, pingando, ainda rindo.
+
+**Reynolds:**
+
+— Sabe o que eu pensei, quando você nasceu? Eu pensei: esse menino vai ser um grande espadachim. Melhor que eu. Eu vou ensinar tudo que eu sei pra ele.
+
+Ele olhou para a espada de madeira na mão.
+
+**Reynolds:**
+
+— Aí você aprendeu tudo que eu sabia com quatro anos. E eu fiquei com medo de não ter mais nada pra te ensinar. De você não precisar mais de mim.
+
+**Arthur:**
+
+— Pai.
+
+**Reynolds:**
+
+— Deixa eu terminar. Eu passei esse ano todo aqui, no refúgio, com esse medo. Que você ia voltar e não ia precisar mais do seu velho. E agora você voltou, e me derrubou no riacho em três segundos.
+
+Ele colocou a mão molhada no ombro do Arthur.
+
+**Reynolds:**
+
+— E eu nunca tive tanto orgulho na vida.
+
+O Arthur não conseguiu responder. Ficou parado, com a espada de madeira pequena na mão, olhando para o pai encharcado.
+
+**Arthur:**
+
+— Você me ensinou a primeira coisa.
+
+**Reynolds:**
+
+— Que coisa?
+
+**Arthur:**
+
+— A segurar a espada. E a levantar quando cai. Cento e sessenta anos, e ninguém me ensinou nada que fosse mais importante que isso.
+
+O Reynolds ficou quieto. Depois deu um tapa na nuca do Arthur, do jeito que fazia quando ele era pequeno e falava alguma coisa bonita demais.
+
+**Reynolds:**
+
+— Vai. Antes que eu chore molhado. Fica feio.
+
+### A vó Rinia
+
+Depois do almoço, a Rinia chamou ele.
+
+Ela estava sentada na cadeira dela, perto do fogo, com a xícara de chá de sempre. O rosto enrugado como casca de árvore velha. Os olhos, que já tinham visto o fim de muitas coisas, brilhando fraco na luz do fogo.
+
+O Arthur sentou no chão, na frente dela, como fazia quando era pequeno e ela contava histórias.
+
+**Rinia:**
+
+— Cem anos.
+
+**Arthur:**
+
+— Cem anos.
+
+**Rinia:**
+
+— Eu vi, sabe. Antes. Muito antes de você ir. Eu vi um rapaz loiro saindo de uma porta branca. Achei que era o seu pai, quando era jovem. Ele também era bonito. Não tanto quanto você.
+
+**Arthur:**
+
+— O meu pai não era loiro.
+
+**Rinia:**
+
+— Por isso eu fiquei confusa.
+
+Ela tomou um gole de chá.
+
+**Rinia:**
+
+— Eu vi outras coisas também. Não posso te contar todas. Se eu contar, elas mudam, e eu não sei se mudam pra melhor ou pra pior.
+
+**Arthur:**
+
+— Eu sei.
+
+**Rinia:**
+
+— Mas uma eu posso.
+
+Ela colocou a xícara no braço da cadeira. Se inclinou para a frente. Encostou a mão ossuda no peito do Arthur, em cima da pedra escura que pulsava na tira de couro.
+
+**Rinia:**
+
+— Essa pedra. Ela vai acordar.
+
+**Arthur:**
+
+— Quando?
+
+**Rinia:**
+
+— Quando alguém que você ama precisar de proteção, e você não estiver perto o bastante para proteger com as mãos.
+
+O Arthur ficou parado. Era quase a mesma coisa que o Wren tinha dito, na gravação, no ano noventa e nove.
+
+**Rinia:**
+
+— E quando ela acordar, menino, não tenta mandar nela. Ela não vai virar o que você quer. Vai virar o que precisa. Deixa.
+
+Ela soltou o peito dele. Voltou a pegar a xícara.
+
+**Rinia:**
+
+— Agora vai. A sua mãe tá olhando pra cá faz cinco minutos, achando que eu tô te assustando.
+
+O Arthur olhou para trás. A Alice estava na porta da cozinha, com o pano de prato na mão, olhando fixo para os dois.
+
+**Arthur:**
+
+— Você tá me assustando?
+
+**Rinia:**
+
+— Um pouco. Faz parte do meu charme.
+
+### O homem no portão
+
+O Slayer não tinha entrado na casa.
+
+Ficou no portão de pedra o dia inteiro, do lado do Grey Knight com marca de sapato no joelho, de costas para a casa, com o Crucible preso nas costas. Os quatro Shadowkeepers tinham voltado para as sombras. A Sylvie tinha ido e voltado três vezes, correndo entre a casa e o portão, levando pedaços de pão para ele que ele não comia mas guardava.
+
+No fim da tarde, a Alice saiu com um prato.
+
+Ensopado. Pão. Um pedaço da torta. Atravessou o caminho de pedra e parou do lado dele.
+
+**Alice:**
+
+— Eu sei que você não come na frente dos outros.
+
+O Slayer virou o visor para ela.
+
+**Alice:**
+
+— O Kratos me disse. Quando veio aqui. Disse que você tira o capacete pra comer, mas fica de costas. Então eu vou deixar aqui e vou embora. E não vou olhar.
+
+Ela colocou o prato em cima do muro de pedra. Do lado dele.
+
+**Alice:**
+
+— Obrigada.
+
+**Doom Slayer:**
+
+— Pelo quê?
+
+**Alice:**
+
+— Por ter trazido ele de volta.
+
+O Slayer ficou em silêncio.
+
+**Doom Slayer:**
+
+— Ele voltou sozinho.
+
+**Alice:**
+
+— Não. Eu sou mãe. Eu sei quando o meu filho voltou sozinho e quando alguém trouxe ele.
+
+Ela virou e foi embora. Não olhou para trás, do jeito que tinha prometido.
+
+O Slayer ficou olhando o prato por muito tempo. Depois olhou para a casa. Para a janela da cozinha, onde a Alice tinha entrado. Para a porta, onde a Ellie estava sentada com a Boo, ensinando a ursa a não comer sapato.
+
+Depois virou de costas para tudo. Tirou o capacete.
+
+E comeu.
+
+Quando a Alice voltou, de noite, para buscar o prato, ele estava vazio. Lavado. Com a água do riacho que passava atrás da casa. E em cima dele, dobrado, tinha um pedaço de pano verde-escuro, arrancado da faixa que o Slayer usava por baixo da armadura.
+
+Ninguém soube explicar o que aquilo queria dizer.
+
+Mas a Alice guardou. Numa gaveta da cozinha, junto com as cartas do Arthur e o primeiro sapato que a Ellie usou.
+
+Antes de dormir, a Ellie foi até o portão de pijama, com a Boo atrás. Parou do lado do Slayer. Ficou olhando para cima, para o capacete, por um tempo.
+
+**Ellie:**
+
+— Você é o tio Slayer.
+
+**Doom Slayer:**
+
+— Sou.
+
+**Ellie:**
+
+— A Sylvie disse que você ensinou o meu irmão a fazer um passo que nem o vovô Kezess conhece.
+
+O Slayer não respondeu.
+
+**Ellie:**
+
+— Você me ensina alguma coisa?
+
+O visor virou para baixo. Para a menina de onze anos, de pijama, com o arco pendurado nas costas mesmo na hora de dormir.
+
+**Doom Slayer:**
+
+— O quê?
+
+**Ellie:**
+
+— Qualquer coisa. Uma coisa pequena.
+
+O Slayer ficou em silêncio tanto tempo que a Ellie achou que ele não ia responder.
+
+**Doom Slayer:**
+
+— Amanhã. Dez minutos.
+
+**Ellie:**
+
+— Dez minutos!
+
+**Doom Slayer:**
+
+— Antes do teu irmão acordar.
+
+A Ellie saiu correndo de volta para a casa, quase tropeçando na Boo, e gritou para a mãe que o tio Slayer ia ensinar ela, e a Alice gritou de volta que ela tinha que dormir, e a Ellie gritou que não conseguia, e não conseguiu mesmo. Ficou acordada até meia-noite.
+
+### A primeira noite
+
+O Arthur dormiu no quarto que a Alice tinha arrumado para ele. Um quarto pequeno, no alto da casa, com uma janela redonda que dava para as árvores e uma cama estreita demais para alguém do tamanho que ele tinha agora. Os pés ficavam para fora.
+
+Ele não se importou.
+
+Deitou de costas, com a Sylvie enrolada no peito, e ficou olhando para o teto de madeira. Tinha um teto. Depois de cem anos olhando para o branco em cima, que não era céu nem teto nem nada, tinha um teto. Com uma mancha de umidade num canto, em forma de coelho.
+
+Lá embaixo, ele ouvia a casa. O fogo estalando. A Rinia roncando na cadeira. O pai e a mãe conversando baixinho na cozinha. A Boo se mexendo na sala. O vento nas árvores. E, lá fora, no portão, o silêncio do Slayer, que era um silêncio diferente de todos os outros.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+**Arthur (mentalmente):**
+
+*Hm.*
+
+**Sylvie (mentalmente):**
+
+*A vovó Alice me deu três pedaços de carne escondido. Ela disse que raposa também precisa comer.*
+
+**Arthur (mentalmente):**
+
+*Ela vai dar mais amanhã.*
+
+**Sylvie (mentalmente):**
+
+*Eu sei. Eu gosto dela.*
+
+Silêncio na mente dele por um tempo.
+
+**Sylvie (mentalmente):**
+
+*Papai. Ela olhou pra você e viu o filho dela.*
+
+O Arthur fechou os olhos.
+
+**Arthur (mentalmente):**
+
+*Viu.*
+
+**Sylvie (mentalmente):**
+
+*Eu te disse.*
+
+**Arthur (mentalmente):**
+
+*Você não disse nada.*
+
+**Sylvie (mentalmente):**
+
+*Eu pensei. É a mesma coisa.*
+
+Ele riu baixinho no escuro.
+
+E dormiu. Pela primeira vez em cem anos, numa cama de verdade, com os pés para fora, debaixo de um teto com uma mancha em forma de coelho.
+
+Dormiu dez horas seguidas.
+
+<!-- fim do capítulo 65 -->
+## Capítulo 66 — As tropas chegaram
+
+### Dez minutos
+
+A Ellie estava no portão antes do sol nascer.
+
+De pijama ainda, com uma blusa de lã da mãe por cima, grande demais, as mangas dobradas três vezes. O arco nas costas. A aljava com doze flechas. E a Boo atrás dela, bocejando tão alto que um dos Grey Knights virou a cabeça.
+
+O Slayer estava onde tinha ficado a noite inteira. De pé, do lado do muro de pedra, de costas para a casa.
+
+**Ellie:**
+
+— Bom dia, tio Slayer.
+
+**Doom Slayer:**
+
+— Dez minutos.
+
+**Ellie:**
+
+— Eu sei! Eu sei. Tô pronta.
+
+Ele virou. Olhou para ela de cima. Depois olhou para o arco.
+
+**Doom Slayer:**
+
+— Atira.
+
+**Ellie:**
+
+— Em quê?
+
+O Slayer apontou com o queixo para uma árvore do outro lado da clareira. A cinquenta metros. No tronco, alguém tinha pregado um alvo de palha, já cheio de buracos.
+
+A Ellie tirou uma flecha. Encaixou. Puxou a corda até a bochecha. Respirou do jeito que o Shadowkeeper do meio tinha ensinado. Devagar.
+
+Soltou.
+
+A flecha bateu no alvo. No anel de fora, um pouco abaixo do centro.
+
+**Ellie:**
+
+— Viu? Viu! Eu acertei!
+
+**Doom Slayer:**
+
+— De novo.
+
+Ela atirou de novo. Anel de fora. De novo. Anel do meio. De novo. Anel de fora.
+
+**Doom Slayer:**
+
+— Para.
+
+A Ellie parou, com a quinta flecha na corda.
+
+**Doom Slayer:**
+
+— Você atira bem quando tá calma.
+
+**Ellie:**
+
+— É.
+
+**Doom Slayer:**
+
+— Na guerra, ninguém tá calmo.
+
+A Ellie abaixou o arco.
+
+O Slayer chegou perto dela. Abaixou. Ficou de joelho, um joelho só, para o visor ficar na altura do rosto dela. Era a primeira vez que alguém no refúgio via o Slayer de joelho.
+
+**Doom Slayer:**
+
+— Quando você tiver medo, e vai ter, não tenta ficar calma. Não dá. Ninguém consegue.
+
+**Ellie:**
+
+— Então o que eu faço?
+
+**Doom Slayer:**
+
+— Você deixa o medo ficar. Não briga com ele. Deixa ele sentar do teu lado, que nem a tua ursa. E aí você conta. Um. Dois. Três. No três, você solta. Com medo e tudo.
+
+**Ellie:**
+
+— Só isso?
+
+**Doom Slayer:**
+
+— Só isso. O medo vai junto com a flecha. Mas a flecha chega primeiro.
+
+A Ellie ficou olhando para ele.
+
+**Doom Slayer:**
+
+— Agora atira. E pensa na coisa que mais te dá medo.
+
+A Ellie pensou. O rosto dela mudou. Ficou pálido.
+
+Ela levantou o arco. A mão tremia. Encaixou a flecha. Puxou.
+
+**Ellie (baixinho):**
+
+— Um. Dois.
+
+O braço tremeu mais.
+
+**Ellie (baixinho):**
+
+— Três.
+
+Soltou.
+
+A flecha bateu no centro do alvo. Exatamente no centro. E com tanta força que atravessou a palha e se cravou no tronco atrás, até a metade.
+
+A Ellie ficou parada, de boca aberta.
+
+**Doom Slayer:**
+
+— Em que você pensou?
+
+A Ellie demorou para responder.
+
+**Ellie:**
+
+— No meu irmão não voltar.
+
+O Slayer ficou em silêncio. Depois levantou.
+
+**Doom Slayer:**
+
+— Dez minutos.
+
+E voltou para o muro, de costas.
+
+A Ellie ficou olhando para a flecha no tronco por muito tempo. Depois foi buscar. Teve que puxar com as duas mãos e com a Boo empurrando por trás.
+
+Da janela redonda do quarto do alto da casa, o Arthur tinha visto tudo.
+
+### O café da manhã
+
+A Alice fez panqueca.
+
+Ninguém sabia que a Alice sabia fazer panqueca. Nem o Reynolds. Ela disse que tinha aprendido com a Rinia, que tinha aprendido com alguém que ela não lembrava mais quem era. Estavam meio tortas e meio queimadas nas bordas, e eram as melhores coisas que o Arthur já tinha comido.
+
+**Ellie:**
+
+— Irmão. Você viu? Você viu a flecha?
+
+**Arthur:**
+
+— Vi.
+
+**Ellie:**
+
+— No meio! Atravessou!
+
+**Arthur:**
+
+— Atravessou.
+
+**Ellie:**
+
+— O tio Slayer disse que o medo vai junto com a flecha, mas a flecha chega primeiro.
+
+O Reynolds parou de mastigar.
+
+**Reynolds:**
+
+— Ele disse isso?
+
+**Ellie:**
+
+— Disse. E ficou de joelho!
+
+O Reynolds olhou para a Alice. A Alice olhou para a janela, para o portão, para a armadura verde de costas.
+
+**Alice:**
+
+— Ele ficou de joelho pra você?
+
+**Ellie:**
+
+— Pra ficar da minha altura.
+
+A Alice não disse nada. Mas colocou mais duas panquecas num prato, cobriu com um pano, e deixou na beira da janela. Do lado de fora.
+
+Quando a Ellie foi olhar, meia hora depois, o prato estava vazio. Lavado. E não tinha nenhum pedaço de pano verde dessa vez.
+
+Tinha uma flecha.
+
+Uma flecha comprida, de haste escura e penas vermelhas, com a ponta de um metal que ninguém no refúgio reconheceu. Leve. Muito mais leve do que parecia. E, quando a Ellie segurou, a ponta brilhou vermelho por um segundo. Fraco. Como uma brasa.
+
+**Ellie:**
+
+— MÃE!
+
+**Arthur:**
+
+— Deixa eu ver.
+
+Ele pegou a flecha. Olhou a ponta. E reconheceu.
+
+Argent. Só um fio. Uma lasca tão fina que quase não dava para ver, derretida dentro do metal da ponta.
+
+**Arthur:**
+
+— Ellie. Essa flecha você não usa no treino.
+
+**Ellie:**
+
+— Por quê?
+
+**Arthur:**
+
+— Porque ela é pra quando você tiver mais medo do que nunca. Só nessa hora.
+
+A Ellie olhou para a flecha. Depois para o portão.
+
+E guardou na aljava. Separada das outras. Numa divisão de couro que ela mesma costurou naquela tarde, com a linha que a Alice deu para ela.
+
+### O soldado
+
+O portal abriu no meio da manhã.
+
+Não na beira da clareira, onde os portais da Baluarte sempre abriam. No meio do caminho de pedra. Do lado da casa. Tão rápido e tão torto que um dos Grey Knights deu um passo à frente com a lança levantada antes de ver quem era.
+
+Um soldado saiu correndo de dentro dele.
+
+Jovem. Talvez da idade do Arthur, a de fora. De uniforme cinza da BRAVO, sujo de areia e de fuligem, com o capacete torto e uma faixa ensanguentada no braço. Correu três passos, tropeçou, caiu de joelho no caminho de pedra, e levantou de novo antes que alguém pudesse ajudar.
+
+**Soldado da BRAVO:**
+
+— Leywin! Leywin, cadê o Leywin?
+
+O Arthur já estava na porta.
+
+**Arthur:**
+
+— Aqui.
+
+O soldado parou na frente dele. Respirando pesado. Os olhos arregalados.
+
+**Soldado da BRAVO:**
+
+— O Chief mandou. O rádio tá... o rádio tá cheio, ninguém conseguia passar a mensagem pro refúgio, o Shockwave tá com todos os canais ocupados, então o Chief abriu um portal e me mandou correndo.
+
+**Arthur:**
+
+— Respira. Fala.
+
+O soldado respirou. Uma vez. Duas.
+
+**Soldado da BRAVO:**
+
+— As tropas de Alacrya chegaram.
+
+Atrás do Arthur, a Alice parou de lavar a louça. O Reynolds levantou da mesa. A Ellie, que estava no chão da sala com a Boo, ficou imóvel.
+
+**Arthur:**
+
+— Os trinta e dois navios.
+
+**Soldado da BRAVO:**
+
+— Não.
+
+O soldado engoliu em seco.
+
+**Soldado da BRAVO:**
+
+— Os trinta e dois chegaram de madrugada. A gente segurou. A praia tava segura. E aí, uma hora atrás, o mar inteiro mudou de cor.
+
+**Arthur:**
+
+— Mudou de cor?
+
+**Soldado da BRAVO:**
+
+— Preto. O mar ficou preto, Leywin. Do horizonte até a praia. Não era água. Eram navios. Tantos que não dava pra ver a água no meio deles. O Shockwave contou quatrocentos e parou de contar porque o resto tava atrás da curva da Terra.
+
+O silêncio na casa ficou pesado.
+
+**Soldado da BRAVO:**
+
+— Não é mais uma invasão. É Alacrya inteira. Tudo que eles têm. Tropas, magos, feras com coleira. Tá tudo vindo pra Etistin.
+
+Ele olhou para o Arthur. E o Arthur viu nos olhos dele uma coisa que conhecia bem, da outra vida. O medo de um soldado jovem que viu uma coisa grande demais para caber na cabeça.
+
+**Soldado da BRAVO:**
+
+— O Chief disse: "Fala pro garoto que chegou a hora. E fala pro Slayer que ele tá esperando."
+
+O Arthur virou a cabeça para o portão.
+
+O Slayer já não estava mais de costas. Estava de frente para a casa. O Crucible na mão. Apagado. Mas na mão.
+
+### A despedida
+
+Ninguém chorou dessa vez.
+
+A Alice ficou parada na porta da cozinha, com as mãos molhadas, olhando para o filho. O Reynolds foi até o canto da sala e pegou a espada dele. A de verdade, não a de treino. Ficou segurando, sem saber o que fazer com ela.
+
+**Reynolds:**
+
+— Eu vou com você.
+
+**Arthur:**
+
+— Pai.
+
+**Reynolds:**
+
+— Eu sou um aventureiro. Eu era dos Chifres Gêmeos. Eu sei lutar.
+
+**Arthur:**
+
+— Eu sei. E por isso você fica.
+
+**Reynolds:**
+
+— Arthur...
+
+**Arthur:**
+
+— Se Alacrya inteira tá vindo, alguém tem que ficar aqui. Com a mãe. Com a Ellie. Com a Rinia. Os Shadowkeepers e os Grey Knights guardam a porta. Mas você guarda a casa.
+
+O Reynolds abriu a boca. Fechou. Olhou para a Alice. Para a Ellie, no chão, abraçada na Boo. E colocou a espada de volta no canto.
+
+**Reynolds:**
+
+— Você aprendeu a mandar.
+
+**Arthur:**
+
+— Com o Price. Ele chama todo mundo de filho.
+
+**Reynolds:**
+
+— Eu gosto desse Price.
+
+A Alice atravessou a sala. Parou na frente do Arthur. Colocou as mãos no rosto dele de novo, agora molhadas de água de louça, em vez de farinha.
+
+**Alice:**
+
+— Volta inteiro.
+
+**Arthur:**
+
+— Eu volto.
+
+**Alice:**
+
+— Não. Você não entendeu. Você foi embora uma vez e voltou depois de cem anos. Dessa vez, você volta inteiro, e volta logo. Logo, Arthur. Não cem anos. Não um ano. Logo.
+
+**Arthur:**
+
+— Logo.
+
+**Alice:**
+
+— Promete.
+
+**Arthur:**
+
+— Prometo.
+
+Ela soltou o rosto dele.
+
+A Ellie levantou do chão. Andou até o irmão. Não abraçou. Tirou da aljava a flecha de penas vermelhas. Ficou olhando para ela. Depois guardou de volta.
+
+**Ellie:**
+
+— Eu tô com medo.
+
+**Arthur:**
+
+— Eu sei.
+
+**Ellie:**
+
+— Mas eu vou deixar ele sentar do meu lado. Que nem a Boo.
+
+**Arthur:**
+
+— E vai contar até três.
+
+**Ellie:**
+
+— E vou contar até três.
+
+Ele abaixou. Ficou de joelho, do mesmo jeito que o Slayer tinha ficado de manhã. E abraçou a irmã.
+
+**Arthur:**
+
+— Você me deve um aniversário. Eu te devo uma pizza. A gente acerta quando eu voltar.
+
+**Ellie:**
+
+— Logo.
+
+**Arthur:**
+
+— Logo.
+
+A Rinia não levantou da cadeira. Só levantou a xícara de chá, como quem faz um brinde.
+
+**Rinia:**
+
+— Lembra do que eu te disse, menino.
+
+**Arthur:**
+
+— Quando alguém que eu amo precisar. E eu não estiver perto o bastante.
+
+**Rinia:**
+
+— Deixa ela virar o que precisa.
+
+O Arthur encostou a mão na pedra escura do peito. Ela estava quente. Mais quente que o normal.
+
+### A muralha de Etistin
+
+O portal da BRAVO jogou eles direto no alto da muralha oeste de Etistin.
+
+E o Arthur entendeu o que o soldado tinha dito.
+
+O mar estava preto.
+
+Não tinha outra palavra. Do horizonte até a praia, até onde a vista alcançava, para a esquerda e para a direita, a água tinha sumido debaixo de navios. Centenas. Milhares, talvez. Navios grandes, de casco escuro e velas cor de sangue seco. Navios menores, rápidos, cheios de soldados de armadura. Navios enormes, maiores que castelos, com torres no convés e runas acesas no casco, brilhando roxo como a porta da toca do mutante.
+
+E, entre eles, no céu, coisas voando. Feras aladas, com cavaleiros nas costas. Centenas delas também.
+
+Na praia, a linha da Baluarte. Pequena, de longe. Cinza contra a areia. Os Autobots, o BT, os Space Marines, as equipes, segurando uma faixa de terra que, vista daquele alto, parecia um fio de linha esticado na frente de uma onda.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+**Arthur (mentalmente):**
+
+*Eu sei.*
+
+**Sylvie (mentalmente):**
+
+*São muitos.*
+
+**Arthur (mentalmente):**
+
+*São.*
+
+Do lado dele, na muralha, estavam todos os que importavam. O Virion, de manto de comandante, com as mãos apoiadas na pedra e o rosto cinza. O Aldir, atrás dele, com o terceiro olho aberto. Os reis Blaine e Alduin. As Lanças: a Varay, o Bairon, e mais duas que o Arthur não conhecia ainda, que tinham chegado do norte de madrugada.
+
+E a Baluarte. O Master Chief. O Kratos. O Optimus, de pé no chão do lado de fora da muralha, porque a muralha não aguentava o peso dele, mas tão alto que a cabeça dele ficava na altura das ameias.
+
+E o Ampulheta, um pouco afastado, olhando para o mar com os olhos lavanda apertados.
+
+**Virion:**
+
+— Arthur.
+
+**Arthur:**
+
+— Vovô.
+
+O Virion não corrigiu. Não disse "comandante". Só ficou olhando para o mar.
+
+**Virion:**
+
+— Eu passei a vida inteira me preparando para essa guerra. Desde antes de você nascer. Desde antes do seu pai nascer. Eu sabia que Alacrya ia vir. Eu sabia que ia ser grande.
+
+Ele apertou a pedra da muralha com as mãos.
+
+**Virion:**
+
+— Eu não sabia que ia ser isso.
+
+**Shockwave (pelo comunicador):**
+
+— Contagem atualizada. Mil cento e doze embarcações de transporte. Trezentas e quarenta de combate. Estimativa de tropas: entre quatrocentos mil e seiscentos mil soldados. Mais de dois mil magos com runas de combate visíveis. Feras domadas: incontáveis.
+
+Ninguém falou nada.
+
+**Blaine:**
+
+— Seiscentos mil.
+
+**Shockwave (pelo comunicador):**
+
+— Estimativa conservadora.
+
+**Blaine:**
+
+— Etistin tem oitenta mil soldados. Com as tropas de Elenoir, cento e vinte.
+
+**Shockwave (pelo comunicador):**
+
+— Correto.
+
+**Blaine:**
+
+— E a Baluarte?
+
+O Master Chief não respondeu. Quem respondeu foi o Optimus, do lado de fora da muralha, com a voz grave que fazia a pedra vibrar.
+
+**Optimus Prime:**
+
+— A Baluarte é o que sempre foi, majestade. Suficiente.
+
+### O que o velho viu
+
+Quando os reis desceram da muralha para reunir os generais, o Arthur ficou. O Ampulheta também.
+
+Os dois ficaram lado a lado nas ameias, olhando o mar preto.
+
+**Arthur:**
+
+— Você já viu uma coisa dessas?
+
+**Ampulheta:**
+
+— Vi. Uma vez. Muito tempo atrás. Quando os clãs de Epheotus ainda brigavam entre si.
+
+**Arthur:**
+
+— E como terminou?
+
+**Ampulheta:**
+
+— Com um clã inteiro apagado da existência.
+
+O Arthur não perguntou qual. Já sabia. Tinha lido nos registros que o Kezess entregou para o Shockwave.
+
+**Ampulheta:**
+
+— Mas eu vou te dizer o que eu vejo aqui, garoto. Já que você perguntou.
+
+Ele apontou com dois dedos para o mar. Para os navios.
+
+**Ampulheta:**
+
+— Um homem que manda tudo o que tem para uma guerra que ele achava que já tinha ganhado não está confiante. Está com medo. O Agrona perguntou "quem é esse homem?" depois do soco no meu castelo. Ele não achou resposta. Então mandou tudo. Para não precisar achar.
+
+**Arthur:**
+
+— Isso é bom ou ruim?
+
+**Ampulheta:**
+
+— Para Dicathen, é ruim. Seiscentos mil soldados é muita gente.
+
+Ele cruzou os braços.
+
+**Ampulheta:**
+
+— Para o Agrona, é pior. Porque agora ele colocou tudo numa mesa só. E do outro lado da mesa está um homem de armadura verde que não perde.
+
+### A primeira onda
+
+Os primeiros navios encostaram na praia às três da tarde.
+
+Não foi como o Arthur imaginava. Na outra vida, como rei Grey, ele tinha visto guerras em telas, em mapas, em relatórios. Linhas vermelhas e azuis se mexendo devagar. Números. Aqui não tinha linha nenhuma. Tinha barulho.
+
+As rampas dos navios caíram na água todas ao mesmo tempo, e o barulho foi como uma montanha desabando. Depois os gritos. Milhares de soldados alacryanos descendo, correndo pela água rasa, de armadura escura e escudo levantado, com magos atrás deles soltando feitiços por cima das cabeças. Bolas de fogo. Lanças de gelo. Raios roxos. Tudo voando na direção da linha cinza da Baluarte.
+
+E a linha cinza segurou.
+
+O Arthur desceu da muralha com a ALFA. Não pediu. O capitão da ALFA olhou para ele quando o portal da BRAVO fechou, e disse só uma palavra.
+
+**Capitão da ALFA:**
+
+— Vem.
+
+E ele foi.
+
+Pela primeira vez em cem anos, ele lutou numa guerra de verdade. Não num cenário de blocos de metal. Não numa vila de mentira com sombras do Jin-Woo. Numa praia, com areia molhada nas botas, sangue de verdade no ar, gente de verdade morrendo dos dois lados.
+
+E tudo que ele tinha aprendido no branco veio junto.
+
+O Price tinha razão. Os soldados alacryanos eram gente comum, com medo, com ordens. O Arthur lia eles antes deles saberem o que iam fazer. Lia o mago que ia soltar a bola de fogo, e a bola de fogo nunca saía. Lia o soldado que ia correr para o flanco, e o flanco já estava fechado. Lia a fera alada que ia mergulhar sobre a LIMA, e a Sylvie já estava no ar, dragoa, oito metros, abrindo um portal na frente da fera e mandando ela direto para o meio do mar.
+
+Do lado dele, os quatro Shadowkeepers da ALFA. Que não deixavam nenhum soldado alacryano chegar a menos de três metros de ninguém da equipe.
+
+**Capitão da ALFA:**
+
+— Leywin! Flanco direito!
+
+**Arthur:**
+
+— Já vi!
+
+No flanco direito, a QUEBEC. E a Kathyln Glayder, no meio dela, de mão levantada. A água rasa da praia, onde cem soldados alacryanos estavam descendo de um navio, virou gelo. De uma vez. Com os soldados dentro. Até a cintura.
+
+**Capitão da QUEBEC:**
+
+— Glayder! Isso foi rápido!
+
+**Kathyln:**
+
+— Três décimos!
+
+**Capitão da QUEBEC:**
+
+— Dois! Eu cronometrei!
+
+E no meio da praia, onde a pressão era maior, um clarão verde.
+
+O Arthur virou a cabeça.
+
+A Tessia estava lá. Com o grupo dela, do lado do Aldir. E a madeira anciã tinha acordado. Não inteira. Não descontrolada, como na toca. Mas acordada. Vinhas grossas como troncos saíam da areia em volta dela, levantando soldados alacryanos no ar, jogando eles de volta na água. Os olhos dela brilhavam verde. O Aldir estava atrás dela, com o terceiro olho aberto e uma mão levantada, como quem segura uma rédea invisível.
+
+E o Darvus, do lado dela, com os dois machados girando como um moinho. E a Caria, cobrindo ele, as manoplas acendendo a cada soco. E o Stannard, atrás, com a bandoleira nova, soltando feitiços com o dobro de força que ele mesmo esperava, e gritando de surpresa a cada um.
+
+E o Calado. Na frente de todos. Do jeito de sempre.
+
+A Tessia viu o Arthur. Do outro lado da praia, no meio da fumaça. Os dois se olharam por um segundo.
+
+Ela sorriu. Ele sorriu de volta.
+
+Depois os dois voltaram a lutar.
+
+### O que ficou na areia
+
+Ao pôr do sol, a primeira onda recuou.
+
+Não toda. Milhares de soldados alacryanos tinham conseguido passar a linha da praia e subir as dunas, em pontos onde a Baluarte estava mais fina. Tinham se espalhado pelos campos atrás da costa, em grupos, montando acampamentos improvisados, esperando a próxima onda. Mas a praia em si, a faixa de areia na frente de Etistin, continuava cinza. Continuava da Baluarte.
+
+O Arthur sentou na areia, no meio de corpos, com a espada de treino quebrada na mão. Ele não tinha pegado outra arma. Tinha lutado a tarde inteira com a mesma espada de treino de cem anos, rachada de ponta a ponta, até ela quebrar de vez no último golpe.
+
+A Sylvie desceu do céu e virou raposa no colo dele.
+
+**Sylvie (mentalmente):**
+
+*Papai. Você tá bem?*
+
+**Arthur (mentalmente):**
+
+*Tô.*
+
+**Sylvie (mentalmente):**
+
+*Você tá mentindo.*
+
+**Arthur (mentalmente):**
+
+*Um pouco.*
+
+Ele olhou em volta. Para os corpos na areia. A maioria alacryanos. Alguns não. Um soldado da DELTA, a poucos metros, deitado de costas, com os olhos abertos para o céu. Um mago de Etistin, de manto azul, encolhido do lado de uma pedra.
+
+Ninguém de quem ele soubesse o nome.
+
+Por isso doía mais.
+
+O Price sentou do lado dele. Sem falar nada. Acendeu o charuto.
+
+**Price:**
+
+— Primeira vez é sempre assim, filho.
+
+**Arthur:**
+
+— Eu já lutei em guerras. Na outra vida.
+
+**Price:**
+
+— Na outra vida você era rei. Rei vê a guerra de longe. Hoje você viu de perto.
+
+O Arthur não respondeu.
+
+**Price:**
+
+— Amanhã vai doer menos. E isso é a pior parte.
+
+Ele levantou. Estendeu a mão. O Arthur pegou.
+
+**Price:**
+
+— Vamos. Você precisa comer. E dormir, se der.
+
+### A noite antes
+
+O acampamento não dormiu naquela noite.
+
+Não tinha como. Lá na praia, os navios continuavam chegando, as rampas continuavam caindo, e os soldados alacryanos que tinham passado a linha continuavam acendendo fogueiras nos campos atrás das dunas, cada vez mais perto. Dava para ver as luzes deles do alto da muralha. Centenas de pontos laranja no escuro.
+
+O Arthur estava sentado na beira da tenda da ALFA, com a Tessia do lado. Os dois sujos de areia e de sangue. Nenhum dos dois falava.
+
+Lá na frente, o Darvus estava tentando convencer o Vergil a contar como ele tinha cortado vinte soldados alacryanos com um golpe só. O Vergil estava fingindo que não ouvia. O Dante estava contando no lugar dele, exagerando tudo.
+
+O Calado estava de pé atrás da Tessia. Do jeito de sempre.
+
+**Tessia:**
+
+— Art.
+
+**Arthur:**
+
+— Hm.
+
+**Tessia:**
+
+— Você viu? Hoje? A madeira anciã?
+
+**Arthur:**
+
+— Vi.
+
+**Tessia:**
+
+— Eu não perdi o controle. O mestre Aldir segurou. Mas eu não perdi.
+
+**Arthur:**
+
+— Eu vi, Tess. Você tava linda.
+
+Ela ficou vermelha. Na luz da fogueira, com a areia no rosto, ficou vermelha até as orelhas.
+
+**Tessia:**
+
+— Você nunca me disse isso antes.
+
+**Arthur:**
+
+— Eu tive cem anos pra pensar no que eu nunca tinha te dito.
+
+A Tessia não respondeu. Encostou a cabeça no ombro dele.
+
+E, lá longe, na beira da praia, o barulho de uma lâmina sendo amolada. Vinha e voltava. Vinha e voltava. A noite toda.
+
+O Arthur sabia de quem era. Não precisava olhar.
+
+O Slayer estava esperando alguma coisa.
+
+E, pela primeira vez desde que tinha conhecido ele, o Arthur não sabia o quê.
+
+<!-- fim do capítulo 66 -->
+## Capítulo 67 — Já que ele quer tanto morrer
+
+### Todas as equipes
+
+A ordem veio às cinco da manhã, em todos os canais ao mesmo tempo.
+
+Não foi o Shockwave. Não foi o Master Chief. Foi uma voz que quase nunca falava no rádio, porque quase nunca precisava. Grave. Seca. Sem nenhuma palavra a mais do que o necessário.
+
+**Doom Slayer (pelo rádio):**
+
+— Todas as equipes. Infinity. Agora.
+
+E desligou.
+
+O acampamento inteiro parou por um segundo. Depois se mexeu de uma vez.
+
+Na praia, as equipes que estavam segurando a linha começaram a recuar em ordem, uma de cada vez, cobrindo umas às outras. A DELTA cobriu a ECHO. A ECHO cobriu a FOXTROT. Os Space Marines fecharam a retaguarda, de costas para o mar, com os bolters apontados para os navios. Os Autobots se transformaram em veículos e saíram pela estrada da costa, levando soldados feridos nas carrocerias. O BT levantou o Jack Cooper no ombro e andou até a pista de pouso como se estivesse indo passear.
+
+No céu, os Pelicanos desciam em fila, pousavam, abriam as rampas, enchiam, subiam. Um atrás do outro. Sem parar.
+
+Os soldados de Dicathen, nas muralhas, ficaram olhando.
+
+**Soldado de Etistin:**
+
+— Eles tão indo embora?
+
+**Outro soldado:**
+
+— Não pode ser.
+
+**Soldado de Etistin:**
+
+— Eles tão indo embora! A praia tá ficando vazia!
+
+O pânico começou pequeno. Um murmúrio numa ameia. Depois outro. Depois um capitão gritando com os homens para ficarem nos postos, e os homens gritando de volta perguntando para quê, se os aliados estavam fugindo.
+
+O Arthur estava no alto da muralha quando ouviu. Subiu numa ameia, onde todo mundo podia ver ele. Loiro, sujo de areia, com a Sylvie no ombro.
+
+**Arthur:**
+
+— Ninguém tá fugindo!
+
+Os soldados olharam para ele. Alguns reconheceram. O garoto da toca. O que tinha ficado em cima da cabeça do mutante.
+
+**Arthur:**
+
+— A Baluarte não foge. Eles tão subindo porque o comandante deles chamou. Daqui a pouco eles descem de novo. Até lá, a muralha é de vocês. Segura.
+
+**Soldado de Etistin:**
+
+— E se os alacryanos atacarem antes?
+
+O Arthur olhou para o mar. Para os navios. Para a praia, onde a areia estava ficando vazia de cinza.
+
+E reparou numa coisa estranha.
+
+Os alacryanos não estavam avançando. Os navios estavam parados. As rampas, levantadas. Os soldados que tinham passado a linha no dia anterior continuavam nos acampamentos atrás das dunas, sem se mexer. Era como se a frota inteira estivesse esperando alguma coisa também.
+
+**Arthur:**
+
+— Eles não vão atacar.
+
+**Soldado de Etistin:**
+
+— Como você sabe?
+
+**Arthur:**
+
+— Porque eles tão esperando a mesma coisa que a gente.
+
+Ele desceu da ameia. O Virion estava atrás dele. Tinha ouvido tudo.
+
+**Virion:**
+
+— Que coisa?
+
+**Arthur:**
+
+— Eu não sei ainda. Mas o Slayer sabe.
+
+### A subida
+
+O Pelicano que levou o Arthur levou também o Virion e o Aldir.
+
+O Master Chief tinha mandado. Uma mensagem curta, pelo comunicador do Arthur: "Traz o comandante e o general. O Slayer quer os dois lá."
+
+O Virion nunca tinha voado. Ficou sentado no banco de metal, de costas retas, segurando as alças com tanta força que os dedos ficaram brancos, olhando fixo para a parede da frente. O Aldir, do lado dele, de olhos fechados, parecia estar dormindo.
+
+**Virion:**
+
+— Aldir.
+
+**Aldir:**
+
+— Sim.
+
+**Virion:**
+
+— Você já subiu nessa nave?
+
+**Aldir:**
+
+— Uma vez. Para levar a carta da Cynthia.
+
+**Virion:**
+
+— E como é?
+
+O Aldir abriu os olhos. Os dois normais.
+
+**Aldir:**
+
+— Grande.
+
+O Pelicano fez uma curva. O Virion apertou mais as alças.
+
+**Virion:**
+
+— Isso não é resposta.
+
+**Aldir:**
+
+— É a única que existe.
+
+E então a janela mostrou a Infinity.
+
+O Virion ficou de boca aberta. Do mesmo jeito que o Stannard tinha ficado, dias antes. Do mesmo jeito que todo mundo ficava, na primeira vez. A montanha cinza deitada no céu. As luzes acesas no casco. Os hangares abertos, engolindo Pelicanos um atrás do outro.
+
+**Virion:**
+
+— Pelos deuses.
+
+**Aldir:**
+
+— Eu disse.
+
+### O hangar
+
+O hangar principal da Infinity estava cheio.
+
+Todas as equipes. De ALFA a SIERRA. Em formação, em fileiras, de pé, de uniforme cinza sujo de areia e sangue. Os Autobots no fundo, de pé, em modo robô, com o Bumblebee e o Ironhide nas pontas. O BT do lado deles. Os Space Marines numa fileira só, de armadura cinza e azul, com o Aurel e o Sabinus na frente. Os oito Custodes, imóveis, em fila, com as lanças de guardião apoiadas no chão.
+
+E os outros. Os que tinham saído do branco. O Dante e o Vergil. O Optimus, enorme, do lado dos Autobots. O Jin-Woo, encostado numa parede. A 141. O Leon e o Chris. Os Wolfs. O Wesker, sozinho, num canto. O Kratos, de braços cruzados, com o Leviatã nas costas.
+
+E o Ampulheta, no meio da ALFA, de máscara cinza, igual a qualquer outro soldado.
+
+Ninguém falava. Mil soldados num hangar, e o único barulho era o dos motores dos Pelicanos esfriando.
+
+O Arthur desceu da rampa com o Virion e o Aldir atrás. O Master Chief estava esperando na base da rampa.
+
+**Master Chief:**
+
+— Por aqui.
+
+Levou os três até a frente do hangar. Para uma plataforma de metal, um pouco mais alta que o chão, de onde dava para ver todas as fileiras.
+
+E na plataforma, de pé, de costas para todos, olhando para a parede do hangar, onde uma tela enorme mostrava o mar preto de Etistin, estava o Doom Slayer.
+
+O Arthur subiu. Ficou do lado dele.
+
+**Arthur:**
+
+— Você chamou todo mundo.
+
+**Doom Slayer:**
+
+— Chamei.
+
+**Arthur:**
+
+— Os soldados de Etistin acham que a gente fugiu.
+
+**Doom Slayer:**
+
+— Vão parar de achar.
+
+O Slayer virou. Olhou para o hangar. Para as fileiras. Para os mil rostos olhando para ele.
+
+E começou a falar.
+
+**Doom Slayer:**
+
+— Ontem, a frota de Alacrya inteira chegou. Seiscentos mil. Mais de mil navios. Tudo que eles têm.
+
+Ninguém se mexeu.
+
+**Doom Slayer:**
+
+— Eles acham que isso basta.
+
+Ele deu um passo para a frente na plataforma.
+
+**Doom Slayer:**
+
+— Eu chamei vocês aqui pra dizer o que a gente vai fazer.
+
+### O drone
+
+**Shockwave (pelo comunicador):**
+
+— Interrupção. Prioridade máxima.
+
+O Slayer parou.
+
+A tela enorme atrás dele mudou. O mar preto sumiu. Apareceu uma imagem de cima, de muito alto. A imagem do drone, o drone pequeno e cinza que o Shockwave tinha mandado na véspera, e que não tinha saído de cima do maior navio da frota desde então. Nem por um segundo. Como o Slayer tinha mandado.
+
+**Shockwave (pelo comunicador):**
+
+— Movimento no navio principal da frota alacryana. Um barco pequeno foi baixado na água. Está indo para a praia de Etistin.
+
+A imagem aproximou.
+
+Um barco pequeno, de madeira escura, com uma bandeira no mastro. Não era a bandeira de Alacrya, o sol negro de chifres. Era uma bandeira cinza, lisa, sem nada desenhado.
+
+**Virion:**
+
+— Uma bandeira de conversa.
+
+**Aldir:**
+
+— Eles querem negociar.
+
+No barco, quatro homens remando. Um homem de pé na proa, com um cajado na mão, de manto roxo. Um arauto.
+
+E, sentados no meio do barco, dois homens.
+
+O primeiro, de armadura escura, cabelo preso, rosto sério. Espada na cintura. Braços cruzados. Olhando para a praia sem nenhuma expressão.
+
+O segundo, enorme. De pele cinza, da cor de pedra molhada. Com dois chifres grossos e curvos saindo da testa. Sentado de pernas abertas, ocupando metade do barco, com um braço apoiado na borda e a outra mão coçando o queixo. Rindo de alguma coisa.
+
+O hangar inteiro ficou em silêncio.
+
+**Shockwave (pelo comunicador):**
+
+— Identificação por padrão de mana e por descrição dos prisioneiros da toca. O de armadura escura é Cylrit. Retentor. Servo direto de uma das Foices de Alacrya.
+
+Pausa.
+
+**Shockwave (pelo comunicador):**
+
+— O de pele cinza é Uto.
+
+Na fileira dos Space Marines, o Aurel deu um passo à frente. Sem ordem. Só um passo. O Sabinus segurou o braço dele.
+
+Na fileira dos Custodes, os oito ficaram imóveis. Mas as lanças, todas ao mesmo tempo, subiram um centímetro do chão.
+
+No meio da OSCAR, alguém bateu com o punho fechado na própria armadura. Um barulho só. Seco. E depois outro, de outro Space Marine. E outro. Até a fileira inteira da OSCAR estar batendo o punho no peito, devagar, no mesmo ritmo, como um coração.
+
+O Slayer levantou uma mão.
+
+A OSCAR parou.
+
+### O arauto
+
+O barco encostou na praia de Etistin às sete da manhã.
+
+O drone mostrou tudo. Os quatro remadores ficando no barco. O arauto descendo primeiro, de manto roxo, com o cajado levantado. Andando até o meio da areia vazia, entre os corpos da batalha do dia anterior. Parando de frente para a muralha.
+
+E o Uto descendo atrás dele. Devagar. Pisando na areia como quem pisa no tapete da própria casa. Olhando em volta, para os corpos, para a muralha, para os soldados de Dicathen em cima dela. Sorrindo.
+
+O Cylrit desceu por último. Ficou do lado do barco. Não andou até o meio da praia. Ficou ali, de braços cruzados, com a cara de quem preferia estar em qualquer outro lugar.
+
+O arauto levantou o cajado. A ponta brilhou roxo. E, quando ele falou, a voz dele saiu amplificada, enorme, ecoando pela praia, pela muralha, pela cidade inteira de Etistin, como se o céu estivesse falando.
+
+**Arauto:**
+
+— Povo de Dicathen! Eu falo em nome de Uto, retentor do Soberano, servo do Alto Soberano Agrona Vritra!
+
+Nas muralhas, os soldados de Etistin ficaram imóveis.
+
+**Arauto:**
+
+— O retentor Uto, na sua imensa misericórdia, oferece a vocês uma conversa antes do fim! Ao meio-dia, nesta praia, ele vai receber os líderes de Dicathen e apresentar os termos da sua rendição!
+
+O Uto, atrás dele, abriu os braços. Como quem recebe aplausos.
+
+**Arauto:**
+
+— Até o meio-dia, nenhum soldado de Alacrya vai avançar! É a palavra do retentor! Depois do meio-dia, se os líderes de Dicathen não vierem, ou se recusarem os termos, a frota inteira vai desembarcar! E não vai sobrar pedra sobre pedra em Etistin!
+
+Silêncio na praia.
+
+E então o Uto deu um passo à frente. Empurrou o arauto para o lado com uma mão, sem esforço, como quem empurra uma cortina. Pegou o cajado da mão dele. Levantou.
+
+E falou ele mesmo. A voz dele, amplificada, era grossa, rouca, cheia de riso.
+
+**Uto:**
+
+— E tragam o garoto!
+
+O Arthur ficou imóvel na plataforma.
+
+**Uto:**
+
+— O garoto loiro! O da toca! Os meus magos contaram muita coisa antes de morrer. Eu quero ver se ele é tudo isso. E o homem de verde. O que deu um soco num deus.
+
+Ele riu. Uma risada que ecoou pela cidade inteira.
+
+**Uto:**
+
+— Eu matei três daqueles gigantes de armadura cinza numa cripta, sabiam? Três! Eles gritaram muito pouco. Eu esperava mais. Quero ver se o homem de verde grita mais que eles!
+
+Ele jogou o cajado de volta para o arauto. Virou de costas. E voltou para o barco, rindo, sem olhar para trás.
+
+### O hangar ficou em silêncio
+
+Ninguém falou.
+
+Mil soldados. Oito Custodes. Os Space Marines da OSCAR, de punhos fechados. O Aurel, com o braço ainda preso pela mão do Sabinus, tremendo. Não de medo.
+
+O Arthur olhou para o Slayer.
+
+O Slayer estava parado na frente da tela. Olhando para a imagem do Uto voltando para o barco. Rindo.
+
+Ninguém via o rosto dele. Ninguém nunca via. Mas o Arthur, que tinha passado cem anos olhando para aquele capacete, conseguia ler o Slayer como lia qualquer outra coisa. E o que ele leu ali era uma coisa que nunca tinha visto.
+
+Não era raiva.
+
+Raiva ele já tinha visto. No branco, quando o Slayer falava dos demônios. Na Cripta, quando ele carregou o corpo do Varro.
+
+Era outra coisa. Uma calma enorme, fria, completa. A calma de um caçador que tinha esperado muito tempo. E que, finalmente, estava vendo a presa vir até ele sozinha.
+
+O Slayer virou o visor para o hangar.
+
+**Doom Slayer:**
+
+— Bom.
+
+A voz dele não subiu. Não precisou.
+
+**Doom Slayer:**
+
+— Já que ele quer tanto morrer, eu faço questão de que a gente vá com a Infinity pra essa conversa.
+
+Ninguém respirou.
+
+O Aldir, de pé do lado do Virion, foi o primeiro a falar. O terceiro olho estava aberto.
+
+**Aldir:**
+
+— E as tropas que já passaram?
+
+Ele apontou para a tela. Para os campos atrás das dunas, onde os acampamentos alacryanos continuavam espalhados, milhares de soldados, a poucos quilômetros da muralha de Etistin.
+
+**Aldir:**
+
+— São dezenas de milhares. Estão a uma hora da cidade. Se a Baluarte inteira subir para essa conversa, quem segura eles?
+
+O Slayer nem olhou para a tela.
+
+**Doom Slayer:**
+
+— A gente mata eles depois.
+
+**Aldir:**
+
+— Depois?
+
+**Doom Slayer:**
+
+— Agora eu vou matar o Uto.
+
+Ele deu um passo para a frente na plataforma. Olhou para as fileiras. Para a OSCAR. Para o Aurel e o Sabinus.
+
+**Doom Slayer:**
+
+— E mandar esse Cylrit voltar pro navio dele e dizer pro Agrona que a Baluarte tá nessa guerra.
+
+Pausa.
+
+**Doom Slayer:**
+
+— E que eles vão perder.
+
+### O plano
+
+O silêncio durou mais um segundo.
+
+E então a OSCAR inteira bateu o punho no peito. Uma vez. Ao mesmo tempo. O barulho ecoou pelo hangar como um tiro de canhão.
+
+Depois os Custodes. As oito lanças batendo no chão, num único som.
+
+Depois a ALFA. Depois a BRAVO. Depois todas as outras equipes, uma atrás da outra, de ALFA a SIERRA, mil soldados batendo o punho no peito ou o pé no chão, e os Autobots batendo as mãos de metal nas próprias armaduras, e o BT batendo o punho enorme na palma da outra mão, e o barulho virou um trovão dentro da Infinity, tão alto que o Virion cobriu os ouvidos.
+
+O Slayer levantou a mão.
+
+O trovão parou.
+
+**Virion:**
+
+— Isso é uma armadilha. Você sabe que é. Uma conversa na praia, com a frota inteira atrás dele. Ele quer você lá embaixo. Ele quer o Arthur lá embaixo.
+
+**Doom Slayer:**
+
+— Eu sei.
+
+**Virion:**
+
+— Então por que...
+
+**Doom Slayer:**
+
+— Porque é uma armadilha. Só não é pra mim.
+
+O Virion ficou olhando para ele.
+
+**Master Chief:**
+
+— Comandante. Posso explicar?
+
+O Virion fez que sim.
+
+O Master Chief subiu na plataforma. Tocou a tela. A imagem mudou: um mapa da praia de Etistin, visto de cima, com a frota alacryana em vermelho e a muralha em azul.
+
+**Master Chief:**
+
+— Ao meio-dia, três pessoas descem na praia. O comandante Virion. O general Aldir. O Leywin. É o que ele pediu. Líderes de Dicathen e o garoto.
+
+**Arthur:**
+
+— E o Slayer?
+
+**Master Chief:**
+
+— O Slayer fica.
+
+Ele tocou a tela de novo. Uma forma enorme apareceu em cima da praia, por cima de tudo. A silhueta da Infinity.
+
+**Master Chief:**
+
+— Aqui em cima. Com a camuflagem ligada. A Infinity desce até ficar a trezentos metros da praia. Ninguém lá embaixo vai ver. Ninguém vai ouvir. Os motores ficam no mínimo.
+
+**Shockwave (pelo comunicador):**
+
+— A camuflagem óptica da Infinity cobre o espectro visível e o espectro de mana conhecido em Alacrya. Probabilidade de detecção pelos retentores: três por cento. Pelo Uto, especificamente, considerando o histórico de arrogância: zero vírgula quatro por cento.
+
+O Dante riu alto no meio da fileira. O Vergil deu uma cotovelada nele.
+
+**Dante:**
+
+— Zero vírgula quatro! O cara é tão arrogante que até o robô tá zoando ele!
+
+**Vergil:**
+
+— Cala a boca.
+
+**Dante:**
+
+— Você também riu, irmão. Eu vi.
+
+**Vergil:**
+
+— Eu não ri.
+
+**Dante:**
+
+— O canto da sua boca subiu dois milímetros. Pra você, isso é gargalhada.
+
+Algumas fileiras em volta riram baixo. Até o capitão da ALFA. Até um dos Custodes, que, segundo o Soap jurou depois, tinha mexido a pluma do elmo de um jeito suspeito.
+
+O Master Chief esperou o riso passar. Não mandou ninguém calar a boca. Sabia que eles precisavam daquilo antes do meio-dia.
+
+**Master Chief:**
+
+— O Leywin, o comandante e o general conversam. O Uto apresenta os termos. Todo mundo ouve. Pelo comunicador, a gente ouve também.
+
+**Virion:**
+
+— E depois?
+
+O Master Chief olhou para o Slayer.
+
+**Doom Slayer:**
+
+— Depois eu desço.
+
+**Virion:**
+
+— Como?
+
+O Slayer apontou para cima. Para o teto do hangar. Para as portas enormes, fechadas, que davam para o céu.
+
+**Doom Slayer:**
+
+— Pulando.
+
+### O que o Virion perguntou
+
+O hangar foi esvaziando devagar. As equipes voltando para os alojamentos, para comer, para limpar as armas, para dormir duas horas antes do meio-dia, se conseguissem.
+
+O Virion ficou na plataforma. O Arthur ficou com ele.
+
+**Virion:**
+
+— Arthur.
+
+**Arthur:**
+
+— Vovô.
+
+**Virion:**
+
+— Ele disse que vai pular. De trezentos metros.
+
+**Arthur:**
+
+— Ele já pulou de mais alto.
+
+**Virion:**
+
+— De onde?
+
+O Arthur pensou. Em todas as histórias que o Dante tinha contado no branco, à noite, na mesa do Price. As histórias do Slayer que ninguém sabia se eram verdade. Os infernos. As luas. Os portais. As quedas.
+
+**Arthur:**
+
+— De uma lua, uma vez. Pelo que o Dante conta.
+
+O Virion ficou quieto.
+
+**Virion:**
+
+— E se for verdade?
+
+**Arthur:**
+
+— Então trezentos metros é um degrau.
+
+O Virion riu. Um riso curto, cansado, de velho.
+
+**Virion:**
+
+— Eu vivi mais do que qualquer homem da sua família. Eu achei que já tinha visto de tudo.
+
+Ele olhou para a tela. Para a imagem congelada do Uto, de pele cinza e chifres, rindo no barco.
+
+**Virion:**
+
+— Esse homem matou três dos seus. Numa cripta. E veio aqui contar como se fosse uma piada.
+
+**Arthur:**
+
+— Matou o Varro. O Lucan. O Decimus. E machucou a Alea Triscan. Uma das suas Lanças.
+
+**Virion:**
+
+— Eu sei. Eu li o relatório. Eu chorei lendo.
+
+Ele apertou a borda da plataforma.
+
+**Virion:**
+
+— Uma parte de mim quer que o seu homem de verde arranque a cabeça dele. E outra parte, a parte de comandante, tem medo do que vem depois. Quando o Agrona souber. Quando o Agrona vier.
+
+**Arthur:**
+
+— O Agrona já vem, vovô. Ele mandou seiscentos mil soldados. Ele já tá vindo.
+
+**Virion:**
+
+— Então pra que mandar recado?
+
+O Arthur olhou para a tela. Para o Cylrit, do lado do barco, de braços cruzados.
+
+**Arthur:**
+
+— Pra ele saber quem tá esperando.
+
+### O tombadilho
+
+Faltando três horas para o meio-dia, o Arthur achou o Slayer no tombadilho de observação.
+
+Era uma sala comprida, no alto da nave, com uma janela de vidro grosso que ia do chão até o teto. Lá embaixo, muito embaixo, dava para ver Etistin. Os telhados da cidade. A muralha. A praia, vazia, com a areia ainda marcada da batalha do dia anterior. E, depois da praia, o mar preto, coberto de navios até onde a vista alcançava, brilhando no sol da manhã como escamas de um bicho enorme dormindo.
+
+O Slayer estava de pé na frente do vidro. Com o Crucible apagado na mão.
+
+O Arthur parou do lado dele.
+
+Ficaram assim um tempo. Sem falar.
+
+**Arthur:**
+
+— Você ficou amolando a noite toda. Na praia.
+
+**Doom Slayer:**
+
+— Fiquei.
+
+**Arthur:**
+
+— Você sabia que ele ia aparecer.
+
+**Doom Slayer:**
+
+— Sabia que ele ia querer aparecer. Gente como ele sempre quer. Ele matou três na escuridão de uma cripta. Precisa de uma praia inteira olhando pra se sentir grande.
+
+**Arthur:**
+
+— O Wesker me disse uma coisa no branco. Que homens que acham que nasceram pra ser deuses nunca acham que vão perder. E que quando o primeiro golpe de verdade chega, eles ficam parados. Um segundo. Talvez dois.
+
+**Doom Slayer:**
+
+— O Wesker sabe.
+
+**Arthur:**
+
+— E você vai usar o segundo.
+
+O Slayer não respondeu logo. Olhou para o mar.
+
+**Doom Slayer:**
+
+— Eu não vou precisar do segundo.
+
+Ele levantou o Crucible. Não acendeu. Só olhou para a lâmina apagada.
+
+**Doom Slayer:**
+
+— O Varro desceu na Cripta na frente de todo mundo. Sabendo quem estava atrás dele. Ele morreu de braços abertos. Na frente de três sobreviventes. E o que matou ele veio hoje numa praia contar que ele gritou pouco.
+
+O Arthur ficou quieto.
+
+**Doom Slayer:**
+
+— Ele não gritou pouco. Ele não gritou. Eu ouvi a gravação do rádio da OSCAR. Ele não gritou nenhuma vez.
+
+O Slayer abaixou o Crucible.
+
+**Doom Slayer:**
+
+— Amanhã, quem vai gritar é outro.
+
+Lá embaixo, atrás das dunas, a fumaça dos acampamentos alacryanos subia em colunas finas. E, no maior navio da frota, no meio de todos, um ponto pequeno no convés, longe, onde, se o Arthur usasse o Realmheart, conseguiria ver dois homens de pé. Um de armadura escura, de braços cruzados. Outro, enorme, de pele cinza, rindo.
+
+O Arthur não usou o Realmheart.
+
+Não precisava.
+
+**Doom Slayer:**
+
+— Vai comer alguma coisa.
+
+**Arthur:**
+
+— Eu não tô com fome.
+
+**Doom Slayer:**
+
+— Regra do Price.
+
+O Arthur quase riu.
+
+**Arthur:**
+
+— Ninguém come no canto.
+
+**Doom Slayer:**
+
+— Ninguém desce pra uma conversa dessas de barriga vazia. Essa é a minha.
+
+O Arthur foi até a porta do tombadilho. Parou.
+
+**Arthur:**
+
+— Slayer. Quando você pular. Eu vou saber a hora?
+
+O Slayer não virou. Continuou olhando para o mar, com o Crucible apagado na mão.
+
+**Doom Slayer:**
+
+— Vai. Ele vai dizer os termos. E vai dizer alguma coisa sobre o Varro. Ele não aguenta não dizer. Quando ele disser, você vai sentir o vento mudar.
+
+**Arthur:**
+
+— E até lá?
+
+**Doom Slayer:**
+
+— Até lá, você deixa ele falar. Deixa ele achar que tá ganhando. Deixa ele rir.
+
+Pausa.
+
+**Doom Slayer:**
+
+— Vai ser a última vez.
+
+<!-- fim do capítulo 67 -->
+## Capítulo 68 — Prontos?
+
+### As três canecas
+
+O refeitório da OSCAR ficava no fundo do terceiro convés da Infinity, longe dos outros. Não por regra. Porque os Space Marines eram grandes demais para as mesas normais, e o Shockwave tinha mandado fazer mesas próprias para eles, de metal grosso, compridas, com bancos que aguentavam o peso de uma armadura.
+
+Na ponta da mesa principal, três canecas.
+
+Cheias. Sempre cheias. Desde a Cripta da Viúva.
+
+Ninguém tocava nelas. Ninguém sentava naqueles três lugares. Toda manhã, alguém da OSCAR jogava fora o que estava dentro e enchia de novo, com a mesma bebida escura e amarga que os Space Marines tomavam antes de qualquer missão. E deixava ali.
+
+O Arthur entrou no refeitório duas horas antes do meio-dia.
+
+Os Space Marines viraram a cabeça ao mesmo tempo. Era raro alguém de fora entrar ali. Mais raro ainda alguém de fora entrar sem pedir.
+
+O Aurel e o Sabinus estavam sentados no meio da mesa. Não estavam comendo. Estavam com os capacetes no colo, olhando para as três canecas.
+
+O Arthur parou do lado deles.
+
+**Arthur:**
+
+— Posso sentar?
+
+O Aurel olhou para ele. Depois para o Sabinus. O Sabinus deu de ombros, o que, numa armadura daquele tamanho, fez um barulho de metal raspando.
+
+**Aurel:**
+
+— Senta.
+
+O Arthur sentou. O banco era tão alto que os pés dele ficaram balançando.
+
+Ninguém falou por um tempo.
+
+**Arthur:**
+
+— Ele disse que o Varro gritou pouco.
+
+O refeitório inteiro ficou imóvel.
+
+**Arthur:**
+
+— O Slayer me disse que ouviu a gravação. Do rádio de vocês. Que o Varro não gritou nenhuma vez.
+
+O Aurel apertou o capacete no colo.
+
+**Aurel:**
+
+— Não gritou. Eu tava lá. Eu ouvi. O sargento ficou na frente da Lança com os braços abertos e os espinhos entrando, um atrás do outro, e não gritou. Ele falou. Ele ficou falando com a gente até o fim.
+
+**Arthur:**
+
+— O que ele falou?
+
+O Aurel ficou em silêncio por muito tempo.
+
+**Sabinus:**
+
+— "Fiquem atrás de mim."
+
+O Sabinus olhou para as canecas.
+
+**Sabinus:**
+
+— Ele falou isso doze vezes. Eu contei depois, na gravação. Doze vezes. "Fiquem atrás de mim." Até a voz parar.
+
+O Arthur fechou os olhos.
+
+**Aurel:**
+
+— O Lucan morreu primeiro. Depois o Decimus. O sargento por último. Porque ele não deixou nada passar por ele até não ter mais ninguém atrás pra proteger, além da Lança e de nós dois.
+
+Ele colocou o capacete na mesa.
+
+**Aurel:**
+
+— E aquele monstro de chifres veio hoje numa praia rir disso.
+
+O silêncio no refeitório era tão pesado que o Arthur ouvia o próprio coração.
+
+E então a porta abriu.
+
+O Doom Slayer entrou.
+
+Os Space Marines levantaram. Todos. Ao mesmo tempo. O barulho de cem armaduras levantando dos bancos foi como uma avalanche.
+
+O Slayer não falou nada. Andou até a ponta da mesa. Até as três canecas. E parou na frente delas.
+
+Ficou olhando.
+
+Depois fez uma coisa que nenhum Space Marine da OSCAR tinha visto ele fazer, em todos os anos de guerra.
+
+Pegou a caneca do meio. A do Varro. Levantou. Não tirou o capacete. Só levantou a caneca, até a altura do visor, e ficou com ela ali, parada no ar.
+
+Um segundo. Dois. Três.
+
+Depois colocou de volta no lugar. Exatamente no lugar.
+
+E virou para a OSCAR.
+
+**Doom Slayer:**
+
+— Ele vai pagar.
+
+Não disse mais nada. Não precisou.
+
+Saiu.
+
+O Aurel ficou olhando para a caneca do Varro por muito tempo. Depois sentou de volta no banco, devagar. Colocou as duas mãos enormes em cima da mesa. E abaixou a cabeça até encostar a testa nelas.
+
+O Sabinus colocou a mão nas costas dele. Não disse nada.
+
+O Arthur levantou. Saiu sem fazer barulho. Deixou os dois sozinhos com os irmãos.
+
+### O canal pessoal
+
+No corredor, o comunicador atrás da orelha do Arthur chiou.
+
+**Tessia (pelo comunicador):**
+
+— Art?
+
+Ele parou.
+
+**Arthur:**
+
+— Tess. Como você conseguiu esse canal?
+
+**Tessia (pelo comunicador):**
+
+— O Shockwave me deu. Disse que era "aceitável, considerando o contexto".
+
+O Arthur quase riu.
+
+**Tessia (pelo comunicador):**
+
+— Eu ouvi. Na muralha. O arauto. O Uto. Ele pediu você.
+
+**Arthur:**
+
+— Pediu.
+
+**Tessia (pelo comunicador):**
+
+— Você vai descer?
+
+**Arthur:**
+
+— Vou.
+
+Silêncio do outro lado.
+
+**Tessia (pelo comunicador):**
+
+— Com o meu avô.
+
+**Arthur:**
+
+— E com o Aldir.
+
+**Tessia (pelo comunicador):**
+
+— E ninguém mais?
+
+**Arthur:**
+
+— Lá embaixo, ninguém mais.
+
+Mais silêncio.
+
+**Tessia (pelo comunicador):**
+
+— Eu quero ir.
+
+**Arthur:**
+
+— Eu sei.
+
+**Tessia (pelo comunicador):**
+
+— Mas você vai dizer que não.
+
+**Arthur:**
+
+— Eu não vou dizer nada. Você não precisa que eu diga.
+
+Ele ouviu a respiração dela do outro lado. Ouviu, no fundo, o barulho da muralha. Soldados. Vento. O Darvus reclamando de alguma coisa.
+
+**Tessia (pelo comunicador):**
+
+— É uma armadilha, Art.
+
+**Arthur:**
+
+— É.
+
+**Tessia (pelo comunicador):**
+
+— E vocês vão mesmo assim.
+
+**Arthur:**
+
+— A gente vai porque é uma armadilha. Só que não pra gente.
+
+**Tessia (pelo comunicador):**
+
+— Isso é uma coisa que o Slayer diria.
+
+**Arthur:**
+
+— Foi o Slayer que disse.
+
+Ela riu. Baixinho. Do jeito que ria quando estava com medo e não queria mostrar.
+
+**Tessia (pelo comunicador):**
+
+— Então eu vou ficar na muralha. Olhando. Com o Calado do lado. E se der alguma coisa errada, eu desço, e nem o meu avô, nem o Aldir, nem você, nem ninguém vai me impedir.
+
+**Arthur:**
+
+— Eu sei.
+
+**Tessia (pelo comunicador):**
+
+— Art.
+
+**Arthur:**
+
+— Hm.
+
+**Tessia (pelo comunicador):**
+
+— Volta inteiro.
+
+O Arthur fechou os olhos. Era a terceira pessoa que dizia aquilo para ele em dois dias.
+
+**Arthur:**
+
+— Volto. Logo.
+
+**Tessia (pelo comunicador):**
+
+— Logo?
+
+**Arthur:**
+
+— A minha mãe me fez prometer "logo". Eu prometo pra você também.
+
+### O hangar das asas
+
+Os F-22 estavam no hangar sete.
+
+Vinte e quatro. Em duas fileiras, pintados de cinza escuro, com as asas dobradas para caber. Os pilotos da ECHO andavam entre eles, verificando cada parafuso, cada míssil, cada cabo, com a cara séria de quem sabe que não vai ter segunda chance.
+
+O Ruiz estava na frente do primeiro, de macacão de voo, com o capacete debaixo do braço. Quando viu o Arthur entrar, levantou a mão.
+
+**Ruiz:**
+
+— Leywin. Veio ver os pássaros?
+
+**Arthur:**
+
+— Vim ver o plano.
+
+**Ruiz:**
+
+— O plano é simples. Quando a camuflagem cair, as portas abrem e a gente sai. Todos. Ao mesmo tempo. A gente passa por cima da praia, por cima da frota, e derruba tudo que flutuar.
+
+**Arthur:**
+
+— Tudo?
+
+**Ruiz:**
+
+— Os navios de combate primeiro. Os de transporte, a gente deixa pros outros. Os bichos voadores, a gente deixa pra ninguém, porque eles vão estar ocupados demais fugindo.
+
+Ele bateu a mão no nariz do F-22.
+
+**Ruiz:**
+
+— O Shockwave calculou. Trezentos e quarenta navios de combate. Vinte e quatro aviões. Cada um com doze mísseis. Faz a conta.
+
+**Arthur:**
+
+— Dá duzentos e oitenta e oito.
+
+**Ruiz:**
+
+— Dá duzentos e oitenta e oito na primeira passada. Depois a gente volta pra recarregar e faz a segunda.
+
+Ele colocou o capacete.
+
+**Ruiz:**
+
+— E tem mais uma coisa. Ordem do Slayer. Uma só.
+
+**Arthur:**
+
+— Qual?
+
+**Ruiz:**
+
+— Ninguém toca no barco pequeno. O da bandeira cinza. O de madeira escura, onde os dois vieram.
+
+**Arthur:**
+
+— Por quê?
+
+**Ruiz:**
+
+— Porque alguém vai precisar voltar nele.
+
+O Ruiz sorriu por trás do visor do capacete.
+
+**Ruiz:**
+
+— E vai precisar ver tudo no caminho.
+
+### As sombras debaixo da areia
+
+O Jin-Woo não estava no hangar quando o Slayer perguntou. Estava lá embaixo.
+
+Tinha descido sozinho, uma hora antes, sem Pelicano, sem portal. Só tinha entrado na própria sombra no convés da Infinity e saído da sombra de uma duna, atrás da praia de Etistin, a poucos quilômetros dos acampamentos alacryanos.
+
+Ninguém viu. Ninguém nunca via.
+
+Ele ficou de pé no alto da duna, com as mãos nos bolsos, olhando para os acampamentos. Fogueiras apagadas. Tendas escuras. Dezenas de milhares de soldados de Alacrya, sentados, esperando o meio-dia, comendo, afiando armas, jogando dados. Rindo. Alguns dormindo.
+
+O Jin-Woo tirou uma mão do bolso.
+
+E a sombra dele se espalhou.
+
+Não para cima. Para baixo. Para dentro da areia. Fina como água, escura como tinta, correndo por baixo das dunas, por baixo das tendas, por baixo das botas dos soldados que não sentiam nada. Até cobrir todos os acampamentos, de uma ponta à outra, como um lençol debaixo da terra.
+
+E dentro dela, deitados, esperando, os soldados das sombras. Centenas. Milhares. Com os olhos roxos fechados.
+
+**Sung Jin-Woo (pelo comunicador):**
+
+— Slayer. Tô em posição.
+
+**Doom Slayer (pelo comunicador):**
+
+— Eles sabem?
+
+**Sung Jin-Woo (pelo comunicador):**
+
+— Não. Tão jogando dados.
+
+**Doom Slayer (pelo comunicador):**
+
+— Ninguém se mexe até eu mandar.
+
+**Sung Jin-Woo (pelo comunicador):**
+
+— Ninguém se mexe.
+
+Ele colocou a mão de volta no bolso. Sentou no alto da duna. E ficou olhando o mar, como quem espera um ônibus.
+
+O Aldir tinha perguntado: e as tropas que já passaram?
+
+O Slayer tinha respondido: a gente mata eles depois.
+
+O depois já estava ali. Debaixo da areia. Esperando.
+
+### O velho e o soldado
+
+O Aldir achou o Ampulheta num corredor vazio do quinto convés, olhando por uma janela pequena para o mar lá embaixo.
+
+**Aldir:**
+
+— Você não vai descer.
+
+Não era pergunta.
+
+**Ampulheta:**
+
+— Não.
+
+**Aldir:**
+
+— O Slayer mandou?
+
+**Ampulheta:**
+
+— Não precisou. Se eu descer, e alguém lá embaixo sentir o meu aevum, o tratado acaba. O Agrona vai ter motivo para trazer as Foices inteiras. Ou pior.
+
+**Aldir:**
+
+— E você vai ficar aqui em cima, olhando?
+
+**Ampulheta:**
+
+— Não.
+
+Ele virou para o Aldir. Os olhos lavanda brilhando atrás da máscara cinza.
+
+**Ampulheta:**
+
+— Eu vou ficar na porta do hangar. E quando o Slayer pular, eu vou segurar o tempo em volta dele. Só em volta dele. Um segundo. Talvez dois. Ninguém lá embaixo vai sentir, porque vai estar tudo dentro do campo da camuflagem.
+
+**Aldir:**
+
+— Para quê?
+
+**Ampulheta:**
+
+— Para ele chegar antes do som.
+
+O Aldir ficou quieto. Depois, devagar, entendeu.
+
+**Aldir:**
+
+— O Uto vai ver o Slayer antes de ouvir o Slayer.
+
+**Ampulheta:**
+
+— O Uto vai ver o Slayer em cima dele antes de saber que alguém pulou.
+
+O Aldir olhou para a janela. Para o mar. Para o ponto pequeno no convés do maior navio, onde dois homens esperavam o meio-dia.
+
+**Aldir:**
+
+— Milênios. Você passou milênios sem se meter em nenhuma guerra que não fosse sua.
+
+**Ampulheta:**
+
+— Eu sei.
+
+**Aldir:**
+
+— E agora vai segurar o tempo para um humano de outro mundo matar um retentor de Alacrya.
+
+**Ampulheta:**
+
+— Ele não é um humano qualquer. E o retentor não é um retentor qualquer. Ele matou três soldados da Baluarte. A minha equipe. Eu sou da ALFA, Aldir. Os mortos da OSCAR são irmãos da ALFA.
+
+Ele voltou a olhar pela janela.
+
+**Ampulheta:**
+
+— Na Baluarte, ninguém mata um irmão e vai embora rindo.
+
+### Os três
+
+Uma hora antes do meio-dia, o Virion estava na porta do hangar principal, de manto de comandante, com a espada na cintura.
+
+O Aldir do lado dele, com a capa de general e o terceiro olho fechado.
+
+E o Arthur, do outro lado. Sem armadura. Sem espada. Com a roupa escura de treino da Baluarte, a pedra pendurada no pescoço e a Sylvie de raposa enrolada no ombro.
+
+**Virion:**
+
+— Você não vai levar arma nenhuma?
+
+**Arthur:**
+
+— Não.
+
+**Virion:**
+
+— Por quê?
+
+**Arthur:**
+
+— Porque eu vou conversar. E porque, se precisar, eu não vou precisar.
+
+O Virion olhou para ele.
+
+**Virion:**
+
+— Às vezes você fala igual ao Aldir. Às vezes igual àquele homem de verde. Eu não sei qual dos dois me assusta mais.
+
+**Aldir:**
+
+— Eu, imagino.
+
+**Virion:**
+
+— Você, Aldir, eu conheço há tempo demais. Não me assusta mais.
+
+**Aldir:**
+
+— Uma pena.
+
+O Arthur riu. O Virion também. O Aldir não riu, mas o canto da boca dele subiu dois milímetros, igual ao Vergil.
+
+**Virion:**
+
+— Arthur. Lá embaixo. Quem fala?
+
+**Arthur:**
+
+— Você. Você é o comandante de Dicathen. Ele pediu os líderes. Você é o líder.
+
+**Virion:**
+
+— E se ele falar com você?
+
+**Arthur:**
+
+— Aí eu respondo. Mas curto.
+
+**Virion:**
+
+— E o que eu digo para ele?
+
+**Arthur:**
+
+— O que você quiser. Não importa o que você disser. Ele vai dizer os termos de qualquer jeito. Ele veio pra isso. Pra se ouvir.
+
+**Aldir:**
+
+— E depois?
+
+O Arthur olhou para cima. Para o teto do hangar. Para as portas enormes, ainda fechadas.
+
+**Arthur:**
+
+— Depois o vento muda.
+
+### O espartano e o matador
+
+O Kratos foi o último a falar com o Slayer antes do hangar encher.
+
+Os dois ficaram de pé na beira da plataforma de lançamento, olhando para a porta fechada. Dois homens grandes, quietos, que tinham lutado do lado um do outro em mais mundos do que qualquer um ali conseguia contar.
+
+**Kratos:**
+
+— Eu disse ao garoto, no branco, para não deixar você ensinar ele a não sentir nada.
+
+**Doom Slayer:**
+
+— Eu ouvi.
+
+**Kratos:**
+
+— Eu sei.
+
+O Kratos colocou o Leviatã no chão, apoiado na perna.
+
+**Kratos:**
+
+— Hoje, você vai sentir.
+
+**Doom Slayer:**
+
+— Vou.
+
+**Kratos:**
+
+— Não deixa isso te comer depois.
+
+O Slayer virou o visor para ele.
+
+**Kratos:**
+
+— Eu já matei por vingança. Muitos. Deuses inteiros. Durante muito tempo eu achei que, quando o último caísse, ia ter paz. Não teve. Teve só mais silêncio.
+
+**Doom Slayer:**
+
+— Eu não tô fazendo isso por mim.
+
+**Kratos:**
+
+— Eu sei. Por isso eu tô falando. Quem faz pelos outros esquece de voltar pra si mesmo.
+
+O Slayer ficou em silêncio. Depois, devagar, colocou a mão de luva verde no ombro do Kratos. Do mesmo jeito que o Kratos tinha colocado no ombro do Arthur, na volta.
+
+**Doom Slayer:**
+
+— Depois, eu janto na mesa do Price.
+
+O Kratos olhou para ele. Para a mão no ombro.
+
+**Kratos:**
+
+— De costas?
+
+**Doom Slayer:**
+
+— De costas. Mas na mesa.
+
+O Kratos pegou o Leviatã do chão. Colocou nas costas.
+
+**Kratos:**
+
+— Bom.
+
+### Prontos?
+
+O Slayer estava na beira da plataforma de lançamento.
+
+Era uma faixa de metal comprida, no fundo do hangar principal, que terminava numa porta enorme, do chão até o teto, que dava para o céu. Ainda fechada. Atrás dela, o vento batia tão forte que dava para ouvir o metal vibrar.
+
+O hangar estava cheio de novo. Todas as equipes. Mas dessa vez não em fileiras. Cada um no seu lugar de combate. Os pilotos da ECHO dentro dos F-22. Os artilheiros nas torres da Infinity. Os Autobots nas portas laterais. Os Space Marines da OSCAR na frente da plataforma, de armadura completa, bolters na mão. Os Custodes atrás deles. A ALFA do lado do Slayer, com os quatro Shadowkeepers no meio. O Ampulheta na beira da porta, com dois dedos levantados.
+
+O Kratos. O Dante e o Vergil. O Optimus. O Jin-Woo. A 141. O Leon e o Chris. Os Wolfs. O Wesker.
+
+Todos olhando para o Slayer.
+
+O Slayer virou.
+
+Olhou para eles. Para todos. Um por um, pareceu. Mesmo sendo mil.
+
+E perguntou.
+
+**Doom Slayer:**
+
+— Vocês estão prontos?
+
+O hangar ficou em silêncio por um segundo.
+
+Depois o Aurel, na frente da OSCAR, bateu o punho no peito.
+
+**Aurel:**
+
+— Pelo sargento Varro!
+
+**OSCAR:**
+
+— PELO SARGENTO VARRO!
+
+**Sabinus:**
+
+— Pelo irmão Lucan!
+
+**OSCAR:**
+
+— PELO IRMÃO LUCAN!
+
+**Aurel e Sabinus:**
+
+— Pelo irmão Decimus!
+
+**OSCAR:**
+
+— PELO IRMÃO DECIMUS!
+
+E então o hangar inteiro.
+
+Não foi uma palavra. Foi um rugido. Mil vozes ao mesmo tempo, de ALFA a SIERRA, dos Autobots, dos Custodes, da 141, dos Wolfs. Até o Wesker abriu a boca. Até o Vergil. O rugido bateu nas paredes de metal da Infinity e voltou, e bateu de novo, e o chão tremeu, e o Arthur sentiu o barulho dentro do peito, no osso, como tinha sentido a voz do Custode no portão do acampamento.
+
+O Slayer levantou a mão.
+
+O hangar parou.
+
+**Doom Slayer:**
+
+— Então vamos.
+
+Ele virou de costas para todos. Olhou para a porta fechada.
+
+E, do lado dele, o Arthur, o Virion e o Aldir subiram no Pelicano que ia levar os três até a praia.
+
+A rampa fechou.
+
+### Na muralha
+
+A Tessia subiu na muralha oeste às onze e meia.
+
+O grupo dela foi junto. O Darvus, com os dois machados nas costas. A Caria, de manoplas novas que a Baluarte tinha mandado de madrugada, mais leves e mais firmes. O Stannard, com a bandoleira nova cheia. E o Calado, atrás deles. Do jeito de sempre.
+
+A Kathyln estava lá também, com a QUEBEC, numa ameia mais adiante. O Curtis, com a BRAVO, na torre do canto. Os Chifres Gêmeos numa torre do outro lado. O Drogo, com o que sobrou da vanguarda.
+
+Ninguém tinha mandado eles subirem. Todo mundo tinha subido.
+
+**Darvus:**
+
+— Dá pra ver o barco daqui.
+
+**Caria:**
+
+— Dá pra ver tudo daqui. É uma muralha, Darvus.
+
+**Darvus:**
+
+— Eu sei que é uma muralha.
+
+**Stannard:**
+
+— Ele tá nervoso. Quando ele fica nervoso, ele fala o óbvio.
+
+**Darvus:**
+
+— Eu não tô nervoso.
+
+**Caria:**
+
+— Você falou "dá pra ver o barco daqui" olhando pro barco.
+
+A Tessia não estava ouvindo. Estava olhando para a estrada da costa. Para três cavalos brancos que desciam devagar em direção à praia.
+
+O avô dela, de manto de comandante. O mestre dela, de capa de general. E o Arthur, no meio, sem armadura, sem espada, com uma raposa no ombro.
+
+Ela apertou a pedra da muralha.
+
+O Calado deu um passo à frente. Ficou do lado dela. Não atrás. Do lado.
+
+A Tessia olhou para ele.
+
+**Tessia:**
+
+— Você também tá com medo?
+
+O Calado não respondeu.
+
+Mas a mão dele, a que não estava no cabo da lâmina, subiu devagar até a tira de capa queimada amarrada no braço. Até a linha verde. E ficou ali, segurando.
+
+A Tessia entendeu.
+
+Ela colocou a mão em cima da dele. Por um segundo.
+
+Depois as duas mãos voltaram para a pedra da muralha. E os dois ficaram olhando os cavalos brancos chegarem na areia.
+
+### No refúgio
+
+No refúgio da Rinia, a Alice estava sentada na cozinha, com o comunicador atrás da orelha e as mãos em volta de uma xícara de chá que tinha esfriado havia uma hora.
+
+O Shockwave tinha perguntado se ela queria ouvir. Ela tinha dito que sim. O Reynolds tinha dito que não era uma boa ideia. Ela tinha dito que sim de novo.
+
+Agora estava ali, ouvindo o silêncio do canal. O barulho dos cavalos. O vento da praia.
+
+A Ellie estava sentada no chão da cozinha, de costas para o armário, com o arco no colo e a flecha de penas vermelhas na mão. Não estava atirando. Só segurando.
+
+O Reynolds estava de pé na porta. Com a espada na cintura. Olhando para fora, para o portão, onde os quatro Shadowkeepers tinham saído da sombra de novo e estavam de pé, em fila, virados para o oeste. Para o mar que não dava para ver dali.
+
+Como se estivessem ouvindo também.
+
+**Ellie:**
+
+— Mãe.
+
+**Alice:**
+
+— Hm.
+
+**Ellie:**
+
+— Você tá com medo?
+
+A Alice pensou.
+
+**Alice:**
+
+— Tô.
+
+**Ellie:**
+
+— Então deixa ele sentar do seu lado. Que nem a Boo. E conta até três.
+
+A Alice olhou para a filha. Para a flecha na mão dela.
+
+E, pela primeira vez naquele dia, sorriu.
+
+**Alice:**
+
+— Um.
+
+**Ellie:**
+
+— Dois.
+
+**Reynolds (da porta):**
+
+— Três.
+
+### Na ponte
+
+Na ponte da Infinity, o Shockwave não tirava o olho único da tela principal. Na tela, três pontos brancos desciam pela estrada da costa. Do outro lado, um ponto vermelho, grande, parado na areia. E, espalhados pelo mar, mil e quatrocentos pontos amarelos, cada um deles um navio.
+
+**Shockwave:**
+
+— Camuflagem estável. Assinatura térmica zero. Os sensores alacryanos estão varrendo o céu a cada quarenta segundos e não encontram nada. Lógico. Eles procuram mana. Nós não somos feitos de mana.
+
+O Optimus estava de pé atrás dele, com as mãos enormes cruzadas nas costas.
+
+**Optimus Prime:**
+
+— E os Autobots?
+
+**Shockwave:**
+
+— No hangar dois, prontos para descer na praia em noventa segundos, se for preciso. Não vai ser preciso.
+
+**Optimus Prime:**
+
+— Você parece certo disso.
+
+**Shockwave:**
+
+— Eu vi o que ele fez em Zestier. Eu vi o que ele fez no castelo Indrath. A probabilidade de ele precisar de ajuda contra um único Vritra é estatisticamente desprezível.
+
+Ele virou a cabeça, devagar.
+
+**Shockwave:**
+
+— A probabilidade de ele precisar de ajuda para parar depois é que me preocupa.
+
+O Optimus não respondeu. Ficou olhando para a tela, para o ponto vermelho rindo na areia.
+
+### O meio-dia
+
+O Pelicano saiu pela porta lateral, devagar, sem luzes, dentro do campo da camuflagem, e desceu até o acampamento cinza ao norte da cidade, onde ninguém em Alacrya ia estranhar ver uma nave da Baluarte pousar. De lá, os três desceram a cavalo pela estrada da costa. Três cavalos brancos dos estábulos de Etistin. Como qualquer comitiva de Dicathen.
+
+Lá embaixo, o sol estava quase no meio do céu. A praia estava vazia. O mar, preto de navios.
+
+E, no meio da areia, perto de um barco pequeno de madeira escura com uma bandeira cinza no mastro, esperava um homem enorme, de pele cinza e chifres, de braços abertos.
+
+Rindo.
+
+Atrás dele, a vinte metros, o arauto de manto roxo, com o cajado. Do lado do barco, o Cylrit, de braços cruzados, olhando para a estrada da costa sem nenhuma expressão. E, em volta do barco, formando um meio círculo na areia, doze soldados alacryanos de armadura preta e capa vermelha, com lanças. Uma guarda de honra. Ou uma plateia.
+
+O Uto viu os cavalos chegando. E riu mais alto.
+
+**Uto:**
+
+— Vieram! Eu disse que vinham, Cylrit! Eu disse!
+
+O Cylrit não respondeu.
+
+Os três cavalos brancos pararam a trinta metros do Uto. O Virion desceu primeiro. Depois o Aldir. Depois o Arthur, com a Sylvie pulando do ombro dele para a areia e virando raposa do lado da bota.
+
+Os três ficaram de pé na areia, lado a lado.
+
+E, trezentos metros acima deles, invisível, silenciosa, a maior nave que Dicathen já tinha visto estava parada no céu, com a porta de lançamento começando a abrir. Devagar. Um centímetro de cada vez.
+
+Na beira dela, um homem de armadura verde, de pé, olhando para baixo.
+
+Esperando o vento mudar.
+
+<!-- fim do capítulo 68 -->
+## Capítulo 69 — Os termos
+
+### Trinta metros de areia
+
+O vento vinha do mar e trazia cheiro de sal, de alcatrão e de mil e quatrocentos navios esperando.
+
+O Virion deu dois passos à frente. Só dois. Parou com as mãos nas costas, do jeito que parava no salão do conselho quando ia dizer alguma coisa que ninguém queria ouvir. A capa verde-escura dele batia nas pernas. O cabelo branco, preso, não se mexia.
+
+O Aldir ficou um passo atrás, à direita. Com os três olhos abertos e as mãos soltas do lado do corpo. Sem espada. Sem nada. Um general de Epheotus não precisa de espada para ser perigoso, e todo mundo na praia sabia disso.
+
+O Arthur ficou um passo atrás, à esquerda. Sem arma. Com o casaco preto da ALFA fechado até o pescoço, o cabelo loiro cortado curto pelo Gaz na noite anterior, e a Sylvie, raposa, sentada do lado da bota direita, com o rabo enrolado em volta das patas.
+
+**Sylvie (mentalmente):**
+
+*Ele está feliz demais.*
+
+**Arthur (mentalmente):**
+
+*Ele acha que já ganhou.*
+
+**Sylvie (mentalmente):**
+
+*Ele não sabe o que está em cima da cabeça dele.*
+
+**Arthur (mentalmente):**
+
+*Ninguém aqui sabe. Só a gente.*
+
+O Uto parou de rir. Devagar. Como quem guarda uma coisa boa para mais tarde. Abaixou os braços. Ele era enorme, maior do que o Arthur lembrava das descrições dos relatórios da OSCAR: dois metros e meio de pele cinza, chifres grossos que saíam da testa e se curvavam para trás, olhos amarelos, e um sorriso que tinha dentes demais. Nas costas dele, debaixo da pele, dava para ver os espinhos. Pontas pretas, de metal, esperando.
+
+**Uto:**
+
+— O velho elfo. O lagarto de três olhos. E o garoto.
+
+Ele inclinou a cabeça, olhando o Arthur de cima a baixo.
+
+**Uto:**
+
+— Não é mais garoto, é? Cresceu. Ficou loiro. Interessante. Disseram que você tinha catorze anos. Você não tem catorze anos.
+
+O Arthur não respondeu.
+
+**Uto:**
+
+— E o homem de verde? Eu pedi o homem de verde. Eu fui muito claro com o arauto. O garoto loiro e o homem de verde.
+
+**Virion:**
+
+— Quem veio falar com você fomos nós.
+
+**Uto:**
+
+— Que pena.
+
+Ele estalou o pescoço. Para um lado. Para o outro.
+
+**Uto:**
+
+— Eu queria conhecer ele. O homem que mata coisas que não deviam morrer. Eu ouvi tanto sobre ele, rei elfo. Tanto. Os soldados de Vechor falam dele em volta das fogueiras, como as crianças falam de monstros debaixo da cama. "O homem de verde vai vir." "O homem de verde não para." "O homem de verde não fala." Eu quis ver se era verdade.
+
+Ele riu baixo.
+
+**Uto:**
+
+— Acho que não é. Acho que ele ficou com medo.
+
+O Virion não mudou de expressão.
+
+**Virion:**
+
+— Você pediu uma conversa. Estamos aqui. Fala o que tem para falar.
+
+### Os termos
+
+O Uto bateu palmas uma vez, alto, e o arauto de manto roxo veio correndo pela areia com um rolo de pergaminho preto na mão. Parou do lado do Uto, ajoelhou, e abriu o rolo.
+
+**Uto:**
+
+— Lê.
+
+**Arauto:**
+
+— Em nome do Alto Soberano Agrona Vritra, senhor de Alacrya, e pela voz do seu servo Uto, da casa de Vechor, são estes os termos oferecidos a Dicathen.
+
+O arauto pigarreou.
+
+**Arauto:**
+
+— Primeiro. Os reinos de Sapin, Darv e Elenoir depõem as armas até o pôr do sol de amanhã e reconhecem o Alto Soberano como seu único senhor.
+
+O Virion não piscou.
+
+**Arauto:**
+
+— Segundo. As famílias reais entregam seus herdeiros como garantia da paz. Os herdeiros serão educados em Alacrya, como convém.
+
+O Arthur sentiu a Sylvie se mexer do lado da bota. Só um pouco. Ele pensou na Tessia, lá na muralha, ouvindo isso pelo comunicador do Master Chief. Pensou na Kathyln. No Curtis, com o olho roxo.
+
+**Arauto:**
+
+— Terceiro. As tropas estrangeiras que se chamam de Baluarte deixam este continente e não retornam. Seus navios do céu, suas armas e seus cavaleiros de ferro são entregues ao Alto Soberano como reparação de guerra.
+
+O Aldir deixou escapar um som. Não era bem uma risada. Era o som de um homem muito velho que ouviu uma criança dizer que ia derrubar uma montanha com uma colher.
+
+**Arauto:**
+
+— Quarto. O garoto chamado Arthur Leywin é entregue ao Alto Soberano, vivo, junto com o dragão que o acompanha.
+
+**Sylvie (mentalmente):**
+
+*Dragão.*
+
+**Arthur (mentalmente):**
+
+*Ele sabe.*
+
+**Sylvie (mentalmente):**
+
+*Ele sempre soube. Ele só não sabia que eu tinha escolhido.*
+
+**Arauto:**
+
+— Quinto. O homem chamado de Matador, de armadura verde, é entregue ao Alto Soberano, vivo ou morto, para responder pelas mortes de Draneeve e dos servos de Vechor.
+
+O arauto enrolou o pergaminho.
+
+**Arauto:**
+
+— Estes são os termos. Não há outros.
+
+Silêncio. Só o mar.
+
+O Virion respirou fundo.
+
+**Virion:**
+
+— E se nós recusarmos?
+
+O Uto sorriu. Agora sim, com todos os dentes.
+
+**Uto:**
+
+— Então eu faço com Dicathen o que eu fiz com aqueles três soldados de armadura cinza na Cripta da Viúva.
+
+Ele levantou a mão direita, devagar, e abriu os dedos. Um por um.
+
+**Uto:**
+
+— O primeiro eu peguei pelo braço. Ele estava na frente dos outros. Gritando "fiquem atrás de mim". Muito corajoso. Muito burro. Eu arranquei o braço dele e ele continuou gritando "fiquem atrás de mim". Eu arranquei o outro e ele continuou. Doze vezes, rei elfo. Ele disse isso doze vezes. Eu contei.
+
+O Arthur fechou a mão.
+
+**Uto:**
+
+— O segundo tentou me acertar com aquela arma que cospe fogo. O terceiro correu para ajudar o primeiro. Gritaram muito pouco, os dois. Eu esperava mais. Foi uma decepção. Os outros dois eu deixei fugir, para contar. Alguém tinha que contar.
+
+Ele fechou a mão.
+
+**Uto:**
+
+— Eu quero que o homem de verde saiba disso. Eu quero que ele saiba que o soldado dele morreu dizendo uma frase idiota doze vezes. E eu quero que ele venha. Eu quero ver se ele grita mais.
+
+### No hangar
+
+Trezentos metros acima, a porta de lançamento da Infinity estava aberta pela metade.
+
+O Doom Slayer estava de pé na beira. Imóvel. Com o Crucible preso nas costas e as duas mãos soltas do lado do corpo. O vento entrava pela porta e batia na armadura verde e não mexia nada.
+
+Atrás dele, a ALFA inteira. O Price com o charuto apagado na boca. O Ghost com a máscara de caveira. O Soap, o Gaz. O Dante, sentado num caixote, com a Rebellion atravessada nos joelhos, pela primeira vez na vida sem fazer piada. O Vergil, de pé, com a mão no cabo da Yamato. O Jin-Woo, encostado na parede, de olhos fechados, com a sombra dele espalhada pelo chão do hangar como uma poça de tinta. O Wesker, o Leon, o Chris. O Kratos, de braços cruzados.
+
+E, do lado do Slayer, um passo atrás, o Ampulheta. Máscara cinza. Olhos lavanda. Com uma mão levantada, aberta, e uma luz fraca, quase invisível, se juntando entre os dedos.
+
+Do outro lado do hangar, encostados na parede, os dois sobreviventes da OSCAR. O Aurel e o Sabinus. De armadura cinza. Com os capacetes na mão. Tinham ouvido tudo. Cada palavra. O Sabinus estava com os olhos fechados e os dentes trincados. O Aurel estava olhando para as costas do Slayer.
+
+Pelo canal aberto, a voz do Uto ainda ecoava.
+
+*Eu quero ver se ele grita mais.*
+
+O Doom Slayer virou a cabeça. Só um pouco. Na direção do Aurel.
+
+O Aurel olhou de volta. E, devagar, bateu o punho no peito. Uma vez.
+
+O Sabinus abriu os olhos e fez a mesma coisa.
+
+O Slayer virou a cabeça de volta para a porta.
+
+**Ampulheta:**
+
+— Quando você quiser.
+
+**Doom Slayer:**
+
+— Agora.
+
+E pulou.
+
+### A queda
+
+O Ampulheta fechou a mão.
+
+E o tempo, em volta do homem de armadura verde, parou de obedecer.
+
+Para quem estava na praia, não houve queda. Não houve som de nada cortando o ar. Não houve sombra crescendo na areia. Houve o Uto de pé, sorrindo, de mão fechada, falando da Cripta da Viúva.
+
+E então houve o Doom Slayer em cima dele.
+
+O impacto veio depois. O barulho veio depois. A areia veio depois. Tudo chegou atrasado, como se o mundo tivesse precisado de um segundo inteiro para entender o que tinha acontecido. A praia afundou num círculo de dez metros. A onda de choque derrubou o arauto, jogou os doze soldados de capa vermelha de costas no chão, apagou o fogo de duas tochas na amurada do barco pequeno, e levantou uma parede de areia tão alta que, por um momento, nem o mar dava para ver.
+
+O Virion não se mexeu. O Aldir não se mexeu. O Arthur não se mexeu.
+
+A Sylvie fechou os olhos por causa da areia.
+
+Quando a areia baixou, o Uto estava deitado de costas no fundo da cratera.
+
+E o Doom Slayer estava de pé em cima do peito dele.
+
+### Membro por membro
+
+O Uto tentou levantar. Os espinhos pretos saíram das costas dele todos de uma vez, dezenas, centenas, rasgando a areia, subindo como lanças para atravessar o homem que estava em cima dele.
+
+O Slayer pegou o primeiro espinho com a mão esquerda. E quebrou.
+
+Pegou o segundo. Quebrou.
+
+O terceiro bateu na armadura verde e entortou. O quarto também. O quinto nem chegou. O Slayer tinha se abaixado e pego o Uto pelo braço direito.
+
+O mesmo braço. O braço que tinha levantado para contar os dedos.
+
+**Uto:**
+
+— Você...
+
+O Slayer puxou.
+
+O barulho que o braço do Uto fez ao sair do ombro chegou até a muralha de Etistin, oito quilômetros ao norte. A Tessia ouviu pelo comunicador e não fechou os olhos.
+
+O Uto gritou.
+
+E o Slayer jogou o braço por cima do ombro, na areia, como quem joga um galho seco, e pegou o outro.
+
+**Uto:**
+
+— Espera... Espera! Os termos... Os termos podem...
+
+O Slayer puxou.
+
+O Uto gritou de novo. Mais alto. Os espinhos saíam e entravam nas costas dele sem direção, quebrando nas próprias costelas, rasgando a areia em volta, desesperados. Ele tentou rolar. Tentou chutar. O Slayer pisou no joelho esquerdo dele, e o joelho parou de existir.
+
+Os soldados de capa vermelha estavam se levantando. Um deles levantou a lança. O Aldir olhou para ele. Só olhou. O soldado abaixou a lança e ficou parado, tremendo.
+
+O Slayer se abaixou de novo e pegou a perna direita do Uto.
+
+**Uto:**
+
+— Por favor...
+
+**Doom Slayer:**
+
+— Ele disse doze vezes.
+
+O Uto parou. Por meio segundo, parou de gritar. Olhando para o capacete verde.
+
+**Doom Slayer:**
+
+— "Fiquem atrás de mim." Doze vezes. Sem arma. Sem os dois braços. Ele não pediu "por favor" nenhuma vez.
+
+O Slayer puxou.
+
+O Uto gritou. E continuou gritando. E o Slayer deixou ele gritar. Deixou ele gritar até a voz rachar, até o grito virar um som sem forma, até a praia inteira, dos dois lados, ficar em silêncio só para ouvir. Na Infinity, o Aurel encostou a testa na parede do hangar. O Sabinus apertou o capacete contra o peito.
+
+Quando o grito acabou, o Slayer se abaixou até o capacete ficar a um palmo da cara do Uto.
+
+**Doom Slayer:**
+
+— Você queria saber se eu gritava mais.
+
+O Uto respirava em pedaços. Os olhos amarelos estavam molhados.
+
+**Doom Slayer:**
+
+— Eu não grito.
+
+Ele segurou o Uto pela garganta e levantou o tronco dele da areia, sem braços, sem pernas, como quem levanta um saco.
+
+**Doom Slayer:**
+
+— Eu espero te encontrar no inferno. Pra te matar de novo.
+
+### Para o Cylrit
+
+O Cylrit não tinha se mexido.
+
+Durante tudo aquilo, ele tinha ficado de pé do lado do barco pequeno, com os braços cruzados, olhando. Não tinha levantado a mão para ajudar o Uto. Não tinha recuado. Não tinha dito nada. O rosto dele estava branco como papel, mas as mãos estavam firmes.
+
+O Slayer virou a cabeça para ele.
+
+O Cylrit descruzou os braços.
+
+**Doom Slayer:**
+
+— Você.
+
+**Cylrit:**
+
+— Eu.
+
+**Doom Slayer:**
+
+— Se vocês querem tanto a guerra, que venham.
+
+Ele deu um passo para fora da cratera, ainda segurando o que restava do Uto pela garganta, arrastando o corpo pela areia.
+
+**Doom Slayer:**
+
+— Mas eu não vou ser gentil.
+
+O Cylrit olhou para o Uto. Para o que tinha sido o Uto. Depois olhou de volta para o capacete verde.
+
+**Cylrit:**
+
+— Isso foi gentil?
+
+**Doom Slayer:**
+
+— Isso foi rápido.
+
+### A sombra no céu
+
+Foi nesse momento que o céu mudou.
+
+Começou como um tremor no ar, trezentos metros acima da praia. Um brilho, como o calor que sobe da estrada no verão. Depois uma linha. Depois um canto de metal cinza aparecendo do nada, como se alguém estivesse rasgando uma folha de papel pintada de azul e, atrás dela, tivesse uma parede.
+
+A camuflagem da Infinity se desfez.
+
+Não de uma vez. Por partes. A proa primeiro, enorme, pontuda, cheia de marcas de batalha que nenhum ferreiro de Dicathen ia saber explicar. Depois os canhões, alinhados ao longo do casco, dezenas deles, virados para o mar. Depois as torres. Depois o hangar aberto, com a ALFA inteira de pé na beira, olhando para baixo. Depois o resto. E o resto não acabava nunca.
+
+A sombra da Infinity cobriu a praia. Cobriu o barco pequeno. Cobriu os doze soldados de capa vermelha. Cobriu os primeiros cem navios alacryanos ancorados mais perto da areia. E continuou andando pelo mar.
+
+Na praia, ninguém respirou.
+
+Os soldados de capa vermelha largaram as lanças. Um deles caiu de joelhos. O arauto, que tinha conseguido levantar, sentou de novo na areia sem perceber.
+
+O Uto, pendurado pela garganta na mão do Slayer, levantou os olhos. Devagar. Com o pouco que restava de força. E viu.
+
+Viu o casco cinza tapando o sol. Viu os canhões. Viu os rostos na beira do hangar. Viu a bandeira da Baluarte pintada na lateral, maior do que o castelo de Vechor inteiro.
+
+E, pela primeira vez desde que tinha descido do barco, o Uto entendeu.
+
+**Uto:**
+
+— O que... é isso...
+
+**Doom Slayer:**
+
+— Isso é a gente.
+
+Ele levantou o Uto mais um pouco. Até os olhos amarelos ficarem na altura do visor verde.
+
+**Doom Slayer:**
+
+— Eu queria deixar bem claro que foram vocês que começaram isso.
+
+O Uto tentou falar. Não saiu nada.
+
+**Doom Slayer:**
+
+— E agora sofram as consequências dos seus atos.
+
+O Slayer segurou a cabeça do Uto com a outra mão.
+
+E arrancou.
+
+Como se fosse papel.
+
+Não teve força a mais. Não teve esforço. Não teve grito, porque não sobrou nada para gritar. O corpo caiu na areia de um lado. A cabeça ficou na mão do Slayer, com os chifres grossos e os olhos amarelos abertos, ainda olhando para o céu.
+
+Para a Infinity.
+
+### Corre
+
+O Slayer jogou a cabeça do Uto aos pés do Cylrit.
+
+Ela rolou na areia e parou com os chifres encostados na bota dele.
+
+O Cylrit olhou para baixo. Não se abaixou. Não recuou.
+
+**Doom Slayer:**
+
+— Avisa o Agrona.
+
+O Cylrit levantou os olhos.
+
+**Doom Slayer:**
+
+— Que agora todo Vritra está na nossa mira.
+
+Silêncio.
+
+**Doom Slayer:**
+
+— Todos.
+
+O Cylrit abriu a boca. Fechou de novo.
+
+O Slayer deu as costas para ele. Começou a andar de volta na direção do Virion, do Aldir e do Arthur, pela areia, deixando pegadas fundas e vermelhas. Parou no meio do caminho.
+
+Virou a cabeça. Só um pouco.
+
+**Doom Slayer:**
+
+— E, se eu fosse você, corria.
+
+O Cylrit correu.
+
+Não com dignidade. Não com a postura de um servo de Vritra. Correu como um homem corre de um incêndio. Pulou para dentro do barco pequeno, cortou a corda com a lâmina da mão, empurrou o barco com os dois pés contra a areia, e o barco saiu pelo mar, rápido, empurrado por uma rajada de mana preta que o Cylrit jogou atrás dele sem nem olhar.
+
+Os doze soldados de capa vermelha ficaram na praia. Ninguém correu atrás deles. Ninguém precisou. Eles se ajoelharam na areia, um por um, e colocaram as mãos na cabeça.
+
+### O que o Cylrit viu
+
+O barco pequeno já estava a quinhentos metros da praia quando o Cylrit olhou para trás.
+
+Ele não queria olhar. Sabia que não devia. Mas olhou.
+
+E viu a Infinity se mexer.
+
+Os canhões, que estavam virados para o mar, giraram ao mesmo tempo. Dezenas deles. Sem pressa. Como cabeças de animais grandes acordando. E dispararam.
+
+O primeiro navio alacryano que a Infinity acertou era um navio de guerra de três mastros, com a bandeira de Vechor, a duzentos metros do barco do Cylrit. Ele não afundou. Ele deixou de existir. Uma luz branca, um barulho que veio depois, e, onde tinha um navio, tinha uma coluna de água subindo e pedaços de madeira caindo do céu como chuva.
+
+O segundo navio foi igual. O terceiro também.
+
+O Cylrit abaixou a cabeça quando um pedaço de mastro em chamas passou por cima do barco.
+
+E então ouviu outro som. Um som que ele nunca tinha ouvido. Um rasgo no céu, agudo, crescente, que vinha do sul.
+
+Ele levantou os olhos.
+
+Vinte e quatro coisas de metal cinza, com asas retas e pontudas, voando baixo, em formação, tão rápido que o som chegava depois delas. Os F-22 da ECHO. Passaram por cima do barco do Cylrit a trinta metros de altura, tão perto que ele sentiu o vento empurrar o barco para o lado, tão perto que viu os capacetes dos pilotos dentro das bolhas de vidro.
+
+E não pararam. Nenhum deles virou a cabeça. Nenhum deles desviou. Passaram por cima dele como se ele fosse uma pedra no mar, uma gaivota, nada. Como se não se importassem.
+
+Porque não se importavam.
+
+**Ruiz (canal da ECHO):**
+
+— Barco pequeno abaixo. Ordem do Matador. Ninguém toca no barco pequeno.
+
+**Piloto da ECHO (canal):**
+
+— Copiado. Ignorando.
+
+E, cinco segundos depois, os navios da segunda linha começaram a explodir.
+
+Um por um. Em fila. Da esquerda para a direita, como alguém riscando nomes numa lista. Os mísseis dos F-22 saíam por baixo das asas, riscavam o céu em linha reta e acertavam os cascos na linha da água. Os navios de guerra de Alacrya, que tinham atravessado o oceano inteiro para conquistar um continente, quebravam ao meio e afundavam antes que os magos a bordo conseguissem levantar um escudo.
+
+O Cylrit ficou olhando. Sentado no fundo do barco pequeno, com as mãos nos joelhos.
+
+Ele tinha visto guerras. Tinha visto Vritra lutando. Tinha visto o Alto Soberano destruir uma cidade inteira num ataque de raiva.
+
+Nunca tinha visto nada assim.
+
+O barco pequeno passou entre dois navios em chamas. Ninguém atirou nele. Passou do lado de um transporte afundando, com soldados pulando na água. Ninguém atirou nele. Passou por baixo da segunda passagem dos F-22, voltando pelo norte. Ninguém olhou para ele.
+
+Ele era o único barco no mar que ninguém queria afundar.
+
+E entendeu por quê.
+
+Ele era a carta.
+
+### Debaixo da areia
+
+Atrás das dunas, ao sul de Etistin, onde os soldados alacryanos que tinham passado pela linha no dia anterior estavam acampados, alguém olhou para o céu e gritou.
+
+Os soldados saíram das barracas. Viram a nave cinza enorme em cima da praia. Viram os navios explodindo no mar. Viram os F-22 passando. E começaram a correr para as lanças, para os cavalos, para os magos.
+
+Não chegaram a lugar nenhum.
+
+Na Infinity, encostado na parede do hangar, o Jin-Woo abriu os olhos.
+
+**Sung Jin-Woo:**
+
+— Levantem.
+
+E a areia, debaixo dos acampamentos, se mexeu.
+
+Mãos pretas saíram do chão. Depois braços. Depois cabeças com olhos azuis brilhando. Soldados de sombra, centenas, milhares, que tinham passado a noite inteira esperando debaixo da areia, embaixo dos pés dos alacryanos, sem fazer nenhum barulho. Levantaram no meio das barracas, entre as fogueiras, atrás dos cavalos.
+
+O Igris levantou primeiro, de capa vermelha, com a espada já na mão.
+
+Os soldados alacryanos que tinham passado pela linha nunca chegaram a formar uma linha de novo.
+
+Na praia, o Aldir olhou para as dunas, para a fumaça subindo, para o barulho.
+
+**Aldir:**
+
+— As tropas que já passaram.
+
+**Doom Slayer:**
+
+— Eu disse que a gente matava eles depois.
+
+**Aldir:**
+
+— É depois?
+
+**Doom Slayer:**
+
+— É depois.
+
+### Na praia
+
+O Slayer parou na frente dos três.
+
+O Virion olhou para ele. Para a armadura vermelha de sangue até os cotovelos. Para as pegadas na areia. Para o corpo sem cabeça no fundo da cratera.
+
+**Virion:**
+
+— Eu passei a vida inteira conversando com reis. Negociando. Cedendo um pouco aqui para ganhar um pouco ali.
+
+Ele suspirou.
+
+**Virion:**
+
+— Acho que nunca participei de uma negociação tão curta.
+
+**Doom Slayer:**
+
+— Ele não veio negociar.
+
+**Virion:**
+
+— Não. Não veio.
+
+O Arthur olhou para o mar. Para os navios afundando. Para o barco pequeno, já longe, uma mancha escura indo para o oeste.
+
+**Arthur:**
+
+— Ele vai chegar?
+
+**Doom Slayer:**
+
+— Vai. Ninguém vai encostar nele.
+
+**Sylvie (mentalmente):**
+
+*Você queria ter feito isso.*
+
+**Arthur (mentalmente):**
+
+*Não. Eu queria ter estado lá. Na Cripta. Quando o Varro disse aquilo doze vezes.*
+
+**Sylvie (mentalmente):**
+
+*Ninguém estava.*
+
+**Arthur (mentalmente):**
+
+*Agora alguém estava.*
+
+O Aldir olhou para o Slayer. Com os três olhos.
+
+**Aldir:**
+
+— O Agrona vai ficar com raiva.
+
+**Doom Slayer:**
+
+— O Agrona vai ficar com medo.
+
+**Aldir:**
+
+— É pior.
+
+**Doom Slayer:**
+
+— Pra ele.
+
+### Na muralha
+
+Na muralha de Etistin, a Tessia estava de pé, com as duas mãos na pedra.
+
+Tinha ouvido tudo pelo comunicador. Os termos. A Cripta. Os doze "fiquem atrás de mim". O braço. A cabeça. Tinha visto a Infinity aparecer no céu, ao sul, enorme, maior do que qualquer coisa que ela tinha visto na vida, e tinha visto os soldados na muralha caírem de joelhos ao redor dela. Não de medo. Alguns estavam chorando. Alguns estavam rindo.
+
+Do lado dela, o Calado estava parado, como sempre. A tira de capa queimada amarrada no braço, com a linha verde costurada na barra.
+
+A Tessia olhou para ele.
+
+**Tessia:**
+
+— Você sabia que ele ia fazer isso.
+
+O Calado não respondeu. Mas a sombra dele, no chão da muralha, se mexeu. Um pouco. Na direção do sul.
+
+**Tessia:**
+
+— Eu queria ficar com pena do Uto. Eu tentei. Agora, ouvindo. Eu tentei ficar com pena.
+
+Ela fechou os olhos.
+
+**Tessia:**
+
+— Não consegui.
+
+O Calado colocou a mão em cima da dela, na pedra. Por um segundo. E tirou.
+
+No canal pessoal, a voz do Arthur, baixa.
+
+**Arthur (canal pessoal):**
+
+— Tess. Tô inteiro.
+
+Ela abriu os olhos. Riu, com os olhos molhados.
+
+**Tessia:**
+
+— Eu sei. Eu tava ouvindo.
+
+### A mesa da OSCAR
+
+Naquela noite, na Infinity, a mesa da OSCAR estava posta.
+
+Cinco lugares. Três canecas cheias, que ninguém tocava. Duas vazias.
+
+O Aurel e o Sabinus estavam sentados. Não estavam comendo. A porta do refeitório abriu, e o Doom Slayer entrou. De capacete, como sempre. Andou até a mesa, pegou a caneca do Varro, e ficou com ela na mão.
+
+**Doom Slayer:**
+
+— Ele pagou.
+
+O Aurel abaixou a cabeça.
+
+**Aurel:**
+
+— A gente ouviu.
+
+**Sabinus:**
+
+— A gente ouviu tudo.
+
+O Slayer colocou a caneca do Varro de volta na mesa. Exatamente no mesmo lugar.
+
+**Doom Slayer:**
+
+— Agora come.
+
+E foi embora.
+
+O Sabinus pegou o garfo. O Aurel também. Comeram em silêncio, olhando para as três canecas cheias.
+
+Pela primeira vez desde a Cripta da Viúva, comeram tudo.
+
+<!-- fim do capítulo 69 -->
+## Capítulo 70 — A pessoa errada
+
+### O mar de noite
+
+O barco pequeno chegou ao primeiro navio da retaguarda alacryana quando o sol já tinha se posto.
+
+Era um navio de suprimentos, velho, de casco largo, ancorado sozinho a trinta quilômetros da costa de Dicathen, longe demais para ser útil e perto demais para estar seguro. Os marinheiros tinham passado a tarde inteira na amurada, olhando para o leste, para a fumaça subindo do horizonte e para as luzes que riscavam o céu e desciam sobre os outros navios. Tinham visto as explosões. Tinham ouvido o barulho que chegava depois, atrasado, como um trovão que não sabia a hora certa de vir.
+
+Ninguém tinha voltado.
+
+Até que, no escuro, alguém viu um barco pequeno, sem vela, sem remo, empurrado por uma rajada fraca de mana preta, vindo na direção deles.
+
+Jogaram uma corda. Um homem subiu por ela. Sozinho. De armadura escura, sem capa, com o cabelo grudado de sal e de suor, e as mãos tremendo pela primeira vez desde a praia.
+
+O capitão do navio reconheceu o rosto e ficou branco.
+
+**Capitão:**
+
+— Lorde Cylrit.
+
+O Cylrit passou por ele sem olhar.
+
+**Cylrit:**
+
+— O portal de tempus deste navio funciona?
+
+**Capitão:**
+
+— Funciona, senhor. Mas o Lorde Uto mandou que ninguém...
+
+**Cylrit:**
+
+— O Lorde Uto não manda mais em nada.
+
+O capitão abriu a boca. Fechou.
+
+**Cylrit:**
+
+— Prepare o portal. Taegrin Caelum. Agora.
+
+**Capitão:**
+
+— Senhor... e os outros navios? A frota? O que aconteceu lá?
+
+O Cylrit parou no meio do convés. De costas para o capitão. Olhando para o leste, para o brilho vermelho dos navios queimando no horizonte, para o ponto de luz enorme, parado no céu, que não era uma estrela.
+
+**Cylrit:**
+
+— Leve este navio para casa, capitão. Não espere ordem. Vá agora.
+
+**Capitão:**
+
+— E se eles vierem atrás de nós?
+
+**Cylrit:**
+
+— Eles não vão vir.
+
+Ele se virou.
+
+**Cylrit:**
+
+— Eles só não se importam com a gente.
+
+### Taegrin Caelum
+
+O castelo de Agrona Vritra ficava no alto de uma montanha, no centro de Alacrya, e era feito de pedra negra, tão negra que, à noite, ele não aparecia contra o céu. Só as janelas. Centenas de janelas, iluminadas por dentro por chamas roxas, como olhos abertos numa parede de escuridão.
+
+O Cylrit saiu do portal no pátio inferior e começou a subir.
+
+Ninguém parou ele. Os guardas das escadas viram o rosto dele e abriram caminho. Os criados nos corredores encostaram nas paredes. Uma Foice que passava no sentido contrário olhou para ele, viu alguma coisa nos olhos do Cylrit, e não perguntou nada.
+
+Foram muitas escadas. O Cylrit subiu todas sem parar.
+
+No último andar, na frente das portas altas de ferro negro do escritório do Alto Soberano, estava uma mulher de cabelo prateado e chifres curtos, de pé, com as mãos cruzadas na frente do corpo.
+
+A Seris Vritra.
+
+A Foice a quem o Cylrit servia.
+
+Ela olhou para ele. Para a armadura suja. Para as mãos. Para os olhos.
+
+**Seris:**
+
+— O Uto?
+
+**Cylrit:**
+
+— Morto.
+
+**Seris:**
+
+— Como?
+
+O Cylrit demorou para responder.
+
+**Cylrit:**
+
+— Devagar. E depois rápido.
+
+A Seris não disse nada por um momento. Depois deu um passo para o lado, saindo da frente da porta.
+
+**Seris:**
+
+— Ele está esperando o relatório do Uto desde o meio-dia. Já perguntou três vezes. Na terceira, quebrou um frasco.
+
+**Cylrit:**
+
+— Vai quebrar mais.
+
+**Seris:**
+
+— Conta tudo, Cylrit. Não esconde nada. Não suaviza nada.
+
+Ela olhou para ele, firme.
+
+**Seris:**
+
+— Ele percebe quando alguém suaviza. E o que ele faz com quem suaviza é pior do que a verdade.
+
+O Cylrit assentiu.
+
+As portas de ferro se abriram sozinhas.
+
+### O escritório
+
+Era a mesma sala. A sala grande, escura, das estantes cheias de livros e frascos e coisas em potes de vidro que se mexiam sozinhas. Os mesmos braseiros de ferro com as mesmas chamas roxas. E, no centro, na mesma cadeira alta de encosto entalhado, o mesmo homem.
+
+Agrona Vritra não levantou os olhos quando o Cylrit entrou. Estava escrevendo alguma coisa num pergaminho, com uma pena preta, devagar. As correntes de ouro dos chifres tilintavam a cada linha.
+
+No chão, perto da mesa, tinha cacos de vidro e uma mancha escura secando no tapete.
+
+O Cylrit se ajoelhou no meio da sala. A Seris entrou atrás dele e ficou de pé, perto da porta.
+
+**Agrona:**
+
+— Cylrit.
+
+**Cylrit:**
+
+— Alto Soberano.
+
+**Agrona:**
+
+— Você não é o Uto.
+
+**Cylrit:**
+
+— Não, senhor.
+
+**Agrona:**
+
+— Eu mandei o Uto para negociar a rendição de Dicathen. Eu mandei você para assistir. Para garantir que o Uto não exagerasse. O Uto tem uma tendência a exagerar.
+
+A pena parou.
+
+**Agrona:**
+
+— Onde está o Uto?
+
+**Cylrit:**
+
+— Morto, senhor.
+
+Agrona levantou os olhos.
+
+Por um momento, não disse nada. Os olhos vermelhos ficaram em cima do Cylrit, parados, pesados, como duas brasas que não esfriavam nunca.
+
+E então ele sorriu.
+
+**Agrona:**
+
+— Morto. O Uto. Que interessante. Quem foi? O velho elfo? Não. O Virion não tem coragem. O garoto loiro? Seria divertido. Seria muito divertido, se fosse o garoto.
+
+**Cylrit:**
+
+— Não foi o garoto, senhor.
+
+**Agrona:**
+
+— Então foi o lagarto de três olhos. O Aldir. O cachorro do Kezess. Isso seria ainda mais divertido. Isso seria uma quebra do tratado. Isso me daria tudo o que eu preciso.
+
+Ele se inclinou para a frente, apoiando o queixo na mão.
+
+**Agrona:**
+
+— Me diz que foi o Aldir, Cylrit.
+
+**Cylrit:**
+
+— Não foi o Aldir, senhor.
+
+O sorriso de Agrona diminuiu um pouco.
+
+**Cylrit:**
+
+— Foi o homem de verde.
+
+### O relatório
+
+Agrona não interrompeu.
+
+O Cylrit contou tudo. Do jeito que a Seris tinha mandado. Sem esconder. Sem suavizar.
+
+Contou da praia. Dos três que desceram a cavalo, sem guarda, sem escolta, sem armas. Do Uto pedindo o homem de verde e o garoto loiro, e do Virion dizendo que quem tinha vindo falar eram eles. Contou do arauto lendo os termos. Contou do Uto falando da Cripta da Viúva, do soldado de armadura cinza que disse "fiquem atrás de mim" doze vezes.
+
+**Cylrit:**
+
+— Foi nesse momento, senhor. Quando o Uto disse que queria ouvir o homem de verde gritar.
+
+**Agrona:**
+
+— E ele apareceu.
+
+**Cylrit:**
+
+— Ele não apareceu, senhor. Ele estava lá. Em cima do Uto. Não teve nada entre uma coisa e outra. Nenhum som. Nenhuma sombra. Nenhuma mana. O Uto estava de pé, falando, e no instante seguinte estava no fundo de um buraco de dez metros, e o homem de verde estava em pé no peito dele.
+
+**Agrona:**
+
+— Um teletransporte.
+
+**Cylrit:**
+
+— Não, senhor. Eu teria sentido. Não teve mana nenhuma. Ele caiu. De algum lugar em cima. Mas caiu rápido demais para eu ver. Rápido demais para o barulho chegar junto.
+
+Agrona não disse nada.
+
+O Cylrit contou dos espinhos. O homem de verde quebrando os espinhos do Uto com a mão. Contou dos braços. Do joelho. Da perna. Contou do Uto implorando, e do homem de verde respondendo que o soldado da Cripta não tinha pedido "por favor" nenhuma vez.
+
+**Cylrit:**
+
+— Ele deixou o Uto gritar, senhor. Muito tempo. Até a voz quebrar. E depois disse que não gritava. Que esperava encontrar o Uto no inferno para matar ele de novo.
+
+Perto da porta, a Seris fechou os olhos.
+
+**Agrona:**
+
+— E você? O que você fez?
+
+**Cylrit:**
+
+— Nada, senhor.
+
+**Agrona:**
+
+— Nada.
+
+**Cylrit:**
+
+— Eu calculei, senhor. Enquanto ele arrancava o primeiro braço, eu calculei se conseguia chegar nele. Se conseguia tirar o Uto dali. Eu calculei três vezes.
+
+Ele levantou os olhos para Agrona.
+
+**Cylrit:**
+
+— Nas três, eu morria.
+
+O silêncio na sala ficou mais pesado.
+
+### A nave no céu
+
+**Agrona:**
+
+— Continua.
+
+O Cylrit continuou.
+
+Contou do homem de verde virando para ele. De "se vocês querem tanto a guerra, que venham, mas eu não vou ser gentil". Contou que ele tinha perguntado se aquilo tinha sido gentil, e que o homem de verde tinha respondido que aquilo tinha sido rápido.
+
+E então contou do céu.
+
+**Cylrit:**
+
+— Tinha uma coisa em cima da praia, senhor. O tempo todo. Desde antes de a gente chegar. A gente não viu. Os sensores dos navios não viram. Os magos da frota não viram. Estava ali, trezentos metros acima da gente, e ninguém viu.
+
+**Agrona:**
+
+— Que coisa?
+
+**Cylrit:**
+
+— Uma nave, senhor. De metal. Cinza.
+
+Ele procurou as palavras.
+
+**Cylrit:**
+
+— Do tamanho de uma cidade.
+
+A pena preta, que Agrona ainda segurava, parou de girar entre os dedos dele.
+
+**Cylrit:**
+
+— Ela apareceu no ar, por partes, como se alguém estivesse tirando um pano de cima dela. A sombra dela cobriu a praia inteira e os primeiros cem navios. Tinha canhões. Dezenas. E tinha gente de pé na beira de uma porta aberta, olhando para baixo. Olhando para o Uto.
+
+**Agrona:**
+
+— E o Uto viu.
+
+**Cylrit:**
+
+— O Uto viu, senhor. Foi a última coisa que ele viu. O homem de verde levantou ele pela garganta, sem braços e sem pernas, até a altura do capacete, e disse que queria deixar claro que fomos nós que começamos isso. E que agora íamos sofrer as consequências.
+
+Ele parou.
+
+**Cylrit:**
+
+— E arrancou a cabeça dele. Com uma mão. Como se fosse papel.
+
+### A mensagem
+
+**Agrona:**
+
+— E deixou você vivo.
+
+**Cylrit:**
+
+— Sim, senhor.
+
+**Agrona:**
+
+— Por quê?
+
+O Cylrit respirou fundo.
+
+**Cylrit:**
+
+— Para eu trazer uma mensagem, senhor.
+
+**Agrona:**
+
+— Então traz.
+
+O Cylrit ficou em silêncio por um momento. Ele tinha ensaiado a frase a viagem inteira. No barco, no navio, no portal, nas escadas. Tinha tentado encontrar uma forma de dizer que não soasse como uma ameaça feita ao Alto Soberano dentro do próprio escritório dele.
+
+Não tinha encontrado.
+
+**Cylrit:**
+
+— Ele mandou avisar que agora todo Vritra está na mira deles.
+
+Agrona não se mexeu.
+
+**Cylrit:**
+
+— Todos, senhor. Ele repetiu. "Todos."
+
+Do lado da porta, a Seris abriu os olhos. Ela também era Vritra.
+
+**Agrona:**
+
+— Mais alguma coisa?
+
+**Cylrit:**
+
+— Ele disse que, se fosse eu, corria.
+
+Uma pausa.
+
+**Cylrit:**
+
+— Eu corri, senhor.
+
+### A frota
+
+**Agrona:**
+
+— E a frota?
+
+O Cylrit abaixou a cabeça.
+
+**Cylrit:**
+
+— Quando eu saí da praia, a nave começou a atirar nos navios. Não afundava os navios, senhor. Eles sumiam. Uma luz branca, e onde tinha um navio de guerra tinha só água subindo.
+
+**Agrona:**
+
+— Quantos?
+
+**Cylrit:**
+
+— Eu não contei, senhor. Não consegui. Depois vieram as outras coisas.
+
+**Agrona:**
+
+— Que outras coisas?
+
+**Cylrit:**
+
+— Pássaros de ferro. Vinte e quatro. Voando mais rápido que o próprio barulho. Eles soltavam lanças de fogo de baixo das asas, e as lanças não erravam. Nunca. Nenhuma vez. Eles afundaram a segunda linha inteira em menos tempo do que eu levo para contar isso.
+
+Ele hesitou.
+
+**Cylrit:**
+
+— Eles passaram por cima do meu barco, senhor. A trinta metros. Eu vi os pilotos. Eles não olharam para mim. Nenhum deles. Passaram como se eu não existisse. Como se não se importassem.
+
+**Agrona:**
+
+— Eles deixaram você passar.
+
+**Cylrit:**
+
+— Eles ignoraram o meu barco, senhor. Fui o único barco no mar que ninguém tocou. Eu era a mensagem. Uma mensagem não se afunda.
+
+Ele respirou fundo.
+
+**Cylrit:**
+
+— No caminho de volta, eu ouvi pelos cristais de comunicação da frota. Os acampamentos que já tinham passado pela linha, atrás das dunas, ao sul de Etistin. Os capitães gritando. Disseram que saíram soldados de sombra de dentro da areia. Milhares. Debaixo dos pés deles. Depois os cristais pararam de responder.
+
+**Agrona:**
+
+— Todos?
+
+**Cylrit:**
+
+— Todos, senhor.
+
+O Cylrit tirou um pequeno cristal do cinto e colocou no chão, na frente dele.
+
+**Cylrit:**
+
+— A última contagem da frota, senhor. Do capitão do navio de suprimentos, antes de eu entrar no portal. De mil e quatrocentos e cinquenta e dois navios que atravessaram o oceano, ele conseguiu falar com cento e oito.
+
+Agrona olhou para o cristal no chão. Não se abaixou para pegar. Não precisava. Ele sabia o que era cento e oito de mil e quatrocentos e cinquenta e dois. Sabia quantos anos tinha levado para construir aquela frota. Quantas cidades de Alacrya tinham cortado as próprias florestas para fazer aqueles cascos. Quantos magos tinham sido treinados só para atravessar aquele oceano.
+
+Uma tarde. Tinha bastado uma tarde.
+
+### O silêncio
+
+Agrona Vritra se levantou.
+
+Devagar. Andou até a janela grande do escritório, a que dava para o leste. Para o oceano que não dava para ver dali. Para Dicathen, do outro lado do mundo.
+
+Ficou de costas para o Cylrit e para a Seris. As mãos cruzadas atrás do corpo. As correntes de ouro dos chifres paradas, sem tilintar.
+
+O Cylrit esperou a raiva. Os frascos quebrando. As chamas roxas subindo até o teto. Alguém morrendo. Era o que acontecia quando o Alto Soberano recebia uma notícia ruim. Ele já tinha visto. Todo mundo em Taegrin Caelum já tinha visto.
+
+A raiva não veio.
+
+O que veio foi pior.
+
+Silêncio.
+
+Um silêncio longo. Tão longo que o Cylrit começou a ouvir o próprio coração. Tão longo que as chamas roxas nos braseiros, que nunca paravam de se mexer, ficaram quietas, como se estivessem esperando também.
+
+**Agrona:**
+
+— Cylrit.
+
+**Cylrit:**
+
+— Senhor.
+
+**Agrona:**
+
+— O lagarto de três olhos. O Aldir. O que ele fez, enquanto o homem de verde matava o Uto?
+
+O Cylrit pensou.
+
+**Cylrit:**
+
+— Nada, senhor. Ficou parado. Um dos soldados levantou a lança, e ele olhou para o soldado, e o soldado abaixou a lança. Foi só isso.
+
+**Agrona:**
+
+— Ele não ajudou.
+
+**Cylrit:**
+
+— Não, senhor.
+
+**Agrona:**
+
+— Ele não impediu.
+
+**Cylrit:**
+
+— Não, senhor.
+
+**Agrona:**
+
+— Ele só assistiu.
+
+**Cylrit:**
+
+— Como quem já sabia o que ia acontecer, senhor.
+
+Agrona ficou em silêncio de novo.
+
+### As peças
+
+**Agrona:**
+
+— Há cinco dias, eu recebi um relatório.
+
+Ele falava baixo. Não para o Cylrit. Não para a Seris. Para a janela.
+
+**Agrona:**
+
+— Um homem de armadura verde entrou no castelo Indrath e derrubou o Kezess com um soco. Eu ri. Eu ri muito. Eu achei que era a melhor notícia que eu recebia em séculos. O grande Kezess humilhado por um mortal. Eu achei que o Kezess ia mandar todos os asura de Epheotus atrás daquele homem. Que ia quebrar o tratado. Que ia fazer o meu trabalho por mim.
+
+Ele ficou quieto por um momento.
+
+**Agrona:**
+
+— O Kezess não mandou ninguém.
+
+**Seris:**
+
+— Não, senhor.
+
+**Agrona:**
+
+— Os meus observadores disseram que, cinco dias depois do soco, o Kezess saiu do castelo. Sozinho. Só com o Windsom. Subiu numa nave cinza. E voltou. E desde então, nada. Nenhum movimento. Nenhuma ordem. Nenhuma tropa. Epheotus ficou mais quieto do que nunca.
+
+Ele virou a cabeça, só um pouco. O perfil do rosto, afiado, iluminado pela chama roxa.
+
+**Agrona:**
+
+— E hoje, o general de três olhos do Kezess estava de pé numa praia de Dicathen, do lado do homem que derrubou o Kezess. Assistindo esse homem arrancar a cabeça de um dos meus.
+
+**Seris:**
+
+— O tratado...
+
+**Agrona:**
+
+— O tratado diz que os asura não lutam. O Aldir não lutou. Ele assistiu.
+
+Ele voltou a olhar pela janela.
+
+**Agrona:**
+
+— O Kezess levou um soco de um homem de verde. E, em vez de se vingar, mandou o melhor general dele ficar do lado desse homem.
+
+Silêncio.
+
+**Agrona:**
+
+— O Kezess Indrath não se curva para ninguém, Seris. Eu conheço ele há mais tempo do que esse continente tem nome. Ele nunca se curvou. Nem para mim. Nem para o próprio orgulho.
+
+Ele fechou os olhos.
+
+**Agrona:**
+
+— A não ser que tivesse medo.
+
+### Quem é esse homem
+
+Agrona voltou para a mesa. Não sentou. Ficou de pé, olhando para o pergaminho que estava escrevendo quando o Cylrit entrou. Era uma ordem. Para a segunda frota. Para as cinco Foices. Para os Vritra que restavam. Uma ordem para que todos se preparassem para atravessar o oceano em trinta dias e terminar o que o Uto tinha começado.
+
+Ele olhou para a ordem por muito tempo.
+
+Depois pegou o pergaminho. E, devagar, rasgou ao meio.
+
+**Seris:**
+
+— Senhor?
+
+**Agrona:**
+
+— Eu passei séculos planejando esta guerra. Cada peça. Cada movimento. Eu sabia o que o Kezess ia fazer antes de ele mesmo saber. Eu sabia o que os reis de Dicathen iam fazer. Eu sabia o que os elfos iam fazer, e os anões, e os humanos. Eu sabia até o que o garoto ia fazer. O garoto que voltou de outro mundo com as memórias de um rei.
+
+Ele soltou as duas metades do pergaminho, e elas caíram na mesa.
+
+**Agrona:**
+
+— E, em algum momento, alguém colocou peças novas no meu tabuleiro. Peças que eu não conheço. Peças que não usam mana. Uma nave do tamanho de uma cidade que os meus magos não conseguem ver. Pássaros de ferro que voam mais rápido que o som. Sombras que saem da areia. Um homem que derruba o Kezess com um soco e arranca a cabeça de um retentor como quem rasga uma carta.
+
+Ele levantou os olhos vermelhos para o Cylrit.
+
+**Agrona:**
+
+— Um homem que não grita.
+
+O Cylrit abaixou a cabeça.
+
+**Agrona:**
+
+— Eu perguntei, há cinco dias. Nesta mesma sala. "Quem é esse homem?" Ninguém soube responder.
+
+Ele riu. Baixo. Mas não era a risada de antes. Não tinha nada de satisfeito. Era a risada de alguém que acabou de entender uma piada contada contra ele mesmo.
+
+**Agrona:**
+
+— Eu achei que era uma pergunta curiosa.
+
+As chamas roxas nos braseiros tremeram.
+
+**Agrona:**
+
+— Não era. Era a pergunta que eu devia ter feito antes de mandar o Uto. Antes de mandar o Draneeve. Antes de mandar um único navio atravessar o oceano.
+
+Ele se sentou, devagar, na cadeira alta de encosto entalhado. Pela primeira vez, a cadeira pareceu grande demais para ele.
+
+**Agrona:**
+
+— Saiam.
+
+O Cylrit se levantou. A Seris abriu a porta. Os dois saíram sem dizer nada.
+
+### No corredor
+
+As portas de ferro se fecharam atrás deles.
+
+No corredor, o Cylrit encostou as costas na parede e deixou o corpo escorregar até sentar no chão. As mãos tremiam de novo. Ele olhou para elas como se fossem de outra pessoa.
+
+A Seris ficou de pé do lado dele. Olhando para as portas fechadas.
+
+**Seris:**
+
+— Ele não quebrou nada.
+
+**Cylrit:**
+
+— Não.
+
+**Seris:**
+
+— Em todos esses anos servindo nesta casa, eu nunca vi ele receber uma notícia ruim sem quebrar alguma coisa.
+
+O Cylrit fechou os olhos.
+
+**Cylrit:**
+
+— Ele não está com raiva, Seris.
+
+**Seris:**
+
+— Eu sei.
+
+**Cylrit:**
+
+— Ele está pensando. Pela primeira vez, ele não sabe o que vem depois.
+
+A Seris ficou em silêncio por um momento. Depois se abaixou, devagar, e sentou no chão do corredor, do lado dele. Uma Foice, sentada no chão de pedra fria de Taegrin Caelum. Ninguém nunca tinha visto aquilo.
+
+**Seris:**
+
+— Como ele era?
+
+**Cylrit:**
+
+— Quem?
+
+**Seris:**
+
+— O homem de verde.
+
+O Cylrit pensou por muito tempo.
+
+**Cylrit:**
+
+— Quieto. Ele quase não falou. E, quando falou, não levantou a voz nenhuma vez. Não precisou.
+
+Ele abriu os olhos.
+
+**Cylrit:**
+
+— E ele tinha certeza. De tudo. De cada passo. Como se já tivesse feito aquilo mil vezes. Contra coisas muito piores do que o Uto.
+
+**Seris:**
+
+— Talvez tenha.
+
+**Cylrit:**
+
+— Talvez tenha.
+
+A Seris olhou para as próprias mãos. Para os chifres curtos, refletidos no metal polido da porta.
+
+**Seris:**
+
+— "Todo Vritra."
+
+**Cylrit:**
+
+— Foi o que ele disse.
+
+Ela não respondeu. Mas, por um momento, no rosto dela, apareceu uma coisa que o Cylrit não via havia muito tempo.
+
+Não era medo.
+
+Era cálculo.
+
+### Do outro lado do oceano
+
+Naquela mesma noite, em Etistin, o Doom Slayer estava sentado sozinho na beira da muralha sul, de frente para o mar, limpando o Crucible.
+
+Lá embaixo, na praia, ainda tinha fogo. Restos de navios queimando na água. Os soldados de Etistin andavam pela areia com tochas, recolhendo os doze alacryanos de capa vermelha que tinham se rendido. Nas dunas, as sombras do Jin-Woo voltavam para dentro do chão, uma por uma, como gente indo dormir.
+
+O Arthur subiu a escada da muralha e parou a alguns metros dele.
+
+**Arthur:**
+
+— Eles vão voltar.
+
+**Doom Slayer:**
+
+— Vão.
+
+**Arthur:**
+
+— Com mais.
+
+**Doom Slayer:**
+
+— Com mais.
+
+O Arthur sentou na pedra, do lado dele. A Sylvie subiu no colo do Arthur e se enrolou.
+
+**Arthur:**
+
+— O Agrona nunca perdeu, sabe. Em nenhuma das minhas memórias. Nas duas vidas. Ele sempre tinha um plano. Sempre estava três passos na frente de todo mundo.
+
+O Slayer passou o pano pela lâmina vermelha do Crucible. Devagar.
+
+**Doom Slayer:**
+
+— Hoje ele não estava.
+
+**Arthur:**
+
+— Você acha que ele percebeu?
+
+O Slayer parou de limpar. Levantou a cabeça. Olhou para o oeste. Para o mar escuro. Para o outro lado do mundo.
+
+**Doom Slayer:**
+
+— Percebeu.
+
+**Arthur:**
+
+— Como você sabe?
+
+**Doom Slayer:**
+
+— Porque ele não mandou ninguém de volta hoje.
+
+Ele voltou a limpar a lâmina.
+
+**Doom Slayer:**
+
+— Quem tem certeza ataca. Quem percebe que errou, para pra pensar.
+
+O Arthur ficou olhando para o mar.
+
+**Sylvie (mentalmente):**
+
+*Ele está com medo, Arthur. Lá longe. Eu consigo sentir. Como uma coisa fria no fundo do mundo.*
+
+**Arthur (mentalmente):**
+
+*O Agrona com medo.*
+
+**Sylvie (mentalmente):**
+
+*Pela primeira vez.*
+
+E, do outro lado do oceano, no alto de uma montanha de pedra negra, num escritório iluminado por chamas roxas, um homem de chifres e olhos vermelhos estava sentado sozinho numa cadeira grande demais para ele, olhando para um pergaminho rasgado ao meio.
+
+Ele tinha mexido com a pessoa errada.
+
+Com a organização errada.
+
+E, pela primeira vez em toda a sua vida muito longa, Agrona Vritra sabia disso.
+
+<!-- fim do capítulo 70 -->
