@@ -90709,3 +90709,3942 @@ Kezess olhou para ele. E o Slayer, de lá, olhou de volta.
 No céu de Epheotus, a rachadura vermelha continuava aberta. E as naves continuavam descendo, uma atrás da outra, sem parar, montando, peça por peça, na frente da porta do castelo Indrath, a primeira base da Baluarte no mundo dos deuses.
 
 <!-- fim do capítulo 43 -->
+## Capítulo 44 — O orbe etéreo
+
+### A base no portão
+
+Uma semana depois, ninguém em Epheotus chamava mais aquilo de "a coisa na frente do portão".
+
+Chamavam de base.
+
+Os criados do castelo tinham parado de atravessar o jardim pelo caminho mais longo para não passar perto da muralha de aço. Os guardas de Lyriel tinham parado de segurar a lança com as duas mãos quando um Pelicano passava baixo. E, na quinta manhã, uma das cozinheiras do castelo tinha descido a escadaria com uma cesta de pães doces de Epheotus e deixado na porta do refeitório da Baluarte, sem dizer nada, e voltado correndo.
+
+A MIKE tinha devolvido a cesta à tarde. Cheia de biscoito de chocolate.
+
+Desde então, a cesta ia e voltava todo dia.
+
+A base tinha crescido. A muralha estava completa, um quadrado de aço de quase dois quilômetros de lado, com torres nos quatro cantos e um portão virado exatamente para o portão sem nome do castelo, como se as duas portas estivessem se encarando. Dentro, os contêineres tinham virado ruas. Tinha alojamento, enfermaria, oficina, hangar, uma pista de tiro, uma arena de terra batida e um prédio comprido e baixo, sem janelas, onde Shockwave tinha se trancado no segundo dia e de onde só saía para pedir mais cabos.
+
+E tinha a bandeira. O lobo prateado, de cabeça erguida, com a lâmina atrás, batendo no vento de Epheotus, que tinha cheiro de chuva limpa e de flores que não existiam em nenhum outro lugar.
+
+Arthur estava de pé embaixo dela quando Windsom apareceu.
+
+**Windsom:**
+
+— Bom dia, Arthur.
+
+**Arthur:**
+
+— Bom dia. O senhor dormiu?
+
+**Windsom:**
+
+— Eu parei de responder essa pergunta.
+
+Sylvie, no ombro de Arthur, estava com a cara amassada de sono e uma folha presa na orelha. Tinha passado a noite inteira no topo da torre de Kezess, do outro lado do portão, aprendendo a sentir o éter com o avô. Arthur tinha ido junto até meia-noite, sentado no chão de pedra, olhando os dois de olhos fechados, sem entender metade do que acontecia. Depois Kezess tinha mandado ele dormir.
+
+**Sylvie (mentalmente):**
+
+*Papai. O vovô disse que hoje é o seu dia.*
+
+**Arthur (mentalmente):**
+
+*Ele disse o quê, exatamente?*
+
+**Sylvie (mentalmente):**
+
+*Que hoje você ia descobrir o que é morrer direito.*
+
+Arthur olhou para Windsom.
+
+**Arthur:**
+
+— A Sylvie disse que o Lorde Indrath falou que hoje eu ia aprender a morrer direito.
+
+Windsom não sorriu. O que era pior do que se tivesse sorrido.
+
+**Windsom:**
+
+— Pegue a sua espada. Vamos andar um pouco.
+
+### Os campos do lorde
+
+Andaram por horas.
+
+Saíram pelo portão da base, atravessaram o portão sem nome, passaram pelo jardim do castelo e desceram por uma escada de pedra branca que Arthur nunca tinha visto, escondida atrás de uma cascata. A escada descia pela encosta da montanha, por dentro de um túnel de cristal onde a água corria por cima da cabeça deles, e saía num vale.
+
+Era o vale mais bonito que Arthur já tinha visto. Em duas vidas.
+
+O capim era tão verde que parecia pintado. As árvores tinham troncos brancos e folhas de prata, que tilintavam quando o vento passava. Um rio cortava o vale ao meio, mas a água dele não era transparente. Era leitosa, levemente brilhante, como se tivesse luz dissolvida dentro. E, no centro do vale, perto do rio, havia uma fonte. Um poço redondo de pedra, cheio daquela mesma água luminosa, que borbulhava devagar.
+
+**Arthur:**
+
+— Andamos por horas só para treinar aqui?
+
+**Windsom:**
+
+— Esses são os campos de treino particulares do Lorde Indrath. Ninguém entra aqui sem a permissão dele. Em sete mil anos, talvez duas dúzias de asuras tenham pisado nesse capim.
+
+**Arthur:**
+
+— E eu sou o vigésimo quinto.
+
+**Windsom:**
+
+— Você é o primeiro que não é asura.
+
+Arthur parou de andar.
+
+**Windsom:**
+
+— E não é o único estrangeiro aqui hoje.
+
+Arthur olhou para onde Windsom estava olhando.
+
+Na beira do rio, sentados numa pedra, como quem espera ônibus, estavam o Slayer e Kratos.
+
+**Arthur:**
+
+— Vocês vieram como?
+
+**Doom Slayer:**
+
+— Andando.
+
+**Arthur:**
+
+— A gente andou por horas.
+
+**Kratos:**
+
+— Nós saímos antes.
+
+O Slayer se levantou. Olhou para o vale ao redor, para as árvores de prata, para a fonte brilhante. Não disse nada sobre a beleza do lugar. Só virou o capacete para Windsom.
+
+**Doom Slayer:**
+
+— O Kezess disse que hoje começa.
+
+**Windsom:**
+
+— Começa.
+
+**Doom Slayer:**
+
+— Então a gente olha.
+
+Windsom abriu a boca para dizer alguma coisa sobre as regras do vale. Fechou. E Arthur percebeu, com uma pontada de diversão, que o mensageiro tinha desistido de discutir regras com aqueles dois havia muito tempo.
+
+### Kordri
+
+O instrutor chegou pelo rio.
+
+Não nadando. Andando por cima da água, com as mãos atrás das costas, devagar, como se o rio fosse um corredor de mármore.
+
+Era alto, mais alto que Windsom, magro, de pele morena e cabelo escuro preso atrás da cabeça. Usava uma túnica simples, sem mangas, e os braços eram cobertos de cicatrizes finas, centenas delas, que se cruzavam como uma rede. Mas o que chamou a atenção de Arthur foram os olhos. Eram quatro. Dois no lugar normal, e dois logo acima, menores, fechados.
+
+**Windsom:**
+
+— É bom te ver de novo, Kordri.
+
+**Kordri:**
+
+— É bom te ver também, Ancião Windsom.
+
+O asura pisou na margem. Olhou para Arthur de cima a baixo, com calma, sem nenhuma pressa.
+
+**Kordri:**
+
+— Você deve ser o humano. Arthur Leywin, correto?
+
+**Arthur:**
+
+— Sou eu.
+
+**Windsom:**
+
+— Arthur, esse é meu amigo próximo, Kordri. Ele é do clã Thyestes, da raça pantheon, assim como o Aldir.
+
+Arthur olhou para os quatro olhos. Pensou em Aldir, comandando as Lanças em Dicathen, com o terceiro olho fechado na testa. Fazia sentido.
+
+Kordri, então, olhou para o rio. Para a pedra onde o Slayer e Kratos estavam. E ficou parado um segundo a mais do que deveria.
+
+**Kordri:**
+
+— E vocês dois são o motivo de o Lorde Indrath estar usando uma túnica sem brasão.
+
+**Doom Slayer:**
+
+— Um de nós.
+
+**Kordri:**
+
+— Qual?
+
+O Slayer não respondeu. Kratos também não. Kordri olhou de um para o outro e, pela primeira vez, Arthur viu os dois olhos de cima do asura se abrirem. Só um pouco. Só uma fresta. E se fecharem de novo.
+
+**Kordri:**
+
+— Entendi.
+
+Ele se virou para Windsom.
+
+**Kordri:**
+
+— Windsom. O Lorde Indrath realmente te concedeu o orbe?
+
+Windsom tirou de dentro da túnica uma esfera do tamanho de um punho. Era transparente, como vidro, mas dentro dela alguma coisa se movia. Uma névoa roxa, densa, que girava devagar, como se a esfera tivesse uma tempestade presa dentro dela.
+
+**Kordri:**
+
+— Então o Lorde Indrath está investindo muito nesse humano.
+
+**Arthur:**
+
+— Uh... o que exatamente é esse orbe?
+
+**Kordri:**
+
+— Ele vai te ajudar imensamente a treinar.
+
+**Windsom:**
+
+— Vamos pegar emprestada a habilidade da raça dos dragões de influenciar o éter. O éter é um elemento que flui por todo o universo. Ele é a forma das coisas. O orbe separa o corpo da alma e leva a alma para um reino próprio, onde o tempo corre diferente.
+
+**Arthur:**
+
+— Diferente quanto?
+
+**Windsom:**
+
+— Cinco minutos aqui fora. Mais ou menos uma hora lá dentro.
+
+Arthur fez a conta de cabeça. Doze vezes.
+
+**Windsom:**
+
+— E a fonte vai ajudar o seu corpo. A água dela é rica em éter. Ela acelera a recuperação, e cura as feridas que vão aparecer durante o processo.
+
+**Arthur:**
+
+— Que feridas, se é a minha alma que vai treinar?
+
+Kordri sorriu. Foi um sorriso educado, gentil, quase bondoso.
+
+Arthur odiou aquele sorriso.
+
+**Kordri:**
+
+— Você vai descobrir.
+
+### A primeira morte
+
+Windsom mandou Arthur sentar na beira da fonte, com os pés dentro da água. Era morna. Formigava.
+
+Kordri sentou na frente dele, de pernas cruzadas.
+
+O Slayer e Kratos tinham se aproximado. Estavam de pé a dez metros, de braços cruzados, os dois. Sylvie tinha descido do ombro de Arthur e se enrolado no colo do Slayer, que não reclamou.
+
+**Sylvie (mentalmente):**
+
+*Papai. Se ele te machucar de verdade, eu mordo ele.*
+
+**Arthur (mentalmente):**
+
+*Ele é do tamanho de uma porta, Sylvie.*
+
+**Sylvie (mentalmente):**
+
+*Eu sou do tamanho de um dragão quando eu quero.*
+
+Windsom levantou o orbe entre os dois. A névoa roxa dentro dele começou a girar mais rápido.
+
+**Windsom:**
+
+— Respire fundo. E não resista.
+
+Arthur respirou.
+
+O mundo dobrou.
+
+Não houve dor. Não houve barulho. Num instante, ele estava sentado na beira da fonte, com os pés na água morna. No instante seguinte, estava de pé, num lugar sem cor. Um campo cinzento, plano, infinito, sem céu e sem chão, só uma névoa clara que vinha de todos os lados. Olhou para as mãos. Eram as mãos dele. Mas tinham um contorno leve, translúcido, como se estivessem desenhadas em vidro.
+
+Kordri estava na frente dele. Inteiro. Sólido. Com os quatro olhos abertos.
+
+**Kordri:**
+
+— Bem-vindo ao reino da alma.
+
+Arthur levou a mão para o quadril. A espada estava lá. A espada azul, a que tinha escolhido na casa dos Helstea, anos antes. A Balada da Alvorada.
+
+**Kordri:**
+
+— Pode sacar. Não vai fazer diferença.
+
+Arthur sacou.
+
+**Kordri:**
+
+— Regras. Você tenta não morrer. Eu tento te matar. Aqui dentro, a sua alma não morre de verdade. Quando eu te matar, você volta para o corpo, o seu estado de alma se recupera, e a gente começa de novo.
+
+**Arthur:**
+
+— Quando você me matar.
+
+**Kordri:**
+
+— Quando.
+
+Ele levantou a mão. Aberta. Sem pressa nenhuma.
+
+**Kordri:**
+
+— Pronto?
+
+Arthur firmou os pés. Respirou. Sentiu a mana correr pelo corpo, pelos canais, por tudo, do jeito que fazia havia anos, do jeito que Kratos e o Slayer tinham batido nele até virar instinto. Já tinha lutado com o Slayer. Já tinha lutado com Kratos. Já tinha levantado do chão cento e doze vezes numa tarde.
+
+**Arthur:**
+
+— Pronto.
+
+Não viu o golpe.
+
+Não viu Kordri se mexer. Não viu a mão chegar. Só sentiu, por um instante, uma pressão no meio do peito, como uma porta fechando dentro dele.
+
+E acordou na beira da fonte, sentado, com os pés na água, gritando.
+
+### O preço
+
+A dor veio depois.
+
+Não era dor no corpo. O corpo estava inteiro. Era outra coisa. Uma dor sem lugar, que vinha de dentro e de todos os lados ao mesmo tempo, como se cada pedaço dele tivesse lembrado, de uma vez, o que era deixar de existir.
+
+Arthur caiu de lado, dentro da fonte. A água leitosa entrou pela boca, pelo nariz. Ele se encolheu, tremendo, os dentes batendo, as mãos agarrando a pedra da borda com tanta força que os dedos ficaram brancos.
+
+Sylvie pulou do colo do Slayer.
+
+**Sylvie (mentalmente):**
+
+*PAPAI!*
+
+O Slayer não se mexeu. Mas Kratos deu um passo à frente. Um só.
+
+Windsom levantou a mão.
+
+**Windsom:**
+
+— Não toquem nele. A fonte está trabalhando. Se tirarem ele da água agora, a dor vai durar o triplo.
+
+Kratos parou. Olhou para o Slayer. O Slayer olhou para Arthur, tremendo dentro da água.
+
+E não disse nada.
+
+Demorou quase um minuto. Depois, devagar, a tremedeira passou. Arthur conseguiu sentar. Cuspiu água. Passou a mão no rosto.
+
+Kordri, sentado do outro lado da fonte, já de olhos abertos, esperava com paciência.
+
+**Kordri:**
+
+— Graças ao orbe, a dor que você sentiu ao morrer foi muito diminuída.
+
+**Arthur:**
+
+— Diminuída.
+
+**Kordri:**
+
+— No reino físico, seria muito pior. Mas não se preocupe com isso. No reino físico, você só morre uma vez.
+
+Arthur riu. Não queria rir. Saiu.
+
+**Arthur:**
+
+— Quanto tempo?
+
+**Windsom:**
+
+— Meio segundo lá dentro. Aqui fora, nada.
+
+**Kordri:**
+
+— Posso continuar?
+
+Arthur olhou para ele. Depois olhou para o Slayer, sentado de novo na pedra, com Sylvie de volta no colo, as orelhas dela coladas na cabeça.
+
+O Slayer inclinou o capacete. Um milímetro.
+
+Arthur se virou de volta para Kordri.
+
+**Arthur:**
+
+— Pode.
+
+### Vinte e três
+
+Arthur morreu vinte e três vezes naquela manhã.
+
+Na quinta, conseguiu ver o ombro de Kordri se mexer antes do golpe. Na nona, conseguiu levantar a espada. Na décima quarta, a espada encostou no braço do asura, antes de ele morrer. Na vigésima, ficou vivo por três segundos inteiros.
+
+Cada vez que voltava, caía na fonte, tremia, cuspia água, e voltava a sentar.
+
+Na vigésima terceira, quando acordou, não gritou.
+
+Kordri abriu os olhos devagar. Olhou para ele por um tempo.
+
+**Kordri:**
+
+— O garoto humano tem uma força de vontade admirável.
+
+**Windsom:**
+
+— Eu te disse.
+
+**Kordri:**
+
+— Você disse que ele era teimoso. Não disse que ele era isso.
+
+Ele se levantou. Esticou as costas.
+
+**Kordri:**
+
+— Quanto tempo se passou dessa vez, Windsom?
+
+**Windsom:**
+
+— Mais ou menos cinco minutos aqui. Cerca de uma hora para vocês lá dentro.
+
+**Kordri:**
+
+— Então ele aguentou uma hora inteira de mortes. Em sequência.
+
+Ele olhou para Arthur, sentado na borda da fonte, pingando.
+
+**Kordri:**
+
+— Arthur. Quanto mais vezes você for expulso do reino da alma, mais tempo de treino a gente perde. Mesmo com o orbe desacelerando o tempo, você não vai ficar pronto para a guerra se for jogado para fora a cada poucos segundos.
+
+**Arthur:**
+
+— Não coloca a culpa em mim. A culpa é do seu amigo aí que me mata a cada poucos segundos.
+
+**Kordri:**
+
+— Eu só estou fazendo o que você é capaz de aguentar. Até jovens asuras, que não morrem tantas vezes quanto você, têm dificuldade de lidar com o estresse. Você está lidando com a sensação da morte muito bem.
+
+**Arthur:**
+
+— Que elogio incrível.
+
+Ele se levantou. As pernas ainda tremiam um pouco.
+
+**Arthur:**
+
+— Bem. Então, vamos continuar.
+
+Do outro lado do rio, Kratos descruzou os braços.
+
+**Kratos:**
+
+— Ele sempre foi assim.
+
+**Kordri (sem tirar os olhos de Arthur):**
+
+— Foi você que ensinou?
+
+**Kratos:**
+
+— Não. Eu só não deixei ele esquecer.
+
+### A conversa na pedra
+
+No fim da tarde, quando Windsom guardou o orbe e Kordri foi embora pelo rio do mesmo jeito que tinha chegado, Arthur ficou deitado na grama, de costas, olhando para o céu de Epheotus, que tinha mais estrelas do que qualquer céu deveria ter.
+
+Tinha morrido cento e quatro vezes.
+
+Kratos tinha voltado para a base com Windsom. Sylvie dormia em cima do peito de Arthur, subindo e descendo com a respiração dele.
+
+O Slayer tinha ficado.
+
+Estava sentado na mesma pedra da manhã. Sem ter se mexido, até onde Arthur sabia, o dia inteiro.
+
+**Arthur:**
+
+— Você não vai falar nada?
+
+**Doom Slayer:**
+
+— Sobre o quê?
+
+**Arthur:**
+
+— Sobre eu ter morrido cento e quatro vezes para um cara que anda em cima da água.
+
+O Slayer ficou quieto um tempo.
+
+**Doom Slayer:**
+
+— Você contou.
+
+**Arthur:**
+
+— Contei.
+
+**Doom Slayer:**
+
+— Para de contar.
+
+Arthur virou a cabeça para ele.
+
+**Doom Slayer:**
+
+— Quem conta as mortes começa a ter medo do número. O número não importa. O que importa é o que você viu antes de morrer. Na quinta, você viu o ombro. Na décima quarta, você encostou nele. Amanhã, vai ver mais.
+
+Silêncio.
+
+**Arthur:**
+
+— Você já morreu?
+
+O capacete não se mexeu.
+
+**Doom Slayer:**
+
+— Algumas vezes.
+
+**Arthur:**
+
+— Dói?
+
+**Doom Slayer:**
+
+— Dói.
+
+**Arthur:**
+
+— E você volta sempre.
+
+**Doom Slayer:**
+
+— Sempre tem alguém que precisa que eu volte.
+
+Arthur ficou olhando para ele por muito tempo. Depois voltou a olhar para as estrelas.
+
+Sylvie, dormindo no peito dele, se mexeu e resmungou alguma coisa na mente dele que não chegava a ser uma palavra.
+
+**Arthur (mentalmente):**
+
+*Dorme, Sylvie. Amanhã eu morro mais um pouco.*
+
+E, pela primeira vez naquele dia, ele riu de verdade.
+
+<!-- fim do capítulo 44 -->
+## Capítulo 45 — A força do rei
+
+### Lembranças de outra vida
+
+Na outra vida, na instituição onde o rei Grey tinha crescido, os alunos passavam oito horas por dia em treinamento de combate.
+
+Depois, dez horas de meditação, para nutrir o centro de ki.
+
+Arthur lembrava daquilo agora, deitado no capim do vale, com o corpo inteiro e a alma em pedaços, depois da quadragésima morte da manhã. Lembrava das salas de treino de chão de concreto. Dos instrutores de rosto vazio. Dos colegas de classe que batiam nele todos os dias, durante anos, antes de o centro de ki dele ter sido cultivado, quando ele ainda era o garoto mais fraco da turma.
+
+Não havia dúvidas de que aquele treinamento tinha sido falho. A única coisa útil que os instrutores tinham ensinado era onde ficavam os pontos vitais de um corpo humano. O resto eram tentativas brutas de causar dano.
+
+Mesmo assim, ele tinha seguido o regime até o fim. Tinha ido a todas as aulas. Tinha perdido todas as lutas. E tinha levantado no dia seguinte.
+
+Era engraçado como as lembranças voltavam fácil quando o corpo era colocado na mesma situação.
+
+**Kordri:**
+
+— Está pensando em alguma coisa.
+
+Arthur abriu os olhos. Kordri estava sentado do outro lado da fonte, como sempre.
+
+**Arthur:**
+
+— Numa escola onde eu estudei.
+
+**Kordri:**
+
+— Era boa?
+
+**Arthur:**
+
+— Era ruim. Mas eu era bom em levantar.
+
+Kordri assentiu, como se aquilo fosse uma resposta completa.
+
+**Kordri:**
+
+— Então levante.
+
+### Uma semana
+
+Uma semana se passou do lado de fora.
+
+Do lado de dentro, quase três meses.
+
+Arthur aprendeu a contar o tempo pelo jeito que o corpo dele acordava. Dormia na base, numa cama de metal, com a luzinha verde piscando no teto, igual à da Infinity. Acordava às quatro. Comia o que a MIKE colocava no prato sem perguntar. E andava com Windsom até o vale, todos os dias, pela escada da cascata, pelo túnel de cristal, pelo capim que parecia pintado.
+
+O Slayer e Kratos estavam lá todos os dias. Às vezes os dois. Às vezes só um. Uma vez, Dante, que dormiu na grama a manhã inteira e acordou na hora do almoço perguntando se já tinha acabado. Outra vez, Ghost, que não disse uma palavra e foi embora no meio da tarde sem que ninguém percebesse.
+
+Os padrões de ataque de Kordri eram sempre os mesmos. Arthur percebeu isso no terceiro dia. O asura não variava. Começava com a mão aberta, vinha pela direita, terminava no peito. Sempre.
+
+Mesmo assim, depois de semanas lá dentro, Arthur mal conseguia desviar.
+
+Era vergonhoso. Mas aquela era a diferença de poder entre os dois.
+
+**Kordri:**
+
+— Confie no seu corpo, Arthur.
+
+A mão veio. Arthur girou o quadril, sentiu o vento do golpe passar a um dedo do peito.
+
+**Kordri:**
+
+— Enquanto você puder se mover, o seu corpo vai ser a única coisa que não vai te deixar na mão.
+
+O segundo golpe veio pela esquerda. Arthur não pensou. Abaixou. O terceiro veio de cima. Ele rolou.
+
+**Kordri:**
+
+— Boa. Está aguentando mais do que o normal.
+
+O quarto golpe acertou.
+
+Arthur acordou na fonte, tremendo. Mas, dessa vez, levantou rindo.
+
+**Arthur:**
+
+— Quanto tempo?
+
+**Windsom:**
+
+— Quarenta e um segundos, lá dentro.
+
+**Arthur:**
+
+— É o recorde.
+
+**Doom Slayer (da pedra):**
+
+— Para de contar.
+
+**Arthur:**
+
+— Isso não era contar morte. Era contar segundo.
+
+**Doom Slayer:**
+
+— Também para.
+
+### A força do rei
+
+Na segunda semana, Kordri mudou.
+
+Arthur percebeu assim que entrou no reino da alma. O campo cinzento estava igual. A névoa estava igual. Kordri estava de pé, do mesmo jeito, no mesmo lugar.
+
+Mas o ar estava pesado.
+
+Não pesado como o ar de uma dungeon, ou como o ar perto de um mago de núcleo branco que deixa a mana vazar. Pesado de outro jeito. Pesado como a sala de aula da outra vida, no dia em que o instrutor principal entrou para escolher quem ia passar para o próximo nível. Pesado como a sensação de estar sendo olhado por alguma coisa que decide se você vive ou não.
+
+As pernas de Arthur tremeram. Ele não tinha mandado elas tremerem.
+
+**Kordri:**
+
+— Isso é a força do rei. Alguns chamam de intenção assassina. É a pressão que um guerreiro faz sobre os outros quando decide matar. Os asuras aprendem a controlar ela desde crianças.
+
+**Arthur:**
+
+— E você vai lutar comigo assim.
+
+**Kordri:**
+
+— Você vai lutar comigo assim. Eu vou só estar aqui.
+
+A primeira morte daquele dia foi a mais rápida desde o primeiro dia. Arthur nem levantou a espada. As mãos simplesmente não obedeceram.
+
+A segunda também.
+
+Na terceira, ele conseguiu dar um passo.
+
+Quando acordou, na fonte, ficou um tempo sem levantar. Olhando para o céu. Sentindo o peso daquilo ainda nos ombros, mesmo fora do reino da alma.
+
+**Arthur:**
+
+— Slayer.
+
+**Doom Slayer:**
+
+— Hm.
+
+**Arthur:**
+
+— Você faz isso? Essa coisa?
+
+O Slayer ficou quieto. E então, da pedra, sem se levantar, sem mudar a postura, sem mexer um dedo, deixou alguma coisa sair.
+
+Não era mana. O Slayer não tinha mana. Era outra coisa. Era o peso de todos os demônios que ele tinha matado. De todos os mundos que tinha atravessado. De toda a raiva que tinha guardado por mais tempo do que Arthur conseguia imaginar.
+
+As folhas de prata das árvores pararam de tilintar. O rio pareceu correr mais devagar. Windsom, de pé ao lado da fonte, deu um passo para trás sem perceber. Sylvie, no colo de Kratos, encolheu as orelhas.
+
+E Kordri, que estava sentado do outro lado da fonte com os olhos fechados, abriu os quatro de uma vez.
+
+Durou um segundo.
+
+O Slayer recolheu. O vale voltou ao normal. O rio voltou a correr.
+
+**Doom Slayer:**
+
+— Faço.
+
+Kordri estava olhando para ele. Não com medo. Com uma coisa que Arthur, depois, ia demorar muito para conseguir nomear. Respeito, talvez. Ou reconhecimento. O jeito que um guerreiro olha para outro quando entende que os dois andaram pelo mesmo lugar, só que em estradas diferentes.
+
+**Kordri:**
+
+— Onde você aprendeu a guardar tanta coisa dentro de um corpo só?
+
+**Doom Slayer:**
+
+— No inferno.
+
+Kordri não perguntou se era figura de linguagem.
+
+### A pausa
+
+Foi no fim da terceira semana, do lado de fora, que Kordri parou o treino.
+
+Arthur tinha acabado de sobreviver. Pela primeira vez, debaixo da força do rei, tinha ficado de pé até o fim de uma sequência inteira de ataques. Não tinha acertado nada. Mas não tinha morrido.
+
+Kordri baixou a mão.
+
+**Kordri:**
+
+— Você conseguiu não ser morto. Agora, descanse até que o seu estado de alma se cure. Vamos dar uma pausa no treino de combate.
+
+**Arthur:**
+
+— Como assim? Eu não estou aprendendo rápido o bastante?
+
+**Kordri:**
+
+— Não. Na verdade, a sua habilidade de compreensão e adaptação é bem assustadora.
+
+**Arthur:**
+
+— Então por quê?
+
+Kordri ficou em silêncio um tempo. Depois sentou no campo cinzento, de pernas cruzadas, e indicou o lugar na frente dele. Arthur sentou também.
+
+**Kordri:**
+
+— Por causa dessa sua teimosia. A gente teme que você quebre. Sem perceber. Se continuar nesse ritmo.
+
+**Arthur:**
+
+— Quebrar? Eu pensei que o reino dentro do orbe não me deixasse morrer de verdade. E o meu estado de alma está se regenerando rápido. Desde que você não me mate instantaneamente, eu devo ficar bem, não?
+
+**Kordri:**
+
+— Eu não estou falando de danificar o seu corpo, Arthur.
+
+Ele levantou a mão e encostou dois dedos na testa de Arthur.
+
+**Kordri:**
+
+— Estou falando de feridas aqui.
+
+Silêncio.
+
+**Kordri:**
+
+— Você está experimentando mortes constantes. Para você, a morte já não é mais o ponto final. É a precursora de um nível de dor que até os asuras acham assustador. Esse tipo de trauma vai atrapalhar a formação do tipo de lutador que eu estou tentando fazer de você.
+
+**Arthur:**
+
+— Kordri, sinceramente, eu estou bem. Não precisa...
+
+**Kordri:**
+
+— Quando a gente fala desse nível de dor, se você sentir demais, o seu corpo vai tentar se proteger sozinho. Instintivamente. Queira você ou não. Ele vai hesitar. Vai recuar meio segundo antes. Vai fechar os olhos. E, numa guerra, meio segundo é a diferença entre voltar para casa e não voltar.
+
+Arthur não respondeu.
+
+**Kordri:**
+
+— Mas, com a quantidade certa de dor, você vai se tornar a sua própria espada. E o seu escudo mais confiável.
+
+Ele tirou os dedos da testa de Arthur.
+
+**Kordri:**
+
+— Você tem experiências e instintos diferentes da maioria. E, por mais que tenha muitas coisas para aprender, tem muitas outras que vai ter que desaprender.
+
+Uma pausa.
+
+**Kordri:**
+
+— Eu vou te moldar num lutador nunca antes visto. Não só entre os inferiores. Entre os asuras também.
+
+Arthur olhou para ele.
+
+Pela ferida letal que ele tinha reaberto na alma dele dezenas de vezes. Pela vontade de treinar com mestres que sabiam o que estavam fazendo. Ou pela guerra que estava chegando. Arthur sentiu o peito apertar, e não soube dizer qual das três coisas era.
+
+Talvez fosse um pouco de cada.
+
+### Os dois mestres
+
+Naquela noite, na base, alguém bateu na porta do quarto de Arthur.
+
+Era Kordri.
+
+O asura estava de pé no corredor de metal, embaixo da luzinha verde, olhando ao redor com uma curiosidade discreta. Era a primeira vez que entrava na base.
+
+**Kordri:**
+
+— Posso?
+
+**Arthur:**
+
+— Claro. Mas não tem onde sentar.
+
+Kordri olhou para a cama estreita, para a mesa dobrável, para o armário de metal. Sentou no chão.
+
+**Kordri:**
+
+— Eu queria conhecer o homem de verde. E o outro. O espartano.
+
+**Arthur:**
+
+— Agora?
+
+**Kordri:**
+
+— Agora. Os dois estão na arena. Eu ouvi o barulho do vale.
+
+Arthur se levantou. Sylvie, dormindo na cama, abriu um olho.
+
+**Sylvie (mentalmente):**
+
+*Se for briga, me acorda.*
+
+Era briga.
+
+Na arena de terra batida da base, debaixo dos holofotes, Kratos e o Slayer estavam treinando. Não com armas. Com as mãos. Do jeito que faziam quase toda noite, quando a base dormia, e que Arthur tinha visto uma vez, por acaso, anos antes, na floresta de Elshire.
+
+Era como assistir a duas tempestades batendo uma na outra.
+
+Kordri parou na beira da arena. E não disse nada por muito tempo.
+
+Kratos acertou o Slayer no queixo. O capacete girou. O Slayer devolveu no estômago. Kratos dobrou, segurou o braço do Slayer na dobra e jogou ele por cima do ombro. O Slayer caiu de pé. Os dois voltaram ao centro. Ninguém falou nada.
+
+**Kordri:**
+
+— Eles fazem isso todo dia?
+
+**Arthur:**
+
+— Toda noite.
+
+**Kordri:**
+
+— Por quê? Nenhum dos dois precisa.
+
+**Arthur:**
+
+— É o que eu perguntei uma vez. O Kratos disse que, no dia em que parar de treinar, vai ser o dia em que alguém vai conseguir matar ele.
+
+Kordri assentiu devagar. E então fez uma coisa que Arthur não esperava.
+
+Tirou a túnica. Dobrou. Deixou na grade da arena. E entrou.
+
+Kratos e o Slayer pararam.
+
+**Kordri:**
+
+— Posso?
+
+O Slayer olhou para Kratos. Kratos olhou para o Slayer.
+
+**Kratos:**
+
+— Um de cada vez ou os dois?
+
+**Kordri:**
+
+— Os dois. Eu ensino o garoto o dia inteiro. Quero lembrar como é ser ensinado.
+
+Arthur sentou na arquibancada. Sylvie, que tinha vindo atrás dele sem ser chamada, subiu no colo dele.
+
+**Sylvie (mentalmente):**
+
+*Papai. Eu falei que era pra me acordar.*
+
+**Arthur (mentalmente):**
+
+*Você acordou sozinha.*
+
+**Sylvie (mentalmente):**
+
+*Mesma coisa.*
+
+A luta durou até o sol de Epheotus nascer.
+
+Arthur nunca ia conseguir descrever direito o que viu. Kordri não era tão forte quanto Kratos. Não era tão rápido quanto o Slayer. Mas, cada vez que um dos dois atacava, Kordri não estava mais onde o golpe chegava. Não por velocidade. Por leitura. Ele via o peso do corpo do outro mudar, e se colocava no único lugar onde aquele peso não alcançava. E, quando atacava, era pouco, quase nada, um toque no cotovelo, um empurrão no quadril, e o golpe do outro saía torto, e a força do próprio golpe jogava o atacante no chão.
+
+Kratos caiu duas vezes.
+
+O Slayer caiu uma.
+
+Kordri caiu onze.
+
+Quando terminaram, os três estavam sentados na terra, respirando fundo. Kordri ria baixo, de um jeito que Arthur nunca tinha visto o asura rir.
+
+**Kordri:**
+
+— Eu vivi milênios. Fazia séculos que eu não caía no chão.
+
+**Kratos:**
+
+— Então você estava treinando errado.
+
+Kordri parou de rir. Olhou para o espartano. E começou a rir de novo, mais alto.
+
+**Kordri:**
+
+— Talvez.
+
+Ele olhou para Arthur, na arquibancada.
+
+**Kordri:**
+
+— Amanhã, garoto, a gente volta. Sem pausa. Eu mudei de ideia.
+
+**Arthur:**
+
+— Por quê?
+
+Kordri apontou com o queixo para o Slayer e Kratos, sentados na terra do lado dele.
+
+**Kordri:**
+
+— Porque você cresceu do lado desses dois. A sua alma não quebra fácil.
+
+<!-- fim do capítulo 45 -->
+## Capítulo 46 — Quatro contra um
+
+### Mais de um ano
+
+Mais de um mês tinha se passado do lado de fora.
+
+Do lado de dentro do orbe, mais de um ano.
+
+Arthur parou de contar as mortes, como o Slayer tinha mandado. Parou de contar os segundos também. Passou a contar outra coisa: quantos golpes de Kordri conseguia ver antes de chegar. No começo, nenhum. Depois, um. Depois, a sequência inteira, devagar, como quem lê uma frase em voz alta.
+
+Debaixo da força do rei, ele já conseguia ficar de pé. Já conseguia andar. Já conseguia lutar.
+
+**Kordri:**
+
+— Os seus movimentos estão ficando melhores. Mesmo com a minha aura sobre você.
+
+**Arthur (ofegante):**
+
+— Quanto tempo... eu aguentei... com a força do rei dessa vez?
+
+**Kordri:**
+
+— Não se preocupe com os segundos.
+
+**Arthur:**
+
+— Não foi o bastante, né?
+
+**Kordri:**
+
+— Vamos de novo. Mas dessa vez sem armas.
+
+Arthur olhou para a Balada da Alvorada na mão dele. A lâmina azul brilhava fraco no campo cinzento.
+
+**Kordri:**
+
+— Eu sei que você prefere a espada. E devo dizer que essa é uma ótima parceira de se ter. Mas, como mago, o combate corpo a corpo continua sendo a forma mais versátil e adaptável de lutar. Por causa da guerra que está chegando, eu preciso moldar os seus ossos, desenvolver os seus músculos e levar a sua mente até o limite. Para que você vire o guerreiro que vai proteger o seu continente e as pessoas que você ama.
+
+Arthur embainhou a espada.
+
+**Kordri:**
+
+— Você passou por um treinamento corpo a corpo incrível. Dá para ver as mãos do espartano em cada movimento seu. Mas o seu estilo se encaixa mais em duelar contra um oponente só. E, como os asuras não podem entrar nessa guerra, os descendentes deles, os mestiços, vão ser as maiores forças do outro lado. Espere ficar numa situação onde vai estar cercado de inimigos com sangue asura correndo nas veias.
+
+**Arthur:**
+
+— Eu já fiquei.
+
+**Kordri:**
+
+— Eu sei. Eu li os relatórios do Windsom. Você e os seus companheiros mataram vários.
+
+Ele fez uma pausa.
+
+**Kordri:**
+
+— Com quantos ao mesmo tempo?
+
+Arthur não respondeu. Kordri assentiu.
+
+**Kordri:**
+
+— É isso que a gente vai mudar.
+
+### Taci
+
+O parceiro de treino chegou no dia seguinte.
+
+Era um garoto. Ou parecia. Alto, magro, de pele morena como a de Kordri, com dois olhos normais e um terceiro, pequeno e fechado, no meio da testa. Tinha o cabelo raspado dos lados e uma trança fina atrás. E andava com o queixo levantado, como quem já sabia que era melhor do que todo mundo ao redor.
+
+**Taci:**
+
+— Perdão pelo atraso, mestre.
+
+**Kordri:**
+
+— Arthur, quero que conheça o Taci. Seu novo parceiro de treinamento.
+
+Taci olhou para Arthur. Do jeito que se olha para uma pedra no meio do caminho.
+
+**Taci:**
+
+— Parceiro de treinamento... Mestre, eu pensei que o senhor tinha me chamado aqui para que eu finalmente pudesse receber treinamento individual.
+
+**Kordri:**
+
+— Taci, você vai estar treinando enquanto duela contra o Arthur.
+
+**Taci:**
+
+— Mestre, o que eu posso ganhar treinando com esse ser inferior?
+
+**Kordri:**
+
+— O Arthur recebeu a rara honra de treinar com o orbe etéreo. E você ainda ousa reclamar?
+
+**Taci:**
+
+— Eu só acho uma perda de tempo o senhor estar treinando um mero humano, sendo que o clã Thyestes tem inúmeros pupilos esperando pela sua mentoria.
+
+Do outro lado do rio, sentado na pedra de sempre, Kratos fez um barulho baixo com a garganta. Não era uma palavra. Era o barulho que ele fazia antes de dizer alguma coisa que ia doer.
+
+O Slayer pôs a mão no braço dele. Kratos ficou quieto.
+
+**Kordri:**
+
+— Arthur. Por mais que os membros da raça pantheon se diferenciem no jeito que usam o que você chama de mana do tipo força, todos nós aprendemos a ler o oponente. O Taci tem treinado as artes especiais do clã Thyestes. Ao perceber como o oponente está distribuindo a força e o impulso, a gente consegue equilibrar os nossos ataques para tirar proveito da força dele. A gente usa pouco esforço para dissipar os ataques inimigos, e guarda a nossa força para quando for atacar.
+
+Ele olhou para os dois.
+
+**Kordri:**
+
+— Eu só te mostrei um vislumbre disso, Arthur. Quero que você treine essa arte lutando contra o Taci. Taci, você vai usar toda a sua força para enfrentar o Arthur. Não se preocupe com ferimentos fatais. Nem com a morte. Aqui, ela não existe.
+
+**Taci:**
+
+— Com prazer.
+
+**Kordri:**
+
+— Arthur, você ainda não pode usar mana. Só pode bloquear e desviar. As únicas manobras ofensivas que você pode fazer são arremessos.
+
+**Taci:**
+
+— Não faz sentido. O senhor não devia estar colocando restrições em mim, e não no humano?!
+
+**Kordri:**
+
+— Taci, eu já me cansei das suas reclamações. Está duvidando de mim?
+
+**Taci:**
+
+— É... é claro que não, mestre.
+
+Eles entraram no orbe.
+
+### O que o corpo aprende sozinho
+
+Taci era bom.
+
+Arthur percebeu nos primeiros segundos. O garoto não tinha a profundidade de Kordri, nem a calma. Mas era rápido, era forte, e tinha um talento que não se aprende. Cada golpe vinha certo. Cada chute vinha alto, no lugar onde dói.
+
+E ele adorava bater.
+
+Arthur morreu doze vezes no primeiro dia. Taci sorria a cada uma.
+
+No segundo dia, morreu oito.
+
+No quarto, três.
+
+No sétimo, nenhuma.
+
+Kordri, de pé na beira do campo cinzento, assistia sem piscar os quatro olhos.
+
+*O Taci tem poucas décadas*, ele pensava. *E desde o começo mostrou um talento absurdo. O bastante para chamar a atenção dos anciãos do clã.*
+
+*Mesmo assim, depois de poucos dias, e com todas as restrições, o humano está conseguindo acompanhar.*
+
+*Os passos. Os giros. Os movimentos. Tudo está ficando mais rápido. Mais preciso. Como se o corpo dele estivesse cortando sozinho os movimentos que não servem.*
+
+Arthur desviou de um chute alto abaixando o corpo meio palmo. Bloqueou o soco seguinte com o antebraço, sem força, só desviando o caminho. Taci perdeu o equilíbrio por um instante. Arthur segurou o pulso dele, girou e jogou o garoto por cima do quadril. Taci caiu de costas no chão cinzento.
+
+Ficou ali, olhando para cima, sem entender.
+
+*Quantas pessoas esse garoto enfrentou*, Kordri pensou, *para desenvolver esse nível absurdo de percepção?*
+
+*Nos meus anos de guerreiro, e nos meus anos de mentor, eu treinei pupilos que depois se tornaram líderes do clã Thyestes. Mas treinar esse garoto me faz sentir uma coisa que eu nunca senti.*
+
+*Excitação. Orgulho.*
+
+*Se ele tivesse nascido asura, seria um membro importante até entre os mais poderosos de nós.*
+
+*E, mesmo assim, ele nasceu humano.*
+
+Kordri olhou para fora do orbe por um instante. Para o mundo de verdade, onde, sentado numa pedra na beira de um rio, um homem de armadura verde observava o corpo de Arthur dormindo na fonte. Sem se mexer. Do mesmo jeito que tinha observado todos os dias.
+
+*Os deuses colocariam esse garoto no tabuleiro como uma peça, para ser usada até não servir mais*, Kordri pensou. *Mas ele não está sozinho no tabuleiro.*
+
+*Tem alguém sentado do lado dele.*
+
+### Quatro contra um
+
+Na terceira semana de Taci, Kordri trouxe mais três.
+
+Dois garotos e uma garota, todos do clã Thyestes, todos com aquele mesmo queixo levantado. A garota, Vela, era a mais rápida. Os dois garotos eram irmãos e lutavam juntos, um sempre cobrindo as costas do outro.
+
+**Kordri:**
+
+— Quatro contra um. Mesmas regras. Arthur, sem mana. Só bloqueio, desvio e arremesso.
+
+**Taci:**
+
+— Mestre, isso não é justo.
+
+**Kordri:**
+
+— Para quem?
+
+Taci não respondeu.
+
+Do lado de dentro do orbe, foram meses.
+
+Do lado de fora, foram dias. E, nesses dias, Arthur parou de ouvir a própria cabeça quando lutava. Os golpes vinham de quatro lados ao mesmo tempo e ele não pensava em nenhum. Só via. E o corpo ia.
+
+*Ele estendeu o movimento do soco. Desvia para baixo e ataca.*
+
+*O chute da Vela está alto demais. Ela perdeu o equilíbrio.*
+
+*O gancho de esquerda veio cedo demais. Recua uns centímetros.*
+
+*Ataque no rosto e depois chute na costela. Abaixa o corpo para fugir do chute na cabeça e bloqueia o que vem para a costela.*
+
+*Usa a força do chute para sair da posição ruim.*
+
+**Kordri:**
+
+— Tempo!
+
+Os quatro pararam. Arthur estava de pé, no meio deles, com o peito subindo e descendo. Tinha um corte no supercílio que o reino da alma já estava fechando.
+
+**Taci:**
+
+— Passou perto! Droga!
+
+**Vela:**
+
+— A gente ia pegar ele se o senhor tivesse dado mais um minuto, mestre!
+
+**Kordri:**
+
+— Foi quatro contra um, e vocês ainda reclamam depois de não conseguirem dar sequer um ataque sólido no Arthur?
+
+Ele se virou para Arthur.
+
+**Kordri:**
+
+— Como se sente, Arthur?
+
+Arthur passou a mão no supercílio. O corte já tinha sumido.
+
+**Arthur:**
+
+— Com fome.
+
+### Catorze anos
+
+Cerca de quatro meses tinham se passado do lado de fora.
+
+Do lado de dentro, quase quatro anos.
+
+O corpo de Arthur mal tinha envelhecido. Mas tinha ganhado anos de memória muscular, de reflexo, de instinto, debaixo das mãos de Kordri. O núcleo branco dele não tinha mudado de cor, porque não tinha para onde ir. Mas tinha mudado de outro jeito. Estava mais denso. Mais quieto. Quando ele puxava mana, ela vinha sem ruído, sem desperdício, como água saindo de uma torneira bem fechada.
+
+E, numa manhã qualquer, ele fez catorze anos.
+
+Passou o dia do mesmo jeito que passava qualquer outro. No orbe. Morrendo e não morrendo. Derrubando Taci. Sendo derrubado por Vela.
+
+Só percebeu à noite, quando voltou para a base com Windsom e encontrou o refeitório escuro.
+
+**Arthur:**
+
+— Cadê todo mundo?
+
+As luzes acenderam.
+
+O refeitório inteiro estava cheio. A ALFA. A 141. Os Autobots no fundo, sentados no chão. Thomas Andre segurando uma faixa onde alguém tinha escrito, com tinta vermelha e letra torta, FELIZ ANIVERSÁRIO PIRRALHO. Dante, Vergil, Jin Mori, Jin-Woo, Chief. Kratos encostado na parede. Kordri, sem saber muito bem onde ficar, perto da porta. Taci e Vela, que Kordri tinha trazido sem explicar por quê, de olhos arregalados, olhando para tudo.
+
+E, no meio do salão, numa mesa, um bolo do tamanho de uma roda de carroça, que a MIKE tinha feito com tanta cobertura de chocolate que escorria pelas bordas.
+
+**Deadpool:**
+
+— SURPRESA! Eu queria fazer uma stripper sair de dentro do bolo, mas o Slayer vetou! Então é só bolo mesmo!
+
+**Doom Slayer (do fundo):**
+
+— Wade.
+
+**Deadpool:**
+
+— Tô falando que vetou! Tô do seu lado!
+
+Arthur ficou parado na porta.
+
+Na outra vida, ele nunca tinha tido uma festa de aniversário. Nenhuma. Nem uma vela. Nem um bolo. Na instituição, os aniversários não existiam.
+
+**Sylvie (mentalmente):**
+
+*Papai. Você tá chorando?*
+
+**Arthur (mentalmente):**
+
+*Não.*
+
+**Sylvie (mentalmente):**
+
+*Tá sim.*
+
+**Arthur (mentalmente):**
+
+*Um pouco.*
+
+Kezess chegou no meio da festa. Com uma túnica simples. Sem brasão. Com um embrulho pequeno nas mãos, de seda branca, que entregou para Arthur sem dizer nada.
+
+Dentro, havia uma pena.
+
+Não qualquer pena. Era branca, longa, com reflexos lilases nas bordas, e tão leve que parecia não existir. Arthur conhecia aquela pena. Tinha usado uma igual a ela, anos antes, para esconder a marca de Sylvie. A pena de Sylvia.
+
+**Kezess:**
+
+— A sua guardava a Sylvie. Essa é para guardar você.
+
+Arthur não conseguiu responder. Kezess também não esperou resposta. Foi pegar um pedaço de bolo com Windsom e passou o resto da noite sentado numa mesa da ALFA, perdendo uma queda de braço para o garoto de óculos.
+
+Taci estava parado perto do bolo, com um prato na mão, sem comer. Olhando para Kezess. Olhando para os soldados. Olhando para Arthur, que agora estava sendo levantado no ar por Thomas Andre e jogado para cima enquanto metade do salão contava até catorze.
+
+**Taci:**
+
+— Mestre.
+
+**Kordri:**
+
+— Hm.
+
+**Taci:**
+
+— Quem são essas pessoas?
+
+Kordri pensou um pouco.
+
+**Kordri:**
+
+— Os únicos de quem eu já ouvi o Lorde Indrath dizer "eu errei".
+
+### A lista
+
+No dia seguinte, Kordri não estava no vale.
+
+Estava na base, numa sala sem janelas no prédio de Shockwave, junto com Windsom, Kezess, o Slayer e Arthur. No centro da sala, uma mesa holográfica mostrava um mapa de Dicathen e, do outro lado de um oceano, de Alacrya.
+
+**Shockwave:**
+
+— Informação recebida de Dicathen ontem. Fonte: carta da diretora Cynthia Goodsky, encaminhada pelo Aldir. Conteúdo: estrutura de comando das forças de Alacrya.
+
+Quatro figuras apareceram no holograma. Escuras, sem rosto, só silhuetas.
+
+**Shockwave:**
+
+— As Quatro Foices. Os comandantes mais altos do exército de Agrona, abaixo apenas dele. Cada Foice tem um subordinado direto, chamado Retentor. Segundo a diretora Goodsky, um Retentor sozinho é capaz de derrotar uma Lança. As Foices estão um nível acima.
+
+**Arthur:**
+
+— A diretora Goodsky não estava debaixo de um acordo que impedia ela de revelar qualquer coisa?
+
+**Windsom:**
+
+— Estava. Parece que não está mais. Ou parece que ela decidiu que não importa mais.
+
+**Shockwave:**
+
+— Análise adicional. Fragmentos de chifre coletados na Cripta da Viúva foram comparados com a descrição da diretora. Conclusão: o inimigo enfrentado lá estava no nível de Retentor. Não de Foice.
+
+Silêncio.
+
+Arthur lembrou da Cripta. Do sargento Varro. De Lucan e Decimus. Das três canecas cheias na ponta da mesa da OSCAR, que ninguém tocava.
+
+**Arthur:**
+
+— Então o que matou o Varro era o segundo nível.
+
+**Shockwave:**
+
+— Afirmativo.
+
+O Slayer não disse nada. Mas Arthur, de pé do lado dele, ouviu o couro da luva ranger quando ele fechou a mão.
+
+**Kordri:**
+
+— Isso é a escala dessa guerra. Os dois continentes vão mandar milhões de soldados. Mas a guerra de verdade vai ser decidida por poucos. Os magos de Alacrya foram ensinados e guiados por asuras por séculos. As artes de mana de lá estão gerações à frente das de Dicathen. E me frustra muito que as nossas mãos estejam amarradas pelo tratado.
+
+Ele olhou para Kezess. Kezess não desviou.
+
+**Kezess:**
+
+— As minhas estão amarradas. As de um soldado da Baluarte, não.
+
+Kordri ficou olhando para ele. Depois olhou para o Slayer. Depois para Arthur.
+
+**Kordri:**
+
+— Então presumo que agora você tem um objetivo.
+
+Arthur olhou para as quatro silhuetas no holograma. E para as quatro menores, embaixo delas.
+
+**Arthur:**
+
+— Oito alvos.
+
+**Doom Slayer:**
+
+— Oito.
+
+**Arthur:**
+
+— Para começar.
+
+**Doom Slayer:**
+
+— Para começar.
+
+<!-- fim do capítulo 46 -->
+## Capítulo 47 — O caminhar da miragem
+
+### A mochila
+
+A floresta ficava a dois dias de voo da base.
+
+Windsom levou Arthur até lá num Pelicano, porque Arthur ainda não sabia voar sozinho e Windsom tinha descoberto, com certo alívio, que andar de Pelicano era muito mais confortável do que carregar um humano nas costas. O piloto, um soldado da ECHO chamado Ruiz, passou a viagem inteira mostrando fotos dos filhos para o mensageiro dos Indrath. Windsom ouviu tudo, educadamente, e no fim perguntou o nome de cada criança.
+
+A floresta não tinha nome. Ficava no fundo de um vale cercado de montanhas tão altas que os picos sumiam nas nuvens. As árvores tinham troncos negros e copas tão fechadas que, lá embaixo, mesmo no meio do dia, a luz chegava verde e fraca. O ar tinha cheiro de terra molhada e de alguma coisa doce e podre.
+
+O Pelicano pousou numa clareira na beira da mata. Windsom desceu primeiro. Arthur desceu atrás, com uma mochila nas costas.
+
+**Windsom:**
+
+— Aqui vai ser onde você vai treinar agora.
+
+**Arthur:**
+
+— É claro que vai.
+
+**Windsom:**
+
+— Lembra do que eu te falei sobre esse treino?
+
+**Arthur:**
+
+— Não posso usar nada além do que tem na mochila. E não posso usar artes de mana externas.
+
+**Windsom:**
+
+— E entende o que precisa conseguir para completar a missão?
+
+**Arthur:**
+
+— A pele de um esquiloraptor. O núcleo de uma pantera prateada. E as garras de um urso titã.
+
+Ele ajustou a alça da mochila.
+
+**Arthur:**
+
+— E esses três itens, de alguma forma, vão provar que eu estou pronto para aprender mais sobre a Vontade que a Sylvia me deixou?
+
+Windsom não respondeu. Tirou do bolso da túnica um sino pequeno, de prata, preso num cordão. E amarrou no pulso de Arthur antes que ele pudesse reclamar.
+
+**Windsom:**
+
+— Ah, e tem mais uma condição. Quando você coletar todos os itens da lista, me avise quebrando esse sino.
+
+Arthur sacudiu o pulso. O sino tocou. Um som limpo, claro, que ecoou pela clareira e entrou na floresta.
+
+Lá dentro, alguma coisa que estava escondida saiu correndo.
+
+**Windsom:**
+
+— E eu recomendo pegar na ordem.
+
+**Arthur:**
+
+— Eu realmente tenho que questionar os seus métodos de treinamento.
+
+**Windsom:**
+
+— Tem. Mas não vai.
+
+### O que a Baluarte vê
+
+Windsom voltou para o Pelicano. Arthur entrou na floresta.
+
+E, a duzentos metros de altura, invisíveis contra as nuvens, três drones da Baluarte começaram a circular.
+
+Na base, a dois dias de distância, numa sala escura do prédio de Shockwave, as imagens dos três drones apareciam numa parede de telas. O Slayer estava sentado na frente delas. Kratos, de pé atrás. E Kezess, que tinha descido do castelo ao ouvir que o treino na floresta tinha começado, estava sentado numa cadeira de metal que claramente não tinha sido feita para alguém da altura dele.
+
+**Shockwave:**
+
+— Cobertura aérea ativa. Sinais vitais do Arthur estáveis. Fauna local: alto nível de mana. Predadores de classe A e acima detectados num raio de cinco quilômetros.
+
+**Kezess:**
+
+— O Windsom escolheu bem a floresta.
+
+**Kratos:**
+
+— Escolheu para matar.
+
+**Kezess:**
+
+— Escolheu para ensinar.
+
+**Kratos:**
+
+— Às vezes é a mesma coisa.
+
+O Slayer não disse nada. Mas, quando Shockwave perguntou se devia deixar um Pelicano de prontidão na clareira, o Slayer respondeu antes de Kezess.
+
+**Doom Slayer:**
+
+— Não.
+
+**Shockwave:**
+
+— Esclarecimento: sem extração de emergência?
+
+**Doom Slayer:**
+
+— Ele sabe chamar. Se chamar, eu vou. Até lá, ninguém entra.
+
+Kezess olhou para ele de lado.
+
+**Kezess:**
+
+— Você confia muito nele.
+
+**Doom Slayer:**
+
+— Confio.
+
+### Os esquiloraptores
+
+O primeiro problema era o sino.
+
+O segundo problema eram os esquiloraptores.
+
+Eram bichos pequenos, do tamanho de um gato, com o corpo de esquilo, as patas traseiras de lagarto e um rabo comprido, peludo, que terminava num leque de penas. Viviam nas árvores mais altas, em bandos de dez ou vinte, e corriam pelos galhos tão rápido que Arthur, no primeiro dia, achou que eram sombras.
+
+Ele passou três dias só observando.
+
+E aprendeu que o sino não era a única coisa que avisava os bichos que ele estava chegando.
+
+O sino atrapalhava, claro. Cada vez que ele mexia o braço, tocava. Mas, mesmo quando ele segurava o sino com a outra mão, ou ficava completamente imóvel, os esquiloraptores sabiam. Os rabos de penas se levantavam, todos ao mesmo tempo, e o bando inteiro sumia.
+
+Era a mana.
+
+Os bichos sentiam a mana dele.
+
+*Os esquiloraptores estão na base da cadeia alimentar*, ele pensou, deitado de barriga para baixo num galho, coberto de lama para esconder o cheiro. *Por isso desenvolveram sentidos aguçados para compensar a falta de força.*
+
+Esconder a presença não bastava. Ele já sabia esconder a presença. Virion tinha ensinado, anos antes, na floresta de Elshire. Mas os rabos de pena não sentiam a presença. Sentiam outra coisa.
+
+Ele tentou recolher toda a mana que circulava pelo corpo. Esvaziar tudo. Deixar o corpo desprotegido no meio de uma floresta cheia de predadores, o que era um risco. Mas um risco que precisava correr.
+
+Não bastou.
+
+Ele percebeu, então, que precisava limpar também a mente. As intenções. Que os bichos, de algum jeito, sentiam a vontade dele de pegá-los, antes mesmo de ele se mexer.
+
+Mas isso era mais fácil de falar do que de fazer.
+
+### Três coisas
+
+Mais alguns dias se passaram. E Arthur aprendeu três coisas.
+
+A primeira foi que soltar uma quantidade pequena de mana purificada não espantava os esquiloraptores, mas deixava os bichos tão alertas que era impossível pegar qualquer um.
+
+A segunda foi que internalizar a mana dentro do corpo não disparava o alarme deles. Mas que concentração e foco demais faziam as intenções escaparem, e eles fugiam do mesmo jeito.
+
+A terceira, e talvez a mais útil, foi que o fluxo de mana do ambiente, a mana atmosférica, a que estava em todo lugar, no ar, nas árvores, na terra, não alarmava os bichos. Nem fazia eles perceberem que ele existia.
+
+Ele ficou deitado no galho, com essa ideia girando na cabeça, por uma tarde inteira.
+
+Como ampliador, os canais de mana dele, os que espalhavam a mana purificada do núcleo para o resto do corpo, eram muito mais numerosos do que as veias de mana, as que puxavam a mana impura da atmosfera para dentro. Ele sempre tinha sido melhor em soltar do que em puxar.
+
+Mas, se conseguisse equilibrar as duas coisas, ao mesmo tempo, perfeitamente, a mana que saísse dele ficaria escondida dentro da mana que entrasse. Seria como gritar no meio de uma cachoeira. O som existiria. Mas ninguém ia ouvir.
+
+*Faz anos desde que a Sylvia me ensinou rotação de mana pela primeira vez*, ele pensou.
+
+*Meditar e absorver mana enquanto se move. Talvez até enquanto luta, se você for bom o bastante.*
+
+Ele conseguia fazer rotação de mana quase sem pensar, agora. Era o que ia ajudar.
+
+Com o equilíbrio perfeito, ele ia conseguir usar mana sem que nada nem ninguém conseguisse sentir.
+
+### Dias
+
+Na prática, não funcionou.
+
+Não no começo.
+
+Ter que realimentar o núcleo a cada poucos minutos estava atrasando tudo. Ele mal conseguia se mexer enquanto mantinha a técnica ativa. O equilíbrio era fino demais. Um passo, e a mana que saía ficava maior do que a que entrava, e os rabos de pena se levantavam. Um respiro mais fundo, e a mana que entrava ficava maior, e o corpo dele ficava lento, pesado, inútil.
+
+E tinha o sino.
+
+O sino estúpido, que tocava cada vez que ele mexia o braço.
+
+À noite, encolhido entre as raízes de uma árvore negra, com fome, com frio, coberto de lama seca, ele pensava em coisas que não devia pensar.
+
+*Será que a Sylvie está indo melhor do que eu com o vovô?*
+
+*Como está a minha família? A mamãe? O papai? A Ellie?*
+
+*Como está a Tessia?*
+
+*E o Elijah?*
+
+Ele balançou a cabeça. Encostou a testa nos joelhos.
+
+*Não. Eu tenho que me concentrar. Essa é a única forma de eu voltar para eles.*
+
+Na sala escura do prédio de Shockwave, a dois dias dali, o Slayer estava olhando para a imagem térmica de um garoto encolhido entre as raízes de uma árvore.
+
+Kezess tinha ido embora horas antes. Kratos também.
+
+O Slayer ficou.
+
+**Shockwave:**
+
+— Temperatura corporal do Arthur: trinta e cinco graus e quatro décimos. Abaixo do ideal.
+
+**Doom Slayer:**
+
+— Ele aguenta.
+
+**Shockwave:**
+
+— Probabilidade de hipotermia moderada em seis horas: vinte e oito por cento.
+
+**Doom Slayer:**
+
+— Ele aguenta.
+
+Shockwave ficou quieto um tempo. Depois, sem que ninguém pedisse, ajustou um dos drones e baixou ele trinta metros, até ficar logo acima da copa da árvore onde Arthur dormia.
+
+O motor do drone soltava calor. Não muito. Um pouco.
+
+O Slayer viu. Não disse nada.
+
+### A explosão
+
+No décimo dia, Arthur parou de tentar se esconder.
+
+Teve uma ideia diferente.
+
+Se não conseguia se mover devagar enquanto mantinha a técnica, então não ia se mover devagar. Ia ficar parado, perfeitamente escondido, com o equilíbrio perfeito, até o último instante. E, no último instante, ia soltar tudo de uma vez. Uma explosão de mana, só nas pernas, rápida o bastante para chegar na árvore antes que o som do sino chegasse nos esquiloraptores.
+
+Precisava usar mana instantaneamente, numa velocidade alta o bastante para atravessar a distância, enquanto equilibrava a saída de mana purificada com a entrada de mana atmosférica, para esconder a presença dos rabos de pena até chegar na árvore.
+
+Era impossível.
+
+Ele tentou mesmo assim.
+
+Na primeira tentativa, tropeçou numa raiz e caiu de cara na lama.
+
+Na quinta, chegou na árvore, mas o bando já tinha sumido.
+
+Na décima segunda, chegou na árvore ao mesmo tempo que o som do sino. Os bichos fugiram. Mas um deles, o mais lento, ficou meio segundo a mais no galho, de olhos arregalados, sem entender o que tinha acontecido.
+
+Na décima nona, Arthur estava de pé num galho, a vinte metros do chão, com um esquiloraptor se debatendo nas mãos dele, os rabos de pena batendo no rosto dele, guinchando.
+
+Ele ficou olhando para o bicho. Sem acreditar.
+
+E então riu tão alto que o resto da floresta inteira ficou quieta.
+
+### Quem estava olhando
+
+Windsom estava de pé no alto de um penhasco, a três quilômetros dali, com os olhos fechados, sentindo a floresta inteira.
+
+Não tinha sentido Arthur se mover.
+
+Nem uma vez.
+
+Tinha sentido o garoto parado, perfeitamente escondido, no pé de uma árvore. E, no instante seguinte, tinha sentido o garoto lá em cima, no galho, com o bicho nas mãos. Sem nada no meio.
+
+*Isso é o que o Kordri chama de caminhar da miragem*, ele pensou. *Controlar o fluxo de mana e de força enquanto manipula a própria presença. Seja para esconder ou para ampliar. Para atordoar os sentidos do oponente. Apagar a presença usando a mana atmosférica, quase impossível de rastrear, para disfarçar a emissão da própria mana. E ganhar velocidade instantânea o bastante para alcançar o oponente antes que ele perceba.*
+
+*Eu coloquei muita fé nele. Mas imaginei que ele já ia ter capturado um esquiloraptor muito antes. Os rabos deles sentem a mana, mas os bichos não são espertos. Tudo o que o garoto precisava fazer era apagar a presença e ficar parado com uma isca na mão.*
+
+*Bem. Pelo menos ele começou a entender a habilidade que eu queria que aprendesse.*
+
+Windsom abriu os olhos.
+
+*Ele acabou de completar a primeira parte do caminhar da miragem.*
+
+*Um garoto humano. Sozinho. Só de ter visto o Kordri lutar.*
+
+*A essência do que faz o clã Thyestes ser superior a todos os outros clãs no combate físico...*
+
+Ele ficou parado no penhasco, com o vento batendo na túnica.
+
+*Se ele já chegou tão longe... quanto será que consegue alcançar em dez anos? Não. Em cinco?*
+
+Atrás dele, uma voz que ele não esperava.
+
+**Kordri:**
+
+— Em um.
+
+Windsom se virou. Kordri estava de pé no penhasco, com as mãos atrás das costas, olhando para a floresta lá embaixo. Os quatro olhos abertos.
+
+**Windsom:**
+
+— Você não devia estar aqui.
+
+**Kordri:**
+
+— Você também não. Você disse que ia voltar para a base.
+
+Os dois ficaram em silêncio.
+
+**Kordri:**
+
+— O homem de verde também está olhando. Por drones.
+
+**Windsom:**
+
+— Eu sei.
+
+**Kordri:**
+
+— Então a gente é três.
+
+Windsom quase sorriu.
+
+**Windsom:**
+
+— Quatro. O Lorde Indrath pediu para ser acordado se o garoto pegasse o esquilo.
+
+Kordri levantou uma sobrancelha.
+
+**Kordri:**
+
+— E você vai acordar?
+
+**Windsom:**
+
+— Ele não está dormindo. Faz dez dias.
+
+<!-- fim do capítulo 47 -->
+## Capítulo 48 — O urso que falava
+
+### O Arranhado
+
+O esquiloraptor que Arthur tinha pegado não servia.
+
+Ele descobriu isso na manhã seguinte, quando encontrou um bilhete preso no tronco da árvore onde tinha dormido, com a letra caprichada de Windsom.
+
+*Eu disse que pegar um esquiloraptor era só o passo introdutório. A pele que eu quero é a do Arranhado.*
+
+Arthur leu o bilhete três vezes.
+
+**Arthur:**
+
+— Quem é o Arranhado?
+
+Levou dois dias para descobrir.
+
+O Arranhado era um esquiloraptor. Mas não era um esquiloraptor qualquer. Era maior que os outros, quase do tamanho de um cachorro pequeno, com o pelo cinza manchado de branco e uma orelha rasgada ao meio. E tinha cicatrizes. Dezenas delas. Riscos finos, compridos, cruzando o corpo inteiro, como se tivesse passado a vida sendo arranhado por coisas que tentavam comê-lo.
+
+Nenhuma tinha conseguido.
+
+Arthur levou três semanas, andando cada vez mais fundo na floresta, até conseguir chegar a menos de dez metros dele antes do sino tocar.
+
+E, mesmo assim, não chegou nem perto de pegá-lo.
+
+O Arranhado não fugia como os outros. Os outros fugiam quando sentiam a mana. O Arranhado fugia antes. Ele olhava para os pássaros.
+
+Arthur percebeu isso numa tarde, deitado de bruços na lama, observando. Os pássaros da floresta sabiam que, quando eram vistos por um esquiloraptor, o bicho ia saltar numa direção. Então os pássaros fugiam para o outro lado. E o Arranhado tinha aprendido a ler os pássaros. Quando eles voavam para um lado, ele sabia que tinha alguma coisa vindo do outro.
+
+Ele não precisava sentir Arthur.
+
+Ele só precisava ver os pássaros.
+
+**Arthur:**
+
+— Você é um gênio, seu desgraçado.
+
+O Arranhado, no galho, a quinze metros, olhou para ele. E coçou a orelha rasgada com a pata de trás.
+
+### O corpo
+
+Arthur passou uma noite inteira sentado, pensando.
+
+O caminhar da miragem, do jeito que ele fazia, escondia a mana. Mas não escondia o corpo. Ele ainda precisava mover os músculos para dar aquele passo absurdamente rápido. E o corpo, quando se movia, fazia barulho. Mexia o ar. Assustava os pássaros.
+
+Funcionava com esquilos comuns. Não funcionava com o Arranhado.
+
+*Mas e se eu pudesse me livrar disso?*
+
+Na outra vida, ele tinha aprendido como os músculos se contraem. Como os abdominais se mexem a cada passo, como cada movimento do corpo é uma sequência, uma cadeia, um músculo puxando o outro, numa ordem e num tempo exatos. Correr. Andar. Saltar. Tudo era uma sequência.
+
+Aquele conhecimento nunca tinha sido útil nessa vida.
+
+Até agora.
+
+*Se eu manipular a mana de forma deliberada e consciente nos músculos*, ele pensou, *numa sequência específica, com um tempo preciso, eu posso disparar artificialmente a cadeia inteira de músculos sem ter que mover o corpo do jeito normal. Se eu controlar o momento exato da emissão de mana, perfeitamente...*
+
+*Eu consigo fazer uma coisa que nem o Kordri consegue.*
+
+*Fazer o caminhar da miragem parado. E não ser limitado a isso.*
+
+Ele olhou para as próprias pernas. Para os músculos das coxas. Das panturrilhas.
+
+Era perigoso. Ele sabia que era perigoso. Mover os músculos sem o corpo se preparar, numa velocidade que o corpo não conhecia, podia rasgar tudo.
+
+Mas poderia, na teoria, pegar o Arranhado.
+
+### As panteras
+
+Na manhã seguinte, a floresta estava quieta.
+
+Quieta demais. Sem pássaros. Sem esquilos. Sem barulho de bicho nenhum.
+
+Arthur subiu numa árvore e olhou.
+
+A trezentos metros dali, numa clareira, duas panteras prateadas estavam brigando.
+
+Eram enormes. Maiores que cavalos. O pelo brilhava como metal polido, e cada vez que uma acertava a outra, faíscas de mana voavam para os lados. O rugido delas sacudia as folhas.
+
+E, no alto de uma árvore na beira da clareira, olhando a briga, estava o Arranhado.
+
+Arthur ficou parado. Pensando.
+
+As panteras estavam brigando por território. Os pássaros tinham fugido todos. A floresta estava tão cheia de mana das duas panteras que nenhuma outra mana ia aparecer no meio.
+
+E o Arranhado estava olhando para elas. Não para ele.
+
+*Essa pode ser a minha única chance.*
+
+Ele desceu da árvore sem fazer barulho. Fechou a técnica, equilibrou a mana, apagou a presença. Andou até a beira da clareira, abaixado, por trás das raízes.
+
+Parou a dez metros da árvore do Arranhado.
+
+Concentrou a mana nas pernas. Na sequência exata. Músculo por músculo, na ordem que tinha desenhado de cabeça a noite inteira.
+
+E soltou.
+
+O mundo pulou.
+
+Num instante, ele estava atrás das raízes. No instante seguinte, estava no galho, com o Arranhado preso na mão direita, as garras do bicho enfiadas no braço dele, guinchando como um alarme. Entre um e outro, não tinha passado nada. Nenhum passo. Nenhum barulho. Nenhum movimento.
+
+E as duas pernas dele gritaram.
+
+A dor subiu das panturrilhas até o quadril, como se alguém tivesse enfiado ferros quentes por dentro dos músculos. Arthur quase caiu do galho. Segurou com a mão esquerda. Ficou pendurado, ofegando, com o Arranhado se debatendo na outra mão.
+
+**Arthur:**
+
+— Te peguei.
+
+O Arranhado parou de se debater. Olhou para ele. E, por um segundo, Arthur teria jurado que o bicho estava impressionado.
+
+Lá embaixo, na clareira, a briga das panteras tinha acabado. Uma delas fugia para dentro da mata, mancando. A outra, a vencedora, estava de pé no meio da clareira, com o peito arfando e o pelo manchado de sangue.
+
+E estava olhando para cima. Para ele.
+
+### A pantera
+
+A pantera não era um esquilo.
+
+Arthur soube disso no primeiro segundo, quando ela saltou. Vinte metros, do chão até o galho, num pulo só. Ele soltou o Arranhado, que sumiu na copa, e se jogou para trás, caindo da árvore. A pantera passou por cima dele, arrancando metade do galho com as garras.
+
+Ele bateu no chão. As pernas gritaram de novo. Ele não conseguiu levantar.
+
+A pantera desceu da árvore devagar. Sem pressa. Ela sabia.
+
+Sem mana externa. Era a regra. Nada de fogo, nada de água, nada de vento, nada de terra. Só o corpo e a mana dentro dele.
+
+Arthur pegou a faca da mochila.
+
+E lembrou de Kordri. *Ao perceber como o oponente está distribuindo a força e o impulso, a gente equilibra os ataques para tirar proveito da força dele.*
+
+A pantera atacou. Arthur não fugiu. Ficou parado, deitado no chão, até o último instante. E, quando as garras desceram, ele girou o corpo meio palmo para o lado. As garras passaram pela terra. A pantera, com o peso do próprio golpe, se desequilibrou, um passo, meio passo.
+
+Era o bastante.
+
+Arthur enfiou a faca debaixo da pata dianteira dela, onde o pelo prateado era mais fino. Do jeito que Kordri tinha ensinado. Do jeito que o Slayer tinha ensinado, muito antes. *Onde mata.*
+
+A pantera caiu.
+
+Ele ficou deitado ao lado dela, sem conseguir se mexer, com o sangue dos dois misturado na terra, olhando para as copas das árvores negras lá em cima.
+
+Lá no alto, num galho, o Arranhado estava olhando para ele.
+
+**Arthur:**
+
+— Pode ir embora. Eu não preciso mais da sua pele.
+
+Ele não precisava. Tinha descoberto, no meio da queda, olhando para a pantera, que a lista nunca tinha sido sobre as coisas da lista. Windsom não queria uma pele, um núcleo e umas garras. Queria que ele aprendesse a pegar coisas que não deviam poder ser pegas.
+
+O Arranhado coçou a orelha rasgada. E ficou ali, olhando.
+
+### O filhote
+
+Arthur tirou o núcleo da pantera naquela tarde, com as mãos tremendo. Guardou na mochila. Passou dois dias deitado no mesmo lugar, deixando as pernas sararem o suficiente para andar.
+
+Depois foi atrás do urso.
+
+Os ursos titãs viviam no fundo do vale, perto de um lago escuro, numa área onde as árvores eram ainda mais altas e a luz quase não chegava. Arthur andou um dia inteiro até chegar lá, mancando.
+
+Encontrou o primeiro rastro na beira do lago. Pegadas enormes, mais largas que a mochila dele. E, mais adiante, uma carcaça. Um cervo de chifres de cristal, partido ao meio.
+
+E, comendo o cervo, um urso.
+
+Pequeno.
+
+Do tamanho de um cavalo, no máximo. Pelo marrom escuro, quase preto. Garras curtas. Um filhote.
+
+*Talvez seja só um filhote*, Arthur pensou. *Hmm. Essa refeição não vai a lugar nenhum.*
+
+O filhote parou de comer.
+
+Levantou a cabeça.
+
+E falou.
+
+**Urso:**
+
+— Tá fresquinho.
+
+Arthur congelou.
+
+**Arthur:**
+
+— Hã? Ele fala?
+
+O Windsom não tinha dito nada sobre urso que fala.
+
+O urso se virou devagar. Os olhos dele não eram de urso. Eram brancos. Totalmente brancos, sem pupila, e no fundo deles alguma coisa se mexia, como larvas debaixo de uma película.
+
+**Urso:**
+
+— Então eu vou começar com você.
+
+### O que mora dentro
+
+Arthur sacou a faca.
+
+O urso veio.
+
+Não era como a pantera. A pantera era rápida, forte, mas era um bicho. Atacava como bicho. O urso atacava como alguém que sabia lutar. Fintava. Esperava. Mudava de direção no meio do golpe.
+
+E era resistente. Arthur acertou a faca no ombro dele, no pescoço, na lateral do corpo. A lâmina entrava, mas não fazia diferença. O sangue que saía era escuro, quase preto, e grosso como óleo.
+
+**Urso:**
+
+— Quanto mais você tentar me evitar, mais doloroso vai ser. E menos vai sobrar para eu comer.
+
+**Arthur:**
+
+— Que bom que você se preocupa.
+
+A pata acertou.
+
+Não foi um soco. Quando o urso golpeava com a pata, o ataque virava um corte afiado, como se as garras curtas se estendessem no ar. Arthur sentiu as costelas quebrarem. Três. Talvez quatro. Voou contra uma árvore e caiu.
+
+*Esse não é o reino da alma.*
+
+O pensamento veio frio, claro, no meio da dor.
+
+*Se eu morrer aqui, acabou.*
+
+O urso andou até ele. Devagar. Babando aquele sangue preto.
+
+Arthur se apoiou na árvore. Levantou. As pernas ainda estavam ruins. As costelas, piores.
+
+*Eu não vou mais fugir.*
+
+Os socos do urso disfarçavam um ataque. Arthur tinha visto. Cada vez que o urso dava um soco reto, logo depois vinha um golpe de lado, com a outra pata, o golpe que cortava. Era um padrão. Como o de Kordri.
+
+Era só ver.
+
+O urso socou. Arthur não desviou do soco. Desviou do golpe de lado que ainda não tinha vindo, girando para o lado de dentro, para perto do peito do bicho, onde as patas não alcançavam.
+
+E, encostado no peito do urso, concentrou toda a mana que tinha nas pernas.
+
+Na sequência. Músculo por músculo.
+
+E soltou. Não para fugir. Para cima.
+
+A faca entrou por baixo do queixo do urso e saiu pelo alto da cabeça.
+
+As pernas de Arthur explodiram.
+
+Não de verdade. Mas foi o que pareceu. Ele ouviu o barulho, dentro dele, de alguma coisa rasgando. Muitas coisas. Os músculos das duas pernas, das coxas até os tornozelos, se partindo ao mesmo tempo, como cordas de um instrumento esticadas demais.
+
+Ele caiu junto com o urso.
+
+### O sino
+
+Ficou deitado no chão, com a cara na terra, o corpo do urso em cima das pernas dele, por um tempo que não soube medir.
+
+Sentia o sangue. Sentia as costelas. Não sentia as pernas.
+
+*Não lute contra a dor*, pensou. *Eu não sobrevivi a duas vidas inteiras para morrer nas garras de um animal selvagem.*
+
+Com a faca, devagar, ele cortou as garras da pata dianteira do urso. Três. Guardou na mochila, junto com o núcleo da pantera. Levou quase uma hora.
+
+Depois olhou para o pulso.
+
+Para o sino de prata, ainda amarrado no cordão. Sujo de lama e de sangue preto.
+
+Ele não tinha a pele do Arranhado. Tinha decidido não pegar. Mas tinha entendido a lição. E tinha o núcleo e as garras.
+
+E, se não quebrasse o sino agora, não ia mais ter força para quebrar.
+
+Arthur fechou a mão em volta do sino. E apertou.
+
+O sino se partiu com um som pequeno, limpo, quase bonito.
+
+### Quem chega
+
+Windsom chegou primeiro, voando, em menos de um minuto. Kordri chegou logo atrás, andando pelo ar como andava pela água.
+
+Os dois pousaram ao lado do corpo do urso e pararam.
+
+**Kordri:**
+
+— Pelo menos três costelas quebradas. Várias lacerações no peito.
+
+Ele se abaixou. Passou a mão, sem encostar, sobre as pernas de Arthur.
+
+**Kordri:**
+
+— As pernas... hemorragia interna. Os músculos estão rasgados por dentro. Todo esse dano causado por um filhote?
+
+**Windsom:**
+
+— Um urso titã adulto, com três metros de altura, não conseguiria causar tanta devastação.
+
+Ele olhou para o urso. Para os olhos brancos, onde a coisa debaixo da película tinha parado de se mexer.
+
+**Windsom:**
+
+— Isso não era um filhote comum. Era um espécime raro. Um parasita inteligente e imundo, que só existe em Epheotus. Ele possui o corpo do hospedeiro e fortalece o núcleo dele a um nível absurdo. Seria fatal até para um asura.
+
+**Kordri:**
+
+— O Agrona fez experimentos pessoalmente com esses parasitas. Foi daí que ele criou o soro de fortalecimento que foi dado aos dicathianos.
+
+Silêncio.
+
+**Windsom:**
+
+— O garoto ter encontrado um desses foi azar. Ou ironia.
+
+**Kordri:**
+
+— E ele derrotou.
+
+Arthur abriu os olhos. Olhou para os dois.
+
+**Arthur:**
+
+— As garras... estão na mochila.
+
+Windsom se ajoelhou ao lado dele.
+
+**Windsom:**
+
+— Os seus esforços foram recompensados, Arthur. Muito. Só queria que a gente tivesse se encontrado em outras circunstâncias hoje.
+
+E então, lá em cima, as nuvens se abriram.
+
+Uma coisa caiu do céu. Uma cápsula de metal, envolta em fogo, rasgando o ar com um barulho que fez a floresta inteira gritar. Bateu no chão a cinquenta metros dali, abrindo uma cratera, arrancando árvores pela raiz.
+
+A porta da cápsula voou longe.
+
+O Slayer saiu de dentro.
+
+Não correu. Andou. Rápido. Atravessou a cratera, passou por cima das árvores caídas, chegou no lugar onde Arthur estava deitado, com Windsom e Kordri ajoelhados ao lado dele. Olhou para as pernas. Para as costelas. Para o urso.
+
+Para os olhos brancos do urso.
+
+**Kordri:**
+
+— Ele quebrou o sino. O teste acabou. Ninguém te chamou.
+
+**Doom Slayer:**
+
+— Ele quebrou o sino.
+
+Ele se abaixou e pegou Arthur no colo, com cuidado, do jeito que se pega alguma coisa que não pode cair.
+
+**Doom Slayer:**
+
+— Pra mim, isso é chamar.
+
+<!-- fim do capítulo 48 -->
+## Capítulo 49 — O copo e a água
+
+### Dois dias
+
+Arthur acordou com o barulho de uma máquina apitando.
+
+Era um bipe baixo, constante, que vinha de algum lugar do lado da cabeça dele. O teto era de metal. Tinha uma luzinha verde piscando. E o cheiro era de desinfetante, de ozônio e, por baixo de tudo, de flor de Epheotus, que entrava pela janela aberta.
+
+A enfermaria da base.
+
+Ele tentou sentar.
+
+**Ratchet:**
+
+— Se você sentar, eu te amarro na cama.
+
+O médico dos Autobots estava sentado numa cadeira grande demais para a sala, do lado da cama, com uma tela holográfica na mão e um olhar de quem não dormia havia dias.
+
+**Arthur:**
+
+— Quanto tempo?
+
+**Ratchet:**
+
+— Dois dias.
+
+**Arthur:**
+
+— Dois dias?!
+
+**Ratchet:**
+
+— Nem tente se levantar hoje. Eu passei catorze horas costurando as suas pernas em alguma coisa que pudesse funcionar. Fibra por fibra. Os seus músculos não estavam rasgados, garoto. Estavam desfiados. Como uma corda velha. Eu já reconstruí Autobot que tinha caído de órbita em melhor estado.
+
+Arthur olhou para as pernas debaixo do lençol. Estavam enfaixadas do tornozelo até o quadril. Ele tentou mexer o dedão do pé.
+
+Mexeu.
+
+**Ratchet:**
+
+— Funciona. Não graças a você.
+
+**Arthur:**
+
+— Obrigado.
+
+**Ratchet:**
+
+— Não agradeça a mim. Agradeça a ele.
+
+Ele apontou com a cabeça para o canto da sala.
+
+Kezess estava sentado no chão, encostado na parede, de olhos fechados. A túnica simples estava amassada. O cabelo, sem a mecha que Vergil tinha cortado, estava desarrumado. Parecia que não se mexia havia muito tempo.
+
+**Ratchet (baixo):**
+
+— Os seus músculos estavam morrendo mais rápido do que eu conseguia costurar. Ele ficou aqui as catorze horas inteiras. Segurando o tempo em volta das suas pernas. Desacelerando tudo. Cada fibra que eu ia costurar, ele parava a morte dela por tempo suficiente para eu chegar. Sem pausa. Sem comer.
+
+Arthur ficou olhando para o avô de Sylvie, encostado na parede da enfermaria de uma base militar.
+
+**Ratchet:**
+
+— Ele disse que podia ter curado de outro jeito. Mais rápido. Mas que as suas pernas iam sair com outra forma. Outro jeito de andar. E que, para alguém que luta, isso era pior do que ficar sem elas.
+
+Kezess abriu os olhos.
+
+**Kezess:**
+
+— Ele acordou.
+
+**Ratchet:**
+
+— Acordou. E já quer levantar.
+
+**Kezess:**
+
+— Claro que quer.
+
+Ele se levantou devagar, com uma careta, como quem passou tempo demais sentado num chão de metal. Andou até a cama. Olhou para Arthur por um tempo.
+
+**Kezess:**
+
+— Você me deve catorze horas, garoto.
+
+**Arthur:**
+
+— Eu sei.
+
+**Kezess:**
+
+— Não sabe. Mas vai saber.
+
+### O que ele viu
+
+Kezess não deixou Arthur levantar naquele dia.
+
+Mas voltou no seguinte. E no outro. E, no quarto dia, quando Ratchet finalmente deixou Arthur sair da cama e andar até a janela com uma muleta, Kezess estava lá, esperando, com Sylvie no ombro.
+
+**Sylvie (mentalmente):**
+
+*PAPAI!*
+
+Ela pulou do ombro do avô para o peito de Arthur. Ele quase caiu. A muleta foi parar no chão.
+
+**Sylvie (mentalmente):**
+
+*Você quase morreu! O vovô disse! E o tio Slayer foi te buscar de cápsula! E o tio Ratchet disse um palavrão de Cybertron que ele disse que eu não posso repetir!*
+
+**Arthur (mentalmente):**
+
+*Eu tô bem, Sylvie.*
+
+**Sylvie (mentalmente):**
+
+*Você tá de muleta.*
+
+**Arthur (mentalmente):**
+
+*Eu tô bem de muleta.*
+
+Kezess pegou a muleta do chão e devolveu.
+
+**Kezess:**
+
+— Consegue andar até o jardim?
+
+**Arthur:**
+
+— Consigo.
+
+**Kezess:**
+
+— Então vamos andar. Tem uma coisa que eu quero te mostrar. E tem uma coisa que eu quero ver.
+
+### O jardim
+
+O jardim do castelo Indrath ficava do outro lado do portão sem nome. Arthur levou quase meia hora para chegar lá, de muleta, com Kezess andando do lado dele no mesmo ritmo, sem pressa, sem comentar.
+
+Lyriel, no portão, abriu passagem para os dois. E, quando Arthur passou, fez uma coisa que nunca tinha feito para nenhum humano. Inclinou a cabeça.
+
+O jardim era cheio de bichos.
+
+Arthur não tinha percebido da outra vez. Agora, devagar, via. Insetos com asas de vidro, que brilhavam em cores diferentes. Pássaros pequenos, de penas vermelhas, que pousavam nas flores e soltavam faíscas quando batiam as asas. Peixes num lago, que brilhavam azul por dentro, como se tivessem engolido água do mar com luz.
+
+**Kezess:**
+
+— É bonito, não é? Todas essas criaturas crescem com a mana pura que existe nessa parte de Epheotus. Mais do que em qualquer outro lugar.
+
+Ele sentou num banco de pedra. Arthur sentou do lado, com cuidado.
+
+**Kezess:**
+
+— Antes, Arthur. Uma pergunta. Quando você chamou a Vontade da Sylvia, contra o urso, no último momento... você sabe o que aconteceu com os seus olhos?
+
+**Arthur:**
+
+— Os meus olhos?
+
+**Kezess:**
+
+— O homem de verde viu. Pelos drones. Ele me mostrou a gravação.
+
+Kezess estendeu a mão. Uma tela pequena se acendeu no ar, projetada de um aparelho que ele tinha no pulso, um bracelete de metal da Baluarte que Arthur nunca tinha visto ele usar. Kezess mexeu nos controles com a destreza de quem ainda não tinha a menor ideia do que estava fazendo.
+
+**Kezess:**
+
+— O Jarvis me ensinou. Mais ou menos.
+
+Na tela, Arthur se viu. Encostado no peito do urso, no último instante, antes de saltar com a faca. O cabelo dele estava claro, quase branco. Os olhos estavam roxos, brilhando. E no rosto, no pescoço, nos braços, havia runas. Linhas brilhantes, desenhadas na pele, que pulsavam junto com o coração.
+
+**Arthur:**
+
+— Isso é a segunda fase da Vontade. Eu já usei antes.
+
+**Kezess:**
+
+— Já. Mas nunca assim.
+
+Ele apagou a tela.
+
+**Kezess:**
+
+— Me diga, criança. Quando você usou dessa vez, quantas cores você viu?
+
+Arthur pensou. Lembrou do instante antes do salto. Do mundo, de repente, cheio de pontinhos de luz flutuando no ar. Vermelhos. Azuis. Amarelos. Verdes. As cores da mana. Os quatro elementos.
+
+E outra cor.
+
+**Arthur:**
+
+— Roxo. Eu vi uns brilhos roxos. Eu nunca tinha visto antes.
+
+Kezess fechou os olhos por um instante.
+
+**Kezess:**
+
+— Então é verdade. Você herdou mesmo o Realmheart.
+
+### O físico Realmheart
+
+**Kezess:**
+
+— As manifestações físicas que aparecem quando você usa o poder da Sylvia. A íris roxa brilhante. As runas no corpo. Isso tem um nome. O físico Realmheart. É uma habilidade que só existe na linhagem dos Indrath.
+
+**Arthur:**
+
+— Só na linhagem de vocês.
+
+**Kezess:**
+
+— Os nossos ancestrais deram esse nome. Dizem que, nesse estado, a sintonia de quem usa com o reino físico não tem comparação. A habilidade sozinha não dá muita força. Mas dá conhecimento. E visão. Coisas que quem não tem nem sonha em conseguir.
+
+**Arthur:**
+
+— Da última vez que eu usei a segunda fase, eu vi quatro cores. Por que agora eu consigo ver as partículas roxas?
+
+Kezess ficou em silêncio.
+
+**Arthur:**
+
+— Esse é um daqueles segredos que uma "criatura inferior" como eu não pode saber?
+
+Kezess olhou para ele. E, para surpresa de Arthur, riu baixo.
+
+**Kezess:**
+
+— Os asuras são seres orgulhosos. Mesmo entre nós, a gente é reservado e ganancioso com o que sabe. Especialmente o clã Indrath. Uma semana atrás, eu teria respondido que sim. Que era segredo.
+
+Ele olhou para o lago, para os peixes que brilhavam.
+
+**Kezess:**
+
+— Mas eu passei catorze horas segurando o tempo em volta das pernas de um garoto que quebrou as próprias pernas para pegar as garras de um urso. E, nessas catorze horas, um robô vermelho me xingou em três línguas e um homem de armadura verde ficou de pé na porta o tempo inteiro, sem sentar, olhando para mim como quem olha para alguém que ainda está sendo julgado.
+
+Uma pausa.
+
+**Kezess:**
+
+— Eu vou te ensinar uma coisa ou duas.
+
+### O inseto de fogo
+
+Kezess estendeu a mão. Um inseto pousou nela. Pequeno, de corpo vermelho, com asas que soltavam faíscas.
+
+**Kezess:**
+
+— Ative o Realmheart. Olhe para ele.
+
+Arthur fechou os olhos. Chamou a Vontade. Sentiu o calor subir pelo peito, pelo pescoço, pelos olhos. Quando abriu, o mundo estava cheio de pontinhos de luz de novo.
+
+E o inseto, na mão de Kezess, estava cercado de pontinhos vermelhos. Só vermelhos. Puxando eles para dentro do corpo, devagar, como quem respira.
+
+**Kezess:**
+
+— Esse inseto está exposto a toda a mana do mundo. Mas absorveu naturalmente as partículas com as quais o corpo dele tem mais afinidade. Com os magos é igual. Para alguém com o Realmheart, um mago de afinidade com fogo apareceria absorvendo só as partículas vermelhas.
+
+**Arthur:**
+
+— Mas, depois de refinar, a mana fica branca quando é usada.
+
+**Kezess:**
+
+— Isso. Agora, digamos que a afinidade do mago seja com água. Durante o refinamento, a quantidade de água que o corpo dele absorve é muito maior do que a dos outros elementos. E, enquanto ele refina, a mana pura muda o corpo dele. Deixa ele mais aberto a esse elemento. Se esse mago tiver que fazer uma bola de fogo, vai precisar se concentrar na forma, na proporção, na densidade, na velocidade. Mas vai conseguir levantar uma torrente de água, separar em dez esferas e atirar todas em sequência com um movimento só do punho. Por quê?
+
+**Arthur:**
+
+— Por causa da influência que a água teve no corpo dele durante o refinamento.
+
+**Kezess:**
+
+— Correto.
+
+Ele soltou o inseto. O inseto voou, deixando um rastro de faíscas.
+
+**Kezess:**
+
+— Agora. O que você sabe sobre o éter?
+
+**Arthur:**
+
+— Pouca coisa. Que é capaz de manipular o tempo.
+
+**Kezess:**
+
+— O éter é fundamentalmente diferente da mana. Os dois criam o mundo em que a gente vive. Mas funcionam de jeitos muito diferentes. Alguns dizem que o éter forma os blocos de que o mundo é feito. E que a mana é o que enche esses blocos de vida.
+
+Ele pegou uma folha caída do banco. Enrolou em forma de copo. Mergulhou no lago e tirou cheia de água.
+
+**Kezess:**
+
+— Mais simples. O éter é o copo. A mana é a água dentro dele.
+
+Ele mexeu a água com o dedo. A água girou.
+
+**Kezess:**
+
+— É fácil mexer a água. Qualquer um com um núcleo faz. Mas é muito mais difícil mudar a forma do copo sem quebrar ele. Até o meu clã, que é o que mais sabe sobre isso, não tem uma teoria que explique o que a gente é capaz de fazer. Mas a gente tem uma coisa que ninguém mais tem. A capacidade de ver o éter. Pelo Realmheart.
+
+**Arthur:**
+
+— Então as partículas roxas...
+
+**Kezess:**
+
+— Eram éter. Quando você usa o Realmheart, você enxerga o copo por dentro. Você enxerga além dos limites desse mundo.
+
+### Aevum, spatium, vivum
+
+**Kezess:**
+
+— O éter tem três caminhos. O controle sobre o tempo. Aevum. A autoridade sobre o espaço. Spatium. E a influência sobre todos os componentes vivos. Vivum.
+
+Ele levantou o próprio braço. Arregaçou a manga da túnica.
+
+E as runas apareceram. Linhas roxas, finas, desenhando formas na pele dele, do pulso até o cotovelo. Formas que lembravam ampulhetas. Espirais. Ondas que iam e voltavam.
+
+**Kezess:**
+
+— Não importa o quanto um aprendiz seja poderoso, habilidoso ou sortudo. Ele só pode dominar um caminho. As runas que aparecem no corpo quando a gente usa o Realmheart mostram qual. As minhas são de aevum. Por isso eu consigo parar o tempo. Por isso eu consegui segurar as suas pernas.
+
+Arthur olhou para as runas no próprio braço. Eram diferentes. Mais retas. Mais angulosas. Linhas que se cruzavam como as bordas de uma caixa, de um mapa, de uma rede.
+
+Kezess também estava olhando. Por muito tempo.
+
+**Kezess:**
+
+— Eu não tenho certeza de por que você consegue manipular o tempo um pouco. A Vontade da Sylvia te deu isso. Mas você nunca deveria ter seguido pelo caminho de aevum. Nunca ia dar certo. Não com essas runas.
+
+Ele encostou um dedo, sem tocar, sobre uma das linhas no braço de Arthur.
+
+**Kezess:**
+
+— Assim como a Sylvia, você estava destinado a controlar o próprio tecido que mantém o reino físico no lugar. Você é do spatium.
+
+Arthur ficou parado.
+
+**Arthur:**
+
+— Igual a ela.
+
+**Kezess:**
+
+— Igual a ela.
+
+A voz dele saiu baixa. Ele olhou para o lago. Para longe.
+
+**Kezess:**
+
+— A minha filha conseguia dobrar o espaço como você dobra uma folha. Abrir uma porta de um lado do mundo e sair do outro. Eu nunca entendi como ela fazia. Eu nunca perguntei. Eu achava que tinha tempo.
+
+Arthur não disse nada.
+
+Sylvie, no colo dele, encostou a cabeça na mão de Kezess. Só encostou. E ficou.
+
+### O peso
+
+**Arthur:**
+
+— O que eu preciso fazer?
+
+**Kezess:**
+
+— Não sei se você vai conseguir controlar o éter conscientemente. Por enquanto, tudo o que você sabe sobre essa habilidade é que tem as qualificações. Mas, por causa dos limites físicos da sua espécie, você não aguenta o peso dele. Um corpo humano não foi feito para segurar o copo.
+
+**Arthur:**
+
+— Então eu tenho um potencial que eu não posso usar.
+
+**Kezess:**
+
+— Uma semana atrás, eu teria dito que tinha pena de você. Que você tem um potencial enorme, impedido por uma coisa que não está no seu controle.
+
+Ele se virou para Arthur.
+
+**Kezess:**
+
+— Mas eu passei os últimos dias numa nave onde um homem sem mana derruba asuras. Onde uma nave atravessa dimensões. Onde um robô de outro planeta costura músculos humanos fibra por fibra. Eu parei de usar a palavra "impossível" perto dessas pessoas. Conhecimento é uma força que não se mede. Com ele, você pode achar um caminho além dos limites do seu nascimento. Um caminho que nem os asuras conseguem ver.
+
+Ele fez uma pausa.
+
+**Kezess:**
+
+— Arthur. Eu quebrei muitas regras te contando tudo isso. Esse conhecimento pode ser usado contra a raça dos dragões, se cair nas mãos erradas. Então acredite em mim quando eu digo que eu quero o que for melhor para você.
+
+**Arthur:**
+
+— Eu acredito.
+
+**Kezess:**
+
+— E, por isso, uma última coisa.
+
+Ele olhou para as pernas enfaixadas de Arthur.
+
+**Kezess:**
+
+— A técnica que você criou. A que te fez chegar na enfermaria daquele jeito. Nunca mais use.
+
+Arthur abriu a boca.
+
+**Kezess:**
+
+— Nunca mais.
+
+### O que serve
+
+Naquela noite, Arthur ficou sentado na janela da enfermaria, olhando para a base lá fora. Para os holofotes da arena, onde Kratos e o Slayer lutavam como toda noite.
+
+Pensava no que Kezess tinha dito.
+
+Pensava no passo. Na técnica que tinha criado sozinho, semanas de treino, de dor, de lama. A única técnica de verdade que tinha inventado. E que agora não podia mais usar.
+
+Pensava nos Retentores. Num inimigo que tinha matado o sargento Varro e os irmãos. Nas Foices, um nível acima.
+
+E pensava que saber das cores e dos caminhos do éter não ia ajudar ele a vencer Alacrya.
+
+**Doom Slayer:**
+
+— Tá pensando alto.
+
+Arthur se virou. O Slayer estava de pé na porta da enfermaria, de armadura, suado da arena.
+
+**Arthur:**
+
+— Eu não falei nada.
+
+**Doom Slayer:**
+
+— Tá na sua cara.
+
+Ele entrou. Sentou na cadeira grande de Ratchet.
+
+**Arthur:**
+
+— O Lorde Indrath me ensinou a ver o éter. As cores. Os caminhos. E me proibiu de usar a única técnica que eu criei sozinho. E eu fico pensando que nada disso vai me ajudar contra uma Foice.
+
+O Slayer ficou quieto.
+
+**Doom Slayer:**
+
+— Nos treinos de tiro, na floresta, no começo. Você levava tiro por quê?
+
+Arthur pensou.
+
+**Arthur:**
+
+— Porque eu não via de onde vinha.
+
+**Doom Slayer:**
+
+— Agora você vai ver a mana antes do feitiço sair. Vai ver o que o inimigo vai fazer antes dele fazer.
+
+Ele se levantou.
+
+**Doom Slayer:**
+
+— Saber onde o inimigo vai estar é metade da guerra. A outra metade é chegar lá primeiro.
+
+Arthur ficou olhando para ele.
+
+**Arthur:**
+
+— E a técnica?
+
+**Doom Slayer:**
+
+— O Kezess disse pra nunca mais usar.
+
+**Arthur:**
+
+— Disse.
+
+**Doom Slayer:**
+
+— Do jeito que você usou.
+
+E saiu.
+
+Arthur ficou sentado na janela, olhando para a porta por onde o Slayer tinha saído. Muito tempo.
+
+Depois olhou para as próprias pernas.
+
+*Do jeito que eu usei.*
+
+<!-- fim do capítulo 49 -->
+## Capítulo 50 — Ler antes de ver
+
+### Seis semanas
+
+**Kezess:**
+
+— Considere todos os feitiços que você conhece. Use as combinações que quiser. Use todo o seu potencial para me atacar.
+
+Estavam no jardim do castelo, no gramado perto do lago. Arthur, sem muleta, já de pé havia dez dias. Kezess, de túnica simples, com as mãos atrás das costas, a cinco metros dele.
+
+Arthur ativou o Realmheart. O mundo se encheu de cores.
+
+**Kezess:**
+
+— Você está planejando romper o chão debaixo de mim. É uma ideia sábia. Mas eu preferia que não estragasse a grama.
+
+Arthur parou. A mana de terra que ele estava juntando debaixo dos pés de Kezess se desfez.
+
+**Arthur:**
+
+— Como você...
+
+**Kezess:**
+
+— Como eu te disse, essa é uma habilidade que eu já tenho. Eu só estou te mostrando a direção certa.
+
+Arthur mudou. Juntou água do lago, levantou três lanças de gelo no ar, atirou.
+
+Kezess deu um passo para o lado. As três passaram.
+
+E um feitiço acertou Arthur nas costas. Uma rajada de vento, pequena, forte, que jogou ele de cara na grama.
+
+**Kezess:**
+
+— Você não esperava aquele feitiço vindo de trás, criança.
+
+Arthur levantou, cuspindo grama.
+
+**Arthur:**
+
+— Você conjurou atrás de mim. Sem eu ver.
+
+**Kezess:**
+
+— Você viu. A mana estava lá. Você só não olhou.
+
+Foram seis semanas assim.
+
+Todo dia, depois do orbe com Kordri, Arthur atravessava o portão sem nome e ia até o jardim. E, todo dia, Kezess atacava. Fogo, água, vento, terra, combinações, feitiços de um lado, feitiços do outro, feitiços que saíam do chão, do céu, do lago. E Arthur tentava ler. Tentava ver a mana se juntar antes do feitiço aparecer.
+
+E apanhava.
+
+Muito.
+
+**Kezess:**
+
+— A interpretação correta da flutuação de mana começa quando você sente o feitiço afetar o reino físico. Só então você usa o Realmheart para determinar exatamente que forma ele vai ter.
+
+**Arthur:**
+
+— Já se passaram seis semanas. Eu já devia ter conseguido.
+
+**Kezess:**
+
+— Você está se apressando. Está tentando contra-atacar os feitiços antes deles se formarem. Não. Primeiro você lê. Depois você age.
+
+Arthur, sentado na grama, com o lábio cortado e o cabelo cheio de terra, olhou para ele.
+
+**Arthur:**
+
+— Quanto tempo você levou para dominar isso?
+
+**Kezess:**
+
+— Décadas. O que foi considerado rápido entre nós, dragões.
+
+**Arthur:**
+
+— Ótimo.
+
+**Kezess:**
+
+— E lembre que, mesmo quando o oponente fala o nome do feitiço em voz alta, o que ele está imaginando é o que vai definir o tamanho, a forma e a duração. Não leia a boca. Leia a mana.
+
+### O preço do éter
+
+Numa tarde, depois de um feitiço de terra que acertou ele no estômago e o jogou dentro do lago, Arthur saiu da água encharcado, se arrastou até a grama e ficou deitado de costas, olhando para o céu.
+
+**Arthur:**
+
+— Pergunta.
+
+**Kezess:**
+
+— Hm.
+
+**Arthur:**
+
+— Se você consegue segurar o tempo em volta de uma ferida, por que não fez o tempo das minhas pernas voltar? Para antes delas rasgarem?
+
+Kezess ficou em silêncio um tempo. Depois sentou na grama do lado dele.
+
+**Kezess:**
+
+— Porque usar o éter além de certos limites cobra um preço. Desacelerar o tempo em volta de uma coisa é como segurar a água no copo com a mão. Cansa. Mas não quebra nada. Fazer o tempo voltar é outra coisa. É tirar o tempo de algum lugar. De alguma coisa. De alguém.
+
+**Arthur:**
+
+— De quem?
+
+**Kezess:**
+
+— Daquilo que estiver mais perto. A grama. O lago. Os bichos do jardim. Você.
+
+Ele olhou para Arthur.
+
+**Kezess:**
+
+— Ou de mim.
+
+Arthur não perguntou mais nada.
+
+**Kezess:**
+
+— Então seria ótimo se você parasse de ser espancado.
+
+**Arthur:**
+
+— Bem, seria ótimo se você parasse de usar truques.
+
+**Kezess:**
+
+— Os seus inimigos vão usar.
+
+### A noite
+
+O que Kezess não sabia, durante aquelas seis semanas, era o que acontecia depois que Arthur voltava para a base.
+
+Toda noite, quando a base dormia, Arthur ia para a arena de terra batida. E, toda noite, o Slayer estava lá.
+
+Não para lutar.
+
+**Doom Slayer:**
+
+— De novo. Menor.
+
+Arthur estava de pé no meio da arena, com as pernas afastadas, o Realmheart ativo. Olhava para dentro do próprio corpo. Para os músculos da coxa direita. Só da coxa direita.
+
+**Arthur:**
+
+— Se eu soltar a sequência inteira, as pernas rasgam. Foi o que aconteceu com o urso.
+
+**Doom Slayer:**
+
+— Então não solta inteira.
+
+**Arthur:**
+
+— Se eu soltar só um pedaço, não serve para nada. É um passo normal.
+
+**Doom Slayer:**
+
+— Então solta um pedaço. Depois outro. Depois outro. Até o corpo aprender o resto.
+
+Arthur olhou para ele.
+
+**Doom Slayer:**
+
+— Quando eu comecei a usar o dash da armadura, passei um mês batendo em parede. Depois aprendi a soltar em pedaço. Hoje não penso.
+
+Arthur respirou fundo. Juntou a mana. Não a sequência inteira. Só o começo. Só o primeiro músculo da cadeia, o que puxava os outros.
+
+E soltou.
+
+Andou dois metros num piscar de olhos. Não dez. Dois. E as pernas não gritaram. Doeram. Mas não gritaram.
+
+**Doom Slayer:**
+
+— De novo.
+
+Arthur fez de novo. E de novo. E de novo.
+
+Na terceira semana, eram três metros. Na quinta, quatro.
+
+Na sexta, ele soltou dois pedaços da sequência, um atrás do outro, com um intervalo de meio segundo entre eles. E atravessou a arena inteira em dois piscares, sem barulho, sem levantar poeira, e parou do outro lado, de pé, ofegante, com as pernas inteiras.
+
+**Arthur:**
+
+— Eu consegui.
+
+**Kezess:**
+
+— Conseguiu.
+
+Arthur congelou.
+
+Kezess estava de pé na grade da arena. De braços cruzados. Não se sabia havia quanto tempo.
+
+Arthur olhou para o Slayer. O Slayer não olhou para ninguém.
+
+**Arthur:**
+
+— Lorde Indrath, eu posso explicar...
+
+**Kezess:**
+
+— Eu disse para você nunca mais usar aquela técnica.
+
+**Arthur:**
+
+— Disse.
+
+**Kezess:**
+
+— E você usou.
+
+**Doom Slayer:**
+
+— Não usou.
+
+Kezess virou a cabeça para ele.
+
+**Doom Slayer:**
+
+— Você disse pra ele nunca mais usar aquela técnica. A que rasgou as pernas. Essa não rasga.
+
+Kezess ficou olhando para o Slayer por muito tempo. Depois olhou para Arthur. Depois para as pernas de Arthur. Inteiras. Firmes.
+
+E soltou um suspiro que pareceu vir de séculos.
+
+**Kezess:**
+
+— Vocês dois discutem tratado igual a mim.
+
+**Doom Slayer:**
+
+— Aprendi com você.
+
+Kezess quase sorriu. Quase.
+
+**Kezess:**
+
+— Sem a sequência inteira. Nunca. Até eu ver você fazer cem vezes sem uma lesão.
+
+**Arthur:**
+
+— Cem vezes.
+
+**Kezess:**
+
+— E na frente do Ratchet.
+
+### A Sylvie
+
+Enquanto Arthur aprendia a ler mana, Sylvie aprendia a dobrar o espaço.
+
+Ou tentava.
+
+Kezess treinava ela no alto da torre, todas as manhãs, antes de Arthur chegar no jardim. E, todas as manhãs, Arthur ouvia na mente os resultados.
+
+**Sylvie (mentalmente):**
+
+*Papai! Eu abri um portal!*
+
+**Arthur (mentalmente):**
+
+*Sério? De que tamanho?*
+
+**Sylvie (mentalmente):**
+
+*Do tamanho de uma noz.*
+
+**Arthur (mentalmente):**
+
+*Isso é ótimo, Sylvie!*
+
+**Sylvie (mentalmente):**
+
+*Eu passei a pata por ele e saiu do outro lado da torre. O vovô disse que a vovó Sylvia abria portais do tamanho de uma porta quando era pequena.*
+
+**Arthur (mentalmente):**
+
+*A vovó Sylvia não tinha uma guerra para treinar.*
+
+**Sylvie (mentalmente):**
+
+*Ela tinha o vovô.*
+
+**Arthur (mentalmente):**
+
+*Você também tem.*
+
+Silêncio na mente dele por um tempo.
+
+**Sylvie (mentalmente):**
+
+*É. Eu tenho.*
+
+### A interrupção
+
+No último dia da sexta semana, aconteceu.
+
+Kezess conjurou dois feitiços ao mesmo tempo. Um espinho de terra que ia sair do chão, embaixo do pé direito de Arthur. E uma lâmina de vento que vinha de trás, pela esquerda, na altura do pescoço.
+
+Arthur viu os dois.
+
+Não viu os feitiços. Viu a mana. Viu as partículas amarelas se juntando debaixo da grama, apertando, se organizando numa ponta. Viu as partículas verdes atrás dele girando, se achatando, ficando finas como papel.
+
+E viu antes.
+
+Deu meio passo para a esquerda e abaixou. O espinho saiu do chão onde o pé dele tinha estado. A lâmina de vento passou por cima da cabeça dele e cortou uma folha do galho de uma árvore.
+
+Kezess parou.
+
+**Arthur:**
+
+— Debaixo do meu pé. E espinho de terra. E vento pela esquerda.
+
+Kezess ficou parado por um segundo. Depois bateu palmas. Duas vezes. Devagar.
+
+E, atrás deles, alguém bateu palmas também.
+
+Windsom estava de pé na beira do lago. Não estava sozinho. Kordri estava do lado dele. E, um pouco atrás, de braços cruzados, Kratos.
+
+**Windsom:**
+
+— Perdão pela intromissão, milorde.
+
+**Kezess:**
+
+— Windsom.
+
+Windsom se curvou. Arthur percebeu, com uma pontada de curiosidade, que o mensageiro se curvava mais fundo para Kezess agora do que antes. Não por medo. Por outra coisa.
+
+**Windsom:**
+
+— Os preparativos para o próximo instrutor do Arthur estão feitos. E ele está esperando. Com impaciência.
+
+**Kezess:**
+
+— Entendo. O Arthur se saiu muito bem com o Realmheart.
+
+Ele se virou para Arthur.
+
+**Kezess:**
+
+— Eu quero continuar de olho nesse garoto. Então não deve ter problema se eu aparecer de vez em quando, certo?
+
+**Windsom:**
+
+— É claro que não, milorde.
+
+**Kezess:**
+
+— Lembre do que eu te falei sobre o mundo ao nosso redor, Arthur. Continue treinando o Realmheart. Todos os dias.
+
+**Arthur:**
+
+— Da próxima vez que a gente se ver, eu vou ter dominado.
+
+**Kezess:**
+
+— Duvido. Mas eu gosto que você diga.
+
+Windsom esperou Arthur pegar a espada. Depois começou a andar.
+
+**Arthur:**
+
+— Quem é o próximo instrutor?
+
+**Windsom:**
+
+— Um asura do clã Kain. Da raça dos titãs.
+
+**Kratos:**
+
+— Ele é desagradável.
+
+Todos olharam para Kratos.
+
+**Kratos:**
+
+— Eu conheci ele ontem. Ele perguntou quanto eu pesava. E se podia me medir.
+
+**Arthur:**
+
+— E você deixou?
+
+**Kratos:**
+
+— Ele ainda está vivo. Então sim.
+
+<!-- fim do capítulo 50 -->
+## Capítulo 51 — Wren Kain
+
+### A cratera
+
+O próximo instrutor morava numa cratera.
+
+Não perto de uma cratera. Dentro. No topo de uma montanha pelada, a meio dia de voo da base, onde não crescia nada além de pedra e vento, havia um buraco redondo de quase um quilômetro de largura. E, no fundo do buraco, uma poltrona.
+
+Uma poltrona flutuante, de pedra, que girava devagar a três metros do chão.
+
+E, sentado nela, um homem dormindo.
+
+**Windsom:**
+
+— Arthur, quero te apresentar ao Wren.
+
+O homem abriu um olho.
+
+Era alto, magro, com o cabelo comprido, branco e todo despenteado, como se nunca tivesse visto um pente na vida. Usava uma roupa larga, cinza, cheia de bolsos, e tinha uma barba rala que não combinava com o resto do rosto. Os olhos eram fundos, com olheiras escuras. Parecia mais um velho bêbado de taverna do que um asura.
+
+Arthur sentiu a pressão dele mesmo assim. Era pesada como uma montanha.
+
+**Windsom:**
+
+— Ele vai ser o seu instrutor por um tempo. Então é bom se conhecerem.
+
+**Arthur:**
+
+— Prazer em conhecer. Meu nome é Arthur Leywin. Fico sob os seus cuidados.
+
+O homem abriu o outro olho. Olhou para Arthur. Depois para Windsom.
+
+**Wren:**
+
+— Windsom. Que consequências a sociedade humana aplica em quem se atrasa?
+
+**Windsom:**
+
+— Consequências?
+
+**Wren:**
+
+— Vocês chegaram vinte minutos depois do que tinham dito. Um dedo arrancado parece exagero. Prisão ou isolamento social parecem mais apropriados.
+
+**Arthur:**
+
+— Do que você tá falando?! Essas consequências são ridículas para alguém que se atrasou um pouco!
+
+**Windsom:**
+
+— Apesar de ser um costume mal visto, os humanos normalmente não punem uns aos outros por atrasos.
+
+**Wren:**
+
+— O quê? Nenhuma punição?
+
+Ele se sentou na poltrona, coçando a barba.
+
+**Wren:**
+
+— Sendo uma raça com expectativa de vida tão curta, eu imaginei que vocês dariam mais importância ao tempo do que a qualquer outra coisa. Vocês humanos são realmente uma raça atrasada.
+
+**Arthur:**
+
+— Pode acreditar, a gente é atrasado apesar da minha ignorância!
+
+Wren olhou para ele por um tempo.
+
+**Wren:**
+
+— O suposto salvador dos seres inferiores tem uma língua afiada.
+
+Ele desceu da poltrona. A poltrona continuou girando sozinha.
+
+**Wren:**
+
+— Vamos ao motivo pelo qual você está aqui. E pelo qual eu vim para uma maldita cratera no topo de uma montanha.
+
+**Arthur:**
+
+— Você mora aqui.
+
+**Wren:**
+
+— Eu durmo aqui. É diferente.
+
+### A pena
+
+Wren andou em volta de Arthur, devagar, como quem avalia um cavalo na feira. Parou na frente dele. E segurou o pulso direito de Arthur sem pedir licença.
+
+No pulso, amarrada num cordão de couro, estava a pena que Kezess tinha dado no aniversário. A pena de Sylvia.
+
+**Wren:**
+
+— Pena de dragão. Um material de criação realmente raro para estar sendo desperdiçado como pulseira, não acha?
+
+**Arthur:**
+
+— Foi um presente.
+
+**Wren:**
+
+— Eu sei. Eu conheço essa pena. As penas das asas dos dragões são um tipo especial de escama, que tem propriedades de mana e de éter ao mesmo tempo. Desde o dia em que nascem, os dragões não arrancam as penas das próprias asas. Se um dragão te deu uma pena dele, é um sinal enorme de confiança e afeto. Se um dragão te deu a pena da filha morta dele...
+
+Ele soltou o pulso de Arthur.
+
+**Wren:**
+
+— Aí eu nem sei o que é. Chega de falar de pena. Estica os braços.
+
+### As medidas
+
+**Wren:**
+
+— Vamos começar com os feitiços básicos de todos os elementos que você consegue conjurar. Use a mão direita. Comece conjurando um pilar de pedra com quatro metros de altura e vinte centímetros de raio.
+
+**Arthur:**
+
+— Perdão... o quê?
+
+**Wren:**
+
+— A gente não tem tempo para perguntas.
+
+Arthur conjurou o pilar.
+
+Wren tirou do bolso uma fita métrica. De pedra. Mediu o pilar. Anotou alguma coisa num caderno, também de pedra, com um lápis de pedra.
+
+**Wren:**
+
+— Agora uma bola de fogo. Com trinta centímetros de diâmetro. Atire naquela rocha.
+
+Arthur atirou.
+
+**Wren:**
+
+— Agora a mesma bola com a mão esquerda.
+
+Arthur atirou.
+
+**Wren:**
+
+— Agora a mesma bola com os olhos fechados.
+
+E foi assim a manhã inteira. Pilares, bolas de fogo, lanças de gelo, rajadas de vento. Cada uma medida, cada uma anotada. Às vezes Wren pedia o mesmo feitiço vinte vezes seguidas, e anotava as vinte. Às vezes mandava Arthur fazer um feitiço enquanto corria, enquanto pulava, enquanto pendurado de cabeça para baixo num galho que ele tinha feito crescer do nada na parede da cratera.
+
+**Wren:**
+
+— Os cálculos e as medidas básicas estão completos. Vamos para os usos efetivos das artes de mana em batalha. Rápido! Dispara um feitiço ali!
+
+**Arthur:**
+
+— Então você é uma dessas pessoas.
+
+**Wren:**
+
+— Que pessoas?
+
+**Arthur:**
+
+— Olha, eu podia cooperar mais se soubesse o que você está tentando entender com essas medidas. As suas observações estão parecendo meio subjetivas.
+
+**Wren:**
+
+— Claro que eu estou levando tudo em consideração. Quantos anos você disse que tinha mesmo?
+
+**Arthur:**
+
+— Catorze.
+
+**Wren:**
+
+— Hm. Pelo jeito não é um completo idiota. Agora, mais testes.
+
+### Os golens
+
+**Wren:**
+
+— Análise de manipulação de mana de longo alcance. Quantos golens você consegue conjurar ao mesmo tempo?
+
+**Arthur:**
+
+— Depende da complexidade do golem.
+
+Wren levantou a mão. E o chão da cratera inteira tremeu.
+
+Das paredes de pedra, do chão, das rochas espalhadas, saíram golens. Um. Dez. Cem. Mil. Figuras de pedra, do tamanho de um homem, com braços compridos e corpos largos, como gorilas esculpidos em granito. Encheram a cratera até onde a vista alcançava.
+
+**Wren:**
+
+— Desses. Alguns milhares. Agora usa tudo o que você tiver.
+
+Arthur olhou para a cratera cheia de pedra que se mexia.
+
+**Arthur:**
+
+— Você tá falando sério.
+
+**Wren:**
+
+— Eu nunca falo de outro jeito.
+
+Foi o que Arthur fez. Pelo resto da tarde. Até não ter mais mana. Até os braços tremerem. Até o chão da cratera virar um mar de pedra quebrada.
+
+No alto da borda da cratera, sentado com as pernas balançando no vazio, Deadpool comia pipoca.
+
+**Deadpool:**
+
+— Então tá se divertindo, hein?
+
+Arthur, coberto de pó, olhou para cima.
+
+**Arthur:**
+
+— De onde você saiu?
+
+**Deadpool:**
+
+— O Slayer mandou eu vir ver se o novo professor era tarado. Ele não falou com essas palavras. Mas eu entendi.
+
+**Wren:**
+
+— Quem é esse?
+
+**Deadpool:**
+
+— Seu fã número um, gostosão!
+
+Wren olhou para Deadpool por um longo tempo. Depois anotou alguma coisa no caderno de pedra.
+
+**Deadpool:**
+
+— O que você anotou?
+
+**Wren:**
+
+— Que o seu tecido se regenera numa velocidade que eu nunca vi. Eu quero te cortar ao meio depois para medir.
+
+**Deadpool:**
+
+— ...Sabe que eu vou deixar?
+
+### As roupas
+
+**Wren:**
+
+— Agora eu preciso aprender mais sobre as suas habilidades físicas. O Windsom me disse que você é bem habilidoso com espadas, e que esteve treinando com o Kordri. Tira a roupa.
+
+**Arthur:**
+
+— O quê?
+
+**Wren:**
+
+— Eu vou analisar cada um dos seus movimentos. É melhor que continue sem as roupas.
+
+Arthur ficou de roupa de baixo, com os braços cruzados, na frente de um asura de cabelo despenteado, no fundo de uma cratera cheia de golens quebrados.
+
+**Arthur:**
+
+— Até quando eu vou precisar ficar assim?
+
+**Wren:**
+
+— Não se preocupe. Não estou particularmente animado em ficar olhando a sua pele.
+
+**Deadpool (da borda):**
+
+— Eu estou!
+
+**Wren:**
+
+— Me mostra a principal arma que você usaria em combate.
+
+Arthur pegou a Balada da Alvorada. Ia sacar.
+
+Wren estendeu a mão.
+
+**Wren:**
+
+— Me dá.
+
+Arthur hesitou. Entregou.
+
+Wren segurou a bainha. Puxou o cabo. E a espada saiu. Fácil. Como se não fosse nada.
+
+Arthur ficou parado.
+
+Ninguém, em todos aqueles anos, tinha conseguido desembainhar a Balada da Alvorada além dele. Ninguém. Nem Kratos, que tinha tentado por curiosidade e ficado irritado. Nem Dante, que tinha tentado por diversão e desistido rindo.
+
+**Arthur:**
+
+— Você consegue desembainhar a espada com a qual eu me conectei porque é um asura?
+
+**Wren:**
+
+— E porque eu criei essa espada.
+
+### O fracasso
+
+**Arthur:**
+
+— Espera. Foi você que fez essa espada?
+
+**Wren:**
+
+— Estou falando em alguma língua estranha?
+
+**Arthur:**
+
+— Se foi você que forjou essa espada, o que ela estava fazendo em Dicathen?
+
+**Wren:**
+
+— A Balada da Alvorada era uma das minhas armas experimentais. Mais ou menos um fracasso. Eu joguei ela na Clareira das Bestas do seu continente durante uma das minhas visitas para coletar minerais. Imaginei que ninguém ia perceber que aquilo não era só um cajado preto. E muito menos que ia conseguir abrir.
+
+Ele girou a espada na mão. A lâmina azul brilhou contra o céu.
+
+**Wren:**
+
+— E pensar que, de algum jeito, ela foi parar nas suas mãos.
+
+**Arthur:**
+
+— Espera. Você considera a Balada da Alvorada um fracasso? Eu nunca vi uma espada melhor do que essa em toda a minha vida.
+
+**Wren:**
+
+— Por mais elogiosas que as suas palavras pretendam ser, comparar as minhas armas, não importa o quão ruins elas sejam, com as ferramentas primitivas que vocês, raças inferiores, usam, só me ofende.
+
+Ele embainhou a espada.
+
+**Wren:**
+
+— Eu fiz essa espada para ser uma arma que se encaixasse em qualquer tamanho. Eu devia estar bêbado quando achei que era uma boa ideia. Ela só acabou sendo uma ferramenta afiada. Nada mais. Nada menos.
+
+**Arthur:**
+
+— Lá na base, tem uma espada que corta dimensões. E um homem que atravessa um salão antes do olho ver. E uma nave que...
+
+**Wren:**
+
+— Eu sei. Eu já fui na base.
+
+Arthur parou.
+
+**Wren:**
+
+— Fui ontem. Conheci o espartano. Medi ele. Conheci um robô roxo de um olho só que mexe com coisas que eu nunca vi. Passei seis horas no laboratório dele. Ele me expulsou. Voltei. Ele me expulsou de novo.
+
+Ele coçou a barba.
+
+**Wren:**
+
+— É o primeiro lugar em três mil anos onde eu não sou o mais inteligente da sala. Eu odeio. E vou voltar amanhã.
+
+### Os aliados
+
+**Windsom:**
+
+— Então, Wren, agora que você conheceu o garoto, o que acha? Vai ensinar ele?
+
+**Wren:**
+
+— Por mais que eu só tenha aceitado treinar ele porque devia um favor ao Lorde Indrath, esse favor não inclui eu perder tempo fazendo uma espada para um ser inferior. Ele fica com a Balada por enquanto.
+
+Ele devolveu a espada para Arthur.
+
+**Wren:**
+
+— Garoto, a Balada pode ser só uma ferramenta afiada. Mas ela te escolheu. Eu não tenho orgulho dela. Mas não vou roubar de você. Agora. Tira a roupa de baixo também e volta a lutar.
+
+**Arthur:**
+
+— Não.
+
+**Wren:**
+
+— Tá. Fica com ela. Volta a lutar.
+
+O chão da cratera tremeu de novo. Os golens quebrados se juntaram, pedra por pedra. Mas, dessa vez, se dividiram em dois exércitos. Um de cada lado da cratera. E alguns deles, nos dois lados, tinham coroas de pedra na cabeça.
+
+**Wren:**
+
+— O seu objetivo é derrotar os golens generais. Os que têm coroa. Você vai ter aliados nessa batalha.
+
+O exército da direita, mais perto de Arthur, se virou para ele. E ficou esperando. Como soldados esperando ordem.
+
+**Wren:**
+
+— Sendo uma das peças principais da batalha, cabe a você decidir se vai para a ofensiva, avançando no meio dos inimigos, ou se fica perto do seu time, mantendo eles vivos.
+
+Arthur olhou para o exército de pedra atrás dele. Para o exército de pedra na frente.
+
+E avançou.
+
+### O que custou
+
+Foi brutal.
+
+Arthur derrubou os três generais inimigos. Sozinho. Atravessou o exército da esquerda como uma lâmina, usando tudo, fogo, gelo, vento, a espada, os dois pedaços do passo que o Slayer tinha deixado ele usar. Chegou nos generais, derrubou um, depois o outro, depois o terceiro.
+
+Quando se virou, ofegante, coberto de pó, viu o próprio exército.
+
+Ou o que restava dele.
+
+Dos quase mil golens aliados, sobravam dezenas. O resto estava espalhado pela cratera, em pedaços. Tinham sido cercados enquanto ele avançava. Ninguém tinha ficado para segurar o flanco.
+
+**Wren:**
+
+— Brutal. O número total de baixas do seu lado foi de novecentos e catorze. O outro time teve mil e duzentos. Não é uma vitória impressionante, considerando que os golens inimigos eram mais fracos.
+
+Ele anotou no caderno de pedra.
+
+**Wren:**
+
+— Você deixou muitos dos seus morrerem, garoto.
+
+**Arthur:**
+
+— Eles eram golens.
+
+**Wren:**
+
+— Eu não sinto empatia por eles, sejam do meu time ou não. Eu estou falando de você. Você vai fazer a mesma coisa com gente de verdade.
+
+Arthur abriu a boca para responder. E não disse nada.
+
+Na borda da cratera, Deadpool tinha parado de comer pipoca.
+
+E, do lado dele, sentado sem fazer barulho, sem que ninguém tivesse visto chegar, estava o Slayer.
+
+O Slayer olhou para os golens quebrados por um tempo. Depois olhou para Arthur.
+
+**Doom Slayer:**
+
+— Ele tá certo.
+
+Arthur fechou os olhos.
+
+**Doom Slayer:**
+
+— Quem vai na frente tem que saber quem ficou atrás. Sempre.
+
+Ele se levantou.
+
+**Doom Slayer:**
+
+— O Varro desceu na Cripta da Viúva na frente de todo mundo. E sabia exatamente quem estava atrás dele.
+
+E foi embora pela borda da cratera, do mesmo jeito que tinha chegado.
+
+Wren olhou para onde o Slayer tinha sumido. Depois olhou para Arthur. E, pela primeira vez, não anotou nada.
+
+**Wren:**
+
+— Agora vai dormir. Amanhã vai ser pior.
+
+**Arthur:**
+
+— Aqui? Na cratera?
+
+**Wren:**
+
+— Quem disse "nós"? O Windsom e eu temos coisas para resolver. Além disso, nem sempre vai ter uma cama confortável numa guerra. Estou fazendo isso pelo seu bem.
+
+**Arthur:**
+
+— Pelo meu bem é o caramba.
+
+**Wren:**
+
+— Você nunca vai poder descansar de verdade numa guerra, garoto. Precisa se acostumar a lutar bem num estado ruim.
+
+E foi embora, voando, com a poltrona de pedra flutuando atrás dele como um cachorro fiel.
+
+<!-- fim do capítulo 51 -->
+## Capítulo 52 — Cem em um
+
+### A Tessia na cratera
+
+O golem número dois mil e alguma coisa caiu de cara no chão e não levantou mais.
+
+Arthur ficou parado no meio da poeira, respirando devagar, contando os batimentos do próprio coração do jeito que o Kordri tinha ensinado. Já fazia semanas que ele tinha parado de contar os dias. A cratera do Wren tinha virado um mundo inteiro: o céu de Epheotus em cima, as paredes de pedra em volta, e lá embaixo só ele, a Sylvie e o que o Wren resolvesse levantar do chão naquela manhã.
+
+Foi aí que ele ouviu o grito.
+
+**Tessia:**
+
+— Art!
+
+Ele virou na hora.
+
+No alto da borda da cratera, a Tessia corria com o cabelo cinza-prateado solto, a roupa de Elshire rasgada no ombro, e atrás dela vinha uma coisa enorme. Escamas escuras, chifres torcidos, olhos vermelhos. Um basilisco. A garra da criatura fechou na cintura dela e puxou, e a Tessia gritou de novo, esticando a mão para ele.
+
+**Tessia:**
+
+— Art! Me ajuda!
+
+O corpo do Arthur se moveu antes da cabeça. Um passo, dois, a mana já descendo pelas pernas para o passo de explosão.
+
+E parou.
+
+**Sylvie (mentalmente):**
+
+*Papai?*
+
+**Arthur (mentalmente):**
+
+*Espera.*
+
+Ele fechou os olhos por meio segundo. Quando abriu, o mundo estava em outra cor. O Realmheart acendeu nas veias, o cabelo dele clareou até ficar quase branco, e as partículas de mana apareceram no ar como poeira num raio de sol.
+
+Em volta do basilisco não tinha mana de fogo, nem de vento, nem a mana escura e grossa que ele lembrava dos Vritra. Tinha amarelo. Partícula amarela em tudo. Na escama, no chifre, no cabelo da Tessia, até na lágrima que escorria no rosto dela.
+
+Terra. Era tudo terra.
+
+**Arthur:**
+
+— Bonito. Mas a Tessia nunca me chamou de "Art" gritando desse jeito. Ela grita meu nome inteiro quando tá com medo, porque acha que assim eu venho mais rápido.
+
+Ele levantou a mão e soltou uma lâmina de vento fina, sem força nenhuma, só o suficiente para cortar.
+
+A Tessia de mentira se desfez em areia. O basilisco desmoronou em seguida, uma montanha de cascalho escorrendo pela parede da cratera até parar nos pés dele.
+
+Da borda veio o som de palmas. Devagar. Sem nenhuma vontade.
+
+**Wren:**
+
+— Que chato. Eu tinha preparado o choro dela por três dias.
+
+**Arthur:**
+
+— Você usou a Tessia.
+
+**Wren:**
+
+— Eu usei o que ia funcionar. Numa guerra, o inimigo vai usar exatamente isso também. A diferença é que o meu basilisco não te mata quando você erra.
+
+Ele desceu flutuando na poltrona de pedra, com o Windsom de pé ao lado, braços cruzados atrás das costas como sempre.
+
+**Windsom:**
+
+— Você demorou um segundo e meio para perceber.
+
+**Arthur:**
+
+— É muito?
+
+**Windsom:**
+
+— Para um retentor, é o suficiente para te arrancar a cabeça e ainda arrumar o cabelo.
+
+**Sylvie (mentalmente):**
+
+*Eu não gostei dele.*
+
+**Arthur (mentalmente):**
+
+*Do Windsom?*
+
+**Sylvie (mentalmente):**
+
+*Dos dois. Hoje.*
+
+### A coleção de improbabilidades
+
+O Wren desceu da poltrona e sentou na beira de uma rocha, como se a cratera fosse a sala da casa dele. Pegou um caderno de dentro da manga e ficou olhando para o Arthur por um tempo longo demais, sem anotar nada.
+
+**Wren:**
+
+— Sabe o que você é, garoto?
+
+**Arthur:**
+
+— Uma cobaia?
+
+**Wren:**
+
+— Também. Mas não. Você é uma coleção de improbabilidades. Um humano com núcleo branco antes dos quinze anos. Um humano que carrega a vontade de uma dragoa dentro do corpo. Um humano que tem uma filha dragoa, que por acaso é neta do lorde Indrath. Um humano que chegou em Epheotus numa nave que abriu o céu como se fosse uma lata de conserva, junto com um homem de armadura que derrubou o Kezess com um soco.
+
+Ele fechou o caderno.
+
+**Wren:**
+
+— Cada uma dessas coisas, sozinha, já seria rara. Todas juntas, numa pessoa só? Eu passei três mil anos estudando as leis do mundo. E você é a prova de que essas leis são mais preguiçosas do que eu achava.
+
+**Arthur:**
+
+— Isso é um elogio?
+
+**Wren:**
+
+— É uma observação. Os elogios eu guardo para as minhas criações.
+
+Ele estendeu a mão aberta.
+
+**Wren:**
+
+— A pena.
+
+Arthur olhou para o pulso. A pena da Sylvia, a que o Kezess tinha dado no aniversário, estava amarrada ali desde aquele dia, presa numa tira de couro. Ele hesitou.
+
+**Arthur:**
+
+— Pra quê?
+
+**Wren:**
+
+— Você ainda usa uma espada de treino que um ferreiro de Xyrus fez para aprendiz. Você vai para uma guerra contra asuras e meio-asuras. Precisa de uma arma de verdade. E uma arma de verdade, para alguém como você, não se forja. Se cultiva.
+
+Arthur desamarrou a pena devagar e entregou.
+
+**Wren:**
+
+— E da pequena, uma escama.
+
+A Sylvie, em forma de raposa no ombro do Arthur, encolheu as orelhas.
+
+**Sylvie (mentalmente):**
+
+*Uma escama de onde?*
+
+**Wren:**
+
+— De qualquer lugar. Eu não sou exigente.
+
+Ela pulou do ombro do Arthur, e no ar o corpo dela cresceu, se esticou, as escamas pretas brilhando com reflexos de ametista, até a dragoa de oito metros pousar na cratera e fazer o chão tremer. Os golems quebrados rolaram com o impacto. Ela virou a cabeça, mordeu uma escama pequena perto do ombro e puxou. Deixou cair na palma do Wren.
+
+O Wren segurou a escama e a pena juntas e, pela primeira vez desde que o Arthur o conheceu, ficou sério de verdade.
+
+Ele fechou as mãos. A terra em volta respondeu. Um pedaço de rocha subiu do chão, se abriu como uma flor, engoliu a pena e a escama e fechou de novo. A mana amarela girou em volta da pedra, depois a mana branca da pena, depois o roxo escuro da Sylvie, e por um momento o ar ficou tão pesado que o Arthur sentiu o estômago revirar.
+
+Quando a luz apagou, na mão do Wren tinha uma pedra do tamanho de um punho, lisa, escura, cheia de veios prateados.
+
+**Wren:**
+
+— Acclorite.
+
+**Arthur:**
+
+— Isso é... uma pedra.
+
+**Wren:**
+
+— Isso é uma semente. Ela vai absorver a sua mana, a sua vontade, o seu jeito de lutar. E quando estiver pronta, vai virar a arma que você precisa. Não a que você quer. A que você precisa.
+
+**Arthur:**
+
+— Quanto tempo?
+
+**Wren:**
+
+— Um ano. Cinco. Talvez amanhã. Eu já te disse, garoto. Você é uma coleção de improbabilidades. Eu não faço ideia.
+
+Ele jogou a pedra. O Arthur pegou no ar. Era quente, como uma coisa viva.
+
+**Wren:**
+
+— Carrega com você. Sempre. Dorme com ela. Luta com ela no bolso.
+
+E então, com uma cara de quem tinha acabado de lembrar uma coisa sem importância, completou:
+
+**Wren:**
+
+— É mais ou menos como ter um filho com a Sylvie, sabe. Uma parte de cada um. Intimidade de parceiros, essas coisas.
+
+A Sylvie soltou um rugido curto que derrubou três golems ainda de pé.
+
+**Sylvie (mentalmente):**
+
+*Ele é meu PAI.*
+
+**Arthur:**
+
+— Wren. Ela é minha filha.
+
+**Wren:**
+
+— Eu sei. Eu só queria ver a cara de vocês dois.
+
+O Windsom fechou os olhos, como quem pede paciência para alguém lá em cima.
+
+### A carta
+
+A notícia chegou à noite.
+
+O Arthur estava sentado na borda da cratera, com a acclorite no colo e a Sylvie de raposa enrolada na perna dele, quando ouviu os passos. Não era o Wren. O Wren não andava, flutuava. Era o Windsom, e ele estava com um papel na mão.
+
+Atrás dele vinham mais três sombras.
+
+O Doom Slayer, com o capacete fechado e o Crucible preso nas costas. O Kratos, com o machado Leviatã no ombro. E o Kezess Indrath, sem coroa, sem manto, vestido do jeito que andava desde que entrou para a Baluarte: roupa de treino escura e o lobo bordado no peito.
+
+**Arthur:**
+
+— Quatro de vocês. À noite. Isso não é coisa boa.
+
+**Windsom:**
+
+— É do Aldir.
+
+Ele entregou o papel. O Arthur leu à luz da lua de Epheotus.
+
+A letra do Aldir era reta, curta, sem enfeite. Do jeito que ele falava.
+
+*A guerra começou. Os alacryanos não esperaram. Desembarcaram na costa oeste antes do previsto e já existem bestas de mana mutantes nas masmorras da Muralha, controladas por magos inimigos. Etistin está em alerta. As Lanças estão espalhadas. Os conselhos pedem tempo que nós não temos.*
+
+*Aviso o rei Grey porque ele mereceria saber. Ele não deve voltar ainda.*
+
+*— Aldir*
+
+O Arthur leu duas vezes. Depois dobrou o papel com cuidado e ficou em silêncio.
+
+**Sylvie (mentalmente):**
+
+*Papai. A vovó. O vovô. A Ellie.*
+
+**Arthur (mentalmente):**
+
+*Estão no refúgio da Rinia. Cinco Shadowkeepers e oito Grey Knights.*
+
+**Sylvie (mentalmente):**
+
+*E a Tessia?*
+
+Ele não respondeu.
+
+**Arthur:**
+
+— Eu vou voltar.
+
+**Windsom:**
+
+— Leia de novo a última linha.
+
+**Arthur:**
+
+— Eu li. Eu vou voltar.
+
+O Wren apareceu na poltrona de pedra, de repente, como se estivesse ali o tempo todo.
+
+**Wren:**
+
+— Vai voltar e vai fazer o quê, garoto? Lutar?
+
+**Arthur:**
+
+— É uma guerra. É pra isso que eu treinei.
+
+**Wren:**
+
+— Você treinou muito. Eu admito. Mas deixa eu te falar uma coisa com a sinceridade que só um titã de três mil anos consegue ter: no estágio em que você está, você mal é desafio para um retentor. Um retentor. Existem vários deles. E acima deles estão as Foices. E acima das Foices está o Agrona.
+
+**Arthur:**
+
+— Eu lutei com fragmentos de retentor na Cripta da Viúva.
+
+**Wren:**
+
+— Fragmentos. E quantos dos seus ficaram lá embaixo?
+
+O Arthur fechou a boca.
+
+Três canecas cheias na mesa da OSCAR. Varro. Lucan. Decimus.
+
+**Wren:**
+
+— Me dá um ano. Um ano aqui. E eu te devolvo para aquele continente como alguma coisa que nem os retentores vão querer encontrar sozinhos.
+
+**Arthur:**
+
+— Um ano. Lá fora a guerra não espera um ano.
+
+**Wren:**
+
+— Lá fora a guerra nunca espera. É por isso que quem vence é quem chega pronto, e não quem chega primeiro.
+
+O Arthur levantou. A Sylvie desceu da perna dele e ficou parada do lado, olhando de um para o outro.
+
+**Arthur:**
+
+— Minha família tá lá. A Tessia tá lá. O Virion, o Curtis, a Kathyln. Todo mundo que eu prometi proteger tá lá. E vocês querem que eu fique aqui um ano quebrando golem?
+
+**Kezess:**
+
+— Eu queria que você ficasse cinco.
+
+Todo mundo olhou para ele.
+
+**Kezess:**
+
+— Mas eu aprendi, nas últimas semanas, que o que eu quero não manda mais em muita coisa.
+
+Ele olhou para o Slayer.
+
+O Slayer não se moveu. O capacete continuava virado para o Arthur, e por um tempo longo ninguém falou nada. Só o vento de Epheotus passando por cima da cratera.
+
+**Kratos:**
+
+— Conta pra ele.
+
+**Arthur:**
+
+— Contar o quê?
+
+O Kratos não respondeu. Só apontou o queixo para o Slayer.
+
+**Serrat (mentalmente):**
+
+*Ele não vai aceitar o ano do Wren. Não desse jeito.*
+
+**Doom Slayer (mentalmente):**
+
+*Eu sei.*
+
+**Serrat (mentalmente):**
+
+*Então é agora.*
+
+### A sala do tempo
+
+O Doom Slayer andou até a borda da cratera e parou na frente do Arthur. A armadura verde estava marcada de arranhões novos, das noites em que ele lutava com o Kordri. O visor refletia a lua.
+
+**Doom Slayer:**
+
+— A gente não ia te falar agora.
+
+**Arthur:**
+
+— Falar o quê?
+
+**Doom Slayer:**
+
+— Na Infinity tem uma sala. Embaixo do hangar dos Autobots, depois da porta que o Kezess quis abrir e eu disse não. Não é a Máquina Divina. É outra coisa. Foi o Shockwave que construiu, com coisa que a gente trouxe de muitos lugares. Lá dentro o tempo corre diferente.
+
+O Kezess franziu a testa. Ele era o asura do aevum. Se tinha uma coisa no universo que ele entendia, era tempo.
+
+**Kezess:**
+
+— Diferente quanto?
+
+**Doom Slayer:**
+
+— Cem vezes.
+
+O silêncio que veio depois foi completo. Até o Wren parou de balançar o pé.
+
+**Doom Slayer:**
+
+— Mas se você quer tanto voltar: em um ano, com a gente te ajudando e os Shadowkeepers te treinando lá dentro, você vai treinar o equivalente a cem. Cem anos em um.
+
+**Arthur:**
+
+— Cem anos.
+
+**Doom Slayer:**
+
+— O Kordri vai junto, se quiser. O Wren também. O Kratos já disse que sim antes de eu terminar de perguntar.
+
+**Kratos:**
+
+— Eu não disse nada.
+
+**Doom Slayer:**
+
+— Você levantou o machado. É sim.
+
+O Kratos não negou.
+
+**Arthur:**
+
+— E por que não falaram antes?
+
+**Doom Slayer:**
+
+— Porque cem anos é muita coisa pra alguém de quatorze. Porque lá dentro ninguém vai te deixar descansar. Porque os Shadowkeepers não são o Kordri. Eles não param quando você cai. Eles param quando você levanta de um jeito que eles não conseguem mais derrubar.
+
+Ele fez uma pausa.
+
+**Doom Slayer:**
+
+— E porque eu queria ver se você ia pedir pra voltar antes de estar pronto. Você pediu. Então agora a pergunta é outra.
+
+**Arthur:**
+
+— Qual?
+
+**Doom Slayer:**
+
+— Você tá pronto?
+
+A Sylvie encostou a cabeça na perna do Arthur.
+
+**Sylvie (mentalmente):**
+
+*Cem anos é muito tempo, papai.*
+
+**Arthur (mentalmente):**
+
+*Lá fora é um ano.*
+
+**Sylvie (mentalmente):**
+
+*Eu sei. Eu tô falando de nós dois. Cem anos é muito tempo para ficar longe deles.*
+
+**Arthur (mentalmente):**
+
+*Lá fora é um ano, Sylv. Pra eles, vai ser um ano. E quando a gente voltar, ninguém mais fica pra trás.*
+
+Ela ficou quieta. Depois, devagar, balançou o rabo uma vez.
+
+**Sylvie (mentalmente):**
+
+*Então eu vou. Mas eu escolho a cama.*
+
+O Arthur olhou para o Slayer. O visor estava virado para ele, sem expressão nenhuma, como sempre. Mas o Arthur já tinha aprendido a ler aquele homem do mesmo jeito que tinha aprendido a ler mana. Pela forma como ele ficava parado. Pela forma como ele esperava.
+
+**Doom Slayer:**
+
+— Ah. E mais uma coisa.
+
+**Arthur:**
+
+— O quê?
+
+**Doom Slayer:**
+
+— É capaz de você até voltar a ser loiro.
+
+O Kratos soltou um som curto pelo nariz, que em qualquer outra pessoa seria uma risada. O Windsom virou o rosto. O Wren gargalhou alto, sem vergonha nenhuma.
+
+**Arthur:**
+
+— Engraçado.
+
+**Doom Slayer:**
+
+— Não é piada. O seu corpo vai crescer lá dentro. Mas a sua cabeça vai junto. Você vai sair de lá ainda mais capaz do que já é agora.
+
+O Arthur passou a mão no cabelo, ainda claro do Realmheart, quase branco.
+
+E sorriu. Pela primeira vez desde que leu a carta.
+
+**Arthur:**
+
+— Eu tô pronto.
+
+### Antes da porta
+
+Eles voltaram para a base da Baluarte na frente do portão do castelo Indrath já de madrugada. A bandeira do lobo balançava no mastro. As luzes das naves piscavam em fila, e a Lyriel, de guarda no portão do castelo, levantou a mão para o Arthur quando ele passou. Ele devolveu o aceno.
+
+Na rampa da Infinity, o Shockwave esperava com o olho único brilhando.
+
+**Shockwave:**
+
+— Os parâmetros estão calibrados. Proporção temporal de cem para um, estável. Suprimentos para doze meses externos, equivalentes a cem anos internos, com margem de segurança.
+
+**Arthur:**
+
+— Margem de segurança de quanto?
+
+**Shockwave:**
+
+— Lógico perguntar. Vinte por cento. Caso alguém resolva ficar mais.
+
+Lá dentro, os corredores estavam cheios. A notícia tinha corrido a nave inteira antes deles chegarem.
+
+O Dante estava encostado na parede, com a Rebellion apoiada no ombro e uma fatia de pizza na mão.
+
+**Dante:**
+
+— Cem anos trancado com os caras de capa preta? Garoto, eu respeito.
+
+**Vergil:**
+
+— Ele vai sair melhor com a espada do que você.
+
+**Dante:**
+
+— Isso não é difícil, irmão, eu nem tento.
+
+O Optimus Prime se abaixou até ficar na altura do Arthur.
+
+**Optimus Prime:**
+
+— Arthur. O tempo vai passar devagar para nós e depressa para você. Não esqueça quem você é lá dentro.
+
+**Arthur:**
+
+— Eu não vou esquecer.
+
+**Optimus Prime:**
+
+— Eu sei. Mas eu precisava dizer.
+
+O Kezess foi o último a falar, já na frente da porta. Uma porta simples, de metal escuro, sem nada escrito, do lado oposto da que ele tinha tentado abrir semanas antes.
+
+**Kezess:**
+
+— Eu passei milhares de anos achando que o tempo era meu. Que eu podia dobrar, segurar, esticar. E esses homens construíram uma sala que faz o que eu faço, cem vezes, sem uma única runa de aevum.
+
+**Arthur:**
+
+— Isso te incomoda?
+
+**Kezess:**
+
+— Me ensina. Incomodar é outra coisa.
+
+Ele colocou a mão no ombro do Arthur. Não com o peso de um lorde. Com o peso de alguém que tinha começado, devagar, a gostar do garoto.
+
+**Kezess:**
+
+— Quando você sair, eu ainda vou estar aqui. Do lado de fora. E vou querer uma revanche.
+
+**Arthur:**
+
+— Você vai perder de novo.
+
+**Kezess:**
+
+— Provavelmente.
+
+O Slayer abriu a porta.
+
+Lá dentro era branco. Branco até onde o olho alcançava, sem chão visível, sem teto, sem parede. E no meio do branco, esperando de pé, imóveis como estátuas, estavam os Shadowkeepers. Capas escuras, rostos cobertos, armas guardadas.
+
+Um deles deu um passo à frente e inclinou a cabeça para o Arthur. Só isso.
+
+**Sylvie (mentalmente):**
+
+*Eles não falam?*
+
+**Arthur (mentalmente):**
+
+*Acho que a gente vai descobrir.*
+
+O Arthur guardou a acclorite no bolso interno da roupa, perto do peito. Apertou o punho da espada de treino. Olhou uma última vez para trás, para o corredor cheio de gente que tinha atravessado dimensões por causa de uma guerra que nem era deles.
+
+Depois entrou.
+
+O Slayer entrou atrás. O Kratos. O Kordri, que tinha chegado correndo no último minuto com os quatro olhos brilhando de empolgação. O Wren, na poltrona de pedra, reclamando que ninguém tinha avisado que ia ser tão branco.
+
+A porta fechou.
+
+Do lado de fora, o Shockwave olhou o painel.
+
+**Shockwave:**
+
+— Início do ciclo. Dia um de trinta e seis mil e quinhentos.
+
+Lá dentro, o primeiro Shadowkeeper sacou a arma.
+
+E o treino começou.
+
+<!-- fim do capítulo 52 -->
