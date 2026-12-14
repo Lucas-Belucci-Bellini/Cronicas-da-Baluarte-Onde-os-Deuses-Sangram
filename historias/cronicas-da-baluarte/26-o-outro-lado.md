@@ -6714,7 +6714,15 @@ Foi até o quadro e bateu o dedo no papel do meio. "68. Uma casa de dois andares
 
 **Rias:**
 
-— Se eles não deixam a gente subir pela porta da frente, a gente sobe pelo céu. E se a gente chegar num avião qualquer, eles vão achar que é brincadeira. Se chegar num avião de guerra, com pintura de guerra, talvez eles atendam o rádio.
+— Se aquilo é uma nave, ela tem que receber alguma coisa. E se recebe alguma coisa, recebe pelo menos avião militar. Nenhuma nave daquele tamanho fica no céu sem conversar com quem é do céu.
+
+**Sirzechs:**
+
+— E como você conversa com uma coisa que ninguém vê?
+
+**Rias:**
+
+— Pelo rádio. A gente copia todas as frequências militares que existirem. Todas. De todos os países. E escuta. Uma hora alguma delas responde. Quando responder, a gente já tem que estar no ar, num avião de guerra, com pintura de guerra. Num avião qualquer, eles vão achar que é brincadeira. Num desses, talvez eles atendam.
 
 O silêncio na sala durou um bom tempo.
 
