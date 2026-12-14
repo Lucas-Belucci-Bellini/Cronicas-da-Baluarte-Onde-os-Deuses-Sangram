@@ -1227,7 +1227,7 @@ Sung Il-Hwan, confuso mas mantendo sua postura de combate, olhou para os própri
 
 ### **3\. A Lógica da Máquina de Matar**
 
-Um dos Governantes, o mais antigo entre eles, aproximou-se com uma expressão de cautela. — O Slayer... aquela máquina de matar demónios. Ele foi além das leis do tempo. Como é que um ser que vive para a destruição de hordas infernais criou uma organização como a **Baluarte**, cuja única função é defender na base da força bruta?
+Um dos Governantes, o mais antigo entre eles, aproximou-se com uma expressão de cautela. — O Slayer... aquela máquina de matar demônios. Ele foi além das leis do tempo. Como é que um ser que vive para a destruição de hordas infernais criou uma organização como a **Baluarte**, cuja única função é defender na base da força bruta?
 
 O Governante olhou para o horizonte da fenda, sentindo a presença da *Infinity Dreadnought* tentando ancorar-se naquela linha temporal. — É quase impossível... ou melhor, deveria ser impossível. Mas aqui está você, um humano imbuído com tecnologia de uma era que ainda não aconteceu, pronto para ser o nosso emissário e, ao mesmo tempo, um soldado de um exército que desafia a nossa autoridade.
 
@@ -1235,7 +1235,7 @@ Il-Hwan sentiu o poder Argent estabilizar-se. Ele não era apenas um receptácul
 
 ### **4\. O Primeiro Passo de Jin-Woo**
 
-De volta ao quarto, Jin-Woo levantou-se. Ele sabia que o Arquiteto já estava a monitorizá-lo, preparando o convite para a Dungeon Dupla. Ele sentiu a conexão mental com o Slayer, uma vibração quântica que dizia: *"Estamos em posição. A rede Argent está online."*
+De volta ao quarto, Jin-Woo levantou-se. Ele sabia que o Arquiteto já estava monitorando-o, preparando o convite para a Dungeon Dupla. Ele sentiu a conexão mental com o Slayer, uma vibração quântica que dizia: *"Estamos em posição. A rede Argent está online."*
 
 Jin-Woo sorriu, um sorriso que teria feito os Monarcas tremerem de medo. — Vocês queriam um jogo? — pensou ele, olhando para o vazio onde o Sistema logo apareceria. — Pois bem. Mas agora, sou eu quem escreve o código.
 
@@ -3008,7 +3008,7 @@ O Doom Slayer, no fundo da sala, só deitou a Super Escopeta no ombro, o visor v
 
 ### **A Espera no Frio e o Relatório das Sombras**
 
-A tempestade de neve continuava a uivar do lado de fora do domo de energia, mas o clima dentro da base da Baluarte era de uma calma letal e calculista. Nas trincheiras escavadas no gelo permafrost, os soldados ajustavam suas miras térmicas. Androides de combate faziam a manutenção de rotina em suas armas de plasma, enquanto os caçadores da Guilda Tigre Branco observavam tudo pelos monitores do galpão aquecido, ainda sem conseguir acreditar na escala daquele exército.
+A tempestade de neve continuava uivando do lado de fora do domo de energia, mas o clima dentro da base da Baluarte era de uma calma letal e calculista. Nas trincheiras escavadas no gelo permafrost, os soldados ajustavam suas miras térmicas. Androides de combate faziam a manutenção de rotina em suas armas de plasma, enquanto os caçadores da Guilda Tigre Branco observavam tudo pelos monitores do galpão aquecido, ainda sem conseguir acreditar na escala daquele exército.
 
 No centro de comando tático, as telas holográficas flutuavam projetando o mapa topográfico da floresta e das montanhas ao redor. Sung Jin-Woo estava encostado na mesa de operações, girando uma de suas adagas distraidamente entre os dedos, apenas esperando para ver se Kim Chul seria burro o suficiente para fazer exatamente o que eles haviam previsto.
 
@@ -3468,19 +3468,19 @@ Ele olhava, com os olhos arregalados, para a figura solitária que se aproximava
 
 O instinto de sobrevivência de James gritava para que ele corresse. *A quantidade de mana que emana dele excede a mana de toda esta masmorra de Rank A...* pensou o caçador, aterrorizado, sentindo a pressão esmagar seus pulmões. *Quão forte é este indivíduo?\!*
 
-A figura continuou a caminhar calmamente em sua direção, os passos ecoando pelo silêncio sepulcral. — Uwaaaah\! Vai embora\!\! — berrou o americano, abanando as mãos no ar, completamente quebrado pelo medo.
+A figura continuou caminhando calmamente em sua direção, os passos ecoando pelo silêncio sepulcral. — Uwaaaah\! Vai embora\!\! — berrou o americano, abanando as mãos no ar, completamente quebrado pelo medo.
 
-O homem misterioso parou, coçando a cabeça com uma expressão de leve aborrecimento. — Bolas, estás a magoar-me os ouvidos — reclamou ele, com uma voz grossa e cansada, levantando uma mão para tentar acalmar os ânimos. — Ei, calma.
+O homem misterioso parou, coçando a cabeça com uma expressão de leve aborrecimento. — Bolas, estás me magoando os ouvidos — reclamou ele, com uma voz grossa e cansada, levantando uma mão para tentar acalmar os ânimos. — Ei, calma.
 
 James encolheu-se, esperando o golpe final que o mataria.
 
 — Não te preocupes, os teus amigos não estão mortos — explicou o estranho com indiferença, olhando ao redor para os corpos espalhados. — Apenas os deixei inconscientes por agora. E eu não o teria feito se a tua equipe não me tivesse atacado do nada. Já te disse, não sou uma besta mágica. Sou humano.
 
-As palavras não surtiram qualquer efeito reconfortante. James continuava a tremer que nem varas verdes perante o poder esmagador daquele ser que ali estava parado.
+As palavras não surtiram qualquer efeito reconfortante. James continuava tremendo que nem varas verdes perante o poder esmagador daquele ser que ali estava parado.
 
 O homem, que na verdade era Sung Il-Hwan, o pai desaparecido de Jin-Woo há quase uma década, soltou um longo e pesado suspiro.
 
-— Hmm... Acho que não estás a perceber o que estou a dizer — murmurou Il-Hwan, perfeitamente calmo no meio daquele caos, tentando descobrir como lidar com o estrangeiro em pânico. — Como é que eu hei de explicar isto...
+— Hmm... Acho que não estás percebendo o que estou dizendo — murmurou Il-Hwan, perfeitamente calmo no meio daquele caos, tentando descobrir como lidar com o estrangeiro em pânico. — Como é que eu hei de explicar isto...
 
 ## **Capítulo 52: O Retorno do Pai e a Presença do Executor**
 
@@ -3488,7 +3488,7 @@ O homem, que na verdade era Sung Il-Hwan, o pai desaparecido de Jin-Woo há quas
 
 O silêncio na câmara do Boss daquela Masmorra de Rank A era quase ensurdecedor. O pó e os detritos das rochas esmagadas ainda dançavam no ar, iluminados fracamente pelas pedras luminosas cravadas nas paredes. No chão, a equipe de elite americana jazia espalhada, todos vivos, mas completamente nocauteados por golpes precisos e não letais.
 
-James, o único Caçador de Rank A ainda consciente, continuava encolhido no chão, o peito subindo e descendo num ritmo alucinado. O suor frio escorria pelo seu rosto, manchando a sujeira e o sangue seco. Ele olhava para o homem de roupas esfarrapadas e cabelos longos como se estivesse a encarar a própria morte encarnada. A pressão mágica que emanava daquele indivíduo era tão absurda que o oxigênio parecia faltar na caverna.
+James, o único Caçador de Rank A ainda consciente, continuava encolhido no chão, o peito subindo e descendo num ritmo alucinado. O suor frio escorria pelo seu rosto, manchando a sujeira e o sangue seco. Ele olhava para o homem de roupas esfarrapadas e cabelos longos como se estivesse encarando a própria morte encarnada. A pressão mágica que emanava daquele indivíduo era tão absurda que o oxigênio parecia faltar na caverna.
 
 Sung Il-Hwan, o homem em questão, coçou a barba por fazer e soltou outro suspiro cansado. Ele olhou para o americano em pânico e percebeu que, se não fizesse algo rápido, o homem teria um ataque cardíaco ali mesmo.
 
@@ -3538,9 +3538,9 @@ James engoliu a seco, o cérebro desistindo de encontrar lógica naquilo. — P-
 
 ### **O Ar do Mundo Real e a Presença Esmagadora**
 
-A caminhada pelos túneis escuros da Masmorra foi rápida e silenciosa. James liderava o caminho, ainda olhando para trás a cada dez segundos para ter a certeza de que o monstro em forma humana não estava a devorar os seus amigos. Il-Hwan, por sua vez, caminhava com a tranquilidade de quem faz um passeio matinal, carregando cinco pessoas com uma facilidade monstruosa.
+A caminhada pelos túneis escuros da Masmorra foi rápida e silenciosa. James liderava o caminho, ainda olhando para trás a cada dez segundos para ter a certeza de que o monstro em forma humana não estava devorando os seus amigos. Il-Hwan, por sua vez, caminhava com a tranquilidade de quem faz um passeio matinal, carregando cinco pessoas com uma facilidade monstruosa.
 
-Quando finalmente atravessaram a superfície trémula e azulada do Portal, a luz forte do sol da tarde atingiu os olhos de Il-Hwan. O vento soprou contra o seu rosto sujo, trazendo o cheiro de asfalto quente, árvores de uma floresta próxima e o som distante de sirenes.
+Quando finalmente atravessaram a superfície trêmula e azulada do Portal, a luz forte do sol da tarde atingiu os olhos de Il-Hwan. O vento soprou contra o seu rosto sujo, trazendo o cheiro de asfalto quente, árvores de uma floresta próxima e o som distante de sirenes.
 
 Ele parou de caminhar. A lufada de ar fresco não tinha o cheiro de ozônio de portais, nem o fedor de sangue dos campos de batalha dimensionais. Era o cheiro da Terra. O cheiro de casa.
 
@@ -3678,7 +3678,7 @@ O Slayer deu um passo à frente. Uma risada incrivelmente baixa e sombria parece
 
 Jin-Woo uniu-se à carnificina, transformando-se num borrão prateado, decapitando e cortando tendões com a elegância que faltava ao seu companheiro brutamontes.
 
-Eles começaram a limpar a cidade, andar por andar, mas Jin-Woo estava a usar apenas uma fração da sua mana. Ele não invocou o seu Exército de Sombras inteiro, nem ativou as suas habilidades passivas de Sede de Sangue.
+Eles começaram a limpar a cidade, andar por andar, mas Jin-Woo estava usando apenas uma fração da sua mana. Ele não invocou o seu Exército de Sombras inteiro, nem ativou as suas habilidades passivas de Sede de Sangue.
 
 — Ei, verdão\! — gritou Jin-Woo por cima do som da motosserra do Slayer, que estava partindo um demônio ao meio. — Pega leve\! Não desperdice todo o seu arsenal de uma vez, e eu também não vou usar o meu exército agora.
 
@@ -3730,7 +3730,7 @@ A expressão no rosto de Jin-Woo apagou-se. Toda e qualquer humanidade, calma ou
 
 A temperatura caiu brutalmente. O Slayer, sentindo a mudança arrepiante e a aura assassina do garoto que ele havia aprendido a respeitar, parou de andar. O gigante de verde olhou para Jin-Woo, a espingarda pronta nas mãos, sabendo que o jogo tinha acabado de mudar.
 
-Jin-Woo olhou do pergaminho místico diretamente para a torre negra de cem andares que perfurava os céus. O seu sangue estava a congelar nas veias, mas os seus olhos ardiam com o fogo da fúria absoluta. Aquele rei desgraçado, sentado no seu trono no alto do castelo, tinha a chave para a vida de sua mãe correndo pelas próprias veias. E Jin-Woo iria arrancar aquilo de lá, nem que tivesse que partir o inferno inteiro ao meio com as próprias mãos.
+Jin-Woo olhou do pergaminho místico diretamente para a torre negra de cem andares que perfurava os céus. O seu sangue estava congelando nas veias, mas os seus olhos ardiam com o fogo da fúria absoluta. Aquele rei desgraçado, sentado no seu trono no alto do castelo, tinha a chave para a vida de sua mãe correndo pelas próprias veias. E Jin-Woo iria arrancar aquilo de lá, nem que tivesse que partir o inferno inteiro ao meio com as próprias mãos.
 
 — Slayer... — A voz de Jin-Woo não tinha mais calor ou casualidade. Soava como um estrondo distante e oco de morte iminente. As adagas giraram entre os seus dedos. — A mudança de planos começa agora. Nós vamos subir o resto desta torre, andar por andar. E não vamos mais nos segurar. Nós vamos dilacerar cada criatura respirante neste castelo.
 
@@ -3784,7 +3784,7 @@ Hwang Dong-Soo, o poderoso Caçador de Rank S coreano que havia desertado para o
 
 Il-Hwan olhou para o jovem caçador, mantendo a expressão perfeitamente neutra. *Porra. Então é ele mesmo,* pensou o veterano. *Agora vamos ver o quão burro ele é.*
 
-— Ei, estou te falando que não sou um monstro. — respondeu Il-Hwan, a voz calma e grave, ecoando pelas paredes de metal. — Se duvidam da minha identidade, podem fazer um teste de DNA, chamar familiares, checar registos...
+— Ei, estou te falando que não sou um monstro. — respondeu Il-Hwan, a voz calma e grave, ecoando pelas paredes de metal. — Se duvidam da minha identidade, podem fazer um teste de DNA, chamar familiares, checar registros...
 
 — Não importa o que você diga. — interrompeu Dong-Soo, puxando a cadeira do outro lado da mesa e sentando-se. — Precisamos continuar alertas, já que você saiu do fundo de um portal Rank A. Já que um monstro mutante pode estar se disfarçando de humano para se infiltrar... vai ser bom pra você se cooperar comigo.
 
@@ -3946,7 +3946,7 @@ Ahn Sangmin e Park Heejin olharam-se por um breve segundo, completamente engolid
 
 Park Heejin deu um passo à frente, reunindo a coragem que havia forjado para sobreviver no Portal Vermelho. — Sim, senhor. Nós estamos procurando por Sung Jin-Woo. Acredito que a nossa presença na casa dele tenha sido detectada pelos seus homens.
 
-Ahn Sangmin, no entanto, não estava a olhar para o Chief. A sua atenção de recrutador havia sido sequestrada por algo na parede do fundo da sala de comando. Era um mural massivo, uma projeção holográfica de uma figura brutal e quase mítica. Um guerreiro colossal vestindo uma armadura verde-oliva mais rústica, com um capacete que ocultava o seu rosto, segurando uma escopeta monstruosa. Apenas a imagem já irradiava uma violência e uma glória aterrorizantes.
+Ahn Sangmin, no entanto, não estava olhando para o Chief. A sua atenção de recrutador havia sido sequestrada por algo na parede do fundo da sala de comando. Era um mural massivo, uma projeção holográfica de uma figura brutal e quase mítica. Um guerreiro colossal vestindo uma armadura verde-oliva mais rústica, com um capacete que ocultava o seu rosto, segurando uma escopeta monstruosa. Apenas a imagem já irradiava uma violência e uma glória aterrorizantes.
 
 — Quem... quem é ele? — perguntou Ahn Sangmin, apontando o dedo trêmulo para o mural.
 
@@ -3956,7 +3956,7 @@ O Chief olhou por cima do seu ombro maciço, observando a projeção do Doom Sla
 
 — Aonde ele e o Sung foram, eu honestamente não sei. — o Chief respondeu, o seu tom permanecendo calmo e profissional. — Os dois só apareceram mais cedo, pegaram alguns equipamentos pesados e falaram que iam 'sair para dar uma volta'. Mas vou ser sincero com vocês: para o Slayer ter decidido ir junto num passeio desses... é porque definitivamente é algo que ele *queira* muito fazer. E quando ele quer fazer algo, geralmente envolve dilacerar exércitos inteiros.
 
-Ahn Sangmin sentiu a garganta secar só de imaginar que o jovem caçador Rank E que a sua guilda estava a tentar recrutar era, aparentemente, parceiro de chacina do líder absoluto daquela facção alienígena colossal.
+Ahn Sangmin sentiu a garganta secar só de imaginar que o jovem caçador Rank E que a sua guilda estava tentando recrutar era, aparentemente, parceiro de chacina do líder absoluto daquela facção alienígena colossal.
 
 — A irmã dele... — Park Heejin interveio, lembrando-se da rápida conversa que tiveram com Jin-Ah através do interfone do prédio antes de serem cercados pelas tropas. — A irmã dele disse que ele ia viajar com um amigo durante este fim de semana.
 
@@ -3972,11 +3972,11 @@ Ahn Sangmin e Park Heejin curvaram as cabeças instintivamente em resposta, desp
 
 Os dois foram deixados no corredor gigantesco, de frente para as enormes janelas de vidro temperado que mostravam a vista esmagadora e movimentada da metrópole militar da Terra Oca. Naves de patrulha passavam voando em formações perfeitas.
 
-Park Heejin encostou-se no vidro, os olhos a brilhar com a maravilha e a adrenalina de descobrir aquele mundo secreto. Ela virou-se para o seu superior, com um pequeno sorriso brincando nos lábios.
+Park Heejin encostou-se no vidro, os olhos brilhando com a maravilha e a adrenalina de descobrir aquele mundo secreto. Ela virou-se para o seu superior, com um pequeno sorriso brincando nos lábios.
 
 — Quer fazer isso, Chefe Ahn? — perguntou Heejin. — Bom, nós temos um tempo livre até a Associação voltar a dar dores de cabeça. Por que não conhecer um pouco daqui? Isso parece absolutamente enorme. Nunca vi nada parecido na vida.
 
-Ahn Sangmin olhou para a Caçadora, depois olhou de volta para a cidade brilhante que se estendia abaixo deles. O cérebro do Chefe de Gerenciamento da Tigre Branco estava a funcionar em capacidade máxima. O mundo dos Caçadores era um lago raso, e eles acabavam de mergulhar num oceano sem fundo. O seu alvo de recrutamento não era apenas um caçador de Rank S escondido; era um homem aliado ao poder absoluto.
+Ahn Sangmin olhou para a Caçadora, depois olhou de volta para a cidade brilhante que se estendia abaixo deles. O cérebro do Chefe de Gerenciamento da Tigre Branco estava funcionando em capacidade máxima. O mundo dos Caçadores era um lago raso, e eles acabavam de mergulhar num oceano sem fundo. O seu alvo de recrutamento não era apenas um caçador de Rank S escondido; era um homem aliado ao poder absoluto.
 
 Sangmin abriu um sorriso cansado, mas extasiado. Ele ajustou a gravata. — Beleza. — disse o Chefe Ahn. — Vamos ver as coisas por aqui antes de voltar à superfície. Acho que a Tigre Branco tem muito o que aprender com esses caras.
 
@@ -4540,7 +4540,7 @@ Ele precisava voltar para casa. Jin-Ah o estava esperando para o jantar, e, com 
 
 ### **A Dúvida de Cha Hae-In e os Arquivos Bloqueados**
 
-A noite cobria a cidade de Seul, mas o escritório de Woo Jin-Chul, Chefe da Divisão de Monitoramento da Associação, continuava iluminado. Os seus olhos estavam cansados de ler relatórios sobre as recentes flutuações de mana, quando o seu telemóvel tocou. O identificador de chamadas fê-lo piscar de surpresa.
+A noite cobria a cidade de Seul, mas o escritório de Woo Jin-Chul, Chefe da Divisão de Monitoramento da Associação, continuava iluminado. Os seus olhos estavam cansados de ler relatórios sobre as recentes flutuações de mana, quando o seu celular tocou. O identificador de chamadas fê-lo piscar de surpresa.
 
 — Oi. A Caçadora Cha me ligando a essa hora? O que está havendo? — perguntou Jin-Chul, tentando disfarçar o cansaço na voz.
 
@@ -4560,7 +4560,7 @@ Houve um breve silêncio do outro lado. — *Ah, bem...*
 
 — Bem, não tenho tanta certeza... Eu fiz o melhor que pude para conseguir todas as informações possíveis após o pedido do seu Mestre, mas a Associação colocou uma trava nos arquivos dele. Pra um caçador de rank baixo, essa é a primeira vez que vejo um nível tão alto de segurança nos arquivos de um associado.
 
-Cha Hae-In ficou em silêncio no seu apartamento. O Mestre da Guilda Hunters queria saber sobre a identidade dele. E a Associação estava a tentar esconder as informações dele.
+Cha Hae-In ficou em silêncio no seu apartamento. O Mestre da Guilda Hunters queria saber sobre a identidade dele. E a Associação estava tentando esconder as informações dele.
 
 — *Tem algo acontecendo,* — pensou a Caçadora Rank-S, olhando para a lua através da janela. — *Por que ele é diferente? Diferente de todos os caçadores que eu já conheci... ele é a primeira pessoa... que cheirava bem.*
 
@@ -4572,7 +4572,7 @@ Quando Sung Jin-Woo se aproximou da tenda de equipamentos, os trabalhadores vete
 
 Jin-Woo sentiu um calor reconfortante no peito perante a recepção calorosa e honesta. *"Eu tinha esquecido desse sentimento,"* pensou Jin-Woo, ajeitando as luvas. *"A atmosfera daqui me lembra de muita coisa. ...Isso não é tão ruim assim."*
 
-O trabalho braçal fluiu com a mesma eficiência avassaladora do dia anterior. Graças à força insana de Jin-Woo, disfarçada de habilidade de mineração, a equipa dizimou as rochas de mana do primeiro sector.
+O trabalho braçal fluiu com a mesma eficiência avassaladora do dia anterior. Graças à força insana de Jin-Woo, disfarçada de habilidade de mineração, a equipe dizimou as rochas de mana do primeiro sector.
 
 Quando o apito tocou, o líder da mineração sorriu aliviado. — Grupo de mineração, bom trabalho essa manhã\! Vamos descansar um pouco e então começar nosso trabalho da tarde.
 
@@ -4610,11 +4610,11 @@ Das sombras do estacionamento próximo ao portal, uma figura colossal de armadur
 
 Son Ki-Hoon instintivamente levou a mão ao cabo da espada, os olhos arregalados de espanto, enquanto a sua Força de Ataque B ficava pálida. O que diabos era aquilo?\!
 
-O Slayer não estava sozinho. Marchando ao lado dele estava a força de intervenção mais absurda e letal que o mundo dos Caçadores jamais presenciara. O *Núcleo Tático*: **Master Chief** (John-117) segurando o seu rifle de assalto MA5B com postura inabalável, e o gigantesco **Titus**, Capitão dos Ultramarines, cuja armadura azul cerâmica irradiava o peso do próprio Imperador da Humanidade. A *Divisão Arcana*: **Shirou Emiya**, **Saber** com a Excalibur invisível aos olhos comuns, a altiva **Rin Tohsaka** e o cínico **Archer**. Os *Caçadores de Demónios*: **Dante**, com a Rebellion nas costas, sorrindo de forma arrogante, e **Vergil**, frio como gelo, a mão descansando na Yamato. Os *Especialistas*: **Gordon Freeman** com o seu pé-de-cabra e fato HEV, **V** com os seus implantes cromados a brilhar, e o feroz exorcista **Rokuro Enmado**. E a *Força de Operações Especiais 141 & Bio-Ameaças*: O **Capitão Price** a fumar um charuto, **Soap**, o mascarado **Ghost**, além de **Chris Redfield**, **Leon S. Kennedy** e o sinistro **Albert Wesker**, que ajustava os óculos escuros com um sorriso predatório.
+O Slayer não estava sozinho. Marchando ao lado dele estava a força de intervenção mais absurda e letal que o mundo dos Caçadores jamais presenciara. O *Núcleo Tático*: **Master Chief** (John-117) segurando o seu rifle de assalto MA5B com postura inabalável, e o gigantesco **Titus**, Capitão dos Ultramarines, cuja armadura azul cerâmica irradiava o peso do próprio Imperador da Humanidade. A *Divisão Arcana*: **Shirou Emiya**, **Saber** com a Excalibur invisível aos olhos comuns, a altiva **Rin Tohsaka** e o cínico **Archer**. Os *Caçadores de Demônios*: **Dante**, com a Rebellion nas costas, sorrindo de forma arrogante, e **Vergil**, frio como gelo, a mão descansando na Yamato. Os *Especialistas*: **Gordon Freeman** com o seu pé-de-cabra e traje HEV, **V** com os seus implantes cromados brilhando, e o feroz exorcista **Rokuro Enmado**. E a *Força de Operações Especiais 141 & Bio-Ameaças*: O **Capitão Price** a fumar um charuto, **Soap**, o mascarado **Ghost**, além de **Chris Redfield**, **Leon S. Kennedy** e o sinistro **Albert Wesker**, que ajustava os óculos escuros com um sorriso predatório.
 
 E, como se a situação não fosse insanamente opressiva o suficiente, do lado de fora do acampamento, três gigantes de metal transformaram-se com um estrondo de engrenagens cósmicas, assumindo as suas formas bípedes. **Optimus Prime**, **Bumblebee** e o Titã **BT-7274** (com o piloto Jack Cooper) ergueram-se como guardiões mechas de trinta pés de altura.
 
-— O-O que é... quem são vocês?\! — gaguejou um Mago da Hunters, a tremer.
+— O-O que é... quem são vocês?\! — gaguejou um Mago da Hunters, tremendo.
 
 O Slayer baixou a Super Escopeta e colocou a sua enorme mão blindada no ombro de Sung Jin-Woo. — Nós somos amigos do carregador. — disse o Slayer, num tom que não aceitava recusas. — Aonde ele vai com essa bagagem pesada, nós vamos também para garantir a segurança dele. Considere-nos um seguro de vida gratuito para a sua linha de apoio, Líder Ki-Hoon. Não vamos interferir no seu glorioso trabalho, apenas ficaremos na retaguarda.
 
@@ -4628,7 +4628,7 @@ O interior do portal era uma vasta e húmida caverna pantanosa. Jin-Woo carregav
 
 — Ele não parece estar tendo dificuldade... — comentou o caçador, impressionado.
 
-Jin-Woo olhou ao redor, os seus sentidos mágicos no limite. *"O portal ontem era grande, mas... esse é ainda maior? Que gigante."* — Ontem foi a sua primeira vez minerando, certo? — perguntou o caçador a caminhar a seu lado. — Então essa deve ser sua segunda vez entrando em um portal de Rank-A. O portal pode ser grande, mas dizem que a energia mágica que sai dele é mais fraca se comparada com o de ontem. Se fosse perigoso demais, o Grupo B não seria encarregado dele. O Grupo B da Guilda Hunters... se tirar os caçadores de Rank-S, mal tem diferença entre os dois grupos de ataque. 11 caçadores de Rank-A e 6 de Rank-B. Se fosse qualquer outra guilda, eles não conseguiriam dividir os membros deles em dois grupos assim.
+Jin-Woo olhou ao redor, os seus sentidos mágicos no limite. *"O portal ontem era grande, mas... esse é ainda maior? Que gigante."* — Ontem foi a sua primeira vez minerando, certo? — perguntou o caçador caminhando a seu lado. — Então essa deve ser sua segunda vez entrando em um portal de Rank-A. O portal pode ser grande, mas dizem que a energia mágica que sai dele é mais fraca se comparada com o de ontem. Se fosse perigoso demais, o Grupo B não seria encarregado dele. O Grupo B da Guilda Hunters... se tirar os caçadores de Rank-S, mal tem diferença entre os dois grupos de ataque. 11 caçadores de Rank-A e 6 de Rank-B. Se fosse qualquer outra guilda, eles não conseguiriam dividir os membros deles em dois grupos assim.
 
 Jin-Woo acenou com a cabeça, mas o seu coração batia de forma estranha. *"Vamos entrar. A energia mágica saindo do portal medido de fora com certeza é mais fraca do que o de ontem. A medição da Associação não parece estar errada... Mas por quê? Por que eu estou com a mesma sensação sinistra que senti quando fiquei preso no portal vermelho?"* Ele apertou as alças da mochila. *"Eu estou nervoso...? Eu não sou nem parte do grupo de ataque, eu deveria relaxar e não me preocupar muito. Não tem por que ficar nervoso com a Baluarte toda caminhando logo atrás de mim."*
 
@@ -4642,11 +4642,11 @@ Ki-Hoon aproximou-se de Jin-Woo. — Nosso grupo de ataque vai tomar conta de to
 
 À frente, Ki-Hoon apertou o punho da espada. *"Haa... Eu fui encarregado de liderar o grupo de ataque da Guilda Hunters pela primeira vez, mas... Se eu conseguir sucesso nessa raid, eu posso acabar sendo colocado como líder oficial do Grupo-B. Eu posso não ser o Mestre Choi Jong-In ou a Vice-Líder Cha Hae-In, mas eu ainda sou o melhor dentre os caçadores de Rank-A. Eu consigo\!"*
 
-A confiança exalava do Grupo B. Estavam a caminhar com orgulho. *"Se preparando para o combate sem nenhuma instrução falada... essa é a força de um grupo de ataque de Rank-A\!"* admirou-se Jin-Woo, ao ver a formação de escudos ser erguida num piscar de olhos quando o primeiro arbusto se mexeu.
+A confiança exalava do Grupo B. Estavam caminhando com orgulho. *"Se preparando para o combate sem nenhuma instrução falada... essa é a força de um grupo de ataque de Rank-A\!"* admirou-se Jin-Woo, ao ver a formação de escudos ser erguida num piscar de olhos quando o primeiro arbusto se mexeu.
 
 Mas o que saiu dos arbustos chocou todos. — O que... aqueles são?\! Chacais de Dungeon?\! — gritou o Mago de Fogo. — O que é isso? Por que têm chacais em uma dungeon de Rank-A?\! — É raro que chacais apareçam nos portais de Rank-A? — perguntou Gina. — Não, mas... chacais são monstros de Rank-C\! Já que eles são fracos demais e estão na base da cadeia alimentar, geralmente eles são caçados. Eles não conseguem manter suas matilhas já que são comidos por monstros mais fortes... os chacais não deveriam conseguir caçar nenhum monstro aqui mesmo se lutassem em grupo. Já que eles não conseguem derrotar as suas presas, eles acabam não conseguindo sobreviver.
 
-No fundo da formação, Jin-Woo estreitou os olhos. *"Uma marca de coleira?"* pensou ele, vendo o pescoço ferido de um chacal trémulo. *"Eles não são chacais comuns. Alguém domesticou eles. Significa que alguém está mantendo eles vivos de propósito, pra usá-los como cachorros de caça. Um monstro inteligente o suficiente pra libertar e mandar esses cães pra cima da gente. Indiferentemente da espécie, monstros inteligentes são difíceis de lidar. Talvez... minha sensação possa se tornar realidade."*
+No fundo da formação, Jin-Woo estreitou os olhos. *"Uma marca de coleira?"* pensou ele, vendo o pescoço ferido de um chacal trêmulo. *"Eles não são chacais comuns. Alguém domesticou eles. Significa que alguém está mantendo eles vivos de propósito, pra usá-los como cachorros de caça. Um monstro inteligente o suficiente pra libertar e mandar esses cães pra cima da gente. Indiferentemente da espécie, monstros inteligentes são difíceis de lidar. Talvez... minha sensação possa se tornar realidade."*
 
 Ele olhou para a névoa escura à direita. *"Os verdadeiros inimigos estão vindo."*
 
@@ -4672,11 +4672,11 @@ E então, antes que os Hunters pudessem processar a ajuda secreta de Jin-Woo, o 
 
 — **Hora de limpar o lixo.** — a voz gutural do Doom Slayer soou através da ligação da Baluarte.
 
-Um estrondo sónico rompeu o ar húmido. *BAM\!* Um tiro colossal do rifle de energia de Master Chief obliterou a cabeça do Orc suspenso no ar antes que este pudesse piscar. No mesmo instante, uma chuva de balas de calibre pesado perfurantes varreu a linha lateral direita. Ghost, Price e Soap, em perfeito sincronismo táctico, disparavam com precisão mortal nas juntas cegas das armaduras dos Orcs, rasgando carne grossa que magia falhou em furar.
+Um estrondo sônico rompeu o ar húmido. *BAM\!* Um tiro colossal do rifle de energia de Master Chief obliterou a cabeça do Orc suspenso no ar antes que este pudesse piscar. No mesmo instante, uma chuva de balas de calibre pesado perfurantes varreu a linha lateral direita. Ghost, Price e Soap, em perfeito sincronismo táctico, disparavam com precisão mortal nas juntas cegas das armaduras dos Orcs, rasgando carne grossa que magia falhou em furar.
 
 — *I AM THE STORM THAT IS APPROACHING\!* — um sussurro gélido precedeu um brilho azul. Vergil materializou-se no centro do grupo de dezoito Orcs. Um único desembainhar da Yamato ocorreu num microssegundo. Múltiplos cortes dimensionais esmagadores (*Judgement Cut*) despedaçaram quatro Orcs Superiores num banho de sangue e tripas.
 
-Dante desceu do céu a girar as suas armas *Ebony e Ivory*, metralhando com balas demoníacas, aterrando e cortando outros três Orcs ao meio com um sorriso zombeteiro. — *Jackpot\!*
+Dante desceu do céu girando as suas armas *Ebony e Ivory*, metralhando com balas demoníacas, aterrando e cortando outros três Orcs ao meio com um sorriso zombeteiro. — *Jackpot\!*
 
 Uma rajada de feixes de luz dourada perfurou a neblina como meteoros. Archer (EMIYA), posicionado numa árvore com o seu arco longo, disparou *Broken Phantasms* que obliteraram a perna de um Orc, enquanto Saber avançava num clarão dourado, o Vento Invisível da sua lâmina fatiando a resistente couraça mágica das bestas como se fosse papel.
 
@@ -4686,7 +4686,7 @@ Em menos de quatro segundos, a força avassaladora dos operativos de escolta des
 
 E, nas sombras do portal, a tela azul de Jin-Woo piscou. **(Você subiu de nível\!)** *"Consegui\! Matei um\!"* pensou Jin-Woo, ao ver as notificações. *"Eu posso subir de nível só por dar suporte e usar a Autoridade no grupo? Não sabia disso. Provavelmente eu poderia subir mais um nível se eu decidisse matar todos eles sozinho com os meus soldados. Mas já que a Hunters gastou muito dinheiro pra conseguir os direitos dessa dungeon e o Slayer assumiu o controle tático para não me expor totalmente... eu não deveria interferir demais. Isso é o melhor que posso fazer por eles."*
 
-Os caçadores da Guilda Hunters estavam no chão, ofegantes, os olhos esbugalhados perante a carnificina absurda e cirúrgica que a equipa de "guarda-costas do carregador" havia acabado de executar. — O-o que... o que foi que aconteceu? — gaguejou um Mago. — V-Vencemos? Acabou? Alguém se machucou? — Son Ki-Hoon verificava o seu próprio corpo, não acreditando que estava vivo. — Enquanto ainda estiverem respirando, nossos healers de Rank-A podem curar vocês\! — avisou Gina. — Não acredito que tinha um grupo inteiro de Orcs Superiores... — Temos sorte por nenhum de nós ter morrido... — resmungou um dos caçadores de Rank-B, olhando para o Slayer a recarregar a escopeta com calma estóica.
+Os caçadores da Guilda Hunters estavam no chão, ofegantes, os olhos esbugalhados perante a carnificina absurda e cirúrgica que a equipe de "guarda-costas do carregador" havia acabado de executar. — O-o que... o que foi que aconteceu? — gaguejou um Mago. — V-Vencemos? Acabou? Alguém se machucou? — Son Ki-Hoon verificava o seu próprio corpo, não acreditando que estava vivo. — Enquanto ainda estiverem respirando, nossos healers de Rank-A podem curar vocês\! — avisou Gina. — Não acredito que tinha um grupo inteiro de Orcs Superiores... — Temos sorte por nenhum de nós ter morrido... — resmungou um dos caçadores de Rank-B, olhando para o Slayer a recarregar a escopeta com calma estóica.
 
 *"Aquele escudeiro..."* Ki-Hoon olhou para Jin-Woo, e depois para as divindades guerreiras que o acompanhavam. *"Eles devem achar que os membros do nosso grupo de ataque são todos idiotas. Não tem como skills tipo o stealth e toda essa força massiva passarem despercebidas com magos ao redor..."*
 
@@ -4980,7 +4980,7 @@ Barreiras mágicas cobriram os Orcs Superiores, e suas armas começaram a pegar 
 
 ### **O Levantar dos Mortos**
 
-Jin-Woo continuou a caminhar em direção ao trono, com as mãos nos bolsos, passando casualmente no meio das lâminas trocadas entre orcs e sombras.
+Jin-Woo continuou caminhando em direção ao trono, com as mãos nos bolsos, passando casualmente no meio das lâminas trocadas entre orcs e sombras.
 
 — É inútil. — disse o Monarca das Sombras. — Quanto mais gastar seu tempo comigo, mais rápido vai perder seus soldados.
 
@@ -5004,7 +5004,7 @@ Jin-Woo olhou friamente para o Xamã em pânico. — Ainda tem muitos sobrando, 
 
 Enquanto a frente de batalha principal avançava sob o comando de Jin-Woo, os flancos da caverna estavam sendo absolutamente obliterados por uma força que os orcs simplesmente não conseguiam compreender.
 
-A equipe Baluarte estava a fazer um festival de atrocidades com os reforços do Xamã.
+A equipe Baluarte estava fazendo um festival de atrocidades com os reforços do Xamã.
 
 Dante saltou no ar, disparando com a Ebony e Ivory em um turbilhão de balas mágicas que perfuravam os crânios dos orcs em chamas. Ele cravou a espada Rebellion no chão e deslizou nela como se fosse um skate, decepando três monstros em sequência, antes de chutar a cara de um quarto.
 
@@ -5208,7 +5208,7 @@ O Slayer olhou para Cha Hae-In e depois para o Monarca. — E se a Vice-Líder C
 
 Os soldados da 141 e os operadores de combate riram baixo, empurrando gentilmente os embasbacados caçadores feridos para a enfermaria robótica da nave.
 
-Jin-Chul estava branco como papel. A sua mente, treinada para monitorizar ameaças nacionais, tentava processar o fato de que um encouraçado do tamanho de uma cordilheira estava escondido nos céus de Seul a vigiá-los e ninguém, nem mesmo as superpotências globais ou os Radares da Guilda, haviam detectado uma única interferência.
+Jin-Chul estava branco como papel. A sua mente, treinada para monitorar ameaças nacionais, tentava processar o fato de que um encouraçado do tamanho de uma cordilheira estava escondido nos céus de Seul a vigiá-los e ninguém, nem mesmo as superpotências globais ou os Radares da Guilda, haviam detectado uma única interferência.
 
 O Chefe da Divisão olhou para Jin-Woo, relembrando subitamente de um relatório diplomático aterrorizante e recente que lera da Guilda Tigre Branco. — Caçador Sung... eu lembrei da conversa do "Slayer" com o nosso Presidente Go Gun-Hee no saguão... — começou Jin-Chul, a voz tremendo pela primeira vez. — Quando ele disse que *'Se você quiser ir no nosso QG pedir ajuda ou conselhos, entre em contato direto com Ahn Sangmin ou Park Heejin da Tigre Branco. Eles sabem as coordenadas exatas da entrada blindada...'* Era exatamente dessa monstruosidade gigantesca nos céus que você estava falando?\! Algo invisível e apocalíptico que vocês podem usar para resolver as coisas sempre que quiserem e cuidar das crises que ninguém mais consegue abater... é para isso que vocês existem nas sombras?
 
@@ -5288,7 +5288,7 @@ Os caçadores da Hunters, ainda em estado de transe profundo perante a vista da 
 
 Woo Jin-Chul arrumou a gravata. Ele estava suando, mas o medo havia dado lugar a um deslumbramento profissional assustador. Ele sabia que o seu trabalho de "monitorar" Sung Jin-Woo havia acabado. O Presidente Go Gun-Hee precisava saber daquilo, mas, ao mesmo tempo, Jin-Chul percebeu que a Baluarte não era uma ameaça; eles eram o escudo final que a Terra precisava.
 
-— Chefe Chul. — chamou o Slayer. — A Equipe Charlie vai te guiar pela ala de diplomacia e comando central. Você verá como nós monitorizamos os portais que abrem na sua Coreia do Sul antes mesmo da sua Associação registrar as oscilações de mana. Vai aprender muita coisa útil para proteger os civis.
+— Chefe Chul. — chamou o Slayer. — A Equipe Charlie vai te guiar pela ala de diplomacia e comando central. Você verá como nós monitoramos os portais que abrem na sua Coreia do Sul antes mesmo da sua Associação registrar as oscilações de mana. Vai aprender muita coisa útil para proteger os civis.
 
 — E-Eu agradeço infinitamente a hospitalidade, Comandante Slayer. — Jin-Chul bateu continência, de forma rígida e respeitosa, e foi guiado pelos operadores de elite da Charlie.
 
@@ -5308,7 +5308,7 @@ Cha Hae-In olhou para a metrópole mágica e tecnológica da Terra Oca brilhando
 
 Ela soltou os ombros, permitindo-se um sorriso pequeno e raro. — Eu aceito o café. E a vista. — disse ela, caminhando lado a lado com Sung Jin-Woo.
 
-Enquanto a porta do elevador se fechava, a *Infinity Dreadnought* ancorava solenemente nas docas estelares do império oculto. A viagem da Guilda Hunters ao centro do multiverso estava apenas a começar, e as sombras e as armas forjadas na Terra Oca aguardavam o momento certo para voltar ao mundo lá em cima.
+Enquanto a porta do elevador se fechava, a *Infinity Dreadnought* ancorava solenemente nas docas estelares do império oculto. A viagem da Guilda Hunters ao centro do multiverso estava apenas começando, e as sombras e as armas forjadas na Terra Oca aguardavam o momento certo para voltar ao mundo lá em cima.
 
 ## **Capítulo 65: O Peso do Multiverso e a Véspera da Verdade**
 
@@ -5344,7 +5344,7 @@ O Doom Slayer acompanhou os caçadores até a área de desembarque. A sua presen
 
 O guerreiro de armadura verde ergueu a mão, e pequenos drones de serviço entregaram a Jin-Chul, Ki-Hoon e Hae-In pequenos dispositivos auriculares e painéis holográficos de bolso.
 
-— Nós lhes demos equipamentos de combate para sobreviverem, mas isso é para a logística. — explicou o Slayer, a voz gutural soando pelos alto-falantes da armadura. — É um comunicador direto com a rede da Baluarte. Caso vocês precisem de algo... seja um item de cura de emergência, extração, ou qualquer tipo de ajuda num portal que fuja do controle da vossa Associação, entrem em contato. Nós temos recursos ilimitados e podemos ajudar.
+— Nós lhes demos equipamentos de combate para sobreviverem, mas isso é para a logística. — explicou o Slayer, a voz gutural soando pelos alto-falantes da armadura. — É um comunicador direto com a rede da Baluarte. Caso vocês precisem de algo... seja um item de cura de emergência, extração, ou qualquer tipo de ajuda num portal que fuja do controle da sua Associação, entrem em contato. Nós temos recursos ilimitados e podemos ajudar.
 
 Jin-Chul segurou o comunicador com uma reverência cuidadosa. — Nós faremos bom uso disto, Comandante Slayer. A Associação de Caçadores... ou pelo menos a minha Divisão, tem uma dívida impagável com a Baluarte.
 
@@ -5570,7 +5570,7 @@ Do lado de fora, no saguão de espera restrito, Baek Yoon-Ho e Choi Jong-In leva
 
 Longe dali, pairando invisível na órbita baixa da estratosfera, no interior metálico e descontraído da *Infinity Dreadnought*.
 
-No gigantesco refeitório de elite, iluminado por luzes néon vermelhas, Dante estava atirado num sofá esfarrapado ao lado de Deadpool. Os dois dividiam uma pizza interdimensional e assistiam atentamente ao mega ecrã de controle que pirateava todos os canais de satélite da Coreia do Sul.
+No gigantesco refeitório de elite, iluminado por luzes néon vermelhas, Dante estava atirado num sofá esfarrapado ao lado de Deadpool. Os dois dividiam uma pizza interdimensional e assistiam atentamente à megatela de controle que pirateava todos os canais de satélite da Coreia do Sul.
 
 Deadpool deu um gole ruidoso no refrigerante e apontou para o noticiário que exibia a fachada da Associação de Caçadores em alerta vermelho. — OOOOOOOOH\! VEGA\! JARVIS\! IA DE BOLSO\! — berrou Deadpool, enfiando um pedaço inteiro de peperoni na boca sob a máscara erguida. — Avisa geral nos corredores\! Nosso moleque das sombras tá prestes a aparecer nas telas e quebrar o medidor de poder desses meros mortais\! Alguém faz a pipoca, caramba\!
 
@@ -5594,7 +5594,7 @@ Num apartamento de Seul, Sung Jin-Ah, vestida com o seu uniforme escolar, estava
 
 *“URGENTE: O DÉCIMO CAÇADOR DE RANK S DA COREIA É ANUNCIADO.”*
 
-A foto gigante de Sung Jin-Woo piscou no ecrã. Jin-Ah engasgou com a batata, os olhos quase saltando para fora das órbitas. Ela pulou do sofá, atirando o salgadinho para o ar. — E-Ei\! JIN-AH\! Seu irmão\!\! Seu irmão tá na TV\!\! — O grito agudo da amiga que estava na cozinha ressoou pela casa. — Mas que maluquice é essa?\! Por que meu próprio irmão estaria na TV nacional como um Rank S?\! Ele é o caçador mais fraco do mundo\!\!
+A foto gigante de Sung Jin-Woo piscou na tela. Jin-Ah engasgou com a batata, os olhos quase saltando para fora das órbitas. Ela pulou do sofá, atirando o salgadinho para o ar. — E-Ei\! JIN-AH\! Seu irmão\!\! Seu irmão tá na TV\!\! — O grito agudo da amiga que estava na cozinha ressoou pela casa. — Mas que maluquice é essa?\! Por que meu próprio irmão estaria na TV nacional como um Rank S?\! Ele é o caçador mais fraco do mundo\!\!
 
 \*\*\* Dez minutos antes da explosão de Jin-Woo nos noticiários, na fachada da Associação, Lee Min-Sung estava dando o seu último suspiro desesperado por holofotes, posando para os fotógrafos de forma dramática.
 
@@ -5608,7 +5608,7 @@ Min-Sung pensou com os seus botões, segurando o riso. *"Claro que isso é tudo 
 
 Min-Sung abraçou o Mestre Lim Tae-Gyu com um sorriso ensaiado. — E aqui está o orgulhoso líder da Guilda dos Ceifadores, Lim Tae-Kyu, que compartilha e chora do mesmo ponto de vista humilde que eu e vai me treinar\!
 
-Mas, antes que o Mestre Tae-Gyu pudesse abrir a boca para capitalizar o momento, o mundo parou. Os alarmes nos telemóveis de todos os milhares de repórteres presentes na praça dispararam simultaneamente com a notificação massiva do Governo Coreano.
+Mas, antes que o Mestre Tae-Gyu pudesse abrir a boca para capitalizar o momento, o mundo parou. Os alarmes nos celulares de todos os milhares de repórteres presentes na praça dispararam simultaneamente com a notificação massiva do Governo Coreano.
 
 — O QUÊ?\! Um Caçador de Rank-S?\! — gritou o repórter mais próximo. — Você acabou de receber a notícia oficial da Associação pelo app governamental?\! — Quê?\! Por que a recepção só me disse isso agora?\! É verdade que o décimo Caçador de Rank-S foi anunciado neste exato segundo?\! A página inicial nacional foi atualizada mesmo\!
 
@@ -5616,7 +5616,7 @@ A foto de Jin-Woo surgiu em todos os tablets. — *SUNG JIN-WOO \- RANK-S \- CLA
 
 O instinto jornalístico esmagou a ética civil. — Não posso deixar a chance de ser promovido e fazer uma reportagem sobre o Décimo Caçador de Rank-S escapar de forma alguma\! — P-Pessoal? Sai da frente do meu ângulo da porta\! — Ouvi dizer que apareceu um novo monstro mágico do Caçador de Rank-S, rápido\! Não deveriam falar isso pra nós antes pra arrumar as câmeras?\!
 
-A horda inteira de jornalistas, câmeras e vans literalmente atropelou o círculo de proteção de Lee Min-Sung. — Afastem-se\! Vira a câmera pra saída dos fundos\! — O-O quê?\! Mas... e a minha aposentadoria dramática?\! — choramingou Min-Sung, sendo ignorado como lixo. — Ei, Repórter Lim\! E a minha capa?\! — gritou o ator, em desespero. — Ah, Sr. Lee Min-Sung\! Te ligo mais tarde no ano que vem, talvez\! — gritou o repórter a correr. — ISSO MESMO, EQUIPE, MUDE A CAPA DE AMANHÃ AGORA PRA "A VERGONHA GLOBAL DE UM RANK-E SE TORNA A MAIOR ALEGRIA NACIONAL DE UM RANK-S"\!
+A horda inteira de jornalistas, câmeras e vans literalmente atropelou o círculo de proteção de Lee Min-Sung. — Afastem-se\! Vira a câmera pra saída dos fundos\! — O-O quê?\! Mas... e a minha aposentadoria dramática?\! — choramingou Min-Sung, sendo ignorado como lixo. — Ei, Repórter Lim\! E a minha capa?\! — gritou o ator, em desespero. — Ah, Sr. Lee Min-Sung\! Te ligo mais tarde no ano que vem, talvez\! — gritou o repórter, correndo. — ISSO MESMO, EQUIPE, MUDE A CAPA DE AMANHÃ AGORA PRA "A VERGONHA GLOBAL DE UM RANK-E SE TORNA A MAIOR ALEGRIA NACIONAL DE UM RANK-S"\!
 
 Na multidão, um ex-caçador fofoqueiro olhou para as fotos. — Que merda foi essa...? Aquele moleque não é o Sr. Sung que minerava com a gente?\! Por que o Sr. Sung tá no jornal gigantesco da Time?\! Ah, é ele mesmo. Eu sabia\! Assim que ele olhou nos meus olhos no acampamento de ontem eu achei que ia morrer devorado\! Deixa só eu ler a matéria e ver que tipo de crime bárbaro ele cometeu\! — Que crime ele cometeu, imbecil?\! Ele é o herói da Coreia agora\! O décimo Caçador de Rank-S da Coreia, Sung Jin-Woo\! Acabaram de anunciar ele como o mais forte Mago de Rank-S que já pisou na Terra\!
 
@@ -5642,7 +5642,7 @@ Enquanto isso, de volta ao caos dos fundos da Associação. As portas estilhaça
 
 Jin-Woo puxou o capuz, frustrado. *"Vai ser incrivelmente cansativo e demorado se eu for parar pra lidar educadamente com a histeria de todos eles. O Slayer e os generais da Baluarte devem estar rachando de rir de mim na nave assistindo a isso."* — Vamos, Sistema. — ele murmurou para a sua própria sombra.
 
-No exato momento em que os microfones foram empurrados no rosto dele, Jin-Woo ativou a velocidade pura das suas estatísticas de nível monárquico. Ele não correu; ele evaporou do campo de visão humano. *ZOOOOOM\!* Os repórteres ficaram a piscar para o ar vazio. — T-Tá tranquilo... H-Huh?\! Cadê o homem?\! O que foi isso?\! Um Mago puro de invocação com essa velocidade assassina física sobre-humana?\! Como ele sumiu?\!
+No exato momento em que os microfones foram empurrados no rosto dele, Jin-Woo ativou a velocidade pura das suas estatísticas de nível monárquico. Ele não correu; ele evaporou do campo de visão humano. *ZOOOOOM\!* Os repórteres ficaram piscando para o ar vazio. — T-Tá tranquilo... H-Huh?\! Cadê o homem?\! O que foi isso?\! Um Mago puro de invocação com essa velocidade assassina física sobre-humana?\! Como ele sumiu?\!
 
 A alguns metros de distância, observando do alto de um carro forte, Baek Yoon-Ho apertou os olhos dourados de tigre. O suor de puro predador escorria pelo rosto dele. — Sr. Baek? Você viu pra onde o alvo foi? — perguntou o assistente, sem entender nada. — Ele é absurdamente rápido... Rápido e invisível a ponto de os meus olhos de Besta de Rank S não conseguirem acompanhar as pernas dele direito\! — respondeu Yoon-Ho, ofegante. — Eu já sabia que ele era perigosamente forte quando o conheci. Mas esse agora não é o maldito problema\! A velocidade letal dele agora... e a energia mágica colossal, sombria e abissal que nós sentimos vazando de propósito da sala de avaliação\! Que força massiva está vindo do Sung Jin-Woo?\!
 
@@ -6100,7 +6100,7 @@ Jin-Woo olhou para Goto Ryuji. A aura emanando do homem era densa e ameaçadora.
 
 Os olhos de Goto se arregalaram. *Esse garoto está falando sério mesmo? Interessante.* — Já que temos nossa Healer de Rank-S, Shimizu, ninguém vai se machucar seriamente — declarou Goto. — Por mim tudo bem.
 
-A arena foi esvaziada. O ar pareceu ficar rarefeito. Cha Hae-In, com os olhos vidrados, observava ansiosa. *Se o Sung Jin-Woo for alguém que tem a habilidade de continuar a evoluir... então é possível que ele esteja ainda mais forte do que da última vez que o vi.*
+A arena foi esvaziada. O ar pareceu ficar rarefeito. Cha Hae-In, com os olhos vidrados, observava ansiosa. *Se o Sung Jin-Woo for alguém que tem a habilidade de continuar evoluindo... então é possível que ele esteja ainda mais forte do que da última vez que o vi.*
 
 — Certo. Então, vamos come-
 

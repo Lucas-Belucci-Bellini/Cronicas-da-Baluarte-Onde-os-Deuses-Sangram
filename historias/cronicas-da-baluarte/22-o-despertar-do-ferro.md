@@ -417,7 +417,7 @@ O representante da Rússia tentou intervir, mencionando o equilíbrio de poder e
 
 ### **4\. A Nova Ordem em Washington**
 
-No solo, próximo ao Pentágono, o **Portal de 5km** continuava a expelir recursos. O QG da Baluarte crescia em uma velocidade impossível, engolindo quarteirões e transformando a paisagem urbana em uma metrópole militarizada.
+No solo, próximo ao Pentágono, o **Portal de 5km** continuava expelindo recursos. O QG da Baluarte crescia em uma velocidade impossível, engolindo quarteirões e transformando a paisagem urbana em uma metrópole militarizada.
 
 — "O conselho está encerrado," — finalizou o Slayer. — "Ocupem seus lugares na nova hierarquia ou saiam do caminho. Chicago é o próximo setor. A reconstrução do planeta começa hoje, quer vocês queiram ou não."
 

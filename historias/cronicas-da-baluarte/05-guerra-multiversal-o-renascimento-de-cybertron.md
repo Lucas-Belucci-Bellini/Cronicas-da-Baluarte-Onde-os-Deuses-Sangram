@@ -705,9 +705,9 @@ O que Luthor não sabia era que o **Doom Slayer** nunca baixava a guarda. Durant
 
 Na sala de comando da **Hellbreaker**:
 
-**V:** "Slayer, os 'peixinhos' morderam o isco. Estou a captar doze... não, quinze assinaturas de Energon Negro a aproximarem-se do perímetro urbano. Eles estão a tentar usar uma frequência de camuflagem, mas os teus sensores de Argent estão a fritar o disfarce deles."
+**V:** "Slayer, os 'peixinhos' morderam a isca. Estou captando doze... não, quinze assinaturas de Energon Negro a aproximarem-se do perímetro urbano. Eles estão tentando usar uma frequência de camuflagem, mas os teus sensores de Argent estão fritando o disfarce deles."
 
-**Doom Slayer:** (Ajustando a sua metralhadora rotativa) "Eles acham que nos apanharam de surpresa. Price, avisa os guardiões. Chief, prepara as equipas de intervenção. Não quero disparos em público até que o perímetro de evacuação esteja ativo."
+**Doom Slayer:** (Ajustando a sua metralhadora rotativa) "Eles acham que nos apanharam de surpresa. Price, avisa os guardiões. Chief, prepara as equipes de intervenção. Não quero disparos em público até que o perímetro de evacuação esteja ativo."
 
 ---
 
@@ -717,23 +717,23 @@ O sinal para o intervalo tinha acabado de tocar. Jack e Miko estavam no estacion
 
 **Arcee:** (Pelo comunicador interno) "Jack, sobe agora. Temos companhia."
 
-De repente, três carros pretos de luxo, sem matrículas, aceleraram em direção ao portão da escola. Não eram carros comuns; eram drones Decepticons modificados pela tecnologia da LexCorp. No céu, um drone de reconhecimento disparou um feixe de energia que bloqueou as comunicações telemóveis da cidade.
+De repente, três carros pretos de luxo, sem matrículas, aceleraram em direção ao portão da escola. Não eram carros comuns; eram drones Decepticons modificados pela tecnologia da LexCorp. No céu, um drone de reconhecimento disparou um feixe de energia que bloqueou as comunicações celulares da cidade.
 
-**Jack:** "Arcee, o que está a acontecer?\!"
+**Jack:** "Arcee, o que está acontecendo?\!"
 
 **Miko:** "Bulkhead\! Olha para aqueles carros, eles têm canhões nas portas\!"
 
 No mesmo instante, os detetores instalados pelo Slayer emitiram um sinal sonoro agudo em toda a rede da Resposta.
 
-**V (Pelo rádio de Arcee):** "Atenção, equipa\! O Slayer já deu a luz verde. Ativem os inibidores de sinal e levem os miúdos para a Zona Cero. Price e as equipas de 24 pessoas já estão a caminho em veículos camuflados da Merryweather\!"
+**V (Pelo rádio de Arcee):** "Atenção, equipe\! O Slayer já deu a luz verde. Ativem os inibidores de sinal e levem os garotos para a Zona Cero. Price e as equipes de 24 pessoas já estão a caminho em veículos camuflados da Merryweather\!"
 
 ---
 
 #### **A Intervenção da Resposta**
 
-Quando os drones Decepticons estavam prestes a abrir fogo contra os estudantes, um camião de transporte militar pesado da **UNSC** atravessou o muro da escola, derrapando e criando uma barreira de aço entre os vilões e os civis.
+Quando os drones Decepticons estavam prestes a abrir fogo contra os estudantes, um caminhão de transporte militar pesado da **UNSC** atravessou o muro da escola, derrapando e criando uma barreira de aço entre os vilões e os civis.
 
-De dentro do camião, saíram **12 soldados da equipa de 24**, liderados pelo **Capitão Price**. Eles não usavam armas convencionais; usavam espingardas de plasma da UAC.
+De dentro do caminhão, saíram **12 soldados da equipe de 24**, liderados pelo **Capitão Price**. Eles não usavam armas convencionais; usavam espingardas de plasma da UAC.
 
 **Capitão Price:** "Alvos confirmados\! Fogo à vontade\! Não deixem que esses pedaços de sucata cheguem perto dos civis\!"
 
@@ -819,11 +819,11 @@ O Slayer olhou para os jovens. Ele sabia que a vida deles nunca mais seria a mes
 
 Ele olhou para **V**, que sorriu no monitor principal.
 
-**V:** "O 'Chefe' quer dizer que vocês acabaram de receber um bónus de assinatura de contrato. Raf, Miko... passem as vossas contas bancárias. O Slayer está a enviar um 'pouco' para vocês começarem."
+**V:** "O 'Chefe' quer dizer que vocês acabaram de receber um bônus de assinatura de contrato. Raf, Miko... passem as suas contas bancárias. O Slayer está enviando um 'pouco' para vocês começarem."
 
-**Miko:** (Olhando para o telemóvel) "Um pouco? Tem... tem **250 milhões** aqui?\! Slayer, você assaltou o banco central do multiverso?\!"
+**Miko:** (Olhando para o celular) "Um pouco? Tem... tem **250 milhões** aqui?\! Slayer, você assaltou o banco central do multiverso?\!"
 
-**Doom Slayer:** "Dinheiro não tem valor onde eu vivo. Mas aqui, ele compra silêncio e segurança. Se os vossos pais ou o governo perguntarem, digam que algum bilionário excêntrico ou uma fundação anónima vos escolheu para um programa de talentos. Isso geralmente funciona com pessoas gananciosas."
+**Doom Slayer:** "Dinheiro não tem valor onde eu vivo. Mas aqui, ele compra silêncio e segurança. Se os seus pais ou o governo perguntarem, digam que algum bilionário excêntrico ou uma fundação anônima vos escolheu para um programa de talentos. Isso geralmente funciona com pessoas gananciosas."
 
 ---
 
@@ -833,15 +833,15 @@ Ele olhou para **V**, que sorriu no monitor principal.
 
 O Slayer apenas assentiu. Ele então virou-se para **Jack**, que parecia o mais hesitante.
 
-**Doom Slayer:** "Jack... para você, o dinheiro está lá, mas eu estou a pensar em algo diferente. Se algo aparecer na sua porta, não será apenas um depósito bancário. Eu vi como você lida com a Arcee. Você tem o instinto de um líder, mas falta-lhe o equipamento."
+**Doom Slayer:** "Jack... para você, o dinheiro está lá, mas eu estou pensando em algo diferente. Se algo aparecer na sua porta, não será apenas um depósito bancário. Eu vi como você lida com a Arcee. Você tem o instinto de um líder, mas falta-lhe o equipamento."
 
 Ele apontou para uma maleta de metal com o símbolo da UAC.
 
 **Doom Slayer:** "Raf e Miko podem usar o dinheiro para fortificar as suas vidas. Para você, Jack, eu tenho algo que o dinheiro não compra. Se o Luthor aparecer, você não será apenas um protegido. Você será um problema para ele."
 
-**Jack:** "Você está a dizer que... você quer me treinar para lutar como vocês?"
+**Jack:** "Você está dizendo que... você quer me treinar para lutar como vocês?"
 
-**Capitão Price:** (Aproximando-se, acendendo um charuto) "Ele está a dizer que, se a merda bater no ventilador de novo, você não vai estar apenas a correr no banco de trás da Arcee. Você vai ter as ferramentas para revidar."
+**Capitão Price:** (Aproximando-se, acendendo um charuto) "Ele está dizendo que, se a merda bater no ventilador de novo, você não vai estar apenas correndo no banco de trás da Arcee. Você vai ter as ferramentas para revidar."
 
 ---
 
@@ -849,7 +849,7 @@ Ele apontou para uma maleta de metal com o símbolo da UAC.
 
 Enquanto os jovens processavam a ideia de serem adolescentes multimilionários e soldados em treinamento, na órbita, **Lex Luthor** recebia um alerta.
 
-**Lex Luthor:** "Interessante... uma movimentação financeira massiva e inexplicável em Jasper. Três contas de adolescentes. O Slayer está a tentar estabilizar o ambiente deles."
+**Lex Luthor:** "Interessante... uma movimentação financeira massiva e inexplicável em Jasper. Três contas de adolescentes. O Slayer está tentando estabilizar o ambiente deles."
 
 Ele olhou para o monitor, onde o portal do Inferno ainda ecoava nos seus sonhos.
 
@@ -885,7 +885,7 @@ Ele olhou para o Slayer com um aceno de respeito.
 
 **Arcee:** "Deixa com a gente. Com essa nova camuflagem, seremos apenas um sussurro no vento do deserto."
 
-**V:** "Ativando o manto de invisibilidade em 3... 2... 1... Boa sorte, miúdos. Eu estarei no vosso ouvido, mas lembrem-se: se dispararem, o brilho do plasma vai denunciar a vossa posição. Mantenham os dedos longe do gatilho\!"
+**V:** "Ativando o manto de invisibilidade em 3... 2... 1... Boa sorte, garotos. Eu estarei no seu ouvido, mas lembrem-se: se dispararem, o brilho do plasma vai denunciar a sua posição. Mantenham os dedos longe do gatilho\!"
 
 Arcee acelerou silenciosamente para fora da base, sumindo de vista antes mesmo de cruzar o portão principal.
 
@@ -899,7 +899,7 @@ Havia contêineres com a marca da **LexCorp** espalhados por toda a base. **Sint
 
 **Jack:** (Sussurrando pelo rádio de Arcee) "V, você está vendo isso? Eles não estão apenas minerando. Eles estão misturando o Energon com algo... parece que estão criando células de combustível híbridas."
 
-**V:** "Estou a captar, Jack. Estão a tentar estabilizar o Energon comum para servir de 'bateria' para o Energon Negro. Se o Luthor conseguir criar munição estável de Energon Negro para os Sintéticos dele..."
+**V:** "Estou captando, Jack. Estão tentando estabilizar o Energon comum para servir de 'bateria' para o Energon Negro. Se o Luthor conseguir criar munição estável de Energon Negro para os Sintéticos dele..."
 
 **Arcee:** "Jack, olha ali. Perto da tenda principal de comando."
 
@@ -1199,9 +1199,9 @@ Luthor apontou para uma rede de estações orbitais e fábricas automatizadas oc
 
 De volta à Terra, na base de Jasper, **V** interceptou uma transmissão de dados de alta largura de banda vinda de Cybertron.
 
-**V:** "Slayer, você tinha razão. O Luthor está a ignorar a sua posição no núcleo. Ele está a injetar códigos da LexCorp nos antigos sistemas de manufatura de Kaon. Ele está a transformar o planeta morto numa fábrica de montagem em massa\!"
+**V:** "Slayer, você tinha razão. O Luthor está ignorando a sua posição no núcleo. Ele está injetando códigos da LexCorp nos antigos sistemas de manufatura de Kaon. Ele está transformando o planeta morto numa fábrica de montagem em massa\!"
 
-**Optimus Prime (WFC):** "Ele está a profanar o nosso lar de uma forma que Megatron nunca ousou. Ele está a tratar Cybertron como uma peça de hardware\!"
+**Optimus Prime (WFC):** "Ele está profanando o nosso lar de uma forma que Megatron nunca ousou. Ele está tratando Cybertron como uma peça de hardware\!"
 
 **Doom Slayer:** (Pelo rádio, sua voz vindo das profundezas de Cybertron) "Deixe-o construir. Quanto maior a base dele, mais fácil será para eu encontrar o que destruir. Continuem a fortificar a Terra. Price, comece a fase 2 do treino do Jack. Se o Luthor quer uma guerra de infraestrutura, vamos dar-lhe uma que ele não possa processar."
 
@@ -1247,7 +1247,7 @@ A invasão foi uma visão de terror para qualquer Decepticon que ainda restasse.
 
 #### **IV. A Fortaleza da Sentelha**
 
-Enquanto a batalha rugia nas fundições, o Slayer começou a executar a segunda parte do plano. Equipas de engenheiros da UAC e da UNSC, protegidas por **Saber** e **Archer**, começaram a descarregar módulos de construção maciços ao redor do Poço das Centelhas.
+Enquanto a batalha rugia nas fundições, o Slayer começou a executar a segunda parte do plano. Equipes de engenheiros da UAC e da UNSC, protegidas por **Saber** e **Archer**, começaram a descarregar módulos de construção maciços ao redor do Poço das Centelhas.
 
 **V:** "Slayer, os alicerces da **Base Bastion-Cybertron** estão sendo fixados. Estamos convertendo a energia Argent da base para criar um escudo de contenção sobre o núcleo de Primus. Se o Luthor tentar um contra-ataque desesperado, ele vai bater em uma parede de realidade pura."
 
@@ -1503,7 +1503,7 @@ O "novo" Megatron era muito mais perigoso: ele agora tinha paciência.
 
 A tensão no hangar da **Base Bastion** era tão densa que poderia ser cortada por uma lâmina de íons. O **Doom Slayer** permanecia imóvel, a mão direita pairando perto da coronha da sua Super Escopeta, enquanto a voz de Megatron ecoava pelos alto-falantes da base.
 
-**Doom Slayer:** "Você não está aqui para falar de paz, Megatron. Você está falando do **Unicron**, não está? Você sentiu o que eu senti quando estive no abismo. Ele está a acordar sob os pés dos humanos."
+**Doom Slayer:** "Você não está aqui para falar de paz, Megatron. Você está falando do **Unicron**, não está? Você sentiu o que eu senti quando estive no abismo. Ele está acordando sob os pés dos humanos."
 
 **Megatron:** "Sempre perspicaz, Slayer. Sim. O Caos trazido por Luthor e o uso excessivo de Energon Negro aceleraram o despertar do Destruidor de Mundos. Eu sei como desativá-lo, mas não com os recursos limitados que tenho agora. A trégua é uma necessidade lógica... para ambos."
 
@@ -1529,7 +1529,7 @@ Minutos depois, um portal abriu-se na ponte da *Nemesis*. Knock Out entrou prime
 
 **Knock Out:** "Algo útil? Talvez não em termos de equipamento imediato, meu Lorde... mas encontrei alguém que certamente mudará o cálculo desta guerra."
 
-Shockwave entrou na ponte com o seu passo pesado e rítmico. O silêncio caiu sobre a tripulação. **Starscream**, que ainda estava a recuperar do chute de Megatron e tentava manter uma postura de dignidade, quase caiu do trono novamente.
+Shockwave entrou na ponte com o seu passo pesado e rítmico. O silêncio caiu sobre a tripulação. **Starscream**, que ainda estava recuperando do chute de Megatron e tentava manter uma postura de dignidade, quase caiu do trono novamente.
 
 **Shockwave:** (Ignorando todos e olhando diretamente para Starscream) "Comandante Starscream. Explique por que os meus pedidos de resgate e sinais de transmissão de sub-espaço não foram atendidos durante os últimos ciclos solares."
 
@@ -1575,7 +1575,7 @@ Ele deu um passo à frente, o visor fixo no Optimus do universo *Prime*.
 
 O Slayer estendeu a mão, revelando um dispositivo de armazenamento de dados da UAC, modificado com tecnologia de cristal Argent.
 
-**Doom Slayer:** "Controle mental ou apagamento comigo é impossível. Minha mente é uma fortaleza que nem o Inferno conseguiu rachar. Se vocês caírem ou esquecerem quem são, eu serei o guardião da vossa essência."
+**Doom Slayer:** "Controle mental ou apagamento comigo é impossível. Minha mente é uma fortaleza que nem o Inferno conseguiu rachar. Se vocês caírem ou esquecerem quem são, eu serei o guardião da sua essência."
 
 ---
 
@@ -1657,7 +1657,7 @@ Cooper foi lançado pelo ar, disparando o seu rifle de pulso contra as articula�
 
 Enquanto a luta rugia, Shockwave conectou um cabo de dados a uma das "veias" pulsantes na parede.
 
-**Shockwave:** "Parem\! O combate físico é ineficiente a longo prazo. Eu localizei o **Nervo Central** que liga a consciência de Unicron à sua forma física. Optimus Prime, se você pretende usar a Matriz, o ponto de inserção é a 500 metros abaixo desta câmara. Mas fiquem avisados: Unicron está ciente da sua intenção. Ele está a concentrar todo o Energon Negro para esse ponto."
+**Shockwave:** "Parem\! O combate físico é ineficiente a longo prazo. Eu localizei o **Nervo Central** que liga a consciência de Unicron à sua forma física. Optimus Prime, se você pretende usar a Matriz, o ponto de inserção é a 500 metros abaixo desta câmara. Mas fiquem avisados: Unicron está ciente da sua intenção. Ele está concentrando todo o Energon Negro para esse ponto."
 
 **Megatron:** "Vão, Primes\! Eu e o Slayer manteremos a retaguarda aqui. Não pensem que isto é um favor... apenas não quero que o meu futuro planeta de conquista seja destruído por um deus faminto."
 
@@ -1665,7 +1665,7 @@ O Slayer olhou para Megatron. Não havia confiança, apenas o reconhecimento de 
 
 **Doom Slayer:** "Primes, vão para o Nervo Central. BT, Cooper, fiquem com eles. Eu vou garantir que nada siga vocês."
 
-O caminho para o centro do Caos estava aberto, mas o peso da Matriz no peito de Optimus parecia ficar mais pesado a cada passo, como se Unicron estivesse a tentar esmagar a sua alma antes mesmo do confronto final.
+O caminho para o centro do Caos estava aberto, mas o peso da Matriz no peito de Optimus parecia ficar mais pesado a cada passo, como se Unicron estivesse tentando esmagar a sua alma antes mesmo do confronto final.
 
 ### **Capítulo 31: O Crepúsculo de Orion Pax**
 
@@ -1753,7 +1753,7 @@ O Slayer retirou o dispositivo de armazenamento Argent de seu cinto. Ele brilhav
 
 **Doom Slayer:** "V, conecte a interface. Ratchet, monitore a centelha dele. Se a pressão da informação for demais, o backup pode fritar os circuitos dele. Eu não vou devolver um corpo quebrado ao mundo."
 
-**V:** "Estou a carregar os protocolos de injeção neuronal. Vai ser como despejar um oceano dentro de uma taça de cristal. Slayer, preciso que a tua energia Argent estabilize a frequência da Matriz, ou o corpo de Orion vai rejeitar o 'eu' futuro."
+**V:** "Estou carregando os protocolos de injeção neuronal. Vai ser como despejar um oceano dentro de uma taça de cristal. Slayer, preciso que a tua energia Argent estabilize a frequência da Matriz, ou o corpo de Orion vai rejeitar o 'eu' futuro."
 
 ---
 
@@ -2236,7 +2236,7 @@ O céu da Terra Unificada ardia com a fúria de mil sóis quando os motores de d
 
 No entanto, antes que o Slayer pudesse dar o primeiro passo, a lógica fria de **Shockwave** entrou em ação nos bastidores da nave caída, onde, cercado por painéis em chamas e ignorando os avisos de falha estrutural, ele ativou a chave mestra dos tubos de clonagem que havia trazido do passado, calculando que a única variável capaz de quebrar o cerco orbital era o caos biológico irracional, e com um comando de voz monótono, ele declarou: "A extinção é uma consequência lógica da guerra, libertem os espécimes, alvo primário: a frota estelar inimiga", e instantaneamente, o solo ao redor da *Nemesis* explodiu, não por bombas, mas pela emergência de centenas de **Predacons** clonados, bestas de metal jurássico que alçaram voo com rugidos que abafavam as turbinas dos caças, dragões mecânicos cuspindo fogo de Energon Negro que subiram em espiral suicida em direção à estratosfera, colidindo diretamente contra os escudos dos Destróieres Estelares e das fragatas da UNSC, rasgando o casco das naves imperiais com garras de adamantium enquanto TIE Fighters e X-Wings (agora aliados por necessidade) tentavam desesperadamente abater as criaturas em um dogfight aéreo que desafiava a sanidade de qualquer piloto.
 
-O **Grande Moff Tarkin**, observando do convés do *Executer* enquanto um Predacon calcificava a torre de comando de um Destróier vizinho com um sopro de chamas corrosivas, perdeu sua habitual compostura britânica, gritando para os oficiais de convés: "Intensifiquem o fogo nas baterias antiaéreas\! Essas bestas primitivas estão a rasgar o duru-aço como se fosse papel\! Lorde Vader, envie o esquadrão pessoal, não podemos perder a superioridade orbital para lagartos de sucata\!", enquanto ao mesmo tempo, no solo, os **Helldivers** entravam em pânico controlado, disparando seus rifles contra as feras que mergulhavam sobre as linhas de frente, gritando "Pela Democracia\!" e "Chamem o ataque orbital de 500kg\!", criando uma chuva de sangue, óleo e fogo que transformava o campo de batalha em uma pintura do inferno de Dante, onde a tecnologia futurista colidia com a selvageria pré-histórica de Cybertron.
+O **Grande Moff Tarkin**, observando do convés do *Executer* enquanto um Predacon calcificava a torre de comando de um Destróier vizinho com um sopro de chamas corrosivas, perdeu sua habitual compostura britânica, gritando para os oficiais de convés: "Intensifiquem o fogo nas baterias antiaéreas\! Essas bestas primitivas estão rasgando o duru-aço como se fosse papel\! Lorde Vader, envie o esquadrão pessoal, não podemos perder a superioridade orbital para lagartos de sucata\!", enquanto ao mesmo tempo, no solo, os **Helldivers** entravam em pânico controlado, disparando seus rifles contra as feras que mergulhavam sobre as linhas de frente, gritando "Pela Democracia\!" e "Chamem o ataque orbital de 500kg\!", criando uma chuva de sangue, óleo e fogo que transformava o campo de batalha em uma pintura do inferno de Dante, onde a tecnologia futurista colidia com a selvageria pré-histórica de Cybertron.
 
 Foi neste cenário de carnificina que o **Imperador da Humanidade (Warhammer 40k)**, uma figura titânica envolta em armadura dourada que irradiava uma luz psíquica quase cegante, deu um passo à frente da linha de defesa, sua voz ressoando não apenas nos ouvidos, mas nas mentes de todos os presentes, humanos e máquinas: "*A abominação da inteligência artificial corrompida ousa desafiar a luz da humanidade? Esta heresia mecânica termina agora*", e com um gesto de sua garra relâmpago, ele disparou uma onda de energia psíquica que pulverizou uma dúzia de Vehicons que tentavam proteger Megatron, abrindo caminho para que ele, o Slayer e os três Primes avançassem como os quatro cavaleiros de um apocalipse justo, marchando através do fogo cruzado sem vacilar, cada passo uma sentença de morte para o líder Decepticon.
 

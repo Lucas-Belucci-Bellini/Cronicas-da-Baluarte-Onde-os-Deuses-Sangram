@@ -1157,17 +1157,17 @@ O Chief não hesitou. Sua voz, profunda e estável, tinha o timbre de quem já c
 
 **Cortana** interrompeu, cruzando os braços holográficos com um sorriso que não chegava aos olhos. A imagem dela oscilou levemente, e as luzes de todo o quarteirão do Senado piscaram em sincronia.
 
-**Cortana:** — "Autorização? Senadora, eu já mapeei todos os vossos protocolos de segurança, comunicações encriptadas e contas bancárias 'offshore' nos primeiros dez segundos em que entrei neste edifício. Vocês não têm nada que eu já não saiba. Eu não preciso de autorização para ver o que vocês tentam esconder. Eu preciso de um motivo para me importar."
+**Cortana:** — "Autorização? Senadora, eu já mapeei todos os seus protocolos de segurança, comunicações encriptadas e contas bancárias 'offshore' nos primeiros dez segundos em que entrei neste edifício. Vocês não têm nada que eu já não saiba. Eu não preciso de autorização para ver o que vocês tentam esconder. Eu preciso de um motivo para me importar."
 
 Um murmúrio de pânico percorreu os senadores. O **Primeiro-Ministro Hitoshi** olhou para seu tablet; a tela estava preta, exibindo apenas o emblema da Baluarte. **Itami** engoliu em seco, sussurrando para Kuribayashi: *"Ela não está hackeando o sistema... ela É o sistema agora."*
 
 **Kohara (indignada, a voz falhando):** — "Isso é uma violação de privacidade internacional\! Senhor John, ouvimos dizer que o programa Spartan envolve modificações genéticas ilegais\! O Japão não permitirá que seres humanos sejam transformados em máquinas de guerra sem alma\!"
 
-**Master Chief:** — "Ser um Spartan não é sobre ser uma máquina. É sobre fazer o sacrifício que outros não podem fazer. Nós não estamos aqui para recrutar o vosso exército. A maioria dos vossos soldados não sobreviveria ao treino inicial. O nosso objetivo é garantir que eles nunca tenham de enfrentar o que nós enfrentamos."
+**Master Chief:** — "Ser um Spartan não é sobre ser uma máquina. É sobre fazer o sacrifício que outros não podem fazer. Nós não estamos aqui para recrutar o seu exército. A maioria dos seus soldados não sobreviveria ao treino inicial. O nosso objetivo é garantir que eles nunca tenham de enfrentar o que nós enfrentamos."
 
 **Kohara:** — "E se ela falhar? Se a Cortana decidir que o governo japonês é um 'erro de sistema'? Quem nos garante que ela não vai sequestrar nossa rede elétrica ou nossos mísseis?"
 
-**Cortana:** — "Se eu quisesse sequestrar o vosso mundo, Senadora, eu já o teria feito antes de vocês terminarem o pequeno-almoço. Eu não sou o risco. Eu sou o firewall que separa a vossa rede de defesa de ser apagada por ameaças que vocês nem sabem que existem. Eu não sou o perigo. Eu sou a solução."
+**Cortana:** — "Se eu quisesse sequestrar o seu mundo, Senadora, eu já o teria feito antes de vocês terminarem o café da manhã. Eu não sou o risco. Eu sou o firewall que separa a sua rede de defesa de ser apagada por ameaças que vocês nem sabem que existem. Eu não sou o perigo. Eu sou a solução."
 
 **O Confronto Final de Vontades**
 
@@ -1520,9 +1520,9 @@ Vergil não se moveu. Ele apenas colocou a mão sobre o punho da **Yamato**. O s
 
 Dante soltou uma gargalhada genuína, quase engasgando com a pizza.
 
-**Dante:** — "Entregar a Yamato ao governo japonês? Ah, Vergil, ouviu isto? Eles querem usar a tua espada para quê? Abrir cartas? Senhora, se o meu irmão te der a Yamato, o teu maior problema não vai ser a Baluarte... vai ser o facto de que ninguém aqui tem alma ou força suficiente para segurar o cabo sem ser consumido."
+**Dante:** — "Entregar a Yamato ao governo japonês? Ah, Vergil, ouviu isto? Eles querem usar a tua espada para quê? Abrir cartas? Senhora, se o meu irmão te der a Yamato, o teu maior problema não vai ser a Baluarte... vai ser o fato de que ninguém aqui tem alma ou força suficiente para segurar o cabo sem ser consumido."
 
-**Vergil (num tom mortalmente calmo):** — "Dante, já chega de conversa. Estes humanos estão intoxizados com a ilusão do controlo. Eles pensam que o papel é mais forte que o aço." — Ele olhou diretamente para a Senadora. — "Se queres a minha espada, vem buscá-la. Mas lembra-te: no momento em que a tua mão tocar a Yamato, o mundo que tu pensas governar deixará de existir para ti."
+**Vergil (num tom mortalmente calmo):** — "Dante, já chega de conversa. Estes humanos estão intoxizados com a ilusão do controle. Eles pensam que o papel é mais forte que o aço." — Ele olhou diretamente para a Senadora. — "Se queres a minha espada, vem buscá-la. Mas lembra-te: no momento em que a tua mão tocar a Yamato, o mundo que tu pensas governar deixará de existir para ti."
 
 ### **O Colapso da Autoridade**
 
@@ -1827,7 +1827,7 @@ Ele se inclinou levemente, e o brilho do visor carmesim pareceu queimar o ar:
 
 — "Vão agora\!" — comandou o Slayer.
 
-As Cavaleiras da Ordem das Rosas dispararam em direção aos portões do Palácio de Jade. Enquanto galopavam, o céu acima delas continuava a vibrar com a presença de **Gilgamesh** e as lâminas prontas de **Vergil e Dante**.
+As Cavaleiras da Ordem das Rosas dispararam em direção aos portões do Palácio de Jade. Enquanto galopavam, o céu acima delas continuava vibrando com a presença de **Gilgamesh** e as lâminas prontas de **Vergil e Dante**.
 
 ---
 

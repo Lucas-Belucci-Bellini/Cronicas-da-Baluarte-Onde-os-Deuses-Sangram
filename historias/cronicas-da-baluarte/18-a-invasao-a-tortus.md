@@ -86,11 +86,11 @@ Hajime começou a recuar, saltando sobre as fendas que ele mesmo criara. Ele est
 
 — "Morra de uma vez, Nagumo\!" — sussurrou Hiyama.
 
-Ele deliberadamente alterou a trajetória do seu lançamento de bola de fogo. Em vez de atingir o olho da fera, o projétil explodiu exatamente na plataforma de pedra onde Hajime estava a apoiar o pé para o salto final. O chão desapareceu.
+Ele deliberadamente alterou a trajetória do seu lançamento de bola de fogo. Em vez de atingir o olho da fera, o projétil explodiu exatamente na plataforma de pedra onde Hajime estava apoiando o pé para o salto final. O chão desapareceu.
 
 — "NAGUMO-KUN\!" — o grito de Kaori ecoou enquanto ela via Hajime cair na escuridão infinita do abismo, engolido pelas sombras.
 
-**No Fundo do Abismo** Enquanto caía, o vento assobiando em seus ouvidos, Hajime sentiu a marca em seu braço arder como se metal fundido estivesse a correr por baixo da sua pele. Ele não sentiu medo. No momento em que o impacto com o solo quebrou os seus ossos, ele sentiu uma fúria gélida que não pertencia a um estudante comum.
+**No Fundo do Abismo** Enquanto caía, o vento assobiando em seus ouvidos, Hajime sentiu a marca em seu braço arder como se metal fundido estivesse correndo por baixo da sua pele. Ele não sentiu medo. No momento em que o impacto com o solo quebrou os seus ossos, ele sentiu uma fúria gélida que não pertencia a um estudante comum.
 
 Longe dali, na base costeira da **Baluarte**, o radar tático de alta frequência apitou. O **Doom Slayer**, que estava em pé no hangar de lançamento, levantou a cabeça. O sinal vital de Hajime Nagumo havia acabado de despencar para o ponto zero do mapa de profundidade do labirinto.
 
@@ -533,7 +533,7 @@ O pânico se espalhou entre os cavaleiros. Kouki desembainhou sua espada, mas n�
 
 — "Nagumo\! É você? Sou eu, Kouki\!" — gritou o herói para o dispositivo. — "Nós viemos te levar de volta para Heiligh\! Saia daí\!"
 
-O sonar apenas continuou a apitar, ignorando os apelos. A realização de que eles não estavam em uma missão de resgate, mas sim invadindo o território de uma potência superior, começou a se infiltrar na mente de Meld.
+O sonar apenas continuou apitando, ignorando os apelos. A realização de que eles não estavam em uma missão de resgate, mas sim invadindo o território de uma potência superior, começou a se infiltrar na mente de Meld.
 
 **A Decisão de Continuar** Apesar do aviso, a determinação de Kaori e a teimosia de Kouki forçaram o grupo a continuar. Eles precisavam chegar ao 65º andar, o ponto onde tudo mudou. Eles queriam respostas, mas o que encontrariam no fundo do abismo não seria o colega de classe gentil que lembravam.
 
@@ -1750,7 +1750,7 @@ Yuuki não hesitou. "Faça o que for preciso\!"
 
 ### **A Ativação do Slave**
 
-Kyouka ativou a sua técnica: **Slave**. No momento em que a corrente espiritual se prendeu a Yuuki, o mundo pareceu parar. Nas profundezas do espaço, a quilómetros acima das nuvens roxas de Mato, os computadores da **UNSC Infinity** dispararam alertas.
+Kyouka ativou a sua técnica: **Slave**. No momento em que a corrente espiritual se prendeu a Yuuki, o mundo pareceu parar. Nas profundezas do espaço, a quilômetros acima das nuvens roxas de Mato, os computadores da **UNSC Infinity** dispararam alertas.
 
 — *"Assinatura de energia desconhecida detetada. Alvo: Civil Humano. Natureza: Mutação Bio-Espiritual sob comando externo."*
 
@@ -1772,9 +1772,9 @@ Enquanto Kyouka e Yuuki recuperavam o fôlego, um pequeno ponto negro, não maio
 
 Na ponte da Infinity, **Hajime Nagumo** observava as imagens captadas. — "Interessante... um sistema de servidão que aumenta o potencial de combate. Mas eles ainda lutam como amadores."
 
-O Slayer virou as costas para o ecrã. — **"O rapaz tem potencial. Ele aceitou a corrente sem medo. Deixa-os prosseguir. Monitoriza a base deles. Quero saber o quão fortes são estas 'Capitãs' antes de descermos."**
+O Slayer virou as costas para a tela. — **"O rapaz tem potencial. Ele aceitou a corrente sem medo. Deixa-os prosseguir. Monitora a base deles. Quero saber o quão fortes são estas 'Capitãs' antes de descermos."**
 
-Yuuki Wakura acabara de se tornar um escravo em Mato, mas sem saber, ele já era o projeto de interesse principal da força mais poderosa do multiverso. A Baluarte estava a ver tudo.
+Yuuki Wakura acabara de se tornar um escravo em Mato, mas sem saber, ele já era o projeto de interesse principal da força mais poderosa do multiverso. A Baluarte estava vendo tudo.
 
 ## **Capítulo 58: O Zelador e a Gigante – Vigilância sob as Nuvens**
 
@@ -1788,11 +1788,11 @@ No pátio de treinos, **Shushu Suruga** tentava aperfeiçoar a sua habilidade de
 
 Yuuki aproximou-se com uma bandeja de chá e toalhas húmidas. — "Suruga-san, talvez devesses focar na respiração rítmica enquanto cresces. Notei que tu prendes o fôlego quando começas a expandir."
 
-Shushu olhou para ele, surpresa. Ninguém costumava prestar atenção aos detalhes do seu esforço. — "Tu... estavas a ver? Estás a tentar dar dicas a uma oficial, recruta?"
+Shushu olhou para ele, surpresa. Ninguém costumava prestar atenção aos detalhes do seu esforço. — "Tu... estavas vendo? Estás tentando dar dicas a uma oficial, recruta?"
 
-— "Só estou a tentar ser útil", respondeu Yuuki com um sorriso honesto.
+— "Só estou tentando ser útil", respondeu Yuuki com um sorriso honesto.
 
-Ele ajudou-a a alongar os músculos, usando a sua força física incomum para massajar os pontos de tensão nas costas da garota. Shushu corou, mas relaxou. Pela primeira vez, ela via Yuuki não apenas como um "escravo", mas como alguém que realmente se importava com o bem-estar da equipa.
+Ele ajudou-a a alongar os músculos, usando a sua força física incomum para massajar os pontos de tensão nas costas da garota. Shushu corou, mas relaxou. Pela primeira vez, ela via Yuuki não apenas como um "escravo", mas como alguém que realmente se importava com o bem-estar da equipe.
 
 ### **A Sombra Invisível**
 
@@ -1804,15 +1804,15 @@ Lá no alto, camuflado por um campo de distorção ótica que curvava a luz ao s
 
 Na ponte da **UNSC Infinity**, o holograma de **Cortana** apareceu ao lado de Hajime Nagumo. — "Hajime, os dados confirmam: a energia dos 'Pêssegos' deste mundo é volátil. Ela reage ao estado emocional das usuárias. Se as Capitãs perderem o controle emocional, o poder delas pode colapsar."
 
-Hajime, que limpava uma lente da sua nova prótese, olhou para o ecrã que mostrava Yuuki e Shushu. — "Então elas são poderosas, mas instáveis. E o rapaz é o estabilizador. O Slayer tinha razão... ele é o elo mais importante."
+Hajime, que limpava uma lente da sua nova prótese, olhou para a tela que mostrava Yuuki e Shushu. — "Então elas são poderosas, mas instáveis. E o rapaz é o estabilizador. O Slayer tinha razão... ele é o elo mais importante."
 
 ### **O Alerta Silencioso**
 
-O Slayer, que estava a observar o treino de tiro da Equipe Delta num deck inferior, comunicou-se por rádio. — **"Continuem a monitorização. Os Shuukis estão a agrupar-se perto da zona leste. Algo está a atraí-los. Se o 7º Esquadrão for cercado, não intervenham ainda. Quero ver como a Capitã Uzen lida com uma crise real sem o nosso apoio."**
+O Slayer, que estava observando o treino de tiro da Equipe Delta num deck inferior, comunicou-se por rádio. — **"Continuem a monitoramento. Os Shuukis estão se agrupando perto da zona leste. Algo está a atraí-los. Se o 7º Esquadrão for cercado, não intervenham ainda. Quero ver como a Capitã Uzen lida com uma crise real sem o nosso apoio."**
 
 Hajime sorriu. — "Entendido, Slayer. Vamos deixar as crianças brincarem de guerra um pouco mais. Mas avisa o Godzilla para ficar em prontidão. Sinto que a paz neste dormitório não vai durar muito."
 
-Enquanto Yuuki terminava de preparar o jantar para Shushu e as outras, ele sentiu um arrepio na espinha. Ele olhou para o céu roxo de Mato, sentindo que algo imenso — muito maior que qualquer Shuuki — estava a observá-lo com olhos de aço.
+Enquanto Yuuki terminava de preparar o jantar para Shushu e as outras, ele sentiu um arrepio na espinha. Ele olhou para o céu roxo de Mato, sentindo que algo imenso — muito maior que qualquer Shuuki — estava observando-o com olhos de aço.
 
 ## **Capítulo 59: O Prenúncio no Horizonte e o Pesadelo de Kyouka**
 
@@ -1824,7 +1824,7 @@ Antes de atravessar a fenda de volta para o mundo humano, **Yuuki Wakura** não 
 
 Kyouka olhou para o céu. Os seus sentidos apurados de Capitã não detetavam nada, nem mesmo o rasto de um Shuuki voador. — "Deves estar cansado. Mato prega partidas à mente de quem não tem poderes de Pêssego. Vamos, o portal para o Japão está pronto. Precisas de ar puro."
 
-Yuuki acenou positivamente, mas antes de entrar na fenda, deu uma última olhadela para trás. Lá no alto, escondida atrás de uma dobra dimensional gerada por inteligência artificial, a **UNSC Infinity** mantinha os seus canhões MAC prontos. O **Doom Slayer** observava o rapaz pelo monitor térmico. — **"Ele está a começar a sentir-nos"**, murmurou o Slayer.
+Yuuki acenou positivamente, mas antes de entrar na fenda, deu uma última olhadela para trás. Lá no alto, escondida atrás de uma dobra dimensional gerada por inteligência artificial, a **UNSC Infinity** mantinha os seus canhões MAC prontos. O **Doom Slayer** observava o rapaz pelo monitor térmico. — **"Ele está começando a sentir-nos"**, murmurou o Slayer.
 
 ### **O Retorno ao Japão**
 
@@ -1844,7 +1844,7 @@ Ela descreveu o massacre. Como as casas foram reduzidas a cinzas e como ela viu 
 
 Yuuki olhou para as mãos de Kyouka, que tremiam ligeiramente de fúria contida. Ele deu um passo à frente e, com uma seriedade que surpreendeu a Capitã, respondeu: — "Eu estarei lá, Kyouka. Não importa o tamanho desse monstro. Se ele aparecer, nós vamos derrubá-lo. Eu prometo."
 
-Kyouka olhou para Yuuki e sentiu uma ponta de esperança que não sentia há anos. Mal sabiam eles que, nos registos da Baluarte, o **Onihorn** já estava marcado com um X vermelho. Se aquele monstro cruzasse o caminho da Hegemonia, não restaria nada dele para contar a história.
+Kyouka olhou para Yuuki e sentiu uma ponta de esperança que não sentia há anos. Mal sabiam eles que, nos registros da Baluarte, o **Onihorn** já estava marcado com um X vermelho. Se aquele monstro cruzasse o caminho da Hegemonia, não restaria nada dele para contar a história.
 
 ## **Capítulo 60: Laços de Sangue e Chuva de Fogo**
 
@@ -1854,25 +1854,25 @@ O cenário na dimensão de Mato era de puro pânico. **Yuuki Wakura**, transform
 
 ### **O Momento Crítico**
 
-Aoba avançou com uma velocidade que as Capitãs não conseguiram acompanhar. Ela agarrou Yuuki, olhando-o nos olhos com uma mistura de saudade e selvajaria. Kyouka, vendo o seu subordinado em perigo e percebendo que a sua habilidade *Slave* estava a chegar ao limite, tomou uma decisão drástica.
+Aoba avançou com uma velocidade que as Capitãs não conseguiram acompanhar. Ela agarrou Yuuki, olhando-o nos olhos com uma mistura de saudade e selvajaria. Kyouka, vendo o seu subordinado em perigo e percebendo que a sua habilidade *Slave* estava chegando ao limite, tomou uma decisão drástica.
 
 Com um movimento rápido da sua lâmina, Kyouka **cortou o próprio cabelo**, um ato simbólico de sacrifício de energia para libertar Yuuki do pacto momentaneamente e permitir que ele recuasse antes de ser consumido pela influência da forma Shuuki.
 
 — "Yuuki\! Recua agora\!", gritou Kyouka, caindo de joelhos pela exaustão.
 
-Mas a horda de milhares de Shuukis estava a fechar o cerco. As garotas do 7º Esquadrão estavam prontas para um último esforço desesperado, crentes que aquele seria o fim. Elas não sabiam que, acima das nuvens roxas, a **Baluarte** tinha decidido que a observação terminou.
+Mas a horda de milhares de Shuukis estava fechando o cerco. As garotas do 7º Esquadrão estavam prontas para um último esforço desesperado, crentes que aquele seria o fim. Elas não sabiam que, acima das nuvens roxas, a **Baluarte** tinha decidido que a observação terminou.
 
 ### **A Chegada da Baluarte**
 
-O céu de Mato não apenas escureceu; ele tremeu. O som de motores a jato supersónicos rasgou o ar.
+O céu de Mato não apenas escureceu; ele tremeu. O som de motores a jato supersônicos rasgou o ar.
 
-— **"Aqui é a Equipe Delta. Iniciando suporte de fogo. Saiam da zona de impacto\!"**, a voz de **Hajime Nagumo** ecoou por todos os rádios das Capitãs, sobrepondo-se às frequências do Corpo Antidemónio.
+— **"Aqui é a Equipe Delta. Iniciando suporte de fogo. Saiam da zona de impacto\!"**, a voz de **Hajime Nagumo** ecoou por todos os rádios das Capitãs, sobrepondo-se às frequências do Corpo Antidemônio.
 
 Dois **Pelicans** da Baluarte mergulharam das nuvens em alta velocidade. As metralhadoras laterais de calibre grosso começaram a cantar, criando um corredor de morte que despedaçava centenas de Shuukis em segundos. O fogo era tão intenso que o chão de Mato começou a vitrificar.
 
 ### **O Resgate**
 
-Um dos Pelicans pairou a poucos metros do solo, criando um vendaval de poeira. A rampa traseira abriu-se, revelando o **Doom Slayer** com a sua metralhadora giratória preparada e **Hajime** com o seu braço protético a brilhar em carmesim.
+Um dos Pelicans pairou a poucos metros do solo, criando um vendaval de poeira. A rampa traseira abriu-se, revelando o **Doom Slayer** com a sua metralhadora giratória preparada e **Hajime** com o seu braço protético brilhando em carmesim.
 
 — **"SUBAM AGORA\!"**, ordenou o Slayer, a sua voz trovejando acima do caos.
 

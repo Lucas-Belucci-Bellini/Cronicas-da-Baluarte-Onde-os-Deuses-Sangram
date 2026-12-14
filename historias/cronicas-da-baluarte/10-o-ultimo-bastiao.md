@@ -460,7 +460,7 @@ Kong carregou seu braço tecnológico — abençoado pelos Adeptos Mechanicus �
 
 **4\. O Desmantelamento** O impacto foi o fim. O soco de Kong, combinado com as lâminas de Kratos rasgando os sistemas internos e Dante cortando as conexões vitais, forçou o Devastator a se desmembrar. Os sete Constructicons foram arremessados para direções opostas, voltando às suas formas individuais, apenas para serem recebidos pelos pés de Godzilla ou pelo machado de Kong.
 
-**5\. A Vantagem Final** Com o maior guerreiro dos Decepticons destruído, o átrio tornou-se um corredor de morte para os batedores restantes. Kratos pousou no chão, o sangue negro dos robôs cobrindo sua pele pálida. Ele olhou para o Slayer, que estava perto do portão interno. — *"O caminho está livre, Matador. Vá. Nós cuidamos do que restou aqui em baixo."*
+**5\. A Vantagem Final** Com o maior guerreiro dos Decepticons destruído, o átrio tornou-se um corredor de morte para os batedores restantes. Kratos pousou no chão, o sangue negro dos robôs cobrindo sua pele pálida. Ele olhou para o Slayer, que estava perto do portão interno. — *"O caminho está livre, Matador. Vá. Nós cuidamos do que restou aqui embaixo."*
 
 Dante, guardando a Rebellion e fazendo um gesto de "rock n' roll" para a Equipe ALFA, limpou o óleo do rosto. — "Seja rápido, Slayer. Eu quero ver o Megatron chorar antes do jantar."
 

@@ -1364,7 +1364,7 @@ O *Baluarte-Alpha* pairava diante das ruínas de uma civilização que existiu a
 
 Dentro do submarino, a tensão era palpável. **Isaac Clarke** e o **Master Chief** finalizavam a calibração da ogiva nuclear, mas não era uma montagem comum. A bomba estava envolta por bobinas de energia Argent e estabilizadores de campo da Militech.
 
-— "A teoria é simples, mas a execução é um pesadelo," — explicou Isaac Clarke, suando dentro do seu fato de engenharia. — "Se detonarmos apenas a ogiva, a explosão espalha-se e o Godzilla absorve apenas 30%. O resto implode o templo. Mas, com os portais de curto alcance da Baluarte, vamos criar uma 'Bolha de Confinamento Argent'."
+— "A teoria é simples, mas a execução é um pesadelo," — explicou Isaac Clarke, suando dentro do seu traje de engenharia. — "Se detonarmos apenas a ogiva, a explosão espalha-se e o Godzilla absorve apenas 30%. O resto implode o templo. Mas, com os portais de curto alcance da Baluarte, vamos criar uma 'Bolha de Confinamento Argent'."
 
 O **Doom Slayer** observava o holograma do plano. — **"O portal vai comprimir a explosão. Toda a energia da fissão será convertida em radiação pura e injetada diretamente no sistema circulatório dele. Ele não vai apenas acordar... ele vai entrar em combustão nuclear."**
 
@@ -1372,11 +1372,11 @@ O **Doom Slayer** observava o holograma do plano. — **"O portal vai comprimir 
 
 — **"V (Cyberpunk), activa o link satélite,"** — ordenou o Slayer.
 
-Na ponte de comando, V acionou os comandos. — "Link estabelecido. Temos um portal de saída sincronizado em Washington D.C., exatamente acima do ninho do Ghidorah. Assim que a bolha colapsar aqui em baixo, o excesso de radiação gama será 'cuspido' pelo portal em D.C. Vai ser como uma descarga de plasma solar na cara daquela hidra alienígena."
+Na ponte de comando, V acionou os comandos. — "Link estabelecido. Temos um portal de saída sincronizado em Washington D.C., exatamente acima do ninho do Ghidorah. Assim que a bolha colapsar aqui embaixo, o excesso de radiação gama será 'cuspido' pelo portal em D.C. Vai ser como uma descarga de plasma solar na cara daquela hidra alienígena."
 
 Serizawa aproximou-se da ogiva. Ele sabia que alguém teria de armar o detonador manualmente se o sistema automático falhasse devido à pressão extrema. No filme, seria o seu sacrifício, mas aqui, as regras eram outras.
 
-— "Doutor, eu sei o que está a pensar," — disse o Master Chief, colocando a mão no ombro de Serizawa. — "Mas temos drones e Jaegers. Não precisa de ser uma viagem de ida."
+— "Doutor, eu sei o que está pensando," — disse o Master Chief, colocando a mão no ombro de Serizawa. — "Mas temos drones e Jaegers. Não precisa de ser uma viagem de ida."
 
 — "O Godzilla precisa de sentir a presença de um aliado, Chief," — respondeu Serizawa, com uma calma profunda. — "Ele não confia em máquinas. Ele confia na intenção."
 

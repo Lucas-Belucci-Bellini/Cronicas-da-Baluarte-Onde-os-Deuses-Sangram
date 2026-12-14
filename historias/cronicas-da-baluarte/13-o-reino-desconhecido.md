@@ -30,7 +30,7 @@ A guerra havia começado. E o destino de Vorn acabara de ser selado.
 
 A planície de Dinant estava mergulhada num nevoeiro espesso que parecia engolir os sons dos cascos dos cavalos. Vorn cavalgava na vanguarda do seu pequeno destacamento de Alsace, com o arco preto atravessado no peito. O instinto de caçador, apurado nas florestas do seu território, fazia os seus pelos da nuca arrepiar.
 
-— Senhor Vorn, o nevoeiro está a ficar demasiado denso — comentou um dos soldados. — Não deveríamos esperar pelo resto do exército de Brune?
+— Senhor Vorn, o nevoeiro está ficando demasiado denso — comentou um dos soldados. — Não deveríamos esperar pelo resto do exército de Brune?
 
 Vorn não teve tempo de responder. Um súbito redemoinho de vento cortou a névoa, dissipando-a violentamente. O que surgiu diante deles não era um exército, mas uma visão que parecia saída das lendas mais antigas.
 
@@ -618,7 +618,7 @@ O satélite continuava sua órbita silenciosa, um olho mecânico vigiando o mund
 
 O céu sobre o Reino de Zhcted ainda parecia vibrar com a memória do rastro de fogo deixado pelo satélite. No Principado de Olmutz, **Ludmila Lourie**, a Vanadis da Neve, observava o horizonte sul com uma expressão que misturava cautela e fúria.
 
-— Uma arma? Uma mensagem dos deuses? — murmurava Mila, apertando o cabo da sua lança dragónica, *Laviás*. — Seja o que for, veio de Alsace. Veio de Vorn.
+— Uma arma? Uma mensagem dos deuses? — murmurava Mila, apertando o cabo da sua lança dragônica, *Laviás*. — Seja o que for, veio de Alsace. Veio de Vorn.
 
 Ela não foi a única a notar. Em poucos dias, mensageiros de todas as sete Vanadis cruzaram as fronteiras. O Rei de Brune, aterrorizado por Thenardier, exigia a rendição de Vorn. Zhcted, por outro lado, temia que Ellen e Vorn tivessem encontrado um poder que tornasse as Vanadis obsoletas.
 
@@ -630,7 +630,7 @@ Na **Base Zero**, Vorn analisava os dados no centro de comando. O **Master Chief
 
 Vorn olhou para o mapa holográfico global, agora perfeitamente detalhado pelo novo satélite. Ele viu não apenas as tropas de Mila, mas também os movimentos sombrios de Muozinel ao sul e as frotas inimigas escondidas.
 
-— Chief, se tentarmos esconder a verdade, eles vão lutar contra nós por medo — disse Vorn, tomando uma decisão. — Mas se mostrarmos o que temos, eles podem lutar *connosco* por necessidade.
+— Chief, se tentarmos esconder a verdade, eles vão lutar contra nós por medo — disse Vorn, tomando uma decisão. — Mas se mostrarmos o que temos, eles podem lutar *conosco* por necessidade.
 
 Vorn enviou uma mensagem através dos drones de comunicação, interceptando Mila antes que ela cruzasse o rio. O convite era direto: **Uma cimeira na Base Zero.**
 
@@ -640,15 +640,15 @@ Dias depois, Mila chegou aos portões da base. Ela não veio sozinha; **Sophie**
 
 — Bem-vinda ao futuro, Mila — respondeu Ellen, saindo da base ao lado de Vorn. — Este não é um forte de Brune. É o coração da Aliança.
 
-Vorn deu um passo à frente, não como o prisioneiro que elas conheceram, mas como o líder daquele novo Reino Desconhecido. — Entrem. Vou mostrar-vos por que razão o céu pegou fogo... e por que razão o mundo que vocês conhecem está prestes a mudar para sempre.
+Vorn deu um passo à frente, não como o prisioneiro que elas conheceram, mas como o líder daquele novo Reino Desconhecido. — Entrem. Vou mostrar a vocês por que o céu pegou fogo... e por que razão o mundo que vocês conhecem está prestes a mudar para sempre.
 
 Mila e Sophie trocaram olhares de incerteza, mas seguiram Vorn para dentro da montanha. Elas não sabiam, mas ao cruzarem aqueles portões, a era da cavalaria medieval tinha acabado de dar lugar à era da tecnologia interdimensional.
 
 ### **Capítulo 22: Diplomacia sob a Sombra do Titã**
 
-A entrada das Vanadis na Base Zero foi marcada por um silêncio reverencial e aterrorizante. Mila e Sophie caminhavam por corredores de metal escovado, onde luzes brancas e frias substituíam as tochas de castelo. O som rítmico de ventiladores e o pulsar eletrónico dos servidores criavam uma música estranha para os seus ouvidos.
+A entrada das Vanadis na Base Zero foi marcada por um silêncio reverencial e aterrorizante. Mila e Sophie caminhavam por corredores de metal escovado, onde luzes brancas e frias substituíam as tochas de castelo. O som rítmico de ventiladores e o pulsar eletrônico dos servidores criavam uma música estranha para os seus ouvidos.
 
-— Eleonora, isto não parece mais o mundo que conhecemos — sussurrou Sophie, os seus olhos cor de mel fixos nos ecrãs de monitorização.
+— Eleonora, isto não parece mais o mundo que conhecemos — sussurrou Sophie, os seus olhos cor de mel fixos nas telas de monitoramento.
 
 Vorn conduziu-as até ao coração do complexo: a Sala de Comando Global. No centro, uma mesa holográfica projetava o globo terrestre.
 
@@ -658,13 +658,13 @@ Vorn conduziu-as até ao coração do complexo: a Sala de Comando Global. No cen
 
 Com um gesto, Vorn deu ordens à IA. O holograma deu um zoom vertiginoso, atravessando as nuvens até focar no castelo de Mila em Olmutz. A imagem era tão nítida que podiam ver os cavalos nos estábulos.
 
-— Como ousaste?\! — Mila saltou para a frente, a sua mão alcançando o cabo de *Laviás*. — Estás a espiar as minhas terras? Estás a vigiar o meu povo como se fosses um deus?
+— Como ousaste?\! — Mila saltou para a frente, a sua mão alcançando o cabo de *Laviás*. — Estás espiando as minhas terras? Estás vigiando o meu povo como se fosses um deus?
 
-— Não é sobre vigilância, é sobre sobrevivência — interveio o **Master Chief**, saindo das sombras. A sua armadura verde refletia o brilho azul do holograma. — Enquanto vocês lutam por fronteiras de papel, ameaças que não conseguem ver estão a mover-se.
+— Não é sobre vigilância, é sobre sobrevivência — interveio o **Master Chief**, saindo das sombras. A sua armadura verde refletia o brilho azul do holograma. — Enquanto vocês lutam por fronteiras de papel, ameaças que não conseguem ver estão se movendo.
 
 Vorn mudou o foco para o sul, para o Reino de Muozinel. No mapa térmico, milhares de pontos vermelhos moviam-se como uma praga.
 
-— Eles estão a reunir-se para uma invasão total. Estão a usar rotas ocultas que nenhum batedor de Zhcted conseguiria encontrar — explicou Vorn. — O satélite não serve para vos controlar, Mila. Serve para garantir que ninguém mais seja apanhado de surpresa, como eu fui em Alsace.
+— Eles estão se reunindo para uma invasão total. Estão usando rotas ocultas que nenhum batedor de Zhcted conseguiria encontrar — explicou Vorn. — O satélite não serve para vos controlar, Mila. Serve para garantir que ninguém mais seja apanhado de surpresa, como eu fui em Alsace.
 
 Sophie aproximou-se da mesa, fascinada. — Se todos pudermos ver isto... as guerras entre nós deixam de fazer sentido. Ninguém pode esconder um exército.
 
@@ -858,7 +858,7 @@ Lá fora, o **Doom Slayer** ouviu a ordem. Ele apenas recarregou sua arma e olho
 
 A ordem de Vorn ressoou como um trovão. Gara Dova, agora sob o controle da Aliança, transformou-se num centro de mobilização massiva. O céu de Brune, antes dominado apenas por pássaros e dragões, foi cortado pelas silhuetas prateadas da **Equipe Echo (F-35)**, cujas turbinas rugiam como feras mecânicas.
 
-No solo, a visão era de puro pavor para qualquer senhor feudal. A **Equipe Charlie**, com os seus tanques **Abrams** e **T-90MS**, liderava a coluna, esmagando a vegetação e abrindo caminho por estradas que nunca haviam visto uma roda de borracha. Atrás deles, os **Jaegers da Equipe Hotel** marchavam. Cada passo de **Gipsy Danger** e **Cherno Alpha** fazia a terra tremer num raio de quilómetros, um aviso visual de que a era dos castelos de pedra tinha acabado.
+No solo, a visão era de puro pavor para qualquer senhor feudal. A **Equipe Charlie**, com os seus tanques **Abrams** e **T-90MS**, liderava a coluna, esmagando a vegetação e abrindo caminho por estradas que nunca haviam visto uma roda de borracha. Atrás deles, os **Jaegers da Equipe Hotel** marchavam. Cada passo de **Gipsy Danger** e **Cherno Alpha** fazia a terra tremer num raio de quilômetros, um aviso visual de que a era dos castelos de pedra tinha acabado.
 
 Vorn cavalgava ao lado de Ellen e Mila, mas o seu olhar estava fixo no horizonte tático projetado no seu visor. Roland não era um inimigo comum; os satélites detetavam distorções na realidade ao redor do seu acampamento — uma névoa púrpura que parecia "engolir" os sinais de radar.
 
@@ -866,9 +866,9 @@ Vorn cavalgava ao lado de Ellen e Mila, mas o seu olhar estava fixo no horizonte
 
 A marcha atingiu o seu ponto crítico ao entrar no Vale de Artois. O ar tornou-se pesado, com cheiro a ozono e podridão. Roland tinha erguido tótems de magia negra que criavam uma "Zona Morta" para comunicações simples.
 
-— A minha magia está a ser drenada — avisou Ellen, apertando o cabo de *Arifar*. — Roland está a usar a terra como uma esponja para a nossa energia.
+— A minha magia está sendo drenada — avisou Ellen, apertando o cabo de *Arifar*. — Roland está usando a terra como uma esponja para a nossa energia.
 
-Vorn olhou para o **Master Chief**, que liderava a infantaria da UNSC. — Chief, usem munição não-eletrónica se os visores falharem.
+Vorn olhou para o **Master Chief**, que liderava a infantaria da UNSC. — Chief, usem munição não-eletrônica se os visores falharem.
 
 — Entendido, Senhor Vorn. Mantendo formação de falange — respondeu o Spartan.
 
@@ -904,7 +904,7 @@ Vorn caiu de joelhos. O corte no seu peito não sangrava vermelho, mas sim uma s
 
 A retirada de Roland foi forçada por um bombardeio orbital cinético da Aliança, mas o preço foi alto. Em menos de trinta minutos, a **Equipe Hotel** e os engenheiros da Aliança construíram o **Baluarte**, uma base médica fortificada com campos de força de negação mágica.
 
-Vorn foi colocado numa cápsula de recuperação de alta tecnologia. **Rin Tohsaka** e os médicos da UNSC trabalhavam freneticamente. — A lâmina estava envenenada com "Erosão de Alma" — explicou Rin a uma Ellen desesperada. — A tecnologia cura a carne, mas o espírito dele está a ser puxado para o arco.
+Vorn foi colocado numa cápsula de recuperação de alta tecnologia. **Rin Tohsaka** e os médicos da UNSC trabalhavam freneticamente. — A lâmina estava envenenada com "Erosão de Alma" — explicou Rin a uma Ellen desesperada. — A tecnologia cura a carne, mas o espírito dele está sendo puxado para o arco.
 
 ### **Capítulo 34: O Chamado do Templo**
 
@@ -912,7 +912,7 @@ Dois dias depois, enquanto o acampamento ainda estava em alerta máximo, o monit
 
 Sem dizer uma palavra, Vorn levantou-se. Ele ignorou os curativos e o ferimento que ainda supurava sombra. Ele pegou o Arco Preto, que vibrava numa frequência inaudível para humanos.
 
-Ele saiu da enfermaria e começou a caminhar em direção a um templo em ruínas que o satélite tinha marcado como "Anomalia Energética" nas proximidades. O **Doom Slayer**, encostado num tanque Abrams desativado, abriu os olhos e começou a segui-lo à distância, com a mão no punho da sua espada *Crucible*. Ele sabia que o que estava a acontecer não era biológico.
+Ele saiu da enfermaria e começou a caminhar em direção a um templo em ruínas que o satélite tinha marcado como "Anomalia Energética" nas proximidades. O **Doom Slayer**, encostado num tanque Abrams desativado, abriu os olhos e começou a segui-lo à distância, com a mão no punho da sua espada *Crucible*. Ele sabia que o que estava acontecendo não era biológico.
 
 ---
 
@@ -926,7 +926,7 @@ Titta flutuou do chão, os seus olhos tornando-se poços de escuridão absoluta.
 
 ### **Capítulo 36: O Acordar do Caçador**
 
-Vorn, ainda sob o efeito do transe e da perda de sangue, caiu de joelhos, sentindo a sua própria alma ser sugada pela ligação com Titta e o Arco. Ele estava a ser consumido. As memórias de todos os antigos portadores do arco começaram a esmagar a sua mente.
+Vorn, ainda sob o efeito do transe e da perda de sangue, caiu de joelhos, sentindo a sua própria alma ser sugada pela ligação com Titta e o Arco. Ele estava sendo consumido. As memórias de todos os antigos portadores do arco começaram a esmagar a sua mente.
 
 — *Renda-se à escuridão, Tigrevurmud...* — sussurravam as vozes.
 
@@ -1112,9 +1112,9 @@ A Nexus era uma visão que desafiava a sanidade de qualquer habitante de Brune. 
 
 Tigre aproximou-se da prisioneira. O silêncio na sala era cortado apenas pelo zumbido dos servidores. Como no passado, mas em um cenário radicalmente diferente, ele a questionou com severidade.
 
-— Usaste um nome que poucos conhecem. Fizeste exigências que apenas alguém com conhecimento profundo da minha linhagem faria — disse Tigre, mantendo a distância. — Quem és tu e por que as forças de Charles estão a interferir em Alsace?
+— Usaste um nome que poucos conhecem. Fizeste exigências que apenas alguém com conhecimento profundo da minha linhagem faria — disse Tigre, mantendo a distância. — Quem és tu e por que as forças de Charles estão interferindo em Alsace?
 
-Loire Bastien olhou ao redor, maravilhada e aterrorizada pela tecnologia. Ela fixou os olhos em Tigre e, com uma voz trémula mas digna, revelou a verdade que mudaria o destino de Brune. Ela não era apenas uma guerreira; era a **Princesa Regin Estelle**, a herdeira que todos julgavam morta em Dinant. Para provar a sua linhagem, ela narrou com detalhes a memória da ave caçada e da refeição quente nas montanhas de Vincennes, um segredo que só ela e Tigre partilhavam.
+Loire Bastien olhou ao redor, maravilhada e aterrorizada pela tecnologia. Ela fixou os olhos em Tigre e, com uma voz trêmula mas digna, revelou a verdade que mudaria o destino de Brune. Ela não era apenas uma guerreira; era a **Princesa Regin Estelle**, a herdeira que todos julgavam morta em Dinant. Para provar a sua linhagem, ela narrou com detalhes a memória da ave caçada e da refeição quente nas montanhas de Vincennes, um segredo que só ela e Tigre partilhavam.
 
 #### **O Poder da Aliança**
 
@@ -1204,7 +1204,7 @@ Os preparativos para a incursão estavam em andamento quando as comunicações d
 
 — Milorde Vorn... Slayer... — a voz de Mashas falhava. — A capital, Artesium... o Duque Ganelon enlouqueceu. Ele ordenou que os seus homens queimassem a própria capital antes de fugir. O centro da cidade é um mar de chamas, e Ganelon desapareceu nas profundezas.
 
-Regin soltou um grito abafado, levando as mãos à boca. A ideia da sua herança estar a ser reduzida a cinzas por um traidor era insuportável.
+Regin soltou um grito abafado, levando as mãos à boca. A ideia da sua herança estar sendo reduzida a cinzas por um traidor era insuportável.
 
 O **Slayer** nem sequer desviou o olhar do mapa tático. O seu silêncio era mais pesado que qualquer grito de raiva.
 
@@ -1222,7 +1222,7 @@ Ao chegarem perto da zona da Praça Central, o cenário mudou. O fogo não era a
 
 — O Duque Thenardier — avisou Regin, apontando para as barricadas de ferro que bloqueavam o acesso ao Templo de Mosha. — Ele está ali. Ele sabe sobre Saint-Groel\!
 
-De facto, Thenardier não tinha fugido como Ganelon. Ele tinha montado uma defesa desesperada. Sabendo que se Regin tocasse na Durandal o seu poder acabaria, ele mobilizou a sua guarda de elite e mercenários, bloqueando o caminho para a Gruta Sagrada.
+De fato, Thenardier não tinha fugido como Ganelon. Ele tinha montado uma defesa desesperada. Sabendo que se Regin tocasse na Durandal o seu poder acabaria, ele mobilizou a sua guarda de elite e mercenários, bloqueando o caminho para a Gruta Sagrada.
 
 #### **O Embate nos Portões**
 
@@ -1244,7 +1244,7 @@ Os soldados de Thenardier entraram em pânico. A besta de três cabeças (confor
 
 O Slayer deu um passo à frente, a **Super Escopeta** estalando ao ser carregada. Ele olhou para Thenardier e depois para o monstro.
 
-— Chief, Titus... mantenham o perímetro. Tigre, proteja a garota — o Slayer avançou sozinho em direção ao dragão. — O Duque pode escolher: ou morre pelo monstro, ou luta connosco para que possamos entrar. Mas a porta de Saint-Groel vai ser aberta.
+— Chief, Titus... mantenham o perímetro. Tigre, proteja a garota — o Slayer avançou sozinho em direção ao dragão. — O Duque pode escolher: ou morre pelo monstro, ou luta conosco para que possamos entrar. Mas a porta de Saint-Groel vai ser aberta.
 
 O capítulo encerra com o Slayer saltando sobre a cabeça do Dragão Negro, enquanto as metralhadoras dos blindados da Aliança começam a cuspir chumbo contra a fera, transformando o local sagrado num campo de batalha apocalíptico onde a magia antiga e a tecnologia moderna colidem violentamente.
 
@@ -1278,7 +1278,7 @@ Tigre, Regin e o Master Chief seguiram o Slayer através dos túneis de Saint-Gr
 
 Ao chegarem ao centro da câmara, a **Durandal** brilhava num pedestal de pedra branca. A espada não era apenas uma arma; era um dispositivo de autenticação biológica.
 
-Regin aproximou-se, o coração a bater com força. — Se eu falhar... — sussurrou ela.
+Regin aproximou-se, o coração batendo com força. — Se eu falhar... — sussurrou ela.
 
 — Tu não vais falhar — disse Tigre, colocando a mão no ombro dela. — Tu és o que Brune precisa para que este massacre termine.
 
@@ -1492,7 +1492,7 @@ Para o Slayer, a privacidade da liderança política era uma questão de seguran
 
 A noite caiu sobre Alsace, trazendo um céu estrelado que competia com as luzes da base da Aliança. Diante da porta principal da casa, o grupo se reuniu. O clima era de uma tensão diferente; não a tensão do medo da morte, mas a tensão do que o futuro reservava para o "Harém Real" que a história estava moldando.
 
-Tigre, agora Rei de facto ao lado de Regin e protetor das Vanadis, parou no umbral da porta. Ele olhou para as mulheres que lutaram ao seu lado: **Regin, Eleonora, Ludmila, Sofya, Elizaveta, Olga, Lim e Titta.** Cada uma delas tinha um vínculo inquebrável com ele, forjado no sangue e na pólvora.
+Tigre, agora Rei de fato ao lado de Regin e protetor das Vanadis, parou no umbral da porta. Ele olhou para as mulheres que lutaram ao seu lado: **Regin, Eleonora, Ludmila, Sofya, Elizaveta, Olga, Lim e Titta.** Cada uma delas tinha um vínculo inquebrável com ele, forjado no sangue e na pólvora.
 
 — Já passamos por guerras, dragões e traições — disse Tigre, sua voz firme mas suave. — Esta noite, não haverá política, nem estratégias, nem ordens. Apenas nós.
 

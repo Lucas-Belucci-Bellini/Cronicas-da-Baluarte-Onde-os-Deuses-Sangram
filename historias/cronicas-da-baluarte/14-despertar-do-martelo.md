@@ -160,7 +160,7 @@ Asagi recuou com a cadeira, o rosto pálido. — Quem... quem é você? O que vo
 
 Na tela, um cronômetro surgiu. Números vermelhos gigantes começaram a descer: **00:59:59**.
 
-— *"Vou deixar este temporizador ativo em todos os ecrãs de Itogami"* — continuou Shockwave. — *"Para que a sua espécie possa processar o fim da sua era com a devida ordem. Quando o timer atingir o zero, o portal estabiliza. Diga ao seu Progenitor para se preparar. O Slayer não gosta de atrasos."*
+— *"Vou deixar este temporizador ativo em todos as telas de Itogami"* — continuou Shockwave. — *"Para que a sua espécie possa processar o fim da sua era com a devida ordem. Quando o timer atingir o zero, o portal estabiliza. Diga ao seu Progenitor para se preparar. O Slayer não gosta de atrasos."*
 
 A conexão caiu. Asagi olhou pela janela e viu que, nos grandes telões publicitários de Itogami, onde antes passavam anúncios de perfumes e animes, agora brilhava o mesmo cronômetro vermelho.
 
@@ -1206,7 +1206,7 @@ Acima deles, onde deveria haver o vazio azul do céu ou o negro do espaço, havi
 
 — "Onii-sama, olhe a água...", murmurou **Miyuki**, apontando para uma cascata gigantesca que despencava de um rochedo no continente superior.
 
-O fenômeno era hipnotizante. A água caía em uma linha vertical perfeita, mas, ao atingir o ponto médio do espaço vazio entre os dois solos, ela não continuava a descer. Devido ao encontro das forças gravitacionais opostas de cada lado da Terra Oca, a água se dispersava em uma névoa cintilante que flutuava no centro, formando nuvens de vapor que nunca atingiam o "chão" onde eles estavam. Era um sistema hidrológico que desafiava milênios de ciência da superfície.
+O fenômeno era hipnotizante. A água caía em uma linha vertical perfeita, mas, ao atingir o ponto médio do espaço vazio entre os dois solos, ela não continuava descendo. Devido ao encontro das forças gravitacionais opostas de cada lado da Terra Oca, a água se dispersava em uma névoa cintilante que flutuava no centro, formando nuvens de vapor que nunca atingiam o "chão" onde eles estavam. Era um sistema hidrológico que desafiava milênios de ciência da superfície.
 
 — "A gravidade aqui é binária", explicou o **Slayer**, surgindo atrás do grupo, sua voz ecoando no quarto de luxo tecnológico. **"O núcleo do planeta não é um sólido, mas um sol artificial de energia pura. Ele empurra tudo para as bordas. O que você vê acima de você é o outro lado da crosta. Se você saltasse daqui sem um propulsor, você cairia até o centro, flutuaria no ponto zero e seria atraído para o lado oposto. Aqui, o conceito de 'queda' depende de para qual solo você aponta seu coração."**
 
@@ -1230,9 +1230,9 @@ Enquanto a noite artificial — um suave tom de índigo profundo que emanava das
 
 **Erika Chiba** estava sentada num sofá de polímero inteligente que se moldava ao seu corpo, observando o brilho das cidades da Baluarte no solo superior. — "Se for para estudar magia e ciência, que seja aqui," — disse ela, com uma sinceridade que raramente mostrava. — "No nosso mundo, somos limitados por tradições, por clãs que guardam segredos e por escolas que nos dividem entre 'flores' e 'ervas daninhas'. Aqui, parece que a própria natureza nos convida a ir mais longe."
 
-**Leo** assentiu, limpando o suor da testa. Ele tinha estado a treinar alguns movimentos básicos de combate e sentia-se mais forte, como se a gravidade binária estivesse a fortalecer as suas fibras musculares a cada segundo. — "É verdade. Lá fora, aprender parece uma obrigação para servir o exército ou a família. Aqui, sinto que aprender é... divertido. É como se estivéssemos a descobrir os segredos do universo em vez de apenas decorar fórmulas de CAD."
+**Leo** assentiu, limpando o suor da testa. Ele tinha estado a treinar alguns movimentos básicos de combate e sentia-se mais forte, como se a gravidade binária estivesse fortalecendo as suas fibras musculares a cada segundo. — "É verdade. Lá fora, aprender parece uma obrigação para servir o exército ou a família. Aqui, sinto que aprender é... divertido. É como se estivéssemos descobrindo os segredos do universo em vez de apenas decorar fórmulas de CAD."
 
-O sentimento era contagiante. Até mesmo os estudantes da Terceira Escola, conhecidos pela sua rivalidade feroz, cruzavam os corredores para trocar notas com os alunos de Tatsuya. A barreira do "preconceito de curso" estava a desmoronar-se perante a maravilha da Terra Oca.
+O sentimento era contagiante. Até mesmo os estudantes da Terceira Escola, conhecidos pela sua rivalidade feroz, cruzavam os corredores para trocar notas com os alunos de Tatsuya. A barreira do "preconceito de curso" estava se desmoronando perante a maravilha da Terra Oca.
 
 **Suzune Ichihara**, a estrategista do conselho, anotava observações no seu dispositivo com uma velocidade febril. Ela aproximou-se de Tatsuya, que olhava para o horizonte onde a fauna aérea cruzava os hemisférios. — "Tatsuya-kun, a eficiência educacional deste ambiente é incalculável. Se pudéssemos trazer os nossos laboratórios para cá, o progresso da magia sistemática avançaria décadas num único semestre. Por que é que o Slayer e a Baluarte mantêm este lugar em segredo? Por que não transformar isto no centro de aprendizagem do mundo?"
 
@@ -1242,7 +1242,7 @@ Tatsuya desviou o olhar da imensidão. — "Porque o conhecimento aqui não é a
 
 A conversa espalhou-se como fogo. No refeitório, no ginásio e nos jardins suspensos, o consenso era o mesmo: o mundo que conheciam parecia agora uma caixa de sapatos apertada e empoeirada. Eles tinham provado o futuro, e o desejo de estudar sob a luz do sol artificial da Terra Oca, onde cada lição era uma aventura e cada descoberta desafiava a gravidade, tinha-se tornado a maior ambição daqueles jovens corações.
 
-O Slayer, observando tudo através das câmaras de segurança do QG, comentou para o Master Chief: — **"Eles estão a começar a acordar. Deixaram de ser apenas estudantes de uma escola secundária para se tornarem exploradores de uma nova era."**
+O Slayer, observando tudo através das câmaras de segurança do QG, comentou para o Master Chief: — **"Eles estão começando a acordar. Deixaram de ser apenas estudantes de uma escola secundária para se tornarem exploradores de uma nova era."**
 
 ### **Capítulo 58: O Santuário do Impossível e a Fauna de Titãs**
 
@@ -1346,11 +1346,11 @@ Tatsuya, sentado à mesa da Primeira Escola, olhou para Miyuki e seus amigos. �
 
 A arena de *Speed Shooting* da Terra Oca era uma maravilha da arquitetura gravitacional. Localizada num desfiladeiro entre duas massas de terra suspensas, a "pista" não era horizontal. Os competidores posicionavam-se em plataformas de cristal que flutuavam no ponto zero, o centro exato entre o solo inferior e o solo superior.
 
-Os alvos não eram simples discos de cerâmica. Eram esferas de energia plasmática que surgiam aleatoriamente tanto "em cima" (na floresta do teto) quanto "em baixo" (no vale rochoso). Para um mago da superfície, o cérebro gritava que atirar para o teto era contra a natureza, mas na Terra Oca, o teto era apenas outro chão.
+Os alvos não eram simples discos de cerâmica. Eram esferas de energia plasmática que surgiam aleatoriamente tanto "em cima" (na floresta do teto) quanto "embaixo" (no vale rochoso). Para um mago da superfície, o cérebro gritava que atirar para o teto era contra a natureza, mas na Terra Oca, o teto era apenas outro chão.
 
 **Tatsuya Shiba** estava na área técnica, ajustando os CADs de **Mizuki** e **Honoka**. O Slayer tinha fornecido cartuchos de dados da Baluarte que permitiam aos dispositivos processar a "Gravidade Binária".
 
-— "Lembrem-se", instruiu Tatsuya, a sua voz calma contrastando com o rugido dos motores das naves da UNSC que patrulhavam o exterior. "O vosso projétil não vai cair. Ele vai acelerar em direção ao solo mais próximo após atingir 50 metros. Se o alvo está no teto, apontem com convicção. O mérito aqui não é apenas acertar, é adaptar o vosso cálculo à realidade do planeta."
+— "Lembrem-se", instruiu Tatsuya, a sua voz calma contrastando com o rugido dos motores das naves da UNSC que patrulhavam o exterior. "O seu projétil não vai cair. Ele vai acelerar em direção ao solo mais próximo após atingir 50 metros. Se o alvo está no teto, apontem com convicção. O mérito aqui não é apenas acertar, é adaptar o seu cálculo à realidade do planeta."
 
 No palco de observação, o **Slayer** observava através de um visor tático. Ao seu lado, **Maya Yotsuba** (em holograma) e outros líderes de clãs assistiam com uma mistura de fascínio e medo.
 
@@ -1368,11 +1368,11 @@ A pontuação subiu instantaneamente, quebrando o recorde histórico do concurso
 
 — **"Interessante"**, disse o Slayer. **"Ela usou a energia do núcleo a seu favor. Isso é mérito. Isso é inovação."**
 
-No final da primeira ronda, os estudantes estavam exaustos, mas eletrizados. Eles perceberam que o "Speed Shooting" ali era uma batalha de inteligência espacial. Aqueles que continuavam a tentar lutar como se estivessem no Japão estavam a falhar miseravelmente.
+No final da primeira ronda, os estudantes estavam exaustos, mas eletrizados. Eles perceberam que o "Speed Shooting" ali era uma batalha de inteligência espacial. Aqueles que continuavam a tentar lutar como se estivessem no Japão estavam falhando miseravelmente.
 
 Enquanto Honoka descia da plataforma, ovacionada pelos colegas, ela viu o Slayer acenar levemente com a cabeça. Não foi um sorriso, mas foi o reconhecimento de um guerreiro.
 
-— "Onii-sama, viste aquilo?", perguntou Miyuki, os olhos a brilhar. — "Sim," respondeu Tatsuya. "O Slayer está a observar não apenas a pontuação, mas como eles lidam com o impossível. A próxima prova será ainda mais complexa."
+— "Onii-sama, viste aquilo?", perguntou Miyuki, os olhos brilhando. — "Sim," respondeu Tatsuya. "O Slayer está observando não apenas a pontuação, mas como eles lidam com o impossível. A próxima prova será ainda mais complexa."
 
 ---
 
@@ -1380,7 +1380,7 @@ Enquanto Honoka descia da plataforma, ovacionada pelos colegas, ela viu o Slayer
 
 Com o sucesso da primeira prova, o interesse pela tecnologia da Baluarte atingiu um nível febril. Tatsuya, sob a supervisão do Slayer, abriu uma oficina técnica temporária no QG. Ele começou a demonstrar como fundir o "Aço de Titã" da Terra Oca com os processadores de psions.
 
-— "Este material", explicou Tatsuya aos engenheiros das outras escolas que observavam boquiabertos, "tem uma ressonância natural com o núcleo do planeta. Ao integrá-lo nos vossos CADs, a velocidade de execução da magia não depende apenas da vossa área de cálculo mental, mas da própria pulsação do mundo ao vosso redor."
+— "Este material", explicou Tatsuya aos engenheiros das outras escolas que observavam boquiabertos, "tem uma ressonância natural com o núcleo do planeta. Ao integrá-lo nos seus CADs, a velocidade de execução da magia não depende apenas da sua área de cálculo mental, mas da própria pulsação do mundo ao seu redor."
 
 No entanto, o Slayer lançou o aviso: — **"Estas ferramentas são apenas para aqueles que provarem o seu valor. Não daremos tecnologia de ponta a quem ainda não aprendeu o básico da responsabilidade. Tatsuya, mostra-lhes o que acontece quando o poder é usado sem mérito."**
 
@@ -1737,7 +1737,7 @@ Tatsuya baixou a Railgun, o cano ainda fumegando. Ele havia cumprido sua missão
 
 ### **Capítulo 85: O Despertar do Martelo de Gears — O Halloween Escaldante**
 
-O porto de Yokohama ainda fumegava com os destroços da frota avançada, mas o radar tático do Slayer começou a emitir um alerta carmesim vindo do outro lado do oceano. A Grande Aliança Asiática não estava apenas em retirada; eles estavam a mobilizar a sua força de reserva massiva na **Base Naval de Jinhae**.
+O porto de Yokohama ainda fumegava com os destroços da frota avançada, mas o radar tático do Slayer começou a emitir um alerta carmesim vindo do outro lado do oceano. A Grande Aliança Asiática não estava apenas em retirada; eles estavam mobilizando a sua força de reserva massiva na **Base Naval de Jinhae**.
 
 O Slayer olhou para Tatsuya e depois para o grupo de alunos — Erika, Leo, Mizuki e os outros — que agora ostentavam uma determinação que nenhum exame escolar poderia testar.
 
@@ -1763,7 +1763,7 @@ Era dia 31 de Outubro. Tatsuya conectou os sistemas da Railgun V09 ao satélite 
 
 Tatsuya não usou um projétil comum. Ele utilizou a **Railgun V09** para disparar um vetor de focagem para a sua magia **Material Burst**. A Railgun serviu como o acelerador perfeito para o seu CAD *Third Eye*.
 
-O disparo não foi um som, mas uma vibração que sacudiu as fundações de Yokohama. Um feixe de energia pura foi disparado da Railgun V09, viajando através da ionosfera. A quilómetros de distância, em Jinhae, Tatsuya converteu a matéria de uma bandeira da base inimiga em energia pura.
+O disparo não foi um som, mas uma vibração que sacudiu as fundações de Yokohama. Um feixe de energia pura foi disparado da Railgun V09, viajando através da ionosfera. A quilômetros de distância, em Jinhae, Tatsuya converteu a matéria de uma bandeira da base inimiga em energia pura.
 
 A explosão foi catastrófica. Uma cúpula de luz branca consumiu todo o porto, a base e os navios ancorados. Não sobraram destroços, apenas vapor e silêncio.
 

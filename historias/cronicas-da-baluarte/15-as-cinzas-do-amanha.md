@@ -41,11 +41,11 @@ O portão fechou-se atrás deles. Yokohama era agora uma fortaleza, a escola era
 
 ### **Capítulo 2: O Intercâmbio das Sombras e a Chegada de Lina**
 
-O Aeroporto Internacional de Yokohama não era mais o mesmo. Sob a gestão da Baluarte, o terminal de desembarque parecia uma mistura de centro de convenções futurista e posto avançado militar. No topo da torre de controlo, o **Slayer** observava o avião da USNA tocar a pista. Ao seu lado, o **Master Chief** monitorizava as leituras térmicas.
+O Aeroporto Internacional de Yokohama não era mais o mesmo. Sob a gestão da Baluarte, o terminal de desembarque parecia uma mistura de centro de convenções futurista e posto avançado militar. No topo da torre de controle, o **Slayer** observava o avião da USNA tocar a pista. Ao seu lado, o **Master Chief** monitorava as leituras térmicas.
 
 — *"Os sensores detetaram uma flutuação de psions acima do normal no setor executivo da aeronave"*, informou o Chief. *"É ela. Angelina Kudou Shields. A inteligência da USNA acredita que o programa de intercâmbio com Shizuku Kitayama foi um movimento de mestre."*
 
-O Slayer soltou um rosnado metálico. — **"Eles acham que estão a trocar peças num tabuleiro. Não sabem que o tabuleiro agora respira. Nada entra aqui — seja de metal, carne ou espírito — sem a minha permissão. Se ela está aqui, é porque eu quero ver até onde a USNA está disposta a cair."**
+O Slayer soltou um rosnado metálico. — **"Eles acham que estão trocando peças num tabuleiro. Não sabem que o tabuleiro agora respira. Nada entra aqui — seja de metal, carne ou espírito — sem a minha permissão. Se ela está aqui, é porque eu quero ver até onde a USNA está disposta a cair."**
 
 ---
 
@@ -53,7 +53,7 @@ O Slayer soltou um rosnado metálico. — **"Eles acham que estão a trocar peç
 
 Lina saiu da aeronave tentando manter a postura de uma adolescente comum, mas os seus instintos de comandante da unidade STARS estavam em alerta máximo. Assim que colocou os pés no solo de Yokohama, sentiu um peso invisível. Não era apenas gravidade; era a autoridade da Baluarte.
 
-No saguão, ela foi recebida por um grupo que a deixou paralisada por um segundo. Não eram apenas funcionários da escola. À frente do comité de receção estavam **Tatsuya Shiba** e **Miyuki**, ladeados por membros das **Equipes ALFA e BRAVO**.
+No saguão, ela foi recebida por um grupo que a deixou paralisada por um segundo. Não eram apenas funcionários da escola. À frente do comitê de recepção estavam **Tatsuya Shiba** e **Miyuki**, ladeados por membros das **Equipes ALFA e BRAVO**.
 
 — "Bem-vinda a Yokohama, Angelina-san," — disse Tatsuya, o seu tom de voz tão neutro que Lina não conseguia ler qualquer intenção. — "Espero que a viagem tenha sido produtiva."
 
@@ -76,7 +76,7 @@ Lina colou o rosto no vidro. O que ela viu desafiava tudo o que o sistema **Eche
 
 — "Este lugar..." — murmurou Lina, genuinamente chocada. — "Como é que vocês mantêm o equilíbrio espiritual aqui embaixo?"
 
-**Anos Voldigoad**, que caminhava casualmente ao lado deles com um livro, respondeu sem olhar para ela: — "Equilíbrio? Não há equilíbrio onde existe uma vontade soberana. Aqui, o Slayer é a lei. Se tentares usar a tua 'Estrela' sem permissão, miúda, o próprio ar que respiras vai tornar-se o teu inimigo."
+**Anos Voldigoad**, que caminhava casualmente ao lado deles com um livro, respondeu sem olhar para ela: — "Equilíbrio? Não há equilíbrio onde existe uma vontade soberana. Aqui, o Slayer é a lei. Se tentares usar a tua 'Estrela' sem permissão, garota, o próprio ar que respiras vai tornar-se o teu inimigo."
 
 Lina engoliu em seco. Ela era a maga mais forte da USNA, a lendária **Angie Sirius**, mas ali, cercada pelas equipes da Baluarte e sob o olhar de Tatsuya, sentia-se como uma criança perdida num arsenal nuclear.
 
@@ -88,17 +88,17 @@ Ao chegarem ao centro de treino principal, o **Slayer** estava à espera deles, 
 
 — **"Escuta bem, Shields"**, a voz do Slayer ecoou, direta e brutal. **"A USNA enviou-te para caçar um fantasma. Mas o que encontraste foi uma fortaleza. Podes assistir às aulas, podes treinar com os meus homens, mas lembra-te: no momento em que tentares transmitir um único bit de dados para o Echelon III sobre o que vês aqui, eu vou saber. E não haverá oceano suficientemente profundo para te esconder."**
 
-Tatsuya aproximou-se de Lina, entregando-lhe um novo CAD de intercâmbio, modificado pela Baluarte. — "Este será o seu terminal de acesso enquanto estiver connosco. Ele monitoriza o uso de magia estratégica. Se os 'Parasitas' que a sua nação deixou escapar aparecerem, este dispositivo será a sua única proteção."
+Tatsuya aproximou-se de Lina, entregando-lhe um novo CAD de intercâmbio, modificado pela Baluarte. — "Este será o seu terminal de acesso enquanto estiver conosco. Ele monitora o uso de magia estratégica. Se os 'Parasitas' que a sua nação deixou escapar aparecerem, este dispositivo será a sua única proteção."
 
-Lina pegou no dispositivo, as mãos a tremer levemente. A missão da USNA de "eliminar ou recrutar" Tatsuya parecia agora uma piada de mau gosto. Ela estava dentro da "gaiola", e pela primeira vez na vida, a predadora sentia-se como a presa.
+Lina pegou no dispositivo, as mãos tremendo levemente. A missão da USNA de "eliminar ou recrutar" Tatsuya parecia agora uma piada de mau gosto. Ela estava dentro da "gaiola", e pela primeira vez na vida, a predadora sentia-se como a presa.
 
-O capítulo termina com Lina a olhar para o céu invertido da Terra Oca, percebendo que o "Scorched Halloween" não foi um evento isolado — foi o aviso de que o mundo tinha um novo dono.
+O capítulo termina com Lina olhando para o céu invertido da Terra Oca, percebendo que o "Scorched Halloween" não foi um evento isolado — foi o aviso de que o mundo tinha um novo dono.
 
 ### **Capítulo 3: O Olhar do Algoz e o Dilema de Sirius**
 
-O sol de novembro em Yokohama parecia filtrar-se de forma diferente através dos novos escudos de dispersão psiónica da Baluarte. No interior do complexo residencial de elite da First High, **Angelina Kudou Shields** — conhecida nas sombras como Angie Sirius — estava sentada diante do seu terminal de comunicação tática da USNA.
+O sol de novembro em Yokohama parecia filtrar-se de forma diferente através dos novos escudos de dispersão psiônica da Baluarte. No interior do complexo residencial de elite da First High, **Angelina Kudou Shields** — conhecida nas sombras como Angie Sirius — estava sentada diante do seu terminal de comunicação tática da USNA.
 
-O ecrã piscava com notificações urgentes do comando central da STARS. Eles exigiam relatórios sobre a infraestrutura da Terra Oca, a identidade do mago de Jinhae e, acima de tudo, a capacidade armamentista da Baluarte. Lina, no entanto, mantinha os dedos afastados do teclado.
+A tela piscava com notificações urgentes do comando central da STARS. Eles exigiam relatórios sobre a infraestrutura da Terra Oca, a identidade do mago de Jinhae e, acima de tudo, a capacidade armamentista da Baluarte. Lina, no entanto, mantinha os dedos afastados do teclado.
 
 — "Informo que, devido às restrições de segurança de nível catastrófico impostas pela administração local, não tenho permissão para transmitir dados técnicos ou sensíveis", digitou Lina, com uma frieza que mascarava o seu nervosismo. "Qualquer tentativa de quebra de protocolo resultará na minha expulsão imediata e na perda do canal diplomático."
 
@@ -108,25 +108,25 @@ Do outro lado, o comando da USNA, embora frustrado, não questionou. Eles sabiam
 
 ### **O Monitoramento Absoluto**
 
-A quilómetros de profundidade, no centro de comando da Terra Oca, o **Doom Slayer** estava parado diante de uma parede de monitores holográficos. O seu visor refletia o rosto de Lina em tempo real. Ele não precisava de microfones; os sensores de pressão atmosférica e vibração da Baluarte traduziam até o ritmo cardíaco da rapariga.
+A quilômetros de profundidade, no centro de comando da Terra Oca, o **Doom Slayer** estava parado diante de uma parede de monitores holográficos. O seu visor refletia o rosto de Lina em tempo real. Ele não precisava de microfones; os sensores de pressão atmosférica e vibração da Baluarte traduziam até o ritmo cardíaco da garota.
 
-**Tatsuya Shiba** entrou na sala, caminhando com a sua habitual calma matemática. Ele observou o Slayer a observar a intercambista.
+**Tatsuya Shiba** entrou na sala, caminhando com a sua habitual calma matemática. Ele observou o Slayer observando a intercambista.
 
-— "Ela está a seguir as tuas regras, por enquanto," — comentou Tatsuya, cruzando os braços. — "Mas ela é uma oficial de elite. A curiosidade e o dever dela vão acabar por falar mais alto. Achas que ela não vai descobrir que cada pensamento que ela tem está a ser filtrado pelos nossos sistemas?"
+— "Ela está seguindo as tuas regras, por enquanto," — comentou Tatsuya, cruzando os braços. — "Mas ela é uma oficial de elite. A curiosidade e o dever dela vão acabar por falar mais alto. Achas que ela não vai descobrir que cada pensamento que ela tem está sendo filtrado pelos nossos sistemas?"
 
 O Slayer não se moveu. O seu silêncio era pesado, preenchido apenas pelo zumbido dos sistemas de suporte de vida. Ele virou ligeiramente o capacete na direção de Tatsuya.
 
-— **"Vai mudar o quê?"**, a voz do Slayer saiu como um trovão baixo e sintetizado. **"Se ela descobrir que está a ser monitorizada, ela apenas terá a confirmação do que já suspeita. A verdade não é o problema dela. O problema dela é a escolha que terá de fazer."**
+— **"Vai mudar o quê?"**, a voz do Slayer saiu como um trovão baixo e sintetizado. **"Se ela descobrir que está sendo monitorada, ela apenas terá a confirmação do que já suspeita. A verdade não é o problema dela. O problema dela é a escolha que terá de fazer."**
 
-O Slayer apontou para um monitor secundário que mostrava leituras térmicas anómalas nos subúrbios de Yokohama — assinaturas que não eram humanas nem mágicas.
+O Slayer apontou para um monitor secundário que mostrava leituras térmicas anômalas nos subúrbios de Yokohama — assinaturas que não eram humanas nem mágicas.
 
-— **"A USNA enviou-a para caçar-te, Tatsuya. Mas os 'Parasitas' que eles deixaram fugir estão a caçar a energia dela. Ela descobrir o monitoramento é irrelevante. O que importa é o que ela fará quando perceber que a nação dela a enviou para aqui como isca, não como caçadora."**
+— **"A USNA enviou-a para caçar-te, Tatsuya. Mas os 'Parasitas' que eles deixaram fugir estão caçando a energia dela. Ela descobrir o monitoramento é irrelevante. O que importa é o que ela fará quando perceber que a nação dela a enviou para aqui como isca, não como caçadora."**
 
 ---
 
 ### **Sombras na Periferia**
 
-Tatsuya analisou os dados. Os Parasitas estavam a aproximar-se da zona residencial dos estudantes. Eles eram atraídos por psions de alta densidade, e Lina, sendo uma Maga de Classe Estratégica, brilhava como um farol na escuridão para aquelas entidades.
+Tatsuya analisou os dados. Os Parasitas estavam se aproximando da zona residencial dos estudantes. Eles eram atraídos por psions de alta densidade, e Lina, sendo uma Maga de Classe Estratégica, brilhava como um farol na escuridão para aquelas entidades.
 
 — "Vais deixá-la lutar sozinha?", perguntou Tatsuya.
 
@@ -136,9 +136,9 @@ Lá em cima, no seu quarto, Lina sentiu um calafrio. Ela não sabia do monitoram
 
 ### **Capítulo 4: O Brilho de Sirius e a Fome do Vazio**
 
-A noite em Yokohama caiu com um silêncio artificial. Nos dormitórios da Primeira Escola, Lina não conseguia dormir. O calafrio que sentira mais cedo não era apenas paranoia; era o seu instinto de combate gritando que ela estava a ser cercada. Ela levantou-se, vestiu o seu traje tático negro e saltou pela janela, movendo-se como uma sombra entre os prédios.
+A noite em Yokohama caiu com um silêncio artificial. Nos dormitórios da Primeira Escola, Lina não conseguia dormir. O calafrio que sentira mais cedo não era apenas paranoia; era o seu instinto de combate gritando que ela estava sendo cercada. Ela levantou-se, vestiu o seu traje tático negro e saltou pela janela, movendo-se como uma sombra entre os prédios.
 
-Ela não sabia, mas a **Equipe ALFA** monitorizava cada batimento cardíaco seu. No centro de comando, o Slayer observava o mapa térmico: três pontos de energia negativa, sem massa física, estavam a convergir para a posição de Lina.
+Ela não sabia, mas a **Equipe ALFA** monitorava cada batimento cardíaco seu. No centro de comando, o Slayer observava o mapa térmico: três pontos de energia negativa, sem massa física, estavam convergindo para a posição de Lina.
 
 — "Os Parasitas encontraram o farol," — murmurou Tatsuya, observando através de um drone furtivo.
 
@@ -148,9 +148,9 @@ Ela não sabia, mas a **Equipe ALFA** monitorizava cada batimento cardíaco seu.
 
 Lina parou num parque industrial deserto. O ar ficou subitamente pesado, e a temperatura caiu dez graus. À sua frente, três silhuetas humanas feitas de uma estática avermelhada e olhos incandescentes emergiram do asfalto.
 
-— "Então vocês são os desertores que a USNA deixou escapar..." — Lina sacou o seu CAD especializado. — "Como Comandante das STARS, eu vou apagar a vossa existência."
+— "Então vocês são os desertores que a USNA deixou escapar..." — Lina sacou o seu CAD especializado. — "Como Comandante das STARS, eu vou apagar a sua existência."
 
-Os Parasitas atacaram simultaneamente. Eles não usavam magia convencional, mas sim ondas de choque que drenavam a vontade de viver e a energia psiónica de qualquer ser vivo. Lina ativou a sua magia de Classe Estratégica, mas de forma contida: **Heavy Metal Burst**. Ela manipulou os iões de metais pesados no ar, criando explosões microscópicas que estilhaçaram a forma física de um dos Parasitas.
+Os Parasitas atacaram simultaneamente. Eles não usavam magia convencional, mas sim ondas de choque que drenavam a vontade de viver e a energia psiônica de qualquer ser vivo. Lina ativou a sua magia de Classe Estratégica, mas de forma contida: **Heavy Metal Burst**. Ela manipulou os iões de metais pesados no ar, criando explosões microscópicas que estilhaçaram a forma física de um dos Parasitas.
 
 No entanto, os outros dois adaptaram-se. Eles não tinham corpos para destruir; eram entidades espirituais. Lina foi forçada a elevar a sua saída de psions ao limite máximo para manter uma barreira de proteção enquanto disparava rajadas de luz solar comprimida.
 
@@ -158,7 +158,7 @@ No entanto, os outros dois adaptaram-se. Eles não tinham corpos para destruir; 
 
 ### **O Preço da Exaustão**
 
-A luta foi brutal. Lina movia-se com uma agilidade sobre-humana, mas cada feitiço que lançava era "mordido" pelos Parasitas. Eles estavam a alimentar-se dela enquanto lutavam.
+A luta foi brutal. Lina movia-se com uma agilidade sobre-humana, mas cada feitiço que lançava era "mordido" pelos Parasitas. Eles estavam se alimentando dela enquanto lutavam.
 
 — "Desapareçam\!" — gritou Lina, libertando uma onda de choque de alta densidade que finalmente dissolveu as últimas duas entidades.
 
@@ -234,7 +234,7 @@ O capítulo termina com Lina levantando-se da maca, as pernas ainda tremendo, ma
 
 O campo de treinamento da Terra Oca era um vasto anfiteatro de rocha negra, iluminado pelo brilho azulado dos geradores de energia da **UNSC**. Lina estava de pé no centro, vestindo o seu traje tático da STARS, mas agora equipado com um suporte magnético experimental da Baluarte. À sua frente, o **Master Chief** e **Tatsuya Shiba** observavam-na de uma plataforma elevada.
 
-— "O seu CAD padrão da USNA é excelente para precisão," — começou Tatsuya, sua voz ecoando no silêncio do setor. — "Mas ele depende de uma infraestrutura psiónica que os Parasitas podem drenar. Para lutar no nosso nível, você precisa de algo que use a energia do ambiente."
+— "O seu CAD padrão da USNA é excelente para precisão," — começou Tatsuya, sua voz ecoando no silêncio do setor. — "Mas ele depende de uma infraestrutura psiônica que os Parasitas podem drenar. Para lutar no nosso nível, você precisa de algo que use a energia do ambiente."
 
 Tatsuya sinalizou e um drone trouxe um novo dispositivo: um **CAD Híbrido de Pulso de Plasma**. Era uma manopla reforçada que se conectava diretamente ao sistema nervoso do usuário.
 
@@ -418,7 +418,7 @@ O Slayer fez uma pausa, olhando para as leituras de energia que Tatsuya estava m
 
 Enquanto a política fervia, o treinamento real acontecia. Tatsuya Shiba liderava as **Equipes ALFA, BRAVO e INDIA** em exercícios de sincronização de *Drift*.
 
-— "Lina, você está hesitando," — disse Tatsuya, sem tirar os olhos do monitor de fluxo psiónico. — "Sua mente está dividida entre as ordens de Washington e o que seus olhos viram na Baía de Sagami. No *Drift*, essa dúvida é fatal. O Kaiju sente o seu medo antes mesmo de você sentir o dele."
+— "Lina, você está hesitando," — disse Tatsuya, sem tirar os olhos do monitor de fluxo psiônico. — "Sua mente está dividida entre as ordens de Washington e o que seus olhos viram na Baía de Sagami. No *Drift*, essa dúvida é fatal. O Kaiju sente o seu medo antes mesmo de você sentir o dele."
 
 Lina ajustou o capacete do seu traje de piloto experimental. — "É difícil, Tatsuya. O Slayer está oferecendo Mark-7s para o mundo, mas ele trata o DEUS IRAE como se fosse uma divindade proibida. A USNA vai tentar tomá-lo."
 
@@ -524,7 +524,7 @@ O céu sobre o estaleiro naval da USNA em Norfolk não foi obscurecido por nuven
 
 ### **A Chegada do Algoz**
 
-Antes que os generais da USNA pudessem ordenar o bloqueio aéreo, um estrondo sônico sacudiu os prédios num raio de 10 quilómetros. O **DEUS IRAE** não pousou; ele colidiu com o asfalto do estaleiro, criando uma cratera de impacto que fez os navios de guerra próximos saltarem nas águas.
+Antes que os generais da USNA pudessem ordenar o bloqueio aéreo, um estrondo sônico sacudiu os prédios num raio de 10 quilômetros. O **DEUS IRAE** não pousou; ele colidiu com o asfalto do estaleiro, criando uma cratera de impacto que fez os navios de guerra próximos saltarem nas águas.
 
 Lina Shields, protegida pela blindagem de um bunker de observação, viu a silhueta do Jaeger do Slayer. Ele era maior que o Yukon, coberto por uma armadura que parecia absorver a luz do sol, com runas que pulsavam num ritmo de batimento cardíaco furioso.
 
@@ -542,9 +542,9 @@ O Slayer caminhou em direção à perna do Yukon. Os generais da USNA gritavam o
 
 — "Parem com isso agora\!" — gritou o General via rádio. — "Esse Jaeger custou biliões\!"
 
-— **"Custou a alma dos vossos homens"**, retorquiu o Slayer.
+— **"Custou a alma dos seus homens"**, retorquiu o Slayer.
 
-Com um movimento cirúrgico, o Slayer cravou a Crucible numa fenda na blindagem da coxa do Yukon. Em vez de óleo, um fluido viscoso e transparente — essência de Parasita corrompida — jorrou. O Yukon soltou um rugido eletrónico agonizante. O Slayer não estava a destruir a máquina; ele estava "exorcizando" o aço.
+Com um movimento cirúrgico, o Slayer cravou a Crucible numa fenda na blindagem da coxa do Yukon. Em vez de óleo, um fluido viscoso e transparente — essência de Parasita corrompida — jorrou. O Yukon soltou um rugido eletrônico agonizante. O Slayer não estava destruindo a máquina; ele estava "exorcizando" o aço.
 
 ---
 
@@ -552,9 +552,9 @@ Com um movimento cirúrgico, o Slayer cravou a Crucible numa fenda na blindagem 
 
 Lina saiu do bunker, correndo em direção ao Slayer enquanto ele subia pelas placas do Yukon para alcançar o Conn-Pod.
 
-— "Slayer\! Os parasitas... eles estão a tentar sobreviver aqui porque têm medo de ti\!" — gritou ela.
+— "Slayer\! Os parasitas... eles estão tentando sobreviver aqui porque têm medo de ti\!" — gritou ela.
 
-O Slayer parou por um segundo, olhando para o cockpit onde os pilotos da USNA estavam em estado de choque, conectados a um sistema que os estava a drenar. — **"O medo deles não justifica a criação de uma abominação. Se queres ser um soldado da Baluarte, Major, entende isto: nós protegemos a humanidade de monstros, não criamos novos para substituir os antigos."**
+O Slayer parou por um segundo, olhando para o cockpit onde os pilotos da USNA estavam em estado de choque, conectados a um sistema que os estava drenando. — **"O medo deles não justifica a criação de uma abominação. Se queres ser um soldado da Baluarte, Major, entende isto: nós protegemos a humanidade de monstros, não criamos novos para substituir os antigos."**
 
 Com um puxão violento, o Slayer arrancou a placa frontal do cockpit. Ele agarrou o núcleo do sistema de psions — uma esfera de cristal negro infundida com energia parasítica — e esmagou-a com a manopla. O brilho vermelho nos olhos do Yukon apagou-se instantaneamente, e o gigante de 80 metros desabou, ficando de joelhos diante do Deus Irae.
 
@@ -562,9 +562,9 @@ Com um puxão violento, o Slayer arrancou a placa frontal do cockpit. Ele agarro
 
 ### **O Ultimato Final**
 
-O Slayer virou-se para as câmaras de vigilância da USNA, sabendo que o Pentágono estava a ver.
+O Slayer virou-se para as câmaras de vigilância da USNA, sabendo que o Pentágono estava vendo.
 
-— **"Não haverá segundo aviso. A tecnologia dos Jaegers que vos dei é para defesa, não para experiências com o desconhecido. A próxima vez que tentarem 'melhorar' o que eu proibi, eu não virei para limpar o vosso lixo. Eu virei para derrubar o vosso governo."**
+— **"Não haverá segundo aviso. A tecnologia dos Jaegers que vos dei é para defesa, não para experiências com o desconhecido. A próxima vez que tentarem 'melhorar' o que eu proibi, eu não virei para limpar o seu lixo. Eu virei para derrubar o seu governo."**
 
 O Deus Irae libertou o Yukon e colocou-se em posição de guarda. Ao longe, os **25 encouraçados da Baluarte** posicionaram-se na linha do horizonte, os seus canhões de íons brilhando, um lembrete visual de que o mar e a terra pertenciam agora ao Algoz.
 
@@ -636,7 +636,7 @@ A cena seria cômica se não fosse cercada pelos guerreiros mais perigosos do mu
 
 **Miyuki**, no entanto, sentiu a temperatura da sala cair dez graus. Seu rosto estava vermelho, uma mistura de choque e um ciúme avassalador. — "Onii-sama... eu não sabia que você... gostava dessas coisas mecânicas," — murmurou ela, as mãos tremendo levemente enquanto cristais de gelo começavam a se formar no chão.
 
-**Honoka Mitsui** estava paralisada, sentindo um calafrio na espinha, enquanto **Mizuki Shibata**, ajustando seus óculos de sensibilidade psiónica, arregalava os olhos.
+**Honoka Mitsui** estava paralisada, sentindo um calafrio na espinha, enquanto **Mizuki Shibata**, ajustando seus óculos de sensibilidade psiônica, arregalava os olhos.
 
 — **"Mande ela entrar no modo de inspeção agora, Tatsuya"**, ordenou o Slayer, sua voz cortando a algazarra.
 
@@ -648,7 +648,7 @@ Tatsuya desvencilhou-se da pequena figura. — "Solte-me. Sente-se. Mude para o 
 
 A Pixie obedeceu imediatamente. **Master Chief** aproximou-se, seus sensores analisando a anomalia. — "Mizuki, o que você vê?" — perguntou Tatsuya.
 
-— "É um Parasita... mas... é estranho," — disse Mizuki, olhando de Tatsuya para Honoka. — "O padrão de ondas psiónicas... ele é quase idêntico ao da **Honoka-san**\!"
+— "É um Parasita... mas... é estranho," — disse Mizuki, olhando de Tatsuya para Honoka. — "O padrão de ondas psiônicas... ele é quase idêntico ao da **Honoka-san**\!"
 
 — "Como assim? Ela a controla?" — perguntou Gilgamesh do fundo da sala.
 
@@ -696,7 +696,7 @@ Após o caos causado pelas revelações da Pixie, o hangar da Terra Oca retornou
 
 O Slayer projetou um mapa-múndi mostrando 12 pontos estratégicos: os principais estaleiros de Jaegers da USNA, Rússia, China e Japão.
 
-— **"Primeiro: enviei 12 equipes mistas da Baluarte — compostas por especialistas da UNSC e veteranos russos e americanos do meu registro — para cada um dos estaleiros globais. Eles não estão lá apenas para ajudar. Eles são a 'ponte' e os juízes. Eles vão monitorar cada parafuso e cada linha de código psiónico. Não haverá mais experimentos com Parasitas ou tecnologias proibidas. Quem tentar, será removido permanentemente."**
+— **"Primeiro: enviei 12 equipes mistas da Baluarte — compostas por especialistas da UNSC e veteranos russos e americanos do meu registro — para cada um dos estaleiros globais. Eles não estão lá apenas para ajudar. Eles são a 'ponte' e os juízes. Eles vão monitorar cada parafuso e cada linha de código psiônico. Não haverá mais experimentos com Parasitas ou tecnologias proibidas. Quem tentar, será removido permanentemente."**
 
 ---
 
@@ -903,7 +903,7 @@ O massacre foi coreografado. Em poucos minutos, as águas ficaram azuis com o sa
 
 ### **A Sombra do Categoria VI**
 
-Dentro do **DEUS IRAE**, o Doom Slayer não estava comemorando. Seus instintos, forjados em milênios de matança de demônios, gritavam que aquilo havia sido fácil demais. Enquanto o mundo assistia ao abate do Scunner e do Leatherback, o Slayer olhava para os gráficos de pressão piónica da Pixie.
+Dentro do **DEUS IRAE**, o Doom Slayer não estava comemorando. Seus instintos, forjados em milênios de matança de demônios, gritavam que aquilo havia sido fácil demais. Enquanto o mundo assistia ao abate do Scunner e do Leatherback, o Slayer olhava para os gráficos de pressão piônica da Pixie.
 
 — **"Shiba\! Escaneie o fundo da fenda novamente\!"**, rugiu o Slayer pelo rádio. **"Agora\!"**
 
@@ -1130,7 +1130,7 @@ Mais de 70 Kaijus de elite surgiram simultaneamente, criando uma parede de garra
 
 No meio da horda, um sinal diferente apareceu. Os Precursores haviam puxado das profundezas da Austrália os restos de um **Drone da Shao Industries** que sobreviveu ao feedback de 2035\. Eles o infectaram, o aprimoraram e o lançaram como um cão de guarda.
 
-Mas algo deu errado para os alienígenas. A presença piónica do Slayer e a aura de Godzilla agiram como um desfibrilador na consciência adormecida da máquina. O **APEX** abriu seus olhos. Eles brilharam em vermelho, hesitaram, e então mudaram para um **azul elétrico cristalino**.
+Mas algo deu errado para os alienígenas. A presença piônica do Slayer e a aura de Godzilla agiram como um desfibrilador na consciência adormecida da máquina. O **APEX** abriu seus olhos. Eles brilharam em vermelho, hesitaram, e então mudaram para um **azul elétrico cristalino**.
 
 Livre da consciência de colmeia, o Apex emitiu um rugido mecânico-orgânico. Ele não atacou o Slayer. Ele se virou e, com suas garras de bio-metal, rasgou o pescoço de um *Leatherback* que tentava flanquear o Gipsy Danger.
 
@@ -1296,7 +1296,7 @@ Apesar da excitação, havia um fenômeno impressionante: **ninguém vazava nada
 
 Do lado de fora dos portões da Baluarte, o mundo estava em frenesi. Equipes de reportagem da CNN, BBC e canais japoneses montavam acampamento. Eles queriam nomes, queriam os rostos dos pilotos que manobraram os 400 Jaegers.
 
-Repórteres tentavam se infiltrar, alguns até se disfarçavam de entregadores ou funcionários de manutenção para tentar arrancar uma frase dos estudantes. Mas a defesa dos alunos era impenetrável. — "Como foi lutar lá embaixo?" — perguntou um repórter à paisana durante um intervalo. — "Lutar? Eu estava na biblioteca estudando cálculo piónico. Você deve estar ouvindo muitos boatos," — respondeu uma aluna, sem nem desviar o olhar do livro, enquanto seus colegas ao redor trocavam sorrisos cúmplices.
+Repórteres tentavam se infiltrar, alguns até se disfarçavam de entregadores ou funcionários de manutenção para tentar arrancar uma frase dos estudantes. Mas a defesa dos alunos era impenetrável. — "Como foi lutar lá embaixo?" — perguntou um repórter à paisana durante um intervalo. — "Lutar? Eu estava na biblioteca estudando cálculo piônico. Você deve estar ouvindo muitos boatos," — respondeu uma aluna, sem nem desviar o olhar do livro, enquanto seus colegas ao redor trocavam sorrisos cúmplices.
 
 ---
 
@@ -1346,7 +1346,7 @@ Era o ponto onde a tecnologia da Baluarte encontrava a realidade da Terra. E foi
 
 **VEGA** interrompeu a conversa, projetando um mapa holográfico da região do Pacífico, mas em uma frequência de varredura que penetrava as camadas mais profundas da crosta.
 
-— "Slayer, detectamos uma anomalia. Não vem da Fenda das Marianas e não possui assinatura piónica de Kaiju conhecida."
+— "Slayer, detectamos uma anomalia. Não vem da Fenda das Marianas e não possui assinatura piônica de Kaiju conhecida."
 
 Lina aproximou-se do holograma. — "Uma nova brecha?"
 

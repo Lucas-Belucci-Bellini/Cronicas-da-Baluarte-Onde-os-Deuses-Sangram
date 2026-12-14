@@ -16,13 +16,13 @@ Ao lado deles, Asagi Aiba estava com uma expressão de fúria contida, os olhos 
 
 Kojou engoliu em seco. Ele sabia exatamente de onde vinham.
 
-— E tem mais — continuou Asagi, estreitando os olhos para Kojou. — O seu prédio, o 704\. Ele é uma anomalia completa no meu sistema de mapeamento piónico. É como se houvesse um "ponto cego" ali que consome os meus pacotes de dados. O que você anda fazendo naquele apartamento, Kojou? Comendo pesos de academia no café da manhã? Você está ficando gigante e o seu prédio sumiu do mapa\!
+— E tem mais — continuou Asagi, estreitando os olhos para Kojou. — O seu prédio, o 704\. Ele é uma anomalia completa no meu sistema de mapeamento piônico. É como se houvesse um "ponto cego" ali que consome os meus pacotes de dados. O que você anda fazendo naquele apartamento, Kojou? Comendo pesos de academia no café da manhã? Você está ficando gigante e o seu prédio sumiu do mapa\!
 
 Kojou deu de ombros, sentindo o suor frio. — Talvez o roteador seja velho... — mentiu ele.
 
 Enquanto atravessavam o pátio, Kojou sentiu a presença. Ele não via, mas sabia que as **Equipes da Baluarte** estavam lá. O Homem-Aranha, Wolverine, Deadpool... fantasmas em camuflagem ativa, prontos para intervir se a "ilusão" de sua vida normal fosse quebrada. Eles não eram empresas, não eram heróis públicos; eram a sombra que garantia que deuses não sangrassem em público.
 
-Kojou apertou as alças de sua mochila, sentindo o comunicador piónico escondido no fundo. Ele era o Quarto Progenitor, mas em Itogami, ele precisava ser o aluno que jogava Minecraft para mascarar o barulho dos geradores de energia Argent.
+Kojou apertou as alças de sua mochila, sentindo o comunicador piônico escondido no fundo. Ele era o Quarto Progenitor, mas em Itogami, ele precisava ser o aluno que jogava Minecraft para mascarar o barulho dos geradores de energia Argent.
 
 — *"Esconde tudo,"* — a voz do **Slayer** ressoou em sua mente. — *"A tua normalidade é a nossa melhor defesa."*
 
@@ -54,7 +54,7 @@ Kojou murchou instantaneamente, os ombros caindo. — Tá, você me pegou. Por q
 
 ### **A Sombra do Falcão**
 
-Lá no alto, rasgando o céu azul em um voo supersônico silencioso, o líder da esquadrilha **FOXTROT** ajustava os sensores piónicos do seu F-22 Raptor. Através da camuflagem óptica avançada da Baluarte, a aeronave era um fantasma, invisível tanto para os radares da Gestão da Ilha quanto para os olhos dos demônios registrados.
+Lá no alto, rasgando o céu azul em um voo supersônico silencioso, o líder da esquadrilha **FOXTROT** ajustava os sensores piônicos do seu F-22 Raptor. Através da camuflagem óptica avançada da Baluarte, a aeronave era um fantasma, invisível tanto para os radares da Gestão da Ilha quanto para os olhos dos demônios registrados.
 
 — Baluarte, aqui é Foxtrot-1. O alvo tentou uma manobra de evasão social. Patético, mas funcional — relatou o piloto através de um canal criptografado. — A Xamã de Espada o interceptou com sucesso. Solicitando autorização para manter órbita sobre o setor.
 
@@ -74,7 +74,7 @@ A "normalidade" de Itogami não estava apenas por um fio; o fio já havia se rom
 
 Kojou Akatsuki e Yukina Himeragi caminhavam por uma passarela elevada que conectava dois dos maiores distritos comerciais de Itogami. O silêncio entre os dois era denso, quase sólido, interrompido apenas pelo som mecânico dos ventiladores da ilha. Kojou tentava manter pelo menos três metros de distância, mas Yukina parecia uma sombra grudada nos seus calcanhares, com a maleta de guitarra batendo ritmicamente contra as suas costas.
 
-Kojou olhou de relance para ela. Ele sabia que, na cronologia anterior, aquela maleta continha a *Sekkarou*, a lança de prata capaz de anular qualquer feitiço. O que o perturbava de verdade era saber que, nos apartamentos acima do dele, a **Equipe INDIA** já tinha um dossiê completo sobre as capacidades piónicas daquela arma. Para a Baluarte, Yukina não era apenas uma garota; era uma variável tática de alto risco.
+Kojou olhou de relance para ela. Ele sabia que, na cronologia anterior, aquela maleta continha a *Sekkarou*, a lança de prata capaz de anular qualquer feitiço. O que o perturbava de verdade era saber que, nos apartamentos acima do dele, a **Equipe INDIA** já tinha um dossiê completo sobre as capacidades piônicas daquela arma. Para a Baluarte, Yukina não era apenas uma garota; era uma variável tática de alto risco.
 
 De repente, a atmosfera mudou. Dois homens corpulentos barraram o caminho. Suas peles tinham um tom cinzento doentio e os olhos brilhavam com uma luz amarela doentia — demônios de baixo nível, o tipo de escória que costumava causar problemas em áreas turísticas para extorquir dinheiro.
 
@@ -84,19 +84,19 @@ De repente, a atmosfera mudou. Dois homens corpulentos barraram o caminho. Suas 
 
 Kojou sentiu aquele calor familiar subir pelo pescoço. Ele odiava chamar a atenção, mas o seu treino rigoroso com o **Master Chief** e as batalhas brutais ao lado do **Slayer** em Sorna haviam mudado o seu instinto de sobrevivência. Ele não sentia medo; sentia uma irritação profunda e controlada. Deu um passo à frente, colocando-se firmemente entre os agressores e a garota.
 
-— Olhem só, pessoal, o dia está quente demais para esse tipo de clichê — disse Kojou, a voz saindo mais grave e firme do que ele pretendia, fruto da nova densidade de seus pulmões. — Ela é só uma estudante. Sigam o vosso caminho antes que algo corra mal.
+— Olhem só, pessoal, o dia está quente demais para esse tipo de clichê — disse Kojou, a voz saindo mais grave e firme do que ele pretendia, fruto da nova densidade de seus pulmões. — Ela é só uma estudante. Sigam o seu caminho antes que algo corra mal.
 
 Os demônios riram, um som gutural e desagradável. Um deles puxou um canivete que brilhava com uma energia mágica ranhosa e instável.
 
-— Sai da frente, miúdo, ou o próximo sanduíche de Itogami vai ser feito com o teu fígado.
+— Sai da frente, garoto, ou o próximo sanduíche de Itogami vai ser feito com o teu fígado.
 
 ### **A Sentinela das Sombras**
 
 A centenas de metros dali, sentada em uma mesa de esplanada e usando um indutor de imagem holográfica que a fazia parecer uma turista universitária comum, a **Viúva Negra (Natasha Romanoff)** ajustava discretamente o seu comunicador intra-auricular.
 
-— Aqui é a Viúva. Alvos hostis identificados. Dois demônios de classe E. O Progenitor está a tentar a via diplomática. Devo intervir?
+— Aqui é a Viúva. Alvos hostis identificados. Dois demônios de classe E. O Progenitor está tentando a via diplomática. Devo intervir?
 
-— *Negativo, Natasha,* — a voz do **Slayer** ecoou, profunda e ríspida, através do canal encriptado. — *Deixem a Xamã de Espada agir. Quero ver a técnica dela sob pressão. As equipes Mike-7 e 8, mantenham a camuflagem óptica ativa. Ninguém intervém a menos que o Kojou perca o controlo e a energia piónica dele sature o ambiente.*
+— *Negativo, Natasha,* — a voz do **Slayer** ecoou, profunda e ríspida, através do canal encriptado. — *Deixem a Xamã de Espada agir. Quero ver a técnica dela sob pressão. As equipes Mike-7 e 8, mantenham a camuflagem óptica ativa. Ninguém intervém a menos que o Kojou perca o controle e a energia piônica dele sature o ambiente.*
 
 ### **O Salto da Xamã**
 
@@ -132,7 +132,7 @@ Com um som metálico satisfatório e seco, ela abriu a maleta. A *Sekkarou*, a l
 
 O ar ao redor deles pareceu esfriar instantaneamente. Kojou sentiu o seu sangue vibrar em resposta à presença da arma sagrada. Cada instinto em seu corpo, agora calejado por guerras interdimensionais e simulações de combate brutais, gritava para ele revidar, mas ele se recusava a quebrar o disfarce. Ele não podia ser o soldado da Baluarte ali; precisava ser o adolescente teimoso.
 
-— Uma pessoa "normal"? — Yukina repetiu, a ponta da lança brilhando a centímetros do peito dele, emitindo um zumbido espiritual quase imperceptível. — Senpai, você é o Quarto Progenitor. O vampiro mais forte do mundo. Você não tem o direito de se chamar de "normal". O que você chama de "ajuda" é, na verdade, uma irresponsabilidade monumental. Se você morresse numa briga de rua por causa de um descuido, a Ilha Itogami inteira poderia entrar em colapso piónico.
+— Uma pessoa "normal"? — Yukina repetiu, a ponta da lança brilhando a centímetros do peito dele, emitindo um zumbido espiritual quase imperceptível. — Senpai, você é o Quarto Progenitor. O vampiro mais forte do mundo. Você não tem o direito de se chamar de "normal". O que você chama de "ajuda" é, na verdade, uma irresponsabilidade monumental. Se você morresse numa briga de rua por causa de um descuido, a Ilha Itogami inteira poderia entrar em colapso piônico.
 
 — Irresponsabilidade?\! — Kojou deu um passo à frente, aproximando o peito da lâmina prateada. Seus olhos brilharam em um escarlate profundo por um milésimo de segundo antes de voltarem ao castanho. — Eu moro aqui, eu estudo aqui\! Se vejo alguém em perigo, eu ajudo. Se isso não é ser normal, então o mundo de vocês é que está quebrado, não eu\!
 
@@ -140,7 +140,7 @@ O ar ao redor deles pareceu esfriar instantaneamente. Kojou sentiu o seu sangue 
 
 Enquanto a discussão fervia no beco, a quilômetros dali, no centro de comando oculto e blindado do prédio 704, o **Master Chief** observava a cena através de uma micro-sonda invisível aos olhos humanos e mágicos.
 
-— Shockwave sugeriu ativar os pilares centrais para um teste de estresse piónico — informou a voz sintética de **VEGA**, processando trilhões de dados por segundo.
+— Shockwave sugeriu ativar os pilares centrais para um teste de estresse piônico — informou a voz sintética de **VEGA**, processando trilhões de dados por segundo.
 
 — Negativo — interrompeu o **Slayer**, que estava ajustando os propulsores de sua armadura Praetor em um canto do hangar subterrâneo. — Deixem os pilares quietos. Não precisamos de barulho desnecessário desta vez. Já estamos dentro do sistema.
 
@@ -166,7 +166,7 @@ Após a discussão amarga no beco, Yukina guardou a lança, mas a sua carteira a
 
 Ao chegar à entrada do prédio, ele encontrou Yukina cercada por uma verdadeira montanha de caixas de papelão. Ela parecia exausta, tentando equilibrar um abajur antigo e duas malas que pareciam conter chumbo.
 
-— Himeragi? O que é que estás a fazer aqui? — perguntou Kojou, embora o seu estômago já suspeitasse da resposta desastrosa.
+— Himeragi? O que é que estás fazendo aqui? — perguntou Kojou, embora o seu estômago já suspeitasse da resposta desastrosa.
 
 — A minha missão é monitorizá-lo 24 horas por dia, Akatsuki-kun — respondeu ela, limpando o suor da testa com o dorso da mão. — A Organização Rei Leão achou que ser vizinhos facilitaria a logística e o tempo de resposta. Eu sou a nova moradora do 705\.
 
@@ -196,9 +196,9 @@ Yukina deixou cair uma das malas menores. Ela olhou para o Slayer — uma montan
 
 Atrás deles, a porta do 706 abriu-se ligeiramente. Por uma fresta, era possível ver o **Master Chief** verificando o selo de uma granada de fragmentação com precisão cirúrgica, antes de fechar a porta silenciosamente ao notar a presença da garota.
 
-Yukina virou-se lentamente para Kojou, o rosto pálido como cera e os olhos a faiscar de uma mistura de medo instintivo e confusão absoluta.
+Yukina virou-se lentamente para Kojou, o rosto pálido como cera e os olhos faiscando de uma mistura de medo instintivo e confusão absoluta.
 
-— Akatsuki Kojou... — começou ela, a voz tremendo levemente. — Podes dar-me uma boa explicação do que é que está a acontecer aqui? Quem são estas pessoas e porque é que este prédio parece uma zona de guerra disfarçada de condomínio civil?
+— Akatsuki Kojou... — começou ela, a voz tremendo levemente. — Podes dar-me uma boa explicação do que é que está acontecendo aqui? Quem são estas pessoas e porque é que este prédio parece uma zona de guerra disfarçada de condomínio civil?
 
 Kojou olhou para o Slayer, que permanecia imóvel como uma estátua de guerra, e para Dante, que apenas piscou o olho para ele de forma cúmplice. Ele respirou fundo, sentindo que o seu disfarce de "estudante normal" acabara de levar um tiro de canhão.
 
@@ -256,7 +256,7 @@ Kojou a olhou, pego de surpresa.
 
 ### **A Ameaça da Xamã**
 
-Ela deu um passo à frente, e a energia piónica da *Sekkarou* na maleta em suas costas pareceu pulsar em advertência, como se a arma sagrada estivesse ansiosa por um comando.
+Ela deu um passo à frente, e a energia piônica da *Sekkarou* na maleta em suas costas pareceu pulsar em advertência, como se a arma sagrada estivesse ansiosa por um comando.
 
 — Mas escute bem, Kojou-senpai. E que os seus "amigos" ouçam também — ela elevou o tom de voz, fazendo com que alguns soldados próximos, e até o **Slayer** no seu canto isolado, desviassem o olhar para ela. — Se vocês derem uma de malucos e começarem a destruir a cidade por causa de um "objetivo maior", ou se a sede de sangue desse exército transdimensional causar uma única morte inocente em Itogami, vocês me deixarão sem escolha.
 
@@ -286,7 +286,7 @@ Enquanto ela se retirava em direção ao elevador, Kojou percebeu que a Baluarte
 
 # **Capítulo 8: Criptografia Divina e o Almoço no Terraço**
 
-O despertador tocou no apartamento 704 com uma precisão militar absoluta, sincronizado pelo relógio atômico de VEGA. Kojou abriu os olhos e, por um instante, o silêncio era tão profundo que ele quase esqueceu que vivia no epicentro de um exército transdimensional. Ele se arrumou, vestiu o uniforme e pegou sua mochila — agora discretamente reforçada com fibras de Kevlar e um rastreador piónico de baixa frequência embutido pela Baluarte.
+O despertador tocou no apartamento 704 com uma precisão militar absoluta, sincronizado pelo relógio atômico de VEGA. Kojou abriu os olhos e, por um instante, o silêncio era tão profundo que ele quase esqueceu que vivia no epicentro de um exército transdimensional. Ele se arrumou, vestiu o uniforme e pegou sua mochila — agora discretamente reforçada com fibras de Kevlar e um rastreador piônico de baixa frequência embutido pela Baluarte.
 
 No corredor, ele encontrou Yukina Himeragi. Ela já o esperava, a maleta de guitarra nas costas e um olhar de quem passou a noite em claro tentando processar a logística de um porta-aviões escondido sob seus pés.
 
@@ -302,7 +302,7 @@ Na hora do almoço, o grupo se reuniu no terraço da escola. O clima deveria ser
 
 Kojou sentiu uma gota de suor frio descer pela nuca. Ele sabia exatamente o que estava acontecendo. No subsolo do prédio, os sistemas **VEGA** e **Shockwave** estavam monitorando a tentativa de intrusão de Asagi em tempo real, tratando-a como um exercício de rotina para iniciantes, uma diversão eletrônica para preencher o tempo de processamento.
 
-— Deixa isso pra lá, Asagi — tentou Kojou, dando uma mordida nervosa em seu pão. — Deve ser só interferência da rede piónica da ilha ou manutenção da Gestão.
+— Deixa isso pra lá, Asagi — tentou Kojou, dando uma mordida nervosa em seu pão. — Deve ser só interferência da rede piônica da ilha ou manutenção da Gestão.
 
 — Interferência o cacete, Kojou\! — rebateu ela, virando a tela bruscamente para ele. — Olha isso\! Eu tentei hackear o sistema de câmeras do seu andar para ver se o síndico era real. Em vez das imagens do corredor, o sistema me devolveu um vídeo em loop de um cara gigante, de armadura verde, fazendo carinho em um coelho branco em um campo de flores. Quem é esse cara?\! E por que o firewall dele me chamou de "amadora" em latim?\!
 
@@ -312,7 +312,7 @@ Yukina engasgou violentamente com o suco. Kojou quase cuspiu o pão, visualizand
 
 Enquanto Asagi bufava de frustração, um pequeno ponto infravermelho, quase imperceptível, brilhava na gola da camisa de Kojou.
 
-— *Comandante Slayer,* — a voz calma de **VEGA** ecoou nos canais privados da Baluarte. — *A unidade civil Asagi Aiba está atingindo o Nível 3 de intrusão piónica. Recomendo ativar o Protocolo 'Muralha de Ferro'. Vou redirecionar o tráfego de dados dela para um servidor fantasma que simula uma base da marinha italiana em Roma.*
+— *Comandante Slayer,* — a voz calma de **VEGA** ecoou nos canais privados da Baluarte. — *A unidade civil Asagi Aiba está atingindo o Nível 3 de intrusão piônica. Recomendo ativar o Protocolo 'Muralha de Ferro'. Vou redirecionar o tráfego de dados dela para um servidor fantasma que simula uma base da marinha italiana em Roma.*
 
 — *Faça isso,* — respondeu o **Slayer**, que estava no hangar limpando os canos da sua Super Escopeta. — *E certifique-se de que o Shockwave não use força bruta ou fritagem de hardware contra ela. Kojou diz que ela é importante.*
 
@@ -364,7 +364,7 @@ Yukina imediatamente ficou em posição de sentido, a mão instintivamente tocan
 
 Natsuki fechou sua sombrinha com um estalo seco e saltou da máquina, pousando sem fazer o menor ruído no asfalto. Seus olhos azuis, profundos e perspicazes, percorreram Kojou e depois Yukina, parando por um segundo a mais na maleta de guitarra.
 
-— Poupe-me das suas mentiras infantis, Akatsuki Kojou — disse ela, aproximando-se dele com passos lentos. — Eu sinto o cheiro de problemas vindo do seu prédio há dias. Energia que não deveria existir nesta dimensão, assinaturas piónicas que fariam o Conselho de Curadores ter um infarto fulminante... e agora vejo que você tem uma Xamã de Espada da Rei Leão como babá particular.
+— Poupe-me das suas mentiras infantis, Akatsuki Kojou — disse ela, aproximando-se dele com passos lentos. — Eu sinto o cheiro de problemas vindo do seu prédio há dias. Energia que não deveria existir nesta dimensão, assinaturas piônicas que fariam o Conselho de Curadores ter um infarto fulminante... e agora vejo que você tem uma Xamã de Espada da Rei Leão como babá particular.
 
 Ela sorriu de um jeito que fez Kojou desejar estar de volta à Ilha Sorna, enfrentando dinossauros modificados, em vez daquela conversa.
 
@@ -388,7 +388,7 @@ Quando as portas se abriram, o corredor não estava apenas "ativo"; estava em pl
 
 No meio do corredor, em volta de uma mesa de centro improvisada com caixas de munição da UNSC, o cenário beirava o absurdo: **Dante** jogava dardos com o **Deadpool** — que estava com três dardos espetados no próprio bíceps, rindo histericamente —, enquanto o **Wolverine** abria latas de cerveja usando apenas uma de suas garras de adamantium. No canto, **Kratos** estava sentado em um banquinho que parecia prestes a estilhaçar sob seu peso, observando **Tatsuya Shiba** analisar um diagrama holográfico complexo que flutuava no ar.
 
-— Eu tô te falando, Logan\! Se a gente colocar um sensor piónico na entrada do porto, nem o Batman entra aqui sem a gente saber\! — gritava Dante, segundos antes de perceber o elevador.
+— Eu tô te falando, Logan\! Se a gente colocar um sensor piônico na entrada do porto, nem o Batman entra aqui sem a gente saber\! — gritava Dante, segundos antes de perceber o elevador.
 
 ### **A Revelação de Dante**
 
@@ -440,7 +440,7 @@ Dante deu um passo à frente, com um sorriso de canto, e tocou em um painel tát
 
 ### **O Plano de Rudolf Eustach**
 
-— Tudo bem, Sensei, olha para o telão — começou Dante, usando um laser para apontar para as fundações do Setor Central da ilha. — Nossos batedores das **Equipes DELTA e INDIA** interceptaram comunicações criptografadas da Igreja de Lotharingia. O alvo deles é o **Braço Direito do Santo**. Esse tal de Rudolf Eustach não veio aqui para fazer turismo religioso; ele quer usar a Astarte como uma chave de força bruta para arrancar a relíquia diretamente do núcleo piónico.
+— Tudo bem, Sensei, olha para o telão — começou Dante, usando um laser para apontar para as fundações do Setor Central da ilha. — Nossos batedores das **Equipes DELTA e INDIA** interceptaram comunicações criptografadas da Igreja de Lotharingia. O alvo deles é o **Braço Direito do Santo**. Esse tal de Rudolf Eustach não veio aqui para fazer turismo religioso; ele quer usar a Astarte como uma chave de força bruta para arrancar a relíquia diretamente do núcleo piônico.
 
 O holograma mudou drasticamente, exibindo uma simulação térmica e de pressão do subsolo da *Keystone Gate*.
 
@@ -638,7 +638,7 @@ Yaze arregalou os olhos, vendo os frames borrados que Asagi conseguiu salvar. �
 
 ### **Na Sala de Natsuki**
 
-Enquanto isso, atrás de portas fechadas, Natsuki Minamiya encarava os dois. Ela não gritou. Ela apenas apontou para uma tela holográfica que mostrava os picos de energia Argent e piónica da madrugada.
+Enquanto isso, atrás de portas fechadas, Natsuki Minamiya encarava os dois. Ela não gritou. Ela apenas apontou para uma tela holográfica que mostrava os picos de energia Argent e piônica da madrugada.
 
 — Kojou, eu disse para manter a discrição — disse ela com uma voz perigosamente calma. — Mas parece que seus "vizinhos" decidiram que o 9º andar é território liberado para orgias alcoólicas e quebra da realidade. A Aiba está farejando seu segredo como um cão de caça e já viu mais do que devia.
 
@@ -652,7 +652,7 @@ Kojou engoliu em seco, sentindo o peso do mundo. A "normalidade" não estava ape
 
 Kojou Akatsuki caminhava pelo corredor do Prédio 704 com uma das mãos pressionando a têmpora. A voz de Natsuki Minamiya ainda ecoava em sua mente como um sino de igreja em dia de festa — alta, persistente e punitiva. A "Bruxa do Vazio" não aceitava desculpas, e a última reunião na sala da coordenação tinha deixado marcas não apenas na paciência diplomática da ilha, mas no próprio espírito de Kojou.
 
-Ao entrar no elevador e digitar o código de acesso piónico para o 9º andar, Kojou preparou o fôlego. Quando as portas se abriram, ele foi recebido não pelo caos que esperava, mas por um silêncio tecnológico absoluto e uma limpeza impecável. Drones de reparo de **VEGA** deslizavam silenciosamente pelo teto, substituindo lâmpadas e polindo as superfícies de metal. A **Equipe Mike**, composta por soldados de elite, movia móveis pesados com uma eficiência robótica.
+Ao entrar no elevador e digitar o código de acesso piônico para o 9º andar, Kojou preparou o fôlego. Quando as portas se abriram, ele foi recebido não pelo caos que esperava, mas por um silêncio tecnológico absoluto e uma limpeza impecável. Drones de reparo de **VEGA** deslizavam silenciosamente pelo teto, substituindo lâmpadas e polindo as superfícies de metal. A **Equipe Mike**, composta por soldados de elite, movia móveis pesados com uma eficiência robótica.
 
 — Escutem aqui, todo mundo\! — gritou Kojou, sua voz falhando levemente pelo cansaço, mas ganhando a atenção de figuras que poderiam destruir continentes com um estalar de dedos.
 
@@ -662,9 +662,9 @@ O **Master Chief** parou de limpar seu rifle de assalto. O **Slayer** apenas inc
 
 Dante soltou uma gargalhada e saltou do sofá, caindo de pé com elegância. — Relaxa, garoto. Você se preocupa demais. A gente tem tecnologia que ela nem sonha.
 
-Nesse momento, **Tony Stark** surgiu de trás de uma bancada holográfica, limpando as mãos em um pano. Ao lado dele, **Tatsuya Shiba** ajustava um dispositivo que parecia uma antena de cristal piónico.
+Nesse momento, **Tony Stark** surgiu de trás de uma bancada holográfica, limpando as mãos em um pano. Ao lado dele, **Tatsuya Shiba** ajustava um dispositivo que parecia uma antena de cristal piônico.
 
-— Kojou, você está atrasado para as boas notícias — disse Stark, com seu sorriso confiante. — Eu e o Tatsuya reforçamos o isolamento. Não é apenas espuma acústica barata. Instalamos geradores de campos de força piónicos e canceladores de vibração atômica. Estamos falando de um isolamento sextuplicado. Podem soltar uma ogiva nuclear aqui dentro e o vizinho de baixo vai achar que caiu um garfo no chão da cozinha.
+— Kojou, você está atrasado para as boas notícias — disse Stark, com seu sorriso confiante. — Eu e o Tatsuya reforçamos o isolamento. Não é apenas espuma acústica barata. Instalamos geradores de campos de força piônicos e canceladores de vibração atômica. Estamos falando de um isolamento sextuplicado. Podem soltar uma ogiva nuclear aqui dentro e o vizinho de baixo vai achar que caiu um garfo no chão da cozinha.
 
 ### **A Expedição ao Supermercado**
 
@@ -702,7 +702,7 @@ Ele não sabia que seus amigos civis estavam a poucos minutos de distância, dec
 
 # **Capítulo 17: O Pós-Guerra Multiversal e a Revelação de Asagi**
 
-Enquanto a "Festa Histórica" rugia no 9º andar do Prédio 704, o isolamento sextuplicado projetado por Tony Stark e Tatsuya Shiba provava ser a maior invenção da história da Baluarte. Do lado de fora, no corredor do 8º andar, o silêncio era absoluto e pacífico; mas lá dentro, a estrutura da realidade vibrava com música pesada, risadas de deuses e o som de combates amigáveis que faziam as fundações piónicas da ilha gemerem.
+Enquanto a "Festa Histórica" rugia no 9º andar do Prédio 704, o isolamento sextuplicado projetado por Tony Stark e Tatsuya Shiba provava ser a maior invenção da história da Baluarte. Do lado de fora, no corredor do 8º andar, o silêncio era absoluto e pacífico; mas lá dentro, a estrutura da realidade vibrava com música pesada, risadas de deuses e o som de combates amigáveis que faziam as fundações piônicas da ilha gemerem.
 
 Às 6 da manhã, o sol de Itogami começou a filtrar-se pelas janelas panorâmicas, iluminando o rastro de uma destruição festiva sem precedentes. O isolamento tecnológico era tão perfeito que as cinquenta chamadas perdidas de **Asagi Aiba** nem sequer faziam o celular de Kojou vibrar; as ondas de rádio eram simplesmente devoradas pelo campo de força.
 
@@ -750,7 +750,7 @@ Ele perfurou o metal da lata com os dentes, abriu-a com um estalo seco e virou-a
 
 Asagi deixou o celular cair no chão. Yaze recuou três passos, o rosto pálido como cera. — O que... o que foi aquilo na boca dele?\! — gritou Asagi, a voz embargada pelo choque.
 
-Nesse momento, **Deadpool**, que estava dormindo dentro de um balde de gelo, levantou a cabeça e gritou para o nada: — É ISSO AÍ\! Bebe como um verdadeiro 4º Progenitor\! Bebe como o protagonista que não aguenta a própria série\! Bom dia, malta da quarta parede, o segredo foi pro saco e eu quero tacos\!
+Nesse momento, **Deadpool**, que estava dormindo dentro de um balde de gelo, levantou a cabeça e gritou para o nada: — É ISSO AÍ\! Bebe como um verdadeiro 4º Progenitor\! Bebe como o protagonista que não aguenta a própria série\! Bom dia, pessoal da quarta parede, o segredo foi pro saco e eu quero tacos\!
 
 Kojou parou, com a lata amassada na mão, e finalmente focou os olhos nos seus amigos da escola. Ele olhou para as presas no reflexo da lata, olhou para a Asagi em choque, e o álcool pareceu evaporar instantaneamente do seu sistema.
 
@@ -816,7 +816,7 @@ Ela não olhou para mais ninguém. Nem para o choque no rosto de Asagi, nem para
 
 ### **No Escritório do Vazio**
 
-Desta vez, Natsuki não se deu ao trabalho de se sentar. Ela ficou de pé, ativando um monitor de cristal que flutuava no centro da sala através de uma fenda espacial. O monitor exibia um gráfico de ondas de rádio e pressão piónica sobre o prédio 704\. Estava quase totalmente plano, um vácuo artificial absoluto.
+Desta vez, Natsuki não se deu ao trabalho de se sentar. Ela ficou de pé, ativando um monitor de cristal que flutuava no centro da sala através de uma fenda espacial. O monitor exibia um gráfico de ondas de rádio e pressão piônica sobre o prédio 704\. Estava quase totalmente plano, um vácuo artificial absoluto.
 
 — Eu disse para vocês maneirarem — começou ela, a voz baixa e perigosa como o gume de uma navalha. — Eu avisei que Itogami tem limites para o que eu posso ocultar do Conselho. Mas o que vocês fizeram ontem à noite... vocês elevaram o nível de isolamento para os padrões de um bunker de testes nucleares da Guerra Fria.
 
@@ -864,7 +864,7 @@ O **Doutor Estranho** flutuava a poucos centímetros do chão, fechando o Olho d
 
 — Está feito — disse Stephen Strange, sua voz ressoando com a autoridade de quem lida com o multiverso diariamente. — As memórias do incidente foram reescritas com precisão cirúrgica. Para eles, a manhã foi apenas uma busca frustrada por Kojou no apartamento, seguida de um encontro comum no portão da escola.
 
-O Slayer apenas acenou positivamente. Ele sabia que o segredo de Kojou ser o Quarto Progenitor era um fardo perigoso demais para civis carregarem, especialmente com a Bruxa do Vazio vigiando cada flutuação piónica da ilha.
+O Slayer apenas acenou positivamente. Ele sabia que o segredo de Kojou ser o Quarto Progenitor era um fardo perigoso demais para civis carregarem, especialmente com a Bruxa do Vazio vigiando cada flutuação piônica da ilha.
 
 — Foi necessário — acrescentou Wanda, com um olhar melancólico, observando Asagi rir lá embaixo. — A mente humana é frágil, e o conhecimento da verdade atrairia a atenção de forças que eles não podem combater. Agora, eles estão seguros em sua ignorância.
 
@@ -1186,15 +1186,15 @@ O Slayer não proferiu uma única palavra, mas a aura de morte absoluta que eman
 
 Engolindo em seco, Vatler tentou recuperar a compostura, mudando o foco para o que ele considerava a "crise real".
 
-— Enfim... Eu chamei-vos aqui porque Itogami está sob ameaça iminente. Existem inimigos a aproximarem-se com armas antigas, relíquias proibidas que as lendas dizem ser capazes de "matar deuses". É um perigo que nem mesmo o Conselho dos Progenitores pode mais ignorar.
+— Enfim... Eu chamei vocês aqui porque Itogami está sob ameaça iminente. Existem inimigos a aproximarem-se com armas antigas, relíquias proibidas que as lendas dizem ser capazes de "matar deuses". É um perigo que nem mesmo o Conselho dos Progenitores pode mais ignorar.
 
 ### **O Riso da Baluarte**
 
-Houve um segundo de silêncio absoluto. Depois, o som começou baixo, vindo de **Dante**, que estava encostado num mastro limpando as unhas com uma adaga. A gargalhada dele explodiu, sendo seguida pelo riso seco e rouco de **Wolverine**, o sorriso irónico de **Tony Stark** e a risada profunda, como um trovão, de **Thor**. Até os soldados da **Equipe Mike** trocaram olhares de deboche descarado.
+Houve um segundo de silêncio absoluto. Depois, o som começou baixo, vindo de **Dante**, que estava encostado num mastro limpando as unhas com uma adaga. A gargalhada dele explodiu, sendo seguida pelo riso seco e rouco de **Wolverine**, o sorriso irônico de **Tony Stark** e a risada profunda, como um trovão, de **Thor**. Até os soldados da **Equipe Mike** trocaram olhares de deboche descarado.
 
 Yukina, Sayaka e Vatler olhavam para eles sem entender absolutamente nada. A tensão de morte havia sido substituída por um escárnio coletivo.
 
-— Armas que matam deuses? Máquinas antigas? — Dante limpava uma lágrima do olho de tanto rir. — Oh, rapaz... tu não tens a menor noção de com quem estás a falar, pois não?
+— Armas que matam deuses? Máquinas antigas? — Dante limpava uma lágrima do olho de tanto rir. — Oh, rapaz... tu não tens a menor noção de com quem estás falando, pois não?
 
 Kratos, que até então mantinha uma expressão de pedra, soltou o pescoço de Vatler com um desdém absoluto, como se estivesse descartando um inseto. Ele deu um passo à frente, a sua presença colossal apagando o brilho de Vatler como um eclipse total.
 
@@ -1204,7 +1204,7 @@ Kojou, sentindo o poder esmagador da Baluarte às suas costas, cruzou os braços
 
 — Vatler, o que tu chamas de "ameaça de matar deuses", para o Kratos, é apenas uma terça-feira de manhã antes do café. O que mil ou um milhão dessas tuas máquinas poderiam fazer contra o homem que destruiu o panteão grego por vingança?
 
-Stark ativou um holograma tático, mostrando a escala dos Jaegers na Terra Oca e o arsenal piónico da Baluarte.
+Stark ativou um holograma tático, mostrando a escala dos Jaegers na Terra Oca e o arsenal piônico da Baluarte.
 
 — Nós somos o que os deuses temem, Vatler. Se esses teus inimigos trazem armas para matar divindades, diz-lhes para trazerem muitas. Eles vão precisar de cada uma delas apenas para conseguir riscar a pintura da armadura do Slayer.
 
@@ -1236,7 +1236,7 @@ Sayaka olhou ao redor, vendo figuras que pareciam ter saltado de mitos esquecido
 
 — Yukina... onde é que nós estamos? — sussurrou Sayaka, segurando o braço da amiga com força. — O Kojou virou um monstro de músculos, o seu vizinho é um carrasco interdimensional e tem robôs gigantes que aparecem e desaparecem do oceano como se fossem brinquedos...
 
-Natsuki suspirou fundo, abrindo sua sombrinha e girando-a com irritação. — Bem-vinda à Baluarte, Kirasaka. O lugar onde as leis da física são meras sugestões e o estresse é garantido. Stark, use aquele seu dispositivo de ocultação piónica agora. Se os satélites pegaram a imagem dos Jaegers, precisamos criar uma interferência de massa ou lançar um boato de que foi um holograma promocional para um filme de Hollywood.
+Natsuki suspirou fundo, abrindo sua sombrinha e girando-a com irritação. — Bem-vinda à Baluarte, Kirasaka. O lugar onde as leis da física são meras sugestões e o estresse é garantido. Stark, use aquele seu dispositivo de ocultação piônica agora. Se os satélites pegaram a imagem dos Jaegers, precisamos criar uma interferência de massa ou lançar um boato de que foi um holograma promocional para um filme de Hollywood.
 
 ### **Preparativos para o Próximo Ato**
 
@@ -1386,7 +1386,7 @@ O objetivo era uma obra-prima de camuflagem ambiental: criar um nevoeiro criogê
 
 Para completar a distração, Stark instalou geradores de cancelamento acústico de alta potência em prédios aleatórios pela cidade.
 
-— Se todos os prédios emitirem o mesmo "vazio" sonoro — explicou Stark via comunicador piónico para o **Master Chief** —, o Prédio 704 se torna apenas mais um ponto cego no mapa. Esconderemos a nossa anomalia dentro de uma anomalia ainda maior.
+— Se todos os prédios emitirem o mesmo "vazio" sonoro — explicou Stark via comunicador piônico para o **Master Chief** —, o Prédio 704 se torna apenas mais um ponto cego no mapa. Esconderemos a nossa anomalia dentro de uma anomalia ainda maior.
 
 ### **O Caminho do Progenitor**
 
@@ -1416,7 +1416,7 @@ A névoa de nitrogênio líquido liberada pelas Equipes ALFA a LIMA já não era
 
 No 7º andar do Prédio 704, **Yukina Himeragi** e **Sayaka Kirasaka** olhavam pela janela com o coração na boca.
 
-— Sayaka, você está sentindo isso? — perguntou Yukina, os nós dos dedos brancos de tanto apertar o cabo da sua lança *Sekkarou*. — Essa névoa não é natural. O ar está frio demais e a pressão piónica está oscilando como se algo gigante estivesse se movendo lá fora, mas os sensores não pegam nada\!
+— Sayaka, você está sentindo isso? — perguntou Yukina, os nós dos dedos brancos de tanto apertar o cabo da sua lança *Sekkarou*. — Essa névoa não é natural. O ar está frio demais e a pressão piônica está oscilando como se algo gigante estivesse se movendo lá fora, mas os sensores não pegam nada\!
 
 Sayaka assentiu, desembainhando sua espada-arco com as mãos trêmulas. — Os sons de fogos e estalos... parecem coordenados. É como se estivessem cercando a ilha inteira por todos os quadrantes. Yukina, isso parece um ataque em larga escala\!
 
@@ -1524,7 +1524,7 @@ Em questão de minutos, mais de 100 membros da Baluarte estavam conectados simul
 * **Kratos** estava focado em minerar montanhas inteiras com uma picareta encantada com eficiência divina que ele nomeou de *"Leviatã Quadrado"*.  
 * **Dante e Vergil** transformaram o jogo em uma competição de arquitetura gótica, tentando construir a torre de obsidiana mais alta do mapa enquanto trocavam golpes digitais.  
 * **Master Chief** organizava a Equipe Mike para criar uma base subterrânea totalmente automatizada com reatores de fusão, produzindo recursos em escala industrial para "dominar o bioma".  
-* **Kojou e Yukina** tentavam apenas sobreviver aos *creepers* modificados por Stark, que explodiam com a força de granadas de plasma piónico.
+* **Kojou e Yukina** tentavam apenas sobreviver aos *creepers* modificados por Stark, que explodiam com a força de granadas de plasma piônico.
 
 — Cara... — disse Kojou, focado na tela do seu *Stark-Pad*. — Isso é muito mais seguro do que beber com o Kratos. Mas por que o Slayer está tentando domesticar um Dragão do Fim usando apenas os punhos?
 
@@ -1569,7 +1569,7 @@ Natsuki empalideceu. Como uma maga de alto nível e guardiã do equilíbrio, ela
 
 — Energia Argent?\! — ela exclamou, horrorizada. — Vocês estão alimentando uma Lan House com o poder bruto extraído do Inferno? Vocês têm noção do perigo de instabilidade dimensional que isso causa? Um vazamento disso transformaria Itogami em um portal demoníaco em segundos\!
 
-**Tony Stark** girou em sua cadeira flutuante, ajustando os óculos de leitura digital. — Relaxe, Doc. Eu e o Tatsuya Shiba refinamos o processo. A energia passa por um filtro de contenção da UNSC e um conversor piónico antes de chegar aos PCs. É o combustível mais limpo e eficiente do multiverso. Itogami poderia ficar sem luz por um século e este servidor continuaria rodando com 0 de ping e Ray Tracing no máximo.
+**Tony Stark** girou em sua cadeira flutuante, ajustando os óculos de leitura digital. — Relaxe, Doc. Eu e o Tatsuya Shiba refinamos o processo. A energia passa por um filtro de contenção da UNSC e um conversor piônico antes de chegar aos PCs. É o combustível mais limpo e eficiente do multiverso. Itogami poderia ficar sem luz por um século e este servidor continuaria rodando com 0 de ping e Ray Tracing no máximo.
 
 Natsuki olhou para Kojou, que tentava desviar o olhar enquanto seu personagem de Minecraft usava uma armadura feita de dentes de dragão e tecnologia nuclear. — Então... vocês criaram uma infraestrutura de energia proibida para jogar Minecraft com mil mods?
 
@@ -1605,7 +1605,7 @@ De repente, um pulso de cor roxa profunda atravessou o radar tático. Não era e
 
 — VEGA, identifique a assinatura — ordenou o Slayer, sua voz saindo como um rosnado metálico.
 
-> **"Analisando... Assinatura desconhecida. Não corresponde à Organização Rei Leão nem ao território de Dimitri Vatler. A frequência sugere uma origem externa, possivelmente vinculada à ilha oculta mencionada pela nova aluna, Kanade. A atividade é intermitente e parece estar sendo mascarada pela própria estrutura piónica da ilha."**
+> **"Analisando... Assinatura desconhecida. Não corresponde à Organização Rei Leão nem ao território de Dimitri Vatler. A frequência sugere uma origem externa, possivelmente vinculada à ilha oculta mencionada pela nova aluna, Kanade. A atividade é intermitente e parece estar sendo mascarada pela própria estrutura piônica da ilha."**
 
 O Slayer olhou para o relógio tático em seu pulso. A noite anterior de Minecraft e consumo massivo de Argent havia deixado um rastro térmico no prédio que ele precisava dissipar antes de realizar qualquer manobra ostensiva.
 
@@ -1639,7 +1639,7 @@ Natsuki bateu a sombrinha no chão, irritada. — Minecraft? Logs de servidor? V
 
 Antes que Natsuki pudesse continuar o interrogatório, a porta da sala foi aberta sem bater — o que, para Natsuki, era um crime imperdoável. Um homem que parecia ter sido esculpido em granito e violência entrou no recinto.
 
-Graças à camuflagem óptica ajustada por Stark e aos filtros piónicos de Tatsuya Shiba, as pessoas comuns viam apenas um homem extremamente alto, vestindo roupas de academia pretas e absurdamente justas. Mas a aura que ele emanava era de puro combate absoluto. Era o **Doom Slayer**.
+Graças à camuflagem óptica ajustada por Stark e aos filtros piônicos de Tatsuya Shiba, as pessoas comuns viam apenas um homem extremamente alto, vestindo roupas de academia pretas e absurdamente justas. Mas a aura que ele emanava era de puro combate absoluto. Era o **Doom Slayer**.
 
 — Precisamos conversar — a voz do Slayer saiu grave e gutural, fazendo as xícaras de porcelana de Natsuki vibrarem sobre a mesa. — É sobre uma das suas alunas.
 
@@ -1675,7 +1675,7 @@ De repente, a conversa foi cortada por um silvo agudo no ar. O céu sobre o pát
 
 ### **A Queda dos Anjos**
 
-Duas estrelas cadentes de luz branca rasgaram as nuvens, aterrissando no pátio com um estrondo metálico. O impacto levantou uma nuvem de poeira e faíscas piónicas. Quando a poeira baixou, a figura de **Kanon Kanase** estava lá, mas suas asas de luz pulsavam de forma instável. Diante dela, um segundo "Anjo Falso" — maior e mais blindado — bloqueava sua saída.
+Duas estrelas cadentes de luz branca rasgaram as nuvens, aterrissando no pátio com um estrondo metálico. O impacto levantou uma nuvem de poeira e faíscas piônicas. Quando a poeira baixou, a figura de **Kanon Kanase** estava lá, mas suas asas de luz pulsavam de forma instável. Diante dela, um segundo "Anjo Falso" — maior e mais blindado — bloqueava sua saída.
 
 ### **O Conflito de Fachada**
 
@@ -1687,7 +1687,7 @@ O leão de ouro e o bicórnio carmesim materializaram-se, rugindo e avançando c
 
 — Akatsuki, saia daí\! — gritou Natsuki, já convocando suas correntes. — Seus Familiares não vão aguentar\!
 
-Ela tinha razão. O anjo inimigo moveu-se com uma velocidade que distorcia a luz. Com dois golpes de energia sólida, as projeções dos Familiares de Kojou foram estraçalhadas como vidro sob pressão. O choque de retorno atingiu Kojou, jogando-o para trás. Antes que ele pudesse se recuperar, o anjo avançou para o **primeiro ataque físico**, descendo como um meteoro com a mão envolta em luz piónica pronta para atravessar o peito de Kojou.
+Ela tinha razão. O anjo inimigo moveu-se com uma velocidade que distorcia a luz. Com dois golpes de energia sólida, as projeções dos Familiares de Kojou foram estraçalhadas como vidro sob pressão. O choque de retorno atingiu Kojou, jogando-o para trás. Antes que ele pudesse se recuperar, o anjo avançou para o **primeiro ataque físico**, descendo como um meteoro com a mão envolta em luz piônica pronta para atravessar o peito de Kojou.
 
 ### **O Banquete do Horror**
 
@@ -1711,11 +1711,11 @@ Natsuki, ao lado do Slayer, olhou para ele com pavor. — Vocês viram tudo isso
 
 O Slayer apenas olhou para o rastro de ozônio no céu. — Nós não interferimos em uma colheita de dados. Agora sabemos como ela se alimenta.
 
-Kojou permaneceu lá embaixo, limpando o sangue do rosto e olhando para as cinzas piónicas que sobraram no concreto. O território da Baluarte tinha acabado de ser palco de um banquete proibido, e o que restou no solo agora pertencia aos laboratórios do 5º andar.
+Kojou permaneceu lá embaixo, limpando o sangue do rosto e olhando para as cinzas piônicas que sobraram no concreto. O território da Baluarte tinha acabado de ser palco de um banquete proibido, e o que restou no solo agora pertencia aos laboratórios do 5º andar.
 
 # **Capítulo 41: O Veredito do Slayer e a Biometria do Medo**
 
-Enquanto as cinzas piónicas do anjo devorado ainda eram aspiradas por drones de contenção da Equipe Mike, Natsuki Minamiya não perdeu tempo. Com um movimento de sua sombrinha, ela convocou **Astarte**. O homúnculo de olhos inexpressivos materializou-se ao seu lado, seus sensores internos já tentando processar a torrente de dados residuais deixada pela batalha.
+Enquanto as cinzas piônicas do anjo devorado ainda eram aspiradas por drones de contenção da Equipe Mike, Natsuki Minamiya não perdeu tempo. Com um movimento de sua sombrinha, ela convocou **Astarte**. O homúnculo de olhos inexpressivos materializou-se ao seu lado, seus sensores internos já tentando processar a torrente de dados residuais deixada pela batalha.
 
 — Astarte, execute uma varredura completa. Identifique a origem daquela frequência — ordenou Natsuki, antes de marchar em direção ao elevador do Prédio 704\. — Vamos para o 5º andar. Eu quero respostas agora.
 
@@ -1727,7 +1727,7 @@ Natsuki entrou no laboratório como um furacão, mas parou abruptamente ao ver o
 
 — Vocês ficaram assistindo\! — disparou Natsuki, sua voz ecoando entre os equipamentos caros. — O Akatsuki quase foi perfurado por um constructo divino e vocês trataram aquilo como um experimento de biologia\! Por que não interviram? Com a sua força, você poderia ter imobilizado os dois em segundos\!
 
-O Slayer não se virou imediatamente. Astarte deu um passo à frente, sua voz monótona quebrando o silêncio: — "Aviso: Nível de radiação piónica no ambiente é estável, porém... a aura do indivíduo de armadura verde causa um erro de leitura nos meus sensores de perigo. Erro: Medo detectado em nível sistêmico."
+O Slayer não se virou imediatamente. Astarte deu um passo à frente, sua voz monótona quebrando o silêncio: — "Aviso: Nível de radiação piônica no ambiente é estável, porém... a aura do indivíduo de armadura verde causa um erro de leitura nos meus sensores de perigo. Erro: Medo detectado em nível sistêmico."
 
 O Slayer finalmente girou o corpo, sua silhueta massiva bloqueando a luz do monitor.
 
@@ -1829,7 +1829,7 @@ O grupo olhou para onde Kojou apontava. Atrás dos Jaegers convencionais, que j�
 
 O Slayer ignorou o espanto de Natsuki e Sayaka, focando-se no cronograma tático projetado em seu braço.
 
-— Vão se trocar — comandou o Slayer, sua voz ecoando pelo hangar metálico. — Stark deixou uniformes térmicos de combate nos alojamentos. Vai demorar um pouco para cruzarmos o setor piónico da Magus Craft e não quero ninguém reclamando que está molhado ou com frio quando chegarmos à ilha.
+— Vão se trocar — comandou o Slayer, sua voz ecoando pelo hangar metálico. — Stark deixou uniformes térmicos de combate nos alojamentos. Vai demorar um pouco para cruzarmos o setor piônico da Magus Craft e não quero ninguém reclamando que está molhado ou com frio quando chegarmos à ilha.
 
 Natsuki olhou para Yukina e Sayaka, que pareciam estar em um transe de choque cultural. Elas eram as maiores guerreiras da Organização Rei Leão, mas ali, dentro de um submarino que carregava sete deuses de metal e carne, elas se sentiam como crianças em um museu de gigantes.
 
@@ -2072,7 +2072,7 @@ Magasaka riu, apontando para Kanon. — Vocês acham que armas de fogo podem par
 
 ### **A Intervenção do Slayer**
 
-Antes que ele terminasse a ordem, o mundo pareceu congelar. Com uma velocidade que desafiava a física e os olhos humanos, o **Doom Slayer** atravessou a distância entre a base e Magasaka. Em um borrão verde, ele agarrou Kanon pelo pescoço piónico. Ela tentou brilhar, tentou reagir, mas a mão do Slayer era como um buraco negro que engolia sua energia.
+Antes que ele terminasse a ordem, o mundo pareceu congelar. Com uma velocidade que desafiava a física e os olhos humanos, o **Doom Slayer** atravessou a distância entre a base e Magasaka. Em um borrão verde, ele agarrou Kanon pelo pescoço piônico. Ela tentou brilhar, tentou reagir, mas a mão do Slayer era como um buraco negro que engolia sua energia.
 
 — **G-MAN\!** — rugiu o Slayer, chamando o pesquisador interdimensional. — Ela é instável. Mantenha-a em estase profunda até que eu consiga estabilizar o núcleo dela.
 
@@ -2104,7 +2104,7 @@ O rugido do Godzilla, circulando a ilha, serviu como o sinal de início. A Magus
 
 Enquanto a praia se tornava um cenário de dominação absoluta, com as equipes de assalto da Baluarte desarmando os soldados da Magus Craft como se fossem crianças, o clima na floresta tropical da ilha era diferente. O som dos tiros de plasma e dos gritos de Magasaka tornava-se abafado pela vegetação densa.
 
-**La Folia Rihavein** caminhava com determinação, puxando Kojou pelo braço para longe da clareira do churrasco e do olhar atento do Slayer. Ela parou em uma pequena clareira iluminada apenas pelo brilho piónico que restava no ar.
+**La Folia Rihavein** caminhava com determinação, puxando Kojou pelo braço para longe da clareira do churrasco e do olhar atento do Slayer. Ela parou em uma pequena clareira iluminada apenas pelo brilho piônico que restava no ar.
 
 — Precisamos conversar, Kojou Akatsuki — disse ela, virando-se para ele. A seriedade em seu rosto contrastava com o caos festivo de poucos minutos atrás. — A Kanase foi levada para estase, mas o poder que ela liberou ainda está flutuando em Itogami. A Magus Craft não era o único perigo. Para salvar aquela garota de verdade e estabilizar o que eles fizeram, você precisa de mais poder. Você precisa do seu próximo familiar.
 
@@ -2166,7 +2166,7 @@ Kojou sentiu um calafrio, mas não de medo, e sim de uma estranha satisfação. 
 
 ### **O Retorno e a Redenção**
 
-Quando voltaram para a zona central, perto do portal interdimensional, o cenário era de ordem e vitória. O caos da batalha havia sido substituído pela eficiência fria da Baluarte. As unidades de elite guardavam o perímetro, e o G-Man estava terminando de ajustar os parâmetros de estabilização em uma cápsula de vidro piónico.
+Quando voltaram para a zona central, perto do portal interdimensional, o cenário era de ordem e vitória. O caos da batalha havia sido substituído pela eficiência fria da Baluarte. As unidades de elite guardavam o perímetro, e o G-Man estava terminando de ajustar os parâmetros de estabilização em uma cápsula de vidro piônico.
 
 Dentro da cápsula, **Kanase Kanon** estava acordada. Ela não brilhava mais com a luz instável e violenta de antes; suas asas haviam se recolhido e sua aura estava calma, ancorada por uma frequência de segurança que Stark e Shiba haviam programado.
 
@@ -2192,7 +2192,7 @@ Kojou, Yukina, Sayaka e La Folia atravessaram o portal logo em seguida. Em um pi
 
 Kojou guiou o grupo pelos andares residenciais até uma suíte que Stark havia preparado pessoalmente. O quarto era uma mistura de luxo clássico com tecnologia de ponta, digno de uma princesa que agora era aliada da maior força do multiverso.
 
-— Este é o seu quarto, La Folia — disse Kojou, abrindo a porta automática. — Tem de tudo: sistema de defesa piónica, Wi-Fi transdimensional e... bem, se precisar de alguma coisa, é só chamar o VEGA.
+— Este é o seu quarto, La Folia — disse Kojou, abrindo a porta automática. — Tem de tudo: sistema de defesa piônica, Wi-Fi transdimensional e... bem, se precisar de alguma coisa, é só chamar o VEGA.
 
 La Folia analisou o ambiente com um sorriso satisfeito. Ela se virou para Kojou, aproximando-se o suficiente para que apenas ele ouvisse: — É perfeito. E tente não entrar aqui enquanto eu estiver dormindo, Quarto Progenitor. Eu sei que você é um cavalheiro, mas não quero que a Himeragi-san tenha um ataque de nervos.
 
@@ -2310,7 +2310,7 @@ Kojou olhou para o **Slayer**, que estava encostado em uma viga de aço, limpand
 
 — Slayer... uma amiga de infância, a Yuuma, está chegando. Ela não tem para onde ir. Tem problema se ela ficar aqui no 704?
 
-O Slayer levantou a viseira levemente, processando a ficha criminal e a assinatura piónica de Yuuma em milésimos de segundo através do VEGA. — Ela pode ficar. O prédio tem espaço e protocolos de segurança para "civis" especiais. Mas escute bem, Akatsuki: não traga o **Yaze** nem a **Asagi** para dentro dos andares operacionais ainda.
+O Slayer levantou a viseira levemente, processando a ficha criminal e a assinatura piônica de Yuuma em milésimos de segundo através do VEGA. — Ela pode ficar. O prédio tem espaço e protocolos de segurança para "civis" especiais. Mas escute bem, Akatsuki: não traga o **Yaze** nem a **Asagi** para dentro dos andares operacionais ainda.
 
 Kojou assentiu. Ele sabia que o segredo da Baluarte, com o Godzilla no porão e o Coringa no 5º andar, seria demais para a mente de Asagi processar sem um colapso.
 
@@ -2478,7 +2478,7 @@ O que Kou não percebia, envolto em seu delírio de grandeza, era um zumbido qua
 
 A quilômetros dali, no **Prédio 704**, uma tela holográfica gigante no laboratório de Tony Stark brilhou em vermelho.
 
-— "Senhor, detectei uma anomalia piónica de alta frequência nas ruínas da igreja do Setor Sul," — informou a voz sintética de J.A.R.V.I.S. — "Parece ser um ritual de conversão de matéria orgânica para mercúrio piónico."
+— "Senhor, detectei uma anomalia piônica de alta frequência nas ruínas da igreja do Setor Sul," — informou a voz sintética de J.A.R.V.I.S. — "Parece ser um ritual de conversão de matéria orgânica para mercúrio piônico."
 
 Stark, que estava ajustando os propulsores de uma nova armadura, parou o que estava fazendo. — Deixe-me adivinhar: o vilão da semana achou que Itogami é terra sem lei? Jogue a imagem nos drones de reconhecimento invisíveis.
 
@@ -2522,7 +2522,7 @@ Nina sabia que a morte era iminente para ambas. Se Asagi morresse, o ritual de K
 
 — *Asagi... aguente firme...* — a voz de Nina ecoou apenas na mente da garota.
 
-A essência de Nina mergulhou diretamente no ferimento aberto no peito de Asagi. No momento em que se fundiram, uma onda de choque de energia piónica varreu a igreja, jogando Yukina e Kojou para trás.
+A essência de Nina mergulhou diretamente no ferimento aberto no peito de Asagi. No momento em que se fundiram, uma onda de choque de energia piônica varreu a igreja, jogando Yukina e Kojou para trás.
 
 Onde antes havia um ferimento fatal, surgiu um **Orbe Vermelho** brilhante e pulsante, cravado exatamente no centro do esterno de Asagi. O orbe selou a carne, parando o sangramento instantaneamente, mas a um custo terrível: as duas consciências agora estavam presas em um único corpo. Asagi abriu os olhos, que brilharam por um segundo em um tom escarlate sobrenatural, antes de desmaiar sob o peso da fusão.
 
@@ -2554,7 +2554,7 @@ Kou Amatsuka, sentindo pela primeira vez que sua "imortalidade" era uma piada, t
 
 Kojou apontou para a massa prateada com um olhar gélido. — **Quebre.**
 
-O dragão de cristal disparou um sopro de energia piónica absoluta. Onde o raio tocava, a temperatura caía para o zero absoluto instantaneamente. A estrutura molecular do mercúrio de Kou foi paralisada. O metal líquido não apenas parou de se mover; ele foi transformado em um vidro quebradiço e sem vida.
+O dragão de cristal disparou um sopro de energia piônica absoluta. Onde o raio tocava, a temperatura caía para o zero absoluto instantaneamente. A estrutura molecular do mercúrio de Kou foi paralisada. O metal líquido não apenas parou de se mover; ele foi transformado em um vidro quebradiço e sem vida.
 
 Em um piscar de olhos, o dragão bateu suas caudas de cristal contra o chão. A vibração foi calculada para atingir a frequência de ressonância do mercúrio congelado.
 
@@ -2582,7 +2582,7 @@ O **Batman** saltou, seu manto negro se abrindo como as asas de um demônio guar
 
 Wanda Maximoff não precisou de aparelhos. Ela flutuou até o corpo de Asagi, suas mãos movendo-se em padrões complexos enquanto fios de energia vermelha envolviam o orbe cravado no peito da garota.
 
-— O dano tecidual foi severo, mas a fusão é o que a mantém viva — Wanda disse, sua voz tensa. — A consciência da Nina está agindo como um marcapasso piónico, forçando o coração da Asagi a bater. Mas a energia do orbe é instável; é como uma bomba de rejeição alquímica. Se não agirmos rápido, a alma da Nina vai ser consumida pela biologia da Asagi.
+— O dano tecidual foi severo, mas a fusão é o que a mantém viva — Wanda disse, sua voz tensa. — A consciência da Nina está agindo como um marcapasso piônico, forçando o coração da Asagi a bater. Mas a energia do orbe é instável; é como uma bomba de rejeição alquímica. Se não agirmos rápido, a alma da Nina vai ser consumida pela biologia da Asagi.
 
 O Batman, movendo-se com a eficiência de uma máquina, acionou uma maca magnética de transporte. Com movimentos precisos, ele estabilizou a coluna de Asagi e a fixou na plataforma.
 
@@ -2592,7 +2592,7 @@ O Batman, movendo-se com a eficiência de uma máquina, acionou uma maca magnét
 
 Assim que as comportas se fecharam, o transporte disparou em direção à silhueta massiva do Prédio 704\. Dentro da nave, o rádio tático estalou com a voz grave e autoritária do **Doom Slayer**, que já monitorava tudo da sala de comando.
 
-— **Andar 5 preparado** — ecoou a voz do Slayer, vibrando pelo sistema de comunicação. — Tony Stark e Tatsuya Shiba já estão em posição. O tanque de regeneração está online e as frequências de dessonância piónica foram calibradas.
+— **Andar 5 preparado** — ecoou a voz do Slayer, vibrando pelo sistema de comunicação. — Tony Stark e Tatsuya Shiba já estão em posição. O tanque de regeneração está online e as frequências de dessonância piônica foram calibradas.
 
 Kojou, sentado no banco de metal, apertava os punhos. O medo de perder sua melhor amiga era a única coisa que superava sua fúria anterior.
 
@@ -2604,7 +2604,7 @@ O transporte inclinou-se bruscamente para o pouso. Asagi, no centro da cabine, b
 
 # **Capítulo 65: O Banho no 704 e o Véu do Esquecimento**
 
-A operação no 5º andar foi um triunfo da ciência impossível e da magia caótica. Sob as luzes cirúrgicas de Stark, o orbe vermelho foi extraído com a precisão de um desincronizador piónico, enquanto a **Feiticeira Escarlate** usava fios de realidade para tecer um novo invólucro físico para Nina. Horas depois, o buraco no peito de Asagi estava fechado, mas o trauma ainda estava gravado em sua pele.
+A operação no 5º andar foi um triunfo da ciência impossível e da magia caótica. Sob as luzes cirúrgicas de Stark, o orbe vermelho foi extraído com a precisão de um desincronizador piônico, enquanto a **Feiticeira Escarlate** usava fios de realidade para tecer um novo invólucro físico para Nina. Horas depois, o buraco no peito de Asagi estava fechado, mas o trauma ainda estava gravado em sua pele.
 
 Kojou a levou para o seu quarto privado no Prédio 704\. Asagi estava em choque, coberta por uma mistura de fluidos médicos regenerativos e os resquícios do sangue prateado de Kou. Ela tremia violentamente, sentindo-se imunda, como se o metal líquido ainda estivesse rastejando sob seus poros.
 
@@ -2646,7 +2646,7 @@ Kojou sentiu um calafrio. O treinamento do Slayer e os instintos aguçados pelo 
 
 Assim que cruzaram a fronteira para o Lago Kannawa, a atmosfera mudou. O Templo Kamioda não era mais um refúgio familiar; era uma fortaleza.
 
-Assim que Nagisa entrou no salão principal, as portas se selaram com runas de contenção piónica de alto nível. Gajou parou no corredor, bloqueado por duas figuras conhecidas: **Yuiri Hiba** e **Shio Hikawa**, as Sword Shamans da Organização Rei Leão.
+Assim que Nagisa entrou no salão principal, as portas se selaram com runas de contenção piônica de alto nível. Gajou parou no corredor, bloqueado por duas figuras conhecidas: **Yuiri Hiba** e **Shio Hikawa**, as Sword Shamans da Organização Rei Leão.
 
 — O que significa isso?\! — gritou Gajou, mas sua voz vacilou quando sua própria mãe, **Hisano Akatsuki**, surgiu das sombras.
 
@@ -2658,7 +2658,7 @@ Gajou tentou reagir, mas foi rapidamente contido pelas técnicas de Shio. Ele pe
 
 No Prédio 704, Kojou estava na sala de treinamento quando o sinal de GPS oculto que o Batman havia instalado no celular de Nagisa ficou vermelho e desapareceu.
 
-Um segundo depois, a voz de **J.A.R.V.I.S.** ecoou por todo o andar: — *Senhor Akatsuki, detectei uma anomalia de energia piónica no Lago Kannawa. O sinal da Senhorita Nagisa foi forçadamente interrompido por uma barreira de classe Proibida.*
+Um segundo depois, a voz de **J.A.R.V.I.S.** ecoou por todo o andar: — *Senhor Akatsuki, detectei uma anomalia de energia piônica no Lago Kannawa. O sinal da Senhorita Nagisa foi forçadamente interrompido por uma barreira de classe Proibida.*
 
 Kojou parou o soco no ar. Seus olhos brilharam em um escarlate tão intenso que as luzes do laboratório oscilaram. Ele não ligou para o pai. Ele não ligou para a política.
 
@@ -2694,7 +2694,7 @@ Kojou parou. Ele não levantou a mão, mas seus olhos brilharam com um carmesim 
 
 — **Diplomacia acabou quando eles tocaram nela.** — Kojou deu um passo à frente. Ele não invocou um familiar. Ele apenas cerrou o punho e desferiu um soco no ar.
 
-A onda de choque piónica foi tão devastadora que a **Barreira da Prisão**, um espaço dimensional teoricamente inquebrável, **rachou**. O vidro da realidade se estilhaçou. Natsuki foi jogada para trás, seu Cavaleiro desmaterializando-se instantaneamente sob o peso da fúria do Quarto Progenitor.
+A onda de choque piônica foi tão devastadora que a **Barreira da Prisão**, um espaço dimensional teoricamente inquebrável, **rachou**. O vidro da realidade se estilhaçou. Natsuki foi jogada para trás, seu Cavaleiro desmaterializando-se instantaneamente sob o peso da fúria do Quarto Progenitor.
 
 — Foda-se o seu sistema, Natsuki. Eu tentei ser o herói que vocês queriam. Agora, eu vou ser o irmão que a Nagisa precisa. — Kojou passou por ela, as correntes se desfazendo em pó atrás dele.
 
@@ -2724,15 +2724,15 @@ Com um estrondo que sacudiu as fundações de Itogami, centenas de naves cortara
 
 # **Capítulo 68: O Horizonte de Cinzas**
 
-O Lago Kannawa, normalmente um espelho de serenidade rodeado por montanhas, tinha-se tornado um centro de energia piónica instável. O ritual de extração da Avrora estava a começar, liderado por **Shirona Kuraki**, uma das Três Santas. A energia gelada da 12ª Progenitora começava a congelar a superfície da água, mesmo sob o sol da tarde.
+O Lago Kannawa, normalmente um espelho de serenidade rodeado por montanhas, tinha-se tornado um centro de energia piônica instável. O ritual de extração da Avrora estava começando, liderado por **Shirona Kuraki**, uma das Três Santas. A energia gelada da 12ª Progenitora começava a congelar a superfície da água, mesmo sob o sol da tarde.
 
 ### **O Pânico na Sala de Comando**
 
-Dentro do posto avançado da Organização Rei Leão, os técnicos começaram a gritar. Os ecrãs de radar, que antes mostravam apenas o mar vazio, ficaram subitamente saturados de sinais vermelhos.
+Dentro do posto avançado da Organização Rei Leão, os técnicos começaram a gritar. As telas de radar, que antes mostravam apenas o mar vazio, ficaram subitamente saturados de sinais vermelhos.
 
 — Relatório agora\! — ordenou uma das anciãs da Organização.
 
-— Senhora... não entendemos\! — respondeu o operador, com a voz a tremer. — Centenas de assinaturas de calor hipersónicas acabaram de sair de Itogami. Mas não são aviões comerciais... a análise de metal indica tecnologia Stark\! E há mais... algo está a mover-se por baixo da água a 80 nós. É... é massivo\! É do tamanho de uma montanha\!
+— Senhora... não entendemos\! — respondeu o operador, com a voz tremendo. — Centenas de assinaturas de calor hipersônicas acabaram de sair de Itogami. Mas não são aviões comerciais... a análise de metal indica tecnologia Stark\! E há mais... algo está se movendo por baixo da água a 80 nós. É... é massivo\! É do tamanho de uma montanha\!
 
 De repente, um rugido que não vinha dos altifalantes, mas sim das entranhas da terra, sacudiu o templo. O sensor de radiação disparou. **Godzilla acabava de entrar em águas territoriais.**
 
@@ -2740,7 +2740,7 @@ De repente, um rugido que não vinha dos altifalantes, mas sim das entranhas da 
 
 No perímetro do lago, **Yukina Himeragi** e **Sayaka Kirasaka** chegaram exaustas, tendo usado voos de emergência. Elas viram as tropas da JSDF e os Golems em posição de defesa, prontos para "conter" o Quarto Progenitor.
 
-— Parem\! — gritou Himeragi para os comandantes no local. — Vocês têm de cancelar o ritual e libertar a Nagisa agora\! Vocês não sabem o que está a vir\!
+— Parem\! — gritou Himeragi para os comandantes no local. — Vocês têm de cancelar o ritual e libertar a Nagisa agora\! Vocês não sabem o que está vindo\!
 
 — Afasta-te, Shaman — respondeu um oficial da JSDF. — Temos ordens das Três Santas. Se o Akatsuki vier, os nossos Golems e o Wyvern’s Rider irão abatê-lo.
 
@@ -2756,7 +2756,7 @@ No centro da frota, uma cápsula de queda pesada atingiu o solo com a força de 
 
 ### **O Aparecimento do Rei**
 
-Atrás do Slayer, uma figura desceu lentamente, flutuando sobre uma plataforma de gravidade. Kojou Akatsuki, com o seu uniforme de combate negro e os olhos a brilhar com a fúria de mil deuses, olhou diretamente para o templo onde Nagisa estava presa.
+Atrás do Slayer, uma figura desceu lentamente, flutuando sobre uma plataforma de gravidade. Kojou Akatsuki, com o seu uniforme de combate negro e os olhos brilhando com a fúria de mil deuses, olhou diretamente para o templo onde Nagisa estava presa.
 
 Atrás dele, a cabeça colossal de **Godzilla** emergiu das águas do lago, os seus olhos azuis focados nas defesas da Organização. **Kong** saltou de uma nave de transporte, aterrando no topo de um bunker da JSDF e esmagando-o com um único murro.
 
@@ -2764,7 +2764,7 @@ Himeragi e Sayaka caíram de joelhos. Elas viram o Kojou que conheciam — o rap
 
 Kojou olhou para o comando da Organização Rei Leão e a sua voz, amplificada pela tecnologia de Stark e pelo seu próprio poder, ecoou por todo o vale:
 
-— **Eu dei-vos uma oportunidade para viverem. Vocês escolheram a minha irmã. Agora, escolham como querem morrer.**
+— **Eu dei a vocês uma oportunidade para viverem. Vocês escolheram a minha irmã. Agora, escolham como querem morrer.**
 
 # **Capítulo 69: O Teto de Vidro**
 
@@ -2913,7 +2913,7 @@ O retorno da frota da Baluarte a Itogami não foi silencioso. O céu sobre a Ilh
 
 ### **A Chegada do Comandante**
 
-Assim que a rampa da nave capitânia tocou o solo do porto privado do Prédio 704, Kojou saiu carregando Nagisa, seguido por uma fila de mulheres cujas vidas haviam mudado para sempre: **Yukina, Asagi, Sayaka, La Folia, Kanon, Kiriha, Yuiri, Shio** e as outras. Elas olhavam ao redor, vendo soldados da Baluarte em cada esquina, montando torres de defesa piónica.
+Assim que a rampa da nave capitânia tocou o solo do porto privado do Prédio 704, Kojou saiu carregando Nagisa, seguido por uma fila de mulheres cujas vidas haviam mudado para sempre: **Yukina, Asagi, Sayaka, La Folia, Kanon, Kiriha, Yuiri, Shio** e as outras. Elas olhavam ao redor, vendo soldados da Baluarte em cada esquina, montando torres de defesa piônica.
 
 Kojou parou no centro da praça e olhou para o **Doom Slayer**, que estava ao seu lado, imperturbável.
 
@@ -3101,7 +3101,7 @@ Do centro da Arca de Caim, estruturas metálicas colossais começaram a se proje
 
 Cada plataforma era um milagre da engenharia de **Tony Stark**:
 
-* **Sensores de Pulso Piónico:** Capazes de detectar a assinatura mágica de um vampiro ou a vibração de um motor a centenas de milhas de distância.  
+* **Sensores de Pulso Piônico:** Capazes de detectar a assinatura mágica de um vampiro ou a vibração de um motor a centenas de milhas de distância.  
 * **Baterias de Railguns:** Canhões de trilho eletromagnético que não usavam pólvora, mas disparavam projéteis a velocidades de **Mach 7**, capazes de atravessar o casco de um encouraçado e o escudo de um Familiar simultaneamente.
 
 ### **O Pronunciamento do Imperador**

@@ -82,7 +82,7 @@ Bill Randa caminhava pela pista, o vento dos motores a jato bagunçando o que re
 
 — "Coronel. Soube que a sua unidade está prestes a ser desmobilizada para patrulha de fronteira," — disse Randa, sem rodeios.
 
-Packard olhou para Randa com olhos frios, como os de um predador que foi enjaulado por muito tempo. — "A Coalizão acha que o mundo está seguro agora que o Godzilla está a dormir no Japão. Eles querem que nós sejamos polícias de trânsito para Kaijus menores. Os meus homens são soldados, não guardas de parque."
+Packard olhou para Randa com olhos frios, como os de um predador que foi enjaulado por muito tempo. — "A Coalizão acha que o mundo está seguro agora que o Godzilla está dormindo no Japão. Eles querem que nós sejamos polícias de trânsito para Kaijus menores. Os meus homens são soldados, não guardas de parque."
 
 — "Tenho uma missão que exige soldados," — Randa estendeu um mapa tático digital. — "Ilha da Caveira. Uma zona de exclusão de nível vermelho. Tempestades perpétuas, interferência magnética e uma fauna que nunca viu um rifle de plasma."
 
@@ -90,7 +90,7 @@ Packard olhou para o mapa. Ele reconheceu o desafio. Entrar numa zona onde a tec
 
 — "Por que agora, Randa? O Slayer não autoriza missões nessas zonas sem um motivo de segurança global."
 
-— "O motivo é o solo, Coronel," — Randa apontou para os dados de Houston Brooks. — "Estamos a falar de uma entrada direta para a Terra Oca. Se a Ilha cair, o que está lá dentro sobe. E se subir, o Godzilla acorda com fome. Eu quero entrar, mapear e provar que somos nós que devemos controlar aquele portão, não a natureza."
+— "O motivo é o solo, Coronel," — Randa apontou para os dados de Houston Brooks. — "Estamos falando de uma entrada direta para a Terra Oca. Se a Ilha cair, o que está lá dentro sobe. E se subir, o Godzilla acorda com fome. Eu quero entrar, mapear e provar que somos nós que devemos controlar aquele portão, não a natureza."
 
 Packard deu um sorriso sombrio. Ele olhou para o seu braço direito, o **Major Jack Chapman**, e para o **Capitão Earl Cole**, que já preparavam os seus cintos de munição.
 
@@ -120,7 +120,7 @@ Brooks deu um toque no holograma, revelando a Ilha da Caveira como o topo de uma
 
 **Localização: Laboratórios de Biologia de San Lin**
 
-A bióloga **San Lin** assumiu o comando da apresentação. Ela projectou esquemas biológicos de criaturas que desafiavam a lógica: insectos do tamanho de tanques e répteis com ossos reforçados por minerais desconhecidos.
+A bióloga **San Lin** assumiu o comando da apresentação. Ela projetou esquemas biológicos de criaturas que desafiavam a lógica: insectos do tamanho de tanques e répteis com ossos reforçados por minerais desconhecidos.
 
 — "O problema não é apenas a geografia," — explicou San Lin. — "O problema é o equilíbrio. Em 2089, Ghidorah emitiu um sinal que acordou todos os Titãs da superfície. Mas a Ilha da Caveira permaneceu em silêncio. Porquê?"
 
@@ -138,7 +138,7 @@ A sala ficou em silêncio. A missão de mapeamento era, na verdade, uma missão 
 
 **Localização: Fortaleza Baluarte – Localização Classificada (Pacífico)** **Ano: 2102**
 
-Os três helicópteros de transporte da equipa de Bill Randa não eram nada comparados com a escala da **Fortaleza Baluarte**. À medida que as aeronaves se aproximavam da megaestrutura metálica que emergia do oceano como uma montanha de aço e tecnologia Argent, Conrad e Weaver sentiram o peso do que aquilo representava.
+Os três helicópteros de transporte da equipe de Bill Randa não eram nada comparados com a escala da **Fortaleza Baluarte**. À medida que as aeronaves se aproximavam da megaestrutura metálica que emergia do oceano como uma montanha de aço e tecnologia Argent, Conrad e Weaver sentiram o peso do que aquilo representava.
 
 Aquela não era apenas uma base; era o quartel-general de quem tinha parado o fim do mundo em 2089\.
 
@@ -146,15 +146,15 @@ O Pelican de escolta da UNSC guiou os helicópteros para o convés de pouso prin
 
 — "Bem-vindos à casa do homem que não dorme," — disse Randa, ajeitando o casaco enquanto descia.
 
-Packard e os seus Sky Devils saíram em formação, mas até os soldados mais veteranos pararam por um segundo. Guardas em armaduras *Praetor* e Spartans da equipa de elite mantinham a vigilância. No final do corredor de recepção, uma figura massiva aguardava: o **Master Chief**.
+Packard e os seus Sky Devils saíram em formação, mas até os soldados mais veteranos pararam por um segundo. Guardas em armaduras *Praetor* e Spartans da equipe de elite mantinham a vigilância. No final do corredor de recepção, uma figura massiva aguardava: o **Master Chief**.
 
-— "Coronel Packard. Doutor Randa," — a voz do Chief era profunda e calma através do capacete. — "Ele está à vossa espera. Deixem as armas de lado. Não vão precisar delas aqui."
+— "Coronel Packard. Doutor Randa," — a voz do Chief era profunda e calma através do capacete. — "Ele está à sua espera. Deixem as armas de lado. Não vão precisar delas aqui."
 
-Packard hesitou, mas um olhar do Chief fê-lo perceber que ali, ele era apenas um convidado. A equipa atravessou corredores cheios de monitores que rastreavam os batimentos cardíacos de Godzilla e os movimentos tectónicos da Terra Oca.
+Packard hesitou, mas um olhar do Chief fê-lo perceber que ali, ele era apenas um convidado. A equipe atravessou corredores cheios de monitores que rastreavam os batimentos cardíacos de Godzilla e os movimentos tectônicos da Terra Oca.
 
 Finalmente, as portas pneumáticas da sala de comando central abriram-se.
 
-O **Doom Slayer** estava de costas, observando um mapa estelar num ecrã holográfico gigante. Ele não usava palavras, mas a sua presença preenchia o vácuo da sala. Ele virou-se lentamente, o visor do capacete reflectindo a equipa de exploradores.
+O **Doom Slayer** estava de costas, observando um mapa estelar numa tela holográfica gigante. Ele não usava palavras, mas a sua presença preenchia o vácuo da sala. Ele virou-se lentamente, o visor do capacete reflectindo a equipe de exploradores.
 
 Randa deu um passo à frente, nervoso. — "Slayer... os dados de Brooks são claros. A Ilha da Caveira não é apenas um santuário. É uma falha crítica na nossa defesa. Se a Terra Oca entrar em colapso, o que aconteceu em Boston vai parecer uma brincadeira."
 
@@ -162,11 +162,11 @@ O Slayer olhou para Conrad, depois para as fotos de 1944\. Ele sabia que monstro
 
 O Slayer caminhou até à mesa táctica e colocou a sua mão enluvada sobre a projecção da ilha. O sistema da Baluarte brilhou em vermelho, processando os riscos.
 
-**— "A tempestade está a ceder," —** a voz do Slayer, processada pelo capacete, soou como um trovão baixo. **— "Se vocês despertarem o que está lá dentro, terão de o terminar. Eu não vou salvar-vos de uma guerra que vocês próprios começaram."**
+**— "A tempestade está cedendo," —** a voz do Slayer, processada pelo capacete, soou como um trovão baixo. **— "Se vocês despertarem o que está lá dentro, terão de o terminar. Eu não vou salvar vocês de uma guerra que vocês próprios começaram."**
 
 — "Só queremos mapear, senhor," — disse Packard, tentando manter a postura.
 
-O Slayer olhou fixamente para Packard. Ele sentia a sede de sangue do Coronel. **— "Vão. Mas se o Sentinela for um aliado, e vocês o transformarem num inimigo... eu farei daquela ilha o vosso túmulo."**
+O Slayer olhou fixamente para Packard. Ele sentia a sede de sangue do Coronel. **— "Vão. Mas se o Sentinela for um aliado, e vocês o transformarem num inimigo... eu farei daquela ilha o seu túmulo."**
 
 O Slayer deu o comando digital. O acesso foi autorizado. A missão para a Ilha da Caveira tinha, finalmente, a benção do Algoz.
 
@@ -758,15 +758,15 @@ O "Grande" tinha ouvido. E ele estava subindo.
 
 **Localização: Sopé da Montanha Negra – Zona de Extermínio** **Ano: 2102**
 
-A cratera aberta pelas cargas Argent fumegava com um brilho azulado, um buraco negro que descia quilómetros até às entranhas da Terra Oca. O silêncio que se seguiu à explosão era antinatural. O vento tinha parado. Até os insectos da ilha se calaram.
+A cratera aberta pelas cargas Argent fumegava com um brilho azulado, um buraco negro que descia quilômetros até às entranhas da Terra Oca. O silêncio que se seguiu à explosão era antinatural. O vento tinha parado. Até os insectos da ilha se calaram.
 
 **Preston Packard** estava de pé sobre o capô de um MRAP, observando o abismo com binóculos térmicos. Ele levou o rádio aos lábios: — "Sky Devils, levantem voo. Mantenham-se a mil pés. Esperem com as cargas sísmicas de reserva. Se aquela coisa tentar recuar para o buraco, quero que fechem o teto sobre a cabeça dela com fogo e fúria."
 
-Os motores dos helicópteros rugiram, subindo como vespas metálicas ao redor da cratera. Packard saltou do veículo e caminhou até à estação móvel onde **Houston Brooks** e **San Lin** monitorizavam os sensores.
+Os motores dos helicópteros rugiram, subindo como vespas metálicas ao redor da cratera. Packard saltou do veículo e caminhou até à estação móvel onde **Houston Brooks** e **San Lin** monitoravam os sensores.
 
-— "Doutor, fale comigo," — ordenou Packard. — "Conseguem ler o bicho? O que os vossos brinquedos dizem sobre o que está a subir?"
+— "Doutor, fale comigo," — ordenou Packard. — "Conseguem ler o bicho? O que os seus brinquedos dizem sobre o que está subindo?"
 
-Brooks limpou o suor frio da testa, os olhos fixos num gráfico de batimentos cardíacos que parecia o sismo de um continente. — "Coronel... os sensores não estão a ler um animal. Estão a ler um desastre geológico. A densidade óssea desta coisa é infundida com minerais da Terra Oca que nem sequer têm nome. O sistema nervoso dele está ligado à rede Argent que o Slayer injectou. Estamos a ler... um deus de ossos e ódio. Ele não tem um batimento cardíaco regular; ele tem um pulso de percussão. Ele está a usar a onda de choque da sua explosão para se guiar até aqui\!"
+Brooks limpou o suor frio da testa, os olhos fixos num gráfico de batimentos cardíacos que parecia o sismo de um continente. — "Coronel... os sensores não estão lendo um animal. Estão lendo um desastre geológico. A densidade óssea desta coisa é infundida com minerais da Terra Oca que nem sequer têm nome. O sistema nervoso dele está ligado à rede Argent que o Slayer injectou. Estamos lendo... um deus de ossos e ódio. Ele não tem um batimento cardíaco regular; ele tem um pulso de percussão. Ele está usando a onda de choque da sua explosão para se guiar até aqui\!"
 
 Packard sorriu, um gesto gélido que assustou os cientistas. — "Óptimo. Significa que ele é esperto. Vamos testar se essa inteligência o ajuda contra chumbo grosso."
 
@@ -780,7 +780,7 @@ Do alto do posto de comando, o **Optimus Prime (TF Prime)** deu a ordem final: �
 
 Dezenas de jatos rasgaram o céu, as suas turbinas criando um trovão constante sobre a ilha. Em terra, os tanques **T-14 Armata** russos e os **M1 Abrams** americanos giraram as torres em uníssono, apontando para o buraco.
 
-O **Slayer** deu um passo em direcção à beira da cratera. Ele desembainhou a sua lâmina de energia, o brilho carmesim desafiando o azul da Argent no solo. **Kong** estava ao seu lado, os músculos tensos, as cicatrizes no peito a vibrar com a fúria contida.
+O **Slayer** deu um passo em direcção à beira da cratera. Ele desembainhou a sua lâmina de energia, o brilho carmesim desafiando o azul da Argent no solo. **Kong** estava ao seu lado, os músculos tensos, as cicatrizes no peito vibrando com a fúria contida.
 
 — **"Ele está aqui,"** — murmurou o Slayer pelo canal telepático.
 
@@ -804,9 +804,9 @@ Era uma criatura colossal, mas diferente do "Grande". Tinha uma crista óssea qu
 
 Kong lançou-se para a frente, cego pela fúria, mas o braço mecânico massivo do **Hellwalker** barrou-lhe o caminho. O Slayer, dentro do cockpit, usou os altifalantes externos para que a sua voz processada dominasse o caos.
 
-— **"PARA, KONG\!"** — ordenou o Slayer. — **"Se esse aí subiu agora, é apenas para analisar a nossa força. Ele é o batedor de luxo. Se o atacares agora com tudo o que tens, o 'Grandão' lá em baixo vai conhecer os nossos limites antes de sequer sair do buraco\! Recua e deixa o aço falar primeiro\!"**
+— **"PARA, KONG\!"** — ordenou o Slayer. — **"Se esse aí subiu agora, é apenas para analisar a nossa força. Ele é o batedor de luxo. Se o atacares agora com tudo o que tens, o 'Grandão' lá embaixo vai conhecer os nossos limites antes de sequer sair do buraco\! Recua e deixa o aço falar primeiro\!"**
 
-O Slayer sabia que aquele Alfa era apenas o "porteiro". O verdadeiro devorador ainda estava a subir, usando o batedor como escudo.
+O Slayer sabia que aquele Alfa era apenas o "porteiro". O verdadeiro devorador ainda estava subindo, usando o batedor como escudo.
 
 No alto, **Preston Packard** viu a nova criatura e não hesitou. Ele não queria saber de táticas de contenção; ele queria ver o monstro arder.
 
@@ -814,7 +814,7 @@ No alto, **Preston Packard** viu a nova criatura e não hesitou. Ele não queria
 
 Os helicópteros abriram as comportas. As cargas sísmicas Argent caíram como meteoros azuis, atingindo o Alfa e o solo ao seu redor. As explosões não eram de fogo, mas de ondas de choque gravitacionais que faziam a carne do monstro ondular e os seus ossos estalarem. Simultaneamente, as metralhadoras rotativas dos helicópteros começaram a cuspir um rio de balas perfurantes.
 
-O Alfa rugiu em agonia, sendo empurrado de volta para a borda da cratera pelo impacto constante. O Slayer observava os sensores térmicos. Lá em baixo, a assinatura de calor do "Grande" estava a tornar-se branca de tão quente. Ele estava a vir, enfurecido pelo ataque ao seu tenente.
+O Alfa rugiu em agonia, sendo empurrado de volta para a borda da cratera pelo impacto constante. O Slayer observava os sensores térmicos. Lá embaixo, a assinatura de calor do "Grande" estava se tornando branca de tão quente. Ele estava vindo, enfurecido pelo ataque ao seu tenente.
 
 — **"Jaegers, preparem-se para o impacto\!"** — avisou o Slayer, desembainhando a sua espada de energia de 30 metros. — **"Packard, mantém a pressão\! O verdadeiro pesadelo está a segundos de mostrar a cara\!"**
 

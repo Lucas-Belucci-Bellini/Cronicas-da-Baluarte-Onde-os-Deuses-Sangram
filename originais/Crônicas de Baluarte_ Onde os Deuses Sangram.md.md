@@ -1502,7 +1502,7 @@ A paz de cinco anos havia gerado uma nova geração de pilotos e uma complacênc
 
 * **PPDC Reconfigurada:** Sob o comando do Marechal Pentecost (agora auxiliado por Mako Mori no alto comando, enquanto Raleigh Becket treinava a nova geração), a PPDC tinha um alcance global, mas enfrentava **resistência política** de nações que consideravam os Jaegers caros e obsoletos devido à ausência de Kaijus.  
 * **A Nova Geração:** Novos Jaegers foram construídos, mas baseados na velha tecnologia de *Drift* duplo. Pilotos como **Jake Pentecost** (filho do Marechal, embora afastado) representavam a nova guarda, muitas vezes com desdém pela glória da guerra antiga.  
-* **O Retorno de Geiszler:** **Dr. Newton Geiszler** havia se tornado um empresário bem-sucedido, mas sua mente continuava ligada aos Kaijus. A tecnologia do *Drift* continuava a exercer um fascínio perigoso sobre ele, e ele secretamente buscava aprimoramentos.  
+* **O Retorno de Geiszler:** **Dr. Newton Geiszler** havia se tornado um empresário bem-sucedido, mas sua mente continuava ligada aos Kaijus. A tecnologia do *Drift* continuava exercendo um fascínio perigoso sobre ele, e ele secretamente buscava aprimoramentos.  
 * **A Calmaria Antes da Tempestade:** O *DEUS IRAE* permanecia como a sentinela máxima no centro de Hong Kong, um lembrete constante de que a guerra não havia terminado, apenas pausado.
 
 O Marechal Pentecost, com o Slayer ao seu lado, mantinha a PPDC em estado de alerta máximo, investindo pesadamente em drones de vigilância multiversal fornecidos pelos aliados.
@@ -6570,9 +6570,9 @@ O que Luthor não sabia era que o **Doom Slayer** nunca baixava a guarda. Durant
 
 Na sala de comando da **Hellbreaker**:
 
-**V:** "Slayer, os 'peixinhos' morderam o isco. Estou a captar doze... não, quinze assinaturas de Energon Negro a aproximarem-se do perímetro urbano. Eles estão a tentar usar uma frequência de camuflagem, mas os teus sensores de Argent estão a fritar o disfarce deles."
+**V:** "Slayer, os 'peixinhos' morderam a isca. Estou captando doze... não, quinze assinaturas de Energon Negro a aproximarem-se do perímetro urbano. Eles estão tentando usar uma frequência de camuflagem, mas os teus sensores de Argent estão fritando o disfarce deles."
 
-**Doom Slayer:** (Ajustando a sua metralhadora rotativa) "Eles acham que nos apanharam de surpresa. Price, avisa os guardiões. Chief, prepara as equipas de intervenção. Não quero disparos em público até que o perímetro de evacuação esteja ativo."
+**Doom Slayer:** (Ajustando a sua metralhadora rotativa) "Eles acham que nos apanharam de surpresa. Price, avisa os guardiões. Chief, prepara as equipes de intervenção. Não quero disparos em público até que o perímetro de evacuação esteja ativo."
 
 ---
 
@@ -6582,23 +6582,23 @@ O sinal para o intervalo tinha acabado de tocar. Jack e Miko estavam no estacion
 
 **Arcee:** (Pelo comunicador interno) "Jack, sobe agora. Temos companhia."
 
-De repente, três carros pretos de luxo, sem matrículas, aceleraram em direção ao portão da escola. Não eram carros comuns; eram drones Decepticons modificados pela tecnologia da LexCorp. No céu, um drone de reconhecimento disparou um feixe de energia que bloqueou as comunicações telemóveis da cidade.
+De repente, três carros pretos de luxo, sem matrículas, aceleraram em direção ao portão da escola. Não eram carros comuns; eram drones Decepticons modificados pela tecnologia da LexCorp. No céu, um drone de reconhecimento disparou um feixe de energia que bloqueou as comunicações celulares da cidade.
 
-**Jack:** "Arcee, o que está a acontecer?\!"
+**Jack:** "Arcee, o que está acontecendo?\!"
 
 **Miko:** "Bulkhead\! Olha para aqueles carros, eles têm canhões nas portas\!"
 
 No mesmo instante, os detetores instalados pelo Slayer emitiram um sinal sonoro agudo em toda a rede da Resposta.
 
-**V (Pelo rádio de Arcee):** "Atenção, equipa\! O Slayer já deu a luz verde. Ativem os inibidores de sinal e levem os miúdos para a Zona Cero. Price e as equipas de 24 pessoas já estão a caminho em veículos camuflados da Merryweather\!"
+**V (Pelo rádio de Arcee):** "Atenção, equipe\! O Slayer já deu a luz verde. Ativem os inibidores de sinal e levem os garotos para a Zona Cero. Price e as equipes de 24 pessoas já estão a caminho em veículos camuflados da Merryweather\!"
 
 ---
 
 #### **A Intervenção da Resposta**
 
-Quando os drones Decepticons estavam prestes a abrir fogo contra os estudantes, um camião de transporte militar pesado da **UNSC** atravessou o muro da escola, derrapando e criando uma barreira de aço entre os vilões e os civis.
+Quando os drones Decepticons estavam prestes a abrir fogo contra os estudantes, um caminhão de transporte militar pesado da **UNSC** atravessou o muro da escola, derrapando e criando uma barreira de aço entre os vilões e os civis.
 
-De dentro do camião, saíram **12 soldados da equipa de 24**, liderados pelo **Capitão Price**. Eles não usavam armas convencionais; usavam espingardas de plasma da UAC.
+De dentro do caminhão, saíram **12 soldados da equipe de 24**, liderados pelo **Capitão Price**. Eles não usavam armas convencionais; usavam espingardas de plasma da UAC.
 
 **Capitão Price:** "Alvos confirmados\! Fogo à vontade\! Não deixem que esses pedaços de sucata cheguem perto dos civis\!"
 
@@ -6684,11 +6684,11 @@ O Slayer olhou para os jovens. Ele sabia que a vida deles nunca mais seria a mes
 
 Ele olhou para **V**, que sorriu no monitor principal.
 
-**V:** "O 'Chefe' quer dizer que vocês acabaram de receber um bónus de assinatura de contrato. Raf, Miko... passem as vossas contas bancárias. O Slayer está a enviar um 'pouco' para vocês começarem."
+**V:** "O 'Chefe' quer dizer que vocês acabaram de receber um bônus de assinatura de contrato. Raf, Miko... passem as suas contas bancárias. O Slayer está enviando um 'pouco' para vocês começarem."
 
-**Miko:** (Olhando para o telemóvel) "Um pouco? Tem... tem **250 milhões** aqui?\! Slayer, você assaltou o banco central do multiverso?\!"
+**Miko:** (Olhando para o celular) "Um pouco? Tem... tem **250 milhões** aqui?\! Slayer, você assaltou o banco central do multiverso?\!"
 
-**Doom Slayer:** "Dinheiro não tem valor onde eu vivo. Mas aqui, ele compra silêncio e segurança. Se os vossos pais ou o governo perguntarem, digam que algum bilionário excêntrico ou uma fundação anónima vos escolheu para um programa de talentos. Isso geralmente funciona com pessoas gananciosas."
+**Doom Slayer:** "Dinheiro não tem valor onde eu vivo. Mas aqui, ele compra silêncio e segurança. Se os seus pais ou o governo perguntarem, digam que algum bilionário excêntrico ou uma fundação anônima vos escolheu para um programa de talentos. Isso geralmente funciona com pessoas gananciosas."
 
 ---
 
@@ -6698,15 +6698,15 @@ Ele olhou para **V**, que sorriu no monitor principal.
 
 O Slayer apenas assentiu. Ele então virou-se para **Jack**, que parecia o mais hesitante.
 
-**Doom Slayer:** "Jack... para você, o dinheiro está lá, mas eu estou a pensar em algo diferente. Se algo aparecer na sua porta, não será apenas um depósito bancário. Eu vi como você lida com a Arcee. Você tem o instinto de um líder, mas falta-lhe o equipamento."
+**Doom Slayer:** "Jack... para você, o dinheiro está lá, mas eu estou pensando em algo diferente. Se algo aparecer na sua porta, não será apenas um depósito bancário. Eu vi como você lida com a Arcee. Você tem o instinto de um líder, mas falta-lhe o equipamento."
 
 Ele apontou para uma maleta de metal com o símbolo da UAC.
 
 **Doom Slayer:** "Raf e Miko podem usar o dinheiro para fortificar as suas vidas. Para você, Jack, eu tenho algo que o dinheiro não compra. Se o Luthor aparecer, você não será apenas um protegido. Você será um problema para ele."
 
-**Jack:** "Você está a dizer que... você quer me treinar para lutar como vocês?"
+**Jack:** "Você está dizendo que... você quer me treinar para lutar como vocês?"
 
-**Capitão Price:** (Aproximando-se, acendendo um charuto) "Ele está a dizer que, se a merda bater no ventilador de novo, você não vai estar apenas a correr no banco de trás da Arcee. Você vai ter as ferramentas para revidar."
+**Capitão Price:** (Aproximando-se, acendendo um charuto) "Ele está dizendo que, se a merda bater no ventilador de novo, você não vai estar apenas correndo no banco de trás da Arcee. Você vai ter as ferramentas para revidar."
 
 ---
 
@@ -6714,7 +6714,7 @@ Ele apontou para uma maleta de metal com o símbolo da UAC.
 
 Enquanto os jovens processavam a ideia de serem adolescentes multimilionários e soldados em treinamento, na órbita, **Lex Luthor** recebia um alerta.
 
-**Lex Luthor:** "Interessante... uma movimentação financeira massiva e inexplicável em Jasper. Três contas de adolescentes. O Slayer está a tentar estabilizar o ambiente deles."
+**Lex Luthor:** "Interessante... uma movimentação financeira massiva e inexplicável em Jasper. Três contas de adolescentes. O Slayer está tentando estabilizar o ambiente deles."
 
 Ele olhou para o monitor, onde o portal do Inferno ainda ecoava nos seus sonhos.
 
@@ -6750,7 +6750,7 @@ Ele olhou para o Slayer com um aceno de respeito.
 
 **Arcee:** "Deixa com a gente. Com essa nova camuflagem, seremos apenas um sussurro no vento do deserto."
 
-**V:** "Ativando o manto de invisibilidade em 3... 2... 1... Boa sorte, miúdos. Eu estarei no vosso ouvido, mas lembrem-se: se dispararem, o brilho do plasma vai denunciar a vossa posição. Mantenham os dedos longe do gatilho\!"
+**V:** "Ativando o manto de invisibilidade em 3... 2... 1... Boa sorte, garotos. Eu estarei no seu ouvido, mas lembrem-se: se dispararem, o brilho do plasma vai denunciar a sua posição. Mantenham os dedos longe do gatilho\!"
 
 Arcee acelerou silenciosamente para fora da base, sumindo de vista antes mesmo de cruzar o portão principal.
 
@@ -6764,7 +6764,7 @@ Havia contêineres com a marca da **LexCorp** espalhados por toda a base. **Sint
 
 **Jack:** (Sussurrando pelo rádio de Arcee) "V, você está vendo isso? Eles não estão apenas minerando. Eles estão misturando o Energon com algo... parece que estão criando células de combustível híbridas."
 
-**V:** "Estou a captar, Jack. Estão a tentar estabilizar o Energon comum para servir de 'bateria' para o Energon Negro. Se o Luthor conseguir criar munição estável de Energon Negro para os Sintéticos dele..."
+**V:** "Estou captando, Jack. Estão tentando estabilizar o Energon comum para servir de 'bateria' para o Energon Negro. Se o Luthor conseguir criar munição estável de Energon Negro para os Sintéticos dele..."
 
 **Arcee:** "Jack, olha ali. Perto da tenda principal de comando."
 
@@ -7064,9 +7064,9 @@ Luthor apontou para uma rede de estações orbitais e fábricas automatizadas oc
 
 De volta à Terra, na base de Jasper, **V** interceptou uma transmissão de dados de alta largura de banda vinda de Cybertron.
 
-**V:** "Slayer, você tinha razão. O Luthor está a ignorar a sua posição no núcleo. Ele está a injetar códigos da LexCorp nos antigos sistemas de manufatura de Kaon. Ele está a transformar o planeta morto numa fábrica de montagem em massa\!"
+**V:** "Slayer, você tinha razão. O Luthor está ignorando a sua posição no núcleo. Ele está injetando códigos da LexCorp nos antigos sistemas de manufatura de Kaon. Ele está transformando o planeta morto numa fábrica de montagem em massa\!"
 
-**Optimus Prime (WFC):** "Ele está a profanar o nosso lar de uma forma que Megatron nunca ousou. Ele está a tratar Cybertron como uma peça de hardware\!"
+**Optimus Prime (WFC):** "Ele está profanando o nosso lar de uma forma que Megatron nunca ousou. Ele está tratando Cybertron como uma peça de hardware\!"
 
 **Doom Slayer:** (Pelo rádio, sua voz vindo das profundezas de Cybertron) "Deixe-o construir. Quanto maior a base dele, mais fácil será para eu encontrar o que destruir. Continuem a fortificar a Terra. Price, comece a fase 2 do treino do Jack. Se o Luthor quer uma guerra de infraestrutura, vamos dar-lhe uma que ele não possa processar."
 
@@ -7112,7 +7112,7 @@ A invasão foi uma visão de terror para qualquer Decepticon que ainda restasse.
 
 #### **IV. A Fortaleza da Sentelha**
 
-Enquanto a batalha rugia nas fundições, o Slayer começou a executar a segunda parte do plano. Equipas de engenheiros da UAC e da UNSC, protegidas por **Saber** e **Archer**, começaram a descarregar módulos de construção maciços ao redor do Poço das Centelhas.
+Enquanto a batalha rugia nas fundições, o Slayer começou a executar a segunda parte do plano. Equipes de engenheiros da UAC e da UNSC, protegidas por **Saber** e **Archer**, começaram a descarregar módulos de construção maciços ao redor do Poço das Centelhas.
 
 **V:** "Slayer, os alicerces da **Base Bastion-Cybertron** estão sendo fixados. Estamos convertendo a energia Argent da base para criar um escudo de contenção sobre o núcleo de Primus. Se o Luthor tentar um contra-ataque desesperado, ele vai bater em uma parede de realidade pura."
 
@@ -7368,7 +7368,7 @@ O "novo" Megatron era muito mais perigoso: ele agora tinha paciência.
 
 A tensão no hangar da **Base Bastion** era tão densa que poderia ser cortada por uma lâmina de íons. O **Doom Slayer** permanecia imóvel, a mão direita pairando perto da coronha da sua Super Escopeta, enquanto a voz de Megatron ecoava pelos alto-falantes da base.
 
-**Doom Slayer:** "Você não está aqui para falar de paz, Megatron. Você está falando do **Unicron**, não está? Você sentiu o que eu senti quando estive no abismo. Ele está a acordar sob os pés dos humanos."
+**Doom Slayer:** "Você não está aqui para falar de paz, Megatron. Você está falando do **Unicron**, não está? Você sentiu o que eu senti quando estive no abismo. Ele está acordando sob os pés dos humanos."
 
 **Megatron:** "Sempre perspicaz, Slayer. Sim. O Caos trazido por Luthor e o uso excessivo de Energon Negro aceleraram o despertar do Destruidor de Mundos. Eu sei como desativá-lo, mas não com os recursos limitados que tenho agora. A trégua é uma necessidade lógica... para ambos."
 
@@ -7394,7 +7394,7 @@ Minutos depois, um portal abriu-se na ponte da *Nemesis*. Knock Out entrou prime
 
 **Knock Out:** "Algo útil? Talvez não em termos de equipamento imediato, meu Lorde... mas encontrei alguém que certamente mudará o cálculo desta guerra."
 
-Shockwave entrou na ponte com o seu passo pesado e rítmico. O silêncio caiu sobre a tripulação. **Starscream**, que ainda estava a recuperar do chute de Megatron e tentava manter uma postura de dignidade, quase caiu do trono novamente.
+Shockwave entrou na ponte com o seu passo pesado e rítmico. O silêncio caiu sobre a tripulação. **Starscream**, que ainda estava recuperando do chute de Megatron e tentava manter uma postura de dignidade, quase caiu do trono novamente.
 
 **Shockwave:** (Ignorando todos e olhando diretamente para Starscream) "Comandante Starscream. Explique por que os meus pedidos de resgate e sinais de transmissão de sub-espaço não foram atendidos durante os últimos ciclos solares."
 
@@ -7440,7 +7440,7 @@ Ele deu um passo à frente, o visor fixo no Optimus do universo *Prime*.
 
 O Slayer estendeu a mão, revelando um dispositivo de armazenamento de dados da UAC, modificado com tecnologia de cristal Argent.
 
-**Doom Slayer:** "Controle mental ou apagamento comigo é impossível. Minha mente é uma fortaleza que nem o Inferno conseguiu rachar. Se vocês caírem ou esquecerem quem são, eu serei o guardião da vossa essência."
+**Doom Slayer:** "Controle mental ou apagamento comigo é impossível. Minha mente é uma fortaleza que nem o Inferno conseguiu rachar. Se vocês caírem ou esquecerem quem são, eu serei o guardião da sua essência."
 
 ---
 
@@ -7522,7 +7522,7 @@ Cooper foi lançado pelo ar, disparando o seu rifle de pulso contra as articula�
 
 Enquanto a luta rugia, Shockwave conectou um cabo de dados a uma das "veias" pulsantes na parede.
 
-**Shockwave:** "Parem\! O combate físico é ineficiente a longo prazo. Eu localizei o **Nervo Central** que liga a consciência de Unicron à sua forma física. Optimus Prime, se você pretende usar a Matriz, o ponto de inserção é a 500 metros abaixo desta câmara. Mas fiquem avisados: Unicron está ciente da sua intenção. Ele está a concentrar todo o Energon Negro para esse ponto."
+**Shockwave:** "Parem\! O combate físico é ineficiente a longo prazo. Eu localizei o **Nervo Central** que liga a consciência de Unicron à sua forma física. Optimus Prime, se você pretende usar a Matriz, o ponto de inserção é a 500 metros abaixo desta câmara. Mas fiquem avisados: Unicron está ciente da sua intenção. Ele está concentrando todo o Energon Negro para esse ponto."
 
 **Megatron:** "Vão, Primes\! Eu e o Slayer manteremos a retaguarda aqui. Não pensem que isto é um favor... apenas não quero que o meu futuro planeta de conquista seja destruído por um deus faminto."
 
@@ -7530,7 +7530,7 @@ O Slayer olhou para Megatron. Não havia confiança, apenas o reconhecimento de 
 
 **Doom Slayer:** "Primes, vão para o Nervo Central. BT, Cooper, fiquem com eles. Eu vou garantir que nada siga vocês."
 
-O caminho para o centro do Caos estava aberto, mas o peso da Matriz no peito de Optimus parecia ficar mais pesado a cada passo, como se Unicron estivesse a tentar esmagar a sua alma antes mesmo do confronto final.
+O caminho para o centro do Caos estava aberto, mas o peso da Matriz no peito de Optimus parecia ficar mais pesado a cada passo, como se Unicron estivesse tentando esmagar a sua alma antes mesmo do confronto final.
 
 ### **Capítulo 31: O Crepúsculo de Orion Pax**
 
@@ -7618,7 +7618,7 @@ O Slayer retirou o dispositivo de armazenamento Argent de seu cinto. Ele brilhav
 
 **Doom Slayer:** "V, conecte a interface. Ratchet, monitore a centelha dele. Se a pressão da informação for demais, o backup pode fritar os circuitos dele. Eu não vou devolver um corpo quebrado ao mundo."
 
-**V:** "Estou a carregar os protocolos de injeção neuronal. Vai ser como despejar um oceano dentro de uma taça de cristal. Slayer, preciso que a tua energia Argent estabilize a frequência da Matriz, ou o corpo de Orion vai rejeitar o 'eu' futuro."
+**V:** "Estou carregando os protocolos de injeção neuronal. Vai ser como despejar um oceano dentro de uma taça de cristal. Slayer, preciso que a tua energia Argent estabilize a frequência da Matriz, ou o corpo de Orion vai rejeitar o 'eu' futuro."
 
 ---
 
@@ -8101,7 +8101,7 @@ O céu da Terra Unificada ardia com a fúria de mil sóis quando os motores de d
 
 No entanto, antes que o Slayer pudesse dar o primeiro passo, a lógica fria de **Shockwave** entrou em ação nos bastidores da nave caída, onde, cercado por painéis em chamas e ignorando os avisos de falha estrutural, ele ativou a chave mestra dos tubos de clonagem que havia trazido do passado, calculando que a única variável capaz de quebrar o cerco orbital era o caos biológico irracional, e com um comando de voz monótono, ele declarou: "A extinção é uma consequência lógica da guerra, libertem os espécimes, alvo primário: a frota estelar inimiga", e instantaneamente, o solo ao redor da *Nemesis* explodiu, não por bombas, mas pela emergência de centenas de **Predacons** clonados, bestas de metal jurássico que alçaram voo com rugidos que abafavam as turbinas dos caças, dragões mecânicos cuspindo fogo de Energon Negro que subiram em espiral suicida em direção à estratosfera, colidindo diretamente contra os escudos dos Destróieres Estelares e das fragatas da UNSC, rasgando o casco das naves imperiais com garras de adamantium enquanto TIE Fighters e X-Wings (agora aliados por necessidade) tentavam desesperadamente abater as criaturas em um dogfight aéreo que desafiava a sanidade de qualquer piloto.
 
-O **Grande Moff Tarkin**, observando do convés do *Executer* enquanto um Predacon calcificava a torre de comando de um Destróier vizinho com um sopro de chamas corrosivas, perdeu sua habitual compostura britânica, gritando para os oficiais de convés: "Intensifiquem o fogo nas baterias antiaéreas\! Essas bestas primitivas estão a rasgar o duru-aço como se fosse papel\! Lorde Vader, envie o esquadrão pessoal, não podemos perder a superioridade orbital para lagartos de sucata\!", enquanto ao mesmo tempo, no solo, os **Helldivers** entravam em pânico controlado, disparando seus rifles contra as feras que mergulhavam sobre as linhas de frente, gritando "Pela Democracia\!" e "Chamem o ataque orbital de 500kg\!", criando uma chuva de sangue, óleo e fogo que transformava o campo de batalha em uma pintura do inferno de Dante, onde a tecnologia futurista colidia com a selvageria pré-histórica de Cybertron.
+O **Grande Moff Tarkin**, observando do convés do *Executer* enquanto um Predacon calcificava a torre de comando de um Destróier vizinho com um sopro de chamas corrosivas, perdeu sua habitual compostura britânica, gritando para os oficiais de convés: "Intensifiquem o fogo nas baterias antiaéreas\! Essas bestas primitivas estão rasgando o duru-aço como se fosse papel\! Lorde Vader, envie o esquadrão pessoal, não podemos perder a superioridade orbital para lagartos de sucata\!", enquanto ao mesmo tempo, no solo, os **Helldivers** entravam em pânico controlado, disparando seus rifles contra as feras que mergulhavam sobre as linhas de frente, gritando "Pela Democracia\!" e "Chamem o ataque orbital de 500kg\!", criando uma chuva de sangue, óleo e fogo que transformava o campo de batalha em uma pintura do inferno de Dante, onde a tecnologia futurista colidia com a selvageria pré-histórica de Cybertron.
 
 Foi neste cenário de carnificina que o **Imperador da Humanidade (Warhammer 40k)**, uma figura titânica envolta em armadura dourada que irradiava uma luz psíquica quase cegante, deu um passo à frente da linha de defesa, sua voz ressoando não apenas nos ouvidos, mas nas mentes de todos os presentes, humanos e máquinas: "*A abominação da inteligência artificial corrompida ousa desafiar a luz da humanidade? Esta heresia mecânica termina agora*", e com um gesto de sua garra relâmpago, ele disparou uma onda de energia psíquica que pulverizou uma dúzia de Vehicons que tentavam proteger Megatron, abrindo caminho para que ele, o Slayer e os três Primes avançassem como os quatro cavaleiros de um apocalipse justo, marchando através do fogo cruzado sem vacilar, cada passo uma sentença de morte para o líder Decepticon.
 
@@ -9731,7 +9731,7 @@ O *Baluarte-Alpha* pairava diante das ruínas de uma civilização que existiu a
 
 Dentro do submarino, a tensão era palpável. **Isaac Clarke** e o **Master Chief** finalizavam a calibração da ogiva nuclear, mas não era uma montagem comum. A bomba estava envolta por bobinas de energia Argent e estabilizadores de campo da Militech.
 
-— "A teoria é simples, mas a execução é um pesadelo," — explicou Isaac Clarke, suando dentro do seu fato de engenharia. — "Se detonarmos apenas a ogiva, a explosão espalha-se e o Godzilla absorve apenas 30%. O resto implode o templo. Mas, com os portais de curto alcance da Baluarte, vamos criar uma 'Bolha de Confinamento Argent'."
+— "A teoria é simples, mas a execução é um pesadelo," — explicou Isaac Clarke, suando dentro do seu traje de engenharia. — "Se detonarmos apenas a ogiva, a explosão espalha-se e o Godzilla absorve apenas 30%. O resto implode o templo. Mas, com os portais de curto alcance da Baluarte, vamos criar uma 'Bolha de Confinamento Argent'."
 
 O **Doom Slayer** observava o holograma do plano. — **"O portal vai comprimir a explosão. Toda a energia da fissão será convertida em radiação pura e injetada diretamente no sistema circulatório dele. Ele não vai apenas acordar... ele vai entrar em combustão nuclear."**
 
@@ -9739,11 +9739,11 @@ O **Doom Slayer** observava o holograma do plano. — **"O portal vai comprimir 
 
 — **"V (Cyberpunk), activa o link satélite,"** — ordenou o Slayer.
 
-Na ponte de comando, V acionou os comandos. — "Link estabelecido. Temos um portal de saída sincronizado em Washington D.C., exatamente acima do ninho do Ghidorah. Assim que a bolha colapsar aqui em baixo, o excesso de radiação gama será 'cuspido' pelo portal em D.C. Vai ser como uma descarga de plasma solar na cara daquela hidra alienígena."
+Na ponte de comando, V acionou os comandos. — "Link estabelecido. Temos um portal de saída sincronizado em Washington D.C., exatamente acima do ninho do Ghidorah. Assim que a bolha colapsar aqui embaixo, o excesso de radiação gama será 'cuspido' pelo portal em D.C. Vai ser como uma descarga de plasma solar na cara daquela hidra alienígena."
 
 Serizawa aproximou-se da ogiva. Ele sabia que alguém teria de armar o detonador manualmente se o sistema automático falhasse devido à pressão extrema. No filme, seria o seu sacrifício, mas aqui, as regras eram outras.
 
-— "Doutor, eu sei o que está a pensar," — disse o Master Chief, colocando a mão no ombro de Serizawa. — "Mas temos drones e Jaegers. Não precisa de ser uma viagem de ida."
+— "Doutor, eu sei o que está pensando," — disse o Master Chief, colocando a mão no ombro de Serizawa. — "Mas temos drones e Jaegers. Não precisa de ser uma viagem de ida."
 
 — "O Godzilla precisa de sentir a presença de um aliado, Chief," — respondeu Serizawa, com uma calma profunda. — "Ele não confia em máquinas. Ele confia na intenção."
 
@@ -10010,7 +10010,7 @@ Bill Randa caminhava pela pista, o vento dos motores a jato bagunçando o que re
 
 — "Coronel. Soube que a sua unidade está prestes a ser desmobilizada para patrulha de fronteira," — disse Randa, sem rodeios.
 
-Packard olhou para Randa com olhos frios, como os de um predador que foi enjaulado por muito tempo. — "A Coalizão acha que o mundo está seguro agora que o Godzilla está a dormir no Japão. Eles querem que nós sejamos polícias de trânsito para Kaijus menores. Os meus homens são soldados, não guardas de parque."
+Packard olhou para Randa com olhos frios, como os de um predador que foi enjaulado por muito tempo. — "A Coalizão acha que o mundo está seguro agora que o Godzilla está dormindo no Japão. Eles querem que nós sejamos polícias de trânsito para Kaijus menores. Os meus homens são soldados, não guardas de parque."
 
 — "Tenho uma missão que exige soldados," — Randa estendeu um mapa tático digital. — "Ilha da Caveira. Uma zona de exclusão de nível vermelho. Tempestades perpétuas, interferência magnética e uma fauna que nunca viu um rifle de plasma."
 
@@ -10018,7 +10018,7 @@ Packard olhou para o mapa. Ele reconheceu o desafio. Entrar numa zona onde a tec
 
 — "Por que agora, Randa? O Slayer não autoriza missões nessas zonas sem um motivo de segurança global."
 
-— "O motivo é o solo, Coronel," — Randa apontou para os dados de Houston Brooks. — "Estamos a falar de uma entrada direta para a Terra Oca. Se a Ilha cair, o que está lá dentro sobe. E se subir, o Godzilla acorda com fome. Eu quero entrar, mapear e provar que somos nós que devemos controlar aquele portão, não a natureza."
+— "O motivo é o solo, Coronel," — Randa apontou para os dados de Houston Brooks. — "Estamos falando de uma entrada direta para a Terra Oca. Se a Ilha cair, o que está lá dentro sobe. E se subir, o Godzilla acorda com fome. Eu quero entrar, mapear e provar que somos nós que devemos controlar aquele portão, não a natureza."
 
 Packard deu um sorriso sombrio. Ele olhou para o seu braço direito, o **Major Jack Chapman**, e para o **Capitão Earl Cole**, que já preparavam os seus cintos de munição.
 
@@ -10048,7 +10048,7 @@ Brooks deu um toque no holograma, revelando a Ilha da Caveira como o topo de uma
 
 **Localização: Laboratórios de Biologia de San Lin**
 
-A bióloga **San Lin** assumiu o comando da apresentação. Ela projectou esquemas biológicos de criaturas que desafiavam a lógica: insectos do tamanho de tanques e répteis com ossos reforçados por minerais desconhecidos.
+A bióloga **San Lin** assumiu o comando da apresentação. Ela projetou esquemas biológicos de criaturas que desafiavam a lógica: insectos do tamanho de tanques e répteis com ossos reforçados por minerais desconhecidos.
 
 — "O problema não é apenas a geografia," — explicou San Lin. — "O problema é o equilíbrio. Em 2089, Ghidorah emitiu um sinal que acordou todos os Titãs da superfície. Mas a Ilha da Caveira permaneceu em silêncio. Porquê?"
 
@@ -10066,7 +10066,7 @@ A sala ficou em silêncio. A missão de mapeamento era, na verdade, uma missão 
 
 **Localização: Fortaleza Baluarte – Localização Classificada (Pacífico)** **Ano: 2102**
 
-Os três helicópteros de transporte da equipa de Bill Randa não eram nada comparados com a escala da **Fortaleza Baluarte**. À medida que as aeronaves se aproximavam da megaestrutura metálica que emergia do oceano como uma montanha de aço e tecnologia Argent, Conrad e Weaver sentiram o peso do que aquilo representava.
+Os três helicópteros de transporte da equipe de Bill Randa não eram nada comparados com a escala da **Fortaleza Baluarte**. À medida que as aeronaves se aproximavam da megaestrutura metálica que emergia do oceano como uma montanha de aço e tecnologia Argent, Conrad e Weaver sentiram o peso do que aquilo representava.
 
 Aquela não era apenas uma base; era o quartel-general de quem tinha parado o fim do mundo em 2089\.
 
@@ -10074,15 +10074,15 @@ O Pelican de escolta da UNSC guiou os helicópteros para o convés de pouso prin
 
 — "Bem-vindos à casa do homem que não dorme," — disse Randa, ajeitando o casaco enquanto descia.
 
-Packard e os seus Sky Devils saíram em formação, mas até os soldados mais veteranos pararam por um segundo. Guardas em armaduras *Praetor* e Spartans da equipa de elite mantinham a vigilância. No final do corredor de recepção, uma figura massiva aguardava: o **Master Chief**.
+Packard e os seus Sky Devils saíram em formação, mas até os soldados mais veteranos pararam por um segundo. Guardas em armaduras *Praetor* e Spartans da equipe de elite mantinham a vigilância. No final do corredor de recepção, uma figura massiva aguardava: o **Master Chief**.
 
-— "Coronel Packard. Doutor Randa," — a voz do Chief era profunda e calma através do capacete. — "Ele está à vossa espera. Deixem as armas de lado. Não vão precisar delas aqui."
+— "Coronel Packard. Doutor Randa," — a voz do Chief era profunda e calma através do capacete. — "Ele está à sua espera. Deixem as armas de lado. Não vão precisar delas aqui."
 
-Packard hesitou, mas um olhar do Chief fê-lo perceber que ali, ele era apenas um convidado. A equipa atravessou corredores cheios de monitores que rastreavam os batimentos cardíacos de Godzilla e os movimentos tectónicos da Terra Oca.
+Packard hesitou, mas um olhar do Chief fê-lo perceber que ali, ele era apenas um convidado. A equipe atravessou corredores cheios de monitores que rastreavam os batimentos cardíacos de Godzilla e os movimentos tectônicos da Terra Oca.
 
 Finalmente, as portas pneumáticas da sala de comando central abriram-se.
 
-O **Doom Slayer** estava de costas, observando um mapa estelar num ecrã holográfico gigante. Ele não usava palavras, mas a sua presença preenchia o vácuo da sala. Ele virou-se lentamente, o visor do capacete reflectindo a equipa de exploradores.
+O **Doom Slayer** estava de costas, observando um mapa estelar numa tela holográfica gigante. Ele não usava palavras, mas a sua presença preenchia o vácuo da sala. Ele virou-se lentamente, o visor do capacete reflectindo a equipe de exploradores.
 
 Randa deu um passo à frente, nervoso. — "Slayer... os dados de Brooks são claros. A Ilha da Caveira não é apenas um santuário. É uma falha crítica na nossa defesa. Se a Terra Oca entrar em colapso, o que aconteceu em Boston vai parecer uma brincadeira."
 
@@ -10090,11 +10090,11 @@ O Slayer olhou para Conrad, depois para as fotos de 1944\. Ele sabia que monstro
 
 O Slayer caminhou até à mesa táctica e colocou a sua mão enluvada sobre a projecção da ilha. O sistema da Baluarte brilhou em vermelho, processando os riscos.
 
-**— "A tempestade está a ceder," —** a voz do Slayer, processada pelo capacete, soou como um trovão baixo. **— "Se vocês despertarem o que está lá dentro, terão de o terminar. Eu não vou salvar-vos de uma guerra que vocês próprios começaram."**
+**— "A tempestade está cedendo," —** a voz do Slayer, processada pelo capacete, soou como um trovão baixo. **— "Se vocês despertarem o que está lá dentro, terão de o terminar. Eu não vou salvar vocês de uma guerra que vocês próprios começaram."**
 
 — "Só queremos mapear, senhor," — disse Packard, tentando manter a postura.
 
-O Slayer olhou fixamente para Packard. Ele sentia a sede de sangue do Coronel. **— "Vão. Mas se o Sentinela for um aliado, e vocês o transformarem num inimigo... eu farei daquela ilha o vosso túmulo."**
+O Slayer olhou fixamente para Packard. Ele sentia a sede de sangue do Coronel. **— "Vão. Mas se o Sentinela for um aliado, e vocês o transformarem num inimigo... eu farei daquela ilha o seu túmulo."**
 
 O Slayer deu o comando digital. O acesso foi autorizado. A missão para a Ilha da Caveira tinha, finalmente, a benção do Algoz.
 
@@ -10686,15 +10686,15 @@ O "Grande" tinha ouvido. E ele estava subindo.
 
 **Localização: Sopé da Montanha Negra – Zona de Extermínio** **Ano: 2102**
 
-A cratera aberta pelas cargas Argent fumegava com um brilho azulado, um buraco negro que descia quilómetros até às entranhas da Terra Oca. O silêncio que se seguiu à explosão era antinatural. O vento tinha parado. Até os insectos da ilha se calaram.
+A cratera aberta pelas cargas Argent fumegava com um brilho azulado, um buraco negro que descia quilômetros até às entranhas da Terra Oca. O silêncio que se seguiu à explosão era antinatural. O vento tinha parado. Até os insectos da ilha se calaram.
 
 **Preston Packard** estava de pé sobre o capô de um MRAP, observando o abismo com binóculos térmicos. Ele levou o rádio aos lábios: — "Sky Devils, levantem voo. Mantenham-se a mil pés. Esperem com as cargas sísmicas de reserva. Se aquela coisa tentar recuar para o buraco, quero que fechem o teto sobre a cabeça dela com fogo e fúria."
 
-Os motores dos helicópteros rugiram, subindo como vespas metálicas ao redor da cratera. Packard saltou do veículo e caminhou até à estação móvel onde **Houston Brooks** e **San Lin** monitorizavam os sensores.
+Os motores dos helicópteros rugiram, subindo como vespas metálicas ao redor da cratera. Packard saltou do veículo e caminhou até à estação móvel onde **Houston Brooks** e **San Lin** monitoravam os sensores.
 
-— "Doutor, fale comigo," — ordenou Packard. — "Conseguem ler o bicho? O que os vossos brinquedos dizem sobre o que está a subir?"
+— "Doutor, fale comigo," — ordenou Packard. — "Conseguem ler o bicho? O que os seus brinquedos dizem sobre o que está subindo?"
 
-Brooks limpou o suor frio da testa, os olhos fixos num gráfico de batimentos cardíacos que parecia o sismo de um continente. — "Coronel... os sensores não estão a ler um animal. Estão a ler um desastre geológico. A densidade óssea desta coisa é infundida com minerais da Terra Oca que nem sequer têm nome. O sistema nervoso dele está ligado à rede Argent que o Slayer injectou. Estamos a ler... um deus de ossos e ódio. Ele não tem um batimento cardíaco regular; ele tem um pulso de percussão. Ele está a usar a onda de choque da sua explosão para se guiar até aqui\!"
+Brooks limpou o suor frio da testa, os olhos fixos num gráfico de batimentos cardíacos que parecia o sismo de um continente. — "Coronel... os sensores não estão lendo um animal. Estão lendo um desastre geológico. A densidade óssea desta coisa é infundida com minerais da Terra Oca que nem sequer têm nome. O sistema nervoso dele está ligado à rede Argent que o Slayer injectou. Estamos lendo... um deus de ossos e ódio. Ele não tem um batimento cardíaco regular; ele tem um pulso de percussão. Ele está usando a onda de choque da sua explosão para se guiar até aqui\!"
 
 Packard sorriu, um gesto gélido que assustou os cientistas. — "Óptimo. Significa que ele é esperto. Vamos testar se essa inteligência o ajuda contra chumbo grosso."
 
@@ -10708,7 +10708,7 @@ Do alto do posto de comando, o **Optimus Prime (TF Prime)** deu a ordem final: �
 
 Dezenas de jatos rasgaram o céu, as suas turbinas criando um trovão constante sobre a ilha. Em terra, os tanques **T-14 Armata** russos e os **M1 Abrams** americanos giraram as torres em uníssono, apontando para o buraco.
 
-O **Slayer** deu um passo em direcção à beira da cratera. Ele desembainhou a sua lâmina de energia, o brilho carmesim desafiando o azul da Argent no solo. **Kong** estava ao seu lado, os músculos tensos, as cicatrizes no peito a vibrar com a fúria contida.
+O **Slayer** deu um passo em direcção à beira da cratera. Ele desembainhou a sua lâmina de energia, o brilho carmesim desafiando o azul da Argent no solo. **Kong** estava ao seu lado, os músculos tensos, as cicatrizes no peito vibrando com a fúria contida.
 
 — **"Ele está aqui,"** — murmurou o Slayer pelo canal telepático.
 
@@ -10732,9 +10732,9 @@ Era uma criatura colossal, mas diferente do "Grande". Tinha uma crista óssea qu
 
 Kong lançou-se para a frente, cego pela fúria, mas o braço mecânico massivo do **Hellwalker** barrou-lhe o caminho. O Slayer, dentro do cockpit, usou os altifalantes externos para que a sua voz processada dominasse o caos.
 
-— **"PARA, KONG\!"** — ordenou o Slayer. — **"Se esse aí subiu agora, é apenas para analisar a nossa força. Ele é o batedor de luxo. Se o atacares agora com tudo o que tens, o 'Grandão' lá em baixo vai conhecer os nossos limites antes de sequer sair do buraco\! Recua e deixa o aço falar primeiro\!"**
+— **"PARA, KONG\!"** — ordenou o Slayer. — **"Se esse aí subiu agora, é apenas para analisar a nossa força. Ele é o batedor de luxo. Se o atacares agora com tudo o que tens, o 'Grandão' lá embaixo vai conhecer os nossos limites antes de sequer sair do buraco\! Recua e deixa o aço falar primeiro\!"**
 
-O Slayer sabia que aquele Alfa era apenas o "porteiro". O verdadeiro devorador ainda estava a subir, usando o batedor como escudo.
+O Slayer sabia que aquele Alfa era apenas o "porteiro". O verdadeiro devorador ainda estava subindo, usando o batedor como escudo.
 
 No alto, **Preston Packard** viu a nova criatura e não hesitou. Ele não queria saber de táticas de contenção; ele queria ver o monstro arder.
 
@@ -10742,7 +10742,7 @@ No alto, **Preston Packard** viu a nova criatura e não hesitou. Ele não queria
 
 Os helicópteros abriram as comportas. As cargas sísmicas Argent caíram como meteoros azuis, atingindo o Alfa e o solo ao seu redor. As explosões não eram de fogo, mas de ondas de choque gravitacionais que faziam a carne do monstro ondular e os seus ossos estalarem. Simultaneamente, as metralhadoras rotativas dos helicópteros começaram a cuspir um rio de balas perfurantes.
 
-O Alfa rugiu em agonia, sendo empurrado de volta para a borda da cratera pelo impacto constante. O Slayer observava os sensores térmicos. Lá em baixo, a assinatura de calor do "Grande" estava a tornar-se branca de tão quente. Ele estava a vir, enfurecido pelo ataque ao seu tenente.
+O Alfa rugiu em agonia, sendo empurrado de volta para a borda da cratera pelo impacto constante. O Slayer observava os sensores térmicos. Lá embaixo, a assinatura de calor do "Grande" estava se tornando branca de tão quente. Ele estava vindo, enfurecido pelo ataque ao seu tenente.
 
 — **"Jaegers, preparem-se para o impacto\!"** — avisou o Slayer, desembainhando a sua espada de energia de 30 metros. — **"Packard, mantém a pressão\! O verdadeiro pesadelo está a segundos de mostrar a cara\!"**
 
@@ -11626,7 +11626,7 @@ Kong olha ao redor — para os caças no céu, para os Jaegers de guarda e para 
 
 ### **Capítulo 1: O Amanhecer da Nova Era**
 
-O ambiente no estúdio principal da CNN, em Atlanta, era de absoluta sofisticação. O ar condicionado mantinha a temperatura perfeita enquanto os painéis holográficos flutuavam silenciosamente, exibindo gráficos de crescimento económico e mapas de patrulha estáveis. Não havia clima de crise; pelo contrário, o sentimento era de celebração por uma paz que muitos julgavam impossível.
+O ambiente no estúdio principal da CNN, em Atlanta, era de absoluta sofisticação. O ar condicionado mantinha a temperatura perfeita enquanto os painéis holográficos flutuavam silenciosamente, exibindo gráficos de crescimento econômico e mapas de patrulha estáveis. Não havia clima de crise; pelo contrário, o sentimento era de celebração por uma paz que muitos julgavam impossível.
 
 **Anthony Brandon Wong**, com o seu carisma habitual e um sorriso relaxado, ajeitou-se na poltrona de couro. À sua frente, a **Dra. Ilene Andrews** personificava a tranquilidade. Ela vestia um traje executivo impecável, transmitindo a imagem de uma ciência que não está mais em fuga, mas sim no comando.
 
@@ -11634,11 +11634,11 @@ O ambiente no estúdio principal da CNN, em Atlanta, era de absoluta sofisticaç
 
 Ilene sorriu de forma gentil, acenando com a cabeça.
 
-— Com certeza, Anthony. É um prazer estar aqui para esclarecer como estamos a garantir este período de prosperidade.
+— Com certeza, Anthony. É um prazer estar aqui para esclarecer como estamos garantindo este período de prosperidade.
 
 **A Harmonia dos Titãs** — Excelente\! — Anthony animou-se. — A primeira dúvida é sobre os nossos "vizinhos grandes". Desde o incidente da Apex, o Godzilla e o Kong tornaram-se quase como figuras distantes. Existe algum risco real de termos outra briga entre eles? Ou a Baluarte já tem a receita para manter cada um no seu quadrado?
 
-— É uma ótima pergunta — respondeu Ilene com calma. — *"O Godzilla luta as batalhas que não conseguimos vencer sozinhos"*, e o papel dele como guardião da superfície é respeitado e monitorizado. A Baluarte estabeleceu protocolos de convivência muito claros: a superfície pertence ao equilíbrio natural do Godzilla, enquanto a Terra Oca é o reino onde o Kong floresce. Através das nossas bases, garantimos que os seus caminhos não se cruzem. Não vemos um risco, vemos uma gestão bem-sucedida de convivência.
+— É uma ótima pergunta — respondeu Ilene com calma. — *"O Godzilla luta as batalhas que não conseguimos vencer sozinhos"*, e o papel dele como guardião da superfície é respeitado e monitorado. A Baluarte estabeleceu protocolos de convivência muito claros: a superfície pertence ao equilíbrio natural do Godzilla, enquanto a Terra Oca é o reino onde o Kong floresce. Através das nossas bases, garantimos que os seus caminhos não se cruzem. Não vemos um risco, vemos uma gestão bem-sucedida de convivência.
 
 **O Mistério e o Compromisso do Slayer** — Incrível. Agora, falando sobre a estrutura da Baluarte... as imagens das HQs são de tirar o fôlego. — Anthony apontou para o holograma do **Nexo de Ferro**. — Muitos perguntam por que o **Slayer** passa tanto tempo lá embaixo. Ele quase não é visto na superfície desde a queda do Mechagodzilla. É uma escolha pessoal ou estratégica?
 
@@ -11646,7 +11646,7 @@ Ilene sorriu de forma gentil, acenando com a cabeça.
 
 **Vida no Coração da Terra** — E quanto às pessoas? — Anthony inclinou-se, curioso. — Os rumores de que existem quase cidades lá embaixo são verdadeiros?
 
-— Temos comunidades profissionais de excelência — confirmou Ilene. — Nos nossos postos avançados, do 10 ao 20, temos equipas fixas de 36 pessoas: 24 militares de elite e 12 cientistas. Eles são a prova de que a humanidade se adaptou. Sim, a gravidade é invertida e a física é diferente, mas a tecnologia da Baluarte compensa tudo isso. É um ambiente de trabalho seguro, moderno e essencial. O Kong não "sobe" para nos dar problemas; ele vive no seu reino, e nós estamos lá para garantir que esse reino permaneça em harmonia com o nosso.
+— Temos comunidades profissionais de excelência — confirmou Ilene. — Nos nossos postos avançados, do 10 ao 20, temos equipes fixas de 36 pessoas: 24 militares de elite e 12 cientistas. Eles são a prova de que a humanidade se adaptou. Sim, a gravidade é invertida e a física é diferente, mas a tecnologia da Baluarte compensa tudo isso. É um ambiente de trabalho seguro, moderno e essencial. O Kong não "sobe" para nos dar problemas; ele vive no seu reino, e nós estamos lá para garantir que esse reino permaneça em harmonia com o nosso.
 
 Anthony sorriu para a câmara, encerrando o primeiro bloco. — É reconfortante saber que temos o dedo de todos os exércitos do mundo e a tecnologia da Baluarte a cuidar de nós. Ficamos por aqui neste bloco, com a certeza de que o amanhã está em boas mãos.
 
@@ -11666,7 +11666,7 @@ Ilene Andrews sorriu, uma expressão que misturava orgulho científico com a cau
 
 Enquanto a Dra. Andrews respondia sobre os planos de expansão nos telões da CNN, a imagem mudou para uma transmissão captada por drones de longo alcance na Terra Oca.
 
-— "E o mais impressionante, Doutora," — comentou Anthony Brandon Wong, observando as imagens — "é que, apesar de estarmos expandindo a nossa presença, o Kong continua a ser o senhor absoluto daquele lugar. Ele tem liberdade total para ir aonde quiser, certo? Não há cercas, não há coleiras. Ele explora o seu reino enquanto nós apenas garantimos a segurança do perímetro."
+— "E o mais impressionante, Doutora," — comentou Anthony Brandon Wong, observando as imagens — "é que, apesar de estarmos expandindo a nossa presença, o Kong continua sendo o senhor absoluto daquele lugar. Ele tem liberdade total para ir aonde quiser, certo? Não há cercas, não há coleiras. Ele explora o seu reino enquanto nós apenas garantimos a segurança do perímetro."
 
 A centenas de quilômetros abaixo do estúdio climatizado, o som da voz de Anthony não existia. Ali, o que imperava era o som da natureza bruta e o eco de uma respiração profunda.
 
@@ -11678,9 +11678,9 @@ Kong levantou-se, jogou o machado sobre o ombro e saiu da sua caverna. Ele come�
 
 No estúdio, a voz de Anthony continuava em tom de admiração: — "Vejam só... ele apenas pega no seu machado e sai para explorar o jardim dele. É uma visão de liberdade que poucos humanos um dia terão."
 
-Mas, para Kong, a caminhada não era um passeio. A cada passo, uma pontada aguda e elétrica disparava da sua mandíbula para o crânio. Ele parou por um segundo, levando a mão ao rosto e soltando um grunhido baixo que fez a terra tremer. O dente podre estava a castigá-lo, e o seu humor estava a deteriorar-se rapidamente.
+Mas, para Kong, a caminhada não era um passeio. A cada passo, uma pontada aguda e elétrica disparava da sua mandíbula para o crânio. Ele parou por um segundo, levando a mão ao rosto e soltando um grunhido baixo que fez a terra tremer. O dente podre estava castigando-o, e o seu humor estava se deteriorando rapidamente.
 
-Ele continuou a avançar, passando pelas estruturas de aço do **Posto 10** e do **Posto 12**, onde os 36 ocupantes de cada base apenas observavam, maravilhados, a passagem do Rei, sem imaginar que a liberdade dele estava prestes a levá-lo diretamente para uma tragédia.
+Ele continuou avançando, passando pelas estruturas de aço do **Posto 10** e do **Posto 12**, onde os 36 ocupantes de cada base apenas observavam, maravilhados, a passagem do Rei, sem imaginar que a liberdade dele estava prestes a levá-lo diretamente para uma tragédia.
 
 ### **Capítulo 4: A Vigília das Sombras**
 
@@ -11856,7 +11856,7 @@ No horizonte da Terra Oca, apenas os drones silenciosos da Baluarte ficaram para
 
 **Local:** Laboratório de Xenobiologia de Alta Segurança – Nexo de Ferro.
 
-O ar no laboratório era estéril e frio. No centro da sala, o corpo do símio gigante estava deitado numa mesa de contenção eletromagnética. Vários braços robóticos operados por **Ratchet** escaneavam o cadáver com lasers de luz azul, enquanto **Gordon Freeman** monitorizava as flutuações de energia anómala num terminal ao lado.
+O ar no laboratório era estéril e frio. No centro da sala, o corpo do símio gigante estava deitado numa mesa de contenção eletromagnética. Vários braços robóticos operados por **Ratchet** escaneavam o cadáver com lasers de luz azul, enquanto **Gordon Freeman** monitorava as flutuações de energia anômala num terminal ao lado.
 
 A **Dra. Ilene Andrews** observava através do vidro blindado, acompanhada pelo **Doom Slayer**, **Master Chief** e **Jia**. O silêncio era absoluto, interrompido apenas pelo bip rítmico dos computadores.
 
@@ -11868,7 +11868,7 @@ Gordon Freeman ajustou os seus óculos e digitou rapidamente. — "Os níveis de
 
 **O Diagnóstico de Jia** Jia aproximou-se do vidro. Ela não olhava para os dados científicos; ela olhava para o cadáver com uma profunda tristeza. As suas mãos moveram-se devagar: — *"Ele era um batedor. Um escravo. A marca não diz quem ele era, diz quem é o dono dele. Kong está lá fora, ele sente o cheiro do medo. Ele sabe que o que vem aí não quer território... quer almas."*
 
-**Reforço na Fronteira** Enquanto a análise decorria, as ordens do Slayer já estavam a ser executadas no exterior:
+**Reforço na Fronteira** Enquanto a análise decorria, as ordens do Slayer já estavam sendo executadas no exterior:
 
 * **Artilharia Pesada:** Baterias de canhões de plasma e mísseis de longo alcance foram instaladas num raio de 50km em redor do Posto 20\.  
 * **Reconhecimento Invisível:** **V** e **Sam Fisher** coordenavam uma rede de micro-drones furtivos que vigiavam cada sombra do posto abandonado.  
@@ -11967,11 +11967,11 @@ Os caças americanos e russos, que sobrevoavam a frota, inclinaram as asas em si
 
 **Kong** observava a movimentação com os braços cruzados. Ele via os **5 Jaegers** posicionarem-se como sentinelas imóveis ao redor do canteiro de obras, formando um semicírculo de proteção. Os **A-10** faziam passagens constantes, prontos para despejar chumbo em qualquer sombra que se movesse além do perímetro.
 
-— "Ele está a criar um bloqueio," — comentou o **Capitão Price**, descendo de um MARP e acendendo um charuto. — "Se algo quiser sair daquela torre de obsidiana, vai ter de passar por 25 postos de artilharia e pelo Slayer primeiro."
+— "Ele está criando um bloqueio," — comentou o **Capitão Price**, descendo de um MARP e acendendo um charuto. — "Se algo quiser sair daquela torre de obsidiana, vai ter de passar por 25 postos de artilharia e pelo Slayer primeiro."
 
-**Master Chief** caminhou até ao lado de Kong. — "Doutora Andrews," — disse o Chief pelo rádio — "o Kong está inquieto. Ele sabe que estamos a construir uma porta, mas ele sente que o dono da casa está a ver-nos do outro lado."
+**Master Chief** caminhou até ao lado de Kong. — "Doutora Andrews," — disse o Chief pelo rádio — "o Kong está inquieto. Ele sabe que estamos construindo uma porta, mas ele sente que o dono da casa está nos vendo do outro lado."
 
-A **Dra. Ilene**, de volta ao Nexo, via os feeds de dados subirem: a energia da Zona Morta estava a estabilizar-se devido à presença da tecnologia da Baluarte. — "Mantenham a guarda. Se o Slayer quer uma ponte, nós damos a ponte. Mas lembrem-se: uma ponte funciona nos dois sentidos."
+A **Dra. Ilene**, de volta ao Nexo, via os feeds de dados subirem: a energia da Zona Morta estava se estabilizando devido à presença da tecnologia da Baluarte. — "Mantenham a guarda. Se o Slayer quer uma ponte, nós damos a ponte. Mas lembrem-se: uma ponte funciona nos dois sentidos."
 
 Kong rosnou baixinho. Ele não confiava naquela quietude. Ele sentou-se perto da fundação do que seria o **Posto 21**, o primeiro da nova linha, e cravou o seu machado no chão. Ele não se moveria dali até que o primeiro tanque de reforço estivesse posicionado.
 
@@ -11987,7 +11987,7 @@ De repente, a névoa estática se dissipou, revelando uma cratera tão profunda 
 
 **2\. O Movimento de Parada Total** Kong olhou para além do Skar King e parou bruscamente. Ele ergueu a mão imensa e fechou o punho, fazendo o sinal militar de **"Parada Total"**. Ele estava trêmulo. Através do seu bracelete, ele compartilhou a transmissão de vídeo do drone de vanguarda para todos os terminais da Baluarte, do Nexo de Ferro até a superfície.
 
-**3\. O Kaiju Acorrentado** A imagem que apareceu nos ecrãs silenciou todos os centros de comando. Atrás do Skar King, mantida em correntes colossais feitas de um metal que brilhava com um azul gélido, estava uma criatura de proporções impossíveis: **Shimo**.
+**3\. O Kaiju Acorrentado** A imagem que apareceu nas telas silenciou todos os centros de comando. Atrás do Skar King, mantida em correntes colossais feitas de um metal que brilhava com um azul gélido, estava uma criatura de proporções impossíveis: **Shimo**.
 
 * **Antiguidade:** Ela parecia mais velha que o próprio Godzilla, uma força primordial da natureza.  
 * **Escala:** O seu tamanho era tão vasto que os tanques da Baluarte pareciam brinquedos perto das suas patas.  
@@ -11997,7 +11997,7 @@ De repente, a névoa estática se dissipou, revelando uma cratera tão profunda 
 
 O **Doom Slayer** apertou o cabo da sua arma. Ele percebeu agora que a marca no Posto 20 não era apenas um aviso do Skar King, era a assinatura da arma que ele controlava. O símio vermelho não tinha o poder de destruir a Baluarte sozinho, mas ele tinha as rédeas de um deus congelado.
 
-Kong rugiu, um som carregado de aviso para os seus aliados. A ponte que a Baluarte estava a construir agora levava diretamente ao covil do fim do mundo.
+Kong rugiu, um som carregado de aviso para os seus aliados. A ponte que a Baluarte estava construindo agora levava diretamente ao covil do fim do mundo.
 
 ### 
 
@@ -12035,11 +12035,11 @@ As portas do laboratório principal do Nexo fecharam-se com um selo pneumático 
 
 **1\. A Ciência do Absoluto**
 
-**Trapper**, apesar de manter a sua postura equilibrada e o seu habitual senso de humor sarcástico para aliviar a tensão da jornada, estava com os olhos fixos nos níveis de energia do braço tecnológico de Kong. — "Vejam isto," — disse ele, apontando para um gráfico de dissipação térmica. — "O braço de Kong não registou apenas frio. Ele registou uma anomalia na entropia. Shimo não está apenas a gelar o ar; ela está a extrair a energia cinética da matéria. Se chegarmos muito perto sem isolamento térmico de nível estelar, os nossos tanques vão fragmentar-se como vidro.".
+**Trapper**, apesar de manter a sua postura equilibrada e o seu habitual senso de humor sarcástico para aliviar a tensão da jornada, estava com os olhos fixos nos níveis de energia do braço tecnológico de Kong. — "Vejam isto," — disse ele, apontando para um gráfico de dissipação térmica. — "O braço de Kong não registou apenas frio. Ele registou uma anomalia na entropia. Shimo não está apenas gelando o ar; ela está extraindo a energia cinética da matéria. Se chegarmos muito perto sem isolamento térmico de nível estelar, os nossos tanques vão fragmentar-se como vidro.".
 
-A Dra. Ilene Andrews trocou um olhar preocupado com Trapper, com quem mantém uma relação de profunda confiança e amizade. — "Os dados confirmam o que a Jia sentiu," — afirmou Ilene. — "A Shimo é a fonte do sinal de socorro que detectamos originalmente. O Skar King está a usá-la para forçar uma abertura entre a Terra Oca e a superfície. Ele quer usar o sopro dela para paralisar as nossas defesas planetárias.".
+A Dra. Ilene Andrews trocou um olhar preocupado com Trapper, com quem mantém uma relação de profunda confiança e amizade. — "Os dados confirmam o que a Jia sentiu," — afirmou Ilene. — "A Shimo é a fonte do sinal de socorro que detectamos originalmente. O Skar King está usando-a para forçar uma abertura entre a Terra Oca e a superfície. Ele quer usar o sopro dela para paralisar as nossas defesas planetárias.".
 
-**2\. A Conexão de Jia** **Jia** estava perto do ecrã, observando as correntes que prendiam a criatura primordial. Ela explicou através de sinais, que Ilene traduziu para o **Slayer** e o **Master Chief**: — *"Ela diz que o Skar King controla a Shimo através de uma dor constante. Aquela marca rúnica que vimos no Posto 20 é uma extensão do controlo dele. Se quebrarmos a conexão dele com a criatura, o exército dele perde a sua principal arma."*.
+**2\. A Conexão de Jia** **Jia** estava perto da tela, observando as correntes que prendiam a criatura primordial. Ela explicou através de sinais, que Ilene traduziu para o **Slayer** e o **Master Chief**: — *"Ela diz que o Skar King controla a Shimo através de uma dor constante. Aquela marca rúnica que vimos no Posto 20 é uma extensão do controle dele. Se quebrarmos a conexão dele com a criatura, o exército dele perde a sua principal arma."*.
 
 **3\. O Conselho de Guerra** O **Doom Slayer** cruzou os braços, a sua armadura Praetor reflectindo a luz azulada do holograma. — "Se ele precisa da Shimo para avançar, ele vai trazê-la para a 'Ponte' que construímos. Ele não tem escolha," — sentenciou o Slayer. — "Chief, quero os **12 tanques** equipados com núcleos de aquecimento de plasma. Ratchet, comece a modificar os escudos dos **Jaegers**. Não vamos apenas lutar; vamos derreter o caminho até ao Skar King."
 
@@ -12047,7 +12047,7 @@ A Dra. Ilene Andrews trocou um olhar preocupado com Trapper, com quem mantém um
 
 Trapper deu um sorriso de lado, recuperando a sua confiança característica. — "Para o Kong? Dou-lhe 20 minutos de manutenção e ele estará pronto para esmurrar um icebergue sem sentir um calafrio.".
 
-**O Clima na Base** Enquanto a análise continuava, o **Capitão Price** e o **Agente 47** revisavam as imagens dos batedores inimigos. Eles sabiam que o tempo de análise estava a esgotar-se. No monitor externo, as câmaras dos **25 postos avançados** mostravam uma névoa violeta a aproximar-se da fronteira da Zona Morta.
+**O Clima na Base** Enquanto a análise continuava, o **Capitão Price** e o **Agente 47** revisavam as imagens dos batedores inimigos. Eles sabiam que o tempo de análise estava se esgotando. No monitor externo, as câmaras dos **25 postos avançados** mostravam uma névoa violeta a aproximar-se da fronteira da Zona Morta.
 
 ### **Capítulo 20: O Eco de Malenka**
 
@@ -12399,16 +12399,16 @@ O Slayer retirou seu capacete, olhando para o horizonte infinito da Terra Oca. P
 
 ### **Capítulo 33: O Brilho de Malenka e as Sombras do Céu**
 
-A atmosfera dentro da **Base Nexus** era de euforia absoluta. O teto abobadado da estação, que normalmente exibia leituras táticas e mapas de calor, agora estava configurado para mostrar uma simulação do céu estrelado da superfície, criando uma ilusão de liberdade para os soldados que passaram semanas sob quilómetros de rocha.
+A atmosfera dentro da **Base Nexus** era de euforia absoluta. O teto abobadado da estação, que normalmente exibia leituras táticas e mapas de calor, agora estava configurado para mostrar uma simulação do céu estrelado da superfície, criando uma ilusão de liberdade para os soldados que passaram semanas sob quilômetros de rocha.
 
 **1\. A Maior Festa da História** Mesas quilométricas foram montadas no hangar principal, entre as pernas colossais dos Jaegers estacionados. O cheiro de churrasco misturava-se com o aroma de rações militares de alta qualidade e bebidas trazidas de todas as partes do mundo.
 
 * **Trapper** estava no topo de um dos tanques da Equipe Charlie, contando histórias exageradas para um grupo de soldados da OTAN sobre como ele "quase" deu um soco no Skar King.  
-* **Bernie Hayes** estava finalmente a gravar o seu "podcast definitivo", entrevistando o **Agente 47** (que apenas o encarava em silêncio, tornando a cena hilária).  
+* **Bernie Hayes** estava finalmente gravando o seu "podcast definitivo", entrevistando o **Agente 47** (que apenas o encarava em silêncio, tornando a cena hilária).  
 * **Master Chief** e os pilotos dos Jaegers partilhavam uma mesa com os anciãos Iwi; embora não falassem a mesma língua, o respeito mútuo era visível enquanto partilhavam pão e vinho.  
 * No canto dos Autobots, **Bumblebee** fazia luzes de discoteca com os seus faróis, enquanto **Optimus Prime (Bayverse)** observava tudo com uma satisfação solene, sentindo que a Terra era, finalmente, um lugar seguro.
 
-**2\. O Alerta Silencioso** O **Doom Slayer** estava afastado da multidão, no nível superior da torre de controlo, limpando a lâmina da sua Crucible. Ele não era de festas, mas respeitava a necessidade de descanso dos seus homens. Subitamente, o painel de comunicações à sua frente começou a piscar em vermelho carmesim. Um som agudo, vindo dos satélites de longo alcance da Baluarte na superfície, cortou a música ambiente.
+**2\. O Alerta Silencioso** O **Doom Slayer** estava afastado da multidão, no nível superior da torre de controle, limpando a lâmina da sua Crucible. Ele não era de festas, mas respeitava a necessidade de descanso dos seus homens. Subitamente, o painel de comunicações à sua frente começou a piscar em vermelho carmesim. Um som agudo, vindo dos satélites de longo alcance da Baluarte na superfície, cortou a música ambiente.
 
 A **Dra. Ilene Andrews** correu até ao Slayer, o rosto pálido. — "Slayer, temos múltiplas assinaturas térmicas entrando na atmosfera superior. Não são meteoros. Estão em trajetória de queda livre, mas estão corrigindo o curso... Eles estão indo para os Vórtices\!"
 
@@ -12416,7 +12416,7 @@ A **Dra. Ilene Andrews** correu até ao Slayer, o rosto pálido. — "Slayer, te
 
 As cápsulas não caíram aleatoriamente. Elas executaram uma manobra de precisão militar, usando a gravidade invertida da Terra Oca para ganhar velocidade. Algumas caíram perto da Vila Iwi, outras nas proximidades da Zona Morta, agora Posto Alpha.
 
-**4\. O Novo Prime** Uma das cápsulas mais pesadas caiu com um estrondo a poucos quilómetros da Base Nexus, levantando uma nuvem de poeira e cristais. O som da festa parou instantaneamente. O Slayer colocou o capacete, o sistema de armas do seu fato fazendo o clique característico de prontidão.
+**4\. O Novo Prime** Uma das cápsulas mais pesadas caiu com um estrondo a poucos quilômetros da Base Nexus, levantando uma nuvem de poeira e cristais. O som da festa parou instantaneamente. O Slayer colocou o capacete, o sistema de armas do seu fato fazendo o clique característico de prontidão.
 
 A cápsula abriu-se com um som de vapor sob pressão. De dentro dela, uma figura imponente emergiu. Não era o Optimus que eles conheciam. Este tinha uma armadura mais clássica, robusta, com marcas de uma guerra muito mais antiga e desgastada. Era o **Optimus Prime (Despertar das Feras)**. Atrás dele, outros Autobots saíam das cápsulas, todos com sensores em alerta máximo, parecendo fugitivos de um desastre.
 
@@ -12424,7 +12424,7 @@ A cápsula abriu-se com um som de vapor sob pressão. De dentro dela, uma figura
 
 O recém-chegado Optimus olhou para o Slayer, depois para o Godzilla que se erguia ao longe, e finalmente para o céu por onde ele tinha vindo. — "Nós fugimos enquanto pudemos," — disse o Prime recém-chegado, a sua voz carregada de um cansaço milenar. — "Mas o que nos seguiu não conhece a misericórdia. O céu de Cybertron escureceu sob o comando de dois tiranos com o mesmo nome."
 
-O Slayer olhou para os radares, que agora mostravam mais centenas de sinais vindo atrás dos Drop-Pods. Ele apertou o punho. — "Algo está vindo," — murmurou o Slayer para as equipas Alfa e Bravo através do rádio. — "E não é coisa boa. Preparem os Jaegers. A festa acabou."
+O Slayer olhou para os radares, que agora mostravam mais centenas de sinais vindo atrás dos Drop-Pods. Ele apertou o punho. — "Algo está vindo," — murmurou o Slayer para as equipes Alfa e Bravo através do rádio. — "E não é coisa boa. Preparem os Jaegers. A festa acabou."
 
 # O Último Bastião
 
@@ -12888,7 +12888,7 @@ Kong carregou seu braço tecnológico — abençoado pelos Adeptos Mechanicus �
 
 **4\. O Desmantelamento** O impacto foi o fim. O soco de Kong, combinado com as lâminas de Kratos rasgando os sistemas internos e Dante cortando as conexões vitais, forçou o Devastator a se desmembrar. Os sete Constructicons foram arremessados para direções opostas, voltando às suas formas individuais, apenas para serem recebidos pelos pés de Godzilla ou pelo machado de Kong.
 
-**5\. A Vantagem Final** Com o maior guerreiro dos Decepticons destruído, o átrio tornou-se um corredor de morte para os batedores restantes. Kratos pousou no chão, o sangue negro dos robôs cobrindo sua pele pálida. Ele olhou para o Slayer, que estava perto do portão interno. — *"O caminho está livre, Matador. Vá. Nós cuidamos do que restou aqui em baixo."*
+**5\. A Vantagem Final** Com o maior guerreiro dos Decepticons destruído, o átrio tornou-se um corredor de morte para os batedores restantes. Kratos pousou no chão, o sangue negro dos robôs cobrindo sua pele pálida. Ele olhou para o Slayer, que estava perto do portão interno. — *"O caminho está livre, Matador. Vá. Nós cuidamos do que restou aqui embaixo."*
 
 Dante, guardando a Rebellion e fazendo um gesto de "rock n' roll" para a Equipe ALFA, limpou o óleo do rosto. — "Seja rápido, Slayer. Eu quero ver o Megatron chorar antes do jantar."
 
@@ -15026,17 +15026,17 @@ O Chief não hesitou. Sua voz, profunda e estável, tinha o timbre de quem já c
 
 **Cortana** interrompeu, cruzando os braços holográficos com um sorriso que não chegava aos olhos. A imagem dela oscilou levemente, e as luzes de todo o quarteirão do Senado piscaram em sincronia.
 
-**Cortana:** — "Autorização? Senadora, eu já mapeei todos os vossos protocolos de segurança, comunicações encriptadas e contas bancárias 'offshore' nos primeiros dez segundos em que entrei neste edifício. Vocês não têm nada que eu já não saiba. Eu não preciso de autorização para ver o que vocês tentam esconder. Eu preciso de um motivo para me importar."
+**Cortana:** — "Autorização? Senadora, eu já mapeei todos os seus protocolos de segurança, comunicações encriptadas e contas bancárias 'offshore' nos primeiros dez segundos em que entrei neste edifício. Vocês não têm nada que eu já não saiba. Eu não preciso de autorização para ver o que vocês tentam esconder. Eu preciso de um motivo para me importar."
 
 Um murmúrio de pânico percorreu os senadores. O **Primeiro-Ministro Hitoshi** olhou para seu tablet; a tela estava preta, exibindo apenas o emblema da Baluarte. **Itami** engoliu em seco, sussurrando para Kuribayashi: *"Ela não está hackeando o sistema... ela É o sistema agora."*
 
 **Kohara (indignada, a voz falhando):** — "Isso é uma violação de privacidade internacional\! Senhor John, ouvimos dizer que o programa Spartan envolve modificações genéticas ilegais\! O Japão não permitirá que seres humanos sejam transformados em máquinas de guerra sem alma\!"
 
-**Master Chief:** — "Ser um Spartan não é sobre ser uma máquina. É sobre fazer o sacrifício que outros não podem fazer. Nós não estamos aqui para recrutar o vosso exército. A maioria dos vossos soldados não sobreviveria ao treino inicial. O nosso objetivo é garantir que eles nunca tenham de enfrentar o que nós enfrentamos."
+**Master Chief:** — "Ser um Spartan não é sobre ser uma máquina. É sobre fazer o sacrifício que outros não podem fazer. Nós não estamos aqui para recrutar o seu exército. A maioria dos seus soldados não sobreviveria ao treino inicial. O nosso objetivo é garantir que eles nunca tenham de enfrentar o que nós enfrentamos."
 
 **Kohara:** — "E se ela falhar? Se a Cortana decidir que o governo japonês é um 'erro de sistema'? Quem nos garante que ela não vai sequestrar nossa rede elétrica ou nossos mísseis?"
 
-**Cortana:** — "Se eu quisesse sequestrar o vosso mundo, Senadora, eu já o teria feito antes de vocês terminarem o pequeno-almoço. Eu não sou o risco. Eu sou o firewall que separa a vossa rede de defesa de ser apagada por ameaças que vocês nem sabem que existem. Eu não sou o perigo. Eu sou a solução."
+**Cortana:** — "Se eu quisesse sequestrar o seu mundo, Senadora, eu já o teria feito antes de vocês terminarem o café da manhã. Eu não sou o risco. Eu sou o firewall que separa a sua rede de defesa de ser apagada por ameaças que vocês nem sabem que existem. Eu não sou o perigo. Eu sou a solução."
 
 **O Confronto Final de Vontades**
 
@@ -15389,9 +15389,9 @@ Vergil não se moveu. Ele apenas colocou a mão sobre o punho da **Yamato**. O s
 
 Dante soltou uma gargalhada genuína, quase engasgando com a pizza.
 
-**Dante:** — "Entregar a Yamato ao governo japonês? Ah, Vergil, ouviu isto? Eles querem usar a tua espada para quê? Abrir cartas? Senhora, se o meu irmão te der a Yamato, o teu maior problema não vai ser a Baluarte... vai ser o facto de que ninguém aqui tem alma ou força suficiente para segurar o cabo sem ser consumido."
+**Dante:** — "Entregar a Yamato ao governo japonês? Ah, Vergil, ouviu isto? Eles querem usar a tua espada para quê? Abrir cartas? Senhora, se o meu irmão te der a Yamato, o teu maior problema não vai ser a Baluarte... vai ser o fato de que ninguém aqui tem alma ou força suficiente para segurar o cabo sem ser consumido."
 
-**Vergil (num tom mortalmente calmo):** — "Dante, já chega de conversa. Estes humanos estão intoxizados com a ilusão do controlo. Eles pensam que o papel é mais forte que o aço." — Ele olhou diretamente para a Senadora. — "Se queres a minha espada, vem buscá-la. Mas lembra-te: no momento em que a tua mão tocar a Yamato, o mundo que tu pensas governar deixará de existir para ti."
+**Vergil (num tom mortalmente calmo):** — "Dante, já chega de conversa. Estes humanos estão intoxizados com a ilusão do controle. Eles pensam que o papel é mais forte que o aço." — Ele olhou diretamente para a Senadora. — "Se queres a minha espada, vem buscá-la. Mas lembra-te: no momento em que a tua mão tocar a Yamato, o mundo que tu pensas governar deixará de existir para ti."
 
 ### **O Colapso da Autoridade**
 
@@ -15696,7 +15696,7 @@ Ele se inclinou levemente, e o brilho do visor carmesim pareceu queimar o ar:
 
 — "Vão agora\!" — comandou o Slayer.
 
-As Cavaleiras da Ordem das Rosas dispararam em direção aos portões do Palácio de Jade. Enquanto galopavam, o céu acima delas continuava a vibrar com a presença de **Gilgamesh** e as lâminas prontas de **Vergil e Dante**.
+As Cavaleiras da Ordem das Rosas dispararam em direção aos portões do Palácio de Jade. Enquanto galopavam, o céu acima delas continuava vibrando com a presença de **Gilgamesh** e as lâminas prontas de **Vergil e Dante**.
 
 ---
 
@@ -16348,7 +16348,7 @@ Neste estado, cada soco de Zeus era um golpe impossível de ser evitado por muit
 
 #### **2\. O Desgaste de Adão**
 
-Adão continuou a desviar, seus olhos brilhando intensamente para processar a velocidade insana de Adamas. No entanto, a técnica divina estava cobrando um preço cruel. Sangue começou a escorrer dos olhos de Adão; o superaquecimento de seu sistema nervoso era iminente. Ele estava forçando o limite do que um corpo humano — mesmo o primeiro — poderia suportar.
+Adão continuou desviando, seus olhos brilhando intensamente para processar a velocidade insana de Adamas. No entanto, a técnica divina estava cobrando um preço cruel. Sangue começou a escorrer dos olhos de Adão; o superaquecimento de seu sistema nervoso era iminente. Ele estava forçando o limite do que um corpo humano — mesmo o primeiro — poderia suportar.
 
 Nas arquibancadas, o clima mudou de celebração para uma tensão mortal:
 
@@ -17398,7 +17398,7 @@ O cenário transformou-se em uma casa simples, em um mundo que não conhecia o c
 
 Odin projetou ilusões tecidas com a energia da própria alma do Slayer:
 
-* **A Família Perdida:** Uma mulher e uma criança apareceram na varanda da casa, chamando por um nome que o Slayer não ouvia há milénios. O rosto delas era claro, cheio de uma paz que ele havia esquecido que existia.  
+* **A Família Perdida:** Uma mulher e uma criança apareceram na varanda da casa, chamando por um nome que o Slayer não ouvia há milênios. O rosto delas era claro, cheio de uma paz que ele havia esquecido que existia.  
 * **O Coelho Daisy:** No chão, o coelho de estimação do Slayer saltitava, vivo e ileso. A imagem era tão perfeita que o Slayer sentiu o peso da sua armadura tornar-se insuportável, como se o Traje Pretor fosse uma prisão.
 
 — "Você lutou por tanto tempo que esqueceu por que começou," — a voz de Odin ecoou de todos os lados, embora ele estivesse invisível na névoa. — "Abandone a fúria. Fique aqui. Este é o único lugar onde você não precisa ser um monstro."
@@ -17656,7 +17656,7 @@ A guerra havia começado. E o destino de Vorn acabara de ser selado.
 
 A planície de Dinant estava mergulhada num nevoeiro espesso que parecia engolir os sons dos cascos dos cavalos. Vorn cavalgava na vanguarda do seu pequeno destacamento de Alsace, com o arco preto atravessado no peito. O instinto de caçador, apurado nas florestas do seu território, fazia os seus pelos da nuca arrepiar.
 
-— Senhor Vorn, o nevoeiro está a ficar demasiado denso — comentou um dos soldados. — Não deveríamos esperar pelo resto do exército de Brune?
+— Senhor Vorn, o nevoeiro está ficando demasiado denso — comentou um dos soldados. — Não deveríamos esperar pelo resto do exército de Brune?
 
 Vorn não teve tempo de responder. Um súbito redemoinho de vento cortou a névoa, dissipando-a violentamente. O que surgiu diante deles não era um exército, mas uma visão que parecia saída das lendas mais antigas.
 
@@ -18244,7 +18244,7 @@ O satélite continuava sua órbita silenciosa, um olho mecânico vigiando o mund
 
 O céu sobre o Reino de Zhcted ainda parecia vibrar com a memória do rastro de fogo deixado pelo satélite. No Principado de Olmutz, **Ludmila Lourie**, a Vanadis da Neve, observava o horizonte sul com uma expressão que misturava cautela e fúria.
 
-— Uma arma? Uma mensagem dos deuses? — murmurava Mila, apertando o cabo da sua lança dragónica, *Laviás*. — Seja o que for, veio de Alsace. Veio de Vorn.
+— Uma arma? Uma mensagem dos deuses? — murmurava Mila, apertando o cabo da sua lança dragônica, *Laviás*. — Seja o que for, veio de Alsace. Veio de Vorn.
 
 Ela não foi a única a notar. Em poucos dias, mensageiros de todas as sete Vanadis cruzaram as fronteiras. O Rei de Brune, aterrorizado por Thenardier, exigia a rendição de Vorn. Zhcted, por outro lado, temia que Ellen e Vorn tivessem encontrado um poder que tornasse as Vanadis obsoletas.
 
@@ -18256,7 +18256,7 @@ Na **Base Zero**, Vorn analisava os dados no centro de comando. O **Master Chief
 
 Vorn olhou para o mapa holográfico global, agora perfeitamente detalhado pelo novo satélite. Ele viu não apenas as tropas de Mila, mas também os movimentos sombrios de Muozinel ao sul e as frotas inimigas escondidas.
 
-— Chief, se tentarmos esconder a verdade, eles vão lutar contra nós por medo — disse Vorn, tomando uma decisão. — Mas se mostrarmos o que temos, eles podem lutar *connosco* por necessidade.
+— Chief, se tentarmos esconder a verdade, eles vão lutar contra nós por medo — disse Vorn, tomando uma decisão. — Mas se mostrarmos o que temos, eles podem lutar *conosco* por necessidade.
 
 Vorn enviou uma mensagem através dos drones de comunicação, interceptando Mila antes que ela cruzasse o rio. O convite era direto: **Uma cimeira na Base Zero.**
 
@@ -18266,15 +18266,15 @@ Dias depois, Mila chegou aos portões da base. Ela não veio sozinha; **Sophie**
 
 — Bem-vinda ao futuro, Mila — respondeu Ellen, saindo da base ao lado de Vorn. — Este não é um forte de Brune. É o coração da Aliança.
 
-Vorn deu um passo à frente, não como o prisioneiro que elas conheceram, mas como o líder daquele novo Reino Desconhecido. — Entrem. Vou mostrar-vos por que razão o céu pegou fogo... e por que razão o mundo que vocês conhecem está prestes a mudar para sempre.
+Vorn deu um passo à frente, não como o prisioneiro que elas conheceram, mas como o líder daquele novo Reino Desconhecido. — Entrem. Vou mostrar a vocês por que o céu pegou fogo... e por que razão o mundo que vocês conhecem está prestes a mudar para sempre.
 
 Mila e Sophie trocaram olhares de incerteza, mas seguiram Vorn para dentro da montanha. Elas não sabiam, mas ao cruzarem aqueles portões, a era da cavalaria medieval tinha acabado de dar lugar à era da tecnologia interdimensional.
 
 ### **Capítulo 22: Diplomacia sob a Sombra do Titã**
 
-A entrada das Vanadis na Base Zero foi marcada por um silêncio reverencial e aterrorizante. Mila e Sophie caminhavam por corredores de metal escovado, onde luzes brancas e frias substituíam as tochas de castelo. O som rítmico de ventiladores e o pulsar eletrónico dos servidores criavam uma música estranha para os seus ouvidos.
+A entrada das Vanadis na Base Zero foi marcada por um silêncio reverencial e aterrorizante. Mila e Sophie caminhavam por corredores de metal escovado, onde luzes brancas e frias substituíam as tochas de castelo. O som rítmico de ventiladores e o pulsar eletrônico dos servidores criavam uma música estranha para os seus ouvidos.
 
-— Eleonora, isto não parece mais o mundo que conhecemos — sussurrou Sophie, os seus olhos cor de mel fixos nos ecrãs de monitorização.
+— Eleonora, isto não parece mais o mundo que conhecemos — sussurrou Sophie, os seus olhos cor de mel fixos nas telas de monitoramento.
 
 Vorn conduziu-as até ao coração do complexo: a Sala de Comando Global. No centro, uma mesa holográfica projetava o globo terrestre.
 
@@ -18284,13 +18284,13 @@ Vorn conduziu-as até ao coração do complexo: a Sala de Comando Global. No cen
 
 Com um gesto, Vorn deu ordens à IA. O holograma deu um zoom vertiginoso, atravessando as nuvens até focar no castelo de Mila em Olmutz. A imagem era tão nítida que podiam ver os cavalos nos estábulos.
 
-— Como ousaste?\! — Mila saltou para a frente, a sua mão alcançando o cabo de *Laviás*. — Estás a espiar as minhas terras? Estás a vigiar o meu povo como se fosses um deus?
+— Como ousaste?\! — Mila saltou para a frente, a sua mão alcançando o cabo de *Laviás*. — Estás espiando as minhas terras? Estás vigiando o meu povo como se fosses um deus?
 
-— Não é sobre vigilância, é sobre sobrevivência — interveio o **Master Chief**, saindo das sombras. A sua armadura verde refletia o brilho azul do holograma. — Enquanto vocês lutam por fronteiras de papel, ameaças que não conseguem ver estão a mover-se.
+— Não é sobre vigilância, é sobre sobrevivência — interveio o **Master Chief**, saindo das sombras. A sua armadura verde refletia o brilho azul do holograma. — Enquanto vocês lutam por fronteiras de papel, ameaças que não conseguem ver estão se movendo.
 
 Vorn mudou o foco para o sul, para o Reino de Muozinel. No mapa térmico, milhares de pontos vermelhos moviam-se como uma praga.
 
-— Eles estão a reunir-se para uma invasão total. Estão a usar rotas ocultas que nenhum batedor de Zhcted conseguiria encontrar — explicou Vorn. — O satélite não serve para vos controlar, Mila. Serve para garantir que ninguém mais seja apanhado de surpresa, como eu fui em Alsace.
+— Eles estão se reunindo para uma invasão total. Estão usando rotas ocultas que nenhum batedor de Zhcted conseguiria encontrar — explicou Vorn. — O satélite não serve para vos controlar, Mila. Serve para garantir que ninguém mais seja apanhado de surpresa, como eu fui em Alsace.
 
 Sophie aproximou-se da mesa, fascinada. — Se todos pudermos ver isto... as guerras entre nós deixam de fazer sentido. Ninguém pode esconder um exército.
 
@@ -18484,7 +18484,7 @@ Lá fora, o **Doom Slayer** ouviu a ordem. Ele apenas recarregou sua arma e olho
 
 A ordem de Vorn ressoou como um trovão. Gara Dova, agora sob o controle da Aliança, transformou-se num centro de mobilização massiva. O céu de Brune, antes dominado apenas por pássaros e dragões, foi cortado pelas silhuetas prateadas da **Equipe Echo (F-35)**, cujas turbinas rugiam como feras mecânicas.
 
-No solo, a visão era de puro pavor para qualquer senhor feudal. A **Equipe Charlie**, com os seus tanques **Abrams** e **T-90MS**, liderava a coluna, esmagando a vegetação e abrindo caminho por estradas que nunca haviam visto uma roda de borracha. Atrás deles, os **Jaegers da Equipe Hotel** marchavam. Cada passo de **Gipsy Danger** e **Cherno Alpha** fazia a terra tremer num raio de quilómetros, um aviso visual de que a era dos castelos de pedra tinha acabado.
+No solo, a visão era de puro pavor para qualquer senhor feudal. A **Equipe Charlie**, com os seus tanques **Abrams** e **T-90MS**, liderava a coluna, esmagando a vegetação e abrindo caminho por estradas que nunca haviam visto uma roda de borracha. Atrás deles, os **Jaegers da Equipe Hotel** marchavam. Cada passo de **Gipsy Danger** e **Cherno Alpha** fazia a terra tremer num raio de quilômetros, um aviso visual de que a era dos castelos de pedra tinha acabado.
 
 Vorn cavalgava ao lado de Ellen e Mila, mas o seu olhar estava fixo no horizonte tático projetado no seu visor. Roland não era um inimigo comum; os satélites detetavam distorções na realidade ao redor do seu acampamento — uma névoa púrpura que parecia "engolir" os sinais de radar.
 
@@ -18492,9 +18492,9 @@ Vorn cavalgava ao lado de Ellen e Mila, mas o seu olhar estava fixo no horizonte
 
 A marcha atingiu o seu ponto crítico ao entrar no Vale de Artois. O ar tornou-se pesado, com cheiro a ozono e podridão. Roland tinha erguido tótems de magia negra que criavam uma "Zona Morta" para comunicações simples.
 
-— A minha magia está a ser drenada — avisou Ellen, apertando o cabo de *Arifar*. — Roland está a usar a terra como uma esponja para a nossa energia.
+— A minha magia está sendo drenada — avisou Ellen, apertando o cabo de *Arifar*. — Roland está usando a terra como uma esponja para a nossa energia.
 
-Vorn olhou para o **Master Chief**, que liderava a infantaria da UNSC. — Chief, usem munição não-eletrónica se os visores falharem.
+Vorn olhou para o **Master Chief**, que liderava a infantaria da UNSC. — Chief, usem munição não-eletrônica se os visores falharem.
 
 — Entendido, Senhor Vorn. Mantendo formação de falange — respondeu o Spartan.
 
@@ -18530,7 +18530,7 @@ Vorn caiu de joelhos. O corte no seu peito não sangrava vermelho, mas sim uma s
 
 A retirada de Roland foi forçada por um bombardeio orbital cinético da Aliança, mas o preço foi alto. Em menos de trinta minutos, a **Equipe Hotel** e os engenheiros da Aliança construíram o **Baluarte**, uma base médica fortificada com campos de força de negação mágica.
 
-Vorn foi colocado numa cápsula de recuperação de alta tecnologia. **Rin Tohsaka** e os médicos da UNSC trabalhavam freneticamente. — A lâmina estava envenenada com "Erosão de Alma" — explicou Rin a uma Ellen desesperada. — A tecnologia cura a carne, mas o espírito dele está a ser puxado para o arco.
+Vorn foi colocado numa cápsula de recuperação de alta tecnologia. **Rin Tohsaka** e os médicos da UNSC trabalhavam freneticamente. — A lâmina estava envenenada com "Erosão de Alma" — explicou Rin a uma Ellen desesperada. — A tecnologia cura a carne, mas o espírito dele está sendo puxado para o arco.
 
 ### **Capítulo 34: O Chamado do Templo**
 
@@ -18538,7 +18538,7 @@ Dois dias depois, enquanto o acampamento ainda estava em alerta máximo, o monit
 
 Sem dizer uma palavra, Vorn levantou-se. Ele ignorou os curativos e o ferimento que ainda supurava sombra. Ele pegou o Arco Preto, que vibrava numa frequência inaudível para humanos.
 
-Ele saiu da enfermaria e começou a caminhar em direção a um templo em ruínas que o satélite tinha marcado como "Anomalia Energética" nas proximidades. O **Doom Slayer**, encostado num tanque Abrams desativado, abriu os olhos e começou a segui-lo à distância, com a mão no punho da sua espada *Crucible*. Ele sabia que o que estava a acontecer não era biológico.
+Ele saiu da enfermaria e começou a caminhar em direção a um templo em ruínas que o satélite tinha marcado como "Anomalia Energética" nas proximidades. O **Doom Slayer**, encostado num tanque Abrams desativado, abriu os olhos e começou a segui-lo à distância, com a mão no punho da sua espada *Crucible*. Ele sabia que o que estava acontecendo não era biológico.
 
 ---
 
@@ -18552,7 +18552,7 @@ Titta flutuou do chão, os seus olhos tornando-se poços de escuridão absoluta.
 
 ### **Capítulo 36: O Acordar do Caçador**
 
-Vorn, ainda sob o efeito do transe e da perda de sangue, caiu de joelhos, sentindo a sua própria alma ser sugada pela ligação com Titta e o Arco. Ele estava a ser consumido. As memórias de todos os antigos portadores do arco começaram a esmagar a sua mente.
+Vorn, ainda sob o efeito do transe e da perda de sangue, caiu de joelhos, sentindo a sua própria alma ser sugada pela ligação com Titta e o Arco. Ele estava sendo consumido. As memórias de todos os antigos portadores do arco começaram a esmagar a sua mente.
 
 — *Renda-se à escuridão, Tigrevurmud...* — sussurravam as vozes.
 
@@ -18738,9 +18738,9 @@ A Nexus era uma visão que desafiava a sanidade de qualquer habitante de Brune. 
 
 Tigre aproximou-se da prisioneira. O silêncio na sala era cortado apenas pelo zumbido dos servidores. Como no passado, mas em um cenário radicalmente diferente, ele a questionou com severidade.
 
-— Usaste um nome que poucos conhecem. Fizeste exigências que apenas alguém com conhecimento profundo da minha linhagem faria — disse Tigre, mantendo a distância. — Quem és tu e por que as forças de Charles estão a interferir em Alsace?
+— Usaste um nome que poucos conhecem. Fizeste exigências que apenas alguém com conhecimento profundo da minha linhagem faria — disse Tigre, mantendo a distância. — Quem és tu e por que as forças de Charles estão interferindo em Alsace?
 
-Loire Bastien olhou ao redor, maravilhada e aterrorizada pela tecnologia. Ela fixou os olhos em Tigre e, com uma voz trémula mas digna, revelou a verdade que mudaria o destino de Brune. Ela não era apenas uma guerreira; era a **Princesa Regin Estelle**, a herdeira que todos julgavam morta em Dinant. Para provar a sua linhagem, ela narrou com detalhes a memória da ave caçada e da refeição quente nas montanhas de Vincennes, um segredo que só ela e Tigre partilhavam.
+Loire Bastien olhou ao redor, maravilhada e aterrorizada pela tecnologia. Ela fixou os olhos em Tigre e, com uma voz trêmula mas digna, revelou a verdade que mudaria o destino de Brune. Ela não era apenas uma guerreira; era a **Princesa Regin Estelle**, a herdeira que todos julgavam morta em Dinant. Para provar a sua linhagem, ela narrou com detalhes a memória da ave caçada e da refeição quente nas montanhas de Vincennes, um segredo que só ela e Tigre partilhavam.
 
 #### **O Poder da Aliança**
 
@@ -18830,7 +18830,7 @@ Os preparativos para a incursão estavam em andamento quando as comunicações d
 
 — Milorde Vorn... Slayer... — a voz de Mashas falhava. — A capital, Artesium... o Duque Ganelon enlouqueceu. Ele ordenou que os seus homens queimassem a própria capital antes de fugir. O centro da cidade é um mar de chamas, e Ganelon desapareceu nas profundezas.
 
-Regin soltou um grito abafado, levando as mãos à boca. A ideia da sua herança estar a ser reduzida a cinzas por um traidor era insuportável.
+Regin soltou um grito abafado, levando as mãos à boca. A ideia da sua herança estar sendo reduzida a cinzas por um traidor era insuportável.
 
 O **Slayer** nem sequer desviou o olhar do mapa tático. O seu silêncio era mais pesado que qualquer grito de raiva.
 
@@ -18848,7 +18848,7 @@ Ao chegarem perto da zona da Praça Central, o cenário mudou. O fogo não era a
 
 — O Duque Thenardier — avisou Regin, apontando para as barricadas de ferro que bloqueavam o acesso ao Templo de Mosha. — Ele está ali. Ele sabe sobre Saint-Groel\!
 
-De facto, Thenardier não tinha fugido como Ganelon. Ele tinha montado uma defesa desesperada. Sabendo que se Regin tocasse na Durandal o seu poder acabaria, ele mobilizou a sua guarda de elite e mercenários, bloqueando o caminho para a Gruta Sagrada.
+De fato, Thenardier não tinha fugido como Ganelon. Ele tinha montado uma defesa desesperada. Sabendo que se Regin tocasse na Durandal o seu poder acabaria, ele mobilizou a sua guarda de elite e mercenários, bloqueando o caminho para a Gruta Sagrada.
 
 #### **O Embate nos Portões**
 
@@ -18870,7 +18870,7 @@ Os soldados de Thenardier entraram em pânico. A besta de três cabeças (confor
 
 O Slayer deu um passo à frente, a **Super Escopeta** estalando ao ser carregada. Ele olhou para Thenardier e depois para o monstro.
 
-— Chief, Titus... mantenham o perímetro. Tigre, proteja a garota — o Slayer avançou sozinho em direção ao dragão. — O Duque pode escolher: ou morre pelo monstro, ou luta connosco para que possamos entrar. Mas a porta de Saint-Groel vai ser aberta.
+— Chief, Titus... mantenham o perímetro. Tigre, proteja a garota — o Slayer avançou sozinho em direção ao dragão. — O Duque pode escolher: ou morre pelo monstro, ou luta conosco para que possamos entrar. Mas a porta de Saint-Groel vai ser aberta.
 
 O capítulo encerra com o Slayer saltando sobre a cabeça do Dragão Negro, enquanto as metralhadoras dos blindados da Aliança começam a cuspir chumbo contra a fera, transformando o local sagrado num campo de batalha apocalíptico onde a magia antiga e a tecnologia moderna colidem violentamente.
 
@@ -18904,7 +18904,7 @@ Tigre, Regin e o Master Chief seguiram o Slayer através dos túneis de Saint-Gr
 
 Ao chegarem ao centro da câmara, a **Durandal** brilhava num pedestal de pedra branca. A espada não era apenas uma arma; era um dispositivo de autenticação biológica.
 
-Regin aproximou-se, o coração a bater com força. — Se eu falhar... — sussurrou ela.
+Regin aproximou-se, o coração batendo com força. — Se eu falhar... — sussurrou ela.
 
 — Tu não vais falhar — disse Tigre, colocando a mão no ombro dela. — Tu és o que Brune precisa para que este massacre termine.
 
@@ -19118,7 +19118,7 @@ Para o Slayer, a privacidade da liderança política era uma questão de seguran
 
 A noite caiu sobre Alsace, trazendo um céu estrelado que competia com as luzes da base da Aliança. Diante da porta principal da casa, o grupo se reuniu. O clima era de uma tensão diferente; não a tensão do medo da morte, mas a tensão do que o futuro reservava para o "Harém Real" que a história estava moldando.
 
-Tigre, agora Rei de facto ao lado de Regin e protetor das Vanadis, parou no umbral da porta. Ele olhou para as mulheres que lutaram ao seu lado: **Regin, Eleonora, Ludmila, Sofya, Elizaveta, Olga, Lim e Titta.** Cada uma delas tinha um vínculo inquebrável com ele, forjado no sangue e na pólvora.
+Tigre, agora Rei de fato ao lado de Regin e protetor das Vanadis, parou no umbral da porta. Ele olhou para as mulheres que lutaram ao seu lado: **Regin, Eleonora, Ludmila, Sofya, Elizaveta, Olga, Lim e Titta.** Cada uma delas tinha um vínculo inquebrável com ele, forjado no sangue e na pólvora.
 
 — Já passamos por guerras, dragões e traições — disse Tigre, sua voz firme mas suave. — Esta noite, não haverá política, nem estratégias, nem ordens. Apenas nós.
 
@@ -19402,7 +19402,7 @@ Asagi recuou com a cadeira, o rosto pálido. — Quem... quem é você? O que vo
 
 Na tela, um cronômetro surgiu. Números vermelhos gigantes começaram a descer: **00:59:59**.
 
-— *"Vou deixar este temporizador ativo em todos os ecrãs de Itogami"* — continuou Shockwave. — *"Para que a sua espécie possa processar o fim da sua era com a devida ordem. Quando o timer atingir o zero, o portal estabiliza. Diga ao seu Progenitor para se preparar. O Slayer não gosta de atrasos."*
+— *"Vou deixar este temporizador ativo em todos as telas de Itogami"* — continuou Shockwave. — *"Para que a sua espécie possa processar o fim da sua era com a devida ordem. Quando o timer atingir o zero, o portal estabiliza. Diga ao seu Progenitor para se preparar. O Slayer não gosta de atrasos."*
 
 A conexão caiu. Asagi olhou pela janela e viu que, nos grandes telões publicitários de Itogami, onde antes passavam anúncios de perfumes e animes, agora brilhava o mesmo cronômetro vermelho.
 
@@ -20448,7 +20448,7 @@ Acima deles, onde deveria haver o vazio azul do céu ou o negro do espaço, havi
 
 — "Onii-sama, olhe a água...", murmurou **Miyuki**, apontando para uma cascata gigantesca que despencava de um rochedo no continente superior.
 
-O fenômeno era hipnotizante. A água caía em uma linha vertical perfeita, mas, ao atingir o ponto médio do espaço vazio entre os dois solos, ela não continuava a descer. Devido ao encontro das forças gravitacionais opostas de cada lado da Terra Oca, a água se dispersava em uma névoa cintilante que flutuava no centro, formando nuvens de vapor que nunca atingiam o "chão" onde eles estavam. Era um sistema hidrológico que desafiava milênios de ciência da superfície.
+O fenômeno era hipnotizante. A água caía em uma linha vertical perfeita, mas, ao atingir o ponto médio do espaço vazio entre os dois solos, ela não continuava descendo. Devido ao encontro das forças gravitacionais opostas de cada lado da Terra Oca, a água se dispersava em uma névoa cintilante que flutuava no centro, formando nuvens de vapor que nunca atingiam o "chão" onde eles estavam. Era um sistema hidrológico que desafiava milênios de ciência da superfície.
 
 — "A gravidade aqui é binária", explicou o **Slayer**, surgindo atrás do grupo, sua voz ecoando no quarto de luxo tecnológico. **"O núcleo do planeta não é um sólido, mas um sol artificial de energia pura. Ele empurra tudo para as bordas. O que você vê acima de você é o outro lado da crosta. Se você saltasse daqui sem um propulsor, você cairia até o centro, flutuaria no ponto zero e seria atraído para o lado oposto. Aqui, o conceito de 'queda' depende de para qual solo você aponta seu coração."**
 
@@ -20472,9 +20472,9 @@ Enquanto a noite artificial — um suave tom de índigo profundo que emanava das
 
 **Erika Chiba** estava sentada num sofá de polímero inteligente que se moldava ao seu corpo, observando o brilho das cidades da Baluarte no solo superior. — "Se for para estudar magia e ciência, que seja aqui," — disse ela, com uma sinceridade que raramente mostrava. — "No nosso mundo, somos limitados por tradições, por clãs que guardam segredos e por escolas que nos dividem entre 'flores' e 'ervas daninhas'. Aqui, parece que a própria natureza nos convida a ir mais longe."
 
-**Leo** assentiu, limpando o suor da testa. Ele tinha estado a treinar alguns movimentos básicos de combate e sentia-se mais forte, como se a gravidade binária estivesse a fortalecer as suas fibras musculares a cada segundo. — "É verdade. Lá fora, aprender parece uma obrigação para servir o exército ou a família. Aqui, sinto que aprender é... divertido. É como se estivéssemos a descobrir os segredos do universo em vez de apenas decorar fórmulas de CAD."
+**Leo** assentiu, limpando o suor da testa. Ele tinha estado a treinar alguns movimentos básicos de combate e sentia-se mais forte, como se a gravidade binária estivesse fortalecendo as suas fibras musculares a cada segundo. — "É verdade. Lá fora, aprender parece uma obrigação para servir o exército ou a família. Aqui, sinto que aprender é... divertido. É como se estivéssemos descobrindo os segredos do universo em vez de apenas decorar fórmulas de CAD."
 
-O sentimento era contagiante. Até mesmo os estudantes da Terceira Escola, conhecidos pela sua rivalidade feroz, cruzavam os corredores para trocar notas com os alunos de Tatsuya. A barreira do "preconceito de curso" estava a desmoronar-se perante a maravilha da Terra Oca.
+O sentimento era contagiante. Até mesmo os estudantes da Terceira Escola, conhecidos pela sua rivalidade feroz, cruzavam os corredores para trocar notas com os alunos de Tatsuya. A barreira do "preconceito de curso" estava se desmoronando perante a maravilha da Terra Oca.
 
 **Suzune Ichihara**, a estrategista do conselho, anotava observações no seu dispositivo com uma velocidade febril. Ela aproximou-se de Tatsuya, que olhava para o horizonte onde a fauna aérea cruzava os hemisférios. — "Tatsuya-kun, a eficiência educacional deste ambiente é incalculável. Se pudéssemos trazer os nossos laboratórios para cá, o progresso da magia sistemática avançaria décadas num único semestre. Por que é que o Slayer e a Baluarte mantêm este lugar em segredo? Por que não transformar isto no centro de aprendizagem do mundo?"
 
@@ -20484,7 +20484,7 @@ Tatsuya desviou o olhar da imensidão. — "Porque o conhecimento aqui não é a
 
 A conversa espalhou-se como fogo. No refeitório, no ginásio e nos jardins suspensos, o consenso era o mesmo: o mundo que conheciam parecia agora uma caixa de sapatos apertada e empoeirada. Eles tinham provado o futuro, e o desejo de estudar sob a luz do sol artificial da Terra Oca, onde cada lição era uma aventura e cada descoberta desafiava a gravidade, tinha-se tornado a maior ambição daqueles jovens corações.
 
-O Slayer, observando tudo através das câmaras de segurança do QG, comentou para o Master Chief: — **"Eles estão a começar a acordar. Deixaram de ser apenas estudantes de uma escola secundária para se tornarem exploradores de uma nova era."**
+O Slayer, observando tudo através das câmaras de segurança do QG, comentou para o Master Chief: — **"Eles estão começando a acordar. Deixaram de ser apenas estudantes de uma escola secundária para se tornarem exploradores de uma nova era."**
 
 ### **Capítulo 58: O Santuário do Impossível e a Fauna de Titãs**
 
@@ -20588,11 +20588,11 @@ Tatsuya, sentado à mesa da Primeira Escola, olhou para Miyuki e seus amigos. �
 
 A arena de *Speed Shooting* da Terra Oca era uma maravilha da arquitetura gravitacional. Localizada num desfiladeiro entre duas massas de terra suspensas, a "pista" não era horizontal. Os competidores posicionavam-se em plataformas de cristal que flutuavam no ponto zero, o centro exato entre o solo inferior e o solo superior.
 
-Os alvos não eram simples discos de cerâmica. Eram esferas de energia plasmática que surgiam aleatoriamente tanto "em cima" (na floresta do teto) quanto "em baixo" (no vale rochoso). Para um mago da superfície, o cérebro gritava que atirar para o teto era contra a natureza, mas na Terra Oca, o teto era apenas outro chão.
+Os alvos não eram simples discos de cerâmica. Eram esferas de energia plasmática que surgiam aleatoriamente tanto "em cima" (na floresta do teto) quanto "embaixo" (no vale rochoso). Para um mago da superfície, o cérebro gritava que atirar para o teto era contra a natureza, mas na Terra Oca, o teto era apenas outro chão.
 
 **Tatsuya Shiba** estava na área técnica, ajustando os CADs de **Mizuki** e **Honoka**. O Slayer tinha fornecido cartuchos de dados da Baluarte que permitiam aos dispositivos processar a "Gravidade Binária".
 
-— "Lembrem-se", instruiu Tatsuya, a sua voz calma contrastando com o rugido dos motores das naves da UNSC que patrulhavam o exterior. "O vosso projétil não vai cair. Ele vai acelerar em direção ao solo mais próximo após atingir 50 metros. Se o alvo está no teto, apontem com convicção. O mérito aqui não é apenas acertar, é adaptar o vosso cálculo à realidade do planeta."
+— "Lembrem-se", instruiu Tatsuya, a sua voz calma contrastando com o rugido dos motores das naves da UNSC que patrulhavam o exterior. "O seu projétil não vai cair. Ele vai acelerar em direção ao solo mais próximo após atingir 50 metros. Se o alvo está no teto, apontem com convicção. O mérito aqui não é apenas acertar, é adaptar o seu cálculo à realidade do planeta."
 
 No palco de observação, o **Slayer** observava através de um visor tático. Ao seu lado, **Maya Yotsuba** (em holograma) e outros líderes de clãs assistiam com uma mistura de fascínio e medo.
 
@@ -20610,11 +20610,11 @@ A pontuação subiu instantaneamente, quebrando o recorde histórico do concurso
 
 — **"Interessante"**, disse o Slayer. **"Ela usou a energia do núcleo a seu favor. Isso é mérito. Isso é inovação."**
 
-No final da primeira ronda, os estudantes estavam exaustos, mas eletrizados. Eles perceberam que o "Speed Shooting" ali era uma batalha de inteligência espacial. Aqueles que continuavam a tentar lutar como se estivessem no Japão estavam a falhar miseravelmente.
+No final da primeira ronda, os estudantes estavam exaustos, mas eletrizados. Eles perceberam que o "Speed Shooting" ali era uma batalha de inteligência espacial. Aqueles que continuavam a tentar lutar como se estivessem no Japão estavam falhando miseravelmente.
 
 Enquanto Honoka descia da plataforma, ovacionada pelos colegas, ela viu o Slayer acenar levemente com a cabeça. Não foi um sorriso, mas foi o reconhecimento de um guerreiro.
 
-— "Onii-sama, viste aquilo?", perguntou Miyuki, os olhos a brilhar. — "Sim," respondeu Tatsuya. "O Slayer está a observar não apenas a pontuação, mas como eles lidam com o impossível. A próxima prova será ainda mais complexa."
+— "Onii-sama, viste aquilo?", perguntou Miyuki, os olhos brilhando. — "Sim," respondeu Tatsuya. "O Slayer está observando não apenas a pontuação, mas como eles lidam com o impossível. A próxima prova será ainda mais complexa."
 
 ---
 
@@ -20622,7 +20622,7 @@ Enquanto Honoka descia da plataforma, ovacionada pelos colegas, ela viu o Slayer
 
 Com o sucesso da primeira prova, o interesse pela tecnologia da Baluarte atingiu um nível febril. Tatsuya, sob a supervisão do Slayer, abriu uma oficina técnica temporária no QG. Ele começou a demonstrar como fundir o "Aço de Titã" da Terra Oca com os processadores de psions.
 
-— "Este material", explicou Tatsuya aos engenheiros das outras escolas que observavam boquiabertos, "tem uma ressonância natural com o núcleo do planeta. Ao integrá-lo nos vossos CADs, a velocidade de execução da magia não depende apenas da vossa área de cálculo mental, mas da própria pulsação do mundo ao vosso redor."
+— "Este material", explicou Tatsuya aos engenheiros das outras escolas que observavam boquiabertos, "tem uma ressonância natural com o núcleo do planeta. Ao integrá-lo nos seus CADs, a velocidade de execução da magia não depende apenas da sua área de cálculo mental, mas da própria pulsação do mundo ao seu redor."
 
 No entanto, o Slayer lançou o aviso: — **"Estas ferramentas são apenas para aqueles que provarem o seu valor. Não daremos tecnologia de ponta a quem ainda não aprendeu o básico da responsabilidade. Tatsuya, mostra-lhes o que acontece quando o poder é usado sem mérito."**
 
@@ -20979,7 +20979,7 @@ Tatsuya baixou a Railgun, o cano ainda fumegando. Ele havia cumprido sua missão
 
 ### **Capítulo 85: O Despertar do Martelo de Gears — O Halloween Escaldante**
 
-O porto de Yokohama ainda fumegava com os destroços da frota avançada, mas o radar tático do Slayer começou a emitir um alerta carmesim vindo do outro lado do oceano. A Grande Aliança Asiática não estava apenas em retirada; eles estavam a mobilizar a sua força de reserva massiva na **Base Naval de Jinhae**.
+O porto de Yokohama ainda fumegava com os destroços da frota avançada, mas o radar tático do Slayer começou a emitir um alerta carmesim vindo do outro lado do oceano. A Grande Aliança Asiática não estava apenas em retirada; eles estavam mobilizando a sua força de reserva massiva na **Base Naval de Jinhae**.
 
 O Slayer olhou para Tatsuya e depois para o grupo de alunos — Erika, Leo, Mizuki e os outros — que agora ostentavam uma determinação que nenhum exame escolar poderia testar.
 
@@ -21005,7 +21005,7 @@ Era dia 31 de Outubro. Tatsuya conectou os sistemas da Railgun V09 ao satélite 
 
 Tatsuya não usou um projétil comum. Ele utilizou a **Railgun V09** para disparar um vetor de focagem para a sua magia **Material Burst**. A Railgun serviu como o acelerador perfeito para o seu CAD *Third Eye*.
 
-O disparo não foi um som, mas uma vibração que sacudiu as fundações de Yokohama. Um feixe de energia pura foi disparado da Railgun V09, viajando através da ionosfera. A quilómetros de distância, em Jinhae, Tatsuya converteu a matéria de uma bandeira da base inimiga em energia pura.
+O disparo não foi um som, mas uma vibração que sacudiu as fundações de Yokohama. Um feixe de energia pura foi disparado da Railgun V09, viajando através da ionosfera. A quilômetros de distância, em Jinhae, Tatsuya converteu a matéria de uma bandeira da base inimiga em energia pura.
 
 A explosão foi catastrófica. Uma cúpula de luz branca consumiu todo o porto, a base e os navios ancorados. Não sobraram destroços, apenas vapor e silêncio.
 
@@ -21096,11 +21096,11 @@ O portão fechou-se atrás deles. Yokohama era agora uma fortaleza, a escola era
 
 ### **Capítulo 2: O Intercâmbio das Sombras e a Chegada de Lina**
 
-O Aeroporto Internacional de Yokohama não era mais o mesmo. Sob a gestão da Baluarte, o terminal de desembarque parecia uma mistura de centro de convenções futurista e posto avançado militar. No topo da torre de controlo, o **Slayer** observava o avião da USNA tocar a pista. Ao seu lado, o **Master Chief** monitorizava as leituras térmicas.
+O Aeroporto Internacional de Yokohama não era mais o mesmo. Sob a gestão da Baluarte, o terminal de desembarque parecia uma mistura de centro de convenções futurista e posto avançado militar. No topo da torre de controle, o **Slayer** observava o avião da USNA tocar a pista. Ao seu lado, o **Master Chief** monitorava as leituras térmicas.
 
 — *"Os sensores detetaram uma flutuação de psions acima do normal no setor executivo da aeronave"*, informou o Chief. *"É ela. Angelina Kudou Shields. A inteligência da USNA acredita que o programa de intercâmbio com Shizuku Kitayama foi um movimento de mestre."*
 
-O Slayer soltou um rosnado metálico. — **"Eles acham que estão a trocar peças num tabuleiro. Não sabem que o tabuleiro agora respira. Nada entra aqui — seja de metal, carne ou espírito — sem a minha permissão. Se ela está aqui, é porque eu quero ver até onde a USNA está disposta a cair."**
+O Slayer soltou um rosnado metálico. — **"Eles acham que estão trocando peças num tabuleiro. Não sabem que o tabuleiro agora respira. Nada entra aqui — seja de metal, carne ou espírito — sem a minha permissão. Se ela está aqui, é porque eu quero ver até onde a USNA está disposta a cair."**
 
 ---
 
@@ -21108,7 +21108,7 @@ O Slayer soltou um rosnado metálico. — **"Eles acham que estão a trocar peç
 
 Lina saiu da aeronave tentando manter a postura de uma adolescente comum, mas os seus instintos de comandante da unidade STARS estavam em alerta máximo. Assim que colocou os pés no solo de Yokohama, sentiu um peso invisível. Não era apenas gravidade; era a autoridade da Baluarte.
 
-No saguão, ela foi recebida por um grupo que a deixou paralisada por um segundo. Não eram apenas funcionários da escola. À frente do comité de receção estavam **Tatsuya Shiba** e **Miyuki**, ladeados por membros das **Equipes ALFA e BRAVO**.
+No saguão, ela foi recebida por um grupo que a deixou paralisada por um segundo. Não eram apenas funcionários da escola. À frente do comitê de recepção estavam **Tatsuya Shiba** e **Miyuki**, ladeados por membros das **Equipes ALFA e BRAVO**.
 
 — "Bem-vinda a Yokohama, Angelina-san," — disse Tatsuya, o seu tom de voz tão neutro que Lina não conseguia ler qualquer intenção. — "Espero que a viagem tenha sido produtiva."
 
@@ -21131,7 +21131,7 @@ Lina colou o rosto no vidro. O que ela viu desafiava tudo o que o sistema **Eche
 
 — "Este lugar..." — murmurou Lina, genuinamente chocada. — "Como é que vocês mantêm o equilíbrio espiritual aqui embaixo?"
 
-**Anos Voldigoad**, que caminhava casualmente ao lado deles com um livro, respondeu sem olhar para ela: — "Equilíbrio? Não há equilíbrio onde existe uma vontade soberana. Aqui, o Slayer é a lei. Se tentares usar a tua 'Estrela' sem permissão, miúda, o próprio ar que respiras vai tornar-se o teu inimigo."
+**Anos Voldigoad**, que caminhava casualmente ao lado deles com um livro, respondeu sem olhar para ela: — "Equilíbrio? Não há equilíbrio onde existe uma vontade soberana. Aqui, o Slayer é a lei. Se tentares usar a tua 'Estrela' sem permissão, garota, o próprio ar que respiras vai tornar-se o teu inimigo."
 
 Lina engoliu em seco. Ela era a maga mais forte da USNA, a lendária **Angie Sirius**, mas ali, cercada pelas equipes da Baluarte e sob o olhar de Tatsuya, sentia-se como uma criança perdida num arsenal nuclear.
 
@@ -21143,17 +21143,17 @@ Ao chegarem ao centro de treino principal, o **Slayer** estava à espera deles, 
 
 — **"Escuta bem, Shields"**, a voz do Slayer ecoou, direta e brutal. **"A USNA enviou-te para caçar um fantasma. Mas o que encontraste foi uma fortaleza. Podes assistir às aulas, podes treinar com os meus homens, mas lembra-te: no momento em que tentares transmitir um único bit de dados para o Echelon III sobre o que vês aqui, eu vou saber. E não haverá oceano suficientemente profundo para te esconder."**
 
-Tatsuya aproximou-se de Lina, entregando-lhe um novo CAD de intercâmbio, modificado pela Baluarte. — "Este será o seu terminal de acesso enquanto estiver connosco. Ele monitoriza o uso de magia estratégica. Se os 'Parasitas' que a sua nação deixou escapar aparecerem, este dispositivo será a sua única proteção."
+Tatsuya aproximou-se de Lina, entregando-lhe um novo CAD de intercâmbio, modificado pela Baluarte. — "Este será o seu terminal de acesso enquanto estiver conosco. Ele monitora o uso de magia estratégica. Se os 'Parasitas' que a sua nação deixou escapar aparecerem, este dispositivo será a sua única proteção."
 
-Lina pegou no dispositivo, as mãos a tremer levemente. A missão da USNA de "eliminar ou recrutar" Tatsuya parecia agora uma piada de mau gosto. Ela estava dentro da "gaiola", e pela primeira vez na vida, a predadora sentia-se como a presa.
+Lina pegou no dispositivo, as mãos tremendo levemente. A missão da USNA de "eliminar ou recrutar" Tatsuya parecia agora uma piada de mau gosto. Ela estava dentro da "gaiola", e pela primeira vez na vida, a predadora sentia-se como a presa.
 
-O capítulo termina com Lina a olhar para o céu invertido da Terra Oca, percebendo que o "Scorched Halloween" não foi um evento isolado — foi o aviso de que o mundo tinha um novo dono.
+O capítulo termina com Lina olhando para o céu invertido da Terra Oca, percebendo que o "Scorched Halloween" não foi um evento isolado — foi o aviso de que o mundo tinha um novo dono.
 
 ### **Capítulo 3: O Olhar do Algoz e o Dilema de Sirius**
 
-O sol de novembro em Yokohama parecia filtrar-se de forma diferente através dos novos escudos de dispersão psiónica da Baluarte. No interior do complexo residencial de elite da First High, **Angelina Kudou Shields** — conhecida nas sombras como Angie Sirius — estava sentada diante do seu terminal de comunicação tática da USNA.
+O sol de novembro em Yokohama parecia filtrar-se de forma diferente através dos novos escudos de dispersão psiônica da Baluarte. No interior do complexo residencial de elite da First High, **Angelina Kudou Shields** — conhecida nas sombras como Angie Sirius — estava sentada diante do seu terminal de comunicação tática da USNA.
 
-O ecrã piscava com notificações urgentes do comando central da STARS. Eles exigiam relatórios sobre a infraestrutura da Terra Oca, a identidade do mago de Jinhae e, acima de tudo, a capacidade armamentista da Baluarte. Lina, no entanto, mantinha os dedos afastados do teclado.
+A tela piscava com notificações urgentes do comando central da STARS. Eles exigiam relatórios sobre a infraestrutura da Terra Oca, a identidade do mago de Jinhae e, acima de tudo, a capacidade armamentista da Baluarte. Lina, no entanto, mantinha os dedos afastados do teclado.
 
 — "Informo que, devido às restrições de segurança de nível catastrófico impostas pela administração local, não tenho permissão para transmitir dados técnicos ou sensíveis", digitou Lina, com uma frieza que mascarava o seu nervosismo. "Qualquer tentativa de quebra de protocolo resultará na minha expulsão imediata e na perda do canal diplomático."
 
@@ -21163,25 +21163,25 @@ Do outro lado, o comando da USNA, embora frustrado, não questionou. Eles sabiam
 
 ### **O Monitoramento Absoluto**
 
-A quilómetros de profundidade, no centro de comando da Terra Oca, o **Doom Slayer** estava parado diante de uma parede de monitores holográficos. O seu visor refletia o rosto de Lina em tempo real. Ele não precisava de microfones; os sensores de pressão atmosférica e vibração da Baluarte traduziam até o ritmo cardíaco da rapariga.
+A quilômetros de profundidade, no centro de comando da Terra Oca, o **Doom Slayer** estava parado diante de uma parede de monitores holográficos. O seu visor refletia o rosto de Lina em tempo real. Ele não precisava de microfones; os sensores de pressão atmosférica e vibração da Baluarte traduziam até o ritmo cardíaco da garota.
 
-**Tatsuya Shiba** entrou na sala, caminhando com a sua habitual calma matemática. Ele observou o Slayer a observar a intercambista.
+**Tatsuya Shiba** entrou na sala, caminhando com a sua habitual calma matemática. Ele observou o Slayer observando a intercambista.
 
-— "Ela está a seguir as tuas regras, por enquanto," — comentou Tatsuya, cruzando os braços. — "Mas ela é uma oficial de elite. A curiosidade e o dever dela vão acabar por falar mais alto. Achas que ela não vai descobrir que cada pensamento que ela tem está a ser filtrado pelos nossos sistemas?"
+— "Ela está seguindo as tuas regras, por enquanto," — comentou Tatsuya, cruzando os braços. — "Mas ela é uma oficial de elite. A curiosidade e o dever dela vão acabar por falar mais alto. Achas que ela não vai descobrir que cada pensamento que ela tem está sendo filtrado pelos nossos sistemas?"
 
 O Slayer não se moveu. O seu silêncio era pesado, preenchido apenas pelo zumbido dos sistemas de suporte de vida. Ele virou ligeiramente o capacete na direção de Tatsuya.
 
-— **"Vai mudar o quê?"**, a voz do Slayer saiu como um trovão baixo e sintetizado. **"Se ela descobrir que está a ser monitorizada, ela apenas terá a confirmação do que já suspeita. A verdade não é o problema dela. O problema dela é a escolha que terá de fazer."**
+— **"Vai mudar o quê?"**, a voz do Slayer saiu como um trovão baixo e sintetizado. **"Se ela descobrir que está sendo monitorada, ela apenas terá a confirmação do que já suspeita. A verdade não é o problema dela. O problema dela é a escolha que terá de fazer."**
 
-O Slayer apontou para um monitor secundário que mostrava leituras térmicas anómalas nos subúrbios de Yokohama — assinaturas que não eram humanas nem mágicas.
+O Slayer apontou para um monitor secundário que mostrava leituras térmicas anômalas nos subúrbios de Yokohama — assinaturas que não eram humanas nem mágicas.
 
-— **"A USNA enviou-a para caçar-te, Tatsuya. Mas os 'Parasitas' que eles deixaram fugir estão a caçar a energia dela. Ela descobrir o monitoramento é irrelevante. O que importa é o que ela fará quando perceber que a nação dela a enviou para aqui como isca, não como caçadora."**
+— **"A USNA enviou-a para caçar-te, Tatsuya. Mas os 'Parasitas' que eles deixaram fugir estão caçando a energia dela. Ela descobrir o monitoramento é irrelevante. O que importa é o que ela fará quando perceber que a nação dela a enviou para aqui como isca, não como caçadora."**
 
 ---
 
 ### **Sombras na Periferia**
 
-Tatsuya analisou os dados. Os Parasitas estavam a aproximar-se da zona residencial dos estudantes. Eles eram atraídos por psions de alta densidade, e Lina, sendo uma Maga de Classe Estratégica, brilhava como um farol na escuridão para aquelas entidades.
+Tatsuya analisou os dados. Os Parasitas estavam se aproximando da zona residencial dos estudantes. Eles eram atraídos por psions de alta densidade, e Lina, sendo uma Maga de Classe Estratégica, brilhava como um farol na escuridão para aquelas entidades.
 
 — "Vais deixá-la lutar sozinha?", perguntou Tatsuya.
 
@@ -21191,9 +21191,9 @@ Lá em cima, no seu quarto, Lina sentiu um calafrio. Ela não sabia do monitoram
 
 ### **Capítulo 4: O Brilho de Sirius e a Fome do Vazio**
 
-A noite em Yokohama caiu com um silêncio artificial. Nos dormitórios da Primeira Escola, Lina não conseguia dormir. O calafrio que sentira mais cedo não era apenas paranoia; era o seu instinto de combate gritando que ela estava a ser cercada. Ela levantou-se, vestiu o seu traje tático negro e saltou pela janela, movendo-se como uma sombra entre os prédios.
+A noite em Yokohama caiu com um silêncio artificial. Nos dormitórios da Primeira Escola, Lina não conseguia dormir. O calafrio que sentira mais cedo não era apenas paranoia; era o seu instinto de combate gritando que ela estava sendo cercada. Ela levantou-se, vestiu o seu traje tático negro e saltou pela janela, movendo-se como uma sombra entre os prédios.
 
-Ela não sabia, mas a **Equipe ALFA** monitorizava cada batimento cardíaco seu. No centro de comando, o Slayer observava o mapa térmico: três pontos de energia negativa, sem massa física, estavam a convergir para a posição de Lina.
+Ela não sabia, mas a **Equipe ALFA** monitorava cada batimento cardíaco seu. No centro de comando, o Slayer observava o mapa térmico: três pontos de energia negativa, sem massa física, estavam convergindo para a posição de Lina.
 
 — "Os Parasitas encontraram o farol," — murmurou Tatsuya, observando através de um drone furtivo.
 
@@ -21203,9 +21203,9 @@ Ela não sabia, mas a **Equipe ALFA** monitorizava cada batimento cardíaco seu.
 
 Lina parou num parque industrial deserto. O ar ficou subitamente pesado, e a temperatura caiu dez graus. À sua frente, três silhuetas humanas feitas de uma estática avermelhada e olhos incandescentes emergiram do asfalto.
 
-— "Então vocês são os desertores que a USNA deixou escapar..." — Lina sacou o seu CAD especializado. — "Como Comandante das STARS, eu vou apagar a vossa existência."
+— "Então vocês são os desertores que a USNA deixou escapar..." — Lina sacou o seu CAD especializado. — "Como Comandante das STARS, eu vou apagar a sua existência."
 
-Os Parasitas atacaram simultaneamente. Eles não usavam magia convencional, mas sim ondas de choque que drenavam a vontade de viver e a energia psiónica de qualquer ser vivo. Lina ativou a sua magia de Classe Estratégica, mas de forma contida: **Heavy Metal Burst**. Ela manipulou os iões de metais pesados no ar, criando explosões microscópicas que estilhaçaram a forma física de um dos Parasitas.
+Os Parasitas atacaram simultaneamente. Eles não usavam magia convencional, mas sim ondas de choque que drenavam a vontade de viver e a energia psiônica de qualquer ser vivo. Lina ativou a sua magia de Classe Estratégica, mas de forma contida: **Heavy Metal Burst**. Ela manipulou os iões de metais pesados no ar, criando explosões microscópicas que estilhaçaram a forma física de um dos Parasitas.
 
 No entanto, os outros dois adaptaram-se. Eles não tinham corpos para destruir; eram entidades espirituais. Lina foi forçada a elevar a sua saída de psions ao limite máximo para manter uma barreira de proteção enquanto disparava rajadas de luz solar comprimida.
 
@@ -21213,7 +21213,7 @@ No entanto, os outros dois adaptaram-se. Eles não tinham corpos para destruir; 
 
 ### **O Preço da Exaustão**
 
-A luta foi brutal. Lina movia-se com uma agilidade sobre-humana, mas cada feitiço que lançava era "mordido" pelos Parasitas. Eles estavam a alimentar-se dela enquanto lutavam.
+A luta foi brutal. Lina movia-se com uma agilidade sobre-humana, mas cada feitiço que lançava era "mordido" pelos Parasitas. Eles estavam se alimentando dela enquanto lutavam.
 
 — "Desapareçam\!" — gritou Lina, libertando uma onda de choque de alta densidade que finalmente dissolveu as últimas duas entidades.
 
@@ -21289,7 +21289,7 @@ O capítulo termina com Lina levantando-se da maca, as pernas ainda tremendo, ma
 
 O campo de treinamento da Terra Oca era um vasto anfiteatro de rocha negra, iluminado pelo brilho azulado dos geradores de energia da **UNSC**. Lina estava de pé no centro, vestindo o seu traje tático da STARS, mas agora equipado com um suporte magnético experimental da Baluarte. À sua frente, o **Master Chief** e **Tatsuya Shiba** observavam-na de uma plataforma elevada.
 
-— "O seu CAD padrão da USNA é excelente para precisão," — começou Tatsuya, sua voz ecoando no silêncio do setor. — "Mas ele depende de uma infraestrutura psiónica que os Parasitas podem drenar. Para lutar no nosso nível, você precisa de algo que use a energia do ambiente."
+— "O seu CAD padrão da USNA é excelente para precisão," — começou Tatsuya, sua voz ecoando no silêncio do setor. — "Mas ele depende de uma infraestrutura psiônica que os Parasitas podem drenar. Para lutar no nosso nível, você precisa de algo que use a energia do ambiente."
 
 Tatsuya sinalizou e um drone trouxe um novo dispositivo: um **CAD Híbrido de Pulso de Plasma**. Era uma manopla reforçada que se conectava diretamente ao sistema nervoso do usuário.
 
@@ -21473,7 +21473,7 @@ O Slayer fez uma pausa, olhando para as leituras de energia que Tatsuya estava m
 
 Enquanto a política fervia, o treinamento real acontecia. Tatsuya Shiba liderava as **Equipes ALFA, BRAVO e INDIA** em exercícios de sincronização de *Drift*.
 
-— "Lina, você está hesitando," — disse Tatsuya, sem tirar os olhos do monitor de fluxo psiónico. — "Sua mente está dividida entre as ordens de Washington e o que seus olhos viram na Baía de Sagami. No *Drift*, essa dúvida é fatal. O Kaiju sente o seu medo antes mesmo de você sentir o dele."
+— "Lina, você está hesitando," — disse Tatsuya, sem tirar os olhos do monitor de fluxo psiônico. — "Sua mente está dividida entre as ordens de Washington e o que seus olhos viram na Baía de Sagami. No *Drift*, essa dúvida é fatal. O Kaiju sente o seu medo antes mesmo de você sentir o dele."
 
 Lina ajustou o capacete do seu traje de piloto experimental. — "É difícil, Tatsuya. O Slayer está oferecendo Mark-7s para o mundo, mas ele trata o DEUS IRAE como se fosse uma divindade proibida. A USNA vai tentar tomá-lo."
 
@@ -21579,7 +21579,7 @@ O céu sobre o estaleiro naval da USNA em Norfolk não foi obscurecido por nuven
 
 ### **A Chegada do Algoz**
 
-Antes que os generais da USNA pudessem ordenar o bloqueio aéreo, um estrondo sônico sacudiu os prédios num raio de 10 quilómetros. O **DEUS IRAE** não pousou; ele colidiu com o asfalto do estaleiro, criando uma cratera de impacto que fez os navios de guerra próximos saltarem nas águas.
+Antes que os generais da USNA pudessem ordenar o bloqueio aéreo, um estrondo sônico sacudiu os prédios num raio de 10 quilômetros. O **DEUS IRAE** não pousou; ele colidiu com o asfalto do estaleiro, criando uma cratera de impacto que fez os navios de guerra próximos saltarem nas águas.
 
 Lina Shields, protegida pela blindagem de um bunker de observação, viu a silhueta do Jaeger do Slayer. Ele era maior que o Yukon, coberto por uma armadura que parecia absorver a luz do sol, com runas que pulsavam num ritmo de batimento cardíaco furioso.
 
@@ -21597,9 +21597,9 @@ O Slayer caminhou em direção à perna do Yukon. Os generais da USNA gritavam o
 
 — "Parem com isso agora\!" — gritou o General via rádio. — "Esse Jaeger custou biliões\!"
 
-— **"Custou a alma dos vossos homens"**, retorquiu o Slayer.
+— **"Custou a alma dos seus homens"**, retorquiu o Slayer.
 
-Com um movimento cirúrgico, o Slayer cravou a Crucible numa fenda na blindagem da coxa do Yukon. Em vez de óleo, um fluido viscoso e transparente — essência de Parasita corrompida — jorrou. O Yukon soltou um rugido eletrónico agonizante. O Slayer não estava a destruir a máquina; ele estava "exorcizando" o aço.
+Com um movimento cirúrgico, o Slayer cravou a Crucible numa fenda na blindagem da coxa do Yukon. Em vez de óleo, um fluido viscoso e transparente — essência de Parasita corrompida — jorrou. O Yukon soltou um rugido eletrônico agonizante. O Slayer não estava destruindo a máquina; ele estava "exorcizando" o aço.
 
 ---
 
@@ -21607,9 +21607,9 @@ Com um movimento cirúrgico, o Slayer cravou a Crucible numa fenda na blindagem 
 
 Lina saiu do bunker, correndo em direção ao Slayer enquanto ele subia pelas placas do Yukon para alcançar o Conn-Pod.
 
-— "Slayer\! Os parasitas... eles estão a tentar sobreviver aqui porque têm medo de ti\!" — gritou ela.
+— "Slayer\! Os parasitas... eles estão tentando sobreviver aqui porque têm medo de ti\!" — gritou ela.
 
-O Slayer parou por um segundo, olhando para o cockpit onde os pilotos da USNA estavam em estado de choque, conectados a um sistema que os estava a drenar. — **"O medo deles não justifica a criação de uma abominação. Se queres ser um soldado da Baluarte, Major, entende isto: nós protegemos a humanidade de monstros, não criamos novos para substituir os antigos."**
+O Slayer parou por um segundo, olhando para o cockpit onde os pilotos da USNA estavam em estado de choque, conectados a um sistema que os estava drenando. — **"O medo deles não justifica a criação de uma abominação. Se queres ser um soldado da Baluarte, Major, entende isto: nós protegemos a humanidade de monstros, não criamos novos para substituir os antigos."**
 
 Com um puxão violento, o Slayer arrancou a placa frontal do cockpit. Ele agarrou o núcleo do sistema de psions — uma esfera de cristal negro infundida com energia parasítica — e esmagou-a com a manopla. O brilho vermelho nos olhos do Yukon apagou-se instantaneamente, e o gigante de 80 metros desabou, ficando de joelhos diante do Deus Irae.
 
@@ -21617,9 +21617,9 @@ Com um puxão violento, o Slayer arrancou a placa frontal do cockpit. Ele agarro
 
 ### **O Ultimato Final**
 
-O Slayer virou-se para as câmaras de vigilância da USNA, sabendo que o Pentágono estava a ver.
+O Slayer virou-se para as câmaras de vigilância da USNA, sabendo que o Pentágono estava vendo.
 
-— **"Não haverá segundo aviso. A tecnologia dos Jaegers que vos dei é para defesa, não para experiências com o desconhecido. A próxima vez que tentarem 'melhorar' o que eu proibi, eu não virei para limpar o vosso lixo. Eu virei para derrubar o vosso governo."**
+— **"Não haverá segundo aviso. A tecnologia dos Jaegers que vos dei é para defesa, não para experiências com o desconhecido. A próxima vez que tentarem 'melhorar' o que eu proibi, eu não virei para limpar o seu lixo. Eu virei para derrubar o seu governo."**
 
 O Deus Irae libertou o Yukon e colocou-se em posição de guarda. Ao longe, os **25 encouraçados da Baluarte** posicionaram-se na linha do horizonte, os seus canhões de íons brilhando, um lembrete visual de que o mar e a terra pertenciam agora ao Algoz.
 
@@ -21691,7 +21691,7 @@ A cena seria cômica se não fosse cercada pelos guerreiros mais perigosos do mu
 
 **Miyuki**, no entanto, sentiu a temperatura da sala cair dez graus. Seu rosto estava vermelho, uma mistura de choque e um ciúme avassalador. — "Onii-sama... eu não sabia que você... gostava dessas coisas mecânicas," — murmurou ela, as mãos tremendo levemente enquanto cristais de gelo começavam a se formar no chão.
 
-**Honoka Mitsui** estava paralisada, sentindo um calafrio na espinha, enquanto **Mizuki Shibata**, ajustando seus óculos de sensibilidade psiónica, arregalava os olhos.
+**Honoka Mitsui** estava paralisada, sentindo um calafrio na espinha, enquanto **Mizuki Shibata**, ajustando seus óculos de sensibilidade psiônica, arregalava os olhos.
 
 — **"Mande ela entrar no modo de inspeção agora, Tatsuya"**, ordenou o Slayer, sua voz cortando a algazarra.
 
@@ -21703,7 +21703,7 @@ Tatsuya desvencilhou-se da pequena figura. — "Solte-me. Sente-se. Mude para o 
 
 A Pixie obedeceu imediatamente. **Master Chief** aproximou-se, seus sensores analisando a anomalia. — "Mizuki, o que você vê?" — perguntou Tatsuya.
 
-— "É um Parasita... mas... é estranho," — disse Mizuki, olhando de Tatsuya para Honoka. — "O padrão de ondas psiónicas... ele é quase idêntico ao da **Honoka-san**\!"
+— "É um Parasita... mas... é estranho," — disse Mizuki, olhando de Tatsuya para Honoka. — "O padrão de ondas psiônicas... ele é quase idêntico ao da **Honoka-san**\!"
 
 — "Como assim? Ela a controla?" — perguntou Gilgamesh do fundo da sala.
 
@@ -21751,7 +21751,7 @@ Após o caos causado pelas revelações da Pixie, o hangar da Terra Oca retornou
 
 O Slayer projetou um mapa-múndi mostrando 12 pontos estratégicos: os principais estaleiros de Jaegers da USNA, Rússia, China e Japão.
 
-— **"Primeiro: enviei 12 equipes mistas da Baluarte — compostas por especialistas da UNSC e veteranos russos e americanos do meu registro — para cada um dos estaleiros globais. Eles não estão lá apenas para ajudar. Eles são a 'ponte' e os juízes. Eles vão monitorar cada parafuso e cada linha de código psiónico. Não haverá mais experimentos com Parasitas ou tecnologias proibidas. Quem tentar, será removido permanentemente."**
+— **"Primeiro: enviei 12 equipes mistas da Baluarte — compostas por especialistas da UNSC e veteranos russos e americanos do meu registro — para cada um dos estaleiros globais. Eles não estão lá apenas para ajudar. Eles são a 'ponte' e os juízes. Eles vão monitorar cada parafuso e cada linha de código psiônico. Não haverá mais experimentos com Parasitas ou tecnologias proibidas. Quem tentar, será removido permanentemente."**
 
 ---
 
@@ -21958,7 +21958,7 @@ O massacre foi coreografado. Em poucos minutos, as águas ficaram azuis com o sa
 
 ### **A Sombra do Categoria VI**
 
-Dentro do **DEUS IRAE**, o Doom Slayer não estava comemorando. Seus instintos, forjados em milênios de matança de demônios, gritavam que aquilo havia sido fácil demais. Enquanto o mundo assistia ao abate do Scunner e do Leatherback, o Slayer olhava para os gráficos de pressão piónica da Pixie.
+Dentro do **DEUS IRAE**, o Doom Slayer não estava comemorando. Seus instintos, forjados em milênios de matança de demônios, gritavam que aquilo havia sido fácil demais. Enquanto o mundo assistia ao abate do Scunner e do Leatherback, o Slayer olhava para os gráficos de pressão piônica da Pixie.
 
 — **"Shiba\! Escaneie o fundo da fenda novamente\!"**, rugiu o Slayer pelo rádio. **"Agora\!"**
 
@@ -22185,7 +22185,7 @@ Mais de 70 Kaijus de elite surgiram simultaneamente, criando uma parede de garra
 
 No meio da horda, um sinal diferente apareceu. Os Precursores haviam puxado das profundezas da Austrália os restos de um **Drone da Shao Industries** que sobreviveu ao feedback de 2035\. Eles o infectaram, o aprimoraram e o lançaram como um cão de guarda.
 
-Mas algo deu errado para os alienígenas. A presença piónica do Slayer e a aura de Godzilla agiram como um desfibrilador na consciência adormecida da máquina. O **APEX** abriu seus olhos. Eles brilharam em vermelho, hesitaram, e então mudaram para um **azul elétrico cristalino**.
+Mas algo deu errado para os alienígenas. A presença piônica do Slayer e a aura de Godzilla agiram como um desfibrilador na consciência adormecida da máquina. O **APEX** abriu seus olhos. Eles brilharam em vermelho, hesitaram, e então mudaram para um **azul elétrico cristalino**.
 
 Livre da consciência de colmeia, o Apex emitiu um rugido mecânico-orgânico. Ele não atacou o Slayer. Ele se virou e, com suas garras de bio-metal, rasgou o pescoço de um *Leatherback* que tentava flanquear o Gipsy Danger.
 
@@ -22351,7 +22351,7 @@ Apesar da excitação, havia um fenômeno impressionante: **ninguém vazava nada
 
 Do lado de fora dos portões da Baluarte, o mundo estava em frenesi. Equipes de reportagem da CNN, BBC e canais japoneses montavam acampamento. Eles queriam nomes, queriam os rostos dos pilotos que manobraram os 400 Jaegers.
 
-Repórteres tentavam se infiltrar, alguns até se disfarçavam de entregadores ou funcionários de manutenção para tentar arrancar uma frase dos estudantes. Mas a defesa dos alunos era impenetrável. — "Como foi lutar lá embaixo?" — perguntou um repórter à paisana durante um intervalo. — "Lutar? Eu estava na biblioteca estudando cálculo piónico. Você deve estar ouvindo muitos boatos," — respondeu uma aluna, sem nem desviar o olhar do livro, enquanto seus colegas ao redor trocavam sorrisos cúmplices.
+Repórteres tentavam se infiltrar, alguns até se disfarçavam de entregadores ou funcionários de manutenção para tentar arrancar uma frase dos estudantes. Mas a defesa dos alunos era impenetrável. — "Como foi lutar lá embaixo?" — perguntou um repórter à paisana durante um intervalo. — "Lutar? Eu estava na biblioteca estudando cálculo piônico. Você deve estar ouvindo muitos boatos," — respondeu uma aluna, sem nem desviar o olhar do livro, enquanto seus colegas ao redor trocavam sorrisos cúmplices.
 
 ---
 
@@ -22401,7 +22401,7 @@ Era o ponto onde a tecnologia da Baluarte encontrava a realidade da Terra. E foi
 
 **VEGA** interrompeu a conversa, projetando um mapa holográfico da região do Pacífico, mas em uma frequência de varredura que penetrava as camadas mais profundas da crosta.
 
-— "Slayer, detectamos uma anomalia. Não vem da Fenda das Marianas e não possui assinatura piónica de Kaiju conhecida."
+— "Slayer, detectamos uma anomalia. Não vem da Fenda das Marianas e não possui assinatura piônica de Kaiju conhecida."
 
 Lina aproximou-se do holograma. — "Uma nova brecha?"
 
@@ -22425,7 +22425,7 @@ O silêncio nas câmaras inferiores da Baluarte era absoluto, interrompido apena
 
 O **Doom Slayer** permanecia imóvel, com os braços cruzados, observando as leituras que VEGA extraía dos arquivos científicos da InGen. O que os civis chamavam de "milagre da ciência", o Slayer via como uma violação da barreira entre a vida e o abismo.
 
-— "Slayer," — a voz de VEGA ressoou, fria e analítica. — "A análise dos documentos de Michael Crichton confirma o pior cenário. A InGen não está apenas clonando animais. Eles sofrem do 'Efeito Humpty-Dumpty'. O DNA está tão fragmentado que eles estão forçando a coesão orgânica através de frequências piónicas. Eles transformaram a Ilha Nublar em um farol. Se não intervirmos, a instabilidade genética vai rasgar o véu da realidade."
+— "Slayer," — a voz de VEGA ressoou, fria e analítica. — "A análise dos documentos de Michael Crichton confirma o pior cenário. A InGen não está apenas clonando animais. Eles sofrem do 'Efeito Humpty-Dumpty'. O DNA está tão fragmentado que eles estão forçando a coesão orgânica através de frequências piônicas. Eles transformaram a Ilha Nublar em um farol. Se não intervirmos, a instabilidade genética vai rasgar o véu da realidade."
 
 O Slayer descruzou os braços e deu um único passo à frente. Ele sabia que uma invasão ostensiva da Baluarte causaria uma guerra mundial. Precisavam de precisão. Precisavam de fantasmas.
 
@@ -22437,7 +22437,7 @@ As portas do centro de comando se abriram. **Tatsuya Shiba** liderava o continge
 
 Ele apontou para o holograma da ilha.
 
-— "A InGen acha que está recebendo 90 adolescentes ricos para um intercâmbio científico. Nosso objetivo é triplo: Primeiro, mapear toda a infraestrutura de contenção. Segundo, identificar os pontos de ruptura piónica. Terceiro, garantir que, quando o caos de Ian Malcolm se concretizar, a Baluarte seja a única força com controle total sobre a ilha."
+— "A InGen acha que está recebendo 90 adolescentes ricos para um intercâmbio científico. Nosso objetivo é triplo: Primeiro, mapear toda a infraestrutura de contenção. Segundo, identificar os pontos de ruptura piônica. Terceiro, garantir que, quando o caos de Ian Malcolm se concretizar, a Baluarte seja a única força com controle total sobre a ilha."
 
 ### **O Peso da Responsabilidade**
 
@@ -22445,7 +22445,7 @@ Anos Voldigoad deu um passo à frente, seus olhos carmesim brilhando levemente s
 
 O Slayer aproximou-se do grupo. Ele parou diante de um dos pupilos mais jovens, que segurava firmemente a alça de sua mochila. O gigante de metal não disse nada, mas sua presença emanava uma única ordem: *Não falhem.*
 
-— "As **Malas de Schrödinger** estão seladas," — continuou Tatsuya. — "Sob os livros e roupas, cada um de vocês carrega o arsenal de cerâmica balística da Baluarte. Lembrem-se: na ilha, vocês são estudantes curiosos. Reclamem do calor, tirem fotos dos dinossauros, ajam como turistas. Mas, sob a pele, mantenham os sensores piónicos e o treinamento Ghost ativos 24 horas por dia."
+— "As **Malas de Schrödinger** estão seladas," — continuou Tatsuya. — "Sob os livros e roupas, cada um de vocês carrega o arsenal de cerâmica balística da Baluarte. Lembrem-se: na ilha, vocês são estudantes curiosos. Reclamem do calor, tirem fotos dos dinossauros, ajam como turistas. Mas, sob a pele, mantenham os sensores piônicos e o treinamento Ghost ativos 24 horas por dia."
 
 ### **O Partir das Sombras**
 
@@ -22461,13 +22461,13 @@ O intercâmbio havia começado.
 
 O jato privado da Academia Sentinela cortava as nuvens sobre o Pacífico com uma suavidade que camuflava a natureza da carga que transportava. No interior da cabine de luxo, o silêncio era absoluto. Não havia a excitação típica de adolescentes numa viagem de férias. Havia apenas o som metálico de verificações biométricas e o murmúrio baixo de frequências de rádio.
 
-**Tatsuya Shiba** mantinha os olhos fixos num monitor holográfico de pulso. Ele estava a monitorizar os sinais vitais dos 90 alunos. Todos estavam em estado de "Alerta Calmo".
+**Tatsuya Shiba** mantinha os olhos fixos num monitor holográfico de pulso. Ele estava monitorando os sinais vitais dos 90 alunos. Todos estavam em estado de "Alerta Calmo".
 
 — "Aproximação em dez minutos," — a voz de **Asagi Aiba** ressoou nos auriculares de condução óssea de todos os presentes. Ela não estava no avião, mas a sua presença digital era onipresente, operando a partir do centro de comando na Virgínia. — "Iniciei a injeção de pacotes de dados falsos no tráfego aéreo da InGen. Para os radares deles, somos apenas o voo executivo 'Sentinela-01'. Já infiltrei o manifesto de passageiros. Vocês são oficialmente estudantes de biogenética, herdeiros de fortunas e entusiastas de dinossauros."
 
 ### **A Chegada a Nublar**
 
-Quando as rodas do jato tocaram a pista privada da InGen na Ilha Nublar, o ar mudou. Através das janelas de policarbonato, os alunos viram a selva densa abraçando as instalações de betão e vidro. Era um paraíso artificial construído sobre uma falha geológica e ética.
+Quando as rodas do jato tocaram a pista privada da InGen na Ilha Nublar, o ar mudou. Através das janelas de policarbonato, os alunos viram a selva densa abraçando as instalações de concreto e vidro. Era um paraíso artificial construído sobre uma falha geológica e ética.
 
 A porta do jato abriu-se, revelando o calor húmido e o cheiro a vegetação pré-histórica. No fundo da escada, uma comitiva da InGen aguardava, liderada pelo próprio **Dr. Henry Wu**. Ele exibia um sorriso polido, o sorriso de um homem que se acredita o arquiteto da criação.
 
@@ -22479,7 +22479,7 @@ Wu piscou, momentaneamente desconcertado pela profundidade técnica da observaç
 
 ### **A Prova de Fogo: A Alfândega InGen**
 
-Os 90 alunos foram conduzidos para o terminal de segurança. A InGen orgulhava-se dos seus sistemas: scanners de raios-X de espectro total, detetores de massa metálica e sensores químicos capazes de detetar uma grama de C4 a quilómetros de distância.
+Os 90 alunos foram conduzidos para o terminal de segurança. A InGen orgulhava-se dos seus sistemas: scanners de raios-X de espectro total, detetores de massa metálica e sensores químicos capazes de detetar uma grama de C4 a quilômetros de distância.
 
 Tatsuya caminhou calmamente em direção ao scanner principal, transportando a sua **Mala de Schrödinger**. Dois pupilos seguiam-no, imitando a sua postura descontraída.
 
@@ -22487,13 +22487,13 @@ Tatsuya caminhou calmamente em direção ao scanner principal, transportando a s
 
 O que a segurança da InGen viu nos seus monitores foi o seguinte: t-shirts dobradas, computadores portáteis, livros de cálculo, kits de higiene e alguns dispositivos de medição biológica escolares.
 
-O que os sensores **Beekeeper** da Baluarte estavam a fazer, no entanto, era uma obra-prima de guerra eletrónica. As malas não estavam apenas a "esconder" o equipamento; elas estavam a emitir uma contrafrequência que "pintava" uma imagem falsa dentro dos processadores da InGen. No interior de cada mala, sob uma camada de cerâmica indetetável, repousavam os fuzis modulares, trajes de compressão **Ghost** e granadas de pulso eletromagnético.
+O que os sensores **Beekeeper** da Baluarte estavam fazendo, no entanto, era uma obra-prima de guerra eletrônica. As malas não estavam apenas "escondendo" o equipamento; elas estavam emitindo uma contrafrequência que "pintava" uma imagem falsa dentro dos processadores da InGen. No interior de cada mala, sob uma camada de cerâmica indetetável, repousavam os fuzis modulares, trajes de compressão **Ghost** e granadas de pulso eletromagnético.
 
 Tatsuya passou pelo detetor de metais. O silêncio do aparelho foi a confirmação do sucesso. *Treinamento Ghost nível 1 concluído,* pensou ele. *Eles estão cegos na própria casa.*
 
 ### **O Check-in no Hilton e a Primeira Sombra**
 
-Após a receção, os alunos foram transportados para o luxuoso hotel Hilton no centro do parque. A opulência era vasta: aquários gigantes, hologramas de braquiossauros e buffets exóticos. Para os turistas comuns, era o céu. Para os 90 operadores da Baluarte, era o "Terreno de Operações Alfa".
+Após a recepção, os alunos foram transportados para o luxuoso hotel Hilton no centro do parque. A opulência era vasta: aquários gigantes, hologramas de braquiossauros e buffets exóticos. Para os turistas comuns, era o céu. Para os 90 operadores da Baluarte, era o "Terreno de Operações Alfa".
 
 Ao entrarem nos seus quartos, a transformação começou. Sem trocar uma única palavra em voz alta, as 30 células de três pessoas iniciaram os protocolos **Beekeeper**.
 
@@ -22501,9 +22501,9 @@ No quarto de Tatsuya, ele abriu a sua mala com uma sequência biométrica rápid
 
 Dois dos seus pupilos, movendo-se com a fluidez de **SEALs**, escalaram as paredes do quarto com ganchos magnéticos silenciosos, inserindo micro-câmeras nas condutas de ar. Em menos de quinze minutos, os 90 alunos tinham transformado três andares do hotel num centro de espionagem capaz de ouvir até os batimentos cardíacos dos dinossauros nas jaulas distantes.
 
-Lá fora, a noite caía sobre a Ilha Nublar. Os turistas riam no Mainstreet, ignorando que o predador mais perigoso da ilha não estava atrás de cercas elétricas. Estava sentado no quarto 402, a monitorizar o código-fonte da segurança do parque.
+Lá fora, a noite caía sobre a Ilha Nublar. Os turistas riam no Mainstreet, ignorando que o predador mais perigoso da ilha não estava atrás de cercas elétricas. Estava sentado no quarto 402, a monitorar o código-fonte da segurança do parque.
 
-O **Doom Slayer**, a milhares de quilómetros dali, recebeu um sinal verde no seu painel. A Baluarte tinha aterrado. E a InGen tinha acabado de entregar as chaves do seu reino aos seus futuros executores.
+O **Doom Slayer**, a milhares de quilômetros dali, recebeu um sinal verde no seu painel. A Baluarte tinha aterrado. E a InGen tinha acabado de entregar as chaves do seu reino aos seus futuros executores.
 
 # **Capítulo 3: O Fantasma no Fluxo e o Setor Omitido**
 
@@ -22517,7 +22517,7 @@ No "QG" improvisado no Hilton, **Asagi Aiba** operava cercada por telas holográ
 
 A célula liderada por **Tatsuya Shiba**, acompanhado por seus dois pupilos, moveu-se através da vegetação densa ao norte do parque. Eles não usavam as estradas; moviam-se por rotas que o treinamento **Delta Force** identificou como "ângulos mortos" das torres de vigia.
 
-— "Mantenham a formação em V," — ordenou Tatsuya. — "Ativem os visores de espectro piónico. Se a InGen está escondendo algo, não é apenas biológico."
+— "Mantenham a formação em V," — ordenou Tatsuya. — "Ativem os visores de espectro piônico. Se a InGen está escondendo algo, não é apenas biológico."
 
 À medida que se aproximavam das coordenadas enviadas por Asagi, a floresta mudava. O som dos animais comuns desaparecia. O que encontraram não era uma atração: era uma fortaleza de concreto cinza, camuflada pela vegetação, sem logotipos, sem avisos. Apenas um código de acesso que não aparecia nos guias do parque.
 
@@ -22529,7 +22529,7 @@ Usando táticas de escalada **Ghost**, o trio atingiu o topo da muralha de 12 me
 
 A criatura parou. Ela não olhou para cima, mas suas narinas dilataram.
 
-— "Ela está tentando nos rastrear," — observou Tatsuya, mantendo a calma absoluta. — "Nossos trajes estão no modo de supressão total, mas ela está sentindo o deslocamento de ar. Isso não é um dinossauro. É uma quimera piónica."
+— "Ela está tentando nos rastrear," — observou Tatsuya, mantendo a calma absoluta. — "Nossos trajes estão no modo de supressão total, mas ela está sentindo o deslocamento de ar. Isso não é um dinossauro. É uma quimera piônica."
 
 Nesse momento, o rádio de Tatsuya estalou com a voz de **VEGA**, vinda diretamente da base da Baluarte nos EUA: — *"Confirmado, Equipe Juliett. O que vocês estão vendo é o Ativo Híbrido: Indominus Rex. Meus algoritmos detectaram que a InGen usou DNA de várias espécies para estabilizar o 'Efeito Humpty-Dumpty'. O resultado é uma criatura que possui consciência de predador, mas carece de instinto natural. Ela é uma falha na realidade."*
 
@@ -22563,25 +22563,25 @@ Eles encontraram uma estrada de asfalto escondida sob uma densa camada de camufl
 
 ### **O Recinto Oculto**
 
-Após dois quilómetros de progressão silenciosa, eles chegaram. Uma muralha de betão armado de 12 metros de altura erguia-se entre as árvores, coberta por trepadeiras para se misturar à paisagem. Não havia janelas, apenas câmaras de alta definição que a equipe de Asagi já tinha colocado em *loop*.
+Após dois quilômetros de progressão silenciosa, eles chegaram. Uma muralha de concreto armado de 12 metros de altura erguia-se entre as árvores, coberta por trepadeiras para se misturar à paisagem. Não havia janelas, apenas câmaras de alta definição que a equipe de Asagi já tinha colocado em *loop*.
 
 Usando as luvas de aderência do traje **SEAL**, o trio escalou a parede em segundos. Do topo, eles olharam para baixo.
 
 O que viram não era um dinossauro comum. Era uma criatura pálida, quase espectral, com garras que pareciam foices e olhos que brilhavam com uma inteligência malévola e fria. Ela estava parada, no meio da chuva, olhando diretamente para a parede onde eles estavam — embora eles estivessem camuflados e contra o vento.
 
-— "Mestre Tatsuya," — sussurrou um dos pupilos, checando o sensor piónico. — "O nível de radiação de fundo está a subir. Esta coisa... o DNA dela é uma colagem de monstros. Ela está a tentar processar a nossa presença não pelo cheiro, mas pela perturbação no campo piónico."
+— "Mestre Tatsuya," — sussurrou um dos pupilos, checando o sensor piônico. — "O nível de radiação de fundo está subindo. Esta coisa... o DNA dela é uma colagem de monstros. Ela está tentando processar a nossa presença não pelo cheiro, mas pela perturbação no campo piônico."
 
 ### **O Pânico dos Guardas**
 
 Abaixo deles, numa passarela de metal, dois guardas da ACU (Unidade de Contenção de Ativos) conversavam, fumando nervosamente sob um pequeno teto. Os microfones **Beekeeper** de Tatsuya captaram cada palavra:
 
-— *"O Dr. Wu está louco. Ele disse para aumentar a voltagem da cerca outra vez. A coisa está a tentar aprender onde os sensores falham. Se o Hammond ou a diretoria descobrirem que este setor nem sequer foi registado no seguro do parque, estamos todos presos."*
+— *"O Dr. Wu está louco. Ele disse para aumentar a voltagem da cerca outra vez. A coisa está tentando aprender onde os sensores falham. Se o Hammond ou a diretoria descobrirem que este setor nem sequer foi registado no seguro do parque, estamos todos presos."*
 
-Tatsuya sinalizou para a sua equipa gravar os dados.
+Tatsuya sinalizou para a sua equipe gravar os dados.
 
 — "Eles criaram algo que não conseguem controlar e decidiram simplesmente apagá-lo dos livros," — concluiu Tatsuya. — "Asagi, comunica ao Slayer: encontrámos o ponto zero. A Indominus Rex é a âncora do efeito Humpty-Dumpty. A InGen não tem um parque; eles têm uma bomba biológica prestes a detonar."
 
-Antes do sol nascer, os três já estavam de volta aos seus quartos. Às oito da manhã, estavam no pequeno-almoço com os outros alunos, fingindo reclamar que o barulho da tempestade não os deixou dormir. O teatro continuava, mas agora a Baluarte sabia exatamente onde atacar.
+Antes do sol nascer, os três já estavam de volta aos seus quartos. Às oito da manhã, estavam no café da manhã com os outros alunos, fingindo reclamar que o barulho da tempestade não os deixou dormir. O teatro continuava, mas agora a Baluarte sabia exatamente onde atacar.
 
 # **Capítulo 4: O Tabuleiro Humano e os Visitantes VIP**
 
@@ -22615,7 +22615,7 @@ Dentro da Sala de Controle, **Asagi Aiba** conseguiu acesso como parte de um "to
 
 — "Bonita camiseta. O clássico nunca morre," — disse Asagi, sorrindo. Enquanto Lowery começava a falar animadamente sobre o desastre de 93, Asagi conectou um transmissor invisível na porta USB sob a mesa.
 
-Imediatamente, a IA da Baluarte, **VEGA**, começou a sugar os ecrãs de **Vivian** e a monitorar as conversas de **Simon Masrani** no helicóptero.
+Imediatamente, a IA da Baluarte, **VEGA**, começou a sugar as telas de **Vivian** e a monitorar as conversas de **Simon Masrani** no helicóptero.
 
 ### **O Diagnóstico da Baluarte**
 
@@ -22632,7 +22632,7 @@ O capítulo termina com o **Slayer**, de volta na base da Baluarte, recebendo o 
 
 # **Capítulo 5: Protocolo de Contingência e a Sombra dos Titãs**
 
-A reunião de cúpula no 12º andar do Hilton não era mais apenas entre alunos. Através de um canal de comunicação de banda larga piónica, a imagem do **Doom Slayer** surgiu no centro da sala, cercado pela estática carmesim de sua armadura.
+A reunião de cúpula no 12º andar do Hilton não era mais apenas entre alunos. Através de um canal de comunicação de banda larga piônica, a imagem do **Doom Slayer** surgiu no centro da sala, cercado pela estática carmesim de sua armadura.
 
 **Tatsuya Shiba** tomou a palavra, sua expressão era de uma seriedade gélida. — "Slayer, a situação em Nublar é volátil. A InGen perdeu o controle moral e técnico. A Indominus é uma anomalia que o sistema não consegue computar. Não podemos mais operar apenas como fantasmas. Precisamos de botas no chão e de uma linha de frente pronta para o impacto."
 
@@ -22779,7 +22779,7 @@ Os alunos o arrastaram para um setor isolado da floresta, onde uma unidade de in
 
 Wu, tremendo, tentou justificar sua "arte", mas foi interrompido por um sinal sonoro. O dispositivo Beekeeper de Asagi estava pronto.
 
-— "Escute bem, Doutor," — disse Lina, aproximando um dispositivo piónico da têmpora de Wu. — "Nós vamos levar suas pesquisas. Vamos levar seus segredos. E mesmo que você saia vivo desta ilha, você nunca se lembrará de nós. Para você, este dia será apenas uma falha de sistema, um apagão na sua mente. A Baluarte não existe na sua realidade."
+— "Escute bem, Doutor," — disse Lina, aproximando um dispositivo piônico da têmpora de Wu. — "Nós vamos levar suas pesquisas. Vamos levar seus segredos. E mesmo que você saia vivo desta ilha, você nunca se lembrará de nós. Para você, este dia será apenas uma falha de sistema, um apagão na sua mente. A Baluarte não existe na sua realidade."
 
 O dispositivo emitiu um pulso de luz azul. Os olhos de Wu ficaram brancos por um segundo antes de ele desmaiar. Toda a sua memória das últimas 48 horas e da existência dos alunos da Baluarte foi reescrita por uma sugestão hipnótica profunda.
 
@@ -22817,7 +22817,7 @@ Nesse exato momento, a selva ao redor de Owen e Claire "ganhou vida". Os 60 alun
 
 Owen Grady, o ex-fuzileiro, reconheceu a formação instantaneamente. — "Não são estudantes, Claire. Olhe para a disciplina de gatilho... a forma como cobrem os ângulos mortos. Esses caras são militares de elite. Mais do que isso... são operadores de forças especiais que eu nunca vi em lugar nenhum."
 
-BT-7274 parou ao lado de Owen, sua enorme lente óptica azul focando no treinador de raptores. — *"Protocolo 3: Proteger o Piloto e aliados civis. Senhor Grady, por favor, recue para trás do meu chassi. A varredura indica que a criatura híbrida está prestes a entrar em estado de frenesi piónico."*
+BT-7274 parou ao lado de Owen, sua enorme lente óptica azul focando no treinador de raptores. — *"Protocolo 3: Proteger o Piloto e aliados civis. Senhor Grady, por favor, recue para trás do meu chassi. A varredura indica que a criatura híbrida está prestes a entrar em estado de frenesi piônico."*
 
 ### **O Confronto Final do Padoque**
 
@@ -22857,13 +22857,13 @@ O Slayer apontou para o norte, onde o Monte Sibo rugia silenciosamente no horizo
 
 — "VEGA, inicie a fase dois," — ordenou o Slayer.
 
-— *"Entendido, Slayer. Equipas Delta e Charlie já estão em posição na base do vulcão,"* — a IA respondeu pelos alto-falantes de todos os presentes. — *"Senhor Masrani, seus engenheiros ignoraram as leituras tectônicas. O vulcão está instável devido às perfurações geotérmicas da InGen."*
+— *"Entendido, Slayer. Equipes Delta e Charlie já estão em posição na base do vulcão,"* — a IA respondeu pelos alto-falantes de todos os presentes. — *"Senhor Masrani, seus engenheiros ignoraram as leituras tectônicas. O vulcão está instável devido às perfurações geotérmicas da InGen."*
 
 O Slayer olhou fixamente para Masrani. — "Vão para a parte do vulcão onde ninguém pode construir. Minhas equipes já estão lá. Comecem a aliviar a pressão da lava sob as ordens dos meus sargentos. Se o Monte Sibo explodir, não haverá parque para você chorar."
 
 ### **O Início da Ocupação**
 
-Enquanto Masrani e Claire eram escoltados por **Bumblebee** (em sua forma de robô) em direção ao centro de comando vulcânico, os alunos da Baluarte começaram a fortificar a ilha. **Jack Cooper** e **BT-7274** iniciaram a construção de barreiras de energia piónica ao redor das áreas turísticas, garantindo que nenhum outro dinossauro pudesse causar pânico.
+Enquanto Masrani e Claire eram escoltados por **Bumblebee** (em sua forma de robô) em direção ao centro de comando vulcânico, os alunos da Baluarte começaram a fortificar a ilha. **Jack Cooper** e **BT-7274** iniciaram a construção de barreiras de energia piônica ao redor das áreas turísticas, garantindo que nenhum outro dinossauro pudesse causar pânico.
 
 Naquele momento, o Jurassic World deixou de ser um resort de férias. Sob o olhar do Slayer e o aço dos Autobots, a Ilha Nublar tornou-se a fortaleza mais avançada do planeta. A heresia de Henry Wu tinha sido cortada pela raiz, mas a verdadeira purificação da ilha estava apenas começando.
 
@@ -22887,7 +22887,7 @@ Sob a supervisão de **Master Chief** e dos engenheiros da **UNSC**, os alunos p
 
 — "Este material é uma liga de titânio-A com infusão de energia Argent," — explicou o Chief para uma classe de pupilos enquanto observavam o novo recinto do T-Rex. — "A integridade estrutural aqui é absoluta. A menos que algo com o poder de saída de energia de um **Godzilla** decida descarregar um sopro atômico direto nesta parede, nada que respire nesta ilha sairá sem permissão."
 
-Os novos portões eram controlados por IAs de nível **VEGA**, e as cercas emitiam campos de força piónicos que desestimulavam qualquer comportamento agressivo dos animais, mantendo-os em um estado de calma induzida.
+Os novos portões eram controlados por IAs de nível **VEGA**, e as cercas emitiam campos de força piônicos que desestimulavam qualquer comportamento agressivo dos animais, mantendo-os em um estado de calma induzida.
 
 ### **O Interrogatório Trans-Setorial**
 
@@ -22913,7 +22913,7 @@ No centro de operações da **Base Echo**, as telas holográficas de **Asagi Aib
 
 — "Slayer, a curiosidade política está atingindo o ápice," — informou Asagi, ajustando seus óculos de interface. — "Senadores e investidores globais estão pressionando a Masrani Global. Eles querem saber qual é o 'próximo grande ativo'. Eles não viram os relatórios da Indominus; eles só veem o lucro de novos monstros."
 
-O **Doom Slayer**, que observava o monitoramento piónico do Monte Sibo, virou-se lentamente. A mensagem era clara: o mundo exterior ainda estava faminto pela mesma arrogância que quase destruiu a ilha.
+O **Doom Slayer**, que observava o monitoramento piônico do Monte Sibo, virou-se lentamente. A mensagem era clara: o mundo exterior ainda estava faminto pela mesma arrogância que quase destruiu a ilha.
 
 ### **O ultimato a Henry Wu**
 
@@ -23011,7 +23011,7 @@ O Slayer observava, através da janela do Centro de Inovação, os turistas rind
 
 ### **O Caminho do Medo**
 
-Enquanto isso, a comitiva de políticos, liderada por um Senador Henderson ainda trêmulo e com as calças sujas de poeira, era escoltada pelos corredores de vidro. Eles passavam por alunos da Academia Sentinela que nem sequer se dignavam a olhar para eles; os jovens estavam ocupados demais operando tablets com diagramas piónicos e sequenciamento genético avançado.
+Enquanto isso, a comitiva de políticos, liderada por um Senador Henderson ainda trêmulo e com as calças sujas de poeira, era escoltada pelos corredores de vidro. Eles passavam por alunos da Academia Sentinela que nem sequer se dignavam a olhar para eles; os jovens estavam ocupados demais operando tablets com diagramas piônicos e sequenciamento genético avançado.
 
 Ao chegarem à porta blindada do Laboratório Principal, o grupo parou. Dois soldados da **UNSC**, vestindo armaduras de combate completas, cruzaram seus fuzis de assalto na frente da entrada.
 
@@ -23051,7 +23051,7 @@ VEGA mudou a projeção. O holograma começou a rodar uma simulação tática em
 
 As imagens eram brutais: a Giroesfera esmagada com Zach e Gray dentro, o Centro de Inovação transformado em um necrotério. Os políticos assistiam, pálidos, vendo suas carreiras e vidas serem devoradas na simulação.
 
-— *"E isso é apenas o começo,"* — continuou VEGA. — *"O DNA quimérico desta criatura agia como um condutor piónico. Em 48 horas, a instabilidade genética abriria uma fenda na realidade local. O Jurassic World não seria um parque de dinossauros. Seria um portal de invasão."*
+— *"E isso é apenas o começo,"* — continuou VEGA. — *"O DNA quimérico desta criatura agia como um condutor piônico. Em 48 horas, a instabilidade genética abriria uma fenda na realidade local. O Jurassic World não seria um parque de dinossauros. Seria um portal de invasão."*
 
 ### **O Olhar da Sentinela**
 
@@ -23145,7 +23145,7 @@ No centro da sala, de costas para a porta, estava o **Doom Slayer**. Ele estava 
 
 — "Wu\!" — Grant chamou, mas sua voz perdeu a força ao ver o Slayer se virar lentamente.
 
-O Slayer não disse nada de imediato. Ele apenas fixou o visor do capacete no Dr. Grant. A pressão piónica na sala aumentou, uma sensação de que um deus da guerra estava julgando a alma de cada um ali.
+O Slayer não disse nada de imediato. Ele apenas fixou o visor do capacete no Dr. Grant. A pressão piônica na sala aumentou, uma sensação de que um deus da guerra estava julgando a alma de cada um ali.
 
 — "Então... você é o 'Slayer'?" — perguntou Ellie Sattler, sendo a primeira a recuperar a fala, embora sua mão tremesse levemente. — "E este..." — ela olhou para o Master Chief — "parece ter saído de uma guerra interestelar."
 
@@ -23215,7 +23215,7 @@ O Coringa parou e olhou para o Batman. — "O que você acha, Morceguinho? Ele �
 
 Enquanto o interrogatório prosseguia nas profundezas, o segredo da **Baluarte** era revelado nos sistemas de VEGA. O **Doom Slayer** tinha feito uma única exigência inegociável: **nada de abominações**.
 
-O DNA dos dinossauros que Wu estava criando agora não era "puro" no sentido clássico da InGen. A própria Baluarte tinha injetado marcadores genéticos de controle — um código de segurança piónico. Se qualquer criatura morresse, o DNA repassado aos predadores que a comessem agiria como um inibidor, impedindo mutações caóticas como a da Indominus. A Baluarte não estava apenas criando animais; estava criando um ecossistema com um "freio de mão" biológico.
+O DNA dos dinossauros que Wu estava criando agora não era "puro" no sentido clássico da InGen. A própria Baluarte tinha injetado marcadores genéticos de controle — um código de segurança piônico. Se qualquer criatura morresse, o DNA repassado aos predadores que a comessem agiria como um inibidor, impedindo mutações caóticas como a da Indominus. A Baluarte não estava apenas criando animais; estava criando um ecossistema com um "freio de mão" biológico.
 
 ### **O Segredo nos Campos de Herbívoros**
 
@@ -23383,11 +23383,11 @@ A selva da Ilha Sorna era um organismo vivo que tentava, a cada segundo, retomar
 
 O estado da instalação era deplorável: concreto rachado, painéis solares despedaçados e uma antena de comunicações tombada. **Mike-13 (Tank)** e **Mike-14 (Wall)** lideraram a frente com escudos de energia portáteis.
 
-— "Equipe, estabeleçam o perímetro\!" — ordenou o Capitão Kaidonovsky. — "Nada de concreto hoje. Vamos usar placas de **Titânio-A** e reforço piónico. Quero este lugar pronto para aguentar um impacto de Categoria 1 em 15 minutos."
+— "Equipe, estabeleçam o perímetro\!" — ordenou o Capitão Kaidonovsky. — "Nada de concreto hoje. Vamos usar placas de **Titânio-A** e reforço piônico. Quero este lugar pronto para aguentar um impacto de Categoria 1 em 15 minutos."
 
 Os pupilos do esquadrão Mike-Bravo agiram com precisão mecânica. Usando ferramentas de soldagem por plasma, eles fixaram placas metálicas diretamente sobre o concreto velho. Em vez de janelas de vidro, instalaram **Visores de Grafeno Blindado**.
 
-No topo da estrutura, **Mike-22 (Bunker)** instalou uma **Torre de Metralhadora Inteligente MK-II**. A arma não disparava balas comuns; eram projéteis de tungsténio capazes de perfurar a couraça de um *Anquilossauro* se necessário. O sensor da torre girava silenciosamente, varrendo a mata com lasers infravermelhos.
+No topo da estrutura, **Mike-22 (Bunker)** instalou uma **Torre de Metralhadora Inteligente MK-II**. A arma não disparava balas comuns; eram projéteis de tungstênio capazes de perfurar a couraça de um *Anquilossauro* se necessário. O sensor da torre girava silenciosamente, varrendo a mata com lasers infravermelhos.
 
 ### **A Armadilha da BioSyn**
 
@@ -23405,7 +23405,7 @@ Com um movimento cirúrgico, Forge neutralizou a armadilha. Assim que o EMP foi 
 
 ### **O Olho que Tudo Vê**
 
-O terminal mostrava o que o Slayer já suspeitava: a subestação estava a enviar imagens de câmaras térmicas escondidas em pântanos próximos. As câmaras mostravam um grupo de **Maiassauros** a ser monitorizado, mas o que chamou a atenção foi um ponto de calor excessivo que se movia rapidamente entre as árvores, fora do campo de visão normal.
+O terminal mostrava o que o Slayer já suspeitava: a subestação estava enviando imagens de câmeras térmicas escondidas em pântanos próximos. As câmeras mostravam um grupo de **Maiassauros** a ser monitorado, mas o que chamou a atenção foi um ponto de calor excessivo que se movia rapidamente entre as árvores, fora do campo de visão normal.
 
 — "Capitão, detectamos movimento clandestino," — informou Mike-13. — "Não é um dinossauro. O padrão de calor é irregular, como um motor camuflado ou um traje de baixa tecnologia."
 
@@ -23421,11 +23421,11 @@ A humidade da Ilha Sorna era como uma cortina pesada, mas os cinco especialistas
 
 A missão era clara: criar uma "teia" de vigilância que permitisse ao Slayer ver cada batimento cardíaco na ilha.
 
-**Ghost (Delta-37)** parou diante de uma árvore gigantesca, cujas raízes pareciam garras enterradas na terra. Com um gesto manual, ele sinalizou para a equipa dispersar. **Cipher** abriu a sua mochila táctica e retirou um **Sensor Acústico de Baixa Frequência**.
+**Ghost (Delta-37)** parou diante de uma árvore gigantesca, cujas raízes pareciam garras enterradas na terra. Com um gesto manual, ele sinalizou para a equipe dispersar. **Cipher** abriu a sua mochila táctica e retirou um **Sensor Acústico de Baixa Frequência**.
 
 — "Instalando o primeiro nó," — sussurrou Cipher. O dispositivo, do tamanho de uma granada, foi cravado no tronco. Ao ser ativado, libertou milhares de micro-filamentos que se espalharam pela casca da árvore e pelo solo, conectando-se às raízes.
 
-A quilómetros dali, no centro de comando, **VEGA** confirmou a ligação: — *"Conexão estabelecida. Agora consigo ouvir o movimento sísmico de qualquer criatura num raio de 500 metros. Continuem."*
+A quilômetros dali, no centro de comando, **VEGA** confirmou a ligação: — *"Conexão estabelecida. Agora consigo ouvir o movimento sísmico de qualquer criatura num raio de 500 metros. Continuem."*
 
 ### **O Cerco dos Raptores**
 
@@ -23437,9 +23437,9 @@ Eram os **Velociraptores da Sorna**. Diferente dos de Nublar, estes tinham penas
 
 Um dos raptores, o macho alfa do grupo, parou a poucos metros de **Ghost**. Ele inclinou a cabeça, farejando o ar, emitindo um estalido gutural que parecia uma comunicação codificada.
 
-— "Eles estão a tentar triangular a nossa posição pelo som," — murmurou Null pelo canal interno. — "Devo neutralizar?"
+— "Eles estão tentando triangular a nossa posição pelo som," — murmurou Null pelo canal interno. — "Devo neutralizar?"
 
-— "Negativo," — a voz do **Slayer** interveio no rádio. — "Eles são parte do ecossistema que vamos proteger. Ativem o **Repulsor de Frequência Ultra-Sónica**."
+— "Negativo," — a voz do **Slayer** interveio no rádio. — "Eles são parte do ecossistema que vamos proteger. Ativem o **Repulsor de Frequência Ultra-Sônica**."
 
 ### **O Recuo Silencioso**
 
@@ -23453,7 +23453,7 @@ O alfa saltou para trás, as suas garras arranhando o solo. Ele soltou um ganido
 
 Ao instalarem o último sensor do sector, **Vector** tropeçou em algo metálico enterrado sob camadas de húmus e musgo. Ao limpar a área, revelou uma placa de metal com o logótipo da **BioSyn**, mas com um detalhe perturbador: a placa estava marcada com marcas de garras imensas, que pareciam ter derretido o metal.
 
-— "Slayer, encontramos algo," — disse Vector, transmitindo a imagem. — "Não são marcas de garras comuns. Parecem térmicas. Como se o animal que atacou isto tivesse o sangue a ferver."
+— "Slayer, encontramos algo," — disse Vector, transmitindo a imagem. — "Não são marcas de garras comuns. Parecem térmicas. Como se o animal que atacou isto tivesse o sangue fervendo."
 
 O capítulo termina com o **Slayer** a olhar para a imagem no laboratório principal, enquanto **VEGA** começa a cruzar os dados da rede de sensores recém-instalada, detectando um padrão de movimento no subsolo que não correspondia a nenhuma espécie catalogada.
 
@@ -23465,17 +23465,17 @@ O objetivo era simples: descobrir por que a Sorna parecia tão "agressiva" e ins
 
 ### **A Colheita de Dados Mortos**
 
-**Delta-41 (Vector)** e **Delta-42 (Static)** recolheram amostras de solo, água dos rios e fezes de dinossauros em vários pontos. Ao colocarem as amostras nos scanners piónicos da Baluarte, os resultados foram alarmantes.
+**Delta-41 (Vector)** e **Delta-42 (Static)** recolheram amostras de solo, água dos rios e fezes de dinossauros em vários pontos. Ao colocarem as amostras nos scanners piônicos da Baluarte, os resultados foram alarmantes.
 
-— "Slayer, as leituras estão fora das tabelas," — informou **Static**, ajustando a frequência do microscópio eletrônico. — "A BioSyn não estava apenas a clonar. Eles estavam a usar um processo de 'aceleração mutagénica' para que os animais crescessem em semanas, não anos. O resultado é um cancro genético generalizado."
+— "Slayer, as leituras estão fora das tabelas," — informou **Static**, ajustando a frequência do microscópio eletrônico. — "A BioSyn não estava apenas clonando. Eles estavam usando um processo de 'aceleração mutagênica' para que os animais crescessem em semanas, não anos. O resultado é um cancro genético generalizado."
 
-As projeções holográficas mostravam que 70% das espécies da Sorna sofriam de falência múltipla de órgãos oculta. Os animais eram maiores e mais agressivos porque estavam em dor constante. O ecossistema não estava a prosperar; estava a devorar-se a si mesmo num ciclo de agonia.
+As projeções holográficas mostravam que 70% das espécies da Sorna sofriam de falência múltipla de órgãos oculta. Os animais eram maiores e mais agressivos porque estavam em dor constante. O ecossistema não estava prosperando; estava se devorando a si mesmo num ciclo de agonia.
 
 ### **O Rio Envenenado**
 
 **Delta-43 (Pulse)** seguiu a trilha de um grupo de *Edmontossauros* até um bebedouro natural. Ele notou que vários animais estavam apáticos. Ao analisar a água, descobriu resíduos de compostos químicos sintéticos.
 
-— "Encontramos o culpado," — disse Pulse. — "Há um vazamento vindo de um dos postos de pesquisa subterrâneos da BioSyn. Eles estavam a testar inibidores de crescimento na água para ver se conseguiam controlar o tamanho dos animais. Eles envenenaram o lençol freático da ilha inteira."
+— "Encontramos o culpado," — disse Pulse. — "Há um vazamento vindo de um dos postos de pesquisa subterrâneos da BioSyn. Eles estavam testando inibidores de crescimento na água para ver se conseguiam controlar o tamanho dos animais. Eles envenenaram o lençol freático da ilha inteira."
 
 ### **A Intervenção da Baluarte**
 
@@ -23483,15 +23483,15 @@ O **Doom Slayer**, ouvindo o relatório do centro de comando, tomou uma decisão
 
 — "VEGA, inicie o protocolo de purificação," — ordenou o Slayer. — "Usem os drones químicos da UNSC. Quero agentes estabilizadores injetados nos principais afluentes da ilha. Se a BioSyn deixou veneno, a Baluarte trará a cura."
 
-— *"Entendido, Slayer. Iniciando dispersão de nanobots biológicos para neutralizar os mutagénicos sintéticos. A estabilização do ecossistema levará 72 horas."*
+— *"Entendido, Slayer. Iniciando dispersão de nanobots biológicos para neutralizar os mutagênicos sintéticos. A estabilização do ecossistema levará 72 horas."*
 
 ### **O Grito da Terra**
 
 Enquanto os analistas trabalhavam, um tremor de terra sacudiu o laboratório de campo. Não era um sismo natural. Através dos sensores térmicos, **Delta-45 (Echo)** viu uma massa de calor imensa mover-se a 200 metros abaixo deles.
 
-— "Aquele 'sangue a ferver' que a equipa de infiltração mencionou... não é apenas um animal," — disse Echo, olhando para os dados de densidade do solo. — "Há algo gigante lá em baixo, e está a alimentar-se do calor geotérmico que a BioSyn tentou aproveitar para os seus laboratórios."
+— "Aquele 'sangue fervendo' que a equipe de infiltração mencionou... não é apenas um animal," — disse Echo, olhando para os dados de densidade do solo. — "Há algo gigante lá embaixo, e está se alimentando do calor geotérmico que a BioSyn tentou aproveitar para os seus laboratórios."
 
-O capítulo termina com os analistas da Delta a olhar para o gráfico de DNA de um dos raptores capturados: a sequência estava a mudar em tempo real, tentando adaptar-se à radiação Argent que a Baluarte trouxe consigo. A ilha estava a reagir aos seus novos mestres.
+O capítulo termina com os analistas da Delta olhando para o gráfico de DNA de um dos raptores capturados: a sequência estava mudando em tempo real, tentando adaptar-se à radiação Argent que a Baluarte trouxe consigo. A ilha estava reagindo aos seus novos mestres.
 
 # **Capítulo 27: O Censo do Mundo Perdido**
 
@@ -23501,11 +23501,11 @@ Enquanto os drones de dispersão química da UNSC sobrevoavam os rios, dez opera
 
 Usando scanners de longo alcance e drones invisíveis que operavam em frequências fora do espectro animal, a Delta localizou, no setor norte, um grupo de **Espinossauros Modificados**.
 
-— "Slayer, as leituras são confusas," — relatou **Wraith (Delta-47)** enquanto observava o holograma de um espécime imenso. — "Não é o mesmo Espinossauro Alfa que encontramos na pista. Estes aqui têm placas de queratina reforçadas e um metabolismo acelerado. Eles são mais magros, mais rápidos e extremamente territoriais. A BioSyn estava a tentar criar uma versão 'militarizada' do Alfa."
+— "Slayer, as leituras são confusas," — relatou **Wraith (Delta-47)** enquanto observava o holograma de um espécime imenso. — "Não é o mesmo Espinossauro Alfa que encontramos na pista. Estes aqui têm placas de queratina reforçadas e um metabolismo acelerado. Eles são mais magros, mais rápidos e extremamente territoriais. A BioSyn estava tentando criar uma versão 'militarizada' do Alfa."
 
 ### **O Terror Alado**
 
-No topo das falésias conhecidas como "As Agulhas", **Echo (Delta-45)** identificou uma nova variante de **Pteranodonte**. Com uma envergadura que ultrapassava os 12 metros, estas criaturas possuíam bicos serrilhados e uma audição tão aguçada que conseguiam detetar drones a quilómetros.
+No topo das falésias conhecidas como "As Agulhas", **Echo (Delta-45)** identificou uma nova variante de **Pteranodonte**. Com uma envergadura que ultrapassava os 12 metros, estas criaturas possuíam bicos serrilhados e uma audição tão aguçada que conseguiam detetar drones a quilômetros.
 
 — "Detectamos ninhos de Pterossauros Nível 4," — informou Echo. — "Eles não caçam apenas peixes. Os restos nas encostas indicam que eles atacam outros dinossauros menores. A BioSyn alterou a dieta deles para torná-los predadores de topo aéreos."
 
@@ -23513,7 +23513,7 @@ No topo das falésias conhecidas como "As Agulhas", **Echo (Delta-45)** identifi
 
 Mas o achado mais perturbador foi no **Setor de Contenção 7**. Lá, a Delta encontrou o que chamaram de **"Espécimes de Rejeição"**. Eram criaturas que misturavam o DNA de *Giganotossauros* com características de anfíbios modernos, resultando em animais com pele semi-transparente e a capacidade de camuflagem passiva.
 
-— "Eles estão a morrer," — comentou **Proxy (Delta-48)**, analisando os sinais vitais através do scanner. — "A genética deles é tão instável que o próprio ambiente os está a matar. Eles são as sobras dos testes da BioSyn para o que viria a ser o Indominus Rex."
+— "Eles estão morrendo," — comentou **Proxy (Delta-48)**, analisando os sinais vitais através do scanner. — "A genética deles é tão instável que o próprio ambiente os está matando. Eles são as sobras dos testes da BioSyn para o que viria a ser o Indominus Rex."
 
 ### **O Veredicto do Slayer**
 
@@ -23523,7 +23523,7 @@ O **Doom Slayer** ouviu o relatório em silêncio. Ele olhou para os arquivos qu
 
 — *"Slayer,"* — interveio **VEGA**. — *"Detectei um movimento de massa no setor leste. Os sensores indicam a presença de uma manada de Mamenchissauros, mas há algo a segui-los. Algo que não emite calor. É uma assinatura fria."*
 
-O capítulo termina com a Equipe Delta a redirecionar todos os drones para o setor leste, enquanto o Slayer ajusta o seu visor. O censo estava a revelar que, além dos dinossauros, a Sorna escondia "fantasmas" tecnológicos que nem a InGen sabia que existiam.
+O capítulo termina com a Equipe Delta a redirecionar todos os drones para o setor leste, enquanto o Slayer ajusta o seu visor. O censo estava revelando que, além dos dinossauros, a Sorna escondia "fantasmas" tecnológicos que nem a InGen sabia que existiam.
 
 # **Capítulo 28: O Teste de Ferro e o Rugido do Passado**
 
@@ -23567,7 +23567,7 @@ O capítulo termina com o Slayer olhando para os logs de energia. Os escudos fun
 
 # **Capítulo 29: Muralhas no Horizonte e o Labirinto de Vidro**
 
-A Ilha Sorna estava a ser transformada. Do alto, a vista era de uma geometria perfeita sobreposta ao caos da selva: os feixes de energia azul das muralhas da Baluarte agora conectavam todas as subestações, criando uma rede hexagonal que dividia a ilha em setores seguros.
+A Ilha Sorna estava sendo transformada. Do alto, a vista era de uma geometria perfeita sobreposta ao caos da selva: os feixes de energia azul das muralhas da Baluarte agora conectavam todas as subestações, criando uma rede hexagonal que dividia a ilha em setores seguros.
 
 ### **A Conexão Total**
 
@@ -23585,7 +23585,7 @@ No entanto, enquanto os escudos de superfície brilhavam com 100% de eficiência
 
 ### **O Labirinto Subterrâneo**
 
-O Master Chief aproximou-se da consola, analisando os dados. — "A BioSyn não estava apenas a usar as instalações antigas. Eles construíram um complexo de bunkers de alta pressão por baixo do lençol freático. É por isso que não detectamos o calor deles na superfície; as rochas e a água servem como isolamento térmico."
+O Master Chief aproximou-se da consola, analisando os dados. — "A BioSyn não estava apenas usando as instalações antigas. Eles construíram um complexo de bunkers de alta pressão por baixo do lençol freático. É por isso que não detectamos o calor deles na superfície; as rochas e a água servem como isolamento térmico."
 
 Estes túneis eram o "sistema circulatório" clandestino da ilha. Enquanto a InGen e a Masrani olhavam para as árvores, a BioSyn operava no subsolo, transportando embriões e tecnologia sem nunca serem vistos pelos satélites.
 
@@ -23595,9 +23595,9 @@ O Slayer ajustou as luvas da sua armadura. A ideia de que um inimigo ainda opera
 
 — "Equipes Mike-Alpha e Mike-Delta, preparem as cargas de perfuração," — ordenou o Slayer. — "Se eles têm um labirinto, nós vamos entrar pela porta da frente. Quero que a Equipe Delta localize todos os pontos de ventilação desses túneis. Vamos inundar esses corredores com gás de marcação e drones de combate."
 
-— *"Slayer,"* — interveio VEGA. — *"As comunicações que interceptámos anteriormente do data center em Nublar... elas estão a ser enviadas agora com prioridade máxima para estes túneis. Eles sabem que encontramos a porta."*
+— *"Slayer,"* — interveio VEGA. — *"As comunicações que interceptámos anteriormente do data center em Nublar... elas estão sendo enviadas agora com prioridade máxima para estes túneis. Eles sabem que encontramos a porta."*
 
-O capítulo termina com o solo da ilha a tremer, não por causa de um dinossauro, mas devido às brocas de plasma da Baluarte que começavam a abrir caminho para o submundo da Sorna. A muralha no horizonte era apenas a casca; a verdadeira guerra estava prestes a descer para as sombras.
+O capítulo termina com o solo da ilha tremendo, não por causa de um dinossauro, mas devido às brocas de plasma da Baluarte que começavam a abrir caminho para o submundo da Sorna. A muralha no horizonte era apenas a casca; a verdadeira guerra estava prestes a descer para as sombras.
 
 # **Capítulo 30: A Rota de Suprimentos e o Despertar das Sombras**
 
@@ -23605,7 +23605,7 @@ O som das turbinas dos Pelicanos da UNSC misturava-se agora com o som rítmico d
 
 ### **O Comboio de Optimus Prime**
 
-À frente do destacamento de suprimentos estava **Optimus Prime**. Em sua forma de camião de transporte blindado, ele liderava uma fila de veículos pesados da Baluarte, carregados com geradores de fusão fria, munição e módulos habitacionais. **Bumblebee** flanqueava o comboio, movendo-se com agilidade entre as árvores caídas, garantindo que nenhum predador tentasse uma emboscada suicida.
+À frente do destacamento de suprimentos estava **Optimus Prime**. Em sua forma de caminhão de transporte blindado, ele liderava uma fila de veículos pesados da Baluarte, carregados com geradores de fusão fria, munição e módulos habitacionais. **Bumblebee** flanqueava o comboio, movendo-se com agilidade entre as árvores caídas, garantindo que nenhum predador tentasse uma emboscada suicida.
 
 — "Equipes Mike, abram caminho," — ordenou Optimus via rádio. — "Estamos trazendo o coração da Base Sorna. O Slayer precisa de energia total para a perfuração."
 
@@ -23631,7 +23631,7 @@ Conforme ordenado, a **Equipe Delta** lançou latas de **Gás de Marcação Fluo
 
 As câmeras dos drones transmitiram imagens perturbadoras. O complexo subterrâneo não estava abandonado. Havia luzes de emergência vermelhas piscando e o som de vapor escapando de canos rompidos. Mas o mais grave: o gás revelou pegadas. Pegadas humanas misturadas com marcas de garras pequenas e rápidas.
 
-— "Slayer, detectamos movimento," — informou **Null (Delta-40)**. — "Não são dinossauros selvagens. Eles estão a usar táticas de cobertura. Alguém ou algo está a defender estes túneis."
+— "Slayer, detectamos movimento," — informou **Null (Delta-40)**. — "Não são dinossauros selvagens. Eles estão usando táticas de cobertura. Alguém ou algo está defendendo estes túneis."
 
 ### **A Sentença de Invasão**
 
@@ -23719,7 +23719,7 @@ O capítulo termina com a visão das naves da Baluarte rompendo as nuvens sobre 
 
 O despertar de Kojou Akatsuki não foi gradual. Foi um solavanco na alma, como se o seu sangue tivesse sido eletrizado. Quando abriu os olhos no quarto do seu apartamento, o 704, o silêncio era absoluto — um silêncio artificial que ele reconhecia bem: **tecnologia de cancelamento de ruído da Baluarte.**
 
-Ele saltou da cama, o coração martelando contra as costelas. As memórias da Ilha Sorna, do sangue dos dinossauros e do fogo piónico estavam frescas, mas o seu quarto parecia intacto. Ele correu até a porta principal e a abriu de chofre.
+Ele saltou da cama, o coração martelando contra as costelas. As memórias da Ilha Sorna, do sangue dos dinossauros e do fogo piônico estavam frescas, mas o seu quarto parecia intacto. Ele correu até a porta principal e a abriu de chofre.
 
 O corredor do sétimo andar, que deveria estar sujo e com lâmpadas piscando, tinha sido transformado. As paredes de concreto barato foram substituídas por painéis de polímero fosco e reforços de titânio. No centro do corredor, parado como uma estátua de guerra, estava o **Doom Slayer**.
 
@@ -23739,7 +23739,7 @@ Uma voz calma e autoritária veio do apartamento 706\. **Nick Fury**, com seu so
 
 Fury fez um sinal para Kojou o seguir. Eles passaram pelas portas reforçadas que levavam ao final do corredor.
 
-— "Escute bem, Akatsuki," — disse Fury, apontando para as placas numeradas. — "Do **710 ao 731**, não são mais residências. São os nossos **Arsenais de Resposta Rápida**. Temos munição piónica, fuzis de plasma da UNSC e os trajes de combate das equipes **ALFA a MIKE**. Se Itogami pegar fogo, o exército mais forte do multiverso sai por essas portas."
+— "Escute bem, Akatsuki," — disse Fury, apontando para as placas numeradas. — "Do **710 ao 731**, não são mais residências. São os nossos **Arsenais de Resposta Rápida**. Temos munição piônica, fuzis de plasma da UNSC e os trajes de combate das equipes **ALFA a MIKE**. Se Itogami pegar fogo, o exército mais forte do multiverso sai por essas portas."
 
 Eles continuaram até a ala seguinte, onde o som de maquinário pesado era abafado por campos de força.
 
@@ -23805,13 +23805,13 @@ Kojou olhou para o elevador que ligava sua casa àquela máquina de guerra. Ele 
 
 Kojou Akatsuki ainda sentia o peso do hangar subterrâneo sob os seus pés enquanto o elevador o levava de volta para a área comum da Baluarte. Ele olhou para o **Doom Slayer**, que permanecia em silêncio, e depois para o grupo de especialistas que aguardavam no que antes era o átrio do prédio.
 
-— "Ok, eu entendi os carros, o hangar e os arsenais," — começou Kojou, cruzando os braços. — "Mas e a segurança de dados? Itogami é uma ilha cheia de hackers e magos que sentem assinaturas de energia a quilómetros. Se a **Asagi** ou o **Yaze** sentirem o cheiro dessa tecnologia, ou se a BioSyn tentar forçar um portal para aqui como fizeram na Sorna, o que nos garante que este mundo não vai colapsar?"
+— "Ok, eu entendi os carros, o hangar e os arsenais," — começou Kojou, cruzando os braços. — "Mas e a segurança de dados? Itogami é uma ilha cheia de hackers e magos que sentem assinaturas de energia a quilômetros. Se a **Asagi** ou o **Yaze** sentirem o cheiro dessa tecnologia, ou se a BioSyn tentar forçar um portal para aqui como fizeram na Sorna, o que nos garante que este mundo não vai colapsar?"
 
 ### **O Escudo Multidimensional**
 
 De uma das mesas holográficas, **Tatsuya Shiba** levantou o olhar, ajustando os seus óculos. Ao seu lado, **Lina** e **Anos Voldigoad** pareciam analisar um mapa estelar que não correspondia a nenhum céu conhecido.
 
-— "A BioSyn e a InGen são pragas, Kojou, mas são pragas de um universo materialista," — explicou Tatsuya com a sua voz monótona e precisa. — "Nós não estamos apenas a usar camuflagem. Estamos a usar **Mascaramento de Frequência Vibracional**. Este mundo foi selado num 'nó' temporal. A menos que eles possuam a frequência quântica exata deste universo — o que é matematicamente impossível para a tecnologia deles — eles estão a disparar no escuro."
+— "A BioSyn e a InGen são pragas, Kojou, mas são pragas de um universo materialista," — explicou Tatsuya com a sua voz monótona e precisa. — "Nós não estamos apenas usando camuflagem. Estamos usando **Mascaramento de Frequência Vibracional**. Este mundo foi selado num 'nó' temporal. A menos que eles possuam a frequência quântica exata deste universo — o que é matematicamente impossível para a tecnologia deles — eles estão disparando no escuro."
 
 Lina acrescentou: — "Eles podem tentar abrir mil portais; todos os levarão para o vácuo ou para dimensões mortas. A Baluarte é a única detentora da 'chave' de Itogami agora."
 
@@ -23825,9 +23825,9 @@ Anos Voldigoad deu um passo à frente, e a própria realidade ao redor pareceu c
 
 Kojou olhou para os terminais onde **Nick Fury** e a **Viúva Negra** monitoravam as câmaras da cidade.
 
-— "Tu vais sair amanhã e serás o estudante que todos conhecem," — disse Fury. — "O teu prédio parece normal, o teu apartamento é normal. Mas lembra-te: se precisares de suporte, o **Wolverine**, o **Deadpool** e as **Equipes ALFA a MIKE** estão a um segundo de distância, camuflados nas sombras ou nos apartamentos vizinhos. Até o **Homem-Aranha** está a patrulhar os telhados com sensores de invisibilidade da Stark."
+— "Tu vais sair amanhã e serás o estudante que todos conhecem," — disse Fury. — "O teu prédio parece normal, o teu apartamento é normal. Mas lembra-te: se precisares de suporte, o **Wolverine**, o **Deadpool** e as **Equipes ALFA a MIKE** estão a um segundo de distância, camuflados nas sombras ou nos apartamentos vizinhos. Até o **Homem-Aranha** está patrulhando os telhados com sensores de invisibilidade da Stark."
 
-O **Slayer** aproximou-se e entregou a Kojou uma mochila escolar comum. Por fora, era apenas lona preta. Por dentro, o forro era de fibra de Kevlar e continha um comunicador piónico disfarçado de estojo.
+O **Slayer** aproximou-se e entregou a Kojou uma mochila escolar comum. Por fora, era apenas lona preta. Por dentro, o forro era de fibra de Kevlar e continha um comunicador piônico disfarçado de estojo.
 
 — "Esconde tudo," — disse o Slayer. — "Até da Asagi. Até do Yaze. A tua normalidade é a nossa melhor defesa."
 
@@ -23853,13 +23853,13 @@ Ao lado deles, Asagi Aiba estava com uma expressão de fúria contida, os olhos 
 
 Kojou engoliu em seco. Ele sabia exatamente de onde vinham.
 
-— E tem mais — continuou Asagi, estreitando os olhos para Kojou. — O seu prédio, o 704\. Ele é uma anomalia completa no meu sistema de mapeamento piónico. É como se houvesse um "ponto cego" ali que consome os meus pacotes de dados. O que você anda fazendo naquele apartamento, Kojou? Comendo pesos de academia no café da manhã? Você está ficando gigante e o seu prédio sumiu do mapa\!
+— E tem mais — continuou Asagi, estreitando os olhos para Kojou. — O seu prédio, o 704\. Ele é uma anomalia completa no meu sistema de mapeamento piônico. É como se houvesse um "ponto cego" ali que consome os meus pacotes de dados. O que você anda fazendo naquele apartamento, Kojou? Comendo pesos de academia no café da manhã? Você está ficando gigante e o seu prédio sumiu do mapa\!
 
 Kojou deu de ombros, sentindo o suor frio. — Talvez o roteador seja velho... — mentiu ele.
 
 Enquanto atravessavam o pátio, Kojou sentiu a presença. Ele não via, mas sabia que as **Equipes da Baluarte** estavam lá. O Homem-Aranha, Wolverine, Deadpool... fantasmas em camuflagem ativa, prontos para intervir se a "ilusão" de sua vida normal fosse quebrada. Eles não eram empresas, não eram heróis públicos; eram a sombra que garantia que deuses não sangrassem em público.
 
-Kojou apertou as alças de sua mochila, sentindo o comunicador piónico escondido no fundo. Ele era o Quarto Progenitor, mas em Itogami, ele precisava ser o aluno que jogava Minecraft para mascarar o barulho dos geradores de energia Argent.
+Kojou apertou as alças de sua mochila, sentindo o comunicador piônico escondido no fundo. Ele era o Quarto Progenitor, mas em Itogami, ele precisava ser o aluno que jogava Minecraft para mascarar o barulho dos geradores de energia Argent.
 
 — *"Esconde tudo,"* — a voz do **Slayer** ressoou em sua mente. — *"A tua normalidade é a nossa melhor defesa."*
 
@@ -23891,7 +23891,7 @@ Kojou murchou instantaneamente, os ombros caindo. — Tá, você me pegou. Por q
 
 ### **A Sombra do Falcão**
 
-Lá no alto, rasgando o céu azul em um voo supersônico silencioso, o líder da esquadrilha **FOXTROT** ajustava os sensores piónicos do seu F-22 Raptor. Através da camuflagem óptica avançada da Baluarte, a aeronave era um fantasma, invisível tanto para os radares da Gestão da Ilha quanto para os olhos dos demônios registrados.
+Lá no alto, rasgando o céu azul em um voo supersônico silencioso, o líder da esquadrilha **FOXTROT** ajustava os sensores piônicos do seu F-22 Raptor. Através da camuflagem óptica avançada da Baluarte, a aeronave era um fantasma, invisível tanto para os radares da Gestão da Ilha quanto para os olhos dos demônios registrados.
 
 — Baluarte, aqui é Foxtrot-1. O alvo tentou uma manobra de evasão social. Patético, mas funcional — relatou o piloto através de um canal criptografado. — A Xamã de Espada o interceptou com sucesso. Solicitando autorização para manter órbita sobre o setor.
 
@@ -23911,7 +23911,7 @@ A "normalidade" de Itogami não estava apenas por um fio; o fio já havia se rom
 
 Kojou Akatsuki e Yukina Himeragi caminhavam por uma passarela elevada que conectava dois dos maiores distritos comerciais de Itogami. O silêncio entre os dois era denso, quase sólido, interrompido apenas pelo som mecânico dos ventiladores da ilha. Kojou tentava manter pelo menos três metros de distância, mas Yukina parecia uma sombra grudada nos seus calcanhares, com a maleta de guitarra batendo ritmicamente contra as suas costas.
 
-Kojou olhou de relance para ela. Ele sabia que, na cronologia anterior, aquela maleta continha a *Sekkarou*, a lança de prata capaz de anular qualquer feitiço. O que o perturbava de verdade era saber que, nos apartamentos acima do dele, a **Equipe INDIA** já tinha um dossiê completo sobre as capacidades piónicas daquela arma. Para a Baluarte, Yukina não era apenas uma garota; era uma variável tática de alto risco.
+Kojou olhou de relance para ela. Ele sabia que, na cronologia anterior, aquela maleta continha a *Sekkarou*, a lança de prata capaz de anular qualquer feitiço. O que o perturbava de verdade era saber que, nos apartamentos acima do dele, a **Equipe INDIA** já tinha um dossiê completo sobre as capacidades piônicas daquela arma. Para a Baluarte, Yukina não era apenas uma garota; era uma variável tática de alto risco.
 
 De repente, a atmosfera mudou. Dois homens corpulentos barraram o caminho. Suas peles tinham um tom cinzento doentio e os olhos brilhavam com uma luz amarela doentia — demônios de baixo nível, o tipo de escória que costumava causar problemas em áreas turísticas para extorquir dinheiro.
 
@@ -23921,19 +23921,19 @@ De repente, a atmosfera mudou. Dois homens corpulentos barraram o caminho. Suas 
 
 Kojou sentiu aquele calor familiar subir pelo pescoço. Ele odiava chamar a atenção, mas o seu treino rigoroso com o **Master Chief** e as batalhas brutais ao lado do **Slayer** em Sorna haviam mudado o seu instinto de sobrevivência. Ele não sentia medo; sentia uma irritação profunda e controlada. Deu um passo à frente, colocando-se firmemente entre os agressores e a garota.
 
-— Olhem só, pessoal, o dia está quente demais para esse tipo de clichê — disse Kojou, a voz saindo mais grave e firme do que ele pretendia, fruto da nova densidade de seus pulmões. — Ela é só uma estudante. Sigam o vosso caminho antes que algo corra mal.
+— Olhem só, pessoal, o dia está quente demais para esse tipo de clichê — disse Kojou, a voz saindo mais grave e firme do que ele pretendia, fruto da nova densidade de seus pulmões. — Ela é só uma estudante. Sigam o seu caminho antes que algo corra mal.
 
 Os demônios riram, um som gutural e desagradável. Um deles puxou um canivete que brilhava com uma energia mágica ranhosa e instável.
 
-— Sai da frente, miúdo, ou o próximo sanduíche de Itogami vai ser feito com o teu fígado.
+— Sai da frente, garoto, ou o próximo sanduíche de Itogami vai ser feito com o teu fígado.
 
 ### **A Sentinela das Sombras**
 
 A centenas de metros dali, sentada em uma mesa de esplanada e usando um indutor de imagem holográfica que a fazia parecer uma turista universitária comum, a **Viúva Negra (Natasha Romanoff)** ajustava discretamente o seu comunicador intra-auricular.
 
-— Aqui é a Viúva. Alvos hostis identificados. Dois demônios de classe E. O Progenitor está a tentar a via diplomática. Devo intervir?
+— Aqui é a Viúva. Alvos hostis identificados. Dois demônios de classe E. O Progenitor está tentando a via diplomática. Devo intervir?
 
-— *Negativo, Natasha,* — a voz do **Slayer** ecoou, profunda e ríspida, através do canal encriptado. — *Deixem a Xamã de Espada agir. Quero ver a técnica dela sob pressão. As equipes Mike-7 e 8, mantenham a camuflagem óptica ativa. Ninguém intervém a menos que o Kojou perca o controlo e a energia piónica dele sature o ambiente.*
+— *Negativo, Natasha,* — a voz do **Slayer** ecoou, profunda e ríspida, através do canal encriptado. — *Deixem a Xamã de Espada agir. Quero ver a técnica dela sob pressão. As equipes Mike-7 e 8, mantenham a camuflagem óptica ativa. Ninguém intervém a menos que o Kojou perca o controle e a energia piônica dele sature o ambiente.*
 
 ### **O Salto da Xamã**
 
@@ -23969,7 +23969,7 @@ Com um som metálico satisfatório e seco, ela abriu a maleta. A *Sekkarou*, a l
 
 O ar ao redor deles pareceu esfriar instantaneamente. Kojou sentiu o seu sangue vibrar em resposta à presença da arma sagrada. Cada instinto em seu corpo, agora calejado por guerras interdimensionais e simulações de combate brutais, gritava para ele revidar, mas ele se recusava a quebrar o disfarce. Ele não podia ser o soldado da Baluarte ali; precisava ser o adolescente teimoso.
 
-— Uma pessoa "normal"? — Yukina repetiu, a ponta da lança brilhando a centímetros do peito dele, emitindo um zumbido espiritual quase imperceptível. — Senpai, você é o Quarto Progenitor. O vampiro mais forte do mundo. Você não tem o direito de se chamar de "normal". O que você chama de "ajuda" é, na verdade, uma irresponsabilidade monumental. Se você morresse numa briga de rua por causa de um descuido, a Ilha Itogami inteira poderia entrar em colapso piónico.
+— Uma pessoa "normal"? — Yukina repetiu, a ponta da lança brilhando a centímetros do peito dele, emitindo um zumbido espiritual quase imperceptível. — Senpai, você é o Quarto Progenitor. O vampiro mais forte do mundo. Você não tem o direito de se chamar de "normal". O que você chama de "ajuda" é, na verdade, uma irresponsabilidade monumental. Se você morresse numa briga de rua por causa de um descuido, a Ilha Itogami inteira poderia entrar em colapso piônico.
 
 — Irresponsabilidade?\! — Kojou deu um passo à frente, aproximando o peito da lâmina prateada. Seus olhos brilharam em um escarlate profundo por um milésimo de segundo antes de voltarem ao castanho. — Eu moro aqui, eu estudo aqui\! Se vejo alguém em perigo, eu ajudo. Se isso não é ser normal, então o mundo de vocês é que está quebrado, não eu\!
 
@@ -23977,7 +23977,7 @@ O ar ao redor deles pareceu esfriar instantaneamente. Kojou sentiu o seu sangue 
 
 Enquanto a discussão fervia no beco, a quilômetros dali, no centro de comando oculto e blindado do prédio 704, o **Master Chief** observava a cena através de uma micro-sonda invisível aos olhos humanos e mágicos.
 
-— Shockwave sugeriu ativar os pilares centrais para um teste de estresse piónico — informou a voz sintética de **VEGA**, processando trilhões de dados por segundo.
+— Shockwave sugeriu ativar os pilares centrais para um teste de estresse piônico — informou a voz sintética de **VEGA**, processando trilhões de dados por segundo.
 
 — Negativo — interrompeu o **Slayer**, que estava ajustando os propulsores de sua armadura Praetor em um canto do hangar subterrâneo. — Deixem os pilares quietos. Não precisamos de barulho desnecessário desta vez. Já estamos dentro do sistema.
 
@@ -24003,7 +24003,7 @@ Após a discussão amarga no beco, Yukina guardou a lança, mas a sua carteira a
 
 Ao chegar à entrada do prédio, ele encontrou Yukina cercada por uma verdadeira montanha de caixas de papelão. Ela parecia exausta, tentando equilibrar um abajur antigo e duas malas que pareciam conter chumbo.
 
-— Himeragi? O que é que estás a fazer aqui? — perguntou Kojou, embora o seu estômago já suspeitasse da resposta desastrosa.
+— Himeragi? O que é que estás fazendo aqui? — perguntou Kojou, embora o seu estômago já suspeitasse da resposta desastrosa.
 
 — A minha missão é monitorizá-lo 24 horas por dia, Akatsuki-kun — respondeu ela, limpando o suor da testa com o dorso da mão. — A Organização Rei Leão achou que ser vizinhos facilitaria a logística e o tempo de resposta. Eu sou a nova moradora do 705\.
 
@@ -24033,9 +24033,9 @@ Yukina deixou cair uma das malas menores. Ela olhou para o Slayer — uma montan
 
 Atrás deles, a porta do 706 abriu-se ligeiramente. Por uma fresta, era possível ver o **Master Chief** verificando o selo de uma granada de fragmentação com precisão cirúrgica, antes de fechar a porta silenciosamente ao notar a presença da garota.
 
-Yukina virou-se lentamente para Kojou, o rosto pálido como cera e os olhos a faiscar de uma mistura de medo instintivo e confusão absoluta.
+Yukina virou-se lentamente para Kojou, o rosto pálido como cera e os olhos faiscando de uma mistura de medo instintivo e confusão absoluta.
 
-— Akatsuki Kojou... — começou ela, a voz tremendo levemente. — Podes dar-me uma boa explicação do que é que está a acontecer aqui? Quem são estas pessoas e porque é que este prédio parece uma zona de guerra disfarçada de condomínio civil?
+— Akatsuki Kojou... — começou ela, a voz tremendo levemente. — Podes dar-me uma boa explicação do que é que está acontecendo aqui? Quem são estas pessoas e porque é que este prédio parece uma zona de guerra disfarçada de condomínio civil?
 
 Kojou olhou para o Slayer, que permanecia imóvel como uma estátua de guerra, e para Dante, que apenas piscou o olho para ele de forma cúmplice. Ele respirou fundo, sentindo que o seu disfarce de "estudante normal" acabara de levar um tiro de canhão.
 
@@ -24093,7 +24093,7 @@ Kojou a olhou, pego de surpresa.
 
 ### **A Ameaça da Xamã**
 
-Ela deu um passo à frente, e a energia piónica da *Sekkarou* na maleta em suas costas pareceu pulsar em advertência, como se a arma sagrada estivesse ansiosa por um comando.
+Ela deu um passo à frente, e a energia piônica da *Sekkarou* na maleta em suas costas pareceu pulsar em advertência, como se a arma sagrada estivesse ansiosa por um comando.
 
 — Mas escute bem, Kojou-senpai. E que os seus "amigos" ouçam também — ela elevou o tom de voz, fazendo com que alguns soldados próximos, e até o **Slayer** no seu canto isolado, desviassem o olhar para ela. — Se vocês derem uma de malucos e começarem a destruir a cidade por causa de um "objetivo maior", ou se a sede de sangue desse exército transdimensional causar uma única morte inocente em Itogami, vocês me deixarão sem escolha.
 
@@ -24123,7 +24123,7 @@ Enquanto ela se retirava em direção ao elevador, Kojou percebeu que a Baluarte
 
 # **Capítulo 8: Criptografia Divina e o Almoço no Terraço**
 
-O despertador tocou no apartamento 704 com uma precisão militar absoluta, sincronizado pelo relógio atômico de VEGA. Kojou abriu os olhos e, por um instante, o silêncio era tão profundo que ele quase esqueceu que vivia no epicentro de um exército transdimensional. Ele se arrumou, vestiu o uniforme e pegou sua mochila — agora discretamente reforçada com fibras de Kevlar e um rastreador piónico de baixa frequência embutido pela Baluarte.
+O despertador tocou no apartamento 704 com uma precisão militar absoluta, sincronizado pelo relógio atômico de VEGA. Kojou abriu os olhos e, por um instante, o silêncio era tão profundo que ele quase esqueceu que vivia no epicentro de um exército transdimensional. Ele se arrumou, vestiu o uniforme e pegou sua mochila — agora discretamente reforçada com fibras de Kevlar e um rastreador piônico de baixa frequência embutido pela Baluarte.
 
 No corredor, ele encontrou Yukina Himeragi. Ela já o esperava, a maleta de guitarra nas costas e um olhar de quem passou a noite em claro tentando processar a logística de um porta-aviões escondido sob seus pés.
 
@@ -24139,7 +24139,7 @@ Na hora do almoço, o grupo se reuniu no terraço da escola. O clima deveria ser
 
 Kojou sentiu uma gota de suor frio descer pela nuca. Ele sabia exatamente o que estava acontecendo. No subsolo do prédio, os sistemas **VEGA** e **Shockwave** estavam monitorando a tentativa de intrusão de Asagi em tempo real, tratando-a como um exercício de rotina para iniciantes, uma diversão eletrônica para preencher o tempo de processamento.
 
-— Deixa isso pra lá, Asagi — tentou Kojou, dando uma mordida nervosa em seu pão. — Deve ser só interferência da rede piónica da ilha ou manutenção da Gestão.
+— Deixa isso pra lá, Asagi — tentou Kojou, dando uma mordida nervosa em seu pão. — Deve ser só interferência da rede piônica da ilha ou manutenção da Gestão.
 
 — Interferência o cacete, Kojou\! — rebateu ela, virando a tela bruscamente para ele. — Olha isso\! Eu tentei hackear o sistema de câmeras do seu andar para ver se o síndico era real. Em vez das imagens do corredor, o sistema me devolveu um vídeo em loop de um cara gigante, de armadura verde, fazendo carinho em um coelho branco em um campo de flores. Quem é esse cara?\! E por que o firewall dele me chamou de "amadora" em latim?\!
 
@@ -24149,7 +24149,7 @@ Yukina engasgou violentamente com o suco. Kojou quase cuspiu o pão, visualizand
 
 Enquanto Asagi bufava de frustração, um pequeno ponto infravermelho, quase imperceptível, brilhava na gola da camisa de Kojou.
 
-— *Comandante Slayer,* — a voz calma de **VEGA** ecoou nos canais privados da Baluarte. — *A unidade civil Asagi Aiba está atingindo o Nível 3 de intrusão piónica. Recomendo ativar o Protocolo 'Muralha de Ferro'. Vou redirecionar o tráfego de dados dela para um servidor fantasma que simula uma base da marinha italiana em Roma.*
+— *Comandante Slayer,* — a voz calma de **VEGA** ecoou nos canais privados da Baluarte. — *A unidade civil Asagi Aiba está atingindo o Nível 3 de intrusão piônica. Recomendo ativar o Protocolo 'Muralha de Ferro'. Vou redirecionar o tráfego de dados dela para um servidor fantasma que simula uma base da marinha italiana em Roma.*
 
 — *Faça isso,* — respondeu o **Slayer**, que estava no hangar limpando os canos da sua Super Escopeta. — *E certifique-se de que o Shockwave não use força bruta ou fritagem de hardware contra ela. Kojou diz que ela é importante.*
 
@@ -24201,7 +24201,7 @@ Yukina imediatamente ficou em posição de sentido, a mão instintivamente tocan
 
 Natsuki fechou sua sombrinha com um estalo seco e saltou da máquina, pousando sem fazer o menor ruído no asfalto. Seus olhos azuis, profundos e perspicazes, percorreram Kojou e depois Yukina, parando por um segundo a mais na maleta de guitarra.
 
-— Poupe-me das suas mentiras infantis, Akatsuki Kojou — disse ela, aproximando-se dele com passos lentos. — Eu sinto o cheiro de problemas vindo do seu prédio há dias. Energia que não deveria existir nesta dimensão, assinaturas piónicas que fariam o Conselho de Curadores ter um infarto fulminante... e agora vejo que você tem uma Xamã de Espada da Rei Leão como babá particular.
+— Poupe-me das suas mentiras infantis, Akatsuki Kojou — disse ela, aproximando-se dele com passos lentos. — Eu sinto o cheiro de problemas vindo do seu prédio há dias. Energia que não deveria existir nesta dimensão, assinaturas piônicas que fariam o Conselho de Curadores ter um infarto fulminante... e agora vejo que você tem uma Xamã de Espada da Rei Leão como babá particular.
 
 Ela sorriu de um jeito que fez Kojou desejar estar de volta à Ilha Sorna, enfrentando dinossauros modificados, em vez daquela conversa.
 
@@ -24225,7 +24225,7 @@ Quando as portas se abriram, o corredor não estava apenas "ativo"; estava em pl
 
 No meio do corredor, em volta de uma mesa de centro improvisada com caixas de munição da UNSC, o cenário beirava o absurdo: **Dante** jogava dardos com o **Deadpool** — que estava com três dardos espetados no próprio bíceps, rindo histericamente —, enquanto o **Wolverine** abria latas de cerveja usando apenas uma de suas garras de adamantium. No canto, **Kratos** estava sentado em um banquinho que parecia prestes a estilhaçar sob seu peso, observando **Tatsuya Shiba** analisar um diagrama holográfico complexo que flutuava no ar.
 
-— Eu tô te falando, Logan\! Se a gente colocar um sensor piónico na entrada do porto, nem o Batman entra aqui sem a gente saber\! — gritava Dante, segundos antes de perceber o elevador.
+— Eu tô te falando, Logan\! Se a gente colocar um sensor piônico na entrada do porto, nem o Batman entra aqui sem a gente saber\! — gritava Dante, segundos antes de perceber o elevador.
 
 ### **A Revelação de Dante**
 
@@ -24277,7 +24277,7 @@ Dante deu um passo à frente, com um sorriso de canto, e tocou em um painel tát
 
 ### **O Plano de Rudolf Eustach**
 
-— Tudo bem, Sensei, olha para o telão — começou Dante, usando um laser para apontar para as fundações do Setor Central da ilha. — Nossos batedores das **Equipes DELTA e INDIA** interceptaram comunicações criptografadas da Igreja de Lotharingia. O alvo deles é o **Braço Direito do Santo**. Esse tal de Rudolf Eustach não veio aqui para fazer turismo religioso; ele quer usar a Astarte como uma chave de força bruta para arrancar a relíquia diretamente do núcleo piónico.
+— Tudo bem, Sensei, olha para o telão — começou Dante, usando um laser para apontar para as fundações do Setor Central da ilha. — Nossos batedores das **Equipes DELTA e INDIA** interceptaram comunicações criptografadas da Igreja de Lotharingia. O alvo deles é o **Braço Direito do Santo**. Esse tal de Rudolf Eustach não veio aqui para fazer turismo religioso; ele quer usar a Astarte como uma chave de força bruta para arrancar a relíquia diretamente do núcleo piônico.
 
 O holograma mudou drasticamente, exibindo uma simulação térmica e de pressão do subsolo da *Keystone Gate*.
 
@@ -24475,7 +24475,7 @@ Yaze arregalou os olhos, vendo os frames borrados que Asagi conseguiu salvar. �
 
 ### **Na Sala de Natsuki**
 
-Enquanto isso, atrás de portas fechadas, Natsuki Minamiya encarava os dois. Ela não gritou. Ela apenas apontou para uma tela holográfica que mostrava os picos de energia Argent e piónica da madrugada.
+Enquanto isso, atrás de portas fechadas, Natsuki Minamiya encarava os dois. Ela não gritou. Ela apenas apontou para uma tela holográfica que mostrava os picos de energia Argent e piônica da madrugada.
 
 — Kojou, eu disse para manter a discrição — disse ela com uma voz perigosamente calma. — Mas parece que seus "vizinhos" decidiram que o 9º andar é território liberado para orgias alcoólicas e quebra da realidade. A Aiba está farejando seu segredo como um cão de caça e já viu mais do que devia.
 
@@ -24489,7 +24489,7 @@ Kojou engoliu em seco, sentindo o peso do mundo. A "normalidade" não estava ape
 
 Kojou Akatsuki caminhava pelo corredor do Prédio 704 com uma das mãos pressionando a têmpora. A voz de Natsuki Minamiya ainda ecoava em sua mente como um sino de igreja em dia de festa — alta, persistente e punitiva. A "Bruxa do Vazio" não aceitava desculpas, e a última reunião na sala da coordenação tinha deixado marcas não apenas na paciência diplomática da ilha, mas no próprio espírito de Kojou.
 
-Ao entrar no elevador e digitar o código de acesso piónico para o 9º andar, Kojou preparou o fôlego. Quando as portas se abriram, ele foi recebido não pelo caos que esperava, mas por um silêncio tecnológico absoluto e uma limpeza impecável. Drones de reparo de **VEGA** deslizavam silenciosamente pelo teto, substituindo lâmpadas e polindo as superfícies de metal. A **Equipe Mike**, composta por soldados de elite, movia móveis pesados com uma eficiência robótica.
+Ao entrar no elevador e digitar o código de acesso piônico para o 9º andar, Kojou preparou o fôlego. Quando as portas se abriram, ele foi recebido não pelo caos que esperava, mas por um silêncio tecnológico absoluto e uma limpeza impecável. Drones de reparo de **VEGA** deslizavam silenciosamente pelo teto, substituindo lâmpadas e polindo as superfícies de metal. A **Equipe Mike**, composta por soldados de elite, movia móveis pesados com uma eficiência robótica.
 
 — Escutem aqui, todo mundo\! — gritou Kojou, sua voz falhando levemente pelo cansaço, mas ganhando a atenção de figuras que poderiam destruir continentes com um estalar de dedos.
 
@@ -24499,9 +24499,9 @@ O **Master Chief** parou de limpar seu rifle de assalto. O **Slayer** apenas inc
 
 Dante soltou uma gargalhada e saltou do sofá, caindo de pé com elegância. — Relaxa, garoto. Você se preocupa demais. A gente tem tecnologia que ela nem sonha.
 
-Nesse momento, **Tony Stark** surgiu de trás de uma bancada holográfica, limpando as mãos em um pano. Ao lado dele, **Tatsuya Shiba** ajustava um dispositivo que parecia uma antena de cristal piónico.
+Nesse momento, **Tony Stark** surgiu de trás de uma bancada holográfica, limpando as mãos em um pano. Ao lado dele, **Tatsuya Shiba** ajustava um dispositivo que parecia uma antena de cristal piônico.
 
-— Kojou, você está atrasado para as boas notícias — disse Stark, com seu sorriso confiante. — Eu e o Tatsuya reforçamos o isolamento. Não é apenas espuma acústica barata. Instalamos geradores de campos de força piónicos e canceladores de vibração atômica. Estamos falando de um isolamento sextuplicado. Podem soltar uma ogiva nuclear aqui dentro e o vizinho de baixo vai achar que caiu um garfo no chão da cozinha.
+— Kojou, você está atrasado para as boas notícias — disse Stark, com seu sorriso confiante. — Eu e o Tatsuya reforçamos o isolamento. Não é apenas espuma acústica barata. Instalamos geradores de campos de força piônicos e canceladores de vibração atômica. Estamos falando de um isolamento sextuplicado. Podem soltar uma ogiva nuclear aqui dentro e o vizinho de baixo vai achar que caiu um garfo no chão da cozinha.
 
 ### **A Expedição ao Supermercado**
 
@@ -24539,7 +24539,7 @@ Ele não sabia que seus amigos civis estavam a poucos minutos de distância, dec
 
 # **Capítulo 17: O Pós-Guerra Multiversal e a Revelação de Asagi**
 
-Enquanto a "Festa Histórica" rugia no 9º andar do Prédio 704, o isolamento sextuplicado projetado por Tony Stark e Tatsuya Shiba provava ser a maior invenção da história da Baluarte. Do lado de fora, no corredor do 8º andar, o silêncio era absoluto e pacífico; mas lá dentro, a estrutura da realidade vibrava com música pesada, risadas de deuses e o som de combates amigáveis que faziam as fundações piónicas da ilha gemerem.
+Enquanto a "Festa Histórica" rugia no 9º andar do Prédio 704, o isolamento sextuplicado projetado por Tony Stark e Tatsuya Shiba provava ser a maior invenção da história da Baluarte. Do lado de fora, no corredor do 8º andar, o silêncio era absoluto e pacífico; mas lá dentro, a estrutura da realidade vibrava com música pesada, risadas de deuses e o som de combates amigáveis que faziam as fundações piônicas da ilha gemerem.
 
 Às 6 da manhã, o sol de Itogami começou a filtrar-se pelas janelas panorâmicas, iluminando o rastro de uma destruição festiva sem precedentes. O isolamento tecnológico era tão perfeito que as cinquenta chamadas perdidas de **Asagi Aiba** nem sequer faziam o celular de Kojou vibrar; as ondas de rádio eram simplesmente devoradas pelo campo de força.
 
@@ -24587,7 +24587,7 @@ Ele perfurou o metal da lata com os dentes, abriu-a com um estalo seco e virou-a
 
 Asagi deixou o celular cair no chão. Yaze recuou três passos, o rosto pálido como cera. — O que... o que foi aquilo na boca dele?\! — gritou Asagi, a voz embargada pelo choque.
 
-Nesse momento, **Deadpool**, que estava dormindo dentro de um balde de gelo, levantou a cabeça e gritou para o nada: — É ISSO AÍ\! Bebe como um verdadeiro 4º Progenitor\! Bebe como o protagonista que não aguenta a própria série\! Bom dia, malta da quarta parede, o segredo foi pro saco e eu quero tacos\!
+Nesse momento, **Deadpool**, que estava dormindo dentro de um balde de gelo, levantou a cabeça e gritou para o nada: — É ISSO AÍ\! Bebe como um verdadeiro 4º Progenitor\! Bebe como o protagonista que não aguenta a própria série\! Bom dia, pessoal da quarta parede, o segredo foi pro saco e eu quero tacos\!
 
 Kojou parou, com a lata amassada na mão, e finalmente focou os olhos nos seus amigos da escola. Ele olhou para as presas no reflexo da lata, olhou para a Asagi em choque, e o álcool pareceu evaporar instantaneamente do seu sistema.
 
@@ -24653,7 +24653,7 @@ Ela não olhou para mais ninguém. Nem para o choque no rosto de Asagi, nem para
 
 ### **No Escritório do Vazio**
 
-Desta vez, Natsuki não se deu ao trabalho de se sentar. Ela ficou de pé, ativando um monitor de cristal que flutuava no centro da sala através de uma fenda espacial. O monitor exibia um gráfico de ondas de rádio e pressão piónica sobre o prédio 704\. Estava quase totalmente plano, um vácuo artificial absoluto.
+Desta vez, Natsuki não se deu ao trabalho de se sentar. Ela ficou de pé, ativando um monitor de cristal que flutuava no centro da sala através de uma fenda espacial. O monitor exibia um gráfico de ondas de rádio e pressão piônica sobre o prédio 704\. Estava quase totalmente plano, um vácuo artificial absoluto.
 
 — Eu disse para vocês maneirarem — começou ela, a voz baixa e perigosa como o gume de uma navalha. — Eu avisei que Itogami tem limites para o que eu posso ocultar do Conselho. Mas o que vocês fizeram ontem à noite... vocês elevaram o nível de isolamento para os padrões de um bunker de testes nucleares da Guerra Fria.
 
@@ -24701,7 +24701,7 @@ O **Doutor Estranho** flutuava a poucos centímetros do chão, fechando o Olho d
 
 — Está feito — disse Stephen Strange, sua voz ressoando com a autoridade de quem lida com o multiverso diariamente. — As memórias do incidente foram reescritas com precisão cirúrgica. Para eles, a manhã foi apenas uma busca frustrada por Kojou no apartamento, seguida de um encontro comum no portão da escola.
 
-O Slayer apenas acenou positivamente. Ele sabia que o segredo de Kojou ser o Quarto Progenitor era um fardo perigoso demais para civis carregarem, especialmente com a Bruxa do Vazio vigiando cada flutuação piónica da ilha.
+O Slayer apenas acenou positivamente. Ele sabia que o segredo de Kojou ser o Quarto Progenitor era um fardo perigoso demais para civis carregarem, especialmente com a Bruxa do Vazio vigiando cada flutuação piônica da ilha.
 
 — Foi necessário — acrescentou Wanda, com um olhar melancólico, observando Asagi rir lá embaixo. — A mente humana é frágil, e o conhecimento da verdade atrairia a atenção de forças que eles não podem combater. Agora, eles estão seguros em sua ignorância.
 
@@ -25023,15 +25023,15 @@ O Slayer não proferiu uma única palavra, mas a aura de morte absoluta que eman
 
 Engolindo em seco, Vatler tentou recuperar a compostura, mudando o foco para o que ele considerava a "crise real".
 
-— Enfim... Eu chamei-vos aqui porque Itogami está sob ameaça iminente. Existem inimigos a aproximarem-se com armas antigas, relíquias proibidas que as lendas dizem ser capazes de "matar deuses". É um perigo que nem mesmo o Conselho dos Progenitores pode mais ignorar.
+— Enfim... Eu chamei vocês aqui porque Itogami está sob ameaça iminente. Existem inimigos a aproximarem-se com armas antigas, relíquias proibidas que as lendas dizem ser capazes de "matar deuses". É um perigo que nem mesmo o Conselho dos Progenitores pode mais ignorar.
 
 ### **O Riso da Baluarte**
 
-Houve um segundo de silêncio absoluto. Depois, o som começou baixo, vindo de **Dante**, que estava encostado num mastro limpando as unhas com uma adaga. A gargalhada dele explodiu, sendo seguida pelo riso seco e rouco de **Wolverine**, o sorriso irónico de **Tony Stark** e a risada profunda, como um trovão, de **Thor**. Até os soldados da **Equipe Mike** trocaram olhares de deboche descarado.
+Houve um segundo de silêncio absoluto. Depois, o som começou baixo, vindo de **Dante**, que estava encostado num mastro limpando as unhas com uma adaga. A gargalhada dele explodiu, sendo seguida pelo riso seco e rouco de **Wolverine**, o sorriso irônico de **Tony Stark** e a risada profunda, como um trovão, de **Thor**. Até os soldados da **Equipe Mike** trocaram olhares de deboche descarado.
 
 Yukina, Sayaka e Vatler olhavam para eles sem entender absolutamente nada. A tensão de morte havia sido substituída por um escárnio coletivo.
 
-— Armas que matam deuses? Máquinas antigas? — Dante limpava uma lágrima do olho de tanto rir. — Oh, rapaz... tu não tens a menor noção de com quem estás a falar, pois não?
+— Armas que matam deuses? Máquinas antigas? — Dante limpava uma lágrima do olho de tanto rir. — Oh, rapaz... tu não tens a menor noção de com quem estás falando, pois não?
 
 Kratos, que até então mantinha uma expressão de pedra, soltou o pescoço de Vatler com um desdém absoluto, como se estivesse descartando um inseto. Ele deu um passo à frente, a sua presença colossal apagando o brilho de Vatler como um eclipse total.
 
@@ -25041,7 +25041,7 @@ Kojou, sentindo o poder esmagador da Baluarte às suas costas, cruzou os braços
 
 — Vatler, o que tu chamas de "ameaça de matar deuses", para o Kratos, é apenas uma terça-feira de manhã antes do café. O que mil ou um milhão dessas tuas máquinas poderiam fazer contra o homem que destruiu o panteão grego por vingança?
 
-Stark ativou um holograma tático, mostrando a escala dos Jaegers na Terra Oca e o arsenal piónico da Baluarte.
+Stark ativou um holograma tático, mostrando a escala dos Jaegers na Terra Oca e o arsenal piônico da Baluarte.
 
 — Nós somos o que os deuses temem, Vatler. Se esses teus inimigos trazem armas para matar divindades, diz-lhes para trazerem muitas. Eles vão precisar de cada uma delas apenas para conseguir riscar a pintura da armadura do Slayer.
 
@@ -25073,7 +25073,7 @@ Sayaka olhou ao redor, vendo figuras que pareciam ter saltado de mitos esquecido
 
 — Yukina... onde é que nós estamos? — sussurrou Sayaka, segurando o braço da amiga com força. — O Kojou virou um monstro de músculos, o seu vizinho é um carrasco interdimensional e tem robôs gigantes que aparecem e desaparecem do oceano como se fossem brinquedos...
 
-Natsuki suspirou fundo, abrindo sua sombrinha e girando-a com irritação. — Bem-vinda à Baluarte, Kirasaka. O lugar onde as leis da física são meras sugestões e o estresse é garantido. Stark, use aquele seu dispositivo de ocultação piónica agora. Se os satélites pegaram a imagem dos Jaegers, precisamos criar uma interferência de massa ou lançar um boato de que foi um holograma promocional para um filme de Hollywood.
+Natsuki suspirou fundo, abrindo sua sombrinha e girando-a com irritação. — Bem-vinda à Baluarte, Kirasaka. O lugar onde as leis da física são meras sugestões e o estresse é garantido. Stark, use aquele seu dispositivo de ocultação piônica agora. Se os satélites pegaram a imagem dos Jaegers, precisamos criar uma interferência de massa ou lançar um boato de que foi um holograma promocional para um filme de Hollywood.
 
 ### **Preparativos para o Próximo Ato**
 
@@ -25223,7 +25223,7 @@ O objetivo era uma obra-prima de camuflagem ambiental: criar um nevoeiro criogê
 
 Para completar a distração, Stark instalou geradores de cancelamento acústico de alta potência em prédios aleatórios pela cidade.
 
-— Se todos os prédios emitirem o mesmo "vazio" sonoro — explicou Stark via comunicador piónico para o **Master Chief** —, o Prédio 704 se torna apenas mais um ponto cego no mapa. Esconderemos a nossa anomalia dentro de uma anomalia ainda maior.
+— Se todos os prédios emitirem o mesmo "vazio" sonoro — explicou Stark via comunicador piônico para o **Master Chief** —, o Prédio 704 se torna apenas mais um ponto cego no mapa. Esconderemos a nossa anomalia dentro de uma anomalia ainda maior.
 
 ### **O Caminho do Progenitor**
 
@@ -25253,7 +25253,7 @@ A névoa de nitrogênio líquido liberada pelas Equipes ALFA a LIMA já não era
 
 No 7º andar do Prédio 704, **Yukina Himeragi** e **Sayaka Kirasaka** olhavam pela janela com o coração na boca.
 
-— Sayaka, você está sentindo isso? — perguntou Yukina, os nós dos dedos brancos de tanto apertar o cabo da sua lança *Sekkarou*. — Essa névoa não é natural. O ar está frio demais e a pressão piónica está oscilando como se algo gigante estivesse se movendo lá fora, mas os sensores não pegam nada\!
+— Sayaka, você está sentindo isso? — perguntou Yukina, os nós dos dedos brancos de tanto apertar o cabo da sua lança *Sekkarou*. — Essa névoa não é natural. O ar está frio demais e a pressão piônica está oscilando como se algo gigante estivesse se movendo lá fora, mas os sensores não pegam nada\!
 
 Sayaka assentiu, desembainhando sua espada-arco com as mãos trêmulas. — Os sons de fogos e estalos... parecem coordenados. É como se estivessem cercando a ilha inteira por todos os quadrantes. Yukina, isso parece um ataque em larga escala\!
 
@@ -25361,7 +25361,7 @@ Em questão de minutos, mais de 100 membros da Baluarte estavam conectados simul
 * **Kratos** estava focado em minerar montanhas inteiras com uma picareta encantada com eficiência divina que ele nomeou de *"Leviatã Quadrado"*.  
 * **Dante e Vergil** transformaram o jogo em uma competição de arquitetura gótica, tentando construir a torre de obsidiana mais alta do mapa enquanto trocavam golpes digitais.  
 * **Master Chief** organizava a Equipe Mike para criar uma base subterrânea totalmente automatizada com reatores de fusão, produzindo recursos em escala industrial para "dominar o bioma".  
-* **Kojou e Yukina** tentavam apenas sobreviver aos *creepers* modificados por Stark, que explodiam com a força de granadas de plasma piónico.
+* **Kojou e Yukina** tentavam apenas sobreviver aos *creepers* modificados por Stark, que explodiam com a força de granadas de plasma piônico.
 
 — Cara... — disse Kojou, focado na tela do seu *Stark-Pad*. — Isso é muito mais seguro do que beber com o Kratos. Mas por que o Slayer está tentando domesticar um Dragão do Fim usando apenas os punhos?
 
@@ -25406,7 +25406,7 @@ Natsuki empalideceu. Como uma maga de alto nível e guardiã do equilíbrio, ela
 
 — Energia Argent?\! — ela exclamou, horrorizada. — Vocês estão alimentando uma Lan House com o poder bruto extraído do Inferno? Vocês têm noção do perigo de instabilidade dimensional que isso causa? Um vazamento disso transformaria Itogami em um portal demoníaco em segundos\!
 
-**Tony Stark** girou em sua cadeira flutuante, ajustando os óculos de leitura digital. — Relaxe, Doc. Eu e o Tatsuya Shiba refinamos o processo. A energia passa por um filtro de contenção da UNSC e um conversor piónico antes de chegar aos PCs. É o combustível mais limpo e eficiente do multiverso. Itogami poderia ficar sem luz por um século e este servidor continuaria rodando com 0 de ping e Ray Tracing no máximo.
+**Tony Stark** girou em sua cadeira flutuante, ajustando os óculos de leitura digital. — Relaxe, Doc. Eu e o Tatsuya Shiba refinamos o processo. A energia passa por um filtro de contenção da UNSC e um conversor piônico antes de chegar aos PCs. É o combustível mais limpo e eficiente do multiverso. Itogami poderia ficar sem luz por um século e este servidor continuaria rodando com 0 de ping e Ray Tracing no máximo.
 
 Natsuki olhou para Kojou, que tentava desviar o olhar enquanto seu personagem de Minecraft usava uma armadura feita de dentes de dragão e tecnologia nuclear. — Então... vocês criaram uma infraestrutura de energia proibida para jogar Minecraft com mil mods?
 
@@ -25442,7 +25442,7 @@ De repente, um pulso de cor roxa profunda atravessou o radar tático. Não era e
 
 — VEGA, identifique a assinatura — ordenou o Slayer, sua voz saindo como um rosnado metálico.
 
-> **"Analisando... Assinatura desconhecida. Não corresponde à Organização Rei Leão nem ao território de Dimitri Vatler. A frequência sugere uma origem externa, possivelmente vinculada à ilha oculta mencionada pela nova aluna, Kanade. A atividade é intermitente e parece estar sendo mascarada pela própria estrutura piónica da ilha."**
+> **"Analisando... Assinatura desconhecida. Não corresponde à Organização Rei Leão nem ao território de Dimitri Vatler. A frequência sugere uma origem externa, possivelmente vinculada à ilha oculta mencionada pela nova aluna, Kanade. A atividade é intermitente e parece estar sendo mascarada pela própria estrutura piônica da ilha."**
 
 O Slayer olhou para o relógio tático em seu pulso. A noite anterior de Minecraft e consumo massivo de Argent havia deixado um rastro térmico no prédio que ele precisava dissipar antes de realizar qualquer manobra ostensiva.
 
@@ -25476,7 +25476,7 @@ Natsuki bateu a sombrinha no chão, irritada. — Minecraft? Logs de servidor? V
 
 Antes que Natsuki pudesse continuar o interrogatório, a porta da sala foi aberta sem bater — o que, para Natsuki, era um crime imperdoável. Um homem que parecia ter sido esculpido em granito e violência entrou no recinto.
 
-Graças à camuflagem óptica ajustada por Stark e aos filtros piónicos de Tatsuya Shiba, as pessoas comuns viam apenas um homem extremamente alto, vestindo roupas de academia pretas e absurdamente justas. Mas a aura que ele emanava era de puro combate absoluto. Era o **Doom Slayer**.
+Graças à camuflagem óptica ajustada por Stark e aos filtros piônicos de Tatsuya Shiba, as pessoas comuns viam apenas um homem extremamente alto, vestindo roupas de academia pretas e absurdamente justas. Mas a aura que ele emanava era de puro combate absoluto. Era o **Doom Slayer**.
 
 — Precisamos conversar — a voz do Slayer saiu grave e gutural, fazendo as xícaras de porcelana de Natsuki vibrarem sobre a mesa. — É sobre uma das suas alunas.
 
@@ -25512,7 +25512,7 @@ De repente, a conversa foi cortada por um silvo agudo no ar. O céu sobre o pát
 
 ### **A Queda dos Anjos**
 
-Duas estrelas cadentes de luz branca rasgaram as nuvens, aterrissando no pátio com um estrondo metálico. O impacto levantou uma nuvem de poeira e faíscas piónicas. Quando a poeira baixou, a figura de **Kanon Kanase** estava lá, mas suas asas de luz pulsavam de forma instável. Diante dela, um segundo "Anjo Falso" — maior e mais blindado — bloqueava sua saída.
+Duas estrelas cadentes de luz branca rasgaram as nuvens, aterrissando no pátio com um estrondo metálico. O impacto levantou uma nuvem de poeira e faíscas piônicas. Quando a poeira baixou, a figura de **Kanon Kanase** estava lá, mas suas asas de luz pulsavam de forma instável. Diante dela, um segundo "Anjo Falso" — maior e mais blindado — bloqueava sua saída.
 
 ### **O Conflito de Fachada**
 
@@ -25524,7 +25524,7 @@ O leão de ouro e o bicórnio carmesim materializaram-se, rugindo e avançando c
 
 — Akatsuki, saia daí\! — gritou Natsuki, já convocando suas correntes. — Seus Familiares não vão aguentar\!
 
-Ela tinha razão. O anjo inimigo moveu-se com uma velocidade que distorcia a luz. Com dois golpes de energia sólida, as projeções dos Familiares de Kojou foram estraçalhadas como vidro sob pressão. O choque de retorno atingiu Kojou, jogando-o para trás. Antes que ele pudesse se recuperar, o anjo avançou para o **primeiro ataque físico**, descendo como um meteoro com a mão envolta em luz piónica pronta para atravessar o peito de Kojou.
+Ela tinha razão. O anjo inimigo moveu-se com uma velocidade que distorcia a luz. Com dois golpes de energia sólida, as projeções dos Familiares de Kojou foram estraçalhadas como vidro sob pressão. O choque de retorno atingiu Kojou, jogando-o para trás. Antes que ele pudesse se recuperar, o anjo avançou para o **primeiro ataque físico**, descendo como um meteoro com a mão envolta em luz piônica pronta para atravessar o peito de Kojou.
 
 ### **O Banquete do Horror**
 
@@ -25548,11 +25548,11 @@ Natsuki, ao lado do Slayer, olhou para ele com pavor. — Vocês viram tudo isso
 
 O Slayer apenas olhou para o rastro de ozônio no céu. — Nós não interferimos em uma colheita de dados. Agora sabemos como ela se alimenta.
 
-Kojou permaneceu lá embaixo, limpando o sangue do rosto e olhando para as cinzas piónicas que sobraram no concreto. O território da Baluarte tinha acabado de ser palco de um banquete proibido, e o que restou no solo agora pertencia aos laboratórios do 5º andar.
+Kojou permaneceu lá embaixo, limpando o sangue do rosto e olhando para as cinzas piônicas que sobraram no concreto. O território da Baluarte tinha acabado de ser palco de um banquete proibido, e o que restou no solo agora pertencia aos laboratórios do 5º andar.
 
 # **Capítulo 41: O Veredito do Slayer e a Biometria do Medo**
 
-Enquanto as cinzas piónicas do anjo devorado ainda eram aspiradas por drones de contenção da Equipe Mike, Natsuki Minamiya não perdeu tempo. Com um movimento de sua sombrinha, ela convocou **Astarte**. O homúnculo de olhos inexpressivos materializou-se ao seu lado, seus sensores internos já tentando processar a torrente de dados residuais deixada pela batalha.
+Enquanto as cinzas piônicas do anjo devorado ainda eram aspiradas por drones de contenção da Equipe Mike, Natsuki Minamiya não perdeu tempo. Com um movimento de sua sombrinha, ela convocou **Astarte**. O homúnculo de olhos inexpressivos materializou-se ao seu lado, seus sensores internos já tentando processar a torrente de dados residuais deixada pela batalha.
 
 — Astarte, execute uma varredura completa. Identifique a origem daquela frequência — ordenou Natsuki, antes de marchar em direção ao elevador do Prédio 704\. — Vamos para o 5º andar. Eu quero respostas agora.
 
@@ -25564,7 +25564,7 @@ Natsuki entrou no laboratório como um furacão, mas parou abruptamente ao ver o
 
 — Vocês ficaram assistindo\! — disparou Natsuki, sua voz ecoando entre os equipamentos caros. — O Akatsuki quase foi perfurado por um constructo divino e vocês trataram aquilo como um experimento de biologia\! Por que não interviram? Com a sua força, você poderia ter imobilizado os dois em segundos\!
 
-O Slayer não se virou imediatamente. Astarte deu um passo à frente, sua voz monótona quebrando o silêncio: — "Aviso: Nível de radiação piónica no ambiente é estável, porém... a aura do indivíduo de armadura verde causa um erro de leitura nos meus sensores de perigo. Erro: Medo detectado em nível sistêmico."
+O Slayer não se virou imediatamente. Astarte deu um passo à frente, sua voz monótona quebrando o silêncio: — "Aviso: Nível de radiação piônica no ambiente é estável, porém... a aura do indivíduo de armadura verde causa um erro de leitura nos meus sensores de perigo. Erro: Medo detectado em nível sistêmico."
 
 O Slayer finalmente girou o corpo, sua silhueta massiva bloqueando a luz do monitor.
 
@@ -25666,7 +25666,7 @@ O grupo olhou para onde Kojou apontava. Atrás dos Jaegers convencionais, que j�
 
 O Slayer ignorou o espanto de Natsuki e Sayaka, focando-se no cronograma tático projetado em seu braço.
 
-— Vão se trocar — comandou o Slayer, sua voz ecoando pelo hangar metálico. — Stark deixou uniformes térmicos de combate nos alojamentos. Vai demorar um pouco para cruzarmos o setor piónico da Magus Craft e não quero ninguém reclamando que está molhado ou com frio quando chegarmos à ilha.
+— Vão se trocar — comandou o Slayer, sua voz ecoando pelo hangar metálico. — Stark deixou uniformes térmicos de combate nos alojamentos. Vai demorar um pouco para cruzarmos o setor piônico da Magus Craft e não quero ninguém reclamando que está molhado ou com frio quando chegarmos à ilha.
 
 Natsuki olhou para Yukina e Sayaka, que pareciam estar em um transe de choque cultural. Elas eram as maiores guerreiras da Organização Rei Leão, mas ali, dentro de um submarino que carregava sete deuses de metal e carne, elas se sentiam como crianças em um museu de gigantes.
 
@@ -25909,7 +25909,7 @@ Magasaka riu, apontando para Kanon. — Vocês acham que armas de fogo podem par
 
 ### **A Intervenção do Slayer**
 
-Antes que ele terminasse a ordem, o mundo pareceu congelar. Com uma velocidade que desafiava a física e os olhos humanos, o **Doom Slayer** atravessou a distância entre a base e Magasaka. Em um borrão verde, ele agarrou Kanon pelo pescoço piónico. Ela tentou brilhar, tentou reagir, mas a mão do Slayer era como um buraco negro que engolia sua energia.
+Antes que ele terminasse a ordem, o mundo pareceu congelar. Com uma velocidade que desafiava a física e os olhos humanos, o **Doom Slayer** atravessou a distância entre a base e Magasaka. Em um borrão verde, ele agarrou Kanon pelo pescoço piônico. Ela tentou brilhar, tentou reagir, mas a mão do Slayer era como um buraco negro que engolia sua energia.
 
 — **G-MAN\!** — rugiu o Slayer, chamando o pesquisador interdimensional. — Ela é instável. Mantenha-a em estase profunda até que eu consiga estabilizar o núcleo dela.
 
@@ -25941,7 +25941,7 @@ O rugido do Godzilla, circulando a ilha, serviu como o sinal de início. A Magus
 
 Enquanto a praia se tornava um cenário de dominação absoluta, com as equipes de assalto da Baluarte desarmando os soldados da Magus Craft como se fossem crianças, o clima na floresta tropical da ilha era diferente. O som dos tiros de plasma e dos gritos de Magasaka tornava-se abafado pela vegetação densa.
 
-**La Folia Rihavein** caminhava com determinação, puxando Kojou pelo braço para longe da clareira do churrasco e do olhar atento do Slayer. Ela parou em uma pequena clareira iluminada apenas pelo brilho piónico que restava no ar.
+**La Folia Rihavein** caminhava com determinação, puxando Kojou pelo braço para longe da clareira do churrasco e do olhar atento do Slayer. Ela parou em uma pequena clareira iluminada apenas pelo brilho piônico que restava no ar.
 
 — Precisamos conversar, Kojou Akatsuki — disse ela, virando-se para ele. A seriedade em seu rosto contrastava com o caos festivo de poucos minutos atrás. — A Kanase foi levada para estase, mas o poder que ela liberou ainda está flutuando em Itogami. A Magus Craft não era o único perigo. Para salvar aquela garota de verdade e estabilizar o que eles fizeram, você precisa de mais poder. Você precisa do seu próximo familiar.
 
@@ -26003,7 +26003,7 @@ Kojou sentiu um calafrio, mas não de medo, e sim de uma estranha satisfação. 
 
 ### **O Retorno e a Redenção**
 
-Quando voltaram para a zona central, perto do portal interdimensional, o cenário era de ordem e vitória. O caos da batalha havia sido substituído pela eficiência fria da Baluarte. As unidades de elite guardavam o perímetro, e o G-Man estava terminando de ajustar os parâmetros de estabilização em uma cápsula de vidro piónico.
+Quando voltaram para a zona central, perto do portal interdimensional, o cenário era de ordem e vitória. O caos da batalha havia sido substituído pela eficiência fria da Baluarte. As unidades de elite guardavam o perímetro, e o G-Man estava terminando de ajustar os parâmetros de estabilização em uma cápsula de vidro piônico.
 
 Dentro da cápsula, **Kanase Kanon** estava acordada. Ela não brilhava mais com a luz instável e violenta de antes; suas asas haviam se recolhido e sua aura estava calma, ancorada por uma frequência de segurança que Stark e Shiba haviam programado.
 
@@ -26029,7 +26029,7 @@ Kojou, Yukina, Sayaka e La Folia atravessaram o portal logo em seguida. Em um pi
 
 Kojou guiou o grupo pelos andares residenciais até uma suíte que Stark havia preparado pessoalmente. O quarto era uma mistura de luxo clássico com tecnologia de ponta, digno de uma princesa que agora era aliada da maior força do multiverso.
 
-— Este é o seu quarto, La Folia — disse Kojou, abrindo a porta automática. — Tem de tudo: sistema de defesa piónica, Wi-Fi transdimensional e... bem, se precisar de alguma coisa, é só chamar o VEGA.
+— Este é o seu quarto, La Folia — disse Kojou, abrindo a porta automática. — Tem de tudo: sistema de defesa piônica, Wi-Fi transdimensional e... bem, se precisar de alguma coisa, é só chamar o VEGA.
 
 La Folia analisou o ambiente com um sorriso satisfeito. Ela se virou para Kojou, aproximando-se o suficiente para que apenas ele ouvisse: — É perfeito. E tente não entrar aqui enquanto eu estiver dormindo, Quarto Progenitor. Eu sei que você é um cavalheiro, mas não quero que a Himeragi-san tenha um ataque de nervos.
 
@@ -26147,7 +26147,7 @@ Kojou olhou para o **Slayer**, que estava encostado em uma viga de aço, limpand
 
 — Slayer... uma amiga de infância, a Yuuma, está chegando. Ela não tem para onde ir. Tem problema se ela ficar aqui no 704?
 
-O Slayer levantou a viseira levemente, processando a ficha criminal e a assinatura piónica de Yuuma em milésimos de segundo através do VEGA. — Ela pode ficar. O prédio tem espaço e protocolos de segurança para "civis" especiais. Mas escute bem, Akatsuki: não traga o **Yaze** nem a **Asagi** para dentro dos andares operacionais ainda.
+O Slayer levantou a viseira levemente, processando a ficha criminal e a assinatura piônica de Yuuma em milésimos de segundo através do VEGA. — Ela pode ficar. O prédio tem espaço e protocolos de segurança para "civis" especiais. Mas escute bem, Akatsuki: não traga o **Yaze** nem a **Asagi** para dentro dos andares operacionais ainda.
 
 Kojou assentiu. Ele sabia que o segredo da Baluarte, com o Godzilla no porão e o Coringa no 5º andar, seria demais para a mente de Asagi processar sem um colapso.
 
@@ -26315,7 +26315,7 @@ O que Kou não percebia, envolto em seu delírio de grandeza, era um zumbido qua
 
 A quilômetros dali, no **Prédio 704**, uma tela holográfica gigante no laboratório de Tony Stark brilhou em vermelho.
 
-— "Senhor, detectei uma anomalia piónica de alta frequência nas ruínas da igreja do Setor Sul," — informou a voz sintética de J.A.R.V.I.S. — "Parece ser um ritual de conversão de matéria orgânica para mercúrio piónico."
+— "Senhor, detectei uma anomalia piônica de alta frequência nas ruínas da igreja do Setor Sul," — informou a voz sintética de J.A.R.V.I.S. — "Parece ser um ritual de conversão de matéria orgânica para mercúrio piônico."
 
 Stark, que estava ajustando os propulsores de uma nova armadura, parou o que estava fazendo. — Deixe-me adivinhar: o vilão da semana achou que Itogami é terra sem lei? Jogue a imagem nos drones de reconhecimento invisíveis.
 
@@ -26359,7 +26359,7 @@ Nina sabia que a morte era iminente para ambas. Se Asagi morresse, o ritual de K
 
 — *Asagi... aguente firme...* — a voz de Nina ecoou apenas na mente da garota.
 
-A essência de Nina mergulhou diretamente no ferimento aberto no peito de Asagi. No momento em que se fundiram, uma onda de choque de energia piónica varreu a igreja, jogando Yukina e Kojou para trás.
+A essência de Nina mergulhou diretamente no ferimento aberto no peito de Asagi. No momento em que se fundiram, uma onda de choque de energia piônica varreu a igreja, jogando Yukina e Kojou para trás.
 
 Onde antes havia um ferimento fatal, surgiu um **Orbe Vermelho** brilhante e pulsante, cravado exatamente no centro do esterno de Asagi. O orbe selou a carne, parando o sangramento instantaneamente, mas a um custo terrível: as duas consciências agora estavam presas em um único corpo. Asagi abriu os olhos, que brilharam por um segundo em um tom escarlate sobrenatural, antes de desmaiar sob o peso da fusão.
 
@@ -26391,7 +26391,7 @@ Kou Amatsuka, sentindo pela primeira vez que sua "imortalidade" era uma piada, t
 
 Kojou apontou para a massa prateada com um olhar gélido. — **Quebre.**
 
-O dragão de cristal disparou um sopro de energia piónica absoluta. Onde o raio tocava, a temperatura caía para o zero absoluto instantaneamente. A estrutura molecular do mercúrio de Kou foi paralisada. O metal líquido não apenas parou de se mover; ele foi transformado em um vidro quebradiço e sem vida.
+O dragão de cristal disparou um sopro de energia piônica absoluta. Onde o raio tocava, a temperatura caía para o zero absoluto instantaneamente. A estrutura molecular do mercúrio de Kou foi paralisada. O metal líquido não apenas parou de se mover; ele foi transformado em um vidro quebradiço e sem vida.
 
 Em um piscar de olhos, o dragão bateu suas caudas de cristal contra o chão. A vibração foi calculada para atingir a frequência de ressonância do mercúrio congelado.
 
@@ -26419,7 +26419,7 @@ O **Batman** saltou, seu manto negro se abrindo como as asas de um demônio guar
 
 Wanda Maximoff não precisou de aparelhos. Ela flutuou até o corpo de Asagi, suas mãos movendo-se em padrões complexos enquanto fios de energia vermelha envolviam o orbe cravado no peito da garota.
 
-— O dano tecidual foi severo, mas a fusão é o que a mantém viva — Wanda disse, sua voz tensa. — A consciência da Nina está agindo como um marcapasso piónico, forçando o coração da Asagi a bater. Mas a energia do orbe é instável; é como uma bomba de rejeição alquímica. Se não agirmos rápido, a alma da Nina vai ser consumida pela biologia da Asagi.
+— O dano tecidual foi severo, mas a fusão é o que a mantém viva — Wanda disse, sua voz tensa. — A consciência da Nina está agindo como um marcapasso piônico, forçando o coração da Asagi a bater. Mas a energia do orbe é instável; é como uma bomba de rejeição alquímica. Se não agirmos rápido, a alma da Nina vai ser consumida pela biologia da Asagi.
 
 O Batman, movendo-se com a eficiência de uma máquina, acionou uma maca magnética de transporte. Com movimentos precisos, ele estabilizou a coluna de Asagi e a fixou na plataforma.
 
@@ -26429,7 +26429,7 @@ O Batman, movendo-se com a eficiência de uma máquina, acionou uma maca magnét
 
 Assim que as comportas se fecharam, o transporte disparou em direção à silhueta massiva do Prédio 704\. Dentro da nave, o rádio tático estalou com a voz grave e autoritária do **Doom Slayer**, que já monitorava tudo da sala de comando.
 
-— **Andar 5 preparado** — ecoou a voz do Slayer, vibrando pelo sistema de comunicação. — Tony Stark e Tatsuya Shiba já estão em posição. O tanque de regeneração está online e as frequências de dessonância piónica foram calibradas.
+— **Andar 5 preparado** — ecoou a voz do Slayer, vibrando pelo sistema de comunicação. — Tony Stark e Tatsuya Shiba já estão em posição. O tanque de regeneração está online e as frequências de dessonância piônica foram calibradas.
 
 Kojou, sentado no banco de metal, apertava os punhos. O medo de perder sua melhor amiga era a única coisa que superava sua fúria anterior.
 
@@ -26441,7 +26441,7 @@ O transporte inclinou-se bruscamente para o pouso. Asagi, no centro da cabine, b
 
 # **Capítulo 65: O Banho no 704 e o Véu do Esquecimento**
 
-A operação no 5º andar foi um triunfo da ciência impossível e da magia caótica. Sob as luzes cirúrgicas de Stark, o orbe vermelho foi extraído com a precisão de um desincronizador piónico, enquanto a **Feiticeira Escarlate** usava fios de realidade para tecer um novo invólucro físico para Nina. Horas depois, o buraco no peito de Asagi estava fechado, mas o trauma ainda estava gravado em sua pele.
+A operação no 5º andar foi um triunfo da ciência impossível e da magia caótica. Sob as luzes cirúrgicas de Stark, o orbe vermelho foi extraído com a precisão de um desincronizador piônico, enquanto a **Feiticeira Escarlate** usava fios de realidade para tecer um novo invólucro físico para Nina. Horas depois, o buraco no peito de Asagi estava fechado, mas o trauma ainda estava gravado em sua pele.
 
 Kojou a levou para o seu quarto privado no Prédio 704\. Asagi estava em choque, coberta por uma mistura de fluidos médicos regenerativos e os resquícios do sangue prateado de Kou. Ela tremia violentamente, sentindo-se imunda, como se o metal líquido ainda estivesse rastejando sob seus poros.
 
@@ -26483,7 +26483,7 @@ Kojou sentiu um calafrio. O treinamento do Slayer e os instintos aguçados pelo 
 
 Assim que cruzaram a fronteira para o Lago Kannawa, a atmosfera mudou. O Templo Kamioda não era mais um refúgio familiar; era uma fortaleza.
 
-Assim que Nagisa entrou no salão principal, as portas se selaram com runas de contenção piónica de alto nível. Gajou parou no corredor, bloqueado por duas figuras conhecidas: **Yuiri Hiba** e **Shio Hikawa**, as Sword Shamans da Organização Rei Leão.
+Assim que Nagisa entrou no salão principal, as portas se selaram com runas de contenção piônica de alto nível. Gajou parou no corredor, bloqueado por duas figuras conhecidas: **Yuiri Hiba** e **Shio Hikawa**, as Sword Shamans da Organização Rei Leão.
 
 — O que significa isso?\! — gritou Gajou, mas sua voz vacilou quando sua própria mãe, **Hisano Akatsuki**, surgiu das sombras.
 
@@ -26495,7 +26495,7 @@ Gajou tentou reagir, mas foi rapidamente contido pelas técnicas de Shio. Ele pe
 
 No Prédio 704, Kojou estava na sala de treinamento quando o sinal de GPS oculto que o Batman havia instalado no celular de Nagisa ficou vermelho e desapareceu.
 
-Um segundo depois, a voz de **J.A.R.V.I.S.** ecoou por todo o andar: — *Senhor Akatsuki, detectei uma anomalia de energia piónica no Lago Kannawa. O sinal da Senhorita Nagisa foi forçadamente interrompido por uma barreira de classe Proibida.*
+Um segundo depois, a voz de **J.A.R.V.I.S.** ecoou por todo o andar: — *Senhor Akatsuki, detectei uma anomalia de energia piônica no Lago Kannawa. O sinal da Senhorita Nagisa foi forçadamente interrompido por uma barreira de classe Proibida.*
 
 Kojou parou o soco no ar. Seus olhos brilharam em um escarlate tão intenso que as luzes do laboratório oscilaram. Ele não ligou para o pai. Ele não ligou para a política.
 
@@ -26531,7 +26531,7 @@ Kojou parou. Ele não levantou a mão, mas seus olhos brilharam com um carmesim 
 
 — **Diplomacia acabou quando eles tocaram nela.** — Kojou deu um passo à frente. Ele não invocou um familiar. Ele apenas cerrou o punho e desferiu um soco no ar.
 
-A onda de choque piónica foi tão devastadora que a **Barreira da Prisão**, um espaço dimensional teoricamente inquebrável, **rachou**. O vidro da realidade se estilhaçou. Natsuki foi jogada para trás, seu Cavaleiro desmaterializando-se instantaneamente sob o peso da fúria do Quarto Progenitor.
+A onda de choque piônica foi tão devastadora que a **Barreira da Prisão**, um espaço dimensional teoricamente inquebrável, **rachou**. O vidro da realidade se estilhaçou. Natsuki foi jogada para trás, seu Cavaleiro desmaterializando-se instantaneamente sob o peso da fúria do Quarto Progenitor.
 
 — Foda-se o seu sistema, Natsuki. Eu tentei ser o herói que vocês queriam. Agora, eu vou ser o irmão que a Nagisa precisa. — Kojou passou por ela, as correntes se desfazendo em pó atrás dele.
 
@@ -26561,15 +26561,15 @@ Com um estrondo que sacudiu as fundações de Itogami, centenas de naves cortara
 
 # **Capítulo 68: O Horizonte de Cinzas**
 
-O Lago Kannawa, normalmente um espelho de serenidade rodeado por montanhas, tinha-se tornado um centro de energia piónica instável. O ritual de extração da Avrora estava a começar, liderado por **Shirona Kuraki**, uma das Três Santas. A energia gelada da 12ª Progenitora começava a congelar a superfície da água, mesmo sob o sol da tarde.
+O Lago Kannawa, normalmente um espelho de serenidade rodeado por montanhas, tinha-se tornado um centro de energia piônica instável. O ritual de extração da Avrora estava começando, liderado por **Shirona Kuraki**, uma das Três Santas. A energia gelada da 12ª Progenitora começava a congelar a superfície da água, mesmo sob o sol da tarde.
 
 ### **O Pânico na Sala de Comando**
 
-Dentro do posto avançado da Organização Rei Leão, os técnicos começaram a gritar. Os ecrãs de radar, que antes mostravam apenas o mar vazio, ficaram subitamente saturados de sinais vermelhos.
+Dentro do posto avançado da Organização Rei Leão, os técnicos começaram a gritar. As telas de radar, que antes mostravam apenas o mar vazio, ficaram subitamente saturados de sinais vermelhos.
 
 — Relatório agora\! — ordenou uma das anciãs da Organização.
 
-— Senhora... não entendemos\! — respondeu o operador, com a voz a tremer. — Centenas de assinaturas de calor hipersónicas acabaram de sair de Itogami. Mas não são aviões comerciais... a análise de metal indica tecnologia Stark\! E há mais... algo está a mover-se por baixo da água a 80 nós. É... é massivo\! É do tamanho de uma montanha\!
+— Senhora... não entendemos\! — respondeu o operador, com a voz tremendo. — Centenas de assinaturas de calor hipersônicas acabaram de sair de Itogami. Mas não são aviões comerciais... a análise de metal indica tecnologia Stark\! E há mais... algo está se movendo por baixo da água a 80 nós. É... é massivo\! É do tamanho de uma montanha\!
 
 De repente, um rugido que não vinha dos altifalantes, mas sim das entranhas da terra, sacudiu o templo. O sensor de radiação disparou. **Godzilla acabava de entrar em águas territoriais.**
 
@@ -26577,7 +26577,7 @@ De repente, um rugido que não vinha dos altifalantes, mas sim das entranhas da 
 
 No perímetro do lago, **Yukina Himeragi** e **Sayaka Kirasaka** chegaram exaustas, tendo usado voos de emergência. Elas viram as tropas da JSDF e os Golems em posição de defesa, prontos para "conter" o Quarto Progenitor.
 
-— Parem\! — gritou Himeragi para os comandantes no local. — Vocês têm de cancelar o ritual e libertar a Nagisa agora\! Vocês não sabem o que está a vir\!
+— Parem\! — gritou Himeragi para os comandantes no local. — Vocês têm de cancelar o ritual e libertar a Nagisa agora\! Vocês não sabem o que está vindo\!
 
 — Afasta-te, Shaman — respondeu um oficial da JSDF. — Temos ordens das Três Santas. Se o Akatsuki vier, os nossos Golems e o Wyvern’s Rider irão abatê-lo.
 
@@ -26593,7 +26593,7 @@ No centro da frota, uma cápsula de queda pesada atingiu o solo com a força de 
 
 ### **O Aparecimento do Rei**
 
-Atrás do Slayer, uma figura desceu lentamente, flutuando sobre uma plataforma de gravidade. Kojou Akatsuki, com o seu uniforme de combate negro e os olhos a brilhar com a fúria de mil deuses, olhou diretamente para o templo onde Nagisa estava presa.
+Atrás do Slayer, uma figura desceu lentamente, flutuando sobre uma plataforma de gravidade. Kojou Akatsuki, com o seu uniforme de combate negro e os olhos brilhando com a fúria de mil deuses, olhou diretamente para o templo onde Nagisa estava presa.
 
 Atrás dele, a cabeça colossal de **Godzilla** emergiu das águas do lago, os seus olhos azuis focados nas defesas da Organização. **Kong** saltou de uma nave de transporte, aterrando no topo de um bunker da JSDF e esmagando-o com um único murro.
 
@@ -26601,7 +26601,7 @@ Himeragi e Sayaka caíram de joelhos. Elas viram o Kojou que conheciam — o rap
 
 Kojou olhou para o comando da Organização Rei Leão e a sua voz, amplificada pela tecnologia de Stark e pelo seu próprio poder, ecoou por todo o vale:
 
-— **Eu dei-vos uma oportunidade para viverem. Vocês escolheram a minha irmã. Agora, escolham como querem morrer.**
+— **Eu dei a vocês uma oportunidade para viverem. Vocês escolheram a minha irmã. Agora, escolham como querem morrer.**
 
 # **Capítulo 69: O Teto de Vidro**
 
@@ -26750,7 +26750,7 @@ O retorno da frota da Baluarte a Itogami não foi silencioso. O céu sobre a Ilh
 
 ### **A Chegada do Comandante**
 
-Assim que a rampa da nave capitânia tocou o solo do porto privado do Prédio 704, Kojou saiu carregando Nagisa, seguido por uma fila de mulheres cujas vidas haviam mudado para sempre: **Yukina, Asagi, Sayaka, La Folia, Kanon, Kiriha, Yuiri, Shio** e as outras. Elas olhavam ao redor, vendo soldados da Baluarte em cada esquina, montando torres de defesa piónica.
+Assim que a rampa da nave capitânia tocou o solo do porto privado do Prédio 704, Kojou saiu carregando Nagisa, seguido por uma fila de mulheres cujas vidas haviam mudado para sempre: **Yukina, Asagi, Sayaka, La Folia, Kanon, Kiriha, Yuiri, Shio** e as outras. Elas olhavam ao redor, vendo soldados da Baluarte em cada esquina, montando torres de defesa piônica.
 
 Kojou parou no centro da praça e olhou para o **Doom Slayer**, que estava ao seu lado, imperturbável.
 
@@ -26938,7 +26938,7 @@ Do centro da Arca de Caim, estruturas metálicas colossais começaram a se proje
 
 Cada plataforma era um milagre da engenharia de **Tony Stark**:
 
-* **Sensores de Pulso Piónico:** Capazes de detectar a assinatura mágica de um vampiro ou a vibração de um motor a centenas de milhas de distância.  
+* **Sensores de Pulso Piônico:** Capazes de detectar a assinatura mágica de um vampiro ou a vibração de um motor a centenas de milhas de distância.  
 * **Baterias de Railguns:** Canhões de trilho eletromagnético que não usavam pólvora, mas disparavam projéteis a velocidades de **Mach 7**, capazes de atravessar o casco de um encouraçado e o escudo de um Familiar simultaneamente.
 
 ### **O Pronunciamento do Imperador**
@@ -27582,11 +27582,11 @@ Hajime começou a recuar, saltando sobre as fendas que ele mesmo criara. Ele est
 
 — "Morra de uma vez, Nagumo\!" — sussurrou Hiyama.
 
-Ele deliberadamente alterou a trajetória do seu lançamento de bola de fogo. Em vez de atingir o olho da fera, o projétil explodiu exatamente na plataforma de pedra onde Hajime estava a apoiar o pé para o salto final. O chão desapareceu.
+Ele deliberadamente alterou a trajetória do seu lançamento de bola de fogo. Em vez de atingir o olho da fera, o projétil explodiu exatamente na plataforma de pedra onde Hajime estava apoiando o pé para o salto final. O chão desapareceu.
 
 — "NAGUMO-KUN\!" — o grito de Kaori ecoou enquanto ela via Hajime cair na escuridão infinita do abismo, engolido pelas sombras.
 
-**No Fundo do Abismo** Enquanto caía, o vento assobiando em seus ouvidos, Hajime sentiu a marca em seu braço arder como se metal fundido estivesse a correr por baixo da sua pele. Ele não sentiu medo. No momento em que o impacto com o solo quebrou os seus ossos, ele sentiu uma fúria gélida que não pertencia a um estudante comum.
+**No Fundo do Abismo** Enquanto caía, o vento assobiando em seus ouvidos, Hajime sentiu a marca em seu braço arder como se metal fundido estivesse correndo por baixo da sua pele. Ele não sentiu medo. No momento em que o impacto com o solo quebrou os seus ossos, ele sentiu uma fúria gélida que não pertencia a um estudante comum.
 
 Longe dali, na base costeira da **Baluarte**, o radar tático de alta frequência apitou. O **Doom Slayer**, que estava em pé no hangar de lançamento, levantou a cabeça. O sinal vital de Hajime Nagumo havia acabado de despencar para o ponto zero do mapa de profundidade do labirinto.
 
@@ -28029,7 +28029,7 @@ O pânico se espalhou entre os cavaleiros. Kouki desembainhou sua espada, mas n�
 
 — "Nagumo\! É você? Sou eu, Kouki\!" — gritou o herói para o dispositivo. — "Nós viemos te levar de volta para Heiligh\! Saia daí\!"
 
-O sonar apenas continuou a apitar, ignorando os apelos. A realização de que eles não estavam em uma missão de resgate, mas sim invadindo o território de uma potência superior, começou a se infiltrar na mente de Meld.
+O sonar apenas continuou apitando, ignorando os apelos. A realização de que eles não estavam em uma missão de resgate, mas sim invadindo o território de uma potência superior, começou a se infiltrar na mente de Meld.
 
 **A Decisão de Continuar** Apesar do aviso, a determinação de Kaori e a teimosia de Kouki forçaram o grupo a continuar. Eles precisavam chegar ao 65º andar, o ponto onde tudo mudou. Eles queriam respostas, mas o que encontrariam no fundo do abismo não seria o colega de classe gentil que lembravam.
 
@@ -29246,7 +29246,7 @@ Yuuki não hesitou. "Faça o que for preciso\!"
 
 ### **A Ativação do Slave**
 
-Kyouka ativou a sua técnica: **Slave**. No momento em que a corrente espiritual se prendeu a Yuuki, o mundo pareceu parar. Nas profundezas do espaço, a quilómetros acima das nuvens roxas de Mato, os computadores da **UNSC Infinity** dispararam alertas.
+Kyouka ativou a sua técnica: **Slave**. No momento em que a corrente espiritual se prendeu a Yuuki, o mundo pareceu parar. Nas profundezas do espaço, a quilômetros acima das nuvens roxas de Mato, os computadores da **UNSC Infinity** dispararam alertas.
 
 — *"Assinatura de energia desconhecida detetada. Alvo: Civil Humano. Natureza: Mutação Bio-Espiritual sob comando externo."*
 
@@ -29268,9 +29268,9 @@ Enquanto Kyouka e Yuuki recuperavam o fôlego, um pequeno ponto negro, não maio
 
 Na ponte da Infinity, **Hajime Nagumo** observava as imagens captadas. — "Interessante... um sistema de servidão que aumenta o potencial de combate. Mas eles ainda lutam como amadores."
 
-O Slayer virou as costas para o ecrã. — **"O rapaz tem potencial. Ele aceitou a corrente sem medo. Deixa-os prosseguir. Monitoriza a base deles. Quero saber o quão fortes são estas 'Capitãs' antes de descermos."**
+O Slayer virou as costas para a tela. — **"O rapaz tem potencial. Ele aceitou a corrente sem medo. Deixa-os prosseguir. Monitora a base deles. Quero saber o quão fortes são estas 'Capitãs' antes de descermos."**
 
-Yuuki Wakura acabara de se tornar um escravo em Mato, mas sem saber, ele já era o projeto de interesse principal da força mais poderosa do multiverso. A Baluarte estava a ver tudo.
+Yuuki Wakura acabara de se tornar um escravo em Mato, mas sem saber, ele já era o projeto de interesse principal da força mais poderosa do multiverso. A Baluarte estava vendo tudo.
 
 ## **Capítulo 58: O Zelador e a Gigante – Vigilância sob as Nuvens**
 
@@ -29284,11 +29284,11 @@ No pátio de treinos, **Shushu Suruga** tentava aperfeiçoar a sua habilidade de
 
 Yuuki aproximou-se com uma bandeja de chá e toalhas húmidas. — "Suruga-san, talvez devesses focar na respiração rítmica enquanto cresces. Notei que tu prendes o fôlego quando começas a expandir."
 
-Shushu olhou para ele, surpresa. Ninguém costumava prestar atenção aos detalhes do seu esforço. — "Tu... estavas a ver? Estás a tentar dar dicas a uma oficial, recruta?"
+Shushu olhou para ele, surpresa. Ninguém costumava prestar atenção aos detalhes do seu esforço. — "Tu... estavas vendo? Estás tentando dar dicas a uma oficial, recruta?"
 
-— "Só estou a tentar ser útil", respondeu Yuuki com um sorriso honesto.
+— "Só estou tentando ser útil", respondeu Yuuki com um sorriso honesto.
 
-Ele ajudou-a a alongar os músculos, usando a sua força física incomum para massajar os pontos de tensão nas costas da garota. Shushu corou, mas relaxou. Pela primeira vez, ela via Yuuki não apenas como um "escravo", mas como alguém que realmente se importava com o bem-estar da equipa.
+Ele ajudou-a a alongar os músculos, usando a sua força física incomum para massajar os pontos de tensão nas costas da garota. Shushu corou, mas relaxou. Pela primeira vez, ela via Yuuki não apenas como um "escravo", mas como alguém que realmente se importava com o bem-estar da equipe.
 
 ### **A Sombra Invisível**
 
@@ -29300,15 +29300,15 @@ Lá no alto, camuflado por um campo de distorção ótica que curvava a luz ao s
 
 Na ponte da **UNSC Infinity**, o holograma de **Cortana** apareceu ao lado de Hajime Nagumo. — "Hajime, os dados confirmam: a energia dos 'Pêssegos' deste mundo é volátil. Ela reage ao estado emocional das usuárias. Se as Capitãs perderem o controle emocional, o poder delas pode colapsar."
 
-Hajime, que limpava uma lente da sua nova prótese, olhou para o ecrã que mostrava Yuuki e Shushu. — "Então elas são poderosas, mas instáveis. E o rapaz é o estabilizador. O Slayer tinha razão... ele é o elo mais importante."
+Hajime, que limpava uma lente da sua nova prótese, olhou para a tela que mostrava Yuuki e Shushu. — "Então elas são poderosas, mas instáveis. E o rapaz é o estabilizador. O Slayer tinha razão... ele é o elo mais importante."
 
 ### **O Alerta Silencioso**
 
-O Slayer, que estava a observar o treino de tiro da Equipe Delta num deck inferior, comunicou-se por rádio. — **"Continuem a monitorização. Os Shuukis estão a agrupar-se perto da zona leste. Algo está a atraí-los. Se o 7º Esquadrão for cercado, não intervenham ainda. Quero ver como a Capitã Uzen lida com uma crise real sem o nosso apoio."**
+O Slayer, que estava observando o treino de tiro da Equipe Delta num deck inferior, comunicou-se por rádio. — **"Continuem a monitoramento. Os Shuukis estão se agrupando perto da zona leste. Algo está a atraí-los. Se o 7º Esquadrão for cercado, não intervenham ainda. Quero ver como a Capitã Uzen lida com uma crise real sem o nosso apoio."**
 
 Hajime sorriu. — "Entendido, Slayer. Vamos deixar as crianças brincarem de guerra um pouco mais. Mas avisa o Godzilla para ficar em prontidão. Sinto que a paz neste dormitório não vai durar muito."
 
-Enquanto Yuuki terminava de preparar o jantar para Shushu e as outras, ele sentiu um arrepio na espinha. Ele olhou para o céu roxo de Mato, sentindo que algo imenso — muito maior que qualquer Shuuki — estava a observá-lo com olhos de aço.
+Enquanto Yuuki terminava de preparar o jantar para Shushu e as outras, ele sentiu um arrepio na espinha. Ele olhou para o céu roxo de Mato, sentindo que algo imenso — muito maior que qualquer Shuuki — estava observando-o com olhos de aço.
 
 ## **Capítulo 59: O Prenúncio no Horizonte e o Pesadelo de Kyouka**
 
@@ -29320,7 +29320,7 @@ Antes de atravessar a fenda de volta para o mundo humano, **Yuuki Wakura** não 
 
 Kyouka olhou para o céu. Os seus sentidos apurados de Capitã não detetavam nada, nem mesmo o rasto de um Shuuki voador. — "Deves estar cansado. Mato prega partidas à mente de quem não tem poderes de Pêssego. Vamos, o portal para o Japão está pronto. Precisas de ar puro."
 
-Yuuki acenou positivamente, mas antes de entrar na fenda, deu uma última olhadela para trás. Lá no alto, escondida atrás de uma dobra dimensional gerada por inteligência artificial, a **UNSC Infinity** mantinha os seus canhões MAC prontos. O **Doom Slayer** observava o rapaz pelo monitor térmico. — **"Ele está a começar a sentir-nos"**, murmurou o Slayer.
+Yuuki acenou positivamente, mas antes de entrar na fenda, deu uma última olhadela para trás. Lá no alto, escondida atrás de uma dobra dimensional gerada por inteligência artificial, a **UNSC Infinity** mantinha os seus canhões MAC prontos. O **Doom Slayer** observava o rapaz pelo monitor térmico. — **"Ele está começando a sentir-nos"**, murmurou o Slayer.
 
 ### **O Retorno ao Japão**
 
@@ -29340,7 +29340,7 @@ Ela descreveu o massacre. Como as casas foram reduzidas a cinzas e como ela viu 
 
 Yuuki olhou para as mãos de Kyouka, que tremiam ligeiramente de fúria contida. Ele deu um passo à frente e, com uma seriedade que surpreendeu a Capitã, respondeu: — "Eu estarei lá, Kyouka. Não importa o tamanho desse monstro. Se ele aparecer, nós vamos derrubá-lo. Eu prometo."
 
-Kyouka olhou para Yuuki e sentiu uma ponta de esperança que não sentia há anos. Mal sabiam eles que, nos registos da Baluarte, o **Onihorn** já estava marcado com um X vermelho. Se aquele monstro cruzasse o caminho da Hegemonia, não restaria nada dele para contar a história.
+Kyouka olhou para Yuuki e sentiu uma ponta de esperança que não sentia há anos. Mal sabiam eles que, nos registros da Baluarte, o **Onihorn** já estava marcado com um X vermelho. Se aquele monstro cruzasse o caminho da Hegemonia, não restaria nada dele para contar a história.
 
 ## **Capítulo 60: Laços de Sangue e Chuva de Fogo**
 
@@ -29350,25 +29350,25 @@ O cenário na dimensão de Mato era de puro pânico. **Yuuki Wakura**, transform
 
 ### **O Momento Crítico**
 
-Aoba avançou com uma velocidade que as Capitãs não conseguiram acompanhar. Ela agarrou Yuuki, olhando-o nos olhos com uma mistura de saudade e selvajaria. Kyouka, vendo o seu subordinado em perigo e percebendo que a sua habilidade *Slave* estava a chegar ao limite, tomou uma decisão drástica.
+Aoba avançou com uma velocidade que as Capitãs não conseguiram acompanhar. Ela agarrou Yuuki, olhando-o nos olhos com uma mistura de saudade e selvajaria. Kyouka, vendo o seu subordinado em perigo e percebendo que a sua habilidade *Slave* estava chegando ao limite, tomou uma decisão drástica.
 
 Com um movimento rápido da sua lâmina, Kyouka **cortou o próprio cabelo**, um ato simbólico de sacrifício de energia para libertar Yuuki do pacto momentaneamente e permitir que ele recuasse antes de ser consumido pela influência da forma Shuuki.
 
 — "Yuuki\! Recua agora\!", gritou Kyouka, caindo de joelhos pela exaustão.
 
-Mas a horda de milhares de Shuukis estava a fechar o cerco. As garotas do 7º Esquadrão estavam prontas para um último esforço desesperado, crentes que aquele seria o fim. Elas não sabiam que, acima das nuvens roxas, a **Baluarte** tinha decidido que a observação terminou.
+Mas a horda de milhares de Shuukis estava fechando o cerco. As garotas do 7º Esquadrão estavam prontas para um último esforço desesperado, crentes que aquele seria o fim. Elas não sabiam que, acima das nuvens roxas, a **Baluarte** tinha decidido que a observação terminou.
 
 ### **A Chegada da Baluarte**
 
-O céu de Mato não apenas escureceu; ele tremeu. O som de motores a jato supersónicos rasgou o ar.
+O céu de Mato não apenas escureceu; ele tremeu. O som de motores a jato supersônicos rasgou o ar.
 
-— **"Aqui é a Equipe Delta. Iniciando suporte de fogo. Saiam da zona de impacto\!"**, a voz de **Hajime Nagumo** ecoou por todos os rádios das Capitãs, sobrepondo-se às frequências do Corpo Antidemónio.
+— **"Aqui é a Equipe Delta. Iniciando suporte de fogo. Saiam da zona de impacto\!"**, a voz de **Hajime Nagumo** ecoou por todos os rádios das Capitãs, sobrepondo-se às frequências do Corpo Antidemônio.
 
 Dois **Pelicans** da Baluarte mergulharam das nuvens em alta velocidade. As metralhadoras laterais de calibre grosso começaram a cantar, criando um corredor de morte que despedaçava centenas de Shuukis em segundos. O fogo era tão intenso que o chão de Mato começou a vitrificar.
 
 ### **O Resgate**
 
-Um dos Pelicans pairou a poucos metros do solo, criando um vendaval de poeira. A rampa traseira abriu-se, revelando o **Doom Slayer** com a sua metralhadora giratória preparada e **Hajime** com o seu braço protético a brilhar em carmesim.
+Um dos Pelicans pairou a poucos metros do solo, criando um vendaval de poeira. A rampa traseira abriu-se, revelando o **Doom Slayer** com a sua metralhadora giratória preparada e **Hajime** com o seu braço protético brilhando em carmesim.
 
 — **"SUBAM AGORA\!"**, ordenou o Slayer, a sua voz trovejando acima do caos.
 
@@ -29388,7 +29388,7 @@ O interior do Pelican era um ambiente de metal frio, cheirando a óleo hidráuli
 
 Subitamente, um sinal sonoro agudo ecoou e a pesada rampa de liga de titânio começou a subir com um zumbido hidráulico implacável.
 
-— "Esperem\! O que estão a fazer?\!" — Kyouka levantou-se num salto, a mão instintivamente buscando o cabo da sua espada, embora estivesse exausta. — "Ainda estamos em Mato\! Se fecharem a rampa agora, como vamos ver o caminho de volta para o portal terrestre?"
+— "Esperem\! O que estão fazendo?\!" — Kyouka levantou-se num salto, a mão instintivamente buscando o cabo da sua espada, embora estivesse exausta. — "Ainda estamos em Mato\! Se fecharem a rampa agora, como vamos ver o caminho de volta para o portal terrestre?"
 
 Yuuki também se aproximou, confuso. — "A capitã tem razão\! O ar de Mato é respirável, não precisam selar a nave assim tão cedo\!"
 
@@ -29396,13 +29396,13 @@ O **Doom Slayer** não se moveu. Ele permanecia estático, uma estátua de armad
 
 — "Sentem-se e segurem-se. A partir deste ponto, a pressão atmosférica cai 15% a cada dez segundos."
 
-— "Do que é que estás a falar?" — Shushu interveio, os olhos arregalados. — "Nós estamos apenas a subir... não estamos a sair do mundo\!"
+— "Do que é que estás falando?" — Shushu interveio, os olhos arregalados. — "Nós estamos apenas subindo... não estamos saindo do mundo\!"
 
-— "Errado," disse **Hajime Nagumo**, surgindo das sombras da cabine de pilotagem enquanto guardava uma de suas pistolas personalizadas. Ele apontou para um pequeno monitor na parede lateral do Pelican. — "Vocês acham que Mato é uma dimensão infinita. Nós medimos. É um satélite dimensional. E neste momento, estamos a atravessar a exosfera."
+— "Errado," disse **Hajime Nagumo**, surgindo das sombras da cabine de pilotagem enquanto guardava uma de suas pistolas personalizadas. Ele apontou para um pequeno monitor na parede lateral do Pelican. — "Vocês acham que Mato é uma dimensão infinita. Nós medimos. É um satélite dimensional. E neste momento, estamos atravessando a exosfera."
 
-No monitor, as garotas viram uma imagem que as fez perder o fôlego. O horizonte de Mato começou a curvar-se. O céu, que antes era de um roxo doentio, estava a tornar-se negro, salpicado por estrelas mais brilhantes do que qualquer uma que já tivessem visto no Japão.
+No monitor, as garotas viram uma imagem que as fez perder o fôlego. O horizonte de Mato começou a curvar-se. O céu, que antes era de um roxo doentio, estava se tornando negro, salpicado por estrelas mais brilhantes do que qualquer uma que já tivessem visto no Japão.
 
-— "O oxigênio acabou há três mil metros," continuou o Slayer, sua voz rouca e gutural fazendo o peito de Yuuki vibrar. — "Se a rampa estivesse aberta, os vossos pulmões teriam colapsado. Bem-vindos ao vácuo."
+— "O oxigênio acabou há três mil metros," continuou o Slayer, sua voz rouca e gutural fazendo o peito de Yuuki vibrar. — "Se a rampa estivesse aberta, os seus pulmões teriam colapsado. Bem-vindos ao vácuo."
 
 Um solavanco violento sacudiu o Pelican. Elas sentiram o peso de seus corpos aumentar cinco vezes enquanto a nave vencia a gravidade final.
 
@@ -31483,7 +31483,7 @@ O silêncio que se seguiu foi quebrado por um som que não se ouvia naquela casa
 
 — "Vai ser um problema mesmo," — concordou Benio, pegando um ohagi e dando uma mordida pequena. — "Como vamos explicar que o nosso 'guia turístico' era um Spartan de dois metros de altura e que o nosso 'hotel' era uma nave de guerra em órbita?"
 
-Os dois continuaram a rir, imaginando as perguntas absurdas dos colegas. O peso no peito ainda estava lá, a saudade de Sae era uma ferida aberta, mas pela primeira vez, eles conseguiam respirar sem sentir que estavam sufocando. O instinto de guerreiro, que fora abafado pela dor, começou a latejar novamente sob a pele.
+Os dois continuaram rindo, imaginando as perguntas absurdas dos colegas. O peso no peito ainda estava lá, a saudade de Sae era uma ferida aberta, mas pela primeira vez, eles conseguiam respirar sem sentir que estavam sufocando. O instinto de guerreiro, que fora abafado pela dor, começou a latejar novamente sob a pele.
 
 #### **A Vigilância do Comandante**
 
@@ -32654,7 +32654,7 @@ Lindow, Soma e Sakura se aproximaram, guardando suas armas em silêncio. A arrog
 
 ### **Capítulo 7: Alianças de Ferro e Ciência Proibida**
 
-O pátio da Sede do Extremo Oriente, outrora um local de desespero, agora era um cenário de ocupação divina. A **UNSC Infinity** continuava a pairar acima, um continente de metal que desafiava a gravidade e a lógica.
+O pátio da Sede do Extremo Oriente, outrora um local de desespero, agora era um cenário de ocupação divina. A **UNSC Infinity** continuava pairando acima, um continente de metal que desafiava a gravidade e a lógica.
 
 #### **O Pedido de Sakaki**
 
@@ -33116,7 +33116,7 @@ Lenka caminhou pelos corredores metálicos até seu dormitório. Ele não tirou 
 
 Ele deitou-se na cama, olhando para o teto, enquanto as imagens dos displays da Baluarte ainda passavam legendas táticas e dados de recuperação de solo em sua visão periférica. A promessa do Slayer de "trazer a grama de volta" era a única coisa que o mantinha calmo.
 
-O capítulo termina com Lenka fechando os olhos, mergulhando em um sono pesado, enquanto do lado de fora, a vigilância da *Infinity* continuava a brilhar no céu noturno, como uma estrela que a Fenrir não podia controlar.
+O capítulo termina com Lenka fechando os olhos, mergulhando em um sono pesado, enquanto do lado de fora, a vigilância da *Infinity* continuava brilhando no céu noturno, como uma estrela que a Fenrir não podia controlar.
 
 ### **Capítulo 20: O Eco do Passado e a Fuga na Noite**
 
@@ -33841,7 +33841,7 @@ O deserto, antes um vazio silencioso, transformou-se num cenário de eficiência
 
 #### **Coleta e Eficiência**
 
-No solo, os God Eaters da Fenrir moviam-se entre os Aragamis paralisados. O som de lâminas a cortar a carne e o brilho dos núcleos a serem extraídos dominavam o ambiente. **Lindow Amamiya** liderava a linha de frente, movendo-se com uma rapidez que deixava os recrutas impressionados. Ele não estava apenas a matar; estava a orquestrar a colheita para garantir que o contador subisse sem pausas.
+No solo, os God Eaters da Fenrir moviam-se entre os Aragamis paralisados. O som de lâminas a cortar a carne e o brilho dos núcleos a serem extraídos dominavam o ambiente. **Lindow Amamiya** liderava a linha de frente, movendo-se com uma rapidez que deixava os recrutas impressionados. Ele não estava apenas matando; estava orquestrando a colheita para garantir que o contador subisse sem pausas.
 
 — "Mantenham o perímetro\! Não deixem nenhum destes rastejadores recuperar do choque\!" — gritava Lindow, enquanto a sua God Arc devorava o núcleo de um Ogretail.
 
@@ -33849,21 +33849,21 @@ No solo, os God Eaters da Fenrir moviam-se entre os Aragamis paralisados. O som 
 
 Enquanto a coleta acontecia, o **Dispositivo de Orientação** central pulsava ritmicamente, emitindo ondas de atração que mantinham os Aragamis locais focados na zona de abate. Contudo, alguns grupos de Aragamis mais resistentes, como os Cocoon Maidens de elite, tentavam atacar o dispositivo para interromper o sinal.
 
-**Alisa**, posicionada num ponto elevado, servia como o escudo invisível do dispositivo. Sob a vigilância de Oguruma (que acreditava ter o controlo sobre ela), ela disparava com uma precisão gélida. Graças ao treino de Dante, a sua capacidade de ignorar as distrações era absoluta. Cada tiro de suporte impedia que os Aragamis se aproximassem do equipamento vital.
+**Alisa**, posicionada num ponto elevado, servia como o escudo invisível do dispositivo. Sob a vigilância de Oguruma (que acreditava ter o controle sobre ela), ela disparava com uma precisão gélida. Graças ao treino de Dante, a sua capacidade de ignorar as distrações era absoluta. Cada tiro de suporte impedia que os Aragamis se aproximassem do equipamento vital.
 
 #### **Monitorização e Tensão**
 
 Na base de comando, o clima era de vigilância total. **Lenka** coordenava os fluxos de movimento dos God Eaters, garantindo que ninguém ficasse isolado. **Iroha** mantinha a comunicação com a Sede, enquanto **Annette** permanecia imóvel, com a mão sobre a consola holográfica, sentindo as vibrações do solo.
 
-— "Contador em 120 núcleos," — informou Lenka, a sua voz calma contrastando com o caos exterior. — "A taxa de sucesso está acima do esperado. Mas a densidade de Aragamis no setor norte está a aumentar."
+— "Contador em 120 núcleos," — informou Lenka, a sua voz calma contrastando com o caos exterior. — "A taxa de sucesso está acima do esperado. Mas a densidade de Aragamis no setor norte está aumentando."
 
-O Slayer, atrás deles, observava os gráficos de energia. Ele sabia que esta facilidade inicial era apenas a "limpeza" antes da verdadeira tempestade. A Baluarte mantinha-se em reserva, as equipas **ALFA a PAPA** prontas dentro da *Infinity* ou em pontos estratégicos, apenas a observar. Eles tinham ordens para não intervir a menos que a Fenrir perdesse o controlo, para evitar que o seu armamento pesado destruísse os núcleos necessários para a Aegis.
+O Slayer, atrás deles, observava os gráficos de energia. Ele sabia que esta facilidade inicial era apenas a "limpeza" antes da verdadeira tempestade. A Baluarte mantinha-se em reserva, as equipes **ALFA a PAPA** prontas dentro da *Infinity* ou em pontos estratégicos, apenas observando. Eles tinham ordens para não intervir a menos que a Fenrir perdesse o controle, para evitar que o seu armamento pesado destruísse os núcleos necessários para a Aegis.
 
 #### **O Prenúncio do Desvio**
 
-O contador chega aos **150**. Lindow limpa o sangue da sua face e olha para o horizonte, onde a poeira começa a subir de forma diferente. O sinal dos dispositivos de orientação parece estar a ser desafiado por algo natural... ou algo plantado.
+O contador chega aos **150**. Lindow limpa o sangue da sua face e olha para o horizonte, onde a poeira começa a subir de forma diferente. O sinal dos dispositivos de orientação parece estar sendo desafiado por algo natural... ou algo plantado.
 
-— "Lindow, prepara-te," — disse Lenka pelo rádio. — "Estamos quase a atingir a marca crítica no setor dos Vajras."
+— "Lindow, prepara-te," — disse Lenka pelo rádio. — "Estamos quase atingindo a marca crítica no setor dos Vajras."
 
 Lindow apenas assentiu, sentindo o ar ficar subitamente mais frio. A verdadeira face da Operação Meteoro estava prestes a revelar-se.
 
@@ -33879,11 +33879,11 @@ Não era o sinal padrão. Era o dispositivo oculto na região **Noroeste**, camu
 
 #### **O Alerta de Annette**
 
-Na base de campo, **Annette** parou subitamente. O seu corpo ficou tenso e as marcas Argent no seu pescoço brilharam com um tom arroxeado. Ela não estava a olhar para os monitores, mas sim para o horizonte, na direção do vento.
+Na base de campo, **Annette** parou subitamente. O seu corpo ficou tenso e as marcas Argent no seu pescoço brilharam com um tom arroxeado. Ela não estava olhando para os monitores, mas sim para o horizonte, na direção do vento.
 
-— "Pai... eles estão a mover-se," — murmurou Annette, a sua voz carregada de uma vibração estranha. — "Os Vajras... eles abandonaram a carne. Estão a ignorar os dispositivos locais. Estão todos a convergir para o Noroeste."
+— "Pai... eles estão se movendo," — murmurou Annette, a sua voz carregada de uma vibração estranha. — "Os Vajras... eles abandonaram a carne. Estão ignorando os dispositivos locais. Estão todos convergindo para o Noroeste."
 
-**Lenka** rapidamente ajustou os filtros do radar. — "Ela tem razão\! Uma matilha massiva de assinaturas de classe Vajra rompeu a formação de cerco. Eles não estão a fugir, estão a caçar algo naquela direção\!"
+**Lenka** rapidamente ajustou os filtros do radar. — "Ela tem razão\! Uma matilha massiva de assinaturas de classe Vajra rompeu a formação de cerco. Eles não estão fugindo, estão caçando algo naquela direção\!"
 
 #### **Tensão na Sede: O Questionamento**
 
@@ -33893,11 +33893,11 @@ A anomalia não passou despercebida por **Tsubaki**. Ela viu as assinaturas de r
 
 Tsubaki virou-se para o monitor onde o **Dr. Paylor Sakaki** observava os dados. — "Doutor, isto faz algum sentido? Por que razão criaturas territoriais como os Vajras abandonariam uma zona de alimentação ativa para correrem em direção a uma área deserta?"
 
-Sakaki limpou os óculos, a sua expressão ficando sombria. — "Só há duas razões para um Aragami ignorar comida, Tsubaki: ou sentem um predador que os aterroriza, ou estão a ser chamados por algo que ressoa com o seu próprio núcleo. E receio que o que está a acontecer no Noroeste seja a segunda opção."
+Sakaki limpou os óculos, a sua expressão ficando sombria. — "Só há duas razões para um Aragami ignorar comida, Tsubaki: ou sentem um predador que os aterroriza, ou estão sendo chamados por algo que ressoa com o seu próprio núcleo. E receio que o que está acontecendo no Noroeste seja a segunda opção."
 
 #### **O Tabuleiro de Johannes**
 
-Johannes, ouvindo a transmissão de Tsubaki mas mantendo-se em silêncio, apenas sorria. Ele sabia que Lindow seria o primeiro a morder o isco. O plano estava a entrar na fase onde os God Eaters deixavam de ser coletores para se tornarem, sem saberem, os guardas do despertar da Nova.
+Johannes, ouvindo a transmissão de Tsubaki mas mantendo-se em silêncio, apenas sorria. Ele sabia que Lindow seria o primeiro a morder a isca. O plano estava entrando na fase onde os God Eaters deixavam de ser coletores para se tornarem, sem saberem, os guardas do despertar da Nova.
 
 ### **Capítulo 44: A Trilha dos Deuses**
 
@@ -33907,27 +33907,27 @@ A base de comando de campo estava em alerta máximo. Enquanto o contador geral d
 
 Lenka sobrepôs o mapa de calor das assinaturas Vajra ao mapa geográfico da região. O resultado foi imediato e preocupante.
 
-— "Eles não estão apenas a mover-se para o noroeste," — disse Lenka, a voz baixa para que a transmissão geral da Sede não captasse. — "Eles estão a seguir uma linha reta para a bacia da represa... a região das árvores do Lindow."
+— "Eles não estão apenas se movendo para o noroeste," — disse Lenka, a voz baixa para que a transmissão geral da Sede não captasse. — "Eles estão seguindo uma linha reta para a bacia da represa... a região das árvores do Lindow."
 
-Annette fechou os olhos, sentindo a vibração através do Fator de Bias. — "Há um pulso lá. Não é um comando da Fenrir. É algo que ressoa com a fome deles. Estão a ser atraídos para as raízes."
+Annette fechou os olhos, sentindo a vibração através do Fator de Bias. — "Há um pulso lá. Não é um comando da Fenrir. É algo que ressoa com a fome deles. Estão sendo atraídos para as raízes."
 
 #### **O Pacto de Silêncio**
 
-Lenka abriu um canal privado de rádio, codificado pela tecnologia da Baluarte, ligando-se diretamente a **Lindow**. Ele não informou Tsubaki na Sede; sabia que, se a Fenrir soubesse que os Aragamis estavam a focar-se na represa, Johannes enviaria um bombardeio para limpar a área, destruindo o projeto secreto de Lindow.
+Lenka abriu um canal privado de rádio, codificado pela tecnologia da Baluarte, ligando-se diretamente a **Lindow**. Ele não informou Tsubaki na Sede; sabia que, se a Fenrir soubesse que os Aragamis estavam se focando na represa, Johannes enviaria um bombardeio para limpar a área, destruindo o projeto secreto de Lindow.
 
 — "Lindow, na escuta? Os Vajras abandonaram o setor de coleta. Estão a ir para a tua floresta na represa," — informou Lenka.
 
-Do outro lado, ouviu-se o som da respiração pesada de Lindow e o estalar de eletricidade. — "Eu sabia... algo estava a puxar a coleira deles," — respondeu Lindow. — "Lenka, mantém a Tsubaki focada no contador de núcleos. Se ela souber o volume do que está a vir para aqui, vai entrar em pânico. Vou investigar por conta própria."
+Do outro lado, ouviu-se o som da respiração pesada de Lindow e o estalar de eletricidade. — "Eu sabia... algo estava puxando a coleira deles," — respondeu Lindow. — "Lenka, mantém a Tsubaki focada no contador de núcleos. Se ela souber o volume do que está vindo para aqui, vai entrar em pânico. Vou investigar por conta própria."
 
-Lindow contactou o comando central com uma desculpa tática. — "Tsubaki, aqui é o Lindow. Tenho uma falha no sinal de orientação no meu flanco. Vou fazer um reconhecimento a pé para verificar se há interferência física. Permissão para investigar."
+Lindow contatou o comando central com uma desculpa tática. — "Tsubaki, aqui é o Lindow. Tenho uma falha no sinal de orientação no meu flanco. Vou fazer um reconhecimento a pé para verificar se há interferência física. Permissão para investigar."
 
 Tsubaki hesitou por um segundo. — "Permissão concedida, Lindow. Mas não te afastes do alcance de suporte. Se o sinal de rádio falhar, recua."
 
 #### **O Guardião da Floresta**
 
-Lindow desligou o comunicador. Ele não usou veículos para não atrair atenção aérea. Moveu-se como uma sombra pelo terreno desértico, correndo quilómetros até que o solo seco deu lugar à vegetação resiliente da sua floresta experimental.
+Lindow desligou o comunicador. Ele não usou veículos para não atrair atenção aérea. Moveu-se como uma sombra pelo terreno desértico, correndo quilômetros até que o solo seco deu lugar à vegetação resiliente da sua floresta experimental.
 
-Ao chegar à entrada da floresta, Lindow parou. O cenário era aterrador. Dezenas de Vajras, com as suas jubas elétricas a brilhar na penumbra, estavam alinhados como soldados. Eles não estavam a devorar as árvores; estavam a circular a área, tentando encontrar uma entrada para o ponto onde o dispositivo de Johannes pulsava sob a água.
+Ao chegar à entrada da floresta, Lindow parou. O cenário era aterrador. Dezenas de Vajras, com as suas jubas elétricas brilhando na penumbra, estavam alinhados como soldados. Eles não estavam devorando as árvores; estavam circulando a área, tentando encontrar uma entrada para o ponto onde o dispositivo de Johannes pulsava sob a água.
 
 Lindow desembainhou a sua God Arc. O brilho da lâmina refletiu-se nos olhos amarelos das feras.
 
@@ -33967,7 +33967,7 @@ A matilha de Vajras abriu-se. Eles recuaram para as laterais, curvando as cabeç
 
 O **Dyaus Pita**.
 
-O monstro caminhou calmamente pelo corredor formado pelos Vajras, com o seu rosto humanoide ostentando um sorriso predatório. A pressão espiritual no local tornou-se quase insuportável. Ele parou na entrada da floresta, olhando diretamente para o grupo, como se estivesse a decidir qual deles teria a honra de ser devorado primeiro.
+O monstro caminhou calmamente pelo corredor formado pelos Vajras, com o seu rosto humanoide ostentando um sorriso predatório. A pressão espiritual no local tornou-se quase insuportável. Ele parou na entrada da floresta, olhando diretamente para o grupo, como se estivesse decidindo qual deles teria a honra de ser devorado primeiro.
 
 ### **Capítulo 46: A Sombra do Carrasco**
 
@@ -34079,9 +34079,9 @@ A batalha estourou. **Soma** lançou-se à frente com um *Charge Crush* devastad
 
 O som da floresta sendo estraçalhada era abafado pelo rugido ensurdecedor que vinha de fora. O radar tático de **Lenka** e **Iroha** piscava em vermelho frenético. Milhares de assinaturas de classe Vajra haviam deixado a zona de coleta da Fenrir e estavam convergindo para a represa.
 
-#### **O Cerco de Um Quilómetro**
+#### **O Cerco de Um Quilômetro**
 
-Fora da floresta, na zona de transição de um quilómetro que separava o santuário de Lindow da base oculta da Baluarte, o cenário era de uma guerra de escala industrial. As **Equipes ALFA, BRAVO, CHARLIE, DELTA, ECHO, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Mike, November, Oscar e Papa** estavam posicionadas a exatamente 500 metros da saída da floresta.
+Fora da floresta, na zona de transição de um quilômetro que separava o santuário de Lindow da base oculta da Baluarte, o cenário era de uma guerra de escala industrial. As **Equipes ALFA, BRAVO, CHARLIE, DELTA, ECHO, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Mike, November, Oscar e Papa** estavam posicionadas a exatamente 500 metros da saída da floresta.
 
 Eram centenas de soldados de elite da Baluarte, com tanques de assalto e armas pesadas, formando uma muralha de aço contra a maré azul de Vajras que se aproximava.
 
@@ -34239,7 +34239,7 @@ O silêncio que se seguiu à morte do Dyaus Pita foi interrompido apenas pelo es
 
 Enquanto os God Eaters ainda tentavam processar a escala do que tinham acabado de presenciar, a voz artificial e calma de **VEGA** ecoou pelos sistemas de comunicação da Baluarte, sendo retransmitida para os capacetes de Lenka, Annette e Iroha.
 
-— *"Slayer, as leituras de pulso Oracle foram localizadas com precisão. O dispositivo de orientação clandestino está ativo e ancorado a vinte metros de profundidade, no centro do reservatório da represa. Enquanto ele operar, continuará a atrair predadores de classe superior para esta localização."*
+— *"Slayer, as leituras de pulso Oracle foram localizadas com precisão. O dispositivo de orientação clandestino está ativo e ancorado a vinte metros de profundidade, no centro do reservatório da represa. Enquanto ele operar, continuará atraindo predadores de classe superior para esta localização."*
 
 #### **O Tiro de Misericórdia**
 
@@ -34577,7 +34577,7 @@ O silêncio que se seguiu foi absoluto. Pela primeira vez na história de Mato, 
 
 ## **Capítulo 5: O Olho de Deus sobre o Inferno**
 
-No centro da mega-infraestrutura, a **Zona de Lançamento Argent** pulsava com uma luz azul intensa. Não eram foguetes convencionais; eram cápsulas de inserção orbital que não precisavam de oxigénio para queimar, impulsionadas por energia pura.
+No centro da mega-infraestrutura, a **Zona de Lançamento Argent** pulsava com uma luz azul intensa. Não eram foguetes convencionais; eram cápsulas de inserção orbital que não precisavam de oxigênio para queimar, impulsionadas por energia pura.
 
 ### **1\. O Despertar da Rede Sentinela**
 
@@ -34597,19 +34597,19 @@ As Capitãs foram convocadas para ver os resultados. Pela primeira vez, elas vir
 
 **Mira Kamiunten** cerrou os punhos ao ver a imagem processada por IA: a silhueta de um dos Deuses, **Taikyoku**, movendo-se num vale oculto que as patrulhas humanas nunca conseguiram alcançar.
 
-— "Vocês lutavam no escuro," — disse a voz grave do Slayer, aproximando-se do grupo. — "Os vossos Pêssegos dão-vos força, mas não vos dão visão. Agora, o inimigo não tem onde se esconder. Nós não vamos esperar que eles nos ataquem. Nós vamos caçá-los."
+— "Vocês lutavam no escuro," — disse a voz grave do Slayer, aproximando-se do grupo. — "Os seus Pêssegos dão força a vocês, mas não lhes dão visão. Agora, o inimigo não tem onde se esconder. Nós não vamos esperar que eles nos ataquem. Nós vamos caçá-los."
 
 ### **3\. A Visão do Predador**
 
-No ecrã principal, **VEGA** destacou oito assinaturas de energia divina. — "Assinaturas confirmadas. Os Oito Deuses do Trovão estão ativos. Iniciando triangulação para operações de contra-ataque," — anunciou a IA.
+Na tela principal, **VEGA** destacou oito assinaturas de energia divina. — "Assinaturas confirmadas. Os Oito Deuses do Trovão estão ativos. Iniciando triangulação para operações de contra-ataque," — anunciou a IA.
 
-O Slayer olhou para **Kyouka** e **Tenka**. — "Preparem os vossos esquadrões. Não para patrulhas, mas para incursões de extermínio. A Baluarte vai fornecer o transporte e a cobertura pesada. Vocês vão entrar e terminar o serviço."
+O Slayer olhou para **Kyouka** e **Tenka**. — "Preparem os seus esquadrões. Não para patrulhas, mas para incursões de extermínio. A Baluarte vai fornecer o transporte e a cobertura pesada. Vocês vão entrar e terminar o serviço."
 
-**Tenka Izumo** deu um sorriso predatório, ajustando as luvas. — "Finalmente. Estava a começar a ficar aborrecida com tanta construção. Vamos ver como esses 'deuses' reagem quando o céu começa a disparar de volta."
+**Tenka Izumo** deu um sorriso predatório, ajustando as luvas. — "Finalmente. Estava começando a ficar aborrecida com tanta construção. Vamos ver como esses 'deuses' reagem quando o céu começa a disparar de volta."
 
 ### **4\. O Rugido de Godzilla**
 
-Como se respondesse à declaração de guerra, um rugido atómico ecoou vindo da base da Infinity. **Godzilla** sentiu a ativação dos satélites e a intenção do Slayer. O Rei dos Monstros caminhou em direção à zona de lançamento, a sua presença garantindo que qualquer retaliação dos deuses seria recebida com fogo radioativo.
+Como se respondesse à declaração de guerra, um rugido atômico ecoou vindo da base da Infinity. **Godzilla** sentiu a ativação dos satélites e a intenção do Slayer. O Rei dos Monstros caminhou em direção à zona de lançamento, a sua presença garantindo que qualquer retaliação dos deuses seria recebida com fogo radioativo.
 
 ## **Capítulo 6: A Vanguarda do Extermínio**
 
@@ -34645,7 +34645,7 @@ O Slayer observou o rastro de radiação no céu e virou-se para as Capitãs. �
 
 ## **Capítulo 7: O Crepúsculo dos Deuses e a Alvorada de Ferro**
 
-A névoa de Mato, que por séculos escondeu os segredos dos Deuses do Trovão, estava a ser dissipada por ventiladores atmosféricos gigantes instalados ao longo das **Estradas Eternas**. O silêncio que se seguiu à baforada atómica de Godzilla era pesado, interrompido apenas pelo som rítmico de metal sobre metal.
+A névoa de Mato, que por séculos escondeu os segredos dos Deuses do Trovão, estava sendo dissipada por ventiladores atmosféricos gigantes instalados ao longo das **Estradas Eternas**. O silêncio que se seguiu à baforada atômica de Godzilla era pesado, interrompido apenas pelo som rítmico de metal sobre metal.
 
 ### **1\. O Questionamento das Capitãs**
 
@@ -34653,23 +34653,23 @@ No pátio da 7ª Unidade, agora transformado num centro logístico de alta tecno
 
 **Mira Kamiunten (2ª Unidade)** olhava para um grupo de Space Marines que limpavam os seus fuzis de plasma. — "Kyouka, olha para isto. Mato já não é um campo de batalha... é uma zona de construção militar. Onde ficamos nós nesta história? Se as máquinas do Slayer e os Titãs dele podem limpar sectores inteiros, para que servimos nós e os nossos Pêssegos?"
 
-**Fubuki Azuma (9ª Unidade)** aproximou-se, o olhar fixo no Portal de Ascensão. — "Nós não somos mais a linha de frente, Mira. Somos a guarda de retaguarda de algo muito maior. O Slayer não está a defender Mato. Ele está a **anexar** Mato à Baluarte. Ele transformou a nossa sobrevivência numa operação industrial."
+**Fubuki Azuma (9ª Unidade)** aproximou-se, o olhar fixo no Portal de Ascensão. — "Nós não somos mais a linha de frente, Mira. Somos a guarda de retaguarda de algo muito maior. O Slayer não está defendendo Mato. Ele está **anexando** Mato à Baluarte. Ele transformou a nossa sobrevivência numa operação industrial."
 
 ### **2\. O Diálogo de Ferro**
 
 O Slayer desceu da plataforma da Infinity num Pelican negro. Ao caminhar em direção às Capitãs, a sua presença fazia o ar vibrar com a energia Argent. Ele parou diante delas, a sua armadura Praetor ainda emitindo um calor residual.
 
-— "Vocês sentem-se inúteis," — disse o Slayer, a voz grave e direta. — "Sentem que o vosso poder foi ofuscado. Mas ouçam bem: eu não vim aqui para vos substituir. Vim para vos dar uma guerra que vocês possam **vencer**, em vez de uma que apenas tentam sobreviver."
+— "Vocês sentem-se inúteis," — disse o Slayer, a voz grave e direta. — "Sentem que o seu poder foi ofuscado. Mas ouçam bem: eu não vim aqui para vos substituir. Vim para vos dar uma guerra que vocês possam **vencer**, em vez de uma que apenas tentam sobreviver."
 
-Ele apontou para o horizonte, onde os satélites Argus brilhavam como estrelas artificiais. — "Os vossos governantes em Tóquio queriam que vocês fossem mártires. Eu quero que vocês sejam conquistadoras. Mato não será mais a vossa prisão. Será o vosso ponto de partida para limpar este universo de qualquer 'deus' que se ache no direito de escravizar a humanidade."
+Ele apontou para o horizonte, onde os satélites Argus brilhavam como estrelas artificiais. — "Os seus governantes em Tóquio queriam que vocês fossem mártires. Eu quero que vocês sejam conquistadoras. Mato não será mais a sua prisão. Será o seu ponto de partida para limpar este universo de qualquer 'deus' que se ache no direito de escravizar a humanidade."
 
 ### **3\. O Rugido de Godzilla e a Resposta de Mato**
 
 Como se o próprio planeta respondesse à arrogância do Slayer, um tremor massivo abalou a terra. Mas não era um ataque. Era **Godzilla**, que caminhava em direção às montanhas do Norte, onde as assinaturas de energia dos Deuses do Trovão eram mais fortes.
 
-O Rei dos Monstros parou no topo de um desfiladeiro e, num gesto de puro domínio, soltou uma **baforada atómica** diretamente para o céu roxo. O feixe rosa rasgou as nuvens, criando um vácuo que sugou a névoa para o espaço, revelando por um breve momento o verdadeiro céu de Mato — negro e frio.
+O Rei dos Monstros parou no topo de um desfiladeiro e, num gesto de puro domínio, soltou uma **baforada atômica** diretamente para o céu roxo. O feixe rosa rasgou as nuvens, criando um vácuo que sugou a névoa para o espaço, revelando por um breve momento o verdadeiro céu de Mato — negro e frio.
 
-— "Vejam," — disse o Slayer, enquanto o clarão rosa iluminava o seu visor. — "Ele está a dizer-lhes que o território tem um novo dono. E ele não aceita rendições."
+— "Vejam," — disse o Slayer, enquanto o clarão rosa iluminava o seu visor. — "Ele está lhes dizendo que o território tem um novo dono. E ele não aceita rendições."
 
 **Yuuki**, ao lado de Kyouka, sentiu o seu sangue ferver. A insegurança desapareceu, substituída por uma vontade de luta que nunca sentira antes. — "Eles não são deuses," — murmurou Yuuki, olhando para a Infinity. — "São apenas alvos."
 
@@ -34820,7 +34820,7 @@ O Slayer acionou o comunicador de rádio, sua voz ecoando por toda a base da 7ª
 
 — "Master Chief. Rokuro. Annette. Nagumo. Preparem-se," — ordenou o Slayer. — "Vamos visitar a Comandante-Chefe. Quebec, quero os tanques em posição de transporte. Se isso for uma armadilha, não deixaremos pedra sobre pedra."
 
-**Hajime Nagumo** respondeu imediatamente pelo rádio, com um tom audaz: — "Entendido, Chefe. A Infinity já está a calibrar os canhões para suporte orbital sobre a 10ª Unidade. Se alguém tossir na direção errada, eu apago o código postal deles."
+**Hajime Nagumo** respondeu imediatamente pelo rádio, com um tom audaz: — "Entendido, Chefe. A Infinity já está calibrando os canhões para suporte orbital sobre a 10ª Unidade. Se alguém tossir na direção errada, eu apago o código postal deles."
 
 ### **4\. O Conselho de Kyouka**
 
@@ -35490,7 +35490,7 @@ Ren Yamashiro assumiu a palavra, sua voz carregada de uma autoridade que parecia
 
 Ren caminhou lentamente ao redor da mesa, parando atrás da cadeira vazia que deveria ser de Kyouka.
 
-> "O Slayer é o fim e o início. Os arquivos são claros: mesmo que este mundo, esta dimensão ou toda a realidade conhecida seja apagada da existência, o Slayer continuará a ser. Ele existe porque o Mal é um conceito fundamental. Enquanto houver uma faísca de maldade, ele é a sombra que a persegue. E, mesmo que o Mal fosse um dia totalmente erradicado, ele continuaria existindo no vácuo, pois ele é a garantia de que o equilíbrio nunca será quebrado. Ele é imutável. Ele é eterno."
+> "O Slayer é o fim e o início. Os arquivos são claros: mesmo que este mundo, esta dimensão ou toda a realidade conhecida seja apagada da existência, o Slayer continuará sendo. Ele existe porque o Mal é um conceito fundamental. Enquanto houver uma faísca de maldade, ele é a sombra que a persegue. E, mesmo que o Mal fosse um dia totalmente erradicado, ele continuaria existindo no vácuo, pois ele é a garantia de que o equilíbrio nunca será quebrado. Ele é imutável. Ele é eterno."
 
 Um silêncio sepulcral dominou a sala. **Mira Kamiunten** apertou os punhos, e **Fubuki Azuma** fechou os olhos, processando o peso daquelas palavras. Elas, que detinham o poder supremo sobre Mato, acabavam de ser informadas de que eram insignificantes diante de uma força que nem o apagamento da realidade poderia destruir.
 
@@ -36789,7 +36789,7 @@ O representante da Rússia tentou intervir, mencionando o equilíbrio de poder e
 
 ### **4\. A Nova Ordem em Washington**
 
-No solo, próximo ao Pentágono, o **Portal de 5km** continuava a expelir recursos. O QG da Baluarte crescia em uma velocidade impossível, engolindo quarteirões e transformando a paisagem urbana em uma metrópole militarizada.
+No solo, próximo ao Pentágono, o **Portal de 5km** continuava expelindo recursos. O QG da Baluarte crescia em uma velocidade impossível, engolindo quarteirões e transformando a paisagem urbana em uma metrópole militarizada.
 
 — "O conselho está encerrado," — finalizou o Slayer. — "Ocupem seus lugares na nova hierarquia ou saiam do caminho. Chicago é o próximo setor. A reconstrução do planeta começa hoje, quer vocês queiram ou não."
 
@@ -37954,7 +37954,7 @@ O Slayer observava em silêncio. A **Infinity 2** estava deixando de ser uma con
 
 ## **Capítulo 6: O Ventre da Besta e os Hangares da Perdição**
 
-Com o cérebro Cybertroniano operando em simbiose com VEGA e o esqueleto de 26 quilómetros estabilizado, a **Infinity 2** começou a desenvolver o seu "sistema digestivo" e as suas garras. Não era apenas uma nave de transporte; era uma base militar móvel de proporções divinas. Hajime Nagumo, utilizando as impressoras de matéria escala Titã, começou a esculpir as baías de lançamento que abrigariam o poder de fogo da Baluarte.
+Com o cérebro Cybertroniano operando em simbiose com VEGA e o esqueleto de 26 quilômetros estabilizado, a **Infinity 2** começou a desenvolver o seu "sistema digestivo" e as suas garras. Não era apenas uma nave de transporte; era uma base militar móvel de proporções divinas. Hajime Nagumo, utilizando as impressoras de matéria escala Titã, começou a esculpir as baías de lançamento que abrigariam o poder de fogo da Baluarte.
 
 ### **Os 26 Compartimentos de Titãs: As Criptas dos Jaegers**
 
@@ -37968,7 +37968,7 @@ No eixo central da nave, Nagumo projetou uma avenida colossal apelidada de **"Co
 
 Abaixo das baías dos Jaegers, a Infinity 2 abriu espaço para os seus hangares de aviação e veículos terrestres, utilizando os catálogos técnicos recuperados (conforme os registros da UNSC e bases de dados externas).
 
-**1\. Domínio Aéreo (Setor Águia):** As pistas de descolagem internas estendiam-se por quilómetros. Fileiras intermináveis de **D77-TC Pelicans** e **F-99 Wombats** ocupavam os níveis superiores.
+**1\. Domínio Aéreo (Setor Águia):** As pistas de descolagem internas estendiam-se por quilômetros. Fileiras intermináveis de **D77-TC Pelicans** e **F-99 Wombats** ocupavam os níveis superiores.
 
 * **Caças de Superioridade:** Milhares de unidades preparadas para descer e saturar o céu de Jura. Graças à tecnologia de Nagumo, os motores agora utilizavam uma mistura de combustível fóssil e plasma Argent, permitindo manobras que desafiavam a gravidade local.
 
@@ -37976,13 +37976,13 @@ Abaixo das baías dos Jaegers, a Infinity 2 abriu espaço para os seus hangares 
 
 * **Tanques M808 Scorpion:** Milhares de unidades com canhões de 90mm, agora reforçados com blindagem de Titânio-A.  
 * **Veículos de Ataque M12 Warthog:** Equipados com metralhadoras rotativas e canhões Gauss, prontos para missões de reconhecimento rápido.  
-* **Blindados de Combate:** Conforme os registos de veículos terrestres, divisões inteiras de tanques de batalha principais foram alinhadas, criando um mar de camuflagem militar e aço frio.
+* **Blindados de Combate:** Conforme os registros de veículos terrestres, divisões inteiras de tanques de batalha principais foram alinhadas, criando um mar de camuflagem militar e aço frio.
 
 ### **O Toque do Mestre: Logística de Optimus Prime**
 
 **Optimus Prime** supervisionava a organização dos hangares. Ele garantiu que cada veículo, desde o menor *Warthog* até ao maior *Pelican*, estivesse conectado à rede neural da nave. — "A força de um exército não reside apenas nas suas armas, mas na rapidez com que elas respondem ao chamado do dever," — declarou Optimus, enquanto um braço robótico instalava um sistema de navegação Cybertroniano num esquadrão de tanques.
 
-**Hajime Nagumo** caminhava ao lado do **Doom Slayer** pela passarela que atravessava o hangar de tanques. Ele apontou para as fileiras intermináveis de blindados que brilhavam sob as luzes vermelhas de emergência. — "Slayer, veja isto. Temos veículos suficientes aqui para nivelar o Império Oriental e a Federação Tempest ao mesmo tempo. E o melhor? Cada um deles é imune a baixas flutuações de magia. Se o Rimuru tentar usar um campo anti-magia, os nossos Scorpions vão continuar a disparar como se nada tivesse acontecido."
+**Hajime Nagumo** caminhava ao lado do **Doom Slayer** pela passarela que atravessava o hangar de tanques. Ele apontou para as fileiras intermináveis de blindados que brilhavam sob as luzes vermelhas de emergência. — "Slayer, veja isto. Temos veículos suficientes aqui para nivelar o Império Oriental e a Federação Tempest ao mesmo tempo. E o melhor? Cada um deles é imune a baixas flutuações de magia. Se o Rimuru tentar usar um campo anti-magia, os nossos Scorpions vão continuar disparando como se nada tivesse acontecido."
 
 O Slayer olhou para o exército silencioso abaixo de si. Ele sentia a prontidão. A **Infinity 2** já não era um sonho de engenharia; era uma fábrica de guerra completa. Com 26 Jaegers, milhares de aviões e dezenas de milhares de veículos terrestres, a Baluarte tinha finalmente os dentes necessários para morder o mundo de *Tensura*.
 
@@ -42151,7 +42151,7 @@ Sung Il-Hwan, confuso mas mantendo sua postura de combate, olhou para os própri
 
 ### **3\. A Lógica da Máquina de Matar**
 
-Um dos Governantes, o mais antigo entre eles, aproximou-se com uma expressão de cautela. — O Slayer... aquela máquina de matar demónios. Ele foi além das leis do tempo. Como é que um ser que vive para a destruição de hordas infernais criou uma organização como a **Baluarte**, cuja única função é defender na base da força bruta?
+Um dos Governantes, o mais antigo entre eles, aproximou-se com uma expressão de cautela. — O Slayer... aquela máquina de matar demônios. Ele foi além das leis do tempo. Como é que um ser que vive para a destruição de hordas infernais criou uma organização como a **Baluarte**, cuja única função é defender na base da força bruta?
 
 O Governante olhou para o horizonte da fenda, sentindo a presença da *Infinity Dreadnought* tentando ancorar-se naquela linha temporal. — É quase impossível... ou melhor, deveria ser impossível. Mas aqui está você, um humano imbuído com tecnologia de uma era que ainda não aconteceu, pronto para ser o nosso emissário e, ao mesmo tempo, um soldado de um exército que desafia a nossa autoridade.
 
@@ -42159,7 +42159,7 @@ Il-Hwan sentiu o poder Argent estabilizar-se. Ele não era apenas um receptácul
 
 ### **4\. O Primeiro Passo de Jin-Woo**
 
-De volta ao quarto, Jin-Woo levantou-se. Ele sabia que o Arquiteto já estava a monitorizá-lo, preparando o convite para a Dungeon Dupla. Ele sentiu a conexão mental com o Slayer, uma vibração quântica que dizia: *"Estamos em posição. A rede Argent está online."*
+De volta ao quarto, Jin-Woo levantou-se. Ele sabia que o Arquiteto já estava monitorando-o, preparando o convite para a Dungeon Dupla. Ele sentiu a conexão mental com o Slayer, uma vibração quântica que dizia: *"Estamos em posição. A rede Argent está online."*
 
 Jin-Woo sorriu, um sorriso que teria feito os Monarcas tremerem de medo. — Vocês queriam um jogo? — pensou ele, olhando para o vazio onde o Sistema logo apareceria. — Pois bem. Mas agora, sou eu quem escreve o código.
 
@@ -43932,7 +43932,7 @@ O Doom Slayer, no fundo da sala, só deitou a Super Escopeta no ombro, o visor v
 
 ### **A Espera no Frio e o Relatório das Sombras**
 
-A tempestade de neve continuava a uivar do lado de fora do domo de energia, mas o clima dentro da base da Baluarte era de uma calma letal e calculista. Nas trincheiras escavadas no gelo permafrost, os soldados ajustavam suas miras térmicas. Androides de combate faziam a manutenção de rotina em suas armas de plasma, enquanto os caçadores da Guilda Tigre Branco observavam tudo pelos monitores do galpão aquecido, ainda sem conseguir acreditar na escala daquele exército.
+A tempestade de neve continuava uivando do lado de fora do domo de energia, mas o clima dentro da base da Baluarte era de uma calma letal e calculista. Nas trincheiras escavadas no gelo permafrost, os soldados ajustavam suas miras térmicas. Androides de combate faziam a manutenção de rotina em suas armas de plasma, enquanto os caçadores da Guilda Tigre Branco observavam tudo pelos monitores do galpão aquecido, ainda sem conseguir acreditar na escala daquele exército.
 
 No centro de comando tático, as telas holográficas flutuavam projetando o mapa topográfico da floresta e das montanhas ao redor. Sung Jin-Woo estava encostado na mesa de operações, girando uma de suas adagas distraidamente entre os dedos, apenas esperando para ver se Kim Chul seria burro o suficiente para fazer exatamente o que eles haviam previsto.
 
@@ -44392,19 +44392,19 @@ Ele olhava, com os olhos arregalados, para a figura solitária que se aproximava
 
 O instinto de sobrevivência de James gritava para que ele corresse. *A quantidade de mana que emana dele excede a mana de toda esta masmorra de Rank A...* pensou o caçador, aterrorizado, sentindo a pressão esmagar seus pulmões. *Quão forte é este indivíduo?\!*
 
-A figura continuou a caminhar calmamente em sua direção, os passos ecoando pelo silêncio sepulcral. — Uwaaaah\! Vai embora\!\! — berrou o americano, abanando as mãos no ar, completamente quebrado pelo medo.
+A figura continuou caminhando calmamente em sua direção, os passos ecoando pelo silêncio sepulcral. — Uwaaaah\! Vai embora\!\! — berrou o americano, abanando as mãos no ar, completamente quebrado pelo medo.
 
-O homem misterioso parou, coçando a cabeça com uma expressão de leve aborrecimento. — Bolas, estás a magoar-me os ouvidos — reclamou ele, com uma voz grossa e cansada, levantando uma mão para tentar acalmar os ânimos. — Ei, calma.
+O homem misterioso parou, coçando a cabeça com uma expressão de leve aborrecimento. — Bolas, estás me magoando os ouvidos — reclamou ele, com uma voz grossa e cansada, levantando uma mão para tentar acalmar os ânimos. — Ei, calma.
 
 James encolheu-se, esperando o golpe final que o mataria.
 
 — Não te preocupes, os teus amigos não estão mortos — explicou o estranho com indiferença, olhando ao redor para os corpos espalhados. — Apenas os deixei inconscientes por agora. E eu não o teria feito se a tua equipe não me tivesse atacado do nada. Já te disse, não sou uma besta mágica. Sou humano.
 
-As palavras não surtiram qualquer efeito reconfortante. James continuava a tremer que nem varas verdes perante o poder esmagador daquele ser que ali estava parado.
+As palavras não surtiram qualquer efeito reconfortante. James continuava tremendo que nem varas verdes perante o poder esmagador daquele ser que ali estava parado.
 
 O homem, que na verdade era Sung Il-Hwan, o pai desaparecido de Jin-Woo há quase uma década, soltou um longo e pesado suspiro.
 
-— Hmm... Acho que não estás a perceber o que estou a dizer — murmurou Il-Hwan, perfeitamente calmo no meio daquele caos, tentando descobrir como lidar com o estrangeiro em pânico. — Como é que eu hei de explicar isto...
+— Hmm... Acho que não estás percebendo o que estou dizendo — murmurou Il-Hwan, perfeitamente calmo no meio daquele caos, tentando descobrir como lidar com o estrangeiro em pânico. — Como é que eu hei de explicar isto...
 
 ## **Capítulo 52: O Retorno do Pai e a Presença do Executor**
 
@@ -44412,7 +44412,7 @@ O homem, que na verdade era Sung Il-Hwan, o pai desaparecido de Jin-Woo há quas
 
 O silêncio na câmara do Boss daquela Masmorra de Rank A era quase ensurdecedor. O pó e os detritos das rochas esmagadas ainda dançavam no ar, iluminados fracamente pelas pedras luminosas cravadas nas paredes. No chão, a equipe de elite americana jazia espalhada, todos vivos, mas completamente nocauteados por golpes precisos e não letais.
 
-James, o único Caçador de Rank A ainda consciente, continuava encolhido no chão, o peito subindo e descendo num ritmo alucinado. O suor frio escorria pelo seu rosto, manchando a sujeira e o sangue seco. Ele olhava para o homem de roupas esfarrapadas e cabelos longos como se estivesse a encarar a própria morte encarnada. A pressão mágica que emanava daquele indivíduo era tão absurda que o oxigênio parecia faltar na caverna.
+James, o único Caçador de Rank A ainda consciente, continuava encolhido no chão, o peito subindo e descendo num ritmo alucinado. O suor frio escorria pelo seu rosto, manchando a sujeira e o sangue seco. Ele olhava para o homem de roupas esfarrapadas e cabelos longos como se estivesse encarando a própria morte encarnada. A pressão mágica que emanava daquele indivíduo era tão absurda que o oxigênio parecia faltar na caverna.
 
 Sung Il-Hwan, o homem em questão, coçou a barba por fazer e soltou outro suspiro cansado. Ele olhou para o americano em pânico e percebeu que, se não fizesse algo rápido, o homem teria um ataque cardíaco ali mesmo.
 
@@ -44462,9 +44462,9 @@ James engoliu a seco, o cérebro desistindo de encontrar lógica naquilo. — P-
 
 ### **O Ar do Mundo Real e a Presença Esmagadora**
 
-A caminhada pelos túneis escuros da Masmorra foi rápida e silenciosa. James liderava o caminho, ainda olhando para trás a cada dez segundos para ter a certeza de que o monstro em forma humana não estava a devorar os seus amigos. Il-Hwan, por sua vez, caminhava com a tranquilidade de quem faz um passeio matinal, carregando cinco pessoas com uma facilidade monstruosa.
+A caminhada pelos túneis escuros da Masmorra foi rápida e silenciosa. James liderava o caminho, ainda olhando para trás a cada dez segundos para ter a certeza de que o monstro em forma humana não estava devorando os seus amigos. Il-Hwan, por sua vez, caminhava com a tranquilidade de quem faz um passeio matinal, carregando cinco pessoas com uma facilidade monstruosa.
 
-Quando finalmente atravessaram a superfície trémula e azulada do Portal, a luz forte do sol da tarde atingiu os olhos de Il-Hwan. O vento soprou contra o seu rosto sujo, trazendo o cheiro de asfalto quente, árvores de uma floresta próxima e o som distante de sirenes.
+Quando finalmente atravessaram a superfície trêmula e azulada do Portal, a luz forte do sol da tarde atingiu os olhos de Il-Hwan. O vento soprou contra o seu rosto sujo, trazendo o cheiro de asfalto quente, árvores de uma floresta próxima e o som distante de sirenes.
 
 Ele parou de caminhar. A lufada de ar fresco não tinha o cheiro de ozônio de portais, nem o fedor de sangue dos campos de batalha dimensionais. Era o cheiro da Terra. O cheiro de casa.
 
@@ -44602,7 +44602,7 @@ O Slayer deu um passo à frente. Uma risada incrivelmente baixa e sombria parece
 
 Jin-Woo uniu-se à carnificina, transformando-se num borrão prateado, decapitando e cortando tendões com a elegância que faltava ao seu companheiro brutamontes.
 
-Eles começaram a limpar a cidade, andar por andar, mas Jin-Woo estava a usar apenas uma fração da sua mana. Ele não invocou o seu Exército de Sombras inteiro, nem ativou as suas habilidades passivas de Sede de Sangue.
+Eles começaram a limpar a cidade, andar por andar, mas Jin-Woo estava usando apenas uma fração da sua mana. Ele não invocou o seu Exército de Sombras inteiro, nem ativou as suas habilidades passivas de Sede de Sangue.
 
 — Ei, verdão\! — gritou Jin-Woo por cima do som da motosserra do Slayer, que estava partindo um demônio ao meio. — Pega leve\! Não desperdice todo o seu arsenal de uma vez, e eu também não vou usar o meu exército agora.
 
@@ -44654,7 +44654,7 @@ A expressão no rosto de Jin-Woo apagou-se. Toda e qualquer humanidade, calma ou
 
 A temperatura caiu brutalmente. O Slayer, sentindo a mudança arrepiante e a aura assassina do garoto que ele havia aprendido a respeitar, parou de andar. O gigante de verde olhou para Jin-Woo, a espingarda pronta nas mãos, sabendo que o jogo tinha acabado de mudar.
 
-Jin-Woo olhou do pergaminho místico diretamente para a torre negra de cem andares que perfurava os céus. O seu sangue estava a congelar nas veias, mas os seus olhos ardiam com o fogo da fúria absoluta. Aquele rei desgraçado, sentado no seu trono no alto do castelo, tinha a chave para a vida de sua mãe correndo pelas próprias veias. E Jin-Woo iria arrancar aquilo de lá, nem que tivesse que partir o inferno inteiro ao meio com as próprias mãos.
+Jin-Woo olhou do pergaminho místico diretamente para a torre negra de cem andares que perfurava os céus. O seu sangue estava congelando nas veias, mas os seus olhos ardiam com o fogo da fúria absoluta. Aquele rei desgraçado, sentado no seu trono no alto do castelo, tinha a chave para a vida de sua mãe correndo pelas próprias veias. E Jin-Woo iria arrancar aquilo de lá, nem que tivesse que partir o inferno inteiro ao meio com as próprias mãos.
 
 — Slayer... — A voz de Jin-Woo não tinha mais calor ou casualidade. Soava como um estrondo distante e oco de morte iminente. As adagas giraram entre os seus dedos. — A mudança de planos começa agora. Nós vamos subir o resto desta torre, andar por andar. E não vamos mais nos segurar. Nós vamos dilacerar cada criatura respirante neste castelo.
 
@@ -44708,7 +44708,7 @@ Hwang Dong-Soo, o poderoso Caçador de Rank S coreano que havia desertado para o
 
 Il-Hwan olhou para o jovem caçador, mantendo a expressão perfeitamente neutra. *Porra. Então é ele mesmo,* pensou o veterano. *Agora vamos ver o quão burro ele é.*
 
-— Ei, estou te falando que não sou um monstro. — respondeu Il-Hwan, a voz calma e grave, ecoando pelas paredes de metal. — Se duvidam da minha identidade, podem fazer um teste de DNA, chamar familiares, checar registos...
+— Ei, estou te falando que não sou um monstro. — respondeu Il-Hwan, a voz calma e grave, ecoando pelas paredes de metal. — Se duvidam da minha identidade, podem fazer um teste de DNA, chamar familiares, checar registros...
 
 — Não importa o que você diga. — interrompeu Dong-Soo, puxando a cadeira do outro lado da mesa e sentando-se. — Precisamos continuar alertas, já que você saiu do fundo de um portal Rank A. Já que um monstro mutante pode estar se disfarçando de humano para se infiltrar... vai ser bom pra você se cooperar comigo.
 
@@ -44870,7 +44870,7 @@ Ahn Sangmin e Park Heejin olharam-se por um breve segundo, completamente engolid
 
 Park Heejin deu um passo à frente, reunindo a coragem que havia forjado para sobreviver no Portal Vermelho. — Sim, senhor. Nós estamos procurando por Sung Jin-Woo. Acredito que a nossa presença na casa dele tenha sido detectada pelos seus homens.
 
-Ahn Sangmin, no entanto, não estava a olhar para o Chief. A sua atenção de recrutador havia sido sequestrada por algo na parede do fundo da sala de comando. Era um mural massivo, uma projeção holográfica de uma figura brutal e quase mítica. Um guerreiro colossal vestindo uma armadura verde-oliva mais rústica, com um capacete que ocultava o seu rosto, segurando uma escopeta monstruosa. Apenas a imagem já irradiava uma violência e uma glória aterrorizantes.
+Ahn Sangmin, no entanto, não estava olhando para o Chief. A sua atenção de recrutador havia sido sequestrada por algo na parede do fundo da sala de comando. Era um mural massivo, uma projeção holográfica de uma figura brutal e quase mítica. Um guerreiro colossal vestindo uma armadura verde-oliva mais rústica, com um capacete que ocultava o seu rosto, segurando uma escopeta monstruosa. Apenas a imagem já irradiava uma violência e uma glória aterrorizantes.
 
 — Quem... quem é ele? — perguntou Ahn Sangmin, apontando o dedo trêmulo para o mural.
 
@@ -44880,7 +44880,7 @@ O Chief olhou por cima do seu ombro maciço, observando a projeção do Doom Sla
 
 — Aonde ele e o Sung foram, eu honestamente não sei. — o Chief respondeu, o seu tom permanecendo calmo e profissional. — Os dois só apareceram mais cedo, pegaram alguns equipamentos pesados e falaram que iam 'sair para dar uma volta'. Mas vou ser sincero com vocês: para o Slayer ter decidido ir junto num passeio desses... é porque definitivamente é algo que ele *queira* muito fazer. E quando ele quer fazer algo, geralmente envolve dilacerar exércitos inteiros.
 
-Ahn Sangmin sentiu a garganta secar só de imaginar que o jovem caçador Rank E que a sua guilda estava a tentar recrutar era, aparentemente, parceiro de chacina do líder absoluto daquela facção alienígena colossal.
+Ahn Sangmin sentiu a garganta secar só de imaginar que o jovem caçador Rank E que a sua guilda estava tentando recrutar era, aparentemente, parceiro de chacina do líder absoluto daquela facção alienígena colossal.
 
 — A irmã dele... — Park Heejin interveio, lembrando-se da rápida conversa que tiveram com Jin-Ah através do interfone do prédio antes de serem cercados pelas tropas. — A irmã dele disse que ele ia viajar com um amigo durante este fim de semana.
 
@@ -44896,11 +44896,11 @@ Ahn Sangmin e Park Heejin curvaram as cabeças instintivamente em resposta, desp
 
 Os dois foram deixados no corredor gigantesco, de frente para as enormes janelas de vidro temperado que mostravam a vista esmagadora e movimentada da metrópole militar da Terra Oca. Naves de patrulha passavam voando em formações perfeitas.
 
-Park Heejin encostou-se no vidro, os olhos a brilhar com a maravilha e a adrenalina de descobrir aquele mundo secreto. Ela virou-se para o seu superior, com um pequeno sorriso brincando nos lábios.
+Park Heejin encostou-se no vidro, os olhos brilhando com a maravilha e a adrenalina de descobrir aquele mundo secreto. Ela virou-se para o seu superior, com um pequeno sorriso brincando nos lábios.
 
 — Quer fazer isso, Chefe Ahn? — perguntou Heejin. — Bom, nós temos um tempo livre até a Associação voltar a dar dores de cabeça. Por que não conhecer um pouco daqui? Isso parece absolutamente enorme. Nunca vi nada parecido na vida.
 
-Ahn Sangmin olhou para a Caçadora, depois olhou de volta para a cidade brilhante que se estendia abaixo deles. O cérebro do Chefe de Gerenciamento da Tigre Branco estava a funcionar em capacidade máxima. O mundo dos Caçadores era um lago raso, e eles acabavam de mergulhar num oceano sem fundo. O seu alvo de recrutamento não era apenas um caçador de Rank S escondido; era um homem aliado ao poder absoluto.
+Ahn Sangmin olhou para a Caçadora, depois olhou de volta para a cidade brilhante que se estendia abaixo deles. O cérebro do Chefe de Gerenciamento da Tigre Branco estava funcionando em capacidade máxima. O mundo dos Caçadores era um lago raso, e eles acabavam de mergulhar num oceano sem fundo. O seu alvo de recrutamento não era apenas um caçador de Rank S escondido; era um homem aliado ao poder absoluto.
 
 Sangmin abriu um sorriso cansado, mas extasiado. Ele ajustou a gravata. — Beleza. — disse o Chefe Ahn. — Vamos ver as coisas por aqui antes de voltar à superfície. Acho que a Tigre Branco tem muito o que aprender com esses caras.
 
@@ -45464,7 +45464,7 @@ Ele precisava voltar para casa. Jin-Ah o estava esperando para o jantar, e, com 
 
 ### **A Dúvida de Cha Hae-In e os Arquivos Bloqueados**
 
-A noite cobria a cidade de Seul, mas o escritório de Woo Jin-Chul, Chefe da Divisão de Monitoramento da Associação, continuava iluminado. Os seus olhos estavam cansados de ler relatórios sobre as recentes flutuações de mana, quando o seu telemóvel tocou. O identificador de chamadas fê-lo piscar de surpresa.
+A noite cobria a cidade de Seul, mas o escritório de Woo Jin-Chul, Chefe da Divisão de Monitoramento da Associação, continuava iluminado. Os seus olhos estavam cansados de ler relatórios sobre as recentes flutuações de mana, quando o seu celular tocou. O identificador de chamadas fê-lo piscar de surpresa.
 
 — Oi. A Caçadora Cha me ligando a essa hora? O que está havendo? — perguntou Jin-Chul, tentando disfarçar o cansaço na voz.
 
@@ -45484,7 +45484,7 @@ Houve um breve silêncio do outro lado. — *Ah, bem...*
 
 — Bem, não tenho tanta certeza... Eu fiz o melhor que pude para conseguir todas as informações possíveis após o pedido do seu Mestre, mas a Associação colocou uma trava nos arquivos dele. Pra um caçador de rank baixo, essa é a primeira vez que vejo um nível tão alto de segurança nos arquivos de um associado.
 
-Cha Hae-In ficou em silêncio no seu apartamento. O Mestre da Guilda Hunters queria saber sobre a identidade dele. E a Associação estava a tentar esconder as informações dele.
+Cha Hae-In ficou em silêncio no seu apartamento. O Mestre da Guilda Hunters queria saber sobre a identidade dele. E a Associação estava tentando esconder as informações dele.
 
 — *Tem algo acontecendo,* — pensou a Caçadora Rank-S, olhando para a lua através da janela. — *Por que ele é diferente? Diferente de todos os caçadores que eu já conheci... ele é a primeira pessoa... que cheirava bem.*
 
@@ -45496,7 +45496,7 @@ Quando Sung Jin-Woo se aproximou da tenda de equipamentos, os trabalhadores vete
 
 Jin-Woo sentiu um calor reconfortante no peito perante a recepção calorosa e honesta. *"Eu tinha esquecido desse sentimento,"* pensou Jin-Woo, ajeitando as luvas. *"A atmosfera daqui me lembra de muita coisa. ...Isso não é tão ruim assim."*
 
-O trabalho braçal fluiu com a mesma eficiência avassaladora do dia anterior. Graças à força insana de Jin-Woo, disfarçada de habilidade de mineração, a equipa dizimou as rochas de mana do primeiro sector.
+O trabalho braçal fluiu com a mesma eficiência avassaladora do dia anterior. Graças à força insana de Jin-Woo, disfarçada de habilidade de mineração, a equipe dizimou as rochas de mana do primeiro sector.
 
 Quando o apito tocou, o líder da mineração sorriu aliviado. — Grupo de mineração, bom trabalho essa manhã\! Vamos descansar um pouco e então começar nosso trabalho da tarde.
 
@@ -45534,11 +45534,11 @@ Das sombras do estacionamento próximo ao portal, uma figura colossal de armadur
 
 Son Ki-Hoon instintivamente levou a mão ao cabo da espada, os olhos arregalados de espanto, enquanto a sua Força de Ataque B ficava pálida. O que diabos era aquilo?\!
 
-O Slayer não estava sozinho. Marchando ao lado dele estava a força de intervenção mais absurda e letal que o mundo dos Caçadores jamais presenciara. O *Núcleo Tático*: **Master Chief** (John-117) segurando o seu rifle de assalto MA5B com postura inabalável, e o gigantesco **Titus**, Capitão dos Ultramarines, cuja armadura azul cerâmica irradiava o peso do próprio Imperador da Humanidade. A *Divisão Arcana*: **Shirou Emiya**, **Saber** com a Excalibur invisível aos olhos comuns, a altiva **Rin Tohsaka** e o cínico **Archer**. Os *Caçadores de Demónios*: **Dante**, com a Rebellion nas costas, sorrindo de forma arrogante, e **Vergil**, frio como gelo, a mão descansando na Yamato. Os *Especialistas*: **Gordon Freeman** com o seu pé-de-cabra e fato HEV, **V** com os seus implantes cromados a brilhar, e o feroz exorcista **Rokuro Enmado**. E a *Força de Operações Especiais 141 & Bio-Ameaças*: O **Capitão Price** a fumar um charuto, **Soap**, o mascarado **Ghost**, além de **Chris Redfield**, **Leon S. Kennedy** e o sinistro **Albert Wesker**, que ajustava os óculos escuros com um sorriso predatório.
+O Slayer não estava sozinho. Marchando ao lado dele estava a força de intervenção mais absurda e letal que o mundo dos Caçadores jamais presenciara. O *Núcleo Tático*: **Master Chief** (John-117) segurando o seu rifle de assalto MA5B com postura inabalável, e o gigantesco **Titus**, Capitão dos Ultramarines, cuja armadura azul cerâmica irradiava o peso do próprio Imperador da Humanidade. A *Divisão Arcana*: **Shirou Emiya**, **Saber** com a Excalibur invisível aos olhos comuns, a altiva **Rin Tohsaka** e o cínico **Archer**. Os *Caçadores de Demônios*: **Dante**, com a Rebellion nas costas, sorrindo de forma arrogante, e **Vergil**, frio como gelo, a mão descansando na Yamato. Os *Especialistas*: **Gordon Freeman** com o seu pé-de-cabra e traje HEV, **V** com os seus implantes cromados brilhando, e o feroz exorcista **Rokuro Enmado**. E a *Força de Operações Especiais 141 & Bio-Ameaças*: O **Capitão Price** a fumar um charuto, **Soap**, o mascarado **Ghost**, além de **Chris Redfield**, **Leon S. Kennedy** e o sinistro **Albert Wesker**, que ajustava os óculos escuros com um sorriso predatório.
 
 E, como se a situação não fosse insanamente opressiva o suficiente, do lado de fora do acampamento, três gigantes de metal transformaram-se com um estrondo de engrenagens cósmicas, assumindo as suas formas bípedes. **Optimus Prime**, **Bumblebee** e o Titã **BT-7274** (com o piloto Jack Cooper) ergueram-se como guardiões mechas de trinta pés de altura.
 
-— O-O que é... quem são vocês?\! — gaguejou um Mago da Hunters, a tremer.
+— O-O que é... quem são vocês?\! — gaguejou um Mago da Hunters, tremendo.
 
 O Slayer baixou a Super Escopeta e colocou a sua enorme mão blindada no ombro de Sung Jin-Woo. — Nós somos amigos do carregador. — disse o Slayer, num tom que não aceitava recusas. — Aonde ele vai com essa bagagem pesada, nós vamos também para garantir a segurança dele. Considere-nos um seguro de vida gratuito para a sua linha de apoio, Líder Ki-Hoon. Não vamos interferir no seu glorioso trabalho, apenas ficaremos na retaguarda.
 
@@ -45552,7 +45552,7 @@ O interior do portal era uma vasta e húmida caverna pantanosa. Jin-Woo carregav
 
 — Ele não parece estar tendo dificuldade... — comentou o caçador, impressionado.
 
-Jin-Woo olhou ao redor, os seus sentidos mágicos no limite. *"O portal ontem era grande, mas... esse é ainda maior? Que gigante."* — Ontem foi a sua primeira vez minerando, certo? — perguntou o caçador a caminhar a seu lado. — Então essa deve ser sua segunda vez entrando em um portal de Rank-A. O portal pode ser grande, mas dizem que a energia mágica que sai dele é mais fraca se comparada com o de ontem. Se fosse perigoso demais, o Grupo B não seria encarregado dele. O Grupo B da Guilda Hunters... se tirar os caçadores de Rank-S, mal tem diferença entre os dois grupos de ataque. 11 caçadores de Rank-A e 6 de Rank-B. Se fosse qualquer outra guilda, eles não conseguiriam dividir os membros deles em dois grupos assim.
+Jin-Woo olhou ao redor, os seus sentidos mágicos no limite. *"O portal ontem era grande, mas... esse é ainda maior? Que gigante."* — Ontem foi a sua primeira vez minerando, certo? — perguntou o caçador caminhando a seu lado. — Então essa deve ser sua segunda vez entrando em um portal de Rank-A. O portal pode ser grande, mas dizem que a energia mágica que sai dele é mais fraca se comparada com o de ontem. Se fosse perigoso demais, o Grupo B não seria encarregado dele. O Grupo B da Guilda Hunters... se tirar os caçadores de Rank-S, mal tem diferença entre os dois grupos de ataque. 11 caçadores de Rank-A e 6 de Rank-B. Se fosse qualquer outra guilda, eles não conseguiriam dividir os membros deles em dois grupos assim.
 
 Jin-Woo acenou com a cabeça, mas o seu coração batia de forma estranha. *"Vamos entrar. A energia mágica saindo do portal medido de fora com certeza é mais fraca do que o de ontem. A medição da Associação não parece estar errada... Mas por quê? Por que eu estou com a mesma sensação sinistra que senti quando fiquei preso no portal vermelho?"* Ele apertou as alças da mochila. *"Eu estou nervoso...? Eu não sou nem parte do grupo de ataque, eu deveria relaxar e não me preocupar muito. Não tem por que ficar nervoso com a Baluarte toda caminhando logo atrás de mim."*
 
@@ -45566,11 +45566,11 @@ Ki-Hoon aproximou-se de Jin-Woo. — Nosso grupo de ataque vai tomar conta de to
 
 À frente, Ki-Hoon apertou o punho da espada. *"Haa... Eu fui encarregado de liderar o grupo de ataque da Guilda Hunters pela primeira vez, mas... Se eu conseguir sucesso nessa raid, eu posso acabar sendo colocado como líder oficial do Grupo-B. Eu posso não ser o Mestre Choi Jong-In ou a Vice-Líder Cha Hae-In, mas eu ainda sou o melhor dentre os caçadores de Rank-A. Eu consigo\!"*
 
-A confiança exalava do Grupo B. Estavam a caminhar com orgulho. *"Se preparando para o combate sem nenhuma instrução falada... essa é a força de um grupo de ataque de Rank-A\!"* admirou-se Jin-Woo, ao ver a formação de escudos ser erguida num piscar de olhos quando o primeiro arbusto se mexeu.
+A confiança exalava do Grupo B. Estavam caminhando com orgulho. *"Se preparando para o combate sem nenhuma instrução falada... essa é a força de um grupo de ataque de Rank-A\!"* admirou-se Jin-Woo, ao ver a formação de escudos ser erguida num piscar de olhos quando o primeiro arbusto se mexeu.
 
 Mas o que saiu dos arbustos chocou todos. — O que... aqueles são?\! Chacais de Dungeon?\! — gritou o Mago de Fogo. — O que é isso? Por que têm chacais em uma dungeon de Rank-A?\! — É raro que chacais apareçam nos portais de Rank-A? — perguntou Gina. — Não, mas... chacais são monstros de Rank-C\! Já que eles são fracos demais e estão na base da cadeia alimentar, geralmente eles são caçados. Eles não conseguem manter suas matilhas já que são comidos por monstros mais fortes... os chacais não deveriam conseguir caçar nenhum monstro aqui mesmo se lutassem em grupo. Já que eles não conseguem derrotar as suas presas, eles acabam não conseguindo sobreviver.
 
-No fundo da formação, Jin-Woo estreitou os olhos. *"Uma marca de coleira?"* pensou ele, vendo o pescoço ferido de um chacal trémulo. *"Eles não são chacais comuns. Alguém domesticou eles. Significa que alguém está mantendo eles vivos de propósito, pra usá-los como cachorros de caça. Um monstro inteligente o suficiente pra libertar e mandar esses cães pra cima da gente. Indiferentemente da espécie, monstros inteligentes são difíceis de lidar. Talvez... minha sensação possa se tornar realidade."*
+No fundo da formação, Jin-Woo estreitou os olhos. *"Uma marca de coleira?"* pensou ele, vendo o pescoço ferido de um chacal trêmulo. *"Eles não são chacais comuns. Alguém domesticou eles. Significa que alguém está mantendo eles vivos de propósito, pra usá-los como cachorros de caça. Um monstro inteligente o suficiente pra libertar e mandar esses cães pra cima da gente. Indiferentemente da espécie, monstros inteligentes são difíceis de lidar. Talvez... minha sensação possa se tornar realidade."*
 
 Ele olhou para a névoa escura à direita. *"Os verdadeiros inimigos estão vindo."*
 
@@ -45596,11 +45596,11 @@ E então, antes que os Hunters pudessem processar a ajuda secreta de Jin-Woo, o 
 
 — **Hora de limpar o lixo.** — a voz gutural do Doom Slayer soou através da ligação da Baluarte.
 
-Um estrondo sónico rompeu o ar húmido. *BAM\!* Um tiro colossal do rifle de energia de Master Chief obliterou a cabeça do Orc suspenso no ar antes que este pudesse piscar. No mesmo instante, uma chuva de balas de calibre pesado perfurantes varreu a linha lateral direita. Ghost, Price e Soap, em perfeito sincronismo táctico, disparavam com precisão mortal nas juntas cegas das armaduras dos Orcs, rasgando carne grossa que magia falhou em furar.
+Um estrondo sônico rompeu o ar húmido. *BAM\!* Um tiro colossal do rifle de energia de Master Chief obliterou a cabeça do Orc suspenso no ar antes que este pudesse piscar. No mesmo instante, uma chuva de balas de calibre pesado perfurantes varreu a linha lateral direita. Ghost, Price e Soap, em perfeito sincronismo táctico, disparavam com precisão mortal nas juntas cegas das armaduras dos Orcs, rasgando carne grossa que magia falhou em furar.
 
 — *I AM THE STORM THAT IS APPROACHING\!* — um sussurro gélido precedeu um brilho azul. Vergil materializou-se no centro do grupo de dezoito Orcs. Um único desembainhar da Yamato ocorreu num microssegundo. Múltiplos cortes dimensionais esmagadores (*Judgement Cut*) despedaçaram quatro Orcs Superiores num banho de sangue e tripas.
 
-Dante desceu do céu a girar as suas armas *Ebony e Ivory*, metralhando com balas demoníacas, aterrando e cortando outros três Orcs ao meio com um sorriso zombeteiro. — *Jackpot\!*
+Dante desceu do céu girando as suas armas *Ebony e Ivory*, metralhando com balas demoníacas, aterrando e cortando outros três Orcs ao meio com um sorriso zombeteiro. — *Jackpot\!*
 
 Uma rajada de feixes de luz dourada perfurou a neblina como meteoros. Archer (EMIYA), posicionado numa árvore com o seu arco longo, disparou *Broken Phantasms* que obliteraram a perna de um Orc, enquanto Saber avançava num clarão dourado, o Vento Invisível da sua lâmina fatiando a resistente couraça mágica das bestas como se fosse papel.
 
@@ -45610,7 +45610,7 @@ Em menos de quatro segundos, a força avassaladora dos operativos de escolta des
 
 E, nas sombras do portal, a tela azul de Jin-Woo piscou. **(Você subiu de nível\!)** *"Consegui\! Matei um\!"* pensou Jin-Woo, ao ver as notificações. *"Eu posso subir de nível só por dar suporte e usar a Autoridade no grupo? Não sabia disso. Provavelmente eu poderia subir mais um nível se eu decidisse matar todos eles sozinho com os meus soldados. Mas já que a Hunters gastou muito dinheiro pra conseguir os direitos dessa dungeon e o Slayer assumiu o controle tático para não me expor totalmente... eu não deveria interferir demais. Isso é o melhor que posso fazer por eles."*
 
-Os caçadores da Guilda Hunters estavam no chão, ofegantes, os olhos esbugalhados perante a carnificina absurda e cirúrgica que a equipa de "guarda-costas do carregador" havia acabado de executar. — O-o que... o que foi que aconteceu? — gaguejou um Mago. — V-Vencemos? Acabou? Alguém se machucou? — Son Ki-Hoon verificava o seu próprio corpo, não acreditando que estava vivo. — Enquanto ainda estiverem respirando, nossos healers de Rank-A podem curar vocês\! — avisou Gina. — Não acredito que tinha um grupo inteiro de Orcs Superiores... — Temos sorte por nenhum de nós ter morrido... — resmungou um dos caçadores de Rank-B, olhando para o Slayer a recarregar a escopeta com calma estóica.
+Os caçadores da Guilda Hunters estavam no chão, ofegantes, os olhos esbugalhados perante a carnificina absurda e cirúrgica que a equipe de "guarda-costas do carregador" havia acabado de executar. — O-o que... o que foi que aconteceu? — gaguejou um Mago. — V-Vencemos? Acabou? Alguém se machucou? — Son Ki-Hoon verificava o seu próprio corpo, não acreditando que estava vivo. — Enquanto ainda estiverem respirando, nossos healers de Rank-A podem curar vocês\! — avisou Gina. — Não acredito que tinha um grupo inteiro de Orcs Superiores... — Temos sorte por nenhum de nós ter morrido... — resmungou um dos caçadores de Rank-B, olhando para o Slayer a recarregar a escopeta com calma estóica.
 
 *"Aquele escudeiro..."* Ki-Hoon olhou para Jin-Woo, e depois para as divindades guerreiras que o acompanhavam. *"Eles devem achar que os membros do nosso grupo de ataque são todos idiotas. Não tem como skills tipo o stealth e toda essa força massiva passarem despercebidas com magos ao redor..."*
 
@@ -45904,7 +45904,7 @@ Barreiras mágicas cobriram os Orcs Superiores, e suas armas começaram a pegar 
 
 ### **O Levantar dos Mortos**
 
-Jin-Woo continuou a caminhar em direção ao trono, com as mãos nos bolsos, passando casualmente no meio das lâminas trocadas entre orcs e sombras.
+Jin-Woo continuou caminhando em direção ao trono, com as mãos nos bolsos, passando casualmente no meio das lâminas trocadas entre orcs e sombras.
 
 — É inútil. — disse o Monarca das Sombras. — Quanto mais gastar seu tempo comigo, mais rápido vai perder seus soldados.
 
@@ -45928,7 +45928,7 @@ Jin-Woo olhou friamente para o Xamã em pânico. — Ainda tem muitos sobrando, 
 
 Enquanto a frente de batalha principal avançava sob o comando de Jin-Woo, os flancos da caverna estavam sendo absolutamente obliterados por uma força que os orcs simplesmente não conseguiam compreender.
 
-A equipe Baluarte estava a fazer um festival de atrocidades com os reforços do Xamã.
+A equipe Baluarte estava fazendo um festival de atrocidades com os reforços do Xamã.
 
 Dante saltou no ar, disparando com a Ebony e Ivory em um turbilhão de balas mágicas que perfuravam os crânios dos orcs em chamas. Ele cravou a espada Rebellion no chão e deslizou nela como se fosse um skate, decepando três monstros em sequência, antes de chutar a cara de um quarto.
 
@@ -46132,7 +46132,7 @@ O Slayer olhou para Cha Hae-In e depois para o Monarca. — E se a Vice-Líder C
 
 Os soldados da 141 e os operadores de combate riram baixo, empurrando gentilmente os embasbacados caçadores feridos para a enfermaria robótica da nave.
 
-Jin-Chul estava branco como papel. A sua mente, treinada para monitorizar ameaças nacionais, tentava processar o fato de que um encouraçado do tamanho de uma cordilheira estava escondido nos céus de Seul a vigiá-los e ninguém, nem mesmo as superpotências globais ou os Radares da Guilda, haviam detectado uma única interferência.
+Jin-Chul estava branco como papel. A sua mente, treinada para monitorar ameaças nacionais, tentava processar o fato de que um encouraçado do tamanho de uma cordilheira estava escondido nos céus de Seul a vigiá-los e ninguém, nem mesmo as superpotências globais ou os Radares da Guilda, haviam detectado uma única interferência.
 
 O Chefe da Divisão olhou para Jin-Woo, relembrando subitamente de um relatório diplomático aterrorizante e recente que lera da Guilda Tigre Branco. — Caçador Sung... eu lembrei da conversa do "Slayer" com o nosso Presidente Go Gun-Hee no saguão... — começou Jin-Chul, a voz tremendo pela primeira vez. — Quando ele disse que *'Se você quiser ir no nosso QG pedir ajuda ou conselhos, entre em contato direto com Ahn Sangmin ou Park Heejin da Tigre Branco. Eles sabem as coordenadas exatas da entrada blindada...'* Era exatamente dessa monstruosidade gigantesca nos céus que você estava falando?\! Algo invisível e apocalíptico que vocês podem usar para resolver as coisas sempre que quiserem e cuidar das crises que ninguém mais consegue abater... é para isso que vocês existem nas sombras?
 
@@ -46212,7 +46212,7 @@ Os caçadores da Hunters, ainda em estado de transe profundo perante a vista da 
 
 Woo Jin-Chul arrumou a gravata. Ele estava suando, mas o medo havia dado lugar a um deslumbramento profissional assustador. Ele sabia que o seu trabalho de "monitorar" Sung Jin-Woo havia acabado. O Presidente Go Gun-Hee precisava saber daquilo, mas, ao mesmo tempo, Jin-Chul percebeu que a Baluarte não era uma ameaça; eles eram o escudo final que a Terra precisava.
 
-— Chefe Chul. — chamou o Slayer. — A Equipe Charlie vai te guiar pela ala de diplomacia e comando central. Você verá como nós monitorizamos os portais que abrem na sua Coreia do Sul antes mesmo da sua Associação registrar as oscilações de mana. Vai aprender muita coisa útil para proteger os civis.
+— Chefe Chul. — chamou o Slayer. — A Equipe Charlie vai te guiar pela ala de diplomacia e comando central. Você verá como nós monitoramos os portais que abrem na sua Coreia do Sul antes mesmo da sua Associação registrar as oscilações de mana. Vai aprender muita coisa útil para proteger os civis.
 
 — E-Eu agradeço infinitamente a hospitalidade, Comandante Slayer. — Jin-Chul bateu continência, de forma rígida e respeitosa, e foi guiado pelos operadores de elite da Charlie.
 
@@ -46232,7 +46232,7 @@ Cha Hae-In olhou para a metrópole mágica e tecnológica da Terra Oca brilhando
 
 Ela soltou os ombros, permitindo-se um sorriso pequeno e raro. — Eu aceito o café. E a vista. — disse ela, caminhando lado a lado com Sung Jin-Woo.
 
-Enquanto a porta do elevador se fechava, a *Infinity Dreadnought* ancorava solenemente nas docas estelares do império oculto. A viagem da Guilda Hunters ao centro do multiverso estava apenas a começar, e as sombras e as armas forjadas na Terra Oca aguardavam o momento certo para voltar ao mundo lá em cima.
+Enquanto a porta do elevador se fechava, a *Infinity Dreadnought* ancorava solenemente nas docas estelares do império oculto. A viagem da Guilda Hunters ao centro do multiverso estava apenas começando, e as sombras e as armas forjadas na Terra Oca aguardavam o momento certo para voltar ao mundo lá em cima.
 
 ## **Capítulo 65: O Peso do Multiverso e a Véspera da Verdade**
 
@@ -46268,7 +46268,7 @@ O Doom Slayer acompanhou os caçadores até a área de desembarque. A sua presen
 
 O guerreiro de armadura verde ergueu a mão, e pequenos drones de serviço entregaram a Jin-Chul, Ki-Hoon e Hae-In pequenos dispositivos auriculares e painéis holográficos de bolso.
 
-— Nós lhes demos equipamentos de combate para sobreviverem, mas isso é para a logística. — explicou o Slayer, a voz gutural soando pelos alto-falantes da armadura. — É um comunicador direto com a rede da Baluarte. Caso vocês precisem de algo... seja um item de cura de emergência, extração, ou qualquer tipo de ajuda num portal que fuja do controle da vossa Associação, entrem em contato. Nós temos recursos ilimitados e podemos ajudar.
+— Nós lhes demos equipamentos de combate para sobreviverem, mas isso é para a logística. — explicou o Slayer, a voz gutural soando pelos alto-falantes da armadura. — É um comunicador direto com a rede da Baluarte. Caso vocês precisem de algo... seja um item de cura de emergência, extração, ou qualquer tipo de ajuda num portal que fuja do controle da sua Associação, entrem em contato. Nós temos recursos ilimitados e podemos ajudar.
 
 Jin-Chul segurou o comunicador com uma reverência cuidadosa. — Nós faremos bom uso disto, Comandante Slayer. A Associação de Caçadores... ou pelo menos a minha Divisão, tem uma dívida impagável com a Baluarte.
 
@@ -46494,7 +46494,7 @@ Do lado de fora, no saguão de espera restrito, Baek Yoon-Ho e Choi Jong-In leva
 
 Longe dali, pairando invisível na órbita baixa da estratosfera, no interior metálico e descontraído da *Infinity Dreadnought*.
 
-No gigantesco refeitório de elite, iluminado por luzes néon vermelhas, Dante estava atirado num sofá esfarrapado ao lado de Deadpool. Os dois dividiam uma pizza interdimensional e assistiam atentamente ao mega ecrã de controle que pirateava todos os canais de satélite da Coreia do Sul.
+No gigantesco refeitório de elite, iluminado por luzes néon vermelhas, Dante estava atirado num sofá esfarrapado ao lado de Deadpool. Os dois dividiam uma pizza interdimensional e assistiam atentamente à megatela de controle que pirateava todos os canais de satélite da Coreia do Sul.
 
 Deadpool deu um gole ruidoso no refrigerante e apontou para o noticiário que exibia a fachada da Associação de Caçadores em alerta vermelho. — OOOOOOOOH\! VEGA\! JARVIS\! IA DE BOLSO\! — berrou Deadpool, enfiando um pedaço inteiro de peperoni na boca sob a máscara erguida. — Avisa geral nos corredores\! Nosso moleque das sombras tá prestes a aparecer nas telas e quebrar o medidor de poder desses meros mortais\! Alguém faz a pipoca, caramba\!
 
@@ -46518,7 +46518,7 @@ Num apartamento de Seul, Sung Jin-Ah, vestida com o seu uniforme escolar, estava
 
 *“URGENTE: O DÉCIMO CAÇADOR DE RANK S DA COREIA É ANUNCIADO.”*
 
-A foto gigante de Sung Jin-Woo piscou no ecrã. Jin-Ah engasgou com a batata, os olhos quase saltando para fora das órbitas. Ela pulou do sofá, atirando o salgadinho para o ar. — E-Ei\! JIN-AH\! Seu irmão\!\! Seu irmão tá na TV\!\! — O grito agudo da amiga que estava na cozinha ressoou pela casa. — Mas que maluquice é essa?\! Por que meu próprio irmão estaria na TV nacional como um Rank S?\! Ele é o caçador mais fraco do mundo\!\!
+A foto gigante de Sung Jin-Woo piscou na tela. Jin-Ah engasgou com a batata, os olhos quase saltando para fora das órbitas. Ela pulou do sofá, atirando o salgadinho para o ar. — E-Ei\! JIN-AH\! Seu irmão\!\! Seu irmão tá na TV\!\! — O grito agudo da amiga que estava na cozinha ressoou pela casa. — Mas que maluquice é essa?\! Por que meu próprio irmão estaria na TV nacional como um Rank S?\! Ele é o caçador mais fraco do mundo\!\!
 
 \*\*\* Dez minutos antes da explosão de Jin-Woo nos noticiários, na fachada da Associação, Lee Min-Sung estava dando o seu último suspiro desesperado por holofotes, posando para os fotógrafos de forma dramática.
 
@@ -46532,7 +46532,7 @@ Min-Sung pensou com os seus botões, segurando o riso. *"Claro que isso é tudo 
 
 Min-Sung abraçou o Mestre Lim Tae-Gyu com um sorriso ensaiado. — E aqui está o orgulhoso líder da Guilda dos Ceifadores, Lim Tae-Kyu, que compartilha e chora do mesmo ponto de vista humilde que eu e vai me treinar\!
 
-Mas, antes que o Mestre Tae-Gyu pudesse abrir a boca para capitalizar o momento, o mundo parou. Os alarmes nos telemóveis de todos os milhares de repórteres presentes na praça dispararam simultaneamente com a notificação massiva do Governo Coreano.
+Mas, antes que o Mestre Tae-Gyu pudesse abrir a boca para capitalizar o momento, o mundo parou. Os alarmes nos celulares de todos os milhares de repórteres presentes na praça dispararam simultaneamente com a notificação massiva do Governo Coreano.
 
 — O QUÊ?\! Um Caçador de Rank-S?\! — gritou o repórter mais próximo. — Você acabou de receber a notícia oficial da Associação pelo app governamental?\! — Quê?\! Por que a recepção só me disse isso agora?\! É verdade que o décimo Caçador de Rank-S foi anunciado neste exato segundo?\! A página inicial nacional foi atualizada mesmo\!
 
@@ -46540,7 +46540,7 @@ A foto de Jin-Woo surgiu em todos os tablets. — *SUNG JIN-WOO \- RANK-S \- CLA
 
 O instinto jornalístico esmagou a ética civil. — Não posso deixar a chance de ser promovido e fazer uma reportagem sobre o Décimo Caçador de Rank-S escapar de forma alguma\! — P-Pessoal? Sai da frente do meu ângulo da porta\! — Ouvi dizer que apareceu um novo monstro mágico do Caçador de Rank-S, rápido\! Não deveriam falar isso pra nós antes pra arrumar as câmeras?\!
 
-A horda inteira de jornalistas, câmeras e vans literalmente atropelou o círculo de proteção de Lee Min-Sung. — Afastem-se\! Vira a câmera pra saída dos fundos\! — O-O quê?\! Mas... e a minha aposentadoria dramática?\! — choramingou Min-Sung, sendo ignorado como lixo. — Ei, Repórter Lim\! E a minha capa?\! — gritou o ator, em desespero. — Ah, Sr. Lee Min-Sung\! Te ligo mais tarde no ano que vem, talvez\! — gritou o repórter a correr. — ISSO MESMO, EQUIPE, MUDE A CAPA DE AMANHÃ AGORA PRA "A VERGONHA GLOBAL DE UM RANK-E SE TORNA A MAIOR ALEGRIA NACIONAL DE UM RANK-S"\!
+A horda inteira de jornalistas, câmeras e vans literalmente atropelou o círculo de proteção de Lee Min-Sung. — Afastem-se\! Vira a câmera pra saída dos fundos\! — O-O quê?\! Mas... e a minha aposentadoria dramática?\! — choramingou Min-Sung, sendo ignorado como lixo. — Ei, Repórter Lim\! E a minha capa?\! — gritou o ator, em desespero. — Ah, Sr. Lee Min-Sung\! Te ligo mais tarde no ano que vem, talvez\! — gritou o repórter, correndo. — ISSO MESMO, EQUIPE, MUDE A CAPA DE AMANHÃ AGORA PRA "A VERGONHA GLOBAL DE UM RANK-E SE TORNA A MAIOR ALEGRIA NACIONAL DE UM RANK-S"\!
 
 Na multidão, um ex-caçador fofoqueiro olhou para as fotos. — Que merda foi essa...? Aquele moleque não é o Sr. Sung que minerava com a gente?\! Por que o Sr. Sung tá no jornal gigantesco da Time?\! Ah, é ele mesmo. Eu sabia\! Assim que ele olhou nos meus olhos no acampamento de ontem eu achei que ia morrer devorado\! Deixa só eu ler a matéria e ver que tipo de crime bárbaro ele cometeu\! — Que crime ele cometeu, imbecil?\! Ele é o herói da Coreia agora\! O décimo Caçador de Rank-S da Coreia, Sung Jin-Woo\! Acabaram de anunciar ele como o mais forte Mago de Rank-S que já pisou na Terra\!
 
@@ -46566,7 +46566,7 @@ Enquanto isso, de volta ao caos dos fundos da Associação. As portas estilhaça
 
 Jin-Woo puxou o capuz, frustrado. *"Vai ser incrivelmente cansativo e demorado se eu for parar pra lidar educadamente com a histeria de todos eles. O Slayer e os generais da Baluarte devem estar rachando de rir de mim na nave assistindo a isso."* — Vamos, Sistema. — ele murmurou para a sua própria sombra.
 
-No exato momento em que os microfones foram empurrados no rosto dele, Jin-Woo ativou a velocidade pura das suas estatísticas de nível monárquico. Ele não correu; ele evaporou do campo de visão humano. *ZOOOOOM\!* Os repórteres ficaram a piscar para o ar vazio. — T-Tá tranquilo... H-Huh?\! Cadê o homem?\! O que foi isso?\! Um Mago puro de invocação com essa velocidade assassina física sobre-humana?\! Como ele sumiu?\!
+No exato momento em que os microfones foram empurrados no rosto dele, Jin-Woo ativou a velocidade pura das suas estatísticas de nível monárquico. Ele não correu; ele evaporou do campo de visão humano. *ZOOOOOM\!* Os repórteres ficaram piscando para o ar vazio. — T-Tá tranquilo... H-Huh?\! Cadê o homem?\! O que foi isso?\! Um Mago puro de invocação com essa velocidade assassina física sobre-humana?\! Como ele sumiu?\!
 
 A alguns metros de distância, observando do alto de um carro forte, Baek Yoon-Ho apertou os olhos dourados de tigre. O suor de puro predador escorria pelo rosto dele. — Sr. Baek? Você viu pra onde o alvo foi? — perguntou o assistente, sem entender nada. — Ele é absurdamente rápido... Rápido e invisível a ponto de os meus olhos de Besta de Rank S não conseguirem acompanhar as pernas dele direito\! — respondeu Yoon-Ho, ofegante. — Eu já sabia que ele era perigosamente forte quando o conheci. Mas esse agora não é o maldito problema\! A velocidade letal dele agora... e a energia mágica colossal, sombria e abissal que nós sentimos vazando de propósito da sala de avaliação\! Que força massiva está vindo do Sung Jin-Woo?\!
 
@@ -47024,7 +47024,7 @@ Jin-Woo olhou para Goto Ryuji. A aura emanando do homem era densa e ameaçadora.
 
 Os olhos de Goto se arregalaram. *Esse garoto está falando sério mesmo? Interessante.* — Já que temos nossa Healer de Rank-S, Shimizu, ninguém vai se machucar seriamente — declarou Goto. — Por mim tudo bem.
 
-A arena foi esvaziada. O ar pareceu ficar rarefeito. Cha Hae-In, com os olhos vidrados, observava ansiosa. *Se o Sung Jin-Woo for alguém que tem a habilidade de continuar a evoluir... então é possível que ele esteja ainda mais forte do que da última vez que o vi.*
+A arena foi esvaziada. O ar pareceu ficar rarefeito. Cha Hae-In, com os olhos vidrados, observava ansiosa. *Se o Sung Jin-Woo for alguém que tem a habilidade de continuar evoluindo... então é possível que ele esteja ainda mais forte do que da última vez que o vi.*
 
 — Certo. Então, vamos come-
 
@@ -53866,7 +53866,7 @@ Jin Mori, equilibrando seu bastão mágico no nariz, suspirou teatralmente.
 
 — Lá vai o Deadpool quebrando a quarta parede de novo para falar com o pessoal de fora da fic...
 
-Alheia à plateia multiversal, Angela continuou a sufocar o garoto enquanto afagava seus cabelos.
+Alheia à plateia multiversal, Angela continuou sufocando o garoto enquanto afagava seus cabelos.
 
 — Você passou por tantas e tantas dificuldades mesmo sendo tão jovem... Oh, Arthurzinho\!
 
@@ -75393,7 +75393,7 @@ O Slayer tirou de uma das bolsas presas à armadura um pacote de equipamentos e 
 
 **Doom Slayer:**
 
-— Aqui, pega. Se equipa. É o mesmo equipamento da equipe dos Wolfs. Você vai precisar.
+— Aqui, pega. Se equipe. É o mesmo equipamento da equipe dos Wolfs. Você vai precisar.
 
 Arthur prendeu as placas por baixo do casaco do uniforme sem fazer perguntas. Chris Redfield se aproximou e ajustou o módulo no ombro dele com dois toques.
 
@@ -124168,7 +124168,7 @@ Contou que tinha ido àquela sala, naquela noite, para cortar o fio.
 
 **Seris:**
 
-— O fio do Rahdeas. Esses sete eram a rede dele aqui em baixo. Os túneis. Os amuletos. As crianças. Tudo passava por eles. Quando o Rahdeas caiu, a rede ficou solta. Sem dono. E o Agrona ia mandar alguém pegar. Alguém pior que o Rahdeas.
+— O fio do Rahdeas. Esses sete eram a rede dele aqui embaixo. Os túneis. Os amuletos. As crianças. Tudo passava por eles. Quando o Rahdeas caiu, a rede ficou solta. Sem dono. E o Agrona ia mandar alguém pegar. Alguém pior que o Rahdeas.
 
 **Arthur:**
 

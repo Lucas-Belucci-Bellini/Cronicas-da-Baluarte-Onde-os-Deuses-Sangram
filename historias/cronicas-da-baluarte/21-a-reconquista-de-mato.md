@@ -134,7 +134,7 @@ O silêncio que se seguiu foi absoluto. Pela primeira vez na história de Mato, 
 
 ## **Capítulo 5: O Olho de Deus sobre o Inferno**
 
-No centro da mega-infraestrutura, a **Zona de Lançamento Argent** pulsava com uma luz azul intensa. Não eram foguetes convencionais; eram cápsulas de inserção orbital que não precisavam de oxigénio para queimar, impulsionadas por energia pura.
+No centro da mega-infraestrutura, a **Zona de Lançamento Argent** pulsava com uma luz azul intensa. Não eram foguetes convencionais; eram cápsulas de inserção orbital que não precisavam de oxigênio para queimar, impulsionadas por energia pura.
 
 ### **1\. O Despertar da Rede Sentinela**
 
@@ -154,19 +154,19 @@ As Capitãs foram convocadas para ver os resultados. Pela primeira vez, elas vir
 
 **Mira Kamiunten** cerrou os punhos ao ver a imagem processada por IA: a silhueta de um dos Deuses, **Taikyoku**, movendo-se num vale oculto que as patrulhas humanas nunca conseguiram alcançar.
 
-— "Vocês lutavam no escuro," — disse a voz grave do Slayer, aproximando-se do grupo. — "Os vossos Pêssegos dão-vos força, mas não vos dão visão. Agora, o inimigo não tem onde se esconder. Nós não vamos esperar que eles nos ataquem. Nós vamos caçá-los."
+— "Vocês lutavam no escuro," — disse a voz grave do Slayer, aproximando-se do grupo. — "Os seus Pêssegos dão força a vocês, mas não lhes dão visão. Agora, o inimigo não tem onde se esconder. Nós não vamos esperar que eles nos ataquem. Nós vamos caçá-los."
 
 ### **3\. A Visão do Predador**
 
-No ecrã principal, **VEGA** destacou oito assinaturas de energia divina. — "Assinaturas confirmadas. Os Oito Deuses do Trovão estão ativos. Iniciando triangulação para operações de contra-ataque," — anunciou a IA.
+Na tela principal, **VEGA** destacou oito assinaturas de energia divina. — "Assinaturas confirmadas. Os Oito Deuses do Trovão estão ativos. Iniciando triangulação para operações de contra-ataque," — anunciou a IA.
 
-O Slayer olhou para **Kyouka** e **Tenka**. — "Preparem os vossos esquadrões. Não para patrulhas, mas para incursões de extermínio. A Baluarte vai fornecer o transporte e a cobertura pesada. Vocês vão entrar e terminar o serviço."
+O Slayer olhou para **Kyouka** e **Tenka**. — "Preparem os seus esquadrões. Não para patrulhas, mas para incursões de extermínio. A Baluarte vai fornecer o transporte e a cobertura pesada. Vocês vão entrar e terminar o serviço."
 
-**Tenka Izumo** deu um sorriso predatório, ajustando as luvas. — "Finalmente. Estava a começar a ficar aborrecida com tanta construção. Vamos ver como esses 'deuses' reagem quando o céu começa a disparar de volta."
+**Tenka Izumo** deu um sorriso predatório, ajustando as luvas. — "Finalmente. Estava começando a ficar aborrecida com tanta construção. Vamos ver como esses 'deuses' reagem quando o céu começa a disparar de volta."
 
 ### **4\. O Rugido de Godzilla**
 
-Como se respondesse à declaração de guerra, um rugido atómico ecoou vindo da base da Infinity. **Godzilla** sentiu a ativação dos satélites e a intenção do Slayer. O Rei dos Monstros caminhou em direção à zona de lançamento, a sua presença garantindo que qualquer retaliação dos deuses seria recebida com fogo radioativo.
+Como se respondesse à declaração de guerra, um rugido atômico ecoou vindo da base da Infinity. **Godzilla** sentiu a ativação dos satélites e a intenção do Slayer. O Rei dos Monstros caminhou em direção à zona de lançamento, a sua presença garantindo que qualquer retaliação dos deuses seria recebida com fogo radioativo.
 
 ## **Capítulo 6: A Vanguarda do Extermínio**
 
@@ -202,7 +202,7 @@ O Slayer observou o rastro de radiação no céu e virou-se para as Capitãs. �
 
 ## **Capítulo 7: O Crepúsculo dos Deuses e a Alvorada de Ferro**
 
-A névoa de Mato, que por séculos escondeu os segredos dos Deuses do Trovão, estava a ser dissipada por ventiladores atmosféricos gigantes instalados ao longo das **Estradas Eternas**. O silêncio que se seguiu à baforada atómica de Godzilla era pesado, interrompido apenas pelo som rítmico de metal sobre metal.
+A névoa de Mato, que por séculos escondeu os segredos dos Deuses do Trovão, estava sendo dissipada por ventiladores atmosféricos gigantes instalados ao longo das **Estradas Eternas**. O silêncio que se seguiu à baforada atômica de Godzilla era pesado, interrompido apenas pelo som rítmico de metal sobre metal.
 
 ### **1\. O Questionamento das Capitãs**
 
@@ -210,23 +210,23 @@ No pátio da 7ª Unidade, agora transformado num centro logístico de alta tecno
 
 **Mira Kamiunten (2ª Unidade)** olhava para um grupo de Space Marines que limpavam os seus fuzis de plasma. — "Kyouka, olha para isto. Mato já não é um campo de batalha... é uma zona de construção militar. Onde ficamos nós nesta história? Se as máquinas do Slayer e os Titãs dele podem limpar sectores inteiros, para que servimos nós e os nossos Pêssegos?"
 
-**Fubuki Azuma (9ª Unidade)** aproximou-se, o olhar fixo no Portal de Ascensão. — "Nós não somos mais a linha de frente, Mira. Somos a guarda de retaguarda de algo muito maior. O Slayer não está a defender Mato. Ele está a **anexar** Mato à Baluarte. Ele transformou a nossa sobrevivência numa operação industrial."
+**Fubuki Azuma (9ª Unidade)** aproximou-se, o olhar fixo no Portal de Ascensão. — "Nós não somos mais a linha de frente, Mira. Somos a guarda de retaguarda de algo muito maior. O Slayer não está defendendo Mato. Ele está **anexando** Mato à Baluarte. Ele transformou a nossa sobrevivência numa operação industrial."
 
 ### **2\. O Diálogo de Ferro**
 
 O Slayer desceu da plataforma da Infinity num Pelican negro. Ao caminhar em direção às Capitãs, a sua presença fazia o ar vibrar com a energia Argent. Ele parou diante delas, a sua armadura Praetor ainda emitindo um calor residual.
 
-— "Vocês sentem-se inúteis," — disse o Slayer, a voz grave e direta. — "Sentem que o vosso poder foi ofuscado. Mas ouçam bem: eu não vim aqui para vos substituir. Vim para vos dar uma guerra que vocês possam **vencer**, em vez de uma que apenas tentam sobreviver."
+— "Vocês sentem-se inúteis," — disse o Slayer, a voz grave e direta. — "Sentem que o seu poder foi ofuscado. Mas ouçam bem: eu não vim aqui para vos substituir. Vim para vos dar uma guerra que vocês possam **vencer**, em vez de uma que apenas tentam sobreviver."
 
-Ele apontou para o horizonte, onde os satélites Argus brilhavam como estrelas artificiais. — "Os vossos governantes em Tóquio queriam que vocês fossem mártires. Eu quero que vocês sejam conquistadoras. Mato não será mais a vossa prisão. Será o vosso ponto de partida para limpar este universo de qualquer 'deus' que se ache no direito de escravizar a humanidade."
+Ele apontou para o horizonte, onde os satélites Argus brilhavam como estrelas artificiais. — "Os seus governantes em Tóquio queriam que vocês fossem mártires. Eu quero que vocês sejam conquistadoras. Mato não será mais a sua prisão. Será o seu ponto de partida para limpar este universo de qualquer 'deus' que se ache no direito de escravizar a humanidade."
 
 ### **3\. O Rugido de Godzilla e a Resposta de Mato**
 
 Como se o próprio planeta respondesse à arrogância do Slayer, um tremor massivo abalou a terra. Mas não era um ataque. Era **Godzilla**, que caminhava em direção às montanhas do Norte, onde as assinaturas de energia dos Deuses do Trovão eram mais fortes.
 
-O Rei dos Monstros parou no topo de um desfiladeiro e, num gesto de puro domínio, soltou uma **baforada atómica** diretamente para o céu roxo. O feixe rosa rasgou as nuvens, criando um vácuo que sugou a névoa para o espaço, revelando por um breve momento o verdadeiro céu de Mato — negro e frio.
+O Rei dos Monstros parou no topo de um desfiladeiro e, num gesto de puro domínio, soltou uma **baforada atômica** diretamente para o céu roxo. O feixe rosa rasgou as nuvens, criando um vácuo que sugou a névoa para o espaço, revelando por um breve momento o verdadeiro céu de Mato — negro e frio.
 
-— "Vejam," — disse o Slayer, enquanto o clarão rosa iluminava o seu visor. — "Ele está a dizer-lhes que o território tem um novo dono. E ele não aceita rendições."
+— "Vejam," — disse o Slayer, enquanto o clarão rosa iluminava o seu visor. — "Ele está lhes dizendo que o território tem um novo dono. E ele não aceita rendições."
 
 **Yuuki**, ao lado de Kyouka, sentiu o seu sangue ferver. A insegurança desapareceu, substituída por uma vontade de luta que nunca sentira antes. — "Eles não são deuses," — murmurou Yuuki, olhando para a Infinity. — "São apenas alvos."
 
@@ -377,7 +377,7 @@ O Slayer acionou o comunicador de rádio, sua voz ecoando por toda a base da 7ª
 
 — "Master Chief. Rokuro. Annette. Nagumo. Preparem-se," — ordenou o Slayer. — "Vamos visitar a Comandante-Chefe. Quebec, quero os tanques em posição de transporte. Se isso for uma armadilha, não deixaremos pedra sobre pedra."
 
-**Hajime Nagumo** respondeu imediatamente pelo rádio, com um tom audaz: — "Entendido, Chefe. A Infinity já está a calibrar os canhões para suporte orbital sobre a 10ª Unidade. Se alguém tossir na direção errada, eu apago o código postal deles."
+**Hajime Nagumo** respondeu imediatamente pelo rádio, com um tom audaz: — "Entendido, Chefe. A Infinity já está calibrando os canhões para suporte orbital sobre a 10ª Unidade. Se alguém tossir na direção errada, eu apago o código postal deles."
 
 ### **4\. O Conselho de Kyouka**
 
@@ -1047,7 +1047,7 @@ Ren Yamashiro assumiu a palavra, sua voz carregada de uma autoridade que parecia
 
 Ren caminhou lentamente ao redor da mesa, parando atrás da cadeira vazia que deveria ser de Kyouka.
 
-> "O Slayer é o fim e o início. Os arquivos são claros: mesmo que este mundo, esta dimensão ou toda a realidade conhecida seja apagada da existência, o Slayer continuará a ser. Ele existe porque o Mal é um conceito fundamental. Enquanto houver uma faísca de maldade, ele é a sombra que a persegue. E, mesmo que o Mal fosse um dia totalmente erradicado, ele continuaria existindo no vácuo, pois ele é a garantia de que o equilíbrio nunca será quebrado. Ele é imutável. Ele é eterno."
+> "O Slayer é o fim e o início. Os arquivos são claros: mesmo que este mundo, esta dimensão ou toda a realidade conhecida seja apagada da existência, o Slayer continuará sendo. Ele existe porque o Mal é um conceito fundamental. Enquanto houver uma faísca de maldade, ele é a sombra que a persegue. E, mesmo que o Mal fosse um dia totalmente erradicado, ele continuaria existindo no vácuo, pois ele é a garantia de que o equilíbrio nunca será quebrado. Ele é imutável. Ele é eterno."
 
 Um silêncio sepulcral dominou a sala. **Mira Kamiunten** apertou os punhos, e **Fubuki Azuma** fechou os olhos, processando o peso daquelas palavras. Elas, que detinham o poder supremo sobre Mato, acabavam de ser informadas de que eram insignificantes diante de uma força que nem o apagamento da realidade poderia destruir.
 
