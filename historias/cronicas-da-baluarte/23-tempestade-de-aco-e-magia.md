@@ -198,7 +198,7 @@ O Slayer observava em silêncio. A **Infinity 2** estava deixando de ser uma con
 
 ## **Capítulo 6: O Ventre da Besta e os Hangares da Perdição**
 
-Com o cérebro Cybertroniano operando em simbiose com VEGA e o esqueleto de 26 quilómetros estabilizado, a **Infinity 2** começou a desenvolver o seu "sistema digestivo" e as suas garras. Não era apenas uma nave de transporte; era uma base militar móvel de proporções divinas. Hajime Nagumo, utilizando as impressoras de matéria escala Titã, começou a esculpir as baías de lançamento que abrigariam o poder de fogo da Baluarte.
+Com o cérebro Cybertroniano operando em simbiose com VEGA e o esqueleto de 26 quilômetros estabilizado, a **Infinity 2** começou a desenvolver o seu "sistema digestivo" e as suas garras. Não era apenas uma nave de transporte; era uma base militar móvel de proporções divinas. Hajime Nagumo, utilizando as impressoras de matéria escala Titã, começou a esculpir as baías de lançamento que abrigariam o poder de fogo da Baluarte.
 
 ### **Os 26 Compartimentos de Titãs: As Criptas dos Jaegers**
 
@@ -212,7 +212,7 @@ No eixo central da nave, Nagumo projetou uma avenida colossal apelidada de **"Co
 
 Abaixo das baías dos Jaegers, a Infinity 2 abriu espaço para os seus hangares de aviação e veículos terrestres, utilizando os catálogos técnicos recuperados (conforme os registros da UNSC e bases de dados externas).
 
-**1\. Domínio Aéreo (Setor Águia):** As pistas de descolagem internas estendiam-se por quilómetros. Fileiras intermináveis de **D77-TC Pelicans** e **F-99 Wombats** ocupavam os níveis superiores.
+**1\. Domínio Aéreo (Setor Águia):** As pistas de descolagem internas estendiam-se por quilômetros. Fileiras intermináveis de **D77-TC Pelicans** e **F-99 Wombats** ocupavam os níveis superiores.
 
 * **Caças de Superioridade:** Milhares de unidades preparadas para descer e saturar o céu de Jura. Graças à tecnologia de Nagumo, os motores agora utilizavam uma mistura de combustível fóssil e plasma Argent, permitindo manobras que desafiavam a gravidade local.
 
@@ -220,13 +220,13 @@ Abaixo das baías dos Jaegers, a Infinity 2 abriu espaço para os seus hangares 
 
 * **Tanques M808 Scorpion:** Milhares de unidades com canhões de 90mm, agora reforçados com blindagem de Titânio-A.  
 * **Veículos de Ataque M12 Warthog:** Equipados com metralhadoras rotativas e canhões Gauss, prontos para missões de reconhecimento rápido.  
-* **Blindados de Combate:** Conforme os registos de veículos terrestres, divisões inteiras de tanques de batalha principais foram alinhadas, criando um mar de camuflagem militar e aço frio.
+* **Blindados de Combate:** Conforme os registros de veículos terrestres, divisões inteiras de tanques de batalha principais foram alinhadas, criando um mar de camuflagem militar e aço frio.
 
 ### **O Toque do Mestre: Logística de Optimus Prime**
 
 **Optimus Prime** supervisionava a organização dos hangares. Ele garantiu que cada veículo, desde o menor *Warthog* até ao maior *Pelican*, estivesse conectado à rede neural da nave. — "A força de um exército não reside apenas nas suas armas, mas na rapidez com que elas respondem ao chamado do dever," — declarou Optimus, enquanto um braço robótico instalava um sistema de navegação Cybertroniano num esquadrão de tanques.
 
-**Hajime Nagumo** caminhava ao lado do **Doom Slayer** pela passarela que atravessava o hangar de tanques. Ele apontou para as fileiras intermináveis de blindados que brilhavam sob as luzes vermelhas de emergência. — "Slayer, veja isto. Temos veículos suficientes aqui para nivelar o Império Oriental e a Federação Tempest ao mesmo tempo. E o melhor? Cada um deles é imune a baixas flutuações de magia. Se o Rimuru tentar usar um campo anti-magia, os nossos Scorpions vão continuar a disparar como se nada tivesse acontecido."
+**Hajime Nagumo** caminhava ao lado do **Doom Slayer** pela passarela que atravessava o hangar de tanques. Ele apontou para as fileiras intermináveis de blindados que brilhavam sob as luzes vermelhas de emergência. — "Slayer, veja isto. Temos veículos suficientes aqui para nivelar o Império Oriental e a Federação Tempest ao mesmo tempo. E o melhor? Cada um deles é imune a baixas flutuações de magia. Se o Rimuru tentar usar um campo anti-magia, os nossos Scorpions vão continuar disparando como se nada tivesse acontecido."
 
 O Slayer olhou para o exército silencioso abaixo de si. Ele sentia a prontidão. A **Infinity 2** já não era um sonho de engenharia; era uma fábrica de guerra completa. Com 26 Jaegers, milhares de aviões e dezenas de milhares de veículos terrestres, a Baluarte tinha finalmente os dentes necessários para morder o mundo de *Tensura*.
 

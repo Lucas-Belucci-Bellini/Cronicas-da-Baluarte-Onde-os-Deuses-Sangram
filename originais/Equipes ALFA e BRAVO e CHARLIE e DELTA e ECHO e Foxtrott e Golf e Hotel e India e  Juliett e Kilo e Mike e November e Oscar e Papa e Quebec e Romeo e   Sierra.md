@@ -473,12 +473,12 @@
 ### **10.5 Reservas e Veículos de Teste (Área Experimental)**
 
 * **Protótipos: 10 unidades do F-15EX Eagle II (para testes de carga pesada de mísseis).**  
-* **Drones Ala (Loyal Wingman): 500 drones autónomos que voam ao lado dos F-35, servindo como iscos ou plataformas de tiro adicionais.**
+* **Drones Ala (Loyal Wingman): 500 drones autônomos que voam ao lado dos F-35, servindo como iscas ou plataformas de tiro adicionais.**
 
 ### **10.6 Infraestrutura dos Hangares Aéreos**
 
 * **Pistas de Lançamento: 8 pistas EMALS internas que lançam os caças através de aberturas seladas por campos de força na proa e laterais da nave.**  
-* **Recolha de Aeronaves: Sistema de ganchos magnéticos e redes de energia que permitem que um caça aterre com segurança mesmo que a nave esteja a realizar manobras evasivas de 2g.**  
+* **Recolha de Aeronaves: Sistema de ganchos magnéticos e redes de energia que permitem que um caça aterre com segurança mesmo que a nave esteja realizando manobras evasivas de 2g.**  
 * **Oficinas Automáticas: Braços robóticos geridos por Ratchet (Transformers) que conseguem rearmar e reabastecer um caça em menos de 180 segundos ("Pit-stop" de combate).**
 
 ---
@@ -585,7 +585,7 @@
 
 ### **12.5 Unidades de Defesa de Casco (UUV \- Drones Subaquáticos)**
 
-* **Quantidade: 1.000 unidades autónomas.**  
+* **Quantidade: 1.000 unidades autônomas.**  
 * **Função: Patrulham a parte inferior da Infinity quando ela está em contato com a água, agindo como minas inteligentes que perseguem alvos hostis.**
 
 ---

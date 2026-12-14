@@ -6,7 +6,7 @@ O interior do Pelican era um ambiente de metal frio, cheirando a óleo hidráuli
 
 Subitamente, um sinal sonoro agudo ecoou e a pesada rampa de liga de titânio começou a subir com um zumbido hidráulico implacável.
 
-— "Esperem\! O que estão a fazer?\!" — Kyouka levantou-se num salto, a mão instintivamente buscando o cabo da sua espada, embora estivesse exausta. — "Ainda estamos em Mato\! Se fecharem a rampa agora, como vamos ver o caminho de volta para o portal terrestre?"
+— "Esperem\! O que estão fazendo?\!" — Kyouka levantou-se num salto, a mão instintivamente buscando o cabo da sua espada, embora estivesse exausta. — "Ainda estamos em Mato\! Se fecharem a rampa agora, como vamos ver o caminho de volta para o portal terrestre?"
 
 Yuuki também se aproximou, confuso. — "A capitã tem razão\! O ar de Mato é respirável, não precisam selar a nave assim tão cedo\!"
 
@@ -14,13 +14,13 @@ O **Doom Slayer** não se moveu. Ele permanecia estático, uma estátua de armad
 
 — "Sentem-se e segurem-se. A partir deste ponto, a pressão atmosférica cai 15% a cada dez segundos."
 
-— "Do que é que estás a falar?" — Shushu interveio, os olhos arregalados. — "Nós estamos apenas a subir... não estamos a sair do mundo\!"
+— "Do que é que estás falando?" — Shushu interveio, os olhos arregalados. — "Nós estamos apenas subindo... não estamos saindo do mundo\!"
 
-— "Errado," disse **Hajime Nagumo**, surgindo das sombras da cabine de pilotagem enquanto guardava uma de suas pistolas personalizadas. Ele apontou para um pequeno monitor na parede lateral do Pelican. — "Vocês acham que Mato é uma dimensão infinita. Nós medimos. É um satélite dimensional. E neste momento, estamos a atravessar a exosfera."
+— "Errado," disse **Hajime Nagumo**, surgindo das sombras da cabine de pilotagem enquanto guardava uma de suas pistolas personalizadas. Ele apontou para um pequeno monitor na parede lateral do Pelican. — "Vocês acham que Mato é uma dimensão infinita. Nós medimos. É um satélite dimensional. E neste momento, estamos atravessando a exosfera."
 
-No monitor, as garotas viram uma imagem que as fez perder o fôlego. O horizonte de Mato começou a curvar-se. O céu, que antes era de um roxo doentio, estava a tornar-se negro, salpicado por estrelas mais brilhantes do que qualquer uma que já tivessem visto no Japão.
+No monitor, as garotas viram uma imagem que as fez perder o fôlego. O horizonte de Mato começou a curvar-se. O céu, que antes era de um roxo doentio, estava se tornando negro, salpicado por estrelas mais brilhantes do que qualquer uma que já tivessem visto no Japão.
 
-— "O oxigênio acabou há três mil metros," continuou o Slayer, sua voz rouca e gutural fazendo o peito de Yuuki vibrar. — "Se a rampa estivesse aberta, os vossos pulmões teriam colapsado. Bem-vindos ao vácuo."
+— "O oxigênio acabou há três mil metros," continuou o Slayer, sua voz rouca e gutural fazendo o peito de Yuuki vibrar. — "Se a rampa estivesse aberta, os seus pulmões teriam colapsado. Bem-vindos ao vácuo."
 
 Um solavanco violento sacudiu o Pelican. Elas sentiram o peso de seus corpos aumentar cinco vezes enquanto a nave vencia a gravidade final.
 
@@ -2101,7 +2101,7 @@ O silêncio que se seguiu foi quebrado por um som que não se ouvia naquela casa
 
 — "Vai ser um problema mesmo," — concordou Benio, pegando um ohagi e dando uma mordida pequena. — "Como vamos explicar que o nosso 'guia turístico' era um Spartan de dois metros de altura e que o nosso 'hotel' era uma nave de guerra em órbita?"
 
-Os dois continuaram a rir, imaginando as perguntas absurdas dos colegas. O peso no peito ainda estava lá, a saudade de Sae era uma ferida aberta, mas pela primeira vez, eles conseguiam respirar sem sentir que estavam sufocando. O instinto de guerreiro, que fora abafado pela dor, começou a latejar novamente sob a pele.
+Os dois continuaram rindo, imaginando as perguntas absurdas dos colegas. O peso no peito ainda estava lá, a saudade de Sae era uma ferida aberta, mas pela primeira vez, eles conseguiam respirar sem sentir que estavam sufocando. O instinto de guerreiro, que fora abafado pela dor, começou a latejar novamente sob a pele.
 
 #### **A Vigilância do Comandante**
 

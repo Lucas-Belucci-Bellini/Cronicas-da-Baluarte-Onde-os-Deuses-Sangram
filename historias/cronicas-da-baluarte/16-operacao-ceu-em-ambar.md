@@ -6,7 +6,7 @@ O silêncio nas câmaras inferiores da Baluarte era absoluto, interrompido apena
 
 O **Doom Slayer** permanecia imóvel, com os braços cruzados, observando as leituras que VEGA extraía dos arquivos científicos da InGen. O que os civis chamavam de "milagre da ciência", o Slayer via como uma violação da barreira entre a vida e o abismo.
 
-— "Slayer," — a voz de VEGA ressoou, fria e analítica. — "A análise dos documentos de Michael Crichton confirma o pior cenário. A InGen não está apenas clonando animais. Eles sofrem do 'Efeito Humpty-Dumpty'. O DNA está tão fragmentado que eles estão forçando a coesão orgânica através de frequências piónicas. Eles transformaram a Ilha Nublar em um farol. Se não intervirmos, a instabilidade genética vai rasgar o véu da realidade."
+— "Slayer," — a voz de VEGA ressoou, fria e analítica. — "A análise dos documentos de Michael Crichton confirma o pior cenário. A InGen não está apenas clonando animais. Eles sofrem do 'Efeito Humpty-Dumpty'. O DNA está tão fragmentado que eles estão forçando a coesão orgânica através de frequências piônicas. Eles transformaram a Ilha Nublar em um farol. Se não intervirmos, a instabilidade genética vai rasgar o véu da realidade."
 
 O Slayer descruzou os braços e deu um único passo à frente. Ele sabia que uma invasão ostensiva da Baluarte causaria uma guerra mundial. Precisavam de precisão. Precisavam de fantasmas.
 
@@ -18,7 +18,7 @@ As portas do centro de comando se abriram. **Tatsuya Shiba** liderava o continge
 
 Ele apontou para o holograma da ilha.
 
-— "A InGen acha que está recebendo 90 adolescentes ricos para um intercâmbio científico. Nosso objetivo é triplo: Primeiro, mapear toda a infraestrutura de contenção. Segundo, identificar os pontos de ruptura piónica. Terceiro, garantir que, quando o caos de Ian Malcolm se concretizar, a Baluarte seja a única força com controle total sobre a ilha."
+— "A InGen acha que está recebendo 90 adolescentes ricos para um intercâmbio científico. Nosso objetivo é triplo: Primeiro, mapear toda a infraestrutura de contenção. Segundo, identificar os pontos de ruptura piônica. Terceiro, garantir que, quando o caos de Ian Malcolm se concretizar, a Baluarte seja a única força com controle total sobre a ilha."
 
 ### **O Peso da Responsabilidade**
 
@@ -26,7 +26,7 @@ Anos Voldigoad deu um passo à frente, seus olhos carmesim brilhando levemente s
 
 O Slayer aproximou-se do grupo. Ele parou diante de um dos pupilos mais jovens, que segurava firmemente a alça de sua mochila. O gigante de metal não disse nada, mas sua presença emanava uma única ordem: *Não falhem.*
 
-— "As **Malas de Schrödinger** estão seladas," — continuou Tatsuya. — "Sob os livros e roupas, cada um de vocês carrega o arsenal de cerâmica balística da Baluarte. Lembrem-se: na ilha, vocês são estudantes curiosos. Reclamem do calor, tirem fotos dos dinossauros, ajam como turistas. Mas, sob a pele, mantenham os sensores piónicos e o treinamento Ghost ativos 24 horas por dia."
+— "As **Malas de Schrödinger** estão seladas," — continuou Tatsuya. — "Sob os livros e roupas, cada um de vocês carrega o arsenal de cerâmica balística da Baluarte. Lembrem-se: na ilha, vocês são estudantes curiosos. Reclamem do calor, tirem fotos dos dinossauros, ajam como turistas. Mas, sob a pele, mantenham os sensores piônicos e o treinamento Ghost ativos 24 horas por dia."
 
 ### **O Partir das Sombras**
 
@@ -42,13 +42,13 @@ O intercâmbio havia começado.
 
 O jato privado da Academia Sentinela cortava as nuvens sobre o Pacífico com uma suavidade que camuflava a natureza da carga que transportava. No interior da cabine de luxo, o silêncio era absoluto. Não havia a excitação típica de adolescentes numa viagem de férias. Havia apenas o som metálico de verificações biométricas e o murmúrio baixo de frequências de rádio.
 
-**Tatsuya Shiba** mantinha os olhos fixos num monitor holográfico de pulso. Ele estava a monitorizar os sinais vitais dos 90 alunos. Todos estavam em estado de "Alerta Calmo".
+**Tatsuya Shiba** mantinha os olhos fixos num monitor holográfico de pulso. Ele estava monitorando os sinais vitais dos 90 alunos. Todos estavam em estado de "Alerta Calmo".
 
 — "Aproximação em dez minutos," — a voz de **Asagi Aiba** ressoou nos auriculares de condução óssea de todos os presentes. Ela não estava no avião, mas a sua presença digital era onipresente, operando a partir do centro de comando na Virgínia. — "Iniciei a injeção de pacotes de dados falsos no tráfego aéreo da InGen. Para os radares deles, somos apenas o voo executivo 'Sentinela-01'. Já infiltrei o manifesto de passageiros. Vocês são oficialmente estudantes de biogenética, herdeiros de fortunas e entusiastas de dinossauros."
 
 ### **A Chegada a Nublar**
 
-Quando as rodas do jato tocaram a pista privada da InGen na Ilha Nublar, o ar mudou. Através das janelas de policarbonato, os alunos viram a selva densa abraçando as instalações de betão e vidro. Era um paraíso artificial construído sobre uma falha geológica e ética.
+Quando as rodas do jato tocaram a pista privada da InGen na Ilha Nublar, o ar mudou. Através das janelas de policarbonato, os alunos viram a selva densa abraçando as instalações de concreto e vidro. Era um paraíso artificial construído sobre uma falha geológica e ética.
 
 A porta do jato abriu-se, revelando o calor húmido e o cheiro a vegetação pré-histórica. No fundo da escada, uma comitiva da InGen aguardava, liderada pelo próprio **Dr. Henry Wu**. Ele exibia um sorriso polido, o sorriso de um homem que se acredita o arquiteto da criação.
 
@@ -60,7 +60,7 @@ Wu piscou, momentaneamente desconcertado pela profundidade técnica da observaç
 
 ### **A Prova de Fogo: A Alfândega InGen**
 
-Os 90 alunos foram conduzidos para o terminal de segurança. A InGen orgulhava-se dos seus sistemas: scanners de raios-X de espectro total, detetores de massa metálica e sensores químicos capazes de detetar uma grama de C4 a quilómetros de distância.
+Os 90 alunos foram conduzidos para o terminal de segurança. A InGen orgulhava-se dos seus sistemas: scanners de raios-X de espectro total, detetores de massa metálica e sensores químicos capazes de detetar uma grama de C4 a quilômetros de distância.
 
 Tatsuya caminhou calmamente em direção ao scanner principal, transportando a sua **Mala de Schrödinger**. Dois pupilos seguiam-no, imitando a sua postura descontraída.
 
@@ -68,13 +68,13 @@ Tatsuya caminhou calmamente em direção ao scanner principal, transportando a s
 
 O que a segurança da InGen viu nos seus monitores foi o seguinte: t-shirts dobradas, computadores portáteis, livros de cálculo, kits de higiene e alguns dispositivos de medição biológica escolares.
 
-O que os sensores **Beekeeper** da Baluarte estavam a fazer, no entanto, era uma obra-prima de guerra eletrónica. As malas não estavam apenas a "esconder" o equipamento; elas estavam a emitir uma contrafrequência que "pintava" uma imagem falsa dentro dos processadores da InGen. No interior de cada mala, sob uma camada de cerâmica indetetável, repousavam os fuzis modulares, trajes de compressão **Ghost** e granadas de pulso eletromagnético.
+O que os sensores **Beekeeper** da Baluarte estavam fazendo, no entanto, era uma obra-prima de guerra eletrônica. As malas não estavam apenas "escondendo" o equipamento; elas estavam emitindo uma contrafrequência que "pintava" uma imagem falsa dentro dos processadores da InGen. No interior de cada mala, sob uma camada de cerâmica indetetável, repousavam os fuzis modulares, trajes de compressão **Ghost** e granadas de pulso eletromagnético.
 
 Tatsuya passou pelo detetor de metais. O silêncio do aparelho foi a confirmação do sucesso. *Treinamento Ghost nível 1 concluído,* pensou ele. *Eles estão cegos na própria casa.*
 
 ### **O Check-in no Hilton e a Primeira Sombra**
 
-Após a receção, os alunos foram transportados para o luxuoso hotel Hilton no centro do parque. A opulência era vasta: aquários gigantes, hologramas de braquiossauros e buffets exóticos. Para os turistas comuns, era o céu. Para os 90 operadores da Baluarte, era o "Terreno de Operações Alfa".
+Após a recepção, os alunos foram transportados para o luxuoso hotel Hilton no centro do parque. A opulência era vasta: aquários gigantes, hologramas de braquiossauros e buffets exóticos. Para os turistas comuns, era o céu. Para os 90 operadores da Baluarte, era o "Terreno de Operações Alfa".
 
 Ao entrarem nos seus quartos, a transformação começou. Sem trocar uma única palavra em voz alta, as 30 células de três pessoas iniciaram os protocolos **Beekeeper**.
 
@@ -82,9 +82,9 @@ No quarto de Tatsuya, ele abriu a sua mala com uma sequência biométrica rápid
 
 Dois dos seus pupilos, movendo-se com a fluidez de **SEALs**, escalaram as paredes do quarto com ganchos magnéticos silenciosos, inserindo micro-câmeras nas condutas de ar. Em menos de quinze minutos, os 90 alunos tinham transformado três andares do hotel num centro de espionagem capaz de ouvir até os batimentos cardíacos dos dinossauros nas jaulas distantes.
 
-Lá fora, a noite caía sobre a Ilha Nublar. Os turistas riam no Mainstreet, ignorando que o predador mais perigoso da ilha não estava atrás de cercas elétricas. Estava sentado no quarto 402, a monitorizar o código-fonte da segurança do parque.
+Lá fora, a noite caía sobre a Ilha Nublar. Os turistas riam no Mainstreet, ignorando que o predador mais perigoso da ilha não estava atrás de cercas elétricas. Estava sentado no quarto 402, a monitorar o código-fonte da segurança do parque.
 
-O **Doom Slayer**, a milhares de quilómetros dali, recebeu um sinal verde no seu painel. A Baluarte tinha aterrado. E a InGen tinha acabado de entregar as chaves do seu reino aos seus futuros executores.
+O **Doom Slayer**, a milhares de quilômetros dali, recebeu um sinal verde no seu painel. A Baluarte tinha aterrado. E a InGen tinha acabado de entregar as chaves do seu reino aos seus futuros executores.
 
 # **Capítulo 3: O Fantasma no Fluxo e o Setor Omitido**
 
@@ -98,7 +98,7 @@ No "QG" improvisado no Hilton, **Asagi Aiba** operava cercada por telas holográ
 
 A célula liderada por **Tatsuya Shiba**, acompanhado por seus dois pupilos, moveu-se através da vegetação densa ao norte do parque. Eles não usavam as estradas; moviam-se por rotas que o treinamento **Delta Force** identificou como "ângulos mortos" das torres de vigia.
 
-— "Mantenham a formação em V," — ordenou Tatsuya. — "Ativem os visores de espectro piónico. Se a InGen está escondendo algo, não é apenas biológico."
+— "Mantenham a formação em V," — ordenou Tatsuya. — "Ativem os visores de espectro piônico. Se a InGen está escondendo algo, não é apenas biológico."
 
 À medida que se aproximavam das coordenadas enviadas por Asagi, a floresta mudava. O som dos animais comuns desaparecia. O que encontraram não era uma atração: era uma fortaleza de concreto cinza, camuflada pela vegetação, sem logotipos, sem avisos. Apenas um código de acesso que não aparecia nos guias do parque.
 
@@ -110,7 +110,7 @@ Usando táticas de escalada **Ghost**, o trio atingiu o topo da muralha de 12 me
 
 A criatura parou. Ela não olhou para cima, mas suas narinas dilataram.
 
-— "Ela está tentando nos rastrear," — observou Tatsuya, mantendo a calma absoluta. — "Nossos trajes estão no modo de supressão total, mas ela está sentindo o deslocamento de ar. Isso não é um dinossauro. É uma quimera piónica."
+— "Ela está tentando nos rastrear," — observou Tatsuya, mantendo a calma absoluta. — "Nossos trajes estão no modo de supressão total, mas ela está sentindo o deslocamento de ar. Isso não é um dinossauro. É uma quimera piônica."
 
 Nesse momento, o rádio de Tatsuya estalou com a voz de **VEGA**, vinda diretamente da base da Baluarte nos EUA: — *"Confirmado, Equipe Juliett. O que vocês estão vendo é o Ativo Híbrido: Indominus Rex. Meus algoritmos detectaram que a InGen usou DNA de várias espécies para estabilizar o 'Efeito Humpty-Dumpty'. O resultado é uma criatura que possui consciência de predador, mas carece de instinto natural. Ela é uma falha na realidade."*
 
@@ -144,25 +144,25 @@ Eles encontraram uma estrada de asfalto escondida sob uma densa camada de camufl
 
 ### **O Recinto Oculto**
 
-Após dois quilómetros de progressão silenciosa, eles chegaram. Uma muralha de betão armado de 12 metros de altura erguia-se entre as árvores, coberta por trepadeiras para se misturar à paisagem. Não havia janelas, apenas câmaras de alta definição que a equipe de Asagi já tinha colocado em *loop*.
+Após dois quilômetros de progressão silenciosa, eles chegaram. Uma muralha de concreto armado de 12 metros de altura erguia-se entre as árvores, coberta por trepadeiras para se misturar à paisagem. Não havia janelas, apenas câmaras de alta definição que a equipe de Asagi já tinha colocado em *loop*.
 
 Usando as luvas de aderência do traje **SEAL**, o trio escalou a parede em segundos. Do topo, eles olharam para baixo.
 
 O que viram não era um dinossauro comum. Era uma criatura pálida, quase espectral, com garras que pareciam foices e olhos que brilhavam com uma inteligência malévola e fria. Ela estava parada, no meio da chuva, olhando diretamente para a parede onde eles estavam — embora eles estivessem camuflados e contra o vento.
 
-— "Mestre Tatsuya," — sussurrou um dos pupilos, checando o sensor piónico. — "O nível de radiação de fundo está a subir. Esta coisa... o DNA dela é uma colagem de monstros. Ela está a tentar processar a nossa presença não pelo cheiro, mas pela perturbação no campo piónico."
+— "Mestre Tatsuya," — sussurrou um dos pupilos, checando o sensor piônico. — "O nível de radiação de fundo está subindo. Esta coisa... o DNA dela é uma colagem de monstros. Ela está tentando processar a nossa presença não pelo cheiro, mas pela perturbação no campo piônico."
 
 ### **O Pânico dos Guardas**
 
 Abaixo deles, numa passarela de metal, dois guardas da ACU (Unidade de Contenção de Ativos) conversavam, fumando nervosamente sob um pequeno teto. Os microfones **Beekeeper** de Tatsuya captaram cada palavra:
 
-— *"O Dr. Wu está louco. Ele disse para aumentar a voltagem da cerca outra vez. A coisa está a tentar aprender onde os sensores falham. Se o Hammond ou a diretoria descobrirem que este setor nem sequer foi registado no seguro do parque, estamos todos presos."*
+— *"O Dr. Wu está louco. Ele disse para aumentar a voltagem da cerca outra vez. A coisa está tentando aprender onde os sensores falham. Se o Hammond ou a diretoria descobrirem que este setor nem sequer foi registado no seguro do parque, estamos todos presos."*
 
-Tatsuya sinalizou para a sua equipa gravar os dados.
+Tatsuya sinalizou para a sua equipe gravar os dados.
 
 — "Eles criaram algo que não conseguem controlar e decidiram simplesmente apagá-lo dos livros," — concluiu Tatsuya. — "Asagi, comunica ao Slayer: encontrámos o ponto zero. A Indominus Rex é a âncora do efeito Humpty-Dumpty. A InGen não tem um parque; eles têm uma bomba biológica prestes a detonar."
 
-Antes do sol nascer, os três já estavam de volta aos seus quartos. Às oito da manhã, estavam no pequeno-almoço com os outros alunos, fingindo reclamar que o barulho da tempestade não os deixou dormir. O teatro continuava, mas agora a Baluarte sabia exatamente onde atacar.
+Antes do sol nascer, os três já estavam de volta aos seus quartos. Às oito da manhã, estavam no café da manhã com os outros alunos, fingindo reclamar que o barulho da tempestade não os deixou dormir. O teatro continuava, mas agora a Baluarte sabia exatamente onde atacar.
 
 # **Capítulo 4: O Tabuleiro Humano e os Visitantes VIP**
 
@@ -196,7 +196,7 @@ Dentro da Sala de Controle, **Asagi Aiba** conseguiu acesso como parte de um "to
 
 — "Bonita camiseta. O clássico nunca morre," — disse Asagi, sorrindo. Enquanto Lowery começava a falar animadamente sobre o desastre de 93, Asagi conectou um transmissor invisível na porta USB sob a mesa.
 
-Imediatamente, a IA da Baluarte, **VEGA**, começou a sugar os ecrãs de **Vivian** e a monitorar as conversas de **Simon Masrani** no helicóptero.
+Imediatamente, a IA da Baluarte, **VEGA**, começou a sugar as telas de **Vivian** e a monitorar as conversas de **Simon Masrani** no helicóptero.
 
 ### **O Diagnóstico da Baluarte**
 
@@ -213,7 +213,7 @@ O capítulo termina com o **Slayer**, de volta na base da Baluarte, recebendo o 
 
 # **Capítulo 5: Protocolo de Contingência e a Sombra dos Titãs**
 
-A reunião de cúpula no 12º andar do Hilton não era mais apenas entre alunos. Através de um canal de comunicação de banda larga piónica, a imagem do **Doom Slayer** surgiu no centro da sala, cercado pela estática carmesim de sua armadura.
+A reunião de cúpula no 12º andar do Hilton não era mais apenas entre alunos. Através de um canal de comunicação de banda larga piônica, a imagem do **Doom Slayer** surgiu no centro da sala, cercado pela estática carmesim de sua armadura.
 
 **Tatsuya Shiba** tomou a palavra, sua expressão era de uma seriedade gélida. — "Slayer, a situação em Nublar é volátil. A InGen perdeu o controle moral e técnico. A Indominus é uma anomalia que o sistema não consegue computar. Não podemos mais operar apenas como fantasmas. Precisamos de botas no chão e de uma linha de frente pronta para o impacto."
 
@@ -360,7 +360,7 @@ Os alunos o arrastaram para um setor isolado da floresta, onde uma unidade de in
 
 Wu, tremendo, tentou justificar sua "arte", mas foi interrompido por um sinal sonoro. O dispositivo Beekeeper de Asagi estava pronto.
 
-— "Escute bem, Doutor," — disse Lina, aproximando um dispositivo piónico da têmpora de Wu. — "Nós vamos levar suas pesquisas. Vamos levar seus segredos. E mesmo que você saia vivo desta ilha, você nunca se lembrará de nós. Para você, este dia será apenas uma falha de sistema, um apagão na sua mente. A Baluarte não existe na sua realidade."
+— "Escute bem, Doutor," — disse Lina, aproximando um dispositivo piônico da têmpora de Wu. — "Nós vamos levar suas pesquisas. Vamos levar seus segredos. E mesmo que você saia vivo desta ilha, você nunca se lembrará de nós. Para você, este dia será apenas uma falha de sistema, um apagão na sua mente. A Baluarte não existe na sua realidade."
 
 O dispositivo emitiu um pulso de luz azul. Os olhos de Wu ficaram brancos por um segundo antes de ele desmaiar. Toda a sua memória das últimas 48 horas e da existência dos alunos da Baluarte foi reescrita por uma sugestão hipnótica profunda.
 
@@ -398,7 +398,7 @@ Nesse exato momento, a selva ao redor de Owen e Claire "ganhou vida". Os 60 alun
 
 Owen Grady, o ex-fuzileiro, reconheceu a formação instantaneamente. — "Não são estudantes, Claire. Olhe para a disciplina de gatilho... a forma como cobrem os ângulos mortos. Esses caras são militares de elite. Mais do que isso... são operadores de forças especiais que eu nunca vi em lugar nenhum."
 
-BT-7274 parou ao lado de Owen, sua enorme lente óptica azul focando no treinador de raptores. — *"Protocolo 3: Proteger o Piloto e aliados civis. Senhor Grady, por favor, recue para trás do meu chassi. A varredura indica que a criatura híbrida está prestes a entrar em estado de frenesi piónico."*
+BT-7274 parou ao lado de Owen, sua enorme lente óptica azul focando no treinador de raptores. — *"Protocolo 3: Proteger o Piloto e aliados civis. Senhor Grady, por favor, recue para trás do meu chassi. A varredura indica que a criatura híbrida está prestes a entrar em estado de frenesi piônico."*
 
 ### **O Confronto Final do Padoque**
 
@@ -438,13 +438,13 @@ O Slayer apontou para o norte, onde o Monte Sibo rugia silenciosamente no horizo
 
 — "VEGA, inicie a fase dois," — ordenou o Slayer.
 
-— *"Entendido, Slayer. Equipas Delta e Charlie já estão em posição na base do vulcão,"* — a IA respondeu pelos alto-falantes de todos os presentes. — *"Senhor Masrani, seus engenheiros ignoraram as leituras tectônicas. O vulcão está instável devido às perfurações geotérmicas da InGen."*
+— *"Entendido, Slayer. Equipes Delta e Charlie já estão em posição na base do vulcão,"* — a IA respondeu pelos alto-falantes de todos os presentes. — *"Senhor Masrani, seus engenheiros ignoraram as leituras tectônicas. O vulcão está instável devido às perfurações geotérmicas da InGen."*
 
 O Slayer olhou fixamente para Masrani. — "Vão para a parte do vulcão onde ninguém pode construir. Minhas equipes já estão lá. Comecem a aliviar a pressão da lava sob as ordens dos meus sargentos. Se o Monte Sibo explodir, não haverá parque para você chorar."
 
 ### **O Início da Ocupação**
 
-Enquanto Masrani e Claire eram escoltados por **Bumblebee** (em sua forma de robô) em direção ao centro de comando vulcânico, os alunos da Baluarte começaram a fortificar a ilha. **Jack Cooper** e **BT-7274** iniciaram a construção de barreiras de energia piónica ao redor das áreas turísticas, garantindo que nenhum outro dinossauro pudesse causar pânico.
+Enquanto Masrani e Claire eram escoltados por **Bumblebee** (em sua forma de robô) em direção ao centro de comando vulcânico, os alunos da Baluarte começaram a fortificar a ilha. **Jack Cooper** e **BT-7274** iniciaram a construção de barreiras de energia piônica ao redor das áreas turísticas, garantindo que nenhum outro dinossauro pudesse causar pânico.
 
 Naquele momento, o Jurassic World deixou de ser um resort de férias. Sob o olhar do Slayer e o aço dos Autobots, a Ilha Nublar tornou-se a fortaleza mais avançada do planeta. A heresia de Henry Wu tinha sido cortada pela raiz, mas a verdadeira purificação da ilha estava apenas começando.
 
@@ -468,7 +468,7 @@ Sob a supervisão de **Master Chief** e dos engenheiros da **UNSC**, os alunos p
 
 — "Este material é uma liga de titânio-A com infusão de energia Argent," — explicou o Chief para uma classe de pupilos enquanto observavam o novo recinto do T-Rex. — "A integridade estrutural aqui é absoluta. A menos que algo com o poder de saída de energia de um **Godzilla** decida descarregar um sopro atômico direto nesta parede, nada que respire nesta ilha sairá sem permissão."
 
-Os novos portões eram controlados por IAs de nível **VEGA**, e as cercas emitiam campos de força piónicos que desestimulavam qualquer comportamento agressivo dos animais, mantendo-os em um estado de calma induzida.
+Os novos portões eram controlados por IAs de nível **VEGA**, e as cercas emitiam campos de força piônicos que desestimulavam qualquer comportamento agressivo dos animais, mantendo-os em um estado de calma induzida.
 
 ### **O Interrogatório Trans-Setorial**
 
@@ -494,7 +494,7 @@ No centro de operações da **Base Echo**, as telas holográficas de **Asagi Aib
 
 — "Slayer, a curiosidade política está atingindo o ápice," — informou Asagi, ajustando seus óculos de interface. — "Senadores e investidores globais estão pressionando a Masrani Global. Eles querem saber qual é o 'próximo grande ativo'. Eles não viram os relatórios da Indominus; eles só veem o lucro de novos monstros."
 
-O **Doom Slayer**, que observava o monitoramento piónico do Monte Sibo, virou-se lentamente. A mensagem era clara: o mundo exterior ainda estava faminto pela mesma arrogância que quase destruiu a ilha.
+O **Doom Slayer**, que observava o monitoramento piônico do Monte Sibo, virou-se lentamente. A mensagem era clara: o mundo exterior ainda estava faminto pela mesma arrogância que quase destruiu a ilha.
 
 ### **O ultimato a Henry Wu**
 
@@ -592,7 +592,7 @@ O Slayer observava, através da janela do Centro de Inovação, os turistas rind
 
 ### **O Caminho do Medo**
 
-Enquanto isso, a comitiva de políticos, liderada por um Senador Henderson ainda trêmulo e com as calças sujas de poeira, era escoltada pelos corredores de vidro. Eles passavam por alunos da Academia Sentinela que nem sequer se dignavam a olhar para eles; os jovens estavam ocupados demais operando tablets com diagramas piónicos e sequenciamento genético avançado.
+Enquanto isso, a comitiva de políticos, liderada por um Senador Henderson ainda trêmulo e com as calças sujas de poeira, era escoltada pelos corredores de vidro. Eles passavam por alunos da Academia Sentinela que nem sequer se dignavam a olhar para eles; os jovens estavam ocupados demais operando tablets com diagramas piônicos e sequenciamento genético avançado.
 
 Ao chegarem à porta blindada do Laboratório Principal, o grupo parou. Dois soldados da **UNSC**, vestindo armaduras de combate completas, cruzaram seus fuzis de assalto na frente da entrada.
 
@@ -632,7 +632,7 @@ VEGA mudou a projeção. O holograma começou a rodar uma simulação tática em
 
 As imagens eram brutais: a Giroesfera esmagada com Zach e Gray dentro, o Centro de Inovação transformado em um necrotério. Os políticos assistiam, pálidos, vendo suas carreiras e vidas serem devoradas na simulação.
 
-— *"E isso é apenas o começo,"* — continuou VEGA. — *"O DNA quimérico desta criatura agia como um condutor piónico. Em 48 horas, a instabilidade genética abriria uma fenda na realidade local. O Jurassic World não seria um parque de dinossauros. Seria um portal de invasão."*
+— *"E isso é apenas o começo,"* — continuou VEGA. — *"O DNA quimérico desta criatura agia como um condutor piônico. Em 48 horas, a instabilidade genética abriria uma fenda na realidade local. O Jurassic World não seria um parque de dinossauros. Seria um portal de invasão."*
 
 ### **O Olhar da Sentinela**
 
@@ -726,7 +726,7 @@ No centro da sala, de costas para a porta, estava o **Doom Slayer**. Ele estava 
 
 — "Wu\!" — Grant chamou, mas sua voz perdeu a força ao ver o Slayer se virar lentamente.
 
-O Slayer não disse nada de imediato. Ele apenas fixou o visor do capacete no Dr. Grant. A pressão piónica na sala aumentou, uma sensação de que um deus da guerra estava julgando a alma de cada um ali.
+O Slayer não disse nada de imediato. Ele apenas fixou o visor do capacete no Dr. Grant. A pressão piônica na sala aumentou, uma sensação de que um deus da guerra estava julgando a alma de cada um ali.
 
 — "Então... você é o 'Slayer'?" — perguntou Ellie Sattler, sendo a primeira a recuperar a fala, embora sua mão tremesse levemente. — "E este..." — ela olhou para o Master Chief — "parece ter saído de uma guerra interestelar."
 
@@ -796,7 +796,7 @@ O Coringa parou e olhou para o Batman. — "O que você acha, Morceguinho? Ele �
 
 Enquanto o interrogatório prosseguia nas profundezas, o segredo da **Baluarte** era revelado nos sistemas de VEGA. O **Doom Slayer** tinha feito uma única exigência inegociável: **nada de abominações**.
 
-O DNA dos dinossauros que Wu estava criando agora não era "puro" no sentido clássico da InGen. A própria Baluarte tinha injetado marcadores genéticos de controle — um código de segurança piónico. Se qualquer criatura morresse, o DNA repassado aos predadores que a comessem agiria como um inibidor, impedindo mutações caóticas como a da Indominus. A Baluarte não estava apenas criando animais; estava criando um ecossistema com um "freio de mão" biológico.
+O DNA dos dinossauros que Wu estava criando agora não era "puro" no sentido clássico da InGen. A própria Baluarte tinha injetado marcadores genéticos de controle — um código de segurança piônico. Se qualquer criatura morresse, o DNA repassado aos predadores que a comessem agiria como um inibidor, impedindo mutações caóticas como a da Indominus. A Baluarte não estava apenas criando animais; estava criando um ecossistema com um "freio de mão" biológico.
 
 ### **O Segredo nos Campos de Herbívoros**
 
@@ -964,11 +964,11 @@ A selva da Ilha Sorna era um organismo vivo que tentava, a cada segundo, retomar
 
 O estado da instalação era deplorável: concreto rachado, painéis solares despedaçados e uma antena de comunicações tombada. **Mike-13 (Tank)** e **Mike-14 (Wall)** lideraram a frente com escudos de energia portáteis.
 
-— "Equipe, estabeleçam o perímetro\!" — ordenou o Capitão Kaidonovsky. — "Nada de concreto hoje. Vamos usar placas de **Titânio-A** e reforço piónico. Quero este lugar pronto para aguentar um impacto de Categoria 1 em 15 minutos."
+— "Equipe, estabeleçam o perímetro\!" — ordenou o Capitão Kaidonovsky. — "Nada de concreto hoje. Vamos usar placas de **Titânio-A** e reforço piônico. Quero este lugar pronto para aguentar um impacto de Categoria 1 em 15 minutos."
 
 Os pupilos do esquadrão Mike-Bravo agiram com precisão mecânica. Usando ferramentas de soldagem por plasma, eles fixaram placas metálicas diretamente sobre o concreto velho. Em vez de janelas de vidro, instalaram **Visores de Grafeno Blindado**.
 
-No topo da estrutura, **Mike-22 (Bunker)** instalou uma **Torre de Metralhadora Inteligente MK-II**. A arma não disparava balas comuns; eram projéteis de tungsténio capazes de perfurar a couraça de um *Anquilossauro* se necessário. O sensor da torre girava silenciosamente, varrendo a mata com lasers infravermelhos.
+No topo da estrutura, **Mike-22 (Bunker)** instalou uma **Torre de Metralhadora Inteligente MK-II**. A arma não disparava balas comuns; eram projéteis de tungstênio capazes de perfurar a couraça de um *Anquilossauro* se necessário. O sensor da torre girava silenciosamente, varrendo a mata com lasers infravermelhos.
 
 ### **A Armadilha da BioSyn**
 
@@ -986,7 +986,7 @@ Com um movimento cirúrgico, Forge neutralizou a armadilha. Assim que o EMP foi 
 
 ### **O Olho que Tudo Vê**
 
-O terminal mostrava o que o Slayer já suspeitava: a subestação estava a enviar imagens de câmaras térmicas escondidas em pântanos próximos. As câmaras mostravam um grupo de **Maiassauros** a ser monitorizado, mas o que chamou a atenção foi um ponto de calor excessivo que se movia rapidamente entre as árvores, fora do campo de visão normal.
+O terminal mostrava o que o Slayer já suspeitava: a subestação estava enviando imagens de câmeras térmicas escondidas em pântanos próximos. As câmeras mostravam um grupo de **Maiassauros** a ser monitorado, mas o que chamou a atenção foi um ponto de calor excessivo que se movia rapidamente entre as árvores, fora do campo de visão normal.
 
 — "Capitão, detectamos movimento clandestino," — informou Mike-13. — "Não é um dinossauro. O padrão de calor é irregular, como um motor camuflado ou um traje de baixa tecnologia."
 
@@ -1002,11 +1002,11 @@ A humidade da Ilha Sorna era como uma cortina pesada, mas os cinco especialistas
 
 A missão era clara: criar uma "teia" de vigilância que permitisse ao Slayer ver cada batimento cardíaco na ilha.
 
-**Ghost (Delta-37)** parou diante de uma árvore gigantesca, cujas raízes pareciam garras enterradas na terra. Com um gesto manual, ele sinalizou para a equipa dispersar. **Cipher** abriu a sua mochila táctica e retirou um **Sensor Acústico de Baixa Frequência**.
+**Ghost (Delta-37)** parou diante de uma árvore gigantesca, cujas raízes pareciam garras enterradas na terra. Com um gesto manual, ele sinalizou para a equipe dispersar. **Cipher** abriu a sua mochila táctica e retirou um **Sensor Acústico de Baixa Frequência**.
 
 — "Instalando o primeiro nó," — sussurrou Cipher. O dispositivo, do tamanho de uma granada, foi cravado no tronco. Ao ser ativado, libertou milhares de micro-filamentos que se espalharam pela casca da árvore e pelo solo, conectando-se às raízes.
 
-A quilómetros dali, no centro de comando, **VEGA** confirmou a ligação: — *"Conexão estabelecida. Agora consigo ouvir o movimento sísmico de qualquer criatura num raio de 500 metros. Continuem."*
+A quilômetros dali, no centro de comando, **VEGA** confirmou a ligação: — *"Conexão estabelecida. Agora consigo ouvir o movimento sísmico de qualquer criatura num raio de 500 metros. Continuem."*
 
 ### **O Cerco dos Raptores**
 
@@ -1018,9 +1018,9 @@ Eram os **Velociraptores da Sorna**. Diferente dos de Nublar, estes tinham penas
 
 Um dos raptores, o macho alfa do grupo, parou a poucos metros de **Ghost**. Ele inclinou a cabeça, farejando o ar, emitindo um estalido gutural que parecia uma comunicação codificada.
 
-— "Eles estão a tentar triangular a nossa posição pelo som," — murmurou Null pelo canal interno. — "Devo neutralizar?"
+— "Eles estão tentando triangular a nossa posição pelo som," — murmurou Null pelo canal interno. — "Devo neutralizar?"
 
-— "Negativo," — a voz do **Slayer** interveio no rádio. — "Eles são parte do ecossistema que vamos proteger. Ativem o **Repulsor de Frequência Ultra-Sónica**."
+— "Negativo," — a voz do **Slayer** interveio no rádio. — "Eles são parte do ecossistema que vamos proteger. Ativem o **Repulsor de Frequência Ultra-Sônica**."
 
 ### **O Recuo Silencioso**
 
@@ -1034,7 +1034,7 @@ O alfa saltou para trás, as suas garras arranhando o solo. Ele soltou um ganido
 
 Ao instalarem o último sensor do sector, **Vector** tropeçou em algo metálico enterrado sob camadas de húmus e musgo. Ao limpar a área, revelou uma placa de metal com o logótipo da **BioSyn**, mas com um detalhe perturbador: a placa estava marcada com marcas de garras imensas, que pareciam ter derretido o metal.
 
-— "Slayer, encontramos algo," — disse Vector, transmitindo a imagem. — "Não são marcas de garras comuns. Parecem térmicas. Como se o animal que atacou isto tivesse o sangue a ferver."
+— "Slayer, encontramos algo," — disse Vector, transmitindo a imagem. — "Não são marcas de garras comuns. Parecem térmicas. Como se o animal que atacou isto tivesse o sangue fervendo."
 
 O capítulo termina com o **Slayer** a olhar para a imagem no laboratório principal, enquanto **VEGA** começa a cruzar os dados da rede de sensores recém-instalada, detectando um padrão de movimento no subsolo que não correspondia a nenhuma espécie catalogada.
 
@@ -1046,17 +1046,17 @@ O objetivo era simples: descobrir por que a Sorna parecia tão "agressiva" e ins
 
 ### **A Colheita de Dados Mortos**
 
-**Delta-41 (Vector)** e **Delta-42 (Static)** recolheram amostras de solo, água dos rios e fezes de dinossauros em vários pontos. Ao colocarem as amostras nos scanners piónicos da Baluarte, os resultados foram alarmantes.
+**Delta-41 (Vector)** e **Delta-42 (Static)** recolheram amostras de solo, água dos rios e fezes de dinossauros em vários pontos. Ao colocarem as amostras nos scanners piônicos da Baluarte, os resultados foram alarmantes.
 
-— "Slayer, as leituras estão fora das tabelas," — informou **Static**, ajustando a frequência do microscópio eletrônico. — "A BioSyn não estava apenas a clonar. Eles estavam a usar um processo de 'aceleração mutagénica' para que os animais crescessem em semanas, não anos. O resultado é um cancro genético generalizado."
+— "Slayer, as leituras estão fora das tabelas," — informou **Static**, ajustando a frequência do microscópio eletrônico. — "A BioSyn não estava apenas clonando. Eles estavam usando um processo de 'aceleração mutagênica' para que os animais crescessem em semanas, não anos. O resultado é um cancro genético generalizado."
 
-As projeções holográficas mostravam que 70% das espécies da Sorna sofriam de falência múltipla de órgãos oculta. Os animais eram maiores e mais agressivos porque estavam em dor constante. O ecossistema não estava a prosperar; estava a devorar-se a si mesmo num ciclo de agonia.
+As projeções holográficas mostravam que 70% das espécies da Sorna sofriam de falência múltipla de órgãos oculta. Os animais eram maiores e mais agressivos porque estavam em dor constante. O ecossistema não estava prosperando; estava se devorando a si mesmo num ciclo de agonia.
 
 ### **O Rio Envenenado**
 
 **Delta-43 (Pulse)** seguiu a trilha de um grupo de *Edmontossauros* até um bebedouro natural. Ele notou que vários animais estavam apáticos. Ao analisar a água, descobriu resíduos de compostos químicos sintéticos.
 
-— "Encontramos o culpado," — disse Pulse. — "Há um vazamento vindo de um dos postos de pesquisa subterrâneos da BioSyn. Eles estavam a testar inibidores de crescimento na água para ver se conseguiam controlar o tamanho dos animais. Eles envenenaram o lençol freático da ilha inteira."
+— "Encontramos o culpado," — disse Pulse. — "Há um vazamento vindo de um dos postos de pesquisa subterrâneos da BioSyn. Eles estavam testando inibidores de crescimento na água para ver se conseguiam controlar o tamanho dos animais. Eles envenenaram o lençol freático da ilha inteira."
 
 ### **A Intervenção da Baluarte**
 
@@ -1064,15 +1064,15 @@ O **Doom Slayer**, ouvindo o relatório do centro de comando, tomou uma decisão
 
 — "VEGA, inicie o protocolo de purificação," — ordenou o Slayer. — "Usem os drones químicos da UNSC. Quero agentes estabilizadores injetados nos principais afluentes da ilha. Se a BioSyn deixou veneno, a Baluarte trará a cura."
 
-— *"Entendido, Slayer. Iniciando dispersão de nanobots biológicos para neutralizar os mutagénicos sintéticos. A estabilização do ecossistema levará 72 horas."*
+— *"Entendido, Slayer. Iniciando dispersão de nanobots biológicos para neutralizar os mutagênicos sintéticos. A estabilização do ecossistema levará 72 horas."*
 
 ### **O Grito da Terra**
 
 Enquanto os analistas trabalhavam, um tremor de terra sacudiu o laboratório de campo. Não era um sismo natural. Através dos sensores térmicos, **Delta-45 (Echo)** viu uma massa de calor imensa mover-se a 200 metros abaixo deles.
 
-— "Aquele 'sangue a ferver' que a equipa de infiltração mencionou... não é apenas um animal," — disse Echo, olhando para os dados de densidade do solo. — "Há algo gigante lá em baixo, e está a alimentar-se do calor geotérmico que a BioSyn tentou aproveitar para os seus laboratórios."
+— "Aquele 'sangue fervendo' que a equipe de infiltração mencionou... não é apenas um animal," — disse Echo, olhando para os dados de densidade do solo. — "Há algo gigante lá embaixo, e está se alimentando do calor geotérmico que a BioSyn tentou aproveitar para os seus laboratórios."
 
-O capítulo termina com os analistas da Delta a olhar para o gráfico de DNA de um dos raptores capturados: a sequência estava a mudar em tempo real, tentando adaptar-se à radiação Argent que a Baluarte trouxe consigo. A ilha estava a reagir aos seus novos mestres.
+O capítulo termina com os analistas da Delta olhando para o gráfico de DNA de um dos raptores capturados: a sequência estava mudando em tempo real, tentando adaptar-se à radiação Argent que a Baluarte trouxe consigo. A ilha estava reagindo aos seus novos mestres.
 
 # **Capítulo 27: O Censo do Mundo Perdido**
 
@@ -1082,11 +1082,11 @@ Enquanto os drones de dispersão química da UNSC sobrevoavam os rios, dez opera
 
 Usando scanners de longo alcance e drones invisíveis que operavam em frequências fora do espectro animal, a Delta localizou, no setor norte, um grupo de **Espinossauros Modificados**.
 
-— "Slayer, as leituras são confusas," — relatou **Wraith (Delta-47)** enquanto observava o holograma de um espécime imenso. — "Não é o mesmo Espinossauro Alfa que encontramos na pista. Estes aqui têm placas de queratina reforçadas e um metabolismo acelerado. Eles são mais magros, mais rápidos e extremamente territoriais. A BioSyn estava a tentar criar uma versão 'militarizada' do Alfa."
+— "Slayer, as leituras são confusas," — relatou **Wraith (Delta-47)** enquanto observava o holograma de um espécime imenso. — "Não é o mesmo Espinossauro Alfa que encontramos na pista. Estes aqui têm placas de queratina reforçadas e um metabolismo acelerado. Eles são mais magros, mais rápidos e extremamente territoriais. A BioSyn estava tentando criar uma versão 'militarizada' do Alfa."
 
 ### **O Terror Alado**
 
-No topo das falésias conhecidas como "As Agulhas", **Echo (Delta-45)** identificou uma nova variante de **Pteranodonte**. Com uma envergadura que ultrapassava os 12 metros, estas criaturas possuíam bicos serrilhados e uma audição tão aguçada que conseguiam detetar drones a quilómetros.
+No topo das falésias conhecidas como "As Agulhas", **Echo (Delta-45)** identificou uma nova variante de **Pteranodonte**. Com uma envergadura que ultrapassava os 12 metros, estas criaturas possuíam bicos serrilhados e uma audição tão aguçada que conseguiam detetar drones a quilômetros.
 
 — "Detectamos ninhos de Pterossauros Nível 4," — informou Echo. — "Eles não caçam apenas peixes. Os restos nas encostas indicam que eles atacam outros dinossauros menores. A BioSyn alterou a dieta deles para torná-los predadores de topo aéreos."
 
@@ -1094,7 +1094,7 @@ No topo das falésias conhecidas como "As Agulhas", **Echo (Delta-45)** identifi
 
 Mas o achado mais perturbador foi no **Setor de Contenção 7**. Lá, a Delta encontrou o que chamaram de **"Espécimes de Rejeição"**. Eram criaturas que misturavam o DNA de *Giganotossauros* com características de anfíbios modernos, resultando em animais com pele semi-transparente e a capacidade de camuflagem passiva.
 
-— "Eles estão a morrer," — comentou **Proxy (Delta-48)**, analisando os sinais vitais através do scanner. — "A genética deles é tão instável que o próprio ambiente os está a matar. Eles são as sobras dos testes da BioSyn para o que viria a ser o Indominus Rex."
+— "Eles estão morrendo," — comentou **Proxy (Delta-48)**, analisando os sinais vitais através do scanner. — "A genética deles é tão instável que o próprio ambiente os está matando. Eles são as sobras dos testes da BioSyn para o que viria a ser o Indominus Rex."
 
 ### **O Veredicto do Slayer**
 
@@ -1104,7 +1104,7 @@ O **Doom Slayer** ouviu o relatório em silêncio. Ele olhou para os arquivos qu
 
 — *"Slayer,"* — interveio **VEGA**. — *"Detectei um movimento de massa no setor leste. Os sensores indicam a presença de uma manada de Mamenchissauros, mas há algo a segui-los. Algo que não emite calor. É uma assinatura fria."*
 
-O capítulo termina com a Equipe Delta a redirecionar todos os drones para o setor leste, enquanto o Slayer ajusta o seu visor. O censo estava a revelar que, além dos dinossauros, a Sorna escondia "fantasmas" tecnológicos que nem a InGen sabia que existiam.
+O capítulo termina com a Equipe Delta a redirecionar todos os drones para o setor leste, enquanto o Slayer ajusta o seu visor. O censo estava revelando que, além dos dinossauros, a Sorna escondia "fantasmas" tecnológicos que nem a InGen sabia que existiam.
 
 # **Capítulo 28: O Teste de Ferro e o Rugido do Passado**
 
@@ -1148,7 +1148,7 @@ O capítulo termina com o Slayer olhando para os logs de energia. Os escudos fun
 
 # **Capítulo 29: Muralhas no Horizonte e o Labirinto de Vidro**
 
-A Ilha Sorna estava a ser transformada. Do alto, a vista era de uma geometria perfeita sobreposta ao caos da selva: os feixes de energia azul das muralhas da Baluarte agora conectavam todas as subestações, criando uma rede hexagonal que dividia a ilha em setores seguros.
+A Ilha Sorna estava sendo transformada. Do alto, a vista era de uma geometria perfeita sobreposta ao caos da selva: os feixes de energia azul das muralhas da Baluarte agora conectavam todas as subestações, criando uma rede hexagonal que dividia a ilha em setores seguros.
 
 ### **A Conexão Total**
 
@@ -1166,7 +1166,7 @@ No entanto, enquanto os escudos de superfície brilhavam com 100% de eficiência
 
 ### **O Labirinto Subterrâneo**
 
-O Master Chief aproximou-se da consola, analisando os dados. — "A BioSyn não estava apenas a usar as instalações antigas. Eles construíram um complexo de bunkers de alta pressão por baixo do lençol freático. É por isso que não detectamos o calor deles na superfície; as rochas e a água servem como isolamento térmico."
+O Master Chief aproximou-se da consola, analisando os dados. — "A BioSyn não estava apenas usando as instalações antigas. Eles construíram um complexo de bunkers de alta pressão por baixo do lençol freático. É por isso que não detectamos o calor deles na superfície; as rochas e a água servem como isolamento térmico."
 
 Estes túneis eram o "sistema circulatório" clandestino da ilha. Enquanto a InGen e a Masrani olhavam para as árvores, a BioSyn operava no subsolo, transportando embriões e tecnologia sem nunca serem vistos pelos satélites.
 
@@ -1176,9 +1176,9 @@ O Slayer ajustou as luvas da sua armadura. A ideia de que um inimigo ainda opera
 
 — "Equipes Mike-Alpha e Mike-Delta, preparem as cargas de perfuração," — ordenou o Slayer. — "Se eles têm um labirinto, nós vamos entrar pela porta da frente. Quero que a Equipe Delta localize todos os pontos de ventilação desses túneis. Vamos inundar esses corredores com gás de marcação e drones de combate."
 
-— *"Slayer,"* — interveio VEGA. — *"As comunicações que interceptámos anteriormente do data center em Nublar... elas estão a ser enviadas agora com prioridade máxima para estes túneis. Eles sabem que encontramos a porta."*
+— *"Slayer,"* — interveio VEGA. — *"As comunicações que interceptámos anteriormente do data center em Nublar... elas estão sendo enviadas agora com prioridade máxima para estes túneis. Eles sabem que encontramos a porta."*
 
-O capítulo termina com o solo da ilha a tremer, não por causa de um dinossauro, mas devido às brocas de plasma da Baluarte que começavam a abrir caminho para o submundo da Sorna. A muralha no horizonte era apenas a casca; a verdadeira guerra estava prestes a descer para as sombras.
+O capítulo termina com o solo da ilha tremendo, não por causa de um dinossauro, mas devido às brocas de plasma da Baluarte que começavam a abrir caminho para o submundo da Sorna. A muralha no horizonte era apenas a casca; a verdadeira guerra estava prestes a descer para as sombras.
 
 # **Capítulo 30: A Rota de Suprimentos e o Despertar das Sombras**
 
@@ -1186,7 +1186,7 @@ O som das turbinas dos Pelicanos da UNSC misturava-se agora com o som rítmico d
 
 ### **O Comboio de Optimus Prime**
 
-À frente do destacamento de suprimentos estava **Optimus Prime**. Em sua forma de camião de transporte blindado, ele liderava uma fila de veículos pesados da Baluarte, carregados com geradores de fusão fria, munição e módulos habitacionais. **Bumblebee** flanqueava o comboio, movendo-se com agilidade entre as árvores caídas, garantindo que nenhum predador tentasse uma emboscada suicida.
+À frente do destacamento de suprimentos estava **Optimus Prime**. Em sua forma de caminhão de transporte blindado, ele liderava uma fila de veículos pesados da Baluarte, carregados com geradores de fusão fria, munição e módulos habitacionais. **Bumblebee** flanqueava o comboio, movendo-se com agilidade entre as árvores caídas, garantindo que nenhum predador tentasse uma emboscada suicida.
 
 — "Equipes Mike, abram caminho," — ordenou Optimus via rádio. — "Estamos trazendo o coração da Base Sorna. O Slayer precisa de energia total para a perfuração."
 
@@ -1212,7 +1212,7 @@ Conforme ordenado, a **Equipe Delta** lançou latas de **Gás de Marcação Fluo
 
 As câmeras dos drones transmitiram imagens perturbadoras. O complexo subterrâneo não estava abandonado. Havia luzes de emergência vermelhas piscando e o som de vapor escapando de canos rompidos. Mas o mais grave: o gás revelou pegadas. Pegadas humanas misturadas com marcas de garras pequenas e rápidas.
 
-— "Slayer, detectamos movimento," — informou **Null (Delta-40)**. — "Não são dinossauros selvagens. Eles estão a usar táticas de cobertura. Alguém ou algo está a defender estes túneis."
+— "Slayer, detectamos movimento," — informou **Null (Delta-40)**. — "Não são dinossauros selvagens. Eles estão usando táticas de cobertura. Alguém ou algo está defendendo estes túneis."
 
 ### **A Sentença de Invasão**
 
@@ -1300,7 +1300,7 @@ O capítulo termina com a visão das naves da Baluarte rompendo as nuvens sobre 
 
 O despertar de Kojou Akatsuki não foi gradual. Foi um solavanco na alma, como se o seu sangue tivesse sido eletrizado. Quando abriu os olhos no quarto do seu apartamento, o 704, o silêncio era absoluto — um silêncio artificial que ele reconhecia bem: **tecnologia de cancelamento de ruído da Baluarte.**
 
-Ele saltou da cama, o coração martelando contra as costelas. As memórias da Ilha Sorna, do sangue dos dinossauros e do fogo piónico estavam frescas, mas o seu quarto parecia intacto. Ele correu até a porta principal e a abriu de chofre.
+Ele saltou da cama, o coração martelando contra as costelas. As memórias da Ilha Sorna, do sangue dos dinossauros e do fogo piônico estavam frescas, mas o seu quarto parecia intacto. Ele correu até a porta principal e a abriu de chofre.
 
 O corredor do sétimo andar, que deveria estar sujo e com lâmpadas piscando, tinha sido transformado. As paredes de concreto barato foram substituídas por painéis de polímero fosco e reforços de titânio. No centro do corredor, parado como uma estátua de guerra, estava o **Doom Slayer**.
 
@@ -1320,7 +1320,7 @@ Uma voz calma e autoritária veio do apartamento 706\. **Nick Fury**, com seu so
 
 Fury fez um sinal para Kojou o seguir. Eles passaram pelas portas reforçadas que levavam ao final do corredor.
 
-— "Escute bem, Akatsuki," — disse Fury, apontando para as placas numeradas. — "Do **710 ao 731**, não são mais residências. São os nossos **Arsenais de Resposta Rápida**. Temos munição piónica, fuzis de plasma da UNSC e os trajes de combate das equipes **ALFA a MIKE**. Se Itogami pegar fogo, o exército mais forte do multiverso sai por essas portas."
+— "Escute bem, Akatsuki," — disse Fury, apontando para as placas numeradas. — "Do **710 ao 731**, não são mais residências. São os nossos **Arsenais de Resposta Rápida**. Temos munição piônica, fuzis de plasma da UNSC e os trajes de combate das equipes **ALFA a MIKE**. Se Itogami pegar fogo, o exército mais forte do multiverso sai por essas portas."
 
 Eles continuaram até a ala seguinte, onde o som de maquinário pesado era abafado por campos de força.
 
@@ -1386,13 +1386,13 @@ Kojou olhou para o elevador que ligava sua casa àquela máquina de guerra. Ele 
 
 Kojou Akatsuki ainda sentia o peso do hangar subterrâneo sob os seus pés enquanto o elevador o levava de volta para a área comum da Baluarte. Ele olhou para o **Doom Slayer**, que permanecia em silêncio, e depois para o grupo de especialistas que aguardavam no que antes era o átrio do prédio.
 
-— "Ok, eu entendi os carros, o hangar e os arsenais," — começou Kojou, cruzando os braços. — "Mas e a segurança de dados? Itogami é uma ilha cheia de hackers e magos que sentem assinaturas de energia a quilómetros. Se a **Asagi** ou o **Yaze** sentirem o cheiro dessa tecnologia, ou se a BioSyn tentar forçar um portal para aqui como fizeram na Sorna, o que nos garante que este mundo não vai colapsar?"
+— "Ok, eu entendi os carros, o hangar e os arsenais," — começou Kojou, cruzando os braços. — "Mas e a segurança de dados? Itogami é uma ilha cheia de hackers e magos que sentem assinaturas de energia a quilômetros. Se a **Asagi** ou o **Yaze** sentirem o cheiro dessa tecnologia, ou se a BioSyn tentar forçar um portal para aqui como fizeram na Sorna, o que nos garante que este mundo não vai colapsar?"
 
 ### **O Escudo Multidimensional**
 
 De uma das mesas holográficas, **Tatsuya Shiba** levantou o olhar, ajustando os seus óculos. Ao seu lado, **Lina** e **Anos Voldigoad** pareciam analisar um mapa estelar que não correspondia a nenhum céu conhecido.
 
-— "A BioSyn e a InGen são pragas, Kojou, mas são pragas de um universo materialista," — explicou Tatsuya com a sua voz monótona e precisa. — "Nós não estamos apenas a usar camuflagem. Estamos a usar **Mascaramento de Frequência Vibracional**. Este mundo foi selado num 'nó' temporal. A menos que eles possuam a frequência quântica exata deste universo — o que é matematicamente impossível para a tecnologia deles — eles estão a disparar no escuro."
+— "A BioSyn e a InGen são pragas, Kojou, mas são pragas de um universo materialista," — explicou Tatsuya com a sua voz monótona e precisa. — "Nós não estamos apenas usando camuflagem. Estamos usando **Mascaramento de Frequência Vibracional**. Este mundo foi selado num 'nó' temporal. A menos que eles possuam a frequência quântica exata deste universo — o que é matematicamente impossível para a tecnologia deles — eles estão disparando no escuro."
 
 Lina acrescentou: — "Eles podem tentar abrir mil portais; todos os levarão para o vácuo ou para dimensões mortas. A Baluarte é a única detentora da 'chave' de Itogami agora."
 
@@ -1406,9 +1406,9 @@ Anos Voldigoad deu um passo à frente, e a própria realidade ao redor pareceu c
 
 Kojou olhou para os terminais onde **Nick Fury** e a **Viúva Negra** monitoravam as câmaras da cidade.
 
-— "Tu vais sair amanhã e serás o estudante que todos conhecem," — disse Fury. — "O teu prédio parece normal, o teu apartamento é normal. Mas lembra-te: se precisares de suporte, o **Wolverine**, o **Deadpool** e as **Equipes ALFA a MIKE** estão a um segundo de distância, camuflados nas sombras ou nos apartamentos vizinhos. Até o **Homem-Aranha** está a patrulhar os telhados com sensores de invisibilidade da Stark."
+— "Tu vais sair amanhã e serás o estudante que todos conhecem," — disse Fury. — "O teu prédio parece normal, o teu apartamento é normal. Mas lembra-te: se precisares de suporte, o **Wolverine**, o **Deadpool** e as **Equipes ALFA a MIKE** estão a um segundo de distância, camuflados nas sombras ou nos apartamentos vizinhos. Até o **Homem-Aranha** está patrulhando os telhados com sensores de invisibilidade da Stark."
 
-O **Slayer** aproximou-se e entregou a Kojou uma mochila escolar comum. Por fora, era apenas lona preta. Por dentro, o forro era de fibra de Kevlar e continha um comunicador piónico disfarçado de estojo.
+O **Slayer** aproximou-se e entregou a Kojou uma mochila escolar comum. Por fora, era apenas lona preta. Por dentro, o forro era de fibra de Kevlar e continha um comunicador piônico disfarçado de estojo.
 
 — "Esconde tudo," — disse o Slayer. — "Até da Asagi. Até do Yaze. A tua normalidade é a nossa melhor defesa."
 

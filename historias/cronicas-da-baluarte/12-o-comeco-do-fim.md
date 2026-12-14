@@ -394,7 +394,7 @@ Neste estado, cada soco de Zeus era um golpe impossível de ser evitado por muit
 
 #### **2\. O Desgaste de Adão**
 
-Adão continuou a desviar, seus olhos brilhando intensamente para processar a velocidade insana de Adamas. No entanto, a técnica divina estava cobrando um preço cruel. Sangue começou a escorrer dos olhos de Adão; o superaquecimento de seu sistema nervoso era iminente. Ele estava forçando o limite do que um corpo humano — mesmo o primeiro — poderia suportar.
+Adão continuou desviando, seus olhos brilhando intensamente para processar a velocidade insana de Adamas. No entanto, a técnica divina estava cobrando um preço cruel. Sangue começou a escorrer dos olhos de Adão; o superaquecimento de seu sistema nervoso era iminente. Ele estava forçando o limite do que um corpo humano — mesmo o primeiro — poderia suportar.
 
 Nas arquibancadas, o clima mudou de celebração para uma tensão mortal:
 
@@ -1444,7 +1444,7 @@ O cenário transformou-se em uma casa simples, em um mundo que não conhecia o c
 
 Odin projetou ilusões tecidas com a energia da própria alma do Slayer:
 
-* **A Família Perdida:** Uma mulher e uma criança apareceram na varanda da casa, chamando por um nome que o Slayer não ouvia há milénios. O rosto delas era claro, cheio de uma paz que ele havia esquecido que existia.  
+* **A Família Perdida:** Uma mulher e uma criança apareceram na varanda da casa, chamando por um nome que o Slayer não ouvia há milênios. O rosto delas era claro, cheio de uma paz que ele havia esquecido que existia.  
 * **O Coelho Daisy:** No chão, o coelho de estimação do Slayer saltitava, vivo e ileso. A imagem era tão perfeita que o Slayer sentiu o peso da sua armadura tornar-se insuportável, como se o Traje Pretor fosse uma prisão.
 
 — "Você lutou por tanto tempo que esqueceu por que começou," — a voz de Odin ecoou de todos os lados, embora ele estivesse invisível na névoa. — "Abandone a fúria. Fique aqui. Este é o único lugar onde você não precisa ser um monstro."

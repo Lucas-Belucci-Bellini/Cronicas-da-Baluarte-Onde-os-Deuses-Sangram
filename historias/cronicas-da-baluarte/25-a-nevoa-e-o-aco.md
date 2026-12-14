@@ -2274,7 +2274,7 @@ Jin Mori, equilibrando seu bastão mágico no nariz, suspirou teatralmente.
 
 — Lá vai o Deadpool quebrando a quarta parede de novo para falar com o pessoal de fora da fic...
 
-Alheia à plateia multiversal, Angela continuou a sufocar o garoto enquanto afagava seus cabelos.
+Alheia à plateia multiversal, Angela continuou sufocando o garoto enquanto afagava seus cabelos.
 
 — Você passou por tantas e tantas dificuldades mesmo sendo tão jovem... Oh, Arthurzinho\!
 
@@ -23801,7 +23801,7 @@ O Slayer tirou de uma das bolsas presas à armadura um pacote de equipamentos e 
 
 **Doom Slayer:**
 
-— Aqui, pega. Se equipa. É o mesmo equipamento da equipe dos Wolfs. Você vai precisar.
+— Aqui, pega. Se equipe. É o mesmo equipamento da equipe dos Wolfs. Você vai precisar.
 
 Arthur prendeu as placas por baixo do casaco do uniforme sem fazer perguntas. Chris Redfield se aproximou e ajustou o módulo no ombro dele com dois toques.
 
@@ -72576,7 +72576,7 @@ Contou que tinha ido àquela sala, naquela noite, para cortar o fio.
 
 **Seris:**
 
-— O fio do Rahdeas. Esses sete eram a rede dele aqui em baixo. Os túneis. Os amuletos. As crianças. Tudo passava por eles. Quando o Rahdeas caiu, a rede ficou solta. Sem dono. E o Agrona ia mandar alguém pegar. Alguém pior que o Rahdeas.
+— O fio do Rahdeas. Esses sete eram a rede dele aqui embaixo. Os túneis. Os amuletos. As crianças. Tudo passava por eles. Quando o Rahdeas caiu, a rede ficou solta. Sem dono. E o Agrona ia mandar alguém pegar. Alguém pior que o Rahdeas.
 
 **Arthur:**
 

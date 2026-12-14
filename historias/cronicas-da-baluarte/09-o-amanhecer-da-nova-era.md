@@ -2,7 +2,7 @@
 
 ### **Capítulo 1: O Amanhecer da Nova Era**
 
-O ambiente no estúdio principal da CNN, em Atlanta, era de absoluta sofisticação. O ar condicionado mantinha a temperatura perfeita enquanto os painéis holográficos flutuavam silenciosamente, exibindo gráficos de crescimento económico e mapas de patrulha estáveis. Não havia clima de crise; pelo contrário, o sentimento era de celebração por uma paz que muitos julgavam impossível.
+O ambiente no estúdio principal da CNN, em Atlanta, era de absoluta sofisticação. O ar condicionado mantinha a temperatura perfeita enquanto os painéis holográficos flutuavam silenciosamente, exibindo gráficos de crescimento econômico e mapas de patrulha estáveis. Não havia clima de crise; pelo contrário, o sentimento era de celebração por uma paz que muitos julgavam impossível.
 
 **Anthony Brandon Wong**, com o seu carisma habitual e um sorriso relaxado, ajeitou-se na poltrona de couro. À sua frente, a **Dra. Ilene Andrews** personificava a tranquilidade. Ela vestia um traje executivo impecável, transmitindo a imagem de uma ciência que não está mais em fuga, mas sim no comando.
 
@@ -10,11 +10,11 @@ O ambiente no estúdio principal da CNN, em Atlanta, era de absoluta sofisticaç
 
 Ilene sorriu de forma gentil, acenando com a cabeça.
 
-— Com certeza, Anthony. É um prazer estar aqui para esclarecer como estamos a garantir este período de prosperidade.
+— Com certeza, Anthony. É um prazer estar aqui para esclarecer como estamos garantindo este período de prosperidade.
 
 **A Harmonia dos Titãs** — Excelente\! — Anthony animou-se. — A primeira dúvida é sobre os nossos "vizinhos grandes". Desde o incidente da Apex, o Godzilla e o Kong tornaram-se quase como figuras distantes. Existe algum risco real de termos outra briga entre eles? Ou a Baluarte já tem a receita para manter cada um no seu quadrado?
 
-— É uma ótima pergunta — respondeu Ilene com calma. — *"O Godzilla luta as batalhas que não conseguimos vencer sozinhos"*, e o papel dele como guardião da superfície é respeitado e monitorizado. A Baluarte estabeleceu protocolos de convivência muito claros: a superfície pertence ao equilíbrio natural do Godzilla, enquanto a Terra Oca é o reino onde o Kong floresce. Através das nossas bases, garantimos que os seus caminhos não se cruzem. Não vemos um risco, vemos uma gestão bem-sucedida de convivência.
+— É uma ótima pergunta — respondeu Ilene com calma. — *"O Godzilla luta as batalhas que não conseguimos vencer sozinhos"*, e o papel dele como guardião da superfície é respeitado e monitorado. A Baluarte estabeleceu protocolos de convivência muito claros: a superfície pertence ao equilíbrio natural do Godzilla, enquanto a Terra Oca é o reino onde o Kong floresce. Através das nossas bases, garantimos que os seus caminhos não se cruzem. Não vemos um risco, vemos uma gestão bem-sucedida de convivência.
 
 **O Mistério e o Compromisso do Slayer** — Incrível. Agora, falando sobre a estrutura da Baluarte... as imagens das HQs são de tirar o fôlego. — Anthony apontou para o holograma do **Nexo de Ferro**. — Muitos perguntam por que o **Slayer** passa tanto tempo lá embaixo. Ele quase não é visto na superfície desde a queda do Mechagodzilla. É uma escolha pessoal ou estratégica?
 
@@ -22,7 +22,7 @@ Ilene sorriu de forma gentil, acenando com a cabeça.
 
 **Vida no Coração da Terra** — E quanto às pessoas? — Anthony inclinou-se, curioso. — Os rumores de que existem quase cidades lá embaixo são verdadeiros?
 
-— Temos comunidades profissionais de excelência — confirmou Ilene. — Nos nossos postos avançados, do 10 ao 20, temos equipas fixas de 36 pessoas: 24 militares de elite e 12 cientistas. Eles são a prova de que a humanidade se adaptou. Sim, a gravidade é invertida e a física é diferente, mas a tecnologia da Baluarte compensa tudo isso. É um ambiente de trabalho seguro, moderno e essencial. O Kong não "sobe" para nos dar problemas; ele vive no seu reino, e nós estamos lá para garantir que esse reino permaneça em harmonia com o nosso.
+— Temos comunidades profissionais de excelência — confirmou Ilene. — Nos nossos postos avançados, do 10 ao 20, temos equipes fixas de 36 pessoas: 24 militares de elite e 12 cientistas. Eles são a prova de que a humanidade se adaptou. Sim, a gravidade é invertida e a física é diferente, mas a tecnologia da Baluarte compensa tudo isso. É um ambiente de trabalho seguro, moderno e essencial. O Kong não "sobe" para nos dar problemas; ele vive no seu reino, e nós estamos lá para garantir que esse reino permaneça em harmonia com o nosso.
 
 Anthony sorriu para a câmara, encerrando o primeiro bloco. — É reconfortante saber que temos o dedo de todos os exércitos do mundo e a tecnologia da Baluarte a cuidar de nós. Ficamos por aqui neste bloco, com a certeza de que o amanhã está em boas mãos.
 
@@ -42,7 +42,7 @@ Ilene Andrews sorriu, uma expressão que misturava orgulho científico com a cau
 
 Enquanto a Dra. Andrews respondia sobre os planos de expansão nos telões da CNN, a imagem mudou para uma transmissão captada por drones de longo alcance na Terra Oca.
 
-— "E o mais impressionante, Doutora," — comentou Anthony Brandon Wong, observando as imagens — "é que, apesar de estarmos expandindo a nossa presença, o Kong continua a ser o senhor absoluto daquele lugar. Ele tem liberdade total para ir aonde quiser, certo? Não há cercas, não há coleiras. Ele explora o seu reino enquanto nós apenas garantimos a segurança do perímetro."
+— "E o mais impressionante, Doutora," — comentou Anthony Brandon Wong, observando as imagens — "é que, apesar de estarmos expandindo a nossa presença, o Kong continua sendo o senhor absoluto daquele lugar. Ele tem liberdade total para ir aonde quiser, certo? Não há cercas, não há coleiras. Ele explora o seu reino enquanto nós apenas garantimos a segurança do perímetro."
 
 A centenas de quilômetros abaixo do estúdio climatizado, o som da voz de Anthony não existia. Ali, o que imperava era o som da natureza bruta e o eco de uma respiração profunda.
 
@@ -54,9 +54,9 @@ Kong levantou-se, jogou o machado sobre o ombro e saiu da sua caverna. Ele come�
 
 No estúdio, a voz de Anthony continuava em tom de admiração: — "Vejam só... ele apenas pega no seu machado e sai para explorar o jardim dele. É uma visão de liberdade que poucos humanos um dia terão."
 
-Mas, para Kong, a caminhada não era um passeio. A cada passo, uma pontada aguda e elétrica disparava da sua mandíbula para o crânio. Ele parou por um segundo, levando a mão ao rosto e soltando um grunhido baixo que fez a terra tremer. O dente podre estava a castigá-lo, e o seu humor estava a deteriorar-se rapidamente.
+Mas, para Kong, a caminhada não era um passeio. A cada passo, uma pontada aguda e elétrica disparava da sua mandíbula para o crânio. Ele parou por um segundo, levando a mão ao rosto e soltando um grunhido baixo que fez a terra tremer. O dente podre estava castigando-o, e o seu humor estava se deteriorando rapidamente.
 
-Ele continuou a avançar, passando pelas estruturas de aço do **Posto 10** e do **Posto 12**, onde os 36 ocupantes de cada base apenas observavam, maravilhados, a passagem do Rei, sem imaginar que a liberdade dele estava prestes a levá-lo diretamente para uma tragédia.
+Ele continuou avançando, passando pelas estruturas de aço do **Posto 10** e do **Posto 12**, onde os 36 ocupantes de cada base apenas observavam, maravilhados, a passagem do Rei, sem imaginar que a liberdade dele estava prestes a levá-lo diretamente para uma tragédia.
 
 ### **Capítulo 4: A Vigília das Sombras**
 
@@ -232,7 +232,7 @@ No horizonte da Terra Oca, apenas os drones silenciosos da Baluarte ficaram para
 
 **Local:** Laboratório de Xenobiologia de Alta Segurança – Nexo de Ferro.
 
-O ar no laboratório era estéril e frio. No centro da sala, o corpo do símio gigante estava deitado numa mesa de contenção eletromagnética. Vários braços robóticos operados por **Ratchet** escaneavam o cadáver com lasers de luz azul, enquanto **Gordon Freeman** monitorizava as flutuações de energia anómala num terminal ao lado.
+O ar no laboratório era estéril e frio. No centro da sala, o corpo do símio gigante estava deitado numa mesa de contenção eletromagnética. Vários braços robóticos operados por **Ratchet** escaneavam o cadáver com lasers de luz azul, enquanto **Gordon Freeman** monitorava as flutuações de energia anômala num terminal ao lado.
 
 A **Dra. Ilene Andrews** observava através do vidro blindado, acompanhada pelo **Doom Slayer**, **Master Chief** e **Jia**. O silêncio era absoluto, interrompido apenas pelo bip rítmico dos computadores.
 
@@ -244,7 +244,7 @@ Gordon Freeman ajustou os seus óculos e digitou rapidamente. — "Os níveis de
 
 **O Diagnóstico de Jia** Jia aproximou-se do vidro. Ela não olhava para os dados científicos; ela olhava para o cadáver com uma profunda tristeza. As suas mãos moveram-se devagar: — *"Ele era um batedor. Um escravo. A marca não diz quem ele era, diz quem é o dono dele. Kong está lá fora, ele sente o cheiro do medo. Ele sabe que o que vem aí não quer território... quer almas."*
 
-**Reforço na Fronteira** Enquanto a análise decorria, as ordens do Slayer já estavam a ser executadas no exterior:
+**Reforço na Fronteira** Enquanto a análise decorria, as ordens do Slayer já estavam sendo executadas no exterior:
 
 * **Artilharia Pesada:** Baterias de canhões de plasma e mísseis de longo alcance foram instaladas num raio de 50km em redor do Posto 20\.  
 * **Reconhecimento Invisível:** **V** e **Sam Fisher** coordenavam uma rede de micro-drones furtivos que vigiavam cada sombra do posto abandonado.  
@@ -343,11 +343,11 @@ Os caças americanos e russos, que sobrevoavam a frota, inclinaram as asas em si
 
 **Kong** observava a movimentação com os braços cruzados. Ele via os **5 Jaegers** posicionarem-se como sentinelas imóveis ao redor do canteiro de obras, formando um semicírculo de proteção. Os **A-10** faziam passagens constantes, prontos para despejar chumbo em qualquer sombra que se movesse além do perímetro.
 
-— "Ele está a criar um bloqueio," — comentou o **Capitão Price**, descendo de um MARP e acendendo um charuto. — "Se algo quiser sair daquela torre de obsidiana, vai ter de passar por 25 postos de artilharia e pelo Slayer primeiro."
+— "Ele está criando um bloqueio," — comentou o **Capitão Price**, descendo de um MARP e acendendo um charuto. — "Se algo quiser sair daquela torre de obsidiana, vai ter de passar por 25 postos de artilharia e pelo Slayer primeiro."
 
-**Master Chief** caminhou até ao lado de Kong. — "Doutora Andrews," — disse o Chief pelo rádio — "o Kong está inquieto. Ele sabe que estamos a construir uma porta, mas ele sente que o dono da casa está a ver-nos do outro lado."
+**Master Chief** caminhou até ao lado de Kong. — "Doutora Andrews," — disse o Chief pelo rádio — "o Kong está inquieto. Ele sabe que estamos construindo uma porta, mas ele sente que o dono da casa está nos vendo do outro lado."
 
-A **Dra. Ilene**, de volta ao Nexo, via os feeds de dados subirem: a energia da Zona Morta estava a estabilizar-se devido à presença da tecnologia da Baluarte. — "Mantenham a guarda. Se o Slayer quer uma ponte, nós damos a ponte. Mas lembrem-se: uma ponte funciona nos dois sentidos."
+A **Dra. Ilene**, de volta ao Nexo, via os feeds de dados subirem: a energia da Zona Morta estava se estabilizando devido à presença da tecnologia da Baluarte. — "Mantenham a guarda. Se o Slayer quer uma ponte, nós damos a ponte. Mas lembrem-se: uma ponte funciona nos dois sentidos."
 
 Kong rosnou baixinho. Ele não confiava naquela quietude. Ele sentou-se perto da fundação do que seria o **Posto 21**, o primeiro da nova linha, e cravou o seu machado no chão. Ele não se moveria dali até que o primeiro tanque de reforço estivesse posicionado.
 
@@ -363,7 +363,7 @@ De repente, a névoa estática se dissipou, revelando uma cratera tão profunda 
 
 **2\. O Movimento de Parada Total** Kong olhou para além do Skar King e parou bruscamente. Ele ergueu a mão imensa e fechou o punho, fazendo o sinal militar de **"Parada Total"**. Ele estava trêmulo. Através do seu bracelete, ele compartilhou a transmissão de vídeo do drone de vanguarda para todos os terminais da Baluarte, do Nexo de Ferro até a superfície.
 
-**3\. O Kaiju Acorrentado** A imagem que apareceu nos ecrãs silenciou todos os centros de comando. Atrás do Skar King, mantida em correntes colossais feitas de um metal que brilhava com um azul gélido, estava uma criatura de proporções impossíveis: **Shimo**.
+**3\. O Kaiju Acorrentado** A imagem que apareceu nas telas silenciou todos os centros de comando. Atrás do Skar King, mantida em correntes colossais feitas de um metal que brilhava com um azul gélido, estava uma criatura de proporções impossíveis: **Shimo**.
 
 * **Antiguidade:** Ela parecia mais velha que o próprio Godzilla, uma força primordial da natureza.  
 * **Escala:** O seu tamanho era tão vasto que os tanques da Baluarte pareciam brinquedos perto das suas patas.  
@@ -373,7 +373,7 @@ De repente, a névoa estática se dissipou, revelando uma cratera tão profunda 
 
 O **Doom Slayer** apertou o cabo da sua arma. Ele percebeu agora que a marca no Posto 20 não era apenas um aviso do Skar King, era a assinatura da arma que ele controlava. O símio vermelho não tinha o poder de destruir a Baluarte sozinho, mas ele tinha as rédeas de um deus congelado.
 
-Kong rugiu, um som carregado de aviso para os seus aliados. A ponte que a Baluarte estava a construir agora levava diretamente ao covil do fim do mundo.
+Kong rugiu, um som carregado de aviso para os seus aliados. A ponte que a Baluarte estava construindo agora levava diretamente ao covil do fim do mundo.
 
 ### 
 
@@ -411,11 +411,11 @@ As portas do laboratório principal do Nexo fecharam-se com um selo pneumático 
 
 **1\. A Ciência do Absoluto**
 
-**Trapper**, apesar de manter a sua postura equilibrada e o seu habitual senso de humor sarcástico para aliviar a tensão da jornada, estava com os olhos fixos nos níveis de energia do braço tecnológico de Kong. — "Vejam isto," — disse ele, apontando para um gráfico de dissipação térmica. — "O braço de Kong não registou apenas frio. Ele registou uma anomalia na entropia. Shimo não está apenas a gelar o ar; ela está a extrair a energia cinética da matéria. Se chegarmos muito perto sem isolamento térmico de nível estelar, os nossos tanques vão fragmentar-se como vidro.".
+**Trapper**, apesar de manter a sua postura equilibrada e o seu habitual senso de humor sarcástico para aliviar a tensão da jornada, estava com os olhos fixos nos níveis de energia do braço tecnológico de Kong. — "Vejam isto," — disse ele, apontando para um gráfico de dissipação térmica. — "O braço de Kong não registou apenas frio. Ele registou uma anomalia na entropia. Shimo não está apenas gelando o ar; ela está extraindo a energia cinética da matéria. Se chegarmos muito perto sem isolamento térmico de nível estelar, os nossos tanques vão fragmentar-se como vidro.".
 
-A Dra. Ilene Andrews trocou um olhar preocupado com Trapper, com quem mantém uma relação de profunda confiança e amizade. — "Os dados confirmam o que a Jia sentiu," — afirmou Ilene. — "A Shimo é a fonte do sinal de socorro que detectamos originalmente. O Skar King está a usá-la para forçar uma abertura entre a Terra Oca e a superfície. Ele quer usar o sopro dela para paralisar as nossas defesas planetárias.".
+A Dra. Ilene Andrews trocou um olhar preocupado com Trapper, com quem mantém uma relação de profunda confiança e amizade. — "Os dados confirmam o que a Jia sentiu," — afirmou Ilene. — "A Shimo é a fonte do sinal de socorro que detectamos originalmente. O Skar King está usando-a para forçar uma abertura entre a Terra Oca e a superfície. Ele quer usar o sopro dela para paralisar as nossas defesas planetárias.".
 
-**2\. A Conexão de Jia** **Jia** estava perto do ecrã, observando as correntes que prendiam a criatura primordial. Ela explicou através de sinais, que Ilene traduziu para o **Slayer** e o **Master Chief**: — *"Ela diz que o Skar King controla a Shimo através de uma dor constante. Aquela marca rúnica que vimos no Posto 20 é uma extensão do controlo dele. Se quebrarmos a conexão dele com a criatura, o exército dele perde a sua principal arma."*.
+**2\. A Conexão de Jia** **Jia** estava perto da tela, observando as correntes que prendiam a criatura primordial. Ela explicou através de sinais, que Ilene traduziu para o **Slayer** e o **Master Chief**: — *"Ela diz que o Skar King controla a Shimo através de uma dor constante. Aquela marca rúnica que vimos no Posto 20 é uma extensão do controle dele. Se quebrarmos a conexão dele com a criatura, o exército dele perde a sua principal arma."*.
 
 **3\. O Conselho de Guerra** O **Doom Slayer** cruzou os braços, a sua armadura Praetor reflectindo a luz azulada do holograma. — "Se ele precisa da Shimo para avançar, ele vai trazê-la para a 'Ponte' que construímos. Ele não tem escolha," — sentenciou o Slayer. — "Chief, quero os **12 tanques** equipados com núcleos de aquecimento de plasma. Ratchet, comece a modificar os escudos dos **Jaegers**. Não vamos apenas lutar; vamos derreter o caminho até ao Skar King."
 
@@ -423,7 +423,7 @@ A Dra. Ilene Andrews trocou um olhar preocupado com Trapper, com quem mantém um
 
 Trapper deu um sorriso de lado, recuperando a sua confiança característica. — "Para o Kong? Dou-lhe 20 minutos de manutenção e ele estará pronto para esmurrar um icebergue sem sentir um calafrio.".
 
-**O Clima na Base** Enquanto a análise continuava, o **Capitão Price** e o **Agente 47** revisavam as imagens dos batedores inimigos. Eles sabiam que o tempo de análise estava a esgotar-se. No monitor externo, as câmaras dos **25 postos avançados** mostravam uma névoa violeta a aproximar-se da fronteira da Zona Morta.
+**O Clima na Base** Enquanto a análise continuava, o **Capitão Price** e o **Agente 47** revisavam as imagens dos batedores inimigos. Eles sabiam que o tempo de análise estava se esgotando. No monitor externo, as câmaras dos **25 postos avançados** mostravam uma névoa violeta a aproximar-se da fronteira da Zona Morta.
 
 ### **Capítulo 20: O Eco de Malenka**
 
@@ -775,16 +775,16 @@ O Slayer retirou seu capacete, olhando para o horizonte infinito da Terra Oca. P
 
 ### **Capítulo 33: O Brilho de Malenka e as Sombras do Céu**
 
-A atmosfera dentro da **Base Nexus** era de euforia absoluta. O teto abobadado da estação, que normalmente exibia leituras táticas e mapas de calor, agora estava configurado para mostrar uma simulação do céu estrelado da superfície, criando uma ilusão de liberdade para os soldados que passaram semanas sob quilómetros de rocha.
+A atmosfera dentro da **Base Nexus** era de euforia absoluta. O teto abobadado da estação, que normalmente exibia leituras táticas e mapas de calor, agora estava configurado para mostrar uma simulação do céu estrelado da superfície, criando uma ilusão de liberdade para os soldados que passaram semanas sob quilômetros de rocha.
 
 **1\. A Maior Festa da História** Mesas quilométricas foram montadas no hangar principal, entre as pernas colossais dos Jaegers estacionados. O cheiro de churrasco misturava-se com o aroma de rações militares de alta qualidade e bebidas trazidas de todas as partes do mundo.
 
 * **Trapper** estava no topo de um dos tanques da Equipe Charlie, contando histórias exageradas para um grupo de soldados da OTAN sobre como ele "quase" deu um soco no Skar King.  
-* **Bernie Hayes** estava finalmente a gravar o seu "podcast definitivo", entrevistando o **Agente 47** (que apenas o encarava em silêncio, tornando a cena hilária).  
+* **Bernie Hayes** estava finalmente gravando o seu "podcast definitivo", entrevistando o **Agente 47** (que apenas o encarava em silêncio, tornando a cena hilária).  
 * **Master Chief** e os pilotos dos Jaegers partilhavam uma mesa com os anciãos Iwi; embora não falassem a mesma língua, o respeito mútuo era visível enquanto partilhavam pão e vinho.  
 * No canto dos Autobots, **Bumblebee** fazia luzes de discoteca com os seus faróis, enquanto **Optimus Prime (Bayverse)** observava tudo com uma satisfação solene, sentindo que a Terra era, finalmente, um lugar seguro.
 
-**2\. O Alerta Silencioso** O **Doom Slayer** estava afastado da multidão, no nível superior da torre de controlo, limpando a lâmina da sua Crucible. Ele não era de festas, mas respeitava a necessidade de descanso dos seus homens. Subitamente, o painel de comunicações à sua frente começou a piscar em vermelho carmesim. Um som agudo, vindo dos satélites de longo alcance da Baluarte na superfície, cortou a música ambiente.
+**2\. O Alerta Silencioso** O **Doom Slayer** estava afastado da multidão, no nível superior da torre de controle, limpando a lâmina da sua Crucible. Ele não era de festas, mas respeitava a necessidade de descanso dos seus homens. Subitamente, o painel de comunicações à sua frente começou a piscar em vermelho carmesim. Um som agudo, vindo dos satélites de longo alcance da Baluarte na superfície, cortou a música ambiente.
 
 A **Dra. Ilene Andrews** correu até ao Slayer, o rosto pálido. — "Slayer, temos múltiplas assinaturas térmicas entrando na atmosfera superior. Não são meteoros. Estão em trajetória de queda livre, mas estão corrigindo o curso... Eles estão indo para os Vórtices\!"
 
@@ -792,7 +792,7 @@ A **Dra. Ilene Andrews** correu até ao Slayer, o rosto pálido. — "Slayer, te
 
 As cápsulas não caíram aleatoriamente. Elas executaram uma manobra de precisão militar, usando a gravidade invertida da Terra Oca para ganhar velocidade. Algumas caíram perto da Vila Iwi, outras nas proximidades da Zona Morta, agora Posto Alpha.
 
-**4\. O Novo Prime** Uma das cápsulas mais pesadas caiu com um estrondo a poucos quilómetros da Base Nexus, levantando uma nuvem de poeira e cristais. O som da festa parou instantaneamente. O Slayer colocou o capacete, o sistema de armas do seu fato fazendo o clique característico de prontidão.
+**4\. O Novo Prime** Uma das cápsulas mais pesadas caiu com um estrondo a poucos quilômetros da Base Nexus, levantando uma nuvem de poeira e cristais. O som da festa parou instantaneamente. O Slayer colocou o capacete, o sistema de armas do seu fato fazendo o clique característico de prontidão.
 
 A cápsula abriu-se com um som de vapor sob pressão. De dentro dela, uma figura imponente emergiu. Não era o Optimus que eles conheciam. Este tinha uma armadura mais clássica, robusta, com marcas de uma guerra muito mais antiga e desgastada. Era o **Optimus Prime (Despertar das Feras)**. Atrás dele, outros Autobots saíam das cápsulas, todos com sensores em alerta máximo, parecendo fugitivos de um desastre.
 
@@ -800,5 +800,5 @@ A cápsula abriu-se com um som de vapor sob pressão. De dentro dela, uma figura
 
 O recém-chegado Optimus olhou para o Slayer, depois para o Godzilla que se erguia ao longe, e finalmente para o céu por onde ele tinha vindo. — "Nós fugimos enquanto pudemos," — disse o Prime recém-chegado, a sua voz carregada de um cansaço milenar. — "Mas o que nos seguiu não conhece a misericórdia. O céu de Cybertron escureceu sob o comando de dois tiranos com o mesmo nome."
 
-O Slayer olhou para os radares, que agora mostravam mais centenas de sinais vindo atrás dos Drop-Pods. Ele apertou o punho. — "Algo está vindo," — murmurou o Slayer para as equipas Alfa e Bravo através do rádio. — "E não é coisa boa. Preparem os Jaegers. A festa acabou."
+O Slayer olhou para os radares, que agora mostravam mais centenas de sinais vindo atrás dos Drop-Pods. Ele apertou o punho. — "Algo está vindo," — murmurou o Slayer para as equipes Alfa e Bravo através do rádio. — "E não é coisa boa. Preparem os Jaegers. A festa acabou."
 

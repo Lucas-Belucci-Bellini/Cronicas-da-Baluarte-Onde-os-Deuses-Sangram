@@ -16,7 +16,7 @@ A paz de cinco anos havia gerado uma nova geração de pilotos e uma complacênc
 
 * **PPDC Reconfigurada:** Sob o comando do Marechal Pentecost (agora auxiliado por Mako Mori no alto comando, enquanto Raleigh Becket treinava a nova geração), a PPDC tinha um alcance global, mas enfrentava **resistência política** de nações que consideravam os Jaegers caros e obsoletos devido à ausência de Kaijus.  
 * **A Nova Geração:** Novos Jaegers foram construídos, mas baseados na velha tecnologia de *Drift* duplo. Pilotos como **Jake Pentecost** (filho do Marechal, embora afastado) representavam a nova guarda, muitas vezes com desdém pela glória da guerra antiga.  
-* **O Retorno de Geiszler:** **Dr. Newton Geiszler** havia se tornado um empresário bem-sucedido, mas sua mente continuava ligada aos Kaijus. A tecnologia do *Drift* continuava a exercer um fascínio perigoso sobre ele, e ele secretamente buscava aprimoramentos.  
+* **O Retorno de Geiszler:** **Dr. Newton Geiszler** havia se tornado um empresário bem-sucedido, mas sua mente continuava ligada aos Kaijus. A tecnologia do *Drift* continuava exercendo um fascínio perigoso sobre ele, e ele secretamente buscava aprimoramentos.  
 * **A Calmaria Antes da Tempestade:** O *DEUS IRAE* permanecia como a sentinela máxima no centro de Hong Kong, um lembrete constante de que a guerra não havia terminado, apenas pausado.
 
 O Marechal Pentecost, com o Slayer ao seu lado, mantinha a PPDC em estado de alerta máximo, investindo pesadamente em drones de vigilância multiversal fornecidos pelos aliados.

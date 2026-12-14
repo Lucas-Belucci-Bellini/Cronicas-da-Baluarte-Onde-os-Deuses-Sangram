@@ -256,7 +256,7 @@ Lindow, Soma e Sakura se aproximaram, guardando suas armas em silêncio. A arrog
 
 ### **Capítulo 7: Alianças de Ferro e Ciência Proibida**
 
-O pátio da Sede do Extremo Oriente, outrora um local de desespero, agora era um cenário de ocupação divina. A **UNSC Infinity** continuava a pairar acima, um continente de metal que desafiava a gravidade e a lógica.
+O pátio da Sede do Extremo Oriente, outrora um local de desespero, agora era um cenário de ocupação divina. A **UNSC Infinity** continuava pairando acima, um continente de metal que desafiava a gravidade e a lógica.
 
 #### **O Pedido de Sakaki**
 
@@ -718,7 +718,7 @@ Lenka caminhou pelos corredores metálicos até seu dormitório. Ele não tirou 
 
 Ele deitou-se na cama, olhando para o teto, enquanto as imagens dos displays da Baluarte ainda passavam legendas táticas e dados de recuperação de solo em sua visão periférica. A promessa do Slayer de "trazer a grama de volta" era a única coisa que o mantinha calmo.
 
-O capítulo termina com Lenka fechando os olhos, mergulhando em um sono pesado, enquanto do lado de fora, a vigilância da *Infinity* continuava a brilhar no céu noturno, como uma estrela que a Fenrir não podia controlar.
+O capítulo termina com Lenka fechando os olhos, mergulhando em um sono pesado, enquanto do lado de fora, a vigilância da *Infinity* continuava brilhando no céu noturno, como uma estrela que a Fenrir não podia controlar.
 
 ### **Capítulo 20: O Eco do Passado e a Fuga na Noite**
 
@@ -1443,7 +1443,7 @@ O deserto, antes um vazio silencioso, transformou-se num cenário de eficiência
 
 #### **Coleta e Eficiência**
 
-No solo, os God Eaters da Fenrir moviam-se entre os Aragamis paralisados. O som de lâminas a cortar a carne e o brilho dos núcleos a serem extraídos dominavam o ambiente. **Lindow Amamiya** liderava a linha de frente, movendo-se com uma rapidez que deixava os recrutas impressionados. Ele não estava apenas a matar; estava a orquestrar a colheita para garantir que o contador subisse sem pausas.
+No solo, os God Eaters da Fenrir moviam-se entre os Aragamis paralisados. O som de lâminas a cortar a carne e o brilho dos núcleos a serem extraídos dominavam o ambiente. **Lindow Amamiya** liderava a linha de frente, movendo-se com uma rapidez que deixava os recrutas impressionados. Ele não estava apenas matando; estava orquestrando a colheita para garantir que o contador subisse sem pausas.
 
 — "Mantenham o perímetro\! Não deixem nenhum destes rastejadores recuperar do choque\!" — gritava Lindow, enquanto a sua God Arc devorava o núcleo de um Ogretail.
 
@@ -1451,21 +1451,21 @@ No solo, os God Eaters da Fenrir moviam-se entre os Aragamis paralisados. O som 
 
 Enquanto a coleta acontecia, o **Dispositivo de Orientação** central pulsava ritmicamente, emitindo ondas de atração que mantinham os Aragamis locais focados na zona de abate. Contudo, alguns grupos de Aragamis mais resistentes, como os Cocoon Maidens de elite, tentavam atacar o dispositivo para interromper o sinal.
 
-**Alisa**, posicionada num ponto elevado, servia como o escudo invisível do dispositivo. Sob a vigilância de Oguruma (que acreditava ter o controlo sobre ela), ela disparava com uma precisão gélida. Graças ao treino de Dante, a sua capacidade de ignorar as distrações era absoluta. Cada tiro de suporte impedia que os Aragamis se aproximassem do equipamento vital.
+**Alisa**, posicionada num ponto elevado, servia como o escudo invisível do dispositivo. Sob a vigilância de Oguruma (que acreditava ter o controle sobre ela), ela disparava com uma precisão gélida. Graças ao treino de Dante, a sua capacidade de ignorar as distrações era absoluta. Cada tiro de suporte impedia que os Aragamis se aproximassem do equipamento vital.
 
 #### **Monitorização e Tensão**
 
 Na base de comando, o clima era de vigilância total. **Lenka** coordenava os fluxos de movimento dos God Eaters, garantindo que ninguém ficasse isolado. **Iroha** mantinha a comunicação com a Sede, enquanto **Annette** permanecia imóvel, com a mão sobre a consola holográfica, sentindo as vibrações do solo.
 
-— "Contador em 120 núcleos," — informou Lenka, a sua voz calma contrastando com o caos exterior. — "A taxa de sucesso está acima do esperado. Mas a densidade de Aragamis no setor norte está a aumentar."
+— "Contador em 120 núcleos," — informou Lenka, a sua voz calma contrastando com o caos exterior. — "A taxa de sucesso está acima do esperado. Mas a densidade de Aragamis no setor norte está aumentando."
 
-O Slayer, atrás deles, observava os gráficos de energia. Ele sabia que esta facilidade inicial era apenas a "limpeza" antes da verdadeira tempestade. A Baluarte mantinha-se em reserva, as equipas **ALFA a PAPA** prontas dentro da *Infinity* ou em pontos estratégicos, apenas a observar. Eles tinham ordens para não intervir a menos que a Fenrir perdesse o controlo, para evitar que o seu armamento pesado destruísse os núcleos necessários para a Aegis.
+O Slayer, atrás deles, observava os gráficos de energia. Ele sabia que esta facilidade inicial era apenas a "limpeza" antes da verdadeira tempestade. A Baluarte mantinha-se em reserva, as equipes **ALFA a PAPA** prontas dentro da *Infinity* ou em pontos estratégicos, apenas observando. Eles tinham ordens para não intervir a menos que a Fenrir perdesse o controle, para evitar que o seu armamento pesado destruísse os núcleos necessários para a Aegis.
 
 #### **O Prenúncio do Desvio**
 
-O contador chega aos **150**. Lindow limpa o sangue da sua face e olha para o horizonte, onde a poeira começa a subir de forma diferente. O sinal dos dispositivos de orientação parece estar a ser desafiado por algo natural... ou algo plantado.
+O contador chega aos **150**. Lindow limpa o sangue da sua face e olha para o horizonte, onde a poeira começa a subir de forma diferente. O sinal dos dispositivos de orientação parece estar sendo desafiado por algo natural... ou algo plantado.
 
-— "Lindow, prepara-te," — disse Lenka pelo rádio. — "Estamos quase a atingir a marca crítica no setor dos Vajras."
+— "Lindow, prepara-te," — disse Lenka pelo rádio. — "Estamos quase atingindo a marca crítica no setor dos Vajras."
 
 Lindow apenas assentiu, sentindo o ar ficar subitamente mais frio. A verdadeira face da Operação Meteoro estava prestes a revelar-se.
 
@@ -1481,11 +1481,11 @@ Não era o sinal padrão. Era o dispositivo oculto na região **Noroeste**, camu
 
 #### **O Alerta de Annette**
 
-Na base de campo, **Annette** parou subitamente. O seu corpo ficou tenso e as marcas Argent no seu pescoço brilharam com um tom arroxeado. Ela não estava a olhar para os monitores, mas sim para o horizonte, na direção do vento.
+Na base de campo, **Annette** parou subitamente. O seu corpo ficou tenso e as marcas Argent no seu pescoço brilharam com um tom arroxeado. Ela não estava olhando para os monitores, mas sim para o horizonte, na direção do vento.
 
-— "Pai... eles estão a mover-se," — murmurou Annette, a sua voz carregada de uma vibração estranha. — "Os Vajras... eles abandonaram a carne. Estão a ignorar os dispositivos locais. Estão todos a convergir para o Noroeste."
+— "Pai... eles estão se movendo," — murmurou Annette, a sua voz carregada de uma vibração estranha. — "Os Vajras... eles abandonaram a carne. Estão ignorando os dispositivos locais. Estão todos convergindo para o Noroeste."
 
-**Lenka** rapidamente ajustou os filtros do radar. — "Ela tem razão\! Uma matilha massiva de assinaturas de classe Vajra rompeu a formação de cerco. Eles não estão a fugir, estão a caçar algo naquela direção\!"
+**Lenka** rapidamente ajustou os filtros do radar. — "Ela tem razão\! Uma matilha massiva de assinaturas de classe Vajra rompeu a formação de cerco. Eles não estão fugindo, estão caçando algo naquela direção\!"
 
 #### **Tensão na Sede: O Questionamento**
 
@@ -1495,11 +1495,11 @@ A anomalia não passou despercebida por **Tsubaki**. Ela viu as assinaturas de r
 
 Tsubaki virou-se para o monitor onde o **Dr. Paylor Sakaki** observava os dados. — "Doutor, isto faz algum sentido? Por que razão criaturas territoriais como os Vajras abandonariam uma zona de alimentação ativa para correrem em direção a uma área deserta?"
 
-Sakaki limpou os óculos, a sua expressão ficando sombria. — "Só há duas razões para um Aragami ignorar comida, Tsubaki: ou sentem um predador que os aterroriza, ou estão a ser chamados por algo que ressoa com o seu próprio núcleo. E receio que o que está a acontecer no Noroeste seja a segunda opção."
+Sakaki limpou os óculos, a sua expressão ficando sombria. — "Só há duas razões para um Aragami ignorar comida, Tsubaki: ou sentem um predador que os aterroriza, ou estão sendo chamados por algo que ressoa com o seu próprio núcleo. E receio que o que está acontecendo no Noroeste seja a segunda opção."
 
 #### **O Tabuleiro de Johannes**
 
-Johannes, ouvindo a transmissão de Tsubaki mas mantendo-se em silêncio, apenas sorria. Ele sabia que Lindow seria o primeiro a morder o isco. O plano estava a entrar na fase onde os God Eaters deixavam de ser coletores para se tornarem, sem saberem, os guardas do despertar da Nova.
+Johannes, ouvindo a transmissão de Tsubaki mas mantendo-se em silêncio, apenas sorria. Ele sabia que Lindow seria o primeiro a morder a isca. O plano estava entrando na fase onde os God Eaters deixavam de ser coletores para se tornarem, sem saberem, os guardas do despertar da Nova.
 
 ### **Capítulo 44: A Trilha dos Deuses**
 
@@ -1509,27 +1509,27 @@ A base de comando de campo estava em alerta máximo. Enquanto o contador geral d
 
 Lenka sobrepôs o mapa de calor das assinaturas Vajra ao mapa geográfico da região. O resultado foi imediato e preocupante.
 
-— "Eles não estão apenas a mover-se para o noroeste," — disse Lenka, a voz baixa para que a transmissão geral da Sede não captasse. — "Eles estão a seguir uma linha reta para a bacia da represa... a região das árvores do Lindow."
+— "Eles não estão apenas se movendo para o noroeste," — disse Lenka, a voz baixa para que a transmissão geral da Sede não captasse. — "Eles estão seguindo uma linha reta para a bacia da represa... a região das árvores do Lindow."
 
-Annette fechou os olhos, sentindo a vibração através do Fator de Bias. — "Há um pulso lá. Não é um comando da Fenrir. É algo que ressoa com a fome deles. Estão a ser atraídos para as raízes."
+Annette fechou os olhos, sentindo a vibração através do Fator de Bias. — "Há um pulso lá. Não é um comando da Fenrir. É algo que ressoa com a fome deles. Estão sendo atraídos para as raízes."
 
 #### **O Pacto de Silêncio**
 
-Lenka abriu um canal privado de rádio, codificado pela tecnologia da Baluarte, ligando-se diretamente a **Lindow**. Ele não informou Tsubaki na Sede; sabia que, se a Fenrir soubesse que os Aragamis estavam a focar-se na represa, Johannes enviaria um bombardeio para limpar a área, destruindo o projeto secreto de Lindow.
+Lenka abriu um canal privado de rádio, codificado pela tecnologia da Baluarte, ligando-se diretamente a **Lindow**. Ele não informou Tsubaki na Sede; sabia que, se a Fenrir soubesse que os Aragamis estavam se focando na represa, Johannes enviaria um bombardeio para limpar a área, destruindo o projeto secreto de Lindow.
 
 — "Lindow, na escuta? Os Vajras abandonaram o setor de coleta. Estão a ir para a tua floresta na represa," — informou Lenka.
 
-Do outro lado, ouviu-se o som da respiração pesada de Lindow e o estalar de eletricidade. — "Eu sabia... algo estava a puxar a coleira deles," — respondeu Lindow. — "Lenka, mantém a Tsubaki focada no contador de núcleos. Se ela souber o volume do que está a vir para aqui, vai entrar em pânico. Vou investigar por conta própria."
+Do outro lado, ouviu-se o som da respiração pesada de Lindow e o estalar de eletricidade. — "Eu sabia... algo estava puxando a coleira deles," — respondeu Lindow. — "Lenka, mantém a Tsubaki focada no contador de núcleos. Se ela souber o volume do que está vindo para aqui, vai entrar em pânico. Vou investigar por conta própria."
 
-Lindow contactou o comando central com uma desculpa tática. — "Tsubaki, aqui é o Lindow. Tenho uma falha no sinal de orientação no meu flanco. Vou fazer um reconhecimento a pé para verificar se há interferência física. Permissão para investigar."
+Lindow contatou o comando central com uma desculpa tática. — "Tsubaki, aqui é o Lindow. Tenho uma falha no sinal de orientação no meu flanco. Vou fazer um reconhecimento a pé para verificar se há interferência física. Permissão para investigar."
 
 Tsubaki hesitou por um segundo. — "Permissão concedida, Lindow. Mas não te afastes do alcance de suporte. Se o sinal de rádio falhar, recua."
 
 #### **O Guardião da Floresta**
 
-Lindow desligou o comunicador. Ele não usou veículos para não atrair atenção aérea. Moveu-se como uma sombra pelo terreno desértico, correndo quilómetros até que o solo seco deu lugar à vegetação resiliente da sua floresta experimental.
+Lindow desligou o comunicador. Ele não usou veículos para não atrair atenção aérea. Moveu-se como uma sombra pelo terreno desértico, correndo quilômetros até que o solo seco deu lugar à vegetação resiliente da sua floresta experimental.
 
-Ao chegar à entrada da floresta, Lindow parou. O cenário era aterrador. Dezenas de Vajras, com as suas jubas elétricas a brilhar na penumbra, estavam alinhados como soldados. Eles não estavam a devorar as árvores; estavam a circular a área, tentando encontrar uma entrada para o ponto onde o dispositivo de Johannes pulsava sob a água.
+Ao chegar à entrada da floresta, Lindow parou. O cenário era aterrador. Dezenas de Vajras, com as suas jubas elétricas brilhando na penumbra, estavam alinhados como soldados. Eles não estavam devorando as árvores; estavam circulando a área, tentando encontrar uma entrada para o ponto onde o dispositivo de Johannes pulsava sob a água.
 
 Lindow desembainhou a sua God Arc. O brilho da lâmina refletiu-se nos olhos amarelos das feras.
 
@@ -1569,7 +1569,7 @@ A matilha de Vajras abriu-se. Eles recuaram para as laterais, curvando as cabeç
 
 O **Dyaus Pita**.
 
-O monstro caminhou calmamente pelo corredor formado pelos Vajras, com o seu rosto humanoide ostentando um sorriso predatório. A pressão espiritual no local tornou-se quase insuportável. Ele parou na entrada da floresta, olhando diretamente para o grupo, como se estivesse a decidir qual deles teria a honra de ser devorado primeiro.
+O monstro caminhou calmamente pelo corredor formado pelos Vajras, com o seu rosto humanoide ostentando um sorriso predatório. A pressão espiritual no local tornou-se quase insuportável. Ele parou na entrada da floresta, olhando diretamente para o grupo, como se estivesse decidindo qual deles teria a honra de ser devorado primeiro.
 
 ### **Capítulo 46: A Sombra do Carrasco**
 
@@ -1681,9 +1681,9 @@ A batalha estourou. **Soma** lançou-se à frente com um *Charge Crush* devastad
 
 O som da floresta sendo estraçalhada era abafado pelo rugido ensurdecedor que vinha de fora. O radar tático de **Lenka** e **Iroha** piscava em vermelho frenético. Milhares de assinaturas de classe Vajra haviam deixado a zona de coleta da Fenrir e estavam convergindo para a represa.
 
-#### **O Cerco de Um Quilómetro**
+#### **O Cerco de Um Quilômetro**
 
-Fora da floresta, na zona de transição de um quilómetro que separava o santuário de Lindow da base oculta da Baluarte, o cenário era de uma guerra de escala industrial. As **Equipes ALFA, BRAVO, CHARLIE, DELTA, ECHO, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Mike, November, Oscar e Papa** estavam posicionadas a exatamente 500 metros da saída da floresta.
+Fora da floresta, na zona de transição de um quilômetro que separava o santuário de Lindow da base oculta da Baluarte, o cenário era de uma guerra de escala industrial. As **Equipes ALFA, BRAVO, CHARLIE, DELTA, ECHO, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Mike, November, Oscar e Papa** estavam posicionadas a exatamente 500 metros da saída da floresta.
 
 Eram centenas de soldados de elite da Baluarte, com tanques de assalto e armas pesadas, formando uma muralha de aço contra a maré azul de Vajras que se aproximava.
 
@@ -1841,7 +1841,7 @@ O silêncio que se seguiu à morte do Dyaus Pita foi interrompido apenas pelo es
 
 Enquanto os God Eaters ainda tentavam processar a escala do que tinham acabado de presenciar, a voz artificial e calma de **VEGA** ecoou pelos sistemas de comunicação da Baluarte, sendo retransmitida para os capacetes de Lenka, Annette e Iroha.
 
-— *"Slayer, as leituras de pulso Oracle foram localizadas com precisão. O dispositivo de orientação clandestino está ativo e ancorado a vinte metros de profundidade, no centro do reservatório da represa. Enquanto ele operar, continuará a atrair predadores de classe superior para esta localização."*
+— *"Slayer, as leituras de pulso Oracle foram localizadas com precisão. O dispositivo de orientação clandestino está ativo e ancorado a vinte metros de profundidade, no centro do reservatório da represa. Enquanto ele operar, continuará atraindo predadores de classe superior para esta localização."*
 
 #### **O Tiro de Misericórdia**
 
