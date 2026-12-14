@@ -35045,7 +35045,7 @@ E, pela primeira vez, conseguiu responder para si mesmo a pergunta que vinha evi
 
 — Porque eu tirei uma filha do colo do pai dela.
 
-A voz dele saiu baixa. Ninguém ouviu. Não tinha ninguém para ouvir.
+A voz dele saiu baixa. Ele achou que ninguém tinha ouvido. Que não tinha ninguém para ouvir.
 
 **Kezess (para si mesmo):**
 
@@ -35078,6 +35078,106 @@ Lá no alto, o dragão escuro passou de novo pela frente da lua.
 **Kezess (para si mesmo):**
 
 — Porque eu quero lembrar.
+
+### Myre
+
+**Myre:**
+
+— Então lembre direito.
+
+Kezess não se virou. Conhecia aquela voz havia mais tempo do que o castelo tinha pedras.
+
+Ela estava parada na porta do terraço, descalça na poeira prateada, com um xale fino nos ombros. Parecia jovem, como todos os Indrath pareciam. O cabelo era comprido, de um prata tão claro que quase sumia contra a luz da lua, e os olhos eram de um lilás pálido, calmos, do tipo que não se apressa para nada. Não usava coroa. Nunca tinha usado. Não precisava.
+
+Lady Myre Indrath. A esposa do lorde de Epheotus. A mãe da Sylvia.
+
+Ela atravessou o terraço devagar e sentou do lado dele, na borda, com as pernas para fora, do mesmo jeito que ele. Ficaram os dois olhando para a nave.
+
+**Kezess:**
+
+— Faz quanto tempo que você está aí?
+
+**Myre:**
+
+— Desde o "porque eu tirei uma filha do colo do pai dela".
+
+Kezess fechou os olhos.
+
+**Myre:**
+
+— Eu estava no salão naquele dia, Kezess. Atrás da cortina da galeria de cima, como sempre. Eu vi o menino de joelhos. Eu ouvi a nossa neta gritar.
+
+Uma pausa.
+
+**Myre:**
+
+— E eu vi o homem de verde te derrubar. E não desci.
+
+**Kezess:**
+
+— Eu percebi.
+
+**Myre:**
+
+— Não desci porque, pela primeira vez em muito tempo, alguém estava fazendo o que eu devia ter feito há séculos.
+
+O vento passou entre os dois. Lá no alto, o dragão cinza-chumbo fez mais uma curva em volta da torre, com o Slayer imóvel nas costas. A Myre seguiu ele com os olhos. Não com medo. Com curiosidade.
+
+**Myre:**
+
+— Ele passa toda noite.
+
+**Kezess:**
+
+— Toda noite.
+
+**Myre:**
+
+— Ele não está te ameaçando, sabia? Se quisesse te ameaçar, já tinha descido. Ele está esperando. Do mesmo jeito que eu esperei a Sylvia voltar, todos aqueles anos. Olhando para a porta.
+
+Kezess não respondeu. A Myre tirou uma coisa do bolso do xale. Uma pena. Comprida, branca, com a ponta lilás. Uma pena que tinha caído da Sylvia muito tempo atrás, quando ela ainda era pequena e vivia fugindo da torre.
+
+**Myre:**
+
+— Quando você descer até aquela nave, vai sozinho. Só com o Windsom.
+
+**Kezess:**
+
+— Você não quer ir?
+
+**Myre:**
+
+— Eu quero. Eu quero conhecer a menina mais do que eu quis qualquer coisa em mil anos. Mas a dívida é sua, não minha. Se eu for junto, você vai se esconder atrás de mim. Você sempre se escondeu atrás de mim quando o assunto era pedir desculpa.
+
+Kezess abriu a boca. Fechou de novo. Ela tinha razão, e os dois sabiam.
+
+**Myre:**
+
+— Vá. Ajoelhe, se for o caso. Diga tudo o que está nessa folha que você esconde no bolso da túnica e acha que eu não vi.
+
+Ele levou a mão ao bolso, sem querer. A Myre sorriu, só um pouco.
+
+**Myre:**
+
+— E, quando acabar, quando eles aceitarem, se aceitarem... traga o menino ao meu jardim. Ele carrega a Vontade da nossa filha. Alguém tem que ensinar a ele o que fazer com ela. E não vai ser você.
+
+**Kezess:**
+
+— Por que não eu?
+
+**Myre:**
+
+— Porque você ensina de cima para baixo, meu amor. E esse menino já teve gente demais olhando para ele de cima.
+
+Ela se levantou. Guardou a pena de volta no xale. Encostou a mão, por um instante, na marca roxa do rosto dele, sem curar. Só encostou.
+
+**Myre:**
+
+— Deixa sarar sozinho. Você tem razão nisso. É a primeira coisa sensata que você diz em quatro dias.
+
+E desceu a escada da torre, descalça, sem fazer barulho, do jeito que tinha subido.
+
+Kezess ficou sozinho no terraço de novo. Mas não era a mesma solidão de antes.
 
 ### Pronto
 
@@ -39705,6 +39805,64 @@ Ele limpou a boca com um guardanapo de papel, dobrando ele em quatro como se fos
 
 — E é pra você saber que você está sendo comparado com dragões. Não com humanos. Ninguém em Epheotus vai mais te comparar com humanos.
 
+Ele dobrou o guardanapo mais uma vez.
+
+**Kezess:**
+
+— Mais uma coisa. Quando o Kordri terminar com você, você não vai treinar comigo o que vem depois.
+
+**Arthur:**
+
+— Não? Você prometeu.
+
+**Kezess:**
+
+— Eu prometi que você seria treinado em Epheotus, e eu cumpro. O corpo, o Kordri. A guerra, eu e os seus soldados. Mas o que está dentro de você, a Vontade da minha filha, o que ela vai te mostrar quando acordar de verdade... isso quem ensina é a Myre.
+
+**Arthur:**
+
+— Myre?
+
+**Kezess:**
+
+— A minha esposa. A mãe da Sylvia.
+
+A Sylvie parou de mastigar o pão.
+
+**Sylvie (mentalmente):**
+
+*Papai. Eu tenho uma vovó?*
+
+O Arthur não respondeu na hora. Estava olhando para o Kezess, que tinha dito aquilo olhando para o prato, como quem confessa uma coisa.
+
+**Arthur:**
+
+— Ela não estava no salão. Nem na nave.
+
+**Kezess:**
+
+— Ela estava no salão. Você só não viu. E não foi na nave porque disse que a dívida era minha, e que eu tinha que pagar sozinho.
+
+Uma pausa.
+
+**Kezess:**
+
+— Ela estava certa. Ela geralmente está.
+
+**Sylvie (mentalmente):**
+
+*Pergunta se ela gosta de pão.*
+
+**Arthur:**
+
+— A Sylvie quer saber se ela gosta de pão.
+
+O Kezess olhou para a raposa. E, pela primeira vez naquela mesa, o canto da boca dele subiu de verdade.
+
+**Kezess:**
+
+— Ela faz o melhor pão de Epheotus. Mas não conte que eu disse. Ela vai ficar insuportável.
+
 Ele se levantou, pegou a bandeja e foi até a pilha de pratos sujos. Entregou para o soldado da MIKE, que ficou segurando a bandeja como se fosse uma relíquia.
 
 **Soldado da MIKE:**
@@ -40939,6 +41097,12 @@ Não qualquer pena. Era branca, longa, com reflexos lilases nas bordas, e tão l
 
 — A sua guardava a Sylvie. Essa é para guardar você.
 
+Ele hesitou. Depois completou, mais baixo.
+
+**Kezess:**
+
+— Não fui eu que escolhi. Foi a Myre. A minha esposa. Ela guardou essa pena desde que a Sylvia era pequena. Disse que um presente desses não se entrega por um mensageiro, então eu vim. E disse para eu te avisar que ela ainda está esperando você no jardim dela.
+
 Arthur não conseguiu responder. Kezess também não esperou resposta. Foi pegar um pedaço de bolo com Windsom e passou o resto da noite sentado numa mesa da ALFA, perdendo uma queda de braço para o garoto de óculos.
 
 Taci estava parado perto do bolo, com um prato na mão, sem comer. Olhando para Kezess. Olhando para os soldados. Olhando para Arthur, que agora estava sendo levantado no ar por Thomas Andre e jogado para cima enquanto metade do salão contava até catorze.
@@ -42154,25 +42318,31 @@ Mexeu.
 
 **Ratchet:**
 
-— Não agradeça a mim. Agradeça a ele.
+— Não agradeça a mim. Agradeça a ela.
 
 Ele apontou com a cabeça para o canto da sala.
 
-Kezess estava sentado no chão, encostado na parede, de olhos fechados. A túnica simples estava amassada. O cabelo, sem a mecha que Vergil tinha cortado, estava desarrumado. Parecia que não se mexia havia muito tempo.
+Tinha uma mulher sentada ali, numa cadeira de metal da base, com um xale fino caído dos ombros e as mãos pousadas no colo. Arthur nunca tinha visto ela. Parecia jovem, mas do jeito que os asuras pareciam jovens, sem que a idade tivesse nada a ver com isso. O cabelo era comprido, de um prata tão claro que quase ficava branco contra a luz da janela. Estava de olhos fechados, com a cabeça encostada na parede, e a respiração era lenta, funda, de quem tinha gastado alguma coisa que não se recupera com uma noite de sono.
+
+**Arthur (baixo):**
+
+— Quem é ela?
 
 **Ratchet (baixo):**
 
-— Os seus músculos estavam morrendo mais rápido do que eu conseguia costurar. Ele ficou aqui as catorze horas inteiras. Segurando o tempo em volta das suas pernas. Desacelerando tudo. Cada fibra que eu ia costurar, ele parava a morte dela por tempo suficiente para eu chegar. Sem pausa. Sem comer.
+— Os seus músculos estavam morrendo mais rápido do que eu conseguia costurar. Ela chegou no décimo minuto. Não pediu licença. Sentou do lado da maca, pôs as mãos nas suas pernas e não tirou mais. Catorze horas. Cada fibra que eu ia costurar, ela mantinha viva por tempo suficiente para eu chegar. Sem pausa. Sem comer. Sem beber, até o lorde Indrath aparecer na décima segunda hora com um copo d'água e segurar o copo na boca dela, porque ela não quis tirar as mãos de você.
 
-Arthur ficou olhando para o avô de Sylvie, encostado na parede da enfermaria de uma base militar.
+Arthur ficou olhando para a mulher.
 
 **Ratchet:**
 
-— Ele disse que podia ter curado de outro jeito. Mais rápido. Mas que as suas pernas iam sair com outra forma. Outro jeito de andar. E que, para alguém que luta, isso era pior do que ficar sem elas.
+— Ela disse que podia ter curado de outro jeito. Mais rápido. Mas que as suas pernas iam sair com outra forma. Outro jeito de andar. E que, para alguém que luta, isso era pior do que ficar sem elas.
 
-Kezess abriu os olhos.
+A mulher abriu os olhos.
 
-**Kezess:**
+Eram lilases. Um lilás pálido, calmo. Arthur conhecia aquela cor. Já tinha visto ela antes. Numa caverna, muito tempo atrás, nos olhos de uma dragoa que estava morrendo.
+
+**Mulher:**
 
 — Ele acordou.
 
@@ -42180,39 +42350,71 @@ Kezess abriu os olhos.
 
 — Acordou. E já quer levantar.
 
-**Kezess:**
+**Mulher:**
 
-— Claro que quer.
+— Claro que quer. A Sylvia também queria, sempre. Era só quebrar alguma coisa que ela já queria levantar para quebrar outra.
 
-Ele se levantou devagar, com uma careta, como quem passou tempo demais sentado num chão de metal. Andou até a cama. Olhou para Arthur por um tempo.
+Ela se levantou devagar, ajeitando o xale, como quem passou tempo demais numa cadeira de metal. Andou até a cama. Olhou para Arthur por um tempo, de cima a baixo, sem pressa, do jeito que se olha um trabalho que a gente mesma fez e quer ter certeza de que ficou bom.
 
-**Kezess:**
+**Myre:**
 
-— Você me deve catorze horas, garoto.
+— Eu sou a Myre. Do clã Indrath. O Kezess já deve ter falado de mim.
+
+**Arthur:**
+
+— Falou. Na mesa do refeitório. Disse que a senhora faz o melhor pão de Epheotus.
+
+**Myre:**
+
+— Ele disse isso? Em voz alta? Na frente de soldados?
+
+**Arthur:**
+
+— E pediu para eu não contar.
+
+A Myre riu. Baixo, rouco de cansaço, mas de verdade.
+
+**Myre:**
+
+— Então eu sou a mãe da Sylvia. E a avó da sua filha. E a mulher que passou catorze horas segurando a vida dentro das suas pernas, criança. Você me deve isso.
 
 **Arthur:**
 
 — Eu sei.
 
-**Kezess:**
+**Myre:**
 
-— Não sabe. Mas vai saber.
+— Não sabe. Mas vai saber. E eu pretendo cobrar em perguntas.
+
+Ela pôs a mão na testa dele. Era fresca, leve, e por baixo dela Arthur sentiu uma coisa estranha, como se alguém tivesse aberto uma janela dentro do corpo dele e deixado entrar um vento limpo.
+
+**Myre:**
+
+— Dorme. Eu volto amanhã. E traga a fome. A minha neta me disse que você come pouco quando está preocupado.
+
+**Arthur:**
+
+— A Sylvie disse isso?
+
+**Myre:**
+
+— A Sylvie disse muita coisa. Ela fala sem parar, sabia? Igualzinha à mãe.
 
 ### O que ele viu
 
-Kezess não deixou Arthur levantar naquele dia.
+A Myre não deixou Arthur levantar naquele dia.
 
-Mas voltou no seguinte. E no outro. E, no quarto dia, quando Ratchet finalmente deixou Arthur sair da cama e andar até a janela com uma muleta, Kezess estava lá, esperando, com Sylvie no ombro.
+Mas voltou no seguinte. E no outro. Trouxe pão, uma vez, enrolado num pano branco, ainda quente, e Arthur entendeu na primeira mordida por que o Kezess tinha pedido segredo. E, no quarto dia, quando Ratchet finalmente deixou Arthur sair da cama e andar até a janela com uma muleta, a Myre estava lá, esperando, com Sylvie no ombro.
 
 **Sylvie (mentalmente):**
 
 *PAPAI!*
 
-Ela pulou do ombro do avô para o peito de Arthur. Ele quase caiu. A muleta foi parar no chão.
+Ela pulou do ombro da avó para o peito de Arthur. Ele quase caiu. A muleta foi parar no chão.
 
 **Sylvie (mentalmente):**
 
-*Você quase morreu! O vovô disse! E o tio Slayer foi te buscar de cápsula! E o tio Ratchet disse um palavrão de Cybertron que ele disse que eu não posso repetir!*
+*Você quase morreu! A vovó disse! E o tio Slayer foi te buscar de cápsula! E o tio Ratchet disse um palavrão de Cybertron que ele disse que eu não posso repetir! E a vovó Myre tem um jardim! E bichos que brilham! E ela faz pão!*
 
 **Arthur (mentalmente):**
 
@@ -42226,9 +42428,13 @@ Ela pulou do ombro do avô para o peito de Arthur. Ele quase caiu. A muleta foi 
 
 *Eu tô bem de muleta.*
 
-Kezess pegou a muleta do chão e devolveu.
+**Sylvie (mentalmente):**
 
-**Kezess:**
+*A vovó deixou eu dormir no quarto dela. Ela canta. O vovô Kezess não canta. Eu pedi e ele disse que lordes não cantam. A vovó disse que ele cantava, antes, e ele ficou vermelho.*
+
+A Myre pegou a muleta do chão e devolveu.
+
+**Myre:**
 
 — Consegue andar até o jardim?
 
@@ -42236,7 +42442,7 @@ Kezess pegou a muleta do chão e devolveu.
 
 — Consigo.
 
-**Kezess:**
+**Myre:**
 
 — Então vamos andar. Tem uma coisa que eu quero te mostrar. E tem uma coisa que eu quero ver.
 
@@ -42247,6 +42453,10 @@ Para chegar ao castelo, o Arthur teve que atravessar a base inteira.
 Foi a caminhada mais demorada da vida dele.
 
 Não por causa da muleta. Por causa das pessoas. Cada soldado que passava parava. Um da BRAVO bateu continência. Dois da GOLF aplaudiram. A MIKE inteira saiu do refeitório para ver, com as conchas na mão. O Bumblebee, em modo de carro, buzinou três vezes seguidas e depois tocou pelo rádio um pedaço de música de vitória que ninguém sabia de onde ele tinha tirado.
+
+E, mais do que para o Arthur, os soldados olhavam para ela. Ninguém na base tinha visto a Myre antes de dois dias atrás. Os boatos tinham corrido mais rápido do que os Pelicanos: que a esposa do lorde tinha atravessado o portão sem nome sozinha, descalça, de noite, no meio da gritaria da enfermaria, e que o Slayer, de pé na porta, tinha olhado para ela um segundo inteiro e saído da frente.
+
+Ninguém saía da frente de ninguém, com o Slayer. Então a base inteira estava curiosa.
 
 No meio da Rua do Refeitório, o Deadpool apareceu do nada, de muletas também. Duas. Pintadas de vermelho com bolinhas brancas.
 
@@ -42262,15 +42472,29 @@ No meio da Rua do Refeitório, o Deadpool apareceu do nada, de muletas também. 
 
 — Eu tô com as duas pernas boas *hoje*. Amanhã? Quem sabe. A vida é cheia de surpresas e eu sou especialmente cheio de surpresas.
 
+Ele viu a Myre. Parou. Fez uma reverência exagerada, de muleta, que quase derrubou ele.
+
+**Deadpool:**
+
+— Milady. Encantado. A senhora é a dona do pão? O boato chegou até a OSCAR. Tem fila. Eu tô na fila.
+
+**Myre:**
+
+— Não tem fila.
+
+**Deadpool:**
+
+— Agora tem. Eu criei. Eu sou o primeiro e o último, porque eu fico dando a volta.
+
 Ele andou do lado do Arthur por dez metros, fingindo mancar das duas pernas ao mesmo tempo, até tropeçar na própria muleta e cair de cara num contêiner.
 
 **Deadpool (do chão):**
 
 — Tô bem! Isso fazia parte!
 
-O Kezess, andando do outro lado do Arthur, não olhou para baixo.
+A Myre, andando do outro lado do Arthur, olhou para baixo.
 
-**Kezess:**
+**Myre:**
 
 — Esse também é soldado?
 
@@ -42278,7 +42502,7 @@ O Kezess, andando do outro lado do Arthur, não olhou para baixo.
 
 — Mais ou menos.
 
-**Kezess:**
+**Myre:**
 
 — O que ele faz?
 
@@ -42288,29 +42512,49 @@ O Arthur pensou um pouco.
 
 — Ele não morre.
 
-O Kezess olhou para trás, para o Deadpool ainda caído no chão, agora conversando com a muleta como se fosse uma pessoa.
+A Myre olhou para trás, para o Deadpool ainda caído no chão, agora conversando com a muleta como se fosse uma pessoa. E ficou olhando um pouco mais do que o marido teria ficado. Com uma atenção estranha. Como quem olha alguma coisa viva que não devia estar viva.
 
-**Kezess:**
+**Myre:**
 
-— Isso explica muita coisa.
+— Não morre mesmo. O corpo dele é uma ferida que se fecha o tempo todo. Eu sinto daqui.
+
+Uma pausa.
+
+**Myre:**
+
+— Deve doer muito ser ele.
+
+O Arthur não soube o que responder. O Deadpool, lá atrás, levantou o polegar do chão sem levantar a cara do contêiner.
+
+**Deadpool (do chão):**
+
+— Dói, sim, senhora! Obrigado por perguntar! Ninguém pergunta!
 
 ### O jardim
 
-O jardim do castelo Indrath ficava do outro lado do portão sem nome. Arthur levou quase meia hora para chegar lá, de muleta, com Kezess andando do lado dele no mesmo ritmo, sem pressa, sem comentar.
+O jardim da Myre ficava do outro lado do portão sem nome, numa encosta do castelo Indrath que Arthur nunca tinha visto. Ele levou quase meia hora para chegar lá, de muleta, com ela andando do lado dele no mesmo ritmo, sem pressa, sem comentar.
 
-Lyriel, no portão, abriu passagem para os dois. E, quando Arthur passou, fez uma coisa que nunca tinha feito para nenhum humano. Inclinou a cabeça.
+Lyriel, no portão, abriu passagem para os dois. Fez a reverência que fazia para a senhora do castelo. E, quando Arthur passou, fez uma coisa que nunca tinha feito para nenhum humano. Inclinou a cabeça.
 
 O jardim era cheio de bichos.
 
-Arthur não tinha percebido da outra vez. Agora, devagar, via. Insetos com asas de vidro, que brilhavam em cores diferentes. Pássaros pequenos, de penas vermelhas, que pousavam nas flores e soltavam faíscas quando batiam as asas. Peixes num lago, que brilhavam azul por dentro, como se tivessem engolido água do mar com luz.
+Insetos com asas de vidro, que brilhavam em cores diferentes. Pássaros pequenos, de penas vermelhas, que pousavam nas flores e soltavam faíscas quando batiam as asas. Peixes num lago, que brilhavam azul por dentro, como se tivessem engolido água do mar com luz. E flores. Muitas. Algumas que Arthur conhecia de Dicathen, e outras que não existiam em lugar nenhum que ele tivesse visto.
 
-**Kezess:**
+**Myre:**
 
-— É bonito, não é? Todas essas criaturas crescem com a mana pura que existe nessa parte de Epheotus. Mais do que em qualquer outro lugar.
+— É bonito, não é? Todas essas criaturas crescem com a mana pura que existe nessa parte de Epheotus. Mais do que em qualquer outro lugar. A Sylvia plantou metade dessas flores. Trazia sementes de todo canto do mundo, escondidas na roupa, e enterrava aqui quando achava que eu não estava olhando.
 
-Ele sentou num banco de pedra. Arthur sentou do lado, com cuidado.
+**Arthur:**
 
-**Kezess:**
+— E a senhora estava olhando.
+
+**Myre:**
+
+— Sempre.
+
+Ela sentou num banco de pedra embaixo de uma árvore de folhas prateadas. Arthur sentou do lado, com cuidado. A Sylvie desceu do ombro dele e foi direto para o lago, ficar olhando os peixes com o nariz quase encostando na água.
+
+**Myre:**
 
 — Antes, Arthur. Uma pergunta. Quando você chamou a Vontade da Sylvia, contra o urso, no último momento... você sabe o que aconteceu com os seus olhos?
 
@@ -42318,15 +42562,15 @@ Ele sentou num banco de pedra. Arthur sentou do lado, com cuidado.
 
 — Os meus olhos?
 
-**Kezess:**
+**Myre:**
 
-— O homem de verde viu. Pelos drones. Ele me mostrou a gravação.
+— O homem de verde viu. Pelos drones. Ele mostrou a gravação para o Kezess, e o Kezess me trouxe. Achou que eu devia ver antes de falar com você.
 
-Kezess estendeu a mão. Uma tela pequena se acendeu no ar, projetada de um aparelho que ele tinha no pulso, um bracelete de metal da Baluarte que Arthur nunca tinha visto ele usar. Kezess mexeu nos controles com a destreza de quem ainda não tinha a menor ideia do que estava fazendo.
+Ela estendeu a mão. Uma tela pequena se acendeu no ar, projetada de um aparelho que ela tinha no pulso, um bracelete de metal da Baluarte, claramente emprestado do marido. A Myre mexeu nos controles com a destreza de quem ainda não tinha a menor ideia do que estava fazendo.
 
-**Kezess:**
+**Myre:**
 
-— O Jarvis me ensinou. Mais ou menos.
+— O Kezess disse que o Jarvis ensinou ele. Ele tentou me ensinar. Foi uma tarde longa.
 
 Na tela, Arthur se viu. Encostado no peito do urso, no último instante, antes de saltar com a faca. O cabelo dele estava claro, quase branco. Os olhos estavam roxos, brilhando. E no rosto, no pescoço, nos braços, havia runas. Linhas brilhantes, desenhadas na pele, que pulsavam junto com o coração.
 
@@ -42334,13 +42578,13 @@ Na tela, Arthur se viu. Encostado no peito do urso, no último instante, antes d
 
 — Isso é a segunda fase da Vontade. Eu já usei antes.
 
-**Kezess:**
+**Myre:**
 
 — Já. Mas nunca assim.
 
-Ele apagou a tela.
+Ela apagou a tela.
 
-**Kezess:**
+**Myre:**
 
 — Me diga, criança. Quando você usou dessa vez, quantas cores você viu?
 
@@ -42352,15 +42596,15 @@ E outra cor.
 
 — Roxo. Eu vi uns brilhos roxos. Eu nunca tinha visto antes.
 
-Kezess fechou os olhos por um instante.
+A Myre fechou os olhos por um instante.
 
-**Kezess:**
+**Myre:**
 
 — Então é verdade. Você herdou mesmo o Realmheart.
 
 ### O físico Realmheart
 
-**Kezess:**
+**Myre:**
 
 — As manifestações físicas que aparecem quando você usa o poder da Sylvia. A íris roxa brilhante. As runas no corpo. Isso tem um nome. O físico Realmheart. É uma habilidade que só existe na linhagem dos Indrath.
 
@@ -42368,7 +42612,7 @@ Kezess fechou os olhos por um instante.
 
 — Só na linhagem de vocês.
 
-**Kezess:**
+**Myre:**
 
 — Os nossos ancestrais deram esse nome. Dizem que, nesse estado, a sintonia de quem usa com o reino físico não tem comparação. A habilidade sozinha não dá muita força. Mas dá conhecimento. E visão. Coisas que quem não tem nem sonha em conseguir.
 
@@ -42376,43 +42620,49 @@ Kezess fechou os olhos por um instante.
 
 — Da última vez que eu usei a segunda fase, eu vi quatro cores. Por que agora eu consigo ver as partículas roxas?
 
-Kezess ficou em silêncio.
+A Myre ficou em silêncio.
 
 **Arthur:**
 
 — Esse é um daqueles segredos que uma "criatura inferior" como eu não pode saber?
 
-Kezess olhou para ele. E, para surpresa de Arthur, riu baixo.
+A Myre olhou para ele. E, para surpresa de Arthur, riu baixo.
 
-**Kezess:**
+**Myre:**
 
-— Os asuras são seres orgulhosos. Mesmo entre nós, a gente é reservado e ganancioso com o que sabe. Especialmente o clã Indrath. Uma semana atrás, eu teria respondido que sim. Que era segredo.
+— Os asuras são seres orgulhosos. Mesmo entre nós, a gente é reservado e ganancioso com o que sabe. Especialmente o clã Indrath. Um mês atrás, se o meu marido estivesse sentado aqui no meu lugar, ele teria respondido que sim. Que era segredo.
 
-Ele olhou para o lago, para os peixes que brilhavam.
+Ela olhou para o lago, para os peixes que brilhavam, para a raposa branca tentando pegar um deles com a pata.
 
-**Kezess:**
+**Myre:**
 
-— Mas eu passei catorze horas segurando o tempo em volta das pernas de um garoto que quebrou as próprias pernas para pegar as garras de um urso. E, nessas catorze horas, um robô vermelho me xingou em três línguas e um homem de armadura verde ficou de pé na porta o tempo inteiro, sem sentar, olhando para mim como quem olha para alguém que ainda está sendo julgado.
+— Mas eu passei catorze horas com as mãos nas pernas de um garoto que quebrou as próprias pernas para pegar as garras de um urso. E, nessas catorze horas, um robô vermelho xingou em três línguas, uma raposa dormiu no meu colo chorando, e um homem de armadura verde ficou de pé na porta o tempo inteiro, sem sentar, olhando para mim como quem olha para alguém que ainda está sendo julgado.
 
 Uma pausa.
 
-**Kezess:**
+**Myre:**
+
+— Eu não me importo de ser julgada. Eu sou esposa do Kezess há tempo demais para me importar com isso. Mas eu me importo com o que aquele homem viu quando olhou para mim. Eu queria que ele visse alguém que ensina. Não alguém que guarda.
+
+Ela se virou para Arthur.
+
+**Myre:**
 
 — Eu vou te ensinar uma coisa ou duas.
 
 ### O inseto de fogo
 
-Kezess estendeu a mão. Um inseto pousou nela. Pequeno, de corpo vermelho, com asas que soltavam faíscas.
+A Myre estendeu a mão. Um inseto pousou nela. Pequeno, de corpo vermelho, com asas que soltavam faíscas.
 
-**Kezess:**
+**Myre:**
 
 — Ative o Realmheart. Olhe para ele.
 
 Arthur fechou os olhos. Chamou a Vontade. Sentiu o calor subir pelo peito, pelo pescoço, pelos olhos. Quando abriu, o mundo estava cheio de pontinhos de luz de novo.
 
-E o inseto, na mão de Kezess, estava cercado de pontinhos vermelhos. Só vermelhos. Puxando eles para dentro do corpo, devagar, como quem respira.
+E o inseto, na mão da Myre, estava cercado de pontinhos vermelhos. Só vermelhos. Puxando eles para dentro do corpo, devagar, como quem respira.
 
-**Kezess:**
+**Myre:**
 
 — Esse inseto está exposto a toda a mana do mundo. Mas absorveu naturalmente as partículas com as quais o corpo dele tem mais afinidade. Com os magos é igual. Para alguém com o Realmheart, um mago de afinidade com fogo apareceria absorvendo só as partículas vermelhas.
 
@@ -42420,7 +42670,7 @@ E o inseto, na mão de Kezess, estava cercado de pontinhos vermelhos. Só vermel
 
 — Mas, depois de refinar, a mana fica branca quando é usada.
 
-**Kezess:**
+**Myre:**
 
 — Isso. Agora, digamos que a afinidade do mago seja com água. Durante o refinamento, a quantidade de água que o corpo dele absorve é muito maior do que a dos outros elementos. E, enquanto ele refina, a mana pura muda o corpo dele. Deixa ele mais aberto a esse elemento. Se esse mago tiver que fazer uma bola de fogo, vai precisar se concentrar na forma, na proporção, na densidade, na velocidade. Mas vai conseguir levantar uma torrente de água, separar em dez esferas e atirar todas em sequência com um movimento só do punho. Por quê?
 
@@ -42428,13 +42678,13 @@ E o inseto, na mão de Kezess, estava cercado de pontinhos vermelhos. Só vermel
 
 — Por causa da influência que a água teve no corpo dele durante o refinamento.
 
-**Kezess:**
+**Myre:**
 
 — Correto.
 
-Ele soltou o inseto. O inseto voou, deixando um rastro de faíscas.
+Ela soltou o inseto. O inseto voou, deixando um rastro de faíscas.
 
-**Kezess:**
+**Myre:**
 
 — Agora. O que você sabe sobre o éter?
 
@@ -42442,19 +42692,19 @@ Ele soltou o inseto. O inseto voou, deixando um rastro de faíscas.
 
 — Pouca coisa. Que é capaz de manipular o tempo.
 
-**Kezess:**
+**Myre:**
 
 — O éter é fundamentalmente diferente da mana. Os dois criam o mundo em que a gente vive. Mas funcionam de jeitos muito diferentes. Alguns dizem que o éter forma os blocos de que o mundo é feito. E que a mana é o que enche esses blocos de vida.
 
-Ele pegou uma folha caída do banco. Enrolou em forma de copo. Mergulhou no lago e tirou cheia de água.
+Ela pegou uma folha caída do banco. Enrolou em forma de copo. Mergulhou no lago e tirou cheia de água.
 
-**Kezess:**
+**Myre:**
 
 — Mais simples. O éter é o copo. A mana é a água dentro dele.
 
-Ele mexeu a água com o dedo. A água girou.
+Ela mexeu a água com o dedo. A água girou.
 
-**Kezess:**
+**Myre:**
 
 — É fácil mexer a água. Qualquer um com um núcleo faz. Mas é muito mais difícil mudar a forma do copo sem quebrar ele. Até o meu clã, que é o que mais sabe sobre isso, não tem uma teoria que explique o que a gente é capaz de fazer. Mas a gente tem uma coisa que ninguém mais tem. A capacidade de ver o éter. Pelo Realmheart.
 
@@ -42462,35 +42712,35 @@ Ele mexeu a água com o dedo. A água girou.
 
 — Então as partículas roxas...
 
-**Kezess:**
+**Myre:**
 
 — Eram éter. Quando você usa o Realmheart, você enxerga o copo por dentro. Você enxerga além dos limites desse mundo.
 
 ### Aevum, spatium, vivum
 
-**Kezess:**
+**Myre:**
 
 — O éter tem três caminhos. O controle sobre o tempo. Aevum. A autoridade sobre o espaço. Spatium. E a influência sobre todos os componentes vivos. Vivum.
 
-Ele levantou o próprio braço. Arregaçou a manga da túnica.
+Ela levantou o próprio braço. Afastou a manga do vestido.
 
-E as runas apareceram. Linhas roxas, finas, desenhando formas na pele dele, do pulso até o cotovelo. Formas que lembravam ampulhetas. Espirais. Ondas que iam e voltavam.
+E as runas apareceram. Linhas roxas, finas, desenhando formas na pele dela, do pulso até o cotovelo. Formas que lembravam raízes. Folhas. Veias. Coisas que crescem.
 
-**Kezess:**
+**Myre:**
 
-— Não importa o quanto um aprendiz seja poderoso, habilidoso ou sortudo. Ele só pode dominar um caminho. As runas que aparecem no corpo quando a gente usa o Realmheart mostram qual. As minhas são de aevum. Por isso eu consigo parar o tempo. Por isso eu consegui segurar as suas pernas.
+— Não importa o quanto um aprendiz seja poderoso, habilidoso ou sortudo. Ele só pode dominar um caminho. As runas que aparecem no corpo quando a gente usa o Realmheart mostram qual. As minhas são de vivum. Por isso eu consigo curar o que outros não curam. Por isso eu consegui manter as suas pernas vivas enquanto o robô costurava. O Kezess é de aevum. As runas dele parecem ampulhetas. Ele para o tempo. Eu faço as coisas continuarem vivas dentro dele.
 
-Arthur olhou para as runas no próprio braço. Eram diferentes. Mais retas. Mais angulosas. Linhas que se cruzavam como as bordas de uma caixa, de um mapa, de uma rede.
+Arthur olhou para as runas no próprio braço. Eram diferentes das dela. Mais retas. Mais angulosas. Linhas que se cruzavam como as bordas de uma caixa, de um mapa, de uma rede.
 
-Kezess também estava olhando. Por muito tempo.
+A Myre também estava olhando. Por muito tempo.
 
-**Kezess:**
+**Myre:**
 
 — Eu não tenho certeza de por que você consegue manipular o tempo um pouco. A Vontade da Sylvia te deu isso. Mas você nunca deveria ter seguido pelo caminho de aevum. Nunca ia dar certo. Não com essas runas.
 
-Ele encostou um dedo, sem tocar, sobre uma das linhas no braço de Arthur.
+Ela encostou um dedo, sem tocar, sobre uma das linhas no braço de Arthur.
 
-**Kezess:**
+**Myre:**
 
 — Assim como a Sylvia, você estava destinado a controlar o próprio tecido que mantém o reino físico no lugar. Você é do spatium.
 
@@ -42500,19 +42750,29 @@ Arthur ficou parado.
 
 — Igual a ela.
 
-**Kezess:**
+**Myre:**
 
 — Igual a ela.
 
-A voz dele saiu baixa. Ele olhou para o lago. Para longe.
+A voz dela saiu baixa. Ela olhou para o lago. Para longe.
 
-**Kezess:**
+**Myre:**
 
-— A minha filha conseguia dobrar o espaço como você dobra uma folha. Abrir uma porta de um lado do mundo e sair do outro. Eu nunca entendi como ela fazia. Eu nunca perguntei. Eu achava que tinha tempo.
+— A minha filha conseguia dobrar o espaço como você dobra uma folha. Abrir uma porta de um lado do mundo e sair do outro. Eu passava as noites acordada sem saber em que canto do mundo ela tinha ido parar. E, de manhã, ela aparecia na cozinha, por uma porta que não existia na noite anterior, com terra nas botas e uma semente nova no bolso, e pedia pão.
 
 Arthur não disse nada.
 
-Sylvie, no colo dele, encostou a cabeça na mão de Kezess. Só encostou. E ficou.
+**Myre:**
+
+— Um dia ela abriu uma porta e não voltou mais.
+
+A Sylvie, que tinha voltado do lago sem ninguém perceber, subiu no banco e deitou no colo da Myre. Encostou a cabeça na mão dela. Só encostou. E ficou.
+
+A Myre olhou para a raposa por um tempo longo. Depois passou a mão pelas costas dela, devagar.
+
+**Myre:**
+
+— Mas uma coisa dela voltou.
 
 ### O peso
 
@@ -42520,7 +42780,7 @@ Sylvie, no colo dele, encostou a cabeça na mão de Kezess. Só encostou. E fico
 
 — O que eu preciso fazer?
 
-**Kezess:**
+**Myre:**
 
 — Não sei se você vai conseguir controlar o éter conscientemente. Por enquanto, tudo o que você sabe sobre essa habilidade é que tem as qualificações. Mas, por causa dos limites físicos da sua espécie, você não aguenta o peso dele. Um corpo humano não foi feito para segurar o copo.
 
@@ -42528,41 +42788,41 @@ Sylvie, no colo dele, encostou a cabeça na mão de Kezess. Só encostou. E fico
 
 — Então eu tenho um potencial que eu não posso usar.
 
-**Kezess:**
+**Myre:**
 
-— Uma semana atrás, eu teria dito que tinha pena de você. Que você tem um potencial enorme, impedido por uma coisa que não está no seu controle.
+— Antes, eu diria que tinha pena de você. Que você tem um potencial enorme, impedido por uma coisa que não está no seu controle.
 
-Ele se virou para Arthur.
+Ela se virou para Arthur.
 
-**Kezess:**
+**Myre:**
 
-— Mas eu passei os últimos dias numa nave onde um homem sem mana derruba asuras. Onde uma nave atravessa dimensões. Onde um robô de outro planeta costura músculos humanos fibra por fibra. Eu parei de usar a palavra "impossível" perto dessas pessoas. Conhecimento é uma força que não se mede. Com ele, você pode achar um caminho além dos limites do seu nascimento. Um caminho que nem os asuras conseguem ver.
+— Mas o meu marido voltou daquela nave diferente. Ele me contou de um homem sem mana que derruba asuras. De uma nave que atravessa dimensões. E eu passei catorze horas olhando um robô de outro planeta costurar músculos humanos fibra por fibra, com mãos do tamanho da minha cabeça, sem errar uma. O Kezess diz que parou de usar a palavra "impossível" perto dessas pessoas. Eu nunca usei muito. Conhecimento é uma força que não se mede. Com ele, você pode achar um caminho além dos limites do seu nascimento. Um caminho que nem os asuras conseguem ver.
 
-Ele fez uma pausa.
+Ela fez uma pausa.
 
-**Kezess:**
+**Myre:**
 
-— Arthur. Eu quebrei muitas regras te contando tudo isso. Esse conhecimento pode ser usado contra a raça dos dragões, se cair nas mãos erradas. Então acredite em mim quando eu digo que eu quero o que for melhor para você.
+— Arthur. Eu quebrei muitas regras te contando tudo isso. Esse conhecimento pode ser usado contra a raça dos dragões, se cair nas mãos erradas. O conselho do meu marido ia ficar branco se soubesse. Então acredite em mim quando eu digo que eu quero o que for melhor para você.
 
 **Arthur:**
 
 — Eu acredito.
 
-**Kezess:**
+**Myre:**
 
 — E, por isso, uma última coisa.
 
-Ele olhou para as pernas enfaixadas de Arthur.
+Ela olhou para as pernas enfaixadas de Arthur.
 
-**Kezess:**
+**Myre:**
 
-— A técnica que você criou. A que te fez chegar na enfermaria daquele jeito. Nunca mais use.
+— A técnica que você criou. A que te fez chegar na enfermaria daquele jeito. Eu senti o que ela fez por dentro. Os músculos não rasgaram por fraqueza. Rasgaram porque você mandou todos de uma vez, na mesma ordem, sem respirar. Nunca mais use.
 
 Arthur abriu a boca.
 
-**Kezess:**
+**Myre:**
 
-— Nunca mais.
+— Nunca mais. Eu não seguro catorze horas duas vezes, criança. Nem por você.
 
 ### Quatorze horas
 
@@ -42574,11 +42834,11 @@ Na volta do jardim, o Ratchet estava esperando na porta da enfermaria, de braço
 
 **Arthur:**
 
-— O Kezess tava explicando o éter.
+— A lady Myre tava explicando o éter.
 
 **Ratchet:**
 
-— O Kezess pode explicar o éter deitado numa maca. Pra dentro. Agora.
+— A lady Myre pode explicar o éter com você deitado numa maca. Ela concordou comigo ontem. Pra dentro. Agora.
 
 O Arthur entrou. O Ratchet passou o scanner pelas pernas dele, de cima a baixo, devagar, e ficou olhando para a tela do braço com a testa de metal franzida.
 
@@ -42596,17 +42856,17 @@ O Arthur entrou. O Ratchet passou o scanner pelas pernas dele, de cima a baixo, 
 
 **Ratchet:**
 
-— É o Realmheart, a Vontade da dragoa, a densidade de mana daqui, e o fato de que o lorde Indrath ficou quatorze horas do meu lado, segurando o tempo em volta das suas pernas para os tecidos não morrerem enquanto eu costurava.
+— É o Realmheart, a Vontade da dragoa, a densidade de mana daqui, e o fato de que aquela mulher ficou quatorze horas do meu lado, mantendo os seus tecidos vivos enquanto eu costurava. E ela continua passando aqui toda noite, quando você dorme. Põe a mão nas suas pernas por dez minutos e vai embora.
 
 O Arthur parou.
 
 **Arthur:**
 
-— Quatorze horas?
+— Toda noite?
 
 **Ratchet:**
 
-— Quatorze horas e dezenove minutos.
+— Toda noite.
 
 **Arthur:**
 
@@ -42614,33 +42874,47 @@ O Arthur parou.
 
 **Ratchet:**
 
-— Ele pediu pra ninguém dizer. Eu não sou ninguém. Eu sou o médico.
+— Ela pediu pra ninguém dizer. Eu não sou ninguém. Eu sou o médico.
 
 Ele desligou o scanner e sentou na banqueta do lado da maca. Uma banqueta de metal reforçado, a única da base que aguentava o peso de um Autobot.
 
 **Ratchet:**
 
-— Garoto, eu remendei muita gente. Autobots, humanos, coisas que eu nem sei o nome. Em Cybertron, eu fiquei três dias sem desligar segurando a faísca do Optimus quando todo mundo achava que ele não ia voltar. Eu sei o que é cansaço. E eu vi o cansaço naquele asura.
+— Garoto, eu remendei muita gente. Autobots, humanos, coisas que eu nem sei o nome. Em Cybertron, eu fiquei três dias sem desligar segurando a faísca do Optimus quando todo mundo achava que ele não ia voltar. Eu sei o que é cansaço. E eu vi o cansaço naquela asura.
 
 **Arthur:**
 
-— O Kezess? Cansado?
+— Ela não parece cansada.
 
 **Ratchet:**
 
-— Na décima hora, ele começou a suar. Na décima segunda, as mãos dele tremiam. As runas no braço dele, aquelas que parecem ampulhetas, estavam tão acesas que a sala ficou roxa. Eu falei pra ele parar, que eu podia tentar com criogenia. Ele disse que criogenia ia matar os nervos. E que se os nervos morressem, você nunca mais ia andar como antes.
+— Na décima hora, ela começou a suar. Na décima segunda, as mãos dela tremiam. As runas no braço dela, aquelas que parecem raízes, estavam tão acesas que a sala ficou roxa. Eu falei pra ela parar, que eu podia tentar com criogenia. Ela disse que criogenia ia matar os nervos. E que se os nervos morressem, você nunca mais ia andar como antes.
 
 O Ratchet olhou para as próprias mãos de metal.
 
 **Ratchet:**
 
-— Na décima quarta hora, quando eu dei o último ponto, ele levantou, foi até a janela, e ficou lá parado um tempo. Depois disse: "Não conte a ele." E foi embora andando reto, como se não tivesse acontecido nada.
+— Na décima segunda hora, o lorde Indrath apareceu na porta. Não entrou. Ficou olhando. O Slayer, do lado dele, não disse nada. Aí o lorde foi buscar um copo d'água, ele mesmo, no refeitório, e segurou na boca dela, porque ela não quis tirar as mãos de você. Eu nunca achei que ia ver aquilo.
+
+**Arthur:**
+
+— O Kezess servindo água.
+
+**Ratchet:**
+
+— De joelhos do lado da cadeira dela. Os soldados da INDIA que estavam de guarda no corredor juram que viram. Eu vi.
+
+Ele balançou a cabeça devagar.
+
+**Ratchet:**
+
+— Na décima quarta hora, quando eu dei o último ponto, ela levantou, foi até a janela, e ficou lá parada um tempo. Depois disse: "Não conte a ele." E voltou a sentar na cadeira do canto, porque as pernas dela não aguentaram ir mais longe. Dormiu ali mesmo. O lorde ficou do lado de fora da porta até de manhã.
 
 O Arthur ficou em silêncio um tempo longo.
 
 **Arthur:**
 
-— Por que ele faria isso?
+— Por que ela faria isso? Ela nem me conhecia.
 
 **Ratchet:**
 
@@ -42650,27 +42924,27 @@ Ele levantou da banqueta.
 
 **Ratchet:**
 
-— Mas eu tenho um palpite. Ele perdeu uma filha. A Sylvia. Ele nunca disse isso pra ninguém aqui, mas a gente sabe. E ele tá vendo você criar a neta dele. Talvez, quatorze horas segurando o tempo em volta das suas pernas seja o jeito que um dragão de não sei quantos mil anos tem de dizer obrigado.
+— Mas eu tenho um palpite. Ela perdeu uma filha. A Sylvia. E agora tem um garoto humano carregando a vontade dessa filha dentro do peito, criando a neta dela, e quase morrendo numa floresta. Talvez quatorze horas com as mãos nas suas pernas seja o jeito que uma dragoa de não sei quantos mil anos tem de não perder a filha duas vezes.
 
 **Arthur:**
 
-— Ou de dizer desculpa.
+— Ou de pedir desculpa pelo marido.
 
 **Ratchet:**
 
-— Ou isso.
+— Ou isso. Ou as duas coisas.
 
 Ele foi até a porta. Parou.
 
 **Ratchet:**
 
-— Agora dorme. E se eu te pegar na janela de novo, eu soldo a maca no chão.
+— Agora dorme. E se eu te pegar na janela de novo, eu soldo a maca no chão. E eu conto pra ela.
 
 A porta fechou. O Arthur ficou deitado, olhando para o teto de metal, para a luzinha verde piscando.
 
 **Sylvie (mentalmente):**
 
-*Papai. O vovô fez isso tudo?*
+*Papai. A vovó fez isso tudo?*
 
 **Arthur (mentalmente):**
 
@@ -42678,13 +42952,29 @@ A porta fechou. O Arthur ficou deitado, olhando para o teto de metal, para a luz
 
 **Sylvie (mentalmente):**
 
-*Então eu vou dar o pão pra ele amanhã. Inteiro.*
+*E o vovô levou água pra ela?*
+
+**Arthur (mentalmente):**
+
+*Levou.*
+
+**Sylvie (mentalmente):**
+
+*Então eu vou dar o pão pros dois amanhã. Inteiro. Mas o pão é da vovó, então eu dou o pão da vovó pro vovô, e o vovô dá pra vovó, e aí todo mundo fica com pão.*
+
+**Arthur (mentalmente):**
+
+*Isso não faz sentido, Sylv.*
+
+**Sylvie (mentalmente):**
+
+*Faz, sim. É família.*
 
 ### O que serve
 
 Naquela noite, Arthur ficou sentado na janela da enfermaria, olhando para a base lá fora. Para os holofotes da arena, onde Kratos e o Slayer lutavam como toda noite.
 
-Pensava no que Kezess tinha dito.
+Pensava no que a Myre tinha dito.
 
 Pensava no passo. Na técnica que tinha criado sozinho, semanas de treino, de dor, de lama. A única técnica de verdade que tinha inventado. E que agora não podia mais usar.
 
@@ -42710,7 +43000,7 @@ Ele entrou. Sentou na cadeira grande de Ratchet.
 
 **Arthur:**
 
-— O Lorde Indrath me ensinou a ver o éter. As cores. Os caminhos. E me proibiu de usar a única técnica que eu criei sozinho. E eu fico pensando que nada disso vai me ajudar contra uma Foice.
+— A lady Myre me ensinou a ver o éter. As cores. Os caminhos. E me proibiu de usar a única técnica que eu criei sozinho. E eu fico pensando que nada disso vai me ajudar contra uma Foice.
 
 O Slayer ficou quieto.
 
@@ -42742,7 +43032,7 @@ Arthur ficou olhando para ele.
 
 **Doom Slayer:**
 
-— O Kezess disse pra nunca mais usar.
+— A Myre disse pra nunca mais usar.
 
 **Arthur:**
 
@@ -42765,37 +43055,37 @@ Depois olhou para as próprias pernas.
 
 ### Seis semanas
 
-**Kezess:**
+**Myre:**
 
 — Considere todos os feitiços que você conhece. Use as combinações que quiser. Use todo o seu potencial para me atacar.
 
-Estavam no jardim do castelo, no gramado perto do lago. Arthur, sem muleta, já de pé havia dez dias. Kezess, de túnica simples, com as mãos atrás das costas, a cinco metros dele.
+Estavam no jardim da Myre, no gramado perto do lago. Arthur, sem muleta, já de pé havia dez dias. A Myre, de vestido simples e descalça na grama, com as mãos cruzadas na frente do corpo, a cinco metros dele.
 
 Arthur ativou o Realmheart. O mundo se encheu de cores.
 
-**Kezess:**
+**Myre:**
 
 — Você está planejando romper o chão debaixo de mim. É uma ideia sábia. Mas eu preferia que não estragasse a grama.
 
-Arthur parou. A mana de terra que ele estava juntando debaixo dos pés de Kezess se desfez.
+Arthur parou. A mana de terra que ele estava juntando debaixo dos pés da Myre se desfez.
 
 **Arthur:**
 
 — Como você...
 
-**Kezess:**
+**Myre:**
 
 — Como eu te disse, essa é uma habilidade que eu já tenho. Eu só estou te mostrando a direção certa.
 
 Arthur mudou. Juntou água do lago, levantou três lanças de gelo no ar, atirou.
 
-Kezess deu um passo para o lado. As três passaram.
+A Myre deu um passo para o lado. As três passaram.
 
 E um feitiço acertou Arthur nas costas. Uma rajada de vento, pequena, forte, que jogou ele de cara na grama.
 
-**Kezess:**
+**Myre:**
 
-— Você não esperava aquele feitiço vindo de trás, criança.
+— Você não esperava aquele feitiço vindo de trás, querido.
 
 Arthur levantou, cuspindo grama.
 
@@ -42803,19 +43093,31 @@ Arthur levantou, cuspindo grama.
 
 — Você conjurou atrás de mim. Sem eu ver.
 
-**Kezess:**
+**Myre:**
 
 — Você viu. A mana estava lá. Você só não olhou.
 
+Ela chegou perto, encostou dois dedos nas costas dele, e a ardência do vento sumiu como se nunca tivesse existido.
+
+**Arthur:**
+
+— Eu não imaginei que a senhora fosse usar as suas artes de cura como desculpa para me machucar de novo e de novo.
+
+**Myre:**
+
+— Eu também não imaginei. Mas é muito prático.
+
 Foram seis semanas assim.
 
-Todo dia, depois do orbe com Kordri, Arthur atravessava o portão sem nome e ia até o jardim. E, todo dia, Kezess atacava. Fogo, água, vento, terra, combinações, feitiços de um lado, feitiços do outro, feitiços que saíam do chão, do céu, do lago. E Arthur tentava ler. Tentava ver a mana se juntar antes do feitiço aparecer.
+Todo dia, depois do orbe com Kordri, Arthur atravessava o portão sem nome e ia até o jardim. E, todo dia, a Myre atacava. Fogo, água, vento, terra, combinações, feitiços de um lado, feitiços do outro, feitiços que saíam do chão, do céu, do lago. E Arthur tentava ler. Tentava ver a mana se juntar antes do feitiço aparecer.
 
 E apanhava.
 
 Muito.
 
-**Kezess:**
+E, toda noite, quando ele dormia, a Myre passava na enfermaria e consertava o que tinha quebrado de dia. Ele acordava inteiro, dolorido de um jeito estranho, como quem dormiu em cima de uma pedra, e voltava para o jardim para apanhar de novo.
+
+**Myre:**
 
 — A interpretação correta da flutuação de mana começa quando você sente o feitiço afetar o reino físico. Só então você usa o Realmheart para determinar exatamente que forma ele vai ter.
 
@@ -42823,7 +43125,7 @@ Muito.
 
 — Já se passaram seis semanas. Eu já devia ter conseguido.
 
-**Kezess:**
+**Myre:**
 
 — Você está se apressando. Está tentando contra-atacar os feitiços antes deles se formarem. Não. Primeiro você lê. Depois você age.
 
@@ -42833,7 +43135,7 @@ Arthur, sentado na grama, com o lábio cortado e o cabelo cheio de terra, olhou 
 
 — Quanto tempo você levou para dominar isso?
 
-**Kezess:**
+**Myre:**
 
 — Décadas. O que foi considerado rápido entre nós, dragões.
 
@@ -42841,7 +43143,7 @@ Arthur, sentado na grama, com o lábio cortado e o cabelo cheio de terra, olhou 
 
 — Ótimo.
 
-**Kezess:**
+**Myre:**
 
 — E lembre que, mesmo quando o oponente fala o nome do feitiço em voz alta, o que ele está imaginando é o que vai definir o tamanho, a forma e a duração. Não leia a boca. Leia a mana.
 
@@ -42867,13 +43169,13 @@ O Kezess parou. Olhou para a máquina de quatro metros que tinha acabado de corr
 
 **Kezess:**
 
-— Eu quero saber o que você está medindo. O Windsom disse que você registra os meus treinos com o garoto.
+— Eu quero saber o que você está medindo. O Windsom disse que você registra os treinos da minha esposa com o garoto.
 
 **Shockwave:**
 
 — Correto.
 
-O Shockwave tocou numa tela. A parede de gráficos mudou. Apareceu uma imagem do jardim do castelo, vista de cima, com o Arthur e o Kezess no meio. Em volta deles, centenas de pontinhos coloridos, flutuando.
+O Shockwave tocou numa tela. A parede de gráficos mudou. Apareceu uma imagem do jardim do castelo, vista de cima, com o Arthur e a Myre no meio. Em volta deles, centenas de pontinhos coloridos, flutuando.
 
 **Kezess:**
 
@@ -42887,7 +43189,7 @@ Ele avançou a imagem. Os pontinhos amarelos começaram a se juntar debaixo do p
 
 **Shockwave:**
 
-— Aqui, o senhor começa a conjurar o espinho de terra. As partículas se reorganizam a partir deste quadro. O Arthur reage dezessete quadros depois. Na primeira semana, ele reagia sessenta e dois quadros depois. Na terceira, quarenta. Ontem, dezessete.
+— Aqui, a lady Myre começa a conjurar o espinho de terra. As partículas se reorganizam a partir deste quadro. O Arthur reage dezessete quadros depois. Na primeira semana, ele reagia sessenta e dois quadros depois. Na terceira, quarenta. Ontem, dezessete.
 
 **Kezess:**
 
@@ -42901,11 +43203,11 @@ O Kezess ficou olhando para a imagem por um tempo.
 
 **Kezess:**
 
-— Eu levei décadas para chegar nisso.
+— A Myre levou décadas para chegar nisso. E foi considerada rápida. Eu levei mais.
 
 **Shockwave:**
 
-— O senhor levou décadas porque aprendeu sozinho. Ele está aprendendo com o senhor. A diferença é o professor.
+— Ela levou décadas porque aprendeu sozinha. Ele está aprendendo com ela. A diferença é a professora.
 
 O Kezess virou a cabeça devagar.
 
@@ -42969,37 +43271,37 @@ Numa tarde, depois de um feitiço de terra que acertou ele no estômago e o jogo
 
 — Pergunta.
 
-**Kezess:**
+**Myre:**
 
 — Hm.
 
 **Arthur:**
 
-— Se você consegue segurar o tempo em volta de uma ferida, por que não fez o tempo das minhas pernas voltar? Para antes delas rasgarem?
+— Se a senhora consegue curar todas as minhas feridas tão fácil, por que não cortou as minhas pernas fora e fez crescer novas? Teria sido mais rápido do que catorze horas.
 
-Kezess ficou em silêncio um tempo. Depois sentou na grama do lado dele.
+A Myre ficou em silêncio um tempo. Depois sentou na grama do lado dele, arrumando o vestido.
 
-**Kezess:**
+**Myre:**
 
-— Porque usar o éter além de certos limites cobra um preço. Desacelerar o tempo em volta de uma coisa é como segurar a água no copo com a mão. Cansa. Mas não quebra nada. Fazer o tempo voltar é outra coisa. É tirar o tempo de algum lugar. De alguma coisa. De alguém.
+— Porque usar o éter além de certos limites cobra um preço. Manter viva uma coisa que já está viva é como segurar a água no copo com a mão. Cansa. Mas não quebra nada. Fazer crescer o que não existe mais é outra coisa. Eu teria que tirar o éter que mantém a vida de algum lugar. De alguma coisa. De alguém.
 
 **Arthur:**
 
 — De quem?
 
-**Kezess:**
+**Myre:**
 
 — Daquilo que estiver mais perto. A grama. O lago. Os bichos do jardim. Você.
 
-Ele olhou para Arthur.
+Ela olhou para Arthur.
 
-**Kezess:**
+**Myre:**
 
 — Ou de mim.
 
 Arthur não perguntou mais nada.
 
-**Kezess:**
+**Myre:**
 
 — Então seria ótimo se você parasse de ser espancado.
 
@@ -43007,13 +43309,13 @@ Arthur não perguntou mais nada.
 
 — Bem, seria ótimo se você parasse de usar truques.
 
-**Kezess:**
+**Myre:**
 
 — Os seus inimigos vão usar.
 
 ### A noite
 
-O que Kezess não sabia, durante aquelas seis semanas, era o que acontecia depois que Arthur voltava para a base.
+O que a Myre não sabia, durante aquelas seis semanas, era o que acontecia depois que Arthur voltava para a base.
 
 Toda noite, quando a base dormia, Arthur ia para a arena de terra batida. E, toda noite, o Slayer estava lá.
 
@@ -43067,21 +43369,21 @@ Na sexta, ele soltou dois pedaços da sequência, um atrás do outro, com um int
 
 — Eu consegui.
 
-**Kezess:**
+**Myre:**
 
 — Conseguiu.
 
 Arthur congelou.
 
-Kezess estava de pé na grade da arena. De braços cruzados. Não se sabia havia quanto tempo.
+A Myre estava de pé na grade da arena. De xale nos ombros, descalça na terra batida. Não se sabia havia quanto tempo.
 
 Arthur olhou para o Slayer. O Slayer não olhou para ninguém.
 
 **Arthur:**
 
-— Lorde Indrath, eu posso explicar...
+— Lady Myre, eu posso explicar...
 
-**Kezess:**
+**Myre:**
 
 — Eu disse para você nunca mais usar aquela técnica.
 
@@ -43089,7 +43391,7 @@ Arthur olhou para o Slayer. O Slayer não olhou para ninguém.
 
 — Disse.
 
-**Kezess:**
+**Myre:**
 
 — E você usou.
 
@@ -43097,35 +43399,35 @@ Arthur olhou para o Slayer. O Slayer não olhou para ninguém.
 
 — Não usou.
 
-Kezess virou a cabeça para ele.
+A Myre virou a cabeça para ele.
 
 **Doom Slayer:**
 
 — Você disse pra ele nunca mais usar aquela técnica. A que rasgou as pernas. Essa não rasga.
 
-Kezess ficou olhando para o Slayer por muito tempo. Depois olhou para Arthur. Depois para as pernas de Arthur. Inteiras. Firmes.
+A Myre ficou olhando para o Slayer por muito tempo. Depois olhou para Arthur. Depois para as pernas de Arthur. Inteiras. Firmes.
 
 E soltou um suspiro que pareceu vir de séculos.
 
-**Kezess:**
+**Myre:**
 
-— Vocês dois discutem tratado igual a mim.
+— Vocês dois discutem tratado igual ao meu marido.
 
 **Doom Slayer:**
 
-— Aprendi com você.
+— Ele aprendeu comigo.
 
-Kezess quase sorriu. Quase.
+A Myre quase sorriu. Quase.
 
-**Kezess:**
+**Myre:**
 
-— Sem a sequência inteira. Nunca. Até eu ver você fazer cem vezes sem uma lesão.
+— Sem a sequência inteira. Nunca. Até eu ver você fazer cem vezes sem uma lesão. E eu vou sentir cada fibra, criança. Não adianta esconder.
 
 **Arthur:**
 
 — Cem vezes.
 
-**Kezess:**
+**Myre:**
 
 — E na frente do Ratchet.
 
@@ -43135,25 +43437,25 @@ O Ratchet foi acordado às duas da manhã por um soldado da INDIA batendo na por
 
 **Soldado da INDIA:**
 
-— Doutor. O lorde Indrath mandou chamar o senhor na arena.
+— Doutor. A lady Myre mandou chamar o senhor na arena.
 
 **Ratchet:**
 
-— O lorde Indrath sabe que horas são?
+— A lady Myre sabe que horas são?
 
 **Soldado da INDIA:**
 
-— Ele disse que sabe exatamente que horas são. Disse que controla isso.
+— Ela disse que sabe exatamente que horas são. Disse que o marido dela controla isso, e que ela pede desculpas por ele.
 
 O Ratchet resmungou alguma coisa em cybertroniano que o tradutor da base se recusou a traduzir e saiu andando pelo corredor, com o scanner no braço.
 
-Na arena, os holofotes estavam acesos. O Arthur estava de pé no meio da terra batida, descalço, de calça de treino e camiseta. O Slayer, encostado na grade do lado leste. O Kezess, de pé no lado oeste, com as mãos atrás das costas. E, em volta da arena, sentados nas arquibancadas de contêiner, de pijama, de farda, de cueca, cento e tantos soldados da Baluarte que tinham ouvido o boato.
+Na arena, os holofotes estavam acesos. O Arthur estava de pé no meio da terra batida, descalço, de calça de treino e camiseta. O Slayer, encostado na grade do lado leste. A Myre, de pé no lado oeste, de xale. E, do lado dela, de roupa de treino escura e braços cruzados, o Kezess, que tinha sido acordado pela esposa e não tinha discutido. E, em volta da arena, sentados nas arquibancadas de contêiner, de pijama, de farda, de cueca, cento e tantos soldados da Baluarte que tinham ouvido o boato.
 
 **Ratchet:**
 
 — Vocês tão de brincadeira.
 
-**Kezess:**
+**Myre:**
 
 — Cem vezes. Sem lesão. Na sua frente. Foi o acordo.
 
@@ -43161,7 +43463,7 @@ Na arena, os holofotes estavam acesos. O Arthur estava de pé no meio da terra b
 
 — Às duas da manhã?
 
-**Kezess:**
+**Myre:**
 
 — Ele pediu agora. Eu achei justo.
 
@@ -43209,7 +43511,7 @@ Na quinquagésima, o Arthur tropeçou. Só um pouco. O pé direito pegou numa pe
 
 — Cinquenta. Microlesão no sóleo direito. Abaixo do limite. Conta.
 
-**Kezess:**
+**Myre:**
 
 — Conta.
 
@@ -43223,11 +43525,11 @@ Noventa. O Deadpool estava sentado no ombro do Optimus, que tinha acordado com o
 
 Noventa e nove.
 
-O Arthur parou no meio da arena. Respirou. Olhou para o Kezess. O Kezess olhou de volta, sem expressão.
+O Arthur parou no meio da arena. Respirou. Olhou para a Myre. A Myre olhou de volta, sem expressão. O Kezess, do lado dela, tinha parado de respirar.
 
 O Arthur deu o centésimo passo.
 
-E parou exatamente na frente do Kezess. A um palmo dele. Sem levantar poeira.
+E parou exatamente na frente da Myre. A um palmo dela. Sem levantar poeira.
 
 **Ratchet:**
 
@@ -43239,9 +43541,9 @@ Depois, a arena explodiu.
 
 Os soldados pularam das arquibancadas. O tambor da BRAVO virou uma bateria inteira. Alguém soltou um sinalizador vermelho que subiu no céu de Epheotus e fez meia dúzia de asuras acordarem no castelo achando que era um ataque. O Deadpool caiu do ombro do Optimus de cabeça.
 
-No meio da bagunça, o Kezess e o Arthur continuavam parados, um na frente do outro.
+No meio da bagunça, a Myre e o Arthur continuavam parados, um na frente do outro.
 
-**Kezess:**
+**Myre:**
 
 — Sem a sequência inteira.
 
@@ -43249,15 +43551,15 @@ No meio da bagunça, o Kezess e o Arthur continuavam parados, um na frente do ou
 
 — Sem a sequência inteira.
 
-**Kezess:**
+**Myre:**
 
 — Por enquanto.
 
 O Arthur abriu um sorriso cansado.
 
-O Kezess virou e saiu da arena no meio da multidão, que abriu caminho para ele sem ninguém mandar. Quando passou pelo Slayer, na grade, parou um segundo.
+A Myre virou e saiu da arena no meio da multidão, que abriu caminho para ela sem ninguém mandar. O Kezess foi atrás, dois passos depois, do jeito que tinha andado atrás dela a vida inteira sem ninguém perceber. Quando passou pelo Slayer, na grade, parou um segundo.
 
-**Kezess:**
+**Myre:**
 
 — Às duas da manhã. Com tambor.
 
@@ -43265,11 +43567,15 @@ O Kezess virou e saiu da arena no meio da multidão, que abriu caminho para ele 
 
 — Ninguém mandou tambor.
 
+**Myre:**
+
+— Eu sei. É isso que eu gosto nesse lugar. Ninguém manda nada e todo mundo faz.
+
 **Kezess:**
 
-— Eu sei. É isso que me assusta nesse lugar. Ninguém manda nada e todo mundo faz.
+— É isso que me assusta nesse lugar.
 
-E foi dormir. Ou tentar.
+A Myre pegou o braço do marido e foi dormir. Ou tentar.
 
 ### O que a Sylvia fazia
 
@@ -43391,15 +43697,15 @@ Kezess treinava ela no alto da torre, todas as manhãs, antes de Arthur chegar n
 
 **Sylvie (mentalmente):**
 
-*Eu passei a pata por ele e saiu do outro lado da torre. O vovô disse que a vovó Sylvia abria portais do tamanho de uma porta quando era pequena.*
+*Eu passei a pata por ele e saiu do outro lado da torre. O vovô disse que a mamãe abria portais do tamanho de uma porta quando era pequena. A vovó Myre disse que era do tamanho de uma janela, e que o vovô aumenta.*
 
 **Arthur (mentalmente):**
 
-*A vovó Sylvia não tinha uma guerra para treinar.*
+*A mamãe não tinha uma guerra para treinar.*
 
 **Sylvie (mentalmente):**
 
-*Ela tinha o vovô.*
+*Ela tinha o vovô e a vovó.*
 
 **Arthur (mentalmente):**
 
@@ -43463,13 +43769,13 @@ Ninguém falou nada por um segundo.
 
 — Ok. Isso foi meio assustador.
 
-O Kezess, que tinha parado na porta do refeitório para ver, não disse nada. Mas, na manhã seguinte, o treino começou meia hora mais cedo. E com o Arthur de olhos vendados desde o primeiro minuto.
+A Myre, que tinha parado na porta do refeitório para ver, não disse nada. Mas, na manhã seguinte, o treino começou meia hora mais cedo. E com o Arthur de olhos vendados desde o primeiro minuto.
 
 ### A interrupção
 
 No último dia da sexta semana, aconteceu.
 
-Kezess conjurou dois feitiços ao mesmo tempo. Um espinho de terra que ia sair do chão, embaixo do pé direito de Arthur. E uma lâmina de vento que vinha de trás, pela esquerda, na altura do pescoço.
+A Myre conjurou dois feitiços ao mesmo tempo. Um espinho de terra que ia sair do chão, embaixo do pé direito de Arthur. E uma lâmina de vento que vinha de trás, pela esquerda, na altura do pescoço.
 
 Arthur viu os dois.
 
@@ -43479,13 +43785,13 @@ E viu antes.
 
 Deu meio passo para a esquerda e abaixou. O espinho saiu do chão onde o pé dele tinha estado. A lâmina de vento passou por cima da cabeça dele e cortou uma folha do galho de uma árvore.
 
-Kezess parou.
+A Myre parou.
 
 **Arthur:**
 
 — Debaixo do meu pé. E espinho de terra. E vento pela esquerda.
 
-Kezess ficou parado por um segundo. Depois bateu palmas. Duas vezes. Devagar.
+A Myre ficou parada por um segundo. Depois bateu palmas. Duas vezes. Devagar.
 
 E, atrás deles, alguém bateu palmas também.
 
@@ -43493,33 +43799,37 @@ Windsom estava de pé na beira do lago. Não estava sozinho. Kordri estava do la
 
 **Windsom:**
 
-— Perdão pela intromissão, milorde.
+— Perdão pela intromissão, milady.
 
-**Kezess:**
+**Myre:**
 
 — Windsom.
 
-Windsom se curvou. Arthur percebeu, com uma pontada de curiosidade, que o mensageiro se curvava mais fundo para Kezess agora do que antes. Não por medo. Por outra coisa.
+**Myre:**
+
+— É bom te ver, Windsom. Pode se levantar.
+
+Windsom tinha se curvado até quase encostar a testa na grama. Arthur percebeu, com uma pontada de curiosidade, que o mensageiro se curvava para ela mais fundo do que se curvava para o próprio Kezess. Não por medo. Por outra coisa. Uma coisa que parecia muito com carinho.
 
 **Windsom:**
 
-— Os preparativos para o próximo instrutor do Arthur estão feitos. E ele está esperando. Com impaciência.
+— Os preparativos para o próximo instrutor do Arthur estão feitos, milady. E ele está esperando. Com impaciência.
 
-**Kezess:**
+**Myre:**
 
 — Entendo. O Arthur se saiu muito bem com o Realmheart.
 
-Ele se virou para Arthur.
+Ela se virou para Arthur.
 
-**Kezess:**
+**Myre:**
 
 — Eu quero continuar de olho nesse garoto. Então não deve ter problema se eu aparecer de vez em quando, certo?
 
 **Windsom:**
 
-— É claro que não, milorde.
+— É claro que não, milady.
 
-**Kezess:**
+**Myre:**
 
 — Lembre do que eu te falei sobre o mundo ao nosso redor, Arthur. Continue treinando o Realmheart. Todos os dias.
 
@@ -43527,7 +43837,7 @@ Ele se virou para Arthur.
 
 — Da próxima vez que a gente se ver, eu vou ter dominado.
 
-**Kezess:**
+**Myre:**
 
 — Duvido. Mas eu gosto que você diga.
 
@@ -44797,7 +45107,7 @@ E embaixo do castelo, a base. Pequena, cinza, cheia de luz. A bandeira do lobo b
 
 **Arthur (mentalmente):**
 
-*Vai. Depois da guerra. O Kezess prometeu treinar a gente. Os dois.*
+*Vai. Depois da guerra. O vovô e a vovó prometeram treinar a gente. Os dois.*
 
 **Sylvie (mentalmente):**
 
@@ -44900,6 +45210,62 @@ O Optimus Prime se abaixou até ficar na altura do Arthur.
 **Optimus Prime:**
 
 — Eu sei. Mas eu precisava dizer.
+
+Atrás do Optimus, no meio dos soldados, alguém estava esperando com um embrulho de pano branco nos braços. A Myre. Tinha descido do castelo sozinha, de novo, descalça, de xale, e os soldados da Baluarte tinham aberto espaço para ela do mesmo jeito que abriam para o Slayer.
+
+A Sylvie pulou do ombro do Arthur direto para o colo dela.
+
+**Sylvie (mentalmente):**
+
+*Vovó!*
+
+**Myre:**
+
+— Eu sei, eu sei. Cem anos. O seu avô me explicou três vezes, e ainda não entendeu.
+
+Ela entregou o embrulho para o Arthur. Era pesado. E quente.
+
+**Myre:**
+
+— Pão. Não vai durar cem anos, mas vai durar a primeira semana, que é a pior.
+
+**Arthur:**
+
+— Obrigado, lady Myre.
+
+**Myre:**
+
+— Só Myre, criança. Eu já disse.
+
+Ela pôs a mão no peito dele, por cima da roupa, bem em cima do núcleo. Arthur sentiu o vento limpo de novo, o mesmo da enfermaria, passando por dentro dele inteiro, de cima a baixo, conferindo tudo.
+
+**Myre:**
+
+— Você está inteiro. Saia inteiro. Lá dentro não tem ninguém para costurar fibra por fibra, e eu não vou poder entrar.
+
+**Arthur:**
+
+— Eu vou lembrar do que a senhora ensinou. Ler antes de ver.
+
+**Myre:**
+
+— Lembre também do que eu proibi.
+
+Ela olhou por cima do ombro dele, para o Slayer, parado na porta da sala.
+
+**Myre:**
+
+— E não deixe esse homem te convencer de que "do jeito que você usou" é uma brecha.
+
+**Doom Slayer:**
+
+— É uma brecha.
+
+**Myre:**
+
+— Eu sei que é. Por isso estou pedindo.
+
+Ela devolveu a Sylvie para o ombro do Arthur, encostou a testa na cabeça da raposa por um segundo, e deu um passo para trás, para o lado do marido.
 
 O Kezess foi o último a falar, já na frente da porta. Uma porta simples, de metal escuro, sem nada escrito, do lado oposto da que ele tinha tentado abrir semanas antes.
 
@@ -45534,7 +45900,7 @@ No fim do décimo ano, o Arthur ganhou a primeira luta contra um Shadowkeeper.
 
 Não foi bonito. Ele estava sangrando pelo nariz, com duas costelas quebradas que o Ratchet, pelo comunicador, mandava ele parar de forçar, e com a Sylvie mordendo o tornozelo do segundo Shadowkeeper para ele não entrar na luta. Mas no final, quando o golpe veio, o Arthur não bloqueou. Ele leu.
 
-Leu o ombro do Shadowkeeper dois milésimos antes do ombro se mexer, do jeito que o Kezess tinha ensinado a ler os feitiços. Deu meio passo de explosão para o lado, do jeito que o Slayer tinha ensinado escondido. Entrou pela abertura do jeito que o Vergil tinha ensinado a esperar. E encostou a lâmina da espada de treino no pescoço do Shadowkeeper.
+Leu o ombro do Shadowkeeper dois milésimos antes do ombro se mexer, do jeito que a Myre tinha ensinado a ler os feitiços. Deu meio passo de explosão para o lado, do jeito que o Slayer tinha ensinado escondido. Entrou pela abertura do jeito que o Vergil tinha ensinado a esperar. E encostou a lâmina da espada de treino no pescoço do Shadowkeeper.
 
 O Shadowkeeper ficou parado.
 
@@ -47700,7 +48066,7 @@ O Arthur enfiou a mão no portal e roubou a fatia.
 
 *O tio Dante não liga. Ele me deu as bordas a semana inteira.*
 
-Ela também lia. Do mesmo jeito que o Arthur, desde o Realmheart, lia as partículas de mana, a Sylvie tinha começado a sentir o éter no branco. O Kezess tinha dito, em Epheotus, que ela era spatium, como a mãe. No ano quarenta, ela começou a sentir o aevum também. Só um pouco. Só o suficiente para saber, meio segundo antes, quando alguém ia atacar.
+Ela também lia. Do mesmo jeito que o Arthur, desde o Realmheart, lia as partículas de mana, a Sylvie tinha começado a sentir o éter no branco. A vovó Myre tinha dito, em Epheotus, que ela era spatium, como a mãe. No ano quarenta, ela começou a sentir o aevum também. Só um pouco. Só o suficiente para saber, meio segundo antes, quando alguém ia atacar.
 
 **Sylvie (mentalmente):**
 
@@ -49368,7 +49734,7 @@ O Arthur levantou a espada de treino. A mesma espada de treino de cem anos atrá
 
 Eles se olharam.
 
-O Arthur já sabia ler o Kordri, o Kezess, o Vergil, os Shadowkeepers, os soldados das sombras, a 141, o Wesker. Mas o Slayer...
+O Arthur já sabia ler o Kordri, a Myre, o Kezess, o Vergil, os Shadowkeepers, os soldados das sombras, a 141, o Wesker. Mas o Slayer...
 
 O Slayer não entortava o éter antes de atacar. Não juntava mana. Não mexia o ombro. Ele simplesmente estava em um lugar, e depois estava em outro, e entre um e outro não tinha nada para ler.
 
@@ -49386,7 +49752,7 @@ Ele levantou.
 
 Foram três horas.
 
-Três horas em que o Arthur usou tudo. Cada técnica de cada professor, de Elshire até o branco. O Realmheart aceso até os olhos doerem. O passo da miragem. O passo de explosão em sequência, do jeito que o Kezess tinha proibido e o Slayer tinha ensinado. A força do rei. A intenção assassina que ele tinha aprendido a ter vendo a do próprio Slayer. Os ensinamentos de espera do Vergil. A leitura de sombras do Jin-Woo. As emboscadas do Price.
+Três horas em que o Arthur usou tudo. Cada técnica de cada professor, de Elshire até o branco. O Realmheart aceso até os olhos doerem. O passo da miragem. O passo de explosão em sequência, do jeito que a Myre tinha proibido e o Slayer tinha ensinado. A força do rei. A intenção assassina que ele tinha aprendido a ter vendo a do próprio Slayer. Os ensinamentos de espera do Vergil. A leitura de sombras do Jin-Woo. As emboscadas do Price.
 
 Nada encostava.
 
@@ -52809,7 +53175,7 @@ A porta abriu sem ninguém bater, e ele entrou do jeito que sempre entrava, sem 
 
 — Eu soube.
 
-Ele olhou para o Arthur. Um olhar longo, de cima a baixo, que demorou no cabelo, na pedra, nos olhos. O Arthur sentiu o olhar dele como uma mão passando pela pele. O Aldir estava lendo. Do mesmo jeito que o Kezess tinha ensinado o Arthur a ler.
+Ele olhou para o Arthur. Um olhar longo, de cima a baixo, que demorou no cabelo, na pedra, nos olhos. O Arthur sentiu o olhar dele como uma mão passando pela pele. O Aldir estava lendo. Do mesmo jeito que a Myre tinha ensinado o Arthur a ler.
 
 **Aldir:**
 
