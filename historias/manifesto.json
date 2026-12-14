@@ -277,9 +277,9 @@
       "titulo": "Equipes da Baluarte: ALFA a TANGO",
       "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
       "pasta": "historias/equipes-da-baluarte",
-      "bytes": 11201595,
-      "linhas": 2758,
-      "sha256": "a5bed54a323f7f7b239216688f883ffccab4eb616b247aa0b60c135cd2058d00",
+      "bytes": 11201676,
+      "linhas": 2760,
+      "sha256": "9e889bc190f3e6796b107671439a21ce4d85569dcbf1c02e78917ff148efd8ae",
       "partes": [
         {
           "ordem": 0,
@@ -487,16 +487,16 @@
           "titulo": "TANGO",
           "tipo": "texto",
           "linha_inicial": 2700,
-          "linhas": 26,
-          "bytes": 956,
-          "sha256": "34e2f3278f2b03c73b4d5425101123b8775ddebc74af5d17134fba6b33750342"
+          "linhas": 28,
+          "bytes": 1037,
+          "sha256": "6bd0a17995981e5bbfe7bcc6399427ea82aec141458faa4346d38acb6ec548d1"
         },
         {
           "ordem": 21,
           "arquivo": "22-imagens-dados-embutidos.md",
           "titulo": "Imagens (dados embutidos)",
           "tipo": "imagens",
-          "linha_inicial": 2726,
+          "linha_inicial": 2728,
           "linhas": 33,
           "bytes": 11075522,
           "sha256": "6f0acc273f5df3c4100844c98b9caedf8d57c0d12f40f661b38f298cc97bc559"

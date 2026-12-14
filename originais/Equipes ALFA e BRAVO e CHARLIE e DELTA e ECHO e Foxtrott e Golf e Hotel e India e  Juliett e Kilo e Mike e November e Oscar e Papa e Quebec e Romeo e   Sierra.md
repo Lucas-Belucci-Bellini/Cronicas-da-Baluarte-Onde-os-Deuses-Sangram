@@ -2699,6 +2699,8 @@ Ser a força naval principal da Baluarte. Responsável por operações anfíbias
 
 # Tango
 
+**A vigésima equipe. Criada no fim do Arco 25, na passagem para o Arco 26.**
+
 **Arthur Leywin: Líder da equipe. A equipe passou a ser dele no Arco 26, capítulo 1, quando ele chegou.**
 
 **Sylvie: O vínculo dracônico do Arthur. Fala com ele pela mente.**
