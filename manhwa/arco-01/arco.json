@@ -1,0 +1,47 @@
+{
+ "n": 1,
+ "titulo": "A Chegada do Caos",
+ "caps": {
+  "01": "Cap 1 · Círculo de Fogo: A Chegada do Caos",
+  "02": "Cap 2 · A Revelação",
+  "03": "Cap 3 · O Encontro de Dois Mundos",
+  "04": "Cap 4 · Os Aliados no Shatterdome",
+  "05": "Cap 5 · O Plano Suicida e a Revelação de DNA",
+  "06": "Cap 6 · O Alerta Duplo e o Plano de Batalha",
+  "07": "Cap 7 · Infiltração Noturna e Confronto Colossal",
+  "08": "Cap 8 · O Poder Cru do Deus Irae",
+  "09": "Cap 9 · O Ataque Aéreo e a Armadura Secreta",
+  "10": "Cap 10 · Inteligência na Sala de Comando",
+  "11": "Cap 11 · A Captura e a Faca no Meio",
+  "12": "Cap 12 · O Retorno e a Confissão do Marechal",
+  "13": "Cap 13 · A Lenda do Doom Slayer",
+  "14": "Cap 14 · A Calmaria Anormal e os Preparativos Finais",
+  "15": "Cap 15 · O Alerta Final: a Fenda é Neural",
+  "16": "Cap 16 · O Encontro de Dois Chefes",
+  "17": "Cap 17 · A Luta Épica: o Juízo contra o Leviatã",
+  "18": "Cap 18 · O Combate das Duplas",
+  "19": "Cap 19 · A Travessia: Portal para o Anteverse",
+  "20": "Cap 20 · Missão Suicida: a Destruição do Anteverse",
+  "21": "Cap 21 · Vitória e Reagrupamento",
+  "22": "Cap 22 · A Proposta e o Futuro de Hong Kong",
+  "23": "Cap 23 · O Castelo da Humanidade: Epílogo"
+ },
+ "piloto": {
+  "c01p06": "hf_20261209_035602_ad0ba2e8-504b-4a46-accf-f4ff55e06abd",
+  "c01p08": "hf_20261209_035624_e7278bfb-ef2e-4cf7-8e26-1d88d83c43c1",
+  "c01p09": "hf_20261209_035656_6618cb4f-614d-4d7b-a06d-5ec32ebd2589",
+  "c01p12": "hf_20261209_035729_fc631be7-c4bf-4767-96a3-9dcc0daa857b",
+  "c01p15": "hf_20261209_035752_f2660a70-c316-4792-ab75-f2ccbfe32ca5"
+ },
+ "fora": {
+  "c01p03": "O Jaeger destruído na imagem é o Gipsy Danger do filme.",
+  "c01p10": "Mostra o Doom Slayer com a armadura oficial do jogo.",
+  "c01p14": "O gigante da imagem usa a armadura oficial do Doom Slayer.",
+  "c02p01": "Mostra Optimus, Master Chief, Doom Slayer, Dante e Kratos com o design oficial.",
+  "c02p02": "Mostra o Master Chief com o design oficial.",
+  "c02p03": "Mostra o Master Chief com o design oficial ao fundo.",
+  "c02p04": "Mostra o Optimus com o design oficial ao fundo.",
+  "c02p05": "Mostra Optimus e Master Chief com o design oficial.",
+  "c02p06": "Mostra a armadura oficial do Doom Slayer."
+ }
+}

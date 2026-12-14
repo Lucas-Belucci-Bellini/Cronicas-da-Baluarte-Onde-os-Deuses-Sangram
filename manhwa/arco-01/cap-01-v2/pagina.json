@@ -1,0 +1,371 @@
+{
+ "titulo": "Cap 1 (versão realista, para avaliação): Círculo de Fogo: A Chegada do Caos",
+ "nota": "Quadros novos em estilo manhwa semi-realista, gerados a partir do capítulo 1 original. Falas e narração copiadas do texto, sem alteração. Quadros bloqueados mostram só o texto e o motivo.",
+ "paineis": [
+  {
+   "id": "cap01v2-v01",
+   "ar": "9:16",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "A história humana havia mudado para sempre no dia 10 de agosto de 2013, quando o primeiro Kaiju emergiu da Fenda, uma fissura interdimensional no fundo do Oceano Pacífico."
+    },
+    {
+     "tipo": "n",
+     "txt": "O monstro, nomeado Trespasser, varreu San Francisco, revelando que a Terra não estava sozinha e que éramos frágeis."
+    }
+   ],
+   "fora": "Quadro ainda não gerado."
+  },
+  {
+   "id": "cap01v2-v02",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "A resposta da humanidade foi o Programa Jaeger. O mundo uniu recursos e mentes para construir guerreiros de 80 metros de altura, titãs pilotados por dois tripulantes conectados por uma \"ponte mental\" chamada Drift."
+    }
+   ],
+   "img": "hf_20261209_060433_92b43a10-1aa0-4fa9-9b56-b1ea9983e9d7"
+  },
+  {
+   "id": "cap01v2-v03",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "O Gipsy Danger foi um dos primeiros e mais emblemáticos, e por um breve período, a maré da guerra virou a nosso favor."
+    }
+   ],
+   "fora": "Gipsy Danger: o design é o do filme Círculo de Fogo."
+  },
+  {
+   "id": "cap01v2-v04",
+   "ar": "9:16",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "Mas o inimigo se adaptou. Os Kaiju se tornaram maiores, mais fortes, e a escala dos ataques aumentou. Em 2020, em Anchorage, Alasca, a tragédia atingiu os irmãos Yancy e Raleigh Becket: um Kaiju de Categoria 3, Knifehead, destruiu o Gipsy Danger e matou Yancy, forçando Raleigh a uma aposentadoria amarga."
+    }
+   ],
+   "fora": "Gipsy Danger e Knifehead: os dois designs são do filme."
+  },
+  {
+   "id": "cap01v2-v05",
+   "ar": "4:5",
+   "textos": [],
+   "img": "hf_20261209_060434_95d06445-82c8-4dd4-a2ea-cd6f534d4406"
+  },
+  {
+   "id": "cap01v2-v06",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "Quatro anos depois, em Sydney, Austrália, o Marechal Stacker Pentecost liderava a defesa. O Kaiju Axehead, Categoria 4, avançava em direção à costa. O Striker Eureka, um Jaeger australiano de última geração, travava uma batalha brutal."
+    }
+   ],
+   "fora": "Striker Eureka e Axehead: os designs são do filme."
+  },
+  {
+   "id": "cap01v2-v07",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "Pentecost, sabendo que estava perdendo sua força principal e o programa estava sendo fechado em favor de muros de concreto, tomou a decisão que mudaria o jogo. Ele encontrou Raleigh Becket."
+    }
+   ],
+   "img": "hf_20261209_060255_72b70d97-7108-4de9-b588-232154c74305"
+  },
+  {
+   "id": "cap01v2-v08",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "Raleigh foi levado para o Shatterdome de Hong Kong, o último bastião de resistência da PPDC. O local fervilhava de atividade, cientistas, técnicos e os últimos pilotos ativos."
+    }
+   ],
+   "img": "hf_20261209_060636_e854386d-d02e-4bdc-b64e-3068495f340a"
+  },
+  {
+   "id": "cap01v2-v09",
+   "ar": "4:5",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "Na área de treinamento, Mako Mori, a filha adotiva de Pentecost e engenheira-chefe do Shatterdome, o observava com uma intensidade que Raleigh não conseguia ignorar."
+    }
+   ],
+   "fora": "Quadro ainda não gerado."
+  },
+  {
+   "id": "cap01v2-v10",
+   "ar": "3:4",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "O teste foi transferido para uma instalação de treinamento isolada, completamente revestida em uma câmara de fluxo nanita."
+    },
+    {
+     "tipo": "n",
+     "txt": "Raleigh e Mako se conectaram. Desta vez, não houve incidentes. O Drift foi profundo e, apesar do vislumbre do trauma de Mako, a conexão foi perfeita."
+    }
+   ],
+   "img": "hf_20261209_060818_f16957c2-0df2-4d68-b7bf-9f7e3caa0a6b"
+  },
+  {
+   "id": "cap01v2-v11",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "caixa",
+     "txt": "ALERTA! ALERTA DE INTRUSÃO KAIJU!"
+    },
+    {
+     "tipo": "caixa",
+     "txt": "Classificação: Desconhecida! Posição: 15 km a Leste do Shatterdome. Assinatura: Energia dimensional maciça. Sem precedentes!"
+    }
+   ],
+   "fora": "Quadro ainda não gerado."
+  },
+  {
+   "id": "cap01v2-v12",
+   "ar": "4:5",
+   "textos": [
+    {
+     "tipo": "f",
+     "quem": "Marechal Pentecost",
+     "txt": "Não pode ser. Onde está o sinal da Fenda? Este é um portal totalmente novo!"
+    }
+   ],
+   "img": "hf_20261209_061005_7f94f6a8-5d7c-442c-919b-b4ca9d9c33b9"
+  },
+  {
+   "id": "cap01v2-v13",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "Todos os pilotos foram imediatamente para a área de lançamento, um heliponto maciço na cobertura do Shatterdome."
+    }
+   ],
+   "fora": "Quadro ainda não gerado."
+  },
+  {
+   "id": "cap01v2-v14",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "No horizonte, uma silhueta vasta e disforme rasgava a noite. Era impossível dar uma categoria. O monstro era uma massa orgânica, púrpura e negra, com espinhos ósseos e um corpo desproporcional."
+    }
+   ],
+   "img": "hf_20261209_061159_9fff9ea4-c7e0-4d0e-9088-9643ce134891"
+  },
+  {
+   "id": "cap01v2-v15",
+   "ar": "4:5",
+   "textos": [
+    {
+     "tipo": "f",
+     "quem": "Chuck Hansen",
+     "txt": "O que é aquilo? Não parece vir da Fenda. Parece... mais antigo. Mais cruel."
+    }
+   ],
+   "img": "hf_20261209_061156_ca8e8fa3-0b52-4c77-a3f5-d1ccd5944546"
+  },
+  {
+   "id": "cap01v2-v16",
+   "ar": "9:16",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "O Kaiju – na verdade, o Campeão do Inferno – ergueu uma de suas garras, que parecia poder cobrir um quarteirão inteiro, e soltou um rugido que fez o ar vibrar."
+    }
+   ],
+   "fora": "Quadro ainda não gerado."
+  },
+  {
+   "id": "cap01v2-v17",
+   "ar": "9:16",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "Então, o inesperado aconteceu."
+    },
+    {
+     "tipo": "n",
+     "txt": "Não era verde, nem azul, mas um brilho carmesim e branco puro, como a fúria concentrada de um bilhão de sóis."
+    }
+   ],
+   "img": "hf_20261209_063256_55e53c55-1558-4436-80b0-8dbc5e870886"
+  },
+  {
+   "id": "cap01v2-v18",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "A aterrissagem foi um evento sísmico."
+    },
+    {
+     "tipo": "n",
+     "txt": "O DEUS IRAE, o Titan de 160 metros do Doom Slayer, cravou suas botas reforçadas de metal na Baía de Hong Kong, bem na frente do Campeão do Inferno."
+    }
+   ],
+   "img": "hf_20261209_063254_f248923d-b9ff-469d-bc42-f7905f0171cd"
+  },
+  {
+   "id": "cap01v2-v19",
+   "ar": "9:16",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "O DEUS IRAE não se parecia com um Jaeger. Era mais largo, mais robusto, um armário ambulante de pura força bruta e metal negro e esverdeado, tunado com uma infinidade de acessórios tecnológicos que pareciam desafiar a física."
+    }
+   ],
+   "img": "hf_20261209_063550_7f23c638-9dfd-461b-9e21-f27593a8868d"
+  },
+  {
+   "id": "cap01v2-v20",
+   "ar": "3:4",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "A escotilha de acesso no peito abriu com um hiss hidráulico, e o Doom Slayer, em sua armadura demoníaca (o Praetor Suit), estava no cockpit. Ele não perdeu tempo."
+    }
+   ],
+   "fora": "Doom Slayer com o Praetor Suit: é a armadura oficial do jogo DOOM."
+  },
+  {
+   "id": "cap01v2-v21",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "f",
+     "quem": "Raleigh Becket (para Mako)",
+     "txt": "O que ele está fazendo? Ele vai... ele vai lutar com a coisa corpo a corpo?"
+    }
+   ],
+   "img": "hf_20261209_061922_dabdf933-d666-4414-99fd-b4d488b3f5bc"
+  },
+  {
+   "id": "cap01v2-v22",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "Com um rugido mecânico que parecia uma sentença de morte, o braço esquerdo do DEUS IRAE se estendeu, materializando o que só podia ser descrito como uma Motosserra do Gênesis. Não eram dentes, mas lâminas de energia que vibravam a uma frequência impossível."
+    }
+   ],
+   "img": "hf_20261209_064314_040d18e4-20f6-42a9-b1ef-16b7d9208b35"
+  },
+  {
+   "id": "cap01v2-v23",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "A motosserra rasgou a couraça óssea e o tecido orgânico do demônio com a facilidade de uma navalha em manteiga, jorrando uma torrente de sangue demoníaco verde-azulado que fez o ar chiar com toxicidade infernal."
+    }
+   ],
+   "img": "hf_20261209_064550_bdb1842d-d455-4691-880d-cd26f7eab774"
+  },
+  {
+   "id": "cap01v2-v24",
+   "ar": "4:5",
+   "textos": [
+    {
+     "tipo": "f",
+     "quem": "Raleigh Becket",
+     "txt": "Isso... isso não é uma máquina de defesa. Isso é uma... máquina de caça."
+    }
+   ],
+   "img": "hf_20261209_062325_3c034a60-899e-48d0-81fc-88f5061c0b63"
+  },
+  {
+   "id": "cap01v2-v25",
+   "ar": "4:5",
+   "textos": [
+    {
+     "tipo": "f",
+     "quem": "Mako Mori",
+     "txt": "Ele... ele fez um 'Glory Kill' com um robô de 160 metros."
+    }
+   ],
+   "img": "hf_20261209_063011_0b16cb06-8f4c-4c7c-8871-1c135a85ed58"
+  },
+  {
+   "id": "cap01v2-v26",
+   "ar": "4:5",
+   "textos": [
+    {
+     "tipo": "f",
+     "quem": "Chuck Hansen",
+     "txt": "Pai, olhe para aquilo. Aquele metal nem mesmo arranhou. É uma Categoria 5, e ele está brincando com ela. E o arsenal? De onde vieram aqueles... lançadores de mísseis gigantes que ele acabou de tirar da coxa?"
+    }
+   ],
+   "img": "hf_20261209_064549_57ecb676-fb91-42e6-84db-c6cd36450444"
+  },
+  {
+   "id": "cap01v2-v27",
+   "ar": "4:5",
+   "textos": [
+    {
+     "tipo": "f",
+     "quem": "Sasha Kaidanovsky (em russo)",
+     "txt": "O inimigo do meu inimigo. Ele não se importa com a cidade. Ele se importa com a matança."
+    }
+   ],
+   "img": "hf_20261209_062720_6409e63c-5901-476e-94ea-ef175bf297fb"
+  },
+  {
+   "id": "cap01v2-v28",
+   "ar": "9:16",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "O braço direito agarrou a metade superior do demônio. O braço esquerdo agarrou a metade inferior."
+    },
+    {
+     "tipo": "n",
+     "txt": "O Doom Slayer, através do DEUS IRAE, separou o corpo do Campeão do Inferno em dois pedaços imundos."
+    }
+   ],
+   "img": "hf_20261209_064818_0c7497f3-e2b3-4cec-a54d-f18f7daf4446"
+  },
+  {
+   "id": "cap01v2-v29",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "A ameaça, maior do que um Categoria 4, estava morta em menos de noventa segundos."
+    },
+    {
+     "tipo": "pensa",
+     "txt": "Ele olhou para o Shatterdome, seu olhar invisível transmitindo uma única mensagem: Se afaste do meu caminho."
+    }
+   ],
+   "img": "hf_20261209_064817_70010b23-0c99-463b-90b8-64822032d54c"
+  },
+  {
+   "id": "cap01v2-v30",
+   "ar": "16:9",
+   "textos": [
+    {
+     "tipo": "n",
+     "txt": "O Marechal Pentecost respirou fundo no Control Room. Ele acabara de testemunhar o poder de um verdadeiro predador."
+    },
+    {
+     "tipo": "f",
+     "quem": "Marechal Pentecost",
+     "txt": "Isso muda tudo. Descubram o que é aquela máquina. E descubram o que ele quer."
+    }
+   ],
+   "fora": "Quadro ainda não gerado."
+  }
+ ]
+}
