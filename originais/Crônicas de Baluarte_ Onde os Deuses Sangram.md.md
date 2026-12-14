@@ -102289,37 +102289,95 @@ Baixa. Calma. Do lado dela.
 
 Ninguém viu o que aconteceu primeiro.
 
-O que todo mundo viu foi que, de repente, o barulho parou.
+A Tessia estava olhando para o lado de onde a voz tinha vindo, e não tinha ninguém lá. Só um vento. Um vento frio, que passou pelo rosto dela e levantou o cabelo, e que cheirava a neve num lugar onde nunca tinha nevado.
 
-A horda parou. Milhares de gnolls e orcs, parados no meio do salto, no meio do grito, no meio da corrida. E depois, todos ao mesmo tempo, sem nenhum som, caíram.
+Depois veio o barulho. Um só. Seco. Como gelo rachando num lago no inverno.
 
-Não foi um feitiço. Não teve luz, nem trovão, nem explosão. Eles só caíram, como se alguém tivesse cortado o fio que os segurava. Milhares de corpos no chão de ossos, de uma ponta à outra da caverna, todos com o mesmo corte fino no mesmo lugar.
+E o chão da caverna abriu.
 
-O mutante ficou parado, com os quatro braços levantados.
+Do meio dos ossos, de baixo da horda, subiram estacas de gelo. Azuis. Grossas como um braço, compridas como uma lança, tão claras que a luz passava por dentro delas. Centenas. Milhares. Uma para cada gnoll, uma para cada orc, uma para cada coisa que estava correndo na direção da linha. Subiram todas ao mesmo tempo, do lago preto até a porta, e pararam.
 
-Em cima dos ombros dele, os três alacryanos olhavam para a horda caída sem entender.
+E a horda parou junto.
+
+Milhares de bestas, paradas no meio do salto, no meio do grito, no meio da corrida. Cada uma presa numa estaca. Pelo peito, pela barriga, pelo pescoço. O sangue escuro descendo pelo gelo azul em fios compridos, devagar, como tinta.
+
+O Darvus abaixou o machado. A Caria abaixou o punho. O Durden ficou com as mãos levantadas no ar, segurando uma parede de terra que ninguém mais estava empurrando.
+
+Aí o fogo acendeu.
+
+Não foi vermelho. Não foi laranja. Foi azul. Um azul claro, quase branco no meio, que nasceu no chão em volta das estacas e subiu sem fumaça, sem estalo, sem cheiro. O fogo mais quente que a Tessia já tinha visto. Mais quente que o jato preto do mutante. Os ossos do chão começaram a brilhar onde ele encostava.
+
+E as estacas inclinaram.
+
+Todas para o mesmo lado. Para o meio da caverna. Para a pilha de ossos onde o mutante estava. Devagar no começo. Depois mais rápido. Como se o chão inteiro tivesse virado uma ladeira. E os corpos da horda escorregaram das estacas e rolaram pela caverna, empurrados por um vento que ninguém via, por cima dos ossos, por cima uns dos outros, e foram parar todos no mesmo lugar.
+
+Em volta do mutante.
+
+Em cima da pilha de ossos.
+
+Subindo.
+
+Quando o vento parou, não tinha mais horda. Tinha uma montanha. Uma montanha de bestas mortas, maior que a pilha de ossos, maior que o castelo de Etistin. Gnolls com a boca aberta. Orcs com o martelo ainda na mão. Bestas com chifre, bestas com escama, bestas que a Tessia nem sabia o nome. E no meio delas, saindo pelos lados como os ossos de um peixe, as estacas de gelo azul, ainda inteiras, ainda brilhando.
+
+O fogo azul subiu em volta da montanha inteira. Como uma coroa.
+
+E o mutante estava no topo. Ainda de pé. Com os quatro braços levantados. Os três alacryanos nos ombros dele olhando para baixo, para a montanha que tinha crescido em volta das pernas da fera em três segundos, sem entender nada.
 
 **Alacryano:**
 
 — O que...
 
-A cabeça do mutante escorregou do pescoço.
+Uma lâmina desceu do alto.
 
-Devagar. Primeiro um centímetro. Depois outro. Depois caiu inteira, rolando pela pilha de ossos, e o corpo gigantesco caiu atrás, levando os três tronos e os três alacryanos junto, e o barulho da queda fez o lago preto subir em ondas.
+Ninguém viu de onde. Lá de cima, da névoa vermelha do teto, passou uma linha cinza-azulada. Rápida demais para ser coisa. Atravessou a cabeça do mutante de cima a baixo, entre os chifres, e entrou na carne até o cabo.
 
-E em cima da cabeça do mutante, de pé, com uma mão no bolso e a outra aberta, sem espada nenhuma, estava um rapaz.
+O mutante não rugiu. As duas bocas abriram. E fecharam. Os quatro braços caíram, um de cada vez, pesados, batendo na montanha. Os três alacryanos foram jogados dos tronos e rolaram ladeira abaixo, pelo meio dos corpos, gritando.
 
-Vinte anos. Mais alto do que a Tessia lembrava, ombros largos, o rosto sem nada do menino que tinha ido para Epheotus. Roupa escura de treino da Baluarte, rasgada no ombro. Uma pedra escura pendurada no pescoço, numa tira de couro, pulsando como um coração. Uma raposa de pelo preto no ombro dele, mastigando alguma coisa brilhante que parecia muito um núcleo de besta.
+E o corpo do mutante dobrou os joelhos e sentou. Devagar. No topo da montanha. Como um rei velho que finalmente pode descansar no trono.
 
-E o cabelo loiro. Loiro claro, quase dourado.
+O fogo azul subiu mais alto. E a névoa do teto, que antes era só vermelha, ficou da cor do fogo por baixo e da cor do sangue por cima. Um céu. Um céu vermelho, dentro da terra.
 
-A Tessia ficou olhando para ele. A vontade bestial desceu pela espinha dela sozinha, como água de volta para o rio.
+E em cima da cabeça do mutante, de pé, estava um rapaz.
+
+Uma mão no cabo da espada fincada no crânio da fera. A espada de lâmina cinza-azulada, com o cabo de pedra negra, enterrada até a guarda. A outra mão solta do lado do corpo, aberta. Uma capa escura nas costas, rasgada na barra, mexendo no ar quente que subia do fogo. Sem armadura. Sem elmo. O rosto meio na sombra, contra a luz vermelha.
+
+Vinte anos. Mais alto do que a Tessia lembrava, ombros largos, o rosto sem nada do menino que tinha ido para Epheotus. Roupa escura de treino da Baluarte por baixo da capa, rasgada no ombro. Na palma da mão direita, a que segurava a espada, uma marca escura com veios de prata que subiam pelo pulso e pulsavam como um coração. Uma raposa de pelo preto no ombro dele, mastigando alguma coisa brilhante que parecia muito um núcleo de besta.
+
+E o cabelo loiro. Loiro claro, quase dourado, com a luz do fogo azul de um lado e a do céu vermelho do outro.
+
+### A montanha
+
+Mas ele não estava sozinho lá em cima.
+
+A Tessia viu primeiro uma luz vermelha. No meio da subida da montanha, à direita, bem abaixo do Arthur. Uma lâmina acesa, comprida, que iluminava os corpos em volta. E atrás dela, de pé em cima de um orc do tamanho de uma carroça, uma armadura verde coberta de arranhões. O capacete virado para baixo. Para os três alacryanos que tinham parado de rolar na base da montanha e tentavam levantar.
+
+O Doom Slayer.
+
+Do outro lado da montanha, à esquerda, sentado no ombro de uma besta de chifre com as pernas balançando, estava um homem de casaco vermelho, com uma espada enorme apoiada no ombro e uma fatia de pizza na outra mão. O Dante. E dois corpos acima dele, de pé, sem sujar a bota, outro homem igual, de casaco azul, guardando uma katana na bainha, centímetro por centímetro, até o clique. O Vergil.
+
+Mais embaixo, na base da montanha, no meio do fogo azul, sem se importar com ele, o Optimus Prime. Tão grande que os ombros dele chegavam na metade da montanha, com o canhão do braço ainda fumegando e o fogo azul batendo nas pernas de metal sem fazer nada.
+
+A sombra do Sung Jin-Woo descia pela montanha inteira como água. De cima, de onde ele estava sentado, perto do topo, com as mãos nos bolsos, até embaixo, até o fogo. E dentro dela, de pé nas encostas, em cima dos corpos, centenas de soldados das sombras. Parados. Olhando para o grupo da Tessia com os olhos acesos.
+
+Na encosta da frente, na metade da subida, a 141. O Price acendendo o charuto com uma brasa azul que tinha pegado do chão. O Ghost do lado, a máscara de caveira virada para a linha da SIERRA, o fuzil apoiado no ombro. O Soap sentado num gnoll, rindo de alguma coisa. O Gaz contando a munição que sobrou.
+
+Um pouco afastado deles, sozinho, numa pedra que saía da montanha, o Wesker. Ajeitando os óculos escuros, que tinha colocado de volta.
+
+O Leon e o Chris, lado a lado, descendo a encosta devagar, com as armas abaixadas. E atrás deles, em fila, sem falar com ninguém, os Wolfs.
+
+E a ALFA. Inteira. Em formação, na encosta de baixo, entre a montanha e a linha da SIERRA. Com quatro figuras de capa escura e elmo sem rosto no meio da fila, cada uma com um emblema impresso no braço: o lobo cinza da ALFA. Os quatro Shadowkeepers que tinham entrado na equipe dentro da sala do tempo.
+
+Todos em volta do Arthur. Abaixo dele. Na montanha que ele tinha feito.
+
+Como se fosse um quadro.
+
+A Tessia ficou olhando para cima. Para o rapaz em cima da cabeça do mutante, com o céu vermelho atrás e o fogo azul embaixo e a espada enterrada até a guarda. A vontade bestial desceu pela espinha dela sozinha, como água de volta para o rio.
 
 **Tessia:**
 
 — Art?
 
-O rapaz pulou da cabeça do mutante e caiu de pé no chão de ossos, do lado do Calado. Abaixou. Pegou o elmo rachado do chão e colocou de volta na cabeça do Shadowkeeper, com cuidado, sem olhar para o rosto.
+O rapaz arrancou a espada do crânio do mutante. Uma vez, limpo, sem esforço. Desceu a montanha em três pulos, pelos ombros das bestas, e caiu de pé no chão de ossos, do lado do Calado. Guardou a espada nas costas. Abaixou. Pegou o elmo rachado do chão e colocou de volta na cabeça do Shadowkeeper, com cuidado, sem olhar para o rosto.
 
 **Arthur:**
 
@@ -102339,31 +102397,13 @@ O Arthur levantou. Virou para a Tessia.
 
 ### Os que voltaram
 
-Foi aí que o resto da caverna percebeu que ele não tinha vindo sozinho.
-
-Na beira do lago preto, de pé em cima dos corpos da horda, estavam eles.
-
-O Doom Slayer, na frente, com a armadura verde coberta de arranhões e o Crucible ainda aceso, a lâmina vermelha pingando. O visor virado para os três alacryanos que tentavam sair debaixo do corpo do mutante.
-
-Do lado dele, o Dante, com a Rebellion no ombro e a outra mão segurando uma fatia de pizza que ninguém sabia de onde tinha saído. E o Vergil, guardando o Yamato na bainha, centímetro por centímetro, até o clique.
-
-O Optimus Prime, tão grande que a névoa vermelha do teto batia nos ombros dele, com o canhão do braço ainda fumegando.
-
-O Sung Jin-Woo, de mãos nos bolsos, com a sombra se espalhando pela caverna inteira como uma maré, e dentro dela, de pé, centenas de soldados das sombras.
-
-O Price, acendendo o charuto. O Ghost, com a máscara de caveira, o fuzil apoiado no ombro. O Soap, rindo de alguma coisa. O Gaz, já contando a munição que sobrou.
-
-O Wesker, sozinho, um pouco afastado, ajeitando os óculos escuros que tinha colocado de volta.
-
-O Leon e o Chris, lado a lado. E atrás deles, em fila, sem falar com ninguém, os Wolfs.
-
-E a ALFA. Inteira. Em formação. Com quatro figuras de capa escura e elmo sem rosto no meio da fila, cada uma com um emblema impresso no braço: o lobo cinza da ALFA.
+Foi aí que o resto da caverna, que ainda estava olhando para a montanha, entendeu que aquelas figuras na encosta não eram bestas. Que estavam vivas. E que tinham vindo com ele.
 
 E, por último, saindo do portal que ainda brilhava na beira do lago, um homem que ninguém ali conhecia.
 
 Alto, magro, de roupa de treino escura com o lobo bordado no peito, igual a qualquer soldado da Baluarte. O rosto coberto por uma máscara lisa, cinza, sem nenhum desenho. Só os olhos aparecendo pelas fendas. Olhos de uma cor que não existia em Dicathen. Lavanda.
 
-Lá em cima, o teto da caverna, rachado pela queda do mutante, cedeu. Um pedaço de rocha do tamanho de uma casa despencou em cima dos feridos dos Chifres Gêmeos, onde o Adam ainda estava caído com a perna aberta.
+Lá em cima, o teto da caverna, rachado pelo calor do fogo azul, cedeu. Um pedaço de rocha do tamanho de uma casa despencou em cima dos feridos dos Chifres Gêmeos, onde o Adam ainda estava caído com a perna aberta.
 
 O homem de máscara levantou dois dedos.
 
@@ -102377,7 +102417,7 @@ Não parou porque alguém segurou. Parou porque, em volta dela, o tempo tinha fi
 
 O Durden puxou o Adam pela gola. Só quando os dois estavam longe, o homem de máscara abaixou os dedos. A rocha caiu, inteira, de uma vez, no lugar vazio.
 
-Os três alacryanos, que tinham começado a se arrastar para a beira do lago, pararam também. Não por escolha. Os corpos deles estavam se movendo, mas tão devagar que cada passo ia levar uma hora.
+Os três alacryanos, que tinham começado a se arrastar da base da montanha para a beira do lago, pararam também. Não por escolha. Os corpos deles estavam se movendo, mas tão devagar que cada passo ia levar uma hora.
 
 O Doom Slayer olhou para o homem de máscara. O homem de máscara olhou de volta.
 
@@ -102429,7 +102469,7 @@ O Arthur olhou para trás. Para os que tinham ficado cem anos com ele no branco.
 
 — Aliados.
 
-O Darvus, ainda segurando o único machado que tinha sobrado, olhou para o Arthur. Para o cabelo loiro. Para a cabeça do mutante, maior que uma casa, rolada no chão. Para a horda inteira caída.
+O Darvus, ainda segurando o único machado que tinha sobrado, olhou para o Arthur. Para o cabelo loiro. Para a montanha de bestas, com as estacas de gelo saindo pelos lados e o mutante sentado no topo. Para a horda inteira, empilhada.
 
 **Darvus:**
 
@@ -102467,7 +102507,7 @@ O Arthur sorriu. Do jeito que ela lembrava. Mas mais velho por dentro. Muito mai
 
 — Pra você, um ano.
 
-Atrás dele, o Doom Slayer apagou o Crucible. Virou o visor para os três alacryanos, que finalmente tinham conseguido sair debaixo do mutante e agora estavam de joelhos, tremendo, no chão de ossos.
+Atrás dele, o Doom Slayer apagou o Crucible. Virou o visor para os três alacryanos, que tinham rolado a montanha inteira e agora estavam de joelhos, tremendo, no chão de ossos.
 
 **Doom Slayer:**
 
@@ -102502,7 +102542,7 @@ Outro soco.
 
 — Você não sabe!
 
-Ela parou. O punho ficou encostado no peito dele, fechado, em cima da pedra escura que pulsava na tira de couro.
+Ela parou. O punho ficou encostado no peito dele, fechado. A mão direita dele, a da marca escura, pulsava do lado.
 
 **Tessia:**
 
@@ -102636,7 +102676,7 @@ O Slayer não virou.
 
 — Então ninguém morreu hoje.
 
-O Drogo abriu a boca para responder. Fechou. Olhou em volta. Para os milhares de corpos de gnoll e orc caídos de uma ponta à outra da caverna. Para o mutante sem cabeça. Para os noventa e quatro soldados de Dicathen que tinham entrado ali achando que iam morrer, e que estavam de pé.
+O Drogo abriu a boca para responder. Fechou. Olhou em volta. Para a montanha de corpos de gnoll e orc no meio da caverna, com as estacas de gelo azul saindo pelos lados e o fogo azul já baixando em volta. Para o mutante sentado no topo, com a cabeça aberta ao meio. Para os noventa e quatro soldados de Dicathen que tinham entrado ali achando que iam morrer, e que estavam de pé.
 
 E se sentou no chão de ossos, porque as pernas dele não aguentaram mais.
 
@@ -104694,7 +104734,7 @@ Parou na frente dele.
 
 O Arthur levantou.
 
-Os dois ficaram se olhando. O Kratos de cima a baixo. Para o cabelo loiro. Para os ombros. Para a pedra no pescoço. Para os olhos.
+Os dois ficaram se olhando. O Kratos de cima a baixo. Para o cabelo loiro. Para os ombros. Para a marca escura na mão direita. Para os olhos.
 
 **Kratos:**
 
@@ -104807,7 +104847,7 @@ Ele virou.
 
 E ficou parado.
 
-Os dois se olharam por muito tempo. O velho elfo que tinha ensinado o Arthur a usar a vontade de besta, quando ele tinha oito anos, numa clareira de Elenoir, batendo nele com um galho toda vez que ele errava. E o rapaz de vinte anos, loiro, com a pedra pulsando no peito, que tinha vivido mais anos do que o velho elfo.
+Os dois se olharam por muito tempo. O velho elfo que tinha ensinado o Arthur a usar a vontade de besta, quando ele tinha oito anos, numa clareira de Elenoir, batendo nele com um galho toda vez que ele errava. E o rapaz de vinte anos, loiro, com a marca escura pulsando na palma, que tinha vivido mais anos do que o velho elfo.
 
 **Virion:**
 
@@ -106148,11 +106188,11 @@ Ela tomou um gole de chá.
 
 — Mas uma eu posso.
 
-Ela colocou a xícara no braço da cadeira. Se inclinou para a frente. Encostou a mão ossuda no peito do Arthur, em cima da pedra escura que pulsava na tira de couro.
+Ela colocou a xícara no braço da cadeira. Se inclinou para a frente. Pegou a mão direita do Arthur com a mão ossuda e virou a palma para cima. A marca escura pulsava, com os veios de prata.
 
 **Rinia:**
 
-— Essa pedra. Ela vai acordar.
+— Essa marca. Ela vai acordar.
 
 **Arthur:**
 
@@ -106769,7 +106809,7 @@ A Rinia não levantou da cadeira. Só levantou a xícara de chá, como quem faz 
 
 — Deixa ela virar o que precisa.
 
-O Arthur encostou a mão na pedra escura do peito. Ela estava quente. Mais quente que o normal.
+O Arthur olhou para a marca escura na palma direita. Ela estava quente. Mais quente que o normal.
 
 ### A muralha de Etistin
 
@@ -108221,7 +108261,7 @@ Uma hora antes do meio-dia, o Virion estava na porta do hangar principal, de man
 
 O Aldir do lado dele, com a capa de general e o terceiro olho fechado.
 
-E o Arthur, do outro lado. Sem armadura. Sem espada. Com a roupa escura de treino da Baluarte, a pedra pendurada no pescoço e a Sylvie de raposa enrolada no ombro.
+E o Arthur, do outro lado. Sem armadura. Sem espada. Com a roupa escura de treino da Baluarte, a marca escura na palma direita e a Sylvie de raposa enrolada no ombro.
 
 **Virion:**
 
