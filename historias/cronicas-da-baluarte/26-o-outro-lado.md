@@ -968,6 +968,28 @@ O Chief pegou a luva dele, olhou, e não calçou. Ficou segurando um tempo.
 
 — Vai achar que esbarrou num aluno muito forte.
 
+O Shockwave virou o olho único para o hangar inteiro.
+
+**Shockwave:**
+
+— Isso vale para todos. Ninguém tira nada. Armadura, farda, traje, colete, máscara, arma. Tudo continua no corpo de vocês, do jeito que está agora. A camuflagem só desenha um aluno da Kuoh por cima. O uniforme da escola vocês nem vão vestir. Ele não existe. Quem olhar vai ver um.
+
+**Ghost:**
+
+— A máscara fica.
+
+**Shockwave:**
+
+— A máscara fica.
+
+**V:**
+
+— E o Dante já me pediu para a camuflagem dele mostrar o casaco vermelho por cima do uniforme. O Vergil pediu o azul. O Price pediu o chapéu. Eu deixei. A escola vai achar que é rebeldia.
+
+**Price:**
+
+— É rebeldia.
+
 O Slayer, de pé atrás da mesa, pegou a dele por último. Calçou em cima da luva da armadura. Bateu dois toques na placa.
 
 E, no lugar do Slayer, ficou um rapaz alto, magro, de cabelo escuro e uniforme de escola, com o rosto meio de lado, virado para a janela. Calado. Sem expressão nenhuma. Um aluno que ninguém repararia duas vezes.
@@ -2128,7 +2150,7 @@ O papel ficou no bolso do V durante muito tempo. O V tinha outras coisas para fa
 
 No andar de cima da casa, na cozinha de verdade, a cozinha pequena, com a pia de verdade e a janela de verdade que dava para a rua, o Kezess estava sentado à mesa.
 
-Não era a primeira vez que ele passava pela casa. Passava duas vezes por dia, de uniforme, como os outros, a caminho da escola e de volta. Mas era a primeira vez que ele parava nela.
+Não era a primeira vez que ele passava pela casa. Passava duas vezes por dia, com a camuflagem de aluno por cima da túnica de sempre, como os outros, a caminho da escola e de volta. Mas era a primeira vez que ele parava nela.
 
 Tinha passado dez dias indo à aula, voltando, e subindo direto para a nave, para a janela do convés quatro, com o Windsom do lado regando a planta. E, no décimo primeiro dia, às cinco da tarde, ele tinha perguntado para o Price onde ficava a cozinha da casa. O Price tinha dito que ficava no térreo, do lado da escada, e que ele mesmo descia lá todo dia às cinco, porque o chá de lá tinha gosto diferente. A água era outra.
 
@@ -2222,7 +2244,7 @@ O Elijah tinha voltado da escola com a cara de quem tinha corrido uma maratona. 
 
 — Ninguém sabe, filho.
 
-A Ellie estava olhando para o Elijah com a colher parada no ar. Fazia dez dias que ela olhava para ele assim, todo fim de tarde, quando ele voltava com o uniforme da Kuoh.
+A Ellie estava olhando para o Elijah com a colher parada no ar. Fazia dez dias que ela olhava para ele assim, todo fim de tarde, quando ele voltava da Kuoh, ainda com a camuflagem de aluno ligada por cima da roupa de sempre.
 
 **Ellie:**
 
@@ -3193,6 +3215,8 @@ A porta abriu.
 
 Quem abriu foi um homem de cinquenta e poucos anos, de bigode, de camisa de flanela e chapéu de pescador. Com uma xícara de chá na mão.
 
+Era o que a camuflagem mostrava. Por baixo da camisa de flanela, o colete tático continuava no lugar, e a pistola na coxa também. O Price não tirava nenhum dos dois nem para atender a porta.
+
 Os dois se olharam.
 
 O Azazel sentiu na hora. Não sabia o quê. Mas sentiu. Aquele homem, que parecia um aposentado inglês qualquer, estava olhando para ele do mesmo jeito que ele estava olhando para o homem. Medindo. Pesando. Sabendo que o outro estava medindo e pesando.
@@ -3820,7 +3844,7 @@ A Koneko tirou a bala de morango do bolso, desembrulhou, pôs na boca.
 
 ### O exército quieto
 
-Na casa pequena, no quarto do segundo andar, que era um quarto de verdade, o Sung Jin-Woo estava deitado na cama, de uniforme, olhando o teto.
+Na casa pequena, no quarto do segundo andar, que era um quarto de verdade, o Sung Jin-Woo estava deitado na cama, de casaco preto e botas, com a camuflagem desligada, olhando o teto.
 
 Ele sabia.
 
@@ -4544,7 +4568,7 @@ Devagar. Como o Azazel tinha feito.
 
 A sala era pequena. Isso era verdade.
 
-Mas na porta, no chão, do lado do capacho, tinha sapatos. Muitos sapatos. Sapatos de escola, pretos, todos iguais, em fila. Ele contou de canto de olho. Doze. Quinze. Dezoito. Mais. Na sapateira de madeira, em cima, tinha mais. E pendurados num cabide do lado da porta, uns oito casacos de uniforme.
+Mas na porta, no chão, do lado do capacho, tinha botas. Muitas botas. Coturnos pretos, botas de combate gastas, uma bota de couro de cano alto com fivela e uma bota pequena de criança, de menina, com um laço rosa no cadarço. Ele contou de canto de olho. Doze. Quinze. Dezoito. Mais. Na sapateira de madeira, em cima, tinha mais. E pendurados num cabide do lado da porta, um colete tático, uma jaqueta de couro gasta, um sobretudo comprido e uma capa verde de tecido fino, leve, que parecia feita para alguém andar no meio de uma floresta.
 
 Numa casa daquele tamanho.
 
@@ -4650,7 +4674,7 @@ O Issei ficou na calçada, de bicicleta do lado, com a moeda na mão, debaixo do
 
 Ele não tinha descoberto como sessenta e oito pessoas cabiam naquela casa. Não tinha visto nenhuma espada. Nenhuma arma. Nenhum dragão.
 
-Mas tinha visto dezoito pares de sapato numa casa de cento e poucos metros quadrados. Uma escada que descia para um porão de onde vinha barulho de cantina. Vinte canecas no escorredor. Um homem que tinha conhecido "muitos" demônios.
+Mas tinha visto dezoito pares de bota numa casa de cento e poucos metros quadrados, e um colete tático pendurado do lado de uma capa de elfa. Uma escada que descia para um porão de onde vinha barulho de cantina. Vinte canecas no escorredor. Um homem que tinha conhecido "muitos" demônios.
 
 E tinha uma moeda de um lugar que não existia.
 
@@ -4678,11 +4702,11 @@ O Dante, sentado na cadeira da frente, de pés na mesa, não olhou para ele.
 
 **Price:**
 
-— Ele viu os sapatos.
+— Ele viu as botas.
 
 **Dante:**
 
-— Eu não sabia que os sapatos eram segredo.
+— Eu não sabia que as botas eram segredo.
 
 **Price:**
 
@@ -5201,7 +5225,7 @@ Quando ele chegou na calçada da frente, a porta da casa abriu.
 
 Saiu um rapaz.
 
-Alto. Magro. Cabelo escuro. Uniforme da Academia Kuoh, amassado, como se tivesse sido vestido de qualquer jeito num sábado. O rosto meio de lado, virado para a rua, como se estivesse olhando alguma coisa muito longe. Calado. Sem expressão nenhuma.
+Alto. Magro. Cabelo escuro. Uniforme da Academia Kuoh, amassado, como se tivesse sido vestido de qualquer jeito num sábado. Era o que a camuflagem mostrava. Por baixo dela, a armadura inteira continuava no lugar, e ninguém daquele mundo tinha visto o que tinha por baixo do capacete. O rosto meio de lado, virado para a rua, como se estivesse olhando alguma coisa muito longe. Calado. Sem expressão nenhuma.
 
 O rapaz desceu os dois degraus da porta, atravessou o pedaço de grama e parou do lado de dentro do portãozinho baixo.
 
@@ -5483,7 +5507,7 @@ O Sung Jin-Woo. A sombra com gente dentro. A sombra que se mexe.
 
 A forma no borrão do Gasper. O arquivo sumindo. "Boa tentativa."
 
-O Dante. O sundae. Os dezoito pares de sapato. O barulho de cantina no porão. "Conheci muitos demônios."
+O Dante. O sundae. Os dezoito pares de bota. O colete e a capa verde no cabide. O barulho de cantina no porão. "Conheci muitos demônios."
 
 A moeda. Presa no meio do quadro com fita adesiva. Prata. Cara de rei de perfil. Muralha. Letras que ninguém sabia ler.
 
@@ -6328,7 +6352,7 @@ O Issei olhou para a sala nova. O piano. A lareira. A janela enorme. A mãe dele
 
 E, por algum motivo, ele lembrou de outra casa.
 
-Uma casa pequena. Dois andares. Parede clara. Telhado escuro. Um portãozinho baixo. Dezoito pares de sapato na entrada. Um porão com barulho de cantina. Sessenta e oito pessoas.
+Uma casa pequena. Dois andares. Parede clara. Telhado escuro. Um portãozinho baixo. Dezoito pares de bota na entrada. Um porão com barulho de cantina. Sessenta e oito pessoas.
 
 E agora a casa dele. Seis andares. Elevador. Piscina. Para cinco pessoas.
 
