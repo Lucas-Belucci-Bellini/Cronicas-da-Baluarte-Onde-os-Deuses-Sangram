@@ -1508,6 +1508,10 @@
 
 # 
 
+# **4 Shadowkeepers: guerreiros silenciosos de armadura escura com detalhes de ouro fosco, capa longa e elmo sem rosto com uma única fenda nos olhos. Não falam. Entram e saem por portais dourados e negros. Entraram na ALFA no Arco 26, capítulo 1 (os quatro do refúgio ficaram em TBATE e os quatro de linha verde continuam com a TANGO).** 
+
+# 
+
 # **2\. Magos e Espíritos Heroicos**
 
 # **Shirou Emiya: Especialista em projeção de armas.**
