@@ -76261,3 +76261,15978 @@ Quarenta e um minutos.
 Ele anotou o número. E ficou olhando para ele.
 
 <!-- fim do capítulo 95 -->
+
+## Capítulo 96 — Quarenta e um minutos
+
+### Cinco e oito
+
+O Arthur acordou antes de a porta abrir.
+
+Não foi barulho. O corredor do convés três era o lugar mais quieto da Infinity, e às cinco da manhã nem os Autobots passavam por ali. Foi outra coisa. Um peso no ar. Como quando alguém para do lado da sua cama e fica olhando, e você sente antes de ver.
+
+Ele abriu os olhos. O quarto estava escuro, só com a luz azul fraca do painel da parede. A Sylvie dormia enrolada em cima do cobertor, na forma de raposa, com o rabo em cima do focinho. A mão direita dele, a da marca escura com os veios de prata, estava formigando.
+
+Aí a porta abriu.
+
+O Slayer estava parado no batente. De armadura completa. De capacete. Com a luz do corredor atrás dele, ele ocupava a porta inteira.
+
+O Arthur sentou na cama.
+
+**Arthur:**
+
+— O que aconteceu?
+
+O Slayer não respondeu. Entrou. Parou do lado da cama. E estendeu a mão esquerda, com o comunicador do Shockwave na palma.
+
+A tela mostrava uma palavra.
+
+"Refúgio."
+
+O Arthur leu uma vez. Depois leu de novo. Depois olhou para o Slayer.
+
+**Arthur:**
+
+— De onde veio isso?
+
+**Doom Slayer:**
+
+— Do vale da Seris. O Shadowkeeper mandou. Às cinco e seis. Ela jogou um papel por um corte no ar.
+
+O Arthur levantou. Rápido demais. O cobertor caiu, e a Sylvie rolou junto e acordou de um pulo, já de pé, com o pelo eriçado.
+
+**Sylvie (mentalmente):**
+
+*O quê? O que foi? Quem?*
+
+**Arthur (mentalmente):**
+
+*Ainda não sei.*
+
+Ele pegou a calça da cadeira. Vestiu sem sentar. Pegou a camisa. A mão esquerda, a do disco de runas, fechou sozinha quando ele foi abotoar, e por meio segundo a armadura cinza começou a subir pelo braço. Ele abriu a mão. A armadura recolheu.
+
+**Arthur:**
+
+— A Ellie...
+
+**Doom Slayer:**
+
+— Está dormindo. Os quatro estão na porta dela. O Laço está no telhado. Nada se mexeu no vale. Eu perguntei antes de vir.
+
+O Arthur parou com a camisa meio abotoada.
+
+**Arthur:**
+
+— Você perguntou antes de vir.
+
+**Doom Slayer:**
+
+— Perguntei.
+
+O Arthur ficou olhando para ele. Depois soltou o ar. Comprido. E terminou de abotoar a camisa com os dedos tremendo só um pouco.
+
+**Arthur:**
+
+— Obrigado.
+
+O Slayer não respondeu. Virou e saiu para o corredor. E o Arthur foi atrás, com a Sylvie no ombro, descalço, porque tinha esquecido a bota debaixo da cama e não ia voltar para buscar.
+
+### A ponte
+
+Às cinco e dezenove, a ponte de comando da Infinity estava cheia.
+
+O Price chegou primeiro, de camiseta e calça de farda, com o charuto apagado na boca e os olhos vermelhos de quem tinha dormido três horas. O Kezess chegou de túnica branca, com o cabelo solto, sem a máscara da Ampulheta, e pela primeira vez o Arthur viu o senhor dos dragões com cara de quem tinha sido acordado. O Jin-Woo chegou sem fazer barulho, encostou na parede do fundo e ficou lá, de braços cruzados, com a sombra dele mexendo no chão. O Optimus abaixou a cabeça para passar pela porta. O Shockwave já estava lá, na frente da tela grande, com o olho vermelho brilhando.
+
+E o Slayer ficou do lado do Arthur. Não na cabeceira da mesa. Do lado.
+
+O Shockwave pôs na tela o papel. A foto que o Custode tinha tirado no pico, com a lanterna do capacete. Um papel dobrado em quatro, um pouco amassado, com uma palavra só no meio, em letra fina e inclinada.
+
+**Shockwave:**
+
+— Recebido às cinco e seis, hora de bordo. A letra é a mesma da carta da pedra, a de Vildorial. Comparei cento e doze traços. Cento e doze iguais. É a Seris.
+
+**Price:**
+
+— Uma palavra.
+
+**Shockwave:**
+
+— Uma palavra. Ela não podia mandar mais. Se ela abriu um corte no ar do quarto dela até o pico, gastou mana que o Agrona pode sentir. Uma palavra é o máximo que ela podia gastar sem ninguém perguntar por quê.
+
+O Kezess cruzou os braços.
+
+**Kezess:**
+
+— Ou é o máximo que ela quis gastar. Para nos fazer correr para o lugar errado.
+
+O Arthur virou a cabeça para ele.
+
+**Arthur:**
+
+— Você acha que é mentira?
+
+**Kezess:**
+
+— Eu acho que ela é uma Foice. E que eu já vivi tempo demais para acreditar numa palavra só, de quem quer que seja.
+
+Ninguém respondeu.
+
+Aí o Shockwave apertou outra tecla. E a tela mudou.
+
+Um mapa de Alacrya. O norte, as montanhas, Taegrin Caelum. A estrada larga que descia para o sul, para os portos. E em cima da estrada, uma linha de pontos pequenos. Centenas.
+
+**Shockwave:**
+
+— As carroças. O capítulo cinza contou desde as quatro da manhã, da crista a quarenta quilômetros do vale. Duzentas e oitenta e uma até agora. Grão, armas, pedras de mana. Todas para o sul. Para os portos. Para os navios de Etistin.
+
+Ele apertou outra tecla.
+
+Dezenove pontos ficaram vermelhos.
+
+**Shockwave:**
+
+— E dezenove carroças fechadas. De madeira escura. Com grade nas janelas. O sargento cinza achou que tinha gente dentro.
+
+O Price tirou o charuto da boca.
+
+**Price:**
+
+— Achou.
+
+**Shockwave:**
+
+— O capitão mandou chegar mais perto com um drone. Às quatro e cinquenta. O drone passou a dez metros da décima segunda carroça. A imagem térmica é esta.
+
+A tela mudou de novo.
+
+A imagem era cinza e laranja. Uma carroça vista de cima. E dentro dela, deitados lado a lado como lenha, oito corpos.
+
+Frios.
+
+Não quentes como gente. Não frios como gente morta. Num meio-termo estranho, com a cor de quem estava vivo mas num inverno que não acabava nunca. E sem nenhum ponto mais quente no peito. Sem coração batendo. Sem núcleo de mana brilhando.
+
+O Optimus inclinou a cabeça.
+
+**Optimus Prime:**
+
+— Isso não é gente.
+
+**Shockwave:**
+
+— Não. Não respira. Não tem batimento. Mas tem temperatura. Trinta e um graus. E tem forma. Dois braços. Duas pernas. Uma cabeça.
+
+**Jin-Woo:**
+
+— Sem rosto.
+
+Todo mundo virou para ele. O Jin-Woo ainda estava encostado na parede, de braços cruzados. Mas estava olhando para a tela com os olhos apertados.
+
+**Jin-Woo:**
+
+— Olha a cabeça. Não tem o calor do nariz. Nem da boca. Nem dos olhos. É lisa.
+
+O Shockwave aumentou a imagem. A cabeça de um dos corpos ficou do tamanho da tela. E o Jin-Woo tinha razão. Uma forma oval. Lisa. Laranja-apagada por igual. Sem nada.
+
+O Kezess descruzou os braços.
+
+**Kezess:**
+
+— Os magos de carne.
+
+Ele disse devagar. Como quem lembra de um cheiro ruim.
+
+**Kezess:**
+
+— Eu vi coisas assim, há muito tempo. Antes da guerra entre o meu clã e o do Agrona. Ele tinha um laboratório em Epheotus, quando ainda era bem-vindo lá. Fazia coisas nos tanques. Para ver se conseguia. Nós queimamos o laboratório quando ele foi embora.
+
+**Price:**
+
+— E o que elas fazem?
+
+**Kezess:**
+
+— Aquelas? Nada. Morriam em três dias. Eram rascunho.
+
+Ele olhou para a tela.
+
+**Kezess:**
+
+— Estas não são rascunho. Se aguentam ser carregadas numa carroça desde o norte, não são.
+
+O Arthur ficou olhando para a cabeça lisa na tela. E lembrou de uma coisa. De uma frase que a Seris tinha dito no lago, em Vildorial. Que o clone do Uto tinha crescido em três semanas. Dos ossos para fora. Com a cara certa.
+
+**Arthur:**
+
+— Ele fez um Uto de mentira tão bom que enganou todo mundo. Até a gente. E agora faz uma coisa sem cara nenhuma.
+
+Ele levantou a cabeça.
+
+**Arthur:**
+
+— Por quê? Se ele sabe fazer cara, por que essas não têm?
+
+Ninguém respondeu.
+
+O Slayer, do lado dele, falou.
+
+**Doom Slayer:**
+
+— Porque não foram feitas para enganar.
+
+O Arthur olhou para ele.
+
+**Doom Slayer:**
+
+— Foram feitas para matar. Cara é só peso.
+
+### O mesmo dia
+
+O Shockwave apagou a imagem térmica. Ninguém pediu. Mas ninguém reclamou.
+
+**Shockwave:**
+
+— Tem mais uma coisa. A carta que a Seris deixou no vale, a da pedra, dizia para contar as carroças. Eu contei. E cruzei com o que o Cylrit disse na floresta: trezentos e quarenta navios para Etistin, em uns dez dias. Isso foi há três dias. Então, sete. Talvez oito.
+
+Ele apertou uma tecla. Duas linhas apareceram na tela. Uma saía dos portos do sul de Alacrya e cruzava o mar até a costa de Etistin. A outra saía do mesmo lugar, mas não ia para a costa. Ia por cima. Por dentro do continente. Até as montanhas.
+
+**Shockwave:**
+
+— As carroças fechadas não vão para os navios. O drone seguiu duas delas por dez quilômetros. Elas saem da estrada antes do porto. Vão para um vale, a leste, onde não tem nada. Nenhuma cidade. Nenhum porto. Só uma clareira grande, com o chão marcado em círculo.
+
+**Price:**
+
+— Marcado como?
+
+**Shockwave:**
+
+— Como o chão de Vildorial, onde a Seris abriu o corte. Mas maior. Muito maior. Um círculo de trezentos metros.
+
+O Kezess descruzou os braços de novo.
+
+**Kezess:**
+
+— Um portão.
+
+**Shockwave:**
+
+— É o que eu acho. Eles vão levar essas coisas até o círculo e abrir um corte grande o bastante para passar todas de uma vez. E se a palavra da Seris estiver certa, o outro lado do corte vai estar no refúgio.
+
+**Arthur:**
+
+— Quando?
+
+O Shockwave olhou para ele.
+
+**Shockwave:**
+
+— Não sei a hora. Mas sei o dia. O Agrona não ia gastar duas coisas grandes em dois dias diferentes. Ele quer que a gente escolha. Vai ser o mesmo dia de Etistin.
+
+A ponte ficou em silêncio.
+
+O Arthur olhou para o mapa na tela. Para a linha que ia para a costa. Para a linha que ia para as montanhas. E sentiu, pela primeira vez desde que tinha saído da sala do tempo, uma coisa que ele não sentia fazia cem anos.
+
+Medo de verdade. Não medo de morrer. Esse ele conhecia bem, e tinha aprendido a segurar no fundo da barriga, como um bicho dormindo. Era outro medo. O medo de olhar para dois lugares ao mesmo tempo e saber que só podia estar em um.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+**Arthur (mentalmente):**
+
+*Eu sei.*
+
+**Sylvie (mentalmente):**
+
+*Você está apertando a minha pata.*
+
+Ele olhou para baixo. Estava. A mão esquerda dele, a do disco, estava fechada em volta da pata da Sylvie no ombro dele, e a armadura tinha subido até o cotovelo sem ele perceber. Ele abriu a mão. A armadura recolheu.
+
+**Arthur:**
+
+— Desculpa.
+
+**Sylvie (mentalmente):**
+
+*Não precisa pedir desculpa. Só não aperta a outra.*
+
+### Esvaziar
+
+O Arthur falou primeiro. Porque era o general. E porque, se não falasse logo, ia ficar com a frase entalada.
+
+**Arthur:**
+
+— A gente tira todo mundo de lá. Hoje. Agora. A Ellie, a Rinia, as famílias dos soldados, as crianças que o Custode está ensinando, todo mundo. O Kezess abre o caminho para Epheotus. A gente esvazia o vale. Quando o Agrona abrir o corte, ele vai achar casa vazia.
+
+Ele olhou para o Kezess.
+
+**Arthur:**
+
+— Você pode?
+
+O Kezess não respondeu logo. Olhou para o Arthur do jeito que olhava às vezes, quando lembrava que ele tinha vinte anos de corpo e cem de cabeça e não sabia qual dos dois estava falando.
+
+**Kezess:**
+
+— Posso. O Windsom abre o portão de Epheotus em meia hora. Cabe todo mundo. A Myre recebe. Ela vai ficar contente, inclusive. Faz tempo que ela reclama que o castelo está quieto demais.
+
+**Arthur:**
+
+— Então...
+
+**Price:**
+
+— Não.
+
+Todo mundo virou para o Price.
+
+Ele estava acendendo o charuto. Com calma. Deu uma tragada. Soltou a fumaça para cima, para o teto da ponte, onde o sistema de ar do Shockwave puxou ela inteira em dois segundos.
+
+**Price:**
+
+— Desculpa, filho. Mas não.
+
+O Arthur ficou olhando para ele.
+
+**Arthur:**
+
+— Price, é a minha irmã.
+
+**Price:**
+
+— Eu sei. Por isso eu estou dizendo não. Se fosse a irmã de outro, eu ia deixar você errar e consertar depois.
+
+Ele tirou o charuto da boca.
+
+**Price:**
+
+— Pensa como ladrão. Você é o Agrona. Você passou meses fazendo essas coisas num tanque. Você mandou um anão morrer de frio para desenhar um vale. Você arrumou trezentos e quarenta navios só para a gente olhar para o lado errado. Aí você abre o corte. E a casa está vazia.
+
+Ele deu de ombros.
+
+**Price:**
+
+— O que você faz?
+
+O Arthur não respondeu.
+
+**Price:**
+
+— Você fecha o corte. Pega suas coisas. E abre de novo em outro lugar. Num lugar que a gente não sabe qual é. A Muralha, onde estão seus pais. Elshire, onde a Tessia mora. Xyrus. Qualquer cidade de Dicathen com gente dentro. Seiscentas coisas sem cara dentro de uma cidade que não está esperando.
+
+Ele botou o charuto de volta na boca.
+
+**Price:**
+
+— Casa vazia não faz o ladrão desistir, filho. Faz ele ir para a casa do vizinho.
+
+O Arthur fechou os olhos.
+
+Ele sabia. Tinha sabido no segundo em que o Price falou "não". Tinha só precisado ouvir alguém dizer em voz alta, para parar de querer que fosse diferente.
+
+**Arthur:**
+
+— Então a gente deixa ele vir.
+
+**Price:**
+
+— A gente deixa ele vir para o lugar que a gente conhece. E deixa a casa cheia. Cheia de quem ele não está esperando.
+
+O Optimus inclinou a cabeça.
+
+**Optimus Prime:**
+
+— Uma armadilha.
+
+**Price:**
+
+— Uma armadilha. Com a porta aberta. E a gente sentado lá dentro, esperando.
+
+### Casa cheia
+
+A partir daí, a reunião virou outra coisa.
+
+O Shockwave abriu o mapa do vale do refúgio. As montanhas em volta, os dois caminhos de entrada, o castelo velho, o campo de treino, as casas de pedra, o lago congelado do lado norte. E todo mundo começou a falar ao mesmo tempo, do jeito que a Baluarte falava quando um plano começava a ficar de pé.
+
+As famílias iam sair. Isso o Arthur não negociou, e o Price não discutiu. As mulheres dos soldados, as crianças que aprendiam a segurar lança de madeira com o Custode, os velhos, os cozinheiros, todo mundo que não tinha arma. O Windsom abria o portão de Epheotus no dia seguinte, à noite, sem barulho. A Myre recebia. O vale ficava só com quem sabia lutar.
+
+**Kezess:**
+
+— E eu mando os dragões.
+
+O Arthur virou para ele.
+
+**Kezess:**
+
+— Seis. Da minha guarda. Os que não fazem pergunta. Eles descem com o Windsom quando as famílias subirem. Ficam escondidos nas montanhas, em forma de gente, até o corte abrir.
+
+**Arthur:**
+
+— Seis dragões.
+
+**Kezess:**
+
+— Você quer mais?
+
+**Arthur:**
+
+— Não. Eu quero entender por que você está dando seis.
+
+O Kezess ficou quieto um momento. Depois olhou para a Sylvie, no ombro do Arthur.
+
+**Kezess:**
+
+— Porque a minha neta mora lá quando não está aqui. E porque a menina do arco chamou a minha mulher de "dona Myre" com a boca cheia de pão, e a Myre falou disso por uma semana inteira.
+
+O Price riu pelo nariz. O Kezess fingiu que não ouviu.
+
+O Jin-Woo se desencostou da parede.
+
+**Jin-Woo:**
+
+— Eu deixo sombras. Cem. Escondidas no chão do vale, desde já. Elas não comem, não dormem, não fazem barulho. Se alguma coisa sem cara puser o pé lá, eu fico sabendo antes do pé encostar no chão.
+
+**Optimus Prime:**
+
+— E um capítulo de Space Marines. O verde. Está na costa leste, sem missão desde Ashber. Mil homens. O capitão deles me disse ontem que os homens estão ficando moles.
+
+**Shockwave:**
+
+— Os quatro Shadowkeepers da porta ficam. O Laço fica. Os oito Grey Knights ficam. O esquadrão de Custodes que está ensinando as crianças fica. Somando: mil e vinte e três combatentes. Seis dragões. Cem sombras.
+
+Ele parou.
+
+**Shockwave:**
+
+— Contra seiscentas coisas que a gente não sabe o que fazem.
+
+Ninguém respondeu. Porque era isso. A gente não sabe o que fazem.
+
+O Arthur olhou para o Slayer. Que não tinha falado nada a reunião inteira. Que estava do lado dele, de braços cruzados, com o visor virado para o mapa do vale.
+
+**Arthur:**
+
+— E a gente?
+
+O Slayer virou o visor para ele.
+
+**Arthur:**
+
+— A gente vai estar em Etistin. Eu sou o general. Os navios vão para Etistin. Se eu não estiver lá, o Virion vai ter que comandar sozinho, com as Lanças e os capítulos. E se eu estiver lá... você está lá. E a nave está lá. E todas as equipes estão lá.
+
+Ele engoliu.
+
+**Arthur:**
+
+— Você não sai de perto de mim. Eu sei. Eu não estou pedindo para sair. Eu estou perguntando o que a gente faz se o vale precisar.
+
+O Slayer ficou olhando para ele um tempo.
+
+Depois virou o visor para o Shockwave.
+
+**Doom Slayer:**
+
+— Quanto tempo?
+
+O Shockwave não precisou perguntar do quê.
+
+**Shockwave:**
+
+— De Etistin até o vale, quarenta e um minutos. Calculei há quinze minutos. Antes de você perguntar.
+
+**Doom Slayer:**
+
+— Faz em menos.
+
+**Shockwave:**
+
+— Com o reator no limite, vinte e oito. Abaixo disso, a nave começa a se desmontar.
+
+**Doom Slayer:**
+
+— Faz em menos.
+
+O Shockwave ficou parado. O olho vermelho piscou uma vez. Duas.
+
+**Shockwave:**
+
+— Vou ver o que dá.
+
+O Slayer virou de volta para o Arthur.
+
+**Doom Slayer:**
+
+— Se o vale precisar, a gente vai. Todo mundo. Junto com você.
+
+**Arthur:**
+
+— E Etistin?
+
+**Doom Slayer:**
+
+— Etistin tem quatro Lanças, oito capítulos e o Virion. Etistin aguenta trinta minutos sem a gente.
+
+Ele descruzou os braços.
+
+**Doom Slayer:**
+
+— Uma menina de onze anos não aguenta trinta minutos sem o irmão.
+
+### Seis horas
+
+A reunião acabou às seis menos dez.
+
+O Price foi acordar a 141. O Optimus foi chamar o capítulo verde. O Jin-Woo sumiu na sombra da parede sem se despedir. O Kezess ficou mais um pouco na frente da tela, olhando para o círculo marcado no chão do vale de Alacrya, com a cara de quem estava lembrando de um laboratório queimado, há muito tempo, num lugar onde o Agrona ainda era bem-vindo.
+
+E o Arthur foi para a sala de comunicação. Sozinho. Com a Sylvie no ombro.
+
+Sentou na cadeira. Ligou o canal quatro.
+
+Às seis em ponto, a tela acendeu. E do outro lado apareceu um rosto amassado de sono, com o cabelo grudado de um lado e o rabo de cavalo torto do outro, e uma marca de travesseiro na bochecha.
+
+**Ellie:**
+
+— Você sabe que horas são?
+
+**Arthur:**
+
+— Seis.
+
+**Ellie:**
+
+— Seis da manhã, Arthur. Da manhã. O Laço nem desceu do telhado ainda.
+
+**Arthur:**
+
+— Eu sei. Desculpa.
+
+Ela esfregou o olho com o pulso. E parou. Porque olhou direito para a cara dele na tela.
+
+A Ellie tinha onze anos. Mas era irmã dele fazia onze anos. E conhecia aquela cara.
+
+**Ellie:**
+
+— O que aconteceu?
+
+O Arthur abriu a boca. E pensou em mentir. Em dizer que nada. Que estava com saudade. Que tinha acordado cedo e queria ouvir a voz dela.
+
+Ele já tinha mentido muito para a Ellie. Na outra vida, ele não tinha irmã. Nessa, ele tinha prometido para si mesmo, no branco da sala do tempo, no ano setenta e três, numa noite em que tinha sonhado com ela pequena, que não ia mentir para ela nunca mais.
+
+**Arthur:**
+
+— Eles sabem onde fica o refúgio.
+
+A Ellie ficou quieta.
+
+**Arthur:**
+
+— Eles vão mandar umas coisas. Coisas feias. Daqui a uns oito dias. No mesmo dia que eu tenho que estar em Etistin.
+
+A Ellie continuou quieta. Mas sentou mais reta na cama. E puxou o cobertor até o queixo, sem perceber.
+
+**Ellie:**
+
+— E a gente vai embora?
+
+**Arthur:**
+
+— As famílias vão. Para Epheotus. Para a casa da dona Myre. Você vai também.
+
+A Ellie olhou para ele pela tela.
+
+Depois olhou para o lado. Para alguma coisa fora da tela. O Arthur sabia o que era. A aljava pendurada no pé da cama. Com as flechas de treino. E uma flecha diferente, separada das outras, com a ponta vermelha.
+
+**Ellie:**
+
+— Oitenta e oito.
+
+**Arthur:**
+
+— O quê?
+
+**Ellie:**
+
+— Ontem. Eu acertei oitenta e oito de cem. O Laço disse que foi bom. Quer dizer, ele não disse. Ele balançou a cabeça. Mas o balanço era de bom.
+
+Ela olhou de volta para a tela.
+
+**Ellie:**
+
+— Faltam doze.
+
+**Arthur:**
+
+— Ellie...
+
+**Ellie:**
+
+— Você prometeu. Cem de cem, e o Slayer fala "Bom". Aí eu vou para a guerra. Você prometeu.
+
+**Arthur:**
+
+— Eu prometi que você ia para Etistin. Não que você ia ficar num vale esperando seiscentas coisas sem cara.
+
+A Ellie arregalou os olhos.
+
+**Ellie:**
+
+— Seiscentas?
+
+O Arthur fechou a boca. Tarde demais.
+
+A Ellie ficou olhando para ele. E aí, devagar, ela fez uma coisa que o Arthur não esperava.
+
+Ela sorriu. Um sorriso pequeno, torto, com medo por baixo. Mas um sorriso.
+
+**Ellie:**
+
+— Você não mentiu.
+
+**Arthur:**
+
+— Eu prometi que não ia.
+
+**Ellie:**
+
+— Eu sei. Eu só não achei que você ia lembrar.
+
+Ela soltou o cobertor.
+
+**Ellie:**
+
+— Vem aqui hoje. Fala com a vó Rinia. Ela sabe de alguma coisa. Ela está estranha faz três dias. Ontem ela fez bolo e não comeu nenhum pedaço. E ela sempre come o primeiro pedaço. Sempre.
+
+O Arthur ficou olhando para a irmã. Onze anos. Rabo de cavalo torto. Marca de travesseiro na cara.
+
+**Arthur:**
+
+— Eu chego às dez.
+
+**Ellie:**
+
+— Traz a Sylvie.
+
+**Sylvie (mentalmente):**
+
+*Diz pra ela que eu vou de qualquer jeito.*
+
+**Arthur:**
+
+— Ela vai de qualquer jeito.
+
+A Ellie riu. E desligou.
+
+O Arthur ficou sentado na sala de comunicação, olhando para a tela apagada. Do lado de fora, pela janela pequena, o céu sobre o mar começava a clarear, cinza e rosa.
+
+Oito dias.
+
+Ele abriu a mão direita. A marca escura estava quente. Os veios de prata pulsavam no mesmo ritmo do coração dele. Rápido.
+
+E ele lembrou da Rinia, sentada na cadeira dela na beira da janela, meses atrás, com a mão ossuda em cima daquela mesma marca. Dizendo que ela ia acordar quando alguém que ele amava precisasse de proteção. E ele não estivesse perto o bastante para proteger com as mãos.
+
+Ele fechou a mão.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+**Arthur (mentalmente):**
+
+*Eu sei, Sylv.*
+
+**Sylvie (mentalmente):**
+
+*Não. Escuta. Eu ia dizer que vou ficar com ela. No dia. Se você deixar.*
+
+O Arthur virou a cabeça para a raposa no ombro dele.
+
+A Sylvie estava olhando para ele com os olhos amarelos, sérios, sem piscar.
+
+**Sylvie (mentalmente):**
+
+*Você vai estar com o Slayer. Com a nave. Com todo mundo. Ela vai estar só com o Laço. Eu sou rápida. Eu abro portal. Eu viro dragão. Se as coisas sem cara chegarem antes de você, eu seguro.*
+
+O Arthur não respondeu.
+
+Porque ela tinha razão. E porque ele não queria que ela tivesse.
+
+**Arthur (mentalmente):**
+
+*A gente fala disso depois.*
+
+**Sylvie (mentalmente):**
+
+*A gente fala disso depois*, repetiu a Sylvie. *Você sempre diz isso quando eu tenho razão.*
+
+<!-- fim do capítulo 96 -->
+
+## Capítulo 97 — A vidente
+
+### Dez horas
+
+A nave pequena pousou na borda do campo de treino às dez menos dois.
+
+O Arthur desceu primeiro. A Sylvie desceu pulando do ombro dele antes de a rampa terminar de abrir, virou menina no ar, e caiu correndo na grama, de cabelo claro e roupa de escama, gritando o nome da Ellie. O Slayer desceu por último. Devagar. Olhando para as montanhas em volta, uma por uma, como se estivesse contando.
+
+O vale estava do jeito de sempre. Era isso que doía.
+
+O sol de dez horas batendo de lado nos picos. A neve brilhando lá em cima. A fumaça das chaminés das casas de pedra subindo reta, porque não tinha vento. O castelo velho no fundo, com a hera seca na parede norte e a janela da Ellie aberta. No campo, um grupo de soldados de farda escura correndo em volta, contando passo em voz alta. E no meio do campo, o Custode de armadura dourada, de joelhos para ficar da altura das crianças, mostrando para um menino de uns seis anos como segurar a lança de madeira sem prender o dedão.
+
+O menino olhou para a nave pequena. Depois para o Slayer. E deixou a lança cair.
+
+O Custode pegou a lança do chão, sem pressa, e colocou de volta na mão do menino.
+
+**Custode:**
+
+— Ele é dos nossos. Segura direito. Dedão para fora.
+
+O menino segurou. Mas continuou olhando para o Slayer, de boca aberta, até o Slayer passar.
+
+O Arthur ficou parado na beira do campo. Olhando para tudo aquilo.
+
+Oito dias.
+
+Ele tentou imaginar o campo daqui a oito dias. Com o círculo de trezentos metros aberto no ar em cima dele. Com as coisas sem cara caindo de dentro. E não conseguiu. A cabeça dele não deixava. Mostrava sempre o campo do jeito que estava agora, com o sol e o menino e a lança de madeira.
+
+**Doom Slayer:**
+
+— Não tenta.
+
+O Arthur virou.
+
+O Slayer estava do lado dele. Olhando para o campo também.
+
+**Doom Slayer:**
+
+— Imaginar. Não tenta. Você vai imaginar errado. E aí, no dia, vai ficar procurando o que imaginou em vez de olhar o que está lá.
+
+O Arthur ficou quieto um tempo.
+
+**Arthur:**
+
+— Você já fez isso? Imaginar errado?
+
+O Slayer não respondeu.
+
+Mas, depois de um tempo, virou o visor para as casas de pedra. Para as chaminés. Para uma janela onde uma mulher estendia roupa num varal.
+
+**Doom Slayer:**
+
+— Uma vez.
+
+Não disse mais nada. E o Arthur não perguntou.
+
+### A irmã
+
+A Ellie estava no campo dos alvos, atrás do castelo.
+
+O Arthur ouviu antes de ver. O barulho seco da corda. O barulho abafado da flecha batendo na palha. E a voz dela, baixinha, contando.
+
+**Ellie:**
+
+— Oitenta e nove.
+
+Ele virou a esquina do muro de pedra. E lá estava ela. De pé na marca dos trinta metros, de bota e calça de farda que a Alice tinha costurado menor, com a blusa de lã da mãe por cima. O arco puxado até a bochecha. A língua entre os dentes. A Boo deitada do lado, ocupando metade do campo, com a cabeça em cima das patas.
+
+E, no muro, de braços cruzados, de pé, como uma estátua preta com uma fita rosa amarrada no braço, o Laço.
+
+A Sylvie já estava sentada em cima da Boo, balançando as pernas.
+
+A Ellie soltou a corda.
+
+A flecha bateu no círculo vermelho do meio. Um dedo fora do centro.
+
+**Ellie:**
+
+— Noventa.
+
+Ela abaixou o arco. Virou. E viu o Arthur.
+
+Não correu. Não gritou. Não fez nada do que ela sempre fazia quando ele chegava. Só ficou parada, com o arco na mão, olhando para ele.
+
+**Ellie:**
+
+— Você chegou cedo.
+
+**Arthur:**
+
+— Dois minutos.
+
+**Ellie:**
+
+— Dois minutos é cedo.
+
+Ela pegou outra flecha da aljava. Encaixou. Virou de volta para o alvo.
+
+**Ellie:**
+
+— Eu não posso parar. Se eu parar, eu perco a contagem. E se eu perder a contagem, eu tenho que começar do zero. É a regra.
+
+**Arthur:**
+
+— Quem fez essa regra?
+
+**Ellie:**
+
+— Eu.
+
+Ela puxou a corda.
+
+O Arthur foi andando até ela. Devagar. Parou atrás dela, a um passo, do lado do ombro, do jeito que o pai fazia quando ensinava ele a segurar a espada de madeira em Ashber. Não disse nada.
+
+A Ellie soltou.
+
+A flecha bateu no branco. Do lado de dentro, mas no branco.
+
+Ela fechou os olhos.
+
+**Ellie:**
+
+— Droga.
+
+**Arthur:**
+
+— Noventa de noventa e um.
+
+**Ellie:**
+
+— Não conta assim. Conta acertos. Noventa acertos. Um erro. Se eu errar mais um, acabou, porque cem de cem quer dizer cem de cem. Eu não posso errar nenhum.
+
+**Arthur:**
+
+— Você já errou. Esse foi o erro.
+
+A Ellie abriu os olhos. Virou para ele.
+
+**Ellie:**
+
+— O quê?
+
+**Arthur:**
+
+— Se é cem de cem, e você já errou um, você não pode mais fazer cem de cem com essas cem flechas. Você tem que começar de novo.
+
+A Ellie ficou olhando para ele. Com a boca abrindo devagar.
+
+Do muro, o Laço descruzou os braços. E cruzou de novo. Que era a coisa mais próxima de rir que um Shadowkeeper fazia.
+
+**Ellie:**
+
+— Eu odeio você.
+
+**Arthur:**
+
+— Eu sei.
+
+**Ellie:**
+
+— Eu odeio você muito.
+
+**Arthur:**
+
+— Eu sei. Começa de novo.
+
+A Ellie bufou. Pegou a aljava. Contou as flechas que sobravam. Nove. Foi até o alvo, puxou as noventa e uma de volta, uma por uma, com raiva. Voltou para a marca. Encaixou a primeira.
+
+**Ellie:**
+
+— Um.
+
+Soltou. Centro.
+
+O Arthur ficou olhando para ela. Pensando que ela tinha acertado noventa de noventa e um com o irmão dizendo que ia vir uma guerra para a casa dela. E que ela tinha recomeçado do zero sem chorar.
+
+Ele não ia dizer isso para ela. Ela ia ficar convencida.
+
+**Arthur:**
+
+— Cadê a Rinia?
+
+**Ellie:**
+
+— Na cozinha. Fazendo outro bolo. Não come nenhum.
+
+**Ellie:**
+
+— Dois.
+
+### O bolo
+
+A cozinha do castelo velho era o lugar mais quente do vale.
+
+Tinha um fogão de ferro enorme num canto, com quatro bocas, sempre aceso. Uma mesa de madeira comprida no meio, riscada de faca, manchada de farinha. Uma janela pequena que dava para o campo dos alvos. E, numa cadeira de palha do lado da janela, com uma xícara de chá esfriando no colo e um bolo inteiro de maçã em cima da mesa, a Rinia.
+
+Ela não levantou quando o Arthur entrou. Não olhou para ele. Estava olhando pela janela, para o campo, para a Ellie.
+
+**Rinia:**
+
+— Senta, menino.
+
+O Arthur sentou. Na cadeira do outro lado da mesa. O bolo ficou entre os dois. Inteiro. Quente ainda. O cheiro de maçã e canela enchia a cozinha.
+
+**Rinia:**
+
+— Come um pedaço.
+
+**Arthur:**
+
+— Você não comeu.
+
+**Rinia:**
+
+— Eu não estou com fome. Come.
+
+O Arthur pegou a faca. Cortou um pedaço. Pequeno. Colocou num prato. Não comeu.
+
+A Rinia virou a cabeça, devagar, e olhou para ele pela primeira vez. Os olhos dela eram velhos. Mais velhos do que o resto do rosto. Cinza, quase brancos, com uma coisa no fundo que o Arthur nunca tinha conseguido ler, nem com o Realmheart.
+
+**Rinia:**
+
+— A Ellie te contou que eu estou estranha.
+
+**Arthur:**
+
+— Contou.
+
+**Rinia:**
+
+— Ela é esperta. Igual ao irmão. Só que ela fala mais.
+
+Ela pôs a xícara em cima da mesa.
+
+**Rinia:**
+
+— Faz três dias que eu vejo esse vale cair.
+
+O Arthur ficou parado.
+
+**Rinia:**
+
+— Não uma vez. Muitas. Cada vez que eu fecho o olho. Cada vez de um jeito. Às vezes cai de manhã. Às vezes de noite. Às vezes cai com neve. Às vezes com sol. Às vezes eu vejo as coisas sem cara entrando pelo campo. Às vezes pelo lago. Às vezes pelo telhado do castelo.
+
+Ela pegou o pedaço de bolo do prato do Arthur. Segurou na mão. Não comeu.
+
+**Rinia:**
+
+— Às vezes eu morro na primeira hora. Às vezes no fim. Às vezes eu não morro e fico velha demais para lembrar.
+
+**Arthur:**
+
+— Rinia...
+
+**Rinia:**
+
+— Deixa eu terminar. Eu estou velha. Se eu parar no meio, eu esqueço onde estava.
+
+Ela colocou o bolo de volta no prato.
+
+**Rinia:**
+
+— Em quase todas, a menina morre.
+
+O Arthur não se mexeu. Não respirou.
+
+Do lado de fora, pela janela pequena, veio o barulho da corda. E a voz da Ellie, baixinha.
+
+**Ellie:**
+
+— Sete.
+
+**Rinia:**
+
+— Em quase todas. Não em todas.
+
+O Arthur soltou o ar. Devagar. Pelos dentes.
+
+**Arthur:**
+
+— Em quantas ela não morre?
+
+**Rinia:**
+
+— Em uma.
+
+O Arthur ficou olhando para ela.
+
+**Arthur:**
+
+— Me conta essa.
+
+A Rinia balançou a cabeça. Devagar.
+
+**Rinia:**
+
+— Não posso, menino. Você sabe que não posso. Cada coisa que eu conto muda o que eu vi. Se eu contar tudo, aquela uma some, e eu fico com as outras.
+
+**Arthur:**
+
+— Então me conta o que você puder.
+
+A Rinia ficou quieta. Olhou pela janela de novo. A Ellie estava puxando a flecha do alvo, com a Boo atrás dela, empurrando ela com o focinho.
+
+**Rinia:**
+
+— Nas que ela vai embora, ela morre.
+
+O Arthur abriu a boca.
+
+**Rinia:**
+
+— Não em Epheotus. A dona Myre cuida bem. Ela morre depois. Porque as coisas sem cara não acham ninguém aqui, e o corte abre em outro lugar. Às vezes na Muralha. Às vezes numa cidade de elfos. E sempre num lugar onde tem alguém que ela ama. E ela volta correndo. Ela sempre volta correndo. Pelo portão de Epheotus, sem pedir para ninguém, com o arco nas costas. E chega tarde. E aí...
+
+Ela parou.
+
+**Rinia:**
+
+— Ela é sua irmã, menino. Ela não fica parada vendo alguém que ela ama morrer longe. Você ia ficar?
+
+O Arthur não respondeu. Não precisava.
+
+**Arthur:**
+
+— E na que ela fica?
+
+**Rinia:**
+
+— Na que ela fica, eu estou aqui. Nesta cadeira. Ela está naquele campo. A raposa está do lado dela. E tem um menino.
+
+**Arthur:**
+
+— Que menino?
+
+**Rinia:**
+
+— Um que acorda. Com uma fita rosa no pulso.
+
+O Arthur ficou parado.
+
+O Elijah. Dormindo no convés quatro da Infinity. Com a fita rosa que a Ellie tinha amarrado no pulso dele, três dias antes. Com alguma coisa dentro dele que o Agrona tinha dito que estava "acordando".
+
+**Arthur:**
+
+— O Elijah vai estar aqui?
+
+**Rinia:**
+
+— Eu não sei onde ele vai estar. Eu sei que ele acorda. E que, quando ele acorda, a menina está viva.
+
+Ela pegou a xícara de chá de novo. Bebeu um gole. Fez careta, porque estava fria.
+
+**Rinia:**
+
+— E sei mais uma coisa. Uma só. Depois eu paro, porque já falei demais, e minha cabeça está doendo.
+
+Ela olhou para ele.
+
+**Rinia:**
+
+— Na que ela vive, ela atira. Uma flecha. A última. E alguém que nunca fala diz uma palavra.
+
+O Arthur fechou os olhos.
+
+Cem de cem. E o Slayer fala "Bom".
+
+**Arthur:**
+
+— Você sabia. Desde a promessa.
+
+**Rinia:**
+
+— Eu vi o menino. A flecha. E a palavra. Não sabia o que era cada coisa até você fazer a promessa para ela, na semana passada, aqui no campo. Aí eu entendi. E não comi mais bolo.
+
+Ela olhou para o bolo inteiro na mesa.
+
+**Rinia:**
+
+— Bolo é para quando a gente está tranquila.
+
+### A decisão
+
+O Arthur ficou sentado na cozinha muito tempo depois de a Rinia fechar os olhos e encostar a cabeça na cadeira.
+
+Ela não estava dormindo. Ele sabia. Estava vendo. Ou tentando não ver.
+
+Pela janela pequena, ele ouvia a contagem.
+
+**Ellie:**
+
+— Vinte e dois.
+
+**Ellie:**
+
+— Vinte e três.
+
+O Arthur olhou para a mão direita. A marca escura estava quente. Ele fechou a mão. Abriu.
+
+Ele tinha vivido duas vidas. Na primeira, tinha sido rei. Tinha mandado gente para a morte com uma assinatura num papel. Tinha decidido quem vivia e quem morria numa sala com mapas na parede, e depois ido jantar. Tinha aprendido a fazer conta com gente. Quantos perdemos aqui para ganhar ali.
+
+Na segunda, tinha aprendido a não fazer mais essa conta. Ou tinha achado que tinha aprendido. Com a Alice. Com o Reynolds. Com a Ellie. Com a Baluarte, onde o Slayer nunca, nunca deixava ninguém para trás.
+
+E agora estava sentado numa cozinha quente, com cheiro de bolo de maçã, fazendo a conta de novo. Com a irmã dele.
+
+**Doom Slayer:**
+
+— Você está fazendo conta.
+
+O Arthur levantou a cabeça. O Slayer estava parado na porta da cozinha. O capacete quase batendo no batente.
+
+Ele não tinha ouvido ele chegar. Nunca ouvia.
+
+**Arthur:**
+
+— Estou.
+
+**Doom Slayer:**
+
+— Para.
+
+**Arthur:**
+
+— Eu não sei como parar.
+
+O Slayer entrou. Olhou para a Rinia, de olhos fechados na cadeira. Olhou para o bolo inteiro. Depois puxou a cadeira da ponta da mesa, que rangeu com o peso da armadura, e sentou. Do lado do Arthur.
+
+**Doom Slayer:**
+
+— A vidente te disse em qual a menina vive.
+
+**Arthur:**
+
+— Disse.
+
+**Doom Slayer:**
+
+— Então não tem conta. Tem um caminho. Você anda nele.
+
+O Arthur riu. Sem graça nenhuma.
+
+**Arthur:**
+
+— É fácil para você falar.
+
+O Slayer virou o visor para ele.
+
+E ficou olhando. Muito tempo. Tanto tempo que o Arthur desviou os olhos primeiro.
+
+**Doom Slayer:**
+
+— Não.
+
+Só isso. Não. Não é fácil.
+
+O Arthur lembrou da janela com o varal. Da mulher estendendo roupa. Do "uma vez".
+
+**Arthur:**
+
+— Desculpa.
+
+O Slayer não respondeu. Mas não levantou da cadeira.
+
+E os dois ficaram ali, sentados na cozinha da Rinia, com o bolo inteiro entre eles, ouvindo a contagem pela janela.
+
+**Ellie:**
+
+— Trinta e um.
+
+### Contar para ela
+
+A Ellie estava na flecha quarenta e quatro quando o Arthur saiu do castelo.
+
+Ela viu ele chegando pelo canto do olho. E não parou.
+
+**Ellie:**
+
+— Quarenta e quatro.
+
+Centro.
+
+**Ellie:**
+
+— A vó Rinia falou?
+
+**Arthur:**
+
+— Falou.
+
+**Ellie:**
+
+— E?
+
+**Arthur:**
+
+— Você fica.
+
+A Ellie parou com a flecha quarenta e cinco encaixada. A corda meio puxada. Não virou.
+
+**Ellie:**
+
+— Fico?
+
+**Arthur:**
+
+— Fica. Aqui. No vale. Com a Rinia. Com o Laço. Com a Boo.
+
+Ele parou.
+
+**Arthur:**
+
+— Com a Sylvie.
+
+Do outro lado do campo, em cima da Boo, a Sylvie levantou a cabeça de um pulo.
+
+**Sylvie (mentalmente):**
+
+*Sério?*
+
+**Arthur (mentalmente):**
+
+*Sério. Você tinha razão. Eu odeio quando você tem razão.*
+
+**Sylvie (mentalmente):**
+
+*Eu sei, papai. Eu sei.*
+
+A Ellie continuou de costas. Com a corda meio puxada.
+
+**Ellie:**
+
+— Por quê? De manhã você queria me mandar para a dona Myre.
+
+O Arthur parou do lado dela. A um passo. Do lado do ombro.
+
+**Arthur:**
+
+— Porque a Rinia viu. E porque você ia voltar correndo.
+
+A Ellie ficou quieta.
+
+**Arthur:**
+
+— Você ia. Não ia?
+
+A Ellie não respondeu. Mas a corda tremeu na mão dela.
+
+**Ellie:**
+
+— Se fosse a mãe... Ou o pai... Ou você...
+
+**Arthur:**
+
+— Eu sei.
+
+**Ellie:**
+
+— Eu ia.
+
+**Arthur:**
+
+— Eu sei. Eu também ia.
+
+A Ellie soltou a corda.
+
+A flecha bateu no centro. Bem no meio. Tão no meio que rachou a flecha trinta e oito, que já estava lá.
+
+Ela abaixou o arco. Virou. Os olhos estavam molhados, mas ela não chorou. Ela tinha onze anos e era teimosa demais para chorar na frente do Laço.
+
+**Ellie:**
+
+— Quarenta e cinco.
+
+**Arthur:**
+
+— Quarenta e cinco.
+
+**Ellie:**
+
+— Você vai estar em Etistin.
+
+**Arthur:**
+
+— Vou.
+
+**Ellie:**
+
+— E se as coisas chegarem aqui...
+
+**Arthur:**
+
+— Eu venho.
+
+**Ellie:**
+
+— Como? Etistin é longe.
+
+O Arthur olhou para trás. Para a nave pequena na borda do campo. Para o céu azul em cima das montanhas, onde, muito alto, a três mil metros, uma coisa enorme e cinza estava parada, invisível de tão longe.
+
+**Arthur:**
+
+— O Shockwave está fazendo uma conta.
+
+**Ellie:**
+
+— Que conta?
+
+**Arthur:**
+
+— Quanto tempo a nave leva de lá até aqui. Ele disse vinte e oito minutos. O Slayer mandou fazer em menos.
+
+A Ellie arregalou os olhos.
+
+**Ellie:**
+
+— E ele consegue?
+
+O Arthur pensou no olho vermelho do Shockwave piscando duas vezes. "Vou ver o que dá."
+
+**Arthur:**
+
+— Ele nunca disse que não conseguia.
+
+A Ellie ficou olhando para ele. Depois, de repente, sem aviso, largou o arco no chão e se jogou nele. Os braços em volta da cintura. A cara enfiada na camisa. Apertando.
+
+O Arthur abraçou ela de volta. Com a mão direita na cabeça dela. A da marca escura.
+
+E a marca, pela primeira vez desde que o Wren tinha apertado ela na palma dele, ficou fria.
+
+Não quente. Fria. Como uma pedra no fundo de um rio. Por um segundo.
+
+Depois voltou a ficar quente.
+
+O Arthur olhou para a mão. Não disse nada.
+
+Do muro, o Laço descruzou os braços. E não cruzou de novo.
+
+### A mãe
+
+O Arthur ligou para a Muralha às duas da tarde. Do quarto vazio de hóspedes do castelo velho, com a porta fechada e a Sylvie do lado de fora, sentada na escada, de guarda, do jeito que ela mesma tinha inventado.
+
+A Alice atendeu no segundo toque. Como se estivesse esperando com o comunicador na mão.
+
+**Alice:**
+
+— Arthur.
+
+**Arthur:**
+
+— Oi, mãe.
+
+**Alice:**
+
+— Você está no refúgio. Eu vejo a parede atrás de você. É o quarto de hóspedes. Tem a mancha de umidade em cima da cama.
+
+O Arthur virou a cabeça. Tinha. Ele nunca tinha reparado.
+
+**Arthur:**
+
+— Tem.
+
+**Alice:**
+
+— O que aconteceu?
+
+Ele contou. Tudo. Do jeito que tinha contado para a Ellie. Sem mentir. O papel da Seris. As carroças. As coisas sem cara. O círculo de trezentos metros. O mesmo dia de Etistin. A Rinia. As versões. A uma.
+
+A Alice ouviu tudo sem interromper. Do outro lado, o Arthur via o quarto dela na torre leste da Muralha. A janela estreita. A cama do pai, vazia, porque o Reynolds estava na enfermaria, sentado do lado do Adam, como fazia toda tarde.
+
+Quando ele terminou, a Alice ficou quieta um tempo.
+
+**Alice:**
+
+— Eu vou para aí.
+
+**Arthur:**
+
+— Não.
+
+**Alice:**
+
+— Arthur...
+
+**Arthur:**
+
+— Mãe. Não. A Rinia viu. Se a Ellie sair, alguém morre longe e ela volta correndo. Se você vier, a Muralha fica sem a única curandeira que o Adam deixa encostar na perna dele. E se as coisas sem cara abrirem o corte na Muralha em vez de aqui, eu preciso que você esteja aí. Com o pai. Com os Chifres. Com o Grandão e o Pequeno.
+
+A Alice ficou olhando para ele pela tela.
+
+**Alice:**
+
+— Você está falando igual ao seu pai quando ele não quer que eu discuta.
+
+**Arthur:**
+
+— Eu aprendi com ele.
+
+A Alice riu. Um riso curto, molhado, que virou outra coisa no meio.
+
+**Alice:**
+
+— Ela vai ficar bem?
+
+O Arthur pensou na Rinia. "Em uma."
+
+**Arthur:**
+
+— Eu vou fazer ela ficar bem.
+
+**Alice:**
+
+— Não foi isso que eu perguntei.
+
+**Arthur:**
+
+— Eu sei, mãe. É o que eu posso responder.
+
+A Alice fechou os olhos. Abriu.
+
+**Alice:**
+
+— Então faz.
+
+E desligou antes de chorar na frente dele.
+
+### Os que vão
+
+À tarde, o vale começou a esvaziar.
+
+Não de uma vez. Devagar. O Price tinha mandado fazer devagar, para quem estivesse olhando de longe achar que era só gente indo e vindo. As mulheres dos soldados fizeram as malas com o que cabia num saco. As crianças levaram os brinquedos. Os velhos levaram os cobertores. A cozinheira do refeitório levou a panela grande, porque disse que em Epheotus ninguém sabia fazer sopa direito, e ninguém teve coragem de discutir.
+
+O portão de Epheotus só ia abrir na noite seguinte. Mas o Windsom já estava no vale. De túnica cinza, sem asa nenhuma à mostra, encostado no muro do castelo, com uma lista na mão, conferindo os nomes.
+
+O Custode de armadura dourada juntou as crianças no campo. Trinta e uma. Sentou na grama, de novo, para ficar da altura delas.
+
+**Custode:**
+
+— Vocês vão viajar. Para um lugar com dragões.
+
+As crianças arregalaram os olhos.
+
+**Menino:**
+
+— Dragões de verdade?
+
+**Custode:**
+
+— De verdade. Eles vão parecer gente. Mas são dragões. Se algum for chato com vocês, falem comigo quando eu for buscar vocês.
+
+**Menina:**
+
+— E você vem?
+
+O Custode ficou quieto um momento.
+
+**Custode:**
+
+— Eu fico. Alguém tem que guardar o campo. Senão quem vai ensinar vocês a segurar a lança quando voltarem?
+
+O menino de seis anos, o do dedão, levantou a mão.
+
+**Menino:**
+
+— Eu posso levar a lança?
+
+O Custode olhou para a lança de madeira na mão do menino. Para o dedão, que estava, finalmente, para fora.
+
+**Custode:**
+
+— Pode. Treina lá. Todo dia. Dedão para fora.
+
+O menino abraçou a lança contra o peito.
+
+E o Arthur, que estava passando pela borda do campo com o Slayer, parou. E ficou olhando. Para o gigante de ouro sentado na grama. Para as trinta e uma crianças em volta dele. Para a lança de madeira.
+
+**Arthur:**
+
+— Os Custodes não baixam a cabeça para ninguém. Só para o Imperador.
+
+**Doom Slayer:**
+
+— Não.
+
+**Arthur:**
+
+— Ele está sentado na grama.
+
+**Doom Slayer:**
+
+— Sentar não é baixar a cabeça.
+
+O Arthur pensou nisso um tempo.
+
+Quando chegaram no muro do castelo, o Windsom levantou os olhos da lista.
+
+**Windsom:**
+
+— General.
+
+**Arthur:**
+
+— Windsom. Quantos?
+
+**Windsom:**
+
+— Duzentos e catorze nomes. Trinta e uma crianças. Uma panela.
+
+Ele olhou para a lista de novo.
+
+**Windsom:**
+
+— E seis nomes que não estão aqui. Os da guarda do senhor Kezess. Eles chegam com o portão, amanhã à noite, e sobem para os picos antes de o portão fechar. Eu escolhi os seis. O mais novo tem novecentos anos. Nenhum deles fala muito.
+
+**Arthur:**
+
+— Eles sabem o que vão enfrentar?
+
+O Windsom fechou a lista.
+
+**Windsom:**
+
+— Eles sabem que vão guardar a neta do senhor Kezess. E a menina que chamou a senhora Myre de dona. Para um dragão da guarda, general, isso é motivo suficiente para não perguntar o resto.
+
+Ele inclinou a cabeça. De leve. Para o Arthur. E depois, um pouco mais fundo, para o Slayer.
+
+O Slayer não inclinou de volta. Mas parou. Um segundo. Na frente do asura.
+
+E o Windsom, que tinha servido o senhor dos dragões por mais tempo do que Dicathen tinha nome, entendeu que aquele segundo valia mais do que qualquer reverência.
+
+E foram embora, os dois, pelo caminho de pedra, enquanto atrás deles, no campo, a voz da Ellie continuava contando.
+
+**Ellie:**
+
+— Sessenta e um.
+
+<!-- fim do capítulo 97 -->
+
+## Capítulo 98 — Etistin
+
+### A cidade branca
+
+Etistin era a cidade mais bonita de Dicathen. O Arthur tinha achado isso na primeira vida, quando viu num livro de geografia que o tutor dos Leywin trazia de Xyrus. Tinha achado de novo na segunda, quando desceu da Infinity pela primeira vez no porto, depois da sala do tempo. E achou de novo naquela tarde, olhando pela janela larga do convés três, enquanto a nave descia devagar sobre a baía.
+
+Era branca. Toda. As casas, os muros, as torres, as escadas que subiam do porto até o palácio no alto da colina, tudo de pedra clara, quase da cor da areia da praia. Os telhados eram azuis. As janelas tinham flor. E o mar, embaixo, era de um verde que não existia em mais nenhum lugar do continente, porque a baía era rasa e o fundo era de areia branca, e a luz batia no fundo e voltava.
+
+E em cima de tudo isso, agora, tinha a guerra.
+
+O Arthur via daqui. As muralhas novas na beira do porto, de pedra cinza, levantadas pelos magos de terra nas últimas três semanas, feias e grossas, cortando a vista do mar. Os canhões de mana nas torres do farol. As tendas brancas dos soldados de Sapin no campo atrás da praia, em fileiras, até onde a vista alcançava. E, no meio delas, em quadrados perfeitos, as tendas cinza dos Space Marines.
+
+Seis quadrados. Seis capítulos. Seis mil homens que não dormiam como os outros, não comiam como os outros, e que, quando passavam pela rua do porto, faziam as crianças de Etistin pararem de brincar e ficarem olhando com a boca aberta.
+
+**Sylvie (mentalmente):**
+
+*Está diferente da última vez.*
+
+**Arthur (mentalmente):**
+
+*Está.*
+
+**Sylvie (mentalmente):**
+
+*Da última vez tinha navio na praia. Agora tem muro.*
+
+**Arthur (mentalmente):**
+
+*Da última vez eram trinta e dois navios.*
+
+A Sylvie ficou quieta. Ela sabia o número de agora.
+
+A nave parou a duzentos metros acima do porto. A rampa do convés de carga abriu. E o Arthur desceu na nave pequena com o Slayer, a 141 e a Sylvie, direto para o pátio do palácio, onde o Virion estava esperando de braços cruzados, com o Aldir atrás dele e os três olhos do asura abertos.
+
+### O avô
+
+**Virion:**
+
+— Chegou cedo.
+
+**Arthur:**
+
+— Uma hora.
+
+**Virion:**
+
+— Uma hora é cedo.
+
+O Arthur quase riu. A Ellie tinha dito a mesma coisa de manhã, com dois minutos.
+
+O Virion estava mais velho. Fazia duas semanas que o Arthur não via ele pessoalmente, desde a festa da vitória do sul, e nesse tempo o velho elfo tinha ganhado umas rugas novas em volta dos olhos e perdido peso no rosto. Mas a postura era a mesma. Reta. Firme. A de quem tinha sido comandante a vida inteira e ia morrer comandando.
+
+**Virion:**
+
+— A Tessia me ligou. Ontem à noite. Do convés onde vocês colocaram o time dela.
+
+**Arthur:**
+
+— O convés oito. Eles gostaram.
+
+**Virion:**
+
+— Ela me contou da farda. Da linha verde. Do... da equipe. TANGO.
+
+Ele falou "TANGO" como quem fala uma palavra numa língua que não conhece.
+
+**Virion:**
+
+— Ela disse que está feliz.
+
+**Arthur:**
+
+— Está.
+
+O Virion olhou para ele um tempo. Depois olhou para o Slayer, parado um passo atrás do Arthur, como sempre.
+
+**Virion:**
+
+— Eu pedi para ela vir para Etistin. Para ficar comigo. No palácio. Eu disse que ia precisar dela do meu lado, no dia.
+
+**Arthur:**
+
+— E ela?
+
+**Virion:**
+
+— Ela disse que já tinha um comandante.
+
+O velho elfo balançou a cabeça. Devagar. Mas tinha alguma coisa no canto da boca dele que não era bem tristeza.
+
+**Virion:**
+
+— A neta do comandante das forças de Dicathen disse que tinha outro comandante. Eu devia ficar ofendido.
+
+**Arthur:**
+
+— Você está?
+
+**Virion:**
+
+— Estou orgulhoso. É pior.
+
+Ele descruzou os braços. E virou para o palácio.
+
+**Virion:**
+
+— Vem. Todo mundo está esperando. E o Blaine está nervoso desde manhã. Quer saber onde a sua nave vai estar no dia.
+
+O Arthur parou.
+
+**Arthur:**
+
+— Ele perguntou isso?
+
+**Virion:**
+
+— Três vezes. Para mim. Para o Bairon. E para o capitão do porto, que nem sabe o que é a sua nave.
+
+O Arthur não disse nada. Mas, do lado dele, sem virar a cabeça, o Slayer descruzou os braços.
+
+### A sala de guerra
+
+A sala de guerra do palácio de Etistin ficava no último andar da torre leste. Era redonda, de teto alto, com janelas para os quatro lados e uma mesa de pedra branca no meio, do tamanho de um barco, com o mapa da costa entalhado em cima.
+
+Estavam todos lá.
+
+O rei Blaine Glayder e a rainha Priscilla, de pé do lado norte da mesa, em roupa de corte, ele com a coroa fina de prata e ela com um vestido azul-escuro e as mãos juntas na frente do corpo. O rei Alduin e a rainha Merial, de Elenoir, do lado sul. As Lanças: a Varay, de branco, com o gelo subindo pelos dedos sem ela perceber; o Bairon, de vermelho, com o braço ainda meio duro da costela quebrada pelo chute do Slayer tantos meses antes; a Aya, encostada na janela, com a capa de viagem limpa dessa vez; a Mica, sentada numa cadeira alta demais para ela, balançando as pernas, com o martelo apoiado no joelho; e a Alea Triscan, de pé, com o braço esquerdo numa tipoia, que o Arthur só tinha visto de longe até então.
+
+E, do lado leste, perto da porta, os mestres dos capítulos.
+
+Seis homens enormes, de armadura de cores diferentes, com o capacete debaixo do braço. Um de azul-escuro com bordas douradas. Um de vermelho-sangue. Um de branco com uma cruz preta no ombro. Um de amarelo e preto. Um de verde-escuro, que não era o capítulo verde do refúgio, mas outro, mais velho, com uma serpente pintada no peito. E um de preto, com uma caveira prateada na ombreira, que não falou com ninguém a reunião inteira.
+
+O Optimus estava do lado deles. Abaixado, porque nem aquele teto era alto o bastante.
+
+O Arthur entrou com o Slayer, o Price e a Sylvie. Na parede de trás, sem ninguém dizer nada, a QUEBEC entrou em fila e ficou de pé, encostada na pedra. A Kathyln no meio deles. De farda escura. Com o cabelo preto preso.
+
+A rainha Priscilla viu a filha. E as mãos dela, juntas na frente do corpo, apertaram uma na outra.
+
+O Arthur viu isso. Não pensou nada ainda. Só viu.
+
+**Virion:**
+
+— O general Leywin.
+
+Ninguém aplaudiu. Não era esse tipo de sala. Mas todo mundo endireitou as costas. Até a Mica parou de balançar as pernas.
+
+O Arthur foi até a mesa. Pôs a mão em cima da pedra. E falou.
+
+### O plano
+
+**Arthur:**
+
+— Trezentos e quarenta navios. Saem dos portos do sul de Alacrya daqui a quatro dias. Chegam aqui daqui a sete. Talvez oito, se o vento mudar. A gente sabe disso por uma fonte que eu não vou dizer qual é.
+
+O Blaine abriu a boca. O Virion olhou para ele. Ele fechou.
+
+**Arthur:**
+
+— Trezentos e quarenta navios não cabem na baía. Cabem no máximo cento e vinte de uma vez. Então eles vão vir em ondas. A primeira tenta a praia, para tomar a areia e montar a cabeça de ponte. A segunda vem duas horas depois, com os magos pesados. A terceira traz as Foices.
+
+**Bairon:**
+
+— Quantas Foices?
+
+**Arthur:**
+
+— A gente acha que duas. A Cadell e a Melzri. As outras estão ocupadas.
+
+Ele não disse com o quê. A Varay olhou para ele. Ela tinha percebido que ele não disse.
+
+**Arthur:**
+
+— A primeira onda a gente deixa chegar. A praia está minada pelos magos de terra do Bairon. Quando a primeira linha pisar na areia molhada, a areia vira lama até a cintura. Os canhões do farol atiram em quem ficar preso. Os Space Marines seguram a duna.
+
+Ele olhou para os seis mestres de capítulo.
+
+**Arthur:**
+
+— Os senhores conhecem esse tipo de guerra melhor do que eu.
+
+O de preto, com a caveira prateada, inclinou a cabeça um centímetro. Não disse nada.
+
+**Arthur:**
+
+— A segunda onda é das Lanças. A Varay congela a baía na frente dos navios grandes. Eles não chegam na praia. Os magos pesados ficam presos no gelo, a quinhentos metros, sem alcance. O Bairon queima o que tentar atravessar o gelo. A Aya fica nas pedras do sul, com os arqueiros elfos, e mata qualquer mago que tentar derreter o gelo.
+
+**Aya:**
+
+— E a Mica?
+
+**Mica:**
+
+— A Mica fica com os túneis.
+
+Todo mundo olhou para ela.
+
+**Mica:**
+
+— Os túneis de Ashber chegavam até embaixo do porto. A Mica fechou. Mas a Mica não confia que eles não abriram outros. A Mica vai ficar embaixo da cidade. Escutando a pedra.
+
+O Arthur olhou para ela. Depois balançou a cabeça.
+
+**Arthur:**
+
+— A Mica fica com os túneis.
+
+**Alea:**
+
+— E eu?
+
+O Arthur olhou para o braço na tipoia.
+
+**Arthur:**
+
+— Você fica no palácio. Com o comandante. Se alguma coisa passar pela praia, pelo gelo e pelas Lanças, você é a última coisa entre ela e o Virion.
+
+A Alea apertou a boca. Não gostou. Mas não discutiu.
+
+**Arthur:**
+
+— A terceira onda é minha. Quando as Foices descerem, eu desço. Com a Baluarte.
+
+**Blaine:**
+
+— Com a nave.
+
+O Arthur virou a cabeça para ele.
+
+O rei Blaine estava inclinado para a frente, com as duas mãos na mesa de pedra. O rosto estava calmo. A voz estava calma. Mas o Arthur, que tinha passado cem anos lendo doze Shadowkeepers ao mesmo tempo, viu a veia do pescoço dele bater rápido demais.
+
+**Blaine:**
+
+— A nave vai estar aqui. Em cima da baía. Durante tudo.
+
+**Arthur:**
+
+— A nave vai estar onde eu estiver.
+
+**Blaine:**
+
+— E você vai estar aqui.
+
+**Arthur:**
+
+— Eu sou o general das forças de Dicathen, Majestade. Etistin é onde a guerra vai estar.
+
+Não era uma resposta. O Arthur sabia que não era. E o Blaine sabia também. Mas o rei balançou a cabeça devagar, como quem aceita. E se endireitou. E tirou as mãos da mesa.
+
+E a rainha Priscilla, do lado dele, olhou para a parede de trás. Para a filha. Rápido. Meio segundo.
+
+A Kathyln não olhou de volta. Estava olhando para o chão.
+
+### O que ele não disse
+
+A reunião durou mais duas horas. Mapas. Números. Quantos arqueiros em cada torre. Quantos curandeiros em cada tenda. Onde ficavam os feridos. Onde ficavam os mortos. O Price falou da artilharia. O Optimus falou dos Autobots, que iam ficar na segunda linha, atrás da duna, como a parede que ninguém atravessava. O mestre de azul com bordas douradas falou com uma voz tão calma e tão organizada que até o Bairon parou de discutir para ouvir.
+
+Quando acabou, o sol estava se pondo no mar. A sala ficou vermelha e dourada, e as sombras das pessoas ficaram compridas no chão de pedra.
+
+Todo mundo foi saindo. Os reis primeiro. Depois as Lanças. Depois os mestres de capítulo, um de cada vez, abaixando a cabeça para passar pela porta. O Blaine saiu sem olhar para trás. A Priscilla saiu atrás dele, com as mãos juntas.
+
+O último mestre de capítulo a sair foi o de preto. O da caveira prateada na ombreira. O que não tinha falado nada a reunião inteira.
+
+Ele parou na porta. Virou. E olhou para o Arthur. Não para o Slayer, nem para o Optimus. Para o Arthur.
+
+**Mestre de preto:**
+
+— General.
+
+A voz era baixa e grave, como pedra arrastando em pedra.
+
+**Arthur:**
+
+— Mestre.
+
+**Mestre de preto:**
+
+— O senhor disse que nós conhecemos esse tipo de guerra melhor que o senhor.
+
+**Arthur:**
+
+— Conhecem.
+
+**Mestre de preto:**
+
+— Conhecemos. Por isso eu vou dizer uma coisa que os outros cinco não vão dizer, porque são educados.
+
+Ele olhou para o lado norte da mesa. Para o lugar vazio onde o rei Blaine tinha estado.
+
+**Mestre de preto:**
+
+— Em dez mil anos, o Imperium perdeu mais mundos por uma porta aberta por dentro do que por todos os exércitos que vieram de fora. Guarde as portas, general. Todas. Principalmente as que têm coroa.
+
+E saiu. Abaixando a cabeça para passar.
+
+O Arthur ficou olhando para a porta fechada.
+
+**Price:**
+
+— Simpático, ele.
+
+**Arthur:**
+
+— Ele está certo.
+
+**Price:**
+
+— Eu sei, filho. Os chatos quase sempre estão.
+
+E foi embora também, acendendo o charuto no corredor.
+
+
+A Varay ficou.
+
+Ela esperou a porta fechar. Depois foi até a janela oeste, onde o Arthur estava olhando para o mar, e parou do lado dele. O gelo nos dedos dela tinha subido até o pulso.
+
+**Varay:**
+
+— As outras Foices estão ocupadas com o quê?
+
+O Arthur não respondeu logo.
+
+**Varay:**
+
+— Você não disse. Você falou de tudo. Até de quantos baldes de água tem em cada tenda de curandeiro. E não disse com o que as outras Foices estão ocupadas.
+
+O Arthur olhou para ela. A Varay Aurae. A Lança de Sapin. A mulher que tinha congelado metade de um exército em Slore. Que não sorria. Que não perdia tempo.
+
+Ele contou.
+
+O refúgio. As carroças. As coisas sem cara. O círculo de trezentos metros. O mesmo dia. A Ellie. Não contou da Rinia. Isso era da Rinia.
+
+A Varay ouviu tudo sem mexer o rosto. Quando ele terminou, o gelo nos dedos dela tinha descido de volta até as unhas.
+
+**Varay:**
+
+— E você não disse isso na mesa porque o rei Blaine perguntou três vezes onde a sua nave vai estar.
+
+**Arthur:**
+
+— Você também percebeu.
+
+**Varay:**
+
+— Eu sou Lança de Sapin há dezenove anos, general. Eu percebo quando o rei de Sapin está com medo. Ele estava com medo hoje. Não da guerra. De outra coisa.
+
+Ela olhou para o mar.
+
+**Varay:**
+
+— Se o vale precisar de você no dia...
+
+**Arthur:**
+
+— Eu vou ter que sair. Com a nave. Com todo mundo.
+
+**Varay:**
+
+— Eu sei. Eu ouvi você dizer "a nave vai estar onde eu estiver". Não foi para o rei. Foi para você mesmo.
+
+Ela virou para ele.
+
+**Varay:**
+
+— Vai.
+
+O Arthur ficou olhando para ela.
+
+**Varay:**
+
+— Se o vale precisar, vai. Não pensa em Etistin. Etistin tem quatro Lanças, seis capítulos, e um velho elfo que comanda guerra desde antes de você nascer nas duas vidas. A gente segura.
+
+**Arthur:**
+
+— Você não sabe quanto tempo.
+
+**Varay:**
+
+— Não. Mas sei que a gente segura.
+
+Ela olhou para a mão dele. A direita. A da marca escura.
+
+**Varay:**
+
+— Minha irmã mais nova morreu quando eu tinha catorze anos. Num ataque de bestas, numa vila na beira da Clareira. Eu estava em Xyrus, na academia, estudando. Me avisaram três dias depois.
+
+Ela não mudou a voz. Nada. Falava do mesmo jeito que falava dos baldes de água.
+
+**Varay:**
+
+— Se eu soubesse antes, eu tinha ido. Nem que tivesse que deixar a academia inteira pegando fogo. Vai, general. A gente segura.
+
+E saiu da sala. Sem esperar resposta.
+
+O Arthur ficou na janela. Com o sol afundando no mar verde.
+
+**Sylvie (mentalmente):**
+
+*Eu gosto dela.*
+
+**Arthur (mentalmente):**
+
+*Eu também.*
+
+**Sylvie (mentalmente):**
+
+*Ela nunca sorri.*
+
+**Arthur (mentalmente):**
+
+*Ela sorriu agora. Por dentro.*
+
+**Sylvie (mentalmente):**
+
+*Como você sabe?*
+
+**Arthur (mentalmente):**
+
+*O gelo desceu.*
+
+### A Kathyln
+
+Ela estava esperando no corredor.
+
+De costas para a parede, do lado da porta da sala de guerra, sozinha. A QUEBEC tinha descido. O sargento Rourke tinha ficado no fim do corredor, de longe, de guarda, sem perguntar nada.
+
+Quando o Arthur saiu, ela desencostou da parede. E não disse nada. Ficou olhando para ele. Com o rosto branco. Com a boca apertada.
+
+O Arthur conhecia a Kathyln desde Xyrus. Desde os treze anos. A princesa que não falava alto. Que sempre pensava duas vezes antes de abrir a boca e três antes de pedir alguma coisa. Que tinha entrado na equipe dele sem pedir permissão para o pai. Que tinha ficado dentro de uma parede de pedra em Vildorial por seis horas sem reclamar uma vez.
+
+Ele nunca tinha visto ela com aquela cara.
+
+**Arthur:**
+
+— Kathyln.
+
+**Kathyln:**
+
+— Posso falar com você? Não aqui.
+
+O Arthur olhou para o Slayer. O Slayer olhou para o corredor. Para as portas fechadas. Para as janelas. Depois andou até a escada e ficou lá, de costas, a cinco metros. Perto o bastante para chegar em meio segundo. Longe o bastante para não ouvir. Do jeito dele.
+
+A Kathyln esperou. Depois falou baixo. Tão baixo que o Arthur teve que chegar perto.
+
+**Kathyln:**
+
+— Anteontem eu vim ver os meus pais. O Price deixou. Eu cheguei de noite, sem avisar, porque queria fazer surpresa para a minha mãe. Ela gosta de surpresa. Gostava, quando eu era pequena.
+
+Ela parou. Engoliu.
+
+**Kathyln:**
+
+— Eu subi pela escada dos criados, porque era mais rápido. E a porta do quarto dela estava aberta. Um pouco. E ela estava na lareira. Sozinha. Queimando papel.
+
+**Arthur:**
+
+— Que papel?
+
+**Kathyln:**
+
+— Cartas. Muitas. Ela tirava de uma caixa de madeira, lia cada uma de novo, rápido, e jogava no fogo. Uma por uma. E chorava. Sem barulho. Do jeito que ela chorava quando o meu avô morreu.
+
+Ela apertou as mãos uma na outra. Do mesmo jeito que a mãe tinha apertado na sala de guerra.
+
+**Kathyln:**
+
+— Eu ia entrar. Ia perguntar o que era. Aí uma das cartas caiu do lado da lareira. Fora do fogo. E ela não viu. E eu vi o lacre.
+
+**Arthur:**
+
+— De que cor?
+
+**Kathyln:**
+
+— Preto. Cera preta. Com um desenho em cima. Uma cobra. Com chifres.
+
+O Arthur não se mexeu.
+
+O brasão dos Vritra. Ele tinha visto em Taegrin Caelum, nas fotos dos drones. No papel da carta da Seris, no lago de Vildorial. Na ombreira do Uto morto.
+
+**Kathyln:**
+
+— Eu não entrei. Eu desci a escada dos criados de volta e voltei para a nave e não dormi. E ontem eu achei que estava louca. Que podia ser outra coisa. Uma carta velha. Da guerra. Uma coisa que a minha mãe guardava. Aí hoje, na sala...
+
+**Arthur:**
+
+— O seu pai perguntou da nave.
+
+**Kathyln:**
+
+— Três vezes. Eu contei. E a minha mãe olhou para mim. E eu sei aquele olhar, Arthur. É o olhar de quando ela vai fazer alguma coisa que acha que é por mim. E que eu não vou gostar.
+
+Ela levantou os olhos. Estavam secos. Ela não ia chorar. Era Glayder demais para isso.
+
+**Kathyln:**
+
+— Eu não sei o que eles fizeram. Eu não quero saber. Mas eu sei que eu preciso que você saiba. Porque se for o que eu acho que é, e eu não contar, e alguém morrer no dia...
+
+Ela parou. Não conseguiu terminar.
+
+O Arthur pôs a mão no ombro dela. Do jeito que o Price fazia com ele.
+
+**Arthur:**
+
+— Você fez certo.
+
+**Kathyln:**
+
+— Eu traí os meus pais.
+
+**Arthur:**
+
+— Não. Você contou uma coisa que viu. O que eles fizeram, se fizeram alguma coisa, foram eles que fizeram.
+
+Ela balançou a cabeça. Não acreditou. Não ia acreditar tão cedo.
+
+**Kathyln:**
+
+— O que você vai fazer?
+
+O Arthur olhou para o fim do corredor. Para o Slayer, de costas, na escada. E, mais longe, na sombra do canto, onde não tinha ninguém, uma sombra que se mexia um pouco mais do que devia.
+
+**Arthur:**
+
+— Eu vou pedir para alguém olhar.
+
+**Kathyln:**
+
+— O Jin-Woo.
+
+**Arthur:**
+
+— O Jin-Woo.
+
+A Kathyln fechou os olhos.
+
+**Kathyln:**
+
+— Ele vai olhar a minha mãe também?
+
+**Arthur:**
+
+— Se ela tiver feito alguma coisa, vai.
+
+**Kathyln:**
+
+— E se ela não tiver feito nada?
+
+**Arthur:**
+
+— Aí ele vai olhar, e vai sair, e ela nunca vai saber que ele olhou. Ele faz isso. Ele fez com a Mica.
+
+A Kathyln abriu os olhos. Pensou na Mica. Na Mica presa, na cela do convés nove, achando que ia morrer. E na Mica solta no dia seguinte, comendo bala de mel na sala de mapas, como se nada tivesse acontecido.
+
+**Kathyln:**
+
+— Tá.
+
+Ela respirou fundo. Endireitou as costas.
+
+**Kathyln:**
+
+— Eu quero estar lá.
+
+**Arthur:**
+
+— Kathyln...
+
+**Kathyln:**
+
+— Eu quero estar lá, Arthur. Se for verdade, eu quero ouvir da boca de quem leu. Não de você contando depois. E se não for, eu quero pedir desculpa para a minha mãe. Pessoalmente.
+
+O Arthur olhou para ela muito tempo.
+
+Depois balançou a cabeça.
+
+**Arthur:**
+
+— Amanhã de manhã. Antes do café.
+
+A Kathyln fez que sim. E foi embora pelo corredor. Reta. Sem correr. Passou pelo sargento Rourke, que foi atrás dela sem dizer nada.
+
+O Arthur ficou parado do lado da porta.
+
+O Slayer voltou da escada.
+
+**Doom Slayer:**
+
+— O rei.
+
+**Arthur:**
+
+— Você ouviu.
+
+**Doom Slayer:**
+
+— Não. Vi a cara dela.
+
+O Arthur olhou para ele.
+
+**Arthur:**
+
+— Se for verdade, Slayer, os túneis de Ashber, o portão do porto, a pergunta da nave... Tudo faz sentido. O Rahdeas não era o único.
+
+**Doom Slayer:**
+
+— Nunca é.
+
+Do canto escuro do corredor, a sombra que se mexia demais se levantou do chão. Virou um homem de casaco preto e mãos nos bolsos.
+
+**Sung Jin-Woo:**
+
+— Amanhã antes do café?
+
+**Arthur:**
+
+— Você ouviu.
+
+**Sung Jin-Woo:**
+
+— Eu ouço tudo nesse palácio desde a festa da vitória. Eu deixei sombras em todos os cantos depois do Rahdeas. Inclusive no quarto da rainha.
+
+Ele tirou uma mão do bolso. Abriu. Na palma tinha um pedaço de papel queimado nas bordas, do tamanho de um dedo. Com um resto de cera preta grudado.
+
+**Sung Jin-Woo:**
+
+— A sombra pegou do lado da lareira. Anteontem. Antes da criada varrer.
+
+O Arthur pegou o papel. Leu as três palavras que tinham sobrado inteiras, numa letra que ele não conhecia, comprida e elegante.
+
+"... o portão oeste..."
+
+Ele fechou a mão.
+
+Lá fora, pela janela do corredor, o sol tinha acabado de sumir no mar. E a cidade branca, embaixo, começava a acender as luzes, uma janela de cada vez, do porto até o palácio, como fazia todas as noites. Sem saber de nada.
+
+<!-- fim do capítulo 98 -->
+
+## Capítulo 99 — A mesa do rei
+
+### Antes do café
+
+O rei Blaine Glayder tomava café sozinho.
+
+Era um costume de muitos anos. Desde que tinha virado rei, ele acordava antes de todo mundo, às seis, descia para a sala pequena do segundo andar do palácio, a que tinha janela para o jardim, e tomava café sozinho. Pão, manteiga, um ovo, chá preto sem açúcar. Lia os relatórios da noite. Ninguém entrava. Nem a rainha. Nem os filhos, quando eram pequenos. Era a única hora do dia em que ele não era rei de ninguém.
+
+Naquela manhã, quando ele entrou na sala pequena às seis e um, tinha gente sentada na mesa dele.
+
+O Virion, na cadeira da ponta. Com as mãos cruzadas em cima da toalha branca. O general Leywin, do lado esquerdo, de farda escura, com a raposa preta no ombro. Do lado direito, um homem de casaco preto que o Blaine conhecia de longe, das reuniões, e que nunca tinha ouvido falar mais de dez palavras seguidas. E, de pé, na janela, de costas para o jardim, ocupando a janela inteira, a armadura verde.
+
+E na porta do outro lado, a que dava para a cozinha, a filha dele. De farda escura. Com as mãos juntas na frente do corpo.
+
+O Blaine parou na porta.
+
+Não disse nada por um tempo. Olhou para cada um. O Virion. O general. O homem de preto. A armadura. A filha.
+
+A filha.
+
+E então ele fez uma coisa que o Arthur não esperava. Ele sorriu. Cansado. Do jeito de um homem que tinha carregado uma coisa pesada por muito tempo e finalmente tinha deixado cair.
+
+**Blaine:**
+
+— Kathyln.
+
+**Kathyln:**
+
+— Pai.
+
+**Blaine:**
+
+— Foi você.
+
+A Kathyln não respondeu. Mas não abaixou os olhos.
+
+O Blaine balançou a cabeça. Devagar.
+
+**Blaine:**
+
+— A sua mãe sempre disse que você era a mais parecida comigo. Eu nunca acreditei. Achei que era o Curtis. O Curtis é que grita, que briga, que quer tudo agora. Você só olhava.
+
+Ele puxou a cadeira da outra ponta da mesa. A dele. Sentou. Pegou o bule de chá, que já estava ali, porque a criada tinha deixado antes de o Virion mandar ela sair. Serviu uma xícara. Não bebeu.
+
+**Blaine:**
+
+— Mas você olhava as coisas certas.
+
+### O que o rei disse
+
+**Virion:**
+
+— Blaine.
+
+**Blaine:**
+
+— Comandante.
+
+**Virion:**
+
+— Eu vou te dar uma chance de falar. Antes de ele olhar.
+
+O Virion inclinou a cabeça na direção do Jin-Woo. O Blaine olhou para o homem de casaco preto. Para as mãos dele. Dois dedos da mão direita estavam um pouco esticados, em cima da toalha. Como quem espera.
+
+O Blaine conhecia a história. Todo mundo no palácio conhecia. O Rahdeas. O Olfred. Os dois dedos na testa. O Olfred gritando por uma hora inteira no convés nove, e depois ficando quieto para sempre.
+
+**Blaine:**
+
+— E se eu falar, ele não olha?
+
+**Jin-Woo:**
+
+— Eu olho de qualquer jeito. Mas, se o senhor falar primeiro, dói menos. Porque o senhor não vai estar segurando a porta.
+
+O Blaine riu. Curto.
+
+**Blaine:**
+
+— Honesto.
+
+**Jin-Woo:**
+
+— Não sei ser de outro jeito com quem eu vou ler.
+
+O rei olhou para o chá. Ficou olhando um tempo. Depois falou. Sem levantar os olhos.
+
+**Blaine:**
+
+— Começou com o Rahdeas. Há um ano. Antes da sua nave, general. Antes de tudo. Ele veio ao palácio numa noite, para uma reunião do conselho, e ficou depois. E me disse que Dicathen ia perder.
+
+Ele mexeu a colher no chá. Sem açúcar nenhum para mexer.
+
+**Blaine:**
+
+— Ele não disse como quem ameaça. Disse como quem conta o tempo. Que o Agrona tinha Foices. Que tinha retentores. Que tinha o mar inteiro. Que os asuras não iam ajudar. Que a gente ia perder em dois anos, talvez três. E que, quando a gente perdesse, o Agrona ia escolher quem ficava. Quem ficava com terra. Com nome. Com os filhos vivos.
+
+**Arthur:**
+
+— E o senhor acreditou.
+
+**Blaine:**
+
+— Eu fiz a conta, general. Eu sou rei há vinte anos. Eu sei fazer conta.
+
+O Arthur não respondeu. Ele também sabia fazer aquela conta. Tinha feito ela na cozinha da Rinia, dois dias antes.
+
+**Blaine:**
+
+— Aí a sua nave apareceu. E o seu homem de verde quebrou as costelas do Bairon com um chute. E vocês tiraram o Kezess Indrath de Epheotus pela orelha. E a conta mudou. Eu achei que tinha mudado.
+
+Ele largou a colher.
+
+**Blaine:**
+
+— Mas o Rahdeas continuou mandando cartas. Mesmo depois que vocês prenderam ele. Eu não sei como. Chegavam na minha mesa. No meu quarto. Uma vez dentro do meu sapato. E na última, há três semanas, a letra não era mais a dele.
+
+**Virion:**
+
+— De quem era?
+
+**Blaine:**
+
+— Não tinha nome. Só o lacre.
+
+Ele olhou para a filha.
+
+**Blaine:**
+
+— A cobra com chifres.
+
+A Kathyln apertou as mãos.
+
+**Blaine:**
+
+— A carta dizia que a sua nave não ia estar em Etistin no dia. Que ia ter outra coisa. Em outro lugar. Que ia puxar vocês para longe. E que, quando vocês saíssem, eu tinha que abrir o portão oeste. Só isso. Abrir o portão. Na hora da terceira onda. E em troca...
+
+Ele parou.
+
+**Arthur:**
+
+— Em troca.
+
+**Blaine:**
+
+— Em troca, Sapin ficava. Com os Glayder no trono. Sob o Agrona, mas no trono. E os meus filhos...
+
+A voz dele quebrou. Só um pouco. Ele limpou a garganta e continuou.
+
+**Blaine:**
+
+— Os meus filhos não iam para Alacrya. Eles listaram os nomes. Kathyln Glayder. Curtis Glayder. E o que fariam com eles, se o portão não abrisse. Em detalhe. Numa página inteira.
+
+Ninguém disse nada.
+
+O Blaine levantou os olhos. Para a filha.
+
+**Blaine:**
+
+— Eu ia abrir, Kathyln. Eu ia abrir o portão.
+
+A Kathyln não se mexeu.
+
+**Blaine:**
+
+— Eu decidi na noite que chegou a carta. E não mudei de ideia. Nem uma vez. Nem ontem, na sala de guerra, olhando para você encostada na parede com aquela farda. Principalmente ontem.
+
+Ele virou para o Jin-Woo.
+
+**Blaine:**
+
+— Pode olhar. Vai ver que é verdade.
+
+### Dois dedos
+
+O Jin-Woo levantou. Deu a volta na mesa. Parou do lado da cadeira do rei.
+
+O Blaine não fechou os olhos. Não se encolheu. Ficou sentado reto, com a xícara de chá na frente, olhando para a filha.
+
+O Jin-Woo encostou dois dedos na testa dele.
+
+Não durou muito. Com o Olfred tinha durado uma hora, porque o Olfred tinha lutado. O Blaine não lutou. Abriu a porta inteira. E o Jin-Woo entrou, e andou, e saiu, em menos de um minuto.
+
+Quando ele tirou os dedos, o rei soltou o ar. Como quem tinha mergulhado fundo.
+
+O Jin-Woo ficou parado do lado da cadeira um momento.
+
+**Jin-Woo:**
+
+— É verdade.
+
+**Virion:**
+
+— Tudo?
+
+**Jin-Woo:**
+
+— Tudo o que ele disse. E mais uma coisa que ele não disse, porque não achou que importava.
+
+Ele olhou para a Kathyln. Depois para o Arthur.
+
+**Jin-Woo:**
+
+— A rainha não sabia. Até cinco dias atrás. Ela achou a carta na mesa dele. Leu a página com o nome dos filhos. E foi ela que queimou. Todas. Não para esconder. Para ele não conseguir ler de novo e decidir de novo. Ela pediu para ele não abrir. Ajoelhada. No quarto. Ele disse que já tinha decidido.
+
+A Kathyln fechou os olhos.
+
+**Jin-Woo:**
+
+— Ela ia contar para o comandante hoje. Depois do café. Ela tinha escrito o que ia dizer num papel. Está no bolso do vestido azul. Ela ia vir aqui às sete, quando o rei já tivesse saído.
+
+Silêncio.
+
+O Blaine olhou para o Jin-Woo. Pela primeira vez na manhã, o rosto do rei mudou. Não para medo. Para outra coisa.
+
+**Blaine:**
+
+— Ela ia contar.
+
+**Jin-Woo:**
+
+— Ia.
+
+O Blaine abaixou a cabeça. Ficou olhando para o chá frio. E então riu. Baixo. Molhado. O riso de um homem que tinha acabado de descobrir que a mulher dele era melhor do que ele.
+
+**Blaine:**
+
+— Claro que ia.
+
+### Pai e filha
+
+A Kathyln saiu da porta da cozinha. Andou até a mesa. Parou do lado da cadeira do pai. Do lado oposto ao do Jin-Woo.
+
+O Blaine não levantou os olhos.
+
+**Kathyln:**
+
+— Você ia abrir.
+
+**Blaine:**
+
+— Ia.
+
+**Kathyln:**
+
+— Por mim. Pelo Curtis.
+
+**Blaine:**
+
+— Por vocês.
+
+**Kathyln:**
+
+— E as pessoas da cidade? As que moram no lado oeste. Perto do portão. A padaria da senhora Hennet, que me dava pão de mel quando eu era pequena. A escola de música. O orfanato da rua das Lanternas. O portão oeste abre direto em cima deles, pai.
+
+O Blaine não respondeu.
+
+**Kathyln:**
+
+— Quantas pessoas moram no lado oeste?
+
+**Blaine:**
+
+— Onze mil.
+
+Ele respondeu rápido. Ele sabia. Era rei. Sabia o número de cada rua.
+
+**Kathyln:**
+
+— Onze mil. Por dois.
+
+**Blaine:**
+
+— Por vocês dois.
+
+A Kathyln ficou olhando para o pai. Para a coroa fina de prata, que ele tinha esquecido de tirar. Para as mãos dele em volta da xícara fria.
+
+E então ela fez uma coisa que nem o Arthur, nem o Virion, nem o Jin-Woo esperavam.
+
+Ela se abaixou. Ficou de joelhos do lado da cadeira dele. E colocou a mão em cima da mão dele, na xícara.
+
+**Kathyln:**
+
+— Pai. Olha para mim.
+
+O Blaine olhou.
+
+**Kathyln:**
+
+— Eu estou numa equipe. Chama QUEBEC. Tem doze pessoas. O sargento chama Rourke. Ele tem uma filha da minha idade num mundo que eu nunca vou ver. Em Vildorial, eu passei seis horas dentro de uma parede de pedra com ele. Ele dividiu comigo uma barra de comida que tinha gosto de papelão. E me contou da filha. A filha dele quer ser veterinária.
+
+Ela apertou a mão do pai.
+
+**Kathyln:**
+
+— Se o portão abrisse, a QUEBEC ia estar no lado oeste. Porque é onde o general ia mandar a gente, para proteger a padaria e a escola e o orfanato. E eu ia estar no meio deles. E o Curtis, com a BRAVO, do lado. Você não ia ter salvado a gente, pai. Ia ter aberto o portão em cima da gente.
+
+O Blaine ficou olhando para ela.
+
+E o rosto do rei de Sapin, que não tinha mudado com o Jin-Woo, nem com o Virion, nem com o Slayer de pé na janela, mudou com a filha.
+
+Ele chorou. Sem barulho. Do jeito que a Kathyln tinha dito que a mãe chorava.
+
+**Blaine:**
+
+— Desculpa.
+
+**Kathyln:**
+
+— Não é para mim que você tem que pedir.
+
+Ela levantou. Soltou a mão dele. E voltou para a porta da cozinha.
+
+Não olhou para trás.
+
+### A rainha
+
+A rainha Priscilla chegou às seis e quarenta. Vinte minutos antes do que tinha planejado.
+
+O Arthur soube depois que ela tinha acordado com um pressentimento e não conseguido ficar na cama. Tinha vestido o vestido azul-escuro do dia anterior, porque era o que estava na cadeira. Tinha colocado a mão no bolso, sentido o papel dobrado. E tinha descido.
+
+Ela abriu a porta da sala pequena. E viu tudo.
+
+O marido na ponta da mesa, com a coroa torta e o rosto molhado. O Virion. O general. O homem de preto. A armadura verde na janela. E a filha, na porta da cozinha.
+
+A Priscilla não gritou. Não perguntou nada. Tirou o papel do bolso. Desdobrou. E foi até o Virion.
+
+**Priscilla:**
+
+— Comandante. Eu ia trazer isso às sete.
+
+O Virion pegou o papel. Não leu. Olhou para ela.
+
+**Virion:**
+
+— Eu sei, Priscilla.
+
+**Priscilla:**
+
+— Como?
+
+O Virion olhou para o Jin-Woo. A Priscilla seguiu o olhar. E entendeu. Fechou os olhos um momento. Depois abriu, e olhou para a filha.
+
+**Priscilla:**
+
+— Kathyln.
+
+**Kathyln:**
+
+— Mãe.
+
+**Priscilla:**
+
+— Você estava na escada dos criados. Anteontem.
+
+A Kathyln ficou parada.
+
+**Priscilla:**
+
+— Eu ouvi o terceiro degrau. Ele range desde que você tinha quatro anos. Eu achei que era um criado. Depois achei que era você. Depois achei que estava louca.
+
+Ela foi até a filha. Parou na frente dela.
+
+**Priscilla:**
+
+— Você fez o que eu não tive coragem de fazer em cinco dias. Em uma noite.
+
+**Kathyln:**
+
+— Você ia fazer hoje.
+
+**Priscilla:**
+
+— Hoje é tarde. Eu devia ter feito na noite que li a carta.
+
+Ela pôs as duas mãos no rosto da filha. Do jeito que fazia quando ela era pequena e acordava de pesadelo.
+
+**Priscilla:**
+
+— Eu tenho orgulho de você. Eu vou ter vergonha de mim pelo resto da vida. Mas de você, eu tenho orgulho.
+
+A Kathyln não aguentou mais. E a princesa que não chorava na frente de ninguém chorou no ombro da mãe, na porta da cozinha, com o sargento Rourke virando de costas no corredor para não ver.
+
+### O irmão
+
+O Curtis chegou às sete e cinco.
+
+A BRAVO estava de folga, no acampamento perto da praia, e alguém da QUEBEC tinha contado. Ninguém nunca descobriu quem. O Rourke jurou que não tinha sido ele.
+
+O Curtis subiu a escada do palácio correndo. Passou por dois guardas que tentaram parar ele. Abriu a porta da sala pequena com o ombro. E parou.
+
+Olhou para o pai. Para a coroa. Para a mãe, abraçada na Kathyln. Para o Jin-Woo.
+
+E entendeu tudo. Rápido. Mais rápido do que a irmã teria entendido. O Curtis sempre tinha sido o que gritava. Mas não era burro.
+
+**Curtis:**
+
+— É verdade.
+
+Ninguém respondeu.
+
+O Curtis foi até a mesa. Parou na frente do pai. A espada estava na cintura. O fogo já estava correndo pelo cabo, sem ele perceber.
+
+O Slayer descruzou os braços na janela.
+
+O Arthur levantou da cadeira.
+
+Mas o Curtis não puxou a espada. Ficou parado, de punho fechado, olhando para o pai, com o fogo subindo pelo braço até o cotovelo. Tremendo.
+
+**Curtis:**
+
+— O senhor me ensinou a segurar uma espada. Com seis anos. No pátio de trás. O senhor disse que um Glayder nunca abre a porta para o inimigo. Que a porta é a última coisa. Que se a porta abrir, a gente morre na frente dela.
+
+O Blaine olhou para o filho.
+
+**Blaine:**
+
+— Eu disse.
+
+**Curtis:**
+
+— O senhor ia abrir a porta.
+
+**Blaine:**
+
+— Por você.
+
+**Curtis:**
+
+— Eu não pedi!
+
+O grito bateu nas paredes da sala pequena. A xícara de chá tremeu no pires.
+
+O fogo no braço do Curtis subiu até o ombro. E então, de repente, apagou. Como se alguém tivesse jogado água.
+
+Não tinha sido o Curtis.
+
+O Arthur estava do lado dele. Com a mão esquerda no ombro do Curtis. A mão do disco de runas. E a armadura cinza tinha subido pelo braço do Arthur até o cotovelo, e a mana do fogo tinha entrado nela e sumido, como água em areia seca.
+
+**Arthur:**
+
+— Curtis.
+
+O Curtis virou a cabeça. Os olhos estavam vermelhos.
+
+**Arthur:**
+
+— Não aqui. Não ele. Se você quer bater em alguém por causa disso, espera sete dias. Vai ter trezentos e quarenta navios cheios de gente que mandou aquela carta.
+
+O Curtis ficou olhando para ele. Respirando rápido.
+
+Depois abaixou a cabeça. E saiu da sala sem dizer mais nada.
+
+### O sargento
+
+O Arthur achou a Kathyln uma hora depois, sentada no degrau de pedra da escada dos criados. O terceiro degrau. O que rangia.
+
+O sargento Rourke estava sentado dois degraus abaixo. De costas para ela. Com o fuzil no colo. Comendo uma barra de comida que tinha gosto de papelão.
+
+Ele viu o Arthur chegar e levantou a mão. Pare. O Arthur parou.
+
+**Rourke:**
+
+— Ela está bem, general. Ela só precisa de um tempo sem ninguém olhando.
+
+**Arthur:**
+
+— Você está olhando.
+
+**Rourke:**
+
+— Eu estou de costas. Não conta.
+
+Ele partiu a barra em dois. Esticou o braço para trás, sem virar, com metade na mão. Depois de um tempo, a mão da Kathyln apareceu e pegou.
+
+**Rourke:**
+
+— Ela vai dizer que tem gosto de papelão.
+
+**Kathyln:**
+
+— Tem gosto de papelão.
+
+**Rourke:**
+
+— Viu?
+
+O Arthur ficou olhando para os dois. A princesa de Sapin, de farda escura, com os olhos inchados, mastigando metade de uma ração de soldado num degrau que rangia. E o sargento de outro mundo, sentado de costas para ela, guardando a escada como se fosse um portão de castelo.
+
+Ele não disse nada. Virou e foi embora.
+
+Às vezes uma equipe sabia cuidar dos seus melhor do que um general.
+
+### O portão
+
+Às oito, o Virion tomou a decisão.
+
+O rei Blaine foi para a Infinity. Para o convés nove. Para a cela do lado da do Rahdeas e da do Olfred. Com dois Custodes na porta. Ele foi andando. Sem corrente. Não pediu para levar nada.
+
+A rainha Priscilla ficou no palácio. No quarto dela. Com guarda na porta. Até depois da guerra. Ela não discutiu.
+
+E a notícia não saiu da sala pequena. Para Etistin, para o conselho, para os soldados, o rei estava doente. Uma febre. Ia ficar de cama uns dias. A rainha estava cuidando dele.
+
+Porque o Arthur tinha tido uma ideia. E, quando falou, o Virion olhou para ele do jeito que tinha olhado para o Price na reunião da nave meses antes. Como quem olha para um ladrão que está do lado certo.
+
+**Arthur:**
+
+— O Agrona acha que o portão oeste vai abrir na terceira onda.
+
+**Virion:**
+
+— Não vai.
+
+**Arthur:**
+
+— Vai. A gente abre.
+
+O Virion ficou quieto.
+
+**Arthur:**
+
+— A gente abre o portão na hora certa, do jeito que a carta pediu. E quando eles entrarem correndo pelo lado oeste, achando que a cidade está aberta, não vai ter padaria. Nem escola. Nem orfanato. Vai ter onze mil pessoas evacuadas para o palácio na noite anterior. E vai ter rua vazia.
+
+Ele olhou para o Slayer, na janela.
+
+**Arthur:**
+
+— E, no fim da rua, vai ter a gente.
+
+O Slayer não disse nada. Mas o Arthur viu. O visor tinha virado para ele. E ficou.
+
+O Virion pegou o papel da Priscilla, que ainda estava em cima da toalha branca. Dobrou. Guardou no bolso do casaco.
+
+**Virion:**
+
+— A rainha escreveu nesse papel o nome de quem trouxe a última carta. Um criado do palácio. Vinte anos de casa.
+
+**Arthur:**
+
+— Ele ainda está aqui?
+
+**Virion:**
+
+— Está na cozinha. Fazendo o pão do almoço.
+
+**Jin-Woo:**
+
+— Deixa ele.
+
+Todo mundo olhou para o Jin-Woo.
+
+**Jin-Woo:**
+
+— Deixa ele fazer o pão. Deixa ele levar a resposta que o rei ia mandar. Que o portão abre. Eu escrevo com a letra do rei. Eu vi ela de dentro.
+
+Ele pôs as mãos nos bolsos.
+
+**Jin-Woo:**
+
+— E aí, no dia, a gente vê quem vem buscar a porta.
+
+### Convés nove
+
+O Arthur levou o rei pessoalmente.
+
+Não precisava. Dois Custodes bastavam. Mas ele foi. Com o Slayer atrás. E o Blaine andou o caminho inteiro sem falar, da nave pequena até o elevador, do elevador até o corredor comprido do convés nove, com as luzes fracas e as portas de metal dos dois lados.
+
+Na terceira porta da direita, o Rahdeas estava sentado no chão da cela, encostado na parede, com os olhos fechados. Quando ouviu os passos, abriu um olho só. E viu quem era.
+
+E sorriu. O sorriso de sempre. O de avô bondoso que ele usava nas reuniões do conselho, quando ainda era bem-vindo.
+
+**Rahdeas:**
+
+— Majestade. Chegou cedo.
+
+O Blaine parou na frente da grade.
+
+**Rahdeas:**
+
+— Eu disse que ia acabar aqui, não disse? Na primeira noite. Que quem negocia com o Agrona acaba numa cela. Ou na dele, ou na de alguém. Eu só não sabia que ia ser na mesma nave.
+
+O Blaine ficou olhando para ele. Muito tempo.
+
+**Blaine:**
+
+— Você disse que a gente ia perder.
+
+**Rahdeas:**
+
+— E vocês vão.
+
+**Blaine:**
+
+— Você disse que ele ia escolher quem ficava.
+
+**Rahdeas:**
+
+— E ele vai.
+
+O Blaine balançou a cabeça. Devagar.
+
+**Blaine:**
+
+— Não. Você não disse a verdade nem uma vez. A minha filha disse em dois minutos o que você escondeu num ano. Que não tem conta. Que quem abre a porta morre na frente dela, junto com quem ele queria salvar.
+
+O Rahdeas perdeu o sorriso. Só um pouco. Nos cantos.
+
+O Blaine virou e andou até a cela seguinte. A vazia. Entrou sozinho. Sentou no banco de metal. Tirou a coroa fina de prata da cabeça, finalmente. Olhou para ela um tempo. E estendeu para o Arthur, pela grade.
+
+**Blaine:**
+
+— Dá para a minha mulher. Ela sabe o que fazer com isso. Melhor do que eu.
+
+O Arthur pegou a coroa. Era leve. Muito mais leve do que ele lembrava de coroas na outra vida.
+
+O Custode fechou a grade.
+
+E o Slayer, que tinha ficado parado no corredor o tempo todo, virou o visor para a cela do Rahdeas. Só isso. Ficou olhando.
+
+O Rahdeas fechou os olhos de novo. E não abriu mais até eles irem embora.
+
+À tarde, o Arthur levou a coroa para a rainha.
+
+Ela estava no quarto, sentada na cadeira do lado da lareira apagada, com a guarda na porta. Olhou para a coroa na mão dele. Não estendeu a mão para pegar.
+
+**Priscilla:**
+
+— Ele mandou?
+
+**Arthur:**
+
+— Disse que a senhora sabe o que fazer com ela. Melhor do que ele.
+
+A Priscilla ficou olhando para a coroa muito tempo. Depois pegou. Com as duas mãos. E colocou no colo, em cima do vestido azul, sem pôr na cabeça.
+
+**Priscilla:**
+
+— Eu sei o que fazer, general. Guardar. Até a guerra acabar. E depois dar para quem merecer.
+
+Ela olhou para a janela. Para a cidade branca lá embaixo.
+
+**Priscilla:**
+
+— E não vai ser nenhum de nós dois.
+
+O Arthur não respondeu. Inclinou a cabeça, de leve, para a rainha que tinha ajoelhado na frente do marido para pedir que ele não abrisse a porta. E saiu do quarto.
+
+No corredor, o Slayer estava esperando. Como sempre.
+
+**Doom Slayer:**
+
+— Sete dias.
+
+**Arthur:**
+
+— Sete dias. E uma porta aberta de propósito.
+
+O Slayer não respondeu. Mas foi andando do lado dele pelo corredor, um passo atrás, como sempre, até a nave.
+
+
+
+<!-- fim do capítulo 99 -->
+
+## Capítulo 100 — Os últimos dias
+
+### O portão de Epheotus
+
+O portão de Epheotus abriu no vale do refúgio na segunda noite, às onze e dez, em cima do lago congelado.
+
+Não fez barulho. O Arthur estava esperando um trovão, uma luz forte, alguma coisa que acordasse as montanhas. Não teve nada disso. O ar em cima do lago só ficou mais claro. Depois mais claro ainda. Depois virou uma porta. Alta, oval, com as bordas tremendo como água, e do outro lado dava para ver um gramado verde, sob um céu de manhã, com uma torre branca ao longe e uma mulher de cabelo prateado parada no meio do gramado, de avental, com as mãos na cintura.
+
+A Myre.
+
+A fila de gente saiu do castelo velho em silêncio. Duzentos e catorze nomes. O Windsom na frente, de túnica cinza, conferindo cada um na lista. As mulheres dos soldados com os sacos nas costas. Os velhos com os cobertores. A cozinheira com a panela grande, abraçada contra o peito como se fosse um bebê.
+
+E as trinta e uma crianças.
+
+Em fila. De mão dada. Cada uma com uma coisa. Uma boneca. Um cachorro de pano. Um livro. E o menino de seis anos com a lança de madeira, segurando do jeito certo, com o dedão para fora.
+
+O Custode de armadura dourada levou elas até a beira do lago. Até a borda do portão. E parou.
+
+As crianças pararam junto. Olharam para o gramado verde do outro lado. Para a mulher de avental. Para o céu de manhã, no meio da noite.
+
+**Menina:**
+
+— É lá que tem dragão?
+
+**Custode:**
+
+— É lá.
+
+**Menina:**
+
+— Ela é dragão?
+
+O Custode olhou para a Myre, do outro lado do portão.
+
+**Custode:**
+
+— Ela é a mulher do dragão mais velho que existe. Então ela é mais perigosa que um dragão. Sejam educados.
+
+A Myre, que tinha ouvido, colocou a mão na boca para não rir.
+
+As crianças atravessaram. Uma por uma. De mão dada. O menino da lança foi o último. Parou na borda. Virou para trás. Olhou para o Custode.
+
+**Menino:**
+
+— Você vem buscar a gente?
+
+**Custode:**
+
+— Venho.
+
+**Menino:**
+
+— Promete?
+
+O Custode ficou parado. Dez mil anos de serviço. Nenhuma promessa feita a ninguém que não fosse o Imperador.
+
+**Custode:**
+
+— Prometo.
+
+O menino atravessou.
+
+E o Arthur, que estava olhando da beira do campo com o Slayer do lado, viu o gigante de ouro ficar parado na frente do portão muito tempo depois de o menino sumir do outro lado. Até a Myre acenar para ele, lá de longe, com a mão do avental. E ele levantar a mão de volta. Devagar. Como quem não sabe direito como se faz aquilo.
+
+### Os seis
+
+Depois das crianças, o portão ficou aberto mais um minuto.
+
+E do gramado verde atravessaram seis pessoas.
+
+Pareciam gente. Altas, magras, de roupa cinza simples, sem armadura, sem arma nenhuma à vista. Cabelo de cores estranhas: um prateado, um cor de cobre, um preto com uma mecha branca, dois loiros quase brancos, e uma mulher de cabelo vermelho-escuro, cortado curto, que andava na frente. Andavam do jeito que os gatos andam. Sem barulho. Sem pressa.
+
+Os seis passaram pelo Windsom, inclinaram a cabeça para ele, e foram direto até o Arthur.
+
+A mulher de cabelo vermelho parou na frente dele. E olhou. Primeiro para o rosto. Depois para a raposa no ombro. E ficou olhando para a raposa muito mais tempo do que para ele.
+
+**Dragoa:**
+
+— É ela.
+
+Não era pergunta.
+
+A Sylvie, no ombro do Arthur, eriçou o pelo.
+
+**Sylvie (mentalmente):**
+
+*Papai. Ela cheira igual ao vovô.*
+
+**Dragoa:**
+
+— Lady Sylvie. Eu sou Ithra. Da guarda do senhor Kezess. Eu servi a sua mãe. Por cento e quarenta anos. Até ela ir embora para o outro lado.
+
+A Sylvie ficou parada. O pelo baixou devagar.
+
+A Ithra se abaixou. Ficou com o rosto na altura do ombro do Arthur. Da raposa.
+
+**Ithra:**
+
+— A sua mãe me deu este nome. Eu era só um número antes. Eu vim pagar.
+
+E se levantou. E virou para o Slayer. E fez uma coisa que o Arthur nunca tinha visto um dragão fazer.
+
+Ela abaixou a cabeça. Inteira. Até o queixo encostar no peito.
+
+O Slayer não se mexeu.
+
+**Ithra:**
+
+— O senhor que derrubou o nosso senhor com um soco. Na frente da corte inteira. A guarda inteira viu.
+
+**Doom Slayer:**
+
+— Ele mereceu.
+
+**Ithra:**
+
+— Mereceu. Ninguém da guarda teve coragem de dizer. O senhor disse com a mão.
+
+Ela levantou a cabeça.
+
+**Ithra:**
+
+— Os seis sobem para os picos agora. Ficamos em forma de gente até o corte abrir. Quando abrir, descemos em forma de dragão. Não vamos esperar ordem.
+
+**Arthur:**
+
+— Não precisa esperar. A ordem é: ninguém do vale morre.
+
+A Ithra olhou para ele. Pela primeira vez, com alguma coisa parecida com interesse.
+
+**Ithra:**
+
+— É uma ordem difícil, general.
+
+**Arthur:**
+
+— Eu sei.
+
+**Ithra:**
+
+— Eu gosto de ordens difíceis.
+
+E os seis foram embora, a pé, pelo caminho de pedra, para as montanhas. Sem lanterna. Em dez minutos, o Arthur não conseguia mais ver nenhum deles. Nem com o Realmheart.
+
+Atrás dele, o portão de Epheotus fechou. Sem barulho. O ar em cima do lago ficou escuro de novo.
+
+E o vale ficou só com quem sabia lutar.
+
+### O capítulo verde
+
+O capítulo verde chegou na terceira noite.
+
+Mil homens. De armadura verde-escura, com uma salamandra pintada no ombro em vermelho e laranja. Desceram das naves de transporte em cima do campo de treino às três da manhã, em silêncio, e às quatro já não estavam mais no campo.
+
+Estavam nas montanhas.
+
+Nas cavernas do lado leste do vale, que a Mica tinha alargado na tarde anterior, numa visita de duas horas, sem perguntar para que era. Nas fendas dos picos. Embaixo da neve. Mil homens enormes, de armadura, escondidos num vale que, de cima, parecia ter só um castelo velho, umas casas de pedra e um campo vazio.
+
+O capitão deles foi falar com o Arthur antes de subir. Era um homem de pele escura, quase preta, e olhos vermelhos como brasa. Muito mais alto que os outros. E sorria. Que era coisa rara num Space Marine.
+
+**Capitão verde:**
+
+— General. Meus homens estão contentes.
+
+**Arthur:**
+
+— Contentes?
+
+**Capitão verde:**
+
+— O comandante Prime disse que eles estavam ficando moles. Ele estava certo. Desde Ashber, a gente só patrulhou costa. Um homem do meu capítulo foi visto ontem plantando tomate.
+
+Ele riu. Uma risada grande, que ecoou no campo.
+
+**Capitão verde:**
+
+— Proteger um vale cheio de gente que não sabe lutar. Contra uma coisa que ninguém viu ainda. Com crianças que vão voltar e precisam achar a casa de pé. Isso é trabalho para a gente, general. A gente nasceu para isso.
+
+Ele bateu o punho no peito. Na salamandra.
+
+**Capitão verde:**
+
+— Nada passa.
+
+E foi para as montanhas.
+
+### O menino do convés quatro
+
+Na quarta noite, o Arthur foi ver o Elijah.
+
+O convés quatro era o convés dos que estavam se recuperando. Quartos pequenos, de luz baixa, com cama, mesa e uma janela redonda. O do Elijah era o último do corredor. Tinha um desenho preso na porta, feito a lápis. Uma raposa. Um arco. E uma menina de rabo de cavalo torto.
+
+O Arthur bateu. Ninguém respondeu. Ele abriu.
+
+O Elijah estava sentado na cama. Acordado. De costas para a porta, olhando pela janela redonda para o mar escuro lá embaixo. A fita rosa no pulso esquerdo. A mão direita fechada em cima do joelho.
+
+**Arthur:**
+
+— Elijah.
+
+O Elijah não virou.
+
+**Elijah:**
+
+— Arthur.
+
+**Arthur:**
+
+— Você não está dormindo.
+
+**Elijah:**
+
+— Não.
+
+O Arthur entrou. Fechou a porta. Sentou na cadeira do lado da cama.
+
+O Elijah tinha a idade de corpo que o Arthur tinha antes da sala do tempo. Cabelo preto. Óculos que ele não usava mais, porque o Shockwave tinha consertado os olhos dele no primeiro mês na nave. Mas ele continuava empurrando o nariz com o dedo, de vez em quando, como se os óculos ainda estivessem ali.
+
+Fez isso agora.
+
+**Elijah:**
+
+— Eu tive um sonho.
+
+O Arthur ficou parado.
+
+**Arthur:**
+
+— Pesadelo?
+
+**Elijah:**
+
+— Não. Não era pesadelo. Era só... um sonho. Estranho.
+
+Ele virou da janela. Olhou para o Arthur. E o Arthur viu, nos olhos dele, uma coisa que nunca tinha visto antes. Não medo. Confusão. Como quem acordou num quarto que não reconhece.
+
+**Elijah:**
+
+— Tinha uma menina. De cabelo cinza. Comprido. Ela estava sentada num banco, num lugar com muita luz. Com prédios muito altos. Mais altos que a torre de Xyrus. De vidro. E eu estava do lado dela. E ela ria de alguma coisa que eu disse.
+
+O Arthur não respirou.
+
+**Elijah:**
+
+— E tinha um menino. Do outro lado dela. Um menino mais velho, de cabelo escuro. Sério. Que não ria. E eu chamava ele por um nome.
+
+**Arthur:**
+
+— Que nome?
+
+O Elijah olhou para ele. Muito tempo. Como se estivesse procurando alguma coisa no rosto do Arthur que não estava lá. Ou que estava, e ele não sabia onde.
+
+**Elijah:**
+
+— Não lembro. Eu acordei antes de lembrar.
+
+Ele olhou para a mão direita, fechada em cima do joelho. Abriu. Não tinha nada dentro. Só a marca vermelha das unhas na palma.
+
+**Elijah:**
+
+— Mas era um nome curto. Uma palavra. E quando eu acordei, eu estava com raiva. E não sei de quê.
+
+O Arthur não disse nada.
+
+Ele não podia dizer. Não sabia ainda. Ou sabia, e não queria saber. Cabelo cinza, comprido. Prédios de vidro. Um banco. Uma menina que ria.
+
+E um menino sério, de cabelo escuro, que não ria.
+
+**Arthur:**
+
+— Quer que eu fique?
+
+O Elijah olhou para ele. E, por um segundo, só um, o Arthur viu uma coisa passar pelo rosto dele. Uma coisa velha. Muito mais velha do que ele.
+
+Depois sumiu.
+
+**Elijah:**
+
+— Fica. Até eu dormir.
+
+O Arthur ficou. Sentado na cadeira, do lado da cama. Com a mão direita, a da marca escura, apoiada na beira do colchão. E o Elijah deitou de lado, virado para ele, com a fita rosa no pulso, e fechou os olhos.
+
+Dormiu em vinte minutos.
+
+O Arthur ficou até o sol nascer.
+
+### Noventa e nove
+
+Na quinta tarde, o Arthur voltou ao vale. Com o Slayer. Por uma hora só, porque a sexta e a sétima iam ser de Etistin.
+
+A Ellie estava no campo dos alvos.
+
+Não estava sozinha. Em volta do campo, encostados no muro de pedra, sentados na grama, em pé perto do castelo, tinha gente olhando. Os Grey Knights, de armadura prateada, os oito, de braços cruzados. Três soldados de farda escura. Dois Space Marines do capítulo verde, que não deviam estar ali, que deviam estar nas cavernas, e que tinham descido "para ver uma coisa" e não subido de volta. O Custode de ouro. A Rinia, numa cadeira que alguém tinha trazido da cozinha. A Boo, deitada.
+
+E o Laço, no muro. De braços cruzados.
+
+A notícia tinha corrido pelo vale. A menina do arco estava perto.
+
+A Ellie não olhou para ninguém. Estava na marca dos trinta metros, com a aljava cheia, com a língua entre os dentes.
+
+**Grey Knight:**
+
+— Noventa e sete.
+
+Não foi ela que contou. Foi o Grey Knight. O da marca de sapato no joelho. Contava em voz alta, a cada flecha, como um juiz.
+
+A Ellie soltou.
+
+Centro.
+
+**Grey Knight:**
+
+— Noventa e oito.
+
+O Arthur parou na beira do campo. O Slayer parou do lado dele. Ninguém olhou para os dois. Todo mundo estava olhando para a menina.
+
+A Ellie pegou outra flecha. As mãos estavam tremendo. O Arthur via daqui. A ponta da flecha balançava um pouco antes de ela encaixar.
+
+Ela respirou. Uma vez. Do jeito que o Laço tinha ensinado, segurando o ar no fundo da barriga.
+
+Soltou.
+
+Centro.
+
+**Grey Knight:**
+
+— Noventa e nove.
+
+Ninguém fez barulho. Nem a Boo. Os dois Space Marines verdes estavam inclinados para a frente, com os punhos fechados.
+
+A Ellie pegou a última flecha.
+
+Encaixou.
+
+Puxou até a bochecha.
+
+E parou.
+
+Ficou parada. Com o arco puxado. A flecha apontada para o centro. O braço tremendo de segurar a corda tanto tempo. Um segundo. Dois. Três.
+
+O Arthur sabia o que estava acontecendo. Ele tinha sentido aquilo na primeira vida, num torneio, com dezesseis anos, com a última estocada. A cabeça ficando maior que o corpo. A flecha pesando cem quilos.
+
+A Ellie soltou.
+
+A flecha bateu no vermelho. No círculo de fora. A um dedo do branco.
+
+O campo inteiro soltou o ar ao mesmo tempo.
+
+A Ellie abaixou o arco. Ficou olhando para a flecha. Não chorou. Não gritou. Não jogou o arco no chão. Só ficou olhando.
+
+Depois virou a cabeça. E viu o Arthur na beira do campo. E o Slayer do lado.
+
+Ela olhou para o Slayer.
+
+O Slayer olhou de volta. E não disse nada.
+
+A Ellie balançou a cabeça. Devagar. Como quem entendeu.
+
+**Ellie:**
+
+— De novo.
+
+Foi até o alvo. Puxou as cem flechas. Voltou. Encaixou a primeira.
+
+**Grey Knight:**
+
+— Um.
+
+O Arthur ficou olhando para ela.
+
+**Arthur:**
+
+— Ela acertou noventa e nove.
+
+**Doom Slayer:**
+
+— Acertou.
+
+**Arthur:**
+
+— Você podia ter dito alguma coisa.
+
+O Slayer não respondeu logo.
+
+**Doom Slayer:**
+
+— Se eu digo alguma coisa no noventa e nove, ela acha que noventa e nove serve.
+
+Ele olhou para a menina na marca dos trinta metros. Recomeçando do zero. Sem chorar.
+
+**Doom Slayer:**
+
+— Não serve. Ela sabe que não serve. Olha a cara dela.
+
+O Arthur olhou. A Ellie estava com a língua entre os dentes de novo. Com os olhos secos. Com uma coisa no rosto que ele conhecia do espelho.
+
+**Grey Knight:**
+
+— Dois.
+
+### A Sylvie fica
+
+Antes de ir embora, o Arthur tirou a Sylvie do ombro.
+
+Ela virou menina no chão. De cabelo claro, de roupa de escama, com os olhos amarelos. E ficou de pé na frente dele, na beira do campo, olhando para cima.
+
+**Sylvie (mentalmente):**
+
+*Agora?*
+
+**Arthur (mentalmente):**
+
+*Agora. A Etistin começa daqui a dois dias. Eu não quero que você chegue aqui correndo. Quero que você já esteja.*
+
+A Sylvie fez que sim.
+
+Depois, sem aviso, abraçou ele pela cintura. Do mesmo jeito que a Ellie tinha abraçado, cinco dias antes. Com a cara enfiada na camisa.
+
+**Sylvie (mentalmente):**
+
+*Você vai estar longe.*
+
+**Arthur (mentalmente):**
+
+*Quarenta e um minutos.*
+
+**Sylvie (mentalmente):**
+
+*O Shockwave disse vinte e oito.*
+
+**Arthur (mentalmente):**
+
+*O Slayer mandou fazer em menos.*
+
+A Sylvie riu. Dentro da cabeça dele. Um riso pequeno.
+
+**Sylvie (mentalmente):**
+
+*Então eu espero menos.*
+
+Ela soltou ele. Virou raposa. E correu pelo campo até a Boo, e subiu em cima da cabeça da ursa, e sentou, e ficou olhando para a Ellie atirar.
+
+O Arthur foi embora com o Slayer. E, pela primeira vez desde Epheotus, sem a Sylvie no ombro. O ombro ficou leve demais. E frio.
+
+### A rua do portão
+
+No sexto dia, o Arthur andou pela rua do portão oeste.
+
+Era uma rua larga, de pedra branca, que começava no portão, um arco alto de pedra com duas folhas de madeira reforçada com ferro, e subia em curva até a praça do mercado, a oitocentos metros. Dos dois lados, casas de dois andares, com janela de flor. A padaria da senhora Hennet, com o letreiro de pão pintado em azul. A escola de música, com um piano velho na vitrine. O orfanato, no fim, na esquina da rua das Lanternas, com um balanço de corda pendurado numa árvore.
+
+A Baluarte inteira estava lá. Ensaiando.
+
+A 141 nos telhados do lado norte, marcando as janelas. A ALFA nas casas do lado sul, abrindo buracos nas paredes do segundo andar, de uma casa para a outra, para poder andar por dentro sem pisar na rua. Os Autobots na praça do mercado, no fim da curva, parados, de frente para o portão, como uma parede de metal. O Master Chief medindo a distância do portão até a praça a passos, duas vezes, e anotando num caderno pequeno.
+
+O Arthur parou no meio da rua. Olhou para o portão. Depois para a praça. Depois para as casas.
+
+**Price:**
+
+— Oitocentos metros de rua, filho. Em curva. Eles entram correndo, achando que a cidade está aberta. Não veem a praça até a metade da curva. E quando veem...
+
+**Arthur:**
+
+— Já estão no meio.
+
+**Price:**
+
+— Já estão no meio. Com a 141 em cima. Com a ALFA dos lados. Com o Optimus na frente. E com o portão fechando atrás.
+
+Ele deu uma tragada.
+
+**Price:**
+
+— Eu já fiz isso numa cidade do meu mundo. Uma vez. Não gostei. Mas funcionou.
+
+O Arthur não perguntou que cidade.
+
+O Curtis estava parado na porta da padaria. De farda da BRAVO. Olhando para o letreiro azul.
+
+O Arthur foi até ele.
+
+**Arthur:**
+
+— Curtis.
+
+**Curtis:**
+
+— Eu comia pão aqui. Quando era pequeno. A Kathyln e eu fugíamos do palácio pela porta dos fundos e descíamos a rua correndo. A senhora Hennet dava pão de mel. Para nós dois. E nunca contava para o meu pai.
+
+Ele encostou a mão na porta fechada.
+
+**Curtis:**
+
+— Eu quero ficar aqui. No dia. Nessa porta.
+
+**Arthur:**
+
+— A BRAVO fica no lado sul. Na terceira casa depois do portão.
+
+**Curtis:**
+
+— Eu sei. Eu quero ficar nessa porta. É a quarta casa. É do lado.
+
+O Arthur olhou para ele. O fogo não estava subindo pelo braço do Curtis. Pela primeira vez desde a sala pequena, o Curtis estava calmo. Calmo demais.
+
+**Arthur:**
+
+— Por quê?
+
+**Curtis:**
+
+— Porque o meu pai ia abrir esse portão em cima dessa padaria.
+
+Ele tirou a mão da porta.
+
+**Curtis:**
+
+— Então eu fico na frente dela.
+
+O Arthur não respondeu logo. Olhou para o capitão da BRAVO, do outro lado da rua, que estava ouvindo. O capitão olhou de volta. E fez que sim com a cabeça. Uma vez.
+
+**Arthur:**
+
+— A quarta casa.
+
+**Curtis:**
+
+— Obrigado.
+
+**Arthur:**
+
+— Curtis. Você não precisa provar nada.
+
+**Curtis:**
+
+— Eu sei. Não é para provar. É para ficar.
+
+E entrou na padaria vazia, para olhar por onde dava para atirar da janela.
+
+### A noite antes
+
+Na sétima noite, o lado oeste de Etistin ficou vazio.
+
+Onze mil pessoas saíram de casa às nove, em silêncio, por ordem do comandante Virion, com o que cabia nas mãos. A padaria da senhora Hennet apagou o forno pela primeira vez em trinta anos. A escola de música trancou os pianos. As crianças do orfanato da rua das Lanternas subiram a escada do palácio de pijama, uma atrás da outra, e dormiram no salão de baile, em cima de colchões, debaixo dos lustres de cristal.
+
+A Kathyln ajudou a carregar os colchões. O Curtis carregou as crianças menores no colo, duas de cada vez, sem dizer uma palavra a noite inteira.
+
+E, na cozinha do palácio, o criado de vinte anos de casa terminou o pão do dia seguinte. Embrulhou um pedaço num pano. Colocou dentro do pano uma carta dobrada, com a letra comprida e elegante do rei Blaine, que ele achava que era do rei Blaine. E saiu pela porta dos fundos, às onze, para levar.
+
+Na sombra do muro, uma sombra foi atrás dele.
+
+À meia-noite, o Arthur ligou para o vale.
+
+A Ellie atendeu de primeira. Estava acordada. Sentada na cama, de blusa de lã, com a Sylvie de raposa enrolada no colo e a Boo roncando no chão do quarto, ocupando o espaço inteiro entre a cama e a porta.
+
+**Arthur:**
+
+— Você devia estar dormindo.
+
+**Ellie:**
+
+— Você também.
+
+**Arthur:**
+
+— Eu sou o general.
+
+**Ellie:**
+
+— E eu sou a irmã do general. É quase a mesma coisa.
+
+O Arthur riu. Não queria. Saiu.
+
+**Arthur:**
+
+— Quanto hoje?
+
+**Ellie:**
+
+— Três rodadas. Noventa e seis. Noventa e oito. E na terceira eu parei no setenta e um, porque escureceu e o Laço não deixou continuar.
+
+**Arthur:**
+
+— O Laço não deixou?
+
+**Ellie:**
+
+— Ele ficou na frente do alvo. De braços cruzados. Eu disse que ia atirar nele. Ele não saiu. Eu não atirei.
+
+Ela olhou para a Sylvie no colo dela. Passou a mão no pelo preto.
+
+**Ellie:**
+
+— Arthur.
+
+**Arthur:**
+
+— Hum.
+
+**Ellie:**
+
+— Se amanhã acontecer... a coisa... eu vou atirar de verdade. Não em palha.
+
+O Arthur ficou quieto.
+
+**Ellie:**
+
+— Eu sei a diferença. A vó Rinia falou comigo hoje. Ela disse que flecha em palha é para aprender a mão. E flecha de verdade é para aprender o coração. E que o coração aprende mais rápido, mas dói mais.
+
+**Arthur:**
+
+— Ela está certa.
+
+**Ellie:**
+
+— Eu sei. Ela sempre está.
+
+Ela levantou os olhos para a tela.
+
+**Ellie:**
+
+— Vem rápido, tá?
+
+**Arthur:**
+
+— Menos de vinte e oito minutos.
+
+**Ellie:**
+
+— O Shockwave conseguiu?
+
+**Arthur:**
+
+— Ainda não. Mas ele está há seis dias sem sair da sala de máquinas. E o Shockwave nunca disse para mim que não conseguia uma coisa.
+
+A Ellie sorriu. E desligou sem dizer tchau. Do jeito dela.
+
+O Arthur passou a noite na ponte da Infinity. Olhando para o mar escuro. Com o Slayer do lado.
+
+Às quatro e dez, o Shockwave falou. Sem virar da tela.
+
+**Shockwave:**
+
+— Radar. Cento e vinte contatos. Primeira onda. Cento e oitenta quilômetros. Chegam com o sol.
+
+O Arthur não se mexeu.
+
+**Shockwave:**
+
+— E mais uma coisa, general. Sobre o que o Slayer mandou.
+
+**Arthur:**
+
+— O quê?
+
+**Shockwave:**
+
+— De Etistin até o vale. Eu achei um jeito. Desmontei o terceiro reator auxiliar e liguei ele direto no motor principal. A nave aguenta uma vez. Depois precisa de duas semanas de conserto.
+
+Ele virou o olho vermelho para o Slayer.
+
+**Shockwave:**
+
+— Vinte e um minutos.
+
+O Slayer não disse nada.
+
+Mas o Arthur viu ele inclinar a cabeça. Um centímetro. Para o Shockwave.
+
+E lá fora, no horizonte, onde o mar encontrava o céu, uma linha cinza-clara começou a aparecer. Depois outra. Depois cento e vinte velas, pequenas como dentes.
+
+<!-- fim do capítulo 100 -->
+
+## Capítulo 101 — A primeira onda
+
+### Com o sol
+
+Os navios chegaram com o sol. Do jeito que o Shockwave tinha dito.
+
+Cento e vinte. O Arthur contou da torre leste do palácio, de pé na janela da sala de guerra, com o binóculo do Price nas mãos. Cento e vinte velas pretas, com a cobra de chifres pintada em vermelho, vindo em linha pelo mar verde da baía. Três fileiras. Os menores na frente, rápidos, cheios de soldados. Os maiores atrás, devagar, baixos na água de tanto peso.
+
+E atrás deles, longe, no horizonte, mais. Muito mais. Uma floresta de mastros que não acabava.
+
+**Shockwave (pelo comunicador):**
+
+— Primeira onda: cento e vinte navios. Estimativa: quinze mil soldados. Segunda onda a sessenta quilômetros. Terceira a cento e trinta. Velocidade constante. Vento a favor deles.
+
+**Arthur:**
+
+— Hora da primeira na praia?
+
+**Shockwave (pelo comunicador):**
+
+— Seis e quarenta e dois.
+
+O Arthur abaixou o binóculo.
+
+A praia de Etistin estava embaixo dele. Larga, de areia branca, com a duna atrás, e a muralha nova de pedra cinza atrás da duna. Vazia. Do jeito que tinha que estar. Nenhum soldado na areia. Nenhuma tenda. Só as marcas dos magos de terra do Bairon, que tinham passado a noite enterrando runas a dois metros de profundidade, de ponta a ponta, do farol do norte até as pedras do sul.
+
+Atrás da duna, escondidos, os Space Marines. Seis capítulos. Seis mil homens deitados na areia do outro lado, com as armas apontadas para cima, esperando.
+
+E nas torres do farol, os canhões de mana, carregados, com os magos de Sapin do lado, de mão na pedra.
+
+O Virion estava atrás do Arthur. Na mesa de pedra. Com o mapa da costa aceso em luz azul em cima dela, porque o Shockwave tinha mandado um projetor pequeno na noite anterior e o velho elfo tinha ficado meia hora mexendo nele antes de admitir que era útil.
+
+**Virion:**
+
+— General.
+
+**Arthur:**
+
+— Comandante.
+
+**Virion:**
+
+— Você dormiu?
+
+**Arthur:**
+
+— Não.
+
+**Virion:**
+
+— Nem eu.
+
+Ele olhou para o mapa.
+
+**Virion:**
+
+— Na primeira guerra que eu comandei, eu tinha cento e oitenta anos. Contra os humanos, antes do tratado. Eu também não dormi na noite antes. E na manhã, quando os navios apareceram, eu fiquei tão nervoso que vomitei atrás de uma tenda. Ninguém viu. Só o meu pai.
+
+O Arthur virou a cabeça para ele.
+
+**Virion:**
+
+— Eu estou te contando para você saber que é normal.
+
+**Arthur:**
+
+— Eu não estou com vontade de vomitar.
+
+**Virion:**
+
+— Eu sei. Você está com outra coisa. Eu vejo na sua mão.
+
+O Arthur olhou para baixo. A mão direita estava fechada em volta do parapeito da janela. Os dedos brancos. A marca escura estava quente. Os veios de prata estavam pulsando rápido.
+
+Ele abriu a mão.
+
+Não era Etistin. O Virion sabia. Ele sabia que o Virion sabia.
+
+Era o vale.
+
+### A lanterna vermelha
+
+Às seis e meia, a sombra do canto da sala de guerra se levantou.
+
+O Jin-Woo saiu dela de mãos nos bolsos, como sempre, e parou do lado da mesa. O Virion já nem levava mais susto.
+
+**Jin-Woo:**
+
+— O criado.
+
+**Arthur:**
+
+— Fala.
+
+**Jin-Woo:**
+
+— Saiu pela porta dos fundos às onze. Desceu até o porto velho, o dos pescadores, do lado norte, onde ninguém guarda porque ninguém acha que importa. Entrou num barco pequeno. Um barco de pesca. Com uma lanterna vermelha na proa, apagada. Tinha um homem dentro esperando. Alacryano. Com as runas escondidas debaixo de uma camisa de pescador.
+
+**Virion:**
+
+— E a carta?
+
+**Jin-Woo:**
+
+— O criado deu. O pescador leu. Na luz de uma vela. Duas vezes. Depois perguntou uma coisa.
+
+**Arthur:**
+
+— O quê?
+
+**Jin-Woo:**
+
+— "O rei está doente mesmo?" E o criado disse que estava. Que estava de cama com febre, e que a rainha não deixava ninguém entrar.
+
+O Virion fechou os olhos.
+
+**Virion:**
+
+— E o pescador acreditou.
+
+**Jin-Woo:**
+
+— Acreditou. Disse que era até melhor. Que rei doente não muda de ideia.
+
+Ele tirou uma mão do bolso.
+
+**Jin-Woo:**
+
+— Aí o pescador deu um recado para o criado levar de volta. Na terceira onda, quando a nave sair, alguém tem que acender um fogo vermelho na torre oeste do palácio. É o sinal. Quando eles virem o fogo vermelho, eles mandam a coluna para o portão. E o portão tem que estar aberto.
+
+**Arthur:**
+
+— Quando a nave sair.
+
+**Jin-Woo:**
+
+— Quando a nave sair. Foi o que ele disse. Não "se". "Quando".
+
+O Arthur olhou para o Slayer. O Slayer olhou de volta. Os dois pensaram a mesma coisa.
+
+O Agrona sabia que a nave ia sair. Contava com isso. Tinha montado o dia inteiro em volta disso.
+
+**Jin-Woo:**
+
+— O barco saiu às duas da manhã. Remando. Para o mar. Para a frota.
+
+Ele pôs a mão de volta no bolso.
+
+**Jin-Woo:**
+
+— A minha sombra foi junto. Está sentada no fundo do barco agora. Embaixo da rede. Que é onde ela vai ficar até eu chamar.
+
+O Virion abriu os olhos e olhou para o homem de casaco preto um tempo.
+
+**Virion:**
+
+— Eu estou feliz que você está do nosso lado, rapaz.
+
+**Jin-Woo:**
+
+— Eu também, comandante. O outro lado não tem comida boa.
+
+### Seis e quarenta e dois
+
+O primeiro navio bateu na areia às seis e quarenta e um. Um minuto adiantado.
+
+Era um dos pequenos. Rápido. Com a proa pintada de vermelho. Encalhou de lado, e a rampa da frente caiu na água rasa, e de dentro saiu uma onda de soldados de armadura escura, gritando, com as lanças para cima e as runas acesas nas costas.
+
+Correram pela água até os joelhos. Até a canela. Até a areia molhada.
+
+E pisaram.
+
+O Arthur não ouviu nada da torre. Mas viu. A areia molhada, onde a onda batia, mudou de cor. De branco para cinza. De cinza para marrom. E os soldados que estavam correndo em cima dela afundaram. De uma vez. Até a cintura. Até o peito. Como se a praia tivesse virado mingau.
+
+Os da frente gritaram. Os de trás não viram a tempo e caíram em cima deles. Os que estavam saindo do navio pararam na rampa, sem entender.
+
+**Bairon (pelo comunicador):**
+
+— Segurou.
+
+A voz dele estava satisfeita. Do jeito que o Bairon ficava quando uma coisa que ele tinha feito funcionava e ele não precisava dizer que tinha funcionado.
+
+Mais navios bateram. Dez. Vinte. Quarenta. A linha da praia inteira virou uma fila de proas pretas encalhadas, de rampas caindo, de soldados saindo. E todos pisavam na areia molhada. E todos afundavam.
+
+Alguns tinham magos com eles. Os magos de terra de Alacrya tentaram endurecer a lama. Conseguiram, em alguns pontos. Abriram caminhos estreitos, de dois metros, de pedra dura, por onde os soldados começaram a correr em fila, para a duna.
+
+**Arthur:**
+
+— Farol.
+
+Os canhões de mana atiraram.
+
+Seis torres. Seis feixes de luz azul, grossos como troncos, que desceram em diagonal na direção da praia e acertaram os caminhos de pedra. Um de cada vez. O barulho chegou na torre do palácio meio segundo depois. Um estrondo que fez as janelas da sala de guerra tremerem.
+
+Os caminhos sumiram. Com quem estava em cima deles.
+
+O Arthur não desviou os olhos.
+
+Ele tinha aprendido isso na primeira vida. O general olha. Sempre. Se o general não olha, ele esquece o preço. E se esquece o preço, gasta demais.
+
+**Shockwave (pelo comunicador):**
+
+— Oitenta navios encalhados. Estimativa de dez mil soldados na praia. Quatro mil presos na lama. O resto está se juntando nos pontos duros. Três grupos. Norte, centro, pedras do sul. Vão tentar a duna em três lugares ao mesmo tempo.
+
+**Arthur:**
+
+— Deixa eles chegarem no pé da duna.
+
+**Virion:**
+
+— Arthur...
+
+**Arthur:**
+
+— No pé da duna, comandante. Nem um passo antes.
+
+O Virion olhou para ele. Depois olhou para o mapa. Depois para a praia, pela janela.
+
+E não discutiu.
+
+### A duna
+
+Os três grupos chegaram no pé da duna às sete e dez.
+
+Eram uns dois mil cada. Molhados até o peito, cheios de lama, mas inteiros, com as runas acesas, com os escudos de mana levantados. E com raiva. Muita raiva. Tinham visto os companheiros afundar. Tinham visto os caminhos sumirem no fogo azul. E agora estavam no pé de uma duna de areia branca, que subia uns oito metros, e que do outro lado só podia ter a muralha cinza e os soldados de Sapin.
+
+Começaram a subir. Gritando.
+
+No meio da subida, a areia do topo da duna se mexeu.
+
+E seis mil homens de armadura levantaram.
+
+Não de uma vez. Em ondas. Primeiro os do centro. Depois os dos lados. Como uma maré subindo. Armaduras de seis cores diferentes. Azul-escuro com dourado. Vermelho-sangue. Branco com a cruz preta. Amarelo e preto. Verde com a serpente. E preto, com a caveira prateada.
+
+Seis mil homens. Cada um do tamanho de dois alacryanos. Com as armas apontadas para baixo.
+
+Os soldados de Alacrya pararam no meio da duna. Os gritos morreram. Alguns tentaram voltar. Mas atrás deles vinham os outros, empurrando, sem ver o que tinha lá em cima.
+
+O mestre de azul-escuro com dourado levantou o punho.
+
+**Mestre de azul:**
+
+— Pelo Imperador.
+
+Seis mil vozes responderam ao mesmo tempo. O Arthur ouviu daqui, da torre. Um trovão que vinha de gente.
+
+E a duna inteira acendeu.
+
+O Arthur não ia esquecer aquele barulho nunca. Não era tiro. Não era explosão. Era uma coisa mais grossa. Seis mil armas atirando juntas, sem parar, de cima para baixo, numa duna de oito metros, por trinta segundos. O barulho subiu até a torre do palácio e ficou. Como se o céu tivesse ficado pesado.
+
+Quando parou, os três grupos não existiam mais.
+
+O mestre de preto, o da caveira prateada, foi o primeiro a descer a duna. Sozinho. Andando. Com a espada na mão. Até a beira da água. E ficou lá, olhando para os oitenta navios encalhados e para os quatro mil soldados ainda presos na lama até o peito.
+
+**Mestre de preto (pelo comunicador):**
+
+— General. Os da lama.
+
+O Arthur ficou quieto.
+
+**Mestre de preto (pelo comunicador):**
+
+— Estão presos. Desarmados, alguns. Gritando, a maioria. Se ficarem, a maré sobe em duas horas e eles morrem afogados.
+
+**Arthur:**
+
+— E se a gente tirar?
+
+**Mestre de preto (pelo comunicador):**
+
+— São quatro mil prisioneiros. No meio de uma batalha que ainda não acabou.
+
+Ele não disse mais nada. Não disse o que achava. Esperou.
+
+O Arthur olhou para a praia. Para os quatro mil. Para os rostos. Daqui, com o binóculo, dava para ver os rostos. Rapazes. Muitos. Da idade do Curtis. Da idade que ele tinha antes da sala do tempo.
+
+**Arthur:**
+
+— Bairon.
+
+**Bairon (pelo comunicador):**
+
+— General.
+
+**Arthur:**
+
+— Endurece a lama. Só em volta deles. Uma parede. Que eles não saiam e que a maré não entre.
+
+O Bairon ficou quieto um segundo.
+
+**Bairon (pelo comunicador):**
+
+— Vai custar mana que eu queria guardar para a segunda onda.
+
+**Arthur:**
+
+— Eu sei.
+
+**Bairon (pelo comunicador):**
+
+— Entendido.
+
+A lama em volta dos quatro mil endureceu. Virou uma cerca de pedra, de um metro e meio, em volta de cada grupo. Os soldados presos pararam de gritar. Olharam em volta. Para a cerca. Para a duna. Para os homens enormes de armadura em cima dela, que tinham parado de atirar.
+
+E, um de cada vez, começaram a soltar as armas.
+
+O mestre de preto ficou olhando para isso da beira da água.
+
+**Mestre de preto (pelo comunicador):**
+
+— O senhor é um general estranho.
+
+**Arthur:**
+
+— Já me disseram.
+
+**Mestre de preto (pelo comunicador):**
+
+— Não foi crítica.
+
+E voltou para a duna.
+
+### A padaria
+
+Na rua do portão oeste, ninguém tinha visto nada da praia. Só ouvido.
+
+O trovão da duna tinha chegado até ali, por cima dos telhados, e feito os vidros da padaria da senhora Hennet tremerem nas molduras. O Curtis estava sentado no chão, embaixo da janela da frente, com as costas na parede e a espada no colo. Não se mexeu quando os vidros tremeram. Só fechou os olhos.
+
+A Kathyln estava do outro lado da rua. Na casa da escola de música. No segundo andar, atrás do piano velho, com a QUEBEC. Dava para ver a janela da padaria da janela dela. O Arthur tinha mudado a QUEBEC de lugar na noite anterior, sem dizer por quê. Ela não tinha perguntado.
+
+O comunicador dela chiou. No canal da equipe.
+
+**Curtis (pelo comunicador):**
+
+— Kath.
+
+**Kathyln (pelo comunicador):**
+
+— Curtis. Esse canal é da QUEBEC.
+
+**Curtis (pelo comunicador):**
+
+— O Rourke me deu a frequência. Ele disse que você ia ficar brava, mas que era para eu ligar mesmo assim.
+
+A Kathyln olhou para o sargento Rourke, sentado do lado da porta, de costas para ela. Ele não virou. Mas levantou o polegar.
+
+**Kathyln (pelo comunicador):**
+
+— O que foi?
+
+**Curtis (pelo comunicador):**
+
+— Nada. Eu só... Tem cheiro de pão aqui ainda. Ela apagou o forno ontem à noite. Mas o cheiro ficou. Na parede. No chão. Igual a quando a gente era pequeno.
+
+A Kathyln ficou quieta.
+
+**Curtis (pelo comunicador):**
+
+— Lembra quando o pai descobriu? Que a gente fugia para cá? E em vez de brigar, ele veio junto, na semana seguinte. Disfarçado. Com um chapéu ridículo. E comeu três pães de mel, e a senhora Hennet fingiu que não sabia que era o rei.
+
+**Kathyln (pelo comunicador):**
+
+— Lembro.
+
+**Curtis (pelo comunicador):**
+
+— Eu não consigo juntar aquele homem com o homem da sala pequena.
+
+A Kathyln fechou os olhos.
+
+**Kathyln (pelo comunicador):**
+
+— É o mesmo homem, Curtis. É isso que dói.
+
+O Curtis não respondeu por um tempo. Quando respondeu, a voz estava mais firme.
+
+**Curtis (pelo comunicador):**
+
+— Quando eles entrarem pelo portão, eu vou estar nessa janela.
+
+**Kathyln (pelo comunicador):**
+
+— Eu sei. Eu vou estar nessa aqui. Bem na frente.
+
+**Curtis (pelo comunicador):**
+
+— Você me cobre?
+
+**Kathyln (pelo comunicador):**
+
+— Sempre cobri.
+
+O Curtis riu. Baixo. E desligou.
+
+O Rourke, de costas, abaixou o polegar.
+
+### No vale, às oito
+
+A oitocentos quilômetros dali, no vale do refúgio, a manhã estava fria e azul.
+
+A Ellie acordou às seis, como todos os dias. Vestiu a calça de farda. A bota. A blusa de lã da mãe. Prendeu o cabelo no rabo de cavalo torto, porque nunca tinha aprendido a fazer reto e já tinha desistido de aprender. Pegou o arco. A aljava. E a flecha de ponta vermelha, a de Argent, que o Arthur tinha dado e que ela nunca tinha atirado, e que ela guardava separada, num bolso de couro costurado na lateral da aljava.
+
+A Sylvie acordou junto. Pulou da cama. Virou menina no chão.
+
+**Sylvie:**
+
+— Hoje?
+
+A Ellie olhou para ela. A Sylvie não falava em voz alta quase nunca. Só com a Ellie, e só quando estavam sozinhas.
+
+**Ellie:**
+
+— Hoje.
+
+**Sylvie:**
+
+— Você está com medo?
+
+**Ellie:**
+
+— Estou.
+
+**Sylvie:**
+
+— Eu também.
+
+As duas ficaram olhando uma para a outra. Uma menina de onze anos de rabo de cavalo torto. Uma dragoa de não-sei-quantos anos com cara de menina de dez.
+
+**Ellie:**
+
+— Café?
+
+**Sylvie:**
+
+— Café.
+
+Desceram para a cozinha.
+
+A Rinia estava lá. Na cadeira de palha. Com o bolo em cima da mesa. Outro. De maçã de novo.
+
+E com um pedaço faltando.
+
+A Ellie parou na porta. Olhou para o bolo. Para o pedaço faltando. Para a Rinia.
+
+A Rinia estava mastigando.
+
+**Ellie:**
+
+— Você comeu.
+
+**Rinia:**
+
+— Comi.
+
+**Ellie:**
+
+— Você disse que bolo é para quando a gente está tranquila.
+
+A Rinia engoliu. Limpou a boca com o guardanapo. Olhou para a menina na porta.
+
+**Rinia:**
+
+— Eu acordei hoje e só vi uma versão, menina. Uma só. Pela primeira vez em dez dias.
+
+Ela cortou outro pedaço. Colocou num prato. Empurrou pela mesa.
+
+**Rinia:**
+
+— Come. Você vai precisar.
+
+A Ellie ficou olhando para o prato. Depois sentou. E comeu. Com a Sylvie do lado, comendo também, com as duas mãos, sujando a roupa de escama de farelo.
+
+Lá fora, no campo dos alvos, o Laço estava de pé no muro. De braços cruzados. Olhando para o céu.
+
+Não para o alvo. Para o céu.
+
+### Os dois do muro
+
+Às oito e meia, a Ellie começou a primeira rodada do dia.
+
+O Grey Knight da marca de sapato no joelho estava lá, contando. Os outros sete estavam espalhados pelo vale. Nas entradas. No castelo. No lago. O Custode de ouro estava no meio do campo de treino, sozinho, de pé, com a lança na mão, sem nenhuma criança em volta. Os quatro Shadowkeepers da porta estavam na porta. O capítulo verde estava nas cavernas. Os seis dragões estavam nos picos. As cem sombras estavam no chão.
+
+E tudo estava quieto.
+
+**Grey Knight:**
+
+— Trinta e quatro.
+
+Centro.
+
+**Grey Knight:**
+
+— Trinta e cinco.
+
+Centro.
+
+A Sylvie, de raposa, em cima da cabeça da Boo, ficou de pé de repente. O pelo eriçou do focinho até o rabo.
+
+A Ellie parou com a flecha trinta e seis encaixada.
+
+**Ellie:**
+
+— Sylvie?
+
+A Sylvie não respondeu. Estava olhando para o céu. Para o mesmo lugar onde o Laço estava olhando.
+
+O Laço descruzou os braços.
+
+O Grey Knight parou de contar. Virou a cabeça. E puxou a espada.
+
+E a Ellie olhou para cima.
+
+O céu em cima do vale estava azul. Limpo. Sem nuvem nenhuma. E no meio dele, bem em cima do campo de treino, a uns duzentos metros de altura, tinha uma linha.
+
+Preta. Fina. Vertical. Como um fio de cabelo desenhado no ar.
+
+Do tamanho de uma mão.
+
+A Ellie conhecia aquela linha. O Arthur tinha contado. A Seris jogava papel por ela. A Seris tinha saído por uma dela em Vildorial.
+
+Mas a Seris era uma só. E a linha era uma só.
+
+Até virar duas.
+
+Do lado da primeira, apareceu outra. Igual. Preta. Fina. Depois outra. Depois mais quatro. Depois dez. Depois a Ellie parou de contar, porque eram muitas, e porque estavam se mexendo. Estavam andando no céu. Se espalhando. Fazendo uma curva. Uma curva grande, de um lado do vale até o outro, por cima do campo, por cima do castelo, por cima do lago.
+
+Fechando um círculo.
+
+**Grey Knight:**
+
+— Para dentro. Agora.
+
+A Ellie não se mexeu.
+
+**Grey Knight:**
+
+— Menina. Para dentro.
+
+O Laço pulou do muro. Caiu na grama do lado dela. Sem barulho. E pôs a mão no ombro dela. Não empurrou. Só pôs.
+
+E a Ellie, finalmente, abaixou o arco.
+
+Olhou para o relógio da torre do castelo. O relógio velho, de ponteiro de ferro, que a Rinia dizia que atrasava quatro minutos desde antes de ela nascer.
+
+Oito e quarenta e um.
+
+A oitocentos quilômetros dali, em Etistin, a primeira onda tinha acabado de terminar.
+
+### A segunda onda
+
+**Shockwave (pelo comunicador):**
+
+— General.
+
+A voz do Shockwave mudou. O Arthur ouviu na hora. Não mudou de volume. Nem de ritmo. Mas tinha uma coisa nela que ele nunca tinha ouvido antes, em mais de um ano de Baluarte.
+
+**Shockwave (pelo comunicador):**
+
+— O vale. As sombras do Jin-Woo estão vendo. Cortes no ar. Em círculo. Em cima do campo. Trezentos metros de diâmetro. Começaram às oito e quarenta. Ainda não abriram. Estão se ligando. Um no outro.
+
+O Arthur largou o binóculo. Ele caiu no chão de pedra da sala de guerra e rachou a lente.
+
+Ninguém pegou.
+
+O Virion levantou da mesa.
+
+**Arthur:**
+
+— Quanto tempo até abrir?
+
+**Shockwave (pelo comunicador):**
+
+— Não sei. Nunca vi um desse tamanho. A Seris levou quatro segundos para abrir um de dois metros em Vildorial. Se a conta for proporcional...
+
+**Arthur:**
+
+— Quanto?
+
+**Shockwave (pelo comunicador):**
+
+— Dez minutos. Talvez quinze.
+
+O Arthur virou para a janela.
+
+Na baía, a segunda onda estava chegando. Cem navios. Os grandes. Com os magos pesados. E a Varay estava de pé na ponta do quebra-mar, sozinha, de branco, com as duas mãos abertas, olhando para eles.
+
+E atrás da segunda onda, longe, já dava para ver a terceira.
+
+O Slayer estava do lado dele. O Arthur não tinha ouvido ele chegar. Nunca ouvia.
+
+**Doom Slayer:**
+
+— Ainda não.
+
+O Arthur virou para ele.
+
+**Arthur:**
+
+— Slayer...
+
+**Doom Slayer:**
+
+— Ainda não abriu. Quando abrir, a gente vai. Se a gente for agora, chega lá e o corte ainda está fechado, e o Agrona fecha ele e abre em outro lugar. Do jeito que o Price falou. A gente tem que estar aqui quando ele ver que a gente está aqui. E chegar lá quando ele achar que a gente não vai.
+
+O Arthur ficou olhando para ele.
+
+**Arthur:**
+
+— Você quer que eu espere.
+
+**Doom Slayer:**
+
+— Eu quero que você espere a casa ficar cheia.
+
+O Arthur fechou a mão direita.
+
+A marca estava fria.
+
+Fria como uma pedra no fundo de um rio.
+
+Ele olhou para ela. E, pela primeira vez, entendeu o que a Rinia tinha dito. Não com a cabeça. Com a mão.
+
+Alguém que ele amava ia precisar de proteção. E ele não estava perto o bastante para proteger com as mãos.
+
+O comunicador chiou. No canal da Baluarte. O canal que todas as equipes ouviam.
+
+**Price (pelo comunicador):**
+
+— Filho. A gente ouviu.
+
+O Arthur não respondeu.
+
+**Price (pelo comunicador):**
+
+— A 141 está pronta. A ALFA está pronta. A BRAVO, a QUEBEC, todas, da ALFA até a SIERRA. A TANGO também, a princesa mandou dizer. O Chief já está na rampa. O Kratos nem desceu da nave. Ninguém vai perguntar nada quando você disser. Só diz.
+
+**Arthur:**
+
+— Ainda não.
+
+**Price (pelo comunicador):**
+
+— Ainda não. Entendido.
+
+O canal ficou quieto. Mas o Arthur sabia, sem precisar ver, que em cada telhado, em cada casa da rua do portão, em cada convés da Infinity, tinha alguém com a mão no equipamento. Esperando uma palavra.
+
+Lá na ponta do quebra-mar, a Varay baixou as mãos.
+
+E a baía inteira de Etistin, de uma ponta à outra, congelou.
+
+<!-- fim do capítulo 101 -->
+
+## Capítulo 102 — A escolha
+
+### O gelo
+
+O Arthur nunca tinha visto a Varay Aurae usar tudo.
+
+Tinha visto ela congelar um corredor. Um rio. Uma fileira de soldados em Slore, que ele só conhecia por relatório. Mas nunca tinha visto ela parar na ponta de um quebra-mar, sozinha, de branco, e decidir que o mar ia parar de se mexer.
+
+Começou embaixo dela. Na pedra do quebra-mar. Uma camada branca, fina, como geada numa manhã de inverno. Depois desceu para a água. E a água, onde a geada encostou, ficou parada. Lisa. Como vidro. E depois branca. E a parte branca começou a correr.
+
+Para a frente. Para os lados. Rápido. Mais rápido do que um cavalo. Uma linha branca abrindo pela baía verde, em leque, a partir do quebra-mar, até onde a vista alcançava. As ondas pararam no meio. Congeladas de pé, com a crista curvada, como se alguém tivesse tirado um retrato do mar.
+
+E os cem navios grandes da segunda onda, que estavam a oitocentos metros da praia, vindo devagar, baixos na água de tanto peso, pararam também.
+
+Não porque quiseram. Porque o mar em volta deles tinha virado pedra.
+
+O barulho chegou depois. Um rangido enorme. Madeira contra gelo. Cem cascos sendo apertados ao mesmo tempo. Alguns racharam. Um dos maiores, no meio da fila, tombou de lado devagar, preso pela metade, e os soldados no convés escorregaram para o gelo gritando.
+
+A Varay ficou de pé na ponta do quebra-mar. Com as mãos para baixo. Sem se mexer.
+
+O gelo nos braços dela tinha subido até o pescoço.
+
+**Shockwave (pelo comunicador):**
+
+— Gelo confirmado. Doze quilômetros quadrados. Espessura média: um metro e oitenta. Os cem navios da segunda onda estão presos. Distância da praia: setecentos e setenta metros. Fora do alcance dos magos pesados.
+
+O Virion soltou o ar devagar.
+
+**Virion:**
+
+— Eu já vi ela fazer isso uma vez. Numa batalha contra bestas no norte, há quinze anos. Num lago. Um lago, Arthur.
+
+Ele olhou para a baía branca.
+
+**Virion:**
+
+— Isso é um mar.
+
+Os magos pesados de Alacrya não demoraram a entender. Saíram dos navios. Desceram pelas laterais. E começaram a andar pelo gelo, em direção à praia, em grupos, com as runas acesas, alguns já soltando fogo nas mãos para derreter o caminho.
+
+**Arthur:**
+
+— Bairon.
+
+**Bairon (pelo comunicador):**
+
+— Eu vi.
+
+O Bairon estava no telhado do farol do meio. O Arthur via ele daqui, de vermelho, pequeno. Levantou as mãos.
+
+E o céu em cima do gelo pegou fogo.
+
+Não foi uma bola. Não foi um raio. Foi uma cortina. Vermelha e laranja, comprida, de quinhentos metros de largura, que desceu do alto sobre os grupos de magos no meio do gelo. Os magos levantaram escudos. Alguns aguentaram. Muitos não.
+
+E os que aguentaram, que continuaram andando, que chegaram a trezentos metros da praia, começaram a cair um por um. Sem barulho. Com uma flecha de mana verde no meio do peito, ou da garganta, ou do olho.
+
+Das pedras do sul, onde a Aya estava com os arqueiros elfos, ninguém via nada. Nem um movimento. Nem uma capa. Só as flechas.
+
+**Mica (pelo comunicador):**
+
+— General.
+
+A voz da Mica vinha abafada. Como de dentro de uma caixa. Ela estava embaixo da cidade, a trinta metros de profundidade, com a mão na pedra, desde as cinco da manhã.
+
+**Arthur:**
+
+— Mica.
+
+**Mica (pelo comunicador):**
+
+— A pedra está quieta. Nenhum túnel novo. Nenhum anão cavando. Ninguém embaixo de Etistin, só a Mica. A Mica só queria dizer.
+
+**Arthur:**
+
+— Obrigado, Mica.
+
+**Mica (pelo comunicador):**
+
+— E a Mica ouviu uma coisa. Na pedra. Muito longe. Para o leste. Como uma porta muito grande abrindo dentro de uma montanha.
+
+O Arthur não respondeu.
+
+**Mica (pelo comunicador):**
+
+— A Mica não sabe o que é. Mas a pedra não gostou.
+
+
+### Oito e cinquenta e dois
+
+**Shockwave (pelo comunicador):**
+
+— Os cortes do vale se ligaram. Todos. O círculo está fechado. Trezentos metros. Está... abrindo.
+
+O Arthur ficou parado.
+
+**Shockwave (pelo comunicador):**
+
+— Abrindo. Devagar. Do centro para fora. Como um olho.
+
+**Arthur:**
+
+— As sombras estão vendo o outro lado?
+
+**Shockwave (pelo comunicador):**
+
+— Estão. Uma clareira. Grande. O círculo marcado no chão de Alacrya. E em cima dele...
+
+Ele parou.
+
+**Shockwave (pelo comunicador):**
+
+— Muitas.
+
+O Arthur fechou os olhos.
+
+Ele não queria ver. Não precisava ver. O Shockwave tinha mostrado a imagem térmica de uma carroça. Oito corpos frios, sem rosto, deitados como lenha. E agora tinha muitas.
+
+**Arthur:**
+
+— Quantas?
+
+**Shockwave (pelo comunicador):**
+
+— Ainda não dá para contar. Estão de pé. Em fileiras. Paradas. Esperando o corte terminar de abrir. A primeira fileira tem quarenta. Estou contando fileiras.
+
+Silêncio.
+
+**Shockwave (pelo comunicador):**
+
+— Dezoito fileiras.
+
+Setecentas e vinte.
+
+O Arthur abriu os olhos. Olhou para a mão direita. A marca estava fria. Fria. Fria.
+
+**Shockwave (pelo comunicador):**
+
+— Tem mais duas coisas na clareira. Na frente das fileiras. Duas pessoas. Uma mulher alta, de cabelo branco comprido, com dois chifres curvos para trás, de vestido escuro. E um homem enorme, de armadura pesada, com chifres grossos para a frente, como de touro.
+
+**Virion:**
+
+— Viessa. E Dragoth.
+
+O velho elfo disse os dois nomes como quem fala de uma doença.
+
+**Virion:**
+
+— Foices. As duas. A de Truacia e a de Vechor.
+
+**Shockwave (pelo comunicador):**
+
+— O corte está em sessenta por cento. A esse ritmo, abre completo em quatro minutos.
+
+O Arthur virou para o Slayer.
+
+O Slayer estava olhando pela janela. Para a baía branca. Para a terceira onda, que tinha chegado mais perto. Para os navios pretos, que estavam parando antes do gelo, em fila, como quem espera um sinal.
+
+**Doom Slayer:**
+
+— Eles estão esperando a nave sair.
+
+**Arthur:**
+
+— Eu sei.
+
+**Doom Slayer:**
+
+— Quando a nave sair, a terceira onda contorna o gelo pelo norte e vem para o portão. As Foices vêm junto.
+
+**Arthur:**
+
+— Eu sei.
+
+O Slayer virou o visor para ele.
+
+**Doom Slayer:**
+
+— Então decide quem fica na rua.
+
+### Quem fica
+
+O Arthur saiu da sala de guerra correndo. Desceu a escada da torre. Atravessou o pátio do palácio. Com o Slayer atrás, um passo, como sempre.
+
+Não precisava ir pessoalmente. Tinha comunicador. Tinha o Shockwave. Tinha o Virion na sala de guerra.
+
+Mas tinha coisas que um general falava olhando na cara.
+
+Os seis mestres de capítulo estavam no pé da duna. Tinham descido depois da primeira onda e estavam conferindo os mortos e os feridos dos próprios capítulos, que eram poucos. O Arthur chegou correndo pela areia. Parou na frente deles.
+
+**Arthur:**
+
+— Mestres.
+
+Os seis viraram.
+
+**Arthur:**
+
+— O vale está abrindo. Setecentas e vinte coisas e duas Foices. Em quatro minutos, a nave sai. E eu saio com ela. E a Baluarte inteira sai comigo.
+
+Nenhum dos seis disse nada.
+
+**Arthur:**
+
+— Quando a nave sair, a terceira onda vai para o portão oeste. Com a Cadell e a Melzri. A rua está pronta. A armadilha está pronta. Mas quem ia ficar na rua era a Baluarte.
+
+Ele parou. Respirou.
+
+**Arthur:**
+
+— Eu preciso de alguém na rua.
+
+O mestre de azul-escuro com bordas douradas abriu a boca.
+
+Mas o de preto, o da caveira prateada, falou primeiro.
+
+**Mestre de preto:**
+
+— A rua é nossa.
+
+O Arthur olhou para ele.
+
+**Mestre de preto:**
+
+— O senhor disse que a gente conhece esse tipo de guerra melhor que o senhor. A gente conhece. Uma rua em curva. Uma porta aberta de propósito. Um inimigo que entra achando que ganhou. A gente fez isso em mais mundos do que o senhor sabe contar.
+
+Ele pôs o capacete.
+
+**Mestre de preto:**
+
+— Três capítulos na rua. Os outros três na duna, para quem tentar a praia de novo. As Lanças no gelo. E o velho elfo na torre, que é onde ele tem que estar.
+
+O mestre de azul fechou a boca. Depois balançou a cabeça.
+
+**Mestre de azul:**
+
+— Ele está certo, general. É o que eu ia dizer. Com menos palavras.
+
+O Arthur olhou para os seis. Seis gigantes de armadura de cores diferentes. Que tinham vindo de um mundo onde a guerra não acabava há dez mil anos. Que não tinham nada a ver com Dicathen. Com Etistin. Com a padaria da senhora Hennet.
+
+**Arthur:**
+
+— Obrigado.
+
+**Mestre de preto:**
+
+— Não agradeça. Vai buscar a sua irmã.
+
+E virou de costas. E os outros cinco viraram junto com ele, sem ninguém mandar, e foram andando pela areia em direção à cidade.
+
+### Todas as equipes
+
+O Arthur levantou o comunicador.
+
+**Arthur (pelo comunicador):**
+
+— Todas as equipes. Canal geral. ALFA a TANGO. Autobots. BT. Para a nave. Agora.
+
+Não precisou repetir.
+
+Nos telhados do lado norte da rua do portão, a 141 levantou ao mesmo tempo. O Ghost guardou o fuzil nas costas. O Soap pulou de um telhado para o outro, rindo de nada, como sempre. O Gaz conferiu a munição uma última vez. E o Price ficou um segundo a mais, olhando para a rua lá embaixo. Para o portão. Para a curva. Para a praça.
+
+Depois acendeu o charuto e foi atrás deles.
+
+Nas casas do lado sul, a ALFA saiu pelos buracos que tinha aberto nas paredes, uma casa depois da outra, em fila, sem pisar na rua. Os Autobots viraram na praça do mercado, devagar, com o chão tremendo, e foram para o campo atrás do palácio, onde a nave pequena estava descendo.
+
+E na padaria da senhora Hennet, o Curtis não levantou.
+
+Estava sentado no chão. Embaixo da janela. Com a espada no colo. Ouvindo o rádio.
+
+**Capitão da BRAVO (pelo comunicador):**
+
+— Glayder. Vamos.
+
+O Curtis não respondeu.
+
+**Capitão da BRAVO (pelo comunicador):**
+
+— Glayder.
+
+**Curtis (pelo comunicador):**
+
+— Eu disse que ficava nessa porta.
+
+O Arthur ouviu. Estava no meio da areia, voltando da duna. Parou.
+
+**Arthur (pelo comunicador):**
+
+— Curtis.
+
+**Curtis (pelo comunicador):**
+
+— Eu disse, Arthur. Você deixou. A quarta casa. A porta dela.
+
+**Arthur (pelo comunicador):**
+
+— Eu deixei a BRAVO ficar na rua. A BRAVO não vai ficar. Você é BRAVO.
+
+Silêncio.
+
+**Curtis (pelo comunicador):**
+
+— Então eu saio da BRAVO.
+
+O Arthur fechou os olhos. Andando. Não parou de andar.
+
+**Arthur (pelo comunicador):**
+
+— Curtis. Escuta. Daqui a dez minutos vão entrar pelo portão uns cinco mil soldados e duas Foices. E quem vai estar na rua esperando são três capítulos de Space Marines. Três mil homens que fazem isso há dez mil anos. Você não vai proteger a padaria ficando lá dentro. Vai ser só mais uma coisa para eles proteger.
+
+Silêncio.
+
+**Arthur (pelo comunicador):**
+
+— E no vale tem setecentas e vinte coisas sem cara e uma menina de onze anos. A minha irmã. Eu preciso de todo mundo. Eu preciso de você.
+
+Silêncio mais comprido.
+
+Aí, do outro lado da rua, da janela do segundo andar da escola de música, uma voz no mesmo canal. Baixa. Calma.
+
+**Kathyln (pelo comunicador):**
+
+— Curtis. Eu estou saindo. Você vem comigo?
+
+O Arthur não ouviu a resposta. O Curtis não respondeu pelo rádio.
+
+Mas, um minuto depois, quando a nave pequena da BRAVO levantou do campo atrás do palácio, o capitão contou doze. E o décimo segundo era um rapaz de cabelo escuro, com fogo correndo pela lâmina da espada sem ele perceber, sentado do lado da janela, olhando para baixo. Para a rua. Para o letreiro azul de uma padaria.
+
+### A TANGO
+
+A TANGO subiu pela rampa do convés oito quando a nave já estava começando a levantar.
+
+Os quatro. A Tessia na frente, de farda escura com a linha verde na manga, com o chapéu de aba larga do Mordrek preso nas costas por uma tira, porque ela tinha se recusado a deixar ele no convés. O Darvus com os dois machados. A Caria com as manoplas novas, que o Gideon tinha feito para ela depois de Elshire. O Stannard com a bandoleira de núcleos cheia de novo. E atrás deles, os quatro Shadowkeepers da equipe, com a linha verde na tira do braço. O Calado, o Agulha, o Nó e o Carretel.
+
+A Tessia subiu direto para a ponte. Ninguém parou ela. Parou do lado do Arthur.
+
+**Tessia:**
+
+— Setecentas e vinte.
+
+**Arthur:**
+
+— O Shockwave contou.
+
+**Tessia:**
+
+— A Ellie sabe?
+
+**Arthur:**
+
+— A Ellie está vendo.
+
+A Tessia ficou quieta. Olhou para a tela. Para o círculo no céu do vale.
+
+Ela tinha conhecido a Ellie há duas semanas. No campo dos alvos. Uma menina de rabo de cavalo torto que tinha olhado para ela de cima a baixo e dito que ela podia namorar o irmão, mas só se ele merecesse. E depois tinha mostrado a flecha setenta e quatro como quem mostra um tesouro.
+
+**Tessia:**
+
+— Ela me pediu uma coisa. Naquele dia. Quando você foi falar com o Price.
+
+**Arthur:**
+
+— O quê?
+
+**Tessia:**
+
+— Para eu ensinar ela a subir em árvore. Do jeito dos elfos. Sem usar as mãos.
+
+Ela apertou a tira do chapéu no peito.
+
+**Tessia:**
+
+— Eu disse que ensinava. Depois da guerra.
+
+O Arthur não respondeu.
+
+**Tessia:**
+
+— Eu não falto em promessa, Art.
+
+**Arthur:**
+
+— Eu sei.
+
+**Tessia:**
+
+— Então a gente vai chegar.
+
+Não era pergunta.
+
+### O fogo vermelho
+
+Às oito e cinquenta e seis, o Arthur subiu a rampa da Infinity.
+
+O Slayer subiu atrás. A rampa fechou atrás dos dois.
+
+Na ponte, todo mundo estava no lugar. O Shockwave na frente da tela grande, com as duas mãos em cima do painel e o olho vermelho fixo nos números. O Optimus do lado. O Price, com o charuto apagado. O Kezess, de túnica branca, com a máscara da Ampulheta na mão, sem pôr ainda. O Jin-Woo, encostado na parede do fundo.
+
+**Shockwave:**
+
+— Corte em oitenta e cinco por cento. A primeira fileira está se mexendo. Andando para a borda.
+
+**Arthur:**
+
+— Jin-Woo. O fogo.
+
+O Jin-Woo fechou os olhos.
+
+E, lá embaixo, na torre oeste do palácio de Etistin, a mais alta, a que dava para o mar do norte, uma sombra que estava sentada no telhado desde a noite anterior levantou. Pegou uma tocha que estava encostada no parapeito, com a ponta enrolada em pano embebido de óleo e pó vermelho. Acendeu com uma faísca de nada, tirada do ar.
+
+E levantou a tocha.
+
+O fogo subiu vermelho. Vermelho de verdade. Alto. Uma coluna de fumaça vermelha que se via de todo o porto. De toda a baía branca. De todo o mar.
+
+Lá fora, na fila dos navios pretos da terceira onda, que estavam parados na borda do gelo como quem espera, alguma coisa mudou. O Arthur viu na tela. As velas viraram. Todas juntas. Para o norte. Para contornar o gelo. Para a costa do lado oeste. Para o portão.
+
+**Shockwave:**
+
+— A terceira onda está se mexendo. Oitenta navios. Rumo norte-oeste. Chegada na costa do portão: vinte minutos.
+
+**Arthur:**
+
+— E as Foices?
+
+**Shockwave:**
+
+— No navio maior. O do meio. Duas assinaturas grandes de mana. Vão junto.
+
+O Arthur olhou para a tela. Para os navios virando. Para a coluna de fumaça vermelha subindo da torre do palácio.
+
+O Agrona tinha montado o dia inteiro para isso. Para a nave sair. E agora a nave ia sair. E ele ia achar que tinha ganhado.
+
+**Virion (pelo comunicador):**
+
+— General.
+
+**Arthur:**
+
+— Comandante.
+
+**Virion (pelo comunicador):**
+
+— Vai. A gente segura.
+
+Era a mesma coisa que a Varay tinha dito. Do mesmo jeito.
+
+**Arthur:**
+
+— Eu volto.
+
+**Virion (pelo comunicador):**
+
+— Eu sei. Traz a menina para eu conhecer. A Tessia fala muito dela.
+
+O Arthur quase sorriu.
+
+**Shockwave:**
+
+— Corte em noventa e cinco por cento.
+
+O Arthur virou para o Slayer.
+
+O Slayer estava do lado dele. De braços cruzados. Olhando para a tela.
+
+**Doom Slayer:**
+
+— Agora.
+
+### Vinte e um minutos
+
+O Shockwave apertou uma tecla.
+
+E a Infinity inteira tremeu.
+
+Não foi um tremor normal. O Arthur conhecia todos os barulhos daquela nave depois de mais de um ano. Conhecia o zumbido do motor principal. O assobio do ar nos corredores. O estalo das portas. Aquilo era outra coisa. Um grito. Grave. Que vinha de baixo, do fundo da nave, da sala de máquinas, e subia pelo chão e pelas paredes e pelas pernas.
+
+O terceiro reator auxiliar, ligado direto no motor principal. Gritando.
+
+As luzes da ponte piscaram. Ficaram vermelhas. Voltaram.
+
+E a Infinity virou.
+
+O Arthur viu pela janela grande. O mar verde e o gelo branco e a cidade branca girando lá embaixo. A torre do palácio, com o fogo vermelho. O quebra-mar, com uma figura de branco na ponta, pequena, de pé, olhando para cima.
+
+A Varay levantou uma mão. Só uma. E abaixou.
+
+Depois a cidade sumiu. E o mar sumiu. E as nuvens passaram tão rápido pela janela que viraram uma mancha branca. E o céu ficou de outra cor, mais escuro, e o Arthur sentiu o corpo inteiro ficar pesado, apertado contra o chão, como se alguém estivesse sentado nos ombros dele.
+
+**Shockwave:**
+
+— Velocidade máxima. Estrutura em noventa e dois por cento. Caindo um por cento a cada minuto.
+
+**Price:**
+
+— E chega a quanto?
+
+**Shockwave:**
+
+— Setenta e um. Se tudo der certo.
+
+**Price:**
+
+— E se não der?
+
+O Shockwave não respondeu.
+
+**Shockwave:**
+
+— Vinte e um minutos. Contando.
+
+### Convés quatro
+
+No último quarto do corredor do convés quatro, o tremor acordou o Elijah.
+
+Ele estava dormindo de lado, virado para a parede, com a fita rosa no pulso. Tinha dormido mal a noite inteira. Tinha sonhado de novo. Com a menina de cabelo cinza. Com os prédios de vidro. Com o menino sério. E, dessa vez, com uma coisa nova. Um quarto branco. Uma cama de hospital. A menina deitada nela, muito magra, com tubos no braço. E ele do lado, segurando a mão dela, prometendo alguma coisa que não lembrava o quê.
+
+O tremor jogou ele da cama.
+
+Ele caiu no chão de metal. Bateu o ombro. Ficou deitado um segundo, olhando para o teto, com as luzes vermelhas piscando.
+
+E ouviu uma voz.
+
+Não no quarto. Dentro da cabeça. Como a Sylvie falava com o Arthur. Mas não era a Sylvie. Era uma voz de homem. Calma. Educada. Com uma coisa embaixo da calma que fazia o estômago do Elijah apertar.
+
+*Está quase, menino.*
+
+O Elijah sentou no chão. Rápido. Olhou em volta. O quarto estava vazio.
+
+*Você está quase lembrando. Eu sinto daqui. Não resista. Não dói se você não resistir.*
+
+O Elijah apertou as mãos na cabeça.
+
+**Elijah:**
+
+— Sai.
+
+*Você não sabe quem você é, menino. Eu sei. Eu sempre soube. Eu guardei para você. Quando lembrar, você vai entender que o seu lugar é comigo. E que ele...*
+
+A voz parou. Como se tivesse sido cortada.
+
+O Elijah ficou sentado no chão, de olhos fechados, com as mãos na cabeça, respirando rápido.
+
+Ele não sabia de quem era a voz.
+
+Mas sabia, com uma certeza que não vinha de lugar nenhum, que o "ele" do fim da frase era o Arthur.
+
+E sabia que a voz tinha parado porque alguma coisa, entre a cabeça dele e o lugar de onde ela vinha, tinha fechado uma porta.
+
+Ele olhou para o pulso. Para a fita rosa.
+
+Estava quente.
+
+### A tela
+
+
+O Arthur ficou de pé no meio da ponte. Com o corpo pesado. Com a mão direita fria. Olhando para a tela grande, onde o Shockwave tinha posto a imagem das sombras do Jin-Woo, lá no vale.
+
+O círculo no céu tinha aberto. Inteiro.
+
+E a primeira fileira de coisas sem rosto estava caindo.
+
+Caíam em pé. Do jeito que tinham ficado na clareira de Alacrya. Quarenta de uma vez, em linha, da borda do círculo, duzentos metros de altura, sem asa, sem corda, sem nada. Cinzentas. Lisas. Com os braços colados no corpo, como estátuas jogadas de uma torre.
+
+Bateram no campo de treino.
+
+O Arthur esperou que se quebrassem. Duzentos metros. Nada vivo cai de duzentos metros e levanta.
+
+Elas levantaram.
+
+Devagar. Primeiro uma. Depois as outras. O chão do campo tinha afundado em volta delas, quarenta buracos redondos na grama, e elas saíram de dentro dos buracos como quem sai de uma banheira. Sem pressa. Sem barulho. Viraram as cabeças lisas para os lados. Todas ao mesmo tempo. Para o castelo. Para o lago. Para as casas de pedra.
+
+E começaram a andar.
+
+A segunda fileira caiu atrás delas.
+
+**Kezess:**
+
+— Elas não sentiram a queda.
+
+O Kezess estava do lado do Arthur. Olhando para a tela com o rosto parado.
+
+**Kezess:**
+
+— Os rascunhos dele, em Epheotus, quebravam se você empurrasse. Estas caem de duzentos metros e levantam. Ele passou esses séculos todos melhorando.
+
+Ele olhou para a máscara na mão dele. A máscara lisa, cinza, sem desenho. A da Ampulheta.
+
+E pôs.
+
+**Ampulheta:**
+
+— Quando a nave chegar, eu desço primeiro.
+
+O Arthur virou para ele.
+
+**Arthur:**
+
+— Você é o senhor dos dragões. Se o Agrona souber que você está lá...
+
+**Ampulheta:**
+
+— O Agrona sabe que tem um soldado da Baluarte chamado Ampulheta que para o tempo. E isso é tudo que ele sabe. Eu desço primeiro, general. Porque o que eu faço precisa ser feito antes de todo o resto.
+
+**Arthur:**
+
+— O que você faz?
+
+A Ampulheta olhou para a tela. Para o vale. Para as coisas sem rosto andando pelo campo de treino, em direção ao castelo velho, em direção ao campo dos alvos, onde uma menina de rabo de cavalo torto estava de pé com um arco na mão.
+
+**Ampulheta:**
+
+— Eu deixo tudo mais devagar. O bastante para vocês chegarem.
+
+No canto da tela, o Shockwave pôs um número. Vermelho. Diminuindo.
+
+Dezenove minutos e quarenta segundos.
+
+O Arthur fechou a mão direita. A marca estava fria. Tão fria que doía. E, pela primeira vez, os veios de prata que subiam pelo pulso dele não pulsavam no ritmo do coração dele.
+
+Pulsavam em outro ritmo. Mais rápido. Mais leve.
+
+O ritmo de um coração de onze anos, com medo, num campo de alvos a oitocentos quilômetros dali.
+
+<!-- fim do capítulo 102 -->
+
+## Capítulo 103 — Os sem-rosto
+
+### Para dentro
+
+O Grey Knight da marca de sapato no joelho não esperou a Ellie responder.
+
+Pegou ela pela cintura com um braço, como quem pega um saco de farinha, e correu. Do campo dos alvos para o castelo, pela grama, com a armadura prateada batendo, com a Ellie pendurada debaixo do braço dele segurando o arco com as duas mãos para não deixar cair.
+
+**Ellie:**
+
+— Me solta! Eu sei correr!
+
+**Grey Knight:**
+
+— Eu corro mais rápido.
+
+O Laço correu do lado. Sem barulho. Com a fita rosa no braço balançando. E a Boo correu atrás, pesada, fazendo o chão tremer, com a Sylvie de raposa agarrada no pelo da cabeça dela.
+
+Atrás deles, o céu tinha virado um olho.
+
+A Ellie viu pendurada, de cabeça para baixo, balançando a cada passo do Grey Knight. O círculo de linhas pretas tinha se juntado. As linhas tinham virado uma só. Um anel preto enorme no céu azul, de um lado do vale até o outro, e dentro dele o céu não era azul. Era cinza. Um cinza de outro lugar. Com um chão de terra marcada lá em cima, de cabeça para baixo, e em cima desse chão, de pé, em fileiras...
+
+**Ellie:**
+
+— São muitos.
+
+**Grey Knight:**
+
+— São.
+
+**Ellie:**
+
+— São muitos mesmo.
+
+**Grey Knight:**
+
+— Eu sei, menina. Eu também sei contar.
+
+Chegaram na porta do castelo. Os quatro Shadowkeepers estavam lá. Abriram a porta sem ninguém pedir. O Grey Knight entrou com a Ellie. O Laço entrou. A Boo não cabia, e ficou do lado de fora, de pé nas patas de trás, com o pelo eriçado, rosnando para o céu.
+
+A Sylvie pulou da cabeça da Boo para o chão. Virou menina. E entrou correndo.
+
+O Grey Knight colocou a Ellie no chão do salão de entrada. Ela cambaleou. Ficou de pé. Arrumou o arco nas costas.
+
+**Ellie:**
+
+— Eu quero ver.
+
+**Grey Knight:**
+
+— Não.
+
+**Ellie:**
+
+— Eu tenho que ver. Eu atiro de longe. Eu preciso de janela.
+
+O Grey Knight olhou para ela. Depois olhou para o Laço.
+
+O Laço apontou para a escada. Para cima.
+
+A torre. A janela da Ellie. A que dava para o campo inteiro.
+
+O Grey Knight fechou os olhos um segundo. Depois abriu.
+
+**Grey Knight:**
+
+— A torre. Com o Laço do lado. E a raposa. E se eu subir e você estiver pendurada para fora da janela, eu amarro você na cama.
+
+**Ellie:**
+
+— Combinado.
+
+Ela correu para a escada. A Sylvie correu atrás.
+
+E na cozinha, no fim do corredor, com a porta aberta, a Rinia continuava sentada na cadeira de palha. Com o bolo em cima da mesa. Com um pedaço faltando.
+
+Ela não tinha levantado. Nem ia.
+
+### O Custode
+
+Quando a primeira fileira caiu, o Custode de armadura dourada estava sozinho no meio do campo de treino.
+
+Não tinha corrido. Não tinha se escondido. Estava de pé no mesmo lugar onde, oito dias antes, tinha sentado na grama para ensinar trinta e uma crianças a segurar uma lança de madeira. Com a lança dele na mão. A de verdade. Comprida, dourada, com a lâmina da ponta brilhando como o sol.
+
+Quarenta coisas bateram no chão em volta dele. A trinta metros. Quarenta buracos na grama. E levantaram.
+
+O Custode olhou para elas.
+
+Eram da altura de um homem. Um pouco mais. Magras. Cinzentas, de um cinza de pedra molhada. A pele lisa, sem pelo, sem poro, sem nada. Os braços compridos demais, terminando em mãos de cinco dedos finos, sem unha. As pernas dobrando do jeito certo, como pernas de gente. E a cabeça.
+
+Oval. Lisa. Sem olho. Sem nariz. Sem boca. Sem orelha. Nada. Como um ovo de pedra em cima de um pescoço.
+
+Elas viraram a cabeça para ele. Todas juntas. As quarenta.
+
+Ele não sabia como sabiam onde ele estava. Não tinham olho. Mas sabiam.
+
+**Custode:**
+
+— Pelo Imperador.
+
+E foi.
+
+O Arthur viu depois, na gravação das sombras do Jin-Woo, e mostrou para todo mundo na nave, muito tempo depois, quando as coisas tinham acalmado. E ninguém que viu disse nada durante a gravação inteira. Nem o Dante.
+
+O Custode atravessou trinta metros em menos de um segundo. A lança girou uma vez. E três coisas sem rosto caíram cortadas ao meio. A lança girou de novo. Mais quatro. Ele pisou em uma que estava levantando, quebrou a cabeça dela com o calcanhar, e o barulho foi de pedra rachando. Girou. Estocou. Cortou. Do jeito que os Custodes lutavam, que era como água descendo uma escada. Sem parar. Sem desperdiçar. Sem nenhum movimento que não matasse alguma coisa.
+
+Em dez segundos, tinha dezoito no chão.
+
+E aí uma delas bloqueou.
+
+O Custode estocou do mesmo jeito que tinha estocado as outras dezoito vezes. Da direita, baixo, para cima, no peito. E a coisa sem rosto levantou o braço esquerdo, de lado, e desviou a lâmina. Do mesmo jeito que um Custode desviaria. Exatamente do mesmo jeito.
+
+O Custode parou meio segundo.
+
+Estocou de novo. Da esquerda.
+
+Outra coisa bloqueou. Do mesmo jeito. Com o braço direito, de lado.
+
+E a terceira que ele atacou, ele girou a lança, alto, para cortar o pescoço, e a coisa sem rosto abaixou antes de a lança chegar. Não depois. Antes. Como se soubesse onde ia ser.
+
+O Custode deu um passo para trás.
+
+As vinte e duas coisas que ainda estavam de pé deram um passo para a frente. Juntas.
+
+E fizeram uma coisa que fez o Arthur, quando viu a gravação, apertar o braço da cadeira até o metal entortar.
+
+Elas giraram os braços. As vinte e duas. Ao mesmo tempo. No mesmo ângulo. Na mesma velocidade. O mesmo giro que o Custode tinha feito com a lança no primeiro ataque. Sem lança. Com o braço. Mas o mesmo.
+
+Estavam copiando ele.
+
+### O que o Kezess sabia
+
+Na ponte da Infinity, a dezoito minutos dali, o Arthur viu ao vivo.
+
+**Arthur:**
+
+— Elas aprendem.
+
+O Kezess, com a máscara da Ampulheta, estava do lado dele. Não disse nada por um tempo.
+
+**Ampulheta:**
+
+— Não. Pior. Elas lembram juntas.
+
+O Arthur virou para ele.
+
+**Ampulheta:**
+
+— Os rascunhos de Epheotus tinham isso. Uma mente só, espalhada em muitos corpos. O que um vê, todos veem. O que um sente, todos sentem. O que um aprende, todos sabem. Quando ele foi embora, era o que ele estava tentando fazer funcionar. Nunca funcionava. Os corpos morriam com o peso da mente.
+
+Ele olhou para a tela. Para as vinte e duas coisas girando o braço do mesmo jeito.
+
+**Ampulheta:**
+
+— Ele fez funcionar.
+
+**Price:**
+
+— Então quanto mais a gente mata...
+
+**Ampulheta:**
+
+— Mais elas sabem como a gente mata.
+
+Silêncio na ponte.
+
+O Arthur lembrou do tanque catorze. Do relatório que a Seris tinha mandado com a carta da pedra, que o Shockwave tinha lido em voz alta. O chefe dos magos de carne dizendo para o Agrona que copiar o Slayer era impossível. "É como copiar uma sombra, meu senhor."
+
+O Agrona não tinha desistido de copiar. Tinha só mudado o que copiava.
+
+Não um homem. Todos.
+
+**Shockwave:**
+
+— Dezessete minutos e dez segundos.
+
+### O capítulo verde
+
+O Custode não fugiu. Custodes não fugiam.
+
+Mas recuou. Passo a passo. Com a lança na frente. Para o lado leste do campo. Para o pé da montanha. Para as cavernas.
+
+E as vinte e duas coisas foram atrás. Andando. Girando os braços do jeito dele. E atrás delas, mais quarenta, da segunda fileira. E mais quarenta, da terceira.
+
+Quando chegaram a cinquenta metros do pé da montanha, a montanha abriu fogo.
+
+Mil homens. Das cavernas, das fendas, de baixo da neve. Armadura verde-escura, salamandra no ombro. E as armas deles não eram como as dos outros capítulos. Eram mais grossas, mais curtas, e o que saía delas não era tiro. Era fogo. Jatos de fogo líquido, laranja e branco, compridos como rios, que desceram da encosta e caíram em cima das fileiras de coisas sem rosto.
+
+E as coisas sem rosto queimaram.
+
+Não como gente queima. Não gritaram. Não correram. Ficaram de pé, no meio do fogo, e o cinza da pele delas ficou preto, depois vermelho, depois rachou, como pedra num forno. E caíram. Uma por uma. Em pedaços.
+
+**Capitão verde (pelo comunicador):**
+
+— Elas não gostam de fogo! O frio delas não aguenta!
+
+A voz dele estava rindo. Do jeito que ele ria.
+
+**Capitão verde (pelo comunicador):**
+
+— Queimem tudo! Pela forja! Por Vulkan!
+
+O fogo desceu de novo. E de novo.
+
+Em um minuto, as três primeiras fileiras eram um tapete de pedra rachada e preta no pé da montanha, fumegando.
+
+E a quarta fileira, que tinha caído do céu enquanto o fogo descia, parou. A cinquenta e um metros do pé da montanha.
+
+Um metro antes de onde as outras tinham queimado.
+
+E ficou parada lá. Quarenta coisas sem rosto. De frente para a montanha. Sem se mexer.
+
+**Capitão verde (pelo comunicador):**
+
+— Ué.
+
+A quinta fileira caiu. Parou do lado da quarta. A cinquenta e um metros.
+
+A sexta.
+
+Todas paradas. Numa linha reta. Exatamente onde o fogo não chegava.
+
+**Capitão verde (pelo comunicador):**
+
+— Elas mediram.
+
+Não estava rindo mais.
+
+**Capitão verde (pelo comunicador):**
+
+— Elas mediram o alcance das nossas armas. Com as que morreram.
+
+### Os seis
+
+As coisas sem rosto não atacaram a montanha.
+
+Viraram. Todas ao mesmo tempo. As cento e vinte que estavam paradas na linha dos cinquenta e um metros, e as outras que continuavam caindo do anel no céu, fileira atrás de fileira. Viraram as cabeças lisas para o outro lado do vale.
+
+Para o castelo.
+
+E começaram a andar. Rápido agora. Não correndo como gente. Andando rápido demais, com passos compridos demais, todos no mesmo ritmo, como uma máquina.
+
+Da torre, pela janela, a Ellie viu elas virarem.
+
+**Ellie:**
+
+— Estão vindo para cá.
+
+**Sylvie:**
+
+— Estão.
+
+A Sylvie estava do lado dela, de menina, com as duas mãos no parapeito. O Laço estava atrás das duas. Encostado na parede. Com a lâmina escura já na mão.
+
+A Ellie encaixou uma flecha. Uma de treino. Ponta de ferro comum.
+
+**Ellie:**
+
+— Estão a quanto?
+
+**Sylvie:**
+
+— Quatrocentos metros.
+
+**Ellie:**
+
+— Longe demais.
+
+**Sylvie:**
+
+— Eu sei.
+
+Lá embaixo, na frente da porta do castelo, a Boo tinha parado de rosnar.
+
+Estava de pé nas quatro patas. Com o pelo eriçado do pescoço até o rabo. Com a cabeça baixa. Olhando para o campo. E a Ellie, que conhecia aquela ursa desde que ela era do tamanho de um gato, sabia o que aquilo queria dizer. A Boo rosnava para o que ela achava que podia espantar. Para o que ela sabia que ia ter que matar, ela ficava quieta.
+
+**Ellie:**
+
+— Boo.
+
+A ursa não virou a cabeça. Mas a orelha esquerda dela mexeu. Para trás. Para a torre. Para a voz.
+
+**Ellie:**
+
+— Fica perto da porta. Não vai sozinha.
+
+A orelha mexeu de novo. E a Boo sentou. Na frente da porta. Do lado dos Shadowkeepers. Como uma pedra marrom enorme.
+
+As duas ficaram olhando. As coisas sem rosto atravessaram o campo de treino. Passaram pelo lugar onde o Custode tinha ensinado as crianças. Pisaram em cima de uma lança de madeira que alguém tinha esquecido na grama, e a lança quebrou, e nenhuma delas olhou para baixo.
+
+Trezentos metros.
+
+E aí os picos se mexeram.
+
+A Ellie viu primeiro uma sombra. Grande. Passando pelo campo, por cima das coisas sem rosto. Depois outra. Depois quatro. E olhou para cima.
+
+Seis dragões estavam descendo das montanhas.
+
+Não tinha nada como aquilo nos livros da biblioteca do refúgio. Nem nos desenhos da Rinia. Nem nas histórias do pai. Eram enormes. Cada um maior que o castelo. Escamas de cores diferentes, como o cabelo deles tinha sido. Um prateado. Um cor de cobre. Um preto com uma faixa branca nas costas. Dois de um dourado tão claro que era quase branco. E, na frente, maior que os outros, de escama vermelho-escura como sangue velho, com as asas abertas de uma montanha até a outra, uma dragoa.
+
+A Ithra.
+
+Ela abriu a boca.
+
+O fogo que saiu não era como o do capítulo verde. Não era laranja. Era branco. Branco puro, tão quente que o ar em volta dele tremia, que a neve nos picos derreteu num segundo e desceu pelas encostas em cachoeira. Caiu em cima do meio das coisas sem rosto como um martelo.
+
+E os outros cinco desceram atrás dela. Cada um com uma cor de fogo. E o campo de treino do refúgio, que oito dias antes tinha trinta e uma crianças e um gigante de ouro sentado na grama, virou uma fornalha.
+
+A Ellie protegeu os olhos com o braço. Mesmo de longe, mesmo de dentro da torre, o calor batia no rosto.
+
+**Ellie:**
+
+— Sylvie. Sylvie, olha.
+
+A Sylvie estava olhando. Com a boca aberta. Com os olhos amarelos cheios de alguma coisa que a Ellie nunca tinha visto nela.
+
+**Sylvie:**
+
+— A de vermelho. Ela disse que serviu a minha mãe.
+
+**Ellie:**
+
+— Ela é linda.
+
+**Sylvie:**
+
+— Ela é.
+
+### Duzentas
+
+Quando o fogo branco parou, tinha duzentas a menos.
+
+O Shockwave contou depois. Duzentas e onze, nas três primeiras passadas dos dragões. Mais cento e vinte do capítulo verde, no pé da montanha. Mais dezoito do Custode.
+
+Trezentas e quarenta e nove.
+
+Faltavam trezentas e setenta e uma.
+
+E elas tinham aprendido.
+
+Na quarta passada, quando a Ithra desceu de novo, as coisas sem rosto não ficaram paradas no lugar. Se espalharam. Não correndo. Andando para os lados, em todas as direções, ao mesmo tempo, como gotas de água numa mesa quando alguém bate o punho. O fogo branco caiu no meio delas e acertou o chão vazio. Matou oito.
+
+Na quinta passada, quatro.
+
+Na sexta, quando o dragão de cobre desceu baixo demais, a trinta metros do chão, três delas pularam.
+
+Do chão. Trinta metros. Sem impulso nenhum. Como se a perna delas fosse uma mola. Agarraram a asa do dragão com as mãos de cinco dedos finos. E não soltaram.
+
+O dragão de cobre rugiu. Girou no ar. Bateu a asa. Uma delas caiu. As outras duas subiram pela asa, agarrando a escama, até o ombro. E enfiaram os dedos entre as escamas.
+
+O dragão de cobre gritou. Um grito que a Ellie sentiu nos dentes.
+
+A Ithra fez uma curva no ar e veio por baixo, e arrancou as duas do ombro do companheiro com a boca, e mastigou, e cuspiu. Mas o dragão de cobre estava caindo. Devagar. Com a asa esquerda rasgada. Caiu no lago congelado do lado norte do vale. O gelo quebrou. A água subiu em coluna.
+
+**Ellie:**
+
+— Não!
+
+O dragão de cobre levantou a cabeça da água. Vivo. Rugindo. Mas não levantou voo de novo.
+
+Na ponte da Infinity, quando o dragão de cobre caiu no lago, ninguém disse nada.
+
+O Kezess, atrás da máscara, ficou parado. As mãos fechadas.
+
+**Arthur:**
+
+— Ele está vivo.
+
+**Ampulheta:**
+
+— Eu sei. Chama-se Orrin. Tem mil e duzentos anos. Gosta de contar estrela. Ele me disse uma vez que tinha contado todas as de Epheotus e que estava esperando a guerra acabar para contar as de Dicathen.
+
+A voz dele não mudou. Mas o Arthur, do lado, viu o chão da ponte embaixo dos pés da Ampulheta ficar cinza. Só por um segundo. Como se o tempo, ali, tivesse ficado velho.
+
+**Shockwave:**
+
+— Estrutura em oitenta e sete por cento.
+
+O Arthur olhou para a tela. Para o campo. Para a torre do castelo, pequena, no canto da imagem. Para a janela.
+
+Tinha uma menina na janela. Ele via. Pequena. Com o arco.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+A voz chegou fraca. Muito fraca. Como de outro quarto, com a porta fechada. A oitocentos quilômetros, a ligação entre os dois quase não aguentava.
+
+**Arthur (mentalmente):**
+
+*Sylv. Estou indo.*
+
+**Sylvie (mentalmente):**
+
+*Eu sei. A Ellie está bem. Ela está com medo. Mas não está chorando.*
+
+**Arthur (mentalmente):**
+
+*Fica do lado dela.*
+
+**Sylvie (mentalmente):**
+
+*Eu não saio.*
+
+A voz sumiu.
+
+O Arthur continuou olhando para a janela na tela.
+
+
+### A porta do castelo
+
+O Custode chegou na porta do castelo com a lança na mão e um corte no braço esquerdo.
+
+Era a primeira vez que alguém no vale via um Custode sangrar. O sangue era vermelho, como o de todo mundo. Isso surpreendeu os Grey Knights mais do que deveria.
+
+Os oito estavam lá. Todos. Tinham deixado as entradas do vale e o lago quando viram as coisas sem rosto virarem para o castelo. Os quatro Shadowkeepers da porta estavam do lado deles. E, no chão do pátio, embaixo dos pés de todos, as cem sombras do Jin-Woo tinham subido. Cem soldados de fumaça preta, de olhos acesos, em fileira na frente da porta, com espadas de fumaça na mão.
+
+O capitão dos Grey Knights olhou para o braço do Custode.
+
+**Capitão Grey Knight:**
+
+— Elas cortaram você.
+
+**Custode:**
+
+— Uma delas. Com a minha própria estocada. Ela tinha visto eu fazer dezoito vezes.
+
+Ele olhou para o corte. Não era fundo. Mas estava ali.
+
+**Custode:**
+
+— Não ataquem do mesmo jeito duas vezes. Mudem. Sempre. Se vocês repetirem um golpe, elas sabem. Todas.
+
+**Capitão Grey Knight:**
+
+— Como você sabe que todas sabem?
+
+**Custode:**
+
+— Porque a que me cortou não tinha me visto. Estava na quarta fileira. Caiu depois.
+
+O capitão ficou quieto.
+
+O Custode virou de frente para o campo. Para as coisas sem rosto se espalhando debaixo do fogo dos dragões. E apoiou a lança no chão.
+
+**Custode:**
+
+— Eu prometi para um menino que ia buscar ele.
+
+Os Grey Knights olharam para ele.
+
+**Custode:**
+
+— Em dez mil anos, eu nunca prometi nada para ninguém que não fosse o Imperador. Eu não sei se isso é permitido. Eu não perguntei.
+
+Ele levantou a lança de novo.
+
+**Custode:**
+
+— Mas eu prometi. Então eu não vou morrer nessa porta. E nenhum de vocês também. Porque eu vou precisar de ajuda para carregar trinta e uma crianças de volta pelo portão de Epheotus.
+
+O capitão dos Grey Knights olhou para ele muito tempo.
+
+Depois bateu o punho no peito. Na armadura prateada. Os outros sete bateram junto.
+
+E os quatro Shadowkeepers da porta, que nunca faziam nada que ninguém tivesse mandado, levantaram as lâminas escuras. Ao mesmo tempo. Uma vez.
+
+### O anel
+
+E então o anel no céu fez um barulho.
+
+Não tinha feito barulho até ali. Nem quando abriu. Nem quando as coisas sem rosto caíram. Agora fez. Um rasgo. Como pano grosso sendo cortado devagar.
+
+E pelo meio do anel desceram duas figuras.
+
+Não caíram. Desceram. Devagar. Em pé no ar, como quem desce uma escada que ninguém vê.
+
+Uma mulher. Alta. Magra. De vestido longo, preto, que não se mexia com o vento. Cabelo branco, comprido, até a cintura, liso como água parada. Dois chifres curvos saindo da testa e indo para trás, por cima da cabeça, finos, pretos. A pele era branca como papel. E os olhos eram vermelhos. Não brilhantes. Só vermelhos. Como sangue numa xícara.
+
+E um homem. Enorme. Mais alto que um Space Marine. De armadura pesada, cinza-chumbo, com espinhos nos ombros. Dois chifres grossos saindo da testa para a frente, como os de um touro. O rosto era largo. A boca era larga. E ele estava sorrindo.
+
+A Viessa e o Dragoth.
+
+As Foices de Truacia e de Vechor.
+
+A mulher olhou para o vale lá embaixo. Para o campo queimado. Para as cento e tantas coisas sem rosto mortas no chão. Para os dragões no céu.
+
+E falou. Baixo. Mas a voz chegou no vale inteiro. Na torre do castelo. No ouvido da Ellie.
+
+**Viessa:**
+
+— Dragões.
+
+Ela parecia achar engraçado.
+
+**Viessa:**
+
+— O Agrona disse que a casa ia estar vazia. Que o dono ia estar em Etistin. Que só ia ter uns velhos e uma menina.
+
+Ela levantou a mão. Branca. Fina. Com unhas pretas.
+
+**Viessa:**
+
+— Ele estava errado. Que interessante. Ele quase nunca está errado.
+
+E fechou a mão.
+
+No chão do campo queimado, as coisas sem rosto mortas se mexeram.
+
+As que tinham queimado. As que tinham rachado. As que estavam em pedaços. Os pedaços se mexeram. Se arrastaram uns para os outros. Juntaram. Não do jeito que eram antes. De outro jeito. Errado. Pedaços de três, de quatro, de cinco, colados numa coisa só, maior, com braços demais, com pernas demais.
+
+E levantaram.
+
+Uma delas tinha seis braços. Outra tinha duas cabeças lisas, uma do lado da outra, como dois ovos num ninho. Outra tinha pernas demais e andava de lado, como um caranguejo, e era do tamanho de uma carroça. Todas cinza e pretas, rachadas, fumegando ainda do fogo. E todas viraram as cabeças, as que tinham cabeça, para o mesmo lado. Para a mulher no céu. Como cachorros olhando para a dona.
+
+No pé da montanha, o capitão verde parou de atirar.
+
+**Capitão verde (pelo comunicador):**
+
+— Pela forja. O que é isso?
+
+Ninguém respondeu. Ninguém no vale sabia.
+
+O Dragoth riu. Uma risada grossa, que fez o anel no céu tremer.
+
+**Dragoth:**
+
+— Eu gosto quando você faz isso.
+
+**Viessa:**
+
+— Eu sei.
+
+Ela virou a cabeça. Devagar. Para o castelo velho. Para a torre. Para a janela.
+
+E a Ellie, lá dentro, com o arco na mão, sentiu os olhos vermelhos encontrarem os dela. A oitocentos metros.
+
+**Viessa:**
+
+— Olha. A menina.
+
+Ela sorriu.
+
+**Viessa:**
+
+— Ela tem um arco.
+
+A Ellie não abaixou o arco. Não saiu da janela. Ficou parada, com a flecha encaixada, olhando de volta para os olhos vermelhos, com a língua entre os dentes.
+
+Na ponte da Infinity, no meio das nuvens, o número vermelho no canto da tela mudou.
+
+Catorze minutos e cinquenta segundos.
+
+<!-- fim do capítulo 103 -->
+
+## Capítulo 104 — A porta
+
+### Catorze minutos
+
+As coisas coladas vieram primeiro.
+
+A Viessa não mandou. Só olhou. E elas foram. As de seis braços, as de duas cabeças, a de pernas de caranguejo do tamanho de uma carroça, e mais umas trinta, todas feitas de pedaços das que tinham queimado, todas rachadas e fumegando. Atravessaram o campo queimado em linha reta para o castelo. Rápido. Mais rápido que as inteiras. Como se ter sido morta uma vez tivesse tirado delas a pressa de não morrer.
+
+E atrás delas, as inteiras. As trezentas e tantas que sobravam. Espalhadas. Sem fileira. Do jeito que tinham aprendido com o fogo dos dragões.
+
+Os dragões desceram de novo. Os cinco que ainda voavam.
+
+E o Dragoth pulou.
+
+Do ar. De onde estava, de pé no nada, do lado da Viessa, a duzentos metros de altura. Pulou como quem pula de um muro baixo. E caiu em cima do dragão preto com a faixa branca nas costas, que estava descendo para soltar fogo. Caiu nas costas dele. Agarrou a faixa branca com as duas mãos.
+
+E puxou.
+
+O dragão preto gritou. As asas dobraram para trás. E os dois caíram juntos, rodando, cento e cinquenta metros, até o chão do campo, e o chão abriu numa cratera que jogou terra queimada até a torre do castelo.
+
+A Ellie protegeu o rosto. A terra bateu na janela.
+
+Quando ela olhou de novo, o dragão preto estava no fundo da cratera. De lado. Com uma asa quebrada. Respirando.
+
+E o Dragoth estava de pé em cima dele. Rindo.
+
+**Dragoth:**
+
+— Eu sempre quis fazer isso.
+
+A Ithra desceu gritando. O fogo branco saiu da boca dela antes de ela chegar.
+
+O Dragoth levantou um braço. Só um. E o fogo bateu nele e se abriu dos lados, como água batendo numa pedra.
+
+A armadura cinza-chumbo ficou vermelha. Depois laranja. Depois branca.
+
+E o Dragoth continuou de pé. Rindo.
+
+**Dragoth:**
+
+— Mais quente, dragoa! Mais quente!
+
+### Os soldados
+
+Os soldados de farda escura do refúgio eram sessenta.
+
+Não eram da Baluarte. Eram de Dicathen. Homens e mulheres de Sapin, que o Virion tinha mandado para guardar o vale meses antes, quando os Leywin tinham se mudado para lá. Tinham aprendido a correr em volta do campo contando passo com os Grey Knights. A segurar a espada com o Custode. A atirar com os soldados de outro mundo que iam e vinham nas naves pequenas.
+
+Mas não eram Space Marines. Nem Custodes. Nem Grey Knights.
+
+Eram sessenta pessoas de farda, nas muralhas baixas do castelo velho, com espadas e arcos e lanças. E na frente deles, vindo pelo campo queimado, trinta coisas coladas de braços demais.
+
+O sargento deles era uma mulher grande, de cabelo grisalho, chamada Orla. O Arthur sabia o nome dela. Tinha jantado com ela duas vezes, na mesa comprida do refeitório.
+
+**Orla:**
+
+— Arqueiros! Nas de seis braços! Mirem nas juntas!
+
+Os arqueiros atiraram. As flechas bateram nas coisas coladas. Algumas entraram. A maioria não. As coisas não pararam.
+
+**Orla:**
+
+— Lanças! Na muralha! Ninguém sobe!
+
+As coisas chegaram na muralha.
+
+A de pernas de caranguejo subiu primeiro. Pela parede. Agarrando a pedra com as pernas demais. Chegou no topo. E três soldados enfiaram as lanças nela ao mesmo tempo. Ela caiu para trás. Levando uma das lanças. E o soldado que estava segurando a lança.
+
+Ele gritou caindo.
+
+Depois parou de gritar.
+
+**Orla:**
+
+— Segura a linha! Segura!
+
+A de duas cabeças subiu pelo lado esquerdo. Uma soldada, uma menina de uns dezoito anos, de cabelo curto, estocou ela na cabeça da direita. A coisa nem sentiu. A cabeça da esquerda virou para a menina.
+
+E a menina foi puxada da muralha.
+
+**Orla:**
+
+— Não!
+
+O Arthur leu os nomes depois. Todos. Do relatório do Shockwave. Os sessenta. Os que ficaram e os que não ficaram.
+
+A menina de cabelo curto se chamava Tia. Tinha dezoito anos. Era de Ashber.
+
+### Os Grey Knights
+
+Os oito Grey Knights não ficaram na muralha.
+
+Desceram. Pela porta da frente. E foram para o campo, para o meio das coisas coladas, em formação de cunha, com as espadas acesas de uma luz branca que não era fogo e não era mana e que fazia o ar em volta delas zumbir.
+
+O Arthur nunca tinha entendido direito o que os Grey Knights eram. Sabia que eram como os Space Marines. Que vinham do mesmo mundo. Que lutavam contra uma coisa chamada Disformidade, que ninguém nunca tinha explicado para ele direito. E que, quando lutavam, faziam uma coisa com a mente que ele, com o Realmheart, via como uma luz prateada saindo da cabeça deles.
+
+As coisas coladas não gostaram da luz prateada.
+
+Pararam. Todas. Quando a cunha dos Grey Knights chegou perto. Não por medo. Não tinham medo. Mas a luz prateada fazia alguma coisa com elas. Com a mente só, espalhada em muitos corpos, que o Kezess tinha explicado. As coisas coladas tremiam. Os pedaços de corpos diferentes começavam a se soltar uns dos outros.
+
+**Capitão Grey Knight:**
+
+— A mente delas! Ataquem a mente!
+
+A luz prateada ficou mais forte. Os oito juntos. A espada de cada um virou uma linha branca.
+
+E as coisas coladas desmancharam.
+
+Não queimaram. Não quebraram. Desmancharam. Os pedaços se soltaram e caíram no chão, cada um para um lado, e ficaram lá. Parados. Mortos de verdade dessa vez.
+
+Do céu, a Viessa franziu a testa. Pela primeira vez.
+
+**Viessa:**
+
+— Ah.
+
+E olhou para os Grey Knights com mais atenção.
+
+**Viessa:**
+
+— Vocês são diferentes.
+
+Ela levantou a mão de novo.
+
+Dessa vez, não foi para os mortos.
+
+Foi para os vivos.
+
+As trezentas coisas sem rosto inteiras que estavam espalhadas pelo campo viraram. Todas ao mesmo tempo. Para os oito Grey Knights no meio do campo. E andaram. Não espalhadas mais. Juntas. De todos os lados.
+
+**Capitão Grey Knight:**
+
+— Círculo!
+
+Os oito fecharam em círculo. Costas com costas. As espadas para fora.
+
+E trezentas coisas sem rosto vieram para cima deles.
+
+### O Grey Knight do sapato
+
+A Ellie viu tudo da torre.
+
+Ela não tinha parado de contar. A rodada da manhã tinha parado no trinta e cinco, quando o céu abriu. E da janela da torre ela tinha atirado mais onze. Onze flechas de ponta de ferro, nas coisas sem rosto, de longe. Quarenta e seis. Todas tinham acertado. Nenhuma tinha feito nada. As flechas batiam na pele cinza e quicavam. Ou entravam um dedo e ficavam penduradas. As coisas nem viravam a cabeça.
+
+**Ellie:**
+
+— Não funciona.
+
+**Sylvie:**
+
+— Continua.
+
+**Ellie:**
+
+— Não funciona, Sylvie! Elas nem sentem!
+
+**Sylvie:**
+
+— Continua. Elas não sentem. Mas elas veem. Olha.
+
+A Ellie olhou.
+
+No campo, no meio das trezentas que estavam fechando o círculo em volta dos Grey Knights, tinha uma que tinha parado. Uma só. Com uma flecha de ferro da Ellie pendurada no ombro. E estava com a cabeça lisa virada para cima. Para a torre. Para a janela.
+
+**Sylvie:**
+
+— Elas lembram juntas. Lembra? O vovô disse. Se uma vê de onde veio a flecha, todas sabem.
+
+A Ellie ficou fria.
+
+**Ellie:**
+
+— Então eu estou chamando elas para cá.
+
+**Sylvie:**
+
+— Não. Você está fazendo elas olharem para cá. Enquanto olham para cá, não olham para eles.
+
+A Ellie olhou para o círculo dos Grey Knights. Para as trezentas. Para a uma que tinha parado. E entendeu.
+
+Encaixou outra flecha.
+
+**Ellie:**
+
+— Quarenta e sete.
+
+Soltou. Acertou uma na nuca. A coisa parou. Virou a cabeça para a torre.
+
+**Ellie:**
+
+— Quarenta e oito.
+
+Outra.
+
+**Ellie:**
+
+— Quarenta e nove.
+
+Do campo, o capitão dos Grey Knights viu as coisas da borda do círculo parando. Uma por uma. Virando a cabeça. Para o castelo. Abrindo buracos na roda.
+
+**Capitão Grey Knight:**
+
+— A menina! Ela está abrindo caminho! Por ali! Agora!
+
+O círculo dos Grey Knights andou. Para o lado onde as coisas tinham parado. Cortando. Mudando de golpe a cada estocada, como o Custode tinha dito. Abriram caminho. Saíram da roda.
+
+Sete saíram.
+
+O oitavo, o da marca de sapato no joelho, ficou.
+
+A Ellie viu. Ele tinha ficado para trás de propósito. Na boca do buraco. Com a espada acesa. Segurando as que estavam vindo atrás, para os outros sete passarem.
+
+**Ellie:**
+
+— Não. Não, não, não...
+
+Ela atirou. Cinquenta. Cinquenta e um. Cinquenta e dois. Contando baixinho, sem errar nenhuma. Nas que estavam em volta dele. Elas pararam. Viraram. Mas eram muitas.
+
+Uma delas, das que ele não estava olhando, girou o braço. Do jeito que o Custode tinha girado a lança. E acertou o Grey Knight nas costas.
+
+A armadura prateada rachou.
+
+Ele caiu de joelho. O joelho da marca de sapato.
+
+E continuou com a espada levantada.
+
+**Ellie:**
+
+— LAÇO!
+
+O Laço já não estava na torre.
+
+A Ellie não tinha visto ele sair. Ninguém nunca via um Shadowkeeper sair. Mas ele não estava mais encostado na parede atrás dela. E, um segundo depois, no meio do campo, do lado do Grey Knight caído, uma sombra preta com uma fita rosa no braço apareceu. Do nada. Com a lâmina escura na mão.
+
+E a coisa sem rosto que ia acertar o Grey Knight de novo perdeu o braço.
+
+E a cabeça.
+
+E as outras quatro em volta também.
+
+O Laço pegou o Grey Knight pelo colarinho da armadura. Com uma mão. Levantou. Um homem de armadura completa, do tamanho de um Space Marine. Com uma mão.
+
+E sumiu com ele.
+
+Apareceu na porta do castelo. Largou o Grey Knight no chão do pátio, do lado da Boo. Vivo. Sangrando pelas costas. Mas vivo.
+
+E voltou para a torre.
+
+Quando a Ellie virou, ele estava encostado na parede atrás dela. De braços cruzados. Como se nunca tivesse saído.
+
+A Ellie ficou olhando para ele. Com o arco na mão. Com a boca aberta.
+
+**Ellie:**
+
+— Você...
+
+O Laço descruzou os braços. E apontou para a janela.
+
+Para o campo.
+
+Continua.
+
+### A salamandra e o touro
+
+No fundo da cratera, o Dragoth ainda estava rindo quando o capitão verde chegou.
+
+Tinha descido da montanha correndo. Com cinquenta homens atrás. Armadura verde-escura, salamandra no ombro, as armas grossas de fogo na mão. Desceram a encosta em linha e pararam na borda da cratera, em volta, de cima.
+
+O Dragoth olhou para cima. Para eles. Ainda de pé em cima do dragão preto caído.
+
+**Dragoth:**
+
+— Mais gente.
+
+**Capitão verde:**
+
+— Sai de cima dele.
+
+**Dragoth:**
+
+— Ou?
+
+O capitão verde não respondeu. Levantou a mão.
+
+Cinquenta jatos de fogo desceram na cratera ao mesmo tempo.
+
+O Dragoth abriu os braços. O fogo bateu nele por todos os lados. A armadura cinza-chumbo ficou branca de novo. O chão da cratera derreteu em volta dos pés dele. O ar ficou tão quente que a neve dos picos mais próximos virou vapor.
+
+E quando o fogo parou, ele ainda estava de pé.
+
+Mas não estava rindo mais.
+
+Tinha um buraco na armadura. No ombro esquerdo. Do tamanho de um punho. Por onde dava para ver a pele, vermelha, queimada, soltando fumaça.
+
+Ele olhou para o buraco. Depois para o capitão verde, lá em cima.
+
+**Dragoth:**
+
+— Isso doeu.
+
+**Capitão verde:**
+
+— Era para doer.
+
+O Dragoth pulou da cratera.
+
+Direto para o capitão. Vinte metros. Um pulo. O punho na frente.
+
+O capitão verde não desviou. Levantou o martelo. Um martelo enorme, de cabeça quadrada, que ele carregava nas costas e que nenhum dos homens dele conseguia levantar com uma mão só. E bateu.
+
+Punho contra martelo.
+
+O barulho foi de dois sinos de igreja batendo um no outro.
+
+Os dois voaram para trás. O Dragoth caiu de volta na cratera. O capitão verde caiu de costas na encosta, dez metros acima, e rolou, e parou contra uma pedra.
+
+E levantou. Rindo de novo.
+
+**Capitão verde:**
+
+— Ha! Pela forja! Ele bate como um Dreadnought!
+
+Dentro da cratera, o Dragoth levantou também. Segurando o braço. O do punho. Que estava torto num lugar onde braço não entortava.
+
+Ele olhou para o braço. Depois para o capitão.
+
+E pela primeira vez no dia, a Foice de Vechor pareceu interessada.
+
+Enquanto isso, a Ithra desceu na cratera. Do outro lado. Em forma de dragoa. E pegou o dragão preto pela faixa branca das costas, com os dentes, com cuidado, como uma gata pega um filhote. E levou para cima. Para longe. Para o lado do lago, onde o Orrin, o de cobre, estava deitado com a asa rasgada.
+
+Deixou os dois juntos. E voltou para o céu.
+
+### A muralha
+
+Na muralha da frente, a sargento Orla tinha perdido nove.
+
+Nove de sessenta. Em cinco minutos. A Tia de Ashber. Um rapaz de Etistin que tocava flauta. Dois irmãos de uma vila perto de Xyrus que tinham se alistado juntos. Mais cinco que ela ia lembrar o nome à noite, deitada, com o teto escuro em cima.
+
+Mas a muralha estava de pé.
+
+Porque o Custode estava nela.
+
+Ele tinha subido depois que os Grey Knights saíram. Ficou no meio da muralha. No ponto mais baixo. Onde as coisas coladas subiam mais fácil. E cada coisa que chegava no topo, ele derrubava. Nunca do mesmo jeito. Uma com a ponta da lança. Outra com o cabo. Outra com o pé. Outra com o ombro. Outra com a mão aberta, um tapa, que quebrou a cabeça lisa como um prato. Os soldados da Orla olhavam para ele entre um golpe e outro e não entendiam como ele conseguia lembrar de não repetir.
+
+**Orla:**
+
+— Como você faz isso?
+
+O Custode derrubou mais uma. Com o joelho.
+
+**Custode:**
+
+— Dez mil anos de treino.
+
+**Orla:**
+
+— A gente não tem dez mil anos.
+
+**Custode:**
+
+— Então façam errado. Cada um erra de um jeito diferente. Elas não conseguem aprender erro.
+
+A Orla ficou olhando para ele.
+
+Depois virou para os cinquenta e um que sobravam.
+
+**Orla:**
+
+— Vocês ouviram! Lutem mal! Cada um do seu jeito! Do jeito que eu sempre reclamo!
+
+E os soldados do refúgio, que tinham passado meses ouvindo a sargento gritar que eles seguravam a lança torta, que pisavam errado, que giravam do lado ruim, começaram a lutar do jeito torto deles.
+
+E as coisas sem rosto, pela primeira vez, começaram a errar a defesa.
+
+O Custode viu. E, por baixo do capacete dourado, onde ninguém podia ver, fez uma coisa que Custodes não faziam no meio de uma batalha.
+
+Sorriu.
+
+### A cozinha
+
+Elas vieram pelos fundos.
+
+Ninguém viu. Os Grey Knights estavam no campo. Os soldados da Orla estavam na muralha da frente. Os Shadowkeepers estavam na porta. E pelos fundos do castelo, pelo muro da horta, pela parede da cozinha que dava para o lado da montanha, três coisas sem rosto subiram sem barulho. Do jeito que tinham aprendido.
+
+A janela pequena da cozinha quebrou.
+
+A Rinia estava na cadeira de palha. Com a xícara de chá. Com o bolo.
+
+A primeira coisa entrou pela janela. Dobrada. Desdobrou dentro da cozinha. Em pé. Do lado do fogão de ferro. Com a cabeça lisa virada para a velha na cadeira.
+
+A Rinia olhou para ela.
+
+**Rinia:**
+
+— Você está pisando na minha farinha.
+
+A coisa não respondeu. Não tinha boca.
+
+A Rinia pegou a xícara de chá. Olhou para dentro. Estava fria.
+
+**Rinia:**
+
+— Eu vi você entrar. Ontem à noite. E anteontem. E na semana passada. Eu vi você entrar mil vezes, de mil jeitos. Em quase todas, eu morro aqui.
+
+Ela pôs a xícara na mesa.
+
+**Rinia:**
+
+— Mas hoje eu acordei e vi uma só.
+
+A coisa deu um passo. Na direção dela.
+
+E a porta da cozinha explodiu.
+
+Não abriu. Explodiu. Para dentro. As dobradiças voaram. E pelo buraco entrou uma montanha marrom de pelo eriçado, rugindo tão alto que o bolo pulou na mesa.
+
+A Boo.
+
+Ela pegou a coisa sem rosto pelo meio do corpo com a boca. E sacudiu. Uma vez. Do jeito que um cachorro sacode um pano. E jogou contra o fogão de ferro. A coisa bateu no ferro quente e rachou ao meio.
+
+As outras duas estavam entrando pela janela. A Boo virou. Pôs a pata em cima da primeira, ainda dobrada no parapeito, e apertou. A segunda, ela mordeu na cabeça lisa. A cabeça quebrou como casca de ovo.
+
+Depois a Boo ficou parada no meio da cozinha. Respirando forte. Com o pelo eriçado. Com farinha nas patas.
+
+E olhou para a Rinia.
+
+A Rinia olhou para ela.
+
+**Rinia:**
+
+— Você deixou a porta da frente.
+
+A Boo resmungou. Do jeito que as ursas resmungam.
+
+**Rinia:**
+
+— Eu sei. Eu sei. Obrigada, menina.
+
+Ela pegou o bolo. Cortou um pedaço. Esticou para a ursa.
+
+A Boo comeu da mão dela. Inteiro. Em uma mordida.
+
+E voltou correndo para a porta da frente, deixando pegadas de farinha pelo corredor inteiro.
+
+A Rinia pegou a xícara fria de novo. E continuou sentada. Olhando pela janela quebrada. Para o céu. Para o oeste. De onde, ela sabia, ia vir um barulho daqui a pouco. Um barulho de metal gritando. Ela tinha visto.
+
+### A dragoa pequena
+
+Às nove e treze, a Viessa desceu.
+
+Não para o campo. Não para a porta. Para a torre.
+
+Ela tinha ficado no céu até ali. Olhando. Mandando. Do lado do anel. Mas tinha visto as coisas da borda pararem e virarem a cabeça. Tinha visto os Grey Knights saírem da roda pelo buraco que a menina tinha aberto. E tinha visto, pelos olhos de trezentas coisas sem rosto ao mesmo tempo, de onde vinham as flechas.
+
+E desceu. Andando no ar. Devagar. Com o vestido preto parado. Com os olhos vermelhos na janela.
+
+A Ellie viu ela vindo.
+
+Não atirou. Não conseguiu. As mãos não obedeceram. Ficou parada na janela com a flecha encaixada, olhando para a mulher de cabelo branco que descia para ela como quem desce uma escada.
+
+**Viessa:**
+
+— Menina.
+
+A voz chegou de perto agora. Na janela. Como se ela estivesse do lado.
+
+**Viessa:**
+
+— Você é a irmã dele. Não é? O general. O que os anões chamam de lança loira. O Agrona quer muito conhecer você.
+
+A Ellie não respondeu.
+
+**Viessa:**
+
+— Ele não vai machucar você. Ele só quer conversar. Com você e com o seu irmão. Ele gosta de famílias.
+
+Ela levantou a mão. Branca. Fina. A cinquenta metros da janela.
+
+**Viessa:**
+
+— Vem.
+
+E a Sylvie pulou da janela.
+
+A Ellie gritou o nome dela. A Sylvie não ouviu. Ou ouviu e não se importou. Pulou de menina, de roupa de escama, com o cabelo claro voando. E no meio do pulo, no ar, entre a torre e a Foice, ela virou.
+
+Não raposa.
+
+Dragoa.
+
+Oito metros. Escamas pretas, com reflexo roxo e dourado. Asas abertas. Chifres pequenos para trás, curvos, que ainda iam crescer. E os olhos amarelos. Os mesmos.
+
+Ela parou no ar. Entre a Viessa e a torre. Com as asas abertas. Com o corpo inteiro na frente da janela.
+
+E rugiu.
+
+Não foi um rugido de dragão grande, como o da Ithra. Era mais fino. Mais novo. Mas tinha uma coisa nele que fez a Viessa parar a descida.
+
+A Viessa olhou para a dragoa pequena na frente dela. Para as escamas pretas. Para os olhos.
+
+E sorriu. Devagar.
+
+**Viessa:**
+
+— Ah. Você.
+
+A Sylvie rugiu de novo.
+
+**Viessa:**
+
+— A filha da Sylvia. A neta do Kezess. O Agrona procura você há tanto tempo quanto procura o irmão da menina.
+
+Ela abaixou a mão.
+
+**Viessa:**
+
+— Ele vai ficar tão contente. Dois presentes num dia só.
+
+E levantou a mão de novo. Com outra coisa nela agora.
+
+Uma luz. Roxa e preta. Que não iluminava. Que escurecia em volta. Que fazia o ar perto dela ficar velho, como papel guardado muito tempo numa gaveta.
+
+A Ellie conhecia aquilo. Não daquela cor. Mas conhecia. A Rinia tinha falado. O Arthur tinha falado. A magia dos Vritra. A que apodrecia.
+
+A Viessa jogou.
+
+A Sylvie não desviou.
+
+Se ela desviasse, a luz roxa e preta ia bater na torre. Na janela. Na Ellie.
+
+Ela abriu as asas inteiras. E abriu outra coisa. Uma coisa que a Ellie não viu, mas sentiu. Um brilho em volta da dragoa. Roxo também, mas outro roxo. Mais claro. Mais limpo. O éter. O que a dona Myre tinha ensinado ao Arthur e à Sylvie juntos, no jardim de Epheotus.
+
+As duas luzes bateram.
+
+O barulho foi como um sino rachando.
+
+E a Sylvie caiu.
+
+Não muito. Dez metros. As asas não fecharam. Ela segurou no ar, batendo as asas de qualquer jeito, torta. Com uma mancha escura no peito, nas escamas pretas, onde a luz roxa e preta tinha passado pelo éter e encostado. Uma mancha que estava crescendo. Devagar. Como bolor.
+
+Mas ela ficou no ar. Na frente da janela. Entre a Foice e a torre.
+
+E rugiu de novo.
+
+Mais fraco.
+
+A Viessa riu.
+
+**Viessa:**
+
+— Que teimosa. Igual à mãe.
+
+Ela levantou a mão de novo.
+
+Na torre, a Ellie largou a flecha de ferro. Deixou cair no chão.
+
+E enfiou a mão no bolso de couro costurado na lateral da aljava. O bolso separado.
+
+Os dedos encontraram uma flecha diferente. Mais pesada. Com a ponta vermelha.
+
+A flecha de Argent. A que o Arthur tinha trazido da nave, no aniversário dela, embrulhada num pano. "Essa é para quando não tiver outra coisa." Ela tinha perguntado o que queria dizer. Ele tinha dito que ela ia saber.
+
+Ela sabia agora.
+
+E sabia outra coisa também. Uma coisa que a vó Rinia tinha dito na noite anterior, na cozinha, com a xícara de chá na mão. Flecha em palha é para aprender a mão. Flecha de verdade é para aprender o coração.
+
+O coração dela estava batendo tão rápido que ela ouvia ele nos ouvidos.
+
+Ela tirou a flecha do bolso.
+
+
+Atrás dela, encostado na parede, o Laço descruzou os braços.
+
+E no céu, longe, muito longe, para o oeste, por cima das montanhas, alguma coisa fez um barulho que a Ellie nunca tinha ouvido. Um grito. Grave. Que vinha de metal. Que vinha de muito alto.
+
+E que estava chegando.
+
+<!-- fim do capítulo 104 -->
+
+## Capítulo 105 — A rua
+
+### O portão abre
+
+Às nove e dez, o portão oeste de Etistin abriu.
+
+Não teve cerimônia. Dois guardas do palácio, de farda azul de Sapin, que o Virion tinha escolhido pessoalmente na noite anterior porque não tinham família na cidade, tiraram a tranca de ferro. Empurraram as duas folhas de madeira. E saíram correndo pela rua vazia, para dentro, sem olhar para trás, do jeito que tinham ensaiado três vezes.
+
+Do lado de fora do portão, na praia pequena do lado oeste, a coluna estava esperando.
+
+Cinco mil. Talvez mais. Tinham desembarcado na enseada atrás das pedras do norte, onde o gelo da Varay não chegava, e subido pela trilha de pescadores até o pé da muralha. Em silêncio. Com as runas apagadas. Com os escudos nas costas. Esperando o portão.
+
+E o portão abriu.
+
+Exatamente como a carta tinha prometido. Na terceira onda. Depois do fogo vermelho na torre. Depois de a nave sair.
+
+O oficial da frente da coluna olhou para a rua lá dentro. Branca. Larga. Em curva. Vazia. Com as janelas de flor fechadas. Com uma padaria de letreiro azul na quarta casa.
+
+Ele sorriu.
+
+E levantou a espada.
+
+A coluna entrou correndo.
+
+### Na curva
+
+Do segundo andar da escola de música, onde a QUEBEC tinha estado de manhã, o mestre de preto viu eles entrarem.
+
+Ele não estava sozinho. Atrás do piano velho, nas janelas das casas do lado sul, nos telhados do lado norte, nos buracos que a ALFA tinha aberto nas paredes, estavam três mil homens. Três capítulos. O preto da caveira prateada. O vermelho-sangue. O branco com a cruz preta. Deitados. Agachados. Esperando.
+
+E na praça do mercado, no fim da curva, onde os Autobots tinham ficado de manhã, agora tinha outra coisa. Uma parede. De homens. De armadura vermelha. Em fila. Com os escudos no chão e as espadas serrilhadas na mão. Esperando.
+
+A coluna entrou. Correndo. Gritando agora, que não precisava mais de silêncio. Cem metros de rua. Duzentos. Passaram pela padaria. Pela escola de música. Trezentos. Quatrocentos. A curva começou a fechar. As casas dos dois lados ficaram mais próximas.
+
+Quinhentos.
+
+O oficial da frente viu a praça.
+
+E parou.
+
+A coluna não parou. Quem vinha atrás não via. Empurrou. A rua inteira ficou espremida. Cinco mil homens numa rua de doze metros de largura, em curva, com a frente parada e o fundo empurrando.
+
+O mestre de preto levantou o punho.
+
+**Mestre de preto (pelo comunicador):**
+
+— Agora.
+
+Lá atrás, no começo da rua, o portão oeste fechou.
+
+Não os guardas. Ninguém de Sapin. Duas figuras de fumaça preta, com olhos acesos, que estavam encostadas na muralha desde a noite anterior, empurraram as folhas de madeira de volta. E puseram a tranca.
+
+As sombras do Jin-Woo. Que tinham ficado. Que o Jin-Woo tinha deixado para isso, e para mais nada.
+
+E as janelas da rua inteira abriram.
+
+### Três mil
+
+O Arthur nunca viu. Estava a oitocentos quilômetros, no céu, olhando para outra tela. Viu depois, na gravação. E não conseguiu ver até o fim.
+
+Não foi bonito. Não era para ser.
+
+Três capítulos de Space Marines, numa rua em curva, de cima, dos dois lados, por trás e pela frente, contra cinco mil homens espremidos sem lugar para ir. A rua branca de Etistin ficou vermelha em menos de um minuto. O barulho das armas batia nas paredes e voltava, e virava um barulho só, que os moradores evacuados no salão de baile do palácio, a um quilômetro dali, ouviram e não esqueceram nunca.
+
+Os alacryanos tentaram. Levantaram escudos de mana. Alguns aguentaram. Os magos tentaram subir nas casas. Alguns conseguiram chegar nas janelas. E encontraram um Space Marine do outro lado da janela.
+
+Em dois minutos, a coluna tinha parado de ser coluna.
+
+Em três, tinha parado de ser exército.
+
+Em quatro, os que sobravam estavam jogando as armas no chão da rua e levantando as mãos. Centenas. Ajoelhados no meio da rua vermelha, com as mãos na cabeça, tremendo, gritando que se rendiam, em todas as línguas de Alacrya.
+
+O mestre de preto levantou o punho de novo.
+
+As armas pararam.
+
+Ele desceu da escola de música. Andou pela rua. Devagar. Entre os mortos e os ajoelhados. Até a quarta casa. A padaria. Parou na frente da porta.
+
+A porta estava inteira. A janela estava inteira. O letreiro azul, com o pão pintado, estava inteiro.
+
+Ele ficou olhando para o letreiro um tempo. Depois virou de costas para ele. E ficou ali. De pé. Na frente da porta.
+
+Não sabia por quê. O general tinha dito que o rapaz de cabelo escuro queria ficar ali. O rapaz tinha ido embora. Alguém tinha que ficar.
+
+### O salão de baile
+
+No salão de baile do palácio, onze mil pessoas ouviram a rua.
+
+Não cabiam todas no salão. Estavam nos corredores, nas escadas, nos jardins internos, na cozinha, nos quartos de hóspedes. Mas o salão era o lugar mais cheio. Com os lustres de cristal no teto e os colchões no chão de mármore, um do lado do outro, e as crianças do orfanato da rua das Lanternas no meio, de pijama ainda, porque ninguém tinha tido tempo de trocar.
+
+Quando o barulho das armas começou, a um quilômetro dali, os lustres tremeram.
+
+As crianças olharam para cima. Para os cristais balançando. Algumas começaram a chorar.
+
+A senhora Hennet, a da padaria, estava sentada num colchão perto da janela. Uma mulher pequena, gorda, de avental ainda, porque tinha saído de casa de avental na noite anterior e não tinha pensado em tirar. Ela levantou. Foi até o meio do salão. Até as crianças.
+
+E começou a cantar.
+
+Uma música velha. De Sapin. Daquelas que as mães cantavam para os filhos dormirem. Sobre um pescador que saía de manhã e voltava de noite com o barco cheio de estrela em vez de peixe.
+
+A voz dela não era bonita. Era rouca. Desafinada no meio. Mas era alta.
+
+Uma das crianças parou de chorar para ouvir. Depois outra.
+
+E então, do outro lado do salão, uma voz de homem entrou junto. Um velho, sentado num colchão com a mulher. Depois uma mulher jovem, com um bebê no colo. Depois mais. E mais.
+
+Quando o barulho da rua chegou no pior, quando os lustres de cristal estavam balançando tanto que um deles soltou três pingentes que caíram e quebraram no chão de mármore, o salão de baile inteiro estava cantando. Onze mil vozes. A música do pescador que voltava com estrela.
+
+No último andar da torre leste, na sala de guerra, o Virion ouviu.
+
+Estava sozinho com a Alea. Na janela. Olhando para a rua do portão lá embaixo, onde a fumaça estava subindo. Com o braço da Alea na tipoia do lado dele.
+
+**Alea:**
+
+— É a música do pescador.
+
+**Virion:**
+
+— É.
+
+**Alea:**
+
+— A minha mãe cantava.
+
+**Virion:**
+
+— A de todo mundo cantava.
+
+Ele ficou ouvindo. Com as mãos atrás das costas. Com o rosto parado.
+
+E a Alea, que conhecia o comandante havia muito tempo, viu uma coisa que nunca tinha visto. O Virion Eralith, que tinha comandado guerras antes de os pais dela nascerem, fechou os olhos e mexeu a boca. Sem som. Junto com a música.
+
+Ela olhou para a rua de novo. E não disse nada.
+
+### As Foices
+
+Às nove e dezesseis, o céu em cima da rua ficou preto.
+
+Não de nuvem. De fogo.
+
+Fogo preto. Que descia do alto como chuva grossa. Que não iluminava nada. Que, onde batia, não queimava como fogo normal. Comia. A pedra branca das casas, onde o fogo preto encostava, ficava cinza, depois esfarelava, como se tivesse mil anos.
+
+E no meio do fogo preto, descendo, um homem.
+
+Alto. Magro. De armadura escura, justa, com uma capa preta. O cabelo preto, liso, comprido. Dois chifres finos, pretos, para trás. E o rosto. Bonito, de um jeito que dava medo. Calmo. Sem raiva nenhuma.
+
+O Cadell.
+
+E atrás dele, uma mulher. Menor. De cabelo escuro preso alto, armadura vermelha e preta, e uma espada fina em cada mão. Os chifres dela eram curtos e grossos. Ela estava rindo.
+
+A Melzri.
+
+O Cadell pousou no meio da rua. Em cima dos mortos. Olhou em volta. Para os ajoelhados. Para os Space Marines nas janelas. Para a praça, com a parede vermelha de escudos. Para o portão fechado.
+
+Não pareceu surpreso. Nem bravo.
+
+**Cadell:**
+
+— Uma armadilha.
+
+**Melzri:**
+
+— Que fofo! Eles fizeram uma armadilha!
+
+**Cadell:**
+
+— O rei não está doente.
+
+Ele olhou para o palácio, lá em cima, no alto da colina.
+
+**Cadell:**
+
+— O rei está preso. E alguém escreveu com a letra dele.
+
+Ele virou para os ajoelhados. Os alacryanos que tinham se rendido. Centenas. Com as mãos na cabeça. Olhando para ele com esperança. A Foice tinha vindo.
+
+O Cadell levantou a mão.
+
+E o fogo preto desceu em cima deles.
+
+Em cima dos próprios soldados. Dos que tinham se rendido. Dos que estavam ajoelhados.
+
+O mestre de preto, na frente da padaria, viu. E não entendeu. Em dez mil anos de guerra, ele tinha visto muita coisa. Mas nunca um general queimar os próprios homens ajoelhados.
+
+**Cadell:**
+
+— Quem se rende não serve.
+
+Ele disse sem mudar a voz. Como quem explica uma regra.
+
+E virou para o mestre de preto.
+
+**Cadell:**
+
+— Você. Na frente da porta. Por que está protegendo uma padaria?
+
+O mestre de preto não respondeu.
+
+Puxou a espada.
+
+### A porta da padaria
+
+O mestre de preto se chamava Kael Varn. O Arthur só soube o nome dele depois. Ninguém da Baluarte sabia. Ele nunca tinha dito.
+
+Tinha trezentos e doze anos. Tinha lutado em cento e quarenta mundos. Tinha visto o Imperium perder mais planetas por portas abertas por dentro do que por todos os exércitos de fora. E estava de pé na frente da porta de uma padaria, numa cidade branca de um mundo que não era dele, com a espada na mão, olhando para uma Foice.
+
+O Cadell atacou primeiro.
+
+Não com fogo. Com a mão. Uma linha de fogo preto, fina, como um chicote, que saiu dos dedos dele e foi direto para o peito do mestre.
+
+O mestre bloqueou com a espada. A lâmina era de um metal que não existia em Dicathen. O fogo preto bateu nela e se dividiu em dois, e os dois pedaços passaram pelos lados do mestre e acertaram a parede da casa do lado. A parede esfarelou.
+
+A porta da padaria ficou inteira.
+
+O Cadell inclinou a cabeça. Interessado.
+
+**Cadell:**
+
+— De novo.
+
+O chicote preto veio de novo. Mais grosso. De cima.
+
+O mestre bloqueou de novo. Mas dessa vez o fogo não se dividiu. Ficou na lâmina. Grudado. Comendo. O metal da espada começou a ficar cinza da ponta para o cabo.
+
+O mestre soltou a espada antes de o cinza chegar na mão. Ela caiu no chão e virou pó.
+
+E ele ficou de mãos vazias, na frente da porta.
+
+**Cadell:**
+
+— Sai da frente.
+
+O mestre de preto não saiu.
+
+Levantou os punhos. Só os punhos. Com as manoplas pretas da armadura.
+
+O Cadell olhou para ele um tempo. Para o gigante de armadura preta, desarmado, na frente de uma padaria.
+
+**Cadell:**
+
+— Vocês são estranhos. Todos vocês. Os da nave. Os de armadura. Vocês morrem por coisas que não valem nada.
+
+**Mestre de preto:**
+
+— Você não sabe o que vale.
+
+**Cadell:**
+
+— Uma padaria?
+
+**Mestre de preto:**
+
+— Um rapaz comia pão aqui quando era pequeno. O pai dele ia abrir o portão em cima dela. O rapaz pediu para ficar na frente. Não pôde. Eu fiquei.
+
+O Cadell ficou quieto.
+
+Depois levantou a mão. Com o fogo preto inteiro nela agora. Uma bola. Do tamanho de uma cabeça. Que escurecia o ar em volta.
+
+**Cadell:**
+
+— Então morre por ela.
+
+E aí o mundo em volta dele ficou branco.
+
+### A Lança de Sapin
+
+A Varay chegou pelo céu.
+
+Tinha deixado o quebra-mar quando o fogo preto apareceu em cima da cidade. A baía continuou congelada atrás dela. Ela tinha posto tanta mana naquele gelo que o gelo ia ficar ali por horas sem ela. E veio. Voando baixo. De branco. Com o gelo nos braços até o pescoço e subindo pelo rosto.
+
+Não atacou o Cadell. Atacou o ar em volta dele.
+
+O ar congelou. Inteiro. Uma esfera de gelo de dez metros, com o Cadell no meio, com a bola de fogo preto na mão, parado como um inseto num pedaço de âmbar.
+
+Durou dois segundos.
+
+Depois o gelo rachou. De dentro para fora. O fogo preto comeu o gelo como comia tudo. E o Cadell saiu da esfera, inteiro, com a capa queimada na barra, e olhou para cima.
+
+Para a mulher de branco no ar.
+
+**Cadell:**
+
+— A Lança de Sapin.
+
+**Varay:**
+
+— A Foice que queima quem se rende.
+
+Ela desceu. Parou na rua. Entre o Cadell e o mestre de preto. Na frente da padaria.
+
+Atrás dela, o mestre de preto abaixou os punhos. Não falou nada. Mas o Arthur, quando viu a gravação, jurou que o gigante tinha inclinado a cabeça um centímetro para a Lança.
+
+**Varay:**
+
+— Mestre. A sua espada.
+
+**Mestre de preto:**
+
+— Virou pó.
+
+**Varay:**
+
+— Então pega outra. Eu seguro.
+
+E foi para cima do Cadell.
+
+### A Melzri
+
+A Melzri não queria a Varay.
+
+Ela tinha visto a Lança de branco chegar e tinha feito careta, como uma criança que vê o professor chegar no recreio. E tinha ido para o outro lado. Para a praça do mercado. Para a parede de escudos vermelhos.
+
+E a parede de escudos vermelhos estava perdendo.
+
+Não por falta de coragem. O capítulo vermelho-sangue lutava como se a morte fosse uma coisa que acontecia com os outros. Mas a Melzri era rápida. Muito rápida. As duas espadas finas entravam entre os escudos, nas juntas das armaduras, no lugar exato onde o metal dobrava. Um Space Marine caía. Depois outro. E ela ria.
+
+**Melzri:**
+
+— Grandes! E lentos! Que nem bois!
+
+Uma flecha de mana verde passou a um dedo do rosto dela.
+
+Ela parou de rir. Virou a cabeça. Para as pedras do sul, a dois quilômetros dali, onde não tinha ninguém.
+
+Outra flecha. A um dedo da orelha.
+
+**Melzri:**
+
+— Elfa.
+
+Ela pulou para trás. A terceira flecha acertou o chão onde ela estava.
+
+**Melzri:**
+
+— Elfa chata! Aparece!
+
+A Aya não apareceu. Nunca aparecia. Só as flechas. Uma atrás da outra. Sempre a um dedo. Sempre no lugar onde a Melzri ia estar meio segundo depois.
+
+A Melzri parou de atacar os Space Marines para desviar.
+
+E foi o que os Space Marines precisavam. A parede vermelha fechou de novo. E andou. Para a frente. Escudo com escudo. Devagar. Empurrando a Foice para trás. Para o meio da praça.
+
+**Melzri:**
+
+— Isso é trapaça!
+
+Ela levantou as duas espadas para pular por cima da parede.
+
+E o chão da praça abriu embaixo dela.
+
+Não um buraco. Uma boca. De pedra. Que subiu do chão, se fechou em volta das pernas da Melzri até a cintura, e apertou.
+
+A Melzri gritou. Não de dor. De raiva.
+
+Da pedra do chão, do lado dela, saiu uma cabeça. Pequena. De cabelo castanho curto. Com cara de quem tinha passado cinco horas embaixo da terra esperando.
+
+**Mica:**
+
+— A Mica disse que ia escutar a pedra.
+
+Ela saiu do chão inteira. Com o martelo na mão. Bateu a poeira da roupa.
+
+**Mica:**
+
+— A pedra contou para a Mica que uma Foice estava pulando em cima dela. A pedra não gostou.
+
+A Melzri cortou a pedra em volta da cintura dela com as duas espadas. A pedra rachou. Ela puxou uma perna para fora.
+
+A Mica bateu o martelo no chão.
+
+A pedra fechou de novo. Mais grossa. Até o peito.
+
+**Mica:**
+
+— A Mica pode fazer isso o dia inteiro.
+
+### A capa queimada
+
+O Cadell e a Varay lutaram por quatro minutos.
+
+Ninguém na rua conseguiu acompanhar. Os Space Marines nas janelas pararam de atirar, porque não sabiam em quem iam acertar. Era gelo e fogo preto. Gelo que nascia do ar e fogo que comia o gelo. Paredes que congelavam e esfarelavam no mesmo segundo. A rua branca de Etistin ficou cinza e branca e preta, em listras, como um tabuleiro quebrado.
+
+O Bairon chegou no terceiro minuto. Pelo telhado. Com o braço ainda duro. Tinha gastado metade da mana na cerca de pedra em volta dos quatro mil da lama, de manhã, como o general tinha pedido. E a outra metade na cortina de fogo da segunda onda. Estava no fim. O Arthur viu na gravação: o rosto dele estava cinza, e a mão que ele levantou tremia.
+
+Mas ele levantou. E o fogo vermelho dele bateu no fogo preto do Cadell e os dois se comeram no ar, e o Cadell teve que dividir a atenção. E a Varay aproveitou. Uma lança de gelo. No ombro. Entrou.
+
+O Cadell olhou para a lança de gelo no ombro dele.
+
+Era a primeira vez que alguém tinha visto ele sangrar.
+
+Ele tirou a lança. Com calma. Jogou no chão. E olhou para a praça. Para a Melzri, presa na pedra até o peito, com a Mica do lado, com a parede vermelha em volta, com as flechas verdes chegando de dois quilômetros a cada três segundos.
+
+E olhou para o portão fechado. Para a rua vermelha. Para os cinco mil que não existiam mais.
+
+E fez a conta.
+
+Ele levantou a mão. Não com fogo. Aberta.
+
+O ar em cima da praça rasgou. Uma linha preta. Vertical. Fina. Como as do vale.
+
+O Cadell voou até a praça. Rápido demais para a Varay seguir. Passou por cima da parede vermelha. Agarrou a Melzri pelo cabelo preso alto. E puxou.
+
+A pedra da Mica rachou. A Melzri saiu, com as pernas sangrando, gritando. E o Cadell jogou ela pelo corte no ar como quem joga um saco.
+
+Depois virou. No ar. Na frente do corte. E olhou para a Varay, lá embaixo, na rua.
+
+**Cadell:**
+
+— Diga ao seu general que a cidade não importava.
+
+**Varay:**
+
+— Diga você.
+
+**Cadell:**
+
+— Eu não vou precisar. Ele vai entender sozinho. Quando chegar no vale.
+
+E entrou no corte.
+
+O corte fechou.
+
+A rua ficou quieta.
+
+### O que sobrou
+
+Embaixo do fogo preto do Cadell, não tinha sobrado quase nada.
+
+Os ajoelhados. Os que tinham se rendido. Centenas. Agora eram pó cinza no meio da rua, com as armaduras esfareladas em cima, como roupa largada no chão.
+
+Quase nada.
+
+Um Space Marine do capítulo branco, o da cruz preta, estava andando pelo meio do pó, devagar, com a arma abaixada, olhando, quando ouviu uma tosse.
+
+Embaixo de um escudo. Um escudo alacryano grande, de metal, que tinha caído de lado em cima de alguma coisa. O fogo preto tinha comido a borda do escudo. Mas não o meio.
+
+O Space Marine levantou o escudo com uma mão.
+
+Embaixo tinha um rapaz. Quinze anos, talvez. Magro. De armadura de soldado raso, grande demais para ele. Com o rosto cheio de cinza. Com as mãos na cabeça ainda. Do jeito que tinha ficado quando se ajoelhou.
+
+Ele olhou para o gigante de armadura branca em cima dele. E começou a tremer.
+
+O Space Marine ficou olhando para ele um tempo.
+
+Depois olhou para o pó cinza em volta. Para o que tinha sido os companheiros do rapaz. Queimados pela própria Foice, de joelhos, com as mãos na cabeça.
+
+Ele abaixou. Ficou de cócoras, do tamanho que um Space Marine consegue ficar. Tirou o cantil do cinto. Abriu. E estendeu.
+
+O rapaz olhou para o cantil. Não pegou.
+
+**Space Marine branco:**
+
+— Água.
+
+O rapaz pegou. Bebeu. Tossiu. Bebeu de novo.
+
+**Space Marine branco:**
+
+— Você se rendeu.
+
+O rapaz fez que sim. Sem falar.
+
+**Space Marine branco:**
+
+— A sua Foice queimou quem se rendeu.
+
+O rapaz fez que sim de novo. Os olhos se encheram.
+
+O Space Marine levantou. Estendeu a mão. Uma mão enorme, de manopla branca.
+
+**Space Marine branco:**
+
+— A gente não queima quem se rende. Vem.
+
+O rapaz ficou olhando para a mão muito tempo.
+
+Depois pegou.
+
+E foi andando do lado do gigante branco, pela rua cinza e vermelha, até a praça. Passou pela padaria. Pelo letreiro azul. Pelo outro gigante, o de preto, de pé na porta. E o de preto olhou para ele, e para a mão do rapaz na manopla branca, e não disse nada. Só abriu passagem.
+
+### Nove e vinte e um
+
+A Varay ficou parada no meio da rua. Com o gelo no rosto até os olhos. Respirando.
+
+Depois virou para o mestre de preto.
+
+Ele estava de pé na frente da porta da padaria. Com uma espada nova na mão, que tinha pegado de um dos homens dele que estava caído. O letreiro azul em cima dele, com o pão pintado. Inteiro.
+
+**Varay:**
+
+— A porta.
+
+**Mestre de preto:**
+
+— Inteira.
+
+A Varay olhou para o letreiro. Para o pão pintado em azul. Para as flores murchas na janela, que ninguém tinha regado desde a noite anterior.
+
+E, pela primeira vez desde que os navios tinham aparecido, o gelo no rosto dela desceu. Até o pescoço. Até os ombros. Até as mãos.
+
+**Shockwave (pelo comunicador):**
+
+— Etistin. Aqui é a Infinity.
+
+A voz estava cortada. Cheia de chiado. Longe.
+
+**Shockwave (pelo comunicador):**
+
+— Estrutura em setenta e três por cento. Chegada no vale em dez segundos.
+
+A Varay olhou para o leste. Para as montanhas. Para onde não dava para ver nada.
+
+**Shockwave (pelo comunicador):**
+
+— Cinco segundos.
+
+Ela fechou os olhos.
+
+**Varay:**
+
+— Vai, general.
+
+Ninguém ouviu. Ela falou baixo. Para si mesma.
+
+Ou para uma irmã mais nova, numa vila na beira da Clareira, muito tempo antes.
+
+<!-- fim do capítulo 105 -->
+
+## Capítulo 106 — A descida
+
+### Metal gritando
+
+A Infinity chegou no vale às nove e vinte e um.
+
+Não desceu. Caiu. Do jeito que uma pedra cai num lago. Rompeu as nuvens em cima das montanhas do oeste com um barulho que derrubou a neve dos picos em avalanche, e passou por cima da crista tão baixo que a parte de baixo do casco raspou nas pedras e arrancou faísca. E freou. No ar. Em cima do vale. Com o motor principal gritando e o terceiro reator auxiliar soltando fumaça preta por três buracos no casco que não estavam lá de manhã.
+
+Cinco quilômetros de nave. Parada em cima de um vale de três. Maior que o vale. Maior que as montanhas em volta. Uma segunda montanha, de metal, pendurada no céu.
+
+A sombra dela cobriu tudo. O castelo. O campo queimado. O lago. As montanhas.
+
+Lá embaixo, tudo parou.
+
+As coisas sem rosto pararam. As trezentas e poucas. Viraram as cabeças lisas para cima. Todas juntas.
+
+O Dragoth, no fundo da cratera, com o braço torto, parou de rir.
+
+O capitão verde, na encosta, abaixou o martelo.
+
+E a Viessa, no ar, na frente da torre, com a segunda bola de luz roxa e preta na mão, virou a cabeça. Devagar. Para cima. Para a coisa cinza enorme que tinha acabado de tapar o sol.
+
+**Viessa:**
+
+— Ah.
+
+Pela primeira vez, a voz dela não estava achando nada engraçado.
+
+**Viessa:**
+
+— O Agrona disse que vocês estavam em Etistin.
+
+Na ponte, o Shockwave tirou as mãos do painel.
+
+**Shockwave:**
+
+— Vinte minutos e cinquenta e oito segundos. Estrutura em setenta e um por cento. O terceiro reator auxiliar morreu.
+
+Ele virou o olho vermelho para o Slayer.
+
+**Shockwave:**
+
+— Menos.
+
+O Slayer não respondeu. Já estava andando para a rampa.
+
+### A Ampulheta
+
+A Ampulheta desceu primeiro. Do jeito que tinha dito.
+
+Não pela rampa. Pela janela da ponte. Abriu a janela com dois dedos, como quem abre uma cortina, e saiu andando para o ar, de roupa de treino da Baluarte, de máscara lisa, e desceu. Devagar. Em pé. Do mesmo jeito que a Viessa tinha descido do anel.
+
+Parou no meio do vale. A cem metros do chão. Bem no meio.
+
+E levantou dois dedos.
+
+O Arthur estava na rampa, com a armadura cinza já fechada no corpo, quando viu acontecer. E nunca soube explicar direito o que viu.
+
+O vale ficou mais lento.
+
+Não tudo. Não todos. As coisas sem rosto. A Viessa. O Dragoth. A bola de luz roxa e preta na mão da Viessa. O fogo que ainda queimava no campo. A neve que caía da avalanche. Tudo isso ficou mais devagar. Muito mais devagar. Como se o ar em volta tivesse virado mel.
+
+Mas os Grey Knights, não. O Custode, não. Os soldados da Orla, não. A Boo, não. O capitão verde e os homens dele, não. Os dragões, não.
+
+E a Baluarte, que vinha descendo pela rampa, não.
+
+A Ampulheta tinha escolhido. Uma por uma. Quem ficava lento e quem não ficava.
+
+O Arthur não sabia que dava para fazer isso. Ninguém sabia. O Kezess nunca tinha mostrado. Nem no treino. Nem no lago de Vildorial. Nem na caverna do mutante, quando tinha parado uma pedra no ar em cima do Adam.
+
+**Ampulheta (pelo comunicador):**
+
+— Três minutos. Não consigo mais que isso. São muitas.
+
+A voz dele estava cansada. Já.
+
+**Ampulheta (pelo comunicador):**
+
+— Usem.
+
+### A torre
+
+O Arthur pulou da rampa.
+
+Não esperou a nave pequena. Não esperou ninguém. Pulou de quatrocentos metros, de armadura, com a mão esquerda fechada no disco de runas e a direita aberta. O vento bateu no capacete. O vale subiu na direção dele.
+
+E a dragoa pequena, de escama preta, com a mancha escura crescendo no peito, estava caindo também.
+
+Devagar. Muito devagar. A Ampulheta não tinha escolhido ela para ficar lenta. Mas ela estava tão fraca que caía devagar mesmo assim. Com as asas abertas sem bater. Com os olhos amarelos meio fechados. Da frente da torre. Para o chão. Quarenta metros.
+
+O Arthur chegou primeiro.
+
+Usou o passo de explosão no ar. O que tinha rasgado as pernas dele na costa sul. Não ligou. Rasgou de novo. Atravessou cento e cinquenta metros de céu em meio segundo. E pegou a Sylvie.
+
+Oito metros de dragoa. Nos braços. De armadura.
+
+Os dois bateram no telhado do castelo. O telhado rachou. As telhas voaram. O Arthur caiu de joelho, com a Sylvie em cima dele, com o peso de uma casa nos braços.
+
+E ela virou raposa.
+
+Pequena. Preta. Leve. Com a mancha escura no peito, no pelo, do tamanho de uma moeda. Crescendo.
+
+**Arthur:**
+
+— Sylv.
+
+Ela abriu os olhos.
+
+**Sylvie (mentalmente):**
+
+*Você demorou.*
+
+**Arthur:**
+
+— Vinte e um minutos.
+
+**Sylvie (mentalmente):**
+
+*Eu sei. Eu contei.*
+
+Ela olhou para ele. Para o capacete da armadura cinza. Para a fenda onde ficavam os olhos dele.
+
+**Sylvie (mentalmente):**
+
+*Eu segurei, papai. Eu disse que segurava.*
+
+O Arthur apertou ela contra o peito. Com a mão direita. A da marca escura.
+
+E a marca, que estava fria fazia uma hora, ficou quente. De repente. Tão quente que doeu. Os veios de prata acenderam. Debaixo da armadura. Ele via a luz passando pelas frestas da manopla.
+
+E a mancha escura no peito da Sylvie parou de crescer.
+
+Não sumiu. Parou.
+
+O Arthur olhou para a mão. Para a luz prateada. Para a raposa.
+
+Não entendeu. Não tinha tempo para entender.
+
+**Sylvie (mentalmente):**
+
+*Papai. A Ellie.*
+
+O Arthur levantou a cabeça.
+
+Pela janela da torre, a três metros dele, abaixo do telhado, uma menina de rabo de cavalo torto estava olhando para cima. Com o arco na mão esquerda. E com uma flecha de ponta vermelha na direita.
+
+**Ellie:**
+
+— Você veio.
+
+**Arthur:**
+
+— Eu disse que vinha.
+
+**Ellie:**
+
+— Você disse vinte e oito minutos.
+
+**Arthur:**
+
+— Foi vinte e um.
+
+A Ellie olhou para ele. Os olhos dela encheram. Ela piscou. Não deixou cair.
+
+**Ellie:**
+
+— Cinquenta e dois.
+
+O Arthur não entendeu.
+
+**Ellie:**
+
+— Eu estou em cinquenta e dois. Na contagem. Começou de manhã, no campo. Eu não parei. Eu não errei nenhuma.
+
+Ela levantou a flecha de ponta vermelha.
+
+**Ellie:**
+
+— Faltam quarenta e oito.
+
+O Arthur ficou olhando para a irmã.
+
+Depois tirou a Sylvie do peito. Com cuidado. E passou ela pela janela. Para os braços da Ellie.
+
+**Arthur:**
+
+— Segura ela. Ela está machucada.
+
+A Ellie pegou a raposa. Apertou contra a blusa de lã. A Sylvie enrolou o rabo em volta do pulso dela.
+
+**Arthur:**
+
+— E guarda essa flecha.
+
+**Ellie:**
+
+— Por quê?
+
+O Arthur olhou para o céu. Para a Viessa, lenta, parada no ar, a cinquenta metros da torre, com a bola roxa e preta na mão, olhando para cima.
+
+**Arthur:**
+
+— Porque essa é a centésima.
+
+### A Baluarte desce
+
+Atrás do Arthur, a Baluarte desceu.
+
+Não do jeito que tinha descido em outros lugares. Não em fila, nem em formação, nem em ondas organizadas pelo rádio. Desceu de uma vez. Todos. Ao mesmo tempo. Pela rampa, pelas naves pequenas, pelas janelas, pelos buracos no casco, pulando, voando, caindo. Como uma tempestade.
+
+O Kratos pulou da rampa sem paraquedas, sem nada, com o Leviatã numa mão e as Lâminas do Caos na outra, e caiu no meio do campo queimado com um barulho que fez o chão afundar dois metros. Levantou de dentro do buraco e olhou em volta. Para as coisas sem rosto, lentas, paradas. E soltou o ar pelo nariz.
+
+**Kratos:**
+
+— Rascunhos.
+
+O Master Chief caiu do lado dele. De pé. Com o fuzil já levantado.
+
+**Master Chief:**
+
+— O Kezess disse que elas aprendem.
+
+**Kratos:**
+
+— Então vamos ensinar uma coisa que elas não vão conseguir repetir.
+
+O Dante desceu de costas, de braços abertos, rindo, com o casaco vermelho batendo como bandeira. O Vergil desceu de pé, com a mão no cabo do Yamato, sem sujar a bota. A 141 desceu de corda, da nave pequena, os quatro juntos, o Price com o charuto aceso na boca. A ALFA. A BRAVO, com o Curtis no meio, com fogo correndo na espada. A QUEBEC, com a Kathyln. Da ALFA até a SIERRA. Os Autobots desceram das naves de carga, batendo no chão, levantando poeira, com o Optimus na frente. O BT caiu de joelho, com o chão tremendo. O Leon e o Chris. Os Wolfs. O Wesker, sozinho, por último, ajeitando os óculos.
+
+E a TANGO. A Tessia na frente. Com o chapéu de aba larga do Mordrek na cabeça, agora. Com as vinhas subindo pelos braços. E os quatro Shadowkeepers de linha verde no braço atrás dela.
+
+E o Jin-Woo não desceu.
+
+A sombra da Infinity, que cobria o vale inteiro, se mexeu.
+
+E de dentro dela, de todo canto, de debaixo de cada pedra, de cada casa, de cada árvore, de cada pedaço de chão que a sombra da nave encostava, levantaram soldados. Pretos. De fumaça. De olhos acesos. Mil. Dois mil. O Arthur parou de contar.
+
+O Jin-Woo apareceu no meio deles, de mãos nos bolsos. Com o Igris do lado, de armadura vermelha e capa, e o Beru atrás, enorme, com as asas de inseto abertas e os olhos acesos, olhando para as coisas sem rosto do jeito que um gato olha para um rato.
+
+**Sung Jin-Woo:**
+
+— Eu disse que deixava cem. Esqueci de dizer que a nave também tem sombra.
+
+### O que elas copiaram
+
+Os três minutos da Ampulheta acabaram às nove e vinte e quatro.
+
+O vale ficou rápido de novo. De uma vez. A bola roxa e preta da Viessa terminou de crescer. O Dragoth terminou de virar a cabeça. E as coisas sem rosto, as trezentas e poucas, terminaram de olhar para cima.
+
+E viram o que tinha chegado.
+
+E fizeram o que faziam.
+
+Aprenderam.
+
+O Arthur viu acontecer do telhado do castelo. Viu as cabeças lisas virando. Não para a nave. Para as pessoas. Para cada um. Para o Kratos no buraco. Para o Dante rindo. Para o Vergil parado. Para o Optimus. Para o Chief. Para a Tessia.
+
+E para o Slayer.
+
+O Slayer tinha descido por último. Andando pela rampa. Sem pressa. E agora estava de pé no meio do campo queimado, sozinho, com o Crucible desligado na mão, olhando para as coisas sem rosto.
+
+E as coisas sem rosto, todas, trezentas e poucas, viraram a cabeça para ele.
+
+E copiaram.
+
+O Arthur viu o primeiro corpo tentar.
+
+Uma coisa sem rosto, perto do Slayer, levantou o braço. Do jeito que o Slayer segurava o Crucible. A mão fechada. O cotovelo dobrado. O ombro para trás. Exatamente igual.
+
+E o braço quebrou.
+
+Não por fora. Por dentro. O Arthur ouviu. Um barulho de pedra rachando, que vinha de dentro do braço da coisa. O braço dobrou num lugar onde não tinha junta. Caiu.
+
+A coisa ficou olhando para o braço caído.
+
+Outra tentou. Andou como o Slayer andava. Um passo. O peso no pé de trás. O tronco inclinado.
+
+A perna quebrou.
+
+Outra tentou ficar parada como o Slayer ficava parado.
+
+E o corpo inteiro rachou, do pescoço até os pés, e caiu em pedaços.
+
+O Arthur ficou olhando.
+
+Uma por uma, as coisas sem rosto que tentavam copiar o Slayer quebravam. Não aguentavam. O que ele fazia com o corpo, o jeito como ele segurava a força, o peso, a raiva, o que quer que fosse aquilo que o Slayer carregava dentro da armadura verde desde antes de qualquer um ali existir, não cabia num corpo feito num tanque.
+
+"É como copiar uma sombra, meu senhor."
+
+E a mente só, espalhada em todos os corpos, aprendeu isso também. Tarde.
+
+As que sobravam pararam de olhar para o Slayer.
+
+Mas aí já era tarde.
+
+O Slayer acendeu o Crucible.
+
+### A tempestade
+
+O Arthur não lembrava direito dos próximos cinco minutos. Ninguém lembrava. Foi rápido demais. Grande demais.
+
+Lembrava de pedaços.
+
+Do Kratos jogando o Leviatã e o machado atravessando oito coisas sem rosto em linha reta e voltando para a mão dele, e as coisas tentando copiar o arremesso e jogando os próprios braços, que não voltavam.
+
+Do Dante lutando de um jeito diferente a cada golpe, de propósito, rindo, gritando "aprende esse!" a cada estocada, e as coisas sem rosto ficando paradas, confusas, sem conseguir prever, porque não tinha nada para prever. O Dante não sabia o que ia fazer até fazer.
+
+Do Vergil, parado, de olhos fechados, com a mão no Yamato. Sem se mexer. E as coisas em volta dele caindo em pedaços, uma atrás da outra, sem ninguém ver o corte.
+
+Do Optimus, com o canhão no braço, de pé na frente da porta do castelo, do lado da Boo, do lado dos quatro Shadowkeepers. Sem deixar nada passar.
+
+Da Tessia, com as vinhas, levantando o chão do campo em espinhos de madeira, e o time dela em volta, e o Calado na frente, de capa remendada com linha verde, como sempre.
+
+Do Curtis. Com a BRAVO. No pé da muralha. Do lado da sargento Orla e dos cinquenta e um soldados de farda escura que ainda estavam de pé. Com o fogo na espada. Gritando alguma coisa que o Arthur não ouviu, mas que a Orla contou depois. "Por ela! Pela padaria!" Ninguém no vale sabia que padaria. A Orla achou que era um grito de guerra de Sapin e gritou junto.
+
+Do Custode, de ouro sujo de cinza, com o corte no braço, lutando do lado do Kratos sem ninguém ter combinado. Os dois sem dizer uma palavra. O deus da guerra de um mundo e o guarda do Imperador de outro, girando, um de costas para o outro, como se tivessem treinado juntos a vida inteira. O Kratos olhou para ele uma vez, no meio da luta, e fez que sim com a cabeça. O Custode fez que sim de volta. Foi tudo.
+
+Do capitão verde, descendo a encosta com o martelo, rindo, e dos mil homens dele atrás, saindo das cavernas, e do fogo líquido descendo de novo pelo campo, agora sem medo de acertar ninguém, porque as coisas sem rosto tinham parado de medir.
+
+Dos dragões. Dos quatro que ainda voavam, descendo baixo, com a Ithra na frente, de escama vermelho-escura, soltando fogo branco nas últimas fileiras do lado do lago, onde ninguém mais estava.
+
+Do Jin-Woo, de mãos nos bolsos, no meio de duas mil sombras, sem se mexer, enquanto as sombras se mexiam por ele.
+
+E do Slayer.
+
+Do Slayer no meio de tudo. Sem parar. Sem desperdiçar. Sem nenhum movimento que não matasse alguma coisa. O Crucible vermelho subindo e descendo como um relógio. E as coisas sem rosto, que tinham aprendido a copiar o Custode e a medir o alcance das armas do capítulo verde e a se espalhar debaixo do fogo dos dragões, não conseguindo aprender nada. Nada. Porque cada coisa que tentava aprender o Slayer quebrava.
+
+Às nove e vinte e nove, o Shockwave falou no canal geral.
+
+**Shockwave (pelo comunicador):**
+
+— Contagem de coisas sem rosto: catorze. Doze. Nove.
+
+Pausa.
+
+**Shockwave (pelo comunicador):**
+
+— Zero.
+
+O vale ficou quieto.
+
+Não totalmente. O fogo ainda queimava no campo. O dragão de cobre gemia no lago. Alguém, na muralha, estava chorando.
+
+Mas as coisas sem rosto não existiam mais.
+
+Setecentas e vinte. Em trinta e sete minutos.
+
+Na beira do lago, a Ampulheta tinha descido.
+
+Andou pela margem, devagar, como um homem velho. A roupa de treino da Baluarte estava suja de cinza. A máscara lisa estava rachada no canto, sem ninguém ter encostado nela. Três minutos segurando o tempo de setecentas coisas e duas Foices tinham custado alguma coisa que não dava para ver.
+
+O dragão de cobre estava deitado na água rasa, com a asa rasgada aberta em cima do gelo quebrado. Do lado dele, o dragão preto de faixa branca, de lado, respirando curto.
+
+A Ampulheta parou do lado da cabeça do de cobre. E pôs a mão no focinho dele.
+
+**Ampulheta:**
+
+— Orrin.
+
+O dragão abriu um olho. Dourado. Do tamanho de uma roda de carroça.
+
+**Ampulheta:**
+
+— Você ainda não contou as estrelas daqui.
+
+O Orrin soltou um barulho pelo nariz. Fumaça. Um barulho que, num dragão, era quase uma risada.
+
+A Ampulheta ficou com a mão no focinho dele. E o Arthur, que viu de longe, do campo, achou que viu a asa rasgada mexer. Só um pouco. Como se o tempo, só nela, tivesse andado para trás.
+
+No céu, em cima da torre, a Viessa olhou para baixo. Para a cratera no meio do campo. Para o Dragoth, de pé no fundo dela, com o braço torto e o buraco no ombro, sozinho, cercado. O Slayer estava andando na direção dele. Devagar.
+
+E o Dragoth, pela primeira vez no dia, deu um passo para trás.
+
+### A janela
+
+A Ellie tinha atirado o tempo todo.
+
+Ninguém mandou. Ninguém deixou. Ela simplesmente não parou. Quando o Arthur saiu do telhado e pulou para o campo, ela pôs a Sylvie enrolada em cima da cama, no travesseiro, com o rabo em cima do focinho. Pegou a aljava. Pegou as flechas de ferro que tinha deixado cair no chão. E voltou para a janela.
+
+O Laço ficou do lado dela. Não atrás. Do lado. Encostado no batente.
+
+**Ellie:**
+
+— Cinquenta e três.
+
+Soltou. Uma coisa sem rosto, no pé da muralha, subindo para cima do Curtis. A flecha bateu na nuca dela. A coisa virou a cabeça para a torre. E o Curtis cortou ela ao meio enquanto ela olhava.
+
+**Ellie:**
+
+— Cinquenta e quatro.
+
+Outra. Na muralha. Do lado da Orla. A coisa virou. A Orla enfiou a lança.
+
+**Ellie:**
+
+— Cinquenta e cinco.
+
+Ela tinha entendido. Desde o Grey Knight do sapato. As flechas não matavam. Mas faziam olhar. E uma coisa que olha para a torre não está olhando para quem vai matar ela.
+
+**Ellie:**
+
+— Cinquenta e seis. Cinquenta e sete.
+
+O Laço não dizia nada. Mas, às vezes, quando ela ia atirar numa coisa que estava longe demais, ele encostava um dedo no cotovelo dela. Só um dedo. E o cotovelo subia um pouco. E a flecha acertava.
+
+**Ellie:**
+
+— Sessenta e um.
+
+Lá embaixo, a Tessia viu uma flecha bater na coisa sem rosto que estava pulando nas costas do Stannard. A coisa virou. O Darvus cortou ela com os dois machados. A Tessia olhou para a torre. Para a janela. Para a menina de rabo de cavalo torto. E levantou a mão. Só um segundo.
+
+A Ellie viu. Não levantou a mão de volta. Estava ocupada.
+
+**Ellie:**
+
+— Setenta.
+
+As mãos estavam doendo. Os dedos da mão direita, os que puxavam a corda, estavam em carne viva. Ela tinha atirado mais flechas naquela manhã do que em qualquer dia da vida dela. O braço esquerdo tremia de segurar o arco. A língua estava entre os dentes, e ela tinha mordido sem querer, e estava com gosto de sangue na boca.
+
+**Ellie:**
+
+— Setenta e oito.
+
+Não errou.
+
+**Ellie:**
+
+— Oitenta e cinco.
+
+Não errou.
+
+O Grey Knight do sapato, sentado no pátio, encostado na parede, com as costas enfaixadas pela Orla, estava contando junto. Baixinho. Olhando para cima. Para a janela. Com os lábios mexendo.
+
+**Ellie:**
+
+— Noventa e dois.
+
+As coisas sem rosto estavam acabando. A Ellie quase não achava mais em quem atirar. Procurava. Achava uma, no meio do campo, longe, a quatrocentos metros, perto do Kratos. Atirava. O Laço encostava o dedo no cotovelo. Acertava.
+
+**Ellie:**
+
+— Noventa e sete.
+
+**Ellie:**
+
+— Noventa e oito.
+
+E aí ela ouviu o Shockwave no comunicador do Laço. O que ficava preso no cinto dele e que ele nunca usava.
+
+"Nove. Zero."
+
+E não tinha mais nenhuma.
+
+A Ellie ficou na janela. Com o arco levantado. Com uma flecha de ferro encaixada. Procurando. Não tinha nada para acertar. O campo estava cheio de pedaço cinza e preto, e de gente de pé.
+
+Ela abaixou o arco.
+
+**Ellie:**
+
+— Noventa e nove.
+
+A noventa e nove tinha sido a última flecha de ferro dela. Uma das últimas coisas sem rosto, perto da cratera, antes do zero. Ela tinha contado.
+
+A aljava estava vazia. Só tinha o bolso de couro na lateral.
+
+E a flecha de ponta vermelha.
+
+A Ellie olhou para ela. Depois olhou para cima.
+
+A Viessa estava lá. No céu. A cinquenta metros da torre. Parada. Com o vestido preto que não mexia com o vento. Olhando para baixo, para a cratera, onde o Dragoth estava recuando do Slayer.
+
+E então a Viessa virou a cabeça.
+
+Devagar.
+
+Para a janela.
+
+Os olhos vermelhos encontraram os da Ellie de novo.
+
+E dessa vez a Foice não sorriu.
+
+**Viessa:**
+
+— Menina.
+
+A voz chegou na janela. Baixa. Fria.
+
+**Viessa:**
+
+— Eu vi. Pelos olhos delas. Cada flecha. Noventa e nove.
+
+Ela levantou a mão. A bola roxa e preta ainda estava lá. Maior agora. Muito maior. Do tamanho de uma carroça. Escurecendo o céu em volta dela.
+
+**Viessa:**
+
+— O Agrona queria você viva. Eu não quero mais.
+
+No telhado do castelo, em cima da torre, alguém chegou.
+
+Não o Arthur. O Arthur estava no campo, a duzentos metros, correndo, gritando o nome dela, com a armadura cinza e o passo de explosão rasgando a perna de novo.
+
+O Laço.
+
+Tinha saído da janela. Estava no telhado. Em pé. Entre a Viessa e a torre. Com a lâmina escura na mão. Com a fita rosa no braço.
+
+E atrás dele, de pé no parapeito da janela, com o arco levantado, com os dedos em carne viva e a boca com gosto de sangue, a Ellie encaixou a flecha de ponta vermelha. A centésima. A que o Arthur tinha dito que ela ia saber quando usar.
+
+<!-- fim do capítulo 106 -->
+
+## Capítulo 107 — A centésima flecha
+
+### O Laço
+
+A Viessa jogou.
+
+Não teve aviso. Não teve palavra. A bola roxa e preta, do tamanho de uma carroça, saiu da mão dela e desceu para a torre. Devagar no começo. Depois rápido. Escurecendo o ar por onde passava. Deixando um rastro de céu velho atrás.
+
+O Laço não se mexeu do telhado.
+
+A Ellie viu as costas dele. A capa preta. A fita rosa no braço direito. A lâmina escura na mão esquerda, levantada, de lado, do jeito que ele segurava quando ensinava ela a ficar de pé direito na marca dos trinta metros.
+
+Ela entendeu o que ele ia fazer.
+
+**Ellie:**
+
+— Laço, não!
+
+Ele não virou.
+
+A bola chegou.
+
+O Laço levantou a lâmina. E a bola bateu nela.
+
+O barulho não foi de sino. Foi de vidro. Um vidro enorme quebrando, muito longe, dentro da cabeça de todo mundo no vale. A luz roxa e preta se espalhou em volta da lâmina como água em volta de uma pedra. Comendo. O ar em volta do Laço ficou cinza. As telhas do telhado embaixo dos pés dele esfarelaram. A capa preta começou a desmanchar na barra.
+
+E ele ficou de pé.
+
+A lâmina escura segurando a bola. Inteira. A um metro do peito dele. A três metros da janela.
+
+A Ellie viu a fita rosa no braço dele ficar cinza. Desbotar. A cor sumindo do tecido como água sumindo na areia.
+
+**Ellie:**
+
+— LAÇO!
+
+Ele não ia aguentar. Ela sabia. Não era fraqueza. A coisa roxa e preta era feita para apodrecer tudo, e ia apodrecer ele também, devagar, de fora para dentro, até a lâmina e a capa e o que tivesse por baixo da capa virarem pó.
+
+E ele não ia sair da frente.
+
+Porque atrás dele estava a janela.
+
+### A flecha
+
+A Ellie puxou a corda.
+
+Até a bochecha. Como o Laço tinha ensinado. Os dedos em carne viva gritaram. Ela não ouviu. O braço esquerdo tremeu. Ela segurou.
+
+A flecha de ponta vermelha estava apontada para o céu. Para a Viessa. Por cima do ombro do Laço. Pela fresta entre a cabeça dele e a borda da bola roxa e preta. Uma fresta da largura de uma mão.
+
+A cinquenta metros.
+
+Ela nunca tinha atirado a cinquenta metros. A marca era trinta. Trinta metros, num alvo de palha, sem vento, com o Laço encostando um dedo no cotovelo.
+
+Agora era cinquenta. Para cima. Com vento. Por uma fresta da largura de uma mão. E o Laço não podia encostar no cotovelo dela, porque estava segurando a morte com uma lâmina na frente da janela.
+
+A Ellie fechou um olho.
+
+E lembrou do Laço no campo. No primeiro dia. Seis meses antes. Quando ela errava tudo e chorava e jogava o arco no chão. E ele tinha ido até ela, e pegado o arco do chão, e colocado de volta na mão dela, e se abaixado, e encostado dois dedos no peito dela. Bem no meio. No coração. E depois apontado para o alvo.
+
+Ela não tinha entendido na época.
+
+Entendeu agora.
+
+A mão sabe. O cotovelo sabe. Mas quem atira é o coração.
+
+Ela soltou o ar. Todo. Até o fundo da barriga.
+
+E soltou a corda.
+
+### Vermelho
+
+A flecha passou pela fresta.
+
+A Ellie viu. A ponta vermelha passou por cima do ombro do Laço, a dois dedos da orelha dele, a dois dedos da borda da bola roxa e preta. E a borda da bola encostou na flecha. De leve. De raspão.
+
+E pegou fogo.
+
+Não a flecha. A bola.
+
+O Argent. O metal vermelho do outro mundo do Slayer. O que queimava demônio. O que o Arthur tinha posto na lâmina escondida do antebraço dele e na ponta de uma flecha embrulhada num pano para o aniversário da irmã. Encostou na luz roxa e preta dos Vritra. E a luz roxa e preta, que apodrecia tudo, não conseguiu apodrecer ele.
+
+Ele queimou ela.
+
+O fogo vermelho correu pela borda da bola como fogo correndo num papel. De um lado para o outro. Em volta. Em um segundo, a bola inteira estava vermelha. Em dois, estava se desmanchando em faíscas. Em três, não existia mais.
+
+E a flecha continuou.
+
+Subiu. Cinquenta metros. Reta. Com o rastro vermelho atrás dela, fino, como uma linha desenhada no céu azul.
+
+A Viessa viu chegando.
+
+Levantou a mão. Fez um escudo. Roxo. Na frente do peito.
+
+A flecha atravessou o escudo como se ele fosse fumaça.
+
+E entrou no peito da Viessa. No meio. Embaixo do esterno. Onde, num Vritra, ficava o núcleo.
+
+A Foice de Truacia parou no ar.
+
+Olhou para baixo. Para a flecha. Para a haste de madeira saindo do vestido preto dela, com as penas brancas na ponta, que a Ellie tinha colado uma por uma, numa noite, na mesa da cozinha da Rinia, com cola de peixe.
+
+E gritou.
+
+O Arthur nunca tinha ouvido um grito daqueles. Nem no mutante. Nem no Uto. Não era de dor. Ou não era só de dor. Era de alguma coisa que achava que não podia ser machucada e tinha acabado de descobrir que podia.
+
+O fogo vermelho entrou nela pela flecha. O Arthur viu pelo Realmheart. Uma linha vermelha correndo para dentro, pelo núcleo, pelos canais de mana, como veneno. A pele branca como papel ficou vermelha nas veias. Os chifres pretos racharam na base.
+
+A Viessa caiu.
+
+Não para o chão. Para cima. Para o anel no céu. Arrastada. Como se alguma coisa do outro lado do anel tivesse puxado ela pelo cabelo branco. Caiu de costas, gritando, com a flecha no peito, para dentro do cinza do outro lado.
+
+E o anel fechou.
+
+De uma vez. Sem barulho. O olho no céu piscou e não abriu mais.
+
+O céu em cima do vale ficou azul.
+
+### O que o Laço guardou
+
+O Laço caiu de joelho no telhado.
+
+A lâmina escura caiu da mão dele e bateu nas telhas. Estava cinza. A capa preta tinha sumido da cintura para baixo. E a fita rosa no braço direito, a que a Ellie tinha amarrado no primeiro dia, estava cinza. Toda. Sem cor nenhuma.
+
+A Ellie pulou da janela.
+
+Do parapeito para o telhado. Um metro e meio. Caiu de joelho nas telhas quebradas. Não sentiu. Engatinhou até ele.
+
+**Ellie:**
+
+— Laço. Laço. Laço.
+
+Ele virou a cabeça. O elmo sem rosto. Para ela.
+
+**Ellie:**
+
+— Você tá bem? Você tá bem? Fala que você tá bem.
+
+O Laço não falava. Nunca tinha falado. Nem uma palavra, em seis meses.
+
+Ele levantou a mão esquerda. Devagar. E encostou dois dedos no peito da Ellie. Bem no meio. No coração.
+
+Do mesmo jeito do primeiro dia.
+
+A Ellie começou a chorar.
+
+**Ellie:**
+
+— Eu acertei. Eu acertei com o coração.
+
+O Laço tirou os dedos do peito dela. E apontou. Para o céu. Para onde o anel tinha estado.
+
+Depois apontou para ela.
+
+Depois baixou a mão.
+
+E ficou ali. De joelho. Com a fita cinza no braço. Respirando. Vivo.
+
+A Ellie se jogou nele. Os braços em volta do pescoço. A cara enfiada no ombro da armadura preta. E o Laço, que nunca tinha abraçado ninguém, que não sabia como se fazia aquilo, ficou parado um tempo, com os braços abertos, sem saber onde pôr.
+
+Depois pôs. Devagar. Em volta dela.
+
+### Cem
+
+O Arthur chegou no telhado meio minuto depois.
+
+Tinha visto tudo do campo. Correndo. Com a perna rasgada pelo passo de explosão, de novo, pela terceira vez no dia. Tinha visto a bola descer. O Laço levantar a lâmina. A flecha passar pela fresta. O fogo vermelho. O anel fechar.
+
+Tinha gritado o nome dela o tempo todo. Ninguém tinha ouvido.
+
+Subiu pela parede do castelo. Pelas pedras. Sem usar mana. Com as mãos. Chegou no telhado. E parou.
+
+A irmã dele estava abraçada num Shadowkeeper de joelho. Chorando. No meio das telhas quebradas e cinzentas.
+
+O Arthur não conseguiu andar mais.
+
+Ficou parado na beira do telhado, de armadura, com o capacete na cabeça. E abriu a mão esquerda.
+
+A armadura recolheu. Do corpo inteiro. Em meio segundo. Do jeito que o Wren e o Shockwave e o Kratos e o Slayer tinham feito ela fazer, no protótipo cinquenta e um, na sala do tempo.
+
+E ele ficou ali. De roupa escura de treino. Rasgada. Com a perna sangrando. Com o cabelo loiro cheio de cinza.
+
+A Ellie viu ele por cima do ombro do Laço.
+
+Soltou o Laço. Levantou. Andou pelas telhas. Devagar. Mancando, porque tinha caído de joelho do parapeito e só agora estava sentindo.
+
+Parou na frente dele.
+
+**Ellie:**
+
+— Cem.
+
+**Arthur:**
+
+— Eu vi.
+
+**Ellie:**
+
+— Eu não errei nenhuma. Desde de manhã. Cem de cem.
+
+**Arthur:**
+
+— Eu vi, Ellie.
+
+**Ellie:**
+
+— A última foi em gente.
+
+O Arthur ficou quieto.
+
+**Ellie:**
+
+— Não era palha. Era gente. Ela gritou.
+
+Ela olhou para as mãos. Para os dedos da mão direita, em carne viva, sangrando.
+
+**Ellie:**
+
+— A vó Rinia disse que flecha de verdade é para aprender o coração. Que o coração aprende mais rápido, mas dói mais.
+
+Ela levantou os olhos.
+
+**Ellie:**
+
+— Dói, Arthur.
+
+O Arthur ajoelhou. Ficou da altura dela. E abraçou ela.
+
+Não disse nada. Não tinha nada para dizer. Ele tinha matado a primeira pessoa com doze anos, na primeira vida. Lembrava da cara dela até hoje. Ia lembrar para sempre.
+
+A Ellie ia lembrar do grito.
+
+Ele não ia mentir para ela dizendo que passava.
+
+**Arthur:**
+
+— Dói. E vai doer. E você vai lembrar.
+
+A Ellie soluçou no ombro dele.
+
+**Arthur:**
+
+— E você salvou o Laço. E a Sylvie. E a Rinia. E eu.
+
+**Ellie:**
+
+— Você não.
+
+**Arthur:**
+
+— Eu também. Se eu tivesse chegado e você não estivesse aqui, eu não ia sobrar.
+
+A Ellie apertou mais.
+
+### A palavra
+
+Lá embaixo, no pátio do castelo, todo mundo tinha parado.
+
+A Baluarte. Os Grey Knights. O Custode. A Orla e os cinquenta e um. O capitão verde, na encosta, com o martelo apoiado no ombro. Os dragões no céu, dando voltas devagar. A Boo, na porta. A Tessia, no meio do campo, com o chapéu de aba larga na mão, olhando para cima.
+
+Todos olhando para o telhado.
+
+E o Grey Knight da marca de sapato no joelho, sentado encostado na parede do pátio, com as costas enfaixadas, que tinha contado cada flecha baixinho desde a manhã, levantou a cabeça. E disse em voz alta. Para ninguém. Para todo mundo.
+
+**Grey Knight:**
+
+— Cem.
+
+Ninguém respondeu.
+
+E aí o Slayer chegou no pátio.
+
+Tinha vindo do campo. Andando. Do meio do campo, onde estava indo na direção do Dragoth quando a flecha subiu. Tinha parado no meio do caminho. Tinha virado o visor para a torre. E tinha ficado olhando até o anel fechar.
+
+Depois tinha dado as costas para o Dragoth. Para a Foice de Vechor, sozinha, ferida, no fundo da cratera, sem anel para fugir.
+
+E tinha vindo para o castelo.
+
+Parou no meio do pátio. Do lado do Grey Knight. Embaixo da torre.
+
+E levantou o visor. Para o telhado. Para a menina abraçada no irmão.
+
+A Ellie sentiu. Do jeito que todo mundo sentia quando o Slayer olhava. Soltou o Arthur. Virou. Olhou para baixo.
+
+Os dois se olharam. A menina de onze anos, de rabo de cavalo torto, com a mão sangrando, com a cara molhada. E a armadura verde, coberta de cinza e de sangue que não era dele, embaixo.
+
+O vale inteiro ficou quieto. Até o fogo parou de estalar.
+
+O Slayer falou.
+
+**Doom Slayer:**
+
+— Bom.
+
+Uma palavra.
+
+A Ellie não se mexeu.
+
+Depois a boca dela tremeu. E ela riu. Chorando ainda. As duas coisas juntas.
+
+E no pátio, a Tessia colocou a mão na boca. O Price tirou o charuto. O Curtis abaixou a espada. O capitão verde soltou uma risada que ecoou nas montanhas. E a sargento Orla, que tinha perdido nove soldados naquela manhã e ia lembrar o nome de todos à noite, deitada, olhando para o teto escuro, começou a bater palma. Devagar. Sozinha.
+
+Depois não estava mais sozinha.
+
+### A fita nova
+
+Quando as palmas pararam, a Ellie virou para o Laço.
+
+Ele ainda estava de joelho no telhado. No mesmo lugar. Com a lâmina cinza do lado. Com a fita sem cor no braço.
+
+A Ellie foi até ele. Ajoelhou na frente dele. E desamarrou a fita cinza do braço dele. Com cuidado. O tecido estava tão velho, de repente, que esfarelou nos dedos dela. Virou pó. O vento levou.
+
+Ela ficou olhando para a mão vazia.
+
+Depois levantou as duas mãos para a cabeça. E puxou o elástico do rabo de cavalo torto.
+
+O cabelo dela caiu nos ombros. Comprido. Castanho. Cheio de cinza.
+
+No elástico tinha uma fita. Rosa. A mesma cor da outra. A Alice tinha comprado as duas juntas, num mercado de Xyrus, dois anos antes. Uma para o cabelo. Uma de reserva. A de reserva tinha ido para o braço do Laço. E depois outra, igual, para o pulso do Elijah, que a Ellie tinha achado no fundo da gaveta. Essa era a última.
+
+Ela tirou a fita do elástico. E amarrou no braço do Laço. No mesmo lugar. Com o mesmo nó torto que ela sempre fazia, porque também nunca tinha aprendido a fazer nó reto.
+
+**Ellie:**
+
+— Pronto.
+
+O Laço olhou para a fita nova.
+
+Depois olhou para ela. Para o cabelo solto.
+
+E levantou a mão. E pegou uma mecha do cabelo dela que estava caindo na cara. E colocou atrás da orelha.
+
+A Ellie riu. Fungando.
+
+**Ellie:**
+
+— Agora eu não tenho como prender.
+
+O Laço não respondeu.
+
+Mas, no dia seguinte, quando a Ellie acordou, tinha um pedaço de tira preta em cima do travesseiro dela. Cortado da capa de um Shadowkeeper. Do tamanho certo para prender um rabo de cavalo.
+
+### A raposa no travesseiro
+
+A Sylvie estava no travesseiro, onde a Ellie tinha deixado.
+
+Enrolada. Com o rabo em cima do focinho. Com a mancha escura no peito, do tamanho de uma moeda, parada. Não crescia mais. Mas não diminuía.
+
+O Arthur sentou na beira da cama. Pôs a mão direita em cima dela. A da marca.
+
+A marca esquentou. Os veios de prata acenderam.
+
+E a Sylvie abriu os olhos.
+
+**Sylvie (mentalmente):**
+
+*Está quente, papai.*
+
+**Arthur (mentalmente):**
+
+*Dói?*
+
+**Sylvie (mentalmente):**
+
+*Não. Está bom. Parece o sol no jardim da vovó.*
+
+O Arthur olhou para a mão. Para a luz prateada saindo dos veios. Para a mancha escura no peito da raposa, que, debaixo da luz, tinha ficado um pouco mais clara. Só um pouco.
+
+Ele não entendia. Ninguém tinha explicado. O Wren tinha dito que a acclorite virava o que ele precisava. A Rinia tinha dito que ela ia acordar quando alguém que ele amava precisasse de proteção e ele não estivesse perto o bastante para proteger com as mãos.
+
+Ele tinha estado longe. Oitocentos quilômetros. E a marca tinha ficado fria. Fria como pedra no fundo de um rio. E tinha pulsado no ritmo de um coração de onze anos.
+
+E quando ele chegou perto, ela esquentou.
+
+**Sylvie (mentalmente):**
+
+*Papai. Eu acho que ela estava procurando a gente.*
+
+**Arthur (mentalmente):**
+
+*O quê?*
+
+**Sylvie (mentalmente):**
+
+*A pedra. Quando você estava longe. Ela estava procurando a gente. A Ellie e eu. Para saber onde a gente estava. Para te dizer.*
+
+O Arthur ficou parado.
+
+**Sylvie (mentalmente):**
+
+*Eu senti. Quando a moça de branco jogou a coisa roxa em mim. Eu senti alguém segurando a minha mão. Mas não tinha ninguém.*
+
+O Arthur olhou para a marca escura na palma.
+
+Ainda não tinha forma. O Wren tinha dito que ia ter um dia. Que ia virar o que ele precisasse.
+
+Talvez estivesse começando a descobrir o quê.
+
+**Arthur (mentalmente):**
+
+*Dorme, Sylv. O vovô vai levar você para a vovó Myre hoje à noite. Ela cura isso.*
+
+**Sylvie (mentalmente):**
+
+*Com pão?*
+
+**Arthur (mentalmente):**
+
+*Com pão.*
+
+A Sylvie fechou os olhos. E dormiu. Com a mão dele em cima dela.
+
+### Aula de árvore
+
+A Tessia subiu no telhado pela escada da torre, de chapéu na mão.
+
+Achou a Ellie sentada na beira do telhado, do lado do Laço, com os pés balançando para fora, com o cabelo solto voando, olhando para o campo queimado lá embaixo. Os dedos da mão direita enrolados num pano que o Laço tinha rasgado da própria capa.
+
+A Tessia sentou do outro lado dela.
+
+As duas ficaram olhando o campo um tempo.
+
+**Tessia:**
+
+— Você me deve uma coisa.
+
+A Ellie virou a cabeça.
+
+**Ellie:**
+
+— Eu?
+
+**Tessia:**
+
+— Você me pediu uma aula. De subir em árvore. Sem as mãos. Do jeito dos elfos. E eu prometi. Depois da guerra.
+
+**Ellie:**
+
+— A guerra não acabou.
+
+**Tessia:**
+
+— Não. Mas hoje acabou um pedaço dela. E você precisa de uma coisa para fazer amanhã que não seja atirar.
+
+Ela olhou para a mão enfaixada da Ellie.
+
+**Tessia:**
+
+— Subir em árvore sem as mãos é bom para isso. Você usa as pernas. E a cabeça. E a mão descansa.
+
+A Ellie ficou olhando para ela.
+
+**Ellie:**
+
+— Amanhã?
+
+**Tessia:**
+
+— Amanhã. Tem um pinheiro grande na beira do lago. Que não queimou.
+
+A Ellie pensou. Depois fez que sim.
+
+**Ellie:**
+
+— Você ainda pode namorar o meu irmão.
+
+A Tessia ficou vermelha até as orelhas pontudas.
+
+**Tessia:**
+
+— Eu não pedi...
+
+**Ellie:**
+
+— Ele mereceu hoje. Vinte e um minutos.
+
+E voltou a olhar para o campo. Balançando os pés.
+
+A Tessia não disse mais nada. Mas pôs o chapéu de aba larga do Mordrek na cabeça da Ellie. Grande demais. Caiu até o nariz.
+
+A Ellie não tirou.
+
+### A cozinha
+
+Na cozinha do castelo velho, a Rinia ouviu as palmas pela janela quebrada.
+
+Ela estava na cadeira de palha. Com a xícara de chá fria no colo. Com o bolo de maçã em cima da mesa, com dois pedaços faltando. Com farinha no chão, com pegada de urso.
+
+Ela fechou os olhos.
+
+E procurou as versões. As mil. As que tinha visto por dez dias. O vale caindo de manhã, de noite, com neve, com sol. A menina morrendo no campo, na torre, na porta, no portão de Epheotus.
+
+Não achou nenhuma.
+
+Só tinha uma coisa na frente dos olhos dela agora. Uma coisa que ela não tinha visto ainda. Que não estava em nenhuma versão. Que era nova.
+
+Uma mesa comprida. Cheia de gente. Num lugar que ela não conhecia. E uma menina de rabo de cavalo torto na ponta, rindo, contando uma história com as mãos, com os dedos enfaixados.
+
+A Rinia abriu os olhos.
+
+Pegou a faca. Cortou um pedaço de bolo. Grande. O maior do dia.
+
+E comeu.
+
+### A cratera
+
+No fundo da cratera, o Dragoth estava sentado.
+
+Numa pedra. Com o braço torto no colo. Com o buraco no ombro soltando fumaça. Olhando para o céu, para onde o anel tinha estado.
+
+Não tinha tentado fugir. Não tinha para onde. A Viessa tinha aberto o anel. A Viessa tinha sido puxada por ele. E o anel tinha fechado com ela.
+
+Em volta da borda da cratera, de pé, sem ninguém ter mandado, tinha gente. O capitão verde, com o martelo. A Ithra, em forma de mulher de novo, de cabelo vermelho-escuro, com os braços cruzados. O Custode. O Kratos. Cinquenta homens de salamandra no ombro.
+
+Ninguém desceu.
+
+Estavam esperando.
+
+O Dragoth olhou para eles. Um por um. Depois riu. Baixo. Sem graça.
+
+**Dragoth:**
+
+— Estão esperando ele.
+
+Ninguém respondeu.
+
+**Dragoth:**
+
+— O de verde. Ele ia vir. Ele estava vindo. E aí a menina atirou. E ele virou as costas para mim. Para mim. Para uma Foice. Para olhar uma menina no telhado.
+
+Ele balançou a cabeça.
+
+**Dragoth:**
+
+— Eu fiquei trezentos anos tentando fazer alguém ter medo de mim do jeito que todo mundo nesse vale tem medo dele. E ele vira as costas para mim para olhar uma menina.
+
+O capitão verde apoiou o martelo no chão.
+
+**Capitão verde:**
+
+— Não é medo que a gente tem dele.
+
+O Dragoth olhou para cima.
+
+**Dragoth:**
+
+— Então o que é?
+
+O capitão verde não respondeu.
+
+E lá do castelo, pelo campo queimado, devagar, a armadura verde vinha andando de volta. Sem pressa. Com o Crucible desligado na mão. Passando pelos pedaços cinzentos das coisas sem rosto sem olhar para eles. Como quem volta para terminar uma coisa que deixou no meio para atender alguém mais importante.
+
+### O menino
+
+Lá em cima, na Infinity, no último quarto do corredor do convés quatro, o Shockwave viu uma coisa na tela que fez ele parar de contar os mortos.
+
+Os sinais do Elijah.
+
+Estavam normais a manhã inteira. Coração. Respiração. Mana. Desde o tremor da partida, quando ele tinha caído da cama, estavam um pouco altos. Mas normais.
+
+Às nove e trinta e três, na hora exata em que a flecha da Ellie entrou no peito da Viessa, os sinais do Elijah pararam.
+
+Todos.
+
+Por quatro segundos.
+
+E voltaram.
+
+Diferentes.
+
+O coração mais devagar. A respiração mais funda. E a mana. A mana do Elijah, que era pouca, que era de um menino que nunca tinha treinado direito, que o Shockwave media todo dia por hábito, subiu.
+
+Não um pouco. Muito. Tanto que o medidor do convés quatro, que tinha sido feito para medir gente se recuperando, apitou e desligou.
+
+O Shockwave ficou olhando para a tela apagada um segundo. Depois para a câmera do quarto. O menino estava sentado no chão, encostado na cama, de olhos abertos, olhando para a fita rosa no pulso.
+
+Depois apertou o comunicador.
+
+**Shockwave (pelo comunicador):**
+
+— General. Convés quatro. O menino.
+
+O Arthur, no telhado do castelo, com a Ellie do lado, levantou a cabeça.
+
+**Shockwave (pelo comunicador):**
+
+— Ele acordou.
+
+<!-- fim do capítulo 107 -->
+
+## Capítulo 108 — O touro
+
+### A borda
+
+O Slayer chegou na borda da cratera e parou.
+
+Os que estavam em volta abriram espaço. Sem ninguém pedir. O capitão verde deu dois passos para o lado. A Ithra descruzou os braços. O Kratos não se mexeu, mas virou a cabeça. E o Custode, de ouro sujo de cinza, abaixou a lança. Um centímetro. Que era o máximo que um Custode abaixava para alguém que não fosse o Imperador.
+
+O Dragoth olhou para cima. Da pedra onde estava sentado. Com o braço torto no colo.
+
+**Dragoth:**
+
+— Você voltou.
+
+O Slayer não respondeu.
+
+**Dragoth:**
+
+— Eu achei que você ia mandar alguém. Que você ia ficar lá no castelo, com a menina, e mandar o deus de barba ou o de ouro descer aqui e acabar comigo.
+
+**Doom Slayer:**
+
+— Não.
+
+**Dragoth:**
+
+— Por quê?
+
+O Slayer desceu.
+
+Não pulou. Desceu andando. Pela encosta da cratera. Pela terra queimada e derretida e endurecida de novo, que ainda estava quente. Com o Crucible desligado na mão. Até o fundo. Até parar a cinco metros da pedra.
+
+**Doom Slayer:**
+
+— Porque você pulou num dragão.
+
+O Dragoth ficou olhando para ele.
+
+**Doom Slayer:**
+
+— Você pulou no dragão preto. Arrancou a asa dele. E riu.
+
+O Dragoth não disse nada.
+
+**Doom Slayer:**
+
+— Eu não mando ninguém terminar o que eu comecei.
+
+O Dragoth olhou para ele mais um tempo. Depois levantou. Devagar. Da pedra. Com o braço torto pendurado do lado. Ficou de pé. E era maior que o Slayer. Uma cabeça inteira. Com os chifres grossos de touro, era mais.
+
+**Dragoth:**
+
+— Eu estou com um braço só.
+
+**Doom Slayer:**
+
+— Eu sei.
+
+**Dragoth:**
+
+— Você não vai esperar eu sarar.
+
+**Doom Slayer:**
+
+— Não.
+
+O Dragoth riu. Aquela risada grossa de antes. Só que agora tinha outra coisa nela.
+
+**Dragoth:**
+
+— Então tá.
+
+### Três
+
+O Dragoth bateu primeiro.
+
+Com o braço bom. O esquerdo. Um soco reto, de baixo para cima, no peito da armadura verde. O mesmo soco que tinha jogado o capitão verde dez metros encosta acima. O mesmo que tinha arrancado a asa de um dragão.
+
+O Slayer não desviou.
+
+O soco acertou. O barulho foi de dois sinos batendo. A terra em volta dos pés do Slayer afundou um palmo.
+
+O Slayer não se mexeu.
+
+O Dragoth olhou para o punho. Depois para o peito da armadura. Tinha uma marca. Pequena. Funda. Do tamanho dos nós dos dedos dele.
+
+O Slayer olhou para a marca também.
+
+Depois olhou para o Dragoth.
+
+**Doom Slayer:**
+
+— Um.
+
+O Dragoth franziu a testa.
+
+Bateu de novo. Mais forte. Com tudo. Com a mana inteira de uma Foice de Vechor no punho. No mesmo lugar. Na marca.
+
+A armadura afundou mais. O Slayer escorregou meio metro para trás. As botas abriram dois sulcos no chão da cratera.
+
+E parou.
+
+**Doom Slayer:**
+
+— Dois.
+
+Lá em cima, na borda, o capitão verde apertou o cabo do martelo. A Ithra deu um passo à frente. O Kratos levantou a mão sem olhar para ela. E ela parou.
+
+**Kratos:**
+
+— Não.
+
+**Ithra:**
+
+— Ele está deixando bater nele.
+
+**Kratos:**
+
+— Eu sei.
+
+**Ithra:**
+
+— Por quê?
+
+O Kratos ficou olhando para o fundo da cratera.
+
+**Kratos:**
+
+— Porque o dragão preto não teve chance de bater de volta.
+
+O Dragoth bateu a terceira vez.
+
+Não no peito. No capacete. De lado. Com o punho fechado e o cotovelo junto, como um martelo. O golpe mais forte que ele tinha. O que ele guardava. O que tinha matado o último retentor que tinha tentado tomar o lugar dele em Vechor, cento e vinte anos antes.
+
+A cabeça do Slayer virou para o lado. O capacete rachou. Uma linha fina, do lado esquerdo, do visor até a nuca.
+
+E voltou. Devagar. Para a frente. Para o Dragoth.
+
+**Doom Slayer:**
+
+— Três.
+
+O Dragoth deu um passo para trás.
+
+Não quis. O corpo deu sozinho.
+
+E aí ele entendeu. O Arthur viu na cara dele depois, na gravação. O momento exato em que a Foice de Vechor, que tinha passado trezentos anos fazendo os outros ter medo, entendeu o que estava na frente dela.
+
+Não era um homem que não sentia dor.
+
+Era um homem que sentia. E que não ligava.
+
+**Dragoth:**
+
+— O que você é?
+
+O Slayer acendeu o Crucible.
+
+A lâmina vermelha iluminou o fundo da cratera. O rosto largo do Dragoth ficou vermelho. Os chifres de touro ficaram vermelhos.
+
+**Doom Slayer:**
+
+— A minha vez.
+
+### Um
+
+Foi um golpe só.
+
+Ninguém na borda viu a lâmina se mexer. Viram o Slayer parado com o Crucible aceso. Depois viram o Slayer parado com o Crucible aceso do outro lado do Dragoth. De costas para ele.
+
+O Dragoth ficou de pé um segundo.
+
+Depois olhou para baixo. Para o peito. Para a armadura cinza-chumbo, com espinhos nos ombros, que tinha aguentado o fogo branco da Ithra e os cinquenta jatos do capítulo verde e o martelo do capitão.
+
+Tinha uma linha nela. Fina. Vermelha. De cima a baixo. Passando bem pelo meio. Pelo núcleo.
+
+**Dragoth:**
+
+— Ah.
+
+Ele caiu de joelho.
+
+O Slayer desligou o Crucible. Não virou.
+
+O Dragoth ficou de joelho no fundo da cratera. Com o braço torto e o braço bom caídos dos lados. Olhando para as costas da armadura verde.
+
+E falou. A voz estava fraca. Rápida. Como quem tem pouco tempo e muita coisa para dizer.
+
+**Dragoth:**
+
+— Vocês acham que a gente veio pela menina.
+
+O Slayer não se mexeu.
+
+**Dragoth:**
+
+— Não foi pela menina. Nem pelo vale. O Agrona não queria o vale. Ele sabia que vocês iam vir. Ele queria que vocês viessem. Com a nave. Rápido. Antes de pensar.
+
+Ele tossiu. Saiu sangue escuro.
+
+**Dragoth:**
+
+— Ele queria a nave perto do anel. Com o menino dentro.
+
+Lá em cima, na borda, o Kratos ficou muito quieto.
+
+**Dragoth:**
+
+— O menino da nave. O que vocês tiraram de Taegrin Caelum. A Viessa ia puxar ele. Pelo anel. A nave chegava, ficava em cima do vale, e a Viessa abria o anel para cima em vez de para baixo, e puxava. Era isso. Era só isso. As setecentas coisas... os dragões... a menina... era tudo barulho. Para vocês olharem para baixo.
+
+Ele riu. Um riso pequeno. Molhado.
+
+**Dragoth:**
+
+— E a menina atirou na Viessa. Antes da hora. E o anel puxou a Viessa no lugar do menino.
+
+O Slayer virou. Devagar. E olhou para o Dragoth de joelho.
+
+**Dragoth:**
+
+— Uma flecha. Uma flecha de uma menina. Trezentos anos de plano do Agrona. E uma menina de onze anos...
+
+Ele parou de falar.
+
+Ficou de joelho mais um segundo. Com a boca aberta. Com os olhos olhando para cima. Para o céu azul onde o anel tinha estado.
+
+E caiu de lado. No fundo da cratera que ele mesmo tinha feito.
+
+O Slayer ficou olhando para ele.
+
+Depois levantou o visor. Para a borda. Para o Kratos.
+
+O Kratos olhou de volta.
+
+**Kratos:**
+
+— Você ouviu.
+
+**Doom Slayer:**
+
+— Ouvi.
+
+**Kratos:**
+
+— O garoto do convés quatro.
+
+**Doom Slayer:**
+
+— Acordou.
+
+O Kratos não perguntou como ele sabia. O Slayer sempre sabia.
+
+### Os nomes
+
+A sargento Orla leu os nomes ao meio-dia.
+
+Ninguém pediu. Ela subiu na muralha baixa do castelo, no lugar onde a Tia de Ashber tinha sido puxada, e ficou de pé, de farda escura rasgada, com a lança na mão, e falou. Alto. Para o vale inteiro.
+
+**Orla:**
+
+— Tia Marrow. De Ashber. Dezoito anos.
+
+O vale ficou quieto.
+
+**Orla:**
+
+— Bren Hollis. De Etistin. Tocava flauta. Mal.
+
+Alguém riu. Baixo. Chorando.
+
+**Orla:**
+
+— Dace e Tomas Varrick. Irmãos. De uma vila perto de Xyrus que ninguém sabe o nome. Se alistaram juntos. Morreram juntos. Um tentando puxar o outro.
+
+Ela leu os nove. Um por um. Com o nome. Com a cidade. Com uma coisa de cada um. Uma coisa pequena. Que só quem tinha dividido o refeitório com eles sabia.
+
+Quando terminou, ficou de pé na muralha mais um tempo. Olhando para o campo.
+
+O Arthur estava embaixo. Do lado da porta. Com o Slayer do lado. Tinha ouvido tudo.
+
+Subiu na muralha. Parou do lado dela.
+
+**Arthur:**
+
+— Sargento.
+
+**Orla:**
+
+— General.
+
+**Arthur:**
+
+— Eu jantei com você. Duas vezes.
+
+**Orla:**
+
+— Eu lembro. Você comeu a minha sobremesa na segunda.
+
+**Arthur:**
+
+— Você ofereceu.
+
+**Orla:**
+
+— Eu ofereci por educação. Você devia ter dito não.
+
+O Arthur quase riu. Não conseguiu.
+
+**Arthur:**
+
+— Eu vou mandar os nove para casa. Para as famílias. Com uma carta minha. E com o que eles fizeram hoje escrito nela.
+
+A Orla olhou para ele.
+
+**Orla:**
+
+— A família da Tia não sabe ler.
+
+**Arthur:**
+
+— Então eu vou ler para eles.
+
+A Orla ficou olhando para ele muito tempo. Para o rapaz loiro de vinte anos, que todo mundo dizia que tinha cem, de roupa rasgada, com a perna enfaixada.
+
+Depois virou para o campo de novo.
+
+**Orla:**
+
+— Eles seguraram a muralha, general. Sessenta de farda, sem nenhum poder de outro mundo, contra trinta coisas daquelas. Até o Custode chegar. Até a menina começar a atirar. Até vocês chegarem.
+
+**Arthur:**
+
+— Eu sei.
+
+**Orla:**
+
+— Escreve isso. Na carta. Que eles seguraram.
+
+**Arthur:**
+
+— Eu vou escrever.
+
+### O portão de Epheotus, de novo
+
+À uma da tarde, o portão de Epheotus abriu outra vez em cima do lago.
+
+Dessa vez, não precisou de silêncio. O Kezess abriu ele de dia, com o sol batendo, com todo mundo vendo. Ainda de máscara. Ainda de roupa de treino da Baluarte. A Ampulheta. Para os soldados de Dicathen, um soldado estranho da equipe ALFA que parava o tempo.
+
+Do outro lado do portão, no gramado verde, a Myre estava esperando de novo. Sem avental dessa vez. Com as mãos juntas na frente do corpo. E o rosto branco.
+
+Passaram primeiro os dragões. O Orrin, o de cobre, andando, com a asa rasgada dobrada nas costas, mancando. A Ithra do lado dele, em forma de dragoa, ajudando, com o focinho encostado no flanco dele. E atrás, carregado por outros dois da guarda, o preto de faixa branca. O que o Dragoth tinha puxado. Vivo. Com a asa quebrada em três lugares.
+
+Depois o Grey Knight do sapato. Numa maca. Carregado pelos outros sete. Ele tinha dito que não precisava. Os outros sete não tinham ouvido.
+
+E por último, o Arthur. Com a Sylvie nos braços. Raposa. Dormindo. Com a mancha escura no peito.
+
+Ele parou na borda do portão.
+
+A Myre deu um passo para a frente. Esticou os braços.
+
+O Arthur passou a Sylvie para ela.
+
+A Myre olhou para a raposa. Para a mancha. Passou o dedo em volta dela, sem encostar. E o rosto dela, que já estava branco, ficou mais.
+
+**Myre:**
+
+— Vritra.
+
+**Arthur:**
+
+— A de Truacia.
+
+**Myre:**
+
+— Ela encostou na minha neta.
+
+Não era pergunta. E a voz não era a voz de avó que fazia pão. Era outra. Mais velha. Do tempo em que a Myre não fazia pão.
+
+**Arthur:**
+
+— Ela encostou. E a minha irmã atirou nela.
+
+A Myre levantou os olhos para ele.
+
+**Arthur:**
+
+— Uma flecha de Argent. No núcleo. Ela foi puxada pelo anel. Não sei se está viva.
+
+A Myre ficou olhando para ele um tempo.
+
+Depois olhou para a Sylvie de novo. E apertou ela contra o peito.
+
+**Myre:**
+
+— Diga à menina do arco que tem pão para ela aqui. Para sempre. Quando ela quiser.
+
+**Arthur:**
+
+— Ela vai querer.
+
+**Myre:**
+
+— Eu sei. Ela come igual a um dragão.
+
+E levou a Sylvie para dentro. Para o gramado. Para a torre branca.
+
+Do lado do portão, no gramado, tinha um grupo pequeno. Trinta e uma crianças. Olhando. Com a boca aberta. Para os dragões feridos passando. Para o Grey Knight na maca. Para o portão.
+
+O menino de seis anos estava na frente. Com a lança de madeira na mão. Com o dedão para fora.
+
+Ele olhou pelo portão. Para o vale. Procurando alguém.
+
+E achou. Atrás do Arthur. Na beira do lago. De armadura dourada suja de cinza. Com um corte no braço.
+
+**Menino:**
+
+— Você veio buscar?
+
+O Custode ficou parado na beira do lago.
+
+**Custode:**
+
+— Ainda não. O campo está queimado. Amanhã eu limpo. Depois de amanhã eu planto grama. Daqui a uma semana eu venho.
+
+**Menino:**
+
+— Promete?
+
+**Custode:**
+
+— Eu já prometi.
+
+O menino pensou.
+
+**Menino:**
+
+— É verdade.
+
+E levantou a lança de madeira. Do jeito certo. Dedão para fora. Para o Custode ver.
+
+O Custode olhou. E fez que sim. Uma vez.
+
+O portão fechou.
+
+### A conta
+
+O Price fez a conta à uma e quarenta, no hangar, com uma prancheta que ninguém sabia de onde tinha saído.
+
+Ele fazia assim depois de toda luta. Equipe por equipe. Nome por nome. Não pelo rádio, porque o rádio mente quando a voz do outro lado está cansada. Em pé, na frente de cada um, olhando.
+
+**Price:**
+
+— ALFA.
+
+**Soap:**
+
+— Todos de pé. O Gaz levou um corte na perna e está fingindo que não.
+
+**Gaz:**
+
+— Não estou fingindo. Está doendo e eu estou de pé. São duas coisas diferentes.
+
+O Price riscou uma linha.
+
+**Price:**
+
+— BRAVO. CHARLIE.
+
+As respostas vieram, uma atrás da outra. Um ombro deslocado na BRAVO. Uma costela trincada na DELTA. A ECHO com dois homens no convés de cura, os dois acordados e reclamando da comida. A FOXTROT com um soldado que tinha perdido a audição do ouvido esquerdo quando uma criatura explodiu a dois metros dele, e que o Shockwave já tinha dito que voltava em três dias.
+
+A TANGO por último.
+
+**Tessia:**
+
+— Todos inteiros. O Darvus quebrou o machado.
+
+**Darvus:**
+
+— Eu não quebrei. Ele quebrou. Num daqueles sem rosto. Ele quebrou nele.
+
+**Caria:**
+
+— Ele está de luto pelo machado faz meia hora.
+
+O Price riscou a última linha. E ficou olhando para a prancheta um tempo.
+
+**Price:**
+
+— Nenhum.
+
+**Soap:**
+
+— Nenhum o quê, capitão?
+
+**Price:**
+
+— Nenhum dos nossos.
+
+O hangar ficou quieto. Ninguém comemorou. Não dava para comemorar com nove nomes lidos em voz alta no pátio duas horas antes. Mas alguém, no fundo, encostou a testa na parede da nave e ficou lá. E o Ghost, que nunca dizia nada depois de luta nenhuma, tirou a máscara e passou a mão no rosto. Uma vez. E pôs a máscara de volta.
+
+Depois o Price virou a prancheta e escreveu do outro lado, embaixo, com letra pequena, os nove nomes da Orla. Um por um. Na mesma prancheta. Do mesmo tamanho dos outros.
+
+**Soap:**
+
+— Esses não são nossos, capitão.
+
+**Price:**
+
+— Hoje são.
+
+E guardou a prancheta no bolso de dentro do colete, do lado esquerdo, onde ninguém ia ver.
+
+O Arthur estava na porta do hangar. Ouviu tudo. Não entrou.
+
+O Slayer, atrás dele, também não.
+
+### O chapéu
+
+A Ellie dormiu às duas, no quarto da torre, com o chapéu da Tessia na cabeça.
+
+Não tirou para deitar. A Rinia tentou. Duas vezes. Na segunda, a Ellie segurou a aba com as duas mãos, ainda de olho fechado, e disse "não" com uma voz tão firme que a Rinia desistiu e puxou o cobertor por cima.
+
+O arco estava encostado na parede. A aljava vazia do lado. A Boo deitada atravessada na porta, ocupando a porta inteira, com um olho aberto.
+
+E na janela, do lado de fora, no beiral, o Laço.
+
+Sentado. As pernas para fora. Olhando o vale. A fita de cabelo da Ellie amarrada no braço, por cima da fita cinza que tinha sido rosa até as nove e vinte e oito daquela manhã.
+
+O Arthur subiu a escada às duas e dez. Parou na porta. A Boo levantou a cabeça, viu quem era, e baixou de novo, sem sair do lugar. Ele teve que passar por cima dela.
+
+Ficou olhando a irmã dormir.
+
+Onze anos. Cem flechas. Uma Foice.
+
+Ele não sabia o que fazer com esses três números juntos. Não cabiam na mesma frase. Não deviam caber. Em nenhuma das duas vidas dele uma menina de onze anos tinha precisado fazer o que a Ellie fez naquela manhã, e ele tinha passado a vida inteira, as duas, tentando garantir que não precisasse.
+
+E ela fez. E acertou.
+
+O Arthur chegou perto da janela. O Laço não virou. Mas inclinou a cabeça um pouco. O jeito dele de dizer que sabia quem estava ali.
+
+**Arthur:**
+
+— Obrigado.
+
+O Laço não respondeu. Claro que não. Ele nunca respondia.
+
+Mas levantou a mão. A do braço com as duas fitas. E encostou dois dedos no vidro. Do lado de fora. Na altura onde, do lado de dentro, estava a cabeça da Ellie no travesseiro.
+
+E deixou a mão lá.
+
+O Arthur entendeu. Ele ia ficar. A noite inteira. E a próxima. E a outra.
+
+O Arthur saiu do quarto passando por cima da Boo de novo, e desceu a escada devagar.
+
+### A marca
+
+O Kezess estava no pé da escada.
+
+Sem a máscara. Com ela na mão. Como quem estava esperando havia algum tempo e não ia dizer quanto.
+
+**Kezess:**
+
+— Me mostre a mão.
+
+O Arthur estendeu a direita. A palma para cima.
+
+A marca escura estava lá. Os veios de prata tinham crescido. Não muito. Mas o Arthur conhecia aquela mão há anos, há cem anos lá dentro da sala do tempo, e sabia onde cada veio terminava. Agora três deles passavam do pulso.
+
+O Kezess olhou sem tocar.
+
+**Kezess:**
+
+— Ela esquentou hoje de manhã.
+
+**Arthur:**
+
+— Batia no ritmo do coração da Ellie. Na nave. Antes de a gente chegar.
+
+**Kezess:**
+
+— E quando você encostou na Sylvie, a mancha parou.
+
+**Arthur:**
+
+— A Sylvie disse que a marca estava procurando a gente.
+
+O Kezess ficou quieto. Virou a máscara na mão, uma vez, devagar.
+
+**Kezess:**
+
+— A pena da minha filha. A escama da minha neta. E a mão de um homem que tem dois nomes. O Wren colocou isso em você achando que estava fazendo uma arma.
+
+**Arthur:**
+
+— E não está?
+
+**Kezess:**
+
+— Está. Ainda. Mas hoje ela fez outra coisa primeiro. Ela segurou. Ela não atacou ninguém. Ela segurou a Sylvie no lugar até a mancha parar.
+
+Ele pôs a máscara de volta. A voz mudou um pouco. Ficou mais a voz do Ampulheta e menos a do Kezess.
+
+**Ampulheta:**
+
+— Eu não sei no que ela vai virar, general. Ninguém sabe. Mas eu sei o que ela escolheu fazer primeiro. E isso diz alguma coisa sobre o dono.
+
+E foi embora pelo pátio, na direção do lago, onde o portão de Epheotus tinha fechado uma hora antes.
+
+O Arthur ficou olhando a mão um tempo.
+
+Depois fechou ela. E foi para a nave.
+
+### Pelo rádio
+
+Às três, o Arthur falou com Etistin.
+
+Da ponte da Infinity. Que estava ainda parada em cima do vale, soltando fumaça pelos três buracos, com o Shockwave dizendo a cada dez minutos que ela não ia sair do lugar antes do dia seguinte e que, se alguém pedisse para ela sair antes, ele ia pessoalmente desligar o motor.
+
+O Virion atendeu.
+
+**Virion (pelo comunicador):**
+
+— Arthur.
+
+**Arthur:**
+
+— Comandante.
+
+**Virion (pelo comunicador):**
+
+— A menina.
+
+**Arthur:**
+
+— Viva. Cem de cem.
+
+O Virion ficou quieto um segundo. O Arthur ouviu ele soltar o ar.
+
+**Virion (pelo comunicador):**
+
+— A Tessia já me ligou. Disse a mesma coisa. Com mais detalhes. Muito mais. Ela falou de um chapéu.
+
+**Arthur:**
+
+— E a cidade?
+
+O Virion contou. A primeira onda, a lama, os quatro mil presos. A segunda, o gelo. A terceira, a rua. O portão. Os três capítulos. As Foices. A Varay e o Cadell. A Mica e a Melzri. O corte no ar. A fuga.
+
+E a frase.
+
+**Virion (pelo comunicador):**
+
+— O Cadell disse uma coisa para a Varay antes de ir. Que a cidade não importava. Que você ia entender quando chegasse no vale.
+
+O Arthur fechou os olhos.
+
+**Arthur:**
+
+— Eu entendi.
+
+**Virion (pelo comunicador):**
+
+— O quê?
+
+O Arthur contou. O Dragoth de joelho. A nave perto do anel. O menino dentro. A Viessa ia puxar. A flecha. O anel puxando a Viessa no lugar.
+
+O Virion ficou quieto muito tempo.
+
+**Virion (pelo comunicador):**
+
+— Trezentos e quarenta navios. Cinco mil homens numa rua. Duas Foices em Etistin. Setecentas coisas no vale. Duas Foices no vale. Tudo isso... por um menino?
+
+**Arthur:**
+
+— Por um menino.
+
+**Virion (pelo comunicador):**
+
+— Quem é esse menino, Arthur?
+
+O Arthur abriu os olhos. Olhou para a porta da ponte. Para o corredor. Para o elevador que descia para o convés quatro.
+
+**Arthur:**
+
+— Eu vou descobrir agora.
+
+### A porta do convés quatro
+
+O corredor do convés quatro estava vazio.
+
+O Shockwave tinha tirado todo mundo. Os outros quartos dos que estavam se recuperando tinham sido esvaziados às nove e trinta e cinco, dois minutos depois de os sinais do Elijah voltarem diferentes. Por precaução, ele tinha dito. Ninguém discutiu.
+
+O Arthur andou pelo corredor sozinho.
+
+Quase sozinho. O Slayer estava atrás. Um passo. Como sempre. Mas parou no meio do corredor, a dez metros da última porta. E ficou lá. Encostado na parede. De braços cruzados.
+
+O Arthur virou para ele.
+
+**Arthur:**
+
+— Você não vem?
+
+**Doom Slayer:**
+
+— Não.
+
+**Arthur:**
+
+— Por quê?
+
+O Slayer olhou para a porta no fim do corredor. Para o desenho a lápis preso nela. A raposa. O arco. A menina de rabo de cavalo torto.
+
+**Doom Slayer:**
+
+— Porque ele não acordou para falar comigo.
+
+O Arthur ficou olhando para ele.
+
+Depois virou. E andou os últimos dez metros sozinho.
+
+Parou na frente da porta. Pôs a mão na maçaneta. A mão direita. A da marca escura.
+
+A marca estava quente.
+
+Do outro lado da porta, alguém falou. Baixo. Uma voz que o Arthur conhecia. A voz do Elijah. Mas com outra coisa por baixo. Uma coisa que ele não ouvia fazia uma vida inteira. Literalmente uma vida inteira.
+
+**Elijah:**
+
+— Pode entrar. Eu sei que é você.
+
+Pausa.
+
+**Elijah:**
+
+— Grey.
+
+<!-- fim do capítulo 108 -->
+
+## Capítulo 109 — O menino que acorda
+
+### Dois nomes
+
+O Arthur abriu a porta.
+
+O quarto era o mesmo de sempre. Pequeno. Uma cama de metal presa na parede. Uma mesa com três livros que a Ellie tinha trazido do refúgio semanas antes e que ninguém tinha devolvido. Um painel na parede com as luzes do Shockwave, verdes, amarelas, uma vermelha que piscava devagar. E na porta, por dentro, o outro desenho. A Ellie tinha feito dois. Um ficava do lado de fora. O outro, do lado de dentro, era o Elijah e o Arthur sentados num muro, de costas, olhando alguma coisa que ela não tinha desenhado.
+
+O Elijah estava sentado na cama.
+
+Não deitado. Sentado. As costas na parede, os joelhos encolhidos, os braços em volta dos joelhos. Os cabelos pretos colados na testa de suor. A fita rosa da Ellie no pulso esquerdo. Ele estava segurando a fita com os dedos da mão direita. Torcendo. Destorcendo.
+
+Ele olhou para o Arthur.
+
+E o Arthur soube.
+
+Não foi o rosto. O rosto era o do Elijah, o mesmo que ele conhecia desde a primeira noite em que um menino criado por anões tinha dito que não sabia de quem era filho, e o Arthur tinha dito "então vem comigo". Os olhos eram os do Elijah. A boca.
+
+Mas o jeito de olhar não era.
+
+O jeito de olhar era de uma pessoa que já tinha olhado para o Arthur assim antes. De baixo para cima, com o queixo um pouco levantado, como quem está esperando o outro errar. Em outro quarto. Em outro mundo. Num orfanato com o telhado vazando, onde dois meninos dividiam um beliche e uma menina de cabelo cinza dormia na cama da frente.
+
+**Arthur:**
+
+— Nico.
+
+O Elijah fechou os olhos.
+
+Ficou assim um tempo. Torcendo a fita.
+
+**Elijah:**
+
+— Faz quatro horas que eu estou tentando decidir qual dos dois responde quando alguém chama.
+
+Abriu os olhos.
+
+**Elijah:**
+
+— E aí você entra e fala esse. E ele responde. Assim. Sem eu deixar.
+
+O Arthur fechou a porta atrás de si. Devagar. Não trancou.
+
+Ficou de pé, encostado nela. Não chegou perto. Alguma coisa dizia que não era para chegar perto ainda.
+
+**Arthur:**
+
+— O que você lembra?
+
+O Elijah riu. Não foi um riso bom.
+
+**Elijah:**
+
+— Tudo. Esse é o problema. Eu lembro tudo. Das duas vezes. Ao mesmo tempo. Eu lembro de você me dando metade de um pão duro na primeira noite em que a gente se conheceu aqui. E eu lembro de você me roubando metade de um pão duro no orfanato, lá. É o mesmo pão, Grey. Eu juro que é o mesmo pão. Eu não consigo separar.
+
+Ele bateu a cabeça de leve na parede. Uma vez.
+
+**Elijah:**
+
+— Eu lembro do Rahdeas me ensinando a ler as runas da terra. E eu lembro da diretora Wilbeck me ensinando a ler. Eu lembro da sua mãe aqui fazendo sopa. E eu lembro que a gente não tinha mãe lá. Eu lembro da Ellie amarrando essa fita.
+
+Ele levantou o pulso. Mostrou.
+
+**Elijah:**
+
+— E eu lembro da Cecilia.
+
+O nome caiu no quarto como uma pedra num poço.
+
+O Arthur não se mexeu.
+
+### A menina de cabelo cinza
+
+O Elijah falou dela por muito tempo.
+
+Não para o Arthur. Para a parede da frente. Para o desenho da Ellie. Para o ar. O Arthur só ficou ouvindo, de costas na porta, com a mão direita fechada e a marca quente dentro dela.
+
+**Elijah:**
+
+— Ela tinha medo de tudo. Você lembra? De trovão. De cachorro. De gente gritando. Ela tinha medo dela mesma, principalmente. Do que acontecia quando ela ficava com medo. As luzes queimavam. Os vidros trincavam. A diretora dizia que era o prédio velho. Não era o prédio.
+
+Ele torceu a fita.
+
+**Elijah:**
+
+— Eu era o único que não tinha medo dela. Você tinha um pouco. Não fala que não tinha. Eu via. Você olhava para ela como quem olha para uma coisa que pode quebrar. Eu olhava para ela como quem olha para uma pessoa.
+
+**Arthur:**
+
+— Eu lembro.
+
+**Elijah:**
+
+— Eu sei que lembra.
+
+Ele virou o rosto para o Arthur pela primeira vez desde que tinha começado a falar.
+
+**Elijah:**
+
+— Então você lembra do torneio também.
+
+O Arthur não respondeu.
+
+Não precisava. Os dois lembravam. Um estádio. Uma multidão. Uma luta que era para ser uma luta de exibição, e uma menina de cabelo cinza que, no último segundo, correu para a frente da espada em vez de sair dela. A espada do rei Grey. A mão do rei Grey. Os olhos dela, abertos, olhando para ele, aliviados. Como quem finalmente tinha encontrado a saída de um quarto escuro.
+
+**Elijah:**
+
+— Você matou ela.
+
+**Arthur:**
+
+— Matei.
+
+O Elijah piscou.
+
+Ele estava esperando outra coisa. Uma explicação. Um "ela correu para a espada". Um "eu não sabia". Um "eles estavam controlando ela". Tudo isso era verdade, e o Arthur sabia que era verdade, e tinha passado anos, na outra vida, repetindo isso para si mesmo no escuro do quarto do palácio.
+
+Mas nenhuma dessas frases mudava o que a mão tinha feito.
+
+**Arthur:**
+
+— Ela correu para a frente da espada. Eu não consegui parar. Eu tinha passado a vida inteira aprendendo a não parar, e na única vez que importava, eu não consegui. A espada era minha. A mão era minha. Eu matei a Cecilia, Nico. Não tem outro jeito de dizer.
+
+O Elijah ficou olhando para ele.
+
+As luzes do painel piscaram. A vermelha piscou mais rápido.
+
+E o ar do quarto ficou pesado.
+
+### O que estava dentro
+
+Foi rápido.
+
+O Elijah não levantou. Não gritou. Só abriu a mão que estava segurando a fita, e o ar em volta dela ficou escuro. Não preto. Escuro como fica o ar antes de um temporal. A mana dele subiu de uma vez, de um núcleo que até aquela manhã era o núcleo de um menino que ainda nem tinha terminado de crescer, e que agora estava fazendo um barulho que o Arthur sentia nos dentes.
+
+A mesa rangeu. Um dos livros da Ellie caiu no chão.
+
+As paredes da Infinity, que aguentavam tiro de canhão de navio, gemeram.
+
+E a voz do Shockwave entrou no quarto pelo painel. Calma. Muito calma.
+
+**Shockwave (pelo comunicador):**
+
+— General. As leituras do núcleo dele passaram do limite que eu tinha marcado como seguro há quatro segundos. Eu estou pedindo permissão para—
+
+**Arthur:**
+
+— Não.
+
+**Shockwave (pelo comunicador):**
+
+— General—
+
+**Arthur:**
+
+— Não, Shockwave.
+
+No corredor, a dez metros da porta, o Slayer descruzou os braços.
+
+Não andou. Só descruzou os braços. E esperou.
+
+Dentro do quarto, o Elijah estava olhando para a própria mão. A mana escura saía dela em fios. Fios finos. Muitos. Eles se mexiam como se estivessem procurando alguma coisa.
+
+**Elijah:**
+
+— Eu não estou fazendo isso.
+
+A voz dele tremeu.
+
+**Elijah:**
+
+— Grey. Eu não estou fazendo isso. Tem uma coisa... tem uma coisa aqui dentro que acordou junto comigo. E ela quer. Ela quer muito. Ela foi feita para querer.
+
+Os fios se esticaram na direção do Arthur.
+
+E a fita rosa no pulso do Elijah esquentou.
+
+O Arthur viu. Uma luz pequena, cor-de-rosa, que não devia existir numa fita de pano. Ela começou no nó, o nó torto que a Ellie tinha dado com os dedos de onze anos, e correu pela fita inteira, uma volta em torno do pulso. E onde a luz passou, os fios escuros pararam.
+
+Não sumiram. Pararam. Como se alguém tivesse fechado uma porta na frente deles.
+
+O Elijah olhou para a fita.
+
+**Elijah:**
+
+— Ela fez isso.
+
+**Arthur:**
+
+— Quem?
+
+**Elijah:**
+
+— A Ellie. A fita. Hoje de manhã. Às nove e trinta e três. Eu estava dormindo e tinha uma voz, a voz de sempre, a voz que eu ouço desde que eu me lembro de ser o Elijah, e ela estava dizendo "está quase, menino, está quase, ele está chegando para te buscar". E aí a voz parou. Assim. No meio da palavra. Como se alguém tivesse cortado um fio.
+
+Ele apertou a fita.
+
+**Elijah:**
+
+— E eu acordei. E eu era dois.
+
+A mana escura voltou para dentro da mão dele. Devagar. Como água descendo um ralo.
+
+O ar ficou leve.
+
+O livro da Ellie continuou no chão.
+
+No corredor, o Slayer cruzou os braços de novo.
+
+
+### O corredor
+
+No corredor, o Jin-Woo chegou correndo.
+
+Não correndo de verdade. O Jin-Woo nunca corria de verdade. Ele só aparecia mais perto do que devia, um passo depois do outro, como se a sombra dele andasse na frente e ele fosse atrás. Parou do lado do Slayer. Olhou para a porta. Para o painel do lado da porta, onde as luzes ainda estavam se acalmando.
+
+**Sung Jin-Woo:**
+
+— Eu senti daqui do hangar.
+
+**Doom Slayer:**
+
+— Eu sei.
+
+**Sung Jin-Woo:**
+
+— Aquilo não era mana de menino.
+
+**Doom Slayer:**
+
+— Não.
+
+O Jin-Woo levantou a mão direita. Dois dedos. O gesto que todo mundo na Baluarte já conhecia. O gesto da festa, do Olfred, do Rahdeas, do Blaine.
+
+**Sung Jin-Woo:**
+
+— Dois minutos. Eu entro, eu olho, eu saio. A gente fica sabendo o que tem lá dentro.
+
+**Doom Slayer:**
+
+— Não.
+
+O Jin-Woo baixou a mão. Devagar.
+
+**Sung Jin-Woo:**
+
+— E se ele for perigoso?
+
+**Doom Slayer:**
+
+— Ele é.
+
+**Sung Jin-Woo:**
+
+— Então?
+
+O Slayer não tirou os olhos da porta.
+
+**Doom Slayer:**
+
+— O general disse não.
+
+O Jin-Woo ficou olhando para ele. Depois olhou para a porta de novo. Depois encostou na parede do outro lado do corredor, de frente para o Slayer, e cruzou os braços também.
+
+Os dois ficaram ali. Dez metros da porta. Um de cada lado.
+
+Ninguém mais passou por aquele corredor por muito tempo.
+
+Uma vez, perto das quatro, a voz do Shockwave saiu de um alto-falante do teto, baixa, só para os dois.
+
+**Shockwave (pelo comunicador):**
+
+— As leituras estabilizaram. Não voltaram ao que eram antes. Não vão voltar. Mas estão estáveis. Eu registrei uma coisa que não sei explicar. Uma frequência nova, pequena, presa ao núcleo dele, no pulso esquerdo. Ela não é dele. E não é do Agrona.
+
+**Sung Jin-Woo:**
+
+— É da fita.
+
+**Shockwave (pelo comunicador):**
+
+— Uma fita de pano não tem frequência, Monarca.
+
+**Doom Slayer:**
+
+— Essa tem.
+
+O Shockwave não discutiu. Desligou.
+
+### O pão
+
+Dentro do quarto, o Arthur pegou o livro do chão.
+
+Pôs na mesa. Junto com os outros dois. Depois puxou a cadeira e sentou. Não perto da cama. Perto da porta. Mas sentado. Sentar mudava alguma coisa, ele sabia. Quem fica de pé na frente de alguém está esperando que o outro faça alguma coisa. Quem senta está dizendo que vai ficar.
+
+O Elijah olhou para a cadeira. Depois para ele.
+
+**Elijah:**
+
+— Você sempre fazia isso. Lá. Quando eu brigava com a diretora e ficava trancado no quarto. Você entrava e sentava na cadeira perto da porta e não falava nada.
+
+**Arthur:**
+
+— E você falava.
+
+**Elijah:**
+
+— E eu falava. Porque o silêncio ficava insuportável. Era uma armadilha. Eu demorei uns dez anos para perceber que era uma armadilha.
+
+**Arthur:**
+
+— Funcionou durante os dez anos.
+
+O Elijah quase sorriu. Quase.
+
+Depois o quase passou.
+
+**Elijah:**
+
+— Eu morri pouco tempo depois dela.
+
+O Arthur não respondeu. Esperou.
+
+**Elijah:**
+
+— Você era rei. Você não ficou sabendo direito, eu acho. Disseram que foi um acidente. Eu nunca acreditei. Eu estava sozinho. Eu estava sempre sozinho, depois dela. Eu lembro do barulho. Eu lembro do calor. E depois eu não lembro de nada por muito tempo.
+
+Ele torceu a fita.
+
+**Elijah:**
+
+— E depois eu lembro do escuro. Não era escuro de dormir. Era um escuro com alguém dentro. E esse alguém falou comigo.
+
+**Arthur:**
+
+— O que ele disse?
+
+O Elijah demorou.
+
+**Elijah:**
+
+— Que ela não tinha acabado. Que ninguém acaba de verdade. Que ele sabia onde ela estava indo e que, se eu fosse primeiro e esperasse, e fizesse o que ele pedisse quando ele pedisse, um dia eu ia ver ela de novo.
+
+Ele olhou para o Arthur.
+
+**Elijah:**
+
+— Eu disse sim antes de ele terminar a frase, Grey. Antes. Eu nem perguntei o nome dele.
+
+O Arthur sentiu a marca na palma pulsar uma vez. Fria, dessa vez.
+
+Ele não precisava perguntar o nome. Nenhum dos dois precisava.
+
+**Arthur:**
+
+— E depois?
+
+**Elijah:**
+
+— Depois eu nasci. Aqui. E não lembrava de nada. Nada. Eu era só um menino que não sabia de quem era filho, criado por anões, e um anão com o rosto de pedra me dando aula de runa e me dando um amuleto com um cristal e dizendo para eu nunca tirar.
+
+Ele tocou o próprio peito. No lugar onde o amuleto ficava antes de o Shockwave tirar.
+
+**Elijah:**
+
+— E a voz. Desde sempre. Bem baixinho. No fundo. Eu achava que todo mundo tinha uma. Eu achava que era o que as pessoas chamavam de consciência.
+
+Ele riu de novo. O mesmo riso ruim.
+
+**Elijah:**
+
+— Minha consciência era o Agrona.
+
+O nome ficou no quarto. Diferente do da Cecilia. O da Cecilia tinha caído como pedra. Esse ficou boiando, pesado, como fumaça que não sobe.
+
+### Nove
+
+Ficaram calados um tempo.
+
+Lá fora, pela janela pequena do quarto, dava para ver o vale. A cratera onde o Dragoth tinha caído. O lago, com a água ainda escura onde o Orrin tinha afundado. O pátio do castelo. E, no pátio, uma fileira de panos brancos que os soldados da Orla tinham estendido no chão, um do lado do outro, cobrindo coisas que não se mexiam.
+
+O Elijah olhou pela janela.
+
+Olhou muito tempo.
+
+**Elijah:**
+
+— Quantos?
+
+O Arthur sabia do que ele estava falando.
+
+**Arthur:**
+
+— Nove. Do refúgio. Soldados da sargento Orla. Um dragão perdeu a asa, outro está em Epheotus com a asa quebrada. Um Grey Knight levou um golpe que teria matado qualquer um que não fosse um Grey Knight. Em Etistin eu ainda não sei o número. O Virion vai mandar amanhã.
+
+**Elijah:**
+
+— E eles vieram... por mim.
+
+**Arthur:**
+
+— Vieram.
+
+O Elijah não chorou. O Arthur estava esperando que ele chorasse, e ele não chorou. Só ficou olhando os panos brancos. E começou a contar, baixinho, mexendo os lábios. Um. Dois. Três. Até nove. E depois contou de novo. E de novo.
+
+**Elijah:**
+
+— Como eles se chamavam?
+
+O Arthur disse.
+
+Um por um. Como a Orla tinha lido no muro. A Tia Marrow, de Ashber, dezoito anos. O Bren Hollis, que tocava flauta mal. Os irmãos Varrick, Dace e Tomas, que tinham se alistado juntos e caído juntos, um tentando puxar o outro. E os outros cinco. O Arthur disse todos. Não pulou nenhum. Não errou nenhum. Ele tinha ouvido a lista uma vez só e sabia que nunca ia esquecer.
+
+O Elijah repetiu cada nome depois dele. Baixinho.
+
+Quando acabou, ficou calado um tempo.
+
+**Elijah:**
+
+— O Nico não ia se importar.
+
+O Arthur olhou para ele.
+
+**Elijah:**
+
+— É isso que eu estou tentando te dizer, Grey. O Nico, o de lá, o que morreu sozinho, o que disse sim para a voz antes de ela terminar a frase... ele não ia se importar com nove soldados que ele nunca viu. Ele ia achar que era um preço barato. Ele ia achar que qualquer preço era barato, se no final tivesse ela.
+
+Ele levantou o pulso. A fita.
+
+**Elijah:**
+
+— Mas o Elijah se importa. O Elijah conhece a Orla. O Elijah comeu a sopa que a Tia Marrow fazia na cozinha do refúgio às terças. Eu lembro do gosto. Tinha muito alho. Ela dizia que alho espantava doença e eu dizia que espantava gente.
+
+A voz dele quebrou um pouco. Só um pouco.
+
+**Elijah:**
+
+— E os dois são eu. Ao mesmo tempo. E eu não sei qual vai ganhar.
+
+O Arthur levantou da cadeira.
+
+Atravessou o quarto. Três passos. Sentou na beira da cama. Do lado. Não de frente. Do lado. Os dois olhando para a parede da frente, para o desenho da Ellie. Dois meninos sentados num muro, de costas, olhando alguma coisa que ela não tinha desenhado.
+
+**Arthur:**
+
+— Não precisa ganhar hoje.
+
+**Elijah:**
+
+— E se o errado ganhar amanhã?
+
+**Arthur:**
+
+— Aí eu estou aqui amanhã.
+
+O Elijah virou a cabeça. Olhou para ele.
+
+**Arthur:**
+
+— E depois de amanhã. E na semana que vem. Eu, a Ellie, a Sylvie quando voltar, o Slayer no corredor que acha que eu não sei que ele está lá, o Jin-Woo do outro lado do corredor que acha que o Slayer não sabe que ele está lá. A gente não vai a lugar nenhum, Nico. Elijah. Os dois. Tanto faz qual responde. Quem quer que responda, a gente vai estar aqui.
+
+O Elijah ficou olhando para ele muito tempo.
+
+**Elijah:**
+
+— Você não falava assim. Lá.
+
+**Arthur:**
+
+— Lá eu era rei.
+
+**Elijah:**
+
+— E aqui?
+
+O Arthur pensou.
+
+**Arthur:**
+
+— Aqui eu tenho uma irmã que acertou cem flechas hoje de manhã. Muda as coisas.
+
+### A batida
+
+Bateram na porta.
+
+Três vezes. Rápido. Depois mais duas, mais devagar, como quem lembrou no meio que era para ser educado.
+
+O Elijah ficou duro na cama. O Arthur sentiu ele ficar duro. Os ombros subiram. A mão foi para a fita. Os dedos fecharam em volta dela com força.
+
+Não precisava perguntar quem era. Só uma pessoa na Infinity batia daquele jeito.
+
+**Ellie (do lado de fora):**
+
+— Elijah? O Shockwave disse que você acordou. Ele disse que não era para eu vir. Eu vim. O Slayer não me parou. O Jin-Woo tentou falar alguma coisa e o Slayer olhou para ele. Eu posso entrar?
+
+O Elijah olhou para o Arthur.
+
+Os olhos estavam arregalados. Não era o Nico olhando. Não era o Elijah. Era um menino com medo, só isso. O mesmo medo dos dois.
+
+**Elijah (baixinho):**
+
+— Ela não pode me ver assim.
+
+**Arthur (baixinho):**
+
+— Assim como?
+
+**Elijah (baixinho):**
+
+— Assim. Dois. Ela vai perceber. Ela percebe tudo. Ela vai olhar e vai saber que eu não sou mais só o Elijah, e ela vai...
+
+Ele não terminou.
+
+O Arthur pensou na irmã. No quarto da torre. No chapéu que ela não deixou tirarem. Na fita cinza no braço do Laço e na fita de cabelo por cima. Na décima vez que ela errou a centésima flecha, semanas atrás, e recomeçou do zero sem reclamar.
+
+**Arthur (baixinho):**
+
+— Ela te viu dormindo três semanas babando no travesseiro. Ela amarrou essa fita no seu pulso com você roncando. Ela desenhou você na porta. Duas vezes. Você acha mesmo que ela vai se assustar porque você tem uma lembrança a mais?
+
+O Elijah ficou olhando para ele.
+
+E riu.
+
+Não o riso ruim. Outro. Curto. Pelo nariz. De surpresa. O riso de quem não estava esperando rir e riu mesmo assim.
+
+**Elijah (baixinho):**
+
+— Eu não ronco.
+
+**Arthur (baixinho):**
+
+— Ronca. Lá e aqui. Nas duas vidas. Isso não mudou.
+
+**Ellie (do lado de fora):**
+
+— Eu estou ouvindo vocês cochichando. Eu sei que vocês estão aí. Eu estou de chapéu. É o chapéu da Tessia. Eu quero mostrar.
+
+O Elijah fechou os olhos.
+
+Respirou. Uma vez. Fundo. O Arthur viu a respiração descer e sentiu, pela marca na palma, alguma coisa lá dentro do Elijah se acomodar. Não sumir. Se acomodar. Como um bicho grande que deita no canto de um quarto pequeno porque percebeu que não tem para onde ir.
+
+A fita no pulso estava morna. Só morna. Uma temperatura de mão.
+
+O Elijah abriu os olhos.
+
+**Elijah:**
+
+— Entra, Ellie.
+
+A porta abriu.
+
+E a menina de onze anos que tinha derrubado uma Foice naquela manhã entrou no quarto com um chapéu de aba larga grande demais para a cabeça dela, escorregando até as sobrancelhas, segurando ele com uma mão para ele não cair, e com a outra mão já apontando para o pulso do Elijah.
+
+**Ellie:**
+
+— Você ainda está com a fita!
+
+**Elijah:**
+
+— Eu ainda estou com a fita.
+
+**Ellie:**
+
+— Eu achei que você ia tirar quando acordasse. Os meninos sempre tiram.
+
+**Elijah:**
+
+— Eu não sou os meninos.
+
+A Ellie parou no meio do quarto. Olhou para ele. Inclinou a cabeça. Os olhos dela, iguais aos da mãe, fizeram aquela coisa que o Arthur conhecia, que a Alice também fazia, de olhar para uma pessoa como quem está lendo uma página.
+
+O Arthur prendeu a respiração.
+
+A Ellie ficou olhando o Elijah um tempo. Muito tempo, para ela.
+
+**Ellie:**
+
+— Você está diferente.
+
+O Elijah não respondeu. A mão dele apertou a fita.
+
+**Ellie:**
+
+— Você parece mais velho.
+
+**Elijah:**
+
+— Eu me sinto mais velho.
+
+A Ellie pensou nisso. Com a seriedade de quem estava resolvendo uma coisa importante.
+
+Depois deu de ombros.
+
+**Ellie:**
+
+— Tudo bem. Eu também. Eu matei uma Foice hoje. Quer ver o chapéu de perto?
+
+E sentou na cama do outro lado dele, sem pedir, puxando o chapéu da cabeça para ele ver, e começou a contar. A noventa e nove. A bola escura. O Laço no telhado. A flecha que ela soltou com o coração e não com a mão. O "Bom" do Slayer. Tudo. Rápido. Atropelando as palavras. Do jeito que só uma menina de onze anos conta uma coisa que aconteceu com ela.
+
+E o Elijah ouviu.
+
+O Arthur viu ele ouvir. Viu os ombros dele baixarem. Viu a mão soltar a fita. Viu ele rir de novo, de verdade, quando a Ellie imitou a voz do Slayer dizendo "Bom", grossa demais, e engasgou no meio.
+
+Ninguém chamou ele de nenhum nome durante a meia hora seguinte.
+
+E ninguém precisou.
+
+No corredor, a dez metros da porta, o Slayer e o Jin-Woo ouviram a Ellie rir. E depois o Elijah rir. E depois o Arthur.
+
+O Jin-Woo descruzou os braços.
+
+**Sung Jin-Woo:**
+
+— Você deixou ela passar de propósito.
+
+O Slayer não respondeu.
+
+Mas não negou também.
+
+<!-- fim do capítulo 109 -->
+
+## Capítulo 110 — Nico
+
+### A mesa da ponte
+
+A reunião foi às sete da manhã do dia seguinte, na ponte da Infinity.
+
+O Shockwave tinha consertado a mesa. Ou tinha trocado a mesa. Ninguém sabia direito. A antiga tinha uma rachadura no canto, de um soco do Kratos semanas antes, e a nova não tinha. Ele não comentou. Ninguém perguntou.
+
+Em volta da mesa: o Arthur. O Slayer, de pé atrás dele, como sempre. O Ampulheta, de máscara, sentado na ponta, com as mãos cruzadas em cima da mesa. O Jin-Woo, encostado no painel de navegação, de braços cruzados. O Price, com a prancheta. O Shockwave, que não sentava nunca, de pé do outro lado, com o olho vermelho fixo na cadeira vazia do meio.
+
+E a Rinia. Que tinha subido na nave às seis e meia, carregada por um Grey Knight que fingia não estar cansado, e que tinha pedido chá e um pedaço de bolo antes de qualquer coisa.
+
+A cadeira vazia do meio era do Elijah.
+
+Ele entrou às sete e dois. Sozinho. Andando devagar, ainda com a perna fraca de três semanas de cama. A fita rosa no pulso. Uma camisa da Baluarte grande demais, emprestada do Soap, com as mangas dobradas três vezes.
+
+Parou na porta da ponte. Olhou para todo mundo.
+
+Ninguém disse nada.
+
+Ele foi até a cadeira e sentou.
+
+**Elijah:**
+
+— Eu vou contar tudo. Uma vez. Do começo. E depois vocês decidem o que fazer comigo.
+
+**Arthur:**
+
+— Ninguém vai fazer nada com você.
+
+**Elijah:**
+
+— Eu sei que você acha isso, Grey. Deixa eles decidirem mesmo assim. É mais justo.
+
+O Arthur abriu a boca. O Slayer pôs a mão no ombro dele. Uma vez. Leve.
+
+O Arthur fechou a boca.
+
+O Elijah começou.
+
+### O que a voz contou
+
+Ele falou durante quarenta minutos.
+
+Contou o orfanato. A Cecilia. O Grey. O torneio. A espada. Contou a morte dele, rápido, sem detalhe, porque não lembrava de detalhe. Contou o escuro com alguém dentro. A promessa. O sim antes do fim da frase.
+
+E depois contou o que a voz tinha dito nos anos seguintes. Baixinho. Por baixo dos pensamentos do Elijah. Coisas que ele ouvia sem saber que ouvia, e que agora, acordado, ele conseguia puxar do fundo como quem puxa um balde de um poço.
+
+**Elijah:**
+
+— Ele chamava ela de Legado.
+
+O Ampulheta, na ponta da mesa, ficou muito quieto.
+
+Não que antes ele estivesse se mexendo. Mas ficou quieto de outro jeito. O tipo de quieto que faz os outros olharem.
+
+**Elijah:**
+
+— Ele nunca dizia "a Cecilia". Dizia "o Legado". Que o Legado estava vindo. Que o Legado ia nascer de novo aqui, nesse mundo, num corpo que ele ia escolher. E que quando ela chegasse, ela não ia lembrar de nada. Nem de mim. Nem de você. Nem do torneio. Ia ser só uma coisa que controla mana. Toda a mana. Do jeito que ela controlava as luzes do orfanato, só que... sem limite.
+
+Ele olhou para a fita.
+
+**Elijah:**
+
+— E eu era a âncora. Era assim que ele dizia. A âncora. Quando ela chegasse, ela ia acordar com medo, porque ela sempre acordava com medo, e a primeira coisa que ela ia ver era eu. A única pessoa de quem ela nunca teve medo. E ela ia ficar. Por mim. E se ela ficasse por mim, ela ficava por ele.
+
+O Price parou de escrever.
+
+**Price:**
+
+— Então o ataque de ontem...
+
+**Elijah:**
+
+— Não era para ganhar o vale. Era para me levar. A Viessa ia abrir o anel de novo, perto da nave, com a nave cheia de gente lutando lá fora e ninguém olhando para o convés quatro. E ia puxar. E eu ia acordar do outro lado do anel, em Taegrin Caelum, com a voz dizendo "bem-vindo, menino, está quase".
+
+Ele parou.
+
+**Elijah:**
+
+— E eu teria ido. Eu acho que teria ido. O Nico teria ido. Feliz.
+
+**Arthur:**
+
+— Mas a flecha.
+
+**Elijah:**
+
+— A flecha. A Ellie atirou na Viessa no segundo em que ela estava puxando o anel na minha direção. E o anel puxou ela no lugar. E a voz... foi junto. Ou foi cortada. Eu não sei. Eu só sei que eu estava ouvindo a voz e depois não estava. E a fita no meu pulso estava quente.
+
+### O Legado
+
+O Ampulheta tirou a máscara.
+
+Fez isso devagar. Pôs a máscara na mesa, em cima das mãos. E o rosto do Kezess Indrath ficou exposto na ponte da Infinity, na frente de todo mundo, coisa que ele quase nunca fazia em reunião.
+
+**Kezess:**
+
+— Nos registros mais antigos de Epheotus, de antes da guerra com os Vritra, existe uma palavra para isso.
+
+Ele falou devagar. Como quem estava escolhendo cada palavra de uma pilha de palavras perigosas.
+
+**Kezess:**
+
+— Os registros dizem que, de tempos em tempos, em algum mundo, nasce alguém com o que eles chamam de afinidade absoluta. Alguém que não usa mana. Que é usada pela mana. Que comanda a mana como o vento comanda a areia. Os asuras mais antigos tinham medo disso. Mais medo do que de qualquer clã. Mais medo do que do Agrona.
+
+**Jin-Woo:**
+
+— Por quê?
+
+**Kezess:**
+
+— Porque a força dos asuras é a mana. Toda ela. Um asura é feito de mana do mesmo jeito que você é feito de carne. Uma pessoa que comanda toda a mana, Monarca, comanda também os asuras. Não precisa lutar com a gente. Só precisa mandar.
+
+A ponte ficou em silêncio.
+
+**Kezess:**
+
+— O Agrona estudou isso por séculos. Eu sabia. Eu não sabia que ele tinha encontrado.
+
+Ele olhou para o Elijah.
+
+**Kezess:**
+
+— E eu não sabia que ele tinha encontrado a âncora antes de encontrar o Legado.
+
+O Elijah sustentou o olhar dele.
+
+**Elijah:**
+
+— Ele é paciente.
+
+**Kezess:**
+
+— Ele é. Eu também sou. Aprendi com ele. Há muito tempo.
+
+O Slayer falou pela primeira vez.
+
+**Doom Slayer:**
+
+— Quando?
+
+Todo mundo olhou para ele.
+
+**Doom Slayer:**
+
+— Quando ela chega.
+
+O Elijah balançou a cabeça.
+
+**Elijah:**
+
+— Eu não sei. A voz nunca disse. Só dizia "está quase". Mas "está quase" para ele pode ser um ano. Pode ser dez. Ele vive há mais tempo do que esse mundo tem nomes, e fala de dez anos como quem fala de uma tarde.
+
+O Slayer virou o capacete para a Rinia.
+
+A Rinia estava comendo bolo. Parou com o garfo no ar.
+
+**Rinia:**
+
+— Eu já olhei.
+
+**Doom Slayer:**
+
+— E?
+
+**Rinia:**
+
+— Eu não vejo.
+
+Ela pôs o garfo no prato.
+
+**Rinia:**
+
+— Eu vejo o vale. Eu vejo a guerra. Eu vejo vocês, em mil versões, umas boas, outras horríveis. Eu vejo a Ellie, agora, numa mesa comprida, rindo. Mas quando eu tento olhar para esse Legado, eu vejo uma coisa branca. Como neve. Como olhar direto para o sol. Não é que ela não esteja lá. É que ela é grande demais para caber no que eu vejo.
+
+Ela olhou para o Elijah.
+
+**Rinia:**
+
+— Só tem uma coisa que eu vejo perto dela, menino. Em todas as versões onde eu chego perto do branco. Uma fita. Cor-de-rosa. Num pulso.
+
+O Elijah baixou os olhos para o próprio pulso.
+
+E ninguém disse nada por muito tempo.
+
+Quem falou primeiro foi o Shockwave. Do jeito dele. Sem levantar a voz. Projetando no centro da mesa uma imagem pequena, azul, que girava devagar: um pulso, uma fita em volta dele, e uma linha fina que saía da fita e entrava no braço.
+
+**Shockwave:**
+
+— Eu passei a noite medindo. A frequência que apareceu ontem às nove e trinta e três não diminuiu. Ela não é mana, no sentido que eu conheço. Ela não é éter. Ela se comporta como uma ligação. De um ponto a outro. Uma ponta está no pulso dele.
+
+**Price:**
+
+— E a outra?
+
+O Shockwave virou o olho vermelho para a janela da ponte. Para o vale. Para a torre do castelo.
+
+**Shockwave:**
+
+— Na torre. No quarto onde a menina está dormindo de chapéu.
+
+A Rinia sorriu. Pela primeira vez na reunião.
+
+**Rinia:**
+
+— Foi o que eu disse.
+
+E voltou para o bolo.
+
+### O que fazer com ele
+
+Foi o Price quem quebrou o silêncio. Porque alguém tinha que quebrar, e o Price era sempre esse alguém.
+
+**Price:**
+
+— Certo. Vamos falar do que dá para falar. O menino é um alvo. O Agrona sabe onde ele está. O Agrona já gastou duas Foices, setecentas criaturas e uma frota inteira tentando pegar ele. E vai tentar de novo.
+
+**Elijah:**
+
+— Vai.
+
+**Price:**
+
+— Então a gente tem três jeitos. Um: esconder. Mandar para Epheotus, com as crianças. Atrás do portão do Windsom.
+
+O Kezess balançou a cabeça antes de o Price terminar.
+
+**Kezess:**
+
+— Não. Se o Legado chegar e procurar a âncora, ela vai procurar onde a âncora estiver. Eu não vou trazer isso para dentro de Epheotus. Não por crueldade, capitão. Por conta. Lá tem mais de uma criança.
+
+O Price fez que sim. Riscou.
+
+**Price:**
+
+— Dois: prender. Convés nove. Com os Custodes. Do lado do Rahdeas.
+
+**Arthur:**
+
+— Não.
+
+**Price:**
+
+— Eu sei, general. Eu estou falando para dizer que falei.
+
+Riscou.
+
+**Price:**
+
+— Três: deixar ele aqui. Na nave. Com a gente. Do jeito que está. Sabendo que, onde ele estiver, a guerra vai estar também.
+
+Ninguém respondeu.
+
+O Elijah olhou para todo mundo de novo. Um por um. Parou no Slayer.
+
+**Elijah:**
+
+— Eu queria ouvir você.
+
+O Slayer não se mexeu.
+
+**Elijah:**
+
+— Eles fazem o que você diz. Todos eles. Até o Grey. Eu percebi ontem no corredor. Então eu queria ouvir você.
+
+O Slayer ficou quieto. Um segundo. Dois.
+
+Depois andou. Da posição dele atrás do Arthur, até a cadeira do Elijah. Três passos. Parou do lado. Olhou para baixo.
+
+Para o pulso. Para a fita.
+
+**Doom Slayer:**
+
+— Fica.
+
+O Elijah olhou para cima. Para o capacete rachado, que o Shockwave ainda não tinha tido tempo de consertar, com a marca dos três socos do Dragoth no visor.
+
+**Elijah:**
+
+— E se eu virar o que ele quer?
+
+**Doom Slayer:**
+
+— Não vira.
+
+**Elijah:**
+
+— Como você sabe?
+
+O Slayer não respondeu. Pôs um dedo, um só, em cima da fita rosa. Encostou. E tirou.
+
+E voltou para o lugar dele, atrás do Arthur.
+
+O Price olhou para a prancheta. Riscou os dois primeiros. Circulou o terceiro.
+
+**Price:**
+
+— Então é isso. O menino fica. A gente cuida.
+
+**Jin-Woo:**
+
+— Eu deixo uma sombra com ele.
+
+**Elijah:**
+
+— Eu não quero uma sombra.
+
+**Jin-Woo:**
+
+— Você não vai ver. Esse é o ponto de uma sombra.
+
+**Elijah:**
+
+— Eu vou saber.
+
+O Jin-Woo pensou nisso.
+
+**Jin-Woo:**
+
+— Justo. Então eu deixo e te aviso. Ela vai ficar no canto do seu quarto. Ela não fala. Ela não dorme. Se alguém abrir um corte no ar a menos de cem metros de você, ela vira dez antes de o corte terminar de abrir.
+
+O Elijah ficou olhando para ele.
+
+**Elijah:**
+
+— Ela tem nome?
+
+**Jin-Woo:**
+
+— Ainda não.
+
+**Elijah:**
+
+— Posso dar?
+
+O Jin-Woo levantou uma sobrancelha. Ninguém nunca tinha pedido isso.
+
+**Jin-Woo:**
+
+— Pode.
+
+O Elijah pensou.
+
+**Elijah:**
+
+— Wilbeck.
+
+O Arthur fechou os olhos. Por um segundo. Só um.
+
+A diretora do orfanato. A mulher que tinha criado os três. O Grey, o Nico, a Cecilia. Que morreu antes de ver nenhum dos três crescer direito.
+
+**Jin-Woo:**
+
+— Wilbeck. Certo.
+
+Ele não perguntou de onde vinha o nome. O Jin-Woo sabia quando não perguntar.
+
+### O convés nove
+
+Depois da reunião, o Elijah pediu uma coisa.
+
+**Elijah:**
+
+— Eu quero ver ele.
+
+O Arthur não precisou perguntar quem.
+
+**Arthur:**
+
+— Tem certeza?
+
+**Elijah:**
+
+— Não. Mas eu quero mesmo assim.
+
+O convés nove era o mais fundo da Infinity. Um corredor comprido, branco, com celas dos dois lados, cada uma com uma parede de energia azul no lugar das grades. Oito Custodes ficavam no corredor. Dourados. De lança. Parados como estátuas. Quando o Arthur e o Elijah passaram, os oito viraram a cabeça junto. Viram o Slayer atrás. E voltaram para a frente.
+
+Na primeira cela, o Olfred Warend, sentado no chão, de costas para a parede de energia, sem olhar para ninguém.
+
+Na segunda, o Blaine Glayder. De pé. Na frente da parede de energia. Quando viu o Arthur, abriu a boca. O Custode mais próximo virou a lança. Um centímetro. O Blaine fechou a boca.
+
+Na terceira cela, o Rahdeas.
+
+Ele estava sentado num banco de metal, com as mãos no colo, o rosto de pedra que o Gideon tinha jurado nunca esquecer. Quando viu o Elijah, levantou.
+
+Devagar. Como um homem velho levanta. Como um pai levanta quando o filho entra na sala depois de muito tempo longe.
+
+**Rahdeas:**
+
+— Meu menino.
+
+O Elijah parou na frente da parede de energia.
+
+O Arthur parou dois passos atrás. O Slayer, dois passos atrás do Arthur.
+
+**Elijah:**
+
+— Eu não sou seu menino.
+
+O Rahdeas ficou olhando para ele. Os olhos dele, pela primeira vez desde que o Arthur conhecia aquele anão, não estavam frios.
+
+**Rahdeas:**
+
+— Você acordou.
+
+**Elijah:**
+
+— Acordei.
+
+**Rahdeas:**
+
+— Então você sabe.
+
+**Elijah:**
+
+— Eu sei que você me criou para me entregar. Eu sei que o amuleto que você me deu aos seis anos puxava meu núcleo para Taegrin Caelum, um fio de cada vez, toda noite, enquanto eu dormia. Eu sei que você sabia. Eu sei que você me ensinou as runas da terra para eu ter alguma coisa para fazer enquanto esperava a hora de ser entregue.
+
+O Rahdeas não negou nada.
+
+**Rahdeas:**
+
+— Sim.
+
+**Elijah:**
+
+— Por quê?
+
+O Rahdeas ficou calado um tempo.
+
+**Rahdeas:**
+
+— Porque eu achava que os anões iam ser esquecidos. Por Dicathen. Pelos humanos. Pelos elfos. Eu achava que o único jeito de o meu povo sobreviver ao que vinha era estar do lado de quem ia ganhar. E o Agrona ia ganhar. Eu tinha certeza. Ele me mostrou coisas. Ele me prometeu Darv. Inteira. Livre.
+
+Ele olhou para o Elijah.
+
+**Rahdeas:**
+
+— E em troca eu só tinha que criar um menino. Bem criado. Saudável. Forte. E entregar quando ele pedisse.
+
+**Elijah:**
+
+— E você criou.
+
+**Rahdeas:**
+
+— Eu criei.
+
+A voz dele mudou.
+
+**Rahdeas:**
+
+— E em algum ano, eu não sei qual, eu parei de criar o menino do Agrona e comecei a criar o meu. Eu não percebi quando. Eu só percebi que eu acordava de noite para ver se você estava respirando. E que eu tinha medo da carta do Agrona chegando. Não porque eu ia perder o pagamento. Porque eu ia perder você.
+
+O Elijah não se mexeu.
+
+**Rahdeas:**
+
+— Eu continuei mesmo assim. Eu não vou mentir para você agora, depois de mentir a sua vida inteira. Eu tive medo e continuei. Eu tive medo e mandei o desenho do refúgio. Eu tive medo e não parei. Isso é o que eu sou, menino. Um velho que tinha medo e continuou.
+
+O corredor ficou em silêncio. Só o zumbido baixo das paredes de energia.
+
+O Elijah pôs a mão no bolso da camisa emprestada. Tirou uma coisa pequena. Um cristal. Roxo-escuro. Quebrado ao meio. O cristal do amuleto, que o Shockwave tinha tirado semanas antes e guardado numa gaveta, e que o Elijah tinha pedido de volta naquela manhã.
+
+Ele encostou o cristal na parede de energia. O cristal fez um barulho pequeno. E caiu do lado de dentro da cela. Aos pés do Rahdeas.
+
+**Elijah:**
+
+— Obrigado pelas runas.
+
+O Rahdeas olhou para o cristal no chão.
+
+**Elijah:**
+
+— Só por isso. As runas eu levo. O resto fica com você.
+
+E virou as costas.
+
+O Rahdeas não disse nada. Não pediu para ele ficar. Não chamou o nome dele. Só abaixou, devagar, como um homem velho abaixa, e pegou o cristal do chão, e ficou segurando ele nas duas mãos.
+
+Quando o Elijah passou pelo Arthur, o Arthur viu que ele estava chorando.
+
+Sem barulho. Só as lágrimas descendo. Ele não limpou.
+
+O Arthur não disse nada. Andou do lado dele. O Slayer andou atrás.
+
+Na segunda cela, o Blaine Glayder ficou olhando os três passarem. E pela primeira vez desde que tinha sido trazido para o convés nove, ele sentou no banco de metal da cela dele e pôs o rosto nas mãos.
+
+### O teto da nave
+
+No fim da tarde, o Arthur encontrou o Elijah no teto da Infinity.
+
+Tinha uma escotilha no convés dois que dava para uma plataforma estreita lá em cima, entre duas antenas, usada pelos Autobots para consertar coisas por fora. Ninguém subia lá sem motivo. O Elijah tinha subido sem motivo. Estava sentado na beira da plataforma, com as pernas para fora, olhando o vale lá embaixo.
+
+O Arthur subiu e sentou do lado.
+
+O Slayer ficou na escotilha. Meio corpo para fora. O capacete rachado virado para o horizonte.
+
+Lá embaixo, o vale estava mudando de cor. O sol descia atrás das montanhas e pintava tudo de laranja. A cratera do Dragoth. O lago. O castelo da Rinia, com uma parede inteira caída e outra rachada. A fileira de panos brancos não estava mais no pátio. Os nove tinham sido levados de manhã, cada um num caixão de madeira que o capítulo verde tinha feito durante a noite, e estavam na sala grande do castelo, esperando as famílias.
+
+Na torre, na janela do quarto da Ellie, uma figura escura estava sentada no beiral. Com duas fitas no braço. Uma cinza. Uma rosa.
+
+**Elijah:**
+
+— Ele não sai de lá.
+
+**Arthur:**
+
+— Não vai sair.
+
+**Elijah:**
+
+— Nem para comer?
+
+**Arthur:**
+
+— Shadowkeeper não come. Eu acho. Nunca vi nenhum comer. Cem anos lá dentro da sala do tempo e eu nunca vi.
+
+O Elijah quase riu.
+
+Ficaram calados um tempo. O vento lá em cima era frio. Tinha cheiro de neve vindo, das montanhas.
+
+**Elijah:**
+
+— Grey.
+
+**Arthur:**
+
+— Hm.
+
+**Elijah:**
+
+— Ela vai voltar.
+
+O Arthur não perguntou quem.
+
+**Elijah:**
+
+— Eu não sei quando. Mas ela vai. O Agrona não desiste. E quando ela voltar, ela não vai lembrar de mim. Ele vai cuidar disso. Ele vai acordar ela num corpo que não é o dela, num lugar que ela não conhece, com medo, e a primeira voz que ela vai ouvir vai ser a dele. Não a minha. Ele não precisa mais de mim para isso. Ontem ele perdeu a âncora. Ele vai arrumar outra.
+
+Ele olhou para as mãos.
+
+**Elijah:**
+
+— Ela vai ter medo, Grey. Ela sempre tem medo. E vai ter medo sozinha. Do lado dele.
+
+O Arthur pensou na Cecilia. Na menina de cabelo cinza que queimava as lâmpadas do orfanato sem querer. Nos olhos dela, no estádio, aliviados.
+
+Pensou que ela não tinha sido uma arma naquela vida. Tinha sido uma menina que alguém transformou numa arma. E que a mão dele tinha terminado o serviço.
+
+**Arthur:**
+
+— Então a gente lembra por ela.
+
+O Elijah virou a cabeça.
+
+**Arthur:**
+
+— Se ela não lembrar de você, você lembra dela. Se ela não lembrar de quem ela era, a gente lembra. Você, eu. A gente estava lá. A gente sabe que ela tinha medo de trovão e de cachorro e que ela dividia o pão dela com o gato da rua de trás. A gente sabe que ela não era uma coisa. Quando ela chegar, alguém do lado dela vai saber disso. Não vai ser o Agrona. Vai ser a gente.
+
+**Elijah:**
+
+— E se ela vier lutando?
+
+**Arthur:**
+
+— Aí a gente luta. E lembra ao mesmo tempo.
+
+**Elijah:**
+
+— Dá para fazer as duas coisas?
+
+O Arthur olhou para baixo. Para a janela da torre. Para a figura no beiral. Para a menina lá dentro que tinha soltado uma flecha com o coração e não com a mão, e que tinha acertado.
+
+**Arthur:**
+
+— Ontem uma menina de onze anos fez as duas coisas ao mesmo tempo, Nico. Eu acho que a gente consegue.
+
+O Elijah ficou olhando para ele.
+
+Depois olhou para o pulso. A fita estava morna.
+
+**Elijah:**
+
+— Você me chamou de Nico.
+
+**Arthur:**
+
+— Chamei.
+
+**Elijah:**
+
+— E eu não me importei.
+
+Ele pensou nisso. Com cuidado. Como quem mexe numa ferida para ver se ainda dói.
+
+**Elijah:**
+
+— Eu acho que eu não vou escolher, Grey. Eu acho que eu vou ser os dois. O Nico lembra dela. O Elijah lembra da Ellie. Eu preciso dos dois. Se eu escolher um, eu perco metade do que eu tenho para segurar.
+
+**Arthur:**
+
+— Parece justo.
+
+**Elijah:**
+
+— Mas na frente da Ellie é Elijah.
+
+**Arthur:**
+
+— Na frente da Ellie é Elijah.
+
+**Elijah:**
+
+— E na frente da minha mãe. Da sua mãe. Da Alice. Ela me chamou de filho uma vez, sem perceber, quando eu estava com febre no refúgio. Eu não quero que ela tenha que aprender outro nome.
+
+O Arthur não respondeu. Só fez que sim.
+
+O sol terminou de descer. O vale ficou azul. Depois cinza. As primeiras estrelas apareceram em cima das montanhas.
+
+Na escotilha, o Slayer não tinha se mexido.
+
+**Elijah:**
+
+— Ele ouviu tudo, né?
+
+**Arthur:**
+
+— Ouviu.
+
+**Elijah:**
+
+— Ele vai contar para alguém?
+
+**Arthur:**
+
+— Ele não conta nada para ninguém. Ele mal conta as coisas para mim.
+
+O Elijah olhou para o capacete rachado na escotilha. Ficou olhando um tempo.
+
+**Elijah:**
+
+— Obrigado.
+
+O Slayer não respondeu.
+
+Mas, quando os dois desceram pela escotilha, uma hora depois, com frio e com fome, o Slayer desceu por último. E fechou a escotilha devagar. E ficou um segundo parado no corredor, olhando para o pulso do Elijah, para a fita, antes de seguir os dois.
+
+### Longe dali
+
+Em Taegrin Caelum, numa sala sem janela, uma pedra negra do tamanho de um punho, presa num suporte de prata, rachou ao meio sozinha às nove e trinta e três da manhã daquele dia.
+
+Ninguém estava olhando quando ela rachou.
+
+Quando alguém olhou, à tarde, e foi contar, a pessoa que ouviu a notícia ficou muito tempo em silêncio.
+
+E depois riu.
+
+<!-- fim do capítulo 110 -->
+
+## Capítulo 111 — A cidade que segurou
+
+### A volta
+
+A Infinity saiu do vale no terceiro dia, às seis da manhã, devagar.
+
+O Shockwave tinha deixado claro, várias vezes, que ela não estava pronta. Que o terceiro reator auxiliar tinha virado uma escultura de metal derretido. Que o segundo estava funcionando a sessenta por cento. Que o casco tinha trinta e uma rachaduras que ele tinha soldado e onze que ele não tinha tido tempo de soldar. Que a viagem que tinha levado vinte e um minutos na ida ia levar três horas e meia na volta, se nada desse errado, e que alguma coisa sempre dava errado.
+
+**Shockwave:**
+
+— Eu registro minha objeção.
+
+**Arthur:**
+
+— Registrada.
+
+**Shockwave:**
+
+— Eu registro minha objeção pela quarta vez.
+
+**Arthur:**
+
+— Todas registradas, Shockwave.
+
+O Shockwave não disse mais nada. Mas, quando a nave subiu, ele ficou do lado do motor a viagem inteira, com a mão encostada no casco, como quem segura um cavalo velho que não quer correr.
+
+Na nave iam todos os que tinham vindo. A Baluarte inteira. O time da Tessia. O Elijah, no convés quatro, com a sombra que ele tinha chamado de Wilbeck num canto do quarto, invisível, e a fita no pulso.
+
+E a Ellie.
+
+Ela estava no hangar. Com o arco nas costas. A aljava cheia de novo, porque o Gideon tinha mandado duzentas flechas novas pelo portão de Epheotus na véspera, com um bilhete que dizia "para a menina, não gastar tudo no primeiro dia". O chapéu da Tessia na cabeça. E o Laço do lado, um passo atrás dela, do jeito que o Slayer ficava um passo atrás do Arthur.
+
+Ninguém tinha perguntado se ela ia. A promessa era clara. Cem de cem a trinta metros, e o Slayer dizendo "Bom". As duas coisas tinham acontecido. Ela ia.
+
+O Arthur tinha passado a noite inteira sem dormir por causa disso.
+
+A Rinia ficou no vale. Acenou do pátio quando a nave subiu, com um pedaço de bolo na outra mão. Os Grey Knights ficaram com ela. Os quatro Shadowkeepers. Os dragões que tinham sobrado. O capítulo verde, que ia reconstruir a parede do castelo antes de ir para qualquer outro lugar, porque o capitão tinha dito que não deixava casa quebrada para trás.
+
+E os nove caixões ficaram na sala grande do castelo. Esperando o Arthur voltar com as cartas.
+
+### O porto
+
+Eles viram Etistin às nove e quarenta.
+
+Primeiro a fumaça. Fina. Muitas colunas finas, subindo da cidade em lugares diferentes, como velas de aniversário. Depois as muralhas. Inteiras. Depois o porto.
+
+O porto foi o que fez a ponte inteira ficar quieta.
+
+A baía de Etistin estava cheia de navios. Não navegando. Parados. Tortos. Alguns de lado, com o casco para fora d'água como barriga de peixe morto. Alguns partidos ao meio. Alguns ainda presos no gelo da Varay, que não tinha derretido completamente, e que agora era uma placa branca suja no meio da água azul, com mastros saindo dela como espinhos. Alguns queimados até a linha d'água, só o esqueleto preto.
+
+O Price contou do vidro da ponte. Em voz alta. Ninguém pediu.
+
+**Price:**
+
+— Cento e noventa. Cento e noventa e cinco. Duzentos e... duzentos e doze. Eu conto duzentos e doze navios afundados ou presos na baía.
+
+**Shockwave:**
+
+— Duzentos e catorze. Dois estão embaixo d'água e você não está vendo.
+
+**Price:**
+
+— De trezentos e quarenta.
+
+**Arthur:**
+
+— E o resto?
+
+O Virion respondeu pelo comunicador. A voz cansada, rouca, mas firme.
+
+**Virion (pelo comunicador):**
+
+— O resto fugiu, general. Cento e vinte e seis navios. Viraram as velas na tarde do primeiro dia, quando o Cadell abriu o corte e foi embora com a Melzri. Os capitães viram as Foices sumirem no ar e entenderam que estavam sozinhos. Metade dos que fugiram estava cheia de feridos. A outra metade estava vazia. Eles tinham mandado todo mundo para a rua.
+
+**Arthur:**
+
+— A rua.
+
+**Virion (pelo comunicador):**
+
+— Vem ver. Eu prefiro que você veja.
+
+### A rua do portão
+
+A Infinity pousou no campo fora da muralha oeste, porque não cabia em lugar nenhum dentro.
+
+O Arthur desceu primeiro. O Slayer atrás. Depois as equipes. Depois a Ellie, com o Laço. Depois, por último, o Elijah, que tinha pedido para vir e que o Arthur tinha deixado porque não ia deixar ele sozinho na nave, com o Jin-Woo do lado e a sombra invisível em algum lugar no chão.
+
+O portão oeste estava aberto.
+
+Não quebrado. Aberto. Os dois lados empurrados para dentro, como no dia da armadilha. Mas agora com soldados de Dicathen em cima, de guarda, e um Space Marine branco de cada lado, de capacete tirado, sentado no chão, com a espada atravessada nos joelhos.
+
+O Arthur passou pelo portão.
+
+E viu a rua.
+
+Oitocentos metros em curva. As casas dos dois lados, de janela fechada. A praça no meio. A padaria da senhora Hennet na esquina.
+
+A rua tinha sido lavada. Alguém tinha passado a noite lavando. Dava para ver as marcas da água, ainda secando nas pedras. Mas não tinha saído tudo. Nas juntas entre as pedras, nos cantos das portas, embaixo das janelas, a cor era outra. Escura. Uma cor que não sai com água.
+
+E nas paredes, as marcas. Buracos de bala dos bolters. Rasgos de espada nas pedras. Uma porta inteira queimada de preto, com a forma de um homem gravada nela, onde o fogo preto do Cadell tinha pegado alguém que estava encostado.
+
+A Ellie parou do lado do Arthur.
+
+Olhou a rua.
+
+O Arthur viu ela olhar. Esperou que ela desviasse os olhos. Ela não desviou.
+
+**Ellie:**
+
+— Foi aqui que eles entraram?
+
+**Arthur:**
+
+— Foi.
+
+**Ellie:**
+
+— Quantos?
+
+O Arthur pensou em não dizer. Pensou em dizer um número menor. Pensou nas duas vidas dele, as duas, tentando garantir que ela nunca precisasse saber esse tipo de número.
+
+E depois pensou na Foice caindo dentro do anel.
+
+**Arthur:**
+
+— Cinco mil.
+
+A Ellie ficou quieta.
+
+**Ellie:**
+
+— E quantos saíram?
+
+O Arthur olhou para o Kael Varn, que estava vindo pela rua, do lado da praça, sem a espada, com uma faixa preta amarrada no braço onde antes ficava a bainha.
+
+**Arthur:**
+
+— Pergunta para ele.
+
+### O mestre sem espada
+
+O Kael Varn parou na frente deles.
+
+De perto ele era ainda maior do que o Arthur lembrava. A armadura preta tinha amassados novos. A caveira prateada no peito estava riscada, um risco fundo, de lado a lado, de uma coisa que tinha tentado entrar e não tinha conseguido. O rosto, sem o capacete, era de um homem velho de um jeito que não tinha nada a ver com rugas. Era velho nos olhos.
+
+Ele olhou para o Arthur. Para o Slayer atrás. E para baixo. Para a Ellie. Para o chapéu. Para o arco.
+
+**Kael Varn:**
+
+— Esta é a irmã.
+
+**Arthur:**
+
+— Esta é a irmã.
+
+O Kael Varn se abaixou. Devagar, com o barulho de metal de uma armadura que pesava mais do que uma carroça. Ficou de joelho na frente da Ellie. Mesmo assim, de joelho, ainda era mais alto do que ela.
+
+**Kael Varn:**
+
+— Disseram que você derrubou uma Foice. Com uma flecha.
+
+**Ellie:**
+
+— A centésima.
+
+**Kael Varn:**
+
+— A centésima.
+
+Ele ficou olhando para ela. Depois olhou para o Laço, um passo atrás dela. Depois para as duas fitas no braço do Laço.
+
+**Kael Varn:**
+
+— Eu tenho trezentos e doze anos, menina. Eu nunca derrubei uma Foice com um golpe só. Eu precisei de doze na Melzri e ela ainda saiu andando.
+
+**Ellie:**
+
+— Você perdeu a espada.
+
+O Arthur abriu a boca para mandar ela não falar assim. O Kael Varn levantou a mão antes.
+
+**Kael Varn:**
+
+— Perdi. Ela virou pó na mão do Cadell. Eu tinha ela fazia duzentos anos. Ela tinha nome. Ela era mais velha que eu. Foi forjada num mundo que não existe mais.
+
+**Ellie:**
+
+— Você está triste?
+
+O Kael Varn pensou.
+
+**Kael Varn:**
+
+— Estou.
+
+**Ellie:**
+
+— Mas você segurou a porta.
+
+O Kael Varn ficou parado. O Arthur viu alguma coisa passar pelo rosto dele, rápido.
+
+**Kael Varn:**
+
+— Segurei.
+
+**Ellie:**
+
+— Então a espada fez o trabalho dela.
+
+Silêncio.
+
+Depois o Kael Varn riu. Um riso grosso, curto, que fez os soldados em cima do portão virarem a cabeça. Ele levantou. O barulho de metal de novo.
+
+**Kael Varn:**
+
+— General. A sua irmã fala igual a um capelão.
+
+**Arthur:**
+
+— Ela fala igual a minha mãe.
+
+**Kael Varn:**
+
+— Então a sua mãe deveria ter sido capelão.
+
+E aí ele respondeu a pergunta. Sem que ninguém precisasse repetir.
+
+**Kael Varn:**
+
+— Cinco mil e oitenta entraram pelo portão. Contamos depois, pelos corpos e pelos vivos. Dois mil e quatrocentos se renderam nos primeiros minutos, quando viram a rua fechar. O Cadell queimou oitocentos e onze desses com fogo preto quando chegou, porque, nas palavras dele, quem se rende não serve. O resto lutou. Mil e novecentos morreram lutando. Setecentos e oitenta se renderam depois que o Cadell foi embora. Somando os que o fogo dele não pegou, são dois mil trezentos e sessenta e nove vivos. Estão no campo de presos, perto da praia, junto com os quatro mil da lama.
+
+**Arthur:**
+
+— E os seus?
+
+**Kael Varn:**
+
+— Dos três capítulos que ficaram na rua, quarenta e sete irmãos. Dos três da duna, dezenove. Sessenta e seis ao todo.
+
+Ele falou os números sem mudar a voz. Mas o Arthur viu a mão dele fechar. Do lado. Onde a espada deveria estar.
+
+**Kael Varn:**
+
+— E dos seus, general. Dos de Dicathen. Os que estavam nas muralhas, no porto, na primeira e na segunda onda. O comandante Virion tem o número. Eu não vou dizer por ele.
+
+### A padaria
+
+A padaria da senhora Hennet estava aberta.
+
+O Arthur não acreditou quando viu. A rua inteira de janela fechada, as marcas nas paredes, a cor nas pedras, e na esquina, a porta da padaria aberta, com cheiro de pão saindo, e uma fila de seis soldados na frente, de farda rasgada, esperando.
+
+A porta tinha uma marca. Bem no meio. Um amassado fundo na madeira, do tamanho de um punho. O Arthur sabia de quem era o punho. A Melzri tinha tentado entrar. O Kael Varn tinha estado na frente.
+
+O Curtis estava atrás do balcão.
+
+De avental. Um avental branco, emprestado, sujo de farinha. Com o cabelo preso para trás. Passando pães pela janela do balcão para os soldados da fila, um por um, sem cobrar.
+
+A senhora Hennet estava do lado dele. Pequena, gorda, de avental também. Mandando nele.
+
+**Senhora Hennet:**
+
+— Mais devagar, alteza. Se você jogar o pão assim, ele chega amassado. Pão se entrega. Não se arremessa.
+
+**Curtis:**
+
+— Sim, senhora.
+
+**Senhora Hennet:**
+
+— E sorri. Ninguém quer pão de príncipe emburrado.
+
+**Curtis:**
+
+— Sim, senhora.
+
+O Curtis sorriu. Um sorriso torto, cansado, de quem não dormia fazia três dias. Mas sorriu.
+
+Quando viu o Arthur na porta, parou com um pão na mão.
+
+**Curtis:**
+
+— General.
+
+**Arthur:**
+
+— Você está trabalhando numa padaria.
+
+**Curtis:**
+
+— Eu estou pagando uma dívida.
+
+**Arthur:**
+
+— Que dívida?
+
+O Curtis olhou para a senhora Hennet. Ela fingiu que não estava ouvindo. Estava ouvindo.
+
+**Curtis:**
+
+— No dia da rua, eu fui com a nave. Com você. Para o vale. A Kathyln me convenceu. Eu deixei a porta da padaria. Eu tinha prometido ficar nela e deixei.
+
+Ele pôs o pão na prateleira.
+
+**Curtis:**
+
+— Quando eu voltei, ela estava de pé. A padaria. A porta, amassada, mas de pé. Porque um homem de trezentos anos ficou no meu lugar e perdeu a espada fazendo o que eu tinha prometido fazer. Eu não posso devolver a espada para ele. Então eu faço pão. Até alguém me dizer que chega.
+
+A senhora Hennet passou um pano no balcão. Sem olhar para ninguém.
+
+**Senhora Hennet:**
+
+— Eu não vou dizer que chega. Ele aprende rápido. E a massa dele é boa. Mão quente. Mão de fogo. Fermenta mais depressa.
+
+A Ellie estava atrás do Arthur. Pôs a cabeça para dentro.
+
+**Ellie:**
+
+— Tem pão doce?
+
+A senhora Hennet olhou para ela. Para o chapéu. Para o arco.
+
+E alguma coisa no rosto dela mudou.
+
+**Senhora Hennet:**
+
+— Você é a menina da flecha.
+
+**Ellie:**
+
+— Sou.
+
+A senhora Hennet não disse nada. Foi para o fundo da padaria. Voltou com um pão doce grande, redondo, com açúcar em cima, o maior da prateleira. Deu na mão da Ellie.
+
+E depois deu outro. E depois outro. E depois encheu um saco de papel com mais seis.
+
+**Senhora Hennet:**
+
+— Para os seus amigos. Os do vale. Os que seguraram.
+
+A Ellie ficou segurando o saco com as duas mãos, sem saber o que dizer.
+
+**Ellie:**
+
+— Obrigada.
+
+**Senhora Hennet:**
+
+— Não. Obrigada você.
+
+### O menino na rampa
+
+O Elijah não entrou na cidade.
+
+Chegou até o portão. Parou. Olhou a rua. Os oitocentos metros. As marcas. A cor nas pedras. E deu meia-volta, devagar, e foi sentar na rampa da Infinity, do lado de fora da muralha, de frente para o porto.
+
+O Jin-Woo foi atrás. Não sentou. Ficou de pé, do lado, olhando a mesma coisa.
+
+Os mastros saindo do gelo. As colunas de fumaça. Os barcos pequenos de pescador, que já tinham voltado para a água, passando entre os cascos virados, puxando corpos com ganchos.
+
+**Elijah:**
+
+— Quantos você acha que estavam naqueles navios?
+
+**Sung Jin-Woo:**
+
+— Não sei. Muitos.
+
+**Elijah:**
+
+— Eles sabiam por que estavam vindo?
+
+O Jin-Woo pensou.
+
+**Sung Jin-Woo:**
+
+— Não. Soldado nunca sabe. Soldado sabe para onde. Quase nunca sabe por quê.
+
+O Elijah ficou olhando os barcos de pescador.
+
+**Elijah:**
+
+— Eu sei por quê.
+
+O Jin-Woo não respondeu. Sentou. Do lado dele. Na rampa. Os dois com as pernas para fora, como o Elijah e o Arthur no teto da nave dois dias antes.
+
+**Sung Jin-Woo:**
+
+— Quando eu era mais novo que você, eu entrei numa masmorra que ninguém devia ter entrado. Quase todo mundo que entrou comigo morreu. E eu saí de lá com uma coisa dentro de mim que eu não pedi. Uma voz. Que me dava ordens. Que me dava força. Que eu não sabia de onde vinha.
+
+O Elijah virou a cabeça para ele.
+
+**Sung Jin-Woo:**
+
+— Por muito tempo eu achei que todas as pessoas que morriam perto de mim morriam por minha causa. Por causa da coisa dentro de mim. E eu carregava isso. Cada uma. Nas costas.
+
+**Elijah:**
+
+— E não era?
+
+**Sung Jin-Woo:**
+
+— Às vezes era. Às vezes não. Mas eu aprendi uma coisa. Carregar não devolve ninguém. Carregar só te deixa mais pesado. O que devolve alguma coisa é o que você faz com o peso.
+
+Ele levantou a mão. A sombra dele no chão da rampa se mexeu sozinha, se esticou um pouco, e voltou para o lugar.
+
+**Sung Jin-Woo:**
+
+— Você não mandou aqueles navios. Alguém mandou por sua causa. É diferente. Não é menos pesado. Mas é diferente.
+
+O Elijah ficou calado muito tempo.
+
+**Elijah:**
+
+— E o que eu faço com o peso?
+
+**Sung Jin-Woo:**
+
+— Isso eu não posso te dizer. Cada um descobre o seu. Mas, se quiser começar por algum lugar, amanhã tem um enterro no morro em cima do porto. Vai ter muita pá. Pouca gente para cavar.
+
+O Elijah olhou para o morro.
+
+Depois fez que sim.
+
+### O número do Virion
+
+O Virion recebeu o Arthur no salão de baile.
+
+O mesmo salão onde, três noites antes, a senhora Hennet tinha cantado a música do pescador para as crianças com medo, e onde a cidade inteira do lado oeste tinha passado a noite. Os colchões já tinham sido levados. O chão de mármore estava limpo. Mas ainda dava para ver, nos cantos, um sapato pequeno esquecido, um brinquedo de madeira, uma manta dobrada.
+
+O Virion estava sentado numa cadeira simples no meio do salão. Não no trono. Numa cadeira de cozinha que alguém tinha trazido. Com a Alea do lado, de pé, e a Varay do outro lado, sentada no chão, de costas para a parede, com os olhos fechados.
+
+A Varay abriu os olhos quando o Arthur entrou.
+
+**Varay:**
+
+— General.
+
+**Arthur:**
+
+— Varay.
+
+**Varay:**
+
+— Ela acertou?
+
+**Arthur:**
+
+— Acertou.
+
+A Varay fechou os olhos de novo. E o Arthur viu, pela primeira vez desde que conhecia a Lança mais fria de Dicathen, um sorriso. Pequeno. Mas um sorriso.
+
+O Virion levantou. Devagar. Velho. Mais velho do que o Arthur lembrava.
+
+Ele não olhou para o Arthur primeiro. Olhou para trás dele. Para a menina de chapéu, com um saco de pão doce nas mãos.
+
+**Virion:**
+
+— Você trouxe.
+
+**Arthur:**
+
+— O senhor pediu.
+
+O Virion atravessou o salão. Parou na frente da Ellie. E fez uma coisa que o Arthur nunca tinha visto ele fazer para ninguém. Nem para rei. Nem para Lança.
+
+Inclinou a cabeça. Não muito. Um pouco. O bastante.
+
+**Virion:**
+
+— Eleanor Leywin.
+
+**Ellie:**
+
+— Só Ellie. Ninguém me chama de Eleanor. Só a minha mãe, quando eu faço coisa errada.
+
+**Virion:**
+
+— Ellie, então. Obrigado.
+
+A Ellie não sabia o que fazer. Olhou para o Arthur. O Arthur fez um sinal pequeno com a cabeça. A Ellie fez uma reverência torta, com o saco de pão batendo no joelho.
+
+O Virion quase riu. Quase.
+
+Depois virou para o Arthur. E o rosto dele mudou. Ficou o rosto do comandante.
+
+**Virion:**
+
+— Mil cento e quarenta.
+
+O Arthur não perguntou do quê. Não precisava.
+
+**Virion:**
+
+— Soldados de Dicathen. Nas muralhas, no porto, na praia, na rua. Mil cento e quarenta mortos em três dias. Duzentos e oito civis, que não quiseram sair das casas no leste da cidade ou que não ouviram o chamado. Seiscentos feridos graves. Mais de dois mil feridos leves.
+
+Ele ficou quieto um tempo.
+
+**Virion:**
+
+— Contra trezentos e quarenta navios. Duas Foices. Seis mil prisioneiros. A frota deles quebrada. E a cidade de pé.
+
+**Arthur:**
+
+— Seguramos.
+
+**Virion:**
+
+— Seguramos.
+
+O Virion olhou pela janela grande do salão. Para o porto. Para os mastros saindo do gelo sujo.
+
+**Virion:**
+
+— Os velhos vão dizer que foi uma vitória. Os livros vão dizer que foi uma vitória. E foi, Arthur. Eu sei que foi. Mas eu passei a noite inteira lendo os mil cento e quarenta nomes, e não tem um só que eu consiga chamar de vitória.
+
+**Arthur:**
+
+— Eu sei.
+
+**Virion:**
+
+— Eu sei que sabe. Você leu nove ontem. A Tessia me contou.
+
+Ele virou de novo para o Arthur.
+
+**Virion:**
+
+— Amanhã a gente enterra. Todos. Juntos. Os de Dicathen, os anões da Mica, os soldados do refúgio se as famílias deixarem, e os sessenta e seis do mestre de preto, se ele permitir. Num lugar só. No morro em cima do porto, de onde dá para ver o mar.
+
+**Arthur:**
+
+— E os alacryanos?
+
+O Virion demorou para responder.
+
+**Virion:**
+
+— Também. Num lugar separado. Mas também. Os oitocentos que o Cadell queimou não eram soldados quando morreram. Eram homens de mãos levantadas. Eu não vou deixar eles no chão de uma rua.
+
+O Arthur olhou para ele muito tempo.
+
+**Arthur:**
+
+— Obrigado, comandante.
+
+**Virion:**
+
+— Não me agradeça. A ideia não foi minha.
+
+Ele apontou com o queixo para o canto do salão.
+
+Encostada na parede, de farda de QUEBEC, com o sargento Rourke do lado, a Kathyln Glayder estava de pé. Com a coroa do pai na mão. Não na cabeça. Na mão.
+
+**Virion:**
+
+— Foi dela.
+
+### A princesa e a coroa
+
+A Kathyln veio até o meio do salão.
+
+Andando do jeito que andava antes da guerra. Postura reta. Queixo para cima. Mas a farda era a farda cinza da Baluarte, de mangas dobradas, com o emblema da QUEBEC no ombro. E a mão que segurava a coroa estava tremendo.
+
+**Kathyln:**
+
+— General.
+
+**Arthur:**
+
+— Kathyln.
+
+**Kathyln:**
+
+— A minha mãe me deu isso ontem. Ela disse que não consegue mais olhar para ela.
+
+Ela levantou a coroa. Prata. Fina. Uma linha só de metal, com três pedras azuis pequenas na frente. A coroa de Sapin.
+
+**Kathyln:**
+
+— O conselho quer que eu use. Até o julgamento. Disseram que Sapin precisa de alguém com a coroa na cabeça para os soldados verem. Que o rei está com febre e alguém tem que segurar.
+
+**Arthur:**
+
+— E você?
+
+A Kathyln olhou para a coroa.
+
+**Kathyln:**
+
+— Eu não sei se eu quero ser a princesa que pôs a coroa do pai traidor na cabeça três dias depois de ele tentar vender a cidade. Ou a menina da QUEBEC que dividiu uma barra de papelão com o sargento Rourke numa parede de Vildorial.
+
+O Rourke, lá atrás, encostado na parede, fingiu que estava olhando para o teto.
+
+**Arthur:**
+
+— Você não precisa decidir hoje.
+
+**Kathyln:**
+
+— Eu sei. O julgamento é em cinco dias. O comandante Virion vai presidir. Os três reinos. E a minha mãe vai falar. E eu vou falar.
+
+Ela apertou a coroa.
+
+**Kathyln:**
+
+— Até lá ela fica comigo. Na mão. Não na cabeça.
+
+Ela olhou para a Ellie. A Ellie estava olhando para a coroa com os olhos enormes.
+
+**Kathyln:**
+
+— Quer segurar?
+
+**Ellie:**
+
+— Posso?
+
+A Kathyln entregou. A Ellie segurou a coroa de Sapin com as duas mãos, o saco de pão doce preso embaixo do braço, e ficou olhando para ela muito tempo.
+
+**Ellie:**
+
+— É pesada.
+
+**Kathyln:**
+
+— É.
+
+**Ellie:**
+
+— Mais pesada que o meu arco.
+
+**Kathyln:**
+
+— Muito mais.
+
+A Ellie devolveu. Com cuidado. E depois, sem pedir, tirou um pão doce do saco e deu para a Kathyln.
+
+**Ellie:**
+
+— Da senhora Hennet. Para os que seguraram.
+
+A Kathyln ficou olhando para o pão.
+
+Depois pegou. E deu uma mordida. Ali, no meio do salão de baile, de farda da Baluarte, com a coroa do pai na outra mão.
+
+E pela primeira vez em três dias, a princesa riu.
+
+<!-- fim do capítulo 111 -->
+
+## Capítulo 112 — O morro em cima do porto
+
+### As pás
+
+O Elijah chegou no morro às cinco da manhã.
+
+Ainda estava escuro. O mar lá embaixo era uma mancha preta, com o gelo da Varay boiando nele como uma ilha cinza. O vento vinha do oeste, frio, com cheiro de sal e de fumaça velha.
+
+No alto do morro, alguém já tinha começado.
+
+Eram umas trinta pessoas. Soldados de Dicathen, de farda rasgada. Três anões da Mica, com picaretas. Dois Space Marines brancos, sem capacete, cavando com pás que pareciam colheres na mão deles. E, no meio, um homem enorme de armadura preta riscada, sem espada, com uma pá de ferro que ele tinha pegado emprestada de um jardineiro do palácio e que já estava entortando.
+
+O Kael Varn levantou os olhos quando o Elijah chegou.
+
+**Kael Varn:**
+
+— Você é o menino.
+
+O Elijah parou.
+
+**Elijah:**
+
+— Que menino?
+
+**Kael Varn:**
+
+— O que eles vieram buscar.
+
+O Elijah não sabia como o Kael Varn sabia. Talvez o Jin-Woo tivesse falado. Talvez o Arthur. Talvez ninguém, e um homem de trezentos e doze anos simplesmente soubesse ler as coisas no rosto das pessoas.
+
+**Elijah:**
+
+— Sou.
+
+O Kael Varn olhou para ele um tempo. Depois apontou com o queixo para uma pá encostada numa pedra.
+
+**Kael Varn:**
+
+— Aquela está menos torta.
+
+O Elijah pegou a pá.
+
+Começou a cavar.
+
+Não sabia cavar. Nunca tinha cavado nada na vida. Em nenhuma das duas. O primeiro buraco que ele fez ficou torto, raso, com as bordas desmoronando. Um dos anões da Mica veio, olhou, não disse nada, e mostrou como era. O pé em cima da pá. O peso do corpo. A terra para o lado, não para trás.
+
+O Elijah fez de novo. Ficou menos torto.
+
+O sol nasceu às seis e dez. Quando nasceu, tinha cento e dezenove pessoas cavando no morro.
+
+Às sete, tinha trezentas.
+
+Ninguém tinha chamado ninguém. As pessoas só iam chegando. Soldados que tinham acabado o turno na muralha. Pescadores que tinham passado a noite puxando corpos da baía. Gente do lado leste da cidade, que não tinha saído de casa no dia da invasão e que agora queria fazer alguma coisa. Uma mulher velha, sozinha, com uma colher de pau, cavando de joelho porque não tinha pá.
+
+A senhora Hennet apareceu às sete e meia, com o Curtis atrás, carregando duas cestas grandes de pão. Não disse nada. Foi passando pelas fileiras, dando pão para quem estava cavando. O Curtis atrás, segurando as cestas, de avental, sujo de farinha e de terra.
+
+E às oito, o Arthur subiu o morro.
+
+O Slayer atrás. Um passo. Como sempre.
+
+O Arthur parou no alto. Olhou. Trezentas pessoas cavando em silêncio. As covas em fileiras, compridas, uma do lado da outra, descendo a encosta na direção do mar. Mil cento e quarenta covas para os de Dicathen. Sessenta e seis, um pouco separadas, mais fundas, para os irmãos do Kael Varn. Mais adiante, do outro lado do morro, outro campo, menor, mas não muito menor, para os alacryanos.
+
+O Arthur tirou o casaco. Dobrou. Pôs no chão.
+
+E pegou uma pá.
+
+### O outro lado do morro
+
+O Slayer não pegou pá nenhuma no começo.
+
+Ficou de pé, perto do Arthur, olhando. Uma hora. Duas. As covas de Dicathen ficando prontas, uma por uma. Os soldados trazendo os corpos, enrolados em lençol, em carroça, em maca, nos ombros.
+
+Depois o Slayer andou.
+
+Não para longe. O Arthur via ele de onde estava. Cinquenta metros. Para o outro lado do morro. Para o campo dos alacryanos.
+
+Lá tinha menos gente. Bem menos. Uns vinte soldados, os que tinham recebido a ordem do Virion e cumpriam a ordem sem gostar. Cavando devagar. Sem conversar. Os corpos dos alacryanos empilhados numa carroça grande, embaixo de uma lona.
+
+E, separados dos outros, numa fileira só, oitocentos e onze corpos que não precisavam de lona para ninguém saber quem eram. Pretos. Encolhidos. Com os braços para cima. Todos com os braços para cima. Porque era assim que eles estavam quando o fogo do Cadell pegou.
+
+O Slayer parou na frente da fileira.
+
+Ficou olhando. Muito tempo.
+
+Depois pegou uma pá que um dos soldados tinha deixado no chão. E começou a cavar.
+
+Os vinte soldados de Dicathen pararam. Ficaram olhando para ele. O homem que tinha matado o Uto com um soco. O homem que tinha deixado uma Foice bater nele três vezes e depois partido a Foice ao meio. Cavando cova para soldado inimigo.
+
+Um deles, um rapaz novo, de cabelo raspado, chegou perto. Com cuidado.
+
+**Soldado:**
+
+— Senhor. Esses são... esses são deles.
+
+O Slayer não parou de cavar.
+
+**Soldado:**
+
+— Eles invadiram a cidade, senhor. Eles mataram gente nossa.
+
+O Slayer cravou a pá na terra. Parou. Virou o capacete rachado para o rapaz.
+
+O rapaz deu um passo para trás.
+
+**Doom Slayer:**
+
+— Mãos levantadas.
+
+O rapaz ficou parado. Olhou para a fileira. Para os oitocentos e onze. Para os braços pretos, todos para cima.
+
+E entendeu.
+
+Não disse mais nada. Voltou para o lugar dele. Pegou a pá. E cavou mais depressa.
+
+O Arthur viu tudo de longe. Do campo de Dicathen. Com a pá na mão e terra até o joelho.
+
+Não foi até lá. Sabia que o Slayer não queria companhia. Mas, uma hora depois, quando olhou de novo, o campo dos alacryanos não tinha mais vinte pessoas cavando.
+
+Tinha sessenta.
+
+O Kael Varn tinha ido. Com a pá torta. E os dois Space Marines brancos. E os três anões da Mica. E o Elijah.
+
+O Elijah cavava do lado do Slayer. Sem dizer nada. O Slayer não mandou ele embora.
+
+
+### Ao meio-dia
+
+O enterro foi ao meio-dia.
+
+A cidade inteira subiu. Ou quase. A encosta do morro ficou coberta de gente, de cima até a estrada lá embaixo, e mais gente na estrada, e mais gente nos telhados das casas que davam para o morro. Ninguém falava alto. As crianças estavam quietas. Até os cachorros pareciam saber.
+
+O Virion falou primeiro. De pé, no alto, do lado da primeira cova. A voz rouca de quem tinha passado a noite lendo nomes.
+
+Ele não fez discurso. Leu.
+
+Os mil cento e quarenta. Um por um. Nome e cidade. Mais nada. Demorou duas horas. Ninguém foi embora. Quando a voz dele falhou, na metade, a Alea pegou a lista da mão dele e continuou. Quando a voz da Alea falhou, a Varay pegou. A Varay leu os últimos trezentos com a mesma voz com que dava ordem na muralha. Sem tremer. Sem parar. Só no último nome a voz dela baixou um pouco. Ninguém sabia quem era. O Arthur soube depois. Era um menino de dezesseis anos da guarda do porto, da mesma vila onde a irmã mais nova dela tinha morrido.
+
+Depois os anões. A Mica cantou. Uma música baixa, em língua de anão, que ninguém mais ali entendia, e que fazia o chão do morro tremer de leve, como se a montanha embaixo estivesse ouvindo.
+
+Depois os irmãos do Kael Varn.
+
+Os Space Marines não deixaram ninguém chegar perto das sessenta e seis covas. Ficaram em volta, em círculo. Os seis capítulos. As armaduras de cores diferentes. Azul, vermelha, verde, branca, cinza, preta. De capacete. De arma em pé, encostada no peito. E um capelão de armadura preta, com uma máscara de caveira, falou numa língua que soava como ferro batendo em ferro.
+
+O Arthur não entendeu as palavras. Mas entendeu o fim. Porque no fim, os seis capítulos, juntos, bateram o punho no peito. Uma vez. E o barulho desceu o morro inteiro e ecoou no porto, em cima da água, nos cascos virados dos navios, e voltou.
+
+Depois, os alacryanos.
+
+O Virion tinha dito que ia falar alguma coisa. Subiu até o outro lado do morro. Parou na frente da fileira dos oitocentos e onze, já cobertos de terra, com uma pedra pequena em cima de cada cova, porque não tinha nome para pôr.
+
+E não conseguiu falar.
+
+Ficou parado. Abriu a boca. Fechou.
+
+Foi a senhora Hennet quem salvou.
+
+Ela subiu do lado dele. Pequena, gorda, de avental. E começou a cantar. A música do pescador. A mesma da noite no salão. A que fala de um homem que sai para o mar de manhã e não sabe se volta, e de uma mulher que deixa a lamparina acesa na janela mesmo assim.
+
+A primeira estrofe ela cantou sozinha.
+
+Na segunda, o Curtis cantou junto. Desafinado.
+
+Na terceira, a encosta inteira.
+
+O Arthur estava no meio da gente, de pá na mão ainda, com terra nas roupas, e cantou também. Não sabia a letra direito. Cantou o que sabia. Do lado dele, a Ellie, de chapéu, cantava alto, com a voz fina, errando metade das palavras. Do outro lado, o Elijah, com as mãos cheias de bolha da pá, não cantava. Mas mexia os lábios.
+
+E o Slayer, atrás deles, não cantava.
+
+Mas tinha tirado o capacete.
+
+O Arthur não virou para olhar. Sabia que, se virasse, o Slayer ia pôr o capacete de volta antes de ele ver o rosto. Então não virou. Ficou olhando para a frente, para o mar, cantando errado, sabendo que atrás dele, a um passo, o homem que nunca mostrava o rosto estava com o rosto descoberto, no vento, na frente de uma cidade inteira cantando para os inimigos mortos.
+
+Ninguém viu. Todo mundo estava olhando para o mar.
+
+Quando a música acabou, o Arthur ouviu o barulho do capacete sendo encaixado de volta.
+
+E foi só isso.
+
+### As bolhas
+
+Naquela noite, na Infinity, a Ellie achou o Elijah no refeitório, sentado sozinho, olhando para as próprias mãos.
+
+As palmas estavam em carne viva. Bolha em cima de bolha. Algumas estouradas. Ele tinha cavado das cinco da manhã até o meio-dia, e depois, quando todo mundo foi embora, tinha voltado para o lado alacryano do morro e cavado mais duas horas, porque ainda tinha cova aberta e ninguém para fechar.
+
+**Ellie:**
+
+— Você não foi no Shockwave?
+
+**Elijah:**
+
+— Não.
+
+**Ellie:**
+
+— Ele resolve isso em dez segundos. Ele tem uma luz verde.
+
+**Elijah:**
+
+— Eu sei.
+
+A Ellie sentou na frente dele. Olhou as mãos. Fez uma careta.
+
+**Ellie:**
+
+— Por que você não foi?
+
+O Elijah demorou.
+
+**Elijah:**
+
+— Porque eu queria que doesse um pouco. Só hoje.
+
+A Ellie pensou nisso. Do jeito sério dela.
+
+Depois levantou, foi até o armário da cozinha do refeitório, onde o Soap guardava uma caixa de primeiros socorros que ele jurava que era só dele, e voltou com faixa, pomada e uma tesoura.
+
+**Ellie:**
+
+— Tudo bem. Hoje dói. Amanhã você vai no Shockwave.
+
+**Elijah:**
+
+— Combinado.
+
+Ela passou a pomada. Devagar. Com cuidado. A língua para fora no canto da boca, do jeito que ficava quando ela mirava. Enrolou a faixa nas duas mãos dele. Ficou torto. Ficou grosso demais. Ficou parecendo duas luvas de boxe.
+
+O Elijah olhou para as mãos enfaixadas. E riu.
+
+**Elijah:**
+
+— Eu não consigo segurar o garfo.
+
+**Ellie:**
+
+— Eu te dou a comida.
+
+**Elijah:**
+
+— Ellie.
+
+**Ellie:**
+
+— É sério. Abre a boca.
+
+Do lado de fora do refeitório, no corredor, o Soap ia entrar para buscar um café. Viu pela porta. A menina de chapéu dando sopa de colher para um menino com duas luvas de boxe de faixa nas mãos. E a caixa de primeiros socorros dele, aberta, na mesa, sem metade da faixa.
+
+O Soap ficou parado na porta um segundo.
+
+Depois deu meia-volta e foi tomar café em outro lugar.
+
+### O vale, de passagem
+
+No dia seguinte ao enterro, a Infinity voltou ao vale.
+
+Não para ficar. Para buscar.
+
+A Rinia estava no pátio quando a nave desceu. Sentada num banquinho, com um cobertor nas pernas, olhando o capítulo verde levantar a parede caída do castelo pedra por pedra. O capitão de pele escura e olhos vermelhos carregava as pedras maiores sozinho, uma em cada mão, e não parecia cansado.
+
+**Rinia:**
+
+— Você veio pelos nove.
+
+**Arthur:**
+
+— Vim.
+
+**Rinia:**
+
+— A sargento já está esperando.
+
+Estava. A Orla estava na porta da sala grande, de farda limpa, a primeira farda limpa que o Arthur via nela desde a invasão. Com os cinquenta e um que tinham sobrado atrás dela, em duas fileiras. Todos de farda limpa.
+
+Eles carregaram os caixões até a nave. Seis soldados em cada caixão. Devagar. Do jeito que se carrega um caixão. Ninguém da Baluarte ajudou, porque a Orla tinha pedido que não ajudassem.
+
+**Orla:**
+
+— Eles eram nossos. A gente carrega.
+
+Quando o último caixão entrou no hangar, a Boo veio do castelo. Andando devagar, a cabeça baixa. Passou pelos soldados. Subiu a rampa. Deitou no chão do hangar, do lado dos caixões. E não saiu mais de lá a viagem inteira.
+
+Ninguém tentou tirar ela.
+
+A Ellie foi sentar do lado da Boo. Com o Laço atrás. E ficou ali, encostada no pelo grosso da ursa, com a mão em cima de um dos caixões. O de cima. O da Tia.
+
+O Arthur viu da porta do hangar. E foi para a ponte sem dizer nada.
+
+A Rinia acenou do pátio quando a nave subiu.
+
+**Rinia (pelo comunicador):**
+
+— General.
+
+**Arthur:**
+
+— Rinia.
+
+**Rinia (pelo comunicador):**
+
+— Ashber primeiro. Depois Etistin, o do flautista. Depois a vila sem nome perto de Xyrus. Ela tem nome. Chama Pedracorrida. Ninguém lembra porque ela é muito pequena. A mãe dos irmãos ainda está viva. Ela vai te dar um copo de leite e você vai aceitar.
+
+**Arthur:**
+
+— Você viu isso?
+
+**Rinia (pelo comunicador):**
+
+— Eu vi a parte do leite. O resto eu perguntei para a sargento.
+
+### Ashber
+
+Naquela tarde, a Infinity pousou em Ashber.
+
+A vila era pequena. Menor do que o Arthur lembrava das vezes que tinha passado por lá. Umas duzentas casas, de pedra cinza, encostadas na montanha, com as chaminés soltando fumaça fina. Os túneis embaixo, onde os escravos tinham esperado o barco para Alacrya, tinham sido fechados pela Mica depois da batalha contra o Uto. Agora eram só uma parede de pedra lisa na encosta, com um nome que ninguém sabia quem tinha gravado: LIVRE.
+
+A casa da Tia Marrow era na última rua. A que subia o morro.
+
+O Arthur foi a pé. Com a Orla do lado, que tinha pedido para vir. Com o Slayer atrás. E com a caixa.
+
+A caixa era de madeira clara. Pequena. O capítulo verde tinha feito. Dentro tinha a farda da Tia, dobrada. A lança dela, partida ao meio, com as duas metades amarradas com fita. Um pente de osso que estava no bolso dela. E a carta.
+
+O caixão vinha atrás, carregado por quatro soldados da Orla, devagar.
+
+A mãe da Tia abriu a porta antes de eles baterem. Tinha visto da janela. Uma mulher magra, de rosto vermelho de frio, com as mãos de quem trabalha com lã. Atrás dela, na porta, dois meninos. Um de uns oito anos. Um de uns cinco. Os dois com o mesmo cabelo castanho da Tia.
+
+A mãe olhou para o caixão.
+
+Depois para o Arthur.
+
+Não chorou. Ainda não. Ficou olhando, segurando o batente da porta.
+
+**Mãe da Tia:**
+
+— Ela não sabia ler direito, senhor. Eu também não. Disseram que veio uma carta.
+
+**Arthur:**
+
+— Veio.
+
+**Mãe da Tia:**
+
+— Eu não vou conseguir ler.
+
+**Arthur:**
+
+— Eu leio.
+
+Ela abriu a porta.
+
+### A carta
+
+A casa tinha um cômodo só. Uma mesa. Um fogão. Duas camas. Uma roda de fiar no canto, com lã cinza ainda presa nela. Na parede, um desenho a carvão de uma moça de cabelo castanho, de farda, com uma lança. Malfeito. Um desenho de criança.
+
+**Mãe da Tia:**
+
+— O pequeno fez. Quando ela se alistou.
+
+O Arthur sentou na cadeira que ela ofereceu. A Orla ficou de pé, na porta. O Slayer ficou do lado de fora, encostado na parede da casa, de costas para a rua. Os dois meninos sentaram na cama, um do lado do outro, olhando para o Arthur com os olhos enormes.
+
+O Arthur abriu a carta.
+
+Tinha escrito ela na nave, de madrugada, três dias antes. Tinha escrito nove. Uma para cada família. Cada uma diferente. Tinha levado a noite inteira e mais metade da manhã, e tinha rasgado mais folhas do que tinha usado. A da Tia ele tinha reescrito seis vezes.
+
+Leu devagar.
+
+Leu que a Tia Marrow, dezoito anos, de Ashber, tinha se alistado na guarda do refúgio quatro meses antes da invasão, e que no primeiro dia ela não sabia segurar a lança direito. Que a sargento Orla tinha dito para ela que ela segurava a lança como quem segura uma vassoura, e que a Tia tinha respondido que vassoura ela sabia usar muito bem, obrigada.
+
+Os dois meninos riram. Baixinho. O maior tapou a boca do menor.
+
+Leu que a Tia fazia sopa às terças, na cozinha do refúgio, com muito alho, e que um menino que estava dormindo no convés quatro de uma nave, e que tinha acordado depois que ela morreu, lembrava do gosto.
+
+Leu que, na manhã da invasão, quando as coisas sem rosto subiram a muralha do castelo, sessenta soldados sem nenhum poder de outro mundo seguraram a muralha. Que a Tia estava na ponta esquerda. Que ela não correu. Que ela gritou para os outros "lutem mal", porque era o que a sargento tinha mandado, para confundir as criaturas que copiavam os movimentos, e que ela lutou tão mal, tão desajeitado, tão sem nenhuma técnica, que três das criaturas não conseguiram copiar ela e caíram da muralha.
+
+E leu que, quando uma das criaturas puxou ela, ela estava segurando a muralha com uma mão e a lança com a outra. E que não soltou a lança.
+
+O Arthur parou.
+
+A mãe da Tia estava chorando. Sem barulho. As lágrimas descendo pelo rosto vermelho. Os dois meninos estavam olhando para ela, sem saber o que fazer.
+
+O Arthur leu a última linha.
+
+**Arthur:**
+
+— "Ela segurou. Ela e mais cinquenta e nove. Seguraram até o socorro chegar. Se não fosse por eles, uma menina de onze anos que estava numa torre atrás da muralha não teria tido tempo de atirar a flecha que salvou o vale. Essa menina é a minha irmã. Eu devo a vida dela à sua filha. E não tenho como pagar. Arthur Leywin."
+
+Ele dobrou a carta. Pôs na mesa. Na frente da mãe.
+
+A mãe da Tia ficou olhando para a carta um tempo muito comprido.
+
+Depois olhou para os meninos.
+
+**Mãe da Tia:**
+
+— Vocês ouviram?
+
+Os dois fizeram que sim.
+
+**Mãe da Tia:**
+
+— Vocês vão lembrar?
+
+Os dois fizeram que sim de novo.
+
+**Mãe da Tia:**
+
+— Então está pago, senhor.
+
+O Arthur abriu a boca. Fechou.
+
+**Mãe da Tia:**
+
+— Ela não ia querer que o senhor ficasse devendo. Ela odiava dever. Uma vez ela pegou um pão fiado na padaria e voltou três vezes no mesmo dia para pagar porque não conseguia dormir.
+
+Ela pegou a carta. Segurou contra o peito.
+
+**Mãe da Tia:**
+
+— Os meninos vão lembrar. E alguém vai ler isso para eles toda vez que eles esquecerem. Está pago.
+
+Do lado de fora, encostado na parede, o Slayer não se mexeu.
+
+Mas, quando o Arthur saiu da casa, uma hora depois, com a Orla do lado e o rosto molhado, o Slayer estava segurando uma coisa na mão. Um pedaço de madeira. Pequeno. Esculpido. Com uma faca que ninguém nunca tinha visto ele usar.
+
+Uma lança. Do tamanho de um dedo.
+
+Ele entregou para o menino de cinco anos, que tinha vindo até a porta atrás do Arthur.
+
+E foi embora sem dizer nada.
+
+### Os outros oito
+
+O Arthur entregou as outras oito cartas nos três dias seguintes.
+
+O pai do Bren Hollis, em Etistin, era um carpinteiro de mãos grandes que não disse nada a visita inteira. Só pegou a flauta do filho, que tinha vindo na caixa, e ficou girando ela entre os dedos. No fim, quando o Arthur levantou para ir embora, ele levantou a flauta até a boca e tocou três notas. Erradas. Desafinadas.
+
+**Pai do Bren:**
+
+— Ele tocava mal porque aprendeu comigo. Eu toco pior.
+
+E riu. E chorou. As duas coisas ao mesmo tempo.
+
+A vila dos irmãos Varrick tinha nome. Pedracorrida. Onze casas e um poço. A mãe era uma mulher muito velha, quase cega, que recebeu os dois caixões na porta e pôs a mão em cima de cada um. Primeiro um. Depois o outro. Como quem confere se os dois filhos voltaram para casa na hora do jantar.
+
+Depois deu um copo de leite para o Arthur.
+
+O Arthur aceitou.
+
+Os outros cinco foram para cinco lugares diferentes. Uma fazenda perto de Maybur. Uma rua de pescadores no sul. Um quartel, porque a família de um deles era o próprio exército, e ele não tinha mais ninguém. Uma casa grande, de gente rica, onde o pai recebeu a carta sem abrir e fechou a porta, e a mãe saiu pela porta dos fundos meia hora depois, correndo atrás da Infinity, e pediu para o Arthur ler para ela, sozinha, no jardim. E uma casa vazia, porque a família do último tinha morrido na primeira invasão, a de trinta e dois navios, e ele tinha se alistado no refúgio para não ficar sozinho.
+
+O Arthur leu essa carta também. Em voz alta. Na frente da casa vazia. Para ninguém.
+
+A Orla ficou do lado. O Slayer, atrás.
+
+Quando ele terminou, a Orla pegou a carta da mão dele, dobrou, e pôs embaixo de uma pedra na soleira da porta.
+
+**Orla:**
+
+— Alguém vai passar. Alguém sempre passa.
+
+No terceiro dia à noite, na ponte da Infinity, voltando para Etistin, o Arthur sentou na cadeira de comando e ficou olhando a mão. A direita. A marca escura. Os veios de prata.
+
+Não estavam quentes. Não estavam frios. Estavam quietos.
+
+O Slayer ficou atrás dele a noite inteira.
+
+Não disse nada.
+
+Não precisava.
+
+<!-- fim do capítulo 112 -->
+
+## Capítulo 113 — O julgamento
+
+### A noite antes
+
+Na noite antes do julgamento, a Kathyln desceu ao convés nove.
+
+Sozinha. Quer dizer, com o Rourke até a porta do elevador, e com dois Custodes no corredor, e com o Arthur sabendo, porque ela tinha pedido a ele. Mas sozinha na frente da cela.
+
+O Blaine estava sentado no banco de metal. Quando viu a filha do outro lado da parede de energia azul, levantou tão depressa que bateu o joelho na beira do banco.
+
+**Blaine:**
+
+— Kathyln.
+
+**Kathyln:**
+
+— Pai.
+
+Ficaram assim um tempo. Ela de pé, de farda. Ele de pé, de roupa de prisioneiro. A parede azul zumbindo entre os dois.
+
+**Blaine:**
+
+— Eles vão me matar amanhã?
+
+**Kathyln:**
+
+— Eu não sei.
+
+**Blaine:**
+
+— Você vai falar?
+
+**Kathyln:**
+
+— Vou.
+
+**Blaine:**
+
+— O que você vai dizer?
+
+A Kathyln pensou. Muito tempo.
+
+**Kathyln:**
+
+— Eu vim aqui para descobrir.
+
+Ela sentou no chão do corredor. De pernas cruzadas. Na frente da cela. Do jeito que sentava no tapete do quarto dele quando tinha seis anos e ele lia relatório de guerra em voz alta porque ela gostava do som da voz dele e não do que ele lia.
+
+O Blaine olhou para ela. E sentou também. Do lado de dentro. No chão. De pernas cruzadas.
+
+**Kathyln:**
+
+— Por que você não me contou? Das cartas. Do desenho do quarto do Curtis. Por que você não contou para ninguém?
+
+**Blaine:**
+
+— Porque contar era admitir que eu não conseguia proteger vocês. E um rei que não consegue proteger os próprios filhos... eu achei que não era rei.
+
+**Kathyln:**
+
+— E um rei que entrega a cidade para proteger os filhos é o quê?
+
+O Blaine não respondeu.
+
+Ficaram calados. Os Custodes no fundo do corredor não se mexiam. O zumbido da parede de energia era o único barulho.
+
+**Kathyln:**
+
+— O Curtis está fazendo pão.
+
+O Blaine piscou.
+
+**Blaine:**
+
+— O quê?
+
+**Kathyln:**
+
+— Na padaria da senhora Hennet. Na rua do portão oeste. Ele usa avental. Ela manda nele. Ele diz "sim, senhora".
+
+O Blaine ficou olhando para ela. E alguma coisa no rosto dele se desfez. Ele riu. E o riso virou outra coisa no meio. E ele pôs a mão na boca.
+
+**Blaine:**
+
+— O Curtis nunca disse "sim, senhora" para ninguém na vida.
+
+**Kathyln:**
+
+— Agora diz. Todo dia. Umas quarenta vezes.
+
+Ela levantou. Bateu a poeira da farda.
+
+**Kathyln:**
+
+— Eu já sei o que eu vou dizer amanhã, pai.
+
+**Blaine:**
+
+— O quê?
+
+**Kathyln:**
+
+— Você vai ouvir amanhã.
+
+E foi embora.
+
+### A sala do conselho
+
+O julgamento do rei Blaine Glayder começou às dez da manhã do quinto dia, na sala do conselho do palácio de Etistin.
+
+A mesma sala onde, duas semanas antes, o Blaine tinha perguntado três vezes onde a nave ia estar.
+
+A mesa comprida tinha sido tirada. No lugar dela, três cadeiras altas, numa plataforma de madeira, de frente para a porta. A do meio era do Virion. A da esquerda, do rei Alduin Eralith, de Elenoir. A da direita estava vazia, porque o representante de Darv era o Rahdeas, e o Rahdeas estava no convés nove de uma nave em cima da cidade. A Mica tinha sido chamada para ocupar o lugar. Ela tinha recusado.
+
+**Mica:**
+
+— Eu sou Lança. Lança não julga. Lança obedece. A Mica fica de pé.
+
+E ficou de pé. Do lado da cadeira vazia. Com o martelo apoiado no chão.
+
+Do lado direito da sala, as Lanças. A Varay, de branco. O Bairon, de vermelho, ainda pálido do esforço da rua. A Aya. A Alea. E o Aldir, de pé atrás das três cadeiras, os três olhos abertos, sem dizer nada, porque um asura não tinha voto em julgamento de homem, mas o Virion tinha pedido que ele estivesse ali.
+
+Do lado esquerdo, a Baluarte. O Arthur, como general das forças de Dicathen, com o broche de prata dos três reinos no peito. O Slayer atrás dele. O Jin-Woo, encostado na parede, porque tinha sido ele quem tinha lido a mente do Blaine, e ia ter que dizer o que viu. E o Price, que não tinha nada a dizer, mas que o Arthur quis do lado, porque o Price sabia ficar quieto de um jeito que acalmava todo mundo em volta.
+
+No fundo da sala, de pé, perto da porta, a rainha Priscilla. De preto. Sem coroa. Com a Kathyln de um lado, de farda cinza da QUEBEC, e o Curtis do outro, de roupa de corte, com farinha ainda embaixo das unhas.
+
+E na frente das três cadeiras, no meio da sala, sozinho, numa cadeira de madeira simples, o Blaine.
+
+Dois Custodes do lado dele. Dourados. De lança. Parados.
+
+Ele estava mais magro. A barba por fazer. A roupa era a mesma que ele usava quando foi levado para o convés nove, só que lavada. Ele não olhou para ninguém. Olhou para o chão, a um metro dos pés dele. O tempo inteiro.
+
+O Virion bateu na mesa uma vez. Com a mão aberta.
+
+**Virion:**
+
+— Blaine Glayder. Rei de Sapin. Você está diante do conselho dos três reinos de Dicathen, acusado de traição. De ter combinado com o inimigo a entrega da cidade de Etistin. De ter prometido abrir o portão oeste para o exército de Alacrya, durante a terceira onda da invasão, em troca do trono de Sapin sob o Agrona, e da vida dos seus filhos.
+
+O Blaine não levantou os olhos.
+
+**Virion:**
+
+— Você entende a acusação?
+
+**Blaine:**
+
+— Entendo.
+
+**Virion:**
+
+— Você nega?
+
+O Blaine demorou.
+
+**Blaine:**
+
+— Não.
+
+### O que o Monarca viu
+
+O Jin-Woo falou primeiro.
+
+Não andou até o meio da sala. Falou de onde estava, encostado na parede, com os braços cruzados. A voz baixa, sem pressa.
+
+**Sung Jin-Woo:**
+
+— Eu entrei na cabeça dele na noite em que ele confessou. Na cozinha dos criados. Dois dedos na testa. Uns quarenta segundos.
+
+**Rei Alduin:**
+
+— E o que você viu?
+
+**Sung Jin-Woo:**
+
+— Medo.
+
+Ele disse a palavra simples. Sem enfeite.
+
+**Sung Jin-Woo:**
+
+— A primeira carta chegou onze semanas antes da invasão. Por um mercador de seda que fazia a rota de Etistin até as ilhas do sul. O mercador não sabia o que estava levando. Eu também olhei a cabeça dele depois. Ele achava que era carta de amor.
+
+Alguém na sala riu. Baixo. Nervoso. Parou.
+
+**Sung Jin-Woo:**
+
+— A carta dizia que Dicathen ia cair. Que não tinha jeito. Que a nave da Baluarte era forte, mas era uma só, e não podia estar em todo lugar ao mesmo tempo. Que o Agrona ia tomar o continente inteiro, cidade por cidade. E que quem ajudasse ia continuar vivo. Quem não ajudasse, não ia. Junto com a carta, tinha um desenho.
+
+**Virion:**
+
+— Que desenho?
+
+O Jin-Woo olhou para o Blaine. O Blaine fechou os olhos.
+
+**Sung Jin-Woo:**
+
+— Do quarto do príncipe Curtis. Visto de dentro. Com a cama, a mesa, a espada na parede. Feito por alguém que tinha estado lá. E uma linha embaixo. "Nós sabemos onde eles dormem."
+
+A sala inteira ficou quieta.
+
+No fundo, perto da porta, o Curtis ficou branco.
+
+**Sung Jin-Woo:**
+
+— Depois disso, as cartas foram ficando mais exigentes. Primeiro só informação. Quantos soldados na muralha. Onde ficava o paiol. Depois o que a Baluarte fazia. Onde a nave pousava. Por quanto tempo. E, nas últimas, o portão. A troca. O portão oeste na terceira onda, e em troca o trono e os dois filhos. Vivos. Num castelo em Alacrya, longe da guerra.
+
+**Rei Alduin:**
+
+— E ele aceitou.
+
+**Sung Jin-Woo:**
+
+— Ele aceitou na sétima carta. Ele escreveu a resposta quatro vezes antes de mandar. Eu vi as quatro. Na primeira, ele recusava. Na segunda, ele pedia mais tempo. Na terceira, ele aceitava, mas pedia que poupassem a cidade. Na quarta, ele só aceitava.
+
+O Jin-Woo descruzou os braços.
+
+**Sung Jin-Woo:**
+
+— Ele não fez isso por ouro. Nem por poder. Eu procurei. Tem um pouco de vontade de continuar sendo rei ali dentro, sim. Qualquer rei tem. Mas o resto, quase tudo, é medo de chegar de noite no quarto do filho e encontrar a cama vazia.
+
+Ele voltou a cruzar os braços.
+
+**Sung Jin-Woo:**
+
+— Isso não é defesa. Eu não estou defendendo. Eu estou dizendo o que eu vi. Vocês pediram.
+
+E ficou quieto.
+
+
+### O general
+
+Depois do Jin-Woo, o Virion chamou o Arthur.
+
+O Arthur não andou até o meio da sala. Ficou onde estava, de pé, com o Slayer atrás.
+
+**Virion:**
+
+— General. A armadilha do portão oeste foi sua?
+
+**Arthur:**
+
+— Foi de muita gente. A ideia de usar a traição foi minha. O Monarca escreveu a resposta falsa com a letra do rei. O criado levou a carta sem saber. O capitão Price fez o plano das posições. O mestre de preto segurou a rua. A senhora Hennet cantou para as crianças. Os soldados da muralha fecharam o portão quando a coluna entrou. Foi de todo mundo.
+
+**Rei Alduin:**
+
+— Mas a decisão de deixar o portão abrir foi sua.
+
+**Arthur:**
+
+— Foi.
+
+**Rei Alduin:**
+
+— Sabendo que cinco mil soldados iam entrar na cidade.
+
+**Arthur:**
+
+— Sabendo.
+
+O Alduin ficou olhando para ele. O pai da Tessia. Um homem que o Arthur tinha conhecido como rei antes de conhecer como pai de alguém.
+
+**Rei Alduin:**
+
+— E se a rua não tivesse segurado?
+
+O Arthur não desviou o olhar.
+
+**Arthur:**
+
+— Aí o erro teria sido meu. Não do rei. Ele ia abrir o portão de qualquer jeito. Eu só escolhi em que hora, e quem ia estar esperando do outro lado. Se a rua não segurasse, eu ia estar aqui, nessa sala, numa cadeira de madeira, no lugar dele. E eu ia aceitar.
+
+A sala ficou quieta.
+
+O Alduin olhou para o Virion. O Virion não disse nada.
+
+O Aldir, de pé atrás das três cadeiras, inclinou a cabeça. Um pouco. Os três olhos fixos no Arthur. Como quem confirma uma coisa que já desconfiava.
+
+**Virion:**
+
+— Obrigado, general.
+
+### A rainha
+
+O Virion chamou a Priscilla.
+
+Ela atravessou a sala. Devagar. De preto. Parou do lado do Blaine. Não olhou para ele. Olhou para as três cadeiras.
+
+**Virion:**
+
+— Rainha Priscilla. Você sabia?
+
+**Priscilla:**
+
+— Eu soube na quinta carta. Achei no escritório dele, embaixo de um livro de contas. Eu li. Eu queimei. Eu achei que, se eu queimasse, acabava. Que ele ia ver que eu sabia e ia parar.
+
+**Virion:**
+
+— E ele parou?
+
+**Priscilla:**
+
+— Não. Ele passou a esconder melhor. Eu passei a procurar melhor. Achei a sexta. Queimei. Achei a sétima. A da resposta. Essa eu não queimei. Essa eu guardei para levar ao senhor.
+
+Ela tirou um papel dobrado de dentro do vestido. Velho. Amassado. Com um lacre preto partido.
+
+**Priscilla:**
+
+— Na noite em que eu ia levar, a minha filha me viu queimando as outras na lareira da cozinha. E foi falar com o general antes de mim.
+
+No fundo da sala, a Kathyln baixou os olhos.
+
+**Priscilla:**
+
+— E eu agradeço a ela por isso todos os dias desde então. Porque se fosse eu levando a carta, eu teria levado ao senhor, comandante, e o senhor teria prendido o meu marido, e a cidade teria fechado o portão, e o Agrona teria mandado a terceira onda para outro lugar. Para Telmore. Para Kalberk. Para alguma cidade sem nave e sem armadilha. E lá não teria rua cheia de Space Marine esperando.
+
+Ela entregou a carta ao Virion.
+
+**Priscilla:**
+
+— A minha filha não denunciou o pai. A minha filha deu ao general a chance de usar a traição do pai contra o inimigo. São coisas diferentes. Eu quero que isso fique escrito.
+
+O Virion pegou a carta. Olhou para o Alduin. O Alduin fez que sim.
+
+**Virion:**
+
+— Vai ficar escrito.
+
+### A princesa
+
+A Kathyln não esperou ser chamada.
+
+Andou do fundo da sala até o meio. Parou do lado da mãe. De farda cinza. Com o emblema da QUEBEC no ombro. Com a coroa do pai na mão, a prata fina, as três pedras azuis.
+
+O Blaine levantou os olhos do chão pela primeira vez.
+
+Olhou para a filha.
+
+A Kathyln não olhou para ele. Olhou para o Virion.
+
+**Kathyln:**
+
+— Eu peço a palavra, comandante.
+
+**Virion:**
+
+— Você tem.
+
+**Kathyln:**
+
+— Eu não vou pedir que perdoem o meu pai. Ele ia abrir o portão. Se a armadilha não tivesse existido, onze mil pessoas do lado oeste da cidade teriam morrido dormindo. A senhora Hennet. As crianças do salão. Os soldados da muralha. Ele sabia disso. Ele escreveu a quarta resposta sabendo disso.
+
+Ela respirou.
+
+**Kathyln:**
+
+— Eu passei seis horas dentro de uma parede de pedra em Vildorial com um sargento que tem uma filha da minha idade num mundo que ele nunca mais vai ver. E ele continua lutando por um mundo que não é o dele. Por gente que ele não conhece. Por mim, que ele mal conhecia. E o meu pai, que nasceu aqui, que foi coroado aqui, que jurou proteger essa cidade, ia entregar ela.
+
+A voz dela não tremeu.
+
+**Kathyln:**
+
+— Então eu não vou pedir perdão.
+
+Ela virou. Pela primeira vez. Para o Blaine.
+
+**Kathyln:**
+
+— Eu vou pedir que ele viva.
+
+O Blaine ficou olhando para ela.
+
+**Kathyln:**
+
+— Não por ele. Por mim. Porque eu não quero ter que contar para os meus filhos, um dia, que o avô deles foi enforcado na praça de Etistin. Eu quero contar que ele errou. Que ele teve medo. Que ele escolheu errado por medo. E que a gente não matou ele, porque a gente não é o Agrona. A gente não queima quem está de mão levantada.
+
+Ela olhou para o Arthur. Por um segundo.
+
+O Arthur lembrou do morro. Dos oitocentos e onze. Dos braços para cima.
+
+**Kathyln:**
+
+— O meu pai está de mão levantada desde a noite da cozinha. Ele disse tudo. Ele não fugiu. Ele não mentiu para o Monarca. Ele entregou a coroa para a minha mãe com a própria mão.
+
+Ela levantou a coroa. Mostrou para as três cadeiras.
+
+**Kathyln:**
+
+— Eu peço que ele viva. Preso. Para sempre, se for preciso. Mas vivo.
+
+E voltou para o fundo da sala, sem esperar resposta.
+
+O Blaine, na cadeira, pôs o rosto nas mãos.
+
+### O que o Blaine disse
+
+O Virion deixou a sala em silêncio muito tempo.
+
+Depois falou para o Blaine.
+
+**Virion:**
+
+— Você quer dizer alguma coisa?
+
+O Blaine tirou as mãos do rosto. Os olhos vermelhos. Levantou a cabeça. E olhou, não para o Virion, não para a filha, mas para o Arthur.
+
+**Blaine:**
+
+— Uma coisa. Não é defesa. É informação.
+
+**Virion:**
+
+— Diga.
+
+**Blaine:**
+
+— As cartas. As últimas três. Elas perguntavam muito da nave. Onde ela ia estar. Por quanto tempo. Eu achei que era para eles evitarem a nave. Para atacar onde ela não estivesse.
+
+Ele engoliu.
+
+**Blaine:**
+
+— Mas a última carta não perguntava onde a nave ia estar durante a invasão. Perguntava onde ela ia estar logo DEPOIS. Se ela ia ficar em Etistin depois de derrotar a frota. Se ia voltar para o vale. Por quanto tempo. E se o menino ia com ela.
+
+O Arthur ficou parado.
+
+**Blaine:**
+
+— Eu não sabia de que menino eles estavam falando. Eu respondi que não sabia. Eu juro que respondi que não sabia.
+
+O Jin-Woo, na parede, fez que sim com a cabeça. Uma vez. Para o Virion. Era verdade.
+
+**Blaine:**
+
+— Mas eles queriam saber do menino, general. Não da cidade. A cidade era a isca. Eu achei que eu estava vendendo a cidade para salvar os meus filhos. E o tempo inteiro eu estava só ajudando a montar uma armadilha para um menino que eu nunca vi.
+
+Ele baixou a cabeça de novo.
+
+**Blaine:**
+
+— Eu queria que o senhor soubesse disso. Que eu nem fui um traidor importante. Eu fui um traidor que serviu de distração.
+
+O Arthur não respondeu.
+
+Mas atrás dele, o Slayer deu um passo para a frente. Um só. E ficou do lado do Arthur, em vez de atrás.
+
+O Arthur entendeu. O Slayer estava dizendo, do jeito dele: eu ouvi. Eu entendi. E eu estou aqui.
+
+### A sentença
+
+O conselho saiu da sala por uma hora.
+
+Quando voltou, o Virion leu a sentença de pé.
+
+**Virion:**
+
+— Blaine Glayder perde a coroa de Sapin, o título de rei e todos os títulos que vierem com ele. Ele não morre. Ele vai ficar preso pelo tempo que o conselho dos três reinos decidir. A prisão vai ser num lugar de onde o Agrona não possa tirar ele e onde ele não possa ser usado de novo. O general Leywin ofereceu um lugar.
+
+Ele olhou para o Arthur.
+
+**Arthur:**
+
+— O convés nove da Infinity. Onde ele está agora. Com os Custodes na porta. E com a condição de que a família possa visitar.
+
+**Virion:**
+
+— Aceito.
+
+Ele virou para o fundo da sala.
+
+**Virion:**
+
+— A rainha Priscilla fica como regente de Sapin até que o conselho decida a sucessão. A coroa fica com a princesa Kathyln, que a guarda até lá. Não usa. Guarda.
+
+A Kathyln apertou a coroa na mão.
+
+No canto da sala, a Mica, de pé do lado da cadeira vazia de Darv, bateu o cabo do martelo no chão. Uma vez. Não era permitido. Ninguém disse nada. Depois a Varay, do outro lado, fez que sim com a cabeça. Depois a Aya. Depois o Bairon, que mal conseguia ficar de pé, se endireitou contra a parede.
+
+O Virion esperou o silêncio voltar.
+
+**Virion:**
+
+— Está encerrado.
+
+E bateu na mesa uma vez. Com a mão aberta.
+
+Os dois Custodes pegaram o Blaine pelos braços. Com cuidado. Ele levantou sozinho. Andou entre os dois até a porta.
+
+Quando passou pelo fundo da sala, parou. Um segundo.
+
+A Priscilla não olhou para ele. O Curtis olhou para o chão.
+
+A Kathyln olhou.
+
+Os dois ficaram se olhando um tempo. Pai e filha. Ele, de roupa lavada de prisioneiro. Ela, de farda cinza, com a coroa dele na mão.
+
+**Blaine:**
+
+— Obrigado.
+
+**Kathyln:**
+
+— Não agradece. Vive.
+
+O Blaine fez que sim.
+
+E foi.
+
+No corredor, o sargento Rourke estava encostado na parede. Quando o Blaine passou entre os Custodes, o Rourke se endireitou. Não bateu continência. Não disse nada. Só ficou reto. Até ele passar.
+
+Depois voltou a se encostar na parede. E esperou a Kathyln sair.
+
+Ela saiu cinco minutos depois. Com os olhos vermelhos e a coroa na mão.
+
+**Rourke:**
+
+— Barra de papelão?
+
+**Kathyln:**
+
+— Por favor.
+
+Ele tirou uma do bolso. Partiu ao meio. Deu metade para ela.
+
+Os dois sentaram no terceiro degrau da escada dos criados, o que rangia, e comeram em silêncio.
+
+### O que vem depois
+
+Naquela tarde, na ponte da Infinity, o Price desenhou um mapa na mesa nova do Shockwave. Com giz. O Shockwave não gostou. Não disse nada.
+
+**Price:**
+
+— Vamos pôr na mesa o que o rei disse. As cartas não queriam saber da cidade. Queriam saber da nave depois da cidade. E do menino.
+
+**Jin-Woo:**
+
+— Eu segui o mercador de seda. Ele levava as cartas até uma casa de comércio em Telmore. Da casa de comércio, alguém levava para um barco de pesca. Do barco, para as ilhas. Catorze pessoas na corrente. Os Custodes prenderam onze ontem à noite. Três fugiram para o mar antes.
+
+**Price:**
+
+— Então o Agrona tem olho em Dicathen ainda.
+
+**Jin-Woo:**
+
+— Tem menos olho do que tinha. Mas tem.
+
+O Arthur estava olhando para o mapa de giz. Para o vale. Para Etistin. Para a linha entre os dois.
+
+**Arthur:**
+
+— Ele vai tentar de novo pelo Elijah.
+
+**Price:**
+
+— Vai. Mas não do mesmo jeito. Ele perdeu a Viessa, o Dragoth, setecentas criaturas e uma frota. Ele não vai repetir. Ele vai esperar. E vai procurar outra brecha.
+
+**Arthur:**
+
+— Então a gente não dá brecha.
+
+Ele olhou para o Slayer. O Slayer, atrás dele, não se mexeu. Mas o Arthur sabia a resposta. Era a mesma de sempre.
+
+**Arthur:**
+
+— O Elijah fica na nave. A nave fica comigo. Eu fico com a nave. Para onde a gente for, ele vai.
+
+**Price:**
+
+— E a menina?
+
+**Arthur:**
+
+— A Ellie também. A promessa foi cumprida. Ela vai para a guerra. Mas a guerra dela é aqui. Do meu lado. Do lado dele.
+
+O Price riscou o giz. Fez um círculo em volta da nave desenhada no mapa.
+
+**Price:**
+
+— Casa cheia. De novo.
+
+**Arthur:**
+
+— Sempre.
+
+### O avental
+
+O Curtis achou o Arthur na rampa da nave, à noite, com o avental ainda amarrado na cintura.
+
+**Curtis:**
+
+— Eu queria pedir uma coisa.
+
+**Arthur:**
+
+— Pede.
+
+**Curtis:**
+
+— Eu queria entrar numa equipe. Da Baluarte. Como a Kathyln. Não agora. Quando a senhora Hennet disser que chega.
+
+O Arthur olhou para ele. Para o avental. Para a farinha embaixo das unhas.
+
+**Arthur:**
+
+— Por quê?
+
+O Curtis demorou.
+
+**Curtis:**
+
+— Porque eu prometi ficar numa porta e não fiquei. E alguém ficou no meu lugar. Eu quero aprender a ser o tipo de pessoa que fica. E eu acho que, aqui, ninguém aprende isso melhor do que vocês.
+
+O Arthur pensou no Kael Varn sem espada. Na Orla na muralha. No Laço no beiral. No Slayer, um passo atrás dele, todo dia, havia mais tempo do que ele conseguia contar.
+
+**Arthur:**
+
+— Fala com o Price.
+
+**Curtis:**
+
+— Ele vai dizer não?
+
+**Arthur:**
+
+— Ele vai te perguntar quantas vezes você queimou o pão essa semana. Diz a verdade.
+
+**Curtis:**
+
+— Sete.
+
+**Arthur:**
+
+— Então diz sete.
+
+O Curtis riu. Foi embora pela rampa, na direção da cidade, com o avental balançando.
+
+O Arthur ficou olhando ele ir.
+
+Atrás dele, o Slayer falou.
+
+**Doom Slayer:**
+
+— Ele volta.
+
+**Arthur:**
+
+— Para a padaria?
+
+**Doom Slayer:**
+
+— Para a porta.
+
+O Arthur virou.
+
+O Slayer já estava olhando para outro lugar.
+
+<!-- fim do capítulo 113 -->
+
+## Capítulo 114 — A carta de Sehz-Clar
+
+### A praia
+
+O Cylrit apareceu no nono dia depois da invasão, às duas da manhã, na praia ao sul de Etistin.
+
+Ninguém viu o corte abrir. Só viram o Cylrit já do lado de cá, de pé na areia, com a armadura escura molhada até o joelho de onda, e o corte fechando atrás dele como uma boca.
+
+Quem viu primeiro foi uma sentinela da 141, num posto em cima das dunas. A sentinela apontou o fuzil. O Cylrit levantou as duas mãos. Devagar. E disse uma palavra.
+
+**Cylrit:**
+
+— General.
+
+A sentinela chamou pelo rádio. O rádio chamou a ponte. A ponte chamou o Arthur.
+
+Doze minutos depois, o Arthur estava na praia.
+
+O Slayer do lado. O Ampulheta, de máscara cinza, dois passos atrás, que tinha descido da nave sem ninguém chamar. E o Jin-Woo, que não estava em lugar nenhum e depois estava na sombra de uma duna, de braços cruzados.
+
+O Cylrit olhou os quatro. Ficou mais tempo no Ampulheta.
+
+**Cylrit:**
+
+— Eu não conheço esse.
+
+**Ampulheta:**
+
+— Não. Não conhece.
+
+O Cylrit esperou mais alguma coisa. Não veio.
+
+Ele tirou um envelope de dentro da armadura. Grosso. Lacrado com cera cinza, sem marca. Estendeu para o Arthur.
+
+O Slayer pegou antes.
+
+Olhou o envelope. Virou. Cheirou. Passou o polegar pelo lacre. E entregou para o Arthur.
+
+**Cylrit:**
+
+— Ela disse que você ia fazer isso.
+
+**Doom Slayer:**
+
+— Ela acertou.
+
+**Cylrit:**
+
+— Ela acerta quase tudo. Por isso está viva.
+
+O Arthur quebrou o lacre.
+
+Dentro tinha seis folhas de papel, dobradas em três. Letra pequena, reta, apertada, de quem estava escrevendo com pressa e com medo de alguém entrar na sala. Sem assinatura. Sem nome nenhum. Nem no começo. Nem no fim.
+
+O Arthur não precisava de nome.
+
+Ele leu em voz alta. Na praia. Para os quatro. Com o Cylrit escutando também, de pé na areia, de mãos ainda meio levantadas, como se ninguém tivesse dito que ele podia baixar.
+
+### A primeira folha
+
+"General.
+
+Escrevo porque o senhor precisa saber o que aconteceu do lado de cá. E porque ninguém do lado de cá vai contar.
+
+A Viessa caiu no meio do anel de trezentos metros, no vale de Truacia, às nove e trinta e três da manhã do dia de Etistin. Os magos de carne que estavam em volta do anel disseram que ela atravessou o corte de costas, com os braços abertos, como quem é puxada por uma corda. E que tinha uma flecha no peito. Uma flecha comprida, de madeira clara, com a ponta de um metal vermelho que ninguém do lado de cá já tinha visto.
+
+A ponta estava pegando fogo. Dentro dela. Dentro do núcleo.
+
+Eles tentaram apagar. Água. Gelo. Mana. Três magos de cura da casa de Truacia. Nada apagou. O fogo vermelho não queimava como fogo de mana. Queimava como se tivesse raiva. Como se o metal soubesse em quem estava e não quisesse sair.
+
+A Viessa durou três horas.
+
+Não falou nada nas três horas. Só olhava para cima. Para o lugar onde o anel tinha fechado.
+
+Quando ela morreu, a ponta de metal vermelho continuou acesa mais um dia inteiro. Depois apagou sozinha. Eles tiraram do corpo. Levaram para Taegrin Caelum.
+
+Ele está com ela agora. A ponta. Numa caixa de vidro, na sala dele. Ele olha para ela às vezes.
+
+Ninguém sabe o que ele pensa quando olha."
+
+O Arthur parou.
+
+O Slayer, do lado dele, estava muito quieto.
+
+O Arthur sabia o que era a ponta. Argent. O metal do Slayer. Do inferno que o Slayer tinha atravessado, em outro mundo, há mais tempo do que qualquer pessoa ali conseguia imaginar. O Arthur tinha levado aquela flecha para a Ellie no aniversário dela, embrulhada num pano. "Essa é para quando não tiver outra coisa." Uma flecha só. Para o dia em que nada mais funcionasse.
+
+E agora estava numa caixa de vidro, na sala do Agrona.
+
+**Ampulheta:**
+
+— Ele vai estudar.
+
+**Doom Slayer:**
+
+— Vai.
+
+**Ampulheta:**
+
+— Isso te preocupa?
+
+O Slayer demorou.
+
+**Doom Slayer:**
+
+— Não.
+
+**Ampulheta:**
+
+— Por quê?
+
+**Doom Slayer:**
+
+— Porque Argent estuda de volta.
+
+Ninguém entendeu. O Slayer não explicou.
+
+O Arthur virou a folha.
+
+### A segunda folha
+
+"O Dragoth não voltou.
+
+O senhor sabe disso melhor do que eu. Escrevo só para dizer que ninguém em Vechor chorou por ele. Nem o Agrona. Quando contaram ao Agrona que o Dragoth tinha morrido com um corte só, depois de dar três socos num homem de verde que não caiu, o Agrona perguntou: 'Três?'. E quando disseram que sim, três, ele ficou calado um tempo. E depois disse: 'O Dragoth sempre foi generoso.'
+
+Foi tudo o que ele disse sobre o Dragoth.
+
+O Cadell voltou com a Melzri. A Melzri tinha as duas pernas quebradas, de uma pedra que fechou em volta dela num lugar onde não devia ter pedra. Ela está numa cama em Taegrin Caelum. Ela grita de noite. Não de dor. De raiva. Ela diz um nome. Mica. Ela diz que vai voltar por ela.
+
+O Cadell contou ao Agrona dos oitocentos homens que ele queimou na rua. Os que se renderam. Ele contou como quem conta uma coisa boa. O Agrona riu.
+
+Eu estava na sala.
+
+Eu não ri."
+
+O Arthur parou de novo.
+
+O Jin-Woo, na sombra da duna, descruzou os braços. E cruzou de novo.
+
+### A terceira e a quarta folha
+
+"Agora o que eu fiz.
+
+Ele me mandou para Etistin. O senhor deve ter estranhado não me ver lá. Eu estava. No mar. Ele me deu o comando da reserva. Cento e vinte e seis navios, atrás da terceira onda, para entrar na baía quando o portão abrisse e a cidade caísse.
+
+O portão abriu. A cidade não caiu.
+
+Eu vi do convés. Vi a coluna entrar na rua. Vi o portão fechar atrás dela. Vi a fumaça subir da rua inteira ao mesmo tempo. Ouvi o barulho das armas de vocês, um barulho que eu não conheço e que não esqueço. Vi o Cadell abrir o corte e ir embora com a Melzri, sem olhar para trás, sem mandar uma ordem para ninguém.
+
+E eu dei a ordem.
+
+Virar as velas. Voltar.
+
+Cento e vinte e seis navios. Mais de trinta mil homens. Metade estava ferida, de navios que eu recolhi na saída da baía. A outra metade não tinha lutado ainda. Se eu tivesse mandado eles para a baía, eles iam entrar no gelo da Lança de branco e no fogo do Lança de vermelho, e na rua que vocês fecharam. E iam morrer. Para nada. Para uma cidade que já não ia cair.
+
+Eu trouxe todos para casa.
+
+O Agrona me chamou de covarde na frente do conselho. Disse que eu tinha medo da nave. Que eu tinha perdido a coragem na sala embaixo da montanha. Tirou de mim o comando de qualquer coisa que flutue. Me mandou de volta para Sehz-Clar, para cuidar dos meus vales e das minhas cartas.
+
+Ele acha que me castigou.
+
+Trinta mil homens dormiram nas próprias camas na semana passada, general. Eu não me sinto castigada."
+
+O Arthur levantou os olhos do papel.
+
+O Cylrit estava olhando para o mar. O rosto dele não mudou. Mas a mão direita, do lado do corpo, estava fechada com força.
+
+**Arthur:**
+
+— Você estava lá. No navio dela.
+
+**Cylrit:**
+
+— Eu segurei o leme quando ela deu a ordem. O capitão não queria virar. Ele achava que ia ser enforcado.
+
+**Arthur:**
+
+— E o capitão?
+
+**Cylrit:**
+
+— Está vivo. Em casa. Com a mulher. Ele mandou um queijo para a minha mestra na semana passada.
+
+O Arthur quase riu.
+
+Depois leu a quarta folha.
+
+"No dia de Etistin, às nove e trinta e três da manhã, uma pedra negra rachou ao meio na sala sem janela de Taegrin Caelum.
+
+Eu não sei o que a pedra era. Ninguém sabe, a não ser ele. Ela ficava num suporte de prata, sozinha, numa sala onde só ele entra. Um dos servos viu a pedra rachada à tarde e foi contar. Eu estava no corredor quando ele contou.
+
+O Agrona ficou calado muito tempo.
+
+E depois riu.
+
+E disse uma frase que eu escrevo aqui exatamente como ouvi, porque eu passei a noite inteira tentando entender e não entendi:
+
+'Então a âncora escolheu. Melhor assim. Âncora que escolhe segura mais.'
+
+O senhor talvez entenda. Eu não entendo. Mas eu conheço aquele riso. É o riso de quando ele perde uma peça e descobre que a peça perdida valia mais do que ele achava."
+
+A praia ficou quieta.
+
+Só o barulho do mar.
+
+O Arthur sentiu a marca na palma direita ficar fria. Muito fria. Ele fechou a mão.
+
+O Ampulheta tirou a máscara.
+
+O Cylrit olhou para o rosto dele. E o Arthur viu, pela primeira vez, o Cylrit dar um passo para trás.
+
+**Cylrit:**
+
+— Indrath.
+
+**Kezess:**
+
+— Diga a ela que eu li junto. Ela vai entender o que isso quer dizer.
+
+O Cylrit não respondeu. Mas não deu mais nenhum passo para trás.
+
+### A quinta folha
+
+"Agora o que vem.
+
+Ele está recolhendo os exércitos. Não todos. Mas muitos. Das ilhas do sul. Da costa leste. Os que estavam esperando para a próxima frota. Estão voltando para Alacrya. Para dentro. Para perto de Taegrin Caelum.
+
+Não é derrota. Não pense que é derrota. Ele não sabe perder e não perdeu. Ele mudou de pressa. Antes, ele queria Dicathen rápido. Agora ele quer outra coisa, e essa outra coisa não se ganha com navio.
+
+Eu acho que vocês vão ter um tempo. Meses. Talvez mais. Ele vai deixar as Foices nas fronteiras, vai deixar vocês acharem que ganharam, vai deixar os reis de vocês brigarem entre eles de novo como brigavam antes. E vai esperar.
+
+Ele é muito bom em esperar.
+
+Usem o tempo."
+
+### A sexta folha
+
+A sexta folha era curta.
+
+O Arthur leu ela em silêncio primeiro. Depois, devagar, em voz alta.
+
+"Para o homem de verde.
+
+Eu mandei o Cylrit dizer uma coisa para o senhor na estrada de Elshire. Que eu nunca tinha visto ninguém olhar para mim como o senhor olhou na sala embaixo da montanha. Como se eu fosse uma pessoa.
+
+Eu não mandei perguntar por quê. Eu achei que não tinha direito.
+
+Agora eu pergunto. Não porque eu tenho direito. Porque eu salvei trinta mil homens e fui chamada de covarde por isso, e na noite em que voltei para Sehz-Clar eu sentei no meu quarto e pensei no senhor. No olhar. E quis saber.
+
+Por quê?
+
+O Cylrit vai esperar a resposta na praia. Se o senhor não quiser responder, ele volta sem resposta. Eu vou entender."
+
+O Arthur dobrou as seis folhas.
+
+Pôs no bolso de dentro do casaco.
+
+E virou para o Slayer.
+
+O Slayer estava olhando para o Cylrit. O Cylrit estava olhando para o Slayer. Os dois parados na areia, a dez metros um do outro, com o mar batendo nos pés.
+
+Ninguém disse nada por muito tempo.
+
+Depois o Slayer falou. Uma frase. Curta. A mais longa que ele tinha dito para alguém de Alacrya.
+
+**Doom Slayer:**
+
+— Porque você é.
+
+O Cylrit ficou parado.
+
+**Cylrit:**
+
+— É o quê?
+
+O Slayer não respondeu.
+
+Não precisava. O Cylrit tinha estado na estrada de Elshire. Tinha dito ele mesmo as palavras. Como se ela fosse uma pessoa. E não uma Foice.
+
+O Cylrit fez que sim. Devagar.
+
+Depois fez uma coisa que nenhum deles esperava. Pôs a mão direita no peito, em cima do coração, e inclinou a cabeça. Para o Slayer. Uma vez. O cumprimento antigo de Sehz-Clar, que o Kezess reconheceu e que ninguém mais ali conhecia.
+
+E abriu o corte.
+
+E foi embora.
+
+### O que fica
+
+O Arthur ficou na praia até o sol nascer.
+
+Sentado na areia. Com as seis folhas no bolso. O Slayer do lado, de pé. O Kezess, sem máscara, sentado numa pedra, olhando o mar. O Jin-Woo tinha voltado para a nave. Ou para a sombra. Ninguém sabia.
+
+**Kezess:**
+
+— Meses. Talvez mais.
+
+**Arthur:**
+
+— Ela disse para usar o tempo.
+
+**Kezess:**
+
+— Ela é sábia. Para uma Vritra.
+
+**Arthur:**
+
+— Ela não é Vritra. Ela é Foice. É diferente.
+
+O Kezess olhou para ele. Uma sobrancelha levantada.
+
+**Kezess:**
+
+— Você está me corrigindo, general?
+
+**Arthur:**
+
+— Estou.
+
+O Kezess pensou nisso.
+
+**Kezess:**
+
+— Muito bem. Ela é sábia. Para uma Foice que salvou trinta mil homens e foi chamada de covarde por isso.
+
+Ele levantou da pedra. Pôs a máscara de volta.
+
+**Ampulheta:**
+
+— Eu vou dizer uma coisa para você, e depois eu vou subir e não vou repetir. Em dez mil anos, eu nunca vi o Agrona recolher um exército. Nunca. Ele não recua. Ele não espera. Se ele está recolhendo agora, é porque o que ele quer não é mais uma coisa que se toma. É uma coisa que se chama.
+
+**Arthur:**
+
+— O Legado.
+
+**Ampulheta:**
+
+— O Legado. E o Legado vai vir. E quando vier, vai procurar alguém. E a única pessoa que esse alguém nunca teve medo está dormindo agora num quarto do convés quatro, com uma fita rosa no pulso e uma sombra chamada Wilbeck no canto.
+
+Ele subiu a duna. Parou no alto.
+
+**Ampulheta:**
+
+— Use o tempo, general. Mas use para ele também. Não só para você.
+
+E foi embora.
+
+O sol nasceu. O mar ficou dourado. Lá longe, no horizonte, onde o Cylrit tinha sumido, não tinha nada.
+
+O Arthur ficou olhando.
+
+O Slayer ficou do lado.
+
+### A resposta
+
+Antes de mostrar as folhas para alguém, o Arthur escreveu uma resposta.
+
+Na ponte. Às sete da manhã. Com a caneta que o Shockwave tinha feito para ele, de metal, que nunca acabava a tinta. O Slayer atrás. A ponte vazia, a não ser pelo Shockwave no painel, que fingia estar ocupado e estava.
+
+Ele não sabia quando ia poder mandar. Não tinha como chamar o Cylrit. Não tinha endereço em Sehz-Clar. Mas escreveu mesmo assim. Porque achou que, se não escrevesse agora, com a praia ainda nos sapatos, ia escrever outra coisa depois. Uma coisa mais cuidadosa. Menos verdadeira.
+
+Escreveu pouco.
+
+"Recebi as seis folhas. Li em voz alta, numa praia, para quatro pessoas. Uma delas era o Indrath. Ele pediu para eu dizer que leu junto. O Cylrit já deve ter contado.
+
+A senhora não foi covarde. Eu estava na rua no dia seguinte. Eu vi o que trinta mil homens a mais teriam encontrado lá. A senhora não salvou só os seus. Salvou os meus de ter que fazer aquilo de novo.
+
+A Viessa matou nove soldados do refúgio, entre eles uma moça de dezoito anos que lutava mal de propósito. A flecha que matou a Viessa foi atirada pela minha irmã, que tem onze anos. Ela ainda não sabe das três horas. Quando souber, eu acho que ela não vai se arrepender, mas vai ficar triste um pouco. Eu achei que a senhora ia querer saber que, do lado de cá, quem atira também sente.
+
+A pedra rachada eu entendo. Não posso explicar por carta. Um dia, se a gente se encontrar sem guerra no meio, eu explico.
+
+Sobre o tempo: a gente vai usar.
+
+E sobre a pergunta. Ele respondeu. Na praia. Três palavras. O Cylrit ouviu. São as mesmas três que eu teria dito, se ele tivesse deixado eu responder primeiro.
+
+A. L."
+
+Ele dobrou a folha. Pôs num envelope. Não lacrou.
+
+**Arthur:**
+
+— Shockwave. Se um corte abrir de novo, em qualquer lugar perto de nós, e for o Cylrit, eu quero que alguém entregue isso.
+
+**Shockwave:**
+
+— Eu vou programar o alarme. Ele vai dizer "carteiro".
+
+O Arthur olhou para ele.
+
+**Arthur:**
+
+— Você está fazendo piada?
+
+**Shockwave:**
+
+— Eu estou sendo eficiente. A palavra é curta e ninguém vai confundir.
+
+O Slayer, atrás do Arthur, fez um barulho baixo dentro do capacete. O Arthur nunca tinha certeza. Mas achava que era um riso.
+
+### A quarta folha, de novo
+
+O Elijah leu a quarta folha às oito da manhã. No refeitório. Com as mãos já curadas pelo Shockwave, segurando o papel com as duas, o café esfriando do lado.
+
+O Arthur tinha pensado muito antes de mostrar. Tinha pensado a madrugada inteira, na praia. E tinha decidido que, se o Elijah ia passar a vida inteira sendo o alvo de alguém, o mínimo era ele saber o que esse alguém dizia dele.
+
+O Elijah leu duas vezes. Depois uma terceira, só a última parte.
+
+**Elijah:**
+
+— "Âncora que escolhe segura mais."
+
+**Arthur:**
+
+— Você entende?
+
+O Elijah pôs a folha na mesa. Devagar. Alisou com a mão.
+
+**Elijah:**
+
+— Entendo.
+
+Ele olhou para o café frio.
+
+**Elijah:**
+
+— Antes, eu era uma âncora que não sabia que era âncora. Eu ia acordar do outro lado do anel, ouvir a voz dizer "bem-vindo", e ia ficar. Mas ia ficar porque não sabia fazer outra coisa. Ia ficar como fica uma pedra. Ela podia me empurrar e eu ia rolar.
+
+Ele bateu com o dedo na frase.
+
+**Elijah:**
+
+— Agora eu escolhi. Eu fiquei aqui. Com vocês. Com a Ellie. Eu sei quem eu sou, os dois, e escolhi. E ele está dizendo que isso é melhor para ele. Porque, quando a Cecilia chegar e procurar a âncora, ela não vai achar uma pedra. Vai achar alguém que escolheu um lado. E se ela me quiser de verdade, Grey, ela vai ter que vir para o lado que eu escolhi. Ou me arrastar para o dela.
+
+O Arthur ficou quieto.
+
+**Elijah:**
+
+— Ele não perdeu a âncora. Ele perdeu o controle da âncora. Mas ele acha que, no final, a âncora vai puxar ela até mim. E onde eu estiver, vocês vão estar. E ele vai saber exatamente onde procurar.
+
+**Arthur:**
+
+— Então ele está contando com você ficar com a gente.
+
+**Elijah:**
+
+— Está.
+
+**Arthur:**
+
+— E você?
+
+O Elijah olhou para o pulso. A fita.
+
+**Elijah:**
+
+— Eu também estou contando com isso. Só que por outro motivo.
+
+Ele dobrou a folha. Devolveu para o Arthur.
+
+**Elijah:**
+
+— Ele acha que a âncora vai puxar a Cecilia para cá para ele pegar as duas coisas juntas. Eu acho que a âncora vai puxar a Cecilia para cá para ela finalmente ter alguém do lado dela que não seja ele. A gente está esperando a mesma coisa, Grey. Só que torcendo para finais diferentes.
+
+O Arthur guardou a folha.
+
+**Arthur:**
+
+— Então a gente precisa estar mais preparado do que ele quando ela chegar.
+
+**Elijah:**
+
+— Precisa.
+
+**Arthur:**
+
+— Você vai treinar.
+
+O Elijah levantou os olhos.
+
+**Arthur:**
+
+— As runas da terra que o Rahdeas te ensinou. E a coisa que está dentro de você. Não para soltar. Para aprender onde ela fica. Onde ela encosta. Onde a fita segura. Você vai conhecer cada canto dela, como a Ellie conhece o arco.
+
+**Elijah:**
+
+— Com quem?
+
+O Arthur olhou para a porta do refeitório.
+
+No corredor, encostado na parede, de braços cruzados, o Jin-Woo estava fingindo que não estava ouvindo.
+
+**Sung Jin-Woo:**
+
+— Eu já tive uma coisa dentro de mim que eu não pedi.
+
+Ele descruzou os braços. Entrou.
+
+**Sung Jin-Woo:**
+
+— Amanhã. Seis da manhã. Hangar. Traz a fita.
+
+### O que a Ellie perguntou
+
+A Ellie soube da Viessa à tarde.
+
+Ninguém contou para ela. Ela ouviu. O Soap e o Gaz estavam falando no corredor da cozinha, achando que não tinha ninguém, e ela estava sentada no chão do outro lado da porta, encostada na Boo, com o arco no colo, passando cera na corda.
+
+Ela ouviu "três horas". Ouviu "o fogo não apagava". Ouviu "a ponta está numa caixa de vidro".
+
+Quando o Soap e o Gaz foram embora, ela continuou sentada. Passando cera. Devagar. A mesma parte da corda. De novo. De novo.
+
+O Arthur achou ela assim, meia hora depois.
+
+Sentou do lado. Não disse nada. A Boo levantou a cabeça, viu quem era, e deitou de novo.
+
+**Ellie:**
+
+— Ela não morreu na hora.
+
+O Arthur fechou os olhos.
+
+**Arthur:**
+
+— Não.
+
+**Ellie:**
+
+— Três horas.
+
+**Arthur:**
+
+— Três horas.
+
+**Ellie:**
+
+— Doeu?
+
+O Arthur pensou em mentir. Pela segunda vez em poucos dias, pensou em mentir para a irmã. E pela segunda vez lembrou da Foice caindo no anel e da menina que tinha soltado a flecha com o coração.
+
+**Arthur:**
+
+— Eu acho que sim.
+
+A Ellie parou de passar cera.
+
+Ficou olhando para a corda do arco.
+
+**Ellie:**
+
+— Eu queria que ela parasse. Eu não queria que doesse.
+
+**Arthur:**
+
+— Eu sei.
+
+**Ellie:**
+
+— Ela ia matar o Laço. Ela ia matar todo mundo. Ela matou a Tia.
+
+**Arthur:**
+
+— Matou.
+
+**Ellie:**
+
+— Então eu não estou arrependida.
+
+**Arthur:**
+
+— Você não precisa estar.
+
+A Ellie ficou quieta um tempo.
+
+**Ellie:**
+
+— Mas eu estou triste. Um pouco. Isso é errado?
+
+O Arthur abriu os olhos. Olhou para ela. Onze anos. Chapéu de aba larga no chão do lado. Cera na mão.
+
+**Arthur:**
+
+— Não. Isso é o que faz você ser diferente dela.
+
+A Ellie pensou nisso. Do jeito sério.
+
+Depois voltou a passar cera na corda. Em outra parte, dessa vez.
+
+Do outro lado do corredor, encostado na parede, o Laço estava parado. As duas fitas no braço. A cinza e a rosa.
+
+Ele não se mexeu. Mas, quando a Ellie levantou, meia hora depois, e foi guardar o arco, ele foi atrás. Um passo atrás dela. Como sempre.
+
+E, no meio do corredor, encostou dois dedos no ombro dela. Uma vez. Leve.
+
+A Ellie parou. Olhou para trás.
+
+O Laço já estava olhando para a frente.
+
+A Ellie sorriu. E continuou andando.
+
+<!-- fim do capítulo 114 -->
+
+## Capítulo 115 — A caixa de vidro
+
+### O escrivão
+
+O escrivão se chamava Halvard.
+
+Ninguém em Taegrin Caelum sabia disso, a não ser ele mesmo e a mulher dele, que morava numa vila pequena ao pé da montanha e que ele via uma vez por mês. Em Taegrin Caelum ele era só "o escrivão". O que lia os relatórios. O que tinha lido a lista de derrotas no dia em que o Agrona quebrou a mesa de pedra negra com a mão aberta.
+
+Desde aquele dia, ele não dormia direito.
+
+Desde o dia de Etistin, ele quase não dormia.
+
+Às cinco da manhã do décimo segundo dia depois de Etistin, o Halvard estava de pé na frente da porta da sala do Agrona, com um maço de papéis na mão, esperando ser chamado. Os papéis eram novos. Ele tinha passado a noite escrevendo. E tinha lido tantas vezes que sabia de cor.
+
+A porta abriu sozinha.
+
+**Agrona (de dentro):**
+
+— Entre, Halvard.
+
+O Halvard ficou parado.
+
+O Agrona sabia o nome dele.
+
+Ele entrou.
+
+### A sala
+
+A sala do Agrona não tinha mesa.
+
+A mesa nova, que tinha substituído a de pedra negra, tinha durado quatro dias. Ninguém sabia o que tinha acontecido com ela. Um dia estava lá, no outro não estava, e ninguém perguntou. Agora a sala era só chão de pedra polida, a janela enorme de vidro escuro, e, no centro, um pedestal de prata da altura de um homem.
+
+Em cima do pedestal, uma caixa de vidro.
+
+Dentro da caixa, uma ponta de flecha.
+
+Pequena. Do tamanho de um dedo. De um metal vermelho que não parecia metal. Parecia uma coisa viva que alguém tinha convencido a ficar parada. Ela não brilhava. Não exatamente. Mas, quando o Halvard olhou para ela, teve a impressão de que ela estava olhando de volta.
+
+O Agrona estava de pé do lado do pedestal. De costas para a janela. Com a mão direita levantada na frente do rosto, olhando para ela.
+
+Tinha uma linha vermelha no dedo indicador dele.
+
+Fina. Como um corte de papel. Mas o Agrona Vritra não se cortava com papel. O Agrona Vritra não se cortava com nada. O Halvard tinha visto lâminas de três clãs quebrarem na pele dele em demonstrações no pátio.
+
+**Agrona:**
+
+— Interessante, não é?
+
+O Halvard não sabia se devia responder.
+
+**Agrona:**
+
+— Eu encostei nela ontem à noite. Um dedo. Só para sentir a temperatura. Ela estava fria. Completamente fria. Apagada há dez dias. E quando eu encostei, ela me cortou.
+
+Ele girou a mão. Olhou a linha de outro ângulo.
+
+**Agrona:**
+
+— Não queimou. Cortou. Como se tivesse uma borda que não estava lá antes de eu encostar. E o corte não fecha. Faz onze horas. Qualquer ferida minha fecha em menos de um segundo. Essa não fecha.
+
+Ele sorriu.
+
+**Agrona:**
+
+— Ela me estudou, Halvard. Por um segundo, quando eu encostei, ela me leu. Do jeito que eu leio as pessoas. E decidiu que não gostava do que leu.
+
+O Halvard ficou olhando para a ponta de flecha na caixa.
+
+E teve certeza, absoluta, de que ela estava olhando para ele também.
+
+**Agrona:**
+
+— Leia.
+
+O Halvard leu.
+
+### O que o Halvard leu
+
+Leu os números de Etistin.
+
+Trezentos e quarenta navios saídos. Cento e vinte e seis voltados. Duzentos e catorze perdidos, afundados ou presos no gelo da baía. Quarenta e um mil homens nas três ondas. Onze mil mortos. Mais de seis mil presos em Dicathen. O resto, voltado com a reserva.
+
+Leu os números do vale.
+
+Setecentas e vinte criaturas da carne. Nenhuma voltou. A Foice Viessa, morta. A Foice Dragoth, morta. O anel de trezentos metros em Truacia, fechado, rachado, inutilizado. Três magos de carne mortos na hora em que o anel fechou, puxados pela força do fechamento. Dois enlouquecidos.
+
+Leu sobre Cadell, de volta, sem ferimento. Leu sobre Melzri, de volta, com as duas pernas quebradas, numa cama no andar de baixo, gritando um nome à noite.
+
+Leu sobre a rede de Telmore. O mercador de seda preso. Onze agentes presos. Três fugidos, de barco, ainda no mar.
+
+Leu sobre o Rahdeas. Preso. Na nave. Vivo.
+
+Leu sobre o rei de Sapin. Julgado. Sem coroa. Vivo. Preso na mesma nave.
+
+O Agrona ouviu tudo de costas para o Halvard. Olhando pela janela. Sem se mexer.
+
+Quando o Halvard terminou, o Agrona continuou calado.
+
+E depois perguntou uma coisa que o Halvard não esperava.
+
+**Agrona:**
+
+— Os homens que o Cadell queimou na rua. Os que se renderam. O que fizeram com eles?
+
+O Halvard procurou nos papéis. Achou.
+
+**Halvard:**
+
+— Enterraram, senhor. No morro em cima do porto. Separados dos deles. Mas enterraram. Com uma pedra em cima de cada cova. Os relatórios dos nossos agentes dizem que... que a cidade inteira cantou.
+
+**Agrona:**
+
+— Cantou.
+
+**Halvard:**
+
+— Uma canção de pescador, senhor. Para os nossos mortos.
+
+O Agrona virou da janela.
+
+Olhou para o Halvard um tempo muito comprido. O Halvard sentiu o suor descer pelas costas.
+
+**Agrona:**
+
+— E quem cavou?
+
+**Halvard:**
+
+— Os relatórios dizem que... que o homem de verde começou. Sozinho. E depois vieram outros.
+
+O Agrona não disse nada.
+
+Andou até o pedestal. Olhou para a ponta de flecha.
+
+**Agrona:**
+
+— O homem de verde cavou cova para os meus soldados.
+
+**Halvard:**
+
+— Sim, senhor.
+
+**Agrona:**
+
+— Os que a minha própria Foice queimou.
+
+**Halvard:**
+
+— Sim, senhor.
+
+O Agrona levantou a mão com a linha vermelha no dedo. Olhou para ela de novo.
+
+**Agrona:**
+
+— Sabe o que isso significa, Halvard?
+
+**Halvard:**
+
+— Não, senhor.
+
+**Agrona:**
+
+— Significa que eu não sei quem ele é.
+
+Ele baixou a mão.
+
+**Agrona:**
+
+— Eu sei quem é o Indrath. Eu sei quem é cada Lança de Dicathen. Eu sei quem é o menino reencarnado, eu sei até de onde ele veio, eu sei o nome que ele tinha antes de nascer aqui. Eu sei quem são os reis. Eu sei o que cada um deles quer. Quem quer o que, eu sei mover.
+
+Ele se aproximou do Halvard. Um passo.
+
+**Agrona:**
+
+— Um homem que mata uma Foice com três socos aceitos e um corte, e depois cava cova para os soldados do inimigo que ninguém mandou ele enterrar. O que ele quer?
+
+O Halvard ficou calado.
+
+**Agrona:**
+
+— Eu perguntei isso há muitos meses. Logo depois que ele chegou. Eu perguntei "quem é esse homem?". Até hoje eu não tenho resposta. Até hoje, ninguém em Alacrya tem uma resposta. E eu tenho a ponta de flecha do metal dele numa caixa de vidro, e ela me corta quando eu encosto.
+
+Ele sorriu de novo. O Halvard nunca tinha visto aquele sorriso. Não era o sorriso de quando ele estava entediado. Não era o de quando ele estava contente.
+
+Era o sorriso de alguém que, depois de muito, muito tempo, encontrou uma coisa que não entende.
+
+### A sala sem janela
+
+Depois, o Agrona levou o Halvard para baixo.
+
+O Halvard nunca tinha descido tanto. Taegrin Caelum era uma montanha furada, com andares e andares de corredores, laboratórios, celas, salas de treino, e embaixo de tudo isso, ele sabia, tinha os andares onde ninguém descia. Os servos falavam deles baixinho. Diziam que eram os andares onde a montanha respirava.
+
+Eles desceram uma escada de pedra que não tinha tocha. O Agrona não precisava de luz. O Halvard ia tateando a parede, sentindo a pedra ficar mais fria a cada degrau.
+
+No fim da escada, uma porta.
+
+Sem fechadura. Sem maçaneta. Só uma porta de pedra lisa. O Agrona encostou a mão. A porta abriu para dentro, sem barulho.
+
+Dentro, uma sala pequena. Redonda. Sem janela, claro. Tão fundo assim, não tinha para onde dar janela. No meio, um suporte de prata, vazio, com duas metades de uma pedra negra caídas aos pés dele, uma de cada lado, do jeito que tinham caído onze dias antes.
+
+E, no fundo da sala, encostada na parede curva, outra coisa.
+
+O Halvard não conseguiu olhar direito para ela.
+
+Era branca. Ou era luz. Ou era as duas coisas ao mesmo tempo. Tinha mais ou menos o tamanho de uma pessoa deitada, mas não tinha forma de pessoa. Não tinha forma de nada. Quando o Halvard tentava olhar, os olhos dele escorregavam para o lado, como quem tenta olhar direto para o sol. Ficava uma mancha clara no meio da visão, e mais nada.
+
+O Agrona olhou.
+
+Olhou direto, sem desviar, como se a luz não incomodasse.
+
+**Agrona:**
+
+— A pedra estava ligada ao menino.
+
+Ele falou baixo. Não para o Halvard. Para a coisa branca no fundo.
+
+**Agrona:**
+
+— Um fio. Daqui até ele. Um fio que eu puxei durante anos, toda noite, um pouco de cada vez, através do amuleto que o anão pôs no pescoço dele. Para quando você chegasse, ele já estar meio aqui. Meio meu. E você ia acordar, procurar a única pessoa de quem nunca teve medo, e achar ele. Aqui. Comigo.
+
+Ele se agachou do lado da pedra rachada. Pegou uma das metades. Girou na mão.
+
+**Agrona:**
+
+— O anão perdeu o amuleto. Um robô da nave tirou do pescoço dele. Eu ainda tinha o fio. Mais fraco, mas tinha. E aí, onze dias atrás, uma menina de onze anos atirou uma flecha na minha Foice no exato segundo em que a minha Foice estava puxando o fio do outro lado.
+
+Ele riu. Baixo.
+
+**Agrona:**
+
+— E o fio partiu. E o menino acordou. E escolheu. Eu senti ele escolher. Na pedra. Antes de ela rachar. Ele escolheu ficar do lado de lá.
+
+Ele pôs a metade da pedra de volta no chão. Com cuidado. Como quem arruma uma coisa num altar.
+
+**Agrona:**
+
+— Você vai gostar disso.
+
+A coisa branca no fundo da sala não respondeu. Não se mexeu. Mas o Halvard, que estava de pé na porta tentando não olhar para ela, sentiu o ar da sala mudar. Ficar mais frio. Depois mais quente. Depois de novo frio. Como uma respiração.
+
+**Agrona:**
+
+— Quando você vier, ele vai estar lá. Não como uma pedra que eu empurro. Como alguém que escolheu. Do lado deles. Com eles. E você vai querer ele. Você sempre quis. Mais do que qualquer coisa. Mais do que você mesma.
+
+Ele levantou.
+
+**Agrona:**
+
+— E para ter ele, você vai ter que atravessar eles.
+
+Ele virou para a porta.
+
+**Agrona:**
+
+— Âncora que escolhe segura mais, Halvard. Uma âncora que não escolhe, você arranca do chão com um puxão. Uma âncora que escolheu... você tem que levar o chão junto.
+
+O Halvard não entendeu.
+
+Mas, subindo a escada escura de volta, com a mão na parede fria, ele teve certeza de uma coisa. A coisa branca no fundo da sala estava viva. E estava esperando.
+
+E o Agrona sabia exatamente quanto tempo ainda faltava.
+
+### O conselho
+
+Às nove da manhã, o Agrona chamou o conselho.
+
+Não na sala da janela. Na sala grande, a do trono, com as colunas de pedra negra e os estandartes dos domínios pendurados no teto. Os Foices que estavam em Taegrin Caelum. Os retentores. Os chefes dos clãs. Os generais.
+
+O Cadell estava lá. De pé. Sem ferimento. Com o cheiro de fumaça ainda na capa, onze dias depois.
+
+A Melzri não estava. Estava no andar de baixo. Gritando.
+
+A Seris também não. Estava em Sehz-Clar. Mandada para lá. O estandarte de Sehz-Clar estava pendurado no teto, como os outros. Mas a cadeira embaixo dele estava vazia.
+
+O Agrona sentou no trono. Cruzou as pernas.
+
+**Agrona:**
+
+— Vamos recolher.
+
+Ninguém entendeu.
+
+**Agrona:**
+
+— As tropas das ilhas do sul. As da costa leste. A segunda frota, que estava sendo montada em Etril. Os acampamentos de fronteira, menos os das Foices. Tudo volta. Para dentro. Para perto da montanha.
+
+Um dos generais, um homem velho de Vechor, com a barba trançada, deu um passo para a frente.
+
+**General de Vechor:**
+
+— Senhor. Com todo o respeito. Se recolhermos agora, Dicathen vai achar que ganhou.
+
+**Agrona:**
+
+— Sim.
+
+**General de Vechor:**
+
+— Os reis deles vão comemorar. Vão relaxar. Vão...
+
+**Agrona:**
+
+— Sim. Vão brigar entre eles de novo, como sempre brigaram. Vão esquecer as muralhas. Vão mandar os filhos de volta para as academias. Vão contar histórias da menina da flecha nas tavernas. Sim.
+
+Ele sorriu.
+
+**Agrona:**
+
+— Deixa.
+
+O general ficou parado. Depois recuou. O passo dele fez barulho no chão de pedra.
+
+O Cadell falou.
+
+**Cadell:**
+
+— E a Seris? Ela virou os navios. Ela salvou trinta mil covardes que deveriam ter entrado na baía. Ela deveria estar aqui, de joelhos.
+
+O Agrona olhou para ele.
+
+**Agrona:**
+
+— A Seris trouxe trinta mil homens de volta para casa.
+
+**Cadell:**
+
+— Covardes.
+
+**Agrona:**
+
+— Homens. Que eu vou usar de novo. Inteiros. Treinados. Com medo da nave, sim. O medo eu tiro deles depois. Homens mortos eu não tiro de lugar nenhum.
+
+Ele inclinou a cabeça.
+
+**Agrona:**
+
+— Você queimou oitocentos dos meus, Cadell. Que estavam de mão levantada.
+
+**Cadell:**
+
+— Eles se renderam.
+
+**Agrona:**
+
+— Eu sei. E o homem de verde cavou cova para eles. E a cidade inteira cantou.
+
+A sala ficou em silêncio.
+
+O Cadell não respondeu.
+
+**Agrona:**
+
+— Eu não estou com raiva de você. Você fez o que você é. Eu só quero que você saiba o que o que você é fez. Do outro lado. Nos olhos deles. Você deu ao homem de verde uma coisa para enterrar. E ele enterrou. E agora ele tem uma cidade que canta para os meus mortos. Isso vale mais que um exército. E você deu de graça.
+
+Ele descruzou as pernas.
+
+**Agrona:**
+
+— A Seris fica em Sehz-Clar. Sem frota. O Cadell fica aqui. Sem fogo, por um tempo. Os dois aprendem alguma coisa.
+
+E se levantou. E foi embora pela porta de trás do trono.
+
+O conselho ficou na sala muito tempo. Ninguém sabia se podia sair.
+
+### O andar de baixo
+
+O Cadell desceu ao andar de baixo depois do conselho.
+
+A Melzri estava numa cama de pedra, num quarto sem móvel nenhum, com as duas pernas presas em talas de metal escuro. Os magos de cura tinham tentado três vezes. As pernas não voltavam. A pedra que tinha fechado em volta delas, na rua de Etistin, não era pedra comum. A Lança anã tinha posto alguma coisa dentro. Um jeito de quebrar que não desquebrava.
+
+Quando o Cadell entrou, a Melzri virou a cabeça. Os olhos vermelhos de não dormir.
+
+**Melzri:**
+
+— Você me deixou na rua.
+
+**Cadell:**
+
+— Eu te tirei da rua.
+
+**Melzri:**
+
+— Depois. Depois de eu ficar presa na pedra dois minutos. Você estava ocupado queimando quem tinha levantado a mão.
+
+O Cadell não respondeu.
+
+**Melzri:**
+
+— Ele está com raiva de você.
+
+**Cadell:**
+
+— Ele disse que não está.
+
+**Melzri:**
+
+— Ele diz isso quando está.
+
+O Cadell ficou parado na porta. Olhando para as pernas dela.
+
+**Cadell:**
+
+— Os magos dizem que você não volta a andar.
+
+**Melzri:**
+
+— Os magos não conhecem a anã.
+
+Ela fechou os olhos.
+
+**Melzri:**
+
+— Eu vou voltar a andar, Cadell. Nem que seja em pernas de pedra que eu mesma faça. E a primeira coisa que eu vou fazer quando andar é ir até Dicathen e achar uma anã pequena de martelo. E ela vai saber o que é ficar presa.
+
+O Cadell olhou para ela muito tempo.
+
+Depois foi embora sem dizer nada.
+
+No corredor, sozinho, ele levantou a mão. Tentou acender o fogo preto na palma. Só um pouco. Só para ver.
+
+Não acendeu.
+
+Ele tentou de novo. Nada. Uma fumaça fina, cinza. Mais nada.
+
+O Agrona tinha dito "sem fogo, por um tempo".
+
+O Cadell não sabia que o Agrona podia fazer isso.
+
+Ficou olhando a palma vazia. E pela primeira vez em muitos anos, o Cadell Vritra sentiu uma coisa no estômago que ele demorou para reconhecer.
+
+### O nome
+
+À tarde, o Agrona chamou o Halvard de novo.
+
+Na sala da janela. Com a caixa de vidro.
+
+O Agrona estava sentado no chão. O Halvard nunca tinha visto o Agrona sentado no chão. Ele estava de pernas cruzadas, encostado no pedestal de prata, com a cabeça inclinada para trás, olhando para a ponta de flecha dentro da caixa, de baixo para cima.
+
+A linha vermelha no dedo dele ainda estava lá. Dezenove horas.
+
+**Agrona:**
+
+— Halvard. A menina.
+
+**Halvard:**
+
+— Senhor?
+
+**Agrona:**
+
+— A que atirou a flecha. Os relatórios dizem a idade. Onze. Dizem que ela estava numa torre. Dizem que ela acertou noventa e nove antes, sem errar, das janelas. Dizem que um dos homens de cinza ficou no telhado na frente dela e segurou o ataque da Viessa com o corpo.
+
+**Halvard:**
+
+— Sim, senhor.
+
+**Agrona:**
+
+— Não dizem o nome.
+
+O Halvard procurou nos papéis. As mãos tremendo um pouco. Não estava. Procurou de novo. Não estava em nenhum relatório.
+
+Mas ele sabia.
+
+Ele tinha ouvido. Dois dias antes. Na cozinha de baixo, de um servo que tinha um primo que trabalhava num dos barcos de pesca da rede de Telmore, o barco que tinha conseguido fugir. O primo tinha ouvido numa taverna do porto de Etistin, antes de fugir. A cidade inteira falava. A menina da flecha.
+
+**Halvard:**
+
+— Eleanor, senhor. Eleanor Leywin.
+
+O Agrona não se mexeu.
+
+**Agrona:**
+
+— Leywin.
+
+**Halvard:**
+
+— Sim, senhor.
+
+**Agrona:**
+
+— Irmã do general.
+
+**Halvard:**
+
+— Sim, senhor.
+
+O Agrona ficou calado um tempo comprido.
+
+Depois riu. Sozinho. Sentado no chão. Com a cabeça encostada no pedestal.
+
+**Agrona:**
+
+— Claro. Claro que é. Quem mais seria?
+
+Ele levantou a mão com a linha vermelha. Olhou para ela contra a luz da janela.
+
+**Agrona:**
+
+— O general Leywin. O que era rei em outro mundo. O que matou a âncora de outra vez, na outra vida, sem saber. E agora a irmã dele, de onze anos, corta o fio da âncora nesta. Com o metal do homem de verde.
+
+Ele baixou a mão.
+
+**Agrona:**
+
+— É quase bonito, Halvard. Quase. Se não fosse comigo.
+
+O Halvard ficou parado. Esperando a ordem. A ordem que ele sabia que vinha. Encontrem a menina. Tragam. Ou pior.
+
+A ordem não veio.
+
+O Agrona levantou do chão. Devagar. Arrumou a túnica. Os anéis de ouro nos chifres tilintaram.
+
+**Agrona:**
+
+— Ninguém toca nela.
+
+O Halvard piscou.
+
+**Halvard:**
+
+— Senhor?
+
+**Agrona:**
+
+— Ninguém toca na menina. Nenhum agente. Nenhuma Foice. Nenhum mago de carne. Se alguém em Alacrya levantar a mão para Eleanor Leywin sem a minha ordem, eu mesmo arranco a mão. Escreva isso. Mande para todos os domínios.
+
+**Halvard:**
+
+— Posso... posso perguntar por quê, senhor?
+
+O Agrona olhou para ele. E o Halvard se arrependeu na hora de ter perguntado.
+
+Mas o Agrona respondeu.
+
+**Agrona:**
+
+— Porque o menino ama ela. A âncora. Eu vi pela pedra, antes de rachar. Ele pensa nela. Ela amarrou uma fita no pulso dele. Uma fita. E a fita segurou o fio do lado de lá. Uma fita de pano, Halvard, segurou um fio que eu puxei por anos.
+
+Ele virou para a caixa de vidro.
+
+**Agrona:**
+
+— Se eu tocar na menina, o menino me odeia para sempre. E quando o Legado vier e procurar ele, vai encontrar ódio. E ódio não se move. Ódio fica parado. Ódio segura o chão. Eu não quero o chão segurado. Eu quero o chão leve. Quando chegar a hora, eu quero que ele possa ser levado.
+
+Ele encostou o dedo da linha vermelha no vidro da caixa. Por fora. Do lado de fora do vidro.
+
+A ponta de flecha, dentro, não reagiu.
+
+**Agrona:**
+
+— Além disso.
+
+Ele sorriu.
+
+**Agrona:**
+
+— Eu quero ver o que mais ela faz.
+
+### A carta do Halvard
+
+Naquela noite, o Halvard escreveu duas cartas.
+
+A primeira foi a ordem. Para os domínios. Com o selo do Agrona. Ninguém toca em Eleanor Leywin. Ele escreveu com a letra mais firme que conseguiu. Mandou pelos corredores, por mensageiro, uma cópia para cada domínio.
+
+A segunda foi para a mulher dele.
+
+Ele escreveu na cama, à luz de uma vela pequena, com o papel apoiado no joelho. Contou que estava bem. Que a comida era boa. Que ele tinha saudade. Que talvez, no mês seguinte, conseguisse descer até a vila por três dias em vez de dois.
+
+E no fim, sem pensar muito, escreveu uma coisa que ele nunca tinha escrito em nenhuma carta.
+
+"Hoje eu vi o senhor da montanha sentado no chão. Olhando para uma flecha de uma menina. Ele não sabe quem é o homem de verde. Ninguém aqui sabe. E é a primeira vez, em vinte anos de casa, que eu vejo ele não saber alguma coisa. Eu não sei se isso é bom ou ruim. Mas eu dormi melhor."
+
+Ele dobrou a carta. Selou com a cera comum, de servo.
+
+E pôs embaixo do travesseiro, para mandar de manhã.
+
+Ele não sabia, naquela noite, que o mensageiro que levava as cartas dos servos para a vila ao pé da montanha passava, no caminho, por uma estalagem na estrada de Sehz-Clar. Nem que o dono da estalagem lia todas as cartas que passavam por lá antes de mandar adiante. Nem que, toda semana, o dono da estalagem mandava um resumo do que tinha lido para uma mulher com um corte do canto da boca até a orelha.
+
+Ele não sabia.
+
+Mas a carta dele chegou em Sehz-Clar três dias depois.
+
+E a mulher do corte no rosto leu ela duas vezes, sentada na janela do quarto dela, com o Cylrit de pé na porta.
+
+**Seris:**
+
+— Ele está com medo.
+
+**Cylrit:**
+
+— Quem, mestra? O escrivão?
+
+**Seris:**
+
+— Não. O escrivão está com menos medo do que estava. É por isso que ele escreveu.
+
+Ela dobrou a carta.
+
+**Seris:**
+
+— Quem está com medo é o senhor da montanha. Pela primeira vez. E não sabe ainda.
+
+Ela olhou pela janela. Para o sul. Para o mar. Para o lado onde ficava Dicathen.
+
+**Seris:**
+
+— Anota o nome desse escrivão, Cylrit. Halvard. Um dia, vamos precisar de alguém lá dentro que durma melhor.
+
+<!-- fim do capítulo 115 -->
+
+## Capítulo 116 — Cem
+
+### Seis da manhã
+
+Às seis da manhã do décimo quinto dia, no hangar da Infinity, duas coisas aconteceram ao mesmo tempo.
+
+No canto esquerdo, o Jin-Woo estava sentado no chão de pernas cruzadas, de frente para o Elijah, que também estava sentado no chão de pernas cruzadas. Entre os dois, nada. Só o chão de metal. E a sombra do Jin-Woo, esticada, chegando até os joelhos do Elijah.
+
+**Sung Jin-Woo:**
+
+— De novo.
+
+**Elijah:**
+
+— Eu já fiz quatro vezes.
+
+**Sung Jin-Woo:**
+
+— E nas quatro você soltou ela em vez de encontrar ela. De novo. Fecha os olhos. Não puxa. Procura. Onde ela está?
+
+O Elijah fechou os olhos.
+
+A fita no pulso dele esquentou um pouco.
+
+**Elijah:**
+
+— Embaixo das costelas. Do lado esquerdo. Encostada em alguma coisa.
+
+**Sung Jin-Woo:**
+
+— No quê?
+
+**Elijah:**
+
+— Não sei. Uma parede.
+
+**Sung Jin-Woo:**
+
+— Toca na parede. Sem empurrar.
+
+O Elijah respirou. A sombra do Jin-Woo, no chão, tremeu de leve.
+
+**Elijah:**
+
+— É quente. A parede. É... é a fita. Está do lado de dentro também.
+
+O Jin-Woo não disse nada. Mas o canto da boca dele subiu um pouco.
+
+**Sung Jin-Woo:**
+
+— Bom. Fica aí. Só fica. Dez minutos. Sem fazer nada.
+
+No canto direito do hangar, ao mesmo tempo, a Ellie estava de pé no meio de um círculo de gente.
+
+O Price. O Ghost. O Soap. O Gaz. O Shockwave, com uma caixa de metal nas mãos. O Arthur, encostado num caixote, de braços cruzados, com uma cara de quem não tinha dormido e não ia admitir. O Slayer, atrás dele. E o Laço, atrás da Ellie.
+
+**Price:**
+
+— Rádio.
+
+O Soap entregou. Pequeno. Preto. Com um fone que encaixava na orelha. A Ellie pôs. Ficou grande demais. O Shockwave tirou da orelha dela, mexeu em alguma coisa com dois dedos de metal, e devolveu. Encaixou.
+
+**Price:**
+
+— Placa.
+
+O Shockwave abriu a caixa de metal. Dentro, uma placa de peito, cinza-escura, com linhas de prata, do tamanho exato do tronco de uma menina de onze anos. Leve. Mais leve do que parecia.
+
+**Shockwave:**
+
+— Mesma liga da armadura do general. Escala reduzida. Aguenta tiro de fuzil a dez metros. Aguenta golpe de espada comum. Não aguenta golpe de Foice. Para golpe de Foice, tem o Laço.
+
+O Laço não disse nada. Claro.
+
+A Ellie vestiu. O Ghost ajustou as tiras nas costas. Ficou firme.
+
+**Price:**
+
+— Botas.
+
+O Gaz entregou. Pretas. Novas. Do tamanho dela.
+
+**Gaz:**
+
+— Eu mandei fazer em Etistin. O sapateiro chorou quando eu disse para quem era.
+
+**Ellie:**
+
+— Por que ele chorou?
+
+**Gaz:**
+
+— Eu não perguntei. Ele chorou e fez de graça.
+
+A Ellie calçou. Deu dois passos. Pulou. As botas fizeram um barulho bom no chão de metal.
+
+**Price:**
+
+— E o chapéu.
+
+Todo mundo olhou para o chapéu. O chapéu da Tessia. De aba larga. Grande demais. Na cabeça da Ellie desde o dia do vale.
+
+**Price:**
+
+— O chapéu fica.
+
+**Ellie:**
+
+— Fica?
+
+**Price:**
+
+— Fica. Não é padrão. Não protege nada. É grande demais. Atrapalha a mira se tiver vento. E fica. Porque eu já perdi a discussão com você sobre ele três vezes essa semana e eu tenho cinquenta e poucos anos e não tenho mais energia.
+
+O Soap riu. O Gaz riu. O Ghost, de máscara, não riu, mas o ombro dele mexeu.
+
+O Price ficou sério de novo.
+
+**Price:**
+
+— Ellie Leywin. Você cumpriu a promessa. Cem de cem a trinta metros. O Slayer disse "Bom". Você está na guerra.
+
+A Ellie endireitou as costas. Dentro da placa. Com o fone na orelha e o chapéu escorregando.
+
+**Price:**
+
+— Você não tem equipe ainda. Vai ficar com a ALFA até a gente decidir. Você não vai na frente. Você não vai sozinha. Você vai onde o Laço for, e o Laço vai onde você for. Você atira quando alguém mandar ou quando alguém que você ama for morrer se você não atirar. Mais nenhuma outra hora. Entendeu?
+
+**Ellie:**
+
+— Entendi.
+
+**Price:**
+
+— Repete.
+
+**Ellie:**
+
+— Eu atiro quando alguém mandar ou quando alguém que eu amo for morrer se eu não atirar.
+
+**Price:**
+
+— Bom.
+
+A Ellie arregalou os olhos.
+
+**Ellie:**
+
+— Você não pode dizer "bom". Só o Slayer pode dizer "bom".
+
+O Price olhou para ela. Depois para o Slayer, atrás do Arthur. Depois para ela de novo.
+
+**Price:**
+
+— Certo. Então... correto.
+
+**Ellie:**
+
+— Correto pode.
+
+O Arthur, encostado no caixote, cobriu o rosto com a mão.
+
+O Slayer, atrás dele, não se mexeu. Mas o Arthur ouviu, de novo, aquele barulho baixo dentro do capacete.
+
+### A gaivota cinza
+
+A missão veio às nove e meia.
+
+O Jin-Woo trouxe. Ele tinha passado a noite procurando os três da rede de Telmore que tinham fugido para o mar. Tinha mandado sombras pela água. Pelos barcos. Pelos portos das ilhas pequenas do sul.
+
+**Sung Jin-Woo:**
+
+— Achei. Um barco de pesca. Chama Gaivota Cinza. Quarenta quilômetros a sudoeste de Telmore. Estão indo para as ilhas de fora, onde os barcos de Alacrya pegam carga. Se chegarem lá, somem.
+
+**Price:**
+
+— Quantos a bordo?
+
+**Sung Jin-Woo:**
+
+— Os três da rede. Um velho que pilota. E um menino. Uns doze anos. Filho do velho, eu acho.
+
+O Price olhou para o mapa.
+
+**Price:**
+
+— A gente quer os três vivos. O Monarca precisa olhar dentro. Quem mais eles conhecem. Onde mais tem olho.
+
+**Sung Jin-Woo:**
+
+— Vivos. Por favor.
+
+**Price:**
+
+— O velho e o menino a gente tira de lá sem um arranhão.
+
+Ele virou para a ALFA.
+
+**Price:**
+
+— A nave chega em cima deles em doze minutos. A gente desce de corda no convés. Eles vão ver a nave antes. Vão tentar fazer alguma coisa. Queimar papel. Pular na água. Ameaçar o menino.
+
+Ele olhou para a Ellie.
+
+**Price:**
+
+— A gente precisa que o barco pare antes de a gente descer. Se o barco estiver andando, a corda balança, e alguém cai no mar.
+
+**Ellie:**
+
+— Como eu paro um barco?
+
+**Ghost:**
+
+— A vela.
+
+A Ellie virou para ele. O Ghost quase nunca falava.
+
+**Ghost:**
+
+— Barco de pesca daquele tamanho tem uma vela só. Presa no mastro por três cordas. Corta as três, a vela cai. O barco para.
+
+**Ellie:**
+
+— Três cordas. De onde?
+
+**Price:**
+
+— Da rampa da nave. Uns oitenta metros.
+
+O hangar ficou quieto.
+
+Oitenta metros. Não trinta. Oitenta. Em cima do mar. Com vento. Com a nave se mexendo. Numa corda da grossura de um dedo.
+
+O Arthur abriu a boca.
+
+O Slayer pôs a mão no ombro dele. Leve. Uma vez.
+
+O Arthur fechou a boca.
+
+A Ellie olhou para o arco na mão dela. Depois para o Laço.
+
+O Laço inclinou a cabeça. Um pouco.
+
+**Ellie:**
+
+— Eu consigo.
+
+### Oitenta metros
+
+A Infinity chegou em cima da Gaivota Cinza às nove e quarenta e oito.
+
+Baixo. Cem metros de altura. Depois oitenta. O Shockwave segurou a nave ali, contra o vento do mar, com a mão encostada no painel, os dedos de metal mexendo em coisas pequenas sem parar.
+
+**Shockwave (pelo comunicador):**
+
+— Vento de sudoeste. Dezoito quilômetros por hora. Rajadas de vinte e cinco. Eu consigo manter a rampa estável por noventa segundos. Depois a nave precisa corrigir.
+
+**Price (pelo comunicador):**
+
+— Ouviu, Ellie? Noventa segundos.
+
+**Ellie (pelo comunicador):**
+
+— Ouvi.
+
+Ela estava deitada na ponta da rampa aberta. De barriga para baixo. O arco de lado. O chapéu preso com uma tira embaixo do queixo, que o Gaz tinha costurado às pressas com linha de pesca. O mar lá embaixo, azul-escuro, com espuma branca. E no meio do mar, pequeno, o barco.
+
+A Gaivota Cinza era de madeira escura, com uma vela só, remendada, cor de areia suja. O Ghost tinha razão. Três cordas. Uma na ponta de cima do mastro. Uma no meio. Uma embaixo, presa na proa.
+
+No convés, gente correndo. Eles tinham visto a nave. Um homem de capa marrom estava no meio, com um saco de couro na mão, olhando para cima. Outro estava puxando alguma coisa de baixo de uma lona. O terceiro tinha ido para a popa, onde um velho estava no leme. E do lado do velho, encolhido, um menino.
+
+O Laço estava deitado do lado dela. Na rampa. Do lado esquerdo. Do lado do vento.
+
+Ele pôs dois dedos no cotovelo dela. Como na torre.
+
+A Ellie respirou.
+
+Não pensou em oitenta metros. Pensou na Rinia na cozinha. Flecha em palha é para aprender a mão. Flecha de verdade é para aprender o coração.
+
+Pensou no menino no barco.
+
+Puxou a corda do arco.
+
+A primeira flecha saiu e o vento pegou ela no meio do caminho. Ela desviou. Um palmo. Passou do lado da corda de cima e cravou no mastro.
+
+**Ellie:**
+
+— Um palmo para a direita.
+
+O Laço não falou. Mas os dedos no cotovelo dela empurraram. Um pouco. Para a esquerda.
+
+A segunda flecha saiu. O vento pegou. Ela desviou. E acertou a corda de cima. A corda partiu. A ponta de cima da vela caiu, dobrada, batendo no mastro.
+
+No convés, o homem de capa marrom gritou alguma coisa.
+
+A terceira flecha cortou a corda do meio.
+
+A vela despencou pela metade. O barco começou a perder velocidade. A virar devagar, de lado para o vento.
+
+**Shockwave (pelo comunicador):**
+
+— Quarenta segundos.
+
+A Ellie puxou a quarta flecha. Mirou na corda de baixo. Na proa. A mais difícil. Presa num gancho baixo, quase na água, e o barco subindo e descendo nas ondas.
+
+E aí viu o homem de capa marrom.
+
+Ele tinha tirado uma lamparina do saco de couro. Uma lamparina de óleo, acesa, e um maço de papéis. Estava encostando a chama nos papéis. As listas. Os nomes da rede. O que o Jin-Woo precisava.
+
+E o homem da lona tinha tirado uma faca. E estava andando para a popa. Para o velho. Para o menino.
+
+A Ellie não pensou.
+
+Eu atiro quando alguém mandar ou quando alguém que eu amo for morrer se eu não atirar.
+
+Ela não conhecia o menino. Não amava o menino.
+
+Mas tinha onze anos. E o menino tinha uns doze. E um homem estava andando na direção dele com uma faca.
+
+E nenhuma das duas coisas que o Price tinha dito servia. E ela atirou mesmo assim.
+
+A quarta flecha não foi na corda. Foi na mão do homem da faca. Atravessou a palma. Pregou a mão dele no mastro, onde ele tinha se apoiado para passar.
+
+O homem gritou.
+
+A quinta flecha foi na lamparina. Na mão do homem de capa marrom. Acertou o vidro. A lamparina estourou. O óleo pegou fogo no chão do convés, longe dos papéis, porque ele tinha largado tudo para tapar o rosto.
+
+A sexta flecha foi na corda de baixo.
+
+A vela caiu inteira.
+
+O barco parou.
+
+**Shockwave (pelo comunicador):**
+
+— Dez segundos.
+
+**Price (pelo comunicador):**
+
+— ALFA. Agora.
+
+As cordas caíram da rampa. A ALFA desceu. O Ghost primeiro. Depois o Soap. Depois o Gaz. Depois o Price. Quatro segundos. Pés no convés. Fuzis levantados.
+
+O homem da capa marrom estava de joelho, apagando o fogo do chão com a própria capa. O homem da faca estava pendurado no mastro pela mão, gritando. O terceiro levantou as mãos antes de alguém mandar.
+
+O Ghost foi direto para a popa. Para o velho. Para o menino.
+
+O menino estava encolhido do lado do leme, com os braços em cima da cabeça. O Ghost se agachou na frente dele. Tirou a máscara. Um segundo. Só um. Para o menino ver que tinha um rosto ali.
+
+Depois pôs a máscara de volta. E estendeu a mão.
+
+O menino pegou.
+
+### O que o Price disse
+
+De volta na nave, no hangar, ninguém falou nada por um tempo.
+
+Os três da rede estavam sentados no chão, de mãos amarradas, com dois Custodes do lado. O homem da mão furada estava com a mão enfaixada pelo Shockwave e não reclamava mais. Os papéis estavam numa caixa de metal, meio chamuscados nas bordas, mas inteiros. O Jin-Woo já estava folheando.
+
+O velho e o menino estavam sentados num caixote, enrolados num cobertor, tomando sopa que o Gaz tinha trazido da cozinha. O velho não parava de olhar para a Ellie.
+
+A Ellie estava de pé na frente do Price.
+
+De placa. De botas. De chapéu. Com o arco na mão. Com o Laço atrás.
+
+O Price olhou para ela um tempo muito comprido.
+
+**Price:**
+
+— Eu disse duas coisas. Quando alguém mandar. Ou quando alguém que você ama for morrer.
+
+**Ellie:**
+
+— Eu sei.
+
+**Price:**
+
+— Ninguém mandou você atirar na mão do homem.
+
+**Ellie:**
+
+— Não.
+
+**Price:**
+
+— Você conhecia o menino?
+
+**Ellie:**
+
+— Não.
+
+**Price:**
+
+— Então você desobedeceu.
+
+A Ellie apertou o arco. Não desviou os olhos.
+
+**Ellie:**
+
+— Desobedeci.
+
+O hangar ficou em silêncio. O Arthur, no fundo, encostado no caixote, ficou duro. O Slayer, atrás dele, ficou exatamente igual.
+
+O Price respirou fundo.
+
+**Price:**
+
+— Eu vou mudar a regra.
+
+A Ellie piscou.
+
+**Price:**
+
+— A regra vai ser: você atira quando alguém mandar, ou quando alguém for morrer se você não atirar. Qualquer alguém. Não só quem você ama.
+
+Ele cruzou os braços.
+
+**Price:**
+
+— Porque eu fiquei a viagem inteira de volta pensando, e eu percebi que eu errei a regra. Eu escrevi ela como se você fosse uma arma. Uma arma tem que ter regra para não atirar errado. Mas você não é uma arma. Você viu um homem com uma faca andando para um menino e atirou. Na mão. Não no coração. Na mão. Com oitenta metros, com vento, com o barco subindo e descendo. Você escolheu a mão.
+
+Ele olhou para o Ghost. O Ghost fez que sim.
+
+**Price:**
+
+— Soldado de verdade faz isso. Arma não faz. Então a regra muda.
+
+A Ellie ficou parada. Sem saber o que fazer com a cara.
+
+O Price descruzou os braços.
+
+**Price:**
+
+— E tem mais uma coisa.
+
+Ele tirou alguma coisa do bolso do colete. Uma tira de pano. Cinza. Com um número bordado em linha branca. Pequeno. Torto. O Gaz tinha bordado na noite anterior, escondido, porque o Price tinha pedido, e o Gaz bordava mal.
+
+O número era cem.
+
+**Price:**
+
+— Aqui na Baluarte, codinome se ganha. O Ampulheta ganhou na montanha de bestas. O Calado ganhou ficando calado. O Laço ganhou pela fita.
+
+Ele estendeu a tira.
+
+**Price:**
+
+— Você ganhou o seu numa torre. Com uma flecha. A centésima.
+
+A Ellie pegou a tira. Olhou o número. Cem. Torto.
+
+**Price:**
+
+— Cem. É o seu codinome. Daqui para a frente, no rádio, é assim que a gente chama você.
+
+A Ellie ficou olhando a tira na mão.
+
+Depois olhou para o Arthur. No fundo do hangar.
+
+O Arthur não conseguiu dizer nada. Só fez que sim.
+
+A Ellie virou para o Laço.
+
+**Ellie:**
+
+— Amarra para mim?
+
+O Laço pegou a tira. Amarrou no braço esquerdo dela. Em cima da placa. Do mesmo jeito que ele usava as fitas dele. O nó ficou perfeito. O Laço dava nó perfeito.
+
+**Soap:**
+
+— Bem-vinda, Cem.
+
+**Gaz:**
+
+— Cem.
+
+**Ghost:**
+
+— Cem.
+
+O Price não disse nada. Só bateu duas vezes no ombro dela, na placa, e foi embora pelo hangar, porque o Price não sabia ficar perto quando alguma coisa ficava bonita demais.
+
+
+### O velho e o menino
+
+O velho chamava Brannoc. O menino, Tull.
+
+A Ellie soube porque foi sentar do lado deles no caixote, de placa e tudo, e perguntou. O velho demorou para responder. Ficou olhando para a tira no braço dela. Para o número.
+
+**Brannoc:**
+
+— Você é a menina da flecha. A de Etistin. A do vale.
+
+**Ellie:**
+
+— Sou.
+
+**Brannoc:**
+
+— O meu menino ouviu falar de você numa taverna em Telmore. Ele chegou em casa e disse que queria aprender a atirar igual.
+
+O Tull, enrolado no cobertor, ficou vermelho até as orelhas e afundou mais na sopa.
+
+**Ellie:**
+
+— Por que vocês estavam levando eles?
+
+O Brannoc baixou os olhos.
+
+**Brannoc:**
+
+— Eles chegaram em casa de noite. Os três. Disseram que, se eu não levasse eles até as ilhas de fora, eles iam levar o Tull. Para Alacrya. Disseram que lá precisam de menino para trabalhar nas minas.
+
+Ele apertou a caneca de sopa.
+
+**Brannoc:**
+
+— Eu sou pescador, menina. Eu nunca fiz mal para ninguém. Eu só sei pescar e remendar vela. Quando o homem da faca foi para a popa, eu sabia o que ele ia fazer. Eles iam jogar o Tull no mar. Para a nave parar e salvar ele. Para eles terem tempo de queimar os papéis.
+
+A Ellie ficou quieta.
+
+**Brannoc:**
+
+— E aí a flecha veio. Na mão dele. De lá de cima. De tão alto que eu nem vi de onde.
+
+Ele olhou para ela. Os olhos molhados.
+
+**Brannoc:**
+
+— Obrigado.
+
+A Ellie não sabia o que dizer. Ninguém tinha ensinado o que dizer quando alguém agradece por você ter acertado a mão de um homem.
+
+Então ela disse a única coisa que veio.
+
+**Ellie:**
+
+— Eu estraguei a sua vela. Desculpa.
+
+O Brannoc ficou olhando para ela.
+
+E riu. Um riso de velho. Que virou tosse. Que virou riso de novo.
+
+**Brannoc:**
+
+— A vela eu remendo. Eu remendo vela há quarenta anos. Isso é a coisa mais fácil do mundo.
+
+O Tull tirou a cara da sopa. Olhou para a Ellie. Para o arco.
+
+**Tull:**
+
+— É difícil?
+
+**Ellie:**
+
+— O quê?
+
+**Tull:**
+
+— Atirar de tão longe.
+
+A Ellie pensou. Do jeito sério dela.
+
+**Ellie:**
+
+— É. Eu errei a primeira. E eu errei a centésima umas dez vezes antes de acertar. Mas eu tinha alguém do lado que não deixava eu desistir.
+
+Ela olhou para o Laço, atrás dela. O Tull olhou também. Arregalou os olhos para o gigante de cinza com duas fitas no braço.
+
+**Tull:**
+
+— Ele fala?
+
+**Ellie:**
+
+— Não.
+
+**Tull:**
+
+— Nunca?
+
+A Ellie pensou na torre. Na bola escura. No telhado. Em alguém que nunca fala dizendo uma palavra.
+
+**Ellie:**
+
+— Quase nunca.
+
+### O menino no corredor
+
+No corredor do convés quatro, a Ellie encontrou o Elijah voltando do hangar. Suado. Cansado. Com a camisa do Soap grudada nas costas e a fita no pulso meio torta.
+
+Ele parou quando viu a tira no braço dela.
+
+Chegou perto. Leu o número.
+
+**Elijah:**
+
+— Cem.
+
+**Ellie:**
+
+— É o meu codinome. O Price deu. O Gaz bordou. Ficou torto.
+
+**Elijah:**
+
+— Ficou ótimo.
+
+A Ellie olhou para ele. Para o suor. Para as mãos dele, que tremiam um pouco.
+
+**Ellie:**
+
+— Você treinou com o Jin-Woo?
+
+**Elijah:**
+
+— Seis horas.
+
+**Ellie:**
+
+— E aí?
+
+O Elijah pensou.
+
+**Elijah:**
+
+— Eu achei a parede. A que a sua fita faz. Do lado de dentro. Eu fiquei encostado nela dez minutos. Depois vinte. Depois uma hora. Sem soltar nada.
+
+**Ellie:**
+
+— Isso é bom?
+
+**Elijah:**
+
+— O Jin-Woo disse que é. Ele sorriu. Um pouco. Eu nunca tinha visto ele sorrir.
+
+A Ellie esticou a mão. Arrumou a fita no pulso dele, que estava torta. Apertou o nó de novo. Com os dedos de onze anos. Ficou torto de outro jeito.
+
+**Ellie:**
+
+— Pronto.
+
+**Elijah:**
+
+— Obrigado, Cem.
+
+A Ellie sorriu tanto que o chapéu subiu.
+
+E foi embora pelo corredor, quase correndo, com o Laço atrás.
+
+O Elijah ficou olhando ela ir. Com a mão em cima da fita. Sentindo, do lado de dentro, a parede quente ficar um pouco mais quente.
+
+### A rampa, de noite
+
+À noite, a Infinity deixou o Brannoc e o Tull no porto de Telmore, com uma vela nova que o Shockwave tinha mandado fazer de um tecido que não rasgava, e com uma caixa de flechas pequenas, de treino, que a Ellie tinha separado da aljava dela sem ninguém pedir.
+
+Depois subiu e ficou parada em cima do mar, a mil metros, com a rampa aberta.
+
+O Arthur foi sentar na ponta da rampa.
+
+A Ellie já estava lá. De pernas para fora. Sem placa, sem botas, de pés descalços balançando no ar. Com o chapéu. Com a tira no braço.
+
+O Slayer ficou na porta do hangar. O Laço ficou do outro lado. Os dois de braços cruzados. Um olhando para o outro de vez em quando, como dois cachorros grandes que dividem a mesma varanda.
+
+O Arthur sentou do lado da irmã.
+
+Ficaram calados um tempo. O mar lá embaixo, preto, com a lua em cima.
+
+**Arthur:**
+
+— Eu quase falei. Hoje de manhã. Quando o Price disse oitenta metros.
+
+**Ellie:**
+
+— Eu vi.
+
+**Arthur:**
+
+— O Slayer não deixou.
+
+**Ellie:**
+
+— Eu vi também.
+
+O Arthur olhou para ela.
+
+**Arthur:**
+
+— Eu ia dizer que era longe demais. Que você não estava pronta. Que alguém da 141 podia fazer.
+
+**Ellie:**
+
+— Eu sei. Eu sabia que você ia dizer.
+
+**Arthur:**
+
+— E você?
+
+**Ellie:**
+
+— Eu ia fazer mesmo assim.
+
+O Arthur riu. Baixo. Cansado.
+
+**Arthur:**
+
+— Eu passei duas vidas tentando garantir que ninguém que eu amo precisasse fazer o que você fez hoje.
+
+**Ellie:**
+
+— Eu sei.
+
+**Arthur:**
+
+— Você sabe das duas vidas?
+
+**Ellie:**
+
+— A mamãe me contou. Depois que você contou para ela. Ela disse que eu tinha idade para saber que meu irmão era um velho dentro de um corpo novo.
+
+O Arthur cobriu o rosto com as mãos.
+
+**Ellie:**
+
+— Ela disse com essas palavras.
+
+**Arthur:**
+
+— Claro que disse.
+
+A Ellie balançou os pés. Ficou olhando o mar.
+
+**Ellie:**
+
+— Art.
+
+**Arthur:**
+
+— Hm.
+
+**Ellie:**
+
+— Você não precisa garantir mais. Está bom. Você garantiu duas vidas. Agora deixa eu garantir um pouco também.
+
+O Arthur tirou as mãos do rosto.
+
+Ficou olhando para a irmã. Onze anos. Pés descalços. Chapéu grande demais. Uma tira cinza no braço com um número torto bordado.
+
+**Arthur:**
+
+— Cem.
+
+A Ellie sorriu. Do jeito que sorria quando alguém dizia o nome dela certo.
+
+**Ellie:**
+
+— É.
+
+Lá atrás, na porta do hangar, o Slayer descruzou os braços. E cruzou de novo.
+
+Do outro lado, o Laço fez exatamente a mesma coisa.
+
+<!-- fim do capítulo 116 -->
+
+## Capítulo 117 — A mesa comprida
+
+### O oitavo dia
+
+O Custode plantou a grama no sexto dia.
+
+Ninguém mandou. Ninguém ajudou. Ele limpou o campo queimado do lado do lago no quinto, como tinha dito, arrancando com as mãos as raízes pretas e as pedras rachadas pelo fogo branco dos dragões. No sexto, desceu até a vila que ficava no pé da montanha, a três horas de caminhada, com a armadura dourada ainda suja de cinza e o corte no braço ainda fechando, e voltou com dois sacos de semente nas costas. Ninguém na vila soube o que dizer para um homem de três metros de altura, dourado, que entrou no armazém, apontou para os sacos de semente, deixou uma moeda de ouro de um mundo que não existia no balcão e foi embora.
+
+Ele plantou a grama com as mãos. Semente por semente. Em linhas retas. O capítulo verde, que estava levantando a parede do castelo, parou para olhar. O capitão de pele escura e olhos vermelhos ficou de pé em cima do muro, de braços cruzados, vendo o Custode trabalhar.
+
+Não disse nada. Mas no fim da tarde mandou dez homens com baldes. E os dez homens regaram.
+
+No sétimo dia, a grama não tinha nascido. Era cedo demais. A Rinia, do banquinho no pátio, disse que ia nascer. Que ela tinha visto. Que ia estar verde em três semanas.
+
+O Custode olhou para ela. Fez que sim. E continuou regando.
+
+No oitavo dia, às sete da manhã, ele estava de pé na beira do lago. Sozinho. Na frente do campo de terra escura com linhas retas de semente que não tinha nascido. Olhando para o ar em cima da água.
+
+O portão de Epheotus abriu às sete e dez.
+
+O Windsom primeiro. De pé, na beira do portão, com a mão levantada, segurando a abertura. Depois a Myre. Que não precisava ter vindo e veio. Depois as famílias. As mães. Os pais. Os velhos. Saindo devagar, olhando o vale, olhando a cratera, olhando o castelo com a parede meio levantada. Procurando as casas deles nas encostas.
+
+E depois as crianças.
+
+Trinta e uma.
+
+Saíram correndo. Do jeito que criança sai de qualquer lugar onde ficou muito tempo quieta. Pelo gramado de Epheotus, pela beira do portão, pela margem do lago, gritando, rindo, uma delas chorando porque tinha tropeçado, outra puxando a mão da mãe para mostrar alguma coisa.
+
+O menino da lança de madeira não correu.
+
+Ele saiu andando. Devagar. Por último. Com a lança na mão. Com o dedão para fora. Olhando para os lados. Procurando.
+
+Achou.
+
+O Custode estava de pé na beira do lago. Na frente do campo de terra escura.
+
+O menino parou. A cinco metros dele.
+
+**Menino:**
+
+— Você disse uma semana.
+
+**Custode:**
+
+— Eu disse.
+
+**Menino:**
+
+— Hoje é o oitavo dia.
+
+**Custode:**
+
+— É.
+
+**Menino:**
+
+— Uma semana tem sete.
+
+O Custode ficou parado.
+
+A Myre, na beira do portão, pôs a mão na boca. O Windsom olhou para o céu.
+
+O Custode, devagar, se ajoelhou. A armadura dourada fazendo barulho. Ficou da altura do menino. Mais alto ainda, mas quase.
+
+**Custode:**
+
+— Eu prometi vir daqui a uma semana. Uma semana depois do dia em que eu prometi. Eu prometi no dia da batalha, à uma da tarde. Uma semana depois daquilo é ontem, à uma da tarde.
+
+**Menino:**
+
+— Então você está atrasado.
+
+**Custode:**
+
+— Estou. Ontem, à uma da tarde, o portão não abriu. Só abriu hoje. Eu fiquei aqui de pé desde ontem, à uma da tarde, esperando.
+
+O menino ficou olhando para ele.
+
+**Menino:**
+
+— A noite inteira?
+
+**Custode:**
+
+— A noite inteira.
+
+O menino pensou nisso. Muito sério. Com a lança de madeira na mão.
+
+Depois olhou para o campo de terra escura atrás do Custode. As linhas retas. A terra molhada.
+
+**Menino:**
+
+— O que é isso?
+
+**Custode:**
+
+— Grama.
+
+**Menino:**
+
+— Não tem grama.
+
+**Custode:**
+
+— Vai ter. Daqui a três semanas. A vidente disse.
+
+**Menino:**
+
+— Você plantou?
+
+**Custode:**
+
+— Plantei.
+
+**Menino:**
+
+— Por quê?
+
+O Custode demorou para responder. Ninguém em nenhum mundo tinha perguntado isso para ele antes. Por que um Custode faz alguma coisa. Custodes não precisavam de porquê. Custodes guardavam.
+
+**Custode:**
+
+— Porque aqui era onde você treinava com a lança. E estava queimado. E você ia voltar.
+
+O menino ficou quieto.
+
+Depois andou os cinco metros. Parou na frente do Custode ajoelhado. E fez uma coisa que nenhum dos adultos olhando esperava.
+
+Estendeu a lança de madeira.
+
+**Menino:**
+
+— Segura para mim. Até a grama nascer.
+
+O Custode olhou para a lança. Um pedaço de madeira de um metro, mal lixado, com a ponta arredondada para ninguém se machucar.
+
+Pegou.
+
+Com as duas mãos. Com o cuidado com que pegaria a lança dele mesmo, a de verdade, a que tinha atravessado dezoito criaturas no primeiro minuto da batalha.
+
+**Custode:**
+
+— Eu seguro.
+
+O menino fez que sim. Satisfeito. E saiu correndo atrás das outras crianças, pela margem do lago, gritando o nome de alguém.
+
+O Custode ficou ajoelhado na beira do lago, com a lança de madeira nas mãos, muito tempo.
+
+A Rinia, no banquinho do pátio, comeu um pedaço de bolo.
+
+**Rinia:**
+
+— Eu falei que ia ser assim.
+
+Ninguém estava ouvindo. Mas ela falou mesmo assim.
+
+### A Muralha
+
+No décimo sétimo dia, a Infinity desceu na Muralha.
+
+O Albanth estava esperando no pátio de cima, de armadura limpa e barba feita, o que nunca acontecia. Atrás dele, a guarnição inteira, em fileira. Eles tinham ouvido falar de Etistin. Do vale. Da menina. Todo mundo em Dicathen tinha ouvido.
+
+Mas o Arthur não olhou para o Albanth.
+
+Olhou para a torre leste.
+
+Na porta da torre, três pessoas de pé. Um homem alto, de barba castanha, com um braço numa tipoia. Uma mulher de cabelo castanho preso, de avental de curandeira por cima da roupa. E, entre os dois, sem tipoia e sem avental, a Jasmine, de braços cruzados, encostada na parede, que tinha vindo de longe só para ver a cara do Reynolds quando a nave pousasse.
+
+E atrás dos três, os quatro Shadowkeepers dos pais. O Grandão e o Pequeno, como o Durden tinha batizado dois deles, e os outros dois, que continuavam sem nome. De pé. Imóveis. Do mesmo jeito que estavam desde o primeiro dia.
+
+A rampa abriu.
+
+O Arthur desceu primeiro. O Slayer atrás.
+
+E depois a Ellie.
+
+De placa. De botas. De chapéu. Com o arco nas costas e a aljava cheia. Com a tira cinza no braço esquerdo e o número torto bordado. Com o Laço um passo atrás.
+
+A Alice viu.
+
+E parou de respirar.
+
+O Arthur viu ela parar. Viu o rosto dela mudar. Não de uma vez. Devagar. Do sorriso de quando a nave pousou, para uma coisa sem nome, para outra coisa que o Arthur conhecia de quando ele era pequeno, nas duas vidas, e fazia alguma coisa muito errada.
+
+A Ellie viu também.
+
+Parou no meio da rampa.
+
+**Ellie:**
+
+— Oi, mãe.
+
+A Alice não respondeu.
+
+Olhou a placa. As botas. O arco. A tira. O número.
+
+O Reynolds, do lado dela, abriu a boca. Fechou. Olhou para o Arthur. O Arthur não desviou os olhos.
+
+**Reynolds:**
+
+— Art.
+
+**Arthur:**
+
+— Pai.
+
+**Reynolds:**
+
+— Isso é o que eu estou pensando que é?
+
+**Arthur:**
+
+— É.
+
+O Reynolds ficou olhando para a filha. Para o número no braço dela.
+
+**Reynolds:**
+
+— Cem.
+
+**Ellie:**
+
+— É o meu codinome. Eu ganhei. O Price deu.
+
+O Reynolds não disse nada. Mas o Arthur viu os olhos dele ficarem molhados, e viu ele não saber se era de orgulho ou de medo, e viu ele decidir que era das duas coisas e que estava tudo bem.
+
+A Alice continuava sem falar.
+
+Ela desceu os três degraus da porta da torre. Atravessou o pátio. Passou pelo Arthur sem olhar para ele. Parou na frente da Ellie, no pé da rampa.
+
+E se ajoelhou.
+
+Pegou a tira cinza com dois dedos. Olhou o número. O bordado torto.
+
+**Alice:**
+
+— Quem bordou isso?
+
+**Ellie:**
+
+— O Gaz.
+
+**Alice:**
+
+— Ele borda mal.
+
+**Ellie:**
+
+— Borda.
+
+A Alice passou o polegar em cima do número. Uma vez. Devagar.
+
+Depois levantou. Olhou para a Ellie de cima. Olhou para o Laço, atrás dela. Olhou para o Arthur.
+
+**Alice:**
+
+— Eu quero falar com você. Sozinha. Agora.
+
+O Arthur fez que sim.
+
+O Slayer não se mexeu. Ia junto. Ninguém precisou dizer.
+
+A Alice olhou para o Slayer. Para o capacete rachado.
+
+**Alice:**
+
+— Ele pode vir. Ele sempre vem.
+
+### A cabine
+
+A cabine do convés dois tinha uma mesa, duas cadeiras e uma janela redonda.
+
+A Alice não sentou. O Arthur também não. O Slayer ficou na porta, por dentro, encostado.
+
+**Alice:**
+
+— Ela tem onze anos.
+
+**Arthur:**
+
+— Eu sei.
+
+**Alice:**
+
+— Ela tem onze anos, Arthur. Ela ainda dorme com a luz acesa quando tem tempestade. Ela ainda me pede para trançar o cabelo dela antes de dormir. Ela ainda não sabe a tabuada do sete.
+
+**Arthur:**
+
+— Eu sei, mãe.
+
+**Alice:**
+
+— E ela está de armadura. Na guerra. Com um número no braço.
+
+O Arthur não respondeu.
+
+**Alice:**
+
+— Você me prometeu. No refúgio. Na noite em que você contou que era rei em outro mundo. Você me prometeu que ela ia ficar longe disso.
+
+**Arthur:**
+
+— Eu prometi.
+
+**Alice:**
+
+— E?
+
+O Arthur respirou.
+
+**Arthur:**
+
+— E eu não consegui cumprir. Eu tentei. Eu passei semanas tentando. Eu conversei com o Slayer, com o Price, com a Rinia. Eu quase falei não na frente de todo mundo. Eu quase falei não ontem mesmo. Mas a promessa que o Slayer fez para ela era mais antiga que a minha. Cem de cem a trinta metros e ele dizendo "Bom". E ela cumpriu. Mãe, ela cumpriu de um jeito que ninguém...
+
+Ele parou.
+
+**Arthur:**
+
+— Ela derrubou uma Foice. Ela salvou o vale. Ela salvou o Elijah. Ela salvou o Laço. Ela tem onze anos e ela fez isso tudo numa manhã. E depois disso, eu não tenho mais como dizer para ela que ela não pode.
+
+A Alice ficou olhando para ele.
+
+**Alice:**
+
+— Você tem. Você é o irmão dela.
+
+**Arthur:**
+
+— Eu sou o irmão dela. Não o dono.
+
+A Alice abriu a boca.
+
+E a porta da cabine abriu.
+
+O Slayer não tinha se mexido. A porta abriu porque a Ellie abriu. Do lado de fora. Ela estava ouvindo. Claro que estava ouvindo.
+
+O Laço estava atrás dela, no corredor. Não entrou.
+
+A Ellie entrou.
+
+Sem placa. Tinha tirado. Sem botas. Tinha tirado também. De meia. Com o chapéu na mão. Parou no meio da cabine. Entre a mãe e o irmão.
+
+**Ellie:**
+
+— Mãe.
+
+**Alice:**
+
+— Ellie, sai, a gente está...
+
+**Ellie:**
+
+— Mãe. Eu quero contar uma coisa. Uma só. Depois eu saio.
+
+A Alice ficou quieta.
+
+**Ellie:**
+
+— Semana passada, a gente foi atrás de um barco. Tinha três homens ruins nele. E um velho pescador. E um menino. Um pouco maior que eu. Chama Tull.
+
+Ela apertou o chapéu nas mãos.
+
+**Ellie:**
+
+— Eu estava a oitenta metros. Em cima do mar. Na rampa da nave. E um dos homens ruins pegou uma faca e foi andando para o menino. Para jogar ele no mar.
+
+A Alice ficou branca.
+
+**Ellie:**
+
+— E a regra que o Price me deu dizia que eu só podia atirar se alguém mandasse ou se alguém que eu amasse fosse morrer. E ninguém mandou. E eu não conhecia o Tull. E eu atirei mesmo assim.
+
+Ela olhou para a mãe.
+
+**Ellie:**
+
+— Na mão. Não no coração. Eu escolhi a mão. Ninguém me ensinou isso. Você me ensinou. Quando eu era pequena e o menino da rua de baixo jogou pedra no gato e eu quis bater nele, você disse que a gente não machuca mais do que precisa. Que machucar mais do que precisa é virar a pedra.
+
+A Alice não disse nada.
+
+**Ellie:**
+
+— Eu não virei a pedra, mãe. Eu estou na guerra, mas eu não virei a pedra. Eu acho que é por isso que eu posso estar.
+
+A cabine ficou em silêncio.
+
+O Slayer, na porta, não se mexeu.
+
+A Alice ficou olhando para a filha. De meia. Com o chapéu nas mãos. Com o rosto sério de quem tinha ensaiado aquilo no corredor e esquecido metade.
+
+E a Alice se ajoelhou de novo.
+
+E abraçou a filha.
+
+Forte. Com o rosto no ombro dela. Do jeito que abraçava quando a Ellie era muito pequena e acordava de pesadelo.
+
+E chorou. Sem barulho. Com os ombros tremendo.
+
+A Ellie abraçou de volta. Com o chapéu ainda na mão, batendo nas costas da mãe.
+
+**Alice (no ombro da Ellie):**
+
+— A tabuada do sete.
+
+**Ellie:**
+
+— O quê?
+
+**Alice:**
+
+— Você vai aprender a tabuada do sete. Na nave. Toda noite. Eu vou perguntar pelo rádio.
+
+**Ellie:**
+
+— Mãe.
+
+**Alice:**
+
+— Toda noite.
+
+**Ellie:**
+
+— Tá bom.
+
+O Arthur virou para a janela. Porque não queria que nenhuma das duas visse a cara dele.
+
+O Slayer, na porta, virou o capacete para o corredor. Porque também não queria.
+
+### O vale, cheio
+
+A Infinity chegou no vale às quatro da tarde.
+
+A grama não tinha nascido. Mas o campo do lado do lago estava molhado e escuro, com as linhas retas de semente, e na ponta do campo, encostada numa pedra, tinha uma lança de madeira de um metro, com a ponta arredondada, de pé, como uma bandeira.
+
+O Custode estava do lado dela.
+
+O vale estava cheio. As casas das encostas tinham fumaça nas chaminés de novo. As famílias tinham voltado. As crianças corriam pelo pátio do castelo, entre os homens do capítulo verde, que tinham terminado a parede e agora fingiam que não se importavam de ter trinta e uma crianças puxando a armadura deles para ver a salamandra pintada no ombro.
+
+A Rinia estava no banquinho do pátio. Com o bolo.
+
+Os Grey Knights estavam na muralha. O da marca de sapato no joelho, o que tinha levado o golpe na batalha, estava de pé de novo. Andando com uma bengala de metal que o Shockwave tinha feito. Ele fingia que não precisava. Precisava.
+
+A Boo estava deitada atravessada na porta da cozinha. Ocupando a porta inteira.
+
+O Reynolds desceu da rampa e ficou olhando tudo. O castelo. A cratera. O lago. A parede nova, com as pedras de cor um pouco diferente das antigas.
+
+**Reynolds:**
+
+— Foi aqui.
+
+**Arthur:**
+
+— Foi aqui.
+
+O Reynolds olhou para a torre. Para a janela do quarto da Ellie. Para o beiral.
+
+**Reynolds:**
+
+— E ela estava ali.
+
+**Arthur:**
+
+— Ali.
+
+O Reynolds ficou olhando a janela muito tempo. Depois olhou para o telhado. Onde o Laço tinha ficado de pé, na frente da bola escura. Depois olhou para o Laço, que estava atrás da Ellie, no pé da rampa, com as duas fitas no braço.
+
+O Reynolds atravessou o pátio. Parou na frente do Laço.
+
+O Laço era mais alto que ele dois palmos. Mais largo que ele o dobro.
+
+O Reynolds estendeu a mão.
+
+O Laço olhou para a mão. Ficou olhando muito tempo. Nenhum humano nunca tinha estendido a mão para ele. Para nenhum deles. Os Shadowkeepers não apertavam mão. Não era uma coisa que eles faziam.
+
+O Laço apertou.
+
+**Reynolds:**
+
+— Obrigado.
+
+O Laço não respondeu. Claro. Mas não soltou a mão do Reynolds por um tempo. E quando soltou, o Reynolds esfregou os dedos, porque o aperto do Laço tinha sido mais forte do que ele esperava.
+
+### A Sylvie
+
+O portão de Epheotus abriu às cinco e meia.
+
+Ninguém estava esperando. O Windsom não tinha avisado. Ele simplesmente apareceu em cima do lago, com o portão aberto atrás dele, e uma raposa branca pulou pela abertura, correu pela margem, atravessou o campo de semente, passou pelo Custode, passou pela lança de madeira, passou pelas crianças, e pulou no peito do Arthur.
+
+O Arthur caiu sentado no chão do pátio.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+**Arthur:**
+
+— Sylvie.
+
+**Sylvie (mentalmente):**
+
+*A vovó Myre disse que eu podia voltar. A mancha sumiu. Olha.*
+
+Ela virou de barriga para cima, no colo dele, mostrando o peito. O pelo branco. Sem mancha nenhuma.
+
+O Arthur passou a mão. Devagar. A marca na palma dele ficou quente. Uma vez. Como quem cumprimenta.
+
+**Sylvie (mentalmente):**
+
+*Ela falou oi. A marca. Eu senti.*
+
+**Arthur:**
+
+— Eu também.
+
+**Sylvie (mentalmente):**
+
+*E eu trouxe pão.*
+
+Ela pulou do colo dele. Correu de volta até a beira do portão. Onde o Windsom estava segurando uma cesta grande de vime, com um pano branco por cima, com uma cara de quem não tinha concordado em carregar cesta nenhuma e tinha carregado mesmo assim.
+
+A Sylvie pegou a alça da cesta com a boca. Era maior que ela. Arrastou pela grama. Pelo campo de semente. Até os pés da Ellie.
+
+**Sylvie (mentalmente):**
+
+*Para a Ellie. Da vovó Myre. Ela disse que o pão dela é para a Ellie para sempre. Ela disse que a Ellie nunca mais vai comer pão ruim enquanto a vovó Myre for viva. E a vovó Myre vai ser viva por muito tempo.*
+
+A Ellie se ajoelhou. Tirou o pano.
+
+Dentro da cesta, doze pães redondos, dourados, ainda quentes. E um bilhete. Na letra comprida e elegante da Myre.
+
+"Para a menina que fez o meu marido ficar quieto numa reunião. Não gastar tudo no primeiro dia."
+
+A Ellie riu.
+
+### A mãe
+
+A Alice viu o Elijah às seis.
+
+Ele estava no pátio, encostado na parede nova do castelo, de camisa do Soap, olhando as crianças brincarem. Sozinho. A fita no pulso.
+
+A Alice parou na frente dele.
+
+O Elijah endireitou as costas. Ficou duro. O Arthur, do outro lado do pátio, viu ele ficar duro.
+
+O Elijah não sabia o que a Alice sabia. O Arthur não tinha contado. Ninguém tinha contado.
+
+**Alice:**
+
+— Elijah.
+
+**Elijah:**
+
+— Senhora Leywin.
+
+**Alice:**
+
+— Você está mais magro.
+
+**Elijah:**
+
+— Eu fiquei três semanas dormindo.
+
+**Alice:**
+
+— Eu sei. A Ellie me contou. Pelo rádio. Todo dia. Ela contava quantas vezes você mexeu o dedo.
+
+O Elijah ficou vermelho.
+
+A Alice olhou para ele um tempo comprido. Do jeito que olhava para as pessoas. Lendo uma página.
+
+**Alice:**
+
+— Você está diferente.
+
+O Elijah não respondeu.
+
+**Alice:**
+
+— Você parece mais velho. Nos olhos.
+
+**Elijah:**
+
+— Eu me sinto mais velho.
+
+A Alice fez que sim. Devagar.
+
+**Alice:**
+
+— O Arthur ficou assim uma vez. Quando era pequeno. Com três anos. Ele me olhou um dia de um jeito que criança de três anos não olha. E eu soube. Eu não sabia o quê. Mas eu soube que tinha mais alguém ali dentro.
+
+O Elijah ficou parado.
+
+**Alice:**
+
+— Eu não vou perguntar o que é. Se você quiser contar, você conta. Se não quiser, não conta. O Arthur levou anos para me contar o dele.
+
+Ela chegou mais perto. Pôs a mão no rosto dele. Do jeito que tinha posto no refúgio, semanas antes, quando ele estava com febre.
+
+**Alice:**
+
+— Mas você vai jantar. Hoje. Na mesa. Com a gente. Você está magro demais. Filho.
+
+O Elijah ficou olhando para ela.
+
+E alguma coisa nele, o Arthur viu do outro lado do pátio, uma coisa que estava dura desde o dia em que ele acordou, se soltou.
+
+**Elijah:**
+
+— Sim, senhora.
+
+### A mesa comprida
+
+O jantar foi no pátio. Porque não cabia no salão.
+
+O capítulo verde fez a mesa. Com as tábuas que tinham sobrado da parede. Uma mesa comprida. Muito comprida. De uma ponta do pátio até a outra. Com bancos dos dois lados.
+
+Sentaram todos.
+
+O Arthur na ponta. O Slayer de pé atrás dele, porque o Slayer não sentava em mesa, e ninguém pediu. A Sylvie no colo do Arthur, de raposa, comendo pedaço de pão. O Reynolds e a Alice do lado direito. A Ellie do lado esquerdo, de chapéu, com o Laço de pé atrás dela. O Elijah do lado da Ellie, com a sombra chamada Wilbeck em algum lugar no chão embaixo do banco dele. A Tessia e o time dela. A Jasmine, que tinha vindo na nave sem ninguém convidar. A Orla e os cinquenta e um. O Price e a ALFA. O Jin-Woo, sentado de lado no banco, de costas para metade da mesa, porque gostava de ver as duas portas. O Custode, de pé na ponta de lá, com a lança de madeira encostada na mesa. O capitão do capítulo verde. Os Grey Knights. A Rinia, com bolo.
+
+O Ampulheta, de máscara, sentado do lado da Rinia. Comendo o pão da Myre devagar. Sem comentar que era o melhor pão de Epheotus, porque todo mundo ali já sabia.
+
+E as crianças. Trinta e uma. Espalhadas pela mesa inteira, entre os soldados, roubando comida do prato de quem estivesse distraído.
+
+O menino da lança sentou do lado do Custode. Não na mesa. No chão. Encostado na perna dourada.
+
+A Ellie, no meio da mesa, estava contando alguma coisa para o Elijah. Do barco. Do Tull. Do Price trocando a regra. E o Gaz, do outro lado, interrompeu para dizer que o bordado não estava torto, que era estilo, e a Ellie disse que era torto, e o Gaz disse que era estilo, e o Soap disse que era torto, e o Ghost, sem tirar a máscara, levantou a mão como quem vota.
+
+Torto.
+
+A Ellie riu.
+
+Riu tanto que o chapéu caiu. Riu com a cabeça para trás, com os olhos fechados, segurando a barriga, com o pão na mão, com o Elijah rindo do lado dela e o Laço atrás, imóvel, e a mesa inteira olhando para ela.
+
+O Arthur viu.
+
+Viu a irmã rindo numa mesa comprida, no meio de todo mundo que ele amava.
+
+E olhou para a Rinia.
+
+A Rinia estava olhando para ele. Do outro lado da mesa. Com o garfo parado no ar.
+
+Ela não disse nada. Só sorriu. E fez que sim. Uma vez.
+
+Era a versão. A que ela tinha visto. A da mesa comprida.
+
+O Arthur sentiu a marca na palma ficar quente.
+
+Atrás dele, o Slayer pôs a mão no ombro dele. Leve. Uma vez.
+
+E deixou lá.
+
+<!-- fim do capítulo 117 -->
+
+## Capítulo 118 — O outro nome
+
+### As cavernas
+
+As cavernas ficavam embaixo do vale.
+
+Antes da invasão, eram só cavernas. Frias, úmidas, com água pingando do teto e morcegos nos cantos. A Rinia usava a primeira delas para guardar queijo. Depois, na semana antes do dia de Etistin, o capítulo verde tinha descido com mil homens, aberto túneis entre elas, escorado os tetos, e transformado tudo num labirinto de pedra onde cabia um exército inteiro esperando.
+
+No dia da batalha, o exército tinha saído. As cavernas tinham ficado vazias. E o capitão de pele escura tinha mandado fechar as entradas com pedra, porque não confiava em buraco aberto embaixo de casa com criança.
+
+Mas criança acha buraco.
+
+No vigésimo dia depois da batalha, quatro crianças do vale acharam uma entrada que o capítulo verde não tinha fechado. Uma fenda pequena, atrás de um arbusto, na encosta norte, do tamanho de um corpo de menino deitado. E entraram. Com uma vela. Porque ninguém tinha dito que não podia, e porque o menino mais velho, de dez anos, tinha jurado que lá dentro tinha um tesouro dos soldados de armadura verde.
+
+Às dez da manhã, a encosta norte tremeu.
+
+Não muito. Um tremor só. Curto. Como se a montanha tivesse soluçado.
+
+E a fenda atrás do arbusto fechou.
+
+### Quem ouviu
+
+A Mica não estava no vale. Estava em Etistin, com as Lanças.
+
+Mas a Ellie ouviu.
+
+Ela estava na torre, treinando com o Laço. Flecha em palha, da janela, a trinta metros, como sempre, porque o Price dizia que até soldado com codinome treina o básico todo dia. Ela sentiu o tremor pelos pés. Parou de puxar a corda.
+
+E depois ouviu o grito.
+
+Longe. Abafado. Vindo da encosta norte. Uma mulher gritando um nome. E depois outro nome. E depois outra mulher.
+
+A Ellie largou o arco.
+
+Desceu a escada da torre correndo. O Laço atrás. Atravessou o pátio. Passou pela Boo, que levantou a cabeça. Passou pela Rinia no banquinho, que não estava comendo bolo e que estava de olhos fechados.
+
+**Rinia:**
+
+— Encosta norte, menina. Quatro. Vivos. Por enquanto.
+
+A Ellie não parou.
+
+Na encosta norte, tinha gente. As mães. Três delas. Uma estava cavando com as mãos no lugar onde o arbusto tinha estado. As unhas quebradas. Sangue nos dedos. Outra estava gritando para dentro da terra. A terceira estava de joelho, sem conseguir fazer nada.
+
+E do lado delas, o Elijah.
+
+Ele tinha chegado antes. Ninguém sabia como. Ele estava na encosta havia vinte minutos, andando pelo jardim de ervas da Rinia, quando sentiu o tremor, e tinha subido correndo.
+
+Estava de pé, olhando para a terra. Com as mãos abertas. A fita no pulso.
+
+**Ellie:**
+
+— Elijah!
+
+Ele não virou.
+
+**Elijah:**
+
+— São quatro. O Bram, de dez anos. A irmã dele, de sete. Os dois gêmeos da casa do moinho, de oito. Eles estão a seis metros para dentro. Numa câmara pequena. O teto caiu na frente deles. Não em cima. Na frente. Eles estão vivos. Mas o ar está acabando. E o teto em cima deles está rachado.
+
+A Ellie parou do lado dele.
+
+**Ellie:**
+
+— Como você sabe?
+
+**Elijah:**
+
+— As runas da terra. O Rahdeas me ensinou a ouvir a pedra. Eu estou ouvindo.
+
+Ele estava suando. As mãos tremendo.
+
+**Elijah:**
+
+— O teto em cima deles vai cair. Em menos de dez minutos. Eu sinto ele rachando. Uma rachadura por vez.
+
+**Ellie:**
+
+— Chama o capitão verde. Ele carrega pedra com uma mão.
+
+**Elijah:**
+
+— Ele está do outro lado do vale. Na muralha sul. Leva quinze minutos para chegar. E se ele cavar daqui, de fora, o tremor da pedra que ele tirar derruba o teto em cima deles.
+
+A Ellie olhou para a encosta. Para as mães. Para a terra.
+
+**Ellie:**
+
+— Então o que a gente faz?
+
+O Elijah não respondeu.
+
+Olhou para as mãos dele. Para a fita.
+
+**Elijah:**
+
+— Tem um jeito.
+
+### O jeito
+
+O Arthur chegou à encosta norte quatro minutos depois do tremor. Com o Slayer. Correndo. Tinha estado na ponte da Infinity, em cima do vale, e a Rinia tinha falado pelo rádio uma palavra só: "Encosta."
+
+Quando chegou, o Elijah estava sentado no chão.
+
+De pernas cruzadas. Do jeito que sentava com o Jin-Woo no hangar. As duas mãos espalmadas na terra, onde o arbusto tinha estado. Os olhos fechados.
+
+E saía dele uma coisa.
+
+O Arthur viu e parou.
+
+Os fios. Os mesmos fios escuros do quarto do convés quatro, no dia em que ele acordou. Finos. Muitos. Saindo das palmas dele e entrando na terra. Como raízes. Como dedos procurando alguma coisa no escuro.
+
+Mas não estavam procurando o Arthur. Não estavam se esticando para nada. Estavam entrando na pedra. E dentro da pedra, o Arthur sentiu pela marca na palma, eles estavam fazendo alguma coisa. Segurando. Escorando. Como as vigas de madeira que o capítulo verde tinha posto nos túneis.
+
+E em volta das palmas do Elijah, por cima dos fios escuros, tinha uma outra luz. Pequena. Fraca. Cor de terra. As runas. As runas de terra que um anão de rosto de pedra tinha ensinado para um menino que ele ia entregar.
+
+As duas coisas juntas. A escura e a cor de terra. Entrando na montanha.
+
+A fita no pulso do Elijah estava brilhando. Rosa. Forte. Mais forte do que o Arthur já tinha visto.
+
+**Arthur:**
+
+— Elijah.
+
+O Elijah não abriu os olhos.
+
+**Elijah:**
+
+— Não me toca. Ninguém me toca. Se alguém encostar em mim agora, eu solto.
+
+A Ellie estava do lado dele. De joelho. Com as mãos no colo. Sem encostar.
+
+**Ellie:**
+
+— Ele está segurando o teto.
+
+**Arthur:**
+
+— Com o quê?
+
+**Ellie:**
+
+— Com a coisa. A que acordou. Ele disse que ela quer puxar. Que ela foi feita para puxar. Então ele está deixando ela puxar. Mas puxar para cima. O teto. Para não cair.
+
+O Arthur olhou para o Elijah.
+
+O rosto dele estava branco. O suor escorrendo. Os lábios mexendo sem som. Contando. O Arthur reconheceu. Era a mesma contagem que a Ellie fazia com as flechas. Um. Dois. Três.
+
+**Elijah:**
+
+— Eu não consigo tirar eles de lá. Só segurar. Alguém tem que abrir. Do lado. Sem tremer a pedra de cima.
+
+O Arthur pensou. Rápido.
+
+Não podia usar mana. A mana dele na terra ia tremer tudo. Não podia usar a armadura. Não podia usar a espada.
+
+Olhou para o Slayer.
+
+O Slayer já estava olhando para a encosta. Não para o lugar do arbusto. Para três metros à esquerda. Onde a terra era mais escura.
+
+**Doom Slayer:**
+
+— Aqui.
+
+**Arthur:**
+
+— Como você sabe?
+
+O Slayer não respondeu. Mas o Arthur ouviu, pelo rádio, a voz do Shockwave, que estava olhando tudo do alto, da nave, com os sensores.
+
+**Shockwave (pelo comunicador):**
+
+— Três metros à esquerda da fenda. A pedra ali é porosa. Arenito. Separada da câmara por um metro e vinte. Se alguém cortar sem impacto, sem tremor, a câmara fica intacta.
+
+**Arthur:**
+
+— Sem impacto. Como se corta pedra sem impacto?
+
+O Slayer tirou o Crucible das costas.
+
+A lâmina vermelha acendeu. Sem barulho. Só a luz. Vermelha. Quente. Argent.
+
+O Arthur entendeu.
+
+O Crucible não cortava batendo. Cortava derretendo. Como faca quente em manteiga. Sem tremor. Sem impacto. A pedra ia simplesmente deixar de estar ali.
+
+O Slayer se ajoelhou na encosta. Três metros à esquerda. Encostou a ponta da lâmina na terra.
+
+E começou a cortar. Devagar. Muito devagar. Um palmo por vez.
+
+A terra fumegou. A pedra embaixo dela ficou vermelha. Depois laranja. Depois escorreu. Como cera.
+
+O Slayer cortou um círculo. Do tamanho de um homem agachado. E empurrou o Crucible para a frente. Para dentro. Um palmo por vez.
+
+**Shockwave (pelo comunicador):**
+
+— Oitenta centímetros. Sessenta. O teto da câmara está estável. Ele está segurando.
+
+O Arthur olhou para o Elijah.
+
+O Elijah estava tremendo. O corpo inteiro. Os fios escuros saindo das mãos dele estavam mais grossos agora. Mais escuros. Mais rápidos. Como se a coisa dentro dele tivesse percebido que estava segurando alguma coisa e quisesse, em vez disso, puxar.
+
+A fita brilhou mais forte.
+
+**Elijah (entre os dentes):**
+
+— Ela quer soltar. Ela quer derrubar. Ela está dizendo que é mais fácil. Que eu só preciso parar de segurar e tudo fica leve.
+
+**Ellie:**
+
+— Não escuta.
+
+**Elijah:**
+
+— Eu estou escutando. Eu não consigo não escutar.
+
+A Ellie olhou para ele. Para a fita. Para as mãos dele na terra.
+
+E fez uma coisa que ninguém tinha dito para ela fazer. Que o Elijah tinha dito para ninguém fazer.
+
+Pôs a mão em cima da fita.
+
+Só em cima da fita. Não na pele. No pano. Os dedos de onze anos em cima do nó torto que ela mesma tinha dado.
+
+O Elijah não soltou.
+
+Os fios escuros pararam de engrossar. Ficaram do mesmo tamanho. Depois, devagar, ficaram mais finos. E a luz cor de terra das runas, por cima deles, ficou mais forte.
+
+**Ellie:**
+
+— Eu estou aqui. Eu não estou empurrando nada. Eu só estou aqui.
+
+O Elijah abriu os olhos. Pela primeira vez desde que tinha sentado. Olhou para ela.
+
+E respirou.
+
+**Shockwave (pelo comunicador):**
+
+— Vinte centímetros. Dez. Passou.
+
+O Slayer puxou o Crucible para fora. A lâmina apagou.
+
+Do outro lado do buraco, no escuro, uma voz de criança gritou.
+
+O Slayer enfiou o braço inteiro no buraco ainda quente. Sem luva. Sem se importar com o calor da pedra derretida. E puxou de lá de dentro, pela mão, uma menina de sete anos, preta de terra, tossindo, de olhos arregalados.
+
+Entregou para a mãe.
+
+Enfiou o braço de novo. Os gêmeos. Um, depois o outro.
+
+Enfiou de novo. O Bram. Dez anos. Com a vela apagada ainda na mão. Chorando.
+
+A mãe do Bram caiu de joelho e agarrou ele.
+
+**Shockwave (pelo comunicador):**
+
+— Câmara vazia. O menino pode soltar.
+
+**Arthur:**
+
+— Elijah. Pode soltar.
+
+O Elijah não soltou.
+
+**Arthur:**
+
+— Elijah.
+
+**Elijah:**
+
+— Eu não sei como.
+
+A voz dele estava fraca.
+
+**Elijah:**
+
+— Eu sei segurar. O Jin-Woo me ensinou a encontrar e a segurar. Ele não me ensinou a soltar sem derrubar.
+
+A Ellie apertou a fita. Um pouco.
+
+**Ellie:**
+
+— Igual à flecha.
+
+O Elijah olhou para ela.
+
+**Ellie:**
+
+— Quando você solta uma flecha, você não larga. Você abre os dedos. Devagar. Um de cada vez. Primeiro o de baixo. Depois o do meio. Depois o de cima. E a corda vai sozinha. Ela sabe para onde ir.
+
+O Elijah ficou olhando para ela.
+
+Depois fechou os olhos de novo.
+
+E abriu os dedos. Devagar. Um de cada vez.
+
+Os fios escuros recolheram. Para dentro das palmas. Para dentro dele. Como água descendo um ralo. Devagar. Sem pressa. Sem puxar nada junto.
+
+A luz cor de terra ficou por último. Sozinha, por um segundo, em cima da terra. E depois apagou também.
+
+Lá dentro, na câmara vazia, a seis metros, o teto caiu.
+
+Com um barulho surdo, abafado. A encosta tremeu. Uma vez.
+
+E parou.
+
+Ninguém estava lá dentro.
+
+
+### Depois
+
+O Elijah desmaiou dois segundos depois.
+
+Não caiu. A Ellie segurou. Ele tombou para o lado, devagar, e a Ellie estava ali, e segurou a cabeça dele antes de bater na terra. O Laço chegou um segundo depois e segurou o resto.
+
+O Arthur se ajoelhou do outro lado. Pôs dois dedos no pescoço dele.
+
+Batendo. Rápido. Mas batendo.
+
+**Shockwave (pelo comunicador):**
+
+— Exaustão de núcleo. Não é dano. Ele usou tudo o que tinha e mais um pouco. Vai dormir doze horas. Talvez dezesseis. Depois vai acordar com fome.
+
+O Arthur soltou o ar que estava segurando.
+
+As mães estavam em volta. Com as crianças agarradas. Pretas de terra. Chorando, todas, as mães e as crianças. A mãe do Bram, de joelho, segurando o filho com um braço, estendeu a outra mão. Tocou o braço do Elijah desmaiado. Só tocou.
+
+**Mãe do Bram:**
+
+— Quem é ele?
+
+O Arthur olhou para o Elijah. Para o rosto branco. Para a fita no pulso, que tinha parado de brilhar e estava só rosa. Pano rosa. Nó torto.
+
+**Arthur:**
+
+— Ele é o menino que estava dormindo no convés quatro.
+
+**Mãe do Bram:**
+
+— O que eles vieram buscar?
+
+O Arthur não respondeu logo.
+
+**Arthur:**
+
+— É.
+
+A mãe do Bram ficou olhando para o Elijah muito tempo.
+
+**Mãe do Bram:**
+
+— Então eles vieram buscar o menino errado. Esse não é de ninguém. Esse é nosso.
+
+E apertou o braço dele. E levantou. E levou o Bram embora pela encosta, segurando a mão dele com força, falando alguma coisa baixinho no ouvido dele que o Arthur não ouviu e que, pela cara do Bram, era sobre nunca mais entrar em buraco nenhum na vida.
+
+O Slayer estava de pé, do lado do buraco que ele tinha aberto. O braço direito, o que ele tinha enfiado na pedra quente, ainda fumegando um pouco na luva. Ele não olhou para o braço. Olhou para o Elijah.
+
+**Doom Slayer:**
+
+— Ele escolheu.
+
+**Arthur:**
+
+— O quê?
+
+**Doom Slayer:**
+
+— Puxar para cima.
+
+O Arthur olhou para o Slayer. Depois para o Elijah. Depois para o buraco na encosta, com as bordas de pedra derretida esfriando, cinzentas.
+
+A coisa dentro do Elijah tinha sido feita para puxar. O Agrona tinha feito ela assim. Para puxar o menino para Taegrin Caelum. Para puxar o Legado até o menino. Para derrubar.
+
+E o menino tinha pegado aquilo e puxado um teto para cima.
+
+**Arthur:**
+
+— Escolheu.
+
+O Laço pegou o Elijah no colo. Como pegava a Ellie quando ela dormia na torre. E foi descendo a encosta, devagar, na direção do castelo.
+
+A Ellie foi do lado. Segurando a mão do Elijah. A da fita.
+
+### Dezesseis horas
+
+O Elijah dormiu dezesseis horas.
+
+A Ellie ficou no quarto o tempo inteiro. Não no quarto dele na nave. No quarto da torre, o dela, porque o Laço tinha levado ele para lá e ninguém teve coragem de mudar. O Elijah na cama dela. A Ellie numa cadeira do lado. O Laço no beiral, do lado de fora. A Boo atravessada na porta.
+
+A Alice subiu três vezes com sopa. Na terceira vez, a Ellie aceitou.
+
+O Jin-Woo subiu uma vez. Ficou na porta. Olhou para o Elijah dormindo. Para a fita. Não disse nada para a Ellie. Mas, na hora de ir embora, falou baixo, para ninguém em especial.
+
+**Sung Jin-Woo:**
+
+— Eu levei dois anos para aprender a soltar sem derrubar. Ele aprendeu numa encosta, com uma menina explicando arco.
+
+E foi embora.
+
+O Bram subiu às seis da tarde. Lavado. De cabelo molhado. Com a mãe atrás, empurrando ele pelas costas. Ficou parado na porta, olhando para o Elijah dormindo, com as mãos atrás do corpo.
+
+**Bram:**
+
+— Ele vai acordar?
+
+**Ellie:**
+
+— Vai. O Shockwave disse.
+
+**Bram:**
+
+— Eu queria pedir desculpa. Fui eu que disse que tinha tesouro.
+
+**Ellie:**
+
+— Tinha?
+
+**Bram:**
+
+— Não. Só queijo velho.
+
+A Ellie quase riu. Segurou.
+
+**Ellie:**
+
+— Quando ele acordar, eu falo.
+
+O Bram fez que sim. Depois tirou as mãos de trás do corpo. Tinha uma pedra lisa, cinza, do tamanho de um ovo, que ele devia ter achado no rio. Pôs na mesinha do lado da cama. Do lado do pão da Myre.
+
+E foi embora sem dizer mais nada.
+
+O Arthur subiu à meia-noite. O Slayer ficou no pé da escada. A Ellie estava dormindo na cadeira, torta, com o chapéu caído no colo. O Arthur pôs o cobertor nela. Ficou olhando os dois um tempo. Depois desceu.
+
+### O outro nome
+
+O Elijah acordou às duas da manhã.
+
+Com fome. Como o Shockwave tinha dito.
+
+A Ellie acordou junto. Ela acordava com qualquer barulho. O Elijah mexeu a mão e ela abriu os olhos.
+
+**Ellie:**
+
+— Você acordou.
+
+**Elijah:**
+
+— Acordei.
+
+**Ellie:**
+
+— De novo.
+
+**Elijah:**
+
+— De novo.
+
+A Ellie esfregou os olhos. Levantou da cadeira. Foi até a mesinha onde a Alice tinha deixado a última sopa, fria, e um pão da Myre. Trouxe os dois. O Elijah sentou na cama e comeu. O pão inteiro. A sopa fria inteira. Sem falar.
+
+A Ellie ficou olhando ele comer.
+
+Depois que ele terminou, ela sentou na beira da cama. Do lado. Não de frente. Do lado. Como o Arthur tinha sentado no convés quatro. Ela não sabia que o Arthur tinha sentado assim. Fez sozinha.
+
+**Ellie:**
+
+— Elijah.
+
+**Elijah:**
+
+— Hm.
+
+**Ellie:**
+
+— Lá na encosta. Você estava contando.
+
+**Elijah:**
+
+— Estava.
+
+**Ellie:**
+
+— Igual eu conto as flechas.
+
+**Elijah:**
+
+— Eu aprendi com você.
+
+A Ellie ficou quieta um tempo.
+
+**Ellie:**
+
+— Você disse uma coisa quando estava contando. Baixinho. Eu acho que você não sabia que estava dizendo.
+
+O Elijah ficou parado.
+
+**Ellie:**
+
+— Você disse "Cecilia". Duas vezes. No sete e no catorze.
+
+O quarto ficou em silêncio.
+
+Do lado de fora, no beiral, o Laço virou a cabeça. Um pouco. Na direção da janela.
+
+O Elijah olhou para as mãos.
+
+**Elijah:**
+
+— Ellie.
+
+**Ellie:**
+
+— Você não precisa contar.
+
+**Elijah:**
+
+— Eu quero.
+
+Ele levantou os olhos.
+
+**Elijah:**
+
+— Eu tenho outro nome.
+
+A Ellie esperou.
+
+**Elijah:**
+
+— Antes de eu nascer aqui, eu nasci em outro lugar. Num mundo diferente. Com prédios de vidro e carros que andam sem cavalo. Igual o seu irmão. O seu irmão também nasceu lá antes. A gente cresceu juntos. Num orfanato. Eu, ele e uma menina. A Cecilia.
+
+A Ellie não disse nada. Os olhos dela estavam muito abertos.
+
+**Elijah:**
+
+— Lá, eu me chamava Nico.
+
+**Ellie:**
+
+— Nico.
+
+**Elijah:**
+
+— Nico.
+
+A Ellie repetiu o nome baixinho. Duas vezes. Como quem prova uma comida nova.
+
+**Ellie:**
+
+— E a Cecilia?
+
+O Elijah demorou.
+
+**Elijah:**
+
+— Ela morreu. Lá. E eu morri depois. E aqui eu nasci sem lembrar de nada. E o homem da montanha, o Agrona, ele quer trazer ela de volta. Aqui. E ele quer que eu esteja lá quando ela chegar. Por isso eles vieram. No vale. Por isso as coisas sem rosto. Por isso a Viessa.
+
+Ele olhou para a fita.
+
+**Elijah:**
+
+— Por isso a Tia morreu.
+
+A Ellie olhou para a fita também.
+
+Ficou muito tempo olhando.
+
+O Elijah esperou. Esperou ela se afastar. Esperou ela levantar da cama. Esperou ela olhar para ele do jeito que o Agrona queria que todo mundo olhasse para ele. Como uma coisa. Como uma isca. Como um motivo para nove covas no pátio.
+
+A Ellie não levantou.
+
+**Ellie:**
+
+— Você era amigo do Art. Lá.
+
+**Elijah:**
+
+— Era. O melhor amigo dele. E ele era o meu.
+
+**Ellie:**
+
+— E vocês brigaram?
+
+**Elijah:**
+
+— Muito. A gente brigava muito.
+
+**Ellie:**
+
+— Por causa da Cecilia?
+
+**Elijah:**
+
+— Por causa de tudo. Mas no final, por causa dela.
+
+A Ellie pensou nisso. Do jeito sério dela.
+
+**Ellie:**
+
+— Vocês fizeram as pazes?
+
+O Elijah abriu a boca. Fechou.
+
+Pensou no convés quatro. No Arthur de costas na porta, dizendo "matei" sem desculpa nenhuma. No Arthur sentado na cadeira perto da porta, como lá. No Arthur no teto da nave, dizendo "a gente lembra por ela".
+
+**Elijah:**
+
+— Eu acho que sim. Eu acho que a gente está fazendo. Ainda.
+
+**Ellie:**
+
+— Que bom.
+
+E aí ela fez a pergunta que ele não estava esperando.
+
+**Ellie:**
+
+— Eu posso continuar te chamando de Elijah?
+
+O Elijah ficou olhando para ela.
+
+**Ellie:**
+
+— Porque eu te conheci como Elijah. Eu amarrei a fita no Elijah. Eu desenhei o Elijah na porta. Duas vezes. Se eu te chamar de Nico, parece que é outra pessoa. E não é. Né? Não é outra pessoa.
+
+**Elijah:**
+
+— Não. Não é outra pessoa.
+
+**Ellie:**
+
+— Então eu posso?
+
+O Elijah sentiu alguma coisa dentro dele. Embaixo das costelas. Do lado esquerdo. A parede quente. Ficando mais quente.
+
+**Elijah:**
+
+— Pode. Você pode me chamar de Elijah para sempre.
+
+**Ellie:**
+
+— E o Art pode te chamar de Nico.
+
+**Elijah:**
+
+— O Art pode me chamar de Nico.
+
+**Ellie:**
+
+— E quando a Cecilia chegar, ela pode te chamar do que ela quiser.
+
+O Elijah parou.
+
+Olhou para a Ellie. Onze anos. Duas da manhã. Cabelo amassado de dormir na cadeira.
+
+**Elijah:**
+
+— Você acha que ela vai chegar?
+
+**Ellie:**
+
+— Você acha.
+
+**Elijah:**
+
+— Eu acho.
+
+**Ellie:**
+
+— Então ela vai. E quando ela chegar, eu quero conhecer. A menina que era amiga do Art e do Nico. Ela gostava de quê?
+
+O Elijah riu. Baixo. Sem querer.
+
+E começou a contar.
+
+Que a Cecilia tinha medo de trovão. Que ela dividia o pão com o gato da rua de trás. Que ela cantava errado as músicas de rádio. Que ela tinha um caderno onde desenhava casas que não existiam, com jardins enormes, e dizia que um dia ia morar numa delas com todo mundo que ela gostava. Que ela queimava as lâmpadas do orfanato sem querer quando ficava com medo e pedia desculpa para as lâmpadas.
+
+A Ellie ouviu tudo.
+
+Fez perguntas. Muitas. Que cor era o gato. Quantas casas tinha no caderno. Se o Art também desenhava. Se o Nico desenhava.
+
+O Elijah respondeu todas.
+
+E, em algum momento, depois das três da manhã, a Ellie dormiu de novo. Sentada. Encostada no ombro dele. Com a boca aberta.
+
+O Elijah não se mexeu. Para não acordar ela.
+
+Do lado de fora, no beiral, o Laço estava olhando pela janela. Para os dois. Fazia uma hora que estava olhando.
+
+O Elijah olhou para ele pelo vidro.
+
+**Elijah (baixinho):**
+
+— Você ouviu tudo.
+
+O Laço não respondeu.
+
+**Elijah (baixinho):**
+
+— Você vai contar para alguém?
+
+O Laço não respondeu.
+
+Mas levantou a mão. A do braço com as duas fitas. E encostou dois dedos no vidro. Do lado de fora. Na altura da cabeça da Ellie, encostada no ombro do Elijah.
+
+E depois, devagar, mexeu os dois dedos. Um pouco para o lado. Até a altura da cabeça do Elijah.
+
+E deixou lá.
+
+O Elijah ficou olhando os dois dedos no vidro.
+
+Depois fechou os olhos. E dormiu também. Sentado. Com a Ellie no ombro. E com um Shadowkeeper que nunca falava guardando os dois do lado de fora da janela, até o sol nascer.
+
+<!-- fim do capítulo 118 -->
+
+## Capítulo 119 — Os meses quietos
+
+### Carteiro
+
+O alarme tocou no vigésimo sexto dia, às onze da noite.
+
+A Infinity estava parada em cima de Etistin, a quinhentos metros, com metade da tripulação dormindo. O alarme não era o alarme de batalha. Não era a sirene. Era uma voz. A voz do Shockwave, gravada, saindo de todos os alto-falantes da nave ao mesmo tempo, calma, sem pressa.
+
+**Shockwave (gravação):**
+
+— Carteiro. Carteiro. Carteiro.
+
+O Soap, no refeitório, derrubou o café.
+
+**Soap:**
+
+— O que foi isso?
+
+O Gaz, do lado, nem levantou os olhos do prato.
+
+**Gaz:**
+
+— Correspondência do general.
+
+O Arthur já estava na rampa. O Slayer atrás. Com o envelope sem lacre na mão, o mesmo que ele tinha escrito na ponte, na manhã da praia, e que estava no bolso de dentro do casaco desde então.
+
+Lá embaixo, na praia ao sul da cidade, no mesmo lugar, o Cylrit estava de pé na areia. Com as mãos meio levantadas. Com outro envelope.
+
+O Arthur desceu na nave pequena. Doze minutos.
+
+Quando chegou, o Cylrit estendeu o envelope dele. O Slayer pegou. Cheirou. Passou o polegar no lacre. Entregou ao Arthur.
+
+O Arthur estendeu o dele. O Cylrit pegou. Não cheirou. Guardou dentro da armadura.
+
+**Cylrit:**
+
+— Ela disse que o senhor ia ter uma resposta pronta. Eu disse que não. Ela disse que sim.
+
+**Arthur:**
+
+— Ela acerta quase tudo.
+
+**Cylrit:**
+
+— Por isso está viva.
+
+Ele ficou parado. Esperando alguma coisa.
+
+O Arthur abriu o envelope do Cylrit. Uma folha só, dessa vez.
+
+"Os prisioneiros. Seis mil. Eu sei que vocês não sabem o que fazer com eles. Eu sei que comida não cresce em árvore em Dicathen depois de uma invasão. O senhor da montanha não vai pedir eles de volta. Ele acha que soldado preso é soldado que já perdeu.
+
+Eu peço.
+
+Não todos. Os feridos. Os que não voltam a lutar. Os velhos que foram mandados para a frente porque os filhos já tinham morrido. Os meninos de quinze anos que mentiram a idade. Mande esses para Sehz-Clar. Eu recebo. Ninguém vai saber, a não ser o senhor, eu e o Cylrit. Eles vão para casa.
+
+Em troca, eu não tenho nada para oferecer. Só a minha palavra de que nenhum deles vai voltar a pisar em Dicathen com uma arma na mão.
+
+Eu sei que isso não vale muito para quem estava na rua."
+
+O Arthur dobrou a folha.
+
+Olhou para o Slayer.
+
+O Slayer não disse nada. Mas também não disse não.
+
+**Arthur:**
+
+— Eu preciso falar com o Virion.
+
+**Cylrit:**
+
+— Ela disse que o senhor ia dizer isso também.
+
+### O que o Virion decidiu
+
+O Virion decidiu em uma noite.
+
+Não sozinho. Com o Alduin. Com a Mica, que dessa vez aceitou sentar na cadeira de Darv. Com as Lanças. Com o Arthur. Com a Kathyln, que não tinha cadeira nenhuma e sentou no chão encostada na parede, de farda, e que o Virion chamou para perto da mesa no meio da reunião, sem explicar.
+
+**Virion:**
+
+— Quantos?
+
+**Arthur:**
+
+— O Shockwave contou. Mil novecentos e quarenta feridos que não voltam a lutar. Trezentos e dez acima de cinquenta anos. Duzentos e oitenta e seis abaixo de dezessete.
+
+**Alduin:**
+
+— E se ela estiver mentindo?
+
+**Arthur:**
+
+— Ela salvou trinta mil homens dela e foi chamada de covarde. Ela não precisa mentir para mim. Ela precisa de mim para não estar sozinha.
+
+O Alduin olhou para o Virion.
+
+O Virion olhou para a Kathyln.
+
+**Virion:**
+
+— Princesa. Você foi a ideia do morro. O que você acha?
+
+A Kathyln ficou surpresa de ser perguntada. Mas respondeu.
+
+**Kathyln:**
+
+— Eu acho que dois mil e quinhentos homens que não podem lutar comem a comida de dois mil e quinhentos homens que podem. E eu acho que, se um dia a guerra acabar, alguém em Sehz-Clar vai lembrar que Dicathen mandou o avô dele de volta para casa. E esse alguém vai ser mais difícil de convencer a invadir de novo.
+
+O Virion ficou calado.
+
+Depois fez que sim.
+
+**Virion:**
+
+— Manda.
+
+Dez dias depois, numa praia deserta do sul, longe de qualquer cidade, a Infinity desceu doze vezes. Cada vez com duzentos homens no hangar. Alacryanos. De mão desamarrada. Com uma ração de três dias e um cobertor cada um. E cada vez, na praia, um corte abria no ar, e do outro lado do corte tinha areia escura e um céu de outra cor, e o Cylrit de pé, esperando, e mais ninguém.
+
+Os homens atravessavam. Um por um.
+
+Alguns olhavam para trás. Para a nave. Para os soldados da Baluarte na rampa.
+
+Um velho, de perna amputada, de muleta, parou no meio do caminho. Virou. Olhou para o Slayer, que estava de pé na ponta da rampa, de braços cruzados, como sempre.
+
+O velho não disse nada. Tirou o chapéu. Um chapéu de soldado de Alacrya, amassado, sujo.
+
+E segurou o chapéu no peito.
+
+Depois virou e atravessou o corte.
+
+### A grama
+
+A grama nasceu na terceira semana. Como a Rinia tinha dito.
+
+Primeiro um verde fraco, quase amarelo, em linhas retas. Depois mais forte. Depois, numa manhã de chuva, o campo inteiro do lado do lago amanheceu verde, de uma vez, como se alguém tivesse jogado uma toalha em cima da terra escura.
+
+O Custode estava de pé na beira do campo quando a chuva parou.
+
+Com a lança de madeira na mão.
+
+O menino veio correndo da casa dele, na encosta, de pé descalço, pisando na lama. Parou na beira da grama.
+
+**Menino:**
+
+— Nasceu.
+
+**Custode:**
+
+— Nasceu.
+
+**Menino:**
+
+— Você segurou?
+
+O Custode estendeu a lança de madeira. Com as duas mãos.
+
+**Custode:**
+
+— Segurei.
+
+O menino pegou. Olhou para a lança. Inteira. Sem um arranhão. Mais limpa do que quando ele tinha entregado. Alguém tinha lixado as farpas.
+
+Ele olhou para o Custode.
+
+**Menino:**
+
+— Você vai embora agora?
+
+O Custode demorou.
+
+**Custode:**
+
+— Eu vou para onde o general for. É a minha guarda.
+
+**Menino:**
+
+— E quem treina comigo?
+
+O Custode olhou para o campo verde. Depois para o castelo. Para os Grey Knights na muralha. Para o capítulo verde, que ia ficar mais um mês no vale. Para os quatro Shadowkeepers no pátio.
+
+E depois, de novo, para o menino.
+
+**Custode:**
+
+— Eu volto. Toda vez que a nave passar pelo vale. E eu vou ver se o dedão está para fora.
+
+O menino levantou a lança. Do jeito certo. Dedão para fora.
+
+**Menino:**
+
+— Está.
+
+**Custode:**
+
+— Está.
+
+O menino saiu correndo pela grama nova, de pé descalço, com a lança levantada, gritando alguma coisa que ninguém entendeu.
+
+O Custode ficou olhando.
+
+Ninguém nunca soube o que tinha atrás do capacete dourado. Mas a Rinia, do banquinho, disse que, naquela manhã, pela primeira vez em mil anos, um Custode sorriu.
+
+Ninguém acreditou nela.
+
+Ela não se importou.
+
+
+### As árvores
+
+No segundo mês, a Tessia cumpriu a promessa.
+
+Ela tinha prometido no dia do vale. No hangar, antes de a nave sair de Etistin. Que, quando tudo acabasse, ia ensinar a Ellie a subir em árvore. Do jeito dos elfos. Sem corda. Sem mão quase. Só os pés e o equilíbrio.
+
+Tudo não tinha acabado. Mas a Tessia disse que estava acabado o bastante.
+
+A Infinity desceu em Elshire. Na floresta. Do lado de uma árvore tão alta que o Arthur, olhando de baixo, não via a copa. A casca era cinza-prateada, lisa, sem galho nenhum nos primeiros vinte metros.
+
+**Ellie:**
+
+— Nessa?
+
+**Tessia:**
+
+— Nessa.
+
+**Ellie:**
+
+— Não tem onde pôr a mão.
+
+**Tessia:**
+
+— Por isso.
+
+O time da Tessia estava espalhado em volta. O Darvus, com um machado novo que ele tinha batizado de "Machado Dois" porque ainda estava de luto pelo primeiro. A Caria, deitada na grama, comendo uma maçã. O Stannard, com um caderno, desenhando a árvore. Os três Shadowkeepers da TANGO, a Agulha, o Nó e o Carretel, de pé em triângulo em volta da árvore, por precaução. E o Calado, encostado no tronco, de braços cruzados, com a barra da capa costurada de linha verde.
+
+O Laço estava do lado da Ellie. Olhando para a árvore. Olhando para o Calado.
+
+Os dois Shadowkeepers se olharam um tempo. O Arthur nunca tinha visto dois Shadowkeepers se olharem assim. Como dois irmãos mais velhos que se encontram no portão da escola, cada um esperando o seu.
+
+A Tessia subiu primeiro. Para mostrar.
+
+Ela tirou as botas. Encostou a sola do pé na casca. E subiu. Não escalou. Subiu. Como quem anda numa escada que ninguém mais via. Os pés achando lugar onde não tinha lugar. As mãos só encostando, de leve, para equilíbrio. Em dez segundos, estava a vinte metros. Em vinte, no primeiro galho. Sentada. Balançando as pernas.
+
+**Tessia (lá de cima):**
+
+— Sua vez, Cem.
+
+A Ellie tirou as botas. Tirou o chapéu. Deu o chapéu para o Laço segurar.
+
+E encostou o pé na casca.
+
+Escorregou.
+
+Encostou de novo. Escorregou de novo.
+
+Na terceira vez, subiu meio metro. E caiu sentada.
+
+O Darvus riu. A Caria jogou o caroço da maçã nele.
+
+A Ellie levantou. Bateu a poeira. Olhou para a árvore.
+
+E o Arthur viu o rosto dela fazer aquela coisa. A mesma coisa da torre. Da noventa e nove. Da centésima que ela errou dez vezes antes de acertar.
+
+Ela não ia sair dali enquanto não subisse.
+
+Ela subiu na trigésima segunda tentativa. Três metros. Depois escorregou. Na quadragésima, cinco metros. Na quinquagésima, a Tessia desceu até a metade e ficou ali, segurando no tronco com uma mão, falando baixinho onde pôr o pé.
+
+Na sexagésima terceira tentativa, às quatro da tarde, a Ellie sentou no primeiro galho. Do lado da Tessia. Vinte metros acima da grama.
+
+Com o pé sangrando um pouco. Com as mãos arranhadas. Com o cabelo cheio de casca de árvore.
+
+Lá embaixo, todo mundo bateu palma. O Darvus mais alto que todo mundo.
+
+O Laço não bateu palma. Estava segurando o chapéu.
+
+A Tessia passou o braço em volta da Ellie. As duas sentadas no galho, olhando a floresta lá de cima. As copas verdes até o horizonte. O rio. As montanhas.
+
+**Tessia:**
+
+— Eu prometi que ia te ensinar.
+
+**Ellie:**
+
+— Você cumpriu.
+
+**Tessia:**
+
+— Você é mais teimosa que o seu irmão.
+
+**Ellie:**
+
+— A mamãe diz isso.
+
+A Tessia riu.
+
+Lá embaixo, o Arthur estava olhando para cima. Com o Slayer do lado.
+
+A Tessia olhou para ele de lá do galho. Por um tempo. Do jeito que ela olhava para ele, às vezes, quando achava que ele não estava vendo.
+
+O Arthur estava vendo.
+
+**Sylvie (mentalmente, do ombro dele):**
+
+*Papai. Você está vermelho.*
+
+**Arthur:**
+
+— Não estou.
+
+**Sylvie (mentalmente):**
+
+*Está. Até a orelha.*
+
+O Slayer, do lado, não disse nada.
+
+Mas virou o capacete. Um pouco. Para o outro lado. Como quem dá privacidade.
+
+### Chega
+
+No terceiro mês, a senhora Hennet disse chega.
+
+Ela disse numa terça-feira, às seis da manhã, quando o Curtis chegou na padaria e acendeu o forno sem ela pedir, com a mão, do jeito que fazia todo dia. Ela olhou a massa que ele tinha deixado fermentando na noite anterior. Cheirou. Apertou com o dedo.
+
+**Senhora Hennet:**
+
+— Chega.
+
+O Curtis parou.
+
+**Curtis:**
+
+— Chega o quê, senhora?
+
+**Senhora Hennet:**
+
+— Chega de padaria, alteza. A massa está perfeita. Você não queimou nenhum pão essa semana. Você não tem mais nada para aprender aqui. E tem uma equipe esperando você naquela nave faz três semanas, e o sargento grandão de bigode vem aqui todo dia comprar pão só para ver se você já está pronto.
+
+O Curtis olhou para a porta. Para a marca do punho da Melzri no meio da madeira.
+
+**Curtis:**
+
+— E a dívida?
+
+A senhora Hennet tirou o avental dele. Com as próprias mãos. Dobrou. Pôs em cima do balcão.
+
+**Senhora Hennet:**
+
+— A dívida não era comigo.
+
+Ela apontou para a rua.
+
+Do outro lado da rua, encostado na parede de uma casa, estava o Kael Varn. Sem espada. Como ele estava desde o dia da rua. Com a faixa preta amarrada no braço onde a bainha ficava.
+
+E do lado dele, de pé, o Arthur. Com uma caixa comprida de madeira escura nas mãos.
+
+O Curtis saiu da padaria. Atravessou a rua. Parou na frente do Kael Varn.
+
+O Arthur entregou a caixa para o Curtis. Não para o Kael Varn. Para o Curtis.
+
+**Arthur:**
+
+— Eu pedi para o Wren Kain. Em Epheotus. Ele fez em nove dias. Ele disse que nunca tinha feito uma espada para alguém tão grande, e que reclamou o tempo inteiro, e que é a melhor que ele já fez para alguém que não é asura.
+
+O Curtis abriu a caixa.
+
+Dentro, uma espada. Longa. Pesada. De metal cinza-azulado, o mesmo da espada do Arthur, com o cabo enrolado em couro preto e uma caveira pequena, de prata, gravada no pomo.
+
+O Curtis tirou a espada da caixa. Com as duas mãos. Era quase do tamanho dele.
+
+E estendeu para o Kael Varn.
+
+**Curtis:**
+
+— O senhor ficou na minha porta. Eu não consigo devolver a espada que o senhor perdeu. Mas o general disse que eu podia entregar essa.
+
+O Kael Varn olhou para a espada.
+
+Depois para o Curtis. Um menino de mão cheia de farinha, segurando uma espada que ele mal levantava.
+
+O Kael Varn pegou. Com uma mão só.
+
+Girou. Uma vez. O metal cantou no ar.
+
+**Kael Varn:**
+
+— Ela tem nome?
+
+**Curtis:**
+
+— Ainda não.
+
+O Kael Varn olhou para a padaria. Para a porta. Para a marca do punho.
+
+**Kael Varn:**
+
+— Porta.
+
+Ninguém riu. Era um nome bom.
+
+O Kael Varn embainhou a Porta. Depois pôs a mão enorme no ombro do Curtis. Uma vez.
+
+**Kael Varn:**
+
+— Vai. A sua equipe está esperando.
+
+O Curtis foi. Pela rua do portão oeste, a pé, na direção da nave. Sem avental.
+
+Na porta da padaria, a senhora Hennet ficou olhando ele ir. Com o avental dobrado nas mãos.
+
+Ela guardou o avental numa gaveta. E nunca mais deu ele para ninguém.
+
+### Sete vezes oito
+
+Toda noite, às nove, o rádio da torre tocava.
+
+A Alice estava na Muralha de novo. Tinha voltado com o Reynolds no fim do primeiro mês, porque o Albanth precisava de curandeira e o Reynolds precisava estar onde os Chifres Gêmeos estavam. Os quatro Shadowkeepers tinham ido junto. O Grandão na frente.
+
+Mas toda noite, às nove, o rádio tocava. Onde quer que a Ellie estivesse. Na torre do vale. No beliche da nave. No galho de uma árvore em Elshire, uma vez, porque ela tinha subido sozinha e não sabia descer e ficou lá em cima até a Tessia voltar.
+
+**Alice (pelo comunicador):**
+
+— Sete vezes três.
+
+**Ellie:**
+
+— Vinte e um.
+
+**Alice (pelo comunicador):**
+
+— Sete vezes seis.
+
+**Ellie:**
+
+— Quarenta e dois.
+
+**Alice (pelo comunicador):**
+
+— Sete vezes oito.
+
+Silêncio.
+
+**Ellie:**
+
+— Cinquenta e... quatro?
+
+**Alice (pelo comunicador):**
+
+— Eleanor.
+
+**Ellie:**
+
+— Cinquenta e seis! Cinquenta e seis. Eu sabia. Eu sabia.
+
+O Laço, no beiral, ouvia todas as noites. Ninguém sabia se Shadowkeeper sabia tabuada. Mas na noite em que a Ellie errou sete vezes nove pela terceira vez seguida, o Laço levantou do beiral, entrou pela janela, pegou um pedaço de carvão da lareira, e escreveu na parede do quarto, em letras enormes, tortas, as primeiras letras que alguém já tinha visto um Shadowkeeper escrever.
+
+63.
+
+E voltou para o beiral.
+
+A Ellie nunca mais errou sete vezes nove.
+
+E ninguém nunca apagou a parede.
+
+### A mão
+
+No fim do terceiro mês, o Kezess segurou a mão do Arthur de novo.
+
+No convés de treino da Infinity. Depois de uma sessão com o Kordri, que tinha vindo de Epheotus por uma semana e ido embora dizendo que o Arthur estava lento, o que todo mundo sabia que era o maior elogio que o Kordri fazia.
+
+O Kezess, sem máscara, virou a palma direita do Arthur para cima. Olhou a marca escura. Os veios de prata.
+
+Tinham crescido. Cinco deles passavam do pulso agora. Um chegava na metade do antebraço.
+
+**Kezess:**
+
+— Ela está crescendo mais devagar do que na sala do tempo.
+
+**Arthur:**
+
+— Lá eu usava todo dia. Aqui, quase nunca.
+
+**Kezess:**
+
+— Não. Lá ela estava aprendendo você. Aqui ela está aprendendo outra coisa.
+
+**Arthur:**
+
+— O quê?
+
+O Kezess soltou a mão dele.
+
+**Kezess:**
+
+— Quem você protege. Ela esquentou no ritmo do coração da sua irmã. Ela segurou a minha neta. Ela esquentou quando você encostou no menino. Ela está aprendendo a lista, general. A lista de quem é seu.
+
+Ele pôs a máscara.
+
+**Ampulheta:**
+
+— Quando a lista estiver completa, eu acho que ela vai saber o que quer ser. E eu acho que o Wren vai ficar muito irritado, porque não vai ser o que ele planejou.
+
+### Três meses
+
+Três meses depois de Etistin, Dicathen estava quieta.
+
+Não em paz. A Rinia dizia que não era paz, e todo mundo acreditava, porque ela tinha visto. Mas quieta. As Foices tinham ficado nas fronteiras. Nenhum navio saiu de Alacrya. Nenhum corte abriu no ar a não ser os do Cylrit, que vinha uma vez por mês, na praia, trocar envelope com o Arthur, e que um dia trouxe um queijo, dizendo que era do capitão que tinha virado o leme, e que a mestra mandou dizer que era o melhor queijo de Sehz-Clar.
+
+O Shockwave analisou o queijo antes de alguém comer. Disse que era queijo. Disse que era bom. Comeu um pedaço, o que ninguém nunca tinha visto ele fazer, e não comentou mais.
+
+Os reis começaram a brigar de novo. Como a Seris tinha dito. Pequeno. Sobre fronteira. Sobre imposto. Sobre quem pagava a muralha nova de Etistin. O Virion ouvia, cansado, e mandava todo mundo calar a boca uma vez por semana.
+
+As academias reabriram. As tavernas contavam histórias da menina da flecha, da rua do portão, do homem de verde que cavou cova para os inimigos. Algumas histórias eram verdade. A maioria não. Numa delas, que um bardo cantava em Telmore, a Ellie tinha três metros de altura e o arco dela era feito de osso de dragão.
+
+A Ellie ouviu essa e ficou ofendida por uma semana.
+
+O Elijah treinava com o Jin-Woo toda manhã. Seis horas. No hangar. Já conseguia ficar encostado na parede quente uma tarde inteira. Já conseguia deixar a coisa dentro dele puxar pedra, puxar água, puxar uma porta emperrada, e soltar sem derrubar, um dedo de cada vez. Uma vez por mês, ele descia ao convés nove e ficava dez minutos na frente da cela do Rahdeas. Sem falar. Só ficava. O Rahdeas também não falava. Mas, na terceira vez, quando o Elijah foi embora, o Rahdeas disse uma palavra.
+
+"Obrigado."
+
+O Elijah não respondeu. Mas voltou no mês seguinte.
+
+A Kathyln visitava o pai uma vez por semana. Levava pão da senhora Hennet. Sentava no chão do corredor. Ele sentava no chão da cela. Os dois comiam em silêncio.
+
+A sargento Orla recebeu sessenta recrutas novos no vale. Gente das vilas em volta, que tinha ouvido falar da muralha que sessenta seguraram. Ela ensinou todos a segurar a lança torta. A pisar errado. A girar do lado ruim. E, quando um deles perguntou por que ela ensinava tudo errado, ela levou ele até a parede do castelo, mostrou nove nomes gravados numa pedra nova, a primeira de baixo, e disse que tinha sido assim que aqueles nove tinham segurado.
+
+O recruta não perguntou mais.
+
+O Curtis entrou na QUEBEC. O sargento Rourke disse que ele era o pior atirador que já tinha visto. O Curtis disse "sim, senhor". O Rourke disse que ia dar um jeito.
+
+E o Arthur usou o tempo.
+
+Como a Seris tinha dito. Como o Kezess tinha dito.
+
+Treinou. Com o Kordri, quando ele vinha. Com o Slayer, todo dia, no convés de treino, até cair. Com o Kratos, que batia mais forte que todo mundo e que, depois de cada treino, dizia "de novo" até o Arthur não conseguir levantar. Com o Vergil, que não batia, só cortava, e que nunca dizia se o Arthur tinha melhorado.
+
+E, à noite, quase toda noite, subia no teto da nave. Pela escotilha do convés dois. E sentava na plataforma estreita entre as duas antenas, de pernas para fora, olhando o mundo lá embaixo.
+
+O Slayer sempre ia junto. Ficava na escotilha. Meio corpo para fora.
+
+Numa dessas noites, no fim do terceiro mês, o Arthur falou sem virar.
+
+**Arthur:**
+
+— Está muito quieto.
+
+**Doom Slayer:**
+
+— Está.
+
+**Arthur:**
+
+— A guerra não acabou.
+
+**Doom Slayer:**
+
+— Não.
+
+**Arthur:**
+
+— Ele está esperando.
+
+**Doom Slayer:**
+
+— Está.
+
+O Arthur ficou olhando as estrelas.
+
+**Arthur:**
+
+— Você acha que eu devia fazer alguma coisa? Atacar antes? Ir até Alacrya? Acabar com isso enquanto ele espera?
+
+O Slayer ficou quieto muito tempo.
+
+**Doom Slayer:**
+
+— Não.
+
+**Arthur:**
+
+— Por quê?
+
+**Doom Slayer:**
+
+— Porque ela ainda não chegou.
+
+O Arthur virou para ele.
+
+O Slayer estava olhando para o leste. Para o lado de Alacrya. Para a montanha que ninguém via dali, mas que os dois sabiam onde ficava.
+
+**Doom Slayer:**
+
+— Quando ela chegar, a gente vai.
+
+**Arthur:**
+
+— E até lá?
+
+O Slayer olhou para baixo. Para o vale. Para a torre, com a janela acesa. Para o beiral, com uma figura escura sentada nele. Para o campo de grama do lado do lago. Para o pátio, onde ainda dava para ver, de cima, a forma da mesa comprida, que ninguém tinha desmontado.
+
+**Doom Slayer:**
+
+— Até lá, vive.
+
+O Arthur ficou olhando para ele.
+
+O Slayer não disse mais nada. Mas ficou na escotilha a noite inteira.
+
+<!-- fim do capítulo 119 -->
+
+## Capítulo 120 — A janela
+
+### A névoa
+
+No centésimo dia depois de Etistin, o vale amanheceu com névoa.
+
+Não a névoa vermelha da Clareira das Bestas. Não a névoa que o Arthur tinha atravessado no primeiro dia da guerra, quando a Baluarte desembarcou em Elenoir e ele ainda não sabia o nome de metade das pessoas que agora sentavam com ele na mesa comprida. Uma névoa branca. Comum. De montanha. Que desce de madrugada, fica deitada em cima do lago até o sol bater, e depois sobe devagar, como quem acorda.
+
+O Arthur estava no teto da Infinity quando ela começou a subir.
+
+Sentado na plataforma estreita entre as antenas. De pernas para fora. O Slayer na escotilha, meio corpo para fora, como em todas as madrugadas dos últimos três meses. A Sylvie dormindo enrolada no colo dele, de raposa, com o rabo em cima do nariz.
+
+Lá embaixo, a névoa foi descobrindo o vale aos pedaços.
+
+Primeiro o lago. Depois o campo de grama, verde-escuro, com o menino da lança já de pé no meio, de pé descalço na grama molhada, treinando sozinho, dedão para fora. Depois o castelo, com a parede nova que agora ninguém mais conseguia distinguir da velha, a não ser pela pedra de baixo, com nove nomes gravados. Depois a torre. A janela. O beiral. A figura escura sentada nele, com duas fitas no braço, uma cinza e uma rosa, olhando o vale como olhava todas as manhãs.
+
+E por último, a névoa descobriu a nave.
+
+A Infinity. Parada em cima do vale. Com o casco inteiro de novo. Sem as trinta e uma rachaduras. Sem as onze que o Shockwave não tinha tido tempo de soldar. Cinza. Enorme. Com o sol batendo de lado e fazendo o metal brilhar como aço recém-saído da forja.
+
+O Arthur ficou olhando.
+
+A névoa e o aço.
+
+Ele não sabia por que essas duas palavras vieram juntas. Mas vieram. E ficaram.
+
+**Sylvie (mentalmente, meio dormindo):**
+
+*Papai. Você está pensando alto.*
+
+**Arthur:**
+
+— Desculpa.
+
+**Sylvie (mentalmente):**
+
+*Pensando o quê?*
+
+O Arthur demorou.
+
+**Arthur:**
+
+— Que, quando essa guerra começou, eu não conhecia quase ninguém lá embaixo. E agora eu não consigo imaginar a mesa sem nenhum deles.
+
+A Sylvie abriu um olho. Olhou para ele. Fechou de novo.
+
+**Sylvie (mentalmente):**
+
+*É porque você é velho. Velho fica sentimental de manhã.*
+
+O Slayer, na escotilha, fez aquele barulho baixo dentro do capacete.
+
+O Arthur fingiu que não ouviu.
+
+### O terceiro reator
+
+Às nove da manhã, o Shockwave convocou todo mundo para o hangar.
+
+Ninguém sabia por quê. O Shockwave não convocava. O Shockwave registrava, calculava, avisava. Convocar era coisa do Price.
+
+Mas às nove da manhã, o hangar estava cheio. A ALFA. A TANGO. A QUEBEC, com o Curtis na segunda fileira tentando não parecer novato. As outras equipes, de BRAVO a SIERRA. Os Autobots, o Optimus na frente. O Jin-Woo, encostado numa parede, com a sombra esticada pelo chão. O Dante e o Vergil, discutindo alguma coisa baixinho. O Kratos, de braços cruzados. O Master Chief, de capacete, imóvel. O Ampulheta, de máscara cinza, do lado do Windsom, que tinha vindo de Epheotus por um dia e acabado ficando três.
+
+O Elijah. A Ellie, de chapéu, com o Laço atrás. A Sylvie, acordada, no ombro do Arthur.
+
+E o Arthur, na frente. Com o Slayer atrás.
+
+O Shockwave estava de pé na frente da porta grande que dava para a casa de máquinas. A porta fechada.
+
+**Shockwave:**
+
+— No dia de Etistin, para fazer a viagem até o vale em vinte e um minutos, eu sacrifiquei o terceiro reator auxiliar desta nave.
+
+Ninguém disse nada. Todo mundo lembrava.
+
+**Shockwave:**
+
+— Ele derreteu. Fundiu com o casco. Virou uma massa de metal que eu precisei cortar em quatrocentos e doze pedaços para tirar. Desde aquele dia, a Infinity opera com dois reatores auxiliares e o principal. Isso significa que ela opera a sessenta e oito por cento da capacidade máxima. Eu informei isso ao general todos os dias. Cento e um dias.
+
+**Arthur:**
+
+— Cento e um relatórios.
+
+**Shockwave:**
+
+— Cento e dois, contando o de hoje.
+
+Ele virou para a porta.
+
+**Shockwave:**
+
+— Este é o de hoje.
+
+A porta abriu.
+
+Lá dentro, na casa de máquinas, no lugar onde antes tinha um buraco preto e retorcido, tinha um reator novo.
+
+Não era igual ao antigo. Era maior. Mais limpo. Com linhas de luz azul correndo por fora, em espiral, como veias. E no centro, encaixado numa moldura de metal escuro, um núcleo que pulsava devagar. Como um coração.
+
+**Shockwave:**
+
+— Terceiro reator auxiliar. Reconstruído. Com materiais de quatro mundos. Liga de Cybertron. Cristal de Epheotus, cedido pelo Indrath. Metal de forja anã, de Darv, que a Lança Mica arrancou ela mesma de uma montanha. E um fragmento.
+
+Ele olhou para o Slayer.
+
+**Shockwave:**
+
+— Que o comandante cedeu. Ele não disse de onde veio. Eu não perguntei.
+
+O Slayer não disse nada.
+
+**Shockwave:**
+
+— A Infinity está em cem por cento da capacidade. Pela primeira vez desde o dia de Etistin.
+
+Silêncio.
+
+Depois o Soap assobiou. Alto. E o Gaz bateu palma. E o Darvus gritou alguma coisa. E o hangar inteiro explodiu. Grito, palma, assobio, o Dante batendo nas costas do Vergil, o Vergil tirando a mão do Dante do ombro dele, o Optimus fazendo um barulho grave de motor que era o jeito dele de comemorar.
+
+A Ellie pulou. O chapéu caiu. O Laço pegou no ar.
+
+No fundo do hangar, o Windsom ficou olhando o reator novo pela porta aberta. Muito tempo. Com a cara de quem estava tentando entender uma coisa e não conseguia.
+
+**Windsom:**
+
+— Cristal de Epheotus. Metal anão. Liga de outro mundo. E um fragmento de... de seja lá o que for aquilo. Tudo junto. Funcionando.
+
+**Ampulheta:**
+
+— Funcionando.
+
+**Windsom:**
+
+— Isso não deveria funcionar, meu senhor. Essas coisas não se misturam. Nenhum ferreiro de Epheotus conseguiria.
+
+**Ampulheta:**
+
+— Eu sei.
+
+O Windsom virou para ele.
+
+**Windsom:**
+
+— E isso não incomoda o senhor?
+
+O Ampulheta ficou olhando o reator pulsar.
+
+**Ampulheta:**
+
+— Me incomodava. Faz tempo que parou.
+
+O Shockwave ficou parado na frente da porta. Olhando todo mundo comemorar. O olho vermelho fixo.
+
+O Arthur chegou perto dele.
+
+**Arthur:**
+
+— Obrigado.
+
+**Shockwave:**
+
+— Eu fiz o meu trabalho, general.
+
+**Arthur:**
+
+— Eu sei. Obrigado mesmo assim.
+
+O Shockwave ficou quieto um tempo.
+
+**Shockwave:**
+
+— Eu registrei uma coisa agora há pouco. Quando a porta abriu e eles começaram a fazer barulho. Uma leitura que eu não reconheci nos meus próprios sistemas.
+
+**Arthur:**
+
+— Que leitura?
+
+**Shockwave:**
+
+— Eu não tenho certeza. Mas, se eu fosse um ser orgânico, eu chamaria de satisfação.
+
+O Arthur riu.
+
+O Shockwave não riu. Mas também não registrou a objeção.
+
+
+### A pergunta
+
+Naquela noite, o Slayer foi até a sala do Shockwave.
+
+Sozinho. Quer dizer, o Arthur foi junto, porque o Arthur estava sempre junto, e o Slayer não mandou ele ficar. Mas foi o Slayer quem bateu na porta. E o Shockwave abriu antes da batida terminar, como se estivesse esperando.
+
+Estava.
+
+A sala do Shockwave era a mais estranha da nave. Telas por todo lado. Do chão ao teto. Algumas mostravam o vale, de câmeras do casco. Outras mostravam números que o Arthur não entendia. Outras mostravam mapas. Dicathen. Alacrya. Epheotus, num canto, com uma moldura diferente, mais escura.
+
+E uma tela grande, no meio, que o Arthur nunca tinha visto ligada.
+
+Estava ligada agora.
+
+Mostrava pontos. Muitos. Milhares. Espalhados numa escuridão que não era céu, porque não tinha estrela. Cada ponto com uma cor diferente. Alguns perto uns dos outros. Alguns sozinhos, muito longe.
+
+**Shockwave:**
+
+— Comandante. O senhor me pediu um cálculo, quarenta e três dias atrás. Na noite depois do enterro no morro.
+
+**Doom Slayer:**
+
+— Pedi.
+
+O Arthur olhou para o Slayer. Ele não sabia de cálculo nenhum.
+
+**Shockwave:**
+
+— O senhor perguntou se esta nave, em cem por cento, seria capaz de deixar este mundo, permanecer fora dele pelo tempo que fosse necessário, e voltar para um ponto anterior ao da partida. Antes que qualquer pessoa deste mundo percebesse que ela tinha saído.
+
+O Arthur ficou parado.
+
+**Shockwave:**
+
+— Eu não tinha como responder com dois reatores. A margem de erro na volta era grande demais. Poderíamos voltar uma semana depois. Ou um mês. Ou um ano. Ou nunca.
+
+Ele virou para a tela grande.
+
+**Shockwave:**
+
+— Com três, a margem é de quatro minutos.
+
+O Slayer ficou olhando a tela.
+
+**Doom Slayer:**
+
+— Quatro minutos.
+
+**Shockwave:**
+
+— Para mais ou para menos. Eu posso garantir que a Infinity retorne a este vale, a esta noite, com uma diferença de no máximo quatro minutos em relação ao momento em que partiu. Não importa quanto tempo ela fique fora.
+
+O Arthur não conseguiu ficar calado.
+
+**Arthur:**
+
+— Fora para onde?
+
+Ninguém respondeu.
+
+O Slayer andou até a tela grande. Parou na frente. Olhou para os pontos. Os milhares de pontos de cores diferentes na escuridão sem estrela.
+
+O Arthur entendeu, de repente, o que eram.
+
+Mundos.
+
+Cada ponto era um mundo. Como esse. Como o outro, o dos prédios de vidro, onde ele tinha sido rei. Como os mundos de onde tinham vindo cada uma das pessoas que sentavam na mesa comprida. O mundo do Dante. O do Jin-Woo. O do Price. O dos Autobots. O do próprio Slayer, que o Arthur nunca tinha visto e que, pelo que todo mundo dizia, era um lugar que ninguém deveria ver.
+
+**Arthur:**
+
+— Você está pensando em sair.
+
+O Slayer não virou.
+
+**Arthur:**
+
+— No meio da guerra. Com o Agrona esperando. Com o Legado vindo.
+
+**Doom Slayer:**
+
+— Ele está esperando.
+
+**Arthur:**
+
+— Exatamente.
+
+**Doom Slayer:**
+
+— Ela não chegou.
+
+O Arthur abriu a boca. Fechou.
+
+O Slayer virou para ele.
+
+**Doom Slayer:**
+
+— A Seris disse meses. O Indrath disse meses. A Rinia disse que não vê o branco ainda. Ele vai esperar. E a gente vai ficar aqui, parado, olhando o mar, por meses. Ou a gente usa a janela.
+
+**Arthur:**
+
+— Janela.
+
+**Doom Slayer:**
+
+— Quatro minutos.
+
+O Arthur pensou.
+
+Pensou no que o Slayer estava dizendo. Sair. Ir para algum lugar, qualquer lugar, ficar o tempo que fosse preciso, e voltar quatro minutos depois. Para Dicathen, para o Agrona, para a Seris, para todo mundo deste mundo, a Infinity nunca teria saído do céu em cima do vale.
+
+E pensou no que isso não resolvia.
+
+**Arthur:**
+
+— E a guerra? Se o Agrona atacar enquanto a gente estiver fora. Se ele não esperar. Se a Seris estiver errada.
+
+**Doom Slayer:**
+
+— Quatro minutos.
+
+**Arthur:**
+
+— Muita coisa acontece em quatro minutos. A Ellie acertou uma Foice em menos de um.
+
+O Slayer ficou olhando para ele.
+
+E o Arthur viu, pela primeira vez em muito tempo, o Slayer considerar uma objeção. Não descartar. Considerar.
+
+**Doom Slayer:**
+
+— Então alguém fica.
+
+**Arthur:**
+
+— Quem?
+
+O Slayer não respondeu.
+
+Olhou para a tela. Para um ponto específico. Dourado. Muito brilhante. Num canto da tela, longe dos outros. O Arthur não sabia que mundo era aquele. Mas sabia, de algum jeito, pelo jeito que o Slayer olhou, que era um mundo de onde tinha vindo alguém muito, muito grande.
+
+**Doom Slayer:**
+
+— Depois eu falo com Ele.
+
+O Shockwave, do lado, ficou absolutamente imóvel. Tão imóvel que o Arthur percebeu. O Shockwave nunca ficava imóvel. Sempre tinha um dedo mexendo em alguma coisa.
+
+**Arthur:**
+
+— Com quem?
+
+O Slayer não respondeu.
+
+Mas, quando saiu da sala, uma hora depois, o Arthur viu que quatro dos Custodes do convés nove tinham subido. Os outros quatro tinham ficado na porta das celas. Sem ninguém mandar. E os quatro estavam no corredor do lado de fora da sala do Shockwave. Em fileira. Dourados. De lança em pé.
+
+Olhando para o Slayer.
+
+Esperando alguma coisa.
+
+O Slayer passou por eles. E, quando passou, fez uma coisa que o Arthur nunca tinha visto ele fazer para os Custodes.
+
+Fez que sim. Uma vez.
+
+E os quatro Custodes, juntos, bateram a ponta da lança no chão de metal.
+
+Um barulho só.
+
+Como um sino.
+
+
+### O corredor
+
+O Arthur alcançou o Slayer no corredor do convés dois.
+
+Não precisou correr. O Slayer tinha parado. Do lado da escotilha que dava para o teto. Como se estivesse esperando ele.
+
+**Arthur:**
+
+— Por que agora?
+
+O Slayer não respondeu logo.
+
+**Arthur:**
+
+— A gente nunca saiu de um mundo no meio de uma guerra. Nunca. Você sempre disse que a gente termina o que começa. Que a Baluarte não deixa ninguém para trás.
+
+**Doom Slayer:**
+
+— Ninguém fica para trás.
+
+**Arthur:**
+
+— Mas a guerra fica.
+
+**Doom Slayer:**
+
+— Quatro minutos.
+
+**Arthur:**
+
+— Isso você já disse.
+
+O Slayer virou o capacete para ele. Ficou olhando um tempo. O visor rachado, que o Shockwave tinha consertado três vezes e que o Slayer tinha rachado de novo, de propósito, nas três, porque não queria esquecer os três socos.
+
+**Doom Slayer:**
+
+— O menino.
+
+O Arthur esperou.
+
+**Doom Slayer:**
+
+— Ele precisa aprender a soltar sem derrubar. Ele aprendeu uma vez. Numa encosta. Com uma menina explicando arco. Ele precisa de mais. Muito mais. Antes de ela chegar.
+
+**Arthur:**
+
+— Ele pode aprender aqui.
+
+**Doom Slayer:**
+
+— Aqui ele é alvo. Toda noite. Todo dia. Ele dorme com uma sombra no canto e acorda olhando a janela.
+
+O Arthur não respondeu. Era verdade.
+
+**Doom Slayer:**
+
+— A menina.
+
+**Arthur:**
+
+— A Ellie?
+
+**Doom Slayer:**
+
+— Ela tem onze anos e um codinome. Ela precisa de um tempo onde ninguém esteja contando quantas flechas ela acertou.
+
+O Arthur engoliu.
+
+**Doom Slayer:**
+
+— E você.
+
+**Arthur:**
+
+— Eu?
+
+O Slayer pôs um dedo, um só, na palma direita do Arthur. Em cima da marca escura. Dos veios de prata.
+
+**Doom Slayer:**
+
+— Ela está aprendendo a lista. O Indrath disse. Ela precisa de tempo para terminar. Aqui ela só aprende guerra.
+
+Ele tirou o dedo.
+
+**Doom Slayer:**
+
+— Ele está esperando ela chegar. A gente vai estar pronto antes. É isso que a janela dá.
+
+O Arthur ficou olhando para ele muito tempo.
+
+**Arthur:**
+
+— Você pensou em tudo isso sozinho?
+
+O Slayer não respondeu.
+
+Abriu a escotilha. E subiu para o teto.
+
+O Arthur ficou parado no corredor. Depois subiu atrás.
+
+Ficaram os dois lá em cima até de madrugada. Sem falar.
+
+Mas o Arthur, pela primeira vez desde Etistin, dormiu a noite inteira quando desceu.
+
+### O que a Rinia viu
+
+No dia seguinte, a Rinia chamou o Arthur para a cozinha.
+
+Ela não chamava ninguém para a cozinha. A cozinha era dela. Quem entrava sem ser chamado saía com uma colher de pau na testa. O Durden tinha descoberto isso no primeiro mês e contava a história para qualquer um que quisesse ouvir.
+
+O Arthur entrou. O Slayer ficou na porta.
+
+A Rinia estava sentada na mesa pequena, perto do fogão, com uma xícara de chá na mão e um pedaço de bolo no prato. Não estava comendo o bolo. Estava olhando para ele.
+
+**Rinia:**
+
+— Senta.
+
+O Arthur sentou.
+
+**Rinia:**
+
+— O grandão de verde conversou com o robô ontem à noite.
+
+**Arthur:**
+
+— Conversou.
+
+**Rinia:**
+
+— Sobre uma janela.
+
+O Arthur não perguntou como ela sabia. Nunca perguntava.
+
+**Arthur:**
+
+— Você viu?
+
+**Rinia:**
+
+— Eu vi a janela. Eu vejo ela faz uma semana. Achei que era coisa da idade. Uma janela aberta no meio do céu, em cima do vale, à noite, e a nave entrando nela. E depois, quatro minutos depois, a nave saindo de novo. No mesmo lugar.
+
+Ela girou a xícara na mão.
+
+**Rinia:**
+
+— Eu não vejo o que tem do outro lado da janela, menino. Não adianta perguntar. É longe demais. Não é um lugar deste mundo, e eu só vejo este.
+
+**Arthur:**
+
+— Mas você vê a volta.
+
+**Rinia:**
+
+— Vejo a volta.
+
+Ela olhou para ele. Os olhos velhos, claros, que tinham visto o vale cair em mil versões e a Ellie viver em uma.
+
+**Rinia:**
+
+— Eu vejo a nave voltando. Inteira. Vejo vocês descendo a rampa. Mais cansados. Com cara de quem viveu muito tempo em quatro minutos. E vejo a mesa comprida de novo. No pátio. Na mesma noite.
+
+Ela sorriu.
+
+**Rinia:**
+
+— Com mais gente sentada.
+
+O Arthur ficou olhando para ela.
+
+**Arthur:**
+
+— Mais gente?
+
+**Rinia:**
+
+— Mais gente. Eu não sei quem. Eu não vejo os rostos novos. Eles são de lá, do outro lado da janela, e eu não vejo nada de lá. Mas eu vejo os lugares. Na mesa. Ocupados. Mais do que agora.
+
+Ela empurrou o prato com o bolo para o lado dele.
+
+**Rinia:**
+
+— Come. Você vai precisar de força.
+
+**Arthur:**
+
+— Para quê?
+
+**Rinia:**
+
+— Para convencer a sua mãe.
+
+O Arthur parou com o garfo no ar.
+
+**Arthur:**
+
+— Convencer a minha mãe de quê?
+
+A Rinia não respondeu. Tomou um gole de chá. E fez uma cara de quem tinha falado demais e estava se divertindo com isso.
+
+Na porta, o Slayer virou o capacete para o corredor.
+
+O Arthur comeu o bolo.
+
+Era bom. Não tão bom quanto o pão da Myre. Mas era bom.
+
+### A última noite do arco
+
+Naquela noite, a mesa comprida foi montada de novo no pátio.
+
+Ninguém sabia por quê. Não era festa. Não era aniversário. Não tinha nada para comemorar além de um reator novo e de cem dias sem ninguém morrer.
+
+Mas a Orla disse que era motivo. E o capitão do capítulo verde, que ia embora do vale no fim da semana, disse que era motivo. E a Alice, que tinha vindo da Muralha para passar três dias, disse que era motivo e que ela ia cozinhar, e ninguém discutiu com a Alice.
+
+Sentaram todos.
+
+Os mesmos da primeira vez. E alguns a mais. O Curtis, de farda da QUEBEC, do lado da Kathyln. O Kael Varn, com a Porta encostada no banco, que tinha vindo de Etistin só porque o Curtis pediu. O Bram, de dez anos, que tinha começado a seguir o Elijah pelo vale como um cachorrinho e que ninguém conseguia mandar para casa. O Tull, o menino do barco, que o Brannoc tinha trazido para conhecer a menina da flecha de perto, e que estava sentado do lado da Ellie sem conseguir falar de vergonha.
+
+O Arthur estava na ponta. Com a Sylvie no colo. Com o Slayer atrás.
+
+Olhou a mesa.
+
+O Reynolds e a Alice. A Ellie, de chapéu, com o Laço atrás, explicando para o Tull como se segura o arco, com o Tull fazendo que sim para tudo sem entender nada. O Elijah, do lado dela, com a fita no pulso, rindo de alguma coisa que o Bram disse. A Tessia, do outro lado, olhando para o Arthur do jeito que ela olhava quando achava que ele não estava vendo. A Rinia com bolo. O Ampulheta de máscara. O Windsom, que tinha ficado mais um dia e parecia muito ofendido de estar gostando. O Price, a ALFA, o Jin-Woo de lado no banco. O Custode de pé na ponta, com o menino da lança no chão, encostado na perna dele. O Dante e o Vergil. O Optimus, de joelho do lado da mesa, porque não cabia em banco nenhum. O Kratos. O Master Chief. A Orla e os seus. Os Grey Knights. A Boo, deitada embaixo da mesa, ocupando metade do comprimento dela.
+
+No meio do jantar, o Elijah levantou do banco. Deu a volta na mesa. Parou do lado do Arthur, na ponta. Agachou. Falou baixo, só para ele.
+
+**Elijah:**
+
+— Grey.
+
+**Arthur:**
+
+— Nico.
+
+**Elijah:**
+
+— O Jin-Woo me contou. Da janela. Do robô. Dos quatro minutos.
+
+O Arthur não se surpreendeu. O Jin-Woo ouvia tudo.
+
+**Arthur:**
+
+— E?
+
+**Elijah:**
+
+— Se a nave for, eu não sei se eu vou junto. Âncora fica onde o barco fica. Mas às vezes o barco deixa a âncora no porto, com alguém tomando conta.
+
+**Arthur:**
+
+— Isso a gente decide junto. Não hoje.
+
+O Elijah olhou para a mesa. Para a Ellie, explicando para o Tull que o arco não era para segurar com força. Para o Bram, roubando bolo do prato da Rinia. Para a fita no próprio pulso.
+
+**Elijah:**
+
+— Seja como for, eu queria te dizer uma coisa antes.
+
+**Arthur:**
+
+— Diz.
+
+**Elijah:**
+
+— Obrigado por ter sentado na cadeira perto da porta.
+
+O Arthur pôs a mão no ombro dele. Do mesmo jeito que o Slayer punha no dele.
+
+**Arthur:**
+
+— Sempre.
+
+O Elijah fez que sim. E voltou para o lugar dele. Do lado da Ellie. Que olhou para ele, perguntou alguma coisa, e riu da resposta.
+
+O Arthur pensou na tela do Shockwave. Nos milhares de pontos.
+
+Pensou na janela que a Rinia via.
+
+Pensou em quatro minutos.
+
+Pensou que, onde quer que a nave fosse, quando fosse, se fosse, ela ia voltar para aquela mesa. Para aquele pátio. Para aquele vale. Com mais gente sentada.
+
+**Sylvie (mentalmente):**
+
+*Papai.*
+
+**Arthur:**
+
+— Hm.
+
+**Sylvie (mentalmente):**
+
+*Você está pensando alto de novo.*
+
+**Arthur:**
+
+— Desculpa.
+
+**Sylvie (mentalmente):**
+
+*Não precisa. Eu gosto quando você pensa assim. Parece a vovó Myre quando ela olha o jardim.*
+
+A Ellie riu de alguma coisa, no meio da mesa. O chapéu caiu. O Laço pegou.
+
+O Elijah riu junto.
+
+E alguém, no fundo da mesa, começou a cantar a música do pescador. Baixinho. Era a Orla. Depois o Curtis. Depois a mesa inteira, cantando errado, cada um uma letra diferente, rindo no meio.
+
+O Arthur não cantou. Ficou ouvindo.
+
+Atrás dele, o Slayer pôs a mão no ombro dele.
+
+Leve.
+
+E deixou lá.
+
+Lá em cima, acima do vale, acima da nave, acima da névoa que começava a descer de novo das montanhas para a noite, o céu estava limpo. Cheio de estrelas. E em algum lugar, entre elas, muito longe, uma janela que só uma vidente velha conseguia ver estava esperando.
+
+Não tinha pressa.
+
+Tinha quatro minutos.
+
+<!-- fim do capítulo 120 -->
+
+---
+
+*Fim do Arco 25 — A Névoa e o Aço*
