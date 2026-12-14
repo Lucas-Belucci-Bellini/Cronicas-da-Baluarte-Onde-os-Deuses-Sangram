@@ -6622,81 +6622,159 @@ Para eles, os alunos comuns, os sessenta e oito eram só os do intercâmbio. Os 
 
 E, para os sessenta e oito, um pouco, sem que nenhum deles fosse admitir, aquilo também tinha sido real.
 
-### O anúncio
+### A visita
 
 Na sala do clube, às quatro da tarde, a Rias estava de pé na frente da lareira.
 
-Todos estavam ali. A Akeno. O Kiba. A Xenovia. A Koneko. A Asia. O Gasper, numa caixa nova, com o buraco virado para a sala. E o Issei, do lado do quadro, que continuava na parede, agora sem o pano branco, com o barbante vermelho, a moeda e o bilhete dos vizinhos preso num canto.
+Todos estavam ali. A Akeno. O Kiba. A Xenovia. A Koneko. A Asia. O Gasper, numa caixa nova, com o buraco virado para a sala. E o Issei, do lado do quadro, que continuava na parede, agora sem o pano branco, com o barbante vermelho e os papéis todos à mostra.
 
 A Akeno tinha servido chá. Ninguém estava tomando.
 
-**Rias:**
+Todo mundo sabia o que a Rias ia dizer. Fazia uma semana que o assunto rondava a sala. As férias. O Submundo. O trem. A família dela tinha chamado, e ia ter uma reunião dos jovens demônios, e ia ter festa, e a Rias ia ter que ir, e o grupo dela ia junto.
 
-— Pessoal. As férias de verão.
+Foi aí que alguém bateu na porta.
 
-Todo mundo olhou para ela.
+Duas batidas. Educadas. E a porta abriu antes de alguém responder.
 
-**Rias:**
-
-— Esse ano, a gente vai para o Submundo.
-
-O silêncio durou um segundo. Depois todo mundo falou ao mesmo tempo.
-
-A Asia nunca tinha ido. A Xenovia nunca tinha ido. O Issei nunca tinha ido. O Kiba e a Akeno e a Koneko e o Gasper tinham, mas fazia tempo. A Rias explicou: a família dela tinha chamado. Ia ter uma reunião dos jovens demônios das casas mais importantes. Ia ter treino. Ia ter uma festa. Ia ser o verão inteiro lá. Iam de trem. Um trem especial, que saía de uma estação embaixo de uma estação, e que atravessava para o outro lado.
-
-**Issei:**
-
-— Trem? Pro Submundo?
+Entrou um homem alto, de cabelo vermelho, igualzinho ao da Rias, com um sorriso tranquilo de quem está muito contente de estar ali. A Akeno se levantou na hora. O Kiba também. A Xenovia endireitou as costas. A Asia ficou sem saber o que fazer com a xícara.
 
 **Rias:**
 
-— Trem.
+— Irmão.
 
-**Issei:**
+**Sirzechs:**
 
-— Tipo, de trilho?
+— Rias. Eu estava passando.
 
-**Rias:**
+Ninguém naquela sala acreditou que o Sirzechs Lucifer estava passando.
 
-— De trilho.
+**Sirzechs:**
 
-O Issei abriu a boca para perguntar mais uma coisa e fechou.
-
-Olhou para o quadro na parede. Para o barbante vermelho. Para o papel no meio: "68. Uma casa de dois andares."
-
-**Issei:**
-
-— Buchou.
+— Pensei em levar vocês eu mesmo. O trem sai amanhã. Lá em casa já está tudo pronto. A festa...
 
 **Rias:**
 
-— Hum?
+— Irmão. Antes do trem. Eu preciso de um favor.
 
-**Issei:**
+O Sirzechs olhou para ela. A irmã dele não pedia favor. Não daquele jeito. Ele sentou no braço do sofá, cruzou as mãos em cima do joelho e esperou.
 
-— A gente vai ficar o verão inteiro fora.
+**Sirzechs:**
 
-**Rias:**
-
-— Vai.
-
-**Issei:**
-
-— E eles?
-
-A sala ficou quieta.
-
-A Rias olhou para o quadro também.
-
-**Issei (mais baixo):**
-
-— Eles vão ficar sabendo?
-
-A Rias ficou um tempo calada. Depois sorriu. Um sorriso pequeno, cansado, um pouco divertido.
+— Pode pedir.
 
 **Rias:**
 
-— Eles sempre ficam.
+— Eu quero que você alugue um avião.
+
+**Sirzechs:**
+
+— Um avião.
+
+**Rias:**
+
+— Um AC-130.
+
+O Issei engasgou com o ar. O Kiba fechou os olhos devagar, como quem conta até dez. A Koneko parou o biscoito no meio do caminho para a boca.
+
+**Sirzechs:**
+
+— Eu não sei o que é isso.
+
+**Kiba:**
+
+— É um avião militar dos americanos, Lúcifer-sama. De transporte. Grande. Com canhões do lado.
+
+**Sirzechs:**
+
+— Com canhões do lado.
+
+**Rias:**
+
+— E tem que ser com pintura militar.
+
+O Sirzechs ficou um tempo olhando para a irmã. O sorriso continuava lá, mas tinha mudado um pouco. Tinha ficado curioso.
+
+**Sirzechs:**
+
+— Rias. Por quê?
+
+E a Rias contou.
+
+Contou tudo. Do jeito que tinha acontecido, na ordem que tinha acontecido, de pé na frente da lareira, sem sentar. A sacada no primeiro dia de aula. Os alunos que estavam lá e não estavam, e depois estavam de novo. O vizinho do Issei. A casa de dois andares. Os dezoito pares de bota. O barulho de cantina no porão. O chá com o homem de chapéu de pescador, que sabia de tudo e não contou nada. O aluno magro, de cabelo escuro, que tinha feito o Vali dar um passo para trás. E a janela de casa, à noite, olhando o céu, com o Issei do lado. A coisa que ela tinha visto lá em cima e que, quando ela olhou de novo, não estava mais.
+
+Foi até o quadro e bateu o dedo no papel do meio. "68. Uma casa de dois andares."
+
+**Rias:**
+
+— Sessenta e oito. E eles não moram naquela casa. Eles moram lá em cima. Eu tenho certeza. Eu só não consigo ver.
+
+**Sirzechs:**
+
+— E o avião?
+
+**Rias:**
+
+— Se aquilo é uma nave, ela tem que receber alguma coisa. E se recebe alguma coisa, recebe pelo menos avião militar. Nenhuma nave daquele tamanho fica no céu sem conversar com quem é do céu.
+
+**Sirzechs:**
+
+— E como você conversa com uma coisa que ninguém vê?
+
+**Rias:**
+
+— Pelo rádio. A gente copia todas as frequências militares que existirem. Todas. De todos os países. E escuta. Uma hora alguma delas responde. Quando responder, a gente já tem que estar no ar, num avião de guerra, com pintura de guerra. Num avião qualquer, eles vão achar que é brincadeira. Num desses, talvez eles atendam.
+
+O silêncio na sala durou um bom tempo.
+
+Depois o Sirzechs riu. Uma risada baixa, de verdade, de quem não esperava aquilo.
+
+**Sirzechs:**
+
+— Você quer bater na porta deles com um canhão.
+
+**Rias:**
+
+— Quero que eles saibam que a gente sabe.
+
+O Sirzechs se levantou, ainda sorrindo, e foi até a janela.
+
+**Sirzechs:**
+
+— Onde?
+
+A Rias foi junto. Parou do lado dele. Apontou para o céu, para o lado do mar, para um pedaço de azul de verão com umas nuvens finas, igual a qualquer outro pedaço.
+
+**Rias:**
+
+— Ali.
+
+O Sirzechs olhou.
+
+Olhou muito tempo. O Issei, do outro lado da sala, viu o sorriso do Lúcifer ir embora do rosto dele devagar, do jeito que a luz vai embora de uma sala quando alguém fecha a cortina.
+
+Ninguém soube nunca, direito, o que ele viu. Ele não contou. Mas a Akeno, que estava mais perto, disse depois que os olhos dele tinham parado num ponto só do céu, e que esse ponto era muito, muito maior do que devia ser.
+
+Ele ficou ali, de pé, sem falar. A mão no batente da janela.
+
+E, quando falou, falou baixo, sem virar a cabeça.
+
+**Sirzechs:**
+
+— Bom. Então eu vou ter que conseguir códigos de acesso de verdade.
+
+Ninguém respirou.
+
+**Sirzechs:**
+
+— Porque se é ali que vocês querem entrar, a festa vai ter que esperar.
+
+O Issei olhou para a Rias. A Rias olhou para o céu. A Akeno pôs a xícara na mesa, muito devagar, sem fazer barulho nenhum.
+
+O Issei foi até a janela também. Parou do outro lado do Sirzechs. Olhou para o mesmo lugar. Não viu nada. Nunca via. Céu azul. Umas nuvens finas.
+
+Mas olhou. E depois, devagar, como quem não tem certeza se está sendo bobo, levantou a mão.
+
+E acenou.
 
 ### A janela grande
 
@@ -6706,27 +6784,45 @@ Na ponte da Infinity, às quatro e vinte, o Shockwave virou o olho único para o
 
 — Slayer.
 
-O Slayer estava de pé na frente da janela grande. Como sempre. Olhando a cidade lá embaixo. O sol da tarde de verão batia nos telhados de Kuoh, na escola, no prédio velho, na casa de seis andares que tinha sido de dois, na rua estreita.
+O Slayer estava de pé na frente da janela grande. Como sempre. Olhando a cidade lá embaixo. O sol da tarde de verão batia nos telhados de Kuoh, na escola, no prédio velho, na rua estreita da casa pequena.
 
 **Shockwave:**
 
-— A observadora principal acabou de informar ao grupo dela que todos vão sair da cidade durante as férias. Destino: o lugar que eles chamam de Submundo. Meio de transporte: um trem que atravessa para outra camada deste mundo. Duração: o verão inteiro.
+— Uma assinatura nova entrou na sala da observadora principal há vinte minutos. Mais forte do que todas as outras que eu catalogo nesta cidade, somadas. A observadora chama de irmão.
 
-O Price estava na ponte também. Encostado no painel, de chapéu na mão. Ele tinha ouvido. Ele sempre ouvia.
-
-O Arthur estava do lado dele, com a Sylvie no ombro.
+O Price estava na ponte também. Encostado no painel, de chapéu na mão. O Arthur estava do lado dele, com a Sylvie no ombro.
 
 **Shockwave:**
 
-— Eu não sei o que é o Submundo. Eu sei que é para onde vão as assinaturas mais fortes que eu catalogo nesta cidade. Eu sei que o garoto com o dragão no braço vai. A observadora de cabelo preto, com a luz antiga, vai. A pequena, que viu as sombras do Jin-Woo, vai. A loira, que curou a Ellie, vai.
+— Ela não vai sair da cidade nas férias. Ela pediu para ele um avião. Um AC-130. Com pintura militar. Para tentar entrar aqui.
+
+O Price tossiu. Era o jeito dele de rir quando não queria rir.
+
+**Price:**
+
+— Ela quer bater na porta.
+
+**Arthur:**
+
+— Com um canhão do lado.
+
+*Eu gosto dela*, disse a Sylvie, na cabeça do Arthur.
+
+**Shockwave:**
+
+— Tem mais.
 
 Ele parou.
 
 **Shockwave:**
 
-— E eu sei que nós não vamos conseguir ver nada do que acontecer lá. Nem eu.
+— O irmão foi até a janela. Ficou parado um minuto e doze segundos. E, durante esse tempo, ele não olhou para o céu. Olhou para nós. Para o casco. Para o ponto exato onde a ponte está.
 
 Ninguém disse nada.
+
+**Shockwave:**
+
+— Depois ele disse que vai conseguir códigos de acesso de verdade. Eu não sei com quem.
 
 O Price olhou para o Slayer.
 
@@ -6734,7 +6830,9 @@ O Arthur olhou para o Slayer.
 
 A Sylvie, no ombro do Arthur, olhou para o Slayer.
 
-O Slayer continuava olhando a janela. A cidade. Lá embaixo, pequeno, no portão dos fundos da Academia Kuoh, um grupo de pessoas saía do prédio velho. Uma de cabelo vermelho. Uma de cabelo preto. Um rapaz loiro. Uma moça de cabelo azul. Uma pequena, de cabelo branco. Uma loira, de mãos juntas. Uma caixa de papelão, carregada por duas pessoas. E um garoto de cabelo castanho, do lado da de cabelo vermelho, carregando a bolsa dela.
+Lá embaixo, na janela do prédio velho, um garoto de cabelo castanho estava acenando para o céu.
+
+O Price prendeu a respiração. O Arthur sentiu a Sylvie apertar as garras no ombro dele.
 
 **Price:**
 
@@ -6744,25 +6842,9 @@ Silêncio.
 
 **Price:**
 
-— Alguém vai atrás?
+— A gente faz alguma coisa?
 
 O Slayer ficou parado muito tempo. Mais tempo do que o Price já tinha visto ele ficar parado antes de responder qualquer coisa. Tanto tempo que o Arthur começou a achar que ele não ia responder.
-
-Lá embaixo, o garoto de cabelo castanho parou no portão. Virou a cabeça. E olhou para cima.
-
-Para o céu. Bem para o lugar onde a Infinity estava.
-
-Ele não via nada. Não podia ver. Era só céu azul de verão, com umas nuvens finas.
-
-Mas olhou. Ficou olhando um tempo. E depois, devagar, como quem não tem certeza se está sendo bobo, levantou a mão.
-
-E acenou.
-
-O Price prendeu a respiração. O Arthur sentiu a Sylvie apertar as garras no ombro dele.
-
-O garoto baixou a mão, virou, e correu atrás da ruiva.
-
-O Slayer continuou olhando a janela.
 
 E então, pela primeira vez desde que tinham chegado naquele mundo, ele virou de costas para a cidade.
 
