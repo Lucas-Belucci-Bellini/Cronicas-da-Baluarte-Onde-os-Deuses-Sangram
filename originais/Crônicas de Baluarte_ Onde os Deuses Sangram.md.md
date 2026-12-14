@@ -100703,6 +100703,10 @@ O Stannard caiu sentado no chão, com o braço direito tremendo.
 
 — Bom trabalho, seu mago esquisito.
 
+No meio da fumaça, a Tessia viu o Darvus procurando alguma coisa no chão, com um machado só na mão. O outro tinha ficado cravado no crânio de um orc que o tornado tinha levado para o fundo da câmara. Ele xingou, chutou uma pedra e desistiu. Não viu a Caria, alguns metros atrás, puxando o cabo do meio das cinzas, limpando a lâmina na calça e enfiando o machado na mochila sem dizer nada.
+
+Na frente, o soldado da SIERRA do escudo de energia olhava para o próprio braço. O escudo tinha apagado no meio da luta e não acendeu mais. Ele bateu duas vezes no aparelho, deu de ombros e pegou uma lança de gnoll do chão.
+
 O resto das feras fugiu pelos túneis. As que não fugiram, a SIERRA não deixou fugir.
 
 **Drogo:**
@@ -101081,51 +101085,379 @@ E, por algum motivo, também pensou na linha verde.
 
 Na manhã seguinte, desceram a última espiral.
 
-O túnel terminava numa câmara gigantesca, maior que o salão do castelo de Etistin, com o teto perdido no escuro. E no fundo dela, de pedra negra coberta de runas que nenhum mago de Dicathen sabia ler, estava a porta que o Sayer tinha descrito.
+O Sayer ia na frente, com o mapa na cabeça e a mão na parede, porque o túnel ali era tão escuro que nem os cristais das paredes ajudavam mais. Atrás dele, a SIERRA. Depois o Drogo e a vanguarda. Depois os Chifres Gêmeos. E no meio de todos, o grupo da Tessia, com o Calado meio passo atrás dela, do lado esquerdo, como sempre.
 
-Enorme. Mais alta que dez homens. Com marcas de garra no batente.
+Ninguém falava. Os dez nomes que a Tessia tinha escrito na noite anterior ainda estavam no bolso do casaco dela, dobrados em quatro. Ela sentia o papel cada vez que respirava.
 
-E não estava totalmente fechada.
+Foi o Stannard quem percebeu primeiro.
 
-Uma fresta de um palmo, escura, de onde saía um vento quente com cheiro de carne.
+**Stannard:**
+
+— Tá frio.
+
+**Darvus:**
+
+— É uma caverna, Stannard. Caverna é fria.
+
+**Stannard:**
+
+— Não assim. Ontem a gente tava suando. Olha.
+
+Ele soprou. A respiração dele saiu branca, como numa manhã de inverno em Elenoir.
+
+A Tessia soprou também. A dela saiu branca também.
+
+E, na curva seguinte do túnel, eles encontraram o primeiro.
+
+Um gnoll. Grande, maior que os da emboscada, com uma lança de ferro feita por humanos na mão e uma armadura de couro com um símbolo que ninguém ali reconhecia. Estava de pé. No meio do túnel. Com a boca aberta, no meio de um rugido, e os olhos arregalados.
+
+E estava preso dentro de um bloco de gelo azul, do chão até o teto.
 
 **Drogo:**
 
-— Formação. Formação!
+— Parem.
 
-**Soldado da SIERRA:**
+Todo mundo parou.
 
-— Chefe.
-
-**Drogo:**
-
-— O quê?
-
-**Soldado da SIERRA:**
-
-— Olha o chão.
-
-Todo mundo olhou.
-
-O chão da câmara estava coberto de pegadas. Milhares delas. De gnoll, de orc, de coisas que nem a Helen sabia o nome. Todas indo para o mesmo lugar.
-
-Para a porta.
-
-**Jasmine:**
-
-— Eles não estavam protegendo a porta.
+A Helen chegou perto, com o arco abaixado. Encostou os dedos no gelo e tirou rápido, como se tivesse queimado.
 
 **Helen:**
 
-— Eles estavam esperando a gente chegar.
+— Isso não é gelo de mago de Dicathen. Mago de água congela de fora pra dentro. Fica branco, cheio de bolha. Esse aqui é transparente. Congelou tudo de uma vez. Por dentro e por fora. No mesmo segundo.
 
-Do outro lado da fresta, alguma coisa respirou. Uma respiração tão grande que o vento quente balançou o cabelo da Tessia a cinquenta metros de distância.
+**Angela Rose:**
 
-E depois, de dentro do escuro, uma voz humana. Com sotaque estrangeiro. Fria.
+— Quem faz isso?
 
-**Voz:**
+**Helen:**
 
-— Finalmente. Achei que os dicathianos tinham ficado com medo.
+— Eu não sei.
+
+A Tessia ficou olhando para o gnoll dentro do gelo. Para a boca aberta. Para os olhos. A fera não tinha tido tempo nem de ter medo.
+
+Ela pensou numa coisa que não quis pensar, e empurrou o pensamento para longe.
+
+### O que diabos
+
+O túnel abria para a câmara de fora.
+
+A câmara que o Sayer tinha descrito, a que ficava na frente da porta. Grande como um salão de castelo, com o teto perdido no escuro e as paredes cheias de buracos, nichos, fendas, como uma colmeia de pedra. O lugar perfeito para esconder um exército inteiro de feras, esperando alguém passar.
+
+E o exército estava lá.
+
+Morto.
+
+A Tessia parou na entrada da câmara e não conseguiu dar mais um passo. Atrás dela, os outros foram chegando e parando também, um por um, até que a vanguarda inteira estava amontoada na boca do túnel, olhando.
+
+Tinha centenas de corpos. Gnolls, orcs, lobos de pedra, coisas com carapaça que a Tessia não sabia o nome. Espalhados pelo chão da câmara inteira, das paredes até o meio. Alguns ainda dentro dos nichos de onde tinham tentado sair, com metade do corpo para fora.
+
+E nenhum tinha morrido do mesmo jeito.
+
+Perto da entrada, uma fileira de gnolls presos no mesmo gelo azul do túnel, de pé, como estátuas de um jardim muito feio. Mais adiante, um grupo de orcs cortados ao meio. Não rasgados, não esmagados. Cortados. Na mesma altura, todos na linha da cintura, com o corte tão liso que a pedra da parede atrás deles também tinha sido cortada, numa linha reta, de um lado da câmara até o outro. Do lado direito, uma pilha de feras que pareciam ter sido amassadas por alguma coisa do tamanho de uma casa, com marcas no chão de um pé que não era de nenhuma criatura que a Tessia conhecia. Quadrado. De metal.
+
+E no meio da câmara, um círculo de cinza branca, fina como farinha, onde ainda queimava um fogo baixo. Azul. Sem fumaça. Sem estalo. Sem cheiro.
+
+**Darvus:**
+
+— M-mas o que diabos?
+
+Ninguém respondeu.
+
+O Stannard deu um passo para dentro, olhando para tudo com os olhos muito abertos, e depois deu um passo para trás.
+
+**Stannard:**
+
+— Não sei se fico aliviado ou assustado.
+
+**Caria:**
+
+— Os dois, Stannard. Fica os dois.
+
+**Drogo:**
+
+— Fiquem em formação! Formação! Ninguém sai da linha!
+
+A vanguarda entrou na câmara devagar, de escudo levantado, pisando entre os corpos. A SIERRA foi na frente, espalhada, com as armas apontadas para os nichos. Um deles se abaixou do lado de um gnoll cortado, encostou dois dedos no pescoço da fera, depois na poça de sangue embaixo.
+
+**Soldado da SIERRA:**
+
+— Morreram faz pouco tempo. Uma hora. Talvez menos. O sangue ainda tá quente.
+
+**Drogo:**
+
+— Uma hora? Não tinha nenhum esquadrão nosso aqui embaixo.
+
+**Soldado da SIERRA:**
+
+— Eu sei, chefe.
+
+**Drogo:**
+
+— Então quem foi?
+
+O soldado da SIERRA olhou para os outros três. Os quatro trocaram um olhar que a Tessia não entendeu. Não era medo. Era outra coisa. Uma coisa parecida com esperança, que eles estavam com medo de dizer em voz alta.
+
+**Soldado da SIERRA:**
+
+— Não sei, chefe.
+
+Ele estava mentindo. A Tessia teve certeza. Mas não perguntou.
+
+A Jasmine andava entre os corpos sem fazer barulho, com as adagas na mão, olhando cada um. Parou do lado de uma fera de carapaça, enorme, que tinha morrido de bruços no chão. Em volta das patas dela, tinha marcas na pedra. Como se alguma coisa tivesse segurado as patas no chão. Marcas escuras. De dedos.
+
+**Jasmine:**
+
+— Helen.
+
+**Helen:**
+
+— Tô vendo.
+
+**Jasmine:**
+
+— Isso é sombra?
+
+**Helen:**
+
+— Não sei o que é. Mas tá no chão inteiro.
+
+Estava. Agora que a Tessia sabia o que procurar, ela via. Embaixo de quase todos os corpos, as mesmas marcas escuras, de dedos, de mãos, como se o chão da câmara tivesse estendido mãos para segurar cada fera no lugar antes dela morrer.
+
+O Durden, que não tinha dito nenhuma palavra desde o túnel, se abaixou do lado de um orc e tirou uma coisa do chão. Pequena. Prateada. Mostrou para a Helen na palma da mão enorme.
+
+Era uma cápsula de bala. Do tamanho de um dedo.
+
+**Durden:**
+
+— Isso não é de Dicathen.
+
+**Helen:**
+
+— Não. Não é.
+
+A Tessia já tinha visto uma cápsula daquela. Muitas. No chão do acampamento da Baluarte, depois do treino de tiro da SIERRA. No cinto dos soldados da ALFA, na academia de Xyrus, um ano atrás. Numa outra vida.
+
+Ela olhou para o Calado.
+
+O Calado estava parado no meio da câmara, de costas para ela, olhando para o fogo azul no círculo de cinza. Não se mexia. Nem a capa mexia. Ele ficou assim tanto tempo que a Tessia chegou a dar um passo na direção dele.
+
+Aí ele virou o elmo para ela. E não fez nada. Só ficou olhando.
+
+Mas a Tessia, que tinha passado nove meses do lado dele, que sabia ler o jeito dele segurar a lâmina, o jeito dele firmar os pés, o jeito dele virar o elmo, entendeu que alguma coisa tinha mudado.
+
+Ele não estava mais em guarda.
+
+### O que veio pelo túnel do lado
+
+Foi quando todo mundo estava olhando para os mortos que o vivo chegou.
+
+Não veio de nenhum nicho. Veio de um túnel lateral, pequeno, no canto esquerdo da câmara, que ninguém tinha visto porque estava atrás de uma pilha de orcs amassados. Um gnoll. Maior que todos os outros. Pelo cinza, quase branco, uma cicatriz atravessando o focinho e dois machados de ferro, um em cada mão. O alfa de algum bando que tinha chegado atrasado. Atraído pelo cheiro de sangue.
+
+O Adam estava mais perto.
+
+O Adam estava sempre mais perto. Tinha passado a manhã inteira andando um pouco à frente dos Chifres Gêmeos, de lança no ombro, como se quisesse provar alguma coisa para alguém. E quando o alfa saiu do túnel, ele estava de costas, agachado do lado de um gnoll congelado, cutucando o gelo com a ponta da lança.
+
+**Helen:**
+
+— ADAM!
+
+Ele virou rápido. Rápido o bastante para tirar o peito do caminho do primeiro machado. Não rápido o bastante para tirar a perna do caminho do segundo.
+
+O machado de ferro desceu de lado e abriu a perna dele do joelho até o tornozelo.
+
+O Adam caiu sem gritar. Só soltou o ar, de uma vez, como se alguém tivesse pisado no peito dele. O alfa levantou os dois machados de novo, por cima da cabeça, e a Tessia viu a cena inteira devagar, como acontece nas coisas que a gente nunca vai esquecer: a Helen puxando uma flecha que não ia chegar a tempo, o Durden levantando uma parede de terra que não ia subir a tempo, a Jasmine sumindo e aparecendo dois metros longe demais.
+
+O Calado chegou antes.
+
+Ninguém viu ele sair do lado do fogo azul. Ele só estava lá, entre o Adam e o alfa, com a lâmina escura já do outro lado do corpo da fera. Um golpe. Um só. O alfa ficou parado mais um segundo, com os dois machados levantados, e depois caiu em duas partes, para lados diferentes.
+
+O Calado nem olhou para ele. Abaixou do lado do Adam.
+
+O sangue estava saindo rápido. Rápido demais. A Albreda vinha correndo do fundo da coluna, com a bolsa de ervas batendo nas costas, gritando com todo mundo para sair da frente, mas estava longe.
+
+O Calado tirou o cinto da própria armadura. Passou por baixo da coxa do Adam, acima do joelho, e apertou. Uma vez. Forte. O Adam gritou, finalmente, um grito curto e cheio de palavrões. E o sangue diminuiu.
+
+**Adam:**
+
+— Ai, pelos... você é louco? Isso dói!
+
+O Calado não respondeu. Pegou a mão do Adam e colocou em cima da tira de couro. Apertou os dedos dele em volta dela. Do jeito de quem diz "segura aqui".
+
+O Adam segurou.
+
+A Albreda chegou, ajoelhou do outro lado e olhou para o torniquete. Depois para o Calado. Depois para o torniquete de novo.
+
+**Albreda:**
+
+— Bem feito. Feito por quem já fez muito.
+
+O Calado levantou e voltou para o lado da Tessia. Meio passo atrás. Do lado esquerdo. Como sempre.
+
+**Helen:**
+
+— Adam.
+
+**Adam:**
+
+— Tô bem.
+
+**Helen:**
+
+— Você não tá bem. Você tá com a perna aberta.
+
+**Adam:**
+
+— A perna tá aberta. Eu tô bem. São coisas diferentes.
+
+A Helen ajoelhou do lado dele e segurou a cabeça dele com as duas mãos, sem dizer mais nada. O Durden ficou de pé atrás dela, com a mão enorme no ombro dela. A Angela chorava sem fazer barulho, enfaixando a perna do Adam junto com a Albreda.
+
+Dois soldados de Dicathen fizeram uma maca com duas lanças e uma capa.
+
+**Drogo:**
+
+— Ele volta pelo portal.
+
+**Adam:**
+
+— Ele não volta pelo portal.
+
+**Drogo:**
+
+— Krensh, você não consegue andar.
+
+**Adam:**
+
+— Então me carrega. Eu não vim até aqui pra ficar do lado de fora da porta.
+
+O Drogo olhou para a Helen. A Helen olhou para o Adam por muito tempo. Depois fez que sim com a cabeça, só uma vez.
+
+### A porta
+
+A porta estava no fundo da câmara.
+
+De pedra negra, coberta de runas que nenhum mago de Dicathen sabia ler. Enorme. Mais alta que dez homens. Com marcas de garra no batente.
+
+E o chão na frente dela estava coberto de pegadas. Milhares. De gnoll, de orc, de coisas que nem a Helen sabia o nome. Todas indo para o mesmo lugar. Para a porta.
+
+Mas, no meio das pegadas de fera, tinha outras.
+
+Botas. Muitas botas. De tamanhos diferentes, de solas diferentes. Umas pequenas, leves, que quase não marcavam a poeira. Umas grandes, fundas, que tinham afundado na pedra. Umas que não eram de bota nenhuma: o mesmo pé quadrado de metal que a Tessia tinha visto do lado da pilha de feras amassadas, cada pegada do tamanho de uma mesa. E, no meio de todas elas, pequenas, redondas, quase apagadas, as marcas de quatro patinhas.
+
+De raposa.
+
+A Tessia olhou para as patinhas na poeira e não conseguiu respirar direito.
+
+**Caria:**
+
+— Tessia?
+
+**Tessia:**
+
+— Tô bem.
+
+**Caria:**
+
+— Você tá tremendo.
+
+**Tessia:**
+
+— Tá frio.
+
+Não estava mais. O frio tinha ficado para trás, no túnel. Ali na frente da porta o ar era quente. Mas a Caria não insistiu.
+
+O Sayer chegou perto da porta com cuidado, como se ela pudesse morder, e apontou.
+
+**Sayer:**
+
+— Ela tava fechada. Quando a gente fugiu, ela tava fechada. Eu juro.
+
+Agora não estava.
+
+Tinha uma fresta. De um palmo. Escura. E dela não saía o vento quente com cheiro de carne que o Sayer tinha descrito na Muralha. Saía outra coisa. Uma luz. Fraca, mexendo, como a luz de uma fogueira do outro lado de uma parede. Azul embaixo. Vermelha em cima.
+
+E silêncio.
+
+Nenhum rugido. Nenhum passo. Nenhuma respiração de fera. Uma toca que devia ter milhares de bestas lá dentro, e do outro lado da porta não vinha barulho nenhum.
+
+**Stannard:**
+
+— Isso é pior. Eu acho que isso é pior.
+
+**Darvus:**
+
+— Cala a boca, Stannard.
+
+**Stannard:**
+
+— Eu tô só dizendo que, se tivesse barulho, pelo menos a gente ia saber o que tem lá.
+
+A Tessia chegou mais perto. O Calado foi junto.
+
+De perto, ela viu uma coisa nas runas da porta. Eram centenas, gravadas na pedra negra, todas acesas de um roxo doente, pulsando no mesmo ritmo, como um coração. Todas menos uma.
+
+Bem na altura do peito dela, entre cem runas, uma estava apagada.
+
+Não quebrada. Não arranhada. Cortada. Um corte fino, reto, que atravessava a runa de um lado ao outro. As bordas do corte ainda estavam vermelhas. Vermelhas como ferro que acabou de sair da forja. Como se alguma coisa muito quente, muito afiada, tivesse encostado ali e empurrado dois dedos. Só isso.
+
+A Tessia levantou a mão para tocar.
+
+O Calado segurou o pulso dela. Com cuidado. Depois soltou.
+
+Ele mesmo encostou a ponta dos dedos da luva no corte vermelho. Ficou parado assim um tempo. Muito tempo. Depois tirou a mão, deu um passo para o lado, e fez uma coisa que nunca tinha feito em nove meses.
+
+Saiu da frente dela.
+
+Não meio passo atrás, do lado esquerdo. Para o lado. Deixando o caminho até a porta livre. E inclinou o elmo para a fresta de luz. De leve. Do jeito que os Shadowkeepers inclinavam a cabeça para o Doom Slayer.
+
+A Tessia olhou para ele. Depois para a fresta. Depois para ele de novo.
+
+**Tessia:**
+
+— Você sabe quem tá lá dentro.
+
+O Calado não respondeu. Claro que não. Mas também não negou.
+
+Ela encostou a mão na porta. A pedra estava quente. E pela fresta, junto com a luz azul e vermelha, veio um vento. Um vento frio, que passou pelo rosto dela e levantou o cabelo, e que cheirava a neve num lugar onde nunca tinha nevado.
+
+Ela fechou os olhos.
+
+Lembrou de uma tarde na academia de Xyrus. De um garoto de cabelo castanho-avermelhado, sentado num banco de pedra, fazendo uma flor de gelo na palma da mão só para ela parar de chorar.
+
+Abriu os olhos.
+
+**Drogo:**
+
+— Princesa. Eu não sei o que tem do outro lado dessa porta.
+
+**Tessia:**
+
+— Eu também não.
+
+**Drogo:**
+
+— Então a gente devia...
+
+**Tessia:**
+
+— Mas eu sei quem chegou antes da gente.
+
+O Drogo olhou para ela. Para a câmara cheia de feras mortas. Para a runa cortada. Para os quatro da SIERRA, que tinham abaixado as armas sem ninguém mandar e estavam parados atrás da Tessia com a cara de quem estava esperando uma coisa há um ano inteiro.
+
+Ele respirou fundo.
+
+**Drogo:**
+
+— Formação. Escudos na frente. Curandeiros atrás. Os Chifres Gêmeos com o Krensh no meio.
+
+**Adam:**
+
+— Eu tenho nome, viu?
+
+**Drogo:**
+
+— Durden. SIERRA. Empurrem.
+
+O Durden encostou as duas mãos enormes na pedra negra. Os quatro da SIERRA encostaram do lado dele. A Tessia ficou bem na frente, com a mão ainda na porta, e sentiu ela ceder.
 
 A porta abriu.
 
@@ -101852,7 +102184,7 @@ O Shockwave hesitou. O Shockwave nunca hesitava.
 
 **Shockwave:**
 
-— O posto da SIERRA na vanguarda sul parou de transmitir há quarenta minutos. Última transmissão: grupo da princesa Tessia Eralith entrando na toca de um mutante classe S, com aproximadamente cento e vinte soldados de Dicathen, os Chifres Gêmeos e quatro da SIERRA. E um Shadowkeeper.
+— O grupo da princesa Tessia Eralith está dentro da toca de um mutante classe S, na vanguarda sul. Cento e poucos soldados de Dicathen, os Chifres Gêmeos e quatro da SIERRA. E um Shadowkeeper.
 
 **Arthur:**
 
@@ -101868,11 +102200,59 @@ O Slayer não disse nada. Mas inclinou a cabeça, de leve. Do mesmo jeito que os
 
 **Arthur:**
 
+— Situação deles.
+
+**Shockwave:**
+
+— Emboscada ontem, numa câmara de cristal, por gnolls e orcs. Dez mortos de Dicathen. Nenhum do grupo da princesa. Eles acamparam a uma espiral da porta da toca. Previsão de chegada à porta: amanhecer. Seis horas.
+
+**Arthur:**
+
+— E do outro lado da porta?
+
+**Shockwave:**
+
+— Antes do sinal cair, a SIERRA mandou um drone de reconhecimento pela fresta da porta. Ele transmitiu onze segundos antes de ser destruído.
+
+O olho do Shockwave piscou, e na parede de metal do corredor apareceu uma imagem tremida, cheia de chiado. Uma caverna do tamanho de uma cidade. Uma cidade de ossos. Um lago preto. E, em cima de uma pilha de ossos, uma coisa enorme, de quatro braços, com três figuras de manto sentadas nos ombros.
+
+E bestas. Bestas até onde a imagem alcançava. Paradas. Todas viradas para a porta.
+
+**Shockwave:**
+
+— Um mutante classe S. Três assinaturas alacryanas, com controle direto sobre ele. Horda estimada em quatro mil. Do lado de fora da porta, escondidas nos nichos da câmara de entrada, mais quinhentas, esperando o grupo passar para fechar o caminho por trás. A porta tem uma runa que tranca quem entra e sustenta uma barreira lá dentro.
+
+**Arthur:**
+
+— Isso não é uma toca.
+
+**Shockwave:**
+
+— Não. É uma armadilha. Os registros de comunicação alacryana que eu interceptei nos últimos dois meses indicam que ela foi preparada para um alvo específico.
+
+O Arthur não perguntou qual. Sabia.
+
+**Arthur:**
+
+— Seis horas.
+
+**Shockwave:**
+
+— Cinco horas e cinquenta e oito minutos.
+
+**Arthur:**
+
+— Então a gente chega antes dela.
+
+Atrás dele, o Kezess descruzou os braços de novo. Abriu a boca. O Slayer virou o visor para ele, só um pouco, e o Kezess fechou a boca sem dizer nada. Mas ficou olhando para a própria mão, como se estivesse contando alguma coisa.
+
+**Arthur:**
+
 — Shockwave. Coordenadas do portal do batedor.
 
 **Shockwave:**
 
-— Já calculadas.
+— Já calculadas. O portal deixa vocês na câmara de entrada. Na frente da porta.
 
 **Arthur:**
 
@@ -101927,7 +102307,7 @@ O Kratos não disse nada. Terminou o golpe. O mago caiu.
 
 **Shockwave (pelo comunicador):**
 
-— Indo para a toca do mutante classe S na vanguarda sul. O posto da SIERRA parou de transmitir. A princesa Tessia Eralith está lá dentro. Ele não esperou eu terminar a frase.
+— Indo para a toca do mutante classe S na vanguarda sul. A toca é uma armadilha, e a princesa Tessia Eralith chega na porta ao amanhecer. Ele quer chegar antes dela. Não esperou eu terminar a frase.
 
 O Master Chief ficou parado um instante na areia. Depois voltou a recarregar.
 
@@ -101937,7 +102317,7 @@ O Master Chief ficou parado um instante na areia. Depois voltou a recarregar.
 
 **Shockwave (pelo comunicador):**
 
-— Ela está numa câmara sem sinal. Não tenho como avisar.
+— Ela está seis espirais abaixo da superfície. Sem sinal. Não tenho como avisar.
 
 **Master Chief:**
 
@@ -102083,75 +102463,161 @@ A cozinha inteira ficou em silêncio.
 
 E então ela sentou no banco da cozinha, com o dedo sangrando e a faca no chão, e começou a rir e chorar ao mesmo tempo. A Rinia, do lado do fogo, finalmente tomou o gole de chá. E sorriu, do jeito de quem já tinha visto aquilo acontecer muito antes de acontecer.
 
-### O rei da toca
+### Quinhentas
 
-Do outro lado da porta não tinha uma câmara. Tinha um mundo.
+O portal do Sayer jogou eles no escuro.
 
-Uma caverna tão grande que o teto sumia numa névoa vermelha, com um lago de água preta no meio e, em volta do lago, uma cidade inteira de ossos. Torres de costelas. Muros de crânios. E em cima de tudo isso, em cima de uma pilha de ossos maior que o castelo de Etistin, estava o mutante.
+Escuro de verdade. Sem lâmpada de corredor, sem branco, sem nada. Só pedra, um cheiro de pelo molhado e de carne velha, e um silêncio grosso demais para ser silêncio de verdade.
 
-Tinha sido um gnoll, um dia. O rei de todos os gnolls daquela masmorra. Agora tinha vinte metros de altura, pelo preto coberto de marcas que pulsavam como veias, quatro braços, e uma segunda boca aberta no meio do peito, cheia de dentes.
+O Arthur não precisou de luz. O Realmheart acendeu sozinho, e a câmara apareceu na frente dele em linhas de mana. O chão. As paredes. O teto, muito alto. A porta no fundo, enorme, coberta de runas roxas, pulsando.
 
-Em cima dos ombros dele, sentados em tronos pequenos de osso, três homens de manto escuro. Alacryanos. Com runas acesas nas costas e uma corrente de mana roxa que descia das mãos deles até a nuca da fera.
+E as paredes respirando.
 
-E atrás do mutante, saindo das torres de costela, das ruas de crânio, do lago preto, vinha a horda.
+Elas estavam cheias de buracos, nichos, fendas, como uma colmeia de pedra. E dentro de cada buraco, encolhida, quieta, com o núcleo aceso como uma brasa, uma fera. Gnolls com lanças de ferro de humano. Orcs com martelos. Lobos de pedra. Coisas de carapaça. Todas esperando. Todas viradas para o túnel por onde, em seis horas, ia descer uma princesa elfa com cento e poucos soldados.
 
-Não eram centenas. Eram milhares.
+**Sylvie (mentalmente):**
 
-**Drogo:**
+*Papai. As paredes estão vivas.*
 
-— Pelos deuses.
+**Arthur (mentalmente):**
 
-**Alacryano:**
+*Eu sei.*
 
-— Dicathianos. Sempre achando que vocês estão caçando. Faz meses que essa masmorra é uma isca. Cada esquadrão que vocês mandaram, a gente deixou voltar com um pedaço de informação. Só para vocês mandarem mais. E agora vocês mandaram a princesa.
+**Sylvie (mentalmente):**
 
-Ele sorriu.
+*São muitas.*
 
-**Alacryano:**
+**Arthur (mentalmente):**
 
-— O Agrona vai gostar muito do presente.
+*Quinhentas e doze.*
 
-O mutante rugiu. As duas bocas ao mesmo tempo.
+Ele não tinha contado. Tinha visto. Do jeito que tinha aprendido a ver doze Shadowkeepers ao mesmo tempo, na sala do tempo, no ano sessenta. Quinhentas e doze brasas, nas paredes de uma câmara no escuro.
 
-E a horda avançou.
+Atrás dele, saindo do portal um por um, vinham os outros. O Slayer, primeiro, com o Crucible apagado na mão. O Dante e o Vergil, lado a lado, um bocejando e o outro com a mão no cabo da Yamato. O Optimus, abaixando a cabeça para caber. A 141. O Jin-Woo, com as mãos nos bolsos. O Leon e o Chris. Os Wolfs, em fila. O Wesker. E a ALFA, inteira, com os quatro novos no meio, de capa escura e lobo cinza impresso no braço.
 
-### Do lado de fora da porta
-
-O portal do Sayer jogou eles numa câmara vazia.
-
-Vazia de gente viva. O chão estava coberto de pegadas, milhares delas, todas apontando para o mesmo lugar. E no fundo da câmara, de pedra negra coberta de runas, estava a porta. Fechada. Com as runas brilhando roxo, pulsando no mesmo ritmo, como um coração doente.
-
-O Arthur parou na frente dela.
-
-Atrás dele, saindo do portal um por um, vinham os outros. O Slayer. O Dante e o Vergil. O Optimus, abaixando a cabeça para caber. A 141. O Jin-Woo. O Leon e o Chris. Os Wolfs. O Wesker. A ALFA, com os quatro novos no meio.
-
-**Shockwave (pelo comunicador):**
-
-— O posto da SIERRA continua sem transmitir. Sinais vitais dos quatro soldados: presentes. Fracos. Do outro lado dessa porta.
-
-**Arthur:**
-
-— E a Tessia?
-
-**Shockwave (pelo comunicador):**
-
-— Eu não tenho sinal vital dela registrado. Mas o comunicador dela está ativo. Ela ainda está falando. Gritando, na verdade.
-
-O Arthur encostou a mão na porta. A pedra estava quente. Do outro lado, ele ouvia. Rugidos. Metal batendo. Fogo. E uma voz que ele não ouvia fazia cem anos, gritando o nome de alguém.
-
-*Calado.*
-
-Ele não sabia quem era. Mas sabia que ela estava com medo de perder.
+O Price acendeu uma lanterna no ombro e apagou na mesma hora, quando viu o Arthur levantar a mão.
 
 **Price:**
 
-— Plano, filho?
-
-O Arthur fechou os olhos. O Realmheart acendeu sozinho. As runas da porta viraram linhas de mana na frente dele, emaranhadas, roxas, apertadas como um nó. Ele leu o nó inteiro de uma vez, do jeito que tinha aprendido a ler doze Shadowkeepers ao mesmo tempo.
+— Quantos, filho?
 
 **Arthur:**
 
-— A runa segura a porta e alimenta uma barreira do outro lado. Se a gente quebrar a porta, a barreira cai em cima de quem tá lá dentro.
+— Quinhentas e doze. Nas paredes. Esperando a Tessia passar para fechar o túnel por trás.
+
+**Soap:**
+
+— Que gentileza deles. Ficar todo mundo parado assim, em fila, num lugar só.
+
+**Arthur:**
+
+— Do outro lado da porta tem quatro mil. E três alacryanos. Se essas aqui fizerem barulho, eles vão saber que tem alguém aqui fora antes da hora.
+
+**Ghost:**
+
+— Então sem barulho.
+
+**Arthur:**
+
+— Sem barulho.
+
+O Slayer não disse nada. Só olhou para o Arthur. Era a pergunta de sempre, a que ele tinha feito sem palavras mil vezes dentro do branco. *O plano é seu. Fala.*
+
+O Arthur falou.
+
+Não demorou. Não precisou. Depois de cem anos, ele sabia o que cada um ali fazia melhor, e sabia de cabeça, sem pensar, como se sabe onde fica a própria mão.
+
+**Arthur:**
+
+— Jin-Woo, as sombras embaixo de todas. Segura as patas no chão. Vergil, parede da esquerda, a fileira de cima, de uma vez. Optimus, o canto da direita, são as grandes, são as que fazem barulho quando caem. Wesker, os nichos do fundo, perto da porta. ALFA, os do meio. 141, Leon, Chris, Wolfs, quem sobrar. Dante...
+
+**Dante:**
+
+— Deixa eu adivinhar. "Não faz barulho, Dante."
+
+**Arthur:**
+
+— Não faz barulho, Dante.
+
+**Dante:**
+
+— Eu sabia.
+
+**Arthur:**
+
+— O resto é meu.
+
+A sombra do Jin-Woo desceu do pé dele e escorreu pelo chão da câmara inteira como água preta. Subiu pelas paredes. Entrou em cada nicho. E, de dentro dela, saíram mãos. Centenas de mãos escuras, que seguraram quinhentas e doze feras pelas patas, pelos braços, pelo focinho, ao mesmo tempo.
+
+As feras acordaram. Tentaram rugir.
+
+Não conseguiram.
+
+O Vergil fechou a Yamato na bainha. Foi só o que ele fez. O clique da lâmina entrando na bainha foi o único barulho da câmara inteira. E a fileira de cima da parede da esquerda, oitenta orcs, de ponta a ponta, caiu em duas partes. A parede atrás deles também.
+
+O Optimus deu três passos para o canto da direita e fechou as duas mãos. As feras grandes, as de carapaça, as que faziam barulho, não fizeram.
+
+O Wesker não andou. Só estava num lugar, e depois estava em outro, e depois em outro, e os nichos do fundo ficaram em silêncio na ordem em que ele passou.
+
+A ALFA entrou no meio com as facas. Os quatro Shadowkeepers novos na frente, de lâmina escura, sem nenhum barulho de bota. A 141 limpou a parede de trás com silenciador. O Leon e o Chris fizeram dupla do jeito de sempre, um cobrindo o outro sem olhar. Os Wolfs não falaram nada, nem entre si. O Dante ficou parado no meio da câmara, com a Rebellion no ombro, cortando só o que chegava perto dele, com uma cara de tédio tão grande que dava pena.
+
+E o Arthur levantou a mão direita.
+
+Não a da âncora. A outra, a da marca. Os veios de prata acenderam até o pulso. E a câmara inteira ficou fria.
+
+Na entrada do túnel, uma fileira de gnolls ficou presa no gelo azul. De pé, como estátuas. E no meio da câmara, onde a horda que tinha sobrado se juntou, empurrada pelas sombras, o chão acendeu num fogo azul, baixo, sem fumaça, sem estalo, sem cheiro, e quando ele baixou só tinha sobrado uma cinza branca e fina como farinha.
+
+Noventa segundos.
+
+Quinhentas e doze feras.
+
+Nenhum barulho que atravessasse a porta.
+
+O Gaz olhou o relógio no pulso.
+
+**Gaz:**
+
+— Noventa e um. A gente tá ficando lento.
+
+**Soap:**
+
+— Fala pro Dante. Ele parou pra bocejar duas vezes.
+
+**Dante:**
+
+— Três.
+
+O Price acendeu o charuto, finalmente. Olhou em volta, para os corpos espalhados pela câmara inteira, para os nichos vazios, para o gelo, para o fogo azul ainda queimando baixo no círculo de cinza.
+
+**Price:**
+
+— A gente limpa?
+
+**Arthur:**
+
+— Não. Deixa assim.
+
+**Price:**
+
+— Pra quê?
+
+O Arthur olhou para o túnel por onde, dali a cinco horas e meia, a Tessia ia descer.
+
+**Arthur:**
+
+— Pra ela saber que alguém chegou antes. E não ter medo de abrir a porta.
+
+O Price olhou para ele um momento. Depois soltou a fumaça e não disse mais nada. Mas o Ghost, do lado dele, virou a máscara de caveira para o Soap, e o Soap sorriu.
+
+### A runa
+
+O Arthur parou na frente da porta.
+
+De perto, as runas eram ainda mais feias. Centenas, gravadas fundo na pedra negra, todas ligadas umas às outras por fios de mana roxa, apertados, emaranhados como um nó que alguém tinha dado com raiva. Ele leu o nó inteiro de uma vez.
+
+**Arthur:**
+
+— A runa faz duas coisas. Fecha a porta atrás de quem entra, e ninguém sai mais. E alimenta uma barreira do outro lado, em volta dos alacryanos. Se a gente quebrar a porta, a barreira cai em cima de quem estiver lá dentro e a caverna inteira vem abaixo.
 
 **Ghost:**
 
@@ -102159,35 +102625,35 @@ O Arthur fechou os olhos. O Realmheart acendeu sozinho. As runas da porta virara
 
 **Arthur:**
 
-— Não. Corta. Só o fio que liga as duas.
+— Não. Corta. Só o fio que liga as duas coisas.
 
 Ele virou para o Slayer.
 
-O Slayer já estava com o Crucible aceso. A lâmina vermelha iluminou a câmara inteira. Ele não perguntou onde. Encostou a ponta do Crucible na porta, num ponto exato, um único ponto entre cem runas, e empurrou dois dedos.
+O Slayer já estava com o Crucible aceso. A lâmina vermelha iluminou a câmara inteira, os corpos, o gelo, as paredes vazias. Ele não perguntou onde. Encostou a ponta do Crucible na porta, num ponto exato, uma única runa entre cem, bem na altura do peito de uma pessoa, e empurrou dois dedos.
 
-A runa apagou. Só uma.
+A runa apagou. Só uma. O corte ficou vermelho nas bordas, como ferro que acabou de sair da forja.
 
-A porta continuou fechada. Mas, do outro lado, o Arthur sentiu a barreira se soltar da porta. Ficou flutuando, sem nada para segurar.
+O nó se soltou. O Arthur sentiu a barreira, do outro lado, ficar solta no ar, sem nada para segurar. E a porta, que não tinha mais o que trancar, se mexeu sozinha. Um palmo. Uma fresta escura, de onde saiu um vento quente com cheiro de carne.
+
+E uma voz humana. Com sotaque estrangeiro. Fria. Vinda lá de dentro.
+
+**Voz:**
+
+— Finalmente. Achei que os dicathianos tinham ficado com medo.
+
+O Arthur olhou para o Slayer. O Slayer apagou o Crucible.
 
 **Doom Slayer:**
 
-— Vai.
+— Ele acha que é ela.
 
 **Arthur:**
 
-— Sylv.
-
-**Sylvie (mentalmente):**
-
-*Pronta, papai.*
-
-A Sylvie abriu um portal do tamanho de uma pessoa, bem no meio da porta, sem tocar nela. Do outro lado, pela fresta de luz, o Arthur viu a caverna. A névoa vermelha. A cidade de ossos. A horda.
-
-E uma garota de cabelo cinza-prateado, de costas, com as vinhas subindo pelos braços, na frente de um Shadowkeeper ajoelhado.
+— Deixa ele achar.
 
 **Doom Slayer:**
 
-— O resto vai atrás de você. Eu entro em seguida. Ninguém se mexe antes de você.
+— Vai. O resto vai atrás de você. Eu entro em seguida.
 
 **Arthur:**
 
@@ -102201,111 +102667,81 @@ O Arthur não perguntou quem era "ele". Já sabia.
 
 Ele respirou fundo. Uma vez. Do jeito que o Vergil tinha ensinado a respirar antes de sacar.
 
-E atravessou primeiro.
+E passou pela fresta primeiro.
 
-### A linha
+### O rei da toca
 
-A Tessia nunca tinha visto a SIERRA sem sorrir.
+Do outro lado da porta não tinha uma câmara. Tinha um mundo.
 
-Os quatro estavam na frente, segurando uma linha de cinquenta metros contra uma onda que não acabava. O do escudo de energia já tinha perdido o escudo. O da espingarda estava usando a espingarda como porrete. Os outros dois estavam sangrando de tantos lugares que nem dava para contar.
+Uma caverna tão grande que o teto sumia numa névoa vermelha, com um lago de água preta no meio e, em volta do lago, uma cidade inteira de ossos. Torres de costelas. Muros de crânios. E em cima de tudo isso, em cima de uma pilha de ossos maior que o castelo de Etistin, estava o mutante.
 
-**Soldado da SIERRA:**
+Tinha sido um gnoll, um dia. O rei de todos os gnolls daquela masmorra. Agora tinha vinte metros de altura, pelo preto coberto de marcas que pulsavam como veias, quatro braços, e uma segunda boca aberta no meio do peito, cheia de dentes. Uma boca que não tinha nascido com ele. O Arthur via o núcleo dela, separado do núcleo da fera, plantado embaixo da costela por mão de gente. Um segundo coração.
 
-— Princesa! A gente não aguenta mais muito tempo!
+Em cima dos ombros dele, sentados em tronos pequenos de osso, três homens de manto escuro. Alacryanos. Com runas acesas nas costas e uma corrente de mana roxa que descia das mãos deles até a nuca da fera.
 
-**Tessia:**
+E na frente do mutante, saindo das torres de costela, das ruas de crânio, do lago preto, a horda. Quatro mil. Paradas. Todas viradas para a porta.
 
-— Não me chama de...
-
-**Soldado da SIERRA:**
-
-— Tessia! Sai daqui! Leva o teu povo e sai pela porta!
-
-**Tessia:**
-
-— A porta fechou!
-
-Tinha fechado. Atrás deles, assim que o último soldado passou, a pedra negra tinha se fechado sozinha, com as runas brilhando roxo.
-
-Os Chifres Gêmeos lutavam no flanco esquerdo. O Durden tinha erguido três paredes de terra, uma atrás da outra, e as três estavam rachando. A Helen tinha acabado com as flechas e estava atirando com um arco de mana, cada disparo mais fraco que o anterior. A Jasmine e a Angela estavam costas com costas. O Adam estava no chão, com a perna aberta do joelho ao tornozelo, e continuava estocando a lança para cima, sem levantar.
-
-O grupo da Tessia estava no meio.
-
-O Darvus tinha perdido um machado. A Caria tinha uma manopla rachada e a mão por baixo dela sangrando. O Stannard tinha usado o último núcleo da bandoleira vinte minutos antes e agora estava jogando pedras com vento, de joelhos.
-
-E o Calado estava na frente de todos eles.
-
-Sozinho. De frente para o mutante.
-
-Cada vez que a fera descia um dos quatro braços sobre o grupo, o Calado estava lá. A lâmina escura subia, o braço da fera batia, e ele era empurrado meio metro para trás no chão de ossos. Mas não caía. Nunca caía. A capa estava rasgada em tiras. O elmo tinha uma rachadura na lateral. Da armadura, no ombro esquerdo, escorria alguma coisa escura que podia ser sangue.
-
-**Darvus:**
-
-— Ele não vai aguentar sozinho!
-
-**Caria:**
-
-— Ninguém vai aguentar!
-
-O mutante levantou os quatro braços ao mesmo tempo.
-
-O Calado firmou os pés.
-
-A segunda boca, a do peito, abriu. E de dentro dela saiu um jato de fogo preto, tão largo quanto a porta da toca, direto para o grupo da Tessia.
-
-O Calado não desviou. Abriu os braços.
-
-O fogo acertou ele em cheio.
-
-**Tessia:**
-
-— CALADO!
-
-Quando o fogo passou, ele ainda estava de pé. De joelho, mas de pé. A capa tinha sumido. A armadura estava preta. O elmo tinha caído no chão, e a Tessia não conseguiu ver o rosto dele, porque ele tinha abaixado a cabeça para que ela não visse.
-
-Mas ele não tinha saído da frente.
-
-O mutante levantou os quatro braços de novo.
+O alacryano do meio estava de pé no trono, de braços abertos, pronto para o discurso que tinha ensaiado por meses.
 
 **Alacryano:**
 
-— Que comovente. Agora acabou.
+— Dicathianos. Sempre achando que vocês estão caçando. Faz meses que essa masmorra é uma isca. Cada esquadrão que vocês mandaram, a gente deixou voltar com um pedaço de informação. Só para vocês mandarem mais. E agora vocês mandaram a...
 
-A Tessia sentiu a vontade bestial subindo pela espinha. A segunda fase. A que o avô tinha mandado não usar. A que o Aldir tinha dito que ela ainda não controlava. Sentiu as vinhas na pele, a pressão nos olhos, o mundo ficando verde.
+Ele parou.
 
-Não importava. Não tinha outra escolha.
+Na frente da porta, onde ele esperava ver uma princesa elfa com cento e poucos soldados assustados, tinha um rapaz loiro. Sozinho. De roupa de treino escura, com uma capa nas costas e uma raposa preta no ombro. Com a mão no cabo de uma espada que ainda estava na bainha.
 
-Ela abriu a boca para gritar.
+E atrás do rapaz, pela fresta da porta, uma armadura verde, entrando sem pressa.
 
-E, no meio do barulho, no meio da horda, do fogo, dos ossos, ela ouviu uma voz.
+**Alacryano:**
 
-Baixa. Calma. Do lado dela.
+— Quem... quem é você?
 
-**Arthur:**
+O Arthur não respondeu.
 
-— Tess.
+**Sylvie (mentalmente):**
 
-### Um segundo
+*Ele estava esperando a Tess.*
 
-Ninguém viu o que aconteceu primeiro.
+**Arthur (mentalmente):**
 
-A Tessia estava olhando para o lado de onde a voz tinha vindo, e não tinha ninguém lá. Só um vento. Um vento frio, que passou pelo rosto dela e levantou o cabelo, e que cheirava a neve num lugar onde nunca tinha nevado.
+*Eu sei.*
 
-Depois veio o barulho. Um só. Seco. Como gelo rachando num lago no inverno.
+**Sylvie (mentalmente):**
+
+*Ele ia dar ela pro Agrona. De presente.*
+
+**Arthur (mentalmente):**
+
+*Eu sei, Sylv.*
+
+**Sylvie (mentalmente):**
+
+*Então, papai. Ele não vai mais.*
+
+O alacryano levantou a mão. A corrente roxa brilhou. O mutante rugiu, as duas bocas ao mesmo tempo.
+
+E a horda avançou.
+
+### Três segundos
+
+Depois, quando o Shockwave fez o relatório da toca, ele escreveu que tinha durado três segundos.
+
+Ninguém de dentro da caverna discordou. Mas ninguém de dentro da caverna conseguiu contar direito também.
+
+Primeiro veio o barulho. Um só. Seco. Como gelo rachando num lago no inverno.
 
 E o chão da caverna abriu.
 
-Do meio dos ossos, de baixo da horda, subiram estacas de gelo. Azuis. Grossas como um braço, compridas como uma lança, tão claras que a luz passava por dentro delas. Centenas. Milhares. Uma para cada gnoll, uma para cada orc, uma para cada coisa que estava correndo na direção da linha. Subiram todas ao mesmo tempo, do lago preto até a porta, e pararam.
+Do meio dos ossos, de baixo da horda, subiram estacas de gelo. Azuis. Grossas como um braço, compridas como uma lança, tão claras que a luz passava por dentro delas. Centenas. Milhares. Uma para cada gnoll, uma para cada orc, uma para cada coisa que estava correndo na direção da porta. Subiram todas ao mesmo tempo, do lago preto até a porta, e pararam.
 
 E a horda parou junto.
 
-Milhares de bestas, paradas no meio do salto, no meio do grito, no meio da corrida. Cada uma presa numa estaca. Pelo peito, pela barriga, pelo pescoço. O sangue escuro descendo pelo gelo azul em fios compridos, devagar, como tinta.
-
-O Darvus abaixou o machado. A Caria abaixou o punho. O Durden ficou com as mãos levantadas no ar, segurando uma parede de terra que ninguém mais estava empurrando.
+Quatro mil bestas, paradas no meio do salto, no meio do grito, no meio da corrida. Cada uma presa numa estaca. Pelo peito, pela barriga, pelo pescoço. O sangue escuro descendo pelo gelo azul em fios compridos, devagar, como tinta.
 
 Aí o fogo acendeu.
 
-Não foi vermelho. Não foi laranja. Foi azul. Um azul claro, quase branco no meio, que nasceu no chão em volta das estacas e subiu sem fumaça, sem estalo, sem cheiro. O fogo mais quente que a Tessia já tinha visto. Mais quente que o jato preto do mutante. Os ossos do chão começaram a brilhar onde ele encostava.
+Não foi vermelho. Não foi laranja. Foi azul. Um azul claro, quase branco no meio, que nasceu no chão em volta das estacas e subiu sem fumaça, sem estalo, sem cheiro. Os ossos do chão começaram a brilhar onde ele encostava.
 
 E as estacas inclinaram.
 
@@ -102317,11 +102753,11 @@ Em cima da pilha de ossos.
 
 Subindo.
 
-Quando o vento parou, não tinha mais horda. Tinha uma montanha. Uma montanha de bestas mortas, maior que a pilha de ossos, maior que o castelo de Etistin. Gnolls com a boca aberta. Orcs com o martelo ainda na mão. Bestas com chifre, bestas com escama, bestas que a Tessia nem sabia o nome. E no meio delas, saindo pelos lados como os ossos de um peixe, as estacas de gelo azul, ainda inteiras, ainda brilhando.
+Quando o vento parou, não tinha mais horda. Tinha uma montanha. Uma montanha de bestas mortas, maior que a pilha de ossos, maior que o castelo de Etistin. E no meio delas, saindo pelos lados como os ossos de um peixe, as estacas de gelo azul, ainda inteiras, ainda brilhando.
 
 O fogo azul subiu em volta da montanha inteira. Como uma coroa.
 
-E o mutante estava no topo. Ainda de pé. Com os quatro braços levantados. Os três alacryanos nos ombros dele olhando para baixo, para a montanha que tinha crescido em volta das pernas da fera em três segundos, sem entender nada.
+E o mutante estava no topo. Ainda de pé. Com os quatro braços levantados. Os três alacryanos nos ombros dele olhando para baixo, para a montanha que tinha crescido em volta das pernas da fera, sem entender nada.
 
 **Alacryano:**
 
@@ -102331,95 +102767,47 @@ Uma lâmina desceu do alto.
 
 Ninguém viu de onde. Lá de cima, da névoa vermelha do teto, passou uma linha cinza-azulada. Rápida demais para ser coisa. Atravessou a cabeça do mutante de cima a baixo, entre os chifres, e entrou na carne até o cabo.
 
-O mutante não rugiu. As duas bocas abriram. E fecharam. Os quatro braços caíram, um de cada vez, pesados, batendo na montanha. Os três alacryanos foram jogados dos tronos e rolaram ladeira abaixo, pelo meio dos corpos, gritando.
+O mutante não rugiu. A boca da cabeça abriu e fechou. Os quatro braços caíram, um de cada vez, pesados, batendo na montanha. Os três alacryanos foram jogados dos tronos e rolaram ladeira abaixo, pelo meio dos corpos, gritando.
 
 E o corpo do mutante dobrou os joelhos e sentou. Devagar. No topo da montanha. Como um rei velho que finalmente pode descansar no trono.
 
 O fogo azul subiu mais alto. E a névoa do teto, que antes era só vermelha, ficou da cor do fogo por baixo e da cor do sangue por cima. Um céu. Um céu vermelho, dentro da terra.
 
-E em cima da cabeça do mutante, de pé, estava um rapaz.
+Em cima da cabeça do mutante, de pé, com a mão no cabo da espada do Wren fincada até a guarda, estava o Arthur.
 
-Uma mão no cabo da espada fincada no crânio da fera. A espada de lâmina cinza-azulada, com o cabo de pedra negra, enterrada até a guarda. A outra mão solta do lado do corpo, aberta. Uma capa escura nas costas, rasgada na barra, mexendo no ar quente que subia do fogo. Sem armadura. Sem elmo. O rosto meio na sombra, contra a luz vermelha.
+### A hora
 
-Vinte anos. Mais alto do que a Tessia lembrava, ombros largos, o rosto sem nada do menino que tinha ido para Epheotus. Roupa escura de treino da Baluarte por baixo da capa, rasgada no ombro. Na palma da mão direita, a que segurava a espada, uma marca escura com veios de prata que subiam pelo pulso e pulsavam como um coração. Uma raposa de pelo preto no ombro dele, mastigando alguma coisa brilhante que parecia muito um núcleo de besta.
+Os três alacryanos chegaram na base da montanha rolando. Dois ficaram no chão, tontos. O terceiro, o do meio, o do discurso, levantou primeiro.
 
-E o cabelo loiro. Loiro claro, quase dourado, com a luz do fogo azul de um lado e a do céu vermelho do outro.
+Tinha sangue na boca e um olho fechado. E na mão, apertado contra o peito, um cristal roxo, do tamanho de um ovo, cheio de runas.
 
-### A montanha
+Ele olhou para a porta. Depois para o teto da caverna, rachado pelo calor do fogo azul. Depois para o cristal.
 
-Mas ele não estava sozinho lá em cima.
+**Alacryano:**
 
-A Tessia viu primeiro uma luz vermelha. No meio da subida da montanha, à direita, bem abaixo do Arthur. Uma lâmina acesa, comprida, que iluminava os corpos em volta. E atrás dela, de pé em cima de um orc do tamanho de uma carroça, uma armadura verde coberta de arranhões. O capacete virado para baixo. Para os três alacryanos que tinham parado de rolar na base da montanha e tentavam levantar.
+— Se eu não volto, ninguém volta. A porta, o teto, a caverna inteira. Vai tudo abaixo. Em cima de vocês. E em cima de quem vier atrás.
 
-O Doom Slayer.
+Ele apertou o cristal.
 
-Do outro lado da montanha, à esquerda, sentado no ombro de uma besta de chifre com as pernas balançando, estava um homem de casaco vermelho, com uma espada enorme apoiada no ombro e uma fatia de pizza na outra mão. O Dante. E dois corpos acima dele, de pé, sem sujar a bota, outro homem igual, de casaco azul, guardando uma katana na bainha, centímetro por centímetro, até o clique. O Vergil.
+O cristal acendeu. As runas dele correram como fogo. O teto da caverna rangeu, um barulho comprido, fundo, de pedra cansada. E a primeira rocha se soltou lá de cima, do tamanho de uma casa, bem em cima da porta.
 
-Mais embaixo, na base da montanha, no meio do fogo azul, sem se importar com ele, o Optimus Prime. Tão grande que os ombros dele chegavam na metade da montanha, com o canhão do braço ainda fumegando e o fogo azul batendo nas pernas de metal sem fazer nada.
+E parou no ar.
 
-A sombra do Sung Jin-Woo descia pela montanha inteira como água. De cima, de onde ele estava sentado, perto do topo, com as mãos nos bolsos, até embaixo, até o fogo. E dentro dela, de pé nas encostas, em cima dos corpos, centenas de soldados das sombras. Parados. Olhando para o grupo da Tessia com os olhos acesos.
+Não parou porque alguém segurou. Parou porque, em volta dela, o tempo tinha ficado mais lento. A poeira que caía junto ficou suspensa, cada grão brilhando no lugar. O cristal na mão do alacryano continuava aceso, mas as runas corriam por ele tão devagar que cada uma ia levar uma hora para chegar ao fim.
 
-Na encosta da frente, na metade da subida, a 141. O Price acendendo o charuto com uma brasa azul que tinha pegado do chão. O Ghost do lado, a máscara de caveira virada para a linha da SIERRA, o fuzil apoiado no ombro. O Soap sentado num gnoll, rindo de alguma coisa. O Gaz contando a munição que sobrou.
+E o alacryano também. A boca dele ainda estava aberta, no meio de uma risada. Ia ficar aberta por muito tempo.
 
-Um pouco afastado deles, sozinho, numa pedra que saía da montanha, o Wesker. Ajeitando os óculos escuros, que tinha colocado de volta.
-
-O Leon e o Chris, lado a lado, descendo a encosta devagar, com as armas abaixadas. E atrás deles, em fila, sem falar com ninguém, os Wolfs.
-
-E a ALFA. Inteira. Em formação, na encosta de baixo, entre a montanha e a linha da SIERRA. Com quatro figuras de capa escura e elmo sem rosto no meio da fila, cada uma com um emblema impresso no braço: o lobo cinza da ALFA. Os quatro Shadowkeepers que tinham entrado na equipe dentro da sala do tempo.
-
-Todos em volta do Arthur. Abaixo dele. Na montanha que ele tinha feito.
-
-Como se fosse um quadro.
-
-A Tessia ficou olhando para cima. Para o rapaz em cima da cabeça do mutante, com o céu vermelho atrás e o fogo azul embaixo e a espada enterrada até a guarda. A vontade bestial desceu pela espinha dela sozinha, como água de volta para o rio.
-
-**Tessia:**
-
-— Art?
-
-O rapaz arrancou a espada do crânio do mutante. Uma vez, limpo, sem esforço. Desceu a montanha em três pulos, pelos ombros das bestas, e caiu de pé no chão de ossos, do lado do Calado. Guardou a espada nas costas. Abaixou. Pegou o elmo rachado do chão e colocou de volta na cabeça do Shadowkeeper, com cuidado, sem olhar para o rosto.
-
-**Arthur:**
-
-— Obrigado por cuidar dela.
-
-O Calado ficou parado um momento. Depois inclinou a cabeça.
-
-**Shadowkeeper:**
-
-— Ela cuidou de mim também.
-
-O Arthur levantou. Virou para a Tessia.
-
-**Arthur:**
-
-— Desculpa a demora.
-
-### Os que voltaram
-
-Foi aí que o resto da caverna, que ainda estava olhando para a montanha, entendeu que aquelas figuras na encosta não eram bestas. Que estavam vivas. E que tinham vindo com ele.
-
-E, por último, saindo do portal que ainda brilhava na beira do lago, um homem que ninguém ali conhecia.
+Na fresta da porta, o último a entrar.
 
 Alto, magro, de roupa de treino escura com o lobo bordado no peito, igual a qualquer soldado da Baluarte. O rosto coberto por uma máscara lisa, cinza, sem nenhum desenho. Só os olhos aparecendo pelas fendas. Olhos de uma cor que não existia em Dicathen. Lavanda.
 
-Lá em cima, o teto da caverna, rachado pelo calor do fogo azul, cedeu. Um pedaço de rocha do tamanho de uma casa despencou em cima dos feridos dos Chifres Gêmeos, onde o Adam ainda estava caído com a perna aberta.
+Com dois dedos levantados.
 
-O homem de máscara levantou dois dedos.
+Ele atravessou a caverna andando. Sem pressa. Por baixo da rocha suspensa, por cima dos ossos, pelo meio do fogo azul, que se afastou dele como se tivesse educação. Parou do lado do alacryano. Tirou o cristal da mão dele, devagar, um dedo de cada vez, e apertou. O cristal virou pó roxo entre os dedos.
 
-A rocha parou no ar.
+A rocha no ar ficou onde estava. Esperando. Até o Optimus atravessar a caverna em quatro passos, estender um braço, pegar a rocha como quem pega uma fruta no pé e colocar no chão, do lado da porta, sem barulho. Só aí o Ampulheta abaixou um dos dedos. O outro continuou levantado, em cima dos três alacryanos.
 
-Não parou porque alguém segurou. Parou porque, em volta dela, o tempo tinha ficado mais lento. A poeira que caía junto ficou suspensa, cada grão brilhando no lugar. O Adam, embaixo, olhou para cima com a boca aberta, e conseguiu ver a rocha descendo um milímetro por segundo, como se o mundo inteiro tivesse decidido esperar por ele.
-
-**Durden:**
-
-— Adam! Sai daí!
-
-O Durden puxou o Adam pela gola. Só quando os dois estavam longe, o homem de máscara abaixou os dedos. A rocha caiu, inteira, de uma vez, no lugar vazio.
-
-Os três alacryanos, que tinham começado a se arrastar da base da montanha para a beira do lago, pararam também. Não por escolha. Os corpos deles estavam se movendo, mas tão devagar que cada passo ia levar uma hora.
-
-O Doom Slayer olhou para o homem de máscara. O homem de máscara olhou de volta.
+O Doom Slayer desceu a montanha e parou na frente do homem de máscara. Os dois se olharam.
 
 **Doom Slayer:**
 
@@ -102431,17 +102819,11 @@ O Doom Slayer olhou para o homem de máscara. O homem de máscara olhou de volta
 
 **Doom Slayer:**
 
-— Ganhou.
+— Ganhou. Ampulheta.
 
-Ele virou o visor para a caverna inteira. Para o Drogo, para os Chifres Gêmeos, para o grupo da Tessia, para os cento e tantos soldados de Dicathen que ainda não tinham entendido nada.
+O homem de máscara inclinou a cabeça, de leve, como um soldado diante do comandante. Atrás da máscara, ninguém podia ver que o asura mais poderoso de Epheotus estava sorrindo.
 
-**Doom Slayer:**
-
-— Esse é o Ampulheta. Soldado da Baluarte. Equipe ALFA.
-
-O Ampulheta inclinou a cabeça, de leve, como um soldado diante do comandante. Atrás da máscara, ninguém em Dicathen podia ver que o asura mais poderoso de Epheotus estava sorrindo.
-
-O Arthur olhou para ele de canto de olho.
+Lá em cima, o Arthur olhou para ele de canto de olho.
 
 **Arthur (mentalmente):**
 
@@ -102455,7 +102837,211 @@ O Arthur olhou para ele de canto de olho.
 
 — Eu disse que ia querer uma revanche. Não disse onde.
 
-O silêncio na caverna era total.
+### O quadro
+
+**Shockwave (pelo comunicador):**
+
+— Arthur Leywin. O grupo da princesa Tessia Eralith chegou à câmara de entrada. Uma hora e quarenta minutos antes da previsão. Encontraram o que vocês deixaram.
+
+O Arthur fechou os olhos um momento.
+
+**Shockwave (pelo comunicador):**
+
+— Um gnoll alfa saiu de um túnel lateral, fora da área que vocês limparam. Adam Krensh, dos Chifres Gêmeos, está ferido na perna. Grave, mas estável. O Shadowkeeper que foi com a princesa fez o torniquete.
+
+**Arthur:**
+
+— E ela?
+
+**Shockwave (pelo comunicador):**
+
+— Ilesa. Está na frente da porta. Com a mão na pedra.
+
+O Arthur segurou o cabo da espada para tirar. Ia descer. Ia atravessar a caverna em três pulos e abrir aquela porta ele mesmo.
+
+**Doom Slayer:**
+
+— Fica.
+
+O Arthur olhou para baixo. O Slayer estava na base da montanha, ao lado do Ampulheta, com o visor virado para cima.
+
+**Arthur:**
+
+— Por quê?
+
+**Doom Slayer:**
+
+— Porque ela passou um ano olhando pra uma porta sem saber o que tinha atrás. Deixa ela abrir essa.
+
+O Arthur ficou parado um tempo. Depois soltou a mão do cabo, só um pouco, e deixou a espada onde estava.
+
+**Dante:**
+
+— Tradução: vai ficar bonito.
+
+**Vergil:**
+
+— Ninguém pediu a sua tradução.
+
+**Dante:**
+
+— Ninguém nunca pede. Eu dou de graça.
+
+E, sem ninguém combinar, cada um foi para um lugar.
+
+O Slayer subiu de novo pela montanha, até a metade, e parou em cima de um orc do tamanho de uma carroça, à direita, bem abaixo do Arthur. O Dante sentou no ombro de uma besta de chifre, do outro lado, à esquerda, e tirou do casaco uma fatia de pizza embrulhada num guardanapo que ninguém sabia de onde tinha saído. O Vergil ficou dois corpos acima dele, de pé, sem sujar a bota, e tirou a Yamato da bainha só para guardar de novo, centímetro por centímetro, porque não tinha guardado direito da primeira vez.
+
+O Optimus ficou embaixo, na base, no meio do fogo azul, sem se importar com ele. O Jin-Woo subiu até perto do topo e sentou numa pedra, com as mãos nos bolsos, e a sombra dele desceu pela montanha inteira como água. Dela saíram os soldados das sombras. Centenas. De pé nas encostas, em cima dos corpos, com os olhos acesos.
+
+A 141 ficou na encosta da frente, na metade da subida. O Price pegou uma brasa azul do chão para reacender o charuto, que tinha apagado na descida. O Ghost apoiou o fuzil no ombro. O Soap sentou num gnoll. O Gaz contou a munição que sobrou.
+
+**Ghost:**
+
+— Isso é ridículo.
+
+**Soap:**
+
+— É lindo, tenente.
+
+**Ghost:**
+
+— É ridículo e é lindo. As duas coisas.
+
+O Wesker foi para uma pedra que saía da montanha, sozinho, um pouco afastado de todos. Tirou do bolso os óculos escuros e colocou de volta. O Leon e o Chris ficaram lado a lado, na encosta de baixo, com as armas abaixadas. E atrás deles, em fila, sem falar com ninguém, os Wolfs.
+
+E a ALFA formou na encosta de baixo, entre a montanha e a porta. Inteira. Com os quatro Shadowkeepers novos no meio da fila, cada um com o lobo cinza impresso no braço.
+
+O Ampulheta ficou onde estava. Na base. Do lado dos três alacryanos, com dois dedos levantados, segurando o tempo deles sem esforço nenhum, como quem segura uma xícara de chá.
+
+E lá em cima, em cima da cabeça do mutante, o Arthur esperou.
+
+A capa escura mexendo no ar quente que subia do fogo. A marca da mão direita pulsando, os veios de prata subindo pelo pulso. A Sylvie no ombro, de raposa, mastigando uma coisa brilhante que parecia muito um núcleo de besta.
+
+Do outro lado da porta, ele ouviu vozes. A voz grossa do Drogo dando ordens. A voz do Adam reclamando que tinha nome. E uma voz que ele não ouvia fazia cem anos, dizendo, baixinho, uma coisa que ele não conseguiu entender.
+
+A porta rangeu.
+
+### A porta
+
+A primeira coisa que a Tessia viu foi o céu.
+
+Vermelho. Um céu vermelho, dentro da terra, com a névoa do teto da cor do sangue em cima e da cor do fogo embaixo. Depois o fogo. Azul. Subindo em volta de uma coisa enorme no meio da caverna, como uma coroa.
+
+Depois ela entendeu o que era a coisa enorme.
+
+Uma montanha. Uma montanha de bestas mortas, maior que o castelo de Etistin. Gnolls com a boca aberta. Orcs com o martelo ainda na mão. Bestas com chifre, bestas com escama, bestas que ela nem sabia o nome. Milhares. E saindo pelos lados da montanha, como os ossos de um peixe, estacas de gelo azul, ainda inteiras, ainda brilhando.
+
+No topo, sentado, com os quatro braços caídos, um mutante de vinte metros. Morto.
+
+E em cima da cabeça do mutante, de pé, estava um rapaz.
+
+Uma mão no cabo de uma espada fincada no crânio da fera. A espada de lâmina cinza-azulada, com o cabo de pedra negra, enterrada até a guarda. A outra mão solta do lado do corpo, aberta. Uma capa escura nas costas, rasgada na barra, mexendo no ar quente. Sem armadura. Sem elmo.
+
+Vinte anos. Mais alto do que a Tessia lembrava, ombros largos, o rosto sem nada do menino que tinha ido para Epheotus. Na palma da mão direita, a que segurava a espada, uma marca escura com veios de prata que subiam pelo pulso e pulsavam como um coração. Uma raposa de pelo preto no ombro dele.
+
+E o cabelo loiro. Loiro claro, quase dourado, com a luz do fogo azul de um lado e a do céu vermelho do outro.
+
+Ele não estava sozinho lá em cima.
+
+No meio da subida, à direita, uma lâmina vermelha acesa e uma armadura verde coberta de arranhões, em cima de um orc do tamanho de uma carroça. O Doom Slayer. Do outro lado, à esquerda, um homem de casaco vermelho, sentado no ombro de uma besta de chifre, com uma espada enorme apoiada no ombro e uma fatia de pizza na outra mão. O Dante. E dois corpos acima dele, de pé, guardando uma katana na bainha até o clique, outro homem igual, de casaco azul. O Vergil.
+
+Embaixo, na base, no meio do fogo azul, o Optimus Prime, tão grande que os ombros dele chegavam na metade da montanha. A sombra do Sung Jin-Woo descendo pelas encostas inteiras, cheia de soldados de olhos acesos, e ele lá em cima, perto do topo, sentado numa pedra, de mãos nos bolsos.
+
+A 141 na encosta da frente. O Price com o charuto. O Ghost com a máscara de caveira. O Soap sentado num gnoll, acenando. O Gaz contando balas. O Wesker sozinho, numa pedra, de óculos escuros. O Leon e o Chris, lado a lado. Os Wolfs, em fila.
+
+E a ALFA. Inteira. Em formação, na encosta de baixo, entre a montanha e a porta. Com quatro figuras de capa escura e elmo sem rosto no meio da fila. Shadowkeepers. Com o lobo cinza da ALFA impresso no braço.
+
+Todos em volta do rapaz. Abaixo dele. Na montanha que ele tinha feito.
+
+Como se fosse um quadro.
+
+Atrás da Tessia, cento e poucos soldados de Dicathen pararam de respirar ao mesmo tempo. O Drogo abaixou a espada sem perceber. A Caria segurou o braço do Darvus. O Darvus deixou. O Stannard sentou no chão, devagar, porque as pernas tinham decidido sozinhas.
+
+A Tessia não sentiu nada disso. Ela só via uma coisa.
+
+**Tessia:**
+
+— Art?
+
+### O segundo coração
+
+Foi aí que a segunda boca abriu.
+
+A do peito do mutante. A que não tinha nascido com ele. O núcleo plantado embaixo da costela ainda estava aceso, um segundo coração que ninguém tinha mandado parar, e quando sentiu a porta abrir, sentiu a mana de cento e poucas pessoas entrando de uma vez, fez a única coisa para a qual tinha sido feito.
+
+Abriu. E cuspiu um jato de fogo preto, tão largo quanto a porta, direto para a porta.
+
+Direto para a Tessia.
+
+Lá em cima, o Arthur já estava se mexendo. O Vergil já estava com a mão na Yamato. Mas tinha cinquenta metros de caverna entre a montanha e a porta, e o fogo preto era mais rápido que cinquenta metros.
+
+O Calado não.
+
+Ele estava do lado da Tessia. Não meio passo atrás. Do lado. E quando o fogo saiu da boca do peito, ele já estava na frente dela, de braços abertos.
+
+O fogo acertou ele em cheio.
+
+**Tessia:**
+
+— CALADO!
+
+Na montanha, o Vergil desembainhou. Um corte. A segunda boca do peito do mutante fechou no meio do jato, cortada de lado a lado, junto com o núcleo que tinha embaixo. O fogo preto parou no ar, sem nada atrás para empurrar, e se desfez em fumaça.
+
+Quando a fumaça passou, o Calado ainda estava de pé. De joelho, mas de pé. A capa tinha sumido, quase inteira. A armadura estava preta. Do ombro esquerdo escorria alguma coisa escura que podia ser sangue. O elmo tinha caído no chão, rachado na lateral, e a Tessia não conseguiu ver o rosto dele, porque ele tinha abaixado a cabeça para que ela não visse.
+
+Mas ele não tinha saído da frente.
+
+E o calor do jato tinha batido no teto acima da porta. A pedra rangeu. Um pedaço de rocha do tamanho de uma carroça se soltou, bem em cima da maca improvisada de duas lanças e uma capa, onde o Adam estava deitado com a perna enfaixada.
+
+O Ampulheta levantou a outra mão. Dois dedos.
+
+A rocha parou no ar. A poeira parou junto. O Adam, embaixo, olhou para cima com a boca aberta, e viu a rocha descendo um milímetro por segundo, como se o mundo inteiro tivesse decidido esperar por ele.
+
+**Durden:**
+
+— Adam! Sai daí!
+
+**Adam:**
+
+— Eu tô com a perna aberta, Durden! Como é que eu saio daí?
+
+O Durden não respondeu. Pegou a maca inteira, com o Adam em cima, como quem pega uma bandeja, e saiu correndo. Só quando os dois estavam longe, o Ampulheta abaixou o dedo. A rocha caiu, inteira, de uma vez, no lugar vazio.
+
+**Adam:**
+
+— Quem... quem foi o de máscara?
+
+Ninguém respondeu. Ninguém sabia.
+
+Lá em cima, o Arthur arrancou a espada do crânio do mutante. Uma vez, limpo, sem esforço. Desceu a montanha em três pulos, pelos ombros das bestas, e caiu de pé no chão de ossos, do lado do Calado. Guardou a espada nas costas. Abaixou. Pegou o elmo rachado do chão e colocou de volta na cabeça do Shadowkeeper, com cuidado, sem olhar para o rosto.
+
+**Arthur:**
+
+— Obrigado por cuidar dela.
+
+O Calado ficou parado um momento. Depois inclinou a cabeça.
+
+**Shadowkeeper:**
+
+— Ela cuidou de mim também.
+
+O Arthur levantou. Virou para a Tessia.
+
+Ela estava a dois passos dele. Com as vinhas ainda subindo pelos braços, a vontade bestial ainda acesa nos olhos, pronta para uma luta que não ia mais acontecer. E, quando ele olhou para ela, a vontade bestial desceu pela espinha dela sozinha, como água de volta para o rio.
+
+**Arthur:**
+
+— Tess.
+
+Só isso. Baixo. Calmo. Do jeito que ela lembrava.
+
+**Arthur:**
+
+— Desculpa a demora.
+
+### Os que voltaram
+
+Foi aí que o resto da caverna entendeu que aquelas figuras na montanha não eram bestas. Que estavam vivas. E que tinham vindo com ele.
 
 O Drogo abriu a boca. Fechou. Abriu de novo.
 
@@ -102468,6 +103054,14 @@ O Arthur olhou para trás. Para os que tinham ficado cem anos com ele no branco.
 **Arthur:**
 
 — Aliados.
+
+O Doom Slayer desceu a montanha devagar. Parou do lado do homem de máscara cinza, que ainda estava com dois dedos levantados sobre os três alacryanos, e virou o visor para a caverna inteira. Para o Drogo, para os Chifres Gêmeos, para o grupo da Tessia, para os cento e tantos soldados de Dicathen que ainda não tinham entendido nada.
+
+**Doom Slayer:**
+
+— Esse é o Ampulheta. Soldado da Baluarte. Equipe ALFA.
+
+O Ampulheta inclinou a cabeça para a caverna, de leve. O Adam, de cima da maca, levantou a mão e acenou para ele, sem saber direito por quê.
 
 O Darvus, ainda segurando o único machado que tinha sobrado, olhou para o Arthur. Para o cabelo loiro. Para a montanha de bestas, com as estacas de gelo saindo pelos lados e o mutante sentado no topo. Para a horda inteira, empilhada.
 
@@ -102507,7 +103101,7 @@ O Arthur sorriu. Do jeito que ela lembrava. Mas mais velho por dentro. Muito mai
 
 — Pra você, um ano.
 
-Atrás dele, o Doom Slayer apagou o Crucible. Virou o visor para os três alacryanos, que tinham rolado a montanha inteira e agora estavam de joelhos, tremendo, no chão de ossos.
+Atrás dele, o Doom Slayer apagou o Crucible. Virou o visor para os três alacryanos, que o Ampulheta tinha soltado do tempo lento e que agora estavam de joelhos, tremendo, no chão de ossos.
 
 **Doom Slayer:**
 
@@ -102650,7 +103244,7 @@ Atrás deles, o Darvus Clarell, ainda segurando o único machado que tinha sobra
 
 A caverna ficou em silêncio por um tempo. Depois foi se enchendo de barulho, devagar, do jeito que um lugar se enche depois de uma tragédia que não aconteceu.
 
-Os curandeiros correram para os feridos. A Albreda, que tinha passado a batalha inteira ajoelhada atrás da parede de terra do Durden, levantou gritando com o ajudante dela antes mesmo de olhar em volta. O Drogo andava entre os soldados, contando cabeças, com a voz falhando a cada número.
+Os curandeiros correram para os feridos. A Albreda, que tinha passado a manhã inteira ajoelhada do lado da maca do Adam, levantou gritando com o ajudante dela antes mesmo de olhar em volta. O Drogo andava entre os soldados, contando cabeças, com a voz falhando a cada número.
 
 **Drogo:**
 
@@ -102726,7 +103320,7 @@ O Price acendeu o charuto, devagar, com a chama pequena de um isqueiro velho, se
 
 A Helen Shard foi a primeira dos Chifres Gêmeos a chegar perto do Arthur.
 
-Ela andou devagar, com o arco de mana apagado na mão, e parou a dois passos dele. Ficou olhando. O Arthur deixou ela olhar.
+Ela andou devagar, com o arco abaixado na mão, e parou a dois passos dele. Ficou olhando. O Arthur deixou ela olhar.
 
 **Helen:**
 
@@ -103505,7 +104099,7 @@ O Darvus olhou para a própria mão esquerda.
 
 **Arthur:**
 
-— Você perdeu o outro machado ontem, na toca. Mas não é isso. Você luta assim desde sempre. Com dois. E alguém te fez lutar com um só, porque é o jeito da casa Clarell. Um machado, dois braços, o golpe da família.
+— Você perdeu o outro machado na toca. Mas não é isso. Você luta assim desde sempre. Com dois. E alguém te fez lutar com um só, porque é o jeito da casa Clarell. Um machado, dois braços, o golpe da família.
 
 **Darvus:**
 
