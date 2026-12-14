@@ -148633,9 +148633,11 @@ A Tessia endireitou as costas.
 
 **Slayer:**
 
-— Agora que o Arthur está aqui, vocês fazem parte da equipe dele. Você, Tessia, e o seu grupo. O Elijah. A Kathyln. O Curtis.
+— Agora que o Arthur está aqui, vocês fazem parte da equipe dele. Você, Tessia, e o seu grupo. O Elijah. A Kathyln. O Curtis. O Kezess. O Windsom.
 
 Ele não explicou mais nada. Nunca explicava.
+
+No canto do hangar, o Windsom quase deixou o vaso cair pela segunda vez naquela noite. O Kezess não disse nada. Ficou um instante parado, olhando para o Slayer. Depois atravessou o hangar, devagar, e parou do lado do Darvus, que deu um passo para o lado sem saber por quê. O Windsom foi atrás, com o vaso.
 
 A Tessia ficou parada um segundo. Depois olhou para o Arthur, na plataforma. Ele estava olhando para ela também, sem saber o que dizer, com a Sylvie no ombro.
 
@@ -148745,7 +148747,7 @@ Mas a cortina da janela, no andar de cima, se mexeu. Só um pouco. Como se algu�
 
 ## Capítulo 2 — A lista
 
-### Sessenta e seis
+### Sessenta e oito
 
 O Shockwave leu a lista às nove da manhã do segundo dia, no hangar, com todo mundo de pé.
 
@@ -148797,7 +148799,7 @@ O Wesker, de óculos escuros, no canto da ALFA, não disse nada. Só ajeitou a l
 
 **Shockwave:**
 
-— A equipe do Arthur. Arthur Leywin. Tessia Eralith. Stannard. Caria. Darvus. Elijah. Kathyln Glayder. Curtis Glayder. Os quatro Shadowkeepers de linha verde ficam na casa. Não passam por aluno.
+— A equipe do Arthur. Arthur Leywin. Tessia Eralith. Stannard. Caria. Darvus. Elijah. Kathyln Glayder. Curtis Glayder. Kezess Indrath. Windsom. Os quatro Shadowkeepers de linha verde ficam na casa. Não passam por aluno.
 
 O Darvus levantou a mão.
 
@@ -148812,6 +148814,38 @@ O Darvus levantou a mão.
 **Darvus:**
 
 — Eu retiro a pergunta e me arrependo de ter vindo.
+
+O Windsom, do lado da TANGO, com o vaso no braço, virou devagar para o Kezess.
+
+**Windsom:**
+
+— O Lorde Indrath. Numa sala de aula.
+
+**Kezess:**
+
+— Eu ouvi, Windsom.
+
+**Windsom:**
+
+— De uniforme.
+
+**Kezess:**
+
+— Eu ouvi.
+
+**Shockwave:**
+
+— A camuflagem vai mostrar dois alunos do terceiro ano. Primos. Recém-chegados da Escócia. Calados.
+
+**Windsom:**
+
+— E o vaso?
+
+**Shockwave:**
+
+— O vaso fica em casa.
+
+O Windsom olhou para o vaso como quem acabou de ouvir uma notícia muito triste. O Kezess, do lado dele, quase sorriu.
 
 **Shockwave:**
 
@@ -148889,11 +148923,11 @@ O Shockwave baixou o braço.
 
 **Shockwave:**
 
-— Sessenta e seis alunos transferidos. Distribuídos em várias turmas e anos diferentes, para não chamar atenção. Ninguém fica na mesma sala que mais de cinco do próprio grupo.
+— Sessenta e oito alunos transferidos. Distribuídos em várias turmas e anos diferentes, para não chamar atenção. Ninguém fica na mesma sala que mais de cinco do próprio grupo.
 
 **Price:**
 
-— Sessenta e seis alunos novos numa escola, todos na mesma semana. Isso chama atenção, Shockwave.
+— Sessenta e oito alunos novos numa escola, todos na mesma semana. Isso chama atenção, Shockwave.
 
 **Shockwave:**
 
@@ -148905,9 +148939,9 @@ O Shockwave baixou o braço.
 
 ### O braço
 
-Depois da lista, o Shockwave pediu que todos os sessenta e seis viessem até a mesa comprida no meio do hangar.
+Depois da lista, o Shockwave pediu que todos os sessenta e oito viessem até a mesa comprida no meio do hangar.
 
-Em cima dela, em fileiras certinhas, tinha sessenta e seis caixas pretas do tamanho de um livro. E, do lado de cada uma, uma caixa menor, laranja e branca.
+Em cima dela, em fileiras certinhas, tinha sessenta e oito caixas pretas do tamanho de um livro. E, do lado de cada uma, uma caixa menor, laranja e branca.
 
 O Shockwave pegou uma das pretas e abriu.
 
@@ -148937,7 +148971,7 @@ O Soap pegou uma, calçou e ficou virando o braço, olhando a tela.
 
 — Se alguém tirar a luva com a camuflagem ligada, a camuflagem cai. Se a luva quebrar, a camuflagem cai. Se a luva ficar sem energia, o que não vai acontecer, a camuflagem cai. Repitam comigo: a luva não sai do braço.
 
-**Sessenta e seis vozes, mais ou menos juntas:**
+**Sessenta e oito vozes, mais ou menos juntas:**
 
 — A luva não sai do braço.
 
@@ -149255,15 +149289,15 @@ O Issei, sentado no sofá com um pacote de biscoito, ficou olhando para ela olha
 
 **Rias:**
 
-— Sessenta e seis.
+— Sessenta e oito.
 
 **Issei:**
 
-— Sessenta e seis o quê?
+— Sessenta e oito o quê?
 
 **Rias:**
 
-— Alunos transferidos. A Sona me mostrou a lista na hora do almoço. Sessenta e seis. Todos com o mesmo endereço.
+— Alunos transferidos. A Sona me mostrou a lista na hora do almoço. Sessenta e oito. Todos com o mesmo endereço.
 
 Ela virou para ele.
 
@@ -149277,7 +149311,7 @@ Ela virou para ele.
 
 **Rias:**
 
-— Sessenta e seis.
+— Sessenta e oito.
 
 O Issei pensou um pouco. Pegou outro biscoito.
 
@@ -149295,7 +149329,7 @@ O Issei pensou um pouco. Pegou outro biscoito.
 
 **Rias:**
 
-— Sessenta e seis gavetas em cento e poucos metros quadrados.
+— Sessenta e oito gavetas em cento e poucos metros quadrados.
 
 **Issei:**
 
@@ -149471,7 +149505,7 @@ Os dez dias seguintes foram normais.
 
 Pelo menos, foi isso que a Academia Kuoh achou.
 
-Os sessenta e seis transferidos se espalharam pelas turmas e viraram parte da paisagem. As meninas do segundo ano descobriram, em menos de uma semana, que tinha um rapaz de cabelo branco e casaco azul, Vergil, que nunca falava com ninguém, e que isso era a coisa mais interessante que já tinha acontecido na escola. Os meninos do primeiro ano descobriram que tinha um rapaz alto, Leo, que carregava a mesa do refeitório sozinho se precisasse mudar de lugar. O clube de kendô recebeu quatro inscrições num dia. O clube de jardinagem recebeu uma, de uma moça de cabelo prateado chamada Misha, que não falava quase nada e cuidava das flores como se elas fossem gente.
+Os sessenta e oito transferidos se espalharam pelas turmas e viraram parte da paisagem. As meninas do segundo ano descobriram, em menos de uma semana, que tinha um rapaz de cabelo branco e casaco azul, Vergil, que nunca falava com ninguém, e que isso era a coisa mais interessante que já tinha acontecido na escola. Os meninos do primeiro ano descobriram que tinha um rapaz alto, Leo, que carregava a mesa do refeitório sozinho se precisasse mudar de lugar. O clube de kendô recebeu quatro inscrições num dia. O clube de jardinagem recebeu uma, de uma moça de cabelo prateado chamada Misha, que não falava quase nada e cuidava das flores como se elas fossem gente. Um aluno do terceiro ano de cabelo claro, Kezess, ficou famoso por nunca abrir a boca na aula de história e, na única vez que abriu, corrigir o professor sobre uma dinastia de que o professor nunca tinha ouvido falar. O primo dele, Windsom, perguntou à professora de biologia se podia trazer uma planta de casa para a aula. Ela disse que sim. Ele trouxe no dia seguinte, num vaso, e não deixou ninguém encostar.
 
 O professor de matemática do terceiro ano disse na sala dos professores que tinha um aluno novo, um tal de Tatsuya, que resolvia os exercícios antes dele terminar de escrever no quadro. O professor de educação física disse que tinha um outro, um tal de John, que fazia flexão de um braço só sem tirar o chapéu de pescador da cabeça, e que ele não sabia mais se dava bronca por causa do chapéu ou se pedia para ensinar.
 
@@ -149641,7 +149675,7 @@ Ela sentou do lado dele e pegou o caderno com cuidado, como quem pega uma coisa 
 
 **Rias:**
 
-— Num dia, saem sessenta e seis de manhã e voltam sessenta e seis de noite. No outro, saem sessenta e seis e voltam quarenta, e no dia seguinte saem sessenta e seis de novo, sem ninguém ter entrado de madrugada. Eu fiquei acordada uma noite inteira na esquina, Issei. Ninguém entrou.
+— Num dia, saem sessenta e oito de manhã e voltam sessenta e oito de noite. No outro, saem sessenta e oito e voltam quarenta, e no dia seguinte saem sessenta e oito de novo, sem ninguém ter entrado de madrugada. Eu fiquei acordada uma noite inteira na esquina, Issei. Ninguém entrou.
 
 O Issei não sabia o que dizer. Então fez a coisa que ele sabia fazer, que era não dizer nada e ficar do lado dela.
 
@@ -149833,7 +149867,7 @@ Era a primeira vez que ela via o Issei observar, em vez de fazer palhaçada.
 
 Na Infinity, o Shockwave estava olhando a mesma linha vermelha havia quarenta minutos.
 
-Ela tinha acendido às cinco e cinquenta e três da tarde, horário de Kuoh. Não tinha sido uma falha de zero vírgula zero quatro segundos, como a do portão. Tinha sido uma falha de um segundo inteiro. Em todos os sessenta e seis ao mesmo tempo.
+Ela tinha acendido às cinco e cinquenta e três da tarde, horário de Kuoh. Não tinha sido uma falha de zero vírgula zero quatro segundos, como a do portão. Tinha sido uma falha de um segundo inteiro. Em todos os sessenta e oito ao mesmo tempo.
 
 Um segundo inteiro, numa camuflagem que ele tinha desenhado para não falhar nunca, era uma eternidade.
 
@@ -149931,7 +149965,7 @@ Naquela noite, o porão da casa pequena da rua estreita estava cheio.
 
 O porão, por dentro, não era um porão. Do lado da casa, era uma escada de madeira que descia para uma sala de dois metros de altura, com uma lâmpada pendurada e uma máquina de lavar velha num canto. Mas, depois de três passos, quem andava pela sala passava pelo portal sem perceber, e a sala virava outra sala. Grande. Do tamanho de um ginásio. Com cadeiras, mesas e um quadro-negro que alguém tinha trazido do convés oito.
 
-Os sessenta e seis estavam sentados. Alguns de camuflagem, outros não. O Chief, sem camuflagem, sentado numa cadeira reforçada que tinha sido feita para ele, ocupava o lugar de três pessoas. O Wesker estava encostado na parede do fundo, de braços cruzados, de óculos escuros, dentro de casa, de noite.
+Os sessenta e oito estavam sentados. Alguns de camuflagem, outros não. O Chief, sem camuflagem, sentado numa cadeira reforçada que tinha sido feita para ele, ocupava o lugar de três pessoas. O Wesker estava encostado na parede do fundo, de braços cruzados, de óculos escuros, dentro de casa, de noite.
 
 Na frente do quadro-negro, de giz na mão, estava o Anos Voldigoad.
 
@@ -150143,11 +150177,11 @@ O papel ficou no bolso do V durante muito tempo. O V tinha outras coisas para fa
 
 No andar de cima da casa, na cozinha de verdade, a cozinha pequena, com a pia de verdade e a janela de verdade que dava para a rua, o Kezess estava sentado à mesa.
 
-Era a primeira vez que ele descia.
+Não era a primeira vez que ele passava pela casa. Passava duas vezes por dia, de uniforme, como os outros, a caminho da escola e de volta. Mas era a primeira vez que ele parava nela.
 
-Tinha passado dez dias na nave, olhando a cidade pela janela do convés quatro, com o Windsom do lado regando a planta. E, no décimo primeiro dia, às cinco da tarde, ele tinha perguntado para o Price onde ficava a cozinha da casa. O Price tinha dito que ficava no térreo, do lado da escada, e que ele mesmo descia lá todo dia às cinco, porque o chá de lá tinha gosto diferente. A água era outra.
+Tinha passado dez dias indo à aula, voltando, e subindo direto para a nave, para a janela do convés quatro, com o Windsom do lado regando a planta. E, no décimo primeiro dia, às cinco da tarde, ele tinha perguntado para o Price onde ficava a cozinha da casa. O Price tinha dito que ficava no térreo, do lado da escada, e que ele mesmo descia lá todo dia às cinco, porque o chá de lá tinha gosto diferente. A água era outra.
 
-O Kezess tinha descido.
+O Kezess tinha ficado.
 
 Agora os dois estavam sentados de frente um para o outro, na mesa pequena de quatro lugares, cada um com uma xícara. Pela janela, dava para ver a rua. A senhora da esquina regando as plantas. Um menino passando de bicicleta. Um gato preto em cima do muro do vizinho.
 
@@ -150173,17 +150207,17 @@ Agora os dois estavam sentados de frente um para o outro, na mesa pequena de qua
 
 **Price:**
 
-— Você ela nunca viu. Mas, se vir, eu vou dizer que é o meu irmão mais velho. Que veio de visita.
+— Um dos alunos. O sobrinho sério, do terceiro ano. Ela me perguntou ontem se você estava doente, porque nunca sorri.
 
 O Kezess olhou para o Price. O Price era um homem de cinquenta e poucos anos, de bigode. O Kezess era o Senhor dos Indraths, o dragão mais antigo de Epheotus, numa forma humana de homem de cabelo claro que, de algum jeito, parecia não ter idade nenhuma.
 
 **Kezess:**
 
-— Irmão mais velho.
+— Sobrinho.
 
 **Price:**
 
-— Mais velho. Você entende o meu dilema.
+— Sobrinho. Você entende o meu dilema.
 
 O Kezess não riu. Mas tomou um gole de chá, e ficou olhando a rua, e alguma coisa no rosto dele relaxou.
 
@@ -150271,7 +150305,7 @@ O Elijah olhou para a Alice. A Alice olhou para o Reynolds. O Reynolds olhou par
 
 **Reynolds:**
 
-— O Elijah está na equipe do Arthur e tem sessenta e cinco adultos armados até os dentes na mesma escola.
+— O Elijah está na equipe do Arthur e tem sessenta e sete adultos armados até os dentes na mesma escola.
 
 **Ellie:**
 
@@ -150768,7 +150802,7 @@ Do lado dela, de pé, a vice-presidente, Tsubaki Shinra. Alta, séria, de óculo
 
 **Tsubaki:**
 
-— São sessenta e seis, presidente.
+— São sessenta e oito, presidente.
 
 **Sona:**
 
@@ -150810,7 +150844,7 @@ Ela apontou.
 
 **Tsubaki:**
 
-— Em nenhuma das sessenta e seis, presidente. Eu procurei.
+— Em nenhuma das sessenta e oito, presidente. Eu procurei.
 
 A Sona pegou uma das pastas. Abriu. Leu. Fechou. Pegou outra. Leu. Fechou.
 
@@ -150900,7 +150934,7 @@ O Saji leu. Demorou. Leu de novo.
 
 **Sona:**
 
-— É uma ficha de transferência perfeita. Sessenta e seis fichas perfeitas.
+— É uma ficha de transferência perfeita. Sessenta e oito fichas perfeitas.
 
 **Saji:**
 
@@ -150992,7 +151026,7 @@ A Rias já tinha pensado. A Akeno também. Mas ninguém tinha dito. E agora a So
 
 **Sona:**
 
-— Três facções assinaram a paz faz poucas semanas. Anjos, anjos caídos e demônios. E agora aparecem sessenta e seis pessoas, armadas, numa escola que é território de duas herdeiras do Submundo. Com papéis que nenhum humano faria. Logo depois da cúpula. Logo depois do Vali sair.
+— Três facções assinaram a paz faz poucas semanas. Anjos, anjos caídos e demônios. E agora aparecem sessenta e oito pessoas, armadas, numa escola que é território de duas herdeiras do Submundo. Com papéis que nenhum humano faria. Logo depois da cúpula. Logo depois do Vali sair.
 
 **Rias:**
 
@@ -151072,7 +151106,7 @@ A Sona pôs os óculos de volta. Juntou as pastas. Guardou na sacola.
 
 Na Infinity, o Shockwave sabia que as fichas tinham sido lidas.
 
-Ele sabia porque o V tinha posto uma marca invisível no papel, uma tinta que só os sensores da nave viam e que mudava um pouco de cor cada vez que alguém encostava. E as sessenta e seis fichas tinham mudado de cor dezenas de vezes nos últimos três dias. A maioria na sala do conselho estudantil. Onze delas, hoje, no prédio velho.
+Ele sabia porque o V tinha posto uma marca invisível no papel, uma tinta que só os sensores da nave viam e que mudava um pouco de cor cada vez que alguém encostava. E as sessenta e oito fichas tinham mudado de cor dezenas de vezes nos últimos três dias. A maioria na sala do conselho estudantil. Onze delas, hoje, no prédio velho.
 
 O V estava sentado na cadeira dele, no canto da ponte, com os pés em cima do painel, olhando a tela.
 
@@ -151346,7 +151380,7 @@ Enquanto tomava chá, o Azazel foi olhando a sala. Devagar. Sem virar a cabeça 
 
 Ele contou de cabeça. Sala, cozinha, banheiro, porão. Em cima, pela largura da casa, três quartos pequenos, talvez quatro.
 
-Sessenta e seis alunos.
+Sessenta e oito alunos.
 
 A conta não fechava. Não fechava de jeito nenhum. E, de algum jeito, olhando para aquela sala pequena e arrumada, com a TV velha e o tapete, ele também não conseguia achar onde ela não fechava. Não tinha magia no ar. Nenhuma. Ele sentiria. Não tinha portal, nem selo, nem círculo, nem nada que ele conhecesse.
 
@@ -152663,7 +152697,7 @@ Ele sorriu, aquele sorriso largo, e fechou a porta.
 
 O Issei ficou na calçada, de bicicleta do lado, com a moeda na mão, debaixo do poste.
 
-Ele não tinha descoberto como sessenta e seis pessoas cabiam naquela casa. Não tinha visto nenhuma espada. Nenhuma arma. Nenhum dragão.
+Ele não tinha descoberto como sessenta e oito pessoas cabiam naquela casa. Não tinha visto nenhuma espada. Nenhuma arma. Nenhum dragão.
 
 Mas tinha visto dezoito pares de sapato numa casa de cento e poucos metros quadrados. Uma escada que descia para um porão de onde vinha barulho de cantina. Vinte canecas no escorredor. Um homem que tinha conhecido "muitos" demônios.
 
@@ -153466,7 +153500,7 @@ A Asia chegou às duas, com dor de cabeça, e não entendeu nada. Sentou do lado
 
 ### O que tinha no quadro
 
-No meio, um papel grande, escrito pela Rias: "66. Uma casa de dois andares."
+No meio, um papel grande, escrito pela Rias: "68. Uma casa de dois andares."
 
 E, em volta, presos com alfinete, ligados com barbante, tudo.
 
@@ -153488,7 +153522,7 @@ Dois dragões. Um pequeno e muito velho. Um grande, um rei, de outro mundo.
 
 O Riley. Rua da fábrica. Sumiu em dez segundos. Apareceu atrás.
 
-Sessenta e seis fichas perfeitas.
+Sessenta e oito fichas perfeitas.
 
 O chá do Azazel. "Ele não tem medo de mim. Sabe quem eu sou e não liga."
 
@@ -154343,7 +154377,7 @@ O Issei olhou para a sala nova. O piano. A lareira. A janela enorme. A mãe dele
 
 E, por algum motivo, ele lembrou de outra casa.
 
-Uma casa pequena. Dois andares. Parede clara. Telhado escuro. Um portãozinho baixo. Dezoito pares de sapato na entrada. Um porão com barulho de cantina. Sessenta e seis pessoas.
+Uma casa pequena. Dois andares. Parede clara. Telhado escuro. Um portãozinho baixo. Dezoito pares de sapato na entrada. Um porão com barulho de cantina. Sessenta e oito pessoas.
 
 E agora a casa dele. Seis andares. Elevador. Piscina. Para cinco pessoas.
 
@@ -154363,7 +154397,7 @@ Ele apontou para a sala. Para a janela. Para a direção da rua estreita, lá lo
 
 **Issei:**
 
-— Aqui ninguém liga pra tamanho de casa, né? Eles enfiam sessenta e seis pessoas numa casa de dois andares. E o seu pai enfia uma piscina e um elevador numa casa de cinco pessoas. Em uma noite.
+— Aqui ninguém liga pra tamanho de casa, né? Eles enfiam sessenta e oito pessoas numa casa de dois andares. E o seu pai enfia uma piscina e um elevador numa casa de cinco pessoas. Em uma noite.
 
 A Rias olhou para ele. Pensou na casa pequena. No porão. No barulho de cantina que o Issei tinha contado.
 
@@ -154559,7 +154593,7 @@ O último dia de aula antes das férias de verão caiu numa sexta-feira de sol.
 
 A Academia Kuoh estava barulhenta de um jeito que só fica no último dia. Ninguém prestava atenção em nada. Os professores tinham desistido de dar matéria e passavam filme, ou jogavam alguma coisa, ou deixavam a turma conversar. As janelas estavam todas abertas. Lá fora, as cigarras cantavam tão alto que dava para ouvir de qualquer sala.
 
-Os transferidos estavam lá. Todos os sessenta e seis.
+Os transferidos estavam lá. Todos os sessenta e oito.
 
 E, pela primeira vez desde o primeiro dia, eles não pareciam transferidos.
 
@@ -154609,9 +154643,9 @@ O Issei ficou parado. Quando virou para responder, o Riley já não estava lá.
 
 — ...boas férias.
 
-Para eles, os alunos comuns, os sessenta e seis eram só os do intercâmbio. Os estranhos. Os que andavam juntos. Os que eram bons em tudo. Os que tinham chegado do nada e que, em um mês, tinham virado parte da escola.
+Para eles, os alunos comuns, os sessenta e oito eram só os do intercâmbio. Os estranhos. Os que andavam juntos. Os que eram bons em tudo. Os que tinham chegado do nada e que, em um mês, tinham virado parte da escola.
 
-E, para os sessenta e seis, um pouco, sem que nenhum deles fosse admitir, aquilo também tinha sido real.
+E, para os sessenta e oito, um pouco, sem que nenhum deles fosse admitir, aquilo também tinha sido real.
 
 ### O anúncio
 
@@ -154653,7 +154687,7 @@ A Asia nunca tinha ido. A Xenovia nunca tinha ido. O Issei nunca tinha ido. O Ki
 
 O Issei abriu a boca para perguntar mais uma coisa e fechou.
 
-Olhou para o quadro na parede. Para o barbante vermelho. Para o papel no meio: "66. Uma casa de dois andares."
+Olhou para o quadro na parede. Para o barbante vermelho. Para o papel no meio: "68. Uma casa de dois andares."
 
 **Issei:**
 

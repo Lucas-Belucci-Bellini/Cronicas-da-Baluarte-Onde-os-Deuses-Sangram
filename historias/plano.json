@@ -110,16 +110,12 @@
         {
           "linha": "# O Outro Lado",
           "titulo": "O Outro Lado"
-        },
-        {
-          "linha": "# O Outro Lado",
-          "titulo": "O Outro Lado"
         }
       ]
     },
     {
       "id": "equipes-da-baluarte",
-      "titulo": "Equipes da Baluarte: ALFA a SIERRA",
+      "titulo": "Equipes da Baluarte: ALFA a TANGO",
       "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
       "pasta": "historias/equipes-da-baluarte",
       "cortes": [
@@ -202,6 +198,10 @@
         {
           "linha": "# Sierra",
           "titulo": "SIERRA"
+        },
+        {
+          "linha": "# Tango",
+          "titulo": "TANGO"
         },
         {
           "linha": "[image1]: <data:image/",
