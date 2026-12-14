@@ -44,6 +44,22 @@ const manifesto = JSON.parse(readFileSync(join(raiz, 'historias/manifesto.json')
   historias: Historia[];
 };
 
+// Arco novo (por exemplo historias/cronicas-da-baluarte/26-o-outro-lado.md) que entrou na pasta
+// sem ninguém pôr no manifesto: entra como parte de texto no fim, com o título da primeira
+// linha "# ". Sem isso o arquivo era ignorado em silêncio e o site não mostrava o arco.
+for (const h of manifesto.historias) {
+  const conhecidos = new Set(h.partes.map((p) => p.arquivo));
+  const novos = readdirSync(join(raiz, h.pasta))
+    .filter((a) => a.endsWith('.md') && !conhecidos.has(a))
+    .sort();
+  for (const arquivo of novos) {
+    const md = readFileSync(join(raiz, h.pasta, arquivo), 'utf8');
+    const titulo = md.match(/^# (.+)$/m)?.[1].trim() ?? arquivo.replace(/^\d+-|\.md$/g, '');
+    h.partes.push({ ordem: h.partes.length, arquivo, titulo, tipo: 'texto', linha_inicial: 0, linhas: 0, bytes: 0, sha256: '' });
+    console.warn(`[${h.id}] ${arquivo} não estava no manifesto: entrou como parte "${titulo}" (rode: separador juntar)`);
+  }
+}
+
 rmSync(join(publico, 'historias'), { recursive: true, force: true });
 mkdirSync(join(publico, 'dados'), { recursive: true });
 
