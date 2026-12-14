@@ -44727,11 +44727,75 @@ Quando a luz apagou, na mão do Wren tinha uma pedra do tamanho de um punho, lis
 
 — Um ano. Cinco. Talvez amanhã. Eu já te disse, garoto. Você é uma coleção de improbabilidades. Eu não faço ideia.
 
-Ele jogou a pedra. O Arthur pegou no ar. Era quente, como uma coisa viva.
+**Wren:**
+
+— Mão direita. Aberta. Palma para cima.
+
+O Arthur estendeu a mão. O Wren não jogou a pedra. Colocou. Encostou a acclorite no meio da palma do Arthur e apertou com o polegar, devagar, como quem aperta uma semente na terra.
+
+E a pedra afundou.
+
+Não doeu. Foi pior que doer. Foi quente e frio ao mesmo tempo, e o Arthur sentiu a acclorite entrar na carne da mão como se a mão fosse água, e se acomodar lá dentro, entre os ossos, perto do lugar onde a mana dele passava para chegar aos dedos. Quando o Wren tirou o polegar, não tinha pedra nenhuma. Tinha uma marca. Escura, do tamanho de uma moeda grande, no meio da palma. Com veios prateados finos saindo dela, como raízes, até a base dos dedos.
+
+A marca pulsou. Quente. No mesmo ritmo do coração dele.
+
+**Arthur:**
+
+— Ela entrou.
 
 **Wren:**
 
-— Carrega com você. Sempre. Dorme com ela. Luta com ela no bolso.
+— Ela vai morar aí. Semente não cresce no bolso, garoto. Cresce na terra. E a terra dela é você. Ela vai crescer a partir dessa mão. Devagar. Do jeito que você crescer. E um dia vai sair dela do jeito que precisar sair.
+
+Ele levantou o dedo.
+
+**Wren:**
+
+— E não. Ela não é a tua espada. Não confunde.
+
+Ele estalou os dedos. O chão da cratera se abriu de novo, do lado da poltrona de pedra, e de dentro dele subiu uma bainha comprida, de couro escuro, com uma espada dentro.
+
+O Wren pegou e jogou para o Arthur. Essa ele jogou.
+
+O Arthur pegou com a mão esquerda e tirou a lâmina da bainha um palmo. Era longa e estreita, de um metal cinza-azulado que não refletia a luz do jeito que aço refletia. Parecia beber a luz. O cabo era de pedra negra polida, enrolado em couro, com uma guarda simples, reta. Pesava exatamente o que tinha que pesar.
+
+**Wren:**
+
+— Essa é a tua espada. Metal de Epheotus, de uma veia que só eu sei onde fica. Não quebra fácil, não cega, não reclama. É para você não morrer enquanto a acclorite pensa. A acclorite é outra coisa. A espada é a espada. Duas coisas. Entendeu?
+
+**Arthur:**
+
+— Duas coisas.
+
+**Wren:**
+
+— Três, na verdade. Mão esquerda.
+
+O Arthur passou a espada para a direita e estendeu a esquerda. O Wren tirou do bolso uma peça pequena. Um disco fino, de metal escuro, do tamanho de uma moeda, com um círculo de runas gravado em volta e um furo no meio. Encostou na palma esquerda do Arthur. E o disco afundou também, como a acclorite, e deixou só um círculo fino de runas na pele.
+
+Esse não pulsou. Ficou quieto. Frio.
+
+**Arthur:**
+
+— E isso?
+
+**Wren:**
+
+— Isso está vazio. Por enquanto. É uma âncora. Um lugar para guardar uma coisa que ainda não existe.
+
+**Arthur:**
+
+— Que coisa?
+
+**Wren:**
+
+— Uma armadura. A tua. Que você vai chamar quando quiser e mandar embora quando não precisar. Eu não vou fazer ela sozinho, porque eu sou genial mas não sou burro. Vou fazer com o robô que conta tudo, com o espartano que bate em tudo e com o teu homem de verde que aguenta tudo. Lá dentro. Na sala do tempo. Vai levar anos. Vai dar errado várias vezes. É assim que coisa boa se faz.
+
+Ele olhou para as duas mãos do Arthur. A direita, com a marca escura e os veios. A esquerda, com o círculo de runas.
+
+**Wren:**
+
+— A direita cresce sozinha. A esquerda a gente enche. E a espada você carrega nas costas. Três coisas. Não mistura.
 
 E então, com uma cara de quem tinha acabado de lembrar uma coisa sem importância, completou:
 
@@ -44765,7 +44829,7 @@ Ficou um tempo só amolando. O som da pedra no metal era o único barulho além 
 
 — Ela ainda não é uma arma.
 
-Ele falava da acclorite. O Arthur virou a pedra na mão.
+Ele falava da acclorite. O Arthur abriu a mão direita e olhou para a marca na palma.
 
 **Arthur:**
 
@@ -44807,9 +44871,9 @@ Ele baixou o machado.
 
 — Uma arma não é o que ela corta, garoto. É o que você não deixa ela cortar.
 
-O Arthur olhou para a acclorite.
+O Arthur olhou para a palma.
 
-Por um instante, só um instante, a pedra ficou um pouco mais quente na mão dele.
+Por um instante, só um instante, a marca ficou um pouco mais quente na mão dele.
 
 **Kratos:**
 
@@ -44829,7 +44893,7 @@ Ele levantou, colocou o machado nas costas, e foi embora sem se despedir, do jei
 
 A notícia chegou à noite.
 
-O Arthur estava sentado na borda da cratera, com a acclorite no colo e a Sylvie de raposa enrolada na perna dele, quando ouviu os passos. Não era o Wren. O Wren não andava, flutuava. Era o Windsom, e ele estava com um papel na mão.
+O Arthur estava sentado na borda da cratera, com a mão direita aberta no colo, olhando a marca da acclorite, e a Sylvie de raposa enrolada na perna dele, quando ouviu os passos. Não era o Wren. O Wren não andava, flutuava. Era o Windsom, e ele estava com um papel na mão.
 
 Atrás dele vinham mais três sombras.
 
@@ -45123,7 +45187,7 @@ E embaixo do castelo, a base. Pequena, cinza, cheia de luz. A bandeira do lobo b
 
 O Arthur riu baixo. Passou a mão nas costas dela.
 
-Pegou a acclorite do bolso e ficou olhando para ela contra a luz das estrelas. A pedra escura, com os veios prateados. Quente. Pulsando devagar, no mesmo ritmo do coração dele.
+Abriu a mão direita e ficou olhando para a palma contra a luz das estrelas. A marca escura da acclorite, com os veios prateados saindo dela como raízes. Quente. Pulsando devagar, no mesmo ritmo do coração dele.
 
 **Arthur (mentalmente):**
 
@@ -45149,7 +45213,7 @@ Ele pensou muito tempo.
 
 A acclorite pulsou. Uma vez. Mais forte.
 
-O Arthur e a Sylvie olharam para ela ao mesmo tempo.
+O Arthur e a Sylvie olharam para a mão dele ao mesmo tempo.
 
 **Sylvie (mentalmente):**
 
@@ -45309,7 +45373,7 @@ Um deles deu um passo à frente e inclinou a cabeça para o Arthur. Só isso.
 
 *Acho que a gente vai descobrir.*
 
-O Arthur guardou a acclorite no bolso interno da roupa, perto do peito. Apertou o punho da espada de treino. Olhou uma última vez para trás, para o corredor cheio de gente que tinha atravessado dimensões por causa de uma guerra que nem era deles.
+O Arthur fechou a mão direita e sentiu a acclorite pulsar dentro da palma. Ajeitou nas costas a bainha da espada do Wren, que ele tinha decidido não desembainhar lá dentro antes de a velha quebrar. Apertou o punho da espada de treino. Olhou uma última vez para trás, para o corredor cheio de gente que tinha atravessado dimensões por causa de uma guerra que nem era deles.
 
 Depois entrou.
 
@@ -45765,6 +45829,80 @@ E o Arthur falava. Da Tessia. Da mãe. Da Ellie, que já devia estar mais alta. 
 **Optimus Prime:**
 
 — As duas são. Você não precisa escolher.
+
+### A mão esquerda
+
+No segundo ano, o Wren colocou uma mesa de pedra no meio do branco e chamou os outros três.
+
+O Shockwave entrou pela porta pela primeira vez desde o dia um, com o painel debaixo do braço e um cabo comprido arrastando atrás dele, ligado em alguma coisa lá fora. O Kratos veio do canto onde treinava com o Leviatã. O Slayer desceu do bloco de metal.
+
+O Arthur ficou de pé na frente da mesa, com a mão esquerda aberta em cima dela. O círculo de runas na palma, quieto, frio.
+
+**Wren:**
+
+— Requisitos. Fala, robô.
+
+**Shockwave:**
+
+— Requisito um: convocação por vontade do portador, em menos de um segundo. Requisito dois: recolhimento completo para a âncora quando não estiver em uso. Requisito três: durabilidade igual à da armadura do comandante.
+
+Os quatro olharam para o Slayer.
+
+**Doom Slayer:**
+
+— Igual.
+
+**Wren:**
+
+— Igual. Não "parecida". Não "quase". Igual. Ou seja, eu tenho que fazer uma coisa que aguenta o que aquela lata verde aguenta, e que caiba dentro de um círculo do tamanho de uma moeda.
+
+**Kratos:**
+
+— E que deixe o garoto se mexer.
+
+**Wren:**
+
+— E que deixe o garoto se mexer. Obrigado, espartano. Requisito quatro.
+
+**Arthur:**
+
+— Ela vai ser igual à dele? Por fora?
+
+**Doom Slayer:**
+
+— Não.
+
+O Slayer encostou um dedo no peito do Arthur.
+
+**Doom Slayer:**
+
+— Tua.
+
+O primeiro protótipo ficou pronto no ano três. O Arthur fechou a mão esquerda, pensou na armadura, e a armadura veio. Só no braço esquerdo. Do ombro até a ponta dos dedos. Pesada como uma bigorna. Ele caiu de lado no branco e não conseguiu levantar o braço do chão.
+
+**Shockwave:**
+
+— Falha registrada. Manifestação parcial. Distribuição de massa incorreta.
+
+**Wren:**
+
+— Eu vi, robô. Eu estou aqui.
+
+O terceiro protótipo veio inteiro. E não voltou. O Arthur passou três dias dentro dele, dormindo de armadura, comendo de armadura, sem conseguir mandar ela embora, enquanto o Wren e o Shockwave discutiam em cima da mesa de pedra sobre o caminho de volta para a âncora. A Sylvie achou engraçadíssimo. O Dante achou mais ainda, e passou os três dias batendo na porta do elmo para perguntar se tinha alguém em casa.
+
+No ano quatro, a armadura ia e voltava. Em dois segundos. Pesada. Dura. Mas ia e voltava.
+
+**Wren:**
+
+— Dois segundos é tempo demais. Num segundo e meio um retentor arranca a tua cabeça.
+
+**Arthur:**
+
+— O Windsom disse isso.
+
+**Wren:**
+
+— O Windsom é chato, mas sabe contar.
 
 ### Ano sete
 
@@ -47998,7 +48136,7 @@ E, pela primeira vez, ele puxou a lâmina antes dela dar a ordem.
 
 — Dia dezoito mil duzentos e cinquenta. Ano cinquenta concluído.
 
-O Arthur ouviu o número sentado no chão branco, de pernas cruzadas, com os olhos fechados e a acclorite na palma da mão.
+O Arthur ouviu o número sentado no chão branco, de pernas cruzadas, com os olhos fechados e a mão direita aberta em cima do joelho, com a marca da acclorite virada para cima.
 
 Cinquenta anos.
 
@@ -48006,7 +48144,7 @@ O corpo dele tinha uns dezessete. O Shockwave tinha cumprido o que prometeu: lá
 
 Mas a cabeça tinha vivido cinquenta anos de branco. E o Arthur sentia isso no jeito como respirava, no jeito como escutava, no jeito como esperava. A paciência que o rei Grey levou uma vida inteira para aprender, ele tinha reaprendido em metade do tempo. E tinha ido além.
 
-A acclorite pulsou na mão dele. Uma vez. Quente.
+A acclorite pulsou na mão dele. Uma vez. Quente. Os veios prateados tinham crescido desde o primeiro dia: já passavam da base dos dedos e subiam pelo pulso, finos como fio de cabelo.
 
 Ela fazia isso agora. Desde o ano trinta. Pulsava quando ele lutava bem, quando a Sylvie chegava perto, às vezes quando ele sonhava. O Wren, que tinha passado vinte anos dentro do branco antes de sair reclamando que precisava de "um céu de verdade para pensar", disse que era normal.
 
@@ -48245,6 +48383,82 @@ O Dante veio correndo, pegou o Arthur pelos ombros e sacudiu.
 **Dante:**
 
 — Do Vergil? Foi o abraço mais longo da história!
+
+### Protótipo vinte e dois
+
+O Wren tinha saído no ano vinte. Deixou a mesa de pedra, três cadernos de pedra cheios de desenho, e uma frase escrita na primeira página do primeiro caderno: "Não deixem o robô simplificar."
+
+O Shockwave simplificou mesmo assim. Duas vezes. E desfez as duas, no ano seguinte, resmungando em voz baixa que o Wren tinha razão.
+
+No ano quarenta e nove, o protótipo vinte e dois vinha em quatro décimos de segundo. Voltava em três. Era de um cinza escuro, quase preto, com linhas finas de prata que corriam pelas placas como os veios da acclorite corriam pelo braço direito do Arthur. Leve. Segmentada nas juntas como escama. Com um elmo fechado e estreito, sem chifre, sem ponta, sem nada do Slayer.
+
+O Kratos testou primeiro.
+
+Ele mandou o Arthur lutar com ele de armadura. Uma tarde inteira. Não para ver se a armadura aguentava. Para ver se o Arthur se mexia.
+
+Não se mexia. Não direito. No quadril, as placas travavam um palmo antes do giro completo. O Kratos viu na terceira troca. Na quarta, entrou pelo lado onde o giro não chegava e jogou o Arthur do outro lado do branco.
+
+**Kratos:**
+
+— O quadril.
+
+**Shockwave:**
+
+— Registrado. Amplitude de rotação de quadril limitada a oitenta e um por cento da natural.
+
+**Kratos:**
+
+— Na guerra, oitenta e um por cento é morto.
+
+O Shockwave passou dois meses redesenhando o quadril. O Kratos testou de novo. E de novo. Até o Arthur girar de armadura exatamente como girava sem ela, e o Kratos não conseguir entrar por lado nenhum.
+
+**Kratos:**
+
+— Agora sim.
+
+Depois o Slayer testou.
+
+Ele não lutou com o Arthur. Mandou o Arthur ficar parado no meio do branco, de armadura, com os braços abertos. E bateu. Um soco. No peito.
+
+A placa do peito rachou. Uma linha fina, de cima a baixo. O Arthur sentiu o soco atravessar a armadura e chegar nas costelas, e caiu sentado, sem ar.
+
+O Shockwave leu o painel.
+
+**Shockwave:**
+
+— Resistência medida: setenta e um por cento da armadura do comandante.
+
+**Doom Slayer:**
+
+— Igual.
+
+**Shockwave:**
+
+— Setenta e um não é igual, comandante.
+
+**Doom Slayer:**
+
+— Eu sei. Por isso que eu disse.
+
+Ele virou as costas e voltou para o bloco de metal.
+
+O Arthur ficou sentado no chão, com a mão no peito, olhando para a rachadura.
+
+**Sylvie (mentalmente):**
+
+*Doeu?*
+
+**Arthur (mentalmente):**
+
+*Doeu. Mas menos do que sem ela.*
+
+**Sylvie (mentalmente):**
+
+*Então já é melhor.*
+
+**Arthur (mentalmente):**
+
+*Ainda não é igual.*
 
 ### A vila de mentira
 
@@ -48592,7 +48806,7 @@ O Arthur fechou os olhos.
 
 — Então ela ainda está com você.
 
-O Arthur ficou em silêncio. A acclorite pulsou no bolso, quente.
+O Arthur ficou em silêncio. A acclorite pulsou na palma da mão dele, quente.
 
 **Arthur:**
 
@@ -49396,11 +49610,11 @@ E foi a primeira vez em noventa e nove anos que o Wesker disse uma palavra que n
 
 ### A pedra que não virava
 
-No ano noventa e nove, a acclorite ainda era uma pedra.
+No ano noventa e nove, a acclorite ainda era uma marca na mão.
 
-O Arthur tinha tentado de tudo. Tinha segurado ela durante cada luta, dormido com ela no peito, conversado com ela nas noites em que ninguém estava olhando. Tinha imaginado uma espada, mil vezes, com todos os detalhes. O peso. O equilíbrio. O cabo enrolado em couro. O fio.
+O Arthur tinha tentado de tudo. Tinha lutado com ela pulsando na palma em cada luta, dormido com a mão fechada em cima do peito, conversado com ela nas noites em que ninguém estava olhando. Os veios prateados já subiam pelo antebraço inteiro, até o cotovelo, e às vezes, quando ele lutava muito bem, brilhavam por baixo da pele. Tinha imaginado uma espada, mil vezes, com todos os detalhes. O peso. O equilíbrio. O cabo enrolado em couro. O fio.
 
-Ela pulsava. Ela esquentava. Às vezes, quando ele lutava bem, ela vibrava no bolso como um bicho contente.
+Ela pulsava. Ela esquentava. Às vezes, quando ele lutava bem, ela vibrava dentro da mão como um bicho contente.
 
 Mas não virava.
 
@@ -49434,7 +49648,7 @@ Uma pausa. Barulho de alguém mastigando.
 
 A gravação acabou.
 
-O Arthur ficou olhando para a pedra na mão.
+O Arthur ficou olhando para a marca na mão.
 
 **Sylvie (mentalmente):**
 
@@ -49448,15 +49662,15 @@ O Arthur ficou olhando para a pedra na mão.
 
 *Ele pode ter razão e ser mal-educado ao mesmo tempo.*
 
-O Arthur riu. Guardou a acclorite de volta, mas não no bolso. Fez uma tira de couro com o cinto velho de uma mochila, amarrou a pedra nela, e pendurou no pescoço. Do lado do coração.
+O Arthur riu. Fechou a mão direita e encostou o punho no peito. Do lado do coração.
 
-A pedra pulsou uma vez. Quente.
+A acclorite pulsou uma vez. Quente.
 
 **Arthur:**
 
 — Tá. Eu espero.
 
-Do bloco de metal, o Slayer olhou para a pedra no pescoço do Arthur. Não disse nada.
+Do bloco de metal, o Slayer olhou para a mão fechada do Arthur, encostada no peito. Não disse nada.
 
 Mas, de um jeito que ninguém viu, a mão dele apertou o cabo do Crucible. Como quem lembra de outra arma, em outro tempo, que também tinha esperado o momento certo para acordar.
 
@@ -49545,6 +49759,96 @@ O Doom Slayer continuava no bloco de metal no canto. O mesmo bloco de noventa e 
 — Eu não faço piada.
 
 O Dante caiu na gargalhada tão alto que três Shadowkeepers viraram a cabeça.
+
+### A armadura
+
+No ano noventa e oito, o Shockwave chamou o Slayer para o meio do branco.
+
+O Arthur já estava lá. Com a mão esquerda aberta. O Kratos do lado, de braços cruzados. A Sylvie no ombro.
+
+**Shockwave:**
+
+— Protótipo cinquenta e um. Versão final candidata.
+
+O Arthur fechou a mão esquerda.
+
+A armadura veio. Não como peça vestida. Como uma onda. Das runas da palma esquerda, subindo pelo braço, descendo pelo peito, fechando as pernas, fechando o elmo. Cinza escuro, quase preto, com as linhas de prata correndo pelas placas. Três décimos de segundo. O Arthur nem terminou de respirar.
+
+Ele abriu a mão. A armadura voltou. Pelo mesmo caminho, ao contrário, até sumir no círculo de runas. Meio segundo.
+
+Fechou de novo. Veio. Abriu. Voltou. Dez vezes. Vinte. Correndo. Pulando. No meio de um giro de quadril. No meio de um passo de explosão. A armadura vinha e ia sem travar, sem atrasar, sem pesar.
+
+**Kratos:**
+
+— Ele se mexe igual.
+
+**Shockwave:**
+
+— Amplitude de movimento: noventa e nove por cento da natural. Convocação: zero vírgula três segundos. Recolhimento: zero vírgula cinco.
+
+O Slayer andou até o Arthur.
+
+**Doom Slayer:**
+
+— Fecha.
+
+O Arthur fechou a mão. A armadura veio.
+
+O Slayer bateu.
+
+Não um soco. Tudo. O Arthur viu o golpe vir com o Realmheart, viu o ar em volta do punho verde ficar torto, e não fez nada, porque a ordem era ficar parado. O soco acertou o peito. O som foi de dois sinos de ferro batendo.
+
+O Arthur deu um passo para trás. Um.
+
+Só um.
+
+Olhou para baixo. A placa do peito estava lisa. Sem rachadura. Sem marca.
+
+O Slayer bateu de novo. Com a outra mão. No mesmo lugar. Depois puxou o Crucible das costas, acendeu a lâmina vermelha, e desceu em cima do ombro esquerdo do Arthur com o peso do corpo inteiro.
+
+A lâmina parou na placa do ombro. Fez faísca. Ficou lá, vermelha, encostada, chiando.
+
+Não entrou.
+
+O Shockwave olhou o painel um tempo muito longo.
+
+**Shockwave:**
+
+— Resistência medida: cem por cento da armadura do comandante.
+
+O Slayer apagou o Crucible. Guardou nas costas. Olhou para o Arthur. Para a armadura cinza com as linhas de prata, que não era a dele, que não tinha chifre, nem ponta, nem nada dele, a não ser o quanto aguentava.
+
+**Doom Slayer:**
+
+— Igual.
+
+E depois, mais baixo.
+
+**Doom Slayer:**
+
+— Bom.
+
+O Arthur abriu a mão esquerda. A armadura voltou para as runas da palma. Ele ficou olhando para as duas mãos. A direita, com a marca escura da acclorite e os veios de prata subindo até o cotovelo. A esquerda, com o círculo de runas, quieto, frio, cheio agora.
+
+E nas costas, a espada do Wren, na bainha, esperando a velha quebrar.
+
+**Sylvie (mentalmente):**
+
+*Três coisas.*
+
+**Arthur (mentalmente):**
+
+*Três coisas. Não mistura.*
+
+O Kratos, do lado, deu uma risada curta. A primeira em cinquenta anos, o Dante diria depois.
+
+**Kratos:**
+
+— O anão de pedra ia gostar de ver isso.
+
+**Shockwave:**
+
+— Gravação enviada para o Wren Kain. Ele vai receber quando a porta abrir.
 
 ### As despedidas
 
@@ -49730,7 +50034,9 @@ A lâmina vermelha do Crucible acendeu. A luz de Argent tingiu o branco inteiro 
 
 A Sylvie, em forma de raposa, pulou para o lado. Não abriu portal. Não era a luta dela.
 
-O Arthur levantou a espada de treino. A mesma espada de treino de cem anos atrás. O Wren tinha oferecido trocar uma dúzia de vezes. Ele nunca aceitou.
+A mão esquerda dele ficou aberta. O Slayer tinha dito antes de começar: sem armadura. Hoje não.
+
+O Arthur levantou a espada de treino. A mesma espada de treino de cem anos atrás. A espada do Wren continuava nas costas dele, na bainha, como tinha ficado desde o primeiro dia. Ele tinha prometido que só ia tirar ela quando a velha quebrasse.
 
 Eles se olharam.
 
@@ -55079,7 +55385,7 @@ Ao pôr do sol, a primeira onda recuou.
 
 Não toda. Milhares de soldados alacryanos tinham conseguido passar a linha da praia e subir as dunas, em pontos onde a Baluarte estava mais fina. Tinham se espalhado pelos campos atrás da costa, em grupos, montando acampamentos improvisados, esperando a próxima onda. Mas a praia em si, a faixa de areia na frente de Etistin, continuava cinza. Continuava da Baluarte.
 
-O Arthur sentou na areia, no meio de corpos, com a espada de treino quebrada na mão. Ele não tinha pegado outra arma. Tinha lutado a tarde inteira com a mesma espada de treino de cem anos, rachada de ponta a ponta, até ela quebrar de vez no último golpe.
+O Arthur sentou na areia, no meio de corpos, com a espada do Wren no colo. Tinha sido a primeira vez que ele lutava com ela de verdade. A de treino, a de cem anos, tinha ficado em três pedaços no chão branco da sala do tempo, e os pedaços estavam numa caixa de madeira no quarto dele na Infinity. A espada do Wren tinha passado a tarde inteira cortando, e não tinha nem um risco no fio.
 
 A Sylvie desceu do céu e virou raposa no colo dele.
 
@@ -62807,7 +63113,7 @@ Correram para as crianças.
 
 O Arthur estava mais perto.
 
-Ele se moveu antes de pensar. O corpo dele fez o que cem anos na sala do tempo tinham ensinado a fazer, e ele estava na frente do primeiro alacryano antes que o alacryano desse três passos. A espada saiu da bainha. Cortou. O alacryano caiu.
+Ele se moveu antes de pensar. O corpo dele fez o que cem anos na sala do tempo tinham ensinado a fazer, e ele estava na frente do primeiro alacryano antes que o alacryano desse três passos. A mão esquerda fechou, e a armadura cinza subiu pelo corpo dele no meio do passo, com as linhas de prata acesas. A espada do Wren saiu da bainha. Cortou. O alacryano caiu.
 
 O segundo. Cortou.
 
@@ -69404,7 +69710,7 @@ A mão não chegou.
 
 Porque, entre a mão do Uto e o rosto da Mica, tinha uma espada.
 
-O Arthur não tinha usado o burst step. Tinha prometido. Tinha descido a ravina correndo, do jeito normal, com o Realmheart aceso, as runas douradas subindo pelos braços e pelo pescoço, os olhos vendo a mana em volta de tudo como fios coloridos. Tinha visto os fios do Uto se juntando na mão direita, preparando o golpe, meio segundo antes do golpe. E meio segundo era suficiente.
+O Arthur não tinha usado o burst step. Tinha prometido. Tinha descido a ravina correndo, do jeito normal, com a armadura cinza fechada no corpo desde o primeiro passo, as linhas de prata acesas nas placas, com o Realmheart aceso, as runas douradas subindo pelos braços e pelo pescoço, os olhos vendo a mana em volta de tudo como fios coloridos. Tinha visto os fios do Uto se juntando na mão direita, preparando o golpe, meio segundo antes do golpe. E meio segundo era suficiente.
 
 A espada segurou a mão do Uto a um palmo do rosto da Mica.
 
