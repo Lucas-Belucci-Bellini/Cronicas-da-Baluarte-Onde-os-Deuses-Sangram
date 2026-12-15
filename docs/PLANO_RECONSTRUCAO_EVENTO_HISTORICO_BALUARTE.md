@@ -264,3 +264,11 @@ Final do capítulo 10, capítulos 11–12 e abertura do 13. Artoria e Shirou coo
 Aplicação ao evento: propor exposição estática de transportes fictícios, pavilhão de mobilidade multiversal, arquitetura inspirada nas regiões vizinhas e diálogos diplomáticos que preservem divergências. Não presumir participação definitiva da Militech nem confundir Gipsy Avenger com Avenger de GTA. A posição territorial e as alianças precisam ser verificadas nos arcos posteriores. O trecho não esclarece a reaparição do Obsidian Fury após o arco 02.
 
 Estado: arco 03 parcialmente revisado até linha 720; próxima passagem linha 721. Nenhum arquivo original alterado.
+
+### Arco 03 — quinta passagem (linhas 721–900)
+
+Final do capítulo 13, capítulos 14–15 e início do 16. Slayer diferencia parceiros comerciais de aliados subordinados ao comando da Baluarte; a tecnologia não é oferecida para venda. Vachon mantém interesse corporativo, Capitão América assume responsabilidade institucional e Chief permanece objetivo. O capítulo 14 introduz V, seu problema com o Relic, a BMRR e a proposta de Portais de Estabilização permanentes entre a Fortaleza e o edifício de V. A equipe reúne Rin, Archer, Jin-Woo, Ghost, Price, Shirou e Artoria. No capítulo 16, Johnny Silverhand aparece como holograma, com humor irreverente, enquanto V demonstra desconfiança. A proposta de tratamento e compensação financeira é apresentada, mas seu resultado ainda não foi confirmado neste trecho.
+
+Aplicação ao evento: registrar o precedente narrativo dos portais permanentes, sem presumir que os destinos Infinity e Terra Oca já estejam conectados. Propor pavilhão cultural de Night City, participação de V e Johnny condicionada à cronologia posterior e diálogos sobre tecnologia e autonomia. Para os 27 quarteirões, distinguir a proposta festiva da ocupação militar descrita no arco; prever consentimento dos moradores, compensação justa e preservação da memória local. Não transportar procedimentos de infiltração para o planejamento festivo.
+
+Estado: arco 03 parcialmente revisado até linha 900; próxima passagem linha 901. Nenhum original alterado.
