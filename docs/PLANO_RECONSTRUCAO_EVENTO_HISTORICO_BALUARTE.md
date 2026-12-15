@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 5.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 5.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -489,6 +489,12 @@ flowchart TD
  BE8 --> HA8[Hangares, elevadores e centro de comando]
  B --> PN8[Base Avançada Polo Norte: em desenvolvimento]
  TO6 --- PN8
+ B --> KEEP8[Slayer’s Keep: Base Avançada na Terra Oca, cap 5]
+ KEEP8 --- TO6
+ KEEP8 --> INF8[Centro de comando e refeitório]
+ KEEP8 --- EN8
+ TO6 --> AN8[Templo dos Ancestrais e trono da linhagem de Kong]
+ TO6 --> ECO8[Montanhas flutuantes, rios e sol central ficcionais]
  TO6 --- PS8[Vórtice Polar Sul]
  AP8 --> HE8[HEAVs: veículos de exploração Terra Oca]
  B --> EMB8[Emblema: espada cruzando escudo sob círculo de fogo]
@@ -593,7 +599,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 4.8
+## 14. Diagrama de comando das equipes — versão 4.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -696,6 +702,12 @@ flowchart TD
  AL6 --- GOTT8[Hermann Gottlieb: análise científica]
  B --- ENG8[Shirou / Ratchet / Autobots / UNSC: engenharia Bastilha Estelar]
  S --- BECO8[Bastilha Estelar: capitão permanente desconhecido]
+ S --> KEEPC8[Slayer’s Keep: comando geral; comandante local permanente pendente]
+ KEEPC8 --- VINT8
+ AL6 --- OP8[Optimus: líder dos Autobots; variante não identificada]
+ OP8 --> BBR8[Bumblebee e Ratchet: colaboradores]
+ S --- JIA8
+ JIA8 --- MEM8[Pingente da Baluarte e recuperação anterior relatada no cap 8]
  B --- VINT8[V: investigação tecnológica]
  B --- MAD8[Madison Russell: colaboração independente]
  MONC6 --- ILE8[Ilene Andrews: pesquisadora]
@@ -989,3 +1001,7 @@ Caps 1–2 e parte do 3. Ano 2104, dois anos após arco 07. Base Central verdade
 ### Arco 08 — segunda passagem (linhas 181–360)
 
 Restante cap 3, cap 4 e título cap 5. Cap 4 ato III confirma explicitamente comando conjunto da Bravo por Capitão Price e Ford Brody durante a operação; não definir titular/vice ou permanência sem evidência. Ghost colabora, sem comprovação de dupla filiação permanente; 47 e Sam Fisher confirmados. ALFA inclui Chief, Titus, Dante, Vergil, Optimus (variante não especificada) e Gilgamesh nesta passagem. Hermann Gottlieb analisa comportamento de Godzilla, V auxilia investigação, Nathan Lind demonstra capacidade de revisão e redução do conflito, Ilene preocupa-se com Kong, Maia prioriza interesses Apex, Jia comunica vínculo familiar. Godzilla e Kong independentes. Sala de Guerra com VEGA, Base Avançada Polo Norte em desenvolvimento, conexões fictícias da Terra Oca no norte e sul. HEAVs pertencem à Apex, usados também pela Monarca. Bastilha Estelar nomeada supertransporte/fortaleza voadora, engenharia Shirou, Ratchet, Autobots e UNSC, hangares, elevadores e centro de comando; capitão permanente desconhecido, não equiparar a outras naves. Seis Jaegers mencionados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e reforço não nomeado; não presumir Tacit Ronin ou Hellwalker como sexto. Escala extraordinária de transporte descrita pelo narrador, sem inferir efetivo total da Baluarte. Texto menciona Samuel Hayden ou oficial de tecnologia da vez: identidade ambígua. Para evento: exposição histórica da Bastilha Estelar, colaboração de engenharia multiversal e comunicação com Titãs; portal público permanece proposta. Diagramas mestre 5.5 e comando 4.8. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 08 — terceira passagem (linhas 361–540)
+
+Caps 5–7 e início do 8. Slayer’s Keep é nome explícito da Base Avançada dentro da Terra Oca no cap 5, construída por operários UNSC e Autobots, com centro de comando, refeitório e monitoramento de V. Comando geral Slayer, comandante local permanente e continuidade posterior pendentes. Templo dos Ancestrais, trono da linhagem de Kong, montanhas flutuantes, rios e sol central catalogados como geografia ficcional. Chief coordena ALFA e proteção civil; Titus lidera sua unidade de Space Marines; Price e Soap colaboram, Optimus lidera Autobots com Bumblebee e Ratchet, variante não identificada. Chief e Price acompanham Jia e cientistas na evacuação cap 8. Slayer reconhece Jia como menina anteriormente curada na ilha; autoria individual da cura não explicitada. Pingente recebido da Baluarte anos antes. Kong reconhece a organização como aliada independente. Cap 8 menciona que a base da ilha já não é tão necessária, sem esclarecer destino da guarnição. Gipsy Danger lidera grupo de Jaegers no cap 7, Cherno Alpha nomeado; sexto Jaeger ainda não identificado. Título do ato II cap 8 menciona Dies Irae, relação com DEUS IRAE e demais unidades pessoais ainda pendente de leitura. Para evento: base na Terra Oca agora confirmada, portal público e HQ permanente ainda propostas; exposição cultural do templo e vínculo Jia/Kong/Baluarte, sem presumir consentimento para visitação. Diagramas mestre 5.6 e comando 4.9. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
