@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 5.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 5.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -481,7 +481,16 @@ flowchart TD
  SK7 --> ADM7[Território declarado por Slayer cap 27; termos administrativos pendentes]
  SK7 --> OBS7[Posto de observação permanente: epílogo]
  OBS7 --- GU7[Guarnição internacional: EUA / Rússia / OTAN]
- B --> BC7[Base Central: destino da retirada no epílogo]
+ B --> BC7[Base Central: destino da retirada no epílogo; Pacífico confirmado em 2104]
+ BC7 --> INT8[Central de inteligência]
+ B --> EMB8[Emblema: espada cruzando escudo sob círculo de fogo]
+ B --> SON8[Tradutor de Frequência Sônica: tecnologia fictícia]
+ M --> AP8[Apex Cybernetics: antagonista independente]
+ AP8 --> FA8[Baluarte-04: fachada na Antártida, não base legítima]
+ AP8 --> CF8[Célula Fantasma: Pensacola]
+ CF8 --> MG8[Projeto Mechagodzilla]
+ MON6 --> P2368[Posto Avançado 236: cúpula de contenção]
+ SK7 --- P2368
  AT7 --- BC7
  SK7 --> MN7[Montanha Negra]
  CEM7 --> TR7[Túmulo dos Reis]
@@ -576,7 +585,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 4.6
+## 14. Diagrama de comando das equipes — versão 4.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -669,6 +678,15 @@ flowchart TD
  GUI7 --- OTG7[Contingente OTAN]
  PR7 --- NATO7
  GUI7 --- KG7
+ S --> MOB8[Mobilização circunstancial cap 2: Chief ALFA e Price Bravo]
+ MOB8 --- AL6
+ MOB8 --- BRAV6
+ B --- VINT8[V: investigação tecnológica]
+ B --- MAD8[Madison Russell: colaboração independente]
+ MONC6 --- ILE8[Ilene Andrews: pesquisadora]
+ MONC6 --- NAT8[Nathan Lind: geólogo e ex-cartógrafo]
+ KG7 --- JIA8[Jia: interlocutora por sinais]
+ REN8[Ren Serizawa: coordenação Apex] --- MAIA8[Maia Simmons: executiva Apex]
  MIX7 --- BRAV6
  EXP7 --- HAY7[Samuel Hayden: colaboração de engenharia remota cap 22; cargo permanente pendente]
  EXP7 --- MARLOW7
@@ -946,3 +964,9 @@ Caps 23–27 e início do epílogo A Sentinela do Pacífico. Slayer declara Ilha
 ### Arco 07 — sexta passagem e encerramento (linha 901 até o fim)
 
 Epílogo A Sentinela do Pacífico. Posto de observação permanente estabelecido por ordem de Slayer, com guarnição internacional de EUA, Rússia e OTAN. Comandante OTAN não nomeado responde a Price na despedida; alcance de sua autoridade sobre outros contingentes e vice não explicitados. Price reconhece Kong como guardião autônomo da ilha; não inferir subordinação de Kong nem soberania consentida pelos Iwi. Transportes retornam à Base Central da Baluarte, relação física com Fortaleza oceânica, Hong Kong e Fuji ainda pendente. A ilha é descrita como porto seguro da Baluarte, sem confirmação de instalações portuárias adicionais. Para evento: representação institucional das três delegações, retrospectiva da cooperação com Kong e reconhecimento das equipes de observação; participação dos Iwi condicionada a consentimento. Pendências cumulativas: cronologia 1944–2102, comando permanente Bravo e Time 6, identidade dos transportes, relação entre Hellwalker/DEUS IRAE/Hell-Breaker, administração Iwi. Consulta adicional 1081–1260 retornou vazia. Arco 07 concluído editorialmente, 7/25. Diagramas mestre 5.3 e comando 4.6. Próximo arco 08. Nenhum original ou configuração Vercel alterado.
+
+## Diário de leitura — Arco 08: O Crepúsculo da Ilha
+
+### Primeira passagem (linhas 1–180)
+
+Caps 1–2 e parte do 3. Ano 2104, dois anos após arco 07. Base Central verdadeira no Pacífico, central de inteligência e câmara de meditação/manutenção de Slayer. Emblema institucional: espada cruzando escudo sob círculo de fogo; verde e preto associados à 141. Baluarte-04 na Antártida é fachada Apex, não instalação legítima. Apex antagonista, Ren Serizawa coordena operações, Maia Simmons executiva; hierarquia permanente não esclarecida. V identifica inconsistências na informação sobre Kong; Madison Russell contribui independentemente com investigação; Chief mobiliza ALFA e Price Bravo por ordem de Slayer cap 2, não prova comando permanente Bravo. Ghost, Sam Fisher e 47 presentes. Ishiro Serizawa, Mark Russell e Dra. Graham consultados; presença de Graham merece revisão de continuidade. Tradutor de Frequência Sônica fictício permite diálogo com Godzilla, aliado independente. Célula Fantasma em Pensacola e projeto Mechagodzilla associados à Apex; instalação investigada e destruída no cap 2. Cap 3 apresenta Posto Avançado 236 da Monarca, Ilene Andrews, Nathan Lind (ex-cartógrafo), Jia descrita como última Iwi e comunicação por sinais com Kong. Cap 3 afirma destruição da Ilha da Caveira por alterações climáticas associadas a Ghidorah, contrastando com território estabelecido em 2102; cronologia e localização da cúpula em relação à fachada antártica não esclarecidas. Não presumir destino da guarnição ou demais Iwi. Godzilla e Kong mantêm autonomia. Para evento: identidade visual institucional, exposição de comunicação fictícia, ciência e transparência; não presumir visitação à ilha após mudança de estado. Diagramas mestre 5.4 e comando 4.7. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
