@@ -248,3 +248,11 @@ Final do capítulo 6, capítulo 7 e início do 8. Shirou/Muramasa conquista o re
 Aplicação ao evento: propor uma galeria de artesanato mágico e tecnologia fictícia com peças cenográficas, diálogos entre Rin e Gottlieb, reconhecimento público dos artífices e momentos de convivência entre Artoria e os demais aliados. Registrar a Força-Tarefa: Argent como organização distinta do Esquadrão Imortal; confirmar sua composição posterior antes de definir convidados. Não reproduzir o processo de transformação como atração. Preservar a autonomia e as divergências de opinião dos personagens.
 
 Estado: arco 03 parcialmente revisado até linha 360; próxima passagem linha 361. Nenhum arquivo original alterado.
+
+### Arco 03 — terceira passagem (linhas 361–540)
+
+Final do capítulo 8, capítulo 9 e parte do 10. Artoria afirma sua autonomia e Shirou reafirma seu propósito artesanal. O capítulo 9 introduz a Mega-Terra e o Efeito Esponja, com expansão estimada em cem vezes (sem especificação inequívoca da grandeza medida), novas regiões Cyberpunk, Fallout e Date a Live. Hong Kong passa a ser descrita no interior de um continente. Chegam Superman, Wonder Woman, Coringa, Tony Stark, Captain America e Thor; Stark usa humor sarcástico, Superman adota postura institucional, Rin reage com exasperação e Gottlieb com surpresa científica. O capítulo 10 fixa o Graal na Fortaleza Baluarte segundo a decisão de Slayer, com reações divergentes dos aliados.
+
+Aplicação ao evento: propor galeria cartográfica da Mega-Terra, recepção de delegações da Liga da Justiça e dos Vingadores, diálogos entre Stark, Rin e Gottlieb e espaços culturais representativos dos mundos incorporados. Não assumir que todos os personagens citados serão convidados ou aliados permanentes. Revisar a geografia posterior antes de consolidar a planta dos 27 quarteirões. Continuidade pendente: reaparecimento de Newton e Obsidian Fury após os desfechos do arco 02; o trecho não esclarece a transição. Registrar também a variante Força de Reação Imediata Argent, sem presumir que seja organização separada.
+
+Estado: arco 03 parcialmente revisado até linha 540; próxima passagem linha 541. Nenhum original alterado.
