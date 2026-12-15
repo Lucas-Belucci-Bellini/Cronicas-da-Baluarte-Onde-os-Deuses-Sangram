@@ -256,3 +256,11 @@ Final do capítulo 8, capítulo 9 e parte do 10. Artoria afirma sua autonomia e 
 Aplicação ao evento: propor galeria cartográfica da Mega-Terra, recepção de delegações da Liga da Justiça e dos Vingadores, diálogos entre Stark, Rin e Gottlieb e espaços culturais representativos dos mundos incorporados. Não assumir que todos os personagens citados serão convidados ou aliados permanentes. Revisar a geografia posterior antes de consolidar a planta dos 27 quarteirões. Continuidade pendente: reaparecimento de Newton e Obsidian Fury após os desfechos do arco 02; o trecho não esclarece a transição. Registrar também a variante Força de Reação Imediata Argent, sem presumir que seja organização separada.
 
 Estado: arco 03 parcialmente revisado até linha 540; próxima passagem linha 541. Nenhum original alterado.
+
+### Arco 03 — quarta passagem (linhas 541–720)
+
+Final do capítulo 10, capítulos 11–12 e abertura do 13. Artoria e Shirou cooperam com Jake e Nate, mantendo identidades distintas. A Fortaleza Baluarte faz fronteira com Wasteland e Night City nesta etapa da cronologia. A Militech chega representada pela coronel Maya Vachon, com interesses comerciais e tecnológicos; a colaboração é condicional, não uma amizade consolidada. Capitão América manifesta desconfiança e Master Chief mantém postura profissional. O início do capítulo 13 apresenta Pelican da UNSC, Quinjet dos Vingadores e transporte invisível da Liga da Justiça na mesma plataforma.
+
+Aplicação ao evento: propor exposição estática de transportes fictícios, pavilhão de mobilidade multiversal, arquitetura inspirada nas regiões vizinhas e diálogos diplomáticos que preservem divergências. Não presumir participação definitiva da Militech nem confundir Gipsy Avenger com Avenger de GTA. A posição territorial e as alianças precisam ser verificadas nos arcos posteriores. O trecho não esclarece a reaparição do Obsidian Fury após o arco 02.
+
+Estado: arco 03 parcialmente revisado até linha 720; próxima passagem linha 721. Nenhum arquivo original alterado.
