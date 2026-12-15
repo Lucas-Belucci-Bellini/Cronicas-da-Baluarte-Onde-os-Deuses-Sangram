@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 5.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 6.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -502,6 +502,15 @@ flowchart TD
  NX8 --> BE8
  NX8 --> VH8[Vilas e setor habitacional: epílogo]
  NX8 --> HF9[Horizonte de Ferro: expansão planejada]
+ NX8 --> LX9[Laboratório de Xenobiologia]
+ NX8 --> JM9[Jardim de Meditação]
+ TO6 --> ZM9[Zona Morta: anomalias dimensionais ficcionais]
+ HF9 --- ZM9
+ NX8 --> PF9[Ponte de Ferro: projeto de conexão permanente]
+ PF9 --- ZM9
+ ZM9 --> P259[Expansão de 25 postos autorizada; conclusão pendente]
+ P259 --> P219[Posto 21: construção iniciada]
+ MT9 --- UM9[Unidade médica móvel]
  NX8 --> CS9[Cinturão de Segurança: rede de postos 10 a 20]
  NX8 --> PC9[Pátio Central: reunião das equipes]
  QS8 --> MT9[Setor de Tratamento de Titãs]
@@ -618,7 +627,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 5.2
+## 14. Diagrama de comando das equipes — versão 5.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -731,6 +740,12 @@ flowchart TD
  KG7 --- KPOS8[Rei da Terra Oca, guardião do portal e braço direito de Slayer: cap 11; patente formal não indicada]
  NXC8 --- MONRES8[Jia e sobreviventes da Monarca: residentes protegidos]
  BRAV6 --> RH9[Russell Hampton: integrante confirmado no cap 8; cargo interno pendente]
+ BRAV6 --> SF479[Sam Fisher e Agente 47: liderança circunstancial cap 10; não substitui comando permanente]
+ SF479 --- SAM6
+ SF479 --- AG6
+ ILE8 --- XEN9[Pesquisa xenobiológica: Ilene, Ratchet e Gordon Freeman]
+ TRC9 --- MEDM9[Coordenação médica móvel]
+ KG7 --- JIA8
  ILE8 --- TRC9[Trapper Beasley: coordenação do atendimento de Kong]
  ILE8 --- BH9[Bernie Hayes: colaborador; cargo permanente pendente]
  ILE8 --- AW9[Anthony Brandon Wong: apresentador CNN independente]
@@ -1052,3 +1067,7 @@ Final cap 11 e cap 12, epílogo Sentinelas do Abismo. Kong explicitamente Rei da
 ### Primeira passagem (linhas 1–180)
 
 Caps 1–9. Entrevista de Ilene Andrews à CNN em Atlanta, apresentada por Anthony Brandon Wong, expõe discurso institucional de estabilidade e cooperação Monarca/Baluarte. Ilene descreve Godzilla como guardião da superfície e Kong como rei autônomo da Terra Oca. Nexo de Ferro é cidade-fortaleza e centro de coordenação. Horizonte de Ferro em fase de diretriz, expansão além do Setor 20 ainda proposta; Cinturão de Segurança reúne postos numerados de 10 a 20, com comunidades profissionais científicas e militares. Postos 10, 12, 14, 16, 18 e 20 individualmente mencionados; não inferir existência individual dos demais. Posto 20 encontrado desativado e ocupantes desaparecidos; destino não confirmado. Base da Superfície possui Setor de Tratamento de Titãs, Trapper Beasley coordena atendimento ficcional de Kong com apoio de Jia e Ilene. Cap 8 confirma Russell Hampton integrante Bravo, junto de Ford Brody, Sam Fisher e Agente 47; não inferir cargo de comando. Bernie Hayes acompanha grupo de Ilene; cargo permanente pendente. Divisão mecanizada menciona Optimus, Bumblebee e BT-7274, comando formal e variante Optimus não esclarecidos. Chief e Titus colaboram, Price presente como líder, quatro equipes especiais mencionadas sem identificação completa. Pátio Central do Nexo reúne ALFA e BRAVO. Cap 8 associa pátio subterrâneo ao hangar médico, enquanto cap 7 localiza atendimento na superfície; transição não explicada. Ilene alterna comunicação pública tranquilizadora e preocupação privada, Kong exerce autonomia e busca ajuda, Jia comunica observações, Trapper combina humor e profissionalismo, Dante brincalhão e Vergil reservado. Para evento: entrevista pública, pavilhão de ciência e saúde ficcional, história da expansão, reconhecimento de profissionais e respeito à privacidade. Diagramas mestre 5.9 e comando 5.2. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 09 — segunda passagem (linhas 181–360)
+
+Caps 10–16 e início cap 17. Sam Fisher e Agente 47 explicitamente lideram a Bravo na missão do cap 10, liderança circunstancial que não revoga comando conjunto Price/Ford do arco 08. Laboratório de Xenobiologia no Nexo, Ilene coordena pesquisa com Ratchet e Gordon Freeman; marca rúnica e energia dimensional são fenômenos ficcionais, autoria ainda desconhecida. V presta suporte tecnológico. Zona Morta apresenta anomalias de espaço e tempo, torre de obsidiana mencionada. Kong solicita colaboração por intermédio de Jia, demonstrando iniciativa e confiança; Slayer interrompe investigação inicialmente por prudência e depois aceita nova exploração. Jardim de Meditação mencionado, equivalência com Jardim de Jia não demonstrada. Cap 16 autoriza expansão de 25 postos e projeto Ponte de Ferro, construção do Posto 21 iniciada; conclusão não confirmada. Diretrizes de efetivo internamente incompatíveis, sem consolidar quantitativos. Trapper coordena unidade médica móvel. Cap 17 apresenta protótipo ficcional de bracelete de comunicação e monitoramento para Kong. Cinco Jaegers nomeados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango. Destino dos ocupantes do Posto 20 continua não confirmado individualmente. Jia aparece em locais distintos entre caps 10 e 11 sem transição explícita. Para evento: pavilhão de xenobiologia, exposição da Ponte de Ferro como projeto, colaboração científica e comunicação com Kong; não presumir conclusão da expansão. Diagramas mestre 6.0 e comando 5.3. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
