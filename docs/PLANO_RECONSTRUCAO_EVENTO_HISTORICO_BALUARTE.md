@@ -138,3 +138,14 @@ No fundo da sala, alguém começou a aplaudir.
 - [Arco 23](../historias/cronicas-da-baluarte/23-tempestade-de-aco-e-magia.md)
 - [Arco 24](../historias/cronicas-da-baluarte/24-o-despertar-do-monarca.md)
 - [Arco 25](../historias/cronicas-da-baluarte/25-a-nevoa-e-o-aco.md)
+
+## 10. Diário de leitura — Arco 01 (revisão parcial)
+
+Fonte: [A Chegada do Caos](../historias/cronicas-da-baluarte/01-a-chegada-do-caos.md). Arquivo consultado em modo de leitura; 23 capítulos identificados. A abertura e o desfecho foram examinados diretamente; a leitura integral dos capítulos intermediários ainda precisa ser confirmada.
+
+- Capítulos 1–4: o DEUS IRAE e a chegada dos aliados são apresentados pela perspectiva dos pilotos e cientistas locais. A escala ganha significado pelo contraste com o que eles conhecem.
+- Capítulos 21–23: o retorno conjunto dos cinco Jaegers, a celebração e a proposta de Slayer de transformar Hong Kong em sede permanente da PPDC conectam vitória, convivência e transformação urbana. O epílogo mostra o Castelo da Humanidade cinco anos depois.
+- Slayer não é apenas uma figura silenciosa: no desfecho, demonstra humor seco e compromisso com os aliados. Optimus também estabelece a importância da diplomacia na abertura.
+- Aplicação editorial: a proposta dos 27 quarteirões deve surgir de uma necessidade narrativa e evoluir por reações individuais, não apenas por inventários. A festa deve expressar a história compartilhada dos aliados. A transformação urbana tem precedente no arco 1, mas a aquisição dos 27 quarteirões permanece proposta nova.
+
+**Progresso:** 0/25 arcos com leitura integral confirmada; arco 01 em revisão. Atualizar somente este documento, nunca os arquivos originais. Um commit por arco concluído; este registro intermediário documenta a revisão parcial.
