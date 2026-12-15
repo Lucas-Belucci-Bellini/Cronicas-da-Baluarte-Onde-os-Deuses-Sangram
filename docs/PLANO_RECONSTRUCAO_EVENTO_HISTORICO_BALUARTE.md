@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -412,6 +412,14 @@ flowchart TD
  SH6 --> NAV6[Navio de Operações: nome próprio e capitão pendentes]
  NAV6 --> MED6[Ala médica e manutenção]
  D --> MON6[Monarca: pesquisa de Titãs]
+ MON6 --> YUN6[Templo da Mariposa: Yunnan, 2089]
+ MON6 --> ORCA6[ORCA: tecnologia fictícia de comunicação]
+ YUN6 --- MOT6[Mothra: Titã independente]
+ SH6 --- HK6[Shatterdome Hong Kong: QG da Coalizão no cap 15; equivalência nominal a confirmar]
+ HK6 --> HR6[Hangar de Deslocamento Rápido: base da Coalizão]
+ SF6 --> EST6[Estádio de refugiados: cap 12]
+ B --> CR6[Cronologia: São Francisco 2084 / Yunnan 2089]
+ ALFA6 --> DEUS6[DEUS IRAE: mencionado em 2089; vínculo com Hell-Breaker incerto]
  MON6 --- MAR6[Marinha dos EUA: jurisdição anunciada por Stenz]
  M --> JAN6[Janjira]
  B --> ALFA6[ALFA TIME: equipe estabelecida no arco 06]
@@ -493,7 +501,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.4
+## 14. Diagrama de comando das equipes — versão 3.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -547,7 +555,11 @@ flowchart TD
  CON5 --> EMB46[Embaixada permanente: cap 46]
  S --> AL6[ALFA TIME: comando explícito de Slayer no cap 3]
  AL6 --> MC6[Master Chief: núcleo tático]
- AL6 --> TIT6[Titus e Ultramarines]
+ AL6 --> TIT6[Capitão Titus e Ultramarines]
+ AL6 --> CH16[Master Chief: coordenação circunstancial anunciada no cap 16]
+ AL6 --- MONC6[Comitiva Monarca: Serizawa / Graham / Coleman no cap 17]
+ MONC6 --- RUS6[Emma e Mark Russell: especialistas ORCA]
+ BRAV6 --> CONT6[Agente 47 e Sam Fisher: presença confirmada em 2089]
  AL6 --> MAG6[Shirou / Saber / Rin / Archer]
  AL6 --> DV6[Dante / Vergil]
  AL6 --> AUT6[Optimus Bayverse / Bumblebee]
@@ -743,3 +755,7 @@ Final do capítulo 4, capítulos 5–6 e parte do 7. Serizawa interpreta Godzill
 ### Arco 06 — terceira passagem (linhas 361–540)
 
 Final do cap 7, caps 8–10 e parte do 11. Ford exerce liderança circunstancial junto ao sargento Morales e capitão Hampton no cap 9; comando permanente da Bravo e filiação destes dois ainda não confirmados. Sasha Kaidonovsky explicitamente piloto de Cherno Alpha no cap 10. Pelicans UNSC, Chinooks e Black Hawks aparecem em resgate; C-17 da Força Aérea transportam equipes no cap 9, sem comprovação de propriedade Baluarte. Elle permanece no hospital como enfermeira e Sam é evacuado; Golden Gate sofre danos. Stenz contraria alertas de Slayer e Serizawa, evidenciando autonomia e divergência institucional. Godzilla coopera circunstancialmente com Jaegers; MUTO macho morre no cap 11, situação final da fêmea pendente. Continuidade: Ford descrito como único sobrevivente do incidente ferroviário no cap 8, mas Bravo é extraída e reaparece; não inferir morte dos demais. David Armstrong não citado na composição do cap 9, sem confirmação de saída. Para evento: catálogo de aeronaves com distinção de propriedade, homenagem a profissionais de saúde e resgate, exposição histórica da Golden Gate e cooperação entre Titãs e Jaegers. Diagramas mestre 4.1 e comando 3.4. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — quarta passagem (linhas 541–720)
+
+Final do cap 11 e caps 12–17. Ambos os MUTOs do conflito de São Francisco mortos; Godzilla recupera-se e retorna ao oceano, independente. V pilota Pelican UNSC no resgate de Ford; Chief e Bumblebee colaboram. Jaegers e Autobots ajudam sobreviventes; família Brody reunida no estádio. Cap 13 fixa São Francisco em 2084 e Yunnan em 2089. Família Russell: Emma, Mark, Madison e Andrew (falecido em 2084). Emma conclui ORCA, tecnologia fictícia de comunicação com Titãs; Mothra desperta no Templo da Mariposa. Alan Jonah antagonista. Cap 15 identifica Shatterdome Hong Kong como QG da Coalizão; equivalência com Sherrodome a confirmar. World News e protestos evidenciam divergência pública sobre Titãs. Serizawa, Vivienne Graham e Sam Coleman representam Monarca perante Senado no cap 16 e lideram comitiva no cap 17. Titus explicitamente capitão; Chief anuncia coordenação circunstancial da ALFA no cap 16, sem substituir Slayer. Agente 47 e Sam Fisher continuam na Bravo em 2089. DEUS IRAE mencionado em 2089, relação com Hell-Breaker não esclarecida. Mark aceita colaborar por sua família; Serizawa defende equilíbrio ecológico; Price objetivo; Kratos enfatiza responsabilidade familiar. Para evento: cronologia histórica, ciência dos Titãs, memória das famílias, acolhimento civil e diversidade de opiniões; não presumir unanimidade pública. Diagramas mestre 4.2 e comando 3.5. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
