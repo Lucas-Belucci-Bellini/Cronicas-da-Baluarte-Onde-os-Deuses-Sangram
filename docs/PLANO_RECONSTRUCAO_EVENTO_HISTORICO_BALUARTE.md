@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 6.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 6.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -519,7 +519,12 @@ flowchart TD
  PA9 --> SCI9[Programa de 500 cientistas: chegada confirmada cap 3 arco 10]
  TO6 --> SOM10[Setor Sombrio]
  TO6 --> COR10[Grande Cordilheira de Obsidiana]
- SOM10 --- NK10[Nova Kaon: complexo Decepticon independente]
+ SOM10 --- NK10[Nova Kaon: complexo Decepticon independente, destruído cap 12]
+ IMP10 --> MF10[Mosteiros-fortaleza: construção ordenada cap 13]
+ PD10 --- EST10[Conexão imperial estabilizada cap 13]
+ TO6 --> SF10[Setor Fantasma]
+ SF10 --- CC10[Coroa do Caído: complexo Decepticon independente]
+ CC10 --- CS10[Ceifadora Solar: megaestrutura ancestral ficcional]
  NK10 --- NO10[Nemesis-Oca: nome inicial do projeto]
  BN9 --> COM10[Câmara de comunicações]
  BN9 --- PD10[Ponte de Disforia: conexão ficcional]
@@ -654,7 +659,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 5.7
+## 14. Diagrama de comando das equipes — versão 5.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -778,7 +783,12 @@ flowchart TD
  S --- GDC9[Godzilla: guardião do portal principal da Nexus]
  B --- OPBV9[Optimus Bayverse: presença confirmada cap 33]
  OPBV9 --- OPRO9[Optimus Despertar das Feras: recém-chegado, liderança de seu grupo; integração pendente]
- S --- EMP10[Imperador da Humanidade: cooperação institucional]
+ S --- EMP10[Imperador da Humanidade: cooperação institucional e estada duradoura decretada cap 13]
+ CHAR9 --- CA10[Participação aérea confirmada cap 10; comando pendente]
+ CHIEF9 --- TIT10
+ FALL10[The Fallen: autoridade reconhecida por Megatron Bayverse] --- MB10[Megatron Bayverse: líder Decepticon]
+ MB10 --- ST10[Starscream: general]
+ MB10 --- SW10[Shockwave: especialista científico]
  EMP10 --> GUI10[Roboute Guilliman: Primarca dos Ultramarines]
  GUI10 --> UL10[Ultramarines]
  UL10 --> TIT10[Capitão Titus: comando de sua unidade]
@@ -1140,3 +1150,7 @@ Final cap 30 e caps 31–33. Skar King derrotado definitivamente. Kong e Shimo g
 ### Primeira passagem (linhas 1–180)
 
 Caps 1–7 e parte do 8. Nova Kaon é complexo Decepticon independente no Setor Sombrio, projeto inicialmente denominado Nemesis-Oca. Grande Cordilheira de Obsidiana separa território Iwi e Setor Sombrio. Energon Oco é recurso ficcional. Megatron Bayverse e Megatron Beasts são variantes distintas; Dreads Crankcase, Crowbar e Hatchet; Constructicons Scrapper, Mixmaster e Long Haul; Soundwave presente, variante não explicitada. Comandos internos não confirmados. Cap 3 confirma chegada dos cientistas anunciados ao Posto Alpha; não comprova todos os programas anteriores. Kong demonstra prudência, Shimo coopera, ambos comunicam preocupação à Nexus. Dois Optimus presentes; Bayverse identificado explicitamente. Cap 4 Titus coordena contato institucional com Imperium; chegam Imperador da Humanidade, Roboute Guilliman Primarca dos Ultramarines, Custodes e Adeptus Mechanicus. Ponte de Disforia conexão ficcional. Cap 5 explicita Magos Chen Phi-B liderando contingente Mechanicus; Trapper e Ratchet observam colaboração tecnológica. Capelão Ultramarines não nomeado. Imperador questiona consequências de proposta do Magos cap 6; Slayer autoriza, Guilliman demonstra rigidez doutrinária. Cofres de Marte pertencem ao Imperium, não à Baluarte. Magnificat Bellum é unidade imperial nomeada cap 7, não presumir propriedade da Baluarte. Dreadnoughts imperiais distintos da classificação naval de mesmo nome. Cap 8 mostra ruptura de confiança entre Megatrons, desfecho pendente. Para evento: representação diplomática do Imperium, história e engenharia ficcional, participação de Chen Phi-B, Titus e Guilliman como propostas; não presumir integração permanente. Diagramas mestre 6.4 e comando 5.7. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — segunda passagem (linhas 181–360)
+
+Final cap 8 e caps 9–16. Megatron Bayverse abandona Beasts; Beasts morre definitivamente cap 12, apesar de desfecho aparentemente antecipado cap 11. Nova Kaon destruída cap 12. Chief e Titus exercem liderança conjunta circunstancial cap 9; ALFA, BRAVO e CHARLIE presentes, participação aérea Charlie cap 10, comandante permanente desconhecido. Guilliman e Slayer demonstram confiança e cooperação cap 11. Imperador decreta estada duradoura cap 13; Guilliman ordena a Titus preparação de guarnições e mosteiros-fortaleza, conclusão não demonstrada. Conexão dimensional imperial estabilizada. Não inferir anexação política ou subordinação permanente de todo Imperium. The Fallen reconhecido como mestre por Megatron Bayverse cap 14; Starscream general, Shockwave especialista científico cap 16, variante não explicitada. Setor Fantasma, Coroa do Caído e Ceifadora Solar são locais e estruturas ficcionais independentes da Baluarte. Para evento: representação diplomática imperial, história da cooperação, distinção de hierarquias e reconhecimento das equipes. Diagramas mestre 6.5 e comando 5.8. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
