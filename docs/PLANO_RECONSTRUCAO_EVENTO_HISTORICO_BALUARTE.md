@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 5.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 5.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -477,6 +477,11 @@ flowchart TD
  B --> NEU7[Comunicação neural Argent e link digital]
  SK7 --> RU7[Ruínas antigas: evidências de convivência humana com espécie de Kong]
  SK7 --- KONG7[Kong: guardião independente]
+ B --- SK7
+ SK7 --> ADM7[Território declarado por Slayer cap 27; termos administrativos pendentes]
+ SK7 --> MN7[Montanha Negra]
+ CEM7 --> TR7[Túmulo dos Reis]
+ VIG7 --- AT7[Cinco transportes Classe-Atlas presentes no epílogo; nomes pendentes]
  SK7 --> ECO7[Ecossistema pré-histórico e conexão Terra Oca]
  B --> SAT7[Satélites e monitoramento global]
  B --> DN7[Base aérea da Coalizão em Da Nang]
@@ -567,7 +572,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 4.4
+## 14. Diagrama de comando das equipes — versão 4.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -649,6 +654,10 @@ flowchart TD
  EXP7 --- MARLOW7[Hank Marlow: intermediário com Iwi, não subordinado confirmado]
  RANDA7 --- CIENT7[Brooks e San Lin: coordenação científica]
  PACK7 --> MIX7[Equipe mista circunstancial Sky Devils e Bravo: cap 21]
+ PACK7 --- T67[Time 6: recebe ordens de Packard; composição e comando permanente pendentes]
+ OP7 --> AER7[Coordenação circunstancial de unidades aéreas cap 24]
+ EXP7 --> LOG7[Jack Cooper e Ratchet: logística final no epílogo]
+ KG7 --- ADMKG7[Guarda territorial da Ilha da Caveira declarada cap 27]
  MIX7 --- BRAV6
  EXP7 --- HAY7[Samuel Hayden: colaboração de engenharia remota cap 22; cargo permanente pendente]
  EXP7 --- MARLOW7
@@ -918,3 +927,7 @@ Caps 13–17 e início do 18. Base temporária evolui para Base Avançada em des
 ### Arco 07 — quarta passagem (linhas 541–720)
 
 Restante cap 18, caps 19–22 e título cap 23. Rin e Shirou identificam muralha Iwi como ocultação mágica; santuário, Cemitério de Ossos e memória de Gunpei e Marlow associados a 1944. Skull Devil e Devorador de Linhagens são denominações relatadas por Marlow, natureza definitiva pendente. Comunicação neural Argent com link digital de Optimus confirmada como tecnologia ficcional. Packard manifesta intenção de desobedecer e Chapman demonstra preocupação; execução não confirmada neste trecho. Cap 21 Slayer atribui a Packard comando circunstancial de equipe mista Sky Devils/Bravo, não comando permanente da Bravo. Menção a dois soldados leais da Bravo no cap 18 não estabelece dupla filiação permanente. Slayer coordena Jaegers; Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango nomeados; Tacit Ronin não confirmado nesta expedição. Centro de comando holográfico, fundação sintética e estabilização geológica Argent ficcional; Samuel Hayden participa remotamente da engenharia, cargo permanente desconhecido. V descreve ilha como extensão da Fortaleza, não comprova soberania sobre Iwi. Randa, Brooks, V e Marlow contestam consequências ambientais das decisões; Optimus defende equilíbrio, Conrad interpreta responsabilidade de Kong, Gilgamesh demonstra interesse pela história, Slayer alterna cautela e centralização. Para evento: história Iwi com consentimento, exposição de comunicação fictícia, engenharia e memória de Gunpei/Marlow; preservar divergências e autonomia. Diagramas mestre 5.1 e comando 4.4. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 07 — quinta passagem (linhas 721–900)
+
+Caps 23–27 e início do epílogo A Sentinela do Pacífico. Slayer declara Ilha da Caveira território da Baluarte sob guarda de Kong no cap 27; consentimento Iwi, termos políticos e administração permanente não demonstrados. Montanha Negra e Túmulo dos Reis catalogados. Kong comunica intenções por gestos interpretados por Conrad; Packard passa a reconhecer motivações de Kong, sem abandonar postura conflituosa. Chief aponta riscos, Brooks e San Lin mantêm pesquisa, Optimus TF Prime coordena unidades aéreas circunstancialmente no cap 24, Price mantém coordenação 141. Time 6 recebe ordens de Packard, composição e comandante permanente desconhecidos. Jack Cooper e Ratchet coordenam logística final no epílogo. Cinco transportes Classe-Atlas presentes, nomes individuais não informados; não inferir que Vigilante esteja entre eles. Cinco Jaegers nomeados na retirada: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango. Hellwalker pilotado por Slayer, destino no epílogo ainda pendente. Bravo novamente inclui Ford Brody, Sam Fisher, 47 e veteranos ARMA. Grande derrotado no cap 27; distinção entre Skull Devil, Alfa e Grande apresenta ambiguidade nos caps 24–26, não unificar automaticamente. A insubordinação inicialmente pretendida por Packard não está confirmada como ação independente, pois recebe autorização posterior. Para evento: retrospectiva da aliança com Kong, galeria Classe-Atlas, reconhecimento da logística e representação cultural Iwi mediante consentimento. Diagramas mestre 5.2 e comando 4.5. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
