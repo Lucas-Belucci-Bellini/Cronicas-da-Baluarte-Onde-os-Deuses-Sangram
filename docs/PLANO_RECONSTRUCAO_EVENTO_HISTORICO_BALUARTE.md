@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 5.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -465,6 +465,12 @@ flowchart TD
  B --> HW7[Hellwalker: Jaeger pessoal de Slayer, 80 metros]
  SK7 --> VG7[Vale dos Gigantes]
  VG7 --> BO7[Base temporária da expedição]
+ BO7 --> BA7[Base Avançada Baluarte: em desenvolvimento]
+ BA7 --- VIG7
+ BA7 --- AG7[Aliança Global: EUA e Rússia]
+ SK7 --> IWI7[Comunidade Iwi: autonomia preservada]
+ IWI7 --> VILA7[Vila Sagrada e muralha]
+ SK7 --> RU7[Ruínas antigas: evidências de convivência humana com espécie de Kong]
  SK7 --- KONG7[Kong: guardião independente]
  SK7 --> ECO7[Ecossistema pré-histórico e conexão Terra Oca]
  B --> SAT7[Satélites e monitoramento global]
@@ -556,7 +562,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 4.2
+## 14. Diagrama de comando das equipes — versão 4.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -627,7 +633,16 @@ flowchart TD
  EXP7 --- PACK7
  EXP7 --- AL6
  EXP7 --- BRAV6
- EXP7 --> PR7[Price: organização da base temporária no cap 9]
+ EXP7 --> PR7[Price: organização da base temporária e logística]
+ EXP7 --> OP7[Optimus Transformers Prime: comando circunstancial da Base Avançada cap 17]
+ OP7 --- RAT7[Ratchet: variante não explicitada]
+ EXP7 --> TER7[Slayer e Chief: liderança conjunta da expedição terrestre]
+ TER7 --- OB7[Optimus Bayverse e Bumblebee]
+ TER7 --- TF6
+ TER7 --- BRAV6
+ BRAV6 --- ARMA7[Soldados ARMA: presença coletiva no cap 17]
+ EXP7 --- MARLOW7[Hank Marlow: intermediário com Iwi, não subordinado confirmado]
+ RANDA7 --- CIENT7[Brooks e San Lin: coordenação científica]
  EXP7 --- RANDA7
  S --- KG7[Kong: aliado independente]
  EXP7 --- PIL7[Vigilante: piloto UNSC não nomeado]
@@ -885,3 +900,7 @@ Caps 1–6 e início do 7. Ano 2102, 13 anos após 2089. Registro de 1944 de pri
 ### Arco 07 — segunda passagem (linhas 181–360)
 
 Final do cap 7, caps 8–12 e início do 13. Vigilante identificada como transporte Classe-Atlas, capacidade de seis Jaegers principais, piloto UNSC não nomeado. Gipsy Danger, Striker Eureka e Cherno Alpha explicitamente nomeados a bordo; não presumir os demais nomes sem confirmação neste trecho. Hellwalker identificado como Jaeger personalizado de Slayer no cap 10, altura de 80 metros no cap 11; relação com DEUS IRAE, Hell-Breaker e unidade danificada no arco 06 pendente. Vale dos Gigantes e base temporária identificados. Price coordena organização da base no cap 9, sem mudança de comando permanente da 141; Packard permanece líder Sky Devils. Slayer coordena expedição com ALFA e BRAVO. Kong adulto identificado como guardião territorial, cooperação circunstancial sem subordinação. Skullcrawlers e espécime de elite categoria 4 catalogados como fauna antagonista ficcional. A intervenção científica provoca desequilíbrio ambiental; Weaver questiona decisões e reconhece comportamento protetor de Kong; Brooks identifica consequências ecológicas; Slayer revê postura e interrompe intervenção, Conrad demonstra cautela, Packard mantém entusiasmo pelo conflito. Para evento: exposição da Vigilante e Hellwalker, fotografia de Weaver e responsabilidade científica, representação de Kong sem presumir presença física. Diagramas mestre 4.9 e comando 4.2. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 07 — terceira passagem (linhas 361–540)
+
+Caps 13–17 e início do 18. Base temporária evolui para Base Avançada em desenvolvimento; Vigilante realiza transporte logístico, cooperação internacional EUA/Rússia denominada Aliança Global, sem transferência permanente de propriedade demonstrada. Crimson Typhoon também confirmado presente na ilha; Coyote Tango e Tacit Ronin ainda não nomeados neste trecho. Kong coopera com construção por interesse territorial segundo interpretação de Conrad, não subordinado. Cap 17 Slayer designa Optimus Prime versão Transformers Prime para comando circunstancial da base, com Ratchet presente (variante não explicitada); Optimus Bayverse e Bumblebee acompanham expedição terrestre liderada por Slayer e Chief. Price coordena logística e aparece com Soap/Ghost na 141. Bravo inclui Ford Brody, Sam Fisher, 47 e soldados ARMA coletivamente, comandante/vice não identificados. Saber, Dante, Vergil, Kratos, Gordon, V, Shirou, Rin e Gilgamesh presentes na expedição, sem presumir nova filiação permanente. Brooks e San Lin coordenam pesquisa e identificam ruínas; Iwi, Vila Sagrada e muralha com runas reconhecidas por Rin no cap 18. Hank Marlow intermediário respeitado pelos Iwi, não líder formal confirmado. Marlow repete intervalo de 78 anos, incompatível com 1944–2102. Cap 14 anúncio do próximo título diverge do título efetivo do cap 15. Slayer oscila entre postura expansionista e cautela científica; Conrad e Weaver questionam impactos ambientais, Packard insiste no conflito, Marlow enfatiza equilíbrio. Para evento: exposição cultural com autonomia Iwi, arqueologia, logística e distinção das versões de Optimus; não presumir autorização de visitação. Diagramas mestre 5.0 e comando 4.3. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
