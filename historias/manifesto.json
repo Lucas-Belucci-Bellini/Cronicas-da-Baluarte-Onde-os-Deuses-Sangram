@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 9780063,
-      "linhas": 190348,
-      "sha256": "13c56e64eace47333322edf3ef9dba4ca025ea7b65e54322d0215f1fef19f25c",
+      "bytes": 9803708,
+      "linhas": 191086,
+      "sha256": "6b6d652190a8e732db7f4863ef53cc39dc8c00b5809fdb4852e5819d604b284c",
       "partes": [
         {
           "ordem": 0,
@@ -266,9 +266,9 @@
           "titulo": "O Outro Lado",
           "tipo": "texto",
           "linha_inicial": 148050,
-          "linhas": 42299,
-          "bytes": 1196746,
-          "sha256": "daccccb63838fe3463a259a95bdcb81050fe371301c4c8749dbe99b6acf49c89"
+          "linhas": 43037,
+          "bytes": 1220391,
+          "sha256": "ca93bde59485ab7c7a1b226afca702b0f33d80eec4f9a38a5ab30f374c9b0008"
         }
       ]
     },

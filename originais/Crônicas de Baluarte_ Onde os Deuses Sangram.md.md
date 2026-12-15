@@ -188755,6 +188755,137 @@ Deadpool ergueu o próprio copo.
 A praça riu. O evento deixou de ser uma programação e virou uma festa de verdade.
 
 
+
+
+### A largada que ninguém anunciou
+
+O primeiro ronco de motor veio do Setor 2. O segundo respondeu do Setor 6. Quando Rias virou para perguntar se aquilo fazia parte da programação, três carros passaram devagar pela rua interna, escoltados por batedores e seguidos por uma multidão que gritava como se fosse final de campeonato.
+
+**Rias:**
+
+— Isso é a apresentação?
+
+**Deadpool:**
+
+— É a demonstração de aquecimento.
+
+**Price:**
+
+— Não existe demonstração de aquecimento.
+
+**Deadpool:**
+
+— Existe agora.
+
+Slayer apareceu junto ao semáforo da pista fechada. Um carro vermelho parou na linha. Do outro lado, um azul acelerou. Os motores fizeram as janelas vibrarem, mas a pista estava isolada do bairro residencial.
+
+**Slayer:**
+
+— Quem autorizou a largada?
+
+**Mecânica da CHARLIE:**
+
+— Eu. Pista fechada, inspeção concluída, pilotos identificados.
+
+**Slayer:**
+
+— E o público?
+
+**Mecânica:**
+
+— Atrás das barreiras.
+
+Ele conferiu a arquibancada. A fila avançava em ordem e os portões laterais permaneciam livres.
+
+**Slayer:**
+
+— Então faz a largada. Uma volta.
+
+### O semáforo da Baluarte
+
+Deadpool assumiu o microfone. Shockwave controlava as luzes. O amarelo acendeu; os motores subiram de tom. O vermelho segurou os carros por mais três segundos do que o necessário.
+
+**Deadpool:**
+
+— Isso é suspense! Isso é cinema! Isso é o Slayer olhando para mim e dizendo para eu não apertar o botão!
+
+**Slayer:**
+
+— Não aperta.
+
+O verde acendeu. Os carros arrancaram. Não eram veículos comuns: um tinha suspensão adaptada pela CHARLIE, outro carregava placas luminosas do Bumblebee, e um terceiro soltava pequenas nuvens de fumaça colorida que desapareciam antes de tocar o público. A pista dava voltas pelo Setor 9 e retornava à reta principal.
+
+O barulho veio como uma onda. Os vizinhos que tinham escolhido assistir das casas abriram as janelas. Outros vieram para a arquibancada. Rias percebeu que a praça inteira vibrava com os motores.
+
+**Rias:**
+
+— Vocês transformaram a frente da casa numa pista.
+
+**Price:**
+
+— Só a pista fechada.
+
+**Rias:**
+
+— Ainda é uma pista.
+
+**Price:**
+
+— Isso eu não posso negar.
+
+### A equipe entra na brincadeira
+
+A primeira volta terminou sem vencedor oficial: os pilotos cruzaram a linha juntos, como a mecânica tinha combinado. O público vaiou a falta de competição até Deadpool anunciar uma segunda bateria, desta vez por equipes. A CHARLIE alinhou um carro. A FOXTROTT trouxe outro. Dante apareceu com uma máquina vermelha que ninguém lembrava de ter inscrito.
+
+**Mecânica:**
+
+— Esse carro foi inspecionado?
+
+**Dante:**
+
+— Foi inspecionado por mim.
+
+**Slayer:**
+
+— Isso não conta.
+
+A mecânica abriu o capô. Soap apareceu para olhar. Price veio atrás. Em menos de um minuto, seis pessoas discutiam uma mangueira solta, enquanto Dante tentava explicar que “ela sempre faz esse barulho”.
+
+**Mecânica:**
+
+— Você não vai correr até eu terminar.
+
+**Dante:**
+
+— Eu nem disse que ia correr.
+
+**Slayer:**
+
+— Você trouxe um carro para a linha.
+
+Dante deu de ombros. A plateia começou a gritar o nome dele. A mecânica apertou a mangueira, verificou o motor e autorizou apenas uma volta de teste. Dante saiu, completou a pista e voltou fazendo uma reverência.
+
+### O churrasco acompanha os motores
+
+As churrasqueiras funcionavam a poucos setores dali, com telões mostrando a pista. Soap e os cozinheiros serviam carne, pão, queijo e opções para quem não comia carne. Cada vez que os carros passavam, a fila inteira virava para a tela e respondia aos gritos da praça.
+
+**Soap:**
+
+— Eu nunca servi almoço com narração de corrida.
+
+**Deadpool:**
+
+— Está gostando?
+
+**Soap:**
+
+— Estou tentando não queimar a linguiça.
+
+O Slayer pegou uma bandeja e levou até os mecânicos. Rias foi junto. Issei ajudava a recolher copos vazios e ria quando Deadpool errava o nome dos pilotos de propósito.
+
+A festa finalmente parecia o que prometia: uma baderna barulhenta de carros, comida e gente de muitos mundos. E ainda era só o primeiro dia.
+
+
 <!-- fim do capítulo 71 -->
 
 ## Capítulo 72 — A rua começa a dançar
@@ -189007,6 +189138,121 @@ Do outro lado, Deadpool ouviu e já começou a preparar uma manchete. Price conf
 Quando a pausa terminou, a banda retomou com uma música mais lenta. Os moradores mais velhos ocuparam o centro da praça. Sirzechs dançou com Grayfia; Sona aceitou a mão de Saji; Kratos permaneceu sentado, mas Asia sentou ao lado dele. A Baluarte não precisava transformar cada minuto em competição. A noite cresceu justamente porque havia espaço para descansar.
 
 
+
+
+### O racha começa de verdade
+
+No segundo dia, a pista abriu para baterias curtas entre equipes. A palavra “racha” apareceu num cartaz de Deadpool; Sona fez questão de acrescentar logo abaixo: “pista fechada, pilotos inscritos”. O aviso não diminuiu a empolgação. Fez a fila da arquibancada dobrar.
+
+A primeira bateria colocou CHARLIE contra FOXTROTT. A segunda reuniu dois pilotos da Terra Oca. A terceira foi uma brincadeira entre Autobots, com veículos em escala reduzida para que os gigantes pudessem participar sem ocupar a pista inteira.
+
+**Deadpool:**
+
+— Agora sim! Carros, rivalidade, fumaça colorida e uma multidão que sabe onde fica a saída!
+
+**Price:**
+
+— Não grita “rivalidade” perto do Kratos.
+
+Kratos, sentado na arquibancada, ouviu mesmo assim.
+
+**Kratos:**
+
+— Eu não corro.
+
+**Deadpool:**
+
+— Você poderia ser o juiz.
+
+**Kratos:**
+
+— Não.
+
+**Asia:**
+
+— Eu posso ser juíza.
+
+Kratos cedeu a cadeira para ela e foi buscar comida.
+
+### O carro do Deadpool
+
+Deadpool chegou com um veículo rosa coberto por adesivos. A mecânica da CHARLIE deu uma volta ao redor dele, conferiu os pneus e perguntou onde estava o registro.
+
+**Deadpool:**
+
+— O registro está no porta-luvas.
+
+**Mecânica:**
+
+— O porta-luvas está cheio de tacos.
+
+**Deadpool:**
+
+— A documentação está embaixo dos tacos.
+
+A inspeção encontrou buzinas demais, um banco solto e uma placa que dizia “não sou um táxi”. O carro foi recusado até as correções serem feitas. Deadpool protestou no palco, mas levou as ferramentas para a oficina e trabalhou com a mecânica.
+
+**Slayer:**
+
+— Você pode correr quando estiver pronto.
+
+**Deadpool:**
+
+— Eu pensei que você fosse proibir.
+
+**Slayer:**
+
+— Eu proíbo sair da pista. Não participar.
+
+A frase mudou o humor dele. Deadpool trabalhou sem piada por quase vinte minutos. Depois, quando o carro passou, pintou na lateral “aprovado pela CHARLIE”.
+
+### A arquibancada dança
+
+A música do palco acompanhava cada largada. Quando o semáforo ficava vermelho, a banda tocava; quando ficava verde, a praça contava os segundos. Não havia aposta em dinheiro, apenas pontos para equipes e um troféu ridículo em formato de pneu dourado.
+
+Issei ficou com Rias no alto da arquibancada. Sairaorg narrava as curvas como se estivesse comentando uma luta. Koneko contava quantos pilotos olhavam para a bandeira errada.
+
+**Issei:**
+
+— Eu achei que vocês fossem só organizar churrasco.
+
+**Rias:**
+
+— Isso também é churrasco. Só tem motores no meio.
+
+### A bateria de exibição
+
+No fim da tarde, Dante finalmente entrou na bateria. O carro dele passou com fumaça azul e música alta, mas diminuiu antes da curva e terminou em terceiro. Ele aceitou o resultado até saber que o troféu tinha ido para a CHARLIE.
+
+**Dante:**
+
+— O júri foi comprado.
+
+**Mecânica:**
+
+— Eu sou o júri.
+
+**Dante:**
+
+— Exatamente.
+
+O Slayer entregou a ele um prato de churrasco.
+
+**Slayer:**
+
+— Você terminou a prova.
+
+**Dante:**
+
+— Isso foi elogio?
+
+**Slayer:**
+
+— Foi.
+
+Dante aceitou o prato como se fosse um prêmio. O público pediu mais uma bateria. A equipe concordou depois de verificar a pista, e a noite terminou com uma última corrida iluminada pelos painéis da Baluarte.
+
+
 <!-- fim do capítulo 72 -->
 
 ## Capítulo 73 — A oficina ganha plateia
@@ -189237,6 +189483,101 @@ Issei ficou perto do Slayer, olhando o trabalho.
 Quando a equipe confirmou que o veículo estava seguro, o Slayer agradeceu aos técnicos. A demonstração ficou para o dia seguinte. Deadpool anunciou a pausa sem exagerar e, por uma vez, não tentou transformar a situação em piada.
 
 
+
+
+### A pista vira oficina
+
+No terceiro dia, a programação foi invertida: primeiro a tunagem, depois as corridas. Os visitantes podiam acompanhar os mecânicos e escolher uma equipe para apoiar. A oficina ficou tão cheia que abriram as portas laterais e montaram bancadas extras na praça.
+
+A CHARLIE explicava suspensão; a FOXTROTT cuidava de motores; a ECHO mostrava sistemas elétricos; Shockwave monitorava o semáforo e os limites da pista. Deadpool passava de bancada em bancada, fazendo perguntas que começavam úteis e terminavam em ideias absurdas.
+
+**Deadpool:**
+
+— E se a buzina tocar uma música diferente para cada curva?
+
+**Shockwave:**
+
+— O condutor precisa ouvir os avisos.
+
+**Deadpool:**
+
+— Então só uma musiquinha.
+
+**Slayer:**
+
+— Não.
+
+### Issei tenta tunar
+
+A mecânica deixou Issei ajudar a trocar as rodas de um carro de demonstração. Kiba segurava o manual. Sairaorg ficou encarregado de não deixar Deadpool “ajudar”. Issei trabalhou devagar e conferiu cada etapa antes de apertar a última porca.
+
+**Mecânica:**
+
+— Boa. Agora marca a posição e chama alguém para conferir.
+
+**Issei:**
+
+— Eu achei que precisava fazer tudo sozinho.
+
+**Slayer:**
+
+— Um carro não sabe quem apertou a peça. Só sabe se ela está segura.
+
+**Issei:**
+
+— Isso serve para mais coisas do que carro.
+
+**Slayer:**
+
+— Serve.
+
+Rias acompanhava do outro lado da bancada. Quando Issei terminou, a equipe inspecionou a roda e aprovou o trabalho. Ele ficou mais feliz com aquilo do que com o passeio de carro do dia anterior.
+
+### A corrida de aparência
+
+À tarde, houve um desfile de carros personalizados. A regra era simples: não importava potência, só criatividade. Um veículo da KILO tinha uma pintura que mudava de cor; um da CHARLIE parecia uma churrasqueira ambulante, embora estivesse vazio; o carro rosa de Deadpool agora tinha buzina normal e documentos no porta-luvas.
+
+O público votou com fichas coloridas. As crianças escolheram um carrinho pequeno decorado como a Infinity. Deadpool ficou em segundo e declarou que a votação tinha “favorecido a nave”.
+
+**Rias:**
+
+— A nave é mais bonita.
+
+**Deadpool:**
+
+— Isso não ajuda meu recurso.
+
+### A largada de Issei
+
+Issei pediu para participar de uma volta de demonstração. A mecânica confirmou o carro, a pista e o cinto. O Slayer repetiu as condições.
+
+**Slayer:**
+
+— Uma volta. Sem ultrapassar. Se o sinal fechar, você para.
+
+**Issei:**
+
+— Entendi.
+
+Rias ficou na arquibancada. O carro de Issei saiu atrás dos outros, seguiu as marcas e parou no semáforo vermelho mesmo com a pista livre. A multidão vaiou brincando. Quando o sinal ficou verde, ele completou a volta e cruzou a linha sob aplausos.
+
+Ao descer, ele procurou primeiro a Rias. Depois olhou para o Slayer.
+
+**Slayer:**
+
+— Boa volta.
+
+**Issei:**
+
+— Sem contar.
+
+**Slayer:**
+
+— Sem contar.
+
+Deadpool colocou uma medalha de papel no pescoço dele. A Baluarte inteira comemorou como se Issei tivesse vencido o campeonato.
+
+
 <!-- fim do capítulo 73 -->
 
 ## Capítulo 74 — O bairro acorda
@@ -189395,6 +189736,61 @@ Slayer ficou na roda. Quando lhe perguntaram se ele pretendia permanecer, respon
 — Enquanto a equipe estiver aqui, vou cuidar para que este lugar continue seguro.
 
 A moradora que tinha perguntado sobre reclamações assentiu. A promessa era limitada, mas concreta.
+
+
+
+
+### Os pequenos também correm
+
+O quarto dia reservou a pista menor para carrinhos elétricos. As crianças escolhiam equipes, criavam bandeiras e davam nomes aos veículos. O Optimus montou uma arquibancada com caixas vazias; os pais sentaram no chão para acompanhar.
+
+A corrida tinha largada por semáforo, curvas largas e uma linha de chegada feita de fita colorida. Koneko ficou como juíza. Deadpool tentou inscrever um carrinho sem piloto, alegando que o veículo era “autônomo e emocionalmente preparado”.
+
+**Koneko:**
+
+— Precisa ter uma criança inscrita.
+
+**Deadpool:**
+
+— Posso ser criança por cinco minutos?
+
+**Koneko:**
+
+— Não.
+
+### Rias no banco do passageiro
+
+Issei ganhou uma bateria de demonstração com a Rias no banco ao lado. A mecânica acompanhou o percurso. O carro percorreu a pista devagar, parou no sinal vermelho e esperou o verde. Issei fez a curva sem acelerar demais.
+
+**Rias:**
+
+— Você está mais concentrado do que quando luta.
+
+**Issei:**
+
+— No carro, não tem armadura para me salvar.
+
+**Mecânica:**
+
+— Tem cinto, freio e uma equipe olhando. Mas você ainda precisa dirigir com atenção.
+
+Na chegada, Issei perguntou se Rias tinha gostado. Ela disse que sim e admitiu que tinha segurado o apoio do banco na curva.
+
+### O desfile dos moradores
+
+À tarde, os moradores levaram seus próprios carros para uma exposição parada. Alguns estavam velhos, outros tinham sido restaurados pela oficina. Cada pessoa contou uma memória ligada ao veículo. Um homem mostrou a caminhonete que usava para levar a família em viagens; uma mulher trouxe a moto que herdara da irmã.
+
+O Slayer ouviu todas as histórias. Deadpool, que tinha chegado para narrar, baixou o microfone e deixou que cada dono falasse.
+
+**Morador:**
+
+— O carro não é rápido. Mas me trouxe até aqui.
+
+**Slayer:**
+
+— Então fez o que precisava.
+
+O aplauso foi maior do que para os veículos mais caros.
 
 
 <!-- fim do capítulo 74 -->
@@ -189599,6 +189995,61 @@ Quando a programação terminou, o Slayer ajudou a desmontar o suporte do microf
 Price pegou a outra ponta. Deadpool apareceu com uma caixa de cabos e começou a enrolar todos ao contrário. O trabalho levou mais tempo, mas terminou com todos rindo.
 
 
+
+
+### Batalha de bandas e motores
+
+No quinto dia, o palco recebeu uma disputa musical entre bandas, enquanto a pista fazia baterias curtas em horários alternados. A regra do evento era que os motores ficavam desligados durante as apresentações acústicas. Deadpool tentou sincronizar a bateria dos carros com a música; Shockwave recusou a ideia até provar que os sistemas estavam separados.
+
+**Shockwave:**
+
+— A sincronização não interfere no semáforo.
+
+**Slayer:**
+
+— E se perder sinal?
+
+**Shockwave:**
+
+— A pista fecha.
+
+**Slayer:**
+
+— Testa antes.
+
+### O Slayer dá a largada
+
+Depois de três testes, o Slayer aceitou acionar o semáforo de uma bateria. A plateia pediu que ele contasse. Ele ficou parado diante do painel.
+
+**Deadpool:**
+
+— Três! Dois! Um!
+
+**Slayer:**
+
+— Verde.
+
+A luz mudou. Os carros arrancaram e a praça respondeu com um rugido de aplausos. O Slayer assistiu à volta completa sem sair do posto. Quando terminou, Deadpool tentou entrevistá-lo.
+
+**Deadpool:**
+
+— Como se sente depois de dar a largada mais importante do multiverso?
+
+**Slayer:**
+
+— Normal.
+
+**Deadpool:**
+
+— Eu sabia que você ia dizer isso.
+
+### A música depois da corrida
+
+O show começou quando os carros voltaram ao estacionamento. Rias e Sona subiram ao palco com a banda local para uma música. Issei ficou perto da frente, cantando errado e sem vergonha. O Price bateu palmas no ritmo; Kratos continuou sentado, mas Asia viu os dedos dele acompanhando a melodia.
+
+O evento tinha duas velocidades: pista e descanso. A equipe alternava as duas para que o barulho fosse parte da festa sem engolir todo o bairro.
+
+
 <!-- fim do capítulo 75 -->
 
 ## Capítulo 76 — A noite dos portais
@@ -189765,6 +190216,63 @@ Rias acompanhou a pessoa até a saída, enquanto Deadpool levou a caixa de prese
 Ele não respondeu, mas ficou até o fim da música.
 
 
+
+
+### Visitantes pelo portal
+
+No sexto dia, os portais trouxeram novos convidados e peças para as oficinas. Cada grupo atravessava em horário marcado, passava pela recepção e recebia pulseiras. Deadpool fazia a locução. Sona conferia a lista. O Slayer cumprimentava quem chegava.
+
+**Visitante:**
+
+— Disseram que vocês têm corrida.
+
+**Slayer:**
+
+— Temos pista fechada.
+
+**Visitante:**
+
+— E corrida na rua?
+
+**Slayer:**
+
+— Não.
+
+Deadpool apareceu ao lado.
+
+**Deadpool:**
+
+— Mas temos churrasco.
+
+### Uma largada interdimensional
+
+A atração do dia reuniu carros de mundos diferentes numa bateria de exibição. Os veículos tinham designs que ninguém reconheceria na Terra: rodas flutuantes, motores silenciosos, carroceria orgânica e um modelo que parecia feito de cristal. Todos passaram pela inspeção da CHARLIE e correram na pista fechada.
+
+Rias observou um dos carros virar uma curva sem tocar o chão.
+
+**Rias:**
+
+— Isso ainda conta como carro?
+
+**Mecânica:**
+
+— Tem volante, freio e piloto. Para mim, conta.
+
+**Issei:**
+
+— Quero ver o Slayer dirigir um desses.
+
+**Slayer:**
+
+— Não.
+
+### A recepção continua
+
+Um grupo chegou atrasado e encontrou a última bateria começando. Em vez de atravessar a multidão, foi conduzido à arquibancada por Kiba. Rias conversou com os convidados sobre o Submundo; Price explicou a logística dos setores. O festival juntava mundos sem transformar ninguém em atração.
+
+À noite, a banda convidada tocou enquanto os mecânicos desmontavam as peças de demonstração. O portal fechou no horário e o setor voltou ao silêncio.
+
+
 <!-- fim do capítulo 76 -->
 
 ## Capítulo 77 — O dia em que tudo quase atrasou
@@ -189911,6 +190419,51 @@ Issei olhou para o mapa. O comandante estava indo para o lado oposto. Mesmo assi
 Deadpool pediu desculpas a Sona por ignorar o cronograma. Disse que queria que ninguém tivesse um minuto vazio e tinha confundido “mais atrações” com “melhor evento”. Sona aceitou e pediu que ele ajudasse a divulgar a pausa da tarde.
 
 Ele fez o anúncio sem piada. O público descansou, os voluntários comeram e a praça voltou mais animada depois. O erro não acabou com o evento; mudou a maneira como a equipe organizava o próximo dia.
+
+
+
+
+### A rua fica cheia
+
+No sétimo dia, os visitantes se aglomeraram perto da pista. As entradas continuavam abertas, mas o fluxo ficou lento. Os semáforos de serviço seguraram a chegada de veículos e Price pediu que a banda reduzisse o volume enquanto Sona reorganizava a fila.
+
+Deadpool apareceu com um cone laranja na cabeça, alegando ser o “cone-chefe”. O Slayer tirou o cone e colocou-o no chão, onde devia ficar.
+
+**Deadpool:**
+
+— Eu estava sinalizando minha autoridade.
+
+**Slayer:**
+
+— Sinaliza com palavras.
+
+### A pista interrompida
+
+Uma luz de alerta acendeu num dos carros antes da largada. A equipe interrompeu a bateria, e a multidão soltou um “aaah” coletivo. A mecânica explicou o motivo no microfone; ninguém vaiou. Os pilotos esperaram enquanto a CHARLIE verificava o veículo.
+
+**Issei:**
+
+— A festa não ficou parada.
+
+**Slayer:**
+
+— Tem outras coisas acontecendo.
+
+A oficina colocou uma demonstração de tunagem no palco lateral. Os carros que estavam prontos fizeram uma volta mais tarde. O carro com alerta ficou no galpão até a inspeção terminar.
+
+### Deadpool organiza a fila
+
+Sona entregou a Deadpool um colete refletivo e um mapa. Ele direcionou os visitantes sem inventar atalhos e ainda ajudou uma família a encontrar a área de descanso. Ao final, devolveu o mapa sem uma piada escrita no verso.
+
+**Price:**
+
+— Está aprendendo.
+
+**Deadpool:**
+
+— Não conta para ninguém.
+
+A multidão dispersou por setores, e a pista reabriu quando a equipe técnica autorizou. A noite terminou mais tarde, mas dentro do horário combinado.
 
 
 <!-- fim do capítulo 77 -->
@@ -190105,6 +190658,65 @@ Quando chegou a vez dele, o Slayer falou da primeira equipe que confiou nele sem
 Price não desviou o olhar. O silêncio depois da frase não era pesado; deu espaço para as palavras ficarem. Deadpool não fez piada.
 
 
+
+
+### A churrascada dos setores
+
+No oitavo dia, cada setor montou uma churrasqueira ou uma mesa de pratos. O cheiro de carne se misturou ao de pão, queijo, legumes e sobremesas. Havia filas separadas para as grelhas e mapas indicando onde encontrar cada comida. Deadpool circulava com uma bandeja como se fosse um repórter de gastronomia.
+
+**Deadpool:**
+
+— Setor 3: costela. Setor 5: espetinho. Setor 8: sobremesa. Setor 9: eu não sei, mas tem um portal para buscar mais.
+
+**Price:**
+
+— O portal não é serviço de entrega.
+
+**Deadpool:**
+
+— Ainda.
+
+### Corrida antes do jantar
+
+A última bateria da tarde colocou equipes mistas: piloto, mecânico e navegador de setores diferentes. Cada carro completava voltas e parava nos pontos de sinalização. O objetivo era coordenação, e não velocidade pura. Issei ficou na equipe com Sairaorg e a mecânica da CHARLIE.
+
+**Sairaorg:**
+
+— Você navega.
+
+**Issei:**
+
+— Eu?
+
+**Mecânica:**
+
+— Você conhece o percurso. Avise a curva e o semáforo.
+
+Issei deu as instruções no rádio. A equipe terminou em segundo lugar, mas foi a única que parou exatamente na área marcada para trocar o navegador. A mecânica chamou isso de vitória técnica.
+
+### A mesa de Kratos
+
+Kratos cuidou da grelha principal. Asia servia e organizava as porções. Quando a fila ficou grande, o Slayer assumiu uma tábua e ajudou a cortar. Kratos olhou para ele.
+
+**Kratos:**
+
+— Segure firme.
+
+**Slayer:**
+
+— Eu sei.
+
+**Kratos:**
+
+— Então corte.
+
+Os dois trabalharam em silêncio por alguns minutos. Depois Soap chegou com mais pão e contou uma história longa sobre a primeira vez em que queimou um jantar. Kratos disse que a carne dele estava melhor. Soap aceitou como elogio.
+
+### A noite no pátio
+
+Depois das corridas, as equipes sentaram juntas. Música, comida e provocações se misturaram. Deadpool foi eleito “pior fiscal de filas” e recebeu um troféu em forma de cone. Ele aceitou com orgulho.
+
+
 <!-- fim do capítulo 78 -->
 
 ## Capítulo 79 — A noite mais alta
@@ -190261,6 +190873,43 @@ Deadpool subiu ao palco, olhou a praça cheia e esqueceu a piada que preparara.
 A música começou. O Slayer ficou no meio dos convidados, não no portão.
 
 
+
+
+### Preparativos para a corrida final
+
+O nono dia começou com a pista fechada para inspeção. A final aconteceria à noite, com equipes escolhidas entre os convidados. Os carros foram revisados, os pneus conferidos e cada piloto passou pelo briefing. A praça preparava um desfile de lanternas para depois da corrida.
+
+Rias ajudou a separar os assentos. Issei ficou com a equipe de apoio, organizando os mapas. Slayer passou por cada box e perguntou se alguém tinha dúvidas. Não era uma ordem disfarçada; queria saber se todos estavam prontos.
+
+### O receio dos moradores
+
+Um morador pediu para conversar com Slayer. Disse que gostava do evento, mas temia que a corrida final fosse barulhenta demais. O comandante ouviu sem interromper e explicou o horário, as barreiras e a orientação das caixas de som.
+
+**Slayer:**
+
+— Se passar do limite, você fala com o plantão. A gente reduz ou para.
+
+O morador decidiu ficar para assistir.
+
+### A noite mais alta
+
+As lanternas foram distribuídas ao redor da praça. Deadpool anunciou a final; Price explicou as equipes; Sona confirmou as regras. A corrida teria duas voltas, sem contato entre os veículos. A plateia escolheu uma equipe favorita e começou a cantar nomes.
+
+O Slayer ficou junto ao semáforo. Rias o chamou para assistir com ela, mas ele mostrou o painel.
+
+**Slayer:**
+
+— Eu dou a largada e depois vou para a arquibancada.
+
+**Rias:**
+
+— Vou cobrar.
+
+**Slayer:**
+
+— Eu sei.
+
+
 <!-- fim do capítulo 79 -->
 
 ## Capítulo 80 — O Evento Histórico Parte 3
@@ -190343,6 +190992,95 @@ Deadpool apareceu com uma caixa de camisetas “Evento Histórico Parte 3”.
 — Eu acredito no futuro.
 
 A praça ficou quieta, mas os nove setores agora tinham rostos, vozes e lembranças. A Baluarte tinha chegado para ficar e, por uma vez, o bairro não precisou ser reconstruído depois do evento.
+
+
+
+
+### A grande volta das nove quadras
+
+A noite final não teria uma pista única. A equipe organizou um circuito fechado que passava pelas áreas técnicas dos nove setores, sem cruzar ruas abertas nem entradas de casas. Havia semáforos em cada trecho, fiscais nos pontos de mudança e veículos de apoio seguindo a corrida. As churrasqueiras continuavam funcionando na praça central, onde telas mostravam o percurso.
+
+A largada reuniu os carros mais queridos pelo público: o azul da CHARLIE, o carro rosa de Deadpool, o veículo compacto dos moradores e dois modelos interdimensionais. A bateria não premiava apenas quem cruzasse primeiro: pontos eram dados por precisão, coordenação e respeito aos sinais.
+
+Deadpool narrava como se o mundo inteiro estivesse assistindo.
+
+**Deadpool:**
+
+— O carro rosa vem por fora! A CHARLIE segura a curva! O veículo dos moradores está parado no vermelho— e corretamente! Isso também é espetáculo!
+
+**Price:**
+
+— Você está narrando um semáforo.
+
+**Deadpool:**
+
+— O semáforo merece.
+
+### Issei e Rias na arquibancada
+
+Rias e Issei assistiam ao lado de Sairaorg. Cada vez que o circuito aparecia na tela, o público gritava como se os carros estivessem passando pela praça. Quando o carro da CHARLIE precisou parar por causa de uma leitura, o Slayer pediu atualização pelo rádio e aguardou. A equipe confirmou que o piloto estava bem e a corrida continuou sem ele, conforme combinado.
+
+**Issei:**
+
+— Você não tentou mandar parar tudo.
+
+**Slayer:**
+
+— O carro estava seguro e o piloto pediu para a bateria continuar.
+
+**Rias:**
+
+— Você deixou os outros decidirem.
+
+**Slayer:**
+
+— Eles conhecem o que estão fazendo.
+
+Issei sorriu. O Slayer finalmente se sentou na arquibancada depois que a equipe de controle assumiu o painel.
+
+### A linha de chegada
+
+O carro rosa venceu a prova de criatividade; a CHARLIE ganhou o prêmio de coordenação; a equipe dos moradores recebeu o troféu de precisão. Deadpool tentou contestar o resultado, mas foi vaiado até aceitar o cone dourado de consolação.
+
+As lanternas subiram sobre a praça. O portal da Infinity abriu para a última visita da noite. A música começou assim que os motores foram desligados.
+
+### Depois da baderna
+
+O bairro levou horas para voltar ao silêncio. As equipes recolheram barreiras e cones. Os moradores levaram pratos para casa. Rias encontrou o Slayer sentado no degrau, cansado, com um desenho de carro feito por uma criança.
+
+**Rias:**
+
+— Então? Foi o evento histórico?
+
+**Slayer:**
+
+— Foi uma baderna.
+
+**Rias:**
+
+— Isso não responde.
+
+**Slayer:**
+
+— Foi nossa baderna.
+
+Deadpool apareceu com camisetas e um troféu de semáforo.
+
+**Deadpool:**
+
+— Parte 3 encerrada!
+
+O Price olhou a rua cheia de carros estacionados, mesas vazias e marcas coloridas no asfalto fechado.
+
+**Price:**
+
+— E sem precisar reconstruir nada.
+
+**Slayer:**
+
+— A gente melhora o próximo.
+
+Rias olhou para Issei. Ele já estava perguntando quando seria o próximo. A Baluarte tinha conseguido transformar nove setores numa festa de motores, comida e caos compartilhado.
 
 
 <!-- fim do capítulo 80 -->
