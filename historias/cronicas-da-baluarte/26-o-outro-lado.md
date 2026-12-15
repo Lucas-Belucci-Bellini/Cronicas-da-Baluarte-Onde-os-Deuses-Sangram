@@ -38249,3 +38249,533 @@ O comandante olhou para o horizonte. A carta de Sirzechs estava guardada dentro 
 O Submundo ficava para trás. A amizade, as promessas e os problemas não.
 
 <!-- fim do capítulo 60 -->
+
+## Capítulo 61 — De volta ao bairro
+
+### A chegada
+
+A Infinity reapareceu acima das nuvens pouco antes do amanhecer. Não desceu sobre a cidade. Seguiu o protocolo discreto de sempre: altura segura, camuflagem ativa e transporte pequeno para levar os convidados até o ponto de desembarque.
+
+O Slayer ficou na ponte enquanto o Price conferia a lista da equipe. O Submundo tinha ficado para trás, mas a viagem não apagava o que acontecera lá. O capacete do comandante ainda trazia riscos das garras do Fenrir.
+
+**Price:**
+
+— Todo mundo voltou inteiro.
+
+**Slayer:**
+
+— Esse era o objetivo.
+
+**Price:**
+
+— E agora?
+
+**Slayer:**
+
+— Agora a gente descansa.
+
+O Soap surgiu na ponte carregando uma caixa de ferramentas e uma sacola de pão de queijo.
+
+**Soap:**
+
+— O descanso começa depois que eu deixar isso na oficina.
+
+**Price:**
+
+— Você trouxe ferramenta para casa?
+
+**Soap:**
+
+— Eu trouxe a caixa errada.
+
+O Slayer olhou para a sacola.
+
+**Slayer:**
+
+— Essa está certa.
+
+**Soap:**
+
+— Finalmente alguém reconhece meu trabalho.
+
+O transporte desceu até o terreno próximo à casa do Slayer. A equipe esperava uma recepção normal: alguns moradores acordados, a garagem aberta e talvez Deadpool já procurando comida. Em vez disso, encontraram placas novas nas esquinas, cones de trânsito que não pertenciam à prefeitura e uma rua inteira bloqueada por caminhões de manutenção.
+
+### Um bairro muito grande
+
+O Price conferiu o mapa no comunicador.
+
+**Price:**
+
+— A rua está certa. O número está certo. O mapa diz que estas quadras também são nossas.
+
+**Slayer:**
+
+— “Nossas” como?
+
+**Hajime:**
+
+— Compra registrada, imóveis vinculados à holding da Baluarte e três terrenos que foram doados para expansão logística. O registro foi atualizado durante a nossa ausência.
+
+**Soap:**
+
+— Isso parece uma coisa que você devia saber antes de voltar.
+
+**Hajime:**
+
+— Eu estava ocupado mantendo a nave no ar.
+
+O Slayer olhou para as casas. Algumas tinham fachadas familiares; outras estavam sendo reformadas. Um portão novo ligava dois terrenos. Mais adiante, uma oficina ocupava a esquina onde antes havia um galpão vazio.
+
+**Price:**
+
+— Quantas quadras?
+
+Shockwave conferiu o mapa e ampliou a área.
+
+**Shockwave:**
+
+— Nove bairros, usando esta residência como ponto de referência. A propriedade principal fica a uma quadra da casa de Issei Hyoudou.
+
+O Slayer virou o capacete.
+
+**Slayer:**
+
+— Quem autorizou isso?
+
+**Shockwave:**
+
+— O conselho administrativo, há onze meses. O senhor assinou a autorização geral para expansão residencial e suporte a equipes.
+
+**Slayer:**
+
+— Eu autorizei suporte. Não uma cidade.
+
+**Hajime:**
+
+— No papel, ainda é suporte.
+
+Do outro lado da rua, Deadpool saiu de uma casa com uma tigela de cereal, vestindo um robe que tinha “síndico honorário” bordado nas costas.
+
+**Deadpool:**
+
+— Bem-vindos de volta! Enquanto vocês negociavam com os deuses, eu negociei com o cartório. O bairro precisava de uma administração competente.
+
+**Price:**
+
+— Você não negociou com cartório nenhum.
+
+**Deadpool:**
+
+— Correto. Eu negociei com o funcionário do cartório, que é diferente e muito mais fácil de subornar com pão de queijo.
+
+**Slayer:**
+
+— Você comprou nove bairros?
+
+**Deadpool:**
+
+— Eu? Não. A Baluarte comprou. Eu só escolhi as cortinas.
+
+**Slayer:**
+
+— Quem administra?
+
+**Deadpool:**
+
+— Price, no papel. Eu, na prática. E o Shockwave, se alguém perguntar pelos semáforos.
+
+**Shockwave:**
+
+— Ainda não existem semáforos.
+
+Deadpool abriu um sorriso por baixo da máscara.
+
+**Deadpool:**
+
+— Ainda.
+
+### A casa ao lado
+
+Issei descobriu que a nave tinha voltado pelo barulho do caminhão estacionando perto da casa. Saiu de casa com o cabelo amassado e uma camiseta do time da escola. A Rias veio logo atrás, ainda com uma mala da viagem.
+
+**Issei:**
+
+— Vocês voltaram!
+
+**Price:**
+
+— Voltamos.
+
+**Issei:**
+
+— E por que tem um guindaste na rua?
+
+**Deadpool:**
+
+— Decoração.
+
+**Rias:**
+
+— Isso é uma resposta preocupante.
+
+O Slayer aproximou-se de Issei. Não houve continência, nem cerimônia. Só um aperto de mão firme.
+
+**Slayer:**
+
+— Como foi a volta?
+
+**Issei:**
+
+— Curta. A Rias dormiu no transporte. Eu fiquei olhando a nave pela janela.
+
+**Slayer:**
+
+— Descansa hoje.
+
+**Issei:**
+
+— E amanhã?
+
+**Slayer:**
+
+— Amanhã também, se o Deadpool não tiver transformado a rua numa pista.
+
+Deadpool ergueu a colher.
+
+**Deadpool:**
+
+— Nenhuma promessa.
+
+Do outro lado, um funcionário pregou uma placa nova numa esquina. A Rias leu o nome e franziu a testa: “Distrito Residencial Baluarte — Setor 4”.
+
+**Rias:**
+
+— Setor quatro? Quantos setores existem?
+
+**Hajime:**
+
+— Quatro neste lado da avenida. Cinco do outro.
+
+**Issei:**
+
+— Vocês compraram nove bairros e moram do lado da minha casa?
+
+**Deadpool:**
+
+— O acaso tem um senso de humor excelente.
+
+O Slayer olhou a placa, a oficina, os caminhões e os moradores começando a sair para ver a movimentação.
+
+**Slayer:**
+
+— Reunião no pátio. Hoje. Todo mundo que autorizou isso vai explicar o plano.
+
+**Deadpool:**
+
+— Posso levar a ata?
+
+**Price:**
+
+— Você vai escrever a ata.
+
+**Deadpool:**
+
+— Então vou precisar de uma caneta que não exploda.
+
+### O portão
+
+Naquela noite, Rias e Issei voltaram para casa. A equipe não os seguiu, mas o Slayer ficou junto ao portão, acompanhando a rua quieta. A propriedade da Baluarte ficava quase ao lado da casa de Issei; as janelas ainda estavam apagadas.
+
+O Price parou perto dele.
+
+**Price:**
+
+— Você autorizou a expansão.
+
+**Slayer:**
+
+— Eu sei.
+
+**Price:**
+
+— Não sabia que tinha crescido tanto.
+
+**Slayer:**
+
+— Não sabia.
+
+**Price:**
+
+— Vai cancelar?
+
+O Slayer olhou para a rua. Um morador cumprimentou Soap. Duas crianças passaram de bicicleta perto da oficina. Na casa de Issei, a luz da cozinha acendeu.
+
+**Slayer:**
+
+— Não. Vou descobrir o que construíram antes de decidir o que fazer.
+
+Price assentiu. Ao longe, um motor acelerou por um segundo e morreu.
+
+**Slayer:**
+
+— Deadpool.
+
+**Price:**
+
+— Ele disse que não ia fazer nada hoje.
+
+**Slayer:**
+
+— Foi por isso que eu perguntei.
+
+O portão da oficina fechou. Atrás dele, alguém riu. O bairro dormiu sem saber que a Baluarte já começava a preparar mais uma ideia histórica.
+
+<!-- fim do capítulo 61 -->
+
+## Capítulo 62 — Nove bairros e uma planilha
+
+### A reunião de emergência
+
+Às nove da manhã, o pátio central ficou cheio. Price colocou uma mesa dobrável no meio e espalhou mapas, contratos e plantas. Slayer chegou com uma caneca de café. Deadpool chegou com um microfone e uma faixa improvisada: “Bem-vindos ao condomínio mais armado do multiverso”.
+
+**Price:**
+
+— Tira a faixa.
+
+**Deadpool:**
+
+— Ela é parte da identidade visual.
+
+**Slayer:**
+
+— Tira.
+
+Deadpool enrolou a faixa no pescoço. O Slayer puxou uma cadeira e sentou. A equipe fez o mesmo. Pela primeira vez desde a volta, ninguém falava de Loki, Fenrir ou diplomacia. O problema era uma vizinhança que cresceu sem que seu comandante visse.
+
+**Hajime:**
+
+— A expansão foi aprovada para moradia, oficina, depósito, refeitório, clínica e alojamento temporário. A administração comprou os imóveis ao longo de onze meses.
+
+**Rias:**
+
+— Por que perto da casa do Issei?
+
+Deadpool levantou a mão.
+
+**Deadpool:**
+
+— Porque alguém queria que a equipe ficasse perto dos aliados locais, tivesse acesso rápido à escola e pudesse abrir um portal sem atravessar a cidade. E porque o preço era bom.
+
+**Slayer:**
+
+— Quem foi esse alguém?
+
+Deadpool baixou a mão.
+
+**Deadpool:**
+
+— Eu estava tentando parecer útil.
+
+**Price:**
+
+— Foi o setor de logística. A localização foi aprovada pela Rias, pelo Sirzechs e pelo conselho da Baluarte, depois da primeira visita ao mundo humano.
+
+**Rias:**
+
+— Eu aprovei alojamento e uma base de apoio. Não um bairro inteiro.
+
+**Hajime:**
+
+— No documento, a área está dividida em nove zonas residenciais, não em nove bairros.
+
+**Deadpool:**
+
+— No mapa da prefeitura, são nove bairros. A prefeitura é que escolheu a palavra.
+
+**Slayer:**
+
+— Próximo ponto. O que já está construído?
+
+Shockwave abriu o mapa. A oficina de tunagem ocupava o Setor 2. O Setor 3 tinha um refeitório e um pátio coberto. O Setor 5 era uma área verde com churrasqueiras autorizadas. O Setor 7 receberia alojamentos para equipes em trânsito. O Setor 9, ainda vazio, tinha uma plataforma de transporte com espaço para abrir portais.
+
+**Rias:**
+
+— Churrasqueiras autorizadas?
+
+**Soap:**
+
+— Quer dizer que alguém pediu licença.
+
+**Price:**
+
+— Quer dizer que a licença está numa pasta. Não que alguém possa cozinhar em qualquer lugar.
+
+Deadpool apontou para uma área no mapa.
+
+**Deadpool:**
+
+— Aqui vai o mercado. Aqui o palco. Aqui o setor de manutenção. Aqui a pista—
+
+**Price:**
+
+— Não existe pista.
+
+**Deadpool:**
+
+— Ainda não.
+
+O Slayer fechou a caneca na mão.
+
+**Slayer:**
+
+— Sem corrida na rua. Sem bebida para menores. Sem explosivo. Sem portal aberto para lugar sem autorização. Nenhum evento sem plano de evacuação e sem aprovação dos moradores.
+
+**Deadpool:**
+
+— Posso colocar essas regras no cartaz?
+
+**Slayer:**
+
+— Pode colocar na testa.
+
+### Visita guiada, mais ou menos
+
+Rias propôs conhecer os setores antes de discutir o que podia ser usado. Issei, Sona, Kiba e Akeno acompanharam a equipe. O Slayer foi com Price. Deadpool assumiu o papel de guia até Price tomar o mapa da mão dele.
+
+O primeiro setor era uma rua residencial simples. As casas tinham fachadas diferentes e pequenos jardins. Algumas famílias da equipe já moravam ali. A segunda quadra tinha uma oficina limpa, com elevadores automotivos, ferramentas presas às paredes e carros cobertos por lona.
+
+**Issei:**
+
+— Vocês têm uma oficina inteira aqui?
+
+**Mecânica da CHARLIE:**
+
+— Para manutenção dos veículos de apoio. Ninguém vai mexer no seu carro sem pedir.
+
+**Issei:**
+
+— Eu nem tenho carro.
+
+**Deadpool:**
+
+— Ainda.
+
+**Rias:**
+
+— Wade.
+
+**Deadpool:**
+
+— Retirei a sugestão.
+
+No Setor 3, Soap testava uma churrasqueira nova. A fumaça subia por um exaustor. O cheiro de carne trouxe metade da equipe para o pátio.
+
+**Soap:**
+
+— Teste de segurança.
+
+**Price:**
+
+— Você está testando a marinada.
+
+**Soap:**
+
+— A segurança da marinada.
+
+O Slayer pegou um pedaço, provou e olhou para Soap.
+
+**Slayer:**
+
+— Falta sal.
+
+**Soap:**
+
+— Sabia que você vinha pela comida.
+
+Mais adiante, Rias encontrou uma casa vazia em frente à propriedade principal. A placa dizia “apoio a convidados”. Ela olhou de uma casa à outra, calculando a distância até sua própria residência.
+
+**Rias:**
+
+— Se vocês precisarem de ajuda, dá para atravessar a rua.
+
+**Slayer:**
+
+— Esse era o plano.
+
+**Rias:**
+
+— E se a gente precisar de vocês?
+
+**Slayer:**
+
+— Também dá para atravessar a rua.
+
+Issei abriu um sorriso.
+
+**Issei:**
+
+— Então agora somos vizinhos oficiais?
+
+**Price:**
+
+— Parece que sim.
+
+**Issei:**
+
+— A Rias vai ter que começar a reclamar do barulho na reunião de condomínio.
+
+**Slayer:**
+
+— Pode reclamar comigo.
+
+**Rias:**
+
+— Vou guardar essa promessa.
+
+### Uma placa grande demais
+
+No fim do passeio, descobriram que Deadpool tinha mandado instalar uma placa luminosa na entrada do Setor 1. Ela dizia: “BAIRRO DA BALUARTE — ENTRE POR SUA CONTA E RISCO”.
+
+**Slayer:**
+
+— Tira.
+
+**Deadpool:**
+
+— Mas é informativa.
+
+**Price:**
+
+— É uma ameaça para os vizinhos.
+
+**Deadpool:**
+
+— Então: “Bairro da Baluarte — vizinhos, tragam sobremesa”.
+
+**Rias:**
+
+— Essa é melhor.
+
+O Slayer olhou para ela.
+
+**Rias:**
+
+— O aviso podia ser simpático. Os moradores não têm culpa de vocês serem discretos como uma invasão.
+
+**Slayer:**
+
+— Troca a placa. Sem armas, caveiras ou referências a risco.
+
+**Deadpool:**
+
+— Vou colocar um desenho de churrasqueira.
+
+**Price:**
+
+— Pergunta aos moradores primeiro.
+
+Deadpool apontou para o mapa, fingindo anotar. Rias e Sona ficaram encarregadas de reunir os moradores e revisar as regras locais. Issei se ofereceu para ajudar a distribuir avisos. Slayer aprovou, desde que ele não transformasse isso em treino.
+
+Naquela noite, a equipe comeu no pátio. Nada de festa. Só uma refeição longa, histórias da viagem e o primeiro encontro de vizinhos. O bairro ainda não parecia uma cidade, mas já tinha o som de uma: portas abrindo, gente chamando de uma janela para outra, crianças correndo até a quadra e Price pedindo que Soap apagasse a churrasqueira antes de sair.
+
+<!-- fim do capítulo 62 -->
