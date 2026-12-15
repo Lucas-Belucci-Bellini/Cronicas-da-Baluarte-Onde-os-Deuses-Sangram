@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 5.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 5.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -499,7 +499,10 @@ flowchart TD
  NX8 --> GT8[Garagem dos Titãs: manutenção]
  NX8 --> JJ8[Jardim de Jia: área protegida]
  NX8 --> RP8[Rede de portais naturais e artificiais ficcionais]
- NX8 --- BE8
+ NX8 --> BE8
+ NX8 --> VH8[Vilas e setor habitacional: epílogo]
+ RP8 --- QS8[QG da superfície: conexão operacional confirmada]
+ BE8 --> CC8[Centro de comando integrado ao Nexo no epílogo]
  B --> DI8[DIES IRAE: Jaeger sobrenatural de 160 metros]
  KEEP8 --> INF8[Centro de comando e refeitório]
  KEEP8 --- EN8
@@ -609,7 +612,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 5.0
+## 14. Diagrama de comando das equipes — versão 5.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -719,6 +722,8 @@ flowchart TD
  NXC8 --> RIN8[Rin Tohsaka: liderança dos magos na construção]
  NXC8 --- PES8[Gordon Freeman e Hermann Gottlieb: pesquisa de portais]
  NXC8 --- KG7
+ KG7 --- KPOS8[Rei da Terra Oca, guardião do portal e braço direito de Slayer: cap 11; patente formal não indicada]
+ NXC8 --- MONRES8[Jia e sobreviventes da Monarca: residentes protegidos]
  NXC8 --- OP8
  S --> DIC8[DIES IRAE: fusão neural com Slayer e suporte VEGA]
  AL6 --- OP8[Optimus: líder dos Autobots; variante não identificada]
@@ -1026,3 +1031,7 @@ Caps 5–7 e início do 8. Slayer’s Keep é nome explícito da Base Avançada 
 ### Arco 08 — quarta passagem (linhas 541–720)
 
 Restante cap 8, caps 9–10 e parte cap 11. DIES IRAE explicitamente materializado como Jaeger sobrenatural de 160 metros, armadura negra com detalhes vermelhos, fusão neural com Slayer e suporte VEGA. Relação com DEUS IRAE, Hellwalker e Hell-Breaker pendente. Cap 10 menciona escotilha apesar da fusão neural cap 8; registrar sem reconciliar. Mechagodzilla derrotado em cooperação de Kong, Godzilla e Slayer; cap 9 anuncia fim da consciência de Ghidorah, cap 10 descreve persistência e encerramento definitivo. Gipsy Danger e Striker Eureka colaboram na proteção da cidade. Kong convida Slayer à Terra Oca; Godzilla retorna ao mar. Cap 10 Protocolo de Fundação estabelece novo HQ em platô da Terra Oca com Bastilha Estelar, engenharia Night City, UNSC e magos liderados por Rin. Cap 11 Projeto Coração de Gaia e Nexo de Ferro explicitamente Quartel-General Central, rede fictícia de portais naturais e artificiais pesquisada por Gordon Freeman e Hermann Gottlieb. Setor Alfa: treinamento por Chief e Price, não equivale automaticamente à Equipe ALFA; Garagem dos Titãs: manutenção de seis Jaegers e Autobots; Jardim de Jia: área protegida para Jia e sobreviventes da Monarca. Kong circula livremente, aliado territorial, descrição figurada como general não prova cargo formal. Relação física entre Slayer’s Keep e Nexo de Ferro não explicitada; não presumir identidade. Autoridade sobre Hong Kong declarada por Slayer cap 9, termos administrativos pendentes. Para evento: HQ Terra Oca e rede de portais confirmados, conexão pública específica com 27 quarteirões ainda proposta; exposição histórica DIES IRAE e engenharia, preservar privacidade do Jardim de Jia. Diagramas mestre 5.7 e comando 5.0. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 08 — quinta passagem e encerramento (linha 721 até o fim)
+
+Final cap 11 e cap 12, epílogo Sentinelas do Abismo. Kong explicitamente Rei da Terra Oca, guardião do portal e braço direito de Slayer; não inferir patente formal, vice-comando geral ou autoridade sobre todas as equipes. Explora livremente seu reino, demonstra pertencimento e vínculo com Jia. Bastilha Estelar integrada à Base Nexo como centro de comando; vilas e setor habitacional estabelecidos; rede fictícia de portais declarada 100% operacional, conectando diretamente Terra Oca ao QG da superfície. Relação exata entre QG da superfície e Base Central do Pacífico permanece pendente. Bumblebee e Ratchet colaboram no monitoramento dos Titãs; variante de Optimus não esclarecida. Chief informa situação geral, sem novo cargo permanente. Godzilla repousa no oceano; Kong mantém autonomia. Bandeira institucional presente. Para evento: conexão entre HQ subterrâneo e superfície confirmada, portal específico dos 27 quarteirões e visitação pública permanecem propostas; preservar privacidade residencial e autonomia de Kong. Consulta 901–1080 vazia, arco 08 concluído editorialmente. Diagramas mestre 5.8 e comando 5.1. Próximo arco 09. Nenhum original ou configuração Vercel alterado.
