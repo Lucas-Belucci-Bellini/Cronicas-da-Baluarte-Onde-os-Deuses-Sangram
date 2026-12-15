@@ -174474,3 +174474,2487 @@ Os dois olharam para cima. Para o casco escuro de vinte e seis quilômetros.
 Lá dentro, de pé na janela grande, de costas para tudo, alguém continuava olhando para baixo.
 
 <!-- fim do capítulo 50 -->
+
+## Capítulo 51 — Zeus e Kratos
+
+### O palácio
+
+A festa grande das famílias foi no palácio de Lúcifer, na capital, e durava cinco noites.
+
+Era assim desde antes de o Sirzechs nascer. Cinco noites de salão aberto, de música, de comida, de conversa de gente velha em varandas, de gente jovem dançando no meio. Naquele ano, tinha sido adiada um mês por causa de uma coisa no céu. E, naquele ano, pela primeira vez em muitos séculos, tinha convidados de fora.
+
+Os deuses.
+
+O convite tinha sido do Sirzechs, para falar de paz entre as facções. Mas todo mundo no Submundo sabia por que eles tinham aceitado tão rápido. Não era pela paz. Era pela nave.
+
+A Infinity tinha saído do vale Gremory naquela manhã e atravessado o céu roxo devagar, durante seis horas, até parar em cima da capital. Ficou ali, parada, a vinte e seis quilômetros de casco, fazendo sombra sobre o palácio, sobre as praças, sobre os telhados. As pessoas da capital passaram o dia inteiro na rua, olhando para cima.
+
+Às oito da noite, as portas do salão grande abriram.
+
+Era o maior salão que a Rias já tinha visto. Maior que o do hotel da festa dos jovens. Maior que o do castelo do pai dela. Um salão de pedra preta e ouro, com um teto tão alto que os lustres pareciam estrelas, e colunas em fileira dos dois lados, e uma escadaria no fundo que subia para uma área elevada, separada do resto por uma balaustrada de mármore.
+
+A área dos deuses.
+
+Era lá que eles ficavam. Lá em cima. Olhando o salão de baixo.
+
+### Os convidados de cima
+
+A Rias contou quando eles chegaram. Não conseguiu evitar. Era o mesmo jeito dela de contar sessenta e oito pessoas saindo de uma casa pequena.
+
+O primeiro foi um velho. De barba branca, comprida. De chapéu largo. De tapa-olho. Com uma lança na mão, que ele usava como bengala, e uma moça de cabelo prateado, de armadura leve, andando atrás dele com cara de quem já tinha pedido para ele andar mais rápido umas cem vezes.
+
+**Azazel (baixinho, do lado da Rias):**
+
+— Odin. O pai de todos dos nórdicos. A moça é a guarda-costas dele. Uma valquíria.
+
+Depois vieram outros. Deuses que a Rias conhecia de nome e de livro, e que nunca tinha visto. Uma mulher alta, de pele escura e olhos dourados, que ninguém conseguia olhar por muito tempo. Dois irmãos, um de cabeça de chacal, outro de cabeça de falcão. Uma velha de cabelo branco, quieta, que sentou num canto da área de cima e não falou com ninguém.
+
+E, por último, o maior.
+
+Ele entrou pela porta principal, não pela dos deuses. Fez questão. Um homem enorme, mais alto que qualquer um no salão, de barba branca e cheia, de cabelo branco e comprido, de peito largo, com uma túnica branca e dourada e um cinto de ouro. Ele andava rindo. Rindo alto, de alguma coisa que só ele sabia. E, quando ele passava, o ar estalava. Pequenos estalos, como quando a gente tira um suéter no escuro. Faíscas.
+
+**Azazel:**
+
+— Zeus. Do Olimpo. Ele sempre entra pela porta da frente. Ele gosta de ser visto.
+
+O Zeus subiu a escadaria do fundo em quatro passos e foi para a área dos deuses. Pegou uma taça. Virou para o salão. E olhou para baixo, rindo.
+
+Até ver.
+
+### O olhar
+
+A Baluarte tinha entrado meia hora antes.
+
+De uniforme escuro, de gala. A 141 inteira. A ALFA inteira. O Arthur e a TANGO. As outras equipes, as que cabiam. O Dante de casaco vermelho, porque se recusou a pôr outro. A Rory de vestido preto, com a alabarda encostada numa coluna, de novo. O Optimus não cabia no salão e tinha ficado na praça, do lado de fora, com o Bumblebee, olhando pelas janelas altas, com metade da capital em volta dele tirando foto.
+
+E o Slayer.
+
+O Slayer tinha descido. Como tinha prometido.
+
+Ele entrou por último. Sozinho. Andando devagar, com aquele barulho fundo de metal em metal, pelo meio do salão, que abriu caminho sem ninguém mandar, como o hangar tinha aberto. Não foi para a mesa da Baluarte. Foi para o pé da escadaria do fundo. E parou ali, de costas para a parede, do lado da balaustrada de mármore. Perto da área dos deuses. Onde dava para ver tudo.
+
+Do mesmo jeito que tinha ficado na porta do refeitório.
+
+O Kratos estava do outro lado do salão, perto da mesa da comida, sozinho, de braços cruzados, com as Lâminas do Caos presas nas costas pelas correntes. Ninguém tinha conseguido fazer ele deixar as lâminas na nave. O Price tinha tentado. O Kratos tinha olhado para o Price. O Price tinha desistido.
+
+O Zeus olhou para baixo. Para o salão. Para a mesa da comida.
+
+E parou de rir.
+
+O Kratos levantou a cabeça.
+
+Os dois se olharam.
+
+Não foi rápido. Não foi um segundo. Foi um olhar comprido, parado, de um lado do salão para o outro, por cima da cabeça de quinhentas pessoas. E o salão inteiro sentiu. Ninguém soube explicar depois como. A música de cordas desafinou sozinha. Uma taça rachou na mão de um nobre. As faíscas em volta do Zeus ficaram mais fortes, mais brancas, e subiram pela barba dele. A tatuagem vermelha no rosto do Kratos parecia mais vermelha.
+
+O Kratos descruzou os braços.
+
+A mão direita subiu, devagar, para trás do ombro. Para o cabo de uma das lâminas.
+
+O Zeus pôs a taça na balaustrada.
+
+O Issei, perto da Rias, sentiu o Ddraig se encolher tanto dentro do braço que doeu.
+
+**Ddraig (só para ele):**
+
+*Parceiro. Se aqueles dois brigarem aqui, não sobra o palácio.*
+
+**Issei (baixinho):**
+
+— Ele... ele conhece o Zeus?
+
+**Ddraig:**
+
+*Ele conhece um Zeus. Não esse. Mas para ele não faz diferença.*
+
+A mão do Kratos fechou no cabo. A corrente fez um barulho pequeno, de elo raspando em elo.
+
+E uma voz funda, seca, que vinha do pé da escadaria, encheu o salão inteiro.
+
+**Slayer:**
+
+— Kratos.
+
+O Kratos não virou. Mas parou.
+
+**Slayer:**
+
+— Esse não é o mesmo Olimpo.
+
+Silêncio.
+
+**Slayer:**
+
+— Não precisa matar todos os deuses, que nem você fez no seu mundo.
+
+O salão inteiro ouviu. Os nobres ouviram. Os jovens demônios ouviram. Os deuses na área de cima ouviram. A mulher de olhos dourados virou a cabeça devagar para a mesa da comida. O Odin, de chapéu largo, tirou a mão da lança. A valquíria de cabelo prateado ficou branca.
+
+*Todos os deuses.*
+
+O Kratos ficou parado. A mão no cabo. Os olhos no Zeus. Um tempo comprido. Comprido demais.
+
+Depois, muito devagar, a mão soltou o cabo. Desceu. Voltou para o lado do corpo.
+
+O Kratos não tirou os olhos do Zeus. Mas guardou as lâminas.
+
+**Kratos:**
+
+— Esse aí ri demais.
+
+**Slayer:**
+
+— Eu sei.
+
+**Kratos:**
+
+— O meu também ria.
+
+**Slayer:**
+
+— Eu sei.
+
+O Kratos virou as costas para a escadaria. Pegou um prato da mesa da comida. E começou a comer, como se nada tivesse acontecido.
+
+Lá em cima, o Zeus continuou olhando para ele mais um tempo. Depois pegou a taça de volta. A mão dele tremia. Um pouco. Quase nada. Mas a Rias, que contava tudo, viu.
+
+E, num canto da área dos deuses, encostado numa coluna, um homem de cabelo comprido, de roupa escura e elegante, com um sorriso fino no rosto, tinha visto tudo também. Ele não estava com medo. Estava interessado.
+
+**Azazel (bem baixinho):**
+
+— Loki.
+
+**Rias:**
+
+— Quem?
+
+**Azazel:**
+
+— Um deus nórdico. Da mesma casa do Odin. O que sorri quando os outros ficam quietos.
+
+A Rias olhou para o homem do sorriso fino. O homem do sorriso fino olhou para o pé da escadaria. Para a armadura verde-escura, encostada na parede. E sorriu mais.
+
+### Depois do olhar
+
+A música voltou devagar. As conversas voltaram devagar. O salão foi esquecendo, do jeito que salões esquecem, de pouquinho em pouquinho.
+
+O Sirzechs atravessou o salão até o pé da escadaria. Parou do lado do Slayer.
+
+**Sirzechs:**
+
+— Obrigado.
+
+**Slayer:**
+
+— Ele não ia.
+
+**Sirzechs:**
+
+— Ele estava com a mão na espada.
+
+**Slayer:**
+
+— Ele sempre está com a mão na espada. Ele não ia. Mas o outro não sabia. Alguém tinha que dizer em voz alta, para o outro ouvir.
+
+O Sirzechs olhou para cima. Para o Zeus, que agora ria de novo, mais alto que antes, alto demais.
+
+**Sirzechs:**
+
+— "Todos os deuses." É verdade?
+
+O Slayer não respondeu.
+
+**Sirzechs:**
+
+— Você vai ficar aqui a noite toda?
+
+**Slayer:**
+
+— As cinco noites.
+
+**Sirzechs:**
+
+— Perto deles.
+
+**Slayer:**
+
+— Perto deles.
+
+**Sirzechs:**
+
+— Por causa do Kratos?
+
+O capacete virou um pouco. Não para o Kratos. Para a coluna do canto da área dos deuses. Para o homem do sorriso fino.
+
+**Slayer:**
+
+— Não.
+
+O Sirzechs seguiu o olhar. Viu o Loki. Ficou quieto.
+
+**Sirzechs:**
+
+— Entendi.
+
+**Slayer:**
+
+— Vai dançar com a sua mulher. Ela está esperando faz dez minutos.
+
+O Sirzechs olhou para trás. A esposa dele estava perto de uma coluna, com o Millicas pela mão, olhando para ele com uma cara que ele conhecia muito bem.
+
+**Sirzechs:**
+
+— Você viu isso daqui?
+
+**Slayer:**
+
+— Eu vejo tudo daqui. É por isso que eu fico aqui.
+
+### O que o Ddraig disse
+
+Mais tarde, num canto do salão, longe da música, o Issei sentou numa cadeira com um prato de comida no colo que ele não estava comendo.
+
+**Ddraig:**
+
+*Parceiro.*
+
+**Issei:**
+
+— Hum.
+
+**Ddraig:**
+
+*Você viu aquilo. O careca. O velho dos raios. Se aqueles dois brigassem, você ia fazer o quê?*
+
+O Issei pensou.
+
+**Issei:**
+
+— Ia chamar a armadura. Ia contar até dez. Ia ficar na frente da Buchou.
+
+**Ddraig:**
+
+*Até dez.*
+
+**Issei:**
+
+— É o que eu consigo.
+
+**Ddraig:**
+
+*Em dez segundos, aquele careca corta um palácio no meio. O velho dos raios queima uma cidade. Dez segundos é muito, parceiro.*
+
+O Issei olhou para a mão esquerda. Para a joia verde.
+
+**Issei:**
+
+— O Vali não conta.
+
+**Ddraig:**
+
+*Não. O Branco entra e sai da armadura quando quer. Como quem veste um casaco. Ele não espera. Ele decide, e está lá.*
+
+**Issei:**
+
+— Como ele faz isso?
+
+**Ddraig:**
+
+*Treino. Talento. E ele não tem medo da armadura. Você tem.*
+
+O Issei ficou quieto.
+
+**Issei:**
+
+— Eu não tenho medo.
+
+**Ddraig:**
+
+*Tem. Na floresta, você teve. Você ganhou a armadura porque quis proteger a gatinha. Foi bonito. Mas, quando ela veio, você ficou com medo dela. Do tamanho dela. Do que ela pedia. Eu senti.*
+
+O Issei não respondeu.
+
+**Ddraig:**
+
+*São cinco noites de festa, parceiro. Cinco noites com deuses lá em cima e um sorriso que eu não gosto no canto. Eu quero que, até o fim, você consiga chamar a armadura sem contar. Sem esperar. Igual ao Branco.*
+
+**Issei:**
+
+— Em cinco dias?
+
+**Ddraig:**
+
+*Você aprendeu a ficar em pé na frente de um Lorde Fênix em dez. Cinco é mais do que o suficiente.*
+
+O Issei olhou para o salão. Para a Rias, dançando com o Kiba, porque o Kiba tinha pedido. Para a Koneko, comendo com a Shea. Para a armadura verde-escura no pé da escadaria, encostada na parede, olhando tudo.
+
+**Issei:**
+
+— Tá. Amanhã.
+
+**Ddraig:**
+
+*Amanhã de manhã. Antes da festa. Eu já falei com o caído.*
+
+**Issei:**
+
+— Você falou com o Azazel?
+
+**Ddraig:**
+
+*Ele está esperando por isso faz um mês.*
+
+<!-- fim do capítulo 51 -->
+
+## Capítulo 52 — A Baluarte se enturma
+
+### O primeiro treino
+
+O Azazel marcou o treino num pátio de pedra atrás do palácio, às seis da manhã, quando a festa ainda dormia.
+
+O Issei chegou de olho inchado. O Azazel chegou de café na mão. E o Tannin chegou pelo céu, enorme, e pousou no muro do pátio, que rachou.
+
+**Azazel:**
+
+— Regra um. Chama a armadura.
+
+O Issei chamou. Levantou a mão esquerda. A joia acendeu.
+
+**Boosted Gear:**
+
+— *Boost.*
+
+**Issei:**
+
+— Um... dois... três...
+
+**Azazel:**
+
+— Não. Para. Não conta.
+
+**Issei:**
+
+— Mas precisa contar.
+
+**Azazel:**
+
+— Precisa para você. O Branco não conta. Você conta porque acha que precisa. Para de achar.
+
+O Issei parou de contar. A joia apagou. Nada aconteceu.
+
+**Azazel:**
+
+— De novo.
+
+Ele tentou de novo. E de novo. Vinte vezes. Trinta. Em todas, quando ele parava de contar, a joia apagava. Quando ele contava, a armadura vinha, no fim da contagem, e caía em cima dele como um prédio, e ele ficava de joelho, sem ar, e ela sumia logo depois.
+
+Na trigésima vez, ele ficou deitado na pedra, de cara para o céu roxo.
+
+**Issei:**
+
+— Não dá.
+
+**Tannin (do muro):**
+
+— Dá. Só não deu ainda.
+
+**Issei:**
+
+— Qual a diferença?
+
+**Tannin:**
+
+— Quatro dias. Ontem era cinco.
+
+### O segundo dia de festa
+
+Naquela noite, a Baluarte desceu de novo para o palácio. E, na segunda noite, alguma coisa mudou.
+
+Na primeira noite, eles tinham ficado juntos. Numa ponta do salão. Perto das mesas deles. Educados, quietos, olhando. Como visita em casa estranha.
+
+Na segunda, eles se espalharam.
+
+Foi o Soap quem começou, claro. Às nove e dez, ele atravessou o salão até uma mesa de jovens demônios da família Glasya-Labolas, a do rapaz que tinha perguntado da arma na festa dos jovens, sentou sem pedir, tirou o baralho do bolso e disse que ia ensinar um jogo chamado truco. Às nove e meia, a mesa tinha onze pessoas. Às dez, tinha duas mesas juntas. Às dez e meia, um velho nobre de monóculo, que tinha passado a primeira noite inteira olhando a Baluarte com cara de quem sente cheiro ruim, estava sentado na ponta, gritando "truco!" e batendo a carta na mesa.
+
+**Soap:**
+
+— Seis, senhor! Seis!
+
+**Nobre de monóculo:**
+
+— O que é seis?!
+
+**Soap:**
+
+— É quando o senhor perde mais!
+
+O Dante achou o bar. O bar do palácio de Lúcifer, que tinha garrafas de coisas que não existiam em nenhum outro mundo, e um barman velho, de colete preto, que não sorria fazia trezentos anos. Às onze, o barman estava sorrindo. Às onze e meia, estava ensinando o Dante a fazer uma bebida do Submundo que mudava de cor. À meia-noite, o Dante estava ensinando o barman a fazer sundae.
+
+A Rory dançou. Com todo mundo. Com o Itami, que não sabia dançar. Com um Maou, o Falbium, que acordou da poltrona dele só para isso e depois voltou a dormir. Com uma moça da família Agares, a da festa dos jovens, que perguntou de novo onde ela tinha comprado o vestido. Com a alabarda, sozinha, no meio do salão, girando, enquanto um círculo de demônios jovens batia palma em volta.
+
+A Shea e a Koneko foram expulsas da mesa de sobremesas às onze e quinze. Pelo chef do palácio. Que, às onze e vinte, trouxe mais sobremesa, pessoalmente, para elas comerem na mesa da Baluarte, porque nunca tinha visto ninguém comer a torta de fruta roxa dele com tanta vontade.
+
+O Leo carregou mesas. Ninguém pediu. Ele viu os criados do palácio carregando e foi ajudar. Às dez, metade dos criados chamava ele pelo nome.
+
+O Arthur e a Tessia conversaram a noite inteira com uma família de demônios do sul, que tinha terras perto de uma floresta, e que queria saber como eram as florestas de elfos. A Sylvie dormiu no ombro de uma menina pequena dessa família, que pediu para segurar o dragão e não largou mais.
+
+E o Anos achou os velhos.
+
+Os mesmos da reunião. Os do balcão em meia-lua. Ele subiu na varanda deles, sentou na balaustrada, de pernas cruzadas, de uniforme da Kuoh, e começou a conversar sobre como governar demônios. Às onze, três velhos estavam furiosos com ele. À meia-noite, os três estavam anotando o que ele dizia.
+
+A Rias andava pelo salão de mesa em mesa, e em cada mesa tinha alguém da Baluarte, e em cada mesa alguém do Submundo rindo, ou discutindo, ou perguntando. E ela pensou no refeitório do convés seis, na festa que ninguém marcou. No caos. Era o mesmo caos. Só que agora era na casa dela.
+
+**Rias (para o Price, perto da janela):**
+
+— Eles estão invadindo a festa.
+
+**Price:**
+
+— Estão se enturmando.
+
+**Rias:**
+
+— Qual a diferença?
+
+**Price:**
+
+— Na invasão, ninguém ri.
+
+### O pé da escadaria
+
+O Slayer não se espalhou.
+
+Ficou no pé da escadaria, encostado na parede, do lado da balaustrada de mármore. A noite inteira. Do mesmo jeito que na primeira.
+
+Os deuses passavam perto dele quando desciam para pegar comida, ou quando subiam de volta. E todos olhavam. Alguns de lado. Alguns direto. A mulher de olhos dourados parou na frente dele uma vez, olhou para o visor um tempo comprido e foi embora sem dizer nada. O irmão de cabeça de chacal cheirou o ar perto dele e fez uma careta. A velha quieta do canto nem olhou. Mas, quando passou, inclinou a cabeça.
+
+O Odin desceu às onze. De chapéu largo, de lança-bengala, com a valquíria de cabelo prateado atrás. Parou na frente do Slayer.
+
+**Odin:**
+
+— Você é o que mandou o careca guardar as espadas.
+
+**Slayer:**
+
+— Mandei.
+
+**Odin:**
+
+— Ele é do Olimpo de algum lugar.
+
+**Slayer:**
+
+— Era.
+
+O Odin olhou para ele com o olho bom. Um olhar velho, cansado, esperto.
+
+**Odin:**
+
+— E você? É de algum lugar?
+
+**Slayer:**
+
+— Era.
+
+**Odin:**
+
+— E agora?
+
+**Slayer:**
+
+— Agora eu sou daqui.
+
+**Odin:**
+
+— Daqui da festa?
+
+**Slayer:**
+
+— Daqui da escada.
+
+O Odin riu. Uma risada de velho, rouca, de verdade.
+
+**Odin:**
+
+— Gostei. Rossweisse, eu gostei dele.
+
+**Rossweisse:**
+
+— O senhor gosta de todo mundo que não deixa o senhor beber demais.
+
+**Odin:**
+
+— Ele não disse nada sobre beber.
+
+**Rossweisse:**
+
+— Ainda.
+
+O Odin subiu a escada de volta, rindo. A valquíria foi atrás. Antes de subir o último degrau, ela olhou para trás, para a armadura. E para o canto da área dos deuses. Para a coluna onde o Loki estava encostado.
+
+Ela tinha visto também.
+
+O Loki não tinha descido nenhuma vez naquela noite. Ficou lá em cima, na coluna, com uma taça que não bebia, olhando. Às vezes para o Kratos. Às vezes para o Zeus. Às vezes para o salão, para o caos, para a Baluarte espalhada por todas as mesas.
+
+E, quase sempre, para o pé da escadaria.
+
+Às duas da manhã, quando a festa começou a acabar, o Loki desceu. Passou do lado do Slayer. Bem do lado. Perto demais. E falou baixo, sem parar de andar.
+
+**Loki:**
+
+— Bonita armadura.
+
+O Slayer não respondeu.
+
+**Loki:**
+
+— Eu gosto de coisas que os outros têm medo de tocar.
+
+E foi embora, pela porta dos deuses, sem olhar para trás.
+
+O Slayer ficou parado. Imóvel. Mas a mão direita dele, solta do lado do corpo, fechou. Devagar. E ficou fechada até a última luz do salão apagar.
+
+<!-- fim do capítulo 52 -->
+
+## Capítulo 53 — A área dos deuses
+
+### O segundo treino
+
+Na manhã do terceiro dia, o Azazel não foi ao pátio.
+
+Quem estava lá, às seis, sentado no muro rachado, era o Arthur. Com a Sylvie no ombro. E o Tannin deitado do lado de fora, com a cabeça por cima do muro.
+
+**Issei:**
+
+— Cadê o Azazel?
+
+**Arthur:**
+
+— Dormindo. Ele ficou até as quatro discutindo com o Ajuka e o Shockwave. Ele me pediu para vir no lugar dele.
+
+**Issei:**
+
+— Você sabe usar Sacred Gear?
+
+**Arthur:**
+
+— Não. Mas eu sei usar uma coisa que mora dentro da gente e que a gente não escolheu.
+
+Ele desceu do muro. Sentou na pedra, de pernas cruzadas, na frente do Issei.
+
+**Arthur:**
+
+— No meu mundo, a magia vem de um núcleo. Aqui, no peito. Quando eu era criança, eu forçava o núcleo. Empurrava. Achava que, se empurrasse mais forte, ele ia dar mais. Ele dava. E depois me cobrava. Eu passei dias de cama por isso.
+
+**Issei:**
+
+— É igual à contagem.
+
+**Arthur:**
+
+— É igual. Você empurra dez vezes e ele te dá a armadura e cobra o corpo. O Vali não empurra. Ele chama. São coisas diferentes.
+
+**Issei:**
+
+— Como se chama sem empurrar?
+
+O Arthur olhou para a Sylvie. A Sylvie olhou para o Issei. E a voz dela entrou na cabeça dele. Clara. Antiga.
+
+*Você fala com o seu dragão o dia inteiro. Você briga com ele. Você ri com ele. Mas, quando chama a armadura, você para de falar com ele e começa a dar ordem. Ele não gosta de ordem.*
+
+O Issei piscou.
+
+**Issei:**
+
+— Ela... ela falou comigo.
+
+**Arthur:**
+
+— Ela fala com quem precisa ouvir.
+
+**Ddraig (alto, da joia):**
+
+— A pequena tem razão, parceiro. Eu não gosto de ordem.
+
+**Issei:**
+
+— Você nunca disse isso!
+
+**Ddraig:**
+
+— Você nunca perguntou.
+
+O Issei fechou os olhos. Não contou. Não empurrou. Pensou no Ddraig. No jeito dele de falar. No "parceiro". No dia em que ele disse "ele gosta de você" no poço dos Jaegers.
+
+**Issei (baixinho):**
+
+— Ddraig. Vem comigo.
+
+A joia acendeu.
+
+Não veio a armadura inteira. Veio o braço. Só o braço esquerdo, vermelho, até o ombro. Sem contagem. Sem peso. E ficou.
+
+O Issei abriu os olhos. Olhou para o braço. O Tannin levantou a cabeça do muro.
+
+**Tannin:**
+
+— Ah.
+
+**Arthur:**
+
+— É um começo.
+
+O braço sumiu um minuto depois. Mas o Issei não caiu de joelho.
+
+### A terceira noite
+
+Na terceira noite, o salão já esperava a Baluarte.
+
+Não com medo. Com mesa guardada. O chef tinha separado uma torta de fruta roxa para a Koneko e a Shea. O barman tinha preparado o lugar do Dante no balcão. O nobre de monóculo estava sentado na mesa do truco antes das oito, embaralhando sozinho, esperando o Soap.
+
+E, na área dos deuses, alguma coisa tinha mudado também.
+
+Eles desciam mais. Na primeira noite, tinham ficado lá em cima. Na segunda, desciam para pegar comida e subiam. Na terceira, ficavam.
+
+O irmão de cabeça de falcão passou meia hora perto da mesa da MIKE, ouvindo o Raleigh e a Mako explicarem como funcionava dividir a cabeça entre duas pessoas, e no fim perguntou se dava para fazer com um falcão. A mulher de olhos dourados sentou com a Saber e a Xenovia e falou de espadas antigas, de reis antigos, de uma ilha no meio de um lago que a Saber conhecia. A Rossweisse, de folga do Odin por uma hora, sentou com a Mayumi e a Akeno e descobriu que gostava de chá do mercado da esquina, que o Price tinha trazido escondido numa lata.
+
+E a Serafall subiu a escada. De vestido cor-de-rosa. De varinha de brinquedo. Direto para a área dos deuses. Para tirar foto com todos eles, um por um, porque tinha prometido para alguém que ia.
+
+Ninguém conseguiu impedir.
+
+Ela passou pelo pé da escadaria, onde o Slayer estava, e parou.
+
+**Serafall:**
+
+— Você! Você não tirou foto comigo ainda!
+
+**Slayer:**
+
+— Não.
+
+**Serafall:**
+
+— Tira agora!
+
+O Slayer olhou para ela. Para a varinha. Para o celular estendido.
+
+**Slayer:**
+
+— Uma.
+
+A Serafall gritou. Encostou do lado da armadura, levantou o celular, fez o V com os dedos. O Slayer não fez nada. Ficou parado. Mas ficou.
+
+A foto ficou boa. A Serafall mostrou para todo mundo no salão a noite inteira.
+
+### O Ajuka, o Shockwave e o Zeoticus
+
+Numa varanda lateral, longe da música, o Ajuka e o Shockwave continuavam a conversa da madrugada. O Shockwave não cabia no salão, então estava do lado de fora da varanda, de pé no jardim, com o olho amarelo na altura da balaustrada. O Ajuka estava sentado nela, de pernas para fora, com um caderno no colo, desenhando.
+
+**Ajuka:**
+
+— Se a cerâmica do seu casco devolve a pressão do corredor, ela devolveria outras pressões também. De magia, por exemplo.
+
+**Shockwave:**
+
+— Devolve.
+
+**Ajuka:**
+
+— De qualquer magia?
+
+**Shockwave:**
+
+— De quase qualquer. Não testamos todas. Ainda não conhecemos todas as deste mundo.
+
+**Ajuka:**
+
+— Eu poderia te mostrar algumas.
+
+**Shockwave:**
+
+— Eu gostaria.
+
+Do lado deles, numa mesa pequena, o Lorde Gremory tomava chá com o Price. O chá do pote de barro, o da família, que o Price tinha provado no primeiro dia e dito que era bom. Agora o Zeoticus tinha mandado trazer chá do mercado da esquina também, numa lata, e os dois estavam provando um, depois o outro, depois o primeiro de novo.
+
+**Zeoticus:**
+
+— O seu é mais simples.
+
+**Price:**
+
+— O seu é mais velho.
+
+**Zeoticus:**
+
+— Qual é o melhor?
+
+**Price:**
+
+— Depende de quem está na frente.
+
+O Zeoticus riu. O Price tomou o chá dele. Os dois ficaram olhando o salão, de cima da varanda. A Rias passava lá embaixo, de mesa em mesa.
+
+**Zeoticus:**
+
+— Capitão. A minha filha mudou.
+
+**Price:**
+
+— Mudou?
+
+**Zeoticus:**
+
+— Ela anda pelo salão como se fosse dela. Antes ela andava como se tivesse que pedir desculpa por estar aqui.
+
+O Price olhou para baixo. Para a Rias, parando na mesa do truco, rindo de alguma coisa que o Soap disse.
+
+**Price:**
+
+— Ela subiu uma rampa de avião sozinha. Depois disso, salão nenhum assusta.
+
+### O canto do Loki
+
+O Slayer ficou no pé da escadaria a noite inteira. Como nas outras.
+
+E o Loki ficou na coluna dele. Como nas outras.
+
+Só que, na terceira noite, o Loki não estava sozinho. De vez em quando, alguém subia a escada e falava com ele baixinho. Um deus menor, que a Rias não conhecia. Um homem de capa cinza. Uma vez, um criado do palácio, que desceu pálido.
+
+O Slayer viu todos.
+
+Às onze, a Rossweisse, voltando do chá com a Akeno, parou do lado dele. Não olhou para ele. Olhou para a coluna.
+
+**Rossweisse:**
+
+— Você também está olhando para ele.
+
+**Slayer:**
+
+— Estou.
+
+**Rossweisse:**
+
+— Ele não gosta dessa paz. Ele disse para o Odin, antes de virmos. Disse que deuses não deviam sentar à mesa com demônios. Que isso era fraqueza.
+
+**Slayer:**
+
+— E o Odin?
+
+**Rossweisse:**
+
+— O Odin riu. Ele sempre ri.
+
+O Slayer ficou quieto.
+
+**Rossweisse:**
+
+— Se ele fizer alguma coisa...
+
+**Slayer:**
+
+— Eu estou aqui.
+
+A valquíria olhou para ele, finalmente. Para a armadura. Para o visor.
+
+**Rossweisse:**
+
+— Você não é desse mundo. Não precisa se meter em briga de deus.
+
+**Slayer:**
+
+— Eu não me meto em briga de deus.
+
+**Rossweisse:**
+
+— Então?
+
+**Slayer:**
+
+— Eu termino.
+
+A Rossweisse não respondeu. Subiu a escada devagar. E, do lado do Odin, na área de cima, ficou o resto da noite de mão perto da espada.
+
+<!-- fim do capítulo 53 -->
+
+## Capítulo 54 — Os jovens e as equipes
+
+### A mesa do Sairaorg
+
+O Sairaorg Bael não ia a festa para dançar.
+
+Isso todo mundo no Submundo sabia. Ele ia, cumprimentava os velhos, ficava uma hora de pé num canto, de braços cruzados, e ia embora treinar. Na primeira e na segunda noite, tinha feito exatamente isso.
+
+Na terceira, ele não foi embora.
+
+Ele atravessou o salão até a mesa da ALFA. Onde estavam o Chief, de capacete dourado espelhado, o Titus, sem capacete, o Jin-Woo, a Saber e o Shirou. E ficou de pé na frente deles.
+
+**Sairaorg:**
+
+— Eu quero saber quem de vocês é o mais forte.
+
+A mesa ficou quieta.
+
+O Chief olhou para o Titus. O Titus olhou para o Jin-Woo. O Jin-Woo olhou para a Saber. A Saber olhou para o Shirou. O Shirou olhou para o pé da escadaria.
+
+**Shirou:**
+
+— Ele.
+
+O Sairaorg olhou para a armadura verde-escura.
+
+**Sairaorg:**
+
+— Depois dele.
+
+**Titus:**
+
+— Depende do dia.
+
+**Sairaorg:**
+
+— Hoje.
+
+O Titus pensou. Depois sorriu. Pela primeira vez desde o hangar.
+
+**Titus:**
+
+— Senta. Vamos conversar. Sobre treino. Não sobre briga.
+
+O Sairaorg sentou. E ficou a noite inteira. Às onze, o Chief estava explicando a ele como funcionava uma armadura de Spartan. À meia-noite, o Jin-Woo estava mostrando a sombra dele, e o Igris tinha saído do chão e feito uma reverência para o herdeiro dos Bael, que fez uma reverência de volta, muito sério. À uma, o Sairaorg tinha marcado treino com o Titus para o dia seguinte, de manhã, no pátio dos fundos.
+
+**Sairaorg:**
+
+— É o mesmo pátio do Hyoudou?
+
+**Titus:**
+
+— É grande o suficiente para dois.
+
+### As outras mesas
+
+O Sairaorg não foi o único.
+
+A herdeira dos Agares, a da discussão na reunião dos jovens, de óculos, séria, foi até a mesa da JULIETT, porque tinha ouvido que lá tinha alguém que calculava as coisas como ela. Achou o Tatsuya. Os dois não sorriram. Sentaram um de frente para o outro. Começaram a falar de estratégia. À meia-noite, tinham enchido três guardanapos de setas. A Miyuki, do lado, tomava chá e olhava os dois com uma cara de quem achava aquilo muito divertido.
+
+O rapaz de cabelo verde e tatuagens, o da briga, chegou perto da mesa da DELTA com cara de quem ia provocar. A Rory olhou para ele. Só olhou. Ele foi para outra mesa.
+
+A Sona sentou com a Asagi e a Kiriha, as três de óculos, e passaram a noite discutindo o caderno do rádio, linha por linha, com o Shockwave confirmando pelo comunicador do pulso da Asagi. A Sona saiu de lá com dezoito páginas novas e a cara mais contente que alguém já tinha visto nela.
+
+O Saji, o peão da Sona, achou o Kota e o Leo, e descobriu que os três gostavam das mesmas coisas, que eram comer e ficar perto de gente que eles gostavam, e passaram a noite fazendo as duas coisas.
+
+E o Diodora Astaroth não chegou perto de ninguém.
+
+Ficou numa varanda, sozinho, olhando para a mesa onde a Asia estava sentada com a Kanon e a Sakuya. O Ghost estava encostado numa coluna a cinco metros dele. A noite inteira. Sem olhar para ele. Sem precisar.
+
+### Zeus e Kratos, de novo
+
+À meia-noite e meia, o Kratos foi pegar comida. E o Zeus desceu para pegar comida.
+
+Os dois chegaram na mesma mesa ao mesmo tempo.
+
+O salão percebeu antes deles. Uma onda de silêncio. Mesa por mesa. Até chegar no pé da escadaria, onde o Slayer desencostou da parede.
+
+O Kratos pegou um prato. O Zeus pegou outro. Os dois ficaram lado a lado, de frente para a mesa, sem olhar um para o outro. Faíscas na barba do Zeus. A tatuagem vermelha do Kratos.
+
+**Zeus:**
+
+— Ele disse que você matou todos os deuses.
+
+**Kratos:**
+
+— Os do meu mundo.
+
+**Zeus:**
+
+— Inclusive o Zeus de lá.
+
+**Kratos:**
+
+— Inclusive.
+
+O Zeus pegou uma fruta. Pôs no prato. A mão dele não tremia agora. Mas o ar em volta estalava mais alto.
+
+**Zeus:**
+
+— Por quê?
+
+O Kratos ficou um tempo calado. Depois pegou um pedaço de carne. Pôs no prato.
+
+**Kratos:**
+
+— Porque ele não era pai.
+
+O Zeus não disse nada.
+
+**Kratos:**
+
+— Ele tinha filhos. Muitos. Mas não era pai. Quando os filhos ficavam grandes demais, ele tinha medo. E deus com medo faz coisa pior que monstro.
+
+O Zeus olhou para ele. Pela primeira vez de perto. Para os olhos. Para a cicatriz.
+
+**Zeus:**
+
+— Eu tenho filhos também.
+
+**Kratos:**
+
+— Eu sei.
+
+**Zeus:**
+
+— Você vai matar eles?
+
+**Kratos:**
+
+— Não são meus para matar.
+
+Ele pegou o prato. Virou as costas. E foi embora, de volta para a mesa da Baluarte.
+
+O Zeus ficou parado na mesa da comida um tempo comprido. Depois subiu a escada. Quando passou pelo Slayer, parou.
+
+**Zeus:**
+
+— Você o controla?
+
+**Slayer:**
+
+— Não.
+
+**Zeus:**
+
+— Então quem controla?
+
+**Slayer:**
+
+— Ele mesmo. Faz pouco tempo.
+
+O Zeus subiu. E, pelo resto da noite, não riu alto nenhuma vez.
+
+### O que o Issei viu
+
+O Issei viu tudo isso da mesa do grupo da Rias. Com o braço esquerdo apoiado na mesa. E, de vez em quando, sem ninguém perceber, ele fechava os olhos e chamava o Ddraig, sem contar. E o braço vermelho vinha. Por baixo da toalha. Até o ombro. E ficava um pouco. E ia.
+
+Na décima vez, veio o braço e o ombro. Na décima segunda, o braço, o ombro e um pedaço do peito.
+
+**Ddraig (só para ele):**
+
+*Você está treinando no meio de uma festa de deuses, parceiro.*
+
+**Issei:**
+
+— Você disse cinco dias. Eu não tenho tempo para esperar o pátio.
+
+**Ddraig:**
+
+*Eu gosto disso.*
+
+A Koneko, do lado dele, olhou para baixo da toalha. Viu o braço vermelho. Olhou para o Issei.
+
+**Koneko:**
+
+— Senpai. Você está sem contar.
+
+**Issei:**
+
+— Estou tentando.
+
+**Koneko:**
+
+— Está conseguindo.
+
+Ela voltou a comer a torta. Mas, por baixo da mesa, encostou o pé no pé dele. De leve. Do jeito que ela fazia quando queria dizer alguma coisa e não sabia como.
+
+<!-- fim do capítulo 54 -->
+
+## Capítulo 55 — Contagem zero
+
+### O pátio cheio
+
+Na manhã do quarto dia, o pátio dos fundos do palácio tinha gente demais.
+
+O Issei e o Tannin, que eram os de sempre. O Titus e o Sairaorg, que tinham marcado na véspera e estavam do outro lado do pátio, um de frente para o outro, já suando, já batendo. O Kiba e a Xenovia, que tinham ouvido do treino e vieram de espada na mão. O Arthur e a Sylvie, no muro. O Azazel, acordado desta vez, de café.
+
+E, encostado na parede do fundo, onde ninguém tinha visto ele chegar, o Slayer.
+
+O Issei congelou quando viu.
+
+**Issei:**
+
+— O senhor... veio ver?
+
+**Slayer:**
+
+— Vim.
+
+**Issei:**
+
+— Por quê?
+
+**Slayer:**
+
+— Porque eu não vou estar no pátio na hora que você precisar. Eu vou estar na escada.
+
+O Issei não entendeu. O Slayer não explicou.
+
+### Kiba e Xenovia
+
+O Azazel mandou o Kiba e a Xenovia atacarem.
+
+**Azazel:**
+
+— Os dois juntos. Sem pegar leve. Ele chama a armadura quando quiser. Se não chamar, apanha.
+
+**Issei:**
+
+— Espera, o quê?!
+
+A Xenovia já estava vindo. Com uma espada de treino grande, pesada, das que o Shirou tinha deixado com ela. O Kiba vinha do outro lado, rápido, com duas espadas finas que tinham nascido da mão dele.
+
+O Issei levantou o braço esquerdo.
+
+**Issei:**
+
+— Um...
+
+**Azazel:**
+
+— NÃO CONTA!
+
+O Issei não contou. Fechou os olhos por meio segundo. Pensou no Ddraig. *Vem comigo.*
+
+A armadura veio.
+
+O braço. O ombro. O peito. As pernas. O capacete. Vermelha. Inteira. Num piscar de olhos.
+
+A espada da Xenovia bateu no ombro dela e ricocheteou. As duas do Kiba bateram nas costas e ricochetearam.
+
+O Issei abriu os olhos dentro do capacete. Olhou para as mãos. Vermelhas. De metal.
+
+**Issei:**
+
+— Eu não contei.
+
+**Ddraig:**
+
+— *Você não contou, parceiro.*
+
+A Xenovia já estava atacando de novo. O Issei desviou. Desviou do Kiba. Bloqueou a Xenovia com o antebraço. Empurrou o Kiba com o ombro, de leve, e o Kiba voou três metros e caiu de pé, rindo.
+
+**Kiba:**
+
+— De novo!
+
+**Azazel:**
+
+— Agora tira.
+
+**Issei:**
+
+— Tirar?
+
+**Azazel:**
+
+— Tira a armadura. E chama de novo. O Branco entra e sai. Você só entrou.
+
+O Issei pensou: *pode ir.* A armadura sumiu. Ele ficou de pé, de roupa de treino, no meio do pátio. Não caiu. Não ficou sem ar.
+
+**Azazel:**
+
+— Chama.
+
+Veio.
+
+**Azazel:**
+
+— Tira.
+
+Foi.
+
+**Azazel:**
+
+— Chama.
+
+Veio.
+
+Dez vezes. Vinte. Na vigésima, a Xenovia e o Kiba atacavam no meio da troca, e o Issei chamava a armadura no meio do golpe, e ela vinha a tempo, e ele tirava quando o golpe passava, e chamava de novo no próximo.
+
+Do outro lado do pátio, o Titus e o Sairaorg tinham parado de lutar para olhar.
+
+**Sairaorg:**
+
+— Ele conseguiu.
+
+**Titus:**
+
+— Ainda não. Olha o pé dele. Ele ainda pensa antes de chamar. Meio segundo. Num dia ruim, meio segundo é muito.
+
+### Meio segundo
+
+Na trigésima vez, o Issei sentou no chão. Não de cansaço. De cabeça cheia.
+
+**Issei:**
+
+— Meio segundo.
+
+**Ddraig:**
+
+— *O azul tem razão. Você ainda pensa.*
+
+**Issei:**
+
+— Eu tenho que pensar. Eu tenho que te chamar.
+
+O Slayer desencostou da parede. Atravessou o pátio. Parou na frente do Issei, sentado no chão.
+
+**Slayer:**
+
+— No poço dos gigantes. O que eu disse?
+
+O Issei pensou.
+
+**Issei:**
+
+— Que o Ddraig também dorme. E que eu devia ficar quieto às vezes. Que fazia bem para os dois.
+
+**Slayer:**
+
+— Você ficou?
+
+**Issei:**
+
+— ...Não muito.
+
+**Slayer:**
+
+— Fica agora.
+
+**Issei:**
+
+— Agora?
+
+**Slayer:**
+
+— Agora. Quieto. Sem chamar. Sem pensar em chamar.
+
+O Issei ficou. Sentado no chão do pátio. De olho aberto. Olhando para a armadura verde-escura na frente dele. Um minuto. Dois. O Kiba e a Xenovia pararam. O Titus e o Sairaorg pararam. O Arthur desceu do muro.
+
+**Slayer:**
+
+— O que você está ouvindo?
+
+**Issei:**
+
+— Nada.
+
+**Slayer:**
+
+— Ouve melhor.
+
+O Issei ouviu. O vento no pátio. O Tannin respirando do outro lado do muro. A Sylvie mexendo a cauda. E, embaixo de tudo, dentro do braço esquerdo, uma coisa. Uma respiração. Funda. Calma. Do mesmo ritmo que a dele.
+
+**Issei:**
+
+— O Ddraig está respirando junto comigo.
+
+**Slayer:**
+
+— Sempre esteve. Você nunca ouviu porque estava sempre chamando.
+
+O Issei ficou quieto mais um tempo. Ouvindo. Respirando junto.
+
+**Slayer:**
+
+— Quando você chama alguém que está do seu lado, você não precisa gritar. Ele já está ouvindo.
+
+Ele virou as costas. Voltou para a parede.
+
+**Slayer:**
+
+— Xenovia. Ataca.
+
+A Xenovia atacou. Sem aviso. Direto na cabeça do Issei, sentado no chão.
+
+A armadura estava lá antes da espada.
+
+O Issei nem percebeu que tinha chamado. Não pensou. Não fechou o olho. Não contou. A armadura só estava lá, vermelha, inteira, e a espada da Xenovia bateu no capacete e quebrou ao meio.
+
+O pátio ficou quieto.
+
+**Ddraig:**
+
+— *Zero, parceiro.*
+
+**Issei:**
+
+— Zero o quê?
+
+**Ddraig:**
+
+— *Zero segundo. Contagem zero.*
+
+O Issei tirou o capacete. Só o capacete. Pensou em tirar, e ele foi, e o resto da armadura ficou. Olhou para a Xenovia, com metade da espada na mão.
+
+**Xenovia:**
+
+— Desculpa. Era a do Shirou.
+
+**Issei:**
+
+— Ele faz outra.
+
+O Azazel começou a rir. Alto. Do jeito que ria quando uma coisa dava certo no laboratório. O Tannin soltou uma baforada de fogo para o céu, de contente. O Sairaorg bateu palma, sozinho, devagar.
+
+E o Titus, do outro lado do pátio, bateu o punho no peito. Uma vez.
+
+### O que o Slayer disse depois
+
+Quando todo mundo saiu do pátio, o Issei ficou. O Slayer também.
+
+**Issei:**
+
+— Obrigado.
+
+**Slayer:**
+
+— Não fui eu.
+
+**Issei:**
+
+— Foi o senhor que mandou eu ficar quieto.
+
+**Slayer:**
+
+— Eu disse isso no poço. Faz semanas. Você só ouviu hoje.
+
+O Issei riu, sem graça.
+
+**Issei:**
+
+— Por que o senhor veio hoje? O senhor disse que não ia estar no pátio na hora que eu precisasse.
+
+O Slayer ficou quieto.
+
+**Slayer:**
+
+— Amanhã é a última noite.
+
+**Issei:**
+
+— É.
+
+**Slayer:**
+
+— Amanhã eu fico na escada. O Kratos fica do meu lado. O resto da Baluarte fica no salão. Você fica do lado da sua Buchou. Com a armadura pronta. Sem contar.
+
+O Issei parou de rir.
+
+**Issei:**
+
+— Vai acontecer alguma coisa.
+
+**Slayer:**
+
+— Vai.
+
+**Issei:**
+
+— O quê?
+
+O capacete virou para o palácio. Para uma janela alta, no andar dos deuses. Onde, por trás da cortina, uma sombra de cabelo comprido olhava para o pátio.
+
+**Slayer:**
+
+— Alguém que gosta de coisas que os outros têm medo de tocar.
+
+<!-- fim do capítulo 55 -->
+
+## Capítulo 56 — O que o Shockwave sente
+
+### A quarta noite
+
+A quarta noite foi a mais bonita.
+
+Todo mundo que esteve lá disse isso depois. Os velhos, que não diziam que nada era bonito fazia séculos. Os jovens. Os criados. Os deuses.
+
+Foi a noite em que o Optimus, que não cabia no salão, ajoelhou na praça do lado de fora, do lado da janela mais alta, e deixou as crianças da capital subirem na mão dele, uma de cada vez, para olhar o salão por cima. Foi a noite em que o Bumblebee tocou, pelo rádio, uma valsa antiga do Submundo que a Lady Venelana tinha dito que gostava, e o Lorde Gremory tirou a esposa para dançar pela primeira vez em trinta anos, e o salão inteiro abriu roda.
+
+Foi a noite em que a Akeno serviu chá para o pai dela.
+
+Ninguém viu ele chegar. Um homem alto, de cabelo preto, de barba curta, de roupa escura, de asas pretas escondidas, que ficou o tempo inteiro numa varanda lateral, sozinho. A Akeno viu. Ficou parada no meio do salão um tempo. Depois foi até a mesa do Price, pegou a lata de chá do mercado da esquina, esquentou água, serviu numa xícara simples e levou até a varanda. Pôs na balaustrada, do lado da mão dele. Não disse nada. Voltou.
+
+O Baraqiel ficou olhando para a xícara muito tempo. Depois tomou. Inteira. E ficou na varanda até o fim da festa, com a xícara vazia na mão.
+
+**Price (baixinho, para a Akeno, quando ela voltou):**
+
+— Que tipo de chá foi esse?
+
+**Akeno:**
+
+— O do segundo tipo, capitão. O que é para a pessoa na frente conseguir falar.
+
+**Price:**
+
+— Ele não falou.
+
+**Akeno:**
+
+— Ainda.
+
+### O Sirzechs na escada
+
+À meia-noite, o Sirzechs foi até o pé da escadaria, com duas taças na mão. Estendeu uma para o Slayer.
+
+**Slayer:**
+
+— Eu não bebo aqui.
+
+**Sirzechs:**
+
+— Eu sei. É para você segurar. Para parecer que está na festa.
+
+O Slayer olhou para a taça. Depois pegou. Segurou. Na luva enorme, a taça parecia um dedal.
+
+**Sirzechs:**
+
+— Quatro noites.
+
+**Slayer:**
+
+— Quatro.
+
+**Sirzechs:**
+
+— Você não saiu daqui nenhuma vez.
+
+**Slayer:**
+
+— Não.
+
+**Sirzechs:**
+
+— Nem para ver o seu pessoal. Eles estão se divertindo. O Soap ganhou do velho Astaroth no truco. O Dante ensinou o barman a fazer sundae. A minha mãe dançou.
+
+**Slayer:**
+
+— Eu vi daqui.
+
+O Sirzechs ficou quieto um tempo. Depois olhou para a coluna do canto. O Loki estava lá. De novo. Como em todas as noites. Mas, naquela noite, ele não estava olhando para o salão. Estava olhando para fora. Para a janela grande do fundo do palácio, que dava para os jardins, e para depois dos jardins, para a floresta escura que cercava a capital.
+
+**Sirzechs:**
+
+— Amanhã é a última.
+
+**Slayer:**
+
+— Eu sei.
+
+**Sirzechs:**
+
+— Ele vai fazer alguma coisa amanhã.
+
+**Slayer:**
+
+— Vai.
+
+**Sirzechs:**
+
+— Eu posso mandar tirar ele daqui. Agora. Os quatro Maous juntos. Eu peço ao Odin. O Odin manda ele para casa.
+
+**Slayer:**
+
+— E ele volta outro dia. Num dia em que eu não estou na escada.
+
+O Sirzechs não respondeu.
+
+**Slayer:**
+
+— Deixa ele vir amanhã. Quando todo mundo estiver aqui. Quando eu estiver aqui.
+
+**Sirzechs:**
+
+— E se for grande demais?
+
+O capacete virou para ele.
+
+**Slayer:**
+
+— Não vai ser.
+
+O Sirzechs olhou para a armadura um tempo. Depois tocou a taça dele na taça minúscula da luva do Slayer. Um tim pequeno, que ninguém no salão ouviu.
+
+**Sirzechs:**
+
+— Amanhã, então.
+
+**Slayer:**
+
+— Amanhã.
+
+### O que o Shockwave sentiu
+
+Às três da manhã, quando o salão já estava quase vazio, o comunicador do pulso da Asagi apitou.
+
+Ela estava numa mesa do canto, com a Sona, que tinha ficado até tarde de novo. Olhou para a tela. Ficou branca.
+
+**Asagi:**
+
+— Shockwave. Repete.
+
+A voz grave saiu do pulso dela. Baixa. Plana.
+
+**Shockwave:**
+
+— Uma assinatura de energia. Na floresta, a doze quilômetros a leste do palácio. Grande. Muito grande. Dormindo.
+
+**Sona:**
+
+— Dormindo?
+
+**Shockwave:**
+
+— Respirando devagar. Como um animal grande dormindo. Mas o calor que sai dele é maior que o do dragão Tannin. Muito maior.
+
+A Sona abriu o caderno do rádio. Anotou a hora. *3:04.* Depois, embaixo: *Assinatura na floresta. Leste. Dormindo. Maior que o Tannin.*
+
+**Asagi:**
+
+— Desde quando está lá?
+
+**Shockwave:**
+
+— Desde ontem à noite. Chegou às duas e dezesseis. Pelo sul. Ninguém viu entrar.
+
+**Asagi:**
+
+— E quem trouxe?
+
+O olho amarelo devia estar parado, lá em cima, na ponte. A Asagi sabia sem ver.
+
+**Shockwave:**
+
+— Às duas e quatorze, alguém saiu do palácio pela porta dos deuses e foi para a floresta. Voltou às duas e quarenta.
+
+A Asagi olhou para o salão. Para a coluna do canto da área dos deuses.
+
+Estava vazia.
+
+**Asagi:**
+
+— O chefe sabe?
+
+**Shockwave:**
+
+— Ele está olhando para a floresta faz uma hora.
+
+A Asagi olhou para o pé da escadaria. A armadura verde-escura não estava encostada na parede. Estava de pé. Virada para a janela grande do fundo. Para a floresta escura. Imóvel.
+
+E, do lado dela, de braços cruzados, de lâminas nas costas, sem ninguém ter chamado, o Kratos.
+
+<!-- fim do capítulo 56 -->
+
+## Capítulo 57 — Antes do lobo
+
+### O último dia
+
+O quinto dia amanheceu cinza no Submundo. Mais cinza do que roxo. O céu baixo, pesado, sem vento.
+
+Na ponte da Infinity, o Hajime tirou os pés do painel pela primeira vez em uma semana.
+
+**Hajime:**
+
+— Shockwave. Escudos.
+
+**Shockwave:**
+
+— O comandante não mandou.
+
+**Hajime:**
+
+— Eu sei. Liga mesmo assim. Em silêncio. Só no casco. Ninguém lá embaixo precisa saber.
+
+O olho amarelo ficou parado nele um segundo.
+
+**Shockwave:**
+
+— Ligando.
+
+No poço dos Jaegers, o Pentecost desceu da passarela alta e andou devagar pela fileira das baias. Parou na frente do Gipsy Danger. Do Striker. Do Cherno. Do Crimson. Não disse nada. Os pilotos entenderam. Às dez da manhã, os sessenta da MIKE estavam de traje, sentados nas cadeiras das baias, esperando. Ninguém tinha mandado.
+
+Nas asas da nave, os pilotos da ECHO, FOXTROTT, GOLF e HOTEL estavam dentro dos aviões, de capacete no colo.
+
+No salão da OSCAR, os gigantes de todas as bandeiras limpavam as armas em silêncio.
+
+Na garagem do quarenta, a mecânica da CHARLIE pôs o Soap para dirigir o carro de sempre, porque era o único que ele não ia bater, já que ia ficar parado com o motor ligado o dia inteiro.
+
+No portal da Terra Oca, o Itami guardou o mangá. A Rory pegou a alabarda.
+
+E, em lugar nenhum, a BRAVO já estava dentro do palácio. Desde as seis da manhã. Ninguém viu entrar.
+
+### O Kratos e o Slayer
+
+O Kratos achou o Slayer na janela grande da ponte, às onze da manhã.
+
+Ele nunca subia na ponte. O Hajime levantou da cadeira quando o viu sair do elevador. O Shockwave virou o olho. O V fechou o livro.
+
+O Kratos desceu os degraus. Parou do lado da armadura. Não a três metros. Do lado.
+
+**Kratos:**
+
+— O lobo.
+
+**Slayer:**
+
+— Eu sei.
+
+**Kratos:**
+
+— Eu conheço o cheiro. No meu mundo, o pai dele também tinha um. Um lobo que comia deuses.
+
+**Slayer:**
+
+— Este também.
+
+**Kratos:**
+
+— Você vai deixar ele trazer o lobo para dentro do salão.
+
+**Slayer:**
+
+— Vou.
+
+**Kratos:**
+
+— Por quê?
+
+**Slayer:**
+
+— Porque se eu for até a floresta, ele foge. Se ele vier, ele não foge mais.
+
+O Kratos ficou quieto. Olhando para baixo. Para o palácio. Para o salão, lá embaixo, onde os criados já arrumavam as mesas da última noite.
+
+**Kratos:**
+
+— O lobo é seu.
+
+**Slayer:**
+
+— É.
+
+**Kratos:**
+
+— E o deus?
+
+O Slayer não respondeu logo.
+
+**Slayer:**
+
+— O deus quer machucar quem não tem nada com isso. Uma festa. Crianças na mão do Optimus. Uma mãe dançando com o marido depois de trinta anos.
+
+**Kratos:**
+
+— Eu sei o que ele quer.
+
+**Slayer:**
+
+— Então você sabe o que eu vou fazer.
+
+O Kratos olhou para ele. Para o visor. Para a mão direita da armadura, fechada.
+
+**Kratos:**
+
+— Sei.
+
+Ele virou. Subiu os degraus. Na porta do elevador, parou.
+
+**Kratos:**
+
+— Ele é deus.
+
+**Slayer:**
+
+— É.
+
+**Kratos:**
+
+— Deus é comigo.
+
+O Slayer não respondeu. O Kratos entrou no elevador. As portas fecharam.
+
+### O Issei e a Rias
+
+Às sete da noite, no quarto do castelo, a Rias arrumava o vestido da última noite. Azul-escuro. O que a mãe tinha escolhido.
+
+O Issei bateu na porta. Entrou. De terno, de novo emprestado, de gravata torta, de novo.
+
+**Rias:**
+
+— Ise. Você está com cara de quem não dormiu.
+
+**Issei:**
+
+— Eu não dormi.
+
+**Rias:**
+
+— Por quê?
+
+O Issei pensou em como contar. Não sabia. Então contou tudo. O pátio. O Slayer dizendo "amanhã é a última noite". A sombra na janela do andar dos deuses. A Asagi, que tinha contado para a Sona, que tinha contado para o Kiba, que tinha contado para ele, do lobo dormindo na floresta.
+
+A Rias ouviu tudo. Sem interromper. Depois sentou na cama, de vestido azul, com as mãos no colo.
+
+**Rias:**
+
+— E o que ele mandou você fazer?
+
+**Issei:**
+
+— Ficar do lado da senhora. Com a armadura pronta. Sem contar.
+
+A Rias olhou para ele. Para a mão esquerda. Para a joia verde.
+
+**Rias:**
+
+— Você consegue? Sem contar?
+
+O Issei levantou a mão. Não fechou os olhos. Não pensou.
+
+A armadura estava lá. Vermelha. Inteira. No meio do quarto dela. Sem som. Sem luz. Só estava.
+
+E foi. Um segundo depois.
+
+A Rias ficou olhando para ele de boca aberta.
+
+**Rias:**
+
+— Ise...
+
+**Issei:**
+
+— Contagem zero. O Ddraig que deu o nome.
+
+**Ddraig:**
+
+— *O nome é bom.*
+
+A Rias levantou. Foi até ele. Ajeitou a gravata dele, que estava torta. Do jeito que a mãe dela ajeitava a do pai antes das festas.
+
+**Rias:**
+
+— Então fica do meu lado.
+
+**Issei:**
+
+— Sempre, Buchou.
+
+### O salão, às dez
+
+Às dez da noite, o salão estava cheio como nunca.
+
+A última noite. A noite em que as famílias anunciavam os noivados, os acordos, as alianças. A noite em que os Maous faziam discurso. A noite em que, naquele ano, os deuses iam assinar, na frente de todo mundo, um papel simples dizendo que as facções conversavam.
+
+O Odin estava no meio da área de cima, de chapéu largo, com a Rossweisse do lado, de espada. O Zeus, de túnica branca, sem rir. A mulher de olhos dourados. Os irmãos de chacal e falcão. A velha quieta.
+
+O Loki não estava na coluna dele.
+
+O Slayer estava no pé da escadaria. De costas para a parede. A taça minúscula que o Sirzechs tinha dado na noite anterior continuava na luva, vazia.
+
+E, do lado dele, de braços cruzados, de lâminas nas costas, o Kratos. Quem passava pela escada passava entre os dois. Ninguém passava devagar.
+
+A Baluarte estava espalhada pelo salão, como nas outras noites. Mas não do mesmo jeito. O Soap não estava jogando truco. O Dante estava no bar, mas de costas para o balcão, de frente para o salão. A Rory estava com a alabarda na mão, não encostada na coluna. O Jin-Woo estava sentado num canto, e a sombra dele no chão estava mais comprida do que devia, e mais cheia. O Chief, o Titus, o Arthur, a Saber, o Price, o Ghost. Cada um num lugar. Cada um olhando para um pedaço do salão. Como uma rede.
+
+O Issei estava do lado da Rias, perto da janela. A Koneko do outro lado. O Kiba, a Xenovia, a Akeno, a Asia, o Gasper, atrás.
+
+Às dez e quatorze, o Sirzechs subiu a escada para fazer o discurso.
+
+Às dez e quinze, as luzes do salão piscaram.
+
+E, de fora, da floresta, veio um uivo.
+
+<!-- fim do capítulo 57 -->
+
+## Capítulo 58 — O Loki e o Fenrir
+
+### O uivo
+
+O uivo atravessou o palácio como um vento frio.
+
+Não era alto. Era fundo. Tão fundo que as taças tremeram nas mesas sem ninguém encostar. Tão fundo que o Issei sentiu o Ddraig levantar dentro do braço, inteiro, de uma vez, como um bicho que acorda com cheiro de outro bicho.
+
+**Ddraig:**
+
+*Parceiro. Agora.*
+
+A armadura vermelha estava lá. Sem contagem. O Issei nem percebeu que tinha chamado.
+
+A janela grande do fundo do palácio explodiu para dentro.
+
+Vidro. Pedra. Metal da moldura. Tudo voando por cima das mesas. E, pelo buraco, entrou um lobo.
+
+Não era um lobo. Era um prédio em forma de lobo. Cinzento, de pelo prateado, de quatro patas do tamanho de colunas, com uma cabeça que encostava nos lustres. Os olhos eram amarelos, de um amarelo que machucava olhar. E os dentes, quando ele abriu a boca, brilhavam com uma luz que não era luz. Uma coisa fria. Uma coisa que o Issei sentiu nos ossos antes de entender.
+
+Fome.
+
+**Azazel (gritando, do outro lado do salão):**
+
+— FENRIR! É o Fenrir! Os dentes dele matam deus! Tira os deuses daqui! TIRA OS DEUSES DAQUI!
+
+E, montado no pescoço do lobo, de pé, de capa escura voando, de cabelo comprido, sorrindo, o Loki.
+
+**Loki:**
+
+— Boa noite, senhores. Desculpem o atraso. Eu vim trazer o meu presente para a paz.
+
+O salão virou grito.
+
+Os nobres correram. Os jovens correram. Os criados correram. Mesas viraram. Taças quebraram. As portas laterais ficaram cheias de gente se empurrando. A Grayfia pegou o Millicas no colo e sumiu num círculo de luz. A Lady Venelana puxou o Lorde Gremory para trás de uma coluna.
+
+E a Baluarte, que estava espalhada pelo salão como uma rede, fechou a rede.
+
+O Price gritou uma palavra só, e todo mundo de uniforme escuro se mexeu ao mesmo tempo. Não para o lobo. Para as pessoas. O Leo pegou duas mesas e fez uma parede na frente de uma porta lateral, e segurou, enquanto as famílias passavam por trás. O Soap e a 141 tiraram as armas de debaixo dos casacos e ficaram de pé nas portas, de costas para quem fugia, de frente para o lobo. A Rory pulou para cima de uma mesa, de alabarda, na frente de um grupo de crianças. O Chief e o Titus ficaram de pé no meio do salão, lado a lado, como dois muros. A sombra do Jin-Woo se levantou do chão, e dela saíram soldados escuros, dezenas, e cercaram as famílias que não tinham conseguido chegar às portas. A Saber, o Shirou e o Archer foram para a escadaria, para a frente dos deuses.
+
+E o Issei ficou na frente da Rias. De armadura. Sem contar.
+
+Na área de cima, os deuses levantaram. O Zeus com raios nas mãos. A mulher de olhos dourados acesa como um sol. O Odin, de lança erguida, com a Rossweisse na frente dele de espada.
+
+**Loki:**
+
+— Fenrir. Os de cima.
+
+O lobo abriu a boca.
+
+E pulou.
+
+### O soco
+
+Ele pulou para a escadaria. Para a área dos deuses. Doze metros de lobo no ar, de dentes abertos, com aquela luz fria saindo da boca. O Odin levantou a lança. A Rossweisse levantou a espada. O Zeus levantou os raios. E o Issei, do outro lado do salão, viu que não ia dar. Viu na cara deles. Os deuses sabiam. Aqueles dentes eram o único jeito de matar um deus, e estavam vindo.
+
+Uma armadura verde-escura subiu do pé da escadaria.
+
+Não correu. Não pulou. Subiu. Do jeito de quem sobe um degrau, só que o degrau era o ar, e a armadura estava de repente na frente do lobo, no meio do pulo, na altura da boca aberta.
+
+O Slayer pegou o lobo.
+
+Com a mão esquerda. Pelo pelo do pescoço, embaixo da mandíbula. E parou o lobo no ar.
+
+Doze metros de lobo. Parado. No ar. Por uma mão.
+
+O salão inteiro parou de gritar.
+
+O Fenrir rosnou. Virou a cabeça. Tentou morder. Os dentes de luz fria passaram a um palmo do visor. O Slayer não se mexeu. O lobo arranhou com as patas da frente, e as garras rasparam a armadura, e saiu faísca, e a armadura não abriu.
+
+O Slayer levantou a mão direita.
+
+Fechada.
+
+E bateu.
+
+Um soco. Um só. No alto da cabeça do lobo, entre as orelhas.
+
+O barulho não foi de soco. Foi de sino. De um sino do tamanho de uma torre, batendo uma vez. O palácio inteiro tremeu. Os lustres balançaram. As janelas que ainda estavam inteiras racharam. Lá fora, na praça, o Optimus pôs a mão na frente das crianças.
+
+O Fenrir fechou os olhos.
+
+Ficou mole. Inteiro. De uma vez. A boca fechou. As patas caíram. A língua saiu um pouco para o lado.
+
+E o lobo que comia deuses dormiu.
+
+O Slayer desceu. Do mesmo jeito que tinha subido. Devagar. Com o lobo pendurado pela mão esquerda, pelo pelo do pescoço, como alguém carrega um filhote. Pôs o lobo no chão do salão. Com cuidado. O Fenrir roncou.
+
+O salão inteiro estava em silêncio.
+
+Na área de cima, o Zeus abaixou os raios. A mão dele tremia. Não um pouco. Muito. A mulher de olhos dourados apagou. O irmão de cabeça de chacal deu um passo para trás e bateu as costas na parede. A Rossweisse abaixou a espada devagar, branca como papel.
+
+O Odin, de lança ainda erguida, olhou para o lobo dormindo. Depois para a armadura.
+
+**Odin (baixinho):**
+
+— Ninguém. Ninguém nunca fez isso. Nem eu.
+
+Os deuses estavam com medo. Todos. Não do lobo.
+
+### O deus
+
+O Loki estava no chão.
+
+Tinha caído do pescoço do lobo quando o soco veio, e rolado pela escadaria, e agora estava de pé, no meio do salão, de capa rasgada, de cabelo no rosto. E já não sorria.
+
+**Loki:**
+
+— O que... o que você é?
+
+O Slayer andou na direção dele.
+
+**Loki:**
+
+— Fica longe! Eu sou deus! Eu sou deus de Asgard!
+
+Ele levantou as mãos. Magia. Fogo verde. Dez Lokis apareceram em volta dele, iguais, de capa rasgada, de mãos acesas. Vinte. Cinquenta. O salão encheu de Lokis.
+
+O Slayer não parou de andar. Não olhou para os outros. Andou reto, entre as cópias, que sumiam quando ele passava, como fumaça, até o único que não sumiu.
+
+E pegou o Loki pelo pescoço.
+
+Levantou. Um metro do chão. Dois. O Loki chutava. Arranhava a luva. Gritava em uma língua que ninguém no salão conhecia. O Slayer não apertava. Ainda.
+
+A mão direita do Slayer foi para trás do ombro. Para a arma que ninguém tinha visto ele trazer. Uma lâmina. Comprida. Saindo do braço, de dentro da armadura, brilhando uma luz vermelha que não era fogo.
+
+O salão inteiro soube o que ia acontecer.
+
+E uma voz rouca, funda, como uma pedra rolando, disse do lado dele:
+
+**Kratos:**
+
+— Não.
+
+O Slayer parou. A lâmina parada no ar.
+
+O Kratos estava ali. Do lado. De pé. Com as duas Lâminas do Caos nas mãos. As correntes enroladas nos antebraços. As lâminas acesas. Vermelhas. Quentes. O ar em volta delas tremia.
+
+**Kratos:**
+
+— Deixa com o profissional.
+
+O Slayer olhou para ele. Um segundo. Dois.
+
+Depois abriu a mão.
+
+### As Lâminas do Caos
+
+O Loki caiu de joelho no chão de pedra preta. Tossiu. Levantou a cabeça. Viu o Kratos.
+
+E entendeu.
+
+**Loki:**
+
+— Você é o grego. O que matou...
+
+A primeira lâmina pegou no ombro dele antes que terminasse a frase.
+
+Não cortou. Prendeu. A ponta entrou no ombro, por cima da clavícula, e a corrente esticou, e o Kratos puxou, e o Loki voou pelo salão até ele, de cara, e o Kratos pegou ele no ar pelo pescoço com a mão esquerda e bateu ele no chão.
+
+O chão de pedra preta rachou em estrela.
+
+O Loki gritou. Fogo verde saiu das mãos dele, no rosto do Kratos. O Kratos não fechou os olhos. A pele dele queimou e ele não fechou os olhos. Ele levantou o Loki do chão pelo pescoço e bateu de novo. E de novo. A terceira vez abriu um buraco no piso do salão de Lúcifer, e os criados que ainda estavam escondidos atrás das colunas taparam os ouvidos.
+
+O Loki se desfez em fumaça na mão dele. Uma ilusão. Reapareceu no alto da escadaria, ofegante, com sangue escuro, quase preto, escorrendo do ombro.
+
+O Kratos jogou a segunda lâmina.
+
+A corrente atravessou o salão inteiro, cantando, e a lâmina se enrolou na perna do Loki duas vezes antes de cravar na coxa. O Kratos puxou. O Loki caiu da escadaria de costas, bateu em cada degrau, e foi arrastado pelo chão do salão, deixando uma risca escura na pedra, até os pés do Kratos.
+
+**Loki:**
+
+— Espera... espera, eu sou deus... os outros vão...
+
+O Kratos pisou no peito dele. Puxou as duas lâminas de volta, ao mesmo tempo, e o Loki gritou de um jeito que nenhum demônio do Submundo esqueceu depois. Depois o Kratos cravou as duas no chão. Uma em cada mão do Loki. Atravessando. Prendendo as mãos dele na pedra preta.
+
+As mãos que faziam magia. Que faziam cópias. Que faziam fogo verde. Pregadas no chão.
+
+O Loki parou de gritar. Ficou só respirando. Rápido. Curto.
+
+O Kratos se ajoelhou em cima dele. Um joelho no peito. Pegou a cabeça do Loki com as duas mãos. Uma de cada lado do rosto. Grandes. Cheias de cicatriz.
+
+**Kratos:**
+
+— Você trouxe um lobo para uma festa de crianças.
+
+**Loki:**
+
+— Era... só... para os deuses...
+
+**Kratos:**
+
+— Eu já ouvi isso. De outro deus. Num outro mundo. Ele também achou que só os deuses importavam.
+
+O Loki tentou falar mais alguma coisa. O Kratos não deixou.
+
+Ele bateu a cabeça do Loki na pedra.
+
+Uma vez. A pedra rachou mais.
+
+Duas vezes. O Loki parou de tentar falar.
+
+Três vezes. Quatro. Cinco. O Kratos não gritava. Não falava. Só batia. Com o rosto sem expressão nenhuma, com a tatuagem vermelha brilhando, com os olhos parados, com o mesmo ritmo, como quem martela um prego, e cada batida fazia o salão inteiro tremer, e cada batida o barulho ficava mais molhado, e mais baixo, e mais curto.
+
+Na décima, o Kratos parou.
+
+Soltou a cabeça. Levantou. Puxou as duas lâminas da pedra. As correntes voltaram para os antebraços dele, enrolando sozinhas, com aquele barulho de elo em elo.
+
+O que estava no chão do salão de Lúcifer não se mexia mais.
+
+O Kratos olhou para aquilo um tempo. Depois olhou para cima. Para a área dos deuses. Para o Zeus, de raios apagados, de mão tremendo. Para o Odin, de lança abaixada.
+
+Não disse nada. Não precisou.
+
+Depois virou as costas. Andou até a mesa da comida, a única que ainda estava de pé. Pegou um guardanapo. E limpou as lâminas. Devagar. Uma de cada vez.
+
+### Continuem
+
+O salão ficou em silêncio por um tempo que ninguém soube medir.
+
+As famílias, atrás das portas. As crianças, atrás da Rory. Os jovens demônios, atrás dos soldados de sombra do Jin-Woo. Os deuses, lá em cima, sem se mexer. O Fenrir, no chão, roncando.
+
+O Issei, de armadura vermelha, na frente da Rias, com as pernas tremendo dentro do metal.
+
+A Rias pôs a mão no ombro da armadura dele. Por trás. Ele sentiu através do metal.
+
+O Slayer foi até o meio do salão. Ficou ali. Olhou para todo mundo. Para as portas. Para as colunas. Para a escadaria. Para a área de cima.
+
+**Slayer:**
+
+— Acabou.
+
+Ninguém se mexeu.
+
+**Slayer:**
+
+— A festa continua.
+
+Silêncio.
+
+**Slayer:**
+
+— Continuem.
+
+E virou para o canto do salão, para uma porta lateral onde, sem ninguém ter visto chegar, um homem de terno azul, magro, de maleta na mão, estava de pé, olhando o lobo dormindo com um interesse muito educado.
+
+**Slayer:**
+
+— G-Man.
+
+**G-Man:**
+
+— Comandante.
+
+**Slayer:**
+
+— Guarda o lobo.
+
+**G-Man:**
+
+— Guardar... onde?
+
+**Slayer:**
+
+— Onde ele não acorde. Eu vou querer ele depois.
+
+**G-Man:**
+
+— Para quê, se me permite... a curiosidade?
+
+O Slayer olhou para o Fenrir. Para os dentes de luz fria, quietos dentro da boca fechada.
+
+**Slayer:**
+
+— Treino.
+
+O G-Man sorriu. Um sorriso fino, com pausas no lugar errado. Ajeitou a gravata. Andou até o lobo, pôs a mão de leve no focinho dele, como quem cumprimenta um cachorro velho.
+
+E os dois sumiram. O homem e o lobo. Sem luz. Sem barulho. Só não estavam mais ali.
+
+O Bumblebee, lá fora, na praça, depois de um tempo comprido, ligou o rádio. Bem baixo. Uma valsa. A mesma da noite anterior.
+
+E, devagar, como da primeira vez, como no refeitório, como sempre, a festa voltou.
+
+<!-- fim do capítulo 58 -->
+
+## Capítulo 59 — Uma cerveja
+
+### Depois do silêncio
+
+A festa voltou. Mas não do mesmo jeito.
+
+Os criados trouxeram tapetes e cobriram o buraco no chão. Ninguém perguntou o que tinha embaixo. Os vidros da janela grande foram varridos em dez minutos, e alguém pendurou uma cortina no buraco. O Leo e os Kaidonovsky, que tinham descido da nave sem ninguém chamar, puseram as mesas de volta no lugar, todas, em fila, do jeito certo.
+
+As famílias voltaram das portas. Devagar. Olhando para o chão. Olhando para a escadaria. Olhando, principalmente, para o homem careca da tatuagem vermelha, que estava sentado sozinho na mesa da comida, de lâminas limpas, comendo.
+
+Ninguém sentou perto dele.
+
+Até a Asia.
+
+Ela atravessou o salão inteiro, de vestido, com um prato na mão, e sentou na frente do Kratos. Não disse nada. Começou a comer.
+
+O Kratos olhou para ela.
+
+**Kratos:**
+
+— Você viu.
+
+**Asia:**
+
+— Vi.
+
+**Kratos:**
+
+— E sentou aqui.
+
+**Asia:**
+
+— O senhor estava sozinho.
+
+O Kratos ficou um tempo calado. Depois empurrou na direção dela um prato de fruta roxa que estava do lado dele.
+
+**Kratos:**
+
+— Come.
+
+A Asia comeu. E, depois de um tempo, a Kanon sentou do lado dela. E a Ellie, que tinha descido com a família do Arthur e escapado da mãe, sentou do outro lado. E a Koneko. E o Kota, com três pães. E a mesa do Kratos, que ninguém queria, ficou cheia.
+
+### Os deuses
+
+Na área de cima, os deuses não sentaram de novo.
+
+Ficaram de pé. Olhando para baixo. O Zeus de braços cruzados, sem faísca nenhuma na barba. A mulher de olhos dourados, quieta. Os irmãos de chacal e falcão, juntos, falando baixo um com o outro na língua deles.
+
+O Odin desceu a escada. Sozinho. Sem a Rossweisse, que ficou lá em cima, olhando para ele de longe.
+
+Parou no pé da escadaria. Onde o Slayer estava. Encostado na parede. De novo. Como se nada tivesse acontecido.
+
+**Odin:**
+
+— Ele era da minha casa.
+
+**Slayer:**
+
+— Eu sei.
+
+**Odin:**
+
+— Eu avisei ele. Muitas vezes. Durante séculos.
+
+**Slayer:**
+
+— Eu sei.
+
+O Odin ficou quieto. Olhou para o tapete novo no meio do salão.
+
+**Odin:**
+
+— Eu devia estar com raiva.
+
+**Slayer:**
+
+— Está?
+
+O velho pensou. Muito tempo.
+
+**Odin:**
+
+— Não. Eu estou com vergonha. De não ter feito nada antes. De ter rido.
+
+O Slayer não respondeu.
+
+**Odin:**
+
+— O lobo.
+
+**Slayer:**
+
+— Está guardado.
+
+**Odin:**
+
+— Ele é perigoso. Os dentes dele...
+
+**Slayer:**
+
+— Eu sei o que os dentes dele fazem. Por isso eu quero ele.
+
+**Odin:**
+
+— Para treino.
+
+**Slayer:**
+
+— Para treino.
+
+O Odin olhou para ele. Com o olho bom. Um olhar comprido.
+
+**Odin:**
+
+— Treino de quem?
+
+O Slayer ficou quieto. O capacete virou um pouco. Para o outro lado do salão. Para a janela. Para um rapaz de terno emprestado, de gravata torta, que agora estava sem armadura, sentado no chão do lado da cadeira da Rias, ainda tremendo um pouco.
+
+O Odin seguiu o olhar. Viu o Issei. Viu a joia verde no dorso da mão esquerda.
+
+**Odin:**
+
+— Ah.
+
+E riu. Baixinho. Não a risada de antes. Uma mais velha.
+
+**Odin:**
+
+— O Imperador Vermelho. Treinando contra os dentes do Fenrir.
+
+**Slayer:**
+
+— Um dia.
+
+**Odin:**
+
+— Você é um homem cruel.
+
+**Slayer:**
+
+— Eu sou um homem que já viu o que acontece com quem não treinou.
+
+O Odin parou de rir. Inclinou a cabeça. Devagar. Mais fundo do que tinha inclinado para qualquer um no salão, nas cinco noites.
+
+E subiu a escada de volta.
+
+### O papel
+
+Às meia-noite, o Sirzechs subiu à escadaria e fez o discurso.
+
+Não foi o discurso que ele tinha escrito. Esse ele tinha jogado fora na noite em que o Slayer disse "o resto é motor", e o segundo que ele escreveu estava no bolso, amassado, e ele não tirou do bolso.
+
+**Sirzechs:**
+
+— Hoje à noite, alguém tentou acabar com a paz antes de ela começar.
+
+O salão ficou quieto.
+
+**Sirzechs:**
+
+— Ele não conseguiu. Não porque os deuses o pararam. Não porque os Maous o pararam. Porque uma nave que eu convidei, cheia de gente de muitos mundos, ficou na frente das nossas crianças. Sem ninguém pedir.
+
+Ele olhou para a Baluarte. Espalhada pelo salão. Para o Leo, ainda arrumando mesa. Para a Rory, ainda com as crianças atrás dela. Para o Price, de chapéu, perto da janela, com uma xícara de chá que alguém tinha feito para ele.
+
+**Sirzechs:**
+
+— Eu não sei como agradecer. Eu não acho que tenha um jeito. Então eu vou fazer o que eu vim fazer.
+
+Ele estendeu a mão para a área de cima.
+
+O papel estava lá. Simples. De uma página. Dizendo que as facções conversavam.
+
+O Odin assinou primeiro. Com uma pena velha, de corvo. Depois o Zeus. Devagar. Olhando para o Kratos lá embaixo enquanto assinava. Depois os outros. Depois os quatro Maous. Depois o Azazel, pelos caídos. Depois o Michael, que tinha chegado tarde, de branco, pelos anjos, e que olhou para o tapete no meio do salão e não perguntou nada.
+
+O papel foi assinado.
+
+E ninguém, em nenhum lugar do salão, achou que tinha sido por causa do papel.
+
+### O bar
+
+Às duas da manhã, o salão estava quase vazio.
+
+O Bumblebee tinha desligado o rádio. O Optimus tinha ido embora com a última criança no colo, devolvendo para a mãe. A Rory tinha dormido em cima de uma mesa, abraçada na alabarda, com o Itami sentado do lado tomando conta. O Soap e o nobre de monóculo jogavam a última mão de truco, sozinhos, de gravata frouxa.
+
+O bar do palácio de Lúcifer ficava num canto, embaixo de uma das varandas. Balcão de pedra preta. Garrafas de coisas que não existiam em outro mundo. E o barman velho, de colete preto, que agora sorria fácil, secando copos.
+
+O Price sentou no primeiro banco. Tirou o chapéu. Pôs no balcão.
+
+**Price:**
+
+— Uma cerveja. Se tiver.
+
+**Barman:**
+
+— Do Submundo ou de fora?
+
+**Price:**
+
+— De fora. Se tiver.
+
+O barman tinha. Pôs na frente dele, num copo alto.
+
+O Ghost sentou no segundo banco. De máscara. De farda de gala amassada. Sem dizer nada. O barman olhou para ele. O Ghost levantou um dedo. O barman entendeu. Pôs outra.
+
+E o terceiro banco rangeu.
+
+Rangeu alto. A madeira gemeu. Os pés de ferro do banco afundaram um pouco no chão de pedra. O barman parou de secar o copo.
+
+A armadura verde-escura estava sentada.
+
+No banco do bar. Do lado do Ghost. Do lado do Price. Com os cotovelos no balcão. As luvas enormes juntas, uma em cima da outra. O visor escuro olhando para as garrafas na prateleira.
+
+O Price olhou para o lado. Não disse nada. Tomou um gole da cerveja.
+
+O Ghost olhou para o lado. Não disse nada também.
+
+O barman olhou para a armadura. Para o visor. Para as luvas. Para o banco, que ainda gemia.
+
+**Barman:**
+
+— O senhor vai querer alguma coisa?
+
+O Slayer ficou quieto um tempo.
+
+Lá no salão, o Soap gritou "truco!" e o nobre de monóculo gritou "seis!". A Rory roncou em cima da mesa. Pela janela, a Infinity estava parada no céu cinza da capital, enorme, com as luzes dos conveses acesas, uma por uma, como uma cidade.
+
+**Slayer:**
+
+— Uma cerveja.
+
+O barman pegou o terceiro copo.
+
+<!-- fim do capítulo 59 -->
+
+## Capítulo 60 — Todo mundo fica sabendo
+
+### De manhã
+
+No Submundo, notícia não anda. Voa.
+
+Às sete da manhã do dia seguinte, não tinha uma casa na capital onde não se falasse disso. Às nove, não tinha um território. Ao meio-dia, até as famílias mais longe, das montanhas do norte, que não tinham ido à festa, já sabiam.
+
+Cada um sabia de um jeito.
+
+Uns diziam que o homem de armadura tinha parado o Fenrir com um dedo. Outros, que tinha sido com a cabeça. Outros, que ele só olhou e o lobo deitou. Uns diziam que o careca de tatuagem tinha matado o Loki com as mãos. Outros, que tinha sido com as correntes. Outros, que ele nem tinha encostado, só olhado, e o deus tinha caído sozinho.
+
+Ninguém dizia a mesma coisa. Mas todo mundo dizia o mesmo fim.
+
+Ninguém se mete com a nave.
+
+### Os jovens demônios
+
+Às dez da manhã, os jovens chegaram ao castelo Gremory.
+
+Não foram convidados. Só vieram. Um círculo mágico depois do outro, no jardim, assustando o jardineiro velho pela terceira vez naquele mês.
+
+O Sairaorg, primeiro. Depois a Seekvaira, de óculos. Depois o Saji, correndo, porque a Sona tinha vindo antes e ele tinha ficado para trás. Depois dois rapazes da família Glasya-Labolas, os do truco. Depois uma moça da família Agares. Depois outros, muitos, que a Rias conhecia de nome e de festa, e que nunca tinham vindo ao castelo dela.
+
+Todos com a mesma cara.
+
+A Rias desceu a escadaria do castelo de roupa de casa, de cabelo preso, com uma xícara de chá na mão. Olhou para o jardim cheio.
+
+**Rias:**
+
+— O que vocês querem?
+
+Vinte vozes ao mesmo tempo.
+
+— Ele está aqui?
+
+— O de armadura!
+
+— O careca!
+
+— É verdade que ele socou o Fenrir?
+
+— Quanto pesa aquela armadura?
+
+— O careca é mesmo deus?
+
+— Ele matou deuses de verdade?
+
+— Dá para subir na nave?
+
+— O lobo está onde?
+
+— É verdade que ele bebeu cerveja?
+
+A Rias levantou a mão. Ninguém parou. Ela levantou a outra mão. Pararam um pouco.
+
+**Rias:**
+
+— Um de cada vez.
+
+Ninguém conseguiu ser um de cada vez.
+
+### O Price no jardim
+
+Foi o Price quem desceu primeiro. Pela coluna de luz azul. De chapéu de pescador. Com uma lata de chá do mercado da esquina debaixo do braço, porque tinha prometido uma para a Lady Venelana.
+
+Os jovens viram a coluna de luz e correram para ela.
+
+O Price parou. Olhou para trinta demônios jovens correndo na direção dele. Suspirou.
+
+**Price:**
+
+— Bom dia.
+
+**Rapaz Glasya-Labolas:**
+
+— Capitão! O senhor estava lá! O senhor viu tudo!
+
+**Price:**
+
+— Vi.
+
+**Moça Agares:**
+
+— Como ele fez aquilo? Com o lobo?
+
+**Price:**
+
+— Com a mão.
+
+**Moça Agares:**
+
+— Mas como?
+
+O Price pensou.
+
+**Price:**
+
+— Do mesmo jeito que ele faz tudo. Ele decide, e faz.
+
+**Saji:**
+
+— E o careca? É verdade o que ele disse? Que ele matou todos os deuses do mundo dele?
+
+O jardim ficou quieto.
+
+O Price olhou para o Saji. Para o rapaz de cabelo loiro, magro, que tinha passado uma noite inteira comendo com o Kota e o Leo.
+
+**Price:**
+
+— É verdade.
+
+**Saji:**
+
+— Todos?
+
+**Price:**
+
+— Todos os que estavam no caminho dele.
+
+**Saji:**
+
+— E ele é... ele é perigoso?
+
+O Price pensou mais. Depois sorriu. Pela metade.
+
+**Price:**
+
+— Ele sentou na mesa com uma menina loira que reza, ontem à noite, e deu a fruta dele para ela. Você decide.
+
+### O Sairaorg e o Issei
+
+O Sairaorg não perguntou nada ao Price.
+
+Ele atravessou o jardim até a escadaria, onde o Issei tinha aparecido atrás da Rias, de camiseta e calça de moletom, de cabelo bagunçado, de cara de quem tinha dormido três horas.
+
+**Sairaorg:**
+
+— Hyoudou.
+
+**Issei:**
+
+— Ah. Bom dia.
+
+**Sairaorg:**
+
+— Ontem à noite. Quando o lobo entrou. Você estava de armadura antes de ele passar pela janela.
+
+**Issei:**
+
+— Estava.
+
+**Sairaorg:**
+
+— Sem contar.
+
+**Issei:**
+
+— Sem contar.
+
+O Sairaorg olhou para ele um tempo. Para a mão esquerda. Para a joia.
+
+**Sairaorg:**
+
+— No pátio, há dois dias, você ainda pensava meio segundo. O Titus disse.
+
+**Issei:**
+
+— É. Depois eu parei de pensar.
+
+**Sairaorg:**
+
+— Como?
+
+O Issei coçou a cabeça. Olhou para o céu. Para a nave.
+
+**Issei:**
+
+— Um cara de armadura me mandou ficar quieto e ouvir. Eu ouvi. O Ddraig estava respirando junto comigo o tempo todo. Eu só não tinha percebido.
+
+**Ddraig (alto, da joia):**
+
+— *Ele demorou duas semanas para perceber. Eu respiro alto.*
+
+Os jovens em volta riram. O Sairaorg não riu. Estendeu a mão para o Issei.
+
+**Sairaorg:**
+
+— Quando for o nosso jogo, eu quero você assim.
+
+O Issei apertou a mão dele. Forte.
+
+**Issei:**
+
+— Vai ter.
+
+### As perguntas que ninguém respondeu
+
+Ao meio-dia, o Sirzechs desceu também. E o Azazel. E a Sona, de caderno. E o jardim do castelo Gremory virou uma sala de aula, com os jovens sentados na grama, e o Price e o Azazel de pé na frente, respondendo o que podiam.
+
+Quanto pesava a armadura. *Ninguém sabe.* O Price disse que o banco do bar tinha afundado dois centímetros.
+
+De onde ele vinha. *De um lugar onde ele ia para o inferno para os demônios pararem.* O jardim ficou quieto quando o Azazel disse isso. Depois um rapaz perguntou, baixinho, se os demônios de lá eram como eles. O Azazel disse que não. Que os de lá não acenavam.
+
+Se ele tinha rosto. *Ninguém nunca viu.* O Price disse que nem ele.
+
+Se ele tinha nome. *Tinha. Ninguém usa.*
+
+Se a nave ia ficar. O Sirzechs respondeu essa. *Enquanto for convidada.*
+
+E onde estava o lobo.
+
+Ninguém respondeu essa. O Azazel olhou para o Price. O Price olhou para o céu.
+
+**Price:**
+
+— Guardado.
+
+**Rapaz Glasya-Labolas:**
+
+— Para quê?
+
+O Price ficou um tempo quieto. Depois olhou para a escadaria. Para o Issei, sentado no degrau de cima, com a Rias do lado e a Koneko do outro.
+
+**Price:**
+
+— Para um dia.
+
+### Lá em cima
+
+Na ponte da Infinity, de pé na janela grande, em cima da marca gasta no chão, o Slayer olhava para baixo.
+
+Para o castelo Gremory. Para o jardim cheio de jovens demônios sentados na grama. Para o Price, de chapéu, respondendo pergunta. Para o Issei, no degrau.
+
+Atrás dele, o Shockwave estava no lugar de sempre, entre as colunas. O V no degrau, com o livro. O Hajime, de pés em cima do painel de novo.
+
+**Shockwave:**
+
+— Comandante. As perguntas do jardim. Quer que eu registre?
+
+**Slayer:**
+
+— Registra.
+
+**Shockwave:**
+
+— Todas?
+
+**Slayer:**
+
+— Todas.
+
+**Shockwave:**
+
+— Algumas não têm resposta.
+
+O Slayer ficou quieto. Lá embaixo, um demônio jovem de cabelo verde levantou a mão no jardim e perguntou alguma coisa ao Price. O Price apontou para cima. Para a nave. Para a janela grande. E trinta cabeças, no jardim do castelo Gremory, viraram para o céu ao mesmo tempo, procurando.
+
+O Slayer levantou a mão direita.
+
+E acenou. Uma vez.
+
+Ninguém lá embaixo conseguia ver a janela daquela distância.
+
+Mas o Issei, no degrau, acenou de volta.
+
+<!-- fim do capítulo 60 -->
