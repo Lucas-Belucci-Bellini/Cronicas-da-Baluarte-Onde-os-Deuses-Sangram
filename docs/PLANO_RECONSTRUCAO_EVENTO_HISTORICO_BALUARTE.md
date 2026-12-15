@@ -285,9 +285,9 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 1.1
 
-Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 1260. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 1440. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
 ```mermaid
 flowchart TD
@@ -321,7 +321,12 @@ flowchart TD
  D --> L[Liga da Justiça / Vingadores]
  D --> MI[Militech: colaboração condicional]
  D --> AS[Arasaka: relação indefinida]
- D --> NU[NUSA: contato via Songbird]
+ D --> NU[NUSA: contato via Songbird e resgate de Myers]
+ AS --> SA[Saburo: colaboração com Bastion]
+ NY --> LC[Liberty City: região interna]
+ LC --> MP[O Poço: mercado informal multiversal]
+ T --> RE[Relic de Segunda Geração: V]
+ PO --> LC
  B -.-> E[Evento histórico: propostas]
  E --> Q[27 quarteirões]
  E --> EX[Exposições e cultura]
@@ -330,3 +335,7 @@ flowchart TD
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
+
+### Arco 03 — oitava passagem (linhas 1261–1440)
+
+Final do capítulo 22, capítulos 23–24 e início do 25. Saburo fornece a V o Relic de Segunda Geração e passa a colaborar como estrategista da Bastion. Liberty City é descrita como região interna de Night City; O Poço evidencia circulação informal de bens de vários universos e conflitos éticos sobre a autonomia dos Servos. O portal BMRR-NC demonstra conexão com Liberty City. Myers é encontrada viva, mas o desfecho do resgate permanece pendente. A cronologia da queda presidencial merece conferência: capítulo 22 relata a queda e capítulo 24 a apresenta em andamento. Para o evento, propor pavilhão de história econômica e intercâmbio cultural legal, exposição fictícia do Relic e eventual recepção diplomática da NUSA, condicionada aos desfechos. Diagrama mestre atualizado para 1.1. Próxima linha: 1441. Nenhum original alterado.
