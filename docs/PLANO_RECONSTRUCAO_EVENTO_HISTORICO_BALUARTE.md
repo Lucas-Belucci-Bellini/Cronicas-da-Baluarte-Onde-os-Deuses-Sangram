@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -448,6 +448,14 @@ flowchart TD
  TO6 --> PT32[Portais da Terra Oca: confirmados no cap 32]
  TO6 --> TEMP32[Templo e cidade submersa de Godzilla]
  TEMP32 --- MOT6
+ FB30 --> FU37[Extensão estratégica no Monte Fuji: cap 37]
+ FU37 --> BC37[Base de Contenção do Fuji]
+ BC37 --- GOD5
+ FU37 --> TC37[Torre de comando mencionada no epílogo]
+ M --> W37[Wasteland Fallout: santuário dos Titãs]
+ W37 --> ECO37[Novo ecossistema ficcional]
+ W37 --- BM37[Behemoth e Methuselah]
+ M --> BOS37[Boston: encerramento da saga Monstro Zero]
  SF6 --> EST6[Estádio de refugiados: cap 12]
  B --> CR6[Cronologia: Fenda 2030 segundo Slayer / São Francisco 2084 / Yunnan 2089]
  ALFA6 --> DEUS6[DEUS IRAE: mencionado em 2089; vínculo com Hell-Breaker incerto]
@@ -532,7 +540,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.9
+## 14. Diagrama de comando das equipes — versão 4.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -592,7 +600,10 @@ flowchart TD
  BAC32 --- MONC6
  BAC32 --- J632[Seis Jaegers originais no cap 32: pilotos adicionais pendentes]
  S --- GOD34[Godzilla: reconhecimento mútuo no cap 34, sem subordinação]
- GOD34 --- MOTH34[Mothra: vínculo simbiótico]
+ GOD34 --- MOTH34[Mothra: vínculo simbiótico; sacrifício no cap 36]
+ S --> SEG37[Coalizão: autoridade máxima sobre segurança planetária segundo epílogo]
+ B --> SER37[Ishiro Serizawa: principal consultor científico no cap 37]
+ GOD34 --- TIT37[Titãs: autoridade natural de Godzilla, independente da Coalizão]
  S --- ST30[Stenz aceita jurisdição na crise; permanência não demonstrada]
  AL6 --- MARK6[Mark Russell: consultor ouvido por Slayer no cap 27]
  B --- CUS30[Custodes: guarda do grande salão; comandante local desconhecido]
@@ -825,3 +836,7 @@ Final do cap 26, caps 27–29 e parte do 30. Cap 30 identifica Fortaleza Baluart
 ### Arco 06 — oitava passagem (linhas 1261–1440)
 
 Final do cap 30 e caps 31–34. Stenz aceita jurisdição de Slayer durante a crise sob pressão; não inferir transferência institucional permanente. Tumba Silenciosa mencionada abaixo da Fortaleza, sem detalhamento. Sala de Guerra Central identificada. Mothra adulta estabelece vínculo simbiótico com Godzilla, cuja sobrevivência é confirmada no cap 31 e recuperação no cap 34. Doca Subterrânea Zero abriga Baluarte-Alpha, também denominado Leviatã de Argent, classe Titan-Class Carrier, projeto UNSC, engenharia Militech e reforço Autobots. Hangares, laboratórios de bioacústica, manutenção e ponte confirmados. Seis Jaegers chamados originais no cap 32: Gipsy Danger, Striker Eureka, Crimson Typhoon, Cherno Alpha, Coyote Tango e Tacit Ronin; distinguir dos cinco guardiões anteriores, pilotos adicionais não identificados. Slayer ocupa posto central, capitão permanente desconhecido; Chief coordena Spartans a bordo. Isaac Clarke atua em engenharia fictícia com Chief e V; Serizawa demonstra compromisso com Godzilla, Chief procura preservar sua vida. Portais da Terra Oca, templo e cidade submersa confirmados; Baluarte-Alpha acessa região, mas HQ permanente não demonstrado. Godzilla reconhece Slayer como aliado no cap 34, sem submissão. Para evento: exposição do Baluarte-Alpha, história dos seis Jaegers, ciência e cultura da Terra Oca, acesso público por portal apenas como proposta sujeita a confirmação e segurança narrativa. Diagramas mestre 4.6 e comando 3.9. Próxima linha 1441. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — nona passagem e encerramento editorial (linhas 1441–1620)
+
+Caps 35–37 e marcador FIM DA SAGA MONSTRO ZERO; consulta adicional 1621–1800 retornou vazia. Ghidorah derrotado, Mothra sacrifica-se, Godzilla sobrevive e os demais Titãs reconhecem sua autoridade natural. Behemoth e Methuselah migram à Wasteland Fallout, novo santuário com transformação ecológica ficcional; destino individual de Scylla e Rodan não explicitado. Godzilla escolhe repousar na Base de Contenção do Fuji, extensão estratégica da Fortaleza Baluarte no Japão. Torre de comando mencionada. Serizawa torna-se principal consultor científico da Baluarte; não inferir comando de todos os cientistas ou incorporação integral da Monarca. Coalizão sob Slayer detém autoridade máxima sobre segurança planetária segundo epílogo, não sobre todos os governos ou Titãs. Chief coordena apoio à família Russell no cap 35; Mark, Emma e Madison reunidos, situação jurídica de Emma não informada. Jaeger pessoal de Slayer sofre danos graves no cap 36, nome não explicitado; não presumir identidade com DEUS IRAE ou Hell-Breaker. Localização do cap 35 alterna Boston/Washington D.C., Fenway Park e Boston confirmados no desfecho; registrar inconsistência sem corrigir original. Para evento: pavilhão científico de Serizawa, história do Fuji e Wasteland, representação respeitosa dos Titãs sem presumir disponibilidade para visitação. Diagramas mestre 4.7 e comando 4.0. Arco 06 encerrado editorialmente; 6/25 arcos. Próximo arco 07. Nenhum original ou configuração Vercel alterado.
