@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 5.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 5.3
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -479,6 +479,10 @@ flowchart TD
  SK7 --- KONG7[Kong: guardião independente]
  B --- SK7
  SK7 --> ADM7[Território declarado por Slayer cap 27; termos administrativos pendentes]
+ SK7 --> OBS7[Posto de observação permanente: epílogo]
+ OBS7 --- GU7[Guarnição internacional: EUA / Rússia / OTAN]
+ B --> BC7[Base Central: destino da retirada no epílogo]
+ AT7 --- BC7
  SK7 --> MN7[Montanha Negra]
  CEM7 --> TR7[Túmulo dos Reis]
  VIG7 --- AT7[Cinco transportes Classe-Atlas presentes no epílogo; nomes pendentes]
@@ -572,7 +576,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 4.5
+## 14. Diagrama de comando das equipes — versão 4.6
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -658,6 +662,13 @@ flowchart TD
  OP7 --> AER7[Coordenação circunstancial de unidades aéreas cap 24]
  EXP7 --> LOG7[Jack Cooper e Ratchet: logística final no epílogo]
  KG7 --- ADMKG7[Guarda territorial da Ilha da Caveira declarada cap 27]
+ B --> GUI7[Guarnição internacional permanente da Ilha da Caveira]
+ GUI7 --- NATO7[Comandante OTAN não nomeado; alcance da autoridade pendente]
+ GUI7 --- USG7[Contingente americano]
+ GUI7 --- RUG7[Contingente russo]
+ GUI7 --- OTG7[Contingente OTAN]
+ PR7 --- NATO7
+ GUI7 --- KG7
  MIX7 --- BRAV6
  EXP7 --- HAY7[Samuel Hayden: colaboração de engenharia remota cap 22; cargo permanente pendente]
  EXP7 --- MARLOW7
@@ -931,3 +942,7 @@ Restante cap 18, caps 19–22 e título cap 23. Rin e Shirou identificam muralha
 ### Arco 07 — quinta passagem (linhas 721–900)
 
 Caps 23–27 e início do epílogo A Sentinela do Pacífico. Slayer declara Ilha da Caveira território da Baluarte sob guarda de Kong no cap 27; consentimento Iwi, termos políticos e administração permanente não demonstrados. Montanha Negra e Túmulo dos Reis catalogados. Kong comunica intenções por gestos interpretados por Conrad; Packard passa a reconhecer motivações de Kong, sem abandonar postura conflituosa. Chief aponta riscos, Brooks e San Lin mantêm pesquisa, Optimus TF Prime coordena unidades aéreas circunstancialmente no cap 24, Price mantém coordenação 141. Time 6 recebe ordens de Packard, composição e comandante permanente desconhecidos. Jack Cooper e Ratchet coordenam logística final no epílogo. Cinco transportes Classe-Atlas presentes, nomes individuais não informados; não inferir que Vigilante esteja entre eles. Cinco Jaegers nomeados na retirada: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango. Hellwalker pilotado por Slayer, destino no epílogo ainda pendente. Bravo novamente inclui Ford Brody, Sam Fisher, 47 e veteranos ARMA. Grande derrotado no cap 27; distinção entre Skull Devil, Alfa e Grande apresenta ambiguidade nos caps 24–26, não unificar automaticamente. A insubordinação inicialmente pretendida por Packard não está confirmada como ação independente, pois recebe autorização posterior. Para evento: retrospectiva da aliança com Kong, galeria Classe-Atlas, reconhecimento da logística e representação cultural Iwi mediante consentimento. Diagramas mestre 5.2 e comando 4.5. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
+
+### Arco 07 — sexta passagem e encerramento (linha 901 até o fim)
+
+Epílogo A Sentinela do Pacífico. Posto de observação permanente estabelecido por ordem de Slayer, com guarnição internacional de EUA, Rússia e OTAN. Comandante OTAN não nomeado responde a Price na despedida; alcance de sua autoridade sobre outros contingentes e vice não explicitados. Price reconhece Kong como guardião autônomo da ilha; não inferir subordinação de Kong nem soberania consentida pelos Iwi. Transportes retornam à Base Central da Baluarte, relação física com Fortaleza oceânica, Hong Kong e Fuji ainda pendente. A ilha é descrita como porto seguro da Baluarte, sem confirmação de instalações portuárias adicionais. Para evento: representação institucional das três delegações, retrospectiva da cooperação com Kong e reconhecimento das equipes de observação; participação dos Iwi condicionada a consentimento. Pendências cumulativas: cronologia 1944–2102, comando permanente Bravo e Time 6, identidade dos transportes, relação entre Hellwalker/DEUS IRAE/Hell-Breaker, administração Iwi. Consulta adicional 1081–1260 retornou vazia. Arco 07 concluído editorialmente, 7/25. Diagramas mestre 5.3 e comando 4.6. Próximo arco 08. Nenhum original ou configuração Vercel alterado.
