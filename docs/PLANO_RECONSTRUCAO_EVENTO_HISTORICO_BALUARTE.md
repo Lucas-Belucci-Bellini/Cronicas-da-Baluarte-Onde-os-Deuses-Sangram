@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.3
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -414,11 +414,16 @@ flowchart TD
  D --> MON6[Monarca: pesquisa de Titãs]
  MON6 --> YUN6[Templo da Mariposa: Yunnan, 2089]
  MON6 --> ORCA6[ORCA: tecnologia fictícia de comunicação]
+ MON6 --> CB6[Castle Bravo: base subaquática e posto de escuta]
+ MON6 --> ARGO6[ARGO: fortaleza voadora da Monarca]
+ MON6 --> P176[17 pontos de contenção revelados no cap 18]
+ MON6 --> EG6[Equipe G]
+ MON6 --- CONF6[Crise de confiança com Coalizão: caps 18–21]
  YUN6 --- MOT6[Mothra: Titã independente]
  SH6 --- HK6[Shatterdome Hong Kong: QG da Coalizão no cap 15; equivalência nominal a confirmar]
  HK6 --> HR6[Hangar de Deslocamento Rápido: base da Coalizão]
  SF6 --> EST6[Estádio de refugiados: cap 12]
- B --> CR6[Cronologia: São Francisco 2084 / Yunnan 2089]
+ B --> CR6[Cronologia: Fenda 2030 segundo Slayer / São Francisco 2084 / Yunnan 2089]
  ALFA6 --> DEUS6[DEUS IRAE: mencionado em 2089; vínculo com Hell-Breaker incerto]
  MON6 --- MAR6[Marinha dos EUA: jurisdição anunciada por Stenz]
  M --> JAN6[Janjira]
@@ -501,7 +506,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.5
+## 14. Diagrama de comando das equipes — versão 3.6
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -559,6 +564,10 @@ flowchart TD
  AL6 --> CH16[Master Chief: coordenação circunstancial anunciada no cap 16]
  AL6 --- MONC6[Comitiva Monarca: Serizawa / Graham / Coleman no cap 17]
  MONC6 --- RUS6[Emma e Mark Russell: especialistas ORCA]
+ MONC6 --- FOS6[Coronel Foster: comando local da Equipe G no cap 20]
+ FOS6 --> BAR6[Barnes]
+ FOS6 --> MARZ6[Martinez]
+ MONC6 --- RICK6[Rick Stanton: colaboração científica; filiação à Equipe G não confirmada]
  BRAV6 --> CONT6[Agente 47 e Sam Fisher: presença confirmada em 2089]
  AL6 --> MAG6[Shirou / Saber / Rin / Archer]
  AL6 --> DV6[Dante / Vergil]
@@ -759,3 +768,7 @@ Final do cap 7, caps 8–10 e parte do 11. Ford exerce liderança circunstancial
 ### Arco 06 — quarta passagem (linhas 541–720)
 
 Final do cap 11 e caps 12–17. Ambos os MUTOs do conflito de São Francisco mortos; Godzilla recupera-se e retorna ao oceano, independente. V pilota Pelican UNSC no resgate de Ford; Chief e Bumblebee colaboram. Jaegers e Autobots ajudam sobreviventes; família Brody reunida no estádio. Cap 13 fixa São Francisco em 2084 e Yunnan em 2089. Família Russell: Emma, Mark, Madison e Andrew (falecido em 2084). Emma conclui ORCA, tecnologia fictícia de comunicação com Titãs; Mothra desperta no Templo da Mariposa. Alan Jonah antagonista. Cap 15 identifica Shatterdome Hong Kong como QG da Coalizão; equivalência com Sherrodome a confirmar. World News e protestos evidenciam divergência pública sobre Titãs. Serizawa, Vivienne Graham e Sam Coleman representam Monarca perante Senado no cap 16 e lideram comitiva no cap 17. Titus explicitamente capitão; Chief anuncia coordenação circunstancial da ALFA no cap 16, sem substituir Slayer. Agente 47 e Sam Fisher continuam na Bravo em 2089. DEUS IRAE mencionado em 2089, relação com Hell-Breaker não esclarecida. Mark aceita colaborar por sua família; Serizawa defende equilíbrio ecológico; Price objetivo; Kratos enfatiza responsabilidade familiar. Para evento: cronologia histórica, ciência dos Titãs, memória das famílias, acolhimento civil e diversidade de opiniões; não presumir unanimidade pública. Diagramas mestre 4.2 e comando 3.5. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — quinta passagem (linhas 721–900)
+
+Final do cap 17, caps 18–21 e início do 22. Castle Bravo é base subaquática e posto de escuta da Monarca; ARGO é fortaleza voadora da mesma organização, não propriedade confirmada da Baluarte. Monarca revela 17 pontos de contenção, número total de Titãs não necessariamente definitivo. Coronel Foster comanda Equipe G no cap 20; Barnes e Martinez integrantes, vice desconhecido. Rick Stanton colaborador científico, filiação formal à Equipe G incerta. Slayer afirma fechamento da Fenda em 2030 no cap 19, 54 anos antes de São Francisco 2084 e 59 antes de Yunnan 2089. Mark relata participação original no ORCA; Emma desenvolveu versão posterior. Serizawa admite omissão por receio das consequências para a pesquisa; Optimus cobra transparência, Slayer reage coercitivamente, Mark demonstra capacidade de conter conflito apesar do ressentimento, Dante mantém humor. Não tratar coerção como modelo de liderança. Mothra se encasula após incidente de Yunnan; Monstro Zero suspeito de origem extraterrestre, confirmação pendente. Nave Capital de transporte pesado solicitada, identidade e chegada não confirmadas; cap 21 ocorre na ARGO, não presumir equivalência. V e Johnny Silverhand mencionados, situação individual a confirmar. Para evento: exposição histórica da Monarca e da ARGO, cronologia, debate científico e transparência institucional; distinguir Castle Bravo da Equipe Bravo. Diagramas mestre 4.3 e comando 3.6. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
