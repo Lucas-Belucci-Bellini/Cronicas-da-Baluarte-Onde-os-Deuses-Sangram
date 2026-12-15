@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 3.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 3.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -376,7 +376,10 @@ flowchart TD
  MEM5 --> VR5[V e Ratchet: colaboração técnica]
  MEM5 --> REST5[Optimus TF Prime: memórias restauradas no cap 33]
  BC5 --> MED5[Laboratório médico: Orion Pax, caps 31–33]
- D --> TRUCE5[Trégua com Decepticons TF Prime: cap 29]
+ M --> TU5[Terra Unificada: base principal mencionada no cap 33]
+ TU5 --> BTU5[Base da Terra Unificada: acolhimento de June no cap 35]
+ BC5 --- BTU5
+ D --> TRUCE5[Trégua com Decepticons TF Prime: cap 29; rompida nos caps 33–34]
  TRUCE5 --> UNI
  UNI --> DORM5[Unicron: dormência confirmada no cap 31]
  BC5 --> PC5[Poço das Centelhas / núcleo de Primus]
@@ -449,7 +452,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 2.7
+## 14. Diagrama de comando das equipes — versão 2.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -494,6 +497,9 @@ flowchart TD
  CON5 --> DEF5[Optimus Bayverse: estratégia de defesa planetária, cap 32]
  CON5 --> REC5[Optimus WFC: liderança da reconstrução, cap 32]
  CON5 --> RET5[Optimus TF Prime: retorna no cap 33; redistribuição de cargos a confirmar]
+ CON5 --> DEF35[Primes: coordenação conjunta de defesa no cap 35]
+ B --> CH35[Master Chief: responsabilidade de defesa em missão no cap 35]
+ B --> CIV35[Ratchet e V: acolhimento de June Darby no cap 35]
  B --> BCMD5[Base Bastion-Cybertron: comando permanente a confirmar]
  BCMD5 --> ENGCO5[UAC e UNSC: construção conjunta]
  BCMD5 --> RWE5[Ratchet e engenheiros de Wheeljack: coordenação técnica no cap 25; variante a confirmar]
@@ -630,3 +636,7 @@ Capítulos 27–29 e início do 30. Megatron TF Prime retorna e reassume comando
 ### Arco 05 — décima passagem (linhas 1621–1800)
 
 Final do capítulo 30, capítulos 31–32 e início do 33. Unicron retorna à dormência; Optimus TF Prime perde memórias e retorna à identidade Orion Pax. G-Man e Gordon Freeman colaboram no resgate, sem novo vínculo institucional confirmado. G-Man entrega Orion à Base Bastion; V, Ratchet e Slayer colaboram na restauração fictícia de memória, bem-sucedida no início do cap 33 segundo reconhecimento do próprio Optimus. Durante a ausência, Optimus Bayverse assume estratégia de defesa planetária e Optimus WFC lidera reconstrução; Bumblebees lideram patrulhas no cap 32. Não presumir redistribuição permanente após retorno. Megatron permanece interlocutor desconfiado, com ala própria sob supervisão na base; trégua não equivale a adesão. Profecia e Relíquias dos Primes mencionadas no cap 33, desfecho pendente. Para evento: exposição de memória e identidade, reconhecimento de equipes médicas e científicas, registro de sucessão temporária e autonomia dos líderes. Diagramas mestre 3.4 e comando 2.7. Próxima linha 1801. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima primeira passagem (linhas 1801–1980)
+
+Final do capítulo 33, capítulos 34–35 e início do 36. Trégua com Megatron rompida; Nemesis lidera frota Decepticon, Shockwave acompanha. Terra Unificada identificada como sede da base principal terrestre; transdobra orbital da Base Bastion mencionada, mas relação física entre Bastion-Cybertron, Hellbreaker e base terrestre permanece ambígua. June Darby descobre a ligação de Jack com a Resistência Multiversal e é acolhida na base; Optimus pede desculpas pelas circunstâncias, Ratchet e V recebem responsabilidade pelo acolhimento. Primes coordenam defesa conjunta e Chief recebe responsabilidade de defesa em missão no cap 35, sem novo cargo permanente. Jack é orientado a permanecer com a mãe. Profecia do Cálice de Sangue tem interpretação proposta, desfecho pendente. Para evento: acolhimento familiar, transparência com moradores, representação das equipes e distinção entre bases e naves. Não presumir participação dos Decepticons nem reproduzir detalhes operacionais do conflito. Diagramas mestre 3.5 e comando 2.8. Próxima linha 1981. Nenhum original ou configuração Vercel alterado.
