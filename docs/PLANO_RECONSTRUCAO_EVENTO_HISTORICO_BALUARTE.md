@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 3.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 3.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -389,7 +389,13 @@ flowchart TD
  GAL5 --> EXE5[Executer: grafia do original, cap 41]
  COL5 --> RETCOL5[Retorno de delegações aos seus domínios: cap 42]
  D --> URD5[Urdak / Maykrs: nova ameaça]
- URD5 --> DAV5[Davoth: retorno no cap 43]
+ URD5 --> DAV5[Davoth: derrotado no cap 45]
+ TU5 --> GOD5[Godzilla: guardião natural independente]
+ TU5 --> CITY5[Nova cidade em Nevada: cap 46]
+ CITY5 --> ENG46[Ratchet e V / tecnologia do Sherrodome]
+ TU5 --> EMB5[Embaixada permanente dos Primes]
+ TU5 --> FDG5[Força de Defesa Global]
+ BTU5 --> FEST5[Celebração de humanos e Autobots: cap 46]
  COL5 --> HEL5[Helldivers: convocados]
  COL5 --> T05[Terra-0: NATO, EUA e Rússia no contexto ficcional]
  COL5 --> AD5[Argent D'Nur]
@@ -467,7 +473,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.0
+## 14. Diagrama de comando das equipes — versão 3.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -515,6 +521,10 @@ flowchart TD
  CON5 --> DEF35[Primes: coordenação conjunta de defesa no cap 35]
  B --> CH35[Master Chief: responsabilidade de defesa em missão no cap 35]
  CH35 --> CG5[Coordenação global com Optimus Bayverse e WFC no cap 38]
+ B --- FDGC5[Força de Defesa Global: comando permanente não identificado]
+ FDGC5 --- MC46[Master Chief: treinamento]
+ FDGC5 --- NAT46[NATO / EUA / Rússia]
+ CON5 --> EMB46[Embaixada permanente: cap 46]
  B --- COAL5[Coalizão circunstancial do cap 39]
  COAL5 --> IMPER5[Imperador da Humanidade: autoridade identificada]
  COAL5 --> NATO5[NATO: general sem nome]
@@ -673,3 +683,7 @@ Final do capítulo 36, capítulos 37–39. Megatron sobrevive e Starscream o res
 ### Arco 05 — décima terceira passagem (linhas 2161–2340)
 
 Final do capítulo 39, capítulos 40–42 e parte do 43. Lord Hood e Grande Moff Tarkin coordenam suas respectivas forças no cap 40; líder dos Helldivers não nomeado. Darth Vader e esquadrão pessoal mencionados; Luke Skywalker lidera Jedi, frota rebelde integrada circunstancialmente no cap 41. Infinity presente no cap 40, Executer (grafia original) com Tarkin no convés no cap 41; capitães permanentes não confirmados. Nemesis derrubada, Megatron morre, Starscream rende-se e aceita isolamento lunar. Shockwave trabalha sob custódia nos caps 42–43. Delegações retornam aos seus domínios no cap 42, não presumir incorporação permanente. Reserva de Energon começa a estabilizar Primus, restauração completa não confirmada. Maykrs/Urdak e Khan Maykr introduzidos como nova ameaça; Davoth retorna no cap 43. Frequência Negativa e ruptura do selo são explicações ficcionais apresentadas por Shockwave. Continuidade: retorno de Shockwave ao trabalho após derrota sem transição detalhada; sequência temporal entre caps 42 e 43 a verificar. Para evento: catálogo histórico de naves, delegações independentes, reconstrução e memória da paz; confirmar disponibilidade no arco 25. Diagramas mestre 3.7 e comando 3.0. Próxima linha 2341. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima quarta passagem e encerramento editorial (linha 2341 até o marcador de fim)
+
+Final do capítulo 43 e capítulos 44–46. Davoth derrotado no cap 45; Godzilla atua como guardião natural independente, MUTOs sobreviventes mencionados. Cap 46: nova cidade em Nevada construída com tecnologia do Sherrodome e engenharia de Ratchet e V; June e Jack recebem residência. Primes estabelecem embaixada permanente; Força de Defesa Global reúne NATO, Rússia e EUA, Chief auxilia treinamento, comandante permanente não identificado. Portais estabilizados segundo V. Celebração com música, banquete e convivência de humanos e Autobots constitui precedente para evento, sem confirmar identidade com festival posterior. Slayer demonstra serenidade e confiança nos aliados. Manter distinção entre Godzilla e equipes subordinadas, entre embaixada e comando militar, e entre reconstrução urbana e restauração completa de Primus (não confirmada). Variante de Optimus na liderança conjunta com Chief no cap 44 não explicitada. Síntese do arco: Frota Vanguard, Hellbreaker, Jasper, Bastion-Cybertron, três Primes, mudanças diplomáticas e reconstrução. Revisão editorial do arco 05 concluída até marcador narrativo de fim; 5/25 arcos (20%). Diagramas mestre 3.8 e comando 3.1. Próximo arco 06. Nenhum original ou configuração Vercel alterado.
