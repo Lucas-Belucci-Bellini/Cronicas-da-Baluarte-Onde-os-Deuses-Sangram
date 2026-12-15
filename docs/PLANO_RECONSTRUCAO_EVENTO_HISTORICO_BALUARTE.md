@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -430,6 +430,13 @@ flowchart TD
  YUN6 --- MOT6[Mothra: Titã independente]
  SH6 --- HK6[Shatterdome Hong Kong: QG da Coalizão no cap 15; equivalência nominal a confirmar]
  HK6 --> HR6[Hangar de Deslocamento Rápido: base da Coalizão]
+ HK6 --> FB30[Fortaleza Baluarte: antigo Shatterdome, cap 30]
+ FB30 --> PORT30[Porto: presença de frotas americana e russa]
+ FB30 --> COM30[Torres de comunicação quântica interdimensional]
+ FB30 --> DOC30[Docas de manutenção: DEUS IRAE]
+ FB30 --> SAL30[Grande salão: Custodes e reator do Cálice Sagrado]
+ FB30 --> PAT30[Pátio central: logística Autobots]
+ FB30 --> ESC30[Escudos da Fortaleza]
  SF6 --> EST6[Estádio de refugiados: cap 12]
  B --> CR6[Cronologia: Fenda 2030 segundo Slayer / São Francisco 2084 / Yunnan 2089]
  ALFA6 --> DEUS6[DEUS IRAE: mencionado em 2089; vínculo com Hell-Breaker incerto]
@@ -514,7 +521,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.7
+## 14. Diagrama de comando das equipes — versão 3.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -568,6 +575,10 @@ flowchart TD
  CON5 --> EMB46[Embaixada permanente: cap 46]
  S --> AL6[ALFA TIME: comando explícito de Slayer no cap 3]
  AL6 --> MC6[Master Chief: núcleo tático]
+ MC6 --- ISA6[Isaac Clarke: colaboração em resgate cap 29; equipe permanente incerta]
+ AL6 --- MARK6[Mark Russell: consultor ouvido por Slayer no cap 27]
+ B --- CUS30[Custodes: guarda do grande salão; comandante local desconhecido]
+ AUT6 --> LOG30[Autobots: coordenação logística no cap 30]
  AL6 --> TIT6[Capitão Titus e Ultramarines]
  AL6 --> CH16[Master Chief: coordenação circunstancial anunciada no cap 16]
  AL6 --- MONC6[Comitiva Monarca: Serizawa / Graham / Coleman no cap 17]
@@ -788,3 +799,7 @@ Final do cap 17, caps 18–21 e início do 22. Castle Bravo é base subaquática
 ### Arco 06 — sexta passagem (linhas 901–1080)
 
 Caps 22–25 e parte do 26. Terra Oca apresentada como rede subterrânea ficcional associada à hipótese do Dr. Brooks; Dra. Chen pesquisa mitos dos Titãs. Nave Capital da Coalizão confirmada como distinta da ARGO, acolhe esta no cap 25 e possui manutenção de Jaegers; nome e capitão pendentes, não equiparar à Hellbreaker sem confirmação. Spirit of Fire da UNSC presente no cap 24, comandante não nomeado. Raleigh Becket confirma pilotagem do Gipsy Danger; copiloto não informado. Foster mantém liderança local Monarca. Posto 32 Antártida e Posto 56 Isla de Mara identificados. Monstro Zero identificado como Ghidorah; Rodan prestes a despertar. Emma colabora voluntariamente com Jonah, motivada por visão extremista de equilíbrio ecológico e perda familiar; Madison não deve ser presumida cúmplice. Serizawa autoriza abertura de arquivos nível 5 sob pressão no cap 25; transferência administrativa permanente da Monarca não demonstrada. V identifica inconsistência na comunicação de Emma. Para evento: exposição histórica da Terra Oca, ciência de Chen e Brooks, catálogo de naves com propriedade diferenciada e debate sobre responsabilidade científica. Portal Terra Oca/HQ continua proposta, não confirmado neste trecho. Diagramas mestre 4.4 e comando 3.7. Próxima linha 1081. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — sétima passagem (linhas 1081–1260)
+
+Final do cap 26, caps 27–29 e parte do 30. Cap 30 identifica Fortaleza Baluarte como antigo Shatterdome de Hong Kong, metrópole fortificada; não generalizar equivalência para todas as menções de Sherrodome. Porto recebe frotas americana e russa, propriedade não transferida. Torres de comunicação quântica mantêm contato dimensional; docas recebem DEUS IRAE, pátio com logística Autobots, grande salão com Custodes e reator do Cálice Sagrado; escudos mencionados. Relação entre Cálice Sagrado e Graal anterior a confirmar. Isaac Clarke colabora com Chief em resgate de civis no cap 29, filiação permanente incerta; Raptor Um identificado como Osprey de evacuação. Mark oferece conselho aceito por Slayer no cap 27, demonstrando influência de especialistas civis. Foster prioriza evacuação; Stenz toma decisão independente de consequências negativas; Godzilla desaparece dos sensores, morte não confirmada. Ghidorah provoca despertar de outros Titãs; Dra. Ling e Dra. Chen colaboram na explicação de sua origem alienígena. Postos 55 Sedona e 67 Munique mencionados; Scylla associada a Munique no texto, não corrigir com fontes externas. Emma perde controle da crise; Serizawa reconhece erro. Para evento: galeria histórica do Shatterdome, exposições de comunicação interdimensional e engenharia civil, reconhecimento dos Custodes e Autobots, representação independente das delegações portuárias. Diagramas mestre 4.5 e comando 3.8. Próxima linha 1261. Nenhum original ou configuração Vercel alterado.
