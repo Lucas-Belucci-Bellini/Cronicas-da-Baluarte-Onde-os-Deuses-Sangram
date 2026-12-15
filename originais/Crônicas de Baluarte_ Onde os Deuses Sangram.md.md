@@ -161571,6 +161571,98 @@ A Rias olhou para ele. Uma coisa feita na noite em que ela chorou na sala do rá
 
 — Você ia subir até eu deixar. Era mais fácil deixar.
 
+O Slayer não voltou para a janela. Ficou ao lado da rampa, olhando primeiro para o grupo da Rias e depois para o hangar cheio de gente que tentava fingir que não estava esperando havia um mês.
+
+**Slayer:**
+
+— Price, leva os visitantes ao convés quatro. Sem desfile. Sem apresentação de patente. Mostra as áreas comuns e deixa eles escolherem o que querem ver.
+
+**Price:**
+
+— Entendido. Quem fica com a ponte?
+
+**Slayer:**
+
+— O Shockwave. Quem fica com os corredores?
+
+**Price:**
+
+— A BRAVO já cobriu os acessos. O Ghost está com a ronda da ala leste. A MIKE preparou comida.
+
+O Slayer virou o capacete para o rapaz do moicano, que já tinha começado a desenrolar uma faixa verde perto da entrada.
+
+**Slayer:**
+
+— Soap.
+
+**Soap:**
+
+— É só uma faixa pequena, senhor.
+
+**Slayer:**
+
+— Está escrito “Bem-vindos, demônios”?
+
+**Soap:**
+
+— “Bem-vindos, amigos da Rias”. Achei mais diplomático.
+
+**Slayer:**
+
+— Guarda.
+
+**Soap:**
+
+— A faixa ou a diplomacia?
+
+**Price:**
+
+— A faixa, MacTavish.
+
+O Soap enrolou o tecido de volta, ainda sorrindo. A tensão no hangar diminuiu mais do que qualquer ordem de descanso teria conseguido.
+
+A Rias observava a troca. O Slayer não parecia estar tentando impressioná-la. Falava com os seus como alguém que conhecia cada resposta antes de perguntar, mas ainda perguntava. Conferia a segurança, distribuía tarefas e deixava espaço para os outros fazerem o trabalho.
+
+**Rias:**
+
+— Você não vai nos acompanhar?
+
+**Slayer:**
+
+— Vou ficar na ponte até o Shockwave confirmar que a nave está estável. Depois alcanço vocês.
+
+**Rias:**
+
+— Você sempre responde assim, como se cada conversa fosse um relatório?
+
+**Slayer:**
+
+— Não. Em relatórios eu falo menos.
+
+O Price soltou um riso pelo nariz. A Rias também, antes de conseguir segurar.
+
+**Slayer:**
+
+— Se alguém da minha equipe for rápido demais, diga. Eles estão felizes por finalmente conhecer vocês. Isso pode parecer pressão.
+
+**Rias:**
+
+— E se alguém do meu grupo ficar nervoso?
+
+**Slayer:**
+
+— Diga também. A nave é nossa casa. A visita é de vocês. A gente pode ajustar o passo.
+
+O Price abriu a mão na direção do corredor.
+
+**Price:**
+
+— Convés quatro. Chá, comida e sofás. É o tour mais honesto que eu consigo oferecer no primeiro dia.
+
+**Slayer:**
+
+— É o melhor começo.
+
 O Azazel pôs a dele e sacudiu o pulso, como quem testa um relógio novo.
 
 **Azazel:**
@@ -163189,11 +163281,11 @@ Depois chegou um rapaz quieto, de cabelo escuro e olhar atento, com uma moça de
 
 E não disse mais nada, porque estava ocupado olhando para a pulseira no pulso da Rias como quem lê um livro.
 
-Atrás deles vieram outros da JULIETT. Uma menina de óculos, tímida, que segurava a bandeja com as duas mãos e se chamava Mizuki. Um rapaz magro, de cabelo comprido, que cumprimentou o Kiba com uma reverência pequena e disse que se chamava Mikihiko. Duas meninas que andavam sempre juntas, uma falante, de cabelo castanho preso em duas partes, a Honoka, e uma quieta, de rosto sério, a Shizuku, que sentou e começou a comer sem dizer uma palavra. Uma moça mais velha, pequena, de cabelo escuro e sorriso de quem sabe de alguma coisa que você não sabe, que se apresentou como Mayumi e já foi perguntando para a Akeno de que chá ela gostava. Um rapaz alto, bonito, sério demais para a hora, que disse só o nome, Ichijou, e ficou olhando para a Miyuki o café inteiro. E uma moça loira, de olhos azuis, que falava japonês com sotaque estrangeiro e disse para chamarem ela de Lina.
+O resto da JULIETT se juntou à mesa: Mizuki, tímida atrás dos óculos; Mikihiko, que cumprimentou Kiba com uma reverência; Honoka, falante, e Shizuku, que foi direto ao café. Mayumi se apresentou perguntando a Akeno que chá preferia. Ichijou disse o próprio nome e passou o café inteiro olhando para Miyuki. Lina, loira e de sotaque estrangeiro, pediu que a chamassem assim.
 
 A mesa não cabia mais ninguém. Então puxaram outra.
 
-Na outra, sentou um grupo que o Issei nunca tinha visto. Cinco jovens, todos com o mesmo tipo de casaco escuro, de gola alta, e todos com um jeito de quem foi treinado junto desde pequeno. Um rapaz de cabelo escuro, com um arco preto nas costas, sorriu para a Xenovia e disse que se chamava Vorn. Um rapaz grande, de cabelo azul-claro, que não sorriu, disse que se chamava Ruric. Uma moça de cabelo loiro, curto, com um drone pequeno flutuando do lado da cabeça, disse que era Sasha.
+Na mesa ao lado, cinco jovens de casaco escuro e gola alta se acomodaram juntos. Vorn, com um arco preto nas costas, sorriu para Xenovia. Ruric, grande e de cabelo azul-claro, só disse o nome. Sasha, loira e acompanhada por um drone, mal sentou antes de ouvir outra Sasha chamar por ela.
 
 **Sasha da LIMA (de outra mesa):**
 
@@ -163735,17 +163827,9 @@ Depois do almoço, o Cooper perguntou se eles queriam ver os grandes de verdade.
 
 Ninguém disse mais nada. Todo mundo entrou no elevador de carga.
 
-O elevador desceu muito. Mais que o trenzinho. Mais que qualquer coisa. Os números dos conveses passavam numa tela pequena: doze, onze, dez, nove. Pararam no oito, por causa da porta. Abriram.
+O elevador passou pelos conveses até parar no oito. Quando as portas abriram, Issei entendeu por que tinham descido tanto: um poço vertical atravessava do convés seis ao quinze, cercado por passarelas, guindastes e baias de reparo.
 
-E o Issei entendeu por que tinham descido tanto.
-
-Era um poço. Um poço vertical do tamanho de um estádio, que atravessava vários conveses de uma vez, do seis até o quinze, com passarelas penduradas em volta das paredes em todos os andares, e luzes enormes no teto, e guindastes correndo em trilhos. E, dentro do poço, em fileira, cada um numa baia própria, encostados em braços de metal que seguravam os ombros e o peito, estavam eles.
-
-Gigantes.
-
-Robôs do tamanho de prédios de vinte andares. De pé, quietos, com o peito aberto em reparo ou fechado e brilhando. Um azul e cinza, com uma luz redonda e laranja no meio do peito que pulsava como um coração. Um prateado, liso, de ombros quadrados e uma espécie de faca enorme dobrada no braço. Um vermelho-escuro, quadrado, pesado, com a cabeça que parecia uma torre de usina. Um vermelho com três braços. Um marrom, mais velho, mais gasto que os outros.
-
-E mais. Muitos mais. Para trás, numa fileira que sumia no fundo do poço, as baias continuavam. Dezenas. Centenas. Cada uma com um gigante dentro, e drones pequenos flutuando em volta deles como abelhas em volta de flores.
+Jaegers ocupavam as primeiras baias, presos por braços metálicos. Eram altos como prédios de vinte andares: Gipsy Danger, azul e cinza, com um núcleo laranja no peito; Striker Eureka, prateado e de ombros quadrados; Cherno Alpha, vermelho-escuro e maciço; Crimson Typhoon, com três braços; e um modelo marrom, mais velho e gasto. As fileiras continuavam para além do que Issei conseguia enxergar, com drones de manutenção indo e vindo entre as máquinas.
 
 **Cooper:**
 
@@ -163763,7 +163847,7 @@ O nome ecoou. Lá do alto, de uma passarela, alguém gritou de volta.
 
 — Ei! Está falando do meu robô sem mim?
 
-Um rapaz loiro, de cabelo curto, de camiseta cinza suja de graxa, desceu uma escada de serviço com uma moça de cabelo preto, curto, com uma mecha azul na franja, atrás dele. Os dois andavam no mesmo ritmo. Sem combinar. Do jeito que duas pessoas que treinaram muito juntas andam.
+Raleigh Becket desceu a escada de serviço, camiseta cinza marcada de graxa. Mako Mori veio atrás, cabelo curto e mecha azul. Os dois acompanhavam o mesmo passo, como parceiros que já conheciam os movimentos um do outro.
 
 **Cooper:**
 
@@ -163817,7 +163901,7 @@ O cachorro deitou de barriga para cima.
 
 — Max! Traidor!
 
-Um rapaz loiro, de cara fechada, de jaqueta de piloto, veio atrás do cachorro, bravo. Atrás dele, mais devagar, um homem mais velho, também loiro, de barba, ria baixo.
+Chuck Hansen veio atrás do cachorro, de jaqueta de piloto e cara fechada. O pai, Herc, seguiu mais devagar, rindo baixo.
 
 **Herc:**
 
@@ -163839,19 +163923,17 @@ O Chuck olhou para a Koneko. Para o Max, de barriga para cima. Para a Koneko de 
 
 O Chuck abriu a boca. Fechou. O pai dele riu mais alto.
 
-Do outro lado do poço, perto do robô vermelho de três braços, três rapazes iguais, idênticos, de cabelo raspado, jogavam basquete numa cesta pendurada na baia, e paravam para olhar o grupo, e voltavam a jogar, os três ao mesmo tempo.
+Do outro lado, os três irmãos Wei, idênticos e de cabelo raspado, interromperam uma partida de basquete junto à baia do Crimson Typhoon para observar os visitantes.
 
 **Cooper:**
 
 — Os irmãos Wei. Crimson Typhoon. Eles são três e o robô tem três braços. Não pergunta.
 
-Perto do robô vermelho-escuro, quadrado, um homem e uma mulher, os dois enormes, loiros, de macacão, tomavam alguma coisa numa garrafa térmica e acenaram juntos, sem sorrir, mas acenaram.
+Junto a Cherno Alpha, os enormes pilotos Kaidonovsky acenaram de suas roupas de trabalho. Na passarela mais alta, o marechal Pentecost acompanhava a visita de mãos para trás.
 
 **Cooper:**
 
 — Os Kaidonovsky. Cherno Alpha. Eles não sorriem. Mas, se você precisar de ajuda para carregar alguma coisa, eles carregam o prédio.
-
-E, na passarela mais alta, sozinho, de pé, de mãos para trás, um homem negro, de terno escuro, alto, de cabelo curto e grisalho, olhava para baixo. Para o poço. Para os robôs. Para o grupo. Não disse nada. Só olhou.
 
 **Cooper (mais baixo):**
 
@@ -166267,6 +166349,56 @@ Três dias, a La Folia tinha dito. Três dias de assustador.
 
 A Rias achou que talvez fosse menos.
 
+### Depois da visita
+
+Na ponte, o Slayer acompanhou a saída do grupo pela câmera do corredor. Price parou ao lado dele com duas canecas. Entregou uma sem perguntar se ele queria.
+
+**Price:**
+
+— A biblioteca foi bem.
+
+**Slayer:**
+
+— A Asia encontrou a enfermaria. A Xenovia encontrou a sala de treino. O Gasper achou a sala de computadores.
+
+**Price:**
+
+— E a Rias?
+
+**Slayer:**
+
+— Encontrou a gente.
+
+O Price tomou um gole. Lá embaixo, a sala grande ainda estava cheia. A Baluarte não tinha organizado uma apresentação oficial; mesmo assim, cada equipe tinha acabado mostrando alguma parte de si. Os jovens tinham visto as armas, a biblioteca, as cozinhas, os quartos e a forma como a tripulação se movia quando ninguém estava dando ordem.
+
+**Price:**
+
+— Você queria que eles vissem a nave.
+
+**Slayer:**
+
+— Queria que vissem quem vive nela.
+
+**Price:**
+
+— Dá menos medo?
+
+**Slayer:**
+
+— Dá uma razão para perguntar antes de decidir.
+
+O Shockwave, no painel, virou o olho amarelo para os dois.
+
+**Shockwave:**
+
+— A visita não estava prevista como parte da integração.
+
+**Slayer:**
+
+— Agora está.
+
+O Price escondeu um sorriso atrás da caneca.
+
 <!-- fim do capítulo 35 -->
 
 ## Capítulo 36 — O Ghost e o irmão
@@ -168101,6 +168233,66 @@ A Asia juntou as mãos ali mesmo, no banco de pedra, e rezou. Por gente que ela 
 
 Depois a Ellie chamou do outro lado da estufa, e a Asia levantou, e fez uma reverência pequena para o homem da árvore, e foi.
 
+Kratos abriu os olhos quando ela sumiu entre as plantas. O Slayer estava parado no caminho, com duas canecas de metal na mão. Estendeu uma.
+
+**Slayer:**
+
+— Chá.
+
+**Kratos:**
+
+— Não pedi.
+
+**Slayer:**
+
+— Eu sei. O Windsom fez demais.
+
+Kratos pegou a caneca. Provou. Não reclamou, o que naquela nave já valia como elogio.
+
+**Slayer:**
+
+— Ela teve medo de você e ficou mesmo assim.
+
+**Kratos:**
+
+— Ela viu que eu estava sozinho.
+
+**Slayer:**
+
+— Você podia ter pedido companhia.
+
+Kratos olhou para ele por cima da caneca.
+
+**Kratos:**
+
+— E você podia sentar na sala comum.
+
+O capacete inclinou um pouco. O Slayer soltou um som baixo, quase uma risada.
+
+**Slayer:**
+
+— Toque justo.
+
+Ficaram em silêncio por alguns instantes. O Slayer não tentou preencher o espaço; sabia quando uma conversa já tinha dito o bastante.
+
+**Kratos:**
+
+— Ela rezou por uma família que não conhece.
+
+**Slayer:**
+
+— Ela faz isso.
+
+**Kratos:**
+
+— Você confia nela.
+
+**Slayer:**
+
+— Confio.
+
+Kratos olhou para a caneca. Dessa vez, bebeu de novo.
+
 ### O balanço de novo
 
 A Asia esperou.
@@ -169191,6 +169383,56 @@ O Bumblebee não cabia no refeitório. Ficou do lado de fora, na porta, agachado
 
 O Gasper ficou embaixo da mesa. Mas ficou. E, de baixo da mesa, ele pedia música pro Bumblebee com o celular, e o Bumblebee tocava, e o Gasper ria sozinho.
 
+Uma cadeira raspou no chão do lado do Gasper. Alguém se sentou sem tentar olhar para baixo da mesa.
+
+— Tem lugar aí? — perguntou uma voz abafada pela máscara.
+
+O Gasper espiou pela toalha. O homem de vermelho tinha um prato com três fatias de bolo e um copo de refrigerante equilibrado no joelho.
+
+— Você é o Deadpool — disse Gasper.
+
+— Sou. E você é o Gasper. Eu sei porque o Issei fala de você como se estivesse apresentando um amigo para uma entrevista de emprego. “Ele é legal, só fica nervoso com muita gente.” Foi um resumo bem justo, aliás.
+
+O Gasper puxou a toalha até o queixo.
+
+— Tem muita gente.
+
+— Tem. A gente pode ficar aqui embaixo. Eu conheço pelo menos quatro pessoas que vieram a festas só pela comida e passaram a noite escondidas atrás de caixas. Uma delas era eu. A caixa tinha rodinhas e foi parar no corredor, mas o plano era bom.
+
+O Gasper soltou uma risada curta. O Deadpool empurrou o prato um pouco para dentro do espaço embaixo da mesa.
+
+— Bolo de chocolate. Sem pegadinha. Quer metade?
+
+— Você vai comer a outra metade?
+
+— Eu ia comer as três fatias. Mas posso rever meus compromissos.
+
+O Gasper aceitou um pedaço. O Deadpool não perguntou se ele já estava pronto para sair dali, nem tentou puxá-lo para a festa. Só começou a contar, em voz baixa, a história de como tentara ensinar truco a um grupo que já sabia jogar e fora expulso da mesa por “excesso de blefe teatral”. O Gasper riu de novo, agora sem cobrir a boca.
+
+O Issei viu os dois quando passou com uma bandeja vazia. Parou ao lado da mesa.
+
+— Você está cuidando dele?
+
+— Estamos dividindo o bolo — disse Deadpool. — É um acordo de segurança alimentar.
+
+O Gasper fez que sim, sério, com a boca cheia.
+
+— Ele está bem — disse Issei.
+
+— Eu sei. Eu também fico melhor quando ninguém transforma “estar bem” numa tarefa com prazo.
+
+O Issei não respondeu de imediato. Depois puxou uma cadeira e deixou a bandeja nela.
+
+— Se precisarem de mais bolo, me avisem.
+
+— Se precisarmos de mais bolo, vou avisar o cozinheiro. Você tem cara de quem tentaria resolver isso roubando uma bandeja inteira.
+
+— Eu faria isso?
+
+— Você está pensando nisso agora.
+
+O Issei olhou para a bandeja vazia. Deadpool tinha razão. Ele foi buscar mais pratos para a mesa, e o Gasper continuou rindo debaixo dela.
+
 A Rias chegou às nove, com o Sirzechs, porque o Issei tinha ido chamar. Parou na porta.
 
 O refeitório estava cheio. Cheio de um jeito que ela nunca tinha visto nenhum lugar ficar cheio, nem a festa da família no castelo. Gente de pé em cima das cadeiras. Gente sentada no chão. A Misa e o fã-clube de um lado, cantando a terceira música do Anos, e o Anos no meio delas fingindo que não estava gostando. A Rory girando a alabarda no meio do salão, dançando com ela, e o Itami atrás, pedindo para ela não acertar ninguém. O Thomas Andre de braço apoiado na mesa, desafiando qualquer um para queda de braço, e a Koneko, de boca suja de bolo, sentando na frente dele.
@@ -169306,6 +169548,62 @@ O Slayer olhou para todo mundo. Um tempo comprido. A Rias sentiu o estômago ape
 **Slayer:**
 
 — Continuem.
+
+O Deadpool apareceu ao lado dele com um prato de bolo, sem fazer alarde pela primeira vez naquela noite.
+
+**Deadpool:**
+
+— Chefe, quando alguém atravessa a nave inteira até a festa só para dizer uma palavra, o pessoal costuma chamar de reunião com música.
+
+**Slayer:**
+
+— Você já está falando.
+
+**Deadpool:**
+
+— É o jeito mais rápido de descobrir se querem que eu pare.
+
+O Slayer olhou para o prato.
+
+**Slayer:**
+
+— Isso é seu?
+
+**Deadpool:**
+
+— Era. Agora é uma oferta diplomática.
+
+**Slayer:**
+
+— Não.
+
+**Deadpool:**
+
+— Recusa registrada. Sem ressentimentos. Quer saber como o Gasper está?
+
+O visor voltou para ele.
+
+**Deadpool:**
+
+— Está debaixo da mesa com bolo e companhia. Ninguém está tentando tirar ele de lá.
+
+**Slayer:**
+
+— Bom.
+
+O Deadpool deixou o prato numa mesa próxima, ao alcance de quem quisesse pegar. Não insistiu. Por alguns segundos, os dois ficaram olhando a festa. Aí o Deadpool apontou com o queixo para a pista improvisada.
+
+**Deadpool:**
+
+— Se mudar de ideia, eu ensino o passo mais fácil.
+
+**Slayer:**
+
+— Não vou mudar.
+
+**Deadpool:**
+
+— Eu precisava perguntar.
 
 Uma palavra só.
 
@@ -170957,6 +171255,270 @@ Um círculo mágico acendeu embaixo das mãos dele. Vermelho. Com o brasão da c
 
 — Por aqui.
 
+### Preparação de partida
+
+O círculo vermelho no mapa continuou aceso, mas a ponte já tinha começado a mudar ao redor dele. O Shockwave abriu uma sequência de telas; o painel central se dividiu em setores, e as equipes de bordo responderam pelo comunicador, uma a uma.
+
+**Shockwave:**
+
+— Navegação confirmada. Referência do senhor Lúcifer vinculada ao curso. Sistemas de contenção prontos.
+
+**Price:**
+
+— BRAVO, conferência dos corredores. CHARLIE, transporte interno e hangares. MIKE, refeitório e suporte aos conveses. Confirmem quando estiverem prontos.
+
+As respostas vieram quase juntas, mas ninguém atropelou ninguém. O Issei conhecia aquela voz do Price dos rádios da escola. Ali, com o barulho da nave crescendo sob os pés, parecia maior. Mais segura.
+
+**Soap (pelo comunicador):**
+
+— BRAVO pronta. E ninguém deixou uma faixa no hangar desta vez.
+
+**Price:**
+
+— Você guardou a faixa?
+
+**Soap:**
+
+— Eu disse que ninguém deixou uma faixa no hangar.
+
+O capitão fechou os olhos por um instante.
+
+**Slayer:**
+
+— MacTavish.
+
+**Soap:**
+
+— Já está guardada, senhor.
+
+**Slayer:**
+
+— Obrigado.
+
+A resposta surpreendeu o Issei mais do que a repreensão. O Slayer acompanhava a preparação sem ficar parado esperando relatórios. Perguntava pelos setores, conferia os nomes, chamava cada equipe pelo canal correto. O capacete não escondia que ele conhecia aquelas vozes; quando alguém respondia, a mão dele passava para a linha seguinte no painel.
+
+**Slayer:**
+
+— Arthur, a família está acomodada?
+
+**Arthur:**
+
+— Alice e Reynolds estão no convés quatro. Ellie quer ficar na janela. Elijah está com ela.
+
+**Slayer:**
+
+— Deixa. Só mantém alguém com os dois quando entrarmos no corredor.
+
+**Arthur:**
+
+— Já combinei com a Tessia.
+
+**Slayer:**
+
+— Bom.
+
+O Price voltou-se para Rias e o grupo. Não havia pressa na voz, apesar de cada pessoa na ponte parecer saber exatamente onde devia estar.
+
+**Price:**
+
+— Para quem vai ficar no convés quatro, o elevador continua liberado. Não tentem usar as escadas vermelhas durante a travessia. Se uma porta fechar, não puxem. A equipe mais próxima vai encontrar vocês.
+
+**Xenovia:**
+
+— E se alguém precisar subir para a ponte?
+
+**Price:**
+
+— Pede à pulseira. A nave avisa a gente. Ninguém vai ser preso num convés.
+
+**Rias:**
+
+— Vocês falam isso como se já tivessem recebido esse tipo de pergunta.
+
+**Price:**
+
+— Toda viagem tem alguém que tenta descobrir se consegue abrir a porta errada.
+
+**Slayer:**
+
+— Em geral, é o Dante.
+
+**Dante:**
+
+— Eu só abro portas que parecem interessantes.
+
+**Slayer:**
+
+— É por isso que eu disse “em geral”.
+
+O Issei riu. Até o Sirzechs sorriu, ainda com as mãos sobre o mapa. Por um instante, a ponte deixou de parecer o centro de uma nave capaz de atravessar mundos. Pareceu uma sala de trabalho cheia de gente que já tinha feito aquela preparação cem vezes e ainda encontrava tempo para provocar um ao outro.
+
+O Sirzechs percebeu que todos esperavam a confirmação dele. Não como um rei dando ordem a um exército, mas como quem segurava a única referência que a nave ainda não tinha.
+
+**Sirzechs:**
+
+— O caminho está aberto. Eu consigo manter a direção.
+
+**Slayer:**
+
+— Não precisa provar nada. Se perder a referência, avisa.
+
+**Sirzechs:**
+
+— E vocês voltam?
+
+**Slayer:**
+
+— Juntos.
+
+O Sirzechs assentiu. A resposta não era uma promessa vaga. O Slayer tinha acabado de repassar postos, confirmar os passageiros e organizar cada equipe que levaria a nave pelo corredor. A Baluarte não estava seguindo o príncipe por dever. Estava escolhendo acompanhá-lo.
+
+**Sirzechs:**
+
+— Então vamos.
+
+O Slayer olhou para o Price. O Price confirmou com a cabeça.
+
+**Slayer:**
+
+— Nave, iniciar partida.
+
+As luzes da ponte mudaram para o tom de navegação. Nos conveses, as mensagens de preparo chegaram sem alarme e sem gritaria. O trenzinho foi recolhido às estações. Os hangares travaram. As equipes fecharam as últimas portas e informaram que estavam nos postos.
+
+**Shockwave:**
+
+— Todas as equipes confirmadas. Nenhum passageiro fora de área segura. Curso preparado.
+
+O Slayer olhou para as pessoas nos degraus.
+
+**Slayer:**
+
+— Se alguém de vocês mudar de ideia, falem agora. Ninguém vai ser levado contra a vontade.
+
+Rias olhou para o grupo. A Asia segurava a mão do Issei. A Xenovia tinha a Durandal de volta. A Koneko estava com o Gasper. O Azazel já olhava para os painéis como se estivesse tentando memorizar cada luz.
+
+**Rias:**
+
+— Estamos todos aqui.
+
+O Slayer não respondeu de imediato. Olhou para o mapa, para as luzes que marcavam os conveses e, por fim, para o Sirzechs. A rota não era uma estrada. Do outro lado daquele corredor havia um mundo com regras próprias, gente armada e motivos suficientes para desconfiar de uma nave desconhecida surgindo no céu.
+
+**Slayer:**
+
+— Antes de cruzarmos, algumas regras simples. Ninguém sai da área indicada sem avisar. Ninguém aponta arma para quem não ameaçou vocês. Se virem algo que não entendem, chamem a equipe. Não tentem resolver sozinhos.
+
+**Xenovia:**
+
+— Isso vale para todos a bordo?
+
+**Price:**
+
+— Principalmente para quem acha que não precisa ouvir instruções.
+
+O olhar dele passou por Dante, Vergil, Issei e Azazel.
+
+**Dante:**
+
+— Eu me senti incluído. Que honra.
+
+**Vergil:**
+
+— Você foi incluído porque costuma ignorar instruções.
+
+**Dante:**
+
+— E mesmo assim sempre chego ao destino.
+
+**Slayer:**
+
+— Às vezes. O resto do tempo alguém vai buscar você.
+
+O Issei soltou uma risada curta. A Rias também, embora ainda acompanhasse o mapa com atenção. A tensão não tinha sumido; só tinha espaço para respirar entre uma regra e outra.
+
+**Azazel:**
+
+— E se a gente encontrar resistência assim que sair?
+
+**Slayer:**
+
+— Primeiro a gente conversa. Se não der, protege os passageiros e abre caminho sem transformar a cidade inteira em campo de batalha.
+
+**Azazel:**
+
+— Você fala como se isso já tivesse acontecido.
+
+**Slayer:**
+
+— Mais de uma vez. A gente aprende.
+
+O Price apontou para as pulseiras de visita.
+
+**Price:**
+
+— O canal de emergência está no primeiro botão. Apertem uma vez e falem. Se não puderem falar, segurem por três segundos. A equipe de bordo recebe a localização.
+
+**Asia:**
+
+— E se alguém se machucar?
+
+**Slayer:**
+
+— A equipe médica vai até vocês. Não escondam ferimento para não atrapalhar a viagem.
+
+**Asia:**
+
+— Eu entendo.
+
+O Slayer inclinou a cabeça, como quem aceitava a resposta, mas ainda queria ter certeza.
+
+**Slayer:**
+
+— Bom. E se precisarem de alguma coisa, perguntem. Não precisam conhecer a nave inteira para serem bem-vindos nela.
+
+O Issei olhou para os corredores que desapareciam atrás da ponte. Desde que tinham chegado, cada porta parecia esconder um setor novo, uma equipe nova, alguma coisa que a Baluarte já considerava normal. Mesmo assim, o Slayer falava com eles como se houvesse espaço para todos ali.
+
+**Issei:**
+
+— Você sempre faz esse discurso antes de viajar?
+
+**Slayer:**
+
+— Só quando levo gente importante.
+
+**Issei:**
+
+— Então você devia ter começado pelo “importante”.
+
+**Slayer:**
+
+— Você teria interrompido antes do resto.
+
+— Justo — disse o Issei.
+
+O Price riu pelo nariz. A Rias trocou um olhar com a Akeno; aquela conversa pequena fez mais pela confiança do grupo do que qualquer mapa ou explicação técnica. O Slayer não estava tentando parecer simpático. Estava prestando atenção. Para eles, aquilo bastava.
+
+**Slayer:**
+
+— Então vamos levar vocês para casa.
+
+**Rias:**
+
+— Obrigada por nos receber. Sei que estamos ocupando espaço, mudando rotinas. Não quero que vocês precisem tratar isso como uma obrigação.
+
+**Slayer:**
+
+— A gente escolheu trazer vocês. Se virar problema, a gente resolve conversando. E, se não der, conversa de novo depois de comer.
+
+**Price:**
+
+— Ele está falando sério sobre a comida.
+
+**Slayer:**
+
+— Estou sempre falando sério sobre comida.
+
+O comentário quebrou o resto da tensão. A Rias assentiu; não era uma resposta cerimonial. Era um convite para confiar neles aos poucos, do jeito que a Baluarte parecia fazer tudo: um passo, uma conversa, uma refeição de cada vez.
+
 ### O último aceno
 
 O Issei correu para a janela grande.
@@ -171187,6 +171749,364 @@ O Arthur pensou.
 
 — Aguenta. Mas eles dizem que é diferente quando alguém segura.
 
+### Um desvio pequeno
+
+O balançar passou, mas a nave não voltou imediatamente ao curso. A linha azul na tela do Arthur se curvou para baixo, desenhando uma barriga funda no meio da rota.
+
+**Arthur:**
+
+— Shockwave, perdemos velocidade.
+
+**Shockwave:**
+
+— Uma corrente lateral está puxando a seção traseira. A correção automática vai compensar em quatro minutos.
+
+**Sirzechs:**
+
+— Não é a mesma corrente de antes. Esta está empurrando contra a direção do fluxo.
+
+O Slayer entrou na ponte com o capacete preso debaixo do braço. Não correu. Mas todos abriram espaço para ele sem precisar receber ordem.
+
+**Slayer:**
+
+— Situação.
+
+**Price:**
+
+— A corrente fechou atrás da gente. Shockwave está calculando a saída.
+
+**Slayer:**
+
+— E o Sirzechs?
+
+**Sirzechs:**
+
+— Consigo sentir a rota, mas ela está se partindo em duas. Uma delas volta para o caminho certo. A outra vai nos jogar para longe.
+
+O Azazel se inclinou sobre o painel, sem tocar em nada.
+
+**Azazel:**
+
+— Dá para ver a diferença?
+
+**Sirzechs:**
+
+— Não com os olhos. A corrente boa tem uma pressão contínua. A outra pulsa.
+
+**Slayer:**
+
+— Então ninguém escolhe pela tela. Sirzechs, descreve o que sente. Shockwave, compara com os dados. Arthur, marca as duas possibilidades. Price, confirma se todos os conveses estão estáveis.
+
+Não houve grito nem corrida. As pessoas só começaram a trabalhar. O Slayer parou ao lado da mesa, perto o bastante para ouvir o Sirzechs e longe o bastante para não ocupar o lugar dele.
+
+**Sirzechs:**
+
+— A corrente contínua começa abaixo da linha dourada. Ela abre para a direita e volta para o centro.
+
+**Shockwave:**
+
+— Os dados confirmam uma variação de densidade. A linha inferior é consistente com o retorno ao corredor.
+
+**Azazel:**
+
+— Consigo ver um pulso na outra. A cada três segundos. Parece uma onda estacionária.
+
+**Slayer:**
+
+— Boa. Sirzechs, consegue manter a referência enquanto mudamos de faixa?
+
+**Sirzechs:**
+
+— Consigo, se a nave não acelerar.
+
+**Slayer:**
+
+— Shockwave, reduz para os motores auxiliares. Arthur, deixa a rota pronta. Quando o Sirzechs der o sinal, a gente cruza.
+
+**Shockwave:**
+
+— Reduzindo. Velocidade mínima segura em nove segundos.
+
+Sirzechs fechou os olhos. O brilho vermelho do mapa se estreitou sob suas mãos. O silêncio na ponte não era medo; era a atenção de uma equipe esperando o momento exato de agir.
+
+**Sirzechs:**
+
+— Agora. Um pouco para a direita. Não, segura. Mais um palmo... aí.
+
+O Arthur moveu o controle. O corredor escorregou ao redor da Infinity. Por uma fração de segundo, as estrelas do outro lado das paredes pareceram correr para trás. A linha azul endireitou.
+
+**Shockwave:**
+
+— Curso estabilizado. A corrente contrária está atrás de nós.
+
+O Price confirmou pelo rádio que ninguém se machucara. Nos conveses, as xícaras tinham parado de tremer. O Slayer olhou para Sirzechs.
+
+**Slayer:**
+
+— Boa leitura.
+
+**Sirzechs:**
+
+— Boa equipe.
+
+— É assim que funciona — disse o Slayer. — Você aponta o caminho. A gente ajuda a nave a chegar lá.
+
+Sirzechs respirou fundo e riu, aliviado.
+
+**Sirzechs:**
+
+— Eu devia ter trazido uma equipe dessas para as reuniões do conselho.
+
+**Price:**
+
+— A gente não faz reunião sem café.
+
+**Slayer:**
+
+— E sem pauta. Se chamar de surpresa, o Soap aparece com uma faixa.
+
+O canal abriu, como se Soap tivesse ouvido o próprio nome.
+
+**Soap (pelo comunicador):**
+
+— A faixa está guardada, senhor.
+
+**Slayer:**
+
+— Ninguém perguntou, MacTavish.
+
+Na ponte, alguém riu. A pressão diminuiu sem que ninguém fingisse que o risco não existira. O Issei, acompanhando o relato no monitor do convés quatro, percebeu que era isso que o Slayer fazia: deixava cada pessoa cumprir sua parte e não tentava carregar a nave inteira nas costas.
+
+### A sala comum
+
+Quando o alerta de corrente foi encerrado, o Arthur levou o grupo para a sala comum do convés quatro. Não era uma ordem para relaxarem; era só o jeito mais fácil de manter todos por perto enquanto a ponte terminava os ajustes. Uma mesa comprida ocupava o centro da sala, coberta por mapas, canecas diferentes e uma caixa de ferramentas que alguém esquecera ali.
+
+**Kiba:**
+
+— Vocês trabalham juntos há muito tempo?
+
+**Arthur:**
+
+— Tempo suficiente para saber quem vai pegar a ferramenta errada antes de pegar.
+
+**Akeno:**
+
+— E quem seria?
+
+**Arthur:**
+
+— O Dante.
+
+**Dante:**
+
+— Eu ouvi isso.
+
+**Arthur:**
+
+— Era para ouvir.
+
+O Dante puxou uma cadeira ao contrário e sentou com os braços cruzados sobre o encosto.
+
+**Dante:**
+
+— Para registro, a ferramenta estava errada porque alguém guardou a chave inglesa no lugar das chaves de fenda.
+
+**Koneko:**
+
+— Isso não torna melhor.
+
+**Dante:**
+
+— Torna diferente.
+
+Do outro lado, a Sylvie abriu um estojo de primeiros socorros e conferiu os lacres. A Asia se aproximou para ajudar. Não perguntou se podia; esperou a Sylvie olhar para ela e assentir.
+
+**Asia:**
+
+— Você cuida da equipe médica?
+
+**Sylvie:**
+
+— Ajudo quando precisam. Cada um tem a sua função, mas aqui ninguém fica parado vendo outra pessoa dar conta de tudo sozinha.
+
+**Asia:**
+
+— Eu gosto disso.
+
+**Sylvie:**
+
+— Eu também. Foi uma das primeiras coisas que me fez ficar.
+
+O Issei olhou para as paredes. Tinha fotos presas entre avisos de segurança: uma equipe coberta de graxa, uma mesa cheia de comida, um grupo dormindo no chão depois de alguma missão. Em uma delas, o Slayer aparecia sem capacete, com uma caneca numa mão e um pedaço de bolo na outra. Ele estava rindo. Não era um sorriso para a câmera; alguém ao lado tinha dito alguma coisa e ele não conseguira segurar.
+
+**Issei:**
+
+— Essa foto é real?
+
+**Price:**
+
+— Qual delas?
+
+**Issei:**
+
+— O Slayer rindo.
+
+**Price:**
+
+— Ele ri.
+
+**Dante:**
+
+— Às vezes até antes da piada.
+
+**Price:**
+
+— Isso aconteceu uma vez.
+
+**Dante:**
+
+— Eu tenho testemunhas.
+
+**Rias:**
+
+— Não parece que ele fala pouco com vocês.
+
+O Price apoiou as mãos na mesa.
+
+**Price:**
+
+— Ele fala quando tem algo para dizer. E também pergunta. Muita gente só lembra das ordens porque são as partes mais altas de uma missão.
+
+**Issei:**
+
+— Então eu vou prestar atenção nas perguntas.
+
+**Slayer:**
+
+— Boa ideia.
+
+Ninguém tinha percebido que ele entrara. Trazia duas bandejas, uma com sanduíches e outra com frutas. Colocou as duas na mesa e empurrou uma para o lado do grupo da Rias.
+
+**Slayer:**
+
+— A cozinha mandou comida. Se alguém tiver alergia, me fala antes de experimentar.
+
+**Asia:**
+
+— Obrigada.
+
+O Slayer indicou o estojo aberto.
+
+**Slayer:**
+
+— A Sylvie está montando um kit para deixar com vocês durante a chegada. Remédios, água, cobertor. Se faltar alguma coisa, a gente busca.
+
+**Rias:**
+
+— Vocês se prepararam para tudo.
+
+**Slayer:**
+
+— Não. A gente se preparou para perguntar o que falta.
+
+O Issei pegou um sanduíche. A Koneko pegou dois. A Ellie acordou de novo e anunciou que o dela precisava ter geleia. A sala comum se encheu de conversa, e o espaço entre visitantes e tripulação ficou um pouco menor.
+
+**Deadpool:**
+
+— Então é oficial: a viagem interdimensional inclui lanche. A Baluarte continua sendo a organização mais civilizada do multiverso.
+
+Ele apareceu na porta usando um avental que dizia *cozinha sob protesto*. A Sylvie olhou para o avental, depois para a bandeja vazia na mão dele.
+
+**Sylvie:**
+
+— Você estava ajudando na cozinha?
+
+**Deadpool:**
+
+— Eu estava provando. A cozinha estava ajudando a mim.
+
+**Slayer:**
+
+— Você comeu o que era dos passageiros?
+
+**Deadpool:**
+
+— Eu provei um de cada. Para verificar a consistência.
+
+**Slayer:**
+
+— Quantos sanduíches?
+
+**Deadpool:**
+
+— Essa pergunta não tem relevância para a segurança da nave.
+
+**Price:**
+
+— Foram oito.
+
+**Deadpool:**
+
+— Oito provas pequenas.
+
+O Gasper espiou por cima do ombro da Koneko. Deadpool baixou a voz e apontou para a caixa que ela segurava.
+
+**Deadpool:**
+
+— Você quer que eu leve um prato até a caixa? Posso deixar do lado de fora. Sem obrigação social, sem discurso de boas-vindas e sem obrigar ninguém a sair.
+
+O Gasper pensou. Depois assentiu.
+
+**Gasper:**
+
+— Bolo?
+
+**Deadpool:**
+
+— Eu sabia que você era uma pessoa de cultura.
+
+Ele colocou um pedaço de bolo num prato e deixou perto da caixa, sem tentar espiar lá dentro. A Koneko pegou um garfo para o Gasper e voltou ao lugar. A Rias acompanhou a troca em silêncio.
+
+**Rias:**
+
+— Você sempre faz isso?
+
+**Deadpool:**
+
+— O bolo? Sempre que encontro bolo.
+
+**Rias:**
+
+— Eu quis dizer esperar a pessoa decidir.
+
+Deadpool ficou sério por um segundo. O tom brincalhão não desapareceu; só deu lugar a algo mais cuidadoso.
+
+**Deadpool:**
+
+— A nave tem espaço para todo mundo. Às vezes a pessoa precisa de um minuto para acreditar nisso.
+
+O Slayer não comentou. Só colocou uma caneca de chá perto da Asia e perguntou se ela queria açúcar. A resposta foi um sorriso tímido. Para a tripulação, eram gestos pequenos. Para os visitantes, eram sinais de que a viagem não exigia que ninguém fingisse estar confortável.
+
+O comunicador de Price chiou com uma confirmação do convés quatro: todos os passageiros estavam bem, as luzes estavam estáveis, e a corrente tinha ficado para trás. Price respondeu com um agradecimento, depois guardou o aparelho.
+
+**Issei:**
+
+— Então só falta chegar.
+
+**Slayer:**
+
+— Falta chegar e descobrir quem vai querer mais bolo.
+
+**Deadpool:**
+
+— Essa parte eu já resolvi.
+
+**Koneko:**
+
+— Não resolveu.
+
+Ela puxou a bandeja para longe dele. A risada que veio da sala foi baixa, mas espalhou-se por todos os cantos. Pela janela, o corredor continuava a passar. Dentro, a Infinity parecia menos uma nave enorme atravessando mundos e mais uma casa cheia de gente esperando a próxima conversa.
+
 ### Lá embaixo
 
 Em Kuoh, na sala do rádio do prédio velho, a Sona Sitri estava sentada na frente do painel com o fone na cabeça.
@@ -171293,6 +172213,28 @@ Ela sorriu.
 
 A Rias riu.
 
+O aviso também fez a sala se mexer. A Tessia recolheu o vaso prateado, e o Windsom se ofereceu para levá-lo, embora ela dissesse que conseguia sozinha. Ellie acordou com o anúncio e perguntou se o céu roxo era porque alguém tinha derramado suco no universo. O pai dela respondeu que, se fosse, a Infinity já teria mandado uma equipe de limpeza.
+
+**Gasper:**
+
+— A gente vai pousar lá em cima?
+
+**Arthur:**
+
+— Não. A nave vai sair do corredor primeiro. Depois o Sirzechs confirma onde estamos e escolhe um ponto seguro.
+
+**Gasper:**
+
+— E se o céu continuar roxo?
+
+**Koneko:**
+
+— Aí continua roxo.
+
+Gasper pensou, sério, e assentiu. A Xenovia guardou o pano que usava para limpar a Durandal e prendeu a arma na cinta, como tinham combinado. A Akeno ofereceu chá à mulher do Arthur. A Asia verificou se Ellie queria se sentar perto da janela quando saíssem. As pequenas gentilezas foram ocupando o espaço entre a nave e o mundo novo.
+
+Quando o corredor começou a clarear, a Rias chamou o Issei para perto. Não precisou dizer nada. Ele ficou ao lado dela, e juntos esperaram o primeiro pedaço do Submundo aparecer.
+
 <!-- fim do capítulo 42 -->
 
 ## Capítulo 43 — A chegada
@@ -171334,6 +172276,196 @@ A Rias pôs a mão no vidro.
 **Rias:**
 
 — Casa.
+
+### Preparar a chegada
+
+O Slayer se afastou da janela e foi até a mesa central. O movimento bastou para a ponte voltar a funcionar: operadores em seus postos, Shockwave revisando leituras, Price abrindo o canal externo. Ninguém precisava correr. A nave estava parada e estável, mas havia milhares de pessoas olhando para cima sem saber se aquilo era uma ameaça.
+
+**Slayer:**
+
+— Price, nenhum destacamento sai sem autorização. Mantém as equipes dentro da nave e deixa os corredores de evacuação abertos.
+
+**Price:**
+
+— Entendido. Só segurança de bordo.
+
+**Slayer:**
+
+— Shockwave, baixa o brilho das placas externas. Não quero cegar ninguém que esteja voando perto do casco.
+
+**Shockwave:**
+
+— Ajuste concluído.
+
+Na tela, os painéis da nave escureceram até ficarem foscos. A Infinity ainda dominava o céu, mas deixou de parecer uma estrela artificial acesa sobre o vale.
+
+**Slayer:**
+
+— Rias, quem tem autoridade para falar com as pessoas lá embaixo?
+
+**Rias:**
+
+— Meu pai. Minha mãe. Meu irmão. A decisão oficial é do meu pai, mas ele vai deixar o Sirzechs conduzir a recepção.
+
+**Slayer:**
+
+— E a cidade?
+
+**Rias:**
+
+— O castelo administra o vale. Não é uma guarnição militar. Tem famílias, comércio, guardas locais. Eles não esperavam uma nave desse tamanho.
+
+**Slayer:**
+
+— Então nada de anúncio por alto-falante sem eles pedirem. A gente deixa seu irmão explicar primeiro.
+
+O Issei reparou que o Slayer não perguntou se os demônios eram perigosos. Perguntou quem devia falar por eles. Rias também reparou.
+
+**Rias:**
+
+— Obrigada por perguntar.
+
+**Slayer:**
+
+— Se a gente entra na casa de alguém, a gente pergunta quem mora nela.
+
+**Akeno:**
+
+— Mesmo quando a casa é um castelo?
+
+**Slayer:**
+
+— Principalmente quando é um castelo.
+
+O Price acionou um canal de comunicação. O painel mostrou uma sequência de opções de sinal luminoso, pictogramas e frequências abertas.
+
+**Price:**
+
+— Podemos transmitir uma mensagem curta em japonês e em idioma comum do Submundo, se o Sirzechs confirmar a tradução. Sem imagem e sem identificação automática de rostos.
+
+**Azazel:**
+
+— Vocês desativaram o reconhecimento?
+
+**Shockwave:**
+
+— Nenhum rosto foi registrado. A varredura identifica movimento e calor, não indivíduos.
+
+**Slayer:**
+
+— Mantém assim. Não vamos catalogar uma cidade inteira porque ela olhou para cima.
+
+O Azazel levantou as mãos, aceitando a resposta. Depois começou a rabiscar no próprio caderno, mas virou a página para que ninguém achasse que estava copiando dados da tela.
+
+**Azazel:**
+
+— Posso pelo menos desenhar a nave?
+
+**Slayer:**
+
+— O desenho é seu. Os dados, pergunta antes.
+
+**Azazel:**
+
+— Justo.
+
+A Rias voltou para a janela. Do alto, as pessoas pareciam pontos escuros que se espalhavam pelos jardins. Algumas tinham asas abertas. Outras estavam reunidas em portas e varandas. Ninguém avançava. O vale inteiro esperava que alguém desse o primeiro passo.
+
+**Rias:**
+
+— Meu pai vai querer que vocês desçam comigo.
+
+**Slayer:**
+
+— Eu fico na nave por enquanto. O grupo de vocês faz a apresentação. A gente não precisa transformar o primeiro encontro numa parada militar.
+
+**Issei:**
+
+— Mas você vai conhecer o pai da Buchou, né?
+
+**Slayer:**
+
+— Vou. Quando ele quiser me conhecer.
+
+**Issei:**
+
+— Acho que ele vai querer.
+
+**Slayer:**
+
+— Então nos conhecemos depois da sua chegada.
+
+O Sirzechs se aproximou da mesa e indicou um platô amplo no lado leste do castelo. Não era o jardim principal nem a praça cheia de gente. Um lugar aberto, sem casas por perto, usado para pousos cerimoniais e exercícios de voo.
+
+**Sirzechs:**
+
+— Se a nave baixar até ali, vocês podem descer sem sobrevoar a multidão. Meu pai vai recebê-los na varanda.
+
+**Slayer:**
+
+— É seguro para a cidade?
+
+**Sirzechs:**
+
+— Sim. O platô aguenta o peso. Fica a seis quilômetros do centro e atrás da muralha externa.
+
+**Shockwave:**
+
+— Confirmo as dimensões. A aproximação é possível sem cruzar sobre as habitações.
+
+**Slayer:**
+
+— Fazemos assim. Mas a nave continua alta. Só movemos depois que a Rias confirmar com a família.
+
+**Sirzechs:**
+
+— Eu confirmo agora.
+
+Ele foi até uma tela menor para abrir o canal do castelo. As mãos tremiam menos do que na travessia. A voz, quando falou, veio calma e firme. A mensagem voltou em poucos instantes: o platô estava livre, a família aguardava na varanda, os guardas manteriam distância.
+
+**Sirzechs:**
+
+— Está autorizado.
+
+O Slayer olhou para a Rias, não para o Sirzechs.
+
+**Slayer:**
+
+— Você se sente pronta?
+
+**Rias:**
+
+— Estou nervosa.
+
+**Slayer:**
+
+— Não foi o que perguntei.
+
+Ela respirou, observou o castelo e as pessoas reunidas no vale.
+
+**Rias:**
+
+— Sim. Estou pronta.
+
+**Slayer:**
+
+— Então a nave espera vocês. Se a recepção mudar, voltam para cá. A porta fica aberta e o Price sabe onde encontrar todo mundo.
+
+O Price ergueu dois dedos em confirmação.
+
+**Price:**
+
+— Sem pressa e sem pressão.
+
+**Rias:**
+
+— Vocês deixam a gente ir sozinha?
+
+**Slayer:**
+
+— Vocês não estão sozinhos. Só vão na frente porque é a casa de vocês.
+
+O Sirzechs abaixou os olhos por um instante. Depois dobrou o paletó sobre o braço e abriu as asas.
 
 ### Vinte e seis quilômetros
 
@@ -171507,6 +172639,50 @@ O Issei. A Akeno. O Kiba. A Koneko. A Xenovia, com a Durandal. A Asia. O Gasper,
 
 O Azazel ficou na ponte. Disse que o Submundo já o conhecia bem demais, e que ia ficar olhando as telas, porque nunca tinha visto o castelo dos Gremory de cima e queria tirar umas medidas.
 
+**Slayer:**
+
+— Sem mexer nos controles.
+
+**Azazel:**
+
+— Eu sei.
+
+**Slayer:**
+
+— E sem pedir para o Shockwave abrir a nave para você olhar por fora.
+
+**Azazel:**
+
+— Eu nem tinha pensado nisso.
+
+**Shockwave:**
+
+— O senhor pensou.
+
+O Issei riu enquanto seguia a Rias. O Slayer não foi atrás deles, mas acompanhou o grupo até a porta e ficou ali até todos atravessarem. Não tentou apressar ninguém. Quando o Gasper hesitou diante da plataforma aberta, a Koneko parou ao lado dele.
+
+**Slayer:**
+
+— A caixa pode ir com vocês. Ou pode ficar aqui com o Price e vocês voltam juntos. Vocês decidem.
+
+**Gasper:**
+
+— Eu vou com a Koneko.
+
+**Slayer:**
+
+— Certo.
+
+Ele não fez piada nem insistiu. Só esperou a Koneko ajeitar a caixa e conferir o fecho. A Rias olhou para ele por cima do ombro.
+
+**Rias:**
+
+— Depois, então.
+
+**Slayer:**
+
+— Depois.
+
 Antes de sair, a Rias olhou para a janela grande.
 
 O Slayer continuava lá. De costas.
@@ -171594,6 +172770,102 @@ O Sirzechs olhou para a Rias. A Rias olhou para o pai.
 **Rias:**
 
 — Os nossos convidados, pai. Eles se chamam Baluarte.
+
+O Zeoticus repetiu o nome em voz baixa, como quem tentava descobrir a pronúncia certa antes de responder. Não olhou só para o casco no céu. Olhou para a filha, para os jovens que tinham descido com ela e para o Sirzechs, cuja roupa ainda trazia marcas de uma viagem longa.
+
+**Zeoticus:**
+
+— E estão todos a bordo?
+
+**Rias:**
+
+— Sim. Eles nos trouxeram até aqui. O Slayer ficou na nave para que a chegada não parecesse uma invasão.
+
+**Venelana:**
+
+— Ele ficou sozinho?
+
+**Rias:**
+
+— Não. A tripulação está com ele. O Price, o Shockwave, o Arthur e os outros.
+
+**Zeoticus:**
+
+— Então devemos recebê-los também.
+
+**Sirzechs:**
+
+— O Slayer quer que a gente faça isso com calma. Ele não quer que as pessoas do vale achem que precisam se aproximar da nave.
+
+Venelana ainda olhava para a filha, como se estivesse tentando compensar em poucos segundos os dias sem notícias.
+
+**Venelana:**
+
+— Você me conta tudo depois. Primeiro, quero saber se está bem de verdade.
+
+**Rias:**
+
+— Estou. E não precisa se preocupar com o tamanho da nave. Eles são barulhentos, fazem piada de tudo e discutem por causa de comida, mas cuidaram de nós.
+
+**Issei:**
+
+— Isso é verdade. O Deadpool comeu oito sanduíches.
+
+**Rias:**
+
+— Oito provas, segundo ele.
+
+**Venelana:**
+
+— Então já temos algo em comum. Nesta casa, ninguém acredita na primeira explicação do cozinheiro.
+
+A Asia sorriu. A Venelana percebeu a caixa que a Koneko carregava e baixou o tom.
+
+**Venelana:**
+
+— Temos quartos tranquilos preparados, se o seu amigo preferir.
+
+**Koneko:**
+
+— Ele decide.
+
+**Venelana:**
+
+— Claro. A casa é grande. Podemos preparar o que ele precisar.
+
+O Zeoticus assentiu para a filha.
+
+**Zeoticus:**
+
+— Não precisamos resolver tudo nesta varanda. A nave pode ficar no platô até sabermos como acomodar todos com segurança. E o seu amigo pode vir quando quiser.
+
+**Rias:**
+
+— Obrigada, pai.
+
+O Issei olhou para o vale. A multidão ainda estava reunida, assustada e curiosa. A nave permanecia alta no céu, quieta, sem abrir portas nem lançar luzes sobre o castelo. A Baluarte esperava que a família de Rias conduzisse o próprio encontro.
+
+**Issei:**
+
+— A gente devia avisar o Slayer que está tudo bem.
+
+**Rias:**
+
+— Ele vai saber quando voltarmos.
+
+**Sirzechs:**
+
+— E quando eu for buscá-lo para conhecer nossos pais.
+
+**Venelana:**
+
+— Eu mesma vou buscá-lo.
+
+**Zeoticus:**
+
+— Talvez deixemos que ele termine de receber os convidados primeiro.
+
+O sorriso da Venelana dizia que ela não pretendia esperar muito.
 
 ### Os nobres
 
@@ -171950,6 +173222,114 @@ Ninguém comeu muito. Ficaram todos na janela.
 O mordomo não respondeu. Ficou olhando o casco escuro. Lá em cima, num ponto que ninguém conseguia ver direito, uma luzinha pequena acendeu. Uma só. Como uma janela de casa que alguém acende de noite.
 
 E, do lado do castelo, numa varanda pequena do terceiro andar, o Millicas, de pijama, fugido da cama, acenou para ela.
+
+### O relatório do dia
+
+O grupo voltou ao platô antes do pôr do sol. Não havia coluna de luz dessa vez; a equipe atravessou a rampa a pé, com a caixa de ferramentas vazia e dois cestos de pão que Venelana mandara para a nave.
+
+**Price:**
+
+— Acho que fomos bem recebidos.
+
+**Slayer:**
+
+— A gente foi convidado para voltar.
+
+**Price:**
+
+— Isso costuma ser um bom sinal.
+
+Rias ainda estava com eles. O Sirzechs tinha ficado no castelo, e ela queria ajudar a tripulação a entender como seria a recepção dos outros Maous no dia seguinte. No caminho até a ponte, o Slayer fez perguntas sobre cada pessoa que aparecera no jardim: quem tinha autoridade, quem só estava curioso, quem podia se assustar com a presença de tantos visitantes.
+
+**Rias:**
+
+— Você não precisa decorar o nome de todos antes de amanhã.
+
+**Slayer:**
+
+— Não preciso. Quero saber quem pode precisar de ajuda.
+
+**Rias:**
+
+— Meu pai vai querer saber se vocês têm intenção de ficar.
+
+**Slayer:**
+
+— E o que você acha que ele vai entender quando eu responder que não?
+
+**Rias:**
+
+— Que vocês vieram pela festa e vão embora depois.
+
+**Slayer:**
+
+— Então essa é a resposta.
+
+O Price deixou os dois conversarem um passo atrás. Não era uma reunião de comando. O Slayer não precisava transformar cada pergunta numa ordem, e Rias não precisava representar o irmão ou os pais. Por alguns minutos, conversaram como pessoas que tentavam deixar uma visita menos estranha.
+
+**Rias:**
+
+— O que você achou da minha mãe?
+
+**Slayer:**
+
+— Ela presta atenção antes de decidir.
+
+**Rias:**
+
+— E do meu pai?
+
+**Slayer:**
+
+— Ele oferece chá quando não sabe por onde começar.
+
+Rias riu.
+
+**Rias:**
+
+— É verdade.
+
+**Slayer:**
+
+— Funcionou.
+
+Na ponte, o Price levou um dos cestos para a mesa de operações. Um cheiro de pão quente espalhou-se pelo convés, atraindo gente de três corredores diferentes. A Tessia cortou os pães, o Arthur trouxe manteiga, e o Deadpool apareceu perguntando se os anfitriões tinham mandado sobremesa.
+
+**Slayer:**
+
+— Mandaram pão.
+
+**Deadpool:**
+
+— A sobremesa está dentro do pão. Eu respeito a criatividade local.
+
+**Rias:**
+
+— Isso não é uma tradição do Submundo.
+
+**Deadpool:**
+
+— Agora pode ser.
+
+**Slayer:**
+
+— Come primeiro. Declara tradições depois.
+
+Rias pegou um pedaço e provou. O grupo ao redor da mesa falava ao mesmo tempo, mas ninguém parecia disputar espaço. O Price puxou uma cadeira para ela.
+
+**Price:**
+
+— Amanhã vai ter mais gente. Se ficar demais, pode voltar para cá quando quiser.
+
+**Rias:**
+
+— Eu sei. Acho que minha família também vai gostar de conhecer vocês.
+
+**Slayer:**
+
+— Então a gente dá tempo para isso acontecer.
+
+O relógio da ponte marcou o fim do turno. A Rias olhou para as luzes do castelo pela janela e depois para a mesa cheia de gente da Baluarte, dividindo o pão como se a visita já tivesse começado.
 
 ### A primeira pergunta
 
