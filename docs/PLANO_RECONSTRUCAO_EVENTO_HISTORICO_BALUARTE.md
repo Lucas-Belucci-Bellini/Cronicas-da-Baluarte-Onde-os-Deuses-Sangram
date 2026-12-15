@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 7.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 7.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -536,7 +536,7 @@ flowchart TD
  SMC10 --- RS10[Reino das Sombras]
  SMC10 --- MD10[Mundo das Divindades]
  SMC10 --- GATE10[Região Especial de Gate]
- GATE10 --- GIN10[Portal de Ginza em Tóquio]
+ GATE10 --- GIN10[Portal de Ginza em Tóquio: fronteira narrativa final do arco 10]
  SRL10 --> JH10[Jardins hidropônicos]
  SRL10 --> CRD10[Centro de Redistribuição: correspondência e suprimentos]
  SRL10 --> PCV10[Pátios comunitários e moradias]
@@ -707,7 +707,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 6.4
+## 14. Diagrama de comando das equipes — versão 6.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -839,7 +839,7 @@ flowchart TD
  CUPOP10 --- KR10
  VINT8 --- PUB10[Filtragem de perguntas públicas cap 33]
  RIN8 --- AGUA10[Artoria e Shirou: preservação das fontes segundo Rin]
- MEC9 --- TOK10[Proteção de Tóquio cap 35; comando permanente pendente]
+ MEC9 --- TOK10[Proteção de Tóquio cap 35; comando permanente pendente ao fim do arco 10]
  BRAV6 --- CIV10[Colaboração comunitária com civis cap 31]
  BRAV6 --- FOR6
  CHAR9 --- RB10[Raleigh Becket: entrevista via rádio Charlie; filiação não comprovada]
@@ -1264,3 +1264,7 @@ Final cap 30, cap 31 e parte cap 32. Dique Alpha conecta mar interno e instalaç
 ### Arco 10 — oitava passagem (linhas 1261–1440)
 
 Final cap 32, caps 33–34 e parte 35. Conselho dos Últimos é denominação popular nas redes, não órgão formal; Kratos demonstra reflexão sobre proteção e perdas, Optimus carrega responsabilidade pelo povo, Slayer rejeita adoração e associa sua missão à perda do lar. Não tratar isolamento ou sofrimento como virtudes necessárias. Base Ceifadora é centro de comando e ponto de retorno da entrevista; equivalência com Nexus pendente. Chief declara Bunker 0 e capacidade planejada de cidades modulares para 2 bilhões, não ocupação existente. Rin atribui a Artoria e Shirou preservação das fontes por purificação ficcional. V filtra perguntas públicas, Ghost reconfirmado ALFA, Price acompanha imprensa, Charlie realiza transporte. Cap 34 mostra manifestação pública favorável e origem do apelido Último Bastião, não comprova unanimidade. Cap 35 reúne Cybertron restaurada, Reino das Sombras, Mundo das Divindades e mundo de Gate em Sistema de Mundos Convergentes; não inferir soberania Baluarte. Portal de Ginza em Tóquio, Divisão Mecanizada protege cidade, comandante não identificado. Ilene situa encontro Godzilla/Slayer em 2101, intervalo de quatro anos e ano 2106 não plenamente conciliados. Para evento: memória pública, pavilhões culturais dos mundos, preservação da água, participação da imprensa e manifestações cívicas voluntárias. Diagramas mestre 7.1 e comando 6.4. Próxima linha 1441. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — encerramento e consolidação
+
+Consulta das linhas 1441–1620 retornou conteúdo vazio; releitura 1400–1440 confirma encerramento no cap 35, Portal de Ginza, sem desfecho adicional. Fonte original SHA 04c3585461f45407c30b0e9421248dff464776ec. Arco 10 concluído na revisão cumulativa (35 capítulos, linhas 1–1440 consultadas em oito passagens). Consolidar Porta de Ferro, Setor Ômega, Infinity, Cidade Militar, Dique Alpha, Base Ceifadora, setor residencial, programas civis, Codex, Comando Tático e Sistema de Mundos Convergentes. Manter distinção entre aliança imperial/Autobot e hierarquia interna; Chief lidera ALFA, Price/Ford comando conjunto Bravo documentado no arco 08, Price/Ghost também identificados ALFA no arco 10 sem resolução de filiação permanente; Charlie transporte/logística/segurança, comando e vice desconhecidos; Divisão Mecanizada comando desconhecido. Não transformar Conselho dos Últimos em órgão formal. Preservar inconsistências cronológicas e distinção entre declarações de personagens e fatos narrados. Evento dos 27 quarteirões: exposições culturais, científicas, residenciais e históricas, imprensa e visitas autorizadas propostas, sem presumir acesso irrestrito. Diagramas mestre 7.2 e comando 6.5. Progresso cumulativo 10/25 (40%), 80 atualizações. Próximo arco 11, a identificar no diretório original. Nenhum original, main ou Vercel alterado.
