@@ -285,9 +285,9 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 1.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 1.3
 
-Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 1620. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 1800. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
 ```mermaid
 flowchart TD
@@ -322,10 +322,16 @@ flowchart TD
  D --> MI[Militech: colaboração condicional]
  D --> AS[Arasaka: relação indefinida]
  D --> NU[NUSA: Myers resgatada e acolhida na Fortaleza]
- NU --> SO[Songbird: resgate pendente]
+ NU --> SO[Songbird: resgatada, tratamento iniciado]
  LC --> NM[Ninho do Metrô: BOA ativa]
  NC --> NM
- D --> FR[Frank Radebaugh: antagonista local]
+ D --> FR[Frank Radebaugh: derrotado no capítulo 30]
+ AS --> HA[Hanako: sucessão proposta]
+ D --> AL[Aliança tripla: proposta autorizada]
+ AL --> AS
+ AL --> MI
+ B --> MED[Área médica: Gottlieb e engenheiros PPDC]
+ B --> WR[War Room: conselho de liderança]
  AS --> SA[Saburo: colaboração com Bastion]
  NY --> LC[Liberty City: região interna]
  LC --> MP[O Poço: mercado informal multiversal]
@@ -347,3 +353,7 @@ Final do capítulo 22, capítulos 23–24 e início do 25. Saburo fornece a V o 
 ### Arco 03 — nona passagem (linhas 1441–1620)
 
 Final do capítulo 25, capítulos 26–28 e início do 29. Resgate de Myers confirmado; capítulo 26 a situa na Fortaleza Baluarte. A BOA Ninho do Metrô é estabelecida em Liberty City, distinta do Ninho do Fantasma, com conexão dimensional temporária descrita no capítulo 26. V demonstra preocupação pessoal com Songbird, que relata condição neural semelhante à dele. Frank Radebaugh é identificado como ex-general da Militech e antagonista local; não confundir sua facção com toda a corporação. A Quimera é introduzida como ameaça fictícia ao Argent, sem detalhamento operacional neste planejamento. Continuidade: localização de Songbird muda entre capítulos 28 e 29; a relação entre os locais ainda não é esclarecida. Aplicação ao evento: memória da cooperação entre regiões, exposição histórica das bases e portais, possível recepção da NUSA e homenagem às equipes de resgate, condicionadas à cronologia posterior. Diagrama mestre 1.2. Próxima linha 1621. Nenhum original alterado.
+
+### Arco 03 — décima passagem (linhas 1621–1800)
+
+Final do capítulo 29, capítulos 30–31 e início do 32. Songbird é resgatada e encaminhada à área médica da Fortaleza, com Gottlieb, engenheiros da PPDC e Shirou; cura definitiva não confirmada. Radebaugh é derrotado. Myers é recebida em ala segura. Reunião no War Room reúne Slayer, Pentecost, Mako, Chief e Saburo, sem implicar composição permanente de conselho. Saburo propõe Hanako como sucessora e aliança com Arasaka e Militech, oferecendo capital, logística e infraestrutura; Chief manifesta desconfiança e Slayer autoriza a proposta. Hanako chega à Fortaleza no capítulo 32; sucessão e alianças ainda não consumadas no trecho. Aplicação ao evento: possíveis delegações corporativas, exposição de infraestrutura civil e logística, reconhecimento da equipe médica, diálogos sobre confiança e governança. Não presumir patrocínio ou alianças finais. Diagrama mestre 1.3. Próxima linha 1801. Nenhum original alterado.
