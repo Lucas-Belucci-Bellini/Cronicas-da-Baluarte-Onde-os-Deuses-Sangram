@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 3.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 3.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -378,6 +378,15 @@ flowchart TD
  BC5 --> MED5[Laboratório médico: Orion Pax, caps 31–33]
  M --> TU5[Terra Unificada: base principal mencionada no cap 33]
  TU5 --> BTU5[Base da Terra Unificada: acolhimento de June no cap 35]
+ TU5 --> CF5[Cidades flutuantes e forjas automatizadas: cap 37]
+ TU5 --> EN5[Refinarias de Energon]
+ TU5 --> NB5[Neo-Brasil: mencionado no cap 38]
+ D --> COL5[Coalizão multiversal circunstancial: cap 39]
+ COL5 --> IMP5[Imperium da Humanidade]
+ COL5 --> GAL5[Império Galáctico]
+ COL5 --> HEL5[Helldivers: convocados]
+ COL5 --> T05[Terra-0: NATO, EUA e Rússia no contexto ficcional]
+ COL5 --> AD5[Argent D'Nur]
  BC5 --- BTU5
  D --> TRUCE5[Trégua com Decepticons TF Prime: cap 29; rompida nos caps 33–34]
  TRUCE5 --> UNI
@@ -452,7 +461,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 2.8
+## 14. Diagrama de comando das equipes — versão 2.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -499,6 +508,12 @@ flowchart TD
  CON5 --> RET5[Optimus TF Prime: retorna no cap 33; redistribuição de cargos a confirmar]
  CON5 --> DEF35[Primes: coordenação conjunta de defesa no cap 35]
  B --> CH35[Master Chief: responsabilidade de defesa em missão no cap 35]
+ CH35 --> CG5[Coordenação global com Optimus Bayverse e WFC no cap 38]
+ B --- COAL5[Coalizão circunstancial do cap 39]
+ COAL5 --> IMPER5[Imperador da Humanidade: autoridade identificada]
+ COAL5 --> NATO5[NATO: general sem nome]
+ COAL5 --> OUT5[Helldivers e Império Galáctico: líderes não identificados no trecho]
+ COAL5 --> ADCO5[Cavaleiros da Noite / Sentinelas: comando específico a confirmar]
  B --> CIV35[Ratchet e V: acolhimento de June Darby no cap 35]
  B --> BCMD5[Base Bastion-Cybertron: comando permanente a confirmar]
  BCMD5 --> ENGCO5[UAC e UNSC: construção conjunta]
@@ -640,3 +655,7 @@ Final do capítulo 30, capítulos 31–32 e início do 33. Unicron retorna à do
 ### Arco 05 — décima primeira passagem (linhas 1801–1980)
 
 Final do capítulo 33, capítulos 34–35 e início do 36. Trégua com Megatron rompida; Nemesis lidera frota Decepticon, Shockwave acompanha. Terra Unificada identificada como sede da base principal terrestre; transdobra orbital da Base Bastion mencionada, mas relação física entre Bastion-Cybertron, Hellbreaker e base terrestre permanece ambígua. June Darby descobre a ligação de Jack com a Resistência Multiversal e é acolhida na base; Optimus pede desculpas pelas circunstâncias, Ratchet e V recebem responsabilidade pelo acolhimento. Primes coordenam defesa conjunta e Chief recebe responsabilidade de defesa em missão no cap 35, sem novo cargo permanente. Jack é orientado a permanecer com a mãe. Profecia do Cálice de Sangue tem interpretação proposta, desfecho pendente. Para evento: acolhimento familiar, transparência com moradores, representação das equipes e distinção entre bases e naves. Não presumir participação dos Decepticons nem reproduzir detalhes operacionais do conflito. Diagramas mestre 3.5 e comando 2.8. Próxima linha 1981. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima segunda passagem (linhas 1981–2160)
+
+Final do capítulo 36, capítulos 37–39. Megatron sobrevive e Starscream o resgata; Shockwave permanece cientista e pesquisa Predacons, retorno destes ainda não confirmado. Terra Unificada possui cidades flutuantes, forjas automatizadas e refinarias de Energon; Neo-Brasil mencionado. Jack Cooper pilota Pelican no cap 37. Chief recebe coordenação global com Optimus Bayverse e WFC no cap 38; Optimus TF Prime acompanha Slayer. Cap 39 apresenta coalizão circunstancial: Cavaleiros da Noite/Sentinelas de Argent D'Nur, UNSC convocada, Imperium e Imperador, Space Marines, Helldivers convocados, Império Galáctico, NATO/EUA/Rússia da Terra-0 ficcional. General NATO sem nome; líderes específicos de Helldivers e Império Galáctico não identificados. Não inferir subordinação permanente nem equivalência entre Cavaleiros da Noite do arco 03 e todos os Sentinelas. Continuidade: transição da viagem anunciada no cap 38 para reunião na base no cap 39 não explicitada. Para evento: pavilhões culturais das delegações, história das cidades flutuantes, engenharia civil e reconhecimento das lideranças independentes; confirmar relações vigentes no arco 25. Diagramas mestre 3.6 e comando 2.9. Próxima linha 2161. Nenhum original ou configuração Vercel alterado.
