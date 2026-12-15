@@ -240,3 +240,11 @@ A fusão de Fuyuki com Hong Kong preserva o bairro residencial de Shirou dentro 
 Aplicação ao evento: preservar a identidade residencial dos bairros e a memória de Fuyuki; propor uma exposição de arte e forja fantástica, colaboração entre magia e ciência e cenas de convivência doméstica contrastando com a escala monumental. Os 28 selos são atributo narrativo de Shirou, não uma quantidade de quarteirões. A participação definitiva do elenco Fate depende dos arcos seguintes. O texto volta a empregar PPDC após a criação do CDM no arco 02; registrar a nomenclatura sem harmonização arbitrária.
 
 Estado: arco 03 iniciado, leitura parcial até linha 180. Total anterior: 2/25 revisados editorialmente. Próxima passagem: linha 181. Somente o planejamento foi alterado.
+
+### Arco 03 — segunda passagem (linhas 181–360)
+
+Final do capítulo 6, capítulo 7 e início do 8. Shirou/Muramasa conquista o respeito de Slayer por sua competência artesanal; Gottlieb demonstra surpresa e interesse pela magia, e Rin aceita explicar seus fundamentos. O reconhecimento de Shirou como artífice reforça seu sentimento de pertencimento. Artoria expressa desejo de autonomia em relação ao Trono dos Heróis e de proteger seu novo lar. Ambos aceitam o voto dos Cavaleiros da Noite e passam a integrar a Força-Tarefa: Argent no capítulo 8. Rin e Archer manifestam reservas sobre a transformação, evidenciando que os aliados não concordam automaticamente com Slayer. A menção a Longinus no capítulo 7 exige confirmação posterior de sua trajetória.
+
+Aplicação ao evento: propor uma galeria de artesanato mágico e tecnologia fictícia com peças cenográficas, diálogos entre Rin e Gottlieb, reconhecimento público dos artífices e momentos de convivência entre Artoria e os demais aliados. Registrar a Força-Tarefa: Argent como organização distinta do Esquadrão Imortal; confirmar sua composição posterior antes de definir convidados. Não reproduzir o processo de transformação como atração. Preservar a autonomia e as divergências de opinião dos personagens.
+
+Estado: arco 03 parcialmente revisado até linha 360; próxima passagem linha 361. Nenhum arquivo original alterado.
