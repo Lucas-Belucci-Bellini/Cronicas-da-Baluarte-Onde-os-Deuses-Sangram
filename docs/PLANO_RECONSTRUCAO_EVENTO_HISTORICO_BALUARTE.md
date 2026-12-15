@@ -214,3 +214,11 @@ Final do capítulo 4, capítulos 5–6 e abertura do 7. Mako e Raleigh assumem u
 Aplicação ao Evento Histórico: usar a exposição de Tóquio como precedente de apresentação tecnológica, sem reproduzir seu conflito; dar a cientistas e técnicos espaço para apresentar projetos e conversar; incluir reencontros dos veteranos e participação ativa da nova geração. Diferenciar o papel empresarial de Newton nesta fase de sua situação nos arcos posteriores, ainda a verificar. Mostrar Slayer consultando outros responsáveis antes de decisões urbanas e preservar a autonomia de Mako e Pentecost. O humor deve surgir do contraste entre personalidades, não de bordões repetidos.
 
 Estado: arco 02 parcialmente revisado até a linha 360; próxima passagem começa na linha 361. Nenhum original alterado.
+
+### Arco 02 — terceira passagem (linhas 361–540)
+
+Final do capítulo 7, capítulos 8–10 e parte do 11. Jake e Nate recuperam confiança trabalhando juntos; Amara demonstra iniciativa e conhecimento de engenharia, mas sua desobediência gera consequências. Gottlieb assume papel decisivo pela ciência e pela ligação pessoal com Newton. A revelação do capítulo 11 distingue Liwen Shao de Newton, cuja mente está sob influência do Precursor. Não tratar Newton como vilão voluntário nem Liwen como cúmplice sem evidência. Os Custodes e engenheiros PPDC cooperam na manutenção.
+
+Aplicação ao evento: propor oficinas supervisionadas de engenharia, exposições com participação dos cadetes e conversas entre cientistas que valorizem vínculos pessoais. A participação de Newton e Liwen depende de verificar seus destinos posteriores. Registrar a inconsistência de atribuição dos pilotos do Crimson Typhoon no capítulo 11 em relação aos capítulos anteriores, sem corrigir o cânone. A organização do evento deve mostrar confiança, responsabilidade e cooperação, sem repetir os conflitos deste arco.
+
+Estado: arco 02 revisado parcialmente até a linha 540; próxima passagem na linha 541. Nenhum original alterado.
