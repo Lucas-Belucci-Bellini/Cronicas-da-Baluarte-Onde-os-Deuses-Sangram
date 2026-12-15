@@ -42390,6 +42390,188 @@ O Slayer ouviu todas as histórias. Deadpool, que tinha chegado para narrar, bai
 O aplauso foi maior do que para os veículos mais caros.
 
 
+
+
+### O grid dos pequenos
+
+O quarto dia começou com uma pista menor montada no gramado. Carrinhos elétricos davam voltas em curvas largas, com mini semáforos e bandeiras coloridas. As crianças escolhiam as cores das equipes e decoravam os veículos com adesivos. O Optimus construiu uma arquibancada baixa com caixas reforçadas; os pais sentaram no chão ao redor.
+
+Deadpool apareceu com um carrinho sem piloto e um capacete grande demais para a cabeça.
+
+**Deadpool:**
+
+— Inscrevo o veículo autônomo.
+
+**Koneko:**
+
+— Só crianças podem pilotar.
+
+**Deadpool:**
+
+— E se eu disser que sou criança por dentro?
+
+**Koneko:**
+
+— Não.
+
+A equipe médica conferiu os cintos e a carga das baterias. A largada ficou por conta do Slayer, que se abaixou para ficar na altura das crianças.
+
+**Slayer:**
+
+— Quando o sinal ficar verde, começa. Se ficar vermelho, para. Entenderam?
+
+As crianças assentiram. Uma perguntou se podia buzinar. O Slayer confirmou.
+
+### Issei e Rias no carro de demonstração
+
+Mais tarde, Issei pediu para dar uma volta na pista grande. A mecânica da CHARLIE escolheu um carro de demonstração, colocou Rias no banco ao lado e ficou no banco traseiro. O Slayer verificou os cintos e explicou os sinais.
+
+**Slayer:**
+
+— Uma volta. Segue a linha. Se fechar, você para.
+
+**Issei:**
+
+— Entendi.
+
+**Rias:**
+
+— E se ele começar a narrar a própria volta?
+
+**Slayer:**
+
+— Aí eu paro o carro.
+
+Issei riu. A volta foi lenta, mas a arquibancada tratou como uma final. Ele parou no vermelho, esperou a liberação e completou o circuito sem tocar nas barreiras. Rias admitiu que tinha segurado o apoio na curva.
+
+**Issei:**
+
+— Você estava com medo?
+
+**Rias:**
+
+— Eu estava observando.
+
+**Mecânica:**
+
+— Estava segurando o apoio.
+
+Rias olhou para ela, e todos riram.
+
+### Os carros dos moradores
+
+À tarde, o circuito virou exposição. Os moradores trouxeram carros antigos, motos restauradas e veículos de trabalho. A oficina organizou cada história ao lado do veículo. Um senhor contou que a caminhonete o acompanhava desde antes de se mudar para o bairro. Uma adolescente mostrou a bicicleta elétrica que o pai adaptara com ajuda da CHARLIE.
+
+O Slayer passou de um veículo a outro e ouviu todas as histórias. Deadpool, que pretendia fazer uma narração engraçada, baixou o microfone e deixou os donos falarem.
+
+**Morador:**
+
+— Esse carro não é rápido. Mas me trouxe até aqui.
+
+**Slayer:**
+
+— Então fez o que precisava.
+
+O aplauso foi maior do que para os carros mais chamativos.
+
+### O fim de tarde
+
+As crianças escolheram um carrinho azul como vencedor da bateria. O troféu era um volante de brinquedo pintado de dourado. Deadpool tentou pedir recurso, mas Koneko mostrou a contagem dos votos. Ele aceitou o resultado e pediu para segurar o troféu na foto.
+
+À noite, as famílias ocuparam o gramado. O evento ficou menos barulhento, mas ainda havia motores sendo discutidos em cada mesa. Issei ficou com Sairaorg examinando o mapa da pista para o dia seguinte. O Slayer sentou perto deles e explicou por que a curva mais fechada tinha uma área de escape maior.
+
+**Sairaorg:**
+
+— Você também está ensinando pilotagem agora?
+
+**Slayer:**
+
+— Estou explicando o mapa.
+
+**Issei:**
+
+— Ele sempre diz isso.
+
+Rias escutou e sorriu. O quarto dia terminou com os carros guardados e as crianças ainda contando qual deles tinha sido o mais rápido.
+
+
+
+
+### A professora no grid
+
+Natsuki chegou sem avisar, atraída pelo barulho e pelo portal aberto para visitantes. Viu os carrinhos, a pista grande e Deadpool no microfone. A primeira coisa que perguntou foi se alguém tinha feito uma aposta envolvendo os alunos.
+
+**Deadpool:**
+
+— Não com dinheiro. Só pontos e um volante dourado.
+
+**Natsuki:**
+
+— Ainda é uma competição.
+
+**Rias:**
+
+— As crianças estão pilotando carrinhos elétricos.
+
+Natsuki olhou a pista, os cintos, a área médica e as barreiras. Depois viu a Koneko como juíza e o Issei ajudando a fila.
+
+**Natsuki:**
+
+— Eu vou ficar de olho.
+
+**Slayer:**
+
+— Pode ficar na área de convidados. A equipe técnica cuida da pista.
+
+Ela arqueou a sobrancelha por ouvir uma ordem sem arrogância. Depois sentou ao lado de Rias e assistiu à bateria. Quando uma criança perdeu o controle do carrinho e parou antes da curva, Natsuki foi a primeira a aplaudir.
+
+### O prêmio de consolação
+
+O carrinho de Deadpool foi desclassificado por não ter piloto. Ele protestou até Koneko entregar uma medalha de participação.
+
+**Deadpool:**
+
+— Isso não é um prêmio.
+
+**Koneko:**
+
+— É uma medalha.
+
+**Deadpool:**
+
+— Está escrito “tentou”.
+
+**Koneko:**
+
+— Exato.
+
+O Slayer colocou a medalha no próprio carro de Deadpool. Ele ficou satisfeito e pediu que a foto fosse publicada. Sona autorizou depois de conferir se nenhuma criança aparecia sem permissão.
+
+### A noite das famílias
+
+Quando os motores pararam, a banda tocou uma música tranquila. Natsuki conversou com os moradores sobre a oficina, e Rias mostrou a sala de descanso. Issei levou a professora até a mesa de sobremesas.
+
+**Natsuki:**
+
+— Vocês fazem tudo virar competição.
+
+**Issei:**
+
+— Nem tudo.
+
+**Deadpool, do outro lado:**
+
+— Quem consegue pegar a última torta sem derrubar o prato?
+
+Natsuki fechou os olhos. O Slayer apareceu com uma segunda torta e colocou na mesa.
+
+**Slayer:**
+
+— Resolvido.
+
+A competição morreu antes de começar. Deadpool comeu a primeira torta e declarou empate.
+
+
 <!-- fim do capítulo 74 -->
 
 ## Capítulo 75 — O palco e a oficina
@@ -42647,6 +42829,196 @@ O show começou quando os carros voltaram ao estacionamento. Rias e Sona subiram
 O evento tinha duas velocidades: pista e descanso. A equipe alternava as duas para que o barulho fosse parte da festa sem engolir todo o bairro.
 
 
+
+
+### A disputa de som
+
+No quinto dia, a praça recebeu uma batalha de bandas. Ao mesmo tempo, os carros fariam baterias curtas na pista, em intervalos entre as apresentações. Shockwave sincronizou o semáforo com a iluminação do palco, mas deixou o controle de segurança independente. O Slayer exigiu um teste com a pista vazia.
+
+**Shockwave:**
+
+— Se a sincronização falhar, o semáforo continua operacional.
+
+**Slayer:**
+
+— Testa.
+
+O painel passou por três ciclos. Verde, amarelo, vermelho. O palco piscou junto, sem interferir nos sinais. Deadpool observou a sequência e pediu para incluir uma luz roxa.
+
+**Shockwave:**
+
+— Não há luz roxa no protocolo.
+
+**Deadpool:**
+
+— Por isso seria especial.
+
+**Price:**
+
+— Não.
+
+### O Slayer dá a largada
+
+A primeira bateria foi entre CHARLIE e FOXTROTT. O público pediu ao Slayer que acionasse o sinal. Ele subiu ao painel, conferiu com Shockwave e esperou a confirmação da pista.
+
+**Deadpool:**
+
+— Três! Dois! Um!
+
+**Slayer:**
+
+— Verde.
+
+Os carros arrancaram e a arquibancada respondeu como se o som viesse de um estádio. O Slayer ficou no painel até os veículos completarem a volta. Depois passou o controle a Shockwave e foi sentar com o Price.
+
+**Price:**
+
+— Você saiu do posto.
+
+**Slayer:**
+
+— Shockwave assumiu.
+
+**Price:**
+
+— E você veio assistir.
+
+**Slayer:**
+
+— Foi o combinado.
+
+### A banda entra na corrida
+
+Entre baterias, a banda tocava no palco. O público cantava com os motores ainda quentes ao fundo. A apresentação mais popular foi uma música que Bumblebee misturou com sons de ignição e batidas da equipe de percussão. A mecânica da CHARLIE dançou com a ferramenta na mão até Sona lembrá-la de largá-la antes de entrar na roda.
+
+Rias e Sona subiram ao palco para cantar com os músicos locais. Issei ficou na frente, desafinado e feliz. O Slayer bateu palmas no ritmo.
+
+**Rias:**
+
+— Você está gostando?
+
+**Slayer:**
+
+— Estou.
+
+**Rias:**
+
+— Sem “tentando”?
+
+**Slayer:**
+
+— Sem “tentando”.
+
+### A corrida dos mecânicos
+
+No fim da tarde, houve uma bateria de carrinhos de ferramenta. As equipes empurravam seus carrinhos pela pista curta, sem motores, e precisavam passar por cones e paradas de sinal. A CHARLIE venceu; a equipe do Soap ficou em segundo porque ele fez uma curva larga demais para evitar um cone.
+
+**Soap:**
+
+— Eu protegi o cone.
+
+**Ghost:**
+
+— O cone estava bem.
+
+**Soap:**
+
+— Agora está melhor.
+
+O Slayer entregou a todos uma medalha de papel feita pelas crianças. Não houve reclamação sobre o prêmio.
+
+### A música depois dos motores
+
+À noite, os veículos foram estacionados e a pista fechou. O evento continuou no palco, sem ruído de motor. Price ficou perto do Slayer durante a última apresentação.
+
+**Price:**
+
+— Você parece menos preocupado com o barulho.
+
+**Slayer:**
+
+— Sei de onde vem agora.
+
+**Price:**
+
+— E sabe quando termina.
+
+**Slayer:**
+
+— Também.
+
+A música acabou no horário combinado. No dia seguinte, mais equipes e carros viriam pelo portal.
+
+
+
+
+### O ensaio geral
+
+Antes da bateria principal, Shockwave pediu que a pista ficasse vazia para testar a sincronização de luz e som. A banda ficou no palco; os carros, nos boxes. O semáforo fez três ciclos. Cada luz correspondia a um sinal claro, sem depender da música.
+
+**Slayer:**
+
+— Repete com o som desligado.
+
+**Shockwave:**
+
+— Executando.
+
+O ciclo funcionou. Depois repetiram com a música. Também funcionou. A equipe de manutenção, que costumava evitar o palco, acabou ficando para assistir ao teste.
+
+### A bateria de equipes mistas
+
+A corrida seguinte juntou piloto, navegador e mecânico de equipes diferentes. Issei ficou na navegação com Sairaorg ao volante e a mecânica da CHARLIE no rádio. Rias assistia da arquibancada com Sona.
+
+**Sairaorg:**
+
+— Você fala a curva. Eu cuido do carro.
+
+**Issei:**
+
+— E ela cuida do rádio.
+
+**Mecânica:**
+
+— Eu cuido para vocês dois não inventarem nada.
+
+A largada veio. Issei chamou cada curva; Sairaorg manteve o carro no trajeto. A dupla não foi a mais rápida, mas fez a volta mais limpa. No final, Issei saiu do carro com o punho erguido. A Rias aplaudiu como se eles tivessem vencido.
+
+### O Slayer também erra
+
+Quando Deadpool desafiou o Slayer para testar um simulador, o comandante aceitou. Não era corrida real: o jogo projetava uma pista na tela e media o tempo. Slayer escolheu o veículo errado, bateu na primeira curva virtual e terminou atrás de todos.
+
+**Deadpool:**
+
+— Você perdeu para o Soap.
+
+**Slayer:**
+
+— Eu vi.
+
+**Soap:**
+
+— Quer revanche?
+
+**Slayer:**
+
+— Depois.
+
+**Deadpool:**
+
+— Isso é o começo de uma rivalidade histórica.
+
+**Price:**
+
+— É um jogo.
+
+A equipe riu. Slayer permaneceu na mesa para a próxima rodada, agora usando o veículo correto.
+
+### O palco depois da largada
+
+A noite terminou com uma apresentação de bandas. O Slayer perdeu a revanche do simulador por pouco e culpou o controle. Soap ofereceu o próprio controle, e Price disse que aquilo era desculpa. Rias puxou o comandante para perto do palco, e ele ficou até a música final.
+
+
 <!-- fim do capítulo 75 -->
 
 ## Capítulo 76 — A noite dos portais
@@ -42868,6 +43240,164 @@ Rias observou um dos carros virar uma curva sem tocar o chão.
 Um grupo chegou atrasado e encontrou a última bateria começando. Em vez de atravessar a multidão, foi conduzido à arquibancada por Kiba. Rias conversou com os convidados sobre o Submundo; Price explicou a logística dos setores. O festival juntava mundos sem transformar ninguém em atração.
 
 À noite, a banda convidada tocou enquanto os mecânicos desmontavam as peças de demonstração. O portal fechou no horário e o setor voltou ao silêncio.
+
+
+
+
+### Visitantes, peças e motores novos
+
+No sexto dia, os portais trouxeram equipes de pilotos, mecânicos e visitantes de vários mundos. Algumas pessoas carregavam peças; outras traziam carros inteiros em plataformas de transporte. A recepção separou os grupos, registrou os veículos e os encaminhou à oficina.
+
+Deadpool carimbava os mapas com “chegou inteiro”. Sona confiscou o carimbo depois que ele tentou usá-lo numa criança.
+
+**Deadpool:**
+
+— Era uma lembrança.
+
+**Sona:**
+
+— Era tinta permanente.
+
+**Slayer:**
+
+— Só os mapas.
+
+Deadpool devolveu o carimbo e passou a desenhar bandeirinhas nos cartões.
+
+### Uma inspeção entre mundos
+
+O carro de um grupo do Submundo tinha rodas de metal negro e um motor que ronronava como uma fera. A CHARLIE pediu para examiná-lo junto com o mecânico visitante. No início, o piloto não queria que ninguém tocasse na máquina.
+
+**Piloto:**
+
+— Em nossa terra, a equipe conhece o próprio carro.
+
+**Mecânica:**
+
+— Aqui a pista é nossa. Preciso saber que ele vai responder aos sinais.
+
+O Slayer interveio antes que a conversa virasse disputa.
+
+**Slayer:**
+
+— Vocês conhecem a máquina. Nós conhecemos a pista. Inspecionem juntos.
+
+Os mecânicos trocaram ferramentas e começaram a falar a mesma língua: folga, pressão, temperatura e frenagem. A tensão diminuiu. O carro passou pela verificação.
+
+### A bateria interdimensional
+
+A bateria reuniu veículos da Terra, do Submundo e da Terra Oca. A pista fechou para espectadores; a arquibancada ficou atrás das barreiras. Os carros fizeram duas voltas, cada um com um guia de pista em comunicação. Um veículo flutuante passou a curva sem tocar o chão; outro espalhou faíscas frias que se apagavam antes de chegar ao asfalto.
+
+**Deadpool:**
+
+— Isso é um carro ou uma estrela cadente com documentação?
+
+**Shockwave:**
+
+— O registro está correto.
+
+**Deadpool:**
+
+— A papelada estraga qualquer metáfora.
+
+### O carro cristalino
+
+Na segunda volta, o carro cristalino sentiu uma vibração e o piloto encostou no box. O circuito continuou, mas o Slayer foi até a equipe perguntar se precisavam de ajuda. O mecânico visitante pediu uma ferramenta que não tinha trazido. A CHARLIE emprestou a sua.
+
+**Mecânico visitante:**
+
+— Vocês deixam qualquer um usar as ferramentas?
+
+**Mecânica da CHARLIE:**
+
+— Se estivermos juntos e soubermos o que estamos fazendo.
+
+O reparo levou meia hora. Quando o carro voltou a funcionar, os pilotos bateram palmas. O público acompanhou. A corrida tinha parado por um problema e recomeçado como uma festa de oficina.
+
+### Uma mesa cheia de idiomas
+
+Depois da bateria, os pilotos almoçaram juntos. A conversa começou com peças e terminou com histórias de família, viagens e primeiros carros. O Slayer sentou com eles. Falou do transporte que levou sua equipe para casa depois de uma missão difícil.
+
+**Slayer:**
+
+— Não era o mais rápido. Era o que ainda funcionava quando precisávamos dele.
+
+A mecânica assentiu.
+
+**Mecânica:**
+
+— Esse é o tipo de carro que vale a pena manter.
+
+A praça continuava barulhenta do lado de fora. No refeitório, porém, o grupo ouviu as histórias até o fim, sem precisar gritar por cima dos motores.
+
+
+
+
+### O portal vira arquibancada
+
+No sexto dia, os visitantes começaram a chegar antes da abertura do portal. O setor de recepção preparou mapas, credenciais e transporte para os boxes. Um grupo do Submundo trouxe bandeiras; os pilotos da Terra Oca trouxeram capacetes; os mecânicos da Infinity trouxeram peças sobressalentes.
+
+Deadpool queria que cada equipe atravessasse ao som de uma música diferente. Sona organizou um horário por grupo, e Bumblebee tocava pequenos trechos entre uma chegada e outra. A fila virou uma arquibancada improvisada para quem já tinha chegado.
+
+**Deadpool:**
+
+— Isso é logística com trilha sonora.
+
+**Price:**
+
+— Isso é fila organizada.
+
+**Deadpool:**
+
+— Pode ser as duas coisas.
+
+### O motor que ninguém conhecia
+
+O veículo cristalino passou pela inspeção e chamou atenção de todos. Seu motor não fazia ruído; emitia uma vibração que os técnicos sentiam no chão. Shockwave comparou as leituras com o manual trazido pelo piloto. A mecânica da CHARLIE pediu que o sistema fosse explicado antes de liberarem a pista.
+
+O piloto mostrou o controle de desaceleração. O Slayer fez perguntas até entender o funcionamento.
+
+**Slayer:**
+
+— Se perder o sinal do guia?
+
+**Piloto:**
+
+— O motor reduz e para na área de escape.
+
+**Slayer:**
+
+— Demonstra sem público.
+
+O teste foi feito com os portões fechados. O motor parou exatamente onde deveria. Só então a bateria foi autorizada.
+
+### A volta silenciosa
+
+O carro cristalino correu sem ronco, enquanto os outros faziam a pista tremer. O contraste deixou a arquibancada confusa: todos esperavam ouvir o veículo se aproximar, mas ele aparecia na curva sem aviso sonoro. A equipe colocou painéis luminosos na lateral do percurso para mostrar sua posição.
+
+**Deadpool:**
+
+— O único carro que chega sem avisar!
+
+**Slayer:**
+
+— E com sinalização visível.
+
+**Deadpool:**
+
+— A piada continua válida.
+
+A bateria terminou sem incidentes. O carro passou a ser o favorito de metade da praça.
+
+### A noite de histórias
+
+Depois da corrida, os visitantes se reuniram com os moradores. Um piloto contou que o veículo cristalino pertencia à família havia gerações. A mecânica explicou como respeitar uma máquina sem deixar de testar seus limites. O Slayer ouviu e falou sobre o transporte que tinha levado sua equipe de volta para casa.
+
+**Slayer:**
+
+— O melhor veículo não é o mais rápido. É aquele em que você confia quando precisa voltar.
+
+O piloto assentiu. A conversa seguiu até a cozinha chamar todos para jantar.
 
 
 <!-- fim do capítulo 76 -->
