@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -456,6 +456,16 @@ flowchart TD
  W37 --> ECO37[Novo ecossistema ficcional]
  W37 --- BM37[Behemoth e Methuselah]
  M --> BOS37[Boston: encerramento da saga Monstro Zero]
+ M --> SK7[Ilha da Caveira: região isolada no Pacífico Sul]
+ SK7 --- TO6
+ SK7 --- SEN7[Sentinela primata: hipótese de alfa local]
+ B --> PAC7[Fortaleza Baluarte: megaestrutura no Pacífico em 2102; relação com Hong Kong e Fuji pendente]
+ PAC7 --> HANG7[Hangar principal e sala de comando]
+ B --> SAT7[Satélites e monitoramento global]
+ B --> DN7[Base aérea da Coalizão em Da Nang]
+ B --> CAT7[Cat Ba: território de preservação]
+ MON6 --> DC7[Arquivos centrais em Washington DC]
+ MON6 --> LIN7[Laboratórios de Biologia de San Lin]
  SF6 --> EST6[Estádio de refugiados: cap 12]
  B --> CR6[Cronologia: Fenda 2030 segundo Slayer / São Francisco 2084 / Yunnan 2089]
  ALFA6 --> DEUS6[DEUS IRAE: mencionado em 2089; vínculo com Hell-Breaker incerto]
@@ -540,7 +550,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 4.0
+## 14. Diagrama de comando das equipes — versão 4.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -603,6 +613,17 @@ flowchart TD
  GOD34 --- MOTH34[Mothra: vínculo simbiótico; sacrifício no cap 36]
  S --> SEG37[Coalizão: autoridade máxima sobre segurança planetária segundo epílogo]
  B --> SER37[Ishiro Serizawa: principal consultor científico no cap 37]
+ B --> SKY7[Sky Devils: unidade da Coalizão]
+ SKY7 --> PACK7[Tenente-coronel Preston Packard: comandante]
+ PACK7 --> CHAP7[Major Jack Chapman: braço direito; vice formal pendente]
+ PACK7 --> COLE7[Capitão Earl Cole]
+ MONC6 --- RANDA7[Bill Randa: organizador da expedição]
+ RANDA7 --- CONR7[James Conrad: rastreador, ex-capitão SAS]
+ RANDA7 --- WEAV7[Mason Weaver: fotógrafa independente]
+ RANDA7 --- BROOK6
+ RANDA7 --- SAN7[San Lin: bióloga]
+ S --- RANDA7
+ BRAV6 --- SPB7[Spartans da Equipe Bravo mencionados no cap 7; composição a esclarecer]
  GOD34 --- TIT37[Titãs: autoridade natural de Godzilla, independente da Coalizão]
  S --- ST30[Stenz aceita jurisdição na crise; permanência não demonstrada]
  AL6 --- MARK6[Mark Russell: consultor ouvido por Slayer no cap 27]
@@ -840,3 +861,9 @@ Final do cap 30 e caps 31–34. Stenz aceita jurisdição de Slayer durante a cr
 ### Arco 06 — nona passagem e encerramento editorial (linhas 1441–1620)
 
 Caps 35–37 e marcador FIM DA SAGA MONSTRO ZERO; consulta adicional 1621–1800 retornou vazia. Ghidorah derrotado, Mothra sacrifica-se, Godzilla sobrevive e os demais Titãs reconhecem sua autoridade natural. Behemoth e Methuselah migram à Wasteland Fallout, novo santuário com transformação ecológica ficcional; destino individual de Scylla e Rodan não explicitado. Godzilla escolhe repousar na Base de Contenção do Fuji, extensão estratégica da Fortaleza Baluarte no Japão. Torre de comando mencionada. Serizawa torna-se principal consultor científico da Baluarte; não inferir comando de todos os cientistas ou incorporação integral da Monarca. Coalizão sob Slayer detém autoridade máxima sobre segurança planetária segundo epílogo, não sobre todos os governos ou Titãs. Chief coordena apoio à família Russell no cap 35; Mark, Emma e Madison reunidos, situação jurídica de Emma não informada. Jaeger pessoal de Slayer sofre danos graves no cap 36, nome não explicitado; não presumir identidade com DEUS IRAE ou Hell-Breaker. Localização do cap 35 alterna Boston/Washington D.C., Fenway Park e Boston confirmados no desfecho; registrar inconsistência sem corrigir original. Para evento: pavilhão científico de Serizawa, história do Fuji e Wasteland, representação respeitosa dos Titãs sem presumir disponibilidade para visitação. Diagramas mestre 4.7 e comando 4.0. Arco 06 encerrado editorialmente; 6/25 arcos. Próximo arco 07. Nenhum original ou configuração Vercel alterado.
+
+## Diário de leitura — Arco 07: Sombras de 1944
+
+### Primeira passagem (linhas 1–180)
+
+Caps 1–6 e início do 7. Ano 2102, 13 anos após 2089. Registro de 1944 de primata gigante; Randa afirma 78 anos, mas intervalo aritmético é 158: divergência não corrigida. Ilha da Caveira no Pacífico Sul, isolada; hipótese de Brooks de conexão Terra Oca e de San Lin de alfa local protetor, ainda não demonstradas nesta expedição. Arquivos centrais Monarch Washington DC, Cat Ba território de preservação, Distrito de Monitoramento Hong Kong, base aérea Da Nang, laboratórios San Lin. Fortaleza Baluarte descrita como megaestrutura oceânica em localização classificada no Pacífico, relação física com Hong Kong/Fuji pendente; hangar, recepção e comando identificados. Conselho mencionado por Randa, composição e poderes não definidos. Sky Devils comandados por tenente-coronel Preston Packard; major Jack Chapman braço direito, capitão Earl Cole integrante, vice formal incerto. Randa organiza expedição, Conrad ex-capitão SAS e rastreador, Weaver fotógrafa crítica da Coalizão, Brooks sismólogo, San Lin bióloga. Packard demonstra ressentimento contra dependência de Titãs, Randa obsessão e preocupação científica, Conrad cautela, Weaver busca transparência, Chief formalidade, Slayer autoriza expedição com advertência de respeito ao guardião. Censura das fotos de Weaver em 2089 relatada por Randa, não presumir verificação independente. Spartans da Equipe Bravo mencionados no cap 7, relação com Bravo do arco 06 a esclarecer. Para evento: exposição científica da Terra Oca, fotografia histórica e debate público, reconhecimento da autonomia dos pesquisadores; visita à ilha não presumida. Diagramas mestre 4.8 e comando 4.1. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
