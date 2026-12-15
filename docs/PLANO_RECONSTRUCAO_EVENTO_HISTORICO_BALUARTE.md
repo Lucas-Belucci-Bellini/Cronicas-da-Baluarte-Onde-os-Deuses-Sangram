@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -437,6 +437,17 @@ flowchart TD
  FB30 --> SAL30[Grande salão: Custodes e reator do Cálice Sagrado]
  FB30 --> PAT30[Pátio central: logística Autobots]
  FB30 --> ESC30[Escudos da Fortaleza]
+ FB30 --> DZ32[Doca Subterrânea Zero]
+ FB30 --> SG31[Sala de Guerra Central]
+ FB30 --> TS30[Tumba Silenciosa: mencionada; detalhes pendentes]
+ DZ32 --> BA32[Baluarte-Alpha: Leviatã de Argent / Titan-Class Carrier]
+ BA32 --> ENG32[Projeto UNSC / engenharia Militech / reforço Autobots]
+ BA32 --> J32[Seis Jaegers: Gipsy Danger / Striker Eureka / Crimson Typhoon / Cherno Alpha / Coyote Tango / Tacit Ronin]
+ BA32 --> LAB32[Laboratórios de bioacústica e manutenção]
+ BA32 --- TO6
+ TO6 --> PT32[Portais da Terra Oca: confirmados no cap 32]
+ TO6 --> TEMP32[Templo e cidade submersa de Godzilla]
+ TEMP32 --- MOT6
  SF6 --> EST6[Estádio de refugiados: cap 12]
  B --> CR6[Cronologia: Fenda 2030 segundo Slayer / São Francisco 2084 / Yunnan 2089]
  ALFA6 --> DEUS6[DEUS IRAE: mencionado em 2089; vínculo com Hell-Breaker incerto]
@@ -521,7 +532,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.8
+## 14. Diagrama de comando das equipes — versão 3.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -575,7 +586,14 @@ flowchart TD
  CON5 --> EMB46[Embaixada permanente: cap 46]
  S --> AL6[ALFA TIME: comando explícito de Slayer no cap 3]
  AL6 --> MC6[Master Chief: núcleo tático]
- MC6 --- ISA6[Isaac Clarke: colaboração em resgate cap 29; equipe permanente incerta]
+ MC6 --- ISA6[Isaac Clarke: resgate cap 29 e engenharia fictícia caps 31–34; equipe permanente incerta]
+ MC6 --> SP32[Coordenação dos Spartans a bordo no cap 32]
+ S --> BAC32[Baluarte-Alpha: Slayer ocupa posto central; capitão permanente não identificado]
+ BAC32 --- MONC6
+ BAC32 --- J632[Seis Jaegers originais no cap 32: pilotos adicionais pendentes]
+ S --- GOD34[Godzilla: reconhecimento mútuo no cap 34, sem subordinação]
+ GOD34 --- MOTH34[Mothra: vínculo simbiótico]
+ S --- ST30[Stenz aceita jurisdição na crise; permanência não demonstrada]
  AL6 --- MARK6[Mark Russell: consultor ouvido por Slayer no cap 27]
  B --- CUS30[Custodes: guarda do grande salão; comandante local desconhecido]
  AUT6 --> LOG30[Autobots: coordenação logística no cap 30]
@@ -803,3 +821,7 @@ Caps 22–25 e parte do 26. Terra Oca apresentada como rede subterrânea ficcion
 ### Arco 06 — sétima passagem (linhas 1081–1260)
 
 Final do cap 26, caps 27–29 e parte do 30. Cap 30 identifica Fortaleza Baluarte como antigo Shatterdome de Hong Kong, metrópole fortificada; não generalizar equivalência para todas as menções de Sherrodome. Porto recebe frotas americana e russa, propriedade não transferida. Torres de comunicação quântica mantêm contato dimensional; docas recebem DEUS IRAE, pátio com logística Autobots, grande salão com Custodes e reator do Cálice Sagrado; escudos mencionados. Relação entre Cálice Sagrado e Graal anterior a confirmar. Isaac Clarke colabora com Chief em resgate de civis no cap 29, filiação permanente incerta; Raptor Um identificado como Osprey de evacuação. Mark oferece conselho aceito por Slayer no cap 27, demonstrando influência de especialistas civis. Foster prioriza evacuação; Stenz toma decisão independente de consequências negativas; Godzilla desaparece dos sensores, morte não confirmada. Ghidorah provoca despertar de outros Titãs; Dra. Ling e Dra. Chen colaboram na explicação de sua origem alienígena. Postos 55 Sedona e 67 Munique mencionados; Scylla associada a Munique no texto, não corrigir com fontes externas. Emma perde controle da crise; Serizawa reconhece erro. Para evento: galeria histórica do Shatterdome, exposições de comunicação interdimensional e engenharia civil, reconhecimento dos Custodes e Autobots, representação independente das delegações portuárias. Diagramas mestre 4.5 e comando 3.8. Próxima linha 1261. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — oitava passagem (linhas 1261–1440)
+
+Final do cap 30 e caps 31–34. Stenz aceita jurisdição de Slayer durante a crise sob pressão; não inferir transferência institucional permanente. Tumba Silenciosa mencionada abaixo da Fortaleza, sem detalhamento. Sala de Guerra Central identificada. Mothra adulta estabelece vínculo simbiótico com Godzilla, cuja sobrevivência é confirmada no cap 31 e recuperação no cap 34. Doca Subterrânea Zero abriga Baluarte-Alpha, também denominado Leviatã de Argent, classe Titan-Class Carrier, projeto UNSC, engenharia Militech e reforço Autobots. Hangares, laboratórios de bioacústica, manutenção e ponte confirmados. Seis Jaegers chamados originais no cap 32: Gipsy Danger, Striker Eureka, Crimson Typhoon, Cherno Alpha, Coyote Tango e Tacit Ronin; distinguir dos cinco guardiões anteriores, pilotos adicionais não identificados. Slayer ocupa posto central, capitão permanente desconhecido; Chief coordena Spartans a bordo. Isaac Clarke atua em engenharia fictícia com Chief e V; Serizawa demonstra compromisso com Godzilla, Chief procura preservar sua vida. Portais da Terra Oca, templo e cidade submersa confirmados; Baluarte-Alpha acessa região, mas HQ permanente não demonstrado. Godzilla reconhece Slayer como aliado no cap 34, sem submissão. Para evento: exposição do Baluarte-Alpha, história dos seis Jaegers, ciência e cultura da Terra Oca, acesso público por portal apenas como proposta sujeita a confirmação e segurança narrativa. Diagramas mestre 4.6 e comando 3.9. Próxima linha 1441. Nenhum original ou configuração Vercel alterado.
