@@ -171951,6 +171951,102 @@ O mordomo não respondeu. Ficou olhando o casco escuro. Lá em cima, num ponto q
 
 E, do lado do castelo, numa varanda pequena do terceiro andar, o Millicas, de pijama, fugido da cama, acenou para ela.
 
+### A primeira pergunta
+
+Naquela noite, o Sirzechs subiu sozinho.
+
+Não pediu coluna de luz. Abriu um círculo mágico pequeno, vermelho, na varanda do quarto dele no castelo, e apareceu no hangar do convés doze, do lado do AC-130. O BT virou a luz azul para ele. Não disse nada. Só acompanhou com a cabeça enquanto ele atravessava o hangar até o elevador.
+
+O elevador subiu sem ele apertar o botão. Ele já esperava por isso.
+
+Na ponte, quase escura, o Slayer estava na janela grande. Em cima da marca. Olhando para baixo. Para o vale roxo. Para as luzes do castelo, pequenas.
+
+O Sirzechs desceu os degraus e parou a três metros.
+
+**Sirzechs:**
+
+— Boa noite.
+
+**Slayer:**
+
+— Boa noite.
+
+O Sirzechs sorriu. No hangar de Kuoh, duas semanas antes, ele teria dado qualquer coisa por um "boa noite" daquela voz.
+
+**Sirzechs:**
+
+— Eu tenho uma pergunta. Não é dos velhos. Não é dos Maous. É minha.
+
+**Slayer:**
+
+— Pergunta.
+
+**Sirzechs:**
+
+— Há séculos, a gente construiu os trilhos. Do mundo humano para cá. Um trem só. Uma linha só. Porque o corredor entre os mundos não aceita nada que não seja o trem. Já tentaram. Navios de guerra dos anjos caídos. Portais dos deuses do Norte. Dragões jovens. Tudo que tentou entrar sem trilho voltou em pedaços. Ou não voltou.
+
+Ele olhou para a janela. Para o casco escuro, comprido, que ele sabia que se estendia por vinte e seis quilômetros para trás deles.
+
+**Sirzechs:**
+
+— E a sua nave passou. Eu estava aqui dentro. Eu senti o corredor apertar o casco. E ele não quebrou. Como?
+
+O Slayer ficou quieto um tempo comprido. O Sirzechs esperou. Tinha aprendido com a irmã.
+
+**Slayer:**
+
+— Ela não passou sozinha.
+
+**Sirzechs:**
+
+— Eu guiei. Com a mão esquerda. Eu sei. Mas eu já guiei outras coisas antes. Nenhuma passou.
+
+**Slayer:**
+
+— Então não foi só a mão.
+
+**Sirzechs:**
+
+— Então o que foi?
+
+O capacete virou um pouco. Para o fundo da ponte. Para o lugar entre as duas colunas, onde o olho amarelo brilhava no escuro.
+
+**Slayer:**
+
+— Pergunta para quem olhou o corredor o tempo todo.
+
+**Shockwave:**
+
+— Eu estou ouvindo.
+
+**Sirzechs:**
+
+— Ele vai me responder?
+
+**Slayer:**
+
+— Uma parte. Ele sempre responde uma parte.
+
+O Sirzechs riu. Baixinho. O mesmo jeito que o Anos tinha falado do Slayer na galeria.
+
+**Sirzechs:**
+
+— E a outra parte?
+
+**Slayer:**
+
+— A outra parte você já sabe. Só não percebeu ainda.
+
+O Sirzechs ficou olhando para as costas da armadura. Depois fez uma reverência pequena e voltou para o elevador. Na porta, virou.
+
+**Sirzechs:**
+
+— Amanhã eu pergunto de novo.
+
+**Slayer:**
+
+— Eu sei.
+
 <!-- fim do capítulo 44 -->
 
 ## Capítulo 45 — Os Maous
@@ -172204,6 +172300,76 @@ O Price pensou.
 **Price:**
 
 — Então é isso.
+
+### O que o Shockwave mostrou
+
+O Ajuka ainda estava na ponte, olhando a peça de xadrez que tinha acabado de dar ao Shockwave, quando o Sirzechs perguntou.
+
+**Sirzechs:**
+
+— Shockwave. Ontem à noite ele disse para eu perguntar para você. Como a nave atravessou o corredor.
+
+O olho amarelo piscou. Devagar.
+
+**Shockwave:**
+
+— Ele disse "uma parte".
+
+**Sirzechs:**
+
+— Disse.
+
+**Shockwave:**
+
+— Então eu mostro uma parte.
+
+A tela grande do painel mudou. Apareceu o corredor entre os mundos, do jeito que o Shockwave tinha gravado. Um túnel de luz parada, sem chão e sem teto, e, dentro dele, o contorno da Infinity, pequeno, em linhas verdes. E, em volta do contorno, uma coisa vermelha. Uma pressão. Apertando o casco de todos os lados.
+
+**Shockwave:**
+
+— Isso é o corredor. Ele aperta tudo que entra. Quanto maior a coisa, mais ele aperta. Com o seu trem, ele quase não aperta. Com a nave, ele apertou com força suficiente para dobrar uma montanha.
+
+**Ajuka:**
+
+— E o casco aguentou.
+
+**Shockwave:**
+
+— O casco tem três camadas de liga. E uma de cerâmica que vem de um lugar embaixo do nosso mundo. Uma terra oca. Essa cerâmica não gosta de ser apertada. Ela devolve a pressão.
+
+O Ajuka chegou perto da tela. Os olhos dele brilhavam do jeito que os do Azazel brilhavam no quadro do Gordon.
+
+**Ajuka:**
+
+— Devolve para onde?
+
+**Shockwave:**
+
+— Para o corredor. Que apertou de volta. Que a cerâmica devolveu de novo. Durante quarenta e um minutos, a nave e o corredor ficaram empurrando um ao outro.
+
+**Sirzechs:**
+
+— E quem ganhou?
+
+**Shockwave:**
+
+— Ninguém. Por isso a nave não quebrou e o corredor não fechou. Mas isso, sozinho, não basta. Se fosse só o casco, o corredor teria cuspido a nave para trás. Para Kuoh.
+
+**Sirzechs:**
+
+— Então o que fez a nave andar para a frente?
+
+O olho amarelo ficou parado nele.
+
+**Shockwave:**
+
+— Essa é a outra parte. Ele disse que você já sabe.
+
+O Sirzechs olhou para a tela. Para o contorno verde dentro da pressão vermelha. Para uma linha fina, quase invisível, que saía da frente da nave e seguia pelo corredor, na direção do Submundo. Uma linha da cor do cabelo dele.
+
+Ele não disse nada.
+
+O Ajuka olhou para a linha. Depois para o Sirzechs. Depois sorriu, do jeito de quem acabou de resolver uma equação e não vai contar o resultado para ninguém.
 
 ### O Falbium
 
@@ -172689,6 +172855,94 @@ No dia seguinte, às seis da madrugada, o Tannin veio. E o Issei correu sem olha
 
 Durou dez minutos a mais.
 
+### O que o dragão velho sabe
+
+O Sirzechs apareceu na montanha quando já era noite, com uma cesta de comida que a mãe tinha mandado e que ninguém tinha pedido.
+
+O Issei dormia de cara na pedra. O Arthur tinha voltado para a nave. Só o Tannin estava acordado, deitado do outro lado da montanha, com um olho aberto, brilhando no escuro.
+
+**Tannin:**
+
+— Lúcifer. Veio ver se eu matei o garoto?
+
+**Sirzechs:**
+
+— Vim trazer comida. E perguntar uma coisa.
+
+**Tannin:**
+
+— Pergunta.
+
+O Sirzechs sentou numa pedra. Olhou para o céu. Para a mancha escura, comprida, parada em cima do vale Gremory.
+
+**Sirzechs:**
+
+— Você é um dos dragões mais velhos que eu conheço. Você já voou entre os mundos sem trem?
+
+O Tannin ficou quieto um tempo. A fumaça saiu devagar das narinas dele.
+
+**Tannin:**
+
+— Duas vezes. Faz muito tempo. As duas vezes eu achei que ia morrer.
+
+**Sirzechs:**
+
+— Por quê?
+
+**Tannin:**
+
+— Porque o corredor odeia quem não foi chamado. Ele aperta. Ele empurra. Ele faz você esquecer para onde estava indo. Os dragões que atravessam sem ser chamados, quando chegam do outro lado, chegam menores. Às vezes não chegam.
+
+**Sirzechs:**
+
+— E como você chegou?
+
+**Tannin:**
+
+— Na segunda vez, eu fui atrás de alguém. Um dragão velho que eu respeitava tinha atravessado antes e me esperava do outro lado. Eu sentia ele lá. Eu fui na direção dele. Foi a única coisa que me fez chegar.
+
+O Sirzechs não respondeu.
+
+O Tannin virou o olho aberto para ele. Depois para a nave no céu.
+
+**Tannin:**
+
+— Você estava dentro daquela coisa quando ela atravessou.
+
+**Sirzechs:**
+
+— Estava.
+
+**Tannin:**
+
+— Com a mão no corredor.
+
+**Sirzechs:**
+
+— Com a mão esquerda.
+
+**Tannin:**
+
+— Então você foi o dragão velho do outro lado. Para eles.
+
+O Sirzechs ficou parado. A cesta de comida no colo.
+
+**Sirzechs:**
+
+— Eu estava dentro da nave. Não do outro lado.
+
+**Tannin:**
+
+— A sua casa estava do outro lado. A sua mulher. O seu filho. O seu pai. Você estava puxando para lá o tempo todo. Eu senti daqui, Lúcifer. O vale inteiro sentiu. Uma linha vermelha esticada pelo céu, do nada até o castelo.
+
+O Sirzechs olhou para a própria mão esquerda. A mesma da linha vermelha que o Shockwave tinha mostrado na tela.
+
+**Tannin:**
+
+— O trem tem trilho. Aquela coisa teve você.
+
+O Sirzechs não disse nada. Pôs a cesta de comida do lado da cabeça do Issei, que dormia, e ficou um tempo comprido olhando para a nave. Depois foi embora pelo círculo vermelho, e o Tannin fechou o olho aberto, e a montanha ficou quieta.
+
 <!-- fim do capítulo 46 -->
 
 ## Capítulo 47 — A irmã da Koneko
@@ -172967,6 +173221,96 @@ O Price tirou o chapéu. Pôs no joelho.
 
 A Akeno não respondeu. Mas tomou o chá inteiro. E, quando saiu, deixou a xícara lavada no gancho da parede, do lado das outras.
 
+### A terceira pergunta
+
+Naquela noite, o Sirzechs subiu à ponte de novo.
+
+O Slayer estava na janela, como sempre. O Sirzechs parou do lado, a três metros, como sempre.
+
+**Sirzechs:**
+
+— O Shockwave me mostrou o casco. O Tannin me contou do dragão velho do outro lado. Eu acho que entendi.
+
+**Slayer:**
+
+— Diz.
+
+**Sirzechs:**
+
+— O casco aguentou o aperto. Mas quem fez a nave andar fui eu. Eu estava puxando para casa. Eu fui o trilho.
+
+**Slayer:**
+
+— Metade.
+
+O Sirzechs suspirou. Sorriu, cansado.
+
+**Sirzechs:**
+
+— Sempre metade.
+
+**Slayer:**
+
+— Você puxou. Isso é verdade. Mas puxar não basta. O Tannin puxou para o dragão velho e chegou menor.
+
+**Sirzechs:**
+
+— Então o que falta?
+
+O Slayer ficou quieto. Lá embaixo, no castelo, uma luz acendeu numa janela. A do quarto do Millicas, o Sirzechs sabia.
+
+**Slayer:**
+
+— O trem passa porque ele é convidado. Os trilhos são um convite que alguém deixou aberto há muito tempo. Todo dia, o corredor vê o trem e sabe que ele foi chamado. Então deixa passar.
+
+**Sirzechs:**
+
+— E a nave...
+
+**Slayer:**
+
+— A nave não tinha trilho. Tinha convite. Você subiu num avião, com a sua irmã, com os canhões vazios, e pediu. Pediu direito. Na frente de todo mundo. O corredor não sabe ler papel. Mas sabe quando alguém foi chamado de verdade.
+
+O Sirzechs ficou olhando para a janela. Para o reflexo dele no vidro, do lado do reflexo escuro do capacete.
+
+**Sirzechs:**
+
+— Você está dizendo que a nave passou porque eu convidei.
+
+**Slayer:**
+
+— Estou dizendo que você convidou e depois foi junto. As duas coisas. Quem convida e fica em casa não puxa nada.
+
+**Sirzechs:**
+
+— E se eu não tivesse ido junto?
+
+**Slayer:**
+
+— A gente teria voltado para Kuoh em pedaços.
+
+O Sirzechs riu. Não conseguiu evitar. Uma risada curta, surpresa.
+
+**Sirzechs:**
+
+— Você arriscou a sua nave inteira num convite.
+
+**Slayer:**
+
+— Arrisquei.
+
+**Sirzechs:**
+
+— Por quê?
+
+O capacete virou para ele.
+
+**Slayer:**
+
+— Porque fazia muito tempo que ninguém convidava.
+
+O Sirzechs não perguntou mais nada naquela noite. Ficou ali, do lado da armadura, olhando o castelo, até a luz do quarto do Millicas apagar.
+
 <!-- fim do capítulo 47 -->
 
 ## Capítulo 48 — Os jovens demônios
@@ -173205,6 +173549,140 @@ O Ghost mandou mais uma mensagem.
 
 *Registrado.*
 
+### O trem e a nave
+
+A Sona achou o Sirzechs na escadaria do prédio, depois da reunião, sozinho, olhando para cima.
+
+Ela parou do lado dele. De óculos. De caderno do rádio debaixo do braço.
+
+**Sona:**
+
+— Lorde Lúcifer.
+
+**Sirzechs:**
+
+— Sona. Você foi muito bem lá dentro.
+
+**Sona:**
+
+— Eles riram.
+
+**Sirzechs:**
+
+— Por isso que você foi bem.
+
+A Sona não respondeu. Olhou para onde ele olhava. Para a mancha escura, comprida, parada no céu roxo, longe, em cima do vale Gremory.
+
+**Sona:**
+
+— Eu vim de trem. Como todo mundo.
+
+**Sirzechs:**
+
+— O trem é assim.
+
+**Sona:**
+
+— Eu fiquei na janela do vagão o caminho inteiro. Olhando o corredor. E pensando que aquilo ali, aquela nave, passou pelo mesmo corredor. Sem trilho. Eu anotei a hora em que a agulha parou, lá em Kuoh. Dez e vinte e três. E eu fiquei a viagem inteira tentando entender como.
+
+O Sirzechs sorriu.
+
+**Sirzechs:**
+
+— Eu passei uma semana perguntando a mesma coisa para ele.
+
+**Sona:**
+
+— E ele respondeu?
+
+**Sirzechs:**
+
+— Em pedaços. Um por noite.
+
+**Sona:**
+
+— E qual é a resposta?
+
+O Sirzechs pensou. Pensou no casco que devolvia a pressão. No Tannin, falando do dragão velho do outro lado. Na mão esquerda dele no corredor, puxando para casa. Na voz seca, na ponte escura: *Porque fazia muito tempo que ninguém convidava.*
+
+**Sirzechs:**
+
+— Ela foi convidada. E quem convidou foi junto.
+
+A Sona ficou quieta. Depois abriu o caderno do rádio, numa página nova, e escreveu, com a letra pequena e certinha dela: *Como atravessou: convite + quem convidou junto. (Lorde Lúcifer. Confirmar com o Shockwave.)*
+
+**Sirzechs:**
+
+— Você vai confirmar com o Shockwave?
+
+**Sona:**
+
+— Eu confirmo tudo.
+
+### A última metade
+
+Naquela noite, na ponte, o Sirzechs não perguntou nada.
+
+Ficou do lado da armadura, na janela, um tempo comprido, em silêncio. Foi o Slayer quem falou primeiro. Pela primeira vez.
+
+**Slayer:**
+
+— Você não perguntou.
+
+**Sirzechs:**
+
+— Eu acho que já sei. O casco aguenta. O convite abre. Quem convidou puxa.
+
+**Slayer:**
+
+— E o resto é motor.
+
+O Sirzechs riu.
+
+**Sirzechs:**
+
+— E o resto é motor.
+
+Ficaram mais um tempo. Lá embaixo, o castelo estava todo aceso. Os criados preparavam a festa dos jovens, no hotel da capital, para dali a dois dias. E, depois dela, a festa grande, a das famílias, a que tinha sido adiada um mês por causa de uma coisa no céu.
+
+**Sirzechs:**
+
+— Eu quero apresentar vocês.
+
+**Slayer:**
+
+— Para quem?
+
+**Sirzechs:**
+
+— Para todo mundo. Na festa dos jovens, para os jovens. Na festa grande, para os velhos. Os conselhos. As famílias. Quem mais vier. Eu quero que eles vejam quem está em cima do castelo do meu pai. Do meu jeito. Antes que inventem do jeito deles.
+
+O Slayer ficou quieto.
+
+**Slayer:**
+
+— Apresenta.
+
+**Sirzechs:**
+
+— Você vai?
+
+**Slayer:**
+
+— Na dos jovens, não. Eles precisam ver vocês primeiro. Sem eu na porta.
+
+**Sirzechs:**
+
+— E na grande?
+
+O capacete virou para ele.
+
+**Slayer:**
+
+— Na grande eu desço.
+
+O Sirzechs fez uma reverência. Mais funda do que a das outras noites. E desceu para o castelo, para escrever, a noite inteira, um discurso que ele ia jogar fora na hora e falar de cabeça.
+
 <!-- fim do capítulo 48 -->
 
 ## Capítulo 49 — A festa
@@ -173270,6 +173748,80 @@ E então, no meio do salão, o Sirzechs levantou a taça.
 E bebeu.
 
 E o salão voltou a fazer barulho. Devagar. Uma onda ao contrário.
+
+### O Sirzechs apresenta
+
+O Sirzechs subiu três degraus da escadaria do salão e bateu de leve numa taça com uma colher.
+
+O salão foi ficando quieto. Os jovens demônios, os pais deles que tinham vindo junto, os criados, a música de cordas no canto. Todo mundo virou para a escada.
+
+**Sirzechs:**
+
+— Boa noite. Eu prometi a algumas pessoas que ia explicar o que está em cima do castelo do meu pai. Eu achei que era melhor explicar com eles aqui.
+
+Ele estendeu a mão para o grupo de uniforme escuro, parado perto da porta.
+
+**Sirzechs:**
+
+— Esta é a Baluarte.
+
+Silêncio.
+
+**Sirzechs:**
+
+— Eles vieram de muitos mundos. Eles moram numa nave de vinte e seis quilômetros que passou pelo corredor sem trem, porque foi convidada. Eu convidei. Eles não querem território. Não querem peças. Não querem servos. Eu perguntei, e o capitão deles me disse: nada.
+
+Ele foi chamando, um por um. Do jeito que a Rias tinha feito no quadro do clube, um mês antes, com fotos e nomes. Só que agora as pessoas estavam ali.
+
+**Sirzechs:**
+
+— Capitão John Price. Que me serviu chá do mercado da esquina e me deixou com vergonha do chá do meu pai.
+
+O Price levantou a taça de suco. Uma risada baixa correu o salão.
+
+**Sirzechs:**
+
+— Arthur Leywin, da equipe TANGO, e a Sylvie. Que é um dragão. Por favor, não chamem de bicho.
+
+A Sylvie abriu um olho dourado no ombro do Arthur. Um nobre jovem, perto da mesa de doces, deu um passo para trás.
+
+**Sirzechs:**
+
+— Anos Voldigoad. Da LIMA. Que é Rei Demônio no mundo dele. E que me avisou que, se alguém aqui disser que ele não é, ele não vai se ofender. Vai só achar engraçado.
+
+O Anos fez uma reverência elegante. Atrás dele, a Misa levantou a faixa bordada do fã-clube. O salão inteiro murmurou.
+
+**Sirzechs:**
+
+— Dante. Que é meio demônio. Do mundo dele. E que prometeu não pegar mais de três sundaes.
+
+**Dante (alto):**
+
+— Eu disse quatro!
+
+O salão riu. De verdade, desta vez.
+
+O Sirzechs continuou. A JULIETT, com o Tatsuya quieto e a Miyuki sorrindo. A KILO, com o Kojou bocejando e a Yukina dando um cutucão nele. A Rory da DELTA, de preto, com a alabarda encostada numa coluna, que um criado não conseguiu tirar do lugar quando tentou guardar. O Soap, que fez uma reverência exagerada e quase derrubou uma bandeja. A Shea, que acenou com as duas orelhas. A Saber, de armadura azul, que fez a Xenovia, do outro lado do salão, endireitar as costas sem perceber.
+
+E, no fim, ele olhou para fora. Para a janela alta do salão. Para o céu roxo.
+
+**Sirzechs:**
+
+— E quem manda neles não está aqui hoje. Ele disse que vocês precisam ver eles primeiro. Sem ele na porta.
+
+Um velho, do fundo do salão, perguntou alto:
+
+**Velho:**
+
+— E quando nós vamos ver ele?
+
+O Sirzechs sorriu.
+
+**Sirzechs:**
+
+— Na festa grande. Ele prometeu que desce.
+
+O salão ficou quieto um segundo. Depois a música de cordas voltou. E, devagar, os jovens demônios começaram a andar na direção do grupo de uniforme escuro. Uns com medo. Uns com curiosidade. Uma moça da família Agares foi direto até a Rory perguntar onde ela tinha comprado o vestido. Um rapaz da família Glasya-Labolas perguntou ao Soap se aquilo na cintura dele era arma de verdade. O Soap disse que sim. O rapaz perguntou se podia ver. O Price disse que não.
 
 ### A Rias e o Price
 
@@ -173811,6 +174363,78 @@ Não disse nada.
 
 Depois virou e foi embora pela floresta. Sem pressa.
 
+### A apresentação para os velhos
+
+Na manhã seguinte, o conselho das famílias se reuniu no pátio do castelo Gremory.
+
+Não foi o Sirzechs quem marcou. Foram os velhos. Depois da festa dos jovens, depois do ataque na floresta, depois do brilho vermelho que metade do Submundo tinha visto subir das árvores, eles queriam respostas. E queriam ali, embaixo da coisa.
+
+Vieram trinta. Os mais velhos das famílias mais antigas. O de barba branca e capa preta com bordado dourado, o da reunião, na frente. Sentaram em cadeiras de espaldar alto que os criados tinham posto no gramado, em meia-lua, de frente para a escadaria. E olharam para cima. Todos. Ao mesmo tempo.
+
+O Sirzechs desceu a escadaria sozinho. Parou no último degrau.
+
+**Sirzechs:**
+
+— Ontem eu apresentei a Baluarte aos jovens. Hoje eu apresento a vocês. Mas eu não vou falar muito. Eu pedi para eles mostrarem.
+
+Ele levantou a mão.
+
+Lá em cima, a Infinity respondeu.
+
+Primeiro, o som. Um trovão comprido, que não era trovão. Vinte pontos pretos saíram das asas da nave, em formação, e desceram em direção ao vale. Caças. Cinco de cada esquadrão. Os cinzas e lisos da ECHO. Os de duas caudas da FOXTROTT. Os feios, de canhão no nariz, da GOLF. Os compridos da HOTEL. Passaram por cima do castelo tão baixo que as bandeiras das torres balançaram, abriram em quatro direções, e um dos da HOTEL parou no ar, de pé, por um segundo, antes de girar e sumir no céu roxo.
+
+Os velhos não se mexeram. Mas o de barba branca segurou o braço da cadeira.
+
+Depois, a luz azul. Uma coluna. Duas. Cinco. No gramado, do lado das cadeiras, apareceram eles. O Optimus, de pé, enorme, que fez a sombra dele cobrir metade do conselho. O Bumblebee, que se transformou de carro em robô no meio do gramado e tocou no rádio um pedaço de hino de alguma coisa que ninguém conhecia. O BT e o Cooper. O Titus e, atrás dele, uma fileira de gigantes de armadura de todas as cores das bandeiras do salão de pedra, que bateram o punho no peito ao mesmo tempo, com um barulho que ecoou nas montanhas.
+
+E, por último, uma fileira de gente comum. De uniforme escuro. A 141. A JULIETT. A LIMA, com o Anos na frente. A TANGO, com o Arthur e a Sylvie. A DELTA, com a Rory de alabarda no ombro. A QUEBEC, com as armas vivas respirando. A SIERRA, com o Jin-Woo e a sombra comprida dele no chão. A KILO, a PAPA, a INDIA, a NOVEMBER, com o capitão Nagumo de tapa-olho. Os da BRAVO não apareceram. Ou apareceram, e ninguém viu.
+
+O Sirzechs deixou o silêncio ficar comprido.
+
+**Sirzechs:**
+
+— Isso é uma parte. Lá em cima tem quatro milhões e meio de pessoas. Tem quinhentos gigantes de oitenta metros. Tem uma frota inteira do lado de fora, em outro lugar. Tem um mundo embaixo do mundo onde eles moram quando não estão aqui.
+
+O velho de barba branca falou. A voz não estava firme.
+
+**Velho:**
+
+— E o que eles querem?
+
+**Sirzechs:**
+
+— Eu já disse. Nada.
+
+**Velho:**
+
+— Ninguém com isso tudo quer nada.
+
+O Price, da fileira, deu um passo para a frente. De chapéu de pescador. De colete. Com a xícara de chá do mercado da esquina na mão, porque não tinha conseguido largar.
+
+**Price:**
+
+— Senhor. Ontem à noite, um garoto de dezessete anos ficou na frente de uma amiga para ela não ir embora com quem ia machucar ela. Ele ganhou uma armadura por isso. A gente viu daqui de cima. A gente não desceu. Não precisou.
+
+Ele tomou um gole de chá.
+
+**Price:**
+
+— É isso que a gente quer. Ver gente assim. E não precisar descer.
+
+O velho olhou para ele um tempo comprido. Depois olhou para cima. Para a nave. Para a janela grande, pequena daquela distância, onde ele não conseguia ver se tinha alguém.
+
+**Velho:**
+
+— E o comandante?
+
+**Sirzechs:**
+
+— Na festa grande. Ele prometeu.
+
+O velho não disse mais nada. Mas, quando o conselho levantou para ir embora, ele foi o último a sair do pátio. E, antes de entrar no círculo mágico, parou do lado do Optimus, olhou para cima, para o rosto de metal, e inclinou a cabeça. Um centímetro.
+
+O Optimus inclinou de volta.
+
 ### O aviso
 
 Mais tarde, de volta ao castelo Gremory, com o Issei dormindo num sofá e a Koneko dormindo no colo da Rias, o Azazel recebeu uma ligação.
@@ -173837,13 +174461,13 @@ O Azazel guardou o celular.
 
 **Azazel:**
 
-— Do velho de um olho só. O deus dos nórdicos. Odin. Ele vai visitar o Japão. Quer conversar sobre a paz. Quer saber se as três facções estão falando sério.
+— Do velho de um olho só. O deus dos nórdicos. Odin. Ele aceitou o convite para a festa grande das famílias. Quer conversar sobre a paz. Quer saber se as três facções estão falando sério. E não vem sozinho. O Olimpo confirmou também. O Zeus vem.
 
 O Sirzechs ficou quieto.
 
 **Azazel:**
 
-— E ele ouviu falar de uma coisa no céu.
+— E todos eles ouviram falar de uma coisa no céu.
 
 Os dois olharam para cima. Para o casco escuro de vinte e seis quilômetros.
 
