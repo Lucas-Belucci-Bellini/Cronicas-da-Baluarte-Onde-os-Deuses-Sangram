@@ -186,3 +186,11 @@ Linhas 580–1100 consultadas integralmente nesta passagem, abrangendo o final d
 Aplicação editorial: mostrar a festa por perspectivas simultâneas, incluindo bastidores e visitantes; revelar surpresas gradualmente; permitir que outros líderes modifiquem propostas do Slayer; reservar espaço para reencontros e memória compartilhada. A cooperação entre organizações deve aparecer em cenas, não somente em listas. Manter a linguagem enfática, títulos e alternância de diálogos e descrição sem repetir mecanicamente os mesmos adjetivos.
 
 Progresso: trecho intermediário anteriormente seletivo agora consultado em texto contínuo. Ainda verificar cobertura das linhas iniciais e da transição entre capítulos 17–19 antes de certificar o arco completo. Originais preservados.
+
+### Arco 01 — sexta passagem: síntese e encerramento editorial
+
+Consultadas as linhas iniciais 1–230 e finais 1100–fim, complementando as passagens anteriores. O retorno combinado dos resultados teve truncamento na transição, recuperada em consulta separada às linhas 1100–1140. O capítulo 2 estabelece a influência diplomática de Optimus sobre Slayer. O capítulo 22 liga a proposta de reconstrução urbana à decisão de permanecer e proteger o mundo; Pentecost aceita a proposta e nomeia Slayer Protetor Supremo da PPDC. O capítulo 23 confirma a permanência dos aliados, o Portal Sombra permanente, a Task Force: Bastion e a transformação de Hong Kong em Castelo da Humanidade cinco anos depois.
+
+Síntese para o evento: o gigantismo da Baluarte tem raízes na cooperação, no pertencimento e na transformação duradoura de lugares. Os 27 quarteirões devem representar uma celebração dessa identidade, com consequências narrativas além da festa. A chegada de aliados, os contrastes de expectativas e a passagem do espetáculo público para conversas pessoais são recursos centrais do arco. Não confundir o Portal Sombra de Jin-Woo com os portais propostos para Infinity e Terra Oca.
+
+Estado: revisão editorial dos 23 capítulos do arco 01 concluída em passagens sucessivas; não constitui auditoria literal de cada linha, devido ao truncamento de algumas respostas anteriores. Próximo arco: 02. Nenhum arquivo original alterado.
