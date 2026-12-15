@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 6.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 7.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -526,6 +526,14 @@ flowchart TD
  PO10 --- TO6
  PF10 --> FF10[Frota Fantasma: naves imperiais e fragatas Baluarte]
  TO6 --> CM10[Cidade Militar: complexo subterrâneo]
+ TO6 --> DAQ10[Dique Alpha: mar interno e infraestrutura naval]
+ TO6 --> SRL10[Setor Residencial e Logístico: metrópole subterrânea]
+ SRL10 --> JH10[Jardins hidropônicos]
+ SRL10 --> CRD10[Centro de Redistribuição: correspondência e suprimentos]
+ SRL10 --> PCV10[Pátios comunitários e moradias]
+ B --> ABC10[Abismo de Contenção]
+ B --> HAB10[Programas habitacionais e médicos: declaração de Ford]
+ B --> CQA10[Computação com tecnologia recuperada da Apex: declaração de Shockwave]
  CM10 --> OM10[Setor Ômega: Hangar dos Mundos]
  OM10 --- FF10
  OM10 --- INFN10[UNSC Infinity: presença confirmada cap 26]
@@ -690,7 +698,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 6.2
+## 14. Diagrama de comando das equipes — versão 6.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -815,6 +823,12 @@ flowchart TD
  B --- OPBV9[Optimus Bayverse: presença confirmada cap 33]
  OPBV9 --- OPRO9[Optimus Despertar das Feras: recém-chegado, liderança de seu grupo; integração pendente]
  S --- EMP10[Imperador da Humanidade: cooperação institucional e estada duradoura decretada cap 13]
+ S --- TRI10[Aliança dos três líderes: objetivos comuns, não subordinação cap 31]
+ TRI10 --- EMP10
+ TRI10 --- OPBV9
+ BRAV6 --- CIV10[Colaboração comunitária com civis cap 31]
+ BRAV6 --- FOR6
+ CHAR9 --- RB10[Raleigh Becket: entrevista via rádio Charlie; filiação não comprovada]
  CHAR9 --- CA10[Participação aérea confirmada cap 10; comando pendente]
  CHAR9 --> LOGC10[Transporte, mobilização e suprimentos: entrevista cap 28]
  CHAR9 --- PR7
@@ -1228,3 +1242,7 @@ Continuação cap 28 e início cap 29. Cassandra Vance questiona autoridades sob
 ### Arco 10 — sexta passagem (linhas 901–1080)
 
 Continuação cap 29 e parte cap 30. Entrevista de Cassandra Vance, GNN, questiona autonomia, economia, direitos civis e soberania. Narrador caracteriza Terra como protetorado Baluarte em 2106. Chief declara ONU responsável pela administração civil e Comando Tático pela defesa planetária; composição formal e limites jurídicos pendentes. Price descreve Codex e julgamento interno pelos comandantes; não comprova existência de tribunal civil independente. Declarações de Slayer, Guilliman, Shockwave e Optimus sobre autoridade, economia autossustentável e soberania são posições dos personagens, não validação independente nem endosso. Ghost e Price identificados explicitamente com ALFA nesta entrevista; preservar vínculos anteriores com 141 e Bravo, sem inferir transferência permanente. V descreve monitoramento científico da fauna. Ghost descreve bibliotecas genéticas e câmaras de estase para preservação biológica; verificação independente pendente. Montanhas do Norte descritas como selvagens. Túnel de Hong Kong e antigo templo com mosaico de Gojira constituem referências históricas; incidente datado 2106 nesta passagem, em tensão com arco 08 (2104) e cap 27 (2093). Classe Imperator mencionada, equivalência com barcaças Ultramarines não demonstrada. Energon Refinado e Isótopos de Gravidade são recursos ficcionais. Cassandra persiste em questões difíceis; Slayer autoritário, Optimus diplomático, Chief objetivo, Shockwave tecnocrático, Price pragmático. Para evento: debate público sobre governança, memória histórica de Hong Kong, exposição cultural Iwi e preservação ambiental, participação voluntária e distinção entre declarações oficiais e fatos observados. Diagramas mestre 6.9 e comando 6.2. Próxima linha 1081. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — sétima passagem (linhas 1081–1260)
+
+Final cap 30, cap 31 e parte cap 32. Dique Alpha conecta mar interno e instalações; Godzilla repousa no local. Setor Residencial e Logístico é metrópole com moradias, jardins hidropônicos, cientistas, engenheiros e famílias; centro de redistribuição recebe correspondência e suprimentos segundo Slayer. Civis colaboram com Bravo em manutenção utilitária. Chief declara voluntariado e permissão de visitas familiares, sem auditoria independente. Slayer explicita aliança com Imperador e Optimus por objetivos comuns, não obediência pessoal. Raleigh relata história dos Precursores via rádio Charlie, sem comprovar filiação. Ilene descreve reconhecimento mútuo entre Godzilla e Slayer, não contrato formal. Shockwave afirma evolução do Drift mantendo importância humana, sem validar métricas. Optimus descreve destinos diversos dos Decepticons; condições jurídicas e voluntariedade não verificadas. Pergunta sobre Monarch mistura 2084 e 2025, cronologia pendente. Ford explicitamente Bravo relata programas habitacionais e médicos para famílias de Hong Kong; alcance não verificado. Shockwave afirma reaproveitamento de tecnologia Apex para computação. Abismo de Contenção confirmado, Megatron sob custódia; tratamento e questões éticas permanecem pendentes. Optimus Bayverse explicitamente identificado cap 32, demonstra ressentimento ligado à antiga amizade com Megatronus e à história de Cybertron; não generalizar para todas as variantes. Cassandra passa de questionamento institucional a confronto verbal com Megatron. Para evento: pavilhão residencial e cultural, jardins, logística de correspondência, memória de Hong Kong e assistência civil, diálogo independente entre líderes; preservar privacidade e participação voluntária. Diagramas mestre 7.0 e comando 6.3. Próxima linha 1261. Nenhum original ou configuração Vercel alterado.
