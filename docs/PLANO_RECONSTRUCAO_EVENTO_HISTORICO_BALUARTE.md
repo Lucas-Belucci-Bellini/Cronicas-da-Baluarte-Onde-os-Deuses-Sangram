@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 2.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 2.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -352,7 +352,11 @@ flowchart TD
  RR --> LYR[Owyn Lyons: responsabilidade temporária no cap 11]
  M --> BOS[Commonwealth / Boston]
  BOS --> AB[Aeroporto de Boston: base estabelecida]
- BOS --> INST[Instituto: organização externa]
+ BOS --> INST[Instituto: entregue à Irmandade e ao Sobrevivente no cap 20]
+ INST --> SHA[Shaun: rejuvenescido, memórias preservadas]
+ T --> ARK[Ark-Vanguard: programa de naves capitais anunciado]
+ ARK --> HJ[Hangares para Jaegers: projeto]
+ D --> CY[Cybertron: destino investigado]
  INST --> PAI[Shaun / Pai: autoridade observada]
  DC --> MCD[McDonough: prefeito]
  AB --> VR[V e Rin: colaboração científica]
@@ -418,7 +422,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 1.6
+## 14. Diagrama de comando das equipes — versão 1.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -448,7 +452,12 @@ flowchart TD
  SA4 --> CIV[Responsabilidade pela proteção civil no cap 17]
  B --> CT4[V e Rin: coordenação técnica conjunta, cap 19]
  B --- IN4[Instituto: organização externa]
- IN4 --> SH4[Shaun / Pai: autoridade observada, cargo formal a verificar]
+ IN4 --> SH4[Shaun / Pai: autoridade anterior; reunido à família]
+ IN4 --> AD4[Irmandade e Sobrevivente: responsabilidade atribuída no cap 20]
+ AD4 --> SA4
+ B --> AK4[Ark-Vanguard: iniciativa anunciada por Slayer]
+ AK4 --- AUT
+ AK4 --- U
  SA4 --> LP[Lyon's Pride: esquadrão enviado]
  DA --> SV[Sobrevivente Único: recruta sob tutela]
  FW --> FV[Ghost e V: integrantes]
@@ -498,3 +507,7 @@ Final do capítulo 10, capítulos 11–16 e abertura do 17. Owyn Lyons recebe re
 ### Arco 04 — quinta passagem (linhas 721–900)
 
 Final do capítulo 17, capítulos 18–19 e abertura do 20. Sarah Lyons recebe responsabilidade pela proteção de civis em Diamond City. McDonough identificado como prefeito local. V e Rin colaboram tecnicamente no Aeroporto de Boston; não implica liderança permanente de departamento. Shaun, conhecido como Pai, é identificado como filho do Sobrevivente Único e figura de autoridade do Instituto; cargo formal e destino pendentes. A narrativa apresenta distorção temporal e relatos de Kellogg que exigem verificação posterior. Luthor aparece pessoalmente no capítulo 20, tornando necessária a revisão da continuidade de seu exílio no arco 03. O capítulo 18 contém violência extrema; registrar apenas consequências narrativas e dilemas éticos, sem reproduzir detalhes. Para o evento: memória das famílias, autonomia dos personagens, reconhecimento da cooperação científica e representação civil. Diagramas mestre 2.3 e comando 1.6. Próxima linha 901. Nenhum original alterado.
+
+### Arco 04 — sexta passagem (linha 901 até o final do capítulo 21)
+
+Capítulo 20 concluído e capítulo 21. A narrativa esclarece que o Luthor exilado no arco 03 e o encontrado no Instituto eram duplicatas sintéticas; localização do verdadeiro Luthor ainda incerta. Instituto entregue à Irmandade e ao Sobrevivente, Sarah organiza ocupação, divisão administrativa permanente não definida. Shaun rejuvenescido para 20 anos com memórias preservadas. Programa Ark-Vanguard anunciado, com projetos de naves capitais e hangares para Jaegers; construção e comando naval não confirmados. Optimus mantém liderança dos Autobots; Chief e Price recebem atribuições de preparação sem novo cargo naval explícito. Há transição pouco clara entre Azeroth no cap 20 e Cybertron no cap 21, e entre partida e retorno à base. Registrar também denominação Fortaleza da Resposta (Raven Rock/Cidadela), sem fundir automaticamente instalações. Para o evento: exposição histórica da expansão espacial e engenharia fictícia, distinguindo projetos de ativos confirmados. Diagramas mestre 2.4 e comando 1.7. Nenhum original alterado.
