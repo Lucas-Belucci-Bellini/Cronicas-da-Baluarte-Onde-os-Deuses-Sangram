@@ -222,3 +222,11 @@ Final do capítulo 7, capítulos 8–10 e parte do 11. Jake e Nate recuperam con
 Aplicação ao evento: propor oficinas supervisionadas de engenharia, exposições com participação dos cadetes e conversas entre cientistas que valorizem vínculos pessoais. A participação de Newton e Liwen depende de verificar seus destinos posteriores. Registrar a inconsistência de atribuição dos pilotos do Crimson Typhoon no capítulo 11 em relação aos capítulos anteriores, sem corrigir o cânone. A organização do evento deve mostrar confiança, responsabilidade e cooperação, sem repetir os conflitos deste arco.
 
 Estado: arco 02 revisado parcialmente até a linha 540; próxima passagem na linha 541. Nenhum original alterado.
+
+### Arco 02 — quarta passagem e síntese final (linha 541 até o fim)
+
+Final do capítulo 11 e capítulos 12–19. Gottlieb e Liwen colaboram decisivamente; a chegada de reforços internacionais no capítulo 13 evidencia a dificuldade de reconhecer aliados após anos de tensão. Optimus e Autobots, UNSC, PPDC e Imperium cooperam na reconstrução e proteção de Fuji. Newton permanece sob custódia no capítulo 18, após receber cuidados de Jin-Woo; sua presença livre no festival não deve ser presumida. No epílogo, a PPDC aceita a reestruturação em Corpo de Defesa Multiversal (CDM); Jake e Nate tornam-se instrutores-chefes, Amara e os cadetes são readmitidos e formam o núcleo de engenharia e tecnologia, e os Cinco permanecem como vanguarda. Hong Kong torna-se modelo para novas bases.
+
+Aplicação: propor uma galeria histórica PPDC–CDM, homenagens aos colaboradores científicos e às equipes internacionais, apresentações de engenharia lideradas pela nova geração e uma área de recepção de delegações. O evento deve mostrar a evolução institucional, não apenas o tamanho das atrações. Usar a denominação adequada à época do evento, a confirmar nos arcos posteriores. Não presumir a disponibilidade de Newton ou de Slayer em qualquer momento da cronologia.
+
+Estado: arco 02 concluído editorialmente, capítulos 1–19 consultados em quatro passagens consecutivas. Total: 2/25 arcos revisados editorialmente (8%). Próximo: arco 03. Nenhum arquivo original alterado.
