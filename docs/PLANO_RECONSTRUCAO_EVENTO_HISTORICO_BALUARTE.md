@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 5.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 5.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -491,6 +491,16 @@ flowchart TD
  TO6 --- PN8
  B --> KEEP8[Slayer’s Keep: Base Avançada na Terra Oca, cap 5]
  KEEP8 --- TO6
+ B --> NX8[Nexo de Ferro: Quartel-General Central na Terra Oca, cap 11]
+ NX8 --- TO6
+ NX8 --- KEEP8
+ NX8 --> GAIA8[Projeto Coração de Gaia]
+ NX8 --> SA8[Setor Alfa: treinamento]
+ NX8 --> GT8[Garagem dos Titãs: manutenção]
+ NX8 --> JJ8[Jardim de Jia: área protegida]
+ NX8 --> RP8[Rede de portais naturais e artificiais ficcionais]
+ NX8 --- BE8
+ B --> DI8[DIES IRAE: Jaeger sobrenatural de 160 metros]
  KEEP8 --> INF8[Centro de comando e refeitório]
  KEEP8 --- EN8
  TO6 --> AN8[Templo dos Ancestrais e trono da linhagem de Kong]
@@ -599,7 +609,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 4.9
+## 14. Diagrama de comando das equipes — versão 5.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -704,6 +714,13 @@ flowchart TD
  S --- BECO8[Bastilha Estelar: capitão permanente desconhecido]
  S --> KEEPC8[Slayer’s Keep: comando geral; comandante local permanente pendente]
  KEEPC8 --- VINT8
+ S --> NXC8[Nexo de Ferro: fundação e comando geral]
+ NXC8 --> SAC8[Setor Alfa: treinamento por Chief e Price]
+ NXC8 --> RIN8[Rin Tohsaka: liderança dos magos na construção]
+ NXC8 --- PES8[Gordon Freeman e Hermann Gottlieb: pesquisa de portais]
+ NXC8 --- KG7
+ NXC8 --- OP8
+ S --> DIC8[DIES IRAE: fusão neural com Slayer e suporte VEGA]
  AL6 --- OP8[Optimus: líder dos Autobots; variante não identificada]
  OP8 --> BBR8[Bumblebee e Ratchet: colaboradores]
  S --- JIA8
@@ -1005,3 +1022,7 @@ Restante cap 3, cap 4 e título cap 5. Cap 4 ato III confirma explicitamente com
 ### Arco 08 — terceira passagem (linhas 361–540)
 
 Caps 5–7 e início do 8. Slayer’s Keep é nome explícito da Base Avançada dentro da Terra Oca no cap 5, construída por operários UNSC e Autobots, com centro de comando, refeitório e monitoramento de V. Comando geral Slayer, comandante local permanente e continuidade posterior pendentes. Templo dos Ancestrais, trono da linhagem de Kong, montanhas flutuantes, rios e sol central catalogados como geografia ficcional. Chief coordena ALFA e proteção civil; Titus lidera sua unidade de Space Marines; Price e Soap colaboram, Optimus lidera Autobots com Bumblebee e Ratchet, variante não identificada. Chief e Price acompanham Jia e cientistas na evacuação cap 8. Slayer reconhece Jia como menina anteriormente curada na ilha; autoria individual da cura não explicitada. Pingente recebido da Baluarte anos antes. Kong reconhece a organização como aliada independente. Cap 8 menciona que a base da ilha já não é tão necessária, sem esclarecer destino da guarnição. Gipsy Danger lidera grupo de Jaegers no cap 7, Cherno Alpha nomeado; sexto Jaeger ainda não identificado. Título do ato II cap 8 menciona Dies Irae, relação com DEUS IRAE e demais unidades pessoais ainda pendente de leitura. Para evento: base na Terra Oca agora confirmada, portal público e HQ permanente ainda propostas; exposição cultural do templo e vínculo Jia/Kong/Baluarte, sem presumir consentimento para visitação. Diagramas mestre 5.6 e comando 4.9. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
+
+### Arco 08 — quarta passagem (linhas 541–720)
+
+Restante cap 8, caps 9–10 e parte cap 11. DIES IRAE explicitamente materializado como Jaeger sobrenatural de 160 metros, armadura negra com detalhes vermelhos, fusão neural com Slayer e suporte VEGA. Relação com DEUS IRAE, Hellwalker e Hell-Breaker pendente. Cap 10 menciona escotilha apesar da fusão neural cap 8; registrar sem reconciliar. Mechagodzilla derrotado em cooperação de Kong, Godzilla e Slayer; cap 9 anuncia fim da consciência de Ghidorah, cap 10 descreve persistência e encerramento definitivo. Gipsy Danger e Striker Eureka colaboram na proteção da cidade. Kong convida Slayer à Terra Oca; Godzilla retorna ao mar. Cap 10 Protocolo de Fundação estabelece novo HQ em platô da Terra Oca com Bastilha Estelar, engenharia Night City, UNSC e magos liderados por Rin. Cap 11 Projeto Coração de Gaia e Nexo de Ferro explicitamente Quartel-General Central, rede fictícia de portais naturais e artificiais pesquisada por Gordon Freeman e Hermann Gottlieb. Setor Alfa: treinamento por Chief e Price, não equivale automaticamente à Equipe ALFA; Garagem dos Titãs: manutenção de seis Jaegers e Autobots; Jardim de Jia: área protegida para Jia e sobreviventes da Monarca. Kong circula livremente, aliado territorial, descrição figurada como general não prova cargo formal. Relação física entre Slayer’s Keep e Nexo de Ferro não explicitada; não presumir identidade. Autoridade sobre Hong Kong declarada por Slayer cap 9, termos administrativos pendentes. Para evento: HQ Terra Oca e rede de portais confirmados, conexão pública específica com 27 quarteirões ainda proposta; exposição histórica DIES IRAE e engenharia, preservar privacidade do Jardim de Jia. Diagramas mestre 5.7 e comando 5.0. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
