@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 1.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 2.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -346,7 +346,10 @@ flowchart TD
  GG --> RG[Rede Argent-Mágica: detecção global]
  M --> CW[Capital Wasteland: Setor de Resposta 0-4]
  CW --> OBS[Observatório: base provisória]
- CW --> IA[Irmandade de Aço: contato inicial]
+ CW --> IA[Irmandade de Aço: contato e cooperação circunstancial]
+ CW --> RR[Raven Rock: instalação Enclave / LexCorp]
+ D --> GM[G-Man: vínculo indefinido]
+ D --> GF[Gordon Freeman: colaboração observada]
  T --> SAT[Mapeamento orbital: UAC / PPDC / Arasaka]
  M --> CO[Commonwealth]
  AR --> CN[Cavaleiros da Noite]
@@ -401,7 +404,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 1.2
+## 14. Diagrama de comando das equipes — versão 1.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -429,7 +432,15 @@ flowchart TD
  IA4 --> DA[Paladino Danse: integrante identificado]
  FW --> FV[Ghost e V: integrantes]
  FW --> FA[Rin e Archer: apoio técnico e mágico]
- B --- L[Liga da Justiça: liderança a verificar]
+ B --- L[Liga da Justiça: cooperação]
+ L --> SUP[Superman: liderança explícita no capítulo 3 do arco 04]
+ L --> BAT[Batman: coordenação em missão]
+ L --> WW[Mulher Maravilha: integrante]
+ B --- AUT[Autobots]
+ AUT --> OPT[Optimus Prime: líder]
+ B --- DMC[Grupo Dante / Vergil / Nero: liderança não confirmada]
+ B --- OD[ODST: comandante não identificado]
+ B --- BT4[Jack Cooper e BT-7274: dupla piloto-Titã]
  B --- AV[Vingadores: liderança a verificar]
  B --- EI[Esquadrão Imortal: liderança a verificar]
 ```
@@ -445,3 +456,7 @@ Capítulo 45 concluído. Rede Argent-Mágica de detecção global implementada c
 ### Primeira passagem (linhas 1–180)
 
 Capítulos 1–2 e início do 3. Capital Wasteland recebe designação Setor de Resposta 0-4; observatório funciona como base provisória. Mapeamento orbital combina recursos UAC, PPDC, Arasaka e conhecimento de Rin; expansão geográfica observada em tempo real. Owyn Lyons exerce autoridade sobre a Irmandade de Aço e determina contato diplomático; Paladino Danse identificado, sem cargo superior inferido. Price e Chief mantêm liderança de missão, Slayer participa diretamente. Artoria aparece no capítulo 1 apesar de ausente da lista inicial: registrar lacuna, não corrigir. Jack Cooper e BT-7274 aparecem no início do capítulo 3; vínculo piloto-Titã confirmado, adesão à Baluarte pendente. Para o evento: exposição de cartografia dimensional, história da Wasteland e diálogo entre representantes locais, sem presumir aliança formal. Diagramas mestre 1.9 e comando 1.2. Próxima linha 181. Nenhum original alterado.
+
+### Arco 04 — segunda passagem (linhas 181–360)
+
+Continuação do capítulo 3, capítulos 4–5 e parte do 6. Superman é explicitamente apresentado liderando a Liga da Justiça original; Batman exerce coordenação circunstancial. Optimus lidera Autobots e prioriza civis. Dante, Vergil e Nero aparecem juntos, sem liderança formal confirmada. Gordon Freeman comunica-se sobretudo por gestos; G-Man é enigmático e seu vínculo permanece indefinido. Jack Cooper e BT cooperam com os demais; ODST presente, comandante não identificado. Lyons mantém autoridade local. Raven Rock é instalação associada à Enclave e LexCorp; situação final pendente. A narrativa menciona atividades remanescentes de Luthor após seu exílio no arco 03: distinguir legado de presença pessoal, a verificar. Aplicação ao evento: representantes das equipes, diálogos coerentes com personalidade, exposições culturais e tecnológicas. Diagramas mestre 2.0 e comando 1.3. Próxima linha 361. Nenhum original alterado.
