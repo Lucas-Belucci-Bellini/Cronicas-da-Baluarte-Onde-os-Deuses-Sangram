@@ -1,0 +1,1270 @@
+# Plano editorial — Evento Histórico: Projeto X, Nível Baluarte
+
+> **Status:** proposta de reconstrução, NÃO cânone confirmado. **Ideia matriz:** Slayer. **Fonte visual:** imagem aérea enviada pelo autor com duas fileiras de casas e corredor central marcado em vermelho. **Escopo:** primeiro planejar; não reescrever nem alterar os 25 arcos originais.
+
+## 1. Objetivo dramático
+
+O evento precisa provocar a sensação de que o leitor está PRESENCIANDO a Baluarte transformar uma festa em uma cidade-festival interdimensional. Não basta enumerar armamentos e veículos. A graça está na escalada impossível, no espanto dos convidados, na contradição entre VEGA e a improvisação dos personagens, e no motivo por trás da grandiosidade.
+
+**Frase-tema:** “Para qualquer outro mundo, uma festa ocupa uma rua. Para a Baluarte, ocupa 27 quarteirões, liga dois universos e ainda falta estacionamento.”
+
+## 2. Base canônica examinada
+
+O README descreve a Baluarte como força militar e tecnológica interdimensional, com equipes ALFA–SIERRA, Autobots, BT, portal, QG na Terra Oca e Infinity Dreadnought. O roteiro estabelece que as equipes, Autobots e BT costumam agir juntos; seus veículos normalmente ficam na Infinity, e Arthur/Sylvie e Slayer/Serrat têm comunicações mentais específicas.
+
+Amostras diretas lidas dos arcos 1, 5, 10, 15, 19, 22, 23, 24 e 25 (além do README e roteiro) indicam: invasões que escalam rapidamente; logística descomunal descrita com detalhes; choque entre tecnologia e magia; VEGA como organizador; Slayer como decisor; e humor de personagens em meio a ações gigantescas. O arco 23 já prevê um festival de Tempest, a Infinity de 26 km, demonstrações e corridas de rua; portanto, **não apresentar festival, Infinity ou corrida como inéditos no universo**. Determinar em revisão onde encaixar a reconstrução para não confundir o festival de Tempest com a nova festa.
+
+**Limite da revisão:** foram identificados todos os arquivos dos arcos 1 a 25, mas esta versão do plano NÃO representa leitura integral de seus milhões de caracteres. Antes da reescrita final, verificar os capítulos imediatamente adjacentes ao evento, cronologia, personagens presentes, localização e consequências.
+
+## 3. Premissa da expansão
+
+Slayer propõe adquirir, de forma consensual e com realocação integral de famílias e negócios, **27 quarteirões** contíguos para um festival temporário. As edificações nas duas fileiras centrais deixam de existir **após a desocupação**, e os materiais são aproveitados para reconstruções melhores em outros lugares. A referência aérea não é um endereço a ser identificado: é um **modelo de composição urbana** com um corredor central. O resultado é uma avenida colossal, como um hangar a céu aberto, cercada de zonas temáticas. Nenhum morador é tratado como descartável: cenas de negociação, surpresa e benefício local tornam a escala convincente.
+
+O evento não será uma demonstração bélica funcional no meio da plateia: os arsenais aparecem como exposição ficcional com sistemas inertes; a salva de canhões é teatral ou simulada; foguetes são lançados em área remota, vistos por transmissão e holografia, enquanto o palco exibe o espetáculo; pistas e Ospreys ficam separados das multidões. A festa pode parecer fora de controle sem precisar colocar visitantes em perigo.
+
+## 4. Masterplan narrativo — 27 quarteirões
+
+| Zona | Quarteirões | Experiência principal |
+| --- | ---: | --- |
+| A. Corredor da Ruptura | 1–5 | Duas fileiras originais transformadas em boulevard de entrada, telões, DJs, cenografia do antigo bairro, praça central. |
+| B. Garagem Impossível | 6–9 | Avenger, Terrorbyte, Centro de Operações Móvel (MOC), carros modificados, veículos GTA Online, competição de carros parados e exposição. |
+| C. Arsenal das Eras | 10–13 | Exposição estática de veículos militares históricos e futuristas; demonstradores cenográficos desativados. |
+| D. Céu Aberto | 14–17 | Aeródromo ficcional em zona reservada, pista de pequeno/médio/grande porte tratada como infraestrutura fantástica e pátio amplo para Ospreys. |
+| E. Portais Gêmeos | 18–20 | Portal visível para a Infinity Dreadnought e segundo portal para a Terra Oca/QG; fluxo de personagens e espetáculo dimensional. |
+| F. Praça das Nações | 21–23 | Gastronomia de mundos, churrascarias e festivais culturais; caminhões de bebidas e comidas, incluindo opções sem álcool. |
+| G. Circuito do Caos | 24–25 | Corrida ficcional em pista fechada com arquibancadas e simulação dimensional. |
+| H. Grande Palco e Epílogo | 26–27 | Show de luzes, grande contagem regressiva, vista holográfica do lançamento remoto, homenagem aos aliados, final dramático. |
+
+**Nota de escala:** 27 quarteirões não comportariam de modo realista pista de grande porte, voo de transporte pesado, foguete, milhões de convidados e veículos colossais. Dentro da ficção, resolver isso usando **expansão espacial dimensional** e anexos separados na Infinity/Terra Oca. Não transformar esta tabela em projeto de engenharia real.
+
+## 5. Escalada em dez sequências
+
+1. **A reunião que devia durar cinco minutos.** Slayer anuncia a compra de 27 quarteirões; um silêncio completo; alguém pergunta se ele quer dizer 27 lotes; ele confirma 27 quarteirões.
+2. **A assinatura impossível.** Reuniões com moradores e empresários; mudança assistida, compensações e novas moradias; o bairro se transforma sem apagar sua memória.
+3. **O primeiro caminhão.** Chega o fornecimento de churrasco e bebidas. O motorista pergunta onde descarregar. VEGA responde com a planta de uma cidade.
+4. **A revelação aérea.** A câmera sobe: duas fileiras removidas abrem um corredor de luz no centro, cercado de hangares, pátios e palcos.
+5. **O estacionamento mais absurdo da história.** Avenger, Terrorbyte, MOC, garagem GTA e carros de mundos diversos desfilam, sem manobras perigosas perto de público.
+6. **O arsenal vira museu vivo.** Veículos de várias eras, Jaegers no horizonte e Autobots em interação com convidados, sem disparos reais.
+7. **A noite de duas portas.** Um portal para a Terra Oca; outro para a Infinity. Convidados veem um céu artificial e o hangar da nave em uma mesma esquina.
+8. **A corrida e os shows.** Corrida em circuito isolado, música, disputas amistosas, churrasqueiras e a multidão torcendo por pilotos.
+9. **O céu responde.** Canhões cerimoniais simulados, hologramas e transmissão do lançamento de foguete a partir de instalação remota; a Infinity faz aparição dramática.
+10. **O depois é a verdadeira cena histórica.** A festa deixa legado: bairro reconstruído, monumento, alianças, consequências políticas, memórias, piadas e repercussão entre universos.
+
+## 6. Voz dos personagens e decisões de estilo
+
+- **Slayer:** fala direta, ordens curtas, demonstrações monumentais; não o tornar um anfitrião genérico tagarela.
+- **VEGA:** precisão logística e números absurdos comunicados com serenidade. Serve de contraste com o caos.
+- **Arthur:** reage ao absurdo com sarcasmo e inteligência, mas conserva seu próprio arco. Conferir em cada cena se é Arthur Leywin ou outro Arthur.
+- **Rimuru:** media o aspecto cultural e diplomático; não perder sua função estratégica.
+- **Dante/Deadpool:** humor e comentários meta pontuais; jamais tirar o peso emocional de todas as cenas.
+- **Optimus/Autobots:** impacto visual acompanhado de postura e valores reconhecíveis, não meros adereços.
+- **Moradores e visitantes:** o evento só parece gigantesco quando vemos alguém comum procurando uma churrascaria e encontrando uma nave à sua frente.
+
+### Regras de redação
+
+Capítulos longos, diálogos abundantes, **títulos de capítulo com ##** e **quebras de cena com ###**, conforme roteiro. Cada aumento de escala exige: (1) uma sensação concreta (som, luz, vibração, cheiro de churrasco), (2) uma reação individual, (3) um diálogo, (4) uma consequência. Evitar parágrafos que sejam apenas inventários; alternar com cenas íntimas e cenas panorâmicas. Repetir símbolos do evento (a faixa vermelha, as duas portas, o primeiro caminhão) para produzir identidade própria.
+
+## 7. Exemplo de abertura original (rascunho, não incorporado ao cânone)
+
+### A proposta de 27 quarteirões
+
+Na mesa holográfica, VEGA exibiu um bairro comum: duas fileiras de casas, uma rua estreita e algumas árvores que ainda lutavam para lançar sombra sobre o asfalto.
+
+— Temos um problema — disse Slayer.
+
+Rimuru observou a projeção. — Outro exército atravessou uma fenda?
+
+— Estacionamento.
+
+Arthur demorou alguns segundos para responder.
+
+— Você está me dizendo que convocou o conselho inteiro por causa de estacionamento?
+
+VEGA ampliou a projeção. A rua desapareceu sob uma avenida colossal; no canto, um pequeno ícone identificava o que parecia ser um hangar.
+
+— A proposta prevê a aquisição consensual de vinte e sete quarteirões — anunciou a inteligência artificial.
+
+— Vinte e sete casas? — Rimuru tentou corrigir.
+
+— Quarteirões — confirmou Slayer.
+
+Dante olhou para Vergil. — Eu sabia que não devia deixar ele planejar a festa.
+
+— Você sugeriu que fosse “algo discreto” — retrucou Vergil.
+
+— Eu estava sendo irônico!
+
+No mapa, dois círculos surgiram em lados opostos da avenida: **TERRA OCA** e **INFINITY**. Ao centro, uma placa luminosa apareceu em letras enormes:
+
+**BEM-VINDOS À FESTA DA BALUARTE.**
+
+Arthur encarou o mapa outra vez.
+
+— Slayer... por que tem um aeródromo junto da churrascaria?
+
+— Porque o hangar ficou longe demais.
+
+VEGA acrescentou, com a serenidade de quem informava a previsão do tempo:
+
+— E já recebemos o primeiro pedido de autorização para o transporte de quarenta toneladas de espetinhos.
+
+Ninguém respondeu.
+
+No fundo da sala, alguém começou a aplaudir.
+
+## 8. Checklist antes de escrever a versão definitiva
+
+- [ ] Localizar precisamente o evento histórico e seu início/fim na cronologia.
+- [ ] Relê-lo integralmente, com os capítulos anteriores e posteriores.
+- [ ] Conferir os 25 arcos para participações, relações, poderes e consistência de datas, sem confundir material das histórias GTA paralelas com o cânone Baluarte.
+- [ ] Validar se esta festa é nova ou expansão do Festival de Fundação de Tempest (arco 23).
+- [ ] Confirmar moradores, propriedade dos quarteirões, indenizações e legado social.
+- [ ] Definir se o portal para Infinity é permanente ou temporário.
+- [ ] Definir qual nave aparece em cada época (Infinity de 5,6 km ou Dreadnought de 26 km).
+- [ ] Revisar elenco e nomenclatura ALFA–SIERRA, Autobots e BT.
+- [ ] Escrever capítulo por capítulo, testando ritmo, coerência e emoção.
+- [ ] Conservar o original, publicar reconstrução em arquivo próprio e submeter revisão antes de integrar à história.
+
+## 9. Fontes no repositório
+
+- [README](../README.md)
+- [Roteiro](../historias/roteiro/01-roteiro.md)
+- [Arco 1](../historias/cronicas-da-baluarte/01-a-chegada-do-caos.md)
+- [Arco 5](../historias/cronicas-da-baluarte/05-guerra-multiversal-o-renascimento-de-cybertron.md)
+- [Arco 10](../historias/cronicas-da-baluarte/10-o-ultimo-bastiao.md)
+- [Arco 15](../historias/cronicas-da-baluarte/15-as-cinzas-do-amanha.md)
+- [Arco 19](../historias/cronicas-da-baluarte/19-o-limiar-do-infinito.md)
+- [Arco 22](../historias/cronicas-da-baluarte/22-o-despertar-do-ferro.md)
+- [Arco 23](../historias/cronicas-da-baluarte/23-tempestade-de-aco-e-magia.md)
+- [Arco 24](../historias/cronicas-da-baluarte/24-o-despertar-do-monarca.md)
+- [Arco 25](../historias/cronicas-da-baluarte/25-a-nevoa-e-o-aco.md)
+
+## 10. Diário de leitura — Arco 01 (revisão parcial)
+
+Fonte: [A Chegada do Caos](../historias/cronicas-da-baluarte/01-a-chegada-do-caos.md). Arquivo consultado em modo de leitura; 23 capítulos identificados. A abertura e o desfecho foram examinados diretamente; a leitura integral dos capítulos intermediários ainda precisa ser confirmada.
+
+- Capítulos 1–4: o DEUS IRAE e a chegada dos aliados são apresentados pela perspectiva dos pilotos e cientistas locais. A escala ganha significado pelo contraste com o que eles conhecem.
+- Capítulos 21–23: o retorno conjunto dos cinco Jaegers, a celebração e a proposta de Slayer de transformar Hong Kong em sede permanente da PPDC conectam vitória, convivência e transformação urbana. O epílogo mostra o Castelo da Humanidade cinco anos depois.
+- Slayer não é apenas uma figura silenciosa: no desfecho, demonstra humor seco e compromisso com os aliados. Optimus também estabelece a importância da diplomacia na abertura.
+- Aplicação editorial: a proposta dos 27 quarteirões deve surgir de uma necessidade narrativa e evoluir por reações individuais, não apenas por inventários. A festa deve expressar a história compartilhada dos aliados. A transformação urbana tem precedente no arco 1, mas a aquisição dos 27 quarteirões permanece proposta nova.
+
+**Progresso:** 0/25 arcos com leitura integral confirmada; arco 01 em revisão. Atualizar somente este documento, nunca os arquivos originais. Um commit por arco concluído; este registro intermediário documenta a revisão parcial.
+
+### Arco 01 — segunda passagem editorial
+
+Consulta adicional: capítulos intermediários 8–17, por seleção de títulos e diálogos no intervalo de linhas 580–1100. Não equivale a leitura integral.
+
+- Capítulos 8–11: Raleigh e Mako oferecem perspectivas diferentes sobre a mesma tecnologia; Vergil avalia Slayer com seriedade, enquanto Dante quebra a tensão com ironia. A admiração não é unânime: Raleigh também questiona os efeitos sobre a cidade. Preservar essa divergência no evento.
+- Capítulos 12–13: a confissão de Pentecost e a história de Slayer interrompem a escalada para dar espaço à confiança, memória e vulnerabilidade. O festival precisa de pausas equivalentes, com reencontros e reconhecimento dos aliados.
+- Capítulos 14–17: a narrativa alterna preparação, incerteza e decisões coletivas. Para o evento, adaptar esse ritmo à preparação civil, à chegada dos convidados e às revelações visuais, sem reproduzir procedimentos de combate.
+- Capítulos 21–23, já consultados: o retorno coletivo precede a celebração; a transformação de Hong Kong surge de uma conversa após a vitória. Esse precedente é mais forte que uma simples lista de atrações.
+
+**Diretriz adicional para a reconstrução:** dar a cada grande revelação pelo menos duas reações contrastantes. Mostrar a perspectiva dos moradores, técnicos e convidados, além do conselho. Inserir uma pausa emocional antes do clímax festivo. Não pressupor que todos os personagens admiram todas as decisões de Slayer.
+
+**Progresso:** arco 01 em análise avançada; 0/25 leituras integrais confirmadas. Nenhum arco original alterado.
+
+### Arco 01 — terceira passagem: chegada dos aliados e identidade coletiva
+
+Fonte direta: linhas 230–390, capítulos 3–5. Pentecost espera helicópteros e recebe uma frota estelar; Chuck interpreta a chegada como invasão, Herc procura tranquilizá-lo, Mako investiga a tecnologia e Raleigh questiona a relação de poder. Optimus assume responsabilidades de infraestrutura junto à UNSC; Cortana traduz conceitos desconhecidos para os anfitriões. O encontro dos cientistas com a comitiva combina surpresa, humor e cansaço diplomático.
+
+Aplicação: estruturar a chegada ao festival em torno de expectativas comuns que são superadas por revelações fantásticas. Dar funções próprias a Optimus, Cortana e aos anfitriões; não usar os aliados apenas como figurantes. Mostrar os portais pelo olhar de quem nunca os viu. A escala deve produzir também perguntas e divergências, não admiração automática. Distinguir a Infinity deste arco das versões posteriores.
+
+Progresso: revisão parcial ampliada do arco 01; leitura integral ainda não certificada. Nenhuma alteração nos originais.
+
+### Arco 01 — quarta passagem: humor cotidiano e integração de equipes
+
+Leitura direta das linhas 390–580 (capítulos 5–7). Dante e Vergil provocam um ao outro a partir da personalidade de Newton; Price reage à diversidade dos aliados com humor profissional; Ghost combina responsabilidade com sarcasmo; Gaz responde com observações curtas. Jin-Woo permite a entrada de novos integrantes por portal, enquanto Pentecost continua exercendo autoridade local. A cidade possui marcas culturais de sua história com os Kaiju.
+
+Aplicação ao evento: alternar cenas do conselho com pequenos grupos de personagens; usar conversas entre irmãos, técnicos e convidados para criar humor orgânico. Fazer dos portais pontos de reencontro, não apenas atrações visuais. Preservar a autoridade dos anfitriões e a memória do bairro. Mostrar o trabalho dos organizadores por meio de situações cotidianas e contrastes de personalidade. Não atribuir a VEGA ações de Cortana ou Jin-Woo sem verificar a cronologia.
+
+Estado: leitura direta adicional registrada; arco 01 ainda não certificado integralmente, pois a passagem anterior dos capítulos 8–17 foi seletiva. Nenhum original alterado.
+
+### Arco 01 — quinta passagem: leitura contínua do trecho intermediário
+
+Linhas 580–1100 consultadas integralmente nesta passagem, abrangendo o final do capítulo 7, capítulos 8–16 e abertura do 17. A narrativa alterna acontecimentos externos, monitores do comando, perspectivas de pilotos e conversas privadas. Chief questiona intervenções não anunciadas de Slayer; Pentecost conserva capacidade decisória, e Slayer aceita uma decisão alternativa do marechal no capítulo 15. Os capítulos 12–13 aprofundam a confiança por meio da história pessoal de Pentecost, Raleigh e Slayer. Os engenheiros da PPDC, UNSC e Autobots trabalham juntos no capítulo 14.
+
+Aplicação editorial: mostrar a festa por perspectivas simultâneas, incluindo bastidores e visitantes; revelar surpresas gradualmente; permitir que outros líderes modifiquem propostas do Slayer; reservar espaço para reencontros e memória compartilhada. A cooperação entre organizações deve aparecer em cenas, não somente em listas. Manter a linguagem enfática, títulos e alternância de diálogos e descrição sem repetir mecanicamente os mesmos adjetivos.
+
+Progresso: trecho intermediário anteriormente seletivo agora consultado em texto contínuo. Ainda verificar cobertura das linhas iniciais e da transição entre capítulos 17–19 antes de certificar o arco completo. Originais preservados.
+
+### Arco 01 — sexta passagem: síntese e encerramento editorial
+
+Consultadas as linhas iniciais 1–230 e finais 1100–fim, complementando as passagens anteriores. O retorno combinado dos resultados teve truncamento na transição, recuperada em consulta separada às linhas 1100–1140. O capítulo 2 estabelece a influência diplomática de Optimus sobre Slayer. O capítulo 22 liga a proposta de reconstrução urbana à decisão de permanecer e proteger o mundo; Pentecost aceita a proposta e nomeia Slayer Protetor Supremo da PPDC. O capítulo 23 confirma a permanência dos aliados, o Portal Sombra permanente, a Task Force: Bastion e a transformação de Hong Kong em Castelo da Humanidade cinco anos depois.
+
+Síntese para o evento: o gigantismo da Baluarte tem raízes na cooperação, no pertencimento e na transformação duradoura de lugares. Os 27 quarteirões devem representar uma celebração dessa identidade, com consequências narrativas além da festa. A chegada de aliados, os contrastes de expectativas e a passagem do espetáculo público para conversas pessoais são recursos centrais do arco. Não confundir o Portal Sombra de Jin-Woo com os portais propostos para Infinity e Terra Oca.
+
+Estado: revisão editorial dos 23 capítulos do arco 01 concluída em passagens sucessivas; não constitui auditoria literal de cada linha, devido ao truncamento de algumas respostas anteriores. Próximo arco: 02. Nenhum arquivo original alterado.
+
+## 11. Diário de leitura — Arco 02: A Lenda dos Cinco
+
+### Primeira passagem — linhas 1–180, capítulos 1–4 (início)
+
+- A PPDC mantém o Drift duplo como padrão por decisão de segurança, apesar da tecnologia de pilotagem individual de Slayer. A Baluarte não emprega automaticamente toda tecnologia disponível.
+- Os cinco Jaegers originais (DEUS IRAE, Gipsy Danger, Striker Eureka, Cherno Alpha e Crimson Typhoon) são máquinas pessoais dos Guardiões Imortais; Pentecost proíbe sua substituição por novos pilotos. O Gipsy Avenger pertence à nova geração e não deve ser confundido com o Avenger de GTA Online.
+- Jake representa o conflito entre legado e independência; Amara, a inventividade da nova geração; Mako ocupa posição de alto comando e Raleigh atua na formação dos pilotos.
+- Aplicação ao evento: incluir uma homenagem aos cinco originais, reencontros entre gerações e diálogos que revelem a história dos veículos, sem reduzir o elenco a espectadores. A exposição pode ter valor afetivo além do espetáculo.
+- Continuidade a verificar: o título do capítulo 1 indica dez anos, mas seu texto menciona cinco anos desde o fechamento da Fenda; o capítulo 2 indica dez. Registrar a divergência sem corrigir o original nem fixar uma data arbitrária.
+
+Estado: arco 02 iniciado, leitura parcial até a linha 180. Arco 01 revisado editorialmente. Próxima leitura: linha 181 em diante. Somente este documento foi alterado.
+
+### Arco 02 — segunda passagem (linhas 181–360)
+
+Final do capítulo 4, capítulos 5–6 e abertura do 7. Mako e Raleigh assumem uma investigação conjunta; Tendo Choi interpreta dados para o comando. Slayer consulta Pentecost antes da decisão seguinte, preservando a autoridade compartilhada. A convocação dos Hansen, Cherno e Crimson reforça a identidade coletiva do Esquadrão Imortal. Newton aparece como CEO da Shao Corporation; seu reencontro com Hermann combina afeto, entusiasmo científico e desconforto, enquanto Liwen Shao participa da exposição tecnológica em Tóquio. Jake e Nate mantêm contraste entre irreverência e disciplina; Jake procura recuperar a confiança após um revés.
+
+Aplicação ao Evento Histórico: usar a exposição de Tóquio como precedente de apresentação tecnológica, sem reproduzir seu conflito; dar a cientistas e técnicos espaço para apresentar projetos e conversar; incluir reencontros dos veteranos e participação ativa da nova geração. Diferenciar o papel empresarial de Newton nesta fase de sua situação nos arcos posteriores, ainda a verificar. Mostrar Slayer consultando outros responsáveis antes de decisões urbanas e preservar a autonomia de Mako e Pentecost. O humor deve surgir do contraste entre personalidades, não de bordões repetidos.
+
+Estado: arco 02 parcialmente revisado até a linha 360; próxima passagem começa na linha 361. Nenhum original alterado.
+
+### Arco 02 — terceira passagem (linhas 361–540)
+
+Final do capítulo 7, capítulos 8–10 e parte do 11. Jake e Nate recuperam confiança trabalhando juntos; Amara demonstra iniciativa e conhecimento de engenharia, mas sua desobediência gera consequências. Gottlieb assume papel decisivo pela ciência e pela ligação pessoal com Newton. A revelação do capítulo 11 distingue Liwen Shao de Newton, cuja mente está sob influência do Precursor. Não tratar Newton como vilão voluntário nem Liwen como cúmplice sem evidência. Os Custodes e engenheiros PPDC cooperam na manutenção.
+
+Aplicação ao evento: propor oficinas supervisionadas de engenharia, exposições com participação dos cadetes e conversas entre cientistas que valorizem vínculos pessoais. A participação de Newton e Liwen depende de verificar seus destinos posteriores. Registrar a inconsistência de atribuição dos pilotos do Crimson Typhoon no capítulo 11 em relação aos capítulos anteriores, sem corrigir o cânone. A organização do evento deve mostrar confiança, responsabilidade e cooperação, sem repetir os conflitos deste arco.
+
+Estado: arco 02 revisado parcialmente até a linha 540; próxima passagem na linha 541. Nenhum original alterado.
+
+### Arco 02 — quarta passagem e síntese final (linha 541 até o fim)
+
+Final do capítulo 11 e capítulos 12–19. Gottlieb e Liwen colaboram decisivamente; a chegada de reforços internacionais no capítulo 13 evidencia a dificuldade de reconhecer aliados após anos de tensão. Optimus e Autobots, UNSC, PPDC e Imperium cooperam na reconstrução e proteção de Fuji. Newton permanece sob custódia no capítulo 18, após receber cuidados de Jin-Woo; sua presença livre no festival não deve ser presumida. No epílogo, a PPDC aceita a reestruturação em Corpo de Defesa Multiversal (CDM); Jake e Nate tornam-se instrutores-chefes, Amara e os cadetes são readmitidos e formam o núcleo de engenharia e tecnologia, e os Cinco permanecem como vanguarda. Hong Kong torna-se modelo para novas bases.
+
+Aplicação: propor uma galeria histórica PPDC–CDM, homenagens aos colaboradores científicos e às equipes internacionais, apresentações de engenharia lideradas pela nova geração e uma área de recepção de delegações. O evento deve mostrar a evolução institucional, não apenas o tamanho das atrações. Usar a denominação adequada à época do evento, a confirmar nos arcos posteriores. Não presumir a disponibilidade de Newton ou de Slayer em qualquer momento da cronologia.
+
+Estado: arco 02 concluído editorialmente, capítulos 1–19 consultados em quatro passagens consecutivas. Total: 2/25 arcos revisados editorialmente (8%). Próximo: arco 03. Nenhum arquivo original alterado.
+
+## 12. Diário de leitura — Arco 03: A Guerra do Graal
+
+### Primeira passagem — linhas 1–180, capítulos 1–5 e início do 6
+
+A fusão de Fuyuki com Hong Kong preserva o bairro residencial de Shirou dentro da paisagem monumental da Baluarte. Shirou e Muramasa fundem-se, mantendo a consciência de Shirou e incorporando conhecimentos de forja; a marca de dragão reúne 28 selos. Saber reage inicialmente com cautela, Rin com curiosidade acadêmica, Archer com ironia e Shirou com pragmatismo. Slayer demonstra consideração pelos moradores e pelos costumes domésticos ao visitar a residência Emiya. No capítulo 5, oferece os laboratórios da PPDC a Rin e reconhece a especialidade de Shirou; Gottlieb aparece novamente no capítulo 6.
+
+Aplicação ao evento: preservar a identidade residencial dos bairros e a memória de Fuyuki; propor uma exposição de arte e forja fantástica, colaboração entre magia e ciência e cenas de convivência doméstica contrastando com a escala monumental. Os 28 selos são atributo narrativo de Shirou, não uma quantidade de quarteirões. A participação definitiva do elenco Fate depende dos arcos seguintes. O texto volta a empregar PPDC após a criação do CDM no arco 02; registrar a nomenclatura sem harmonização arbitrária.
+
+Estado: arco 03 iniciado, leitura parcial até linha 180. Total anterior: 2/25 revisados editorialmente. Próxima passagem: linha 181. Somente o planejamento foi alterado.
+
+### Arco 03 — segunda passagem (linhas 181–360)
+
+Final do capítulo 6, capítulo 7 e início do 8. Shirou/Muramasa conquista o respeito de Slayer por sua competência artesanal; Gottlieb demonstra surpresa e interesse pela magia, e Rin aceita explicar seus fundamentos. O reconhecimento de Shirou como artífice reforça seu sentimento de pertencimento. Artoria expressa desejo de autonomia em relação ao Trono dos Heróis e de proteger seu novo lar. Ambos aceitam o voto dos Cavaleiros da Noite e passam a integrar a Força-Tarefa: Argent no capítulo 8. Rin e Archer manifestam reservas sobre a transformação, evidenciando que os aliados não concordam automaticamente com Slayer. A menção a Longinus no capítulo 7 exige confirmação posterior de sua trajetória.
+
+Aplicação ao evento: propor uma galeria de artesanato mágico e tecnologia fictícia com peças cenográficas, diálogos entre Rin e Gottlieb, reconhecimento público dos artífices e momentos de convivência entre Artoria e os demais aliados. Registrar a Força-Tarefa: Argent como organização distinta do Esquadrão Imortal; confirmar sua composição posterior antes de definir convidados. Não reproduzir o processo de transformação como atração. Preservar a autonomia e as divergências de opinião dos personagens.
+
+Estado: arco 03 parcialmente revisado até linha 360; próxima passagem linha 361. Nenhum arquivo original alterado.
+
+### Arco 03 — terceira passagem (linhas 361–540)
+
+Final do capítulo 8, capítulo 9 e parte do 10. Artoria afirma sua autonomia e Shirou reafirma seu propósito artesanal. O capítulo 9 introduz a Mega-Terra e o Efeito Esponja, com expansão estimada em cem vezes (sem especificação inequívoca da grandeza medida), novas regiões Cyberpunk, Fallout e Date a Live. Hong Kong passa a ser descrita no interior de um continente. Chegam Superman, Wonder Woman, Coringa, Tony Stark, Captain America e Thor; Stark usa humor sarcástico, Superman adota postura institucional, Rin reage com exasperação e Gottlieb com surpresa científica. O capítulo 10 fixa o Graal na Fortaleza Baluarte segundo a decisão de Slayer, com reações divergentes dos aliados.
+
+Aplicação ao evento: propor galeria cartográfica da Mega-Terra, recepção de delegações da Liga da Justiça e dos Vingadores, diálogos entre Stark, Rin e Gottlieb e espaços culturais representativos dos mundos incorporados. Não assumir que todos os personagens citados serão convidados ou aliados permanentes. Revisar a geografia posterior antes de consolidar a planta dos 27 quarteirões. Continuidade pendente: reaparecimento de Newton e Obsidian Fury após os desfechos do arco 02; o trecho não esclarece a transição. Registrar também a variante Força de Reação Imediata Argent, sem presumir que seja organização separada.
+
+Estado: arco 03 parcialmente revisado até linha 540; próxima passagem linha 541. Nenhum original alterado.
+
+### Arco 03 — quarta passagem (linhas 541–720)
+
+Final do capítulo 10, capítulos 11–12 e abertura do 13. Artoria e Shirou cooperam com Jake e Nate, mantendo identidades distintas. A Fortaleza Baluarte faz fronteira com Wasteland e Night City nesta etapa da cronologia. A Militech chega representada pela coronel Maya Vachon, com interesses comerciais e tecnológicos; a colaboração é condicional, não uma amizade consolidada. Capitão América manifesta desconfiança e Master Chief mantém postura profissional. O início do capítulo 13 apresenta Pelican da UNSC, Quinjet dos Vingadores e transporte invisível da Liga da Justiça na mesma plataforma.
+
+Aplicação ao evento: propor exposição estática de transportes fictícios, pavilhão de mobilidade multiversal, arquitetura inspirada nas regiões vizinhas e diálogos diplomáticos que preservem divergências. Não presumir participação definitiva da Militech nem confundir Gipsy Avenger com Avenger de GTA. A posição territorial e as alianças precisam ser verificadas nos arcos posteriores. O trecho não esclarece a reaparição do Obsidian Fury após o arco 02.
+
+Estado: arco 03 parcialmente revisado até linha 720; próxima passagem linha 721. Nenhum arquivo original alterado.
+
+### Arco 03 — quinta passagem (linhas 721–900)
+
+Final do capítulo 13, capítulos 14–15 e início do 16. Slayer diferencia parceiros comerciais de aliados subordinados ao comando da Baluarte; a tecnologia não é oferecida para venda. Vachon mantém interesse corporativo, Capitão América assume responsabilidade institucional e Chief permanece objetivo. O capítulo 14 introduz V, seu problema com o Relic, a BMRR e a proposta de Portais de Estabilização permanentes entre a Fortaleza e o edifício de V. A equipe reúne Rin, Archer, Jin-Woo, Ghost, Price, Shirou e Artoria. No capítulo 16, Johnny Silverhand aparece como holograma, com humor irreverente, enquanto V demonstra desconfiança. A proposta de tratamento e compensação financeira é apresentada, mas seu resultado ainda não foi confirmado neste trecho.
+
+Aplicação ao evento: registrar o precedente narrativo dos portais permanentes, sem presumir que os destinos Infinity e Terra Oca já estejam conectados. Propor pavilhão cultural de Night City, participação de V e Johnny condicionada à cronologia posterior e diálogos sobre tecnologia e autonomia. Para os 27 quarteirões, distinguir a proposta festiva da ocupação militar descrita no arco; prever consentimento dos moradores, compensação justa e preservação da memória local. Não transportar procedimentos de infiltração para o planejamento festivo.
+
+Estado: arco 03 parcialmente revisado até linha 900; próxima passagem linha 901. Nenhum original alterado.
+
+### Arco 03 — sexta passagem (linhas 901–1080)
+
+Final do capítulo 16, capítulos 17–18 e início do 19. O Portal de Resposta Rápida passa de proposta a conexão ativa entre a Fortaleza e o Ninho do Fantasma (BMRR-NC), em Night City. O capítulo 18 descreve distância de milhares de quilômetros, sem valor exato. Artoria identifica a regeneração dos 28 Selos de Comando de Shirou no capítulo 17. Jackie Welles aparece vivo, caloroso e próximo de V, que mantém humor e desconfiança. Johnny permanece holográfico neste trecho. V recebe tratamento fictício para o Relic, mas o resultado definitivo ainda não está confirmado. Saburo e Yorinobu Arasaka são mencionados na trama corporativa; Yorinobu aparece no capítulo 19. O Simulador de Selo de Comando introduz o tema da autonomia dos Servos frente à tecnologia corporativa.
+
+Aplicação ao evento: atualizar o portal de Night City para conexão confirmada nesta etapa do cânone; propor exposição histórica de mobilidade dimensional e convivência entre V, Jackie e Johnny, condicionada aos desfechos posteriores. Considerar uma mesa de debates sobre ética da tecnologia e autonomia, com Rin, Artoria e pesquisadores. A defesa dos vizinhos por V reforça a importância de ouvir moradores no projeto dos 27 quarteirões. Não presumir consentimento de todos os residentes nem reproduzir procedimentos militares do arco no evento.
+
+Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1081. Nenhum arquivo original alterado.
+
+### Arco 03 — sétima passagem (linhas 1081–1260)
+
+Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
+
+## 13. Diagrama mestre cumulativo da Baluarte — versão 7.2
+
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+
+```mermaid
+flowchart TD
+ B[Fortaleza Baluarte / Castelo da Humanidade]
+ B --> H[História]
+ H --> H1[Arco 01: Hong Kong e PPDC]
+ H --> H2[Arco 02: CDM]
+ H --> H3[Arco 03: Graal e Mega-Terra]
+ B --> G[Governança e personagens]
+ G --> S[Slayer]
+ G --> P[Pentecost]
+ G --> O[Optimus Prime]
+ B --> F[Organizações]
+ F --> PP[PPDC / CDM: nomenclatura a verificar]
+ F --> EI[Esquadrão Imortal]
+ F --> TB[Task Force Bastion]
+ F --> AR[Força-Tarefa Argent: Artoria e Shirou]
+ F --> U[UNSC / Autobots / 141]
+ B --> T[Tecnologia e pesquisa]
+ T --> J[Jaegers: DEUS IRAE e Gipsy Avenger]
+ T --> C[Argent / magia / Drift]
+ T --> R[Gottlieb / Rin / Archer / Shirou]
+ T --> PO[Portais]
+ PO --> PS[Portal Sombra: arco 01]
+ PO --> NC[Ninho do Fantasma: ativo no arco 03]
+ B --> M[Mega-Terra e regiões]
+ M --> FY[Fuyuki]
+ M --> NY[Night City: V / Jackie / Johnny]
+ M --> W[Wasteland]
+ B --> D[Relações externas]
+ D --> L[Liga da Justiça / Vingadores]
+ D --> MI[Militech: colaboração condicional]
+ D --> AS[Arasaka: relação indefinida]
+ D --> NU[NUSA: Myers resgatada e acolhida na Fortaleza]
+ NU --> SO[Songbird: condição neural estabilizada]
+ LC --> NM[Ninho do Metrô: BOA ativa]
+ NC --> NM
+ D --> FR[Frank Radebaugh: derrotado no capítulo 30]
+ AS --> HA[Hanako: CEO interina no capítulo 33]
+ D --> AL[Aliança tripla: consolidada no capítulo 34]
+ AL --> EC[Capital / logística / infraestrutura]
+ B --> GOV[Governo: NUSA e PPDC no capítulo 34]
+ GOV --> NU
+ GOV --> PP
+ NC --> LOG[Ninho do Fantasma: centro logístico]
+ NM --> MON[Estação de monitoramento]
+ D --> LX[LexCorp: antagonista]
+ LX --> NG[Newton Geiszler: morte relatada no capítulo 35]
+ LX --> LL[Lex Luthor: exilado no capítulo 36]
+ NY --> OF[V e Jackie: Oficiais-Chefe no capítulo 38]
+ OF --> AS
+ OF --> MI
+ PO --> GR[Fenda do Graal: selamento do Cálice confirmado; estado da Fenda a verificar]
+ T --> GG[Graal: sensor de anomalias ativo; geração energética não confirmada]
+ GG --> RI[Rin: custódia designada]
+ GG --> RG[Rede Argent-Mágica: detecção global]
+ M --> CW[Capital Wasteland: Setor de Resposta 0-4]
+ CW --> OBS[Observatório: base provisória]
+ CW --> IA[Irmandade de Aço: contato e cooperação circunstancial]
+ CW --> RR[Raven Rock: Base de Resposta Multiversal 01, cap 8]
+ RR --> LAB[Oficina: Gordon Freeman e Ratchet]
+ RR --> LYR[Owyn Lyons: responsabilidade temporária no cap 11]
+ M --> BOS[Commonwealth / Boston]
+ BOS --> AB[Aeroporto de Boston: base estabelecida]
+ BOS --> INST[Instituto: entregue à Irmandade e ao Sobrevivente no cap 20]
+ INST --> SHA[Shaun: rejuvenescido, memórias preservadas]
+ T --> ARK[Ark-Vanguard: Frota Vanguard operacional no arco 05]
+ ARK --> HB[USC-Hellbreaker: nave principal, 5 km]
+ ARK --> EST[Estaleiro orbital acima da Fortaleza da Resposta]
+ ARK --> HJ[Hangares para Jaegers: projeto]
+ D --> CY[Cybertron: variantes WFC e Prime]
+ CY --> CWFC[Cybertron WFC: Kaon]
+ CY --> CPR[Cybertron Prime: descrito como sem vida]
+ D --> TP[Terra de Transformers Prime: Jasper, Nevada]
+ TP --> JP5[Fortaleza de Jasper: estabelecida no cap 10]
+ JP5 --> HJ5[Hangar de Jaegers e alojamentos]
+ JP5 --- HB
+ JP5 --> CIV5[Proteção civil e continuidade escolar]
+ CIV5 --> UAC5[UAC: infraestrutura fictícia de proteção urbana]
+ JP5 --> FIN5[Apoio financeiro aos jovens: cap 16]
+ JP5 --- FOW5[Agente William Fowler: contato governamental, cap 18]
+ CPR --> IAC5[Arquivos históricos do Conselho de Iacon: mencionados]
+ CPR --> BC5[Base Bastion-Cybertron: 90% concluída no cap 26]
+ BC5 --> START5[Start Inicial de Primus: pendente]
+ BC5 --> MEM5[Backup fictício das memórias dos três Primes: concluído no cap 29]
+ MEM5 --> VR5[V e Ratchet: colaboração técnica]
+ MEM5 --> REST5[Optimus TF Prime: memórias restauradas no cap 33]
+ BC5 --> MED5[Laboratório médico: Orion Pax, caps 31–33]
+ M --> TU5[Terra Unificada: base principal mencionada no cap 33]
+ TU5 --> BTU5[Base da Terra Unificada: acolhimento de June no cap 35]
+ TU5 --> CF5[Cidades flutuantes e forjas automatizadas: cap 37]
+ TU5 --> EN5[Refinarias de Energon]
+ TU5 --> NB5[Neo-Brasil: mencionado no cap 38]
+ D --> COL5[Coalizão multiversal circunstancial: cap 39]
+ COL5 --> IMP5[Imperium da Humanidade]
+ COL5 --> GAL5[Império Galáctico]
+ COL5 --> JEDI5[Jedi e frota rebelde: cap 41]
+ COL5 --> INF5[Infinity: presença no cap 40]
+ GAL5 --> EXE5[Executer: grafia do original, cap 41]
+ COL5 --> RETCOL5[Retorno de delegações aos seus domínios: cap 42]
+ D --> URD5[Urdak / Maykrs: nova ameaça]
+ URD5 --> DAV5[Davoth: derrotado no cap 45]
+ TU5 --> GOD5[Godzilla: guardião natural independente]
+ TU5 --> CITY5[Nova cidade em Nevada: cap 46]
+ CITY5 --> ENG46[Ratchet e V / tecnologia do Sherrodome]
+ TU5 --> EMB5[Embaixada permanente dos Primes]
+ TU5 --> FDG5[Força de Defesa Global]
+ B --> SH6[Fortaleza do Sherrodome: central ativa no arco 06]
+ SH6 --> IA6[IA do Sherrodome]
+ SH6 --> OR6[Hangar orbital mencionado no cap 5]
+ SH6 --> VE6[VEGA: suporte tecnológico]
+ ALFA6 --> PE6[Pelican-01: transporte]
+ ALFA6 --- AV6[C-17 da Força Aérea: transporte circunstancial no cap 9]
+ PE6 --- RES6[Pelicans UNSC / Chinooks / Black Hawks: resgate no cap 8]
+ SF6 --> CIV6[Hospital e evacuação civil: cap 8]
+ SF6 --> GG6[Golden Gate: danificada no cap 8]
+ ALFA6 --> HJ6[Jaeger Hell-Breaker: distinto da nave USC-Hellbreaker]
+ B --> BR6[Equipe Bravo: criada no cap 7]
+ M --> HON6[Honolulu]
+ M --> SF6[São Francisco]
+ M --> NV6[Nevada: segundo MUTO]
+ SH6 --> NAV6[Navio de Operações: nome próprio e capitão pendentes]
+ NAV6 --> MED6[Ala médica e manutenção]
+ D --> MON6[Monarca: pesquisa de Titãs]
+ MON6 --> YUN6[Templo da Mariposa: Yunnan, 2089]
+ MON6 --> ORCA6[ORCA: tecnologia fictícia de comunicação]
+ MON6 --> CB6[Castle Bravo: base subaquática e posto de escuta]
+ MON6 --> ARGO6[ARGO: fortaleza voadora da Monarca]
+ SH6 --> NC6[Nave Capital da Coalizão: transporte e manutenção; nome pendente]
+ NC6 --- ARGO6
+ ALFA6 --- SP6[Spirit of Fire: UNSC, presença no cap 24]
+ MON6 --> P326[Posto 32: Antártida]
+ MON6 --> P566[Posto 56: Isla de Mara]
+ MON6 --> ARQ6[Arquivos nível 5: abertura autorizada no cap 25]
+ M --> TO6[Terra Oca: rede subterrânea ficcional]
+ TO6 --- GOD5
+ MON6 --> P176[17 pontos de contenção revelados no cap 18]
+ MON6 --> EG6[Equipe G]
+ MON6 --- CONF6[Crise de confiança com Coalizão: caps 18–21]
+ YUN6 --- MOT6[Mothra: Titã independente]
+ SH6 --- HK6[Shatterdome Hong Kong: QG da Coalizão no cap 15; equivalência nominal a confirmar]
+ HK6 --> HR6[Hangar de Deslocamento Rápido: base da Coalizão]
+ HK6 --> FB30[Fortaleza Baluarte: antigo Shatterdome, cap 30]
+ FB30 --> PORT30[Porto: presença de frotas americana e russa]
+ FB30 --> COM30[Torres de comunicação quântica interdimensional]
+ FB30 --> DOC30[Docas de manutenção: DEUS IRAE]
+ FB30 --> SAL30[Grande salão: Custodes e reator do Cálice Sagrado]
+ FB30 --> PAT30[Pátio central: logística Autobots]
+ FB30 --> ESC30[Escudos da Fortaleza]
+ FB30 --> DZ32[Doca Subterrânea Zero]
+ FB30 --> SG31[Sala de Guerra Central]
+ FB30 --> TS30[Tumba Silenciosa: mencionada; detalhes pendentes]
+ DZ32 --> BA32[Baluarte-Alpha: Leviatã de Argent / Titan-Class Carrier]
+ BA32 --> ENG32[Projeto UNSC / engenharia Militech / reforço Autobots]
+ BA32 --> J32[Seis Jaegers: Gipsy Danger / Striker Eureka / Crimson Typhoon / Cherno Alpha / Coyote Tango / Tacit Ronin]
+ BA32 --> LAB32[Laboratórios de bioacústica e manutenção]
+ BA32 --- TO6
+ TO6 --> PT32[Portais da Terra Oca: confirmados no cap 32]
+ TO6 --> TEMP32[Templo e cidade submersa de Godzilla]
+ TEMP32 --- MOT6
+ FB30 --> FU37[Extensão estratégica no Monte Fuji: cap 37]
+ FU37 --> BC37[Base de Contenção do Fuji]
+ BC37 --- GOD5
+ FU37 --> TC37[Torre de comando mencionada no epílogo]
+ M --> W37[Wasteland Fallout: santuário dos Titãs]
+ W37 --> ECO37[Novo ecossistema ficcional]
+ W37 --- BM37[Behemoth e Methuselah]
+ M --> BOS37[Boston: encerramento da saga Monstro Zero]
+ M --> SK7[Ilha da Caveira: região isolada no Pacífico Sul]
+ SK7 --- TO6
+ SK7 --- SEN7[Sentinela primata: hipótese de alfa local]
+ B --> PAC7[Fortaleza Baluarte: megaestrutura no Pacífico em 2102; relação com Hong Kong e Fuji pendente]
+ PAC7 --> HANG7[Hangar principal e sala de comando]
+ HANG7 --> VIG7[Vigilante: transporte Classe-Atlas, seis Jaegers]
+ B --> HW7[Hellwalker: Jaeger pessoal de Slayer, 80 metros]
+ SK7 --> VG7[Vale dos Gigantes]
+ VG7 --> BO7[Base temporária da expedição]
+ BO7 --> BA7[Base Avançada Baluarte: em desenvolvimento]
+ BA7 --- VIG7
+ BA7 --- AG7[Aliança Global: EUA e Rússia]
+ SK7 --> IWI7[Comunidade Iwi: autonomia preservada]
+ IWI7 --> VILA7[Vila Sagrada e muralha]
+ VILA7 --> OC7[Barreira mágica de ocultação: Rin e Shirou]
+ SK7 --> CEM7[Cemitério de Ossos: memória dos ancestrais de Kong]
+ BA7 --> HOL7[Centro de comando holográfico]
+ BA7 --> GEO7[Fundação sintética Argent: engenharia ficcional cap 22]
+ B --> NEU7[Comunicação neural Argent e link digital]
+ SK7 --> RU7[Ruínas antigas: evidências de convivência humana com espécie de Kong]
+ SK7 --- KONG7[Kong: guardião independente]
+ B --- SK7
+ SK7 --> ADM7[Território declarado por Slayer cap 27; termos administrativos pendentes]
+ SK7 --> OBS7[Posto de observação permanente: epílogo]
+ OBS7 --- GU7[Guarnição internacional: EUA / Rússia / OTAN]
+ B --> BC7[Base Central: destino da retirada no epílogo; Pacífico confirmado em 2104]
+ BC7 --> INT8[Central de inteligência]
+ BC7 --> SG8[Sala de Guerra: monitoramento global e VEGA]
+ B --> BE8[Bastilha Estelar: supertransporte e fortaleza voadora]
+ BE8 --> EN8[Engenharia: Shirou / Ratchet / Autobots / UNSC]
+ BE8 --> HA8[Hangares, elevadores e centro de comando]
+ B --> PN8[Base Avançada Polo Norte: em desenvolvimento]
+ TO6 --- PN8
+ B --> KEEP8[Slayer’s Keep: Base Avançada na Terra Oca, cap 5]
+ KEEP8 --- TO6
+ B --> NX8[Nexo de Ferro: Quartel-General Central na Terra Oca, cap 11]
+ NX8 --- TO6
+ NX8 --- KEEP8
+ NX8 --> GAIA8[Projeto Coração de Gaia]
+ NX8 --> SA8[Setor Alfa: treinamento]
+ NX8 --> GT8[Garagem dos Titãs: manutenção]
+ NX8 --> JJ8[Jardim de Jia: área protegida]
+ NX8 --> RP8[Rede de portais naturais e artificiais ficcionais]
+ NX8 --> BE8
+ NX8 --> VH8[Vilas e setor habitacional: epílogo]
+ NX8 --> HF9[Horizonte de Ferro: expansão planejada]
+ NX8 --> LX9[Laboratório de Xenobiologia]
+ NX8 --> JM9[Jardim de Meditação]
+ TO6 --> ZM9[Zona Morta: anomalias dimensionais ficcionais]
+ HF9 --- ZM9
+ NX8 --> PF9[Ponte de Ferro: projeto de conexão permanente]
+ PF9 --- ZM9
+ TO6 --> MAL9[Malenka: civilização Iwi na Terra Oca]
+ MAL9 --- NX8
+ MAL9 --> TEM9[Grande Templo de Quartzo]
+ TEM9 --- MOT9[Mothra: retorno confirmado cap 28]
+ RI9 --- SH9[Shimo: libertada cap 29; guardiã territorial cap 31]
+ ZM9 --> PA9[Posto Avançado Alpha: nova denominação cap 32]
+ PA9 --- SL019[Slayer-01: construção iniciada; equivalência pendente]
+ PA9 --- KG9[Kong e Shimo: guardiões]
+ PA9 --> SCI9[Programa de 500 cientistas: chegada confirmada cap 3 arco 10]
+ TO6 --> SOM10[Setor Sombrio]
+ TO6 --> COR10[Grande Cordilheira de Obsidiana]
+ SOM10 --- NK10[Nova Kaon: complexo Decepticon independente, destruído cap 12]
+ IMP10 --> MF10[Mosteiros-fortaleza: estabelecidos cap 23]
+ B --> PF10[Porta de Ferro: estaleiro orbital cap 23]
+ PF10 --> PO10[Portal de Ouro e Aço: entrada oficial Terra Oca]
+ PO10 --- TO6
+ PF10 --> FF10[Frota Fantasma: naves imperiais e fragatas Baluarte]
+ TO6 --> CM10[Cidade Militar: complexo subterrâneo]
+ TO6 --> DAQ10[Dique Alpha: mar interno e infraestrutura naval]
+ TO6 --> SRL10[Setor Residencial e Logístico: metrópole subterrânea]
+ TO6 --> BCE10[Base Ceifadora: centro de comando; relação com Nexus pendente]
+ TO6 --> B010[Bunker 0: refúgio emergencial declarado]
+ B010 --> MOD10[Cidades modulares: capacidade planejada declarada de 2 bilhões]
+ B --- SMC10[Sistema de Mundos Convergentes: não implica soberania]
+ SMC10 --- CY10[Cybertron restaurada]
+ SMC10 --- RS10[Reino das Sombras]
+ SMC10 --- MD10[Mundo das Divindades]
+ SMC10 --- GATE10[Região Especial de Gate]
+ GATE10 --- GIN10[Portal de Ginza em Tóquio: fronteira narrativa final do arco 10]
+ SRL10 --> JH10[Jardins hidropônicos]
+ SRL10 --> CRD10[Centro de Redistribuição: correspondência e suprimentos]
+ SRL10 --> PCV10[Pátios comunitários e moradias]
+ B --> ABC10[Abismo de Contenção]
+ B --> HAB10[Programas habitacionais e médicos: declaração de Ford]
+ B --> CQA10[Computação com tecnologia recuperada da Apex: declaração de Shockwave]
+ CM10 --> OM10[Setor Ômega: Hangar dos Mundos]
+ OM10 --- FF10
+ OM10 --- INFN10[UNSC Infinity: presença confirmada cap 26]
+ OM10 --- BAR10[Barcaças Ultramarines de 10 km]
+ CM10 --> PAT10[Pátio dos Titãs e Jaegers]
+ PAT10 --- DE10[DEUS IRAE: Jaeger pessoal Slayer]
+ CM10 --> ES10[Estaleiro de Shimo]
+ TO6 --> VG10[Vale glacial: repouso de Shimo e instalação científica]
+ VG10 --- SH9
+ TO6 --> REF10[Comunidades de refugiados: existência declarada na entrevista]
+ TO6 --> ECO10[Florestas e fauna preservadas: observação parcial]
+ ZM9 --- SP10[Setor Proibido: antigo domínio de Skar King]
+ TO6 --> TRU10[Torres rúnicas: estabilização sobrenatural declarada]
+ TO6 --> BG10[Bibliotecas genéticas e câmaras de estase: descrição de Ghost]
+ TO6 --> MN10[Montanhas do Norte: natureza selvagem declarada]
+ TO6 --> TH10[Túnel de Hong Kong: patrimônio histórico]
+ TH10 --- TG10[Antigo templo e mosaico de Gojira]
+ B --> GOV10[Protetorado terrestre: caracterização narrativa em 2106]
+ GOV10 --- ONU10[ONU: administração civil segundo Chief]
+ GOV10 --> CT10[Comando Tático: defesa planetária; composição pendente]
+ GOV10 --- COD10[Codex da Baluarte: normas disciplinares declaradas]
+ CM10 --> FK10[Forja de Kratos]
+ CM10 --> OV10[Olho de Vidro: monitoramento ficcional]
+ IMP10 --- MO10[Manto de Ouro: proteção sobrenatural]
+ CS10 --- ATR10[Átrio reaproveitado como centro de comando cap 27; continuidade pendente]
+ PF10 --- IMP10
+ PD10 --- EST10[Conexão imperial estabilizada cap 13]
+ TO6 --> SF10[Setor Fantasma]
+ SF10 --- CC10[Coroa do Caído: complexo Decepticon independente]
+ CC10 --- CS10[Ceifadora Solar: megaestrutura ancestral ficcional]
+ NK10 --- NO10[Nemesis-Oca: nome inicial do projeto]
+ BN9 --> COM10[Câmara de comunicações]
+ BN9 --- PD10[Ponte de Disforia: conexão ficcional]
+ PD10 --- IMP10[Imperium: aliado institucional]
+ IMP10 --- MAR10[Cofres de Marte: instalações do Imperium]
+ BN9 --> DOC9[Docas projetadas por Trapper e Ratchet]
+ BN9 --> SAL9[Salão Central e hangar: celebração caps 32 e 33]
+ SAL9 --> CEU9[Simulação de céu estrelado]
+ BN9 --- GE9
+ MAL9 --- MOT9
+ TO6 --- GE9[Godzilla: forma evoluída, aliado autônomo]
+ P259 --> PD9[Postos 24 e 25: destruídos cap 26]
+ NX8 --- BN9[Base Nexus: nomenclatura a esclarecer]
+ TO6 --> RI9[Reino Inferior: Skar King e Shimo]
+ B --> SUP9[Divisão de Superfície: proteção civil]
+ ZM9 --> P259[Expansão de 25 postos autorizada; conclusão pendente]
+ P259 --> P219[Posto 21: construção iniciada]
+ MT9 --- UM9[Unidade médica móvel]
+ NX8 --> CS9[Cinturão de Segurança: rede de postos 10 a 20]
+ NX8 --> PC9[Pátio Central: reunião das equipes]
+ QS8 --> MT9[Setor de Tratamento de Titãs]
+ MT9 --- TR9[Trapper Beasley: especialista médico ficcional]
+ MON6 --- CNN9[Comunicação pública: entrevista de Ilene na CNN]
+ RP8 --- QS8[QG da superfície: conexão operacional confirmada]
+ BE8 --> CC8[Centro de comando integrado ao Nexo no epílogo]
+ B --> DI8[DIES IRAE: Jaeger sobrenatural de 160 metros]
+ KEEP8 --> INF8[Centro de comando e refeitório]
+ KEEP8 --- EN8
+ TO6 --> AN8[Templo dos Ancestrais e trono da linhagem de Kong]
+ TO6 --> ECO8[Montanhas flutuantes, rios e sol central ficcionais]
+ TO6 --- PS8[Vórtice Polar Sul]
+ AP8 --> HE8[HEAVs: veículos de exploração Terra Oca]
+ B --> EMB8[Emblema: espada cruzando escudo sob círculo de fogo]
+ B --> SON8[Tradutor de Frequência Sônica: tecnologia fictícia]
+ M --> AP8[Apex Cybernetics: antagonista independente]
+ AP8 --> FA8[Baluarte-04: fachada na Antártida, não base legítima]
+ AP8 --> CF8[Célula Fantasma: Pensacola]
+ CF8 --> MG8[Projeto Mechagodzilla]
+ MON6 --> P2368[Posto Avançado 236: cúpula de contenção]
+ SK7 --- P2368
+ AT7 --- BC7
+ SK7 --> MN7[Montanha Negra]
+ CEM7 --> TR7[Túmulo dos Reis]
+ VIG7 --- AT7[Cinco transportes Classe-Atlas presentes no epílogo; nomes pendentes]
+ SK7 --> ECO7[Ecossistema pré-histórico e conexão Terra Oca]
+ B --> SAT7[Satélites e monitoramento global]
+ B --> DN7[Base aérea da Coalizão em Da Nang]
+ B --> CAT7[Cat Ba: território de preservação]
+ MON6 --> DC7[Arquivos centrais em Washington DC]
+ MON6 --> LIN7[Laboratórios de Biologia de San Lin]
+ SF6 --> EST6[Estádio de refugiados: cap 12]
+ B --> CR6[Cronologia: Fenda 2030 segundo Slayer / São Francisco 2084 / Yunnan 2089]
+ ALFA6 --> DEUS6[DEUS IRAE: mencionado em 2089; vínculo com Hell-Breaker incerto]
+ MON6 --- MAR6[Marinha dos EUA: jurisdição anunciada por Stenz]
+ M --> JAN6[Janjira]
+ B --> ALFA6[ALFA TIME: equipe estabelecida no arco 06]
+ BTU5 --> FEST5[Celebração de humanos e Autobots: cap 46]
+ COL5 --> HEL5[Helldivers: convocados]
+ COL5 --> T05[Terra-0: NATO, EUA e Rússia no contexto ficcional]
+ COL5 --> AD5[Argent D'Nur]
+ BC5 --- BTU5
+ D --> TRUCE5[Trégua com Decepticons TF Prime: cap 29; rompida nos caps 33–34]
+ TRUCE5 --> UNI
+ UNI --> DORM5[Unicron: dormência confirmada no cap 31]
+ BC5 --> PC5[Poço das Centelhas / núcleo de Primus]
+ BC5 --> ENG5[Engenheiros UAC e UNSC]
+ CPR --> KA5[Kaon: infraestrutura industrial disputada]
+ TP --> NE5[Nemesis: nave Decepticon]
+ TP --> UNI[Unicron: entidade ligada ao planeta]
+ INST --> PAI[Shaun / Pai: autoridade observada]
+ DC --> MCD[McDonough: prefeito]
+ AB --> VR[V e Rin: colaboração científica]
+ BOS --> DC[Diamond City]
+ BOS --> VA[Vault 111 / Sanctuary Hills]
+ DC --> NV4[Nick Valentine: detetive]
+ M --> NV[New Vegas: autoridade de Sr. House]
+ NV --> LK[Lucky 38]
+ D --> BR[Brainiac: antagonista identificado]
+ D --> GM[G-Man: vínculo indefinido]
+ D --> GF[Gordon Freeman: colaboração observada]
+ T --> SAT[Mapeamento orbital: UAC / PPDC / Arasaka]
+ M --> CO[Commonwealth]
+ AR --> CN[Cavaleiros da Noite]
+ CN --> ST[Artoria e Shirou]
+ CN --> RA[Rin e Archer: ingresso confirmado no capítulo 39]
+ D --> GI[Gilgamesh: aliança formalizada; Guardião do Graal e Executor]
+ GR --> PM[Palácio da Matriz: localização do Graal]
+ PO --> CT[Portal de Contenção Interdimensional: capítulo 36]
+ AL --> AS
+ AL --> MI
+ B --> MED[Área médica: Gottlieb e engenheiros PPDC]
+ B --> WR[War Room: conselho de liderança]
+ AS --> SA[Saburo: colaboração com Bastion]
+ NY --> LC[Liberty City: região interna]
+ LC --> MP[O Poço: mercado informal multiversal]
+ T --> RE[Relic de Segunda Geração: V]
+ PO --> LC
+ B -.-> E[Evento histórico: propostas]
+ E --> Q[27 quarteirões]
+ E --> EX[Exposições e cultura]
+ E --> I[Portais Infinity e Terra Oca: a confirmar]
+ E --> CV[Moradores e memória local]
+```
+
+Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
+
+### Arco 03 — oitava passagem (linhas 1261–1440)
+
+Final do capítulo 22, capítulos 23–24 e início do 25. Saburo fornece a V o Relic de Segunda Geração e passa a colaborar como estrategista da Bastion. Liberty City é descrita como região interna de Night City; O Poço evidencia circulação informal de bens de vários universos e conflitos éticos sobre a autonomia dos Servos. O portal BMRR-NC demonstra conexão com Liberty City. Myers é encontrada viva, mas o desfecho do resgate permanece pendente. A cronologia da queda presidencial merece conferência: capítulo 22 relata a queda e capítulo 24 a apresenta em andamento. Para o evento, propor pavilhão de história econômica e intercâmbio cultural legal, exposição fictícia do Relic e eventual recepção diplomática da NUSA, condicionada aos desfechos. Diagrama mestre atualizado para 1.1. Próxima linha: 1441. Nenhum original alterado.
+
+### Arco 03 — nona passagem (linhas 1441–1620)
+
+Final do capítulo 25, capítulos 26–28 e início do 29. Resgate de Myers confirmado; capítulo 26 a situa na Fortaleza Baluarte. A BOA Ninho do Metrô é estabelecida em Liberty City, distinta do Ninho do Fantasma, com conexão dimensional temporária descrita no capítulo 26. V demonstra preocupação pessoal com Songbird, que relata condição neural semelhante à dele. Frank Radebaugh é identificado como ex-general da Militech e antagonista local; não confundir sua facção com toda a corporação. A Quimera é introduzida como ameaça fictícia ao Argent, sem detalhamento operacional neste planejamento. Continuidade: localização de Songbird muda entre capítulos 28 e 29; a relação entre os locais ainda não é esclarecida. Aplicação ao evento: memória da cooperação entre regiões, exposição histórica das bases e portais, possível recepção da NUSA e homenagem às equipes de resgate, condicionadas à cronologia posterior. Diagrama mestre 1.2. Próxima linha 1621. Nenhum original alterado.
+
+### Arco 03 — décima passagem (linhas 1621–1800)
+
+Final do capítulo 29, capítulos 30–31 e início do 32. Songbird é resgatada e encaminhada à área médica da Fortaleza, com Gottlieb, engenheiros da PPDC e Shirou; cura definitiva não confirmada. Radebaugh é derrotado. Myers é recebida em ala segura. Reunião no War Room reúne Slayer, Pentecost, Mako, Chief e Saburo, sem implicar composição permanente de conselho. Saburo propõe Hanako como sucessora e aliança com Arasaka e Militech, oferecendo capital, logística e infraestrutura; Chief manifesta desconfiança e Slayer autoriza a proposta. Hanako chega à Fortaleza no capítulo 32; sucessão e alianças ainda não consumadas no trecho. Aplicação ao evento: possíveis delegações corporativas, exposição de infraestrutura civil e logística, reconhecimento da equipe médica, diálogos sobre confiança e governança. Não presumir patrocínio ou alianças finais. Diagrama mestre 1.3. Próxima linha 1801. Nenhum original alterado.
+
+### Arco 03 — décima primeira passagem (linhas 1801–1980)
+
+Final do capítulo 32, capítulos 33–34 e início do 35. Hanako assume como CEO interina da Arasaka, Yorinobu permanece sob custódia e Militech formaliza aliança com Bastion. Capítulo 34 descreve NUSA e PPDC como responsáveis pela lei e ordem, Arasaka e Militech pelo capital, logística e infraestrutura, Bastion pela defesa. Capítulo 35 atribui ao Ninho do Fantasma função logística, ao Ninho do Metrô monitoramento e à Fortaleza comando. Songbird tem condição neural estabilizada, sem confirmação de recuperação integral. Newton aparece como colaborador de Luthor; a transição desde o arco 02 permanece a verificar. Aplicação ao evento: delegações institucionais, exposição da história econômica e logística, reconhecimento de equipes científicas e culturais, sem presumir patrocínio efetivo ou situação final no arco 25. Diagrama mestre 1.4. Próxima linha 1981. Nenhum original alterado.
+
+### Arco 03 — décima segunda passagem (linhas 1981–2160)
+
+Final do capítulo 35, capítulos 36–37 e início do 38. A morte de Newton é relatada por Price; Luthor é capturado e exilado por decisão do Slayer. Surge o Portal de Contenção Interdimensional, distinto dos portais de transporte. Pentecost confirma cooperação corporativa e negociações de Myers. A missão original do Graal é retomada, com selamento ainda pendente. No capítulo 38, V e Jackie são nomeados Oficiais-Chefe de Night City, responsáveis por supervisionar Arasaka e Militech. A nomeação amplia a governança regional e valoriza conhecimento local. Continuidade: capítulo 37 descreve a partida da equipe, enquanto 38 retorna ao momento anterior à reativação do portal; verificar sequência. Aplicação ao evento: V e Jackie como possíveis representantes regionais, exposição histórica dos portais de transporte, diálogos sobre governança e responsabilidade institucional. Não presumir permanência dos cargos até arco 25. Diagrama mestre 1.5; próxima linha 2161. Nenhum original alterado.
+
+### Arco 03 — décima terceira passagem (linhas 2161–2340)
+
+Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o objetivo: preservar o Graal sob controle da Baluarte como fonte de energia mágica, designando Rin para sua custódia; implementação ainda pendente. Rin e Archer aceitam ingressar nos Cavaleiros da Noite, juntando-se a Artoria e Shirou. Artoria reafirma voluntariamente seu vínculo com Shirou por propósito. Palácio da Matriz identificado como localização do Graal; Kirei Kotomine e Gilgamesh são obstáculos narrativos. Slayer pretende obter a aliança de Gilgamesh, ainda não realizada. V e Jackie aparecem como observadores e apoio regional, mas a presença de V em diferentes cenas merece conferência. Para o evento: galeria de ciência e magia, reconhecimento dos quatro Cavaleiros, demonstrações fictícias de energia e debate sobre responsabilidade na custódia de artefatos. Não tratar Graal como reator operacional nem Gilgamesh como aliado confirmado. Diagrama mestre 1.6; próxima linha 2341. Nenhum original alterado.
+
+### Arco 03 — décima quarta passagem (linhas 2341–2520)
+
+Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
+
+## 14. Diagrama de comando das equipes — versão 6.5
+
+Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
+
+```mermaid
+flowchart TD
+ S[Slayer: autoridade central] --> B[Task Force Bastion]
+ B --> C[Cavaleiros da Noite]
+ C --> A[Artoria: liderança em missão, cap 41]
+ C --> SH[Shirou: coordenação e forja]
+ C --> R[Rin: pesquisa e custódia designada]
+ C --> AR[Archer: integrante]
+ B --> G[Gilgamesh: Guardião do Graal e Executor, cap 44]
+ B --- T[141: cooperação]
+ T --> P[Capitão Price: liderança a confirmar formalmente]
+ T --> GH[Ghost: integrante]
+ S --> N[Night City: autoridade regional, cap 38]
+ N --> V[V: Oficial-Chefe]
+ N --> J[Jackie: Oficial-Chefe]
+ B --- U[UNSC: liderança institucional a verificar]
+ B --> FW[Equipe de missão Fallout: capítulo 45]
+ FW --> FP[Master Chief e Price: liderança conjunta da missão]
+ FW --> SL[Slayer: presença confirmada no arco 04]
+ B --- IA4[Irmandade de Aço: organização externa]
+ IA4 --> LY[Ancião Owyn Lyons: autoridade local]
+ IA4 --> SA4[Sarah Lyons: Sentinela e liderança regional em missão]
+ SA4 --> DA[Paladino Danse: líder de equipe no cap 13]
+ SA4 --> CIV[Responsabilidade pela proteção civil no cap 17]
+ B --> CT4[V e Rin: coordenação técnica conjunta, cap 19]
+ B --- IN4[Instituto: organização externa]
+ IN4 --> SH4[Shaun / Pai: autoridade anterior; reunido à família]
+ IN4 --> AD4[Irmandade e Sobrevivente: responsabilidade atribuída no cap 20]
+ AD4 --> SA4
+ B --> AK4[Ark-Vanguard: iniciativa anunciada por Slayer]
+ AK4 --- AUT
+ AK4 --> HB5[Hellbreaker: Slayer na cadeira de comando; capitão formal pendente]
+ AK4 --> PEN5[Stacker Pentecost: coordenação dos pilotos de Jaegers]
+ B --> COORD5[Coordenação circunstancial no cap 19]
+ COORD5 --> PG5[Price e Ghost: liderança conjunta de missão]
+ COORD5 --> MGC5[Slayer, Chief, Dante e Vergil: liderança conjunta de missão]
+ COORD5 --> PR3[Três Optimus: comandantes identificados]
+ PR3 --> CON5[Conselho dos Primes: coordenação conjunta no cap 23]
+ CON5 --> DEF5[Optimus Bayverse: estratégia de defesa planetária, cap 32]
+ CON5 --> REC5[Optimus WFC: liderança da reconstrução, cap 32]
+ CON5 --> RET5[Optimus TF Prime: retorna no cap 33; redistribuição de cargos a confirmar]
+ CON5 --> DEF35[Primes: coordenação conjunta de defesa no cap 35]
+ B --> CH35[Master Chief: responsabilidade de defesa em missão no cap 35]
+ CH35 --> CG5[Coordenação global com Optimus Bayverse e WFC no cap 38]
+ B --- FDGC5[Força de Defesa Global: comando permanente não identificado]
+ FDGC5 --- MC46[Master Chief: treinamento]
+ FDGC5 --- NAT46[NATO / EUA / Rússia]
+ CON5 --> EMB46[Embaixada permanente: cap 46]
+ S --> AL6[ALFA TIME: comando explícito de Slayer no cap 3]
+ AL6 --> MC6[Master Chief: núcleo tático]
+ MC6 --- ISA6[Isaac Clarke: resgate cap 29 e engenharia fictícia caps 31–34; equipe permanente incerta]
+ MC6 --> SP32[Coordenação dos Spartans a bordo no cap 32]
+ S --> BAC32[Baluarte-Alpha: Slayer ocupa posto central; capitão permanente não identificado]
+ BAC32 --- MONC6
+ BAC32 --- J632[Seis Jaegers originais no cap 32: pilotos adicionais pendentes]
+ S --- GOD34[Godzilla: reconhecimento mútuo no cap 34, sem subordinação]
+ GOD34 --- MOTH34[Mothra: vínculo simbiótico; sacrifício no cap 36]
+ S --> SEG37[Coalizão: autoridade máxima sobre segurança planetária segundo epílogo]
+ B --> SER37[Ishiro Serizawa: principal consultor científico no cap 37]
+ B --> SKY7[Sky Devils: unidade da Coalizão]
+ SKY7 --> PACK7[Tenente-coronel Preston Packard: comandante]
+ PACK7 --> CHAP7[Major Jack Chapman: braço direito; vice formal pendente]
+ PACK7 --> COLE7[Capitão Earl Cole]
+ S --> EXP7[Expedição Ilha da Caveira: coordenação geral circunstancial]
+ EXP7 --- PACK7
+ EXP7 --- AL6
+ EXP7 --- BRAV6
+ EXP7 --> PR7[Price: organização da base temporária e logística]
+ EXP7 --> OP7[Optimus Transformers Prime: comando circunstancial da Base Avançada cap 17]
+ OP7 --- RAT7[Ratchet: variante não explicitada]
+ EXP7 --> TER7[Slayer e Chief: liderança conjunta da expedição terrestre]
+ TER7 --- OB7[Optimus Bayverse e Bumblebee]
+ TER7 --- TF6
+ TER7 --- BRAV6
+ BRAV6 --- ARMA7[Soldados ARMA: presença coletiva no cap 17]
+ EXP7 --- MARLOW7[Hank Marlow: intermediário com Iwi, não subordinado confirmado]
+ RANDA7 --- CIENT7[Brooks e San Lin: coordenação científica]
+ PACK7 --> MIX7[Equipe mista circunstancial Sky Devils e Bravo: cap 21]
+ PACK7 --- T67[Time 6: recebe ordens de Packard; composição e comando permanente pendentes]
+ OP7 --> AER7[Coordenação circunstancial de unidades aéreas cap 24]
+ EXP7 --> LOG7[Jack Cooper e Ratchet: logística final no epílogo]
+ KG7 --- ADMKG7[Guarda territorial da Ilha da Caveira declarada cap 27]
+ B --> GUI7[Guarnição internacional permanente da Ilha da Caveira]
+ GUI7 --- NATO7[Comandante OTAN não nomeado; alcance da autoridade pendente]
+ GUI7 --- USG7[Contingente americano]
+ GUI7 --- RUG7[Contingente russo]
+ GUI7 --- OTG7[Contingente OTAN]
+ PR7 --- NATO7
+ GUI7 --- KG7
+ S --> MOB8[Mobilização circunstancial cap 2: Chief ALFA e Price Bravo]
+ MOB8 --- AL6
+ MOB8 --- BRAV6
+ BRAV6 --> DUP8[Comando conjunto Price e Ford Brody confirmado no cap 4 do arco 08; permanência e vice pendentes]
+ DUP8 --- FOR6
+ DUP8 --- PR7
+ BRAV6 --- GH8[Ghost: colaboração na operação; dupla filiação permanente não demonstrada]
+ AL6 --- GOTT8[Hermann Gottlieb: análise científica]
+ B --- ENG8[Shirou / Ratchet / Autobots / UNSC: engenharia Bastilha Estelar]
+ S --- BECO8[Bastilha Estelar: capitão permanente desconhecido]
+ S --> KEEPC8[Slayer’s Keep: comando geral; comandante local permanente pendente]
+ KEEPC8 --- VINT8
+ S --> NXC8[Nexo de Ferro: fundação e comando geral]
+ NXC8 --> SAC8[Setor Alfa: treinamento por Chief e Price]
+ NXC8 --> RIN8[Rin Tohsaka: liderança dos magos na construção]
+ NXC8 --- PES8[Gordon Freeman e Hermann Gottlieb: pesquisa de portais]
+ NXC8 --- KG7
+ KG7 --- KPOS8[Rei da Terra Oca, guardião do portal e braço direito de Slayer: cap 11; patente formal não indicada]
+ NXC8 --- MONRES8[Jia e sobreviventes da Monarca: residentes protegidos]
+ BRAV6 --> RH9[Russell Hampton: integrante confirmado no cap 8; cargo interno pendente]
+ BRAV6 --> SF479[Sam Fisher e Agente 47: liderança circunstancial cap 10; não substitui comando permanente]
+ AL6 --> CHIEF9[Master Chief: liderança explícita da ALFA cap 22; reconfirmada caps 26 e 27]
+ BRAV6 --- PR26[Price: coordenação circunstancial cap 26]
+ CHIEF9 --- AER9[Coordenação aérea circunstancial cap 27]
+ IWI9 --- MOTC9[Mothra: aliada autônoma, retorno cap 28]
+ S --- SHC9[Shimo: guardiã territorial junto de Kong cap 31; sem patente formal]
+ SHC9 --- KG7
+ MOTC9 --- MALC9[Malenka: proteção de Mothra]
+ S --- GDC9[Godzilla: guardião do portal principal da Nexus]
+ B --- OPBV9[Optimus Bayverse: presença confirmada cap 33]
+ OPBV9 --- OPRO9[Optimus Despertar das Feras: recém-chegado, liderança de seu grupo; integração pendente]
+ S --- EMP10[Imperador da Humanidade: cooperação institucional e estada duradoura decretada cap 13]
+ S --- TRI10[Aliança dos três líderes: objetivos comuns, não subordinação cap 31]
+ TRI10 --- EMP10
+ TRI10 --- OPBV9
+ TRI10 --- CUPOP10[Conselho dos Últimos: denominação popular, não órgão formal]
+ CUPOP10 --- KR10
+ VINT8 --- PUB10[Filtragem de perguntas públicas cap 33]
+ RIN8 --- AGUA10[Artoria e Shirou: preservação das fontes segundo Rin]
+ MEC9 --- TOK10[Proteção de Tóquio cap 35; comando permanente pendente ao fim do arco 10]
+ BRAV6 --- CIV10[Colaboração comunitária com civis cap 31]
+ BRAV6 --- FOR6
+ CHAR9 --- RB10[Raleigh Becket: entrevista via rádio Charlie; filiação não comprovada]
+ CHAR9 --- CA10[Participação aérea confirmada cap 10; comando pendente]
+ CHAR9 --> LOGC10[Transporte, mobilização e suprimentos: entrevista cap 28]
+ CHAR9 --- PR7
+ IWI9 --- CONI10[Iwi: consultores e guardiões espirituais, segundo Slayer]
+ CV10 --- ENT10[Entrevista: Slayer, Optimus, Imperador, Chief, Price e Shockwave]
+ CV10 --- GNN10[GNN: emissora identificada na entrevista]
+ AL6 --- GP10[Ghost e Price: identificados com ALFA caps 29 e 30; transferência permanente pendente]
+ CHIEF9 --- CTCO10[Comando Tático: autoridade estratégica declarada; composição formal pendente]
+ VINT8 --- FAU10[Monitoramento científico da fauna: declaração de V]
+ PR7 --- CODC10[Codex: julgamento disciplinar pelos comandantes segundo Price]
+ CHIEF9 --- TIT10
+ FALL10[The Fallen: autoridade reconhecida por Megatron Bayverse] --- MB10[Megatron Bayverse: líder Decepticon]
+ MB10 --- ST10[Starscream: general]
+ MB10 --- SW10[Shockwave: antigo especialista Decepticon]
+ SW10 --> SWL10[Magos Logístico: colaboração supervisionada cap 23]
+ MEC10 --- SWL10
+ S --- SWL10
+ S --- PFC10[Porta de Ferro: supervisão geral; comandante permanente pendente]
+ PFC10 --- SWL10
+ S --- KR10[Kratos: instrutor e supervisor da forja]
+ KR10 --- DA10[Dante: colaboração na instrução]
+ KR10 --- AL6
+ KR10 --- UL10
+ KR10 --- OD10[ODSTs: comando permanente pendente]
+ S --- SJ10[Sung Jin-Woo: Exército das Sombras]
+ ILE8 --- CV10[Cassandra Vance: jornalista independente]
+ SWL10 --- MIL10[Militech: colaboração de engenharia]
+ CHIEF9 --- INFC10[Infinity: acompanhamento técnico; capitão não identificado]
+ EMP10 --- CAD10[8º de Cadia: contingente imperial aliado; comandante desconhecido]
+ EMP10 --- PRIN10[Princeps Magnificat Bellum: nome desconhecido]
+ AL6 --- TF1810[Price, Ghost, Soap e Gaz: atuação conjunta cap 18; transferência permanente não demonstrada]
+ CHIEF9 --- INF10[Liderança circunstancial da infantaria cap 18]
+ EMP10 --> GUI10[Roboute Guilliman: Primarca dos Ultramarines]
+ GUI10 --> UL10[Ultramarines]
+ UL10 --> TIT10[Capitão Titus: comando de sua unidade]
+ UL10 --- CAP10[Capelão não nomeado]
+ EMP10 --- MEC10[Adeptus Mechanicus: contingente aliado]
+ MEC10 --> CHEN10[Magos Chen Phi-B: líder do contingente cap 5]
+ EMP10 --- CUS10[Custodes: comandante local pendente]
+ CHEN10 --- TRC9
+ CHEN10 --- XEN9
+ SF479 --- PR7
+ B --> CHAR9[Equipes Charlie: segurança; comandante e membros pendentes]
+ B --> SUPC9[Divisão de Superfície: comandante pendente]
+ JIA8 --- IWI9[Rainha e Líder Iwi: autoridades locais de Malenka; relação hierárquica pendente]
+ SF479 --- SAM6
+ SF479 --- AG6
+ ILE8 --- XEN9[Pesquisa xenobiológica: Ilene, Ratchet e Gordon Freeman]
+ TRC9 --- MEDM9[Coordenação médica móvel]
+ KG7 --- JIA8
+ ILE8 --- TRC9[Trapper Beasley: coordenação do atendimento de Kong]
+ ILE8 --- BH9[Bernie Hayes: colaborador; cargo permanente pendente]
+ ILE8 --- AW9[Anthony Brandon Wong: apresentador CNN independente]
+ NXC8 --- MEC9[Divisão mecanizada: Optimus, Bumblebee e BT-7274 presentes; comando formal pendente]
+ NXC8 --- OP8
+ S --> DIC8[DIES IRAE: fusão neural com Slayer e suporte VEGA]
+ AL6 --- OP8[Optimus: líder dos Autobots; variante não identificada]
+ OP8 --> BBR8[Bumblebee e Ratchet: colaboradores]
+ S --- JIA8
+ JIA8 --- MEM8[Pingente da Baluarte e recuperação anterior relatada no cap 8]
+ B --- VINT8[V: investigação tecnológica]
+ B --- MAD8[Madison Russell: colaboração independente]
+ MONC6 --- ILE8[Ilene Andrews: pesquisadora]
+ MONC6 --- NAT8[Nathan Lind: geólogo e ex-cartógrafo]
+ KG7 --- JIA8[Jia: interlocutora por sinais]
+ REN8[Ren Serizawa: coordenação Apex] --- MAIA8[Maia Simmons: executiva Apex]
+ MIX7 --- BRAV6
+ EXP7 --- HAY7[Samuel Hayden: colaboração de engenharia remota cap 22; cargo permanente pendente]
+ EXP7 --- MARLOW7
+ S --> JA21[Coordenação circunstancial dos Jaegers cap 21]
+ EXP7 --- RANDA7
+ S --- KG7[Kong: aliado independente]
+ EXP7 --- PIL7[Vigilante: piloto UNSC não nomeado]
+ MONC6 --- RANDA7[Bill Randa: organizador da expedição]
+ RANDA7 --- CONR7[James Conrad: rastreador, ex-capitão SAS]
+ RANDA7 --- WEAV7[Mason Weaver: fotógrafa independente]
+ RANDA7 --- BROOK6
+ RANDA7 --- SAN7[San Lin: bióloga]
+ S --- RANDA7
+ BRAV6 --- SPB7[Spartans da Equipe Bravo mencionados no cap 7; composição a esclarecer]
+ GOD34 --- TIT37[Titãs: autoridade natural de Godzilla, independente da Coalizão]
+ S --- ST30[Stenz aceita jurisdição na crise; permanência não demonstrada]
+ AL6 --- MARK6[Mark Russell: consultor ouvido por Slayer no cap 27]
+ B --- CUS30[Custodes: guarda do grande salão; comandante local desconhecido]
+ AUT6 --> LOG30[Autobots: coordenação logística no cap 30]
+ AL6 --> TIT6[Capitão Titus e Ultramarines]
+ AL6 --> CH16[Master Chief: coordenação circunstancial anunciada no cap 16]
+ AL6 --- MONC6[Comitiva Monarca: Serizawa / Graham / Coleman no cap 17]
+ MONC6 --- RUS6[Emma e Mark Russell: especialistas ORCA]
+ MONC6 --- FOS6[Coronel Foster: comando local da Equipe G no cap 20]
+ FOS6 --> BAR6[Barnes]
+ FOS6 --> MARZ6[Martinez]
+ MONC6 --- RICK6[Rick Stanton: colaboração científica; filiação à Equipe G não confirmada]
+ BRAV6 --> CONT6[Agente 47 e Sam Fisher: presença confirmada em 2089]
+ AL6 --> MAG6[Shirou / Saber / Rin / Archer]
+ AL6 --> DV6[Dante / Vergil]
+ AL6 --> AUT6[Optimus Bayverse / Bumblebee]
+ AL6 --> J6[Cinco Jaegers: Gipsy Danger unidade líder]
+ AL6 --> TF6[141: Price / Ghost / Soap]
+ TF6 --> GS6[Ghost e Soap: liderança circunstancial de resgate no cap 7]
+ S --> BRAV6[Bravo: fundada por Slayer; comandante e vice não confirmados]
+ BRAV6 --> BK6[Ben Kerry]
+ BRAV6 --> DA6[David Armstrong]
+ BRAV6 --> VT6[Victor Troska]
+ BRAV6 --> AG6[Agente 47]
+ BRAV6 --> SAM6[Sam Fisher]
+ BRAV6 --> FOR6[Ford Brody: liderança circunstancial no cap 9]
+ BRAV6 --- MH6[Sargento Morales e Capitão Hampton: liderança conjunta de contingente no cap 9; filiação permanente incerta]
+ J6 --> SA6[Sasha Kaidonovsky: piloto de Cherno Alpha no cap 10]
+ J6 --> RB6[Raleigh Becket: piloto Gipsy Danger no cap 24]
+ AL6 --- SPFC6[Spirit of Fire: comandante não nomeado]
+ MONC6 --- CHEN6[Dra. Chen: pesquisa histórica]
+ MONC6 --- BROOK6[Dr. Brooks: hipótese Terra Oca]
+ AL6 --- GF6[G-Man / Gordon Freeman]
+ AL6 --> RF6[Reforços: Cooper / BT-7274 / Kratos / Gilgamesh]
+ AL6 --> VR6[V e Ratchet: suporte]
+ AL6 --- US6[Marinha EUA: almirante William Stenz]
+ B --- COAL5[Coalizão circunstancial do cap 39]
+ COAL5 --> IMPER5[Imperador da Humanidade: autoridade identificada]
+ COAL5 --> NATO5[NATO: general sem nome]
+ COAL5 --> OUT5[Helldivers: líder presente, nome não informado]
+ COAL5 --> HOOD5[Lord Hood: coordenação UNSC no cap 40]
+ COAL5 --> TARK5[Tarkin: coordenação imperial no cap 40]
+ TARK5 --- VADER5[Darth Vader: esquadrão pessoal mencionado]
+ COAL5 --> LUKE5[Luke Skywalker: liderança Jedi no cap 41]
+ COAL5 --> ADCO5[Cavaleiros da Noite / Sentinelas: comando específico a confirmar]
+ B --> CIV35[Ratchet e V: acolhimento de June Darby no cap 35]
+ B --> BCMD5[Base Bastion-Cybertron: comando permanente a confirmar]
+ BCMD5 --> ENGCO5[UAC e UNSC: construção conjunta]
+ BCMD5 --> RWE5[Ratchet e engenheiros de Wheeljack: coordenação técnica no cap 25; variante a confirmar]
+ COORD5 --> MAG5[Saber, Shirou, Rin e Archer: apoio mágico]
+ AK4 --> LOG5[Price e V: logística dos hangares]
+ AUT --> WFC5[Autobots WFC: grupo distinto]
+ WFC5 --> OP5[Optimus Prime WFC: líder]
+ WFC5 --> BW5[Bumblebee WFC]
+ WFC5 --> RW5[Ratchet WFC]
+ B --- PRIME5[Equipe Prime: cooperação inicial]
+ PRIME5 --> OPTP[Optimus Prime TF Prime: líder]
+ PRIME5 --> ARC5[Arcee: liderança circunstancial no cap 9]
+ PRIME5 --> BEE5[Bumblebee TF Prime]
+ PRIME5 --> BUL5[Bulkhead TF Prime]
+ PRIME5 --> RTP5[Ratchet TF Prime: especialista]
+ PRIME5 --- FOWC5[William Fowler: interlocutor governamental]
+ ARC5 --- JACK5[Jack Darby: protegido]
+ BEE5 --- RAF5[Rafael Esquivel: protegido]
+ BUL5 --- MIKO5[Miko Nakadai: protegida]
+ PRIME5 --- TBP5[Task Force Bastion: cooperação na proteção civil]
+ TBP5 --- SUP5[Força de suporte: jovens mencionados no cap 16; estrutura formal indefinida]
+ SUP5 --- JACK5
+ SUP5 --- RAF5
+ SUP5 --- MIKO5
+ PRIME5 --> CLI5[Cliffjumper: falecido]
+ DEC5 --- DECP5[Decepticons TF Prime: grupo distinto]
+ DECP5 --> MGP5[Megatron TF Prime: morte no cap 41]
+ DECP5 --> SSP5[Starscream TF Prime: rendição no cap 41; isolamento lunar no cap 42]
+ DECP5 --> SHP5[Shockwave TF Prime: pesquisa sob custódia nos caps 42–43]
+ DECP5 --- TR5[Trégua circunstancial com Baluarte no cap 29]
+ DECP5 --> SWP5[Soundwave TF Prime: integrante]
+ DECP5 --> BD5[Breakdown]
+ DECP5 --> KO5[Knock Out: emissário no cap 27]
+ B --- DEC5[Decepticons WFC: organização externa]
+ DEC5 --> SS5[Starscream: afastado do comando no cap 5]
+ DEC5 --> MG5[Megatron WFC: reassume liderança no cap 5]
+ AK4 --- U
+ SA4 --> LP[Lyon's Pride: esquadrão enviado]
+ DA --> SV[Sobrevivente Único: recruta sob tutela]
+ FW --> FV[Ghost e V: integrantes]
+ FW --> FA[Rin e Archer: apoio técnico e mágico]
+ B --- L[Liga da Justiça: cooperação]
+ L --> SUP[Superman: liderança explícita no capítulo 3 do arco 04]
+ L --> BAT[Batman: coordenação em missão]
+ L --> WW[Mulher Maravilha: integrante]
+ B --- AUT[Autobots]
+ AUT --> OPT[Optimus Prime: líder]
+ AUT --> IR[Ironhide]
+ AUT --> BB[Bumblebee]
+ AUT --> RAT[Ratchet]
+ B --> RRC[Raven Rock: V no cap 7; Owyn Lyons responsável temporário no cap 11]
+ RRC --> LAB4[Gordon Freeman e Ratchet: colaboração técnica]
+ B --- DMC[Grupo Dante / Vergil / Nero: liderança não confirmada]
+ B --- OD[ODST: comandante não identificado]
+ B --- BT4[Jack Cooper e BT-7274: dupla piloto-Titã]
+ B --- AV[Vingadores: liderança a verificar]
+ B --- EI[Esquadrão Imortal: liderança a verificar]
+```
+
+Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
+
+### Arco 03 — décima quinta passagem e síntese final (linha 2521 até o fim)
+
+Capítulo 45 concluído. Rede Argent-Mágica de detecção global implementada com colaboração Arasaka e Militech e supervisão regional de V e Jackie. Capital Wasteland e Commonwealth são introduzidos como próximos cenários. Master Chief e Capitão Price recebem liderança conjunta da missão Fallout; Ghost e V integram a equipe, Rin e Archer oferecem apoio técnico e mágico. Isso não estabelece liderança institucional permanente da UNSC ou da Bastion. Para o evento: galeria de história dimensional, cooperação científica e representação cultural das regiões, condicionadas aos arcos seguintes. Arco 03 revisado editorialmente em 45 capítulos; 3/25 arcos revisados, próximo arco 04. Diagrama mestre 1.8 e comando 1.1. Nenhum original alterado.
+
+## 15. Diário de leitura — Arco 04: Ruptura Dimensional
+
+### Primeira passagem (linhas 1–180)
+
+Capítulos 1–2 e início do 3. Capital Wasteland recebe designação Setor de Resposta 0-4; observatório funciona como base provisória. Mapeamento orbital combina recursos UAC, PPDC, Arasaka e conhecimento de Rin; expansão geográfica observada em tempo real. Owyn Lyons exerce autoridade sobre a Irmandade de Aço e determina contato diplomático; Paladino Danse identificado, sem cargo superior inferido. Price e Chief mantêm liderança de missão, Slayer participa diretamente. Artoria aparece no capítulo 1 apesar de ausente da lista inicial: registrar lacuna, não corrigir. Jack Cooper e BT-7274 aparecem no início do capítulo 3; vínculo piloto-Titã confirmado, adesão à Baluarte pendente. Para o evento: exposição de cartografia dimensional, história da Wasteland e diálogo entre representantes locais, sem presumir aliança formal. Diagramas mestre 1.9 e comando 1.2. Próxima linha 181. Nenhum original alterado.
+
+### Arco 04 — segunda passagem (linhas 181–360)
+
+Continuação do capítulo 3, capítulos 4–5 e parte do 6. Superman é explicitamente apresentado liderando a Liga da Justiça original; Batman exerce coordenação circunstancial. Optimus lidera Autobots e prioriza civis. Dante, Vergil e Nero aparecem juntos, sem liderança formal confirmada. Gordon Freeman comunica-se sobretudo por gestos; G-Man é enigmático e seu vínculo permanece indefinido. Jack Cooper e BT cooperam com os demais; ODST presente, comandante não identificado. Lyons mantém autoridade local. Raven Rock é instalação associada à Enclave e LexCorp; situação final pendente. A narrativa menciona atividades remanescentes de Luthor após seu exílio no arco 03: distinguir legado de presença pessoal, a verificar. Aplicação ao evento: representantes das equipes, diálogos coerentes com personalidade, exposições culturais e tecnológicas. Diagramas mestre 2.0 e comando 1.3. Próxima linha 361. Nenhum original alterado.
+
+### Arco 04 — terceira passagem (linhas 361–540)
+
+Final do capítulo 6, capítulos 7–9 e parte do 10. Raven Rock passa de instalação Enclave/LexCorp a Base de Resposta Multiversal 01. Slayer atribui comando a V no capítulo 7, sem esclarecer duração; não confundir com seu cargo regional em Night City. UAC e Autobots colaboram na reconstrução; V e Rin integram sistemas fictícios, Gordon Freeman e Ratchet colaboram na oficina. Ironhide e Bumblebee identificados como Autobots. Brainiac surge como antagonista. Sr. House exerce autoridade em New Vegas, sem adesão confirmada à Baluarte. Luthor aparece por holograma e House relata contato anterior; relação temporal com exílio do arco 03 continua incerta. Para o evento: história da reconstrução de Raven Rock, reconhecimento de equipes técnicas e exposição estática de veículos fictícios, preservando lideranças próprias. Diagramas mestre 2.1 e comando 1.4. Próxima linha 541. Nenhum original alterado.
+
+### Arco 04 — quarta passagem (linhas 541–720)
+
+Final do capítulo 10, capítulos 11–16 e abertura do 17. Owyn Lyons recebe responsabilidade temporária por Raven Rock no cap 11, sucedendo a atribuição anterior a V sem estabelecer cargo permanente. Sarah Lyons, Sentinela, coordena a missão da Irmandade na Commonwealth; Danse lidera uma equipe e responde a Sarah no cap 13. Lyon's Pride é enviado por Owyn, mas sua composição completa permanece pendente. Sobrevivente Único é acolhido e orientado por Danse, Price e Ghost; motivação pessoal é reencontrar Shaun. Nick Valentine é detetive, não integrante formal confirmado. Aeroporto de Boston torna-se base; Diamond City, Sanctuary Hills e Vault 111 são locais narrativos, não territórios automaticamente administrados pela Baluarte. Para o evento: representação da Irmandade por seus próprios líderes, memória da Commonwealth e reconhecimento de colaboradores civis. Diagrama mestre 2.2 e comando 1.5. Próxima linha 721. Nenhum original alterado.
+
+### Arco 04 — quinta passagem (linhas 721–900)
+
+Final do capítulo 17, capítulos 18–19 e abertura do 20. Sarah Lyons recebe responsabilidade pela proteção de civis em Diamond City. McDonough identificado como prefeito local. V e Rin colaboram tecnicamente no Aeroporto de Boston; não implica liderança permanente de departamento. Shaun, conhecido como Pai, é identificado como filho do Sobrevivente Único e figura de autoridade do Instituto; cargo formal e destino pendentes. A narrativa apresenta distorção temporal e relatos de Kellogg que exigem verificação posterior. Luthor aparece pessoalmente no capítulo 20, tornando necessária a revisão da continuidade de seu exílio no arco 03. O capítulo 18 contém violência extrema; registrar apenas consequências narrativas e dilemas éticos, sem reproduzir detalhes. Para o evento: memória das famílias, autonomia dos personagens, reconhecimento da cooperação científica e representação civil. Diagramas mestre 2.3 e comando 1.6. Próxima linha 901. Nenhum original alterado.
+
+### Arco 04 — sexta passagem (linha 901 até o final do capítulo 21)
+
+Capítulo 20 concluído e capítulo 21. A narrativa esclarece que o Luthor exilado no arco 03 e o encontrado no Instituto eram duplicatas sintéticas; localização do verdadeiro Luthor ainda incerta. Instituto entregue à Irmandade e ao Sobrevivente, Sarah organiza ocupação, divisão administrativa permanente não definida. Shaun rejuvenescido para 20 anos com memórias preservadas. Programa Ark-Vanguard anunciado, com projetos de naves capitais e hangares para Jaegers; construção e comando naval não confirmados. Optimus mantém liderança dos Autobots; Chief e Price recebem atribuições de preparação sem novo cargo naval explícito. Há transição pouco clara entre Azeroth no cap 20 e Cybertron no cap 21, e entre partida e retorno à base. Registrar também denominação Fortaleza da Resposta (Raven Rock/Cidadela), sem fundir automaticamente instalações. Para o evento: exposição histórica da expansão espacial e engenharia fictícia, distinguindo projetos de ativos confirmados. Diagramas mestre 2.4 e comando 1.7. Nenhum original alterado.
+
+### Encerramento editorial do arco 04
+
+Confirmado fim do arquivo após capítulo 21: consulta às linhas 1081–1260 retornou conteúdo vazio. Revisão editorial concluída em seis passagens. Síntese: Raven Rock e Aeroporto de Boston, autoridade de Owyn e Sarah Lyons, liderança de Danse, responsabilidade compartilhada pelo Instituto, reunião de Shaun com seu pai, esclarecimento das duplicatas de Luthor e anúncio do Ark-Vanguard. Preservar autonomia dos líderes e distinguir projetos de ativos existentes. Pendências: comando naval, transição Azeroth/Cybertron e nomenclatura das bases. Progresso: 4/25 arcos revisados (16%). Próximo arquivo: 05-guerra-multiversal-o-renascimento-de-cybertron.md, linha 1. Diagramas 2.4 e 1.7 mantidos, sem novas informações canônicas nesta verificação. Nenhum original alterado.
+
+## 16. Diário de leitura — Arco 05: Guerra Multiversal — O Renascimento de Cybertron
+
+### Primeira passagem (linhas 1–180)
+
+Capítulos 1–3 e início do 4. Frota Vanguard operacional; USC-Hellbreaker, nave principal de 5 km, construída sob supervisão de Slayer, Master Chief e engenheiros PPDC, com contribuições tecnológicas UNSC, Imperium e Rin. Price e V coordenam logística dos hangares. Slayer ocupa cadeira de comando, mas capitão naval formal não identificado. Stacker Pentecost rejuvenescido coordena pilotos de Jaegers; Raleigh, Mako, Jake e Nate presentes. Distinguir Gipsy Avenger de Gipsy Danger e verificar classificação de clássicos. Optimus da saga identificado como Bayverse no cap 4, distinto do Optimus WFC; ambos lideram seus respectivos grupos. Bumblebee e Ratchet também possuem variantes. Ratchets demonstram especialidade médica e pragmatismo. Starscream WFC exerce controle temporário dos Decepticons; Megatron ausente, Soundwave e Shockwave citados como leais. Luthor muda de realidade; destino final pendente. Para evento: galeria da Frota Vanguard, maquete da Hellbreaker, homenagem aos pilotos e engenheiros, identificação explícita das variantes de personagens. Não confundir Hellbreaker com Infinity. Diagramas mestre 2.5 e comando 1.8. Próxima linha 181. Nenhum original alterado.
+
+### Arco 05 — segunda passagem (linhas 181–360)
+
+Final do capítulo 4, capítulos 5–6 e parte do 7. Megatron WFC reassume liderança dos Decepticons no capítulo 5, encerrando controle temporário de Starscream; ambos continuam funcionais no trecho. Optimus WFC demonstra preocupação com Cybertron; Optimus Bayverse enfatiza preservação do planeta e riscos da energia instável. Ratchet WFC atua como especialista; V e Rin colaboram na leitura dimensional. Chief e Price exercem liderança de missão, sem novo cargo permanente confirmado. Universo Transformers Prime introduzido, com Cybertron descrito como sem vida e Terra vinculada a Unicron; Jasper, Nevada, é destino anunciado, não base já estabelecida. Sobrevivente Único reaparece com a coalizão após atribuição de responsabilidade pelo Instituto: duração e transição a verificar. Para evento: galeria das variantes de Cybertron, história das lideranças e colaboração científica, sem presumir adesão dos Decepticons. Diagramas mestre 2.6 e comando 1.9. Próxima linha 361. Nenhum original alterado.
+
+### Arco 05 — terceira passagem (linhas 361–540)
+
+Final do capítulo 7, capítulos 8–9 e parte do 10. Fortaleza de Jasper estabelecida no capítulo 10. Equipe Prime distinta dos grupos Bayverse e WFC: Optimus TF Prime exerce liderança, Arcee lidera grupo circunstancial no cap 9, Bumblebee e Bulkhead identificados; Cliffjumper falece. Megatron TF Prime lidera Decepticons locais, Starscream subordinado; Nemesis identificada como nave Decepticon, capitão formal não indicado. Três Optimus coexistem e cooperam sem fusão institucional confirmada. Jack Darby, Rafael Esquivel e Miko mencionados como civis ligados aos Autobots; preservar autonomia e proteção dos jovens. Dante e Vergil colaboram sem novo cargo formal. Arcee demonstra luto e vínculo com Cliffjumper; Optimus Prime diplomacia e preocupação com sua equipe. Continuidade: condição de Cliffjumper entre capítulos 8 e 9 apresenta descrição divergente; registrar sem corrigir. Para evento: memorial de personagens, representação das três variantes, acolhimento familiar e exposição cultural de Jasper. Diagramas mestre 2.7 e comando 2.0. Próxima linha 541. Nenhum original alterado.
+
+### Arco 05 — quarta passagem (linhas 541–720)
+
+Final do capítulo 10, capítulos 11–13 e abertura do 14. Hellbreaker descrita ancorada na base de Jasper; hangar abriga DEUS IRAE e outros Jaegers, com alojamentos. Equipe Prime e Bastion cooperam na proteção dos jovens civis: Arcee acompanha Jack Darby, Bumblebee acompanha Rafael Esquivel, Bulkhead acompanha Miko Nakadai. Não são cargos de comando nem ingresso formal dos jovens em equipes. Escola permanece prioridade expressa no capítulo 13. Optimus Bayverse coordena uma ação conjunta sem substituir a liderança institucional do Optimus TF Prime. Miko expansiva e curiosa, Raf interessado em tecnologia, Jack cauteloso; Dante usa humor e Vergil mantém postura séria. Protocolo de Espelhamento Dimensional citado como iniciativa ficcional de proteção familiar, sem detalhamento operacional. Para evento: espaços familiares, visitas educativas supervisionadas, exposição de Jaegers e respeito à rotina e autonomia dos civis. A administração permanente de Jasper e o capitão formal da Hellbreaker seguem pendentes. Diagramas mestre 2.8 e comando 2.1. Próxima linha 721. Nenhum original alterado.
+
+### Arco 05 — quinta passagem (linhas 721–900)
+
+Final do capítulo 14, capítulos 15–16 e parte do 17. Jasper recebe infraestrutura fictícia de proteção urbana com colaboração UAC. Optimus TF Prime e Bayverse questionam decisões do Slayer no cap 15, evidenciando autonomia ética e institucional. V mantém função tecnológica, Luthor exerce coordenação científica junto aos Decepticons. Slayer chama os três jovens de força de suporte no cap 16; não há hierarquia formal ou cargo permanente confirmado. Transferências de 250 milhões mencionadas para Raf e Miko, moeda não especificada; não extrapolar para orçamento do evento. Para o planejamento, preservar escola, autonomia civil, convivência familiar, divergências entre líderes e transparência financeira; não reproduzir detalhes operacionais de violência, vigilância ou ocultação. Diagramas mestre 2.9 e comando 2.2. Próxima linha 901. Nota de fluxo: usuário informou que a pausa de builds Vercel é intencional para evitar acúmulo de deployments; nenhuma configuração de deploy alterada. Nenhum original alterado.
+
+### Arco 05 — sexta passagem (linhas 901–1080)
+
+Final do capítulo 17, capítulos 18–19 e parte do 20. William Fowler chega a Jasper como interlocutor governamental, sem ingresso confirmado na Baluarte. Ratchet TF Prime identificado; Breakdown e Knock Out aparecem com Luthor, que busca arquivos de Iacon segundo interpretação de Optimus. Capítulo 19 explicita lideranças circunstanciais de Price e Ghost, Slayer/Chief/Dante/Vergil, três Optimus como comandantes e Saber/Shirou/Rin/Archer como apoio mágico. Não converter atribuições de missão em cargos permanentes nem registrar procedimentos operacionais. Jovens continuam associados à força de suporte, sem hierarquia permanente confirmada. Optimus TF Prime valoriza união, Fowler reage com surpresa e cobrança institucional, Jack demonstra autocontrole. Para evento: recepção diplomática, arquivo histórico de Cybertron, reconhecimento de especialistas e representação independente dos líderes. Divergência: capítulo 19 menciona três Jaegers, mas nomeia apenas Gipsy Avenger e Striker Eureka neste trecho; terceiro não identificado. Diagramas mestre 3.0 e comando 2.3. Próxima linha 1081. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — sétima passagem (linhas 1081–1260)
+
+Final do capítulo 20, capítulos 21–22 e parte do 23. Ponte Espacial destruída; Optimus TF Prime resgatado por Slayer e Chief; Megatron TF Prime desaparecido, morte não confirmada. Luthor, Breakdown e Knock Out permanecem em Cybertron Prime. Poço das Centelhas e núcleo de Primus identificados; Base Bastion-Cybertron em construção no cap 23, engenheiros UAC e UNSC colaboram, comando permanente indefinido. Conselho dos Primes coordena três grupos Autobots, sem fusão institucional permanente confirmada. Luthor busca controle da infraestrutura industrial, enquanto Slayer declara intenção de restaurar a vida do planeta; energia necessária ainda indisponível. Jack, Miko e Raf demonstram impacto emocional do conflito, relevante para caracterização e acolhimento civil. Para evento: história da reconstrução, reconhecimento dos engenheiros, representação dos três Primes e preservação cultural. Não tratar Cybertron como restaurado neste ponto. Diagramas mestre 3.1 e comando 2.4. Próxima linha 1261. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — oitava passagem (linhas 1261–1440)
+
+Final do capítulo 23 e capítulos 24–26. Luthor banido ao Inferno no cap 24, morte não confirmada. Base Bastion-Cybertron chega a 90% de conclusão no cap 26; Start Inicial de Primus pendente. Ratchet e engenheiros de Wheeljack colaboram na construção no cap 25, variantes não explicitadas nesse trecho. Megatron TF Prime oficialmente morto no cap 25, mas Knock Out e Breakdown tentam recuperá-lo no cap 26; Starscream assume comando e Soundwave aparece. Continuidade: Knock Out e Breakdown reaparecem após derrota no cap 24, sem transição explícita; fala de Optimus sobre destino de Megatron no cap 24 diverge da recuperação em Nevada no cap 25. Não corrigir cânone. Para evento: galeria de reconstrução, reconhecimento de engenharia e cronologia das lideranças. Diagramas mestre 3.2 e comando 2.5. Próxima linha 1441. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — nona passagem (linhas 1441–1620)
+
+Capítulos 27–29 e início do 30. Megatron TF Prime retorna e reassume comando no cap 27, Starscream volta à condição subordinada; Knock Out atua como emissário. Shockwave retorna no cap 28 como cientista. Trégua circunstancial contra ameaça comum Unicron estabelecida no cap 29, sem subordinação institucional. V e Ratchet concluem backup fictício das memórias dos três Optimus, confiado ao Slayer; restauração efetiva ainda não demonstrada. Megatron mais paciente e calculista, Shockwave lógico, Starscream inseguro, Primes demonstram confiança e preocupação com continuidade de liderança. Divergência nominal: BT-7272 aparece uma vez no cap 29, enquanto BT-7274 aparece posteriormente no mesmo capítulo; manter registro sem corrigir original. Para evento: galeria de memória e identidade, diplomacia entre organizações independentes, reconhecimento científico. Não presumir trégua vigente no arco 25. Diagramas mestre 3.3 e comando 2.6. Próxima linha 1621. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima passagem (linhas 1621–1800)
+
+Final do capítulo 30, capítulos 31–32 e início do 33. Unicron retorna à dormência; Optimus TF Prime perde memórias e retorna à identidade Orion Pax. G-Man e Gordon Freeman colaboram no resgate, sem novo vínculo institucional confirmado. G-Man entrega Orion à Base Bastion; V, Ratchet e Slayer colaboram na restauração fictícia de memória, bem-sucedida no início do cap 33 segundo reconhecimento do próprio Optimus. Durante a ausência, Optimus Bayverse assume estratégia de defesa planetária e Optimus WFC lidera reconstrução; Bumblebees lideram patrulhas no cap 32. Não presumir redistribuição permanente após retorno. Megatron permanece interlocutor desconfiado, com ala própria sob supervisão na base; trégua não equivale a adesão. Profecia e Relíquias dos Primes mencionadas no cap 33, desfecho pendente. Para evento: exposição de memória e identidade, reconhecimento de equipes médicas e científicas, registro de sucessão temporária e autonomia dos líderes. Diagramas mestre 3.4 e comando 2.7. Próxima linha 1801. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima primeira passagem (linhas 1801–1980)
+
+Final do capítulo 33, capítulos 34–35 e início do 36. Trégua com Megatron rompida; Nemesis lidera frota Decepticon, Shockwave acompanha. Terra Unificada identificada como sede da base principal terrestre; transdobra orbital da Base Bastion mencionada, mas relação física entre Bastion-Cybertron, Hellbreaker e base terrestre permanece ambígua. June Darby descobre a ligação de Jack com a Resistência Multiversal e é acolhida na base; Optimus pede desculpas pelas circunstâncias, Ratchet e V recebem responsabilidade pelo acolhimento. Primes coordenam defesa conjunta e Chief recebe responsabilidade de defesa em missão no cap 35, sem novo cargo permanente. Jack é orientado a permanecer com a mãe. Profecia do Cálice de Sangue tem interpretação proposta, desfecho pendente. Para evento: acolhimento familiar, transparência com moradores, representação das equipes e distinção entre bases e naves. Não presumir participação dos Decepticons nem reproduzir detalhes operacionais do conflito. Diagramas mestre 3.5 e comando 2.8. Próxima linha 1981. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima segunda passagem (linhas 1981–2160)
+
+Final do capítulo 36, capítulos 37–39. Megatron sobrevive e Starscream o resgata; Shockwave permanece cientista e pesquisa Predacons, retorno destes ainda não confirmado. Terra Unificada possui cidades flutuantes, forjas automatizadas e refinarias de Energon; Neo-Brasil mencionado. Jack Cooper pilota Pelican no cap 37. Chief recebe coordenação global com Optimus Bayverse e WFC no cap 38; Optimus TF Prime acompanha Slayer. Cap 39 apresenta coalizão circunstancial: Cavaleiros da Noite/Sentinelas de Argent D'Nur, UNSC convocada, Imperium e Imperador, Space Marines, Helldivers convocados, Império Galáctico, NATO/EUA/Rússia da Terra-0 ficcional. General NATO sem nome; líderes específicos de Helldivers e Império Galáctico não identificados. Não inferir subordinação permanente nem equivalência entre Cavaleiros da Noite do arco 03 e todos os Sentinelas. Continuidade: transição da viagem anunciada no cap 38 para reunião na base no cap 39 não explicitada. Para evento: pavilhões culturais das delegações, história das cidades flutuantes, engenharia civil e reconhecimento das lideranças independentes; confirmar relações vigentes no arco 25. Diagramas mestre 3.6 e comando 2.9. Próxima linha 2161. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima terceira passagem (linhas 2161–2340)
+
+Final do capítulo 39, capítulos 40–42 e parte do 43. Lord Hood e Grande Moff Tarkin coordenam suas respectivas forças no cap 40; líder dos Helldivers não nomeado. Darth Vader e esquadrão pessoal mencionados; Luke Skywalker lidera Jedi, frota rebelde integrada circunstancialmente no cap 41. Infinity presente no cap 40, Executer (grafia original) com Tarkin no convés no cap 41; capitães permanentes não confirmados. Nemesis derrubada, Megatron morre, Starscream rende-se e aceita isolamento lunar. Shockwave trabalha sob custódia nos caps 42–43. Delegações retornam aos seus domínios no cap 42, não presumir incorporação permanente. Reserva de Energon começa a estabilizar Primus, restauração completa não confirmada. Maykrs/Urdak e Khan Maykr introduzidos como nova ameaça; Davoth retorna no cap 43. Frequência Negativa e ruptura do selo são explicações ficcionais apresentadas por Shockwave. Continuidade: retorno de Shockwave ao trabalho após derrota sem transição detalhada; sequência temporal entre caps 42 e 43 a verificar. Para evento: catálogo histórico de naves, delegações independentes, reconstrução e memória da paz; confirmar disponibilidade no arco 25. Diagramas mestre 3.7 e comando 3.0. Próxima linha 2341. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima quarta passagem e encerramento editorial (linha 2341 até o marcador de fim)
+
+Final do capítulo 43 e capítulos 44–46. Davoth derrotado no cap 45; Godzilla atua como guardião natural independente, MUTOs sobreviventes mencionados. Cap 46: nova cidade em Nevada construída com tecnologia do Sherrodome e engenharia de Ratchet e V; June e Jack recebem residência. Primes estabelecem embaixada permanente; Força de Defesa Global reúne NATO, Rússia e EUA, Chief auxilia treinamento, comandante permanente não identificado. Portais estabilizados segundo V. Celebração com música, banquete e convivência de humanos e Autobots constitui precedente para evento, sem confirmar identidade com festival posterior. Slayer demonstra serenidade e confiança nos aliados. Manter distinção entre Godzilla e equipes subordinadas, entre embaixada e comando militar, e entre reconstrução urbana e restauração completa de Primus (não confirmada). Variante de Optimus na liderança conjunta com Chief no cap 44 não explicitada. Síntese do arco: Frota Vanguard, Hellbreaker, Jasper, Bastion-Cybertron, três Primes, mudanças diplomáticas e reconstrução. Revisão editorial do arco 05 concluída até marcador narrativo de fim; 5/25 arcos (20%). Diagramas mestre 3.8 e comando 3.1. Próximo arco 06. Nenhum original ou configuração Vercel alterado.
+
+## 17. Diário de leitura — Arco 06: Era Godzilla
+
+### Primeira passagem (linhas 1–180)
+
+Meses após queda de Davoth, capítulos 1–3 e início do 4. ALFA TIME criada por Slayer, comando explicitamente mantido no cap 3 mesmo em cooperação com Marinha dos EUA. Núcleo Master Chief/Titus e Ultramarines; Shirou/Saber/Rin/Archer; Dante/Vergil; Optimus Bayverse/Bumblebee; cinco Jaegers com Gipsy Danger como unidade líder; 141 Price/Ghost/Soap; G-Man/Gordon. Reforços Cooper/BT-7274/V/Kratos/Gilgamesh/Ratchet no cap 3. Pentecost fala pelo Gipsy Danger no cap 2; não inferir troca permanente de piloto ou liderança dos cinco. Sherrodome possui IA central e Navio de Operações com hangar, manutenção, centro tático e ala médica; nome próprio, dimensões e capitão pendentes. Hellbreaker transporta equipe no cap 1. Monarca pesquisa Titãs; Stenz anuncia jurisdição da Marinha sobre projeto, sem subordinação de Alfa Time. Ford, Elle, Sam, Joe e Sandra Brody identificados; Joe falece no cap 4 apesar dos cuidados de Ratchet. Slayer demonstra respeito pelo luto de Ford. Ishiro Serizawa apresenta história ficcional de Gojira e parasitas; não confundir com história real. Divergência: descrição inicial da criatura no cap 1 difere do MUTO no cap 2, identidade a confirmar. Para evento: pavilhão de história natural dos Titãs, reconhecimento de cientistas e equipes médicas, representação independente de Monarca e Alfa Time, acolhimento de famílias. Diagramas mestre 3.9 e comando 3.2. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — segunda passagem (linhas 181–360)
+
+Final do capítulo 4, capítulos 5–6 e parte do 7. Serizawa interpreta Godzilla como restaurador do equilíbrio; V colabora com Monarca. VEGA e hangar orbital do Sherrodome mencionados, Pelican-01 identificado. Jaeger Hell-Breaker pilotado por Slayer no cap 5, distinto da nave USC-Hellbreaker; relação com DEUS IRAE não esclarecida. Cap 6 identifica Striker Eureka, Cherno Alpha, Crimson Typhoon e Gipsy Danger; não inferir substituição definitiva do quinto. Ghost e Soap lideram resgate circunstancial de Ford e Akio no cap 7. Bravo fundada por Slayer com Ben Kerry, David Armstrong, Victor Troska, Agente 47, Sam Fisher e Ford Brody; comandante permanente e vice não nomeados. Ford demonstra cuidado com Akio; Chief prioriza civis; Slayer defende transparência e acolhimento familiar, Serizawa cautela científica, Stenz diverge de Serizawa sobre Titãs. Elle e Sam aparecem em São Francisco no cap 6, embora Slayer encaminhe Ford ao aeroporto de Honolulu para encontrá-los no cap 5: continuidade a verificar. Segundo MUTO emerge em Nevada. Para evento: catálogo separado de naves e Jaegers, exposição histórica da Bravo, reconhecimento de resgate civil e ciência Monarca. Diagramas mestre 4.0 e comando 3.3. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — terceira passagem (linhas 361–540)
+
+Final do cap 7, caps 8–10 e parte do 11. Ford exerce liderança circunstancial junto ao sargento Morales e capitão Hampton no cap 9; comando permanente da Bravo e filiação destes dois ainda não confirmados. Sasha Kaidonovsky explicitamente piloto de Cherno Alpha no cap 10. Pelicans UNSC, Chinooks e Black Hawks aparecem em resgate; C-17 da Força Aérea transportam equipes no cap 9, sem comprovação de propriedade Baluarte. Elle permanece no hospital como enfermeira e Sam é evacuado; Golden Gate sofre danos. Stenz contraria alertas de Slayer e Serizawa, evidenciando autonomia e divergência institucional. Godzilla coopera circunstancialmente com Jaegers; MUTO macho morre no cap 11, situação final da fêmea pendente. Continuidade: Ford descrito como único sobrevivente do incidente ferroviário no cap 8, mas Bravo é extraída e reaparece; não inferir morte dos demais. David Armstrong não citado na composição do cap 9, sem confirmação de saída. Para evento: catálogo de aeronaves com distinção de propriedade, homenagem a profissionais de saúde e resgate, exposição histórica da Golden Gate e cooperação entre Titãs e Jaegers. Diagramas mestre 4.1 e comando 3.4. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — quarta passagem (linhas 541–720)
+
+Final do cap 11 e caps 12–17. Ambos os MUTOs do conflito de São Francisco mortos; Godzilla recupera-se e retorna ao oceano, independente. V pilota Pelican UNSC no resgate de Ford; Chief e Bumblebee colaboram. Jaegers e Autobots ajudam sobreviventes; família Brody reunida no estádio. Cap 13 fixa São Francisco em 2084 e Yunnan em 2089. Família Russell: Emma, Mark, Madison e Andrew (falecido em 2084). Emma conclui ORCA, tecnologia fictícia de comunicação com Titãs; Mothra desperta no Templo da Mariposa. Alan Jonah antagonista. Cap 15 identifica Shatterdome Hong Kong como QG da Coalizão; equivalência com Sherrodome a confirmar. World News e protestos evidenciam divergência pública sobre Titãs. Serizawa, Vivienne Graham e Sam Coleman representam Monarca perante Senado no cap 16 e lideram comitiva no cap 17. Titus explicitamente capitão; Chief anuncia coordenação circunstancial da ALFA no cap 16, sem substituir Slayer. Agente 47 e Sam Fisher continuam na Bravo em 2089. DEUS IRAE mencionado em 2089, relação com Hell-Breaker não esclarecida. Mark aceita colaborar por sua família; Serizawa defende equilíbrio ecológico; Price objetivo; Kratos enfatiza responsabilidade familiar. Para evento: cronologia histórica, ciência dos Titãs, memória das famílias, acolhimento civil e diversidade de opiniões; não presumir unanimidade pública. Diagramas mestre 4.2 e comando 3.5. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — quinta passagem (linhas 721–900)
+
+Final do cap 17, caps 18–21 e início do 22. Castle Bravo é base subaquática e posto de escuta da Monarca; ARGO é fortaleza voadora da mesma organização, não propriedade confirmada da Baluarte. Monarca revela 17 pontos de contenção, número total de Titãs não necessariamente definitivo. Coronel Foster comanda Equipe G no cap 20; Barnes e Martinez integrantes, vice desconhecido. Rick Stanton colaborador científico, filiação formal à Equipe G incerta. Slayer afirma fechamento da Fenda em 2030 no cap 19, 54 anos antes de São Francisco 2084 e 59 antes de Yunnan 2089. Mark relata participação original no ORCA; Emma desenvolveu versão posterior. Serizawa admite omissão por receio das consequências para a pesquisa; Optimus cobra transparência, Slayer reage coercitivamente, Mark demonstra capacidade de conter conflito apesar do ressentimento, Dante mantém humor. Não tratar coerção como modelo de liderança. Mothra se encasula após incidente de Yunnan; Monstro Zero suspeito de origem extraterrestre, confirmação pendente. Nave Capital de transporte pesado solicitada, identidade e chegada não confirmadas; cap 21 ocorre na ARGO, não presumir equivalência. V e Johnny Silverhand mencionados, situação individual a confirmar. Para evento: exposição histórica da Monarca e da ARGO, cronologia, debate científico e transparência institucional; distinguir Castle Bravo da Equipe Bravo. Diagramas mestre 4.3 e comando 3.6. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — sexta passagem (linhas 901–1080)
+
+Caps 22–25 e parte do 26. Terra Oca apresentada como rede subterrânea ficcional associada à hipótese do Dr. Brooks; Dra. Chen pesquisa mitos dos Titãs. Nave Capital da Coalizão confirmada como distinta da ARGO, acolhe esta no cap 25 e possui manutenção de Jaegers; nome e capitão pendentes, não equiparar à Hellbreaker sem confirmação. Spirit of Fire da UNSC presente no cap 24, comandante não nomeado. Raleigh Becket confirma pilotagem do Gipsy Danger; copiloto não informado. Foster mantém liderança local Monarca. Posto 32 Antártida e Posto 56 Isla de Mara identificados. Monstro Zero identificado como Ghidorah; Rodan prestes a despertar. Emma colabora voluntariamente com Jonah, motivada por visão extremista de equilíbrio ecológico e perda familiar; Madison não deve ser presumida cúmplice. Serizawa autoriza abertura de arquivos nível 5 sob pressão no cap 25; transferência administrativa permanente da Monarca não demonstrada. V identifica inconsistência na comunicação de Emma. Para evento: exposição histórica da Terra Oca, ciência de Chen e Brooks, catálogo de naves com propriedade diferenciada e debate sobre responsabilidade científica. Portal Terra Oca/HQ continua proposta, não confirmado neste trecho. Diagramas mestre 4.4 e comando 3.7. Próxima linha 1081. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — sétima passagem (linhas 1081–1260)
+
+Final do cap 26, caps 27–29 e parte do 30. Cap 30 identifica Fortaleza Baluarte como antigo Shatterdome de Hong Kong, metrópole fortificada; não generalizar equivalência para todas as menções de Sherrodome. Porto recebe frotas americana e russa, propriedade não transferida. Torres de comunicação quântica mantêm contato dimensional; docas recebem DEUS IRAE, pátio com logística Autobots, grande salão com Custodes e reator do Cálice Sagrado; escudos mencionados. Relação entre Cálice Sagrado e Graal anterior a confirmar. Isaac Clarke colabora com Chief em resgate de civis no cap 29, filiação permanente incerta; Raptor Um identificado como Osprey de evacuação. Mark oferece conselho aceito por Slayer no cap 27, demonstrando influência de especialistas civis. Foster prioriza evacuação; Stenz toma decisão independente de consequências negativas; Godzilla desaparece dos sensores, morte não confirmada. Ghidorah provoca despertar de outros Titãs; Dra. Ling e Dra. Chen colaboram na explicação de sua origem alienígena. Postos 55 Sedona e 67 Munique mencionados; Scylla associada a Munique no texto, não corrigir com fontes externas. Emma perde controle da crise; Serizawa reconhece erro. Para evento: galeria histórica do Shatterdome, exposições de comunicação interdimensional e engenharia civil, reconhecimento dos Custodes e Autobots, representação independente das delegações portuárias. Diagramas mestre 4.5 e comando 3.8. Próxima linha 1261. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — oitava passagem (linhas 1261–1440)
+
+Final do cap 30 e caps 31–34. Stenz aceita jurisdição de Slayer durante a crise sob pressão; não inferir transferência institucional permanente. Tumba Silenciosa mencionada abaixo da Fortaleza, sem detalhamento. Sala de Guerra Central identificada. Mothra adulta estabelece vínculo simbiótico com Godzilla, cuja sobrevivência é confirmada no cap 31 e recuperação no cap 34. Doca Subterrânea Zero abriga Baluarte-Alpha, também denominado Leviatã de Argent, classe Titan-Class Carrier, projeto UNSC, engenharia Militech e reforço Autobots. Hangares, laboratórios de bioacústica, manutenção e ponte confirmados. Seis Jaegers chamados originais no cap 32: Gipsy Danger, Striker Eureka, Crimson Typhoon, Cherno Alpha, Coyote Tango e Tacit Ronin; distinguir dos cinco guardiões anteriores, pilotos adicionais não identificados. Slayer ocupa posto central, capitão permanente desconhecido; Chief coordena Spartans a bordo. Isaac Clarke atua em engenharia fictícia com Chief e V; Serizawa demonstra compromisso com Godzilla, Chief procura preservar sua vida. Portais da Terra Oca, templo e cidade submersa confirmados; Baluarte-Alpha acessa região, mas HQ permanente não demonstrado. Godzilla reconhece Slayer como aliado no cap 34, sem submissão. Para evento: exposição do Baluarte-Alpha, história dos seis Jaegers, ciência e cultura da Terra Oca, acesso público por portal apenas como proposta sujeita a confirmação e segurança narrativa. Diagramas mestre 4.6 e comando 3.9. Próxima linha 1441. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — nona passagem e encerramento editorial (linhas 1441–1620)
+
+Caps 35–37 e marcador FIM DA SAGA MONSTRO ZERO; consulta adicional 1621–1800 retornou vazia. Ghidorah derrotado, Mothra sacrifica-se, Godzilla sobrevive e os demais Titãs reconhecem sua autoridade natural. Behemoth e Methuselah migram à Wasteland Fallout, novo santuário com transformação ecológica ficcional; destino individual de Scylla e Rodan não explicitado. Godzilla escolhe repousar na Base de Contenção do Fuji, extensão estratégica da Fortaleza Baluarte no Japão. Torre de comando mencionada. Serizawa torna-se principal consultor científico da Baluarte; não inferir comando de todos os cientistas ou incorporação integral da Monarca. Coalizão sob Slayer detém autoridade máxima sobre segurança planetária segundo epílogo, não sobre todos os governos ou Titãs. Chief coordena apoio à família Russell no cap 35; Mark, Emma e Madison reunidos, situação jurídica de Emma não informada. Jaeger pessoal de Slayer sofre danos graves no cap 36, nome não explicitado; não presumir identidade com DEUS IRAE ou Hell-Breaker. Localização do cap 35 alterna Boston/Washington D.C., Fenway Park e Boston confirmados no desfecho; registrar inconsistência sem corrigir original. Para evento: pavilhão científico de Serizawa, história do Fuji e Wasteland, representação respeitosa dos Titãs sem presumir disponibilidade para visitação. Diagramas mestre 4.7 e comando 4.0. Arco 06 encerrado editorialmente; 6/25 arcos. Próximo arco 07. Nenhum original ou configuração Vercel alterado.
+
+## Diário de leitura — Arco 07: Sombras de 1944
+
+### Primeira passagem (linhas 1–180)
+
+Caps 1–6 e início do 7. Ano 2102, 13 anos após 2089. Registro de 1944 de primata gigante; Randa afirma 78 anos, mas intervalo aritmético é 158: divergência não corrigida. Ilha da Caveira no Pacífico Sul, isolada; hipótese de Brooks de conexão Terra Oca e de San Lin de alfa local protetor, ainda não demonstradas nesta expedição. Arquivos centrais Monarch Washington DC, Cat Ba território de preservação, Distrito de Monitoramento Hong Kong, base aérea Da Nang, laboratórios San Lin. Fortaleza Baluarte descrita como megaestrutura oceânica em localização classificada no Pacífico, relação física com Hong Kong/Fuji pendente; hangar, recepção e comando identificados. Conselho mencionado por Randa, composição e poderes não definidos. Sky Devils comandados por tenente-coronel Preston Packard; major Jack Chapman braço direito, capitão Earl Cole integrante, vice formal incerto. Randa organiza expedição, Conrad ex-capitão SAS e rastreador, Weaver fotógrafa crítica da Coalizão, Brooks sismólogo, San Lin bióloga. Packard demonstra ressentimento contra dependência de Titãs, Randa obsessão e preocupação científica, Conrad cautela, Weaver busca transparência, Chief formalidade, Slayer autoriza expedição com advertência de respeito ao guardião. Censura das fotos de Weaver em 2089 relatada por Randa, não presumir verificação independente. Spartans da Equipe Bravo mencionados no cap 7, relação com Bravo do arco 06 a esclarecer. Para evento: exposição científica da Terra Oca, fotografia histórica e debate público, reconhecimento da autonomia dos pesquisadores; visita à ilha não presumida. Diagramas mestre 4.8 e comando 4.1. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 07 — segunda passagem (linhas 181–360)
+
+Final do cap 7, caps 8–12 e início do 13. Vigilante identificada como transporte Classe-Atlas, capacidade de seis Jaegers principais, piloto UNSC não nomeado. Gipsy Danger, Striker Eureka e Cherno Alpha explicitamente nomeados a bordo; não presumir os demais nomes sem confirmação neste trecho. Hellwalker identificado como Jaeger personalizado de Slayer no cap 10, altura de 80 metros no cap 11; relação com DEUS IRAE, Hell-Breaker e unidade danificada no arco 06 pendente. Vale dos Gigantes e base temporária identificados. Price coordena organização da base no cap 9, sem mudança de comando permanente da 141; Packard permanece líder Sky Devils. Slayer coordena expedição com ALFA e BRAVO. Kong adulto identificado como guardião territorial, cooperação circunstancial sem subordinação. Skullcrawlers e espécime de elite categoria 4 catalogados como fauna antagonista ficcional. A intervenção científica provoca desequilíbrio ambiental; Weaver questiona decisões e reconhece comportamento protetor de Kong; Brooks identifica consequências ecológicas; Slayer revê postura e interrompe intervenção, Conrad demonstra cautela, Packard mantém entusiasmo pelo conflito. Para evento: exposição da Vigilante e Hellwalker, fotografia de Weaver e responsabilidade científica, representação de Kong sem presumir presença física. Diagramas mestre 4.9 e comando 4.2. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 07 — terceira passagem (linhas 361–540)
+
+Caps 13–17 e início do 18. Base temporária evolui para Base Avançada em desenvolvimento; Vigilante realiza transporte logístico, cooperação internacional EUA/Rússia denominada Aliança Global, sem transferência permanente de propriedade demonstrada. Crimson Typhoon também confirmado presente na ilha; Coyote Tango e Tacit Ronin ainda não nomeados neste trecho. Kong coopera com construção por interesse territorial segundo interpretação de Conrad, não subordinado. Cap 17 Slayer designa Optimus Prime versão Transformers Prime para comando circunstancial da base, com Ratchet presente (variante não explicitada); Optimus Bayverse e Bumblebee acompanham expedição terrestre liderada por Slayer e Chief. Price coordena logística e aparece com Soap/Ghost na 141. Bravo inclui Ford Brody, Sam Fisher, 47 e soldados ARMA coletivamente, comandante/vice não identificados. Saber, Dante, Vergil, Kratos, Gordon, V, Shirou, Rin e Gilgamesh presentes na expedição, sem presumir nova filiação permanente. Brooks e San Lin coordenam pesquisa e identificam ruínas; Iwi, Vila Sagrada e muralha com runas reconhecidas por Rin no cap 18. Hank Marlow intermediário respeitado pelos Iwi, não líder formal confirmado. Marlow repete intervalo de 78 anos, incompatível com 1944–2102. Cap 14 anúncio do próximo título diverge do título efetivo do cap 15. Slayer oscila entre postura expansionista e cautela científica; Conrad e Weaver questionam impactos ambientais, Packard insiste no conflito, Marlow enfatiza equilíbrio. Para evento: exposição cultural com autonomia Iwi, arqueologia, logística e distinção das versões de Optimus; não presumir autorização de visitação. Diagramas mestre 5.0 e comando 4.3. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
+
+### Arco 07 — quarta passagem (linhas 541–720)
+
+Restante cap 18, caps 19–22 e título cap 23. Rin e Shirou identificam muralha Iwi como ocultação mágica; santuário, Cemitério de Ossos e memória de Gunpei e Marlow associados a 1944. Skull Devil e Devorador de Linhagens são denominações relatadas por Marlow, natureza definitiva pendente. Comunicação neural Argent com link digital de Optimus confirmada como tecnologia ficcional. Packard manifesta intenção de desobedecer e Chapman demonstra preocupação; execução não confirmada neste trecho. Cap 21 Slayer atribui a Packard comando circunstancial de equipe mista Sky Devils/Bravo, não comando permanente da Bravo. Menção a dois soldados leais da Bravo no cap 18 não estabelece dupla filiação permanente. Slayer coordena Jaegers; Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango nomeados; Tacit Ronin não confirmado nesta expedição. Centro de comando holográfico, fundação sintética e estabilização geológica Argent ficcional; Samuel Hayden participa remotamente da engenharia, cargo permanente desconhecido. V descreve ilha como extensão da Fortaleza, não comprova soberania sobre Iwi. Randa, Brooks, V e Marlow contestam consequências ambientais das decisões; Optimus defende equilíbrio, Conrad interpreta responsabilidade de Kong, Gilgamesh demonstra interesse pela história, Slayer alterna cautela e centralização. Para evento: história Iwi com consentimento, exposição de comunicação fictícia, engenharia e memória de Gunpei/Marlow; preservar divergências e autonomia. Diagramas mestre 5.1 e comando 4.4. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 07 — quinta passagem (linhas 721–900)
+
+Caps 23–27 e início do epílogo A Sentinela do Pacífico. Slayer declara Ilha da Caveira território da Baluarte sob guarda de Kong no cap 27; consentimento Iwi, termos políticos e administração permanente não demonstrados. Montanha Negra e Túmulo dos Reis catalogados. Kong comunica intenções por gestos interpretados por Conrad; Packard passa a reconhecer motivações de Kong, sem abandonar postura conflituosa. Chief aponta riscos, Brooks e San Lin mantêm pesquisa, Optimus TF Prime coordena unidades aéreas circunstancialmente no cap 24, Price mantém coordenação 141. Time 6 recebe ordens de Packard, composição e comandante permanente desconhecidos. Jack Cooper e Ratchet coordenam logística final no epílogo. Cinco transportes Classe-Atlas presentes, nomes individuais não informados; não inferir que Vigilante esteja entre eles. Cinco Jaegers nomeados na retirada: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango. Hellwalker pilotado por Slayer, destino no epílogo ainda pendente. Bravo novamente inclui Ford Brody, Sam Fisher, 47 e veteranos ARMA. Grande derrotado no cap 27; distinção entre Skull Devil, Alfa e Grande apresenta ambiguidade nos caps 24–26, não unificar automaticamente. A insubordinação inicialmente pretendida por Packard não está confirmada como ação independente, pois recebe autorização posterior. Para evento: retrospectiva da aliança com Kong, galeria Classe-Atlas, reconhecimento da logística e representação cultural Iwi mediante consentimento. Diagramas mestre 5.2 e comando 4.5. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
+
+### Arco 07 — sexta passagem e encerramento (linha 901 até o fim)
+
+Epílogo A Sentinela do Pacífico. Posto de observação permanente estabelecido por ordem de Slayer, com guarnição internacional de EUA, Rússia e OTAN. Comandante OTAN não nomeado responde a Price na despedida; alcance de sua autoridade sobre outros contingentes e vice não explicitados. Price reconhece Kong como guardião autônomo da ilha; não inferir subordinação de Kong nem soberania consentida pelos Iwi. Transportes retornam à Base Central da Baluarte, relação física com Fortaleza oceânica, Hong Kong e Fuji ainda pendente. A ilha é descrita como porto seguro da Baluarte, sem confirmação de instalações portuárias adicionais. Para evento: representação institucional das três delegações, retrospectiva da cooperação com Kong e reconhecimento das equipes de observação; participação dos Iwi condicionada a consentimento. Pendências cumulativas: cronologia 1944–2102, comando permanente Bravo e Time 6, identidade dos transportes, relação entre Hellwalker/DEUS IRAE/Hell-Breaker, administração Iwi. Consulta adicional 1081–1260 retornou vazia. Arco 07 concluído editorialmente, 7/25. Diagramas mestre 5.3 e comando 4.6. Próximo arco 08. Nenhum original ou configuração Vercel alterado.
+
+## Diário de leitura — Arco 08: O Crepúsculo da Ilha
+
+### Primeira passagem (linhas 1–180)
+
+Caps 1–2 e parte do 3. Ano 2104, dois anos após arco 07. Base Central verdadeira no Pacífico, central de inteligência e câmara de meditação/manutenção de Slayer. Emblema institucional: espada cruzando escudo sob círculo de fogo; verde e preto associados à 141. Baluarte-04 na Antártida é fachada Apex, não instalação legítima. Apex antagonista, Ren Serizawa coordena operações, Maia Simmons executiva; hierarquia permanente não esclarecida. V identifica inconsistências na informação sobre Kong; Madison Russell contribui independentemente com investigação; Chief mobiliza ALFA e Price Bravo por ordem de Slayer cap 2, não prova comando permanente Bravo. Ghost, Sam Fisher e 47 presentes. Ishiro Serizawa, Mark Russell e Dra. Graham consultados; presença de Graham merece revisão de continuidade. Tradutor de Frequência Sônica fictício permite diálogo com Godzilla, aliado independente. Célula Fantasma em Pensacola e projeto Mechagodzilla associados à Apex; instalação investigada e destruída no cap 2. Cap 3 apresenta Posto Avançado 236 da Monarca, Ilene Andrews, Nathan Lind (ex-cartógrafo), Jia descrita como última Iwi e comunicação por sinais com Kong. Cap 3 afirma destruição da Ilha da Caveira por alterações climáticas associadas a Ghidorah, contrastando com território estabelecido em 2102; cronologia e localização da cúpula em relação à fachada antártica não esclarecidas. Não presumir destino da guarnição ou demais Iwi. Godzilla e Kong mantêm autonomia. Para evento: identidade visual institucional, exposição de comunicação fictícia, ciência e transparência; não presumir visitação à ilha após mudança de estado. Diagramas mestre 5.4 e comando 4.7. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 08 — segunda passagem (linhas 181–360)
+
+Restante cap 3, cap 4 e título cap 5. Cap 4 ato III confirma explicitamente comando conjunto da Bravo por Capitão Price e Ford Brody durante a operação; não definir titular/vice ou permanência sem evidência. Ghost colabora, sem comprovação de dupla filiação permanente; 47 e Sam Fisher confirmados. ALFA inclui Chief, Titus, Dante, Vergil, Optimus (variante não especificada) e Gilgamesh nesta passagem. Hermann Gottlieb analisa comportamento de Godzilla, V auxilia investigação, Nathan Lind demonstra capacidade de revisão e redução do conflito, Ilene preocupa-se com Kong, Maia prioriza interesses Apex, Jia comunica vínculo familiar. Godzilla e Kong independentes. Sala de Guerra com VEGA, Base Avançada Polo Norte em desenvolvimento, conexões fictícias da Terra Oca no norte e sul. HEAVs pertencem à Apex, usados também pela Monarca. Bastilha Estelar nomeada supertransporte/fortaleza voadora, engenharia Shirou, Ratchet, Autobots e UNSC, hangares, elevadores e centro de comando; capitão permanente desconhecido, não equiparar a outras naves. Seis Jaegers mencionados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e reforço não nomeado; não presumir Tacit Ronin ou Hellwalker como sexto. Escala extraordinária de transporte descrita pelo narrador, sem inferir efetivo total da Baluarte. Texto menciona Samuel Hayden ou oficial de tecnologia da vez: identidade ambígua. Para evento: exposição histórica da Bastilha Estelar, colaboração de engenharia multiversal e comunicação com Titãs; portal público permanece proposta. Diagramas mestre 5.5 e comando 4.8. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 08 — terceira passagem (linhas 361–540)
+
+Caps 5–7 e início do 8. Slayer’s Keep é nome explícito da Base Avançada dentro da Terra Oca no cap 5, construída por operários UNSC e Autobots, com centro de comando, refeitório e monitoramento de V. Comando geral Slayer, comandante local permanente e continuidade posterior pendentes. Templo dos Ancestrais, trono da linhagem de Kong, montanhas flutuantes, rios e sol central catalogados como geografia ficcional. Chief coordena ALFA e proteção civil; Titus lidera sua unidade de Space Marines; Price e Soap colaboram, Optimus lidera Autobots com Bumblebee e Ratchet, variante não identificada. Chief e Price acompanham Jia e cientistas na evacuação cap 8. Slayer reconhece Jia como menina anteriormente curada na ilha; autoria individual da cura não explicitada. Pingente recebido da Baluarte anos antes. Kong reconhece a organização como aliada independente. Cap 8 menciona que a base da ilha já não é tão necessária, sem esclarecer destino da guarnição. Gipsy Danger lidera grupo de Jaegers no cap 7, Cherno Alpha nomeado; sexto Jaeger ainda não identificado. Título do ato II cap 8 menciona Dies Irae, relação com DEUS IRAE e demais unidades pessoais ainda pendente de leitura. Para evento: base na Terra Oca agora confirmada, portal público e HQ permanente ainda propostas; exposição cultural do templo e vínculo Jia/Kong/Baluarte, sem presumir consentimento para visitação. Diagramas mestre 5.6 e comando 4.9. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
+
+### Arco 08 — quarta passagem (linhas 541–720)
+
+Restante cap 8, caps 9–10 e parte cap 11. DIES IRAE explicitamente materializado como Jaeger sobrenatural de 160 metros, armadura negra com detalhes vermelhos, fusão neural com Slayer e suporte VEGA. Relação com DEUS IRAE, Hellwalker e Hell-Breaker pendente. Cap 10 menciona escotilha apesar da fusão neural cap 8; registrar sem reconciliar. Mechagodzilla derrotado em cooperação de Kong, Godzilla e Slayer; cap 9 anuncia fim da consciência de Ghidorah, cap 10 descreve persistência e encerramento definitivo. Gipsy Danger e Striker Eureka colaboram na proteção da cidade. Kong convida Slayer à Terra Oca; Godzilla retorna ao mar. Cap 10 Protocolo de Fundação estabelece novo HQ em platô da Terra Oca com Bastilha Estelar, engenharia Night City, UNSC e magos liderados por Rin. Cap 11 Projeto Coração de Gaia e Nexo de Ferro explicitamente Quartel-General Central, rede fictícia de portais naturais e artificiais pesquisada por Gordon Freeman e Hermann Gottlieb. Setor Alfa: treinamento por Chief e Price, não equivale automaticamente à Equipe ALFA; Garagem dos Titãs: manutenção de seis Jaegers e Autobots; Jardim de Jia: área protegida para Jia e sobreviventes da Monarca. Kong circula livremente, aliado territorial, descrição figurada como general não prova cargo formal. Relação física entre Slayer’s Keep e Nexo de Ferro não explicitada; não presumir identidade. Autoridade sobre Hong Kong declarada por Slayer cap 9, termos administrativos pendentes. Para evento: HQ Terra Oca e rede de portais confirmados, conexão pública específica com 27 quarteirões ainda proposta; exposição histórica DIES IRAE e engenharia, preservar privacidade do Jardim de Jia. Diagramas mestre 5.7 e comando 5.0. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 08 — quinta passagem e encerramento (linha 721 até o fim)
+
+Final cap 11 e cap 12, epílogo Sentinelas do Abismo. Kong explicitamente Rei da Terra Oca, guardião do portal e braço direito de Slayer; não inferir patente formal, vice-comando geral ou autoridade sobre todas as equipes. Explora livremente seu reino, demonstra pertencimento e vínculo com Jia. Bastilha Estelar integrada à Base Nexo como centro de comando; vilas e setor habitacional estabelecidos; rede fictícia de portais declarada 100% operacional, conectando diretamente Terra Oca ao QG da superfície. Relação exata entre QG da superfície e Base Central do Pacífico permanece pendente. Bumblebee e Ratchet colaboram no monitoramento dos Titãs; variante de Optimus não esclarecida. Chief informa situação geral, sem novo cargo permanente. Godzilla repousa no oceano; Kong mantém autonomia. Bandeira institucional presente. Para evento: conexão entre HQ subterrâneo e superfície confirmada, portal específico dos 27 quarteirões e visitação pública permanecem propostas; preservar privacidade residencial e autonomia de Kong. Consulta 901–1080 vazia, arco 08 concluído editorialmente. Diagramas mestre 5.8 e comando 5.1. Próximo arco 09. Nenhum original ou configuração Vercel alterado.
+
+## Diário de leitura — Arco 09: O Amanhecer da Nova Era
+
+### Primeira passagem (linhas 1–180)
+
+Caps 1–9. Entrevista de Ilene Andrews à CNN em Atlanta, apresentada por Anthony Brandon Wong, expõe discurso institucional de estabilidade e cooperação Monarca/Baluarte. Ilene descreve Godzilla como guardião da superfície e Kong como rei autônomo da Terra Oca. Nexo de Ferro é cidade-fortaleza e centro de coordenação. Horizonte de Ferro em fase de diretriz, expansão além do Setor 20 ainda proposta; Cinturão de Segurança reúne postos numerados de 10 a 20, com comunidades profissionais científicas e militares. Postos 10, 12, 14, 16, 18 e 20 individualmente mencionados; não inferir existência individual dos demais. Posto 20 encontrado desativado e ocupantes desaparecidos; destino não confirmado. Base da Superfície possui Setor de Tratamento de Titãs, Trapper Beasley coordena atendimento ficcional de Kong com apoio de Jia e Ilene. Cap 8 confirma Russell Hampton integrante Bravo, junto de Ford Brody, Sam Fisher e Agente 47; não inferir cargo de comando. Bernie Hayes acompanha grupo de Ilene; cargo permanente pendente. Divisão mecanizada menciona Optimus, Bumblebee e BT-7274, comando formal e variante Optimus não esclarecidos. Chief e Titus colaboram, Price presente como líder, quatro equipes especiais mencionadas sem identificação completa. Pátio Central do Nexo reúne ALFA e BRAVO. Cap 8 associa pátio subterrâneo ao hangar médico, enquanto cap 7 localiza atendimento na superfície; transição não explicada. Ilene alterna comunicação pública tranquilizadora e preocupação privada, Kong exerce autonomia e busca ajuda, Jia comunica observações, Trapper combina humor e profissionalismo, Dante brincalhão e Vergil reservado. Para evento: entrevista pública, pavilhão de ciência e saúde ficcional, história da expansão, reconhecimento de profissionais e respeito à privacidade. Diagramas mestre 5.9 e comando 5.2. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 09 — segunda passagem (linhas 181–360)
+
+Caps 10–16 e início cap 17. Sam Fisher e Agente 47 explicitamente lideram a Bravo na missão do cap 10, liderança circunstancial que não revoga comando conjunto Price/Ford do arco 08. Laboratório de Xenobiologia no Nexo, Ilene coordena pesquisa com Ratchet e Gordon Freeman; marca rúnica e energia dimensional são fenômenos ficcionais, autoria ainda desconhecida. V presta suporte tecnológico. Zona Morta apresenta anomalias de espaço e tempo, torre de obsidiana mencionada. Kong solicita colaboração por intermédio de Jia, demonstrando iniciativa e confiança; Slayer interrompe investigação inicialmente por prudência e depois aceita nova exploração. Jardim de Meditação mencionado, equivalência com Jardim de Jia não demonstrada. Cap 16 autoriza expansão de 25 postos e projeto Ponte de Ferro, construção do Posto 21 iniciada; conclusão não confirmada. Diretrizes de efetivo internamente incompatíveis, sem consolidar quantitativos. Trapper coordena unidade médica móvel. Cap 17 apresenta protótipo ficcional de bracelete de comunicação e monitoramento para Kong. Cinco Jaegers nomeados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango. Destino dos ocupantes do Posto 20 continua não confirmado individualmente. Jia aparece em locais distintos entre caps 10 e 11 sem transição explícita. Para evento: pavilhão de xenobiologia, exposição da Ponte de Ferro como projeto, colaboração científica e comunicação com Kong; não presumir conclusão da expansão. Diagramas mestre 6.0 e comando 5.3. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 09 — terceira passagem (linhas 361–540)
+
+Final cap 17, caps 18–23 e título cap 24. Skar King antagonista, Shimo criatura primordial submetida ao seu controle; história ancestral narrada nos cristais Iwi. Cap 18 confirma Fisher e 47 sob coordenação Price; cap 22 explicita Chief líder ALFA. Equipes Charlie (Segurança) nomeadas cap 21, comandante, vice e composição pendentes. Divisão de Superfície confirma atuação de proteção civil em Roma cap 23, liderança desconhecida. Ponte declarada pronta cap 18 e 25 postos mencionados cap 19, sem comprovação individual de conclusão ou operação de todos. Posto 9 mencionado cap 20, região ocidental distinta da Zona Morta. Malenka, cidade oculta com milhares de Iwi, pirâmides de quartzo e Grande Templo, autoridades Rainha Iwi e Líder Iwi não nomeadas; não presumir subordinação administrativa à Baluarte. Cap 21 descreve integração de infraestrutura ao Nexo; consentimento e termos políticos pendentes. Jia guia encontro e interpreta tradição, contradiz leitura ampla de última Iwi no arco 08; origem e relação com comunidade da Ilha da Caveira pendentes. Líder Iwi demonstra temor, Rainha promove diálogo, Trapper respeita templo e mantém amizade com Ilene, Kong coopera com logística e demonstra autonomia, Slayer aceita conhecimento local. Profecia anuncia Mothra, retorno ainda pendente; identidade do gigante metálico na profecia ambígua. Scylla derrotada em Roma, Godzilla repousa no Coliseu. Para evento: representação cultural Iwi mediante consentimento, galeria de cristais e história ancestral, ciência e diálogo entre autoridades; distinguir instalações de comunidades autônomas. Diagramas mestre 6.1 e comando 5.4. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
+
+### Arco 09 — quarta passagem (linhas 541–720)
+
+Caps 24–29 e parte cap 30. Godzilla derrota Tiamat, assume forma evoluída magenta e demonstra autocontrole para preservar habitantes da Baluarte cap 25. Kong e Godzilla cooperam sem subordinação permanente. Chief reconfirmado líder ALFA caps 26–27, Price coordena Bravo cap 26, Ford ausente sem evidência de mudança de cargo. Chief exerce coordenação aérea circunstancial cap 27; Charlie presente, comando desconhecido. Ilene, Bernie e Trapper acompanham Jia no templo; Ratchet e Trapper colaboram em tecnologia ficcional. Mothra retorna cap 28; Shimo libertada cap 29, sem vínculo institucional confirmado. Skar King derrotado, desfecho final pendente de leitura. Postos 24 e 25 destruídos cap 26, demais estados individuais desconhecidos. Malenka integrada à infraestrutura do Nexo; Base Nexus aparece como denominação cuja equivalência não foi explicitada. Slayer opera Jaeger pessoal não nomeado neste trecho, não presumir identidade com DIES IRAE. Para evento: retrospectiva cultural do retorno de Mothra, autonomia dos Titãs, reconhecimento das equipes científicas e reconstrução dos postos como tema histórico, sem presumir reconstrução concluída. Diagramas mestre 6.2 e comando 5.5. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 09 — quinta passagem e encerramento (linhas 721–fim)
+
+Final cap 30 e caps 31–33. Skar King derrotado definitivamente. Kong e Shimo guardiões do antigo Reino Inferior, Mothra protetora de Malenka, Godzilla guardião do portal principal da Base Nexus. Slayer-01 começa a ser construído cap 31; Zona Morta renomeada Posto Avançado Alpha cap 32, equivalência exata entre posto e território pendente. Programa internacional de presença permanente e 500 cientistas anunciado, sem confirmar implementação integral. Docas projetadas por Trapper e Ratchet. Cap 30 menciona todos os 25 postos apesar da destruição de 24 e 25; reconstrução não demonstrada. Caps 32–33 celebração no salão e hangar Nexus: música, gastronomia, céu estrelado simulado, Bernie entrevista 47, Chief e pilotos convivem com anciãos Iwi, Bumblebee efeitos luminosos, Optimus Bayverse explicitamente identificado. Slayer respeita descanso, prefere ficar afastado da festa. Trapper exagera histórias com humor; 47 reservado; Chief demonstra respeito intercultural. Precedente direto para evento dos 27 quarteirões, identidade entre eventos não confirmada. Propostas: gastronomia, iluminação, entrevistas, exposição histórica e intercâmbio cultural voluntário. Cap 33 introduz Optimus Prime Despertar das Feras e seu grupo de Autobots refugiados; não confundir com Bayverse, WFC ou TF Prime, integração e composição pendentes. Dois tiranos homônimos mencionados sem identificação. Consulta 901–1080 vazia; arco 09 concluído editorialmente. Diagramas mestre 6.3 e comando 5.6. Próximo arco 10. Nenhum original ou configuração Vercel alterado.
+
+## Diário de leitura — Arco 10: O Último Bastião
+
+### Primeira passagem (linhas 1–180)
+
+Caps 1–7 e parte do 8. Nova Kaon é complexo Decepticon independente no Setor Sombrio, projeto inicialmente denominado Nemesis-Oca. Grande Cordilheira de Obsidiana separa território Iwi e Setor Sombrio. Energon Oco é recurso ficcional. Megatron Bayverse e Megatron Beasts são variantes distintas; Dreads Crankcase, Crowbar e Hatchet; Constructicons Scrapper, Mixmaster e Long Haul; Soundwave presente, variante não explicitada. Comandos internos não confirmados. Cap 3 confirma chegada dos cientistas anunciados ao Posto Alpha; não comprova todos os programas anteriores. Kong demonstra prudência, Shimo coopera, ambos comunicam preocupação à Nexus. Dois Optimus presentes; Bayverse identificado explicitamente. Cap 4 Titus coordena contato institucional com Imperium; chegam Imperador da Humanidade, Roboute Guilliman Primarca dos Ultramarines, Custodes e Adeptus Mechanicus. Ponte de Disforia conexão ficcional. Cap 5 explicita Magos Chen Phi-B liderando contingente Mechanicus; Trapper e Ratchet observam colaboração tecnológica. Capelão Ultramarines não nomeado. Imperador questiona consequências de proposta do Magos cap 6; Slayer autoriza, Guilliman demonstra rigidez doutrinária. Cofres de Marte pertencem ao Imperium, não à Baluarte. Magnificat Bellum é unidade imperial nomeada cap 7, não presumir propriedade da Baluarte. Dreadnoughts imperiais distintos da classificação naval de mesmo nome. Cap 8 mostra ruptura de confiança entre Megatrons, desfecho pendente. Para evento: representação diplomática do Imperium, história e engenharia ficcional, participação de Chen Phi-B, Titus e Guilliman como propostas; não presumir integração permanente. Diagramas mestre 6.4 e comando 5.7. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — segunda passagem (linhas 181–360)
+
+Final cap 8 e caps 9–16. Megatron Bayverse abandona Beasts; Beasts morre definitivamente cap 12, apesar de desfecho aparentemente antecipado cap 11. Nova Kaon destruída cap 12. Chief e Titus exercem liderança conjunta circunstancial cap 9; ALFA, BRAVO e CHARLIE presentes, participação aérea Charlie cap 10, comandante permanente desconhecido. Guilliman e Slayer demonstram confiança e cooperação cap 11. Imperador decreta estada duradoura cap 13; Guilliman ordena a Titus preparação de guarnições e mosteiros-fortaleza, conclusão não demonstrada. Conexão dimensional imperial estabilizada. Não inferir anexação política ou subordinação permanente de todo Imperium. The Fallen reconhecido como mestre por Megatron Bayverse cap 14; Starscream general, Shockwave especialista científico cap 16, variante não explicitada. Setor Fantasma, Coroa do Caído e Ceifadora Solar são locais e estruturas ficcionais independentes da Baluarte. Para evento: representação diplomática imperial, história da cooperação, distinção de hierarquias e reconhecimento das equipes. Diagramas mestre 6.5 e comando 5.8. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — terceira passagem (linhas 361–540)
+
+Caps 17–23 e título cap 24. Princeps do Magnificat Bellum mencionado sem nome. Chief lidera infantaria circunstancialmente cap 18, Titus mantém unidade Ultramarines. Price, Ghost, Soap e Gaz atuam com ALFA cap 18; não presumir transferência permanente da 141 ou Bravo. Fisher e 47 identificados com Bravo cap 17. 8º de Cadia presente como contingente imperial, comandante desconhecido, não presumir subordinação aos Ultramarines. Godzilla, Kong e Shimo cooperam autonomamente. Dante mantém humor e Kratos comportamento direto cap 20. The Fallen morre cap 22, Megatron Bayverse sobrevive e permanece sob custódia cap 23. Desmonte da Ceifadora iniciado cap 22, conclusão integral pendente. Shockwave rende-se e recebe função de Magos Logístico sob supervisão Mechanicus cap 23; variante e relação com Shockwaves anteriores pendentes. Porta de Ferro construída em órbita sob supervisão Shockwave e Slayer; Portal de Ouro e Aço entrada oficial Terra Oca; Frota Fantasma reúne naves imperiais e fragatas Baluarte, propriedade individual e comandante permanente desconhecidos. Mosteiros-fortaleza e guarnições imperiais permanentes confirmados cap 23, sem presumir anexação política. Para evento: exposição histórica da estação, engenharia ficcional, cooperação institucional; acesso público e conexão específica aos 27 quarteirões permanecem propostas. Diagramas mestre 6.6 e comando 5.9. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — quarta passagem (linhas 541–720)
+
+Caps 24–28 e início da entrevista. Slayer estabelece transferência de infraestrutura para Terra Oca; Shockwave e Militech colaboram na reorganização. Cap 25 nomeia Olho de Vidro, monitoramento dimensional ficcional, Manto de Ouro, proteção sobrenatural imperial, Estaleiro de Shimo e Cidade Militar. Kratos e Dante instruem ALFA, Ultramarines e ODSTs, sem substituir seus comandantes; Kratos supervisiona forja cap 26. Sung Jin-Woo e Exército das Sombras presentes. Setor Ômega/Hangar dos Mundos abriga UNSC Infinity e barcaças Ultramarines de 10 km; não inferir capitão da Infinity ou equivalência com classificação posterior. Pátio dos Titãs e Jaegers inclui DEUS IRAE, Gipsy Danger e Striker Eureka. Relação DEUS IRAE/DIES IRAE pendente. Cap 27 declara ano 2093 e quatro anos desde derrota de The Fallen, incompatível com arco 07 em 2102 e arco 08 em 2104; não corrigir datas. Centro de Comando da Ceifadora Solar reaproveitado, apesar de demolição prevista cap 22; não presumir preservação da arma nem equivalência com Nexo. Ilene questiona restrições e pede transparência; Slayer autoriza entrevista, após período de silêncio. Cassandra Vance jornalista independente na continuação cap 28, não confundir com Ilene ou Anthony Brandon Wong. Perguntas sobre ecossistema, autonomia dos Titãs, refugiados e saúde ambiental ainda sem respostas neste trecho. Para evento: precedente de transmissão pública autorizada, exposição histórica da Infinity e do Setor Ômega, debate ambiental e representação científica; acesso presencial e portal específico dos 27 quarteirões permanecem propostas. Diagramas mestre 6.7 e comando 6.0. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — quinta passagem (linhas 721–900)
+
+Continuação cap 28 e início cap 29. Cassandra Vance questiona autoridades sobre ecologia, refugiados, autonomia dos Titãs, governança e transparência. Protocolo de Transparência permite apresentação visual autorizada; não implica acesso público irrestrito. Florestas, montanhas flutuantes e fauna observadas; ocupação inferior a 5% e segurança ambiental são declarações de Slayer, não auditoria independente. Optimus confirma refugiados e autonomia dos Titãs; Slayer descreve Iwi como consultores e guardiões espirituais, não súditos. Charlie explicitamente especializada em transporte e mobilização, auxilia suprimentos e recebe equipe de imprensa; Price participa das comunicações, sem comprovar comando permanente. Guarda de honra reúne integrantes das três equipes, sem atribuir filiação individual a partir dessa passagem. Vale glacial com instalação científica e plataforma de repouso de Shimo; Shimo tranquila e divide território com Kong. Setor Proibido associado ao antigo domínio de Skar King; relação administrativa com Posto Alpha pendente. Torres rúnicas descritas como estabilização sobrenatural. Porta de Ouro e Aço é variante nominal da Porta de Ferro/portal, equivalência precisa pendente. Entrevista menciona 2106, em tensão com 2093 do cap 27 e intervalo de quatro anos; não corrigir. Megatron permanece prisioneiro; alegações sobre tratamento e governança não resolvem questões éticas ou legais. Para evento: visita cultural autorizada, entrevistas, exposição ambiental e comunidades refugiadas com participação voluntária, logística Charlie, preservação da autonomia dos Titãs. Diagramas mestre 6.8 e comando 6.1. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — sexta passagem (linhas 901–1080)
+
+Continuação cap 29 e parte cap 30. Entrevista de Cassandra Vance, GNN, questiona autonomia, economia, direitos civis e soberania. Narrador caracteriza Terra como protetorado Baluarte em 2106. Chief declara ONU responsável pela administração civil e Comando Tático pela defesa planetária; composição formal e limites jurídicos pendentes. Price descreve Codex e julgamento interno pelos comandantes; não comprova existência de tribunal civil independente. Declarações de Slayer, Guilliman, Shockwave e Optimus sobre autoridade, economia autossustentável e soberania são posições dos personagens, não validação independente nem endosso. Ghost e Price identificados explicitamente com ALFA nesta entrevista; preservar vínculos anteriores com 141 e Bravo, sem inferir transferência permanente. V descreve monitoramento científico da fauna. Ghost descreve bibliotecas genéticas e câmaras de estase para preservação biológica; verificação independente pendente. Montanhas do Norte descritas como selvagens. Túnel de Hong Kong e antigo templo com mosaico de Gojira constituem referências históricas; incidente datado 2106 nesta passagem, em tensão com arco 08 (2104) e cap 27 (2093). Classe Imperator mencionada, equivalência com barcaças Ultramarines não demonstrada. Energon Refinado e Isótopos de Gravidade são recursos ficcionais. Cassandra persiste em questões difíceis; Slayer autoritário, Optimus diplomático, Chief objetivo, Shockwave tecnocrático, Price pragmático. Para evento: debate público sobre governança, memória histórica de Hong Kong, exposição cultural Iwi e preservação ambiental, participação voluntária e distinção entre declarações oficiais e fatos observados. Diagramas mestre 6.9 e comando 6.2. Próxima linha 1081. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — sétima passagem (linhas 1081–1260)
+
+Final cap 30, cap 31 e parte cap 32. Dique Alpha conecta mar interno e instalações; Godzilla repousa no local. Setor Residencial e Logístico é metrópole com moradias, jardins hidropônicos, cientistas, engenheiros e famílias; centro de redistribuição recebe correspondência e suprimentos segundo Slayer. Civis colaboram com Bravo em manutenção utilitária. Chief declara voluntariado e permissão de visitas familiares, sem auditoria independente. Slayer explicita aliança com Imperador e Optimus por objetivos comuns, não obediência pessoal. Raleigh relata história dos Precursores via rádio Charlie, sem comprovar filiação. Ilene descreve reconhecimento mútuo entre Godzilla e Slayer, não contrato formal. Shockwave afirma evolução do Drift mantendo importância humana, sem validar métricas. Optimus descreve destinos diversos dos Decepticons; condições jurídicas e voluntariedade não verificadas. Pergunta sobre Monarch mistura 2084 e 2025, cronologia pendente. Ford explicitamente Bravo relata programas habitacionais e médicos para famílias de Hong Kong; alcance não verificado. Shockwave afirma reaproveitamento de tecnologia Apex para computação. Abismo de Contenção confirmado, Megatron sob custódia; tratamento e questões éticas permanecem pendentes. Optimus Bayverse explicitamente identificado cap 32, demonstra ressentimento ligado à antiga amizade com Megatronus e à história de Cybertron; não generalizar para todas as variantes. Cassandra passa de questionamento institucional a confronto verbal com Megatron. Para evento: pavilhão residencial e cultural, jardins, logística de correspondência, memória de Hong Kong e assistência civil, diálogo independente entre líderes; preservar privacidade e participação voluntária. Diagramas mestre 7.0 e comando 6.3. Próxima linha 1261. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — oitava passagem (linhas 1261–1440)
+
+Final cap 32, caps 33–34 e parte 35. Conselho dos Últimos é denominação popular nas redes, não órgão formal; Kratos demonstra reflexão sobre proteção e perdas, Optimus carrega responsabilidade pelo povo, Slayer rejeita adoração e associa sua missão à perda do lar. Não tratar isolamento ou sofrimento como virtudes necessárias. Base Ceifadora é centro de comando e ponto de retorno da entrevista; equivalência com Nexus pendente. Chief declara Bunker 0 e capacidade planejada de cidades modulares para 2 bilhões, não ocupação existente. Rin atribui a Artoria e Shirou preservação das fontes por purificação ficcional. V filtra perguntas públicas, Ghost reconfirmado ALFA, Price acompanha imprensa, Charlie realiza transporte. Cap 34 mostra manifestação pública favorável e origem do apelido Último Bastião, não comprova unanimidade. Cap 35 reúne Cybertron restaurada, Reino das Sombras, Mundo das Divindades e mundo de Gate em Sistema de Mundos Convergentes; não inferir soberania Baluarte. Portal de Ginza em Tóquio, Divisão Mecanizada protege cidade, comandante não identificado. Ilene situa encontro Godzilla/Slayer em 2101, intervalo de quatro anos e ano 2106 não plenamente conciliados. Para evento: memória pública, pavilhões culturais dos mundos, preservação da água, participação da imprensa e manifestações cívicas voluntárias. Diagramas mestre 7.1 e comando 6.4. Próxima linha 1441. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — encerramento e consolidação
+
+Consulta das linhas 1441–1620 retornou conteúdo vazio; releitura 1400–1440 confirma encerramento no cap 35, Portal de Ginza, sem desfecho adicional. Fonte original SHA 04c3585461f45407c30b0e9421248dff464776ec. Arco 10 concluído na revisão cumulativa (35 capítulos, linhas 1–1440 consultadas em oito passagens). Consolidar Porta de Ferro, Setor Ômega, Infinity, Cidade Militar, Dique Alpha, Base Ceifadora, setor residencial, programas civis, Codex, Comando Tático e Sistema de Mundos Convergentes. Manter distinção entre aliança imperial/Autobot e hierarquia interna; Chief lidera ALFA, Price/Ford comando conjunto Bravo documentado no arco 08, Price/Ghost também identificados ALFA no arco 10 sem resolução de filiação permanente; Charlie transporte/logística/segurança, comando e vice desconhecidos; Divisão Mecanizada comando desconhecido. Não transformar Conselho dos Últimos em órgão formal. Preservar inconsistências cronológicas e distinção entre declarações de personagens e fatos narrados. Evento dos 27 quarteirões: exposições culturais, científicas, residenciais e históricas, imprensa e visitas autorizadas propostas, sem presumir acesso irrestrito. Diagramas mestre 7.2 e comando 6.5. Progresso cumulativo 10/25 (40%), 80 atualizações. Próximo arco 11, a identificar no diretório original. Nenhum original, main ou Vercel alterado.
