@@ -162,3 +162,11 @@ Consulta adicional: capítulos intermediários 8–17, por seleção de títulos
 **Diretriz adicional para a reconstrução:** dar a cada grande revelação pelo menos duas reações contrastantes. Mostrar a perspectiva dos moradores, técnicos e convidados, além do conselho. Inserir uma pausa emocional antes do clímax festivo. Não pressupor que todos os personagens admiram todas as decisões de Slayer.
 
 **Progresso:** arco 01 em análise avançada; 0/25 leituras integrais confirmadas. Nenhum arco original alterado.
+
+### Arco 01 — terceira passagem: chegada dos aliados e identidade coletiva
+
+Fonte direta: linhas 230–390, capítulos 3–5. Pentecost espera helicópteros e recebe uma frota estelar; Chuck interpreta a chegada como invasão, Herc procura tranquilizá-lo, Mako investiga a tecnologia e Raleigh questiona a relação de poder. Optimus assume responsabilidades de infraestrutura junto à UNSC; Cortana traduz conceitos desconhecidos para os anfitriões. O encontro dos cientistas com a comitiva combina surpresa, humor e cansaço diplomático.
+
+Aplicação: estruturar a chegada ao festival em torno de expectativas comuns que são superadas por revelações fantásticas. Dar funções próprias a Optimus, Cortana e aos anfitriões; não usar os aliados apenas como figurantes. Mostrar os portais pelo olhar de quem nunca os viu. A escala deve produzir também perguntas e divergências, não admiração automática. Distinguir a Infinity deste arco das versões posteriores.
+
+Progresso: revisão parcial ampliada do arco 01; leitura integral ainda não certificada. Nenhuma alteração nos originais.
