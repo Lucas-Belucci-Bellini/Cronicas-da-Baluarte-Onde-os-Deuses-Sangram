@@ -280,3 +280,53 @@ Final do capítulo 16, capítulos 17–18 e início do 19. O Portal de Resposta 
 Aplicação ao evento: atualizar o portal de Night City para conexão confirmada nesta etapa do cânone; propor exposição histórica de mobilidade dimensional e convivência entre V, Jackie e Johnny, condicionada aos desfechos posteriores. Considerar uma mesa de debates sobre ética da tecnologia e autonomia, com Rin, Artoria e pesquisadores. A defesa dos vizinhos por V reforça a importância de ouvir moradores no projeto dos 27 quarteirões. Não presumir consentimento de todos os residentes nem reproduzir procedimentos militares do arco no evento.
 
 Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1081. Nenhum arquivo original alterado.
+
+### Arco 03 — sétima passagem (linhas 1081–1260)
+
+Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
+
+## 13. Diagrama mestre cumulativo da Baluarte — versão 1
+
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 1260. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+
+```mermaid
+flowchart TD
+ B[Fortaleza Baluarte / Castelo da Humanidade]
+ B --> H[História]
+ H --> H1[Arco 01: Hong Kong e PPDC]
+ H --> H2[Arco 02: CDM]
+ H --> H3[Arco 03: Graal e Mega-Terra]
+ B --> G[Governança e personagens]
+ G --> S[Slayer]
+ G --> P[Pentecost]
+ G --> O[Optimus Prime]
+ B --> F[Organizações]
+ F --> PP[PPDC / CDM: nomenclatura a verificar]
+ F --> EI[Esquadrão Imortal]
+ F --> TB[Task Force Bastion]
+ F --> AR[Força-Tarefa Argent: Artoria e Shirou]
+ F --> U[UNSC / Autobots / 141]
+ B --> T[Tecnologia e pesquisa]
+ T --> J[Jaegers: DEUS IRAE e Gipsy Avenger]
+ T --> C[Argent / magia / Drift]
+ T --> R[Gottlieb / Rin / Archer / Shirou]
+ T --> PO[Portais]
+ PO --> PS[Portal Sombra: arco 01]
+ PO --> NC[Ninho do Fantasma: ativo no arco 03]
+ B --> M[Mega-Terra e regiões]
+ M --> FY[Fuyuki]
+ M --> NY[Night City: V / Jackie / Johnny]
+ M --> W[Wasteland]
+ B --> D[Relações externas]
+ D --> L[Liga da Justiça / Vingadores]
+ D --> MI[Militech: colaboração condicional]
+ D --> AS[Arasaka: relação indefinida]
+ D --> NU[NUSA: contato via Songbird]
+ B -.-> E[Evento histórico: propostas]
+ E --> Q[27 quarteirões]
+ E --> EX[Exposições e cultura]
+ E --> I[Portais Infinity e Terra Oca: a confirmar]
+ E --> CV[Moradores e memória local]
+```
+
+Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
