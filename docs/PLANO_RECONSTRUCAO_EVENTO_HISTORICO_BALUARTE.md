@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 6.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 6.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -511,7 +511,11 @@ flowchart TD
  TO6 --> MAL9[Malenka: civilização Iwi na Terra Oca]
  MAL9 --- NX8
  MAL9 --> TEM9[Grande Templo de Quartzo]
- TEM9 --- MOT9[Mothra: retorno anunciado, pendente]
+ TEM9 --- MOT9[Mothra: retorno confirmado cap 28]
+ RI9 --- SH9[Shimo: libertada cap 29]
+ TO6 --- GE9[Godzilla: forma evoluída, aliado autônomo]
+ P259 --> PD9[Postos 24 e 25: destruídos cap 26]
+ NX8 --- BN9[Base Nexus: nomenclatura a esclarecer]
  TO6 --> RI9[Reino Inferior: Skar King e Shimo]
  B --> SUP9[Divisão de Superfície: proteção civil]
  ZM9 --> P259[Expansão de 25 postos autorizada; conclusão pendente]
@@ -633,7 +637,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 5.4
+## 14. Diagrama de comando das equipes — versão 5.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -747,7 +751,11 @@ flowchart TD
  NXC8 --- MONRES8[Jia e sobreviventes da Monarca: residentes protegidos]
  BRAV6 --> RH9[Russell Hampton: integrante confirmado no cap 8; cargo interno pendente]
  BRAV6 --> SF479[Sam Fisher e Agente 47: liderança circunstancial cap 10; não substitui comando permanente]
- AL6 --> CHIEF9[Master Chief: liderança explícita da ALFA cap 22]
+ AL6 --> CHIEF9[Master Chief: liderança explícita da ALFA cap 22; reconfirmada caps 26 e 27]
+ BRAV6 --- PR26[Price: coordenação circunstancial cap 26]
+ CHIEF9 --- AER9[Coordenação aérea circunstancial cap 27]
+ IWI9 --- MOTC9[Mothra: aliada autônoma, retorno cap 28]
+ S --- SHC9[Shimo: libertada, vínculo institucional não confirmado]
  SF479 --- PR7
  B --> CHAR9[Equipes Charlie: segurança; comandante e membros pendentes]
  B --> SUPC9[Divisão de Superfície: comandante pendente]
@@ -1086,3 +1094,7 @@ Caps 10–16 e início cap 17. Sam Fisher e Agente 47 explicitamente lideram a B
 ### Arco 09 — terceira passagem (linhas 361–540)
 
 Final cap 17, caps 18–23 e título cap 24. Skar King antagonista, Shimo criatura primordial submetida ao seu controle; história ancestral narrada nos cristais Iwi. Cap 18 confirma Fisher e 47 sob coordenação Price; cap 22 explicita Chief líder ALFA. Equipes Charlie (Segurança) nomeadas cap 21, comandante, vice e composição pendentes. Divisão de Superfície confirma atuação de proteção civil em Roma cap 23, liderança desconhecida. Ponte declarada pronta cap 18 e 25 postos mencionados cap 19, sem comprovação individual de conclusão ou operação de todos. Posto 9 mencionado cap 20, região ocidental distinta da Zona Morta. Malenka, cidade oculta com milhares de Iwi, pirâmides de quartzo e Grande Templo, autoridades Rainha Iwi e Líder Iwi não nomeadas; não presumir subordinação administrativa à Baluarte. Cap 21 descreve integração de infraestrutura ao Nexo; consentimento e termos políticos pendentes. Jia guia encontro e interpreta tradição, contradiz leitura ampla de última Iwi no arco 08; origem e relação com comunidade da Ilha da Caveira pendentes. Líder Iwi demonstra temor, Rainha promove diálogo, Trapper respeita templo e mantém amizade com Ilene, Kong coopera com logística e demonstra autonomia, Slayer aceita conhecimento local. Profecia anuncia Mothra, retorno ainda pendente; identidade do gigante metálico na profecia ambígua. Scylla derrotada em Roma, Godzilla repousa no Coliseu. Para evento: representação cultural Iwi mediante consentimento, galeria de cristais e história ancestral, ciência e diálogo entre autoridades; distinguir instalações de comunidades autônomas. Diagramas mestre 6.1 e comando 5.4. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
+
+### Arco 09 — quarta passagem (linhas 541–720)
+
+Caps 24–29 e parte cap 30. Godzilla derrota Tiamat, assume forma evoluída magenta e demonstra autocontrole para preservar habitantes da Baluarte cap 25. Kong e Godzilla cooperam sem subordinação permanente. Chief reconfirmado líder ALFA caps 26–27, Price coordena Bravo cap 26, Ford ausente sem evidência de mudança de cargo. Chief exerce coordenação aérea circunstancial cap 27; Charlie presente, comando desconhecido. Ilene, Bernie e Trapper acompanham Jia no templo; Ratchet e Trapper colaboram em tecnologia ficcional. Mothra retorna cap 28; Shimo libertada cap 29, sem vínculo institucional confirmado. Skar King derrotado, desfecho final pendente de leitura. Postos 24 e 25 destruídos cap 26, demais estados individuais desconhecidos. Malenka integrada à infraestrutura do Nexo; Base Nexus aparece como denominação cuja equivalência não foi explicitada. Slayer opera Jaeger pessoal não nomeado neste trecho, não presumir identidade com DIES IRAE. Para evento: retrospectiva cultural do retorno de Mothra, autonomia dos Titãs, reconhecimento das equipes científicas e reconstrução dos postos como tema histórico, sem presumir reconstrução concluída. Diagramas mestre 6.2 e comando 5.5. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
