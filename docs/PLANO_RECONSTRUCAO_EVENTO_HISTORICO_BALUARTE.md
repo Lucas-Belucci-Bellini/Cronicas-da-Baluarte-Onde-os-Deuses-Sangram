@@ -206,3 +206,11 @@ Estado: revisão editorial dos 23 capítulos do arco 01 concluída em passagens 
 - Continuidade a verificar: o título do capítulo 1 indica dez anos, mas seu texto menciona cinco anos desde o fechamento da Fenda; o capítulo 2 indica dez. Registrar a divergência sem corrigir o original nem fixar uma data arbitrária.
 
 Estado: arco 02 iniciado, leitura parcial até a linha 180. Arco 01 revisado editorialmente. Próxima leitura: linha 181 em diante. Somente este documento foi alterado.
+
+### Arco 02 — segunda passagem (linhas 181–360)
+
+Final do capítulo 4, capítulos 5–6 e abertura do 7. Mako e Raleigh assumem uma investigação conjunta; Tendo Choi interpreta dados para o comando. Slayer consulta Pentecost antes da decisão seguinte, preservando a autoridade compartilhada. A convocação dos Hansen, Cherno e Crimson reforça a identidade coletiva do Esquadrão Imortal. Newton aparece como CEO da Shao Corporation; seu reencontro com Hermann combina afeto, entusiasmo científico e desconforto, enquanto Liwen Shao participa da exposição tecnológica em Tóquio. Jake e Nate mantêm contraste entre irreverência e disciplina; Jake procura recuperar a confiança após um revés.
+
+Aplicação ao Evento Histórico: usar a exposição de Tóquio como precedente de apresentação tecnológica, sem reproduzir seu conflito; dar a cientistas e técnicos espaço para apresentar projetos e conversar; incluir reencontros dos veteranos e participação ativa da nova geração. Diferenciar o papel empresarial de Newton nesta fase de sua situação nos arcos posteriores, ainda a verificar. Mostrar Slayer consultando outros responsáveis antes de decisões urbanas e preservar a autonomia de Mako e Pentecost. O humor deve surgir do contraste entre personalidades, não de bordões repetidos.
+
+Estado: arco 02 parcialmente revisado até a linha 360; próxima passagem começa na linha 361. Nenhum original alterado.
