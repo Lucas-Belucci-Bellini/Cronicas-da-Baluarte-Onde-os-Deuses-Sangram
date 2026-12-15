@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -400,6 +400,10 @@ flowchart TD
  SH6 --> OR6[Hangar orbital mencionado no cap 5]
  SH6 --> VE6[VEGA: suporte tecnológico]
  ALFA6 --> PE6[Pelican-01: transporte]
+ ALFA6 --- AV6[C-17 da Força Aérea: transporte circunstancial no cap 9]
+ PE6 --- RES6[Pelicans UNSC / Chinooks / Black Hawks: resgate no cap 8]
+ SF6 --> CIV6[Hospital e evacuação civil: cap 8]
+ SF6 --> GG6[Golden Gate: danificada no cap 8]
  ALFA6 --> HJ6[Jaeger Hell-Breaker: distinto da nave USC-Hellbreaker]
  B --> BR6[Equipe Bravo: criada no cap 7]
  M --> HON6[Honolulu]
@@ -489,7 +493,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.3
+## 14. Diagrama de comando das equipes — versão 3.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -556,7 +560,9 @@ flowchart TD
  BRAV6 --> VT6[Victor Troska]
  BRAV6 --> AG6[Agente 47]
  BRAV6 --> SAM6[Sam Fisher]
- BRAV6 --> FOR6[Ford Brody]
+ BRAV6 --> FOR6[Ford Brody: liderança circunstancial no cap 9]
+ BRAV6 --- MH6[Sargento Morales e Capitão Hampton: liderança conjunta de contingente no cap 9; filiação permanente incerta]
+ J6 --> SA6[Sasha Kaidonovsky: piloto de Cherno Alpha no cap 10]
  AL6 --- GF6[G-Man / Gordon Freeman]
  AL6 --> RF6[Reforços: Cooper / BT-7274 / Kratos / Gilgamesh]
  AL6 --> VR6[V e Ratchet: suporte]
@@ -733,3 +739,7 @@ Meses após queda de Davoth, capítulos 1–3 e início do 4. ALFA TIME criada p
 ### Arco 06 — segunda passagem (linhas 181–360)
 
 Final do capítulo 4, capítulos 5–6 e parte do 7. Serizawa interpreta Godzilla como restaurador do equilíbrio; V colabora com Monarca. VEGA e hangar orbital do Sherrodome mencionados, Pelican-01 identificado. Jaeger Hell-Breaker pilotado por Slayer no cap 5, distinto da nave USC-Hellbreaker; relação com DEUS IRAE não esclarecida. Cap 6 identifica Striker Eureka, Cherno Alpha, Crimson Typhoon e Gipsy Danger; não inferir substituição definitiva do quinto. Ghost e Soap lideram resgate circunstancial de Ford e Akio no cap 7. Bravo fundada por Slayer com Ben Kerry, David Armstrong, Victor Troska, Agente 47, Sam Fisher e Ford Brody; comandante permanente e vice não nomeados. Ford demonstra cuidado com Akio; Chief prioriza civis; Slayer defende transparência e acolhimento familiar, Serizawa cautela científica, Stenz diverge de Serizawa sobre Titãs. Elle e Sam aparecem em São Francisco no cap 6, embora Slayer encaminhe Ford ao aeroporto de Honolulu para encontrá-los no cap 5: continuidade a verificar. Segundo MUTO emerge em Nevada. Para evento: catálogo separado de naves e Jaegers, exposição histórica da Bravo, reconhecimento de resgate civil e ciência Monarca. Diagramas mestre 4.0 e comando 3.3. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — terceira passagem (linhas 361–540)
+
+Final do cap 7, caps 8–10 e parte do 11. Ford exerce liderança circunstancial junto ao sargento Morales e capitão Hampton no cap 9; comando permanente da Bravo e filiação destes dois ainda não confirmados. Sasha Kaidonovsky explicitamente piloto de Cherno Alpha no cap 10. Pelicans UNSC, Chinooks e Black Hawks aparecem em resgate; C-17 da Força Aérea transportam equipes no cap 9, sem comprovação de propriedade Baluarte. Elle permanece no hospital como enfermeira e Sam é evacuado; Golden Gate sofre danos. Stenz contraria alertas de Slayer e Serizawa, evidenciando autonomia e divergência institucional. Godzilla coopera circunstancialmente com Jaegers; MUTO macho morre no cap 11, situação final da fêmea pendente. Continuidade: Ford descrito como único sobrevivente do incidente ferroviário no cap 8, mas Bravo é extraída e reaparece; não inferir morte dos demais. David Armstrong não citado na composição do cap 9, sem confirmação de saída. Para evento: catálogo de aeronaves com distinção de propriedade, homenagem a profissionais de saúde e resgate, exposição histórica da Golden Gate e cooperação entre Titãs e Jaegers. Diagramas mestre 4.1 e comando 3.4. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
