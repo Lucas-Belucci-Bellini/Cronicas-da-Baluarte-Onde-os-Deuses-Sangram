@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 6.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 6.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -508,6 +508,12 @@ flowchart TD
  HF9 --- ZM9
  NX8 --> PF9[Ponte de Ferro: projeto de conexão permanente]
  PF9 --- ZM9
+ TO6 --> MAL9[Malenka: civilização Iwi na Terra Oca]
+ MAL9 --- NX8
+ MAL9 --> TEM9[Grande Templo de Quartzo]
+ TEM9 --- MOT9[Mothra: retorno anunciado, pendente]
+ TO6 --> RI9[Reino Inferior: Skar King e Shimo]
+ B --> SUP9[Divisão de Superfície: proteção civil]
  ZM9 --> P259[Expansão de 25 postos autorizada; conclusão pendente]
  P259 --> P219[Posto 21: construção iniciada]
  MT9 --- UM9[Unidade médica móvel]
@@ -627,7 +633,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 5.3
+## 14. Diagrama de comando das equipes — versão 5.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -741,6 +747,11 @@ flowchart TD
  NXC8 --- MONRES8[Jia e sobreviventes da Monarca: residentes protegidos]
  BRAV6 --> RH9[Russell Hampton: integrante confirmado no cap 8; cargo interno pendente]
  BRAV6 --> SF479[Sam Fisher e Agente 47: liderança circunstancial cap 10; não substitui comando permanente]
+ AL6 --> CHIEF9[Master Chief: liderança explícita da ALFA cap 22]
+ SF479 --- PR7
+ B --> CHAR9[Equipes Charlie: segurança; comandante e membros pendentes]
+ B --> SUPC9[Divisão de Superfície: comandante pendente]
+ JIA8 --- IWI9[Rainha e Líder Iwi: autoridades locais de Malenka; relação hierárquica pendente]
  SF479 --- SAM6
  SF479 --- AG6
  ILE8 --- XEN9[Pesquisa xenobiológica: Ilene, Ratchet e Gordon Freeman]
@@ -1071,3 +1082,7 @@ Caps 1–9. Entrevista de Ilene Andrews à CNN em Atlanta, apresentada por Antho
 ### Arco 09 — segunda passagem (linhas 181–360)
 
 Caps 10–16 e início cap 17. Sam Fisher e Agente 47 explicitamente lideram a Bravo na missão do cap 10, liderança circunstancial que não revoga comando conjunto Price/Ford do arco 08. Laboratório de Xenobiologia no Nexo, Ilene coordena pesquisa com Ratchet e Gordon Freeman; marca rúnica e energia dimensional são fenômenos ficcionais, autoria ainda desconhecida. V presta suporte tecnológico. Zona Morta apresenta anomalias de espaço e tempo, torre de obsidiana mencionada. Kong solicita colaboração por intermédio de Jia, demonstrando iniciativa e confiança; Slayer interrompe investigação inicialmente por prudência e depois aceita nova exploração. Jardim de Meditação mencionado, equivalência com Jardim de Jia não demonstrada. Cap 16 autoriza expansão de 25 postos e projeto Ponte de Ferro, construção do Posto 21 iniciada; conclusão não confirmada. Diretrizes de efetivo internamente incompatíveis, sem consolidar quantitativos. Trapper coordena unidade médica móvel. Cap 17 apresenta protótipo ficcional de bracelete de comunicação e monitoramento para Kong. Cinco Jaegers nomeados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango. Destino dos ocupantes do Posto 20 continua não confirmado individualmente. Jia aparece em locais distintos entre caps 10 e 11 sem transição explícita. Para evento: pavilhão de xenobiologia, exposição da Ponte de Ferro como projeto, colaboração científica e comunicação com Kong; não presumir conclusão da expansão. Diagramas mestre 6.0 e comando 5.3. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 09 — terceira passagem (linhas 361–540)
+
+Final cap 17, caps 18–23 e título cap 24. Skar King antagonista, Shimo criatura primordial submetida ao seu controle; história ancestral narrada nos cristais Iwi. Cap 18 confirma Fisher e 47 sob coordenação Price; cap 22 explicita Chief líder ALFA. Equipes Charlie (Segurança) nomeadas cap 21, comandante, vice e composição pendentes. Divisão de Superfície confirma atuação de proteção civil em Roma cap 23, liderança desconhecida. Ponte declarada pronta cap 18 e 25 postos mencionados cap 19, sem comprovação individual de conclusão ou operação de todos. Posto 9 mencionado cap 20, região ocidental distinta da Zona Morta. Malenka, cidade oculta com milhares de Iwi, pirâmides de quartzo e Grande Templo, autoridades Rainha Iwi e Líder Iwi não nomeadas; não presumir subordinação administrativa à Baluarte. Cap 21 descreve integração de infraestrutura ao Nexo; consentimento e termos políticos pendentes. Jia guia encontro e interpreta tradição, contradiz leitura ampla de última Iwi no arco 08; origem e relação com comunidade da Ilha da Caveira pendentes. Líder Iwi demonstra temor, Rainha promove diálogo, Trapper respeita templo e mantém amizade com Ilene, Kong coopera com logística e demonstra autonomia, Slayer aceita conhecimento local. Profecia anuncia Mothra, retorno ainda pendente; identidade do gigante metálico na profecia ambígua. Scylla derrotada em Roma, Godzilla repousa no Coliseu. Para evento: representação cultural Iwi mediante consentimento, galeria de cristais e história ancestral, ciência e diálogo entre autoridades; distinguir instalações de comunidades autônomas. Diagramas mestre 6.1 e comando 5.4. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
