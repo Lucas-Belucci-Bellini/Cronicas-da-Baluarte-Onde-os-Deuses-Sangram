@@ -1,0 +1,140 @@
+# Plano editorial — Evento Histórico: Projeto X, Nível Baluarte
+
+> **Status:** proposta de reconstrução, NÃO cânone confirmado. **Ideia matriz:** Slayer. **Fonte visual:** imagem aérea enviada pelo autor com duas fileiras de casas e corredor central marcado em vermelho. **Escopo:** primeiro planejar; não reescrever nem alterar os 25 arcos originais.
+
+## 1. Objetivo dramático
+
+O evento precisa provocar a sensação de que o leitor está PRESENCIANDO a Baluarte transformar uma festa em uma cidade-festival interdimensional. Não basta enumerar armamentos e veículos. A graça está na escalada impossível, no espanto dos convidados, na contradição entre VEGA e a improvisação dos personagens, e no motivo por trás da grandiosidade.
+
+**Frase-tema:** “Para qualquer outro mundo, uma festa ocupa uma rua. Para a Baluarte, ocupa 27 quarteirões, liga dois universos e ainda falta estacionamento.”
+
+## 2. Base canônica examinada
+
+O README descreve a Baluarte como força militar e tecnológica interdimensional, com equipes ALFA–SIERRA, Autobots, BT, portal, QG na Terra Oca e Infinity Dreadnought. O roteiro estabelece que as equipes, Autobots e BT costumam agir juntos; seus veículos normalmente ficam na Infinity, e Arthur/Sylvie e Slayer/Serrat têm comunicações mentais específicas.
+
+Amostras diretas lidas dos arcos 1, 5, 10, 15, 19, 22, 23, 24 e 25 (além do README e roteiro) indicam: invasões que escalam rapidamente; logística descomunal descrita com detalhes; choque entre tecnologia e magia; VEGA como organizador; Slayer como decisor; e humor de personagens em meio a ações gigantescas. O arco 23 já prevê um festival de Tempest, a Infinity de 26 km, demonstrações e corridas de rua; portanto, **não apresentar festival, Infinity ou corrida como inéditos no universo**. Determinar em revisão onde encaixar a reconstrução para não confundir o festival de Tempest com a nova festa.
+
+**Limite da revisão:** foram identificados todos os arquivos dos arcos 1 a 25, mas esta versão do plano NÃO representa leitura integral de seus milhões de caracteres. Antes da reescrita final, verificar os capítulos imediatamente adjacentes ao evento, cronologia, personagens presentes, localização e consequências.
+
+## 3. Premissa da expansão
+
+Slayer propõe adquirir, de forma consensual e com realocação integral de famílias e negócios, **27 quarteirões** contíguos para um festival temporário. As edificações nas duas fileiras centrais deixam de existir **após a desocupação**, e os materiais são aproveitados para reconstruções melhores em outros lugares. A referência aérea não é um endereço a ser identificado: é um **modelo de composição urbana** com um corredor central. O resultado é uma avenida colossal, como um hangar a céu aberto, cercada de zonas temáticas. Nenhum morador é tratado como descartável: cenas de negociação, surpresa e benefício local tornam a escala convincente.
+
+O evento não será uma demonstração bélica funcional no meio da plateia: os arsenais aparecem como exposição ficcional com sistemas inertes; a salva de canhões é teatral ou simulada; foguetes são lançados em área remota, vistos por transmissão e holografia, enquanto o palco exibe o espetáculo; pistas e Ospreys ficam separados das multidões. A festa pode parecer fora de controle sem precisar colocar visitantes em perigo.
+
+## 4. Masterplan narrativo — 27 quarteirões
+
+| Zona | Quarteirões | Experiência principal |
+| --- | ---: | --- |
+| A. Corredor da Ruptura | 1–5 | Duas fileiras originais transformadas em boulevard de entrada, telões, DJs, cenografia do antigo bairro, praça central. |
+| B. Garagem Impossível | 6–9 | Avenger, Terrorbyte, Centro de Operações Móvel (MOC), carros modificados, veículos GTA Online, competição de carros parados e exposição. |
+| C. Arsenal das Eras | 10–13 | Exposição estática de veículos militares históricos e futuristas; demonstradores cenográficos desativados. |
+| D. Céu Aberto | 14–17 | Aeródromo ficcional em zona reservada, pista de pequeno/médio/grande porte tratada como infraestrutura fantástica e pátio amplo para Ospreys. |
+| E. Portais Gêmeos | 18–20 | Portal visível para a Infinity Dreadnought e segundo portal para a Terra Oca/QG; fluxo de personagens e espetáculo dimensional. |
+| F. Praça das Nações | 21–23 | Gastronomia de mundos, churrascarias e festivais culturais; caminhões de bebidas e comidas, incluindo opções sem álcool. |
+| G. Circuito do Caos | 24–25 | Corrida ficcional em pista fechada com arquibancadas e simulação dimensional. |
+| H. Grande Palco e Epílogo | 26–27 | Show de luzes, grande contagem regressiva, vista holográfica do lançamento remoto, homenagem aos aliados, final dramático. |
+
+**Nota de escala:** 27 quarteirões não comportariam de modo realista pista de grande porte, voo de transporte pesado, foguete, milhões de convidados e veículos colossais. Dentro da ficção, resolver isso usando **expansão espacial dimensional** e anexos separados na Infinity/Terra Oca. Não transformar esta tabela em projeto de engenharia real.
+
+## 5. Escalada em dez sequências
+
+1. **A reunião que devia durar cinco minutos.** Slayer anuncia a compra de 27 quarteirões; um silêncio completo; alguém pergunta se ele quer dizer 27 lotes; ele confirma 27 quarteirões.
+2. **A assinatura impossível.** Reuniões com moradores e empresários; mudança assistida, compensações e novas moradias; o bairro se transforma sem apagar sua memória.
+3. **O primeiro caminhão.** Chega o fornecimento de churrasco e bebidas. O motorista pergunta onde descarregar. VEGA responde com a planta de uma cidade.
+4. **A revelação aérea.** A câmera sobe: duas fileiras removidas abrem um corredor de luz no centro, cercado de hangares, pátios e palcos.
+5. **O estacionamento mais absurdo da história.** Avenger, Terrorbyte, MOC, garagem GTA e carros de mundos diversos desfilam, sem manobras perigosas perto de público.
+6. **O arsenal vira museu vivo.** Veículos de várias eras, Jaegers no horizonte e Autobots em interação com convidados, sem disparos reais.
+7. **A noite de duas portas.** Um portal para a Terra Oca; outro para a Infinity. Convidados veem um céu artificial e o hangar da nave em uma mesma esquina.
+8. **A corrida e os shows.** Corrida em circuito isolado, música, disputas amistosas, churrasqueiras e a multidão torcendo por pilotos.
+9. **O céu responde.** Canhões cerimoniais simulados, hologramas e transmissão do lançamento de foguete a partir de instalação remota; a Infinity faz aparição dramática.
+10. **O depois é a verdadeira cena histórica.** A festa deixa legado: bairro reconstruído, monumento, alianças, consequências políticas, memórias, piadas e repercussão entre universos.
+
+## 6. Voz dos personagens e decisões de estilo
+
+- **Slayer:** fala direta, ordens curtas, demonstrações monumentais; não o tornar um anfitrião genérico tagarela.
+- **VEGA:** precisão logística e números absurdos comunicados com serenidade. Serve de contraste com o caos.
+- **Arthur:** reage ao absurdo com sarcasmo e inteligência, mas conserva seu próprio arco. Conferir em cada cena se é Arthur Leywin ou outro Arthur.
+- **Rimuru:** media o aspecto cultural e diplomático; não perder sua função estratégica.
+- **Dante/Deadpool:** humor e comentários meta pontuais; jamais tirar o peso emocional de todas as cenas.
+- **Optimus/Autobots:** impacto visual acompanhado de postura e valores reconhecíveis, não meros adereços.
+- **Moradores e visitantes:** o evento só parece gigantesco quando vemos alguém comum procurando uma churrascaria e encontrando uma nave à sua frente.
+
+### Regras de redação
+
+Capítulos longos, diálogos abundantes, **títulos de capítulo com ##** e **quebras de cena com ###**, conforme roteiro. Cada aumento de escala exige: (1) uma sensação concreta (som, luz, vibração, cheiro de churrasco), (2) uma reação individual, (3) um diálogo, (4) uma consequência. Evitar parágrafos que sejam apenas inventários; alternar com cenas íntimas e cenas panorâmicas. Repetir símbolos do evento (a faixa vermelha, as duas portas, o primeiro caminhão) para produzir identidade própria.
+
+## 7. Exemplo de abertura original (rascunho, não incorporado ao cânone)
+
+### A proposta de 27 quarteirões
+
+Na mesa holográfica, VEGA exibiu um bairro comum: duas fileiras de casas, uma rua estreita e algumas árvores que ainda lutavam para lançar sombra sobre o asfalto.
+
+— Temos um problema — disse Slayer.
+
+Rimuru observou a projeção. — Outro exército atravessou uma fenda?
+
+— Estacionamento.
+
+Arthur demorou alguns segundos para responder.
+
+— Você está me dizendo que convocou o conselho inteiro por causa de estacionamento?
+
+VEGA ampliou a projeção. A rua desapareceu sob uma avenida colossal; no canto, um pequeno ícone identificava o que parecia ser um hangar.
+
+— A proposta prevê a aquisição consensual de vinte e sete quarteirões — anunciou a inteligência artificial.
+
+— Vinte e sete casas? — Rimuru tentou corrigir.
+
+— Quarteirões — confirmou Slayer.
+
+Dante olhou para Vergil. — Eu sabia que não devia deixar ele planejar a festa.
+
+— Você sugeriu que fosse “algo discreto” — retrucou Vergil.
+
+— Eu estava sendo irônico!
+
+No mapa, dois círculos surgiram em lados opostos da avenida: **TERRA OCA** e **INFINITY**. Ao centro, uma placa luminosa apareceu em letras enormes:
+
+**BEM-VINDOS À FESTA DA BALUARTE.**
+
+Arthur encarou o mapa outra vez.
+
+— Slayer... por que tem um aeródromo junto da churrascaria?
+
+— Porque o hangar ficou longe demais.
+
+VEGA acrescentou, com a serenidade de quem informava a previsão do tempo:
+
+— E já recebemos o primeiro pedido de autorização para o transporte de quarenta toneladas de espetinhos.
+
+Ninguém respondeu.
+
+No fundo da sala, alguém começou a aplaudir.
+
+## 8. Checklist antes de escrever a versão definitiva
+
+- [ ] Localizar precisamente o evento histórico e seu início/fim na cronologia.
+- [ ] Relê-lo integralmente, com os capítulos anteriores e posteriores.
+- [ ] Conferir os 25 arcos para participações, relações, poderes e consistência de datas, sem confundir material das histórias GTA paralelas com o cânone Baluarte.
+- [ ] Validar se esta festa é nova ou expansão do Festival de Fundação de Tempest (arco 23).
+- [ ] Confirmar moradores, propriedade dos quarteirões, indenizações e legado social.
+- [ ] Definir se o portal para Infinity é permanente ou temporário.
+- [ ] Definir qual nave aparece em cada época (Infinity de 5,6 km ou Dreadnought de 26 km).
+- [ ] Revisar elenco e nomenclatura ALFA–SIERRA, Autobots e BT.
+- [ ] Escrever capítulo por capítulo, testando ritmo, coerência e emoção.
+- [ ] Conservar o original, publicar reconstrução em arquivo próprio e submeter revisão antes de integrar à história.
+
+## 9. Fontes no repositório
+
+- [README](../README.md)
+- [Roteiro](../historias/roteiro/01-roteiro.md)
+- [Arco 1](../historias/cronicas-da-baluarte/01-a-chegada-do-caos.md)
+- [Arco 5](../historias/cronicas-da-baluarte/05-guerra-multiversal-o-renascimento-de-cybertron.md)
+- [Arco 10](../historias/cronicas-da-baluarte/10-o-ultimo-bastiao.md)
+- [Arco 15](../historias/cronicas-da-baluarte/15-as-cinzas-do-amanha.md)
+- [Arco 19](../historias/cronicas-da-baluarte/19-o-limiar-do-infinito.md)
+- [Arco 22](../historias/cronicas-da-baluarte/22-o-despertar-do-ferro.md)
+- [Arco 23](../historias/cronicas-da-baluarte/23-tempestade-de-aco-e-magia.md)
+- [Arco 24](../historias/cronicas-da-baluarte/24-o-despertar-do-monarca.md)
+- [Arco 25](../historias/cronicas-da-baluarte/25-a-nevoa-e-o-aco.md)
