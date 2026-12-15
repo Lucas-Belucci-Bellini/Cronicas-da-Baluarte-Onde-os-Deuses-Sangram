@@ -285,9 +285,9 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 1.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 1.4
 
-Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 1800. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 1980. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
 ```mermaid
 flowchart TD
@@ -322,12 +322,20 @@ flowchart TD
  D --> MI[Militech: colaboração condicional]
  D --> AS[Arasaka: relação indefinida]
  D --> NU[NUSA: Myers resgatada e acolhida na Fortaleza]
- NU --> SO[Songbird: resgatada, tratamento iniciado]
+ NU --> SO[Songbird: condição neural estabilizada]
  LC --> NM[Ninho do Metrô: BOA ativa]
  NC --> NM
  D --> FR[Frank Radebaugh: derrotado no capítulo 30]
- AS --> HA[Hanako: sucessão proposta]
- D --> AL[Aliança tripla: proposta autorizada]
+ AS --> HA[Hanako: CEO interina no capítulo 33]
+ D --> AL[Aliança tripla: consolidada no capítulo 34]
+ AL --> EC[Capital / logística / infraestrutura]
+ B --> GOV[Governo: NUSA e PPDC no capítulo 34]
+ GOV --> NU
+ GOV --> PP
+ NC --> LOG[Ninho do Fantasma: centro logístico]
+ NM --> MON[Estação de monitoramento]
+ D --> LX[LexCorp: antagonista]
+ LX --> NG[Newton Geiszler: colaborador de Luthor]
  AL --> AS
  AL --> MI
  B --> MED[Área médica: Gottlieb e engenheiros PPDC]
@@ -357,3 +365,7 @@ Final do capítulo 25, capítulos 26–28 e início do 29. Resgate de Myers conf
 ### Arco 03 — décima passagem (linhas 1621–1800)
 
 Final do capítulo 29, capítulos 30–31 e início do 32. Songbird é resgatada e encaminhada à área médica da Fortaleza, com Gottlieb, engenheiros da PPDC e Shirou; cura definitiva não confirmada. Radebaugh é derrotado. Myers é recebida em ala segura. Reunião no War Room reúne Slayer, Pentecost, Mako, Chief e Saburo, sem implicar composição permanente de conselho. Saburo propõe Hanako como sucessora e aliança com Arasaka e Militech, oferecendo capital, logística e infraestrutura; Chief manifesta desconfiança e Slayer autoriza a proposta. Hanako chega à Fortaleza no capítulo 32; sucessão e alianças ainda não consumadas no trecho. Aplicação ao evento: possíveis delegações corporativas, exposição de infraestrutura civil e logística, reconhecimento da equipe médica, diálogos sobre confiança e governança. Não presumir patrocínio ou alianças finais. Diagrama mestre 1.3. Próxima linha 1801. Nenhum original alterado.
+
+### Arco 03 — décima primeira passagem (linhas 1801–1980)
+
+Final do capítulo 32, capítulos 33–34 e início do 35. Hanako assume como CEO interina da Arasaka, Yorinobu permanece sob custódia e Militech formaliza aliança com Bastion. Capítulo 34 descreve NUSA e PPDC como responsáveis pela lei e ordem, Arasaka e Militech pelo capital, logística e infraestrutura, Bastion pela defesa. Capítulo 35 atribui ao Ninho do Fantasma função logística, ao Ninho do Metrô monitoramento e à Fortaleza comando. Songbird tem condição neural estabilizada, sem confirmação de recuperação integral. Newton aparece como colaborador de Luthor; a transição desde o arco 02 permanece a verificar. Aplicação ao evento: delegações institucionais, exposição da história econômica e logística, reconhecimento de equipes científicas e culturais, sem presumir patrocínio efetivo ou situação final no arco 25. Diagrama mestre 1.4. Próxima linha 1981. Nenhum original alterado.
