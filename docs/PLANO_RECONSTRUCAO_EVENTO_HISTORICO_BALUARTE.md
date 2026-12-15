@@ -285,9 +285,9 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 1.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 1.8
 
-Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 2520. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
 ```mermaid
 flowchart TD
@@ -343,6 +343,9 @@ flowchart TD
  PO --> GR[Fenda do Graal: selamento do Cálice confirmado; estado da Fenda a verificar]
  T --> GG[Graal: sensor de anomalias ativo; geração energética não confirmada]
  GG --> RI[Rin: custódia designada]
+ GG --> RG[Rede Argent-Mágica: detecção global]
+ M --> CW[Capital Wasteland]
+ M --> CO[Commonwealth]
  AR --> CN[Cavaleiros da Noite]
  CN --> ST[Artoria e Shirou]
  CN --> RA[Rin e Archer: ingresso confirmado no capítulo 39]
@@ -395,7 +398,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 1.0
+## 14. Diagrama de comando das equipes — versão 1.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -415,9 +418,17 @@ flowchart TD
  N --> V[V: Oficial-Chefe]
  N --> J[Jackie: Oficial-Chefe]
  B --- U[UNSC: liderança institucional a verificar]
+ B --> FW[Equipe de missão Fallout: capítulo 45]
+ FW --> FP[Master Chief e Price: liderança conjunta da missão]
+ FW --> FV[Ghost e V: integrantes]
+ FW --> FA[Rin e Archer: apoio técnico e mágico]
  B --- L[Liga da Justiça: liderança a verificar]
  B --- AV[Vingadores: liderança a verificar]
  B --- EI[Esquadrão Imortal: liderança a verificar]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
+
+### Arco 03 — décima quinta passagem e síntese final (linha 2521 até o fim)
+
+Capítulo 45 concluído. Rede Argent-Mágica de detecção global implementada com colaboração Arasaka e Militech e supervisão regional de V e Jackie. Capital Wasteland e Commonwealth são introduzidos como próximos cenários. Master Chief e Capitão Price recebem liderança conjunta da missão Fallout; Ghost e V integram a equipe, Rin e Archer oferecem apoio técnico e mágico. Isso não estabelece liderança institucional permanente da UNSC ou da Bastion. Para o evento: galeria de história dimensional, cooperação científica e representação cultural das regiões, condicionadas aos arcos seguintes. Arco 03 revisado editorialmente em 45 capítulos; 3/25 arcos revisados, próximo arco 04. Diagrama mestre 1.8 e comando 1.1. Nenhum original alterado.
