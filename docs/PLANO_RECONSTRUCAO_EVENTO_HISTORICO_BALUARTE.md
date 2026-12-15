@@ -178,3 +178,11 @@ Leitura direta das linhas 390–580 (capítulos 5–7). Dante e Vergil provocam 
 Aplicação ao evento: alternar cenas do conselho com pequenos grupos de personagens; usar conversas entre irmãos, técnicos e convidados para criar humor orgânico. Fazer dos portais pontos de reencontro, não apenas atrações visuais. Preservar a autoridade dos anfitriões e a memória do bairro. Mostrar o trabalho dos organizadores por meio de situações cotidianas e contrastes de personalidade. Não atribuir a VEGA ações de Cortana ou Jin-Woo sem verificar a cronologia.
 
 Estado: leitura direta adicional registrada; arco 01 ainda não certificado integralmente, pois a passagem anterior dos capítulos 8–17 foi seletiva. Nenhum original alterado.
+
+### Arco 01 — quinta passagem: leitura contínua do trecho intermediário
+
+Linhas 580–1100 consultadas integralmente nesta passagem, abrangendo o final do capítulo 7, capítulos 8–16 e abertura do 17. A narrativa alterna acontecimentos externos, monitores do comando, perspectivas de pilotos e conversas privadas. Chief questiona intervenções não anunciadas de Slayer; Pentecost conserva capacidade decisória, e Slayer aceita uma decisão alternativa do marechal no capítulo 15. Os capítulos 12–13 aprofundam a confiança por meio da história pessoal de Pentecost, Raleigh e Slayer. Os engenheiros da PPDC, UNSC e Autobots trabalham juntos no capítulo 14.
+
+Aplicação editorial: mostrar a festa por perspectivas simultâneas, incluindo bastidores e visitantes; revelar surpresas gradualmente; permitir que outros líderes modifiquem propostas do Slayer; reservar espaço para reencontros e memória compartilhada. A cooperação entre organizações deve aparecer em cenas, não somente em listas. Manter a linguagem enfática, títulos e alternância de diálogos e descrição sem repetir mecanicamente os mesmos adjetivos.
+
+Progresso: trecho intermediário anteriormente seletivo agora consultado em texto contínuo. Ainda verificar cobertura das linhas iniciais e da transição entre capítulos 17–19 antes de certificar o arco completo. Originais preservados.
