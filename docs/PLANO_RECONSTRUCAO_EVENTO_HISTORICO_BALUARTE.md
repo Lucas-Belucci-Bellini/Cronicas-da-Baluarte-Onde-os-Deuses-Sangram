@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 2.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 2.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -362,6 +362,8 @@ flowchart TD
  CY --> CWFC[Cybertron WFC: Kaon]
  CY --> CPR[Cybertron Prime: descrito como sem vida]
  D --> TP[Terra de Transformers Prime: Jasper, Nevada]
+ TP --> JP5[Fortaleza de Jasper: estabelecida no cap 10]
+ TP --> NE5[Nemesis: nave Decepticon]
  TP --> UNI[Unicron: entidade ligada ao planeta]
  INST --> PAI[Shaun / Pai: autoridade observada]
  DC --> MCD[McDonough: prefeito]
@@ -428,7 +430,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 1.9
+## 14. Diagrama de comando das equipes — versão 2.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -470,6 +472,15 @@ flowchart TD
  WFC5 --> OP5[Optimus Prime WFC: líder]
  WFC5 --> BW5[Bumblebee WFC]
  WFC5 --> RW5[Ratchet WFC]
+ B --- PRIME5[Equipe Prime: cooperação inicial]
+ PRIME5 --> OPTP[Optimus Prime TF Prime: líder]
+ PRIME5 --> ARC5[Arcee: liderança circunstancial no cap 9]
+ PRIME5 --> BEE5[Bumblebee TF Prime]
+ PRIME5 --> BUL5[Bulkhead TF Prime]
+ PRIME5 --> CLI5[Cliffjumper: falecido]
+ DEC5 --- DECP5[Decepticons TF Prime: grupo distinto]
+ DECP5 --> MGP5[Megatron TF Prime: líder]
+ DECP5 --> SSP5[Starscream TF Prime: subordinado]
  B --- DEC5[Decepticons WFC: organização externa]
  DEC5 --> SS5[Starscream: afastado do comando no cap 5]
  DEC5 --> MG5[Megatron WFC: reassume liderança no cap 5]
@@ -541,3 +552,7 @@ Capítulos 1–3 e início do 4. Frota Vanguard operacional; USC-Hellbreaker, na
 ### Arco 05 — segunda passagem (linhas 181–360)
 
 Final do capítulo 4, capítulos 5–6 e parte do 7. Megatron WFC reassume liderança dos Decepticons no capítulo 5, encerrando controle temporário de Starscream; ambos continuam funcionais no trecho. Optimus WFC demonstra preocupação com Cybertron; Optimus Bayverse enfatiza preservação do planeta e riscos da energia instável. Ratchet WFC atua como especialista; V e Rin colaboram na leitura dimensional. Chief e Price exercem liderança de missão, sem novo cargo permanente confirmado. Universo Transformers Prime introduzido, com Cybertron descrito como sem vida e Terra vinculada a Unicron; Jasper, Nevada, é destino anunciado, não base já estabelecida. Sobrevivente Único reaparece com a coalizão após atribuição de responsabilidade pelo Instituto: duração e transição a verificar. Para evento: galeria das variantes de Cybertron, história das lideranças e colaboração científica, sem presumir adesão dos Decepticons. Diagramas mestre 2.6 e comando 1.9. Próxima linha 361. Nenhum original alterado.
+
+### Arco 05 — terceira passagem (linhas 361–540)
+
+Final do capítulo 7, capítulos 8–9 e parte do 10. Fortaleza de Jasper estabelecida no capítulo 10. Equipe Prime distinta dos grupos Bayverse e WFC: Optimus TF Prime exerce liderança, Arcee lidera grupo circunstancial no cap 9, Bumblebee e Bulkhead identificados; Cliffjumper falece. Megatron TF Prime lidera Decepticons locais, Starscream subordinado; Nemesis identificada como nave Decepticon, capitão formal não indicado. Três Optimus coexistem e cooperam sem fusão institucional confirmada. Jack Darby, Rafael Esquivel e Miko mencionados como civis ligados aos Autobots; preservar autonomia e proteção dos jovens. Dante e Vergil colaboram sem novo cargo formal. Arcee demonstra luto e vínculo com Cliffjumper; Optimus Prime diplomacia e preocupação com sua equipe. Continuidade: condição de Cliffjumper entre capítulos 8 e 9 apresenta descrição divergente; registrar sem corrigir. Para evento: memorial de personagens, representação das três variantes, acolhimento familiar e exposição cultural de Jasper. Diagramas mestre 2.7 e comando 2.0. Próxima linha 541. Nenhum original alterado.
