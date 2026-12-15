@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 5.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 5.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -483,6 +483,14 @@ flowchart TD
  OBS7 --- GU7[Guarnição internacional: EUA / Rússia / OTAN]
  B --> BC7[Base Central: destino da retirada no epílogo; Pacífico confirmado em 2104]
  BC7 --> INT8[Central de inteligência]
+ BC7 --> SG8[Sala de Guerra: monitoramento global e VEGA]
+ B --> BE8[Bastilha Estelar: supertransporte e fortaleza voadora]
+ BE8 --> EN8[Engenharia: Shirou / Ratchet / Autobots / UNSC]
+ BE8 --> HA8[Hangares, elevadores e centro de comando]
+ B --> PN8[Base Avançada Polo Norte: em desenvolvimento]
+ TO6 --- PN8
+ TO6 --- PS8[Vórtice Polar Sul]
+ AP8 --> HE8[HEAVs: veículos de exploração Terra Oca]
  B --> EMB8[Emblema: espada cruzando escudo sob círculo de fogo]
  B --> SON8[Tradutor de Frequência Sônica: tecnologia fictícia]
  M --> AP8[Apex Cybernetics: antagonista independente]
@@ -585,7 +593,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 4.7
+## 14. Diagrama de comando das equipes — versão 4.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -681,6 +689,13 @@ flowchart TD
  S --> MOB8[Mobilização circunstancial cap 2: Chief ALFA e Price Bravo]
  MOB8 --- AL6
  MOB8 --- BRAV6
+ BRAV6 --> DUP8[Comando conjunto Price e Ford Brody confirmado no cap 4 do arco 08; permanência e vice pendentes]
+ DUP8 --- FOR6
+ DUP8 --- PR7
+ BRAV6 --- GH8[Ghost: colaboração na operação; dupla filiação permanente não demonstrada]
+ AL6 --- GOTT8[Hermann Gottlieb: análise científica]
+ B --- ENG8[Shirou / Ratchet / Autobots / UNSC: engenharia Bastilha Estelar]
+ S --- BECO8[Bastilha Estelar: capitão permanente desconhecido]
  B --- VINT8[V: investigação tecnológica]
  B --- MAD8[Madison Russell: colaboração independente]
  MONC6 --- ILE8[Ilene Andrews: pesquisadora]
@@ -970,3 +985,7 @@ Epílogo A Sentinela do Pacífico. Posto de observação permanente estabelecido
 ### Primeira passagem (linhas 1–180)
 
 Caps 1–2 e parte do 3. Ano 2104, dois anos após arco 07. Base Central verdadeira no Pacífico, central de inteligência e câmara de meditação/manutenção de Slayer. Emblema institucional: espada cruzando escudo sob círculo de fogo; verde e preto associados à 141. Baluarte-04 na Antártida é fachada Apex, não instalação legítima. Apex antagonista, Ren Serizawa coordena operações, Maia Simmons executiva; hierarquia permanente não esclarecida. V identifica inconsistências na informação sobre Kong; Madison Russell contribui independentemente com investigação; Chief mobiliza ALFA e Price Bravo por ordem de Slayer cap 2, não prova comando permanente Bravo. Ghost, Sam Fisher e 47 presentes. Ishiro Serizawa, Mark Russell e Dra. Graham consultados; presença de Graham merece revisão de continuidade. Tradutor de Frequência Sônica fictício permite diálogo com Godzilla, aliado independente. Célula Fantasma em Pensacola e projeto Mechagodzilla associados à Apex; instalação investigada e destruída no cap 2. Cap 3 apresenta Posto Avançado 236 da Monarca, Ilene Andrews, Nathan Lind (ex-cartógrafo), Jia descrita como última Iwi e comunicação por sinais com Kong. Cap 3 afirma destruição da Ilha da Caveira por alterações climáticas associadas a Ghidorah, contrastando com território estabelecido em 2102; cronologia e localização da cúpula em relação à fachada antártica não esclarecidas. Não presumir destino da guarnição ou demais Iwi. Godzilla e Kong mantêm autonomia. Para evento: identidade visual institucional, exposição de comunicação fictícia, ciência e transparência; não presumir visitação à ilha após mudança de estado. Diagramas mestre 5.4 e comando 4.7. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 08 — segunda passagem (linhas 181–360)
+
+Restante cap 3, cap 4 e título cap 5. Cap 4 ato III confirma explicitamente comando conjunto da Bravo por Capitão Price e Ford Brody durante a operação; não definir titular/vice ou permanência sem evidência. Ghost colabora, sem comprovação de dupla filiação permanente; 47 e Sam Fisher confirmados. ALFA inclui Chief, Titus, Dante, Vergil, Optimus (variante não especificada) e Gilgamesh nesta passagem. Hermann Gottlieb analisa comportamento de Godzilla, V auxilia investigação, Nathan Lind demonstra capacidade de revisão e redução do conflito, Ilene preocupa-se com Kong, Maia prioriza interesses Apex, Jia comunica vínculo familiar. Godzilla e Kong independentes. Sala de Guerra com VEGA, Base Avançada Polo Norte em desenvolvimento, conexões fictícias da Terra Oca no norte e sul. HEAVs pertencem à Apex, usados também pela Monarca. Bastilha Estelar nomeada supertransporte/fortaleza voadora, engenharia Shirou, Ratchet, Autobots e UNSC, hangares, elevadores e centro de comando; capitão permanente desconhecido, não equiparar a outras naves. Seis Jaegers mencionados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e reforço não nomeado; não presumir Tacit Ronin ou Hellwalker como sexto. Escala extraordinária de transporte descrita pelo narrador, sem inferir efetivo total da Baluarte. Texto menciona Samuel Hayden ou oficial de tecnologia da vez: identidade ambígua. Para evento: exposição histórica da Bastilha Estelar, colaboração de engenharia multiversal e comunicação com Titãs; portal público permanece proposta. Diagramas mestre 5.5 e comando 4.8. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
