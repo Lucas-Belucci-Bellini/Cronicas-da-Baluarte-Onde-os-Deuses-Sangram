@@ -41163,6 +41163,67 @@ Ao anoitecer, as luzes da praça se acenderam em sequência, guiando os visitant
 
 O Slayer ficou na entrada por mais uma hora, recebendo gente pelo nome. Deadpool observou a fila organizada e admitiu que aquilo também podia ser divertido.
 
+
+
+### O corredor de mundos
+
+No sexto dia, a plataforma do Setor 9 ganhou uma sequência de visitas guiadas. Os portais abriram em horários diferentes: uma praça no Submundo, a base da Terra Oca, um hangar da Infinity e um jardim de outro mundo aliado. Nenhum visitante atravessava sem guia, mas a praça conseguia receber todos sem virar um saguão de aeroporto.
+
+Deadpool vestiu um uniforme de recepcionista e carimbava os mapas com um selo que dizia “sobreviveu à viagem”. Sona confiscou o carimbo quando ele começou a marcar as mãos das crianças.
+
+**Deadpool:**
+
+— Era uma lembrança.
+
+**Sona:**
+
+— Era tinta permanente.
+
+### Rias entre os convidados
+
+Rias recebeu Sirzechs e Grayfia, depois acompanhou um grupo de jovens pelo pátio. Issei ficou perto de Sairaorg e mostrou a oficina. A conversa entre os dois voltou ao combate, mas o Slayer interveio quando percebeu que estavam comparando força em vez de falar da demonstração.
+
+**Slayer:**
+
+— Hoje vocês vieram como convidados. A área de treino fica fechada.
+
+**Sairaorg:**
+
+— Entendido.
+
+**Issei:**
+
+— A gente pode conversar sem transformar tudo em desafio.
+
+**Sairaorg:**
+
+— Podemos tentar.
+
+Eles voltaram para a praça, onde Kiba os esperava com comida.
+
+### Música em duas margens
+
+À noite, uma banda do Submundo tocou no palco enquanto o Bumblebee respondia pelo rádio da praça. As melodias se alternavam, depois começaram a se misturar. O resultado não parecia com nada que qualquer um conhecesse. Optimus marcou o ritmo com palmas lentas. Deadpool tentou dançar em cima de uma mesa, e o Slayer o mandou descer antes que a mesa quebrasse.
+
+**Deadpool:**
+
+— Eu estava elevando a apresentação.
+
+**Slayer:**
+
+— Você estava elevando o risco.
+
+**Deadpool:**
+
+— A diferença é pequena.
+
+**Price:**
+
+— A diferença é a mesa.
+
+A noite terminou com uma foto coletiva. Ninguém ficou perfeitamente alinhado; alguns olharam para a câmera errada, e Kratos saiu no meio do quadro. A foto foi pendurada no refeitório no dia seguinte.
+
+
 <!-- fim do capítulo 76 -->
 
 ## Capítulo 77 — O dia em que tudo quase atrasou
@@ -41212,6 +41273,59 @@ A pista não reabriu naquele dia. Deadpool reclamou por alguns minutos, depois a
 — As pessoas também podem esperar quando sabem o motivo.
 
 À noite, o palco tocou música acústica. A praça ficou menor, mais calma, e o evento continuou sem fingir que nada tinha acontecido.
+
+
+
+### Três atrações ao mesmo tempo
+
+O sétimo dia começou com o cronograma funcionando bem demais. Na praça, a equipe de cozinha preparava almoço; na oficina, os projetos eram apresentados; no palco, uma banda fazia passagem de som. Às duas da tarde, três atividades começaram ao mesmo tempo porque Deadpool tinha lido “14h” em três linhas diferentes e acreditado que aquilo era intencional.
+
+**Price:**
+
+— Você marcou tudo para o mesmo horário.
+
+**Deadpool:**
+
+— Eu queria testar a capacidade logística.
+
+**Slayer:**
+
+— Teste encerrado.
+
+### A praça se reorganiza
+
+Em vez de cancelar o dia, Rias e Sona dividiram os grupos. A demonstração da oficina foi adiada vinte minutos; a banda tocou um set acústico no pátio lateral; a cozinha abriu uma segunda linha para distribuir refeições. Os moradores ajudaram a apontar os caminhos, e os visitantes acompanharam sem empurrões.
+
+Issei ficou com Kiba perto da entrada e orientou quem chegava. Quando uma senhora se confundiu com as placas, o Slayer veio pessoalmente acompanhá-la até o lugar onde os netos estavam.
+
+**Senhora:**
+
+— O senhor não precisava vir comigo.
+
+**Slayer:**
+
+— Eu estava indo para o mesmo lado.
+
+Ele não estava. A senhora percebeu, mas aceitou a companhia.
+
+### O relatório de Deadpool
+
+À noite, Deadpool apresentou sua análise do “teste logístico”. O documento tinha gráficos desenhados à mão e concluía que o bairro conseguia suportar várias atrações simultâneas, desde que não fossem marcadas na mesma hora.
+
+**Sona:**
+
+— Isso é só um cronograma.
+
+**Deadpool:**
+
+— Um cronograma com arco dramático.
+
+**Price:**
+
+— Amanhã você consulta a equipe antes de desenhar o arco.
+
+Deadpool aceitou. O Slayer pediu que a equipe de eventos revisasse o próximo dia. A festa ficou maior, mas a resposta da Baluarte também ficou melhor: menos gritos, mais conversa e responsabilidade compartilhada.
+
 
 <!-- fim do capítulo 77 -->
 
@@ -41281,6 +41395,63 @@ Kratos passou a tarde ajudando a equipe a mover bancadas. Quando alguém pediu p
 
 Ela riu. Kratos não sorriu, mas ficou mais um pouco.
 
+
+
+### O banquete das nove mesas
+
+No oitavo dia, cada setor preparou uma mesa com comida ou uma história de sua equipe. Havia pratos da Terra, receitas do Submundo, frutas da Terra Oca e sobremesas que o laboratório insistiu em identificar antes de servir. Deadpool montou uma “mesa surpresa”, mas a Asia conferiu os ingredientes e colocou etiquetas antes que alguém provasse.
+
+**Asia:**
+
+— Todo mundo precisa saber o que está comendo.
+
+**Deadpool:**
+
+— A surpresa agora é saber que está tudo identificado.
+
+### A mesa de Kratos
+
+Kratos ficou responsável por uma grelha. Não gostava de cozinhar para tanta gente, mas aceitou quando Asia se ofereceu para ajudá-lo. Ele cortava as porções; ela servia. A fila andava rápido, e ninguém precisava pedir duas vezes.
+
+**Asia:**
+
+— O senhor está sorrindo.
+
+**Kratos:**
+
+— Não estou.
+
+**Asia:**
+
+— Está um pouco.
+
+Ele voltou ao trabalho sem responder. O Slayer apareceu e pegou um prato.
+
+**Slayer:**
+
+— Está bom.
+
+**Kratos:**
+
+— Eu sei.
+
+### Histórias de mesa
+
+Cada grupo contou uma memória curta. O Soap falou de um jantar improvisado depois de uma missão. A mecânica contou como aprendeu a consertar motores com a mãe. Sona relatou que guardava uma lista de coisas que queria fazer fora das obrigações políticas. Issei perguntou se ela tinha começado. Ela respondeu que sim, e que o primeiro item era uma tarde sem reuniões.
+
+**Sona:**
+
+— Hoje já conta.
+
+Rias brindou com um copo de suco. O Slayer sentou e ouviu todas as histórias, até as que se alongaram. Quando chegou sua vez, falou da primeira equipe que confiou nele sem exigir que explicasse tudo.
+
+**Slayer:**
+
+— Eu demorei para entender que confiança também é deixar os outros escolherem por si mesmos.
+
+Price não desviou o olhar. O silêncio breve depois da fala não era pesado; era o tipo de silêncio que dava espaço para as palavras ficarem.
+
+
 <!-- fim do capítulo 78 -->
 
 ## Capítulo 79 — A noite mais alta
@@ -41328,6 +41499,67 @@ Rias agradeceu aos moradores e à Baluarte por terem ouvido as regras. Issei fal
 — Eu ainda não entendi os nove setores. Mas sei onde bater quando preciso de ajuda.
 
 O Slayer estava perto do palco. Acenou para ele. Dessa vez, o público viu.
+
+
+
+### O último ensaio
+
+No nono dia, as equipes prepararam as atrações finais. A praça receberia uma apresentação dos Autobots, uma exibição de veículos da oficina, música ao vivo, mesas comunitárias e um desfile de lanternas no encerramento. A equipe de segurança percorreu cada rota. Os moradores escolheram onde queriam assistir e quais ruas continuariam livres.
+
+**Rias:**
+
+— Parece que todo o bairro vai estar aqui.
+
+**Price:**
+
+— Quase todo. Alguém precisa ficar no plantão.
+
+**Slayer:**
+
+— Turnos curtos. Depois todos participam.
+
+### A conversa no portão
+
+Um dos moradores perguntou ao Slayer se ele tinha medo de que o evento saísse do controle.
+
+**Slayer:**
+
+— Tenho.
+
+**Morador:**
+
+— E mesmo assim autorizou?
+
+**Slayer:**
+
+— Medo não decide sozinho. A gente prepara, observa e muda o plano se precisar.
+
+**Morador:**
+
+— Parece diferente de como a Baluarte costuma ser descrita.
+
+**Slayer:**
+
+— A Baluarte também sabe ouvir. Só não é a parte que contam primeiro.
+
+### O começo da noite mais alta
+
+Ao anoitecer, as lanternas foram distribuídas. Cada uma tinha uma luz fria e segura, programada para apagar no horário combinado. As crianças escreveram desejos em pequenos cartões e prenderam nos cordões. O Optimus ergueu a primeira fileira para que todos vissem.
+
+Deadpool subiu ao palco, olhou para a praça cheia e esqueceu a piada que havia preparado.
+
+**Deadpool:**
+
+— Eu queria dizer alguma coisa muito engraçada. Mas… obrigado por terem vindo.
+
+A Rias olhou para ele, surpresa. Deadpool percebeu e recuperou o tom.
+
+**Deadpool:**
+
+— Pronto. Momento sincero concluído. Música!
+
+A banda começou. O Slayer permaneceu entre os convidados, não no portão.
+
 
 <!-- fim do capítulo 79 -->
 
@@ -41390,5 +41622,90 @@ Rias percebeu que aquele evento tinha sido uma apresentação do bairro, não a 
 No portão, Issei perguntou quando seria a próxima festa. Price respondeu que primeiro todos iam dormir. Deadpool ficou olhando para a caixa guardada, já planejando a próxima proposta.
 
 O bairro tinha finalmente sido apresentado. O Evento Histórico Parte 3 ainda não começara de verdade.
+
+
+
+### A noite que ocupou nove setores
+
+O décimo dia começou ao pôr do sol. As equipes acenderam as luzes ao mesmo tempo, das churrasqueiras do Setor 3 até a plataforma do Setor 9. O portal para a Infinity abriu sua janela final de visitas. A oficina iluminou a pista fechada, e os carros ficaram alinhados para uma última apresentação sem corrida.
+
+A música atravessou a praça. Os Autobots acompanharam o ritmo com luzes nos braços, sem bloquear as ruas. Os gigantes da Terra Oca ergueram lanternas enormes. No palco, Deadpool apresentou cada grupo com uma quantidade crescente de exagero até Price tomar o microfone.
+
+**Price:**
+
+— Ele vai continuar apresentando, mas agora sem inventar títulos para as pessoas.
+
+**Deadpool:**
+
+— Eu tinha preparado títulos excelentes.
+
+### O bairro inteiro participa
+
+Rias e Issei ficaram perto do centro da praça. Sona dançou com Saji. Kiba ajudou a conduzir o desfile de lanternas. Akeno ficou com as crianças, e Asia distribuiu água. Kratos continuou junto à grelha até a última mesa ser servida. Quando terminou, sentou ao lado dela sem procurar uma saída.
+
+O Slayer percorreu os nove setores. Em cada um, alguém o parou para agradecer, pedir uma foto ou perguntar sobre uma tarefa. Ele respondeu a todos. No Setor 8, encontrou uma menina que lhe ofereceu um desenho da Infinity com nove casas ao redor.
+
+**Slayer:**
+
+— Você desenhou tudo isso?
+
+**Menina:**
+
+— Eu desenhei a nave. Meu irmão desenhou as casas.
+
+**Slayer:**
+
+— Ficou bom.
+
+Ele guardou o desenho numa placa da armadura.
+
+### O último brinde
+
+Sirzechs e Rias fizeram o agradecimento final. Não houve discurso longo. Os moradores foram chamados pelo nome, e a equipe da Baluarte respondeu com aplausos. Depois, Deadpool pediu que todos erguessem um copo — cada um com a bebida que escolhesse — e propôs um brinde ao bairro.
+
+**Deadpool:**
+
+— À casa que ficou grande sem deixar de ser casa!
+
+**Rias:**
+
+— Aos vizinhos!
+
+**Slayer:**
+
+— À equipe. Toda ela.
+
+A praça respondeu em coro. As lanternas subiram por alguns metros, ficaram suspensas e apagaram no horário programado. O céu escureceu de novo, mas ninguém foi embora imediatamente.
+
+### Depois da música
+
+O encerramento levou horas de desmontagem. Ninguém deixou o trabalho apenas para a equipe: moradores guardaram cadeiras, visitantes recolheram lixo e os setores fecharam um por vez. A plataforma do portal apagou por último.
+
+Price encontrou o Slayer sentado no degrau da entrada, com o desenho da menina na mão.
+
+**Price:**
+
+— Foi histórico?
+
+**Slayer:**
+
+— Foi nosso.
+
+**Price:**
+
+— Isso é melhor.
+
+Deadpool apareceu com uma caixa de camisetas que dizia “Evento Histórico Parte 3”. O Slayer olhou para a caixa.
+
+**Slayer:**
+
+— Você já tinha feito isso antes?
+
+**Deadpool:**
+
+— Eu acredito no futuro.
+
+Rias e Issei atravessaram a rua juntos. A praça ficou quieta, mas agora os nove setores tinham rostos, vozes e lembranças. A Baluarte tinha chegado para ficar — e, por uma vez, o evento histórico terminara sem que o bairro precisasse ser reconstruído.
+
 
 <!-- fim do capítulo 80 -->
