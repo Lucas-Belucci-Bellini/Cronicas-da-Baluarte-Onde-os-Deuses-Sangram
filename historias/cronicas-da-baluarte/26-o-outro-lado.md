@@ -24818,6 +24818,64 @@ O Issei olhou para o vale. A multidão ainda estava reunida, assustada e curiosa
 
 O sorriso da Venelana dizia que ela não pretendia esperar muito.
 
+### A primeira mensagem
+
+No alto, a voz do Price chegou pelo comunicador preso ao pulso da Rias.
+
+**Price (pelo comunicador):**
+
+— Rampa aberta. A tripulação fica a bordo. Vocês podem voltar quando quiserem.
+
+**Rias:**
+
+— Entendido. Estamos com a minha família.
+
+**Slayer (pelo comunicador):**
+
+— Bom. Se aparecer mais gente, deixa seu irmão explicar. Não precisa responder por todo o Submundo.
+
+**Rias:**
+
+— Eu sei.
+
+**Slayer:**
+
+— E se ficar demais, fala. A gente pode buscar vocês sem descer a nave.
+
+Zeoticus ouviu a voz pelo comunicador. Em vez de perguntar como funcionava, olhou para a filha.
+
+**Zeoticus:**
+
+— Ele está dando espaço para vocês escolherem.
+
+**Rias:**
+
+— É o jeito dele.
+
+**Venelana:**
+
+— E o jeito de vocês?
+
+**Rias:**
+
+— A gente está aprendendo.
+
+O Issei apertou o botão do comunicador.
+
+**Issei:**
+
+— Slayer, estamos bem. A Buchou está com os pais e o Sirzechs. A Akeno já encontrou a mãe dela, eu acho.
+
+**Akeno:**
+
+— Ainda não. Mas vou encontrar.
+
+**Slayer:**
+
+— Certo. Aproveitem o reencontro. A ponte continua aqui.
+
+O canal fechou sem despedida formal. Não precisava de mais. Rias guardou a pulseira e virou-se para a família. O Sirzechs já esperava junto à porta, e Venelana segurou a mão da filha como se quisesse confirmar que ela voltara inteira.
+
 ### Os nobres
 
 O sino da torre tocou de novo. Dessa vez de verdade. O toque de chamada.
@@ -25280,7 +25338,209 @@ Rias pegou um pedaço e provou. O grupo ao redor da mesa falava ao mesmo tempo, 
 
 — Então a gente dá tempo para isso acontecer.
 
+A Rias ficou mais um pouco. O Price puxou o quadro de turnos para perto e anotou os nomes dos visitantes previstos para o dia seguinte. Ela apontou para Serafall, Ajuka e Falbium, explicando quem costumava perguntar primeiro e quem preferia observar antes de falar.
+
+**Price:**
+
+— Tem alguma coisa que devemos evitar?
+
+**Rias:**
+
+— A Serafall gosta de festa, mas não tratem como se ela não fosse uma líder. O Ajuka vai fazer perguntas sobre os sistemas. Ele não está tentando roubar nada; é curiosidade. O Falbium pode parecer desinteressado, mas está prestando atenção.
+
+**Slayer:**
+
+— E o Sirzechs?
+
+**Rias:**
+
+— Vai tentar garantir que todo mundo se entenda. Às vezes, esquece de dizer quando está preocupado.
+
+**Price:**
+
+— Parece familiar.
+
+**Slayer:**
+
+— Price.
+
+**Price:**
+
+— Eu não disse quem.
+
+A Tessia empurrou um prato de pão para o centro da mesa. O Arthur estava contando ao Kiba que o trenzinho do convés quatro era usado para levar ferramentas, não passageiros. O Issei queria saber se podia andar nele mesmo assim. O Price respondeu que, depois de perguntar ao responsável pelo setor. O Slayer acrescentou que o responsável era o Arthur.
+
+**Arthur:**
+
+— Se não houver carga e se você usar o cinto.
+
+**Issei:**
+
+— Tem cinto?
+
+**Arthur:**
+
+— Agora tem.
+
+**Issei:**
+
+— Você instalou por minha causa?
+
+**Arthur:**
+
+— Instalei porque o Deadpool tentou usar o trenzinho como carrinho de corrida.
+
+**Deadpool:**
+
+— Uma única vez.
+
+**Slayer:**
+
+— Duas.
+
+**Deadpool:**
+
+— A segunda foi uma demonstração.
+
+**Rias:**
+
+— E deu certo?
+
+**Arthur:**
+
+— O cinto, sim.
+
+O grupo riu. O Slayer também, num sopro breve, mas suficiente para Rias notar. Ela tinha passado o dia vendo-o como comandante: avaliando riscos, escolhendo quando falar e deixando a equipe executar. Na mesa, havia mais do que isso. Ele lembrava quem precisava de uma pausa, quem tinha exagerado no pão e quem tinha deixado ferramenta fora do lugar.
+
+**Rias:**
+
+— Você conhece cada pessoa daqui desse jeito?
+
+**Slayer:**
+
+— Não cada detalhe. Mas tento prestar atenção.
+
+**Rias:**
+
+— E se você esquecer?
+
+**Slayer:**
+
+— Alguém me lembra.
+
+**Price:**
+
+— Normalmente em voz alta.
+
+**Slayer:**
+
+— Normalmente você.
+
+**Price:**
+
+— Alguém tem que fazer esse trabalho.
+
+Rias olhou o quadro de turnos. Havia nomes, horários e observações escritas à mão. Ao lado do turno de visita, o Slayer tinha anotado “não lotar a ponte” e, logo abaixo, o Price escrevera “a menos que o Ajuka peça com educação”.
+
+**Rias:**
+
+— Vocês estão mesmo organizando o dia para que os Maous possam visitar?
+
+**Price:**
+
+— A nave continua funcionando. Só vamos ajustar os horários.
+
+**Slayer:**
+
+— Eles vêm como convidados. A gente pode recebê-los sem transformar o convés num tribunal.
+
+**Rias:**
+
+— Meu pai vai ficar aliviado em ouvir isso.
+
+**Slayer:**
+
+— Então conta para ele. E, se ele ainda estiver preocupado, a gente conversa de novo.
+
 O relógio da ponte marcou o fim do turno. A Rias olhou para as luzes do castelo pela janela e depois para a mesa cheia de gente da Baluarte, dividindo o pão como se a visita já tivesse começado.
+
+Ela percebeu que ainda segurava a pulseira entre os dedos. O círculo de transporte estava liberado; podia voltar ao castelo sozinha, sem pedir escolta. Mesmo assim, o Price se levantou para acompanhá-la até a rampa.
+
+**Rias:**
+
+— Não precisa vir comigo.
+
+**Price:**
+
+— Eu sei.
+
+**Rias:**
+
+— Vai vir mesmo assim?
+
+**Price:**
+
+— Até a porta. Depois você escolhe.
+
+O Slayer veio junto, mas não tomou a frente. Caminhou ao lado dela, com as mãos livres e sem o capacete. No corredor, cruzaram com um grupo que voltava do turno de manutenção. Alguém perguntou se a visitante queria conhecer a oficina. A Rias respondeu que talvez no dia seguinte. A pessoa disse que deixaria a bancada limpa e seguiu caminho.
+
+**Rias:**
+
+— Eles não parecem se preocupar muito com títulos.
+
+**Slayer:**
+
+— A gente se preocupa se alguém precisa de respeito. Título ajuda a saber como começar, não como terminar uma conversa.
+
+**Rias:**
+
+— E comigo? Como vocês começaram?
+
+**Slayer:**
+
+— Você pediu ajuda. A gente ouviu.
+
+Ela não tinha resposta pronta. Chegaram à rampa, de onde se via o platô e, além dele, a muralha do castelo. A luz roxa do vale já estava diminuindo.
+
+**Rias:**
+
+— Hoje foi mais fácil do que eu esperava.
+
+**Slayer:**
+
+— Amanhã pode ser diferente.
+
+**Rias:**
+
+— Você sempre sabe deixar as pessoas tranquilas.
+
+**Slayer:**
+
+— Eu não disse que seria ruim. Só que ninguém precisa acertar tudo de primeira.
+
+Ela sorriu, acionou a pulseira e aguardou o círculo azul formar-se no chão.
+
+**Rias:**
+
+— Boa noite, Slayer. Boa noite, Price.
+
+**Slayer:**
+
+— Boa noite, Rias.
+
+**Price:**
+
+— Até amanhã.
+
+Ela atravessou o portal. Quando a luz se apagou, o Slayer ficou olhando a rampa vazia por um instante.
+
+**Price:**
+
+— Ela vai voltar.
+
+**Slayer:**
+
+— Eu sei.
 
 ### A primeira pergunta
 
@@ -25477,6 +25737,116 @@ A luz azul piscou devagar. O BT olhou para o Cooper, que estava encostado numa c
 — Então pode.
 
 A Serafall tirou a foto. Com a varinha de brinquedo levantada e o dedo fazendo V. O BT ficou parado, de mão aberta do lado do corpo, sem saber o que fazer com ela. No fim, levantou dois dedos também. Do jeito dele.
+
+### Passeio sem roteiro
+
+O Price apareceu para levar a Serafall até o elevador. Ela já tinha perguntado onde ficava a ponte, onde ficava a cozinha e se a Infinity tinha uma sala de jogos. O Price respondeu na mesma ordem: “não”, “você vai conhecer” e “provavelmente, mas pergunta ao Slayer antes de entrar”.
+
+**Serafall:**
+
+— Ele é sempre tão sério?
+
+**Price:**
+
+— Não.
+
+**Serafall:**
+
+— Quando ele não é?
+
+**Price:**
+
+— Quando come.
+
+**Serafall:**
+
+— Então eu quero conhecê-lo na hora do almoço.
+
+A porta do elevador abriu. Do lado de dentro, Deadpool estava com um rolo de fita adesiva e uma placa escrita à mão: *VISITA GUIADA — O GUIA NÃO SABE PARA ONDE VAI*.
+
+**Price:**
+
+— Não.
+
+**Deadpool:**
+
+— Eu nem ofereci ainda.
+
+**Price:**
+
+— Você está segurando a placa.
+
+**Deadpool:**
+
+— É para a outra visita.
+
+A Serafall levantou a mão.
+
+**Serafall:**
+
+— Eu aceito.
+
+**Price:**
+
+— Você não sabe o que está aceitando.
+
+**Serafall:**
+
+— É assim que começam as melhores excursões.
+
+Deadpool entregou a ela um mapa da nave. O mapa estava de cabeça para baixo e tinha três desenhos de caveiras no canto.
+
+**Deadpool:**
+
+— Você é a autoridade local. Eu sou o guia. Se nos perdermos, a responsabilidade é compartilhada.
+
+**Serafall:**
+
+— Perfeito.
+
+**Price:**
+
+— Slayer, a gente vai dar uma volta no convés doze.
+
+**Slayer (pelo comunicador):**
+
+— Com alguém que conheça o caminho.
+
+Deadpool olhou para Price, ofendido.
+
+**Deadpool:**
+
+— Eu conheço o caminho.
+
+**Slayer:**
+
+— Então leva o mapa virado para cima.
+
+Serafall riu tão alto que o BT virou a cabeça para acompanhá-la. O grupo foi pelo corredor principal. O Price corrigia o trajeto, Deadpool narrava cada porta como se fosse atração turística, e a Serafall fazia perguntas de verdade por trás das piadas.
+
+Ela quis saber como as equipes dividiam os turnos, onde os visitantes podiam descansar e o que acontecia se alguém acordasse assustado no meio da noite. O Price respondeu com calma. Havia gente de plantão, luzes de orientação, uma pulseira para chamar ajuda e espaço para qualquer pessoa pedir silêncio.
+
+**Serafall:**
+
+— Isso parece mais confortável do que metade dos palácios que visitei.
+
+**Deadpool:**
+
+— Temos travesseiros e uma taxa de entrada de zero moedas.
+
+**Price:**
+
+— E você não cobra pela excursão.
+
+**Deadpool:**
+
+— A taxa era em elogios.
+
+**Serafall:**
+
+— Então eu devo um.
+
+Quando voltaram ao hangar, ela devolveu o mapa e cumprimentou o BT outra vez, prometendo mostrar a foto para a irmã. Deadpool pediu uma cópia. O Price disse que ele podia pedir depois do almoço.
 
 ### O Ajuka e o Shockwave
 
@@ -25770,15 +26140,259 @@ O Falbium fechou o olho de novo.
 
 E dormiu.
 
-### A pergunta
+### Uma mesa aberta
 
-Antes de descerem, os quatro Maous se encontraram com o Price na sala dele. Na sala igual à da casa pequena. O Price serviu chá do mercado da esquina. A Serafall achou o chá "fofo". O Ajuka bebeu sem perceber, ainda anotando no caderninho. O Falbium bocejou.
+Quando o Falbium acordou, o grupo foi chamado para a sala de refeições. Ninguém anunciou uma reunião; a cozinha só tinha preparado comida para mais gente do que o turno precisava, e o Price disse que seria estranho deixar os visitantes comerem sozinhos.
 
-Quem perguntou foi o Sirzechs. Mas a pergunta era dos quatro.
+O Slayer estava à mesa com a Rias, o Issei, a Akeno e o Kiba. Sem capacete, as mangas dobradas até os cotovelos. O Deadpool tinha se sentado ao lado da Serafall e tentava convencê-la de que a sobremesa precisava de uma votação formal.
+
+**Serafall:**
+
+— Se eu votar a favor, ganho duas porções?
+
+**Deadpool:**
+
+— Você ganha meu respeito e uma porção. A segunda precisa de uma emenda.
+
+**Slayer:**
+
+— A segunda porção depende da cozinha.
+
+**Deadpool:**
+
+— O sistema está contra nós.
+
+**Price:**
+
+— O sistema diz que você comeu oito sanduíches ontem.
+
+**Serafall:**
+
+— Oito?
+
+**Deadpool:**
+
+— Eu estava fazendo controle de qualidade.
+
+**Slayer:**
+
+— Você estava com fome.
+
+**Deadpool:**
+
+— As duas coisas podem ser verdade.
+
+A Serafall riu e pegou a sobremesa que estava no meio da mesa. Falbium sentou ao lado do Ghost. Ajuka guardou o caderno por tempo suficiente para comer, embora olhasse de vez em quando para a mão de três dedos do Shockwave, sentado do outro lado da sala.
+
+**Serafall:**
+
+— Posso perguntar uma coisa sem virar uma reunião?
+
+**Slayer:**
+
+— Pode.
+
+**Serafall:**
+
+— Por que vocês deixam tanta gente circular pela nave? Tem guardas, claro. Mas os jovens da Rias podem andar, conversar, escolher onde sentar. Vocês não têm medo de alguém fazer alguma coisa errada?
+
+O Slayer terminou de mastigar antes de responder.
+
+**Slayer:**
+
+— Tenho. Por isso a gente combina limites e fica perto. Se eu proibir todo mundo de se mexer, ninguém aprende a conviver. Só aprende a obedecer enquanto eu estou olhando.
+
+**Serafall:**
+
+— E quando alguém passa do limite?
+
+**Slayer:**
+
+— A gente para, pergunta o que aconteceu e decide como consertar. Se alguém estiver em perigo, tira do perigo primeiro.
+
+**Rias:**
+
+— Foi assim com a gente desde o começo. Eu esperava que vocês decidissem tudo por nós. O Slayer me perguntava o que eu queria fazer.
+
+**Sirzechs:**
+
+— Eu também achei que precisava provar que conseguia guiar a nave.
+
+**Slayer:**
+
+— Você conhecia a rota. Eu precisava que você nos dissesse o que sentia.
+
+**Sirzechs:**
+
+— E se eu tivesse errado?
+
+**Slayer:**
+
+— A gente teria procurado outra saída.
+
+**Falbium:**
+
+— E a hierarquia? Quem decide quando vocês discordam?
+
+**Slayer:**
+
+— Depende do assunto. Em combate, quem está no comando toma a decisão. Na nave, a equipe responsável pelo setor tem voz. Fora disso, a gente conversa.
+
+**Falbium:**
+
+— E se a conversa não chegar a lugar nenhum?
+
+**Slayer:**
+
+— Então alguém assume a responsabilidade por decidir. E explica por quê.
+
+**Price:**
+
+— A patente não dá razão automática a ninguém.
+
+O Falbium olhou para o Ghost, que continuava em silêncio, e depois para o Slayer.
+
+**Falbium:**
+
+— Isso deve dar trabalho.
+
+**Slayer:**
+
+— Dá. Mas dá menos trabalho do que fingir que uma ordem ruim ficou boa só porque veio de cima.
+
+A Serafall parou de brincar com a varinha. O tom dele não tinha mudado, mas havia ali uma experiência que ela reconhecia: o peso de comandar pessoas sem deixar que o comando apagasse quem elas eram.
+
+**Serafall:**
+
+— Você já teve que mandar alguém que ama para uma missão perigosa?
+
+O Slayer olhou para a mesa. O Issei esperou que ele evitasse a pergunta, mas ele não desviou.
+
+**Slayer:**
+
+— Já. E já recebi essa ordem também.
+
+**Serafall:**
+
+— Como consegue continuar fazendo isso?
+
+**Slayer:**
+
+— Eu não trato como se fosse fácil. A gente revê o plano, pergunta se há outra saída e confirma que a pessoa entendeu o risco. Depois, confia no treino e fica pronto para ajudar.
+
+**Price:**
+
+— E quando volta, ninguém finge que não teve medo.
+
+**Rias:**
+
+— É assim que vocês ficam tão unidos?
+
+**Slayer:**
+
+— Não é uma coisa só. A gente trabalha junto. Come junto. Discute. Aprende o que cada um não quer repetir. E, quando alguém erra, tenta trazer essa pessoa de volta em vez de jogar fora.
+
+O Deadpool baixou a colher. Por um instante, não fez piada.
+
+**Deadpool:**
+
+— Também tem bolo.
+
+**Slayer:**
+
+— Também tem bolo.
+
+**Deadpool:**
+
+— Eu sabia que você ia lembrar da parte importante.
+
+O Slayer empurrou a travessa para o lado dele.
+
+**Slayer:**
+
+— Uma porção.
+
+**Deadpool:**
+
+— Vou lembrar disso quando escrever a história da nossa amizade.
+
+**Price:**
+
+— Não existe história da amizade.
+
+**Deadpool:**
+
+— Ainda.
+
+O riso ao redor da mesa soltou o ar que a conversa tinha prendido. O Sirzechs acompanhou o grupo com os olhos. Talvez fosse essa a resposta que os conselhos precisavam ouvir: não uma promessa de que a Baluarte era incapaz de lutar, mas a certeza de que não começaria uma luta para provar que podia.
+
+**Ajuka:**
+
+— Vocês não testam a lealdade antes de confiar?
+
+**Price:**
+
+— A gente observa. Faz perguntas. Aprende com o que as pessoas fazem. Mas confiança não é um prêmio que se ganha depois de um exame.
+
+O Ajuka ficou quieto. A Serafall olhou para a sala: gente comendo, interrompendo-se, passando pratos, discordando sobre quem tinha escolhido a música baixa demais.
+
+**Serafall:**
+
+— Parece simples quando vocês falam.
+
+**Slayer:**
+
+— Não é simples. Só é mais fácil conversar antes de decidir que alguém é inimigo.
+
+**Falbium:**
+
+— E se a pessoa for inimiga?
+
+**Slayer:**
+
+— A gente se protege. Mas não chama todo desconhecido de inimigo para evitar o trabalho de descobrir.
+
+Rias olhou para o Issei. Ele não disse nada, mas reconheceu no tom do Slayer a mesma firmeza que ouvira quando ele tinha prometido levá-los para casa.
+
+**Serafall:**
+
+— Você sempre responde assim?
+
+**Slayer:**
+
+— Assim como?
+
+**Serafall:**
+
+— Como se já tivesse pensado na pergunta antes.
+
+**Slayer:**
+
+— Eu já ouvi perguntas parecidas.
+
+**Deadpool:**
+
+— E eu já ouvi a resposta. A sobremesa continua sem votação.
+
+**Slayer:**
+
+— A votação acabou.
+
+**Deadpool:**
+
+— Quem votou?
+
+**Price:**
+
+— A cozinha.
+
+Deadpool suspirou, mas passou a travessa para o Falbium. A conversa da mesa seguiu por alguns minutos, sem que os quatro Maous precisassem fingir que tinham esquecido as perguntas políticas que os trouxeram. Quando terminaram, o Sirzechs pediu um momento com o Price.
 
 **Sirzechs:**
 
 — Capitão. Os meus colegas precisam levar uma resposta para as famílias. Para os conselhos. Para os velhos.
+
+### A pergunta
 
 **Price:**
 
@@ -25829,6 +26443,26 @@ A Serafall olhou para o Sirzechs. O Sirzechs estava olhando para a xícara.
 **Serafall:**
 
 — Ninguém nunca vem para o Submundo só porque foi convidado.
+
+O Sirzechs olhou para os colegas. A Serafall ainda segurava a varinha, mas tinha parado de balançá-la. Ajuka mantinha o caderno fechado no colo. Falbium, acordado por milagre, tinha os dois olhos abertos.
+
+**Sirzechs:**
+
+— Talvez seja por isso que a gente precisa aprender a receber convidados.
+
+**Ajuka:**
+
+— E a distinguir curiosidade de ameaça.
+
+**Falbium:**
+
+— Isso vai exigir que eu fique acordado em algumas reuniões.
+
+**Serafall:**
+
+— Não exagera, Falbium.
+
+O Price deixou que a frase assentasse. Não tentou convencê-los de que a Baluarte era especial. Só tomou outro gole e esperou que decidissem o que fariam com a resposta.
 
 O Price pegou a xícara de novo.
 
@@ -25885,6 +26519,114 @@ O Azazel sorriu.
 **Azazel:**
 
 — Um dragão.
+
+### Antes de partir
+
+O Issei se levantou da mesa, mas o Slayer chamou seu nome antes que ele chegasse à porta.
+
+**Slayer:**
+
+— Você sabe que treino é esse?
+
+**Issei:**
+
+— Não. Só que vou para as montanhas com um dragão.
+
+**Azazel:**
+
+— Tannin não vai te deixar morrer.
+
+**Slayer:**
+
+— Essa não foi a pergunta.
+
+O Azazel perdeu o sorriso por um instante. O Issei olhou para o Slayer. Não era um desafio, nem uma tentativa de impedir o treino. Era uma pergunta de verdade.
+
+**Issei:**
+
+— Eu quero ficar mais forte. Quero conseguir proteger a Rias e os outros. Se esse dragão pode me ensinar, eu vou tentar.
+
+**Slayer:**
+
+— Tentar não significa ignorar quando seu corpo disser chega.
+
+**Issei:**
+
+— Entendi.
+
+**Slayer:**
+
+— Não estou pedindo para desistir. Estou pedindo para falar se alguma coisa não estiver certa.
+
+**Azazel:**
+
+— Eu vou ficar por perto.
+
+**Slayer:**
+
+— E nós mantemos uma equipe de apoio no ponto de retorno. A montanha fica a duas horas do castelo. Se ele se machucar, quero que vocês consigam voltar rápido.
+
+**Azazel:**
+
+— Já preparei um círculo de evacuação.
+
+**Slayer:**
+
+— Ótimo. Avise o Tannin. Sem surpresa e sem transformar a segurança numa disputa de orgulho.
+
+O Azazel inclinou a cabeça. O Issei agradeceu. O Slayer só apontou para a bandeja de café.
+
+**Slayer:**
+
+— Leva alguma coisa para comer.
+
+**Issei:**
+
+— Eu vou treinar, não fazer piquenique.
+
+**Slayer:**
+
+— Você vai fazer os dois. O corpo precisa de combustível.
+
+O Price empurrou para ele uma sacola com pão, fruta e uma garrafa de água. O Issei pegou, olhou para a sacola e soltou um “blz” baixo.
+
+**Slayer:**
+
+— Seis da manhã é cedo demais para reclamar. Come antes.
+
+O Issei enfiou a sacola na mochila e olhou para o capacete apoiado na mesa.
+
+**Issei:**
+
+— Você também treinou com alguém que corria atrás de você?
+
+**Slayer:**
+
+— Já treinei com gente que não parava de vir.
+
+**Issei:**
+
+— E funcionou?
+
+**Slayer:**
+
+— Estou aqui.
+
+O Issei esperou o resto. O Slayer ajustou a alça da mochila dele.
+
+**Slayer:**
+
+— Isso não quer dizer que foi o melhor jeito. Você pode aprender sem repetir todos os erros de quem veio antes.
+
+**Issei:**
+
+— Vou tentar lembrar.
+
+**Slayer:**
+
+— E se esquecer, a gente lembra você.
+
+O Issei assentiu. O Price apontou para a saída e disse que o círculo azul estava pronto. A equipe não o acompanharia para controlar cada movimento; estaria ali para garantir que o treino fosse escolha dele e que pudesse voltar quando precisasse.
 
 ### O Tannin
 
@@ -26108,6 +26850,282 @@ Durou até escurecer. O Issei caiu de cara no chão de pedra, sem ar, sem força
 
 O Issei não reclamou.
 
+### A equipe na montanha
+
+Uma coluna azul abriu-se no alto da encosta. O Price desceu primeiro, com uma mochila de primeiros socorros. Atrás dele vieram o Slayer, o Dante e a Koneko, que carregava uma garrafa térmica com as duas mãos. O Azazel ficou perto do círculo, conferindo que a passagem continuava estável.
+
+**Slayer:**
+
+— Issei, olha para mim. Consegue mexer os dedos?
+
+O Issei mexeu. Devagar. O Slayer verificou os olhos dele, a respiração e os cortes nos braços. Não tocou onde não precisava.
+
+**Issei:**
+
+— Eu consigo levantar.
+
+**Slayer:**
+
+— Não precisa provar agora.
+
+**Issei:**
+
+— Amanhã ele vai fazer tudo de novo.
+
+**Tannin:**
+
+— Vai.
+
+**Slayer:**
+
+— Amanhã ele vai treinar. A gente ainda não decidiu quanto.
+
+O Tannin olhou para o Slayer. O Issei tentou sentar. A Koneko chegou primeiro e colocou a garrafa perto da mão dele.
+
+**Koneko:**
+
+— Bebe.
+
+**Issei:**
+
+— Obrigado.
+
+**Koneko:**
+
+— A Asia mandou dizer que, se você voltar desidratado, ela vai ficar brava.
+
+**Issei:**
+
+— Isso é pior do que o treino.
+
+**Dante:**
+
+— A Asia assusta mais que o dragão. Confirmado.
+
+**Slayer:**
+
+— Não espalha isso. A Asia vai negar.
+
+O Tannin soltou uma risada profunda. O Issei bebeu, fazendo careta quando a água gelada atingiu a garganta seca. O Price abriu a sacola que tinham trazido e distribuiu pão e fruta. O Issei comeu devagar, a mão tremendo de cansaço.
+
+**Tannin:**
+
+— Ele fugiu o dia inteiro. Amanhã tem que ficar de pé.
+
+**Slayer:**
+
+— O que você quer que ele aprenda?
+
+**Tannin:**
+
+— A não fugir quando o medo chega.
+
+**Slayer:**
+
+— Então ensina isso. Não ensina que precisa destruir o corpo para merecer continuar.
+
+O Tannin ficou quieto. A cauda dele se moveu sobre a pedra, levantando poeira. Não pareceu ofendido; pareceu estar pensando.
+
+**Tannin:**
+
+— Quando eu era jovem, meu mestre me deixava cair até eu aprender a voar.
+
+**Slayer:**
+
+— E você aprendeu a voar ou aprendeu que cair era normal?
+
+O dragão abriu a boca, mas não respondeu de imediato.
+
+**Tannin:**
+
+— As duas coisas.
+
+**Slayer:**
+
+— Uma delas ainda serve. A outra você pode deixar para trás.
+
+O Issei olhou para os dois. Não estava acostumado a ver alguém falar com um dragão daquele tamanho sem levantar a voz, e menos ainda a ver o dragão aceitar a conversa sem transformar tudo numa disputa.
+
+**Tannin:**
+
+— Você fala como se também tivesse aprendido assim.
+
+**Slayer:**
+
+— Aprendi. Demorei para perceber que sobreviver não é a mesma coisa que estar bem.
+
+**Dante:**
+
+— Ele teve ajuda.
+
+**Slayer:**
+
+— Tive.
+
+**Dante:**
+
+— De gente muito bonita e muito paciente.
+
+**Slayer:**
+
+— De gente que não deixou você piorar a história.
+
+**Dante:**
+
+— Também.
+
+A Koneko sentou perto do Issei. Não fez perguntas. Só ficou ali enquanto ele terminava de comer. A equipe não tinha vindo para assistir ao treino nem para exigir uma demonstração; veio para buscar o amigo e garantir que a montanha não fosse a única coisa esperando por ele.
+
+**Slayer:**
+
+— Você tem a manhã inteira amanhã. Agora descansa.
+
+**Issei:**
+
+— Eu quero continuar.
+
+**Slayer:**
+
+— Eu sei. E você continua amanhã.
+
+Ele falou sem dureza, mas não abriu espaço para o Issei fingir que estava inteiro.
+
+**Issei:**
+
+— Blz.
+
+**Tannin:**
+
+— Amanhã, às seis.
+
+**Slayer:**
+
+— Às seis, depois do café.
+
+**Tannin:**
+
+— Às seis.
+
+**Price:**
+
+— A comida vai com ele. Não tem negociação.
+
+O Tannin olhou para a sacola, depois para o Issei.
+
+**Tannin:**
+
+— Levem comida também.
+
+**Dante:**
+
+— Agora o dragão entendeu a parte importante.
+
+**Slayer:**
+
+— A gente volta ao amanhecer. Você decide se acompanha.
+
+O Arthur, que tinha ficado mais afastado, observando a montanha, aproximou-se para sentar ao lado do Issei. O Slayer fez um gesto discreto para ele, depois se afastou com o Price e o Tannin. Não precisava escutar cada palavra para saber que o Issei não ficaria sozinho.
+
+### A torcida
+
+A coluna azul ainda estava aberta quando a Rias, a Akeno, a Asia, a Xenovia, o Kiba e o Gasper chegaram à montanha. A Koneko não tinha contado a ninguém que vinha. Trazia a garrafa térmica vazia e a entregou à Asia para encher de novo.
+
+**Rias:**
+
+— Como ele está?
+
+**Slayer:**
+
+— Exausto. Sem ferimentos sérios. Comeu e bebeu.
+
+**Issei:**
+
+— Eu ainda estou aqui.
+
+**Rias:**
+
+— Eu sei. Estou perguntando para quem não vai dizer “estou bem” só para continuar treinando.
+
+O Issei tentou responder, mas acabou rindo. A Asia examinou os braços dele com a luz verde. A Xenovia colocou a Durandal no chão e sentou numa pedra, as pernas doloridas depois do próprio treino. O Kiba trouxe uma toalha limpa. O Gasper apareceu com um pacote de biscoitos que tinha guardado no bolso.
+
+**Gasper:**
+
+— Eu não sabia se você ia querer. Mas trouxe.
+
+**Issei:**
+
+— Vou querer.
+
+O Tannin observou a pequena reunião, sem se aproximar. O Slayer ficou de pé perto dele, os braços cruzados.
+
+**Tannin:**
+
+— Eles deixam o treino para vir cuidar dele.
+
+**Slayer:**
+
+— Vieram porque quiseram. Amanhã continuam os próprios treinos.
+
+**Tannin:**
+
+— Eu treinava sozinho.
+
+**Slayer:**
+
+— E isso te tornou forte. Não quer dizer que seja o único jeito.
+
+O dragão olhou para o grupo. A Akeno estava provocando o Issei por ter caído de cara, mas a mão dela segurava uma garrafa para que ele não precisasse se levantar. A Xenovia dividia os biscoitos com a Koneko. O Gasper ficou perto da Asia, ouvindo o Tannin respirar.
+
+**Tannin:**
+
+— Vocês fazem isso por todos?
+
+**Slayer:**
+
+— Quando alguém precisa, sim.
+
+**Tannin:**
+
+— E quando ninguém precisa?
+
+**Slayer:**
+
+— Aí a gente tenta comer antes que o Deadpool descubra a comida.
+
+O Deadpool, sentado perto do círculo azul, levantou a mão.
+
+**Deadpool:**
+
+— Eu ouvi meu nome e não aceito acusações sem a presença de um advogado.
+
+**Price:**
+
+— Você é o seu próprio advogado.
+
+**Deadpool:**
+
+— Então estou inocente.
+
+O Tannin soltou a risada grave de novo. O som correu pela pedra e voltou mais baixo, como um eco da montanha. A Rias se sentou do lado do Issei.
+
+**Rias:**
+
+— Você quer continuar amanhã?
+
+**Issei:**
+
+— Quero.
+
+**Rias:**
+
+— Mesmo sabendo que vai doer?
+
+**Issei:**
+
+— Mesmo assim. Mas vou tentar não olhar para trás.
+
+O Arthur, que tinha ouvido a resposta, assentiu uma vez. A equipe começou a se preparar para voltar. Não houve aplausos nem discurso. Só uma noite compartilhada numa montanha que, até aquela manhã, Issei pensava que teria de enfrentar sozinho.
+
 ### O conselho
 
 O Arthur ficou a tarde inteira sentado numa pedra, no alto, olhando. Não disse nada. Não ajudou. Não atrapalhou. O Kezess e o Windsom tinham voltado para a nave no meio da tarde. O Arthur ficou.
@@ -26310,6 +27328,74 @@ A luz verde acendeu nas mãos da Asia. A Koneko abriu os olhos devagar. Olhou pa
 
 A Koneko não respondeu. Fechou os olhos de novo.
 
+### A enfermaria
+
+A Asia chamou o comunicador da pulseira. A equipe médica respondeu em menos de um minuto. O Price veio com eles, seguido pelo Slayer, que tinha acabado de sair da ponte. Ninguém levantou a Koneko à força; a médica se ajoelhou ao lado dela e pediu permissão para examinar seus sinais.
+
+**Médica:**
+
+— Koneko, você consegue me ouvir? Posso verificar sua respiração e seus braços?
+
+**Koneko:**
+
+— Não precisa.
+
+**Slayer:**
+
+— Você não precisa decidir tudo agora. Só precisamos saber se está ferida.
+
+**Koneko:**
+
+— Eu estou bem.
+
+**Asia:**
+
+— Você desmaiou. Deixa a gente cuidar de você um pouco.
+
+A Koneko abriu os olhos. A Asia estava com as mãos verdes e o rosto preocupado. A médica esperava sem tocar nela. O Price ficou perto da porta, abrindo espaço para que não se juntasse uma multidão.
+
+**Koneko:**
+
+— Pode olhar.
+
+A médica checou os sinais vitais, a respiração e a hidratação. Não encontrou ferimentos além dos nós dos dedos ralados e de um cansaço extremo. O Slayer ouviu o relatório sem interromper e depois olhou para a Koneko.
+
+**Slayer:**
+
+— Você quer voltar para o quarto ou prefere ficar aqui até a tontura passar?
+
+**Koneko:**
+
+— Quarto.
+
+**Slayer:**
+
+— A Asia pode ir com você. O Price manda alguém trazer água e comida. Ninguém vai te fazer perguntas agora.
+
+**Koneko:**
+
+— Eu não preciso de escolta.
+
+**Price:**
+
+— A Asia vai porque quer, não porque você precisa de guarda.
+
+A Koneko olhou para a Asia. A Asia já segurava a garrafa, esperando que ela se levantasse no próprio ritmo.
+
+**Koneko:**
+
+— Então pode vir.
+
+**Asia:**
+
+— Vou.
+
+O Slayer saiu primeiro e pediu ao corredor para liberar o elevador. Não ficou esperando na porta do quarto. Não transformou um desmaio em interrogatório nem em relatório diante de todos. Só garantiu que a Koneko tivesse água, comida, atendimento e uma pessoa de confiança ao lado.
+
+No caminho, a Koneko perguntou à Asia se podia voltar a treinar à tarde. A Asia respondeu que primeiro ela precisava dormir. Não era uma ordem da Baluarte, nem uma regra de Azazel. Era o pedido de uma amiga que tinha acabado de encontrá-la no chão.
+
+### O que a Koneko não quer usar
+
 ### O que a Koneko não quer usar
 
 A Rias chegou meia hora depois. O Azazel também. A Koneko estava sentada num banco, encostada na parede, com uma toalha nos ombros e uma garrafa de água que a Asia tinha obrigado ela a pegar.
@@ -26379,6 +27465,88 @@ A Rias pôs a mão na cabeça dela. Devagar.
 — Eu não quero ficar igual a ela. Eu não quero usar o poder que fez ela matar o mestre. Eu não quero.
 
 Ninguém disse nada. Nem o Azazel.
+
+O Slayer estava encostado à porta. Não tinha entrado na sala até a Koneko terminar. Quando os olhos dela encontraram os dele, ele não pediu que repetisse nada nem tentou preencher o silêncio.
+
+**Slayer:**
+
+— Você não precisa usar esse poder para continuar no time.
+
+**Koneko:**
+
+— O Azazel disse que eu preciso.
+
+**Azazel:**
+
+— Eu disse que você tem esse poder. Não que precisa usá-lo hoje.
+
+A Koneko olhou para ele. O Azazel não se defendeu. Parecia ter percebido o peso que a recomendação carregava para ela.
+
+**Azazel:**
+
+— Eu devia ter perguntado antes de montar seu treino.
+
+**Koneko:**
+
+— Eu não sei se quero treinar isso.
+
+**Slayer:**
+
+— Então não treinamos hoje.
+
+**Koneko:**
+
+— E amanhã?
+
+**Slayer:**
+
+— Amanhã você decide de novo.
+
+A Rias passou o polegar pela mão da Koneko, sem apertar. O Issei ficou quieto, sem procurar uma frase que resolvesse tudo. A Asia respirou devagar ao lado dela.
+
+**Koneko:**
+
+— Se eu ficar forte demais, podem me parar?
+
+O Slayer olhou para a Rias e para o Azazel. Depois voltou à Koneko.
+
+**Slayer:**
+
+— A gente monta o treino junto com você. Define sinais para parar, combina quem acompanha e testa aos poucos. Se você não quiser começar, a gente não começa.
+
+**Koneko:**
+
+— E se eu não conseguir parar?
+
+**Slayer:**
+
+— Então quem estiver com você ajuda a parar. Mas isso não significa que você vai virar sua irmã. Você é você.
+
+A Koneko baixou os olhos. Não pareceu convencida; pareceu apenas cansada demais para discutir. A Rias pediu ao Azazel uma pausa nos treinos de força. Ele concordou, desta vez sem apresentar outra alternativa imediatamente.
+
+**Azazel:**
+
+— Quando estiver pronta, a gente conversa sobre opções. Pode ser senjutsu, pode ser outra coisa. Não vou pôr isso na sua folha amanhã.
+
+**Koneko:**
+
+— Obrigada.
+
+**Slayer:**
+
+— Quer que alguém fique?
+
+Ela olhou para a Rias e para a Asia.
+
+**Koneko:**
+
+— Elas ficam.
+
+**Slayer:**
+
+— Certo.
+
+Ele saiu com o Azazel. No corredor, pediu que a equipe cancelasse o treino da Koneko e deixasse registrado que a decisão partira dela, sem transformar isso em punição. O Azazel ouviu e não protestou.
 
 ### As sombras sentem
 
@@ -26450,6 +27618,62 @@ O Jin-Woo olhou para a própria sombra no chão. Por um instante, as duas luzes 
 
 — O Igris diz que o cheiro é parecido com o seu. Só que mais triste.
 
+A Koneko respirou pelo nariz. Queria perguntar como um cavaleiro de sombra sabia distinguir tristeza pelo cheiro. Queria perguntar se a pessoa na floresta era mesmo Kuroka, se estava ferida, se tinha visto a nave. As perguntas ficaram presas antes de virarem voz.
+
+**Koneko:**
+
+— Ela sabe que vocês estão olhando?
+
+**Jin-Woo:**
+
+— Não. As sombras ficam longe. Não entram na floresta dela e não vão chegar perto do castelo sem eu mandar.
+
+**Koneko:**
+
+— E se ela vier para cá?
+
+**Jin-Woo:**
+
+— Eu aviso você e a Rias. A decisão de falar com ela é sua. A gente não vai cercar ninguém só porque eu reconheci um cheiro.
+
+A Koneko encostou a cabeça na parede. O corredor tinha o zumbido baixo da ventilação e uma faixa de luz azul no chão. A nave inteira dormia, mas a presença de um lugar novo ainda parecia grande demais para caber no peito.
+
+**Koneko:**
+
+— Eu não sei se quero ver ela.
+
+**Jin-Woo:**
+
+— Você não precisa saber hoje.
+
+**Koneko:**
+
+— E se ela não quiser me ver?
+
+**Jin-Woo:**
+
+— Também não precisa descobrir hoje.
+
+Ela olhou para a mão dele. O Jin-Woo segurava outro pacote de chocolate, mas não o abriu. Deixou entre os dois, onde ela podia pegar se quisesse.
+
+**Koneko:**
+
+— Você sempre carrega doces?
+
+**Jin-Woo:**
+
+— Não. Só quando acho que alguém pode aparecer.
+
+**Koneko:**
+
+— Você me esperou?
+
+**Jin-Woo:**
+
+— Eu imaginei que você vinha.
+
+Não era a mesma coisa. A Koneko percebeu. Ele não tinha previsto o que ela faria; só tinha deixado um lugar vazio ao lado dele.
+
 A Koneko apertou o doce até ele quebrar na embalagem.
 
 **Koneko:**
@@ -26465,6 +27689,132 @@ A Koneko apertou o doce até ele quebrar na embalagem.
 — Por avisar.
 
 Ela ficou ali, do lado dele, até amanhecer. Não dormiu. Mas também não chorou.
+
+### Um treino escolhido
+
+Às sete, a Koneko entrou na sala de treino. Não pegou a toalha nem foi até o saco de areia. Ficou no centro do piso, esperando que o Azazel aparecesse. Ele chegou com o Issei, ainda dolorido da montanha, e parou quando viu o jeito como ela estava parada.
+
+**Azazel:**
+
+— Você quer conversar sobre o treino?
+
+**Koneko:**
+
+— Quero escolher um.
+
+O Slayer e o Price estavam na sala ao lado, revisando os horários do convés. O Slayer ouviu, mas não se meteu até ela olhar na direção dele.
+
+**Koneko:**
+
+— Eu não vou usar senjutsu agora. Mas não quero parar de treinar.
+
+**Slayer:**
+
+— Então fazemos outro treino.
+
+**Azazel:**
+
+— Posso trabalhar controle de força e resistência sem ativar o ki. Série curta, pausa entre cada uma. Você decide quando acabou.
+
+**Koneko:**
+
+— E ninguém vai pedir para eu provar que consigo usar o outro poder?
+
+**Azazel:**
+
+— Ninguém.
+
+**Slayer:**
+
+— Se alguém pedir, manda falar comigo.
+
+**Koneko:**
+
+— Eu consigo responder sozinha.
+
+**Slayer:**
+
+— Eu sei. A oferta continua.
+
+O Price colocou um cronômetro no chão e deixou a Koneko escolher o primeiro exercício. Ela pediu movimentos de base, sem saco de areia. Queria aprender a perceber quando os braços começavam a falhar antes que o corpo apagasse.
+
+**Issei:**
+
+— Quer que eu faça junto?
+
+**Koneko:**
+
+— Você está machucado.
+
+**Issei:**
+
+— Eu posso fazer devagar.
+
+**Koneko:**
+
+— Então faz devagar.
+
+O Azazel começou a contar as repetições. A Asia ficou perto com água. A Rias observava da porta, sem chamar aquilo de vitória. Koneko completou a primeira série, descansou e pediu mais uma. Quando o corpo tremeu, ela parou por vontade própria.
+
+**Slayer:**
+
+— Boa decisão.
+
+**Koneko:**
+
+— Eu só cansei.
+
+**Slayer:**
+
+— Você percebeu e parou. É assim que se aprende a confiar no próprio limite.
+
+Ela não sorriu. Mas voltou à posição inicial, respirou fundo e começou outra série curta. Dessa vez, não estava tentando vencer o medo de uma vez. Estava escolhendo o próximo movimento.
+
+No intervalo, a Koneko olhou para a mão aberta. Não havia luz nem energia visível nela. Só os dedos, marcados pelo treino do dia anterior.
+
+**Koneko:**
+
+— Talvez um dia eu queira aprender a controlar o senjutsu.
+
+O Azazel manteve o caderno fechado.
+
+**Azazel:**
+
+— Quando você quiser, a gente procura uma forma segura de começar.
+
+**Koneko:**
+
+— E se eu mudar de ideia depois?
+
+**Slayer:**
+
+— A gente muda o plano.
+
+**Koneko:**
+
+— Sem me chamar de covarde?
+
+**Issei:**
+
+— Se alguém chamar, eu bato nele.
+
+**Koneko:**
+
+— Você não deve bater em ninguém.
+
+**Issei:**
+
+— Então eu peço para a Xenovia bater.
+
+**Xenovia:**
+
+— Eu também não devo bater sem motivo.
+
+**Koneko:**
+
+— Melhor.
+
+A Rias sorriu, e a Koneko voltou ao exercício. O plano continuava sendo dela. Pela primeira vez desde que ouvira a palavra “senjutsu”, não parecia uma escolha entre obedecer ao medo ou obedecer ao Azazel.
 
 ### Akeno
 
@@ -26551,6 +27901,76 @@ O Price tirou o chapéu. Pôs no joelho.
 — Para você saber onde fica a xícara, no dia em que funcionar.
 
 A Akeno não respondeu. Mas tomou o chá inteiro. E, quando saiu, deixou a xícara lavada no gancho da parede, do lado das outras.
+
+Na manhã seguinte, voltou à sala do Price. Dessa vez, a chaleira ainda estava fria. Ela não pediu chá; sentou no sofá e ficou olhando o corredor pela porta aberta.
+
+**Price:**
+
+— Quer conversar?
+
+**Akeno:**
+
+— Ainda não.
+
+**Price:**
+
+— Tudo bem.
+
+O Slayer entrou para deixar uma pasta sobre a mesa. Viu a Akeno e parou à porta, esperando que o Price dissesse se ela queria companhia. A Akeno levantou os olhos.
+
+**Akeno:**
+
+— O Azazel vai insistir no treino?
+
+**Slayer:**
+
+— Falei com ele. Não vai colocar aquilo no seu cronograma sem você pedir.
+
+**Akeno:**
+
+— E se eu nunca pedir?
+
+**Slayer:**
+
+— Aí você nunca treina isso.
+
+Ela pareceu procurar uma segunda condição escondida na resposta.
+
+**Akeno:**
+
+— Mesmo se eu for mais fraca por causa disso?
+
+**Slayer:**
+
+— A gente trabalha com o que você escolheu usar. Se um dia você mudar de ideia, a escolha continua sendo sua.
+
+**Price:**
+
+— Você não precisa decidir o resto da vida hoje.
+
+A Akeno soltou o ar. O sorriso ainda não voltou, mas a expressão deixou de parecer trancada.
+
+**Akeno:**
+
+— Eu não quero que alguém me diga que devo perdoar só porque é meu pai.
+
+**Slayer:**
+
+— Ninguém vai fazer isso.
+
+**Price:**
+
+— Se um dia quiser falar dele, a gente escuta. Se não quiser, também.
+
+A Akeno olhou para a chaleira vazia.
+
+**Akeno:**
+
+— Hoje eu quero chá.
+
+O Price se levantou e encheu a chaleira. O Slayer deixou a pasta e saiu sem acrescentar conselho. Quando o chá ficou pronto, a Akeno pegou a xícara sozinha. Não falou do pai. Falou da música que ouvia quando era pequena, do cheiro de chuva na floresta e de como a nave fazia um ruído baixo diferente à noite.
+
+O Price não tentou conduzir a conversa para outro lugar. A xícara ficou entre as mãos dela até a luz da manhã atravessar a janela.
 
 ### A terceira pergunta
 
@@ -26683,6 +28103,144 @@ Ela ajeitou os óculos.
 E, sem ninguém do grupo dela ver, ela abriu o caderno do rádio, na última página, embaixo da linha "Torre Kuoh continua na escuta", e escreveu, com a letra certinha:
 
 *Submundo. Estação da capital. 14:10. Contato visual. Finalmente.*
+
+### Uma visita à Infinity
+
+Naquela noite, a Rias levou a Sona ao platô. Não para uma reunião, explicou; só para que ela visse a nave de perto antes do encontro dos jovens. O Saji carregou as malas até o círculo azul e continuou segurando uma delas mesmo depois de a Rias dizer que não precisava.
+
+O elevador abriu no hangar do convés doze. A Sona olhou para cima, depois para o corredor que seguia em direção à ponte. O casco não cabia em nenhuma imagem que ela tinha recebido.
+
+**Sona:**
+
+— Vocês passaram pelo corredor com isso tudo?
+
+**Price:**
+
+— Passamos.
+
+**Sona:**
+
+— Essa resposta não ajuda em nada.
+
+**Price:**
+
+— Eu sei.
+
+O Slayer esperava perto do elevador, sem armadura. Cumprimentou a Sona com um aceno e apontou para a pulseira de visitante que o Price lhe entregava.
+
+**Slayer:**
+
+— Você pode andar pelos conveses comuns. Ponte e hangares, só acompanhada.
+
+**Sona:**
+
+— Faz sentido.
+
+**Slayer:**
+
+— Se quiser voltar para o castelo, chama o Price. Não precisa esperar a Rias.
+
+**Sona:**
+
+— Eu vim para ver a nave. Vou aproveitar.
+
+O Saji colocou as malas no chão e olhou para o corredor.
+
+**Saji:**
+
+— Kaichou, eu posso carregar elas até o quarto.
+
+**Sona:**
+
+— Você já carregou três pela estação inteira.
+
+**Saji:**
+
+— Não são pesadas.
+
+**Deadpool:**
+
+— Se quiser, posso carregar uma. Sou conhecido por minha força e minhas decisões logísticas questionáveis.
+
+**Sona:**
+
+— A segunda parte não inspira confiança.
+
+**Deadpool:**
+
+— A primeira também não?
+
+**Sona:**
+
+— Não o suficiente para entregar minha mala.
+
+O Deadpool levou a mão ao peito, fingindo ter sido ferido. O Price pegou uma mala e indicou o elevador. A Sona foi com eles, perguntando sobre os níveis, os turnos e o alcance do rádio de bordo. O Shockwave respondeu com números. O Slayer traduziu os termos que ela ainda não conhecia sem tratá-la como se não pudesse entender.
+
+**Sona:**
+
+— A Torre Kuoh perdeu o sinal quando vocês partiram. Eu fiquei ouvindo o silêncio por um mês.
+
+**Slayer:**
+
+— A gente sabia que tinha alguém tentando contato.
+
+**Sona:**
+
+— Sabia?
+
+**Slayer:**
+
+— O Shockwave detectava a frequência. Não conseguia responder sem revelar a nave.
+
+**Sona:**
+
+— Eu teria preferido saber que vocês estavam ouvindo.
+
+**Slayer:**
+
+— Eu entendo.
+
+Ele não apresentou aquilo como uma boa decisão. Só reconheceu que o silêncio tinha sido difícil para ela. A Sona anotou a resposta no caderno, junto com a hora e o nome de quem tinha confirmado.
+
+**Sona:**
+
+— Amanhã vou perguntar sobre o corredor.
+
+**Slayer:**
+
+— Pergunta. Ele responde em partes.
+
+**Sona:**
+
+— Então vou fazer mais de uma pergunta.
+
+**Price:**
+
+— Essa é a estratégia certa.
+
+Eles deixaram as malas num alojamento de visitantes e seguiram até uma janela do convés quatro. A nave cobria o céu do castelo, mas, dali, dava para ver as luzes da capital. A Sona abriu o caderno mais uma vez.
+
+*14:10. Contato visual. Finalmente.*
+
+Embaixo, acrescentou: *Recepção: direta. Nenhuma resposta completa ainda.*
+
+**Rias:**
+
+— Você vai escrever isso tudo?
+
+**Sona:**
+
+— Se eu não anotar, esqueço algum detalhe.
+
+**Deadpool:**
+
+— Eu consigo te ajudar a esquecer detalhes.
+
+**Sona:**
+
+— Não tenho dúvida.
+
+O Slayer soltou um riso curto. A Sona percebeu e olhou para ele, mas não perguntou. A manhã seguinte já traria perguntas suficientes.
 
 ### A sala da reunião
 
@@ -26870,6 +28428,66 @@ Ela fez uma reverência pequena.
 
 E saiu, sem esperar resposta.
 
+O Slayer estava do lado de fora, perto da escadaria. Tinha esperado sem entrar na reunião. A Sona quase passou direto por ele, mas parou ao ver a pulseira de visitante no próprio pulso.
+
+**Slayer:**
+
+— Você falou o que acredita.
+
+**Sona:**
+
+— Eu não sei se isso mudou alguma coisa.
+
+**Slayer:**
+
+— Mudou o que eles ouviram de você. O resto depende deles.
+
+**Sona:**
+
+— É frustrante.
+
+**Slayer:**
+
+— É.
+
+Ela olhou para a porta fechada. O Saji saiu logo depois, ainda carregando uma das malas, embora agora estivesse vazia.
+
+**Sona:**
+
+— A Serafall ficou brava por mim.
+
+**Slayer:**
+
+— Ela se importa com você.
+
+**Sona:**
+
+— Eu sei. Mas eu quero que a escola seja minha ideia, não só uma coisa que minha irmã precisa defender.
+
+O Slayer não respondeu logo. Viu o Saji devolver a mala ao lugar e esperou até os dois irmãos se encontrarem no corredor.
+
+**Slayer:**
+
+— Então continua sendo sua ideia. Você não precisa pedir a alguém para achar que ela merece existir.
+
+**Sona:**
+
+— E se ninguém vier?
+
+**Slayer:**
+
+— Você começa com quem vier. Depois pergunta por que os outros ficaram de fora e conserta o que puder.
+
+**Sona:**
+
+— Parece simples quando você fala.
+
+**Slayer:**
+
+— Não é simples. Mas é possível.
+
+O Saji chegou ao lado dela. A Sona fechou o caderno e o guardou debaixo do braço. O Slayer não ofereceu para responder pelos velhos nem para mandar alguém calá-los. Apenas abriu espaço para ela sair da sala sem precisar voltar atrás.
+
 O Ghost, na coluna de sombra entre as janelas, viu o velho ficar parado no balcão muito tempo depois que a sala esvaziou.
 
 Depois viu o Diodora Astaroth, já na porta, virar a cabeça uma última vez. Para o corredor por onde o grupo da Rias tinha saído. Por onde a Asia tinha saído.
@@ -27014,11 +28632,359 @@ O capacete virou para ele.
 
 O Sirzechs fez uma reverência. Mais funda do que a das outras noites. E desceu para o castelo, para escrever, a noite inteira, um discurso que ele ia jogar fora na hora e falar de cabeça.
 
+### A lista de convidados
+
+O Price puxou uma cadeira para a mesa da ponte. Sirzechs ainda estava perto da porta quando o Slayer apontou para ela.
+
+**Slayer:**
+
+— Senta. Se vai convidar a gente para a festa, vamos ver como ela vai funcionar.
+
+**Sirzechs:**
+
+— Achei que você não fosse à festa dos jovens.
+
+**Slayer:**
+
+— Eu não vou aparecer no salão. Mas a Baluarte vai estar no Submundo. Quero saber como os jovens vão encontrar a gente.
+
+**Price:**
+
+— E quantos deles você espera que encontrem a nave por acidente.
+
+**Sirzechs:**
+
+— O hotel fica na capital. A Infinity, no vale. Ninguém vai aparecer aqui por acidente.
+
+**Deadpool:**
+
+— Você subestima a criatividade dos jovens e a minha capacidade de abrir portas.
+
+**Slayer:**
+
+— Você não vai abrir porta nenhuma.
+
+**Deadpool:**
+
+— Eu não disse que ia abrir. Disse que tenho capacidade.
+
+**Price:**
+
+— Anota no planejamento: Deadpool não abre portas.
+
+O Sirzechs riu e começou a contar quem estaria no salão. Sona, Sairaorg, Rias e os herdeiros das casas principais. Alguns levavam os próprios servos. Outros viriam com parentes que queriam observar de perto a pessoa que carregava o Dragão Vermelho.
+
+**Sirzechs:**
+
+— Não quero que ninguém sinta que precisa falar com a Baluarte. A festa é deles.
+
+**Slayer:**
+
+— Concordo.
+
+**Sirzechs:**
+
+— Mas se perguntarem quem vocês são, eu quero responder sem parecer que estou escondendo algo.
+
+**Price:**
+
+— A gente pode deixar uma equipe pequena no salão. Sem armadura, sem armas à mostra, sem fila de apresentação.
+
+**Slayer:**
+
+— A Rias decide quem quer apresentar. O resto fica a convite.
+
+**Sirzechs:**
+
+— E você?
+
+**Slayer:**
+
+— Vou estar na nave. Se aparecer uma pergunta que a Rias não queira responder, me chama.
+
+O Sirzechs anotou isso na folha do discurso e depois riscou. Pareceu lembrar que o Slayer não gostava de transformar um encontro numa cerimônia.
+
+**Sirzechs:**
+
+— Você poderia descer por alguns minutos. Eles querem conhecer o comandante.
+
+**Slayer:**
+
+— Eles podem conhecer a equipe. O cargo não precisa chegar antes da pessoa.
+
+O Price recostou-se na cadeira. O Sirzechs olhou em volta, para a ponte onde o Shockwave voltava a monitorar os painéis e o Arthur cruzava com uma caneca de chá.
+
+**Sirzechs:**
+
+— Quando você fala assim, parece que está tentando tornar tudo mais simples.
+
+**Slayer:**
+
+— Estou tentando deixar espaço para que fique simples.
+
+**Deadpool:**
+
+— E para sobremesa.
+
+**Price:**
+
+— A sobremesa não entra no plano diplomático.
+
+**Deadpool:**
+
+— Essa é exatamente a atitude que faz as negociações demorarem.
+
+O Sirzechs olhou para a lista que tinha começado a escrever. Em vez de preparar nomes e títulos, anotou uma frase: *A Baluarte veio porque foi convidada.*
+
+**Sirzechs:**
+
+— Acho que vou falar isso.
+
+**Slayer:**
+
+— Fala o que quiser. Não precisa decorar.
+
+**Sirzechs:**
+
+— Eu passei a noite inteira escrevendo um discurso que vou jogar fora.
+
+**Price:**
+
+— Então pelo menos aproveita o papel.
+
+O Sirzechs dobrou a folha e guardou no bolso. Pela janela, as luzes do castelo ainda estavam acesas. Na capital, a festa dos jovens começava a tomar forma. E, na Infinity, ninguém preparava uma entrada triunfal. Só organizavam quem estaria disponível para conversar.
+
+O Sirzechs recebeu uma mensagem no celular. A Sona perguntava se poderia chegar um pouco mais cedo ao hotel para conferir a lista dos convidados. Ele mostrou a tela ao Slayer.
+
+**Slayer:**
+
+— Deixa ela conferir. Se quer saber quem vai estar lá, é justo que saiba.
+
+**Sirzechs:**
+
+— Alguns dos velhos não vão gostar.
+
+**Price:**
+
+— A lista é deles também?
+
+**Sirzechs:**
+
+— Não. É minha.
+
+**Slayer:**
+
+— Então você decide.
+
+O Sirzechs respondeu que a Sona podia chegar quando quisesse. Depois guardou o celular, mais leve do que estava quando entrara na ponte.
+
+**Sirzechs:**
+
+— Eu tenho tentado fazer tudo de uma vez desde que vocês chegaram.
+
+**Slayer:**
+
+— Faz uma coisa. Depois a próxima.
+
+**Sirzechs:**
+
+— E se as coisas mudarem no meio?
+
+**Slayer:**
+
+— A gente muda junto.
+
+**Deadpool:**
+
+— Essa frase vai ficar ótima no cartaz da festa.
+
+**Sirzechs:**
+
+— Não vai ter cartaz.
+
+**Deadpool:**
+
+— Então no discurso.
+
+**Price:**
+
+— Ele já escreveu um que vai jogar fora.
+
+O Sirzechs levantou-se para ir embora. Na porta, olhou de volta para o grupo: uma equipe já habituada a trabalhar junta e, ainda assim, disposta a abrir espaço para mais gente.
+
+**Sirzechs:**
+
+— Obrigado por virem.
+
+**Slayer:**
+
+— Você convidou.
+
 <!-- fim do capítulo 48 -->
 
 ## Capítulo 49 — A festa
 
 ### Uniforme de gala
+
+Na Infinity, a preparação começou no convés quatro, três horas antes da festa. O Price tinha avisado que a ida era voluntária. Mesmo assim, o corredor diante do alojamento de visitantes ficou cheio de gente experimentando fardas, ajeitando mangas e perguntando se uma determinada peça contava como roupa de gala.
+
+**Soap:**
+
+— Se eu polir os botões, conta?
+
+**Price:**
+
+— Não.
+
+**Soap:**
+
+— E se eu polir muito?
+
+**Price:**
+
+— Continua sendo a mesma farda.
+
+O Soap olhou para a Tessia, que tinha colocado um vestido verde sobre a farda da TANGO. Ela ajeitou a manga para deixar a linha costurada aparecendo.
+
+**Tessia:**
+
+— Eu gosto assim.
+
+**Price:**
+
+— Então está decidido.
+
+Do outro lado, a Erika tentava convencer a equipe JULIETT de que uniforme de escola não era traje de gala. O Tatsuya ajeitou a gravata sem responder. A Miyuki disse que, se todos fossem assim, ao menos pareceriam uma equipe.
+
+**Erika:**
+
+— Isso não resolve o problema.
+
+**Miyuki:**
+
+— Resolve o problema de parecermos uma equipe.
+
+**Erika:**
+
+— É um problema diferente.
+
+O Dante apareceu com o casaco vermelho já vestido. O Price olhou para ele, para o casaco e para a escova de roupa que o Dante carregava.
+
+**Price:**
+
+— Você escovou isso?
+
+**Dante:**
+
+— Duas vezes.
+
+**Price:**
+
+— Estou impressionado.
+
+**Dante:**
+
+— Pode dizer isso mais alto. A festa toda precisa saber.
+
+O Slayer apareceu na porta, ajustando a luva. Não vestiu a armadura. Usava roupa escura, simples, sem insígnia grande. O Price olhou para ele e assentiu.
+
+**Price:**
+
+— Você continua na nave?
+
+**Slayer:**
+
+— Sim. A festa é dos jovens. Eles já sabem que a equipe vai.
+
+**Dante:**
+
+— E se perguntarem por você?
+
+**Slayer:**
+
+— Diz que estou trabalhando.
+
+**Deadpool:**
+
+— Posso dizer que está escondido na nave?
+
+**Slayer:**
+
+— Pode dizer que estou trabalhando.
+
+**Deadpool:**
+
+— A versão menos divertida venceu.
+
+O Slayer conferiu o rádio do Price, depois o de Soap e o de Ghost. Não pediu que ninguém sorrisse nem que decorasse uma lista de títulos. Só lembrou que os convidados eram jovens e não precisavam ser impressionados.
+
+**Slayer:**
+
+— Se alguém perguntar, respondam o que puderem. Se não souberem, digam que não sabem. E não aceitem duelo por causa de uma provocação.
+
+**Xenovia:**
+
+— E se for um desafio formal?
+
+**Slayer:**
+
+— Recusa.
+
+**Xenovia:**
+
+— Entendido.
+
+**Dante:**
+
+— E se for um desafio informal?
+
+**Slayer:**
+
+— Também.
+
+**Dante:**
+
+— Você tirou toda a graça da noite.
+
+**Price:**
+
+— Ainda tem comida.
+
+**Dante:**
+
+— Então retiro o que disse.
+
+Rias esperava perto da rampa, já vestida para a festa. Antes de sair, o Slayer chamou-a.
+
+**Slayer:**
+
+— Você não precisa apresentar ninguém se não quiser.
+
+**Rias:**
+
+— Eu sei. Mas quero.
+
+**Slayer:**
+
+— Então aproveita a noite.
+
+**Rias:**
+
+— Você vai ver pela tela?
+
+**Slayer:**
+
+— Vou.
+
+**Rias:**
+
+— Então tenta não julgar a música.
+
+**Slayer:**
+
+— Não prometo.
+
+Ela riu e atravessou o portal com os outros. O Slayer ficou na rampa até a luz azul desaparecer. Depois voltou à ponte, onde a festa podia ser acompanhada sem que a Baluarte ocupasse o centro dela.
 
 A festa foi no salão grande de um hotel da capital, no décimo quarto dia. O hotel era alto, de pedra escura, com janelas douradas, e tinha sido reservado inteiro pelas famílias para a reunião dos jovens demônios.
 
@@ -27154,6 +29120,134 @@ O Sirzechs sorriu.
 
 O salão ficou quieto um segundo. Depois a música de cordas voltou. E, devagar, os jovens demônios começaram a andar na direção do grupo de uniforme escuro. Uns com medo. Uns com curiosidade. Uma moça da família Agares foi direto até a Rory perguntar onde ela tinha comprado o vestido. Um rapaz da família Glasya-Labolas perguntou ao Soap se aquilo na cintura dele era arma de verdade. O Soap disse que sim. O rapaz perguntou se podia ver. O Price disse que não.
 
+### A conversa começa
+
+Rias não precisou chamar todo mundo para perto. Fez o que fazia no clube: foi de grupo em grupo, apresentou os nomes e deixou que as conversas seguissem sozinhas.
+
+**Rias:**
+
+— Sona, você já conhece o Price. Esse é o Soap. Ele é da equipe do Price.
+
+**Soap:**
+
+— Prazer. E, antes que pergunte, não vou mostrar a arma.
+
+**Sona:**
+
+— Eu ia perguntar sobre o rádio.
+
+**Soap:**
+
+— Ah. Isso eu posso mostrar.
+
+Ele explicou o comunicador, sem abrir canais nem transmitir nada. A Sona anotou os nomes das teclas e perguntou como a nave conseguia manter contato com equipes em outros conveses. O Shockwave respondeu pelo fone de Soap antes que ele precisasse inventar.
+
+**Soap:**
+
+— Ele diz que é uma rede interna. E que eu devia parar de chamar qualquer botão de “o botão grande”.
+
+**Sona:**
+
+— Ele está certo.
+
+**Soap:**
+
+— Eu sei. Mas “o botão grande” é mais rápido.
+
+Perto da janela, Serafall encontrou Deadpool. Eles compararam as varinhas, as espadas e as sobremesas da festa. O Deadpool tentou convencê-la de que o sundae era uma arma diplomática. A Serafall disse que já sabia disso antes dele nascer.
+
+**Serafall:**
+
+— Se você pegar mais uma taça de sobremesa, o cozinheiro vai perceber.
+
+**Deadpool:**
+
+— Estou construindo uma relação de confiança.
+
+**Serafall:**
+
+— Com o cozinheiro?
+
+**Deadpool:**
+
+— Com a sobremesa.
+
+A alguns passos, o Sairaorg conversava com Arthur. Não falaram de títulos nem de herança. O Sairaorg perguntou sobre treinamento físico. Arthur respondeu que, na TANGO, resistência e controle importavam mais do que força isolada.
+
+**Sairaorg:**
+
+— Você acha que eu dependo só da força?
+
+**Arthur:**
+
+— Não. Acho que você decidiu desenvolver o que tinha.
+
+**Sairaorg:**
+
+— E você?
+
+**Arthur:**
+
+— Eu tento não desperdiçar o que aprendi.
+
+O Sairaorg assentiu, satisfeito com a resposta. A Xenovia ouviu metade da conversa e olhou para a Saber. As duas começaram a discutir postura e equilíbrio como se o salão tivesse virado uma sala de treino.
+
+No centro, o Issei mostrou ao Saji o braço esquerdo. Não ativou o Balance Breaker; só explicou que o dragão falava com ele. O Saji não pareceu assustado. Quis saber se o Issei podia pedir ao Ddraig que repetisse a frase, e o Issei respondeu que aquilo não funcionava como um gravador.
+
+**Ddraig:**
+
+*Diga a ele que eu não sou atração de feira.*
+
+**Issei:**
+
+— Ele disse que não é atração de feira.
+
+**Saji:**
+
+— Entendi. Desculpa, Ddraig.
+
+**Ddraig:**
+
+*Tudo bem. Ele perguntou com educação.*
+
+O Saji sorriu como se tivesse recebido uma resposta em voz alta. Rias viu a cena de longe e relaxou os ombros. A festa não tinha virado uma negociação e a Baluarte não parecia um bloco único de gente armada. Eram pessoas conversando, com limites claros e assuntos próprios.
+
+Na ponte da Infinity, o Slayer acompanhava a transmissão com o Price. O Soap passou pela imagem carregando dois pratos.
+
+**Slayer (pelo comunicador):**
+
+— Dois pratos?
+
+**Soap:**
+
+— Um é para o Price.
+
+**Price:**
+
+— Eu não pedi.
+
+**Soap:**
+
+— Eu sei.
+
+**Slayer:**
+
+— Então deixa um para o Deadpool.
+
+**Deadpool (ao fundo):**
+
+— O comandante reconhece meus direitos.
+
+**Slayer:**
+
+— Reconheço que você está com fome.
+
+**Deadpool:**
+
+— É o primeiro passo.
+
+O Price desligou o som antes que a discussão se transformasse em uma campanha por sobremesas.
+
 ### A Rias e o Price
 
 A Rias achou o Price perto da janela, de chapéu, com uma taça de suco na mão.
@@ -27211,6 +29305,124 @@ A Rias olhou pela janela. Para o céu da capital. Longe, depois das montanhas, a
 **Price:**
 
 — Sempre.
+
+### Uma dança sem uniforme
+
+A Sona aproximou-se da janela com duas taças de suco. Entregou uma à Rias e ficou do lado dela, olhando para a mancha da Infinity sobre o vale.
+
+**Sona:**
+
+— A reunião foi difícil.
+
+**Rias:**
+
+— Mas você falou o que queria.
+
+**Sona:**
+
+— E um dos velhos chamou a Baluarte de risco estratégico.
+
+**Rias:**
+
+— O que você respondeu?
+
+**Sona:**
+
+— Que risco também pode ser não conhecer alguém antes de decidir o que ele quer.
+
+Rias sorriu. A Sona ajeitou os óculos, como se não tivesse certeza se aquilo contava como uma vitória.
+
+**Sona:**
+
+— A Serafall pediu que eu dançasse.
+
+**Rias:**
+
+— E você vai?
+
+**Sona:**
+
+— Eu disse que não sei dançar.
+
+**Rias:**
+
+— Ela vai ensinar.
+
+**Sona:**
+
+— Esse é o meu receio.
+
+Do outro lado do salão, Serafall já puxava o Deadpool para perto da música. Ele olhou para o Price em busca de ajuda. O Price levantou a taça num brinde e não se mexeu.
+
+**Deadpool:**
+
+— Isso é abandono de colega.
+
+**Price:**
+
+— É uma dança.
+
+**Deadpool:**
+
+— A diferença é discutível.
+
+Serafall girou, a saia rosa se abrindo ao redor dela. Deadpool tentou acompanhar e quase esbarrou numa mesa. O Soap segurou a travessa antes que caísse, e o cozinheiro agradeceu com uma reverência.
+
+**Serafall:**
+
+— Vem, Sona-chan!
+
+A Sona olhou para Rias, depois para a pista. Respirou fundo e aceitou a mão da irmã. A Rias ficou na janela por mais alguns segundos, então o Price estendeu a mão para ela.
+
+**Rias:**
+
+— O senhor dança?
+
+**Price:**
+
+— Sei sair do caminho.
+
+**Rias:**
+
+— É um começo.
+
+Foram até a borda da pista, sem tentar acompanhar a música de cordas. A Rias ensinou dois passos simples; o Price contou o ritmo baixo, como se estivesse marcando uma caminhada.
+
+**Price:**
+
+— Um, dois. Vira. Um, dois.
+
+**Rias:**
+
+— Isso é uma marcha.
+
+**Price:**
+
+— Então estou no meu elemento.
+
+O Sirzechs viu os dois e se juntou por alguns compassos. A Akeno puxou o Kiba, a Xenovia seguiu a Saber, e até a Koneko ficou alguns minutos perto da música, com o prato de doces nas mãos. O salão deixou de ser uma sala cheia de famílias observando a Baluarte. Virou uma festa de jovens tentando acompanhar o ritmo sem pisar nos pés uns dos outros.
+
+Na ponte, o Slayer assistiu à transmissão. Quando o Price voltou a olhar para a câmera, o comunicador vibrou.
+
+**Slayer (pelo comunicador):**
+
+— Você está dançando?
+
+**Price:**
+
+— Estou mantendo a Rias longe da mesa.
+
+**Slayer:**
+
+— Parece uma dança.
+
+**Price:**
+
+— Parece um movimento tático.
+
+**Slayer:**
+
+— Continua assim.
 
 ### O gato
 
@@ -27624,6 +29836,52 @@ Um aceno.
 
 *Não precisa ver.*
 
+O comunicador do Arthur vibrou. O Price perguntava se havia feridos e se a equipe médica devia descer.
+
+**Arthur:**
+
+— A Asia já está cuidando dos cortes. O Issei está consciente. A Koneko está com a Rias.
+
+**Price:**
+
+— E a ameaça?
+
+**Arthur:**
+
+— Foi embora.
+
+O Slayer apoiou a mão na borda da mesa. A linha de energia do Issei no painel começava a baixar.
+
+**Slayer:**
+
+— Deixa a equipe de prontidão. Se eles pedirem ajuda, a gente desce. Não antes.
+
+**Price:**
+
+— Entendido.
+
+**Arthur:**
+
+— Você confia que eles conseguem resolver isso?
+
+**Slayer:**
+
+— Confio neles. E confio que vão pedir ajuda se precisarem.
+
+O V fechou o livro no degrau. Na tela, a Rias mantinha os braços ao redor de Issei e Koneko. O Gasper e a Asia estavam perto. O Kiba, a Xenovia e a Akeno vigiavam as árvores. Ninguém ali estava sozinho.
+
+**Slayer:**
+
+— O Issei encontrou o que queria proteger. Agora precisa descansar antes de tentar de novo.
+
+**Arthur:**
+
+— Você vai dizer isso a ele?
+
+**Slayer:**
+
+— Amanhã. Hoje ele merece ficar com o grupo.
+
 ### O recuo
 
 Na clareira, o Bikou olhou para o Issei de armadura. Depois para o céu. Para a mancha escura comprida lá longe.
@@ -27693,6 +29951,118 @@ Ele olhou para o Issei. Para a Koneko. Para a Rias.
 Não disse nada.
 
 Depois virou e foi embora pela floresta. Sem pressa.
+
+### O caminho de volta
+
+O Price chegou à clareira poucos minutos depois, com dois integrantes da equipe médica e uma manta térmica. Não trouxe armas à mostra. O Ghost já tinha deixado o salão e avisara que a luta tinha terminado.
+
+**Price:**
+
+— Alguém precisa de atendimento?
+
+**Asia:**
+
+— O Issei está respirando. Está muito fraco, mas consciente.
+
+**Issei:**
+
+— Eu consigo andar.
+
+**Rias:**
+
+— Você vai esperar a Asia terminar de examinar você.
+
+**Issei:**
+
+— Sim, Buchou.
+
+**Price:**
+
+— Bom. A gente tem um transporte pronto até o hotel. Sem sirene e sem chamar atenção.
+
+A Koneko ficou olhando para a floresta, no ponto onde a irmã tinha desaparecido. O Slayer falou pelo comunicador do Price, sem entrar na clareira.
+
+**Slayer (pelo comunicador):**
+
+— Koneko, você quer que alguém vá atrás dela?
+
+Ela olhou para a pulseira. A Rias não respondeu por ela. A Asia também não.
+
+**Koneko:**
+
+— Não. Ela disse que volta.
+
+**Slayer:**
+
+— Certo. A gente não vai perseguir.
+
+**Koneko:**
+
+— Obrigada.
+
+**Slayer:**
+
+— Se mudar de ideia, avisa. Não precisa decidir nada hoje.
+
+O canal fechou. O Issei recebeu uma manta e tentou levantar antes que o médico permitisse. O Price apontou para o chão.
+
+**Price:**
+
+— Você vai ficar sentado até a equipe dizer que pode andar.
+
+**Issei:**
+
+— O Slayer também mandou?
+
+**Price:**
+
+— Eu mandei.
+
+**Issei:**
+
+— Entendido.
+
+O Deadpool apareceu na borda da clareira, ainda com o traje de gala e uma gravata solta. Trazia um saco de papel.
+
+**Rias:**
+
+— Você veio até aqui com comida?
+
+**Deadpool:**
+
+— O Issei acabou de desbloquear uma armadura nova. Eu trouxe biscoitos para comemorar e um para o caminho.
+
+**Price:**
+
+— Você saiu do hotel com um saco de biscoitos?
+
+**Deadpool:**
+
+— A festa tinha muitos.
+
+**Koneko:**
+
+— Tem chocolate?
+
+Ele abriu o saco. A Koneko pegou um pacote. O Issei pegou outro, depois olhou para a Asia para saber se podia comer. Ela assentiu.
+
+O grupo caminhou até o círculo de transporte sem pressa. A Rias ficou ao lado da Koneko. O Issei foi acompanhado pela equipe médica, mas recusou a maca e seguiu apoiado no ombro do Kiba. Ninguém o apressou.
+
+Na ponte, o Slayer viu todos voltarem pelo monitor. O Price deu o sinal de que estavam bem.
+
+**Price (pelo comunicador):**
+
+— Todos a bordo. Sem ferimentos graves. A Koneko não quer contato com a irmã esta noite.
+
+**Slayer:**
+
+— Registrado. Deixa as portas do convés quatro abertas e o corredor quieto.
+
+**Price:**
+
+— Já está feito.
+
+O Issei deitou no sofá do salão comum. A Koneko sentou no chão ao lado da Rias. A Asia trouxe água e deixou os biscoitos no centro da mesa. O salão foi ficando silencioso, uma pessoa de cada vez.
 
 ### A apresentação para os velhos
 
@@ -27800,6 +30170,86 @@ O Sirzechs ficou quieto.
 
 — E todos eles ouviram falar de uma coisa no céu.
 
+O Sirzechs foi até o comunicador da varanda e pediu que abrissem uma linha para a ponte. O Price atendeu primeiro.
+
+**Price (pelo comunicador):**
+
+— Capitão.
+
+**Sirzechs:**
+
+— Odin e Zeus confirmaram presença na festa das famílias.
+
+**Price:**
+
+— Entendido.
+
+**Sirzechs:**
+
+— Eles querem conversar sobre a paz. Eu não sei se vão conseguir separar isso da presença de vocês.
+
+**Slayer (pelo comunicador):**
+
+— A gente pode conversar. Não precisa prometer nada antes de ouvir o que eles dizem.
+
+**Sirzechs:**
+
+— E se pedirem uma demonstração?
+
+**Slayer:**
+
+— Pergunta o que querem saber. A gente responde. Não vamos assustar as pessoas para provar que somos fortes.
+
+O Sirzechs fechou os olhos por um segundo. A festa seria maior do que qualquer coisa que tinha organizado. Mais deuses, mais famílias, mais razões para que um gesto fosse entendido errado.
+
+**Sirzechs:**
+
+— Eu vou precisar que vocês confiem em mim de novo.
+
+**Slayer:**
+
+— Você nos convidou. A confiança veio junto.
+
+**Sirzechs:**
+
+— E se eu errar?
+
+**Slayer:**
+
+— A gente conversa e corrige. Você não precisa carregar a festa inteira sozinho.
+
+O Price entrou na linha.
+
+**Price:**
+
+— Eu posso preparar uma equipe de recepção. Sem armas à mostra, sem fila de soldados e sem discursos longos.
+
+**Sirzechs:**
+
+— O discurso longo já está escrito.
+
+**Slayer:**
+
+— Então deixa ele na mesa.
+
+O Sirzechs riu. Do lado dele, o Azazel guardou o celular no bolso e assentiu para o alto, como se a nave pudesse ver o gesto.
+
+**Sirzechs:**
+
+— Vou dizer ao meu pai que começamos pelo jantar. Sem demonstração.
+
+**Slayer:**
+
+— Boa ideia.
+
+**Price:**
+
+— A cozinha vai gostar de saber que a negociação começa pela comida.
+
+**Sirzechs:**
+
+— A Serafall já aprovou esse método.
+
 Os dois olharam para cima. Para o casco escuro de vinte e seis quilômetros.
 
 Lá dentro, de pé na janela grande, de costas para tudo, alguém continuava olhando para baixo.
@@ -27807,6 +30257,108 @@ Lá dentro, de pé na janela grande, de costas para tudo, alguém continuava olh
 <!-- fim do capítulo 50 -->
 
 ## Capítulo 51 — Zeus e Kratos
+
+### Antes da descida
+
+O Sirzechs pediu que a Baluarte chegasse antes da abertura do salão. O Price reuniu as equipes no hangar para explicar o que sabia: a festa duraria cinco noites, os deuses ficariam na área elevada e as famílias do Submundo esperavam uma conversa sobre paz.
+
+**Price:**
+
+— A gente vai como convidado. Não como guarda, não como exército e não como parte de uma demonstração.
+
+**Dante:**
+
+— Posso ir como convidado que come muito?
+
+**Price:**
+
+— Você pode ir como alguém que não pega mais de três sobremesas.
+
+**Dante:**
+
+— Então somos inimigos.
+
+O Slayer verificou a lista de quem desceria. O Optimus e o BT ficariam na praça, fora do salão. A equipe de segurança manteria os canais abertos e não pisaria no palácio sem ser chamada.
+
+**Slayer:**
+
+— Se houver uma provocação, não respondam no impulso. Se alguém pedir para ver uma arma, não mostrem. Se alguém precisar de ajuda, chamem o Price.
+
+**Soap:**
+
+— E se alguém oferecer duelo?
+
+**Slayer:**
+
+— Recusa.
+
+**Xenovia:**
+
+— Mesmo se for formal?
+
+**Slayer:**
+
+— Principalmente se for formal.
+
+Kratos estava perto da rampa, com as Lâminas do Caos presas nas costas. O Price foi até ele uma última vez.
+
+**Price:**
+
+— O salão vai ter deuses.
+
+**Kratos:**
+
+— Eu sei.
+
+**Price:**
+
+— E você vai entrar com as lâminas.
+
+**Kratos:**
+
+— Vou.
+
+O Price olhou para o Slayer. O Slayer não pediu que Kratos as entregasse. Só foi até ele.
+
+**Slayer:**
+
+— Você consegue deixá-las nas costas e manter as mãos longe delas?
+
+**Kratos:**
+
+— Consigo.
+
+**Slayer:**
+
+— Se precisar sair, me avisa.
+
+**Kratos:**
+
+— Não preciso de escolta.
+
+**Slayer:**
+
+— Eu sei. Estou pedindo para você avisar.
+
+Kratos sustentou o olhar do capacete, depois assentiu. O Price não tentou outra vez. A regra não era fazer Kratos parecer desarmado; era garantir que ninguém confundisse a arma com uma ameaça.
+
+**Rias:**
+
+— E você vai ficar perto dos deuses?
+
+**Slayer:**
+
+— Vou ficar onde consigo ver o salão.
+
+**Rias:**
+
+— Isso não responde.
+
+**Slayer:**
+
+— É a resposta que tenho.
+
+Ela percebeu que ele não estava tentando assustá-la nem tranquilizá-la. Estava dizendo a verdade. O Price chamou a equipe para a rampa, e a Baluarte desceu em grupos pequenos, sem marcha nem formação fechada.
 
 ### O palácio
 
@@ -28040,6 +30592,128 @@ O Sirzechs olhou para trás. A esposa dele estava perto de uma coluna, com o Mil
 
 — Eu vejo tudo daqui. É por isso que eu fico aqui.
 
+### A mesa da Baluarte
+
+O Slayer continuou no pé da escadaria. Não impediu que os outros se afastassem para conversar. A Xenovia e a Saber já discutiam espadas com as mãos; a Tessia ria com a Serafall; o Dante tinha encontrado o buffet e estava sendo vigiado pelo Price a uma distância calculada.
+
+O Issei foi até o Price com dois pratos.
+
+**Issei:**
+
+— O senhor vai ficar aqui a noite inteira?
+
+**Price:**
+
+— Alguém precisa impedir o Dante de chegar à quarta sobremesa.
+
+**Dante (ao longe):**
+
+— Eu ouvi isso!
+
+**Price:**
+
+— Era para ouvir.
+
+O Issei entregou um dos pratos ao Price. A Rias, que chegava com o Millicas e a esposa do Sirzechs, pegou o outro.
+
+**Rias:**
+
+— Está com fome?
+
+**Issei:**
+
+— Não. Achei que vocês precisavam comer alguma coisa.
+
+**Rias:**
+
+— Você está aprendendo a cuidar da equipe.
+
+**Issei:**
+
+— Estou aprendendo que vocês esquecem de comer quando tem muita coisa acontecendo.
+
+O Millicas esticou a mão para o prato. A mãe dele o ergueu para que pudesse escolher um doce. A Rias perguntou se ele queria voltar ao castelo, mas o menino apontou para o uniforme do Price e disse que queria ver o chapéu.
+
+**Price:**
+
+— É só um chapéu.
+
+**Millicas:**
+
+— É de capitão?
+
+**Price:**
+
+— Às vezes.
+
+Ele tirou o chapéu e deixou o menino segurá-lo por alguns segundos. Millicas colocou-o torto na própria cabeça e saiu rindo, com a mãe atrás dele.
+
+O Kratos continuava na mesa da comida, sozinho. O Slayer desceu dois degraus e parou a uma distância respeitosa.
+
+**Slayer:**
+
+— Quer ficar aqui?
+
+**Kratos:**
+
+— Estou comendo.
+
+**Slayer:**
+
+— Eu vi.
+
+O Kratos mastigou. Não pediu que ele fosse embora. O Slayer ficou no degrau, olhando para o salão, sem usar o silêncio para forçar uma conversa.
+
+**Kratos:**
+
+— Eles olham para mim.
+
+**Slayer:**
+
+— Estão tentando entender.
+
+**Kratos:**
+
+— Não precisam.
+
+**Slayer:**
+
+— Não precisam entender tudo para dividir uma mesa.
+
+O Kratos olhou para ele. Depois empurrou o prato vazio de lado e pegou uma fruta.
+
+**Kratos:**
+
+— Você também fica olhando.
+
+**Slayer:**
+
+— Eu fico de guarda.
+
+**Kratos:**
+
+— É parecido.
+
+**Slayer:**
+
+— Só de fora.
+
+O Kratos não respondeu. A Rias, ao longe, chamou o Slayer para conhecer a esposa do Sirzechs. Ele olhou para o salão, conferiu que o Price ainda estava no posto do buffet e fez um gesto para que a Rias esperasse um instante.
+
+**Slayer:**
+
+— Quer vir?
+
+**Kratos:**
+
+— Não.
+
+**Slayer:**
+
+— Certo.
+
+O Slayer subiu de volta ao pé da escadaria. Kratos ficou com a fruta e com a mesa, sem que ninguém tentasse transformar aquilo numa reconciliação.
+
 ### O que o Ddraig disse
 
 Mais tarde, num canto do salão, longe da música, o Issei sentou numa cadeira com um prato de comida no colo que ele não estava comendo.
@@ -28134,6 +30808,182 @@ O Issei olhou para o salão. Para a Rias, dançando com o Kiba, porque o Kiba ti
 
 *Ele está esperando por isso faz um mês.*
 
+### O primeiro passo
+
+O Issei levantou da cadeira e levou o prato até a mesa. A conversa com o Ddraig não tinha acabado, mas ele precisava dizer aquilo a alguém que não estivesse dentro do braço.
+
+O Slayer continuava no pé da escadaria. O Issei parou perto dele, sem saber se devia interromper. O Slayer virou o capacete.
+
+**Slayer:**
+
+— O que foi?
+
+**Issei:**
+
+— Amanhã vou treinar com o Azazel. Quero aprender a chamar a armadura sem contar.
+
+**Slayer:**
+
+— Por quê?
+
+**Issei:**
+
+— Porque, se eu esperar dez segundos numa luta de verdade, alguém pode se machucar.
+
+**Slayer:**
+
+— E se você tentar forçar antes de estar pronto?
+
+**Issei:**
+
+— Posso perder o controle.
+
+O Issei olhou para o salão. A Rias ainda dançava. A Koneko ria de alguma coisa que a Shea tinha dito. Por cima deles, os deuses conversavam na área elevada.
+
+**Issei:**
+
+— Eu não quero ser um risco para eles.
+
+**Slayer:**
+
+— Então fala isso ao Azazel antes de começar. Ele pode montar o treino pensando em controle, não só em velocidade.
+
+**Issei:**
+
+— E se eu não conseguir?
+
+**Slayer:**
+
+— Você para, entende o que aconteceu e tenta outra vez quando estiver pronto. O objetivo é aprender. Não provar que consegue na primeira tentativa.
+
+**Issei:**
+
+— Vocês confiam em mim mesmo se eu errar?
+
+**Slayer:**
+
+— A gente confia em você para falar a verdade e pedir ajuda. Isso é suficiente para começar.
+
+O Price aproximou-se, com a última taça de suco na mão.
+
+**Price:**
+
+— Amanhã cedo, então. A cozinha pode deixar o café separado.
+
+**Issei:**
+
+— Vocês cuidam até disso?
+
+**Price:**
+
+— Se você quer treinar, precisa comer.
+
+**Slayer:**
+
+— E dormir.
+
+**Issei:**
+
+— Depois da festa?
+
+**Slayer:**
+
+— Antes de dormir.
+
+O Issei riu. Era uma risada curta, mas o peito já não parecia tão apertado. Ele voltou para perto do grupo. Não tinha se transformado em Vali, nem conseguido chamar a armadura sem contar. Só tinha dito em voz alta o que queria tentar e o que o assustava.
+
+Naquela noite, isso bastou para começar.
+
+Antes de sair do salão, o Issei passou pela mesa da comida. O Kratos ainda estava ali. Tinha trocado o prato por uma maçã e a segurava sem comer.
+
+**Issei:**
+
+— O Slayer falou com você quando o Zeus chegou.
+
+**Kratos:**
+
+— Falou.
+
+**Issei:**
+
+— Você ficou bravo?
+
+**Kratos:**
+
+— Fiquei.
+
+O Issei esperou. Kratos olhou para a escadaria, onde o Slayer permanecia de guarda.
+
+**Kratos:**
+
+— Ele não me ordenou que esquecesse. Lembrou que este não era o meu mundo.
+
+**Issei:**
+
+— Isso ajudou?
+
+**Kratos:**
+
+— Ajudou a escolher o que fazer com a raiva.
+
+O Issei olhou para o próprio braço. A armadura que queria dominar parecia muito distante naquele momento.
+
+**Issei:**
+
+— Eu estou tentando fazer isso com medo.
+
+**Kratos:**
+
+— Medo não é uma ordem.
+
+**Issei:**
+
+— E se eu não conseguir controlar a armadura?
+
+**Kratos:**
+
+— Então aprenda antes de depender dela. Peça ajuda. Não transforme o medo em vergonha.
+
+O Issei assentiu. O Kratos colocou a maçã na mão dele.
+
+**Kratos:**
+
+— Coma. Treinará amanhã.
+
+**Issei:**
+
+— O Price falou a mesma coisa.
+
+**Kratos:**
+
+— Ele está certo.
+
+O Issei mordeu a maçã e voltou para a mesa dos amigos. O Kratos ficou onde estava, mas, quando o Slayer olhou em sua direção, inclinou a cabeça uma vez. A resposta foi pequena. Mesmo assim, os dois entenderam.
+
+O Slayer voltou ao pé da escadaria. O Zeus já tinha deixado a área elevada, acompanhado por dois conselheiros. O Loki permanecia na coluna. Nada tinha acontecido, mas a noite também não tinha acabado.
+
+**Price:**
+
+— Você quer que eu fique?
+
+**Slayer:**
+
+— Vai aproveitar a festa.
+
+**Price:**
+
+— Eu aproveitei.
+
+**Slayer:**
+
+— Então troca com o Ghost. Ele está de pé desde antes da reunião.
+
+**Price:**
+
+— Entendido.
+
+O Slayer ficou sozinho por alguns minutos. Não porque não confiasse na equipe, mas porque era sua vez de vigiar. Do outro lado do salão, o Issei ria com a Koneko. A festa continuava.
+
 <!-- fim do capítulo 51 -->
 
 ## Capítulo 52 — A Baluarte se enturma
@@ -28172,6 +31022,90 @@ O Issei chamou. Levantou a mão esquerda. A joia acendeu.
 
 O Issei parou de contar. A joia apagou. Nada aconteceu.
 
+O Azazel levantou a mão antes que ele recomeçasse. Pediu que fechasse os olhos e lembrasse do que sentira na floresta, sem voltar à luta inteira. Só o primeiro instante em que percebeu que a Koneko estava em perigo.
+
+**Azazel:**
+
+— Não chama a armadura. Não agora. Só reconhece o que você sentiu.
+
+**Issei:**
+
+— Eu fiquei com medo.
+
+**Azazel:**
+
+— Medo de quê?
+
+**Issei:**
+
+— De chegar tarde. De não conseguir ajudar.
+
+O Tannin inclinou a cabeça no muro.
+
+**Tannin:**
+
+— E depois?
+
+**Issei:**
+
+— Eu quis que ela não ficasse sozinha.
+
+**Azazel:**
+
+— Segura essa parte. Não a contagem. Não o resultado. A decisão.
+
+O Issei abriu os olhos.
+
+**Issei:**
+
+— Mas eu não posso só querer. Tenho que fazer alguma coisa.
+
+**Azazel:**
+
+— Vai fazer. Só que, primeiro, precisa parar de transformar o poder numa prova de que você merece estar no grupo.
+
+**Issei:**
+
+— Eu não acho que seja isso.
+
+**Azazel:**
+
+— Então me explica por que fica tão irritado quando falha.
+
+O Issei não respondeu. O Slayer, que acompanhava da sombra do pórtico, deu um passo para o pátio.
+
+**Slayer:**
+
+— Você não precisa ganhar de você mesmo a cada tentativa.
+
+**Issei:**
+
+— Mas se eu não tentar, não vou melhorar.
+
+**Slayer:**
+
+— Tenta. Só não precisa se punir quando não funciona.
+
+O Issei olhou para a joia verde. O Tannin apoiou as patas dianteiras no muro, atento.
+
+**Tannin:**
+
+— Respira. Depois tenta outra vez.
+
+**Azazel:**
+
+— Sem contar.
+
+**Issei:**
+
+— Vocês podiam escolher uma regra por vez.
+
+**Slayer:**
+
+— Essa foi a regra.
+
+O Issei soltou o ar pelo nariz. O Azazel riu. Mesmo sem fazer a armadura aparecer, o corpo dele pareceu menos rígido.
+
 **Azazel:**
 
 — De novo.
@@ -28195,6 +31129,122 @@ Na trigésima vez, ele ficou deitado na pedra, de cara para o céu roxo.
 **Tannin:**
 
 — Quatro dias. Ontem era cinco.
+
+### Café depois do treino
+
+O círculo de retorno abriu no hangar pouco depois das sete. O Issei entrou mancando e tentou esconder que os braços tremiam. O Price viu na hora. O Slayer também.
+
+**Slayer:**
+
+— Treino encerrado por hoje?
+
+**Issei:**
+
+— O Tannin disse quatro dias.
+
+**Slayer:**
+
+— Não foi isso que perguntei.
+
+O Issei pensou, depois olhou para o pátio onde o dragão ainda aparecia pela imagem da pulseira.
+
+**Issei:**
+
+— Por hoje, sim.
+
+**Slayer:**
+
+— Certo. Senta e come.
+
+O Price puxou uma cadeira. A cozinha tinha deixado café, fruta e pão para ele. O Issei pegou o pão antes mesmo de se sentar.
+
+**Issei:**
+
+— Eu falhei trinta vezes.
+
+**Price:**
+
+— E o que aprendeu?
+
+**Issei:**
+
+— A não contar.
+
+**Slayer:**
+
+— Isso é o que o Azazel mandou fazer. O que você aprendeu?
+
+O Issei olhou para a mão esquerda.
+
+**Issei:**
+
+— Quando eu tento provar que consigo, fico pensando no resultado. Quando penso na Koneko, eu só quero chegar perto dela.
+
+O Slayer assentiu uma vez.
+
+**Slayer:**
+
+— Guarda essa diferença.
+
+O Azazel, que chegara logo atrás, abriu o caderno e anotou a resposta. O Tannin se acomodou no pátio, grande demais para caber no hangar, mas pequeno na tela.
+
+**Tannin:**
+
+— Amanhã ele vai precisar fazer de novo.
+
+**Slayer:**
+
+— Amanhã ele decide com o Azazel.
+
+**Tannin:**
+
+— O dragão decide quando o treino acaba.
+
+**Issei:**
+
+— Eu também posso decidir quando meu corpo precisa parar.
+
+O Tannin ficou quieto. O Azazel fechou o caderno, surpreso com a resposta. O Slayer não interferiu.
+
+**Tannin:**
+
+— Pode.
+
+**Issei:**
+
+— Então a gente continua amanhã.
+
+**Tannin:**
+
+— Amanhã.
+
+O Issei tomou o café e ouviu as equipes contando o que fariam naquela noite. A Rory pretendia dançar de novo. O Dante queria descobrir se o barman tinha outra receita. O Soap planejava ensinar truco a mais gente.
+
+**Issei:**
+
+— Vocês vão para a festa mesmo depois de trabalhar o dia inteiro?
+
+**Price:**
+
+— A gente descansa por turno.
+
+**Dante:**
+
+— E algumas pessoas descansam com sobremesa.
+
+**Slayer:**
+
+— Algumas pessoas são vigiadas perto da sobremesa.
+
+**Dante:**
+
+— O comando nunca confia em mim.
+
+**Price:**
+
+— O comando já viu você.
+
+O Issei riu. A manhã não tinha produzido uma transformação completa. Mas, no café, a equipe inteira ajudou a separar uma falha de uma decisão ruim. Para ele, isso contou como treino também.
 
 ### O segundo dia de festa
 
@@ -28249,6 +31299,170 @@ A Rias andava pelo salão de mesa em mesa, e em cada mesa tinha alguém da Balua
 **Price:**
 
 — Na invasão, ninguém ri.
+
+A Rias olhou para as mesas. O nobre de monóculo tinha acabado de perder uma rodada e acusava o Soap de ter embaralhado as cartas com magia. O Soap jurava que era só prática.
+
+**Rias:**
+
+— Eu pensei que teria de apresentar vocês a todo mundo.
+
+**Price:**
+
+— O Sirzechs já fez isso.
+
+**Rias:**
+
+— Depois pensei que teria de garantir que todo mundo gostasse de vocês.
+
+**Price:**
+
+— Isso não depende de você.
+
+**Rias:**
+
+— Eu sou a anfitriã.
+
+**Price:**
+
+— Você é uma das anfitriãs. Também é convidada da festa.
+
+Ela olhou para o uniforme dele, para o chapéu, para a taça de suco. A Rias sabia reconhecer uma ordem, mas o Price não estava dando uma.
+
+**Rias:**
+
+— Eu posso só aproveitar?
+
+**Price:**
+
+— Pode. A Baluarte sabe conversar sozinha.
+
+O Slayer apareceu ao lado deles. Tinha deixado a escadaria por menos de um minuto, o suficiente para pegar uma taça de água.
+
+**Slayer:**
+
+— E, se alguém quiser falar com você, vai falar. Não precisa ficar de guarda na própria festa.
+
+**Rias:**
+
+— Você está de guarda na festa.
+
+**Slayer:**
+
+— É diferente.
+
+**Price:**
+
+— Ele não está dançando.
+
+**Slayer:**
+
+— Estou trabalhando.
+
+**Rias:**
+
+— Essa é a desculpa do Price.
+
+**Price:**
+
+— É uma boa desculpa.
+
+A Rias riu. Dessa vez, não foi para aliviar uma conversa tensa. Foi porque o salão estava cheio de gente da Baluarte e do Submundo discutindo truco, sobremesa e música. Ela pegou uma taça de água e voltou para a festa sem olhar para cima a cada poucos segundos.
+
+### O truco
+
+Na mesa do Soap, o nobre de monóculo começou a desconfiar que as regras mudavam cada vez que ele ganhava.
+
+**Nobre de monóculo:**
+
+— Você disse que seis era quando eu perdesse mais.
+
+**Soap:**
+
+— Disse.
+
+**Nobre de monóculo:**
+
+— Então por que eu ganhei a rodada?
+
+**Soap:**
+
+— O senhor fez uma boa jogada.
+
+**Nobre de monóculo:**
+
+— Sem truque?
+
+**Soap:**
+
+— Só um pouco.
+
+O velho apontou o dedo para ele. O Soap riu e abriu as mãos. A TANGO assistia de outra mesa, e a Tessia traduziu as regras para dois jovens que tinham chegado no meio do jogo. O Saji e o Issei já discutiam quem devia embaralhar. O Deadpool tentava organizar uma aposta em sobremesas.
+
+**Price:**
+
+— Não se aposta comida dos outros.
+
+**Deadpool:**
+
+— Estou apostando a minha parte.
+
+**Price:**
+
+— Você não tem parte.
+
+**Deadpool:**
+
+— Agora tenho uma meta.
+
+O nobre de monóculo comprou uma rodada para a mesa. O Soap perguntou se era uma tradição do Submundo. O velho disse que, depois de perder cinco vezes, era uma tradição pessoal.
+
+**Nobre de monóculo:**
+
+— Você sempre ensina isso em festas?
+
+**Soap:**
+
+— Só quando alguém pergunta o que a gente faz além de carregar armas.
+
+O velho olhou para as cartas, depois para a farda do Soap.
+
+**Nobre de monóculo:**
+
+— E vocês fazem o quê além disso?
+
+**Soap:**
+
+— Consertamos coisas. Comemos. Cuidamos uns dos outros. Jogamos cartas quando o Price não está olhando.
+
+**Price:**
+
+— Eu estou olhando.
+
+**Soap:**
+
+— Então jogamos cartas quando o Price está ocupado.
+
+O velho gargalhou. O círculo de gente em volta da mesa aumentou. Ele pediu que o Soap explicasse a diferença entre blefar e trapacear. O Soap respondeu que blefar era parte do jogo e trapacear era motivo para o Price recolher as cartas.
+
+**Price:**
+
+— Exatamente.
+
+O Sirzechs parou ao lado da mesa com duas taças de suco. Uma foi para o velho, outra para o Price. A Rias o puxou para jogar a próxima mão.
+
+**Sirzechs:**
+
+— Eu não conheço as regras.
+
+**Rias:**
+
+— Ninguém conhecia cinco minutos atrás.
+
+**Soap:**
+
+— Isso é verdade.
+
+O Sirzechs sentou. O Price permaneceu por perto, fingindo que só protegia o suco. A conversa e as cartas foram passando de mão em mão. Por alguns minutos, a paz entre facções não foi uma pauta; foi um grupo tentando descobrir se o seis do Soap valia alguma coisa.
 
 ### O pé da escadaria
 
@@ -28344,6 +31558,258 @@ E foi embora, pela porta dos deuses, sem olhar para trás.
 
 O Slayer ficou parado. Imóvel. Mas a mão direita dele, solta do lado do corpo, fechou. Devagar. E ficou fechada até a última luz do salão apagar.
 
+O Price o encontrou na saída, quando os últimos convidados já estavam deixando o palácio. Não perguntou o que o Loki tinha dito. O Slayer podia contar se quisesse.
+
+**Price:**
+
+— Quer que eu peça ao Ghost para acompanhar a coluna?
+
+**Slayer:**
+
+— Não. Ele já tem gente indo e vindo. Só registra quem sobe.
+
+**Price:**
+
+— E você?
+
+**Slayer:**
+
+— Eu fico.
+
+O Price olhou para a mão fechada. Não mandou que abrisse.
+
+**Price:**
+
+— Você percebeu que está apertando.
+
+O Slayer baixou os olhos. A mão se abriu. Os dedos demoraram a relaxar.
+
+**Slayer:**
+
+— Percebi.
+
+**Price:**
+
+— Ele conseguiu o que queria?
+
+**Slayer:**
+
+— Ainda não sei.
+
+**Price:**
+
+— Então não responde ao que ele não disse.
+
+O Slayer virou o capacete para o Price. O conselho veio sem pressão e sem ordem. O Price não tentou ocupar o lugar de quem decidia; só lembrava que uma provocação também podia ser uma armadilha.
+
+**Slayer:**
+
+— A gente mantém a distância. Se ele fizer alguma coisa, responde ao que fizer.
+
+**Price:**
+
+— Certo.
+
+Os dois atravessaram o corredor lateral. Ao longe, o Dante ainda negociava mais um sundae com o barman. O Soap se despedia do nobre de monóculo, que guardou o baralho no bolso do casaco para a noite seguinte.
+
+**Price:**
+
+— A festa foi melhor do que eu esperava.
+
+**Slayer:**
+
+— O velho aprendeu truco.
+
+**Price:**
+
+— Ele ainda acha que seis é uma regra.
+
+**Slayer:**
+
+— Deixa ele achar até amanhã.
+
+O Price sorriu. A Baluarte voltaria ao palácio na noite seguinte. Por enquanto, a equipe tinha conseguido deixar o salão cheio de conversas e o Loki sem uma reação que pudesse usar.
+
+### De volta à nave
+
+No hangar, a equipe devolveu as taças emprestadas e largou os casacos nos bancos. O Soap guardou o baralho. O Dante trouxe uma caixa de sobremesa, que o Price confiscou antes de ele chegar à rampa.
+
+**Dante:**
+
+— Essa caixa é minha.
+
+**Price:**
+
+— A caixa é do palácio.
+
+**Dante:**
+
+— O conteúdo é meu.
+
+**Price:**
+
+— O conteúdo vai para a cozinha da nave. Depois a gente divide.
+
+**Dante:**
+
+— Isso é confisco com etapas.
+
+**Price:**
+
+— É logística.
+
+O Kratos atravessou o hangar por último. O Slayer esperava perto do elevador.
+
+**Slayer:**
+
+— Você está bem?
+
+**Kratos:**
+
+— Estou.
+
+**Slayer:**
+
+— O Zeus não tentou falar com você.
+
+**Kratos:**
+
+— Não.
+
+**Slayer:**
+
+— Quer que isso continue assim?
+
+Kratos pensou um tempo.
+
+**Kratos:**
+
+— Por enquanto.
+
+**Slayer:**
+
+— Certo. Eu aviso o Price.
+
+O Issei apareceu com a maçã na mão, quase toda comida. O Kratos apontou para ela.
+
+**Kratos:**
+
+— Comeu.
+
+**Issei:**
+
+— Comi.
+
+**Kratos:**
+
+— Bom.
+
+O Tannin enviou uma mensagem pelo comunicador de Azazel: estaria no pátio às seis. O Issei respondeu que estaria lá também. O Price escreveu “café antes”, e o Issei acrescentou: “café antes”.
+
+**Slayer:**
+
+— A festa continua amanhã. O treino não precisa competir com ela.
+
+**Issei:**
+
+— Eu sei. Só não quero perder tempo.
+
+**Slayer:**
+
+— Descansar não é perder tempo.
+
+**Issei:**
+
+— Vou tentar acreditar.
+
+**Price:**
+
+— Não precisa acreditar. Só toma o café.
+
+O Issei assentiu. O grupo seguiu pelos corredores, ainda rindo da derrota do nobre de monóculo no truco. O Slayer ficou no elevador por alguns segundos, confirmando que todas as equipes tinham voltado, antes de subir à ponte.
+
+O Price o esperava com a lista da noite. O Slayer leu os nomes dos que ainda estavam no palácio e conferiu as mensagens de retorno.
+
+**Price:**
+
+— Nenhum incidente. O Loki falou com você e foi embora.
+
+**Slayer:**
+
+— Foi isso.
+
+**Price:**
+
+— Você quer que eu acrescente alguma coisa ao relatório?
+
+**Slayer:**
+
+— Registra as palavras exatas. Sem interpretar.
+
+O Shockwave confirmou que a gravação do canal tinha sido salva. O Slayer agradeceu e desligou o painel.
+
+**Price:**
+
+— Amanhã é a terceira noite.
+
+**Slayer:**
+
+— Eu sei.
+
+**Price:**
+
+— Vai dormir?
+
+**Slayer:**
+
+— Depois que o turno mudar.
+
+**Price:**
+
+— Eu cuido da troca. Você pode ir agora.
+
+O Slayer olhou para a escala. O turno seguinte estava completo. Ele guardou a caneca de chá, que continuava intocada, e saiu da ponte.
+
+**Slayer:**
+
+— Então eu vou.
+
+O Price sorriu, satisfeito por não ter precisado repetir a ordem.
+
+No elevador, o Slayer encontrou o Deadpool voltando da cozinha com duas canecas. Uma delas tinha uma etiqueta escrita “chá estratégico”.
+
+**Slayer:**
+
+— O que tem nessa?
+
+**Deadpool:**
+
+— Chá.
+
+**Slayer:**
+
+— E a outra?
+
+**Deadpool:**
+
+— Chá não estratégico.
+
+O Slayer pegou a caneca simples. O Deadpool ficou com a etiquetada.
+
+**Deadpool:**
+
+— Você está escolhendo a opção mais segura.
+
+**Slayer:**
+
+— Estou escolhendo a que tem menos fita adesiva.
+
+**Deadpool:**
+
+— Não dá para discutir com ciência.
+
+Os dois subiram em silêncio. Ao chegar ao convés do Slayer, Deadpool pediu que ele provasse o chá estratégico no dia seguinte. O Slayer respondeu “vamos ver”, o que Deadpool anotou como um “talvez sim”.
+
 <!-- fim do capítulo 52 -->
 
 ## Capítulo 53 — A área dos deuses
@@ -28436,6 +31902,198 @@ O Issei abriu os olhos. Olhou para o braço. O Tannin levantou a cabeça do muro
 
 O braço sumiu um minuto depois. Mas o Issei não caiu de joelho.
 
+### Aprender a chamar
+
+O Issei ficou olhando para a mão esquerda, esperando que a armadura voltasse. Quando ela não voltou, levantou o braço como se pudesse chamar o Ddraig pelo gesto.
+
+**Arthur:**
+
+— Não precisa repetir agora.
+
+**Issei:**
+
+— Mas funcionou.
+
+**Arthur:**
+
+— Funcionou uma vez. Vamos entender por quê antes de fazer vinte tentativas.
+
+**Tannin:**
+
+— O garoto aprendeu.
+
+**Arthur:**
+
+— E precisa aprender a parar também.
+
+O Tannin roncou pelo nariz. Não gostou, mas não discutiu. O Slayer chegou ao pátio com uma garrafa de água e a sacola de café que Price tinha preparado. Não perguntou se Issei conseguia repetir. Perguntou se ele queria descansar.
+
+**Issei:**
+
+— Eu quero tentar outra vez.
+
+**Slayer:**
+
+— E seu corpo?
+
+O Issei mexeu os dedos. Não sentia dor. Só um cansaço leve, como depois de correr.
+
+**Issei:**
+
+— Está bem.
+
+**Slayer:**
+
+— Então toma água e depois decide.
+
+O Issei bebeu. A Sylvie saltou do ombro do Arthur e pousou no muro, de frente para ele.
+
+*A armadura não é uma porta que você arromba*, disse ela na cabeça dele. *É uma resposta que vocês dois dão juntos.*
+
+**Issei:**
+
+— O Ddraig também precisa querer?
+
+**Ddraig:**
+
+— Eu sempre quero ajudar, parceiro. Só não quero ser tratado como uma máquina.
+
+**Issei:**
+
+— Desculpa. Eu não sabia que era assim.
+
+**Ddraig:**
+
+— Agora sabe.
+
+O Slayer deixou a conversa seguir. Quando o Issei terminou a água, não pediu para ele tentar de novo. Esperou.
+
+**Issei:**
+
+— Acho que quero tentar uma vez. Sem contar.
+
+**Arthur:**
+
+— Você pode parar quando quiser.
+
+O Issei assentiu. Fechou os olhos, pensou no Ddraig e chamou. A joia brilhou; o braço vermelho apareceu até o cotovelo. Dessa vez, durou só alguns segundos. Depois sumiu.
+
+**Issei:**
+
+— Foi menos.
+
+**Arthur:**
+
+— Foi diferente.
+
+**Slayer:**
+
+— E você parou antes de se esgotar.
+
+**Tannin:**
+
+— Amanhã ele mantém por mais tempo.
+
+**Slayer:**
+
+— Amanhã ele decide depois do café.
+
+O Tannin olhou para o Slayer, depois para o Issei. Por fim, assentiu. O treino não acabara porque o garoto tinha falhado. Acabara porque ele estava aprendendo a escolher como continuar.
+
+O Arthur pediu mais uma coisa antes de encerrar: que o Issei chamasse o braço de novo e o dispensasse quando quisesse.
+
+**Issei:**
+
+— Eu não sei se consigo fazer ele sumir.
+
+**Arthur:**
+
+— Então pergunta ao Ddraig.
+
+O Issei fechou os olhos. A joia brilhou, e o braço vermelho apareceu até o cotovelo. A primeira vontade foi segurá-lo ali por mais tempo. O Tannin observava do muro, pronto para marcar a duração.
+
+**Ddraig:**
+
+— Você pode me chamar de volta também, parceiro.
+
+**Issei:**
+
+— Como?
+
+**Ddraig:**
+
+— Do jeito que me chamou para vir. Fala comigo.
+
+O Issei respirou. Em vez de tentar apertar a mão ou se livrar da armadura, disse em voz baixa:
+
+**Issei:**
+
+— Obrigado. Pode descansar.
+
+O brilho na joia enfraqueceu. O braço sumiu sem peso, sem golpe, sem derrubá-lo.
+
+**Tannin:**
+
+— Quanto tempo?
+
+**Issei:**
+
+— Não sei.
+
+**Arthur:**
+
+— Não precisa saber.
+
+**Azazel (pelo comunicador):**
+
+— Eu anotei. Vinte e dois segundos.
+
+**Issei:**
+
+— Você está acompanhando?
+
+**Azazel:**
+
+— Estou ouvindo. O Shockwave também.
+
+**Shockwave (pelo comunicador):**
+
+— A duração não é o único indicador. A resposta foi estável e terminou por decisão do usuário.
+
+O Slayer chegou à entrada do pátio com duas toalhas. Entregou uma ao Issei e outra ao Arthur.
+
+**Slayer:**
+
+— Isso parece melhor.
+
+**Issei:**
+
+— Foi só o braço.
+
+**Slayer:**
+
+— Você conseguiu escolher quando ele veio e quando foi embora.
+
+O Issei limpou o suor da testa. A Sylvie pulou do muro para o ombro do Arthur.
+
+*Vocês dois se ouviram*, disse ela.
+
+O Issei olhou para o Ddraig.
+
+**Ddraig:**
+
+— Da próxima vez, talvez a gente escolha mais.
+
+**Issei:**
+
+— Amanhã?
+
+**Slayer:**
+
+— Amanhã, depois do café e de uma noite de sono.
+
+O Issei reclamou que todo mundo da Baluarte usava comida como argumento. O Arthur respondeu que comida era um argumento excelente. Até o Tannin concordou, embora tenha dito que a refeição dele precisava ser maior.
+
 ### A terceira noite
 
 Na terceira noite, o salão já esperava a Baluarte.
@@ -28447,6 +32105,76 @@ E, na área dos deuses, alguma coisa tinha mudado também.
 Eles desciam mais. Na primeira noite, tinham ficado lá em cima. Na segunda, desciam para pegar comida e subiam. Na terceira, ficavam.
 
 O irmão de cabeça de falcão passou meia hora perto da mesa da MIKE, ouvindo o Raleigh e a Mako explicarem como funcionava dividir a cabeça entre duas pessoas, e no fim perguntou se dava para fazer com um falcão. A mulher de olhos dourados sentou com a Saber e a Xenovia e falou de espadas antigas, de reis antigos, de uma ilha no meio de um lago que a Saber conhecia. A Rossweisse, de folga do Odin por uma hora, sentou com a Mayumi e a Akeno e descobriu que gostava de chá do mercado da esquina, que o Price tinha trazido escondido numa lata.
+
+O deus de cabeça de falcão voltou à mesa da MIKE antes de a noite acabar. Trazia uma pena comprida na mão e queria saber se Raleigh e Mako tinham alguma lembrança compartilhada do que viviam dentro do mesmo corpo.
+
+**Deus de cabeça de falcão:**
+
+— Quando um de vocês vê, o outro também vê?
+
+**Raleigh:**
+
+— Às vezes. Depende de quem está no controle.
+
+**Mako:**
+
+— Mas a gente lembra diferente. O Raleigh repara nas coisas grandes. Eu lembro das conversas.
+
+**Deus de cabeça de chacal:**
+
+— E se um discordar do outro?
+
+**Raleigh:**
+
+— A gente conversa.
+
+**Mako:**
+
+— Ele quer dizer que eu explico por que ele está errado.
+
+O Deus de chacal riu. O outro inclinou a cabeça, interessado.
+
+**Deus de cabeça de falcão:**
+
+— Vocês têm uma relação curiosa.
+
+**Mako:**
+
+— E vocês dois?
+
+O deus de chacal olhou para o irmão. O de falcão respondeu primeiro.
+
+**Deus de cabeça de falcão:**
+
+— Somos irmãos.
+
+**Deus de cabeça de chacal:**
+
+— E também discutimos.
+
+**Raleigh:**
+
+— Então não é tão diferente.
+
+Do outro lado, a mulher de olhos dourados perguntou à Saber por que ela ainda carregava a espada se o rei de uma lenda já não precisava governar.
+
+**Saber:**
+
+— Porque ainda existem coisas que precisam ser protegidas.
+
+**Mulher de olhos dourados:**
+
+— E quem protege você?
+
+A Saber olhou para a Xenovia, para a Rias e depois para a mesa da Baluarte.
+
+**Saber:**
+
+— As pessoas que caminham ao meu lado.
+
+A Xenovia assentiu, satisfeita. A mulher dos olhos dourados não comentou. Mas, quando se levantou, deixou uma taça na mesa da equipe e fez uma reverência curta.
+
+Naquela noite, os deuses já não eram só figuras na área elevada. Alguns conversavam com a Baluarte como vizinhos de mesa. Outros ainda guardavam distância. O salão inteiro parecia ter encontrado um ritmo que não exigia que todos concordassem para que pudessem ficar juntos.
 
 E a Serafall subiu a escada. De vestido cor-de-rosa. De varinha de brinquedo. Direto para a área dos deuses. Para tirar foto com todos eles, um por um, porque tinha prometido para alguém que ia.
 
@@ -28542,6 +32270,124 @@ O Price olhou para baixo. Para a Rias, parando na mesa do truco, rindo de alguma
 
 — Ela subiu uma rampa de avião sozinha. Depois disso, salão nenhum assusta.
 
+A Rias ouviu o fim da conversa e se aproximou com uma xícara nas mãos. O Price ofereceu a cadeira vazia. Ela sentou ao lado do pai.
+
+**Rias:**
+
+— O que vocês estavam falando?
+
+**Zeoticus:**
+
+— Que você parece mais à vontade.
+
+**Rias:**
+
+— Talvez porque eu não precise ficar entre todas as mesas.
+
+**Price:**
+
+— O senhor acha que ela era obrigada a fazer isso?
+
+**Zeoticus:**
+
+— Não. Mas ela achava.
+
+Rias olhou para o salão. O Soap ensinava as regras do truco para o chefe dos criados; a Tessia estava conversando com uma família de nobres; a Serafall mostrava uma foto dela com o Slayer para quem passasse.
+
+**Rias:**
+
+— Eu também achava que precisava resolver tudo sozinha.
+
+**Zeoticus:**
+
+— Você não precisa mais.
+
+Ela descansou a mão no braço do pai. Não foi um gesto para os outros verem. O Price levantou para deixar os dois conversarem, mas a Rias chamou-o de volta.
+
+**Rias:**
+
+— Fica. Você também está na conversa.
+
+O Price parou. O Lorde Gremory empurrou a lata de chá para o centro da mesa.
+
+**Zeoticus:**
+
+— Então ficamos os três.
+
+O Price pegou a lata. A Rias serviu uma xícara para o pai. Por alguns minutos, falaram de coisas pequenas: a festa dos jovens, o uniforme, o gosto do chá, as pessoas que tinham conhecido. A área dos deuses continuava acima do salão, mas ninguém naquela varanda estava tentando impressionar alguém.
+
+Um dos irmãos de cabeça de animal apareceu com uma taça vazia. O Price ofereceu o bule. O deus aceitou, provou e perguntou se o chá vinha de outro mundo.
+
+**Price:**
+
+— Vem da esquina.
+
+**Deus de cabeça de chacal:**
+
+— Qual esquina?
+
+**Price:**
+
+— Uma que não existe aqui.
+
+O deus olhou para a lata, depois para o Price. A Rias esperou uma pergunta sobre tecnologia ou portais. Em vez disso, ele perguntou se o chá era sempre tão simples.
+
+**Price:**
+
+— Quando a gente precisa conversar, sim.
+
+**Zeoticus:**
+
+— O senhor tem um talento para fazer o estranho parecer cotidiano.
+
+**Price:**
+
+— A gente convive com o estranho todo dia. Uma hora ele vira parte da mesa.
+
+O deus sentou no banco de pedra. A mulher dos olhos dourados veio logo depois, acompanhada pela Saber e pela Xenovia. Não pediu licença formal; perguntou se havia espaço.
+
+**Rias:**
+
+— Tem.
+
+A mulher sentou. A conversa voltou às espadas, mas depois passou para histórias de viagem, para os lugares que cada um chamava de casa e para as pessoas que tinham deixado para trás.
+
+**Mulher de olhos dourados:**
+
+— Você não sente falta do seu mundo?
+
+**Saber:**
+
+— Sinto. Mas encontrei pessoas aqui que também são casa.
+
+**Xenovia:**
+
+— Eu ainda estou aprendendo a responder isso.
+
+**Mulher de olhos dourados:**
+
+— Não precisa responder rápido.
+
+O Slayer observava a varanda do pé da escadaria. Viu a Rias cercada por gente que, até poucos dias antes, ela chamaria apenas de deuses e nobres. Viu o Price dividir a lata de chá com desconhecidos. Viu a Serafall atravessar o salão com uma foto em cada mão.
+
+**Slayer (pelo comunicador):**
+
+— Price, a mesa do chá está precisando de mais água?
+
+**Price:**
+
+— A água, não. O chá, sim.
+
+**Slayer:**
+
+— Mando outra lata.
+
+**Price:**
+
+— Manda duas. O Zeoticus está começando a gostar.
+
+O Sirzechs riu. A Baluarte não tinha resolvido a paz entre facções naquela noite. Mas a varanda, que era reservada aos deuses, agora tinha uma mesa extra, três xícaras diferentes e gente de mundos distintos conversando sem saber que horas eram.
+
 ### O canto do Loki
 
 O Slayer ficou no pé da escadaria a noite inteira. Como nas outras.
@@ -28604,9 +32450,173 @@ A valquíria olhou para ele, finalmente. Para a armadura. Para o visor.
 
 A Rossweisse não respondeu. Subiu a escada devagar. E, do lado do Odin, na área de cima, ficou o resto da noite de mão perto da espada.
 
+O Loki desceu quando a música mudou. Não pegou comida. Não trouxe taça. Parou a dois degraus do Slayer, como se tivesse vindo conferir se ele cumpria o que dizia.
+
+**Loki:**
+
+— Você termina o quê?
+
+**Slayer:**
+
+— O que precisar.
+
+**Loki:**
+
+— Uma resposta vaga.
+
+**Slayer:**
+
+— Uma pergunta vaga.
+
+O Loki sorriu. Olhou para o salão, para a mesa da MIKE, onde os dois irmãos de cabeça animal conversavam com Raleigh e Mako. Depois para o corredor lateral, onde a Rossweisse tinha acabado de subir.
+
+**Loki:**
+
+— Você vigia cada conversa. Deve ser cansativo decidir quem está em perigo.
+
+**Slayer:**
+
+— Eu não decido por eles.
+
+**Loki:**
+
+— E se alguém deles se machucar?
+
+**Slayer:**
+
+— Eu ajudo.
+
+**Loki:**
+
+— E se a pessoa não quiser ajuda?
+
+**Slayer:**
+
+— Pergunto o que ela quer.
+
+O Loki inclinou a cabeça, quase satisfeito.
+
+**Loki:**
+
+— Você tem resposta para tudo.
+
+**Slayer:**
+
+— Não. Só para o que você perguntou.
+
+**Loki:**
+
+— E se eu fizer algo que você não espere?
+
+O Slayer não mudou de postura. A mão dele continuou solta ao lado do corpo.
+
+**Slayer:**
+
+— Aí eu respondo ao que você fizer.
+
+O sorriso do Loki ficou imóvel por um instante. Depois ele subiu a escada de volta. Não houve ameaça, nem ordem, nem movimento brusco. Só um teste e uma resposta que não lhe dava nada para usar.
+
+O Price apareceu ao lado do Slayer com a bandeja de chá. Não perguntou o que tinham conversado.
+
+**Price:**
+
+— Mais uma noite.
+
+**Slayer:**
+
+— Quatro.
+
+**Price:**
+
+— Quatro noites.
+
+**Slayer:**
+
+— Quatro.
+
+O Price deixou a caneca na balaustrada. O Slayer não bebeu. Mesmo assim, o chá ficou ali, perto o bastante para que ele pudesse pegar quando quisesse.
+
 <!-- fim do capítulo 53 -->
 
 ## Capítulo 54 — Os jovens e as equipes
+
+### Antes de entrar no salão
+
+Na quarta noite, o Price reuniu as equipes perto da rampa. Não havia uma pauta de segurança nova; só queria saber quem precisava voltar cedo, quem ficaria no palácio e se alguém estava evitando uma mesa específica.
+
+**Price:**
+
+— Se vocês estiverem cansados, não precisam descer. O salão vai continuar aberto amanhã.
+
+**Soap:**
+
+— O nobre de monóculo marcou outra rodada.
+
+**Price:**
+
+— Então ele consegue esperar uma noite.
+
+**Soap:**
+
+— Ele embaralhou sozinho ontem. Não acho que queira esperar.
+
+O Slayer olhou a lista de turnos. O Ghost continuaria acompanhando o Diodora, mas sem se aproximar. A equipe médica ficaria de prontidão. O resto podia aproveitar a festa.
+
+**Slayer:**
+
+— Se alguém for abordado sobre a nave, responde o que sabe. Não fala pelo Sirzechs nem pelos outros deuses.
+
+**Rias:**
+
+— E se perguntarem o que a gente quer?
+
+**Slayer:**
+
+— Diz a verdade. Cada um responde por si.
+
+**Rias:**
+
+— A verdade é que quero ficar com meus amigos e comer a sobremesa.
+
+**Slayer:**
+
+— Então essa é a resposta.
+
+O Price entregou a Rias um cartão com o canal de retorno. Não era uma ordem para voltar; era uma saída pronta caso o salão ficasse pesado.
+
+**Rias:**
+
+— Você faz isso parecer muito normal.
+
+**Price:**
+
+— Uma boa saída devia ser normal.
+
+**Dante:**
+
+— E uma boa sobremesa também.
+
+**Slayer:**
+
+— Você pode escolher uma.
+
+**Dante:**
+
+— Uma por noite?
+
+**Price:**
+
+— Uma por visita à mesa.
+
+**Dante:**
+
+— Então posso visitar a mesa várias vezes.
+
+**Slayer:**
+
+— Você pode tentar.
+
+O grupo riu e atravessou a rampa em pequenos grupos. Ninguém marchou junto. O palácio já não os recebia como uma surpresa; havia lugares reservados, nomes que os criados reconheciam e pessoas esperando a próxima conversa.
 
 ### A mesa do Sairaorg
 
@@ -28660,6 +32670,84 @@ O Sairaorg sentou. E ficou a noite inteira. Às onze, o Chief estava explicando 
 
 — É grande o suficiente para dois.
 
+O Sairaorg apoiou os antebraços na mesa. Não parecia querer discutir a resposta; parecia querer entender o que havia por trás dela.
+
+**Sairaorg:**
+
+— Você não perguntou se eu sou o mais forte.
+
+**Titus:**
+
+— Você já sabe o que consegue fazer. Quer saber o que a gente consegue.
+
+**Sairaorg:**
+
+— E se eu quiser medir?
+
+**Titus:**
+
+— Marca uma sessão com o Azazel. Não no meio da festa.
+
+**Sairaorg:**
+
+— Você não tem vontade de saber quem venceria?
+
+**Titus:**
+
+— Eu prefiro saber quem volta inteiro.
+
+O Sairaorg ficou em silêncio. Olhou para o Chief, que tinha tirado o capacete e escutava a conversa sem interromper.
+
+**Sairaorg:**
+
+— Eu treino porque me disseram que a minha força não bastaria para liderar.
+
+**Titus:**
+
+— E você acredita?
+
+**Sairaorg:**
+
+— Não mais. Mas ainda quero ser mais forte.
+
+**Titus:**
+
+— Isso é diferente de tentar provar que os outros estavam errados.
+
+**Sairaorg:**
+
+— Como?
+
+O Titus pensou antes de responder.
+
+**Titus:**
+
+— Quando você só quer provar alguma coisa, para quando as pessoas param de olhar. Quando quer melhorar, continua depois que elas foram embora.
+
+O Sairaorg olhou para o salão. Algumas pessoas ainda observavam a mesa deles, mas a maioria voltara à festa. A pergunta dele não tinha virado um espetáculo.
+
+**Sairaorg:**
+
+— Amanhã cedo, então.
+
+**Titus:**
+
+— Amanhã cedo.
+
+**Chief:**
+
+— Eu vou acompanhar.
+
+**Sairaorg:**
+
+— E você vai lutar?
+
+**Chief:**
+
+— Vou contar as pausas.
+
+O Sairaorg sorriu. Não era a resposta que esperava, mas pareceu gostar dela.
+
 ### As outras mesas
 
 O Sairaorg não foi o único.
@@ -28675,6 +32763,114 @@ O Saji, o peão da Sona, achou o Kota e o Leo, e descobriu que os três gostavam
 E o Diodora Astaroth não chegou perto de ninguém.
 
 Ficou numa varanda, sozinho, olhando para a mesa onde a Asia estava sentada com a Kanon e a Sakuya. O Ghost estava encostado numa coluna a cinco metros dele. A noite inteira. Sem olhar para ele. Sem precisar.
+
+### Uma presença fora da mesa
+
+O Ghost deixou a coluna por alguns minutos e encontrou o Price no corredor lateral. Não tirou os olhos da varanda onde Diodora estava.
+
+**Ghost:**
+
+— Ele está sozinho. Não tentou se aproximar da Asia.
+
+**Price:**
+
+— Continua observando. Sem chegar perto.
+
+**Ghost:**
+
+— Ela não sabe que estamos acompanhando.
+
+**Price:**
+
+— Se não houver risco imediato, não precisa saber de cada olhar.
+
+O Slayer apareceu no comunicador da pulseira. A festa seguia pelos painéis da nave, mas ele continuava no pé da escadaria.
+
+**Slayer:**
+
+— Não tirem a escolha dela. Se a Asia quiser conversar com ele, avisem a Rias e mantenham distância.
+
+**Ghost:**
+
+— Entendido.
+
+**Slayer:**
+
+— Se ele fizer algo concreto, me chama.
+
+**Price:**
+
+— E se continuar só olhando?
+
+**Slayer:**
+
+— Aí continuamos atentos. Sem criar uma cena antes de existir uma.
+
+O Ghost voltou à coluna. O Price permaneceu no corredor, sem ir atrás de Diodora nem de Asia. Quando a Akeno passou, perguntou se ela queria voltar para a mesa. Ela disse que estava bem e seguiu. A equipe deixava as saídas abertas sem transformar todos os convidados em suspeitos.
+
+### A mesa da Sona
+
+Quando a Sona fechou o caderno, o Shockwave tinha desenhado um esquema de como a Torre Kuoh poderia detectar a Infinity sem registrar pessoas. Ela conferiu as linhas duas vezes.
+
+**Sona:**
+
+— Você conseguiu cruzar os dados da minha antena com os da nave?
+
+**Shockwave:**
+
+— Sim. Não acessei os arquivos pessoais do prédio.
+
+**Sona:**
+
+— Eu não achei que precisasse.
+
+**Shockwave:**
+
+— A sua confiança merece a mesma transparência.
+
+Ela ajeitou os óculos. O Saji percebeu que ela tinha gostado da resposta, embora não fosse dizer isso em voz alta.
+
+**Sona:**
+
+— Se vocês voltarem a Kuoh, gostaria de instalar um canal de aviso. Não para rastrear a nave. Só para saber quando a frequência muda.
+
+**Shockwave:**
+
+— Posso consultar o Slayer e o Price.
+
+**Sona:**
+
+— Não vou pedir que revelem a posição de vocês.
+
+**Shockwave:**
+
+— Entendido.
+
+O Price aproximou-se com duas xícaras. Entregou uma à Sona e ficou com a outra.
+
+**Price:**
+
+— A sua antena manteve a escuta mesmo quando não havia resposta.
+
+**Sona:**
+
+— Era a única coisa que eu podia fazer.
+
+**Price:**
+
+— Isso também conta como trabalho.
+
+O Saji encostou no ombro dela. A Sona fechou o caderno com cuidado, como se a noite inteira pudesse escapar se deixasse a capa aberta.
+
+**Sona:**
+
+— Eu queria ter ouvido vocês antes.
+
+**Price:**
+
+— Eu também.
+
+O Shockwave guardou o esquema numa pasta visível, sem senha oculta. Disse que a Sona receberia uma cópia pela manhã. Ela agradeceu e voltou para a mesa, onde o Saji já tinha separado um prato para ela.
 
 ### Zeus e Kratos, de novo
 
@@ -28738,6 +32934,70 @@ O Zeus olhou para ele. Pela primeira vez de perto. Para os olhos. Para a cicatri
 
 — Não são meus para matar.
 
+O Zeus não desviou o olhar. Pela primeira vez, não parecia procurar o guerreiro mais forte do salão. Parecia procurar um pai que tivesse vivido o suficiente para responder sem mentir.
+
+**Zeus:**
+
+— Você os amava?
+
+O Kratos ficou com a mão sobre o prato. A pergunta demorou a chegar até ele.
+
+**Kratos:**
+
+— Amo.
+
+**Zeus:**
+
+— Mesmo depois do que fizeram?
+
+**Kratos:**
+
+— O amor não apaga o que fizeram. Também não apaga o que eu fiz.
+
+O Zeus olhou para a escadaria, onde dois de seus filhos conversavam com os deuses do norte. A barba dele estalou uma vez, mas as faíscas não aumentaram.
+
+**Zeus:**
+
+— Eu não sei se eles me respeitam ou se têm medo.
+
+**Kratos:**
+
+— Pergunte a eles.
+
+**Zeus:**
+
+— E se a resposta for medo?
+
+**Kratos:**
+
+— Então mude o que puder.
+
+O Slayer aproximou-se da mesa. Não ficou entre os dois; parou de lado, com espaço para que Zeus decidisse se queria continuar.
+
+**Slayer:**
+
+— Essa conversa é de vocês. Se preferirem falar em outro lugar, eu peço que abram uma sala.
+
+**Zeus:**
+
+— Você não vai ficar?
+
+**Slayer:**
+
+— Se quiserem. Não preciso responder por ele.
+
+O Kratos pegou o prato.
+
+**Kratos:**
+
+— Não.
+
+**Zeus:**
+
+— Nem eu.
+
+O Slayer assentiu. Não tratou a resposta como recusa hostil. O Zeus pediu uma taça de água ao criado e permaneceu à mesa mais um pouco.
+
 Ele pegou o prato. Virou as costas. E foi embora, de volta para a mesa da Baluarte.
 
 O Zeus ficou parado na mesa da comida um tempo comprido. Depois subiu a escada. Quando passou pelo Slayer, parou.
@@ -28759,6 +33019,70 @@ O Zeus ficou parado na mesa da comida um tempo comprido. Depois subiu a escada. 
 — Ele mesmo. Faz pouco tempo.
 
 O Zeus subiu. E, pelo resto da noite, não riu alto nenhuma vez.
+
+### O herdeiro e o guerreiro
+
+O Sairaorg esperou até o salão voltar a conversar antes de procurar o Kratos. Não chegou com desafio. Deixou a taça na mesa e ficou a uma distância que não obrigava o outro a aceitar companhia.
+
+**Sairaorg:**
+
+— Você poderia ter matado o Zeus.
+
+**Kratos:**
+
+— Poderia.
+
+**Sairaorg:**
+
+— Mas não matou.
+
+**Kratos:**
+
+— Não era meu inimigo.
+
+O Sairaorg olhou para as Lâminas do Caos nas costas dele.
+
+**Sairaorg:**
+
+— E se alguém espera que você prove quem é lutando?
+
+O Kratos olhou para a mesa onde o Titus conversava com o Chief.
+
+**Kratos:**
+
+— Pergunte por que esperam isso.
+
+**Sairaorg:**
+
+— E se não houver resposta?
+
+**Kratos:**
+
+— Então a pergunta era para você, não para eles.
+
+O Sairaorg absorveu a frase. Não era uma resposta fácil, mas era direta. O Slayer se aproximou para recolher uma taça vazia da mesa.
+
+**Slayer:**
+
+— O Titus vai treinar com você amanhã. Se quiser mudar o plano, fala com ele antes.
+
+**Sairaorg:**
+
+— Eu não vou desistir.
+
+**Slayer:**
+
+— Não disse para desistir.
+
+**Sairaorg:**
+
+— Eu sei. Só estou esclarecendo.
+
+**Kratos:**
+
+— Bom.
+
+O Sairaorg aceitou a resposta e voltou para a mesa. O Kratos pegou outra porção de comida. O Slayer levou a taça para o criado e voltou ao pé da escadaria.
 
 ### O que o Issei viu
 
@@ -28794,9 +33118,331 @@ A Koneko, do lado dele, olhou para baixo da toalha. Viu o braço vermelho. Olhou
 
 Ela voltou a comer a torta. Mas, por baixo da mesa, encostou o pé no pé dele. De leve. Do jeito que ela fazia quando queria dizer alguma coisa e não sabia como.
 
+**Koneko:**
+
+— Senpai. Você está fazendo isso desde quando?
+
+**Issei:**
+
+— Desde que a gente sentou.
+
+**Koneko:**
+
+— Não devia treinar até cair.
+
+**Issei:**
+
+— Eu não estou caindo.
+
+Ela olhou para o prato quase intocado.
+
+**Koneko:**
+
+— Ainda.
+
+O Issei deixou a armadura sumir. A Rias, que voltava da mesa do Sirzechs, percebeu o esforço no rosto dele.
+
+**Rias:**
+
+— Você pode continuar amanhã.
+
+**Issei:**
+
+— Eu sei. Só quero conseguir chamar sem contar.
+
+**Rias:**
+
+— E o que você está contando agora?
+
+**Issei:**
+
+— Nada. Só estou tentando não prender a respiração.
+
+O Slayer, no pé da escadaria, ouviu a conversa e chegou perto. Não interrompeu a Rias; esperou que ela olhasse para ele.
+
+**Slayer:**
+
+— A armadura veio?
+
+**Issei:**
+
+— O braço e o ombro. Uma vez chegou até o peito.
+
+**Slayer:**
+
+— E você conseguiu dispensar?
+
+**Issei:**
+
+— Consegui.
+
+**Slayer:**
+
+— Então não foi só chamar. Você também escolheu parar.
+
+**Issei:**
+
+— Parece pequeno.
+
+**Slayer:**
+
+— É pequeno. E importante.
+
+Ele apontou para o prato do Issei.
+
+**Slayer:**
+
+— Agora come. Depois dança, se quiser. O treino acabou por hoje.
+
+**Issei:**
+
+— Você está falando como o Price.
+
+**Slayer:**
+
+— Ele costuma estar certo.
+
+A Koneko empurrou o prato para perto dele. O Issei comeu a torta sem invocar a armadura. Ficou conversando com a Rias e a Koneko, e, quando a música mudou, voltou para a pista. O Ddraig não foi chamado. Ajoelhar no próprio poder tinha sido suficiente por aquela noite.
+
+### O registro da noite
+
+A Sona encontrou o Issei mais tarde, já fora da pista, e pediu licença para anotar o que tinha visto.
+
+**Sona:**
+
+— Você chamou a armadura sem contar?
+
+**Issei:**
+
+— Chamei uma parte dela. Não sei se conta.
+
+**Sona:**
+
+— Se você decidiu quando ela veio e quando foi embora, conta como um passo.
+
+**Issei:**
+
+— Você vai anotar “um passo” no caderno?
+
+**Sona:**
+
+— Vou anotar o que aconteceu. O nome do progresso você escolhe.
+
+O Slayer parou ao lado deles com uma jarra de água. Encheu três copos e deixou um perto da Sona.
+
+**Slayer:**
+
+— Não transforme o treino numa contagem nova.
+
+**Sona:**
+
+— Eu não vou medir o valor dele. Só registrar a sequência.
+
+**Slayer:**
+
+— Tudo bem. Desde que ele também possa parar de registrar.
+
+**Sona:**
+
+— Pode. Eu não obrigo ninguém a manter um caderno.
+
+**Issei:**
+
+— Eu gosto que ela anote. Eu só não quero que pareça uma nota de escola.
+
+**Sona:**
+
+— Então escrevo “braço até o peito, sem contagem, encerrado por escolha”.
+
+**Issei:**
+
+— Isso parece relatório.
+
+**Slayer:**
+
+— É porque é um relatório.
+
+**Sona:**
+
+— Posso acrescentar que você comeu depois?
+
+**Issei:**
+
+— Não precisa.
+
+**Slayer:**
+
+— Precisa. Recuperação também faz parte.
+
+A Sona escreveu a frase. A Rias chegou com duas taças e entregou uma ao Issei.
+
+**Rias:**
+
+— E a noite também faz parte. Vocês três podem voltar para a festa.
+
+**Slayer:**
+
+— Eu fico na escada.
+
+**Issei:**
+
+— Claro que fica.
+
+**Slayer:**
+
+— Se quiser falar comigo, sabe onde estou.
+
+O Issei assentiu e voltou para a pista com a Rias. A Sona fechou o caderno. O Slayer ficou perto da entrada, mas não acompanhou o Issei com o olhar a cada passo. Por alguns minutos, deixou-o apenas dançar.
+
+### A última volta
+
+Quando a música terminou, a Rias e o Issei voltaram para a mesa da Baluarte. O Sairaorg já tinha combinado o horário do treino com o Titus. A Sona guardava o caderno. O Kratos comia uma fruta, em silêncio, enquanto o Zeus conversava com dois dos filhos perto da escadaria.
+
+**Rias:**
+
+— Parece que vocês fizeram amigos.
+
+**Titus:**
+
+— Fizemos colegas de treino.
+
+**Sairaorg:**
+
+— É um começo.
+
+**Soap:**
+
+— A mesa do truco também virou uma família.
+
+**Price:**
+
+— O nobre de monóculo ainda está tentando entender as regras.
+
+**Soap:**
+
+— Ele entendeu. Só não aceita perder.
+
+O Issei sentou. A Koneko colocou uma fatia de torta na frente dele. A Rias perguntou se ele ainda queria praticar a armadura. Ele balançou a cabeça.
+
+**Issei:**
+
+— Hoje não. Quero ficar com vocês.
+
+**Rias:**
+
+— Então fica.
+
+O Slayer apareceu para avisar que o transporte estava pronto. Ninguém precisava voltar imediatamente, mas o salão começaria a fechar a área dos deuses. A Rias levantou e agradeceu ao Sirzechs. O Sirzechs disse que a festa continuaria no dia seguinte e pediu que todos voltassem.
+
+**Slayer:**
+
+— Se quiserem voltar, a gente volta.
+
+**Rias:**
+
+— Vamos voltar.
+
+**Slayer:**
+
+— Certo.
+
+O grupo saiu em pequenos pares. A Serafall levou a Sona até o círculo de transporte, ainda mostrando fotos. O Soap ficou para ajudar o nobre de monóculo a recolher as cartas. O Price esperou o Kratos e o Slayer perto da porta.
+
+**Kratos:**
+
+— A festa está melhor.
+
+**Slayer:**
+
+— Está.
+
+**Kratos:**
+
+— As pessoas estão rindo.
+
+**Slayer:**
+
+— Algumas.
+
+**Kratos:**
+
+— É suficiente por hoje.
+
+O Slayer olhou para ele. Não discutiu. A equipe atravessou o portal para a Infinity com a música do salão ainda tocando atrás.
+
 <!-- fim do capítulo 54 -->
 
 ## Capítulo 55 — Contagem zero
+
+### Antes do treino
+
+O Azazel pediu que todo mundo chegasse cedo ao pátio. O Price levou água, toalhas e uma equipe médica de prontidão. O Slayer chegou por último, vindo da ponte, com o rádio preso ao pulso.
+
+**Azazel:**
+
+— Hoje eu quero testar uma coisa diferente.
+
+**Slayer:**
+
+— O Issei sabe o que vai acontecer?
+
+**Azazel:**
+
+— Sabe que vamos aumentar a dificuldade. Não sabe exatamente como.
+
+**Slayer:**
+
+— Então explica antes.
+
+O Azazel respirou fundo, olhou para Issei e contou que Kiba e Xenovia atacariam em sequência, sem golpes letais. O objetivo era ver se a armadura aparecia sem contagem quando o corpo reagisse antes da cabeça.
+
+**Issei:**
+
+— Eu posso parar se ficar demais?
+
+**Azazel:**
+
+— Pode.
+
+**Slayer:**
+
+— E, se você não conseguir falar, levanta a mão direita. O Price interrompe.
+
+**Issei:**
+
+— Entendi.
+
+**Kiba:**
+
+— Não vou acertar o capacete se ele aparecer.
+
+**Xenovia:**
+
+— Eu também não. A espada é de treino.
+
+**Price:**
+
+— Ainda assim, ninguém mira no pescoço nem na cabeça.
+
+**Xenovia:**
+
+— Certo.
+
+O Titus e o Sairaorg fizeram espaço no outro lado do pátio. O treino deles seria separado, mas o Sairaorg perguntou se podia observar a reação do Issei. O Slayer disse que ele podia assistir sem interferir.
+
+**Sairaorg:**
+
+— Eu não vou entrar no combate.
+
+**Slayer:**
+
+— Ótimo.
+
+O Issei olhou em volta: o Azazel com o caderno, o Price perto da água, Kiba e Xenovia com espadas de treino, Arthur no muro e o Tannin do lado de fora. Não era uma plateia esperando que ele falhasse. Era uma equipe pronta para parar quando ele pedisse.
+
+**Issei:**
+
+— Podemos começar.
 
 ### O pátio cheio
 
@@ -29036,6 +33682,208 @@ O Azazel começou a rir. Alto. Do jeito que ria quando uma coisa dava certo no l
 
 E o Titus, do outro lado do pátio, bateu o punho no peito. Uma vez.
 
+### Depois do zero
+
+O Azazel encerrou o treino. A equipe médica fez uma avaliação rápida do Issei, mas não encontrou ferimentos. Ele ainda tremia pelo esforço, e o Price insistiu que se sentasse antes de tentar tirar as peças que restavam da armadura.
+
+**Price:**
+
+— Capacete primeiro. Depois respira. Não precisa desmontar tudo de uma vez.
+
+**Issei:**
+
+— Eu consigo.
+
+**Price:**
+
+— Eu sei. Estou lembrando.
+
+O Issei pensou em tirar o capacete, e ele sumiu. A armadura dos ombros permaneceu. Depois ele a dispensou aos poucos, sem que o corpo caísse.
+
+**Issei:**
+
+— Eu não contei.
+
+**Kiba:**
+
+— Você nem olhou para a mão.
+
+**Xenovia:**
+
+— A espada quebrou antes de eu conseguir recuar.
+
+**Issei:**
+
+— Desculpa pela espada.
+
+**Xenovia:**
+
+— O Shirou faz outra.
+
+Ela disse aquilo com um sorriso pequeno, mas a preocupação ainda estava no rosto. O Price verificou se ela tinha se machucado quando a lâmina quebrou. Ela mostrou as mãos: sem cortes.
+
+**Sairaorg:**
+
+— Você percebeu o ataque antes de pensar.
+
+**Issei:**
+
+— Acho que sim.
+
+**Sairaorg:**
+
+— É uma resposta útil. Ainda precisa escolher o que faz depois.
+
+**Titus:**
+
+— E escolher não significa atacar.
+
+O Sairaorg olhou para Titus e assentiu. Aquele treino entre os dois não tinha virado uma disputa. A conversa sobre força continuava mesmo quando ninguém estava lutando.
+
+O Issei mexeu o pulso. A joia verde estava apagada.
+
+**Issei:**
+
+— Ddraig. Você está bem?
+
+**Ddraig:**
+
+— *Estou. Você me chamou e me deixou sair. Foi bom, parceiro.*
+
+**Issei:**
+
+— Eu não sabia que precisava perguntar.
+
+**Ddraig:**
+
+— *Agora sabe.*
+
+O Slayer aproximou-se. Esperou até o Issei olhar para ele.
+
+**Slayer:**
+
+— Como está se sentindo?
+
+**Issei:**
+
+— Cansado. Mas bem.
+
+**Slayer:**
+
+— Quer continuar?
+
+**Issei:**
+
+— Não hoje.
+
+**Slayer:**
+
+— Certo.
+
+Ele não fez parecer uma derrota. O Azazel anotou “contagem zero” no caderno e perguntou se o Issei queria que o registro fosse compartilhado com a Rias. O Issei disse que sim.
+
+**Koneko:**
+
+— Eu quero saber também.
+
+**Issei:**
+
+— Eu conto para você depois.
+
+**Koneko:**
+
+— Não conta. Mostra.
+
+O Issei olhou para ela e entendeu. O que tinha conquistado não era só uma armadura mais rápida. Era uma resposta que podia escolher usar, e uma equipe que o ajudaria a continuar inteiro.
+
+O Tannin levantou a cabeça do outro lado do muro.
+
+**Tannin:**
+
+— Amanhã não precisa vir.
+
+**Issei:**
+
+— Achei que o senhor ia querer treinar.
+
+**Tannin:**
+
+— Você pode vir porque quer. Não porque deve.
+
+O Slayer olhou para o dragão, satisfeito. O Issei guardou a resposta, sem precisar decidir naquele instante.
+
+### Uma pausa no pátio
+
+O Price trouxe outra garrafa de água e uma toalha limpa. O Issei pegou as duas sem reclamar. O resto do grupo começou a deixar o pátio, mas o Sairaorg parou perto do portão.
+
+**Sairaorg:**
+
+— Se quiser, podemos treinar juntos outro dia.
+
+**Issei:**
+
+— Você não vai tentar me vencer?
+
+**Sairaorg:**
+
+— Se você pedir uma luta, sim. Se pedir treino, eu treino.
+
+**Issei:**
+
+— Vou pensar.
+
+O Sairaorg assentiu e voltou para o Titus. Eles combinaram o horário de amanhã sem chamar aquilo de duelo.
+
+**Price:**
+
+— Quer que a equipe fique?
+
+**Issei:**
+
+— Não precisa.
+
+**Slayer:**
+
+— Você quer ficar sozinho?
+
+O Issei olhou para o pátio vazio. O Tannin ainda estava no muro, a Sylvie pousara no ombro do Arthur, e o Azazel guardava o caderno. O Price esperava sem fazer parecer que a resposta certa era uma ou outra.
+
+**Issei:**
+
+— Quero ficar com o Ddraig um pouco.
+
+**Slayer:**
+
+— Então a gente vai.
+
+O Price e o Azazel saíram primeiro. O Arthur levou a Sylvie para o hangar. O Tannin abriu as asas e voltou para a montanha. O Slayer deu alguns passos, depois parou.
+
+**Slayer:**
+
+— Se mudar de ideia, chama.
+
+**Issei:**
+
+— Eu sei.
+
+O Issei sentou no chão do pátio. Não chamou a armadura. Falou com o Ddraig sobre como tinha sido ouvir a respiração dele. O Ddraig respondeu com histórias antigas e piadas ruins. A conversa durou até o Issei decidir que estava pronto para voltar.
+
+Na ponte, o Price perguntou ao Slayer se havia algo que ele precisava preparar para a noite seguinte.
+
+**Slayer:**
+
+— Mantém o canal aberto. Se o Issei chamar, responde rápido.
+
+**Price:**
+
+— E se ele não chamar?
+
+**Slayer:**
+
+— A gente continua perto.
+
+O Price não perguntou “perto para quê”. Sabia que a resposta seria a mesma.
+
 ### O que o Slayer disse depois
 
 Quando todo mundo saiu do pátio, o Issei ficou. O Slayer também.
@@ -29076,6 +33924,56 @@ O Slayer ficou quieto.
 
 — Amanhã eu fico na escada. O Kratos fica do meu lado. O resto da Baluarte fica no salão. Você fica do lado da sua Buchou. Com a armadura pronta. Sem contar.
 
+**Issei:**
+
+— E se eu não conseguir chamar?
+
+**Slayer:**
+
+— A Rias e os outros ainda estarão com você. A gente vai ter rotas de saída e equipes de apoio. Você não é o plano inteiro.
+
+**Issei:**
+
+— Parece que todo mundo fica no lugar certo.
+
+**Slayer:**
+
+— A gente escolhe posições para poder ajudar. Não para prender ninguém.
+
+**Issei:**
+
+— Eu posso ir embora se ficar ruim?
+
+**Slayer:**
+
+— Pode. Você e a Rias podem voltar para a nave. O Price abre o caminho.
+
+**Issei:**
+
+— E vocês?
+
+**Slayer:**
+
+— A gente cuida do salão e volta depois.
+
+**Issei:**
+
+— Eu não quero deixar vocês para trás.
+
+**Slayer:**
+
+— Você não deixa. Você confia que a equipe sabe cuidar de si mesma.
+
+O Issei ficou quieto. Sempre tinha pensado que proteger alguém era ficar na frente, mesmo quando não sabia o que fazer. O Slayer falava como se proteger também pudesse significar ouvir a instrução e deixar os outros cumprirem a parte deles.
+
+**Issei:**
+
+— Se eu estiver com a Buchou, eu vou saber o que fazer.
+
+**Slayer:**
+
+— Então começa por aí.
+
 O Issei parou de rir.
 
 **Issei:**
@@ -29096,9 +33994,435 @@ O capacete virou para o palácio. Para uma janela alta, no andar dos deuses. Ond
 
 — Alguém que gosta de coisas que os outros têm medo de tocar.
 
+### O sinal no comunicador
+
+Naquela noite, Issei não conseguiu dormir. Foi até a sala comum da equipe Gremory, mas encontrou Kiba acordado, sentado perto da janela, com uma caneca de chá nas mãos.
+
+**Kiba:**
+
+— Você também está ouvindo o palácio?
+
+**Issei:**
+
+— O palácio faz barulho?
+
+**Kiba:**
+
+— Quando a gente está preocupado, faz.
+
+Issei sentou no chão, encostado na parede. A joia do Ddraig estava quieta.
+
+**Issei:**
+
+— O Slayer disse que alguém vai aparecer amanhã.
+
+**Kiba:**
+
+— Ele sabe quem?
+
+**Issei:**
+
+— Não disse.
+
+**Kiba:**
+
+— Talvez não saiba.
+
+**Issei:**
+
+— Isso não ajuda.
+
+**Kiba:**
+
+— Não precisa ajudar. Só precisa ser verdade.
+
+Issei passou o polegar sobre a joia. Pensou no momento em que tinha chamado a armadura sem contar, e no medo que sentiu antes de conseguir.
+
+**Issei:**
+
+— Você acha que eu consigo manter a calma?
+
+**Kiba:**
+
+— Não. Acho que você vai ficar nervoso e fazer o que puder mesmo assim.
+
+Issei olhou para ele.
+
+**Kiba:**
+
+— É o que você faz sempre. Só precisa parar de achar que coragem é não sentir medo.
+
+O Issei tentou responder com uma piada, mas não achou nenhuma. Kiba entregou a caneca. O chá já estava frio.
+
+**Issei:**
+
+— Isso está horrível.
+
+**Kiba:**
+
+— Eu fiz faz uma hora.
+
+**Issei:**
+
+— Então está horrível há uma hora.
+
+Os dois riram baixo. Quando Issei voltou ao quarto, o comunicador ainda estava no bolso. Ele tocou uma vez para testar. Uma luz verde acendeu. Do outro lado, Price respondeu imediatamente.
+
+**Price, pelo comunicador:**
+
+— Tudo bem?
+
+**Issei:**
+
+— Só testando.
+
+**Price:**
+
+— Teste recebido. Tenta dormir.
+
+**Issei:**
+
+— Vou tentar.
+
+Ele guardou o aparelho e, dessa vez, dormiu por algumas horas.
+
+### O plano de saída
+
+Na manhã seguinte, Price reuniu a equipe Gremory e os líderes da Baluarte numa sala de mapas. A Rias sentou ao lado de Issei. A Sona trouxe papel e lápis; Shockwave exibiu as rotas num painel sem som.
+
+**Price:**
+
+— A gente vai repetir o plano uma vez. Não porque esperamos problemas, mas para ninguém precisar improvisar no escuro.
+
+Ele marcou as portas principais. Kiba ficou responsável por guiar os jovens até o corredor leste. Akeno e Xenovia acompanhariam os feridos e os criados. Koneko ficaria perto da Asia. A Rias e Issei sairiam pelo jardim se o salão fosse evacuado.
+
+**Issei:**
+
+— E se a Rias não quiser sair?
+
+**Rias:**
+
+— Eu vou sair se o plano pedir.
+
+**Issei:**
+
+— Mesmo se eu puder ficar?
+
+**Slayer:**
+
+— Principalmente se você puder ficar. Não transforme a escolha dela num teste para você.
+
+Issei assentiu, sério. Rias segurou a mão dele por baixo da mesa.
+
+**Sona:**
+
+— E se as rotas forem bloqueadas?
+
+**Price:**
+
+— O comandante decide. A equipe local não abre passagem sem autorização.
+
+**Kiba:**
+
+— Isso inclui a gente?
+
+**Slayer:**
+
+— Inclui. Se tiver uma saída, eu quero todos usando. Se não tiver, a gente cria uma juntos.
+
+**Xenovia:**
+
+— Certo.
+
+Rias apontou para a parte do mapa onde ficava a varanda.
+
+**Rias:**
+
+— Essa passagem não estava aberta ontem.
+
+**Shockwave:**
+
+— O palácio confirmou que estará acessível esta noite.
+
+**Slayer:**
+
+— Confirme pessoalmente antes da cerimônia.
+
+**Shockwave:**
+
+— Já está em andamento.
+
+O plano não prometia que ninguém se machucaria. Prometia que ninguém precisaria adivinhar sozinho. Quando a reunião acabou, Issei ficou um pouco atrás.
+
+**Issei:**
+
+— Eu posso fazer o plano dar certo?
+
+**Slayer:**
+
+— Você pode fazer a sua parte.
+
+**Issei:**
+
+— E isso basta?
+
+**Slayer:**
+
+— É assim que um plano funciona. Cada um faz a sua parte.
+
+Issei guardou o mapa dobrado no bolso. Dessa vez, não perguntou se podia levar.
+
+### O ensaio de evacuação
+
+Antes do jantar, Price conduziu um ensaio curto. Sem sirene, sem correria. Só pediu que todos saíssem do salão pelos caminhos combinados e encontrassem seus grupos no pátio.
+
+O Issei terminou ao lado da Rias. A Koneko chegou com a Asia. O Kiba conduziu dois criados que não conheciam o corredor. A Sona anotou o tempo e marcou a porta que tinha ficado presa por uma mesa.
+
+**Sona:**
+
+— Isso teria atrasado a saída real.
+
+**Price:**
+
+— Então agora sabemos.
+
+O Slayer foi até a mesa e ajudou a movê-la. Não pediu que os convidados carregassem peso, mas deixou que observassem como o bloqueio era removido.
+
+**Rias:**
+
+— Eu achei que o ensaio fosse deixar todo mundo mais nervoso.
+
+**Price:**
+
+— O desconhecido costuma assustar mais que o treino.
+
+Issei voltou para buscar o casaco que tinha esquecido. O Slayer apontou para a porta certa, e ele retornou sem hesitar.
+
+**Slayer:**
+
+— Viu? Agora você sabe o caminho.
+
+**Issei:**
+
+— E se tiver fumaça?
+
+**Slayer:**
+
+— Segue as luzes baixas no chão. O Shockwave instalou hoje.
+
+**Issei:**
+
+— E se elas apagarem?
+
+**Slayer:**
+
+— Chama a equipe.
+
+Issei respirou fundo e assentiu. O plano não tirava o medo, mas lhe dava uma coisa concreta para fazer com ele.
+
+### A mesa antes da última noite
+
+O ensaio terminou e a equipe voltou ao refeitório. Issei sentou com Kiba, Koneko e Akeno, enquanto Rias conversava com Price perto da janela. A conversa começou com rotas de saída e terminou com uma discussão sobre qual sobremesa do palácio era melhor.
+
+**Koneko:**
+
+— A torta de ameixa.
+
+**Issei:**
+
+— O bolo de chocolate.
+
+**Akeno:**
+
+— Vocês estão discutindo isso como se fosse uma decisão estratégica.
+
+**Kiba:**
+
+— Para o Issei, talvez seja.
+
+O Slayer passou pela mesa levando uma bandeja vazia. Issei o chamou.
+
+**Issei:**
+
+— Comandante, qual sobremesa o senhor prefere?
+
+**Slayer:**
+
+— A que ainda está no prato.
+
+**Issei:**
+
+— Isso não responde.
+
+**Slayer:**
+
+— Responde o suficiente.
+
+O Price apareceu atrás dele com um pedaço de bolo.
+
+**Price:**
+
+— Ele gosta do bolo de chocolate.
+
+**Slayer:**
+
+— Eu não disse isso.
+
+**Price:**
+
+— Você pegou dois pedaços ontem.
+
+**Slayer:**
+
+— Um era do Soap.
+
+**Soap, do outro lado da sala:**
+
+— Eu nem estava lá!
+
+A mesa riu. O Slayer deixou a bandeja na cozinha e voltou com um prato de torta. Colocou-o na frente de Koneko.
+
+**Slayer:**
+
+— Dividam.
+
+**Koneko:**
+
+— Agora a torta ganhou.
+
+Por alguns minutos, falaram como colegas numa refeição comum. O Slayer não ficou muito tempo, mas, antes de sair, perguntou se todos tinham entendido as rotas e ouviu cada resposta sem pressa.
+
+**Slayer:**
+
+— Certo. Então hoje vocês podem aproveitar a festa.
+
+**Issei:**
+
+— E o senhor?
+
+**Slayer:**
+
+— Vou tentar.
+
+**Rias:**
+
+— Isso é uma promessa?
+
+**Slayer:**
+
+— É uma tentativa.
+
+Ele voltou para a ponte. O Price acompanhou com o olhar e, dessa vez, não fez piada. O grupo terminou a torta e guardou o mapa no bolso. Quando a noite chegou, ninguém precisou fingir que estava tudo bem; só precisaram ir juntos.
+
 <!-- fim do capítulo 55 -->
 
 ## Capítulo 56 — O que o Shockwave sente
+
+### Antes da quarta noite
+
+No fim da tarde, a Akeno estava no convés quatro com a xícara vazia que tinha devolvido ao Price. Limpava a porcelana com um pano, embora ela já estivesse limpa.
+
+**Price:**
+
+— Você quer ir à festa hoje?
+
+**Akeno:**
+
+— Quero.
+
+**Price:**
+
+— E se ele aparecer?
+
+Ela parou de esfregar a xícara.
+
+**Akeno:**
+
+— Eu não sei.
+
+O Slayer estava no corredor, conferindo os comunicadores. A Akeno olhou para ele.
+
+**Akeno:**
+
+— Se eu levar chá e depois for embora, vocês vão achar que eu fiz alguma coisa errada?
+
+**Slayer:**
+
+— Não.
+
+**Akeno:**
+
+— E se eu não falar com ele?
+
+**Slayer:**
+
+— Também não.
+
+Ela voltou a limpar a xícara, agora mais devagar. A Rias entrou com uma caixa de chá e pousou na mesa.
+
+**Rias:**
+
+— Minha mãe mandou isso para o Price. Tem umas folhas do Submundo. Se você quiser levar, pode.
+
+**Price:**
+
+— O do mercado continua aqui.
+
+**Akeno:**
+
+— Eu sei.
+
+**Rias:**
+
+— Você não precisa escolher um chá para decidir o que fazer com ele.
+
+**Akeno:**
+
+— Eu sei.
+
+O Slayer entregou um comunicador a ela.
+
+**Slayer:**
+
+— A pulseira fica no canal da equipe. Se quiser voltar, avisa. Se não quiser falar, pode só tocar duas vezes.
+
+**Akeno:**
+
+— Eu não quero uma equipe em cima de mim.
+
+**Slayer:**
+
+— Não vai ter. Só alguém sabendo onde você está.
+
+Ela guardou o comunicador no bolso. A Rias ofereceu-se para acompanhá-la, mas a Akeno preferiu ir sozinha. O Price entregou a lata de chá do mercado da esquina e não perguntou se ela queria dizer mais alguma coisa.
+
+**Akeno:**
+
+— Obrigada por não perguntar.
+
+**Price:**
+
+— Quando quiser falar, você sabe onde fica a chaleira.
+
+Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa, a Baluarte se preparava para a quarta noite: o Soap conferia o baralho, o Dante discutia com o barman por mensagem, e o Price testava o canal de retorno.
+
+**Deadpool:**
+
+— A noite de hoje tem bolo?
+
+**Slayer:**
+
+— Tem festa.
+
+**Deadpool:**
+
+— Essa resposta não me diz nada.
+
+**Price:**
+
+— Então leva um prato vazio e descobre.
+
+Deadpool achou aquilo uma ótima estratégia e foi procurar um prato. A Akeno atravessou o portal sem que ninguém fizesse da decisão dela um anúncio.
 
 ### A quarta noite
 
@@ -29109,6 +34433,76 @@ Todo mundo que esteve lá disse isso depois. Os velhos, que não diziam que nada
 Foi a noite em que o Optimus, que não cabia no salão, ajoelhou na praça do lado de fora, do lado da janela mais alta, e deixou as crianças da capital subirem na mão dele, uma de cada vez, para olhar o salão por cima. Foi a noite em que o Bumblebee tocou, pelo rádio, uma valsa antiga do Submundo que a Lady Venelana tinha dito que gostava, e o Lorde Gremory tirou a esposa para dançar pela primeira vez em trinta anos, e o salão inteiro abriu roda.
 
 Foi a noite em que a Akeno serviu chá para o pai dela.
+
+### A praça
+
+Do lado de fora do palácio, o Optimus manteve uma das mãos aberta perto do chão. As crianças subiam com a ajuda dos adultos e sentavam na palma, duas ou três de cada vez. Ele levantava a mão devagar até a altura das janelas e esperava que elas apontassem o salão.
+
+**Criança:**
+
+— Você consegue ver a festa daí?
+
+**Optimus:**
+
+— Consigo ver vocês.
+
+**Criança:**
+
+— E você gosta de dançar?
+
+**Optimus:**
+
+— Não aprendi ainda.
+
+O Bumblebee tocou outra valsa pelo rádio. Algumas crianças bateram palma. Uma mulher do palácio ensinou os passos ao redor da mão do Optimus, e o Lorde Gremory viu pela janela. A dança dele com Venelana ficou mais lenta para que os dois pudessem assistir.
+
+**Bumblebee (pelo rádio):**
+
+— Próxima música: uma composição original.
+
+**Optimus:**
+
+— Você não compôs uma música.
+
+**Bumblebee:**
+
+— Eu improvisei.
+
+**Optimus:**
+
+— Isso não é o mesmo que compor.
+
+**Bumblebee:**
+
+— Pergunte às crianças.
+
+As crianças disseram que era a melhor música da noite. O Optimus inclinou a cabeça, aceitando a avaliação. O Dante apareceu com dois pratos e perguntou se a mão servia como mesa. O Price fez um gesto para que ele não usasse a palma do Optimus como apoio.
+
+**Dante:**
+
+— Eu ia dividir.
+
+**Price:**
+
+— Você está segurando dois pratos.
+
+**Dante:**
+
+— Dividir entre mim e a música.
+
+O Optimus falou pelo alto-falante, tranquilo:
+
+**Optimus:**
+
+— A mesa está reservada para as crianças.
+
+**Dante:**
+
+— Entendido.
+
+Ele recuou, mas deixou um dos pratos com uma das crianças. O Price não disse nada. A criança agradeceu e levou o doce até a mãe.
+
+Do lado de dentro, a valsa atravessava as janelas abertas. Por alguns minutos, a praça e o salão pareceram parte da mesma festa, sem que a nave precisasse entrar no palácio.
 
 Ninguém viu ele chegar. Um homem alto, de cabelo preto, de barba curta, de roupa escura, de asas pretas escondidas, que ficou o tempo inteiro numa varanda lateral, sozinho. A Akeno viu. Ficou parada no meio do salão um tempo. Depois foi até a mesa do Price, pegou a lata de chá do mercado da esquina, esquentou água, serviu numa xícara simples e levou até a varanda. Pôs na balaustrada, do lado da mão dele. Não disse nada. Voltou.
 
@@ -29129,6 +34523,58 @@ O Baraqiel ficou olhando para a xícara muito tempo. Depois tomou. Inteira. E fi
 **Akeno:**
 
 — Ainda.
+
+A Akeno não voltou para a varanda. Ficou no meio do salão até a música acabar, com a lata vazia na mão. O Price foi até ela, mas não perguntou o que o pai tinha dito.
+
+**Akeno:**
+
+— Ele tomou tudo.
+
+**Price:**
+
+— Então estava com sede.
+
+**Akeno:**
+
+— O senhor não acha que eu devia ter falado com ele?
+
+**Price:**
+
+— Não sei o que você devia fazer. Sei o que você escolheu fazer.
+
+Ela olhou para a varanda. O pai continuava ali, sem a xícara.
+
+**Akeno:**
+
+— Eu queria que ele perguntasse por que eu trouxe.
+
+**Price:**
+
+— Talvez ele pergunte outra hora.
+
+**Akeno:**
+
+— E se não perguntar?
+
+**Price:**
+
+— Aí você decide se quer dizer mesmo assim.
+
+O Slayer chegou para avisar que o canal do Price estava aberto e a rota de volta continuava livre. A Akeno assentiu. Não precisava voltar ainda.
+
+**Slayer:**
+
+— Quer ficar com a Rias?
+
+**Akeno:**
+
+— Quero ficar mais um pouco sozinha.
+
+**Slayer:**
+
+— Certo.
+
+Ele não ofereceu companhia nem mandou alguém vigiar a porta. Apenas deixou o canal ativo. A Akeno sentou perto da janela, com a música e o barulho do salão ao redor. Pela primeira vez desde que o pai aparecera, ela não precisava escolher entre ir até ele e fugir dele.
 
 ### O Sirzechs na escada
 
@@ -29220,6 +34666,74 @@ O Sirzechs olhou para a armadura um tempo. Depois tocou a taça dele na taça mi
 
 — Amanhã.
 
+### A vigília
+
+O Sirzechs não subiu de volta para a área elevada. Ficou perto do Slayer, com a taça vazia nas mãos. O salão esvaziava lentamente e a música perdia volume.
+
+**Sirzechs:**
+
+— Você já conhecia o Loki antes de vir para cá?
+
+**Slayer:**
+
+— Não.
+
+**Sirzechs:**
+
+— Então o que está observando?
+
+**Slayer:**
+
+— O que ele faz quando acha que ninguém está olhando.
+
+O Sirzechs acompanhou a coluna do canto. O Loki conversava com um deus menor; os dois pararam quando uma criada passou com uma bandeja.
+
+**Sirzechs:**
+
+— A festa está funcionando. As famílias conversam, os deuses desceram. Talvez ele só esteja entediado.
+
+**Slayer:**
+
+— Talvez.
+
+**Sirzechs:**
+
+— Você não acredita muito em talvez.
+
+**Slayer:**
+
+— Acredito. Só não tomo decisão por causa dele.
+
+Sirzechs olhou para a taça vazia. Na mão do Slayer, a dele parecia pequena demais.
+
+**Sirzechs:**
+
+— Eu queria que essa paz continuasse sem precisar que você vigiasse a escada.
+
+**Slayer:**
+
+— Eu também.
+
+**Sirzechs:**
+
+— Então por que fica?
+
+**Slayer:**
+
+— Porque alguém precisa notar antes que a conversa vire uma briga.
+
+**Sirzechs:**
+
+— E se não der tempo?
+
+**Slayer:**
+
+— Aí eu faço o que puder.
+
+Sirzechs assentiu. Não parecia satisfeito, mas a resposta não era uma promessa vazia. Ele voltou para o salão e ajudou um criado a recolher as taças. O Slayer continuou no pé da escadaria.
+
+Do outro lado do salão, a Rias chamou o irmão para dançar. Ele foi. A música recomeçou, baixa, e por alguns minutos o Slayer observou uma festa que ainda podia ser só uma festa.
+
 ### O que o Shockwave sentiu
 
 Às três da manhã, quando o salão já estava quase vazio, o comunicador do pulso da Asagi apitou.
@@ -29280,6 +34794,334 @@ A Asagi olhou para o pé da escadaria. A armadura verde-escura não estava encos
 
 E, do lado dela, de braços cruzados, de lâminas nas costas, sem ninguém ter chamado, o Kratos.
 
+### O alerta silencioso
+
+O comunicador da Asagi vibrou outra vez. Dessa vez, era o Price.
+
+**Price (pelo comunicador):**
+
+— Asagi, você está com a Sona?
+
+**Asagi:**
+
+— Estou.
+
+**Price:**
+
+— Levem ela para o convés quatro e mantenham o canal aberto. Não avisem o salão ainda.
+
+**Sona:**
+
+— Por quê?
+
+**Price:**
+
+— Temos uma leitura que ainda estamos confirmando. Não quero criar pânico com uma coisa que pode ser só uma assinatura distante.
+
+**Sona:**
+
+— Eu sei lidar com informação incompleta.
+
+**Price:**
+
+— Eu sei. Mesmo assim, fica com a Asagi até o Shockwave confirmar.
+
+O Slayer chegou à ponte pelo elevador. A primeira coisa que fez foi olhar para a tela, não para o Price.
+
+**Slayer:**
+
+— Distância?
+
+**Shockwave:**
+
+— Doze quilômetros. A assinatura continua imóvel. Temperatura e massa não correspondem a nenhum residente conhecido.
+
+**Slayer:**
+
+— Pode confirmar que ninguém da festa está lá fora?
+
+**Shockwave:**
+
+— As equipes do perímetro estão respondendo. O corredor de serviço está vazio.
+
+O Price abriu um canal interno.
+
+**Price:**
+
+— BRAVO, verificação visual do lado leste. Sem aproximação. CHARLIE, mantenham os veículos prontos no hangar. Médica, equipe de prontidão no convés quatro.
+
+As respostas chegaram uma a uma. Ninguém disparou alarme. Ninguém desceu para a floresta.
+
+**Kratos:**
+
+— É um lobo.
+
+**Slayer:**
+
+— Ainda não sabemos o que é.
+
+**Kratos:**
+
+— Eu sei o cheiro.
+
+O Slayer olhou para ele. A mão do Kratos estava longe das lâminas, mas os ombros estavam tensos.
+
+**Slayer:**
+
+— Você fica comigo. Se a leitura mudar, a gente decide junto.
+
+**Kratos:**
+
+— Certo.
+
+O Shockwave ampliou o mapa da floresta. Uma marca vermelha piscava entre as árvores, sem se mover. O Price repetiu a ordem: ninguém se aproxima sem autorização. No salão, a quarta noite continuava terminando como uma festa.
+
+Na ponte, a Baluarte esperava pela confirmação.
+
+### A cozinha depois da música
+
+Quando a festa terminou, Akeno voltou ao convés quatro sem a xícara. Encontrou o Price na cozinha, lavando duas canecas que não eram dele. A Rias estava sentada na bancada, descalça, com os sapatos de festa no chão.
+
+**Price:**
+
+— Como foi?
+
+**Akeno:**
+
+— Eu deixei o chá. Ele tomou.
+
+**Rias:**
+
+— E você?
+
+**Akeno:**
+
+— Voltei.
+
+Ela disse como se ainda estivesse verificando se aquilo era permitido. Price secou as mãos numa toalha e colocou água para ferver.
+
+**Price:**
+
+— Então foi do jeito que você escolheu.
+
+**Akeno:**
+
+— Eu achei que ia querer dizer alguma coisa.
+
+**Rias:**
+
+— E queria?
+
+**Akeno:**
+
+— Não sei. Quando cheguei perto, não queria mais.
+
+Rias desceu da bancada e ficou ao lado dela. Não tentou abraçá-la, nem preencher o silêncio. A Akeno apoiou as mãos na mesa.
+
+**Akeno:**
+
+— Ele parecia tão diferente de quando eu era criança.
+
+**Price:**
+
+— As pessoas mudam. Às vezes, tarde demais para consertar tudo.
+
+**Akeno:**
+
+— Isso quer dizer que eu tenho que perdoar?
+
+**Price:**
+
+— Não. Quer dizer que você decide o que faz com o que aconteceu. Não ele.
+
+Akeno olhou para o comunicador no pulso. O canal continuava aberto, mas ninguém tinha chamado.
+
+**Akeno:**
+
+— Obrigada por não mandar ninguém atrás de mim.
+
+**Price:**
+
+— Você pediu espaço.
+
+**Akeno:**
+
+— E se eu tivesse precisado de ajuda?
+
+**Price:**
+
+— Você tinha um botão.
+
+Ela respirou com mais calma. A chaleira começou a apitar. Price fez três chás: um para Akeno, um para Rias e um para si. O Slayer passou pela porta, conferiu que todas estavam bem e seguiu adiante.
+
+**Akeno:**
+
+— Você não vai perguntar?
+
+**Slayer:**
+
+— Não.
+
+**Akeno:**
+
+— Bom.
+
+**Slayer:**
+
+— Mas fico contente que voltou.
+
+Ele disse isso e continuou pelo corredor. Akeno segurou a caneca com as duas mãos. Não era uma solução. Era só uma noite em que ela pôde escolher, e isso já era alguma coisa.
+
+### O que a equipe viu
+
+No caminho para a ponte, Price encontrou Soap e Ghost terminando o relatório da noite. Os dois tinham visto Akeno voltar, mas nenhum deles perguntou onde ela estivera.
+
+**Soap:**
+
+— Ela voltou bem.
+
+**Price:**
+
+— Voltou do jeito dela.
+
+**Ghost:**
+
+— Isso importa.
+
+O Slayer, que vinha logo atrás, parou junto à porta.
+
+**Slayer:**
+
+— Importa mais do que o relatório.
+
+Soap ergueu os olhos do tablet.
+
+**Soap:**
+
+— Quer que eu tire essa parte?
+
+**Slayer:**
+
+— Não. Registra que ela voltou e que o canal permaneceu aberto. Não escreve o que ela fez na varanda.
+
+**Ghost:**
+
+— Privacidade.
+
+**Slayer:**
+
+— Ela não nos deve uma explicação.
+
+O Price assentiu e guardou a cópia do relatório. A conversa mudou para a manutenção dos comunicadores, mas Akeno ainda estava no corredor quando ouviu a última frase. Ela não entrou. Só respirou fundo e seguiu para o quarto.
+
+Na ponte, o Shockwave projetou a leitura da floresta. Kratos confirmou que o cheiro era antigo, mas fraco. O Slayer decidiu manter a equipe em alerta sem interromper a festa.
+
+**Shockwave:**
+
+— O procedimento recomendado é evacuar o palácio.
+
+**Slayer:**
+
+— Ainda não há ameaça confirmada.
+
+**Shockwave:**
+
+— O risco potencial é elevado.
+
+**Slayer:**
+
+— Então mantenha as saídas livres e as equipes prontas. Não transforme uma leitura incerta em pânico.
+
+**Price:**
+
+— Vou reforçar a comunicação com os guardas locais.
+
+**Slayer:**
+
+— Obrigado.
+
+O comandante ficou na ponte até as leituras estabilizarem. Quando o Price ofereceu substituir seu turno, ele aceitou por uma hora. Não discutiu. O Shockwave registrou a troca e não fez comentário.
+
+### A valsa na ponte
+
+Depois de deixar o chá na cozinha, Akeno voltou à ponte. O rádio do Bumblebee ainda tocava a valsa do palácio, baixa o bastante para não atrapalhar os operadores. Ela ficou perto da porta, sem entrar no espaço de trabalho.
+
+O V fechou o livro. O Hajime tirou os pés do painel. O Price percebeu primeiro.
+
+**Price:**
+
+— Quer ouvir daqui ou quer entrar?
+
+**Akeno:**
+
+— Daqui está bom.
+
+O Slayer se aproximou, mas parou a uma distância confortável.
+
+**Slayer:**
+
+— Você está bem?
+
+**Akeno:**
+
+— Estou cansada. Mas estou bem.
+
+**Slayer:**
+
+— Quer que eu chame a Rias?
+
+**Akeno:**
+
+— Não. Só queria ouvir a música mais um pouco.
+
+O Bumblebee aumentou o volume um ponto. A melodia preencheu a ponte sem cobrir os sons dos painéis. Akeno fechou os olhos por alguns segundos.
+
+**Price:**
+
+— Essa música é antiga?
+
+**Akeno:**
+
+— Muito. Minha mãe cantarolava quando eu era pequena.
+
+O Slayer ficou quieto. O Price deixou que ela conduzisse a conversa.
+
+**Akeno:**
+
+— Eu não sei se vou conseguir falar com ele algum dia.
+
+**Slayer:**
+
+— Não precisa decidir hoje.
+
+**Akeno:**
+
+— Todo mundo diz isso como se eu tivesse de decidir.
+
+**Slayer:**
+
+— Então não decida.
+
+Ela abriu os olhos. A música terminou. O Slayer não pediu que ficasse, e ela não precisou inventar uma desculpa para sair.
+
+**Akeno:**
+
+— Obrigada por deixarem a ponte aberta.
+
+**Hajime:**
+
+— A ponte fica aberta para quem sabe não apertar os botões.
+
+**Akeno:**
+
+— Vou tentar lembrar.
+
+**Slayer:**
+
+— O Hajime lembra por você.
+
+O Hajime resmungou algo sobre não ser babá de botão. Akeno riu, despediu-se e voltou aos aposentos. O Price esperou a porta fechar antes de perguntar ao Slayer se ele queria ouvir outra música. O comandante respondeu que sim.
+
 <!-- fim do capítulo 56 -->
 
 ## Capítulo 57 — Antes do lobo
@@ -29319,6 +35161,362 @@ Na garagem do quarenta, a mecânica da CHARLIE pôs o Soap para dirigir o carro 
 No portal da Terra Oca, o Itami guardou o mangá. A Rory pegou a alabarda.
 
 E, em lugar nenhum, a BRAVO já estava dentro do palácio. Desde as seis da manhã. Ninguém viu entrar.
+
+### Café sem alarme
+
+Às oito, no refeitório da Infinity, a equipe inteira fingia que era uma manhã normal.
+
+O Soap tinha preparado café para quarenta pessoas e esquecido de avisar que o café era forte o bastante para remover tinta. O Ghost tomou um gole, ficou imóvel e empurrou a caneca para longe.
+
+**Soap:**
+
+— Tá ruim?
+
+**Ghost:**
+
+— Não. Estou esperando meu coração voltar do futuro.
+
+O Price soltou um riso pelo nariz. O Slayer estava sentado na ponta da mesa, sem tirar a armadura. Na frente dele havia uma caneca que ninguém lembrava de ter colocado ali. O vapor tinha parado de subir fazia tempo.
+
+**Price:**
+
+— Você podia ao menos fingir que está tomando.
+
+**Slayer:**
+
+— Estou segurando.
+
+**Price:**
+
+— Isso não é tomar.
+
+O Slayer virou o visor na direção dele.
+
+**Slayer:**
+
+— Funciona para você?
+
+— Café? Às vezes. Fingir que está tudo sob controle? Quase sempre.
+
+O silêncio que veio depois não era desconfortável. A equipe conhecia aquele silêncio: o que aparecia quando uma piada encostava numa coisa séria.
+
+O Arthur colocou um prato de pão no centro da mesa. O Dante roubou dois antes de sentar. A Rory apareceu com o cabelo molhado e uma toalha nos ombros, viu as canecas e cheirou a de Soap.
+
+**Rory:**
+
+— Isso é café ou uma arma química?
+
+**Soap:**
+
+— Os dois. Depende de quem perguntar.
+
+O Slayer pegou o pão que o Arthur ofereceu. Ficou um segundo com ele na mão, então comeu. O Price viu, mas não comentou. Só empurrou o prato mais para perto.
+
+**Hajime, pelo comunicador:**
+
+— Ponte. O comandante precisa subir.
+
+**Slayer:**
+
+— Precisa?
+
+**Hajime:**
+
+— Eu preciso que você veja o que está acontecendo lá embaixo antes que alguém invente um plano idiota.
+
+**Dante:**
+
+— Tarde demais. Eu já inventei três.
+
+**Price:**
+
+— Guarda os três. Hoje ninguém improvisa perto das famílias.
+
+O Slayer se levantou. Antes de sair, olhou para o Soap.
+
+**Slayer:**
+
+— Faz outro café.
+
+**Soap:**
+
+— Pra você?
+
+**Slayer:**
+
+— Para o Price. Ele precisa de alguma coisa para reclamar.
+
+O Price ergueu a caneca, aceitando o desafio. A mesa riu, e por alguns segundos a manhã teve cara de manhã.
+
+### A última volta pelo palácio
+
+O Slayer e o Price desceram ao palácio antes do almoço. Não foram pela entrada principal; a Baluarte queria saber onde os convidados estavam, e o comandante queria ver as saídas sem transformar a inspeção em desfile.
+
+A Rias os encontrou no corredor das tapeçarias. Trazia uma lista dobrada e o cabelo preso às pressas.
+
+**Rias:**
+
+— Estão verificando a segurança?
+
+**Price:**
+
+— Estamos verificando as rotas. A segurança é o que vocês fazem com elas.
+
+**Rias:**
+
+— Minha família já retirou os criados das alas externas. Os jovens vão ficar perto dos salões internos.
+
+O Slayer examinou o corredor: duas portas, uma janela alta e um trecho estreito onde a tapeçaria escondia uma passagem de serviço.
+
+**Slayer:**
+
+— Não deixe ninguém sozinho.
+
+**Rias:**
+
+— Nem mesmo vocês?
+
+**Slayer:**
+
+— Principalmente nós.
+
+Ela entendeu que ele não estava falando só de guardas. Dobrou a lista e guardou no bolso.
+
+**Rias:**
+
+— O Issei está comigo esta noite. Ele sabe o que fazer.
+
+**Price:**
+
+— Sabe o que foi combinado. Se alguma coisa mudar, ele sai com você. Não fica tentando provar nada.
+
+**Rias:**
+
+— Eu vou dizer isso a ele.
+
+O Slayer olhou para ela por um instante.
+
+**Slayer:**
+
+— Diga que confiar também é obedecer ao plano.
+
+**Rias:**
+
+— Isso vai funcionar melhor vindo de você.
+
+**Slayer:**
+
+— Então eu digo.
+
+No pátio, o Issei treinava com o Titus. O treino parou quando os três chegaram. O rapaz tirou as luvas, suado, e olhou primeiro para a Rias, depois para o Slayer.
+
+**Slayer:**
+
+— Se o salão esvaziar, sai com ela.
+
+**Issei:**
+
+— E se tiver alguém na frente?
+
+**Slayer:**
+
+— O Titus tira. Você protege a Rias.
+
+**Issei:**
+
+— E se eu conseguir ajudar?
+
+**Slayer:**
+
+— Ajuda mantendo ela viva.
+
+O Issei apertou os lábios. A vontade de discutir passou pelo rosto dele e não encontrou espaço para sair.
+
+**Issei:**
+
+— Entendi.
+
+**Slayer:**
+
+— Repete.
+
+**Issei:**
+
+— Se o salão esvaziar, eu saio com a Rias. Se tiver alguém na frente, o Titus resolve. Eu protejo ela.
+
+**Titus:**
+
+— Bom. Agora volta para a posição.
+
+O Slayer fez um gesto breve para o Issei. O Price esperou até eles retomarem o treino.
+
+**Price:**
+
+— Você fala mais com ele do que admite.
+
+**Slayer:**
+
+— Ele escuta.
+
+**Price:**
+
+— Nem sempre. Mas tenta.
+
+**Slayer:**
+
+— É o suficiente.
+
+### A mesa dos jovens
+
+No fim da tarde, Kiba, Koneko e Akeno apareceram na sala lateral onde o Sona revisava a lista dos convidados. A Rias trouxe Issei junto. Disseram que queriam entender por que os soldados da Baluarte estavam ocupando posições sem uniforme de gala.
+
+**Sona:**
+
+— Porque não estão aqui para serem vistos. Estão aqui para que todo mundo consiga ir embora se for necessário.
+
+O Issei olhou para a porta, onde Soap conversava com o Ghost. O Ghost apontava para a planta do salão com dois dedos.
+
+**Issei:**
+
+— Eles sabiam que alguma coisa ia acontecer?
+
+**Kiba:**
+
+— A equipe toda está agindo como se soubesse.
+
+**Akeno:**
+
+— Talvez seja só o jeito deles de trabalhar.
+
+O Slayer estava no fundo da sala, em pé perto da janela. Virou-se quando ouviu a pergunta.
+
+**Slayer:**
+
+— Não sabemos o que vai acontecer.
+
+**Koneko:**
+
+— Mas espera alguma coisa.
+
+**Slayer:**
+
+— Eu espero que nada aconteça. A preparação serve para o caso de eu estar errado.
+
+**Sona:**
+
+— E a equipe sabe disso?
+
+**Slayer:**
+
+— A equipe sabe que eu posso estar errado.
+
+Foi uma resposta tão direta que ninguém tentou amenizá-la. O Issei cruzou os braços.
+
+**Issei:**
+
+— O senhor podia falar assim mais vezes.
+
+O Price, na porta, soltou um “boa sorte com isso”. O Slayer olhou para ele. A Rias tentou esconder o sorriso.
+
+**Slayer:**
+
+— Eu estou falando agora.
+
+**Issei:**
+
+— Estou percebendo.
+
+**Slayer:**
+
+— Então já melhorou.
+
+O grupo riu. Até Koneko deixou escapar um som baixo, quase um riso. O som durou pouco, mas mudou o peso da sala.
+
+**Slayer:**
+
+— Comam antes da cerimônia. E fiquem juntos.
+
+**Akeno:**
+
+— Isso foi uma ordem ou um conselho?
+
+**Slayer:**
+
+— Um conselho. A ordem é não correr para o perigo.
+
+**Kiba:**
+
+— E se o perigo vier até nós?
+
+**Slayer:**
+
+— Aí vocês seguem o plano.
+
+**Koneko:**
+
+— E se o plano falhar?
+
+O Slayer demorou um pouco para responder.
+
+**Slayer:**
+
+— Chamem a Baluarte. Não tentem resolver tudo sozinhos.
+
+### O jantar que não aconteceu
+
+Às nove, o palácio serviu o jantar. Pouca gente comeu. A maioria ficou nas mesas, conversando baixo, esperando o discurso das dez. O Slayer não sentou. O Price também não. A Rias percebeu e trouxe dois pratos para perto da parede.
+
+**Rias:**
+
+— Se vocês ficarem em pé até desmaiar, vão atrapalhar todo mundo.
+
+**Price:**
+
+— Isso parece uma ameaça.
+
+**Rias:**
+
+— É uma observação médica. A Asia está de prontidão.
+
+O Slayer pegou o prato. Havia carne, pão e legumes. Comeu sem pressa, de pé, olhando o salão.
+
+**Rias:**
+
+— O que você está vendo?
+
+**Slayer:**
+
+— Quem está com medo.
+
+**Rias:**
+
+— E o que faz com isso?
+
+**Slayer:**
+
+— Fico perto.
+
+Ela seguiu o olhar dele. Perto da coluna, a pequena Ellie segurava a mão da mãe e observava os adultos. Rory tinha se abaixado para conversar com ela; mostrava como a alabarda podia ficar apoiada sem cair.
+
+**Rias:**
+
+— Você percebe mais do que deixa parecer.
+
+**Slayer:**
+
+— Aprendi tarde.
+
+O Price parou de comer por um momento, mas não interferiu. A Rias também não fez outra pergunta. Só puxou uma cadeira para o Slayer. Ele olhou para ela, depois para a cadeira.
+
+**Slayer:**
+
+— Cinco minutos.
+
+**Rias:**
+
+— Claro.
+
+Ele sentou. A cadeira rangeu sob a armadura. O Price sentou ao lado. A Rias voltou para a mesa dos jovens, e o Slayer ficou ali, comendo enquanto o salão seguia vivo ao redor dele.
 
 ### O Kratos e o Slayer
 
@@ -29499,6 +35697,272 @@ O Issei estava do lado da Rias, perto da janela. A Koneko do outro lado. O Kiba,
 Às dez e quinze, as luzes do salão piscaram.
 
 E, de fora, da floresta, veio um uivo.
+
+### Um minuto antes
+
+O Price recebeu a confirmação do perímetro no comunicador. Nenhuma mudança. Nenhum movimento visível. Ainda assim, ele repetiu as posições uma última vez, voz baixa, para não chamar atenção dos convidados.
+
+**Price:**
+
+— Bravo, confirma leste.
+
+**Bravo:**
+
+— Leste livre.
+
+**Price:**
+
+— Charlie?
+
+**Charlie:**
+
+— Veículos prontos.
+
+**Price:**
+
+— Médico?
+
+**Asia, pelo canal:**
+
+— Pronta.
+
+O Slayer ouvia pelo comunicador, mas olhava para o salão. A Rias estava sorrindo para alguma coisa que Issei tinha dito. A Koneko tinha aceitado um doce da mesa. O Sona conversava com o Sirzechs. A vida seguia acontecendo, e ele não queria que as pessoas passassem a noite inteira olhando para as portas.
+
+O Kratos aproximou-se da escadaria. A mão dele pairava perto das correntes.
+
+**Kratos:**
+
+— Se ele vier, eu vou.
+
+**Slayer:**
+
+— Eu sei.
+
+**Kratos:**
+
+— Se ele trouxer o lobo, você fica com o lobo.
+
+**Slayer:**
+
+— Eu sei.
+
+**Kratos:**
+
+— Não deixe o Loki falar com você.
+
+O Slayer virou um pouco o capacete.
+
+**Slayer:**
+
+— Não planejava conversar.
+
+**Kratos:**
+
+— Bom.
+
+O Price ouviu e entrou no canal.
+
+**Price:**
+
+— E ninguém sai do plano por orgulho. Se aparecer uma abertura, vocês recuam e deixam a equipe limpar o salão.
+
+**Slayer:**
+
+— Entendido.
+
+**Kratos:**
+
+— Entendido.
+
+Do outro lado, Soap respirou fundo antes de responder. O Ghost deu dois toques no comunicador, confirmando que estava pronto. O Slayer observou cada um deles em suas posições.
+
+**Slayer:**
+
+— Obrigado.
+
+Houve um breve silêncio no canal. Price respondeu primeiro.
+
+**Price:**
+
+— Depois você paga o café.
+
+**Slayer:**
+
+— O Soap que fez.
+
+**Soap:**
+
+— E ficou uma tragédia.
+
+**Ghost:**
+
+— Ainda está na cozinha.
+
+**Slayer:**
+
+— Então ninguém paga.
+
+Uma risada curta atravessou o canal. O minuto passou. Depois, as luzes piscaram.
+
+### Um minuto antes
+
+O Price recebeu a confirmação do perímetro no comunicador. Nenhuma mudança. Nenhum movimento visível. Ainda assim, repetiu as posições uma última vez, voz baixa, para não chamar atenção dos convidados.
+
+**Price:**
+
+— Bravo, confirma leste.
+
+**Bravo:**
+
+— Leste livre.
+
+**Price:**
+
+— Charlie?
+
+**Charlie:**
+
+— Veículos prontos.
+
+**Price:**
+
+— Médico?
+
+**Asia, pelo canal:**
+
+— Pronta.
+
+O Slayer ouvia pelo comunicador, mas olhava para o salão. A Rias sorria para alguma coisa que Issei tinha dito. A Koneko aceitara um doce da mesa. A Sona conversava com Sirzechs. A vida seguia acontecendo, e ele não queria que as pessoas passassem a noite inteira olhando para as portas.
+
+O Kratos aproximou-se da escadaria. A mão dele pairava perto das correntes.
+
+**Kratos:**
+
+— Se ele vier, eu vou.
+
+**Slayer:**
+
+— Eu sei.
+
+**Kratos:**
+
+— Se trouxer o lobo, você fica com o lobo.
+
+**Slayer:**
+
+— Eu sei.
+
+**Kratos:**
+
+— Não deixe o Loki falar com você.
+
+O Slayer virou um pouco o capacete.
+
+**Slayer:**
+
+— Não planejava conversar.
+
+O Price entrou no canal.
+
+**Price:**
+
+— E ninguém sai do plano por orgulho. Se aparecer uma abertura, vocês recuam e deixam a equipe limpar o salão.
+
+**Slayer:**
+
+— Entendido.
+
+**Kratos:**
+
+— Entendido.
+
+O Soap respirou fundo antes de responder. O Ghost deu dois toques no comunicador, confirmando que estava pronto. O Slayer observou cada um deles em suas posições.
+
+**Slayer:**
+
+— Obrigado.
+
+Houve um breve silêncio no canal. Price respondeu primeiro.
+
+**Price:**
+
+— Depois você paga o café.
+
+**Slayer:**
+
+— O Soap que fez.
+
+**Soap:**
+
+— E ficou uma tragédia.
+
+**Ghost:**
+
+— Ainda está na cozinha.
+
+**Slayer:**
+
+— Então ninguém paga.
+
+Uma risada curta atravessou o canal. O minuto passou. Depois, as luzes piscaram.
+
+### O discurso que não foi feito
+
+O Sirzechs esperou o Slayer perto da escadaria antes de subir para o discurso. Tinha uma folha dobrada no bolso e a mão apoiada no corrimão.
+
+**Sirzechs:**
+
+— Eu escrevi um discurso sobre a paz entre as facções.
+
+**Slayer:**
+
+— E vai ler?
+
+**Sirzechs:**
+
+— Não sei. Parece pequeno demais para o que aconteceu nestes dias.
+
+**Slayer:**
+
+— Então fala do que viu.
+
+Sirzechs olhou para o salão. Para os criados carregando pratos, para os jovens tentando não derrubar as taças, para a Baluarte ocupando posições sem chamar atenção.
+
+**Sirzechs:**
+
+— Você acha que eles vão ouvir?
+
+**Slayer:**
+
+— Se for honesto, alguns vão.
+
+**Sirzechs:**
+
+— E os outros?
+
+**Slayer:**
+
+— Amanhã você tenta de novo.
+
+Sirzechs guardou a folha no bolso. Quando subiu, falou sem ler. Não fez promessas grandiosas. Agradeceu aos convidados e lembrou aos presentes que as alianças só valiam se fossem respeitadas quando ninguém estivesse olhando.
+
+O salão ouviu em silêncio. Ao terminar, o Sirzechs não recebeu uma salva de palmas imediata. Recebeu primeiro um aceno do Odin, depois outro de Sona, depois os aplausos dos jovens. O Slayer permaneceu junto à parede, mas ouviu até o fim.
+
+Price aproximou-se dele.
+
+**Price:**
+
+— Você deu um conselho político.
+
+**Slayer:**
+
+— Dei uma resposta.
+
+**Price:**
+
+— Às vezes é a mesma coisa.
+
+O Slayer voltou os olhos para as portas. O uivo ainda não tinha chegado, mas naquela noite ele não precisava fingir que estava sozinho na espera.
 
 <!-- fim do capítulo 57 -->
 
@@ -29786,6 +36250,324 @@ O Bumblebee, lá fora, na praça, depois de um tempo comprido, ligou o rádio. B
 
 E, devagar, como da primeira vez, como no refeitório, como sempre, a festa voltou.
 
+### O salão reaprende a respirar
+
+A música não apagou o que tinha acontecido. Só deu às pessoas alguma coisa para fazer com as mãos enquanto tentavam entender.
+
+O Price tomou a frente das portas internas. Não elevou a voz. Apontou para cada saída e confirmou com os guardas locais que os corredores estavam livres. O Sirzechs mandou os nobres que ainda tremiam sentar. A Grayfia organizou os criados para atender feridos e recolher os cacos. Azazel examinou quem tinha sido atingido pela onda de choque. A Asia ajudou sem perguntar se podia.
+
+O Slayer ficou ao lado da janela quebrada. Cada vez que alguém passava, ele conferia se a pessoa conseguia andar sozinha. Não tocava em ninguém. Só perguntava se precisava de ajuda.
+
+**Slayer:**
+
+— Consegue ficar em pé?
+
+Um criado assentiu, ainda segurando o braço machucado.
+
+**Slayer:**
+
+— A enfermaria fica à esquerda. O Ghost vai com você.
+
+**Criado:**
+
+— Eu não quero deixar minha irmã.
+
+O Slayer olhou para a jovem ao lado dele. Ela não estava ferida, mas tremia tanto que mal segurava o próprio xale.
+
+**Slayer:**
+
+— Ghost, os dois.
+
+**Ghost:**
+
+— Entendido.
+
+O soldado acompanhou os irmãos. O Slayer esperou até os dois passarem pela porta, então voltou a vigiar o salão.
+
+Do outro lado, Issei continuava de armadura. A Rias tinha as duas mãos nos ombros dele. A joia verde pulsava com a respiração de ambos.
+
+**Rias:**
+
+— Ise, acabou. Pode baixar.
+
+**Issei:**
+
+— O Slayer disse que a festa continua.
+
+**Rias:**
+
+— E a festa está continuando. Você pode respirar agora.
+
+O Issei olhou para o Slayer, como se precisasse ouvir dele também. O comandante fez um gesto curto com a cabeça.
+
+**Slayer:**
+
+— Bom trabalho. Desativa.
+
+O vermelho desapareceu. Issei ficou de joelhos, respirando com dificuldade. A Rias se abaixou com ele. A Asia chegou logo depois, examinou seus braços e perguntou se doía alguma coisa.
+
+**Issei:**
+
+— Só o orgulho.
+
+**Koneko:**
+
+— Esse já estava machucado antes.
+
+Ele soltou uma risada fraca. O som arrancou outra da Akeno, que ainda segurava a mão da Koneko. A tensão começou a ceder, não porque tivesse acabado, mas porque ninguém ali precisava carregá-la sozinho.
+
+O Kratos terminou de limpar as lâminas e viu a mesa que a Asia havia ocupado. Ela não estava mais lá. Havia deixado um prato de fruta ao lado dele. A última fatia roxa tinha um guardanapo dobrado por cima.
+
+Ele olhou para o prato por um longo momento. Depois guardou a fruta no bolso da túnica.
+
+### A pergunta de Odin
+
+Quando o salão ficou menos cheio, Odin desceu sem a lança. A Rossweisse veio alguns passos atrás. Ele não foi até o Sirzechs. Foi até o Slayer.
+
+**Odin:**
+
+— Você poderia ter matado os dois.
+
+**Slayer:**
+
+— Poderia.
+
+**Odin:**
+
+— Então por que deixou o lobo vivo?
+
+**Slayer:**
+
+— Porque ele não escolheu estar aqui.
+
+Odin olhou para o lugar onde o Fenrir tinha caído. A cortina improvisada balançava com o ar frio que entrava pelo buraco.
+
+**Odin:**
+
+— Ele é uma arma capaz de matar deuses.
+
+**Slayer:**
+
+— Ele é um animal assustado que foi usado como arma.
+
+**Odin:**
+
+— Você tem certeza disso?
+
+**Slayer:**
+
+— Não. Vou descobrir.
+
+A resposta pareceu irritar o velho. Ou talvez fosse só o cansaço aparecendo.
+
+**Odin:**
+
+— Você age como se tivesse tempo para descobrir as coisas.
+
+**Slayer:**
+
+— Aprendi que agir sem descobrir cobra mais caro.
+
+Odin não encontrou réplica. A Rossweisse olhou para o braço do Slayer, onde uma marca escura atravessava uma placa da armadura. Não era grave, mas a superfície tinha sido arranhada pelos dentes do Fenrir.
+
+**Rossweisse:**
+
+— Aquelas presas tocaram em você.
+
+**Slayer:**
+
+— Tocaram.
+
+**Rossweisse:**
+
+— E não aconteceu nada?
+
+**Slayer:**
+
+— Ainda não.
+
+Ela ficou pálida. O Slayer percebeu.
+
+**Slayer:**
+
+— Vou deixar o Azazel examinar a armadura.
+
+**Rossweisse:**
+
+— Obrigada.
+
+**Odin:**
+
+— Você costuma fazer o que pedem?
+
+**Slayer:**
+
+— Quando faz sentido.
+
+O velho soltou um riso curto, surpreso consigo mesmo. A conversa terminou ali. Não em amizade, ainda, mas sem ameaça.
+
+### As duas equipes
+
+No corredor de serviço, Price encontrou a equipe reunida. Ninguém estava ferido com gravidade. Soap tinha um corte na testa. O Arthur tinha levado um golpe no ombro ao segurar uma coluna. O Dante insistia que só tinha perdido o jantar.
+
+**Price:**
+
+— Relatório. Um de cada vez.
+
+O Soap contou as pessoas retiradas pelas portas laterais. O Ghost falou dos feridos. O Chief descreveu a rota que bloqueou para impedir os nobres de correrem de volta ao salão. A Rory confirmou que as crianças estavam com os responsáveis. Todos falaram. Até o Slayer ficou ouvindo sem interromper.
+
+Quando terminaram, Price voltou-se para os jovens da equipe Gremory, que estavam ali com a Rias.
+
+**Price:**
+
+— Vocês também. O que viram? O que funcionou? O que não funcionou?
+
+**Kiba:**
+
+— A porta norte congestionou quando as mesas viraram.
+
+**Xenovia:**
+
+— Eu devia ter ficado com a Asia. Ela estava atendendo os feridos sem proteção.
+
+**Asia:**
+
+— Eu estava bem.
+
+**Xenovia:**
+
+— Você estava no meio do salão.
+
+**Akeno:**
+
+— A saída pelo jardim ficou livre porque a Rory protegeu as crianças. Mas eu não sabia se devia ajudar os deuses ou tirar os convidados.
+
+**Price:**
+
+— Primeiro as pessoas que não podem se defender. Depois vocês perguntam onde são mais úteis.
+
+O Issei ergueu a mão, ainda sem a armadura.
+
+**Issei:**
+
+— Eu fiquei parado na frente da Rias. Não sei se fiz mais alguma coisa.
+
+**Slayer:**
+
+— Você cumpriu sua função.
+
+**Issei:**
+
+— Mas o lobo...
+
+**Slayer:**
+
+— Eu cuidei do lobo.
+
+Issei baixou a mão. O Price fechou o relatório.
+
+**Price:**
+
+— Isso não é uma avaliação para achar culpado. É para estarmos melhores na próxima vez.
+
+**Koneko:**
+
+— Vai ter próxima vez?
+
+**Price:**
+
+— Sempre existe uma próxima vez. A gente trabalha para que ela seja menos ruim.
+
+O Slayer ficou perto da porta, ouvindo. Quando todos começaram a se dispersar, chamou o Issei.
+
+**Slayer:**
+
+— Você não congelou.
+
+**Issei:**
+
+— Eu estava apavorado.
+
+**Slayer:**
+
+— Dá para estar com medo e fazer o que precisa.
+
+Issei olhou para a Rias. Ela apertou o braço dele.
+
+**Issei:**
+
+— Eu sei.
+
+**Slayer:**
+
+— Agora descansa.
+
+### A manhã depois
+
+Às quatro da manhã, o salão enfim ficou vazio. A equipe de limpeza trabalhava em silêncio e o Sirzechs ainda estava com a caneta na mão, relendo o documento que seria assinado quando todos estivessem prontos.
+
+O Slayer apareceu ao lado dele.
+
+**Sirzechs:**
+
+— Você devia dormir.
+
+**Slayer:**
+
+— Você também.
+
+**Sirzechs:**
+
+— Eu sou o anfitrião.
+
+**Slayer:**
+
+— Eu sou o comandante.
+
+Sirzechs sorriu, cansado.
+
+**Sirzechs:**
+
+— Então nenhum dos dois vai dormir.
+
+O Slayer aceitou a conclusão com um aceno. Sirzechs guardou a caneta.
+
+**Sirzechs:**
+
+— O papel ainda importa?
+
+**Slayer:**
+
+— Importa para quem vai precisar dele amanhã.
+
+**Sirzechs:**
+
+— E para você?
+
+**Slayer:**
+
+— Eu vou lembrar quem ficou na frente das crianças.
+
+Sirzechs deixou o papel sobre a mesa, sem assinar. Pela primeira vez naquela noite, pareceu respirar fundo.
+
+**Sirzechs:**
+
+— Obrigado por ter ficado.
+
+**Slayer:**
+
+— A Baluarte não abandona os convidados.
+
+**Sirzechs:**
+
+— Mesmo quando os convidados são deuses?
+
+**Slayer:**
+
+— Principalmente quando eles esquecem que também podem ter medo.
+
+Sirzechs olhou para a escadaria vazia. O Slayer se afastou antes que ele respondesse.
+
 <!-- fim do capítulo 58 -->
 
 ## Capítulo 59 — Uma cerveja
@@ -30019,6 +36801,598 @@ Lá no salão, o Soap gritou "truco!" e o nobre de monóculo gritou "seis!". A R
 — Uma cerveja.
 
 O barman pegou o terceiro copo.
+
+### A conversa que ficou para depois
+
+O Price encostou o copo no balcão, sem beber. Esperou o barman se afastar e então olhou para o Slayer.
+
+**Price:**
+
+— Você podia ter acabado com o Loki antes de ele chegar ao salão.
+
+**Slayer:**
+
+— Podia.
+
+**Price:**
+
+— Não vou perguntar por que não fez. Você já respondeu isso ao Odin.
+
+O Slayer girou o copo entre as luvas. A cerveja mal cobria o fundo.
+
+**Slayer:**
+
+— Eu queria ter certeza.
+
+**Price:**
+
+— Do quê?
+
+**Slayer:**
+
+— De quem estava controlando o lobo.
+
+O Ghost ficou quieto, mas inclinou a cabeça. O Price esperou que o Slayer continuasse.
+
+**Slayer:**
+
+— Se eu tivesse atacado na floresta, o Loki podia soltar o Fenrir no meio dos convidados. Se eu atacasse o Loki primeiro, podia perder o único que sabia parar o lobo.
+
+**Price:**
+
+— Você tomou uma decisão com pouca informação.
+
+**Slayer:**
+
+— Eu tomei uma decisão com a informação que tinha.
+
+O Price assentiu. Não havia elogio no gesto, só reconhecimento.
+
+**Ghost:**
+
+— A evacuação funcionou.
+
+**Slayer:**
+
+— Quase.
+
+**Ghost:**
+
+— Quase não conta como falha se todo mundo voltou andando.
+
+**Slayer:**
+
+— Conta para quem ficou no caminho.
+
+O Ghost aceitou a resposta. Ele sabia que não adiantava discutir com o comandante enquanto ainda estivesse revendo cada segundo.
+
+O Soap apareceu carregando uma bandeja com sanduíches pequenos. Colocou-a entre os três e puxou um banco.
+
+**Soap:**
+
+— O cozinheiro disse que isso é para quem não jantou.
+
+**Price:**
+
+— Então por que você trouxe para nós?
+
+**Soap:**
+
+— Porque vocês também não jantaram.
+
+**Ghost:**
+
+— Ele tem razão.
+
+O Price pegou um sanduíche. O Slayer não se mexeu.
+
+**Soap:**
+
+— Comandante, isso não é uma ordem. É comida.
+
+**Slayer:**
+
+— Eu entendi.
+
+**Soap:**
+
+— Ótimo. Então pega um.
+
+O Slayer pegou. O Soap pareceu satisfeito, como se tivesse conseguido uma vitória importante. O Price percebeu e deixou escapar um sorriso cansado.
+
+**Price:**
+
+— Você viu o Issei depois?
+
+**Slayer:**
+
+— A Rias está com ele.
+
+**Price:**
+
+— Não foi isso que perguntei.
+
+O Slayer ficou em silêncio. Depois olhou pela janela para o pátio escuro.
+
+**Slayer:**
+
+— Ele não fugiu.
+
+**Price:**
+
+— Não.
+
+**Slayer:**
+
+— Ainda está aprendendo quando avançar e quando ficar.
+
+**Price:**
+
+— Isso vale para muita gente.
+
+O Slayer terminou o sanduíche. O copo continuava quase cheio.
+
+### A visita de Issei
+
+Issei apareceu no bar pouco antes de o salão fechar. Estava de camiseta, com o cabelo bagunçado e uma manta nos ombros. A Rias vinha logo atrás, segurando duas canecas de chá.
+
+**Issei:**
+
+— Posso sentar?
+
+**Price:**
+
+— O banco é seu.
+
+O Issei sentou no espaço vazio entre o Price e o Slayer. A madeira gemeu. Ele olhou para a cerveja quase intacta.
+
+**Issei:**
+
+— Você não bebeu.
+
+**Slayer:**
+
+— Estou ocupado.
+
+**Issei:**
+
+— Fazendo o quê?
+
+**Slayer:**
+
+— Segurando.
+
+Issei olhou para Price, esperando uma explicação. Price apenas tomou um gole da própria cerveja.
+
+**Rias:**
+
+— Ele está tentando participar.
+
+**Issei:**
+
+— Então já está melhor do que o Kratos. Ele foi dormir sem dizer boa noite.
+
+**Ghost:**
+
+— O Kratos não diz boa noite.
+
+**Issei:**
+
+— Eu sei. Estou tentando ser otimista.
+
+A Rias entregou uma caneca ao Slayer. Ele aceitou e deixou o copo de cerveja no balcão.
+
+**Rias:**
+
+— Chá. A Asia pediu para levar.
+
+**Slayer:**
+
+— Obrigado.
+
+O Issei abriu a boca, fechou, depois tentou de novo.
+
+**Issei:**
+
+— Eu achei que ia travar quando o lobo pulou.
+
+**Slayer:**
+
+— Mas não travou.
+
+**Issei:**
+
+— Eu estava com medo.
+
+**Slayer:**
+
+— Isso não muda o que você fez.
+
+**Issei:**
+
+— Muda para mim.
+
+O Slayer virou o visor para ele. O Issei encarou o reflexo vermelho da armadura sem desviar.
+
+**Slayer:**
+
+— Então lembra disso também. Você teve medo e continuou protegendo a Rias.
+
+Issei respirou fundo. A Rias apertou o ombro dele.
+
+**Issei:**
+
+— Eu queria ter ajudado mais.
+
+**Slayer:**
+
+— Você não precisava fazer tudo.
+
+**Issei:**
+
+— Eu ainda não gosto dessa resposta.
+
+**Slayer:**
+
+— Não precisa gostar. Só precisa lembrar dela quando alguém tentar te convencer do contrário.
+
+O Issei assentiu. A Rias sorriu, mas havia lágrimas nos olhos dela. A conversa não durou muito depois disso. Eles falaram do treino, do jantar perdido e da aposta do Soap. Quando se levantaram, Issei deixou a manta no banco.
+
+**Slayer:**
+
+— Sua manta.
+
+**Issei:**
+
+— Fica para você. Está frio aqui.
+
+O Price ergueu uma sobrancelha. O Slayer pegou a manta e colocou sobre o encosto do banco.
+
+**Slayer:**
+
+— Vou devolver amanhã.
+
+**Issei:**
+
+— Então amanhã eu venho buscar.
+
+**Slayer:**
+
+— Combinado.
+
+### O fim da festa
+
+Quando o último convidado saiu, o barman apagou as luzes do balcão. O Price vestiu o casaco. O Ghost ficou de pé. O Slayer continuou sentado por mais alguns segundos, com a caneca vazia entre as mãos.
+
+**Price:**
+
+— Vamos.
+
+**Slayer:**
+
+— Já vou.
+
+**Price:**
+
+— Isso é novo.
+
+**Slayer:**
+
+— O quê?
+
+**Price:**
+
+— Você querer ficar mais um pouco.
+
+O Slayer deixou a caneca no balcão e se levantou.
+
+**Slayer:**
+
+— Eu disse que já vou.
+
+**Price:**
+
+— E eu ouvi.
+
+Saíram juntos pelo corredor. Na porta, o Price olhou para a nave suspensa no céu, para as luzes que continuavam acesas nos conveses.
+
+**Price:**
+
+— Amanhã a gente volta para casa.
+
+**Slayer:**
+
+— Amanhã.
+
+**Price:**
+
+— E depois?
+
+O Slayer olhou para a cidade, que começava a clarear sob o céu cinzento.
+
+**Slayer:**
+
+— Depois a gente vê.
+
+O Price aceitou. Por ora, aquilo bastava.
+
+### Kratos e a fruta guardada
+
+O Kratos não foi para os alojamentos. Encontrou um pátio pequeno atrás da cozinha, onde uma fonte corria sem fazer barulho. Sentou no banco de pedra e tirou a fruta que tinha guardado no bolso.
+
+A Asia estava saindo da cozinha com uma bandeja vazia. Viu-o e parou.
+
+**Asia:**
+
+— Eu pensei que o senhor já tivesse ido.
+
+**Kratos:**
+
+— Ainda não.
+
+Ela apontou para a fruta.
+
+**Asia:**
+
+— Não gostou?
+
+**Kratos:**
+
+— Guardei.
+
+**Asia:**
+
+— Para depois?
+
+Ele assentiu. A Asia sentou no outro extremo do banco, deixando uma distância respeitosa entre os dois.
+
+**Asia:**
+
+— O senhor ficou com raiva do Loki?
+
+**Kratos:**
+
+— Sim.
+
+**Asia:**
+
+— E agora?
+
+**Kratos:**
+
+— Ainda estou.
+
+Ela olhou para as próprias mãos.
+
+**Asia:**
+
+— Eu tive medo quando o senhor começou a bater nele.
+
+**Kratos:**
+
+— Eu sei.
+
+**Asia:**
+
+— Mas depois fiquei pensando que ninguém mais podia fazer aquilo parar.
+
+Kratos fechou a mão em torno da fruta. A casca roxa cedeu um pouco.
+
+**Kratos:**
+
+— Havia outras maneiras.
+
+**Asia:**
+
+— O senhor escolheu essa.
+
+Ele não contestou. A Asia não tentou absolvê-lo, nem o condenar. Só ficou ali, dividindo o silêncio.
+
+**Kratos:**
+
+— Você não deveria ter se sentado comigo no salão.
+
+**Asia:**
+
+— Talvez. Mas eu quis.
+
+**Kratos:**
+
+— Por quê?
+
+**Asia:**
+
+— Porque o senhor estava sozinho.
+
+Kratos olhou para ela. A resposta não mudou. A simplicidade dela era mais difícil de enfrentar do que uma acusação.
+
+**Kratos:**
+
+— Obrigado.
+
+A Asia sorriu de leve e se levantou com a bandeja. Antes de voltar à cozinha, disse que deixaria água na mesa. Kratos ficou no banco até ela voltar, pôr a jarra e ir embora sem esperar agradecimento.
+
+### Sirzechs e Odin
+
+Na sala de reuniões, Sirzechs e Odin continuavam acordados. O documento da paz estava no centro da mesa. As assinaturas ainda não tinham sido recolhidas. Nenhum dos dois queria fingir que o ataque não tinha mudado a conversa.
+
+**Sirzechs:**
+
+— Se assinarmos agora, alguns vão dizer que cedemos por medo.
+
+**Odin:**
+
+— Se não assinarmos, outros dirão que Loki venceu mesmo morto.
+
+**Sirzechs:**
+
+— Ele queria que todos olhassem para os deuses como alvos.
+
+**Odin:**
+
+— Conseguiu por alguns minutos.
+
+Sirzechs passou o dedo sobre a borda do papel.
+
+**Sirzechs:**
+
+— E depois?
+
+**Odin:**
+
+— Depois uma equipe de outra realidade protegeu nossos filhos e nossos convidados. Não acho que isso seja uma vitória dele.
+
+Odin pegou a pena. A mão tremeu uma vez, mas a assinatura saiu firme.
+
+**Odin:**
+
+— Assino porque quero que o próximo encontro tenha uma mesa, não um campo de batalha.
+
+Sirzechs assinou em seguida. O documento não resolveu a desconfiança entre as facções. Mas, naquela noite, criou um compromisso que cada uma teria de explicar ao próprio povo.
+
+### A volta ao quarto
+
+Quando o Price chegou ao alojamento, o Soap dormia sentado numa cadeira. O Ghost tinha apagado a luz, mas deixara a porta aberta. O comandante tirou o chapéu e colocou-o sobre a mesa.
+
+O Slayer parou no corredor.
+
+**Price:**
+
+— Você não precisa ficar de guarda na porta.
+
+**Slayer:**
+
+— Eu sei.
+
+**Price:**
+
+— Vai entrar?
+
+O Slayer olhou para a sala. O Soap roncou. O Ghost não se mexeu. O Price esperou.
+
+**Slayer:**
+
+— Daqui a pouco.
+
+**Price:**
+
+— Certo.
+
+Price não fechou a porta. Deixou o espaço aberto, sem transformar aquilo numa obrigação. O Slayer ficou no corredor até a luz do amanhecer aparecer nas janelas.
+
+### O que fica depois
+
+Quando o corredor clareou, o Price abriu a porta. O Slayer continuava ali, em pé, com a manta dobrada no braço.
+
+**Price:**
+
+— Você ficou a noite inteira?
+
+**Slayer:**
+
+— Não.
+
+**Price:**
+
+— Não?
+
+**Slayer:**
+
+— Fiquei até amanhecer.
+
+O Price soltou um suspiro que quase virou riso. Pegou a manta e colocou no ombro do Slayer, embora ela mal cobrisse uma placa da armadura.
+
+**Price:**
+
+— Obrigado por ficar por perto.
+
+**Slayer:**
+
+— Você também.
+
+Dentro do quarto, Soap acordou com a conversa e levantou a cabeça.
+
+**Soap:**
+
+— Já é manhã?
+
+**Ghost:**
+
+— Não. A gente só trocou o céu.
+
+Soap sentou, confuso, e depois percebeu a piada. O riso dele acordou o resto da sala. O Price entrou para cobrar que todos tomassem café antes da reunião com Sirzechs.
+
+O Slayer ficou à porta por mais um instante. Dessa vez, não saiu quando a conversa começou. Entrou, puxou uma cadeira e ouviu Soap reclamar do café do palácio. Quando o cozinheiro perguntou se alguém queria repetir, o Slayer ergueu a caneca.
+
+**Slayer:**
+
+— Eu quero.
+
+O Price olhou para ele, surpreso. O Slayer tomou um gole. O café era ruim. Ainda assim, bebeu até o fim.
+
+### O bilhete da Asia
+
+Antes de a equipe deixar o palácio, Asia entregou ao Price um bilhete para Kratos. Era curto: agradecia por ter aceitado a companhia dela e dizia que esperava que a fruta estivesse boa. O Price encontrou Kratos no pátio e entregou o papel.
+
+Kratos leu duas vezes. Depois dobrou o bilhete com cuidado e guardou junto das lâminas, onde não pudesse se perder.
+
+**Price:**
+
+— Vai responder?
+
+**Kratos:**
+
+— Quando encontrar as palavras.
+
+Price assentiu. Não apressou. Naquela manhã, ninguém precisava transformar cada gesto em uma promessa grande. Às vezes bastava guardar um bilhete e lembrar de responder.
+
+### A resposta de Kratos
+
+Na rampa de embarque, Kratos encontrou Asia antes de ela voltar ao castelo. Ela estava acompanhada por Koneko e segurava uma pequena caixa de frutas.
+
+**Asia:**
+
+— Eu trouxe mais algumas. Para a viagem.
+
+Kratos olhou para a caixa e depois para ela.
+
+**Kratos:**
+
+— Obrigado.
+
+**Asia:**
+
+— O Price disse que o senhor ainda não tinha respondido meu bilhete.
+
+Kratos lançou ao capitão um olhar severo. Price ergueu as mãos, inocente.
+
+**Price:**
+
+— Eu só entreguei a mensagem.
+
+Kratos virou-se de novo para Asia.
+
+**Kratos:**
+
+— Eu não sou bom com palavras.
+
+**Asia:**
+
+— Não precisa ser.
+
+Ele aceitou a caixa. Fez uma pausa, como se estivesse escolhendo uma frase entre muitas que não sabia usar.
+
+**Kratos:**
+
+— A fruta estava boa. A companhia também.
+
+Asia sorriu. Koneko observou em silêncio, satisfeita com a resposta.
+
+**Asia:**
+
+— Então fico feliz.
+
+Kratos assentiu uma vez e subiu a rampa. Não houve abraço nem promessa de retorno. Ainda assim, quando a porta começou a fechar, ele ergueu a mão num cumprimento. A Asia respondeu do pátio.
 
 <!-- fim do capítulo 59 -->
 
@@ -30287,5 +37661,591 @@ E acenou. Uma vez.
 Ninguém lá embaixo conseguia ver a janela daquela distância.
 
 Mas o Issei, no degrau, acenou de volta.
+
+O Price esperou até o jardim esvaziar. Depois chamou o Slayer pelo comunicador e avisou que a equipe estava pronta para partir. A resposta veio clara, sem ruído:
+
+**Slayer:**
+
+— Recebido. Vamos para casa.
+
+Rias ainda estava no jardim quando a nave começou a se afastar. Issei ficou ao lado dela, olhando as luzes diminuírem.
+
+**Issei:**
+
+— Você acha que eles voltam?
+
+**Rias:**
+
+— Acho que agora sabem o caminho.
+
+Ela segurou a mão dele. No alto, a Infinity virou um ponto luminoso e desapareceu entre as nuvens.
+
+### O registro da noite
+
+Shockwave pediu autorização para enviar os registros do incidente ao conselho do Submundo. A resposta demorou até o fim da tarde. O Sirzechs queria que as famílias recebessem primeiro uma explicação direta, sem versões inventadas circulando junto com os boatos.
+
+O comandante reuniu Rias, Sona, Azazel, Price e Slayer numa sala de comunicação da Infinity. Na tela, Shockwave projetou o mapa do palácio com as rotas de evacuação marcadas em azul.
+
+**Shockwave:**
+
+— A maior concentração de pessoas ocorreu no corredor norte. O bloqueio improvisado reduziu o risco de esmagamento, mas atrasou a saída de sete convidados.
+
+**Price:**
+
+— A gente muda a posição das mesas na próxima cerimônia.
+
+**Sona:**
+
+— Eu posso revisar a planta com os funcionários do palácio.
+
+**Rias:**
+
+— E avisar os jovens sobre as rotas antes do evento começar.
+
+**Slayer:**
+
+— Boa ideia. Eles não precisam esperar um ataque para saber por onde sair.
+
+Azazel cruzou os braços.
+
+**Azazel:**
+
+— E sobre o Fenrir? Se o conselho souber que ele foi levado, vão exigir que seja devolvido.
+
+**Slayer:**
+
+— Então vão perguntar primeiro se ele está seguro.
+
+**Azazel:**
+
+— Você conhece conselhos melhor do que eu?
+
+**Slayer:**
+
+— Não. Conheço gente que chama posse de responsabilidade.
+
+Rias observou o mapa. Os pontos de evacuação tinham sido criados pela equipe e pelos próprios jovens. O trabalho conjunto aparecia como uma rede, não como uma linha de comando única.
+
+**Rias:**
+
+— Eu quero que isso entre no relatório. O Issei ficou comigo, mas a Koneko protegeu a Asia, o Kiba orientou os convidados e a Akeno ajudou a manter a saída livre.
+
+**Price:**
+
+— Vai entrar.
+
+**Sona:**
+
+— E os criados. Eles conheciam atalhos que não estavam na planta.
+
+**Slayer:**
+
+— Inclui os nomes deles.
+
+Shockwave anotou a instrução. Sirzechs, que acompanhava a conversa por comunicação, confirmou que os funcionários seriam reconhecidos publicamente.
+
+### A visita ao pátio
+
+Ao anoitecer, Issei voltou ao pátio. Dessa vez, não veio sozinho. Sairaorg e Kiba o acompanhavam. O Titus havia colocado três alvos novos na área de treino e explicou que eles fariam uma sequência defensiva, sem disputa de força.
+
+**Titus:**
+
+— A ideia é proteger o espaço, não vencer os outros.
+
+**Sairaorg:**
+
+— Entendido.
+
+**Issei:**
+
+— E se eu vencer protegendo?
+
+**Titus:**
+
+— Então você vai ter entendido a ideia.
+
+O Slayer observava do lado de fora do círculo. Não corrigiu a postura de Issei até ele pedir.
+
+**Issei:**
+
+— Pode me mostrar como posicionar o pé?
+
+O Slayer entrou no círculo e demonstrou uma base simples, sem golpear. Issei repetiu. Na primeira tentativa, perdeu equilíbrio. Na segunda, segurou a posição.
+
+**Slayer:**
+
+— Melhor.
+
+**Issei:**
+
+— Isso foi elogio também?
+
+**Slayer:**
+
+— Foi.
+
+**Issei:**
+
+— Hoje estou colecionando.
+
+**Kiba:**
+
+— Não deixa subir à cabeça.
+
+O treino seguiu por meia hora. Sairaorg foi o primeiro a errar, e riu de si mesmo. Issei errou depois, e Kiba o ajudou a levantar. Ninguém tentou transformar a prática numa luta de exibição.
+
+Quando terminaram, Rias chegou com água. Entregou uma garrafa a cada um e ficou ao lado do Slayer.
+
+**Rias:**
+
+— Ele parece mais tranquilo.
+
+**Slayer:**
+
+— Está cansado.
+
+**Rias:**
+
+— Não foi isso que eu quis dizer.
+
+O Slayer olhou para Issei conversando com Sairaorg.
+
+**Slayer:**
+
+— Eu sei.
+
+**Rias:**
+
+— Você vai sentir falta deles quando voltarem?
+
+O comandante demorou para responder.
+
+**Slayer:**
+
+— A equipe vai.
+
+**Rias:**
+
+— E você?
+
+**Slayer:**
+
+— Eu também.
+
+Rias aceitou a resposta sem brincar com ela. Às vezes, uma frase curta era bastante.
+
+### Uma porta aberta
+
+Sirzechs apareceu com a carta de agradecimento assinada e uma segunda folha: um convite para que representantes da Baluarte visitassem o Submundo quando quisessem. Sem agenda oficial, sem negociação obrigatória, sem cerimônia.
+
+**Sirzechs:**
+
+— Não precisa responder agora.
+
+**Price:**
+
+— Isso é sábio.
+
+**Sirzechs:**
+
+— Depois de cinco noites com vocês, aprendi a não colocar tudo numa reunião.
+
+**Soap:**
+
+— Aprendeu rápido.
+
+**Grayfia:**
+
+— Sirzechs-sama, não incentive.
+
+O Sirzechs riu e entregou o convite ao Price. O Price leu e guardou no bolso.
+
+**Price:**
+
+— Vamos considerar.
+
+**Sirzechs:**
+
+— Já é suficiente.
+
+O Slayer estava perto, ouvindo a conversa. Sirzechs se voltou para ele.
+
+**Sirzechs:**
+
+— Você também é bem-vindo.
+
+**Slayer:**
+
+— Eu sei.
+
+**Sirzechs:**
+
+— Isso não foi uma resposta.
+
+**Slayer:**
+
+— Eu vou pensar.
+
+**Sirzechs:**
+
+— Também serve.
+
+Quando os anfitriões partiram, o Price cutucou o ombro da armadura.
+
+**Price:**
+
+— Você fez amigos.
+
+**Slayer:**
+
+— Fizemos aliados.
+
+**Price:**
+
+— Pode ser as duas coisas.
+
+O Slayer não respondeu, mas não saiu da sala. Ficou com a equipe até a última luz do Submundo desaparecer atrás do horizonte.
+
+### O próximo destino
+
+Naquela noite, a rota de retorno apareceu no painel principal. A Infinity se preparava para deixar o Submundo ao amanhecer. Os sistemas estavam verificados, as equipes reunidas, os convidados acomodados.
+
+O Slayer chamou Hajime, Shockwave e Price à ponte.
+
+**Slayer:**
+
+— Confirmem a rota para a Terra.
+
+**Hajime:**
+
+— Confirmada.
+
+**Shockwave:**
+
+— Comunicações e navegação estáveis.
+
+**Price:**
+
+— Equipes prontas.
+
+O Slayer ficou olhando para o mapa. No registro, o próximo ponto era o bairro humano onde a nave costumava se esconder. A equipe regressaria ao mundo conhecido. Pelo menos por alguns dias.
+
+**Hajime:**
+
+— Alguma coisa mais, comandante?
+
+**Slayer:**
+
+— Não. Amanhã a gente vai para casa.
+
+**Price:**
+
+— E descansa?
+
+**Slayer:**
+
+— Se deixarem.
+
+**Price:**
+
+— Eu vou cobrar.
+
+Lá embaixo, o Issei levantou a mão uma última vez. O Slayer acenou de volta. Desta vez, com o braço inteiro.
+
+### A carta de Sirzechs
+
+Depois que os jovens foram embora, Sirzechs pediu para subir até a ponte. Não levou guardas, nem a Grayfia. Levava apenas uma folha dobrada e uma expressão de quem tinha passado a manhã respondendo às mesmas perguntas.
+
+O Hajime viu o círculo de transporte abrir e tirou os pés do painel.
+
+**Hajime:**
+
+— A ponte está aberta para convidados, desde que não apertem nada.
+
+**Sirzechs:**
+
+— Não pretendo apertar nada.
+
+**Hajime:**
+
+— Todo mundo diz isso.
+
+O Slayer fez um sinal para deixá-lo passar. Sirzechs subiu até a janela, observou o Submundo por alguns segundos e entregou a folha.
+
+**Sirzechs:**
+
+— É o agradecimento oficial. Eu escrevi três versões e joguei as três fora.
+
+**Slayer:**
+
+— Então por que trouxe essa?
+
+**Sirzechs:**
+
+— Porque a Grayfia disse que eu devia parar de tentar fazer um discurso e escrever uma carta.
+
+O Slayer abriu a folha. Havia poucas linhas, escritas à mão. Agradeciam à equipe por proteger os convidados e ofereciam ajuda futura, sem condições ou exigências.
+
+**Slayer:**
+
+— Vou guardar.
+
+**Sirzechs:**
+
+— Achei que você talvez dissesse que não precisa.
+
+**Slayer:**
+
+— Não preciso. Ainda assim, vou guardar.
+
+Sirzechs olhou para a manta de Issei, dobrada no banco perto da janela.
+
+**Sirzechs:**
+
+— Ele deixou isso aqui?
+
+**Slayer:**
+
+— Deixou.
+
+**Sirzechs:**
+
+— Parece que vocês estão ficando amigos.
+
+**Slayer:**
+
+— Ele está aprendendo.
+
+**Sirzechs:**
+
+— E você?
+
+O Slayer não respondeu. O V virou uma página do livro no degrau. O Hajime retomou o painel, embora continuasse ouvindo.
+
+**Sirzechs:**
+
+— Quando vocês voltarem, a Rias vai sentir falta deles.
+
+**Slayer:**
+
+— Eles podem visitar.
+
+**Sirzechs:**
+
+— Isso é um convite?
+
+**Slayer:**
+
+— É uma possibilidade.
+
+**Sirzechs:**
+
+— Vou aceitar como convite.
+
+O Slayer guardou a carta no compartimento interno da armadura. Sirzechs agradeceu sem insistir e voltou para o círculo de transporte.
+
+### Preparativos de partida
+
+Ao cair da tarde, a Infinity começou a recolher as equipes de apoio. Os Jaegers foram presos nas baias; os aviões voltaram aos hangares. Os veículos terrestres foram conferidos duas vezes. Ninguém queria deixar equipamento para trás no Submundo.
+
+O Pentecost passou pelos pilotos da MIKE. Conferiu os assentos, ouviu cada resposta e pediu para todos descansarem antes da partida. O Itami guardou o mangá na mochila, mas a Rory ficou no pátio até o portal da Terra Oca se fechar.
+
+**Itami:**
+
+— Você vem?
+
+**Rory:**
+
+— Já vou.
+
+**Itami:**
+
+— Você disse isso há uma hora.
+
+**Rory:**
+
+— E ainda é verdade.
+
+Ele esperou com ela. Não perguntou o que ela estava pensando.
+
+Na oficina, Soap tentava convencer os mecânicos de que podia dirigir o carro até a nave. O carro não tinha autorização de voo, nem espaço na baia, nem rodas preparadas para uma rampa de carga.
+
+**Soap:**
+
+— É só uma volta.
+
+**Mecânica:**
+
+— A gente está numa nave.
+
+**Soap:**
+
+— Exatamente. Uma volta grande.
+
+O Price apareceu na porta.
+
+**Price:**
+
+— O carro fica.
+
+**Soap:**
+
+— Eu sabia que o senhor ia dizer isso.
+
+**Price:**
+
+— Então por que perguntou?
+
+**Soap:**
+
+— Esperança.
+
+O Dante passou atrás deles com uma caixa de peças que ninguém lembrava de ter pedido. A mecânica apontou para a saída e ele deixou a caixa no lugar.
+
+Na ponte, Shockwave apresentava os dados da rota. Hajime confirmou as coordenadas da volta. O Slayer ouviu tudo em silêncio e fez perguntas sobre o tempo de viagem, os portais e as comunicações com o palácio.
+
+**Shockwave:**
+
+— A nave pode partir ao amanhecer.
+
+**Slayer:**
+
+— E o Fenrir?
+
+**Shockwave:**
+
+— O G-Man confirmou que está contido. Nenhuma tentativa de fuga foi registrada.
+
+**Slayer:**
+
+— Nenhuma tentativa ou nenhuma fuga?
+
+**Shockwave:**
+
+— Nenhuma fuga. Não posso confirmar a intenção do animal.
+
+**Slayer:**
+
+— Continue observando. Sem provocá-lo.
+
+**Shockwave:**
+
+— Entendido.
+
+**Hajime:**
+
+— E se ele acordar?
+
+**Slayer:**
+
+— A gente conversa antes de atirar.
+
+O Hajime olhou para ele, procurando ironia. Não encontrou.
+
+**Hajime:**
+
+— Certo.
+
+### O último encontro
+
+Na manhã seguinte, a Rias, o Issei e os outros foram ao pátio acompanhar a partida. Sirzechs e Grayfia também estavam lá. A equipe Baluarte formou uma linha sem formalidade; alguns acenavam, outros carregavam caixas até o transporte.
+
+Issei se aproximou do Slayer com a manta dobrada nos braços.
+
+**Issei:**
+
+— Eu vim buscar.
+
+**Slayer:**
+
+— Você podia ficar com ela.
+
+**Issei:**
+
+— Prometi que vinha.
+
+O Slayer pegou a manta e devolveu. Issei guardou debaixo do braço.
+
+**Issei:**
+
+— Quando vai ser o treino com o lobo?
+
+**Slayer:**
+
+— Quando você estiver pronto.
+
+**Issei:**
+
+— E como eu vou saber?
+
+**Slayer:**
+
+— Eu aviso quando você não estiver.
+
+Issei riu, mas a Rias pareceu menos convencida.
+
+**Rias:**
+
+— Isso não é exatamente tranquilizador.
+
+**Slayer:**
+
+— Não era para ser.
+
+**Rias:**
+
+— Pelo menos você está sendo honesto.
+
+O Price chamou da rampa. A equipe tinha embarcado. O Slayer virou para a Rias.
+
+**Slayer:**
+
+— Cuida deles.
+
+**Rias:**
+
+— Eu cuido. Mas eles também cuidam de mim.
+
+**Slayer:**
+
+— Eu sei.
+
+Ela estendeu a mão. O Slayer olhou para ela por um instante antes de apertá-la com cuidado, para não esmagar os dedos.
+
+**Rias:**
+
+— Obrigada por nos receber.
+
+**Slayer:**
+
+— Vocês foram bons convidados.
+
+**Rias:**
+
+— Isso foi um elogio?
+
+**Slayer:**
+
+— Foi.
+
+**Rias:**
+
+— Vou guardar também.
+
+O Issei ergueu a mão para um cumprimento. O Slayer respondeu com um gesto curto. A rampa se fechou. Quando a Infinity começou a subir, os jovens permaneceram no pátio até a nave desaparecer nas nuvens.
+
+No alto, o Hajime ajustou o curso. O Price chegou à ponte e ficou ao lado do Slayer.
+
+**Price:**
+
+— Voltando para casa.
+
+**Slayer:**
+
+— Por enquanto.
+
+O comandante olhou para o horizonte. A carta de Sirzechs estava guardada dentro da armadura, junto com o registro das perguntas dos jovens e o bilhete amassado que Issei tinha deixado no banco.
+
+O Submundo ficava para trás. A amizade, as promessas e os problemas não.
 
 <!-- fim do capítulo 60 -->
