@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 7.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 7.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -528,6 +528,15 @@ flowchart TD
  TO6 --> CM10[Cidade Militar: complexo subterrâneo]
  TO6 --> DAQ10[Dique Alpha: mar interno e infraestrutura naval]
  TO6 --> SRL10[Setor Residencial e Logístico: metrópole subterrânea]
+ TO6 --> BCE10[Base Ceifadora: centro de comando; relação com Nexus pendente]
+ TO6 --> B010[Bunker 0: refúgio emergencial declarado]
+ B010 --> MOD10[Cidades modulares: capacidade planejada declarada de 2 bilhões]
+ B --- SMC10[Sistema de Mundos Convergentes: não implica soberania]
+ SMC10 --- CY10[Cybertron restaurada]
+ SMC10 --- RS10[Reino das Sombras]
+ SMC10 --- MD10[Mundo das Divindades]
+ SMC10 --- GATE10[Região Especial de Gate]
+ GATE10 --- GIN10[Portal de Ginza em Tóquio]
  SRL10 --> JH10[Jardins hidropônicos]
  SRL10 --> CRD10[Centro de Redistribuição: correspondência e suprimentos]
  SRL10 --> PCV10[Pátios comunitários e moradias]
@@ -698,7 +707,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 6.3
+## 14. Diagrama de comando das equipes — versão 6.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -826,6 +835,11 @@ flowchart TD
  S --- TRI10[Aliança dos três líderes: objetivos comuns, não subordinação cap 31]
  TRI10 --- EMP10
  TRI10 --- OPBV9
+ TRI10 --- CUPOP10[Conselho dos Últimos: denominação popular, não órgão formal]
+ CUPOP10 --- KR10
+ VINT8 --- PUB10[Filtragem de perguntas públicas cap 33]
+ RIN8 --- AGUA10[Artoria e Shirou: preservação das fontes segundo Rin]
+ MEC9 --- TOK10[Proteção de Tóquio cap 35; comando permanente pendente]
  BRAV6 --- CIV10[Colaboração comunitária com civis cap 31]
  BRAV6 --- FOR6
  CHAR9 --- RB10[Raleigh Becket: entrevista via rádio Charlie; filiação não comprovada]
@@ -1246,3 +1260,7 @@ Continuação cap 29 e parte cap 30. Entrevista de Cassandra Vance, GNN, questio
 ### Arco 10 — sétima passagem (linhas 1081–1260)
 
 Final cap 30, cap 31 e parte cap 32. Dique Alpha conecta mar interno e instalações; Godzilla repousa no local. Setor Residencial e Logístico é metrópole com moradias, jardins hidropônicos, cientistas, engenheiros e famílias; centro de redistribuição recebe correspondência e suprimentos segundo Slayer. Civis colaboram com Bravo em manutenção utilitária. Chief declara voluntariado e permissão de visitas familiares, sem auditoria independente. Slayer explicita aliança com Imperador e Optimus por objetivos comuns, não obediência pessoal. Raleigh relata história dos Precursores via rádio Charlie, sem comprovar filiação. Ilene descreve reconhecimento mútuo entre Godzilla e Slayer, não contrato formal. Shockwave afirma evolução do Drift mantendo importância humana, sem validar métricas. Optimus descreve destinos diversos dos Decepticons; condições jurídicas e voluntariedade não verificadas. Pergunta sobre Monarch mistura 2084 e 2025, cronologia pendente. Ford explicitamente Bravo relata programas habitacionais e médicos para famílias de Hong Kong; alcance não verificado. Shockwave afirma reaproveitamento de tecnologia Apex para computação. Abismo de Contenção confirmado, Megatron sob custódia; tratamento e questões éticas permanecem pendentes. Optimus Bayverse explicitamente identificado cap 32, demonstra ressentimento ligado à antiga amizade com Megatronus e à história de Cybertron; não generalizar para todas as variantes. Cassandra passa de questionamento institucional a confronto verbal com Megatron. Para evento: pavilhão residencial e cultural, jardins, logística de correspondência, memória de Hong Kong e assistência civil, diálogo independente entre líderes; preservar privacidade e participação voluntária. Diagramas mestre 7.0 e comando 6.3. Próxima linha 1261. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — oitava passagem (linhas 1261–1440)
+
+Final cap 32, caps 33–34 e parte 35. Conselho dos Últimos é denominação popular nas redes, não órgão formal; Kratos demonstra reflexão sobre proteção e perdas, Optimus carrega responsabilidade pelo povo, Slayer rejeita adoração e associa sua missão à perda do lar. Não tratar isolamento ou sofrimento como virtudes necessárias. Base Ceifadora é centro de comando e ponto de retorno da entrevista; equivalência com Nexus pendente. Chief declara Bunker 0 e capacidade planejada de cidades modulares para 2 bilhões, não ocupação existente. Rin atribui a Artoria e Shirou preservação das fontes por purificação ficcional. V filtra perguntas públicas, Ghost reconfirmado ALFA, Price acompanha imprensa, Charlie realiza transporte. Cap 34 mostra manifestação pública favorável e origem do apelido Último Bastião, não comprova unanimidade. Cap 35 reúne Cybertron restaurada, Reino das Sombras, Mundo das Divindades e mundo de Gate em Sistema de Mundos Convergentes; não inferir soberania Baluarte. Portal de Ginza em Tóquio, Divisão Mecanizada protege cidade, comandante não identificado. Ilene situa encontro Godzilla/Slayer em 2101, intervalo de quatro anos e ano 2106 não plenamente conciliados. Para evento: memória pública, pavilhões culturais dos mundos, preservação da água, participação da imprensa e manifestações cívicas voluntárias. Diagramas mestre 7.1 e comando 6.4. Próxima linha 1441. Nenhum original ou configuração Vercel alterado.
