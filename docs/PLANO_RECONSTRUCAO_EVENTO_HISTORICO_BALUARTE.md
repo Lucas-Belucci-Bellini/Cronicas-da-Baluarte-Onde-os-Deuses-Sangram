@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 2.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 2.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -347,7 +347,11 @@ flowchart TD
  M --> CW[Capital Wasteland: Setor de Resposta 0-4]
  CW --> OBS[Observatório: base provisória]
  CW --> IA[Irmandade de Aço: contato e cooperação circunstancial]
- CW --> RR[Raven Rock: instalação Enclave / LexCorp]
+ CW --> RR[Raven Rock: Base de Resposta Multiversal 01, cap 8]
+ RR --> LAB[Oficina: Gordon Freeman e Ratchet]
+ M --> NV[New Vegas: autoridade de Sr. House]
+ NV --> LK[Lucky 38]
+ D --> BR[Brainiac: antagonista identificado]
  D --> GM[G-Man: vínculo indefinido]
  D --> GF[Gordon Freeman: colaboração observada]
  T --> SAT[Mapeamento orbital: UAC / PPDC / Arasaka]
@@ -404,7 +408,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 1.3
+## 14. Diagrama de comando das equipes — versão 1.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -438,6 +442,11 @@ flowchart TD
  L --> WW[Mulher Maravilha: integrante]
  B --- AUT[Autobots]
  AUT --> OPT[Optimus Prime: líder]
+ AUT --> IR[Ironhide]
+ AUT --> BB[Bumblebee]
+ AUT --> RAT[Ratchet]
+ B --> RRC[Raven Rock: V recebe comando no cap 7; duração a verificar]
+ RRC --> LAB4[Gordon Freeman e Ratchet: colaboração técnica]
  B --- DMC[Grupo Dante / Vergil / Nero: liderança não confirmada]
  B --- OD[ODST: comandante não identificado]
  B --- BT4[Jack Cooper e BT-7274: dupla piloto-Titã]
@@ -460,3 +469,7 @@ Capítulos 1–2 e início do 3. Capital Wasteland recebe designação Setor de 
 ### Arco 04 — segunda passagem (linhas 181–360)
 
 Continuação do capítulo 3, capítulos 4–5 e parte do 6. Superman é explicitamente apresentado liderando a Liga da Justiça original; Batman exerce coordenação circunstancial. Optimus lidera Autobots e prioriza civis. Dante, Vergil e Nero aparecem juntos, sem liderança formal confirmada. Gordon Freeman comunica-se sobretudo por gestos; G-Man é enigmático e seu vínculo permanece indefinido. Jack Cooper e BT cooperam com os demais; ODST presente, comandante não identificado. Lyons mantém autoridade local. Raven Rock é instalação associada à Enclave e LexCorp; situação final pendente. A narrativa menciona atividades remanescentes de Luthor após seu exílio no arco 03: distinguir legado de presença pessoal, a verificar. Aplicação ao evento: representantes das equipes, diálogos coerentes com personalidade, exposições culturais e tecnológicas. Diagramas mestre 2.0 e comando 1.3. Próxima linha 361. Nenhum original alterado.
+
+### Arco 04 — terceira passagem (linhas 361–540)
+
+Final do capítulo 6, capítulos 7–9 e parte do 10. Raven Rock passa de instalação Enclave/LexCorp a Base de Resposta Multiversal 01. Slayer atribui comando a V no capítulo 7, sem esclarecer duração; não confundir com seu cargo regional em Night City. UAC e Autobots colaboram na reconstrução; V e Rin integram sistemas fictícios, Gordon Freeman e Ratchet colaboram na oficina. Ironhide e Bumblebee identificados como Autobots. Brainiac surge como antagonista. Sr. House exerce autoridade em New Vegas, sem adesão confirmada à Baluarte. Luthor aparece por holograma e House relata contato anterior; relação temporal com exílio do arco 03 continua incerta. Para o evento: história da reconstrução de Raven Rock, reconhecimento de equipes técnicas e exposição estática de veículos fictícios, preservando lideranças próprias. Diagramas mestre 2.1 e comando 1.4. Próxima linha 541. Nenhum original alterado.
