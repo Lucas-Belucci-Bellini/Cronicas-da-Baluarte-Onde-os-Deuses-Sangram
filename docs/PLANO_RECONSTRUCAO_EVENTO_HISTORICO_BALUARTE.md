@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 2.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 2.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -354,7 +354,9 @@ flowchart TD
  BOS --> AB[Aeroporto de Boston: base estabelecida]
  BOS --> INST[Instituto: entregue à Irmandade e ao Sobrevivente no cap 20]
  INST --> SHA[Shaun: rejuvenescido, memórias preservadas]
- T --> ARK[Ark-Vanguard: programa de naves capitais anunciado]
+ T --> ARK[Ark-Vanguard: Frota Vanguard operacional no arco 05]
+ ARK --> HB[USC-Hellbreaker: nave principal, 5 km]
+ ARK --> EST[Estaleiro orbital acima da Fortaleza da Resposta]
  ARK --> HJ[Hangares para Jaegers: projeto]
  D --> CY[Cybertron: destino investigado]
  INST --> PAI[Shaun / Pai: autoridade observada]
@@ -422,7 +424,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 1.7
+## 14. Diagrama de comando das equipes — versão 1.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -457,6 +459,16 @@ flowchart TD
  AD4 --> SA4
  B --> AK4[Ark-Vanguard: iniciativa anunciada por Slayer]
  AK4 --- AUT
+ AK4 --> HB5[Hellbreaker: Slayer na cadeira de comando; capitão formal pendente]
+ AK4 --> PEN5[Stacker Pentecost: coordenação dos pilotos de Jaegers]
+ AK4 --> LOG5[Price e V: logística dos hangares]
+ AUT --> WFC5[Autobots WFC: grupo distinto]
+ WFC5 --> OP5[Optimus Prime WFC: líder]
+ WFC5 --> BW5[Bumblebee WFC]
+ WFC5 --> RW5[Ratchet WFC]
+ B --- DEC5[Decepticons WFC: organização externa]
+ DEC5 --> SS5[Starscream: controle temporário]
+ DEC5 --> MG5[Megatron: ausente]
  AK4 --- U
  SA4 --> LP[Lyon's Pride: esquadrão enviado]
  DA --> SV[Sobrevivente Único: recruta sob tutela]
@@ -515,3 +527,9 @@ Capítulo 20 concluído e capítulo 21. A narrativa esclarece que o Luthor exila
 ### Encerramento editorial do arco 04
 
 Confirmado fim do arquivo após capítulo 21: consulta às linhas 1081–1260 retornou conteúdo vazio. Revisão editorial concluída em seis passagens. Síntese: Raven Rock e Aeroporto de Boston, autoridade de Owyn e Sarah Lyons, liderança de Danse, responsabilidade compartilhada pelo Instituto, reunião de Shaun com seu pai, esclarecimento das duplicatas de Luthor e anúncio do Ark-Vanguard. Preservar autonomia dos líderes e distinguir projetos de ativos existentes. Pendências: comando naval, transição Azeroth/Cybertron e nomenclatura das bases. Progresso: 4/25 arcos revisados (16%). Próximo arquivo: 05-guerra-multiversal-o-renascimento-de-cybertron.md, linha 1. Diagramas 2.4 e 1.7 mantidos, sem novas informações canônicas nesta verificação. Nenhum original alterado.
+
+## 16. Diário de leitura — Arco 05: Guerra Multiversal — O Renascimento de Cybertron
+
+### Primeira passagem (linhas 1–180)
+
+Capítulos 1–3 e início do 4. Frota Vanguard operacional; USC-Hellbreaker, nave principal de 5 km, construída sob supervisão de Slayer, Master Chief e engenheiros PPDC, com contribuições tecnológicas UNSC, Imperium e Rin. Price e V coordenam logística dos hangares. Slayer ocupa cadeira de comando, mas capitão naval formal não identificado. Stacker Pentecost rejuvenescido coordena pilotos de Jaegers; Raleigh, Mako, Jake e Nate presentes. Distinguir Gipsy Avenger de Gipsy Danger e verificar classificação de clássicos. Optimus da saga identificado como Bayverse no cap 4, distinto do Optimus WFC; ambos lideram seus respectivos grupos. Bumblebee e Ratchet também possuem variantes. Ratchets demonstram especialidade médica e pragmatismo. Starscream WFC exerce controle temporário dos Decepticons; Megatron ausente, Soundwave e Shockwave citados como leais. Luthor muda de realidade; destino final pendente. Para evento: galeria da Frota Vanguard, maquete da Hellbreaker, homenagem aos pilotos e engenheiros, identificação explícita das variantes de personagens. Não confundir Hellbreaker com Infinity. Diagramas mestre 2.5 e comando 1.8. Próxima linha 181. Nenhum original alterado.
