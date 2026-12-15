@@ -230,3 +230,13 @@ Final do capítulo 11 e capítulos 12–19. Gottlieb e Liwen colaboram decisivam
 Aplicação: propor uma galeria histórica PPDC–CDM, homenagens aos colaboradores científicos e às equipes internacionais, apresentações de engenharia lideradas pela nova geração e uma área de recepção de delegações. O evento deve mostrar a evolução institucional, não apenas o tamanho das atrações. Usar a denominação adequada à época do evento, a confirmar nos arcos posteriores. Não presumir a disponibilidade de Newton ou de Slayer em qualquer momento da cronologia.
 
 Estado: arco 02 concluído editorialmente, capítulos 1–19 consultados em quatro passagens consecutivas. Total: 2/25 arcos revisados editorialmente (8%). Próximo: arco 03. Nenhum arquivo original alterado.
+
+## 12. Diário de leitura — Arco 03: A Guerra do Graal
+
+### Primeira passagem — linhas 1–180, capítulos 1–5 e início do 6
+
+A fusão de Fuyuki com Hong Kong preserva o bairro residencial de Shirou dentro da paisagem monumental da Baluarte. Shirou e Muramasa fundem-se, mantendo a consciência de Shirou e incorporando conhecimentos de forja; a marca de dragão reúne 28 selos. Saber reage inicialmente com cautela, Rin com curiosidade acadêmica, Archer com ironia e Shirou com pragmatismo. Slayer demonstra consideração pelos moradores e pelos costumes domésticos ao visitar a residência Emiya. No capítulo 5, oferece os laboratórios da PPDC a Rin e reconhece a especialidade de Shirou; Gottlieb aparece novamente no capítulo 6.
+
+Aplicação ao evento: preservar a identidade residencial dos bairros e a memória de Fuyuki; propor uma exposição de arte e forja fantástica, colaboração entre magia e ciência e cenas de convivência doméstica contrastando com a escala monumental. Os 28 selos são atributo narrativo de Shirou, não uma quantidade de quarteirões. A participação definitiva do elenco Fate depende dos arcos seguintes. O texto volta a empregar PPDC após a criação do CDM no arco 02; registrar a nomenclatura sem harmonização arbitrária.
+
+Estado: arco 03 iniciado, leitura parcial até linha 180. Total anterior: 2/25 revisados editorialmente. Próxima passagem: linha 181. Somente o planejamento foi alterado.
