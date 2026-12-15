@@ -19803,3 +19803,2219 @@ Lá em cima, na ponte, de pé na janela grande, de costas para tudo, olhando par
 Mas, pela primeira vez em muito tempo, num lugar de demônios, ele não estava ali para eles pararem.
 
 <!-- fim do capítulo 43 -->
+
+## Capítulo 44 — A casa Gremory
+
+### A manhã seguinte
+
+A Infinity continuava lá no dia seguinte.
+
+Ninguém no território Gremory tinha dormido direito. As famílias que tinham aparecido nos jardins na véspera tinham ficado até tarde, olhando para cima, cochichando em grupos, mandando servos para lá e para cá com recados. Algumas tinham ido embora pelos círculos mágicos. Outras tinham pedido quartos no castelo. O mordomo da casa passou a noite inteira arrumando quartos.
+
+De manhã, quando a luz roxa voltou a clarear o vale, o casco escuro de vinte e seis quilômetros ainda estava ali, parado, em cima do castelo. Sem barulho. Sem fumaça. Sem nenhuma luz acesa do lado de fora. Só ali.
+
+Na cozinha do castelo, as cozinheiras faziam o pão olhando pela janela. Nos estábulos, os cavalariços escovavam os animais olhando para cima. No jardim, um jardineiro velho, que cuidava das roseiras da Lady Gremory fazia trezentos anos, cortou uma rosa errada porque estava olhando para o céu. Ficou com ela na mão, sem saber o que fazer, até uma criada passar e pôr a rosa num vaso.
+
+Ninguém conseguia parar de olhar.
+
+### O Price faz as honras
+
+Às dez da manhã, uma luz azul piscou no gramado na frente da escadaria principal do castelo.
+
+Não era círculo mágico. Era outra coisa. Uma coluna de luz fina, que desceu do céu, tocou a grama e sumiu. E, no lugar onde ela tinha tocado, estavam de pé seis pessoas.
+
+O Price, de chapéu de pescador e colete. O Arthur, de farda, com a Sylvie no ombro. A Tessia, do lado dele, de farda também, com a linha verde costurada na manga. O Anos, de uniforme da Kuoh, porque ainda gostava do corte. O Kezess, de túnica clara, de mãos nas costas. E o Windsom, com o vaso da planta prateada nos braços.
+
+Na escadaria, esperando, estava a família Gremory inteira. O Lorde Zeoticus, de casaca. A Lady Venelana, de vestido. O Sirzechs, de paletó. A esposa dele, de uniforme de criada, de cabelo prateado preso, com um menino pequeno de cabelo vermelho segurando a mão dela. E a Rias, com o grupo atrás.
+
+O Price subiu os degraus. Parou dois degraus abaixo do Lorde Gremory. Tirou o chapéu. Fez uma reverência curta, de soldado.
+
+**Price:**
+
+— Capitão John Price. Em nome da Baluarte, obrigado pelo convite.
+
+O Lorde Gremory olhou para ele. Para o chapéu na mão. Para o colete com o remendo do 141 no ombro. Para o rosto de quem já tinha visto muita coisa e não tinha pressa nenhuma.
+
+**Zeoticus:**
+
+— O meu filho diz que o senhor faz um chá muito bom.
+
+**Price:**
+
+— Do mercado da esquina.
+
+O Lorde Gremory piscou.
+
+**Zeoticus:**
+
+— Perdão?
+
+**Price:**
+
+— É uma longa história, milorde.
+
+A Rias, atrás dos pais, cobriu a boca. O Sirzechs olhou para o céu roxo com cara de inocente.
+
+**Venelana:**
+
+— E o comandante de vocês? O meu filho disse que tem um comandante.
+
+**Price:**
+
+— Ele não desce, milady.
+
+A Lady Gremory ficou séria por um instante.
+
+**Venelana:**
+
+— Ele não quer conhecer os anfitriões?
+
+**Price:**
+
+— Ele está conhecendo. Lá de cima.
+
+A Lady Gremory olhou para o céu. Para o casco. Não tinha janela nenhuma visível do lado de fora. Mas ela teve, de repente, a sensação muito clara de estar sendo olhada.
+
+Ela endireitou os ombros. Fez uma reverência pequena, para o céu, como uma dama de casa antiga faz para um convidado que chega tarde.
+
+**Venelana:**
+
+— Então seja bem-vindo também.
+
+O Price, do lado dela, não disse nada. Mas o Arthur viu ele sorrir debaixo do bigode.
+
+### O menino
+
+O menino de cabelo vermelho soltou a mão da mãe e desceu dois degraus. Parou na frente do Arthur. Olhou para cima. Para a Sylvie.
+
+**Millicas:**
+
+— Isso é um dragão?
+
+**Arthur:**
+
+— É.
+
+**Millicas:**
+
+— Ele morde?
+
+*Diz para ele que eu só mordo tio chato*, disse a Sylvie na cabeça do Arthur.
+
+**Arthur:**
+
+— Ela disse que só morde tio chato.
+
+O Millicas pensou nisso muito seriamente. Depois virou e olhou para o Sirzechs.
+
+**Millicas:**
+
+— Pai. O tio Ajuka é chato?
+
+O Sirzechs riu tão alto que um pombo voou do telhado. A esposa dele, de uniforme de criada, fechou os olhos devagar, como quem conta até dez.
+
+### A sala de visitas
+
+O Lorde Gremory levou os convidados para a sala de visitas grande, a do primeiro andar, com janelas altas que davam para o vale. Os criados serviram chá. Não do mercado da esquina. Chá do Submundo, numa porcelana tão fina que a luz passava por ela.
+
+O Price provou. Pensou.
+
+**Price:**
+
+— Bom.
+
+**Zeoticus:**
+
+— Só bom?
+
+**Price:**
+
+— Muito bom. Mas não é o chá que deixa alguém falar. É o chá que deixa alguém impressionado.
+
+O Lorde Gremory ficou olhando para ele.
+
+**Zeoticus:**
+
+— E qual dos dois o senhor prefere?
+
+**Price:**
+
+— O primeiro. Sempre.
+
+O Lorde Gremory pensou. Depois chamou o mordomo com um gesto e falou alguma coisa baixinho no ouvido dele. O mordomo saiu. Voltou cinco minutos depois com outro bule. Simples. De barro. Sem desenho nenhum.
+
+**Zeoticus:**
+
+— É o chá que eu tomo de manhã. Sozinho. Na cozinha. Ninguém da família sabe.
+
+**Venelana:**
+
+— Eu sei.
+
+**Zeoticus:**
+
+— Quase ninguém da família sabe.
+
+O Price provou o chá do bule de barro. Ficou quieto um tempo.
+
+**Price:**
+
+— Esse.
+
+Os dois homens tomaram chá em silêncio por um tempo. E a Rias, olhando os dois de longe, entendeu que alguma coisa tinha sido decidida ali, sem ninguém falar nada.
+
+### Dragão de uniforme
+
+Do outro lado da sala, perto da janela alta, a conversa não estava tão tranquila.
+
+Dois nobres velhos da família Gremory, tios distantes, primos de primos, que tinham ficado no castelo desde a véspera, tinham encostado no Kezess. Um de bigode branco. Outro de monóculo.
+
+**Nobre de monóculo:**
+
+— O senhor é o líder deles?
+
+**Kezess:**
+
+— Não.
+
+**Nobre de monóculo:**
+
+— Mas o senhor fala como líder.
+
+**Kezess:**
+
+— Eu falo como quem foi líder. É diferente.
+
+O nobre de bigode olhou para ele de cima a baixo. Para a túnica clara. Para as mãos nas costas. Para os olhos, que tinham uma cor que nenhum demônio tinha.
+
+**Nobre de bigode:**
+
+— O que o senhor é, exatamente?
+
+O Kezess olhou para ele. Não disse nada. Mas a temperatura da sala, perto da janela, mudou. Não muito. Um pouco. Como quando uma nuvem passa na frente de um sol que não existe.
+
+Os dois nobres sentiram. Deram meio passo para trás sem perceber.
+
+**Kezess:**
+
+— Um dragão.
+
+**Nobre de monóculo:**
+
+— Um... dragão.
+
+**Kezess:**
+
+— Senhor de dragões, para ser exato. De onde eu venho.
+
+O nobre de bigode olhou para o Kezess de novo. Para a túnica. Depois, por algum motivo, para o Anos, que estava sentado no braço de uma poltrona ali do lado, de uniforme de escola, comendo um biscoito do Submundo com muita atenção.
+
+**Nobre de bigode:**
+
+— E aquele?
+
+O Anos levantou os olhos do biscoito.
+
+**Anos:**
+
+— Rei de demônios. De onde eu venho.
+
+O nobre de monóculo deixou o monóculo cair. Ficou pendurado na corrente, balançando.
+
+**Anos:**
+
+— Aposentado. Mais ou menos.
+
+Ele olhou para o Kezess. Sorriu. O mesmo sorriso da reunião da Baluarte, um mês antes.
+
+**Anos:**
+
+— Não liguem para ele. Ele é só um dragão de uniforme de escola. Na Kuoh ele usava gravata.
+
+O Kezess virou a cabeça devagar para o Anos. A temperatura perto da janela caiu mais um grau.
+
+**Kezess:**
+
+— Eu não usava gravata.
+
+**Anos:**
+
+— Usava. Eu tenho foto. A Misha tirou.
+
+O Kezess não respondeu. Mas os dois nobres, que tinham começado a conversa achando que iam descobrir quem mandava na nave, terminaram a conversa sem saber se deviam ter medo do dragão ou rir dele. Escolheram sair de perto dos dois.
+
+### A planta
+
+O Windsom não tinha onde pôr o vaso.
+
+Tinha ficado de pé, do lado da porta, com a planta prateada nos braços, a manhã inteira. Os criados tinham oferecido uma mesa três vezes. Ele tinha recusado três vezes, educado.
+
+Na quarta, quem ofereceu foi a Lady Venelana.
+
+Ela chegou do lado dele, sem pressa, e olhou para a planta. As folhas finas, prateadas, que brilhavam um pouco.
+
+**Venelana:**
+
+— Ela é muito bonita.
+
+**Windsom:**
+
+— Obrigado, milady.
+
+**Venelana:**
+
+— De onde ela vem?
+
+**Windsom:**
+
+— De um lugar que não existe mais.
+
+A Lady Gremory ficou quieta um instante.
+
+**Venelana:**
+
+— Entendo.
+
+Ela olhou em volta. Para a sala. Para as janelas altas. Depois apontou para uma janela do lado leste, onde a luz roxa da manhã batia mais forte.
+
+**Venelana:**
+
+— Ali. A luz é melhor. As minhas rosas brancas preferem aquela janela. Talvez a sua planta também prefira.
+
+O Windsom olhou para a janela. Depois para ela.
+
+E, pela primeira vez desde que tinha descido da nave, pôs o vaso em algum lugar. No parapeito da janela do leste. Na luz.
+
+A planta prateada brilhou um pouco mais.
+
+**Venelana:**
+
+— Viu?
+
+**Windsom:**
+
+— Vi, milady.
+
+Do outro lado da sala, o Kezess viu também. E não disse nada.
+
+### O que os criados viam
+
+No fim da tarde, quando os convidados voltaram para a nave pela mesma coluna de luz azul, os criados do castelo Gremory se juntaram na cozinha, como faziam todo fim de tarde, para comer o que tinha sobrado do dia.
+
+Ninguém comeu muito. Ficaram todos na janela.
+
+**Cozinheira:**
+
+— Ela vai ficar quanto tempo?
+
+**Mordomo:**
+
+— Até a festa, pelo menos. O jovem mestre Sirzechs disse.
+
+**Cavalariço:**
+
+— E depois?
+
+O mordomo não respondeu. Ficou olhando o casco escuro. Lá em cima, num ponto que ninguém conseguia ver direito, uma luzinha pequena acendeu. Uma só. Como uma janela de casa que alguém acende de noite.
+
+E, do lado do castelo, numa varanda pequena do terceiro andar, o Millicas, de pijama, fugido da cama, acenou para ela.
+
+<!-- fim do capítulo 44 -->
+
+## Capítulo 45 — Os Maous
+
+### Três visitantes
+
+Os outros três Maous chegaram no terceiro dia.
+
+Chegaram juntos, por um círculo mágico só, grande, de quatro cores, que acendeu no jardim do castelo Gremory às oito da manhã e assustou o jardineiro velho de novo.
+
+A primeira a sair foi uma moça baixa, de cabelo preto preso em duas marias-chiquinhas, com um vestido cor-de-rosa cheio de babado e uma varinha de brinquedo na mão. Saiu pulando.
+
+**Serafall:**
+
+— Sirzechs-chan! Cadê? Cadê a coisa? Eu quero ver a coisa!
+
+Atrás dela, um homem de cabelo verde, comprido, de óculos, de roupa simples de pesquisador, com cara de quem não dormia fazia três dias e não ligava. Ajuka Beelzebub. Ele não disse nada. Saiu do círculo, olhou para cima e ficou parado, de boca um pouco aberta, com os olhos brilhando atrás dos óculos.
+
+E por último, devagar, bocejando, um homem de cabelo castanho bagunçado, de camisa amassada, que parecia ter sido arrancado da cama à força. Falbium Asmodeus. Ele olhou para cima também. Bocejou de novo.
+
+**Falbium:**
+
+— É grande.
+
+**Serafall:**
+
+— É ENORME!
+
+**Falbium:**
+
+— Foi o que eu disse.
+
+O Sirzechs desceu a escadaria rindo.
+
+**Sirzechs:**
+
+— Bom dia. Eu disse que podiam vir depois da festa.
+
+**Serafall:**
+
+— Depois da festa é muito tempo! Todo mundo no Submundo já sabe! A minha irmã me ligou de Kuoh ontem à noite, chorando!
+
+**Sirzechs:**
+
+— A Sona chorou?
+
+**Serafall:**
+
+— Ela disse que não. Mas eu sou irmã dela. Eu sei.
+
+### A subida
+
+O Price autorizou a subida. Com uma condição. O Sirzechs ia junto.
+
+A coluna de luz azul desceu no jardim às nove. Os quatro Maous entraram nela. E, um instante depois, estavam no hangar do convés doze.
+
+A Serafall gritou.
+
+Não de medo. De alegria. Correu pelo hangar, de vestido cor-de-rosa, olhando para cima, para as lonas, para o AC-130 embaixo da lona fina, para os atracadores no teto, e deu um gritinho para cada coisa.
+
+O BT estava sentado no canto, sem lona. A luz azul dele piscou quando ela passou correndo.
+
+**BT:**
+
+— Bom dia.
+
+A Serafall parou. Virou. Olhou para o BT de cima a baixo.
+
+**Serafall:**
+
+— VOCÊ FALA!
+
+**BT:**
+
+— Falo.
+
+**Serafall:**
+
+— Você é um robô gigante e você fala!
+
+**BT:**
+
+— Eu sou um titã. Mas sim.
+
+**Serafall:**
+
+— Posso tirar uma foto com você?
+
+A luz azul piscou devagar. O BT olhou para o Cooper, que estava encostado numa caixa, tentando não rir.
+
+**Cooper:**
+
+— Pode, BT. Ela é uma das quatro que governam o lugar.
+
+**BT:**
+
+— Então pode.
+
+A Serafall tirou a foto. Com a varinha de brinquedo levantada e o dedo fazendo V. O BT ficou parado, de mão aberta do lado do corpo, sem saber o que fazer com ela. No fim, levantou dois dedos também. Do jeito dele.
+
+### O Ajuka e o Shockwave
+
+O Ajuka não quis ver o hangar.
+
+Pediu, educado, quase tímido, para ver a ponte. O Price levou. O Sirzechs foi junto. Os outros dois ficaram no hangar com o BT e o Cooper.
+
+Na ponte, o Shockwave estava no lugar de sempre. O olho amarelo virou para o elevador quando as portas abriram.
+
+O Ajuka parou. Olhou para o Shockwave. Para o painel. Para as telas com as linhas de luz correndo. Para os números mudando. Para a janela grande, vazia, com a marca gasta no chão.
+
+Não disse nada por um minuto inteiro.
+
+Depois andou, devagar, até o painel. Parou do lado do Shockwave. Olhou para uma tela onde uma linha azul subia e descia, regular, como respiração.
+
+**Ajuka:**
+
+— Isso é a frequência dos portais.
+
+O olho amarelo desceu até ele.
+
+**Shockwave:**
+
+— É.
+
+**Ajuka:**
+
+— Não é magia.
+
+**Shockwave:**
+
+— Não é.
+
+**Ajuka:**
+
+— Mas faz a mesma coisa que magia faria. Abre uma passagem entre dois pontos. Sem círculo. Sem custo de energia que eu consiga ver.
+
+**Shockwave:**
+
+— Tem custo. Você não consegue ver.
+
+O Ajuka virou para ele. Os olhos dele estavam brilhando atrás dos óculos de um jeito que o Sirzechs conhecia bem. Era o mesmo brilho de quando ele tinha inventado as Evil Pieces.
+
+**Ajuka:**
+
+— Como funciona?
+
+**Shockwave:**
+
+— Bem.
+
+**Ajuka:**
+
+— Não. Como funciona. Por dentro. A matemática.
+
+O olho amarelo ficou parado nele.
+
+**Shockwave:**
+
+— Eu não vou contar.
+
+O Ajuka não ficou bravo. Sorriu. Um sorriso pequeno, de cientista.
+
+**Ajuka:**
+
+— Você é lógico. Eu respeito isso. Você não conta porque não tem motivo lógico para contar.
+
+**Shockwave:**
+
+— Correto.
+
+**Ajuka:**
+
+— E se eu te desse um motivo?
+
+**Shockwave:**
+
+— Qual?
+
+O Ajuka pensou. Tirou do bolso do casaco uma peça pequena. Vermelha. De xadrez. Um peão. Pôs em cima do painel, do lado da mão de três dedos do Shockwave.
+
+**Ajuka:**
+
+— Isso. Uma Evil Piece. O sistema que transforma outras raças em demônios. Fui eu que fiz. Você pode olhar. Desmontar, se quiser. Eu não peço nada em troca. Só quero que você saiba que eu também faço coisas que ninguém entende.
+
+O olho amarelo desceu até o peão vermelho. Ficou um tempo ali.
+
+Depois a mão de três dedos pegou o peão. Com cuidado. Levantou até a altura do olho.
+
+**Shockwave:**
+
+— Interessante.
+
+**Ajuka:**
+
+— Não é?
+
+**Shockwave:**
+
+— Eu não vou contar como funcionam os portais.
+
+**Ajuka:**
+
+— Eu sei.
+
+**Shockwave:**
+
+— Mas eu vou te contar uma coisa.
+
+O Ajuka esperou.
+
+**Shockwave:**
+
+— O garoto do dragão vermelho. O que carrega uma dessas. Eu vi a peça dele pelos sensores durante um mês. Ela não está do jeito que você fez.
+
+O Ajuka parou de sorrir.
+
+**Ajuka:**
+
+— Como assim?
+
+**Shockwave:**
+
+— Ela mudou. Por dentro. Está se adaptando ao que carrega. Você não previu isso.
+
+O Ajuka ficou parado muito tempo. Depois tirou um caderno pequeno do bolso e anotou alguma coisa, muito rápido.
+
+**Ajuka:**
+
+— Obrigado.
+
+**Shockwave:**
+
+— Foi lógico.
+
+O Sirzechs, encostado no corrimão do elevador, olhou para o Price.
+
+**Sirzechs:**
+
+— Eu acho que eles acabaram de virar amigos.
+
+**Price:**
+
+— O Shockwave não tem amigo.
+
+**Sirzechs:**
+
+— O Ajuka também não.
+
+O Price pensou.
+
+**Price:**
+
+— Então é isso.
+
+### O Falbium
+
+O Falbium não foi ver nada.
+
+Achou uma poltrona no convés quatro, do lado da janela grande, e sentou. Fechou os olhos.
+
+O Ghost achou ele ali uma hora depois. Ficou parado, a três metros, olhando.
+
+**Falbium (de olho fechado):**
+
+— Você é o de máscara.
+
+**Ghost:**
+
+— Sou.
+
+**Falbium:**
+
+— O que viu o Sirzechs a cento e vinte metros. Ou que foi visto. Não lembro qual dos dois.
+
+**Ghost:**
+
+— Fui visto.
+
+**Falbium:**
+
+— Ele contou para todo mundo. Ele está muito orgulhoso disso.
+
+O Ghost não respondeu.
+
+**Falbium:**
+
+— Eu sou o responsável pela estratégia militar do Submundo. Teoricamente. Na prática, eu durmo muito e deixo os outros fazerem.
+
+Ele abriu um olho. Olhou para o Ghost.
+
+**Falbium:**
+
+— Mas eu sei contar. E eu contei. Vocês têm gente aqui dentro que poderia acabar com o Submundo inteiro numa tarde, se quisessem.
+
+O Ghost não disse nada.
+
+**Falbium:**
+
+— Vocês não querem.
+
+**Ghost:**
+
+— Não.
+
+**Falbium:**
+
+— Por quê?
+
+O Ghost pensou. Demorou.
+
+**Ghost:**
+
+— Porque ninguém mandou.
+
+O Falbium fechou o olho de novo.
+
+**Falbium:**
+
+— Essa é a melhor resposta que eu ouvi em mil anos. Vou dormir em paz.
+
+E dormiu.
+
+### A pergunta
+
+Antes de descerem, os quatro Maous se encontraram com o Price na sala dele. Na sala igual à da casa pequena. O Price serviu chá do mercado da esquina. A Serafall achou o chá "fofo". O Ajuka bebeu sem perceber, ainda anotando no caderninho. O Falbium bocejou.
+
+Quem perguntou foi o Sirzechs. Mas a pergunta era dos quatro.
+
+**Sirzechs:**
+
+— Capitão. Os meus colegas precisam levar uma resposta para as famílias. Para os conselhos. Para os velhos.
+
+**Price:**
+
+— Diz.
+
+**Sirzechs:**
+
+— O que a Baluarte quer no Submundo?
+
+O Price tomou um gole de chá. Pôs a xícara no pires.
+
+**Price:**
+
+— Nada.
+
+A Serafall parou de mexer na varinha. O Ajuka parou de escrever. O Falbium abriu os olhos.
+
+**Price:**
+
+— A gente não quer nada. Não quer território. Não quer acordo. Não quer peça de xadrez. Não quer servo. Não quer guerra. Não quer paz assinada em papel. Não quer nada.
+
+**Ajuka:**
+
+— Então por que vieram?
+
+O Price olhou para o Sirzechs.
+
+**Price:**
+
+— Porque foram convidados.
+
+Silêncio.
+
+**Price:**
+
+— Ele subiu num avião emprestado, com a irmã e os canhões vazios, e pediu para a gente vir. Pediu direito. A gente veio. Quando a festa acabar, se ninguém fizer nenhuma besteira, a gente vai embora do mesmo jeito que chegou. Pela porta da frente. Agradecendo o chá.
+
+A Serafall olhou para o Sirzechs. O Sirzechs estava olhando para a xícara.
+
+**Serafall:**
+
+— É só isso?
+
+**Price:**
+
+— É só isso.
+
+**Serafall:**
+
+— Ninguém nunca vem para o Submundo só porque foi convidado.
+
+O Price pegou a xícara de novo.
+
+**Price:**
+
+— Então a gente é o primeiro.
+
+<!-- fim do capítulo 45 -->
+
+## Capítulo 46 — O treino com o Tannin
+
+### O plano do Azazel
+
+O Azazel anunciou o treino no quarto dia, no café da manhã, no refeitório do convés seis, com uma folha de papel na mão.
+
+**Azazel:**
+
+— Vocês têm duas semanas até a festa. E depois da festa, se as famílias fizerem o que sempre fazem, vai ter jogo. Rating Game. Contra alguém. E vocês vão perder.
+
+A Rias pôs o garfo no prato.
+
+**Rias:**
+
+— Obrigada pelo voto de confiança.
+
+**Azazel:**
+
+— Não é falta de confiança. É matemática. Vocês passaram um mês olhando para o céu e dez dias comendo sundae numa nave. Ninguém treinou nada.
+
+Ninguém conseguiu discordar.
+
+O Azazel leu a folha. Um treino para cada um. A Rias, estudo e estratégia. A Akeno, uma coisa que ela não ia gostar. O Kiba, espada, com um mestre. A Xenovia, a Durandal, com menos força e mais controle. A Asia, alcance da cura. O Gasper, controle do olho. A Koneko, ela sabia o quê.
+
+E o Issei.
+
+**Azazel:**
+
+— Issei. Você vai para as montanhas.
+
+**Issei:**
+
+— Montanhas?
+
+**Azazel:**
+
+— Eu chamei um amigo. Ele te espera lá.
+
+**Issei:**
+
+— Que amigo?
+
+O Azazel sorriu.
+
+**Azazel:**
+
+— Um dragão.
+
+### O Tannin
+
+O amigo era enorme.
+
+Maior que o Optimus de pé. Maior que o BT. Maior que qualquer coisa que o Issei já tinha visto viva. Um dragão violeta, de escamas grossas, de asas que cobriam o sol roxo do Submundo quando abriam, de olhos amarelos, de dentes do tamanho do Issei. Ele estava deitado no alto de uma montanha pelada, de pedra, a duas horas de voo do castelo Gremory, quando o Azazel e o Issei pousaram.
+
+**Azazel:**
+
+— Tannin. Esse é o garoto.
+
+O dragão abriu um olho. Olhou para o Issei.
+
+**Tannin:**
+
+— Esse é o portador do Ddraig?
+
+**Azazel:**
+
+— Esse.
+
+**Tannin:**
+
+— É pequeno.
+
+**Issei:**
+
+— Eu sou de tamanho normal!
+
+**Tannin:**
+
+— Para um humano.
+
+O Ddraig, dentro do braço do Issei, riu. Alto. O Issei ouviu.
+
+**Ddraig:**
+
+*Tannin. O velho Tannin. Ainda vivo.*
+
+**Tannin:**
+
+— Ddraig. Ainda preso numa luva.
+
+**Ddraig:**
+
+*Melhor que virar demônio.*
+
+**Tannin:**
+
+— Eu virei demônio para salvar a minha espécie. E você virou luva por arrumar briga com um lagarto branco no meio de uma guerra.
+
+**Ddraig:**
+
+*Justo.*
+
+### Os dragões que ele não conhecia
+
+O Tannin levantou a cabeça. Devagar. Muito devagar. As narinas abriram. Ele cheirou o ar.
+
+Depois virou a cabeça para o céu. Para o leste. Para onde, longe, muito longe, depois das montanhas, a sombra escura da Infinity cobria o vale do castelo Gremory.
+
+**Tannin:**
+
+— Azazel.
+
+**Azazel:**
+
+— Hum.
+
+**Tannin:**
+
+— Tem dragões naquela coisa.
+
+**Azazel:**
+
+— Eu sei.
+
+**Tannin:**
+
+— Dragões que eu não conheço. Eu conheço todos os dragões deste mundo. E do mundo humano. E de mais uns lugares. Esses eu não conheço.
+
+**Azazel:**
+
+— Eu sei.
+
+O Tannin ficou olhando para o leste muito tempo.
+
+**Tannin:**
+
+— Um deles é muito velho.
+
+Uma coluna de luz azul desceu do céu e tocou a pedra da montanha, a uns cinquenta metros do dragão. E, quando sumiu, estavam lá de pé três pessoas.
+
+O Kezess, de túnica clara, de mãos nas costas. O Windsom, sem o vaso pela primeira vez, com as mãos sem saber onde ficar. E o Arthur, com a Sylvie no ombro.
+
+**Kezess:**
+
+— Muito velho é um exagero.
+
+### De dragão para dragão
+
+O Tannin levantou. Inteiro. Ficou de pé em cima da montanha, com as asas meio abertas, com a cabeça bem alta, olhando para baixo, para os três que tinham chegado.
+
+O Kezess não olhou para cima. Ficou parado, de mãos nas costas, do mesmo jeito.
+
+Os dois se mediram um tempo comprido. O Issei, no meio, achou que ia acontecer alguma coisa. O Azazel, do lado dele, cruzou os braços, curioso.
+
+**Tannin:**
+
+— Você não tem forma de dragão.
+
+**Kezess:**
+
+— Tenho. Não preciso usar.
+
+**Tannin:**
+
+— De onde você é?
+
+**Kezess:**
+
+— De um lugar que fica em cima de outro lugar. Eu fui senhor dos dragões de lá. Por muito tempo.
+
+**Tannin:**
+
+— E agora?
+
+O Kezess pensou. Olhou para o Windsom. Para o Arthur. Para a Sylvie.
+
+**Kezess:**
+
+— Agora eu sou um dragão numa equipe de escola.
+
+O Tannin ficou quieto. Depois fez um barulho fundo, grave, que fez a montanha inteira tremer um pouco. O Issei levou um tempo para entender que era uma risada.
+
+**Tannin:**
+
+— Eu era um Rei Dragão. Agora eu sou um demônio que cuida de uma reserva de dragões para eles não sumirem. A gente se rebaixa pelas coisas que importam.
+
+**Kezess:**
+
+— A gente não se rebaixa. A gente escolhe.
+
+O Tannin parou de rir. Olhou para o Kezess de novo. Com outro olhar.
+
+**Tannin:**
+
+— Escolhe. É uma palavra melhor.
+
+### A Sylvie e o Tannin
+
+A Sylvie desceu do ombro do Arthur.
+
+Andou pela pedra, pequena, de escamas claras, de chifres pretos, até ficar na frente do Tannin. Na frente da pata dele, que era maior que ela inteira.
+
+E olhou para cima.
+
+O Tannin abaixou a cabeça. Devagar. Até o olho amarelo, enorme, ficar na altura dela.
+
+Os dois ficaram se encarando. Muito tempo. Sem dizer nada. O Arthur, atrás, sentia a Sylvie pela ligação deles. Ela não estava com medo. Estava atenta. Do jeito que um dragão novo fica na frente de um dragão velho.
+
+**Tannin:**
+
+— Você é muito pequena.
+
+*Por enquanto*, disse a Sylvie. E disse em voz alta, dessa vez, de dragão para dragão, para o Tannin ouvir.
+
+O Tannin piscou.
+
+**Tannin:**
+
+— Você fala.
+
+*Eu falo com quem merece.*
+
+**Tannin:**
+
+— E eu mereço?
+
+A Sylvie pensou.
+
+*Você cuida de dragões que iam sumir. Merece.*
+
+O Tannin ficou quieto. Depois, devagar, abaixou a cabeça mais um pouco. Uma reverência. De dragão velho para dragão pequeno.
+
+A Sylvie fez de volta.
+
+E voltou para o ombro do Arthur como quem não fez nada de mais.
+
+### O treino
+
+O treino começou à tarde. E foi exatamente o que o Azazel tinha dito que ia ser.
+
+O Tannin correu atrás do Issei pela montanha. O Issei correu. O Tannin soprou fogo. O Issei pulou. O Tannin bateu com a cauda numa pedra do lado do Issei, e a pedra virou poeira. O Issei rolou montanha abaixo, levantou, correu de novo.
+
+**Tannin:**
+
+— Mais rápido!
+
+**Issei:**
+
+— Eu estou correndo o mais rápido que eu consigo!
+
+**Tannin:**
+
+— Então consegue mais!
+
+Durou até escurecer. O Issei caiu de cara no chão de pedra, sem ar, sem força, com a roupa rasgada em três lugares, e não levantou mais.
+
+**Tannin:**
+
+— Amanhã de novo. Às seis.
+
+**Issei:**
+
+— Seis... da manhã?
+
+**Tannin:**
+
+— Da madrugada, se você reclamar.
+
+O Issei não reclamou.
+
+### O conselho
+
+O Arthur ficou a tarde inteira sentado numa pedra, no alto, olhando. Não disse nada. Não ajudou. Não atrapalhou. O Kezess e o Windsom tinham voltado para a nave no meio da tarde. O Arthur ficou.
+
+Quando escureceu, e o Tannin foi deitar do outro lado da montanha, e o Issei ficou deitado de cara na pedra, sem conseguir mexer nem o dedo, o Arthur desceu. Sentou do lado dele.
+
+Não disse nada por um tempo.
+
+Depois falou.
+
+**Arthur:**
+
+— Issei.
+
+**Issei (com a cara na pedra):**
+
+— Hum.
+
+**Arthur:**
+
+— Uma coisa só. Depois eu vou embora.
+
+**Issei:**
+
+— Diz.
+
+O Arthur olhou para o céu roxo, escurecendo.
+
+**Arthur:**
+
+— Você está correndo dele. O dia inteiro. Fugindo. Olhando para trás para ver onde ele está.
+
+**Issei:**
+
+— Ele é um dragão gigante.
+
+**Arthur:**
+
+— Eu sei. Mas ele não está te ensinando a fugir. Ele está te ensinando a aguentar. Amanhã, quando ele vier, para de olhar para trás. Olha para onde você vai. Ele vai estar atrás de você de qualquer jeito. Você não precisa ver.
+
+O Issei virou a cabeça na pedra. Olhou para o Arthur.
+
+**Issei:**
+
+— Você aprendeu isso com quem?
+
+O Arthur pensou. Sorriu, pequeno.
+
+**Arthur:**
+
+— Com um avô velho, numa floresta, há muito tempo. Ele também corria atrás de mim. Não era dragão. Mas era pior.
+
+A Sylvie, no ombro dele, fez um barulhinho de quem concorda.
+
+O Arthur levantou. Pôs a mão no ombro do Issei, uma vez. E foi embora pela coluna de luz azul que desceu para buscar ele.
+
+O Issei ficou deitado na pedra, olhando o céu, pensando.
+
+**Ddraig:**
+
+*Ele está certo, parceiro.*
+
+**Issei:**
+
+— Eu sei.
+
+**Ddraig:**
+
+*Amanhã para de olhar para trás.*
+
+**Issei:**
+
+— Vou tentar.
+
+No dia seguinte, às seis da madrugada, o Tannin veio. E o Issei correu sem olhar para trás.
+
+Durou dez minutos a mais.
+
+<!-- fim do capítulo 46 -->
+
+## Capítulo 47 — A irmã da Koneko
+
+### O desmaio
+
+A Koneko desmaiou no sexto dia de treino.
+
+Foi na sala de treino do convés oito, que o Price tinha emprestado para o grupo da Rias treinar quando não estivessem nas montanhas. Ela estava sozinha, socando um saco de areia pendurado do teto, fazia quatro horas. Sem parar. Sem beber água. Sem comer.
+
+A Asia achou ela no chão, do lado do saco, de olhos fechados, respirando fraco.
+
+**Asia:**
+
+— Koneko-chan!
+
+A luz verde acendeu nas mãos da Asia. A Koneko abriu os olhos devagar. Olhou para o teto. Depois para a Asia.
+
+**Koneko:**
+
+— Eu estou bem.
+
+**Asia:**
+
+— Você não está bem! Você desmaiou!
+
+**Koneko:**
+
+— Eu estou treinando.
+
+**Asia:**
+
+— Você está se machucando!
+
+A Koneko não respondeu. Fechou os olhos de novo.
+
+### O que a Koneko não quer usar
+
+A Rias chegou meia hora depois. O Azazel também. A Koneko estava sentada num banco, encostada na parede, com uma toalha nos ombros e uma garrafa de água que a Asia tinha obrigado ela a pegar.
+
+O Azazel ficou de pé na frente dela, de braços cruzados.
+
+**Azazel:**
+
+— Você sabe o que eu vou dizer.
+
+**Koneko:**
+
+— Sei.
+
+**Azazel:**
+
+— Você tem um poder que não está usando. O poder da sua raça. Nekomata. Senjutsu. O controle do ki. Se você usar, você vai ficar mais forte do que socando saco de areia por quatro horas.
+
+**Koneko:**
+
+— Eu não vou usar.
+
+**Azazel:**
+
+— Por quê?
+
+A Koneko apertou a garrafa de água com as duas mãos.
+
+**Koneko:**
+
+— Porque foi assim que a minha irmã enlouqueceu.
+
+A sala ficou quieta.
+
+### O passado
+
+A Rias sentou do lado dela no banco. Não disse nada. Só sentou.
+
+Depois de um tempo, a Koneko falou. Baixo. Sem olhar para ninguém.
+
+**Koneko:**
+
+— Eu tinha uma irmã. Mais velha. Kuroka. A gente era nekomata. Gato. A gente não tinha pai nem mãe. Só uma tinha a outra.
+
+Ela parou.
+
+**Koneko:**
+
+— Um demônio pegou a gente. Fez a minha irmã serva dele. Ela era forte. Muito forte. Ela aprendeu senjutsu. Ficou mais forte. E mais. E um dia, ela ficou forte demais. O poder engoliu ela. Ela matou o mestre dela.
+
+A Asia segurou a mão da Koneko. A Koneko deixou.
+
+**Koneko:**
+
+— Ela fugiu. Virou renegada. E eu fiquei. Pequena. Todo mundo dizia que eu ia ficar igual a ela. Que gato que tem senjutsu enlouquece. Queriam me matar antes de eu enlouquecer.
+
+Ela olhou para a Rias.
+
+**Koneko:**
+
+— O irmão da Buchou não deixou. Ele me deu para a Buchou. A Buchou me deu um nome novo. Koneko.
+
+A Rias pôs a mão na cabeça dela. Devagar.
+
+**Koneko:**
+
+— Eu não quero ficar igual a ela. Eu não quero usar o poder que fez ela matar o mestre. Eu não quero.
+
+Ninguém disse nada. Nem o Azazel.
+
+### As sombras sentem
+
+Naquela noite, a Koneko não conseguiu dormir.
+
+Saiu do quarto do convés quatro e foi andando pelos corredores, sem rumo. Seguindo nada. Nenhum cheiro. Só andando.
+
+E, no corredor escuro, mais escuro que os outros, o das luzes fracas no teto, o Jin-Woo estava sentado no chão. Do mesmo jeito da primeira vez. Encostado na parede. Com uma perna dobrada.
+
+Ele tinha dois pacotes de doce de chocolate na mão.
+
+**Jin-Woo:**
+
+— Eu imaginei que você vinha.
+
+A Koneko sentou do lado dele. Com o espaço de sempre. Pegou um dos doces.
+
+Comeram em silêncio um tempo.
+
+**Jin-Woo:**
+
+— Koneko.
+
+**Koneko:**
+
+— Hum.
+
+**Jin-Woo:**
+
+— Eu não quero te assustar.
+
+A Koneko parou de mastigar.
+
+**Jin-Woo:**
+
+— As sombras saem à noite. Algumas. Para olhar em volta. Eu deixo. É costume. Num lugar novo, eu quero saber o que tem em volta.
+
+**Koneko:**
+
+— E?
+
+**Jin-Woo:**
+
+— Nas florestas em volta do castelo, tem uma presença nova. Chegou ontem. Fica longe. Não chega perto. Mas olha para o castelo. E para a nave. E para os quartos do convés quatro.
+
+A Koneko não disse nada.
+
+**Jin-Woo:**
+
+— É um gato.
+
+O doce caiu da mão da Koneko.
+
+O Jin-Woo pegou o doce no chão. Limpou na jaqueta. Devolveu. Com cuidado. Sem pressa.
+
+**Jin-Woo:**
+
+— Eu não vou fazer nada. Ninguém vai. Ninguém aqui faz nada sem o comandante mandar. Mas eu queria que você soubesse. Antes de ela chegar perto. Para você não ser pega de surpresa.
+
+A Koneko pegou o doce. Ficou segurando. Não comeu.
+
+**Koneko:**
+
+— Como você sabe que é ela?
+
+O Jin-Woo olhou para a própria sombra no chão. Por um instante, as duas luzes vermelhas do Igris apareceram nela. Depois sumiram.
+
+**Jin-Woo:**
+
+— O Igris diz que o cheiro é parecido com o seu. Só que mais triste.
+
+A Koneko apertou o doce até ele quebrar na embalagem.
+
+**Koneko:**
+
+— Obrigada.
+
+**Jin-Woo:**
+
+— Pela metade?
+
+**Koneko:**
+
+— Por avisar.
+
+Ela ficou ali, do lado dele, até amanhecer. Não dormiu. Mas também não chorou.
+
+### Akeno
+
+No mesmo dia, de manhã, a Akeno recebeu o treino que o Azazel tinha dito que ela não ia gostar.
+
+Ela leu a folha. Uma linha só. Dobrou a folha no meio. Devolveu para o Azazel sem dizer nada.
+
+**Azazel:**
+
+— Akeno.
+
+**Akeno:**
+
+— Não.
+
+**Azazel:**
+
+— Você tem dois poderes. O de demônio e o outro. O que veio do seu pai. A luz sagrada. O raio. Se você juntar os dois...
+
+**Akeno:**
+
+— Eu não vou usar nada que venha dele.
+
+**Azazel:**
+
+— Akeno. O Baraqiel...
+
+**Akeno:**
+
+— Não fala o nome dele.
+
+O sorriso de sempre da Akeno não estava ali. Nem o sorriso apertado. Nada. Só um rosto parado, frio, que o Issei, se estivesse ali, não teria reconhecido.
+
+O Azazel olhou para ela muito tempo. Depois suspirou. Pegou a folha de volta.
+
+**Azazel:**
+
+— Tá. Por enquanto.
+
+A Akeno virou e foi embora. Atravessou o corredor do convés oito rápido, sem olhar para os lados. Passou pela sala do Price sem perceber que a porta estava aberta.
+
+O Price, lá dentro, viu ela passar.
+
+Não chamou. Não perguntou. Esperou.
+
+Meia hora depois, a Akeno voltou pelo mesmo corredor, mais devagar. Parou na porta aberta. O Price estava sentado na cadeira dele, com a chaleira no fogo.
+
+**Price:**
+
+— Quer?
+
+A Akeno entrou. Sentou no sofá gasto. Não disse nada.
+
+O Price serviu o chá. Do mercado da esquina. Passou a xícara. Esperou ela pegar.
+
+Ficaram os dois em silêncio. Muito tempo.
+
+**Akeno:**
+
+— O senhor disse que faz chá para quem está sentado na frente conseguir falar.
+
+**Price:**
+
+— Disse.
+
+**Akeno:**
+
+— Hoje não vai funcionar.
+
+**Price:**
+
+— Não precisa funcionar hoje.
+
+A Akeno olhou para a xícara. Tomou um gole.
+
+**Akeno:**
+
+— Então para que o senhor serviu?
+
+O Price tirou o chapéu. Pôs no joelho.
+
+**Price:**
+
+— Para você saber onde fica a xícara, no dia em que funcionar.
+
+A Akeno não respondeu. Mas tomou o chá inteiro. E, quando saiu, deixou a xícara lavada no gancho da parede, do lado das outras.
+
+<!-- fim do capítulo 47 -->
+
+## Capítulo 48 — Os jovens demônios
+
+### A Sona chega
+
+A Sona chegou ao Submundo de trem, como todo mundo.
+
+Desceu na estação da capital com o grupo dela atrás, de uniforme da Kuoh, de óculos, com a mala na mão e o caderno do rádio debaixo do braço. O Saji carregava três malas. Ninguém tinha pedido. Ele tinha se oferecido.
+
+A primeira coisa que a Sona fez, quando saiu da estação, foi olhar para cima.
+
+Lá longe, depois das montanhas, no céu em cima do território Gremory, dava para ver. Uma mancha escura. Comprida. Parada.
+
+A Sona ficou olhando um tempo. O Saji parou do lado dela, com as três malas.
+
+**Saji:**
+
+— Kaichou. É aquilo?
+
+**Sona:**
+
+— É aquilo.
+
+**Saji:**
+
+— Do tamanho que a senhora disse.
+
+**Sona:**
+
+— Eu nunca disse o tamanho. Eu nunca vi.
+
+Ela ajeitou os óculos.
+
+**Sona:**
+
+— Agora eu vi.
+
+E, sem ninguém do grupo dela ver, ela abriu o caderno do rádio, na última página, embaixo da linha "Torre Kuoh continua na escuta", e escreveu, com a letra certinha:
+
+*Submundo. Estação da capital. 14:10. Contato visual. Finalmente.*
+
+### A sala da reunião
+
+A reunião dos jovens demônios foi no dia seguinte, num prédio antigo da capital, numa sala comprida, alta, com um balcão em cima, em meia-lua, onde os velhos sentavam.
+
+Embaixo, no chão da sala, ficavam os jovens. Os herdeiros das famílias. Cada um com o seu grupo atrás.
+
+A Rias entrou com o dela. O Issei, a Akeno, o Kiba, a Koneko, a Xenovia, a Asia, o Gasper. Todos de uniforme da Kuoh, porque a Rias tinha decidido assim. "Nós somos alunos. Vamos como alunos."
+
+Na sala, já tinham outros.
+
+Um rapaz alto, de cabelo preto curto, de ombros largos, de casaco aberto, com um rosto calmo e uma presença que enchia o canto inteiro onde ele estava. O Issei sentiu o Ddraig se mexer no braço.
+
+**Ddraig:**
+
+*Esse é forte, parceiro. Muito.*
+
+**Rias:**
+
+— Sairaorg.
+
+**Sairaorg:**
+
+— Rias. Prima.
+
+O Sairaorg Bael. O herdeiro da casa Bael. Primo da Rias. Ele apertou a mão dela. Depois olhou para o grupo dela. Para o Issei. Ficou um tempo olhando para o braço esquerdo do Issei.
+
+**Sairaorg:**
+
+— O Dragão Vermelho.
+
+**Issei:**
+
+— Prazer.
+
+**Sairaorg:**
+
+— O prazer vai ser meu. Um dia.
+
+O Issei não soube se aquilo era ameaça ou elogio.
+
+Do outro lado, uma moça de óculos, séria, de cabelo comprido, de terno. A herdeira dos Agares. Um rapaz de cabelo verde e tatuagens, de cara de quem procurava briga, encostado na parede, olhando para todo mundo com desprezo. O herdeiro dos Glasya-Labolas.
+
+E, mais perto da porta, um rapaz de cabelo claro, de sorriso suave, educado, de roupa branca impecável. Diodora Astaroth.
+
+Ele sorriu para a Rias. Fez uma reverência elegante.
+
+Depois olhou para a Asia.
+
+### O olhar
+
+Foi um olhar curto. Um segundo. Talvez dois.
+
+Mas foi longo o bastante.
+
+A Asia não percebeu. Estava olhando para o teto alto da sala, para os lustres, com a boca um pouco aberta.
+
+O Issei percebeu. Não soube por que não gostou. Só não gostou.
+
+E, lá em cima, no balcão em meia-lua onde os velhos ainda não tinham chegado, numa coluna de sombra entre duas janelas altas onde nenhum demônio da sala tinha reparado que tinha alguém, o Ghost também percebeu.
+
+Ele estava ali desde antes de a sala abrir. O Price tinha mandado. "Vai e olha. Não faz nada. Só olha." O Ghost tinha ido. E tinha olhado.
+
+Ele olhou o Diodora olhar para a Asia.
+
+E, numa linha que só ele e o Shockwave podiam ler, pelo comunicador no pulso, mandou uma mensagem de quatro palavras.
+
+*Astaroth. Olha a loira. Errado.*
+
+A resposta do Shockwave veio em dois segundos.
+
+*Registrado. Não interfira.*
+
+O Ghost não interferiu. Mas não tirou o olho do Diodora o resto da reunião.
+
+### A briga
+
+A reunião ainda nem tinha começado quando o rapaz de cabelo verde e tatuagens resolveu provocar a herdeira dos Agares. Uma frase atravessada. Depois outra. A moça de óculos respondeu, fria. Ele chegou perto demais. Os servos dos dois se levantaram.
+
+O Sairaorg andou até o meio deles.
+
+Não disse nada. Só pôs a mão no ombro do rapaz de tatuagens. Uma vez.
+
+O rapaz voou até a parede do fundo da sala e não levantou mais.
+
+O Sairaorg voltou para o canto dele como quem tinha ido buscar um copo d'água.
+
+A sala ficou em silêncio. O Issei engoliu seco.
+
+**Issei (baixinho):**
+
+— Buchou. Ele é humano?
+
+**Rias:**
+
+— É demônio. Da casa Bael. Ele nasceu sem o poder da família. Treinou o corpo até ficar assim.
+
+**Issei:**
+
+— Só treinando?
+
+**Rias:**
+
+— Só treinando.
+
+O Issei olhou para a própria mão. Pensou no Tannin. Pensou em correr sem olhar para trás.
+
+### Os sonhos
+
+Os velhos chegaram. Sentaram no balcão em meia-lua. Os Maous chegaram depois, e sentaram no meio. O Sirzechs. A Serafall, de vestido cor-de-rosa, acenando para a Sona, que fingiu que não viu. O Ajuka, ainda com o caderninho. O Falbium, bocejando.
+
+Um dos velhos pediu que cada herdeiro dissesse o seu objetivo.
+
+O Sairaorg disse que queria ser Maou. Ninguém riu.
+
+A Rias disse que queria vencer os Rating Games e ser reconhecida. Os velhos acenaram com a cabeça, educados.
+
+A Sona disse que queria abrir uma escola de Rating Game. Para todos. Para os de família alta e para os de família baixa. Para os reencarnados.
+
+Os velhos riram.
+
+Não alto. Pior. Uma risada pequena, de quem acha que ouviu uma piada de criança.
+
+O Saji, atrás da Sona, ficou vermelho. Abriu a boca. A Sona pôs a mão no braço dele sem olhar.
+
+Lá em cima, no balcão, a Serafall levantou. Bateu a varinha de brinquedo na mesa.
+
+**Serafall:**
+
+— Quem riu da minha irmã?
+
+Ninguém respondeu. Ninguém riu mais.
+
+### A pergunta da sala
+
+No fim da reunião, quando os herdeiros já estavam saindo, um dos velhos, o de barba branca e capa preta com bordado dourado, o mesmo que tinha perguntado "o que é isso, Gremory?" no jardim do castelo, chamou a Rias.
+
+**Velho:**
+
+— Rias Gremory.
+
+A Rias parou. Virou.
+
+**Velho:**
+
+— A coisa no céu.
+
+**Rias:**
+
+— Sim.
+
+**Velho:**
+
+— O que eles querem?
+
+A Rias pensou. Pensou no Price, na sala igual à da casa pequena, dizendo "nada". Pensou no Slayer, dizendo "blz". Pensou no caderno vermelho, que estava na mochila dela, com o alfinete na casa pequena e "porque" escrito do lado.
+
+**Rias:**
+
+— Ir à festa.
+
+**Velho:**
+
+— Só isso?
+
+**Rias:**
+
+— Foi o que me disseram.
+
+**Velho:**
+
+— E você acredita?
+
+A Rias olhou para ele. Para a barba branca. Para a capa. Para os olhos velhos, desconfiados, de quem tinha visto muita guerra e esperava ver mais.
+
+**Rias:**
+
+— Eu subi num avião com os canhões vazios para conhecer eles, senhor. Eles podiam ter me derrubado. Me deixaram pousar. Me deram chá. Me trouxeram para casa.
+
+Ela fez uma reverência pequena.
+
+**Rias:**
+
+— Eu acredito.
+
+E saiu, sem esperar resposta.
+
+O Ghost, na coluna de sombra entre as janelas, viu o velho ficar parado no balcão muito tempo depois que a sala esvaziou.
+
+Depois viu o Diodora Astaroth, já na porta, virar a cabeça uma última vez. Para o corredor por onde o grupo da Rias tinha saído. Por onde a Asia tinha saído.
+
+O Ghost mandou mais uma mensagem.
+
+*Ele olhou de novo.*
+
+*Registrado.*
+
+<!-- fim do capítulo 48 -->
+
+## Capítulo 49 — A festa
+
+### Uniforme de gala
+
+A festa foi no salão grande de um hotel da capital, no décimo quarto dia. O hotel era alto, de pedra escura, com janelas douradas, e tinha sido reservado inteiro pelas famílias para a reunião dos jovens demônios.
+
+A Baluarte foi de uniforme.
+
+Não todo mundo. O Price tinha dito "quem quiser". E quem quis foi.
+
+A 141 desceu de farda de gala, verde-escura, com o remendo no ombro. O Price de chapéu, porque não tinha farda que fizesse ele tirar o chapéu. A TANGO desceu de farda também, com a linha verde costurada na manga, a Tessia de vestido verde por cima, porque achou que era festa. A JULIETT desceu de uniforme de escola, porque era a coisa mais elegante que eles tinham, e a Erika reclamou o caminho inteiro. A LIMA desceu de roupa preta, com o Anos na frente, sorrindo para todo mundo como se o hotel fosse dele.
+
+O Optimus não desceu, porque não cabia no salão. O BT também não. Os dois ficaram no hangar, assistindo pela tela, e o Cooper levou pipoca para os dois, que não comiam.
+
+O Kezess desceu de túnica clara. O Windsom desceu com o vaso.
+
+E o Dante desceu de casaco vermelho.
+
+Claro.
+
+**Price:**
+
+— Dante. Eu disse uniforme.
+
+**Dante:**
+
+— Esse é o meu uniforme.
+
+**Price:**
+
+— É um casaco.
+
+**Dante:**
+
+— É um casaco de gala. Olha. Eu lavei.
+
+O Price olhou para o casaco. Estava lavado. Era vermelho do mesmo jeito.
+
+**Price:**
+
+— Não chega perto do buffet de sobremesa.
+
+**Dante:**
+
+— Não prometo.
+
+### O salão
+
+O salão era enorme. Lustres de cristal. Mesas compridas cobertas de toalha branca. Comida de todos os tipos. Música de cordas tocando num canto. E gente. Muita gente bem vestida olhando para muita gente bem vestida, como o Sirzechs tinha dito.
+
+Quando a Baluarte entrou, o salão ficou quieto.
+
+Do mesmo jeito que o refeitório do convés seis tinha ficado quieto quando o grupo da Rias entrou, no primeiro dia a bordo. Uma onda. As mesas perto da porta primeiro. Depois as do meio. Depois as do fundo.
+
+E então, no meio do salão, o Sirzechs levantou a taça.
+
+**Sirzechs:**
+
+— Senhores. Senhoras. Os convidados da casa Gremory.
+
+E bebeu.
+
+E o salão voltou a fazer barulho. Devagar. Uma onda ao contrário.
+
+### A Rias e o Price
+
+A Rias achou o Price perto da janela, de chapéu, com uma taça de suco na mão.
+
+**Rias:**
+
+— O senhor não bebe?
+
+**Price:**
+
+— Em serviço, não.
+
+**Rias:**
+
+— É uma festa.
+
+**Price:**
+
+— Para vocês.
+
+A Rias ficou do lado dele. Olhou o salão. A Xenovia tinha achado a Saber e as duas estavam num canto, de costas retas, conversando sobre alguma coisa com as mãos, desenhando golpes no ar. O Kiba estava com a Erika perto da mesa de doces, os dois discutindo quem tinha durado mais na sala de treino. A Asia estava com a Ellie, que tinha descido de vestido rosa e fita no pulso, segurando a mão dela, mostrando os lustres. O Issei estava com o Dante, perto do buffet de sobremesa. Claro.
+
+**Rias:**
+
+— Capitão. Obrigada.
+
+**Price:**
+
+— Por quê?
+
+**Rias:**
+
+— Por terem vindo.
+
+O Price tomou um gole do suco.
+
+**Price:**
+
+— Agradece a ele.
+
+**Rias:**
+
+— Ele não desceu.
+
+**Price:**
+
+— Ele está vendo.
+
+A Rias olhou pela janela. Para o céu da capital. Longe, depois das montanhas, a mancha escura comprida, parada.
+
+**Rias:**
+
+— Ele está sempre vendo.
+
+**Price:**
+
+— Sempre.
+
+### O gato
+
+A Koneko viu primeiro.
+
+Estava sozinha, perto de uma das janelas altas do salão, com um prato de doce que não tinha comido. E, do lado de fora da janela, no parapeito, no escuro, tinha um gato.
+
+Preto. Pequeno. De olhos dourados.
+
+Olhando para ela.
+
+O prato caiu da mão da Koneko. Ninguém ouviu, porque a música estava alta.
+
+O gato virou e pulou do parapeito para o jardim. E andou, devagar, sem pressa, em direção à floresta que ficava atrás do hotel.
+
+A Koneko foi atrás.
+
+### Antes de todo mundo
+
+O Issei viu a Koneko sair pela porta lateral do salão, rápido, de vestido, sem olhar para trás.
+
+Ele largou o sundae na mesa. O Dante olhou para ele.
+
+**Dante:**
+
+— Vai.
+
+O Issei foi.
+
+A Rias viu o Issei sair. Largou a conversa com a Lady Venelana no meio de uma frase e foi atrás.
+
+Mas, antes de qualquer um deles, alguém já sabia.
+
+No canto do salão, de farda de gala, encostado na parede, o Ghost tinha visto o gato no parapeito dois minutos antes da Koneko. E, lá fora, na floresta, as sombras do Jin-Woo tinham visto o gato chegar uma hora antes. E, lá em cima, na ponte da Infinity, o Shockwave tinha visto, nos sensores, duas presenças novas aparecerem na floresta atrás do hotel. Uma com cheiro de gato. Outra com cheiro de macaco.
+
+O Ghost olhou para o Price, do outro lado do salão.
+
+O Price olhou de volta.
+
+Nenhum dos dois se mexeu.
+
+O comunicador no pulso do Price vibrou. Uma mensagem do Shockwave.
+
+*Duas presenças. Floresta. Uma conhecida de Kuoh. O do macaco. Do portão.*
+
+O Price leu. Guardou o comunicador.
+
+O Ghost atravessou o salão até ele. Devagar. Sem chamar atenção.
+
+**Ghost:**
+
+— Capitão.
+
+**Price:**
+
+— Eu sei.
+
+**Ghost:**
+
+— O do macaco estava com o Vali. No portão da casa pequena.
+
+**Price:**
+
+— Eu sei.
+
+**Ghost:**
+
+— A gatinha foi atrás. O garoto foi atrás. A ruiva foi atrás.
+
+**Price:**
+
+— Eu sei.
+
+O Ghost ficou parado do lado dele.
+
+**Ghost:**
+
+— A gente vai?
+
+O Price olhou para a janela. Para o céu. Para a mancha escura, lá longe.
+
+**Price:**
+
+— Ninguém mandou.
+
+O Ghost não discutiu. Mas também não voltou para a parede. Ficou do lado do Price, de farda de gala, olhando para a porta lateral por onde a Koneko tinha saído.
+
+E, no comunicador dos dois, ao mesmo tempo, chegou mais uma mensagem. Do Shockwave. Uma linha só.
+
+*Ele está olhando. Esperem.*
+
+### Na floresta
+
+A Koneko correu pela floresta atrás do gato preto.
+
+Galhos batiam no rosto dela. O vestido rasgou num espinho. Ela não parou.
+
+Até que o gato parou. Numa clareira pequena, redonda, com a luz roxa do céu do Submundo entrando pelas árvores.
+
+E o gato virou gente.
+
+Uma moça alta. De cabelo preto, comprido. De quimono preto, aberto nos ombros. Com orelhas de gato pretas na cabeça e duas caudas pretas balançando atrás. E os olhos dourados. Os mesmos.
+
+**Kuroka:**
+
+— Shirone.
+
+A Koneko parou. Do outro lado da clareira.
+
+**Koneko:**
+
+— Esse não é mais o meu nome.
+
+**Kuroka:**
+
+— É o nome que eu te dei.
+
+Atrás da Kuroka, encostado numa árvore, de bastão no ombro, estava um rapaz de cabelo castanho, de roupa chinesa, com cara de quem estava achando tudo muito divertido. O Bikou.
+
+Ele olhou para cima. Para o céu. Para a mancha escura comprida, lá longe, depois das montanhas.
+
+Parou de sorrir.
+
+**Bikou:**
+
+— Kuroka.
+
+**Kuroka:**
+
+— Hum.
+
+**Bikou:**
+
+— Aquilo lá em cima é a coisa de Kuoh.
+
+**Kuroka:**
+
+— E daí?
+
+**Bikou:**
+
+— E daí que o cara do portão está naquilo. O que fez o Vali recuar.
+
+A Kuroka olhou para o céu. Por um instante. Depois olhou de volta para a Koneko. E sorriu.
+
+**Kuroka:**
+
+— Ele não vai descer por causa de uma briga de gatos.
+
+Lá em cima, na ponte da Infinity, de pé na janela grande, de costas para tudo, olhando para baixo, o Slayer não desceu.
+
+Mas também não tirou os olhos da clareira.
+
+<!-- fim do capítulo 49 -->
+
+## Capítulo 50 — Balance Breaker
+
+### Vem comigo
+
+**Kuroka:**
+
+— Vem comigo, Shirone.
+
+A Koneko ficou parada no meio da clareira. De vestido rasgado. De punhos fechados.
+
+**Kuroka:**
+
+— Você está desperdiçando o que é. Servindo de peça de xadrez para uma herdeira de família. Socando saco de areia até desmaiar. Eu sei. Eu vi. Eu ensino você. Do jeito certo. Senjutsu. Do jeito que a gente nasceu para usar.
+
+**Koneko:**
+
+— Do jeito que te enlouqueceu.
+
+A Kuroka parou de sorrir por um instante.
+
+**Kuroka:**
+
+— Eu não enlouqueci. Eu escolhi.
+
+**Koneko:**
+
+— Você matou o mestre.
+
+**Kuroka:**
+
+— Eu matei um homem que ia te usar do jeito que me usou.
+
+A Koneko não soube o que responder.
+
+E o Issei chegou.
+
+### O Issei
+
+Ele saiu do meio das árvores sem ar, de terno emprestado, com a gravata torta, com folha no cabelo. Parou do lado da Koneko. Na frente dela, um pouco.
+
+**Issei:**
+
+— Koneko-chan. Tudo bem?
+
+**Koneko:**
+
+— Senpai. Vai embora.
+
+**Issei:**
+
+— Não.
+
+A Kuroka olhou para ele de cima a baixo. Achou graça.
+
+**Kuroka:**
+
+— O Dragão Vermelho. O do Vali.
+
+**Issei:**
+
+— O da Koneko-chan, hoje.
+
+A Kuroka riu.
+
+E a Rias chegou. Do outro lado. De vestido de festa, de cabelo solto, de olhos acesos. Parou do lado do Issei.
+
+**Rias:**
+
+— Kuroka.
+
+**Kuroka:**
+
+— A herdeira dos Gremory. Que bom. Agora eu levo duas lembranças da festa.
+
+Ela levantou a mão. O ar da clareira mudou. Ficou pesado. Uma névoa fina, escura, começou a subir do chão, entre as árvores, em volta da clareira inteira. Uma barreira.
+
+**Bikou:**
+
+— Kuroka. A gente veio só buscar a irmã.
+
+**Kuroka:**
+
+— E vamos buscar. Depois de brincar um pouco.
+
+### A luta
+
+O Bikou foi para cima da Rias. O bastão dele cresceu no ar, girando. A Rias desviou. Acendeu o poder da destruição na mão, vermelho e preto. O Bikou desviou também, rindo.
+
+A Kuroka foi para cima do Issei.
+
+Não com força. Com névoa. Com veneno no ar. O Issei sentiu a garganta fechar. Os olhos arderem. As pernas ficarem moles.
+
+**Boosted Gear:**
+
+— *Boost!*
+
+Não adiantou. O veneno estava dentro.
+
+O Issei caiu de joelho.
+
+**Koneko:**
+
+— Senpai!
+
+A Koneko correu. Ficou na frente dele. De punhos levantados. Contra a irmã.
+
+A Kuroka parou.
+
+**Kuroka:**
+
+— Shirone. Sai da frente.
+
+**Koneko:**
+
+— Não.
+
+**Kuroka:**
+
+— Ele não é nada seu.
+
+**Koneko:**
+
+— Ele é do meu grupo.
+
+**Kuroka:**
+
+— Grupo. Você fala igual a eles.
+
+**Koneko:**
+
+— Eu sou igual a eles.
+
+E a Koneko sentiu. Pela primeira vez em anos. Uma coisa quente, viva, subindo de dentro dela. Das mãos. Do chão. Das árvores em volta. O ki. O senjutsu. O que ela tinha prometido nunca usar.
+
+Ela não usou. Ainda. Mas não empurrou para longe também.
+
+Deixou ali. Do lado. Como quem segura a porta.
+
+### O que o Issei quer
+
+O Issei, de joelho, sem ar, olhou para as costas da Koneko. Pequena. De vestido rasgado. Na frente dele. Contra a irmã.
+
+Olhou para a Rias, do outro lado da clareira, contra o Bikou. O vestido sujo de terra. O cabelo solto. Os olhos acesos.
+
+Pensou no hangar. Na mão estendida no ar.
+
+Pensou no Price dizendo "ninguém aqui é amigo de vocês ainda".
+
+Pensou no Dante dizendo "a gente só sabe do lado de quem a gente fica".
+
+Pensou no Arthur dizendo "para de olhar para trás".
+
+**Ddraig:**
+
+*Parceiro.*
+
+**Issei:**
+
+— Eu sei.
+
+**Ddraig:**
+
+*Não. Escuta. Você está perto. Muito perto. Falta uma coisa.*
+
+**Issei:**
+
+— O quê?
+
+**Ddraig:**
+
+*Você tem que querer uma coisa mais do que tem medo de não conseguir. Uma coisa só. Sem olhar para trás.*
+
+O Issei olhou para as costas da Koneko.
+
+E soube o que queria.
+
+Queria que ninguém do grupo dele tivesse que ficar sozinho de novo. Nem a Koneko na frente da irmã. Nem a Rias na sacada, com o caderno vermelho, olhando um céu que não respondia. Nem a Sona na sala do rádio. Ninguém.
+
+Levantou.
+
+### Balance Breaker
+
+A joia verde no dorso da mão esquerda acendeu. Mais forte do que nunca. Tão forte que a clareira inteira ficou verde.
+
+**Boosted Gear:**
+
+— *Welsh Dragon Balance Breaker!*
+
+A armadura veio.
+
+Vermelha. Inteira. Do pé à cabeça. Placas grossas, de escama de dragão, cobrindo o corpo todo. Asas nas costas. Um capacete com chifres, com uma faixa verde onde deviam estar os olhos. Joias verdes no peito, nos braços, nos joelhos.
+
+A névoa da Kuroka bateu nela e não entrou.
+
+O Issei ficou de pé, no meio da clareira, de armadura vermelha, respirando fundo, sentindo o veneno sair do corpo como água sai de um pano torcido.
+
+A Kuroka deu um passo para trás.
+
+O Bikou parou de girar o bastão.
+
+A Rias, do outro lado, ficou olhando com a boca aberta.
+
+A Koneko virou. Olhou para cima. Para o capacete com chifres.
+
+**Koneko:**
+
+— Senpai?
+
+**Issei:**
+
+— Sou eu.
+
+A voz saiu de dentro do capacete. Funda. Um pouco diferente.
+
+A Koneko ficou olhando para a armadura vermelha muito tempo. E, pela primeira vez desde que tinha visto o gato no parapeito, ela quase sorriu.
+
+**Koneko:**
+
+— Parece com a dele.
+
+O Issei não entendeu na hora. Depois entendeu.
+
+### Lá em cima
+
+Na ponte da Infinity, o painel inteiro piscou.
+
+Uma luz vermelha. Um número novo. Uma linha nova, subindo rápido numa tela que ninguém tinha olhado o dia inteiro.
+
+O Shockwave virou o olho para ela.
+
+**Shockwave:**
+
+— Assinatura nova. Floresta atrás do hotel. Portador do Dragão Vermelho. Balance Breaker. Nível de energia subindo.
+
+Ninguém respondeu. Na ponte, só tinha o V, no degrau, com o livro. E o Arthur, que tinha subido da festa no meio da noite porque a Sylvie disse que alguma coisa ia acontecer.
+
+E, na janela grande, de pé em cima da marca gasta no chão, o Slayer.
+
+Ele virou o capacete. Não para a janela. Para a tela. Para a linha vermelha subindo.
+
+Ficou olhando um tempo.
+
+**Arthur:**
+
+— Ele conseguiu.
+
+O Slayer não respondeu.
+
+Mas o Arthur, que estava do lado, viu uma coisa que nunca tinha visto, em todo o tempo que conhecia aquele homem. O capacete inclinou. Só um pouco. Para baixo. E voltou.
+
+Um aceno.
+
+*Ele acenou de volta*, disse a Sylvie na cabeça do Arthur. *Para o garoto. Do jeito dele.*
+
+*O garoto não viu.*
+
+*Não precisa ver.*
+
+### O recuo
+
+Na clareira, o Bikou olhou para o Issei de armadura. Depois para o céu. Para a mancha escura comprida lá longe.
+
+**Bikou:**
+
+— Kuroka. Chega.
+
+**Kuroka:**
+
+— Eu não terminei.
+
+**Bikou:**
+
+— Terminou, sim. O garoto acordou o dragão. A ruiva está querendo explodir a floresta. E tem uma nave de vinte e seis quilômetros olhando para a gente desde que a gente chegou. Eu senti. Você sentiu.
+
+A Kuroka olhou para o céu. Pela primeira vez, séria.
+
+**Kuroka:**
+
+— O cara do portão.
+
+**Bikou:**
+
+— O cara do portão. Ele não desceu. Mas, se ele descer, eu não quero estar aqui. O Vali não quis estar no portão. Eu aprendi.
+
+A Kuroka ficou quieta. Depois olhou para a Koneko. Muito tempo.
+
+**Kuroka:**
+
+— Shirone. Eu volto.
+
+**Koneko:**
+
+— Eu sei.
+
+**Kuroka:**
+
+— Da próxima vez, você vem.
+
+**Koneko:**
+
+— Da próxima vez, eu vou estar mais forte.
+
+A Kuroka sorriu. Um sorriso diferente. Quase orgulhoso.
+
+E os dois sumiram. Numa névoa escura, rápida, que se desfez entre as árvores.
+
+A barreira caiu.
+
+### Depois
+
+A armadura do Issei sumiu devagar. Ele caiu sentado no chão da clareira, de terno rasgado, sem força nenhuma.
+
+A Koneko sentou do lado dele.
+
+A Rias chegou correndo. Abraçou os dois de uma vez. Do jeito da mãe dela, na varanda. Tão forte que doeu.
+
+Ficaram os três ali, sentados no chão da floresta, debaixo do céu roxo, sem dizer nada.
+
+Pelas árvores, chegaram outros. O Kiba e a Xenovia, de espada na mão, atrasados, porque o salão era longe. A Akeno. A Asia, correndo, com a luz verde já acesa nas mãos. O Tannin, enorme, pousando na beira da clareira, que tinha sentido o Ddraig acordar lá das montanhas e vindo voando. O Azazel, de terno, com uma taça na mão, que não tinha largado.
+
+E, encostado numa árvore, de farda de gala, de máscara, o Ghost. Que ninguém tinha visto chegar.
+
+Ele olhou para o Issei. Para a Koneko. Para a Rias.
+
+Não disse nada.
+
+Depois virou e foi embora pela floresta. Sem pressa.
+
+### O aviso
+
+Mais tarde, de volta ao castelo Gremory, com o Issei dormindo num sofá e a Koneko dormindo no colo da Rias, o Azazel recebeu uma ligação.
+
+Atendeu na varanda grande. Olhando para a Infinity, parada no céu.
+
+Ouviu muito tempo. Depois desligou. E ficou olhando para o celular.
+
+O Sirzechs chegou do lado dele.
+
+**Sirzechs:**
+
+— Problema?
+
+**Azazel:**
+
+— Visita.
+
+**Sirzechs:**
+
+— De quem?
+
+O Azazel guardou o celular.
+
+**Azazel:**
+
+— Do velho de um olho só. O deus dos nórdicos. Odin. Ele vai visitar o Japão. Quer conversar sobre a paz. Quer saber se as três facções estão falando sério.
+
+O Sirzechs ficou quieto.
+
+**Azazel:**
+
+— E ele ouviu falar de uma coisa no céu.
+
+Os dois olharam para cima. Para o casco escuro de vinte e seis quilômetros.
+
+Lá dentro, de pé na janela grande, de costas para tudo, alguém continuava olhando para baixo.
+
+<!-- fim do capítulo 50 -->
