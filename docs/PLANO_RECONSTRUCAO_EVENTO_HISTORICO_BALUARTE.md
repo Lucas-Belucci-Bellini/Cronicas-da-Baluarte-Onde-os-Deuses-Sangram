@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 3.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 3.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -370,7 +370,8 @@ flowchart TD
  JP5 --> FIN5[Apoio financeiro aos jovens: cap 16]
  JP5 --- FOW5[Agente William Fowler: contato governamental, cap 18]
  CPR --> IAC5[Arquivos históricos do Conselho de Iacon: mencionados]
- CPR --> BC5[Base Bastion-Cybertron: construção iniciada no cap 23]
+ CPR --> BC5[Base Bastion-Cybertron: 90% concluída no cap 26]
+ BC5 --> START5[Start Inicial de Primus: pendente]
  BC5 --> PC5[Poço das Centelhas / núcleo de Primus]
  BC5 --> ENG5[Engenheiros UAC e UNSC]
  CPR --> KA5[Kaon: infraestrutura industrial disputada]
@@ -441,7 +442,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 2.4
+## 14. Diagrama de comando das equipes — versão 2.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -485,6 +486,7 @@ flowchart TD
  PR3 --> CON5[Conselho dos Primes: coordenação conjunta no cap 23]
  B --> BCMD5[Base Bastion-Cybertron: comando permanente a confirmar]
  BCMD5 --> ENGCO5[UAC e UNSC: construção conjunta]
+ BCMD5 --> RWE5[Ratchet e engenheiros de Wheeljack: coordenação técnica no cap 25; variante a confirmar]
  COORD5 --> MAG5[Saber, Shirou, Rin e Archer: apoio mágico]
  AK4 --> LOG5[Price e V: logística dos hangares]
  AUT --> WFC5[Autobots WFC: grupo distinto]
@@ -508,8 +510,9 @@ flowchart TD
  SUP5 --- MIKO5
  PRIME5 --> CLI5[Cliffjumper: falecido]
  DEC5 --- DECP5[Decepticons TF Prime: grupo distinto]
- DECP5 --> MGP5[Megatron TF Prime: desaparecido no cap 21; morte não confirmada]
- DECP5 --> SSP5[Starscream TF Prime: subordinado]
+ DECP5 --> MGP5[Megatron TF Prime: morte oficial no cap 25; recuperação tentada no cap 26]
+ DECP5 --> SSP5[Starscream TF Prime: assume comando no cap 26]
+ DECP5 --> SWP5[Soundwave TF Prime: integrante]
  DECP5 --> BD5[Breakdown]
  DECP5 --> KO5[Knock Out]
  B --- DEC5[Decepticons WFC: organização externa]
@@ -603,3 +606,7 @@ Final do capítulo 17, capítulos 18–19 e parte do 20. William Fowler chega a 
 ### Arco 05 — sétima passagem (linhas 1081–1260)
 
 Final do capítulo 20, capítulos 21–22 e parte do 23. Ponte Espacial destruída; Optimus TF Prime resgatado por Slayer e Chief; Megatron TF Prime desaparecido, morte não confirmada. Luthor, Breakdown e Knock Out permanecem em Cybertron Prime. Poço das Centelhas e núcleo de Primus identificados; Base Bastion-Cybertron em construção no cap 23, engenheiros UAC e UNSC colaboram, comando permanente indefinido. Conselho dos Primes coordena três grupos Autobots, sem fusão institucional permanente confirmada. Luthor busca controle da infraestrutura industrial, enquanto Slayer declara intenção de restaurar a vida do planeta; energia necessária ainda indisponível. Jack, Miko e Raf demonstram impacto emocional do conflito, relevante para caracterização e acolhimento civil. Para evento: história da reconstrução, reconhecimento dos engenheiros, representação dos três Primes e preservação cultural. Não tratar Cybertron como restaurado neste ponto. Diagramas mestre 3.1 e comando 2.4. Próxima linha 1261. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — oitava passagem (linhas 1261–1440)
+
+Final do capítulo 23 e capítulos 24–26. Luthor banido ao Inferno no cap 24, morte não confirmada. Base Bastion-Cybertron chega a 90% de conclusão no cap 26; Start Inicial de Primus pendente. Ratchet e engenheiros de Wheeljack colaboram na construção no cap 25, variantes não explicitadas nesse trecho. Megatron TF Prime oficialmente morto no cap 25, mas Knock Out e Breakdown tentam recuperá-lo no cap 26; Starscream assume comando e Soundwave aparece. Continuidade: Knock Out e Breakdown reaparecem após derrota no cap 24, sem transição explícita; fala de Optimus sobre destino de Megatron no cap 24 diverge da recuperação em Nevada no cap 25. Não corrigir cânone. Para evento: galeria de reconstrução, reconhecimento de engenharia e cronologia das lideranças. Diagramas mestre 3.2 e comando 2.5. Próxima linha 1441. Nenhum original ou configuração Vercel alterado.
