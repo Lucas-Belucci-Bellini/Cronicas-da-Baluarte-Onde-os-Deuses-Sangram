@@ -272,3 +272,11 @@ Final do capítulo 13, capítulos 14–15 e início do 16. Slayer diferencia par
 Aplicação ao evento: registrar o precedente narrativo dos portais permanentes, sem presumir que os destinos Infinity e Terra Oca já estejam conectados. Propor pavilhão cultural de Night City, participação de V e Johnny condicionada à cronologia posterior e diálogos sobre tecnologia e autonomia. Para os 27 quarteirões, distinguir a proposta festiva da ocupação militar descrita no arco; prever consentimento dos moradores, compensação justa e preservação da memória local. Não transportar procedimentos de infiltração para o planejamento festivo.
 
 Estado: arco 03 parcialmente revisado até linha 900; próxima passagem linha 901. Nenhum original alterado.
+
+### Arco 03 — sexta passagem (linhas 901–1080)
+
+Final do capítulo 16, capítulos 17–18 e início do 19. O Portal de Resposta Rápida passa de proposta a conexão ativa entre a Fortaleza e o Ninho do Fantasma (BMRR-NC), em Night City. O capítulo 18 descreve distância de milhares de quilômetros, sem valor exato. Artoria identifica a regeneração dos 28 Selos de Comando de Shirou no capítulo 17. Jackie Welles aparece vivo, caloroso e próximo de V, que mantém humor e desconfiança. Johnny permanece holográfico neste trecho. V recebe tratamento fictício para o Relic, mas o resultado definitivo ainda não está confirmado. Saburo e Yorinobu Arasaka são mencionados na trama corporativa; Yorinobu aparece no capítulo 19. O Simulador de Selo de Comando introduz o tema da autonomia dos Servos frente à tecnologia corporativa.
+
+Aplicação ao evento: atualizar o portal de Night City para conexão confirmada nesta etapa do cânone; propor exposição histórica de mobilidade dimensional e convivência entre V, Jackie e Johnny, condicionada aos desfechos posteriores. Considerar uma mesa de debates sobre ética da tecnologia e autonomia, com Rin, Artoria e pesquisadores. A defesa dos vizinhos por V reforça a importância de ouvir moradores no projeto dos 27 quarteirões. Não presumir consentimento de todos os residentes nem reproduzir procedimentos militares do arco no evento.
+
+Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1081. Nenhum arquivo original alterado.
