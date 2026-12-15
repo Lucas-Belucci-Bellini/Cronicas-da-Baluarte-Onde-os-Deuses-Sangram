@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 3.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -397,6 +397,14 @@ flowchart TD
  TU5 --> FDG5[Força de Defesa Global]
  B --> SH6[Fortaleza do Sherrodome: central ativa no arco 06]
  SH6 --> IA6[IA do Sherrodome]
+ SH6 --> OR6[Hangar orbital mencionado no cap 5]
+ SH6 --> VE6[VEGA: suporte tecnológico]
+ ALFA6 --> PE6[Pelican-01: transporte]
+ ALFA6 --> HJ6[Jaeger Hell-Breaker: distinto da nave USC-Hellbreaker]
+ B --> BR6[Equipe Bravo: criada no cap 7]
+ M --> HON6[Honolulu]
+ M --> SF6[São Francisco]
+ M --> NV6[Nevada: segundo MUTO]
  SH6 --> NAV6[Navio de Operações: nome próprio e capitão pendentes]
  NAV6 --> MED6[Ala médica e manutenção]
  D --> MON6[Monarca: pesquisa de Titãs]
@@ -481,7 +489,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.2
+## 14. Diagrama de comando das equipes — versão 3.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -541,6 +549,14 @@ flowchart TD
  AL6 --> AUT6[Optimus Bayverse / Bumblebee]
  AL6 --> J6[Cinco Jaegers: Gipsy Danger unidade líder]
  AL6 --> TF6[141: Price / Ghost / Soap]
+ TF6 --> GS6[Ghost e Soap: liderança circunstancial de resgate no cap 7]
+ S --> BRAV6[Bravo: fundada por Slayer; comandante e vice não confirmados]
+ BRAV6 --> BK6[Ben Kerry]
+ BRAV6 --> DA6[David Armstrong]
+ BRAV6 --> VT6[Victor Troska]
+ BRAV6 --> AG6[Agente 47]
+ BRAV6 --> SAM6[Sam Fisher]
+ BRAV6 --> FOR6[Ford Brody]
  AL6 --- GF6[G-Man / Gordon Freeman]
  AL6 --> RF6[Reforços: Cooper / BT-7274 / Kratos / Gilgamesh]
  AL6 --> VR6[V e Ratchet: suporte]
@@ -713,3 +729,7 @@ Final do capítulo 43 e capítulos 44–46. Davoth derrotado no cap 45; Godzilla
 ### Primeira passagem (linhas 1–180)
 
 Meses após queda de Davoth, capítulos 1–3 e início do 4. ALFA TIME criada por Slayer, comando explicitamente mantido no cap 3 mesmo em cooperação com Marinha dos EUA. Núcleo Master Chief/Titus e Ultramarines; Shirou/Saber/Rin/Archer; Dante/Vergil; Optimus Bayverse/Bumblebee; cinco Jaegers com Gipsy Danger como unidade líder; 141 Price/Ghost/Soap; G-Man/Gordon. Reforços Cooper/BT-7274/V/Kratos/Gilgamesh/Ratchet no cap 3. Pentecost fala pelo Gipsy Danger no cap 2; não inferir troca permanente de piloto ou liderança dos cinco. Sherrodome possui IA central e Navio de Operações com hangar, manutenção, centro tático e ala médica; nome próprio, dimensões e capitão pendentes. Hellbreaker transporta equipe no cap 1. Monarca pesquisa Titãs; Stenz anuncia jurisdição da Marinha sobre projeto, sem subordinação de Alfa Time. Ford, Elle, Sam, Joe e Sandra Brody identificados; Joe falece no cap 4 apesar dos cuidados de Ratchet. Slayer demonstra respeito pelo luto de Ford. Ishiro Serizawa apresenta história ficcional de Gojira e parasitas; não confundir com história real. Divergência: descrição inicial da criatura no cap 1 difere do MUTO no cap 2, identidade a confirmar. Para evento: pavilhão de história natural dos Titãs, reconhecimento de cientistas e equipes médicas, representação independente de Monarca e Alfa Time, acolhimento de famílias. Diagramas mestre 3.9 e comando 3.2. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — segunda passagem (linhas 181–360)
+
+Final do capítulo 4, capítulos 5–6 e parte do 7. Serizawa interpreta Godzilla como restaurador do equilíbrio; V colabora com Monarca. VEGA e hangar orbital do Sherrodome mencionados, Pelican-01 identificado. Jaeger Hell-Breaker pilotado por Slayer no cap 5, distinto da nave USC-Hellbreaker; relação com DEUS IRAE não esclarecida. Cap 6 identifica Striker Eureka, Cherno Alpha, Crimson Typhoon e Gipsy Danger; não inferir substituição definitiva do quinto. Ghost e Soap lideram resgate circunstancial de Ford e Akio no cap 7. Bravo fundada por Slayer com Ben Kerry, David Armstrong, Victor Troska, Agente 47, Sam Fisher e Ford Brody; comandante permanente e vice não nomeados. Ford demonstra cuidado com Akio; Chief prioriza civis; Slayer defende transparência e acolhimento familiar, Serizawa cautela científica, Stenz diverge de Serizawa sobre Titãs. Elle e Sam aparecem em São Francisco no cap 6, embora Slayer encaminhe Ford ao aeroporto de Honolulu para encontrá-los no cap 5: continuidade a verificar. Segundo MUTO emerge em Nevada. Para evento: catálogo separado de naves e Jaegers, exposição histórica da Bravo, reconhecimento de resgate civil e ciência Monarca. Diagramas mestre 4.0 e comando 3.3. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
