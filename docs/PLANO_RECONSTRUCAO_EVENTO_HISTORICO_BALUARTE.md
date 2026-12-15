@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 3.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 3.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -384,6 +384,12 @@ flowchart TD
  D --> COL5[Coalizão multiversal circunstancial: cap 39]
  COL5 --> IMP5[Imperium da Humanidade]
  COL5 --> GAL5[Império Galáctico]
+ COL5 --> JEDI5[Jedi e frota rebelde: cap 41]
+ COL5 --> INF5[Infinity: presença no cap 40]
+ GAL5 --> EXE5[Executer: grafia do original, cap 41]
+ COL5 --> RETCOL5[Retorno de delegações aos seus domínios: cap 42]
+ D --> URD5[Urdak / Maykrs: nova ameaça]
+ URD5 --> DAV5[Davoth: retorno no cap 43]
  COL5 --> HEL5[Helldivers: convocados]
  COL5 --> T05[Terra-0: NATO, EUA e Rússia no contexto ficcional]
  COL5 --> AD5[Argent D'Nur]
@@ -461,7 +467,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 2.9
+## 14. Diagrama de comando das equipes — versão 3.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -512,7 +518,11 @@ flowchart TD
  B --- COAL5[Coalizão circunstancial do cap 39]
  COAL5 --> IMPER5[Imperador da Humanidade: autoridade identificada]
  COAL5 --> NATO5[NATO: general sem nome]
- COAL5 --> OUT5[Helldivers e Império Galáctico: líderes não identificados no trecho]
+ COAL5 --> OUT5[Helldivers: líder presente, nome não informado]
+ COAL5 --> HOOD5[Lord Hood: coordenação UNSC no cap 40]
+ COAL5 --> TARK5[Tarkin: coordenação imperial no cap 40]
+ TARK5 --- VADER5[Darth Vader: esquadrão pessoal mencionado]
+ COAL5 --> LUKE5[Luke Skywalker: liderança Jedi no cap 41]
  COAL5 --> ADCO5[Cavaleiros da Noite / Sentinelas: comando específico a confirmar]
  B --> CIV35[Ratchet e V: acolhimento de June Darby no cap 35]
  B --> BCMD5[Base Bastion-Cybertron: comando permanente a confirmar]
@@ -541,9 +551,9 @@ flowchart TD
  SUP5 --- MIKO5
  PRIME5 --> CLI5[Cliffjumper: falecido]
  DEC5 --- DECP5[Decepticons TF Prime: grupo distinto]
- DECP5 --> MGP5[Megatron TF Prime: restaurado e novamente líder no cap 27]
- DECP5 --> SSP5[Starscream TF Prime: perde comando no cap 27]
- DECP5 --> SHP5[Shockwave TF Prime: cientista, retorno no cap 28]
+ DECP5 --> MGP5[Megatron TF Prime: morte no cap 41]
+ DECP5 --> SSP5[Starscream TF Prime: rendição no cap 41; isolamento lunar no cap 42]
+ DECP5 --> SHP5[Shockwave TF Prime: pesquisa sob custódia nos caps 42–43]
  DECP5 --- TR5[Trégua circunstancial com Baluarte no cap 29]
  DECP5 --> SWP5[Soundwave TF Prime: integrante]
  DECP5 --> BD5[Breakdown]
@@ -659,3 +669,7 @@ Final do capítulo 33, capítulos 34–35 e início do 36. Trégua com Megatron 
 ### Arco 05 — décima segunda passagem (linhas 1981–2160)
 
 Final do capítulo 36, capítulos 37–39. Megatron sobrevive e Starscream o resgata; Shockwave permanece cientista e pesquisa Predacons, retorno destes ainda não confirmado. Terra Unificada possui cidades flutuantes, forjas automatizadas e refinarias de Energon; Neo-Brasil mencionado. Jack Cooper pilota Pelican no cap 37. Chief recebe coordenação global com Optimus Bayverse e WFC no cap 38; Optimus TF Prime acompanha Slayer. Cap 39 apresenta coalizão circunstancial: Cavaleiros da Noite/Sentinelas de Argent D'Nur, UNSC convocada, Imperium e Imperador, Space Marines, Helldivers convocados, Império Galáctico, NATO/EUA/Rússia da Terra-0 ficcional. General NATO sem nome; líderes específicos de Helldivers e Império Galáctico não identificados. Não inferir subordinação permanente nem equivalência entre Cavaleiros da Noite do arco 03 e todos os Sentinelas. Continuidade: transição da viagem anunciada no cap 38 para reunião na base no cap 39 não explicitada. Para evento: pavilhões culturais das delegações, história das cidades flutuantes, engenharia civil e reconhecimento das lideranças independentes; confirmar relações vigentes no arco 25. Diagramas mestre 3.6 e comando 2.9. Próxima linha 2161. Nenhum original ou configuração Vercel alterado.
+
+### Arco 05 — décima terceira passagem (linhas 2161–2340)
+
+Final do capítulo 39, capítulos 40–42 e parte do 43. Lord Hood e Grande Moff Tarkin coordenam suas respectivas forças no cap 40; líder dos Helldivers não nomeado. Darth Vader e esquadrão pessoal mencionados; Luke Skywalker lidera Jedi, frota rebelde integrada circunstancialmente no cap 41. Infinity presente no cap 40, Executer (grafia original) com Tarkin no convés no cap 41; capitães permanentes não confirmados. Nemesis derrubada, Megatron morre, Starscream rende-se e aceita isolamento lunar. Shockwave trabalha sob custódia nos caps 42–43. Delegações retornam aos seus domínios no cap 42, não presumir incorporação permanente. Reserva de Energon começa a estabilizar Primus, restauração completa não confirmada. Maykrs/Urdak e Khan Maykr introduzidos como nova ameaça; Davoth retorna no cap 43. Frequência Negativa e ruptura do selo são explicações ficcionais apresentadas por Shockwave. Continuidade: retorno de Shockwave ao trabalho após derrota sem transição detalhada; sequência temporal entre caps 42 e 43 a verificar. Para evento: catálogo histórico de naves, delegações independentes, reconstrução e memória da paz; confirmar disponibilidade no arco 25. Diagramas mestre 3.7 e comando 3.0. Próxima linha 2341. Nenhum original ou configuração Vercel alterado.
