@@ -51248,3 +51248,5749 @@ A ata foi pendurada ao lado do mapa dos nove setores. Issei acrescentou uma foto
 O grupo saiu do salão junto. Do lado de fora, o portão entre as casas estava aberto; os moradores passavam para a feira, e Soap chamava a equipe para o almoço. A rotina voltava, mas ninguém voltava ao ponto de antes.
 
 <!-- fim do capítulo 80 -->
+
+## Capítulo 81 — Quer conhecer?
+
+*Na tarde do último dia do Evento Histórico Parte 3, algumas horas antes da corrida final e do encerramento narrados no capítulo anterior.*
+
+### O problema com a churrasqueira
+
+O Slayer estava discutindo com uma churrasqueira.
+
+Não porque tivesse adquirido consciência. A churrasqueira era perfeitamente comum, feita de metal, carvão e uma roda que travava sempre que alguém tentava mudar sua posição. O problema era o Deadpool, que tinha amarrado dois escapamentos cromados à lateral e insistia que aquilo aumentava o desempenho térmico.
+
+**Slayer:**
+
+— Wade, isso está mandando fumaça para dentro do cooler.
+
+**Deadpool:**
+
+— Defumação de bebidas. Mercado novo.
+
+**Slayer:**
+
+— Tira essa merda daí antes que o Soap descubra por que o gelo dele tem gosto de carvão.
+
+Rias chegou a tempo de ver Deadpool retirar um dos tubos. O outro ficou preso. Dante, sentado sobre a bancada da oficina com um prato na mão, ofereceu ajuda sem fazer qualquer movimento para se levantar.
+
+**Dante:**
+
+— Posso cortar.
+
+**Slayer:**
+
+— Você também falou isso da toalha.
+
+**Dante:**
+
+— E resolveu.
+
+**Slayer:**
+
+— Ela precisava de um nó, Dante. Agora tem duas toalhas pequenas e uma mesa suja.
+
+Rias riu. Ainda lhe chamava a atenção a facilidade com que aqueles homens voltavam a discutir coisas pequenas. Ela os vira diante de Loki. Tinha visto a expressão dos guerreiros do Submundo ao perceberem que a Baluarte não precisava levantar a voz para ser levada a sério. Agora o comandante segurava uma chave de boca e discutia a aerodinâmica de uma churrasqueira.
+
+Ele soltou o segundo escapamento, deixou-o sobre a bancada e entregou a ferramenta à mecânica.
+
+**Slayer:**
+
+— Pronto. Voltou a ser um objeto que assa carne.
+
+**Deadpool:**
+
+— Você matou uma inovação.
+
+**Slayer:**
+
+— Vou matar a outra se você ligar aquele som no carrinho do pão.
+
+Do outro lado do pátio, o carrinho do pão tocou uma buzina.
+
+O Slayer virou devagar.
+
+**Deadpool:**
+
+— Aquilo é tradição cultural. Precisamos respeitar.
+
+### A frase que ficou
+
+Rias acompanhou o comandante até a parte sombreada do muro. Dali enxergavam os carros nos boxes, o palco em preparação e Issei tentando explicar a Sairaorg por que o retrovisor rosa do carro de Wade não combinava com absolutamente nada.
+
+O Slayer abriu uma garrafa de água.
+
+**Slayer:**
+
+— Você está pensando em alguma coisa desde o almoço. Vai perguntar ou quer continuar olhando para o meu capacete como se ele fosse responder sozinho?
+
+Ela cruzou os braços.
+
+**Rias:**
+
+— Talvez eu estivesse esperando você terminar de salvar o mundo da churrasqueira.
+
+**Slayer:**
+
+— Aquela missão foi difícil. Pode falar.
+
+Rias olhou para o movimento na praça. Não queria que a pergunta parecesse desconfiança. Também não queria fingir que a curiosidade desaparecera.
+
+**Rias:**
+
+— Na Infinity, quando meu irmão convidou vocês para conhecer o Submundo… você disse que já tinha ido a um lugar de demônios. Mais de uma vez.
+
+O humor não desapareceu do rosto dele de uma vez. Apenas deixou de ocupar a conversa.
+
+**Slayer:**
+
+— Lembro.
+
+**Rias:**
+
+— “Não foi legal.”
+
+**Slayer:**
+
+— Para eles.
+
+**Rias:**
+
+— Eu também lembro dessa parte.
+
+Um carro acelerou no pátio e morreu logo depois. Os mecânicos soltaram um coro de provocações. Slayer esperou o barulho baixar.
+
+**Slayer:**
+
+— Você ficou imaginando um lugar parecido com a sua casa, só que em guerra.
+
+Rias demorou a responder.
+
+**Rias:**
+
+— No começo, sim. Depois de conversar com o Anos, achei que talvez fosse um reino destruído. E depois de ver o que aconteceu com Loki… parei de achar que consigo imaginar direito.
+
+Ele acompanhou com os olhos um grupo de convidados atravessando a praça. Uma criança puxava a mão do pai, querendo voltar à exposição dos carros. A cena pareceu prendê-lo por um instante.
+
+**Slayer:**
+
+— Quer conhecer?
+
+Rias olhou para ele.
+
+**Rias:**
+
+— O quê?
+
+**Slayer:**
+
+— O inferno de onde eu vim. Um dos lugares onde lutei. Você me mostrou a sua casa. Posso mostrar por que levei um tempo para entender o convite do seu irmão.
+
+Ela chegou a procurar ironia na expressão dele.
+
+Não encontrou.
+
+### A resposta de Rias
+
+Antes de responder ao convite, Rias acompanhou com os olhos um carro azul atravessando o pátio. A mecânica estava ao volante; uma criança, sentada com a mãe na arquibancada, apontava para o desenho pintado na porta. Era a imagem de uma casa entre duas rodas.
+
+Pareceu uma coisa pequena demais para ficar presa em sua memória. Mesmo assim, ficou.
+
+Na nave, Rias fizera perguntas sobre cidades, famílias e formas de governo. Tinha tentado entender a Baluarte usando o que conhecia. Um exército precisava de uma autoridade, uma nave precisava de um porto, um homem cercado de soldados precisava de alguma explicação que coubesse na história de um reino.
+
+O Slayer nunca coubera completamente nessas respostas.
+
+Ela sabia que era forte. Sabia que tinha passado por guerras. Mas a distância entre saber uma frase e entender uma experiência aparecia toda vez que alguém mencionava o lugar de onde ele viera.
+
+**Rias:**
+
+— Quando você me convidou, por um segundo eu pensei numa visita como a que fizemos ao Submundo. Achei que precisava avisar alguém, escolher uma roupa, descobrir a quem me apresentar.
+
+O comandante olhou para a praça.
+
+**Slayer:**
+
+— Foi mais ou menos o caminho que minha cabeça fez ao contrário quando seu irmão me convidou. Eu estava tentando entender por que alguém queria levar a própria irmã para um lugar como o que eu conhecia.
+
+**Rias:**
+
+— E ele queria levar você para conhecer uma família.
+
+**Slayer:**
+
+— E reclamar de uma festa adiada. Eu demorei um pouco para acompanhar essa parte.
+
+Rias sorriu, lembrando a seriedade de Sirzechs na ponte.
+
+**Rias:**
+
+— Ele ficou pensando durante horas na maneira de fazer aquele pedido. Não queria que você achasse que era uma armadilha.
+
+**Slayer:**
+
+— Eu percebi. O homem escolheu cada palavra como se estivesse pisando em vidro. Tive vontade de mandar ele sentar antes que gastasse o chão.
+
+**Rias:**
+
+— Podia ter mandado.
+
+**Slayer:**
+
+— Podia. Estou melhorando nisso.
+
+Ela olhou para ele e depois para a oficina. Melhorar, naquele caso, não significava que se tornara uma pessoa inteiramente diferente. Era o mesmo homem do hangar, mas agora deixava que o conhecessem por mais coisas além do silêncio.
+
+Rias percebeu que também tinha mudado. Na primeira visita, queria principalmente ser recebida. Naquele momento, queria saber o que havia por trás de uma reação que não compreendia.
+
+Não era a mesma curiosidade.
+
+**Rias:**
+
+— Não quero ir para voltar dizendo aos outros que descobri uma arma maior do que imaginavam.
+
+O Slayer a encarou por alguns segundos.
+
+**Slayer:**
+
+— Então não olha para mim como uma arma durante o caminho inteiro. Pergunta o que quer saber. Se eu não quiser responder, aviso. Isso costuma funcionar melhor que inventar a resposta olhando para a armadura.
+
+Ela aceitou a observação sem se defender. Havia feito aquilo mais vezes do que gostaria de admitir.
+
+**Rias:**
+
+— Agora?
+
+**Slayer:**
+
+— Temos tempo antes da final. O Price está aqui, a equipe está inteira e o Dante já perdeu o direito de mexer na cozinha. É uma janela rara.
+
+Rias deixou escapar uma risada curta. Depois voltou a olhar para a garrafa nas mãos dele.
+
+**Rias:**
+
+— Quando você diz conhecer… está falando de uma imagem? De alguma gravação?
+
+**Slayer:**
+
+— Estou falando de ir. Mas você precisa entender uma coisa antes de aceitar: não é uma visita a uma cidade. Não vou te levar para conversar com um governante. O lugar pode tentar nos matar assim que chegarmos.
+
+Ela ficou quieta.
+
+O Slayer continuou, sem solenidade e sem usar o risco como provocação.
+
+**Slayer:**
+
+— Eu conheço a entrada. Posso manter você protegida enquanto verifico a região. Se você quiser voltar, voltamos. Não existe prêmio por ficar lá mais tempo do que precisa.
+
+**Rias:**
+
+— Você costuma convidar as pessoas desse jeito?
+
+**Slayer:**
+
+— Não. Normalmente elas descobrem o destino quando o Price manda vestir a armadura.
+
+**Price:**
+
+— E normalmente você me avisa antes de oferecer uma excursão.
+
+O capitão estava a alguns passos, segurando dois copos de chá. Entregou um ao comandante e olhou para Rias.
+
+**Price:**
+
+— Ele explicou direito?
+
+**Rias:**
+
+— Explicou o bastante para eu saber que não é uma brincadeira.
+
+**Price:**
+
+— Então falta explicar o bastante para você escolher.
+
+Slayer aceitou a correção sem discutir. Disse qual seria o ponto de chegada: uma elevação antiga, cercada por terreno aberto, usada por ele como referência em passagens anteriores. Não sabia se a região permanecia vazia. Não levariam a nave inteira, nem abririam uma passagem na praça. Usariam uma câmara isolada da Infinity, com Shockwave acompanhando o retorno.
+
+Rias fez perguntas. Sobre o ar, sobre magia, sobre a possibilidade de uma criatura acompanhar a travessia. Ouviu respostas diretas. Algumas eram tranquilizadoras. Outras, não.
+
+Quando terminou, foi ela quem retomou o convite.
+
+**Rias:**
+
+— Eu quero ir.
+
+O capitão não tentou decidir por ela. Olhou para o Slayer e esperou.
+
+**Slayer:**
+
+— Então vamos preparar a passagem.
+
+### Quem fica na festa
+
+Issei quase deixou cair o copo quando soube.
+
+**Issei:**
+
+— Você vai aonde?
+
+Rias precisou repetir. Akeno, que estava ao lado dele, parou de mexer o chá. Kiba olhou imediatamente para o comandante.
+
+**Rias:**
+
+— Vou com ele conhecer um lugar do mundo de origem dele. Volto antes do encerramento.
+
+**Issei:**
+
+— Eu posso ir junto.
+
+**Slayer:**
+
+— Hoje, não.
+
+Issei abriu a boca, mas o comandante explicou antes que a recusa virasse uma disputa.
+
+**Slayer:**
+
+— Com uma visitante, eu conheço a posição de cada pessoa sem dividir atenção. Com um grupo, a visita muda de natureza. Não vou improvisar isso porque alguém resolveu levantar a mão.
+
+Rias se aproximou de Issei.
+
+**Rias:**
+
+— Foi uma escolha minha. O Price vai saber onde estamos. Akeno também. Quando eu voltar, conversamos.
+
+**Akeno:**
+
+— Você está animada ou preocupada?
+
+Rias pensou antes de responder.
+
+**Rias:**
+
+— As duas coisas.
+
+Akeno assentiu. A resposta honesta a tranquilizou mais que uma promessa de passeio fácil.
+
+Deadpool apareceu carregando um capacete de motociclista coberto de adesivos.
+
+**Deadpool:**
+
+— Trouxe proteção e uma oportunidade excelente de patrocínio.
+
+O Slayer olhou para o capacete.
+
+**Slayer:**
+
+— Isso tem o teu nome escrito na testa.
+
+**Deadpool:**
+
+— Patrocínio.
+
+**Slayer:**
+
+— Guarda.
+
+Wade percebeu a expressão de Price. Abaixou o capacete e perguntou, com a voz menos espalhafatosa, se precisavam dele em algum lugar.
+
+**Price:**
+
+— Na festa. Mantém o pessoal ocupado.
+
+**Deadpool:**
+
+— Finalmente uma missão compatível com meu talento.
+
+Antes de ir, apontou para o comandante.
+
+**Deadpool:**
+
+— Volta. Eu não vou explicar sozinho por que tem um escapamento dentro do cooler.
+
+### A porta da Infinity
+
+Antes de embarcar no transporte, Rias voltou uma última vez à mesa dos amigos. Kiba lhe entregou a pequena bolsa que deixara no banco. Ela retirou o telefone e guardou o restante com Akeno.
+
+**Kiba:**
+
+— Quer que eu avise seu irmão?
+
+**Rias:**
+
+— Ele está trabalhando. Vou deixar uma mensagem dizendo que saí com o Slayer e que Price está acompanhando. Quando voltar, converso pessoalmente.
+
+Kiba assentiu. Não tentou transformar o próprio cuidado num motivo para decidir por ela.
+
+Xenovia chegou com Asia. A primeira perguntou se Rias levaria alguma arma; a segunda quis saber quando tinha bebido água pela última vez. As duas perguntas, tão diferentes, fizeram-na perceber de quantas maneiras os amigos podiam demonstrar preocupação.
+
+**Rias:**
+
+— Não vou lutar. E acabei de beber.
+
+**Xenovia:**
+
+— Ele disse isso?
+
+**Rias:**
+
+— Eu também estou dizendo.
+
+Xenovia pensou por um instante e assentiu.
+
+**Xenovia:**
+
+— Certo. Quando voltar, quero saber se o lugar é parecido com alguma coisa que estudamos.
+
+**Asia:**
+
+— Quando ela quiser contar.
+
+**Xenovia:**
+
+— Quando quiser contar.
+
+O Slayer esperava perto do transporte, conversando com Price. Rias viu o capitão apontar para o relógio e depois para a nave. Não conseguiu ouvir a resposta, mas o comandante abriu a mão num gesto impaciente que lhe pareceu muito familiar.
+
+Quando se aproximou, Price terminou a conversa sem disfarçar o assunto.
+
+**Price:**
+
+— Estou só lembrando a ele que “volto logo” não é uma unidade de tempo.
+
+**Slayer:**
+
+— Eu disse que manteria contato.
+
+**Price:**
+
+— E eu disse que conheço a diferença entre você manter contato e responder “ocupado” a cada meia hora.
+
+Rias olhou de um para o outro.
+
+**Rias:**
+
+— Ele faz isso?
+
+**Price:**
+
+— Com frequência irritante.
+
+**Slayer:**
+
+— Estamos trabalhando para melhorar o atendimento.
+
+O capitão não sorriu, mas o canto dos olhos mudou. Entregou ao comandante um pequeno módulo de comunicação reserva e ficou olhando até ele guardá-lo.
+
+Rias compreendeu que Price não tentava impedir a partida. Tentava garantir que o homem acostumado a partir sozinho se lembrasse de que agora existiam pessoas organizando sua volta.
+
+Ao entrar no transporte, ela ocupou o assento junto da janela. O comandante ficou de frente para ela. Por alguns instantes, viram a praça diminuir abaixo dos dois: o palco, as churrasqueiras, a linha dos boxes, os carros cobertos de luz.
+
+**Rias:**
+
+— Você já tinha visitado lugares parecidos com o nosso antes?
+
+**Slayer:**
+
+— Lugares com gente tentando viver, sim. Cada um inventa uma maneira diferente de complicar isso.
+
+**Rias:**
+
+— Incluindo vocês.
+
+Ele olhou pela janela para o carrinho do pão.
+
+**Slayer:**
+
+— Especialmente nós.
+
+A nave surgiu acima das nuvens. O tamanho dela fez a pergunta seguinte de Rias morrer antes de chegar à voz. A Infinity continuava capaz de surpreendê-la, mesmo depois de tantas visitas.
+
+O Slayer percebeu e deixou que olhasse.
+
+Não preencheu todo silêncio. Pela primeira vez, Rias entendeu que isso era diferente de não ter nada a dizer.
+
+O transporte para a nave foi curto. Rias reconheceu o corredor, a vibração baixa do piso, o cheiro de metal limpo. Lembrou a primeira chegada, quando cada porta parecia esconder outra cidade.
+
+Agora caminhava ao lado do homem que tinha encontrado naquele hangar.
+
+Na câmara de transferência, Shockwave apresentou uma proteção de campo portátil. O suporte se ajustou sobre a roupa dela, leve o suficiente para não atrapalhar os braços. O ar filtrado e a barreira dependeriam do sistema, não da reserva mágica de Rias. Slayer fez questão de que ela soubesse disso.
+
+**Slayer:**
+
+— Você não vai passar a visita tentando adivinhar se consegue respirar. Guarda sua atenção para o que está vendo.
+
+**Rias:**
+
+— E você?
+
+Ele bateu de leve na própria armadura.
+
+**Slayer:**
+
+— A minha roupa já conhece o caminho.
+
+Shockwave indicou o comando de retorno no pulso dela. Rias repetiu o procedimento. Uma pequena luz confirmou a conexão com a nave.
+
+Depois vieram as armas.
+
+Ela já tinha visto o arsenal do Slayer. Mesmo assim, observá-lo escolher o equipamento para aquela viagem mudou alguma coisa. Não havia ostentação. A escopeta foi conferida, presa e retirada uma vez para testar o movimento. A lâmina recebeu uma inspeção breve. Ele escolheu munição sem pedir opinião a ninguém.
+
+**Rias:**
+
+— Você está levando pouco?
+
+O comandante ergueu os olhos.
+
+**Slayer:**
+
+— Estou levando o que vou usar.
+
+Pela primeira vez desde o convite, a resposta não lhe ofereceu conforto algum.
+
+### O último passo
+
+Rias olhou uma última vez para a mensagem enviada ao irmão. Estava entregue. Não havia resposta, o que significava apenas que ele ainda estava ocupado. Guardou o telefone no compartimento indicado por Shockwave e perguntou se a comunicação comum funcionaria do outro lado.
+
+**Shockwave:**
+
+— Utilize o equipamento da nave. Seu aparelho não terá uma rede local reconhecida.
+
+**Rias:**
+
+— Faz sentido.
+
+Slayer observou o gesto de guardar o telefone.
+
+**Slayer:**
+
+— Alguém esperando notícia?
+
+**Rias:**
+
+— Meu irmão. E metade da praça, provavelmente.
+
+**Slayer:**
+
+— O Price cuida da metade da praça. Quando voltarmos, você fala com seu irmão.
+
+Ela assentiu. Ainda poderia desistir. A possibilidade era concreta, visível no corredor atrás dela, e não um convite fingido que desapareceria se tentasse aceitá-lo. Reconhecer isso a deixou mais firme na escolha de continuar.
+
+Quando o comandante ergueu o capacete, Rias percebeu que aquela era a última vez que veria o rosto dele antes da chegada. Prestou atenção à expressão: concentrada, sem entusiasmo por assustá-la e sem ansiedade de quem precisava impressionar.
+
+Era uma observação pequena. Mais tarde, ela voltaria a ela várias vezes.
+
+Shockwave pediu que Rias experimentasse caminhar com o campo ainda dentro da câmara. A luz acompanhou seus movimentos sem restringi-la. Ela ergueu um braço, agachou-se e deu dois passos para trás.
+
+**Rias:**
+
+— Eu esperava sentir mais peso.
+
+**Slayer:**
+
+— Essa parte melhorou muito desde as primeiras versões. Antes, parecia que você estava carregando a porta junto.
+
+**Shockwave:**
+
+— O senhor insistia em atravessar terrenos inadequados para o equipamento.
+
+**Slayer:**
+
+— O terreno nunca aceitava ser adequado só porque eu pedia.
+
+Rias riu, mas voltou a prestar atenção quando Shockwave explicou a indicação do pulso. Verde mostrava ligação estável. O tempo registrado ali começaria a contar a partir da travessia. Não era uma estimativa do tempo do destino, apenas a referência contínua da nave.
+
+Ela perguntou se deveria manter a magia recolhida. O Slayer respondeu que sim até entenderem a reação do ambiente. Não porque ela fosse incapaz, mas porque ninguém ganhava nada provocando um efeito desconhecido no primeiro passo.
+
+**Rias:**
+
+— Você fala isso como se tivesse aprendido tentando o contrário.
+
+**Slayer:**
+
+— Já aprendi coisa demais tentando o contrário. Hoje dá para economizar algumas dessas lições.
+
+Shockwave terminou a verificação. O comandante conferiu pessoalmente o encaixe no ombro dela, perguntou se pressionava e ajustou uma tira quando Rias respondeu que sim.
+
+O cuidado era preciso, quase delicado. Rias pensou na primeira vez em que lhe oferecera a mão.
+
+Antes que pudesse falar disso, a câmara escureceu.
+
+A abertura começou a se formar.
+
+A abertura apareceu no centro da câmara como uma fenda vertical. Rias esperava vermelho. O primeiro tom foi quase preto. Depois uma luz cor de cobre mostrou uma pedra rachada do outro lado.
+
+Não se ouviu música.
+
+A ausência pareceu maior que qualquer ruído.
+
+Slayer colocou o capacete. Sua voz chegou ao ouvido de Rias pelo comunicador, próxima e clara.
+
+**Slayer:**
+
+— Vou primeiro. Você pisa na pedra branca, atrás de mim. Se eu mandar ficar, fica. A gente conversa depois.
+
+**Rias:**
+
+— Entendi.
+
+Ele não se moveu de imediato.
+
+Rias percebeu que podia ouvir o próprio fôlego dentro da proteção. Não era falta de ar; era o silêncio da câmara destacando um som que normalmente ignorava. Firmou os pés, conferiu uma vez a luz no pulso e levantou o rosto.
+
+Slayer esperou esse movimento antes de continuar. Não havia ninguém contando os segundos para obrigá-la a decidir mais depressa. Shockwave permanecia junto ao painel, atento à abertura, e o corredor atrás deles continuava iluminado.
+
+Ela guardou esses detalhes. Tinham começado a viagem num lugar que conhecia, entre pessoas que conhecia. O próximo passo seria novo. Não precisava fingir o contrário para escolhê-lo.
+
+**Slayer:**
+
+— Última chance de preferir o churrasco.
+
+Rias respirou fundo. Olhou para o corredor da Infinity, para Shockwave e, por fim, para a passagem.
+
+**Rias:**
+
+— Eu quero entender.
+
+**Slayer:**
+
+— Então vem.
+
+O comandante atravessou. A armadura verde desapareceu na luz escura.
+
+Rias deu um passo, depois outro. O campo envolveu seus ombros, e uma claridade repentina a fez fechar os olhos.
+
+O chão da Infinity deixou de estar sob seus pés.
+
+<!-- fim do capítulo 81 -->
+
+## Capítulo 82 — Quinze minutos
+
+### Quando ela abriu os olhos
+
+Rias reconheceu primeiro o calor.
+
+Não o sentiu queimando a pele, protegida pelo campo, mas o viu no ar que ondulava acima da pedra. O horizonte tremia. Havia uma planície irregular, torres quebradas e um céu baixo, atravessado por uma luminosidade que não vinha de sol algum.
+
+Ela procurou uma cidade.
+
+O hábito foi mais rápido que o medo. Procurou um caminho usado por moradores, uma janela iluminada, sinais de cultivo ou um telhado que servisse para abrigar alguém. Encontrou estruturas, mas nenhuma lhe ofereceu a familiaridade que esperava.
+
+Os muros pareciam erguidos para impedir saídas. As estradas terminavam em fossos ou portões desproporcionais. Mais adiante, uma corrente enorme desaparecia numa fenda entre duas montanhas.
+
+O Slayer estava à sua frente.
+
+**Rias:**
+
+— Isso é uma fortaleza?
+
+**Slayer:**
+
+— Foi usada como ponto de reunião. E voltou a ser usada.
+
+Ela acompanhou a direção do visor dele.
+
+Alguma coisa se moveu entre as ruínas.
+
+Não era uma sombra.
+
+Depois vieram outras.
+
+### A pedra branca
+
+O comandante tocou o suporte no pulso de Rias. Um aro de luz se firmou ao redor da elevação em que estavam. O campo já a protegia do ambiente; agora desenhava uma área estável sobre a pedra, conectada à referência de retorno.
+
+**Slayer:**
+
+— Fica aqui.
+
+O tom não era o usado para reclamar da churrasqueira.
+
+Rias ergueu a mão por instinto. A energia de destruição surgiu em seus dedos, vermelha e familiar. Ter alguma coisa conhecida naquele lugar pareceu essencial.
+
+O Slayer viu.
+
+**Slayer:**
+
+— Guarda. Se precisarmos dela, eu digo. Não quero você lançando magia no meio de uma coisa que ainda não conhece.
+
+Ela hesitou.
+
+Uma criatura saltou para fora das ruínas.
+
+A escopeta já estava na mão dele quando Rias terminou de entender o movimento. O disparo foi curto. A criatura caiu longe da pedra, e o eco percorreu a planície.
+
+Outros sons responderam.
+
+Alguns pareciam gritos de guerra. Outros não se pareciam com nada que Rias conhecesse.
+
+O Slayer olhou para o horizonte.
+
+**Slayer:**
+
+— Merda. O portão do fundo abriu de novo.
+
+**Rias:**
+
+— Vamos voltar?
+
+Ele conferiu o campo, a ligação com Shockwave e o vale à frente. Respondeu sem bravata.
+
+**Slayer:**
+
+— Podemos. Ou eu fecho a entrada e limpo esse trecho. Daqui, você fica protegida. Se quiser sair, fala comigo.
+
+Rias olhou para o retorno, visível como uma marca de luz no interior do campo.
+
+Depois para ele.
+
+**Rias:**
+
+— Eu fico.
+
+**Slayer:**
+
+— Certo. Não segue nada que te chamar. Nem se usar a minha voz. Minha comunicação chega por aqui.
+
+Ele tocou o próprio comunicador.
+
+Então desceu da elevação.
+
+### Os primeiros três minutos
+
+Rias levou alguns segundos para perceber que as criaturas estavam reagindo ao Slayer antes de atacá-lo.
+
+Uma parte avançava. Outra se dispersava entre os pilares. Um vulto maior golpeou os menores para abrir caminho, mas não na direção da visitante.
+
+Estava tentando alcançar a passagem atrás das ruínas.
+
+O comandante mudou de direção.
+
+Rias já tinha visto guerreiros rápidos. Conhecia movimentos que se tornavam riscos de luz. Sabia reconhecer técnica mesmo quando não conseguia reproduzi-la.
+
+O que a perturbou ali não foi apenas a velocidade.
+
+Ele parecia conhecer a decisão do inimigo antes que ela se completasse.
+
+Um disparo atingiu um suporte de pedra. A estrutura cedeu sobre a entrada pela qual a criatura maior pretendia escapar. Slayer usou os fragmentos como degraus, avançou por cima do bloqueio e desapareceu do campo de visão dela por um instante.
+
+Houve um clarão atrás da muralha.
+
+Quando ele reapareceu, os dois flancos já tinham mudado de posição.
+
+Rias entendeu que olhava para uma batalha em que só um dos lados sabia onde cada movimento iria terminar.
+
+**Slayer, pelo comunicador:**
+
+— Você continua me ouvindo?
+
+Ela demorou um segundo para responder.
+
+**Rias:**
+
+— Continuo.
+
+**Slayer:**
+
+— Ótimo. O barulho vai aumentar.
+
+A frase veio no mesmo tom com que ele avisara, na festa, que o motor do box ao lado estava prestes a ligar.
+
+Então o barulho aumentou.
+
+### Do quarto ao sétimo
+
+No começo do quarto minuto, Rias tentou descobrir de onde vinha a certeza incômoda de que aquele combate não parecia uma disputa.
+
+Nas lutas que conhecia, mesmo quando um dos lados tinha grande vantagem, havia momentos de teste. Um golpe provocava uma defesa. Um adversário recuava para medir alcance. Havia declarações, ameaças, tentativas de impor uma posição antes do confronto decisivo.
+
+O Slayer não esperava nada disso.
+
+Uma criatura avançou pela esquerda enquanto outra cruzava os escombros do lado oposto. Rias pensou que ele precisaria escolher uma delas. Ele atirou no suporte da plataforma entre as duas e mudou o chão que ambas pretendiam usar.
+
+A passagem cedeu.
+
+O comandante já estava em outro ponto.
+
+Rias entendeu que tentava acompanhar a batalha como uma sequência de duelos, e o homem diante dela tratava a região inteira como um único problema em movimento.
+
+Olhou para o próprio poder, recolhido nos dedos. Saber destruir uma coisa que alcançasse não lhe dizia qual coisa precisava ser destruída primeiro. O conhecimento dessa diferença chegou mais fundo que o estrondo dos disparos.
+
+Na base da muralha, um grupo mudou de direção. Rias ergueu os olhos, pronta para avisar.
+
+**Rias:**
+
+— À sua direita, perto do arco!
+
+**Slayer:**
+
+— Estou vendo. Fica dentro do campo.
+
+Ele não a repreendeu por falar. Também não abandonou a trajetória para demonstrar que ouvira. Dois segundos depois, o grupo encontrou a própria rota fechada, e o comandante atravessou a fumaça pelo ponto que deixara livre.
+
+Rias baixou a mão.
+
+Não havia sido inútil avisar. A resposta a mantinha dentro daquilo que acontecia. Mas a clareza dele tornava difícil fingir que ela enxergava o mesmo combate.
+
+Uma fileira de armas antigas despertou nas muralhas. Rias não sabia se eram máquinas, criaturas ou alguma mistura que preferia não nomear. Viu apenas as aberturas se iluminando, uma após outra.
+
+Slayer se moveu antes do primeiro disparo.
+
+O chão onde ele estivera se abriu num clarão. A onda atingiu o campo da elevação e passou ao redor como água contra vidro. Rias firmou os pés mesmo sem precisar.
+
+A proteção não oscilou.
+
+Na distância, a armadura verde apareceu sobre uma das muralhas.
+
+Um golpe destruiu o primeiro conjunto. O segundo foi atingido pelo fogo do próprio terceiro quando o Slayer saltou entre os dois. Rias viu peças atravessarem o ar e se perderem no vale, sem conseguir acompanhar toda a sequência.
+
+Ela tentou contar os adversários.
+
+Desistiu.
+
+Tentar contá-los fazia perder o comandante de vista, e perdê-lo de vista era pior.
+
+Lembrou o encontro com Loki. Lembrou os treinos, a maneira como o Slayer deixava os outros completar os movimentos, como interrompia um golpe antes de ferir alguém que ainda estava aprendendo.
+
+Ali não havia aquela interrupção.
+
+Não havia espera.
+
+Um grupo tentou alcançar a base da elevação. Slayer mudou de trajetória de uma vez. Rias o viu chegar ao caminho que levava até ela antes das criaturas, como se a distância entre os dois fosse uma extensão de sua própria armadura.
+
+O caminho ficou vazio.
+
+Ele não olhou para trás para receber agradecimento. Já se dirigia ao portão.
+
+### O oitavo minuto
+
+Entre o último disparo na muralha e a voz que atravessou o vale, houve um intervalo de poucos segundos. Rias o aproveitou para olhar em volta sem procurar o Slayer.
+
+A pedra branca continuava debaixo de seus pés. A marca de retorno continuava visível. A ligação com a Infinity pulsava no pulso. Essas três coisas pequenas impediam que a paisagem engolisse sua percepção inteira.
+
+Ela ouviu Shockwave pelo canal secundário.
+
+**Shockwave:**
+
+— Ligação estável. Sua voz está chegando com clareza.
+
+**Rias:**
+
+— Você está acompanhando?
+
+**Shockwave:**
+
+— A telemetria e o ponto de retorno. O comandante está recebendo as informações necessárias.
+
+Rias queria perguntar se aquilo era comum, se a nave já o tinha visto atravessar situações semelhantes, se alguém na ponte se surpreendia tanto quanto ela.
+
+Acabou fazendo uma pergunta menor.
+
+**Rias:**
+
+— Você consegue avisar o Price que estou bem?
+
+**Shockwave:**
+
+— Consigo.
+
+A resposta simples ajudou. Alguém na festa saberia que ainda estava ali, protegida, ouvindo. O fato de o combate continuar não tinha apagado o caminho pelo qual chegara.
+
+Do outro lado do vale, uma torre começou a inclinar. O Slayer saiu de sua sombra um instante antes da queda. Rias voltou a acompanhá-lo.
+
+Nesse momento, a voz desconhecida soou sobre as ruínas.
+
+Rias percebeu que estava prendendo a respiração.
+
+Soltou o ar devagar, apoiou a mão sobre o suporte e leu a informação projetada junto ao pulso: oito minutos desde a saída do comandante do campo.
+
+Oito.
+
+Parecia ter passado tempo suficiente para que uma cidade inteira mudasse de lugar.
+
+Uma voz distante pronunciou algo que ela não compreendeu. O som rolou pelas pedras. As criaturas que ainda estavam nas ruínas se agitaram.
+
+Slayer parou por um instante no centro da passagem.
+
+**Rias:**
+
+— O que disseram?
+
+Ele respondeu enquanto recarregava.
+
+**Slayer:**
+
+— Reconheceram quem chegou.
+
+**Rias:**
+
+— Isso muda alguma coisa?
+
+**Slayer:**
+
+— Para eles, muda.
+
+Uma figura surgiu no alto da construção do fundo. Ergueu os braços, e o solo entre as ruínas ganhou linhas incandescentes. Rias sentiu a pressão atravessar o ambiente antes que o campo a isolasse.
+
+O comandante não correu em direção à figura.
+
+Atacou os pilares que a cercavam.
+
+O desenho no chão apagou em dois pontos. A estrutura tentou se recompor. O Slayer destruiu um terceiro apoio e atravessou a passagem justamente quando a proteção inimiga falhou.
+
+Rias entendeu a escolha tarde demais para conseguir acompanhá-la.
+
+Não era só força.
+
+Ele sabia como aquele lugar lutava.
+
+### O portão
+
+O comandante passou perto da base da elevação antes de avançar para o fundo. Não subiu. Parou apenas o suficiente para que Rias o visse sem fumaça entre os dois.
+
+**Slayer:**
+
+— Vou fechar o acesso. Se eu sair da sua vista, não tenta procurar me acompanhando. Você me chama por aqui.
+
+**Rias:**
+
+— Eu não vou sair.
+
+Ele assentiu e voltou ao combate.
+
+Rias guardou o gesto. Não lhe oferecia uma vitória garantida numa frase grandiosa. Explicava o próximo movimento e dizia o que precisava dela. A informação tinha mais utilidade que qualquer promessa de invencibilidade.
+
+Uma criatura pesada atravessou a passagem à frente dele. Rias viu um contorno largo, o brilho de uma arma e a tentativa de bloquear o caminho até o portão. O Slayer não disputou o centro da estrada. Saltou sobre os destroços laterais, usou a altura para alcançar a posição seguinte e fez o bloqueio perder o sentido antes de atacá-lo.
+
+O ruído chegou à elevação em camadas. Primeiro o impacto mais próximo. Depois o eco dos muros. Por último, um som profundo vindo de dentro do acesso.
+
+Rias não tentou imaginar o que produzia aquele último som.
+
+Olhou para o relógio.
+
+Onze minutos.
+
+Ela conhecia reuniões em que ninguém conseguia chegar ao assunto principal nesse tempo. Conhecia discussões sobre precedência entre famílias que ocupavam uma tarde inteira.
+
+Naquele lugar, onze minutos tinham mudado a forma do horizonte.
+
+E o Slayer ainda precisava voltar.
+
+Do décimo ao décimo terceiro minuto, o combate deixou a planície e se concentrou no acesso do fundo.
+
+Rias enxergava o comandante em intervalos, através de poeira e clarões. Um braço mecânico enorme caiu sobre a passagem. Uma corrente se rompeu no alto. O portão continuou aberto por mais alguns segundos, enquanto a luz de outro ponto do inferno atravessava a estrutura.
+
+Algo tentou emergir.
+
+Ela viu o contorno e sentiu a própria energia reagir, como se seu corpo estivesse pronto para um confronto que sua razão ainda não conseguia organizar.
+
+Slayer entrou na linha de abertura.
+
+O clarão seguinte apagou as sombras por um instante.
+
+Depois o portão se fechou.
+
+Não lentamente, como uma porta pesada.
+
+Cedeu inteiro, dobrando para dentro de si, e deixou apenas uma parede de pedra e metal fumegante.
+
+O som chegou a Rias com atraso.
+
+Ela deu um passo para trás.
+
+**Slayer:**
+
+— Rias.
+
+A voz no comunicador a fez olhar para o vale.
+
+Ele estava de pé sobre os destroços, visível outra vez.
+
+**Slayer:**
+
+— Continua aqui comigo. Já estou terminando.
+
+Ela não sabia se ele tinha visto o movimento dela ou apenas reconhecido o silêncio no rádio.
+
+Respondeu mesmo assim.
+
+**Rias:**
+
+— Estou ouvindo.
+
+### Quinze
+
+Depois da queda do portão, Rias esperou que o Slayer voltasse imediatamente. Ele ainda percorreu a lateral da estrutura e verificou um trecho oculto pelo entulho. A demora, embora curta, foi mais difícil que imaginara.
+
+O espetáculo visível terminara. A espera permanecia.
+
+Ela abriu o canal antes que o medo a fizesse inventar uma razão para o silêncio.
+
+**Rias:**
+
+— Você consegue me ouvir?
+
+**Slayer:**
+
+— Consigo. Estou conferindo o caminho de baixo. Mais um pouco e volto.
+
+**Rias:**
+
+— Achei que já tinha acabado.
+
+**Slayer:**
+
+— A parte mais barulhenta acabou. Não quer dizer que posso ignorar o resto.
+
+Rias olhou para as ruínas à esquerda. Uma trilha estreita se perdia atrás de uma construção caída. Até então, não lhe parecera importante. Agora reconhecia que um combatente poderia desaparecer ali sem atravessar o espaço aberto.
+
+A armadura verde surgiu exatamente naquele ponto.
+
+Slayer parou, observou a distância e sinalizou pelo canal que o acesso estava livre. Não ergueu uma bandeira nem procurou um lugar alto para comemorar. Conferiu o equipamento e iniciou a subida.
+
+Rias percebeu o quanto queria que ele voltasse a falar de alguma coisa comum. Queria uma reclamação sobre poeira, uma observação prática, qualquer frase que não precisasse ser entendida no contexto de um ataque.
+
+Quando ele reclamou que uma correia tinha prendido num fragmento da muralha, quase riu.
+
+O impulso a surpreendeu.
+
+Não havia graça na paisagem. Havia alívio em ouvir uma pessoa, com suas pequenas irritações, retornando de dentro dela.
+
+Slayer soltou a correia, guardou o que carregava e retomou a trilha. Ao passar pelo último trecho estreito, olhou uma vez para o vale e outra para a pedra onde Rias esperava.
+
+Ela acompanhou os passos até que não precisasse mais procurá-lo entre sombras.
+
+O tempo no pulso avançou para o décimo quinto minuto.
+
+No décimo quarto minuto, as últimas criaturas deixaram de tentar alcançar a elevação.
+
+Slayer percorreu o perímetro, eliminou os focos que restavam e verificou a entrada destruída. Não perseguiu os movimentos distantes que já se retiravam além das colinas. A região imediata estava livre; o horizonte continuava enorme.
+
+Rias percebeu a diferença.
+
+Aquilo não era o inferno inteiro vencido diante dela.
+
+Era apenas um pedaço dele.
+
+O comandante subiu a trilha de volta. A armadura trazia poeira escura. A escopeta foi presa antes que ele entrasse no campo. O visor se ergueu, e a primeira coisa que fez foi conferir o rosto de Rias.
+
+**Slayer:**
+
+— Está tudo bem com a respiração?
+
+Ela assentiu.
+
+**Slayer:**
+
+— Tontura?
+
+**Rias:**
+
+— Não.
+
+Ele olhou para a indicação no pulso dela.
+
+Quinze minutos.
+
+Então voltou a encarar a planície.
+
+**Slayer:**
+
+— E aí? O que achou do lugar? É igual ao seu?
+
+Rias abriu a boca.
+
+Pensou nas avenidas de casa. Nos jardins. Nas pessoas que reclamavam do horário das festas e nas crianças que corriam pelos corredores dos palácios. Pensou em todos os problemas reais do Submundo e em como, ainda assim, havia lugares onde alguém podia esquecer por algumas horas que existia uma guerra.
+
+Olhou de novo para a planície.
+
+**Rias:**
+
+— Não.
+
+A palavra saiu baixa, mas inteira.
+
+**Rias:**
+
+— Não é igual.
+
+O Slayer esperou.
+
+Ela conseguiu olhar para ele.
+
+A expressão do comandante não trazia a satisfação que Rias já vira em guerreiros depois de uma demonstração. Parecia atento ao que ela tentava dizer. Isso lhe deu tempo para terminar a frase sem procurar palavras que o elogiassem.
+
+O vale estava silencioso. A água continuava fria na garrafa. A proteção emitia o mesmo sinal discreto de antes. Essas pequenas continuidades ajudaram Rias a reconhecer que o combate acabara, mesmo que ainda parecesse se mover atrás de seus olhos.
+
+**Rias:**
+
+— Agora eu entendi aquela frase.
+
+Ele não perguntou qual.
+
+### Depois do combate
+
+Antes de se sentar, o comandante verificou a sola da própria bota e afastou da pedra um fragmento escuro preso ao metal. O gesto pequeno, quase doméstico, pareceu impossível depois do que Rias acabara de ver.
+
+Ele percebeu que ela o observava.
+
+**Slayer:**
+
+— Não quero levar porcaria daqui para a câmara de retorno.
+
+Rias olhou para a Infinity que não podia ver.
+
+**Rias:**
+
+— Você já está pensando na volta.
+
+**Slayer:**
+
+— Eu estava pensando nela antes de descer.
+
+Ele ofereceu água. Rias aceitou e só então percebeu quanto sua boca estava seca. O campo fizera seu trabalho; o corpo ainda reagia ao que os olhos tinham acompanhado.
+
+Não pediu desculpas por precisar beber devagar.
+
+O Slayer não a apressou.
+
+Durante alguns segundos, ficaram ouvindo a pedra assentar ao longe. Sem os ataques, os sons menores reapareciam: vento entre as ruínas, um estalo na encosta, o sinal discreto do equipamento.
+
+**Rias:**
+
+— Eu pensei que você fosse dizer alguma coisa quando eles reconheceram quem era.
+
+**Slayer:**
+
+— O que eu ia dizer?
+
+**Rias:**
+
+— Não sei. Uma ameaça. Uma ordem para se renderem.
+
+Ele olhou para a passagem destruída.
+
+**Slayer:**
+
+— Você viu algum deles interromper o ataque para conversar?
+
+Ela negou.
+
+**Slayer:**
+
+— Então eu tinha outras coisas para fazer com aqueles segundos.
+
+Rias guardou a resposta sem tentar transformá-la numa regra para qualquer inimigo que encontrasse. Aquela era outra coisa que precisava aprender: compreender o que funcionara ali sem carregar o vale inteiro para dentro de seu mundo.
+
+Rias sentou na pedra. Não porque estivesse ferida. Precisava parar de fingir, até para si mesma, que observar aquilo de pé significava compreender melhor.
+
+Slayer sentou a uma distância curta, deixando a arma do lado oposto ao dela.
+
+**Rias:**
+
+— Para você, foi muito?
+
+Ele considerou a pergunta.
+
+**Slayer:**
+
+— Essa região? Não.
+
+Rias voltou a olhar para o portão destruído.
+
+**Slayer:**
+
+— Mas não usa isso para diminuir o que acabou de ver. Eu conhecia os acessos. Conheço as armas deles. E já atravessei esse trecho antes. Você chegou sem nada disso.
+
+**Rias:**
+
+— Eu achei que entendia o que o Anos quis dizer.
+
+**Slayer:**
+
+— O Anos gosta de deixar as pessoas imaginarem o resto. Às vezes imaginação ajuda. Às vezes só troca uma dúvida por outra.
+
+Ela respirou mais fundo.
+
+**Rias:**
+
+— Eu quero que você explique.
+
+O Slayer apoiou os braços nos joelhos.
+
+Ao longe, o céu continuava vermelho.
+
+**Slayer:**
+
+— Certo. Vamos começar pela parte que o nome atrapalha.
+
+<!-- fim do capítulo 82 -->
+
+## Capítulo 83 — O nome não explica o lugar
+
+### Uma palavra só
+
+**Slayer:**
+
+— Quando alguém diz “demônio”, você pensa em quem?
+
+Rias demorou a responder. A pergunta era simples demais para o lugar em que estavam.
+
+**Rias:**
+
+— Na minha família. Nas famílias do Submundo. Nos meus amigos.
+
+**Slayer:**
+
+— Eu pensava no que acabou de sair daquele portão.
+
+Ele indicou a construção destruída com o queixo.
+
+**Slayer:**
+
+— Entende o tamanho do mal-entendido antes mesmo de alguém falar de paz ou guerra?
+
+Rias assentiu, mas não deixou a explicação terminar ali.
+
+**Rias:**
+
+— Então, quando me viu na nave…
+
+**Slayer:**
+
+— Eu vi uma moça me oferecendo a mão. Não uma daquelas coisas. A diferença estava na minha frente. Eu precisava acompanhar o que estava vendo, em vez de continuar respondendo a uma guerra que não era a sua.
+
+Ela lembrou a luva parada ao lado da mão dela.
+
+“Eu estou aprendendo.”
+
+A frase tinha parecido estranha no hangar. Naquela pedra, cercada por silêncio e ruínas, ganhava um peso diferente.
+
+**Rias:**
+
+— Você disse que sua mão ainda não sabia apertar sem machucar.
+
+**Slayer:**
+
+— Lembro.
+
+**Rias:**
+
+— Achei que era só por causa da força.
+
+O Slayer olhou para a própria luva.
+
+**Slayer:**
+
+— A força fazia parte.
+
+Ele deixou a frase descansar. Rias não pediu que dissesse o que ainda não queria explicar.
+
+### O que havia nas ruínas
+
+O comandante mostrou três pontos da planície.
+
+O primeiro era o caminho de chegada. O segundo, o conjunto de muralhas. O terceiro, o portão que destruíra. Rias começou a enxergar uma organização por trás do que antes parecera uma paisagem de formas hostis.
+
+**Slayer:**
+
+— Aqui juntavam tropas. A passagem do fundo servia para mover grupos entre regiões. As plataformas laterais eram posições de tiro. E aquele corredor estreito ali não foi feito para defender moradores.
+
+**Rias:**
+
+— Foi feito para impedir a saída.
+
+**Slayer:**
+
+— Isso.
+
+Ela olhou para os muros de novo. Já tinha visto prisões. Conhecia histórias que a nobreza preferia não contar às crianças. O reconhecimento não veio de uma inocência absoluta, mas de perceber que o que em seu mundo era crime, exceção ou ferida histórica parecia organizar a própria paisagem daquele lugar.
+
+**Rias:**
+
+— Há cidades aqui?
+
+**Slayer:**
+
+— Há regiões que você chamaria de cidades pelo tamanho. Há fortalezas, estruturas antigas, caminhos entre elas. Mas não presume que encontrar prédios significa encontrar uma vida parecida com a sua.
+
+**Rias:**
+
+— E pessoas?
+
+O rosto dele mudou.
+
+**Slayer:**
+
+— Já encontrei gente que não tinha escolhido vir.
+
+Rias manteve os olhos nele.
+
+O Slayer não descreveu o que não precisava ser descrito. Falou de invasões, de lugares tomados, de caminhos abertos para levar a guerra até mundos que não tinham pedido por ela. Falou de procurar sobreviventes quando ainda havia chance e de destruir passagens quando era a única maneira de impedir novas chegadas.
+
+Cada frase oferecia informação. Nenhuma parecia preparada para impressioná-la.
+
+### De onde ele veio
+
+**Rias:**
+
+— Você nasceu aqui?
+
+O Slayer virou o rosto depressa o suficiente para que ela percebesse a importância da pergunta.
+
+**Slayer:**
+
+— Não.
+
+A resposta veio firme.
+
+**Slayer:**
+
+— Quando digo que vim daqui, falo de uma guerra e de um caminho que atravessei. Não estou dizendo que isto é minha casa.
+
+Rias sentiu vergonha da conclusão fácil.
+
+Ele percebeu.
+
+**Slayer:**
+
+— Pode perguntar. Foi por isso que te trouxe. Só não transforma o lugar onde alguém teve de lutar no lugar ao qual essa pessoa pertence.
+
+**Rias:**
+
+— O Anos disse que você não morava aqui. Que vinha aqui.
+
+**Slayer:**
+
+— Nessa parte ele explicou direito.
+
+**Rias:**
+
+— Por que voltava?
+
+O Slayer olhou para o portão.
+
+**Slayer:**
+
+— Porque portas como aquela não ficavam abertas só para dentro. Porque deixar uma força se reunir aqui significava encontrar essa força em outro lugar depois. Porque, algumas vezes, a escolha era lutar aqui ou esperar que alguém que não conseguia se defender lutasse em casa.
+
+Rias tentou imaginar repetir aquela decisão.
+
+Não uma vez. Não durante uma crise que os livros encerrariam com uma data.
+
+Repetir até que a palavra “voltar” deixasse de indicar onde ficava o descanso.
+
+**Rias:**
+
+— E tinha alguém esperando você?
+
+Ele ficou quieto por alguns segundos.
+
+**Slayer:**
+
+— Nem sempre.
+
+O campo emitiu um sinal baixo. A conexão com a Infinity permanecia estável.
+
+Dessa vez, alguém esperava.
+
+Rias percebeu que ele também tinha ouvido.
+
+### O que ela podia alcançar
+
+Ela olhou para a própria mão. A energia de destruição apareceu em pequena quantidade, contida entre os dedos.
+
+**Rias:**
+
+— Eu conseguiria fazer alguma coisa contra o que vimos?
+
+O Slayer não respondeu com uma comparação de títulos ou famílias.
+
+**Slayer:**
+
+— Sua magia é perigosa. Você poderia acertar alguns deles. Mas conseguir ferir um adversário e atravessar esse vale sozinha são coisas diferentes.
+
+Ele apontou os locais de onde tinham vindo os ataques.
+
+**Slayer:**
+
+— Você teria de escolher alvo, manter proteção, reconhecer o que prepara outro ataque e perceber quando o chão virou uma ameaça. Se gastar tudo na primeira coisa grande, a segunda não vai esperar você recuperar o fôlego.
+
+Rias apagou a luz na mão.
+
+**Rias:**
+
+— Você fez isso sem parar.
+
+**Slayer:**
+
+— Eu já cometi erros suficientes aqui para saber quais não posso repetir.
+
+**Rias:**
+
+— Você errou?
+
+Ele olhou para ela com uma expressão quase ofendida.
+
+**Slayer:**
+
+— Rias, você acha que essa armadura saiu da fábrica com esses riscos?
+
+Ela soltou o ar numa risada inesperada.
+
+O som pareceu deslocado naquele lugar.
+
+O Slayer pareceu satisfeito por ouvi-lo.
+
+### O mundo dela
+
+Rias pediu para voltar ao que ele dissera sobre nascer em outro lugar.
+
+**Rias:**
+
+— Se eu perguntar sobre a sua casa de antes, você vai querer responder?
+
+O Slayer não levantou uma parede de silêncio. Pensou na pergunta e escolheu o limite com cuidado.
+
+**Slayer:**
+
+— Algumas coisas. Não toda a história hoje.
+
+Ela assentiu.
+
+**Rias:**
+
+— Eu não preciso de tudo.
+
+Ele falou de pequenas coisas que ainda sabia reconhecer: o som de uma porta sendo fechada porque as pessoas iam dormir, a irritação de alguém com uma tarefa esquecida, um dia que terminava sem que a última conversa fosse uma despedida. Não ofereceu nomes ou datas que não quisesse dividir.
+
+Rias o ouviu descrever a ausência de guerra usando coisas que raramente entravam nos relatos dos grandes guerreiros.
+
+**Rias:**
+
+— Você nunca fala disso quando contam suas batalhas.
+
+**Slayer:**
+
+— Quem conta minhas batalhas geralmente está interessado na parte com armas.
+
+**Rias:**
+
+— E você deixa.
+
+**Slayer:**
+
+— Às vezes é mais fácil. As pessoas sabem o que fazer com uma história de combate. Não sabem muito bem o que dizer quando eu falo que gostei de ouvir alguém reclamar de uma panela.
+
+Ela olhou para as mãos dele.
+
+**Rias:**
+
+— Porque uma panela significa que alguém esperava jantar.
+
+O Slayer assentiu uma vez.
+
+Rias pensou no pátio. Soap discutia sal, Dante queria cortar problemas pela metade e Deadpool inventava novas maneiras de estragar um equipamento que já funcionava. Aquele absurdo era possível porque nenhum deles precisava passar a tarde inteira medindo a distância até uma saída.
+
+Ainda assim, não quis romantizar tudo.
+
+**Rias:**
+
+— O Wade realmente pode ser muito irritante.
+
+O Slayer soltou uma risada breve, inesperada.
+
+**Slayer:**
+
+— Pode. Não transforma minha explicação numa licença para ele. Tem dia que eu quero pendurar aquele megafone no teto e deixar ele tentando alcançar.
+
+**Rias:**
+
+— Ele daria um jeito.
+
+**Slayer:**
+
+— Por isso eu não faço. A obra para chegar ao teto seria pior que o megafone.
+
+O riso de Rias terminou devagar. Não parecia desrespeito ao lugar. Parecia a lembrança de que seu corpo ainda sabia reagir a alguma coisa além do medo.
+
+Rias começou a contar como era viajar entre as cidades do Submundo quando não havia uma cerimônia esperando a comitiva. Falou dos comerciantes, das escolas, de estradas que podiam ser percorridas sem escolta. Disse também que havia desigualdade, preconceito e conflitos que nenhuma paisagem bonita resolvia sozinha.
+
+O Slayer ouviu tudo.
+
+**Rias:**
+
+— Não quero sair daqui dizendo que os nossos problemas não importam porque encontrei algo pior.
+
+**Slayer:**
+
+— Então não diz.
+
+Ela olhou para ele.
+
+**Slayer:**
+
+— Saber que este lugar existe não melhora a vida de alguém tratado como lixo no seu mundo. Se vocês têm problemas para resolver, continuem resolvendo. Só não usem a mesma palavra e achem que isso faz os lugares serem iguais.
+
+**Rias:**
+
+— Meu irmão vai querer ouvir isso.
+
+**Slayer:**
+
+— Seu irmão me pediu para ouvir antes de julgar. Eu ouvi. Ele tem mais juízo do que muitos governantes que encontrei.
+
+**Rias:**
+
+— Vou contar que você disse isso.
+
+**Slayer:**
+
+— Conta sem aumentar. Ele já tem título suficiente.
+
+O humor a alcançou de novo, pequeno e necessário.
+
+### A estrada sob a cinza
+
+Antes de caminhar, ela perguntou se podia tocar o chão fora da elevação. Slayer indicou uma pedra limpa no limite do campo e esperou enquanto ela se agachava.
+
+**Rias:**
+
+— Parece pedra.
+
+**Slayer:**
+
+— É pedra.
+
+Ela ficou olhando para os próprios dedos.
+
+**Rias:**
+
+— Eu sei que é uma observação idiota.
+
+**Slayer:**
+
+— Não é. Você estava esperando que tudo aqui fosse incompreensível. Algumas coisas são comuns. É isso que pode enganar.
+
+Rias levantou.
+
+Ele explicou que um caminho aparentemente tranquilo não dizia nada sobre o próximo acesso. Uma construção vazia podia continuar ligada a outra região. Um intervalo sem ataques não significava que a paisagem deixara de ser hostil.
+
+Não fez da explicação uma lista de procedimentos. Usou o terreno que ela podia enxergar, mostrou de onde vinham as rotas e perguntou qual lado escolheria se precisasse alcançar o arco.
+
+Rias indicou a estrada mais larga.
+
+**Slayer:**
+
+— Parece a melhor. Agora olha para as duas plataformas acima dela.
+
+Ela percebeu o problema.
+
+**Rias:**
+
+— Dá para atingir quem passa dos dois lados.
+
+**Slayer:**
+
+— E o muro impede sair rápido. Eu prefiro o caminho mais baixo, onde consigo ver o que está chegando.
+
+Rias acompanhou com os olhos a alternativa. Não teria escolhido aquela passagem sozinha. A constatação não a diminuiu; deu forma ao tipo de conhecimento que ainda não possuía.
+
+**Rias:**
+
+— Eu pensei em perguntar se a minha magia seria suficiente. Devia ter perguntado o que eu não estava enxergando.
+
+**Slayer:**
+
+— As duas perguntas servem. Só precisam vir nessa ordem.
+
+Ela quis saber se aprender isso tornaria possível proteger outra pessoa ali. O Slayer respondeu que aprender diminuía algumas desvantagens, mas não produzia garantias. O ambiente continuaria exigindo equipamento, conhecimento e uma decisão sobre o motivo de estar lá.
+
+**Slayer:**
+
+— Não quero que você saia daqui pensando que precisa se provar voltando sozinha. Não tem medalha escondida no fim daquela estrada.
+
+**Rias:**
+
+— Eu não estava pensando nisso.
+
+**Slayer:**
+
+— Ótimo. Alguns visitantes pensariam. Seus amigos talvez perguntem.
+
+Ela pensou em Issei e Xenovia, por razões diferentes. Depois reconheceu que também já tomara decisões para demonstrar que estava à altura de um nome.
+
+O assunto não era tão distante quanto gostaria.
+
+Com a área imediata verificada, o Slayer perguntou se Rias queria caminhar até um ponto de observação próximo. Ela conferiu a indicação de retorno e aceitou. O campo acompanhou os dois, e a ligação com a nave continuou presente.
+
+A alguns metros da elevação, uma faixa de pedra mais clara apareceu sob a poeira. Era uma estrada antiga, estreita, com marcas que Rias não reconheceu.
+
+**Rias:**
+
+— Você já passou por aqui antes?
+
+**Slayer:**
+
+— Já.
+
+**Rias:**
+
+— Lembra de todas as vezes?
+
+Ele demorou um pouco.
+
+**Slayer:**
+
+— Lembro de algumas coisas melhor do que gostaria. Outras se misturam. Não vou te dar uma data bonita para cada pedra.
+
+Rias acompanhou a linha da estrada até ela desaparecer atrás de um arco quebrado.
+
+**Rias:**
+
+— Você parecia saber exatamente para onde ir.
+
+**Slayer:**
+
+— O desenho do lugar muda menos do que quem ocupa. A entrada, a altura das muralhas, os pontos de tiro… isso fica na cabeça. Hoje eu precisava manter esse pedaço livre e voltar até você. O resto podia esperar.
+
+Ela percebeu algo que não tinha conseguido nomear durante o combate.
+
+O Slayer não parecera irritado por precisar voltar à pedra. A posição dela estava incluída em cada movimento. Não era uma interrupção da luta; era parte do motivo de ele lutar daquele jeito.
+
+**Rias:**
+
+— Você olhou para cá o tempo todo.
+
+**Slayer:**
+
+— Eu disse que ia te trazer de volta.
+
+### Uma pergunta menor
+
+No caminho até o arco, Rias perguntou se todas as histórias contadas sobre ele começavam com uma ameaça e terminavam com uma vitória.
+
+**Slayer:**
+
+— Depende de quem conta. É uma estrutura fácil de lembrar.
+
+**Rias:**
+
+— E o que fica de fora?
+
+Ele apontou para a trilha.
+
+**Slayer:**
+
+— O caminho de volta. O que você precisa conferir depois que o barulho termina. As perguntas para as quais não existe uma resposta que faça todo mundo dormir melhor.
+
+Rias observou o arco se aproximando. Quando era criança, ouvia histórias de guerreiros e reis como se a parte difícil terminasse com a queda do inimigo. Sabia, havia anos, que não era assim. Mesmo assim, ainda se surpreendia ao encontrar o espaço que os relatos deixavam vazio.
+
+**Rias:**
+
+— Você quer que eu conte essas partes?
+
+**Slayer:**
+
+— Quero que conte o que aconteceu. Se achar importante dizer que eu verifiquei se você estava bem, diz. Se achar importante falar que precisou sentar, fala. Não corta uma parte só porque ela parece pequena perto do portão caindo.
+
+Ela passou o polegar sobre o indicador no pulso.
+
+**Rias:**
+
+— Meu irmão vive tentando fazer isso nas reuniões. As pessoas pedem números. Às vezes ele tenta lembrar que os números são gente.
+
+**Slayer:**
+
+— É um trabalho chato e necessário.
+
+**Rias:**
+
+— Você já pensou em governar um lugar?
+
+O comandante olhou para ela com um espanto tão direto que Rias quase se desculpou pela pergunta.
+
+**Slayer:**
+
+— Já tenho dificuldade suficiente tentando fazer o Wade devolver ferramenta. Você quer me dar um reino?
+
+**Rias:**
+
+— Não estou oferecendo.
+
+**Slayer:**
+
+— Ótimo. Porque eu não sei o que faria com as cerimônias. Provavelmente mandaria encurtar todas e arrumaria uma guerra diplomática antes do almoço.
+
+Rias riu. Depois explicou que não falava de títulos. Perguntava se ele já desejara ficar tempo suficiente num lugar para que a rotina importasse mais que a próxima partida.
+
+A expressão dele mudou. Não se fechou; apenas perdeu a facilidade da brincadeira.
+
+**Slayer:**
+
+— Acho que você acabou de descrever uma boa parte do que estamos tentando construir agora.
+
+Ela pensou na Infinity e no bairro. Não eram uma aposentadoria da Baluarte, nem garantia de que nenhuma missão voltaria a interromper os dias. Mas havia mesas às quais retornar, nomes nas portas e pessoas capazes de reclamar quando alguém demorava demais.
+
+**Rias:**
+
+— Então a festa importa para você.
+
+**Slayer:**
+
+— As pessoas importam. E elas gostam da festa. Até a parte em que o Dante resolve que o carro dele precisa de uma entrada dramática.
+
+**Rias:**
+
+— Você também estava se divertindo.
+
+Ele não negou.
+
+**Slayer:**
+
+— Estava. Pretendo voltar a fazer isso quando terminarmos aqui.
+
+A resposta deu à visita uma direção que Rias precisava ouvir. Não estavam condenados a permanecer sob o peso do que tinham visto até que alguém inventasse uma conclusão suficientemente grandiosa.
+
+Podiam terminar a conversa.
+
+Podiam voltar.
+
+No arco, Rias perguntou se o inferno reconhecia todos os integrantes da Baluarte da mesma maneira.
+
+**Slayer:**
+
+— Não. Algumas pessoas estiveram comigo em partes do caminho. Outras conhecem a história pelo que viram depois. A Baluarte não é uma coleção de cópias minhas.
+
+Ela lembrou o relato de Price, a forma como Anos escolhera as palavras e o humor de Dante na festa.
+
+**Rias:**
+
+— Cada um conhece uma parte.
+
+**Slayer:**
+
+— E cada um fala dessa parte do jeito que sabe. Price conta pouco. Anos deixa a frase fazendo barulho na cabeça dos outros. Dante faz uma piada até perceber que não é hora. Wade faz a piada antes de perceber.
+
+**Rias:**
+
+— E você?
+
+O comandante observou a estrada.
+
+**Slayer:**
+
+— Eu estou tentando falar o suficiente para você voltar com menos perguntas erradas. As perguntas certas vão continuar existindo.
+
+Rias aceitou a diferença. Não esperava mais voltar da visita conhecendo a vida inteira dele. Começava a entender que respeitá-lo também significava não transformar uma tarde em autorização para preencher o que não fora contado.
+
+Ela perguntou se devia chamar aquele lugar de um inferno, do inferno dele ou simplesmente do lugar que visitara. A resposta veio sem uma explicação cosmológica grandiosa.
+
+**Slayer:**
+
+— Chama de região que eu te mostrei. Se estiver falando da minha experiência, explica que foi aqui que lutei. Não precisa decidir o nome de todos os infernos que existem para contar o que viu.
+
+Rias assentiu. Aquela resposta provavelmente frustraria Azazel antes de ajudá-lo.
+
+Ela disse isso.
+
+O Slayer olhou para o comunicador.
+
+**Slayer:**
+
+— Então já separa uma cadeira. Vai ser uma conversa comprida.
+
+Chegaram ao arco. Do outro lado, o terreno descia para uma extensão maior de ruínas. O silêncio estava longe de ser total: havia vento, estalos de pedra, ecos que podiam vir de lugares muito distantes.
+
+Rias observou o comandante por um momento.
+
+**Rias:**
+
+— Na festa, você ficou reclamando que o Deadpool não para de falar.
+
+**Slayer:**
+
+— Porque não para.
+
+**Rias:**
+
+— Mas você deixou ele continuar.
+
+Ele entendeu a pergunta que ela não tinha formulado por inteiro.
+
+Olhou para o vale. Depois voltou a olhar para ela.
+
+**Slayer:**
+
+— Tem barulho que eu prefiro ouvir.
+
+O comunicador avisou que Price chamava. A voz do capitão veio acompanhada, ao fundo, por uma buzina absurda e alguém gritando que o carrinho do pão não precisava de marcha à ré.
+
+O Slayer fechou os olhos por um segundo.
+
+**Slayer:**
+
+— Eu falei para não deixarem ele mexer naquele carrinho.
+
+Rias riu antes de conseguir impedir.
+
+O inferno continuava diante deles.
+
+Mas havia uma festa esperando do outro lado.
+
+Rias tentou imaginar como contaria aquela chamada. O irmão talvez esperasse um comunicado solene vindo da nave. Issei provavelmente perguntaria se o comandante conseguira ouvir Price durante o combate. Ela lembraria principalmente da buzina ao fundo e da irritação familiar na voz do Slayer.
+
+Era estranho que um som tão absurdo ajudasse a organizar uma experiência tão grande. Ainda assim, foi o que aconteceu. O comunicador deixara de ser apenas uma ligação técnica com o retorno. Trouxera até ali uma pequena parte do lugar ao qual pertenciam naquele dia.
+
+Rias guardou a lembrança sem tentar torná-la mais digna. A história verdadeira já era estranha o suficiente.
+
+<!-- fim do capítulo 83 -->
+
+## Capítulo 84 — O caminho de volta
+
+### As marcas no arco
+
+Quando a chamada terminou, Rias reparou nos sinais gravados na parte interna do arco. Não eram as inscrições da estrada. Pareciam mais recentes, riscadas sobre a pedra antiga por mãos que tinham pressa.
+
+O Slayer acompanhou o olhar dela.
+
+**Rias:**
+
+— Isso fala de você?
+
+**Slayer:**
+
+— Uma parte.
+
+**Rias:**
+
+— Você consegue ler?
+
+**Slayer:**
+
+— O suficiente para saber que não gostaram da última visita.
+
+Ele indicou um dos símbolos. Depois, uma sequência de marcas menores que seguia a borda.
+
+**Slayer:**
+
+— Aviso. Reconhecimento. Ordem de defesa. Tem coisa mais antiga por baixo, mas eu não vou inventar tradução para te impressionar.
+
+Rias aproximou o rosto, mantendo as mãos longe da pedra.
+
+**Rias:**
+
+— Eles prepararam a posição esperando você voltar.
+
+**Slayer:**
+
+— Ou esperando alguém avisar que eu estava perto. A reação foi rápida demais para terem começado a pensar no assunto quando aparecemos.
+
+Ela olhou para a entrada destruída.
+
+**Rias:**
+
+— E mesmo assim foram quinze minutos.
+
+O comandante não respondeu de imediato. Caminhou até o limite da sombra e olhou para os caminhos abaixo.
+
+**Slayer:**
+
+— Você está tentando usar o tempo como medida de tudo que aconteceu. Entendo. Mas os quinze minutos só contam o que viu hoje. Não contam o que aprendi antes de chegar aqui.
+
+Rias baixou o olhar para as marcas na pedra. Havia inimigos que o temiam o bastante para gravar avisos, e ele parecia mais interessado em impedir que ela transformasse isso numa história simples de invencibilidade.
+
+### O que continuava além da região
+
+Rias acompanhou o desenho das inscrições até uma parte quebrada do arco. O Slayer indicou o ponto em que uma marca mais recente atravessava outra, antiga e quase apagada.
+
+**Slayer:**
+
+— Quem voltou aqui não construiu tudo de novo. Usou o que encontrou. Isso acontece bastante.
+
+**Rias:**
+
+— Então destruir uma fortaleza não garante que ninguém volte a usá-la.
+
+**Slayer:**
+
+— Não. Às vezes você destrói uma função, não cada pedra. Hoje precisava fechar o acesso e interromper o ataque. Se eu resolvesse transformar cada ruína em poeira só para parecer definitivo, você ainda estaria esperando ali.
+
+Ela lembrou os mapas do bairro, cheios de lugares onde uma mesma estrutura passara por vários usos. A comparação não tornou o inferno familiar. Apenas a ajudou a entender por que o comandante examinava uma parede partida como se ainda pudesse conter um problema.
+
+Um fragmento solto tinha caído junto de seus pés. Rias quase o pegou por hábito, como fazia ao encontrar uma pedra interessante num jardim.
+
+Parou antes de tocar.
+
+**Rias:**
+
+— Acho que não quero levar lembrança física nenhuma.
+
+**Slayer:**
+
+— Melhor. O que parece um pedaço sem importância pode ter uma função que você não reconhece. Já tem bastante coisa para levar na cabeça.
+
+Rias afastou o pé e olhou para o arco inteiro. Entendeu que uma fotografia tampouco transmitiria o que o lugar fizera com sua percepção. Mostraria pedra e céu vermelho. Não mostraria a expectativa de um novo ataque, nem a maneira como a voz no comunicador a trouxera de volta ao presente.
+
+**Rias:**
+
+— As pessoas podem achar que estou exagerando se eu só contar.
+
+**Slayer:**
+
+— Algumas podem. Você não precisa trazer uma ruína no bolso para provar que esteve aqui. Seu irmão vai ouvir. Seus amigos também.
+
+**Rias:**
+
+— Você tem certeza?
+
+**Slayer:**
+
+— Eles atravessaram uma cidade e foram bater na porta da Infinity porque não gostavam de ficar sem respostas. Acho que vão conseguir sentar para ouvir uma de você.
+
+Ela sorriu. O comandante lembrava mais detalhes daquela primeira aproximação do que demonstrara na época.
+
+Ao longe, uma luz atravessou o céu. Não parecia relâmpago. O Slayer acompanhou seu trajeto até desaparecer atrás de uma cadeia de rochas.
+
+**Rias:**
+
+— Vamos até lá?
+
+**Slayer:**
+
+— Não.
+
+Ela não tinha certeza se queria uma resposta diferente.
+
+**Slayer:**
+
+— Eu disse que ia te mostrar um lugar que conheço. Não disse que ia te levar para atravessar o inferno inteiro numa tarde. Essa região está livre. O que existe depois dela continua lá.
+
+**Rias:**
+
+— Então eles podem voltar.
+
+**Slayer:**
+
+— Podem ocupar as ruínas de novo. O acesso que destruí vai dar trabalho para refazer, mas não transforma o resto do mundo em vazio. Limpar uma área e terminar uma guerra são coisas muito diferentes.
+
+Rias guardou a distinção. Já imaginava o que uma descrição descuidada faria na sala do conselho de seu irmão: alguns ouviriam “um homem limpou a região” e concluiriam que qualquer ameaça poderia ser entregue a ele. Outros ouviriam “há mais além das montanhas” e começariam a planejar uma guerra com base numa visita de poucas horas.
+
+Nenhuma dessas conclusões parecia suportar o peso do que ela realmente sabia.
+
+**Rias:**
+
+— Se eu contar, preciso deixar claro o que vi e o que não vi.
+
+O Slayer assentiu.
+
+**Slayer:**
+
+— Isso já te coloca na frente de metade dos generais com quem tive de conversar.
+
+**Rias:**
+
+— Só metade?
+
+**Slayer:**
+
+— Estou tentando ser educado.
+
+### Por que mostrar
+
+Rias permaneceu alguns segundos observando a luz distante. Perguntou se cada clarão representava outra batalha.
+
+**Slayer:**
+
+— Não consigo te dizer daqui. Pode ser uma passagem, uma estrutura funcionando, combate. O lugar tem coisas que você não identifica só olhando para o céu.
+
+**Rias:**
+
+— Eu já estava montando uma história inteira a partir de um ponto de luz.
+
+**Slayer:**
+
+— É uma tentação forte quando a gente sabe pouco.
+
+Ela aceitou a observação. A imaginação oferecia respostas rápidas justamente onde o conhecimento falhava. Era confortável decidir que cada detalhe significava uma única coisa, ainda que essa coisa fosse terrível.
+
+O Slayer sugeriu que voltassem a caminhar. Rias concordou, mas pediu que diminuíssem um pouco o ritmo. Não por cansaço físico; sentia que pensar e observar ao mesmo tempo exigia uma velocidade menor.
+
+Ele acompanhou sem comentário.
+
+No meio da trilha, Rias perguntou se ele sempre andara sozinho ali.
+
+**Slayer:**
+
+— Não sempre. E nem todo mundo que encontrei era inimigo. Mas não vou te dar uma lista de alianças de uma época inteira enquanto você tenta aprender o nome desse vale.
+
+**Rias:**
+
+— Você sabe o nome?
+
+Ele olhou ao redor.
+
+**Slayer:**
+
+— Sei mais de uma maneira de chamá-lo. Nenhuma vai te ajudar a chegar em casa hoje.
+
+Ela percebeu o limite e não insistiu. Em vez disso, perguntou por que ele escolhera aquele ponto para a visita, dentre tantos que conhecia.
+
+O comandante mostrou a linha de visão entre a elevação e os acessos. A área aberta permitia observar o movimento; a pedra oferecia uma referência estável; o retorno não dependia de atravessar a fortaleza. Havia ainda uma razão menos técnica: era um trecho que conseguia explicar sem conduzi-la por espaços que preferia deixar fora daquela conversa.
+
+**Slayer:**
+
+— Eu também escolhi o que tinha condição de mostrar.
+
+Rias ouviu com atenção. Até então, pensara apenas no que ela própria estaria preparada para ver. Não considerara que o homem ao lado podia estar disposto a retornar a alguns lugares e não a outros.
+
+**Rias:**
+
+— Eu não tinha pensado nisso.
+
+**Slayer:**
+
+— Agora pensou. Já serve.
+
+Não houve censura. A simplicidade da resposta lhe permitiu reconhecer o erro sem gastar o resto da caminhada defendendo a própria intenção.
+
+No caminho de volta à pedra branca, Rias fez a pergunta que carregava desde o convite.
+
+**Rias:**
+
+— Por que me trouxe de verdade?
+
+Ele olhou para ela sem interromper o passo.
+
+**Rias:**
+
+— Podia ter contado tudo isso na varanda. Podia ter mostrado uma gravação. Você sabia que seria diferente de qualquer coisa que eu esperava.
+
+O comandante passou por um pedaço de muralha caída. Deu a volta pelo lado mais baixo para que ela não precisasse escalar.
+
+**Slayer:**
+
+— Porque você perguntou querendo entender. Porque achei que podia te trazer sem entregar sua vida à sorte. E porque você me levou até a sua casa quando ainda não tinha certeza do que eu faria lá.
+
+Rias permaneceu em silêncio.
+
+**Slayer:**
+
+— Não foi para te assustar até concordar comigo. Se você voltar e só conseguir pensar em quanto eu posso destruir, então eu expliquei mal alguma parte.
+
+**Rias:**
+
+— Eu estou pensando nisso também.
+
+**Slayer:**
+
+— Eu sei. Acabou de me ver lutando. Seria estranho se não estivesse.
+
+Ele parou ao lado de uma pedra partida.
+
+**Slayer:**
+
+— Só deixa espaço para o resto.
+
+Rias lembrou o café, as provocações na cozinha e a maneira como ele devolvera uma ferramenta à mecânica antes de sair. Nenhuma dessas cenas se tornava falsa por causa do vale. O difícil era permitir que pertencessem ao mesmo homem.
+
+**Rias:**
+
+— Você é muito diferente aqui.
+
+**Slayer:**
+
+— O que preciso fazer aqui é diferente. Se eu tratasse a sua praça como trato esse vale, não teria por que estar na sua praça.
+
+### O respeito e o medo
+
+De volta à elevação, Rias perguntou se ele percebera que ela tivera medo.
+
+Slayer soltou um ar breve, sem humor cruel.
+
+**Slayer:**
+
+— Você ficou tão quieta que eu comecei a achar que o comunicador tinha parado.
+
+**Rias:**
+
+— Eu não queria atrapalhar.
+
+**Slayer:**
+
+— Me dizer que precisa sair não atrapalha. Se você decidir que quer ir embora, eu preciso saber. Adivinhar é mais difícil.
+
+Ela assentiu.
+
+Depois falou com cuidado.
+
+**Rias:**
+
+— Em alguns momentos, tive medo de você.
+
+O Slayer manteve o rosto voltado para ela.
+
+Não se ofendeu. Não pediu que retirasse a frase.
+
+**Slayer:**
+
+— Acontece.
+
+**Rias:**
+
+— Você não vai dizer que eu não deveria?
+
+**Slayer:**
+
+— Não vou mandar você sentir outra coisa. Quero que saiba que eu não trouxe você para provar que pode ser a próxima. Se alguma parte pareceu isso, fala agora.
+
+Rias pensou na barreira, na voz chegando entre os disparos e no caminho que ele mantivera livre. Pensou também na pergunta casual ao voltar, como se a comparação entre os dois mundos coubesse numa conversa de passeio.
+
+**Rias:**
+
+— Não pareceu uma ameaça. Pareceu… que você conhece um tamanho de guerra que eu nunca precisei conhecer.
+
+Ele desviou os olhos para a estrada.
+
+**Slayer:**
+
+— Tomara que continue assim.
+
+Rias tinha ouvido muitas promessas de proteção. Algumas carregavam expectativa, posse ou uma dívida silenciosa. Aquela frase lhe pareceu apenas o desejo cansado de alguém que não queria encontrar mais uma pessoa naquela estrada.
+
+### O que podia contar
+
+Rias pediu para falar de um momento específico: quando ele atravessara o ataque das plataformas e ficara fora de vista. Ela pensara que, se o comunicador falhasse, não saberia distinguir se devia esperar ou voltar.
+
+O Slayer ouviu sem tentar explicar por que a falha não acontecera.
+
+**Slayer:**
+
+— Eu devia ter deixado isso mais claro antes de descer. Se perdesse a comunicação e o campo pedisse retorno, você retornava. Não precisava ficar decidindo se eu gostaria da sua escolha.
+
+**Rias:**
+
+— Eu não queria abandonar você.
+
+Ele olhou para ela com uma seriedade diferente da usada no combate.
+
+**Slayer:**
+
+— Sair quando combinamos que deve sair não é abandonar. Se eu te deixo uma saída e você fica porque tem medo de me decepcionar, alguma parte da conversa falhou.
+
+Rias guardou aquilo. A palavra abandonar surgia fácil demais quando pensava nos amigos e nas pessoas que comandava. Algumas vezes, tornava difícil aceitar que proteger alguém incluía permitir que essa pessoa se afastasse.
+
+**Rias:**
+
+— Eu também preciso lembrar disso quando der ordens.
+
+**Slayer:**
+
+— Todos nós precisamos.
+
+Ele não se colocou fora da lição. Rias lembrou o módulo que Price lhe entregara e a insistência sobre manter contato. Talvez o capitão passasse boa parte da vida repetindo ao comandante uma versão daquela mesma conversa.
+
+Ela comentou a impressão.
+
+O Slayer fez uma careta.
+
+**Slayer:**
+
+— Não conta para ele que você percebeu. Vai usar isso como prova na próxima discussão.
+
+**Rias:**
+
+— Você acabou de me dizer que posso contar o que vivi.
+
+**Slayer:**
+
+— Ainda não falei isso. Estou considerando rever minha política antes de chegar nessa parte.
+
+Rias riu. A provocação não apagava a conversa séria. Dava aos dois um jeito de continuar sem transformar cada frase em monumento.
+
+Rias pediu permissão para conversar com Sirzechs sobre a visita. O Slayer respondeu antes que ela terminasse de justificar.
+
+**Slayer:**
+
+— Você pode contar o que viveu. Não preciso ser dono da história que também aconteceu com você.
+
+**Rias:**
+
+— E as coisas que explicou sobre seu passado?
+
+Ele considerou.
+
+**Slayer:**
+
+— Conta o necessário para entenderem o lugar. Se perguntarem por algo que eu não disse, responde que não sabe. E não distribui o caminho de acesso. Isso não é convite para ninguém abrir uma porta por curiosidade.
+
+**Rias:**
+
+— Eu não faria isso.
+
+**Slayer:**
+
+— Acredito. Estou falando também de quem ouvir depois.
+
+Ela compreendeu. Uma conversa podia atravessar salas, perder ressalvas e acabar na mão de alguém que tratasse um nome como destino turístico ou oportunidade militar.
+
+**Rias:**
+
+— Vou falar primeiro com meu irmão. Depois decidimos como conversar com os outros.
+
+**Slayer:**
+
+— Se precisarem de uma resposta minha, perguntem. Não deixem o Anos preencher todas as lacunas sozinho. Ele vai gostar demais disso.
+
+Rias riu.
+
+### Antes de voltar
+
+Rias fez uma última pergunta antes de encerrar a visita: o que ele preferia que os amigos não concluíssem ao ouvir o relato.
+
+O Slayer olhou para a região silenciosa e respondeu sem tentar resumir tudo numa frase.
+
+**Slayer:**
+
+— Que vocês são meus inimigos por usarem o mesmo nome que as criaturas que encontrei aqui. Que eu trouxe a Baluarte para vigiar a sua casa esperando uma desculpa para atacar. E que ficar mais forte obriga alguém a procurar uma guerra maior.
+
+Ela ouviu cada parte com atenção.
+
+**Rias:**
+
+— O Issei pode confundir a última.
+
+**Slayer:**
+
+— Por isso mencionei. O garoto quer ajudar. Às vezes acha que ajudar significa estar no lugar mais perigoso possível.
+
+**Rias:**
+
+— Ele se preocupa comigo.
+
+**Slayer:**
+
+— Eu sei. Isso não faz toda ideia que nasce da preocupação virar uma boa ideia. Pode falar que fui eu quem disse, se ele resolver discutir.
+
+Rias sorriu, mas guardou o conselho sem tratá-lo como uma ordem para o amigo.
+
+Depois perguntou se havia algo que o Slayer queria ouvir quando voltassem. A pergunta o surpreendeu mais que as anteriores.
+
+**Slayer:**
+
+— Como assim?
+
+**Rias:**
+
+— Você está explicando o que eu posso precisar. Eu também posso perguntar.
+
+Ele demorou um pouco. A porta de retorno ainda não se formara, e o silêncio tinha espaço para existir sem pressão.
+
+**Slayer:**
+
+— Quero saber se você chegou bem. O resto a gente conversa conforme aparecer.
+
+**Rias:**
+
+— E se eu ficar quieta?
+
+**Slayer:**
+
+— Eu pergunto. Foi o que fiz antes de você começar a falar do convite do seu irmão.
+
+Rias reconheceu o círculo da conversa e se sentiu mais à vontade com ele. Não havia uma expectativa de gratidão perfeita nem uma resposta emocional que precisasse entregar antes de deixar aquele mundo.
+
+No caminho de volta à pedra, parou por um momento e observou o horizonte sem tentar compreendê-lo inteiro. O inferno continuava além da região. O Slayer continuava tendo uma história maior que a tarde. Ela continuava sendo Rias, com uma família e amigos que ainda não sabiam o que teria para contar.
+
+Nenhuma dessas coisas precisava desaparecer para que atravessasse a porta.
+
+Enquanto esperavam a conexão final, Rias pensou em todas as versões que os amigos poderiam imaginar. Issei ouviria que ela ficara atrás de uma barreira e talvez sentisse que devia ter ocupado um lugar ao seu lado. Xenovia tentaria entender a batalha. Azazel faria perguntas sobre energia e dimensões. Asia perguntaria por quem precisava de ajuda.
+
+Ela falou esses nomes ao Slayer.
+
+**Rias:**
+
+— Eu consigo prever as primeiras perguntas. Não sei responder a maioria.
+
+**Slayer:**
+
+— Então não responde sozinha. Você pode contar o que viu e dizer quem sabe explicar o resto.
+
+**Rias:**
+
+— Você estaria disposto a conversar com eles hoje?
+
+**Slayer:**
+
+— Se for necessário. Depois de voltar e comer alguma coisa. Seu povo faz perguntas compridas.
+
+**Rias:**
+
+— Você conhece o Anos.
+
+**Slayer:**
+
+— Exatamente por isso eu valorizo uma refeição antes de começar.
+
+A conversa voltou a ficar silenciosa. Rias olhou para o caminho que tinham percorrido. Não sentiu vontade de correr, nem orgulho por continuar ali. Sentiu que chegara ao limite do que conseguia aproveitar daquela visita sem transformar informação em ruído.
+
+Disse isso.
+
+Slayer respondeu que voltariam.
+
+Não lhe pediu mais cinco minutos para mostrar uma última coisa impressionante. Não tentou usar a curiosidade dela para esticar a permanência. Recolheu o marcador de apoio e conferiu a abertura.
+
+Foi esse respeito ao fim da visita, mais que qualquer garantia anterior, que fez Rias relaxar os ombros.
+
+O Slayer chamou a Infinity. Shockwave confirmou o ponto de retorno e perguntou se a visitante precisava de atendimento.
+
+Rias respondeu por si mesma.
+
+**Rias:**
+
+— Estou bem fisicamente. Um pouco cansada.
+
+**Shockwave:**
+
+— Entendido. A câmara está livre.
+
+Enquanto o ponto de retorno se firmava, Rias olhou mais uma vez para o vale.
+
+Já não procurou jardins.
+
+Observou os acessos, as posições de tiro e o portão destruído. Lembrou a maneira como o terreno tinha respondido à chegada do Slayer. O medo não desaparecera, mas agora havia informação ao redor dele.
+
+**Rias:**
+
+— O meu irmão vai perguntar se o nosso Submundo corre perigo por causa daqui.
+
+**Slayer:**
+
+— Não vi um ataque ao seu mundo nesta visita. Não vou inventar uma ameaça só porque vocês descobriram que esse lugar existe. Se aparecer uma ligação real, a conversa muda. Hoje, o que temos é uma visita e uma passagem que vamos fechar.
+
+Ela repetiu a resposta em pensamento. Precisaria lembrar daquelas palavras quando as perguntas começassem.
+
+O comandante aproximou a mão da marca de retorno.
+
+**Slayer:**
+
+— Pronta?
+
+Rias olhou para ele.
+
+**Rias:**
+
+— Para voltar, sim. Para explicar tudo, ainda não.
+
+**Slayer:**
+
+— Ninguém marcou hora para você entender de uma vez.
+
+A abertura da Infinity começou a surgir.
+
+Pela primeira vez desde que chegara, Rias pensou no cheiro de comida.
+
+E descobriu que queria muito senti-lo de novo.
+
+Não teve vergonha desse desejo simples. Durante a visita, tentara pensar como herdeira, como líder e como alguém preparada para encontrar uma realidade maior que as próprias referências. Naquele instante queria voltar, sentar e reconhecer o rosto dos amigos sem precisar falar imediatamente.
+
+O Slayer não tratou isso como um recuo.
+
+Guardou o último equipamento, conferiu o retorno e deixou espaço para ela se aproximar. Rias viu o chão da câmara aparecer na abertura. Parecia quase claro demais depois do vale.
+
+Quando o comandante perguntou se podia seguir, ela respondeu sem hesitar. Já tinha escolhido ficar diante do desconhecido. Agora escolhia voltar para as pessoas que a esperavam.
+
+<!-- fim do capítulo 84 -->
+
+## Capítulo 85 — O irmão que acabara de chegar
+
+### A música ainda estava tocando
+
+O primeiro som que Rias reconheceu ao voltar à praça foi Deadpool discutindo com um locutor.
+
+Os dois eram Deadpool.
+
+Ele segurava um microfone em cada mão e narrava uma rivalidade entre o carro rosa e uma cadeira vazia que, segundo ele, tinha mais chances de terminar a corrida.
+
+Rias parou no corredor dos boxes.
+
+O Slayer, ao lado, olhou para a cena.
+
+**Slayer:**
+
+— Eu saio por pouco mais de uma hora e ele inventa um adversário que não pode responder.
+
+**Deadpool:**
+
+— Isso se chama estratégia!
+
+Ele tinha ouvido de longe. A cadeira recebeu um nome, uma bandeira e o anúncio de que sua equipe técnica acabara de chegar.
+
+O Slayer levantou a mão num gesto que prometia uma conversa posterior. Depois olhou para Rias.
+
+**Slayer:**
+
+— Água primeiro. O resto pode esperar cinco minutos.
+
+Ela aceitou a garrafa.
+
+O suporte de proteção ficara na Infinity. Não havia pedra escura sob seus pés, nem calor ondulando no horizonte. Havia um pedaço de papel amassado junto a uma mesa, alguém pedindo mais pão e um mecânico procurando uma chave que estava presa no próprio cinto.
+
+Rias precisou observar essas coisas por alguns segundos antes de voltar a andar.
+
+### O retorno que Issei viu
+
+Antes do pátio e da música, houvera a câmara da Infinity.
+
+Rias se lembraria daquele intervalo com especial clareza. A passagem se fechara atrás dos dois; Shockwave confirmara o isolamento, e as luzes comuns tinham voltado ao teto. O chão não tremera. Não havia vento procurando entrada pelas juntas da roupa.
+
+O Slayer retirara o capacete e perguntara se ela preferia sentar antes de tirar o suporte.
+
+Rias aceitara.
+
+Enquanto um técnico recolhia o equipamento, ela ficara observando uma marca de desgaste no banco. Alguém sentara ali tantas vezes que o material adquirira um brilho mais claro na borda. Era uma coisa banal, e justamente por isso difícil de abandonar com os olhos.
+
+**Slayer:**
+
+— Quer passar na enfermaria?
+
+**Rias:**
+
+— Não me machuquei.
+
+**Slayer:**
+
+— Eu sei. Não precisa estar machucada para pedir um lugar quieto.
+
+Ela pensara na oferta antes de responder.
+
+**Rias:**
+
+— Quero voltar para a festa. Só não sei se vou conseguir conversar imediatamente.
+
+**Slayer:**
+
+— Então não conversa imediatamente. A gente volta, você senta e toma água. O mundo consegue esperar um pouco sem explicação.
+
+No transporte de descida, Rias ficara junto da janela novamente. A Infinity desaparecera acima das nuvens, e o bairro surgira aos poucos: os telhados, os jardins, as luzes dos boxes ainda visíveis sob o céu da tarde.
+
+O desenho da casa pintado na porta do carro azul continuava lá.
+
+Rias o reconhecera antes mesmo de pousar.
+
+**Rias:**
+
+— Eu fiquei procurando casas quando cheguei lá.
+
+O Slayer a ouvira sem interromper.
+
+**Rias:**
+
+— Aqui eu consigo enxergar o bairro inteiro e ainda pensar em cada casa separada. Quem está na cozinha. Quem deixou uma janela aberta. Lá eu olhava para uma torre e só conseguia pensar no que podia sair dela.
+
+**Slayer:**
+
+— Você estava num lugar que não conhecia e que reagiu à nossa chegada. Seu corpo não tinha motivo para relaxar.
+
+**Rias:**
+
+— E você tinha?
+
+Ele demorara um pouco.
+
+**Slayer:**
+
+— Tinha um lugar para voltar depois.
+
+O transporte pousara antes que ela encontrasse uma resposta.
+
+Agora, diante dos amigos, Rias percebia que ainda carregava aquela frase.
+
+Issei a encontrou perto do ponto de água. Akeno estava com ele. Os dois olharam primeiro para seu rosto, depois para a roupa intacta.
+
+**Issei:**
+
+— Você está bem?
+
+Rias segurou a garrafa com as duas mãos.
+
+**Rias:**
+
+— Estou inteira. Só preciso organizar o que vi.
+
+Issei olhou para o comandante.
+
+**Slayer:**
+
+— Ela volta a falar quando estiver pronta. Não transforma isso num interrogatório no meio do corredor.
+
+**Issei:**
+
+— Não era isso que eu ia fazer.
+
+O Slayer esperou.
+
+Issei baixou os ombros.
+
+**Issei:**
+
+— Tá. Talvez eu tivesse umas doze perguntas.
+
+**Akeno:**
+
+— Ele repetiu as doze para mim enquanto vocês estavam fora.
+
+Rias conseguiu sorrir. Akeno encostou a mão em seu braço e perguntou se queria companhia. Ela respondeu que sim, por um minuto. Ficaram juntas perto da mesa, ouvindo Issei tentar convencer Deadpool a devolver a cadeira à arquibancada.
+
+O Slayer foi falar com Price, a poucos passos. Não desapareceu. Rias sabia onde encontrá-lo.
+
+Então viu o cabelo vermelho perto da entrada.
+
+### Sirzechs naquela tarde
+
+Sirzechs acabava de chegar para a última noite do evento. Tinha participado de outras visitas ao bairro, mas os compromissos do governo o mantiveram longe durante a maior parte daquele dia. Grayfia vinha ao lado, escutando uma explicação de Sona sobre a programação final.
+
+Ele viu Rias e ergueu a mão.
+
+O sorriso mudou antes que terminasse o gesto.
+
+Não porque ela estivesse ferida. Porque a conhecia bem o suficiente para perceber quando uma expressão estava sendo sustentada por esforço.
+
+**Sirzechs:**
+
+— Rias?
+
+Ela atravessou o espaço entre as mesas e segurou a manga dele.
+
+**Rias:**
+
+— Preciso falar com você. Num lugar mais quieto.
+
+Sirzechs entregou a Grayfia a pasta que carregava. Não perguntou o motivo na frente de todos. Acompanhou a irmã até a lateral da casa, onde o muro diminuía o som da praça.
+
+Akeno ficou do lado de fora do corredor, perto o bastante para ajudar e longe o suficiente para não ouvir sem convite.
+
+### O que Rias contou primeiro
+
+No corredor lateral, Sirzechs começou por uma pergunta que Rias esperara e temera ao mesmo tempo.
+
+**Sirzechs:**
+
+— Você precisa que eu faça alguma coisa agora?
+
+Ela olhou para o irmão. Não havia acusação na pergunta. Também não havia a exigência de apresentar um plano para justificar a expressão assustada.
+
+**Rias:**
+
+— Preciso que escute até o fim antes de decidir o que fazer.
+
+Sirzechs assentiu.
+
+**Sirzechs:**
+
+— Posso fazer isso.
+
+Rias puxou uma cadeira da varanda e sentou. O irmão permaneceu de pé por um instante, olhando para o movimento da festa. Depois sentou ao lado dela, deixando os títulos e a recepção para o outro lado do muro.
+
+Ela percebeu que sua primeira vontade era começar pela parte mais impressionante: quinze minutos, uma região inteira, um portão destruído. Se fizesse isso, o irmão ouviria o restante tentando medir uma batalha.
+
+Começou pelo convite.
+
+Contou a conversa à sombra do muro, o retorno da frase dita na ponte e a maneira como o Slayer oferecera mostrar o lugar sem transformar a visita numa prova. Sirzechs ouviu a diferença entre curiosidade e desafio. Perguntou apenas se ela sabia que podia desistir.
+
+**Rias:**
+
+— Sabia. Ele repetiu antes de atravessarmos. E repetiu lá.
+
+**Sirzechs:**
+
+— Você sentiu que precisava aceitar por causa de tudo que ele fez por nós?
+
+A pergunta a fez parar.
+
+Rias voltou à própria decisão, procurou nela uma dívida que pudesse ter confundido com vontade e respondeu com cuidado.
+
+**Rias:**
+
+— Não. Eu queria entender. Talvez também quisesse provar para mim mesma que conseguia ouvir uma resposta difícil. Mas não senti que devia a ele essa visita.
+
+Sirzechs aceitou a distinção.
+
+**Sirzechs:**
+
+— Certo. Continua.
+
+Só então Rias descreveu o primeiro passo além da passagem.
+
+Rias começou pela pergunta do Slayer.
+
+Contou que aceitara, que Price e Shockwave acompanharam a preparação e que o destino não era o Submundo. Descreveu a pedra de chegada, as ruínas e a diferença que percebera ao abrir os olhos.
+
+Sirzechs não a interrompeu até ouvir sobre as criaturas.
+
+**Sirzechs:**
+
+— Você ficou no meio de um combate?
+
+**Rias:**
+
+— Fiquei num campo de proteção, com retorno para a Infinity. Ele me explicou antes. Eu podia ter voltado.
+
+O irmão respirou fundo.
+
+Por um instante, foi difícil separar o governante do homem que acabava de imaginar a irmã cercada por uma guerra desconhecida.
+
+**Sirzechs:**
+
+— Continua.
+
+Rias falou dos quinze minutos.
+
+No começo tentou contar por ordem. Depois percebeu que precisava parar para distinguir o que vira do que concluíra. Disse quando perdera o Slayer de vista. Disse que não sabia quantos inimigos havia. Disse que ele destruíra a entrada e deixara a área imediata livre, mas que o horizonte continuava ocupado por um mundo que não terminava naquela batalha.
+
+Sirzechs acompanhava cada ressalva.
+
+**Sirzechs:**
+
+— E quando voltou até você?
+
+Rias olhou para a praça. O comandante agora respondia a alguma reclamação de Soap sobre a churrasqueira.
+
+**Rias:**
+
+— Perguntou o que eu tinha achado do lugar. Se era igual ao nosso.
+
+Sirzechs fechou os olhos por um instante.
+
+**Sirzechs:**
+
+— E você respondeu que não.
+
+**Rias:**
+
+— Eu não consegui responder mais nada no começo.
+
+### A frase do irmão
+
+Quando ouviu a medida de tempo, Sirzechs pediu que ela explicasse exatamente o que o equipamento registrara.
+
+Rias contou sobre a indicação ligada à Infinity, o momento em que o Slayer descera da elevação e a consulta ao pulso quando ele voltara. Não sabia oferecer segundos exatos nem pretendia fazê-lo.
+
+**Sirzechs:**
+
+— Estou perguntando porque, quando essa história atravessar uma segunda conversa, quinze minutos podem virar uma maneira de dizer que tudo foi instantâneo.
+
+**Rias:**
+
+— Não foi instantâneo para mim.
+
+O irmão olhou para ela.
+
+**Rias:**
+
+— Eu senti cada mudança. Esperava ele reaparecer quando passava atrás de uma muralha. Ouvia a voz no comunicador e tentava decidir para onde olhar. Quando vi oito minutos, achei que tinha passado muito mais.
+
+Sirzechs abaixou o olhar para as mãos dela.
+
+**Sirzechs:**
+
+— Então precisamos lembrar disso também. O número mede o combate. Não mede o que você viveu esperando.
+
+Rias assentiu. Era a primeira pessoa a dizer em voz alta uma distinção que ela ainda não tinha conseguido formular.
+
+O irmão perguntou o que o Slayer fizera ao retornar. Ela contou a verificação da respiração, a água e a pergunta sobre a semelhança entre os mundos. Depois explicou que conversaram sobre o significado dos nomes e sobre o que ela podia contar.
+
+Sirzechs ouviu com uma atenção que raramente demonstrava nos salões cheios. Ali não precisava manter a expressão de quem já tinha entendido metade antes de ouvir a outra.
+
+**Sirzechs:**
+
+— Eu lembro quando pedi que ele me deixasse explicar o nosso Submundo. Achei que estava tentando desfazer uma suspeita. Talvez também estivesse pedindo que abandonasse, por alguns minutos, a única referência que tinha.
+
+**Rias:**
+
+— Acho que ele fez esse esforço. E agora me deixou fazer o caminho contrário.
+
+O irmão olhou para a praça. O Slayer atravessava o corredor dos boxes, ouvindo Price e respondendo a alguma coisa com um gesto impaciente da mão.
+
+**Sirzechs:**
+
+— Vou conversar com ele. Mas primeiro quero entender você.
+
+Rias relaxou um pouco na cadeira.
+
+Ela contou o que aprendera depois. O lugar não era a terra natal do Slayer. Era um dos lugares de guerra dos quais ele viera. O nome usado para seus inimigos não explicava a natureza dos demônios do Submundo. Não havia indício de um ataque ao mundo deles naquela visita.
+
+Sirzechs encostou as costas no muro.
+
+**Sirzechs:**
+
+— Quando o Anos falou comigo na nave, eu imaginei alguém que tinha vencido guerras parecidas com as nossas, em escala maior. Imaginei reinos, exércitos, uma história que eu conseguiria comparar com a minha.
+
+**Rias:**
+
+— Eu também.
+
+O silêncio entre os dois foi atravessado por uma buzina e um aplauso distante.
+
+Rias fez a pergunta que carregava desde o arco de pedra.
+
+**Rias:**
+
+— Você acha que seria bom contar para o resto do pessoal que foi com a gente na primeira visita à nave?
+
+Sirzechs olhou para ela.
+
+**Rias:**
+
+— Issei, Akeno, Kiba, Koneko… todos. O Azazel também. Eles ouviram aquela frase. Eles criaram uma ideia sobre o Slayer a partir das mesmas coisas que nós ouvimos.
+
+O irmão levou alguns segundos para responder.
+
+**Sirzechs:**
+
+— Será que eles vão aguentar saber que aquilo que chamamos de Submundo é praticamente um paraíso comparado ao inferno que ele conhece?
+
+Rias ficou quieta.
+
+Ele percebeu o peso da própria pergunta e continuou.
+
+**Sirzechs:**
+
+— Não estou dizendo que somos perfeitos. Eu conheço as nossas feridas. Estou pensando no que acontece quando alguém descobre que a palavra mais assustadora da própria infância não chega perto da experiência de outra pessoa.
+
+**Rias:**
+
+— Talvez não aguentem ouvir tudo de uma vez.
+
+**Sirzechs:**
+
+— Talvez.
+
+**Rias:**
+
+— Mas eles vão perceber que alguma coisa mudou. Eu não consigo voltar ali e fingir que vi só uma paisagem diferente.
+
+### O tamanho do cuidado
+
+Antes de decidir quem chamar, Rias perguntou ao irmão se ele estava pensando no Slayer como alguém em quem confiava ou como uma força que precisava administrar.
+
+Sirzechs olhou para ela com franqueza.
+
+**Sirzechs:**
+
+— As duas preocupações apareceram. Seria desonesto negar a segunda. Sou responsável por muita gente. Mas não posso permitir que ela transforme cada gesto dele numa tentativa de me dominar.
+
+Rias assentiu. Não pedira uma resposta confortável.
+
+**Rias:**
+
+— Quando ele voltou para a pedra, eu não pensei em política. Pensei que a pessoa que me prometeu uma volta tinha voltado até mim.
+
+O irmão ficou em silêncio por alguns segundos.
+
+**Sirzechs:**
+
+— Quero guardar isso junto do que disse sobre o combate. Se eu separar as duas coisas, posso acabar entendendo mal a mesma pessoa por motivos diferentes.
+
+Ela se recostou na cadeira. O barulho do pátio parecia menos distante agora. Reconheceu a voz de Issei, embora não entendesse as palavras, e o riso de Akeno logo depois.
+
+**Rias:**
+
+— Eu queria que eles soubessem por que fiquei diferente. Mas não quero que comecem a olhar para ele como se cada conversa fosse um teste.
+
+**Sirzechs:**
+
+— Então essa preocupação precisa entrar na reunião. Não temos de escolher entre medo e confiança sem pensar. Podemos examinar o que sentimos e perguntar diretamente.
+
+Rias olhou para o comandante, do outro lado da praça. Ele parecia discutir a posição de uma mesa com Soap. Ao perceber que ela olhava, ergueu a mão num gesto curto, perguntando à distância se estava tudo bem.
+
+Ela respondeu com um aceno.
+
+Slayer voltou à conversa.
+
+Sirzechs acompanhou a troca sem comentar imediatamente. Quando falou, a voz estava mais leve.
+
+**Sirzechs:**
+
+— Ele continua esperando uma resposta sua mesmo depois de ter voltado.
+
+**Rias:**
+
+— Disse que eu podia perguntar se precisasse.
+
+**Sirzechs:**
+
+— Então vamos aproveitar isso. Pessoas poderosas que aceitam perguntas não devem ser tratadas como se tivessem proibido o diálogo.
+
+Rias assentiu. Pela primeira vez, a ideia de reunir os amigos pareceu menos uma obrigação pesada e mais uma maneira de continuar a conversa que começara à sombra do muro.
+
+Grayfia chegou à entrada do corredor pouco depois. Não veio interromper com um compromisso. Perguntou se queriam água e se a conversa precisava permanecer reservada.
+
+Sirzechs explicou que Rias voltara de uma visita importante e que reuniriam um pequeno grupo para ouvir seu relato. A expressão de Grayfia mudou apenas o suficiente para mostrar que compreendera a seriedade.
+
+**Grayfia:**
+
+— Posso cuidar das pessoas que vierem procurar vocês.
+
+Rias agradeceu. Quis pedir desculpas por tirar o irmão da festa logo na chegada, mas Grayfia a interrompeu com delicadeza antes que concluísse.
+
+**Grayfia:**
+
+— Ele veio para estar com a família também. Não está sendo retirado do lugar onde deveria estar.
+
+Sirzechs concordou. Rias olhou para os dois e percebeu quanto esforço desperdiçara tentando organizar a experiência de modo a não atrapalhar a noite de ninguém.
+
+**Rias:**
+
+— Eu não quero que a festa vire um problema por minha causa.
+
+**Sirzechs:**
+
+— Uma conversa numa sala não transforma a festa em problema. Se fingirmos que nada aconteceu e cada um começar a imaginar uma versão, talvez compliquemos mais.
+
+Grayfia sugeriu que avisassem Price apenas do local da reunião. Não era preciso anunciar o assunto aos convidados. Depois voltou para a praça, deixando que os irmãos terminassem.
+
+Rias pensou nos amigos. Todos tinham passado por situações em que alguém decidira quanto poderiam suportar ouvir. Ela não queria repetir isso escolhendo por eles em silêncio.
+
+**Rias:**
+
+— Vou dizer qual é o assunto antes de chamá-los para dentro. Quem preferir ouvir depois pode ouvir depois.
+
+**Sirzechs:**
+
+— Isso é diferente de esconder.
+
+**Rias:**
+
+— E preciso deixar claro que o Slayer não está sendo colocado em julgamento.
+
+Sirzechs concordou. A visita levantava perguntas sobre perigo, poder e responsabilidade, mas o homem que a acompanhara estava ali, disposto a responder. Não havia razão para transformar o corredor numa sala de suspeitas.
+
+O irmão se levantou primeiro e ofereceu a mão. Rias a segurou, levantou da cadeira e olhou outra vez para a festa.
+
+Agora sabia por onde começar a procurar os outros.
+
+Sirzechs concordou. Não havia jeito honesto de simplesmente ordenar que a irmã voltasse a aproveitar a festa como antes.
+
+Perguntou se o Slayer autorizara a conversa. Rias explicou a resposta dele: ela podia contar a própria experiência; o que não soubesse deveria permanecer como dúvida; o acesso não seria distribuído.
+
+O irmão pareceu aliviado com a clareza.
+
+**Sirzechs:**
+
+— Então vamos falar com eles. Primeiro explicamos o assunto. Ninguém precisa ser arrastado para uma sala sem saber por quê.
+
+**Rias:**
+
+— Quero que você esteja lá.
+
+**Sirzechs:**
+
+— Vou estar.
+
+Ela olhou para a entrada do corredor. Akeno esperava perto das flores, sem fingir que não estava atenta.
+
+Sirzechs abaixou a voz.
+
+**Sirzechs:**
+
+— E antes de eu falar como governante… você ficou com medo?
+
+Rias assentiu.
+
+Ele aproximou o braço de seus ombros, esperando o gesto dela antes de abraçá-la. Rias encostou a testa por um instante no peito do irmão.
+
+**Sirzechs:**
+
+— Você não precisa contar isso de pé, tentando parecer que não sentiu nada.
+
+Do outro lado do muro, Deadpool anunciou uma corrida que ainda não podia começar porque Dante não encontrava as chaves do próprio carro.
+
+A festa continuava.
+
+Rias afastou-se devagar e secou uma gota no canto do olho antes que se tornasse mais que isso.
+
+**Rias:**
+
+— Vamos chamar os outros.
+
+Sirzechs acompanhou a irmã até a saída do corredor. Não tomou a dianteira para anunciar uma reunião em nome dela. Ficou ao lado enquanto Rias procurava Akeno com os olhos e lhe fazia um gesto.
+
+A amiga se aproximou sem perguntas precipitadas. Rias explicou que gostaria de reunir o grupo da primeira visita à Infinity, num lugar onde pudessem ouvir sem disputar espaço com o palco.
+
+Akeno concordou e perguntou se devia trazer água. Rias respondeu que sim.
+
+Sirzechs observou a troca e percebeu que a conversa já começava ali, no modo como as pessoas ofereciam coisas possíveis em vez de exigir uma explicação imediata. Ele podia ajudar da mesma maneira. Acompanhou as duas de volta ao pátio.
+
+<!-- fim do capítulo 85 -->
+
+## Capítulo 86 — As mesmas pessoas da primeira visita
+
+### A mesa ficou pequena
+
+Rias encontrou Issei tentando segurar três pratos enquanto Koneko escolhia, sem pressa, qual deles pretendia pegar.
+
+**Issei:**
+
+— Qualquer um. Por favor. Meu braço está desistindo.
+
+**Koneko:**
+
+— Esse tem mais carne.
+
+Ela retirou o prato do meio. Os outros dois penderam para lados opostos. Kiba apareceu a tempo de salvar um deles, e Akeno pegou o último antes que a gravidade concluísse a piada.
+
+Rias esperou o pequeno desastre terminar.
+
+**Rias:**
+
+— Preciso conversar com vocês sobre a visita que fiz com o Slayer.
+
+Issei endireitou o corpo. As perguntas que guardara desde o retorno quase lhe escaparam todas ao mesmo tempo.
+
+A presença de Sirzechs ao lado dela o fez parar.
+
+**Issei:**
+
+— Aconteceu alguma coisa?
+
+**Rias:**
+
+— Eu vi um lugar que preciso explicar com calma. Não estamos sob ataque. Não aconteceu nada com a Baluarte enquanto estávamos fora.
+
+Kiba deixou o prato na mesa.
+
+**Kiba:**
+
+— Quem vai participar?
+
+**Rias:**
+
+— Quero começar por quem esteve conosco naquela primeira visita à Infinity. Vocês conhecem as conversas das quais isso nasceu.
+
+Ela procurou com os olhos os outros. Xenovia discutia alguma coisa com Asia perto da sobremesa. Gasper estava sentado na sombra do toldo, entretido por uma conversa entre dois mecânicos. Azazel permanecia junto de uma peça desmontada, fazendo perguntas demais ao técnico responsável.
+
+Não seria difícil reuni-los.
+
+Difícil era decidir como começar.
+
+### A pergunta de Akeno
+
+Enquanto Sirzechs chamava Azazel, Akeno levou Rias alguns passos para o lado.
+
+**Akeno:**
+
+— Antes de todo mundo perguntar… você quis ir?
+
+Rias olhou para ela.
+
+**Rias:**
+
+— Quis. Ele explicou que podia ser perigoso. Eu escolhi.
+
+**Akeno:**
+
+— E quis ficar depois que chegou?
+
+Rias respirou devagar.
+
+**Rias:**
+
+— Ele ofereceu voltar. Eu fiquei. Algumas partes foram mais difíceis do que eu sabia imaginar.
+
+Akeno assentiu. Não precisava decidir o que pensava do convite naquele segundo. Precisava ouvir o que a amiga dizia sobre si mesma.
+
+**Akeno:**
+
+— Certo. Então conta desse jeito. Se você começar dizendo que está tudo bem só para nos poupar, Issei vai perceber e passar a conversa inteira tentando achar o pedaço que escondeu.
+
+Rias olhou para ele. Issei estava recolhendo cadeiras mesmo sem saber ainda para onde levá-las.
+
+**Rias:**
+
+— Ele já está tentando resolver alguma coisa.
+
+**Akeno:**
+
+— Está. E vai precisar ouvir que não existe uma luta esperando por ele só porque você voltou assustada.
+
+Rias agradeceu. Akeno apertou brevemente sua mão e voltou à mesa.
+
+### Um lugar sem plateia
+
+Kiba se encarregou de chamar Xenovia e Asia. Não repetiu a história no caminho; disse que Rias precisava conversar sobre a visita e que Sirzechs estaria presente.
+
+Xenovia perguntou se devia levar a espada.
+
+Kiba respondeu que não havia ameaça imediata.
+
+**Xenovia:**
+
+— Perguntei por costume.
+
+**Kiba:**
+
+— Eu sei. Acho que vai ser útil prestar atenção nesse costume hoje.
+
+Ela o encarou por um instante e depois aceitou a observação. Guardou o que carregava, entregou a Asia o guardanapo que a amiga procurava e seguiu com os dois.
+
+Asia quis saber se Rias precisava de cura. Kiba disse que ela voltara fisicamente bem, mas parecia abalada. A jovem ficou quieta, pensando no que poderia oferecer quando sua magia não era a primeira resposta.
+
+**Asia:**
+
+— Posso sentar perto dela.
+
+**Kiba:**
+
+— Acho que vai gostar.
+
+Enquanto isso, Koneko encontrou Gasper junto do toldo. Ele ainda ria de uma história contada pelos mecânicos e levou alguns segundos para entender a mudança de assunto.
+
+Ela não exagerou a gravidade. Disse o que sabia e nada além disso.
+
+**Koneko:**
+
+— Rias voltou. Quer conversar. Não tem ataque acontecendo.
+
+Gasper olhou para o caminho até a casa de apoio.
+
+**Gasper:**
+
+— Eu fiz alguma coisa?
+
+Koneko balançou a cabeça imediatamente.
+
+**Koneko:**
+
+— Não. É uma conversa sobre o que ela viu.
+
+O rapaz pareceu aliviado e preocupado ao mesmo tempo. Koneko esperou que ele terminasse de guardar o copo, sem puxá-lo pelo braço. Foram juntos até o corredor.
+
+Na praça, Deadpool percebeu o movimento dos jovens e procurou Price com os olhos. O capitão respondeu ao olhar com um gesto discreto: estava tudo sob controle, a programação continuava.
+
+Wade não anunciou nada no microfone.
+
+Em vez disso, acusou Dante de usar a mesma história três vezes para justificar a pintura do carro. O pátio voltou a rir.
+
+A discrição dele, naquele momento, foi uma das formas mais úteis de ajudar.
+
+Sona cedeu a sala lateral da casa de apoio. Era perto da festa o suficiente para que ninguém confundisse a reunião com uma partida secreta e longe do palco o suficiente para que pudessem conversar.
+
+Ela não tentou se incluir à força no primeiro grupo. Perguntou apenas se precisava saber de algum risco imediato ao bairro.
+
+**Sirzechs:**
+
+— Não há indicação disso. Se a conversa produzir algo que afete a organização, avisaremos você diretamente.
+
+**Sona:**
+
+— Então a sala é de vocês. A chave fica na porta por dentro.
+
+Rias agradeceu. Quis explicar mais, mas Sona fez um gesto curto.
+
+**Sona:**
+
+— Depois. Você já está tentando conversar com dez pessoas antes de chegar à cadeira.
+
+Na entrada, Price apareceu com uma jarra de água e uma bandeja de copos. Issei ofereceu ajuda. O capitão lhe entregou a bandeja.
+
+**Price:**
+
+— Uma coisa de cada vez, garoto. Primeiro põe isso na mesa.
+
+**Issei:**
+
+— Você sabe o que aconteceu?
+
+**Price:**
+
+— Sei onde foram e sei que voltaram. O que ela precisa contar, deixa ela contar.
+
+Ele não entrou na sala. Ficou com Sirzechs na porta por alguns segundos e indicou onde o Slayer estaria caso quisessem chamá-lo.
+
+### Gasper escolhe a cadeira
+
+Sirzechs encontrou Azazel ainda ao lado da peça desmontada. O governador tinha o corpo curvado sobre a bancada e a expressão de quem acabara de receber uma resposta tecnicamente fascinante.
+
+Quando viu o rosto do outro, endireitou-se.
+
+**Azazel:**
+
+— Aconteceu alguma coisa com a Rias?
+
+**Sirzechs:**
+
+— Ela voltou de uma visita ao lugar onde o Slayer lutou. Quer conversar conosco.
+
+O sorriso de Azazel desapareceu.
+
+Ele olhou na direção da Infinity, invisível acima da camada de nuvens.
+
+**Azazel:**
+
+— Foi até lá?
+
+**Sirzechs:**
+
+— Foi. Está bem fisicamente. Precisa ser ouvida antes que comecemos a construir teorias.
+
+Azazel fechou o estojo de ferramentas que usara emprestado e agradeceu ao mecânico. Caminhou ao lado de Sirzechs sem começar a fazer perguntas ali mesmo.
+
+Foi o governante dos demônios quem falou outra vez.
+
+**Sirzechs:**
+
+— Eu ouvi o primeiro relato pensando em perigos para o nosso mundo. Precisei me lembrar de que era minha irmã tentando explicar uma experiência difícil.
+
+**Azazel:**
+
+— E agora quer que eu me lembre disso antes de entrar.
+
+**Sirzechs:**
+
+— Quero.
+
+Azazel assentiu.
+
+**Azazel:**
+
+— Vou ter perguntas sobre o que mantém aquelas passagens, sobre o ambiente, sobre o que reagiu à presença dela. Você sabe que vou.
+
+**Sirzechs:**
+
+— Sei. Eu também vou ter perguntas de governante. Elas podem esperar o relato terminar.
+
+Os dois pararam por um instante para deixar uma família atravessar o corredor. A criança carregava uma bandeira do carro azul e explicava a alguém que o rosa fazia mais barulho, mas o azul tinha mais gente torcendo.
+
+Azazel acompanhou a cena.
+
+**Azazel:**
+
+— É estranho pensar que ele saiu daqui, voltou a um lugar de guerra e depois voltou para esse barulho.
+
+**Sirzechs:**
+
+— Rias falou uma coisa parecida.
+
+**Azazel:**
+
+— Então talvez seja um bom lugar para eu começar a ouvir.
+
+Ele levou o caderno porque sabia que precisaria dele em algum momento. Mas, antes de entrar, guardou a caneta no bolso.
+
+Gasper foi o último dos jovens a chegar. Olhou para os rostos sérios e parou no vão da porta.
+
+**Gasper:**
+
+— Vai ter… imagens?
+
+Rias entendeu imediatamente.
+
+**Rias:**
+
+— Não. Vou contar. Se alguma coisa ficar difícil de ouvir, você pode me dizer ou sair um pouco.
+
+Ele olhou para o corredor, depois para Asia.
+
+**Asia:**
+
+— Senta aqui. Dá para ver a porta.
+
+Gasper escolheu a cadeira ao lado dela. Xenovia puxou outra para perto, sem transformar a posição dele num assunto para o grupo inteiro.
+
+Azazel entrou logo depois, com um caderno debaixo do braço. Rias viu a capa e pensou nas perguntas técnicas que viriam. Ele percebeu o olhar e deixou o caderno fechado sobre a mesa.
+
+**Azazel:**
+
+— Primeiro você. Depois eu descubro se preciso disso.
+
+Sirzechs se sentou ao lado da irmã. Issei permaneceu de pé até Koneko puxar a manga dele e apontar uma cadeira.
+
+**Koneko:**
+
+— Você está tapando o ventilador.
+
+Ele sentou.
+
+Algumas pessoas riram baixo. A sala ficou menos rígida.
+
+### O assunto da reunião
+
+Enquanto esperavam Sirzechs voltar do corredor, Issei olhou para os rostos reunidos e comentou que aquela era quase a mesma formação da ponte da Infinity.
+
+Xenovia se lembrou imediatamente da posição em que ficara, alguns degraus acima da área central. Asia lembrava mais do tamanho da janela e da sensação de estar dentro de uma cidade suspensa. Gasper disse que procurara a saída do elevador antes de prestar atenção em qualquer outra coisa.
+
+Koneko lembrava que Issei não conseguia ficar parado.
+
+**Issei:**
+
+— Você podia lembrar de outra parte.
+
+**Koneko:**
+
+— Essa parte se mexia bastante.
+
+O grupo riu baixo. Rias ouviu cada lembrança e percebeu que já tinham vivido aquela visita de maneiras diferentes. Não havia motivo para exigir que a experiência nova produzisse a mesma reação em todos.
+
+**Asia:**
+
+— Eu lembro de pensar que ele parecia cansado.
+
+Issei parou de sorrir por um momento.
+
+**Issei:**
+
+— Eu também. Só que eu ficava tentando descobrir se isso queria dizer que estava zangado com a gente.
+
+**Akeno:**
+
+— Eu tentava descobrir o que a Rias faria se ele recusasse o convite do irmão.
+
+Rias olhou para ela, surpresa.
+
+**Akeno:**
+
+— Você estava muito decidida a ser ouvida. Eu não sabia se estava preparando outro argumento ou procurando um jeito de aceitar a resposta.
+
+Rias pensou na própria teimosia daquela época.
+
+**Rias:**
+
+— Provavelmente as duas coisas.
+
+Kiba acrescentou que lembrava das pessoas da Baluarte ao redor. Algumas pareciam curiosas; outras, tranquilas, como se o silêncio do comandante não fosse um enigma tão grande para quem convivia com ele.
+
+**Kiba:**
+
+— Nós estávamos tentando entender tudo pelo primeiro encontro. Eles tinham convivido com ele durante muito mais tempo.
+
+**Xenovia:**
+
+— E agora a gente também conviveu. Isso precisa contar para alguma coisa no que vamos ouvir.
+
+Rias assentiu. A lembrança da nave não precisava ser apagada, mas já não era a única referência disponível.
+
+Tinha visto o Slayer lutar, aceitar críticas, fazer perguntas e perder jogos. Tinha ouvido discussões inteiras dele com a equipe sobre assuntos absurdos. Conhecia a voz sem rádio, o humor quando estava de bom humor e a impaciência quando Deadpool confundia iniciativa com licença para desmontar alguma coisa.
+
+O novo relato teria de encontrar lugar entre essas experiências, em vez de substituí-las todas.
+
+Sirzechs voltou à sala enquanto falavam. Não interrompeu. Pegou o copo, ouviu o fim da lembrança de Kiba e comentou que também se recordava de detalhes pequenos da primeira visita: a maneira como Price oferecera chá, o desconforto de não saber a quem se dirigir e o alívio quando finalmente conseguira explicar o convite.
+
+**Sirzechs:**
+
+— Eu fui como governante, mas fiquei contente de ser tratado como alguém que podia sentar e conversar. Às vezes isso se perde quando todo mundo está preocupado com o próprio título.
+
+Azazel apoiou o caderno sobre a mesa.
+
+**Azazel:**
+
+— O Price não perdeu muito tempo com o meu.
+
+**Sirzechs:**
+
+— Você tentou roubar a xícara?
+
+**Azazel:**
+
+— Considerei. Não é a mesma coisa.
+
+O riso foi breve, mas fez Rias soltar os ombros. Era possível entrar num assunto difícil sem fingir que as pessoas na sala tinham deixado de ser quem eram.
+
+Ela pediu um minuto antes de começar. Akeno ofereceu ficar com ela no corredor; Rias preferiu permanecer sentada. Não queria que cada pausa parecesse uma saída de emergência. Precisava apenas organizar as primeiras frases.
+
+Issei olhou para o chão e depois perguntou se poderia fazer uma coisa útil enquanto esperava.
+
+Rias apontou a porta.
+
+**Rias:**
+
+— Confere se a bandeja que o Price trouxe ficou no caminho. Alguém pode passar carregando coisa.
+
+Ele levantou e moveu a bandeja alguns centímetros. Era uma tarefa pequena, muito menor que o tipo de ajuda que imaginara oferecer. Fez com cuidado mesmo assim.
+
+Quando voltou à cadeira, Rias lhe agradeceu.
+
+Gasper observou a troca e perguntou se podiam manter a porta sem trancar. Todos concordaram. O assunto era reservado, mas ninguém precisava se sentir preso para ouvi-lo.
+
+A porta ficou encostada. A música chegava abafada, suficiente para lembrar que a praça continuava ali.
+
+Rias olhou para cada um antes de falar. Já não procurava a pessoa que pareceria mais difícil de convencer. Procurava os amigos que lhe dariam sinais quando fosse preciso parar, explicar melhor ou simplesmente beber um pouco de água.
+
+Encontrou-os nas mesmas cadeiras que, poucos minutos antes, ninguém soubera arrumar.
+
+Rias escolheu uma cadeira ao lado da mesa, em vez de ficar na cabeceira. Issei percebeu a mudança e começou a mover a própria para que pudesse vê-la melhor. Akeno reorganizou duas posições, Kiba puxou outra para Asia e, em menos de um minuto, todos tinham complicado uma sala que parecia simples.
+
+Koneko observou o resultado.
+
+**Koneko:**
+
+— Agora ninguém alcança a água.
+
+Houve uma pausa.
+
+Rias riu pela primeira vez desde que entrara.
+
+Sirzechs trouxe a jarra para o centro. Azazel recuou a cadeira com um pedido de desculpas, e a arrumação finalmente parou.
+
+O pequeno desconforto ajudou Rias a perceber que não estava diante de um conselho esperando uma apresentação. Eram pessoas que conhecia, com jeitos diferentes de demonstrar atenção e a mesma dificuldade comum de organizar cadeiras num espaço estreito.
+
+Ela disse isso.
+
+**Rias:**
+
+— Eu estava tentando encontrar uma maneira correta de começar. Acho que estou tratando vocês como se fossem uma audiência que eu preciso convencer.
+
+**Kiba:**
+
+— Você não precisa convencer a gente de que esteve lá.
+
+**Akeno:**
+
+— E não precisa contar tudo na ordem perfeita para que possamos escutar.
+
+Rias olhou para o irmão.
+
+Sirzechs assentiu.
+
+**Sirzechs:**
+
+— Se faltar contexto, perguntamos. Se você precisar parar, paramos.
+
+Ela colocou as mãos sobre a mesa e percebeu que estavam menos tensas.
+
+Então olhou para o grupo inteiro, não apenas para quem parecia mais preparado. Gasper, perto da porta. Asia, com o copo ainda cheio. Issei, segurando as perguntas. Xenovia, à espera de algo que talvez contrariasse suas referências de combate.
+
+Rias não precisava escolher quem era forte o suficiente antes de abrir a boca. Precisava contar com honestidade e deixar que cada um reagisse.
+
+Essa decisão tornou possível começar.
+
+Rias não começou pelo combate.
+
+Começou pela Infinity.
+
+**Rias:**
+
+— Vocês lembram quando meu irmão convidou a Baluarte para o Submundo? E o Slayer respondeu que já tinha ido a um lugar de demônios?
+
+Xenovia assentiu. Issei disse a frase antes de pensar.
+
+**Issei:**
+
+— Não foi legal para os demônios.
+
+O silêncio que veio depois foi diferente do primeiro. Todos estavam diante da mesma lembrança.
+
+**Rias:**
+
+— Hoje eu fui conhecer um desses lugares. Não o mundo inteiro. Uma região. E entendi que passamos muito tempo imaginando a mesma palavra como se ela descrevesse experiências parecidas.
+
+Azazel apoiou os cotovelos nos joelhos.
+
+**Azazel:**
+
+— Você encontrou uma sociedade demoníaca diferente?
+
+**Rias:**
+
+— Não encontrei uma sociedade que eu pudesse conhecer numa visita. Encontrei uma posição de guerra ocupada. O Slayer explicou o que reconhecia. O que eu não vi, não vou tratar como se tivesse visto.
+
+Kiba percebeu a precisão com que ela separava as frases.
+
+**Kiba:**
+
+— Isso foi combinado com ele?
+
+**Rias:**
+
+— Parte foi. Parte eu precisei aprender enquanto contava para meu irmão.
+
+Sirzechs confirmou com um gesto.
+
+### Issei e a luva
+
+A joia do Boosted Gear brilhou na mão de Issei. Ele olhou para baixo, surpreso com a reação.
+
+**Ddraig:**
+
+— Eu também ouvi aquela conversa na nave.
+
+Azazel voltou o rosto para a joia.
+
+**Ddraig:**
+
+— Perguntei por que ele trouxera a Infinity para um mundo onde havia demônios. Ele disse que sabia o que vocês eram.
+
+Issei olhou para Rias.
+
+**Issei:**
+
+— E disse que a gente não era como os de lá.
+
+Ela assentiu.
+
+**Rias:**
+
+— Foi uma das primeiras coisas que ele explicou depois.
+
+Asia segurou o próprio copo. Era demônio havia pouco tempo comparado aos outros, mas conhecia bem o que um nome imposto podia fazer com a maneira como alguém era recebido.
+
+**Asia:**
+
+— Então ele não quer que a gente tenha medo de ser chamado da mesma coisa.
+
+Rias pensou antes de responder.
+
+**Rias:**
+
+— Acho que ele quer que entendamos que nunca foi apenas o nome.
+
+### A porta aberta
+
+Um barulho de motor chegou da praça. Issei virou a cabeça por reflexo. Foi estranho ouvir algo tão comum depois daquelas palavras.
+
+Rias também olhou para a janela.
+
+**Rias:**
+
+— Quando voltei, o Wade estava discutindo com uma cadeira. Eu fiquei parada olhando para aquilo porque… por alguns segundos, pareceu impossível que os dois lugares existissem ao mesmo tempo.
+
+Ninguém fez piada.
+
+Sirzechs aproximou a jarra, sem interromper. Rias bebeu um pouco de água e continuou.
+
+**Rias:**
+
+— Não chamei vocês para decidir uma guerra. Chamei porque são meus amigos, porque estavam lá no começo e porque eu não quero carregar essa experiência como se precisasse escondê-la de vocês.
+
+Issei deixou as mãos quietas sobre os joelhos.
+
+Akeno se recostou na cadeira.
+
+Azazel afastou o caderno alguns centímetros.
+
+Pela primeira vez desde que entrara, Rias sentiu que o grupo estava pronto para ouvi-la sem correr antes da história.
+
+**Rias:**
+
+— Quando eu abri os olhos, procurei uma cidade.
+
+Antes de continuar, ela olhou para o irmão. Sirzechs não completou a história por ela, embora já tivesse ouvido o começo. Apenas assentiu, deixando claro que continuava acompanhando.
+
+Rias fez o mesmo com os outros. Não procurou aprovação para cada palavra. Quis apenas perceber se ainda estavam juntos naquela conversa.
+
+Asia estava atenta. Gasper mantinha os olhos nela. Kiba se inclinara um pouco para a frente, e Xenovia deixara de cruzar os braços. Akeno aguardava sem apressá-la. Issei segurava o copo com as duas mãos, tentando ouvir antes de perguntar.
+
+Rias voltou ao primeiro passo no vale. Dessa vez, ao contar, não estava sozinha naquela pedra. Havia uma sala inteira de pessoas dispostas a conhecer a experiência pelo que ela conseguia dizer, inclusive pelas pausas.
+
+Então encontrou a próxima frase. Não havia pressa naquela sala.
+
+<!-- fim do capítulo 86 -->
+
+## Capítulo 87 — O que coube em quinze minutos
+
+### A paisagem na voz dela
+
+Rias descreveu o céu sem tentar encontrar uma palavra grandiosa. Disse apenas que não conseguira identificar de onde vinha a luz e que o horizonte parecia sempre atravessado por calor.
+
+Falou dos muros, da estrada e das estruturas que inicialmente confundira com torres de uma cidade. Contou como o Slayer mostrara a diferença entre uma construção para abrigar pessoas e uma posição para reunir forças de invasão.
+
+Kiba ouviu sem mexer no copo.
+
+**Kiba:**
+
+— Você viu moradores?
+
+**Rias:**
+
+— Não. Vi os combatentes que chegaram até a região. Isso não me permite afirmar tudo que existe além dela.
+
+**Xenovia:**
+
+— Eles atacaram porque vocês atravessaram?
+
+**Rias:**
+
+— A posição reagiu à chegada. Depois reconheceram o Slayer. Houve criaturas que tentaram avançar e outras que começaram a mudar de rota.
+
+Azazel ergueu os olhos.
+
+**Azazel:**
+
+— Fugir?
+
+Rias assentiu.
+
+**Rias:**
+
+— Algumas. Eu demorei para perceber. Estava esperando medo do meu lado, não do deles.
+
+O Ddraig permaneceu quieto dentro da luva.
+
+### A pergunta que ninguém queria fazer primeiro
+
+Antes de falar dos ataques, Rias tentou explicar o que a fizera compreender a diferença entre os lugares. Não era apenas o céu. O Submundo também oferecia paisagens que um humano estranharia. Não era apenas o tamanho das construções. Ela crescera perto de estruturas feitas para impressionar seres poderosos.
+
+**Rias:**
+
+— Era a maneira como eu procurava sinais de uma vida comum e não encontrava naquele trecho. Uma porta parecia parte de uma defesa. Um caminho largo parecia uma maneira de conduzir alguma coisa para um lugar fechado. Eu não sabia se estava entendendo direito, então perguntei.
+
+Kiba acompanhou a descrição com atenção.
+
+**Kiba:**
+
+— E ele confirmou o que estava vendo?
+
+**Rias:**
+
+— Algumas coisas. Corrigiu outras. Eu achei que a estrada mais larga seria a melhor para andar. Ele mostrou as plataformas que podiam atingir quem passasse por ali.
+
+Xenovia se inclinou para a frente.
+
+**Xenovia:**
+
+— Um corredor de tiro.
+
+**Rias:**
+
+— Sim. Mas eu estava olhando para uma estrada. A diferença parece óbvia agora que estou contando.
+
+**Kiba:**
+
+— Não era óbvia quando você chegou.
+
+Rias assentiu. A resposta do amigo impediu que transformasse cada aprendizado numa acusação contra a própria falta de conhecimento.
+
+Ela explicou que a barreira não a deixara insensível ao lugar. Continuava vendo o calor e ouvindo os impactos. O campo impedia que essas coisas a ferissem, mas não decidia o que ela sentiria diante delas.
+
+Gasper pareceu compreender melhor essa parte que a descrição das muralhas.
+
+**Gasper:**
+
+— Saber que alguma coisa não vai te atingir não faz a gente parar de olhar para ela.
+
+Rias o encarou com surpresa.
+
+**Rias:**
+
+— Exatamente.
+
+Ele baixou os olhos, mas não se encolheu. Tinha encontrado uma maneira de participar sem precisar fingir coragem diante do que não conhecia.
+
+Foi Xenovia quem fez.
+
+**Xenovia:**
+
+— Quantos?
+
+Rias balançou a cabeça.
+
+**Rias:**
+
+— Não sei. Eu tentei contar e perdi o Slayer de vista. As criaturas chegavam por acessos diferentes. Eu não conseguiria te dar um número sem inventar.
+
+Xenovia aceitou a resposta, embora fosse visível que tentava construir mentalmente a batalha.
+
+**Xenovia:**
+
+— E você ficou protegida o tempo inteiro?
+
+**Rias:**
+
+— Fiquei. A barreira recebeu ondas dos disparos. Nenhuma atravessou. O Slayer verificava a ligação enquanto lutava.
+
+Gasper olhou para a porta.
+
+Asia encostou a mão perto da dele sobre a mesa, sem prendê-la.
+
+**Gasper:**
+
+— Você conseguia voltar sozinha?
+
+**Rias:**
+
+— Conseguia acionar o retorno. Ele também podia me tirar de lá. Eu sabia onde estava o comando.
+
+O rapaz assentiu. Aquela informação lhe permitiu continuar ouvindo.
+
+Rias contou sobre os primeiros disparos. Não narrou detalhes que transformariam o combate em espetáculo. Falou das posições, da rapidez e da sensação de perceber uma escolha apenas depois que o Slayer já tinha reagido a ela.
+
+Issei conhecia bem a frustração de não conseguir acompanhar alguém mais experiente. Mas a maneira como Rias descrevia aquilo não parecia uma diferença que se resolvesse apenas treinando mais algumas semanas.
+
+### O relógio
+
+Enquanto Rias contava os primeiros movimentos, Issei se lembrou de assistir ao Slayer num treino. O comandante interrompera uma sequência, corrigira a posição do pé dele e esperara que tentasse de novo. Na época, Issei pensara principalmente no constrangimento de errar uma coisa tão simples diante de alguém tão experiente.
+
+Agora imaginava quantas decisões estavam sendo contidas em cada pausa daquela aula.
+
+**Issei:**
+
+— Ele nunca pareceu estar se esforçando para explicar os exercícios.
+
+Rias olhou para ele.
+
+**Issei:**
+
+— Quero dizer… eu achava que ele só fazia mais devagar. Mas talvez estivesse mudando tudo para que eu conseguisse entender.
+
+**Kiba:**
+
+— Um professor bom precisa fazer isso.
+
+**Issei:**
+
+— Eu sei. Só nunca tinha pensado em quanto ele precisava tirar do caminho antes de uma coisa virar uma aula para nós.
+
+Akeno acompanhou o pensamento sem deixar que ele se transformasse numa humilhação.
+
+**Akeno:**
+
+— Isso não faz o que você aprendeu ficar pequeno. Faz o trabalho dele como professor parecer maior.
+
+Issei ficou quieto. A observação lhe oferecia uma maneira de rever o treino sem jogar fora o valor do próprio esforço.
+
+Rias retomou o relato pelo momento em que o Slayer checara sua comunicação. Lembrou exatamente a frase sobre o barulho aumentar. Não sabia por que guardara aquelas palavras com tanta nitidez enquanto partes do combate continuavam difíceis de organizar.
+
+Azazel falou com calma.
+
+**Azazel:**
+
+— Porque eram palavras dirigidas a você. O resto acontecia diante dos seus olhos. Naquele instante ele estava falando com a pessoa que precisava esperar.
+
+Rias olhou para a porta. A explicação fazia sentido, embora não resolvesse completamente a experiência.
+
+**Rias:**
+
+— Eu conseguia me orientar pela voz. Mesmo quando não o via.
+
+**Sirzechs:**
+
+— Isso é uma parte importante do relato.
+
+Ela assentiu. Contaria sobre as vozes e a espera, não apenas sobre as coisas destruídas.
+
+**Akeno:**
+
+— Quanto tempo ele ficou longe de você?
+
+Rias olhou para o lugar no pulso onde o suporte estivera preso.
+
+**Rias:**
+
+— Cerca de quinze minutos. Eu vi a indicação quando ele voltou.
+
+Azazel se endireitou.
+
+Xenovia deixou de olhar para o chão.
+
+Issei repetiu a medida, como se tivesse ouvido uma unidade errada.
+
+**Issei:**
+
+— Quinze minutos?
+
+**Rias:**
+
+— Para eliminar a ameaça naquela região e destruir o acesso por onde estavam chegando. Não para acabar com o inferno. Ele foi muito claro sobre isso.
+
+Sirzechs acompanhou a correção com um aceno.
+
+**Sirzechs:**
+
+— Essa parte precisa permanecer junto da outra sempre que contarmos.
+
+**Azazel:**
+
+— Sim. Uma vitória local não descreve o tamanho de um mundo.
+
+Ele pegou o caderno. Escreveu apenas duas palavras e tornou a fechá-lo.
+
+Rias viu: “região observada”.
+
+### A força que eles conheciam
+
+Kiba falou de Loki. Não para comparar batalhas como se escolhessem o vencedor de uma disputa imaginária, mas porque era a referência mais recente que todos compartilhavam.
+
+**Kiba:**
+
+— Quando estávamos no Submundo, eu achei que tinha visto a medida do que ele faz em combate.
+
+**Rias:**
+
+— Eu também achei.
+
+**Kiba:**
+
+— E agora?
+
+Ela demorou.
+
+**Rias:**
+
+— Agora acho que vi o que ele precisava fazer naquela situação. E hoje vi outra situação. Não sei onde termina a capacidade dele.
+
+Xenovia franziu a testa.
+
+**Xenovia:**
+
+— Isso não impede a gente de reconhecer que é enorme.
+
+**Rias:**
+
+— Não. Só impede a gente de fingir que sabe medir.
+
+Koneko, até então quieta, pousou o copo.
+
+**Koneko:**
+
+— Ele precisa saber que estamos tentando medir?
+
+A pergunta fez Azazel olhar para ela.
+
+**Koneko:**
+
+— Eu não ia gostar de sair para comprar comida e descobrir que meus amigos abriram uma reunião para decidir o tamanho do meu perigo.
+
+Issei olhou para as próprias mãos.
+
+Rias respirou fundo.
+
+**Rias:**
+
+— É por isso que precisamos prestar atenção no que estamos fazendo aqui.
+
+### O que ele disse quando voltou
+
+No intervalo entre duas perguntas, um motor acelerou mais alto do lado de fora. Rias virou a cabeça antes de pensar. Akeno percebeu o movimento e esperou que ela voltasse a olhar para a sala.
+
+Ninguém fez do gesto um espetáculo.
+
+**Rias:**
+
+— É estranho. Eu sei que é o carro. Mas, por um segundo, estava esperando outro som depois.
+
+**Akeno:**
+
+— Quer que feche a janela?
+
+Rias pensou e negou.
+
+**Rias:**
+
+— Assim eu consigo reconhecer de onde vem.
+
+O pequeno episódio ajudou os outros a compreender uma coisa que a descrição das ruínas não transmitira. A visita tinha terminado, mas algumas reações de Rias ainda não acompanhavam com a mesma rapidez a mudança de lugar.
+
+Asia perguntou se ela dormira bem na noite anterior, não para explicar o medo pelo cansaço, mas porque talvez precisasse descansar antes de ouvir mais perguntas.
+
+**Rias:**
+
+— Dormi. Acho que preciso de tempo mesmo.
+
+Sirzechs sugeriu que poderiam continuar no dia seguinte. Rias disse que queria concluir o relato essencial. O restante não precisava ser resolvido naquela noite.
+
+**Kiba:**
+
+— Você pode parar numa parte que ainda não entende. Não precisa fabricar uma conclusão para a gente.
+
+Ela assentiu. Havia muito conforto naquela permissão simples.
+
+Gasper olhou para a janela e reconheceu a buzina do carrinho do pão logo depois do motor. O som era ridículo o bastante para ser inconfundível. Ele comentou em voz baixa que ninguém conseguiria confundi-lo com uma ameaça séria.
+
+**Koneko:**
+
+— O Soap conseguiria. O Wade quase derrubou a bandeja dele com aquilo.
+
+Rias riu. A risada não apagou o susto, mas a trouxe de volta à sequência de sons que conhecia: o motor, a buzina, alguém reclamando na cozinha. Um mundo organizado por pessoas que continuavam tentando fazer a festa funcionar.
+
+Quando retomou a fala, não tentou esconder o pequeno tremor na voz. Ele diminuiu enquanto explicava o que o Slayer dissera na pedra.
+
+Xenovia quis saber como o Slayer destruíra o portão. Rias explicou o que tinha visto: suportes atingidos, linhas no chão que se apagaram e uma mudança na defesa da posição. Fez uma pausa antes de concluir.
+
+**Rias:**
+
+— Eu não entendi tudo que ele fez. Não sei qual parte era o mecanismo, qual era proteção e qual era só estrutura. Ele me explicou algumas funções depois, mas não transformou a visita numa aula de engenharia daquele lugar.
+
+Azazel esfregou o queixo.
+
+**Azazel:**
+
+— Ótimo. Então eu não vou desenhar um mecanismo imaginário a partir de três movimentos vistos à distância.
+
+Xenovia ergueu uma sobrancelha.
+
+**Xenovia:**
+
+— Você estava começando?
+
+Ele olhou para o caderno fechado.
+
+**Azazel:**
+
+— Mentalmente. Vocês podem reconhecer meu esforço de contenção.
+
+Koneko fez um ruído curto, quase um riso.
+
+Rias agradeceu em silêncio pela pequena quebra de tensão. Depois descreveu o momento em que o portão cedera. Não falou como quem comemorava uma vitória. Falou do atraso entre a luz e o som, da expectativa de ver o Slayer reaparecer e do alívio ao ouvi-lo chamar seu nome.
+
+**Akeno:**
+
+— Você achou que ele não voltaria?
+
+Rias pensou de verdade.
+
+**Rias:**
+
+— Eu sabia que ele era capaz de enfrentar aquilo. Mas saber não fazia os segundos passarem mais rápido enquanto eu não o via. Acho que tive medo de perder a pessoa que entendia o lugar e, ao mesmo tempo, medo de que alguma coisa acontecesse com ele.
+
+**Asia:**
+
+— Você se preocupou com ele.
+
+Rias assentiu.
+
+Pela primeira vez na reunião, a ideia de que o Slayer pudesse ser alguém por quem se preocupar ocupou o mesmo espaço que a discussão sobre o poder dele.
+
+Sirzechs percebeu a mudança e não a apressou.
+
+**Rias:**
+
+— Quando voltou, conferiu meu rosto antes de olhar para a indicação de tempo. Isso também ficou comigo. Eu estava tentando entender o que ele tinha feito. Ele estava verificando se podia continuar a visita ou se precisava me tirar de lá.
+
+Kiba assentiu, pensativo.
+
+**Kiba:**
+
+— Então a batalha não era a única coisa que ele estava fazendo.
+
+**Rias:**
+
+— Não era.
+
+Ela repetiu a pergunta do Slayer, quase com o mesmo ritmo casual: o que achara do lugar, se era igual ao dela.
+
+Gasper soltou uma pequena exclamação.
+
+**Gasper:**
+
+— Depois de tudo isso?
+
+**Rias:**
+
+— Depois de verificar se eu estava bem. Sim.
+
+**Azazel:**
+
+— O Price me disse uma vez que vê-lo lá era como ver uma tempestade andando contra o vento.
+
+**Rias:**
+
+— Eu lembrava dessa história. Mas tempestade parece uma coisa que passa por tudo sem escolher. Ele escolhia o tempo inteiro.
+
+Ela descreveu a defesa do caminho até a pedra, o ataque aos suportes da estrutura e a decisão de não perseguir movimentos que se afastavam além das colinas.
+
+**Rias:**
+
+— O objetivo dele era me manter fora do combate, fechar aquela entrada e voltar. Ele fez isso. O que me assustou foi perceber quanto cabia entre uma decisão e outra.
+
+Sirzechs apoiou a mão sobre a mesa.
+
+**Sirzechs:**
+
+— Você falou com ele sobre sentir medo?
+
+**Rias:**
+
+— Falei. Inclusive medo dele.
+
+Issei ergueu a cabeça.
+
+**Rias:**
+
+— Ele não ficou zangado. Quis saber se eu tinha entendido a visita como uma ameaça. Eu disse que não.
+
+### Esses acenam
+
+Rias contou que o Slayer distinguira a própria história da história do lugar. Não nascera naquela região. Vir de uma guerra não significava pertencer a ela.
+
+Asia olhou para Sirzechs, depois para Azazel.
+
+**Asia:**
+
+— Nós falamos “o lugar de onde ele veio” tantas vezes que eu também comecei a pensar como se fosse onde ele tinha uma casa.
+
+**Rias:**
+
+— Eu perguntei isso. Ele corrigiu.
+
+**Azazel:**
+
+— É uma correção que precisamos guardar. Origem, último lugar em que alguém esteve e lugar ao qual pertence não são a mesma informação.
+
+Kiba ficou olhando para o copo. Conhecia bem a importância da diferença entre um lugar que marcara sua vida e um lugar que pudesse chamar de casa.
+
+**Kiba:**
+
+— Não quero continuar apresentando o comandante aos outros como se aquele inferno fosse tudo que o explica.
+
+**Xenovia:**
+
+— Mas é uma parte enorme.
+
+**Kiba:**
+
+— É. Só não é a única parte que ele escolheu mostrar.
+
+Rias lembrou a discussão da churrasqueira, o cuidado com o equipamento e a forma como ele lhe oferecera a possibilidade de encerrar a visita. Cada uma dessas coisas pertencia ao mesmo dia.
+
+**Rias:**
+
+— Quando perguntei sobre a casa dele, ele falou de coisas pequenas. Uma porta fechando para as pessoas dormirem. Alguém esperando jantar. Não contou uma genealogia inteira.
+
+Gasper ergueu a cabeça.
+
+**Gasper:**
+
+— Talvez fosse disso que estivesse com saudade.
+
+Rias não confirmou algo que o Slayer não dissera. Mas respondeu que era uma possibilidade que gostaria de lembrar, em vez de guardar somente as imagens de batalha.
+
+A joia verde brilhou de novo.
+
+**Ddraig:**
+
+— Quando conversei com ele, insisti no fato de que este mundo tinha demônios. Queria entender por que a nave estava aqui.
+
+Issei assentiu devagar, revendo a janela da Infinity.
+
+**Ddraig:**
+
+— Ele olhou para o meu parceiro e disse: “Não são esses demônios. Esses acenam.”
+
+Asia levou os olhos a Issei.
+
+O rapaz pareceu, por um instante, tão surpreendido quanto estivera naquela madrugada.
+
+**Issei:**
+
+— Eu fiquei acenando para a nave por dias. Nem sabia se alguém via.
+
+Rias pensou nos inimigos que reconheceram o Slayer, nas inscrições do arco e naquele menino que levantava a mão para uma cidade suspensa no céu.
+
+O mesmo comandante tinha visto os dois.
+
+E fizera distinção.
+
+**Asia:**
+
+— Então ele prestou atenção em você antes de saber o que você podia fazer.
+
+Issei abriu a boca, mas não encontrou uma resposta imediata.
+
+Era uma coisa pequena para explicar num mundo acostumado a linhagens, poderes e classificações. Talvez por isso demorasse mais para ser entendida.
+
+### Um copo que continuava tremendo
+
+Antes de seguir para as conclusões, Sirzechs pediu um intervalo curto. Não impôs silêncio. Levantou para abrir a janela alguns centímetros e deixou que cada um se movesse.
+
+Issei foi buscar mais água. Kiba levou um copo para Gasper. Asia perguntou a Rias se queria sentar em outro lugar, perto do ar que entrava. Ela respondeu que estava bem ali, mas aceitou uma almofada para as costas.
+
+Esses gestos modestos mudaram o ritmo da reunião. Até então, todos pareciam preocupados em não quebrar a importância do assunto. Agora podiam cuidar uns dos outros enquanto continuavam a levá-lo a sério.
+
+Rias percebeu que precisava disso.
+
+**Rias:**
+
+— Eu fiquei tentando voltar já com uma resposta pronta. Como se, por ter escolhido ir, eu tivesse de escolher também o que sentir.
+
+Akeno sentou perto dela.
+
+**Akeno:**
+
+— Você escolheu fazer uma viagem. Não assinou um contrato dizendo que entenderia tudo antes de chegar em casa.
+
+Rias soltou uma risada breve.
+
+**Rias:**
+
+— O Slayer disse algo parecido.
+
+**Akeno:**
+
+— Então, nessa parte, concordamos.
+
+Quando todos voltaram a se sentar, a voz de Rias estava menos presa. Ainda havia coisas que não sabia dizer. Mas já não confundia a dificuldade de falar com a obrigação de ficar calada.
+
+Quando terminou a parte do relato, Rias percebeu que segurava o copo com força demais. Colocou-o sobre a mesa.
+
+Sirzechs perguntou se queria parar.
+
+Ela observou os amigos. Gasper estava pálido, mas atento. Kiba parecia absorto. Xenovia tinha os braços cruzados e a expressão de quem reformulava uma certeza. Akeno a observava mais que à mesa. Issei já não procurava uma maneira de agir imediatamente.
+
+**Rias:**
+
+— Quero ouvir o que vocês estão pensando. Só peço que não transformem as perguntas numa competição para ver quem teria aguentado mais tempo lá.
+
+**Xenovia:**
+
+— Eu não sei quanto tempo aguentaria.
+
+A franqueza fez Gasper olhar para ela.
+
+**Xenovia:**
+
+— E não estou dizendo isso para alguém me convencer do contrário.
+
+Azazel se recostou.
+
+Lá fora, um motor foi ligado e desligado. A festa parecia distante sem ter se afastado um metro sequer.
+
+Sirzechs olhou para o grupo.
+
+**Sirzechs:**
+
+— Antes de chamá-los, fiz uma pergunta à minha irmã. Talvez tenha escolhido uma palavra grande demais. Quero explicar o que quis dizer.
+
+Rias se recostou e lhe deu a vez. Foi um alívio deixar outra pessoa sustentar a conversa por alguns minutos. Não significava que o relato estava encerrado ou que nunca voltaria a ele; significava apenas que já não precisava cuidar sozinha de cada reação da sala.
+
+Issei aproximou a jarra sem perguntar e encheu seu copo. Rias agradeceu com um gesto pequeno. Akeno ficou onde estava, perto o bastante para que as duas trocassem um olhar.
+
+O medo ainda existia. Agora tinha companhia, palavras e perguntas ao redor. A diferença não era suficiente para resolver tudo, mas era suficiente para continuar. Os amigos permaneceram atentos ao lado dela.
+
+<!-- fim do capítulo 87 -->
+
+## Capítulo 88 — Paraíso para quem?
+
+### A palavra de Sirzechs
+
+Sirzechs contou a pergunta que fizera à irmã: se os outros suportariam saber que o Submundo deles parecia um paraíso comparado ao inferno conhecido pelo Slayer.
+
+Ninguém respondeu imediatamente.
+
+Asia baixou os olhos.
+
+Kiba olhou para a janela, e Rias percebeu o movimento antes de compreender por que ele lhe parecera tão importante.
+
+**Kiba:**
+
+— Eu entendo a comparação. Mas não sei se essa é a palavra que eu usaria para todas as pessoas que vivem lá.
+
+Sirzechs assentiu devagar.
+
+**Sirzechs:**
+
+— Tem razão.
+
+Kiba não estava procurando uma discussão com o governante. Falava com cuidado, como quem precisava impedir que uma ideia nova apagasse coisas antigas que ainda doíam.
+
+**Kiba:**
+
+— Algumas pessoas não tiveram uma casa esperando por elas. Algumas ainda não têm. Se ouvirem que vivem num paraíso, talvez entendam que não podem mais reclamar.
+
+Rias se voltou para o irmão.
+
+**Rias:**
+
+— O Slayer falou disso comigo. Disse que a existência daquele lugar não resolve nenhum dos nossos problemas.
+
+**Sirzechs:**
+
+— Eu quis comparar as condições que você descreveu com a possibilidade de ter uma vida aqui. Não quis absolver o nosso mundo. Mas, se eu tiver de explicar isso depois de usar a palavra, talvez deva começar com uma frase melhor.
+
+Ele não pediu que Kiba o tranquilizasse. Aceitou a correção e a incorporou à conversa.
+
+**Sirzechs:**
+
+— Temos escolas, casas, famílias, dias inteiros em que as pessoas não esperam um ataque. Isso é uma diferença imensa. Temos também responsabilidades que continuam sendo nossas.
+
+Asia ergueu os olhos outra vez.
+
+### O que Asia perguntou
+
+Sirzechs pediu que ninguém carregasse a comparação com o paraíso como um novo nome oficial para o Submundo. Ela nascera da tentativa de explicar uma diferença, e tinha limites claros.
+
+**Sirzechs:**
+
+— Se eu repetir essa palavra num salão sem o cuidado que estamos tendo aqui, posso produzir exatamente o contrário do que quero. Gente poderosa se sentindo mais justificada, gente ferida ouvindo que devia agradecer pelo pouco que tem.
+
+Xenovia descruzou os braços.
+
+**Xenovia:**
+
+— E gente que nunca viu o outro lugar achando que conhece os dois.
+
+**Sirzechs:**
+
+— Isso também.
+
+Rias lembrou a facilidade com que sua própria imaginação preenchera as luzes do horizonte. Uma palavra dava à mente um lugar para apoiar tudo que não sabia. Depois era difícil lembrar onde terminava a observação e começava a história inventada.
+
+**Rias:**
+
+— Eu quero contar que percebi quanto existe de vida na nossa casa. Não quero transformar isso num argumento para ninguém parar de tentar melhorá-la.
+
+Kiba assentiu.
+
+**Kiba:**
+
+— Essa frase eu consigo levar comigo.
+
+Asia também assentiu. Não era preciso escolher entre reconhecer a relativa tranquilidade de um lugar e cuidar de quem ainda sofria nele.
+
+Azazel abriu o caderno e riscou uma palavra que acabara de escrever.
+
+Koneko viu o movimento.
+
+**Koneko:**
+
+— Paraíso?
+
+**Azazel:**
+
+— Comparação. Eu tinha colocado como título. Melhor deixar a página sem título até entender o que cabe nela.
+
+**Asia:**
+
+— Ele disse que encontrou pessoas que não tinham escolhido ir para lá?
+
+Rias assentiu.
+
+**Asia:**
+
+— Ainda há pessoas precisando de ajuda?
+
+A pergunta foi a primeira a tirar o foco da força do Slayer.
+
+Rias sentiu um aperto no peito por não ter uma resposta maior.
+
+**Rias:**
+
+— Eu não sei. Ele falou de experiências anteriores. Na região de hoje, não vimos civis nem prisioneiros. Não vou transformar isso numa afirmação sobre o mundo inteiro.
+
+Asia segurou as mãos no colo.
+
+**Asia:**
+
+— Eu queria poder fazer alguma coisa.
+
+Issei reconheceu o impulso.
+
+Azazel falou com menos leveza do que costumava.
+
+**Azazel:**
+
+— Se houver alguém para ajudar, precisamos saber onde, em que condição e o que é possível fazer. Sair para procurar sem conhecimento pode acrescentar pessoas precisando de resgate.
+
+**Asia:**
+
+— Eu sei. Não estou pedindo para abrir um portal agora.
+
+Ela olhou para Rias.
+
+**Asia:**
+
+— Só não queria que a nossa primeira conclusão fosse que o lugar é horrível e, por isso, ninguém ali pode precisar de nós.
+
+Rias estendeu a mão e apertou a dela sobre a mesa.
+
+**Rias:**
+
+— Vou perguntar isso a ele.
+
+### A hipótese de Xenovia
+
+A pergunta de Asia trouxe outra dificuldade. Se o grupo soubesse que havia histórias de pessoas levadas à força para aquele inferno, o silêncio poderia parecer indiferença. Se anunciasse uma missão de resgate sem saber de ninguém em particular, a vontade de ajudar poderia virar uma aventura em nome de vítimas imaginadas.
+
+Kiba foi o primeiro a formular o problema sem dar uma resposta rápida.
+
+**Kiba:**
+
+— Precisamos conseguir suportar não saber. Eu sei como parece ruim dizer isso quando estamos falando de pessoas que talvez precisem de ajuda. Mas inventar uma certeza não ajuda essas pessoas.
+
+Asia ouviu sem retirar a pergunta.
+
+**Asia:**
+
+— Então podemos dizer ao Slayer que queremos saber se surgir uma necessidade real.
+
+**Rias:**
+
+— Podemos. E também perguntar de que maneira seria possível ajudar sem piorar a situação.
+
+Azazel assentiu. Explicou que capacidades úteis num mundo não necessariamente funcionavam da mesma forma em outro. Não estava sugerindo que a magia de Asia falharia; estava reconhecendo que não possuíam dados para garantir o contrário.
+
+**Asia:**
+
+— Eu prefiro descobrir isso antes de prometer que consigo curar alguém.
+
+Sirzechs lhe agradeceu pela honestidade. A conversa tinha avançado mais ao admitir um limite que avançaria com uma promessa solene sem destino.
+
+Do lado de fora, alguém bateu duas vezes na janela para avisar que haviam deixado pão e água no corredor. Era Soap. Não perguntou o assunto, apenas apontou a bandeja e voltou para a cozinha.
+
+Asia olhou para o pão por um instante.
+
+**Asia:**
+
+— Às vezes a gente fica procurando uma coisa enorme para fazer e esquece que ainda pode cuidar de quem está na sala.
+
+Ela se levantou para buscar a bandeja. Xenovia foi ajudá-la.
+
+Xenovia continuava pensando na batalha.
+
+**Xenovia:**
+
+— Existe uma coisa prática que precisamos reconhecer. Se uma força como a que você descreveu chegasse aqui, as pessoas encarregadas de enfrentá-la precisariam saber o que estão vendo.
+
+Azazel concordou com a primeira parte.
+
+**Azazel:**
+
+— Precisariam. Mas ainda não temos indício de que essa força esteja vindo.
+
+**Xenovia:**
+
+— Esperar aparecer também não parece inteligente.
+
+**Sirzechs:**
+
+— Aprender não exige anunciar uma ameaça que não identificamos. Podemos fazer perguntas à Baluarte sobre sinais, limites e o que já sabem. Não precisamos mobilizar famílias porque uma pessoa voltou de uma visita.
+
+Xenovia pensou por um instante.
+
+**Xenovia:**
+
+— Então informação primeiro.
+
+**Sirzechs:**
+
+— Informação que entendemos, inclusive quando a resposta é “não sabemos”.
+
+Issei olhou para Ddraig. A joia permaneceu acesa, mas o dragão não ofereceu uma classificação pronta para o desconhecido.
+
+**Ddraig:**
+
+— Ter vivido muito tempo não me torna testemunha de todos os mundos. Eu reconheci algo incomum no comandante. Isso não me permite explicar o inferno dele sem ouvi-lo.
+
+Azazel abriu um sorriso breve.
+
+**Azazel:**
+
+— Vou anotar essa frase para usar quando alguém achar que eu sei tudo só porque tenho cara de quem devia saber.
+
+**Koneko:**
+
+— Você ajuda bastante essa impressão.
+
+**Azazel:**
+
+— Eu sei. É um defeito caro.
+
+### O medo de Issei
+
+Sirzechs e Azazel conversaram brevemente sobre o que seria necessário comunicar aos demais líderes caso surgisse uma evidência de risco. A conversa não produziu nomes de operações nem propostas de armamento. Produziu, primeiro, uma pergunta sobre quem tinha informações próprias e quem estaria apenas repetindo o relato de Rias.
+
+**Azazel:**
+
+— Eu não presenciei a visita. Tudo que disser sobre ela precisa deixar isso claro.
+
+**Sirzechs:**
+
+— Eu também não. Ouvir minha irmã primeiro não me transforma em testemunha do combate.
+
+Xenovia pareceu satisfeita com a distinção.
+
+**Xenovia:**
+
+— Então, se pedirmos uma conversa de preparação, ela deve ser sobre o que a Baluarte sabe e pode explicar. Não sobre uma suposição de que eles já esperam uma invasão.
+
+**Azazel:**
+
+— Exato. Também não precisamos sair daqui usando uma descrição de inimigo para suspeitar de qualquer demônio desconhecido que apareça no bairro.
+
+Koneko olhou para ele com atenção.
+
+**Koneko:**
+
+— Isso vai acontecer se a história circular errada.
+
+Ninguém tentou negar o risco. Bastava uma frase alarmada, arrancada do contexto, para transformar a aparência de alguém em motivo de desconfiança.
+
+Rias apertou a borda do copo.
+
+**Rias:**
+
+— Ele me explicou justamente o contrário. Que precisou olhar para nós e reconhecer o que estava diante dele.
+
+**Sirzechs:**
+
+— Então essa parte vai junto de qualquer relato que eu autorizar em meu nome.
+
+Akeno observou que não poderiam controlar todas as conversas futuras. Podiam, porém, controlar a clareza da primeira e corrigir versões erradas quando chegassem até eles.
+
+O grupo concordou sem imaginar que aquilo encerrava o problema.
+
+Issei estava quieto havia tempo suficiente para chamar a atenção de Rias.
+
+Ela perguntou no que pensava.
+
+O rapaz olhou para a porta antes de responder.
+
+**Issei:**
+
+— Eu fiquei querendo ir atrás de você assim que soube. Achei que, se tivesse ido junto, pelo menos não teria deixado você enfrentar isso sozinha.
+
+**Rias:**
+
+— Eu não estava sozinha.
+
+**Issei:**
+
+— Eu sei. Agora eu sei. Mas tem uma parte de mim que continua pensando que eu devia ter estado lá.
+
+Kiba se inclinou para a frente.
+
+**Kiba:**
+
+— Para ajudar ou para não se sentir deixado de fora?
+
+A pergunta poderia ter machucado se viesse de outra maneira. Kiba a fez sem julgamento, disposto a aceitar qualquer resposta.
+
+Issei demorou.
+
+**Issei:**
+
+— As duas coisas, talvez.
+
+Rias assentiu.
+
+**Rias:**
+
+— Ele me disse algo parecido sobre força. Conseguir atingir um adversário não é o mesmo que saber atravessar aquele lugar. Eu precisei aceitar que ficar na pedra também era uma decisão importante.
+
+**Issei:**
+
+— Eu provavelmente ia querer sair.
+
+**Rias:**
+
+— Então agora já sabe uma pergunta que precisa fazer antes de aceitar um convite desses.
+
+Ele passou o polegar sobre a joia.
+
+**Issei:**
+
+— Eu queria que você não tivesse sentido medo.
+
+Rias olhou para ele com mais suavidade.
+
+**Rias:**
+
+— Eu também. Mas vocês me ouvirem agora já ajuda. Não precisa ter estado lá para fazer alguma coisa por mim.
+
+### O que Akeno não aceitou deixar passar
+
+Depois de admitir que também se sentira deixado de fora, Issei perguntou se era errado continuar curioso.
+
+Rias balançou a cabeça.
+
+**Rias:**
+
+— Eu fui por curiosidade também. O problema seria fingir que ela transforma qualquer escolha numa boa escolha.
+
+**Issei:**
+
+— Uma parte de mim ainda quer ver. Outra ficou aliviada por não ter ido.
+
+**Kiba:**
+
+— Você pode sentir as duas coisas sem resolver isso hoje.
+
+Issei olhou para a luva. Desde que recebera aquele poder, tantas decisões tinham parecido urgentes que esperar às vezes se confundia com falhar. A vida insistia em oferecer inimigos mais fortes, problemas maiores e motivos para treinar até a exaustão.
+
+O relato de Rias acrescentava uma dimensão que ele não sabia onde colocar. Se existia um lugar daquela escala, quanto precisaria crescer antes de ser útil?
+
+Falou a pergunta em voz alta.
+
+Ddraig respondeu antes dos demais.
+
+**Ddraig:**
+
+— Útil para quê, parceiro?
+
+Issei ficou quieto.
+
+**Ddraig:**
+
+— Para proteger seus amigos aqui? Para aprender o próximo movimento? Ou para provar que pode se colocar ao lado do Slayer em qualquer guerra que ele já viveu? Não são a mesma meta.
+
+O rapaz olhou para Rias. Ela não parecia esperar que ele aparecesse naquele vale retroativamente e resolvesse o medo que tivera. Estava pedindo companhia naquela sala.
+
+**Issei:**
+
+— Acho que estou tentando responder a uma coisa enorme para não encarar a pequena.
+
+**Akeno:**
+
+— E qual é a pequena?
+
+**Issei:**
+
+— Eu queria ter ajudado. Não sabia como.
+
+Rias lhe ofereceu um pedaço de pão da bandeja.
+
+**Rias:**
+
+— Você está ajudando agora.
+
+Ele aceitou. A resposta não encerrou suas dúvidas sobre força. Apenas impediu que elas ocupassem todas as cadeiras.
+
+Akeno voltou ao início da conversa.
+
+**Akeno:**
+
+— Quero fazer uma pergunta desagradável antes que a gente comece a organizar tudo como se fosse só um relatório.
+
+Sirzechs fez um gesto para que continuasse.
+
+**Akeno:**
+
+— Por que o Slayer achou uma boa ideia levar Rias até lá? Ela escolheu, eu entendi. Ele tomou cuidado, também entendi. Ainda assim, foi uma experiência muito pesada.
+
+Rias não se ofendeu pela pergunta.
+
+**Rias:**
+
+— Eu perguntei isso a ele. Disse que eu queria entender, que podia me proteger naquele ponto e que eu tinha mostrado a minha casa quando ainda não sabia como ele reagiria.
+
+**Akeno:**
+
+— Isso foi o suficiente para você?
+
+Rias olhou para as mãos.
+
+**Rias:**
+
+— Foi uma resposta honesta. Ainda estou pensando sobre o convite. Posso ter escolhido ir e, mesmo assim, precisar de tempo para decidir o que penso da experiência.
+
+Akeno assentiu.
+
+**Akeno:**
+
+— Essa é a parte que eu queria ouvir.
+
+Sirzechs percebeu que a reunião começava a fazer uma coisa útil: devolver à irmã o direito de não ter uma conclusão inteira no mesmo dia.
+
+### Falar com quem está do lado de fora
+
+Sirzechs comentou que havia outras pessoas da Baluarte capazes de oferecer contexto. Anos conhecia parte da história. Price acompanhara pelo menos uma passagem por aquele inferno. O fato de terem outras testemunhas, porém, não tornava correto procurá-las pelas costas do comandante para reunir versões antes de falar com ele.
+
+**Sirzechs:**
+
+— Podemos ouvi-las depois, se quiserem conversar. Primeiro precisamos distinguir curiosidade de necessidade.
+
+**Azazel:**
+
+— E reconhecer que o Price já deixou claro que algumas histórias não são dele para contar.
+
+Rias lembrou o que o Slayer dissera sobre Anos preencher lacunas. Um sorriso lhe escapou.
+
+**Rias:**
+
+— Ele pediu que não deixássemos o Anos responder tudo sozinho.
+
+**Azazel:**
+
+— Um pedido muito sensato.
+
+**Sirzechs:**
+
+— As explicações dele costumam criar novas perguntas.
+
+**Koneko:**
+
+— Acho que ele gosta.
+
+O grupo concordou com mais facilidade do que precisaria admitir em voz alta.
+
+Rias percebeu que não se tratava de escolher uma fonte infalível. Cada pessoa tinha limites, maneiras de falar e partes da história que conhecia. A responsabilidade deles seria ouvir sem transformar uma metáfora num fato e sem repetir como certeza aquilo que nunca tinha sido dito.
+
+Asia voltou à pergunta de quem poderia saber depois. Queria poder conversar com alguém de confiança se o assunto continuasse a preocupá-la, sem sentir que violava uma ordem.
+
+Sirzechs respondeu com clareza.
+
+**Sirzechs:**
+
+— Ninguém aqui está recebendo uma proibição de buscar apoio. Estamos pedindo cuidado com informações sobre acesso, com a experiência pessoal de Rias e com afirmações sobre ameaça. Se precisar conversar porque ficou assustada, converse. Não precisa carregar isso sozinha para proteger uma reunião.
+
+Asia assentiu, aliviada.
+
+A distinção importava. O grupo podia ser discreto sem transformar o assunto numa caixa fechada que cada um teria de levar para casa em silêncio.
+
+Rias olhou para Gasper e viu que ele também ouvira a resposta.
+
+Só então se sentiu pronta para chamar o Slayer.
+
+Koneko retomou o comentário sobre transformar amigos em perigos a serem medidos.
+
+**Koneko:**
+
+— Não estou dizendo que ninguém pode perguntar o que ele é capaz de fazer. Estou dizendo que, até agora, vocês falaram bastante sobre isso e pouco sobre o que ele quer fazer.
+
+Sirzechs ficou pensativo.
+
+**Sirzechs:**
+
+— Como governante, aprendi a perguntar pelas duas coisas. Como irmão preocupado, hoje comecei pela primeira.
+
+**Koneko:**
+
+— Ele trouxe Rias de volta. Está lá fora comendo com os outros. Isso também é uma resposta.
+
+Azazel concordou, mas acrescentou que comportamento presente não dispensava diálogo sobre limites. Koneko aceitou a observação.
+
+**Koneko:**
+
+— Então conversem com ele. Ele está a uma parede de distância.
+
+O fato simples tornou a reunião um pouco constrangedora por alguns segundos. Era possível construir uma teoria inteira sobre um homem que, naquele momento, talvez estivesse tentando encontrar um guardanapo no pátio.
+
+Rias olhou para o irmão.
+
+**Rias:**
+
+— Não quero que a nossa conversa vire outra versão do silêncio que eu estava tentando desfazer.
+
+Sirzechs assentiu. Perguntou ao grupo se havia alguma objeção em convidar o Slayer. Gasper quis apenas saber se precisaria fazer perguntas. Rias respondeu que não.
+
+Xenovia disse que preferia ouvir uma recusa direta a imaginar uma resposta. Asia queria falar sobre ajuda. Azazel fechou o caderno e preparou-se para ouvir limites junto das explicações.
+
+Issei respirou fundo.
+
+**Issei:**
+
+— Pode chamar. Vou tentar fazer uma pergunta de cada vez.
+
+**Koneko:**
+
+— Esse pode ser o seu evento histórico.
+
+O grupo riu. Rias se levantou com o primeiro movimento realmente leve desde que entrara na sala.
+
+Azazel abriu o caderno. Havia poucas notas. Algumas perguntas sobre o ambiente, uma observação sobre o ponto de entrada e, em letras maiores, um lembrete de que a área observada não representava o mundo inteiro.
+
+**Azazel:**
+
+— Tenho perguntas para ele. Mas não quero que pareça uma convocação.
+
+**Sirzechs:**
+
+— É um convidado e nosso anfitrião. Vamos pedir que venha, se estiver disposto.
+
+**Koneko:**
+
+— E alguém precisa dizer que não estamos decidindo como enfrentá-lo.
+
+O comentário atravessou a sala com uma precisão desconfortável.
+
+**Sirzechs:**
+
+— Vou dizer pessoalmente.
+
+Rias se levantou.
+
+**Rias:**
+
+— Eu chamo.
+
+Issei quase a acompanhou por impulso, mas ficou. Ela percebeu e lhe ofereceu um pequeno sorriso.
+
+Na porta, o som da festa voltou a crescer. Um grupo ria perto dos boxes. Dante finalmente tinha encontrado as chaves no bolso do próprio casaco e estava sendo informado de que aquela descoberta não merecia aplauso.
+
+O Slayer estava perto da churrasqueira, ouvindo Price. Quando viu Rias, se afastou da mesa.
+
+**Slayer:**
+
+— Como foi?
+
+**Rias:**
+
+— Ainda está sendo. Você pode conversar com a gente?
+
+Ele olhou para a sala, depois para o prato que Soap acabava de lhe entregar.
+
+**Slayer:**
+
+— Posso. Mas vou levar a comida. Se o seu irmão vai fazer pergunta difícil, pelo menos não vou responder com fome.
+
+Pela primeira vez desde a volta, Rias riu sem que o som morresse logo depois.
+
+Ela esperou que o Slayer recolhesse a cadeira e voltou com ele pelo corredor. Não ensaiou respostas para as perguntas que os outros fariam. O comandante estava ali justamente para falar por si.
+
+Ao passar por Price, Rias explicou que tinham chegado ao ponto em que precisavam ouvi-lo diretamente. O capitão assentiu e informou que cuidaria do movimento na praça.
+
+**Price:**
+
+— Se o Wade perguntar, é uma conversa. Se ele insistir, continua sendo uma conversa.
+
+O Slayer apontou o prato na direção do capitão.
+
+**Slayer:**
+
+— E guarda alguma coisa quente, caso isso demore.
+
+Price disse que falaria com Soap. Rias abriu a porta da sala, e todos se voltaram para receber o homem sobre quem tinham passado tanto tempo falando. A conversa agora teria outra voz.
+
+<!-- fim do capítulo 88 -->
+
+## Capítulo 89 — Perguntem para mim
+
+### O prato na reunião
+
+O Slayer entrou segurando um prato e uma cadeira dobrável.
+
+Issei levantou imediatamente.
+
+**Slayer:**
+
+— Senta. Se eu precisasse da sua cadeira, não tinha trazido uma.
+
+Abriu a própria cadeira ao lado da porta, verificou se não bloqueava a passagem e sentou. A armadura fez a estrutura ranger.
+
+O comandante olhou para baixo.
+
+**Slayer:**
+
+— Se isso quebrar, ninguém conta para o Wade.
+
+**Koneko:**
+
+— Ele vai ouvir.
+
+**Slayer:**
+
+— Então ninguém confirma.
+
+O efeito da piada foi pequeno, mas real. Gasper soltou o ar. Azazel sorriu. Rias sentou outra vez ao lado do irmão.
+
+Sirzechs falou antes que o prato estivesse apoiado.
+
+**Sirzechs:**
+
+— Obrigado por vir. Estamos tentando entender o que Rias contou. Não estamos discutindo como tratá-lo como uma ameaça.
+
+O Slayer ergueu os olhos.
+
+**Slayer:**
+
+— Ótimo. Porque a última reunião sobre ameaça em que me fizeram sentar nessa posição terminou sem a mesa.
+
+Azazel não soube se devia rir.
+
+O comandante apontou o garfo para o caderno.
+
+**Slayer:**
+
+— Perguntem. Se eu souber e puder responder, respondo. Se não, vou dizer que não.
+
+### A pergunta do irmão
+
+Sirzechs começou por Rias, não pelo inferno.
+
+Perguntou como o Slayer avaliara o risco da visita. Ouviu sobre o ponto conhecido, a proteção isolada, a ligação com a Infinity e a alternativa de voltar antes de qualquer combate.
+
+**Sirzechs:**
+
+— Você esperava encontrar aquela posição ocupada?
+
+**Slayer:**
+
+— Esperava a possibilidade. Não sabia quantos estariam lá. Foi por isso que escolhi uma chegada que me permitia olhar antes de levar Rias pelo terreno.
+
+**Sirzechs:**
+
+— E quando apareceram?
+
+**Slayer:**
+
+— Verifiquei se a proteção e o retorno estavam firmes. Ofereci voltar. Quando ela escolheu ficar, mantive a região da pedra como limite do que eu podia fazer. Se aquilo mudasse, a visita acabava.
+
+Sirzechs ficou quieto por alguns segundos.
+
+**Sirzechs:**
+
+— Eu não gostei de imaginar minha irmã lá.
+
+O Slayer assentiu.
+
+**Slayer:**
+
+— Imagino.
+
+**Sirzechs:**
+
+— Mas ouvi a escolha dela. Não vou fingir que não ouvi para transformar essa conversa numa discussão entre nós dois.
+
+Rias olhou para o irmão.
+
+O comandante colocou o garfo no prato.
+
+**Slayer:**
+
+— Então estamos conversando direito.
+
+### O demônio diante dele
+
+Sirzechs permaneceu alguns segundos pensando na resposta sobre risco. Depois perguntou se o comandante teria interrompido a visita mesmo que Rias insistisse em continuar.
+
+O Slayer assentiu.
+
+**Slayer:**
+
+— Se eu não pudesse manter o que prometi, sim. Ela escolheu visitar um ponto em determinadas condições. Isso não me autorizava a transformar a visita em outra coisa porque o terreno mudou.
+
+Rias ouviu a explicação e reconheceu nela a maneira como ele se comportara. Não a empurrara adiante depois que dissera estar cansada. Não usara o interesse dela para fazê-la ver mais uma fortaleza ou mais um vale.
+
+**Sirzechs:**
+
+— Obrigado por deixar isso claro.
+
+**Slayer:**
+
+— Não quero que o agradecimento vire uma obrigação de gostar do convite. Você pode achar que eu devia ter feito de outro jeito. Rias também pode. Só prefiro que conversem comigo em vez de perguntar ao bairro inteiro por que fiz uma coisa.
+
+Sirzechs inclinou a cabeça, reconhecendo a correção antes que ela se tornasse necessária.
+
+**Sirzechs:**
+
+— Foi o que pedi a você quando o convidei para conhecer o nosso mundo. Ouvir antes de decidir.
+
+**Slayer:**
+
+— Lembro. Você ficou plantado na ponte até eu escutar.
+
+**Sirzechs:**
+
+— Eu estava tentando não parecer insistente.
+
+**Slayer:**
+
+— Não conseguiu. Mas funcionou.
+
+O irmão de Rias riu baixo. A memória compartilhada diminuiu a distância entre a preocupação de agora e a confiança que tinham construído.
+
+O comandante retomou o prato por um instante. O silêncio não foi uma retirada da conversa. Deu ao grupo tempo para perceber que a reunião podia incluir uma pausa sem virar ameaça.
+
+Foi Kiba quem perguntou se o Slayer ainda sentia algum reflexo de hostilidade ao estar entre eles.
+
+O comandante não fingiu que a pergunta era absurda.
+
+**Slayer:**
+
+— No começo, algumas palavras faziam minha cabeça chegar antes das pessoas. “Demônio”, “inferno”, certas formas de magia. Experiência faz isso. Se você não prestar atenção, começa a responder à lembrança e para de olhar para quem está na sua frente.
+
+**Kiba:**
+
+— E como sabe que não está fazendo isso?
+
+**Slayer:**
+
+— Continuo olhando. Escuto quando alguém me corrige. E não entrego ao meu primeiro impulso o direito de decidir quem vocês são.
+
+Asia ergueu a mão, quase como numa aula. Ele fez um gesto para que falasse.
+
+**Asia:**
+
+— Eu virei demônio depois. Antes disso, também houve gente que achou que um nome explicava o que eu era.
+
+O Slayer prestou atenção inteira nela.
+
+**Asia:**
+
+— Quando você olha para mim, isso muda alguma coisa?
+
+**Slayer:**
+
+— Muda saber que você cura pessoas e se preocupa com quem está sofrendo. Muda saber o que escolhe fazer. O resto me diz do que seu corpo precisa, que magia você usa, coisas que eu tenho de entender. Não me dá uma sentença sobre você.
+
+Asia assentiu devagar.
+
+Rias percebeu que ninguém tentava tomar nota daquela parte.
+
+### Os que precisavam de ajuda
+
+Kiba perguntou como o Slayer lidava com o fato de conhecer tão bem uma guerra e ainda precisar olhar para pessoas novas sem reduzir tudo àquela experiência.
+
+O comandante ergueu os olhos.
+
+**Slayer:**
+
+— Nem sempre lido bem. Se eu te disser que nunca chego a uma conclusão cedo demais, o Price aparece pela janela com uma lista.
+
+Alguns sorriram.
+
+**Slayer:**
+
+— O que posso fazer é perceber quando estou carregando uma resposta de outro lugar. E ouvir as pessoas que conhecem o mundo onde estou. Seu irmão conhecia o Submundo. Rias conhecia vocês. Vocês conheciam a própria casa. Eu precisava levar isso a sério.
+
+**Kiba:**
+
+— Mesmo podendo impor sua decisão?
+
+O Slayer colocou o garfo sobre o prato.
+
+**Slayer:**
+
+— Poder impor não me torna certo. Se eu preciso quebrar sua casa para não admitir que entendi errado uma palavra, a força só aumenta o tamanho da minha estupidez.
+
+Rias observou Sirzechs ouvir aquela frase. O irmão sabia quantas vezes o poder de alguém era apresentado como se validasse automaticamente sua interpretação do mundo.
+
+**Sirzechs:**
+
+— Gostaria de ouvir mais gente dizer isso nos nossos salões.
+
+**Slayer:**
+
+— Alguns desses salões me fizeram querer ir embora antes da sobremesa. Não tenho muita esperança de convencer todos numa frase.
+
+**Rias:**
+
+— Você ficou pela sobremesa?
+
+**Slayer:**
+
+— Fiquei porque você estava tentando apresentar pessoas e o Soap tinha dito que valia a pena esperar.
+
+Koneko confirmou que a sobremesa valera a pena. A conversa riu por um momento e voltou ao assunto sem perder a gravidade.
+
+Kiba agradeceu pela resposta. Não porque resolvesse todos os dilemas de guerra, mas porque não transformava o comandante em alguém dispensado de reconhecer erros.
+
+Esse detalhe lhe importava tanto quanto o relato de quinze minutos.
+
+Asia fez sua segunda pergunta. Queria saber sobre pessoas que não tinham escolhido entrar no inferno.
+
+O Slayer apoiou o prato numa mesinha.
+
+**Slayer:**
+
+— Já encontrei gente em condições em que só sair dali era uma vitória. Também encontrei lugares tarde demais. Não vou usar essas histórias para fazer vocês ouvirem coisas que não precisam ouvir hoje.
+
+**Asia:**
+
+— Mas, se houver alguém que eu possa ajudar…
+
+**Slayer:**
+
+— A gente conversa sobre uma necessidade real. Onde a pessoa está, como chegar até ela, o que pode ser feito. Sua capacidade é importante. Eu não vou desperdiçá-la levando você para procurar uma emergência no escuro.
+
+Ela aceitou a resposta. O desejo de ajudar continuava ali, mas agora tinha uma direção possível sem se transformar numa promessa imprudente.
+
+Xenovia se inclinou para a frente.
+
+**Xenovia:**
+
+— E se uma força daquele lugar chegasse ao nosso mundo?
+
+**Slayer:**
+
+— Se houver um ataque, avaliamos o ataque. Até agora ninguém me apresentou um. Não vou colocar uma guerra na porta de vocês só porque hoje conversamos sobre uma.
+
+**Xenovia:**
+
+— Podemos aprender a reconhecer os sinais?
+
+**Slayer:**
+
+— Podemos começar pelo que a Baluarte já acompanha e pelo que vocês precisam comunicar. Sem abrir uma passagem para ver o que acontece.
+
+Azazel fez uma careta.
+
+**Slayer:**
+
+— Essa parte foi para você também.
+
+**Azazel:**
+
+— Eu ainda não tinha dito nada.
+
+**Slayer:**
+
+— Seu caderno disse.
+
+### O tamanho da força
+
+Azazel esperou Asia terminar antes de abrir o caderno de novo.
+
+**Azazel:**
+
+— Tenho duas perguntas técnicas e vou tentar mantê-las em duas.
+
+**Slayer:**
+
+— O Price vai querer uma gravação dessa promessa.
+
+**Azazel:**
+
+— Primeiro: a travessia alterou alguma coisa em Rias por ela ser demônio? Segundo: existe alguma ligação natural entre o nosso Submundo e aquele lugar?
+
+O Slayer respondeu à primeira com o que tinham observado. O equipamento funcionara, Rias mantivera a consciência e a magia respondera quando a convocara brevemente. Não viram transformação, marca ou mudança evidente. Isso não equivalia a um estudo de todas as possibilidades, e Shockwave poderia explicar os registros melhor que ele.
+
+Quanto à segunda, não tinha evidência que permitisse afirmar uma ligação natural apenas porque os dois lugares recebiam nomes semelhantes.
+
+**Slayer:**
+
+— A passagem de hoje foi feita pela Infinity, para uma referência que eu conheço. Não nasceu do nome “Submundo” e não foi aberta pela presença de Rias.
+
+Azazel anotou com cuidado.
+
+**Azazel:**
+
+— Então não devo confundir o acesso que vocês construíram com uma conexão que existia por conta própria.
+
+**Slayer:**
+
+— Isso.
+
+**Azazel:**
+
+— E não devo chamar ausência de observação de prova de impossibilidade.
+
+**Slayer:**
+
+— Também. É irritante quando alguém faz uma pergunta direito e depois estraga a resposta para ela ficar mais bonita.
+
+Azazel ergueu as mãos, prometendo conservar as ressalvas.
+
+Xenovia quis saber se o equipamento usado por Rias poderia proteger qualquer um deles. O comandante disse que a pergunta teria de ser avaliada por pessoa e destino, e que uma resposta positiva não seria autorização para montar uma excursão.
+
+**Xenovia:**
+
+— Eu estava pensando em preparo.
+
+**Slayer:**
+
+— Então prepara uma pergunta sobre o que você precisa aprender primeiro. Uma barreira aguenta um ataque; ela não escolhe um bom motivo para estar no lugar onde o ataque acontece.
+
+Xenovia aceitou, embora ficasse claro que continuaria pensando no assunto.
+
+O Slayer pareceu preferir essa reação a uma concordância vazia.
+
+Issei esperou até que a conversa parasse de saltar entre perguntas.
+
+**Issei:**
+
+— Eu queria saber… quanto você precisou usar lá?
+
+Slayer o observou.
+
+**Issei:**
+
+— Não estou perguntando para desafiar. Só não sei mais como pensar no que vimos no Submundo, ou nos treinos.
+
+O comandante pegou a garrafa de água.
+
+**Slayer:**
+
+— Você não precisa de um número para entender que eu meço o que faço. No treino, quero que você aprenda e saia andando. Naquele vale, precisava interromper forças que atacavam e manter Rias fora do alcance delas. São trabalhos diferentes.
+
+**Issei:**
+
+— Mas você estava se segurando com a gente.
+
+**Slayer:**
+
+— Claro que estava. Você queria uma aula ou um enterro?
+
+O rapaz ficou vermelho. A frase era dura, mas o tom não o humilhava; tornava explícita uma coisa que ele já devia saber.
+
+**Slayer:**
+
+— Não confunde cuidado com falsidade. O que aprendeu no treino continua servindo. Só não transforma uma aula numa régua para medir uma guerra.
+
+Ddraig falou pela primeira vez desde a entrada do comandante.
+
+**Ddraig:**
+
+— E os quinze minutos?
+
+**Slayer:**
+
+— Foram quinze minutos naquela posição, com aquelas condições. Não são uma promessa para toda batalha que vocês conseguirem imaginar.
+
+O dragão aceitou a resposta sem tentar obrigá-lo a oferecer uma comparação grandiosa.
+
+### A pergunta que ficou no começo
+
+Ddraig observou que o comandante falava de limites mesmo depois de demonstrar uma superioridade enorme na região descrita.
+
+**Ddraig:**
+
+— Muitos usariam o relato para encerrar qualquer pergunta sobre capacidade.
+
+O Slayer olhou diretamente para a joia.
+
+**Slayer:**
+
+— E aí alguém da sala resolve que sempre vai dar tudo certo porque eu estou perto. Isso é um jeito ótimo de criar um problema que não precisava existir.
+
+**Ddraig:**
+
+— Você não quer que dependam dessa certeza.
+
+**Slayer:**
+
+— Quero que usem a cabeça mesmo quando têm ajuda. Eu posso estar ocupado, longe ou enfrentando algo que vocês não conseguem ver. Se a única decisão que aprenderam foi esperar o mais forte resolver, vão deixar alguém para trás quando o cenário mudar.
+
+Issei olhou para Rias. A permanência dela na pedra deixava de parecer passividade. Havia sido uma decisão compreendida, com um retorno conhecido e uma comunicação mantida.
+
+**Issei:**
+
+— Então, quando você mandou ela ficar, estava dando uma parte do trabalho para ela.
+
+**Slayer:**
+
+— Eu precisava que não saísse de uma posição protegida tentando ajudar num combate que não conhecia. Ela entendeu e ficou. Isso me permitiu fazer o resto.
+
+Rias assentiu. Ouvir a contribuição nomeada sem transformá-la em heroísmo exagerado a ajudou a rever o próprio lugar na visita.
+
+**Slayer:**
+
+— Isso também vale para você. Se quiser ajudar, pergunta o que falta. Nem sempre falta alguém para bater mais forte.
+
+Koneko lançou a Issei um olhar que dizia que guardaria aquela frase.
+
+Ele fingiu não ver, mas sorriu.
+
+Rias voltou ao convite.
+
+**Rias:**
+
+— Akeno perguntou por que você achou que eu deveria ver aquilo. Eu expliquei o que me disse, mas queria que você ouvisse a pergunta dela também.
+
+Akeno sustentou o olhar do Slayer.
+
+**Akeno:**
+
+— Eu não estou dizendo que Rias não podia escolher. Quero entender o que você esperava que ela levasse de volta.
+
+Ele demorou um pouco mais nessa resposta.
+
+**Slayer:**
+
+— Contexto. Talvez tenha sido mais pesado do que eu calculei para ela. Conhecer o risco de uma lâmina é mais fácil para mim do que calcular o que uma paisagem vai fazer dentro da cabeça de outra pessoa.
+
+Rias permaneceu atenta.
+
+**Slayer:**
+
+— Eu achei que podia mostrar a diferença sem colocar vocês numa história de medo sobre mim. Se a conversa ajudar a corrigir o que faltou, eu fico aqui e converso. Se Rias decidir depois que preferia não ter ido, vou ouvir também.
+
+Akeno assentiu.
+
+Não precisava arrancar uma declaração perfeita. Precisava saber se havia espaço para uma resposta que o comandante não controlava.
+
+### A festa espera
+
+Rias quis voltar à pergunta que ele fizera ao regressar à pedra: se o lugar era igual ao dela. Disse que o tom casual a surpreendera quase tanto quanto a resposta que precisava dar.
+
+**Rias:**
+
+— Por um segundo eu achei que você estivesse fazendo uma piada.
+
+Slayer balançou a cabeça.
+
+**Slayer:**
+
+— Eu queria ouvir como você compararia depois de ver. Mas posso ter perguntado cedo demais. Você ainda estava tentando respirar direito depois de tudo aquilo.
+
+**Rias:**
+
+— Eu não achei que estivesse zombando. Só não sabia como uma pergunta tão simples cabia no que tinha acabado de acontecer.
+
+O comandante pensou na resposta.
+
+**Slayer:**
+
+— Para mim, a parte mais imediata estava resolvida. Para você, talvez estivesse começando. Eu preciso lembrar que voltar até a pedra não faz as duas pessoas chegarem ao mesmo ponto dentro da cabeça.
+
+Akeno prestou atenção especial à frase. Era diferente de ouvir uma defesa perfeita do convite. Havia reconhecimento de uma diferença que o equipamento não resolveria.
+
+**Rias:**
+
+— A conversa depois ajudou. Principalmente quando explicou que eu não precisava decidir tudo ali.
+
+**Slayer:**
+
+— E continua não precisando. Se amanhã alguma coisa parecer diferente do que parece agora, você pode falar. Não vou exigir que sua primeira resposta seja a definitiva.
+
+Sirzechs observou os dois sem intervir. A irmã era capaz de sustentar aquela conversa por si mesma. Sua função ali não era tomar a palavra toda vez que ela tocasse num assunto difícil.
+
+Rias agradeceu. O Slayer respondeu com um gesto curto e perguntou se alguém precisava de uma pausa antes de continuar.
+
+Foi Issei quem disse que talvez todos precisassem comer alguma coisa. Olhou o prato do comandante e fez uma careta ao perceber que tinha esfriado.
+
+**Issei:**
+
+— Desculpa. A gente chamou você bem na hora.
+
+**Slayer:**
+
+— Eu aceitei vir. Não transforma carne fria numa crise diplomática, garoto.
+
+O grupo riu. O clima da sala já permitia esse tipo de resposta sem que ninguém tentasse encontrar uma ameaça por trás dela.
+
+Gasper vinha ouvindo sem levantar os olhos por muito tempo. Quando finalmente falou, a voz saiu baixa.
+
+**Gasper:**
+
+— Você acha que a gente é fraco por ter medo de ouvir?
+
+O Slayer não respondeu imediatamente. A demora fez o rapaz erguer o rosto, preocupado.
+
+**Slayer:**
+
+— Estou tentando imaginar quem te ensinou que medo de uma história prova alguma coisa sobre seu valor.
+
+Gasper apertou as mãos.
+
+O comandante continuou com mais suavidade.
+
+**Slayer:**
+
+— Não. Não acho. Você sabe o que consegue ouvir agora e está aqui mesmo assim, escolhendo como participar. Não precisa me oferecer sofrimento para eu respeitar você.
+
+Asia olhou para Gasper. O rapaz respirou fundo, como se estivesse segurando aquela pergunta desde antes de entrar.
+
+**Gasper:**
+
+— Eu não quero ir lá.
+
+**Slayer:**
+
+— Então não vai.
+
+Não houve desafio escondido na resposta. Nenhuma promessa de que um dia seria corajoso o bastante. O comandante aceitou a vontade dele como uma decisão completa naquele momento.
+
+Gasper assentiu, visivelmente aliviado.
+
+Rias guardou a cena. O mesmo homem que atravessara o vale sem diminuir o passo agora tinha paciência para uma pergunta que poderia parecer pequena a alguém preocupado apenas com poder.
+
+Foi a comparação que mais a ajudou naquela noite.
+
+Alguém bateu na porta.
+
+Price apareceu no corredor.
+
+**Price:**
+
+— O Wade quer saber se a reunião vai terminar antes da final.
+
+**Slayer:**
+
+— Diz para ele esperar.
+
+**Price:**
+
+— Eu disse. Ele perguntou se pode narrar a reunião.
+
+**Todos:**
+
+— Não.
+
+O capitão assentiu como quem já esperava o resultado.
+
+**Price:**
+
+— Foi a resposta que dei.
+
+A porta se fechou, mas o riso permaneceu um pouco na sala.
+
+O Slayer recolheu o prato.
+
+**Slayer:**
+
+— Eu fico para mais perguntas. Mas vocês também podem parar por hoje. Saber que aquele lugar existe não obriga ninguém a passar o resto da noite sentado olhando para a parede.
+
+Rias olhou para o irmão. Depois para os amigos.
+
+A conversa ainda precisava de uma decisão.
+
+Já não precisava de uma resposta para tudo.
+
+Sirzechs olhou para os demais antes de encerrar. Queria ter certeza de que ninguém permanecia calado por achar que perdera a oportunidade de fazer uma pergunta. Gasper negou com a cabeça; Asia disse que recebera a resposta de que precisava naquele momento; Xenovia indicou que guardaria o restante para uma conversa mais específica.
+
+Azazel fechou o caderno.
+
+O Slayer continuou sentado, sem olhar para o relógio. Esperou que Rias confirmasse também. Só então recolheu a garrafa e verificou se alguém precisava de ajuda para levar alguma coisa de volta à praça.
+
+<!-- fim do capítulo 89 -->
+
+## Capítulo 90 — Voltar para a mesa
+
+### O que fariam com aquilo
+
+Sirzechs foi o primeiro a propor um limite para a noite.
+
+Não convocaria o governo inteiro pelo comunicador. Não enviaria um relato alarmado às famílias enquanto os convidados ainda jantavam. Também não pediria aos amigos da irmã que fingissem não ter ouvido nada.
+
+**Sirzechs:**
+
+— Temos uma experiência real, contada por quem estava lá, e informações dadas pelo comandante. Vamos preservar isso sem acrescentar certezas que não recebemos.
+
+Azazel abriu o caderno numa página limpa.
+
+**Azazel:**
+
+— Eu posso organizar as perguntas para outra conversa. Perguntas, não conclusões.
+
+O Slayer apontou para ele com a garrafa.
+
+**Slayer:**
+
+— E sem tentar reconstruir o acesso a partir do que ouvir.
+
+**Azazel:**
+
+— Está ficando pessoal.
+
+**Slayer:**
+
+— Está ficando específico.
+
+Sirzechs interveio antes que a brincadeira escondesse o acordo.
+
+**Sirzechs:**
+
+— Nenhuma tentativa independente de contato. Se surgir motivo para uma conversa entre as autoridades, fazemos isso diretamente com a Baluarte. Hoje não existe uma invasão anunciada para justificar pressa.
+
+Xenovia concordou, embora acrescentasse que ainda queria aprender o que poderia ser útil numa emergência. O comandante disse que levaria o pedido à equipe, começando por comunicação e reconhecimento do que eles já monitoravam.
+
+Não marcou uma viagem.
+
+Ninguém pediu uma naquele momento.
+
+### Rias escolhe o que contar depois
+
+Antes que o grupo se dispersasse, Sirzechs pediu a Azazel que distinguisse as anotações da visita das perguntas para uma conversa futura. Rias não precisava acordar no dia seguinte e descobrir que sua tarde tinha se tornado um relatório cheio de conclusões alheias.
+
+Azazel virou o caderno para ela. As páginas tinham poucas linhas: referência de tempo, região observada, existência de um retorno, perguntas sobre ambiente. Havia mais interrogações que afirmações.
+
+**Azazel:**
+
+— Se eu registrar alguma coisa como sua observação, você lê antes.
+
+Rias agradeceu.
+
+O Slayer acrescentou que explicações sobre a operação da passagem deveriam vir da equipe da nave. Não queria que a visitante tivesse de reconstruir detalhes técnicos que não lhe pediram para memorizar.
+
+**Slayer:**
+
+— Ela foi conhecer um lugar. Não foi trabalhar como sensor da Infinity.
+
+Azazel concordou com um gesto. O cuidado não diminuía o valor do relato; impedia que o usassem para responder a perguntas que nunca fora feito para responder.
+
+Xenovia propôs que, antes de qualquer nova visita, aprendessem a formular objetivos e limites. Kiba observou que essa lição já serviria para missões no próprio mundo.
+
+**Kiba:**
+
+— A gente não precisa atravessar outra dimensão para parar de confundir coragem com improviso.
+
+Issei começou a protestar por achar que o comentário era dirigido a ele. Então lembrou o que acabara de admitir e fechou a boca.
+
+**Issei:**
+
+— Certo. Essa eu mereci um pouco.
+
+**Xenovia:**
+
+— Eu também.
+
+Os dois trocaram um olhar e riram. Não estavam prometendo se tornar pessoas sem impulso algum. Estavam reconhecendo que podiam pensar antes de dar a esse impulso o nome de dever.
+
+Sirzechs perguntou como Rias queria que a visita fosse relatada a quem não estava na sala.
+
+Ela percebeu que a pergunta não era uma formalidade. Poderia pedir que o irmão assumisse tudo, ou que nada fosse dito. Nenhuma das duas opções lhe pareceu adequada.
+
+**Rias:**
+
+— Quem me perguntar onde fui pode saber que conheci uma região do mundo de guerra do Slayer e voltei bem. Os detalhes eu quero contar com calma. Não quero ouvir amanhã uma versão em que fui levada sem escolher, nem outra em que saí de lá sem sentir nada.
+
+**Akeno:**
+
+— Então, se alguém vier perguntar para nós, encaminhamos a conversa para você.
+
+**Rias:**
+
+— E, se for uma pergunta sobre ele, perguntamos a ele. Eu não virei responsável por explicar toda a vida do Slayer numa tarde.
+
+O comandante fez um gesto de aprovação.
+
+**Slayer:**
+
+— Essa parte eu agradeço.
+
+Gasper ergueu a mão.
+
+**Gasper:**
+
+— Eu posso não participar de uma conversa com imagens, se fizerem outra?
+
+Sirzechs respondeu antes que a pergunta se transformasse num pedido de desculpas.
+
+**Sirzechs:**
+
+— Pode. E ninguém vai usar isso para dizer que você se importa menos.
+
+O rapaz relaxou na cadeira.
+
+### O que Asia guardou
+
+Rias pediu que a conversa com o círculo mais amplo esperasse até que ela conseguisse separar melhor as lembranças. Não queria esconder a visita de Sona ou dos outros aliados. Queria evitar que cada novo relato começasse pela parte mais assustadora e terminasse sem tempo para as correções.
+
+Sirzechs concordou e ofereceu fazer uma apresentação breve do assunto quando fosse necessário, deixando a experiência pessoal com ela e as perguntas técnicas com quem soubesse respondê-las.
+
+**Rias:**
+
+— Eu não quero uma versão em que pareça que todo mundo ficou impedido de saber por ser fraco.
+
+**Sirzechs:**
+
+— Não é essa a decisão. Estamos escolhendo como conversar, não classificando quem merece conhecer a verdade.
+
+Akeno sugeriu uma frase simples para quem perguntasse naquela noite: Rias tinha feito uma visita acompanhada, estava bem e ainda conversava sobre o que aprendera. Nenhuma ameaça nova fora identificada contra o bairro.
+
+O Slayer ouviu e corrigiu apenas a parte que dizia respeito à guerra.
+
+**Slayer:**
+
+— Não identificamos um ataque ao mundo de vocês naquela visita. Isso é o que sabemos. Não precisa prometer que nunca vai existir perigo para dizer que não encontramos um hoje.
+
+Sirzechs assentiu. A precisão pareceria pequena a alguém de fora. Ali, depois de tantos minutos desfazendo conclusões rápidas, fazia parte do cuidado com todos.
+
+Rias percebeu que já conseguia pensar na próxima conversa sem sentir que precisava resolvê-la naquela sala.
+
+Aceitou a água que Asia lhe ofereceu e bebeu sem pressa.
+
+Asia não pediu uma nova decisão. Repetiu apenas que queria ser lembrada se surgisse uma oportunidade concreta de ajudar alguém.
+
+O Slayer assentiu.
+
+**Slayer:**
+
+— Vou lembrar. E não precisa ser naquele lugar para ter valor. A clínica daqui já sabe que você está na festa?
+
+**Asia:**
+
+— Sabe. Eu ajudei mais cedo.
+
+**Slayer:**
+
+— Então você já fez alguma coisa importante hoje.
+
+Ela sorriu, pequena e aliviada.
+
+Kiba recolheu os copos vazios. Xenovia começou a ajudar sem ser chamada. As mãos ocupadas davam à sala um caminho de volta a coisas comuns.
+
+Koneko olhou para o prato do comandante.
+
+**Koneko:**
+
+— Sua comida esfriou.
+
+Ele examinou o que restava.
+
+**Slayer:**
+
+— Foi uma reunião comprida.
+
+**Koneko:**
+
+— O Soap guardou mais.
+
+**Slayer:**
+
+— Como você sabe?
+
+**Koneko:**
+
+— Eu pedi.
+
+O comandante ficou olhando para ela por um instante.
+
+**Slayer:**
+
+— Boa decisão.
+
+### Issei termina uma pergunta
+
+Xenovia foi até a janela enquanto Kiba recolhia a bandeja. Por alguns instantes, os dois observaram a pista sendo preparada. O assunto do inferno continuava presente, mas não impedia que reconhecessem os carros e os pilotos que tinham conhecido durante a festa.
+
+**Xenovia:**
+
+— Eu ainda quero ficar mais forte depois de ouvir isso.
+
+**Kiba:**
+
+— Eu também. Só não acho que a única medida seja conseguir acompanhar a batalha que Rias viu.
+
+Ela pensou na resposta.
+
+**Xenovia:**
+
+— Não quero treinar com a sensação de que tudo que eu fazia antes era pequeno demais para importar.
+
+**Kiba:**
+
+— Então lembra de quem ainda depende do que você já sabe fazer. O lugar que ela conheceu não apagou o nosso.
+
+Xenovia assentiu. Asia se aproximou com o último copo e disse que gostaria que a mesma ideia valesse para cura. Nem toda ajuda precisava se dirigir ao pior lugar conhecido para ter valor.
+
+O Slayer ouviu o final da conversa ao passar.
+
+**Slayer:**
+
+— Finalmente uma discussão em que eu não preciso acrescentar nada.
+
+**Xenovia:**
+
+— Você acabou de acrescentar.
+
+**Slayer:**
+
+— Era isso ou deixar o Azazel falar de novo.
+
+Do outro lado da sala, Azazel ergueu o caderno em protesto. Os jovens riram, e a despedida da reunião começou a parecer uma despedida comum.
+
+Quando os outros começaram a se levantar, Issei pediu um momento ao Slayer.
+
+Rias permaneceu por perto, mas deixou os dois falarem.
+
+**Issei:**
+
+— Você lembra mesmo de quando eu acenava para a nave?
+
+O comandante pegou a cadeira dobrável.
+
+**Slayer:**
+
+— Lembro.
+
+**Issei:**
+
+— Eu achava que você nem sabia que eu existia.
+
+**Slayer:**
+
+— Você fazia bastante esforço para contrariar essa ideia.
+
+Issei riu sem jeito. Depois ficou sério de novo.
+
+**Issei:**
+
+— Quando você disse que os demônios daqui acenavam… estava falando de mim?
+
+**Slayer:**
+
+— Estava falando de você. E do que você me mostrou antes de alguém tentar me explicar seu mundo usando títulos.
+
+O rapaz olhou para a joia verde. Ddraig não disse nada.
+
+**Issei:**
+
+— Eu não fiz nada demais.
+
+**Slayer:**
+
+— Você fez uma coisa simples sem saber se receberia resposta. Às vezes é assim que começa.
+
+Issei ficou alguns segundos sem encontrar o que dizer. Então apontou para o corredor.
+
+**Issei:**
+
+— Posso levar essa cadeira.
+
+Slayer lhe entregou o objeto.
+
+Não transformou o gesto em uma lição.
+
+Os dois saíram juntos.
+
+### O irmão e a irmã
+
+No corredor, Gasper parou perto do comandante. Por um momento, pareceu querer fazer outra pergunta sobre o destino visitado. Acabou perguntando se o campo que Rias usara parecia uma caixa fechada.
+
+Slayer explicou que ela podia ver ao redor e que o equipamento acompanhava seus movimentos. Não ofereceu levá-lo à câmara para demonstrar naquela noite.
+
+**Gasper:**
+
+— Eu não gosto de ficar preso sem ver a saída.
+
+**Slayer:**
+
+— Então, se algum dia precisar usar equipamento nosso, você diz isso antes. A equipe precisa saber para escolher o que serve.
+
+O rapaz assentiu.
+
+Depois olhou para a cadeira dobrável com Issei e perguntou se realmente suportara o peso da armadura.
+
+O Slayer acompanhou o olhar.
+
+**Slayer:**
+
+— Aguentou melhor que muita estrutura com nome importante.
+
+Gasper riu. Não muito, mas o suficiente para que a tensão da sala deixasse seus ombros.
+
+Ele foi encontrar Asia na entrada da praça. O comandante o viu sair e depois chamou Issei para avisar que a cadeira devia ser devolvida ao lugar certo antes que Wade a encontrasse.
+
+Já era tarde demais para essa parte.
+
+Rias e Sirzechs permaneceram um pouco na sala depois que os outros deixaram a mesa.
+
+O barulho da festa entrava pela porta aberta. O cheiro de carne e pão quente chegava do pátio. A janela devolvia as cores dos carros estacionados.
+
+**Sirzechs:**
+
+— Está arrependida de ter contado?
+
+Ela pensou.
+
+**Rias:**
+
+— Não. Ainda não sei o que pensar de tudo, mas agora não preciso descobrir sozinha.
+
+O irmão assentiu.
+
+**Sirzechs:**
+
+— E da visita?
+
+Rias olhou para a marca leve deixada pelo suporte no pulso.
+
+**Rias:**
+
+— Eu quis ir. Vi mais do que esperava. Aprendi coisas que não conseguiria fingir entender se tivesse ouvido só uma descrição. Também tive medo. Acho que essas respostas podem existir juntas por enquanto.
+
+**Sirzechs:**
+
+— Podem.
+
+Ela respirou mais livremente.
+
+**Rias:**
+
+— Quando você falou em paraíso, entendi o que queria dizer. Eu pensei na nossa casa quando ele me perguntou se os lugares eram iguais. Não pensei nos salões de cerimônia. Pensei em poder abrir uma janela sem olhar primeiro para o céu procurando um ataque.
+
+Sirzechs acompanhou o olhar dela até a praça.
+
+**Sirzechs:**
+
+— Então é isso que precisamos proteger. E melhorar para quem ainda não tem essa tranquilidade.
+
+Rias se levantou. O irmão recolheu a jarra e apagou a luz da sala.
+
+### A cadeira adversária
+
+Sirzechs encontrou Grayfia junto à varanda. Ela lhe entregou a pasta que trouxera e perguntou apenas se Rias estava melhor.
+
+**Sirzechs:**
+
+— Está acompanhada. Ainda está entendendo o que viu.
+
+Grayfia assentiu. Não exigiu uma síntese da experiência ali, diante dos convidados que passavam. Perguntou se alguma decisão afetava a noite.
+
+Ele respondeu que não havia motivo para interromper a programação. Conversariam com mais cuidado depois, inclusive sobre o que precisava ou não ser levado aos demais governantes. Por enquanto, queria estar com a irmã e os amigos.
+
+**Grayfia:**
+
+— Então deixe a pasta comigo mais um pouco.
+
+Sirzechs olhou para o objeto e riu de si mesmo. Tinha acabado de pegá-lo por hábito, como se a presença da pasta lhe dissesse o que fazer com as mãos.
+
+Entregou-a de volta.
+
+Perto dos boxes, Sona perguntou a Rias se tudo estava resolvido. A resposta foi cuidadosa.
+
+**Rias:**
+
+— A conversa de hoje terminou. Nem tudo ficou resolvido dentro da minha cabeça. Mas não há uma emergência com a festa.
+
+**Sona:**
+
+— Essa resposta é suficiente para eu continuar trabalhando. A outra parte você me conta quando puder.
+
+Rias agradeceu. Sona apontou para o quadro da final e comentou que uma das equipes ainda não escolhera quem levaria o troféu se ganhasse. Uma discussão familiar, pequena e quase ridícula depois do inferno.
+
+Rias ficou ouvindo.
+
+Quando percebeu, já estava dando opinião sobre onde guardar o troféu para não perder nenhuma peça.
+
+A normalidade não voltou de uma vez. Encontrou um lugar por onde entrar.
+
+Deadpool os viu voltando e correu para recuperar a cadeira que Issei carregava.
+
+**Deadpool:**
+
+— Minha piloto! Ela está atrasada para a classificação!
+
+**Slayer:**
+
+— Se você colocar essa cadeira na pista, eu coloco você para lavar a grelha com uma escova de dentes.
+
+**Deadpool:**
+
+— Isso é perseguição esportiva.
+
+**Price:**
+
+— É uma cadeira, Wade.
+
+**Deadpool:**
+
+— Todo mundo tem de começar em algum lugar.
+
+Dante apareceu atrás dele, girando as chaves do carro no dedo. Soap apontou para o próprio bolso, lembrando onde aquelas chaves tinham sido encontradas. A discussão ganhou três vozes novas em menos de dez segundos.
+
+Rias ficou olhando.
+
+Havia conhecido naquela tarde uma região em que o som de chegada significava ataque. Agora via o mesmo homem receber um prato de comida, discutir com amigos e ameaçar um mercenário com tarefas de cozinha.
+
+O vale não desaparecia de sua memória.
+
+Mas já não ocupava todo o espaço.
+
+### A pergunta do Slayer
+
+Antes de se dirigirem à arquibancada, o grupo passou pela cozinha. Soap tinha guardado a comida prometida por Koneko e a entregou ao Slayer com uma expressão de severidade fingida.
+
+**Soap:**
+
+— Dessa vez come antes que esfrie. Eu não vou abrir um restaurante de resgate para o seu jantar.
+
+**Slayer:**
+
+— Você colocou molho diferente.
+
+**Soap:**
+
+— Coloquei o molho certo. O Wade rotulou o outro como combustível premium.
+
+**Deadpool, de longe:**
+
+— Era um conceito!
+
+**Slayer:**
+
+— Teu conceito quase matou meu almoço.
+
+Rias recebeu um prato menor. Akeno ficou ao lado dela enquanto escolhia o que comer. Asia pediu pão; Xenovia tentou calcular se daria tempo de repetir antes da corrida; Kiba disse que ela poderia simplesmente sentar e comer uma vez primeiro.
+
+Issei apareceu com os copos. Conseguiu carregar todos sem derramar.
+
+Koneko observou com seriedade.
+
+**Koneko:**
+
+— Progresso.
+
+**Issei:**
+
+— Eu tenho outras habilidades, sabia?
+
+**Koneko:**
+
+— Essa foi útil agora.
+
+O Slayer ouviu a troca e apontou o garfo para Issei, como quem confirmava uma lição já explicada. O rapaz percebeu e riu em vez de protestar.
+
+Rias comeu o primeiro pedaço devagar. O gosto a trouxe ao pátio com uma força que nenhuma explicação conseguira produzir sozinha. Não tornava a lembrança do vale menos real. Tornava a festa real outra vez.
+
+Ela olhou para os amigos ocupados em arranjar lugar, escolher comida e discutir uma corrida de carros. Percebeu que não precisava abandonar o que tinha visto para estar com eles.
+
+Podia guardar a experiência e ainda assim continuar aquela noite.
+
+Esse entendimento não chegou como uma revelação completa. Veio com o prato quente, a voz de Akeno ao lado e a discussão de Issei com Koneko sobre quem tinha escolhido o melhor lugar para assistir à corrida. Rias entrou na conversa devagar. Quando percebeu, estava interessada de verdade na resposta.
+
+Na saída da cozinha, Issei encontrou Deadpool com uma caneta e um pedaço de papel. O mercenário queria acrescentar um nome novo ao carro rosa antes da apresentação final.
+
+**Deadpool:**
+
+— Preciso de uma palavra que pareça rápida, terrível e muito cara.
+
+Issei abriu a boca por reflexo. A conversa da sala ainda estava próxima demais. Fechou-a antes de oferecer qualquer coisa tirada do relato de Rias.
+
+**Issei:**
+
+— Chama de Manutenção Atrasada.
+
+Deadpool ficou imóvel por um instante.
+
+**Deadpool:**
+
+— Isso é assustador em qualquer mundo.
+
+Ele começou a escrever. Issei voltou para a mesa com a sensação discreta de ter escolhido bem uma coisa pequena.
+
+Rias o viu sentar e perguntou do que os dois falavam. Ele explicou a sugestão. Ela riu, reconhecendo um pedaço da conversa com o Slayer sobre não precisar levar o inferno inteiro para dentro do bairro.
+
+Sirzechs chegou com o próprio prato e encontrou lugar entre Rias e Grayfia. Não pediu que a irmã retomasse o relato. Perguntou por qual carro deveria torcer, e recebeu três respostas ao mesmo tempo.
+
+Asia preferia o dos moradores. Koneko escolheu o azul. Xenovia defendeu um critério que misturava técnica, aparência e uma história que Issei afirmou estar mal contada.
+
+O debate foi ficando mais alto, perfeitamente desproporcional à importância do assunto.
+
+Slayer sentou perto de Price e começou a comer.
+
+Rias observou o grupo por alguns segundos. Ninguém precisava demonstrar que tinha esquecido o que ouvira. Também não precisava manter uma expressão solene para provar que levara a conversa a sério.
+
+Havia espaço para a preocupação e para o jantar.
+
+Ela entrou na discussão dos carros e, pela primeira vez naquela noite, levantou a voz apenas para que Issei a ouvisse por cima de Deadpool.
+
+O comandante percebeu que ela estava quieta e se aproximou do banco onde Rias sentara com Akeno.
+
+**Slayer:**
+
+— Vai assistir à final ou prefere ficar aqui?
+
+Rias olhou para os semáforos ainda apagados e para Issei, que ajudava Kiba a encontrar lugar para os outros.
+
+**Rias:**
+
+— Vou assistir.
+
+**Slayer:**
+
+— Então vem. Se o Wade começar a narrar a cadeira de novo, finge que não conhece nenhum de nós.
+
+Ela riu.
+
+O Slayer deu dois passos, mas Rias o chamou.
+
+**Rias:**
+
+— Obrigada por responder às perguntas.
+
+Ele virou o rosto.
+
+**Slayer:**
+
+— Vocês perguntaram para mim. Facilita bastante.
+
+**Rias:**
+
+— E por voltar.
+
+A frase mudou a expressão dele por um instante.
+
+O comandante olhou para a praça, para Price, para a fila da comida e para o homem mascarado que ainda tentava convencer alguém a patrocinar uma cadeira.
+
+**Slayer:**
+
+— Tenho bastante coisa para fazer aqui.
+
+Ele continuou andando. Rias o acompanhou.
+
+Mais tarde viriam a corrida final, o último brinde e a desmontagem que encerrariam o Evento Histórico Parte 3. Naquele momento, porém, os amigos ainda escolhiam onde sentar, Sirzechs ainda procurava um prato e as luzes da pista aguardavam o primeiro verde.
+
+Rias olhou para o céu uma vez.
+
+Depois sentou à mesa com os outros.
+
+<!-- fim do capítulo 90 -->
