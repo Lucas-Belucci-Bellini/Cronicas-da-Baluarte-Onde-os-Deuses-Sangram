@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 6.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 6.3
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -512,7 +512,16 @@ flowchart TD
  MAL9 --- NX8
  MAL9 --> TEM9[Grande Templo de Quartzo]
  TEM9 --- MOT9[Mothra: retorno confirmado cap 28]
- RI9 --- SH9[Shimo: libertada cap 29]
+ RI9 --- SH9[Shimo: libertada cap 29; guardiã territorial cap 31]
+ ZM9 --> PA9[Posto Avançado Alpha: nova denominação cap 32]
+ PA9 --- SL019[Slayer-01: construção iniciada; equivalência pendente]
+ PA9 --- KG9[Kong e Shimo: guardiões]
+ PA9 --> SCI9[Programa de 500 cientistas anunciado]
+ BN9 --> DOC9[Docas projetadas por Trapper e Ratchet]
+ BN9 --> SAL9[Salão Central e hangar: celebração caps 32 e 33]
+ SAL9 --> CEU9[Simulação de céu estrelado]
+ BN9 --- GE9
+ MAL9 --- MOT9
  TO6 --- GE9[Godzilla: forma evoluída, aliado autônomo]
  P259 --> PD9[Postos 24 e 25: destruídos cap 26]
  NX8 --- BN9[Base Nexus: nomenclatura a esclarecer]
@@ -637,7 +646,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 5.5
+## 14. Diagrama de comando das equipes — versão 5.6
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -755,7 +764,12 @@ flowchart TD
  BRAV6 --- PR26[Price: coordenação circunstancial cap 26]
  CHIEF9 --- AER9[Coordenação aérea circunstancial cap 27]
  IWI9 --- MOTC9[Mothra: aliada autônoma, retorno cap 28]
- S --- SHC9[Shimo: libertada, vínculo institucional não confirmado]
+ S --- SHC9[Shimo: guardiã territorial junto de Kong cap 31; sem patente formal]
+ SHC9 --- KG7
+ MOTC9 --- MALC9[Malenka: proteção de Mothra]
+ S --- GDC9[Godzilla: guardião do portal principal da Nexus]
+ B --- OPBV9[Optimus Bayverse: presença confirmada cap 33]
+ OPBV9 --- OPRO9[Optimus Despertar das Feras: recém-chegado, liderança de seu grupo; integração pendente]
  SF479 --- PR7
  B --> CHAR9[Equipes Charlie: segurança; comandante e membros pendentes]
  B --> SUPC9[Divisão de Superfície: comandante pendente]
@@ -1098,3 +1112,7 @@ Final cap 17, caps 18–23 e título cap 24. Skar King antagonista, Shimo criatu
 ### Arco 09 — quarta passagem (linhas 541–720)
 
 Caps 24–29 e parte cap 30. Godzilla derrota Tiamat, assume forma evoluída magenta e demonstra autocontrole para preservar habitantes da Baluarte cap 25. Kong e Godzilla cooperam sem subordinação permanente. Chief reconfirmado líder ALFA caps 26–27, Price coordena Bravo cap 26, Ford ausente sem evidência de mudança de cargo. Chief exerce coordenação aérea circunstancial cap 27; Charlie presente, comando desconhecido. Ilene, Bernie e Trapper acompanham Jia no templo; Ratchet e Trapper colaboram em tecnologia ficcional. Mothra retorna cap 28; Shimo libertada cap 29, sem vínculo institucional confirmado. Skar King derrotado, desfecho final pendente de leitura. Postos 24 e 25 destruídos cap 26, demais estados individuais desconhecidos. Malenka integrada à infraestrutura do Nexo; Base Nexus aparece como denominação cuja equivalência não foi explicitada. Slayer opera Jaeger pessoal não nomeado neste trecho, não presumir identidade com DIES IRAE. Para evento: retrospectiva cultural do retorno de Mothra, autonomia dos Titãs, reconhecimento das equipes científicas e reconstrução dos postos como tema histórico, sem presumir reconstrução concluída. Diagramas mestre 6.2 e comando 5.5. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 09 — quinta passagem e encerramento (linhas 721–fim)
+
+Final cap 30 e caps 31–33. Skar King derrotado definitivamente. Kong e Shimo guardiões do antigo Reino Inferior, Mothra protetora de Malenka, Godzilla guardião do portal principal da Base Nexus. Slayer-01 começa a ser construído cap 31; Zona Morta renomeada Posto Avançado Alpha cap 32, equivalência exata entre posto e território pendente. Programa internacional de presença permanente e 500 cientistas anunciado, sem confirmar implementação integral. Docas projetadas por Trapper e Ratchet. Cap 30 menciona todos os 25 postos apesar da destruição de 24 e 25; reconstrução não demonstrada. Caps 32–33 celebração no salão e hangar Nexus: música, gastronomia, céu estrelado simulado, Bernie entrevista 47, Chief e pilotos convivem com anciãos Iwi, Bumblebee efeitos luminosos, Optimus Bayverse explicitamente identificado. Slayer respeita descanso, prefere ficar afastado da festa. Trapper exagera histórias com humor; 47 reservado; Chief demonstra respeito intercultural. Precedente direto para evento dos 27 quarteirões, identidade entre eventos não confirmada. Propostas: gastronomia, iluminação, entrevistas, exposição histórica e intercâmbio cultural voluntário. Cap 33 introduz Optimus Prime Despertar das Feras e seu grupo de Autobots refugiados; não confundir com Bayverse, WFC ou TF Prime, integração e composição pendentes. Dois tiranos homônimos mencionados sem identificação. Consulta 901–1080 vazia; arco 09 concluído editorialmente. Diagramas mestre 6.3 e comando 5.6. Próximo arco 10. Nenhum original ou configuração Vercel alterado.
