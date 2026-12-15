@@ -186935,6 +186935,135 @@ Deadpool levantou a mão.
 
 O pátio riu. A reunião terminou com tarefas claras, responsáveis e um grupo de mensagens que Deadpool prometeu não transformar em canal de memes. A promessa durou até a primeira foto do Slayer segurando a placa nova.
 
+
+
+### Depois que as cadeiras foram guardadas
+
+Os moradores começaram a ir embora, mas uma senhora ficou perto da mesa, esperando a sala esvaziar. Trazia uma pasta azul e uma lista escrita à mão.
+
+**Rias:**
+
+— Quer falar com a gente?
+
+**Moradora:**
+
+— Quero saber quem vai estar aqui quando der problema. Não quando tiver festa. Quando a oficina quebrar alguma coisa, quando o portal assustar alguém, quando uma equipe chegar no meio da noite.
+
+Sona puxou uma cadeira. O Slayer não respondeu por ela; sentou também e esperou.
+
+**Moradora:**
+
+— Eu morei em lugares onde os donos diziam que iam cuidar de tudo. Depois sumiam e deixavam os vizinhos com a conta.
+
+**Slayer:**
+
+— Isso não vai ficar só na palavra.
+
+**Moradora:**
+
+— Como assim?
+
+**Slayer:**
+
+— A administração publica um plantão. Um responsável por turno. Reclamações ficam registradas. Resposta em até dois dias, salvo emergência.
+
+**Sona:**
+
+— Vou fazer um formulário simples e deixar uma cópia na clínica.
+
+**Price:**
+
+— A manutenção também divulga um contato direto.
+
+**Moradora:**
+
+— E se o problema for o senhor?
+
+O Slayer ficou quieto um momento.
+
+**Slayer:**
+
+— A reclamação vai para a Rias e para a Sona. Se for urgente, para o Price também.
+
+Rias olhou para ele, surpresa por aceitar um mecanismo de prestação de contas sem tentar controlar a interpretação.
+
+**Rias:**
+
+— Vamos colocar isso por escrito.
+
+A mulher entregou a lista. Tinha perguntas sobre barulho, iluminação, circulação de caminhões e privacidade. Nenhuma era absurda. O Slayer leu até o fim e deixou a pasta com Sona.
+
+### Uma ronda sem armadura
+
+Depois da reunião, Rias convidou o Slayer para caminhar pelo quarteirão. Ele foi sem capacete e sem escolta. A rua estava mais tranquila; algumas luzes ainda brilhavam nas janelas.
+
+**Rias:**
+
+— Você deixou as perguntas difíceis para o fim.
+
+**Slayer:**
+
+— Elas precisavam ser feitas.
+
+**Rias:**
+
+— Em outros lugares, as pessoas têm medo de perguntar.
+
+**Slayer:**
+
+— Então o problema começou antes da pergunta.
+
+Ela apontou para o caminhão que havia bloqueado a esquina pela manhã. Agora estava num pátio interno.
+
+**Rias:**
+
+— O bairro parece menos uma base quando vocês escutam quem mora aqui.
+
+**Slayer:**
+
+— Ainda é uma base.
+
+**Rias:**
+
+— Pode ser as duas coisas.
+
+Ele olhou para a placa discreta da entrada. Depois perguntou se Issei tinha gostado do jantar. Rias respondeu que sim, embora ele tivesse falado mais sobre a comida do que sobre a conversa.
+
+**Slayer:**
+
+— Ele fala quando está à vontade.
+
+**Rias:**
+
+— Você também.
+
+O Slayer não contestou. Ao voltarem ao pátio, a equipe já tinha apagado as luzes externas.
+
+### O quadro de plantão
+
+Na manhã seguinte, Sona colocou uma escala na entrada do refeitório. Price ficou no primeiro turno. Rias seria o contato dos moradores. O Slayer aparecia na linha de comando, mas não como único responsável.
+
+Deadpool leu a folha.
+
+**Deadpool:**
+
+— Não tem meu nome.
+
+**Sona:**
+
+— Você não é responsável por reclamações.
+
+**Deadpool:**
+
+— Elogios?
+
+**Price:**
+
+— Também não.
+
+Deadpool escreveu “não fui reconhecido” num formulário e entregou à Sona. Ela guardou no arquivo. A assembleia tinha aprovado o quadro, e a Baluarte recebeu sua primeira reclamação.
+
+
 <!-- fim do capítulo 63 -->
 
 ## Capítulo 64 — A rua da oficina
@@ -187063,6 +187192,103 @@ Ele saiu cantarolando. O Slayer acompanhou a porta com o olhar.
 
 — Então vamos explicar antes que ele descubra sozinho.
 
+
+
+### O carro que não podia sair
+
+Na tarde seguinte, a mecânica da CHARLIE organizou uma visita técnica para alguns moradores. O carro azul continuava no elevador, sem motor, e serviu de demonstração de como uma oficina segura trabalhava. Issei apareceu com Kiba e Saji; Rias veio com Sona.
+
+**Mecânica:**
+
+— Antes de qualquer ajuste, a gente confere suporte, bloqueio de roda e desligamento. Ninguém fica embaixo de um veículo sustentado só pelo elevador.
+
+**Issei:**
+
+— E se for só uma olhada rápida?
+
+**Mecânica:**
+
+— A gravidade não sabe que é rápida.
+
+O Slayer assistiu do lado de fora da área marcada. Apontou para uma trava escondida pela sombra. A mecânica mostrou a peça ao grupo e repetiu a sequência.
+
+**Slayer:**
+
+— Quando alguém apressa o procedimento, o próximo paga pelo erro.
+
+**Issei:**
+
+— Isso vale para treino também?
+
+**Slayer:**
+
+— Vale para tudo que envolve outra pessoa.
+
+### A disputa de ideias
+
+Saji queria que a oficina tivesse uma pequena área para personalização de veículos dos moradores. Sona perguntou quem pagaria as peças. A mecânica propôs oficinas abertas uma vez por semana, com material básico e supervisão.
+
+**Saji:**
+
+— Eu queria aprender, não só assistir.
+
+**Mecânica:**
+
+— Então começa com manutenção simples. Não vamos instalar um motor de outro mundo no seu primeiro dia.
+
+**Saji:**
+
+— Eu não ia pedir isso.
+
+Deadpool levantou a mão.
+
+**Deadpool:**
+
+— Eu ia.
+
+**Price:**
+
+— Por isso você não está na oficina.
+
+O grupo riu. Rias anotou a proposta para a assembleia. Sona deixou claro que a atividade só começaria com instrutor, lista de materiais e seguro. Não era uma recusa; era um caminho para fazer direito.
+
+### Uma chave emprestada
+
+Quando a visita terminou, a mecânica deu a Issei uma chave de roda velha, sem uso, para ele aprender a manusear. Ele tentou girá-la como se fosse uma espada. Kiba segurou seu pulso antes que atingisse uma prateleira.
+
+**Kiba:**
+
+— Ferramenta, não arma.
+
+**Issei:**
+
+— Eu sei.
+
+**Slayer:**
+
+— Agora sabe com prova.
+
+Issei devolveu a chave e pediu desculpas. A mecânica aceitou e mostrou como segurá-la. O Slayer permaneceu na oficina até todos saírem, depois ajudou a baixar a porta.
+
+**Mecânica:**
+
+— Você não precisa ficar até o fim de cada atividade.
+
+**Slayer:**
+
+— Eu sei.
+
+**Mecânica:**
+
+— Mas ficou.
+
+**Slayer:**
+
+— A equipe estava aqui.
+
+Ela assentiu. Para ele, isso explicava tudo.
+
+
 <!-- fim do capítulo 64 -->
 
 ## Capítulo 65 — Um portal com endereço
@@ -187182,6 +187408,73 @@ Deadpool apontou para o círculo agora apagado.
 **Deadpool:**
 
 — Então vou propor uma churrasqueira maior.
+
+
+
+### A primeira autorização
+
+Naquela noite, Rias enviou ao Sirzechs um pedido formal de visita pelo portal. Não era urgente. Queria testar o processo completo com alguém conhecido, para que os moradores entendessem as etapas antes de uma chegada maior.
+
+Shockwave mostrou o pedido no painel. Havia horário, destino, número de visitantes, responsável local e rota de saída. Sirzechs respondeu em poucos minutos, aprovando a janela e enviando a lista de nomes.
+
+**Sona:**
+
+— Agora falta a confirmação do comando daqui.
+
+**Slayer:**
+
+— Price?
+
+**Price:**
+
+— A rota está livre. Equipe de recepção pronta.
+
+**Slayer:**
+
+— Autorizado.
+
+O portal abriu apenas quando a plataforma estava vazia e o perímetro confirmado. Sirzechs e Grayfia atravessaram, receberam cartões temporários e seguiram com Rias até o pátio.
+
+**Sirzechs:**
+
+— Demorou menos do que uma reunião diplomática.
+
+**Sona:**
+
+— A reunião ainda vai acontecer. Só não precisa bloquear a porta.
+
+### O visitante pergunta
+
+Grayfia quis saber se a rota podia ser fechada de imediato. Shockwave mostrou o botão manual e o desligamento automático. Sirzechs perguntou quem podia acioná-lo.
+
+**Shockwave:**
+
+— Duas pessoas autorizadas. Em emergência, o comandante pode fechar sozinho.
+
+**Rias:**
+
+— E os visitantes?
+
+**Slayer:**
+
+— Não podem abrir nem reabrir. Podem avisar se houver problema.
+
+Sirzechs aprovou a regra. A visita durou pouco, mas serviu para testar cada etapa: abrir, receber, registrar, conduzir e fechar. Quando o portal se apagou, não houve faísca nem susto.
+
+**Issei:**
+
+— Foi bem normal.
+
+**Deadpool:**
+
+— Portais normais são subestimados.
+
+**Slayer:**
+
+— É esse o objetivo.
+
+Na plataforma, Sona colou o procedimento aprovado na parede. Ao lado, alguém escreveu: “Não entrar sem autorização”. A letra era de Deadpool, mas o aviso estava correto.
+
 
 <!-- fim do capítulo 65 -->
 
@@ -187335,6 +187628,87 @@ O Slayer dobrou o papel e guardou no bolso.
 
 Deadpool suspirou teatralmente. A preparação tinha começado. Ainda ninguém sabia o tamanho que ela tomaria.
 
+
+
+### O turno de Price
+
+Price abriu o refeitório antes do amanhecer. Tinha combinado de revisar a escala do bairro, mas encontrou o Slayer sentado sozinho, com o café e um relatório de manutenção aberto.
+
+**Price:**
+
+— Você está lendo o relatório ou tentando assustar os números?
+
+**Slayer:**
+
+— O setor de água precisa de uma peça.
+
+**Price:**
+
+— Isso podia esperar pelo turno da manhã.
+
+**Slayer:**
+
+— Já é manhã.
+
+Price puxou uma cadeira. Leu as anotações. A peça precisava vir de um depósito fora do bairro; o transporte estava marcado para depois do almoço.
+
+**Price:**
+
+— Vou confirmar o horário. Você vai comer.
+
+**Slayer:**
+
+— Depois.
+
+**Price:**
+
+— Agora. É uma ordem de quem está no turno.
+
+O Slayer ergueu o visor, avaliando se Price estava brincando. Price empurrou um prato até ele. O comandante pegou um pedaço de pão.
+
+**Slayer:**
+
+— Isso conta?
+
+**Price:**
+
+— Come mais dois e eu considero.
+
+### O quadro de tarefas
+
+No corredor, Rias ajudou Sona a organizar o quadro comunitário. Havia tarefas pequenas, como trocar lâmpadas e recolher materiais, e outras maiores, como verificar o sistema de água. Cada equipe podia se voluntariar sem deixar seus postos descobertos.
+
+**Rias:**
+
+— Eles fazem isso todos os dias?
+
+**Sona:**
+
+— Fazem porque alguém mora aqui. Se ninguém assumisse, o bairro seria só fachada.
+
+Deadpool apareceu com um cartão: “Responsável por testar sobremesas”. Sona o colocou na lista de tarefas domésticas e marcou três turnos de limpeza para ele.
+
+**Deadpool:**
+
+— Isso é perseguição.
+
+**Sona:**
+
+— É uma escala.
+
+O Slayer passou pelo quadro, viu o próprio nome marcado na manutenção da iluminação e não apagou. Rias percebeu.
+
+**Rias:**
+
+— Você vai mesmo ajudar?
+
+**Slayer:**
+
+— A equipe também mora aqui.
+
+Naquela noite, ele ajudou a trocar a luminária do pátio. O Soap segurou a escada, e o Ghost conferiu a fiação. Quando a luz acendeu, Deadpool declarou a tarefa concluída e tentou assinar o quadro. Sona o impediu.
+
+
 <!-- fim do capítulo 66 -->
 
 ## Capítulo 67 — A casa de Issei
@@ -187457,6 +187831,65 @@ Depois do jantar, Rias e Slayer ficaram no portão. Do outro lado, as luzes do p
 
 Ele olhou para a rua, para a casa de Issei, para as janelas acesas. Não respondeu, mas também não encerrou a conversa. Rias tomou isso como sinal de que ele continuaria pensando.
 
+
+
+### A tarde sem agenda
+
+Depois do jantar, Issei convidou os membros da Baluarte para uma partida de videogame. A Rias achou que poucos aceitariam. Em meia hora, Soap, Dante, Deadpool, Price e até o Hajime estavam na sala. O Slayer ficou perto da porta, observando.
+
+**Issei:**
+
+— Você vai jogar?
+
+**Slayer:**
+
+— Não conheço esse jogo.
+
+**Issei:**
+
+— Eu ensino.
+
+Ele sentou. Issei explicou os controles sem rir quando o Slayer segurou o controle ao contrário. Na primeira rodada, o comandante perdeu. Na segunda, ganhou sem dizer nada.
+
+**Deadpool:**
+
+— Temos um prodígio silencioso!
+
+**Slayer:**
+
+— Foi sorte.
+
+**Issei:**
+
+— Não foi. Você olhou o mapa antes de todo mundo.
+
+O Price apontou para a tela.
+
+**Price:**
+
+— Ele faz isso até jogando.
+
+A Rias ficou vendo a equipe discutir regras, provocar uns aos outros e negociar revanche. Não havia hierarquia naquela sala por alguns minutos. Só vizinhos tentando ganhar.
+
+### A visita do conselho
+
+Na manhã seguinte, Sona recebeu dois representantes dos moradores que queriam revisar os procedimentos de emergência. O Slayer participou da conversa e explicou quais áreas poderiam ser fechadas durante uma evacuação. Não prometeu que todos os riscos desapareceriam; mostrou onde os moradores encontrariam informação e ajuda.
+
+**Representante:**
+
+— Se a nave sair, quem fica?
+
+**Slayer:**
+
+— A equipe designada para o bairro. A nave não é o bairro inteiro.
+
+O representante anotou. Aquela resposta tranquilizou mais do que prometer uma presença impossível.
+
+### Uma lembrança simples
+
+Ao final do dia, o Issei deixou um pacote de jogos na sala comum. O Slayer o encontrou, leu o bilhete e guardou o pacote na prateleira. Não chamou ninguém. Mais tarde, quando Soap perguntou se teria revanche, o Slayer respondeu que sim.
+
+
 <!-- fim do capítulo 67 -->
 
 ## Capítulo 68 — O barulho atrás do muro
@@ -187558,6 +187991,61 @@ O caminhão foi levado para o depósito. Quando o portão fechou, um dos morador
 — Está. Desculpa pelo barulho.
 
 O morador aceitou e voltou para casa. O Slayer esperou a luz da janela apagar antes de seguir para o pátio.
+
+
+
+### O que havia na caixa
+
+De manhã, o inventário revelou que a caixa misteriosa continha refletores, tecido para bandeiras, cordões de luz e um projetor. Nenhum explosivo, equipamento militar ou dispositivo de portal. Deadpool insistiu que a caixa era “artisticamente suspeita”, o que não ajudou a equipe de segurança.
+
+**Price:**
+
+— Você podia ter colocado isso no manifesto.
+
+**Deadpool:**
+
+— Eu queria preservar a surpresa.
+
+**Slayer:**
+
+— Surpresa não é categoria de transporte.
+
+### Um pedido dos vizinhos
+
+Uma família pediu que as luzes do pátio fossem reduzidas depois das dez, porque o quarto das crianças dava para a praça. A equipe verificou o ângulo e instalou cobertura nos refletores. A oficina ajudou com as peças; os moradores acompanharam o teste.
+
+**Moradora:**
+
+— Agora dá para dormir.
+
+**Mecânica:**
+
+— Se ainda incomodar, chama a gente amanhã.
+
+O Slayer anotou o contato e pediu que o turno noturno conferisse as luzes na primeira semana.
+
+### A proposta de Deadpool
+
+Deadpool levou a ideia de um evento comunitário ao grupo: exposição de veículos, música, comida e visita guiada pelos setores. Dessa vez, entregou orçamento, horários, plano de limpeza e uma lista de pessoas responsáveis.
+
+**Rias:**
+
+— Está bem mais completo.
+
+**Deadpool:**
+
+— Eu tenho profundidade.
+
+**Price:**
+
+— Você também tem três páginas de ideias que não cabem no espaço.
+
+**Deadpool:**
+
+— A profundidade é grande.
+
+O Slayer leu o documento inteiro. Pediu para retirar uma atividade que bloquearia a passagem da clínica e aprovou a proposta para a assembleia. Deadpool aceitou a mudança sem protestar; o grupo percebeu que ele realmente queria fazer aquilo com os vizinhos, não apenas para eles.
+
 
 <!-- fim do capítulo 68 -->
 
@@ -187680,6 +188168,69 @@ Price viu a segunda folha escondida sob a primeira. Nela havia uma escala de mon
 — Ainda estou calculando.
 
 O Slayer tomou a folha e guardou junto ao mapa. O sorriso de Deadpool diminuiu, mas não desapareceu.
+
+
+
+### As nove visitas
+
+Rias e Sona organizaram um passeio pelos nove setores para os moradores. Cada equipe local apresentou sua área e explicou o que era público, o que era compartilhado e o que continuava restrito. O trajeto levou a manhã inteira.
+
+No Setor 4, a equipe médica mostrou a clínica e os contatos de emergência. No Setor 6, os pilotos apresentaram os veículos sem ligar os motores. No Setor 7, os alojamentos ainda estavam vazios, mas cada quarto tinha uma placa de uso e um regulamento simples.
+
+**Morador:**
+
+— Então esse espaço não é para guardar soldados?
+
+**Price:**
+
+— É para quem estiver em trânsito. Pode ser uma equipe, um convidado ou alguém que precise ficar alguns dias.
+
+**Rias:**
+
+— Desde que haja espaço e autorização.
+
+### O setor que ninguém conhecia
+
+O Setor 8 surpreendeu os visitantes. Tinha quadras, um salão multiuso e uma área silenciosa para estudo. Issei perguntou quem usava aquilo.
+
+**Hajime:**
+
+— Qualquer morador pode reservar. A equipe tem horários fixos para treinamento leve.
+
+**Issei:**
+
+— Tem biblioteca?
+
+**Sona:**
+
+— Uma pequena. Ainda estão catalogando os livros.
+
+**Deadpool:**
+
+— Tem quadrinhos também. Eu cuidei dessa parte.
+
+**Sona:**
+
+— Você trouxe uma caixa, não um catálogo.
+
+**Deadpool:**
+
+— Toda grande biblioteca começa com uma caixa.
+
+### O passeio termina
+
+Quando chegaram ao Setor 9, Shockwave explicou o sistema de portais. O grupo já conhecia o procedimento, mas ver a plataforma no fim do passeio ajudou a entender o conjunto: moradia, trabalho, lazer e transporte. Não eram nove bairros secretos; eram nove setores conectados.
+
+**Rias:**
+
+— Agora consigo imaginar como tudo se encaixa.
+
+**Slayer:**
+
+— E o que não encaixa, a gente corrige.
+
+O passeio terminou com almoço na praça. A equipe recebeu perguntas até o fim da tarde. O mapa deixou de ser um segredo e virou uma ferramenta comunitária.
+
 
 <!-- fim do capítulo 69 -->
 
@@ -187834,6 +188385,87 @@ Deadpool guardou o megafone.
 — Sem executar.
 
 Rias observou a frente da casa transformada numa praça que parecia pronta para receber metade de um mundo. Ainda não era o Evento Histórico Parte 3. Mas tudo ao redor parecia estar se preparando para que ele acontecesse.
+
+
+
+### Conferência final
+
+Antes da abertura oficial, Price reuniu todos os responsáveis para uma última inspeção. A clínica tinha a equipe escalada. As churrasqueiras tinham extintores e bancadas separadas. A oficina tinha seus horários. O acesso ao portal estava limitado e os semáforos tinham instruções visíveis.
+
+**Price:**
+
+— Algo fora do lugar?
+
+**Shockwave:**
+
+— A placa de “Rasshas” ainda não foi corrigida.
+
+**Slayer:**
+
+— Corrige antes que alguém pense que é uma ordem.
+
+**Deadpool:**
+
+— Tecnicamente, é uma referência histórica.
+
+**Rias:**
+
+— Tecnicamente, está escrito errado.
+
+A mecânica trocou o letreiro por “Pista de demonstração — velocidade controlada”. Deadpool guardou a placa antiga como lembrança.
+
+### A última conversa do dia
+
+Rias e Issei observaram a equipe montar as últimas mesas. O movimento era intenso, mas cada grupo sabia aonde ir. A Baluarte não estava escondendo o que fazia; estava construindo na frente de todos, setor por setor.
+
+**Issei:**
+
+— Eu achei que ia aparecer um bairro do nada.
+
+**Rias:**
+
+— Apareceu aos poucos. A gente só começou a notar agora.
+
+**Issei:**
+
+— E amanhã começa o evento.
+
+**Rias:**
+
+— Amanhã começa a festa. O evento histórico ainda depende deles.
+
+O Slayer chegou perto, sem capacete.
+
+**Slayer:**
+
+— Amanhã vocês são convidados. Não precisam trabalhar.
+
+**Rias:**
+
+— E se quisermos ajudar?
+
+**Slayer:**
+
+— A gente encontra uma tarefa. Mas primeiro vocês aproveitam.
+
+Issei sorriu. A Rias perguntou se o Slayer também conseguiria aproveitar.
+
+**Slayer:**
+
+— Vou tentar.
+
+Price, passando com uma caixa, ouviu.
+
+**Price:**
+
+— Já ouvi essa promessa.
+
+**Slayer:**
+
+— Amanhã você confere.
+
+A noite terminou com a praça pronta, as luzes apagadas e a equipe reunida para jantar. Do outro lado da rua, Issei viu Deadpool colar no portão uma pequena placa: “Amanhã. Tragam fome.”
+
 
 <!-- fim do capítulo 70 -->
 
