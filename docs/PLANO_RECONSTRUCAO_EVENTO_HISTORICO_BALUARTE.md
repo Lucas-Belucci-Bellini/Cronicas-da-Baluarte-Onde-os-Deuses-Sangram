@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 2.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 3.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -368,6 +368,8 @@ flowchart TD
  JP5 --> CIV5[Proteção civil e continuidade escolar]
  CIV5 --> UAC5[UAC: infraestrutura fictícia de proteção urbana]
  JP5 --> FIN5[Apoio financeiro aos jovens: cap 16]
+ JP5 --- FOW5[Agente William Fowler: contato governamental, cap 18]
+ CPR --> IAC5[Arquivos históricos do Conselho de Iacon: mencionados]
  TP --> NE5[Nemesis: nave Decepticon]
  TP --> UNI[Unicron: entidade ligada ao planeta]
  INST --> PAI[Shaun / Pai: autoridade observada]
@@ -435,7 +437,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 2.2
+## 14. Diagrama de comando das equipes — versão 2.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -472,6 +474,11 @@ flowchart TD
  AK4 --- AUT
  AK4 --> HB5[Hellbreaker: Slayer na cadeira de comando; capitão formal pendente]
  AK4 --> PEN5[Stacker Pentecost: coordenação dos pilotos de Jaegers]
+ B --> COORD5[Coordenação circunstancial no cap 19]
+ COORD5 --> PG5[Price e Ghost: liderança conjunta de missão]
+ COORD5 --> MGC5[Slayer, Chief, Dante e Vergil: liderança conjunta de missão]
+ COORD5 --> PR3[Três Optimus: comandantes identificados]
+ COORD5 --> MAG5[Saber, Shirou, Rin e Archer: apoio mágico]
  AK4 --> LOG5[Price e V: logística dos hangares]
  AUT --> WFC5[Autobots WFC: grupo distinto]
  WFC5 --> OP5[Optimus Prime WFC: líder]
@@ -482,6 +489,8 @@ flowchart TD
  PRIME5 --> ARC5[Arcee: liderança circunstancial no cap 9]
  PRIME5 --> BEE5[Bumblebee TF Prime]
  PRIME5 --> BUL5[Bulkhead TF Prime]
+ PRIME5 --> RTP5[Ratchet TF Prime: especialista]
+ PRIME5 --- FOWC5[William Fowler: interlocutor governamental]
  ARC5 --- JACK5[Jack Darby: protegido]
  BEE5 --- RAF5[Rafael Esquivel: protegido]
  BUL5 --- MIKO5[Miko Nakadai: protegida]
@@ -494,6 +503,8 @@ flowchart TD
  DEC5 --- DECP5[Decepticons TF Prime: grupo distinto]
  DECP5 --> MGP5[Megatron TF Prime: líder]
  DECP5 --> SSP5[Starscream TF Prime: subordinado]
+ DECP5 --> BD5[Breakdown]
+ DECP5 --> KO5[Knock Out]
  B --- DEC5[Decepticons WFC: organização externa]
  DEC5 --> SS5[Starscream: afastado do comando no cap 5]
  DEC5 --> MG5[Megatron WFC: reassume liderança no cap 5]
@@ -577,3 +588,7 @@ Final do capítulo 10, capítulos 11–13 e abertura do 14. Hellbreaker descrita
 ### Arco 05 — quinta passagem (linhas 721–900)
 
 Final do capítulo 14, capítulos 15–16 e parte do 17. Jasper recebe infraestrutura fictícia de proteção urbana com colaboração UAC. Optimus TF Prime e Bayverse questionam decisões do Slayer no cap 15, evidenciando autonomia ética e institucional. V mantém função tecnológica, Luthor exerce coordenação científica junto aos Decepticons. Slayer chama os três jovens de força de suporte no cap 16; não há hierarquia formal ou cargo permanente confirmado. Transferências de 250 milhões mencionadas para Raf e Miko, moeda não especificada; não extrapolar para orçamento do evento. Para o planejamento, preservar escola, autonomia civil, convivência familiar, divergências entre líderes e transparência financeira; não reproduzir detalhes operacionais de violência, vigilância ou ocultação. Diagramas mestre 2.9 e comando 2.2. Próxima linha 901. Nota de fluxo: usuário informou que a pausa de builds Vercel é intencional para evitar acúmulo de deployments; nenhuma configuração de deploy alterada. Nenhum original alterado.
+
+### Arco 05 — sexta passagem (linhas 901–1080)
+
+Final do capítulo 17, capítulos 18–19 e parte do 20. William Fowler chega a Jasper como interlocutor governamental, sem ingresso confirmado na Baluarte. Ratchet TF Prime identificado; Breakdown e Knock Out aparecem com Luthor, que busca arquivos de Iacon segundo interpretação de Optimus. Capítulo 19 explicita lideranças circunstanciais de Price e Ghost, Slayer/Chief/Dante/Vergil, três Optimus como comandantes e Saber/Shirou/Rin/Archer como apoio mágico. Não converter atribuições de missão em cargos permanentes nem registrar procedimentos operacionais. Jovens continuam associados à força de suporte, sem hierarquia permanente confirmada. Optimus TF Prime valoriza união, Fowler reage com surpresa e cobrança institucional, Jack demonstra autocontrole. Para evento: recepção diplomática, arquivo histórico de Cybertron, reconhecimento de especialistas e representação independente dos líderes. Divergência: capítulo 19 menciona três Jaegers, mas nomeia apenas Gipsy Avenger e Striker Eureka neste trecho; terceiro não identificado. Diagramas mestre 3.0 e comando 2.3. Próxima linha 1081. Nenhum original ou configuração Vercel alterado.
