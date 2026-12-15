@@ -194,3 +194,15 @@ Consultadas as linhas iniciais 1–230 e finais 1100–fim, complementando as pa
 Síntese para o evento: o gigantismo da Baluarte tem raízes na cooperação, no pertencimento e na transformação duradoura de lugares. Os 27 quarteirões devem representar uma celebração dessa identidade, com consequências narrativas além da festa. A chegada de aliados, os contrastes de expectativas e a passagem do espetáculo público para conversas pessoais são recursos centrais do arco. Não confundir o Portal Sombra de Jin-Woo com os portais propostos para Infinity e Terra Oca.
 
 Estado: revisão editorial dos 23 capítulos do arco 01 concluída em passagens sucessivas; não constitui auditoria literal de cada linha, devido ao truncamento de algumas respostas anteriores. Próximo arco: 02. Nenhum arquivo original alterado.
+
+## 11. Diário de leitura — Arco 02: A Lenda dos Cinco
+
+### Primeira passagem — linhas 1–180, capítulos 1–4 (início)
+
+- A PPDC mantém o Drift duplo como padrão por decisão de segurança, apesar da tecnologia de pilotagem individual de Slayer. A Baluarte não emprega automaticamente toda tecnologia disponível.
+- Os cinco Jaegers originais (DEUS IRAE, Gipsy Danger, Striker Eureka, Cherno Alpha e Crimson Typhoon) são máquinas pessoais dos Guardiões Imortais; Pentecost proíbe sua substituição por novos pilotos. O Gipsy Avenger pertence à nova geração e não deve ser confundido com o Avenger de GTA Online.
+- Jake representa o conflito entre legado e independência; Amara, a inventividade da nova geração; Mako ocupa posição de alto comando e Raleigh atua na formação dos pilotos.
+- Aplicação ao evento: incluir uma homenagem aos cinco originais, reencontros entre gerações e diálogos que revelem a história dos veículos, sem reduzir o elenco a espectadores. A exposição pode ter valor afetivo além do espetáculo.
+- Continuidade a verificar: o título do capítulo 1 indica dez anos, mas seu texto menciona cinco anos desde o fechamento da Fenda; o capítulo 2 indica dez. Registrar a divergência sem corrigir o original nem fixar uma data arbitrária.
+
+Estado: arco 02 iniciado, leitura parcial até a linha 180. Arco 01 revisado editorialmente. Próxima leitura: linha 181 em diante. Somente este documento foi alterado.
