@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 6.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 6.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -520,7 +520,12 @@ flowchart TD
  TO6 --> SOM10[Setor Sombrio]
  TO6 --> COR10[Grande Cordilheira de Obsidiana]
  SOM10 --- NK10[Nova Kaon: complexo Decepticon independente, destruído cap 12]
- IMP10 --> MF10[Mosteiros-fortaleza: construção ordenada cap 13]
+ IMP10 --> MF10[Mosteiros-fortaleza: estabelecidos cap 23]
+ B --> PF10[Porta de Ferro: estaleiro orbital cap 23]
+ PF10 --> PO10[Portal de Ouro e Aço: entrada oficial Terra Oca]
+ PO10 --- TO6
+ PF10 --> FF10[Frota Fantasma: naves imperiais e fragatas Baluarte]
+ PF10 --- IMP10
  PD10 --- EST10[Conexão imperial estabilizada cap 13]
  TO6 --> SF10[Setor Fantasma]
  SF10 --- CC10[Coroa do Caído: complexo Decepticon independente]
@@ -659,7 +664,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 5.8
+## 14. Diagrama de comando das equipes — versão 5.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -788,7 +793,16 @@ flowchart TD
  CHIEF9 --- TIT10
  FALL10[The Fallen: autoridade reconhecida por Megatron Bayverse] --- MB10[Megatron Bayverse: líder Decepticon]
  MB10 --- ST10[Starscream: general]
- MB10 --- SW10[Shockwave: especialista científico]
+ MB10 --- SW10[Shockwave: antigo especialista Decepticon]
+ SW10 --> SWL10[Magos Logístico: colaboração supervisionada cap 23]
+ MEC10 --- SWL10
+ S --- SWL10
+ S --- PFC10[Porta de Ferro: supervisão geral; comandante permanente pendente]
+ PFC10 --- SWL10
+ EMP10 --- CAD10[8º de Cadia: contingente imperial aliado; comandante desconhecido]
+ EMP10 --- PRIN10[Princeps Magnificat Bellum: nome desconhecido]
+ AL6 --- TF1810[Price, Ghost, Soap e Gaz: atuação conjunta cap 18; transferência permanente não demonstrada]
+ CHIEF9 --- INF10[Liderança circunstancial da infantaria cap 18]
  EMP10 --> GUI10[Roboute Guilliman: Primarca dos Ultramarines]
  GUI10 --> UL10[Ultramarines]
  UL10 --> TIT10[Capitão Titus: comando de sua unidade]
@@ -1154,3 +1168,7 @@ Caps 1–7 e parte do 8. Nova Kaon é complexo Decepticon independente no Setor 
 ### Arco 10 — segunda passagem (linhas 181–360)
 
 Final cap 8 e caps 9–16. Megatron Bayverse abandona Beasts; Beasts morre definitivamente cap 12, apesar de desfecho aparentemente antecipado cap 11. Nova Kaon destruída cap 12. Chief e Titus exercem liderança conjunta circunstancial cap 9; ALFA, BRAVO e CHARLIE presentes, participação aérea Charlie cap 10, comandante permanente desconhecido. Guilliman e Slayer demonstram confiança e cooperação cap 11. Imperador decreta estada duradoura cap 13; Guilliman ordena a Titus preparação de guarnições e mosteiros-fortaleza, conclusão não demonstrada. Conexão dimensional imperial estabilizada. Não inferir anexação política ou subordinação permanente de todo Imperium. The Fallen reconhecido como mestre por Megatron Bayverse cap 14; Starscream general, Shockwave especialista científico cap 16, variante não explicitada. Setor Fantasma, Coroa do Caído e Ceifadora Solar são locais e estruturas ficcionais independentes da Baluarte. Para evento: representação diplomática imperial, história da cooperação, distinção de hierarquias e reconhecimento das equipes. Diagramas mestre 6.5 e comando 5.8. Próxima linha 361. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — terceira passagem (linhas 361–540)
+
+Caps 17–23 e título cap 24. Princeps do Magnificat Bellum mencionado sem nome. Chief lidera infantaria circunstancialmente cap 18, Titus mantém unidade Ultramarines. Price, Ghost, Soap e Gaz atuam com ALFA cap 18; não presumir transferência permanente da 141 ou Bravo. Fisher e 47 identificados com Bravo cap 17. 8º de Cadia presente como contingente imperial, comandante desconhecido, não presumir subordinação aos Ultramarines. Godzilla, Kong e Shimo cooperam autonomamente. Dante mantém humor e Kratos comportamento direto cap 20. The Fallen morre cap 22, Megatron Bayverse sobrevive e permanece sob custódia cap 23. Desmonte da Ceifadora iniciado cap 22, conclusão integral pendente. Shockwave rende-se e recebe função de Magos Logístico sob supervisão Mechanicus cap 23; variante e relação com Shockwaves anteriores pendentes. Porta de Ferro construída em órbita sob supervisão Shockwave e Slayer; Portal de Ouro e Aço entrada oficial Terra Oca; Frota Fantasma reúne naves imperiais e fragatas Baluarte, propriedade individual e comandante permanente desconhecidos. Mosteiros-fortaleza e guarnições imperiais permanentes confirmados cap 23, sem presumir anexação política. Para evento: exposição histórica da estação, engenharia ficcional, cooperação institucional; acesso público e conexão específica aos 27 quarteirões permanecem propostas. Diagramas mestre 6.6 e comando 5.9. Próxima linha 541. Nenhum original ou configuração Vercel alterado.
