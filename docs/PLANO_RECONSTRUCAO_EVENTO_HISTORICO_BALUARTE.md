@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 2.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 2.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -366,6 +366,8 @@ flowchart TD
  JP5 --> HJ5[Hangar de Jaegers e alojamentos]
  JP5 --- HB
  JP5 --> CIV5[Proteção civil e continuidade escolar]
+ CIV5 --> UAC5[UAC: infraestrutura fictícia de proteção urbana]
+ JP5 --> FIN5[Apoio financeiro aos jovens: cap 16]
  TP --> NE5[Nemesis: nave Decepticon]
  TP --> UNI[Unicron: entidade ligada ao planeta]
  INST --> PAI[Shaun / Pai: autoridade observada]
@@ -433,7 +435,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 2.1
+## 14. Diagrama de comando das equipes — versão 2.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -484,6 +486,10 @@ flowchart TD
  BEE5 --- RAF5[Rafael Esquivel: protegido]
  BUL5 --- MIKO5[Miko Nakadai: protegida]
  PRIME5 --- TBP5[Task Force Bastion: cooperação na proteção civil]
+ TBP5 --- SUP5[Força de suporte: jovens mencionados no cap 16; estrutura formal indefinida]
+ SUP5 --- JACK5
+ SUP5 --- RAF5
+ SUP5 --- MIKO5
  PRIME5 --> CLI5[Cliffjumper: falecido]
  DEC5 --- DECP5[Decepticons TF Prime: grupo distinto]
  DECP5 --> MGP5[Megatron TF Prime: líder]
@@ -567,3 +573,7 @@ Final do capítulo 7, capítulos 8–9 e parte do 10. Fortaleza de Jasper estabe
 ### Arco 05 — quarta passagem (linhas 541–720)
 
 Final do capítulo 10, capítulos 11–13 e abertura do 14. Hellbreaker descrita ancorada na base de Jasper; hangar abriga DEUS IRAE e outros Jaegers, com alojamentos. Equipe Prime e Bastion cooperam na proteção dos jovens civis: Arcee acompanha Jack Darby, Bumblebee acompanha Rafael Esquivel, Bulkhead acompanha Miko Nakadai. Não são cargos de comando nem ingresso formal dos jovens em equipes. Escola permanece prioridade expressa no capítulo 13. Optimus Bayverse coordena uma ação conjunta sem substituir a liderança institucional do Optimus TF Prime. Miko expansiva e curiosa, Raf interessado em tecnologia, Jack cauteloso; Dante usa humor e Vergil mantém postura séria. Protocolo de Espelhamento Dimensional citado como iniciativa ficcional de proteção familiar, sem detalhamento operacional. Para evento: espaços familiares, visitas educativas supervisionadas, exposição de Jaegers e respeito à rotina e autonomia dos civis. A administração permanente de Jasper e o capitão formal da Hellbreaker seguem pendentes. Diagramas mestre 2.8 e comando 2.1. Próxima linha 721. Nenhum original alterado.
+
+### Arco 05 — quinta passagem (linhas 721–900)
+
+Final do capítulo 14, capítulos 15–16 e parte do 17. Jasper recebe infraestrutura fictícia de proteção urbana com colaboração UAC. Optimus TF Prime e Bayverse questionam decisões do Slayer no cap 15, evidenciando autonomia ética e institucional. V mantém função tecnológica, Luthor exerce coordenação científica junto aos Decepticons. Slayer chama os três jovens de força de suporte no cap 16; não há hierarquia formal ou cargo permanente confirmado. Transferências de 250 milhões mencionadas para Raf e Miko, moeda não especificada; não extrapolar para orçamento do evento. Para o planejamento, preservar escola, autonomia civil, convivência familiar, divergências entre líderes e transparência financeira; não reproduzir detalhes operacionais de violência, vigilância ou ocultação. Diagramas mestre 2.9 e comando 2.2. Próxima linha 901. Nota de fluxo: usuário informou que a pausa de builds Vercel é intencional para evitar acúmulo de deployments; nenhuma configuração de deploy alterada. Nenhum original alterado.
