@@ -40494,6 +40494,79 @@ Rias e Sona conduziram os convidados pelo pátio, pela oficina e pelas áreas co
 
 Ela sorriu. O Slayer enfim admitira.
 
+
+
+### A entrada da Baluarte
+
+A abertura oficial não foi feita com um discurso. O Price queria uma lista de segurança, Rias tinha preparado uma fala curta e Deadpool insistia que precisava de fumaça colorida. O Slayer resolveu a discussão abrindo o portão e cumprimentando os primeiros moradores pelo nome.
+
+A equipe foi se espalhando pelo espaço. ALFA e BRAVO cuidavam das entradas; CHARLIE orientava os visitantes na oficina; DELTA e ECHO ajudavam a cozinha; FOXTROTT e GOLF conferiam as rotas; HOTEL e INDIA acompanhavam as famílias; JULIETT, KILO e MIKE organizavam os transportes. Os Autobots ficaram na praça e os gigantes da Terra Oca receberam os convidados perto do gramado.
+
+**Deadpool:**
+
+— Isso é a entrada mais organizada que já vi. Estou emocionado e um pouco preocupado.
+
+**Price:**
+
+— Você pode ficar emocionado em silêncio.
+
+**Deadpool:**
+
+— Posso tentar.
+
+### O primeiro brinde
+
+A equipe de cozinha ofereceu sucos, água e refrigerantes junto às bebidas destinadas apenas aos adultos. Sirzechs levantou um copo de suco e propôs um brinde aos vizinhos. O Slayer aceitou o copo que Rias lhe entregou.
+
+**Sirzechs:**
+
+— Às pessoas que abriram a porta para nós.
+
+**Rias:**
+
+— E às que atravessaram a rua para vir.
+
+O Slayer ergueu o copo.
+
+**Slayer:**
+
+— Aos que ajudam a manter o lugar de pé.
+
+Os aplausos vieram sem comando. Deadpool começou a bater palmas acima da cabeça e logo foi acompanhado pelo Soap. Kratos não aplaudiu, mas ficou ao lado da mesa até o brinde terminar.
+
+### A primeira mesa compartilhada
+
+No pátio, Rias sentou com Issei, Sona e alguns moradores. Price se juntou depois de terminar a ronda. O Slayer apareceu com dois pratos e deixou um na frente de Kratos.
+
+**Kratos:**
+
+— Não pedi.
+
+**Slayer:**
+
+— Eu sei.
+
+Kratos aceitou. Asia trouxe legumes assados e ocupou a cadeira ao lado dele. Deadpool tentou sentar entre os dois, mas Asia apontou outra cadeira.
+
+**Asia:**
+
+— Você pode sentar ali.
+
+**Deadpool:**
+
+— Fui direcionado com muita gentileza.
+
+**Kratos:**
+
+— Sente.
+
+**Deadpool:**
+
+— Direto e gentil também. Que mesa acolhedora.
+
+A refeição foi o primeiro momento em que o bairro pareceu pertencer a todos os presentes. O evento tinha começado sem que ninguém precisasse ser empurrado para o centro da festa.
+
+
 <!-- fim do capítulo 71 -->
 
 ## Capítulo 72 — A rua começa a dançar
@@ -40568,6 +40641,79 @@ A praça ficou cheia, mas as ruas residenciais continuaram livres. Os semáforos
 
 Ela riu e voltou para a praça. O evento ainda tinha oito dias.
 
+
+
+### A música atravessa a praça
+
+O segundo dia começou com uma banda do Submundo dividindo o palco com músicos da Terra. O primeiro ensaio terminou em desacordo sobre o ritmo. Bumblebee resolveu o problema misturando os dois estilos e deixou a praça inteira tentando acompanhar.
+
+**Bumblebee:**
+
+— Eu chamo isso de diplomacia musical.
+
+**Optimus:**
+
+— Você chamou de remix há cinco minutos.
+
+**Bumblebee:**
+
+— Diplomacia com baixo.
+
+Rias dançou com Issei. Kiba chamou Sona. Koneko ficou perto das mesas até uma criança pedir que ela ensinasse um passo. Ela ensinou dois, e depois fingiu que não estava se divertindo.
+
+### Price na pista
+
+Price tentou sair pela lateral do palco para voltar à ronda. Soap o alcançou e colocou um copo de água na mão dele.
+
+**Soap:**
+
+— O comandante mandou aproveitar.
+
+**Price:**
+
+— O comandante está dançando?
+
+**Soap:**
+
+— Está tentando.
+
+Price olhou para o centro da praça. O Slayer acompanhava Rias numa dança simples, contando os passos como se estivesse aprendendo uma sequência de combate. Ela ria, sem zombar dele.
+
+**Price:**
+
+— Um minuto.
+
+Soap puxou o capitão para a pista. O Ghost ficou na borda, braços cruzados. Deadpool colocou uma flor artificial no colete dele e foi embora antes de ser alcançado.
+
+### Um intervalo de verdade
+
+No meio da tarde, o evento fez uma pausa de uma hora. As cozinhas fecharam, a música parou e os moradores puderam descansar. A Baluarte manteve água e sombra disponíveis, e o portal ficou fechado até o próximo horário de chegada.
+
+**Rias:**
+
+— Vocês planejaram até a pausa.
+
+**Price:**
+
+— Foi a Sona.
+
+**Sona:**
+
+— Festa também precisa de intervalos.
+
+Deadpool dormiu numa cadeira por quinze minutos, com o microfone no colo. Quando acordou, jurou que estava “fazendo presença contemplativa”. O Slayer levou uma bandeja até os trabalhadores que tinham ficado atrás do palco. Ninguém viu, exceto o Issei.
+
+**Issei:**
+
+— Você podia aproveitar também.
+
+**Slayer:**
+
+— Estou aproveitando.
+
+Issei percebeu que aquela resposta era verdadeira.
+
+
 <!-- fim do capítulo 72 -->
 
 ## Capítulo 73 — A oficina ganha plateia
@@ -40640,6 +40786,79 @@ Slayer acompanhou a equipe e ouviu o relatório completo. Quando confirmaram que
 
 Issei assentiu. Depois voltou à praça com Rias e os outros. Naquela noite, o palco recebeu músicos do Submundo e da Terra. A mistura ficou estranha por uma canção e perfeita na seguinte.
 
+
+
+### A competição que não era corrida
+
+No terceiro dia, a oficina organizou demonstrações em sequência. Cada equipe apresentaria uma modificação útil: suspensão para terrenos difíceis, motores mais silenciosos, sistemas de iluminação e adaptação para transporte de carga. A plateia votaria no projeto mais criativo, não no mais rápido.
+
+Deadpool tentou transformar a votação num campeonato. Sona entregou a ele uma prancheta e o nomeou responsável por contar os votos.
+
+**Deadpool:**
+
+— Isso é uma punição disfarçada de confiança.
+
+**Sona:**
+
+— É uma responsabilidade.
+
+**Deadpool:**
+
+— Pior ainda.
+
+### Issei aprende na oficina
+
+A mecânica da CHARLIE mostrou a Issei como trocar uma roda num veículo de exposição. Kiba e Saji acompanharam. Issei se atrapalhou com a chave, mas perguntou antes de forçar a peça.
+
+**Mecânica:**
+
+— Boa pergunta. Se estivesse preso, a gente usaria outra ferramenta.
+
+**Issei:**
+
+— Eu achei que precisava fazer força.
+
+**Slayer:**
+
+— Força sem entender o problema só muda o problema de lugar.
+
+**Issei:**
+
+— Você fala isso como se já tivesse quebrado alguma coisa.
+
+O Slayer olhou para a ferramenta na mão dele.
+
+**Slayer:**
+
+— Já.
+
+O Issei esperou uma história. O Slayer não contou, mas ficou para assistir à troca até o fim.
+
+### O carro vencedor
+
+A votação escolheu um veículo de carga compacto construído para ajudar nas entregas do bairro. A mecânica ficou surpresa; esperava que os jovens votassem no carro azul mais chamativo.
+
+**Saji:**
+
+— O azul era bonito. Esse resolve um problema.
+
+**Mecânica:**
+
+— Então vocês entenderam a oficina.
+
+Deadpool anunciou o resultado com solenidade exagerada e entregou ao grupo vencedor uma chave inglesa dourada de plástico. A plateia riu, e o prêmio ficou pendurado na oficina como troféu.
+
+### Uma volta de demonstração
+
+A pista fechada recebeu uma única volta em baixa velocidade, com o veículo de carga levando caixas de comida até a praça. As crianças acompanharam atrás das barreiras, e o Optimus caminhou ao lado para que todos vissem a escala do projeto.
+
+**Optimus:**
+
+— Um bom veículo não precisa ser o mais rápido. Precisa levar aquilo que importa até quem precisa.
+
+A frase virou o lema improvisado da oficina. Deadpool mandou imprimir num adesivo e colou na própria máscara.
+
+
 <!-- fim do capítulo 73 -->
 
 ## Capítulo 74 — O bairro acorda
@@ -40693,6 +40912,65 @@ Issei assistiu ao lado de Rias e perguntou se poderia fazer uma volta como passa
 — Entendido.
 
 Rias também embarcou. A volta foi curta, segura e ainda assim barulhenta o bastante para fazer Deadpool narrar como se fosse uma final de campeonato. Quando voltaram, Issei ria; Rias fingia que não tinha gostado.
+
+
+
+### A festa das famílias
+
+O quarto dia foi dedicado às famílias do bairro. As crianças receberam mapas ilustrados dos setores, com desenhos em vez de códigos. A equipe de saúde ofereceu uma visita guiada à clínica, e o Optimus mostrou como funcionava a área de abrigo.
+
+Rias acompanhou um grupo de crianças. O Slayer ficou na praça, onde uma menina perguntou se poderia conhecer os soldados.
+
+**Slayer:**
+
+— Pode, se eles também quiserem.
+
+**Criança:**
+
+— Eles são seus amigos?
+
+**Slayer:**
+
+— São minha equipe. E meus amigos.
+
+Ela perguntou qual era a diferença. O Slayer chamou Price, que explicou que às vezes as duas coisas eram a mesma coisa e às vezes não.
+
+### O mapa de lembranças
+
+Rias organizou uma mesa onde os visitantes podiam marcar de onde tinham vindo. No fim do dia, o mapa estava cheio de pontos: Terra, Submundo, Terra Oca e lugares que ninguém sabia pronunciar. O Issei tentou escrever o nome de cada mundo corretamente.
+
+**Sona:**
+
+— Você não precisa memorizar todos.
+
+**Issei:**
+
+— Quero lembrar de quem veio.
+
+O Slayer ouviu e ajudou a escrever três nomes que Issei não conhecia. Falou com cada visitante para confirmar a pronúncia.
+
+### A história de Kratos
+
+À noite, a equipe abriu espaço para histórias sem combate. Kratos contou sobre aprender a viver com a família depois de uma vida inteira de guerra. Não explicou tudo, mas falou do silêncio em casa e de como seus filhos tinham ensinado que ficar também era uma escolha.
+
+Asia ouviu perto da mesa. O Slayer não desviou o olhar.
+
+**Kratos:**
+
+— Força serve para proteger. Mas não ensina como permanecer.
+
+O salão ficou quieto. Então uma criança perguntou se ele sabia fazer panquecas. Kratos respondeu que não. Soap prometeu ensinar no dia seguinte.
+
+**Kratos:**
+
+— Não preciso aprender.
+
+**Asia:**
+
+— Pode aprender mesmo assim.
+
+Kratos não recusou de novo.
+
 
 <!-- fim do capítulo 74 -->
 
@@ -40761,6 +41039,75 @@ O Slayer ficou no fundo, conversando com moradores. Uma criança perguntou se el
 — Eu continuo sendo eu.
 
 A criança assentiu como se aquela fosse uma resposta importante. O evento crescia, mas ainda parecia um encontro de pessoas, não uma operação.
+
+
+
+### O palco aberto
+
+No quinto dia, Deadpool abriu o palco para quem quisesse participar. Não havia teste nem inscrição complicada. Os moradores apresentaram música, truques, histórias e uma peça curta sobre a primeira semana dos vizinhos da Infinity. O Slayer foi representado por um ator que falava muito mais do que ele.
+
+**Slayer:**
+
+— Eu não falo assim.
+
+**Rias:**
+
+— Na peça, você fala até demais.
+
+**Deadpool:**
+
+— É uma interpretação livre.
+
+### A equipe também sobe
+
+Soap tocou guitarra com o Bumblebee. Dante fez um número de cartas que terminou com o baralho inteiro dentro do chapéu do Ghost. Price leu uma história curta que inventou para uma criança sobre um capitão que se perdeu no caminho da cozinha.
+
+Quando chamaram o Slayer, ele recusou. Issei não insistiu. Minutos depois, o comandante subiu ao palco apenas para agradecer aos moradores e às equipes pelo trabalho.
+
+**Slayer:**
+
+— Eu costumo falar quando há um problema. Hoje não há. Então só vou dizer que gostei de ver vocês aqui.
+
+Ele desceu antes dos aplausos terminarem. Deadpool não fez piada.
+
+### A oficina responde
+
+Depois do palco, a CHARLIE exibiu projetos dos moradores. Saji apresentou uma caixa de ferramentas organizada por cor; Kiba ajudou uma criança a explicar um carrinho elétrico simples. O veículo percorreu a pista devagar, e todos comemoraram como se tivesse vencido uma corrida.
+
+**Mecânica:**
+
+— Isso é tunagem também. Você muda algo para o veículo funcionar melhor para quem vai usar.
+
+**Issei:**
+
+— Então não é só deixar mais rápido.
+
+**Mecânica:**
+
+— Nunca foi.
+
+### O fim da noite
+
+O público ficou mais tempo do que nos dias anteriores, mas a música encerrou no horário combinado. O Slayer caminhou com Rias até o portão.
+
+**Rias:**
+
+— Você falou no palco.
+
+**Slayer:**
+
+— Falei.
+
+**Rias:**
+
+— E gostou.
+
+**Slayer:**
+
+— Gostei.
+
+Ela sorriu, satisfeita por não precisar arrancar a resposta dele. Atrás deles, a praça era limpa pelos próprios participantes. O evento continuava no dia seguinte.
+
 
 <!-- fim do capítulo 75 -->
 
