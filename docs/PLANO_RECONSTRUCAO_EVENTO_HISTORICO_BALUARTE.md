@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 6.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 6.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -533,6 +533,12 @@ flowchart TD
  CM10 --> PAT10[Pátio dos Titãs e Jaegers]
  PAT10 --- DE10[DEUS IRAE: Jaeger pessoal Slayer]
  CM10 --> ES10[Estaleiro de Shimo]
+ TO6 --> VG10[Vale glacial: repouso de Shimo e instalação científica]
+ VG10 --- SH9
+ TO6 --> REF10[Comunidades de refugiados: existência declarada na entrevista]
+ TO6 --> ECO10[Florestas e fauna preservadas: observação parcial]
+ ZM9 --- SP10[Setor Proibido: antigo domínio de Skar King]
+ TO6 --> TRU10[Torres rúnicas: estabilização sobrenatural declarada]
  CM10 --> FK10[Forja de Kratos]
  CM10 --> OV10[Olho de Vidro: monitoramento ficcional]
  IMP10 --- MO10[Manto de Ouro: proteção sobrenatural]
@@ -676,7 +682,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 6.0
+## 14. Diagrama de comando das equipes — versão 6.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -802,6 +808,10 @@ flowchart TD
  OPBV9 --- OPRO9[Optimus Despertar das Feras: recém-chegado, liderança de seu grupo; integração pendente]
  S --- EMP10[Imperador da Humanidade: cooperação institucional e estada duradoura decretada cap 13]
  CHAR9 --- CA10[Participação aérea confirmada cap 10; comando pendente]
+ CHAR9 --> LOGC10[Transporte, mobilização e suprimentos: entrevista cap 28]
+ CHAR9 --- PR7
+ IWI9 --- CONI10[Iwi: consultores e guardiões espirituais, segundo Slayer]
+ CV10 --- ENT10[Entrevista: Slayer, Optimus, Imperador, Chief, Price e Shockwave]
  CHIEF9 --- TIT10
  FALL10[The Fallen: autoridade reconhecida por Megatron Bayverse] --- MB10[Megatron Bayverse: líder Decepticon]
  MB10 --- ST10[Starscream: general]
@@ -1197,3 +1207,7 @@ Caps 17–23 e título cap 24. Princeps do Magnificat Bellum mencionado sem nome
 ### Arco 10 — quarta passagem (linhas 541–720)
 
 Caps 24–28 e início da entrevista. Slayer estabelece transferência de infraestrutura para Terra Oca; Shockwave e Militech colaboram na reorganização. Cap 25 nomeia Olho de Vidro, monitoramento dimensional ficcional, Manto de Ouro, proteção sobrenatural imperial, Estaleiro de Shimo e Cidade Militar. Kratos e Dante instruem ALFA, Ultramarines e ODSTs, sem substituir seus comandantes; Kratos supervisiona forja cap 26. Sung Jin-Woo e Exército das Sombras presentes. Setor Ômega/Hangar dos Mundos abriga UNSC Infinity e barcaças Ultramarines de 10 km; não inferir capitão da Infinity ou equivalência com classificação posterior. Pátio dos Titãs e Jaegers inclui DEUS IRAE, Gipsy Danger e Striker Eureka. Relação DEUS IRAE/DIES IRAE pendente. Cap 27 declara ano 2093 e quatro anos desde derrota de The Fallen, incompatível com arco 07 em 2102 e arco 08 em 2104; não corrigir datas. Centro de Comando da Ceifadora Solar reaproveitado, apesar de demolição prevista cap 22; não presumir preservação da arma nem equivalência com Nexo. Ilene questiona restrições e pede transparência; Slayer autoriza entrevista, após período de silêncio. Cassandra Vance jornalista independente na continuação cap 28, não confundir com Ilene ou Anthony Brandon Wong. Perguntas sobre ecossistema, autonomia dos Titãs, refugiados e saúde ambiental ainda sem respostas neste trecho. Para evento: precedente de transmissão pública autorizada, exposição histórica da Infinity e do Setor Ômega, debate ambiental e representação científica; acesso presencial e portal específico dos 27 quarteirões permanecem propostas. Diagramas mestre 6.7 e comando 6.0. Próxima linha 721. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — quinta passagem (linhas 721–900)
+
+Continuação cap 28 e início cap 29. Cassandra Vance questiona autoridades sobre ecologia, refugiados, autonomia dos Titãs, governança e transparência. Protocolo de Transparência permite apresentação visual autorizada; não implica acesso público irrestrito. Florestas, montanhas flutuantes e fauna observadas; ocupação inferior a 5% e segurança ambiental são declarações de Slayer, não auditoria independente. Optimus confirma refugiados e autonomia dos Titãs; Slayer descreve Iwi como consultores e guardiões espirituais, não súditos. Charlie explicitamente especializada em transporte e mobilização, auxilia suprimentos e recebe equipe de imprensa; Price participa das comunicações, sem comprovar comando permanente. Guarda de honra reúne integrantes das três equipes, sem atribuir filiação individual a partir dessa passagem. Vale glacial com instalação científica e plataforma de repouso de Shimo; Shimo tranquila e divide território com Kong. Setor Proibido associado ao antigo domínio de Skar King; relação administrativa com Posto Alpha pendente. Torres rúnicas descritas como estabilização sobrenatural. Porta de Ouro e Aço é variante nominal da Porta de Ferro/portal, equivalência precisa pendente. Entrevista menciona 2106, em tensão com 2093 do cap 27 e intervalo de quatro anos; não corrigir. Megatron permanece prisioneiro; alegações sobre tratamento e governança não resolvem questões éticas ou legais. Para evento: visita cultural autorizada, entrevistas, exposição ambiental e comunidades refugiadas com participação voluntária, logística Charlie, preservação da autonomia dos Titãs. Diagramas mestre 6.8 e comando 6.1. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
