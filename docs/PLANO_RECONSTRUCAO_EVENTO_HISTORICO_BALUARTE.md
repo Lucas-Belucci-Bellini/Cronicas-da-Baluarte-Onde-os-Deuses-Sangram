@@ -285,9 +285,9 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 1.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 1.6
 
-Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 2160. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 2340. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
 ```mermaid
 flowchart TD
@@ -341,6 +341,13 @@ flowchart TD
  OF --> AS
  OF --> MI
  PO --> GR[Fenda do Graal: selamento pendente]
+ T --> GG[Graal: fonte energética proposta]
+ GG --> RI[Rin: custódia designada]
+ AR --> CN[Cavaleiros da Noite]
+ CN --> ST[Artoria e Shirou]
+ CN --> RA[Rin e Archer: ingresso confirmado no capítulo 39]
+ D --> GI[Gilgamesh: aliança pretendida, não confirmada]
+ GR --> PM[Palácio da Matriz: localização do Graal]
  PO --> CT[Portal de Contenção Interdimensional: capítulo 36]
  AL --> AS
  AL --> MI
@@ -379,3 +386,7 @@ Final do capítulo 32, capítulos 33–34 e início do 35. Hanako assume como CE
 ### Arco 03 — décima segunda passagem (linhas 1981–2160)
 
 Final do capítulo 35, capítulos 36–37 e início do 38. A morte de Newton é relatada por Price; Luthor é capturado e exilado por decisão do Slayer. Surge o Portal de Contenção Interdimensional, distinto dos portais de transporte. Pentecost confirma cooperação corporativa e negociações de Myers. A missão original do Graal é retomada, com selamento ainda pendente. No capítulo 38, V e Jackie são nomeados Oficiais-Chefe de Night City, responsáveis por supervisionar Arasaka e Militech. A nomeação amplia a governança regional e valoriza conhecimento local. Continuidade: capítulo 37 descreve a partida da equipe, enquanto 38 retorna ao momento anterior à reativação do portal; verificar sequência. Aplicação ao evento: V e Jackie como possíveis representantes regionais, exposição histórica dos portais de transporte, diálogos sobre governança e responsabilidade institucional. Não presumir permanência dos cargos até arco 25. Diagrama mestre 1.5; próxima linha 2161. Nenhum original alterado.
+
+### Arco 03 — décima terceira passagem (linhas 2161–2340)
+
+Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o objetivo: preservar o Graal sob controle da Baluarte como fonte de energia mágica, designando Rin para sua custódia; implementação ainda pendente. Rin e Archer aceitam ingressar nos Cavaleiros da Noite, juntando-se a Artoria e Shirou. Artoria reafirma voluntariamente seu vínculo com Shirou por propósito. Palácio da Matriz identificado como localização do Graal; Kirei Kotomine e Gilgamesh são obstáculos narrativos. Slayer pretende obter a aliança de Gilgamesh, ainda não realizada. V e Jackie aparecem como observadores e apoio regional, mas a presença de V em diferentes cenas merece conferência. Para o evento: galeria de ciência e magia, reconhecimento dos quatro Cavaleiros, demonstrações fictícias de energia e debate sobre responsabilidade na custódia de artefatos. Não tratar Graal como reator operacional nem Gilgamesh como aliado confirmado. Diagrama mestre 1.6; próxima linha 2341. Nenhum original alterado.
