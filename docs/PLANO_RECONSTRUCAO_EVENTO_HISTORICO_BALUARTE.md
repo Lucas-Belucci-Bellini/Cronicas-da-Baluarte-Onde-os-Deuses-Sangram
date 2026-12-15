@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 6.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 6.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -539,6 +539,14 @@ flowchart TD
  TO6 --> ECO10[Florestas e fauna preservadas: observação parcial]
  ZM9 --- SP10[Setor Proibido: antigo domínio de Skar King]
  TO6 --> TRU10[Torres rúnicas: estabilização sobrenatural declarada]
+ TO6 --> BG10[Bibliotecas genéticas e câmaras de estase: descrição de Ghost]
+ TO6 --> MN10[Montanhas do Norte: natureza selvagem declarada]
+ TO6 --> TH10[Túnel de Hong Kong: patrimônio histórico]
+ TH10 --- TG10[Antigo templo e mosaico de Gojira]
+ B --> GOV10[Protetorado terrestre: caracterização narrativa em 2106]
+ GOV10 --- ONU10[ONU: administração civil segundo Chief]
+ GOV10 --> CT10[Comando Tático: defesa planetária; composição pendente]
+ GOV10 --- COD10[Codex da Baluarte: normas disciplinares declaradas]
  CM10 --> FK10[Forja de Kratos]
  CM10 --> OV10[Olho de Vidro: monitoramento ficcional]
  IMP10 --- MO10[Manto de Ouro: proteção sobrenatural]
@@ -682,7 +690,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 6.1
+## 14. Diagrama de comando das equipes — versão 6.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -812,6 +820,11 @@ flowchart TD
  CHAR9 --- PR7
  IWI9 --- CONI10[Iwi: consultores e guardiões espirituais, segundo Slayer]
  CV10 --- ENT10[Entrevista: Slayer, Optimus, Imperador, Chief, Price e Shockwave]
+ CV10 --- GNN10[GNN: emissora identificada na entrevista]
+ AL6 --- GP10[Ghost e Price: identificados com ALFA caps 29 e 30; transferência permanente pendente]
+ CHIEF9 --- CTCO10[Comando Tático: autoridade estratégica declarada; composição formal pendente]
+ VINT8 --- FAU10[Monitoramento científico da fauna: declaração de V]
+ PR7 --- CODC10[Codex: julgamento disciplinar pelos comandantes segundo Price]
  CHIEF9 --- TIT10
  FALL10[The Fallen: autoridade reconhecida por Megatron Bayverse] --- MB10[Megatron Bayverse: líder Decepticon]
  MB10 --- ST10[Starscream: general]
@@ -1211,3 +1224,7 @@ Caps 24–28 e início da entrevista. Slayer estabelece transferência de infrae
 ### Arco 10 — quinta passagem (linhas 721–900)
 
 Continuação cap 28 e início cap 29. Cassandra Vance questiona autoridades sobre ecologia, refugiados, autonomia dos Titãs, governança e transparência. Protocolo de Transparência permite apresentação visual autorizada; não implica acesso público irrestrito. Florestas, montanhas flutuantes e fauna observadas; ocupação inferior a 5% e segurança ambiental são declarações de Slayer, não auditoria independente. Optimus confirma refugiados e autonomia dos Titãs; Slayer descreve Iwi como consultores e guardiões espirituais, não súditos. Charlie explicitamente especializada em transporte e mobilização, auxilia suprimentos e recebe equipe de imprensa; Price participa das comunicações, sem comprovar comando permanente. Guarda de honra reúne integrantes das três equipes, sem atribuir filiação individual a partir dessa passagem. Vale glacial com instalação científica e plataforma de repouso de Shimo; Shimo tranquila e divide território com Kong. Setor Proibido associado ao antigo domínio de Skar King; relação administrativa com Posto Alpha pendente. Torres rúnicas descritas como estabilização sobrenatural. Porta de Ouro e Aço é variante nominal da Porta de Ferro/portal, equivalência precisa pendente. Entrevista menciona 2106, em tensão com 2093 do cap 27 e intervalo de quatro anos; não corrigir. Megatron permanece prisioneiro; alegações sobre tratamento e governança não resolvem questões éticas ou legais. Para evento: visita cultural autorizada, entrevistas, exposição ambiental e comunidades refugiadas com participação voluntária, logística Charlie, preservação da autonomia dos Titãs. Diagramas mestre 6.8 e comando 6.1. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
+
+### Arco 10 — sexta passagem (linhas 901–1080)
+
+Continuação cap 29 e parte cap 30. Entrevista de Cassandra Vance, GNN, questiona autonomia, economia, direitos civis e soberania. Narrador caracteriza Terra como protetorado Baluarte em 2106. Chief declara ONU responsável pela administração civil e Comando Tático pela defesa planetária; composição formal e limites jurídicos pendentes. Price descreve Codex e julgamento interno pelos comandantes; não comprova existência de tribunal civil independente. Declarações de Slayer, Guilliman, Shockwave e Optimus sobre autoridade, economia autossustentável e soberania são posições dos personagens, não validação independente nem endosso. Ghost e Price identificados explicitamente com ALFA nesta entrevista; preservar vínculos anteriores com 141 e Bravo, sem inferir transferência permanente. V descreve monitoramento científico da fauna. Ghost descreve bibliotecas genéticas e câmaras de estase para preservação biológica; verificação independente pendente. Montanhas do Norte descritas como selvagens. Túnel de Hong Kong e antigo templo com mosaico de Gojira constituem referências históricas; incidente datado 2106 nesta passagem, em tensão com arco 08 (2104) e cap 27 (2093). Classe Imperator mencionada, equivalência com barcaças Ultramarines não demonstrada. Energon Refinado e Isótopos de Gravidade são recursos ficcionais. Cassandra persiste em questões difíceis; Slayer autoritário, Optimus diplomático, Chief objetivo, Shockwave tecnocrático, Price pragmático. Para evento: debate público sobre governança, memória histórica de Hong Kong, exposição cultural Iwi e preservação ambiental, participação voluntária e distinção entre declarações oficiais e fatos observados. Diagramas mestre 6.9 e comando 6.2. Próxima linha 1081. Nenhum original ou configuração Vercel alterado.
