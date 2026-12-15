@@ -149,3 +149,16 @@ Fonte: [A Chegada do Caos](../historias/cronicas-da-baluarte/01-a-chegada-do-cao
 - Aplicação editorial: a proposta dos 27 quarteirões deve surgir de uma necessidade narrativa e evoluir por reações individuais, não apenas por inventários. A festa deve expressar a história compartilhada dos aliados. A transformação urbana tem precedente no arco 1, mas a aquisição dos 27 quarteirões permanece proposta nova.
 
 **Progresso:** 0/25 arcos com leitura integral confirmada; arco 01 em revisão. Atualizar somente este documento, nunca os arquivos originais. Um commit por arco concluído; este registro intermediário documenta a revisão parcial.
+
+### Arco 01 — segunda passagem editorial
+
+Consulta adicional: capítulos intermediários 8–17, por seleção de títulos e diálogos no intervalo de linhas 580–1100. Não equivale a leitura integral.
+
+- Capítulos 8–11: Raleigh e Mako oferecem perspectivas diferentes sobre a mesma tecnologia; Vergil avalia Slayer com seriedade, enquanto Dante quebra a tensão com ironia. A admiração não é unânime: Raleigh também questiona os efeitos sobre a cidade. Preservar essa divergência no evento.
+- Capítulos 12–13: a confissão de Pentecost e a história de Slayer interrompem a escalada para dar espaço à confiança, memória e vulnerabilidade. O festival precisa de pausas equivalentes, com reencontros e reconhecimento dos aliados.
+- Capítulos 14–17: a narrativa alterna preparação, incerteza e decisões coletivas. Para o evento, adaptar esse ritmo à preparação civil, à chegada dos convidados e às revelações visuais, sem reproduzir procedimentos de combate.
+- Capítulos 21–23, já consultados: o retorno coletivo precede a celebração; a transformação de Hong Kong surge de uma conversa após a vitória. Esse precedente é mais forte que uma simples lista de atrações.
+
+**Diretriz adicional para a reconstrução:** dar a cada grande revelação pelo menos duas reações contrastantes. Mostrar a perspectiva dos moradores, técnicos e convidados, além do conselho. Inserir uma pausa emocional antes do clímax festivo. Não pressupor que todos os personagens admiram todas as decisões de Slayer.
+
+**Progresso:** arco 01 em análise avançada; 0/25 leituras integrais confirmadas. Nenhum arco original alterado.
