@@ -285,9 +285,9 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 1.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 1.7
 
-Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 2340. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até a linha 2520. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
 ```mermaid
 flowchart TD
@@ -340,13 +340,13 @@ flowchart TD
  NY --> OF[V e Jackie: Oficiais-Chefe no capítulo 38]
  OF --> AS
  OF --> MI
- PO --> GR[Fenda do Graal: selamento pendente]
- T --> GG[Graal: fonte energética proposta]
+ PO --> GR[Fenda do Graal: selamento do Cálice confirmado; estado da Fenda a verificar]
+ T --> GG[Graal: sensor de anomalias ativo; geração energética não confirmada]
  GG --> RI[Rin: custódia designada]
  AR --> CN[Cavaleiros da Noite]
  CN --> ST[Artoria e Shirou]
  CN --> RA[Rin e Archer: ingresso confirmado no capítulo 39]
- D --> GI[Gilgamesh: aliança pretendida, não confirmada]
+ D --> GI[Gilgamesh: aliança formalizada; Guardião do Graal e Executor]
  GR --> PM[Palácio da Matriz: localização do Graal]
  PO --> CT[Portal de Contenção Interdimensional: capítulo 36]
  AL --> AS
@@ -390,3 +390,34 @@ Final do capítulo 35, capítulos 36–37 e início do 38. A morte de Newton é 
 ### Arco 03 — décima terceira passagem (linhas 2161–2340)
 
 Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o objetivo: preservar o Graal sob controle da Baluarte como fonte de energia mágica, designando Rin para sua custódia; implementação ainda pendente. Rin e Archer aceitam ingressar nos Cavaleiros da Noite, juntando-se a Artoria e Shirou. Artoria reafirma voluntariamente seu vínculo com Shirou por propósito. Palácio da Matriz identificado como localização do Graal; Kirei Kotomine e Gilgamesh são obstáculos narrativos. Slayer pretende obter a aliança de Gilgamesh, ainda não realizada. V e Jackie aparecem como observadores e apoio regional, mas a presença de V em diferentes cenas merece conferência. Para o evento: galeria de ciência e magia, reconhecimento dos quatro Cavaleiros, demonstrações fictícias de energia e debate sobre responsabilidade na custódia de artefatos. Não tratar Graal como reator operacional nem Gilgamesh como aliado confirmado. Diagrama mestre 1.6; próxima linha 2341. Nenhum original alterado.
+
+### Arco 03 — décima quarta passagem (linhas 2341–2520)
+
+Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
+
+## 14. Diagrama de comando das equipes — versão 1.0
+
+Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
+
+```mermaid
+flowchart TD
+ S[Slayer: autoridade central] --> B[Task Force Bastion]
+ B --> C[Cavaleiros da Noite]
+ C --> A[Artoria: liderança em missão, cap 41]
+ C --> SH[Shirou: coordenação e forja]
+ C --> R[Rin: pesquisa e custódia designada]
+ C --> AR[Archer: integrante]
+ B --> G[Gilgamesh: Guardião do Graal e Executor, cap 44]
+ B --- T[141: cooperação]
+ T --> P[Capitão Price: liderança a confirmar formalmente]
+ T --> GH[Ghost: integrante]
+ S --> N[Night City: autoridade regional, cap 38]
+ N --> V[V: Oficial-Chefe]
+ N --> J[Jackie: Oficial-Chefe]
+ B --- U[UNSC: liderança institucional a verificar]
+ B --- L[Liga da Justiça: liderança a verificar]
+ B --- AV[Vingadores: liderança a verificar]
+ B --- EI[Esquadrão Imortal: liderança a verificar]
+```
+
+Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
