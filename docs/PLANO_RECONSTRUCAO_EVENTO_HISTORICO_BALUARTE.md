@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 4.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 4.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -416,6 +416,14 @@ flowchart TD
  MON6 --> ORCA6[ORCA: tecnologia fictícia de comunicação]
  MON6 --> CB6[Castle Bravo: base subaquática e posto de escuta]
  MON6 --> ARGO6[ARGO: fortaleza voadora da Monarca]
+ SH6 --> NC6[Nave Capital da Coalizão: transporte e manutenção; nome pendente]
+ NC6 --- ARGO6
+ ALFA6 --- SP6[Spirit of Fire: UNSC, presença no cap 24]
+ MON6 --> P326[Posto 32: Antártida]
+ MON6 --> P566[Posto 56: Isla de Mara]
+ MON6 --> ARQ6[Arquivos nível 5: abertura autorizada no cap 25]
+ M --> TO6[Terra Oca: rede subterrânea ficcional]
+ TO6 --- GOD5
  MON6 --> P176[17 pontos de contenção revelados no cap 18]
  MON6 --> EG6[Equipe G]
  MON6 --- CONF6[Crise de confiança com Coalizão: caps 18–21]
@@ -506,7 +514,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.6
+## 14. Diagrama de comando das equipes — versão 3.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -584,6 +592,10 @@ flowchart TD
  BRAV6 --> FOR6[Ford Brody: liderança circunstancial no cap 9]
  BRAV6 --- MH6[Sargento Morales e Capitão Hampton: liderança conjunta de contingente no cap 9; filiação permanente incerta]
  J6 --> SA6[Sasha Kaidonovsky: piloto de Cherno Alpha no cap 10]
+ J6 --> RB6[Raleigh Becket: piloto Gipsy Danger no cap 24]
+ AL6 --- SPFC6[Spirit of Fire: comandante não nomeado]
+ MONC6 --- CHEN6[Dra. Chen: pesquisa histórica]
+ MONC6 --- BROOK6[Dr. Brooks: hipótese Terra Oca]
  AL6 --- GF6[G-Man / Gordon Freeman]
  AL6 --> RF6[Reforços: Cooper / BT-7274 / Kratos / Gilgamesh]
  AL6 --> VR6[V e Ratchet: suporte]
@@ -772,3 +784,7 @@ Final do cap 11 e caps 12–17. Ambos os MUTOs do conflito de São Francisco mor
 ### Arco 06 — quinta passagem (linhas 721–900)
 
 Final do cap 17, caps 18–21 e início do 22. Castle Bravo é base subaquática e posto de escuta da Monarca; ARGO é fortaleza voadora da mesma organização, não propriedade confirmada da Baluarte. Monarca revela 17 pontos de contenção, número total de Titãs não necessariamente definitivo. Coronel Foster comanda Equipe G no cap 20; Barnes e Martinez integrantes, vice desconhecido. Rick Stanton colaborador científico, filiação formal à Equipe G incerta. Slayer afirma fechamento da Fenda em 2030 no cap 19, 54 anos antes de São Francisco 2084 e 59 antes de Yunnan 2089. Mark relata participação original no ORCA; Emma desenvolveu versão posterior. Serizawa admite omissão por receio das consequências para a pesquisa; Optimus cobra transparência, Slayer reage coercitivamente, Mark demonstra capacidade de conter conflito apesar do ressentimento, Dante mantém humor. Não tratar coerção como modelo de liderança. Mothra se encasula após incidente de Yunnan; Monstro Zero suspeito de origem extraterrestre, confirmação pendente. Nave Capital de transporte pesado solicitada, identidade e chegada não confirmadas; cap 21 ocorre na ARGO, não presumir equivalência. V e Johnny Silverhand mencionados, situação individual a confirmar. Para evento: exposição histórica da Monarca e da ARGO, cronologia, debate científico e transparência institucional; distinguir Castle Bravo da Equipe Bravo. Diagramas mestre 4.3 e comando 3.6. Próxima linha 901. Nenhum original ou configuração Vercel alterado.
+
+### Arco 06 — sexta passagem (linhas 901–1080)
+
+Caps 22–25 e parte do 26. Terra Oca apresentada como rede subterrânea ficcional associada à hipótese do Dr. Brooks; Dra. Chen pesquisa mitos dos Titãs. Nave Capital da Coalizão confirmada como distinta da ARGO, acolhe esta no cap 25 e possui manutenção de Jaegers; nome e capitão pendentes, não equiparar à Hellbreaker sem confirmação. Spirit of Fire da UNSC presente no cap 24, comandante não nomeado. Raleigh Becket confirma pilotagem do Gipsy Danger; copiloto não informado. Foster mantém liderança local Monarca. Posto 32 Antártida e Posto 56 Isla de Mara identificados. Monstro Zero identificado como Ghidorah; Rodan prestes a despertar. Emma colabora voluntariamente com Jonah, motivada por visão extremista de equilíbrio ecológico e perda familiar; Madison não deve ser presumida cúmplice. Serizawa autoriza abertura de arquivos nível 5 sob pressão no cap 25; transferência administrativa permanente da Monarca não demonstrada. V identifica inconsistência na comunicação de Emma. Para evento: exposição histórica da Terra Oca, ciência de Chen e Brooks, catálogo de naves com propriedade diferenciada e debate sobre responsabilidade científica. Portal Terra Oca/HQ continua proposta, não confirmado neste trecho. Diagramas mestre 4.4 e comando 3.7. Próxima linha 1081. Nenhum original ou configuração Vercel alterado.
