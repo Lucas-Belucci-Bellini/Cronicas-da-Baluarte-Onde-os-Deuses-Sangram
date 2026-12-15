@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 3.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 3.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -395,6 +395,14 @@ flowchart TD
  CITY5 --> ENG46[Ratchet e V / tecnologia do Sherrodome]
  TU5 --> EMB5[Embaixada permanente dos Primes]
  TU5 --> FDG5[Força de Defesa Global]
+ B --> SH6[Fortaleza do Sherrodome: central ativa no arco 06]
+ SH6 --> IA6[IA do Sherrodome]
+ SH6 --> NAV6[Navio de Operações: nome próprio e capitão pendentes]
+ NAV6 --> MED6[Ala médica e manutenção]
+ D --> MON6[Monarca: pesquisa de Titãs]
+ MON6 --- MAR6[Marinha dos EUA: jurisdição anunciada por Stenz]
+ M --> JAN6[Janjira]
+ B --> ALFA6[ALFA TIME: equipe estabelecida no arco 06]
  BTU5 --> FEST5[Celebração de humanos e Autobots: cap 46]
  COL5 --> HEL5[Helldivers: convocados]
  COL5 --> T05[Terra-0: NATO, EUA e Rússia no contexto ficcional]
@@ -473,7 +481,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 3.1
+## 14. Diagrama de comando das equipes — versão 3.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
 
@@ -525,6 +533,18 @@ flowchart TD
  FDGC5 --- MC46[Master Chief: treinamento]
  FDGC5 --- NAT46[NATO / EUA / Rússia]
  CON5 --> EMB46[Embaixada permanente: cap 46]
+ S --> AL6[ALFA TIME: comando explícito de Slayer no cap 3]
+ AL6 --> MC6[Master Chief: núcleo tático]
+ AL6 --> TIT6[Titus e Ultramarines]
+ AL6 --> MAG6[Shirou / Saber / Rin / Archer]
+ AL6 --> DV6[Dante / Vergil]
+ AL6 --> AUT6[Optimus Bayverse / Bumblebee]
+ AL6 --> J6[Cinco Jaegers: Gipsy Danger unidade líder]
+ AL6 --> TF6[141: Price / Ghost / Soap]
+ AL6 --- GF6[G-Man / Gordon Freeman]
+ AL6 --> RF6[Reforços: Cooper / BT-7274 / Kratos / Gilgamesh]
+ AL6 --> VR6[V e Ratchet: suporte]
+ AL6 --- US6[Marinha EUA: almirante William Stenz]
  B --- COAL5[Coalizão circunstancial do cap 39]
  COAL5 --> IMPER5[Imperador da Humanidade: autoridade identificada]
  COAL5 --> NATO5[NATO: general sem nome]
@@ -687,3 +707,9 @@ Final do capítulo 39, capítulos 40–42 e parte do 43. Lord Hood e Grande Moff
 ### Arco 05 — décima quarta passagem e encerramento editorial (linha 2341 até o marcador de fim)
 
 Final do capítulo 43 e capítulos 44–46. Davoth derrotado no cap 45; Godzilla atua como guardião natural independente, MUTOs sobreviventes mencionados. Cap 46: nova cidade em Nevada construída com tecnologia do Sherrodome e engenharia de Ratchet e V; June e Jack recebem residência. Primes estabelecem embaixada permanente; Força de Defesa Global reúne NATO, Rússia e EUA, Chief auxilia treinamento, comandante permanente não identificado. Portais estabilizados segundo V. Celebração com música, banquete e convivência de humanos e Autobots constitui precedente para evento, sem confirmar identidade com festival posterior. Slayer demonstra serenidade e confiança nos aliados. Manter distinção entre Godzilla e equipes subordinadas, entre embaixada e comando militar, e entre reconstrução urbana e restauração completa de Primus (não confirmada). Variante de Optimus na liderança conjunta com Chief no cap 44 não explicitada. Síntese do arco: Frota Vanguard, Hellbreaker, Jasper, Bastion-Cybertron, três Primes, mudanças diplomáticas e reconstrução. Revisão editorial do arco 05 concluída até marcador narrativo de fim; 5/25 arcos (20%). Diagramas mestre 3.8 e comando 3.1. Próximo arco 06. Nenhum original ou configuração Vercel alterado.
+
+## 17. Diário de leitura — Arco 06: Era Godzilla
+
+### Primeira passagem (linhas 1–180)
+
+Meses após queda de Davoth, capítulos 1–3 e início do 4. ALFA TIME criada por Slayer, comando explicitamente mantido no cap 3 mesmo em cooperação com Marinha dos EUA. Núcleo Master Chief/Titus e Ultramarines; Shirou/Saber/Rin/Archer; Dante/Vergil; Optimus Bayverse/Bumblebee; cinco Jaegers com Gipsy Danger como unidade líder; 141 Price/Ghost/Soap; G-Man/Gordon. Reforços Cooper/BT-7274/V/Kratos/Gilgamesh/Ratchet no cap 3. Pentecost fala pelo Gipsy Danger no cap 2; não inferir troca permanente de piloto ou liderança dos cinco. Sherrodome possui IA central e Navio de Operações com hangar, manutenção, centro tático e ala médica; nome próprio, dimensões e capitão pendentes. Hellbreaker transporta equipe no cap 1. Monarca pesquisa Titãs; Stenz anuncia jurisdição da Marinha sobre projeto, sem subordinação de Alfa Time. Ford, Elle, Sam, Joe e Sandra Brody identificados; Joe falece no cap 4 apesar dos cuidados de Ratchet. Slayer demonstra respeito pelo luto de Ford. Ishiro Serizawa apresenta história ficcional de Gojira e parasitas; não confundir com história real. Divergência: descrição inicial da criatura no cap 1 difere do MUTO no cap 2, identidade a confirmar. Para evento: pavilhão de história natural dos Titãs, reconhecimento de cientistas e equipes médicas, representação independente de Monarca e Alfa Time, acolhimento de famílias. Diagramas mestre 3.9 e comando 3.2. Próxima linha 181. Nenhum original ou configuração Vercel alterado.
