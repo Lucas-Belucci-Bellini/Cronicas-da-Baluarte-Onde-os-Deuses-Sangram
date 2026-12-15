@@ -170,3 +170,11 @@ Fonte direta: linhas 230–390, capítulos 3–5. Pentecost espera helicópteros
 Aplicação: estruturar a chegada ao festival em torno de expectativas comuns que são superadas por revelações fantásticas. Dar funções próprias a Optimus, Cortana e aos anfitriões; não usar os aliados apenas como figurantes. Mostrar os portais pelo olhar de quem nunca os viu. A escala deve produzir também perguntas e divergências, não admiração automática. Distinguir a Infinity deste arco das versões posteriores.
 
 Progresso: revisão parcial ampliada do arco 01; leitura integral ainda não certificada. Nenhuma alteração nos originais.
+
+### Arco 01 — quarta passagem: humor cotidiano e integração de equipes
+
+Leitura direta das linhas 390–580 (capítulos 5–7). Dante e Vergil provocam um ao outro a partir da personalidade de Newton; Price reage à diversidade dos aliados com humor profissional; Ghost combina responsabilidade com sarcasmo; Gaz responde com observações curtas. Jin-Woo permite a entrada de novos integrantes por portal, enquanto Pentecost continua exercendo autoridade local. A cidade possui marcas culturais de sua história com os Kaiju.
+
+Aplicação ao evento: alternar cenas do conselho com pequenos grupos de personagens; usar conversas entre irmãos, técnicos e convidados para criar humor orgânico. Fazer dos portais pontos de reencontro, não apenas atrações visuais. Preservar a autoridade dos anfitriões e a memória do bairro. Mostrar o trabalho dos organizadores por meio de situações cotidianas e contrastes de personalidade. Não atribuir a VEGA ações de Cortana ou Jin-Woo sem verificar a cronologia.
+
+Estado: leitura direta adicional registrada; arco 01 ainda não certificado integralmente, pois a passagem anterior dos capítulos 8–17 foi seletiva. Nenhum original alterado.
