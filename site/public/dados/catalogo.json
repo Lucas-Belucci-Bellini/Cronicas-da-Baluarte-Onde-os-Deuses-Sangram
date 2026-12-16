@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10285704,
-      "linhas": 209930,
-      "sha256": "cbdd2ebe40ea5e79e82d90f52c0e703cba0df8b44c31e177213a604ab83d5753",
+      "bytes": 10286850,
+      "linhas": 209966,
+      "sha256": "2ea1904aaac97d44f9f10aef60d74e65bdb4c955e885a28d439b36de87de9054",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1849212,
-          "linhas": 61879,
+          "bytes": 1850358,
+          "linhas": 61915,
           "linha_inicial": 148052,
-          "sha256": "e3188f2ca675788b1758ba43c4615340a9fc5af3543acb96cc038f34a1640d61",
+          "sha256": "aa7b7e7e3f34967b894f1e03ad756eac02fbbcf4536a21e2a199ba3709c332e5",
           "extra": false,
           "capitulos": [
             {
@@ -8005,19 +8005,19 @@
             {
               "t": "Capítulo 27 — O que a Baluarte acha",
               "n": "27",
-              "p": 3297,
+              "p": 3501,
               "x": false
             },
             {
               "t": "Capítulo 28 — Aqui é Rias Gremory",
               "n": "28",
-              "p": 3277,
+              "p": 3244,
               "x": false
             },
             {
               "t": "Capítulo 29 — Deixa pousar",
               "n": "29",
-              "p": 3218,
+              "p": 3228,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T11:10:42.386Z",
+    "quando": "2026-12-16T11:19:31.562Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10285704,
-        "sha256": "cbdd2ebe40ea5e79e82d90f52c0e703cba0df8b44c31e177213a604ab83d5753",
+        "bytes": 10286850,
+        "sha256": "2ea1904aaac97d44f9f10aef60d74e65bdb4c955e885a28d439b36de87de9054",
         "partes": 26
       },
       {
