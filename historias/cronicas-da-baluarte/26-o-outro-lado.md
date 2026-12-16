@@ -5145,6 +5145,70 @@ Do outro lado do corredor, Soap tentava convencer Ghost de que uma reunião entr
 
 O encontro não estava resolvido. As diferenças entre as partes continuavam enormes. Mas, pela primeira vez desde a chegada, existia uma mesa que ambos os lados pretendiam ocupar por escolha própria.
 
+
+
+### Quem assina pelos sessenta e oito
+
+Na casa pequena, a carta de Price ainda estava sobre a mesa quando Soap entrou com uma sacola de compras. Deixou pão, leite e um pacote de açúcar perto da chaleira. Olhou o envelope e, depois, o capitão.
+
+**Soap:**
+
+— Correspondência boa ou ruim?
+
+**Price:**
+
+— Responsabilidade escolar.
+
+**Soap:**
+
+— Ah. Pior que ruim.
+
+Price não achou graça. Estava diante de um problema que não podia resolver apenas com uma ordem: sessenta e oito estudantes transferidos, muitas histórias diferentes e um único nome repetido em todas as fichas.
+
+**Price:**
+
+— Se uma professora quiser saber quem vai ajudar um dos rapazes que esteja com dificuldade, eu preciso ter resposta.
+
+**Soap:**
+
+— Você não pode ajudar os sessenta e oito sozinho.
+
+**Price:**
+
+— Exatamente.
+
+O capitão abriu uma folha nova. Começou a listar situações comuns: estudante doente, reunião com responsável, atividade cancelada, atraso, falta de material. Nenhuma dependia de armamentos ou de tecnologia da Infinity. Dependiam de alguém que atendesse ao telefone.
+
+Ghost entrou na cozinha enquanto Price escrevia.
+
+**Ghost:**
+
+— Quer dividir as tarefas?
+
+Price passou a folha para ele.
+
+**Price:**
+
+— Quero que todos saibam com quem falar. Eles podem estar representando um papel, mas a escola não é um cenário descartável.
+
+Soap pegou o pacote de açúcar e ficou olhando a lista.
+
+**Soap:**
+
+— E se alguém perguntar por que temos gente de mundos diferentes na mesma casa?
+
+**Price:**
+
+— Não inventamos uma família que não existe. Dizemos que o programa reúne estudantes de origens diferentes e que vamos responder pelas necessidades deles. O que não podemos explicar, encaminhamos à liderança.
+
+No alto da escada, ouviu-se uma discussão sobre quem havia deixado uma mochila no corredor. Price ergueu a cabeça.
+
+**Price:**
+
+— E alguém vai resolver aquilo antes que o primeiro aluno tropece.
+
+Soap foi até a porta, ainda segurando o açúcar. Ghost ficou com a folha. A rotina de uma casa com sessenta e oito transferidos exigia mais disciplina do que um formulário perfeito jamais demonstraria.
+
 <!-- fim do capítulo 9 -->
 
 ## Capítulo 10 — Educação física
@@ -5653,6 +5717,70 @@ Akeno apoiou a xícara no pires. Era a primeira vez que uma das notícias sobre 
 
 Kiba assentiu. No caderno, Rias escreveu a observação do duelo numa linha e o pedido de desculpas em outra. Não havia seta ligando uma à outra. Ainda não.
 
+
+
+### O professor não queria campeões
+
+Na semana seguinte ao duelo, o professor de educação física encontrou Kiba no corredor com a ficha do clube de kendô. Não parecia incomodado com a apresentação; parecia cansado de responder aos alunos que perguntavam quando haveria uma revanche.
+
+**Professor:**
+
+— Desde terça-feira todo mundo quer saber quem ganharia se vocês não tivessem parado.
+
+**Kiba:**
+
+— Não era uma competição, professor.
+
+**Professor:**
+
+— Eu sei. Só que é difícil convencer uma turma disso quando dois alunos parecem tão bons.
+
+Kiba pensou em Erika e no pedido de desculpas. O que mais lhe interessara naquele encontro não tinha sido a velocidade de um golpe, e sim a decisão dela de voltar para conversar.
+
+**Kiba:**
+
+— Podemos fazer uma demonstração diferente.
+
+**Professor:**
+
+— Como assim?
+
+**Kiba:**
+
+— Mostrar como alguém aprende. Com erros, correções e tempo. Sem tentar impressionar.
+
+O professor ficou olhando para ele, depois sorriu.
+
+**Professor:**
+
+— Isso seria uma aula de verdade.
+
+Kiba encontrou Erika perto do dojo. Ela ouviu a proposta e não perguntou quem seria o adversário. Perguntou apenas quantos iniciantes estariam presentes e de quanto espaço precisariam.
+
+**Erika:**
+
+— Você quer ensinar devagar.
+
+**Kiba:**
+
+— Quero que ninguém ache que precisa ser como nós para começar.
+
+**Erika:**
+
+— Eu consigo fazer isso. Mas talvez eu tenha de pedir desculpas ao professor por transformar a última aula num espetáculo.
+
+**Kiba:**
+
+— Ele prefere que você ajude a turma na próxima.
+
+O professor apareceu à porta e ouviu a última frase.
+
+**Professor:**
+
+— Prefiro mesmo. E vocês vão me prometer que nenhum iniciante sai achando que precisa saber tudo de uma vez.
+
+Os dois concordaram. Quando os primeiros alunos do clube chegaram, Kiba e Erika estavam guardando os equipamentos danificados, não se preparando para um duelo. O professor decidiu que aquele era um começo melhor.
+
 <!-- fim do capítulo 10 -->
 ## Capítulo 11 — O cheiro das sombras
 
@@ -5976,6 +6104,66 @@ Não falou alto. Falou baixo, como quem fala com um cachorro que está latindo p
 A sombra na parede não respondeu. Sombra não responde.
 
 Mas ficou perfeitamente parada. Perfeitamente do tamanho de uma mão. E, lá dentro, lá no fundo, no escuro, um exército inteiro baixou a cabeça.
+
+
+
+### O que um relato muda
+
+No fim da sexta-feira, Rias colocou os cadernos sobre a mesa do clube em vez de levá-los para casa. Eram vários: o dela, o de Issei e uma lista com os horários das reuniões escolares. Nenhum contava uma história inteira.
+
+**Akeno:**
+
+— Você vai continuar anotando tudo?
+
+**Rias:**
+
+— Vou. Mas quero parar de tratar cada linha como se fosse uma sentença.
+
+Ela apontou para o registro sobre Jin-Woo. Havia três observações de Koneko, uma decisão errada de segui-lo e um cumprimento normal no corredor. O que faltava era justamente a explicação.
+
+**Akeno:**
+
+— O que fazemos com uma página que termina em pergunta?
+
+**Rias:**
+
+— Guardamos a pergunta. E deixamos que a resposta venha de uma conversa, se ela acontecer.
+
+Issei entrou com Asia, trazendo uma caixa de biscoitos da cozinha. Koneko pegou um antes de sentar. O clube parecia mais tranquilo, embora nada de importante tivesse sido esclarecido.
+
+**Asia:**
+
+— Vocês estão falando dos alunos novos?
+
+**Rias:**
+
+— Estamos falando de como recebê-los sem esquecer que são alunos.
+
+Asia assentiu. Aquilo fazia sentido para ela. Sempre acreditara que a primeira obrigação diante de alguém desconhecido era perguntar se precisava de alguma coisa.
+
+**Koneko:**
+
+— Eu disse bom dia para ele.
+
+Asia pareceu contente.
+
+**Asia:**
+
+— Então amanhã talvez diga de novo.
+
+Koneko olhou para a janela. No sábado não haveria aula, mas não corrigiu Asia. O importante não era o calendário. Era perceber que um segundo cumprimento podia existir sem nenhuma investigação por trás.
+
+Rias reuniu as folhas e anotou uma última regra na capa do caderno: «Distinguir observação, hipótese e decisão». Issei leu por cima de seu ombro.
+
+**Issei:**
+
+— Você podia escrever também «não seguir ninguém sem conversar com o grupo».
+
+**Rias:**
+
+— Posso. Inclusive porque você já sabe a importância disso.
+
+Ele fez uma careta, mas concordou. Koneko terminou o biscoito. Não protestou contra a regra. Era mais fácil respeitá-la depois de ter sido ouvida.
 
 <!-- fim do capítulo 11 -->
 
