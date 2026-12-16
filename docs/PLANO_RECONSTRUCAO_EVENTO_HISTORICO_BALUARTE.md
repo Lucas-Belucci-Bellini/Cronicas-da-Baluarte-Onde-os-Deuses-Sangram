@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 13.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1005,9 +1005,14 @@ flowchart TD
  LAZ17 --- MULT17[Salão multifuncional]
  VAZ17 --- GAB17[Gabinete de Natsuki]
  OCE17 --- ENCV17[Encontro diplomático confirmado cap 27]
- ITO16 --- BAILE17[Baile oficial anunciado cap 29: realização pendente]
+ ITO16 --- BAILE17[Baile oficial anunciado cap 29 e realizado cap 31]
  B --- HOC17[Hangares Terra Oca: retorno de cinco Jaegers cap 28]
  HOC17 --- JAE17[Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango]
+ BAILE17 --- REAL17[Baile realizado cap 31: conflito interrompe celebração]
+ LAZ17 --- EV5017[Evento 50x: confraternização cap 34]
+ EV5017 --- MES17[Mesa coletiva dos pilotos Jaeger]
+ EV5017 --- GAS5017[Gastronomia coletiva]
+ ITO16 --- ILH17[Ilha externa mencionada cap 32: identidade pendente]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1040,7 +1045,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 12.4
+## 14. Diagrama de comando das equipes — versão 12.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1763,6 +1768,16 @@ flowchart TD
  MI16 --- INF17[Processamento de informações cap 29]
  NAT17 --- CONFL17[Divergência diplomática com Slayer cap 29]
  CHI16 --- DELG17[Participação circunstancial na delegação cap 27]
+ B --- ORG5017[Organização circunstancial do Evento 50x: ALFA a MIKE]
+ MI16 --- ABA17[Abastecimento e logística cap 32]
+ ORG5017 --- ABA17
+ ORG5017 --- ENG17
+ ORG5017 --- MESCO17[Pilotos presentes cap 34: Raleigh, Mako, Kaidonovsky e Hansen]
+ ORG5017 --- GASCO17[Kratos: participação gastronômica]
+ ORG5017 --- DAN17
+ KAN17 --- ESCOL17[Transferência para Academia Saikai cap 32]
+ NAT17 --- ESCOL17
+ VAT17 --- REALCO17[Baile oficial realizado cap 31]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2447,3 +2462,7 @@ Final cap 21, caps 22–24 e parte 25. Sayaka Kirasaka retorna como escolta da c
 ### Arco 17 — sétima passagem (linhas 1081–1260)
 
 Caps 26–29 e início 30. Encontro no Oceanus Grave confirmado cap 27; baile oficial posterior anunciado cap 29, realização pendente. Vatler menciona Conselho dos Progenitores, composição e hierarquia desconhecidas. Sayaka liberada da escolta de Vatler cap 29, sem confirmação de saída da Rei Leão. Chief, Slayer, Kratos, Archer, Stark e MIKE participam circunstancialmente; MIKE processa informações cap 29. Cinco Jaegers reconfirmados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango; retorno aos hangares Terra Oca com auxílio dimensional de Strange cap 28. Pilotos não identificados neste trecho. JARVIS associado a Stark cap 29, distinto de Cortana e VEGA. Natsuki contesta conduta diplomática de Slayer; autoridade local independente. Stark sarcástico, Dante irreverente, Chief objetivo, Vatler provocador, Sayaka protetora, Kojou dividido entre escola e Baluarte. Coerção e escalada de conflitos registradas criticamente, sem detalhes operacionais; mudanças corporais sobrenaturais não constituem referência de saúde. Para evento: recepção diplomática, exposição estática dos cinco Jaegers, integração ficcional com hangares e assistência tecnológica diferenciada. Diagramas 13.1/12.4. Progresso 16/25 (64%). Retomada arco 17 linha 1261. Originais, main e Vercel preservados.
+
+### Arco 17 — oitava passagem (linhas 1261–1440)
+
+Final cap 30, caps 31–33 e parte 34. Baile oficial Vatler realizado cap 31, interrompido por conflito com Narakuvelas, máquinas ancestrais ficcionais. Kanade transferida à Academia Saikai cap 32; vínculo criminoso alegado por VEGA, ilha externa sem nome ou administração confirmados. Evento 50x preparado cap 32 e em andamento cap 34, todas as treze equipes presentes; ALFA a LIMA organização circunstancial, MIKE abastecimento, Stark e Tatsuya engenharia, Slayer coordenação geral. Mesa coletiva dos pilotos Raleigh, Mako, Kaidonovsky e Hansen conforme denominação textual, sem inferir pilotos de missão anterior. Kratos gastronomia, Dante sociabilidade, pilotos camaradagem. Natsuki autoridade local independente; alegações sobre jurisdição não equivalem a reconhecimento jurídico. Interferência urbana, coerção e riscos comunitários registrados criticamente sem procedimentos de ocultação, materiais perigosos ou detalhes de violência. Para festival: mesa dos pilotos, gastronomia coletiva, integração das equipes, recepção de convidados e programação transparente. Evento 50x distinto do projeto de 27 quarteirões até confirmação. Diagramas 13.2/12.5. Progresso 16/25 (64%). Retomada arco 17 linha 1441. Originais, main e Vercel preservados.
