@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10296344,
-      "linhas": 209713,
-      "sha256": "7e5b799987a6ee39b4367213302849105579b5b95404bd3786123a36d5a346ff",
+      "bytes": 10299309,
+      "linhas": 209715,
+      "sha256": "063319ba28a2c284e804c01a810ba2f98f788b3fd9958e3a12bd9a781c26c748",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1859852,
-          "linhas": 61662,
+          "bytes": 1862817,
+          "linhas": 61664,
           "linha_inicial": 148052,
-          "sha256": "3abe079d0d680a1f007cd9f063eaf0c9030a3de2f617435a01134d036dfd4257",
+          "sha256": "6723ab4d399bdf105a154f7f6dc70b1e2ff3a92c1e0fd899fcefd2aa497949eb",
           "extra": false,
           "capitulos": [
             {
@@ -8209,19 +8209,19 @@
             {
               "t": "Capítulo 61 — De volta ao bairro",
               "n": "61",
-              "p": 3194,
+              "p": 3333,
               "x": false
             },
             {
-              "t": "Capítulo 62 — Nove bairros e uma planilha",
+              "t": "Capítulo 62 — Vinte e sete quarteirões e uma planilha",
               "n": "62",
-              "p": 3192,
+              "p": 3290,
               "x": false
             },
             {
               "t": "Capítulo 63 — A assembleia dos vizinhos",
               "n": "63",
-              "p": 3271,
+              "p": 3311,
               "x": false
             },
             {
@@ -8239,43 +8239,43 @@
             {
               "t": "Capítulo 66 — A rotina da Baluarte",
               "n": "66",
-              "p": 3336,
+              "p": 3350,
               "x": false
             },
             {
               "t": "Capítulo 67 — A casa de Issei",
               "n": "67",
-              "p": 3173,
+              "p": 3195,
               "x": false
             },
             {
               "t": "Capítulo 68 — O barulho atrás do muro",
               "n": "68",
-              "p": 3224,
+              "p": 3290,
               "x": false
             },
             {
               "t": "Capítulo 69 — A cidade que estava escondida",
               "n": "69",
-              "p": 3259,
+              "p": 3274,
               "x": false
             },
             {
               "t": "Capítulo 70 — A frente da casa",
               "n": "70",
-              "p": 3399,
+              "p": 3414,
               "x": false
             },
             {
               "t": "Capítulo 71 — A abertura do Evento Histórico Parte 3",
               "n": "71",
-              "p": 3281,
+              "p": 3285,
               "x": false
             },
             {
               "t": "Capítulo 72 — A rua começa a dançar",
               "n": "72",
-              "p": 3167,
+              "p": 3175,
               "x": false
             },
             {
@@ -8287,7 +8287,7 @@
             {
               "t": "Capítulo 74 — O bairro acorda",
               "n": "74",
-              "p": 3247,
+              "p": 3248,
               "x": false
             },
             {
@@ -8311,7 +8311,7 @@
             {
               "t": "Capítulo 78 — A lista que não terminava",
               "n": "78",
-              "p": 3257,
+              "p": 3259,
               "x": false
             },
             {
@@ -8323,7 +8323,7 @@
             {
               "t": "Capítulo 80 — O Evento Histórico Parte 3",
               "n": "80",
-              "p": 3527,
+              "p": 3546,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T17:52:49.159Z",
+    "quando": "2026-12-16T18:00:50.265Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10296344,
-        "sha256": "7e5b799987a6ee39b4367213302849105579b5b95404bd3786123a36d5a346ff",
+        "bytes": 10299309,
+        "sha256": "063319ba28a2c284e804c01a810ba2f98f788b3fd9958e3a12bd9a781c26c748",
         "partes": 26
       },
       {
