@@ -32945,7 +32945,7 @@ O Deadpool levou a mão ao peito, fingindo ter sido ferido. O Price pegou uma ma
 
 **Sona:**
 
-— A Torre Kuoh perdeu o sinal quando vocês partiram. Eu fiquei ouvindo o silêncio por um mês.
+— Passei um mês procurando algum sinal de vocês. Quando partiram, a Torre Kuoh perdeu até o pouco que captava.
 
 **Slayer:**
 
@@ -33069,7 +33069,7 @@ O Issei percebeu. Não soube por que não gostou. Só não gostou.
 
 E, lá em cima, no balcão em meia-lua onde os velhos ainda não tinham chegado, numa coluna de sombra entre duas janelas altas onde nenhum demônio da sala tinha reparado que tinha alguém, o Ghost também percebeu.
 
-Ele estava ali desde antes de a sala abrir. O Price tinha mandado. "Vai e olha. Não faz nada. Só olha." O Ghost tinha ido. E tinha olhado.
+Ele estava ali desde antes de a sala abrir. Price e Rias haviam combinado a observação de segurança após a discussão sobre as fotos em Kuoh. Ela sabia que Ghost estaria por perto, embora não soubesse em qual coluna. A ordem era observar e avisar, sem intervir sozinho.
 
 Ele olhou o Diodora olhar para a Asia.
 
@@ -33979,7 +33979,7 @@ No centro, o Issei mostrou ao Saji o braço esquerdo. Não ativou o Balance Brea
 
 O Saji sorriu como se tivesse recebido uma resposta em voz alta. Rias viu a cena de longe e relaxou os ombros. A festa não tinha virado uma negociação e a Baluarte não parecia um bloco único de gente armada. Eram pessoas conversando, com limites claros e assuntos próprios.
 
-Na ponte da Infinity, o Slayer acompanhava a transmissão com o Price. O Soap passou pela imagem carregando dois pratos.
+Na ponte da Infinity, Slayer acompanhava o canal que Soap abrira para a tripulação em serviço. Price, no salão, escutava pelo comunicador. Soap passou pela imagem carregando dois pratos.
 
 **Slayer (pelo comunicador):**
 
@@ -34206,6 +34206,8 @@ O prato caiu da mão da Koneko. Ninguém ouviu, porque a música estava alta.
 O gato virou e pulou do parapeito para o jardim. E andou, devagar, sem pressa, em direção à floresta que ficava atrás do hotel.
 
 A Koneko foi atrás.
+
+Issei viu o prato quebrado quando voltou da mesa de doces. Pela janela, enxergou Koneko entrando sozinha na trilha escura. Chamou Rias antes de sair; os dois seguiram sem gritar seu nome, para não assustá-la nem perder o caminho.
 
 ### Antes de todo mundo
 
@@ -34845,15 +34847,17 @@ O Sirzechs desceu a escadaria sozinho. Parou no último degrau.
 
 — Ontem eu apresentei a Baluarte aos jovens. Hoje eu apresento a vocês. Mas eu não vou falar muito. Eu pedi para eles mostrarem.
 
+O conselho havia recebido o plano naquela manhã: aeronaves sem armamento ativo, voo sobre o platô desocupado e visitantes no gramado separado das cadeiras. Os guardas do castelo confirmaram que ninguém permanecia na rota. Ainda assim, ouvir os motores de perto era outra coisa.
+
 Ele levantou a mão.
 
 Lá em cima, a Infinity respondeu.
 
-Primeiro, o som. Um trovão comprido, que não era trovão. Vinte pontos pretos saíram das asas da nave, em formação, e desceram em direção ao vale. Caças. Cinco de cada esquadrão. Os cinzas e lisos da ECHO. Os de duas caudas da FOXTROTT. Os feios, de canhão no nariz, da GOLF. Os compridos da HOTEL. Passaram por cima do castelo tão baixo que as bandeiras das torres balançaram, abriram em quatro direções, e um dos da HOTEL parou no ar, de pé, por um segundo, antes de girar e sumir no céu roxo.
+Primeiro, o som. Um trovão comprido, que não era trovão. Vinte pontos pretos saíram das asas da nave, em formação, e desceram em direção ao platô. Caças. Cinco de cada esquadrão. Os cinzas e lisos da ECHO. Os de duas caudas da FOXTROTT. Os feios, de canhão no nariz, da GOLF. Os compridos da HOTEL. Passaram acima da área desocupada, abriram em quatro direções, e um dos da HOTEL parou no ar, de pé, por um segundo, antes de girar e sumir no céu roxo.
 
 Os velhos não se mexeram. Mas o de barba branca segurou o braço da cadeira.
 
-Depois, a luz azul. Uma coluna. Duas. Cinco. No gramado, do lado das cadeiras, apareceram eles. O Optimus, de pé, enorme, que fez a sombra dele cobrir metade do conselho. O Bumblebee, que se transformou de carro em robô no meio do gramado e tocou no rádio um pedaço de hino de alguma coisa que ninguém conhecia. O BT e o Cooper. O Titus e, atrás dele, uma fileira de gigantes de armadura de todas as cores das bandeiras do salão de pedra, que bateram o punho no peito ao mesmo tempo, com um barulho que ecoou nas montanhas.
+Depois, a luz azul. Uma coluna. Duas. Cinco. No gramado reservado, apareceram eles. O Optimus, de pé, enorme, cuja sombra alcançou as cadeiras. O Bumblebee, que se transformou de carro em robô e tocou no rádio um pedaço de hino de alguma coisa que ninguém conhecia. O BT e o Cooper. O Titus e, atrás dele, uma fileira de gigantes de armadura de todas as cores das bandeiras do salão de pedra, que bateram o punho no peito ao mesmo tempo, com um barulho que ecoou nas montanhas.
 
 E, por último, uma fileira de gente comum. De uniforme escuro. A 141. A JULIETT. A LIMA, com o Anos na frente. A TANGO, com o Arthur e a Sylvie. A DELTA, com a Rory de alabarda no ombro. A QUEBEC, com as armas vivas respirando. A SIERRA, com o Jin-Woo e a sombra comprida dele no chão. A KILO, a PAPA, a INDIA, a NOVEMBER, com o capitão Nagumo de tapa-olho. Os da BRAVO não apareceram. Ou apareceram, e ninguém viu.
 
