@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 14.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 14.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1055,6 +1055,13 @@ flowchart TD
  DESV20 --> DESAT20[Dispositivo clandestino destruido cap 54]
  FLO20 --> FOR20[Fortaleza da Barragem: reivindicada por Slayer cap 54; reconhecimento pendente]
  FE20 --> ARK20[Projeto Ark: foguetes e tanque vazio caps 56-57; status futuro pendente]
+ B --- MATO21[Mato: retorno da Infinity arco 21 cap 1; soberania declarada]
+ MATO21 --> ASC21[Portal de Ascensao: 25 km narrados cap 3]
+ MATO21 --> VIAS21[Estradas Eternas, ferrovia MagLev, zona de lancamento cap 3-5]
+ MATO21 --> ARG21[Argus: dezesseis satelites lancados cap 5]
+ MATO21 --> TOQ21[Toquio: governo externo exige tecnologia e envia convite caps 8-10]
+ MATO21 --> FORJA21[Forja Argent: Slayer situado cap 9]
+ VIAS21 --> CENT21[Patio da unidade 7 convertido em centro logistico cap 7]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1087,7 +1094,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 13.6
+## 14. Diagrama de comando das equipes — versão 13.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1884,6 +1891,17 @@ flowchart TD
  FEN20 --- KAN20[Kanon e Gina: reforcos Fenrir cap 52, chefias nao confirmadas]
  AN20 --- AUT20[Rejeita propriedade e defende autonomia caps 59-60]
  B --- DOM20[Slayer declara dominio Baluarte sobre mundo cap 60; soberania externa pendente]
+ B --- MATOORG21[Unidades de Elite de Mato: autoridades externas]
+ MATOORG21 --> KY21[Kyouka Uzen: unidade 7]
+ MATOORG21 --> TE21[Tenka Izumo: unidade 6 a confirmar]
+ MATOORG21 --> CAP21[Fubuki 9, Mira 2, Yakumo 5: capitãs]
+ B --- HN21[Hajime Nagumo: navegacao Infinity e trilhos cap 1-5]
+ B --- AS21[Asagi Aiba: monitora energia Argent cap 1]
+ B --- VEG21[VEGA: reclassifica setores cap 4; alcance de autoridade pendente]
+ MATOORG21 --> REN21[Ren Yamashiro: Comandante-Chefe; governo de Toquio]
+ REN21 --- AUD21[Convite diplomático enviado cap 10; acordo pendente]
+ MATOORG21 --- CON21[Mira 2 ou 4; Aira Yakumo 2: numeros contraditorios]
+ MATOORG21 --- SHU21[Shushut Katsura: comandante mencionada cap 10; unidade pendente]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2810,3 +2828,25 @@ Projeto Ark mostra foguetes e tanque vazio caps 56–57. Johannes conclui que An
 **A20-26:** cap 52 chama Kanon/Gina líderes dos reforços, cap 53 descreve “God Eaters das equipes ALFA a PAPA”, confundindo associação Fenrir e designações Baluarte; não absorver contingente inteiro. **A20-27:** cap 54 reivindica independência da Barragem, mas seus moradores não são consultados em cena. **A20-28:** cap 57 diz tanque vazio embora cap 33 mostre Annette emergindo em outra câmara de Aegis; relação exata dos recipientes/locais não está resolvida. **A20-29:** cap 60 anuncia fim da Fenrir, mas Tsubaki, Sede, unidades e instalações ainda operam; marcar como declaração política, não dissolução administrativa confirmada.
 
 **Para reconstrução histórica:** apresentar Sede Fenrir, Ilha Aegis, Barragem e Infinity como ambientes distintos; projeto Ark/Aegis separados; estados construída/em construção/reivindicada; voz civil da Barragem, ética da pesquisa, autonomia de Annette, decisão operacional de Tsubaki, memória de Lindow e evolução de Lenka/Alisa. **Arco 20 concluído:** leitura sequencial 1–2045, 60 capítulos, 9 passagens; 20/25 arcos (80%). Diagramas desenhados 14.3/13.6, propostas 15.22/15.15 dos arcos anteriores ainda requerem incorporação. Originais preservados. **Retomada exata: arco 21 linha 1, após página dos diagramas e integração solicitadas.**
+
+
+## Diário de leitura — Arco 21: A Reconquista de Mato
+
+Fonte: [arco 21](../historias/cronicas-da-baluarte/21-a-reconquista-de-mato.md), 1.929 linhas. Trabalho mantido em `codex/analise-arcos-21-25`; sem envio à main até conclusão do arco 25 e conferência da issue #183, conforme orientação do autor.
+
+### Passagem 1 — linhas 1–180, capítulos 1–6 (parcial)
+
+A Infinity sai do mundo God Eater e entra em Mato. **Hajime Nagumo** opera navegação e trilhos, **Asagi Aiba** monitora reatores Argent, sem nova patente. Slayer declara Mato território Baluarte, mas não há tratado, consulta pública ou reconhecimento do governo; classificar como **reivindicação**. Kyouka, Tenka, Aoba e Yuuki reagem com apreensão e discordâncias; Capitãs Fubuki (9ª), Mira (2ª) e Yakumo (5ª) têm liderança externa mantida. O texto cita bases das Unidades 6/7 e não formaliza mudança dessas lideranças. Godzilla/Kong presentes; Kong ajuda em construção cap 4, sem prova de filiação militar.
+
+Portal de Ascensão descrito com 25 km cap 3; Estradas Eternas, ferrovia MagLev e patrulhas MARPS 2 aparecem operacionais. **Argus**, dezesseis satélites lançados cap 5; “baixa altitude” e “geoestacionárias” coexistem na mesma descrição: **A21-01**, atributos orbitais ficcionais contraditórios, sem corrigir texto. VEGA comunica reclassificação das unidades para suporte logístico cap 4, mas Slayer volta a pedir incursões a Kyouka/Tenka cap 5: **A21-02**, estado e consentimento institucional da reclassificação pendentes. Detecção de oito assinaturas divinas é relatada pela IA; Taikyoku identificado em imagem processada, método e alcance de vigilância não provados fora da ficção. **A21-03:** infraestrutura enorme surge pronta entre retorno e cap 3 sem cronograma de obras; não inferir construção prévia.
+
+Vozes: Slayer fala em estratégia e proteção de famílias, Mira reage com indignação, Fubuki pondera escala, Tenka mistura humor e preocupação, Aoba vê perda de autonomia, Kyouka procura adaptação. **Evento histórico:** maquete da infraestrutura e transformação institucional de Mato, com falas divergentes das Capitãs e distinção entre anúncio, execução e reconhecimento. Diagramas desenhados 14.4/13.7. Arco 21 180/1929; 20/25 completos. **Retomada exata: linha 181.**
+
+
+### Passagem 2 — linhas 181–360, fim cap 6 e capítulos 7–11 (parcial)
+
+Plataformas de lançamento e railguns aparecem; Argus dá suporte de rastreio. Godzilla age por conta própria em duas cenas de demonstração, sem ordem direta registrada; interpretação de Slayer/Yuuki sobre intenção do Titã não é fala de Godzilla. Ventilação dissipa névoa, pátio da 7ª vira centro logístico, estradas/ferrovia funcionam. **Cap 8 marca duas semanas desde chegada**, dando duração ausente na passagem anterior. Ren Yamashiro é Comandante-Chefe das unidades externas e chega com exigência do Governo de Tóquio; cap 10 envia convite formal à Baluarte, recebimento cap 11. Não há aceitação de soberania Baluarte pelo governo. Kyouka e Tenka intermediam conversa, Ren mantém desafio e autoridade própria.
+
+**A21-04:** cap 8 mostra Ren chegando de blindado, cap 9 narra novamente chegada por nave e descoberta da mesma infraestrutura; duplicação/reescrita sem transição. **A21-05:** Mira é 2ª Unidade caps 4/7, mas 4ª cap 10; Aira Yakumo é chamada comandante da 2ª cap 10, Yakumo Ezo da 5ª cap 4. Não fundir Aira e Yakumo Ezo, nem corrigir numeração sem autor. **A21-06:** cap 8 Yuuki atribui baforada de Godzilla a satélite espião do governo, enquanto cap 9 diz anomalia dimensional Argus; ambos são explicações de cena possivelmente repetida, sem prova de satélite. **A21-07:** Shushut afirma ouvir que Quebec existe e Nagumo a lidera; é rumor em diálogo, não confirmação de comando. **A21-08:** Mira repete boato de que Slayer não fala, contradito por longos discursos nos caps 1–7 e 10–11.
+
+**Evento:** mostrar transformação física de Mato junto da reação crítica das capitãs, testemunhos de Ren/Tóquio e limites da vigilância; apresentar renomeação de setores como decisão disputada. Diagramas 14.5/13.8. Arco 21 360/1929, 20/25 completos. **Retomada exata: linha 361.**
