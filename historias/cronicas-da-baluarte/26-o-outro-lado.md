@@ -23319,7 +23319,7 @@ O Kamui não respondeu. Quem respondeu foi uma voz da porta. Funda. Seca.
 
 **Slayer:**
 
-— Um dia você decide. Não hoje.
+— Um dia você decide. Não hoje. Kamui, obrigado por parar quando ela pediu.
 
 A sala inteira virou.
 
@@ -23329,7 +23329,7 @@ O Slayer olhou para a Koneko. Só para ela.
 
 **Slayer:**
 
-— Coisa que a gente segura não some porque a gente não olha. Ela espera. Quando você estiver pronta para olhar, você olha. Com alguém do lado.
+— Coisa que a gente segura não some porque a gente não olha. Ela espera. Quando você estiver pronta, pode olhar com alguém do lado. Pode ser a sua equipe. Pode ser a Misha. Você escolhe, Koneko.
 
 **Koneko:**
 
@@ -23337,7 +23337,7 @@ O Slayer olhou para a Koneko. Só para ela.
 
 **Slayer:**
 
-— Então você não estava precisando. E está tudo bem.
+— Então ninguém aqui vai decidir por você. Treinar é aprender onde está o seu limite, não dar a outra pessoa o direito de atravessá-lo.
 
 A Koneko olhou para o chão. Depois para a armadura de novo.
 
@@ -23357,9 +23357,23 @@ O Slayer ficou quieto um tempo. A sala inteira esperou.
 
 **Slayer:**
 
-— Todo dia.
+— Todo dia. Em alguns, consigo falar com alguém sobre isso. Hoje você fez essa pergunta na frente da sala inteira. Foi corajosa. Agora bebe água antes que o Kamui invente mais uma rodada.
 
-Ele virou. Foi embora. O barulho dos passos pesados foi sumindo pelo corredor. A sala ficou em silêncio por um tempo comprido, e depois o Archer desceu da viga, sem dizer nada, e foi até a Koneko, e entregou para ela uma toalha.
+O Slayer se afastou da porta. Deadpool apareceu atrás dele com duas garrafas e entregou uma a Koneko.
+
+**Deadpool:**
+
+— Serviço de hidratação da Baluarte. Hoje sem formulário, sem palestra e sem aposta sobre quem cai primeiro.
+
+**Koneko:**
+
+— Você apostou?
+
+**Deadpool:**
+
+— Apostei que os dois terminavam de pé. Quero meu dinheiro de volta do Soap.
+
+A sala respirou de novo. Archer desceu da viga e entregou uma toalha a Koneko.
 
 **Archer:**
 
@@ -24107,13 +24121,27 @@ E outros, que falaram menos. Um de barba, de jaqueta de campanha, o Troska, que 
 
 **MacDade:**
 
-— Todas as fotos que o Shockwave tem de vocês. Fui eu. Desculpa pela da Buchou comendo o bolinho de arroz. Ficou boa demais para eu não tirar.
+— Fui eu que tirei as fotos de observação. Inclusive a da Buchou comendo o bolinho de arroz. Devia ter pedido antes de mostrar para alguém.
 
-A Rias ficou vermelha. Depois, devagar, começou a rir.
+A Rias ficou vermelha. Não riu.
 
 **Rias:**
 
-— Um mês. Um mês vocês me viram comer.
+— Um mês vocês me seguiram, fotografaram meus amigos e acharam que um pedido de desculpas resolvia tudo?
+
+Sam não desviou os olhos.
+
+**Sam Fisher:**
+
+— Não resolve. As imagens privadas ficam restritas à investigação e vamos apagar as que não têm valor de segurança. Eu devia ter explicado isso antes de pedir que nos recebesse.
+
+**Rias:**
+
+— Quero saber quais ainda existem. Depois decido se aceito as desculpas.
+
+**Sam Fisher:**
+
+— Justo. Eu mesmo trago a lista.
 
 **Sam Fisher:**
 
@@ -24123,9 +24151,9 @@ Ele fez uma pausa.
 
 **Sam Fisher:**
 
-— A gente estava lá para saber se vocês eram perigosos. Depois de uma semana, a gente sabia que não eram. Depois de duas, a gente continuou lá porque queria ver como terminava.
+— A gente estava lá para avaliar o risco. Depois de uma semana, eu já não achava que vocês eram perigosos. Devia ter pedido para encerrar a vigilância antes.
 
-A Rias parou de rir.
+Rias cruzou os braços. Ainda queria a lista, mas ouviu a resposta.
 
 **Rias:**
 
@@ -24861,7 +24889,7 @@ Kratos abriu os olhos quando ela sumiu entre as plantas. O Slayer estava parado 
 
 **Slayer:**
 
-— Chá.
+— Chá. Windsom fez para a Asia, mas ela saiu antes de buscar. Trouxe uma caneca para você também.
 
 **Kratos:**
 
@@ -24869,7 +24897,7 @@ Kratos abriu os olhos quando ela sumiu entre as plantas. O Slayer estava parado 
 
 **Slayer:**
 
-— Eu sei. O Windsom fez demais.
+— Eu sei. Se não quiser, fico com as duas. Só não diga que invadi o seu momento de paz para cumprir uma missão diplomática da estufa.
 
 Kratos pegou a caneca. Provou. Não reclamou, o que naquela nave já valia como elogio.
 
@@ -24883,7 +24911,7 @@ Kratos pegou a caneca. Provou. Não reclamou, o que naquela nave já valia como 
 
 **Slayer:**
 
-— Você podia ter pedido companhia.
+— Você podia ter pedido companhia. Eu estava na ponte com uma pilha de relatórios, procurando uma desculpa para descer.
 
 Kratos olhou para ele por cima da caneca.
 
@@ -24895,7 +24923,7 @@ O capacete inclinou um pouco. O Slayer soltou um som baixo, quase uma risada.
 
 **Slayer:**
 
-— Toque justo.
+— Toque justo. A sala comum pode esperar; os relatórios, infelizmente, também.
 
 Ficaram em silêncio por alguns instantes. O Slayer não tentou preencher o espaço; sabia quando uma conversa já tinha dito o bastante.
 
@@ -25021,7 +25049,7 @@ O Price terminou o pão. Limpou a boca com o guardanapo. Pegou a xícara de chá
 
 O trenzinho não foi direto.
 
-O Price apertou um botão no painel da frente, e o trenzinho, em vez de descer, andou reto, para o meio da nave, e parou numa estação que nenhum deles tinha visto ainda. A plaquinha na parede dizia só *OSCAR*.
+Price desviou o trenzinho para uma estação desconhecida: *OSCAR*.
 
 **Price:**
 
@@ -25029,13 +25057,13 @@ O Price apertou um botão no painel da frente, e o trenzinho, em vez de descer, 
 
 As portas abriram para um salão.
 
-Não era um hangar. Não era um corredor. Era um salão de pedra, comprido, alto como uma catedral, com colunas grossas dos dois lados e, pendurada entre as colunas, uma fileira de bandeiras. Enormes. Cada uma de uma cor. Cada uma com um símbolo.
+Era um salão de pedra alto como uma catedral, com bandeiras entre as colunas.
 
-Uma verde-escura, com uma espada com asas. Uma branca, com um raio vermelho. Uma cinza-azulada, com a cabeça de um lobo. Uma amarela, com um punho fechado. Uma vermelha, com uma gota de sangue com asas. Uma preta, com uma mão de ferro. Uma azul, com um símbolo que parecia um U. Uma verde, com a cabeça de um dragão. Uma preta e branca, com um corvo. E, no fim do salão, sozinha, uma prateada, com um livro e uma espada.
+Havia espadas, raios, lobos, punhos, dragões e corvos bordados no tecido. No fim, sozinha, uma bandeira prateada trazia um livro e uma espada.
 
 E, embaixo das bandeiras, gente.
 
-Gigantes. Não como o Optimus, de metal. Gente. Homens de armadura, enormes, mais de dois metros e meio cada um, de ombros largos como portas, com capacetes debaixo do braço ou na cabeça. Cada grupo debaixo de uma bandeira. Todos parados. Todos em silêncio. Alguns rezando, de joelho. Alguns limpando arma. Alguns só de pé, olhando para frente.
+Homens de armadura, com mais de dois metros e meio, ocupavam o espaço sob cada bandeira. Alguns rezavam; outros limpavam armas. Todos ficaram em silêncio quando o trenzinho abriu as portas.
 
 O grupo da Rias parou na porta do trenzinho. Ninguém conseguiu dar o primeiro passo.
 
@@ -25279,7 +25307,7 @@ A Asia sorriu. Mais um nome para a lista. Mais um lugar para voltar.
 
 A última parada antes do porão era no fim das garagens.
 
-O trenzinho atravessou uma porta blindada, grossa como uma parede, e parou numa estação pequena, com guarda. Guarda de verdade. Soldados de farda verde-oliva, de capacete, com fuzil, parados dos dois lados da porta. Soldados japoneses. O Issei viu a bandeira pequena costurada no ombro.
+O trenzinho atravessou uma porta blindada e parou diante de guardas japoneses de farda verde-oliva. Issei reconheceu a bandeira nos ombros.
 
 **Issei:**
 
@@ -25295,11 +25323,11 @@ O trenzinho atravessou uma porta blindada, grossa como uma parede, e parou numa 
 
 O Price não respondeu. Desceu. Todo mundo desceu atrás.
 
-A estação dava para uma sala redonda. E, no meio da sala, girando devagar, sem barulho nenhum, tinha um redemoinho.
+A estação dava para uma sala redonda. No centro, girava um redemoinho azul.
 
-Azul. Do tamanho de uma casa. Girando no ar, sem tocar o chão, com uma luz que mudava de azul-claro para azul-escuro e de volta, e, no meio, lá no fundo do redemoinho, uma outra luz. Esverdeada. Como sol passando por água funda.
+Era do tamanho de uma casa, suspenso no ar. Uma luz esverdeada brilhava no fundo, como sol através de água funda.
 
-Não era como o arco do porão. Não tinha pedra. Não tinha corredor do outro lado. Era só o redemoinho, e o fundo dele, que parecia não acabar.
+Não se via corredor do outro lado, apenas uma profundidade sem fim.
 
 **Rias:**
 
@@ -25447,7 +25475,7 @@ E uma menina pequena, de cabelo azul-claro, curto, de olhar parado, com um cajad
 
 Foi a única coisa que ela disse.
 
-Atrás deles, perto da porta blindada, os outros da DELTA estavam de pé, quietos, em fila. Um sargento mais velho, de cabelo grisalho, de cara de pai de todo mundo, o Kuwahara, com as mãos nas costas. Uma moça alta, magra, de cabelo comprido, a Kurokawa, com uma maleta de médica. Um rapaz de farda impecável, o Tomita. Um mais novo, de cara de criança, o Kurata, que acenou para a Rory e levou uma bronca do Kuwahara por acenar. E outros, sete ou oito, de fuzil, quietos, que o Itami apresentou um por um, rápido, Nishina, Azuma, Tozu, Katsumoto, Sasagawa, Furuta, Higashi, e que acenaram um por um, de leve, sem sair da fila.
+Perto da porta, os outros da DELTA aguardavam em fila: o sargento Kuwahara, Kurokawa com a maleta médica, Tomita de farda impecável e Kurata, que acenou para Rory e levou uma bronca. Itami apresentou Nishina, Azuma, Tozu, Katsumoto, Sasagawa, Furuta e Higashi; ninguém deixou o posto.
 
 **Itami:**
 
@@ -25485,7 +25513,7 @@ O Slayer parou na frente da Rias.
 
 **Slayer:**
 
-— A Terra Oca. A gente chama de HQ. Lá fica quem não pode ficar na nave. Quem está ferido. Quem está velho. Quem só precisa de chão.
+— A Terra Oca. A gente chama de HQ. Lá ficam os feridos, os velhos, quem precisa de chão. Tem oficinas, cozinhas, crianças correndo onde não passa um caça por cima. Não construímos aquilo para guardar armas. Construímos para alguém poder voltar para casa.
 
 A Rias olhou para o redemoinho. Para a luz verde no fundo.
 
@@ -25507,7 +25535,7 @@ O visor ficou parado nela.
 
 **Slayer:**
 
-— Um dia.
+— Um dia. Primeiro quero que conheça as pessoas daqui. Depois conversamos com quem mora lá e marcamos a visita direito. Não vou levar um grupo inteiro de surpresa para a sala de jantar de ninguém.
 
 **Rias:**
 
@@ -25523,7 +25551,7 @@ O visor ficou parado nela.
 
 **Slayer:**
 
-— Todo mundo precisa um dia.
+— Todo mundo precisa um dia. Eu demorei demais para admitir o meu.
 
 Ele passou por ela. Passou pela fila da DELTA, que continuava em continência. Na porta blindada, parou. Virou o visor para o Itami. Para o mangá escondido atrás das costas.
 
@@ -25559,9 +25587,9 @@ O Issei olhou para a porta por onde a armadura tinha saído. Tentou imaginar o S
 
 ### O porão
 
-Depois do portal, o trenzinho continuou descendo, até o fundo da nave. Mais fundo que o hangar. Mais fundo que a sala de treino. Mais fundo que tudo que eles tinham visto.
+Depois do portal, o trenzinho desceu até o fundo da nave.
 
-O trenzinho desceu por um túnel inclinado, comprido, com as luzes passando rápido nas paredes. Depois parou numa estação pequena, quadrada, com uma porta enorme de metal na frente. Tão grande que o trenzinho parecia de brinquedo do lado dela.
+Parou diante de uma porta de metal tão grande que o trenzinho parecia um brinquedo.
 
 **Price:**
 
@@ -25569,9 +25597,9 @@ O trenzinho desceu por um túnel inclinado, comprido, com as luzes passando ráp
 
 A porta abriu.
 
-Era uma sala gigante. Quadrada. O teto tão alto que sumia no escuro. O chão de metal liso. As paredes cheias de caixas, empilhadas, cobertas por lonas, com números pintados em amarelo. Equipamento. Suprimentos. Coisas que o Issei nem tentou adivinhar.
+O teto sumia no escuro. Caixas numeradas ocupavam as paredes; Issei não tentou adivinhar o que havia nelas.
 
-E, no meio da sala, de pé, sozinha, uma porta.
+No centro havia uma porta solitária.
 
 Só que não era uma porta. Era um arco. Um arco de pedra, escura, lisa, com desenhos finos gravados nas bordas, que o Issei não conseguia ler. E alto. Muito alto. Quinze metros, talvez mais. Do tamanho de um prédio de cinco andares.
 
