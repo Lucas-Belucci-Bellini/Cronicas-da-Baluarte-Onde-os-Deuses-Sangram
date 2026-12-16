@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.26
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.27
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1169,6 +1169,8 @@ flowchart TD
  CYN25 --> JAS25[Jasmine Flameworth: entra na Baluarte cap 16]
  CYN25 --> ADV25[Arthur como Note e Tumbas Terriveis caps 14-19]
  ADV25 --> CROWN25[Tres coroas anunciam Alacrya e Seis Lancas cap 20]
+ CROWN25 --> XAC25[Arthur entra Academia Xyrus e comite disciplinar caps 21-23]
+ XAC25 --> INF25[Conquista e enfermaria caps 24-25]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1201,7 +1203,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.29
+## 14. Diagrama de comando das equipes — versão 14.30
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2146,6 +2148,8 @@ flowchart TD
  B --- VIN25[Vincent e Tabitha Helstea: anfitrioes em Xyrus]
  B --> JASM25[Jasmine Flameworth: convidada e integrada cap 16]
  B --- LANCE25[Seis Lancas: defensores nomeados pelas coroas; aliados]
+ ARTH25 --- ELI25[Elijah: colega da Academia Xyrus]
+ ARTH25 --- FAM25[Familia Leywin: visita Arthur na enfermaria cap 25]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3420,3 +3424,11 @@ Arthur ajuda Lilia e Ellie a perceber mana; Slayer implanta núcleos em Vincent 
 **A25-23:** cap 11 Slayer induz núcleos de mana em Vincent/Tabitha quase de imediato após Arthur testar hipótese de meditação em Lilia/Ellie. A cena não explicita avaliação de risco, duração do efeito ou consentimento informado dos adultos; a promessa feita às crianças é de prática por anos, não cura instantânea. **A25-24:** cap 16 Jasmine é integrada e recebe núcleo branco; registrar o convite e a decisão dela, mas verificar como status, habilidades e equipe são formalizados nos capítulos posteriores. **A25-25:** caps 14–19 avançam com aniversário de nove anos e salto de dois anos; situar Note, Sylvie e amizade com Tessia ao longo dessa cronologia. **A25-26:** cap 20 diz que Baluarte impulsionou aproximação das três raças, mas também descreve tratados e abertura da Academia decididos por reis ao longo dos anos. A agência das coroas, povos e Seis Lanças deve permanecer visível. **A25-27:** as Seis Lanças são escolhidas pelas coroas para proteger Dicathen em cooperação com Baluarte, não integrantes dela. **A25-28:** anúncio de outro continente se apoia em objeto espião recuperado e análise Baluarte; é evidência relatada, não declaração de guerra automática. Mostrar limites dos dados antes de mobilizar população.
 
 **Vozes:** no cap 16 Jin-Woo relembra ter sido o humano mais fraco e Slayer fala da recusa em ferir civis, duas motivações pessoais importantes para recuperar em futuras reescritas. Arthur constrói carreira local de aventureiro; Jasmine não é apenas receptora de poder, tem dor e escolha próprias. **Evento:** leilão, aniversário, taverna e anúncio público ampliam a Baluarte para além de combate; distinguir hospitalidade de exibição armada. Diagramas 15.26/14.29. Arco 25: varredura até 7598/96457; leitura integral confirmada até 815, demais capítulos desta passagem com amostragem por cenas. **Retomada para varredura: linha 7599 (capítulo 21).**
+
+### Passagem 5 — varredura estrutural das linhas 7599–12021, capítulos 21–25
+
+Cap 21 reúne baile, presentes, família e começo de Arthur na Academia Xyrus; os caps 22–23 introduzem comitê disciplinar, docentes, aula e uma proposta da diretora Cynthia. Cap 24 passa por exercício de conquista com Dante, Vergil e Jin-Woo e termina em enfermaria após despertar da fera de Arthur. Cap 25 acompanha visitas da família, amigos e Tessia, além da recuperação. O elenco da Baluarte aparece no cotidiano da escola, não só em batalha.
+
+**A25-29:** cap 21 Arthur pede que alunos da Baluarte possam usar uniformes próprios, autorizado por Cynthia; registrar como acordo específico da Academia, não poder geral da organização de mudar regras locais. **A25-30:** cap 24 exercício com figuras muito mais fortes que alunos e cap 25 ferimento/recuperação de Arthur; avaliar limites, responsabilidade docente e consequência para os demais participantes. **A25-31:** cap 25 Deadpool usa granada de luz junto ao leito de Arthur para acordá-lo, repetindo o padrão do taser do cap 5. Ele pode ser irreverente sem usar dispositivo de combate contra criança ferida; reação de Arthur não deve ser a única consequência. **A25-32:** momentos de família e Tessia no cap 25 oferecem material de intimidade e escolhas que serão úteis ao arco 26, mas personagens e mundos são distintos; transportar o **ritmo de convivência**, não copiar cenas ou relações. **A25-33:** a Academia, Cynthia e o comitê têm atribuições locais; a Baluarte ajuda ou participa conforme acordos, sem substituí-los no diagrama de comando.
+
+**Vozes:** Slayer participa da rotina de Arthur e da escola, Deadpool improvisa e provoca, Elijah discute a escolha acadêmica de Arthur, Alice e Reynolds mantêm humor familiar, Tessia surge como amiga afetada pelo risco de Arthur. Ao reescrever o arco 26, trazer equivalente de interação cotidiana para Rias e seu grupo após cap 30, mantendo a personalidade própria deles. Diagramas 15.27/14.30. Arco 25: varredura até 12021/96457; leitura integral confirmada até 815, cenas principais com amostragem. **Retomada para varredura: linha 12022 (capítulo 26).**
