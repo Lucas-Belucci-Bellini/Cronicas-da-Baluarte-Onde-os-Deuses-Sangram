@@ -4111,4 +4111,86 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 61 — De volta ao bairro:** 3.194 palavras (15,97 min). Reordenadas as cenas da chegada, do almoço, do entardecer e da noite para que o primeiro dia avance sem retornar ao desembarque. A convivência da semana seguinte mantém os moradores como participantes das decisões sobre acesso, ruído e circulação.
 - **Capítulo 62 — Nove bairros e uma planilha:** 3.192 palavras (15,96 min). Rias e Sirzechs tinham visto somente o projeto de uma base de apoio; a aprovação das compras coube ao conselho da Baluarte. O mapa distingue propriedade, espaços compartilhados e ruas públicas. A ata da reunião é provisória, pois contratos, custos e acesso ainda passam por revisão.
 - **Estrutura e duração:** estimativas incluem Markdown; a leitura em voz alta pode variar. Mantidos os 90 títulos e encerramentos, sem alteração dos arcos 1–25.
-- **Diagramas cumulativos:** mestre v15.47 e comando v14.50. Próximo lote: capítulos 63–65, assembleia, oficina e portal.
+- **Diagramas:** nenhuma relação de comando nova foi criada nesta passagem. Próximo lote: capítulos 63–65, assembleia, oficina e portal.
+
+
+### Passagem 34 — assembleia, oficina e portal, capítulos 63–65 (16/12/2026)
+
+- **Capítulo 63 — A assembleia dos vizinhos:** 3.198 palavras estimadas (15,99 min a 200 palavras/min). Assembleia dos vizinhos conferida: moradores fazem perguntas e votam regras de praça, trânsito e uniforme; Slayer responde sem tomar o lugar do conselho.
+- **Capítulo 64 — A rua da oficina:** 3.212 palavras estimadas (16,06 min a 200 palavras/min). Oficina conferida: projetos de moradores, tunagem e vistoria dos carros avançam para o evento sem corrida em rua aberta.
+- **Capítulo 65 — Um portal com endereço:** 3.244 palavras estimadas (16,22 min a 200 palavras/min). Portal conferido: destino, autorização, comunicação pública e acesso à casa privada do Slayer são tratados separadamente.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 35 — rotina e autorização do evento, capítulos 66–68 (16/12/2026)
+
+- **Capítulo 66 — A rotina da Baluarte:** 3.319 palavras estimadas (16,59 min a 200 palavras/min). Substituídas três cenas quase repetidas de café, proposta e quadro por decisões sobre carros, escala de trabalho e uma rampa usada pelos moradores.
+- **Capítulo 67 — A casa de Issei:** 3.159 palavras estimadas (15,79 min a 200 palavras/min). Corrigida a passagem temporal do videogame após o jantar e a referência ao almoço comunitário de domingo.
+- **Capítulo 68 — O barulho atrás do muro:** 3.224 palavras estimadas (16,12 min a 200 palavras/min). Substituídos a segunda entrega misteriosa, a segunda reclamação idêntica sobre refletores e a segunda assembleia pelo manifesto corrigido, teste da luz e devolutiva dos setores.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 36 — mapa, revelação e abertura, capítulos 69–71 (16/12/2026)
+
+- **Capítulo 69 — A cidade que estava escondida:** 3.259 palavras estimadas (16,30 min a 200 palavras/min). Substituídos a segunda caminhada pelos setores e o mapa repetido por testes da rota dos carros e um mapa para quem não participa da corrida.
+- **Capítulo 70 — A frente da casa:** 3.393 palavras estimadas (16,96 min a 200 palavras/min). Rias e Slayer percorrem os nove setores e discutem o nome Evento Histórico Parte 3; a inspeção inclui parada do circuito controlada pelos moradores. Ajustadas as etapas antes da votação.
+- **Capítulo 71 — A abertura do Evento Histórico Parte 3:** 3.258 palavras estimadas (16,29 min a 200 palavras/min). O segundo brinde de abertura repetia o primeiro; agora a cena recebe quem chegou do trabalho e orienta o público antes da bateria.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 37 — música, oficina e famílias, capítulos 72–74 (16/12/2026)
+
+- **Capítulo 72 — A rua começa a dançar:** 3.167 palavras estimadas (15,84 min a 200 palavras/min). Conferida a sequência do segundo dia: música, dança, baterias e as pausas entre atrações.
+- **Capítulo 73 — A oficina ganha plateia:** 3.133 palavras estimadas (15,66 min a 200 palavras/min). Conferida a oficina do terceiro dia: tunagem, demonstrações e participação de Issei sem transformar toda atividade em corrida.
+- **Capítulo 74 — O bairro acorda:** 3.247 palavras estimadas (16,23 min a 200 palavras/min). Corrigido “primeiro dia” para quarto dia; a segunda exposição quase idêntica de carros dos moradores virou uma volta de Rias na caminhonete da família.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 38 — palco, portal e pane, capítulos 75–77 (16/12/2026)
+
+- **Capítulo 75 — O palco e a oficina:** 3.174 palavras estimadas (15,87 min a 200 palavras/min). Corrigido “segundo dia” para quinto dia; mantida a alternância entre palco, música, oficina e carros.
+- **Capítulo 76 — A noite dos portais:** 3.158 palavras estimadas (15,79 min a 200 palavras/min). Corrigido “terceiro dia” para sexto dia; visitas pelo portal continuam registradas e distribuídas por horários.
+- **Capítulo 77 — O dia em que tudo quase atrasou:** 3.251 palavras estimadas (16,25 min a 200 palavras/min). Corrigido “quarto dia” para sétimo. A segunda revisão do painel virou teste visto da arquibancada; a segunda cena do jantar e do carro fantasma ganhou consequências próprias.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 39 — churrasco, classificação e final, capítulos 78–80 (16/12/2026)
+
+- **Capítulo 78 — A lista que não terminava:** 3.257 palavras estimadas (16,29 min a 200 palavras/min). Corrigido “quinto dia” para oitavo. História e fila quase repetidas viraram conversa de Price com Slayer e mudança da mesa de sobremesas para longe dos boxes.
+- **Capítulo 79 — A noite mais alta:** 3.356 palavras estimadas (16,78 min a 200 palavras/min). A final foi situada no décimo dia, após a classificação do nono. A desistência do piloto e a pergunta do morador deixaram de ocorrer duas vezes; a vaga permanece vazia.
+- **Capítulo 80 — O Evento Histórico Parte 3:** 3.527 palavras estimadas (17,64 min a 200 palavras/min). Reordenadas 29 seções para avançar da preparação à corrida, à festa e à limpeza. Cenas repetidas de largada, premiação e desmontagem viraram box, linha de chegada, despedidas e retorno da garagem à rotina.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 40 — visita ao inferno de Slayer, capítulos 81–83 (16/12/2026)
+
+- **Capítulo 81 — Quer conhecer?:** 3.218 palavras estimadas (16,09 min a 200 palavras/min). O capítulo já marca o retorno à tarde do último dia antes do encerramento mostrado no 80. Conferidos o convite do Slayer, a escolha de Rias e a entrada na Infinity.
+- **Capítulo 82 — Quinze minutos:** 3.100 palavras estimadas (15,50 min a 200 palavras/min). A limpeza da região dura quinze minutos. A narração deixou de voltar do décimo quinto para o décimo quarto minuto; preservadas as cenas do combate e a resposta de Rias.
+- **Capítulo 83 — O nome não explica o lugar:** 3.123 palavras estimadas (15,62 min a 200 palavras/min). Conferida a distinção entre os demônios do mundo de Rias e os inimigos do Slayer, sem transformar a região de guerra na terra natal dele.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 41 — retorno e primeiras conversas, capítulos 84–86 (16/12/2026)
+
+- **Capítulo 84 — O caminho de volta:** 3.140 palavras estimadas (15,70 min a 200 palavras/min). Conferidas as marcas no arco, os limites do que Rias viu e a conversa sobre o que pode contar ao retornar.
+- **Capítulo 85 — O irmão que acabara de chegar:** 3.100 palavras estimadas (15,50 min a 200 palavras/min). Sirzechs chega para a última noite após outras visitas mais curtas. Rias relata a experiência e pergunta como conversar com os amigos que estiveram na Infinity.
+- **Capítulo 86 — As mesmas pessoas da primeira visita:** 3.096 palavras estimadas (15,48 min a 200 palavras/min). Conferida a reunião privada com os amigos, com escolhas de assento, perguntas e pausas para quem precisa delas.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 42 — relato e perguntas do grupo, capítulos 87–89 (16/12/2026)
+
+- **Capítulo 87 — O que coube em quinze minutos:** 3.105 palavras estimadas (15,53 min a 200 palavras/min). Rias narra a paisagem, a contagem dos quinze minutos e sua reação enquanto o grupo escuta.
+- **Capítulo 88 — Paraíso para quem?:** 3.111 palavras estimadas (15,55 min a 200 palavras/min). Sirzechs usa a comparação com o paraíso como pergunta, não como definição do Submundo; o grupo considera o que ainda precisa saber.
+- **Capítulo 89 — Perguntem para mim:** 3.135 palavras estimadas (15,68 min a 200 palavras/min). Slayer entra na conversa, responde a Sirzechs e ao grupo e distingue o poder que mostrou dos limites que escolheu respeitar.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+
+### Passagem 43 — volta à festa, capítulo 90 (16/12/2026)
+
+- **Capítulo 90 — Voltar para a mesa:** 3.112 palavras estimadas (15,56 min a 200 palavras/min). A reunião termina com decisões sobre relatos futuros e retorno à mesa da festa, ainda antes da corrida e da limpeza do capítulo 80.
+- **Método:** estimativas incluem marcação Markdown; a duração real depende da leitura. Estrutura de 90 títulos e 90 marcadores finais preservada; arcos 1–25 não alterados nesta passagem.
+
+### Fechamento editorial do arco 26 (16/12/2026)
+
+Os capítulos 1–90 estão presentes. A passagem 43 conclui a revisão narrativa deste lote. As contagens de duração não substituem narração cronometrada; capítulos 51–90 permanecem no intervalo estimado de 15–25 minutos. Diagramas e metadados do site serão validados separadamente antes da integração à main.
