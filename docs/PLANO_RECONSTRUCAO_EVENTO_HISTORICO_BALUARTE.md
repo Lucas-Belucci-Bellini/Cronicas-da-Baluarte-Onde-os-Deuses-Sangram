@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 13.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1021,6 +1021,14 @@ flowchart TD
  LAN17 --- ARG17[Energia Argent ficcional: independência elétrica declarada]
  EV5017 --- FIM5017[Encerramento no quarto dia cap 35 a 36]
  ILH17 --- ANOM17[Assinatura mágica desconhecida cap 38: associação hipotética]
+ P70417 --> LAB517[Laboratórios científicos do quinto andar]
+ P70417 --> PAT17[Pátio residencial]
+ PORT17 --- ZP17[Zona portuária de carga]
+ B --- ARCA17[Arca-7: submarino de transporte]
+ ARCA17 --- GOD17[Godzilla Evolved: entidade autônoma associada]
+ B --- X4217[Ilha X-42: base reivindicada cap 42; reconhecimento pendente]
+ X4217 --- PX17[Portal dimensional em preparação]
+ PX17 --- P70417
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1053,7 +1061,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 12.6
+## 14. Diagrama de comando das equipes — versão 12.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1798,6 +1806,18 @@ flowchart TD
  JOG17 --- YUK17
  JOG17 --- SAY17
  NAT17 --- ENER17[Fiscalização energética local cap 37]
+ CHI16 --- MENT17[Mentoria de Kojou reconfirmada cap 39]
+ MENT17 --- KOJ16
+ NAT17 --- AST17
+ B --- MAG17[Magus Craft: organização externa]
+ MAG17 --- KANON17[Kanon Kanase: estudante associada ao projeto Anjos Falsos]
+ KOJ16 --- KANON17
+ KOJ16 --- ALNAS17[Al-Nasl-Minium: familiar cap 40]
+ STARK16 --- PES417[Pesquisa científica conjunta cap 41]
+ PES417 --- TATCO16
+ PES417 --- MI16
+ NAT17 --- ETICA17[Divergência ética sobre proteção imediata cap 41]
+ B --- CMDAR17[Arca-7: comandante não identificado]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2490,3 +2510,7 @@ Final cap 30, caps 31–33 e parte 34. Baile oficial Vatler realizado cap 31, in
 ### Arco 17 — nona passagem (linhas 1441–1620)
 
 Final cap 34, caps 35–38 e início 39. Evento 50x encerra no quarto dia; transporte interrompido, aulas suspensas e conflitos comunitários. ALFA a MIKE recuperam instalações cap 36. Líderes MIKE mencionados no plural, nomes e hierarquia permanente pendentes. Stark cria servidor Minecraft, Tatsuya personaliza ATM 9, 256 GB RAM dedicada, mais de 100 participantes simultâneos, 1200 mods segundo Kojou cap 37. LAN House no nono andar, infraestrutura VEGA e Terra Oca, Energia Argent ficcional; independência da rede urbana declarada por Slayer, não verificação externa. Natsuki fiscaliza consumo. Chief coordena MIKE no jogo, não comprova comando permanente. Kratos mineração, Dante e Vergil arquitetura competitiva, Vergil biblioteca simétrica, Kojou, Yukina e Sayaka colaboração recreativa, Slayer desafios virtuais. VEGA identifica assinatura mágica desconhecida cap 38; vínculo com ilha de Kanade hipotético. Para evento: pavilhão digital, construção cooperativa, exposições virtuais e programação com descanso adequado. Condutas perigosas, consumo de álcool por menores, apostas, ocultação e perturbação urbana registrados criticamente sem instruções. Diagramas 13.3/12.6. Progresso 16/25 (64%). Retomada arco 17 linha 1621. Originais, main e Vercel preservados.
+
+### Arco 17 — décima passagem (linhas 1621–1800)
+
+Final cap 39, caps 40–42. Laboratórios quinto andar, pátio residencial, zona portuária, submarino de transporte Arca-7 com comandante desconhecido, Godzilla Evolved associado como entidade autônoma. Ilha X-42 reivindicada por Slayer cap 42, reconhecimento externo e administração permanente pendentes; portal com prédio 704 em preparação, não confirmado operacional. Magus Craft identificada por Stark cap 41 como organização ligada ao projeto Anjos Falsos e Kanon Kanase. Kanade e Kanon mantidas distintas; relação não confirmada. Al-Nasl-Minium familiar de Kojou cap 40, Regulus Aurum reconfirmado. Chief mentor de Kojou, Stark e Tatsuya pesquisa, MIKE apoio laboratorial, Astarte sob autoridade de Natsuki cap 41. Natsuki critica prioridade científica sobre proteção imediata; Kojou preocupado com Kanon, Slayer centralizador, Stark e Tatsuya analíticos. Para evento: exposição científica não operacional, representação marítima e diálogo entre autoridades independentes. Riscos, coerção e omissão de proteção registrados criticamente sem detalhes gráficos ou operacionais. Diagramas 13.4/12.7. Progresso 16/25 (64%). Retomada arco 17 linha 1801. Originais, main e Vercel preservados.
