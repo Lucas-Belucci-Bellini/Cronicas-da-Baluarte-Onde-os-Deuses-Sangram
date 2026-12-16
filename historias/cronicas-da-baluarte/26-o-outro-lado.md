@@ -10927,49 +10927,57 @@ Akeno ergueu uma sobrancelha.
 
 Rias guardou o telefone. Pensou no chá da quarta-feira, na promessa sobre os moradores de Kuoh e na própria casa. Cuidar de alguém não significava decidir tudo por essa pessoa. Era uma lição incômoda quando se aplicava ao próprio pai.
 
-### Do outro lado da rua
+### Uma coisa que a reforma não trouxe
 
-Na casa pequena, Ghost encontrou Price com o envelope nas mãos. Price já tinha escrito os parabéns pela reforma e agora parecia hesitar.
+Depois de guardar a fotografia, o pai de Issei percorreu os cômodos com um caderno de contas. Parou na cozinha, examinou a torneira nova e ficou um tempo olhando os armários.
 
-**Ghost:**
+**Pai do Issei:**
 
-— Manda.
+— A casa ganhou seis andares. As contas vão descobrir isso?
 
-**Price:**
+**Mãe do Issei:**
 
-— A família deles não pediu nossa opinião.
+— Já estou fazendo uma lista do que precisamos saber.
 
-**Ghost:**
+**Pai do Issei:**
 
-— Não é opinião. É um cartão.
+— E a manutenção do elevador?
 
-Price olhou para as palavras que tinha escrito.
+Issei nunca pensara naquele detalhe. Para ele, o elevador era uma coisa que existia porque uma porta de metal se abria quando apertava um botão.
 
-**Price:**
+Rias ouviu a pergunta da entrada.
 
-— Às vezes uma carta é só uma carta.
+**Rias:**
 
-**Ghost:**
+— Posso falar com quem organizou a reforma e pedir todas as orientações de manutenção. Não quero que vocês tenham despesas que não escolheram.
 
-— Finalmente.
+O pai de Issei fechou o caderno.
 
-O capitão riu pelo nariz e dobrou o papel. A senhora Fumiko poderia entregá-lo quando fosse visitar os Hyoudou. Não precisava haver um mensageiro da Baluarte, nem uma demonstração de tecnologia, nem uma revelação escondida.
+**Pai do Issei:**
 
-Ghost foi até a cozinha e pegou um dos pães deixados na mesa.
+— A gente agradece. Mas também queremos aprender. É nossa casa, afinal.
 
-**Ghost:**
+A frase ficou com Rias. Era a mesma ideia por trás do que Price dissera na reunião: oferecer proteção não significava assumir o lugar de quem tinha o direito de escolher.
 
-— E talvez o garoto pare de contar nossos andares.
+Asia apareceu com uma caixa de etiquetas para os armários. Issei pegou metade para ajudar.
 
-**Price:**
+**Issei:**
 
-— Você está otimista.
+— A primeira vai dizer panelas. É o grande mistério desta casa.
 
-**Ghost:**
+A mãe dele apontou para o armário acima da pia.
 
-— Só estou com fome.
+**Mãe do Issei:**
 
-Price guardou o envelope. Do lado de fora, a rua estreita começava a acender as luzes. Uma casa nova e uma casa pequena faziam parte da mesma vizinhança. Nenhuma delas precisava ser explicada inteira naquela noite.
+— Comece por aquele. E não escreva transferidos em nenhuma etiqueta.
+
+Issei parou com a caneta no ar.
+
+**Issei:**
+
+— Eu nem ia!
+
+Ninguém acreditou completamente. Rias riu. O caderno de contas continuou sobre a mesa, lembrando que até uma casa construída por magia precisava de decisões humanas.
 
 
 ### A carta
@@ -11265,57 +11273,6 @@ Issei lembrou do bilhete guardado no caderno e do cuidado com que Ghost responde
 
 Ela não imaginava que, dali a pouco, pediria ao irmão algo muito mais extravagante que uma segunda reunião. Mas a pergunta de Issei continuaria com ela.
 
-### O limite antes da surpresa
-
-Depois de revelar ao irmão a hipótese sobre a nave, Rias insistiu numa condição.
-
-**Rias:**
-
-— Se houver uma tentativa de contato, não quero envolver alunos comuns. Nem professores. E não quero que a gente apareça no céu sem avisar e provoque uma reação que ponha Kuoh em perigo.
-
-Sirzechs se apoiou no batente da janela.
-
-**Sirzechs:**
-
-— Você quer uma resposta, não uma guerra.
-
-**Rias:**
-
-— Eu quero que eles saibam que percebemos. E quero descobrir por que ainda não podemos conversar sobre isso.
-
-**Sirzechs:**
-
-— Essas duas coisas nem sempre podem acontecer ao mesmo tempo.
-
-Rias aceitou. Era incômodo perceber que o irmão tinha razão.
-
-**Rias:**
-
-— Se pedirmos autorização e disserem não, paramos. Não vamos transformar uma recusa numa provocação.
-
-Sirzechs observou a irmã por alguns segundos.
-
-**Sirzechs:**
-
-— Então a primeira coisa a preparar não é um avião. É uma conversa.
-
-Rias pensou no convite escrito à mão que fizera Price entrar no clube. A menor das iniciativas daquele mês tinha produzido mais resultado do que semanas de observação. Talvez o tamanho de uma pergunta nunca tivesse sido medido pelo tamanho da coisa que tentava alcançar.
-
-**Rias:**
-
-— Eu ainda quero saber o que existe lá em cima.
-
-**Sirzechs:**
-
-— E vai continuar querendo depois das férias.
-
-Ele olhou para a faixa de céu sobre a cidade. O sorriso desapareceu por um instante. Havia algo ali, e era maior do que a irmã conseguia imaginar. Mas o fato de conseguir enxergar uma forma não lhe dava o direito de decidir por quem estava dentro dela.
-
-Quando Issei se aproximou da janela, Sirzechs não o impediu de acenar. Era um gesto infantil, talvez inútil. Também era o único pedido daquela tarde que não exigia nada de ninguém.
-
-Rias ficou ao lado dos dois. Esperou que o aceno terminasse e deixou a mão de Issei baixar antes de voltar para o quadro.
-
-
 ### A visita
 
 Na sala do clube, às quatro da tarde, a Rias estava de pé na frente da lareira.
@@ -11429,6 +11386,54 @@ Depois o Sirzechs riu. Uma risada baixa, de verdade, de quem não esperava aquil
 **Rias:**
 
 — Quero que eles saibam que a gente sabe.
+
+### O limite antes da surpresa
+
+Depois de revelar ao irmão a hipótese sobre a nave, Rias insistiu numa condição.
+
+**Rias:**
+
+— Se houver uma tentativa de contato, não quero envolver alunos comuns. Nem professores. E não quero que a gente apareça no céu sem avisar e provoque uma reação que ponha Kuoh em perigo.
+
+Sirzechs permaneceu diante da mesa, com as mãos cruzadas.
+
+**Sirzechs:**
+
+— Você quer uma resposta, não uma guerra.
+
+**Rias:**
+
+— Eu quero que eles saibam que percebemos. E quero descobrir por que ainda não podemos conversar sobre isso.
+
+**Sirzechs:**
+
+— Essas duas coisas nem sempre podem acontecer ao mesmo tempo.
+
+Rias aceitou. Era incômodo perceber que o irmão tinha razão.
+
+**Rias:**
+
+— Se pedirmos autorização e disserem não, paramos. Não vamos transformar uma recusa numa provocação.
+
+Sirzechs observou a irmã por alguns segundos.
+
+**Sirzechs:**
+
+— Então a primeira coisa a preparar não é um avião. É uma conversa.
+
+Rias pensou no convite escrito à mão que fizera Price entrar no clube. A menor das iniciativas daquele mês tinha produzido mais resultado do que semanas de observação. Talvez o tamanho de uma pergunta nunca tivesse sido medido pelo tamanho da coisa que tentava alcançar.
+
+**Rias:**
+
+— Eu ainda quero saber o que existe lá em cima.
+
+**Sirzechs:**
+
+— E vai continuar querendo depois das férias.
+
+Sirzechs ficou pensativo. Ainda não tinha visto a nave com os próprios olhos; a hipótese de Rias era grande demais para ser tratada como certeza. Antes de tomar qualquer decisão, queria olhar para o ponto que ela indicava. Rias aguardou, sem confundir a disposição do irmão em ajudar com a garantia de uma resposta.
+
+
 
 O Sirzechs se levantou, ainda sorrindo, e foi até a janela.
 
