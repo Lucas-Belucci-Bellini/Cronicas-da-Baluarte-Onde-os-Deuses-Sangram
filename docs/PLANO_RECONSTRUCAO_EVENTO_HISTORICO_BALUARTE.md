@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 9.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 9.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -344,6 +344,13 @@ flowchart TD
  BRUNE13 --> ARTE13[Artesium: capital citada cap 44]
  ARTE13 --> SAINT13[Saint-Groel: santuário visitado cap 46; patrimônio de Brune]
  ARTE13 --> NICE13[Palácio de Nice: sede real]
+ ARTE13 --- CAP13[Capital administrativa e cerimonial cap 51]
+ ALS13 --> RES13[Residência oficial da monarquia e QG de defesa]
+ ALS13 --> PORT13[Portal de Alsace: acesso público fechado cap 54]
+ PORT13 --- TO6
+ TO6 --> PAL13[Palácio tecnológico real cap 55]
+ PAL13 --> MED13[Ala médica]
+ BRUNE13 --- UNI13[União Brune e Zhcted anunciada cap 54; administração pendente]
  ARTE13 --- INC13[Incêndio da capital relatado por Mashas cap 45]
  SAINT13 --> DUR13[Durandal: reconhecimento ficcional da herdeira cap 46]
  SAINT13 --> ENTR13[Entradas: praça central, templo de Mosha, cemitério]
@@ -801,7 +808,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 8.8
+## 14. Diagrama de comando das equipes — versão 8.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1212,7 +1219,13 @@ flowchart TD
  ELL13 --- TECV13[Colaboração Ellen e BT: blindagem do satélite]
  TITTA13 --- LOGT13[Logística alimentar e cuidado dos trabalhadores cap 17]
  ECHO11 --- ENGE13[Engenheiro não nomeado no projeto orbital cap 17]
- EXT13 --- REG13[Regin Estelle: legitimidade reconhecida pela Durandal cap 46; coroação pendente]
+ EXT13 --- REG13[Regin Estelle: Rainha de Brune coroada cap 50]
+ REG13 --- FAR13[Faron: soberano anterior; recuperação médica cap 50]
+ TIG13 --- LUM13[Cavaleiro de Lumiere: conselheiro e aliado militar cap 49]
+ REG13 --- LIM13[Lim e Titta: apoio à comitiva cap 51]
+ EXT13 --- PAY13[Paylor Sakaki: médico cap 55]
+ EXT13 --- ECH13[Equipe ECHO: presença aérea cerimonial; liderança não identificada]
+ EXT13 --- KUR13[Mari Kurokawa: sargento e médica DELTA cap 49]
  REG13 --- TIG13
  EXT13 --- MASH13[Mashas Rodant: administrador veterano; vínculo com Vorn]
  REG13 --- VORPOL13[Vorn: apoio político circunstancial cap 48]
@@ -1769,3 +1782,7 @@ Fonte: [arco 13](../historias/cronicas-da-baluarte/13-o-reino-desconhecido.md), 
 ### Arco 13 — continuação (linhas 1201–1380)
 
 Caps 45–48 e início do 49. Mashas Rodant, administrador veterano, informa incêndio de Artesium atribuído a Ganelon. Saint-Groel visitado cap 46; Durandal reconhece Regin Estelle por mecanismo ficcional de autenticação, confirmando legitimidade narrativa, não coroação formal. Dragão Negro e Thenardier derrotados; Ganelon permanece no Palácio de Nice ao início do cap 49. Itami reconfirmado líder Delta cap 45; Chief lidera ALFA circunstancialmente cap 48, Titus mantém Ultramarines, Vorn recebe responsabilidade política e apoio a Regin. Não confundir soberania de Brune com autoridade Baluarte. Regin teme falta de testemunhas, Tigre encoraja, Chief explica registro visual com calma, Slayer delega explicações técnicas, Optimus auxilia remoção de destroços. VEGA e Delta colaboram na divulgação pública da prova; caps 47 e 48 repetem a transmissão, não presumir dois eventos distintos. A aceitação popular descrita não comprova unanimidade nem substitui procedimentos políticos. Para evento: projeções históricas não violentas, curadoria de Brune, participação de Regin e Vorn como proposta, demonstração de comunicação holográfica fictícia. Diagramas 9.5/8.8. Retomada: arco 13, linha 1381. Arcos originais e Vercel preservados.
+
+### Arco 13 — continuação (linhas 1381–1560)
+
+Final cap 49, caps 50–54 e início 55. Ganelon removido após julgamento proclamado por Regin; detalhes jurídicos pendentes. Faron concede a Tigre título Cavaleiro de Lumiere, Regin nomeia-o conselheiro e aliado militar. Mari Kurokawa explicitamente sargento e médica Delta. Faron recuperado pela medicina ficcional Delta cap 50, solicita que Slayer coroe Regin; coroação confirmada. Titus lidera Ultramarines presentes; ECHO participa da cerimônia aérea, comandante não identificado neste trecho. Chief usa humor seco, Kratos reage discretamente, Slayer mantém formalidade. Expressão Imperador (Titus) no cap 50 é ambígua e não comprova identidade ou mudança de patente. Cap 51 Artesium permanece capital administrativa e cerimonial; Alsace residência oficial e QG de defesa, Charlie restaura infraestrutura e mansão. Eleonora Viltaria, Ludmila Lourie, Sofya Obertas, Elizaveta Fomina e Olga Tamm nomeadas; texto menciona sete Vanadis mas não nomeia sete nesta passagem. Lim e Titta apoiam comitiva, Titta reaparece sem explicação explícita do resgate. Vorn declara união Brune/Zhcted cap 54, estrutura constitucional e reconhecimento externo pendentes; título Rei de facto e tratamento Comandante não estabelecem comando permanente das equipes Baluarte. Portal Alsace fechado ao público cap 54. Quase um ano depois palácio tecnológico e ala médica na Terra Oca, Paylor Sakaki médico, Jin-Woo demonstra humor. Para evento: precedente de cerimônia intercultural, humor entre líderes, música e projeções históricas, exposições estáticas e participação voluntária; não presumir acesso público aos portais. Diagramas 9.6/8.9. Retomada arco 13 linha 1561. Originais e Vercel preservados.
