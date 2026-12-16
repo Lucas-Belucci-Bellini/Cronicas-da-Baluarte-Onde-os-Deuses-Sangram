@@ -7668,7 +7668,7 @@ Ela observou o desenho da muralha, sem tocá-lo. Não reconheceu as letras. Isse
 
 Asia concordou. Antes de subir, Issei anotou no caderno o horário do chamado, o endereço, o pedido e o pagamento. Escreveu também que ouvira vozes perto do porão. Não acrescentou que havia um portal ali. Não tinha visto nenhum.
 
-### A segunda-feira da casa pequena
+### A quarta-feira da casa pequena
 
 Price não deixou a conversa terminar na bronca. Na manhã seguinte à noite do contrato, chamou Dante para verificar o que Issei realmente poderia ter entendido. Dante apareceu na cozinha com uma fatia de pão na mão.
 
