@@ -1922,6 +1922,8 @@ Quando Rias chegou, ele ofereceu a cadeira que havia separado. Ela agradeceu e c
 
 A reunião podia começar.
 
+Issei ainda não sabia se algum dos estudantes novos aceitaria um convite para conhecer o clube. Mas a ideia de uma conversa comum, sem que ninguém precisasse provar coisa alguma, parecia cada vez menos estranha. Ele decidiu guardar aquela possibilidade para quando todos estivessem mais tranquilos.
+
 ### Maluca
 
 No dia seguinte, depois da aula, a Rias contou tudo para a Akeno, na sala do clube.
@@ -2456,7 +2458,7 @@ O papel ficou no bolso do V durante muito tempo. O V tinha outras coisas para fa
 
 ### Chá às cinco
 
-No andar de cima da casa, na cozinha de verdade, a cozinha pequena, com a pia de verdade e a janela de verdade que dava para a rua, o Kezess estava sentado à mesa.
+No térreo da casa, na cozinha de verdade, a cozinha pequena, com a pia de verdade e a janela de verdade que dava para a rua, o Kezess estava sentado à mesa.
 
 Não era a primeira vez que ele passava pela casa. Passava duas vezes por dia, com a camuflagem de aluno por cima da túnica de sempre, como os outros, a caminho da escola e de volta. Mas era a primeira vez que ele parava nela.
 
@@ -2677,6 +2679,8 @@ Ele olhou para o desenho mais uma vez.
 — Ah. Uma árvore muito bonita.
 
 Alice guardou a folha sobre a mesa, perto dos pratos que usariam no jantar. Não queria que ela desaparecesse entre os outros papéis.
+
+Reynolds ficou mais um pouco junto à janela. Quando Alice lhe mostrou a lista, ele percebeu que a filha não estava pedindo apenas aulas. Estava pedindo um lugar naquele mundo. Os dois combinaram conversar sobre isso depois do jantar, com Ellie presente. Não queriam decidir tudo antes de ouvi-la.
 
 ### A pergunta da Ellie
 
@@ -2995,6 +2999,76 @@ O dragão demorou um pouco.
 
 *Então escute o que ela disse, parceiro.*
 
+### O nome das coisas
+
+Issei ainda segurava o copo quando voltou a falar.
+
+**Issei:**
+
+— Você sempre soube que era um dragão?
+
+**Ddraig:**
+
+*Que pergunta é essa?*
+
+— Uma pergunta normal.
+
+O silêncio que veio depois não foi de irritação. Pelo menos, Issei achou que não.
+
+**Ddraig:**
+
+*Eu sabia o que era antes de conhecer muitas das palavras que vocês usam para me descrever.*
+
+Issei olhou para a mão.
+
+— Então talvez eles saibam o que são, mesmo que você não saiba.
+
+*É evidente.*
+
+— Não parece tão evidente quando você fala deles.
+
+Ddraig não respondeu imediatamente.
+
+Issei tomou mais um gole de água. Na escola, quando alguém lhe perguntava sobre uma matéria que não conhecia, ele costumava tentar mudar de assunto. Às vezes fazia uma piada. Às vezes prometia estudar depois. Era estranho descobrir que um dragão tão antigo também podia ficar sem resposta.
+
+**Ddraig:**
+
+*Não confunda desconhecimento com fraqueza.*
+
+**Issei:**
+
+— Eu não confundi.
+
+*Ótimo.*
+
+— Mas você também não precisa saber tudo.
+
+Ddraig ficou quieto.
+
+A conversa parecia ter chegado a um lugar que nenhum dos dois esperava. Issei não sabia quanto tempo o dragão passara sem alguém com quem pudesse discutir uma dúvida sem transformar aquilo numa disputa.
+
+— Se eu encontrasse um deles amanhã, o que você gostaria de perguntar?
+
+*De onde veio.*
+
+— Só isso?
+
+*Para começar.*
+
+Issei assentiu.
+
+— Eu perguntaria o nome.
+
+*O nome não explica a natureza de uma criatura.*
+
+— Mas explica como chamar ela.
+
+Ddraig soltou um som baixo, quase uma resmungada.
+
+*Você tem um argumento, parceiro.*
+
+Issei colocou o copo na mesa. Pela primeira vez naquela noite, pensar nos dragões não lhe pareceu exclusivamente assustador. Havia uma diferença entre encontrar algo que não conhecia e encontrar um inimigo.
+
 ### O caderno do Issei
 
 O Issei pensou em levantar, atravessar o corredor e acordar a Rias.
@@ -3036,6 +3110,36 @@ Depois escreveu embaixo, menor:
 Fechou o caderno, guardou embaixo do colchão, apagou a luz e, finalmente, dormiu.
 
 O copo ficou na mesa, ao alcance da mão. Pela manhã, ele pretendia contar ao Kiba ao menos a parte dos dragões. Ao menos era o que dizia a si mesmo enquanto procurava uma posição confortável. O item sete, que não havia escrito, continuava na cabeça: “Perguntar por que alguém com uma nave daquele tamanho precisa se esconder de estudantes.”
+
+### Uma pergunta para amanhã
+
+Antes de adormecer de vez, Issei lembrou de uma conversa que tivera com Kiba na biblioteca. O amigo dissera que cada um sabia coisas que os outros não sabiam. Na ocasião, ele tinha achado aquilo uma maneira educada de dizer que precisava estudar mais.
+
+Agora a frase fazia outro sentido.
+
+Ddraig conhecia dragões. Rias conhecia a cidade. Akeno conhecia Rias. Asia sabia ouvir quando os outros estavam ocupados demais tentando responder. Nenhum deles tinha todas as respostas.
+
+E os transferidos, provavelmente, conheciam coisas que nenhum integrante do clube tinha sequer imaginado.
+
+Issei voltou a pensar na cadeira que deixara junto à mesa. Talvez não fosse uma ideia tão absurda.
+
+**Issei:**
+
+— Ddraig?
+
+*Ainda estou aqui.*
+
+— Quando você conheceu o Albion, vocês conversaram?
+
+*Isso foi há muito tempo.*
+
+— Não foi o que perguntei.
+
+O dragão não respondeu. Issei aceitou o silêncio. Não precisava resolver a história inteira de Ddraig naquela madrugada.
+
+— Boa noite.
+
+*Boa noite, parceiro.*
 
 ### A Sylvie
 
@@ -3116,6 +3220,26 @@ Arthur lembrou do jeito como o comandante conversara com a Rias sem mandar ningu
 A raposa permaneceu imóvel no telhado por alguns instantes. Uma moto passou na rua. Alguém chamou por um cachorro em um quintal distante. Kuoh continuava soando como qualquer cidade pequena, o que tornava aquele diálogo silencioso ainda mais estranho.
 
 O Arthur ficou um tempo calado, olhando a janela.
+
+Pensou em como explicaria a situação ao Slayer. Não queria apresentar Issei como um problema só porque o garoto carregava uma presença desconhecida. Ele próprio sabia como era ter uma ligação que outras pessoas não compreendiam.
+
+Sylvie levantou a cabeça.
+
+**Sylvie (mentalmente):**
+
+*Você está pensando em mim?*
+
+**Arthur (mentalmente):**
+
+*Também. Em como seria se alguém decidisse quem nós somos antes de conversar conosco.*
+
+Ela permaneceu quieta por um instante.
+
+**Sylvie (mentalmente):**
+
+*Então não faça isso com ele.*
+
+Arthur concordou. Aquela era uma decisão que podia tomar mesmo sem saber o que aconteceria no dia seguinte.
 
 **Arthur (mentalmente):**
 
