@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.11
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.12
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1120,6 +1120,10 @@ flowchart TD
  TEMP23 --- KHUS23[Tengu/Montanhas Khusha: rota proposta, territorio sagrado cap 55]
  TEMP23 --- FAL23[Falmen: Youm rei; divida perdoada cap 60]
  TEMP23 --> FLIGHT23[Voo inaugural Dreadnought: prometido para festival cap 59]
+ TEMP23 --> INAUG23[Dreadnought: voo inaugural caps 69-70]
+ TEMP23 --> TOUR23[Torneio e duelo Slayer/Veldora caps 71-76]
+ TEMP23 --- IMP23[Imperador da Humanidade: embaixada anunciada cap 78]
+ DREAD23 --> JIN23[Salto rumo ao mundo de Jin-Woo caps 79-80]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1152,7 +1156,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.14
+## 14. Diagrama de comando das equipes — versão 14.15
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2040,6 +2044,11 @@ flowchart TD
  RIM23 --- GOZ23[Gozu e Mezu: tribos juram lealdade a Tempest]
  RIM23 --- MOM23[Momiji: lider Tengu; alianca e casamento propostos]
  B --- DAN23[Dante: humor na recepcao Tengu cap 56]
+ RIM23 --- MAS23[Masayuki: visitante, participa e escolhe ir na missao]
+ RIM23 --- FUZE23[Fuze: recebe convite e alerta politico]
+ RIM23 --- YU23[Yuuki Kagurazaka: convidado de Tempest]
+ B --- EMP23[Imperador da Humanidade: visitante; embaixada anunciada]
+ B --- JIN23C[Sung Jin-Woo: aliado a socorrer, nao integrante confirmado]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3146,3 +3155,18 @@ Festival continua em preparação: arena, turismo, gastronomia e voo inaugural p
 Conselho de Tempest decide deixar Slayer fora de audiência para evitar intimidação cap 51, mas Rimuru o convoca cap 52 para intimidar líderes Gozu/Mezu, que prometem parar hostilidades e depois juram lealdade a **Tempest** cap 53. **A23-26:** mudança de decisão ocorre em capítulo seguinte sem reflexão; lealdade obtida por medo difere de acordo livre. Filhos de Dagruel entram para treino com Shion, sem adesão à Baluarte. Elfos deslocados recebem proposta de refúgio no labirinto, investigação sobre Cazac segue cap 54. Tengu de Momiji contestam túnel nas Montanhas Khusha; Kaede propõe aliança e casamento Momiji–Benimaru cap 55. **A23-27:** proposta de Kaede e bênção de Hakurou não constituem consentimento dos dois; Momiji/Albis disputam em tom cômico cap 56, sem casamento confirmado. Dante chega para brincar com a situação e oferece exemplo da energia irreverente que o autor quer preservar.
 
 Slayer alerta Rimuru para comportamento do grupo do Herói da Luz cap 57, mas baseia previsão em caracterização genérica; chegada ainda pendente. Gazel critica impacto diplomático da Dreadnought cap 58 e Youm, rei de Falmen, visita cap 59. Rimuru **perdoa dívida de guerra de Falmen** cap 60 e Slayer apoia por estabilidade; decisão de Rimuru sobre sua dívida, não transferência de recurso da Baluarte. Rimuru parte em Pelican para Academia de Engracia cap 61, com conversa Yuuki iniciada cap 62. **A23-28:** caps 56 e 59 dizem Dreadnought já flutuar sobre Tempest, mas cap 58 anuncia saída da baia apenas no clímax e cap 59 promete “primeiro voo oficial” futuro; separar deslocamento preliminar de inauguração ou corrigir posição. **A23-29:** cap 57 chama quatro itens de “cinco pontos” e só enumera quatro antes do quinto, recurso dramático compreensível, mas contagem precisa. **Vozes:** Gazel repreende Rimuru como aliado, Youm tem preocupação administrativa e humor, Dante provoca, Momiji recusa obra invasiva em montanha sagrada, Slayer fala ao justificar apoio econômico. **Evento:** exibir trajetos de diplomacia, culinária e territórios com consulta local, humor Dante, participação de chefes civis e respeito a adesões voluntárias. Diagramas 15.11/14.14. Arco 23: 2440/3168; 22/25 completos. **Retomada exata: linha 2441.**
+
+
+### Passagem 7 — linhas 2441–2800, fim cap 62 e capítulos 63–71 (parcial)
+
+Yuuki aceita convite; Kagali demonstra interesse por expedição arqueológica às ruínas de Clayman, **proposta futura** cap 62. Rimuru busca cinco alunos da Classe S com Tiss, que decide acompanhá-los; transporte Pelican, amuletos de consumo no festival e hospedagem descritos caps 63–64. **A23-30:** cap 64 situa Dreadnought “estacionada nos céus”; cap 65 a põe de novo na baia e cap 69 narra primeira decolagem, reforça A23-28. Masayuki e seguidores chegam cap 65, Slayer ameaça com arma e Rimuru oferece entrada no torneio; convite aceito sob pressão, **A23-31**, não retratar como acordo livre ou modelo de resolução. Banquete reúne nobres, crianças, Hinata, Yuuki, Elmesia e outros caps 66–68. Yuuki alerta para pequenos reinos prejudicados pelas novas rotas; Hinata questiona influência excessiva de Rimuru. Elmesia tenta comprar maioria de ações da Baluarte e Slayer recusa; **A23-32:** existência, emissão e estrutura jurídica dessas ações não foram estabelecidas, e cap 68 passa a “pacto de respeito” sem contrato. Elmesia não se torna dona nem subordinada.
+
+Cap 69 registra **decolagem inaugural** da Dreadnought e discurso público de Rimuru. Cap 70 faz subida orbital com convidados e demonstração de gravidade artificial; Slayer atua como anfitrião e oferece exibição com Veldora, uma fala mais social. Cap 71 inicia torneio. **A23-33:** cap 69 manda desabilitar 15% de contenção para que espectadores sintam potência, após caps 14–16 terem enfatizado evitar dano colateral; rever decisão à luz da segurança de civis. **Vozes:** Kagali valoriza preservação cultural, Tiss cuida das crianças, Youm/Gazel/Gazel trazem perspectiva de estados menores, Yuuki critica logística, Elmesia negocia, Slayer participa da recepção mas ainda associa respeito a intimidação. **Evento:** consumo e visitas como experiências voluntárias, museu de ruínas, fórum de comércio justo, demonstração da nave com proteção civil efetiva. Diagramas 15.12/14.15. Arco 23: 2800/3168. **Retomada exata: linha 2801.**
+
+### Passagem 8 — linhas 2801–3168, final capítulos 71–80; arco encerrado
+
+Exibição Slayer–Veldora caps 71–76 começa na arena, ultrapassa contenção e é deslocada por portal para mundo de Kaijus, com imagens transmitidas. Ao retornar, os dois brincam e riem juntos cap 76: **referência concreta de personalidade do Slayer**, não apenas comandante silencioso. Imperador da Humanidade surge no festival cap 77; episódio de Horus mantém tom de crossover caótico, e cap 78 anuncia embaixada em Tempest. Anúncio, não construção ou embaixada operacional. V comunica situação de Sung Jin-Woo cap 79; grupo com Rimuru, santos e lordes embarca e Dreadnought salta. Cap 80 fixa objetivo de interceptar Monarcas em Seul durante transformação de Jin-Woo, deixando combate para o arco seguinte.
+
+**A23-34:** cap 71 apresenta Crisol ativado no início da exibição; cap 72 abre dizendo que os dois o guardam e optam por punhos, transição plausível mas a onda de choque inicial precisa ser alinhada. **A23-35:** deslocamento para “mundo desolado” com Kaijus não comprova ausência de habitantes; evitar dano colateral precisa incluir verificação do local. **A23-36:** cap 79 diz Sung entrou na Câmara do Arquiteto e viagem imediata; cap 80 Slayer decide esperar morte posterior pelos Monarcas em Seul, salto temporal ou plano alternativo não esclarecido. **A23-37:** cap 79 lista Elmesia junto do “Octagrama”, mas Elmesia é governante de Sarion, não integrante estabelecida desse grupo; manter identidades separadas. **A23-38:** cap 78 fala em empresas da “corporação Baluarte”, mas cap 68 recusa venda de ações e não fixa forma corporativa; evitar confundir entidade política/militar com empresa. **A23-39:** no arco 23, **Deadpool não aparece** (busca textual do nome pendente de verificação sistemática); sua ausência reforça pedido do autor de recuperar vozes irreverentes.
+
+**Síntese:** construção e batismo da Dreadnought; integração Tempest afirmada sem consulta mostrada; festival com estrada, corrida, comida, labirinto e diplomacia; voo inaugural e partida para Jin-Woo. **Evento Histórico Parte 3:** carros e cultura de oficina/corrida são canônicos neste arco; também há hospitalidade, comércio, amigos e humor de Dante/Veldora/Slayer. Usar isso para preparar festa automotiva dos caps 61–80 posteriores sem transformar toda a Baluarte em desfile de armas. **Arco 23 concluído:** 1–3168, 80 capítulos principais numerados mais um `### Capítulo 20` duplicado, 8 passagens; progresso **23/25 (92%)**. Diagramas 15.12/14.15. Originais preservados. **Retomada exata: arco 24 linha 1. Sem enviar à main antes de concluir o 25 e a issue #183.**
