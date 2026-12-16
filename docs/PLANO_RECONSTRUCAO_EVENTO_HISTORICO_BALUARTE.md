@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -405,7 +405,9 @@ flowchart TD
  B --- YOK14[Yokohama: soberania declarada cap 82; reconhecimento pendente]
  YOK14 --> AUDY14[Auditório da Competição de Teses]
  TO6 --> CCT14[Centro de Comando Tático: relação com QG pendente]
- YOK14 --- GAA14[Grande Aliança Asiática: antagonista]
+ YOK14 --- GAA14[Grande Aliança Asiática: neutralizada segundo cap 86]
+ ESC14 --- ONU14[ONU e autoridades japonesas: contestação cap 86]
+ TO6 --> HANG14[Hangares operacionais cap 86; equivalência com anteriores pendente]
  CN14 --> MON14[Arena Monolith Code: ambiente reconfigurável]
  CN14 --> IAAR14[IA das arenas e proteção dos participantes]
  QGC14 --> TRI14[Portais de triagem]
@@ -880,7 +882,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 10.0
+## 14. Diagrama de comando das equipes — versão 10.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1340,6 +1342,8 @@ flowchart TD
  NAO14 --- ERI14
  ASA14 --- BT14
  B --- YOKCO14[Yokohama: presença ALFA, BRAVO, DELTA e INDIA cap 83; sem mudança de comando]
+ YOKCO14 --- ALFEND14[ALFA: Space Marines e Chief reconfirmados cap 86]
+ TAT14 --- FAN14[Fantasma da Baluarte: denominação narrativa, não patente]
  TAT14 --- OFCO14[Coordenação da oficina temporária cap 63]
  TAT14 --- EQP14[Primeira Escola: liderança circunstancial cap 76]
  EQP14 --> LEO14[Leonhard Saijo]
@@ -1970,3 +1974,7 @@ Final cap 67, caps 68–80 e início 81. Battle Board caps 68–70: Erika primei
 ### Arco 14 — décima passagem (linhas 1621–1800)
 
 Final cap 81, caps 82–85 e parte 86. Convite oficial às nove escolas para intercâmbio permanente na Terra Oca e superfície; implementação pendente. Slayer amplia discurso de mérito para reconhecer esforço e persistência; Tatsuya e Miyuki valorizam oportunidades educacionais. Outubro de 2095 cap 82. Yokohama declarada território soberano pelo Slayer; reconhecimento externo e termos administrativos pendentes. Centro de Comando Tático e auditório da Competição de Teses identificados. Grande Aliança Asiática (GAA), relação com denominação Grande União Asiática anterior não esclarecida. ALFA, BRAVO, DELTA e INDIA presentes cap 83, sem substituição explícita de comandantes. Naotsugu Chiba oficial das Forças de Autodefesa e irmão de Erika; patente exata pendente. Tatsuya recebe responsabilidades circunstanciais, não novo comando permanente. Asagi e BT colaboram tecnologicamente cap 86. Crise de Yokohama e escalada posterior geram tensão diplomática; narrativa contém coerção e envolvimento de estudantes em conflito, não tomar como modelo de evento. Grupos de Kojou, Anos e Tatsuya demonstram confiança e confidencialidade; não inferir fusão institucional ou subordinação de Anos. Para evento: intercâmbio acadêmico voluntário, feira de teses, delegações independentes e convivência intercultural. Diagramas 10.7/10.0. Retomada arco 14 linha 1801. Originais, main e Vercel preservados.
+
+### Arco 14 — décima primeira passagem e encerramento (linha 1801 até EOF)
+
+Cap 86 final. ALFA com Space Marines e Chief reconfirmada. ONU e autoridades japonesas contestam atuação da Baluarte; Slayer reivindica jurisdição escolar, sem reconhecimento independente. GAA neutralizada segundo narrador; não presumir dissolução jurídica. Tatsuya denominado Fantasma da Baluarte, não patente nem comando permanente; BT o acompanha nos hangares da Terra Oca, equivalência com instalações anteriores pendente. Encerramento do arco confirmado. Síntese: Itogami, Dilhade e Primeira Escola são núcleos distintos; Vorn II lidera INDIA, Itami DELTA, Foxtrot 1 lidera esquadrilha, Tatsuya coordena grupo escolar e oficina temporária; não fundir autoridades. Concurso das Nove Escolas fornece precedentes de recepção, gastronomia, alojamento, exposições e intercâmbio voluntário. Separar propostas de festival de coerção e conflito narrados. Pendências: cronologia 2095/2106, escala territorial, reconhecimento político, comandantes não nomeados e efetivação do intercâmbio. Diagramas 10.8/10.1. Progresso 14/25 (56%). Próxima leitura: arco 15 linha 1. Originais, main e Vercel preservados.
