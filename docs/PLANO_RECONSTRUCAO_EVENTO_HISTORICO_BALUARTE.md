@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 11.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 11.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -430,7 +430,13 @@ flowchart TD
  FEN15 --- FUS15[Possível fusão dimensional: hipótese Tatsuya cap 20]
  FEN15 --- ABY15[Abyssal Dread: Categoria VI derrotado cap 21]
  TO6 --> DOC15[Docas de manutenção e abastecimento cap 21]
- B --- PIT15[Operação Pitfall: acontecimento histórico cap 22]
+ B --- PIT15[Operação Pitfall: encerrada cap 27; Fenda selada segundo narrativa]
+ TO6 --> ARM15[Seção de Armazenamento Mecanizado cap 28]
+ ARM15 --> MUS15[Hangar museu e passarelas superiores]
+ ARM15 --> CAT15[Inventário nominal de 28 modelos cap 28]
+ ARM15 --- SHA15[Drones Shao Industries: manutenção]
+ TO6 --- JAP15[Portal da fortaleza no Japão cap 27]
+ ANT15 --- END15[Destruição declarada cap 27; continuidade futura pendente]
  ANT15 --> PRE15[Precursores: hierarquia clerical relatada]
  ANT15 --> BIO15[Estruturas biomecânicas e clonagem ficcional]
  B --- FU15[Fortaleza Fuji: em construção caps 16–17; equivalência arco 6 pendente]
@@ -924,7 +930,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 10.7
+## 14. Diagrama de comando das equipes — versão 10.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1413,7 +1419,12 @@ flowchart TD
  B --- PITCO15[Operação Pitfall: liderança circunstancial Slayer]
  PITCO15 --- VGP15[VEGA: coordenação informacional]
  VGP15 --- JAR15[JARVIS: colaboração; hierarquia pendente]
- PITCO15 --- GZP15[Godzilla Evolved: aliado autônomo]
+ PITCO15 --- GZP15[Godzilla Evolved: aliado autônomo; retorno cap 27]
+ PITCO15 --- APEX15[Apex híbrido: aliado autônomo cap 25; distinto Apex Cybernetics]
+ APEX15 --- RAL15[Raleigh Becket: piloto Gipsy Danger cap 26]
+ APEX15 --- HER15[Herc Hansen: piloto Striker Eureka cap 26]
+ VGP15 --- MAN15[Supervisão de catalogação e manutenção cap 28]
+ MAN15 --- DR15[Drones Shao Industries]
  PIX15 --- FUCO15
  B --- LOG15[Oficiais de logística cap 18: liderança não nomeada]
  B --- EQ1215[Doze equipes ALFA até LIMA reconfirmadas cap 17]
@@ -2083,3 +2094,7 @@ Final cap 14, caps 15–18 e início 19. Inventário combinado Baluarte e naçõ
 ### Arco 15 — sexta passagem (linhas 901–1080)
 
 Final cap 19, caps 20–22 e parte 23. Abyssal Dread identificado como Categoria VI cap 20, derrotado cap 21. Tatsuya identifica possível fusão dimensional da Fenda com oceano, hipótese narrativa. Yukon recuperado e pilotado por Angelina cap 21; processo de recuperação não descrito, não presumir transferência de propriedade. Docas da Terra Oca reconfirmadas. Pixie colabora tecnologicamente com Tatsuya. Operação Pitfall cap 22 liderada circunstancialmente por Slayer; VEGA e JARVIS coordenam informações em conjunto, hierarquia não explicitada. Godzilla Evolved atua por iniciativa própria, não subordinado. Cap 22 descreve participação de 400 Jaegers, em tensão com prontidão variável e apenas 50 duplas qualificadas cap 14; mecanismo de resolução não confirmado. Cap 23 ainda em andamento, não antecipar desfecho de Godzilla. Slayer adota discurso de extermínio, registrar criticamente como posição do personagem, não proposta para evento. Para festival: exposição histórica não gráfica, pavilhão de IA, homenagem a equipes de manutenção e representação autônoma dos Titãs. Diagramas 11.4/10.7. Progresso 14/25 (56%). Retomada arco 15 linha 1081. Originais, main e Vercel preservados.
+
+### Arco 15 — sétima passagem (linhas 1081–1260)
+
+Final cap 23, caps 25–27 e início 28. Numeração salta cap 24 no trecho, não reconstruir conteúdo ausente. Apex híbrido originado de drone Shao Industries sobrevivente de 2035, torna-se aliado autônomo cap 25; distinto de Apex Cybernetics. Raleigh Becket piloto Gipsy Danger e Herc Hansen piloto Striker Eureka reconfirmados cap 26. Godzilla e Slayer retornam cap 27, Tatsuya e Pixie identificam sinais; Fenda selada e Anteverso destruído segundo narrativa e declaração Slayer, continuidade futura pendente. Portal da fortaleza no Japão, equivalência com outros acessos pendente. Cap 28 Seção de Armazenamento Mecanizado, hangar museu, passarelas superiores, drones Shao Industries sob supervisão VEGA. Integridade da frota 84% segundo VEGA, não equivale a disponibilidade operacional. Inventário conforme classificação local: Mark-1/2 Cherno Alpha, Coyote Tango, Romeo Blue, Tacit Ronin, Brawler Yukon; Mark-3/4 Gipsy Danger, Crimson Typhoon, Hydra Corinthian, Lucky Seven, Mammoth Apostle; Mark-5/6 Striker Eureka, Gipsy Avenger, Bracer Phoenix, Saber Athena, Guardian Bravo, November Ajax; protótipos/híbridos Obsidian Fury, Apex, Scrapper, Murder Witch; outros Tango Tasmania, Nova Hyperion, Vulcan Specter, Matador Fury; resgate Atlas Destroyer; experimentais Solar Prophet, Eden Assassin, Paladin Tornado. 28 nomes nesta lista, não inventário integral dos 400; identidade do Yukon em relação ao modernizado pendente. Não inferir pilotos adicionais ou propriedade exclusiva. Para evento: museu histórico estático, passarelas acessíveis, exposição de robótica e homenagem à manutenção. Diagramas 11.5/10.8. Progresso 14/25 (56%). Retomada arco 15 linha 1261. Originais, main e Vercel preservados.
