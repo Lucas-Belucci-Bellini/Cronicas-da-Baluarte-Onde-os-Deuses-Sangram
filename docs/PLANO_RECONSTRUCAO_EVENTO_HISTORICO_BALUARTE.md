@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -379,7 +379,18 @@ flowchart TD
  ESC14 --> CON14[Conselho Estudantil]
  ESC14 --> DIS14[Comitê Disciplinar: novos protocolos aprovados cap 36]
  ESC14 --- POS14[Posto avançado declarado cap 45; reconhecimento externo pendente]
- ESC14 --> PCE14[Portal do campus em instalação cap 46]
+ ESC14 --> PCE14[Portal do campus operacional caps 47–50]
+ TO6 --> CN14[Concurso das Nove Escolas 2095: abertura cap 55]
+ CN14 --> OBS14[Plataforma de observação]
+ CN14 --> EST14[Estádios flutuantes]
+ CN14 --> CRI14[Arenas de cristal: preparação ordenada]
+ CN14 --> MAG14[Trens maglev: preparação ordenada]
+ CN14 --> ALC14[Complexo de alojamentos]
+ ALC14 --> COMU14[Salões comunais, refeitórios e jardins suspensos]
+ ALC14 --- PAS14[Passarelas de ligação às arenas]
+ TO6 --> ECO14[Ecossistemas preservados: cap 58]
+ ECO14 --- WAR14[Warbats e fauna aérea]
+ ECO14 --- GRAV14[Gravidade binária e sol artificial: explicação ficcional]
  PCE14 --- TO6
  ESC14 --- BLA14[Blanche: antagonista derrotada neste episódio]
  BLA14 --- GUA14[Grande União Asiática: operativos mencionados]
@@ -848,7 +859,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.6
+## 14. Diagrama de comando das equipes — versão 9.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1293,7 +1304,14 @@ flowchart TD
  ESCOM14 --- TAT14[Tatsuya Shiba: interlocutor; acordo de cooperação cap 28]
  TAT14 --- MIY14[Miyuki Shiba: irmã]
  TAT14 --- BT14[BT-7274: colaboração analítica]
- TAT14 --- MAYA14[Maya Yotsuba: autoridade familiar; cargo exato pendente]
+ TAT14 --- MAYA14[Maya Yotsuba: autoridade familiar; propõe transferência do concurso cap 51]
+ MAYA14 --- NOVE14[Conselho dos diretores das nove escolas]
+ NOVE14 --- KUD14[Kudou Retsu: patriarca dos clãs]
+ NOVE14 --- MAY14
+ NOVE14 --- TAT14
+ NOVE14 --- MAS14[Ichijou Masaki: destaque da Terceira Escola; comando não confirmado]
+ NOVE14 --- BT14
+ ESCOM14 --- GUAR14[Guarda permanente UNSC cap 49; comandante não nomeado]
  ECH13 --- ECHO14[ECHO: divisão aérea confirmada cap 11]
  VEG14 --- SWL10
  RLCO14[Organização Rei Leão: liderança pendente] --> YUK14[Yukina Himeragi: missão de acompanhamento]
@@ -1897,3 +1915,7 @@ Final cap 22, caps 23–31 e início 32. Mansão dos Espectros em Tóquio, base 
 ### Arco 14 — sexta passagem (linhas 901–1080)
 
 Caps 33–45 e parte 46. Suzune Ichihara estrategista do Conselho cap 33. Mayumi aprova novos protocolos do Comitê cap 36, Miyuki designada elo entre Conselho e grupo disciplinar, Tatsuya responsável direto pelo grupo na escola; não implica comando permanente da INDIA ou superioridade sobre Slayer. Kojou confirma ingresso no Comitê cap 39. Mari mantém cargo de chefe, Mayumi presidência. Azusa demonstra interesse científico; Tatsuya analítico e preocupado com preservação da escola, Mayumi questiona intervenção e autonomia, Mari questiona limites, Suzune observadora. BT oferece auxílio tecnológico fictício a Tatsuya cap 41, aplicação não confirmada. Blanche derrotada neste episódio, operativos da Grande União Asiática mencionados; não presumir extinção das organizações. Primeira Escola declarada posto avançado cap 45, portal do campus em instalação cap 46; reconhecimento jurídico externo e conclusão do portal pendentes. Abril de 2095 reconfirmado cap 43. Distinguir aprovação interna de legitimidade externa e posições dos personagens de fatos independentes. Não transportar coerção ou punição física escolar ao evento. Para evento: palestras acadêmicas, mediação de conflitos, participação voluntária dos conselhos e exposições tecnológicas fictícias. Diagramas 10.3/9.6. Retomada arco 14 linha 1081. Originais, main e Vercel preservados.
+
+### Arco 14 — sétima passagem (linhas 1081–1260)
+
+Caps 47–57 e início 58. Portal escolar operacional e permanente caps 47–50; guarda UNSC permanente cap 49, comandante não nomeado. Associação de Magia e Dez Clãs contestam presença estrangeira cap 50; não presumir reconhecimento jurídico. Maya Yotsuba propõe transferência do Concurso das Nove Escolas cap 51; Kudou Retsu patriarca dos clãs, diretores participam, Tatsuya interlocutor técnico. Mayumi comunica decisão cap 52; BT recebe responsabilidade de preparação, maglev e arenas de cristal anunciados, funcionamento específico pendente. Ichijou Masaki destaque da Terceira Escola cap 53, não presumir liderança permanente. Plataforma de observação, estádios flutuantes, alojamentos, salões comunais, refeitórios, jardins suspensos e passarelas descritos caps 54–58. Abertura cap 55. Cap 56 repete chegada após abertura: ordem temporal interna a esclarecer. Gravidade binária, sol artificial, hidrologia e densidade de psions são elementos ficcionais, explicações atribuídas aos personagens. Cap 58 preservação ambiental e Warbats. Erika valoriza aprendizagem livre de preconceitos, Leo sociável, Suzune pesquisa possibilidades acadêmicas, Mikihiko deseja compreender magia local, Tatsuya enfatiza responsabilidade do conhecimento, Azusa curiosidade científica, Mizuki sensibilidade ambiental. Tatsuya concorda com permanência da Baluarte cap 47, em contraste com ressalvas de Mayumi; não inferir unanimidade. Desejo de permanência de estudantes não comprova transferência acadêmica efetiva. Para evento: precedente direto de recepção multiversal, transporte coletivo, alojamento, cerimônia, convivência e exposições ambientais; propostas de apresentações simuladas ou estáticas, acessibilidade e preservação de habitats. Não confundir Concurso das Nove Escolas com Evento Histórico dos 27 quarteirões. Diagramas 10.4/9.7. Retomada arco 14 linha 1261. Originais, main e Vercel preservados.
