@@ -4933,11 +4933,11 @@ Ele virou e foi embora, andando devagar, assobiando, com as mãos no bolso.
 
 ### O convite que ainda faltava
 
-Naquele mesmo fim de tarde, antes de deixar o laboratório, Rias encontrou uma mensagem de Sona em seu telefone. Não era uma ordem, nem uma cobrança. Sona queria saber se Rias concordava com a proposta de chamar o responsável pelos intercambistas para uma conversa oficial.
+Naquela sexta-feira, depois de Azazel se despedir deles na esquina, Rias recebeu uma mensagem de Sona no telefone. Ainda estava na calçada, diante da rua estreita. A visita tinha terminado, mas ela não sentia que estivesse mais perto de uma explicação. Não era uma ordem, nem uma cobrança. Sona queria saber se Rias concordava com a proposta de chamar o responsável pelos intercambistas para uma conversa oficial.
 
 Rias leu duas vezes. Azazel havia saído havia pouco da casa dos recém-chegados, e ela ainda tentava compreender a expressão que ele fizera ao voltar. O professor parecera impressionado. Mais do que impressionado: satisfeito por ter encontrado algo que não sabia nomear.
 
-Issei estava sentado perto da bancada, olhando os próprios dedos.
+Issei estava ao lado dela, junto ao muro da esquina, olhando os próprios dedos.
 
 **Rias:**
 
@@ -4999,7 +4999,7 @@ Rias escreveu para Sona que concordava com um convite sem acusações e gostaria
 
 **Rias:**
 
-— Vou falar com ela amanhã.
+— Vou responder agora. E perguntar quando ela pode nos receber. Não precisamos transformar sábado em dia de reunião só porque estamos preocupados.
 
 **Issei:**
 
@@ -5012,6 +5012,42 @@ Rias guardou o telefone e apoiou a mão no caderno dele.
 — Você vai terminar seus exercícios de matemática antes de tentar resolver o mistério do universo.
 
 Issei fez uma careta. Pela primeira vez em vários dias, ela pareceu satisfeita com alguma coisa que podia realmente controlar.
+
+### O que um convite muda
+
+Na manhã de sábado, Price encontrou o envelope deixado pela secretaria entre as correspondências da casa. Era um pedido de reunião. Não havia ameaças nem perguntas sobre a origem dos transferidos; havia questões sobre adaptação escolar, atividades e responsáveis. Por isso ele o leu duas vezes.
+
+**Price:**
+
+— Sona Sitri. Presidente do conselho. Ela assina como estudante, não como herdeira.
+
+Ghost estava perto da janela, segurando uma caneca.
+
+**Ghost:**
+
+— E você vai responder como responsável ou como capitão?
+
+**Price:**
+
+— Como responsável. Eles estão matriculados. Alguém precisa responder por isso.
+
+Ele pegou papel e caneta. Poderia entregar uma resposta impecável feita por Shockwave. Não queria repetir o erro dos formulários. Escreveu com a própria letra, riscou uma palavra, substituiu outra. Na segunda linha agradeceu a atenção ao bem-estar dos estudantes e sugeriu um encontro com a direção e o conselho na semana seguinte. Não prometeu explicações que não tinha autorização para oferecer.
+
+**Ghost:**
+
+— Vai contar ao Slayer?
+
+**Price:**
+
+— Antes de enviar. Mas não vou pedir ao Shockwave que revise minha caligrafia.
+
+Ghost levantou a caneca.
+
+**Ghost:**
+
+— Uma decisão sensata.
+
+Naquela mesma manhã, Rias recebeu a confirmação de Sona: a secretaria faria o convite chegar oficialmente e a conversa seria agendada para um dia letivo. Ao lado dela, Issei entendeu que a pergunta podia continuar aberta sem obrigá-los a vigiar uma casa inteira.
 
 ### Na ponte
 
@@ -5044,6 +5080,70 @@ Ele entendeu como aprovação. Fazia tempo que tinha aprendido a entender o sil�
 **Shockwave:**
 
 — A minha fecha.
+
+
+
+### Quando ninguém sabe
+
+O Azazel voltou ao laboratório ainda naquela sexta-feira. Havia deixado os biscoitos na casa de Price e trazido uma constatação incômoda: nenhuma de suas técnicas habituais tinha encontrado o limite daquela sala. Ele apoiou o casaco numa cadeira e abriu o caderno que Rias lhe mostrara antes da visita.
+
+Na página do Issei, quatro sinais continuavam separados por uma linha. Dois que Ddraig reconhecia como dragões. Dois que ele não sabia classificar.
+
+Azazel pegou um lápis e desenhou dois círculos em torno das palavras, não dos números. Era fácil transformar um indício em identidade quando se tinha pressa. Ele conhecia estudiosos que haviam arruinado décadas de pesquisa assim.
+
+**Azazel:**
+
+— Saber que uma criatura existe não é saber o nome dela.
+
+A voz saiu para a sala vazia. Ele guardou o caderno, porque não era dele, e escreveu num bloco próprio: pedir autorização para conversar com Issei e Ddraig, sem exigir resposta imediata. A visita à casa dos transferidos já havia sido uma investigação disfarçada de cortesia. Uma segunda visita, sem motivo declarado, não seria cortesia nenhuma.
+
+No corredor, uma professora perguntou se havia algo errado. Azazel respondeu que estava revendo uma hipótese.
+
+**Professora:**
+
+— De química?
+
+**Azazel:**
+
+— De convivência, desta vez.
+
+Ela achou que ele estava brincando. Ele não esclareceu.
+
+Mais tarde, recebeu de Rias uma mensagem curta: Sona preferia uma reunião com horário e pauta. Azazel releu e aprovou a escolha. Era mais fácil ser audacioso quando os riscos recaíam sobre outras pessoas. Era melhor que a decisão partisse de quem tinha de garantir que a escola continuasse aberta na segunda-feira.
+
+### A resposta que não era uma rendição
+
+No sábado, antes de levar a carta à secretaria, Price mostrou a Slayer a minuta da resposta. O comandante leu em silêncio, ao lado de uma janela da Infinity que exibia o céu de Kuoh.
+
+**Slayer:**
+
+— Você prometeu uma reunião.
+
+**Price:**
+
+— Prometi escutar. E responder ao que couber à escola.
+
+**Slayer:**
+
+— Eles vão querer saber mais.
+
+**Price:**
+
+— Eu também quereria.
+
+Slayer devolveu a folha. Havia nela uma palavra corrigida à mão. Não se parecia com as sessenta e oito fichas impecáveis, e isso era quase um alívio.
+
+**Slayer:**
+
+— Não use os alunos como escudo para nossas perguntas. Se houver algo que precisemos explicar, a responsabilidade é nossa.
+
+**Price:**
+
+— Entendido.
+
+Do outro lado do corredor, Soap tentava convencer Ghost de que uma reunião entre pais e professores era mais assustadora do que uma missão. Ghost não respondeu. Price ouviu a última frase, guardou a carta e foi embora antes que a piada ganhasse público.
+
+O encontro não estava resolvido. As diferenças entre as partes continuavam enormes. Mas, pela primeira vez desde a chegada, existia uma mesa que ambos os lados pretendiam ocupar por escolha própria.
 
 <!-- fim do capítulo 9 -->
 
@@ -5459,6 +5559,100 @@ Deadpool ergueu a mão cheia de farelo.
 
 Wade começou a procurar canetas nos bolsos. Erika olhou para Saber, que estava tentando esconder um sorriso. Pela primeira vez desde o duelo, a ideia de encontrar Kiba outra vez parecia menos uma luta e mais uma conversa que ela devia a ele.
 
+
+
+### O clube depois da aula
+
+Na quarta-feira, o professor de kendô deixou uma caixa de equipamentos na porta do dojo e pediu ajuda para conferir o material antes da reunião do clube. Kiba tinha ido devolver um formulário de atividades. Erika estava ali porque aceitara ajudar os alunos novos a organizar as espadas de bambu.
+
+Nenhum dos dois vestia protetor. Não havia plateia.
+
+**Erika:**
+
+— Você voltou.
+
+**Kiba:**
+
+— Faltou uma assinatura.
+
+Ele levantou a folha. Erika examinou a prancheta, percebeu a tinta fresca e riu.
+
+**Erika:**
+
+— Uma desculpa muito elaborada.
+
+**Kiba:**
+
+— Uma desculpa administrativa. A presidente do conselho aprovaria.
+
+O professor passou entre eles, deixou a lista sobre a mesa e pediu que organizassem os equipamentos em pares. Erika começou a separar as peças pelo estado de conservação, não pelo tamanho. Kiba percebeu e a acompanhou sem precisar de instruções. Em pouco tempo havia uma pilha para os materiais em boas condições e outra para os que precisavam de reparo.
+
+**Erika:**
+
+— É mais fácil perceber quem precisa de ajuda quando ninguém está tentando ganhar.
+
+Kiba olhou para a pilha de protetores.
+
+**Kiba:**
+
+— No duelo eu pensei que você quisesse me testar.
+
+**Erika:**
+
+— Quis. Depois percebi que estava falando com alguém, não avaliando uma arma.
+
+Ela ficou séria por um instante.
+
+**Erika:**
+
+— Sobre o convite sem bambu: desculpa. Foi uma maneira ruim de dizer que gostei de treinar com você.
+
+**Kiba:**
+
+— Obrigado por explicar.
+
+Erika esperou uma resposta maior. Kiba retomou a contagem dos equipamentos. Não era indiferença. Ele não pretendia exigir que ela contasse a própria vida para provar que uma desculpa era sincera.
+
+**Kiba:**
+
+— Podemos ajudar a turma a aprender os movimentos básicos na próxima aula. Sem competição.
+
+**Erika:**
+
+— Isso eu consigo fazer.
+
+Quando o professor voltou, encontrou os materiais separados e os dois discutindo se era melhor demonstrar os exercícios devagar ou deixar que cada iniciante encontrasse o próprio ritmo. Pareciam apenas estudantes responsáveis. Era uma aparência mais verdadeira do que qualquer uma das que haviam criado durante o duelo.
+
+### Uma informação que Kiba não transformou em prova
+
+Naquela tarde, Kiba contou a Rias que Erika pedira desculpas. O clube ouviu sem interromper. Xenovia quis saber se tinham marcado outro treino. Kiba disse que não.
+
+**Xenovia:**
+
+— Então você não descobriu se ela é mais forte.
+
+**Kiba:**
+
+— Não era o assunto.
+
+Rias fechou o caderno vermelho.
+
+**Rias:**
+
+— E o que você descobriu?
+
+**Kiba:**
+
+— Que ela se importa com o que disse. Isso não explica as armas, mas importa.
+
+Akeno apoiou a xícara no pires. Era a primeira vez que uma das notícias sobre os transferidos chegava sem aumentar o número de suspeitas. Não apagava as vinte espadas que ela vira. Também não obrigava ninguém a tratar Erika como ameaça por saber usá-las.
+
+**Rias:**
+
+— Vamos registrar as duas coisas separadas.
+
+Kiba assentiu. No caderno, Rias escreveu a observação do duelo numa linha e o pedido de desculpas em outra. Não havia seta ligando uma à outra. Ainda não.
+
 <!-- fim do capítulo 10 -->
 ## Capítulo 11 — O cheiro das sombras
 
@@ -5528,185 +5722,89 @@ Não chegou mais perto.
 
 Sabia que não devia.
 
-### Koneko e Issei
+### O que ela contou
 
-Ela não contou para a Rias.
-
-Ia contar. Ia chegar no clube e contar. Mas, quando chegou na porta da sala, viu a Rias lá dentro, no sofá, com o caderno vermelho aberto e a cara de quem não dormia direito fazia duas semanas, e viu a Akeno na janela olhando o pátio vazio, e viu a Sona saindo pela outra porta com uma sacola de papel. E achou que, se contasse que tinha um exército dentro de uma sombra, ia ser demais. Para hoje.
-
-Então esperou o Issei.
-
-Ele chegou atrasado, como sempre, correndo, com a mochila aberta. Ela pegou ele pelo braço, antes que ele entrasse, e puxou para o canto do corredor, embaixo da escada.
-
-**Issei:**
-
-— Koneko-chan? Que foi?
+Na quinta-feira, depois de observar Jin-Woo entrar na casa, Koneko voltou à escola pelo caminho comum. A bolsa parecia mais pesada, embora só tivesse um livro e um pacote de balas. No corredor do clube encontrou Issei, que carregava o caderno de matemática.
 
 **Koneko:**
 
-— Você anota as coisas.
+— Preciso contar uma coisa. Não sei explicar.
+
+Issei parou imediatamente.
 
 **Issei:**
 
-— Hã?
+— Eu também não sabia explicar o que Ddraig sentiu. Kiba me ajudou a separar o que eu sabia do que eu achava.
+
+Koneko contou do corredor de quarta-feira. Disse que sentira pessoas dentro da sombra de Jin-Woo, que as presenças haviam notado sua percepção e que ela se assustara. Depois contou que, na quinta, observara o transferido à distância e vira a sombra se mover. Quando chegou à parte do telhado, a voz ficou ainda mais baixa.
+
+**Issei:**
+
+— Você foi atrás dele?
 
 **Koneko:**
 
-— No caderno de matemática. Você anota as coisas dos transferidos.
+— Não cheguei perto. Mas fui.
 
-O Issei ficou vermelho.
+Issei não fez piada. Lembrou de Riley e de Ghost, de como achara que podia descobrir tudo sem fazer ninguém perceber.
 
 **Issei:**
 
-— A Buchou contou?
+— Eu fiz a mesma coisa. E não gostei quando me mandaram parar, embora eles estivessem certos.
+
+Koneko levou a mão ao pacote de balas, mas não abriu.
 
 **Koneko:**
 
-— Você mostrou pra todo mundo ontem.
+— A Buchou está cansada.
 
 **Issei:**
 
-— Ah. É. Mostrei.
-
-A Koneko olhou para ele. Do jeito dela, sem expressão. Mas ele já conhecia ela fazia tempo suficiente para saber que, por baixo daquela cara, tinha alguma coisa.
+— Eu sei. Só que, se escondermos isso, vamos repetir o meu erro. Posso entrar com você.
 
 **Koneko:**
 
-— Eu tenho uma coisa pra anotar.
-
-E contou.
-
-Contou do corredor. Da sombra. Das pessoas dentro dela. De todas viraram a cabeça. Contou dos telhados, da antena, da sombra se esticando sozinha. Contou baixo, rápido, sem olhar para ele, olhando para o chão.
-
-O Issei não interrompeu nenhuma vez. Quando ela terminou, ele tirou o caderno de matemática da mochila, abriu na página "TRANSFERIDOS", e escreveu, com a letra torta:
-
-"7. Sung Jin-Woo. Tem gente dentro da sombra. Muita. Viram a cabeça pra Koneko. A sombra se mexe sozinha (Koneko viu do telhado)."
-
-Ele olhou para o que tinha escrito.
+— Eu não tenho prova.
 
 **Issei:**
 
-— Koneko-chan.
+— Você tem o que sentiu. A gente pode dizer só isso.
 
-**Koneko:**
+Ele abriu o caderno e escreveu três frases, deixando espaço entre elas: «Koneko sentiu presenças numa sombra». «Na quinta, viu a sombra se mover». «Não sabe explicar o que percebeu». Escreveu também que ela observara Jin-Woo sem falar com Rias antes. Mostrou a página para Koneko; ela concordou com as palavras.
 
-— Hum.
+Na porta do clube, hesitou uma única vez. Issei não tentou falar por ela. Apenas abriu a porta e esperou.
 
-**Issei:**
-
-— Você também não quer contar pra Buchou ainda, né?
-
-**Koneko:**
-
-— Ela está cansada.
-
-**Issei:**
-
-— Eu sei.
-
-Os dois ficaram em silêncio embaixo da escada. Lá em cima, na sala do clube, dava para ouvir a voz da Akeno oferecendo chá.
-
-**Issei:**
-
-— Vamos fazer assim. A gente junta tudo. O que eu tenho, o que você tem, o que a Buchou tem, o que a Akeno-san tem. Tudo num lugar só. E quando a gente tiver bastante, a gente leva tudo de uma vez. Aí não é peso. Aí é um plano.
-
-A Koneko olhou para ele. Pela primeira vez na conversa, olhou direto.
-
-**Koneko:**
-
-— Você disse que não ia mais esconder as coisas da Buchou.
-
-O Issei ficou sem resposta. Lembrou do Kiba, do Riley e da própria promessa.
-
-**Issei:**
-
-— Disse. E estava certo quando disse. A gente pode contar o que você sentiu sem fingir que entende tudo.
-
-**Koneko:**
-
-— Você acha que ela vai acreditar?
-
-**Issei:**
-
-— Eu acredito em você. Isso já é alguma coisa.
-
-A Koneko tirou a bala de morango do bolso, desembrulhou, pôs na boca.
-
-**Koneko:**
-
-— Então entra comigo. Eu conto.
-
-### O que Koneko não contou
-
-A caminho do clube, Koneko parou diante da porta e escutou as vozes lá dentro. Rias perguntava a Akeno se havia encontrado alguma explicação para as imagens que vira. Akeno respondeu que não. Depois mudou de assunto e ofereceu mais chá.
-
-Koneko ficou com a mão na maçaneta.
-
-Tinha decidido não contar sobre Jin-Woo porque Rias parecia cansada. Mas, no corredor, enquanto Issei anotava sua história, percebera outra coisa: ela também estava com medo. Não sabia se do homem que passara por ela, das sombras que o seguiam ou da possibilidade de dizer em voz alta o que havia sentido.
-
-Issei apareceu ao lado dela.
-
-**Issei:**
-
-— Você ainda quer guardar aquilo?
-
-Koneko olhou para a porta.
-
-**Koneko:**
-
-— Quero pensar antes de falar.
-
-**Issei:**
-
-— Eu entendo.
-
-Ela ergueu os olhos. Issei parecia prestes a acrescentar alguma coisa e desistiu.
-
-**Koneko:**
-
-— Você contou sobre os dragões?
-
-**Issei:**
-
-— Contei. Mas só a parte que o Ddraig sabe. Não fiquei inventando o resto.
-
-Koneko ficou em silêncio. Era uma resposta diferente da que esperava.
-
-**Koneko:**
-
-— A Buchou ficou brava?
-
-**Issei:**
-
-— Não. Fez perguntas.
-
-Koneko segurou a maçaneta.
-
-**Koneko:**
-
-— Eu não sei responder todas.
-
-**Issei:**
-
-— Acho que ninguém sabe.
-
-Quando entraram, Rias levantou os olhos do caderno vermelho. Perguntou se eles tinham tido um bom dia. Koneko respondeu que não sabia. Rias fechou o caderno e deixou espaço para ela se sentar.
-
-Koneko contou primeiro o que sentira no corredor. Depois explicou que voltara a observar Jin-Woo e que não sabia o que havia visto. Rias escutou sem interromper. Quando terminou, perguntou se Koneko estava bem e se alguém havia se aproximado dela. Koneko disse que estava bem e que ninguém havia falado com ela.
+Rias estava junto ao sofá. Akeno arrumava o chá. Koneko sentou, com o pacote de balas fechado nas mãos, e contou tudo de novo, desta vez sem omitir a observação de quinta-feira. Falou devagar. Rias perguntou se Jin-Woo havia feito algo contra ela. Koneko respondeu que não. Perguntou se alguém a seguira. Também não.
 
 **Rias:**
 
-— Obrigada por me contar. Da próxima vez, venha até mim antes de tentar descobrir sozinha.
+— Obrigada por vir até mim. E obrigada por não dizer que sabe mais do que sabe.
 
 **Koneko:**
 
-— Tá.
+— Eu devia ter contado antes de ir atrás dele.
 
-Akeno aproximou uma xícara de chá da mesa. Koneko ficou olhando a própria mão sobre o pires. Não tinha deixado de ter medo do que havia sentido, mas já não estava carregando a pergunta sozinha.
+**Rias:**
 
-Naquela noite, colocou o pacote de balas na mesa do quarto e separou uma folha em branco. Escreveu duas frases: “Eu senti alguma coisa”. “Eu não sei o que era”.
+— Devia. Não quero que nenhum de vocês faça isso sozinho. Se ele não ameaçou ninguém, nós não vamos transformar a curiosidade em motivo para persegui-lo.
 
-Ficou olhando as palavras até perceber que elas podiam existir juntas. Agora, a conversa que precisava ter já tinha começado.
+Issei olhou para o caderno. Pela primeira vez, as anotações não eram uma lista de alvos a observar: eram perguntas que o grupo podia discutir com cuidado.
+
+**Akeno:**
+
+— Se ele percebeu que alguém o observava, talvez também esteja se perguntando quem somos nós.
+
+Koneko assentiu. A ideia não fazia o exército escondido parecer menor, mas mudava alguma coisa. Havia outra pessoa do outro lado do mistério.
+
+Rias fechou o caderno e passou o chá para Koneko. Ninguém exigiu que ela repetisse a experiência. Ninguém sugeriu uma nova vigia. Ela tomou o primeiro gole com as duas mãos em volta da xícara.
+
+### O que Jin-Woo escolheu não fazer
+
+Na mesma noite, Jin-Woo recordou a garota de cabelo branco e o momento em que seus soldados se viraram no corredor. Nem todos os que percebiam as sombras tinham meios de compreendê-las. Isso não os tornava inimigos.
+
+Ele poderia ter falado com ela na quinta-feira, quando a sentira no telhado. Não falou. Uma abordagem inesperada poderia assustá-la ainda mais, e o acordo de frequentar Kuoh como estudante não incluía converter cada descoberta numa demonstração de poder.
+
+Seu silêncio também tinha um custo: a menina continuaria imaginando o que havia visto. Jin-Woo sabia disso. Por enquanto, preferia conter os soldados e deixar que as perguntas seguissem o caminho que os próprios estudantes escolhessem.
 
 ### O exército quieto
 
