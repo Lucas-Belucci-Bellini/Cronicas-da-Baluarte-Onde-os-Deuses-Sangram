@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 11.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 11.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -413,6 +413,15 @@ flowchart TD
  TO6 --> ANF15[Anfiteatro de simulações fictícias cap 6]
  ANF15 --> OBS15[Sala de observação]
  TO6 --> VAL15[Vale de testes dos Jaegers]
+ TO6 --> HPR15[Hangar principal: seis Jaegers caps 8–9]
+ HPR15 --- JAE15[Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e DEUS IRAE]
+ TO6 --> HAL15[Hangar Alfa: setor reservado DEUS IRAE]
+ TO6 --- PRT15[Porto de conexão com superfície]
+ B --- ORB15[Estação espacial UNSC: identidade pendente]
+ B --- FRO15[Frota de 25 encouraçados: comando pendente]
+ B --- USN15[USNA: organização externa]
+ USN15 --> YUK15[Projeto Brawler Yukon Modernizado]
+ USN15 --> NOR15[Estaleiro Norfolk]
  TO6 --> COMP15[Comportas e elevadores de superfície]
  YOK14 --- SAG15[Baía de Sagami: crise cap 7]
  B --- ONU15[Auditório ONU Nova York: comunicação cap 8]
@@ -897,7 +906,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 10.3
+## 14. Diagrama de comando das equipes — versão 10.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1367,6 +1376,10 @@ flowchart TD
  LIM15 --> MEDCO15[Ala médica própria cap 5; responsável não nomeado]
  DILCO14 --- LINA15
  LINA15 --- INDIA14
+ LINA15 --- PY15[Major Shields: supervisão Projeto Yukon cap 10]
+ TAT14 --- EX15[Coordenação circunstancial ALFA, BRAVO e INDIA cap 9]
+ B --- TEN15[Tendo Choi: acompanhamento manutenção Jaegers cap 9]
+ B --- PIL15[Slayer: piloto DEUS IRAE cap 11]
  B --- SAGCO15[Sagami: ALFA, BRAVO, CHARLIE, DELTA, ECHO, INDIA, KILO e LIMA presentes; coordenação circunstancial]
  INDIA14 --- ERI14
  INDIA14 --- LEO14
@@ -2015,3 +2028,7 @@ Fonte 15-as-cinzas-do-amanha.md SHA 4b09795d32e3f16d0e1ad4347e77c3b1a453088c. Ca
 ### Arco 15 — segunda passagem (linhas 181–360)
 
 Final cap 4, caps 5–7 e início 8. Ala médica LIMA explicitada por Anos cap 5; responsável médico e relação com ala geral pendentes. Anos atua como mentor de Angelina, Tatsuya colabora, Chief presta apoio. Anfiteatro de simulações ficcionais, sala de observação, vale de testes dos Jaegers, comportas e elevadores de superfície. Baía de Sagami e auditório ONU Nova York identificados. Cap 7 ALFA e BRAVO sob coordenação circunstancial de Chief e Slayer; CHARLIE, DELTA, ECHO, INDIA, KILO e LIMA presentes, sem alteração formal de comando. Angelina acompanha INDIA, vínculo permanente não confirmado; situação STARS pendente. Kojou e Anos reconfirmados como referências de KILO e LIMA, cargos formais ainda não explícitos. Knifehead e Leatherback reaparecem e são derrotados; origem e identidade em relação aos primeiros arcos pendentes. Slattern no cap 6 é simulação, não presença física. Slayer afirma fechamento anterior da Fenda e suspeita de nova ameaça, hipótese ainda não confirmada. Cap 8 comunicação à ONU. Registrar coerção e exposição de estudantes a riscos como tensões narrativas, não modelos de treinamento ou festival. Para evento: assistência médica, exposições de Jaegers, simulações recreativas não perigosas e recepção diplomática. Diagramas 11.0/10.3. Progresso 14/25 (56%). Retomada arco 15 linha 361. Originais, main e Vercel preservados.
+
+### Arco 15 — terceira passagem (linhas 361–540)
+
+Final cap 8, caps 9–10 e parte 11. Seis Jaegers explicitados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e DEUS IRAE. Slayer afirma preservação dos seis em sua realidade; não equiparar automaticamente às listas de outros arcos. Tendo Choi acompanha manutenção com engenheiros, cargo formal pendente. Tatsuya lidera exercícios de ALFA, BRAVO e INDIA cap 9, função circunstancial sem substituir comandantes permanentes. Angelina chamada major e supervisiona Projeto Yukon externo USNA cap 10, vínculo institucional continua; não presumir incorporação à INDIA. Anos referência LIMA. Slayer piloto DEUS IRAE cap 11. Hangar principal, Hangar Alfa, porto de conexão, estação espacial UNSC sem nome e frota de 25 encouraçados identificados; comando e equivalências pendentes. Godzilla, Kong e Shimo descritos por Angelina como guardiões, sem inferir subordinação. Brawler Yukon Modernizado comprometido por Parasitas, desfecho pendente. Washington e Norfolk aparecem na sequência, relação geográfica narrativa pendente. Honoka associada a anomalia ainda não esclarecida. Transferência tecnológica anunciada por Slayer, não presumir entrega integral. Para evento: exposição histórica estática dos seis Jaegers, reconhecimento de equipes de manutenção, intercâmbio científico e recepção internacional. Diagramas 11.1/10.4. Progresso 14/25 (56%). Retomada arco 15 linha 541. Originais, main e Vercel preservados.
