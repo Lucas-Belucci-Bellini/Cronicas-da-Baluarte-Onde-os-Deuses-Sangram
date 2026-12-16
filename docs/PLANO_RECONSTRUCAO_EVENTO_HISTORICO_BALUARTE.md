@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 8.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 8.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -568,6 +568,31 @@ flowchart TD
  HALL11 --- TEC11[V, Ratchet e Samuel Hayden: supervisão tecnológica]
  HALL11 --- IA11[Cortana e IA não nomeada: monitoramento]
  TO6 --> AER11[Hangares aéreos: ECHO, FOXTROTT, GOLF e HOTEL cap 17]
+ TO6 --> COLI12[Coliseu da Terra Oca: treinamento e sede do torneio caps 10-12]
+ COLI12 --> GER12[Geradores destruídos cap 44 e solo colapsando cap 45]
+ TO6 --> HDIM12[Hangares dimensionais: recolhimento DEUS IRAE cap 48]
+ COLI12 --> RUIN12[Coliseu devastado em cratera cap 47; reconstrução final não confirmada]
+ TO6 --- COMDIV12[Comunidade de deuses e heróis residentes aliados: epílogo]
+ COMDIV12 --- BUDM12[Buda, Hércules, Siegfried e Valquírias]
+ COLI12 --- DEUSR12[DEUS IRAE: convocado por Slayer via VEGA cap 45]
+ COLI12 --> DANO12[Cobertura parcialmente destruída cap 31; reconfiguração cap 35]
+ COLI12 --> CLIM12[Climatização e chuva artificial: interferência residual cap 37]
+ RAG11 --> GEM12[Gematria: Tesla e Göndul; destruída cap 40]
+ RAG11 --> ESC12[Escudo de Leônidas e Geirölul: partido cap 41]
+ COLI12 --> LOND12[Whitechapel 1888: réplica holográfica sensorial cap 35]
+ DAVR12 --> FIMDAV12[Davoth morto novamente cap 33; armadura Immora danificada]
+ COLI12 --> HOLO12[Hologramas Argent, nanotecnologia e autorreparo]
+ HALL11 --- LIG12[Portal estabilizado para delegação do Valhalla cap 11]
+ TO6 --> MEMADA12[Sepultamento e memorial de Adão: ativos caps 17 e 22]
+ RAG11 --> SOL12[Carruagem Solar de Apolo: queda cap 19; não ativo Baluarte]
+ COLI12 --> VEGA12[VEGA: IA identificada e alarme cap 24]
+ COLI12 --> PILD12[Pilares Argent e sustentação: ameaça repelida cap 24]
+ COLI12 --- DAVR12[Davoth: retorno cap 28 após derrota arco 05; mecanismo só declarado]
+ DAVR12 --> FEND12[Fenda e portais infernais hostis cap 29]
+ COLI12 --> OBSMAG12[Observação de fenômenos divinos: Delta e cientistas cap 23]
+ COLI12 --- ADA12[Adão: vitória e morte cap 16]
+ RAG11 --> VAL12[Valhalla: arena e arquibancadas; acesso por portal externo]
+ RAG11 --> VOL12[Völundr: união proposta pela Valquíria e recusada]
  HALL11 --- RAG11[Ragnarok: convite por Valquíria não nomeada cap 18]
  GATE10 --> ELB11[Elbe: reino de Duran, vassalagem contestada]
  GIN10 --> BOA11[Base avançada em Ginza: construção confirmada arco 11 cap 1]
@@ -746,7 +771,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 7.4
+## 14. Diagrama de comando das equipes — versão 8.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -771,6 +796,37 @@ flowchart TD
  BRAV6 --> GHC18[Ghost: comando explícito na mobilização Ragnarok cap 18; permanência pendente]
  GHC18 --- SF479
  PIN11 --> SUCP11[Imperatriz de Sadera sob supervisão Baluarte cap 15]
+ KR10 --- COOR12[Coordena acomodação das divisões cap 2 arco 12; função circunstancial]
+ B --- VALC12[Valquíria convocante caps 1-10: identidade individual pendente]
+ B --- BRUN12[Brunhilde: líder das Valquírias explicitamente no epílogo]
+ BRUN12 --> VALQS12[Valquírias residentes: composição completa pendente]
+ BRUN12 --- SIEG12[Siegfried: vínculo afetivo; porta-voz de aliados residentes]
+ B --- ALDIV12[Buda, Hércules, Siegfried e Valquírias: vizinhos e aliados, sem subordinação]
+ VALC12 --- ODIN12[Odin: propõe mudança e contém Zeus; autoridade circunstancial]
+ B --- KOJ12[Sasaki Kojiro: campeão independente, vence Poseidon cap 27]
+ ODIN12 --- FINAL12[Deseja duelo final com Slayer cap 34; ainda intenção]
+ B --- QIN12[Qin Shi Huang: campeão independente, vence Hades cap 39]
+ QIN12 --- ALVI12[Alvitr: vínculo Völundr]
+ B --- TES12[Tesla: colaboração científica de combate; morto cap 40]
+ TES12 --- GOND12[Göndul: vínculo Völundr; destino separado pendente]
+ B --- KHAL12[Khalid ibn al-Walid: campeão independente; morto cap 42]
+ KHAL12 --- VUNK12[Valquíria do Völundr não nomeada]
+ CHIEF9 --- EVAC12[Chief sinaliza evacuação a Delta e Kratos cap 43]
+ S --- VEGAC12[VEGA recebe convocação do Jaeger pessoal cap 45]
+ B --- LEON12[Leônidas: campeão independente; morto cap 41]
+ LEON12 --- GEIR12[Geirölul: vínculo Völundr; destino separado pendente]
+ B --- JACK12[Jack Estripador: campeão humano e apoio técnico, não filiação confirmada]
+ B --- HERC12[Hércules: campeão adversário; motivação protetora própria]
+ ODIN12 --- REG12[Reconhece intervenção de Slayer contra Hajun cap 24]
+ CHIEF9 --- DEF12[Chief e Titus coordenam próprios esquadrões na defesa cap 29]
+ B --- BUD12[Buda: escolhe humanidade cap 22; aliado independente]
+ ODIN12 --- TREG12[Trégua de 48 horas aceita por Slayer cap 22]
+ ITA11 --- PESDEL12[Lelei e cientistas: pesquisa; Itami coordena registro cap 23]
+ B --- ADAC12[Adão: representante humano independente; morto cap 16]
+ CHAR9 --- CIVC12[Proteção de espectadores e civis de Alnus no Coliseu]
+ VALC12 --- HEIM12[Heimdall: apresentador do Ragnarok]
+ ECHO11 --- PIL12[Líderes e pilotos aéreos presentes, nomes não fornecidos cap 8]
+ FOX11 --- PIL12
  S --- AIRC11[Divisões aéreas: comandantes e vices não nomeados]
  AIRC11 --> ECHO11[ECHO: F-35 confirmado cap 18]
  AIRC11 --> FOX11[FOXTROTT: F-22 confirmado cap 18]
@@ -1503,3 +1559,89 @@ Diagramas mestre 7.3 e comando 6.6 atualizados sem remover relações anteriores
 | Divisão Mecanizada | Comandante e vice pendentes | Jaegers, blindados e transportes; colaboração Charlie e Autobots | Não equiparar automaticamente a Charlie ou ao comando de Optimus |
 
 Patentes não preenchidas por conhecimentos de outras franquias. Aliados, convidados, protegidos e titulares externos mantêm categorias próprias. Este quadro é um checkpoint histórico; descobertas posteriores devem acrescentar evolução e fonte.
+
+
+## Diário de leitura — Arco 12: O Começo Do Fim
+
+Fonte: [arco 12](../historias/cronicas-da-baluarte/12-o-comeco-do-fim.md), 1.672 linhas. Personagens divinos são as versões ficcionais desta fanfic; alegações do torneio não descrevem religiões reais.
+
+### Atualização 90 — linhas 1–220, capítulos 1–8 e abertura do 9
+
+Baluarte atravessa portal da Valquíria e ocupa setor humano da arena de Valhalla; não se estabelece soberania sobre toda dimensão. A convocante, ainda sem nome, propõe Völundr e Slayer recusa união. Heimdall é apresentador. Shiva primeiro oponente, derrotado fisicamente mas ainda vivo ao fim do bloco. A intervenção no cap 8 é atribuída a Zeus ou outro deus: identidade explicitamente incerta (194), não fixar Zeus por inferência.
+
+Kratos organiza acomodação das divisões no cap 2: liderança circunstancial durante atuação de Slayer na arena. Chief/Titus analisam, V/Ratchet prestam suporte técnico, Itami comanda Delta, 141 é distinguida de Bravo (48). G-Man é observador, não oficial nomeado. ECHO/FOXTROTT realizam apoio aéreo; líderes mencionados no cap 8 sem nomes/patentes. Comando Ghost de Bravo do fim do arco 11 não é revogado por sua apresentação junto de Price/Soap na 141. ALFA, Charlie e Delta preservam funções; nenhuma patente nova.
+
+Tecnologia: monitoramento da Praetor, energia Argent, propulsão e modo Berserk aparecem como capacidades fantásticas, não procedimentos reais. Personalidades: Slayer recusa dependência divina e responde com desafio verbal; Kratos reconhece experiência comum, Chief/Titus observam com disciplina, Itami/Shino demonstram espanto, Lelei analisa mana, Gilgamesh ostenta superioridade. Reações reiteradas não devem apagar estas funções específicas. **A12-01:** temperatura extrema relatada pelos sensores no cap 6 sem explicação da proteção da plateia; catalogar limite interno, sem extrapolar parâmetros físicos.
+
+Propostas para evento: galeria histórica de encontros dimensionais com identificação de crenças/versões e relatos das equipes; exposição cenográfica de tecnologia, sem reproduzir os combates como atividade com público. Diagramas 8.2/7.5. **Retomada: arco 12, linha 221.**
+
+
+### Atualização 91 — linhas 221–440, final do capítulo 9 e capítulos 10–16 (parcial)
+
+Shiva morre no cap 9; cap 10 confirma morte e atribui a Zeus a interferência antes ambígua. Odin propõe mudança de sede, recebe contraproposta de Slayer e conduz contenção de Zeus ao chegar. Não é nomeação de Odin como líder de toda Baluarte ou de todos os panteões. Portal estabiliza no Hall (cap 11, 270), comprovando conexão efetiva específica, sem concluir toda obra. **Coliseu da Terra Oca** é instalação ativa de treinamento, agora sede de torneio; nanotecnologia, hologramas Argent, monitoramento por IAs e autorreparo explícitos (caps 11–12). Não confundir com Coliseu romano do arco 09. Civis de Alnus e forças humanas assistem, Charlie protege espectadores. Godzilla acompanha de modo autônomo, não recebe ordem nem patente.
+
+Adão entra como representante humano independente; vence Zeus mas morre no cap 16 (432). Zeus está derrotado, não declarado morto neste bloco. Shino e Mari choram, Itami se descobre em respeito, Chief/Titus prestam continência, Jin-Woo ajoelha e reconhece limite diante da morte: evidências de vulnerabilidade e diferenças sociais além do combate. Adão fala com serenidade e motivação familiar; Odin é cauteloso, Zeus impulsivo; Slayer respeita Adão e se reconhece na determinação. Não atribuir capacidades médicas reais às explicações fantásticas da luta.
+
+**Pendências:** A12-02, mudança de sede sugerida e executada sem capítulo de negociação detalhada; convite não prova soberania sobre deuses. A11-17 prossegue com Godzilla azul, sem explicação de mudança Evolved. A12-01 proteção da plateia continua descrita genericamente por atuação de Charlie, sem justificar todas as escalas térmicas/cinéticas; não completar engenharia. Ausência de novo comandante/vice confirmada neste bloco. **Propostas:** memorial respeitoso a aliados e perdas, com contraponto emocional antes do espetáculo; holografia como recurso cultural, sem reproduzir a exposição dos civis ao combate. Diagramas 8.3/7.6. **Retomada: arco 12, linha 441.**
+
+
+### Atualização 92 — linhas 441–660, final do capítulo 16, capítulos 17–22 e parte do 23
+
+Funeral e sepultamento de Adão sob custódia Baluarte (cap 17); memorial visitado por Kratos/Slayer durante trégua (cap 22). Delta conduz esquife, FOXTROTT e Charlie participam de honras: precedente cerimonial, sem transformar protocolos bélicos narrados em atrações funcionais. Kratos se oferece autonomamente para enfrentar Apolo antes de solicitação de Slayer/Valquíria. Apolo morre no cap 21, Carruagem Solar derrubada cap 19; artefatos pessoais de Kratos e veículo divino não são frota Baluarte. Zeus sobrevive ao combate anterior e recebe curativos Argent (498), responsável médico não nomeado.
+
+Odin negocia trégua de 48 horas, aceita por Slayer e efetivamente transcorrida. Delta faz manutenção, Shino/Mari organizam suprimentos, Tuka/Lelei estudam com cientistas; Chief/Titus conduzem simulações sem novo cargo. Buda decide representar humanidade por iniciativa própria (cap 22), não recrutamento subordinado. Hades aparece entre deuses; Zerofuku é oponente. Itami organiza observação com drones, Lelei interpreta dados e Shino registra; leitura de intenção quântica é explicação da personagem para poder fantástico, não ciência verificável. Nenhum vice, nova patente ou instalação além do memorial é definido.
+
+Personalidades: Kratos impulsionado pelo luto e antagonismo olímpico; Slayer demonstra fraternidade diante de Adão; Shino transita do choro à indignação; Mari mantém cuidado/suprimentos; Buda irreverente e autônomo, contrapõe serenidade à frustração de Zerofuku. Preservar participação científica de Delta, não reduzir equipe a espectadores assustados.
+
+**A12-03:** cap 22 chama a próxima luta de terceiro combate (625), embora Shiva/Slayer, Zeus/Adão e Apolo/Kratos já tenham ocorrido; não renumerar. **A12-04:** marcador de citação residual sem fonte no cap 20 (542), não evidência adicional. **A12-05:** deuses reconhecem histórico de Kratos, mas coexistência entre variantes de Olimpo não recebe explicação; evitar fundir Zeus/Apolo locais aos do passado dele. **Propostas:** memorial e homenagem com participação voluntária das equipes; oficina de estudos comparados magia/tecnologia com autoria de Lelei; descanso e convivência entre exposições. Diagramas 8.4/7.7. **Retomada: arco 12, linha 661.**
+
+
+### Atualização 93 — linhas 661–880, final do capítulo 23, capítulos 24–28 e parte do 29
+
+Hajun emerge de Zerofuku e tenta atingir estrutura do Coliseu; Slayer intervém e o mata, Odin legitima intervenção (cap 24). Destino separado de Zerofuku não esclarecido. **VEGA identificada nominalmente** como IA que aciona alarme (682); isso não identifica retroativamente toda IA anônima de outros trechos. Pilares Argent e núcleos de sustentação mencionados; ataque repelido, sem destruição da instalação. Intervalo de duas horas é usado para limpeza/verificação. Poseidon é derrotado e desaparece no cap 27; Sasaki Kojiro vence como representante humano independente, sem patente Baluarte. Seu aprendizado, gratidão e humor sereno contrastam com desprezo de Poseidon. Buda interage informalmente com Itami, demonstrando liberdade de atitude.
+
+Davoth retorna por fenda no cap 28, alegando maleabilidade da morte no mundo híbrido. **A12-06:** derrota no arco 05 cap 45 confrontada com retorno no arco 12 cap 28; retorno confirmado, mecanismo apenas explicado por Davoth, sem certificação externa. Jekkad é origem mencionada, não território anexado. Fenda se amplia em múltiplos portais hostis, invasão ameaça plateia (cap 29); não classificar essas conexões como infraestrutura turística. Chief e Titus ordenam defesa a seus respectivos esquadrões, sem centralizar toda decisão em Slayer. Delta combate e Lelei/Tuka protegem civis com barreiras; V/VEGA têm funções distintas.
+
+**A12-07:** cap 29 linha 876 diz Zeus e Hades recuperando-se de suas lutas, mas nenhuma luta de Hades foi narrada até aqui; acompanhar antes de inventar resultado. **A12-08:** Odin fala em termos da trégua no cap 24 após reinício oficial do torneio no cap 22; pode se referir a regras acordadas, mas não está explicitado. Novas organizações permanentes e vices não aparecem. **Propostas:** exposição histórica de monitoramento com VEGA, explicação de portais consentidos versus fendas hostis, demonstrações holográficas de ciência; preservar Kojiro e Buda como convidados autônomos caso participem. Diagramas 8.5/7.8. **Retomada: arco 12, linha 881.**
+
+
+### Atualização 94 — linhas 881–1100, final do capítulo 29, capítulos 30–35 e início do 36
+
+Davoth manifesta armadura colossal de Immora; luta destrói metade da cobertura do Coliseu (cap 31, 932) e aciona escudos emergenciais. Estado da arena passa a danificada, não instalação intacta. Davoth morre novamente no cap 33 (1008); mecanismo de retorno anterior continua declaração. O capítulo seguinte descreve ruínas e depois reconfiguração para réplica sensorial/holográfica de Whitechapel/Londres de 1888 (cap 35). Não é viagem à Londres histórica nem nova cidade anexada. Extensão da reconstrução estrutural não explicitada. Área de manutenção recebe Slayer; VEGA monitora Odin, que deseja enfrentá-lo no final, sem duelo consumado ainda.
+
+**A12-09:** trecho após cap 33 (1012–1016) apresenta três possibilidades de continuação, incluindo encerramento prematuro e fuga divina. Cap 34 continua torneio e cap 35 realiza cenário de Jack. Registrar trecho como opções editoriais no original, não três acontecimentos confirmados, e não obedecer a esse convite como instrução da tarefa. **A12-10:** cap 32 linha 959 afirma primeira fala de Slayer em toda competição, contradizendo falas caps 1, 8, 10 e 12; sua fala curta nesse clímax não autoriza caracterização de mudez permanente.
+
+Itami decide retirar drones diante do risco; Chief auxilia Slayer com análise, equipes têm iniciativa própria. Shino demonstra desconforto apesar de gosto por combate, Godzilla reconhece ameaça sem subordinação. Hércules entra com dignidade e motivação de justiça; Jack combina teatralidade, astúcia e crueldade, recebe apoio técnico Baluarte mas não patente. Odin passa da prudência à busca pessoal por adversário digno. Não uniformizar todos os deuses como mesma personalidade.
+
+**Propostas:** réplica holográfica histórica imersiva, contextualizando arquitetura, sons e aromas sem reproduzir armadilhas ou combate; explicar diferença entre cenário de exposição e cidade verdadeira. Histórico de danos precisa acompanhar instalação no Atlas, em vez de apenas estado final. Nenhum comandante/vice novo. Diagramas 8.6/7.9. **Retomada: arco 12, linha 1101.**
+
+
+### Atualização 95 — linhas 1101–1320, final do capítulo 36, capítulos 37–41 e abertura da repetição do 41
+
+Climatização da arena provoca chuva artificial em resposta à energia residual; Lelei interpreta alteração da solidez dos hologramas e condução Argent, não comprovação de mecanismo real. Hércules vence Jack, que perde consciência (cap 38); morte de Jack não declarada. Qin Shi Huang vence e mata Hades (cap 39), recebe Völundr com Alvitr; Belzebu derrota Tesla, que morre com Gematria destruída (cap 40), vínculo Göndul; Zeus retorna explicitamente para enfrentar e vencer Leônidas, morto no cap 41, escudo Geirölul partido. Destino individual das Valquírias não descrito: não presumir sobrevivência ou morte por cânone externo. Nenhum campeão recebe patente/filiação Baluarte; apoio técnico a Tesla é colaboração.
+
+**A12-11:** cap 38 anuncia oitava rodada e 5–3, mas sequência lida contém sete confrontos identificáveis se Buda/Hajun é um confronto e Davoth contado; além disso, vitórias humanas anteriores e nenhum triunfo divino anterior narrado não explicam três pontos divinos. Preservar placares anunciados como dados do texto: 5–3 cap 38, 6–3 cap 39, 6–4 cap 40, 6–5 cap 41, sem inventar rodadas ausentes. A12-07 reforçada: primeira luta explicitamente narrada de Hades ocorre cap 39, após cap 29 dizer recuperação de lutas. **A12-12:** capítulo 41 recomeça em 1309 com mesmo título e abertura de 1262; confirmar extensão na próxima passagem sem ler como ressurreição.
+
+Odin deseja 6–6 e manda Heimdall garantir vitória divina seguinte; intenção/ordem comprovadas, mecanismo de manipulação não demonstrado. Chief mantém cautela enquanto Delta celebra; Delta também presta honras a Leônidas. Tesla otimista sobre progresso, Hércules protetor apesar de adversário, Qin orgulhoso e empático à dor, Belzebu melancólico, Leônidas obstinado. **Propostas:** exposição de imaginação científica contextualizada como ficção; memória dos campeões sem transformá-los automaticamente em convidados vivos. Sem chefias novas. Diagramas 8.7/8.0. **Retomada: arco 12, linha 1321.**
+
+
+### Atualização 96 — linhas 1321–1500, repetição do capítulo 41, capítulos 42–44 e parte do 45
+
+Repetição do cap 41 conclui o mesmo combate e placar, não segundo Leônidas ressuscitado. Cap 42 Khalid ibn al-Walid e Anúbis morrem; Valquíria vinculada ao primeiro não nomeada. Odin atribui ponto divino por regra declarada na ocasião, chegando ao 6–6 e convocando Slayer. Esta intervenção confirma manipulação de arbitragem específica, não resolve saltos anteriores do placar. Chefia de Khalid é título/história de campeão independente, não comando da Delta por receber continência. Chief cede suporte e depois sinaliza evacuação a Delta e Kratos (cap 43, 1425); execução integral ainda a verificar.
+
+Música identifica The Only Thing They Fear Is You como acompanhamento da entrada, sem letras reproduzidas. Odin projeta casa, mulher, criança e Daisy a partir da memória de Slayer: manifestação ilusória, não retorno dos familiares ou nova residência ativa. Slayer hesita, rompe ilusão e responde à escalada com desafio verbal. **A12-13:** cap 45 afirma ausência de compaixão (1474), enquanto caps 16–17 mostram fraternidade/luto e arco 11 cap 11 repouso e vínculos; tratar como caracterização hiperbólica local em tensão com cenas concretas, não traço absoluto. **A12-14:** alegação de primeira vez que baixa arma em toda saga (1454) não sustentada por cenas anteriores de guarda/repouso; não usar como marco exclusivo.
+
+Geradores centrais destruídos (cap 44, 1470); arena colapsa com forma gigante de Odin. Slayer convoca **Deus Irae** por VEGA; texto o identifica como Jaeger pessoal usado contra Kaijus (cap 45, 1500), fortalecendo ligação ao histórico DEUS IRAE. Não resolve ainda equivalência com DIES IRAE de 160 metros do arco 08, Hellwalker ou Hell-Breaker. Nenhuma instalação nova, nenhuma patente nova. **Propostas:** percurso histórico de música, memória e Jaegers; conservar pausa emocional de Slayer e capacidade de reconhecer perdas, sem inserir familiares falecidos como convidados vivos. Diagramas 8.8/8.1. **Retomada: arco 12, linha 1501.**
+
+
+### Atualização 97 — linhas 1501–1672, final do capítulo 45, capítulos 46–48 e epílogo; encerramento verificado
+
+**Desfecho e estados:** Slayer pilota DEUS IRAE por imersão/conexão neural; VEGA alerta risco e executa suporte. Tecnologia Maykr/infernal/terrestre, ancoragem dimensional e recolhimento em partículas para hangares dimensionais são confirmados como recursos ficcionais (caps 46/48). Unidade sofre danos, permanece funcional para recolhimento; reparo completo não confirmado. Não equivale automaticamente a DIES IRAE do arco 08, embora haja semelhanças. Odin morre cap 47; resultado anunciado 7–6 humanidade. Coliseu termina devastado em cratera, geradores/arquibancadas danificados, áudio restaurado por VEGA e sol interno estabilizando. Chief/Delta saem de abrigos; evacuação de todos os civis não é individualmente comprovada. Não marcar toda Terra Oca destruída a partir do título Mundo Morto: epílogo mostra habitação e projeto de reconstrução.
+
+**Comunidade e liderança:** Buda e Hércules escolhem ficar por curiosidade e compromisso com humanos. Hércules tratado, vivo após vitória sobre Jack. Brunhilde é explicitamente líder das Valquírias no epílogo (1649), Siegfried libertado das prisões de Odin e ligado afetivamente a ela. Ele fala por grupo que decide permanecer como vizinhos e aliados (1657–1663); não recebe comando militar ou governo de toda Terra Oca. Chief aceita, Delta baixa armas e Slayer aprova. Não identificar automaticamente a Valquíria convocante anônima com Brunhilde; liderança final confirmada, identidade retrospectiva ainda implícita.
+
+**Contradições centrais:** **A12-15:** Shiva morto e alma selada caps 9–10 (226–242), mas listado sobrevivente cap 48 (1615) e atravessando portal no epílogo (1641). Nenhuma ressurreição narrada: status contraditório, não escolher versão. **A12-16:** cap 47 (1574) declara poderes divinos extintos e portais fechados para sempre; cap 48 (1631) descreve retirada aos reinos e epílogo (1637–1669) reabre/fecha passagens, além de fenda de Siegfried. Distinguir encerramentos sucessivos e manter alcance temporal pendente. **A12-17:** cap 48 (1619) caracteriza Slayer como pouco falante, tensionando muitos diálogos do arco 11 e falas deste arco; registrar diferença de narração e contexto, sem reduzir personagem a traço único. **A12-18:** promessa de manutenção da ordem e proteção convive com destruição admitida da própria estrutura (cap 46, alerta VEGA), consequência narrativa a preservar.
+
+**Propostas dos 27 quarteirões:** representantes dessa comunidade híbrida podem organizar pavilhão cultural próprio, sem obrigação de obedecer a Slayer em cada atividade; Brunhilde como interlocutora das Valquírias, não comandante fictícia de todos. Hologramas/maquetes do Coliseu anterior e arruinado, memória de Adão e campeões; versões dos Jaegers com referências de origem. Presença de Shiva deve ficar bloqueada por continuidade pendente. Festa não deve pressupor Coliseu reconstruído ou acesso divino permanente.
+
+**Arco 12 concluído:** leitura sequencial de 1–1672, incluindo epílogo após capítulo 48. Capítulo 41 repetido não contado como segunda batalha. SHA-256: `d12c08793450896bb4351631db3f20af54860835e6e99e9e51b044cbd3edf6aa`. Progresso cumulativo: **12/25 (48%), 97 atualizações**; diagramas **8.9/8.2**. **Retomada exata: 13-o-reino-desconhecido.md, linha 1.** Apenas planejamento alterado; implementação Atlas aguarda todos os arcos.
