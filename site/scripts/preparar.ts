@@ -1,4 +1,5 @@
 import { extrairAtlas } from '../src/atlas-dados.ts';
+import { layoutAtlas } from './atlas-layout.ts';
 // Prepara public/ para o Vite:
 //  1. confere de novo (em TypeScript, independente do Rust) que as partes juntas = originais;
 //  2. copia as partes de texto para public/historias e grava public/dados/catalogo.json;
@@ -228,7 +229,7 @@ const garagemSite = (() => {
 }
 
 const atlas = extrairAtlas(readFileSync(join(raiz, 'docs/PLANO_RECONSTRUCAO_EVENTO_HISTORICO_BALUARTE.md'), 'utf8'));
-writeFileSync(join(publico, 'dados/atlas.json'), JSON.stringify(atlas));
+writeFileSync(join(publico, 'dados/atlas.json'), JSON.stringify(atlas.map(graph => ({ ...graph, layout: layoutAtlas(graph) }))));
 const w = await wabt();
 const modulo = w.parseWat('contador.wat', readFileSync(join(site, 'wasm/contador.wat'), 'utf8'));
 modulo.validate();
