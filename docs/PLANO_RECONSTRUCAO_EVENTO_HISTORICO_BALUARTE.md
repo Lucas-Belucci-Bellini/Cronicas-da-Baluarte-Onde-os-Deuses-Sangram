@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 12.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -935,6 +935,18 @@ flowchart TD
  POR16 --- TER16[Terminal de balsas]
  TER16 --- BAL16[Ingrid Masrani: balsa]
  POS16 --- SEN16
+ NUB16 --> VAL16[Vale dos Gipsosferas: preservação e flora pré-histórica]
+ ING16 --- SOR16[Ilha Sorna: Sítio B]
+ ING16 --- STC16[Saint-Hubert: Sítio C relatado]
+ ING16 --- CIN16[Cinco Mortes: instalações relatadas]
+ CIN16 --- MAT16[Matanceros]
+ CIN16 --- MUE16[Muerta]
+ CIN16 --- PEN16[Pena]
+ B --- BIOS16[BioSyn: organização externa]
+ BIOS16 --- ITA16[Santuário italiano relatado]
+ ING16 --- REB16[Ilha próxima ao Equador: Rebirth relatado]
+ SOR16 --> EMB16[Complexo de Administração Embriônica: posto Baluarte cap 21]
+ ING16 --- SIT16[13 sítios InGen e rivais: lista integral pendente]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -967,7 +979,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 11.3
+## 14. Diagrama de comando das equipes — versão 11.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1573,6 +1585,18 @@ flowchart TD
  CIE16 --- HAM16[John Hammond: referência histórica, não presença atual]
  JAC16 --- CIE16
  POSCO16 --- PRO16[Propriedade atribuída à Academia Sentinela por Slayer cap 15; validade jurídica pendente]
+ B --- MI16[MIKE: décima terceira equipe alfabética cap 21]
+ MI16 --- MIA16[MIKE-ALPHA: 12 pupilos]
+ MI16 --- MID16[MIKE-DELTA: subdivisão]
+ MIA16 --- RAL16[Raleigh Becket: liderança circunstancial cap 20]
+ MI16 --- JAC16
+ MI16 --- PUP16[60 pupilos: relação com células anteriores pendente]
+ POSCO16 --- BAT16[Batman: investigação cap 18 a 19]
+ BAT16 --- COR16[Coringa: colaboração circunstancial controversa]
+ SIM16 --- BAT16
+ B --- BIOCO16[BioSyn: organização externa]
+ BIOCO16 --- DOD16[Lewis Dodgson: associado segundo Wu]
+ VEG16 --- REG16[Análise de registros históricos cap 21]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2209,3 +2233,7 @@ Final cap 8, caps 9–12 e início 13. Indominus derrotada cap 10. Slayer declar
 ### Arco 16 — quarta passagem (linhas 541–720)
 
 Final cap 13, caps 14–16 e início 17. Henderson lidera delegação política externa; Optimus demonstra dignidade e sarcasmo, Tatsuya humor discreto, BT humor analítico, Cooper respeito aos cientistas, Chief comunicação concisa, Slayer postura centralizadora. Centro de Inovação, pátio de manutenção, Laboratório Principal e andar de bioengenharia, Main Street, praça de alimentação, setor VIP, terminal de balsas e balsa Ingrid Masrani. Turistas continuam presentes; números de redes sociais atribuídos à narrativa, não métricas reais. Cap 15 Slayer declara propriedade da ilha, laboratório e dados genéticos à Academia Sentinela; distinguir declaração de reconhecimento jurídico, administração permanente ainda pendente. Grant, Sattler e Malcolm convidados pela Masrani Global antes do incidente, não membros Baluarte; Hammond referência histórica. Grant crítico de Wu, Ellie curiosa, Malcolm questiona estabilidade e autoridade. Cooper e BT recebem o trio e confirmam identidades; visita ao laboratório em andamento cap 17. Simulações de VEGA são hipóteses contrafactuais ficcionais, não acontecimentos consumados. Coerção institucional registrada criticamente. Para evento: recepção científica, praça gastronômica, humor de Autobots e BT, debates de ética e exposições educativas. Diagramas 12.0/11.3. Progresso 15/25 (60%). Retomada arco 16 linha 721. Originais, main e Vercel preservados.
+
+### Arco 16 — quinta passagem (linhas 721–900)
+
+Final cap 17, caps 18–21 e início 22. Malcolm questiona existência de outras instalações, Claire inicialmente desconhece. Masrani solicita investigação, Slayer autoriza; Batman e Coringa colaboram circunstancialmente, coerção registrada criticamente, não modelo de conduta. Wu relata Sorna Sítio B, Saint-Hubert Sítio C, Cinco Mortes com Matanceros, Muerta e Pena, BioSyn e Lewis Dodgson, santuário italiano e ilha próxima ao Equador associada a Rebirth. Treze sítios InGen e rivais mencionados, lista integral pendente; relatos sob coerção não equivalem a confirmação independente. Complexo de Administração Embriônica em Sorna torna-se posto Baluarte cap 21. MIKE décima terceira equipe alfabética explicitamente enumerada cap 21; MIKE-ALPHA com 12 pupilos e Raleigh em liderança circunstancial cap 20; MIKE-DELTA nomeada, líder permanente pendente. Relação dos 60 pupilos com 30 células anteriores pendente. Cooper coordena pupilos, VEGA analisa registros, Titus identifica anomalia. Vale dos Gipsosferas, setor de preservação, flora pré-histórica e herbívoros. Marcadores genéticos ficcionais cap 19 entram em tensão com exigência de pureza anterior. Para evento: jardim paleobotânico, exposição educativa de conservação, debate de ética científica e representação das equipes sem presumir cargos. Diagramas 12.1/11.4. Progresso 15/25 (60%). Retomada arco 16 linha 901. Originais, main e Vercel preservados.
