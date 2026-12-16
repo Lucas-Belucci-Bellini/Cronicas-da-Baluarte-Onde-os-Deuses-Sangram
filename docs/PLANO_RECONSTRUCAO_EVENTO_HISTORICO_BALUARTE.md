@@ -3786,3 +3786,7 @@ Contagem preliminar por espaços, incluindo Markdown (capítulo: palavras): 6:19
 
 ### Passagem 4 — primeira intervenção narrativa (#187)
 Capítulo 2: seção nova A carteira vazia, antes de A sacada. Arthur experimenta a convivência escolar comum; a professora e os alunos locais ganham perspectiva própria. Introduz referência ao calendário da festa escolar sem fixar sua equivalência ao Evento Histórico. Contagem preliminar 2890→3240 palavras (14,45→16,2 min). Commit narrativo 7529d0c0798b80cb57e126b3189a8383ae0010d2. Estrutura de 90 capítulos preservada. Revisão integral e validação final pendentes; próximo capítulo 3. Diagramas sem alteração nesta passagem.
+
+
+### Passagem 5 — expansão do capítulo 3 (#187)
+Nova seção O que fica de fora, antes de A luz. Desenvolve a perspectiva doméstica de Rias, a possibilidade de saudade dos recém-chegados e a confiança com Akeno sem antecipar a revelação final. Contagem preliminar 2356→2950 palavras, 11,78→14,75 minutos; ainda abaixo do mínimo. Commit ced080565a3bea70cfb4b0e79be454d8df8204d2. Preservados os 90 títulos. Revisar cronologia da semana e coerência com capítulo 4 antes de validar. Diagramas não alterados. Próximo: completar capítulo 3 e desenvolver capítulo 4.
