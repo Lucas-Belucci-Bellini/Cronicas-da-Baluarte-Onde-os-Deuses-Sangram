@@ -3171,6 +3171,68 @@ A Sona olhou para ele por cima dos óculos.
 
 — Eu não acredito em sorte.
 
+O Saji virou a pasta para o lado dele e passou o dedo pela linha do responsável. Leu o nome outra vez, em voz alta.
+
+**Saji:**
+
+— John Price. Esse é o responsável pelo Cooper.
+
+**Tsubaki:**
+
+— E pelos outros sessenta e sete.
+
+Ela puxou outra ficha. Depois mais uma. O mesmo nome, escrito com a mesma inclinação, mas não com a mesma tinta. Não parecia uma fotocópia. Alguém tinha se dado ao trabalho de fazer assinaturas diferentes o suficiente para parecerem feitas em dias distintos.
+
+**Saji:**
+
+— Pode ser o responsável pelo programa de intercâmbio. Isso acontece.
+
+**Sona:**
+
+— Pode. Quero saber se ele vem à reunião de responsáveis no mês que vem.
+
+O Saji ergueu os olhos.
+
+**Saji:**
+
+— Presidente, você vai chamar um homem por causa de uma assinatura bonita?
+
+**Sona:**
+
+— Por causa de sessenta e oito. E não vou chamar só ele. Vou perguntar à diretoria qual foi a última vez que aceitou uma turma inteira de um único programa sem entrevistar ninguém.
+
+A Tsubaki fechou as pastas que estavam abertas. Não foi um gesto de quem desistiu. Era o jeito dela de impedir que alguém entrasse e visse a mesa.
+
+**Tsubaki:**
+
+— Eu também observei as aulas. O Saijou ficou depois do horário para levar material de limpeza à zeladora. O Fujiki ajudou dois alunos do primeiro ano que tinham se perdido. O Cooper pegou um gato que ficou preso na janela da biblioteca.
+
+**Saji:**
+
+— Isso parece ficha de boa conduta, Tsubaki-senpai.
+
+**Tsubaki:**
+
+— Parece. Por isso estou contando. Se a gente transformar qualquer gentileza em suspeita, vai deixar de enxergar o que eles fazem de verdade.
+
+A Sona deu um pequeno aceno. Ela preferia trabalhar com Tsubaki por causa disso: a vice-presidente sabia olhar sem decidir a resposta antes.
+
+**Sona:**
+
+— Ninguém confronta os transferidos. Ninguém os segue até em casa. A escola continua sendo uma escola enquanto eu estiver nesta sala.
+
+O Saji pareceu aliviado. A Tsubaki, nem tanto.
+
+**Tsubaki:**
+
+— Vai falar com a Rias?
+
+A Sona guardou uma pasta na sacola de papel.
+
+**Sona:**
+
+— Vou ouvir o que ela sabe. Depois decido o que fazer com o que nós sabemos.
+
 ### Rias e Sona
 
 A Sona foi até o prédio velho no fim da tarde, sozinha, com as pastas numa sacola de papel.
@@ -3364,6 +3426,64 @@ O V ficou olhando para ele um tempo.
 **Shockwave:**
 
 — Sim.
+
+A porta da ponte abriu atrás deles. O Slayer entrou sem escolta, segurando dois copos de café. Deixou um ao lado do V e o outro na mesa de Shockwave. Nenhum dos dois pediu. O V puxou o seu imediatamente; Shockwave examinou o copo como se fosse mais um dado.
+
+**Slayer:**
+
+— A Sona mostrou as fichas à Rias?
+
+**V:**
+
+— Onze. E a Rias mostrou o caderno dela. As duas estão comparando tudo agora.
+
+O Slayer ficou olhando a marca das pastas na tela. Não havia nomes de estudantes ali, só pontos acesos sobre um mapa da escola. Ainda assim, sabia que os pontos eram pessoas reais mexendo em papel real.
+
+**Slayer:**
+
+— Você apostou que elas não encontrariam um erro, Shockwave. Encontraram um padrão. O mesmo responsável em todas as fichas.
+
+**Shockwave:**
+
+— Eu contei com isso.
+
+**Slayer:**
+
+— Você podia ter me contado antes de usar a escola como parte de um experimento.
+
+O olho de Shockwave moveu-se para ele. V parou com o café a meio caminho da boca.
+
+**Shockwave:**
+
+— A reação delas nos informa se são capazes de distinguir uma ameaça de uma anomalia.
+
+**Slayer:**
+
+— Elas são duas garotas tentando manter sessenta e oito alunos seguros. Não são suas cobaias. Você vai parar de marcar papel que passa pelas mãos delas.
+
+Shockwave não respondeu de imediato. A tela à frente dele mostrou a tinta de rastreamento perdendo intensidade, pasta por pasta.
+
+**Shockwave:**
+
+— Marcadores desligados. As informações coletadas permanecem no registro.
+
+**Slayer:**
+
+— Para a gente saber o que já fez. Não para repetir.
+
+O V assobiou baixinho, mas não fez piada. Conhecia o tom do comandante. O Slayer pegou a pasta digital da operação e fechou a janela com um gesto.
+
+**Slayer:**
+
+— Se a Rias ou a Sona vierem perguntar quem responde por esses estudantes, eu falo com elas. O Price não precisa sustentar uma mentira sozinho. E nenhum de vocês vai inventar outro documento perfeito para ganhar mais uma semana.
+
+**V:**
+
+— Você quer que eu prepare uma sala?
+
+**Slayer:**
+
+— Uma mesa. Cadeiras. Chá, se o Price insistir. O resto é conversa.
 
 <!-- fim do capítulo 8 -->
 
@@ -3912,6 +4032,120 @@ Ela virou para ele.
 **Akeno:**
 
 — Começando a achar que eu contei pouco.
+
+### O outro lado da aula
+
+No fim da tarde, Erika devolveu o protetor de cabeça ao armário do ginásio. O professor agradeceu outra vez pela demonstração e pediu que ela voltasse na semana seguinte para ajudar o clube. Ela disse que pensaria. Esperou ele sair antes de olhar para Shirou.
+
+**Shirou:**
+
+— “Sem bambu” foi desnecessário.
+
+**Erika:**
+
+— Foi um convite.
+
+**Shirou:**
+
+— Foi uma ameaça que você falou sorrindo.
+
+Ela abriu a boca para responder, fechou, e passou a mão pela nuca. Não tinha pretendido assustar Kiba. Tinha gostado dele. Era raro encontrar alguém capaz de entender, pelo primeiro golpe, que ela estava se segurando e ainda assim responder sem tentar provar nada para a turma inteira.
+
+**Erika:**
+
+— Eu devia pedir desculpa?
+
+**Shirou:**
+
+— Você devia falar com ele como fala com uma pessoa. Sem espada, por uns cinco minutos.
+
+Saber, que tinha parado na porta, olhou para os dois.
+
+**Saber:**
+
+— A moça da Durandal fez uma pergunta. Eu respondi.
+
+**Shirou:**
+
+— A parte da pedra?
+
+**Saber:**
+
+— Não menti.
+
+**Shirou:**
+
+— Você também não explicou.
+
+Saber levantou um ombro, um movimento mínimo. Erika começou a rir. Shirou suspirou, mas acabou rindo junto. Os três desceram as escadas para a casa pequena, onde as bicicletas dos transferidos ficavam alinhadas no quintal como se todos fossem voltar dali para famílias normais.
+
+Deadpool estava sentado no muro, com um saco de salgadinho equilibrado no joelho. Não vestia uniforme escolar. Price já tinha deixado claro que Wade não pisaria na Kuoh Academy como aluno depois de ele perguntar se podia declarar “química aplicada a explosões” como matéria eletiva.
+
+**Deadpool:**
+
+— Ouvi falar de um duelo de espadas de bambu. E nenhum de vocês me chamou? Estou magoado. Posso fazer uma plaquinha de pontuação na próxima? Tenho canetas coloridas.
+
+**Erika:**
+
+— Não teve pontuação. Era aula.
+
+**Deadpool:**
+
+— Isso explica por que todo mundo voltou com os mesmos dentes. Uma escola cheia de gente responsável é um desperdício da minha criatividade.
+
+O Slayer apareceu à porta antes que Wade encontrasse uma maneira de provar o contrário. Tinha um comunicador na mão e uma expressão que Erika já conhecia: não estava bravo por ela ter lutado; estava calculando quem mais tinha visto.
+
+**Slayer:**
+
+— O professor me ligou. Disse que você e o Kiba foram os melhores alunos que já passaram pelo dojo. Pediu que voltasse.
+
+**Erika:**
+
+— Ele ficou satisfeito, então.
+
+**Slayer:**
+
+— O professor ficou. O Kiba saiu com perguntas. A Xenovia também. O objetivo de uma aula não era fazer dois membros da Rias entenderem que temos espadachins treinados para guerra.
+
+Erika baixou os olhos para as mãos. Ainda sentia o golpe de bambu de Kiba no pulso. Não tinha sido uma vitória fácil nem um truque. Tinha sido uma conversa que os dois só sabiam começar daquele jeito.
+
+**Erika:**
+
+— Eu errei. Mas ele também percebeu que eu estava me segurando. Não ia funcionar fingir que nunca segurei uma espada.
+
+O Slayer encostou o ombro no batente. A voz perdeu o peso de ordem.
+
+**Slayer:**
+
+— Eu sei. Não estou pedindo para você virar outra pessoa. Na próxima semana, vá ao clube se quiser. Ajude o professor, ensine a turma e, se o Kiba aparecer, converse. Ele tem o direito de perguntar por que você o convidou para lutar de verdade.
+
+**Shirou:**
+
+— Foi o que eu falei.
+
+**Slayer:**
+
+— Então, pela primeira vez hoje, alguém me poupou trabalho.
+
+Deadpool ergueu a mão cheia de farelo.
+
+**Deadpool:**
+
+— Posso fazer as plaquinhas?
+
+**Slayer:**
+
+— Pode fazer uma para lembrar que é proibido entrar armado numa aula de educação física.
+
+**Deadpool:**
+
+— Isso não é uma plaquinha divertida.
+
+**Slayer:**
+
+— Faça bonita. Desenhe uma caveira triste.
+
+Wade começou a procurar canetas nos bolsos. Erika olhou para Saber, que estava tentando esconder um sorriso. Pela primeira vez desde o duelo, a ideia de encontrar Kiba outra vez parecia menos uma luta e mais uma conversa que ela devia a ele.
 
 <!-- fim do capítulo 10 -->
 ## Capítulo 11 — O cheiro das sombras
