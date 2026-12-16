@@ -12075,6 +12075,22 @@ A Sona arrumou os óculos.
 
 O Issei, que estava ouvindo do lado do quadro, abriu a boca para protestar. Depois pensou melhor e fechou.
 
+Sona puxou uma folha em branco da pasta e a colocou entre as duas.
+
+**Sona:**
+
+— Também quero uma linha entre o avião e a sala do Gasper. Separada das frequências que vocês usarem para chamar a nave. Se o rádio de fora falhar, eu ainda preciso ouvir vocês.
+
+**Rias:**
+
+— Você acabou de dizer que não vai subir.
+
+**Sona:**
+
+— Por isso mesmo. Alguém precisa saber quando pedir que voltem, sem esperar que seu irmão adivinhe pelo céu.
+
+Rias pegou a caneta vermelha e escreveu *retorno* ao lado de *frequências*. O Issei viu que a palavra não tinha nada a ver com encontrar a nave. Era para garantir que eles ainda tivessem um caminho de volta.
+
 ### Na ponte
 
 Na Infinity, às nove e quinze, o Shockwave tinha a imagem da sala do clube aberta numa tela pequena, no canto do painel. Não era uma câmera. Era uma reconstrução: calor, movimento, o desenho das vozes contra o vidro da janela. Dava para saber quem estava falando, quanto tempo e em que tom. Não dava para saber o que diziam, não com certeza.
@@ -12147,9 +12163,39 @@ O Price mordeu a maçã, mastigou devagar e olhou para o Slayer.
 
 — Mas serve.
 
-O Slayer não se virou. Continuou olhando a cidade.
+O Slayer se virou. Apontou primeiro para a imagem da escola, depois para a rota que Sirzechs tinha tomado.
 
-Mas o Price, que já tinha aprendido a ler as costas dele, viu que ele tinha ouvido a palavra. E guardado.
+**Slayer:**
+
+— Um governante deixou a própria festa para acompanhar a irmã. Isso me diz mais do que a patente.
+
+**Price:**
+
+— E o avião com canhões?
+
+**Slayer:**
+
+— Diz que ela quer ser vista. Ainda não diz o que ela fará quando alguém a vir.
+
+Arthur olhou para a cidade na tela. Conhecia a diferença entre querer uma resposta e saber suportá-la.
+
+**Arthur:**
+
+— Você vai mandar alguém impedi-los?
+
+**Slayer:**
+
+— Não. Price, se ela procurar você na escola ou na casa, conversa. Nada de jogar a menina de volta para o irmão como se ela não governasse esta cidade. E ninguém chega perto daquele avião escondido para assustar a tripulação.
+
+Price terminou a maçã antes de responder.
+
+**Price:**
+
+— Conversar eu sei. A parte de não assustar os outros é que vai dar trabalho para a nossa gente.
+
+**Slayer:**
+
+— Então começa por avisar a nossa gente.
 
 ### A noite
 
@@ -12667,7 +12713,21 @@ O Issei anotou.
 
 *2:04. Estalo. Tipo unha no copo. Uma vez.*
 
-Não pensou mais nisso. Às quatro e dez, quando a Koneko disse que o rapaz das sombras tinha voltado, ele estava cochilando em cima do caderno e não ouviu nada. Mas o computador ouviu. E guardou.
+Não pensou mais nisso. Koneko, porém, marcou a hora na margem do caderno com a ponta do lápis.
+
+**Koneko:**
+
+— Foi um minuto depois que ele saiu.
+
+**Issei:**
+
+— Você acha que foi ele?
+
+**Koneko:**
+
+— Eu acho que foram duas coisas na mesma hora. É diferente.
+
+Issei escreveu *coincidência?* ao lado do estalo, com um ponto de interrogação grande o bastante para Gasper ver pela manhã. Às quatro e dez, quando Koneko disse que o rapaz das sombras tinha voltado, ele estava cochilando em cima do caderno e não ouviu nada. Mas o computador ouviu. E guardou.
 
 ### A Rias no telhado
 
@@ -12835,6 +12895,24 @@ O Elijah ficou um tempo calado.
 
 — Principalmente ele.
 
+Deadpool apareceu na porta com duas casquinhas de sorvete, uma em cada mão, e a máscara enrolada até o nariz. Elijah fechou o livro antes que uma gota caísse na página.
+
+**Deadpool:**
+
+— Reunião do comitê "olhar para a antena alheia"? Trouxe suprimentos. O Dante garante que morango ajuda a interpretar sinais misteriosos.
+
+**Ellie:**
+
+— A Asia pode estar lá no prédio. Ela é minha amiga, Wade.
+
+Ele ofereceu uma casquinha a Ellie. A outra ficou na mão dele.
+
+**Deadpool:**
+
+— Então vou guardar as piadas sobre o clube para quando ela estiver aqui e puder me dizer que são ruins. Prometo não aparecer na janela deles para dar susto.
+
+Elijah aceitou a promessa com um aceno. Não porque confiasse nas promessas de Wade em geral, mas porque ele tinha chamado Asia pelo nome depois de ouvir Ellie.
+
 Lá na rua, o Dante voltava do sorvete, de casaco vermelho, assobiando. Parou na frente do portão. Olhou para cima, para a janela do segundo andar. Viu o Elijah. Levantou a casquinha, como quem faz um brinde.
 
 O Elijah levantou o livro de volta.
@@ -12905,11 +12983,39 @@ O Price ficou um tempo calado. Depois olhou para as costas do Slayer.
 
 — Chefe. Se eles acharem, a gente fecha?
 
-O Slayer não se virou.
+O Slayer se afastou da janela. Na tela, a varredura do Gasper seguia paciente, sem tocar em nenhum sistema da nave.
 
-Não respondeu.
+**Slayer:**
 
-E, por enquanto, ninguém fechou nada.
+— Não fecha. Ele está escutando o céu, não tentando entrar na Infinity.
+
+**Shockwave:**
+
+— Deixar um padrão identificável no ar aumenta a chance de localizarem a casa e o casco.
+
+**Slayer:**
+
+— A casa já foi localizada. O casco, o irmão dela já viu. Se alterarmos tudo no instante em que o garoto chegar perto, vamos dizer que encontramos a pergunta dele e fugimos.
+
+V pousou o livro no painel.
+
+**V:**
+
+— Posso mandar uma frase para o computador dele. Sem assinatura.
+
+**Slayer:**
+
+— Sem entrar no computador dele. Ele merece ouvir uma resposta dirigida a ele, quando decidirmos responder. Não uma voz escondida na máquina.
+
+Price tirou o chapéu do joelho e o pôs na cabeça.
+
+**Price:**
+
+— Entendido. Porta aberta, rádio ligado, dedo longe do gatilho.
+
+**Slayer:**
+
+— É um começo.
 
 <!-- fim do capítulo 22 -->
 
@@ -12917,7 +13023,7 @@ E, por enquanto, ninguém fechou nada.
 
 ### A ligação
 
-O Sirzechs ligou no quinto dia, às onze e vinte da noite.
+O Sirzechs tinha ligado no quinto dia da escuta, três noites antes da conversa de Rias e Akeno no telhado, às onze e vinte da noite.
 
 A Rias estava na sala do rádio, sentada no chão do lado da Koneko, com a cabeça encostada na parede de papel, ouvindo o chiado sem prestar atenção. O celular vibrou no bolso. Ela olhou o nome na tela e levantou tão rápido que derrubou o pacote de biscoito da Koneko.
 
@@ -13534,6 +13640,32 @@ O Ghost ficou um tempo calado, com a xícara entre as mãos.
 — E ninguém espera desse jeito se não quiser muito que alguém apareça.
 
 O Price não respondeu. Entrou na casa e deixou a porta aberta atrás dele.
+
+Na cozinha, o Data Glove dele acendeu. O Slayer chamava da ponte. Price atendeu antes de tirar o chapéu.
+
+**Slayer:**
+
+— O Ghost voltou inteiro?
+
+**Price:**
+
+— Voltou. Sirzechs o viu e falou com ele. Disse que o avião está sem munição. Disse também que não decidiu o que quer de nós.
+
+Houve um intervalo curto. Price conhecia aquele silêncio: o Slayer estava escolhendo as palavras, não abandonando a conversa.
+
+**Slayer:**
+
+— Justo. Eu também não decidi o que quero dele. Mas a irmã deixou claro o que quer: uma conversa.
+
+**Price:**
+
+— E se ele resolver vir antes dela?
+
+**Slayer:**
+
+— Você me liga. Não transforma um encontro entre irmãos numa disputa entre comandantes.
+
+Price olhou pela janela. Ghost ainda estava no degrau, com as duas xícaras vazias. Teria que lhe contar a última parte depois que ele dormisse.
 
 <!-- fim do capítulo 23 -->
 

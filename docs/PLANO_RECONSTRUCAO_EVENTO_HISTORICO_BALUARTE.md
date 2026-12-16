@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.33
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.34
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1206,6 +1206,11 @@ flowchart TD
  A26K013 --> A26FERIAS19[Cap 20: encerramento das aulas e inicio das ferias de verao]
  A26FERIAS19 --> A26SIR19[Sirzechs observa presenca oculta no ceu; contato futuro pendente]
  A26SIR19 -.-> A26INFINITY19[Infinity oculta: localizacao percebida; acesso ainda nao autorizado]
+  A26SIR19 --> A26PLANO20[Cap 21: Rias planeja contato por aeronave e radio; Sona contesta o risco]
+  A26PLANO20 --> A26RADIO20[Cap 22: Gasper monta escuta; Azazel aprimora filtro sem confirmar sinal]
+  A26RADIO20 -.-> A26SIG20[Estalo registrado na madrugada: origem ainda nao comprovada]
+  A26PLANO20 --> A26AVIAO20[Cap 23: Sirzechs obtem AC-130 sem municao; brasao pequeno pintado por Rias]
+  A26AVIAO20 -.-> A26INF20[Infinity: aproximação e acesso permanecem pendentes]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1238,7 +1243,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.36
+## 14. Diagrama de comando das equipes — versão 14.37
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2219,6 +2224,12 @@ flowchart TD
  A26RI13 --- A26SIR20C[Cap 20: Sirzechs apoia a irma; lideranca de Rias preservada]
  A26SIR20C -.-> A26SLAYER18[Contato com Infinity ainda nao estabelecido; sem alianca presumida]
  A26CO13 --> A26PRFERIAS19[Price reporta rotina escolar ao Slayer; acordo com Kuoh mantido]
+  A26RI13 --> A26GASRAD20[Cap 22: Gasper coordena sala de radio e escuta do clube]
+  A26GASRAD20 --- A26SONRAD20[Sona e Azazel ajudam sem ingressar no comando de Rias]
+  A26RI13 --- A26SIRAV20[Cap 23: Sirzechs viabiliza aeronave; Rias decide finalidade e marca]
+  A26CO13 --> A26ABERT20[Caps 21-22: Slayer mantem sinais e conversa como possibilidade]
+  A26ABERT20 --> A26PRGH20[Price recebe diretriz; Ghost observa aviao por iniciativa propria]
+  A26PRGH20 -.-> A26SIRAV20[Sirzechs identifica Ghost; contato sem acordo ou subordinacao]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3945,3 +3956,13 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Estrutura:** 90 títulos e 90 marcadores de encerramento do Arco 26 conferidos. Os arquivos narrativos dos arcos 1–25 e os arquivos Android não são modificados nesta passagem. Contagens por separação de espaços, com marcação Markdown incluída; revisão literária completa permanece em aberto.
 - **Diagramas cumulativos:** mestre v15.33 e comando v14.36. As relações novas são sociais, diplomáticas e de responsabilidade; não convertem Rias, Sona, Sirzechs, Ghost ou a família Hyoudou em subordinados da Baluarte. Versões históricas ficam registradas nas passagens anteriores.
 - **Próximo lote:** capítulos 21–23, sem reordenar a transição para as férias e sem antecipar o resultado de qualquer tentativa de aproximação à Infinity.
+
+
+### Passagem 20 — reconstrução narrativa dos capítulos 21–23 (16/12/2026)
+
+- **Capítulo 21 — O plano:** 3.789 palavras (18,95 min a 200 palavras/min). Rias continua responsável pela tentativa de contato, enquanto Sona exige uma linha de retorno independente. Slayer reconhece a autoridade territorial de Rias, orienta Price a conversar com ela e proíbe provocações perto do avião. A percepção de Sirzechs permanece parcial; acesso à Infinity ainda não ocorreu.
+- **Capítulo 22 — Todas as frequências:** 3.792 palavras (18,96 min). Gasper lidera a escuta; Issei e Koneko registram o estalo e separam coincidência de prova. Deadpool participa do cotidiano da casa sem transformar a amizade de Ellie e Asia em instrumento de vigilância. Slayer decide manter os sinais e veta intervenção oculta de V no computador de Gasper nesta etapa.
+- **Capítulo 23 — O avião:** 3.677 palavras (18,39 min). A abertura explicita que a ligação no quinto dia antecede a cena da oitava noite do capítulo anterior. Rias mantém os canhões vazios e pinta apenas uma marca pequena; Ghost observa o avião e é identificado por Sirzechs. Slayer conversa com Price sobre o encontro, sem presumir aliança ou hostilidade definitiva.
+- **Continuidade:** a preparação do avião não equivale a voo realizado ou permissão de entrada. O sinal breve captado por Issei ainda não tem origem comprovada. Sirzechs não se torna comandante da iniciativa de Rias; Azazel e Sona ajudam de suas próprias posições. O destino do pendrive vermelho permanece desconhecido.
+- **Diagramas cumulativos:** mestre v15.34 e comando v14.37. A linha de rádio, a aeronave e a observação de Ghost são relações e ações localizadas, sem alterar hierarquias dos arcos anteriores.
+- **Próximo lote:** capítulos 24–26, com tripulação, treinamento, primeiro voo e consequências da escuta. Aferir contagens de palavras e integridade estrutural antes da integração à main.
