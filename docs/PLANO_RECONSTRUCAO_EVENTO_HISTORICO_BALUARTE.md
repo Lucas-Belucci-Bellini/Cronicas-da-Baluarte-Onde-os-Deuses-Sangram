@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -400,6 +400,12 @@ flowchart TD
  QGC14 --> PAR14[Bloco de Contenção de Paradoxos cap 66]
  CN14 --> SPD14[Arena Speed Shooting: competição mágica ficcional]
  CN14 --> BB14[Arena Battle Board: competição ficcional]
+ CN14 --> INT14[Intercâmbio permanente: convite às nove escolas cap 81]
+ INT14 --- ESC14
+ B --- YOK14[Yokohama: soberania declarada cap 82; reconhecimento pendente]
+ YOK14 --> AUDY14[Auditório da Competição de Teses]
+ TO6 --> CCT14[Centro de Comando Tático: relação com QG pendente]
+ YOK14 --- GAA14[Grande Aliança Asiática: antagonista]
  CN14 --> MON14[Arena Monolith Code: ambiente reconfigurável]
  CN14 --> IAAR14[IA das arenas e proteção dos participantes]
  QGC14 --> TRI14[Portais de triagem]
@@ -874,7 +880,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.9
+## 14. Diagrama de comando das equipes — versão 10.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1326,6 +1332,14 @@ flowchart TD
  NOVE14 --- TAT14
  NOVE14 --- MAS14[Ichijou Masaki: destaque da Terceira Escola; comando não confirmado]
  NOVE14 --- BT14
+ NOVE14 --- INTER14[Intercâmbio permanente convidado cap 81]
+ INTER14 --- KOJ14
+ INTER14 --- DILCO14
+ INTER14 --- TAT14
+ TAT14 --- NAO14[Naotsugu Chiba: oficial das Forças de Autodefesa; irmão de Erika]
+ NAO14 --- ERI14
+ ASA14 --- BT14
+ B --- YOKCO14[Yokohama: presença ALFA, BRAVO, DELTA e INDIA cap 83; sem mudança de comando]
  TAT14 --- OFCO14[Coordenação da oficina temporária cap 63]
  TAT14 --- EQP14[Primeira Escola: liderança circunstancial cap 76]
  EQP14 --> LEO14[Leonhard Saijo]
@@ -1952,3 +1966,7 @@ Final cap 58 e caps 59–67. Slayer defende preservação e coexistência com fa
 ### Arco 14 — nona passagem (linhas 1441–1620)
 
 Final cap 67, caps 68–80 e início 81. Battle Board caps 68–70: Erika primeira e Leo segundo, IA da arena e proteção automática ficcionais. Monolith Code caps 74–80: arena reconfigurável, Primeira Escola vence; Tatsuya coordena Leo e Erika circunstancialmente, não substitui Vorn II na INDIA. Terceira Escola: Masaki, George estrategista e Cardinal mencionados cap 76; Cardinal pode conflitar com título de Masaki no cap 53, identidade pendente. Saijo Leonhard e grafias anteriores de Leo preservadas. Project Deus interceptado cap 71, tecnologia proibida ficcional; não atribuir culpa coletiva aos clãs. Portais de triagem, Grande Salão de Audiências, Martelo da Alvorada sistema orbital ficcional cap 72, equivalência com sistemas anteriores e comando permanente pendentes. Slayer emprega ameaças coercitivas contra representantes; registrar criticamente, sem tratar como procedimento legítimo ou modelo para o festival. G-Man observa cap 70, vínculo formal ainda desconhecido. Tatsuya valoriza cooperação, Erika adaptabilidade, Leo determinação e humor, Masaki orgulho e dificuldade de adaptação, George estratégia, Mayumi preocupação política. Para evento: competições digitais acessíveis, desafios cooperativos não perigosos, camarotes e espaços de reunião; não reproduzir riscos físicos ou coerção. Diagramas 10.6/9.9. Retomada arco 14 linha 1621. Originais, main e Vercel preservados.
+
+### Arco 14 — décima passagem (linhas 1621–1800)
+
+Final cap 81, caps 82–85 e parte 86. Convite oficial às nove escolas para intercâmbio permanente na Terra Oca e superfície; implementação pendente. Slayer amplia discurso de mérito para reconhecer esforço e persistência; Tatsuya e Miyuki valorizam oportunidades educacionais. Outubro de 2095 cap 82. Yokohama declarada território soberano pelo Slayer; reconhecimento externo e termos administrativos pendentes. Centro de Comando Tático e auditório da Competição de Teses identificados. Grande Aliança Asiática (GAA), relação com denominação Grande União Asiática anterior não esclarecida. ALFA, BRAVO, DELTA e INDIA presentes cap 83, sem substituição explícita de comandantes. Naotsugu Chiba oficial das Forças de Autodefesa e irmão de Erika; patente exata pendente. Tatsuya recebe responsabilidades circunstanciais, não novo comando permanente. Asagi e BT colaboram tecnologicamente cap 86. Crise de Yokohama e escalada posterior geram tensão diplomática; narrativa contém coerção e envolvimento de estudantes em conflito, não tomar como modelo de evento. Grupos de Kojou, Anos e Tatsuya demonstram confiança e confidencialidade; não inferir fusão institucional ou subordinação de Anos. Para evento: intercâmbio acadêmico voluntário, feira de teses, delegações independentes e convivência intercultural. Diagramas 10.7/10.0. Retomada arco 14 linha 1801. Originais, main e Vercel preservados.
