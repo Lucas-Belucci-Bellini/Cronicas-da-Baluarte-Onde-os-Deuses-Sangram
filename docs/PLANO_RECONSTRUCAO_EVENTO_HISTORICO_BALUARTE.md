@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 11.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 11.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -906,6 +906,13 @@ flowchart TD
  E --> EX[Exposições e cultura]
  E --> I[Portais Infinity e Terra Oca: a confirmar]
  E --> CV[Moradores e memória local]
+ B --- NUB16[Ilha Nublar: jurisdição externa]
+ NUB16 --- ING16[InGen: organização científica externa]
+ NUB16 --> HIL16[Hotel Hilton]
+ NUB16 --> VIS16[Centro de Visitantes]
+ ING16 --- IND16[Indominus Rex: híbrido ficcional]
+ B --- SEN16[Academia Sentinela: campus na Virgínia]
+ SEN16 --- INT16[Intercâmbio de 90 alunos cap 1]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -938,7 +945,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 10.9
+## 14. Diagrama de comando das equipes — versão 11.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1498,6 +1505,17 @@ flowchart TD
  B --- BT4[Jack Cooper e BT-7274: dupla piloto-Titã]
  B --- AV[Vingadores: liderança a verificar]
  B --- EI[Esquadrão Imortal: liderança a verificar]
+ B --- SENCO16[Academia Sentinela: contingente circunstancial de 90 alunos]
+ SENCO16 --> TATCO16[Tatsuya Shiba: líder do contingente e Juliett cap 1 a 3]
+ SENCO16 --- CEL16[30 células: 30 líderes e 60 pupilos]
+ CEL16 --- ANO16[Anos Voldigoad: líder de célula]
+ CEL16 --- LIN16[Lina: líder de célula; designação pendente]
+ CEL16 --- VOR16[Vorn II: líder de célula; identidade completa pendente]
+ SENCO16 --- ASA16[Asagi Aiba: coordenação informacional]
+ SENCO16 --- VEG16[VEGA: análise científica]
+ B --- INGCO16[InGen: organização externa]
+ INGCO16 --- WU16[Henry Wu: cientista]
+ INGCO16 --- CLA16[Claire Dearing: gerente de operações]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2118,3 +2136,7 @@ Final cap 28 e caps 29–30. Atlas Psycho, Chrome Brutus, Hunter Vertigo e Thund
 ### Encerramento do arco 15
 
 Fim do cap 30 confirmado por consulta adicional sem conteúdo a partir da linha 1441. Progresso 15/25 (60%). Próxima leitura: 16-operacao-ceu-em-ambar.md, linha 1. Diagramas 11.6/10.9. Pendências: anomalia desconhecida, equipe atual de Lina, equivalências de instalações e inventário integral. Nenhuma alteração nos arcos originais.
+
+### Arco 16 — primeira passagem (linhas 1–180)
+
+Caps 1–3 e início 4. Ilha Nublar, InGen, Hilton, Centro de Visitantes e campus da Academia Sentinela na Virgínia. Slayer autoridade central; Tatsuya lidera contingente e é associado explicitamente a Juliett. Trinta líderes e sessenta pupilos, 90 alunos em 30 células de três; não equivaler células circunstanciais a equipes permanentes. Anos, Lina e Vorn II entre líderes, designações completas pendentes; Anos interlocutor político. Asagi coordenação informacional, VEGA análise científica. Henry Wu cientista, Claire Dearing gerente de operações; Zach e Gray Mitchell sobrinhos, Zara assistente. Indominus Rex híbrido, instabilidade dimensional explicada por ciência ficcional. Asagi inicialmente na Virgínia e depois no Hilton sem transição explícita. Duas versões do episódio do cap 3, não contar como eventos separados. Participação de estudantes em operações perigosas é conflito narrativo, não modelo de festival. Para evento: intercâmbio científico supervisionado, exposição paleontológica educativa, hotelaria e centro de visitantes, transparência institucional e bem-estar animal. Diagramas 11.7/11.0. Progresso 15/25 (60%). Retomada arco 16 linha 181. Originais, main e Vercel preservados.
