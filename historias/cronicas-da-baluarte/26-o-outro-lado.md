@@ -42329,9 +42329,9 @@ Quanto pesava a armadura. *Ninguém sabe.* O Price disse que o banco do bar tinh
 
 De onde ele vinha. *De um lugar onde ele ia para o inferno para os demônios pararem.* O jardim ficou quieto quando o Azazel disse isso. Depois um rapaz perguntou, baixinho, se os demônios de lá eram como eles. O Azazel disse que não. Que os de lá não acenavam.
 
-Se ele tinha rosto. *Ninguém nunca viu.* O Price disse que nem ele.
+Se ele tirava o capacete. *Tirava.* Price lembrou que alguns já tinham dividido mesa com ele sem a armadura; ninguém devia uma fotografia aos curiosos do jardim.
 
-Se ele tinha nome. *Tinha. Ninguém usa.*
+Se ele tinha nome. *Tinha.* A equipe o chamava de Slayer porque era o nome pelo qual ele respondia.
 
 Se a nave ia ficar. O Sirzechs respondeu essa. *Enquanto for convidada.*
 
@@ -42351,7 +42351,7 @@ O Price ficou um tempo quieto. Depois olhou para a escadaria. Para o Issei, sent
 
 **Price:**
 
-— Para um dia.
+— Para estudo. Ninguém vai treinar com um animal daqueles sem antes entender como contê-lo.
 
 ### Lá em cima
 
@@ -42391,29 +42391,11 @@ Ninguém lá embaixo conseguia ver a janela daquela distância.
 
 Mas o Issei, no degrau, acenou de volta.
 
-O Price esperou até o jardim esvaziar. Depois chamou o Slayer pelo comunicador e avisou que a equipe estava pronta para partir. A resposta veio clara, sem ruído:
-
-**Slayer:**
-
-— Recebido. Vamos para casa.
-
-Rias ainda estava no jardim quando a nave começou a se afastar. Issei ficou ao lado dela, olhando as luzes diminuírem.
-
-**Issei:**
-
-— Você acha que eles voltam?
-
-**Rias:**
-
-— Acho que agora sabem o caminho.
-
-Ela segurou a mão dele. No alto, a Infinity virou um ponto luminoso e desapareceu entre as nuvens.
-
 ### O registro da noite
 
 Shockwave pediu autorização para enviar os registros do incidente ao conselho do Submundo. A resposta demorou até o fim da tarde. O Sirzechs queria que as famílias recebessem primeiro uma explicação direta, sem versões inventadas circulando junto com os boatos.
 
-O comandante reuniu Rias, Sona, Azazel, Price e Slayer numa sala de comunicação da Infinity. Na tela, Shockwave projetou o mapa do palácio com as rotas de evacuação marcadas em azul.
+Slayer reuniu Rias, Sona, Azazel e Price numa sala de comunicação da Infinity. Na tela, Shockwave projetou o mapa do palácio com as rotas de evacuação marcadas em azul.
 
 **Shockwave:**
 
@@ -42565,7 +42547,7 @@ Rias aceitou a resposta sem brincar com ela. Às vezes, uma frase curta era bast
 
 ### Uma porta aberta
 
-Sirzechs apareceu com a carta de agradecimento assinada e uma segunda folha: um convite para que representantes da Baluarte visitassem o Submundo quando quisessem. Sem agenda oficial, sem negociação obrigatória, sem cerimônia.
+Sirzechs apareceu com uma folha: um convite para que representantes da Baluarte visitassem o Submundo quando quisessem. Sem agenda oficial, sem negociação obrigatória, sem cerimônia.
 
 **Sirzechs:**
 
@@ -42635,147 +42617,9 @@ Quando os anfitriões partiram, o Price cutucou o ombro da armadura.
 
 O Slayer não respondeu, mas não saiu da sala. Ficou com a equipe até a última luz do Submundo desaparecer atrás do horizonte.
 
-### O próximo destino
-
-Naquela noite, a rota de retorno apareceu no painel principal. A Infinity se preparava para deixar o Submundo ao amanhecer. Os sistemas estavam verificados, as equipes reunidas, os convidados acomodados.
-
-O Slayer chamou Hajime, Shockwave e Price à ponte.
-
-**Slayer:**
-
-— Confirmem a rota para a Terra.
-
-**Hajime:**
-
-— Confirmada.
-
-**Shockwave:**
-
-— Comunicações e navegação estáveis.
-
-**Price:**
-
-— Equipes prontas.
-
-O Slayer ficou olhando para o mapa. No registro, o próximo ponto era o bairro humano onde a nave costumava se esconder. A equipe regressaria ao mundo conhecido. Pelo menos por alguns dias.
-
-**Hajime:**
-
-— Alguma coisa mais, comandante?
-
-**Slayer:**
-
-— Não. Amanhã a gente vai para casa.
-
-**Price:**
-
-— E descansa?
-
-**Slayer:**
-
-— Se deixarem.
-
-**Price:**
-
-— Eu vou cobrar.
-
-Lá embaixo, o Issei levantou a mão uma última vez. O Slayer acenou de volta. Desta vez, com o braço inteiro.
-
-### A carta de Sirzechs
-
-Depois que os jovens foram embora, Sirzechs pediu para subir até a ponte. Não levou guardas, nem a Grayfia. Levava apenas uma folha dobrada e uma expressão de quem tinha passado a manhã respondendo às mesmas perguntas.
-
-O Hajime viu o círculo de transporte abrir e tirou os pés do painel.
-
-**Hajime:**
-
-— A ponte está aberta para convidados, desde que não apertem nada.
-
-**Sirzechs:**
-
-— Não pretendo apertar nada.
-
-**Hajime:**
-
-— Todo mundo diz isso.
-
-O Slayer fez um sinal para deixá-lo passar. Sirzechs subiu até a janela, observou o Submundo por alguns segundos e entregou a folha.
-
-**Sirzechs:**
-
-— É o agradecimento oficial. Eu escrevi três versões e joguei as três fora.
-
-**Slayer:**
-
-— Então por que trouxe essa?
-
-**Sirzechs:**
-
-— Porque a Grayfia disse que eu devia parar de tentar fazer um discurso e escrever uma carta.
-
-O Slayer abriu a folha. Havia poucas linhas, escritas à mão. Agradeciam à equipe por proteger os convidados e ofereciam ajuda futura, sem condições ou exigências.
-
-**Slayer:**
-
-— Vou guardar.
-
-**Sirzechs:**
-
-— Achei que você talvez dissesse que não precisa.
-
-**Slayer:**
-
-— Não preciso. Ainda assim, vou guardar.
-
-Sirzechs olhou para a manta de Issei, dobrada no banco perto da janela.
-
-**Sirzechs:**
-
-— Ele deixou isso aqui?
-
-**Slayer:**
-
-— Deixou.
-
-**Sirzechs:**
-
-— Parece que vocês estão ficando amigos.
-
-**Slayer:**
-
-— Ele está aprendendo.
-
-**Sirzechs:**
-
-— E você?
-
-O Slayer não respondeu. O V virou uma página do livro no degrau. O Hajime retomou o painel, embora continuasse ouvindo.
-
-**Sirzechs:**
-
-— Quando vocês voltarem, a Rias vai sentir falta deles.
-
-**Slayer:**
-
-— Eles podem visitar.
-
-**Sirzechs:**
-
-— Isso é um convite?
-
-**Slayer:**
-
-— É uma possibilidade.
-
-**Sirzechs:**
-
-— Vou aceitar como convite.
-
-O Slayer guardou a carta no compartimento interno da armadura. Sirzechs agradeceu sem insistir e voltou para o círculo de transporte.
-
 ### Preparativos de partida
 
-Ao cair da tarde, a Infinity começou a recolher as equipes de apoio. Os Jaegers foram presos nas baias; os aviões voltaram aos hangares. Os veículos terrestres foram conferidos duas vezes. Ninguém queria deixar equipamento para trás no Submundo.
+Mais tarde naquela noite, a Infinity começou a recolher as equipes de apoio. Os Jaegers foram presos nas baias; os aviões voltaram aos hangares. Os veículos terrestres foram conferidos duas vezes. Ninguém queria deixar equipamento para trás no Submundo.
 
 O Pentecost passou pelos pilotos da MIKE. Conferiu os assentos, ouviu cada resposta e pediu para todos descansarem antes da partida. O Itami guardou o mangá na mochila, mas a Rory ficou no pátio até o portal da Terra Oca se fechar.
 
@@ -42875,9 +42719,147 @@ O Hajime olhou para ele, procurando ironia. Não encontrou.
 
 — Certo.
 
+### O próximo destino
+
+Naquela noite, a rota de retorno apareceu no painel principal. A Infinity se preparava para deixar o Submundo ao amanhecer. Os sistemas estavam verificados, as equipes reunidas e os alojamentos dos convidados prontos para a viagem.
+
+O Slayer chamou Hajime, Shockwave e Price à ponte.
+
+**Slayer:**
+
+— Confirmem a rota para a Terra.
+
+**Hajime:**
+
+— Confirmada.
+
+**Shockwave:**
+
+— Comunicações e navegação estáveis.
+
+**Price:**
+
+— Equipes prontas.
+
+O Slayer ficou olhando para o mapa. No registro, o próximo ponto era o bairro humano onde a nave costumava se esconder. A equipe regressaria ao mundo conhecido. Pelo menos por alguns dias.
+
+**Hajime:**
+
+— Alguma coisa mais, comandante?
+
+**Slayer:**
+
+— Não. Amanhã a gente vai para casa.
+
+**Price:**
+
+— E descansa?
+
+**Slayer:**
+
+— Se deixarem.
+
+**Price:**
+
+— Eu vou cobrar.
+
+Lá embaixo, o Issei levantou a mão uma última vez. O Slayer acenou de volta. Desta vez, com o braço inteiro.
+
+### A carta de Sirzechs
+
+Antes de a ponte fechar para o descanso, Sirzechs pediu para subir. Não levou guardas, nem a Grayfia. Levava apenas uma folha dobrada e uma expressão de quem tinha passado a manhã respondendo às mesmas perguntas.
+
+O Hajime viu o círculo de transporte abrir e tirou os pés do painel.
+
+**Hajime:**
+
+— A ponte está aberta para convidados, desde que não apertem nada.
+
+**Sirzechs:**
+
+— Não pretendo apertar nada.
+
+**Hajime:**
+
+— Todo mundo diz isso.
+
+O Slayer fez um sinal para deixá-lo passar. Sirzechs subiu até a janela, observou o Submundo por alguns segundos e entregou a folha.
+
+**Sirzechs:**
+
+— É o agradecimento oficial. Eu escrevi três versões e joguei as três fora.
+
+**Slayer:**
+
+— Então por que trouxe essa?
+
+**Sirzechs:**
+
+— Porque a Grayfia disse que eu devia parar de tentar fazer um discurso e escrever uma carta.
+
+O Slayer abriu a folha. Havia poucas linhas, escritas à mão. Agradeciam à equipe por proteger os convidados e ofereciam ajuda futura, sem condições ou exigências.
+
+**Slayer:**
+
+— Vou guardar.
+
+**Sirzechs:**
+
+— Achei que você talvez dissesse que não precisa.
+
+**Slayer:**
+
+— Não preciso. Ainda assim, vou guardar.
+
+Sirzechs olhou para a manta de Issei, dobrada no banco perto da janela.
+
+**Sirzechs:**
+
+— Ele deixou isso aqui?
+
+**Slayer:**
+
+— Deixou.
+
+**Sirzechs:**
+
+— Parece que vocês estão ficando amigos.
+
+**Slayer:**
+
+— Ele está aprendendo.
+
+**Sirzechs:**
+
+— E você?
+
+O Slayer não respondeu. O V virou uma página do livro no degrau. O Hajime retomou o painel, embora continuasse ouvindo.
+
+**Sirzechs:**
+
+— Quando vocês voltarem, a Rias vai sentir falta deles.
+
+**Slayer:**
+
+— Eles podem visitar.
+
+**Sirzechs:**
+
+— Isso é um convite?
+
+**Slayer:**
+
+— É uma possibilidade.
+
+**Sirzechs:**
+
+— Vou aceitar como convite.
+
+O Slayer guardou a carta no compartimento interno da armadura. Sirzechs agradeceu sem insistir e voltou para o círculo de transporte.
+
 ### O último encontro
 
-Na manhã seguinte, a Rias, o Issei e os outros foram ao pátio acompanhar a partida. Sirzechs e Grayfia também estavam lá. A equipe Baluarte formou uma linha sem formalidade; alguns acenavam, outros carregavam caixas até o transporte.
+Na manhã seguinte, Rias, Issei e os outros foram ao pátio para embarcar com a Baluarte. Sirzechs e Grayfia vieram se despedir. A equipe formou uma linha sem formalidade; alguns acenavam, outros carregavam caixas até o transporte.
 
 Issei se aproximou do Slayer com a manta dobrada nos braços.
 
@@ -42901,7 +42883,7 @@ O Slayer pegou a manta e devolveu. Issei guardou debaixo do braço.
 
 **Slayer:**
 
-— Quando você estiver pronto.
+— Quando tivermos uma forma segura de simular o risco e você quiser participar.
 
 **Issei:**
 
@@ -42909,7 +42891,7 @@ O Slayer pegou a manta e devolveu. Issei guardou debaixo do braço.
 
 **Slayer:**
 
-— Eu aviso quando você não estiver.
+— A gente decide junto. Não há data marcada.
 
 Issei riu, mas a Rias pareceu menos convencida.
 
@@ -42961,7 +42943,7 @@ Ela estendeu a mão. O Slayer olhou para ela por um instante antes de apertá-la
 
 — Vou guardar também.
 
-O Issei ergueu a mão para um cumprimento. O Slayer respondeu com um gesto curto. A rampa se fechou. Quando a Infinity começou a subir, os jovens permaneceram no pátio até a nave desaparecer nas nuvens.
+Issei ergueu a mão para um cumprimento. Slayer respondeu com um gesto curto e indicou o transporte dos visitantes. Rias e o grupo embarcaram primeiro; Sirzechs e Grayfia ficaram no pátio acenando até a Infinity desaparecer nas nuvens.
 
 No alto, o Hajime ajustou o curso. O Price chegou à ponte e ficou ao lado do Slayer.
 
