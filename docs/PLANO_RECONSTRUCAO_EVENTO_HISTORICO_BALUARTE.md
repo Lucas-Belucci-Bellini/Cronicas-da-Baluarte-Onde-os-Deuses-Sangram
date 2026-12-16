@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 12.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -963,6 +963,12 @@ flowchart TD
  BAS16 --> CEN16[Complexo central]
  BAS16 --> CINSub16[Cinco subestações: infraestrutura integrada cap 29]
  BAS16 --> HAB16[Módulos habitacionais cap 30]
+ BAS16 --- PROS16[Protetorado de Pesquisa Sorna: declarado cap 32]
+ PROS16 --- DAT16
+ B --- ITO16[Itogami: instalação residencial e científica caps 33 a 35]
+ ITO16 --- RESD16[Reset temporal mencionado: relação com arco 14 pendente]
+ ITO16 --- CIEI16[Laboratórios e engenharia ficcional]
+ ITO16 --- STK16[Indústrias Stark e Fundação Wayne: vínculos institucionais relatados]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -995,7 +1001,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 11.6
+## 14. Diagrama de comando das equipes — versão 11.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1630,6 +1636,23 @@ flowchart TD
  ANO16 --- ANOCO16[Coordenação de sua equipe cap 31; designação não explicitada neste trecho]
  M1B16 --- FOR16[Forge: engenharia e infraestrutura]
  SHA16 --- CIF16[Cipher: análise de anomalias]
+ PROSCO16[Protetorado Sorna: administrador permanente pendente] --- B
+ PROSCO16 --- ALI16[Forças russas, EUA e engenharia UNSC: administração operacional cap 32]
+ JAC16 --- RET16[Coordenação do retorno das 13 equipes cap 32]
+ MI16 --- PUPCONF16[60 pupilos associados à MIKE cap 32]
+ B --- FUR16[Nick Fury: coordenação institucional em Itogami]
+ FUR16 --- NAT16[Viúva Negra: apoio informacional]
+ B --- STARK16[Tony Stark: colaboração tecnológica]
+ STARK16 --- TATCO16
+ ANO16 --- JUR16[Autoridade dimensional declarada em Itogami cap 35]
+ JUR16 --- LIN16
+ B --- MAR16[Heróis Marvel presentes: Thor, Bruce Banner, Homem-Aranha e Deadpool]
+ MAR16 --- ELI16[Wolverine, Capitã Marvel, Feiticeira Escarlate e Visão: esquadrões de elite não especificados]
+ B --- BAY16[Autobots Bayverso em Itogami cap 34]
+ BAY16 --> OPI16[Optimus Prime Bayverso: líder]
+ BAY16 --- MEM16[Bumblebee, Ironhide e Ratchet]
+ B --- KOJ16[Kojou Akatsuki: personagem central em Itogami]
+ KOJ16 --- BT16
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2278,3 +2301,7 @@ Final cap 22, caps 23–26 e início 27. Raleigh reconfirmado MIKE-ALPHA; irmão
 ### Arco 16 — sétima passagem (linhas 1081–1260)
 
 Final cap 27, caps 28–30 e parte 31. Wraith DELTA-47, Proxy DELTA-48 e Null DELTA-40 confirmados; Echo 45, Cipher 39 e Ghost 37 reconfirmados. Forge associado à engenharia, Cipher à análise de anomalias. Base Sorna denominada cap 30, vínculo administrativo com Nublar pendente. Vale dos Titãs, As Agulhas, Setor de Contenção 7, complexo central, cinco subestações e módulos habitacionais. Mamenchissauros, pterossauros e variantes modificadas pertencem ao ecossistema ficcional. Recuperação ambiental em andamento, não concluída. Optimus lidera destacamento logístico, Bumblebee apoia. Chief e Titus colaboram com Slayer, Anos coordena sua equipe sem designação explícita neste trecho. Optimus defende julgamento, Chief postura contida, Slayer preservação animal e centralização, Anos intimidação; coerção e participação estudantil em conflitos registradas criticamente, não modelos de evento. Para festival: exposição de transporte civil, alojamentos, paleontologia e conservação ambiental, diferenciação das vozes dos personagens. Diagramas 12.3/11.6. Progresso 15/25 (60%). Retomada arco 16 linha 1261. Originais, main e Vercel preservados.
+
+### Arco 16 — oitava passagem (linhas 1261–1440)
+
+Final cap 31 e caps 32–35. Slayer declara Sorna Protetorado de Pesquisa; forças russas, EUA e engenharia UNSC assumem operações locais, administrador permanente e reconhecimento externo pendentes. Centro de Dados Nublar recebe descobertas por determinação institucional, não presumir identidade com centro privado anterior. Cooper comunica retorno das treze equipes ALFA a MIKE; 60 pupilos associados à MIKE, relação com células anteriores ainda pendente. Recuperação ambiental iniciada. Caps 33–35 Itogami: instalação residencial e científica, vínculos Stark e Wayne relatados, Nick Fury coordenação institucional, Viúva Negra apoio informacional, Tony Stark e Tatsuya colaboração tecnológica, Lina e Anos análise dimensional, Kojou personagem central, BT presente. Thor, Bruce Banner, Homem-Aranha e Deadpool presentes; Wolverine, Capitã Marvel, Feiticeira Escarlate e Visão associados a esquadrões de elite sem designações individuais. Autobots Bayverso explicitamente identificados cap 34: Optimus, Bumblebee, Ironhide e Ratchet. Não retroatribuir variante a aparições anteriores. Reset temporal e autoridade dimensional declarada por Anos; relação com Itogami Capital da Superfície arco 14 pendente. Kojou valoriza normalidade cotidiana; Fury pragmático, Tatsuya analítico, Anos assertivo. Sigilo imposto a estudante e coerção institucional são tensões narrativas, não modelos de evento. Para festival: recepção científica internacional, exposição de engenharia Stark e Autobots, convivência cotidiana e representação de heróis sem presumir equipes. Diagramas 12.4/11.7. Progresso 15/25 (60%). Retomada arco 16 linha 1441. Originais, main e Vercel preservados.
