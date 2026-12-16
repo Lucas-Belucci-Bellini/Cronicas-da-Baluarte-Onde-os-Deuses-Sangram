@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 14.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 14.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1062,6 +1062,8 @@ flowchart TD
  MATO21 --> TOQ21[Toquio: governo externo exige tecnologia e envia convite caps 8-10]
  MATO21 --> FORJA21[Forja Argent: Slayer situado cap 9]
  VIAS21 --> CENT21[Patio da unidade 7 convertido em centro logistico cap 7]
+ TOQ21 --> U1021[10a Unidade: audiencia e ataque Shuuki caps 12-15]
+ MATO21 --> CONT21[Zona de Contencao declarada por Slayer cap 13; operacao pendente]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1094,7 +1096,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 13.8
+## 14. Diagrama de comando das equipes — versão 13.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1902,6 +1904,13 @@ flowchart TD
  REN21 --- AUD21[Convite diplomático enviado cap 10; acordo pendente]
  MATOORG21 --- CON21[Mira 2 ou 4; Aira Yakumo 2: numeros contraditorios]
  MATOORG21 --- SHU21[Shushut Katsura: comandante mencionada cap 10; unidade pendente]
+ S --> CHSUB21[Chief: sub-comandante e segundo absoluto declarado cap 12-13]
+ B --> QBC21[Quebec: lider Hajime Nagumo cap 12; escopo historico a reconciliar]
+ HN21 --> CAPINF21[Capitao da Infinity declarado por Slayer cap 12-13]
+ MATOORG21 --> RIU21[Riu Myouga abdica chefia 1a cap 13]
+ RIU21 --> KONO21[Konomi Tatara: sucessora e aprendiz de Slayer]
+ MATOORG21 --> BELL21[Bell Tsukiyono 3a e Varvara Pilipenko 8a]
+ REN21 --- COND21[Aceita cinco condicoes nao enumeradas caps 12-13, sob coercao]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2850,3 +2859,12 @@ Plataformas de lançamento e railguns aparecem; Argus dá suporte de rastreio. G
 **A21-04:** cap 8 mostra Ren chegando de blindado, cap 9 narra novamente chegada por nave e descoberta da mesma infraestrutura; duplicação/reescrita sem transição. **A21-05:** Mira é 2ª Unidade caps 4/7, mas 4ª cap 10; Aira Yakumo é chamada comandante da 2ª cap 10, Yakumo Ezo da 5ª cap 4. Não fundir Aira e Yakumo Ezo, nem corrigir numeração sem autor. **A21-06:** cap 8 Yuuki atribui baforada de Godzilla a satélite espião do governo, enquanto cap 9 diz anomalia dimensional Argus; ambos são explicações de cena possivelmente repetida, sem prova de satélite. **A21-07:** Shushut afirma ouvir que Quebec existe e Nagumo a lidera; é rumor em diálogo, não confirmação de comando. **A21-08:** Mira repete boato de que Slayer não fala, contradito por longos discursos nos caps 1–7 e 10–11.
 
 **Evento:** mostrar transformação física de Mato junto da reação crítica das capitãs, testemunhos de Ren/Tóquio e limites da vigilância; apresentar renomeação de setores como decisão disputada. Diagramas 14.5/13.8. Arco 21 360/1929, 20/25 completos. **Retomada exata: linha 361.**
+
+
+### Passagem 3 — linhas 361–600, fim cap 11 e capítulos 12–16 (parcial)
+
+Slayer aceita audiência na 10ª Unidade. Declara explicitamente **Hajime Nagumo capitão da Infinity e líder de Quebec** (396, 410), **Master Chief subcomandante e segundo absoluto** (412, 476); estes são títulos mais fortes que rumores do cap 10, porém devem ser comparados a líderes anteriores e função de capitão de nave em outros arcos. Ren aceita cooperação da 10ª e Governo de Mato “sob diretriz Baluarte”, sob demonstração de força e ameaça, sem tratado escrito ou consentimento de todas as unidades. Riu Myouga abdica chefia da 1ª, indica Konomi Tatara, que aceita treinamento com Slayer; sucessão local, não patente Baluarte. Bell (3ª), Varvara (8ª), Yakumo Ezo (5ª), Fubuki (9ª), Tenka (6ª) aparecem no conselho.
+
+**A21-09:** Konomi já chamada chefe da 1ª na abertura cap 13 (458), mas Riu abdica apenas depois (492); ordem interna contraditória. **A21-10:** Ren aceita “cinco condições” cap 12 (428), sem lista de cinco itens numerados; cap 13 oferece respostas adicionais, não confirmação retroativa dos cinco termos. **A21-11:** anúncio de Chief como segundo absoluto e Quebec/Nagumo deve ser conciliado com estruturas anteriores sem apagar comandos de outras unidades ou filiação múltipla. **A21-12:** Slayer diz ter mais de trilhão de anos (506), autorrelato hiperbólico sem cronologia verificável; não usar como data histórica. **A21-13:** fala sobre Energia Argent não corromper (517) é declaração de Slayer, em tensão possível com consequências de arcos anteriores; não tratar como verdade científica. **A21-14:** “Shuukis humanos” recebem proteção declarada, mas termo, direitos e implementação ainda sem definição.
+
+A relação Slayer–Konomi torna-se mestre/aprendiz em campo; cena de treino cap 15 mostra excesso de confiança e alerta, sem concluir formação concluída. Vozes de Chief e Kyouka defendem mediação, Ren questiona autonomia, Fubuki pergunta sobre cadeia de ordens, Riu decide sucessão. **Evento:** mesa de negociações e explicação de hierarquia com contradições visíveis; não celebrar coerção política como consenso. Diagramas 14.6/13.9. Arco 21 600/1929; 20/25 completos. **Retomada exata: linha 601.**
