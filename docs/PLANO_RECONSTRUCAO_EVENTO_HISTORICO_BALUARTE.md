@@ -4194,3 +4194,10 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 ### Fechamento editorial do arco 26 (16/12/2026)
 
 Os capítulos 1–90 estão presentes. A passagem 43 conclui a revisão narrativa deste lote. As contagens de duração não substituem narração cronometrada; capítulos 51–90 permanecem no intervalo estimado de 15–25 minutos. Diagramas e metadados do site serão validados separadamente antes da integração à main.
+
+### Passagem 44 — uniformes e equipamento nos eventos (16/12/2026)
+
+- **Convite de Sirzechs, capítulos 48–59:** a Baluarte comparece com seus uniformes de serviço, trajes habituais, armas e comunicadores. Nenhum membro troca de roupa para se adequar à gala. Slayer continua de armadura na Infinity e ao descer; Ghost, Price e Soap não usam farda de gala. Issei não recebe terno emprestado para acompanhar Rias.
+- **Evento Histórico Parte 3, capítulos 63–81:** uniforme, armadura, armas e comunicadores permanecem com a equipe durante a festa. O conselho de moradores discute horários, rotas e forma de anunciar as patrulhas sem exigir que a Baluarte se desarme. Deadpool usa uma faixa de recepção sobre o traje de sempre.
+- **Visita ao inferno, capítulos 81–85:** Slayer abre ou baixa o visor para conversar, sem retirar o capacete ou a armadura. Essa escolha preserva o contato com Rias e a prontidão da equipe.
+- **Continuidade:** cenas anteriores de foto, mesa e recepção de Sona foram ajustadas para manter a armadura e o equipamento. As roupas de G-Man e dos anfitriões não são uniformes da Baluarte.
