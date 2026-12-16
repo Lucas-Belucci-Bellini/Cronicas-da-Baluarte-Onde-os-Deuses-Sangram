@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 12.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -994,6 +994,10 @@ flowchart TD
  COM17 --> HIP17[Hipermercado de Itogami: comércio externo]
  SAI17 --> BIB17[Biblioteca escolar]
  LAZ17 --- FH17[Festa Histórica: denominação cap 17; precedente do festival proposto]
+ FH17 --- DANOS17[Consequências materiais e comunitárias caps 17 a 19]
+ DANOS17 --- MAN17
+ SAI17 --- VAZ17
+ RESD16 --- DISTMEM17[Alteração localizada de memórias cap 20: evento distinto; relação pendente]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1026,7 +1030,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 12.1
+## 14. Diagrama de comando das equipes — versão 12.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1723,6 +1727,15 @@ flowchart TD
  KOJ16 --- NAG17[Nagisa Akatsuki: irmã e apoio familiar]
  NAG17 --- CHI16
  DP17 --- META17[Humor metalinguístico: quarta parede cap 13]
+ MAR16 --- STR17[Doutor Estranho: especialista mágico; equipe pendente]
+ MAR16 --- WAN17[Wanda Maximoff: colaboração mágica; equipe pendente]
+ STR17 --- MEMALT17[Alteração de memórias cap 20: intervenção controversa]
+ WAN17 --- MEMALT17
+ MEMALT17 --- YAZ17
+ MEMALT17 --- ASA16
+ NAT17 --- FISC17[Fiscalização local e exigência de autorização cap 19]
+ KOJ16 --- AUTON17[Autonomia questionada caps 20 a 21; comando não confirmado]
+ YUK17 --- AUTON17
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2395,3 +2408,7 @@ Final cap 9, caps 10–12 e início 13. Cortana associada ao Chief, distinta de 
 ### Arco 17 — quarta passagem (linhas 541–720)
 
 Final cap 13, caps 14–16 e início 17. Festa Histórica explicitamente denominada cap 17, precedente canônico relevante para festival proposto de 27 quarteirões, sem presumir identidade entre eventos. Prédio 704, salão coletivo, terraço, cozinha, vestiário, bancada holográfica, manutenção automatizada, hipermercado externo e biblioteca Saikai. Stark e Tatsuya colaboram na engenharia residencial, VEGA e MIKE na manutenção. Shirou e Sanji colaboram na gastronomia, equipe permanente de Sanji pendente. Nagisa apoia irmão Kojou, Chief ajuda na cozinha segundo Nagisa. Deadpool quebra quarta parede, Kratos participa de jogos, Kojou expressa pertencimento familiar, Natsuki reafirma obrigações escolares e respeito à comunidade. Asagi e Yaze investigam independentemente, sem filiação confirmada. Excesso de álcool envolvendo menor, privação de descanso, conflitos de privacidade e perturbação de moradores são problemas narrativos; não reproduzir como propostas. Tecnologia de isolamento pertence à ficção. Para evento: gastronomia, jogos recreativos sem apostas, música com limites adequados, manutenção, convivência e acessibilidade. Diagramas 12.8/12.1. Progresso 16/25 (64%). Retomada arco 17 linha 721. Originais, main e Vercel preservados.
+
+### Arco 17 — quinta passagem (linhas 721–900)
+
+Final cap 17, caps 18–20 e início 21. Asagi e Yaze descobrem identidade de Kojou como Quarto Progenitor; Strange e Wanda alteram suas memórias no cap 20, com aprovação de Slayer. Intervenção localizada distinta do reset anterior, relação causal não confirmada. Equipes permanentes de Strange e Wanda pendentes. Natsuki exige autorização para novos eventos cap 19 e reafirma autoridade local; não subordinada. Slayer organiza recuperação das instalações, Chief colabora. Kojou questiona autonomia, Yukina demonstra preocupação, Wanda ambivalência, Strange confiança técnica, Yaze solidariedade, Asagi persistência. Centralidade de Kojou não comprova comando. Consequências materiais, escolares, comunitárias e de comunicação da Festa Histórica registradas criticamente; não reproduzir consumo de álcool por menores, condutas perigosas, ocultação ou violação de consentimento. Para evento: manutenção, autorização civil, programação adequada, comunicação acessível e autonomia dos participantes. Diagramas 12.9/12.2. Progresso 16/25 (64%). Retomada arco 17 linha 901. Originais, main e Vercel preservados.
