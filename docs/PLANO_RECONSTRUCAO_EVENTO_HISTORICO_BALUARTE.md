@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.12
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.13
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1124,6 +1124,8 @@ flowchart TD
  TEMP23 --> TOUR23[Torneio e duelo Slayer/Veldora caps 71-76]
  TEMP23 --- IMP23[Imperador da Humanidade: embaixada anunciada cap 78]
  DREAD23 --> JIN23[Salto rumo ao mundo de Jin-Woo caps 79-80]
+ JIN23 --> SEO24[Seul: chegada Dreadnought e despertar Jin-Woo caps 1-4]
+ SEO24 --- ILH24[Sung Il-Hwan: defende o filho e recebe apoio]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1156,7 +1158,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.15
+## 14. Diagrama de comando das equipes — versão 14.16
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2049,6 +2051,10 @@ flowchart TD
  RIM23 --- YU23[Yuuki Kagurazaka: convidado de Tempest]
  B --- EMP23[Imperador da Humanidade: visitante; embaixada anunciada]
  B --- JIN23C[Sung Jin-Woo: aliado a socorrer, nao integrante confirmado]
+ B --- JIN24[Sung Jin-Woo: Slayer o chama guerreiro Baluarte cap 4]
+ JIN24 --- ILH24C[Sung Il-Hwan: pai; aliado local]
+ JIN24 --- BERU24[Beru: comandante das sombras]
+ B --- QP24[QUEBEC e PAPA: perimetro de civis cap 1]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3170,3 +3176,14 @@ Exibição Slayer–Veldora caps 71–76 começa na arena, ultrapassa contençã
 **A23-34:** cap 71 apresenta Crisol ativado no início da exibição; cap 72 abre dizendo que os dois o guardam e optam por punhos, transição plausível mas a onda de choque inicial precisa ser alinhada. **A23-35:** deslocamento para “mundo desolado” com Kaijus não comprova ausência de habitantes; evitar dano colateral precisa incluir verificação do local. **A23-36:** cap 79 diz Sung entrou na Câmara do Arquiteto e viagem imediata; cap 80 Slayer decide esperar morte posterior pelos Monarcas em Seul, salto temporal ou plano alternativo não esclarecido. **A23-37:** cap 79 lista Elmesia junto do “Octagrama”, mas Elmesia é governante de Sarion, não integrante estabelecida desse grupo; manter identidades separadas. **A23-38:** cap 78 fala em empresas da “corporação Baluarte”, mas cap 68 recusa venda de ações e não fixa forma corporativa; evitar confundir entidade política/militar com empresa. **A23-39:** no arco 23, **Deadpool não aparece** (busca textual por nome no arquivo confirmou ausência); sua ausência reforça pedido do autor de recuperar vozes irreverentes.
 
 **Síntese:** construção e batismo da Dreadnought; integração Tempest afirmada sem consulta mostrada; festival com estrada, corrida, comida, labirinto e diplomacia; voo inaugural e partida para Jin-Woo. **Evento Histórico Parte 3:** carros e cultura de oficina/corrida são canônicos neste arco; também há hospitalidade, comércio, amigos e humor de Dante/Veldora/Slayer. Usar isso para preparar festa automotiva dos caps 61–80 posteriores sem transformar toda a Baluarte em desfile de armas. **Arco 23 concluído:** 1–3168, 80 capítulos principais numerados mais um `### Capítulo 20` duplicado, 8 passagens; progresso **23/25 (92%)**. Diagramas 15.12/14.15. Originais preservados. **Retomada exata: arco 24 linha 1. Sem enviar à main antes de concluir o 25 e a issue #183.**
+
+
+## Diário de leitura — Arco 24: O Despertar do Monarca
+
+Fonte: [arco 24](../historias/cronicas-da-baluarte/24-o-despertar-do-monarca.md), 10.668 linhas.
+
+### Passagem 1 — linhas 1–220, capítulos 1–4 (parcial)
+
+Dreadnought chega a Seul quando Sung Il-Hwan tenta proteger o filho Jin-Woo dos Monarcas das Geadas e das Feras. Slayer ordena mobilização de ALFA a QUEBEC **sem LIMA** e atribui QUEBEC/PAPA ao perímetro civil; Rimuru envia Il-Hwan à enfermaria. Jin-Woo desperta poder de Ashborne cap 4, reconhece Slayer por memórias alternativas narradas, pede para perseguir Monarca das Feras; Slayer o chama “guerreiro da Baluarte”. **A24-01:** fala de Slayer e resposta “sim, senhor” confirmam aceitação na cena, mas não posto, equipe ou registro formal. **A24-02:** cap 23 fim prometia esperar momento de ressurreição; cap 24 o encontra entre vida/morte e Il-Hwan ainda defende, sequência plausível, mas deslocamentos de dezenas de líderes e defesa civil muito comprimidos. **A24-03:** cap 1 lista 16 designações, omite LIMA que aparecera antes; preservar conflito das listas. **A24-04:** Slayer lança adversário através de prédios em Seul ao mesmo tempo que ordena proteger civis; danos e evacuação não são esclarecidos.
+
+**Vozes:** Slayer fala extensamente, com provocações e palavrões; o problema de “mudo” é específico de outros trechos/arcos, não uma característica fixa dele. Jin-Woo procura validação, Rimuru coordena defesa, Il-Hwan prioriza filho, Beru age como protetor. **Evento:** memória da cooperação em Seul centrada também em defesa de civis, reunificação familiar e consequências urbanas; poder não deve substituir relações. Diagramas 15.13/14.16. Arco 24: 220/10668; 23/25 completos. **Retomada exata: linha 221.**
