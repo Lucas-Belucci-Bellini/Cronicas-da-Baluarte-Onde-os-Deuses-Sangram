@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 11.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 11.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -918,6 +918,13 @@ flowchart TD
  NUB16 --> ANI16[Instalações de pesquisa animal]
  NUB16 --- BE16[Base Echo: instalação temporária distinta da equipe ECHO]
  ING16 --- MAS16[Masrani Global: organização externa]
+ NUB16 --- POS16[Posto Avançado Sentinela: controle declarado cap 11; reconhecimento externo pendente]
+ POS16 --- BE16
+ POS16 --> SIB16[Monte Sibo: estabilizado segundo narrativa cap 11]
+ POS16 --> BIO16[Ala de bioengenharia]
+ POS16 --> REC16[Recintos reconstruídos]
+ POS16 --> POR16[Porto principal cap 13]
+ B --- PRI16[Prisões interdimensionais: localização indefinida]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -950,7 +957,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 11.1
+## 14. Diagrama de comando das equipes — versão 11.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1537,6 +1544,17 @@ flowchart TD
  INGCO16 --- LOW16[Lowery Cruthers e Vivian: sala de controle]
  INGCO16 --- SIM16[Simon Masrani: executivo]
  CLA16 --- SOB16[Zach e Gray Mitchell: sobrinhos]
+ B --- POSCO16[Posto Avançado Sentinela: administrador permanente não identificado]
+ POSCO16 --- TATCO16
+ POSCO16 --- CHI16
+ CHI16 --- ENG16[Engenheiros UNSC: reconstrução cap 11]
+ POSCO16 --- JAC16
+ POSCO16 --- ASA16
+ POSCO16 --- VEG16
+ POSCO16 --- CD16[CHARLIE e DELTA: atribuição circunstancial Monte Sibo]
+ POSCO16 --- WU16
+ WU16 --- PES16[Pesquisa sob supervisão cap 12]
+ INGCO16 --- CUS16[Hoskins: custódia Baluarte cap 11]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2165,3 +2183,7 @@ Caps 1–3 e início 4. Ilha Nublar, InGen, Hilton, Centro de Visitantes e campu
 ### Arco 16 — segunda passagem (linhas 181–360)
 
 Final cap 4, caps 5–7 e parte 8. Owen Grady especialista em comportamento animal, Barry Sembène colaborador, Vic Hoskins chefe de segurança InGen, Lowery Cruthers e Vivian sala de controle, Simon Masrani executivo, Claire gerente de operações e tia de Zach e Gray Mitchell, Henry Wu chefe científico. Blue, Charlie, Delta e Echo são velociraptors, distintos das equipes homônimas. Centro de controle, laboratório de criação, instalações de pesquisa animal e Base Echo temporária; não confundir Base Echo com equipe ECHO. Cap 5 Jack Cooper responsável pelos 60 pupilos, BT apoio analítico, Raleigh, Mako e irmãos Kaidonovsky instrutores. Cap 7 Master Chief e Titus associados à liderança conjunta ALFA e CHARLIE, não atribuir automaticamente comando permanente CHARLIE a Titus. Cap 8 Lina lidera BRAVO circunstancialmente, não substituir Price e Ford sem confirmação. CHARLIE solicitada cap 5, omitida no resumo e reaparece cap 7. Optimus líder Autobots, Bumblebee presente; variante específica não confirmada. Owen demonstra preocupação com bem-estar animal, Claire enfrenta tensão administrativa, Masrani questiona segurança, Hoskins instrumentaliza animais, Optimus prioriza proteção civil. Indominus escapa no cap 7; desfecho pendente. Detenção de Wu e envolvimento de estudantes em conflito são tensões narrativas, não modelos de evento. Para festival: educação paleontológica, conservação, exposições de Autobots e atividades supervisionadas. Diagramas 11.8/11.1. Progresso 15/25 (60%). Retomada arco 16 linha 361. Originais, main e Vercel preservados.
+
+### Arco 16 — terceira passagem (linhas 361–540)
+
+Final cap 8, caps 9–12 e início 13. Indominus derrotada cap 10. Slayer declara controle de Nublar, denominada Posto Avançado Sentinela cap 11; reconhecimento externo e administrador permanente pendentes. Tatsuya representação institucional; Chief e engenheiros UNSC supervisionam reconstrução, Cooper e BT apoio, CHARLIE e DELTA associados ao Monte Sibo, estabilizado segundo narrativa ficcional. Base Echo centro de operações, ala de bioengenharia, recintos reconstruídos, porto principal. Asagi coordenação informacional, VEGA análise científica. Hoskins em custódia, prisões interdimensionais mencionadas sem localização definida. Wu permanece sob supervisão científica; nascimento de Triceratops cap 12, genética descrita pertence à ficção. Masrani e Claire contestam ou enfrentam perda de autonomia. Coerção, alteração de memória, detenção e envolvimento de estudantes são conflitos narrativos, não modelos de evento. Para festival: pavilhão de conservação, educação paleontológica, debate sobre ética científica e recepção de delegações. Diagramas 11.9/11.2. Progresso 15/25 (60%). Retomada arco 16 linha 541. Originais, main e Vercel preservados.
