@@ -7,6 +7,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.webkit.WebResourceError;
+import android.webkit.WebResourceResponse;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -18,6 +19,8 @@ import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
+import java.io.ByteArrayInputStream;
+import java.nio.charset.StandardCharsets;
 
 /**
  * Biblioteca Baluarte para Android.
@@ -34,6 +37,10 @@ public class MainActivity extends Activity {
     private static final String HOST = Uri.parse(BuildConfig.SITE).getHost();
     private static final String APK = "https://github.com/" + BuildConfig.REPO + "/releases/latest/download/biblioteca-baluarte.apk";
 
+    // Página de leitura do Arco 26 servida a partir do arquivo público do GitHub.
+    // Não depende da janela de publicação da Vercel.
+    private static final String LEITOR = "https://baluarte.local/arco26";
+    private static final String RAW = "https://raw.githubusercontent.com/" + BuildConfig.REPO + "/main/historias/cronicas-da-baluarte/26-o-outro-lado.md";
     private WebView web;
 
     @Override
@@ -53,9 +60,17 @@ public class MainActivity extends Activity {
 
         web.setWebViewClient(new WebViewClient() {
             @Override
+            public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
+                Uri uri = req.getUrl();
+                if ("baluarte.local".equals(uri.getHost()) && "/arco26".equals(uri.getPath())) {
+                    return paginaLeitor();
+                }
+                return super.shouldInterceptRequest(view, req);
+            }
+            @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
                 Uri u = req.getUrl();
-                if ("file".equals(u.getScheme()) || HOST.equals(u.getHost())) return false;
+                if ("file".equals(u.getScheme()) || HOST.equals(u.getHost()) || "baluarte.local".equals(u.getHost())) return false;
                 abrirFora(u);  // GitHub, Wikipédia, créditos das imagens: no navegador
                 return true;
             }
@@ -76,7 +91,8 @@ public class MainActivity extends Activity {
     /** Link do site aberto de fora (WhatsApp, navegador): vai direto para a página. */
     private String enderecoInicial(Intent i) {
         Uri u = i != null ? i.getData() : null;
-        return u != null && HOST.equals(u.getHost()) ? u.toString() : BuildConfig.SITE;
+        if (u != null && HOST.equals(u.getHost())) return u.toString();
+        return LEITOR;
     }
 
     @Override
@@ -104,6 +120,35 @@ public class MainActivity extends Activity {
         } catch (ActivityNotFoundException e) {
             // nenhum app para abrir: fica onde está
         }
+    }
+
+    /**
+     * Leitor dedicado ao arco em revisão: Markdown público baixado diretamente da main.
+     * O conteúdo é renderizado como texto simples (sem executar HTML do repositório).
+     */
+    private WebResourceResponse paginaLeitor() {
+        String html = "<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'>" +
+            "<meta name='viewport' content='width=device-width,initial-scale=1'>" +
+            "<style>body{margin:0;padding:18px;background:#101319;color:#ede7df;font:16px/1.65 system-ui}" +
+            "h1{font-size:1.6rem;color:#edca79}header{margin:0 0 18px}select,button{background:#242a36;color:#fff;border:1px solid #666;border-radius:8px;padding:10px;font:inherit}" +
+            "pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}a{color:#edca79}#status{color:#bcb8b2}</style></head><body>" +
+            "<header><h1>O Outro Lado — Arco 26</h1><p>Leitura direta da versao mais recente publicada no GitHub.</p>" +
+            "<p><select id='cap'><option>Carregando capitulos...</option></select> <button id='recarregar'>Atualizar</button></p>" +
+            "<p id='status'>Carregando...</p><a href='" + BuildConfig.SITE + "'>Abrir biblioteca completa</a></header>" +
+            "<article id='texto'></article>" +
+            "<script>const RAW='" + RAW + "';let capitulos=[];const sel=document.getElementById('cap');" +
+            "const tx=document.getElementById('texto'),status=document.getElementById('status');" +
+            "function render(i){let c=capitulos[i];if(!c)return;tx.textContent='';let pre=document.createElement('pre');" +
+            "pre.textContent=c;tx.appendChild(pre);window.scrollTo(0,0);}" +
+            "function carregar(){status.textContent='Buscando no GitHub...';fetch(RAW+'?v='+Date.now(),{cache:'no-store'})" +
+            ".then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.text()}).then(t=>{" +
+            "let h=[...t.matchAll(/^## Capítulo (\\d+) — (.*)$/gm)];capitulos=h.map((m,i)=>t.slice(m.index,h[i+1]?.index||t.length));" +
+            "sel.replaceChildren();h.forEach((m,i)=>{let o=document.createElement('option');o.value=i;o.textContent=m[1]+' — '+m[2];sel.appendChild(o)});" +
+            "status.textContent=capitulos.length+' capitulos recebidos diretamente do GitHub.';render(0)})" +
+            ".catch(e=>status.textContent='Falha ao carregar: '+e.message+'. Verifique a conexao.');}" +
+            "sel.onchange=()=>render(Number(sel.value));document.getElementById('recarregar').onclick=carregar;carregar();</script></body></html>";
+        return new WebResourceResponse("text/html", "UTF-8",
+            new ByteArrayInputStream(html.getBytes(StandardCharsets.UTF_8)));
     }
 
     /** Pergunta ao GitHub qual é o APK mais novo (tag app-v<número>) e avisa se for mais novo que este. */
