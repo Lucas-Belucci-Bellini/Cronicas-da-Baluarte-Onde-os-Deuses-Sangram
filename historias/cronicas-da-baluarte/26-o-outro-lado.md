@@ -14181,6 +14181,28 @@ O Sirzechs pensou.
 
 — Isso é de quem não tem medo de avião.
 
+Azazel chamou Asia antes que ela descesse para a van. A voz dele tinha perdido o humor do pouso.
+
+**Azazel:**
+
+— Você chegou ao Issei rápido. Obrigado. Na próxima, avisa pelo fone e prende a corda antes de soltar o cinto. Se eu precisar virar de repente, não consigo segurar o avião e você ao mesmo tempo.
+
+Asia olhou para o cabo junto à rampa. Tinha treinado aquilo no chão; no ar, com Issei chamando por ajuda, esquecera.
+
+**Asia:**
+
+— Eu ouvi ele e fui. Desculpa. Vou fazer direito.
+
+**Issei:**
+
+— Fui eu que chamei.
+
+**Azazel:**
+
+— E fez certo. Ninguém aqui vai pedir que você pare de chamar quando estiver mal. A gente só vai preparar quem vem atender.
+
+Xenovia se aproximou e conferiu, com Asia, qual cabo alcançava a sala dos sensores. Koneko mostrou o gancho que usava na rampa. O treino seguinte começaria por ali.
+
 ### O que dizer
 
 À noite, de volta à casa de seis andares, a Rias sentou na cama com o caderno no colo e abriu na página do "o que dizer".
@@ -14817,11 +14839,27 @@ O Price ficou quieto. Depois balançou a cabeça devagar, com um meio sorriso.
 
 Lá na frente, na janela grande, o Slayer estava de pé. Como sempre. Olhando a cidade.
 
-Mas, na terceira volta, quando o avião passou pelo ponto mais perto da proa, a 3,1 quilômetros, com o ronco dos motores entrando fraco pelo casco, o Slayer tinha virado a cabeça. Só um pouco. Só o suficiente para olhar o avião passar.
+Na terceira volta, quando o avião passou pelo ponto mais perto da proa, a 3,1 quilômetros, com o ronco dos motores entrando fraco pelo casco, o Slayer virou a cabeça para acompanhar a passagem.
 
 O Price tinha visto. O Arthur também.
 
-Nenhum dos dois disse nada.
+**Arthur:**
+
+— Não pediram entrada. Por que continuam aqui?
+
+**Slayer:**
+
+— Porque ainda estão tentando mostrar que vieram sem atacar. O avião é uma escolha estranha para isso.
+
+**Price:**
+
+— Eu diria que é uma escolha muito estranha.
+
+**Slayer:**
+
+— E esvaziaram cada canhão. Não vou fingir que essa parte não conta.
+
+Price olhou de novo para a marca vermelha junto à porta. Sabia que o Slayer tinha visto aquilo também. Rias assinara a visita pequena, à mão; nenhum dos dois confundiria o gesto com uma bandeira de guerra.
 
 Na quarta volta, quando o avião começou a se afastar para voltar à pista, o Kezess entrou na ponte pela porta lateral, de túnica, com as mãos nas costas e cara de quem tinha sido acordado.
 
@@ -15003,7 +15041,7 @@ Ele parou nessa linha. Pensou se devia copiar. Copiou.
 
 *7:02. Quarta volta. Uma janela acendeu na lateral. Ficou acesa até a gente ir embora.*
 
-*7:40. Pouso. Baque menor que ontem.*
+*7:40. Pouso. Baque menor que no voo de treino.*
 
 *7:45. A Buchou comeu um bolinho de arroz inteiro de uma vez.*
 
@@ -15659,13 +15697,27 @@ Ele virou o olho único para o fundo da ponte.
 
 — Slayer. Eu fecho?
 
-O Slayer não se virou.
-
-O silêncio durou muito tempo. Tanto que o Price chegou a pensar que ele não ia responder, como das outras vezes.
+O Slayer se virou para o painel. A ordem que dera quando Gasper apenas varria o céu continuava em vigor; agora havia uma frequência identificada e uma escolha de Rias de não imitar o sinal.
 
 **Slayer:**
 
 — Deixa como está.
+
+**Shockwave:**
+
+— Mesmo depois de terem correlacionado o pulso à casa?
+
+**Slayer:**
+
+— Principalmente agora. Eles encontraram um jeito de bater, e ela decidiu não fingir que tem a chave. Se mudarmos a frequência neste momento, estaremos respondendo a essa decisão com uma porta batida na cara.
+
+**Price:**
+
+— Você quer que eu vá falar com ela?
+
+**Slayer:**
+
+— Ainda não. Quando falar, quero ouvir o que ela pedir sem o motor do avião por cima. Até lá, ninguém manda recado pelo computador do garoto nem pelo pulso do portal.
 
 O Shockwave piscou o olho único uma vez. Devagar.
 
@@ -15685,7 +15737,7 @@ O Price olhou para o V. O V já estava olhando para ele, com aquele meio sorriso
 
 **V:**
 
-— Ele nunca deixa porta destrancada.
+— Ele raramente deixa porta destrancada.
 
 **Price:**
 
