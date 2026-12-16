@@ -82,8 +82,15 @@ public class MainActivity extends Activity {
         });
         web.setDownloadListener((url, ua, disp, tipo, tamanho) -> abrirFora(Uri.parse(url)));
 
-        if (salvo != null) web.restoreState(salvo);
-        else web.loadUrl(enderecoInicial(getIntent()));
+        if (salvo != null) {
+            web.restoreState(salvo);
+            // Apps atualizados a partir da v2 podem ter salvo o leitor simplificado como
+            // pagina anterior. Nao ressuscitar essa tela ao reabrir o aplicativo.
+            if (web.getUrl() != null && web.getUrl().startsWith(LEITOR)) {
+                web.clearHistory();
+                web.loadUrl(BuildConfig.SITE);
+            }
+        } else web.loadUrl(enderecoInicial(getIntent()));
 
         verificarVersaoNova();
     }
