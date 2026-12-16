@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -365,7 +365,13 @@ flowchart TD
  TO6 --> ACA14[Academia Baluarte: anunciada cap 14]
  ACA14 --> ALO14[Alojamentos em preparação segundo Slayer]
  ACA14 --- MAT14[Matriz Universal: conceito ficcional]
- ITO14 --- EXP14[Expansão territorial apresentada cap 16; conclusão pendente]
+ ITO14 --- EXP14[Continente artificial: Capital da Superfície declarada cap 16]
+ ITO14 --- TO6
+ TO6 --- TU14[Terra Unificada: escala de mil vezes declarada; métrica indefinida]
+ TO6 --> REC14[Pátio de recepção e manutenção cap 20]
+ B --- DIL14[Dilhade: intercâmbio cap 18–20]
+ DIL14 --> DER14[Castelo Derzogono]
+ B --- ESC14[Primeira Escola de Magia: instituição externa]
  ITO14 --- RL14[Organização Rei Leão]
  ITO14 --- LIN14[Três Grandes Linhagens]
  ITO14 --- ALD14[Aldegyr: reino mencionado]
@@ -828,7 +834,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.3
+## 14. Diagrama de comando das equipes — versão 9.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1254,6 +1260,13 @@ flowchart TD
  INDIA14 --> LEON14[Vorn II Leon: líder confirmado cap 12]
  INDIA14 --- ACACO14[Academia: orientação anunciada; funções definitivas pendentes]
  LEON14 --- TIG13
+ DILCO14[Anos Voldigoad: soberano independente] --> SHIN14[Shin Reglia: braço direito]
+ DILCO14 --> ELD14[Eldora: comando militar compartilhado durante ausência]
+ DILCO14 --> IMP14[Sete Imperadores Demônios: Ivis Necron entre lideranças]
+ DILCO14 --> REI14[Quatro Reis Malignos]
+ DILCO14 --- COM14[Comitiva: Misha, Sasha, Lay, Eleonore e Zeshia]
+ DILCO14 --- B
+ B --- VAL14[Valquírias: líder não nomeada cap 20]
  ECH13 --- ECHO14[ECHO: divisão aérea confirmada cap 11]
  VEG14 --- SWL10
  RLCO14[Organização Rei Leão: liderança pendente] --> YUK14[Yukina Himeragi: missão de acompanhamento]
@@ -1845,3 +1858,7 @@ Final cap 6, caps 7–9 e parte 10. Nagisa Akatsuki irmã de Kojou; Natsuki Mina
 ### Arco 14 — terceira passagem (linhas 361–540)
 
 Final cap 10, caps 11–15 e início 16. Portal de Itogami aberto; ECHO, FOXTROT (grafia FOXTROTT também usada), GOLF e HOTEL identificadas como divisões aéreas, novos comandantes não nomeados. Itami reconfirmado líder DELTA. INDIA composta por descendentes jovens de Vorn, Vorn II (Leon) explicitamente líder cap 12; vice e lista nominal pendentes, equivalência com Vachell não comprovada. Vorn II oferece avaliação própria e Slayer aceita recomendação, demonstrando autonomia circunstancial. Academia Baluarte na Terra Oca anunciada cap 14, alojamentos em preparação segundo Slayer, INDIA indicada como guia; funcionamento e currículo não confirmados. Matriz Universal conceito ficcional. Natsuki atua como professora e guardiã local, questiona coerção; Asagi defende moradores, Kojou preocupa-se com família e estabilidade da ilha. Slayer admite efeito temporal inesperado; suas justificativas são posições do personagem, não validação independente. Chief explica com tom pedagógico; Kratos humor discreto. Expansão territorial apresentada no início cap 16, conclusão e consentimento político pendentes. Para evento: exposição educacional civil, intercâmbio cultural voluntário e representação institucional das equipes, sem atividades perigosas para jovens. Diagramas 10.0/9.3. Retomada arco 14 linha 541. Originais, main e Vercel preservados.
+
+### Arco 14 — quarta passagem (linhas 541–720)
+
+Final cap 16, caps 17–21 e parte 22. Itogami declarada Capital da Superfície e continente artificial pelo Slayer, expansão observada por Mogwai; conclusão geológica e legitimidade política não verificadas independentemente. Federação Russa, EUA, UNSC, Império, Helldivers e engenheiros Cybertron mencionados como colaboradores, sem presumir subordinação permanente. Portal estável, grupo de Itogami chega à Terra Oca e é denominado cadetes; currículo efetivo pendente. Terra Unificada descrita como nexo de frequências, mil vezes o tamanho da Terra de origem de Kojou segundo Slayer; métrica indefinida e comparação com arco 3 pendente. Dilhade e Derzogono introduzidos. Anos Voldigoad soberano independente, intercâmbio acordado; Shin Reglia braço direito, Shin e Eldora recebem comando militar compartilhado durante ausência cap 19. Ivis Necron entre lideranças dos Sete Imperadores Demônios, não presumir comandante único; Quatro Reis Malignos subordinados ao soberano. Comitiva Misha, Sasha, Lay, Eleonore e Zeshia. Valquírias recebem delegação com DELTA cap 20, líder não nomeada. Anos analítico, irônico, questiona tratamento instrumental de Tatsuya; Shin formal, Sasha curiosa, Misha analítica, Lay descontraído, Zeshia curiosa. Tatsuya Shiba apresentado por dossiê, personalidade direta pendente; família Yotsuba e Primeira Escola de Magia introduzidas. Charlie colabora em nova infraestrutura ficcional, sem novo comandante identificado. Para evento: recepção diplomática voluntária, pavilhões de Itogami e Dilhade, intercâmbio acadêmico e exposição de engenharia fictícia; não presumir acesso irrestrito ou adesão política. Diagramas 10.1/9.4. Retomada arco 14 linha 721. Originais, main e Vercel preservados.
