@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1099,6 +1099,10 @@ flowchart TD
  PILL22 --> BRIDGE22[Ponte Lincoln ativada cap 29 e destruida cap 30]
  B --- DES22[Decepticons dispersos pelo planeta; lideranca foge cap 39]
  DES22 --> NEWCY22[Nova Cybertron em planeta remoto cap 41]
+ B --- JURA23[Jura/Tensura: Cidade da Baluarte em construcao caps 1-5]
+ JURA23 --> PORT23[Portal 25 km Terra Oca: operacional cap 2]
+ JURA23 --> ORB23[Lanca de Tita e Estacao Sentinela: operacionais cap 3]
+ JURA23 --> INF223[Infinity 2 de 26 km: quilha em construcao cap 4]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1131,7 +1135,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.8
+## 14. Diagrama de comando das equipes — versão 14.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1991,6 +1995,11 @@ flowchart TD
  B --- ECH22[ECHO: F-35 cap 5; transporte cap 22; Jaegers planejados cap 12]
  B --- DEL22[DELTA: engenharia em Chicago e logistica cap 31]
  B --- GMA22[G-Man: custodia e isca de Sentinel caps 29 e 33]
+ B --- NAG23[Nagumo: lidera engenharia da Cidade e Infinity 2]
+ B --- PEN23[Pentecost: coordena Jaegers de construcao]
+ B --- OPT23[Optimus: participa do codigo da Infinity 2]
+ B --- SH23[Shockwave aliado: participa do codigo da Infinity 2]
+ B --- VEGA23[VEGA: ocultacao, logistica e estacao orbital]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3045,3 +3054,14 @@ Busca global usa 250 unidades, com contagens narradas de 89 mil e depois 300 mil
 **A22-15:** cap 30 afirma pelo menos dois milhões dispersos; cap 33 diz 89 mil destruídos e “2 milhões restantes”, enquanto cap 32 alude a 1,9 milhão; números aproximados/conflitantes, sem balanço exato. **A22-16:** cap 36 apresenta dois Optimus, um “original” e um “da Baluarte”, mas a chegada do original não foi localizada nesta leitura; manter identidades separadas, conferir arcos anteriores. **A22-17:** cap 39 fogos mascaram assinatura do motor, porém Infinity registra pico de energia; fuga bem-sucedida, detecção parcial. **A22-18:** cap 42 Slayer diz que os quatro líderes “ainda vivem” e supõe reconstrução lenta; não há perseguição atual nem tratado. **A22-19:** capítulo 42 menciona Jazz morto antes da chegada, sem lista estável de perdas neste arco. **A22-20:** “um ano” de campanha surge cap 39, embora a narrativa até então comprimisse horas/dias; explicitar salto temporal na futura reescrita.
 
 **Síntese:** Egito e batalha Fallen levam à NEST incorporada por declaração militar; Washington e Chicago tornam-se centros Baluarte; tecnologia da Arca desencadeia traição de Sentinel e fuga Decepticon; Autobots locais aderem voluntariamente. Conservar disputa política, autonomia dos Autobots e incertezas de numeração de equipes. **Evento:** relíquias e veículos históricos, bancada de ciência fictícia, memória das cidades atingidas e debate público sobre alianças; espaço de interação para Optimus, Cooper/BT, Sam, Shockwave aliado e Morshower, com Slayer menos reduzido a ordens. **Arco 22 concluído:** 1–1384, 42 capítulos numerados (capítulo 7 ausente), 5 passagens; progresso **22/25 (88%)**. Diagramas 15.5/14.8. Originais preservados. **Retomada exata: arco 23 linha 1. Sem enviar à main antes de concluir o 25 e a issue #183.**
+
+
+## Diário de leitura — Arco 23: Tempestade de Aço e Magia
+
+Fonte: [arco 23](../historias/cronicas-da-baluarte/23-tempestade-de-aco-e-magia.md), 3.168 linhas, 80 capítulos numerados no arquivo.
+
+### Passagem 1 — linhas 1–190, capítulos 1–5 (parcial)
+
+Infinity de 5,6 km chega ao Plano Central/Tensura, perto de Jura. Nagumo e VEGA identificam alta concentração de magículas e instauram ocultação. **Cidade da Baluarte** é iniciada no litoral com refinarias, ferrovia MagLev e depósitos; cap 2 apresenta essas instalações como já operantes e um **portal de 25 km para Terra Oca** testado, enquanto cap 1 ainda fala em fundações e refinarias a iniciar. **A23-01:** ritmo de construção de horas para cidade de 350 km, portal e estoques massivos requer cronologia e logística explícitas na reescrita; não tomar medidas como comprovadas fora da narração. Cap 3 ergue Elevador Orbital/Lança de Titã e Estação Sentinela em poucas horas; Veldora percebe mudança gravitacional apesar da ocultação visual. Cap 4 registra **semanas de construção** e só 5 km de quilha da Infinity 2, cujo alvo é 26 km. Jaegers Cherno Alpha, Crimson Typhoon e Gipsy Danger trabalham na obra sob coordenação de Pentecost. Optimus e Shockwave aliado chegam cap 5 para ajudar no código.
+
+**A23-02:** narrativa chama nave anterior de 5,6 km e nova de 26 km; não tratar Infinity 2 como concluída. **A23-03:** cap 1 diz nave invisível para olhos, magia e sensores; cap 3 Veldora sente deslocamento gravitacional, limite da ocultação, não detecção visual direta. **A23-04:** cidade é erguida em costa de Jura sem negociação com Tempest localizada até aqui; status territorial pendente. **Vozes:** Nagumo e VEGA dominam engenharia e decisões no início; Slayer fala em ordens curtas e muitas vezes permanece silencioso. Optimus formula propósito protetor, Shockwave racionaliza. **Evento:** apresentar tecnologia como ficção, participação e crédito dos construtores/Jaegers, e diálogo futuro sobre território e impactos locais. Diagramas 15.6/14.9. Arco 23: 190/3168; 22/25 completos. **Retomada exata: linha 191.**
