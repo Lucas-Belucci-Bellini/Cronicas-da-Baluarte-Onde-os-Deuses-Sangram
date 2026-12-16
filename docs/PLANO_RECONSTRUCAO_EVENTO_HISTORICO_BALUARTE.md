@@ -3802,3 +3802,7 @@ Cap. 4: A mesa do clube, distinção entre observação e suposição, 2720→29
 
 ### Passagem 8 — auditoria dracônica (#187)
 Cap. 6 afirma dois dragões percebidos claramente, talvez mais. A descrição do rei sugere Kezess, mas a seção A Sylvie identifica o rei como Kamish. Arco 24 confirma Kamish como sombra de Jin-Woo e mais de cem milhões de dragões armazenados na sombra do Monarca. Não confundir quantidade percebida com população real. Proposta editorial sujeita à confirmação: distinguir presenças vivas (Kezess, Sylvie), sombras recolhidas e manifestadas (Kamish e demais), e a assinatura do dragão do Slayer, cuja identidade e condição precisam ser verificadas nos arcos anteriores. Ddraig pode perceber ecos sem classificá-los; não estabelecer imunidade automática por poder. Revisar também capítulo 16 (Albion) e revelações posteriores. Nenhuma alteração narrativa nesta passagem; preservar arcos 1–25 e diagramas até resolver a regra.
+
+
+### Passagem 9 — identificação do dragão do Slayer
+Autor confirmou que o dragão do Slayer é o de DOOM: The Dark Ages (Serrat). Não presumir que aprimoramentos cibernéticos anulam sua assinatura dracônica. Proposta: Ddraig distingue Sylvie e Kezess, percebe sinais de Kamish e Serrat sem classificação segura; demais sombras dependem de manifestação. Confirmar localização de Serrat na cronologia e revisar capítulos 6 e 16 antes de fixar a regra. Nenhuma alteração narrativa ou de diagramas nesta passagem.
