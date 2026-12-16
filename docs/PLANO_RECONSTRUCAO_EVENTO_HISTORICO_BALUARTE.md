@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.14
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.15
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1128,6 +1128,11 @@ flowchart TD
  SEO24 --- ILH24[Sung Il-Hwan: defende o filho e recebe apoio]
  SEO24 --> FAMS24[Familia Sung reunida e convidada para Dreadnought caps 6-7]
  SEO24 --> SHAD24[Exercito Bellion chega e reconhece Jin-Woo cap 9]
+ SEO24 --> GATES24[Oito portais globais; forca Antares concentrada no Canada caps 11-16]
+ GATES24 --> CHINA24[Pequim: Jin-Woo investiga portal vazio]
+ GATES24 --> CAN24[Canada: Antares e exercito de dragoes]
+ SEO24 --> CONF24[Conferencia internacional nos EUA cap 14]
+ CONF24 --- HUNT24[Hunter Bureau/Adam White: mobilizacao externa]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1160,7 +1165,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.17
+## 14. Diagrama de comando das equipes — versão 14.18
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2062,6 +2067,10 @@ flowchart TD
  JIN24 --- CHA24[Cha Hae-In: cacadora e relacao pessoal ainda aberta]
  B --- THOM24[Thomas Andre: cacador aliado local]
  B --- DANTE24[Dante: provoca Jin-Woo em cena familiar]
+ B --- ADAM24[Adam White/Hunter Bureau: aliado externo]
+ JIN24 --- JCH24[Woo Jin-Chul: elo com Associacao coreana]
+ JIN24 --- LIU24[Liu Zhigang: defesa chinesa e cooperacao]
+ JIN24 --- COAL24[Coalizao internacional: cacadores e militares; autonomia]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3206,3 +3215,12 @@ Jin-Woo persegue Monarca das Feras e retorna dizendo tê-lo derrotado; Slayer de
 ### Exceção autorizada — continuidade visual do arco 19 (issue #183)
 
 Após a revisão acima, o autor autorizou aplicar as correções pontuais diretamente ao arco 19. A armadura ROK-01 agora é preta/grafite, com luzes vermelhas e capacete angular; ROK-02 aparece na passagem escolar; BEN-01 tem base preta, camada branca e capuz. Os uniformes dos caps 61 e 78 são apresentados como opções posteriores. As descrições do modo corporal de Rokuro foram diferenciadas das cores da armadura. Ver [revisão da issue #183](REVISAO_VISUAL_ARCO_19_ISSUE_183.md). Esta edição não altera a ordem ou os desfechos dos capítulos. A restrição anterior de preservar originais foi afastada **apenas para esta correção autorizada**. A integração à `main` continua condicionada à conclusão do arco 25.
+
+
+### Passagem 3 — linhas 501–970, fim cap 10 e capítulos 11–21 (parcial)
+
+Bellion observa logística da Dreadnought e portal para Terra Oca; novos portais globais aparecem caps 11–13. Jin-Woo explica origem de Ashborn e transmite memórias pela estrutura da nave, com auxílio de Slayer. **A24-10:** transmissão para “todos a bordo” cap 13 não mostra consulta/consentimento individual nem limites do efeito; é fato narrado, não procedimento benigno comprovado. Conferência nos EUA cap 14 reúne lideranças e Hunter Bureau, Jin-Woo recomenda evacuar zonas dos portais. Optimus, Shockwave aliado e Jack/BT são apresentados como aliados, não se tornam subordinados de Jin-Woo pela exibição. **A24-11:** cap 14 anuncia “quatro figuras”, mas lista três entradas numeradas, sendo BT e Jack uma dupla; a contagem de pessoas é quatro, de apresentações é três.
+
+Jin-Woo vai à China com Liu; portais de sete regiões estão vazios, Antares concentra forças no Canadá caps 15–16. Slayer posiciona Dreadnought, enfrentando Antares, enquanto exército de caçadores e militares é transportado por EUA/Canadá caps 17–20. Jin-Woo assume defesa contra tropas menores e alerta para não entrar no duelo de escala superior; onda de choque no cap 20 derruba Ospreys aliados. **A24-12:** cap 15 Dreadnought fica em espaço aéreo americano, cap 16 a põe no Canadá, mas cap 19 volta a descrevê-la acima de Washington enquanto também dispara no Canadá; fixar cronologia de deslocamento. **A24-13:** cap 16 diz que apenas portal canadense libera forças; cap 14 Jin-Woo fala em “oito portais colossais” com exército, generalização antes de confirmar concentração. **A24-14:** plano temporal de duas voltas com Taça da Reencarnação cap 15 é proposta entre Slayer/Jin-Woo, artefato ainda não encontrado; não tratar cronologia alternativa como concluída. **A24-15:** cap 12–13 usa títulos `#` em vez de `##` dos demais capítulos; numeração existe, mas sumiria de parser restrito a `##`. **A24-16:** cap 19 manda tropas aéreas apesar de risco reconhecido; cap 20 alguns Ospreys são derrubados por onda de choque do próprio duelo Slayer–Antares, perdas e responsabilidade sem resolução.
+
+**Vozes:** Slayer argumenta sobre pânico público, prepara logística, faz plano reservado com Jin-Woo e provoca Antares; Jin-Woo lidera explicação e evacuação; Thomas Andre dá testemunho da ameaça; Woo Jin-Chul e Adam White fazem mediação institucional; Liu organiza defesa chinesa. **Evento:** memorial dos que protegeram civis e aviadores, mapa da coalizão e portais, espaço sobre transparência/consentimento em tecnologia de memória, sem confundir aliados externos com filiados. Diagramas 15.15/14.18. Arco 24: 970/10668; 23/25 completos. **Retomada exata: linha 971.**
