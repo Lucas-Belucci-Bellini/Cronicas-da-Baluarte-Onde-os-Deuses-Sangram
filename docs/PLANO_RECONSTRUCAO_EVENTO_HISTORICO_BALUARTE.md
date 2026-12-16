@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 9.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -361,7 +361,11 @@ flowchart TD
  B --- ITO14[Itogami: ilha artificial no Pacífico; anexação não confirmada]
  ITO14 --> SAI14[Academia Saikai]
  ITO14 --> URU14[Pilares de Uru: estruturas dimensionais fictícias]
- URU14 --- POR14[Portal em preparação cap 6]
+ URU14 --- POR14[Portal aberto caps 10 e 11]
+ TO6 --> ACA14[Academia Baluarte: anunciada cap 14]
+ ACA14 --> ALO14[Alojamentos em preparação segundo Slayer]
+ ACA14 --- MAT14[Matriz Universal: conceito ficcional]
+ ITO14 --- EXP14[Expansão territorial apresentada cap 16; conclusão pendente]
  ITO14 --- RL14[Organização Rei Leão]
  ITO14 --- LIN14[Três Grandes Linhagens]
  ITO14 --- ALD14[Aldegyr: reino mencionado]
@@ -824,7 +828,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.2
+## 14. Diagrama de comando das equipes — versão 9.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1244,6 +1248,13 @@ flowchart TD
  B --> FOX14[FOXTROT: reconhecimento aéreo]
  FOX14 --> F114[Foxtrot 1: líder da esquadrilha cap 2; nome e vice pendentes]
  FOX14 --- VEG14[VEGA: coordenação]
+ B --> GOLF14[GOLF: divisão aérea; comando pendente]
+ B --> HOTEL14[HOTEL: divisão aérea; comando pendente]
+ B --> INDIA14[INDIA: descendentes de Vorn]
+ INDIA14 --> LEON14[Vorn II Leon: líder confirmado cap 12]
+ INDIA14 --- ACACO14[Academia: orientação anunciada; funções definitivas pendentes]
+ LEON14 --- TIG13
+ ECH13 --- ECHO14[ECHO: divisão aérea confirmada cap 11]
  VEG14 --- SWL10
  RLCO14[Organização Rei Leão: liderança pendente] --> YUK14[Yukina Himeragi: missão de acompanhamento]
  ASA14[Asagi Aiba: especialista local] --- MOG14[Mogwai: IA local]
@@ -1830,3 +1841,7 @@ Caps 1–6 e início da reunião de emergência. Itogami ilha artificial no Pac�
 ### Arco 14 — segunda passagem (linhas 181–360)
 
 Final cap 6, caps 7–9 e parte 10. Nagisa Akatsuki irmã de Kojou; Natsuki Minamiya, Bruxa do Vazio, orienta reunião circunstancial, sem cargo formal na Baluarte. Yaze percebe mana; Asagi assume iniciativa analítica; Yukina mantém vínculo Rei Leão. Sayaka Kirasaka, La Folia Rihavein (princesa de Aldegyr), Kanon Kanase e Yuma Tokoyogi chegam por fenômeno temporal cap 9. Memórias futuras não equivalem a eventos já ocorridos. Asagi associa fenômeno aos pilares de Uru, causalidade não demonstrada independentemente. Mogwai identifica estado sobrenatural de Singularidade cap 10; doze Familiares presentes espiritualmente, manifestação integral pendente. FOXTROT presente, sem novos nomes ou cargos. Kojou valoriza amigos e vida cotidiana; Natsuki cautelosa e firme; Nagisa hospitaleira; La Folia mantém compostura; Shockwave instrumentaliza fenômenos, sem endossar coerção. Para evento: representação cultural de Aldegyr e Itogami, exposição educativa sobre cronologia ficcional e inteligências artificiais; participação depende de acontecimentos posteriores e consentimento. Diagramas 9.9/9.2. Retomada arco 14 linha 361. Originais, main e Vercel preservados.
+
+### Arco 14 — terceira passagem (linhas 361–540)
+
+Final cap 10, caps 11–15 e início 16. Portal de Itogami aberto; ECHO, FOXTROT (grafia FOXTROTT também usada), GOLF e HOTEL identificadas como divisões aéreas, novos comandantes não nomeados. Itami reconfirmado líder DELTA. INDIA composta por descendentes jovens de Vorn, Vorn II (Leon) explicitamente líder cap 12; vice e lista nominal pendentes, equivalência com Vachell não comprovada. Vorn II oferece avaliação própria e Slayer aceita recomendação, demonstrando autonomia circunstancial. Academia Baluarte na Terra Oca anunciada cap 14, alojamentos em preparação segundo Slayer, INDIA indicada como guia; funcionamento e currículo não confirmados. Matriz Universal conceito ficcional. Natsuki atua como professora e guardiã local, questiona coerção; Asagi defende moradores, Kojou preocupa-se com família e estabilidade da ilha. Slayer admite efeito temporal inesperado; suas justificativas são posições do personagem, não validação independente. Chief explica com tom pedagógico; Kratos humor discreto. Expansão territorial apresentada no início cap 16, conclusão e consentimento político pendentes. Para evento: exposição educacional civil, intercâmbio cultural voluntário e representação institucional das equipes, sem atividades perigosas para jovens. Diagramas 10.0/9.3. Retomada arco 14 linha 541. Originais, main e Vercel preservados.
