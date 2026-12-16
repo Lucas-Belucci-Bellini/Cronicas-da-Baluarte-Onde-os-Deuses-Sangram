@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 11.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 11.3
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -426,6 +426,15 @@ flowchart TD
  TO6 --> REU15[Reunião ALFA até LIMA cap 14]
  B --- ESTG15[Estaleiros internacionais: presença de especialistas anunciada]
  FEN15 --- CHA15[Abismo Challenger: região associada à Fenda]
+ FEN15 --- ANT15[Anteverso: dimensão externa]
+ ANT15 --> PRE15[Precursores: hierarquia clerical relatada]
+ ANT15 --> BIO15[Estruturas biomecânicas e clonagem ficcional]
+ B --- FU15[Fortaleza Fuji: em construção caps 16–17; equivalência arco 6 pendente]
+ FU15 --- ROD15[Rodan: guardião associado]
+ B --- INVJ15[Inventário combinado Baluarte e aliados: 400 Jaegers em prontidão variável]
+ B --> DEC15[Convés de comando: entrevista cap 17]
+ B --- TRA15[Transporte de alta velocidade]
+ B --- PES15[Estações de pesquisa de superfície: vínculo administrativo pendente]
  USN15 --> NOR15[Estaleiro Norfolk]
  TO6 --> COMP15[Comportas e elevadores de superfície]
  YOK14 --- SAG15[Baía de Sagami: crise cap 7]
@@ -911,7 +920,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 10.5
+## 14. Diagrama de comando das equipes — versão 10.6
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1391,6 +1400,13 @@ flowchart TD
  PIX15 --- HON14
  PIX15 --- MIZ15[Mizuki Shibata: identificação da relação psiónica]
  LIM15 --- INV15[Investigação dimensional cap 14]
+ KIL15 --- FUCO15[Construção Fortaleza Fuji: tarefa conjunta caps 16–17]
+ LIM15 --- FUCO15
+ TAT14 --- JCO15[Coordenação circunstancial dos cinco Jaegers originais cap 19]
+ PIX15 --- FUCO15
+ B --- LOG15[Oficiais de logística cap 18: liderança não nomeada]
+ B --- EQ1215[Doze equipes ALFA até LIMA reconfirmadas cap 17]
+ PRECO15[Precursores: organização externa antagonista] --- BIS15[Bispos e cardeais: hierarquia relatada; nomes e ordem exata pendentes]
  B --- PIL15[Slayer: piloto DEUS IRAE cap 11]
  B --- SAGCO15[Sagami: ALFA, BRAVO, CHARLIE, DELTA, ECHO, INDIA, KILO e LIMA presentes; coordenação circunstancial]
  INDIA14 --- ERI14
@@ -2048,3 +2064,7 @@ Final cap 8, caps 9–10 e parte 11. Seis Jaegers explicitados: Gipsy Danger, St
 ### Arco 15 — quarta passagem (linhas 541–720)
 
 Final cap 11, caps 12–13 e início 14. Yukon neutralizado, recuperação definitiva e situação dos pilotos pendentes. Raiju derrotado segundo cap 14; identidade em relação aos arcos anteriores pendente. Robô escolar 3H e laboratório de robótica; Pixie surge associada a padrões emocionais involuntários de Honoka, conforme explicação de Mizuki e da própria entidade. Pixie comunica-se por telepatia e declara vínculo com Tatsuya; Slayer propõe acolhimento na residência de Tatsuya na Terra Oca, efetivação pendente. Não confundir vínculo pessoal com patente ou comando. Hipótese de Pixie sobre a Fenda e Slayer não verificada. ALFA nominalmente Chief, Titus, Dante e Vergil cap 13, BRAVO até LIMA presentes coletivamente. Gilgamesh, Mikihiko, Erika, Leo e Mizuki participam, sem nova filiação formal. Angelina questiona motivações dos Parasitas. Cap 14 Slayer anuncia envio de 12 equipes mistas a estaleiros internacionais, especialistas UNSC e veteranos russos e americanos; não equiparar às equipes alfabéticas, líderes e composição individual pendentes. LIMA realiza investigação dimensional; Abismo Challenger associado à Fenda. Ameaças e coerção internacional são posições do personagem, não reconhecimento jurídico. Para evento: exposição de robótica ficcional, acolhimento de entidades não hostis, intercâmbio científico e representação das equipes de engenharia, respeitando privacidade e autonomia. Diagramas 11.2/10.5. Progresso 14/25 (56%). Retomada arco 15 linha 721. Originais, main e Vercel preservados.
+
+### Arco 15 — quinta passagem (linhas 721–900)
+
+Final cap 14, caps 15–18 e início 19. Inventário combinado Baluarte e nações aliadas: 400 Jaegers Mark-1 a Mark-7 em prontidão variável; Tatsuya informa 50 duplas aptas ao contexto narrado. Não confundir total combinado com frota exclusiva ou operacional. Cap 15 Slayer comparece à ONU com Chief e Tatsuya; descreve Anteverso e clonagem, informações atribuídas ao personagem. Precursores descritos como hierarquia clerical de bispos e cardeais, nomes e ordem exata pendentes. Cap 16 construção de fortaleza Fuji atribuída a KILO e LIMA, em andamento cap 17; equivalência com instalação arco 6 pendente. Rodan associado como guardião, sem presumir subordinação formal. Integração Pixie aos sistemas solicitada, não confirmada. Transporte de alta velocidade, convés de comando e estações de pesquisa de superfície identificados; vínculo administrativo das últimas pendente. Entrevista de jornalistas enviados pela ONU cap 17. Doze equipes ALFA até LIMA enumeradas explicitamente; oficiais de logística cap 18 sem líderes nomeados. Anos e Kratos consultados, sem nova patente. Trespasser explicitamente réplica clonada cap 18, não generalizar identidade de todos os Kaijus. Tatsuya coordena cinco Jaegers originais cap 19, responsabilidade circunstancial; pilotos e comandantes permanentes preservados. Explicações geológicas e biológicas são ficcionais, não fatos científicos. Para evento: museu de gerações Jaeger, exposição histórica estática, entrevistas, reconhecimento de pilotos e manutenção, pavilhão de ecologia ficcional. Diagramas 11.3/10.6. Progresso 14/25 (56%). Retomada arco 15 linha 901. Originais, main e Vercel preservados.
