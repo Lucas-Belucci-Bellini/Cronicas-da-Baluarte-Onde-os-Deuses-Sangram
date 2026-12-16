@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10279383,
-      "linhas": 209748,
-      "sha256": "93975d324087fcdb8bd542ad56b6e918ad0fcfca18adbaaeb2fa11f42127011d",
+      "bytes": 10281603,
+      "linhas": 209762,
+      "sha256": "23aabb1fb279d1729ba3a7592585e01370b3627d0592028c9e9711acb5f96a54",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1842891,
-          "linhas": 61697,
+          "bytes": 1845111,
+          "linhas": 61711,
           "linha_inicial": 148052,
-          "sha256": "35da6578aec76ca35036a08ea269ee0bcf2971649c561690af00ec535bfea68e",
+          "sha256": "613b7b29ad270083de0322328ce5a6ce0bd59b4d445f9d3c38d61770dafc9dbe",
           "extra": false,
           "capitulos": [
             {
@@ -8077,19 +8077,19 @@
             {
               "t": "Capítulo 39 — O dragão e o Slayer",
               "n": "39",
-              "p": 4271,
+              "p": 4494,
               "x": false
             },
             {
               "t": "Capítulo 40 — O convite",
               "n": "40",
-              "p": 3751,
+              "p": 3823,
               "x": false
             },
             {
               "t": "Capítulo 41 — Vamos",
               "n": "41",
-              "p": 3507,
+              "p": 3587,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T11:35:16.948Z",
+    "quando": "2026-12-16T11:37:43.283Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10279383,
-        "sha256": "93975d324087fcdb8bd542ad56b6e918ad0fcfca18adbaaeb2fa11f42127011d",
+        "bytes": 10281603,
+        "sha256": "23aabb1fb279d1729ba3a7592585e01370b3627d0592028c9e9711acb5f96a54",
         "partes": 26
       },
       {
