@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -372,6 +372,15 @@ flowchart TD
  B --- DIL14[Dilhade: intercâmbio cap 18–20]
  DIL14 --> DER14[Castelo Derzogono]
  B --- ESC14[Primeira Escola de Magia: instituição externa]
+ ESC14 --- TOK14[Tóquio: realidade datada abril 2095]
+ TOK14 --> MAN14[Mansão dos Espectros]
+ MAN14 --> BAS14[Base subterrânea ficcional]
+ MAN14 --- TO6
+ ESC14 --> CON14[Conselho Estudantil]
+ ESC14 --> DIS14[Comitê Disciplinar]
+ ESC14 --- ASS14[Associação de Magia]
+ ASS14 --- CLA14[Dez Clãs Mestres]
+ CLA14 --- YOT14[Família Yotsuba]
  ITO14 --- RL14[Organização Rei Leão]
  ITO14 --- LIN14[Três Grandes Linhagens]
  ITO14 --- ALD14[Aldegyr: reino mencionado]
@@ -834,7 +843,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.4
+## 14. Diagrama de comando das equipes — versão 9.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1267,6 +1276,13 @@ flowchart TD
  DILCO14 --- COM14[Comitiva: Misha, Sasha, Lay, Eleonore e Zeshia]
  DILCO14 --- B
  B --- VAL14[Valquírias: líder não nomeada cap 20]
+ ESCOM14[Primeira Escola de Magia: instituição externa] --> MAY14[Mayumi Saegusa: presidente Conselho Estudantil]
+ ESCOM14 --> MARI14[Mari Watanabe: chefe Comitê Disciplinar]
+ MARI14 --- AUT14[Autonomia oferecida ao grupo Baluarte cap 31; limites pendentes]
+ ESCOM14 --- TAT14[Tatsuya Shiba: interlocutor; acordo de cooperação cap 28]
+ TAT14 --- MIY14[Miyuki Shiba: irmã]
+ TAT14 --- BT14[BT-7274: colaboração analítica]
+ TAT14 --- MAYA14[Maya Yotsuba: autoridade familiar; cargo exato pendente]
  ECH13 --- ECHO14[ECHO: divisão aérea confirmada cap 11]
  VEG14 --- SWL10
  RLCO14[Organização Rei Leão: liderança pendente] --> YUK14[Yukina Himeragi: missão de acompanhamento]
@@ -1862,3 +1878,7 @@ Final cap 10, caps 11–15 e início 16. Portal de Itogami aberto; ECHO, FOXTROT
 ### Arco 14 — quarta passagem (linhas 541–720)
 
 Final cap 16, caps 17–21 e parte 22. Itogami declarada Capital da Superfície e continente artificial pelo Slayer, expansão observada por Mogwai; conclusão geológica e legitimidade política não verificadas independentemente. Federação Russa, EUA, UNSC, Império, Helldivers e engenheiros Cybertron mencionados como colaboradores, sem presumir subordinação permanente. Portal estável, grupo de Itogami chega à Terra Oca e é denominado cadetes; currículo efetivo pendente. Terra Unificada descrita como nexo de frequências, mil vezes o tamanho da Terra de origem de Kojou segundo Slayer; métrica indefinida e comparação com arco 3 pendente. Dilhade e Derzogono introduzidos. Anos Voldigoad soberano independente, intercâmbio acordado; Shin Reglia braço direito, Shin e Eldora recebem comando militar compartilhado durante ausência cap 19. Ivis Necron entre lideranças dos Sete Imperadores Demônios, não presumir comandante único; Quatro Reis Malignos subordinados ao soberano. Comitiva Misha, Sasha, Lay, Eleonore e Zeshia. Valquírias recebem delegação com DELTA cap 20, líder não nomeada. Anos analítico, irônico, questiona tratamento instrumental de Tatsuya; Shin formal, Sasha curiosa, Misha analítica, Lay descontraído, Zeshia curiosa. Tatsuya Shiba apresentado por dossiê, personalidade direta pendente; família Yotsuba e Primeira Escola de Magia introduzidas. Charlie colabora em nova infraestrutura ficcional, sem novo comandante identificado. Para evento: recepção diplomática voluntária, pavilhões de Itogami e Dilhade, intercâmbio acadêmico e exposição de engenharia fictícia; não presumir acesso irrestrito ou adesão política. Diagramas 10.1/9.4. Retomada arco 14 linha 721. Originais, main e Vercel preservados.
+
+### Arco 14 — quinta passagem (linhas 721–900)
+
+Final cap 22, caps 23–31 e início 32. Mansão dos Espectros em Tóquio, base subterrânea ficcional construída pela Charlie, conexão com Terra Oca cap 26. Abril de 2095 explícito cap 24; relação com cronologia geral posterior a 2106 pendente, não presumir viagem temporal específica. Primeira Escola de Magia, Conselho Estudantil presidido por Mayumi Saegusa, Comitê Disciplinar chefiado por Mari Watanabe cap 31. Mari oferece autonomia ao grupo Baluarte, Slayer aceita; limites e aprovação das medidas propostas pendentes, não implica substituição da direção. Não transportar punições físicas escolares para o evento. Tatsuya e Miyuki conhecem a Baluarte; BT-7274 colabora em análise fictícia, Tatsuya aceita cooperação cap 28 condicionada à análise de protocolos, não filiação permanente. Maya Yotsuba demonstra suspeita; cargo exato pendente. Associação de Magia e Dez Clãs Mestres mencionados. Cap 30 almoço coletivo: Erika curiosa e competitiva, Leo sociável, Mikihiko sensível à magia, Honoka receptiva, Shizuku reservada, Mizuki curiosa, Misha gentil, Yukina protetora, Mayumi diplomática e provocadora, Katsuto e Mari cautelosos; Tatsuya analítico, Miyuki preocupada com irmão, Anos elegante e irônico, Kojou bem-humorado, Slayer lacônico. Azusa Nakajou e Chiyoda Kanon aparecem cap 31, cargos não explicitados. Para evento: mesas interculturais, recepção acadêmica voluntária, atividades educativas e diálogo entre autoridades independentes. Diagramas 10.2/9.5. Retomada arco 14 linha 901. Originais, main e Vercel preservados.
