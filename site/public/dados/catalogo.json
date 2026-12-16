@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10287978,
-      "linhas": 209996,
-      "sha256": "04e59242728c4f7d973c887c61d617b01685b9c03f81c6782cbaf020f1ff8154",
+      "bytes": 10279580,
+      "linhas": 209720,
+      "sha256": "595d035863553cd6f8ec1d78912acd10875a2276e1e7293416c5d03622a2109a",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1851486,
-          "linhas": 61945,
+          "bytes": 1843088,
+          "linhas": 61669,
           "linha_inicial": 148052,
-          "sha256": "b09b7cbba127d84a6fda011f0b13b22c80a4bd93fe0512c27b5a84386a2b6937",
+          "sha256": "7882e90cf2f57ba8cee14008385e5e9a72fa6ebbcbce722c85f63d237941b0e9",
           "extra": false,
           "capitulos": [
             {
@@ -8041,19 +8041,19 @@
             {
               "t": "Capítulo 33 — O convés doze",
               "n": "33",
-              "p": 5944,
+              "p": 4661,
               "x": false
             },
             {
               "t": "Capítulo 34 — A ponte",
               "n": "34",
-              "p": 4240,
+              "p": 4359,
               "x": false
             },
             {
               "t": "Capítulo 35 — De onde eles vêm",
               "n": "35",
-              "p": 5266,
+              "p": 4891,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T11:27:08.564Z",
+    "quando": "2026-12-16T11:31:55.573Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10287978,
-        "sha256": "04e59242728c4f7d973c887c61d617b01685b9c03f81c6782cbaf020f1ff8154",
+        "bytes": 10279580,
+        "sha256": "595d035863553cd6f8ec1d78912acd10875a2276e1e7293416c5d03622a2109a",
         "partes": 26
       },
       {
