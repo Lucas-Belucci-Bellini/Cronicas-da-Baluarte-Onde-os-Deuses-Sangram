@@ -176664,7 +176664,7 @@ Do outro lado, a Sylvie abriu um estojo de primeiros socorros e conferiu os lacr
 
 — Eu também. Foi uma das primeiras coisas que me fez ficar.
 
-O Issei olhou para as paredes. Tinha fotos presas entre avisos de segurança: uma equipe coberta de graxa, uma mesa cheia de comida, um grupo dormindo no chão depois de alguma missão. Em uma delas, o Slayer aparecia sem capacete, com uma caneca numa mão e um pedaço de bolo na outra. Ele estava rindo. Não era um sorriso para a câmera; alguém ao lado tinha dito alguma coisa e ele não conseguira segurar.
+O Issei olhou para as paredes. Tinha fotos presas entre avisos de segurança: uma equipe coberta de graxa, uma mesa cheia de comida, um grupo dormindo no chão depois de alguma missão. Em uma delas, o Slayer aparecia com o visor do capacete erguido, uma caneca numa mão e um pedaço de bolo na outra. Ele estava rindo. Não era um sorriso para a câmera; alguém ao lado tinha dito alguma coisa e ele não conseguira segurar.
 
 **Issei:**
 
@@ -178966,7 +178966,7 @@ E dormiu.
 
 Quando o Falbium acordou, o grupo foi chamado para a sala de refeições. Ninguém anunciou uma reunião; a cozinha só tinha preparado comida para mais gente do que o turno precisava, e o Price disse que seria estranho deixar os visitantes comerem sozinhos.
 
-O Slayer estava à mesa com a Rias, o Issei, a Akeno e o Kiba. Sem capacete, as mangas dobradas até os cotovelos. O Deadpool tinha se sentado ao lado da Serafall e tentava convencê-la de que a sobremesa precisava de uma votação formal.
+O Slayer estava à mesa com a Rias, o Issei, a Akeno e o Kiba. Continuava de armadura, com o visor do capacete erguido para conversar e comer. O Deadpool tinha se sentado ao lado da Serafall e tentava convencê-la de que a sobremesa precisava de uma votação formal.
 
 **Serafall:**
 
@@ -180944,7 +180944,7 @@ O elevador abriu no hangar do convés doze. A Sona olhou para cima, depois para 
 
 — Eu sei.
 
-O Slayer esperava perto do elevador, sem armadura. Cumprimentou a Sona com um aceno e apontou para a pulseira de visitante que o Price lhe entregava.
+O Slayer esperava perto do elevador, com a armadura e o equipamento de sempre. Cumprimentou a Sona com um aceno e apontou para a pulseira de visitante que o Price lhe entregava.
 
 **Slayer:**
 
@@ -181506,7 +181506,7 @@ O Sirzechs riu e começou a contar quem estaria no salão. Sona, Sairaorg, Rias 
 
 **Price:**
 
-— A gente pode deixar uma equipe pequena no salão. Sem armadura, sem armas à mostra, sem fila de apresentação.
+— A gente pode deixar uma equipe pequena no salão. De uniforme e equipada como sempre, com as armas nos coldres; sem fila de apresentação.
 
 **Slayer:**
 
@@ -181642,13 +181642,13 @@ O Sirzechs levantou-se para ir embora. Na porta, olhou de volta para o grupo: um
 
 ## Capítulo 49 — A festa
 
-### Uniforme de gala
+### Cada um do seu jeito
 
-Na Infinity, a preparação começou no convés quatro, três horas antes da festa. O Price tinha avisado que a ida era voluntária. Mesmo assim, o corredor diante do alojamento de visitantes ficou cheio de gente experimentando fardas, ajeitando mangas e perguntando se uma determinada peça contava como roupa de gala.
+Na Infinity, a preparação começou no convés quatro, três horas antes da festa. O Price tinha avisado que a ida era voluntária. Mesmo assim, o corredor diante do alojamento de visitantes ficou cheio de gente procurando as próprias botas, ajeitando mangas e perguntando quem tinha visto seus comunicadores. Ninguém abriu o armário de trajes de gala: o convite de Sirzechs não mudava o jeito de a Baluarte entrar num salão.
 
 **Soap:**
 
-— Se eu polir os botões, conta?
+— Se eu polir os botões, alguém vai notar?
 
 **Price:**
 
@@ -181660,9 +181660,9 @@ Na Infinity, a preparação começou no convés quatro, três horas antes da fes
 
 **Price:**
 
-— Continua sendo a mesma farda.
+— Continua sendo a sua farda. E é com ela que você vai.
 
-O Soap olhou para a Tessia, que tinha colocado um vestido verde sobre a farda da TANGO. Ela ajeitou a manga para deixar a linha costurada aparecendo.
+O Soap olhou para a Tessia, que vestia a roupa de serviço da TANGO. Ela ajeitou a manga para deixar a linha verde costurada aparecer.
 
 **Tessia:**
 
@@ -181672,15 +181672,15 @@ O Soap olhou para a Tessia, que tinha colocado um vestido verde sobre a farda da
 
 — Então está decidido.
 
-Do outro lado, a Erika tentava convencer a equipe JULIETT de que uniforme de escola não era traje de gala. O Tatsuya ajeitou a gravata sem responder. A Miyuki disse que, se todos fossem assim, ao menos pareceriam uma equipe.
+Do outro lado, a Erika lembrava à equipe JULIETT que ninguém precisava trocar o uniforme de escola para agradar a um salão. O Tatsuya ajeitou a gola sem responder. A Miyuki disse que, se todos fossem assim, ao menos pareceriam uma equipe.
 
 **Erika:**
 
-— Isso não resolve o problema.
+— Isso não resolve o problema dos nobres olhando.
 
 **Miyuki:**
 
-— Resolve o problema de parecermos uma equipe.
+— Resolve o nosso. O problema dos nobres é deles.
 
 **Erika:**
 
@@ -181704,7 +181704,7 @@ O Dante apareceu com o casaco vermelho já vestido. O Price olhou para ele, para
 
 — Pode dizer isso mais alto. A festa toda precisa saber.
 
-O Slayer apareceu na porta, ajustando a luva. Não vestiu a armadura. Usava roupa escura, simples, sem insígnia grande. O Price olhou para ele e assentiu.
+O Slayer apareceu na porta com a armadura de sempre, conferindo a trava da luva e o comunicador. A arma permanecia no suporte do equipamento, pronta para o turno na ponte. O Price olhou para ele e assentiu.
 
 **Price:**
 
@@ -181806,37 +181806,37 @@ Ela riu e atravessou o portal com os outros. O Slayer ficou na rampa até a luz 
 
 A festa foi no salão grande de um hotel da capital, no décimo quarto dia. O hotel era alto, de pedra escura, com janelas douradas, e tinha sido reservado inteiro pelas famílias para a reunião dos jovens demônios.
 
-A Baluarte foi de uniforme.
+A Baluarte foi como era. Uniformes de serviço, armas presas ao equipamento e comunicadores ativos. O convite dizia festa; não dizia que a equipe precisava fingir ser outra coisa.
 
 Não todo mundo. O Price tinha dito "quem quiser". E quem quis foi.
 
-A 141 desceu de farda de gala, verde-escura, com o remendo no ombro. O Price de chapéu, porque não tinha farda que fizesse ele tirar o chapéu. A TANGO desceu de farda também, com a linha verde costurada na manga, a Tessia de vestido verde por cima, porque achou que era festa. A JULIETT desceu de uniforme de escola, porque era a coisa mais elegante que eles tinham, e a Erika reclamou o caminho inteiro. A LIMA desceu de roupa preta, com o Anos na frente, sorrindo para todo mundo como se o hotel fosse dele.
+A 141 desceu de farda de serviço, verde-escura, com o remendo no ombro e as botas de sempre. O Price de chapéu, porque convite nenhum fazia ele tirar o chapéu. A TANGO desceu com a linha verde costurada na manga, a Tessia sem trocar a roupa que escolhera para trabalhar. A JULIETT desceu de uniforme de escola, porque era o que usavam todos os dias, e a Erika reclamou dos olhares no caminho inteiro. A LIMA desceu de roupa preta, com o Anos na frente, sorrindo para todo mundo como se o hotel fosse dele.
 
 O Optimus não desceu, porque não cabia no salão. O BT também não. Os dois ficaram no hangar, assistindo pela tela, e o Cooper levou pipoca para os dois, que não comiam.
 
 O Kezess desceu de túnica clara. O Windsom desceu com o vaso.
 
-E o Dante desceu de casaco vermelho.
+E o Dante desceu de casaco vermelho, com a espada às costas. O Deadpool manteve o traje vermelho, as armas nos coldres e o rádio ligado.
 
 Claro.
 
 **Price:**
 
-— Dante. Eu disse uniforme.
+— Dante. Você vai mesmo com esse casaco?
 
 **Dante:**
 
-— Esse é o meu uniforme.
+— Vou. Esse é o meu casaco.
 
 **Price:**
 
-— É um casaco.
+— Está pelo menos limpo?
 
 **Dante:**
 
-— É um casaco de gala. Olha. Eu lavei.
+— Olha. Eu lavei.
 
-O Price olhou para o casaco. Estava lavado. Era vermelho do mesmo jeito.
+O Price olhou para o casaco. Estava lavado. Era vermelho do mesmo jeito. Não exigiu outra roupa.
 
 **Price:**
 
@@ -181936,7 +181936,7 @@ O Sirzechs sorriu.
 
 — Na festa grande. Ele prometeu que desce.
 
-O salão ficou quieto um segundo. Depois a música de cordas voltou. E, devagar, os jovens demônios começaram a andar na direção do grupo de uniforme escuro. Uns com medo. Uns com curiosidade. Uma moça da família Agares foi direto até a Rory perguntar onde ela tinha comprado o vestido. Um rapaz da família Glasya-Labolas perguntou ao Soap se aquilo na cintura dele era arma de verdade. O Soap disse que sim. O rapaz perguntou se podia ver. O Price disse que não.
+O salão ficou quieto um segundo. Depois a música de cordas voltou. E, devagar, os jovens demônios começaram a andar na direção do grupo de uniforme escuro. Uns com medo. Uns com curiosidade. Uma moça da família Agares foi direto até a Rory perguntar sobre a alabarda que ela carregava. Um rapaz da família Glasya-Labolas perguntou ao Soap se aquilo na cintura dele era arma de verdade. O Soap disse que sim. O rapaz perguntou se podia ver. O Price disse que não.
 
 ### A conversa começa
 
@@ -182124,7 +182124,7 @@ A Rias olhou pela janela. Para o céu da capital. Longe, depois das montanhas, a
 
 — Sempre.
 
-### Uma dança sem uniforme
+### Uma dança entre uniformes
 
 A Sona aproximou-se da janela com duas taças de suco. Entregou uma à Rias e ficou do lado dela, olhando para a mancha da Infinity sobre o vale.
 
@@ -182276,7 +182276,7 @@ A Rias viu o Issei sair. Largou a conversa com a Lady Venelana no meio de uma fr
 
 Mas, antes de qualquer um deles, alguém já sabia.
 
-No canto do salão, de farda de gala, encostado na parede, o Ghost tinha visto o gato no parapeito dois minutos antes da Koneko. E, lá fora, na floresta, as sombras do Jin-Woo tinham visto o gato chegar uma hora antes. E, lá em cima, na ponte da Infinity, o Shockwave tinha visto, nos sensores, duas presenças novas aparecerem na floresta atrás do hotel. Uma com cheiro de gato. Outra com cheiro de macaco.
+No canto do salão, de farda de serviço e máscara, encostado na parede, o Ghost tinha visto o gato no parapeito dois minutos antes da Koneko. E, lá fora, na floresta, as sombras do Jin-Woo tinham visto o gato chegar uma hora antes. E, lá em cima, na ponte da Infinity, o Shockwave tinha visto, nos sensores, duas presenças novas aparecerem na floresta atrás do hotel. Uma com cheiro de gato. Outra com cheiro de macaco.
 
 O Ghost olhou para o Price, do outro lado do salão.
 
@@ -182328,7 +182328,7 @@ O Price olhou para a janela. Para o céu. Para a mancha escura, lá longe.
 
 — Ninguém mandou.
 
-O Ghost não discutiu. Mas também não voltou para a parede. Ficou do lado do Price, de farda de gala, olhando para a porta lateral por onde a Koneko tinha saído.
+O Ghost não discutiu. Mas também não voltou para a parede. Ficou do lado do Price, com a farda de serviço, olhando para a porta lateral por onde a Koneko tinha saído.
 
 E, no comunicador dos dois, ao mesmo tempo, chegou mais uma mensagem. Do Shockwave. Uma linha só.
 
@@ -182436,7 +182436,7 @@ E o Issei chegou.
 
 ### O Issei
 
-Ele saiu do meio das árvores sem ar, de terno emprestado, com a gravata torta, com folha no cabelo. Parou do lado da Koneko. Na frente dela, um pouco.
+Ele saiu do meio das árvores sem ar, com o uniforme da Kuoh amassado e folhas presas no cabelo. Parou do lado da Koneko. Na frente dela, um pouco.
 
 **Issei:**
 
@@ -182754,7 +182754,7 @@ A barreira caiu.
 
 ### Depois
 
-A armadura do Issei sumiu devagar. Ele caiu sentado no chão da clareira, de terno rasgado, sem força nenhuma.
+A armadura do Issei sumiu devagar. Ele caiu sentado no chão da clareira, com o uniforme rasgado, sem força nenhuma.
 
 A Koneko sentou do lado dele.
 
@@ -182762,9 +182762,9 @@ A Rias chegou correndo. Abraçou os dois de uma vez. Do jeito da mãe dela, na v
 
 Ficaram os três ali, sentados no chão da floresta, debaixo do céu roxo, sem dizer nada.
 
-Pelas árvores, chegaram outros. O Kiba e a Xenovia, de espada na mão, atrasados, porque o salão era longe. A Akeno. A Asia, correndo, com a luz verde já acesa nas mãos. O Tannin, enorme, pousando na beira da clareira, que tinha sentido o Ddraig acordar lá das montanhas e vindo voando. O Azazel, de terno, com uma taça na mão, que não tinha largado.
+Pelas árvores, chegaram outros. O Kiba e a Xenovia, de espada na mão, atrasados, porque o salão era longe. A Akeno. A Asia, correndo, com a luz verde já acesa nas mãos. O Tannin, enorme, pousando na beira da clareira, que tinha sentido o Ddraig acordar lá das montanhas e vindo voando. O Azazel, de jaqueta escura sobre a roupa de sempre, com uma taça na mão, que não tinha largado.
 
-E, encostado numa árvore, de farda de gala, de máscara, o Ghost. Que ninguém tinha visto chegar.
+E, encostado numa árvore, de farda de serviço, de máscara, o Ghost. Que ninguém tinha visto chegar.
 
 Ele olhou para o Issei. Para a Koneko. Para a Rias.
 
@@ -182842,7 +182842,7 @@ O canal fechou. O Issei recebeu uma manta e tentou levantar antes que o médico 
 
 — Entendido.
 
-O Deadpool apareceu na borda da clareira, ainda com o traje de gala e uma gravata solta. Trazia um saco de papel.
+O Deadpool apareceu na borda da clareira com o traje vermelho de sempre e a máscara torta. Trazia um saco de papel.
 
 **Rias:**
 
@@ -183230,7 +183230,7 @@ Até ver.
 
 A Baluarte tinha entrado meia hora antes.
 
-De uniforme escuro, de gala. A 141 inteira. A ALFA inteira. O Arthur e a TANGO. As outras equipes, as que cabiam. O Dante de casaco vermelho, porque se recusou a pôr outro. A Rory de vestido preto, com a alabarda encostada numa coluna, de novo. O Optimus não cabia no salão e tinha ficado na praça, do lado de fora, com o Bumblebee, olhando pelas janelas altas, com metade da capital em volta dele tirando foto.
+Cada equipe com a própria roupa de serviço, sem terno nem farda de gala. A 141 inteira. A ALFA inteira. O Arthur e a TANGO. As outras equipes, as que cabiam. O Dante com seu casaco vermelho de sempre. A Rory de roupa preta, com a alabarda apoiada no ombro, de novo. O Optimus não cabia no salão e tinha ficado na praça, do lado de fora, com o Bumblebee, olhando pelas janelas altas, com metade da capital em volta dele tirando foto.
 
 E o Slayer.
 
@@ -184130,7 +184130,7 @@ Foi o Soap quem começou, claro. Às nove e dez, ele atravessou o salão até um
 
 O Dante achou o bar. O bar do palácio de Lúcifer, que tinha garrafas de coisas que não existiam em nenhum outro mundo, e um barman velho, de colete preto, que não sorria fazia trezentos anos. Às onze, o barman estava sorrindo. Às onze e meia, estava ensinando o Dante a fazer uma bebida do Submundo que mudava de cor. À meia-noite, o Dante estava ensinando o barman a fazer sundae.
 
-A Rory dançou. Com todo mundo. Com o Itami, que não sabia dançar. Com um Maou, o Falbium, que acordou da poltrona dele só para isso e depois voltou a dormir. Com uma moça da família Agares, a da festa dos jovens, que perguntou de novo onde ela tinha comprado o vestido. Com a alabarda, sozinha, no meio do salão, girando, enquanto um círculo de demônios jovens batia palma em volta.
+A Rory dançou. Com todo mundo. Com o Itami, que não sabia dançar. Com um Maou, o Falbium, que acordou da poltrona dele só para isso e depois voltou a dormir. Com uma moça da família Agares, a da festa dos jovens, que perguntou de novo como ela conseguia dançar carregando a alabarda. Com a alabarda, sozinha, no meio do salão, girando, enquanto um círculo de demônios jovens batia palma em volta.
 
 A Shea e a Koneko foram expulsas da mesa de sobremesas às onze e quinze. Pelo chef do palácio. Que, às onze e vinte, trouxe mais sobremesa, pessoalmente, para elas comerem na mesa da Baluarte, porque nunca tinha visto ninguém comer a torta de fruta roxa dele com tanta vontade.
 
@@ -185498,7 +185498,7 @@ Isso todo mundo no Submundo sabia. Ele ia, cumprimentava os velhos, ficava uma h
 
 Na terceira, ele não foi embora.
 
-Ele atravessou o salão até a mesa da ALFA. Onde estavam o Chief, de capacete dourado espelhado, o Titus, sem capacete, o Jin-Woo, a Saber e o Shirou. E ficou de pé na frente deles.
+Ele atravessou o salão até a mesa da ALFA. Onde estavam o Chief, de capacete dourado espelhado, o Titus, com o visor do capacete erguido, o Jin-Woo, a Saber e o Shirou. E ficou de pé na frente deles.
 
 **Sairaorg:**
 
@@ -188290,7 +188290,7 @@ O Slayer fez um gesto breve para o Issei. O Price esperou até eles retomarem o 
 
 ### A mesa dos jovens
 
-No fim da tarde, Kiba, Koneko e Akeno apareceram na sala lateral onde o Sona revisava a lista dos convidados. A Rias trouxe Issei junto. Disseram que queriam entender por que os soldados da Baluarte estavam ocupando posições sem uniforme de gala.
+No fim da tarde, Kiba, Koneko e Akeno apareceram na sala lateral onde o Sona revisava a lista dos convidados. A Rias trouxe Issei junto. Disseram que queriam entender por que os soldados da Baluarte estavam ocupando posições discretas nas saídas, em vez de ficar com os convidados.
 
 **Sona:**
 
@@ -188534,7 +188534,7 @@ O Slayer não respondeu. O Kratos entrou no elevador. As portas fecharam.
 
 Às sete da noite, no quarto do castelo, a Rias arrumava o vestido da última noite. Azul-escuro. O que a mãe tinha escolhido.
 
-O Issei bateu na porta. Entrou. De terno, de novo emprestado, de gravata torta, de novo.
+O Issei bateu na porta. Entrou. Com o uniforme da Kuoh ainda amassado do treino e a gola torta.
 
 **Rias:**
 
@@ -188586,7 +188586,7 @@ A Rias ficou olhando para ele de boca aberta.
 
 — *O nome é bom.*
 
-A Rias levantou. Foi até ele. Ajeitou a gravata dele, que estava torta. Do jeito que a mãe dela ajeitava a do pai antes das festas.
+A Rias levantou. Foi até ele. Ajeitou a gola dele, que estava torta. Era um gesto pequeno, familiar, que a mãe dela fazia quando alguém saía de casa sem se olhar no espelho.
 
 **Rias:**
 
@@ -189508,7 +189508,7 @@ O Odin olhou para ele. Com o olho bom. Um olhar comprido.
 
 — Treino de quem?
 
-O Slayer ficou quieto. O capacete virou um pouco. Para o outro lado do salão. Para a janela. Para um rapaz de terno emprestado, de gravata torta, que agora estava sem armadura, sentado no chão do lado da cadeira da Rias, ainda tremendo um pouco.
+O Slayer ficou quieto. O capacete virou um pouco. Para o outro lado do salão. Para a janela. Para um rapaz com o uniforme da Kuoh amassado, que agora estava sem armadura, sentado no chão do lado da cadeira da Rias, ainda tremendo um pouco.
 
 O Odin seguiu o olhar. Viu o Issei. Viu a joia verde no dorso da mão esquerda.
 
@@ -189574,7 +189574,7 @@ E ninguém, em nenhum lugar do salão, achou que tinha sido por causa do papel.
 
 Às duas da manhã, o salão estava quase vazio.
 
-O Bumblebee tinha desligado o rádio. O Optimus tinha ido embora com a última criança no colo, devolvendo para a mãe. A Rory tinha dormido em cima de uma mesa, abraçada na alabarda, com o Itami sentado do lado tomando conta. O Soap e o nobre de monóculo jogavam a última mão de truco, sozinhos, de gravata frouxa.
+O Bumblebee tinha desligado o rádio. O Optimus tinha ido embora com a última criança no colo, devolvendo para a mãe. A Rory tinha dormido em cima de uma mesa, abraçada na alabarda, com o Itami sentado do lado tomando conta. O Soap e o nobre de monóculo jogavam a última mão de truco, sozinhos, de mangas arregaçadas.
 
 O bar do palácio de Lúcifer ficava num canto, embaixo de uma das varandas. Balcão de pedra preta. Garrafas de coisas que não existiam em outro mundo. E o barman velho, de colete preto, que agora sorria fácil, secando copos.
 
@@ -189594,7 +189594,7 @@ O Price sentou no primeiro banco. Tirou o chapéu. Pôs no balcão.
 
 O barman tinha. Pôs na frente dele, num copo alto.
 
-O Ghost sentou no segundo banco. De máscara. De farda de gala amassada. Sem dizer nada. O barman olhou para ele. O Ghost levantou um dedo. O barman entendeu. Pôs outra.
+O Ghost sentou no segundo banco. De máscara. De farda de serviço amassada. Sem dizer nada. O barman olhou para ele. O Ghost levantou um dedo. O barman entendeu. Pôs outra.
 
 E o terceiro banco rangeu.
 
@@ -190422,7 +190422,7 @@ Quanto pesava a armadura. *Ninguém sabe.* O Price disse que o banco do bar tinh
 
 De onde ele vinha. *De um lugar onde ele ia para o inferno para os demônios pararem.* O jardim ficou quieto quando o Azazel disse isso. Depois um rapaz perguntou, baixinho, se os demônios de lá eram como eles. O Azazel disse que não. Que os de lá não acenavam.
 
-Se ele tirava o capacete. *Tirava.* Price lembrou que alguns já tinham dividido mesa com ele sem a armadura; ninguém devia uma fotografia aos curiosos do jardim.
+Se mostrava o rosto. *Às vezes erguia o visor.* Price lembrou que alguns já tinham dividido mesa com ele assim, sem que tirasse a armadura; ninguém devia uma fotografia aos curiosos do jardim.
 
 Se ele tinha nome. *Tinha.* A equipe o chamava de Slayer porque era o nome pelo qual ele respondia.
 
@@ -192484,7 +192484,7 @@ O texto passou a exigir autorização do conselho e aviso prévio. A representan
 
 Rias e Sona convocaram uma reunião aberta no pátio do Setor 3. A equipe esperava meia dúzia de moradores. Apareceram mais de cem, alguns com cadeiras dobráveis, outros com crianças no colo e quase todos com uma lista de perguntas.
 
-Deadpool tentou assumir a mesa principal. Price o mandou sentar no fundo. O Slayer ficou de pé perto da saída, sem armadura, mas com o mesmo jeito de quem conseguia ouvir a sala inteira.
+Deadpool tentou assumir a mesa principal. Price o mandou sentar no fundo. O Slayer ficou de pé perto da saída com a armadura e o equipamento de serviço, mas com o mesmo jeito de quem conseguia ouvir a sala inteira.
 
 **Moradora:**
 
@@ -192642,9 +192642,9 @@ Rias olhou para ele, surpresa por aceitar um mecanismo de prestação de contas 
 
 A mulher entregou a lista. Tinha perguntas sobre barulho, iluminação, circulação de caminhões e privacidade. Nenhuma era absurda. O Slayer leu até o fim e deixou a pasta com Sona.
 
-### Uma ronda sem armadura
+### Uma ronda sem escolta
 
-Depois da reunião, Rias convidou o Slayer para caminhar pelo quarteirão. Ele foi sem capacete e sem escolta. A rua estava mais tranquila; algumas luzes ainda brilhavam nas janelas.
+Depois da reunião, Rias convidou o Slayer para caminhar pelo quarteirão. Ele manteve o capacete, a armadura e o equipamento; dispensou apenas a escolta. A rua estava mais tranquila; algumas luzes ainda brilhavam nas janelas.
 
 **Rias:**
 
@@ -192869,7 +192869,7 @@ Ele perguntou qual horário e qual caminho o garoto fazia. Marina desenhou a rot
 
 — Vou.
 
-No dia seguinte, o Slayer apareceu sem capacete no horário combinado. Não falou com o garoto, nem exigiu que ele se acostumasse à presença dos soldados. Ficou com Price do outro lado da rua enquanto o fluxo de equipamento era transferido. O menino atravessou o portão, olhou para eles e seguiu para casa.
+No dia seguinte, o Slayer apareceu de armadura no horário combinado, mas ficou fora do caminho dos estudantes. Não falou com o garoto, nem exigiu que ele se acostumasse à presença dos soldados. Ficou com Price do outro lado da rua enquanto o fluxo de equipamento era transferido. O menino atravessou o portão, olhou para eles e seguiu para casa.
 
 **Price:**
 
@@ -192952,7 +192952,7 @@ O conselho guardou os dois documentos. A revisão terminou em meia hora, mas dei
 
 ### A ronda com o irmão de Marina
 
-Marina perguntou se o irmão poderia participar da ronda da praça, desde que não precisasse falar com os soldados. Price concordou e ofereceu uma caminhada curta, sem uniforme de combate e sem equipamento pesado. O garoto ficou perto da irmã e observou os postes de luz.
+Marina perguntou se o irmão poderia participar da ronda da praça, desde que não precisasse falar com os soldados. Price concordou e ofereceu uma caminhada curta. A equipe manteria o uniforme e o equipamento, mas seguiria pelo lado da praça, sem passar pela escola. O garoto ficou perto da irmã e observou os postes de luz.
 
 **Menino:**
 
@@ -193084,29 +193084,29 @@ Na assembleia, uma moradora pediu que a equipe evitasse circular de armadura com
 
 **Price:**
 
-— Não existe uma resposta que agrade todo mundo.
+— Entendo o incômodo. Mas ninguém da Baluarte troca o uniforme, larga a arma ou tira o equipamento para parecer mais adequado a uma festa.
 
 **Slayer:**
 
-— Então vamos combinar onde cada uniforme é necessário.
+— Não é desconfiança de vocês. Se precisarmos agir, não vamos pedir tempo para nos vestir. Podemos mudar a rota e avisar quando estamos em serviço.
 
-O conselho separou os espaços: áreas residenciais e praça teriam patrulha discreta; portões e plataforma manteriam proteção reforçada; exercícios seriam avisados. A representante pediu que a decisão fosse revista depois de um mês.
+O conselho marcou as patrulhas para longe das janelas residenciais e da saída da escola. Portões e plataforma manteriam proteção reforçada; exercícios seriam avisados. A representante pediu uma revisão depois de um mês.
 
 **Moradora:**
 
-— Eu não quero que vocês pareçam invisíveis. Quero saber quando estão de serviço.
+— Eu quero saber quem está fazendo a ronda. O capacete torna difícil reconhecer vocês.
 
 **Slayer:**
 
-— A ronda vai se apresentar no quadro. Se mudar o turno, atualizamos.
+— Nome e turno no quadro. A ronda se apresenta quando alguém pergunta.
 
-O irmão de Marina levantou a mão e disse que preferia quando Soap usava só a jaqueta. Soap respondeu que também preferia carregar menos equipamento.
+O irmão de Marina levantou a mão. Disse que preferia quando Soap caminhava só de jaqueta, mas gostava de saber antes quando a equipe passaria. Soap não prometeu tirar o equipamento.
 
 **Soap:**
 
-— Se me virem de capacete, é porque tem um motivo. Se não souberem qual, podem perguntar.
+— Vou manter o uniforme e o rádio. Posso falar com você antes de passar e pegar a rua de serviço quando sair da escola.
 
-O grupo aprovou o teste. Não era uma concessão de segurança, mas uma forma de a presença militar não ocupar todas as conversas do bairro.
+O grupo aprovou o teste. A Baluarte continuava preparada; os moradores ganhavam uma palavra real sobre como ela circulava pelo bairro.
 
 <!-- fim do capítulo 63 -->
 
@@ -194420,7 +194420,7 @@ O grupo caminhou de volta e simulou uma chegada com uma pessoa que nunca estiver
 
 Rias acordou cedo e ouviu passos no pátio. Não eram soldados correndo para uma missão. Eram pessoas indo trabalhar: a mecânica abrindo a oficina, o pessoal da cozinha recebendo caixas, os pilotos conferindo veículos e os moradores varrendo as calçadas.
 
-Ela saiu para caminhar. O Slayer já estava no pátio, sem capacete, tomando café com Price. A armadura repousava num suporte ao lado da mesa.
+Ela saiu para caminhar. O Slayer já estava no pátio, de armadura e com o visor erguido, tomando café com Price. O equipamento permanecia preso ao corpo, mesmo durante a pausa.
 
 **Rias:**
 
@@ -194936,7 +194936,7 @@ O Slayer colocou a ferramenta no armário comunitário e anotou quem podia usá-
 
 ### O primeiro treino aberto
 
-Na tarde seguinte, Price organizou um treino aberto de defesa pessoal, sem armas e sem uniforme. A proposta veio de uma moradora que trabalhava tarde e queria saber como pedir ajuda se alguém a seguisse. O Slayer pediu que a aula começasse por prevenção e rotas seguras.
+Na tarde seguinte, Price organizou um treino aberto de defesa pessoal. A equipe manteve os uniformes e as armas nos coldres, mas não usou armamento na demonstração. A proposta veio de uma moradora que trabalhava tarde e queria saber como pedir ajuda se alguém a seguisse. O Slayer pediu que a aula começasse por prevenção e rotas seguras.
 
 **Price:**
 
@@ -195311,7 +195311,7 @@ A resposta deixou Deadpool satisfeito.
 
 ### A manhã sem agenda
 
-No dia seguinte, o Slayer deixou o comunicador com Price por uma hora e caminhou até o mercado local. Issei o encontrou na esquina e perguntou se ele estava perdido. O comandante respondeu que tentava descobrir qual café os moradores preferiam.
+No dia seguinte, o Slayer passou o comando do turno a Price por uma hora e caminhou até o mercado local, ainda com armadura, arma e comunicador. Issei o encontrou na esquina e perguntou se ele estava perdido. O comandante respondeu que tentava descobrir qual café os moradores preferiam.
 
 **Issei:**
 
@@ -195520,7 +195520,7 @@ Issei riu e admitiu que geralmente era ele. Rias apareceu à porta e confirmou. 
 
 — Vou lembrar.
 
-Ele não prometeu uma amizade perfeita nem tratou os dois como subordinados. Apenas aceitou o convite. Rias chamou todos para um chá, e o Slayer atravessou a rua sem rádio, arma ou urgência.
+Ele não prometeu uma amizade perfeita nem tratou os dois como subordinados. Apenas aceitou o convite. Rias chamou todos para um chá, e o Slayer atravessou a rua com o rádio e a arma no equipamento, mas sem urgência.
 
 ### A noite dos nomes
 
@@ -197166,7 +197166,7 @@ Rias e Issei observaram a equipe montar as últimas mesas. O movimento era inten
 
 — Amanhã começa a festa. O evento histórico ainda depende deles.
 
-O Slayer chegou perto, sem capacete.
+O Slayer chegou perto com o capacete e a armadura de sempre.
 
 **Slayer:**
 
@@ -197791,7 +197791,7 @@ Quando os portões laterais abriram, o bairro mudou de escala. A praça principa
 
 Do alto, a Baluarte parecia ter construído uma cidade para um dia. De perto, cada espaço tinha alguém responsável, e cada responsável conhecia o próprio nome e o de quem podia chamar.
 
-Rias e Sona acompanharam um grupo de convidados do Submundo. Issei levou Sairaorg para ver a oficina. O Slayer caminhou por todo o circuito sem armadura, parando sempre que alguém falava com ele.
+Rias e Sona acompanharam um grupo de convidados do Submundo. Issei levou Sairaorg para ver a oficina. O Slayer caminhou por todo o circuito de armadura, com as armas presas ao equipamento, parando sempre que alguém falava com ele. Não trocara de traje para a festa: mantinha o mesmo preparo do dia a dia da Baluarte.
 
 **Rias:**
 
@@ -200940,7 +200940,7 @@ O Slayer ficou na entrada por mais uma hora, recebendo gente pelo nome. Deadpool
 
 No sexto dia, a plataforma do Setor 9 ganhou uma sequência de visitas guiadas. Os portais abriram em horários diferentes: uma praça no Submundo, a base da Terra Oca, um hangar da Infinity e um jardim de outro mundo aliado. Nenhum visitante atravessava sem guia, mas a praça conseguia receber todos sem virar um saguão de aeroporto.
 
-Deadpool vestiu um uniforme de recepcionista e carimbava os mapas com um selo que dizia “sobreviveu à viagem”. Sona confiscou o carimbo quando ele começou a marcar as mãos das crianças.
+Deadpool prendeu uma faixa de recepção por cima do traje vermelho, sem tirar as armas dos coldres, e carimbava os mapas com um selo que dizia “sobreviveu à viagem”. Sona confiscou o carimbo quando ele começou a marcar as mãos das crianças.
 
 **Deadpool:**
 
@@ -204206,7 +204206,7 @@ O Slayer continuou, sem solenidade e sem usar o risco como provocação.
 
 **Slayer:**
 
-— Não. Normalmente elas descobrem o destino quando o Price manda vestir a armadura.
+— Não. Normalmente elas descobrem o destino quando o Price manda conferir as armas e a armadura.
 
 **Price:**
 
@@ -204492,7 +204492,7 @@ Slayer observou o gesto de guardar o telefone.
 
 Ela assentiu. Ainda poderia desistir. A possibilidade era concreta, visível no corredor atrás dela, e não um convite fingido que desapareceria se tentasse aceitá-lo. Reconhecer isso a deixou mais firme na escolha de continuar.
 
-Quando o comandante ergueu o capacete, Rias percebeu que aquela era a última vez que veria o rosto dele antes da chegada. Prestou atenção à expressão: concentrada, sem entusiasmo por assustá-la e sem ansiedade de quem precisava impressionar.
+Com o visor ainda erguido, Rias percebeu que aquela era a última vez que veria o rosto dele antes da chegada. Prestou atenção à expressão: concentrada, sem entusiasmo por assustá-la e sem ansiedade de quem precisava impressionar.
 
 Era uma observação pequena. Mais tarde, ela voltaria a ela várias vezes.
 
@@ -204540,7 +204540,7 @@ Não se ouviu música.
 
 A ausência pareceu maior que qualquer ruído.
 
-Slayer colocou o capacete. Sua voz chegou ao ouvido de Rias pelo comunicador, próxima e clara.
+Slayer baixou o visor do capacete. Sua voz chegou ao ouvido de Rias pelo comunicador, próxima e clara.
 
 **Slayer:**
 
@@ -206358,7 +206358,7 @@ Antes do pátio e da música, houvera a câmara da Infinity.
 
 Rias se lembraria daquele intervalo com especial clareza. A passagem se fechara atrás dos dois; Shockwave confirmara o isolamento, e as luzes comuns tinham voltado ao teto. O chão não tremera. Não havia vento procurando entrada pelas juntas da roupa.
 
-O Slayer retirara o capacete e perguntara se ela preferia sentar antes de tirar o suporte.
+O Slayer erguera o visor do capacete, sem tirar a armadura nem o equipamento, e perguntara se ela preferia sentar antes de tirar o suporte.
 
 Rias aceitara.
 
