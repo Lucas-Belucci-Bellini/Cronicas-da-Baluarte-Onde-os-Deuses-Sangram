@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 13.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.3
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1013,6 +1013,14 @@ flowchart TD
  EV5017 --- MES17[Mesa coletiva dos pilotos Jaeger]
  EV5017 --- GAS5017[Gastronomia coletiva]
  ITO16 --- ILH17[Ilha externa mencionada cap 32: identidade pendente]
+ LAZ17 --- LAN17[LAN House coletiva: cap 36 a 37]
+ LAN17 --> SERV17[Servidor Baluarte Minecraft]
+ SERV17 --- RAM17[256 GB RAM dedicada; mais de 100 participantes]
+ SERV17 --- MOD17[ATM 9 personalizado: 1200 mods segundo Kojou]
+ SERV17 --- VEGSERV17[Infraestrutura computacional VEGA e Terra Oca]
+ LAN17 --- ARG17[Energia Argent ficcional: independência elétrica declarada]
+ EV5017 --- FIM5017[Encerramento no quarto dia cap 35 a 36]
+ ILH17 --- ANOM17[Assinatura mágica desconhecida cap 38: associação hipotética]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1045,7 +1053,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 12.5
+## 14. Diagrama de comando das equipes — versão 12.6
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1778,6 +1786,18 @@ flowchart TD
  KAN17 --- ESCOL17[Transferência para Academia Saikai cap 32]
  NAT17 --- ESCOL17
  VAT17 --- REALCO17[Baile oficial realizado cap 31]
+ MI16 --- LIDMI17[Líderes MIKE mencionados no plural cap 36: nomes pendentes]
+ STARK16 --- SERVCO17[Criação do servidor recreativo cap 36]
+ SERVCO17 --- TATCO16
+ SERVCO17 --- VEG16
+ CHI16 --- GAME17[Coordenação MIKE dentro do Minecraft: não cargo permanente]
+ GAME17 --- MI16
+ DAN17 --- ARQ17[Arquitetura virtual: Dante e Vergil]
+ ARQ17 --- VER17
+ KOJ16 --- JOG17[Colaboração recreativa com Yukina e Sayaka]
+ JOG17 --- YUK17
+ JOG17 --- SAY17
+ NAT17 --- ENER17[Fiscalização energética local cap 37]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2466,3 +2486,7 @@ Caps 26–29 e início 30. Encontro no Oceanus Grave confirmado cap 27; baile of
 ### Arco 17 — oitava passagem (linhas 1261–1440)
 
 Final cap 30, caps 31–33 e parte 34. Baile oficial Vatler realizado cap 31, interrompido por conflito com Narakuvelas, máquinas ancestrais ficcionais. Kanade transferida à Academia Saikai cap 32; vínculo criminoso alegado por VEGA, ilha externa sem nome ou administração confirmados. Evento 50x preparado cap 32 e em andamento cap 34, todas as treze equipes presentes; ALFA a LIMA organização circunstancial, MIKE abastecimento, Stark e Tatsuya engenharia, Slayer coordenação geral. Mesa coletiva dos pilotos Raleigh, Mako, Kaidonovsky e Hansen conforme denominação textual, sem inferir pilotos de missão anterior. Kratos gastronomia, Dante sociabilidade, pilotos camaradagem. Natsuki autoridade local independente; alegações sobre jurisdição não equivalem a reconhecimento jurídico. Interferência urbana, coerção e riscos comunitários registrados criticamente sem procedimentos de ocultação, materiais perigosos ou detalhes de violência. Para festival: mesa dos pilotos, gastronomia coletiva, integração das equipes, recepção de convidados e programação transparente. Evento 50x distinto do projeto de 27 quarteirões até confirmação. Diagramas 13.2/12.5. Progresso 16/25 (64%). Retomada arco 17 linha 1441. Originais, main e Vercel preservados.
+
+### Arco 17 — nona passagem (linhas 1441–1620)
+
+Final cap 34, caps 35–38 e início 39. Evento 50x encerra no quarto dia; transporte interrompido, aulas suspensas e conflitos comunitários. ALFA a MIKE recuperam instalações cap 36. Líderes MIKE mencionados no plural, nomes e hierarquia permanente pendentes. Stark cria servidor Minecraft, Tatsuya personaliza ATM 9, 256 GB RAM dedicada, mais de 100 participantes simultâneos, 1200 mods segundo Kojou cap 37. LAN House no nono andar, infraestrutura VEGA e Terra Oca, Energia Argent ficcional; independência da rede urbana declarada por Slayer, não verificação externa. Natsuki fiscaliza consumo. Chief coordena MIKE no jogo, não comprova comando permanente. Kratos mineração, Dante e Vergil arquitetura competitiva, Vergil biblioteca simétrica, Kojou, Yukina e Sayaka colaboração recreativa, Slayer desafios virtuais. VEGA identifica assinatura mágica desconhecida cap 38; vínculo com ilha de Kanade hipotético. Para evento: pavilhão digital, construção cooperativa, exposições virtuais e programação com descanso adequado. Condutas perigosas, consumo de álcool por menores, apostas, ocultação e perturbação urbana registrados criticamente sem instruções. Diagramas 13.3/12.6. Progresso 16/25 (64%). Retomada arco 17 linha 1621. Originais, main e Vercel preservados.
