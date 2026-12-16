@@ -9988,6 +9988,290 @@ O Issei parou.
 
 O Riley não disse mais nada. Voltou a olhar a sala. Mas o Issei tinha entendido. E, do lado da lareira, de um jeito que ele não ia conseguir explicar para ninguém, ele ficou um pouco orgulhoso.
 
+
+### O que significa responder
+
+Akeno esperou Price terminar o chá antes de fazer a pergunta que estava guardando desde a entrada dos visitantes.
+
+**Akeno:**
+
+— Quando o senhor diz que não são nossos inimigos, está falando só das pessoas desta sala?
+
+Price pousou a xícara.
+
+**Price:**
+
+— Estou falando da escola, das famílias, da senhora que rega as plantas na esquina e do vendedor que guarda pão para os rapazes quando chegamos tarde. Gente que não pediu para entrar numa disputa que não é dela.
+
+**Akeno:**
+
+— E pode responder por sessenta e oito pessoas?
+
+**Price:**
+
+— Posso responder pelas decisões que tomamos e exigir que cada um assuma as próprias. Não posso garantir que ninguém erre. Se alguém errar, vamos ter de lidar com as consequências.
+
+Rias ergueu os olhos. Era uma resposta menos confortável do que uma promessa absoluta. Justamente por isso, pareceu mais séria.
+
+**Kiba:**
+
+— No porto vocês chegaram antes de nós.
+
+**Price:**
+
+— Chegamos.
+
+**Kiba:**
+
+— E depois desapareceram.
+
+**Price:**
+
+— Também.
+
+**Kiba:**
+
+— Se acontecer de novo, nós continuaremos sem saber se havia uma ameaça ou outro grupo agindo por conta própria.
+
+Price pensou antes de responder.
+
+**Price:**
+
+— Da próxima vez, quero que a senhorita Gremory receba a informação que puder receber. O que não posso fazer é garantir que sempre haverá tempo de pedir autorização antes de proteger alguém.
+
+Xenovia soltou um som de desagrado.
+
+**Xenovia:**
+
+— Então o senhor pretende repetir a intervenção?
+
+**Price:**
+
+— Pretendo repetir a decisão de não abandonar uma pessoa em perigo. Pretendo melhorar tudo que aconteceu em volta dela.
+
+Rias observou o rosto de Xenovia. A amiga ainda não concordava, mas deixara de olhar para o homem como se ele tivesse acabado de declarar guerra ao clube.
+
+### As perguntas que não cabem na mesa
+
+Issei olhava para a borda do pano branco que cobria o quadro. Um pedaço de barbante vermelho aparecia por baixo.
+
+**Issei:**
+
+— E se a gente perguntar alguma coisa que o senhor não pode responder?
+
+**Price:**
+
+— Eu digo que não posso responder.
+
+**Issei:**
+
+— Sem inventar uma explicação?
+
+**Price:**
+
+— Não preciso inventar nada para dizer não.
+
+Issei pensou na moeda, nos sinais dracônicos, nas noites observando a casa. Havia perguntas demais. Não queria transformar aquela visita em outro capítulo de seu caderno de matemática.
+
+*Você ainda não sabe distinguir tudo o que sentiu*, observou Ddraig.
+
+*Eu sei*, respondeu Issei mentalmente.
+
+*Então não dê nome ao que não reconhecemos.*
+
+Issei concordou. Ddraig não identificara todas as presenças, e uma sensação desconhecida não se tornava um dragão conhecido só porque ele desejava organizar a própria lista.
+
+**Issei:**
+
+— Passei semanas tentando descobrir vocês antes de perguntar qualquer coisa.
+
+Ghost, junto à porta, virou o rosto.
+
+**Ghost:**
+
+— Percebi.
+
+**Issei:**
+
+— Eu sei que percebeu. Vocês percebem tudo?
+
+**Ghost:**
+
+— Não.
+
+**Issei:**
+
+— Essa foi a primeira resposta que me tranquilizou.
+
+Kiba abafou uma risada. Até Koneko ergueu um canto da boca.
+
+**Ghost:**
+
+— Você tinha uma boa pergunta. Preferiu me seguir pela cidade.
+
+**Issei:**
+
+— Eu sei. Foi uma escolha ruim.
+
+**Ghost:**
+
+— Agora sabe.
+
+A resposta não vinha com elogio nem punição. Era suficiente. Issei sentiu que, naquela sala, poderia continuar aprendendo sem precisar fingir que já conhecia todos os perigos.
+
+### A voz da caixa
+
+Um ruído de papelão fez as pessoas olharem para o canto. Gasper tinha levantado um pouco a tampa da caixa.
+
+**Gasper:**
+
+— Senhor Price?
+
+**Price:**
+
+— Estou ouvindo.
+
+**Gasper:**
+
+— Quando alguém faz uma coisa com um computador... achando que está ajudando... precisa avisar a pessoa?
+
+Price olhou para a caixa, depois para Rias. Não sabia de qual computador falavam e não fingiu saber.
+
+**Price:**
+
+— Precisa. Principalmente se mexeu numa coisa que pertencia a outra pessoa.
+
+**Gasper:**
+
+— Mesmo se consertou tudo?
+
+**Price:**
+
+— Mesmo assim. Consertar um problema não dá o direito de decidir sozinho o que o dono deve sentir.
+
+A caixa se abriu outro centímetro. Gasper tinha esperado uma resposta técnica, talvez uma regra sobre permissões e senhas. O homem à mesa respondera sobre pessoas.
+
+**Gasper:**
+
+— Então posso escrever uma pergunta depois? Não quero falar dela agora.
+
+**Price:**
+
+— Pode. Eu leio. Talvez não possa responder, mas leio.
+
+Akeno percebeu que os dedos de Gasper tinham soltado a ponta do cobertor. Não era a resolução do medo provocado pelo contato de V. Era uma pequena decisão que Gasper tomara sozinho.
+
+Asia permaneceu quieta ao lado dele. Sabia que a pergunta não lhe pertencia.
+
+### O compromisso que não aparece no mapa
+
+Rias caminhou até a janela. Do lado de fora, uma funcionária da escola recolhia os últimos papéis deixados no pátio. A mulher não sabia que um representante de uma organização interdimensional tomava chá a poucos metros dela. Não precisava saber.
+
+**Rias:**
+
+— Eu cresci ouvindo que Kuoh era minha responsabilidade. Depois do porto, fiquei com raiva porque alguém entrou no território que eu devia proteger. Mas também fiquei com raiva de mim mesma por não ter percebido o perigo.
+
+Price não interrompeu.
+
+**Rias:**
+
+— Se eu exigir que me contem tudo, vou pedir um controle que nem eu tenho. Se aceitar que cada um aja por conta própria, vou deixar as pessoas no meio de decisões de que nunca participaram.
+
+**Price:**
+
+— Então precisamos de uma regra que funcione nos dias comuns, não apenas quando algo acontece.
+
+**Rias:**
+
+— Um meio de contato.
+
+**Price:**
+
+— Um meio de contato.
+
+**Akeno:**
+
+— De preferência sem precisar vigiar a casa dos vizinhos.
+
+**Price:**
+
+— Eu agradeceria.
+
+Kiba se aproximou da mesa.
+
+**Kiba:**
+
+— E sem usar a escola para mandar recados sobre assuntos que podem colocar professores em risco.
+
+Rias concordou. Procuraria Sona para pensar num canal discreto, que não dependesse da secretária, dos alunos comuns ou da senhora Fumiko. Seria um gesto pequeno; para fazê-lo funcionar, os dois lados precisariam respeitar respostas que não gostassem.
+
+**Rias:**
+
+— Eu não vou entregar Kuoh a vocês.
+
+**Price:**
+
+— Não pedimos a cidade.
+
+**Rias:**
+
+— Também não vou pedir licença para cuidar dela.
+
+**Price:**
+
+— Nem deveria.
+
+**Rias:**
+
+— Mas posso aceitar ajuda e avisar quando precisar.
+
+**Price:**
+
+— Isso parece um começo.
+
+Ela voltou a olhar o pano sobre o quadro. Havia passado um mês tentando encontrar a resposta por trás das pessoas. Talvez o primeiro passo fosse admitir que pessoas podiam se conhecer antes de conhecer todos os seus segredos.
+
+### O que fica na sala
+
+Akeno levou mais água quente. Ninguém precisou pedir. O gesto devolveu à sala um pouco da aparência de reunião de clube, com xícaras, biscoitos e alguém preocupado se o chá ia esfriar.
+
+**Koneko:**
+
+— Se eu perguntar uma coisa, o senhor vai dizer a verdade?
+
+Price virou para ela.
+
+**Price:**
+
+— A verdade que eu puder contar.
+
+Koneko olhou para o fundo da xícara.
+
+**Koneko:**
+
+— Então não vou perguntar hoje.
+
+**Price:**
+
+— Tudo bem.
+
+Ela tinha uma pergunta sobre Jin-Woo, outra sobre a sombra que observara e uma terceira sobre o que ele sabia de sua própria tentativa de segui-lo. Nenhuma precisava ser feita para provar coragem a quem estava na sala.
+
+Rias voltou à cadeira. Akeno sentou ao lado dela. Issei se afastou do quadro escondido. Gasper deixou a tampa da caixa levantada.
+
+Era uma mudança quase invisível. Os dois visitantes não haviam revelado de onde vinham. O clube continuava sem saber quem comandava os sessenta e oito. A nave permanecia escondida. Ainda assim, a reunião já não parecia uma disputa.
+
+**Rias:**
+
+— Se estabelecermos esse acordo, quero que continue valendo quando discordarmos.
+
+**Price:**
+
+— Especialmente quando discordarmos, senhorita.
+
+Ela respirou antes de formular o pedido que importava. Havia tantas perguntas que poderiam continuar esperando. A segurança das pessoas comuns, não.
+
+
 ### O acordo pequeno
 
 A conversa durou uma hora.
@@ -10362,6 +10646,340 @@ A senhora da esquina ficou encantada. Disse que sim. Disse que ia entregar no di
 
 O Price disse que era.
 
+
+### O que fazer com seis andares
+
+A primeira lista que a mãe de Issei escreveu depois da reforma não tinha nada a ver com magia. Tinha vassouras, toalhas, sabão e vasos de flores.
+
+Issei encontrou o papel preso na geladeira por um ímã de peixe.
+
+**Issei:**
+
+— Mãe, por que seis vassouras?
+
+**Mãe do Issei:**
+
+— Você quer limpar seis andares com uma só?
+
+**Issei:**
+
+— Eu ia fingir que só existia o primeiro.
+
+Ela riu e apontou para o elevador.
+
+**Mãe do Issei:**
+
+— Uma casa bonita continua precisando ser cuidada. E eu não pretendo passar minhas férias carregando a mesma vassoura de um lado para o outro.
+
+Asia chegou carregando uma bandeja de xícaras. Tinha aberto três armários antes de encontrar onde colocá-las. A cozinha era grande demais para quem ainda procurava os pratos no lugar antigo.
+
+**Asia:**
+
+— Acho que as xícaras podem ficar perto do fogão.
+
+**Rias:**
+
+— Esse armário está cheio.
+
+**Asia:**
+
+— Podemos trocar os pratos de lugar.
+
+**Rias:**
+
+— Nós já trocamos os pratos duas vezes.
+
+As duas começaram a rir. Issei observou a cena e sentiu uma vergonha pequena. Tinha prestado tanta atenção às contradições da casa dos transferidos que quase se esquecera de olhar para o que a casa dele exigia de quem vivia ali.
+
+### A visita aos quartos vazios
+
+Depois do almoço, Rias subiu até o sexto andar. Descobriu um corredor inteiro de quartos que ninguém usava. Cada um tinha uma janela diferente, uma escrivaninha nova e armários sem uma única roupa.
+
+Akeno encontrou a amiga diante de uma porta aberta.
+
+**Akeno:**
+
+— Está fugindo de alguém?
+
+**Rias:**
+
+— De agradecer ao meu pai.
+
+**Akeno:**
+
+— Ele exagerou.
+
+**Rias:**
+
+— Exagerou muito.
+
+**Akeno:**
+
+— Você pode agradecer e dizer isso ao mesmo tempo.
+
+Rias passou o dedo pelo tampo limpo da escrivaninha. A reforma era um presente. Também era uma decisão enorme tomada sem que a família Hyoudou soubesse o que estava acontecendo.
+
+**Rias:**
+
+— Eu disse a Price que ninguém devia tomar decisões que pusessem pessoas comuns em perigo. Aí volto para casa e vejo o que a minha família pode fazer enquanto os moradores dormem.
+
+**Akeno:**
+
+— Os pais do Issei estão felizes. Isso também conta.
+
+**Rias:**
+
+— Conta, mas não resolve tudo. A casa mudou a rua. Eles vão ter despesas diferentes. Vão precisar aprender a cuidar dela. E ninguém perguntou antes.
+
+Akeno se encostou no batente.
+
+**Akeno:**
+
+— Então pergunte agora. Não ao seu pai. À senhora Hyoudou. O que ela quer mudar, o que está faltando, o que ela acha difícil.
+
+Rias assentiu. Era um conselho tão simples que a deixou mais constrangida do que qualquer discussão sobre magia.
+
+### A janela de Asia
+
+Asia escolheu seu quarto apenas no fim da tarde. Não queria o maior, nem o que ficava perto da escada principal. Parou diante de uma janela voltada para uma árvore onde havia pássaros.
+
+Rias encontrou-a sentada na cadeira, com uma folha de papel no colo.
+
+**Rias:**
+
+— Gostou deste?
+
+**Asia:**
+
+— Gosto da janela. Dá para ouvir o jardim.
+
+**Rias:**
+
+— Tem quartos maiores.
+
+**Asia:**
+
+— Este parece um lugar onde eu conseguiria descansar.
+
+O papel era um desenho que Ellie fizera na escola. Duas flores, uma casa e uma figura que talvez fosse um urso. Asia tinha guardado a folha dentro do caderno para não amassá-la.
+
+**Rias:**
+
+— Foi a Ellie que desenhou?
+
+**Asia:**
+
+— Foi. Posso colocar na parede?
+
+**Rias:**
+
+— Claro.
+
+Asia aproximou a folha da escrivaninha, procurando um lugar onde o sol não a desbotasse.
+
+**Asia:**
+
+— Eu pensei em convidá-la para vir aqui algum dia. Só para brincar, conversar e mostrar a casa. Sem perguntar de onde ela veio ou o que os parentes dela fazem.
+
+Rias olhou para o desenho outra vez. Não havia nele uma mensagem escondida. Era uma lembrança de amizade.
+
+**Rias:**
+
+— Você pode convidar. Só não fique triste se ela não puder vir.
+
+**Asia:**
+
+— Eu sei. Um convite não é uma obrigação.
+
+Rias sorriu. Asia tinha entendido a lição do encontro com Price de um jeito que o resto do clube ainda estava aprendendo.
+
+### O número que não responde
+
+Issei voltou ao caderno de matemática. Escreveu seis numa folha nova. Embaixo, escreveu dois. Eram os andares de sua casa e os da casa dos transferidos, pelo menos os que se viam da rua.
+
+Seis andares para uma família. Dois para sessenta e oito moradores.
+
+A conta não fazia sentido. Isso não era novidade. A novidade era que ele já não tinha certeza de que a falta de sentido precisava ser resolvida por ele.
+
+**Issei:**
+
+— Será que a casa deles também tem um elevador?
+
+*Talvez*, respondeu Ddraig.
+
+**Issei (mentalmente):**
+
+*Você não sabe?*
+
+*Eu sou um dragão, não um arquiteto.*
+
+Issei olhou para o lustre novo acima da mesa.
+
+**Issei (mentalmente):**
+
+*Agora eu moro numa casa impossível e estou tentando provar que a casa dos outros é impossível.*
+
+*Você está melhorando*, disse Ddraig. *Já percebeu a contradição.*
+
+Ele fechou o caderno e o abriu novamente. A página dos transferidos ainda tinha números, hipóteses e horários anotados ao longo de semanas. Acrescentou uma linha na margem: Não confundir curiosidade com direito de entrar.
+
+Guardou a caneta. O número sessenta e oito continuava na folha. Não precisava apagar um fato para deixar de tratá-lo como acusação.
+
+### O jardim e a rua
+
+No fim da tarde, o pai de Issei saiu para ver o jardim. Havia mais árvores do que antes, um caminho de pedras e bancos onde a família inteira poderia sentar. Ele parecia encantado até perceber que não sabia o nome de nenhuma das plantas.
+
+**Pai do Issei:**
+
+— Issei, aquela ali precisa de muita água?
+
+**Issei:**
+
+— Não faço ideia.
+
+**Pai do Issei:**
+
+— A moça da floricultura saberia.
+
+A mãe de Issei apareceu com a lista de compras e disse que já tinha pensado nisso. Os dois começaram a discutir onde colocariam uma mesa pequena para o café da manhã. Issei se afastou e ouviu a conversa como quem descobre um segredo novo: os pais ainda eram os mesmos, mesmo diante de uma casa que tinha crescido durante a noite.
+
+Rias veio para o jardim. Contou ao casal que queria saber se precisavam de ajuda com a manutenção e se havia alguma mudança que preferiam desfazer.
+
+**Mãe do Issei:**
+
+— Podemos começar com os armários da cozinha. Não sei onde guardar as panelas.
+
+**Rias:**
+
+— Só isso?
+
+**Mãe do Issei:**
+
+— Por hoje. Amanhã talvez eu descubra mais.
+
+A resposta fez Rias rir. Era a primeira tarefa concreta que alguém lhe dera desde que a casa mudara. Não envolvia demônios, cargos nem estratégias. Envolvia panelas.
+
+Ela prometeu ajudar Asia a organizar a cozinha na manhã seguinte.
+
+### O primeiro retrato
+
+Antes do jantar, a mãe de Issei insistiu em fazer uma fotografia. Queria registrar a primeira noite em que todos haviam entendido, mais ou menos, onde ficavam os quartos.
+
+O pai apoiou a câmera sobre uma mesa. Issei ficou entre os pais, Asia ao lado da mãe, Rias do outro lado. Akeno ajeitou a posição da câmera e correu para entrar na imagem antes do disparo.
+
+A primeira foto saiu torta. Na segunda, Issei fechou os olhos. Na terceira, as portas do elevador se abriram atrás deles, e todos viraram a cabeça ao mesmo tempo.
+
+A mãe de Issei escolheu a terceira.
+
+**Issei:**
+
+— Ninguém ficou olhando para a câmera!
+
+**Mãe do Issei:**
+
+— Mas está todo mundo aqui.
+
+Ela colocou a fotografia numa moldura pequena sobre a lareira. No meio da sala enorme, o retrato parecia quase desaparecer. Issei gostou justamente disso.
+
+O pai do Issei ficou parado diante da imagem.
+
+**Pai do Issei:**
+
+— A casa vai levar um tempo para parecer nossa.
+
+**Mãe do Issei:**
+
+— Então vamos morar nela até parecer.
+
+Rias escutou sem interromper. A casa era grande, mas a família continuava precisando de tempo, de rotina e de escolhas pequenas. Magia não fazia esse trabalho.
+
+### A resposta do pai
+
+Naquela noite, Rias escreveu a Lord Gremory. Agradeceu pela reforma. Contou que os Hyoudou estavam contentes. Explicou que a cozinha precisava de ajustes e que a mãe de Issei faria uma lista de coisas a mudar.
+
+Ao final, acrescentou que seria melhor perguntar aos moradores antes de realizar outra surpresa daquele tamanho.
+
+A resposta chegou pouco depois. Seu pai estava feliz que todos tivessem gostado. Disse que poderia enviar ajuda para a manutenção. Não comentou a observação sobre perguntar primeiro.
+
+Rias mostrou a mensagem a Akeno.
+
+**Akeno:**
+
+— Ele leu.
+
+**Rias:**
+
+— Mas não respondeu ao que importava.
+
+**Akeno:**
+
+— Então você pode perguntar de novo.
+
+**Rias:**
+
+— Você está ficando parecida com o Price.
+
+Akeno ergueu uma sobrancelha.
+
+**Akeno:**
+
+— Não diga isso na frente dele. Vai achar que ganhou o debate.
+
+Rias guardou o telefone. Pensou no chá da quarta-feira, na promessa sobre os moradores de Kuoh e na própria casa. Cuidar de alguém não significava decidir tudo por essa pessoa. Era uma lição incômoda quando se aplicava ao próprio pai.
+
+### Uma coisa que a reforma não trouxe
+
+Depois de guardar a fotografia, o pai de Issei percorreu os cômodos com um caderno de contas. Parou na cozinha, examinou a torneira nova e ficou um tempo olhando os armários.
+
+**Pai do Issei:**
+
+— A casa ganhou seis andares. As contas vão descobrir isso?
+
+**Mãe do Issei:**
+
+— Já estou fazendo uma lista do que precisamos saber.
+
+**Pai do Issei:**
+
+— E a manutenção do elevador?
+
+Issei nunca pensara naquele detalhe. Para ele, o elevador era uma coisa que existia porque uma porta de metal se abria quando apertava um botão.
+
+Rias ouviu a pergunta da entrada.
+
+**Rias:**
+
+— Posso falar com quem organizou a reforma e pedir todas as orientações de manutenção. Não quero que vocês tenham despesas que não escolheram.
+
+O pai de Issei fechou o caderno.
+
+**Pai do Issei:**
+
+— A gente agradece. Mas também queremos aprender. É nossa casa, afinal.
+
+A frase ficou com Rias. Era a mesma ideia por trás do que Price dissera na reunião: oferecer proteção não significava assumir o lugar de quem tinha o direito de escolher.
+
+Asia apareceu com uma caixa de etiquetas para os armários. Issei pegou metade para ajudar.
+
+**Issei:**
+
+— A primeira vai dizer panelas. É o grande mistério desta casa.
+
+A mãe dele apontou para o armário acima da pia.
+
+**Mãe do Issei:**
+
+— Comece por aquele. E não escreva transferidos em nenhuma etiqueta.
+
+Issei parou com a caneta no ar.
+
+**Issei:**
+
+— Eu nem ia!
+
+Ninguém acreditou completamente. Rias riu. O caderno de contas continuou sobre a mesa, lembrando que até uma casa construída por magia precisava de decisões humanas.
+
+
 ### A carta
 
 Na quinta à noite, no jantar da casa nova dos Hyoudou, na mesa nova, de oito lugares, a mãe do Issei tirou um envelope do bolso do avental.
@@ -10463,6 +11081,197 @@ O Issei ficou parado. Quando virou para responder, o Riley já não estava lá.
 Para eles, os alunos comuns, os sessenta e oito eram só os do intercâmbio. Os estranhos. Os que andavam juntos. Os que eram bons em tudo. Os que tinham chegado do nada e que, em um mês, tinham virado parte da escola.
 
 E, para os sessenta e oito, um pouco, sem que nenhum deles fosse admitir, aquilo também tinha sido real.
+
+
+### O que não aparece na lista
+
+Sona encontrou Rias perto da escada depois da última aula. Levava uma pasta com o calendário das férias e as autorizações dos clubes que continuariam funcionando.
+
+**Sona:**
+
+— Os sessenta e oito encerraram o período sem uma única falta injustificada.
+
+**Rias:**
+
+— Isso é bom.
+
+**Sona:**
+
+— É incomum. Mas eu vim falar de outra coisa.
+
+Ela abriu o calendário. Alguns professores continuariam trabalhando; clubes de jardinagem e música usariam a escola em dias específicos.
+
+**Sona:**
+
+— Não quero que o prédio vazio se torne um lugar para observar nossos colegas durante as férias.
+
+**Rias:**
+
+— Nem eu.
+
+Sona examinou o rosto dela. Parecia esperar uma desculpa, não uma concordância.
+
+**Sona:**
+
+— O que aconteceu no chá realmente mudou alguma coisa.
+
+**Rias:**
+
+— Mudou a forma como faço perguntas. Não as perguntas que tenho.
+
+Elas olharam o pátio. Soap tentava convencer um professor a tirar uma fotografia com os alunos. Misha ajudava duas meninas a carregar mudas. Eram relações que o quadro de Rias nunca registrara.
+
+**Sona:**
+
+— Eles também são estudantes daqui, enquanto estiverem matriculados.
+
+**Rias:**
+
+— Eu sei.
+
+**Sona:**
+
+— Então precisamos continuar sendo presidentes dos nossos clubes, não investigadoras de todos os corredores.
+
+Rias recebeu a pasta. Pela primeira vez, o calendário de férias pareceu mais importante do que uma nova pista.
+
+### Conversas para depois das férias
+
+Kiba encontrou Erika perto do portão. Ela levava a bolsa do kendô no ombro e caminhava sem pressa.
+
+**Erika:**
+
+— Você ficou pensando no que eu disse?
+
+**Kiba:**
+
+— Em treinar sem bambu?
+
+**Erika:**
+
+— Em conversar sem fingir que a gente só entende de bambu.
+
+Kiba hesitou.
+
+**Kiba:**
+
+— Pensei que fosse um desafio.
+
+**Erika:**
+
+— Talvez seja. Mas não aqui. Nem sem combinar.
+
+O sorriso dela continuava provocador. Dessa vez havia alguma coisa mais séria embaixo dele.
+
+**Kiba:**
+
+— Depois das férias podemos começar por uma conversa.
+
+**Erika:**
+
+— Fechado.
+
+Ela saiu para encontrar Leon do outro lado da rua. Kiba percebeu que não perguntara sobre a espada dela, a origem do treinamento ou qualquer outra coisa que pudesse servir como prova no quadro. Deixara que uma colega fosse colega.
+
+No jardim, Xenovia viu a roseira que Misha ajudara a cuidar. Uma estudante lhe explicou como manter a planta viva durante as férias. Xenovia ouviu até o fim e prometeu não mexer nela sem perguntar.
+
+**Xenovia:**
+
+— Eu tenho mais prática com espada.
+
+**Estudante:**
+
+— Então talvez seja bom começar com um regador.
+
+Xenovia aceitou a observação sem responder. Era difícil discutir com alguém que entendia tanto de rosas.
+
+### A rua estreita nas férias
+
+Price encontrou uma caixa de pães diante da casa. A senhora Fumiko a deixara ali porque a padaria fecharia mais cedo durante o recesso. Havia um bilhete agradecendo aos vizinhos por carregarem suas compras.
+
+Ghost leu por cima do ombro do capitão.
+
+**Ghost:**
+
+— A senhora confia demais na gente.
+
+**Price:**
+
+— Confia em quem ajuda a levar as compras para casa.
+
+**Ghost:**
+
+— Não sabe o resto.
+
+**Price:**
+
+— Não precisa saber.
+
+No porão, alguém discutia sobre quantos pães cabiam na cozinha. Soap defendia que deveriam comprar mais. Outra voz lembrava que havia provisões suficientes na Infinity. Price ficou alguns segundos escutando a discussão.
+
+A casa tinha deixado de ser apenas uma entrada discreta. Era um endereço. Para os moradores, um lugar onde viviam vizinhos educados; para os alunos, a casa dos transferidos; para a Baluarte, um ponto de contato que não deveria colocar ninguém da rua em perigo.
+
+Price enviou uma mensagem curta para Slayer, informando o fim das aulas e a ausência de novos incidentes envolvendo civis.
+
+A resposta veio sem explicações.
+
+**Slayer:**
+
+— Mantém.
+
+**Price:**
+
+— Ele gosta muito dessa palavra.
+
+**Ghost:**
+
+— Funciona.
+
+Price guardou a luva. A senhora Fumiko apareceu do outro lado do portão e perguntou se tinham gostado dos pães. O capitão respondeu que sim e a convidou para tomar chá outro dia. Ela aceitou com naturalidade.
+
+Nenhuma das duas pessoas mencionou a nave escondida acima das nuvens.
+
+### A diferença entre pergunta e ameaça
+
+Antes de Sirzechs chegar ao clube, Rias voltara a conversar com Issei sobre o que significaria pedir acesso à Infinity. Ele ainda olhava para o céu como quem esperava que uma porta aparecesse entre duas nuvens.
+
+**Issei:**
+
+— Se Price prometeu proteger as pessoas e cumpriu até agora, por que não convidamos ele outra vez?
+
+**Rias:**
+
+— Podemos convidar. Mas uma conversa numa sala não é igual a pedir para entrar no lugar onde vivem e trabalham.
+
+**Issei:**
+
+— Então o senhor Price não virou nosso inimigo?
+
+**Rias:**
+
+— Nunca disse que era.
+
+**Issei:**
+
+— Só que você ainda não confia completamente nele.
+
+Rias olhou para o quadro.
+
+**Rias:**
+
+— Confiança não é um botão que se liga depois de tomar duas xícaras de chá. É o que a gente constrói quando cumpre o que prometeu.
+
+Issei lembrou do bilhete guardado no caderno e do cuidado com que Ghost respondera às perguntas na reunião. Havia sinais de boa vontade. Não havia motivo para transformar isso em permissão para atravessar todas as portas.
+
+**Issei:**
+
+— E se eles disserem não?
+
+**Rias:**
+
+— Nós respeitamos o não. Depois vemos o que fazer com as perguntas que continuam.
+
+Ela não imaginava que, dali a pouco, pediria ao irmão algo muito mais extravagante que uma segunda reunião. Mas a pergunta de Issei continuaria com ela.
 
 ### A visita
 
@@ -10577,6 +11386,54 @@ Depois o Sirzechs riu. Uma risada baixa, de verdade, de quem não esperava aquil
 **Rias:**
 
 — Quero que eles saibam que a gente sabe.
+
+### O limite antes da surpresa
+
+Depois de revelar ao irmão a hipótese sobre a nave, Rias insistiu numa condição.
+
+**Rias:**
+
+— Se houver uma tentativa de contato, não quero envolver alunos comuns. Nem professores. E não quero que a gente apareça no céu sem avisar e provoque uma reação que ponha Kuoh em perigo.
+
+Sirzechs permaneceu diante da mesa, com as mãos cruzadas.
+
+**Sirzechs:**
+
+— Você quer uma resposta, não uma guerra.
+
+**Rias:**
+
+— Eu quero que eles saibam que percebemos. E quero descobrir por que ainda não podemos conversar sobre isso.
+
+**Sirzechs:**
+
+— Essas duas coisas nem sempre podem acontecer ao mesmo tempo.
+
+Rias aceitou. Era incômodo perceber que o irmão tinha razão.
+
+**Rias:**
+
+— Se pedirmos autorização e disserem não, paramos. Não vamos transformar uma recusa numa provocação.
+
+Sirzechs observou a irmã por alguns segundos.
+
+**Sirzechs:**
+
+— Então a primeira coisa a preparar não é um avião. É uma conversa.
+
+Rias pensou no convite escrito à mão que fizera Price entrar no clube. A menor das iniciativas daquele mês tinha produzido mais resultado do que semanas de observação. Talvez o tamanho de uma pergunta nunca tivesse sido medido pelo tamanho da coisa que tentava alcançar.
+
+**Rias:**
+
+— Eu ainda quero saber o que existe lá em cima.
+
+**Sirzechs:**
+
+— E vai continuar querendo depois das férias.
+
+Sirzechs ficou pensativo. Ainda não tinha visto a nave com os próprios olhos; a hipótese de Rias era grande demais para ser tratada como certeza. Antes de tomar qualquer decisão, queria olhar para o ponto que ela indicava. Rias aguardou, sem confundir a disposição do irmão em ajudar com a garantia de uma resposta.
+
+
 
 O Sirzechs se levantou, ainda sorrindo, e foi até a janela.
 

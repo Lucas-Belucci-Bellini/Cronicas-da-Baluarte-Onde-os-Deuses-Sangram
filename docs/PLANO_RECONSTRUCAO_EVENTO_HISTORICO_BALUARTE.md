@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.29
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.33
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1197,6 +1197,15 @@ flowchart TD
  A26VALI18 -.-> A26DRAG18[Albion e Ddraig: dois dragoes reconhecidos; sinais restantes nao classificados]
  A26K013 --> A26QUADRO18[Cap 17: clube distingue observacao de hipotese]
  A26QUADRO18 --> A26CONVITE18[Rias prepara convite formal a Price para quarta as 17h]
+ A26CONVITE18 --> A26CHA19[Cap 18: Price e Ghost aceitam convite; conversa formal com Rias]
+ A26CHA19 --> A26ACORDO19[Protecao de civis e comunicacao; compromisso sem revelar a Infinity]
+ A26CHA19 -.-> A26GASP19[Gasper pergunta sobre responsabilidade digital; pendrive permanece fechado]
+ A26K013 --> A26CASA19[Cap 19: casa Hyoudou cresce de dois para seis andares]
+ A26CASA19 --> A26FAM19[Familia Hyoudou e Asia: rotina, consentimento e pertencimento]
+ A26CASA19 -.-> A26BILHETE19[Price envia felicitacoes por carta; gesto social sem revelacao]
+ A26K013 --> A26FERIAS19[Cap 20: encerramento das aulas e inicio das ferias de verao]
+ A26FERIAS19 --> A26SIR19[Sirzechs observa presenca oculta no ceu; contato futuro pendente]
+ A26SIR19 -.-> A26INFINITY19[Infinity oculta: localizacao percebida; acesso ainda nao autorizado]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1229,7 +1238,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.32
+## 14. Diagrama de comando das equipes — versão 14.36
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2202,6 +2211,14 @@ flowchart TD
  A26CO13 --- A26SLAYER18[Slayer: mantem a rotina e nao provoca Vali no portao]
  A26SLAYER18 -.-> A26VALI18C[Vali: visitante externo; nenhum vinculo de comando]
  A26RI13 --- A26CLUBE18[Clube Gremory: convite civil a Price, sem transferencia de autoridade]
+ A26PR13 --- A26ACORD19C[Cap 18: Price pactua protecao civil com Rias; nenhuma subordinacao]
+ A26ACORD19C -.-> A26RI13
+ A26GH13 --> A26GHOST19[Ghost participa da reuniao e responde diretamente a Issei]
+ A26RI13 --- A26GAS19C[Gasper escolhe comunicacao escrita; autonomia pessoal]
+ A26RI13 --- A26FAM19C[Cap 19: reforma Gremory nos Hyoudou; familia mantem autonomia domestica]
+ A26RI13 --- A26SIR20C[Cap 20: Sirzechs apoia a irma; lideranca de Rias preservada]
+ A26SIR20C -.-> A26SLAYER18[Contato com Infinity ainda nao estabelecido; sem alianca presumida]
+ A26CO13 --> A26PRFERIAS19[Price reporta rotina escolar ao Slayer; acordo com Kuoh mantido]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3917,3 +3934,14 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 17 — O quadro na parede:** 3.038 palavras (15,19 min). O clube passa a classificar observação, relato e hipótese, remove ligações especulativas do quadro e faz convite educado a Price, com horário compatível com o cap. 18 (quarta às 17h). Asia reafirma que Ellie é amiga, não pista de investigação; Gasper conserva autonomia para decidir o que revelar.
 - **Integridade do lote:** 90 títulos e 90 marcadores de encerramento preservados. Nenhum arquivo dos arcos 1–25 nem do aplicativo Android foi alterado nesta passagem. Contagens aproximadas incluem a marcação Markdown. Diagramas cumulativos ampliados com conexões narradas (mestre v15.32; comando v14.35), sem confundir visitas, parcerias ou dever territorial com subordinação.
 - **Próxima etapa editorial:** capítulos 18–20, acompanhando a conversa formal com Price e os efeitos do primeiro acordo.
+
+
+### Passagem 19 — consolidação narrativa dos capítulos 18–20 (16/12/2026)
+
+- **Capítulo 18 — De longe:** 3.362 palavras estimadas (16,81 min a 200 palavras/min). Preservada reunião de quarta-feira às 17h, com Price e Ghost recebidos por Rias. A nova conversa distingue confiança de revelação de segredos; Gasper conserva a decisão de escrever uma pergunta posterior sobre a intervenção digital. Issei reconhece sua observação indevida, sem que Ghost passe a integrar o clube. Price aceita responsabilidade e um compromisso de proteção dos civis sem transferir a autoridade territorial de Kuoh.
+- **Capítulo 19 — A casa do Issei cresce:** 3.289 palavras (16,45 min). Preservados os seis andares construídos magicamente e a alegria dos Hyoudou. Acrescentadas consequências domésticas (manutenção, escolha dos quartos, respeito às decisões da família), a amizade de Asia com Ellie e a reflexão de Issei sobre a casa aparentemente menor dos transferidos. Carta de Price permanece um gesto de vizinhança, não comunicação de comando.
+- **Capítulo 20 — Férias de verão:** 3.205 palavras (16,03 min). Preservados o encerramento das aulas, o vínculo escolar dos 68 transferidos, a visita de Sirzechs, o pedido de aeronave e a percepção parcial da Infinity. Aprofundadas conversas Sona–Rias, Erika–Kiba e Price–Ghost. Rias distingue contato consentido de aproximação hostil; a observação de Sirzechs não equivale a acesso concedido à nave.
+- **Continuidade e limites:** nenhum sinal dracônico adicional foi classificado; não identificar Kamish ou Serrat com base em percepção incompleta. Nenhuma informação inédita sobre o pendrive de Gasper foi revelada. Preservar o gancho de capítulo 21, no qual o plano de contato com a Infinity é discutido e sujeito a objeções. A ideia inicial do AC-130 não significa autorização ou realização de operação aérea.
+- **Estrutura:** 90 títulos e 90 marcadores de encerramento do Arco 26 conferidos. Os arquivos narrativos dos arcos 1–25 e os arquivos Android não são modificados nesta passagem. Contagens por separação de espaços, com marcação Markdown incluída; revisão literária completa permanece em aberto.
+- **Diagramas cumulativos:** mestre v15.33 e comando v14.36. As relações novas são sociais, diplomáticas e de responsabilidade; não convertem Rias, Sona, Sirzechs, Ghost ou a família Hyoudou em subordinados da Baluarte. Versões históricas ficam registradas nas passagens anteriores.
+- **Próximo lote:** capítulos 21–23, sem reordenar a transição para as férias e sem antecipar o resultado de qualquer tentativa de aproximação à Infinity.
