@@ -1,0 +1,67 @@
+# Atualiza índices e dados do APK diretamente da main, independentemente da Vercel.
+name: Dados ao vivo da Biblioteca (APK)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'historias/**'
+      - 'docs/PLANO_RECONSTRUCAO_EVENTO_HISTORICO_BALUARTE.md'
+      - 'site/scripts/**'
+      - 'site/src/texto.ts'
+      - 'site/src/atlas-dados.ts'
+      - '.github/workflows/app-data.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: app-data-main
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Receber a main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Preparar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Gerar catálogo e Atlas dos textos da main
+        working-directory: site
+        run: |
+          npm ci
+          npm run preparar
+
+      - name: Publicar dados gerados na branch app-data
+        run: |
+          set -euo pipefail
+          git fetch origin app-data
+          git worktree add --detach /tmp/baluarte-app-data origin/app-data
+          mkdir -p /tmp/baluarte-app-data/site/public/dados
+          for name in catalogo.json atlas.json garagem.json arsenal.json fotos-personagens.json; do
+            cp "site/public/dados/$name" "/tmp/baluarte-app-data/site/public/dados/$name"
+          done
+          if [ -f site/public/dados/estatisticas.json ]; then
+            cp site/public/dados/estatisticas.json /tmp/baluarte-app-data/site/public/dados/
+          fi
+          cd /tmp/baluarte-app-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f site/public/dados
+          if git diff --cached --quiet; then
+            echo "Sem alteracoes nos dados."
+          else
+            git commit -m "chore(app-data): indices da main $GITHUB_SHA"
+            git push origin HEAD:app-data
+          fi
