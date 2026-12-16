@@ -3105,7 +3105,7 @@ Ele olhou para a lista um tempo.
 
 Depois escreveu embaixo, menor:
 
-"Não contar pra Buchou ainda. Descobrir quem é quem primeiro."
+"Contar ao Kiba amanhã. Depois conversar com a Buchou sem fingir que tenho certeza."
 
 Fechou o caderno, guardou embaixo do colchão, apagou a luz e tentou dormir.
 
@@ -3170,6 +3170,84 @@ A ideia era estranhamente reconfortante. Não porque significasse que os recém-
 Na manhã seguinte, teria de escolher entre a curiosidade e a promessa de conversar com os amigos. Naquele momento, acreditava que seria fácil cumprir a promessa.
 
 Finalmente adormeceu.
+
+### A diferença entre ouvir e entender
+
+Já no começo da manhã, Issei acordou com o barulho de pratos na cozinha. Ficou alguns segundos olhando para o teto, tentando lembrar se tinha sonhado com uma montanha ou com uma raposa. O caderno embaixo do colchão devolveu a resposta antes que ele se lembrasse de todas as perguntas.
+
+Levantou e foi até a mesa. O copo de água deixado por Asia estava vazio. Ele havia bebido o resto durante a madrugada, sem nem perceber. Na cozinha, a mãe perguntava se ele preferia torrada ou arroz. O pai procurava as chaves, que estavam exatamente onde as deixara na noite anterior.
+
+Nada na casa indicava que havia uma nave escondida sobre a cidade.
+
+Issei sentou e pegou a torrada.
+
+**Mãe de Issei:**
+
+— Você está com cara de quem passou a noite acordado.
+
+**Issei:**
+
+— Estudei um pouco.
+
+**Pai de Issei:**
+
+— Matemática?
+
+Issei hesitou.
+
+**Issei:**
+
+— Mais ou menos.
+
+Asia olhou para ele por cima da caneca. Não o desmentiu, mas também não tentou salvar sua explicação.
+
+Depois do café, quando ficaram um instante sozinhos no corredor, ela perguntou:
+
+**Asia:**
+
+— Você pensou no que conversamos?
+
+**Issei:**
+
+— Pensei. Vou falar com o Kiba.
+
+**Asia:**
+
+— Sobre o que está te preocupando?
+
+**Issei:**
+
+— Sobre o que eu sei. E sobre o que não sei.
+
+Asia pareceu satisfeita.
+
+**Asia:**
+
+— Acho que isso é importante.
+
+Issei colocou o caderno na mochila, desta vez sem esconder a capa entre os outros livros. Ainda não estava pronto para mostrar tudo a Rias. Mas havia uma diferença entre preparar uma conversa e preparar uma descoberta que só ele conheceria. Na noite anterior, confundira as duas coisas.
+
+No caminho para a escola, o Ddraig comentou, sem que Issei perguntasse:
+
+**Ddraig:**
+
+*Você não contou sobre a quarta presença.*
+
+**Issei:**
+
+— Porque nem você sabe o que é.
+
+*Exatamente.*
+
+Issei quase tropeçou na própria mochila.
+
+**Issei:**
+
+— Você está concordando comigo?
+
+*Não se acostume.*
+
+Ele soltou uma risada e continuou andando. O mistério permanecia. Pela primeira vez, contudo, ele não sentia que precisava enfrentá-lo antes do sinal da primeira aula.
 
 ### A Sylvie
 
@@ -3540,6 +3618,160 @@ Mais tarde, quando conversou com Kiba, pediu desculpas por não ter ouvido o con
 — Tá.
 
 Não era uma promessa de que nunca mais faria uma escolha ruim. Era uma promessa de que tentaria não transformar os amigos em espectadores das consequências.
+
+### O que um silêncio significa
+
+Na manhã seguinte, Issei chegou à escola mais cedo do que de costume. Encontrou Kiba perto do corredor dos clubes, carregando uma pilha de folhas para a professora responsável pelas atividades extracurriculares.
+
+**Issei:**
+
+— Você tem um minuto?
+
+Kiba olhou o rosto dele, depois as folhas.
+
+**Kiba:**
+
+— Tenho. Mas preciso entregar isso primeiro.
+
+Issei foi junto. Esperaram a professora conferir a lista de presença de um clube, responder a uma pergunta sobre o ginásio e devolver duas folhas com anotações. Issei começou a ficar impaciente, mas não disse nada.
+
+Quando saíram da sala, Kiba parou junto à janela.
+
+**Kiba:**
+
+— Agora pode falar.
+
+Issei contou de novo o encontro com Riley. Desta vez, sem tentar fazê-lo parecer uma história engraçada. Contou também o que ouvira de Ddraig sobre os sinais desconhecidos.
+
+Kiba ouviu sem interromper.
+
+**Kiba:**
+
+— Você disse ontem que tinha ido apenas observar.
+
+**Issei:**
+
+— Eu sei. Só que ele percebeu. E depois eu fiquei pensando que, se fosse alguém fazendo isso comigo, eu também não gostaria.
+
+**Kiba:**
+
+— É um bom começo.
+
+Issei tirou o caderno da mochila e mostrou as anotações. Kiba leu a lista devagar. Não comentou as palavras “rei” nem “espadas” até chegar à última linha.
+
+**Kiba:**
+
+— Esta parte é diferente.
+
+**Issei:**
+
+— Qual?
+
+**Kiba:**
+
+— Você escreveu que o Ddraig reconheceu dois dragões. Não que existam somente dois. É importante não misturar essas coisas.
+
+Issei assentiu.
+
+**Issei:**
+
+— Tem outras duas presenças que ele não conseguiu identificar.
+
+**Kiba:**
+
+— Então é isso que vamos dizer.
+
+**Issei:**
+
+— Para a Buchou?
+
+**Kiba:**
+
+— Para ela. E para a Akeno. Nós não precisamos entregar uma conclusão pronta.
+
+A palavra “entregar” incomodou Issei por um segundo. Ele lembrava da expressão de Rias quando percebera que havia algo na cidade que não conseguia compreender. Não queria aumentar aquela preocupação.
+
+**Issei:**
+
+— Ela já está cansada.
+
+**Kiba:**
+
+— Eu sei. Mas esconder uma dúvida porque alguém está cansado também é decidir por essa pessoa.
+
+Issei ficou quieto. Nunca tinha pensado daquela maneira.
+
+Kiba devolveu o caderno.
+
+**Kiba:**
+
+— E, se você quiser conversar com Riley, vai precisar começar pedindo desculpas. Não perguntando onde ele mora ou o que está escondendo.
+
+**Issei:**
+
+— Acho que ele não vai querer conversar comigo.
+
+**Kiba:**
+
+— Pode ser. Isso também é uma resposta que você vai ter de respeitar.
+
+O sinal tocou. Kiba retomou o caminho para a sala. Issei ficou mais um instante junto à janela, vendo os estudantes passarem pelo pátio.
+
+Riley cruzou o portão com a mochila em um ombro. Não olhou na direção dele. Issei sentiu vontade de chamá-lo e decidiu não fazê-lo naquele momento. Pela primeira vez desde que começara a observar os transferidos, esperou porque aquela era uma escolha, não porque tinha perdido alguém de vista.
+
+### O fim da tarde na casa dos Hyoudou
+
+No fim do dia, Issei encontrou o pai consertando a dobradiça de um armário. A mãe preparava o jantar. Asia tinha espalhado livros sobre a mesa, satisfeita porque finalmente resolvera as frações.
+
+**Pai de Issei:**
+
+— Como foi a escola?
+
+**Issei:**
+
+— Estranha.
+
+**Pai de Issei:**
+
+— Tem dia que é.
+
+O pai apertou um parafuso, testou a porta e fez uma careta quando ela continuou torta.
+
+**Pai de Issei:**
+
+— Quer segurar aqui um segundo?
+
+Issei segurou a porta. O pai ajustou a dobradiça. Não fizeram nenhum discurso sobre confiança ou responsabilidade. Levaram alguns minutos até que o armário fechasse direito.
+
+**Pai de Issei:**
+
+— Pronto. Agora funciona.
+
+Issei soltou a porta e testou o resultado.
+
+**Issei:**
+
+— Por que não chamou alguém para arrumar?
+
+**Pai de Issei:**
+
+— Porque eu sabia o que estava errado. Só precisava de outra pessoa segurando a peça.
+
+Issei achou que a comparação era óbvia demais para comentar. Ainda assim, guardou-a consigo.
+
+Quando Rias telefonou perguntando se ele estaria disponível no dia seguinte, ele respondeu que sim. Depois acrescentou, antes de perder a coragem:
+
+**Issei:**
+
+— Buchou, eu tenho uma coisa para contar. Não é uma emergência. Só uma coisa que eu não entendi direito.
+
+Do outro lado da linha, Rias ficou um instante em silêncio.
+
+**Rias:**
+
+— Então nós vamos ouvir amanhã.
+
+Issei agradeceu. Desligou e sentou para jantar com a família. Era uma noite comum. Essa normalidade não resolvia o mistério dos alunos novos, mas lembrava por que ele não queria transformar tudo em uma briga.
 
 ### A 141
 
@@ -4118,6 +4350,166 @@ A Sona pôs os óculos de volta. Juntou as pastas. Guardou na sacola.
 **Rias:**
 
 — Eu sei.
+
+### O limite de uma suspeita
+
+Sona saiu do clube com a sacola de documentos apoiada contra o peito. Tsubaki a aguardava no corredor. Não perguntou imediatamente o que Rias havia dito. Conhecia a amiga o bastante para saber quando precisava primeiro caminhar em silêncio.
+
+Desceram juntas até o pátio. Já não havia estudantes correndo atrás da bola, mas alguém ainda ensaiava música em uma sala aberta. O som de um instrumento desafinado chegava e desaparecia com o vento.
+
+**Tsubaki:**
+
+— A conversa ajudou?
+
+**Sona:**
+
+— Ajudou a entender por que Rias está hesitando.
+
+**Tsubaki:**
+
+— E você?
+
+Sona ajustou os óculos.
+
+**Sona:**
+
+— Eu continuo sem gostar dos documentos.
+
+**Tsubaki:**
+
+— Isso não era uma resposta.
+
+Sona parou perto da escada.
+
+**Sona:**
+
+— Eu não quero que a escola vire uma disputa sobre quem encontrou primeiro uma irregularidade. Mas também não quero fingir que sessenta e oito matrículas aparecem do nada sem que ninguém precise explicar.
+
+Tsubaki apoiou a mão no corrimão.
+
+**Tsubaki:**
+
+— Então temos duas responsabilidades.
+
+**Sona:**
+
+— Sim. Com os alunos que já estão aqui e com os que acabaram de chegar.
+
+O número sessenta e oito parecia muito diferente quando era dito em voz alta. Não representava somente pastas. Representava pessoas que haviam sido chamadas à frente da classe, que precisavam encontrar salas e entender horários, que poderiam estar escondendo algo ou apenas tentando viver onde ainda não conheciam ninguém.
+
+**Tsubaki:**
+
+— Podemos pedir uma conversa com o responsável pelos intercambistas. Um convite formal. Sem acusação.
+
+**Sona:**
+
+— Se recusarem?
+
+**Tsubaki:**
+
+— Saberemos que recusaram. Nada além disso.
+
+Sona pensou um pouco.
+
+**Sona:**
+
+— Não vamos usar outros estudantes para descobrir coisas sobre eles. Nem fazer perguntas disfarçadas de amizade.
+
+Tsubaki concordou.
+
+**Sona:**
+
+— Podemos preparar as questões que qualquer escola faria. Responsáveis, necessidades dos alunos, adaptação. O restante fica fora da sala do conselho até termos um motivo real.
+
+**Tsubaki:**
+
+— Posso redigir o convite?
+
+**Sona:**
+
+— Pode. Eu reviso antes de enviar.
+
+Continuaram andando. Um estudante as cumprimentou de longe; Sona respondeu com a mesma formalidade de sempre. Só depois de ele passar percebeu que estava carregando a sacola de papéis com força demais. Afrouxou os dedos.
+
+**Sona:**
+
+— Rias estava certa numa coisa.
+
+**Tsubaki:**
+
+— Qual?
+
+**Sona:**
+
+— Se nós errarmos, os alunos vão sofrer primeiro.
+
+**Tsubaki:**
+
+— Então é bom que você esteja pensando neles antes de pensar em vencer a discussão.
+
+Sona não respondeu. Era uma das poucas ocasiões em que ficava satisfeita por sua vice-presidente não tentar concordar com tudo.
+
+### Uma proposta simples
+
+Na sala do conselho, Saji encontrou as duas discutindo a redação do convite. Havia uma folha em branco na mesa e uma xícara de chá esquecida perto do armário.
+
+**Saji:**
+
+— Vocês ainda estão aqui?
+
+**Sona:**
+
+— Estamos preparando uma reunião.
+
+Ele leu a primeira linha da folha.
+
+**Saji:**
+
+— “Solicitamos a presença do responsável pelos estudantes transferidos.” Parece sério.
+
+**Tsubaki:**
+
+— É sério.
+
+**Saji:**
+
+— Não seria melhor dizer que queremos conversar sobre a adaptação deles? Assim a pessoa sabe do que se trata.
+
+Sona olhou para ele.
+
+**Sona:**
+
+— Tem razão.
+
+Saji ficou surpreso com a rapidez da resposta.
+
+**Saji:**
+
+— Eu tenho?
+
+**Sona:**
+
+— Tem. Uma reunião precisa deixar claro o seu propósito.
+
+Tsubaki alterou a frase. Acrescentou que o conselho estudantil podia oferecer orientações sobre os clubes e as atividades da escola. Também perguntou se havia necessidades específicas que a administração ainda não conhecia.
+
+Quando terminou, leu o texto em voz alta. Não havia ameaças, nem suposições, nem perguntas impossíveis de responder. Havia um pedido de conversa.
+
+Sona assinou o documento e o deixou preparado para a secretaria.
+
+**Sona:**
+
+— Se houver um problema, começaremos por ouvir. Se não houver, teremos dado as boas-vindas como deveríamos ter feito.
+
+Saji recolheu a própria mochila.
+
+**Saji:**
+
+— Então espero que seja só uma reunião chata.
+
+**Tsubaki:**
+
+— Pela primeira vez, acho que todos nós esperamos isso.
 
 ### Gente que procura erro pequeno
 
