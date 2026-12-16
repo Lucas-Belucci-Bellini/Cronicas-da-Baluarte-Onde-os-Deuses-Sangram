@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 14.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 14.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1068,6 +1068,9 @@ flowchart TD
  INF20 --> SIM21[Simulador Infinity: treino de Konomi caps 17-18]
  MATO21 --> DORM21[Dormitorio Yuuki: ataque Shikoku cap 20]
  MATO21 --> ARENA21[Arenas de simulacao e treino Yuuki caps 21-22]
+ MATO21 --> EXCL21[Zona de Exclusao: encontro Slayer-Yakumo caps 22-24]
+ U1021 --> REUN21[Reuniao de chefes das dez unidades caps 25-28]
+ MATO21 --> ARQB21[Arquivos Baluarte citados por Yakumo e Ren; autenticidade pendente]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1100,7 +1103,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.0
+## 14. Diagrama de comando das equipes — versão 14.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1920,6 +1923,10 @@ flowchart TD
  B --- YUUK21[Yuuki Wakura: Slayer anuncia soldado Baluarte cap 21; formalizacao pendente]
  YUUK21 --- TRE21[Price, Ghost, Kerry: instrutores circunstanciais cap 21]
  MATOORG21 --- YSA21[Yakumo Sauno: chegada da Unidade 5 cap 21; identidade com Ezo pendente]
+ YSA21 --- EX21[Yakumo desafia Slayer e solicita treino; filiacao nao alterada]
+ KY21 --- PRO21[Kyouka propoe ignorar ordens de Toquio sem aval Baluarte cap 25]
+ REN21 --- VOT21[Ren planeja anuncio de soberania apos cinco dias; nao consumado]
+ YUUK21 --- KR21[Kratos ou Katros: instrutor cap 24-26; grafia divergente]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2886,3 +2893,12 @@ Fendas infernais surgem em Mato; não confundir invasores com Shuukis ou Deuses 
 Slayer anuncia Yuuki como soldado Baluarte cap 21 e encarrega Price, Ghost, Kerry de treiná-lo; anúncio e treinamento confirmados, vínculo administrativo, equipe e patente ainda não documentados. **A21-15:** Price/Ghost são apresentados como veteranos Bravo e Quebec de modo agrupado, impossível distribuir indivíduos às equipes por esta frase; manter associações anteriores em paralelo. Kerry tem função de instrutor, sem chefia nomeada. **A21-16:** Yakumo Sauno chega com Unidade 5 cap 21, enquanto Yakumo Ezo era comandante da 5ª; identidade, apelido ou duplicação pendente. **A21-17:** treino de Yuuki usa riscos extremos, não modelo para reconstrução/exposição. **A21-18:** convite de Slayer à Tatara para treinamento é seguido por equipamento pronto e curso rápido; certificação técnica além da cena não demonstrada.
 
 **Vozes:** Chief engenheiro pragmático, Nagumo confiante, Konomi aprende cautela, Shushu mistura proteção e embaraço, Tenka intervém com humor, Yuuki tenta autonomia. **Evento:** oficina histórica de simulação e logística do QG; mostrar aprendizagem de Konomi/Yuuki e o risco ético dos métodos sem reproduzi-los. Diagramas 14.7/14.0. Arco 21: 840/1929; 20/25 completos. **Retomada exata: linha 841.**
+
+
+### Passagem 5 — linhas 841–1080, fim cap 22 e capítulos 23–28 (parcial)
+
+Kyouka e Shushu contestam treino de Yuuki; Kratos impede a intervenção. **A21-19:** autoridade sobre Yuuki é disputada, anúncio unilateral de Slayer não resolve sua posição perante unidade de Kyouka. Yakumo Sauno desafia Slayer na Zona de Exclusão e depois solicita ensinamento; pedido não é matrícula/adesão. Cap 24 Tenka a chama subordinada em quartel da 5ª; Yakumo Ezo continua apresentada como comandante da 5ª cap 27, favorecendo distinção de pessoas, mas texto usa “Yakumo” para ambas sem esclarecimento em várias cenas. Relato de Yakumo sobre “Causalidade Constante” vem de arquivos que ela diz terem vazado, origem/autenticidade não demonstradas; cap 27 Konomi/Bell/Yakumo Ezo apresentam análise de registros, e Ren afirma natureza metafísica de Slayer. Catalogar como **crença/interpretação das personagens**, não fato cosmológico demonstrado.
+
+Kyouka propõe a Ren ignorar futuras ordens de Tóquio sem crivo da Baluarte; Ren **planeja** anúncio de soberania após cinco dias e condiciona decisão à observação. Até linha 1080 anúncio não ocorreu. Tenka descreve Terra Oca como mil vezes maior e com Japão/Tóquio internos: testemunho dela, dimensões ainda pendentes. **A21-20:** cap 26 muda grafia Kratos para Katros, sem indicar personagem novo; manter variante textual e não criar membro. **A21-21:** Ren marca reunião em cinco dias cap 25, Slayer dá prazo dez dias para treino cap 26, cap 27 já reúne todas as chefes; cronologia da reunião e preparo não explicada. **A21-22:** cap 27 diz todas presentes, mas menciona cadeira vazia de Kyouka (1048).
+
+**Vozes e consequências:** Tenka preocupa-se com segurança mental de Yuuki, Kyouka defende vínculo com ele, Ren calcula ruptura política, Fubuki protege interesses da família, Yakumo reavalia orgulho, Yuuki busca autonomia mas treinamento descrito é coercitivo e arriscado. **Evento:** exposição de debates políticos com distinção entre proposta e mudança efetiva; cultura das unidades, arquivo histórico com etiqueta de alegação e acompanhamento ético do treino. Diagramas 14.8/14.1. Arco 21 1080/1929, 20/25 completos. **Retomada exata: linha 1081.**
