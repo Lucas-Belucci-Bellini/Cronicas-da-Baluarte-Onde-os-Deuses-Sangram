@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10283772,
-      "linhas": 209878,
-      "sha256": "ed155e946427c98f9fa8b7d336c838cad8d650e9710f0ceb4745d79bff9b500c",
+      "bytes": 10285704,
+      "linhas": 209930,
+      "sha256": "cbdd2ebe40ea5e79e82d90f52c0e703cba0df8b44c31e177213a604ab83d5753",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1847280,
-          "linhas": 61827,
+          "bytes": 1849212,
+          "linhas": 61879,
           "linha_inicial": 148052,
-          "sha256": "51945117e31596cc753598aee4e9bb54c24252df68e086452f754eba20c0ee42",
+          "sha256": "e3188f2ca675788b1758ba43c4615340a9fc5af3543acb96cc038f34a1640d61",
           "extra": false,
           "capitulos": [
             {
@@ -7987,19 +7987,19 @@
             {
               "t": "Capítulo 24 — A tripulação",
               "n": "24",
-              "p": 3501,
+              "p": 3649,
               "x": false
             },
             {
               "t": "Capítulo 25 — Primeiro voo",
               "n": "25",
-              "p": 3456,
+              "p": 3534,
               "x": false
             },
             {
               "t": "Capítulo 26 — Um sinal que não devia estar ali",
               "n": "26",
-              "p": 3274,
+              "p": 3373,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T11:07:57.779Z",
+    "quando": "2026-12-16T11:10:42.386Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10283772,
-        "sha256": "ed155e946427c98f9fa8b7d336c838cad8d650e9710f0ceb4745d79bff9b500c",
+        "bytes": 10285704,
+        "sha256": "cbdd2ebe40ea5e79e82d90f52c0e703cba0df8b44c31e177213a604ab83d5753",
         "partes": 26
       },
       {
