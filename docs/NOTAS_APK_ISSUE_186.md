@@ -2,6 +2,8 @@
 
 Estado: investigação inicial. A versão Android será integrada depois da revisão do site e dos arcos até o 25. Este documento não atesta build, instalação nem publicação.
 
+Atualização do autor: a publicação do APK foi autorizada **depois** da reescrita de todos os capítulos do arco 26 e da conferência do resultado. A reescrita começou localmente pelos capítulos 6–7, mas os 90 capítulos ainda não estão concluídos. Não disparar o workflow nem marcar a issue como entregue antes disso. O pedido atual de lançamento definitivo substitui a exigência anterior de aprovação adicional para transformar o rascunho em release final; continuam necessárias a compilação, assinatura, validações e versão compatível.
+
 ## Arquitetura conferida
 
 - Projeto Android nativo em Java/Gradle (`android/`), aplicativo `com.baluarte.biblioteca`.
@@ -18,4 +20,4 @@ Estado: investigação inicial. A versão Android será integrada depois da revi
 4. Validar em emulador/dispositivo, incluindo atualização sobre a versão anterior e modo offline. No ambiente local atual, SDK Android e `adb` não foram encontrados; usar CI para compilar e registrar qualquer validação física ausente.
 5. Gerar SHA-256, notas, PR e release em rascunho. Não publicar release definitiva antes da aprovação prevista na issue.
 
-Segredos e arquivos de assinatura não devem entrar em logs, relatórios nem commits novos. A única edição narrativa desta branch é a correção visual autorizada no arco 19; os demais arcos originais permanecem intactos.
+Segredos e arquivos de assinatura não devem entrar em logs, relatórios nem commits novos. Além da correção visual autorizada no arco 19, esta branch agora contém a reescrita inicial dos capítulos 6–7 do arco 26, também autorizada pelo autor. O restante da reescrita e a publicação estão pendentes.
