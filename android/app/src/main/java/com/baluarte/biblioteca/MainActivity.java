@@ -39,7 +39,8 @@ import java.util.Map;
  */
 public class MainActivity extends Activity {
 
-    private static final String HOST = Uri.parse(BuildConfig.SITE).getHost();
+    private static final String LOCAL = "https://biblioteca.baluarte.local/";
+    private static final String HOST = Uri.parse(LOCAL).getHost();
     private static final String APK = "https://github.com/" + BuildConfig.REPO + "/releases/latest/download/biblioteca-baluarte.apk";
 
     // Leitor opcional do Arco 26, nunca a tela inicial.
@@ -70,7 +71,7 @@ public class MainActivity extends Activity {
             ServiceWorkerController.getInstance().setServiceWorkerClient(new ServiceWorkerClient() {
                 @Override
                 public WebResourceResponse shouldInterceptRequest(WebResourceRequest request) {
-                    return respostaGitHub(request.getUrl());
+                    return respostaLocal(request.getUrl());
                 }
             });
         }
@@ -79,7 +80,7 @@ public class MainActivity extends Activity {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
                 Uri uri = req.getUrl();
-                WebResourceResponse atualizado = respostaGitHub(uri);
+                WebResourceResponse atualizado = respostaLocal(uri);
                 if (atualizado != null) return atualizado;
                 if ("baluarte.local".equals(uri.getHost()) && "/arco26".equals(uri.getPath())) {
                     return paginaLeitor();
@@ -110,8 +111,8 @@ public class MainActivity extends Activity {
     /** Abre a biblioteca completa por padrao; links externos do site mantem seu destino. */
     private String enderecoInicial(Intent i) {
         Uri u = i != null ? i.getData() : null;
-        if (u != null && HOST.equals(u.getHost())) return u.toString();
-        return BuildConfig.SITE;
+        if (u != null && (HOST.equals(u.getHost()) || Uri.parse(BuildConfig.SITE).getHost().equals(u.getHost()))) return LOCAL + (u.getEncodedFragment() == null ? "" : "#" + u.getEncodedFragment());
+        return LOCAL;
     }
 
     @Override
@@ -146,6 +147,32 @@ public class MainActivity extends Activity {
      * buscadas da main; os índices regenerados pelo GitHub Actions vêm de app-data.
      * Para arquivos indisponíveis, devolve null e preserva a versão do site.
      */
+    private WebResourceResponse respostaLocal(Uri uri) {
+        if (!"https".equals(uri.getScheme()) || !HOST.equals(uri.getHost())) return null;
+        String path = uri.getPath();
+        if (path == null || path.equals("/")) path = "/index.html";
+        if (path.contains("..") || path.contains("\\")) return new WebResourceResponse("text/plain", "UTF-8", 403, "Forbidden", new HashMap<>(), new ByteArrayInputStream(new byte[0]));
+        WebResourceResponse live = respostaGitHub(uri);
+        if (live != null) return live;
+        String mime = "application/octet-stream";
+        if (path.endsWith(".html")) mime = "text/html";
+        else if (path.endsWith(".js")) mime = "application/javascript";
+        else if (path.endsWith(".css")) mime = "text/css";
+        else if (path.endsWith(".json") || path.endsWith(".webmanifest")) mime = "application/json";
+        else if (path.endsWith(".md")) mime = "text/markdown";
+        else if (path.endsWith(".wasm")) mime = "application/wasm";
+        else if (path.endsWith(".svg")) mime = "image/svg+xml";
+        else if (path.endsWith(".png")) mime = "image/png";
+        else if (path.endsWith(".webp")) mime = "image/webp";
+        else if (path.endsWith(".jpg") || path.endsWith(".jpeg")) mime = "image/jpeg";
+        else if (path.endsWith(".gif")) mime = "image/gif";
+        try {
+            return new WebResourceResponse(mime, "UTF-8", getAssets().open("biblioteca" + path));
+        } catch (Exception e) {
+            return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found", new HashMap<>(), new ByteArrayInputStream(new byte[0]));
+        }
+    }
+
     private WebResourceResponse respostaGitHub(Uri pedido) {
         if (!"https".equals(pedido.getScheme()) || !HOST.equals(pedido.getHost())) return null;
         String caminho = pedido.getEncodedPath();
