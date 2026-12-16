@@ -1185,6 +1185,12 @@ flowchart TD
  A26C10E14 --> A26KENDO16[Cap 10: Kiba e Erika cooperam no dojo e evitam novo duelo]
  A26C11K14 --> A26RESP16[Cap 11: Koneko relata a Rias; hipoteses separadas de observacoes]
  A26RESP16 -.-> A26JIN14
+ A26K013 --> A26ELLIE17[Cap 12: Asia e Ellie constroem amizade no parquinho]
+ A26ELLIE17 -.-> A26ALICE17[Alice e Reynolds: protecao familiar sem instrumentalizar Ellie]
+ A26K013 --> A26GASPER17[Cap 13: Gasper ve contorno incerto e sofre intervencao digital de V]
+ A26GASPER17 --> A26PEND17[Pendrive desconectado: conteudo ainda nao revelado]
+ A26K013 --> A26DANTE17[Cap 14: Dante chama Issei para contrato e entrega moeda de procedencia incerta]
+ A26DANTE17 -.-> A26MOEDA17[Moeda de Dicathen segundo Price: sem identificacao independente do clube]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -2179,6 +2185,12 @@ flowchart TD
  A26AZ14 --- A26LIM16[Azazel reconhece limites da propria investigacao]
  A26RI13 --- A26KIB16[Kiba: contato escolar com Erika sem comando da Baluarte]
  A26KON14 -.-> A26JIN14C
+ A26RI13 --- A26ASIA17[Asia: autonomia de ajudar crianca Ellie]
+ A26ASIA17 -.-> A26FAM17[Familia de Ellie: Alice e Reynolds decidem condicoes do encontro]
+ A26CO13 --- A26V17[V: protecao dos registros; Price exige limites na intervencao digital]
+ A26V17 -.-> A26GASP17[Gasper: membro do clube de Rias; nao subordinado a Baluarte]
+ A26CO13 --- A26DAN17[Dante: contrato individual com Issei; responsabilidade perante Price]
+ A26DAN17 -.-> A26RGC17[Rias: autoridade territorial e sobre contratos de seu clube]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3875,3 +3887,13 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Validação estrutural:** 90 títulos e 90 marcadores de encerramento do Arco 26 preservados, sem alteração nos arquivos dos arcos 1–25 nesta passagem. Contagens são estimativas de tokens separados por espaços, inclusive marcação Markdown, e não substituem aferição editorial de palavras corridas.
 - **Diagramas cumulativos:** as novas relações Azazel–Price, Sona–Price, Kiba–Erika, Koneko–Jin-Woo e Rias–Issei são extensões de relacionamentos já conhecidos. Registrar os novos fatos sem alterar a hierarquia do comando; não classificar Jin-Woo como subordinado a Rias, nem Price como membro do conselho escolar. Evolução editorial no Arco 26: mestre v15.30, comando v14.33. Não substituir versões históricas.
 - **Pendência:** a reconstrução completa dos 90 capítulos permanece em andamento; esta passagem confirma somente o lote 9–11.
+
+
+### Passagem 17 — consolidação narrativa dos capítulos 12–14 (16/12/2026)
+
+- **Cap. 12 — A Asia e a Ellie:** 3.223 palavras estimadas (16,12 min a 200 palavras/min). Preservado o encontro espontâneo no parquinho, a cura e a reação amigável de Ellie. Desenvolvida a conversa de Asia com Issei e Rias, a decisão de Alice sobre acompanhamento e o desenho preparado por Ellie. Os adultos não transformam a amizade em instrumento de vigilância.
+- **Cap. 13 — O computador do Gasper:** 3.158 palavras (15,79 min). A descoberta continua provisória: a fotografia revela um contorno que pode sugerir nave, mas Gasper não tem prova pública. V reconhece que sua intervenção assustou o estudante, Price exige limites e Gasper recupera gradualmente a confiança. O pendrive vermelho permanece desconectado, preservado e sem revelação prematura.
+- **Cap. 14 — Um contrato com o Dante:** 3.177 palavras (15,89 min). A interação contratual de Issei e Dante mantém o tom cotidiano do sundae e o mistério da pequena casa. Issei informa Rias sobre o que observou e entrega o pagamento para exame; clube não comprova a origem da moeda, embora Price a identifique na própria conversa como de Dicathen. Preservada autonomia dos dois núcleos, sem compromisso de comando entre eles.
+- **Estrutura:** 90 capítulos e 90 marcadores do Arco 26 preservados. Arquivos narrativos dos arcos 1–25 não foram alterados por este lote. Contagem aproximada inclui marcação Markdown; revisão estilística integral ainda não concluída.
+- **Diagramas cumulativos:** acrescentadas conexões efetivamente narradas. Mestre v15.31; comando v14.34, sem equiparar laços sociais a subordinação. O original histórico dos diagramas permanece no planejamento.
+- **Pendências de continuidade:** harmonizar as datas no início do cap. 13 e a expressão «segunda-feira» após o contrato de terça no cap. 14; checar consequências da moeda e do pendrive antes de reescritas futuras. O próximo lote cobre 15–17.
