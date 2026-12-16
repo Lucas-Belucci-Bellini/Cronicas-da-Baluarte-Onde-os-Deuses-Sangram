@@ -4058,3 +4058,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 44 — A casa Gremory:** 3.486 palavras (17,43 min). Rias cobra a exclusão das fotos privadas da BRAVO e o controle de acesso aos registros restantes; Slayer assume responsabilidade pela vigilância. Na conversa noturna com Sirzechs, a travessia é descrita como trabalho conjunto entre guia, Shockwave e nave, com parte do mecanismo ainda por explicar.
 - **Continuidade:** o retorno de informação a Sona fica explícito; a decisão sobre registros pessoais nasce do pedido de Rias no capítulo 37. O Submundo de Sirzechs permanece distinto do inferno conhecido pelo Slayer. 90 títulos e 90 marcadores de fim preservados, sem alteração dos arcos 1–25.
 - **Diagramas cumulativos:** mestre v15.41 e comando v14.44, registrando cooperação e responsabilidade sem transferir a autoridade territorial da família Gremory. Próximo lote: capítulos 45–47.
+
+
+### Passagem 28 — visita dos Maous e treinos, capítulos 45–47 (16/12/2026)
+
+- **Capítulo 45 — Os Maous:** 3.517 palavras estimadas (17,59 min a 200 palavras/min). Mantida a mesa aberta, onde Slayer, Price, Rias e os visitantes discutem comando e confiança. Serafall pergunta por Sona; Deadpool e Price explicam que a notícia da chegada foi enviada e oferecem um canal privado. Removida uma repetição de gesto no encerramento.
+- **Capítulo 46 — O treino com o Tannin:** 3.401 palavras (17,01 min). Preservados a decisão de Issei de treinar, os limites acordados com Slayer e o conselho de Arthur. O encontro noturno de Sirzechs com Tannin foi situado após o segundo dia de treino, em concordância com a cena anterior.
+- **Capítulo 47 — A irmã da Koneko:** 3.327 palavras (16,64 min). Removido um subtítulo duplicado e vazio. Mantidas a escolha de Koneko sobre senjutsu, a responsabilidade de Azazel, o aviso de Jin-Woo e a terceira conversa de Sirzechs com Slayer sobre a travessia.
+- **Estrutura:** 90 títulos e 90 marcadores finais preservados; os arquivos narrativos dos arcos 1–25 não foram alterados. As durações são estimativas por divisão em 200 palavras/minuto, com marcação Markdown incluída.
+- **Diagramas cumulativos:** mestre v15.42 e comando v14.45, sem transformar visita, acolhimento ou treino em subordinação. Próximo lote: capítulos 48–50.
