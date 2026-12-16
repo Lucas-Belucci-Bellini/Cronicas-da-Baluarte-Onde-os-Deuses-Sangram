@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 9.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 9.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -350,7 +350,14 @@ flowchart TD
  PORT13 --- TO6
  TO6 --> PAL13[Palácio tecnológico real cap 55]
  PAL13 --> MED13[Ala médica]
- BRUNE13 --- UNI13[União Brune e Zhcted anunciada cap 54; administração pendente]
+ BRUNE13 --- UNI13[Império unificado confirmado cap 56; administração detalhada pendente]
+ UNI13 --> ZHP13[Zhcted: província]
+ UNI13 --> BRP13[Brune: província]
+ UNI13 --- PAL13
+ PAL13 --> EDU13[Educação científica, histórica e mágica ficcional]
+ PAL13 --> PAT13[Pátio antigravitacional]
+ PAL13 --- OCE13[Oceano interno: Godzilla observado]
+ PAL13 --- PLA13[Planícies: Kong observado]
  ARTE13 --- INC13[Incêndio da capital relatado por Mashas cap 45]
  SAINT13 --> DUR13[Durandal: reconhecimento ficcional da herdeira cap 46]
  SAINT13 --> ENTR13[Entradas: praça central, templo de Mosha, cemitério]
@@ -808,7 +815,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 8.9
+## 14. Diagrama de comando das equipes — versão 9.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1221,7 +1228,11 @@ flowchart TD
  ECHO11 --- ENGE13[Engenheiro não nomeado no projeto orbital cap 17]
  EXT13 --- REG13[Regin Estelle: Rainha de Brune coroada cap 50]
  REG13 --- FAR13[Faron: soberano anterior; recuperação médica cap 50]
- TIG13 --- LUM13[Cavaleiro de Lumiere: conselheiro e aliado militar cap 49]
+ TIG13 --- LUM13[Cavaleiro de Lumiere cap 49; Rei Único cap 56]
+ TIG13 --- DIN13[Dinastia Vorn: Vachell e demais herdeiros]
+ DIN13 --- CHIEF9
+ DIN13 --- VEGED13[VEGA: educação científica]
+ TIG13 --- REG13
  REG13 --- LIM13[Lim e Titta: apoio à comitiva cap 51]
  EXT13 --- PAY13[Paylor Sakaki: médico cap 55]
  EXT13 --- ECH13[Equipe ECHO: presença aérea cerimonial; liderança não identificada]
@@ -1786,3 +1797,7 @@ Caps 45–48 e início do 49. Mashas Rodant, administrador veterano, informa inc
 ### Arco 13 — continuação (linhas 1381–1560)
 
 Final cap 49, caps 50–54 e início 55. Ganelon removido após julgamento proclamado por Regin; detalhes jurídicos pendentes. Faron concede a Tigre título Cavaleiro de Lumiere, Regin nomeia-o conselheiro e aliado militar. Mari Kurokawa explicitamente sargento e médica Delta. Faron recuperado pela medicina ficcional Delta cap 50, solicita que Slayer coroe Regin; coroação confirmada. Titus lidera Ultramarines presentes; ECHO participa da cerimônia aérea, comandante não identificado neste trecho. Chief usa humor seco, Kratos reage discretamente, Slayer mantém formalidade. Expressão Imperador (Titus) no cap 50 é ambígua e não comprova identidade ou mudança de patente. Cap 51 Artesium permanece capital administrativa e cerimonial; Alsace residência oficial e QG de defesa, Charlie restaura infraestrutura e mansão. Eleonora Viltaria, Ludmila Lourie, Sofya Obertas, Elizaveta Fomina e Olga Tamm nomeadas; texto menciona sete Vanadis mas não nomeia sete nesta passagem. Lim e Titta apoiam comitiva, Titta reaparece sem explicação explícita do resgate. Vorn declara união Brune/Zhcted cap 54, estrutura constitucional e reconhecimento externo pendentes; título Rei de facto e tratamento Comandante não estabelecem comando permanente das equipes Baluarte. Portal Alsace fechado ao público cap 54. Quase um ano depois palácio tecnológico e ala médica na Terra Oca, Paylor Sakaki médico, Jin-Woo demonstra humor. Para evento: precedente de cerimônia intercultural, humor entre líderes, música e projeções históricas, exposições estáticas e participação voluntária; não presumir acesso público aos portais. Diagramas 9.6/8.9. Retomada arco 13 linha 1561. Originais e Vercel preservados.
+
+### Arco 13 — encerramento (linhas 1561–fim)
+
+Final cap 55 e cap 56; consulta 1741–1920 vazia. Fonte SHA 480e28e417dd922d78a197773e7410c3b5979541. Vachell Vorn, filho de Eleonora e Tigre, nomeado; filha de Ludmila sem nome, outros herdeiros mencionados. Cinco anos após fechamento do portal, Brune e Zhcted são províncias de império unificado; Tigre denominado Rei Único, família reside permanentemente no palácio da Terra Oca. Administração detalhada e atribuições formais das demais lideranças pendentes. VEGA ensina ciências, Chief atua como mentor; não inferir nova filiação institucional dos herdeiros. Kong e Godzilla autônomos, convivência descrita com respeito. Portal de Alsace continua restrito, ingresso mediante convite da coroa segundo narrativa; não generalizar a todos os portais. Cronologia: quase um ano até cap 55, cinco anos desde fechamento no cap 56, Vachell descrito com cinco anos; intervalo aproximado a esclarecer. Aparência do cabelo de Vachell descrita diferentemente nos caps 55 e 56; preservar divergência. Tigre valoriza respeito e educação; Chief demonstra proximidade familiar, Jin-Woo humor. Para evento: atividades educativas adequadas à idade, exposições científicas e culturais, representação voluntária do império e respeito à privacidade familiar; não presumir acesso ao palácio. Diagramas 9.7/9.0. Arco 13 concluído, 56 capítulos; progresso 13/25 (52%). Próximo arco 14, linha 1. Originais, main e Vercel preservados.
