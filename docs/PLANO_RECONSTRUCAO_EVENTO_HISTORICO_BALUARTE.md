@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1110,6 +1110,9 @@ flowchart TD
  TEMP23 --> RACE23[Corrida Rokuro / cavaleiros em via protegida caps 18-19]
  TEMP23 --- LUBTR23[Trégua com Lubelius apos crise dos Luminarios caps 26-28]
  JURA23 --> FEST23[Festival de Fundacao e voo inaugural: planejados cap 29]
+ TEMP23 --> INGR23[Ingrassia: visita Shuna/Yoshida e negocios Rimuru caps 33-40]
+ TEMP23 --> ARENA23[Arena de 50 mil: proposta para festival cap 38]
+ DREAD23 --> VELREST23[Restaurante Veldora: intencao futura cap 40]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1142,7 +1145,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.11
+## 14. Diagrama de comando das equipes — versão 14.12
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2016,6 +2019,10 @@ flowchart TD
  B --- JUL23[JULIET: sargento transporta Hinata e cavaleiros caps 22-23]
  HIN23 --> LIT23[Litus: missao de observacao e relato]
  HIN23 --- LUM23[Luminous: lider divina de Lubelius; tregua cap 28]
+ B --- ANN23[Annette: chama Slayer de pai; amiga de Milim]
+ RIM23 --> YOS23[Yoshida: aceita ir a Tempest apos desafio culinario]
+ RIM23 --> MJ23[Mjollmile: aceita cargo de marketing e financas cap 40]
+ RIM23 --> SHU23[Shuna: diplomata e aprendiz de confeitaria]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3099,3 +3106,10 @@ Rimuru diz que precisa consultar seu povo antes de aceitar o convite de integrar
 Cap 20 aparece duas vezes: título principal em 786 e subtítulo `### Capítulo 20` em 822, com segunda versão do relatório/conselho. **A23-13:** não contar como capítulo 21 separado; escolher uma versão ou integrar sem repetição na futura revisão. Hinata parte com Litus, Baco, Fritz e Arnaud; em Blumund vê comboio Baluarte e pede carona. Sargento da **JULIET** autoriza transporte mediante guarda das armas, devolvidas ao desembarque. Na viagem, ele e outros soldados contam sobre família e colônia Nova Ágata, dando **voz civil e pessoal** à Baluarte. A conversa altera a impressão de Hinata. Lenka/Iroha da **QUEBEC** detêm avanço de Leonard cap 25; Rimuru e Hinata pedem pausa e Slayer manda baixar armas. **A23-14:** cap 25 conclui desescalada, cap 26 abre dizendo que QUEBEC ainda mantinha armas apontadas; definir postura após ordem.
 
 Três Luminários atacam e Slayer protege inclusive soldados de Lubelius cap 26; Luminous chega, conversa com Rimuru/Slayer e aceita trégua para examinar a situação caps 27–28. **A23-15:** cap 28 afirma “trégua formal”, mas apresenta aceitação verbal de visita/festival, sem pacto escrito ou relação permanente. Cap 29 banquete aproxima Hinata, Fritz, Benimaru, Lindow e Annette; Annette chama Slayer de pai, relação apresentada pela cena, sem explicação de origem aqui. **A23-16:** cap 29 menciona Festival de Fundação e voo inaugural planejado; até linha 1230 a nave ainda não decolou. **Vozes:** Veldora e Rokuro trazem humor e desafio; Hinata tem ceticismo e apego a elementos de sua antiga cultura; soldados JULIET têm família, interesses e amizade; Luminous e Slayer discutem responsabilidade de liderança. Slayer fala menos que os mediadores em vários encontros, mas protege ambos os lados e desescala quando solicitado. **Evento:** corrida em circuito delimitado com decisão dos moradores, oficinas e culinária, espaço para relatos de soldados e família, encontro diplomático sem confundir trégua com aliança. Diagramas 15.8/14.11. Arco 23: 1230/3168; 22/25 completos. **Retomada exata: linha 1231.**
+
+
+### Passagem 4 — linhas 1231–1640, capítulos 30–40 (parcial)
+
+Slayer explica relação de cuidado com Annette e origem ligada ao Projeto Aegis caps 30–32; Annette faz amizade com Milim. **A23-17:** cap 30 descreve Annette como quase incapaz de controlar fome, cap 32 Slayer afirma que ela regula bem; reconciliar condição e agência dela, sem reduzi-la a arma. Festival de Tempest ganha comida, corrida e demonstração da Dreadnought. Shuna busca aprendizado com Yoshida em Ingrassia; vence desafio de confeitaria e ele aceita mudar-se para Tempest caps 33–35. **A23-18:** cap 34 soldados da Baluarte enviam agressores por portal a um ambiente mortal sem processo, enquanto cap 35 trata mudança da confeitaria como sucesso; representar como abuso/questão ética em reescrita, não método normativo da instituição. Slayer vai explorar Ingrassia e comenta semelhança com Argent D'Nur, oportunidade rara de fala pessoal além de comando cap 35.
+
+Escolta de Shuna/Rimuru começa com 12 soldados, dois M-ATV e um Abrams; cap 35 adiciona 36 soldados, seis M-ATV e três Abrams para Yoshida. Cap 36 chama “36 soldados em prontidão” e também mantém 12 originais; **A23-19:** distinguir força adicionada de total no local. Rimuru convida Mjöllmile para marketing/finanças de Tempest e ele aceita cap 40; cargo de Tempest, não cargo Baluarte. Arena de 50 mil, transporte de convidados, turismo e restaurante de Veldora na Dreadnought são **projetos/anúncios** caps 38–40, não instalações já inauguradas. Voo inaugural continua planejado para festival cap 39. **A23-20:** cap 39 diz nave capaz de escolher data de chegada, capacidade alegada por Rimuru, sem demonstração. **Vozes:** Shuna, Yoshida e Mjöllmile têm objetivos próprios; humor de Veldora e Rimuru atravessa logística; Slayer mostra curiosidade por Ingrassia e fala de Annette. **Evento:** confeitaria, culinária e turismo como parte da personalidade Baluarte; proporcionar cena aos personagens civis e questionar uso excessivo de blindados na cidade. Diagramas 15.9/14.12. Arco 23: 1640/3168; 22/25 completos. **Retomada exata: linha 1641.**
