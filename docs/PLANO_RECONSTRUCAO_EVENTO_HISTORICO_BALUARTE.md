@@ -3798,3 +3798,7 @@ Cap. 3: complemento sobre comunidade, 2950→3040 palavras estimadas (15,2 min).
 
 ### Passagem 7 — capítulos 4–5 (#187)
 Cap. 4: A mesa do clube, distinção entre observação e suposição, 2720→2971 palavras preliminares (14,86 min). Cap. 5: Uma tarde sem títulos e O dia que Ellie queria contar, desenvolvendo convivência de Kezess e Price, autonomia de Ellie e escuta de Alice; 2269→2941 palavras (14,71 min). Ambos ainda ligeiramente abaixo da meta. Commit b9422e47e3b3d4264c6b2b5b8d7fb4b24cd71ae1. 90 títulos preservados. Revisar contradição térreo/andar superior da cozinha e contagem do elenco antes da validação; diagramas inalterados. Próximo: consolidar capítulos 4–5 e avançar ao 6.
+
+
+### Passagem 8 — auditoria dracônica (#187)
+Cap. 6 afirma dois dragões percebidos claramente, talvez mais. A descrição do rei sugere Kezess, mas a seção A Sylvie identifica o rei como Kamish. Arco 24 confirma Kamish como sombra de Jin-Woo e mais de cem milhões de dragões armazenados na sombra do Monarca. Não confundir quantidade percebida com população real. Proposta editorial sujeita à confirmação: distinguir presenças vivas (Kezess, Sylvie), sombras recolhidas e manifestadas (Kamish e demais), e a assinatura do dragão do Slayer, cuja identidade e condição precisam ser verificadas nos arcos anteriores. Ddraig pode perceber ecos sem classificá-los; não estabelecer imunidade automática por poder. Revisar também capítulo 16 (Albion) e revelações posteriores. Nenhuma alteração narrativa nesta passagem; preservar arcos 1–25 e diagramas até resolver a regra.
