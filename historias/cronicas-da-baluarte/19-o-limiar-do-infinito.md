@@ -1132,7 +1132,7 @@ Ele viu visões de campos de batalha estelares, sentiu o peso de armaduras que a
 
 #### **O Rei do Cataclismo**
 
-Quando a câmara finalmente se abriu, uma névoa de resfriamento escapou, revelando a nova figura. Rokuro saiu de lá caminhando com uma calma que não possuía antes. Ele não usava mais a yukata de exorcista; a máquina o vestira com um traje de combate da Baluarte: uma base negra de polímero flexível sob uma **camada branca impecável**, adornada com **listras vermelhas vibrantes** que pareciam pulsar conforme seu batimento cardíaco.
+Quando a câmara finalmente se abriu, uma névoa de resfriamento escapou, revelando a nova figura. Rokuro saiu de lá caminhando com uma calma que não possuía antes. Ele não usava mais a yukata de exorcista; a máquina o vestira com a armadura de combate da Baluarte: placas **pretas e grafite** sobre uma base negra de polímero flexível, atravessadas por **luzes vermelhas** que pulsavam conforme seu batimento cardíaco. Um **capacete angular** acompanhava a armadura; Rokuro o segurava sob o braço, com o rosto ainda à mostra. Era seu equipamento de combate, quer ativasse ou não o poder do Rei do Cataclismo.
 
 Suas feições estavam mais aguçadas, o maxilar mais forte, e seu olhar carregava uma sabedoria ancestral que assustava quem o via.
 
@@ -1150,7 +1150,7 @@ Rokuro olhou para as próprias mãos, sentindo a energia fluindo perfeitamente, 
 
 — "Eu estou bem, Arima," — a voz de Rokuro agora era mais profunda, ressonante. — "Eu não perdi o controle. Pela primeira vez na vida... eu sinto que o controle é totalmente meu. O medo que eu sentia de mim mesmo? A máquina o apagou. Agora, eu sei exatamente o que sou e o que preciso fazer."
 
-Sae correu em direção a ele, sem hesitar diante da nova aparência. Rokuro a pegou no colo com uma facilidade absurda, o contraste entre a pequena menina e o guerreiro de branco e vermelho selando a cena.
+Sae correu em direção a ele, sem hesitar diante da nova aparência. Rokuro a pegou no colo com uma facilidade absurda, o contraste entre a pequena menina e o guerreiro de preto, grafite e vermelho selando a cena.
 
 ## **Capítulo 25: O Upgrade da Baluarte**
 
@@ -1166,7 +1166,7 @@ Benio olhou para as pernas brancas e prateadas, depois para o novo Rokuro. — "
 
 #### **A Transformação de Benio**
 
-O processo de Benio foi mais silencioso, focado em refinar a condutividade da impureza em seus membros. Quando a câmara se abriu, surgiu uma nova Benio Adashino. Ela agora tinha a estatura de uma modelo de elite, com o rosto mais maduro e expressivo. Seus cabelos estavam mais longos, e ela vestia um traje de combate da Baluarte semelhante ao de Rokuro, mas com detalhes em violeta e prata.
+O processo de Benio foi mais silencioso, focado em refinar a condutividade da impureza em seus membros. Quando a câmara se abriu, surgiu uma nova Benio Adashino. Ela agora tinha a estatura de uma modelo de elite, com o rosto mais maduro e expressivo. Seus cabelos estavam mais longos, e ela vestia seu próprio traje de combate da Baluarte: **base preta sob uma camada branca com capuz**. Ao erguer o capuz, a sombra ocultava seu rosto; naquele momento, ela o mantinha abaixado para olhar Rokuro.
 
 #### **O Disfarce e a Forma Real**
 
@@ -1176,19 +1176,21 @@ Ele então se virou para o rapaz. — "Rokuro, venha aqui. Deixe-me ver uma cois
 
 Rokuro se aproximou, sentindo a aura de comando do Slayer. — "O que foi?"
 
-— "Sua energia agora está fundida com a *Argent* da Baluarte," — explicou o Slayer, ajustando um comando no painel tático do pulso de Rokuro. — "Você pode manter essa forma de Rei do Cataclismo para sempre se quiser; ela é estável agora. Mas não é nada normal você andar na rua ou ir para a escola exalando essa pressão e com essas listras vermelhas pulsando. Tente retrair a assinatura de energia."
+— "Sua energia agora está fundida com a *Argent* da Baluarte," — explicou o Slayer, ajustando um comando no painel tático do pulso de Rokuro. — "Você pode manter essa forma de Rei do Cataclismo para sempre se quiser; ela é estável agora. Mas não é nada normal você andar na rua ou ir para a escola exalando essa pressão e com as luzes vermelhas pulsando. Tente retrair a assinatura de energia."
 
 #### **O Retorno à "Normalidade"**
 
-Sob a instrução do Slayer, Rokuro fechou os olhos. Ele sentiu o poder recuando para o seu núcleo, mas sem desaparecer. As listras vermelhas sumiram e sua aura se acalmou, embora ele continuasse com o corpo de 20 anos e 1,90m de altura.
+Sob a instrução do Slayer, Rokuro fechou os olhos. Ele sentiu o poder recuando para o seu núcleo, mas sem desaparecer. As luzes vermelhas da armadura se apagaram e sua aura se acalmou, embora ele continuasse com o corpo de 20 anos e 1,90m de altura. A armadura permanecia disponível mesmo sem aquela aura.
 
 — "Isso é melhor," — comentou Arima, voltando a respirar normalmente. — "Ainda vai ser difícil explicar como vocês envelheceram quatro anos em uma tarde, mas pelo menos vocês não parecem mais deuses prestes a explodir o planeta."
+
+Antes de voltarem à escola, Rokuro guardou a armadura e vestiu sua roupa civil: **base preta e sobretudo branco e preto de gola alta**. Benio trocou o traje de combate pelo uniforme escolar. Recolher a energia não exigia abandonar a armadura; apenas permitia circular sem chamar atenção para a aura.
 
 ## **Capítulo 26: O Rei e a Rainha no Pátio do Colégio**
 
 O portão da escola estava lotado. Alunos conversavam sobre as férias, mas o barulho cessou abruptamente quando dois vultos cruzaram a entrada.
 
-Rokuro caminhava com a postura de um veterano de guerra, seus **1,90m** de altura (uma evolução dos antigos 1,72m) e ombros largos dominando o espaço. Ao seu lado, Benio, agora com a aparência de uma jovem mulher de **20 anos** e cerca de **1,75m**, movia-se com uma confiança que fazia as outras garotas parecerem crianças.
+Rokuro caminhava com a postura de um veterano de guerra, seus **1,90m** de altura (uma evolução dos antigos 1,72m) e ombros largos dominando o espaço. O sobretudo branco e preto de gola alta cobria sua roupa de base preta; a armadura ficara guardada para as missões. Ao seu lado, Benio, agora com a aparência de uma jovem mulher de **20 anos** e cerca de **1,75m**, movia-se com uma confiança que fazia as outras garotas parecerem crianças.
 
 #### **O Arrependimento Amargo**
 
@@ -1497,7 +1499,7 @@ As cápsulas atingiram o solo com a força de meteoros, levantando uma cortina d
 
 #### **O Impacto das Estrelas Gêmeas**
 
-Rokuro saiu da cápsula primeiro. Seus **1,90m**, a armadura branca com listras vermelhas pulsando e a aura do Rei do Cataclismo fizeram Mayura e Seigen recuarem um passo por instinto. Logo atrás, Benio saiu com sua nova forma de 20 anos, desembainhando suas espadas que agora brilhavam com energia *Argent*.
+Rokuro saiu da cápsula primeiro. Seus **1,90m**, a armadura preta e grafite com luzes vermelhas pulsando sob o capacete angular e a aura do Rei do Cataclismo fizeram Mayura e Seigen recuarem um passo por instinto. Era a mesma armadura que podia usar sem ativar aquele poder. Logo atrás, Benio saiu com a base preta sob o traje branco; o capuz projetava sombra sobre seu rosto enquanto ela desembainhava as espadas, agora brilhando com energia *Argent*.
 
 Kamui parou de rir. Seus olhos brilharam de excitação pura. — "Vocês... cresceram," — sibilou o Basara. — "O que diabos a Baluarte fez com vocês? Vocês não parecem mais humanos."
 
@@ -2453,7 +2455,7 @@ Benio, que segurava o braço de Rokuro como se marcasse território, apenas deu 
 
 #### **A Continuação do Quadro**
 
-O professor entrou na sala logo em seguida, carregando seus materiais, mas parou abruptamente na porta. Ele olhou para Rokuro brilhando em branco e vermelho, olhou para Benio agarrada a ele, e finalmente viu **Kamui** sentado no fundo da sala, com os pés sobre a mesa e um olhar de "eu mando aqui".
+O professor entrou na sala logo em seguida, carregando seus materiais, mas parou abruptamente na porta. Ele olhou para a pele alva de Rokuro e as marcas vermelhas brilhando sob o uniforme escolar, olhou para Benio agarrada a ele, e finalmente viu **Kamui** sentado no fundo da sala, com os pés sobre a mesa e um olhar de "eu mando aqui".
 
 O professor suspirou, fechando o livro de chamada com um estalo. — "Certo... eu conheço essa atmosfera. Matemática não tem a menor chance contra o 'Rei do Cataclismo' hoje."
 
@@ -2511,7 +2513,7 @@ Kamui soltou uma risada seca, descendo da mesa e caminhando lentamente para pert
 
 #### **A Forma do Rei**
 
-Uma aluna, ajustando os óculos, levantou a mão logo em seguida: — "Kamui, você já conhecia essa forma do Rokuro? Como você lutou muito com ele, ele deve ter usado esse modo branco e vermelho várias vezes contra você, né?"
+Uma aluna, ajustando os óculos, levantou a mão logo em seguida: — "Kamui, você já conhecia essa forma do Rokuro? Como você lutou muito com ele, ele deve ter usado esse modo de pele alva e marcas vermelhas várias vezes contra você, né?"
 
 Kamui parou ao lado da cadeira de Rokuro, avaliando as linhas carmesim que pulsavam na pele do rapaz. — "Não. Na verdade, a primeira vez que vi essa forma completa foi hoje, quando voltamos para a escola. O Rokuro que eu conhecia era um moleque barulhento. Esse aqui..." — Kamui deu um tapa no ombro de Rokuro — "...está com vinte anos, muito mais alto e forte. Eu suspeitei que algo assim existia quando ele lutou contra o lixo do irmão da Benio tempos atrás, mas agora o poder é real."
 
@@ -2543,7 +2545,7 @@ Rokuro fez menção de se levantar, mas **Kamui** soltou um estalo com a língua
 
 Kamui apontou com o polegar para a janela, onde o Mustang preto estava estacionado. — "Pega aquelas malas que o Slayer deixou no seu porta-malas, Rokuro. Usem os trajes de Exorcistas de Elite da Baluarte. Se é para serem ídolos, que se vistam como lendas."
 
-Rokuro e Benio trocaram um olhar rápido e saíram por alguns minutos. Quando a porta do refeitório se abriu novamente, a sala inteira perdeu o fôlego.
+Rokuro e Benio trocaram um olhar rápido e saíram por alguns minutos para vestir os uniformes de exorcistas de elite guardados nas malas, diferentes dos trajes que receberam da Máquina Divina. Quando a porta do refeitório se abriu novamente, a sala inteira perdeu o fôlego.
 
 **Rokuro** vestia um traje de combate tático em **preto e vermelho vibrante**, com detalhes em kevlar e placas de energia que brilhavam em sincronia com as linhas de seu corpo. O traje parecia uma armadura de samurai moderna, imponente e agressiva.
 
@@ -2933,7 +2935,7 @@ A risada de Rokuro ainda ecoava pela sala quando a porta de entrada deslizou com
 
 #### **Os Novos Uniformes da Equipe Papa**
 
-O Slayer gesticulou para as maletas, que se abriram sozinhas, revelando os **novos uniformes de combate customizados** para o "casal oficial".
+O Slayer gesticulou para as maletas, que se abriram sozinhas, revelando os **novos uniformes de combate customizados** para o "casal oficial". Eram uma opção da Equipe Papa, posterior tanto aos trajes da Máquina Divina quanto aos uniformes de exorcistas de elite.
 
 — "Rokuro, Benio... estes não são trajes comuns. Foram forjados com nanotecnologia da Baluarte integrada a selos de proteção psíquica dos Grey Knights," — explicou o Slayer.
 
