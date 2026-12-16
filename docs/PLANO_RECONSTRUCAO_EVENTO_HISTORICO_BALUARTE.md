@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 12.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -975,6 +975,10 @@ flowchart TD
  ITO16 --> COM17[Distritos comerciais e passarelas]
  COM17 --> SHOP17[Shopping e fliperama]
  ITO16 --- REI17[Organização Rei Leão: instituição externa]
+ RES17 --> LAZ17[Área coletiva de lazer: confraternização cap 6]
+ LAZ17 --- FEST17[Precedente de convivência das treze equipes]
+ SAI17 --> TER17[Terraço escolar: convivência cap 8]
+ COM17 --> SUL17[Distrito Sul: comércio e gastronomia]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1007,7 +1011,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 11.8
+## 14. Diagrama de comando das equipes — versão 11.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1672,6 +1676,17 @@ flowchart TD
  MEM17 --- YAZ17[Motoki Yaze: não recorda Sorna]
  KOJ16 --- YUK17[Yukina Himeragi: Organização Rei Leão]
  ASA16 --- KAN17[Kanade: investigação paralela; identidade pendente]
+ B --- CONF17[Confraternização ALFA a MIKE cap 6]
+ CONF17 --- SP17
+ CONF17 --- THK17[Thor e Kratos: convivência social]
+ CONF17 --- DAN17[Dante: anfitrião informal]
+ FUR16 --- AC17[Acordo circunstancial com Yukina cap 7]
+ AC17 --- YUK17
+ YUK17 --- ET17[Interlocução ética: proteção da população; sem filiação confirmada]
+ FOX17 --- AER17[Quatro equipes aéreas mencionadas por Dante; lista completa pendente]
+ AER17 --- GOL17[GOLF: divisão aérea reconfirmada]
+ B --- NAT17[Natsuki Minamiya: Bruxa do Vazio cap 9]
+ SHO17 --- ASA17[Asagi: investigação independente; colaboração não confirmada]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2332,3 +2347,7 @@ Arquivo 16-operacao-ceu-em-ambar.md, SHA d83b359dc6fcea7de50bb43f5c6be0a89364405
 ### Arco 17 — primeira passagem (linhas 1–180)
 
 Fonte 17-a-ilusao-de-itogami.md, SHA f2be4279be42290f28f4798c41b9adc047961112. Caps 1–4 e início 5. Kojou preserva memórias de Sorna, Yaze não; Asagi investiga anomalias, Kanade investiga pilares, identidade pendente. Yukina pertence à Organização Rei Leão. Academia Saikai, complexo residencial, pilares Uru, distritos comerciais, passarelas, shopping e fliperama. FOXTROT-1 líder reconfirmado cap 2, nome pessoal pendente; Shockwave pesquisa dimensional, VEGA coordenação informacional, INDIA análise mágica, MIKE-7 e 8 identificações sem nomes. Chief coordena circunstancialmente ALFA a MIKE, Slayer autoridade geral, Anos especialista dimensional, Dante participação circunstancial. Natasha Romanoff, Homem-Aranha, Wolverine e Deadpool presentes, equipes específicas pendentes. Kojou valoriza normalidade e proteção de terceiros, Asagi curiosidade, Yukina disciplina, Anos confiança, Chief pragmatismo, Homem-Aranha humor. Reset desigual nas memórias, relação com arco 14 pendente. Monitoramento de estudantes e privacidade registrados criticamente, sem detalhes operacionais ou sexualização. Para evento: convivência escolar, comércio, lazer, humor e exposição dimensional fictícia. Diagramas 12.5/11.8. Progresso 16/25 (64%). Retomada arco 17 linha 181. Originais, main e Vercel preservados.
+
+### Arco 17 — segunda passagem (linhas 181–360)
+
+Final cap 5, caps 6–8 e início 9. Confraternização das treze equipes ALFA a MIKE no espaço coletivo de lazer do complexo residencial, precedente canônico direto para Evento Histórico. Dante anfitrião informal e brincalhão, Slayer reservado e preocupado com organização, Chief discreto, Homem-Aranha joga cartas com INDIA sem comprovar filiação, Thor e Kratos conversam. Quatro equipes aéreas mencionadas por Dante, FOXTROT e GOLF identificadas neste contexto; lista completa pendente. Yukina condiciona colaboração à proteção de civis; Fury negocia acordo circunstancial cap 7 e reconhece interlocução ética, sem filiação permanente. VEGA e Shockwave atuam na administração informacional; Asagi investiga independentemente, não presumir colaboração. Referência a Daisy, coelha de Slayer, cap 8, evidencia dimensão tranquila da personalidade. Terraço escolar, Distrito Sul e comércio. Natsuki Minamiya, Bruxa do Vazio, reaparece cap 9. Para evento: confraternização interequipes, gastronomia, jogos de cartas, conversas informais e espaços de lazer apropriados, com proteção civil e respeito à privacidade; não reproduzir práticas inseguras ou coerção. Diagramas 12.6/11.9. Progresso 16/25 (64%). Retomada arco 17 linha 361. Originais, main e Vercel preservados.
