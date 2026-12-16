@@ -285,9 +285,9 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 7.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 9.4
 
-Mapa conceitual, não planta geográfica. Consolida a revisão editorial dos arcos 01–02 e a leitura parcial do 03 até o fim do capítulo 45. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
+Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
 ```mermaid
 flowchart TD
@@ -318,6 +318,33 @@ flowchart TD
  M --> NY[Night City: V / Jackie / Johnny]
  M --> W[Wasteland]
  B --> D[Relações externas]
+ D --- MUNDO13[Mundo de Brune e Zhcted: contato Baluarte cap 11]
+ MUNDO13 --> BRUNE13[Brune: reino e autoridade real não nomeada]
+ BRUNE13 --> ALS13[Alsace: território de Tigrevurmud Vorn; devastação e reconstrução]
+ MUNDO13 --> ZH13[Zhcted: reino e sete Vanadis]
+ ZH13 --> LEIT13[LeitMeritz: castelo, mercados e campos ativos]
+ ALS13 --> ZERO13[Base Zero ou Base da Aliança: ativa cap 13]
+ ZERO13 --> HANG13[Hangar subterrâneo: BT e oficina Gipsy Danger]
+ ZERO13 --> ORB13[Órbita de Prata: satélite ativo após lançamento caps 19-20]
+ ORB13 --> VENTO13[Pele de Vento de Ellen: blindagem híbrida cap 17]
+ ZERO13 --> SIL13[Silo na montanha e Sala de Comando Global]
+ ZERO13 --> SUPR13[Grade de Supressão Mística: ativa cap 23]
+ LEIT13 --> GARA13[Gara Dova: capturado por inimigos e retomado cap 27]
+ GARA13 --> POST13[Centro de mobilização da Aliança cap 29]
+ MUNDO13 --> ARTO13[Vale de Artois: influência de Roland]
+ ARTO13 --> MEDB13[Baluarte: base médica fortificada construída cap 33]
+ MEDB13 --> TEMP13[Templo em ruínas: anomalia próxima cap 34]
+ ZH13 --> OLM13[Olmutz: principado de Ludmila]
+ MUNDO13 --> MUO13[Muozinel: reino externo; mobilização observada]
+ BRUNE13 --> GAN13[Ordem de Ganelon: facção extremista cap 23]
+ ZERO13 --> FUS13[Energia de fusão, central de comando e observação]
+ ZERO13 --- PORT13[Vórtice permanente e filtro dimensional; conexão Terra Oca cap 14]
+ PORT13 --- TO6
+ MUNDO13 --> WHIS13[Floresta Whispering: operação de Khaba cap 40]
+ BRUNE13 --> ARTE13[Artesium: capital citada cap 44]
+ ARTE13 --> SAINT13[Saint-Groel: santuário descrito; visita ainda planejada]
+ SAINT13 --> ENTR13[Entradas: praça central, templo de Mosha, cemitério]
+ MUNDO13 --> DIN13[Dinant: planície de confronto]
  D --> L[Liga da Justiça / Vingadores]
  D --> MI[Militech: colaboração condicional]
  D --> AS[Arasaka: relação indefinida]
@@ -525,6 +552,11 @@ flowchart TD
  PF10 --> PO10[Portal de Ouro e Aço: entrada oficial Terra Oca]
  PO10 --- TO6
  PF10 --> FF10[Frota Fantasma: naves imperiais e fragatas Baluarte]
+ TO6 --> ELY11[Elysium: Base de Operações Avançadas ativa cap 11]
+ ELY11 --> ENGELY11[Arquitetura Forerunner e engenharia Cybertroniana e Argent]
+ ELY11 --> LAZ11[Manutenção pesada, lazer, observatório e acampamento]
+ ELY11 --- PORTELY11[Portais Tóquio-Terra Oca e Terra Oca-Sadera caps 10-12]
+ SAD11 --> JAD11[Palácio de Jade: sede de Molt]
  TO6 --> CM10[Cidade Militar: complexo subterrâneo]
  TO6 --> DAQ10[Dique Alpha: mar interno e infraestrutura naval]
  TO6 --> SRL10[Setor Residencial e Logístico: metrópole subterrânea]
@@ -537,6 +569,65 @@ flowchart TD
  SMC10 --- MD10[Mundo das Divindades]
  SMC10 --- GATE10[Região Especial de Gate]
  GATE10 --- GIN10[Portal de Ginza em Tóquio: fronteira narrativa final do arco 10]
+ GATE10 --> ARN11[Arnus: Bastião Avançado 01 ativo cap 2]
+ ARN11 --- NX8
+ ARN11 --- TRANS11[Trajeto Arnus-Nexus-Terra Oca: elipse geográfica caps 7-9]
+ BN9 --> OBS11[Setor de Observação Primária: vista Terra Oca cap 8]
+ JP11 --> DIET11[Dieta ou Senado: audiência global caps 9-10]
+ DIET11 --> REC11[Recesso de duas horas: mediação de Hitoshi cap 10]
+ T --> TRAD11[Tradução de manuais e grimórios: declaração de Lelei cap 10]
+ T --> MEDN11[Nanorrobôs médicos: Mari e Cortana cap 10]
+ T --- CORT11[Cortana: IA ligada a Chief; intervenção pública cap 10]
+ DIET11 --- TVG11[Transmissão: V e Gordon; alcance narrado de bilhões]
+ ARN11 --> CIVARN11[Assentamento civil modular e centro médico ativos cap 5]
+ GATE10 --> ITAL11[Italica: defesa e reconstrução Baluarte cap 6 e primeiro cap 7]
+ ITAL11 --> TRI11[Triagem e alimentos: Mari e Price]
+ ITAL11 --> AVENG11[AN-TWQ-1 Avenger: veículo distinto de GTA e Jaeger]
+ GATE10 --> CODA11[Coda: vila evacuada; famílias seguem rotas próprias]
+ GATE10 --> ELFO11[Vila élfica destruída pelo dragão cap 4]
+ GATE10 --- EMO11[Emory: culto local e apóstolo Rory]
+ ARN11 --> HAB11[Módulos habitacionais e infraestrutura dimensional]
+ GATE10 --> SAD11[Sadera: capital e Senado imperial]
+ SAD11 --- MOL11[Molt Sol Augustus: imperador deposto cap 15; destino pessoal pendente]
+ SAD11 --> SEN11[Senado imperial: prédio destruído cap 15]
+ SAD11 --> PINAIMP11[Piña: imperatriz imposta sob supervisão Baluarte cap 15]
+ ELY11 --> HALL11[Hall dos Vórtices: construção e primeiras estabilizações caps 15-18]
+ HALL11 --- TEC11[V, Ratchet e Samuel Hayden: supervisão tecnológica]
+ HALL11 --- IA11[Cortana e IA não nomeada: monitoramento]
+ TO6 --> AER11[Hangares aéreos: ECHO, FOXTROTT, GOLF e HOTEL cap 17]
+ TO6 --> COLI12[Coliseu da Terra Oca: treinamento e sede do torneio caps 10-12]
+ COLI12 --> GER12[Geradores destruídos cap 44 e solo colapsando cap 45]
+ TO6 --> HDIM12[Hangares dimensionais: recolhimento DEUS IRAE cap 48]
+ COLI12 --> RUIN12[Coliseu devastado em cratera cap 47; reconstrução final não confirmada]
+ TO6 --- COMDIV12[Comunidade de deuses e heróis residentes aliados: epílogo]
+ COMDIV12 --- BUDM12[Buda, Hércules, Siegfried e Valquírias]
+ COLI12 --- DEUSR12[DEUS IRAE: convocado por Slayer via VEGA cap 45]
+ COLI12 --> DANO12[Cobertura parcialmente destruída cap 31; reconfiguração cap 35]
+ COLI12 --> CLIM12[Climatização e chuva artificial: interferência residual cap 37]
+ RAG11 --> GEM12[Gematria: Tesla e Göndul; destruída cap 40]
+ RAG11 --> ESC12[Escudo de Leônidas e Geirölul: partido cap 41]
+ COLI12 --> LOND12[Whitechapel 1888: réplica holográfica sensorial cap 35]
+ DAVR12 --> FIMDAV12[Davoth morto novamente cap 33; armadura Immora danificada]
+ COLI12 --> HOLO12[Hologramas Argent, nanotecnologia e autorreparo]
+ HALL11 --- LIG12[Portal estabilizado para delegação do Valhalla cap 11]
+ TO6 --> MEMADA12[Sepultamento e memorial de Adão: ativos caps 17 e 22]
+ RAG11 --> SOL12[Carruagem Solar de Apolo: queda cap 19; não ativo Baluarte]
+ COLI12 --> VEGA12[VEGA: IA identificada e alarme cap 24]
+ COLI12 --> PILD12[Pilares Argent e sustentação: ameaça repelida cap 24]
+ COLI12 --- DAVR12[Davoth: retorno cap 28 após derrota arco 05; mecanismo só declarado]
+ DAVR12 --> FEND12[Fenda e portais infernais hostis cap 29]
+ COLI12 --> OBSMAG12[Observação de fenômenos divinos: Delta e cientistas cap 23]
+ COLI12 --- ADA12[Adão: vitória e morte cap 16]
+ RAG11 --> VAL12[Valhalla: arena e arquibancadas; acesso por portal externo]
+ RAG11 --> VOL12[Völundr: união proposta pela Valquíria e recusada]
+ HALL11 --- RAG11[Ragnarok: convite por Valquíria não nomeada cap 18]
+ GATE10 --> ELB11[Elbe: reino de Duran, vassalagem contestada]
+ GIN10 --> BOA11[Base avançada em Ginza: construção confirmada arco 11 cap 1]
+ BOA11 --- CHAR11[Charlie: engenharia e transporte desde Terra Oca]
+ GATE10 --- JP11[Governo japonês e JSDF: interlocutores com agenda própria]
+ JP11 --- DEL11[Equipe Delta: apoio local; formação incompleta no cap 1]
+ PF10 --- TV11[Porta de Ouro e Aço: estação orbital exibida pela GNN cap 1]
+ TV11 --- GNN11[GNN e Cassandra: documentário autorizado em 14 agosto 2106]
  SRL10 --> JH10[Jardins hidropônicos]
  SRL10 --> CRD10[Centro de Redistribuição: correspondência e suprimentos]
  SRL10 --> PCV10[Pátios comunitários e moradias]
@@ -707,13 +798,93 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 6.5
+## 14. Diagrama de comando das equipes — versão 8.7
 
-Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes: arco 03, capítulos 38–45; referências anteriores a Price e Bastion a conferir quanto à formalização.
+Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
 ```mermaid
 flowchart TD
  S[Slayer: autoridade central] --> B[Task Force Bastion]
+ B --- RAID11[Raiden: presença em operação cap 3; filiação permanente pendente]
+ B --- IMPG11[Império de Sadera: organização externa antagonista]
+ IMPG11 --> MOLC11[Molt: imperador]
+ IMPG11 --- PIN11[Piña Co Lada: princesa e liderança da Ordem da Rosa]
+ PIN11 --> ROS11[Cavaleiros da Ordem da Rosa: composição ainda pendente]
+ IMPG11 --- DUR11[Duran: rei de Elbe; autonomia e conflito de interesses]
+ B --- DELTA11[Delta: apoio local JSDF; autonomia política japonesa]
+ DELTA11 --> ITA11[Primeiro Tenente Yōji Itami: liderança Delta caps 1 e 17]
+ ITA11 --> SHI11[Shino Kuribayashi: integrante]
+ ITA11 --> MAR11[Mari Kurokawa: médica]
+ ITA11 --> KUR11[Sargento Takeo Kurata: motorista; patente cap 17]
+ ITA11 --> AZU11[Cabo Azuma: motorista cap 17]
+ ITA11 --> KUWA11[Kuwahara: veterano; patente e vice não declarados]
+ DELTA11 --> AUTDEL11[Autonomia de deslocamento e reconhecimento oficial caps 16-17]
+ AUTDEL11 --- TRIAD11[Rory, Tuka e Lelei: integração permanente à rotina de exploração cap 17]
+ BRAV6 --> GHC18[Ghost: comando explícito na mobilização Ragnarok cap 18; permanência pendente]
+ GHC18 --- SF479
+ PIN11 --> SUCP11[Imperatriz de Sadera sob supervisão Baluarte cap 15]
+ KR10 --- COOR12[Coordena acomodação das divisões cap 2 arco 12; função circunstancial]
+ B --- VALC12[Valquíria convocante caps 1-10: identidade individual pendente]
+ B --- BRUN12[Brunhilde: líder das Valquírias explicitamente no epílogo]
+ BRUN12 --> VALQS12[Valquírias residentes: composição completa pendente]
+ BRUN12 --- SIEG12[Siegfried: vínculo afetivo; porta-voz de aliados residentes]
+ B --- ALDIV12[Buda, Hércules, Siegfried e Valquírias: vizinhos e aliados, sem subordinação]
+ VALC12 --- ODIN12[Odin: propõe mudança e contém Zeus; autoridade circunstancial]
+ B --- KOJ12[Sasaki Kojiro: campeão independente, vence Poseidon cap 27]
+ ODIN12 --- FINAL12[Deseja duelo final com Slayer cap 34; ainda intenção]
+ B --- QIN12[Qin Shi Huang: campeão independente, vence Hades cap 39]
+ QIN12 --- ALVI12[Alvitr: vínculo Völundr]
+ B --- TES12[Tesla: colaboração científica de combate; morto cap 40]
+ TES12 --- GOND12[Göndul: vínculo Völundr; destino separado pendente]
+ B --- KHAL12[Khalid ibn al-Walid: campeão independente; morto cap 42]
+ KHAL12 --- VUNK12[Valquíria do Völundr não nomeada]
+ CHIEF9 --- EVAC12[Chief sinaliza evacuação a Delta e Kratos cap 43]
+ S --- VEGAC12[VEGA recebe convocação do Jaeger pessoal cap 45]
+ B --- LEON12[Leônidas: campeão independente; morto cap 41]
+ LEON12 --- GEIR12[Geirölul: vínculo Völundr; destino separado pendente]
+ B --- JACK12[Jack Estripador: campeão humano e apoio técnico, não filiação confirmada]
+ B --- HERC12[Hércules: campeão adversário; motivação protetora própria]
+ ODIN12 --- REG12[Reconhece intervenção de Slayer contra Hajun cap 24]
+ CHIEF9 --- DEF12[Chief e Titus coordenam próprios esquadrões na defesa cap 29]
+ B --- BUD12[Buda: escolhe humanidade cap 22; aliado independente]
+ ODIN12 --- TREG12[Trégua de 48 horas aceita por Slayer cap 22]
+ ITA11 --- PESDEL12[Lelei e cientistas: pesquisa; Itami coordena registro cap 23]
+ B --- ADAC12[Adão: representante humano independente; morto cap 16]
+ CHAR9 --- CIVC12[Proteção de espectadores e civis de Alnus no Coliseu]
+ VALC12 --- HEIM12[Heimdall: apresentador do Ragnarok]
+ ECHO11 --- PIL12[Líderes e pilotos aéreos presentes, nomes não fornecidos cap 8]
+ FOX11 --- PIL12
+ S --- AIRC11[Divisões aéreas: comandantes e vices não nomeados]
+ AIRC11 --> ECHO11[ECHO: F-35 confirmado cap 18]
+ AIRC11 --> FOX11[FOXTROTT: F-22 confirmado cap 18]
+ AIRC11 --> GHOT11[GOLF e HOTEL: A-10 e Su-57 listados em conjunto cap 17]
+ ITA11 --> TOM11[Tomita: integração declarada cap 4]
+ ITA11 --> BOZ11[Bozes: batedor citado cap 4; identidade e ingresso ambíguos]
+ DELTA11 --- TUC11[Tuca Luna Marceau: acolhida e protegida]
+ DELTA11 --- LEL11[Lelei la Lalena: colaboração e acolhimento]
+ LEL11 --- CAT11[Cato: mestre; liderança institucional não indicada]
+ DELTA11 --- ROR11[Rory Mercury: apóstolo de Emory e acompanhante; autonomia]
+ ROS11 --> BOZE11[Bozez: liderança junto de Beibi cap 4; vice não estabelecido]
+ ROS11 --> BEIB11[Beibi: liderança junto de Bozez cap 4; equivalência nominal pendente]
+ ROS11 --> BOP11[Bozes Co Palesti: delegada; relação com Bozez e batedor pendente]
+ ROS11 --> BEEF11[Beefeater E Caty: capitã]
+ ROS11 --> PANA11[Panache Fure Kalgi: capitã]
+ ROS11 --> HAMI11[Hamilton Uno Ror: escudeira]
+ ROS11 --> SHAN11[Shandy Gaff Marea: batedora]
+ DELTA11 --- NOMD11[Terceira Unidade de Reconhecimento e Bravo-Japão: denominações cap 10]
+ BRAV6 --- GHB11[Ghost e Spartan sem nome: audiência Bravo cap 10; sobreposição 141 e ALFA]
+ B --- JOK11[Coringa: intervenção fora da lista; vínculo supervisionado, sem patente]
+ G --- AUTOG11[Gilgamesh declara aliança por vontade própria cap 10; títulos anteriores preservados]
+ DELTA11 --- HAZ11[General Hazama: autoridade JSDF na designação]
+ HAZ11 --- HIT11[Hitoshi: primeiro-ministro japonês]
+ HAZ11 --- KOH11[Kohara: senadora; contraponto político independente]
+ MC6 --- CORC11[Cortana: autonomia técnica observada; patente não indicada]
+ SJ10 --- SERV11[Serviço a Slayer: declaração de Jin-Woo cap 10; mantém comando das sombras]
+ HIT11 --- RECC11[Hitoshi suspende sessão e negocia retorno: autoridade civil circunstancial]
+ AL6 --- SJAL11[Sung Jin-Woo: identificado com ALFA cap 9]
+ AL6 --- LID11[Slayer e Chief: liderança conjunta contextual primeiro cap 7]
+ CHAR9 --- NAV11[Transporte de delegações: Charlie; capitão permanente não identificado]
+ DELTA11 --- ANEX11[Anexação à vanguarda ALFA: missão inicial; não transferência permanente]
  B --> C[Cavaleiros da Noite]
  C --> A[Artoria: liderança em missão, cap 41]
  C --> SH[Shirou: coordenação e forja]
@@ -721,7 +892,7 @@ flowchart TD
  C --> AR[Archer: integrante]
  B --> G[Gilgamesh: Guardião do Graal e Executor, cap 44]
  B --- T[141: cooperação]
- T --> P[Capitão Price: liderança a confirmar formalmente]
+ T --> P[Capitão Price: liderança 141 explícita arco 11 cap 6; história anterior preservada]
  T --> GH[Ghost: integrante]
  S --> N[Night City: autoridade regional, cap 38]
  N --> V[V: Oficial-Chefe]
@@ -812,6 +983,11 @@ flowchart TD
  S --- BECO8[Bastilha Estelar: capitão permanente desconhecido]
  S --> KEEPC8[Slayer’s Keep: comando geral; comandante local permanente pendente]
  KEEPC8 --- VINT8
+ S --- ELYC11[Elysium: comando local permanente desconhecido]
+ ELYC11 --- VINT8
+ ELYC11 --- CORC11
+ KR10 --- ATRC11[Atreus: filho e presença junto à equipe Itami; não filiação militar]
+ PIN11 --- MEDI11[Mediação autorizada por Slayer diante de Molt cap 12]
  S --> NXC8[Nexo de Ferro: fundação e comando geral]
  NXC8 --> SAC8[Setor Alfa: treinamento por Chief e Price]
  NXC8 --> RIN8[Rin Tohsaka: liderança dos magos na construção]
@@ -1011,6 +1187,34 @@ flowchart TD
  DA --> SV[Sobrevivente Único: recruta sob tutela]
  FW --> FV[Ghost e V: integrantes]
  FW --> FA[Rin e Archer: apoio técnico e mágico]
+ B --- EXT13[Autoridades externas arco 13: aliança com Alsace caps 12-14]
+ EXT13 --- TIG13[Tigrevurmud Vorn: senhor de Alsace e arqueiro]
+ EXT13 --- ELL13[Ellen: Eleonora Vorn no cap 2; Vanadis de LeitMeritz]
+ ELL13 --> LIM13[Lim ou Limalisha: imediata cap 8; coordena aliados em missão cap 27]
+ LIM13 --- CORL13[Ordens circunstanciais a Mila e Charlie; não comando permanente]
+ S --> MIX13[Pelotão misto de SEALs, Spetsnaz e Spartans cap 24; chefes próprios não nomeados]
+ GHOT11 --- HOTEL13[HOTEL: BT, Jaegers e engenharia caps 27-33; função aérea anterior pendente]
+ MEDM13[Rin e médicos UNSC: tratamento conjunto cap 33] --- MEDB13
+ THEN13 --- ROL13[Roland: coalizão relatada cap 28; adversário observado cap 32]
+ ELL13 --> GUAR13[Guarda de elite de Zhcted: cinquenta na expedição cap 7]
+ TIG13 --- TITTA13[Titta: serva e amiga de infância; organização de defesa civil relatada]
+ TIG13 --- CHZ13[Chief: Suboficial John-117; comando da construção Base Zero cap 13]
+ CHZ13 --- ITAZ13[Itami: supervisão técnica da construção]
+ TIG13 --> ENL13[Enlace diplomático; mantém decisões locais cap 15]
+ GOLF13[GOLF: A-10 confirmado cap 11] --- AIRC11
+ THEN13 --> SOMB13[Sombras de Ferro: espionagem; líder não nomeado]
+ TIG13 --- BERT13[Bert: servo e mensageiro cap 6]
+ EXT13 --- MILA13[Ludmila Lourie ou Mila: Vanadis da Neve, Olmutz]
+ EXT13 --- SOPH13[Sophie: Vanadis da Luz, interlocutora diplomática]
+ ELL13 --- TECV13[Colaboração Ellen e BT: blindagem do satélite]
+ TITTA13 --- LOGT13[Logística alimentar e cuidado dos trabalhadores cap 17]
+ ECHO11 --- ENGE13[Engenheiro não nomeado no projeto orbital cap 17]
+ EXT13 --- REG13[Loire Bastien revelada como Regin Estelle cap 43]
+ REG13 --> CASA13[Herdeira de Brune; linhagem Charles e prova no santuário pendentes]
+ TIG13 --> DIP13[Cap 43: designado para política e diplomacia; Slayer comando militar]
+ EXT13 --- KHA13[Khaba: general de flanco Muozinel; morto cap 40]
+ EXT13 --- KAS13[Kasim: general supremo Muozinel; morto cap 42]
+ EXT13 --- THEN13[Duque Thenardier: antagonista; autoridade sobre exército atacante]
  B --- L[Liga da Justiça: cooperação]
  L --> SUP[Superman: liderança explícita no capítulo 3 do arco 04]
  L --> BAT[Batman: coordenação em missão]
@@ -1268,3 +1472,290 @@ Final cap 32, caps 33–34 e parte 35. Conselho dos Últimos é denominação po
 ### Arco 10 — encerramento e consolidação
 
 Consulta das linhas 1441–1620 retornou conteúdo vazio; releitura 1400–1440 confirma encerramento no cap 35, Portal de Ginza, sem desfecho adicional. Fonte original SHA 04c3585461f45407c30b0e9421248dff464776ec. Arco 10 concluído na revisão cumulativa (35 capítulos, linhas 1–1440 consultadas em oito passagens). Consolidar Porta de Ferro, Setor Ômega, Infinity, Cidade Militar, Dique Alpha, Base Ceifadora, setor residencial, programas civis, Codex, Comando Tático e Sistema de Mundos Convergentes. Manter distinção entre aliança imperial/Autobot e hierarquia interna; Chief lidera ALFA, Price/Ford comando conjunto Bravo documentado no arco 08, Price/Ghost também identificados ALFA no arco 10 sem resolução de filiação permanente; Charlie transporte/logística/segurança, comando e vice desconhecidos; Divisão Mecanizada comando desconhecido. Não transformar Conselho dos Últimos em órgão formal. Preservar inconsistências cronológicas e distinção entre declarações de personagens e fatos narrados. Evento dos 27 quarteirões: exposições culturais, científicas, residenciais e históricas, imprensa e visitas autorizadas propostas, sem presumir acesso irrestrito. Diagramas mestre 7.2 e comando 6.5. Progresso cumulativo 10/25 (40%), 80 atualizações. Próximo arco 11, a identificar no diretório original. Nenhum original, main ou Vercel alterado.
+
+
+## Retomada da missão de análise e Atlas — 15/12/2026
+
+Leitura integral deste planejamento realizada antes da continuação. Base da nova branch `analise-completa-e-atlas-da-baluarte`: `7f411187aa265a36500604e78c646c620671128d`, main sincronizada após publicação separada dos capítulos 81–90. Durante esta fase, somente este documento será alterado. A implementação do Atlas e sua fonte centralizada ficam condicionadas à conclusão da análise dos 25 arcos; merge final depende de autorização específica.
+
+**Cobertura herdada:** 10/25 arcos revisados editorialmente, 80 atualizações segundo o registro anterior. Preservar a ressalva do encerramento do arco 01: a revisão anterior não certifica auditoria literal de todas as linhas. Não transformar esse histórico em afirmação de nova leitura integral dos arcos 01–10. Diagramas herdados 7.2/6.5, agora cumulativos; versões no diário são registros históricos.
+
+**Deployments:** README informa publicação da main pela Vercel. Busca de arquivos rastreáveis/ocultos não encontrou configuração Vercel; a única workflow localizada é de APK Android. Ausência de arquivo local não prova previews desativados no serviço. A pausa histórica mencionada no diário não comprova estado atual. Checkpoints ficarão locais e pushes serão agrupados; nenhuma configuração de deployment será alterada.
+
+**Distinções editoriais:** 27 quarteirões pertencem a esta proposta, sem reescrever a geografia do arco 26. A diretriz inicial de fala curta de Slayer não elimina seus diálogos extensos: registrar comportamento por situação, sem convertê-lo em personagem permanentemente silencioso. Cânone observado, declaração, interpretação, hipótese, contradição, pendência e proposta permanecem categorias distintas.
+
+## Diário de leitura — Arco 11: A Porta do Desconhecido
+
+Fonte: [arco 11](../historias/cronicas-da-baluarte/11-a-porta-do-desconhecido.md), 2.085 linhas nesta base. Leitura sequencial iniciada na linha 1.
+
+### Atualização 81 — linhas 1–180, capítulo 1 e abertura do 2
+
+- **Cânone observado:** Ginza em 11/08/2106; ALFA, BRAVO e CHARLIE intervêm. Charlie constrói base avançada e muro de contenção com infraestrutura transportada da Terra Oca. D77-TC Pelicans, M-ATV, M1 Abrams, Ospreys, comunicação Arasaka e portais menores aparecem; o M1A2 da abertura do cap 2 é atribuído à Delta. Não inferir inventário total nem especificações reais das tecnologias fantásticas.
+- **Comando:** Hazama designa explicitamente tenente Youji Itami líder da Delta, apoio local ligado à JSDF. Shino Kuribayashi, Mari Kurokawa (médica) e Kurata (motorista) presentes; vice e composição definitiva desconhecidos. Anexação à vanguarda ALFA é atribuição de expedição. Hitoshi, primeiro-ministro, mantém objetivos políticos próprios; não representar todo Japão como departamento de Slayer. Chief coordena defesa; Charlie demonstra engenharia/logística sem comandante nomeado.
+- **Personalidades e relações:** Itami é relutante, interessado em cultura otaku, preocupado com civis e capaz de ironia sobre os aliados; Shino busca desafios; Mari mantém calma preocupada; Kurata fascina-se pelos veículos. Hazama usa sarcasmo e procura influência; Hitoshi pensa em representação nacional. Slayer fala de proteção e perda de liberdade com retórica defensiva e controle da informação; Optimus emprega metáfora diplomática. A fala de Hazama de que Slayer não fala é avaliação do personagem, contrariada pelos próprios pronunciamentos do capítulo, não regra de caracterização.
+- **Comunicação/instituições:** GNN transmite documentário autorizado em 14/08/2106, apresentado por Cassandra a partir da Nexus, com imagem ao vivo da estação Porta de Ouro e Aço. Relação nominal com Porta de Ferro reforçada, sem concluir identidade física completa apenas por semelhança. Alegações sobre confisco e reaproveitamento de arsenais, proteção e soberania pertencem ao documentário/discurso institucional; não equivalem a auditoria externa. Rory Mercury apenas mencionada como alvo de interesse diplomático, ainda não recrutada.
+- **Continuidade A11-01:** arco 10 caps 28–34 registra entrevista pública e manifestações populares; arco 11 cap 1 apresenta surpresa mundial e revelação inédita. Pode haver reedição/recapitulação do documentário, mas o texto não explica: registrar tensão temporal, sem apagar nenhuma versão. **A11-02:** cap 1 usa Protocolo de Alnus; título do cap 2 usa Arnus, equivalência pendente de recorrências. Referências exatas desta passagem: linhas 43, 73, 125–165 e 167.
+- **Propostas para 27 quarteirões:** mostra histórica da GNN com identificação de discurso oficial; pavilhão de transportes com autoria/propriedade por equipe; Delta como possível interlocutora cultural japonesa, sem pressupor aceitação ou composição final. Usar a diferença de humor entre Itami, Shino, Mari e Kurata em visitas e bastidores.
+
+Diagramas mestre 7.3 e comando 6.6 atualizados sem remover relações anteriores. **Retomada exata: arco 11, linha 181.** Arco 11 ainda incompleto; 10/25 revisados no histórico.
+
+
+### Atualização 82 — linhas 181–420, capítulo 2 e parte do 3
+
+**Cânone/infraestrutura:** Arnus torna-se Bastião Avançado 01, instalação ativa com módulos habitacionais, fabricação automatizada e conexão Argent com a Nexus (cap 2, linhas 211–247). Charlie realiza engenharia e opera sistemas; o texto atribui condução a unidades robóticas e engenheiros sem nomear comandante pessoal. Não preencher essa lacuna com V, que apenas monitora a rede neural no cap 3. Titus conserva seus Ultramarines; Chief coordena defesa e passa tarefa de reconhecimento humano a Itami. Raiden atua junto à ALFA, mas esta passagem não formaliza filiação permanente. Jaegers aparecem sem nomes individuais.
+
+**Instituições externas:** Senado em Sadera; Molt Sol Augustus governa o Império e instrumentaliza reinos vassalos. Senador Casel identificado sem posto adicional. Piña Co Lada mobiliza seus Cavaleiros da Ordem da Rosa, estrutura interna ainda desconhecida. Duran, rei de Elbe, desconfia de Molt e tenta preservar tropas; depois conduz iniciativa própria fracassada e termina este bloco gravemente ferido, sem morte confirmada. Sete Nações Aliadas é denominação do texto, não sete novos aliados da Baluarte.
+
+**Personalidades:** Itami questiona consequências civis, Mari prepara atendimento inclusive a vítimas adversárias, Kurata demonstra temor, Shino combina agressividade e choque. Slayer usa intimidação deliberada e ordens verbais; Chief é objetivo; Molt calculista, Piña crítica do pai, Duran prudente em relação à política imperial mas falível. Manter diferenças e consequências humanas sem reproduzir detalhes gráficos. A declaração de Shino de que Baluarte nunca aceita rendição (linha 193) não é estatuto confirmado e deve ser confrontada com capturas e acordos anteriores.
+
+**Pendência A11-03:** Delta parte para reconhecimento no cap 2 (239–247), reaparece atrás da linha defensiva (275) e permanece no cap 3, sem regresso narrado. Pode haver elipse; não inventar deslocamento. Arnus continua grafia recorrente, diante de Alnus no protocolo do cap 1; manter ambas como variantes textuais não resolvidas. **Proposta de evento:** painel histórico da construção modular e do trabalho de Charlie; narrativas de visitantes/mediadores devem conservar reservas críticas de Itami e cuidados de Mari, sem converter conflitos em atrações ou atribuir comando ausente. Diagramas 7.4/6.7. **Retomada: arco 11, linha 421.**
+
+
+### Atualização 83 — linhas 421–660, final do capítulo 3, capítulo 4 e início do 5
+
+**Acontecimentos e estados:** Duran resgatado vivo por sua guarda, recuperação pendente. Piña obtém autorização para investigação diplomática e comanda a Ordem da Rosa; Bozez e Beibi lideram cavaleiras no pátio (cap 4, 467), sem nomeação de vice. Patrulha conjunta encontra vila élfica destruída, resgata Tuca Luna Marceau e auxilia evacuação de Coda. Dragão de Fogo/Dragão Vermelho é afugentado, não morto. Famílias seguem para parentes por decisão própria; Lelei e Tuca retornam com Delta. Cap 5 confirma assentamento modular e centro médico junto à fortaleza, com Mari atendendo, e quarto protegido para Tuca.
+
+**Equipes/tecnologia:** Chief assume coordenação imediata de extração civil sem esperar fala de Slayer (573–575): autonomia tática explícita. Charlie conduz transporte/construção, Bravo reconhecimento, Delta acolhimento e mediação. BT-7274 participa, piloto não explicitado nesta passagem. Pelicans, Black Hawks, MRAPs/Oshkosh M-ATVs, Abrams, sensores integrados por V e fabricação rápida são recursos narrativos. Cap 4 declara Delta completa, integra Tomita e menciona Bozes como batedor; Tuca está sob proteção, Lelei colabora e estuda. O título de equipe completa não basta para atribuir patentes ou vínculo militar às protegidas. Rory Mercury é apóstolo de Emory, reconhecida pelas crianças, e acompanha o comboio sem juramento de ingresso demonstrado; Cato é mestre de Lelei.
+
+**Vozes:** Piña confronta a indiferença do pai e prioriza diálogo; Molt desdenha sua ordem. Lelei é analítica e curiosa sobre iluminação e tecnologia, Tuca traumatizada necessita acolhimento, Rory provocativa e ligada à religião local, Itami administra tensões com humor cansado, Dante transforma absurdo em piada. Slayer alterna contenção diante do dragão, decisões brutais e ordem de alojamento civil; não nivelar essas facetas nem reproduzir violência gráfica.
+
+**Pendência A11-04:** cap 4 linha 467 apresenta Bozez entre cavaleiras da Rosa; linha 599 apresenta Bozes como batedor da Delta, usando ao mesmo tempo integração atual e futuro condicional. Pode ser erro de nome, homônimo ou sobreposição, não transferência demonstrada. Criados IDs distintos provisórios com alerta, não duas biografias inventadas. **A11-05:** partida de famílias no cap 4 (613–643) e alojamento de civis no 5 (651–653) deixam escopo do grupo restante pouco delimitado; não afirmar que todos os evacuados foram incorporados ao assentamento.
+
+**Propostas de evento:** mostra de construção habitacional e acolhimento; oficina cultural de luz/ciência com Lelei como possível interlocutora, preservando sua voz própria; transportes contextualizados pelo trabalho de Charlie; participação voluntária de moradores. Não converter apóstolo ou habitantes em subordinados. Diagramas 7.5/6.8. **Retomada: arco 11, linha 661.**
+
+
+### Atualização 84 — linhas 661–900, fim do capítulo 5, capítulo 6 e dois títulos de capítulo 7
+
+**Instituições e estados:** construção de Arnus concluída no cap 5. Baluarte atende pedido de Piña para proteger Italica; cap 6 conclui combate e primeiro cap 7 mostra reconstrução, defesa permanente, treinamento da milícia local, alimentos e cuidados de Price/Mari. Não há transferência formal de governo civil demonstrada. Charlie opera construção e transporte, Delta protege civis e sul da cidade, ALFA coordena norte; V e Gordon prestam suporte científico. Veículos acrescentados: HMMWV de Charlie, UH-60 atribuído à Delta, Avenger AN/TWQ-1, distinto de Avenger GTA e Gipsy Avenger. Dois Abrams são explicitamente atribuídos à Delta, não tamanho total da frota.
+
+**Comando confirmado:** cap 6 linha 837 identifica expressamente Price como líder da Força-Tarefa 141; também coordena ação de precisão ao lado de Bravo (766), sem transferir filiação. Fisher e 47 reconfirmados Bravo, Archer EMIYA em apoio, Optimus (variante não informada) e BT lideram desembarque pesado circunstancial (697). Primeiro cap 7 identifica liderança conjunta Slayer/Chief da ALFA na ocasião (851), preservando os registros de Chief como líder e Slayer como comando geral.
+
+**Delegação externa:** segundo título cap 7, O Retorno ao Nexus (874), lista Piña; Bozes Co Palesti; capitãs Beefeater E Caty e Panache Fure Kalgi; escudeira Hamilton Uno Ror; batedora Shandy Gaff Marea. Patentes confirmadas apenas onde escritas. Não presumir Beibi = Beefeater nem resolver Bozez/Bozes sem evidência; participação em visita não é ingresso Baluarte.
+
+**Voz e cultura:** Piña busca diálogo a partir do medo, reconsidera a organização ao ver reconstrução; sua interpretação de intenções benignas não é tratado ou prova de ausência de domínio. Slayer aceita pedido com resposta curta, depois faz discurso autoritário e adverte sobre escala da Nexus; isso evidencia variação situacional da fala. Lelei explica mecanismo espiritual associado a Emory (declaração de personagem); registrar religião e consequências, sem reproduzir sexualização ou descrição gráfica. Mari e Lelei/Tuca colaboram com civis, Price também atua em suprimentos.
+
+**Continuidade A11-06:** dois capítulos 7 distintos, linhas 845 e 874; referências precisam incluir título e linha, sem renumerar originais. **A11-07:** segundo cap 7 começa em churrasco/descontração que não foi desenvolvido no trecho anterior; há precedente festivo mencionado, não festa lida integralmente. **A11-04 ampliada:** Bozez segue com Piña no cap 5 (667), enquanto cap 4 atribui Bozes à Delta e segundo cap 7 nomeia Bozes Co Palesti entre Rosas; sobreposição não resolvida. **Propostas:** recepção diplomática com líderes próprios, exposição de recuperação urbana e transporte; observar contraste entre espanto externo e rotina das equipes. Diagramas 7.6/6.9. **Retomada: arco 11, linha 901.**
+
+
+### Atualização 85 — linhas 901–1140, segundo capítulo 7, capítulos 8–9 e dois títulos de capítulo 10
+
+**Infraestrutura/mobilidade:** cinco Jaegers explicitamente nomeados em Arnus e visita: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango. Não os confundir com cinco guardiões originais de composição diferente. Baía de manutenção, Setor de Observação Primária e visão direta da Terra Oca na Nexus confirmados; Godzilla Evolved circula livremente. **A11-08:** cap 7 anuncia retorno à Nexus, passa por Arnus sem narrar travessia dimensional; cap 8 mostra Terra Oca, cap 9 trata retorno por Ginza. Registrar as localidades e elipse, não fundir Arnus e Nexus. Modelo de transporte visita futura precisa explicitar cada travessia.
+
+**Comando/pessoas:** Itami comanda Shino, Mari, Kurata e Tomita (cap 9, 978); Tuca/Tuka, Lelei e Rory são denominadas convidadas de honra na viagem (1012), reforçando distinção entre acolhimento e filiação militar. Sung Jin-Woo explicitamente ALFA (1014); Price, Soap e Ghost identificados 141 (1016). Optimus líder Autobot, variante ausente; não unificar todas. Shandy não aparece na lista reduzida da audiência: ausência não prova desligamento. **A11-09:** tanques apresentados como Charlie em 1002 e Delta em 1016; transporte compartilhado ou atribuição variável, propriedade administrativa definitiva pendente.
+
+**Política, cultura e voz:** Dieta japonesa convoca representantes e Itami; Kohara questiona força, soberania, recursos e responsabilidade. Slayer responde em diálogos longos, metafóricos e autoritários, demonstrando que silêncio em cena não define sua personalidade. Itami usa comparação sarcástica para lidar com tensão; Hitoshi teme confronto; Piña tenta mediar; cavaleiras reagem de modos diferentes à escala tecnológica, Lelei traduz conceitos. V e Gordon sustentam transmissão cujo alcance de bilhões é informado pela narrativa, sem aplicar dados reais externos.
+
+**Contradições/pending:** A11-01 reforçada: cap 10 linha 1049 afirma primeira visão civil em alta definição, embora cap 1 linha 91 já faça essa afirmação após documentário. **A11-06 ampliada:** dois títulos de capítulo 10 em 1037 e 1072 (O Julgamento Global / O Clima do Plenário). **A11-10:** metáfora de coleira usada por Slayer em 1128 tensiona autonomia de Godzilla/Kong e aliança explicitada no arco 10 cap 31; preservar como afirmação intimidatória do personagem, não nova hierarquia factual. Acusações de Kohara sobre recursos/arsenais e justificativas de Slayer são declarações opostas; não concluir por inspeção inexistente.
+
+**Propostas:** visita cultural precisa de percurso legível, intérpretes e apresentação de tecnologia adequada aos convidados; exposição dos Jaegers com identificação histórica de composição; debate de memória institucional que mantenha divergências. Não repetir o choque de escala como única reação. Diagramas 7.7/7.0. **Retomada: arco 11, linha 1141.**
+
+
+### Atualização 86 — linhas 1141–1380, segundo capítulo 10 e audiência
+
+**Fatos e autoridade:** Cortana aparece em projeção associada a Chief e intervém independentemente nas respostas. Jin-Woo demonstra controle das próprias sombras e declara servir a Slayer (1268); isso complementa relação já registrada, sem abolir seu comando próprio nem tornar todos os aliados subordinados. Optimus fala por seus Autobots e rejeita classificação como propriedade/arma. Hitoshi suspende sessão por duas horas e negocia retorno; conservar sua iniciativa civil. Não surgem nova base, nave ou comandante permanente neste bloco; arquitetura do plenário e acesso retrátil apenas contextualizam visita.
+
+**Ficha de vozes contextual:** Chief usa identidade Spartan, missão e sacrifício, com tom ameaçador nesta audiência; Cortana é irônica, tecnicamente confiante e coercitiva; Titus fala em dogma, Imperador e preservação, distinto de diplomacia de Optimus; Jin-Woo contido, estratégico e intimidatório; Optimus reivindica liberdade de seres sencientes e compaixão, mas participa da pressão política; Itami oferece comentários sarcásticos de bastidor, Kurata manifesta admiração por Optimus. Hitoshi tenta evitar escalada. Slayer ordena autocontrole aos próprios aliados (1361), ponderando repercussão pública; Dante responde com irreverência. Gilgamesh impaciente e Kratos contido não recebem novos cargos.
+
+**Evidência e limites:** acesso global alegado por Cortana, dados de suborno de Kohara, justificativas políticas de Titus/Jin-Woo e redução de estresse de 15% anunciada por V são declarações, não auditoria independente. Interrupção de comunicações solicitada por Price é ordem, cumprimento não demonstrado nesta passagem. Manifestações públicas narradas não equivalem a unanimidade planetária. O desenho do Atlas deve registrar a colaboração UNSC/Chief/Cortana sem inferir comando de toda UNSC por Chief.
+
+**Pendência A11-11:** acusação de Kohara sobre Imperador morto no trono (1200) contrasta com presença ativa do Imperador no arco 10 caps 4–31; pode ser desinformação da personagem, não morte nova confirmada. **A11-12:** identidade de Optimus continua não especificada apesar de fala autobiográfica; não atribuir automaticamente ao Bayverse. **Proposta:** futuro debate cultural com vozes distintas e espaço para discordância; distinguir apresentação pública, crença imperial e cosmologia local de dados científicos. Registrar autocontrole e negociação, sem importar coerção como mecanismo festivo. Diagramas 7.8/7.1. **Retomada: arco 11, linha 1381.**
+
+
+### Atualização 87 — linhas 1381–1620, continuação do segundo capítulo 10
+
+**Comando/filiações:** audiência denomina Ghost e Spartan não nomeado como Bravo (1391–1403), somando-se à 141 e à ALFA de registros anteriores; não resolver como transferência. Itami continua tenente e líder dos mesmos quatro militares. **A11-13:** seu grupo é chamado Terceira Unidade de Reconhecimento (1543) e Bravo-Japão (1553), apesar da denominação Delta recorrente nos caps 1–9; registrar aliases contextuais pendentes, não criar nova Bravo comandada por Itami. Gilgamesh afirma que permite à Baluarte lutar ao seu lado (1451): autoimagem independente, não revogação expressa dos títulos de Guardião do Graal/Executor concedidos no arco 03. Coringa chega fora da lista oficial, tolerado sob supervisão segundo narrador (1589–1601); não é comandante nem recruta formal identificado.
+
+**Vozes:** Ghost combina dureza e justificativa de missão; Kratos é apresentado por presença e cansaço, mas sua audiência não é mostrada integralmente. Gilgamesh é teatral, aristocrático e orgulhoso; Artoria usa cortesia, dever e lealdade; Dante rompe protocolo com pizza e humor provocativo; Vergil fala pouco, com controle e ameaça, contrastando com o irmão. Itami torna-se firme ao defender sua equipe; Lelei se define interlocutora científica/diplomática; Tuka permanece silenciosa neste trecho. V usa sarcasmo de hacker e encena revelação de arquivos; Coringa teatraliza absurdo e susto. Não copiar retórica de poder como voz universal de todos.
+
+**Tecnologia/cultura:** Mari dispõe de nanorrobôs médicos fornecidos por Cortana; visores de Tomita/Kurata detectam mana segundo narrativa. Lelei relata traduzir manuais da Baluarte e grimórios de Sadera: colaboração de conhecimento, sem chefia de departamento comprovada. Excalibur/Invisible Air, Gate of Babylon, Yamato/Rebellion e lâminas de Kratos são artefatos pessoais; nenhum é transferido ao governo. Declaração de V de divulgação de arquivos não comprova perda efetiva do cargo de Kohara ou julgamento; reivindicações econômicas de Gilgamesh são pessoais, não orçamento Baluarte.
+
+**Pendências:** A11-02 reforçada pelo retorno da grafia Alnus em fala de Itami (1549); variantes Tuca/Tuka, Lelei la Lalena/la Lelena e Emory/Emroy registradas como grafias no mesmo contexto, sem personagens novos. **A11-14:** entrada de Kratos é seguida por Pós-Fogo (1431), que relata pedido de perícia e efeitos não encenados; não fabricar diálogo ausente. Sem novas instalações. **Propostas:** demonstração cultural de tradução e ciência; mediação de Lelei com papel próprio; diálogos Dante/Vergil devem manter contraste. Convidados ao evento precisam de identidade e função confirmadas, não apenas presença na audiência. Diagramas 7.9/7.2. **Retomada: arco 11, linha 1621.**
+
+
+### Atualização 88 — linhas 1621–1860, fim do segundo capítulo 10, capítulos 11–12 e início do 13
+
+**Instituições/autoridade:** mensagem pública imposta por V anuncia Baluarte como lei; trata-se de proclamação coercitiva encenada, sem documento constitucional ou mecanismo administrativo que substitua automaticamente ONU/governos. Slayer reconhece Hitoshi e determina descanso na Terra Oca, alterando destino anunciado por Itami. Alnus permanece protegida por sistemas automáticos segundo Chief. Piña conserva comando das Rosas e recebe missão de obter recepção de Molt, não comando de tropas Baluarte.
+
+**Nova instalação confirmada:** Elysium, Base de Operações Avançadas na Terra Oca (cap 11, 1728), ativa, arquitetura Forerunner, engenharia Cybertroniana e contenção Argent. Setor de manutenção pesada, lazer com jukebox/suprimentos instalado por V, observatório, convés de lançamento e acampamento próximo a fonte termal; relação física com Nexus/Nexo/Ceifadora não esclarecida. Portais de Tóquio diretamente à Terra Oca e de Elysium para Sadera são narrados; destinos e caráter de transporte confirmados, permanência pública não demonstrada. Palácio de Jade identificado em Sadera, continua imperial neste trecho. Titãs classe Vanguard acompanham deslocamento, sem nomes/pilotos individuais; não confundir com Frota Vanguard naval.
+
+**Equipes e convivência:** ALFA, Bravo, Charlie e Delta com funções diferenciadas; Ghost novamente Bravo, Itami líder Delta, Charlie administra transporte e cuida dos cavalos das Rosas. Tuka e Lelei guias/tradutoras, não novas oficiais. Atreus aparece aprendendo sobre fauna com equipe de Itami, sob olhar de Kratos; sem ingresso militar. Marines UNSC trocam histórias com Shino/Kurata. Cortana cobra repouso de Chief com cuidado pessoal; Dante brinca com Vergil, que aceita pizza; Rory aprecia silêncio; Slayer e Kratos compartilham descanso reservado. O jantar e lazer de Elysium constituem precedente social concreto, distinto do churrasco somente mencionado no cap 7.
+
+**Pendências A11-15:** anúncio de todas as divisões juntas pela primeira vez (cap 12, 1763) tensiona coalizões e patrulhas anteriores; não usar como marco absoluto sem definição de todas. **A11-16:** dezenas de Pelicans em 1798 versus oito Pelicans e oito Black Hawks em 1802: contingente versus destaque local não esclarecido; não consolidar frota total. **A11-17:** Godzilla magenta Evolved caps 8–9 e brilho azul de repouso em 1714; alteração de cor não recebe explicação, identidade não duplicada. **A11-18:** audiência oscila entre bilhões de espectadores e lares (1639), métricas não equivalentes. **Propostas:** recreação inspirada no jantar de Elysium, música, diálogo entre soldados de origens distintas e tempo de descanso; exposição de arquitetura híbrida; portais festivos dependem de autorização específica e não herdam livre acesso desta expedição. Diagramas 8.0/7.3. **Retomada: arco 11, linha 1861.**
+
+
+### Atualização 89 — linhas 1861–2085, final do capítulo 13 e capítulos 14–18; encerramento verificado
+
+**Mudança institucional confirmada:** Molt abre os portões; Zorzal El Caesar é incapacitado sem ser morto e refém japonesa não nomeada é resgatada por Bravo (cap 14). No cap 15, senadores são mortos e prédio do Senado destruído; Piña é imposta como imperatriz sob supervisão da Baluarte (1943–1969). Registrar violência política e imposição, não aliança livre nem eleição. Destino pessoal final de Molt/Zorzal e condições administrativas posteriores pendentes. Delta protege Piña e retorna ao suporte/logística; não passa a ser subordinada à imperatriz.
+
+**Infraestrutura:** Hall dos Vórtices começa a ser construído na Elysium, supervisão V/Ratchet/Samuel Hayden, primeiras estabilizações descritas (cap 15, 1973–2001). Cortana e IA não nomeada monitoram; não substituir esta IA por VEGA sem fonte. Caps 16–18 mostram uso do salão e progresso, sem atestar conclusão integral de todos os portais. Ginza torna-se secundário, não desativado. Hangares da Terra Oca abrigam divisões aéreas; origem da Valquíria é externa e portal chega ao salão no cap 18, não prova que seja projeto próprio do Hall.
+
+**Comando e autonomia:** cap 16 concede autonomia total de movimentação a Delta, com dever militar Baluarte explícito; cap 17 amplia recursos próprios e reconhecimento contínuo. Itami é Primeiro Tenente Yōji Itami; Sargento Takeo Kurata e Cabo Azuma motoristas; Kuwahara veterano, sem patente/vice declarados. Tomita, Shino e Mari preservados. Rory, Tuka e Lelei integradas permanentemente à rotina de exploração como ponte mística/técnica; não atribuir-lhes patentes. Cap 15 chama Price e Ghost líderes da 141 na segurança da base (1959), sem estabelecer vice institucional. **Ghost comanda explicitamente Bravo na mobilização do cap 18 (2076), com Fisher e 47**: evolução contextual relevante diante de Price/Ford no arco 08 e Fisher/47 no arco 09; substituição permanente e vice ainda pendentes.
+
+**Divisões aéreas:** cap 17 lista ECHO/FOXTROTT com 20 F-35 e 25 F-22; cap 18 vincula diretamente ECHO a F-35 e FOXTROTT a F-22. GOLF/HOTEL aparecem em conjunto com 25 A-10 e 25 Su-57; associação individual sugerida pela ordem, não explicitada por frase independente. Guardar números como disponibilidade declarada nesse momento, não efetivo eterno. Líderes, vices, pilotos e patentes ausentes. Divisão Mecanizada inclui transporte/blindados/Jaegers; cap 13 associa veículos Charlie a essa denominação, sem prova de fusão administrativa ou novo comandante.
+
+**Encerramento e voz:** Valquíria não nomeada convoca Slayer ao Ragnarok no cap 18; aceitação prática e mobilização dos aliados fecham o arquivo, combate ainda não lido. Slayer combina imposição com delegação de liberdade operacional a Itami; Piña tenta evitar destruição e assume cargo sob ameaça; equipe Delta ganha função diplomática e exploratória própria. Não converter a Valquíria em Brunhilde por conhecimento externo antes de confirmação textual.
+
+**A11-19:** cap 16 anuncia encerramento de Sadera mas caps 17–18 acrescentam diretrizes e convite; esses capítulos também foram lidos, não encerrado prematuramente. **A11-20:** retomada da 141 por Price/Ghost e comando Bravo por Ghost documentam sobreposição, sem transferência formal. **Propostas para o evento:** pavilhão Delta de reconhecimento/cultura, interlocutores próprios de Sadera, mostra histórica do Hall em construção versus conexões futuras; galeria de aviação organizada por grupos confirmados, não demonstrações bélicas funcionais. Registrar autonomia das equipes para que organizem suas próprias participações.
+
+**Cobertura do arco 11 concluída:** todas as linhas 1–2085 lidas sequencialmente em nove blocos sem lacunas; final após capítulo 18 verificado. Há 20 títulos numerados, pois 7 e 10 se repetem; não corrigidos. SHA-256 da fonte: `38cd569b594f81bb85d797cdea1f34db4bd0821c5b0547fcc477a6d585b79202`. Total cumulativo herdado + continuação: **11/25 arcos (44%), 89 atualizações**. Diagramas mestre **8.1**, comando **7.4**. Próximo arquivo: **12-o-comeco-do-fim.md, linha 1**. Originais e site preservados; Atlas ainda não iniciado.
+
+### Quadro de comando consolidado ao fim do arco 11
+
+| Equipe | Liderança e vice | Integrantes/funções confirmados nesta continuação | Origem e grau de confirmação |
+| --- | --- | --- | --- |
+| ALFA | Chief e Slayer em coordenação conjunta cap 7; Slayer comando de campo; vice não nomeado | Titus/Ultramarines, Jin-Woo, Kratos, Saber e Shirou em cenas; conservar demais integrantes históricos | Baluarte; funções observadas, não exclusividade de filiação |
+| BRAVO | Ghost explicitamente comanda mobilização cap 18; Price coordena cap 6; histórico Price/Ford preservado; vice pendente | Fisher, 47, Ghost e Spartan sem nome; infiltração e resgate | Baluarte; permanência do comando Ghost a investigar |
+| CHARLIE | Comandante e vice não identificados | Engenharia, mobilidade, manutenção, apoio civil, defesa; nenhum nome pessoal atribuído por inferência | Baluarte; funções explícitas, contingente robótico/humano |
+| DELTA | Primeiro Tenente Yōji Itami; vice pendente | Shino, Mari, Tomita, Sargento Takeo Kurata, Cabo Azuma, Kuwahara; Rory/Tuka/Lelei integradas à exploração | Origem JSDF, vínculo militar Baluarte declarado cap 16, autonomia caps 16–17; Bozes pendente |
+| Força-Tarefa 141 | Capitão Price cap 6; Price/Ghost coordenação cap 15; vice formal não indicado | Ghost, Soap; Gaz preservado de arcos anteriores; não removido por ausência | Origem própria mantida; cooperação com ALFA/BRAVO não implica dissolução |
+| Ordem da Rosa | Piña; Bozez/Beibi liderança local cap 4; vice não confirmado | Bozes Co Palesti; capitãs Beefeater E Caty/Panache Fure Kalgi; Hamilton escudeira; Shandy batedora | Imperial externa; Piña imperatriz sob supervisão cap 15, estrutura interna não redesenhada |
+| ECHO / FOXTROTT | Comandantes e vices desconhecidos | F-35 / F-22 respectivamente, cap 18 | Divisões aéreas Baluarte; sem pilotos nomeados |
+| GOLF / HOTEL | Comandantes e vices desconhecidos | A-10/Su-57 em lista conjunta cap 17; distribuição individual pendente | Divisões aéreas Baluarte |
+| Divisão Mecanizada | Comandante e vice pendentes | Jaegers, blindados e transportes; colaboração Charlie e Autobots | Não equiparar automaticamente a Charlie ou ao comando de Optimus |
+
+Patentes não preenchidas por conhecimentos de outras franquias. Aliados, convidados, protegidos e titulares externos mantêm categorias próprias. Este quadro é um checkpoint histórico; descobertas posteriores devem acrescentar evolução e fonte.
+
+
+## Diário de leitura — Arco 12: O Começo Do Fim
+
+Fonte: [arco 12](../historias/cronicas-da-baluarte/12-o-comeco-do-fim.md), 1.672 linhas. Personagens divinos são as versões ficcionais desta fanfic; alegações do torneio não descrevem religiões reais.
+
+### Atualização 90 — linhas 1–220, capítulos 1–8 e abertura do 9
+
+Baluarte atravessa portal da Valquíria e ocupa setor humano da arena de Valhalla; não se estabelece soberania sobre toda dimensão. A convocante, ainda sem nome, propõe Völundr e Slayer recusa união. Heimdall é apresentador. Shiva primeiro oponente, derrotado fisicamente mas ainda vivo ao fim do bloco. A intervenção no cap 8 é atribuída a Zeus ou outro deus: identidade explicitamente incerta (194), não fixar Zeus por inferência.
+
+Kratos organiza acomodação das divisões no cap 2: liderança circunstancial durante atuação de Slayer na arena. Chief/Titus analisam, V/Ratchet prestam suporte técnico, Itami comanda Delta, 141 é distinguida de Bravo (48). G-Man é observador, não oficial nomeado. ECHO/FOXTROTT realizam apoio aéreo; líderes mencionados no cap 8 sem nomes/patentes. Comando Ghost de Bravo do fim do arco 11 não é revogado por sua apresentação junto de Price/Soap na 141. ALFA, Charlie e Delta preservam funções; nenhuma patente nova.
+
+Tecnologia: monitoramento da Praetor, energia Argent, propulsão e modo Berserk aparecem como capacidades fantásticas, não procedimentos reais. Personalidades: Slayer recusa dependência divina e responde com desafio verbal; Kratos reconhece experiência comum, Chief/Titus observam com disciplina, Itami/Shino demonstram espanto, Lelei analisa mana, Gilgamesh ostenta superioridade. Reações reiteradas não devem apagar estas funções específicas. **A12-01:** temperatura extrema relatada pelos sensores no cap 6 sem explicação da proteção da plateia; catalogar limite interno, sem extrapolar parâmetros físicos.
+
+Propostas para evento: galeria histórica de encontros dimensionais com identificação de crenças/versões e relatos das equipes; exposição cenográfica de tecnologia, sem reproduzir os combates como atividade com público. Diagramas 8.2/7.5. **Retomada: arco 12, linha 221.**
+
+
+### Atualização 91 — linhas 221–440, final do capítulo 9 e capítulos 10–16 (parcial)
+
+Shiva morre no cap 9; cap 10 confirma morte e atribui a Zeus a interferência antes ambígua. Odin propõe mudança de sede, recebe contraproposta de Slayer e conduz contenção de Zeus ao chegar. Não é nomeação de Odin como líder de toda Baluarte ou de todos os panteões. Portal estabiliza no Hall (cap 11, 270), comprovando conexão efetiva específica, sem concluir toda obra. **Coliseu da Terra Oca** é instalação ativa de treinamento, agora sede de torneio; nanotecnologia, hologramas Argent, monitoramento por IAs e autorreparo explícitos (caps 11–12). Não confundir com Coliseu romano do arco 09. Civis de Alnus e forças humanas assistem, Charlie protege espectadores. Godzilla acompanha de modo autônomo, não recebe ordem nem patente.
+
+Adão entra como representante humano independente; vence Zeus mas morre no cap 16 (432). Zeus está derrotado, não declarado morto neste bloco. Shino e Mari choram, Itami se descobre em respeito, Chief/Titus prestam continência, Jin-Woo ajoelha e reconhece limite diante da morte: evidências de vulnerabilidade e diferenças sociais além do combate. Adão fala com serenidade e motivação familiar; Odin é cauteloso, Zeus impulsivo; Slayer respeita Adão e se reconhece na determinação. Não atribuir capacidades médicas reais às explicações fantásticas da luta.
+
+**Pendências:** A12-02, mudança de sede sugerida e executada sem capítulo de negociação detalhada; convite não prova soberania sobre deuses. A11-17 prossegue com Godzilla azul, sem explicação de mudança Evolved. A12-01 proteção da plateia continua descrita genericamente por atuação de Charlie, sem justificar todas as escalas térmicas/cinéticas; não completar engenharia. Ausência de novo comandante/vice confirmada neste bloco. **Propostas:** memorial respeitoso a aliados e perdas, com contraponto emocional antes do espetáculo; holografia como recurso cultural, sem reproduzir a exposição dos civis ao combate. Diagramas 8.3/7.6. **Retomada: arco 12, linha 441.**
+
+
+### Atualização 92 — linhas 441–660, final do capítulo 16, capítulos 17–22 e parte do 23
+
+Funeral e sepultamento de Adão sob custódia Baluarte (cap 17); memorial visitado por Kratos/Slayer durante trégua (cap 22). Delta conduz esquife, FOXTROTT e Charlie participam de honras: precedente cerimonial, sem transformar protocolos bélicos narrados em atrações funcionais. Kratos se oferece autonomamente para enfrentar Apolo antes de solicitação de Slayer/Valquíria. Apolo morre no cap 21, Carruagem Solar derrubada cap 19; artefatos pessoais de Kratos e veículo divino não são frota Baluarte. Zeus sobrevive ao combate anterior e recebe curativos Argent (498), responsável médico não nomeado.
+
+Odin negocia trégua de 48 horas, aceita por Slayer e efetivamente transcorrida. Delta faz manutenção, Shino/Mari organizam suprimentos, Tuka/Lelei estudam com cientistas; Chief/Titus conduzem simulações sem novo cargo. Buda decide representar humanidade por iniciativa própria (cap 22), não recrutamento subordinado. Hades aparece entre deuses; Zerofuku é oponente. Itami organiza observação com drones, Lelei interpreta dados e Shino registra; leitura de intenção quântica é explicação da personagem para poder fantástico, não ciência verificável. Nenhum vice, nova patente ou instalação além do memorial é definido.
+
+Personalidades: Kratos impulsionado pelo luto e antagonismo olímpico; Slayer demonstra fraternidade diante de Adão; Shino transita do choro à indignação; Mari mantém cuidado/suprimentos; Buda irreverente e autônomo, contrapõe serenidade à frustração de Zerofuku. Preservar participação científica de Delta, não reduzir equipe a espectadores assustados.
+
+**A12-03:** cap 22 chama a próxima luta de terceiro combate (625), embora Shiva/Slayer, Zeus/Adão e Apolo/Kratos já tenham ocorrido; não renumerar. **A12-04:** marcador de citação residual sem fonte no cap 20 (542), não evidência adicional. **A12-05:** deuses reconhecem histórico de Kratos, mas coexistência entre variantes de Olimpo não recebe explicação; evitar fundir Zeus/Apolo locais aos do passado dele. **Propostas:** memorial e homenagem com participação voluntária das equipes; oficina de estudos comparados magia/tecnologia com autoria de Lelei; descanso e convivência entre exposições. Diagramas 8.4/7.7. **Retomada: arco 12, linha 661.**
+
+
+### Atualização 93 — linhas 661–880, final do capítulo 23, capítulos 24–28 e parte do 29
+
+Hajun emerge de Zerofuku e tenta atingir estrutura do Coliseu; Slayer intervém e o mata, Odin legitima intervenção (cap 24). Destino separado de Zerofuku não esclarecido. **VEGA identificada nominalmente** como IA que aciona alarme (682); isso não identifica retroativamente toda IA anônima de outros trechos. Pilares Argent e núcleos de sustentação mencionados; ataque repelido, sem destruição da instalação. Intervalo de duas horas é usado para limpeza/verificação. Poseidon é derrotado e desaparece no cap 27; Sasaki Kojiro vence como representante humano independente, sem patente Baluarte. Seu aprendizado, gratidão e humor sereno contrastam com desprezo de Poseidon. Buda interage informalmente com Itami, demonstrando liberdade de atitude.
+
+Davoth retorna por fenda no cap 28, alegando maleabilidade da morte no mundo híbrido. **A12-06:** derrota no arco 05 cap 45 confrontada com retorno no arco 12 cap 28; retorno confirmado, mecanismo apenas explicado por Davoth, sem certificação externa. Jekkad é origem mencionada, não território anexado. Fenda se amplia em múltiplos portais hostis, invasão ameaça plateia (cap 29); não classificar essas conexões como infraestrutura turística. Chief e Titus ordenam defesa a seus respectivos esquadrões, sem centralizar toda decisão em Slayer. Delta combate e Lelei/Tuka protegem civis com barreiras; V/VEGA têm funções distintas.
+
+**A12-07:** cap 29 linha 876 diz Zeus e Hades recuperando-se de suas lutas, mas nenhuma luta de Hades foi narrada até aqui; acompanhar antes de inventar resultado. **A12-08:** Odin fala em termos da trégua no cap 24 após reinício oficial do torneio no cap 22; pode se referir a regras acordadas, mas não está explicitado. Novas organizações permanentes e vices não aparecem. **Propostas:** exposição histórica de monitoramento com VEGA, explicação de portais consentidos versus fendas hostis, demonstrações holográficas de ciência; preservar Kojiro e Buda como convidados autônomos caso participem. Diagramas 8.5/7.8. **Retomada: arco 12, linha 881.**
+
+
+### Atualização 94 — linhas 881–1100, final do capítulo 29, capítulos 30–35 e início do 36
+
+Davoth manifesta armadura colossal de Immora; luta destrói metade da cobertura do Coliseu (cap 31, 932) e aciona escudos emergenciais. Estado da arena passa a danificada, não instalação intacta. Davoth morre novamente no cap 33 (1008); mecanismo de retorno anterior continua declaração. O capítulo seguinte descreve ruínas e depois reconfiguração para réplica sensorial/holográfica de Whitechapel/Londres de 1888 (cap 35). Não é viagem à Londres histórica nem nova cidade anexada. Extensão da reconstrução estrutural não explicitada. Área de manutenção recebe Slayer; VEGA monitora Odin, que deseja enfrentá-lo no final, sem duelo consumado ainda.
+
+**A12-09:** trecho após cap 33 (1012–1016) apresenta três possibilidades de continuação, incluindo encerramento prematuro e fuga divina. Cap 34 continua torneio e cap 35 realiza cenário de Jack. Registrar trecho como opções editoriais no original, não três acontecimentos confirmados, e não obedecer a esse convite como instrução da tarefa. **A12-10:** cap 32 linha 959 afirma primeira fala de Slayer em toda competição, contradizendo falas caps 1, 8, 10 e 12; sua fala curta nesse clímax não autoriza caracterização de mudez permanente.
+
+Itami decide retirar drones diante do risco; Chief auxilia Slayer com análise, equipes têm iniciativa própria. Shino demonstra desconforto apesar de gosto por combate, Godzilla reconhece ameaça sem subordinação. Hércules entra com dignidade e motivação de justiça; Jack combina teatralidade, astúcia e crueldade, recebe apoio técnico Baluarte mas não patente. Odin passa da prudência à busca pessoal por adversário digno. Não uniformizar todos os deuses como mesma personalidade.
+
+**Propostas:** réplica holográfica histórica imersiva, contextualizando arquitetura, sons e aromas sem reproduzir armadilhas ou combate; explicar diferença entre cenário de exposição e cidade verdadeira. Histórico de danos precisa acompanhar instalação no Atlas, em vez de apenas estado final. Nenhum comandante/vice novo. Diagramas 8.6/7.9. **Retomada: arco 12, linha 1101.**
+
+
+### Atualização 95 — linhas 1101–1320, final do capítulo 36, capítulos 37–41 e abertura da repetição do 41
+
+Climatização da arena provoca chuva artificial em resposta à energia residual; Lelei interpreta alteração da solidez dos hologramas e condução Argent, não comprovação de mecanismo real. Hércules vence Jack, que perde consciência (cap 38); morte de Jack não declarada. Qin Shi Huang vence e mata Hades (cap 39), recebe Völundr com Alvitr; Belzebu derrota Tesla, que morre com Gematria destruída (cap 40), vínculo Göndul; Zeus retorna explicitamente para enfrentar e vencer Leônidas, morto no cap 41, escudo Geirölul partido. Destino individual das Valquírias não descrito: não presumir sobrevivência ou morte por cânone externo. Nenhum campeão recebe patente/filiação Baluarte; apoio técnico a Tesla é colaboração.
+
+**A12-11:** cap 38 anuncia oitava rodada e 5–3, mas sequência lida contém sete confrontos identificáveis se Buda/Hajun é um confronto e Davoth contado; além disso, vitórias humanas anteriores e nenhum triunfo divino anterior narrado não explicam três pontos divinos. Preservar placares anunciados como dados do texto: 5–3 cap 38, 6–3 cap 39, 6–4 cap 40, 6–5 cap 41, sem inventar rodadas ausentes. A12-07 reforçada: primeira luta explicitamente narrada de Hades ocorre cap 39, após cap 29 dizer recuperação de lutas. **A12-12:** capítulo 41 recomeça em 1309 com mesmo título e abertura de 1262; confirmar extensão na próxima passagem sem ler como ressurreição.
+
+Odin deseja 6–6 e manda Heimdall garantir vitória divina seguinte; intenção/ordem comprovadas, mecanismo de manipulação não demonstrado. Chief mantém cautela enquanto Delta celebra; Delta também presta honras a Leônidas. Tesla otimista sobre progresso, Hércules protetor apesar de adversário, Qin orgulhoso e empático à dor, Belzebu melancólico, Leônidas obstinado. **Propostas:** exposição de imaginação científica contextualizada como ficção; memória dos campeões sem transformá-los automaticamente em convidados vivos. Sem chefias novas. Diagramas 8.7/8.0. **Retomada: arco 12, linha 1321.**
+
+
+### Atualização 96 — linhas 1321–1500, repetição do capítulo 41, capítulos 42–44 e parte do 45
+
+Repetição do cap 41 conclui o mesmo combate e placar, não segundo Leônidas ressuscitado. Cap 42 Khalid ibn al-Walid e Anúbis morrem; Valquíria vinculada ao primeiro não nomeada. Odin atribui ponto divino por regra declarada na ocasião, chegando ao 6–6 e convocando Slayer. Esta intervenção confirma manipulação de arbitragem específica, não resolve saltos anteriores do placar. Chefia de Khalid é título/história de campeão independente, não comando da Delta por receber continência. Chief cede suporte e depois sinaliza evacuação a Delta e Kratos (cap 43, 1425); execução integral ainda a verificar.
+
+Música identifica The Only Thing They Fear Is You como acompanhamento da entrada, sem letras reproduzidas. Odin projeta casa, mulher, criança e Daisy a partir da memória de Slayer: manifestação ilusória, não retorno dos familiares ou nova residência ativa. Slayer hesita, rompe ilusão e responde à escalada com desafio verbal. **A12-13:** cap 45 afirma ausência de compaixão (1474), enquanto caps 16–17 mostram fraternidade/luto e arco 11 cap 11 repouso e vínculos; tratar como caracterização hiperbólica local em tensão com cenas concretas, não traço absoluto. **A12-14:** alegação de primeira vez que baixa arma em toda saga (1454) não sustentada por cenas anteriores de guarda/repouso; não usar como marco exclusivo.
+
+Geradores centrais destruídos (cap 44, 1470); arena colapsa com forma gigante de Odin. Slayer convoca **Deus Irae** por VEGA; texto o identifica como Jaeger pessoal usado contra Kaijus (cap 45, 1500), fortalecendo ligação ao histórico DEUS IRAE. Não resolve ainda equivalência com DIES IRAE de 160 metros do arco 08, Hellwalker ou Hell-Breaker. Nenhuma instalação nova, nenhuma patente nova. **Propostas:** percurso histórico de música, memória e Jaegers; conservar pausa emocional de Slayer e capacidade de reconhecer perdas, sem inserir familiares falecidos como convidados vivos. Diagramas 8.8/8.1. **Retomada: arco 12, linha 1501.**
+
+
+### Atualização 97 — linhas 1501–1672, final do capítulo 45, capítulos 46–48 e epílogo; encerramento verificado
+
+**Desfecho e estados:** Slayer pilota DEUS IRAE por imersão/conexão neural; VEGA alerta risco e executa suporte. Tecnologia Maykr/infernal/terrestre, ancoragem dimensional e recolhimento em partículas para hangares dimensionais são confirmados como recursos ficcionais (caps 46/48). Unidade sofre danos, permanece funcional para recolhimento; reparo completo não confirmado. Não equivale automaticamente a DIES IRAE do arco 08, embora haja semelhanças. Odin morre cap 47; resultado anunciado 7–6 humanidade. Coliseu termina devastado em cratera, geradores/arquibancadas danificados, áudio restaurado por VEGA e sol interno estabilizando. Chief/Delta saem de abrigos; evacuação de todos os civis não é individualmente comprovada. Não marcar toda Terra Oca destruída a partir do título Mundo Morto: epílogo mostra habitação e projeto de reconstrução.
+
+**Comunidade e liderança:** Buda e Hércules escolhem ficar por curiosidade e compromisso com humanos. Hércules tratado, vivo após vitória sobre Jack. Brunhilde é explicitamente líder das Valquírias no epílogo (1649), Siegfried libertado das prisões de Odin e ligado afetivamente a ela. Ele fala por grupo que decide permanecer como vizinhos e aliados (1657–1663); não recebe comando militar ou governo de toda Terra Oca. Chief aceita, Delta baixa armas e Slayer aprova. Não identificar automaticamente a Valquíria convocante anônima com Brunhilde; liderança final confirmada, identidade retrospectiva ainda implícita.
+
+**Contradições centrais:** **A12-15:** Shiva morto e alma selada caps 9–10 (226–242), mas listado sobrevivente cap 48 (1615) e atravessando portal no epílogo (1641). Nenhuma ressurreição narrada: status contraditório, não escolher versão. **A12-16:** cap 47 (1574) declara poderes divinos extintos e portais fechados para sempre; cap 48 (1631) descreve retirada aos reinos e epílogo (1637–1669) reabre/fecha passagens, além de fenda de Siegfried. Distinguir encerramentos sucessivos e manter alcance temporal pendente. **A12-17:** cap 48 (1619) caracteriza Slayer como pouco falante, tensionando muitos diálogos do arco 11 e falas deste arco; registrar diferença de narração e contexto, sem reduzir personagem a traço único. **A12-18:** promessa de manutenção da ordem e proteção convive com destruição admitida da própria estrutura (cap 46, alerta VEGA), consequência narrativa a preservar.
+
+**Propostas dos 27 quarteirões:** representantes dessa comunidade híbrida podem organizar pavilhão cultural próprio, sem obrigação de obedecer a Slayer em cada atividade; Brunhilde como interlocutora das Valquírias, não comandante fictícia de todos. Hologramas/maquetes do Coliseu anterior e arruinado, memória de Adão e campeões; versões dos Jaegers com referências de origem. Presença de Shiva deve ficar bloqueada por continuidade pendente. Festa não deve pressupor Coliseu reconstruído ou acesso divino permanente.
+
+**Arco 12 concluído:** leitura sequencial de 1–1672, incluindo epílogo após capítulo 48. Capítulo 41 repetido não contado como segunda batalha. SHA-256: `d12c08793450896bb4351631db3f20af54860835e6e99e9e51b044cbd3edf6aa`. Progresso cumulativo: **12/25 (48%), 97 atualizações**; diagramas **8.9/8.2**. **Retomada exata: 13-o-reino-desconhecido.md, linha 1.** Apenas planejamento alterado; implementação Atlas aguarda todos os arcos.
+
+
+## Diário de leitura — Arco 13: O Reino desconhecido
+
+Fonte: [arco 13](../historias/cronicas-da-baluarte/13-o-reino-desconhecido.md), 1.616 linhas.
+
+### Atualização 98 — linhas 1–240, capítulos 1–7 e início do 8
+
+**Territórios externos:** Alsace pertence politicamente a Brune e tem Tigrevurmud Vorn como senhor; Dinant é local de batalha. LeitMeritz integra Zhcted, governado localmente pela Vanadis Ellen, com castelo, mercados, campos e treinamento. Sete Vanadis são mencionadas em tapeçarias, sem nomes adicionais. Rei de Brune não nomeado. Baluarte ainda não entra no enredo deste bloco; nenhum território deve ser anexado ao mapa de soberania por antecipação.
+
+**Pessoas/autoridade:** Vorn cumpre convocação real, é capturado e recusa proposta de general de Ellen. Cap 4 ela o chama aliado após ele salvá-la, cap 5 deixa de haver guarda armada; status político/jurídico de liberdade não formalizado. Ellen comanda cinquenta cavaleiros na expedição de apoio a Alsace; Lim é braço-direito (cap 7, 209), vice formal/patente pendentes. Titta, serva e amiga de infância, organiza defesa civil segundo relato de Bert, servo/mensageiro. Duque Thenardier é mandante relatado do ataque, brasão de suas tropas observado cap 8. Sua chefia de exército não equivale a coroa de Brune.
+
+**Vozes e cultura:** Vorn prioriza povo, promessa a Titta e competência artesanal, resiste a vantagens pessoais; Titta demonstra apego e iniciativa civil, não mera figurante. Ellen mistura orgulho, possessividade, cálculo territorial e respeito adquirido; Lim ainda sem diálogo próprio. Banquetes/jardins integram disputa diplomática e aproximação, não eventos Baluarte. Arifar e arco preto são artefatos pessoais; cavalos/carruagens são transportes locais, sem engenharia Baluarte.
+
+**A13-01:** Ellen se apresenta Eleonora Vorn (43), mesmo sobrenome do arqueiro; não inferir parentesco nem corrigir para nome de outra franquia. **A13-02:** apoio à viagem autorizado no final do cap 6, pedido e autorização repetidos no cap 7 sem transição clara; pode ser expansão da cena, não duas expedições confirmadas. **Propostas:** pavilhões culturais locais apenas após verificar contato e alianças; considerar memória de aldeias, produção rural e lideranças civis próprias. Diagramas 9.0/8.3. **Retomada: arco 13, linha 241.**
+
+
+### Atualização 99 — linhas 241–480, final do capítulo 8, capítulos 9–14 e parte do 15
+
+**Contato/infraestrutura:** Baluarte chega por vórtice nas montanhas ao norte de Alsace (caps 10–11), protege sobreviventes. Chief reconhece autoridade de Vorn, pactua base separada da vila e inicia **Base Zero**, também Base da Aliança (caps 12–13). Fundação concluída em 48 horas; hangar subterrâneo para BT/oficina Gipsy, muralhas, vigilância, fusão e centro de comunicações ALFA–HOTEL, central de comando e observação do vórtice. Portal declarado permanente por Chief e mostrado conectado à Terra Oca, com filtragem fantástica de contaminação (cap 14). Aliada local, Alsace não é automaticamente anexação de Brune/Zhcted.
+
+**Autoridade e equipes:** Chief apresenta patente Suboficial John-117 e nome Comando Interdimensional das Forças Aliadas (cap 12, 381), relação institucional com denominações anteriores a mapear, não criar comando paralelo sem prova. Comanda construção com supervisão técnica Itami (397); Delta usa equipamentos de construção, função adicional sem revogar Charlie. Vorn é enlace diplomático e ordena captura não letal de espiões com concordância de Chief e consulta de 47 (cap 15): decisão local autônoma confirmada. Lim explicitamente **imediata** de Ellen (249), função de segunda autoridade contextual confirmada; patente desconhecida. Titta protege crianças e organiza alimentação, valorizando capacidade civil. GOLF explicitamente opera A-10 (353), resolvendo metade da distribuição pendente; HOTEL ainda não vinculada diretamente a Su-57 nesta passagem. Jack Cooper pilota BT; Gipsy lidera Jaegers circunstancialmente, pilotos não indicados.
+
+**Inventário narrativo:** dois Abrams SEPv4/quatro T-90 no desembarque; não frota total. M-ATV Delta, F-35/ECHO e F-22/FOXTROTT, A-10/GOLF, Optimus sem variante. Sombras de Ferro é espionagem de Thenardier, não Exército das Sombras de Jin-Woo. Chefia não nomeada. Ellen mantém orgulho e espanto; Vorn prioriza civis e limita violência; BT explica, Chief dialoga e reconhece anfitrião, 47 consulta autoridade local; Titta reclama da rotina alimentar, voz cotidiana distinta.
+
+**A13-03:** cap 14 descreve Terra Oca sem sol (439), em contraste com sol interno/artificial no arco 12 epílogo; pode ser região, porém não explicitado. **A13-04:** Jaegers descritos como sentinelas da Terra Oca e passagem condicionada à ameaça (445), após presença física em Alsace cap 11 e oficina Base Zero cap 13; registrar uso geral versus estado local, sem removê-los do inventário. **Propostas:** pavilhão de agricultura/gastronomia de Alsace e história da Base Zero com anfitriões; delegação de funções civis e técnicas, sem todo diálogo depender de Slayer. Diagramas 9.1/8.4. **Retomada: arco 13, linha 481.**
+
+
+### Atualização 100 — linhas 481–720, final do capítulo 15, capítulos 16–22 e início do 23
+
+**Tecnologia e estados:** contenção não letal de espiões executada, sem morte anunciada; Vorn recebe enviados reais. Drones sofrem interferência mágica, motivando **Operação Órbita de Prata**: autorização de Vorn, coordenação Chief, engenharia incluindo profissional ECHO não nomeado, calibração BT e blindagem Pele de Vento feita por Ellen. Lançamento cap 19, imagens orbitais/mapa cap 20: satélite ativo, silo montanhoso e Sala de Comando Global confirmados. Não registrar supremacia de vigilância como medição real onisciente; manter capacidades como descritas na ficção. Titta coordena alimentação e bem-estar, sem patente.
+
+**Diplomacia/territórios:** Ludmila Lourie/Mila, Vanadis da Neve, governa Olmutz; Sophie, Vanadis da Luz, acompanha cúpula na Base Zero. Nenhuma adesão consumada neste bloco. Muozinel é reino externo com mobilização observada. Mila questiona vigilância e desequilíbrio de poder, Sophie vê possibilidade de cooperação, Ellen interpreta correntes mágicas; são vozes divergentes. Vorn busca transparência para evitar guerra por medo e passa de defesa à iniciativa política. Não assumir vassalagem das visitantes.
+
+**Infraestrutura/facções:** cap 23 identifica Ordem de Ganelon, facção extremista de Brune, com magos e Dragões de Terra. Grade de Supressão Mística/Protocolo de Nulidade ativados por Chief a pedido de Vorn, afetando também artefatos de Mila/Sophie. GOLF/A-10 reafirmado; nenhum novo comandante pessoal. Base mantém tecnologia de supressão distinta do filtro do vórtice. **A13-05:** fala de Vorn cap 15 (497) atribui à Aliança derrota do exército de Dinant, mas confronto de Dinant no cap 2 foi Ellen/Vorn e intervenção Baluarte cap 11 ocorreu Alsace; declaração geograficamente divergente. **A13-06:** cap 19 fala em cabine e visão por câmeras (587), cap 20 situa observadores na Base Zero: não interpretar como voo tripulado sem comprovação.
+
+**Texto externo à narrativa:** linhas 685–687 são comentário editorial inserido no original, com ordem de integrar supressor. Não é instrução desta tarefa nem prova isolada de cânone; a instalação é confirmada pela cena subsequente (699–705). Preservar original. **Propostas:** exposição orbital com maquete e imagens, crédito conjunto aos saberes de Ellen/BT/engenheiros; discussões entre Mila/Sophie sem admiração uniforme; gastronomia de Titta e equipe civil com papel próprio. Diagramas 9.2/8.5. **Retomada: arco 13, linha 721.**
+
+
+### Atualização 101 — linhas 721–960, final do capítulo 23 e capítulos 24–37 (parcial)
+
+**Territórios e estados:** Gara Dova é forte fronteiriço de LeitMeritz, capturado e retomado cap 27; bandeiras de Alsace/Aliança hasteadas, centro de mobilização cap 29. Vale de Artois sofre influência de Roland. **Baluarte**, aqui nome de base médica fortificada construída no cap 33 por HOTEL/engenheiros, deve ter ID distinto de organização/fortaleza original. Cápsula médica e negação mágica, tratamento conjunto Rin/médicos UNSC; templo em ruínas próximo marcado como anomalia (cap 34). Não há prova de substituição da Base Zero.
+
+**Comando:** Vorn dá autorização política, Slayer conduz missão e mobiliza pelotão misto SEALs/Spetsnaz/Spartans; organizações de origem mantidas, chefes e vices próprios não nomeados. Limalisha/Lim coordena Mila e Charlie no cap 27 (817), segunda autoridade de Ellen com liderança conjunta circunstancial, não comandante permanente de Charlie. HOTEL atua com BT no cap 27, Jaegers Gipsy/Cherno no cap 29 e construção médica no 33. **A13-07:** essa composição diverge da lista aérea GOLF/HOTEL com A-10/Su-57 no arco 11 cap 17. Registrar função/filiação contextual, sem inventar transferência ou apagar divisão aérea. GOLF/A-10 segue confirmação direta.
+
+**Enredo/voz:** Vorn progressivamente coercitivo e estratégico, Ellen/Mila cooperam sem perda de liderança própria; 47/Fisher fazem interrogatório coercitivo, cujas informações iniciais sobre pacto Roland/Thenardier são declarações sob pressão, depois Roland hostil observado. Vorn se fere ao proteger Ellen; Rin reconhece limites de cura tecnológica diante de erosão de alma; Titta tenta ajudá-lo e sofre possessão. Slayer interrompe transe de Vorn por intervenção fantástica; destino da possessão de Titta não resolvido neste bloco. Sem descrever métodos de violência ou tratar consequências mágicas como medicina real.
+
+**A13-08:** Vorn está remotamente na Base Zero cap 26 (771), mas dispara flechas no forte cap 27 (803), sem viagem narrada. **A13-09:** vórtice/satélite de reconhecimento de baixa órbita caps 16–20 passa a Olho de Deus geoestacionário cap 37 (941), e ataque orbital é descrito caps 23/33 sem implantação desses sistemas; manter atributos por fonte, capacidade/identidade evolutiva pendente. **A13-10:** posse de Titta cap 35 e resgate de Vorn cap 36 são seguidos por comando de Vorn cap 37 sem resolução dela; não concluir cura. **Propostas:** exposição de resgate médico/cooperação entre Rin e UNSC, liderança de Lim e especialistas, catálogo de veículos com ambiguidade HOTEL explícita. Diagramas 9.3/8.6. **Retomada: arco 13, linha 961.**
+
+
+### Atualização 102 — linhas 961–1200, final do capítulo 37, capítulos 38–44 (parcial)
+
+**Operações e inventário:** cinco F-35/ECHO fazem demonstração; Charlie opera dez Abrams nesta coluna, comandante de carro não nomeado. Bravo/47/Fisher combatem flanco de Khaba na floresta Whispering; Khaba morre cap 40, distinto de general supremo Kasim, morto cap 42. HOTEL inclui Gipsy Danger, Cherno Alpha e Striker Eureka cap 41, pilotos não nomeados, reforçando A13-07. Apache/Black Hawk participam da ação com Chief e Vorn. Cap 43 mobiliza 250 F-18 e quarenta B-2 a partir de Nexus, ataques de B-2 confirmados; quantidades desta mobilização, sem filiação permanente atribuída por suposição.
+
+**Autoridade:** cap 43 (1127–1153) explicita Slayer no comando militar final e Vorn designado para política/diplomacia de Brune/Zhcted. **A13-11:** Vorn vinha emitindo ordens táticas; pode haver delegação contextual, mas o texto não formaliza cada limite. Conservar ambas as evidências, sem apagar iniciativa local ou transformar a palavra dono, usada por Vorn, em propriedade jurídica de aliados. Slayer designa Chief/Titus para ALFA, Itami/Delta para vanguarda e Lelei/Rin para tradução/selos; são atribuições de missão, não novas chefias permanentes.
+
+**Legitimidade e cultura:** Loire Bastien, prisioneiro extraído por Bravo, revela-se princesa Regin Estelle, herdeira tida como morta em Dinant; identidade confirmada pela narração e memórias compartilhadas de Vincennes, prova institucional ainda planejada. Artesium é capital. Saint-Groel, complexo sagrado com arquivos e relíquias, teria entradas na praça central, Templo de Mosha e cemitério. Regin relata vínculo de sangue da Casa Charles, Durandal e mito do Rei da Bala Mágica; santuário ainda não visitado. Hipótese de Slayer sobre terminal biológico é interpretação, não tecnologia comprovada.
+
+**Pendências:** **A13-12**, extração/captura de Loire e interferência Charles surgem sem preparação explícita; não inventar batalha anterior. **A13-13**, cap 42 encerra derrota de Muozinel, cap 43 volta a planejar bombardeio sem esclarecer se nova etapa ou retomada narrativa. A13-10 permanece: controle do arco de Vorn não comprova resgate de Titta. Slayer mantém falas extensas e perguntas técnicas; Regin preocupa-se com legitimidade, Vorn admite limites enquanto endurece ameaças. **Propostas:** memória histórica com curadoria local; preservar debate entre poder político, militar e conhecimento especializado, sem exposição de relíquias como propriedade Baluarte. Diagramas 9.4/8.7. **Retomada: arco 13, linha 1201.**
