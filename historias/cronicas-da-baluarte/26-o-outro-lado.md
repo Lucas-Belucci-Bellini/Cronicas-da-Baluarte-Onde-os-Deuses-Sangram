@@ -35453,6 +35453,26 @@ O Kratos mastigou. Não pediu que ele fosse embora. O Slayer ficou no degrau, ol
 
 O Kratos olhou para ele. Depois empurrou o prato vazio de lado e pegou uma fruta.
 
+Deadpool apareceu com dois copos de água. Viu que Kratos ainda olhava de vez em quando para a área dos deuses e dispensou a piada que já tinha pronta.
+
+**Deadpool:**
+
+— A cozinha separou água para quem ficou de pé a noite inteira. Deixo aqui?
+
+**Kratos:**
+
+— Deixe.
+
+Deadpool pôs um copo ao alcance dele e ofereceu o outro ao Slayer.
+
+**Slayer:**
+
+— Obrigado, Wade. E pede ao Price para trocar comigo depois. Quero conversar com a Rias antes de ela ir embora.
+
+**Deadpool:**
+
+— Recado entregue. Prometo não chamar isso de folga.
+
 **Kratos:**
 
 — Você também fica olhando.
@@ -35580,6 +35600,24 @@ O Issei olhou para o salão. Para a Rias, dançando com o Kiba, porque o Kiba ti
 *Ele está esperando por isso faz um mês.*
 
 ### O primeiro passo
+
+Price cobriu o pé da escadaria por alguns minutos. Slayer encontrou Rias perto da mesa dos jovens, já sem os olhares presos na área dos deuses.
+
+**Slayer:**
+
+— Desculpa pela cena com Kratos. Eu devia ter falado com ele mais perto. Você recebeu os convidados; não era justo deixar o salão inteiro descobrir uma guerra antiga daquele jeito.
+
+**Rias:**
+
+— Meu irmão já está conversando com Zeus. O que eu preciso saber para amanhã?
+
+**Slayer:**
+
+— Kratos sabe que não é o mesmo homem. Ainda assim, vou perguntar a ele se prefere outra mesa. Zeus também pode escolher distância. Ninguém aqui precisa encenar paz para uma fotografia.
+
+**Rias:**
+
+— Obrigada por me avisar antes de decidir os lugares.
 
 O Issei levantou da cadeira e levou o prato até a mesa. A conversa com o Ddraig não tinha acabado, mas ele precisava dizer aquilo a alguém que não estivesse dentro do braço.
 
@@ -36237,9 +36275,7 @@ O Sirzechs sentou. O Price permaneceu por perto, fingindo que só protegia o suc
 
 ### O pé da escadaria
 
-O Slayer não se espalhou.
-
-Ficou no pé da escadaria, encostado na parede, do lado da balaustrada de mármore. A noite inteira. Do mesmo jeito que na primeira.
+O Slayer continuou a maior parte da noite no pé da escadaria, onde via a área dos deuses e a saída lateral. Quando Price assumiu o posto, ele atravessou o salão para ouvir o nobre de monóculo acusar Soap de inventar regras no truco. Voltou com uma carta na mão e uma história sobre ter perdido para o mesmo truque anos antes. O nobre exigiu revanche; Slayer prometeu uma partida depois do turno.
 
 Os deuses passavam perto dele quando desciam para pegar comida, ou quando subiam de volta. E todos olhavam. Alguns de lado. Alguns direto. A mulher de olhos dourados parou na frente dele uma vez, olhou para o visor um tempo comprido e foi embora sem dizer nada. O irmão de cabeça de chacal cheirou o ar perto dele e fez uma careta. A velha quieta do canto nem olhou. Mas, quando passou, inclinou a cabeça.
 
@@ -36975,6 +37011,20 @@ A Serafall gritou. Encostou do lado da armadura, levantou o celular, fez o V com
 
 A foto ficou boa. A Serafall mostrou para todo mundo no salão a noite inteira.
 
+Deadpool pediu licença para entrar na próxima. Serafall quis uma foto com os dois, mas o Slayer apontou para a escadaria.
+
+**Slayer:**
+
+— Quando Price me render. Até lá, você consegue uma foto do Wade explicando ao nobre por que perdeu no truco.
+
+**Deadpool:**
+
+— Isso pode levar a noite toda.
+
+**Serafall:**
+
+— Melhor ainda. Eu tenho espaço no celular.
+
 ### O Ajuka, o Shockwave e o Zeoticus
 
 Numa varanda lateral, longe da música, o Ajuka e o Shockwave continuavam a conversa da madrugada. O Shockwave não cabia no salão, então estava do lado de fora da varanda, de pé no jardim, com o olho amarelo na altura da balaustrada. O Ajuka estava sentado nela, de pernas para fora, com um caderno no colo, desenhando.
@@ -37161,7 +37211,7 @@ O Sirzechs riu. A Baluarte não tinha resolvido a paz entre facções naquela no
 
 ### O canto do Loki
 
-O Slayer ficou no pé da escadaria a noite inteira. Como nas outras.
+Price assumiu a escadaria por vinte minutos, e Slayer cumpriu a promessa da véspera: sentou na mesa do truco com o nobre de monóculo. Perdeu uma rodada, ganhou outra e ouviu Soap discutir as regras nas duas. Deadpool marcou o placar num guardanapo que ninguém conseguiu ler. Depois Slayer agradeceu a partida e voltou ao posto.
 
 E o Loki ficou na coluna dele. Como nas outras.
 
@@ -37291,19 +37341,19 @@ O Price apareceu ao lado do Slayer com a bandeja de chá. Não perguntou o que t
 
 **Price:**
 
-— Mais uma noite.
+— Amanhã tem mais uma noite.
 
 **Slayer:**
 
-— Quatro.
+— A quarta. Se o Loki continuar conversando sem agir, deixamos a equipe aproveitar.
 
 **Price:**
 
-— Quatro noites.
+— E você aproveita também quando eu te render.
 
 **Slayer:**
 
-— Quatro.
+— Combinado.
 
 O Price deixou a caneca na balaustrada. O Slayer não bebeu. Mesmo assim, o chá ficou ali, perto o bastante para que ele pudesse pegar quando quisesse.
 

@@ -4076,3 +4076,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 50 — Balance Breaker:** 3.260 palavras (16,30 min). Mantidos o encontro de Koneko e Kuroka, a transformação de Issei, a decisão de Koneko sobre perseguir a irmã e o aviso da presença de Odin e Zeus. A demonstração aos conselheiros é previamente combinada: caças sem armamento ativo sobre o platô desocupado, guardas avisados e área reservada para os visitantes.
 - **Continuidade:** a autonomia de Koneko permanece central; Rias conhece a observação de segurança de Ghost. A apresentação não altera a promessa de Slayer de evitar surpresas militares aos moradores. 90 títulos e 90 marcadores de fim preservados; arcos 1–25 não alterados.
 - **Diagramas cumulativos:** mestre v15.43 e comando v14.46. Próximo lote: capítulos 51–53; a passagem 29 conclui a primeira metade dos 90 capítulos do Arco 26.
+
+
+### Passagem 30 — Kratos, deuses e convivência, capítulos 51–53 (16/12/2026)
+
+- **Capítulo 51 — Zeus e Kratos:** 3.622 palavras estimadas (18,11 min a 200 palavras/min). Deadpool ajuda Kratos sem fazer humor com sua lembrança traumática. Slayer conversa com Rias sobre a exposição pública do conflito e pede que ela participe da escolha dos lugares para a noite seguinte. A segurança do palácio permanece com a família anfitriã.
+- **Capítulo 52 — A Baluarte se enturma:** 3.460 palavras (17,30 min). Slayer cumpre parte do turno de vigilância, passa pela mesa de truco e promete uma partida quando for rendido. A convivência não depende de ele permanecer imóvel na escadaria a noite inteira.
+- **Capítulo 53 — A área dos deuses:** 3.286 palavras (16,43 min). Serafall fotografa Slayer com seu consentimento; Deadpool participa da brincadeira. Slayer cumpre a partida prometida, antes de retomar o posto. Corrigida a referência à quarta noite: ela ainda ocorrerá no dia seguinte.
+- **Estrutura e continuidade:** 90 títulos e 90 encerramentos preservados; Loki continua observando sem que sua ameaça seja antecipada. Contagem aproximada inclui Markdown. Arcos 1–25 intactos.
+- **Diagramas cumulativos:** mestre v15.44 e comando v14.47; diálogos e turnos de vigilância não mudam a hierarquia. Próximo lote: capítulos 54–56.
