@@ -6789,7 +6789,7 @@ Ele vendia coisa na internet. Fazia contrato de demônio pela internet, coisa qu
 
 E ninguém, até aquela semana, tinha pedido para o Gasper achar alguma coisa sobre os transferidos.
 
-Quem pediu foi o Issei. Na segunda-feira. Sentado no chão do lado da caixa, falando com o buraco.
+Quem pediu foi o Issei. Na segunda-feira seguinte ao encontro no parquinho, já depois das conversas de sexta-feira. Sentado no chão do lado da caixa, falando com o buraco.
 
 **Issei:**
 
