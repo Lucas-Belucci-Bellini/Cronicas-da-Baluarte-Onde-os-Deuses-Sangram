@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 14.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 14.3
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1052,6 +1052,9 @@ flowchart TD
  BARR20 --> SAB20[Dispositivo de Johannes detectado pelo narrador cap 40; efeito pendente]
  MET20 --> DESV20[Dispositivo oculto desvia Vajras a Barragem cap 43]
  BARR20 --> FLO20[Floresta experimental de Lindow: defesa e dano caps 44-50]
+ DESV20 --> DESAT20[Dispositivo clandestino destruido cap 54]
+ FLO20 --> FOR20[Fortaleza da Barragem: reivindicada por Slayer cap 54; reconhecimento pendente]
+ FE20 --> ARK20[Projeto Ark: foguetes e tanque vazio caps 56-57; status futuro pendente]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1084,7 +1087,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 13.5
+## 14. Diagrama de comando das equipes — versão 13.6
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1877,6 +1880,10 @@ flowchart TD
  TSU20 --- RESCMD20[Ordena resgate e retirada geral Fenrir caps 45,47,50]
  B --- EQ20[ALFA a PAPA listadas cap 49 com LIMA ausente; 15 nomes]
  AN20 --- TEMP20[Com Lenka e Iroha recebe comando circunstancial solo cap 49]
+ OGU20 --- JOHC20[Cumplicidade Johannes-Oguruma confirmada ao leitor cap 51]
+ FEN20 --- KAN20[Kanon e Gina: reforcos Fenrir cap 52, chefias nao confirmadas]
+ AN20 --- AUT20[Rejeita propriedade e defende autonomia caps 59-60]
+ B --- DOM20[Slayer declara dominio Baluarte sobre mundo cap 60; soberania externa pendente]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2792,3 +2799,14 @@ Operação Meteoro: âncoras instaladas, Bravo/Charlie designadas para região d
 Fim cap 42, caps 43–50 parcial. Johannes aciona dispositivo clandestino na Barragem ao contador 151, desvia Vajras para assentamento/floresta; Annette detecta e Lenka identifica no mapa, mas omitem destino a Tsubaki por medo de expor comunidade. Tsubaki percebe anomalia, concede reconhecimento a Lindow e, ao perder seu sinal, ordena resgate, posteriormente retirada geral após meta de mil núcleos. Lindow defende floresta, unidade se reúne e Dyaus Pita a invade. Relação entre árvores e repelência é limitada: Pita atravessa a área, e Annette interpreta adaptação biológica, não prova universal. Slayer dá comando **temporário** a Lenka, Annette e Iroha sobre contenção em solo enquanto ele enfrenta Pita; Lindow mantém liderança Fenrir. Sakuya assume liderança tática momentânea cap 47, sem vice permanente.
 
 Cap 49 enumera quinze equipes ALFA, BRAVO, CHARLIE, DELTA, ECHO, FOXTROT, GOLF, HOTEL, INDIA, JULIETT, KILO, MIKE, NOVEMBER, OSCAR, PAPA, **omitindo LIMA**, apesar de ALFA–PAPA coletiva e LIMA confirmada nos arcos anteriores. **A20-22:** preservar divergência quinze/dezesseis, não dissolver LIMA. **A20-23:** cap 47 fala oito guerreiros e lista oito, mas Sakura anterior não consta; Sakuya ocupa esse lugar, identidade ainda não fechada. **A20-24:** cap 44 Lenka esconde informação de Tsubaki; cap 45 ela descobre perda de sinal e envia apoio, sem evidência de que saiba da comunidade da Barragem. **A20-25:** implantação do dispositivo de Johannes é narrada, alcance causal desvio observado; o que ele pretende com “Nova” ainda pendente. **Evento:** apresentar funcionamento da floresta e depoimentos dos moradores, disputa de prioridade Fenrir/Baluarte e custos do sigilo; não usar “comando de todas as equipes” como promoção de Lenka. Diagramas 14.2/13.5. Arco 20: 1740/2045, 19/25 completos. **Retomada exata: linha 1741.**
+
+
+### Arco 20 — passagem final (linhas 1741–2045/2045)
+
+Fim cap 50, caps 51–60. Hibari rastreia comando do dispositivo ao terminal de Oguruma; Tsubaki ordena busca. O leitor vê cumplicidade de Johannes e Oguruma, enquanto a comunicação pública de Johannes atribui toda sabotagem ao médico. **Distinguir prova do leitor e conhecimento das personagens.** Kanon e Gina lideram chegada de reforços cap 52, sem chefias permanentes nomeadas. Slayer derrota Dyaus Pita cap 53; VEGA localiza dispositivo clandestino, destruído cap 54. Tsubaki mantém autoridade operacional Fenrir na Sede; Slayer **declara** Barragem território Baluarte e abre acesso aos God Eaters. A fala sobre “verdadeiro juramento” é política, sem adesão individual documentada dos presentes nem reconhecimento territorial externo.
+
+Projeto Ark mostra foguetes e tanque vazio caps 56–57. Johannes conclui que Annette é a antiga massa biológica; a cena anterior de transformação corrobora vínculo, mas hipóteses dele sobre adoção e intenção de Slayer não são fatos certificados. Johannes chega à Barragem com guarda; Annette reivindica autonomia e rejeita ser propriedade. Slayer contém escalada e ouve Johannes; o arco termina em confronto verbal, **sem morte ou prisão do diretor**. Sua fala final de “Baluarte tomará conta deste mundo” é reivindicação de Slayer e enquadramento narrativo, não comprovação de soberania reconhecida por Fenrir, civis, outras regiões ou estados. Annette mantém personalidade e agência próprias apesar de linguagem de subordinação anterior.
+
+**A20-26:** cap 52 chama Kanon/Gina líderes dos reforços, cap 53 descreve “God Eaters das equipes ALFA a PAPA”, confundindo associação Fenrir e designações Baluarte; não absorver contingente inteiro. **A20-27:** cap 54 reivindica independência da Barragem, mas seus moradores não são consultados em cena. **A20-28:** cap 57 diz tanque vazio embora cap 33 mostre Annette emergindo em outra câmara de Aegis; relação exata dos recipientes/locais não está resolvida. **A20-29:** cap 60 anuncia fim da Fenrir, mas Tsubaki, Sede, unidades e instalações ainda operam; marcar como declaração política, não dissolução administrativa confirmada.
+
+**Para reconstrução histórica:** apresentar Sede Fenrir, Ilha Aegis, Barragem e Infinity como ambientes distintos; projeto Ark/Aegis separados; estados construída/em construção/reivindicada; voz civil da Barragem, ética da pesquisa, autonomia de Annette, decisão operacional de Tsubaki, memória de Lindow e evolução de Lenka/Alisa. **Arco 20 concluído:** leitura sequencial 1–2045, 60 capítulos, 9 passagens; 20/25 arcos (80%). Diagramas desenhados 14.3/13.6, propostas 15.22/15.15 dos arcos anteriores ainda requerem incorporação. Originais preservados. **Retomada exata: arco 21 linha 1, após página dos diagramas e integração solicitadas.**
