@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 13.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1035,6 +1035,9 @@ flowchart TD
  B --- INF20[UNSC Infinity: vigilancia orbital e capsulas de insercao caps 1-4]
  INF20 --> LAB20[Laboratorio Infinity: visita de Sakaki e pesquisa Oracle-Argent cap 8]
  LAB20 --> MOD20[Modulo de Interface Argent: projeto simulado cap 9, sem aplicacao]
+ LAB20 --> DUAL20[Projeto Deidade: Veste e Unidade de Assalto demonstradas caps 10-12]
+ INF20 --> RUS20[Resgate de transporte e Su-35 russos no hangar caps 11-13]
+ GE20 --> OURO20[Ouroboros: ameaca detectada cap 13, confronto cap 14]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1067,7 +1070,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 12.9
+## 14. Diagrama de comando das equipes — versão 13.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1836,6 +1839,10 @@ flowchart TD
  FEN20 --- NOV20[Equipe November: recebe Sakaki na Infinity caps 8-9; colaboracao]
  FEN20 --- TSB20[Johannes encaminha visitantes a Tsubaki cap 7; autoridade local]
  DESC20 --- PER20[Optimus, Bumblebee e BT: perimetro temporario cap 7]
+ TSU20 --> RES20[Autoriza Lindow e Sakura a acompanhar resgate cap 11]
+ B --- NAG20[Nagumo: piloto da Infinity caps 12-14; identidade com Hajime incerta]
+ B --- TAT20[Tatsuya Shiba: intervem contra Ouroboros cap 14]
+ B --- BRUS20[Su-35 russos customizados Baluarte: pilotos nao nomeados cap 12]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2701,3 +2708,12 @@ A **UNSC Infinity** observa teste por sinais obtidos indevidamente (cap 1); o m�
 Caps 5–9 (parcial). Slayer instrui Lenka a manejar a God Arc e fala com humor seco, depois orienta proteção dos civis mesmo diante da escala da Infinity. **Infinity** aproxima-se da Sede do Extremo Oriente; o texto diz “quase 6 km”, estimativa que não resolve 5,6/5,69 km. Johannes interpreta chegada como ameaça à autoridade; Sakaki como oportunidade científica. Fenrir conserva direção local: Johannes manda avaliar danos e remete visitantes à capitã Tsubaki (cap 7). Slayer determina perímetro temporário a Optimus, Bumblebee e BT, sujeito a varredura e retorno à nave, sem indicação de ocupação permanente. Lenka ampara Hibari; o desmaio dela dá contraste humano ao poder percebido, sem retirar competência profissional prévia.
 
 Sakaki recebe autorização de Slayer para visitar laboratório da Infinity; **NOVEMBER** o conduz e um engenheiro da equipe participa do desenho do Módulo de Interface Argent. Tecnologia de interface Oracle-Argent é **projeto/simulação no cap 9**, aplicação a Lenka planejada, não tratamento consumado. A fala do técnico sobre a natureza da Energia Argent é caracterização e afirmação de personagem, não prova científica independente. **A20-04:** “Sede Leste” no cap 9 parece denominação abreviada da Sede do Extremo Oriente, identidade geográfica não demonstrada explicitamente. **A20-05:** dispositivo proposto promete ligação neural indolor e estabilidade por simulações; resultados clínicos ainda não verificados. **Evento:** laboratório histórico de tecnologias fictícias, diferenciar protótipo de uso real; mostrar as reações distintas de Johannes, Sakaki, Tsubaki, Hibari e Lenka. Diagramas desenhados 13.6/12.9. Progresso arco 20: 360/2045; 19/25 completos. **Retomada exata: arco 20, linha 361.**
+
+
+### Arco 20 — passagem 3 (linhas 361–540/2045)
+
+Fim do cap 9, caps 10–14 (parcial). Projeto Deidade mostra **Veste de Combate** com seis configurações e **Unidade de Assalto** espada/metralhadora. No cap 10 Lenka consente em começar; no cap 11 já usa manopla, e no 12 ativa armadura e armamento no resgate de **Alisa Ilynichna Amiella**. A transição entre protótipo e aplicação ocorre entre capítulos, sem procedimento narrado; não afirmar validação clínica das seis formas. Lenka muda da insegurança à iniciativa, mas o texto concentra transição em poucas cenas. Tsubaki autoriza Lindow e Sakura a acompanhar operação: autoridade Fenrir preservada. Slayer propõe resgatar transporte e caças russos na Infinity. Sete Su-35 de doze são relatados como restantes, cinco perdas inferidas por Lenka; caças Su-35 **customizados da Baluarte** intervêm separadamente, sem número ou divisão atribuída. Os militares russos da Fenrir não são automaticamente os soldados russos previamente incorporados à Infinity.
+
+A Infinity usa camuflagem óptica e hangar amplo; cap 12 dá comprimento 5,6 km, compatível com “quase 6” do cap 6, divergente do 5,69 km anterior sem escolha definitiva. “Nagumo” recebe ordem de Slayer no cap 12; cap 13 a chama **piloto** e cap 14 “Nagumo Hajime”, mas cap 19 anterior usa Hajime/Nagumo como possível duplicação: **A20-06**, identidade e papel até aqui não estabilizados. Nagumo ordena subida à órbita diante de novo sinal, cap 14 mostra reversão para confronto com Ouroboros, sequência possivelmente deliberada; não registrar nave como permanentemente orbital. M808 Scorpion e T-14 Armata narrados como artilharia na nave; equipes proprietárias não explicitadas. Tatsuya Shiba emprega tecnologia/magia fictícia; desfecho do confronto ainda pendente.
+
+**A20-07:** cap 10 afirma Sistema Dual exclusivo de Lenka por sua compatibilidade, declaração de Sakaki sem estudo de outros usuários. **A20-08:** “Nagumo, todos para dentro” cap 12 é ordem ambígua quanto ao destinatário, não prova de comando de Nagumo sobre pilotos russos. **Evento:** evolução documentada da interface de Lenka, resgate aéreo e participação própria da Fenrir; contextualizar tecnologias como ficção, sem criar dispositivo real ou patente nova. Diagramas desenhados 13.7/13.0. Progresso arco 20: 540/2045, 19/25 completos. **Retomada exata: arco 20, linha 541.**
