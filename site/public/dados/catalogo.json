@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10253200,
-      "linhas": 208889,
-      "sha256": "9ee1acf95895fe6edf0e89b0d8628d1c69fbe47550f561ad3c884d02b87b496e",
+      "bytes": 10279303,
+      "linhas": 209746,
+      "sha256": "70f87895dbe69a1264243d3ca3b939230c254d6e9efccae5441e4bd7f75bd148",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1816708,
-          "linhas": 60838,
+          "bytes": 1842811,
+          "linhas": 61695,
           "linha_inicial": 148052,
-          "sha256": "0d7de46cc0060f8b27082c65a50c033171769a3a7a09e1647b7504286a29154b",
+          "sha256": "cf3b6006497de91b8de8edd9a90d36a6bf3ef22df2c99c7ed0c19acea5f34050",
           "extra": false,
           "capitulos": [
             {
@@ -7951,19 +7951,19 @@
             {
               "t": "Capítulo 18 — De longe",
               "n": "18",
-              "p": 2082,
+              "p": 3362,
               "x": false
             },
             {
               "t": "Capítulo 19 — A casa do Issei cresce",
               "n": "19",
-              "p": 1513,
+              "p": 3289,
               "x": false
             },
             {
               "t": "Capítulo 20 — Férias de verão",
               "n": "20",
-              "p": 2033,
+              "p": 3205,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T08:19:42.346Z",
+    "quando": "2026-12-16T08:29:07.380Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10253200,
-        "sha256": "9ee1acf95895fe6edf0e89b0d8628d1c69fbe47550f561ad3c884d02b87b496e",
+        "bytes": 10279303,
+        "sha256": "70f87895dbe69a1264243d3ca3b939230c254d6e9efccae5441e4bd7f75bd148",
         "partes": 26
       },
       {
