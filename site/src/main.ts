@@ -420,7 +420,7 @@ function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade'
       <nav class="nav-principal" aria-label="Principal">
         <a href="#/" ${ativo === 'biblioteca' ? 'aria-current="page"' : ''}>Biblioteca</a>
         <a href="#/busca" ${ativo === 'busca' ? 'aria-current="page"' : ''}>${icone('busca')}<span>Buscar</span></a>
-        <a href="#/atlas" ${ativo === 'atlas' ? 'aria-current="page"' : ''}>${icone('lista')}<span>Atlas</span></a>
+        <a href="#/atlas" ${ativo === 'atlas' ? 'aria-current="page"' : ''}>${icone('lista')}<span>Diagramas</span></a>
         <a href="#/arsenal" ${ativo === 'arsenal' ? 'aria-current="page"' : ''}>${icone('arsenal')}<span>Arsenal</span></a>
         <a href="#/app" ${ativo === 'app' ? 'aria-current="page"' : ''} class="${modoApp() ? 'so-leitor' : ''}">${icone('celular')}<span>App</span></a>
       </nav>
