@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.24
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.25
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1163,6 +1163,9 @@ flowchart TD
  EL25 --- VIR25[Virion: propõe treinar Arthur]
  EL25 --> RIN25[Rinia: contato de Arthur com pais em Sapin cap 4]
  RIN25 --> SYL25[Tres anos depois: vontade de dragao e Sylvie cap 5]
+ SYL25 --> XYR25[Xyrus: Arthur reencontra familia caps 6-7]
+ XYR25 --> BAR25[Posto avancado bar da Baluarte cap 8]
+ XYR25 --> CYN25[Cynthia Goodsky e plano de academia caps 8-10]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1195,7 +1198,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.27
+## 14. Diagrama de comando das equipes — versão 14.28
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2135,6 +2138,9 @@ flowchart TD
  ARTH25 --- RIN25C[Rinia: vidente; contata pais de Arthur]
  ARTH25 --- SYL25C[Sylvie: filhote e vinculo de Arthur]
  B --- DEAD25[Deadpool: aparece em Zestier cap 4 e convive com Arthur cap 5]
+ ARTH25 --- PARENTS25[Alice e Reynolds: pais; retorno e decisao de aventura]
+ ARTH25 --- CYN25C[Cynthia Goodsky: diretora da Academia Xyrus]
+ B --- VIN25[Vincent e Tabitha Helstea: anfitrioes em Xyrus]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3389,3 +3395,11 @@ Rinia Darcassan permite que Arthur fale com Alice e Reynolds, aliviando o temor 
 **A25-08:** cap 4 revela que assassinos da Baluarte infiltraram Zestier há **três meses** e mantêm rede de espionagem, embora o rei só tenha conhecido a organização agora. A clandestinidade não vira autorização por causa do pedido de desculpas de Alduin. **A25-09:** caps 2–3 família real resiste a Arthur permanecer; cap 4 há desculpas e Arthur fala com pais. Preservar essa sequência e explicitar o acordo entre pais, Arthur, Virion e realeza. **A25-10:** cap 4 Dante ameaça criança, Deadpool usa insultos capacitistas contra Feyrith, Slayer incentiva duelo e Arthur quebra o nariz do garoto diante de tropas; o humor e a defesa contra preconceito não precisam de adultos humilhando/ferindo crianças. Ajustar a cena e reação da cidade sem apagar rivalidade. **A25-11:** cap 5 Wade acorda Arthur, de **oito anos**, com taser. É agressão física, não travessura inofensiva; substituir por brincadeira sem choque e deixar Arthur reagir com personalidade. **A25-12:** cap 5 o treino culmina em explosão que lança Tessia e Virion, apesar do domo do Slayer; registrar cuidado, risco e decisão dos responsáveis. A narrativa usa dor extrema e combate quase mortal como rotina de uma criança; não confundir desafio escolhido com ausência de limites. **A25-13:** cap 3 fala em portal Sapin fechado por mais cinco anos, cap 5 após três anos anuncia torneio que antecipa abertura para quatro meses. A antecipação explica a mudança, mas o torneio deve entrar na linha do tempo. **A25-14:** cap 24 Slayer apenas propôs sintetizar Núcleo de Éter branco; cap 5, três anos depois, Virion diz que ele alcançou tal núcleo. É avanço plausível, mas requer ao menos marco de pesquisa/sucesso. **A25-15:** Rinia diz que Park Taejin buscava o pai e talvez tenha ido ao reino humano, mas não confirma localização nem aliança; usar como pista, não resgate concluído.
 
 **Vozes:** Rinia discute com Virion como velha amiga, Arthur mostra alívio ao falar com pais, Tessia dá atenção a Sylvie e reivindica proximidade com Arthur. Deadpool é falante, porém a personalidade que o autor pede inclui humor e improviso sem agressão gratuita a crianças. Slayer tem falas, protege Arthur na assimilação e conversa sobre responsabilidade com Virion; reforçar esse cuidado em vez de somente ameaça. **Evento:** visita de rua e comida com grupo podem fornecer convivialidade, desde que a Baluarte seja hóspede respeitosa em Zestier. Diagramas 15.24/14.27. Arco 25: 815/96457; leitura integral 0,84%; mapa de títulos 1–123. **Retomada exata: linha 816.**
+
+### Passagem 3 — varredura estrutural das linhas 816–2086, capítulos 6–10
+
+Arthur se despede de Tessia e retorna a Sapin/Xyrus, reencontrando Alice, Reynolds e Eleanor; a Baluarte aparece na casa dos Helstea caps 6–7. Família conversa sobre treinamento e futuro de Arthur, inclusive duelo de demonstração com o pai. Em Xyrus, Slayer cria um **bar/posto avançado**, deixa Marines e Deadpool responsáveis, e Cynthia Goodsky chega para conhecer o prodígio cap 8. Testes de Arthur com Kratos e Slayer mostram quatro elementos/Éter e o aproximam da Academia, enquanto ele declara desejo de se tornar aventureiro cap 9. Alice rejeita o perigo no cap 10, Arthur e a Baluarte negociam proteção; ele também propõe ajudar Lilia Helstea a despertar núcleo de mana.
+
+**A25-16:** cap 6 registra despedida da base de Elenoir mas deixa estoque camuflado de armas e veículos pesados perto de Tessia; não há autorização específica de Alduin/Merial para depósito militar duradouro. **A25-17:** cap 7 família ouve descrição parcial das habilidades de Arthur, mas omite Sylvia e origem da vontade de dragão; a confiança posterior em tutela da Baluarte precisa levar em conta o que pais realmente sabem. **A25-18:** cap 8 transforma bar em posto da Baluarte após Arthur visitar imóvel comercial; definir compra, autorização em Xyrus, clientela e função antes de incluí-lo em diagrama como base formal. **A25-19:** cap 9 o teste para diretora desloca Dreadnought e todas as equipes acima da propriedade Helstea, abrindo cratera no pátio; cap 10 família aceita proteção. Não apagar danos à casa nem tomar presença armada como consentimento prévio. **A25-20:** Arthur tem oito anos, quer incursões perigosas, e Alice protesta; sua decisão deve permanecer conversa com família, proteção e limites reais, não simples vitória de quem demonstra maior poder. **A25-21:** cap 9 fala em quatro elementos e Núcleo de Éter branco, antes apresentado como êxito recente de Slayer cap 5. Separar poder de Arthur, domínio de Sylvia e tecnologia da Baluarte, com regras consistentes. **A25-22:** Lilia é filha dos anfitriões, não membro da Baluarte; oferecer ajuda ao núcleo dela exige escolha dela e dos pais, não recrutamento implícito.
+
+**Vozes:** reencontro de Arthur com Alice, Reynolds e Eleanor dá contrapeso à escala bélica. Slayer conversa, participa do chá e inventa um bar, cena de personalidade própria; Deadpool pode animar o posto com regras de convivência. Cynthia é educadora e pesquisadora, Alice é mãe com preocupação fundamentada, Vincent e Tabitha são anfitriões. **Evento:** o bar e a convivência em Xyrus são precedente de espaço social da Baluarte, sem transferir automaticamente a lógica da festa automotiva planejada para Kuoh. Diagramas 15.25/14.28. Arco 25: varredura até 2086/96457; leitura integral confirmada até 815; mapa de títulos 1–123. **Retomada para varredura: linha 2087.**
