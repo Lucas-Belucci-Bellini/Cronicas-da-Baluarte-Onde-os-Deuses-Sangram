@@ -1044,6 +1044,44 @@ O Price foi o último a sair. Fechou a porta. Olhou para a rua. Viu a mangueira 
 
 — Vai ter, amanhã.
 
+### A carteira vazia
+
+Na sala de aula, uma professora escrevia o próprio nome no quadro. A turma ainda conversava quando ela se virou.
+
+— Antes de começarmos, quero lembrar uma coisa. Para quem chegou hoje, tudo aqui é novo. Para quem já estudava aqui, algumas coisas também vão mudar. Espero que tenham paciência uns com os outros.
+
+Uma menina da primeira fila levantou a mão.
+
+— Professora, os alunos novos vão ficar até o fim do ano?
+
+— Ainda não sei. Mas hoje eles estão aqui. E hoje isso basta.
+
+A resposta pareceu simples demais para Arthur. Ele tinha passado tanto tempo pensando no que aconteceria depois que quase havia esquecido a possibilidade de existir um dia sem uma decisão definitiva.
+
+Na carteira ao lado, um estudante tentava encontrar uma página do livro. Arthur indicou o número. O rapaz agradeceu e voltou a escrever.
+
+Foi só isso.
+
+Nenhum título. Nenhuma pergunta sobre sua família. Nenhuma expectativa de que ele soubesse mais do que os outros.
+
+Quando a professora distribuiu uma atividade em duplas, Arthur descobriu que o colega gostava de desenhar e detestava matemática. Descobriu também que havia uma festa da escola no calendário, embora ninguém soubesse ainda o que a turma faria.
+
+— Você tem alguma ideia? — perguntou o rapaz.
+
+Arthur olhou para a folha em branco.
+
+— Ainda não.
+
+— Então somos dois.
+
+Pela primeira vez naquela manhã, Arthur achou que não saber a resposta podia ser uma coisa perfeitamente aceitável.
+
+No intervalo, a professora permaneceu na sala, organizando os livros que sobraram. Havia mais nomes para aprender, mais cadernos para conferir e mais dúvidas do que ela esperava encontrar naquela semana. Ainda assim, quando uma aluna voltou para perguntar onde ficava a biblioteca, ela deixou os livros de lado e explicou.
+
+A escola não era apenas um lugar novo para os recém-chegados. Era um lugar antigo para centenas de pessoas que precisariam aprender a dividir seus dias com eles.
+
+Arthur guardou essa ideia quando saiu da sala. Talvez conhecer aquele mundo começasse por descobrir o que a sua chegada significava para quem já morava nele.
+
 ### A sacada
 
 A Academia Kuoh tinha dois prédios. O novo, grande, branco, com as salas de aula, onde ficavam os alunos todos. E o velho, no fundo do terreno, atrás de umas árvores, de madeira escura, que quase ninguém usava e que tinha fama de assombrado.
