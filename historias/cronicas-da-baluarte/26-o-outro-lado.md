@@ -17893,6 +17893,20 @@ A Rias estava no meio do corredor. O Sirzechs do lado dela. Atrás, todo mundo: 
 
 A Rias fez que sim com a cabeça.
 
+Antes de Koneko puxar a alavanca, Rias olhou para Gasper. Ele ainda segurava a ponta da jaqueta de Kiba, mas tinha mantido o rádio aberto até todos ouvirem a autorização de entrada.
+
+**Rias:**
+
+— Foi você que encontrou o caminho. Fica perto de mim quando descermos, está bem?
+
+**Gasper:**
+
+— E-eu fico. Só não me pede para falar primeiro.
+
+**Rias:**
+
+— Isso eu faço.
+
 A Koneko puxou a alavanca.
 
 A rampa desceu. Devagar. Com o zumbido do motor elétrico. A luz branca do hangar entrou primeiro pela fresta, fina, e foi alargando, alargando, enchendo a traseira do avião, enchendo o corredor, batendo no rosto de todo mundo. A rampa encostou no chão liso do hangar com um baque pequeno. E parou.
@@ -18043,7 +18057,7 @@ A Rias não baixou a mão. Ficou olhando para a luva parada do lado da mão dela
 
 **Slayer:**
 
-— Porque a minha mão não sabe apertar sem machucar. Eu estou aprendendo.
+— Esta luva pesa mais que a sua mão. Prefiro não descobrir o aperto certo em você.
 
 A Rias ficou quieta. Depois, devagar, sorriu. E baixou a mão. A luva do Slayer baixou junto, no mesmo ritmo, como num espelho.
 
@@ -18345,7 +18359,7 @@ Ela foi embora tão rápido quanto tinha chegado. A Akeno ficou parada na rampa,
 
 **Price (baixinho, para a Akeno):**
 
-— Ela era outra coisa antes. Uma coisa muito grande, que comia mundos. Agora ela é uma menina que fala demais. Ela não faz por mal.
+— Ela ainda está aprendendo a conversar sem dizer o que os outros não escolheram contar. Eu devia ter conversado com ela antes da recepção.
 
 **Akeno:**
 
@@ -18555,15 +18569,15 @@ O Azazel abriu a boca. Fechou. Olhou para o Price.
 
 **Azazel:**
 
-— Ele fala.
+— Ele tem resposta para tudo.
 
 **Price:**
 
-— Hoje ele está falando.
+— Você ainda não fez metade das perguntas.
 
 **Azazel:**
 
-— Ele fala igual a você.
+— Ele responde igual a você.
 
 **Price:**
 
@@ -19251,7 +19265,7 @@ O Price olhou para o Sirzechs um tempo. Não era um olhar duro. Era o olhar de q
 
 **Price:**
 
-— Senhor Lúcifer. Ele fala quando quer. Quando ele não quer, não adianta pedir, nem eu, nem ninguém. Ele ouviu tudo o que a sua irmã disse no rádio. Tudo o que o senhor disse. Ele ouviu agora, no hangar. Ele provavelmente está ouvindo agora.
+— Senhor Lúcifer. Eu não marco conversas por ele, e não vou colocar o senhor numa fila de audiências que não existe. Ele ouviu tudo o que a sua irmã disse no rádio. Tudo o que o senhor disse. Ele conversou com vocês no hangar e sabe que querem continuar.
 
 O Sirzechs olhou em volta. Para o teto. Para as paredes. Não tinha nada para ver.
 
@@ -19578,6 +19592,22 @@ O primeiro da fila era o Soap, claro. Com um baralho na mão.
 **Soap:**
 
 — Por isso mesmo, capitão. Ainda não sabem que eu roubo.
+
+Deadpool apareceu atrás dele carregando uma pilha de copos de papel e uma jarra de água. Parou ao ver Gasper encolher com tanta gente no corredor.
+
+**Deadpool:**
+
+— MacTavish, sua estratégia de boas-vindas parece um cerco. Abre um caminho para quem quiser passar sem aprender truco hoje.
+
+**Soap:**
+
+— Você trouxe água para uma festa?
+
+**Deadpool:**
+
+— Trouxe para quem acabou de viajar num avião que foi pescado por ímãs. A festa pode esperar cinco minutos.
+
+Soap saiu da frente da porta. Wade deixou a jarra numa mesa lateral, ao alcance dos visitantes, e foi ajudar a espaçar a fila. Gasper pegou um copo antes de continuar pelo corredor com Koneko.
 
 Do lado do Soap, um homem largo, de braços enormes, cabelo curto e uma cara de quem já tinha visto muita coisa ruim e continuava de bom humor, estendeu a mão para o Azazel.
 

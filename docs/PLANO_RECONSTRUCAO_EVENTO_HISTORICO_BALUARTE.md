@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.36
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.37
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1219,6 +1219,10 @@ flowchart TD
   A26MESA22 --> A26CHAMADO22[Cap 28: Rias e Sirzechs falam em radio com a propria voz]
   A26CHAMADO22 --> A26CONVITE22[Cap 29: Infinity envia coordenadas e horario de aproximacao]
   A26CONVITE22 -.-> A26CHEGADA22[Chegada ao hangar permanece no capitulo 30]
+  A26CONVITE22 --> A26HANGAR23[Cap 30: aeronave atracada; Rias e grupo entram na Infinity]
+  A26HANGAR23 --> A26RECEP23[Cap 31: estudantes da Baluarte se apresentam; Price acompanha visitantes]
+  A26RECEP23 --> A26CHA23[Cap 32: cha a bordo, nomes, primeiras perguntas e pernoite]
+  A26CHA23 -.-> A26KUOH23[Motivo da escolha de Kuoh permanece para Slayer responder]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1251,7 +1255,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.39
+## 14. Diagrama de comando das equipes — versão 14.40
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2249,6 +2253,11 @@ flowchart TD
   A26CONS22 --> A26ORDEM22[Cap 29: Slayer autoriza preparar hangar e responder apos pouso da tripulacao]
   A26ORDEM22 --> A26SHOCK22[Shockwave transmite coordenadas; Cooper e BT conferem atracadores]
   A26ORDEM22 -.-> A26RI13[Rias continua lider da propria comitiva]
+  A26RI13 --> A26VISITA23[Caps 30-32: Rias conduz grupo de Kuoh na Infinity]
+  A26ORDEM22 --> A26PRICE23[Price acolhe visitantes e explica regras sem revelar tudo]
+  A26PRICE23 --- A26DEAD23[Deadpool organiza passagem e agua no corredor; convivencia, nao comando]
+  A26VISITA23 --- A26SONA23[Sona mantem contato por radio em Kuoh; nao embarca]
+  A26VISITA23 -.-> A26SLDEC21[Visita nao transfere comando de Rias ao Slayer]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -4004,3 +4013,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Diagramas:** mestre v15.36 e comando v14.39, sem apagar as entradas cumulativas anteriores.
 - **Página dos diagramas:** mostra sete relações por vez, limita a lista inicial a cinquenta nós pesquisáveis, oferece navegação anterior/próxima e evita a lista integral de relações sob o grafo. A origem de dados e os diagramas cumulativos permanecem completos.
 - **Próximo lote:** capítulos 30–32; a chegada à Infinity deve acontecer no 30 e as consequências começam nos seguintes.
+
+
+### Passagem 23 — chegada à Infinity e primeiros encontros, capítulos 30–32 (16/12/2026)
+
+- **Capítulo 30 — O atracador:** 3.479 palavras (17,39 min a 200 palavras/min). A chegada continua neste capítulo. Rias reconhece que Gasper encontrou o caminho e o convida a descer perto dela, preservando sua escolha de não falar primeiro.
+- **Capítulo 31 — Os primeiros minutos:** 4.992 palavras (24,96 min). A primeira conversa com Slayer preserva o cuidado físico da armadura sem tratar sua voz como raridade. Price assume responsabilidade pela indiscrição de Annette sem revelar de imediato aos visitantes a história dela. Sona recebe notícia da chegada pela linha de rádio.
+- **Capítulo 32 — O chá a bordo:** 4.773 palavras (23,86 min). Price explica que não agenda conversas por Slayer, sem voltar à imagem de um comandante quase mudo. Deadpool abre espaço no corredor e oferece água aos recém-chegados enquanto Soap propõe truco. Rias mantém a pergunta sobre Kuoh para fazer ao responsável pela escolha; não antecipar a resposta.
+- **Continuidade:** nenhum visitante recebe posto na Baluarte ao embarcar. Pulseiras identificam visitas; Sona permanece em Kuoh. A primeira noite na nave não resolve as tensões com Ghost, Kezess ou Sirzechs.
+- **Diagramas cumulativos:** mestre v15.37 e comando v14.40. Próximo lote: capítulos 33–35, com atenção à duração dos capítulos 33 e 35.
