@@ -3171,84 +3171,6 @@ Na manhã seguinte, teria de escolher entre a curiosidade e a promessa de conver
 
 Finalmente adormeceu.
 
-### A diferença entre ouvir e entender
-
-Já no começo da manhã, Issei acordou com o barulho de pratos na cozinha. Ficou alguns segundos olhando para o teto, tentando lembrar se tinha sonhado com uma montanha ou com uma raposa. O caderno embaixo do colchão devolveu a resposta antes que ele se lembrasse de todas as perguntas.
-
-Levantou e foi até a mesa. O copo de água deixado por Asia estava vazio. Ele havia bebido o resto durante a madrugada, sem nem perceber. Na cozinha, a mãe perguntava se ele preferia torrada ou arroz. O pai procurava as chaves, que estavam exatamente onde as deixara na noite anterior.
-
-Nada na casa indicava que havia uma nave escondida sobre a cidade.
-
-Issei sentou e pegou a torrada.
-
-**Mãe de Issei:**
-
-— Você está com cara de quem passou a noite acordado.
-
-**Issei:**
-
-— Estudei um pouco.
-
-**Pai de Issei:**
-
-— Matemática?
-
-Issei hesitou.
-
-**Issei:**
-
-— Mais ou menos.
-
-Asia olhou para ele por cima da caneca. Não o desmentiu, mas também não tentou salvar sua explicação.
-
-Depois do café, quando ficaram um instante sozinhos no corredor, ela perguntou:
-
-**Asia:**
-
-— Você pensou no que conversamos?
-
-**Issei:**
-
-— Pensei. Vou falar com o Kiba.
-
-**Asia:**
-
-— Sobre o que está te preocupando?
-
-**Issei:**
-
-— Sobre o que eu sei. E sobre o que não sei.
-
-Asia pareceu satisfeita.
-
-**Asia:**
-
-— Acho que isso é importante.
-
-Issei colocou o caderno na mochila, desta vez sem esconder a capa entre os outros livros. Ainda não estava pronto para mostrar tudo a Rias. Mas havia uma diferença entre preparar uma conversa e preparar uma descoberta que só ele conheceria. Na noite anterior, confundira as duas coisas.
-
-No caminho para a escola, o Ddraig comentou, sem que Issei perguntasse:
-
-**Ddraig:**
-
-*Você não contou sobre a quarta presença.*
-
-**Issei:**
-
-— Porque nem você sabe o que é.
-
-*Exatamente.*
-
-Issei quase tropeçou na própria mochila.
-
-**Issei:**
-
-— Você está concordando comigo?
-
-*Não se acostume.*
-
-Ele soltou uma risada e continuou andando. O mistério permanecia. Pela primeira vez, contudo, ele não sentia que precisava enfrentá-lo antes do sinal da primeira aula.
-
 ### A Sylvie
 
 Do outro lado da cidade, em cima da casa pequena da rua estreita, uma raposa branca e preta estava deitada no telhado.
@@ -3366,6 +3288,85 @@ A raposa no telhado levantou, se espreguiçou, e pulou pela janela aberta do qua
 Lá longe, a três quilômetros, o Ddraig parou de sentir.
 
 <!-- fim do capítulo 6 -->
+
+
+### A diferença entre ouvir e entender
+
+Já no começo da manhã, Issei acordou com o barulho de pratos na cozinha. Ficou alguns segundos olhando para o teto, tentando lembrar se tinha sonhado com uma montanha ou com uma raposa. O caderno embaixo do colchão devolveu a resposta antes que ele se lembrasse de todas as perguntas.
+
+Levantou e foi até a mesa. O copo de água deixado por Asia estava vazio. Ele havia bebido o resto durante a madrugada, sem nem perceber. Na cozinha, a mãe perguntava se ele preferia torrada ou arroz. O pai procurava as chaves, que estavam exatamente onde as deixara na noite anterior.
+
+Nada na casa indicava que havia uma nave escondida sobre a cidade.
+
+Issei sentou e pegou a torrada.
+
+**Mãe de Issei:**
+
+— Você está com cara de quem passou a noite acordado.
+
+**Issei:**
+
+— Estudei um pouco.
+
+**Pai de Issei:**
+
+— Matemática?
+
+Issei hesitou.
+
+**Issei:**
+
+— Mais ou menos.
+
+Asia olhou para ele por cima da caneca. Não o desmentiu, mas também não tentou salvar sua explicação.
+
+Depois do café, quando ficaram um instante sozinhos no corredor, ela perguntou:
+
+**Asia:**
+
+— Você pensou no que conversamos?
+
+**Issei:**
+
+— Pensei. Vou falar com o Kiba.
+
+**Asia:**
+
+— Sobre o que está te preocupando?
+
+**Issei:**
+
+— Sobre o que eu sei. E sobre o que não sei.
+
+Asia pareceu satisfeita.
+
+**Asia:**
+
+— Acho que isso é importante.
+
+Issei colocou o caderno na mochila, desta vez sem esconder a capa entre os outros livros. Ainda não estava pronto para mostrar tudo a Rias. Mas havia uma diferença entre preparar uma conversa e preparar uma descoberta que só ele conheceria. Na noite anterior, confundira as duas coisas.
+
+No caminho para a escola, o Ddraig comentou, sem que Issei perguntasse:
+
+**Ddraig:**
+
+*Você não contou sobre a quarta presença.*
+
+**Issei:**
+
+— Porque nem você sabe o que é.
+
+*Exatamente.*
+
+Issei quase tropeçou na própria mochila.
+
+**Issei:**
+
+— Você está concordando comigo?
+
+*Não se acostume.*
+
+Ele soltou uma risada e continuou andando. O mistério permanecia. Pela primeira vez, contudo, ele não sentia que precisava enfrentá-lo antes do sinal da primeira aula.
 
 ## Capítulo 7 — Volta pra casa, garoto
 
@@ -3619,160 +3620,6 @@ Mais tarde, quando conversou com Kiba, pediu desculpas por não ter ouvido o con
 
 Não era uma promessa de que nunca mais faria uma escolha ruim. Era uma promessa de que tentaria não transformar os amigos em espectadores das consequências.
 
-### O que um silêncio significa
-
-Na manhã seguinte, Issei chegou à escola mais cedo do que de costume. Encontrou Kiba perto do corredor dos clubes, carregando uma pilha de folhas para a professora responsável pelas atividades extracurriculares.
-
-**Issei:**
-
-— Você tem um minuto?
-
-Kiba olhou o rosto dele, depois as folhas.
-
-**Kiba:**
-
-— Tenho. Mas preciso entregar isso primeiro.
-
-Issei foi junto. Esperaram a professora conferir a lista de presença de um clube, responder a uma pergunta sobre o ginásio e devolver duas folhas com anotações. Issei começou a ficar impaciente, mas não disse nada.
-
-Quando saíram da sala, Kiba parou junto à janela.
-
-**Kiba:**
-
-— Agora pode falar.
-
-Issei contou de novo o encontro com Riley. Desta vez, sem tentar fazê-lo parecer uma história engraçada. Contou também o que ouvira de Ddraig sobre os sinais desconhecidos.
-
-Kiba ouviu sem interromper.
-
-**Kiba:**
-
-— Você disse ontem que tinha ido apenas observar.
-
-**Issei:**
-
-— Eu sei. Só que ele percebeu. E depois eu fiquei pensando que, se fosse alguém fazendo isso comigo, eu também não gostaria.
-
-**Kiba:**
-
-— É um bom começo.
-
-Issei tirou o caderno da mochila e mostrou as anotações. Kiba leu a lista devagar. Não comentou as palavras “rei” nem “espadas” até chegar à última linha.
-
-**Kiba:**
-
-— Esta parte é diferente.
-
-**Issei:**
-
-— Qual?
-
-**Kiba:**
-
-— Você escreveu que o Ddraig reconheceu dois dragões. Não que existam somente dois. É importante não misturar essas coisas.
-
-Issei assentiu.
-
-**Issei:**
-
-— Tem outras duas presenças que ele não conseguiu identificar.
-
-**Kiba:**
-
-— Então é isso que vamos dizer.
-
-**Issei:**
-
-— Para a Buchou?
-
-**Kiba:**
-
-— Para ela. E para a Akeno. Nós não precisamos entregar uma conclusão pronta.
-
-A palavra “entregar” incomodou Issei por um segundo. Ele lembrava da expressão de Rias quando percebera que havia algo na cidade que não conseguia compreender. Não queria aumentar aquela preocupação.
-
-**Issei:**
-
-— Ela já está cansada.
-
-**Kiba:**
-
-— Eu sei. Mas esconder uma dúvida porque alguém está cansado também é decidir por essa pessoa.
-
-Issei ficou quieto. Nunca tinha pensado daquela maneira.
-
-Kiba devolveu o caderno.
-
-**Kiba:**
-
-— E, se você quiser conversar com Riley, vai precisar começar pedindo desculpas. Não perguntando onde ele mora ou o que está escondendo.
-
-**Issei:**
-
-— Acho que ele não vai querer conversar comigo.
-
-**Kiba:**
-
-— Pode ser. Isso também é uma resposta que você vai ter de respeitar.
-
-O sinal tocou. Kiba retomou o caminho para a sala. Issei ficou mais um instante junto à janela, vendo os estudantes passarem pelo pátio.
-
-Riley cruzou o portão com a mochila em um ombro. Não olhou na direção dele. Issei sentiu vontade de chamá-lo e decidiu não fazê-lo naquele momento. Pela primeira vez desde que começara a observar os transferidos, esperou porque aquela era uma escolha, não porque tinha perdido alguém de vista.
-
-### O fim da tarde na casa dos Hyoudou
-
-No fim do dia, Issei encontrou o pai consertando a dobradiça de um armário. A mãe preparava o jantar. Asia tinha espalhado livros sobre a mesa, satisfeita porque finalmente resolvera as frações.
-
-**Pai de Issei:**
-
-— Como foi a escola?
-
-**Issei:**
-
-— Estranha.
-
-**Pai de Issei:**
-
-— Tem dia que é.
-
-O pai apertou um parafuso, testou a porta e fez uma careta quando ela continuou torta.
-
-**Pai de Issei:**
-
-— Quer segurar aqui um segundo?
-
-Issei segurou a porta. O pai ajustou a dobradiça. Não fizeram nenhum discurso sobre confiança ou responsabilidade. Levaram alguns minutos até que o armário fechasse direito.
-
-**Pai de Issei:**
-
-— Pronto. Agora funciona.
-
-Issei soltou a porta e testou o resultado.
-
-**Issei:**
-
-— Por que não chamou alguém para arrumar?
-
-**Pai de Issei:**
-
-— Porque eu sabia o que estava errado. Só precisava de outra pessoa segurando a peça.
-
-Issei achou que a comparação era óbvia demais para comentar. Ainda assim, guardou-a consigo.
-
-Quando Rias telefonou perguntando se ele estaria disponível no dia seguinte, ele respondeu que sim. Depois acrescentou, antes de perder a coragem:
-
-**Issei:**
-
-— Buchou, eu tenho uma coisa para contar. Não é uma emergência. Só uma coisa que eu não entendi direito.
-
-Do outro lado da linha, Rias ficou um instante em silêncio.
-
-**Rias:**
-
-— Então nós vamos ouvir amanhã.
-
-Issei agradeceu. Desligou e sentou para jantar com a família. Era uma noite comum. Essa normalidade não resolvia o mistério dos alunos novos, mas lembrava por que ele não queria transformar tudo em uma briga.
-
 ### A 141
 
 O Ghost chegou na casa pequena às quatro e quarenta.
@@ -3934,6 +3781,161 @@ O ponto verde apagou. Soap empurrou uma carta sobre a mesa, sem olhar para ela.
 O Ghost não respondeu. Mas ficou ali encostado na parede, olhando para o nada, e o Soap, que conhecia ele havia muito tempo, percebeu que, por baixo da máscara, o Ghost estava quase achando graça.
 
 <!-- fim do capítulo 7 -->
+
+
+### O que um silêncio significa
+
+Na manhã seguinte, Issei chegou à escola mais cedo do que de costume. Encontrou Kiba perto do corredor dos clubes, carregando uma pilha de folhas para a professora responsável pelas atividades extracurriculares.
+
+**Issei:**
+
+— Você tem um minuto?
+
+Kiba olhou o rosto dele, depois as folhas.
+
+**Kiba:**
+
+— Tenho. Mas preciso entregar isso primeiro.
+
+Issei foi junto. Esperaram a professora conferir a lista de presença de um clube, responder a uma pergunta sobre o ginásio e devolver duas folhas com anotações. Issei começou a ficar impaciente, mas não disse nada.
+
+Quando saíram da sala, Kiba parou junto à janela.
+
+**Kiba:**
+
+— Agora pode falar.
+
+Issei contou de novo o encontro com Riley. Desta vez, sem tentar fazê-lo parecer uma história engraçada. Contou também o que ouvira de Ddraig sobre os sinais desconhecidos.
+
+Kiba ouviu sem interromper.
+
+**Kiba:**
+
+— Você disse ontem que tinha ido apenas observar.
+
+**Issei:**
+
+— Eu sei. Só que ele percebeu. E depois eu fiquei pensando que, se fosse alguém fazendo isso comigo, eu também não gostaria.
+
+**Kiba:**
+
+— É um bom começo.
+
+Issei tirou o caderno da mochila e mostrou as anotações. Kiba leu a lista devagar. Não comentou as palavras “rei” nem “espadas” até chegar à última linha.
+
+**Kiba:**
+
+— Esta parte é diferente.
+
+**Issei:**
+
+— Qual?
+
+**Kiba:**
+
+— Você escreveu que o Ddraig reconheceu dois dragões. Não que existam somente dois. É importante não misturar essas coisas.
+
+Issei assentiu.
+
+**Issei:**
+
+— Tem outras duas presenças que ele não conseguiu identificar.
+
+**Kiba:**
+
+— Então é isso que vamos dizer.
+
+**Issei:**
+
+— Para a Buchou?
+
+**Kiba:**
+
+— Para ela. E para a Akeno. Nós não precisamos entregar uma conclusão pronta.
+
+A palavra “entregar” incomodou Issei por um segundo. Ele lembrava da expressão de Rias quando percebera que havia algo na cidade que não conseguia compreender. Não queria aumentar aquela preocupação.
+
+**Issei:**
+
+— Ela já está cansada.
+
+**Kiba:**
+
+— Eu sei. Mas esconder uma dúvida porque alguém está cansado também é decidir por essa pessoa.
+
+Issei ficou quieto. Nunca tinha pensado daquela maneira.
+
+Kiba devolveu o caderno.
+
+**Kiba:**
+
+— E, se você quiser conversar com Riley, vai precisar começar pedindo desculpas. Não perguntando onde ele mora ou o que está escondendo.
+
+**Issei:**
+
+— Acho que ele não vai querer conversar comigo.
+
+**Kiba:**
+
+— Pode ser. Isso também é uma resposta que você vai ter de respeitar.
+
+O sinal tocou. Kiba retomou o caminho para a sala. Issei ficou mais um instante junto à janela, vendo os estudantes passarem pelo pátio.
+
+Riley cruzou o portão com a mochila em um ombro. Não olhou na direção dele. Issei sentiu vontade de chamá-lo e decidiu não fazê-lo naquele momento. Pela primeira vez desde que começara a observar os transferidos, esperou porque aquela era uma escolha, não porque tinha perdido alguém de vista.
+
+### O fim da tarde na casa dos Hyoudou
+
+No fim do dia, Issei encontrou o pai consertando a dobradiça de um armário. A mãe preparava o jantar. Asia tinha espalhado livros sobre a mesa, satisfeita porque finalmente resolvera as frações.
+
+**Pai de Issei:**
+
+— Como foi a escola?
+
+**Issei:**
+
+— Estranha.
+
+**Pai de Issei:**
+
+— Tem dia que é.
+
+O pai apertou um parafuso, testou a porta e fez uma careta quando ela continuou torta.
+
+**Pai de Issei:**
+
+— Quer segurar aqui um segundo?
+
+Issei segurou a porta. O pai ajustou a dobradiça. Não fizeram nenhum discurso sobre confiança ou responsabilidade. Levaram alguns minutos até que o armário fechasse direito.
+
+**Pai de Issei:**
+
+— Pronto. Agora funciona.
+
+Issei soltou a porta e testou o resultado.
+
+**Issei:**
+
+— Por que não chamou alguém para arrumar?
+
+**Pai de Issei:**
+
+— Porque eu sabia o que estava errado. Só precisava de outra pessoa segurando a peça.
+
+Issei achou que a comparação era óbvia demais para comentar. Ainda assim, guardou-a consigo.
+
+Quando Rias telefonou perguntando se ele estaria disponível no dia seguinte, ele respondeu que sim. Depois acrescentou, antes de perder a coragem:
+
+**Issei:**
+
+— Buchou, eu tenho uma coisa para contar. Não é uma emergência. Só uma coisa que eu não entendi direito.
+
+Do outro lado da linha, Rias ficou um instante em silêncio.
+
+**Rias:**
+
+— Então nós vamos ouvir amanhã.
+
+Issei agradeceu. Desligou e sentou para jantar com a família. Era uma noite comum. Essa normalidade não resolvia o mistério dos alunos novos, mas lembrava por que ele não queria transformar tudo em uma briga.
 
 ## Capítulo 8 — Papéis perfeitos demais
 
