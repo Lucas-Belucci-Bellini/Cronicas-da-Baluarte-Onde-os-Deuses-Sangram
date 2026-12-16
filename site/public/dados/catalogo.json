@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10283919,
-      "linhas": 209814,
-      "sha256": "47eb812a784e67f4a07c4e5a3d50142432af273b2122834a83d4a1c26b129125",
+      "bytes": 10284567,
+      "linhas": 209818,
+      "sha256": "14f66ec9d52eebdd1d6ea8ee27a74036d820372628d9720617f98951188e2c0a",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1847427,
-          "linhas": 61763,
+          "bytes": 1848075,
+          "linhas": 61767,
           "linha_inicial": 148052,
-          "sha256": "55c850ef54f3e6a0914fcc90accca891823eb2e8cd65383772877cbb8653e2ec",
+          "sha256": "591ca17786b86ceeea71f82502d9b9b90b4a5a296e115143a9f00e25ce7654bd",
           "extra": false,
           "capitulos": [
             {
@@ -8131,19 +8131,19 @@
             {
               "t": "Capítulo 48 — Os jovens demônios",
               "n": "48",
-              "p": 3326,
+              "p": 3348,
               "x": false
             },
             {
               "t": "Capítulo 49 — A festa",
               "n": "49",
-              "p": 3376,
+              "p": 3424,
               "x": false
             },
             {
               "t": "Capítulo 50 — Balance Breaker",
               "n": "50",
-              "p": 3235,
+              "p": 3260,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T11:41:44.805Z",
+    "quando": "2026-12-16T11:44:05.608Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10283919,
-        "sha256": "47eb812a784e67f4a07c4e5a3d50142432af273b2122834a83d4a1c26b129125",
+        "bytes": 10284567,
+        "sha256": "14f66ec9d52eebdd1d6ea8ee27a74036d820372628d9720617f98951188e2c0a",
         "partes": 26
       },
       {
