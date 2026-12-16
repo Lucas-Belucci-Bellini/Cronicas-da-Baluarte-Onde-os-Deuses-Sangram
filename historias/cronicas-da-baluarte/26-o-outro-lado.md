@@ -6501,6 +6501,274 @@ Ele tomou um gole de chá.
 
 — Mas a gente lembra.
 
+### O que Asia escolheu dizer
+
+Na volta para casa, Asia atravessou duas vezes a mesma rua antes de perceber. Ainda pensava na maneira como Ellie tinha recebido a luz verde. A menina não tinha exigido uma explicação nem perguntado por que Asia fizera algo impossível. Primeiro agradecera. Depois quisera brincar.
+
+Quando entrou na cozinha dos Hyoudou, encontrou Issei procurando alguma coisa no armário.
+
+**Issei:**
+
+— Asia? Você demorou. Está tudo bem?
+
+**Asia:**
+
+— Está. Eu conheci uma menina no parquinho.
+
+Issei tirou a cabeça do armário. Encontrar alguém novo normalmente não deixava Asia tão pensativa.
+
+**Issei:**
+
+— Ela foi legal?
+
+**Asia:**
+
+— Muito. Ela se chama Ellie. Caiu brincando e eu usei minha cura nela.
+
+Issei deixou o pacote que segurava sobre a mesa.
+
+**Issei:**
+
+— Alguém viu?
+
+**Asia:**
+
+— Ela viu. Não tinha mais ninguém perto. E acho que não ficou assustada.
+
+Ele puxou uma cadeira. Durante um instante quis perguntar tudo de uma vez: a idade, a roupa, o caminho, a família. Lembrou do caderno e dos erros que cometera ao seguir Riley.
+
+**Issei:**
+
+— Você ficou assustada?
+
+Asia pareceu surpresa. Pensou antes de responder.
+
+**Asia:**
+
+— No começo. Eu achei que ela fosse me tratar como as pessoas me tratavam antes. Mas ela me agradeceu.
+
+Issei sentou na cadeira em frente. Não entendia inteiramente o passado de Asia. Sabia apenas que ela guardava lembranças difíceis e que uma pergunta insistente podia fazer uma boa tarde parecer um interrogatório.
+
+**Issei:**
+
+— Então você fez uma amiga.
+
+**Asia:**
+
+— Acho que sim. Ela quer me encontrar na sexta que vem.
+
+**Issei:**
+
+— A gente pode contar para a Buchou que você usou sua Sacred Gear perto de uma desconhecida. Não porque você fez algo errado ao ajudar, mas porque é bom ela saber.
+
+Asia assentiu. Era a mesma lição que Issei tentava aprender. Guardar uma informação por medo da reação dos outros não mudava o que havia acontecido.
+
+**Asia:**
+
+— Eu queria contar. Só não quero que a Rias ache que Ellie é perigosa porque não teve medo.
+
+**Issei:**
+
+— A gente conta isso também.
+
+A mãe de Issei entrou para avisar que o jantar estava quase pronto. Olhou para os dois sentados solenemente à mesa e perguntou se tinham brigado. Issei negou tão depressa que ela desconfiou. Asia riu, e a conversa voltou a parecer uma conversa de casa.
+
+### A confiança de Alice
+
+Na Infinity, depois que Ellie finalmente terminou a história pela terceira vez, Alice pediu que ficasse mais um pouco à mesa.
+
+**Alice:**
+
+— Você pode voltar ao parquinho. Mas preciso saber quem vai acompanhar você.
+
+Ellie olhou imediatamente para Boo, deitada perto da porta.
+
+**Ellie:**
+
+— Ela ficou comigo o tempo todo!
+
+**Alice:**
+
+— Eu sei. E estou feliz que tenha ficado. Só quero combinar antes, como fizemos hoje.
+
+Reynolds recolheu os pratos enquanto Elijah examinava o Laço no pulso da irmã. Os dois toques lentos ainda não tinham explicação.
+
+**Elijah:**
+
+— Você sentiu alguma coisa quando Asia acendeu aquela luz?
+
+**Ellie:**
+
+— Ele encostou aqui. Igual quando quer que eu preste atenção. Mas não doeu, nem fiquei com medo.
+
+Elijah não tentou traduzir o gesto como ameaça. Não sabia o que o Laço tinha reconhecido.
+
+**Elijah:**
+
+— Então vamos perguntar a ele com calma, outro dia. Não inventar resposta.
+
+Alice olhou para o filho. Aquilo lhe pareceu mais importante do que o brilho verde em si.
+
+**Alice:**
+
+— Você não precisa descobrir os segredos de uma amiga para continuar sendo amiga dela, Ellie.
+
+**Ellie:**
+
+— Eu sei. Mas posso levar um desenho para ela na próxima sexta?
+
+**Alice:**
+
+— Pode.
+
+A menina saiu da mesa pensando em lápis de cor. Alice ficou ali mais um momento, vendo Reynolds acomodar Boo num canto onde o animal não atrapalharia a passagem.
+
+**Reynolds:**
+
+— Price vai querer saber de tudo.
+
+**Alice:**
+
+— E vai saber o que é necessário. Só não quero que transformem a tarde dela numa operação.
+
+Reynolds concordou. A família já vivera bastante para compreender que uma tarde comum podia ser algo precioso, não uma oportunidade de extrair informações.
+
+### O que Rias anotou
+
+Naquela noite, Asia contou a Rias o encontro no parquinho. Issei ficou por perto, mas deixou que ela falasse. Rias ouviu a descrição do ferimento, da luz verde, da surpresa de Ellie e da promessa de se encontrarem outra vez.
+
+**Rias:**
+
+— Você está bem?
+
+**Asia:**
+
+— Estou. Só fiquei nervosa depois. Eu achei que não devia ter usado a cura onde alguém pudesse ver.
+
+Rias fechou o caderno. Não queria que Asia aprendesse a hesitar diante de alguém que precisava de ajuda só por causa das suspeitas recentes.
+
+**Rias:**
+
+— Você ajudou uma criança. Isso não é motivo para pedir desculpas.
+
+**Asia:**
+
+— Mas a gente não sabe quem ela é.
+
+**Rias:**
+
+— Não sabe. E isso também não é motivo para tratá-la como um problema.
+
+Ela fez uma anotação curta: criança chamada Ellie, parquinho perto da igreja, viu a cura de Asia, encontro sem hostilidade. Não acrescentou setas nem nomes de transferidos.
+
+**Issei:**
+
+— Você vai investigar?
+
+**Rias:**
+
+— Não vou mandar ninguém seguir uma criança, Issei. Se ela aparecer outra vez, Asia pode conversar como conversaria com qualquer amiga.
+
+Asia soltou o ar, aliviada. O mundo continuava complicado. Mas, naquela noite, havia um lugar nele para uma promessa simples: encontrar alguém no balanço na sexta seguinte.
+
+
+### O desenho de sexta
+
+No sábado de manhã, Ellie espalhou sobre a mesa do convés quatro uma caixa de lápis de cor, três folhas e uma borracha já muito usada. Alice preparava o café quando percebeu que a filha havia desenhado o mesmo balanço quatro vezes.
+
+**Alice:**
+
+— Não está gostando dos desenhos?
+
+**Ellie:**
+
+— O balanço fica torto. E a Asia estava no outro, mas eu não sei desenhar alguém balançando.
+
+Alice puxou uma cadeira. Ellie mostrou a primeira tentativa: duas linhas azuis, uma árvore enorme e uma figura de cabelo loiro que parecia flutuar no ar. A segunda tinha mais detalhes, mas a menina estava quase apagada de tanto corrigir.
+
+**Alice:**
+
+— Por que você quer que fique perfeito?
+
+**Ellie:**
+
+— Porque ela fez uma coisa bonita. Eu queria dar uma coisa bonita também.
+
+Alice apoiou os cotovelos na mesa.
+
+**Alice:**
+
+— Talvez ela goste mais de saber como você se sentiu do que de uma árvore perfeita.
+
+Ellie pensou por alguns segundos e pegou outra folha. Desenhou duas crianças nos balanços, o sol na ponta do papel e um pequeno círculo verde entre as duas. Depois escreveu, com uma letra grande: «Obrigada por brincar comigo».
+
+**Ellie:**
+
+— Agora está bom.
+
+Boo levantou a cabeça debaixo da mesa. Ellie mostrou o desenho para ela, que respondeu com uma bufada satisfeita. O Laço em seu pulso fez um único toque, leve. Ellie guardou a folha numa pasta para não amassar.
+
+Na porta, Reynolds viu a filha concentrada e não interrompeu. Uma amizade feita num parquinho tinha chegado à casa sem exigir explicações sobre mundos, tecnologia ou segredos. Era assim que ele preferia que continuasse.
+
+### Uma pergunta de Asia
+
+No mesmo sábado, Asia passou pela pequena mercearia perto da casa dos Hyoudou. Tinha ido comprar chá para a senhora Hyoudou e ficou alguns minutos diante de uma prateleira de doces. Não sabia se Ellie gostava de chocolate, balas ou biscoitos. Achou melhor não comprar nada antes de perguntar.
+
+No caminho de volta encontrou Koneko sentada no muro baixo da rua lateral, abrindo um pacote de doces.
+
+**Koneko:**
+
+— Asia-senpai.
+
+**Asia:**
+
+— Bom dia, Koneko. Posso perguntar uma coisa?
+
+Koneko ofereceu uma bala antes de responder. Asia aceitou.
+
+**Asia:**
+
+— Quando você conhece alguém e essa pessoa parece gostar de você, como sabe se pode confiar nela?
+
+Koneko guardou o pacote no bolso. A pergunta a lembrava de Jin-Woo, do corredor e da decisão que tomara de não transformar suas impressões numa acusação.
+
+**Koneko:**
+
+— Não dá para saber tudo no primeiro dia.
+
+**Asia:**
+
+— Eu sei. Só que ela me viu usar minha cura. E eu não sei o que ela vai pensar quando lembrar.
+
+**Koneko:**
+
+— Ela agradeceu?
+
+**Asia:**
+
+— Agradeceu. Depois nós brincamos.
+
+**Koneko:**
+
+— Então foi isso que aconteceu. Não precisa imaginar outra conversa no lugar da que vocês tiveram.
+
+Asia olhou para a sacola de chá. A resposta parecia simples demais para um mundo no qual todo encontro podia esconder um grande mistério. Mesmo assim, era justamente o que precisava ouvir.
+
+**Asia:**
+
+— Você acha que eu devo levar alguma coisa?
+
+Koneko mostrou o pacote de doces.
+
+**Koneko:**
+
+— Pode levar tempo. Conversar. Talvez brincar de novo.
+
+Asia riu. A sugestão fazia mais sentido do que escolher um presente para alguém que acabara de conhecer. As duas caminharam juntas até a esquina. Na despedida, Koneko perguntou se a menina tinha nome. Asia respondeu que sim, mas não acrescentou endereço, família ou escola.
+
+Pela primeira vez, guardar uma informação não lhe pareceu mentira. Pareceu respeito.
+
+
 <!-- fim do capítulo 12 -->
 
 ## Capítulo 13 — O computador do Gasper
@@ -6521,7 +6789,7 @@ Ele vendia coisa na internet. Fazia contrato de demônio pela internet, coisa qu
 
 E ninguém, até aquela semana, tinha pedido para o Gasper achar alguma coisa sobre os transferidos.
 
-Quem pediu foi o Issei. Na segunda-feira. Sentado no chão do lado da caixa, falando com o buraco.
+Quem pediu foi o Issei. Na segunda-feira seguinte ao encontro no parquinho, já depois das conversas de sexta-feira. Sentado no chão do lado da caixa, falando com o buraco.
 
 **Issei:**
 
@@ -6746,6 +7014,287 @@ Agora tinha mais uma.
 Eles tinham alguém que mexia em computador melhor que o Gasper. Melhor que qualquer pessoa que ela conhecia. Alguém que entrava sem ser visto e saía deixando bilhete.
 
 E que tinha deixado o bilhete educado.
+
+### A culpa de Issei
+
+Depois que Gasper contou o que acontecera, Issei ficou no corredor do clube por mais tempo do que precisava. Lembrava perfeitamente da pergunta que fizera na segunda-feira: conseguiria Gasper melhorar a fotografia? Não perguntara se ele queria entrar naquela investigação nem se estava preparado para lidar com qualquer coisa que aparecesse.
+
+Kiba encontrou Issei sentado no degrau, com o caderno fechado.
+
+**Kiba:**
+
+— A Buchou disse que Gasper está descansando.
+
+**Issei:**
+
+— Eu pedi para ele olhar a imagem.
+
+**Kiba:**
+
+— Eu sei.
+
+**Issei:**
+
+— Era para ajudar. E agora ele está assustado até dentro da caixa.
+
+Kiba não respondeu imediatamente. Olhou para a porta fechada do quarto.
+
+**Kiba:**
+
+— Você podia pedir desculpas pelo jeito que pediu. Não precisa fingir que a investigação foi só sua, mas precisa assumir sua parte.
+
+Issei balançou a cabeça. O mesmo caderno que deveria ajudá-lo a compartilhar dúvidas tinha virado uma maneira fácil de pedir que outra pessoa descobrisse algo por ele.
+
+**Issei:**
+
+— Eu não perguntei se ele queria fazer isso.
+
+**Kiba:**
+
+— Então pergunte o que ele quer agora.
+
+Issei foi até a porta e bateu duas vezes. Não entrou.
+
+**Issei:**
+
+— Gasper? Sou eu. Desculpa por ter pedido aquela coisa sem pensar no que podia acontecer. Você não precisa procurar mais nada para mim.
+
+Houve um ruído de tecido dentro da caixa. Depois uma voz pequena.
+
+**Gasper:**
+
+— Eu... eu queria tentar. Só não queria que alguém aparecesse no meu computador daquele jeito.
+
+**Issei:**
+
+— Eu sei. Quer que eu fique aqui?
+
+Outro silêncio.
+
+**Gasper:**
+
+— Pode ficar do lado de fora um pouco?
+
+Issei sentou junto à porta. Não fez perguntas sobre a imagem. Kiba ficou com ele por alguns minutos, até precisar voltar ao clube.
+
+### A diferença entre vencer e ajudar
+
+Na ponte da Infinity, V ainda pensava no filtro que Gasper escrevera. Tinha sido uma boa solução para um problema difícil. O elogio deixado na tela, porém, não tinha sido recebido como elogio.
+
+Price soube do ocorrido quando Shockwave registrou uma intervenção na rede ligada aos estudantes da Kuoh. Pediu que V explicasse o que fizera.
+
+**Price:**
+
+— O garoto estava no próprio quarto?
+
+**V:**
+
+— Estava.
+
+**Price:**
+
+— E você resolveu anunciar que podia controlar o computador dele?
+
+**V:**
+
+— Ele estava prestes a encontrar a Infinity naquela fotografia.
+
+Price apoiou a mão na mesa. Não questionava a necessidade de proteger a nave. Questionava a maneira escolhida.
+
+**Price:**
+
+— Você podia ter comunicado o risco. Em vez disso fez questão de ser visto.
+
+V abriu a boca, mas a fechou antes de responder. Havia uma diferença entre impedir uma descoberta e transformar o outro lado numa demonstração de superioridade.
+
+**V:**
+
+— Eu achei que ele ia gostar de saber que o trabalho dele era bom.
+
+**Price:**
+
+— Você entrou sem ser convidado e assustou um estudante. Ele não tem como distinguir um elogio de uma ameaça nessas condições.
+
+Shockwave observava em silêncio. A conversa não lhe trazia dados novos sobre a imagem, mas trazia algo que seus modelos costumavam subestimar: uma mensagem podia ser perfeitamente inteligível e ainda assim significar outra coisa para quem a recebia.
+
+**Price:**
+
+— Não repitam isso. A proteção da nave continua, mas os estudantes não viram adversários só por serem curiosos.
+
+V tirou os pés do painel.
+
+**V:**
+
+— Entendido.
+
+### O limite de uma fotografia
+
+Rias voltou ao quarto de Gasper mais tarde. Desta vez não levou caderno. Sentou no chão e perguntou se ele queria conversar. A resposta demorou, mas veio.
+
+**Gasper:**
+
+— Eu achei que tinha visto alguma coisa grande. Agora não sei se vi de verdade ou se foi o programa que inventou bordas.
+
+Rias lembrou das imagens que ela própria vira oscilar no portão. Era tentador somar uma silhueta a todas as outras observações e chamar aquilo de certeza.
+
+**Rias:**
+
+— Então vamos escrever que você viu um contorno que parecia uma nave. E que alguém interrompeu seu trabalho. São duas informações diferentes.
+
+Gasper abriu um pouco a entrada da caixa.
+
+**Gasper:**
+
+— Você não está brava comigo?
+
+**Rias:**
+
+— Estou preocupada com você. E gostaria que, da próxima vez, a gente combinasse como investigar antes de começar.
+
+Ele assentiu. O pendrive escondido continuou onde estava. Gasper lembrava que o guardara, mas ainda não queria colocá-lo sobre a mesa. Precisava voltar a confiar no quarto antes de confiar numa descoberta.
+
+Rias não percebeu o silêncio sobre o pequeno objeto. Saiu depois de perguntar se ele queria jantar com o grupo ou receber um prato ali. Gasper escolheu comer no quarto, com a porta aberta.
+
+
+### A manhã seguinte
+
+Na terça-feira, Gasper acordou antes do despertador. Ficou alguns minutos olhando o interior escuro da caixa. O notebook estava fechado sobre a mesinha, e nada na tela indicava que alguém tivesse entrado ali na tarde anterior. Ainda assim, ele não sentia vontade de abri-lo.
+
+Ouviu três batidas suaves na porta.
+
+**Akeno:**
+
+— Trouxe café da manhã. Posso deixar aqui fora?
+
+**Gasper:**
+
+— P-pode.
+
+A bandeja ficou no chão, do lado da porta. Akeno não insistiu para que ele saísse. Gasper esperou até os passos se afastarem e buscou a comida.
+
+Na bandeja havia um bilhete escrito à mão: «Se você precisar de ajuda, estamos na sala ao lado». Não havia pergunta sobre a fotografia. Não havia cobrança.
+
+Gasper comeu metade do pão e pensou na maneira como a mensagem de V aparecera na tela. Também eram palavras pequenas. A diferença estava em quem as entregara e em quanto espaço deixavam para uma resposta.
+
+Mais tarde, Issei voltou com um livro de matemática.
+
+**Issei:**
+
+— Eu preciso estudar. Posso ficar aqui no corredor?
+
+**Gasper:**
+
+— V-você não vai perguntar da foto?
+
+**Issei:**
+
+— Não. Preciso entender essas contas antes que a Akeno veja minha nota.
+
+O barulho de páginas virando ocupou o corredor por quase meia hora. Gasper conseguiu ligar o notebook sem abrir nenhuma pasta antiga. Conferiu o horário, ouviu uma música baixa e fechou a tampa. Não era coragem suficiente para retomar a investigação. Era suficiente para recuperar o quarto.
+
+### O que V não viu
+
+Na Infinity, V recebeu de Shockwave um relatório resumido sobre a conexão encerrada. A assinatura do computador estava inativa. Nenhuma nova tentativa de acesso à fotografia havia sido detectada.
+
+**V:**
+
+— Ele desistiu.
+
+**Shockwave:**
+
+— Você observou ausência de conexão. Desistência é uma interpretação.
+
+V fez uma careta.
+
+**V:**
+
+— Precisa estragar toda frase que eu digo?
+
+**Shockwave:**
+
+— Apenas as que você apresenta como conclusão.
+
+Houve um silêncio breve. V releu a linha que mostrava o horário do último contato. Conhecia máquinas. Não conhecia a pessoa que estava do outro lado delas. Tinha tratado habilidade técnica como se fosse sinônimo de disposição para competir.
+
+**V:**
+
+— Eu podia ter feito diferente.
+
+**Shockwave:**
+
+— Sim.
+
+**V:**
+
+— Essa era a parte em que você dizia alguma coisa reconfortante.
+
+**Shockwave:**
+
+— Sua proteção funcionou. Sua comunicação, não.
+
+V apagou a janela do relatório e pediu que o registro da intervenção ficasse restrito à equipe responsável. Não precisava transformar um estudante assustado em assunto de ponte. Pelo mesmo motivo, não pediu que Shockwave examinasse a rotina de Gasper.
+
+O sistema continuou monitorando a integridade da ocultação da Infinity, não a vida do garoto. Era uma diferença pequena na programação e enorme na decisão que ela representava.
+
+### O pendrive vermelho
+
+No fim da terça-feira, Gasper encontrou o pendrive quando foi procurar uma meia limpa. Estava onde o deixara, protegido do computador e do mundo. Pegou o objeto, sentou no chão da caixa e ficou observando o plástico vermelho.
+
+A cópia podia conter uma resposta. Também podia conter só uma imagem borrada e um monte de artefatos criados pelo filtro. Ele ainda não sabia. O que sabia era que abrir o arquivo outra vez significava voltar à pergunta que o assustara.
+
+Houve uma batida na porta. Era Rias, perguntando se ele gostaria de participar da reunião do clube por alguns minutos.
+
+**Gasper:**
+
+— Hoje não. M-mas talvez outro dia.
+
+**Rias:**
+
+— Está bem. Guardamos um lugar para você.
+
+Gasper colocou o pendrive numa caixinha, longe do notebook, e empurrou a caixa para dentro de uma gaveta. Não o destruiu. Não o entregou. Precisava escolher o momento, em vez de deixar que a urgência dos outros escolhesse por ele.
+
+No corredor, Issei esperava com o livro aberto. Gasper espiou por um instante e percebeu um erro numa das contas.
+
+**Gasper:**
+
+— I-Issei-senpai... você esqueceu de trocar o sinal.
+
+Issei ergueu a cabeça, surpreso.
+
+**Issei:**
+
+— Sério? Ah, não. De novo?
+
+Gasper apontou a linha. Durante alguns segundos os dois discutiram apenas números, e aquilo foi bom.
+
+
+### Um convite sem tela
+
+Na hora do chá, Rias deixou um recado junto à porta do quarto: naquele dia ninguém precisaria apresentar relatório sobre os transferidos. O clube se reuniria para conversar sobre as tarefas da semana, e Gasper poderia aparecer quando quisesse.
+
+Gasper ouviu os passos no corredor e abriu a porta só o suficiente para ver a folha. O convite não exigia uma resposta. Isso fazia diferença.
+
+Mais tarde, uma voz conhecida veio da sala.
+
+**Issei:**
+
+— Se alguém souber por que minha bicicleta está fazendo aquele barulho, pode me ajudar?
+
+Kiba respondeu que provavelmente faltava óleo na corrente. Xenovia perguntou se aquilo podia ser resolvido com uma espada. Akeno disse que preferia não testar. Gasper riu antes de perceber que estava rindo.
+
+Ele se aproximou da porta. Ainda não queria entrar na sala inteira, onde todos poderiam olhar para ele ao mesmo tempo, mas conseguiu ficar à vista durante alguns segundos. Rias foi a primeira a notar. Não anunciou sua chegada nem pediu que contasse o que tinha acontecido com o computador.
+
+**Rias:**
+
+— Tem chá, se quiser.
+
+**Gasper:**
+
+— O-obrigado. Talvez daqui a pouco.
+
+Depois voltou para o quarto e deixou a porta entreaberta. O pendrive vermelho continuou guardado. A fotografia permanecia uma pergunta, mas não precisava ocupar todos os minutos de seu dia. Do lado de fora, os amigos discutiam a corrente de uma bicicleta. A conversa continuou sem ele, e continuaria quando decidisse participar.
+
 
 <!-- fim do capítulo 13 -->
 
@@ -7088,6 +7637,216 @@ O Price pôs a tigela na mesa. Respirou fundo.
 E, lá em cima, na ponte, o Slayer já sabia. Tinha ouvido tudo pela luva do Price. Não tinha dito nada.
 
 O Dante, na cadeira, pegou o celular e começou a procurar outra sorveteria que abrisse até mais tarde. Não parecia nem um pouco arrependido.
+
+### A moeda no caderno
+
+Issei chegou em casa com a moeda ainda no bolso. Antes de subir para o quarto, encontrou Asia lavando uma xícara e contou que o contrato tinha terminado.
+
+**Asia:**
+
+— A pessoa ficou satisfeita?
+
+**Issei:**
+
+— Muito. Acho que nunca vi alguém tão feliz com sorvete.
+
+Asia riu. Issei quase riu também, mas a moeda pesava na mão. Ele a colocou sobre a mesa, do lado da xícara.
+
+**Asia:**
+
+— Que bonita. De onde é?
+
+**Issei:**
+
+— Não sei. Foi o pagamento.
+
+Ela observou o desenho da muralha, sem tocá-lo. Não reconheceu as letras. Issei pensou em pedir ao Ddraig que explicasse. Lembrou que o dragão já tinha admitido desconhecer muita coisa daquela cidade.
+
+**Issei:**
+
+— Amanhã vou mostrar para a Buchou. Não quero guardar sozinho.
+
+Asia concordou. Antes de subir, Issei anotou no caderno o horário do chamado, o endereço, o pedido e o pagamento. Escreveu também que ouvira vozes perto do porão. Não acrescentou que havia um portal ali. Não tinha visto nenhum.
+
+### A quarta-feira da casa pequena
+
+Price não deixou a conversa terminar na bronca. Na manhã seguinte à noite do contrato, chamou Dante para verificar o que Issei realmente poderia ter entendido. Dante apareceu na cozinha com uma fatia de pão na mão.
+
+**Price:**
+
+— Você sabe o que ele viu?
+
+**Dante:**
+
+— Uma casa, uma TV e o melhor sundae da cidade.
+
+Price continuou olhando.
+
+**Dante:**
+
+— Tá. As botas, o casaco do Vergil e a porta do porão. Mas o garoto não entrou em lugar nenhum que eu não deixasse.
+
+**Price:**
+
+— Você não devia ter usado o contrato para trazer alguém até aqui sem combinar.
+
+**Dante:**
+
+— Eu sei.
+
+O reconhecimento surpreendeu Price mais do que qualquer piada. Dante olhou para a moeda que não estava mais com ele.
+
+**Dante:**
+
+— Ele fez o trabalho. Achei que merecia algo interessante.
+
+**Price:**
+
+— Merecia uma explicação honesta sobre o pagamento. Não um objeto que vai levantar perguntas que você não pretende responder.
+
+Dante mastigou em silêncio. Podia derrotar criaturas impossíveis, mas continuava tendo dificuldade com a ideia de que um gesto impulsivo podia dar trabalho aos outros.
+
+**Dante:**
+
+— Se ele perguntar de novo, eu respondo o que puder. Sem inventar história.
+
+**Price:**
+
+— É o mínimo.
+
+### O registro de Rias
+
+No clube, Rias colocou a moeda sobre uma toalha limpa. Kiba observou a inscrição. Akeno tentou reconhecer o material. Xenovia disse que não se parecia com nenhuma moeda do Submundo que conhecia.
+
+Issei contou tudo de novo, dessa vez sem esconder que aceitara o chamado também porque queria entrar na casa.
+
+**Rias:**
+
+— Você foi atender um contrato. Também foi investigar.
+
+**Issei:**
+
+— Fui. Eu devia ter dito as duas coisas.
+
+Rias examinou a moeda sem lhe atribuir uma origem. Não havia prova de que o objeto fosse mágico. Só não era familiar.
+
+**Rias:**
+
+— Você fez bem em trazer o pagamento. Mas não quero que ninguém use contratos como desculpa para visitar pessoas sobre as quais temos suspeitas.
+
+**Issei:**
+
+— Foi o Dante que chamou.
+
+**Rias:**
+
+— Eu sei. E você escolheu aceitar. A escolha também importa.
+
+Issei assentiu. Kiba aproximou o caderno e separou as observações em linhas: botas, ruído do porão, moeda, fala de Dante. Akeno sugeriu que a origem do pagamento fosse tratada como pergunta, não conclusão.
+
+No fim da reunião, Issei recolheu a moeda. Era um objeto pequeno demais para explicar a casa e interessante demais para fingirem que não existia. O melhor que podiam fazer era guardá-lo e continuar conversando.
+
+
+### Uma conversa sobre trabalho
+
+Na quarta-feira, a professora responsável pelas atividades de adaptação pediu que cada aluno escrevesse uma frase sobre o que considerava trabalho. Issei ficou olhando a folha vazia. Pensou no contrato da terça, no caminho de bicicleta e no sundae.
+
+Dante, duas fileiras à frente, escreveu alguma coisa em menos de dez segundos e começou a desenhar uma espada na margem. O professor se aproximou, olhou o desenho e pediu que Dante desenvolvesse a resposta.
+
+**Dante:**
+
+— Trabalho é quando alguém precisa de uma coisa e você resolve.
+
+**Professor:**
+
+— Mesmo se a coisa for pequena?
+
+**Dante:**
+
+— Principalmente se for pequena. As grandes já chegam com muita gente querendo mandar.
+
+Alguns alunos riram. Issei ficou pensando na frase. Dante tinha colocado em palavras algo que o próprio Issei não conseguira explicar ao chegar em casa: ele havia feito um trabalho legítimo, mesmo que o pedido parecesse ridículo.
+
+No intervalo, Issei se aproximou da janela onde Dante estava comendo um sanduíche.
+
+**Issei:**
+
+— Você gostou mesmo do sundae?
+
+**Dante:**
+
+— Estou pensando nele desde ontem.
+
+**Issei:**
+
+— Então... obrigado por ter levado o contrato a sério. Do seu jeito.
+
+Dante parou de mastigar e ergueu as sobrancelhas.
+
+**Dante:**
+
+— Você que fez o trabalho. Eu só comi.
+
+Issei olhou para o corredor cheio de alunos. Não perguntou sobre a moeda, o porão ou as botas. Dante pareceu perceber que havia perguntas não feitas. Desta vez não tentou provocá-las.
+
+**Dante:**
+
+— Ei. Se você achar outro lugar que faça sundae daquele tamanho, me avisa.
+
+**Issei:**
+
+— Vou cobrar a consulta.
+
+**Dante:**
+
+— Aí sim. Negócios.
+
+Os dois se separaram quando o sinal tocou. Nenhum mistério havia sido resolvido. Mas o contrato deixou de ser apenas o nome de um risco e passou a ser também a lembrança de um serviço bem feito.
+
+### A moeda e o que ela não prova
+
+Mais tarde, no clube, Rias abriu um pequeno envelope de papel. A moeda estava ali, isolada dos outros objetos que costumava guardar para estudo. Não havia brilho mágico em torno dela, nem reação perceptível à presença de Akeno.
+
+**Rias:**
+
+— Eu queria que todos olhassem para isso sem decidir antes o que significa.
+
+Kiba examinou as letras.
+
+**Kiba:**
+
+— Não conheço o alfabeto.
+
+**Xenovia:**
+
+— Eu também não. Mas isso não prova que seja de outro mundo.
+
+**Issei:**
+
+— Dante disse que era de longe.
+
+**Akeno:**
+
+— «Longe» pode significar muita coisa.
+
+Rias colocou o envelope sobre a mesa e escreveu uma pergunta na capa: «Origem desconhecida; pagamento aceito em contrato». A moeda não seria vendida nem usada para provocar Dante. Poderiam voltar a perguntar sobre sua procedência, caso houvesse uma oportunidade natural, mas não tratariam o objeto como autorização para seguir o rapaz.
+
+**Asia:**
+
+— Ele pareceu gentil com o Issei.
+
+**Issei:**
+
+— Foi. Estranho, mas gentil.
+
+Rias sorriu de leve.
+
+**Rias:**
+
+— As duas coisas podem ser verdade ao mesmo tempo.
+
+Koneko pegou uma bala. Kiba observou a maneira como a moeda desapareceu dentro do envelope comum. Era um final pouco dramático para uma descoberta que deixara Issei agitado. Justamente por isso, parecia adequado. Eles estavam aprendendo a conviver com perguntas sem transformar todas em ordens.
+
 
 <!-- fim do capítulo 14 -->
 
