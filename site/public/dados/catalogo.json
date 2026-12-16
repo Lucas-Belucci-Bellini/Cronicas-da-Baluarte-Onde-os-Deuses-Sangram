@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10286148,
-      "linhas": 209758,
-      "sha256": "a0f3bd024665fb25c4f12d802574b3b151ddf3472d555f334e4301f214eac4c3",
+      "bytes": 10294656,
+      "linhas": 209713,
+      "sha256": "e5f25a72cbe7114713aab556b9a130deffc55cb179505aff2e5f680444551e13",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1849656,
-          "linhas": 61707,
+          "bytes": 1858164,
+          "linhas": 61662,
           "linha_inicial": 148052,
-          "sha256": "110bdbe29aaa9a84fe6e5985a2ffa59f088dae179170bb207c3d47723d28b812",
+          "sha256": "6c3bdd9ef6392db6f58fd29288f0610ef8dadac7aead339bfc20d2f27a2f9a2d",
           "extra": false,
           "capitulos": [
             {
@@ -8191,7 +8191,7 @@
             {
               "t": "Capítulo 58 — O Loki e o Fenrir",
               "n": "58",
-              "p": 3152,
+              "p": 3506,
               "x": false
             },
             {
@@ -8215,7 +8215,7 @@
             {
               "t": "Capítulo 62 — Nove bairros e uma planilha",
               "n": "62",
-              "p": 3170,
+              "p": 3192,
               "x": false
             },
             {
@@ -8239,37 +8239,37 @@
             {
               "t": "Capítulo 66 — A rotina da Baluarte",
               "n": "66",
-              "p": 3158,
+              "p": 3319,
               "x": false
             },
             {
               "t": "Capítulo 67 — A casa de Issei",
               "n": "67",
-              "p": 3154,
+              "p": 3159,
               "x": false
             },
             {
               "t": "Capítulo 68 — O barulho atrás do muro",
               "n": "68",
-              "p": 3143,
+              "p": 3224,
               "x": false
             },
             {
               "t": "Capítulo 69 — A cidade que estava escondida",
               "n": "69",
-              "p": 3183,
+              "p": 3259,
               "x": false
             },
             {
               "t": "Capítulo 70 — A frente da casa",
               "n": "70",
-              "p": 3163,
+              "p": 3393,
               "x": false
             },
             {
               "t": "Capítulo 71 — A abertura do Evento Histórico Parte 3",
               "n": "71",
-              "p": 3220,
+              "p": 3258,
               "x": false
             },
             {
@@ -8287,7 +8287,7 @@
             {
               "t": "Capítulo 74 — O bairro acorda",
               "n": "74",
-              "p": 3212,
+              "p": 3247,
               "x": false
             },
             {
@@ -8305,25 +8305,25 @@
             {
               "t": "Capítulo 77 — O dia em que tudo quase atrasou",
               "n": "77",
-              "p": 3195,
+              "p": 3251,
               "x": false
             },
             {
               "t": "Capítulo 78 — A lista que não terminava",
               "n": "78",
-              "p": 3174,
+              "p": 3257,
               "x": false
             },
             {
               "t": "Capítulo 79 — A noite mais alta",
               "n": "79",
-              "p": 3210,
+              "p": 3356,
               "x": false
             },
             {
               "t": "Capítulo 80 — O Evento Histórico Parte 3",
               "n": "80",
-              "p": 3224,
+              "p": 3527,
               "x": false
             },
             {
@@ -8335,7 +8335,7 @@
             {
               "t": "Capítulo 82 — Quinze minutos",
               "n": "82",
-              "p": 3102,
+              "p": 3100,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T14:47:35.171Z",
+    "quando": "2026-12-16T16:33:37.615Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10286148,
-        "sha256": "a0f3bd024665fb25c4f12d802574b3b151ddf3472d555f334e4301f214eac4c3",
+        "bytes": 10294656,
+        "sha256": "e5f25a72cbe7114713aab556b9a130deffc55cb179505aff2e5f680444551e13",
         "partes": 26
       },
       {
