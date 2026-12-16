@@ -4635,7 +4635,7 @@ Ele era o governador dos anjos caídos. Tinha milhares de anos. Tinha doze asas 
 
 Ele dava aula de jaleco aberto e chinelo. Os alunos adoravam ele. Os professores não sabiam o que pensar.
 
-Na sexta-feira, depois da última aula, a Rias entrou na sala dele no laboratório de química com o caderno vermelho, as fichas que a Sona tinha deixado com ela e o caderno de matemática do Issei, que o Issei tinha finalmente mostrado para ela na noite anterior, vermelho de vergonha.
+Na sexta-feira, depois da última aula, a Rias entrou na sala dele no laboratório de química com o caderno vermelho, as fichas que a Sona tinha deixado com ela e o caderno de matemática do Issei, que ele finalmente havia mostrado a ela depois de conversar com Kiba, vermelho de vergonha.
 
 Ela pôs tudo em cima da bancada, entre um bico de Bunsen e uma estante de tubos de ensaio.
 
@@ -4643,7 +4643,7 @@ Ela pôs tudo em cima da bancada, entre um bico de Bunsen e uma estante de tubos
 
 — Azazel-sensei. Eu preciso que o senhor leia isso.
 
-O Azazel levantou a sobrancelha. Pegou o caderno vermelho. Leu. Pegou as fichas. Leu. Pegou o caderno do Issei. Leu. Riu na parte em que estava escrito "Não contar pra Buchou ainda". Leu de novo.
+O Azazel levantou a sobrancelha. Pegou o caderno vermelho. Leu. Pegou as fichas. Leu. Pegou o caderno do Issei. Leu. Parou na parte em que Issei separara o que Ddraig reconhecia do que ainda não sabia identificar. Leu de novo.
 
 Demorou uns vinte minutos.
 
