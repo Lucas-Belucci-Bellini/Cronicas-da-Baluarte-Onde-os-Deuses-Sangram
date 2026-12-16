@@ -10,6 +10,9 @@ test('o mapa completo posiciona todos os nós dos dois diagramas', () => {
   for (const graph of extrairAtlas(source)) {
     const map = layoutAtlas(graph);
     assert.equal(map.positions.size, graph.nodes.length);
+    assert.equal(map.groups.reduce((total, group) => total + group.count, 0), graph.nodes.length);
+    assert.equal(map.links.reduce((total, link) => total + link.count, 0),
+      graph.edges.filter(edge => map.owner.get(edge.a) !== map.owner.get(edge.b)).length);
     assert.ok(map.width > 0 && map.height > 0);
     for (const node of graph.nodes) {
       const point = map.positions.get(node.id);
