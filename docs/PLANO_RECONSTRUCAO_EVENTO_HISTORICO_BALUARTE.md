@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 12.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -984,6 +984,16 @@ flowchart TD
  ITO16 --- VAZ17[Escritório no Vazio: Natsuki]
  RES17 --- HOL17[Visualização holográfica Stark e UNSC]
  LAZ17 --- CELE17[Confraternização cap 13]
+ RES17 --- P70417[Prédio 704: complexo residencial]
+ P70417 --- LAZ17
+ LAZ17 --> COZ17[Cozinha coletiva]
+ LAZ17 --> TERR17[Terraço recreativo]
+ P70417 --> VEST17[Vestiário]
+ P70417 --> BANC17[Bancada holográfica de engenharia]
+ P70417 --- MAN17[Manutenção automatizada VEGA]
+ COM17 --> HIP17[Hipermercado de Itogami: comércio externo]
+ SAI17 --> BIB17[Biblioteca escolar]
+ LAZ17 --- FH17[Festa Histórica: denominação cap 17; precedente do festival proposto]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1016,7 +1026,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 12.0
+## 14. Diagrama de comando das equipes — versão 12.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1703,6 +1713,16 @@ flowchart TD
  DAN17 --- VER17[Vergil: especialista dimensional]
  IND17 --- INV17[Investigação conjunta DELTA e INDIA cap 11]
  INV17 --- DELS16
+ STARK16 --- ENG17[Engenharia residencial conjunta cap 16]
+ ENG17 --- TATCO16
+ VEG16 --- MANCO17[Manutenção automatizada]
+ MI16 --- MANCO17
+ B --- GAS17[Colaboração gastronômica cap 16]
+ GAS17 --- SHI17[Shirou Emiya]
+ GAS17 --- SAN17[Sanji: equipe permanente pendente]
+ KOJ16 --- NAG17[Nagisa Akatsuki: irmã e apoio familiar]
+ NAG17 --- CHI16
+ DP17 --- META17[Humor metalinguístico: quarta parede cap 13]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2371,3 +2391,7 @@ Final cap 5, caps 6–8 e início 9. Confraternização das treze equipes ALFA a
 ### Arco 17 — terceira passagem (linhas 361–540)
 
 Final cap 9, caps 10–12 e início 13. Cortana associada ao Chief, distinta de VEGA. Natsuki professora e guardiã local, cooperação circunstancial sem autorização oficial cap 11, proteção civil como condição; não subordinada à Baluarte. Conselho de Curadores mencionado. Rudolf Eustach diácono da Igreja de Lotharingia, Astarte ser artificial, Rudolf derrotado e Astarte sob custódia de Natsuki cap 12. Keystone Gate, Setor Central, Braço Direito do Santo associado à estabilidade mágica ficcional, escritório no Vazio, visualização holográfica Stark–UNSC. DELTA e INDIA investigação conjunta; ALFA, CHARLIE e FOXTROT apoio circunstancial, sem alteração de lideranças permanentes. Regulus Aurum primeiro familiar de Kojou segundo cap 12. Chief mediador, Dante comunicativo e provocador, Vergil reservado e eficiente, Tatsuya analítico, Anos confiante, Natsuki protetora e desconfiada, Deadpool humor, Kratos reservado, Bumblebee sociável. Confraternização cap 13 reforça precedente social; para evento usar gastronomia, entretenimento apropriado à idade, exposição holográfica e diálogo com autoridades civis. Diagramas 12.7/12.0. Progresso 16/25 (64%). Retomada arco 17 linha 541. Originais, main e Vercel preservados.
+
+### Arco 17 — quarta passagem (linhas 541–720)
+
+Final cap 13, caps 14–16 e início 17. Festa Histórica explicitamente denominada cap 17, precedente canônico relevante para festival proposto de 27 quarteirões, sem presumir identidade entre eventos. Prédio 704, salão coletivo, terraço, cozinha, vestiário, bancada holográfica, manutenção automatizada, hipermercado externo e biblioteca Saikai. Stark e Tatsuya colaboram na engenharia residencial, VEGA e MIKE na manutenção. Shirou e Sanji colaboram na gastronomia, equipe permanente de Sanji pendente. Nagisa apoia irmão Kojou, Chief ajuda na cozinha segundo Nagisa. Deadpool quebra quarta parede, Kratos participa de jogos, Kojou expressa pertencimento familiar, Natsuki reafirma obrigações escolares e respeito à comunidade. Asagi e Yaze investigam independentemente, sem filiação confirmada. Excesso de álcool envolvendo menor, privação de descanso, conflitos de privacidade e perturbação de moradores são problemas narrativos; não reproduzir como propostas. Tecnologia de isolamento pertence à ficção. Para evento: gastronomia, jogos recreativos sem apostas, música com limites adequados, manutenção, convivência e acessibilidade. Diagramas 12.8/12.1. Progresso 16/25 (64%). Retomada arco 17 linha 721. Originais, main e Vercel preservados.
