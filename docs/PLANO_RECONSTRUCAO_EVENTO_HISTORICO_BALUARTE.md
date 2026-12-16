@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 9.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -342,7 +342,147 @@ flowchart TD
  PORT13 --- TO6
  MUNDO13 --> WHIS13[Floresta Whispering: operação de Khaba cap 40]
  BRUNE13 --> ARTE13[Artesium: capital citada cap 44]
- ARTE13 --> SAINT13[Saint-Groel: santuário descrito; visita ainda planejada]
+ ARTE13 --> SAINT13[Saint-Groel: santuário visitado cap 46; patrimônio de Brune]
+ ARTE13 --> NICE13[Palácio de Nice: sede real]
+ ARTE13 --- CAP13[Capital administrativa e cerimonial cap 51]
+ ALS13 --> RES13[Residência oficial da monarquia e QG de defesa]
+ ALS13 --> PORT13[Portal de Alsace: acesso público fechado cap 54]
+ PORT13 --- TO6
+ TO6 --> PAL13[Palácio tecnológico real cap 55]
+ PAL13 --> MED13[Ala médica]
+ BRUNE13 --- UNI13[Império unificado confirmado cap 56; administração detalhada pendente]
+ UNI13 --> ZHP13[Zhcted: província]
+ UNI13 --> BRP13[Brune: província]
+ UNI13 --- PAL13
+ PAL13 --> EDU13[Educação científica, histórica e mágica ficcional]
+ PAL13 --> PAT13[Pátio antigravitacional]
+ PAL13 --- OCE13[Oceano interno: Godzilla observado]
+ PAL13 --- PLA13[Planícies: Kong observado]
+ B --- ITO14[Itogami: ilha artificial no Pacífico; anexação não confirmada]
+ ITO14 --> SAI14[Academia Saikai]
+ ITO14 --> URU14[Pilares de Uru: estruturas dimensionais fictícias]
+ URU14 --- POR14[Portal aberto caps 10 e 11]
+ TO6 --> ACA14[Academia Baluarte: anunciada cap 14]
+ ACA14 --> ALO14[Alojamentos em preparação segundo Slayer]
+ ACA14 --- MAT14[Matriz Universal: conceito ficcional]
+ ITO14 --- EXP14[Continente artificial: Capital da Superfície declarada cap 16]
+ ITO14 --- TO6
+ TO6 --- TU14[Terra Unificada: escala de mil vezes declarada; métrica indefinida]
+ TO6 --> REC14[Pátio de recepção e manutenção cap 20]
+ B --- DIL14[Dilhade: intercâmbio cap 18–20]
+ DIL14 --> DER14[Castelo Derzogono]
+ B --- ESC14[Primeira Escola de Magia: instituição externa]
+ ESC14 --- TOK14[Tóquio: realidade datada abril 2095]
+ TOK14 --> MAN14[Mansão dos Espectros]
+ MAN14 --> BAS14[Base subterrânea ficcional]
+ MAN14 --- TO6
+ ESC14 --> CON14[Conselho Estudantil]
+ ESC14 --> DIS14[Comitê Disciplinar: novos protocolos aprovados cap 36]
+ ESC14 --- POS14[Posto avançado declarado cap 45; reconhecimento externo pendente]
+ ESC14 --> PCE14[Portal do campus operacional caps 47–50]
+ TO6 --> CN14[Concurso das Nove Escolas 2095: abertura cap 55]
+ CN14 --> OBS14[Plataforma de observação]
+ CN14 --> EST14[Estádios flutuantes]
+ CN14 --> CRI14[Arenas de cristal: preparação ordenada]
+ CN14 --> MAG14[Trens maglev: preparação ordenada]
+ CN14 --> ALC14[Complexo de alojamentos]
+ ALC14 --> COMU14[Salões comunais, refeitórios e jardins suspensos]
+ ALC14 --- PAS14[Passarelas de ligação às arenas]
+ TO6 --> ECO14[Ecossistemas preservados: cap 58]
+ ECO14 --- WAR14[Warbats e fauna aérea]
+ ECO14 --> FLO14[Florestas superiores: Kong observado]
+ ECO14 --> GEL14[Cordilheira gelada: Shimo observado]
+ ECO14 --> OCE14[Oceano Central: Godzilla Evolved observado]
+ TO6 --> QGC14[QG em montanha de cristal cap 59; equivalência com Nexo pendente]
+ QGC14 --> REST14[Restaurante principal cap 60]
+ QGC14 --> OFI14[Oficina técnica temporária cap 63]
+ QGC14 --> LAB14[Laboratórios técnicos]
+ QGC14 --> PAR14[Bloco de Contenção de Paradoxos cap 66]
+ CN14 --> SPD14[Arena Speed Shooting: competição mágica ficcional]
+ CN14 --> BB14[Arena Battle Board: competição ficcional]
+ CN14 --> INT14[Intercâmbio permanente: convite às nove escolas cap 81]
+ INT14 --- ESC14
+ B --- YOK14[Yokohama: protetorado descrito arco 15 cap 1; reconhecimento externo pendente]
+ YOK14 --> AER15[Aeroporto Internacional: gestão Baluarte]
+ ESC14 --> ELEV15[Elevadores de vidro para Terra Oca]
+ ESC14 --> RES15[Complexo residencial estudantil]
+ ESC14 --- CUR15[Currículo híbrido superfície e Terra Oca]
+ TO6 --> SIL15[Silos: Gipsy Danger e Striker Eureka]
+ TO6 --> MED15[Ala médica cap 4]
+ MED15 --> ML15[Ala médica LIMA cap 5; relação administrativa com ala geral pendente]
+ TO6 --> ANF15[Anfiteatro de simulações fictícias cap 6]
+ ANF15 --> OBS15[Sala de observação]
+ TO6 --> VAL15[Vale de testes dos Jaegers]
+ TO6 --> HPR15[Hangar principal: seis Jaegers caps 8–9]
+ HPR15 --- JAE15[Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e DEUS IRAE]
+ TO6 --> HAL15[Hangar Alfa: setor reservado DEUS IRAE]
+ TO6 --- PRT15[Porto de conexão com superfície]
+ B --- ORB15[Estação espacial UNSC: identidade pendente]
+ B --- FRO15[Frota de 25 encouraçados: comando pendente]
+ B --- USN15[USNA: organização externa]
+ USN15 --> YUK15[Projeto Brawler Yukon Modernizado: recuperado cap 21; processo não descrito]
+ ESC14 --> ROB15[Laboratório de robótica: investigação Pixie caps 12–13]
+ TO6 --> RT15[Residência de Tatsuya: acolhimento Pixie proposto]
+ TO6 --> REU15[Reunião ALFA até LIMA cap 14]
+ B --- ESTG15[Estaleiros internacionais: presença de especialistas anunciada]
+ FEN15 --- CHA15[Abismo Challenger: região associada à Fenda]
+ FEN15 --- ANT15[Anteverso: dimensão externa]
+ FEN15 --- FUS15[Possível fusão dimensional: hipótese Tatsuya cap 20]
+ FEN15 --- ABY15[Abyssal Dread: Categoria VI derrotado cap 21]
+ TO6 --> DOC15[Docas de manutenção e abastecimento cap 21]
+ B --- PIT15[Operação Pitfall: encerrada cap 27; Fenda selada segundo narrativa]
+ TO6 --> ARM15[Seção de Armazenamento Mecanizado cap 28]
+ ARM15 --> MUS15[Hangar museu e passarelas superiores]
+ ARM15 --> CAT15[Inventário nominal: 32 modelos identificados no cap 28]
+ CAT15 --- ADD15[Atlas Psycho, Chrome Brutus, Hunter Vertigo e Thunder Kinetic]
+ B --- QGS15[QG de Superfície cap 30: equivalência com bases anteriores pendente]
+ QGS15 --> PORT15[Porto de recebimento e centro logístico]
+ TO6 --> MAGM15[Canais magmáticos: habitat Godzilla]
+ B --- ORBS15[Estação orbital Baluarte: identidade com estação UNSC pendente]
+ ACA14 --> LAZ15[Campo de futebol e biblioteca cap 29]
+ B --> ESCST15[Escritório tático Slayer]
+ QGS15 --- ANOM15[Anomalia desconhecida cap 30]
+ ARM15 --- SHA15[Drones Shao Industries: manutenção]
+ TO6 --- JAP15[Portal da fortaleza no Japão cap 27]
+ ANT15 --- END15[Destruição declarada cap 27; continuidade futura pendente]
+ ANT15 --> PRE15[Precursores: hierarquia clerical relatada]
+ ANT15 --> BIO15[Estruturas biomecânicas e clonagem ficcional]
+ B --- FU15[Fortaleza Fuji: em construção caps 16–17; equivalência arco 6 pendente]
+ FU15 --- ROD15[Rodan: guardião associado]
+ B --- INVJ15[Inventário combinado Baluarte e aliados: 400 Jaegers em prontidão variável]
+ B --> DEC15[Convés de comando: entrevista cap 17]
+ B --- TRA15[Transporte de alta velocidade]
+ B --- PES15[Estações de pesquisa de superfície: vínculo administrativo pendente]
+ USN15 --> NOR15[Estaleiro Norfolk]
+ TO6 --> COMP15[Comportas e elevadores de superfície]
+ YOK14 --- SAG15[Baía de Sagami: crise cap 7]
+ B --- ONU15[Auditório ONU Nova York: comunicação cap 8]
+ SAG15 --- FEN15[Fenda: retorno relatado; relação com arcos anteriores pendente]
+ TO6 --> TRE15[Centro de treinamento]
+ YOK14 --> AUDY14[Auditório da Competição de Teses]
+ TO6 --> CCT14[Centro de Comando Tático: relação com QG pendente]
+ YOK14 --- GAA14[Grande Aliança Asiática: neutralizada segundo cap 86]
+ ESC14 --- ONU14[ONU e autoridades japonesas: contestação cap 86]
+ TO6 --> HANG14[Hangares operacionais cap 86; equivalência com anteriores pendente]
+ CN14 --> MON14[Arena Monolith Code: ambiente reconfigurável]
+ CN14 --> IAAR14[IA das arenas e proteção dos participantes]
+ QGC14 --> TRI14[Portais de triagem]
+ QGC14 --> AUD14[Grande Salão de Audiências]
+ B --- MDA14[Martelo da Alvorada: sistema orbital ficcional; vínculo com outros sistemas pendente]
+ ECO14 --- GRAV14[Gravidade binária e sol artificial: explicação ficcional]
+ PCE14 --- TO6
+ ESC14 --- BLA14[Blanche: antagonista derrotada neste episódio]
+ BLA14 --- GUA14[Grande União Asiática: operativos mencionados]
+ ESC14 --- ASS14[Associação de Magia]
+ ASS14 --- CLA14[Dez Clãs Mestres]
+ CLA14 --- YOT14[Família Yotsuba]
+ ITO14 --- RL14[Organização Rei Leão]
+ ITO14 --- LIN14[Três Grandes Linhagens]
+ ITO14 --- ALD14[Aldegyr: reino mencionado]
+ URU14 --- CT14[Convergência temporal ficcional: relação causal ainda pendente]
+ CT14 --- MF14[Memórias de acontecimentos futuros cap 9]
+ ARTE13 --- INC13[Incêndio da capital relatado por Mashas cap 45]
+ SAINT13 --> DUR13[Durandal: reconhecimento ficcional da herdeira cap 46]
  SAINT13 --> ENTR13[Entradas: praça central, templo de Mosha, cemitério]
  MUNDO13 --> DIN13[Dinant: planície de confronto]
  D --> L[Liga da Justiça / Vingadores]
@@ -766,6 +906,129 @@ flowchart TD
  E --> EX[Exposições e cultura]
  E --> I[Portais Infinity e Terra Oca: a confirmar]
  E --> CV[Moradores e memória local]
+ B --- NUB16[Ilha Nublar: jurisdição externa]
+ NUB16 --- ING16[InGen: organização científica externa]
+ NUB16 --> HIL16[Hotel Hilton]
+ NUB16 --> VIS16[Centro de Visitantes]
+ ING16 --- IND16[Indominus Rex: híbrido ficcional]
+ B --- SEN16[Academia Sentinela: campus na Virgínia]
+ SEN16 --- INT16[Intercâmbio de 90 alunos cap 1]
+ NUB16 --> CTR16[Centro de controle do parque]
+ NUB16 --> LAB16[Laboratório de criação]
+ NUB16 --> ANI16[Instalações de pesquisa animal]
+ NUB16 --- BE16[Base Echo: instalação temporária distinta da equipe ECHO]
+ ING16 --- MAS16[Masrani Global: organização externa]
+ NUB16 --- POS16[Posto Avançado Sentinela: controle declarado cap 11; reconhecimento externo pendente]
+ POS16 --- BE16
+ POS16 --> SIB16[Monte Sibo: estabilizado segundo narrativa cap 11]
+ POS16 --> BIO16[Ala de bioengenharia]
+ POS16 --> REC16[Recintos reconstruídos]
+ POS16 --> POR16[Porto principal cap 13]
+ B --- PRI16[Prisões interdimensionais: localização indefinida]
+ NUB16 --> INO16[Centro de Inovação]
+ NUB16 --> PAT16[Pátio de manutenção]
+ NUB16 --> LPR16[Laboratório Principal]
+ LPR16 --> AND16[Andar de bioengenharia]
+ NUB16 --> MAIN16[Main Street: avenida turística]
+ NUB16 --> PRA16[Praça de alimentação]
+ NUB16 --> VIP16[Setor VIP]
+ POR16 --- TER16[Terminal de balsas]
+ TER16 --- BAL16[Ingrid Masrani: balsa]
+ POS16 --- SEN16
+ NUB16 --> VAL16[Vale dos Gipsosferas: preservação e flora pré-histórica]
+ ING16 --- SOR16[Ilha Sorna: Sítio B]
+ ING16 --- STC16[Saint-Hubert: Sítio C relatado]
+ ING16 --- CIN16[Cinco Mortes: instalações relatadas]
+ CIN16 --- MAT16[Matanceros]
+ CIN16 --- MUE16[Muerta]
+ CIN16 --- PEN16[Pena]
+ B --- BIOS16[BioSyn: organização externa]
+ BIOS16 --- ITA16[Santuário italiano relatado]
+ ING16 --- REB16[Ilha próxima ao Equador: Rebirth relatado]
+ SOR16 --> EMB16[Complexo de Administração Embriônica: posto Baluarte cap 21]
+ ING16 --- SIT16[13 sítios InGen e rivais: lista integral pendente]
+ SOR16 --> AER16[Aeroporto de Sorna]
+ SOR16 --> SUB16[Subestação 4: antiga BioSyn]
+ SOR16 --> CAM16[Laboratório móvel de bioanálise e exogeologia]
+ SOR16 --> HER16[Vale dos herbívoros]
+ SOR16 --> HID16[Sistema hidrográfico: contaminação relatada]
+ SOR16 --- SUBT16[Complexo subterrâneo: investigação pendente]
+ NUB16 --- DAT16[Centro de dados privado: administração desconhecida]
+ SOR16 --- ESP16[Espinossauro Alfa: protegido cap 23]
+ SOR16 --- RAPS16[Velociraptors de Sorna: preservação cap 25]
+ SOR16 --- BAS16[Base Sorna: denominação cap 30; administração permanente pendente]
+ BAS16 --> VTI16[Vale dos Titãs: habitat Mamenchissauros]
+ BAS16 --> AGU16[As Agulhas: região de falésias e pterossauros]
+ BAS16 --> SET16[Setor de Contenção 7: pesquisa genética histórica]
+ BAS16 --> CEN16[Complexo central]
+ BAS16 --> CINSub16[Cinco subestações: infraestrutura integrada cap 29]
+ BAS16 --> HAB16[Módulos habitacionais cap 30]
+ BAS16 --- PROS16[Protetorado de Pesquisa Sorna: declarado cap 32]
+ PROS16 --- DAT16
+ B --- ITO16[Itogami: instalação residencial e científica caps 33 a 35]
+ ITO16 --- RESD16[Reset temporal mencionado: relação com arco 14 pendente]
+ ITO16 --- CIEI16[Laboratórios e engenharia ficcional]
+ ITO16 --- STK16[Indústrias Stark e Fundação Wayne: vínculos institucionais relatados]
+ ITO16 --- SAI17[Academia Saikai: vida escolar arco 17]
+ ITO16 --- RES17[Complexo residencial associado à Baluarte]
+ ITO16 --- URU17[Pilares de Uru: estruturas dimensionais ficcionais]
+ ITO16 --> COM17[Distritos comerciais e passarelas]
+ COM17 --> SHOP17[Shopping e fliperama]
+ ITO16 --- REI17[Organização Rei Leão: instituição externa]
+ RES17 --> LAZ17[Área coletiva de lazer: confraternização cap 6]
+ LAZ17 --- FEST17[Precedente de convivência das treze equipes]
+ SAI17 --> TER17[Terraço escolar: convivência cap 8]
+ COM17 --> SUL17[Distrito Sul: comércio e gastronomia]
+ ITO16 --- KEY17[Keystone Gate: complexo central]
+ KEY17 --- REL17[Braço Direito do Santo: estabilidade mágica ficcional]
+ ITO16 --- VAZ17[Escritório no Vazio: Natsuki]
+ RES17 --- HOL17[Visualização holográfica Stark e UNSC]
+ LAZ17 --- CELE17[Confraternização cap 13]
+ RES17 --- P70417[Prédio 704: complexo residencial]
+ P70417 --- LAZ17
+ LAZ17 --> COZ17[Cozinha coletiva]
+ LAZ17 --> TERR17[Terraço recreativo]
+ P70417 --> VEST17[Vestiário]
+ P70417 --> BANC17[Bancada holográfica de engenharia]
+ P70417 --- MAN17[Manutenção automatizada VEGA]
+ COM17 --> HIP17[Hipermercado de Itogami: comércio externo]
+ SAI17 --> BIB17[Biblioteca escolar]
+ LAZ17 --- FH17[Festa Histórica: denominação cap 17; precedente do festival proposto]
+ FH17 --- DANOS17[Consequências materiais e comunitárias caps 17 a 19]
+ DANOS17 --- MAN17
+ SAI17 --- VAZ17
+ RESD16 --- DISTMEM17[Alteração localizada de memórias cap 20: evento distinto; relação pendente]
+ ITO16 --- PORT17[Porto de Itogami: recepção diplomática]
+ PORT17 --- OCE17[Oceanus Grave: navio de Vatler]
+ P70417 --- RECUP17[Câmaras de recuperação Stark: tecnologia ficcional]
+ P70417 --- CMD17[Centro de comando cap 25]
+ LAZ17 --- MULT17[Salão multifuncional]
+ VAZ17 --- GAB17[Gabinete de Natsuki]
+ OCE17 --- ENCV17[Encontro diplomático confirmado cap 27]
+ ITO16 --- BAILE17[Baile oficial anunciado cap 29 e realizado cap 31]
+ B --- HOC17[Hangares Terra Oca: retorno de cinco Jaegers cap 28]
+ HOC17 --- JAE17[Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango]
+ BAILE17 --- REAL17[Baile realizado cap 31: conflito interrompe celebração]
+ LAZ17 --- EV5017[Evento 50x: confraternização cap 34]
+ EV5017 --- MES17[Mesa coletiva dos pilotos Jaeger]
+ EV5017 --- GAS5017[Gastronomia coletiva]
+ ITO16 --- ILH17[Ilha externa mencionada cap 32: identidade pendente]
+ LAZ17 --- LAN17[LAN House coletiva: cap 36 a 37]
+ LAN17 --> SERV17[Servidor Baluarte Minecraft]
+ SERV17 --- RAM17[256 GB RAM dedicada; mais de 100 participantes]
+ SERV17 --- MOD17[ATM 9 personalizado: 1200 mods segundo Kojou]
+ SERV17 --- VEGSERV17[Infraestrutura computacional VEGA e Terra Oca]
+ LAN17 --- ARG17[Energia Argent ficcional: independência elétrica declarada]
+ EV5017 --- FIM5017[Encerramento no quarto dia cap 35 a 36]
+ ILH17 --- ANOM17[Assinatura mágica desconhecida cap 38: associação hipotética]
+ P70417 --> LAB517[Laboratórios científicos do quinto andar]
+ P70417 --> PAT17[Pátio residencial]
+ PORT17 --- ZP17[Zona portuária de carga]
+ B --- ARCA17[Arca-7: submarino de transporte]
+ ARCA17 --- GOD17[Godzilla Evolved: entidade autônoma associada]
+ B --- X4217[Ilha X-42: base reivindicada cap 42; reconhecimento pendente]
+ X4217 --- PX17[Portal dimensional em preparação]
+ PX17 --- P70417
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -798,7 +1061,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 8.7
+## 14. Diagrama de comando das equipes — versão 12.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1209,7 +1472,134 @@ flowchart TD
  ELL13 --- TECV13[Colaboração Ellen e BT: blindagem do satélite]
  TITTA13 --- LOGT13[Logística alimentar e cuidado dos trabalhadores cap 17]
  ECHO11 --- ENGE13[Engenheiro não nomeado no projeto orbital cap 17]
- EXT13 --- REG13[Loire Bastien revelada como Regin Estelle cap 43]
+ EXT13 --- REG13[Regin Estelle: Rainha de Brune coroada cap 50]
+ REG13 --- FAR13[Faron: soberano anterior; recuperação médica cap 50]
+ TIG13 --- LUM13[Cavaleiro de Lumiere cap 49; Rei Único cap 56]
+ TIG13 --- DIN13[Dinastia Vorn: Vachell e demais herdeiros]
+ DIN13 --- CHIEF9
+ DIN13 --- VEGED13[VEGA: educação científica]
+ B --> FOX14[FOXTROT: reconhecimento aéreo]
+ FOX14 --> F114[Foxtrot 1: líder da esquadrilha cap 2; nome e vice pendentes]
+ FOX14 --- VEG14[VEGA: coordenação]
+ B --> GOLF14[GOLF: divisão aérea; comando pendente]
+ B --> HOTEL14[HOTEL: divisão aérea; comando pendente]
+ B --> INDIA14[INDIA: descendentes de Vorn]
+ INDIA14 --> LEON14[Vorn II Leon: líder confirmado cap 12]
+ INDIA14 --- ACACO14[Academia: orientação anunciada; funções definitivas pendentes]
+ LEON14 --- TIG13
+ DILCO14[Anos Voldigoad: soberano independente] --> SHIN14[Shin Reglia: braço direito]
+ DILCO14 --> ELD14[Eldora: comando militar compartilhado durante ausência]
+ DILCO14 --> IMP14[Sete Imperadores Demônios: Ivis Necron entre lideranças]
+ DILCO14 --> REI14[Quatro Reis Malignos]
+ DILCO14 --- COM14[Comitiva: Misha, Sasha, Lay, Eleonore e Zeshia]
+ DILCO14 --- B
+ B --- VAL14[Valquírias: líder não nomeada cap 20]
+ ESCOM14[Primeira Escola de Magia: instituição externa] --> MAY14[Mayumi Saegusa: presidente Conselho Estudantil]
+ ESCOM14 --> MARI14[Mari Watanabe: chefe Comitê Disciplinar]
+ MARI14 --- AUT14[Autonomia oferecida cap 31; protocolos aprovados cap 36; limites pendentes]
+ MAY14 --> SUZ14[Suzune Ichihara: estrategista do Conselho cap 33]
+ MAY14 --- MIY14
+ MIY14 --- MARI14
+ MARI14 --- TAT14
+ TAT14 --- RESP14[Responsável direto pelo grupo na escola cap 36; não comando permanente INDIA]
+ AUT14 --- KOJ14
+ ESCOM14 --- TAT14[Tatsuya Shiba: interlocutor; acordo de cooperação cap 28]
+ TAT14 --- MIY14[Miyuki Shiba: irmã]
+ TAT14 --- BT14[BT-7274: colaboração analítica]
+ TAT14 --- MAYA14[Maya Yotsuba: autoridade familiar; propõe transferência do concurso cap 51]
+ MAYA14 --- NOVE14[Conselho dos diretores das nove escolas]
+ NOVE14 --- KUD14[Kudou Retsu: patriarca dos clãs]
+ NOVE14 --- MAY14
+ NOVE14 --- TAT14
+ NOVE14 --- MAS14[Ichijou Masaki: destaque da Terceira Escola; comando não confirmado]
+ NOVE14 --- BT14
+ NOVE14 --- INTER14[Intercâmbio permanente convidado cap 81]
+ INTER14 --- KOJ14
+ INTER14 --- DILCO14
+ INTER14 --- TAT14
+ TAT14 --- NAO14[Naotsugu Chiba: oficial das Forças de Autodefesa; irmão de Erika]
+ NAO14 --- ERI14
+ ASA14 --- BT14
+ B --- YOKCO14[Yokohama: presença ALFA, BRAVO, DELTA e INDIA cap 83; sem mudança de comando]
+ YOKCO14 --- ALFEND14[ALFA: Space Marines e Chief reconfirmados cap 86]
+ TAT14 --- FAN14[Fantasma da Baluarte: denominação narrativa, não patente]
+ B --> JUL15[JULIETT: identificada cap 2; comando pendente]
+ B --> KIL15[KILO: núcleo Strike the Blood]
+ KIL15 --- KOJ14
+ B --> LIM15[LIMA: núcleo Maou Gakuin]
+ LIM15 --- DILCO14
+ LIM15 --> MEDCO15[Ala médica própria cap 5; responsável não nomeado]
+ DILCO14 --- LINA15
+ LINA15 --- INDIA14
+ LINA15 --- PY15[Major Shields: supervisão Projeto Yukon cap 10]
+ TAT14 --- EX15[Coordenação circunstancial ALFA, BRAVO e INDIA cap 9]
+ B --- TEN15[Tendo Choi: acompanhamento manutenção Jaegers cap 9]
+ B --- ALR15[ALFA: Chief, Titus, Dante e Vergil reconfirmados cap 13]
+ B --- MIX15[12 equipes mistas internacionais anunciadas cap 14; distintas das alfabéticas]
+ MIX15 --- ESP15[Especialistas UNSC e veteranos russos e americanos; líderes pendentes]
+ TAT14 --- PIX15[Pixie: acolhimento proposto cap 13]
+ PIX15 --- HON14
+ PIX15 --- MIZ15[Mizuki Shibata: identificação da relação psiónica]
+ LIM15 --- INV15[Investigação dimensional cap 14]
+ KIL15 --- FUCO15[Construção Fortaleza Fuji: tarefa conjunta caps 16–17]
+ LIM15 --- FUCO15
+ TAT14 --- JCO15[Coordenação circunstancial dos cinco Jaegers originais cap 19]
+ TAT14 --- PIXTEC15[Colaboração tecnológica Pixie cap 21]
+ PIXTEC15 --- PIX15
+ LINA15 --- YUP15[Piloto Yukon recuperado cap 21]
+ B --- LINA15
+ LINA15 --- INTL15[Integração oficial Baluarte cap 30; equipe e cargo atuais pendentes]
+ APEX15 --- GUAAP15[Guardião associado à entrada do hangar cap 28]
+ VGP15 --- MONI15[Monitoramento dimensional cap 30]
+ B --- PITCO15[Operação Pitfall: liderança circunstancial Slayer]
+ PITCO15 --- VGP15[VEGA: coordenação informacional]
+ VGP15 --- JAR15[JARVIS: colaboração; hierarquia pendente]
+ PITCO15 --- GZP15[Godzilla Evolved: aliado autônomo; retorno cap 27]
+ PITCO15 --- APEX15[Apex híbrido: aliado autônomo cap 25; distinto Apex Cybernetics]
+ APEX15 --- RAL15[Raleigh Becket: piloto Gipsy Danger cap 26]
+ APEX15 --- HER15[Herc Hansen: piloto Striker Eureka cap 26]
+ VGP15 --- MAN15[Supervisão de catalogação e manutenção cap 28]
+ MAN15 --- DR15[Drones Shao Industries]
+ PIX15 --- FUCO15
+ B --- LOG15[Oficiais de logística cap 18: liderança não nomeada]
+ B --- EQ1215[Doze equipes ALFA até LIMA reconfirmadas cap 17]
+ PRECO15[Precursores: organização externa antagonista] --- BIS15[Bispos e cardeais: hierarquia relatada; nomes e ordem exata pendentes]
+ B --- PIL15[Slayer: piloto DEUS IRAE cap 11]
+ B --- SAGCO15[Sagami: ALFA, BRAVO, CHARLIE, DELTA, ECHO, INDIA, KILO e LIMA presentes; coordenação circunstancial]
+ INDIA14 --- ERI14
+ INDIA14 --- LEO14
+ STARS15[STARS: organização externa USNA] --- LINA15[Angelina Kudou Shields: ex-comandante STARS; integrada Baluarte cap 30]
+ LINA15 --- ESCOM14
+ BT14 --- JC15[Jack Cooper: coordenação com BT cap 1]
+ TAT14 --- OFCO14[Coordenação da oficina temporária cap 63]
+ TAT14 --- EQP14[Primeira Escola: liderança circunstancial cap 76]
+ EQP14 --> LEO14[Leonhard Saijo]
+ EQP14 --> ERI14[Erika Chiba]
+ MAS14 --- EQT14[Terceira Escola: equipe da prova]
+ EQT14 --> GEO14[George: estrategista]
+ EQT14 --> CARD14[Cardinal: integrante mencionado; identidade pendente]
+ NOVE14 --- HON14[Honoka Mitsui: recorde da primeira prova cap 62]
+ B --- GM14[G-Man: autoridade circunstancial na contenção cap 66; vínculo formal pendente]
+ GM14 --- EMP14[Empregadores mencionados; identidade desconhecida]
+ ESCOM14 --- GUAR14[Guarda permanente UNSC cap 49; comandante não nomeado]
+ ECH13 --- ECHO14[ECHO: divisão aérea confirmada cap 11]
+ VEG14 --- SWL10
+ RLCO14[Organização Rei Leão: liderança pendente] --> YUK14[Yukina Himeragi: missão de acompanhamento]
+ ASA14[Asagi Aiba: especialista local] --- MOG14[Mogwai: IA local]
+ YUK14 --- KOJ14[Kojou Akatsuki: Quarto Progenitor]
+ KOJ14 --- NAT14[Natsuki Minamiya: autoridade circunstancial na reunião]
+ KOJ14 --- NAG14[Nagisa: irmã]
+ KOJ14 --- YAZ14[Motoki Yaze: percepção mágica]
+ KOJ14 --- LF14[La Folia Rihavein: princesa de Aldegyr]
+ KOJ14 --- CTCO14[Sayaka, Kanon e Yuma: afetadas pela convergência temporal]
+ TIG13 --- REG13
+ REG13 --- LIM13[Lim e Titta: apoio à comitiva cap 51]
+ EXT13 --- PAY13[Paylor Sakaki: médico cap 55]
+ EXT13 --- ECH13[Equipe ECHO: presença aérea cerimonial; liderança não identificada]
+ EXT13 --- KUR13[Mari Kurokawa: sargento e médica DELTA cap 49]
+ REG13 --- TIG13
+ EXT13 --- MASH13[Mashas Rodant: administrador veterano; vínculo com Vorn]
+ REG13 --- VORPOL13[Vorn: apoio político circunstancial cap 48]
  REG13 --> CASA13[Herdeira de Brune; linhagem Charles e prova no santuário pendentes]
  TIG13 --> DIP13[Cap 43: designado para política e diplomacia; Slayer comando militar]
  EXT13 --- KHA13[Khaba: general de flanco Muozinel; morto cap 40]
@@ -1231,6 +1621,203 @@ flowchart TD
  B --- BT4[Jack Cooper e BT-7274: dupla piloto-Titã]
  B --- AV[Vingadores: liderança a verificar]
  B --- EI[Esquadrão Imortal: liderança a verificar]
+ B --- SENCO16[Academia Sentinela: contingente circunstancial de 90 alunos]
+ SENCO16 --> TATCO16[Tatsuya Shiba: líder do contingente e Juliett cap 1 a 3]
+ SENCO16 --- CEL16[30 células: 30 líderes e 60 pupilos]
+ CEL16 --- ANO16[Anos Voldigoad: líder de célula]
+ CEL16 --- LIN16[Lina: líder de célula; designação pendente]
+ CEL16 --- VOR16[Vorn II: líder de célula; identidade completa pendente]
+ SENCO16 --- ASA16[Asagi Aiba: coordenação informacional]
+ SENCO16 --- VEG16[VEGA: análise científica]
+ B --- INGCO16[InGen: organização externa]
+ INGCO16 --- WU16[Henry Wu: cientista]
+ INGCO16 --- CLA16[Claire Dearing: gerente de operações]
+ LIN16 --- BRL16[BRAVO: liderança circunstancial de Lina cap 8]
+ SENCO16 --- JAC16[Jack Cooper: responsável pelos pupilos cap 5]
+ JAC16 --- BT16[BT-7274: apoio analítico]
+ JAC16 --- INS16[Raleigh, Mako e irmãos Kaidonovsky: instrutores]
+ B --- TIT16[Titus: liderança conjunta ALFA e CHARLIE cap 7; cargo permanente pendente]
+ B --- CHI16[Master Chief: liderança ALFA reconfirmada]
+ B --- AUT16[Autobots: organização aliada]
+ AUT16 --> OPT16[Optimus Prime: líder]
+ AUT16 --- BUM16[Bumblebee]
+ INGCO16 --- HOS16[Vic Hoskins: chefe de segurança]
+ INGCO16 --- OWE16[Owen Grady: especialista em comportamento animal]
+ OWE16 --- BAR16[Barry Sembène: colaborador]
+ OWE16 --- RAP16[Blue, Charlie, Delta e Echo: velociraptors, não equipes]
+ INGCO16 --- LOW16[Lowery Cruthers e Vivian: sala de controle]
+ INGCO16 --- SIM16[Simon Masrani: executivo]
+ CLA16 --- SOB16[Zach e Gray Mitchell: sobrinhos]
+ B --- POSCO16[Posto Avançado Sentinela: administrador permanente não identificado]
+ POSCO16 --- TATCO16
+ POSCO16 --- CHI16
+ CHI16 --- ENG16[Engenheiros UNSC: reconstrução cap 11]
+ POSCO16 --- JAC16
+ POSCO16 --- ASA16
+ POSCO16 --- VEG16
+ POSCO16 --- CD16[CHARLIE e DELTA: atribuição circunstancial Monte Sibo]
+ POSCO16 --- WU16
+ WU16 --- PES16[Pesquisa sob supervisão cap 12]
+ INGCO16 --- CUS16[Hoskins: custódia Baluarte cap 11]
+ POSCO16 --- HEN16[Senador Henderson: líder de delegação externa]
+ INGCO16 --- CIE16[Cientistas convidados pela Masrani Global cap 16]
+ CIE16 --- GRA16[Alan Grant: paleontólogo]
+ CIE16 --- SAT16[Ellie Sattler: cientista]
+ CIE16 --- MAL16[Ian Malcolm: cientista e crítico institucional]
+ CIE16 --- HAM16[John Hammond: referência histórica, não presença atual]
+ JAC16 --- CIE16
+ POSCO16 --- PRO16[Propriedade atribuída à Academia Sentinela por Slayer cap 15; validade jurídica pendente]
+ B --- MI16[MIKE: décima terceira equipe alfabética cap 21]
+ MI16 --- MIA16[MIKE-ALPHA: 12 pupilos]
+ MI16 --- MID16[MIKE-DELTA: subdivisão]
+ MIA16 --- RAL16[Raleigh Becket: liderança circunstancial cap 20]
+ MI16 --- JAC16
+ MI16 --- PUP16[60 pupilos: relação com células anteriores pendente]
+ POSCO16 --- BAT16[Batman: investigação cap 18 a 19]
+ BAT16 --- COR16[Coringa: colaboração circunstancial controversa]
+ SIM16 --- BAT16
+ B --- BIOCO16[BioSyn: organização externa]
+ BIOCO16 --- DOD16[Lewis Dodgson: associado segundo Wu]
+ VEG16 --- REG16[Análise de registros históricos cap 21]
+ MI16 --- MIB16[MIKE-BRAVO]
+ MIB16 --- KAI16[Irmãos Kaidonovsky: liderança circunstancial cap 24]
+ MIA16 --- M1A16[MIKE-1 Blade e MIKE-2 Hammer]
+ MIB16 --- M1B16[MIKE-13 Tank, 14 Wall, 19 Chains, 20 Forge, 21 Iron, 22 Bunker]
+ B --- DELS16[DELTA em Sorna: comando circunstancial Wei Tang cap 22]
+ DELS16 --- GHO16[Ghost DELTA-37: coordenação circunstancial; identidade distinta não resolvida]
+ DELS16 --- SHA16[Shade 38 e Cipher 39]
+ DELS16 --- VEC16[Vector 41, Static 42, Pulse 43]
+ DELS16 --- ECH16[Echo 45: distinto da equipe ECHO]
+ DELS16 --- NUL16[Null: DELTA-40 confirmado cap 30]
+ DELS16 --- CATD16[Catalogação cap 27: Echo 45, Wraith 47 e Proxy 48]
+ OPT16 --- LOGA16[Liderança logística circunstancial cap 30]
+ LOGA16 --- BUM16
+ CHI16 --- TIT16
+ ANO16 --- ANOCO16[Coordenação de sua equipe cap 31; designação não explicitada neste trecho]
+ M1B16 --- FOR16[Forge: engenharia e infraestrutura]
+ SHA16 --- CIF16[Cipher: análise de anomalias]
+ PROSCO16[Protetorado Sorna: administrador permanente pendente] --- B
+ PROSCO16 --- ALI16[Forças russas, EUA e engenharia UNSC: administração operacional cap 32]
+ JAC16 --- RET16[Coordenação do retorno das 13 equipes cap 32]
+ MI16 --- PUPCONF16[60 pupilos associados à MIKE cap 32]
+ B --- FUR16[Nick Fury: coordenação institucional em Itogami]
+ FUR16 --- NAT16[Viúva Negra: apoio informacional]
+ B --- STARK16[Tony Stark: colaboração tecnológica]
+ STARK16 --- TATCO16
+ ANO16 --- JUR16[Autoridade dimensional declarada em Itogami cap 35]
+ JUR16 --- LIN16
+ B --- MAR16[Heróis Marvel presentes: Thor, Bruce Banner, Homem-Aranha e Deadpool]
+ MAR16 --- ELI16[Wolverine, Capitã Marvel, Feiticeira Escarlate e Visão: esquadrões de elite não especificados]
+ B --- BAY16[Autobots Bayverso em Itogami cap 34]
+ BAY16 --> OPI16[Optimus Prime Bayverso: líder]
+ BAY16 --- MEM16[Bumblebee, Ironhide e Ratchet]
+ B --- KOJ16[Kojou Akatsuki: personagem central em Itogami]
+ KOJ16 --- BT16
+ B --- FOX17[FOXTROT: líder Foxtrot-1 reconfirmado cap 2]
+ B --- SHO17[Shockwave: pesquisa dimensional]
+ CHI16 --- EQ17[Coordenação circunstancial ALFA até MIKE cap 4]
+ B --- IND17[INDIA: análise de fenômenos mágicos]
+ MI16 --- M78A17[MIKE-7 e MIKE-8: identificações; nomes pendentes]
+ MAR16 --- SP17[Homem-Aranha: presença confirmada]
+ MAR16 --- WO17[Wolverine: presença confirmada]
+ MAR16 --- DP17[Deadpool: presença confirmada]
+ NAT16 --- MAR16
+ KOJ16 --- MEM17[Memórias anteriores preservadas]
+ MEM17 --- YAZ17[Motoki Yaze: não recorda Sorna]
+ KOJ16 --- YUK17[Yukina Himeragi: Organização Rei Leão]
+ ASA16 --- KAN17[Kanade: investigação paralela; identidade pendente]
+ B --- CONF17[Confraternização ALFA a MIKE cap 6]
+ CONF17 --- SP17
+ CONF17 --- THK17[Thor e Kratos: convivência social]
+ CONF17 --- DAN17[Dante: anfitrião informal]
+ FUR16 --- AC17[Acordo circunstancial com Yukina cap 7]
+ AC17 --- YUK17
+ YUK17 --- ET17[Interlocução ética: proteção da população; sem filiação confirmada]
+ FOX17 --- AER17[Quatro equipes aéreas mencionadas por Dante; lista completa pendente]
+ AER17 --- GOL17[GOLF: divisão aérea reconfirmada]
+ B --- NAT17[Natsuki Minamiya: Bruxa do Vazio cap 9]
+ SHO17 --- ASA17[Asagi: investigação independente; colaboração não confirmada]
+ CHI16 --- CORAI17[Cortana: IA associada ao Chief]
+ NAT17 --- GUA17[Guardiã local: cooperação circunstancial sem autorização oficial]
+ NAT17 --- AST17[Astarte: custódia cap 12]
+ B --- LOT17[Igreja de Lotharingia: organização externa]
+ LOT17 --- RUD17[Rudolf Eustach: diácono derrotado cap 12]
+ ITO16C17[Autoridades externas de Itogami] --- CUR17[Conselho de Curadores: mencionado cap 9]
+ ITO16C17 --- NAT17
+ KOJ16 --- REG17[Regulus Aurum: primeiro familiar cap 12]
+ DAN17 --- VER17[Vergil: especialista dimensional]
+ IND17 --- INV17[Investigação conjunta DELTA e INDIA cap 11]
+ INV17 --- DELS16
+ STARK16 --- ENG17[Engenharia residencial conjunta cap 16]
+ ENG17 --- TATCO16
+ VEG16 --- MANCO17[Manutenção automatizada]
+ MI16 --- MANCO17
+ B --- GAS17[Colaboração gastronômica cap 16]
+ GAS17 --- SHI17[Shirou Emiya]
+ GAS17 --- SAN17[Sanji: equipe permanente pendente]
+ KOJ16 --- NAG17[Nagisa Akatsuki: irmã e apoio familiar]
+ NAG17 --- CHI16
+ DP17 --- META17[Humor metalinguístico: quarta parede cap 13]
+ MAR16 --- STR17[Doutor Estranho: especialista mágico; equipe pendente]
+ MAR16 --- WAN17[Wanda Maximoff: colaboração mágica; equipe pendente]
+ STR17 --- MEMALT17[Alteração de memórias cap 20: intervenção controversa]
+ WAN17 --- MEMALT17
+ MEMALT17 --- YAZ17
+ MEMALT17 --- ASA16
+ NAT17 --- FISC17[Fiscalização local e exigência de autorização cap 19]
+ KOJ16 --- AUTON17[Autonomia questionada caps 20 a 21; comando não confirmado]
+ YUK17 --- AUTON17
+ B --- VAT17[Dimitrie Vatler: líder de comitiva externa]
+ VAT17 --- SAY17[Sayaka Kirasaka: escolta diplomática Rei Leão cap 24]
+ SAY17 --- YUK17
+ YUK17 --- ESC17[Escolta oficial de Kojou: convite cap 25]
+ ESC17 --- KOJ16
+ MI16 --- RECUPCO17[Apoio à recuperação cap 23]
+ STARK16 --- RECUPCO17
+ NAT17 --- DIP17[Interlocução diplomática local caps 24 a 25]
+ DIP17 --- VAT17
+ DP17 --- APRES17[Apresentador informal cap 21]
+ STARK16 --- JAR17[JARVIS: assistência tecnológica cap 29]
+ STR17 --- TRA17[Transporte dimensional ficcional dos cinco Jaegers cap 28]
+ VAT17 --- CONS17[Conselho dos Progenitores: organização externa mencionada]
+ SAY17 --- LIB17[Liberada da escolta de Vatler cap 29; filiação Rei Leão não revogada]
+ MI16 --- INF17[Processamento de informações cap 29]
+ NAT17 --- CONFL17[Divergência diplomática com Slayer cap 29]
+ CHI16 --- DELG17[Participação circunstancial na delegação cap 27]
+ B --- ORG5017[Organização circunstancial do Evento 50x: ALFA a MIKE]
+ MI16 --- ABA17[Abastecimento e logística cap 32]
+ ORG5017 --- ABA17
+ ORG5017 --- ENG17
+ ORG5017 --- MESCO17[Pilotos presentes cap 34: Raleigh, Mako, Kaidonovsky e Hansen]
+ ORG5017 --- GASCO17[Kratos: participação gastronômica]
+ ORG5017 --- DAN17
+ KAN17 --- ESCOL17[Transferência para Academia Saikai cap 32]
+ NAT17 --- ESCOL17
+ VAT17 --- REALCO17[Baile oficial realizado cap 31]
+ MI16 --- LIDMI17[Líderes MIKE mencionados no plural cap 36: nomes pendentes]
+ STARK16 --- SERVCO17[Criação do servidor recreativo cap 36]
+ SERVCO17 --- TATCO16
+ SERVCO17 --- VEG16
+ CHI16 --- GAME17[Coordenação MIKE dentro do Minecraft: não cargo permanente]
+ GAME17 --- MI16
+ DAN17 --- ARQ17[Arquitetura virtual: Dante e Vergil]
+ ARQ17 --- VER17
+ KOJ16 --- JOG17[Colaboração recreativa com Yukina e Sayaka]
+ JOG17 --- YUK17
+ JOG17 --- SAY17
+ NAT17 --- ENER17[Fiscalização energética local cap 37]
+ CHI16 --- MENT17[Mentoria de Kojou reconfirmada cap 39]
+ MENT17 --- KOJ16
+ NAT17 --- AST17
+ B --- MAG17[Magus Craft: organização externa]
+ MAG17 --- KANON17[Kanon Kanase: estudante associada ao projeto Anjos Falsos]
+ KOJ16 --- KANON17
+ KOJ16 --- ALNAS17[Al-Nasl-Minium: familiar cap 40]
+ STARK16 --- PES417[Pesquisa científica conjunta cap 41]
+ PES417 --- TATCO16
+ PES417 --- MI16
+ NAT17 --- ETICA17[Divergência ética sobre proteção imediata cap 41]
+ B --- CMDAR17[Arca-7: comandante não identificado]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -1759,3 +2346,320 @@ Fonte: [arco 13](../historias/cronicas-da-baluarte/13-o-reino-desconhecido.md), 
 **Legitimidade e cultura:** Loire Bastien, prisioneiro extraído por Bravo, revela-se princesa Regin Estelle, herdeira tida como morta em Dinant; identidade confirmada pela narração e memórias compartilhadas de Vincennes, prova institucional ainda planejada. Artesium é capital. Saint-Groel, complexo sagrado com arquivos e relíquias, teria entradas na praça central, Templo de Mosha e cemitério. Regin relata vínculo de sangue da Casa Charles, Durandal e mito do Rei da Bala Mágica; santuário ainda não visitado. Hipótese de Slayer sobre terminal biológico é interpretação, não tecnologia comprovada.
 
 **Pendências:** **A13-12**, extração/captura de Loire e interferência Charles surgem sem preparação explícita; não inventar batalha anterior. **A13-13**, cap 42 encerra derrota de Muozinel, cap 43 volta a planejar bombardeio sem esclarecer se nova etapa ou retomada narrativa. A13-10 permanece: controle do arco de Vorn não comprova resgate de Titta. Slayer mantém falas extensas e perguntas técnicas; Regin preocupa-se com legitimidade, Vorn admite limites enquanto endurece ameaças. **Propostas:** memória histórica com curadoria local; preservar debate entre poder político, militar e conhecimento especializado, sem exposição de relíquias como propriedade Baluarte. Diagramas 9.4/8.7. **Retomada: arco 13, linha 1201.**
+
+### Arco 13 — continuação (linhas 1201–1380)
+
+Caps 45–48 e início do 49. Mashas Rodant, administrador veterano, informa incêndio de Artesium atribuído a Ganelon. Saint-Groel visitado cap 46; Durandal reconhece Regin Estelle por mecanismo ficcional de autenticação, confirmando legitimidade narrativa, não coroação formal. Dragão Negro e Thenardier derrotados; Ganelon permanece no Palácio de Nice ao início do cap 49. Itami reconfirmado líder Delta cap 45; Chief lidera ALFA circunstancialmente cap 48, Titus mantém Ultramarines, Vorn recebe responsabilidade política e apoio a Regin. Não confundir soberania de Brune com autoridade Baluarte. Regin teme falta de testemunhas, Tigre encoraja, Chief explica registro visual com calma, Slayer delega explicações técnicas, Optimus auxilia remoção de destroços. VEGA e Delta colaboram na divulgação pública da prova; caps 47 e 48 repetem a transmissão, não presumir dois eventos distintos. A aceitação popular descrita não comprova unanimidade nem substitui procedimentos políticos. Para evento: projeções históricas não violentas, curadoria de Brune, participação de Regin e Vorn como proposta, demonstração de comunicação holográfica fictícia. Diagramas 9.5/8.8. Retomada: arco 13, linha 1381. Arcos originais e Vercel preservados.
+
+### Arco 13 — continuação (linhas 1381–1560)
+
+Final cap 49, caps 50–54 e início 55. Ganelon removido após julgamento proclamado por Regin; detalhes jurídicos pendentes. Faron concede a Tigre título Cavaleiro de Lumiere, Regin nomeia-o conselheiro e aliado militar. Mari Kurokawa explicitamente sargento e médica Delta. Faron recuperado pela medicina ficcional Delta cap 50, solicita que Slayer coroe Regin; coroação confirmada. Titus lidera Ultramarines presentes; ECHO participa da cerimônia aérea, comandante não identificado neste trecho. Chief usa humor seco, Kratos reage discretamente, Slayer mantém formalidade. Expressão Imperador (Titus) no cap 50 é ambígua e não comprova identidade ou mudança de patente. Cap 51 Artesium permanece capital administrativa e cerimonial; Alsace residência oficial e QG de defesa, Charlie restaura infraestrutura e mansão. Eleonora Viltaria, Ludmila Lourie, Sofya Obertas, Elizaveta Fomina e Olga Tamm nomeadas; texto menciona sete Vanadis mas não nomeia sete nesta passagem. Lim e Titta apoiam comitiva, Titta reaparece sem explicação explícita do resgate. Vorn declara união Brune/Zhcted cap 54, estrutura constitucional e reconhecimento externo pendentes; título Rei de facto e tratamento Comandante não estabelecem comando permanente das equipes Baluarte. Portal Alsace fechado ao público cap 54. Quase um ano depois palácio tecnológico e ala médica na Terra Oca, Paylor Sakaki médico, Jin-Woo demonstra humor. Para evento: precedente de cerimônia intercultural, humor entre líderes, música e projeções históricas, exposições estáticas e participação voluntária; não presumir acesso público aos portais. Diagramas 9.6/8.9. Retomada arco 13 linha 1561. Originais e Vercel preservados.
+
+### Arco 13 — encerramento (linhas 1561–fim)
+
+Final cap 55 e cap 56; consulta 1741–1920 vazia. Fonte SHA 480e28e417dd922d78a197773e7410c3b5979541. Vachell Vorn, filho de Eleonora e Tigre, nomeado; filha de Ludmila sem nome, outros herdeiros mencionados. Cinco anos após fechamento do portal, Brune e Zhcted são províncias de império unificado; Tigre denominado Rei Único, família reside permanentemente no palácio da Terra Oca. Administração detalhada e atribuições formais das demais lideranças pendentes. VEGA ensina ciências, Chief atua como mentor; não inferir nova filiação institucional dos herdeiros. Kong e Godzilla autônomos, convivência descrita com respeito. Portal de Alsace continua restrito, ingresso mediante convite da coroa segundo narrativa; não generalizar a todos os portais. Cronologia: quase um ano até cap 55, cinco anos desde fechamento no cap 56, Vachell descrito com cinco anos; intervalo aproximado a esclarecer. Aparência do cabelo de Vachell descrita diferentemente nos caps 55 e 56; preservar divergência. Tigre valoriza respeito e educação; Chief demonstra proximidade familiar, Jin-Woo humor. Para evento: atividades educativas adequadas à idade, exposições científicas e culturais, representação voluntária do império e respeito à privacidade familiar; não presumir acesso ao palácio. Diagramas 9.7/9.0. Arco 13 concluído, 56 capítulos; progresso 13/25 (52%). Próximo arco 14, linha 1. Originais, main e Vercel preservados.
+
+### Arco 14 — primeira passagem (linhas 1–180)
+
+Caps 1–6 e início da reunião de emergência. Itogami ilha artificial no Pacífico, Academia Saikai, Kojou Akatsuki Quarto Progenitor, Asagi Aiba e Motoki Yaze colegas. Yukina Himeragi vinculada à Organização Rei Leão, missão de acompanhamento de Kojou; liderança da organização desconhecida. Três Grandes Linhagens mencionadas sem composição. FOXTROT: Foxtrot 1 explicitamente líder da esquadrilha cap 2, nome, vice e demais integrantes pendentes; VEGA coordena, Shockwave colabora cientificamente. Pilares de Uru e portal dimensional em preparação, anexação declarada por Shockwave não consumada. Mogwai IA local associada a Asagi. Kojou deseja normalidade e protege terceiros; Yukina disciplinada, Asagi persistente, Yaze sarcástico, Mogwai atento ao bem-estar, Chief valoriza disciplina, Shockwave tecnocrático. Para evento: representação cultural de Itogami, exposições educacionais e tecnologia dimensional fictícia, diálogo com autoridades locais; participação ainda proposta. Diagramas 9.8/9.1. Retomada arco 14 linha 181. Originais, main e Vercel preservados.
+
+### Arco 14 — segunda passagem (linhas 181–360)
+
+Final cap 6, caps 7–9 e parte 10. Nagisa Akatsuki irmã de Kojou; Natsuki Minamiya, Bruxa do Vazio, orienta reunião circunstancial, sem cargo formal na Baluarte. Yaze percebe mana; Asagi assume iniciativa analítica; Yukina mantém vínculo Rei Leão. Sayaka Kirasaka, La Folia Rihavein (princesa de Aldegyr), Kanon Kanase e Yuma Tokoyogi chegam por fenômeno temporal cap 9. Memórias futuras não equivalem a eventos já ocorridos. Asagi associa fenômeno aos pilares de Uru, causalidade não demonstrada independentemente. Mogwai identifica estado sobrenatural de Singularidade cap 10; doze Familiares presentes espiritualmente, manifestação integral pendente. FOXTROT presente, sem novos nomes ou cargos. Kojou valoriza amigos e vida cotidiana; Natsuki cautelosa e firme; Nagisa hospitaleira; La Folia mantém compostura; Shockwave instrumentaliza fenômenos, sem endossar coerção. Para evento: representação cultural de Aldegyr e Itogami, exposição educativa sobre cronologia ficcional e inteligências artificiais; participação depende de acontecimentos posteriores e consentimento. Diagramas 9.9/9.2. Retomada arco 14 linha 361. Originais, main e Vercel preservados.
+
+### Arco 14 — terceira passagem (linhas 361–540)
+
+Final cap 10, caps 11–15 e início 16. Portal de Itogami aberto; ECHO, FOXTROT (grafia FOXTROTT também usada), GOLF e HOTEL identificadas como divisões aéreas, novos comandantes não nomeados. Itami reconfirmado líder DELTA. INDIA composta por descendentes jovens de Vorn, Vorn II (Leon) explicitamente líder cap 12; vice e lista nominal pendentes, equivalência com Vachell não comprovada. Vorn II oferece avaliação própria e Slayer aceita recomendação, demonstrando autonomia circunstancial. Academia Baluarte na Terra Oca anunciada cap 14, alojamentos em preparação segundo Slayer, INDIA indicada como guia; funcionamento e currículo não confirmados. Matriz Universal conceito ficcional. Natsuki atua como professora e guardiã local, questiona coerção; Asagi defende moradores, Kojou preocupa-se com família e estabilidade da ilha. Slayer admite efeito temporal inesperado; suas justificativas são posições do personagem, não validação independente. Chief explica com tom pedagógico; Kratos humor discreto. Expansão territorial apresentada no início cap 16, conclusão e consentimento político pendentes. Para evento: exposição educacional civil, intercâmbio cultural voluntário e representação institucional das equipes, sem atividades perigosas para jovens. Diagramas 10.0/9.3. Retomada arco 14 linha 541. Originais, main e Vercel preservados.
+
+### Arco 14 — quarta passagem (linhas 541–720)
+
+Final cap 16, caps 17–21 e parte 22. Itogami declarada Capital da Superfície e continente artificial pelo Slayer, expansão observada por Mogwai; conclusão geológica e legitimidade política não verificadas independentemente. Federação Russa, EUA, UNSC, Império, Helldivers e engenheiros Cybertron mencionados como colaboradores, sem presumir subordinação permanente. Portal estável, grupo de Itogami chega à Terra Oca e é denominado cadetes; currículo efetivo pendente. Terra Unificada descrita como nexo de frequências, mil vezes o tamanho da Terra de origem de Kojou segundo Slayer; métrica indefinida e comparação com arco 3 pendente. Dilhade e Derzogono introduzidos. Anos Voldigoad soberano independente, intercâmbio acordado; Shin Reglia braço direito, Shin e Eldora recebem comando militar compartilhado durante ausência cap 19. Ivis Necron entre lideranças dos Sete Imperadores Demônios, não presumir comandante único; Quatro Reis Malignos subordinados ao soberano. Comitiva Misha, Sasha, Lay, Eleonore e Zeshia. Valquírias recebem delegação com DELTA cap 20, líder não nomeada. Anos analítico, irônico, questiona tratamento instrumental de Tatsuya; Shin formal, Sasha curiosa, Misha analítica, Lay descontraído, Zeshia curiosa. Tatsuya Shiba apresentado por dossiê, personalidade direta pendente; família Yotsuba e Primeira Escola de Magia introduzidas. Charlie colabora em nova infraestrutura ficcional, sem novo comandante identificado. Para evento: recepção diplomática voluntária, pavilhões de Itogami e Dilhade, intercâmbio acadêmico e exposição de engenharia fictícia; não presumir acesso irrestrito ou adesão política. Diagramas 10.1/9.4. Retomada arco 14 linha 721. Originais, main e Vercel preservados.
+
+### Arco 14 — quinta passagem (linhas 721–900)
+
+Final cap 22, caps 23–31 e início 32. Mansão dos Espectros em Tóquio, base subterrânea ficcional construída pela Charlie, conexão com Terra Oca cap 26. Abril de 2095 explícito cap 24; relação com cronologia geral posterior a 2106 pendente, não presumir viagem temporal específica. Primeira Escola de Magia, Conselho Estudantil presidido por Mayumi Saegusa, Comitê Disciplinar chefiado por Mari Watanabe cap 31. Mari oferece autonomia ao grupo Baluarte, Slayer aceita; limites e aprovação das medidas propostas pendentes, não implica substituição da direção. Não transportar punições físicas escolares para o evento. Tatsuya e Miyuki conhecem a Baluarte; BT-7274 colabora em análise fictícia, Tatsuya aceita cooperação cap 28 condicionada à análise de protocolos, não filiação permanente. Maya Yotsuba demonstra suspeita; cargo exato pendente. Associação de Magia e Dez Clãs Mestres mencionados. Cap 30 almoço coletivo: Erika curiosa e competitiva, Leo sociável, Mikihiko sensível à magia, Honoka receptiva, Shizuku reservada, Mizuki curiosa, Misha gentil, Yukina protetora, Mayumi diplomática e provocadora, Katsuto e Mari cautelosos; Tatsuya analítico, Miyuki preocupada com irmão, Anos elegante e irônico, Kojou bem-humorado, Slayer lacônico. Azusa Nakajou e Chiyoda Kanon aparecem cap 31, cargos não explicitados. Para evento: mesas interculturais, recepção acadêmica voluntária, atividades educativas e diálogo entre autoridades independentes. Diagramas 10.2/9.5. Retomada arco 14 linha 901. Originais, main e Vercel preservados.
+
+### Arco 14 — sexta passagem (linhas 901–1080)
+
+Caps 33–45 e parte 46. Suzune Ichihara estrategista do Conselho cap 33. Mayumi aprova novos protocolos do Comitê cap 36, Miyuki designada elo entre Conselho e grupo disciplinar, Tatsuya responsável direto pelo grupo na escola; não implica comando permanente da INDIA ou superioridade sobre Slayer. Kojou confirma ingresso no Comitê cap 39. Mari mantém cargo de chefe, Mayumi presidência. Azusa demonstra interesse científico; Tatsuya analítico e preocupado com preservação da escola, Mayumi questiona intervenção e autonomia, Mari questiona limites, Suzune observadora. BT oferece auxílio tecnológico fictício a Tatsuya cap 41, aplicação não confirmada. Blanche derrotada neste episódio, operativos da Grande União Asiática mencionados; não presumir extinção das organizações. Primeira Escola declarada posto avançado cap 45, portal do campus em instalação cap 46; reconhecimento jurídico externo e conclusão do portal pendentes. Abril de 2095 reconfirmado cap 43. Distinguir aprovação interna de legitimidade externa e posições dos personagens de fatos independentes. Não transportar coerção ou punição física escolar ao evento. Para evento: palestras acadêmicas, mediação de conflitos, participação voluntária dos conselhos e exposições tecnológicas fictícias. Diagramas 10.3/9.6. Retomada arco 14 linha 1081. Originais, main e Vercel preservados.
+
+### Arco 14 — sétima passagem (linhas 1081–1260)
+
+Caps 47–57 e início 58. Portal escolar operacional e permanente caps 47–50; guarda UNSC permanente cap 49, comandante não nomeado. Associação de Magia e Dez Clãs contestam presença estrangeira cap 50; não presumir reconhecimento jurídico. Maya Yotsuba propõe transferência do Concurso das Nove Escolas cap 51; Kudou Retsu patriarca dos clãs, diretores participam, Tatsuya interlocutor técnico. Mayumi comunica decisão cap 52; BT recebe responsabilidade de preparação, maglev e arenas de cristal anunciados, funcionamento específico pendente. Ichijou Masaki destaque da Terceira Escola cap 53, não presumir liderança permanente. Plataforma de observação, estádios flutuantes, alojamentos, salões comunais, refeitórios, jardins suspensos e passarelas descritos caps 54–58. Abertura cap 55. Cap 56 repete chegada após abertura: ordem temporal interna a esclarecer. Gravidade binária, sol artificial, hidrologia e densidade de psions são elementos ficcionais, explicações atribuídas aos personagens. Cap 58 preservação ambiental e Warbats. Erika valoriza aprendizagem livre de preconceitos, Leo sociável, Suzune pesquisa possibilidades acadêmicas, Mikihiko deseja compreender magia local, Tatsuya enfatiza responsabilidade do conhecimento, Azusa curiosidade científica, Mizuki sensibilidade ambiental. Tatsuya concorda com permanência da Baluarte cap 47, em contraste com ressalvas de Mayumi; não inferir unanimidade. Desejo de permanência de estudantes não comprova transferência acadêmica efetiva. Para evento: precedente direto de recepção multiversal, transporte coletivo, alojamento, cerimônia, convivência e exposições ambientais; propostas de apresentações simuladas ou estáticas, acessibilidade e preservação de habitats. Não confundir Concurso das Nove Escolas com Evento Histórico dos 27 quarteirões. Diagramas 10.4/9.7. Retomada arco 14 linha 1261. Originais, main e Vercel preservados.
+
+### Arco 14 — oitava passagem (linhas 1261–1440)
+
+Final cap 58 e caps 59–67. Slayer defende preservação e coexistência com fauna; explicações ecológicas são ficcionais. QG descrito em montanha de cristal, equivalência com Nexo de Ferro não explicitada. Kong observado nas florestas superiores, Shimo na cordilheira gelada, Godzilla Evolved próximo ao QG seguindo ao Oceano Central; não inferir comando humano sobre Titãs. Restaurante principal cap 60, salão panorâmico e alimentação coletiva. Cap 61 Slayer declara lazer e descanso direitos dos cidadãos, mérito como critério de acesso e responsabilidade; posição institucional enunciada, não comprovação de aplicação universal. Nova declaração de abertura após cap 55, possível repetição narrativa. Chief apresenta mapa holográfico. Honoka supera recorde da primeira prova cap 62, Tatsuya apoio técnico e coordenação de oficina temporária cap 63 sob supervisão Slayer. Aço de Titã e CADs são tecnologia fictícia. Caps 64–67 tentativa de apropriação de tecnologia por agentes associados a Saegusa e Itsuwa, contida; não atribuir responsabilidade coletiva aos clãs ou Mayumi. Bloco de Contenção de Paradoxos cap 66, G-Man exerce autoridade circunstancial, empregadores não identificados, vínculo formal e garantias jurídicas pendentes. Não equiparar automaticamente a instalações de contenção anteriores. Tatsuya enfatiza prioridades e conhecimento, Honoka criatividade, Mayumi curiosidade, Mari reconsidera escala institucional, G-Man enigmático. Para evento: precedente de gastronomia, mirantes protegidos, exposições ambientais, oficinas educativas e competições virtuais não perigosas; preservar autonomia dos Titãs e distinguir lazer de seleção institucional. Diagramas 10.5/9.8. Retomada arco 14 linha 1441. Originais, main e Vercel preservados.
+
+### Arco 14 — nona passagem (linhas 1441–1620)
+
+Final cap 67, caps 68–80 e início 81. Battle Board caps 68–70: Erika primeira e Leo segundo, IA da arena e proteção automática ficcionais. Monolith Code caps 74–80: arena reconfigurável, Primeira Escola vence; Tatsuya coordena Leo e Erika circunstancialmente, não substitui Vorn II na INDIA. Terceira Escola: Masaki, George estrategista e Cardinal mencionados cap 76; Cardinal pode conflitar com título de Masaki no cap 53, identidade pendente. Saijo Leonhard e grafias anteriores de Leo preservadas. Project Deus interceptado cap 71, tecnologia proibida ficcional; não atribuir culpa coletiva aos clãs. Portais de triagem, Grande Salão de Audiências, Martelo da Alvorada sistema orbital ficcional cap 72, equivalência com sistemas anteriores e comando permanente pendentes. Slayer emprega ameaças coercitivas contra representantes; registrar criticamente, sem tratar como procedimento legítimo ou modelo para o festival. G-Man observa cap 70, vínculo formal ainda desconhecido. Tatsuya valoriza cooperação, Erika adaptabilidade, Leo determinação e humor, Masaki orgulho e dificuldade de adaptação, George estratégia, Mayumi preocupação política. Para evento: competições digitais acessíveis, desafios cooperativos não perigosos, camarotes e espaços de reunião; não reproduzir riscos físicos ou coerção. Diagramas 10.6/9.9. Retomada arco 14 linha 1621. Originais, main e Vercel preservados.
+
+### Arco 14 — décima passagem (linhas 1621–1800)
+
+Final cap 81, caps 82–85 e parte 86. Convite oficial às nove escolas para intercâmbio permanente na Terra Oca e superfície; implementação pendente. Slayer amplia discurso de mérito para reconhecer esforço e persistência; Tatsuya e Miyuki valorizam oportunidades educacionais. Outubro de 2095 cap 82. Yokohama declarada território soberano pelo Slayer; reconhecimento externo e termos administrativos pendentes. Centro de Comando Tático e auditório da Competição de Teses identificados. Grande Aliança Asiática (GAA), relação com denominação Grande União Asiática anterior não esclarecida. ALFA, BRAVO, DELTA e INDIA presentes cap 83, sem substituição explícita de comandantes. Naotsugu Chiba oficial das Forças de Autodefesa e irmão de Erika; patente exata pendente. Tatsuya recebe responsabilidades circunstanciais, não novo comando permanente. Asagi e BT colaboram tecnologicamente cap 86. Crise de Yokohama e escalada posterior geram tensão diplomática; narrativa contém coerção e envolvimento de estudantes em conflito, não tomar como modelo de evento. Grupos de Kojou, Anos e Tatsuya demonstram confiança e confidencialidade; não inferir fusão institucional ou subordinação de Anos. Para evento: intercâmbio acadêmico voluntário, feira de teses, delegações independentes e convivência intercultural. Diagramas 10.7/10.0. Retomada arco 14 linha 1801. Originais, main e Vercel preservados.
+
+### Arco 14 — décima primeira passagem e encerramento (linha 1801 até EOF)
+
+Cap 86 final. ALFA com Space Marines e Chief reconfirmada. ONU e autoridades japonesas contestam atuação da Baluarte; Slayer reivindica jurisdição escolar, sem reconhecimento independente. GAA neutralizada segundo narrador; não presumir dissolução jurídica. Tatsuya denominado Fantasma da Baluarte, não patente nem comando permanente; BT o acompanha nos hangares da Terra Oca, equivalência com instalações anteriores pendente. Encerramento do arco confirmado. Síntese: Itogami, Dilhade e Primeira Escola são núcleos distintos; Vorn II lidera INDIA, Itami DELTA, Foxtrot 1 lidera esquadrilha, Tatsuya coordena grupo escolar e oficina temporária; não fundir autoridades. Concurso das Nove Escolas fornece precedentes de recepção, gastronomia, alojamento, exposições e intercâmbio voluntário. Separar propostas de festival de coerção e conflito narrados. Pendências: cronologia 2095/2106, escala territorial, reconhecimento político, comandantes não nomeados e efetivação do intercâmbio. Diagramas 10.8/10.1. Progresso 14/25 (56%). Próxima leitura: arco 15 linha 1. Originais, main e Vercel preservados.
+
+### Arco 15 — primeira passagem (linhas 1–180)
+
+Fonte 15-as-cinzas-do-amanha.md SHA 4b09795d32e3f16d0e1ad4347e77c3b1a453088c. Caps 1–4, início em 1 de novembro após Yokohama. Narrador descreve protetorado oficial, reconhecimento externo ainda não demonstrado. ALFA explicitamente liderada por Chief; DELTA presente, BRAVO na recepção. KILO associada a Kojou e núcleo Strike the Blood, LIMA a Anos e núcleo Maou Gakuin; cargos permanentes não explicitados. JULIETT identificada cap 2, líder e vice desconhecidos. Erika e Leo aparecem associados à INDIA, sem substituir Vorn II. Angelina Kudou Shields (Lina/Angie Sirius) comandante STARS, organização externa USNA, intercâmbio com Shizuku Kitayama; não presumir adesão à Baluarte. Jack Cooper coordena com BT, que mantém vínculo com Tatsuya. Aeroporto sob gestão Baluarte, elevadores de vidro, silos Gipsy Danger e Striker Eureka, currículo híbrido, complexo residencial, centro de treinamento e ala médica. Tatsuya questiona decisões do Slayer, Lina dividida entre dever e autonomia, Chief presta auxílio. Vigilância coercitiva e exposição de estudantes a perigo são elementos críticos da narrativa, não modelos de evento. Para festival: recepção de intercambistas, transporte acessível, exposições estáticas, assistência médica e atividades acadêmicas voluntárias. Diagramas 10.9/10.2. Progresso 14/25 (56%). Retomada arco 15 linha 181. Originais, main e Vercel preservados.
+
+### Arco 15 — segunda passagem (linhas 181–360)
+
+Final cap 4, caps 5–7 e início 8. Ala médica LIMA explicitada por Anos cap 5; responsável médico e relação com ala geral pendentes. Anos atua como mentor de Angelina, Tatsuya colabora, Chief presta apoio. Anfiteatro de simulações ficcionais, sala de observação, vale de testes dos Jaegers, comportas e elevadores de superfície. Baía de Sagami e auditório ONU Nova York identificados. Cap 7 ALFA e BRAVO sob coordenação circunstancial de Chief e Slayer; CHARLIE, DELTA, ECHO, INDIA, KILO e LIMA presentes, sem alteração formal de comando. Angelina acompanha INDIA, vínculo permanente não confirmado; situação STARS pendente. Kojou e Anos reconfirmados como referências de KILO e LIMA, cargos formais ainda não explícitos. Knifehead e Leatherback reaparecem e são derrotados; origem e identidade em relação aos primeiros arcos pendentes. Slattern no cap 6 é simulação, não presença física. Slayer afirma fechamento anterior da Fenda e suspeita de nova ameaça, hipótese ainda não confirmada. Cap 8 comunicação à ONU. Registrar coerção e exposição de estudantes a riscos como tensões narrativas, não modelos de treinamento ou festival. Para evento: assistência médica, exposições de Jaegers, simulações recreativas não perigosas e recepção diplomática. Diagramas 11.0/10.3. Progresso 14/25 (56%). Retomada arco 15 linha 361. Originais, main e Vercel preservados.
+
+### Arco 15 — terceira passagem (linhas 361–540)
+
+Final cap 8, caps 9–10 e parte 11. Seis Jaegers explicitados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e DEUS IRAE. Slayer afirma preservação dos seis em sua realidade; não equiparar automaticamente às listas de outros arcos. Tendo Choi acompanha manutenção com engenheiros, cargo formal pendente. Tatsuya lidera exercícios de ALFA, BRAVO e INDIA cap 9, função circunstancial sem substituir comandantes permanentes. Angelina chamada major e supervisiona Projeto Yukon externo USNA cap 10, vínculo institucional continua; não presumir incorporação à INDIA. Anos referência LIMA. Slayer piloto DEUS IRAE cap 11. Hangar principal, Hangar Alfa, porto de conexão, estação espacial UNSC sem nome e frota de 25 encouraçados identificados; comando e equivalências pendentes. Godzilla, Kong e Shimo descritos por Angelina como guardiões, sem inferir subordinação. Brawler Yukon Modernizado comprometido por Parasitas, desfecho pendente. Washington e Norfolk aparecem na sequência, relação geográfica narrativa pendente. Honoka associada a anomalia ainda não esclarecida. Transferência tecnológica anunciada por Slayer, não presumir entrega integral. Para evento: exposição histórica estática dos seis Jaegers, reconhecimento de equipes de manutenção, intercâmbio científico e recepção internacional. Diagramas 11.1/10.4. Progresso 14/25 (56%). Retomada arco 15 linha 541. Originais, main e Vercel preservados.
+
+### Arco 15 — quarta passagem (linhas 541–720)
+
+Final cap 11, caps 12–13 e início 14. Yukon neutralizado, recuperação definitiva e situação dos pilotos pendentes. Raiju derrotado segundo cap 14; identidade em relação aos arcos anteriores pendente. Robô escolar 3H e laboratório de robótica; Pixie surge associada a padrões emocionais involuntários de Honoka, conforme explicação de Mizuki e da própria entidade. Pixie comunica-se por telepatia e declara vínculo com Tatsuya; Slayer propõe acolhimento na residência de Tatsuya na Terra Oca, efetivação pendente. Não confundir vínculo pessoal com patente ou comando. Hipótese de Pixie sobre a Fenda e Slayer não verificada. ALFA nominalmente Chief, Titus, Dante e Vergil cap 13, BRAVO até LIMA presentes coletivamente. Gilgamesh, Mikihiko, Erika, Leo e Mizuki participam, sem nova filiação formal. Angelina questiona motivações dos Parasitas. Cap 14 Slayer anuncia envio de 12 equipes mistas a estaleiros internacionais, especialistas UNSC e veteranos russos e americanos; não equiparar às equipes alfabéticas, líderes e composição individual pendentes. LIMA realiza investigação dimensional; Abismo Challenger associado à Fenda. Ameaças e coerção internacional são posições do personagem, não reconhecimento jurídico. Para evento: exposição de robótica ficcional, acolhimento de entidades não hostis, intercâmbio científico e representação das equipes de engenharia, respeitando privacidade e autonomia. Diagramas 11.2/10.5. Progresso 14/25 (56%). Retomada arco 15 linha 721. Originais, main e Vercel preservados.
+
+### Arco 15 — quinta passagem (linhas 721–900)
+
+Final cap 14, caps 15–18 e início 19. Inventário combinado Baluarte e nações aliadas: 400 Jaegers Mark-1 a Mark-7 em prontidão variável; Tatsuya informa 50 duplas aptas ao contexto narrado. Não confundir total combinado com frota exclusiva ou operacional. Cap 15 Slayer comparece à ONU com Chief e Tatsuya; descreve Anteverso e clonagem, informações atribuídas ao personagem. Precursores descritos como hierarquia clerical de bispos e cardeais, nomes e ordem exata pendentes. Cap 16 construção de fortaleza Fuji atribuída a KILO e LIMA, em andamento cap 17; equivalência com instalação arco 6 pendente. Rodan associado como guardião, sem presumir subordinação formal. Integração Pixie aos sistemas solicitada, não confirmada. Transporte de alta velocidade, convés de comando e estações de pesquisa de superfície identificados; vínculo administrativo das últimas pendente. Entrevista de jornalistas enviados pela ONU cap 17. Doze equipes ALFA até LIMA enumeradas explicitamente; oficiais de logística cap 18 sem líderes nomeados. Anos e Kratos consultados, sem nova patente. Trespasser explicitamente réplica clonada cap 18, não generalizar identidade de todos os Kaijus. Tatsuya coordena cinco Jaegers originais cap 19, responsabilidade circunstancial; pilotos e comandantes permanentes preservados. Explicações geológicas e biológicas são ficcionais, não fatos científicos. Para evento: museu de gerações Jaeger, exposição histórica estática, entrevistas, reconhecimento de pilotos e manutenção, pavilhão de ecologia ficcional. Diagramas 11.3/10.6. Progresso 14/25 (56%). Retomada arco 15 linha 901. Originais, main e Vercel preservados.
+
+### Arco 15 — sexta passagem (linhas 901–1080)
+
+Final cap 19, caps 20–22 e parte 23. Abyssal Dread identificado como Categoria VI cap 20, derrotado cap 21. Tatsuya identifica possível fusão dimensional da Fenda com oceano, hipótese narrativa. Yukon recuperado e pilotado por Angelina cap 21; processo de recuperação não descrito, não presumir transferência de propriedade. Docas da Terra Oca reconfirmadas. Pixie colabora tecnologicamente com Tatsuya. Operação Pitfall cap 22 liderada circunstancialmente por Slayer; VEGA e JARVIS coordenam informações em conjunto, hierarquia não explicitada. Godzilla Evolved atua por iniciativa própria, não subordinado. Cap 22 descreve participação de 400 Jaegers, em tensão com prontidão variável e apenas 50 duplas qualificadas cap 14; mecanismo de resolução não confirmado. Cap 23 ainda em andamento, não antecipar desfecho de Godzilla. Slayer adota discurso de extermínio, registrar criticamente como posição do personagem, não proposta para evento. Para festival: exposição histórica não gráfica, pavilhão de IA, homenagem a equipes de manutenção e representação autônoma dos Titãs. Diagramas 11.4/10.7. Progresso 14/25 (56%). Retomada arco 15 linha 1081. Originais, main e Vercel preservados.
+
+### Arco 15 — sétima passagem (linhas 1081–1260)
+
+Final cap 23, caps 25–27 e início 28. Numeração salta cap 24 no trecho, não reconstruir conteúdo ausente. Apex híbrido originado de drone Shao Industries sobrevivente de 2035, torna-se aliado autônomo cap 25; distinto de Apex Cybernetics. Raleigh Becket piloto Gipsy Danger e Herc Hansen piloto Striker Eureka reconfirmados cap 26. Godzilla e Slayer retornam cap 27, Tatsuya e Pixie identificam sinais; Fenda selada e Anteverso destruído segundo narrativa e declaração Slayer, continuidade futura pendente. Portal da fortaleza no Japão, equivalência com outros acessos pendente. Cap 28 Seção de Armazenamento Mecanizado, hangar museu, passarelas superiores, drones Shao Industries sob supervisão VEGA. Integridade da frota 84% segundo VEGA, não equivale a disponibilidade operacional. Inventário conforme classificação local: Mark-1/2 Cherno Alpha, Coyote Tango, Romeo Blue, Tacit Ronin, Brawler Yukon; Mark-3/4 Gipsy Danger, Crimson Typhoon, Hydra Corinthian, Lucky Seven, Mammoth Apostle; Mark-5/6 Striker Eureka, Gipsy Avenger, Bracer Phoenix, Saber Athena, Guardian Bravo, November Ajax; protótipos/híbridos Obsidian Fury, Apex, Scrapper, Murder Witch; outros Tango Tasmania, Nova Hyperion, Vulcan Specter, Matador Fury; resgate Atlas Destroyer; experimentais Solar Prophet, Eden Assassin, Paladin Tornado. 28 nomes nesta lista, não inventário integral dos 400; identidade do Yukon em relação ao modernizado pendente. Não inferir pilotos adicionais ou propriedade exclusiva. Para evento: museu histórico estático, passarelas acessíveis, exposição de robótica e homenagem à manutenção. Diagramas 11.5/10.8. Progresso 14/25 (56%). Retomada arco 15 linha 1261. Originais, main e Vercel preservados.
+
+### Arco 15 — oitava passagem (linha 1261 até final do cap 30)
+
+Final cap 28 e caps 29–30. Atlas Psycho, Chrome Brutus, Hunter Vertigo e Thunder Kinetic acrescentam quatro nomes aos 28 anteriores, total 32 no cap 28. Godzilla retorna aos canais magmáticos, Apex associado à entrada do hangar, estação orbital permanece em monitoramento; equivalência com estação UNSC pendente. Cap 29 cinco dias após fechamento da Fenda, aulas, biblioteca e futebol retomados. Narrativa envolve estudantes em conflito e sigilo institucional; registrar criticamente, sem reproduzir métodos de ocultação ou tratar como modelo de evento. Cap 30 Lina oficialmente desligada USNA e integrada Baluarte; equipe, patente atual e sucessor STARS pendentes. QG de Superfície externo à entrada Terra Oca, porto de recebimento e centro logístico; equivalência com bases anteriores pendente. Escritório tático, VEGA e monitoramento de anomalia desconhecida; Slayer demonstra prudência e exige informações antes de agir. ALFA até LIMA reconfirmadas. Para evento: atividades esportivas recreativas, biblioteca, recepção logística e convivência cotidiana. Diagramas 11.6/10.9. Originais, main e Vercel preservados.
+
+### Encerramento do arco 15
+
+Fim do cap 30 confirmado por consulta adicional sem conteúdo a partir da linha 1441. Progresso 15/25 (60%). Próxima leitura: 16-operacao-ceu-em-ambar.md, linha 1. Diagramas 11.6/10.9. Pendências: anomalia desconhecida, equipe atual de Lina, equivalências de instalações e inventário integral. Nenhuma alteração nos arcos originais.
+
+### Arco 16 — primeira passagem (linhas 1–180)
+
+Caps 1–3 e início 4. Ilha Nublar, InGen, Hilton, Centro de Visitantes e campus da Academia Sentinela na Virgínia. Slayer autoridade central; Tatsuya lidera contingente e é associado explicitamente a Juliett. Trinta líderes e sessenta pupilos, 90 alunos em 30 células de três; não equivaler células circunstanciais a equipes permanentes. Anos, Lina e Vorn II entre líderes, designações completas pendentes; Anos interlocutor político. Asagi coordenação informacional, VEGA análise científica. Henry Wu cientista, Claire Dearing gerente de operações; Zach e Gray Mitchell sobrinhos, Zara assistente. Indominus Rex híbrido, instabilidade dimensional explicada por ciência ficcional. Asagi inicialmente na Virgínia e depois no Hilton sem transição explícita. Duas versões do episódio do cap 3, não contar como eventos separados. Participação de estudantes em operações perigosas é conflito narrativo, não modelo de festival. Para evento: intercâmbio científico supervisionado, exposição paleontológica educativa, hotelaria e centro de visitantes, transparência institucional e bem-estar animal. Diagramas 11.7/11.0. Progresso 15/25 (60%). Retomada arco 16 linha 181. Originais, main e Vercel preservados.
+
+### Arco 16 — segunda passagem (linhas 181–360)
+
+Final cap 4, caps 5–7 e parte 8. Owen Grady especialista em comportamento animal, Barry Sembène colaborador, Vic Hoskins chefe de segurança InGen, Lowery Cruthers e Vivian sala de controle, Simon Masrani executivo, Claire gerente de operações e tia de Zach e Gray Mitchell, Henry Wu chefe científico. Blue, Charlie, Delta e Echo são velociraptors, distintos das equipes homônimas. Centro de controle, laboratório de criação, instalações de pesquisa animal e Base Echo temporária; não confundir Base Echo com equipe ECHO. Cap 5 Jack Cooper responsável pelos 60 pupilos, BT apoio analítico, Raleigh, Mako e irmãos Kaidonovsky instrutores. Cap 7 Master Chief e Titus associados à liderança conjunta ALFA e CHARLIE, não atribuir automaticamente comando permanente CHARLIE a Titus. Cap 8 Lina lidera BRAVO circunstancialmente, não substituir Price e Ford sem confirmação. CHARLIE solicitada cap 5, omitida no resumo e reaparece cap 7. Optimus líder Autobots, Bumblebee presente; variante específica não confirmada. Owen demonstra preocupação com bem-estar animal, Claire enfrenta tensão administrativa, Masrani questiona segurança, Hoskins instrumentaliza animais, Optimus prioriza proteção civil. Indominus escapa no cap 7; desfecho pendente. Detenção de Wu e envolvimento de estudantes em conflito são tensões narrativas, não modelos de evento. Para festival: educação paleontológica, conservação, exposições de Autobots e atividades supervisionadas. Diagramas 11.8/11.1. Progresso 15/25 (60%). Retomada arco 16 linha 361. Originais, main e Vercel preservados.
+
+### Arco 16 — terceira passagem (linhas 361–540)
+
+Final cap 8, caps 9–12 e início 13. Indominus derrotada cap 10. Slayer declara controle de Nublar, denominada Posto Avançado Sentinela cap 11; reconhecimento externo e administrador permanente pendentes. Tatsuya representação institucional; Chief e engenheiros UNSC supervisionam reconstrução, Cooper e BT apoio, CHARLIE e DELTA associados ao Monte Sibo, estabilizado segundo narrativa ficcional. Base Echo centro de operações, ala de bioengenharia, recintos reconstruídos, porto principal. Asagi coordenação informacional, VEGA análise científica. Hoskins em custódia, prisões interdimensionais mencionadas sem localização definida. Wu permanece sob supervisão científica; nascimento de Triceratops cap 12, genética descrita pertence à ficção. Masrani e Claire contestam ou enfrentam perda de autonomia. Coerção, alteração de memória, detenção e envolvimento de estudantes são conflitos narrativos, não modelos de evento. Para festival: pavilhão de conservação, educação paleontológica, debate sobre ética científica e recepção de delegações. Diagramas 11.9/11.2. Progresso 15/25 (60%). Retomada arco 16 linha 541. Originais, main e Vercel preservados.
+
+### Arco 16 — quarta passagem (linhas 541–720)
+
+Final cap 13, caps 14–16 e início 17. Henderson lidera delegação política externa; Optimus demonstra dignidade e sarcasmo, Tatsuya humor discreto, BT humor analítico, Cooper respeito aos cientistas, Chief comunicação concisa, Slayer postura centralizadora. Centro de Inovação, pátio de manutenção, Laboratório Principal e andar de bioengenharia, Main Street, praça de alimentação, setor VIP, terminal de balsas e balsa Ingrid Masrani. Turistas continuam presentes; números de redes sociais atribuídos à narrativa, não métricas reais. Cap 15 Slayer declara propriedade da ilha, laboratório e dados genéticos à Academia Sentinela; distinguir declaração de reconhecimento jurídico, administração permanente ainda pendente. Grant, Sattler e Malcolm convidados pela Masrani Global antes do incidente, não membros Baluarte; Hammond referência histórica. Grant crítico de Wu, Ellie curiosa, Malcolm questiona estabilidade e autoridade. Cooper e BT recebem o trio e confirmam identidades; visita ao laboratório em andamento cap 17. Simulações de VEGA são hipóteses contrafactuais ficcionais, não acontecimentos consumados. Coerção institucional registrada criticamente. Para evento: recepção científica, praça gastronômica, humor de Autobots e BT, debates de ética e exposições educativas. Diagramas 12.0/11.3. Progresso 15/25 (60%). Retomada arco 16 linha 721. Originais, main e Vercel preservados.
+
+### Arco 16 — quinta passagem (linhas 721–900)
+
+Final cap 17, caps 18–21 e início 22. Malcolm questiona existência de outras instalações, Claire inicialmente desconhece. Masrani solicita investigação, Slayer autoriza; Batman e Coringa colaboram circunstancialmente, coerção registrada criticamente, não modelo de conduta. Wu relata Sorna Sítio B, Saint-Hubert Sítio C, Cinco Mortes com Matanceros, Muerta e Pena, BioSyn e Lewis Dodgson, santuário italiano e ilha próxima ao Equador associada a Rebirth. Treze sítios InGen e rivais mencionados, lista integral pendente; relatos sob coerção não equivalem a confirmação independente. Complexo de Administração Embriônica em Sorna torna-se posto Baluarte cap 21. MIKE décima terceira equipe alfabética explicitamente enumerada cap 21; MIKE-ALPHA com 12 pupilos e Raleigh em liderança circunstancial cap 20; MIKE-DELTA nomeada, líder permanente pendente. Relação dos 60 pupilos com 30 células anteriores pendente. Cooper coordena pupilos, VEGA analisa registros, Titus identifica anomalia. Vale dos Gipsosferas, setor de preservação, flora pré-histórica e herbívoros. Marcadores genéticos ficcionais cap 19 entram em tensão com exigência de pureza anterior. Para evento: jardim paleobotânico, exposição educativa de conservação, debate de ética científica e representação das equipes sem presumir cargos. Diagramas 12.1/11.4. Progresso 15/25 (60%). Retomada arco 16 linha 901. Originais, main e Vercel preservados.
+
+### Arco 16 — sexta passagem (linhas 901–1080)
+
+Final cap 22, caps 23–26 e início 27. Raleigh reconfirmado MIKE-ALPHA; irmãos Kaidonovsky lideram MIKE-BRAVO circunstancialmente. MIKE-1 Blade, 2 Hammer, 13 Tank, 14 Wall, 19 Chains, 20 Forge, 21 Iron, 22 Bunker. Irmãos Wei Tang comandam DELTA em Sorna cap 22; não substituir Itami sem confirmação de reorganização permanente. DELTA-37 Ghost, 38 Shade, 39 Cipher, 41 Vector, 42 Static, 43 Pulse, 45 Echo; Null, Wraith e Proxy sem número confirmado. Ghost coordena grupo circunstancial cap 25; não presumir Simon Riley. Echo, Wraith e Proxy lideram catalogação cap 27. Echo distinto de equipe ECHO e velociraptor. Aeroporto Sorna, Subestação 4 antiga BioSyn, laboratório móvel de bioanálise e exogeologia, vale dos herbívoros, sistema hidrográfico contaminado, complexo subterrâneo e centro de dados privado Nublar de administração desconhecida. Espinossauro Alfa protegido cap 23 e velociraptors preservados cap 25. Slayer distingue proteção de animais e contenção de ameaças; preocupação com sofrimento animal e recuperação ambiental cap 26. Estimativa ficcional de 70% das espécies afetadas segundo analistas e 72 horas de estabilização segundo VEGA, não resultado confirmado. Para evento: educação ambiental, exposição paleontológica, recuperação de ecossistemas e representação nominal das equipes. Diagramas 12.2/11.5. Progresso 15/25 (60%). Retomada arco 16 linha 1081. Originais, main e Vercel preservados.
+
+### Arco 16 — sétima passagem (linhas 1081–1260)
+
+Final cap 27, caps 28–30 e parte 31. Wraith DELTA-47, Proxy DELTA-48 e Null DELTA-40 confirmados; Echo 45, Cipher 39 e Ghost 37 reconfirmados. Forge associado à engenharia, Cipher à análise de anomalias. Base Sorna denominada cap 30, vínculo administrativo com Nublar pendente. Vale dos Titãs, As Agulhas, Setor de Contenção 7, complexo central, cinco subestações e módulos habitacionais. Mamenchissauros, pterossauros e variantes modificadas pertencem ao ecossistema ficcional. Recuperação ambiental em andamento, não concluída. Optimus lidera destacamento logístico, Bumblebee apoia. Chief e Titus colaboram com Slayer, Anos coordena sua equipe sem designação explícita neste trecho. Optimus defende julgamento, Chief postura contida, Slayer preservação animal e centralização, Anos intimidação; coerção e participação estudantil em conflitos registradas criticamente, não modelos de evento. Para festival: exposição de transporte civil, alojamentos, paleontologia e conservação ambiental, diferenciação das vozes dos personagens. Diagramas 12.3/11.6. Progresso 15/25 (60%). Retomada arco 16 linha 1261. Originais, main e Vercel preservados.
+
+### Arco 16 — oitava passagem (linhas 1261–1440)
+
+Final cap 31 e caps 32–35. Slayer declara Sorna Protetorado de Pesquisa; forças russas, EUA e engenharia UNSC assumem operações locais, administrador permanente e reconhecimento externo pendentes. Centro de Dados Nublar recebe descobertas por determinação institucional, não presumir identidade com centro privado anterior. Cooper comunica retorno das treze equipes ALFA a MIKE; 60 pupilos associados à MIKE, relação com células anteriores ainda pendente. Recuperação ambiental iniciada. Caps 33–35 Itogami: instalação residencial e científica, vínculos Stark e Wayne relatados, Nick Fury coordenação institucional, Viúva Negra apoio informacional, Tony Stark e Tatsuya colaboração tecnológica, Lina e Anos análise dimensional, Kojou personagem central, BT presente. Thor, Bruce Banner, Homem-Aranha e Deadpool presentes; Wolverine, Capitã Marvel, Feiticeira Escarlate e Visão associados a esquadrões de elite sem designações individuais. Autobots Bayverso explicitamente identificados cap 34: Optimus, Bumblebee, Ironhide e Ratchet. Não retroatribuir variante a aparições anteriores. Reset temporal e autoridade dimensional declarada por Anos; relação com Itogami Capital da Superfície arco 14 pendente. Kojou valoriza normalidade cotidiana; Fury pragmático, Tatsuya analítico, Anos assertivo. Sigilo imposto a estudante e coerção institucional são tensões narrativas, não modelos de evento. Para festival: recepção científica internacional, exposição de engenharia Stark e Autobots, convivência cotidiana e representação de heróis sem presumir equipes. Diagramas 12.4/11.7. Progresso 15/25 (60%). Retomada arco 16 linha 1441. Originais, main e Vercel preservados.
+
+### Arco 16 — encerramento verificado
+
+Arquivo 16-operacao-ceu-em-ambar.md, SHA d83b359dc6fcea7de50bb43f5c6be0a89364405d, 1419 linhas pela contagem do conteúdo integral, incluindo linhas vazias finais. A oitava passagem já alcançou o final do capítulo 35; consulta 1441–1620 vazia. Corrige-se o limite nominal anterior de 1440, sem alterar a fonte. Arco 16 concluído. Treze equipes ALFA a MIKE, Tatsuya associado à liderança JULIETT, 60 pupilos MIKE, Nublar Posto Sentinela, Sorna Protetorado de Pesquisa, Itogami e Autobots Bayverso. Pendências: administração permanente das ilhas, liderança permanente MIKE e DELTA, distribuição Marvel e continuidade do reset temporal. Diagramas 12.4/11.7 mantidos, pois não há novas relações nesta verificação. Progresso 16/25 (64%). Próxima leitura: historias/cronicas-da-baluarte/17-a-ilusao-de-itogami.md, linha 1. Originais, main e Vercel preservados.
+
+### Arco 17 — primeira passagem (linhas 1–180)
+
+Fonte 17-a-ilusao-de-itogami.md, SHA f2be4279be42290f28f4798c41b9adc047961112. Caps 1–4 e início 5. Kojou preserva memórias de Sorna, Yaze não; Asagi investiga anomalias, Kanade investiga pilares, identidade pendente. Yukina pertence à Organização Rei Leão. Academia Saikai, complexo residencial, pilares Uru, distritos comerciais, passarelas, shopping e fliperama. FOXTROT-1 líder reconfirmado cap 2, nome pessoal pendente; Shockwave pesquisa dimensional, VEGA coordenação informacional, INDIA análise mágica, MIKE-7 e 8 identificações sem nomes. Chief coordena circunstancialmente ALFA a MIKE, Slayer autoridade geral, Anos especialista dimensional, Dante participação circunstancial. Natasha Romanoff, Homem-Aranha, Wolverine e Deadpool presentes, equipes específicas pendentes. Kojou valoriza normalidade e proteção de terceiros, Asagi curiosidade, Yukina disciplina, Anos confiança, Chief pragmatismo, Homem-Aranha humor. Reset desigual nas memórias, relação com arco 14 pendente. Monitoramento de estudantes e privacidade registrados criticamente, sem detalhes operacionais ou sexualização. Para evento: convivência escolar, comércio, lazer, humor e exposição dimensional fictícia. Diagramas 12.5/11.8. Progresso 16/25 (64%). Retomada arco 17 linha 181. Originais, main e Vercel preservados.
+
+### Arco 17 — segunda passagem (linhas 181–360)
+
+Final cap 5, caps 6–8 e início 9. Confraternização das treze equipes ALFA a MIKE no espaço coletivo de lazer do complexo residencial, precedente canônico direto para Evento Histórico. Dante anfitrião informal e brincalhão, Slayer reservado e preocupado com organização, Chief discreto, Homem-Aranha joga cartas com INDIA sem comprovar filiação, Thor e Kratos conversam. Quatro equipes aéreas mencionadas por Dante, FOXTROT e GOLF identificadas neste contexto; lista completa pendente. Yukina condiciona colaboração à proteção de civis; Fury negocia acordo circunstancial cap 7 e reconhece interlocução ética, sem filiação permanente. VEGA e Shockwave atuam na administração informacional; Asagi investiga independentemente, não presumir colaboração. Referência a Daisy, coelha de Slayer, cap 8, evidencia dimensão tranquila da personalidade. Terraço escolar, Distrito Sul e comércio. Natsuki Minamiya, Bruxa do Vazio, reaparece cap 9. Para evento: confraternização interequipes, gastronomia, jogos de cartas, conversas informais e espaços de lazer apropriados, com proteção civil e respeito à privacidade; não reproduzir práticas inseguras ou coerção. Diagramas 12.6/11.9. Progresso 16/25 (64%). Retomada arco 17 linha 361. Originais, main e Vercel preservados.
+
+### Arco 17 — terceira passagem (linhas 361–540)
+
+Final cap 9, caps 10–12 e início 13. Cortana associada ao Chief, distinta de VEGA. Natsuki professora e guardiã local, cooperação circunstancial sem autorização oficial cap 11, proteção civil como condição; não subordinada à Baluarte. Conselho de Curadores mencionado. Rudolf Eustach diácono da Igreja de Lotharingia, Astarte ser artificial, Rudolf derrotado e Astarte sob custódia de Natsuki cap 12. Keystone Gate, Setor Central, Braço Direito do Santo associado à estabilidade mágica ficcional, escritório no Vazio, visualização holográfica Stark–UNSC. DELTA e INDIA investigação conjunta; ALFA, CHARLIE e FOXTROT apoio circunstancial, sem alteração de lideranças permanentes. Regulus Aurum primeiro familiar de Kojou segundo cap 12. Chief mediador, Dante comunicativo e provocador, Vergil reservado e eficiente, Tatsuya analítico, Anos confiante, Natsuki protetora e desconfiada, Deadpool humor, Kratos reservado, Bumblebee sociável. Confraternização cap 13 reforça precedente social; para evento usar gastronomia, entretenimento apropriado à idade, exposição holográfica e diálogo com autoridades civis. Diagramas 12.7/12.0. Progresso 16/25 (64%). Retomada arco 17 linha 541. Originais, main e Vercel preservados.
+
+### Arco 17 — quarta passagem (linhas 541–720)
+
+Final cap 13, caps 14–16 e início 17. Festa Histórica explicitamente denominada cap 17, precedente canônico relevante para festival proposto de 27 quarteirões, sem presumir identidade entre eventos. Prédio 704, salão coletivo, terraço, cozinha, vestiário, bancada holográfica, manutenção automatizada, hipermercado externo e biblioteca Saikai. Stark e Tatsuya colaboram na engenharia residencial, VEGA e MIKE na manutenção. Shirou e Sanji colaboram na gastronomia, equipe permanente de Sanji pendente. Nagisa apoia irmão Kojou, Chief ajuda na cozinha segundo Nagisa. Deadpool quebra quarta parede, Kratos participa de jogos, Kojou expressa pertencimento familiar, Natsuki reafirma obrigações escolares e respeito à comunidade. Asagi e Yaze investigam independentemente, sem filiação confirmada. Excesso de álcool envolvendo menor, privação de descanso, conflitos de privacidade e perturbação de moradores são problemas narrativos; não reproduzir como propostas. Tecnologia de isolamento pertence à ficção. Para evento: gastronomia, jogos recreativos sem apostas, música com limites adequados, manutenção, convivência e acessibilidade. Diagramas 12.8/12.1. Progresso 16/25 (64%). Retomada arco 17 linha 721. Originais, main e Vercel preservados.
+
+### Arco 17 — quinta passagem (linhas 721–900)
+
+Final cap 17, caps 18–20 e início 21. Asagi e Yaze descobrem identidade de Kojou como Quarto Progenitor; Strange e Wanda alteram suas memórias no cap 20, com aprovação de Slayer. Intervenção localizada distinta do reset anterior, relação causal não confirmada. Equipes permanentes de Strange e Wanda pendentes. Natsuki exige autorização para novos eventos cap 19 e reafirma autoridade local; não subordinada. Slayer organiza recuperação das instalações, Chief colabora. Kojou questiona autonomia, Yukina demonstra preocupação, Wanda ambivalência, Strange confiança técnica, Yaze solidariedade, Asagi persistência. Centralidade de Kojou não comprova comando. Consequências materiais, escolares, comunitárias e de comunicação da Festa Histórica registradas criticamente; não reproduzir consumo de álcool por menores, condutas perigosas, ocultação ou violação de consentimento. Para evento: manutenção, autorização civil, programação adequada, comunicação acessível e autonomia dos participantes. Diagramas 12.9/12.2. Progresso 16/25 (64%). Retomada arco 17 linha 901. Originais, main e Vercel preservados.
+
+### Arco 17 — sexta passagem (linhas 901–1080)
+
+Final cap 21, caps 22–24 e parte 25. Sayaka Kirasaka retorna como escolta da comitiva de Dimitrie Vatler pela Organização Rei Leão. Vatler lidera delegação externa e envia convite ao prédio 704 para banquete no Oceanus Grave; comparecimento ainda não confirmado. Yukina designada escolta de Kojou segundo comunicação institucional. Natsuki interlocutora local, sem subordinação à Baluarte. Porto de Itogami, Oceanus Grave, câmaras de recuperação Stark, centro de comando, gabinete de Natsuki e salão multifuncional. MIKE auxilia recuperação; recruta sob tutela de Slayer cap 25 não comprova comando permanente. Deadpool apresentador informal, Kratos orientador circunstancial, Chief acompanha atividades. Competição extrema termina em exaustão; apostas e uso de orçamento público são contradições narrativas, não propostas. Alterações corporais sobrenaturais são ficção, não referência de saúde. Para evento: recepção diplomática, banquete, apresentação humorística, atividades recreativas seguras e apoio médico. Diagramas 13.0/12.3. Progresso 16/25 (64%). Retomada arco 17 linha 1081. Originais, main e Vercel preservados.
+
+### Arco 17 — sétima passagem (linhas 1081–1260)
+
+Caps 26–29 e início 30. Encontro no Oceanus Grave confirmado cap 27; baile oficial posterior anunciado cap 29, realização pendente. Vatler menciona Conselho dos Progenitores, composição e hierarquia desconhecidas. Sayaka liberada da escolta de Vatler cap 29, sem confirmação de saída da Rei Leão. Chief, Slayer, Kratos, Archer, Stark e MIKE participam circunstancialmente; MIKE processa informações cap 29. Cinco Jaegers reconfirmados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon e Coyote Tango; retorno aos hangares Terra Oca com auxílio dimensional de Strange cap 28. Pilotos não identificados neste trecho. JARVIS associado a Stark cap 29, distinto de Cortana e VEGA. Natsuki contesta conduta diplomática de Slayer; autoridade local independente. Stark sarcástico, Dante irreverente, Chief objetivo, Vatler provocador, Sayaka protetora, Kojou dividido entre escola e Baluarte. Coerção e escalada de conflitos registradas criticamente, sem detalhes operacionais; mudanças corporais sobrenaturais não constituem referência de saúde. Para evento: recepção diplomática, exposição estática dos cinco Jaegers, integração ficcional com hangares e assistência tecnológica diferenciada. Diagramas 13.1/12.4. Progresso 16/25 (64%). Retomada arco 17 linha 1261. Originais, main e Vercel preservados.
+
+### Arco 17 — oitava passagem (linhas 1261–1440)
+
+Final cap 30, caps 31–33 e parte 34. Baile oficial Vatler realizado cap 31, interrompido por conflito com Narakuvelas, máquinas ancestrais ficcionais. Kanade transferida à Academia Saikai cap 32; vínculo criminoso alegado por VEGA, ilha externa sem nome ou administração confirmados. Evento 50x preparado cap 32 e em andamento cap 34, todas as treze equipes presentes; ALFA a LIMA organização circunstancial, MIKE abastecimento, Stark e Tatsuya engenharia, Slayer coordenação geral. Mesa coletiva dos pilotos Raleigh, Mako, Kaidonovsky e Hansen conforme denominação textual, sem inferir pilotos de missão anterior. Kratos gastronomia, Dante sociabilidade, pilotos camaradagem. Natsuki autoridade local independente; alegações sobre jurisdição não equivalem a reconhecimento jurídico. Interferência urbana, coerção e riscos comunitários registrados criticamente sem procedimentos de ocultação, materiais perigosos ou detalhes de violência. Para festival: mesa dos pilotos, gastronomia coletiva, integração das equipes, recepção de convidados e programação transparente. Evento 50x distinto do projeto de 27 quarteirões até confirmação. Diagramas 13.2/12.5. Progresso 16/25 (64%). Retomada arco 17 linha 1441. Originais, main e Vercel preservados.
+
+### Arco 17 — nona passagem (linhas 1441–1620)
+
+Final cap 34, caps 35–38 e início 39. Evento 50x encerra no quarto dia; transporte interrompido, aulas suspensas e conflitos comunitários. ALFA a MIKE recuperam instalações cap 36. Líderes MIKE mencionados no plural, nomes e hierarquia permanente pendentes. Stark cria servidor Minecraft, Tatsuya personaliza ATM 9, 256 GB RAM dedicada, mais de 100 participantes simultâneos, 1200 mods segundo Kojou cap 37. LAN House no nono andar, infraestrutura VEGA e Terra Oca, Energia Argent ficcional; independência da rede urbana declarada por Slayer, não verificação externa. Natsuki fiscaliza consumo. Chief coordena MIKE no jogo, não comprova comando permanente. Kratos mineração, Dante e Vergil arquitetura competitiva, Vergil biblioteca simétrica, Kojou, Yukina e Sayaka colaboração recreativa, Slayer desafios virtuais. VEGA identifica assinatura mágica desconhecida cap 38; vínculo com ilha de Kanade hipotético. Para evento: pavilhão digital, construção cooperativa, exposições virtuais e programação com descanso adequado. Condutas perigosas, consumo de álcool por menores, apostas, ocultação e perturbação urbana registrados criticamente sem instruções. Diagramas 13.3/12.6. Progresso 16/25 (64%). Retomada arco 17 linha 1621. Originais, main e Vercel preservados.
+
+### Arco 17 — décima passagem (linhas 1621–1800)
+
+Final cap 39, caps 40–42. Laboratórios quinto andar, pátio residencial, zona portuária, submarino de transporte Arca-7 com comandante desconhecido, Godzilla Evolved associado como entidade autônoma. Ilha X-42 reivindicada por Slayer cap 42, reconhecimento externo e administração permanente pendentes; portal com prédio 704 em preparação, não confirmado operacional. Magus Craft identificada por Stark cap 41 como organização ligada ao projeto Anjos Falsos e Kanon Kanase. Kanade e Kanon mantidas distintas; relação não confirmada. Al-Nasl-Minium familiar de Kojou cap 40, Regulus Aurum reconfirmado. Chief mentor de Kojou, Stark e Tatsuya pesquisa, MIKE apoio laboratorial, Astarte sob autoridade de Natsuki cap 41. Natsuki critica prioridade científica sobre proteção imediata; Kojou preocupado com Kanon, Slayer centralizador, Stark e Tatsuya analíticos. Para evento: exposição científica não operacional, representação marítima e diálogo entre autoridades independentes. Riscos, coerção e omissão de proteção registrados criticamente sem detalhes gráficos ou operacionais. Diagramas 13.4/12.7. Progresso 16/25 (64%). Retomada arco 17 linha 1801. Originais, main e Vercel preservados.
+
+
+### Arco 17 — décima primeira passagem (linhas 1801–1980)
+
+Caps 43–47 e abertura 48. Submarino Arca-7 carrega seis Jaegers: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e Deus Irae, segundo caps 43–44. Deus Irae atribuído a Slayer, pilotagem individual, altura narrada de 160 m; diferencia-se do conjunto de cinco citado por Natsuki, sem concluir que se trate de nova construção ou substituir grafias e identidades de outros arcos. Título do cap 43 usa “Deus Irae”; verificar divergências históricas DEUS IRAE/DIES IRAE. Godzilla Evolved acompanha Arca-7 autonomamente. Kong transporta suprimentos pelo portal da Terra Oca no cap 45, sem vínculo hierárquico permanente confirmado. Portal da ilha ligado à Terra Oca passa de construção cap 44 a funcionamento cap 45; não confundir com conexão ao prédio 704 anunciada anteriormente. Equipes ALFA, BRAVO e CHARLIE desembarcam e colaboram com transformação da ilha, mas comando local permanente não é nomeado. Stark e Tatsuya atuam na infraestrutura, sem atribuir-lhes comando militar. Kojou declara possuir casa, equipamentos e veículos na Terra Oca, sem localização exata. La Folia Rihavein, princesa de Aldegyr, aparece escondida na ilha após rastrear Kanase, conhece Kojou e dialoga com Slayer; não subordinada à Baluarte. Natsuki mantém função docente e autoridade crítica independente, mesmo participando das conversas; sua desistência de discutir a festa não constitui autorização legal. Magus Craft tem presença anterior na ilha; transição de base inimiga a base Baluarte narrada rapidamente, sem resolver direitos territoriais ou situação dos demais ocupantes. Kanade e Kanase seguem personagens distintas. O convivio culinário entre Kojou, Dante, Kratos, Natsuki e La Folia reforça a alternância entre escala logística e humor; compromisso com a proteção de Kanase ainda precisa ser acompanhado no texto. Pontos de atenção: cap 43 titula “O Sétimo Colosso” ao apresentar um sexto Jaeger, mas a contagem chega a sete apenas incluindo Godzilla; o texto usa “seis Jaegers” e deve ser preservado como está. O cap 47 exibe grande festa ainda antes de resolver a situação de Kanase; registrar tensão de prioridades. Condutas coercitivas, consumo de álcool por adolescentes, desafios arriscados e impacto ambiental aparecem como problemas a avaliar, não modelos da reconstrução.
+
+**Aplicação editorial ao Evento Histórico:** apresentar historicamente o sexteto de Jaegers sem substituir os cinco originais; diferenciar monitores dos Titãs autônomos, logística do portal da Terra Oca e participação dos pilotos. Criar cenas de recepção diplomática que respeitem a autonomia de Aldegyr e Natsuki. Usar gastronomia, conversa e humor depois de compromissos cumpridos; não presumir ligação ou identidade com a festa de 27 quarteirões. Registro narrativo cumulativo equivalente ao marco mestre 13.5 e comando 12.8, com novas relações a distinguir de cadeia de comando. Progresso permanece 16/25 arcos completos (64%). Retomada arco 17 linha 1981. Arcos originais, main e Vercel não modificados.
+
+### Arco 17 — décima segunda passagem (linhas 1981–2160)
+
+Final cap 47, caps 48–52 e início 53. Kou Magasaka identificado como mentor do projeto Anjo Falso e pai adotivo de Kanon. Catedral flutuante da Magus Craft associada ao comando. G-Man recebe responsabilidade circunstancial pela contenção sobrenatural de Kanon, recuperação definitiva pendente. Gordon Freeman presente na ilha, sem nova filiação confirmada. Cap 50 enumera doze equipes, omitindo LIMA; não inferir dissolução ou ausência definitiva. FOXTROTT variante gráfica de FOXTROT. Al-Meissa-Dragon, 11º Familiar de Kojou, desperta cap 52. La Folia atua como aliada de Aldegyr, sem confirmação de tratado formal ou subordinação. Deadpool organiza entretenimento informal, não comando permanente. Cap 48 apresenta referências temporais divergentes sobre saída de Natsuki. Contraste entre humor coletivo e conflito fantástico, ironia dramática e alternância de perspectivas. Registrar criticamente coerção, riscos recreativos e questões de consentimento, sem reproduzir conteúdo íntimo ou procedimentos perigosos. Para Evento Histórico: apresentação humorística, jogos recreativos seguros, recepção diplomática e reconhecimento de pesquisadores. Relações propostas para diagramas mestre 13.6 e comando 12.9; arquivos visuais ainda pendentes de atualização. Progresso 16/25 (64%). Retomada arco 17 linha 2161. Originais, main e Vercel preservados.
+
+### Arco 17 — décima terceira passagem (linhas 2161–2340)
+
+Final cap 53, caps 54–56 e parte 57. Kanon Kanase estabilizada por G-Man, Stark e Tatsuya, retorno à convivência confirmado cap 57. Portal ilha–704 operacional cap 54; CHARLIE transporta equipamentos, sem nova liderança permanente. Suíte de Aldegyr preparada por Stark, assistência VEGA; La Folia decide permanecer, sem tratado formal. Academia Saikai e Distrito Leste reconfirmados; Halloween anunciado, Wanda coopera com Slayer e Natsuki. Irmãs Meyer derrotadas. Coringa atua circunstancialmente no quinto andar por delegação de Slayer, Batman e Superman supervisionam e rejeitam ordem incompatível com seus princípios; não inferir filiação permanente. Distinguir autoridade de responsabilidade moral, registrar coerção e abuso criticamente, sem procedimentos. Yuuma Tokoyogi amiga de infância de Kojou, hospedagem autorizada cap 57, chegada ao aeroporto confirmada; ingresso efetivo no 704 pendente. Chief participa circunstancialmente. Privacidade e autonomia permanecem questões narrativas. Grafias Kanase Kanon/Kanon Kanase e Kirisaka/Kirasaka registradas como variantes, sem editar fonte. Para evento: hospedagem diplomática, recepção de visitantes, jogos de cartas, convivência e exposição sobre ética e responsabilidade. Relações propostas mestre 13.7/comando 13.0; atualização visual pendente. Progresso 16/25 (64%). Retomada arco 17 linha 2341. Originais, main e Vercel preservados.
+
+### Arco 17 — décima quarta passagem (linhas 2341–2520)
+
+Final cap 57, caps 58–61 e parte 62. Yuuma ingressa no 704, quarto no sétimo andar próximo ao de La Folia. Cap 58 confirma áreas residenciais nos andares 1–4 e 6–8, convivência no 9 e laboratórios no 5. LIMA novamente omitida na enumeração de equipes; não inferir dissolução. Wanda altera sobrenaturalmente memórias de Yuuma cap 59 e declara vínculo maternal, sem confirmação de adoção legal ou consentimento; aprovação prévia de Slayer não demonstrada. Aya Tokoyogi associada à Prisão Dimensional; Walpurgis não ocorre conforme previsão cap 60, mudança dimensional atribuída à declaração de Wanda, sem verificação independente. Natsuki critica falta de comunicação institucional. Loja de sorvetes associada a Stark. Kou Amatsuka, distinto de Kou Magasaka, Nina (Meiga), Wiseman Blood e igreja do Distrito Sul introduzidos cap 61. JARVIS reconfirmado como assistente de Stark. Asagi age independentemente em defesa de Nina; situação clínica e desfecho pendentes cap 62. Kojou e Yukina presentes. Wanda protetora e possessiva, Natsuki responsável, Kojou questionador, Asagi independente, Stark pragmático. Alterações de memória e coerção registradas criticamente, sem reproduzir procedimentos ou violência gráfica. Para evento: acolhimento voluntário, convivência familiar, sorveteria, exposição de ética ficcional e comunicação entre autoridades. Relações propostas mestre 13.8/comando 13.1; arquivos visuais pendentes. Progresso 16/25 (64%). Retomada arco 17 linha 2521. Originais, main e Vercel preservados.
+
+### Arco 17 — décima quinta passagem (linhas 2521–2700)
+
+Final cap 62, caps 63–66 e parte 67. Asagi e Nina passam por fusão sobrenatural e posterior separação cap 65, com sobrevivência de ambas e forma física independente de Nina. Kou Amatsuka derrotado cap 63 segundo narrativa; Al-Meissa-Dragon manifestado, sem converter explicações fantásticas em ciência real. Batwing e transporte Baluarte associados ao resgate; Batman, Wanda, Stark, Tatsuya, JARVIS e Slayer colaboram circunstancialmente, sem novas patentes. Quinto andar confirma função de recuperação médica ficcional. Wanda altera novamente memórias de Asagi, intervenção distinta do cap 20; consentimento não confirmado. Gajou Akatsuki, Hisano Akatsuki, Yuiri Hiba, Shio Hikawa, Templo Kamioda e Lago Kannawa associados à crise de Nagisa; Organização Rei Leão e JSDF envolvidas segundo narrativa, responsabilidades individuais e institucionais a distinguir. Gajou inicialmente apresenta viagem familiar, depois reage ao plano; grau de conhecimento prévio incerto. Avrora associada a Nagisa segundo Hisano. Kojou emite ordem geral no cap 66, sem comprovar promoção permanente ou subordinação dos Titãs. ALFA a MIKE reconfirmadas coletivamente. Batman alerta para soberania territorial, Natsuki defende diplomacia, Kojou prioriza família; conflito entre autoridade, proteção e responsabilidade. Desfecho pendente. Para evento: homenagem a equipes de recuperação, exposição de ciência fantástica, ética institucional e convivência familiar. Não reproduzir violência, coerção ou procedimentos perigosos. Relações propostas mestre 13.9/comando 13.2; arquivos visuais pendentes. Progresso 16/25 (64%). Retomada arco 17 linha 2701. Originais, main e Vercel preservados.
+
+### Arco 17 — décima sexta passagem (linhas 2701–2880)
+
+Final cap 67, caps 68–70 e parte 71. Baluarte-One confirmada capitânia, Hangar 9 mencionado sem equivalência comprovada ao nono andar. Shirona Kuraki uma das Três Santas; Lydianne Didier Tank Rider, Jack Cooper e BT-7274 presentes. Nagisa resgatada cap 70, condição posterior pendente. Asagi redescobre dimensão da Baluarte. Treze esquadrões ALFA a MIKE explicitamente confirmados. Kojou exerce autoridade circunstancial; título Comandante Supremo aparece na perspectiva de Asagi, não comprova promoção formal. Godzilla e Kong participam, sem concluir subordinação permanente. Manifestação coletiva de doze Familiares cap 70; conferir nomenclatura Al-Meissa-Dragon/Mercury e numeração anterior, sem corrigir originais. Orbe de Asagi reaparece cap 69 após extração cap 65: inconsistência a verificar. Yukina e Sayaka questionam decisões institucionais; mudança de filiação de Yukina, Sayaka, Yuiri e Shio ainda não confirmada. Metáfora do teto de vidro representa ruptura da autocontenção de Kojou; Asagi contraponto humano. Registrar ameaças coletivas e coerção como problemas éticos, não modelos de conduta; não reconstruir operações violentas. Para evento: exposição histórica da capitânia, reunião familiar, debate sobre responsabilidade e soberania. Relações propostas mestre 14.0/comando 13.3; arquivos visuais pendentes. Progresso 16/25 (64%). Retomada arco 17 linha 2881. Originais, main e Vercel preservados.
+
+### Arco 17 — décima sétima passagem (linhas 2881–3060)
+
+Final cap 71, caps 72–74 e parte 75. Nagisa começa a despertar; Kojou rompe relação com Gajou. Cap 72 declara soberania de Itogami e título Imperador da Baluarte, reconhecimento externo não confirmado. Asagi recebe responsabilidade administrativa pelos sistemas da ilha; Yukina e Sayaka designadas guarda pessoal, consentimento e formalização pendentes; Yuiri e Shio presentes, Kiriha mencionada. Cain's Ark integra fundações de Itogami cap 73, expansão territorial e Campo de Luta de Caim confirmados como elementos fantásticos. Optimus Prime, Autobots e Ratchet reconfirmados; ONU e três Progenitores reagem politicamente. Cap 74 enumera nominalmente as treze equipes, incluindo LIMA, resolvendo dúvida sobre sua existência; omissões anteriores não indicam dissolução. Cap 75 Asagi atribui a Vatler articulação da conspiração, verificar confirmação independente e desfecho. Distinguir liderança política de Kojou, administração de Asagi e autoridade institucional de Slayer; não inferir aceitação voluntária universal. Escalada familiar, institucional, territorial e internacional; coerção e violência coletiva tratadas criticamente, sem reconstrução operacional. Para evento histórico: exposição arquitetônica da Arca, memória da transformação de Itogami, reconhecimento de equipes técnicas e debate sobre soberania e responsabilidade. Relações propostas mestre 14.1/comando 13.4; arquivos visuais pendentes. Progresso 16/25 (64%). Retomada arco 17 linha 3061. Originais, main e Vercel preservados.
+
+### Arco 17 — décima oitava passagem (linhas 3061–3240)
+
+Final cap 75, caps 76–78 e parte 79. Vatler morto segundo narrativa. Muralha de Aço e Plataformas Marítimas Modulares associadas à expansão arquitetônica; 704 integrado à torre de comando da Arca. Itogami declarada capital por Kojou; ruptura declarada com Tratado de Não-Agressão, reconhecimento externo pendente. Ninhos de Águia nova categoria de instalação fictícia, sem registrar procedimentos operacionais. Cap 77 evidencia divergência entre política anunciada e decisão efetiva de Kojou. Cap 78 reunião com três Progenitores proposta, realização pendente. Cap 79 Yukina, Sayaka, Yuiri e Shio aceitam filiação à Baluarte em contexto de pressão política; patentes individuais não estabelecidas. Yuiri Hiba/Haba variante gráfica. Distinguir filiação, consentimento e autoridade. Metáfora do teto de vidro substituída pela muralha de aço, simbolizando rigidez e isolamento; proteção e controle como tensão narrativa. Para evento histórico: exposição arquitetônica, história institucional e debate sobre autonomia e responsabilidade. Relações propostas mestre 14.2/comando 13.5; arquivos visuais pendentes. Progresso 16/25 (64%). Retomada arco 17 linha 3241. Originais, main e Vercel preservados.
+
+### Arco 17 — décima nona passagem (linhas 3241–3420)
+
+Final cap 79, caps 80–83 e parte 84. Slayer recebe responsabilidade pelo treinamento das quatro Shamans, sem novas patentes confirmadas. Domo de Azure associado ao Campo de Caim; integração da Arca declarada concluída. Asagi assume atribuições econômicas e independência monetária declarada, moeda sem nome e autossuficiência alegada pela narrativa. ALFA inclui Master Chief, Kratos, Sung Jin-woo e Monarcas segundo manifesto cap 81; KILO recebe atualizações, sem inferir composição completa. La Folia associa suporte de Aldegyr à Baluarte, sem tratado estatal confirmado. Coringa sob contenção institucional. Ki Juranbarada (Lost Warlord), Aswad-Guul Aziz (Fall Gazer), Giada Kukulcan (Chaos Bride) identificados e presentes na reunião; aceitação verbal da soberania por Fall Gazer cap 84 em contexto coercitivo, sem tratado formal ou reconhecimento universal. Pilares identificados como âncoras dimensionais segundo Kojou. Tensão entre proteção e autoritarismo, ameaças coletivas criticadas sem registrar mecanismos ou procedimentos. Para evento: exposição arquitetônica, história econômica, recepção diplomática e debate de legitimidade. Relações propostas mestre 14.3/comando 13.6; arquivos visuais pendentes. Progresso 16/25 (64%). Retomada arco 17 linha 3421. Originais, main e Vercel preservados.
+
+### Arco 17 — vigésima passagem (linhas 3421–3600)
+
+Final cap 84, caps 85–88 e parte 89. Progenitores deixam Itogami. Cap 85 anuncia reserva das equipes e atribuições cotidianas a contingentes ficcionais associados à UNSC, EUA, Rússia e Império de Warhammer, sem inferir adesão dos Estados inteiros. Yukina e Sayaka recebem responsabilidades institucionais, Asagi integração tecnológica, La Folia diplomacia das ilhas vizinhas; formalização externa pendente. Ultramarines e BT-7274 presentes no 704 cap 86. Natsuki questiona transformação política; contraste entre jantar doméstico e crise institucional. Cap 87 declara Itogami cinco vezes maior e capaz de deslocamento dimensional; cap 88 confirma chegada à Terra Oca e presença da Infinity. Kratos duplicado na enumeração ALFA cap 88, registrar como provável repetição textual, sem alterar fonte. Arifureta/Tortus, Hajime Nagumo e Ehit introduzidos; chegada a Tortus ainda não confirmada. Cap 89 apresenta Slayer como autoridade final da Baluarte, distinguindo liderança política territorial de Kojou; não inferir patentes adicionais. Instrumentalização do sofrimento de Hajime e coerção política analisadas criticamente, sem registrar procedimentos violentos. Para evento histórico: convivência doméstica, exposição de arquitetura fantástica, história das transições dimensionais e debate ético. Relações propostas mestre 14.4/comando 13.7; arquivos visuais pendentes. Progresso 16/25 (64%). Retomada arco 17 linha 3601. Originais, main e Vercel preservados.
+
+### Arco 17 — vigésima primeira passagem (a partir da linha 3601)
+
+Final cap 89 e cap 90. Hajime recebe Estigma Carmesim antes da invocação pelo Reino de Heiligh; Tortus confirmado como destino, chegada da Baluarte ainda não narrada. Slayer revisa decisão anterior: Itogami permanece na Terra Oca, Vórtices de Salto associados à conexão dimensional. Kojou reconhece autoridade geral de Slayer, distinta da liderança política territorial. Asagi participa da coordenação tecnológica. Estigma como antecipação narrativa e simultaneidade entre universos; origem exata e efeitos pendentes. Instrumentalização do sofrimento de Hajime analisada criticamente. Para evento histórico: exposição de símbolos, história das conexões dimensionais e debate sobre autonomia. Relações propostas mestre 14.5/comando 13.8; arquivos visuais pendentes. Originais preservados.
+
+### Consolidação do arco 17 — concluído
+
+Arquivo original integral verificado: 3660 linhas, 90 capítulos, 21 passagens. Síntese: integração em Itogami, expansão do 704, crise familiar, ascensão política de Kojou, Arca de Caim, administração de Asagi, diplomacia de La Folia, reafirmação da autoridade geral de Slayer e transição para Tortus. Para evento histórico: exposição arquitetônica e simbólica, reconhecimento das equipes de recuperação, convivência e debate sobre autonomia e responsabilidade institucional. Preservar variantes e inconsistências já registradas. Mestre 14.5 e comando 13.8 permanecem propostas documentadas, arquivos visuais pendentes. Progresso 17/25 (68%). Próximo arco 18: confirmar caminho original antes de iniciar. Originais preservados.
+
+### Arco 18 — A Invasão a Tortus — primeira passagem (1–180)
+
+Manifesto confirma arquivo 18-a-invasao-a-tortus.md e 1886 linhas indexadas. Caps 1–4 e parte 5. Hajime, Liliana, Ishtar, Kouki, Hiyama, Kaori e Yue introduzidos; Estigma Carmesim conecta arco 17 ao 18 e Energia Argent associada à transformação fantástica. Heiligh, Igreja de Ehit e Baluarte representam autoridades concorrentes. Presença da Baluarte em Tortus confirmada. Titus associado à ALFA, Blade à MIKE-1, Price, Soap e Ghost à LIMA; Optimus e Bumblebee versões Bayverse. Divergências: braço esquerdo/direito do estigma, localização da traição 65º/50º andar. Autonomia de Hajime e interferência institucional analisadas criticamente. Para evento histórico: símbolos, conexões dimensionais e história das relações interculturais. Mestre 14.6 e comando 13.9 propostos, arquivos visuais pendentes. Progresso 17/25 (68%). Retomada linha 181. Originais preservados.
+
+### Arco 18 — segunda passagem (181–360)
+
+Final cap 5, caps 6–9 e parte 10. Hajime integrado à rede institucional; NOVEMBER mencionada por Hajime cap 7, liderança formal pendente. Kiroshi Optics e Algoz-01 como tecnologias ficcionais de identidade cibernética. Oscar Orcus e registros sobre Ehit; Rei Eliheid, Shizuku, Kaori Shirasaki, Shea Haulia, Império de Hoelscher e Miledi Reisen identificados. Yue companheira de jornada; Shea guia e protegida, filiação formal de ambas pendente. Magia de Gravidade adquirida. Cap 7 reforça variante 65º andar em relação ao 50º do cap 5. Fusão Arifureta, Cyberpunk, DOOM e Halo; análise crítica da autonomia e consentimento de Hajime. Para evento histórico: exposição de identidade cibernética fictícia, história dos Libertadores e intercâmbio cultural. Mestre 14.7/comando 14.0 propostos; arquivos visuais pendentes. Progresso 17/25 (68%), arco 18 linhas 360/1886 indexadas. Retomada 361. Originais preservados.
+
+### Arco 18 — terceira passagem (361–540)
+
+Final cap 10 e caps 11–16. Cam Haulia, pai de Shea, e clã Haulia associados a Hajime por lealdade declarada, sem filiação formal à NOVEMBER. Cap 12 confirma Hajime líder da NOVEMBER, estabelecimento de Uralt-01 junto à Grande Árvore Uralt e reivindicação de Haltina, sem reconhecimento externo confirmado. Gruen e Melusine associados aos requisitos de acesso a Haltina, ainda pendente. Meld Loggins comandante dos cavaleiros, Daisuke Hiyama e Ryutarou identificados. Caps 13–16 alternam perspectiva de Heiligh e Baluarte, ironia dramática e papel analítico de Liliana. Caps 15–16 reforçam 65º andar; variante 50º preservada. Afirmação de dois novos labirintos conquistados no cap 15 requer conferência. Análise crítica da autonomia dos Haulia e legitimidade territorial. Para evento histórico: memória cultural dos Haulia, exposição da árvore Uralt e debate sobre soberania. Mestre 14.8/comando 14.1 propostos, arquivos visuais pendentes. Progresso 17/25 (68%), 540/1886 linhas indexadas do arco 18. Retomada 541. Originais preservados.
+
+### Arco 18 — quarta passagem (541–720)
+
+Caps 17–21 e parte 22. Fuhren e Ilwa Chang: registro Gold para Hajime e líderes, reconhecimento administrativo distinto de soberania. Ur, Aiko Hatayama, David Zahler, Will Cudeta, Tio Klarus, Yukitoshi Shimizu, Myu, Sindicato do Abismo, Hammer e Anvil identificados. Cap 18 reafirma autoridade geral de Slayer distinta da liderança NOVEMBER de Hajime. Tio livre de controle mental; Myu protegida, adoção formal pendente. Reencontro com Aiko e vínculo protetor com Myu recuperam dimensão pessoal de Hajime; análise crítica de proteção, autonomia e punição. Cap 17 omite LIMA na lista de 13; cap 20 menciona 13 equipes e associação ambígua MIKE/BRAVO; variantes Foxtrott e Juliett preservadas. Para evento histórico: história da guilda, memória comunitária de Ur e proteção de civis. Mestre 14.9/comando 14.2 propostos; arquivos visuais pendentes. Progresso 17/25 (68%), 720/1886 linhas indexadas. Retomada 721. Originais preservados.
+
+### Arco 18 — quinta passagem (721–900)
+
+Final cap 22, caps 23–28 e início 29. Myu recebe proteção prioritária e vínculo paterno com Hajime, sem adoção legal confirmada; classificar exclusivamente como criança protegida. Horaud novo núcleo institucional, Loa diretor da guilda, Kousuke Endou, Shizuku Yaegashi, Cattleya, Absod, Ahatod, Hawk, Viper e Brise identificados. Kaori decide acompanhar Hajime sem filiação formal confirmada. Ehit reconhece variável externa ao seu domínio; Gruen em exploração. LIMA presente cap 22 e omitida cap 28; MIKE-BRAVO e MIKE-CHARLIE designações compostas sem confirmação de equipes permanentes; Blade/Hammer liderança a esclarecer. Referência a meses de ausência requer revisão cronológica. Para evento histórico: memória de Horaud, história da guilda, vínculos familiares e proteção de crianças. Mestre 15.0/comando 14.3 propostos, arquivos visuais pendentes. Progresso 17/25 (68%), 900/1886 linhas indexadas. Retomada 901. Originais preservados.
+
+### Arco 18 — sexta passagem (901–1080)
+
+Final cap 29, caps 30–38 e parte 39. OSCAR introduzida como equipe de suporte vital, assistência médica, purificação e arcanismo; liderança nominal pendente. Ankaji, Bize, Baluarte One, Gipsy Danger, Striker Eureka, Cortana, Freid Bagwa, Erisen, Remia, Meiru Melusine, Eri Nakamura e Fenrir identificados. Gruen: Magia de Restauração; Melusine: Magia Espiritual. Myu reencontra Remia, permanece protegida em Erisen; retorno ao Japão é intenção futura. Igreja declara Hajime herege; Liliana solicita ajuda após crise em Heiligh. Quinze designações cumulativas incluindo LIMA e OSCAR; cap 35 omite LIMA. Freid escapa cap 31, linguagem cap 32 ambígua; localização de Kaori em Gruen requer revisão. Para evento histórico: recuperação ambiental de Ankaji, cultura marítima de Erisen, reunificação familiar e patrimônio ficcional Pacific Rim. Mestre 15.1/comando 14.4 propostos; arquivos visuais pendentes. Progresso 17/25 (68%), 1080/1886 linhas indexadas. Retomada 1081. Originais preservados.
+
+### Arco 18 — sétima passagem (1081–1260)
+
+Final cap 39, caps 40–44 e início 45. Noint, Laus Barn, Montanha Divina, Ambrosia e Grey Knights (Equipe 5) identificados. Kaori mantém identidade por transferência sobrenatural ao corpo de Noint. Liliana S. B. Heiligh preserva autoridade civil; Heiligh reorganizada como Nexo Tático de Tortus sob autoridade institucional da Baluarte. UNSC Infinity presente; 20 Jaegers declarados, três identificados neste arco: Deus Irae (160 m, associado ao Slayer), Gipsy Danger e Striker Eureka. Eri e Freid escapam. Divergências: Hiyama morre cap 39 e reaparece cap 42; Magia Espiritual atribuída a Melusine cap 34 e Laus cap 41; variantes Klarus/Clarce/Klarce e Fenrir/Fernir; Equipe 5 versus designações alfabéticas; Baluarte One apresenta deslocamento aéreo. Análise crítica da autonomia civil, identidade de Kaori e contraponto moral de Aiko. Evento histórico: reconstrução civil de Heiligh, patrimônio ficcional dos Jaegers e história dos Libertadores. Mestre 15.2/comando 14.5 propostos; arquivos visuais pendentes. Progresso 17/25 (68%), 1260/1886 linhas indexadas. Retomada 1261. Originais preservados.
+
+### Arco 18 — oitava passagem (1261–1440)
+
+Final cap 45, seção intermediária, caps 46–47 e parte 48. Lana/Lanainferina, Mina/Minasteria, Par/Baltfeld, Yaozelius, Yorgandr, Suzu Taniguchi, Gahard, JARVIS, VEGA, Argent D'Nur e Sentinelas da Noite identificados. Cortana, JARVIS e VEGA associados à Infinity, atribuições individuais pendentes. Haulia comunidade associada, sem filiação formal NOVEMBER confirmada. Cam presente cap 46 e descrito como capturado cap 48; Baltfeld/Bartfeld; Infinity 5/5,6/aprox. 6 km; Aiko chama Hajime capitão sem nomeação formal confirmada. Análise de identidade cultural e autonomia. Mestre 15.3/comando 14.6 propostos; arquivos visuais pendentes.
+
+**Auditoria de uniformes solicitada pelo autor:** busca no repositório por uniforme, uniformes e fardamento. Referências parciais: arco 3 Task Force 141; arco 8 verde/preto da 141; arco 14 insígnias híbridas Vanadis; arco 16 Academia Sentinela verde-esmeralda e armaduras dos pupilos; arco 18 roupas escuras Haulia; arco 19 seção Novos Uniformes da Equipe Papa (revisar integralmente na passagem correspondente); documento equipes/02-alfa.md conceito individual Annette. Nenhum padrão universal localizado na busca, não prova de ausência absoluta. Propor catálogo visual separado para equipes, soldados regulares, contingentes associados, comandantes, suporte e academia; cores, símbolos e modelos não definidos sem evidência ou aprovação. Não alterar originais. Evento histórico: memória cultural Haulia, Argent D'Nur e exposição de identidade visual. Progresso 17/25 (68%), 1440/1886 linhas indexadas. Retomada 1441.
+
+### Arco 18 — nona passagem (1441–1620)
+
+Final cap 48, caps 49–52 e início 53. Cap 52 confirma explicitamente Haulia como NOVEMBER, resolvendo pendência anterior. Cam e Baltfeld lideranças comunitárias; Ford Brody e Hampton associados à liderança BRAVO; Sam Fisher, Agente 47, Ben Kerry e Matthew Cooper integrantes BRAVO; Stacker Pentecost liderança de subdivisão MIKE; Master Chief associado DELTA. Kong e Godzilla Evolved presentes em Tortus via conexão Terra Oca; Infinity 5,6 km reafirmado cap 51. Hoelscher ainda sem incorporação formal confirmada. Contraste entre liberdade e pacto desejados pelos Haulia e coerção institucional; distinguir libertação de legitimidade territorial. Mestre 15.4/comando 14.7 propostos, arquivos visuais pendentes. Evento histórico: memória da libertação Haulia e conexões culturais dimensionais.
+
+**Definição autoral dos uniformes:** 32 imagens enviadas em dois lotes, incluindo pelo menos uma repetição, representam tipos oficiais de uniformes, não meras inspirações. Diversidade de modelos dentro das equipes e entre integrantes anônimos e regulares; sem exclusividade por equipe estabelecida. Preservar trajes individuais existentes, designs e créditos originais. Atribuições profissionais específicas pendentes. Registro textual; imagens ainda não incorporadas ao repositório. Progresso 17/25 (68%), 1620/1886 linhas indexadas. Retomada 1621. Originais preservados.
+
+### Arco 18 — décima passagem (1621–1800)
+Final cap 53, caps 55–57 e início 58; numeração salta 54 no trecho. Gahard aceita libertação dos homens-fera, restituição de terras e não agressão sob coerção; cumprimento e anexação formal não comprovados. Haltina permanece objetivo adiado por Cam. Mato introduzido como dimensão conectada; 7º Esquadrão do Corpo de Defesa Demoníaco, Kyouka Uzen (capitã), Yuuki Wakura (zelador), Shushu Suruga (integrante com crescimento sobrenatural), Shuuki e poderes dos Pêssegos. Kouki, Ryutarou, Shizuku e Suzu enviados involuntariamente a Mato; não inferir filiação Baluarte nem tratado com 7º Esquadrão. DELTA associada à escolta inicial. Contraste entre defesa da liberdade Haulia e coerção sobre heróis; autonomia e consentimento como eixo crítico. Mestre 15.5: Mato como dimensão conectada, Hoelscher acordo coercitivo; comando 14.8: 7º Esquadrão externo, sem subordinação confirmada. Evento: restituição territorial, história dimensional e ética institucional.
+
+Uniformes médicos: oito novas imagens definidas pelo autor como trajes oficiais dos médicos; códigos provisórios MED-01 a MED-08 em ordem de envio: camuflagem escura/visor azul; armadura mecânica integral; uniforme preto/interface digital; armadura cinza e preta; uniforme escuro/boné; capacete/lentes azuis; máscara de caveira; capuz verde-oliva/máscara integral. Sem atribuir especialidades ou capacidades técnicas. Total 40 referências recebidas, não necessariamente modelos únicos. Registro textual, imagens e diagramas visuais ainda pendentes. Progresso 1800/1886, 17/25 arcos concluídos. Retomada 1801. Originais preservados.
+
+### Arco 18 — passagem final (1801–1886)
+Final do cap. 58 e caps. 59–60. BRAVO participa da observação de Mato; Cortana interpreta a relação entre emoções e poderes dos Pêssegos, hipótese interna ainda não universalmente comprovada. Yuuki percebe presença externa. Japão/Tóquio conectado a Mato; Kyouka relata perda de sua vila associada a Onihorn. Aoba, irmã desaparecida de Yuuki, reaparece em forma humanoide associada aos Shuuki; Himari Azuma integra o grupo do 7º Esquadrão. Baluarte passa da observação ao resgate do grupo; não há tratado ou subordinação formal confirmados. Hajime fala em nome de DELTA no cap. 60, apesar de liderança NOVEMBER estabelecida; registrar ambiguidade sem alterar original. Mestre 15.6: Japão–Mato e primeiro contato direto; comando 14.9: BRAVO e 7º Esquadrão externo, ambiguidade DELTA/NOVEMBER. Consolidação: Estigma Carmesim, Tortus, Hajime/NOVEMBER, Haulia, Hoelscher, Haltina pendente e conexão Mato. Evento histórico: memória das comunidades, reunião familiar, primeiro contato e ética institucional. Arco 18 integralmente lido (1886/1886); 18/25 arcos, 72%. Próximo arco 19.
+
+Catálogo de engenheiros: seis referências oficiais de vestuário definidas pelo autor, códigos provisórios ENG-01 a ENG-06 em ordem de envio: camuflagem cinza/estrutura mecânica; estrutura robótica preta/detalhes vermelhos; manto cinza/lentes verdes; camuflagem escura/lenço/prótese azul; armadura preta segmentada/detalhes vermelhos; armadura bege digital. Sem importar especificações, marcas ou atribuir especialidades. 46 referências acumuladas (32 anteriores, 8 médicos, 6 engenheiros). Registro textual; upload das imagens e arquivos visuais dos diagramas pendentes. Originais preservados.
+
+### Arco 19 — O Limiar do Infinito — passagem 1 (1–180/3016)
+Caps. 1–3 e início do 4. Continuação direta do resgate em Mato. Hajime descreve Mato como satélite dimensional; Kyouka descreve dimensão sobreposta ao Japão: modelos complementares ainda não comprovados. Infinity funciona como residência, centro médico e administrativo. Equipe Shadow realiza triagem; classificação C-3 de Kyouka é administrativa interna, não revogação de patente japonesa. Slayer define Baluarte como coalizão de realidades. Yuuki manifesta adaptação Argent após contato com Slayer, marca no braço direito, temporária interrupção do vínculo com Kyouka; Vergil interpreta fenômeno como adaptação, não prova de mecanismo universal. Ratchet participa da recuperação; Sam Fisher e Agente 47 explicitamente BRAVO; grupo de Ford Brody associado à segurança da ala. ALFA reunida com lideranças; presença não equivale a filiação formal de todos. VEGA chama Slayer de Administrador. Tenka Izumo lidera 6ª Unidade, externa. Técnicos aparecem no hangar e em conversa com Yuuki. Temas: autonomia, reconhecimento institucional, cuidado médico, contraste de escalas. Evento: exposição sobre primeiro contato, ciência dimensional e profissões de suporte. Mestre 15.7 e comando 15.0 propostos: Infinity como nó institucional; Mato/Japão; Shadow, BRAVO, 6ª e 7ª unidades externas. Catálogo técnico TEC-01–07: preto/máscara cinza; preto/prata/visor vermelho; cinza/oliva; capuz marrom/visor azul-verde; preto/metálico/laranja; grafite/âmbar; cinza/bronze/capuz. Sete modelos da mesma profissão, códigos provisórios, sem importar especificações. Total acumulado 53 referências. Imagens e arquivos visuais pendentes. Manifesto contém 26 partes incluindo O Outro Lado; manter distinção entre escopo anterior de 25 e total de 26, sem presumir classificação da última parte. Próximo 181–360. Originais preservados.
+
+### Arco 19 — passagem 2 (181–360/3016)
+Final cap. 4, caps. 5–6 e início 7. Tenka identifica presença externa; Kyouka mantém vínculo com governo japonês enquanto coopera com Baluarte. Yachiho Azuma, irmã de Himari, possui Golden Hour; Himari vence a disputa. Sahara Wakasa vence Shushu; Yuuki oferece apoio emocional. Nei mencionada. DELTA explicitamente associada a drone com voz da IA Shockwave; Tenka classificada potencial aliada, não integrante. Portal Terra Oca e ligação Infinity confirmados. Temas: confiança, autonomia, rivalidade familiar, limites do consentimento e reconhecimento entre instituições. Mestre 15.8 e comando 15.1 propostos: conexão Mato–Terra Oca–Infinity; DELTA e Shockwave (associação funcional, não chefia); 6ª Unidade potencial cooperação. Catálogo corrigido por autor: 32 referências anteriores são soldados gerais; SOL-33 armadura preta e sobretudo, detalhes laranja; SOL-34 grafite, capuz e amarelo-alaranjado. Ambos comuns, demais também comuns; nenhuma exclusividade ou patente inferida. 34 soldados + 8 médicos + 6 engenheiros + 7 técnicos = 55 referências. Códigos provisórios. Imagens e arquivos de diagramas pendentes. Próximo 361–540. Originais preservados.
+
+### Arco 19 — passagem 3 (361–540/3016)
+Final cap. 7, cap. 8 e parte 9. Rairen integra Oito Deuses Trovejantes; Montanha Vermelha associada ao grupo. Tenka visita Infinity com Kyouka, Yuuki e Shushu, sem filiação formal confirmada. Infinity descrita com 5,6 km; Jaegers Mark-7 e Space Marines presentes; Deus Irae mencionado. Master Chief participa das decisões locais. Isaac Clarke e IA Shockwave desenvolvem Slave: Aegis Form para Yuuki, integração fictícia de tecnologia e poderes de Mato, com Energia Argent. Não inferir chefia formal de Isaac ou Shockwave. Seção O Nascimento do Aegis repetida no cap. 9: comparar continuação antes de consolidar cronologia. Temas: autonomia de Yuuki, confiança, soberania e limites da autoridade. Evento histórico: exposição de intercâmbio científico e diversidade visual da Infinity. Mestre 15.9 e comando 15.2 propostos: Mato, Infinity, 7ª e 6ª unidades (externas), colaboração Isaac–Shockwave–Yuuki. Catálogo mantido em 55 referências (34 soldados, 8 médicos, 6 engenheiros, 7 técnicos), sem exclusividade dos SOL-33/34. Arquivos visuais e imagens ainda pendentes. Próximo 541–720. Originais preservados.
+
+### Arco 19 — passagem 4 (541–720/3016)
+Final cap. 9, caps. 10–12 e início 13. Confirmada repetição das seções O Nascimento do Aegis e O Xeque-Mate de Tenka nos caps. 8–9; contabilizar uma vez na cronologia, sem alterar originais. Dante e Vergil colaboram com Baluarte e unidades japonesas; divisão formal não confirmada. Nei Ookawamura identificada. Aoba Wakura, Naon Yuno, Koko Zenibako, Vila Oculta e Instituto Onmyou introduzidos. Yuuki manifesta Marca do Algoz sem ordem de capitã e declara pertencer à Baluarte; divisão não confirmada. Paralelo com Hajime sem presumir equivalência das marcas. Cooperação 6ª/7ª unidades; Tenka não tem filiação formal nem relacionamento confirmado. Temas: proteção civil, autonomia, trauma institucional, controle familiar, diplomacia. Mestre 15.10: Vila Oculta e Instituto Onmyou como entidades externas; comando 15.3: Dante/Vergil colaboradores, Yuuki vínculo declarado sem divisão. Evento histórico: memória da Vila Oculta, intercâmbio e história das marcas. Catálogo 55 referências preservado. Arquivos visuais e upload pendentes. Próximo 721–900. Originais preservados.
+
+### Arco 19 — passagem 5 (721–900/3016)
+Final cap. 13, caps. 14–16 e início 17. Vila Oculta evacuada e selada; Nexo de Ferro na Terra Oca recebe Naon, Koko e 40 residentes mencionados (inclusão das duas na contagem incerta). Aoba sob custódia na Infinity, Yuuki e oficiais 6/7 presentes. Último Bastião denominação empregada pelo Slayer; Infinity 5,6 km, Mega-Terra visível, centenas de Jaegers em manutenção segundo narrador. Ren Yamashiro comandante suprema/10ª; Bell Tsukiyono 3ª, Yakumo Ezo 5ª, Tenka Izumo 6ª, Kyouka Uzen 7ª, Varvara Pilipenko 8ª, Fubuki Azuma 9ª. Ren distingue segurança de Mato dos interesses do Instituto Onmyou; negociação aberta, integração definitiva não confirmada. Slayer reivindica autoridade na Infinity/Terra Oca e proteção 6/7; jurisdição em Mato contestada. Mestre 15.11: migração Vila Oculta–Nexo de Ferro e Infinity; comando 15.4: hierarquia externa Corpo Anti-Demônios, proteção 6/7 sem presumir subordinação definitiva. Evento: memória da Vila Oculta, acolhimento e autonomia, exposição Nexo de Ferro. Catálogo 55 referências preservado; arquivos visuais e upload pendentes. Próximo 901–1080. Originais preservados.
+
+### Arco 19 — passagem 6 (901–1080/3016)
+Final cap. 17, caps. 18–21 e início 22. Ren e capitãs 3/5/8/9 acompanham Infinity à Terra Oca; adesão formal ainda não demonstrada. Ren mantém preocupação com Mato. Presença de Ultramarines e Grey Knights confirmada; Gipsy Danger e Striker Eureka identificados. Motor Transdimensional e conexão Nexo de Ferro. Cap. 20 transição a Magano/Narukami, dois anos após Hiinatsuki (cronologia local, não intervalo global confirmado). Rokuro Enmado (16 anos), Benio, Mayura, Ryogo, Shinnosuke, Haruka, Sae, Arima Tsuchimikado, Yuto mencionado; Dormitório Seika e Doze Guardiões. Compra declarada de 12 quarteirões não equivale a soberania. Porta Fixa para Magano e presença Delta/Grey Knights; vínculo formal dos exorcistas pendente. Infinity 5,6 km no narrador, 6 km aproximados na fala de Arima. Mestre 15.12: Magano/Narukami como novo núcleo externo; comando 15.5: Arima como autoridade externa e Ren como interlocutora, sem presumir subordinação. Evento histórico: intercâmbio cultural, arquitetura dimensional e memória das comunidades. Catálogo 55 referências mantido; arquivos visuais e upload pendentes. Próximo 1081–1260. Originais preservados.
+
+### Arco 19 — passagem 7 (1081–1260/3016)
+Final cap. 22, caps. 23–27 e início 28. Divine Machine introduzida na Infinity; Rokuro Enmado assume forma Rei do Cataclismo, Benio Adashino também passa pela transformação fictícia. Energia Argent e Ressonância associadas. Seigen presente, Arima testemunha, Ryogo cuida de Sae. Traje individual Rokuro: base preta, camada branca e listras vermelhas; Benio: semelhante, detalhes violeta e prata. Registrar separadamente das 55 referências gerais, sem inventar design definitivo. Cap. 28 reafirma idade cronológica de Rokuro de 16 anos apesar da aparência adulta; não confundir aparência e maturidade. Relacionamento Rokuro/Benio declarado, seis meses segundo cap. 27, planos futuros não equivalem a casamento realizado. Rede Infinity mantém comunicação com Rokuro; divisão formal não confirmada. Temas: autonomia, consentimento informado, identidade, cotidiano escolar e contraste tecnológico. Mestre 15.13: Divine Machine como tecnologia fictícia da Infinity e conexão Magano; comando 15.6: Estrelas Gêmeas vinculadas à Baluarte sem divisão confirmada, Arima autoridade externa. Evento: história da ciência fictícia e galeria de trajes individuais. Catálogo geral 55 referências preservado. Arquivos visuais e upload pendentes. Próximo 1261–1440. Originais preservados.
+
+### Arco 19 — passagem 8 (1261–1440/3016)
+Final cap. 28, caps. 29–33 e parte 34. Yuto Ijika identificado como irmão de Benio e associado à tragédia Hiinatsuki. Rokuro busca acertar contas; analisar autonomia de Benio e responsabilidade coletiva. Cap. 31 apresenta fachada pública de fundação internacional, Bolsa de Excelência e Desenvolvimento, Estudantes de Interface e Proteção de Ativo; não tratar declarações públicas como estrutura jurídica comprovada. Mustang cedido pela fundação segundo diálogo. Cap. 32 deck de observação Infinity associado à história do casal. Cap. 33 crise de miasma Kegare em Narukami, Pontos de Dragão, reunião dos Doze Guardiões em Quioto; cap. 34 base permanente em construção em Magano, não soberania integral. Mestre 15.14: Narukami, Magano, Quioto, Infinity; comando 15.7: Arima/Doze Guardiões externos, Grey Knights presentes, divisão das Estrelas Gêmeas pendente. Autor forneceu três referências individuais que substituem esquemas interpretativos: ROK-01 armadura ativada negra/grafite com luz vermelha, capacete angular, usada normalmente em confrontos e também modo Rei do Cataclismo (Chaldea Days - _Dias Dorados✨️__.webp); BEN-01 traje branco com capuz, rosto oculto, base preta (1138636718287311678 (1).webp); ROK-02 civil preto com sobretudo branco e gola alta (927460117036223329.webp). Priorizar referências do autor para reconstrução visual; preservar divergências cromáticas do texto original. 55 gerais + 3 individuais = 58 imagens fornecidas. Evento: galeria individual, deck Infinity, memória Hiinatsuki, contraste identidade pública e institucional. Arquivos visuais e upload pendentes. Próximo 1441–1620. Originais preservados.
+
+### Arco 19 — passagem 9 (1441–1620/3016)
+Final cap. 34, caps. 35–39 e início 40. Shimon Ikaruga Guardião Vermelho; Kamui coopera com Estrelas Gêmeas sem divisão formal; Suzu retorna voluntariamente a Magano; Moro, Kumashiro e Kiyomi Kirigamine introduzidos. Kuranashi e Ame-no-Mihashira associados à crise anterior. Imperador mencionado como autoridade que autorizou Grey Knights, sem inferir hierarquia global. Ressonância Kyōmei e fechamento do primeiro Ponto de Dragão em Narukami; Yokohama novo núcleo. Segundo Slayer, instabilidade antecede descoberta de Sae; Benio declara Sae filha não biológica do casal, adoção jurídica não confirmada. Tratamento de marido/mulher pelo Slayer não comprova casamento formal. Temas: autonomia, proteção infantil, preconceito familiar e cooperação entre espécies. Mestre 15.15: Narukami, Yokohama, Magano, Infinity e núcleo familiar; comando 15.8: Imperador associado aos Grey Knights, Kamui colaborador sem divisão, exorcistas externos. Cap. 36 descreve armadura branca/vermelha de Rokuro, divergente de ROK-01; manter texto original e priorizar referência visual do autor na reconstrução. Catálogo 55 gerais + 3 individuais = 58. Evento: memória de Narukami, família e alianças. Arquivos visuais e upload pendentes. Próximo 1621–1800. Originais preservados.
+
+### Arco 19 — passagem 10 (1621–1800/3016)
+Final cap. 40, caps. 41–43 e parte 44. Moro e Yamamon retornam a Magano; Pontos de Dragão de Yokohama e Shizuoka fechados, após Narukami. Narumi Ioroi e Cordelia Kasukami identificados como Guardiões; Avatar Divino e Muralha da Terra Eterna habilidades fictícias. Cordelia relata 99,8% de purificação em Shizuoka, não taxa universal. Base avançada de Narukami mencionada; Broadsword identificado. Chijiwa e Momochi introduzidos como dupla Basara sincronizada; paralelo narrativo com Estrelas Gêmeas. Kamui recebe reconhecimento dos Guardiões, filiação permanente não confirmada. Reivindicação de autoridade de Rokuro não comprova soberania. Mestre 15.16: acrescentar Shizuoka e estados dos três Pontos de Dragão; comando 15.9: Narumi e Cordelia como autoridades externas colaboradoras, Kamui aliado sem divisão. Evento: memória das cidades, cooperação entre espécies e exposição de mitologia fictícia. Catálogo 58 referências preservado (55 gerais e ROK-01, ROK-02, BEN-01). Arquivos visuais e upload pendentes. Próximo 1801–1980. Originais preservados.
+
+### Arco 19 — passagem 11 (1801–1980/3016)
+Final cap. 44, caps. 45–48 e início 49. Kuranashi aparece e recupera Chijiwa/Momochi; Kamui associa seu plano a Nagoya. Kinasa derrotado em Kumano; Tenma Unomiya fecha Ponto de Dragão e transmite convocação de Arima. Subaru Mitejima identificada no QG da União dos Exorcistas em Quioto. Ame-no-Mihashira sustenta barreira dimensional; Arima atribui ruptura de galho a Kuranashi; Subaru identifica Sae como manifestação do galho, corroborada por análise fictícia do Slayer. Sae não é responsável pela crise. Kamui demonstra preocupação com a criança; divisão formal pendente. Slayer reconhece dilema entre estabilidade dimensional e proteção de Sae, decisão ainda aberta. Mestre 15.17: Kumano fechado, Nagoya mencionada, árvore e Sae vinculadas; comando 15.10: Arima, Subaru e Tenma como interlocutores externos, Kamui colaborador. Evento: exposição mitológica, memória familiar e cooperação institucional. Catálogo 58 referências mantido (55 gerais + ROK-01/02 e BEN-01). Arquivos visuais e upload pendentes. Próximo 1981–2160. Originais preservados.
+
+### Arco 19 — passagem 12 (1981–2160/3016)
+Final cap. 49, caps. 50–54 e início 55. Kuranashi morto segundo narrador; Sae retorna à Ame-no-Mihashira e barreira restaurada. Slayer determina concentração dos exorcistas de elite em Narukami sob logística Baluarte; não equivale a adesão voluntária ou soberania reconhecida. Kamui nomeado oficial de ligação em solo no cap. 51, divisão/patente permanente não confirmada. Mayura Otomi apoia Rokuro e Benio após duas semanas de afastamento; retomada escolar na Academia Narukami. Ilha Tsuchimikado anunciada como próximo núcleo. Temas: luto, amizade, autonomia e limites da vigilância institucional. Cap. 52 menciona 20 anos, divergindo da idade cronológica de Rokuro (16, caps. 20/28); não presumir passagem de quatro anos. Mestre 15.18: barreira restaurada, Narukami centro de concentração, Ilha Tsuchimikado anunciada; comando 15.11: Kamui oficial de ligação, União dos Exorcistas sob logística declarada, adesão definitiva pendente. Evento: memorial de Sae, apoio comunitário e retomada escolar. Issue #183 aberta para Codex conferir continuidade dos trajes ROK-01/02 e BEN-01, sem editar originais nesta revisão: https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/183. Catálogo 58 referências preservado. Arquivos visuais e upload pendentes. Próximo 2161–2340. Originais preservados.
+
+### Arco 19 — passagem 13 (2161–2340/3016)
+Final cap. 55, caps. 56–59 e parte 60. Academia Narukami: retorno ao cotidiano, perguntas dos colegas, identidade pública parcial do Slayer como especialista em segurança. Relatos escolares não equivalem a confirmação independente dos acontecimentos. Infinity: acomodações futuristas e vista panorâmica. Residência: escritórios individuais, computador de Rokuro com cinco monitores, espaço de treinamento. Operação Sorriso: pasta de receitas de Benio. Referência musical brasileira não comprova presença institucional no Brasil. Mayura funciona como elo social e agente de humor; analisar limites de privacidade e consentimento sem reproduzir detalhes íntimos. Mestre 15.19: acrescentar núcleo cotidiano, Academia, residência e acomodações Infinity; comando 15.12: nenhuma nova nomeação, preservar Kamui como oficial de ligação e Mayura como apoio pessoal, não subordinada. Evento: exposição de cotidiano, cultura, amizade e memória familiar. Idade cronológica pendente; issue #183 mantém revisão visual separada. Catálogo 58 referências preservado. Arquivos visuais e upload pendentes. Próximo 2341–2520. Originais preservados.
+
+### Arco 19 — passagem 14 (2341–2520/3016)
+Final cap. 60, caps. 61–64 e início 65. Yuto Ijika morto segundo narrador; essência transferida a Rokuro, manifestação completa do Rei do Cataclismo na Academia Narukami. Forma corporal branca com marcas e olhos carmesim, levitação demonstrada, energia em estabilização. Distinguir transformação corporal de ROK-01 (armadura ativada compatível com o modo) e ROK-02 (civil); BEN-01 preservado. Cap. 62 usa relação de irmandade ambígua entre Yuto e Rokuro, embora Yuto seja irmão de Benio; cap. 65 Kamui menciona 20 anos, divergência cronológica anterior; afirma primeira visão da forma completa, conferir manifestações anteriores. Slayer decide unilateralmente, sem consulta prévia a Arima ou Kamui; analisar autonomia e consequências sociais. Admiração escolar não implica soberania. Mestre 15.20: manifestação pública e núcleo escolar; comando 15.13: nenhuma nova patente, preservar Kamui oficial de ligação e distinguir título sobrenatural de autoridade institucional. Evento: exposição fictícia da transformação, memória de Hiinatsuki e repercussão social. Issue #183 permanece referência para revisão visual; catálogo 58 referências preservado. Arquivos visuais e upload pendentes. Próximo 2521–2700. Originais preservados.
+
+### Arco 19 — passagem 15 (2521–2700/3016)
+Final cap. 65, caps. 66–69 e parte 70. Kamui relata origem Basara das pernas de Benio. Ressonância Suprema demonstrada; noivado confirmado no cap. 67, não casamento. Anel de metal estelar e gema galáctica. Suzu, Dante, Ryogo, Arima e Doze Guardiões participam da celebração; 25 Pelicans transportam convidados. Infinity classificada pelo Slayer como transporte de classe média, não sede definitiva. Mundo Baluarte/Terra Oca: megaestrutura artificial descrita como mil vezes maior que a Terra, métrica indefinida; continentes internos, cidades, oceanos, montanhas, sol artificial, anéis de acoplagem e bilhões de habitantes segundo narrador. Cap. 70 apresenta Hajime e Nagumo separadamente, possível duplicação a conferir. Generais e herdeiros são menções narrativas, não nomeação ou sucessão formal. Cap. 66 descreve trajes preto/vermelho e preto/lilás; conferir com ROK-01 e BEN-01 na issue #183. Mestre 15.21: Terra Oca como sede e Infinity como transporte/centro móvel; comando 15.14: preservar funções confirmadas, não inferir novas patentes. Evento: celebração, arquitetura interna, infraestrutura civil e memória da Ressonância. Catálogo 58 referências preservado. Diagramas visuais e upload pendentes. Próximo 2701–2880. Originais preservados.
+
+### Arco 19 — passagens finais 16–17 (2701–3016/3016)
+Final cap.70 e caps.71–79. Arima declara aliança; Seigen, Subaru e Ryogo testemunham trajetória das Estrelas Gêmeas. Shimon e Mayura revelam relacionamento. PAPA fundada cap.75 por Rokuro e Benio; Shimon, Mayura e Kamui incorporados cap.78; liderança formal não especificada. OSCAR reúne Ultramarines, Dark Angels, Grey Knights e Adeptus Custodes; liderança pendente. Residência no Setor Residencial de Elite perto da Base Nexus, conexão Nexo-Terra Oca, arquitetura japonesa e tecnologia residencial. Setor Alpha abriga banquete. Cap.77 origem de Rokuro apresentada em diálogo ambíguo (Abe no Seimei/Cataclismo). Cap.78 novos trajes preto/vermelho e preto/lilás: conferir issue #183 sem presumir novas referências. Cap.79 anuncia God Eater. Divergências: 15 equipes declaradas versus 16 designações ALFA–PAPA; LIMA associada a Anos versus Price/Soap/Ghost anteriormente; Infinity 5,69 e 5,6 km. Mestre 15.22: Terra Oca, Nexus, Setor Alpha, residência, portal, Infinity e God Eater; comando 15.15: PAPA cinco integrantes e OSCAR, preservar demais associações com divergências explícitas. Evento: celebração, arquitetura residencial, aliança e fundação PAPA. 58 referências preservadas. Arco 19 concluído 3016/3016, 19/25 arcos (76%). Diagramas visuais e upload pendentes. Originais preservados nesta atualização.

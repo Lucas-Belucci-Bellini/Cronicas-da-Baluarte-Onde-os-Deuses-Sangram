@@ -1,0 +1,44 @@
+import type { extrairAtlas } from './atlas-dados.ts';
+type Graph = ReturnType<typeof extrairAtlas>[number];
+export async function montarAtlas(root: HTMLElement, base: string) {
+  const r=await fetch(base+'dados/atlas.json');
+  if(!r.ok) throw new Error('Atlas indisponível');
+  const graphs=await r.json() as Graph[];
+  if(!root.isConnected) return;
+  root.innerHTML='<h1>Atlas da Baluarte</h1><p>Arquivo cumulativo em revisão. Contém spoilers. As conexões representam relações narrativas, não necessariamente comando.</p><div class="atlas-controls"><select aria-label="Diagrama"><option value="0">Atlas institucional</option><option value="1">Organograma das equipes</option></select><input type="search" aria-label="Pesquisar nós" placeholder="Pesquisar personagem ou organização"><button class="botao" data-zoom="-1">−</button><button class="botao" data-zoom="1">+</button><button class="botao" data-reset>Restaurar</button><button class="botao" data-full>Tela cheia</button></div><p data-count role="status"></p><div class="atlas-layout"><div class="atlas-list" aria-label="Nós do diagrama"></div><div><div class="atlas-canvas" tabindex="0" aria-label="Diagrama: use a rolagem para navegar"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Relações do nó selecionado"></svg></div><div data-detail aria-live="polite"></div></div></div><p>Seta: relação dirigida na fonte. Linha simples: associação. Linha pontilhada: proposta. Consulte o planejamento para contexto e referências.</p>';
+  const q=<T extends Element>(s:string)=>root.querySelector<T>(s)!;
+  const select=q<HTMLSelectElement>('select'),search=q<HTMLInputElement>('input'),list=q<HTMLElement>('.atlas-list'),svg=q<SVGSVGElement>('svg'),detail=q<HTMLElement>('[data-detail]'),canvas=q<HTMLElement>('.atlas-canvas');
+  let selected='',zoom=1;
+  const graph=()=>graphs[Number(select.value)];
+  const normalize=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const el=(tag:string,attrs:Record<string,string>)=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n;};
+  function draw(){
+    const g=graph(), center=g.nodes.find(n=>n.id===selected)??g.nodes[0]; if(!center)return;
+    selected=center.id;
+    const edges=g.edges.filter(e=>e.a===selected||e.b===selected);
+    const ids=[...new Set(edges.map(e=>e.a===selected?e.b:e.a))].filter(id=>id!==selected);
+    const h=Math.max(380,ids.length*76+40),w=880;
+    svg.replaceChildren();svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.style.width=(w*zoom)+'px';svg.style.height=(h*zoom)+'px';
+    const labels=new Map(g.nodes.map(n=>[n.id,n.nome]));
+    const pos=new Map(ids.map((id,i)=>[id,48+i*76]));
+    for(const e of edges){const id=e.a===selected?e.b:e.a;const y=pos.get(id);if(y===undefined)continue;const line=el('path',{d:'M 330 '+h/2+' C 410 '+h/2+' 410 '+y+' 510 '+y,fill:'none',stroke:'currentColor','stroke-opacity':'.55','stroke-dasharray':e.tipo==='-.->'?'4 5':'none'});svg.append(line);}
+    function box(id:string,x:number,y:number,width:number){
+      const group=el('g',{tabindex:'0',role:'button','aria-label':labels.get(id)??id,style:'cursor:pointer'});
+      group.append(el('rect',{x:String(x),y:String(y-28),width:String(width),height:'56',rx:'8',fill:'var(--atlas-node, #252b35)',stroke:'#b68c47'}));
+      const t=el('text',{x:String(x+12),y:String(y-8),fill:'#fff','font-size':'13'});
+      const words=(labels.get(id)??id).split(' ');let lines=[''];for(const word of words){if((lines[lines.length-1]+' '+word).length>43)lines.push(word);else lines[lines.length-1]+=(lines[lines.length-1]?' ':'')+word;}
+      lines.slice(0,3).forEach((line,i)=>{const span=el('tspan',{x:String(x+12),dy:i?'15':'0'});span.textContent=line+(i===2&&lines.length>3?'…':'');t.append(span);});group.append(t);
+      group.addEventListener('click',()=>choose(id));group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(id);}});svg.append(group);
+    }
+    box(selected,10,h/2,320);ids.forEach(id=>box(id,510,pos.get(id)!,360));
+    detail.replaceChildren();const title=document.createElement('h2');title.textContent=center.nome;detail.append(title);
+    const ul=document.createElement('ul');for(const e of edges){const li=document.createElement('li');li.textContent=(labels.get(e.a)??e.a)+' '+e.tipo+' '+(labels.get(e.b)??e.b);ul.append(li);}detail.append(ul);
+  }
+  function choose(id:string){selected=id;draw();renderList();}
+  function renderList(){const g=graph(),term=normalize(search.value);const found=g.nodes.filter(n=>normalize(n.nome+' '+n.id).includes(term));list.replaceChildren();for(const n of found){const b=document.createElement('button');b.type='button';b.textContent=n.nome;b.setAttribute('aria-pressed',String(n.id===selected));b.onclick=()=>choose(n.id);list.append(b);}q('[data-count]').textContent=found.length+' de '+g.nodes.length+' nós · '+g.edges.length+' relações';}
+  select.onchange=()=>{selected='';search.value='';zoom=1;draw();renderList();};search.oninput=renderList;
+  root.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach(b=>b.onclick=()=>{zoom=Math.max(.35,Math.min(2.5,zoom+Number(b.dataset.zoom)*.2));draw();});
+  q<HTMLButtonElement>('[data-reset]').onclick=()=>{selected='';zoom=1;search.value='';canvas.scrollTo(0,0);draw();renderList();};
+  q<HTMLButtonElement>('[data-full]').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen();}catch{q('[data-count]').textContent='Tela cheia indisponível neste navegador.';}};
+  draw();renderList();
+}

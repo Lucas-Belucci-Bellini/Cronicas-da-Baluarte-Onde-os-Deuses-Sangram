@@ -1,3 +1,4 @@
+import { montarAtlas } from './atlas.ts';
 import DOMPurify from 'dompurify';
 import { marked } from 'marked';
 import { contarOcorrencias, contarPalavras as contarPalavrasWasm } from './contador.ts';
@@ -410,7 +411,7 @@ function capa(h: HistoriaC, tamanho: 'p' | 'g' = 'p') {
 
 // ============================================================ moldura geral
 
-function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade' | 'app' | 'arsenal' | '' = '') {
+function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade' | 'app' | 'arsenal' | 'atlas' | '' = '') {
   document.body.classList.remove('modo-leitura');
   app.innerHTML = `
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -419,6 +420,7 @@ function moldura(conteudo: string, ativo: 'biblioteca' | 'busca' | 'integridade'
       <nav class="nav-principal" aria-label="Principal">
         <a href="#/" ${ativo === 'biblioteca' ? 'aria-current="page"' : ''}>Biblioteca</a>
         <a href="#/busca" ${ativo === 'busca' ? 'aria-current="page"' : ''}>${icone('busca')}<span>Buscar</span></a>
+        <a href="#/atlas" ${ativo === 'atlas' ? 'aria-current="page"' : ''}>${icone('lista')}<span>Atlas</span></a>
         <a href="#/arsenal" ${ativo === 'arsenal' ? 'aria-current="page"' : ''}>${icone('arsenal')}<span>Arsenal</span></a>
         <a href="#/app" ${ativo === 'app' ? 'aria-current="page"' : ''} class="${modoApp() ? 'so-leitor' : ''}">${icone('celular')}<span>App</span></a>
       </nav>
@@ -1185,6 +1187,10 @@ async function rotear() {
         break;
       case 'app':
         paginaApp();
+        break;
+      case 'atlas':
+        moldura('<div class="pagina atlas" id="atlas-root"></div>', 'atlas');
+        await montarAtlas(app.querySelector<HTMLElement>('#atlas-root')!, BASE);
         break;
       case 'arsenal':
         await paginaArsenal(params.get('s') ?? '', params.get('i') ?? '');
