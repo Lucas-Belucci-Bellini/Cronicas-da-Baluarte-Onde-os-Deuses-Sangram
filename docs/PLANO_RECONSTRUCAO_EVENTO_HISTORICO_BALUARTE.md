@@ -4067,3 +4067,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 47 — A irmã da Koneko:** 3.327 palavras (16,64 min). Removido um subtítulo duplicado e vazio. Mantidas a escolha de Koneko sobre senjutsu, a responsabilidade de Azazel, o aviso de Jin-Woo e a terceira conversa de Sirzechs com Slayer sobre a travessia.
 - **Estrutura:** 90 títulos e 90 marcadores finais preservados; os arquivos narrativos dos arcos 1–25 não foram alterados. As durações são estimativas por divisão em 200 palavras/minuto, com marcação Markdown incluída.
 - **Diagramas cumulativos:** mestre v15.42 e comando v14.45, sem transformar visita, acolhimento ou treino em subordinação. Próximo lote: capítulos 48–50.
+
+
+### Passagem 29 — jovens demônios, festa e Balance Breaker, capítulos 48–50 (16/12/2026)
+
+- **Capítulo 48 — Os jovens demônios:** 3.348 palavras estimadas (16,74 min a 200 palavras/min). A fala de Sona distingue o mês de escuta em Kuoh da perda de sinal após a partida da Infinity. A presença discreta de Ghost na reunião foi combinada com Rias depois da cobrança pelas fotos da BRAVO; ele observa Diodora sem agir por conta própria.
+- **Capítulo 49 — A festa:** 3.424 palavras (17,12 min). O canal da festa é aberto por Soap para a tripulação em serviço, enquanto Price permanece no salão. Issei e Rias veem Koneko seguir o gato para a floresta e vão atrás dela, preparando a chegada dos dois no capítulo seguinte.
+- **Capítulo 50 — Balance Breaker:** 3.260 palavras (16,30 min). Mantidos o encontro de Koneko e Kuroka, a transformação de Issei, a decisão de Koneko sobre perseguir a irmã e o aviso da presença de Odin e Zeus. A demonstração aos conselheiros é previamente combinada: caças sem armamento ativo sobre o platô desocupado, guardas avisados e área reservada para os visitantes.
+- **Continuidade:** a autonomia de Koneko permanece central; Rias conhece a observação de segurança de Ghost. A apresentação não altera a promessa de Slayer de evitar surpresas militares aos moradores. 90 títulos e 90 marcadores de fim preservados; arcos 1–25 não alterados.
+- **Diagramas cumulativos:** mestre v15.43 e comando v14.46. Próximo lote: capítulos 51–53; a passagem 29 conclui a primeira metade dos 90 capítulos do Arco 26.
