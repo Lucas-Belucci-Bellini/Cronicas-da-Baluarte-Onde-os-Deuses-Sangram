@@ -82,11 +82,8 @@ public class MainActivity extends Activity {
         });
         web.setDownloadListener((url, ua, disp, tipo, tamanho) -> abrirFora(Uri.parse(url)));
 
-        if (salvo != null) {
-            // A v2 podia restaurar o leitor temporario. Priorizamos a pagina inicial
-            // normal para nao levar novamente o usuario direto ao capitulo 1.
-            web.loadUrl(enderecoInicial(getIntent()));
-        } else web.loadUrl(enderecoInicial(getIntent()));
+        // Sempre inicia pela biblioteca; nao restaura a pagina simplificada da v2.
+        web.loadUrl(enderecoInicial(getIntent()));
 
         verificarVersaoNova();
     }
