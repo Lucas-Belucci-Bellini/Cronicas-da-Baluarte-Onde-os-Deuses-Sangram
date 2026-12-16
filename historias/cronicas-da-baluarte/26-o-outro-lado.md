@@ -1524,6 +1524,92 @@ Ninguém achou estranho.
 
 Ninguém, menos uma pessoa.
 
+### O que fica de fora
+
+Naquela semana, a mãe do Issei encontrou Rias na cozinha, diante de uma xícara que já tinha esfriado.
+
+— Você não gostou do chá?
+
+— Gostei, sim. Desculpe.
+
+— Não precisa pedir desculpa por causa de chá.
+
+Ela abriu a geladeira, conferiu o que havia dentro e perguntou se Rias tinha alguma preferência para o jantar. Rias demorou a responder. Estava acostumada a decidir coisas muito mais complicadas. Naquela cozinha, porém, a pergunta não exigia nenhuma decisão importante.
+
+— O que a senhora quiser fazer.
+
+— Então amanhã você escolhe.
+
+A mãe do Issei voltou a cuidar do jantar. Rias ficou observando a maneira como ela separava os pratos, contando os lugares à mesa sem precisar pensar muito.
+
+Havia algo naquela rotina que não combinava com a inquietação dos últimos dias. A casa dos Hyoudou tinha uma história que Rias conhecia aos poucos: os objetos guardados por costume, as pequenas discussões sobre compras, as fotografias que ninguém se lembrava de tirar da estante. Cada pessoa deixava alguma coisa de si nos cômodos.
+
+A outra casa, em comparação, permanecia uma pergunta.
+
+Mas talvez fosse injusto pensar nela apenas dessa maneira.
+
+— A senhora já teve vizinhos que vieram de muito longe?
+
+— Já. Por quê?
+
+— Estou pensando nos alunos novos.
+
+— Ah, os do intercâmbio. O Issei comentou. Devem estar com saudade de casa.
+
+Rias baixou os olhos para a xícara.
+
+Saudade. Era uma possibilidade que ainda não tinha considerado. Pensara em origens, intenções e explicações impossíveis. Não tinha pensado em alguém sentindo falta da própria mesa de jantar.
+
+— E se eles não quiserem falar sobre o lugar de onde vieram?
+
+— Então não querem. Às vezes demora até a gente conseguir contar certas coisas.
+
+A resposta não resolveu nenhuma das dúvidas de Rias. Mudou, porém, o peso de uma delas.
+
+Mais tarde, na escola, ela encontrou Akeno organizando os papéis do clube. Havia uma solicitação de um professor, duas atividades atrasadas e uma lista de materiais que precisavam ser substituídos.
+
+— Você está distante ultimamente — disse Akeno.
+
+Rias puxou uma cadeira.
+
+— Estou tentando entender uma coisa.
+
+— Uma coisa que você pode dividir comigo?
+
+— Ainda não sei como explicar.
+
+Akeno deixou a caneta sobre a mesa.
+
+— Não precisa começar pela explicação. Pode começar pelo que está sentindo.
+
+Rias olhou para os papéis. Durante muito tempo, tinha acreditado que liderar significava chegar às conversas com uma resposta pronta. Era mais fácil apresentar uma conclusão do que admitir que não sabia o que fazer.
+
+— Eu não gosto de não entender o que acontece na minha própria escola.
+
+— Isso eu já sabia.
+
+— E não gosto da possibilidade de estar sendo injusta com alguém.
+
+Akeno esperou.
+
+— As duas coisas podem ser verdade ao mesmo tempo — disse ela, finalmente. — Você pode estar preocupada e ainda assim não ter razão sobre tudo.
+
+Rias assentiu, embora a resposta não fosse confortável.
+
+As duas terminaram de organizar os documentos. Akeno separou as atividades por data, e Rias escreveu uma resposta para o professor. Por alguns minutos, voltaram a ser apenas duas estudantes cuidando de um clube.
+
+Quando terminaram, Rias percebeu que tinha conseguido pensar em outra coisa sem que o mistério desaparecesse. Talvez fosse possível continuar vivendo enquanto procurava respostas.
+
+Antes de sair, Akeno perguntou:
+
+— Amanhã você vem tomar chá?
+
+— Venho.
+
+— Então está combinado.
+
+Rias guardou os papéis. Não contou tudo naquela tarde. Mas decidiu que, quando finalmente falasse, não tentaria fingir que tinha certeza de algo que ainda não compreendia.
+
 ### A luz
 
 No décimo dia, perto das seis da tarde, a Rias estava sentada no sofá de couro da sala do clube, com uma pilha de papel no colo que ela não estava lendo.
