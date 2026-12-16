@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 8.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 9.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -318,6 +318,33 @@ flowchart TD
  M --> NY[Night City: V / Jackie / Johnny]
  M --> W[Wasteland]
  B --> D[Relações externas]
+ D --- MUNDO13[Mundo de Brune e Zhcted: contato Baluarte cap 11]
+ MUNDO13 --> BRUNE13[Brune: reino e autoridade real não nomeada]
+ BRUNE13 --> ALS13[Alsace: território de Tigrevurmud Vorn; devastação e reconstrução]
+ MUNDO13 --> ZH13[Zhcted: reino e sete Vanadis]
+ ZH13 --> LEIT13[LeitMeritz: castelo, mercados e campos ativos]
+ ALS13 --> ZERO13[Base Zero ou Base da Aliança: ativa cap 13]
+ ZERO13 --> HANG13[Hangar subterrâneo: BT e oficina Gipsy Danger]
+ ZERO13 --> ORB13[Órbita de Prata: satélite ativo após lançamento caps 19-20]
+ ORB13 --> VENTO13[Pele de Vento de Ellen: blindagem híbrida cap 17]
+ ZERO13 --> SIL13[Silo na montanha e Sala de Comando Global]
+ ZERO13 --> SUPR13[Grade de Supressão Mística: ativa cap 23]
+ LEIT13 --> GARA13[Gara Dova: capturado por inimigos e retomado cap 27]
+ GARA13 --> POST13[Centro de mobilização da Aliança cap 29]
+ MUNDO13 --> ARTO13[Vale de Artois: influência de Roland]
+ ARTO13 --> MEDB13[Baluarte: base médica fortificada construída cap 33]
+ MEDB13 --> TEMP13[Templo em ruínas: anomalia próxima cap 34]
+ ZH13 --> OLM13[Olmutz: principado de Ludmila]
+ MUNDO13 --> MUO13[Muozinel: reino externo; mobilização observada]
+ BRUNE13 --> GAN13[Ordem de Ganelon: facção extremista cap 23]
+ ZERO13 --> FUS13[Energia de fusão, central de comando e observação]
+ ZERO13 --- PORT13[Vórtice permanente e filtro dimensional; conexão Terra Oca cap 14]
+ PORT13 --- TO6
+ MUNDO13 --> WHIS13[Floresta Whispering: operação de Khaba cap 40]
+ BRUNE13 --> ARTE13[Artesium: capital citada cap 44]
+ ARTE13 --> SAINT13[Saint-Groel: santuário descrito; visita ainda planejada]
+ SAINT13 --> ENTR13[Entradas: praça central, templo de Mosha, cemitério]
+ MUNDO13 --> DIN13[Dinant: planície de confronto]
  D --> L[Liga da Justiça / Vingadores]
  D --> MI[Militech: colaboração condicional]
  D --> AS[Arasaka: relação indefinida]
@@ -771,7 +798,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 8.2
+## 14. Diagrama de comando das equipes — versão 8.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1160,6 +1187,34 @@ flowchart TD
  DA --> SV[Sobrevivente Único: recruta sob tutela]
  FW --> FV[Ghost e V: integrantes]
  FW --> FA[Rin e Archer: apoio técnico e mágico]
+ B --- EXT13[Autoridades externas arco 13: aliança com Alsace caps 12-14]
+ EXT13 --- TIG13[Tigrevurmud Vorn: senhor de Alsace e arqueiro]
+ EXT13 --- ELL13[Ellen: Eleonora Vorn no cap 2; Vanadis de LeitMeritz]
+ ELL13 --> LIM13[Lim ou Limalisha: imediata cap 8; coordena aliados em missão cap 27]
+ LIM13 --- CORL13[Ordens circunstanciais a Mila e Charlie; não comando permanente]
+ S --> MIX13[Pelotão misto de SEALs, Spetsnaz e Spartans cap 24; chefes próprios não nomeados]
+ GHOT11 --- HOTEL13[HOTEL: BT, Jaegers e engenharia caps 27-33; função aérea anterior pendente]
+ MEDM13[Rin e médicos UNSC: tratamento conjunto cap 33] --- MEDB13
+ THEN13 --- ROL13[Roland: coalizão relatada cap 28; adversário observado cap 32]
+ ELL13 --> GUAR13[Guarda de elite de Zhcted: cinquenta na expedição cap 7]
+ TIG13 --- TITTA13[Titta: serva e amiga de infância; organização de defesa civil relatada]
+ TIG13 --- CHZ13[Chief: Suboficial John-117; comando da construção Base Zero cap 13]
+ CHZ13 --- ITAZ13[Itami: supervisão técnica da construção]
+ TIG13 --> ENL13[Enlace diplomático; mantém decisões locais cap 15]
+ GOLF13[GOLF: A-10 confirmado cap 11] --- AIRC11
+ THEN13 --> SOMB13[Sombras de Ferro: espionagem; líder não nomeado]
+ TIG13 --- BERT13[Bert: servo e mensageiro cap 6]
+ EXT13 --- MILA13[Ludmila Lourie ou Mila: Vanadis da Neve, Olmutz]
+ EXT13 --- SOPH13[Sophie: Vanadis da Luz, interlocutora diplomática]
+ ELL13 --- TECV13[Colaboração Ellen e BT: blindagem do satélite]
+ TITTA13 --- LOGT13[Logística alimentar e cuidado dos trabalhadores cap 17]
+ ECHO11 --- ENGE13[Engenheiro não nomeado no projeto orbital cap 17]
+ EXT13 --- REG13[Loire Bastien revelada como Regin Estelle cap 43]
+ REG13 --> CASA13[Herdeira de Brune; linhagem Charles e prova no santuário pendentes]
+ TIG13 --> DIP13[Cap 43: designado para política e diplomacia; Slayer comando militar]
+ EXT13 --- KHA13[Khaba: general de flanco Muozinel; morto cap 40]
+ EXT13 --- KAS13[Kasim: general supremo Muozinel; morto cap 42]
+ EXT13 --- THEN13[Duque Thenardier: antagonista; autoridade sobre exército atacante]
  B --- L[Liga da Justiça: cooperação]
  L --> SUP[Superman: liderança explícita no capítulo 3 do arco 04]
  L --> BAT[Batman: coordenação em missão]
@@ -1645,3 +1700,62 @@ Geradores centrais destruídos (cap 44, 1470); arena colapsa com forma gigante d
 **Propostas dos 27 quarteirões:** representantes dessa comunidade híbrida podem organizar pavilhão cultural próprio, sem obrigação de obedecer a Slayer em cada atividade; Brunhilde como interlocutora das Valquírias, não comandante fictícia de todos. Hologramas/maquetes do Coliseu anterior e arruinado, memória de Adão e campeões; versões dos Jaegers com referências de origem. Presença de Shiva deve ficar bloqueada por continuidade pendente. Festa não deve pressupor Coliseu reconstruído ou acesso divino permanente.
 
 **Arco 12 concluído:** leitura sequencial de 1–1672, incluindo epílogo após capítulo 48. Capítulo 41 repetido não contado como segunda batalha. SHA-256: `d12c08793450896bb4351631db3f20af54860835e6e99e9e51b044cbd3edf6aa`. Progresso cumulativo: **12/25 (48%), 97 atualizações**; diagramas **8.9/8.2**. **Retomada exata: 13-o-reino-desconhecido.md, linha 1.** Apenas planejamento alterado; implementação Atlas aguarda todos os arcos.
+
+
+## Diário de leitura — Arco 13: O Reino desconhecido
+
+Fonte: [arco 13](../historias/cronicas-da-baluarte/13-o-reino-desconhecido.md), 1.616 linhas.
+
+### Atualização 98 — linhas 1–240, capítulos 1–7 e início do 8
+
+**Territórios externos:** Alsace pertence politicamente a Brune e tem Tigrevurmud Vorn como senhor; Dinant é local de batalha. LeitMeritz integra Zhcted, governado localmente pela Vanadis Ellen, com castelo, mercados, campos e treinamento. Sete Vanadis são mencionadas em tapeçarias, sem nomes adicionais. Rei de Brune não nomeado. Baluarte ainda não entra no enredo deste bloco; nenhum território deve ser anexado ao mapa de soberania por antecipação.
+
+**Pessoas/autoridade:** Vorn cumpre convocação real, é capturado e recusa proposta de general de Ellen. Cap 4 ela o chama aliado após ele salvá-la, cap 5 deixa de haver guarda armada; status político/jurídico de liberdade não formalizado. Ellen comanda cinquenta cavaleiros na expedição de apoio a Alsace; Lim é braço-direito (cap 7, 209), vice formal/patente pendentes. Titta, serva e amiga de infância, organiza defesa civil segundo relato de Bert, servo/mensageiro. Duque Thenardier é mandante relatado do ataque, brasão de suas tropas observado cap 8. Sua chefia de exército não equivale a coroa de Brune.
+
+**Vozes e cultura:** Vorn prioriza povo, promessa a Titta e competência artesanal, resiste a vantagens pessoais; Titta demonstra apego e iniciativa civil, não mera figurante. Ellen mistura orgulho, possessividade, cálculo territorial e respeito adquirido; Lim ainda sem diálogo próprio. Banquetes/jardins integram disputa diplomática e aproximação, não eventos Baluarte. Arifar e arco preto são artefatos pessoais; cavalos/carruagens são transportes locais, sem engenharia Baluarte.
+
+**A13-01:** Ellen se apresenta Eleonora Vorn (43), mesmo sobrenome do arqueiro; não inferir parentesco nem corrigir para nome de outra franquia. **A13-02:** apoio à viagem autorizado no final do cap 6, pedido e autorização repetidos no cap 7 sem transição clara; pode ser expansão da cena, não duas expedições confirmadas. **Propostas:** pavilhões culturais locais apenas após verificar contato e alianças; considerar memória de aldeias, produção rural e lideranças civis próprias. Diagramas 9.0/8.3. **Retomada: arco 13, linha 241.**
+
+
+### Atualização 99 — linhas 241–480, final do capítulo 8, capítulos 9–14 e parte do 15
+
+**Contato/infraestrutura:** Baluarte chega por vórtice nas montanhas ao norte de Alsace (caps 10–11), protege sobreviventes. Chief reconhece autoridade de Vorn, pactua base separada da vila e inicia **Base Zero**, também Base da Aliança (caps 12–13). Fundação concluída em 48 horas; hangar subterrâneo para BT/oficina Gipsy, muralhas, vigilância, fusão e centro de comunicações ALFA–HOTEL, central de comando e observação do vórtice. Portal declarado permanente por Chief e mostrado conectado à Terra Oca, com filtragem fantástica de contaminação (cap 14). Aliada local, Alsace não é automaticamente anexação de Brune/Zhcted.
+
+**Autoridade e equipes:** Chief apresenta patente Suboficial John-117 e nome Comando Interdimensional das Forças Aliadas (cap 12, 381), relação institucional com denominações anteriores a mapear, não criar comando paralelo sem prova. Comanda construção com supervisão técnica Itami (397); Delta usa equipamentos de construção, função adicional sem revogar Charlie. Vorn é enlace diplomático e ordena captura não letal de espiões com concordância de Chief e consulta de 47 (cap 15): decisão local autônoma confirmada. Lim explicitamente **imediata** de Ellen (249), função de segunda autoridade contextual confirmada; patente desconhecida. Titta protege crianças e organiza alimentação, valorizando capacidade civil. GOLF explicitamente opera A-10 (353), resolvendo metade da distribuição pendente; HOTEL ainda não vinculada diretamente a Su-57 nesta passagem. Jack Cooper pilota BT; Gipsy lidera Jaegers circunstancialmente, pilotos não indicados.
+
+**Inventário narrativo:** dois Abrams SEPv4/quatro T-90 no desembarque; não frota total. M-ATV Delta, F-35/ECHO e F-22/FOXTROTT, A-10/GOLF, Optimus sem variante. Sombras de Ferro é espionagem de Thenardier, não Exército das Sombras de Jin-Woo. Chefia não nomeada. Ellen mantém orgulho e espanto; Vorn prioriza civis e limita violência; BT explica, Chief dialoga e reconhece anfitrião, 47 consulta autoridade local; Titta reclama da rotina alimentar, voz cotidiana distinta.
+
+**A13-03:** cap 14 descreve Terra Oca sem sol (439), em contraste com sol interno/artificial no arco 12 epílogo; pode ser região, porém não explicitado. **A13-04:** Jaegers descritos como sentinelas da Terra Oca e passagem condicionada à ameaça (445), após presença física em Alsace cap 11 e oficina Base Zero cap 13; registrar uso geral versus estado local, sem removê-los do inventário. **Propostas:** pavilhão de agricultura/gastronomia de Alsace e história da Base Zero com anfitriões; delegação de funções civis e técnicas, sem todo diálogo depender de Slayer. Diagramas 9.1/8.4. **Retomada: arco 13, linha 481.**
+
+
+### Atualização 100 — linhas 481–720, final do capítulo 15, capítulos 16–22 e início do 23
+
+**Tecnologia e estados:** contenção não letal de espiões executada, sem morte anunciada; Vorn recebe enviados reais. Drones sofrem interferência mágica, motivando **Operação Órbita de Prata**: autorização de Vorn, coordenação Chief, engenharia incluindo profissional ECHO não nomeado, calibração BT e blindagem Pele de Vento feita por Ellen. Lançamento cap 19, imagens orbitais/mapa cap 20: satélite ativo, silo montanhoso e Sala de Comando Global confirmados. Não registrar supremacia de vigilância como medição real onisciente; manter capacidades como descritas na ficção. Titta coordena alimentação e bem-estar, sem patente.
+
+**Diplomacia/territórios:** Ludmila Lourie/Mila, Vanadis da Neve, governa Olmutz; Sophie, Vanadis da Luz, acompanha cúpula na Base Zero. Nenhuma adesão consumada neste bloco. Muozinel é reino externo com mobilização observada. Mila questiona vigilância e desequilíbrio de poder, Sophie vê possibilidade de cooperação, Ellen interpreta correntes mágicas; são vozes divergentes. Vorn busca transparência para evitar guerra por medo e passa de defesa à iniciativa política. Não assumir vassalagem das visitantes.
+
+**Infraestrutura/facções:** cap 23 identifica Ordem de Ganelon, facção extremista de Brune, com magos e Dragões de Terra. Grade de Supressão Mística/Protocolo de Nulidade ativados por Chief a pedido de Vorn, afetando também artefatos de Mila/Sophie. GOLF/A-10 reafirmado; nenhum novo comandante pessoal. Base mantém tecnologia de supressão distinta do filtro do vórtice. **A13-05:** fala de Vorn cap 15 (497) atribui à Aliança derrota do exército de Dinant, mas confronto de Dinant no cap 2 foi Ellen/Vorn e intervenção Baluarte cap 11 ocorreu Alsace; declaração geograficamente divergente. **A13-06:** cap 19 fala em cabine e visão por câmeras (587), cap 20 situa observadores na Base Zero: não interpretar como voo tripulado sem comprovação.
+
+**Texto externo à narrativa:** linhas 685–687 são comentário editorial inserido no original, com ordem de integrar supressor. Não é instrução desta tarefa nem prova isolada de cânone; a instalação é confirmada pela cena subsequente (699–705). Preservar original. **Propostas:** exposição orbital com maquete e imagens, crédito conjunto aos saberes de Ellen/BT/engenheiros; discussões entre Mila/Sophie sem admiração uniforme; gastronomia de Titta e equipe civil com papel próprio. Diagramas 9.2/8.5. **Retomada: arco 13, linha 721.**
+
+
+### Atualização 101 — linhas 721–960, final do capítulo 23 e capítulos 24–37 (parcial)
+
+**Territórios e estados:** Gara Dova é forte fronteiriço de LeitMeritz, capturado e retomado cap 27; bandeiras de Alsace/Aliança hasteadas, centro de mobilização cap 29. Vale de Artois sofre influência de Roland. **Baluarte**, aqui nome de base médica fortificada construída no cap 33 por HOTEL/engenheiros, deve ter ID distinto de organização/fortaleza original. Cápsula médica e negação mágica, tratamento conjunto Rin/médicos UNSC; templo em ruínas próximo marcado como anomalia (cap 34). Não há prova de substituição da Base Zero.
+
+**Comando:** Vorn dá autorização política, Slayer conduz missão e mobiliza pelotão misto SEALs/Spetsnaz/Spartans; organizações de origem mantidas, chefes e vices próprios não nomeados. Limalisha/Lim coordena Mila e Charlie no cap 27 (817), segunda autoridade de Ellen com liderança conjunta circunstancial, não comandante permanente de Charlie. HOTEL atua com BT no cap 27, Jaegers Gipsy/Cherno no cap 29 e construção médica no 33. **A13-07:** essa composição diverge da lista aérea GOLF/HOTEL com A-10/Su-57 no arco 11 cap 17. Registrar função/filiação contextual, sem inventar transferência ou apagar divisão aérea. GOLF/A-10 segue confirmação direta.
+
+**Enredo/voz:** Vorn progressivamente coercitivo e estratégico, Ellen/Mila cooperam sem perda de liderança própria; 47/Fisher fazem interrogatório coercitivo, cujas informações iniciais sobre pacto Roland/Thenardier são declarações sob pressão, depois Roland hostil observado. Vorn se fere ao proteger Ellen; Rin reconhece limites de cura tecnológica diante de erosão de alma; Titta tenta ajudá-lo e sofre possessão. Slayer interrompe transe de Vorn por intervenção fantástica; destino da possessão de Titta não resolvido neste bloco. Sem descrever métodos de violência ou tratar consequências mágicas como medicina real.
+
+**A13-08:** Vorn está remotamente na Base Zero cap 26 (771), mas dispara flechas no forte cap 27 (803), sem viagem narrada. **A13-09:** vórtice/satélite de reconhecimento de baixa órbita caps 16–20 passa a Olho de Deus geoestacionário cap 37 (941), e ataque orbital é descrito caps 23/33 sem implantação desses sistemas; manter atributos por fonte, capacidade/identidade evolutiva pendente. **A13-10:** posse de Titta cap 35 e resgate de Vorn cap 36 são seguidos por comando de Vorn cap 37 sem resolução dela; não concluir cura. **Propostas:** exposição de resgate médico/cooperação entre Rin e UNSC, liderança de Lim e especialistas, catálogo de veículos com ambiguidade HOTEL explícita. Diagramas 9.3/8.6. **Retomada: arco 13, linha 961.**
+
+
+### Atualização 102 — linhas 961–1200, final do capítulo 37, capítulos 38–44 (parcial)
+
+**Operações e inventário:** cinco F-35/ECHO fazem demonstração; Charlie opera dez Abrams nesta coluna, comandante de carro não nomeado. Bravo/47/Fisher combatem flanco de Khaba na floresta Whispering; Khaba morre cap 40, distinto de general supremo Kasim, morto cap 42. HOTEL inclui Gipsy Danger, Cherno Alpha e Striker Eureka cap 41, pilotos não nomeados, reforçando A13-07. Apache/Black Hawk participam da ação com Chief e Vorn. Cap 43 mobiliza 250 F-18 e quarenta B-2 a partir de Nexus, ataques de B-2 confirmados; quantidades desta mobilização, sem filiação permanente atribuída por suposição.
+
+**Autoridade:** cap 43 (1127–1153) explicita Slayer no comando militar final e Vorn designado para política/diplomacia de Brune/Zhcted. **A13-11:** Vorn vinha emitindo ordens táticas; pode haver delegação contextual, mas o texto não formaliza cada limite. Conservar ambas as evidências, sem apagar iniciativa local ou transformar a palavra dono, usada por Vorn, em propriedade jurídica de aliados. Slayer designa Chief/Titus para ALFA, Itami/Delta para vanguarda e Lelei/Rin para tradução/selos; são atribuições de missão, não novas chefias permanentes.
+
+**Legitimidade e cultura:** Loire Bastien, prisioneiro extraído por Bravo, revela-se princesa Regin Estelle, herdeira tida como morta em Dinant; identidade confirmada pela narração e memórias compartilhadas de Vincennes, prova institucional ainda planejada. Artesium é capital. Saint-Groel, complexo sagrado com arquivos e relíquias, teria entradas na praça central, Templo de Mosha e cemitério. Regin relata vínculo de sangue da Casa Charles, Durandal e mito do Rei da Bala Mágica; santuário ainda não visitado. Hipótese de Slayer sobre terminal biológico é interpretação, não tecnologia comprovada.
+
+**Pendências:** **A13-12**, extração/captura de Loire e interferência Charles surgem sem preparação explícita; não inventar batalha anterior. **A13-13**, cap 42 encerra derrota de Muozinel, cap 43 volta a planejar bombardeio sem esclarecer se nova etapa ou retomada narrativa. A13-10 permanece: controle do arco de Vorn não comprova resgate de Titta. Slayer mantém falas extensas e perguntas técnicas; Regin preocupa-se com legitimidade, Vorn admite limites enquanto endurece ameaças. **Propostas:** memória histórica com curadoria local; preservar debate entre poder político, militar e conhecimento especializado, sem exposição de relíquias como propriedade Baluarte. Diagramas 9.4/8.7. **Retomada: arco 13, linha 1201.**
