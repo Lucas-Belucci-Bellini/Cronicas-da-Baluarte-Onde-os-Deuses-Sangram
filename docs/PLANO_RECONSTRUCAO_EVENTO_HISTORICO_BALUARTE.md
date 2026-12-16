@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1077,6 +1077,9 @@ flowchart TD
  QGC21 --> PAT21[Patio de treinamento: encontro Aoba-Tenka e Yuuki-Slayer caps 39-43]
  QGC21 --> TANQ21[Tanque de recuperacao Argent de Yuuki cap 46]
  INF20 --> ALOJ21[Alojamento e armaria de Yuuki na Infinity cap 49]
+ MATO21 --> ZZERO21[Zona Zero: incursões planejadas por Yuuki cap 50]
+ MATO21 --> CYB21[Cybertron ou Terra Era Fallen: destino planejado caps 51-53]
+ INF20 --> MOV21[Infinity: mantem contingente em Mato; salto anunciado em cinco dias]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1109,7 +1112,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.4
+## 14. Diagrama de comando das equipes — versão 14.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1945,6 +1948,11 @@ flowchart TD
  AOB21 --- CUID21[Contesta risco do treino e retirada de Yuuki caps 44-48]
  KUU21 --- CUID21
  KY21 --- CUID21
+ B --- Q21[QUEBEC: relatorio Lenka e Iroha cap 53; chefia Nagumo cap 12 contraditoria]
+ MATOORG21 --- JUR21[Fukuma, Shikoku, Naruhime juram juntar-se cap 51; Kuusetsu associada]
+ B --- SHOCK21[Shockwave: rastreio na Infinity com Nagumo caps 52-53]
+ B --- EQMAP21[Cap 53 redistribui ALFA-PAPA em conflito com inventarios anteriores]
+ YUUK21 --- GEN21[General de Campo apenas narração cap 49; nomeação pendente]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2945,3 +2953,12 @@ Himari supera Fubuki no confronto, usa técnica combinada e depois fica inconsci
 Treino Slayer–Yuuki encerra após 150 quedas narradas; Slayer o chama **“herdeiro da Baluarte”**, expressão de reconhecimento, sem ato sucessório ou comando atribuído. Yuuki recebe recuperação em tanque Argent e conversa com Kyouka, Tenka, Aoba e Kuusetsu, que contestam o risco; ele promete priorizar sobrevivência. Annette descreve mudanças corporais, declaração técnica de personagem dentro da ficção, não avaliação médica real. Depois, Tenka o transporta para alojamento privado sem pedido expresso, e o grupo disputa cuidado dele; Yuuki pede fim da briga e busca espaço próprio. Cap 49 confirma armaria e alojamento designado na Infinity, mas chama QG da Baluarte “nas entranhas” da nave, em tensão com QG próximo à 7ª do cap 19.
 
 **A21-33:** cap 46 chama protagonista de “Yuuki Rito”, enquanto demais capítulos usam **Yuuki Wakura**; provável nome misturado, não personagem novo. **A21-34:** cap 45 “herdeiro” não equivale a sucessor legal de Slayer ou promoção formal. **A21-35:** “QG Central perto da 7ª” cap 19 e “QG da Baluarte dentro da Infinity” cap 49 podem ser instalações distintas, terminologia ainda ambígua. **A21-36:** deslocamento de Yuuki sem concordância e disputas sobre seu corpo/cuidado exigem manter agência dele na análise; não reproduzir detalhes íntimos. **Evento:** narrativa de recuperação e limites do treinamento; participação de familiares e colegas com voz própria, sem tornar o sofrimento espetáculo. Diagramas 15.1/14.4. Arco 21 1760/1929; 20/25 completos. **Retomada exata: linha 1761.**
+
+
+### Passagem 9 — linhas 1761–1929, final cap 49 e capítulos 50–53; arco encerrado
+
+Infinity possui alojamento coletivo de oito camas e Sala de Treino 01 para Yuuki; ele usa clone e deslocamento próprios para obter espaço, recebe armadura modular e fala em liderar incursões na Zona Zero. “General de Campo” surge em narração cap 49 (1771), **sem nomeação formal**. Fukuma, Shikoku e Naruhime declaram juntar-se à Baluarte cap 51; Kuusetsu já convivia e aparece no relatório de divindades cap 53. Juramento verbal dos três confirmado, funções, patentes, aceitação administrativa e autonomia individual ainda pendentes. Ren anuncia saída da Infinity rumo ao universo Transformers; **Mato permanece com parte do contingente Baluarte**, cujo comando local não é nomeado. Shockwave atua em rastreio com Nagumo, sem nova liderança. Destino “Cybertron” no título e Terra/Era Fallen nos caps 52–53: rota/cenário a reconciliar no arco 22.
+
+**A21-37:** cap 51 dá vinte dias de preparação; caps 52–53 passam a cinco dias, sem explicação de mudança. **A21-38:** cap 53 apresenta QUEBEC (Lenka/Iroha) e diz ALFA a QUEBEC, ampliando designações a **17** contando LIMA, mas cap 12 chamou Nagumo de líder Quebec. Equipe e liderança variam; não apagar qualquer associação. **A21-39:** inventário cap 53 contradiz mapa anterior: ALFA só Chief/Spartans, BRAVO Noble Six, CHARLIE Blue Team, DELTA Slayer/elite, ECHO Jaegers, FOXTROT Ghost, OSCAR/PAPA Titãs, versus registros anteriores de Delta/Itami, Echo/caças, Charlie/logística, Oscar/Space Marines, Papa/Estrelas Gêmeas e outros. Tratar como declaração local altamente conflitante, não substituição consolidada. **A21-40:** dez unidades de Mato “em posição” cap 53 não determina se todas embarcarão, após preocupação de Kyouka com defesa local; distinguir carga, escolta e guarnição.
+
+**Síntese:** infraestrutura de Mato ampliada, governo/Capitãs disputam autoridade, Ren aceita cooperação sob pressão mas soberania formal fica apenas planejada, Konomi e Yuuki treinam, deuses negociam pertencimento, Infinity prepara novo salto. **Evento:** mapear infraestrutura e mudança política com versões contraditórias das equipes sinalizadas, experiência das capitãs e civis, decisões de partida e defesa local. **Arco 21 concluído:** 1–1929, 53 capítulos, 9 passagens; progresso **21/25 (84%)**. Diagramas 15.2/14.5. Originais preservados. **Retomada exata: arco 22 linha 1. Sem enviar à main antes de concluir o 25 e a issue #183.**
