@@ -1610,6 +1610,8 @@ Antes de sair, Akeno perguntou:
 
 Rias guardou os papéis. Não contou tudo naquela tarde. Mas decidiu que, quando finalmente falasse, não tentaria fingir que tinha certeza de algo que ainda não compreendia.
 
+Na manhã seguinte, Rias encontrou uma folha esquecida entre os documentos do clube. Era uma atividade escolar, com uma pergunta sobre o significado de comunidade. Ela leu a pergunta duas vezes. Em outro momento, teria respondido sem hesitar. Agora pensou na professora, nos vizinhos, na família que a acolhera e nos estudantes que mal conhecia. Nenhuma dessas pessoas precisava ter a mesma origem para compartilhar uma rua ou uma sala de aula. Guardou a folha para devolvê-la ao dono. A pergunta, entretanto, ficou com ela durante o resto da manhã.
+
 ### A luz
 
 No décimo dia, perto das seis da tarde, a Rias estava sentada no sofá de couro da sala do clube, com uma pilha de papel no colo que ela não estava lendo.
@@ -1776,6 +1778,110 @@ Ela sentou do lado dele e pegou o caderno com cuidado, como quem pega uma coisa 
 
 O Issei não sabia o que dizer. Então fez a coisa que ele sabia fazer, que era não dizer nada e ficar do lado dela.
 
+### Depois do jantar
+
+O jantar naquela noite foi quase igual ao de todas as outras noites. A mãe do Issei perguntou sobre a escola, o pai dele reclamou de uma notícia que tinha ouvido no rádio, e a Asia quis saber se alguém precisava de mais arroz.
+
+Issei respondeu às perguntas com um atraso que não passou despercebido.
+
+— Aconteceu alguma coisa? — perguntou a Asia.
+
+— Estou pensando.
+
+— Em quê?
+
+Ele olhou para Rias. Ela estava ocupada servindo a própria comida. Não parecia querer conversar sobre o caderno diante de todos, e ele não queria decidir por ela.
+
+— Na escola.
+
+A mãe dele pareceu satisfeita com a resposta.
+
+— Finalmente.
+
+O pai concordou com tanta solenidade que a Asia acabou rindo. Issei protestou, mas também riu. Por alguns instantes, o assunto desapareceu.
+
+Depois do jantar, ele ajudou a recolher os pratos. A Asia ficou ao lado dele, secando os copos.
+
+— Você pode me contar se estiver preocupado — disse ela.
+
+— Eu sei.
+
+Ele colocou um prato no escorredor.
+
+— Você já teve a impressão de que alguém precisava de ajuda, mas não sabia qual era a ajuda certa?
+
+Asia pensou antes de responder.
+
+— Muitas vezes.
+
+— E o que você faz?
+
+— Pergunto. Às vezes a pessoa só quer companhia. Às vezes quer ficar sozinha. Não dá para saber sempre.
+
+Issei ficou olhando para a espuma na pia. Tinha imaginado que precisava encontrar uma explicação para o que Rias havia descoberto. Não tinha considerado que talvez a primeira coisa que pudesse fazer fosse ouvir.
+
+Quando voltou para a sala, Rias estava lendo. Ele sentou na outra ponta do sofá.
+
+— Buchou.
+
+— Sim?
+
+— Desculpa por ter lido mais do que devia.
+
+Ela fechou o livro.
+
+— Eu também devia ter conversado com você antes.
+
+— Não precisa me contar tudo. Só queria que soubesse que pode contar comigo.
+
+Rias demorou a responder.
+
+— Obrigada, Issei.
+
+Ele assentiu. Não tentou transformar a conversa em outra coisa. Ficou ali até ela voltar ao livro, ouvindo o som da televisão e dos pratos na cozinha.
+
+### Uma manhã comum
+
+No dia seguinte, antes da reunião do clube, Issei encontrou Kiba perto da sala de aula. O colega carregava alguns livros que uma professora tinha pedido para devolver à biblioteca.
+
+— Quer ajuda? — perguntou Issei.
+
+Kiba entregou metade dos livros a ele.
+
+— Obrigado.
+
+Caminharam juntos. No corredor, dois estudantes discutiam sobre uma prova, uma menina procurava uma amiga e um professor tentava convencer a turma a entregar uma atividade no prazo.
+
+— Kiba, você acha que eu presto atenção nas coisas?
+
+— Depende das coisas.
+
+— Estou falando sério.
+
+Kiba ajustou os livros nos braços.
+
+— Acho que você percebe quando alguém está triste. Nem sempre sabe o que fazer depois, mas percebe.
+
+Issei não esperava aquela resposta.
+
+— E quando eu não percebo?
+
+— Alguém pode avisar. É para isso que existem amigos.
+
+Na biblioteca, a funcionária agradeceu pelos livros e pediu que os dois esperassem enquanto conferia os títulos. Issei olhou para as estantes. Havia livros que nunca tinha aberto e assuntos que nunca tinha tentado entender.
+
+— Às vezes eu acho que todo mundo sabe alguma coisa que eu não sei — confessou.
+
+— Provavelmente sabe — respondeu Kiba. — E você também sabe coisas que nós não sabemos.
+
+— Tipo o quê?
+
+— Como fazer a Asia rir quando ela está nervosa.
+
+Issei ficou sem resposta. Kiba não acrescentou nada. A funcionária devolveu a ficha assinada, e os dois saíram.
+
+Ao chegar à sala, Issei decidiu que não precisava se tornar outra pessoa para ajudar Rias. Precisava apenas aprender a usar melhor aquilo que já tinha.
+
 ### Maluca
 
 No dia seguinte, depois da aula, a Rias contou tudo para a Akeno, na sala do clube.
@@ -1843,6 +1949,44 @@ A Koneko parou de comer o doce e olhou de um para o outro, sem expressão nenhum
 A Rias deitou no sofá, com a cabeça na almofada, no colo do Issei.
 
 Em menos de dois minutos estava dormindo.
+
+### Antes de voltar à janela
+
+Enquanto Rias descansava, Kiba recolheu as xícaras. Koneko afastou o prato de doces para abrir espaço na mesa.
+
+— Ela está cansada — disse Kiba.
+
+— Muito — respondeu Akeno.
+
+Koneko olhou para o sofá.
+
+— Isso não significa que esteja errada.
+
+Akeno parou com uma xícara na mão.
+
+— Eu sei.
+
+— Então diga isso quando ela acordar.
+
+Não havia acusação na voz de Koneko. Era uma observação simples, e talvez por isso Akeno tenha demorado a responder.
+
+Ela conhecia Rias havia tempo suficiente para saber que a amiga podia carregar preocupações demais. Também sabia que tentar protegê-la de todas as preocupações não era a mesma coisa que respeitar suas decisões.
+
+— Eu vou dizer.
+
+Kiba colocou as xícaras na bandeja.
+
+— Podemos conversar juntos depois. Não precisamos resolver tudo hoje.
+
+Akeno concordou. O clube tinha enfrentado situações que nenhuma escola comum saberia explicar. Mesmo assim, ali estavam três pessoas tentando decidir como cuidar de uma amiga sem diminuir a importância do que ela dizia.
+
+Akeno percebeu que tinha falado sobre o cansaço de Rias porque era uma explicação familiar. Era mais fácil aceitar uma causa conhecida do que admitir que talvez houvesse algo que ela própria não compreendia.
+
+Não queria cometer esse erro outra vez.
+
+Koneko voltou ao doce. Kiba abriu um livro. Por um momento, ninguém falou.
+
+Do lado de fora, o vento moveu as folhas da árvore do pátio.
 
 ### O segundo
 
