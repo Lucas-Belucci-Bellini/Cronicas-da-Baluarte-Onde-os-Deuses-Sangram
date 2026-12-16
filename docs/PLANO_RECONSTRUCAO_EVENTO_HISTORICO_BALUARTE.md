@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 14.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 14.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1048,6 +1048,8 @@ flowchart TD
  GE20 --> BARR20[Abrigo da Barragem: comunidade civil e arvores cap 29]
  BARR20 --> QG20[QG Avancado Baluarte em construcao cap 30; engenheiros Terra Oca cap 32]
  AEG20 --> ANN20[Annette: surgimento no complexo cap 33; desfecho pendente]
+ AEG20 --> MET20[Operacao Meteoro: dispositivos instalados caps 35-38; fase 1 cap 41]
+ BARR20 --> SAB20[Dispositivo de Johannes detectado pelo narrador cap 40; efeito pendente]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1080,7 +1082,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 13.3
+## 14. Diagrama de comando das equipes — versão 13.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1864,6 +1866,11 @@ flowchart TD
  LID20 --- BARRC20[Lindow protege comunidade na Barragem; lideranca formal civil pendente]
  B --- ENG20[Engenheiros da Terra Oca: concluem QG cap 32, chefia nao indicada]
  TSU20 --- LIC20[Licenca obrigatoria a Lenka, Iroha e Alisa cap 32]
+ B --- AN20[Annette: vinculada ao Slayer; relacao filial alegada caps 33-35]
+ AN20 --- LEN20[Parceria de campo, nao parentesco comprovado]
+ FEN20 --> OGU20[Daigo Oguruma: agente de manipulacao contra Alisa cap 40]
+ TSU20 --> METCMD20[Tsubaki autoriza inicio da Operacao Meteoro cap 41]
+ B --- LENC20[Lenka coordena dados de campo com Annette e Iroha caps 39-41; missao]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2763,3 +2770,12 @@ Final cap 25, caps 26–33 parcial. Lindow recebe sinalizador de Slayer e locali
 Alisa recupera arma até cap 31 (transição entre cenas) e aceita melhoria tecnológica. Cap 32 afirma trauma removido por interface, relato ficcional que contrasta com sofrimento mostrado antes; não recomendar apagamento de trauma como cuidado real ou prova de ausência de consequências. Lindow aceita upgrade. Tsubaki concede licença obrigatória ao trio, sob sugestão de Lindow, autoridade Fenrir ainda ativa. Johannes apresenta Operação Meteoro a Slayer e recebe exigência de reforço; vistoria/alteração do projeto, sem aliança geral. Cap 33 ALFA com Slayer e Rokuro infiltra Aegis; **Slayer Ghost** é descrito aqui como drone tático, não automaticamente Ghost da Bravo. Annette surge de biomassa após reação atribuída à armadura por narrador; destino pendente.
 
 **A20-15:** cap 26/27 repete cuidado de Lenka e jaqueta azul em Alisa, sem segunda perda de arma; cap 31 a arma já está recuperada, sem cena explícita de retirada do rio. **A20-16:** Lindow promete espera mínima dez dias, mas encontra grupo no quinto dia; promessa parece pedido para não ser procurado, não duração efetiva do encontro. **A20-17:** QG chamado primeiro fora da jurisdição Fenrir; outras bases interdimensionais já existem, portanto primeiro deve ser lido no contexto local. **Evento:** comunidade da Barragem com voz própria, ecologia fictícia e debate de autonomia; não reduzir moradores a infraestrutura militar. Diagramas 14.0/13.3. Arco 20: 1140/2045, 19/25 completos. **Retomada exata: linha 1141.**
+
+
+### Arco 20 — passagem 7 (linhas 1141–1440/2045)
+
+Fim cap 33, caps 34–42 abertura. Annette chama Slayer de pai, ele aceita o tratamento e a retira de Aegis; origem biológica ou jurídica não comprovada. Ela aparece sob bandeira Baluarte, descrita por Slayer como subordinada cap 35. Sua autonomia pessoal, identidade e vínculo com Lenka permanecem em desenvolvimento; “irmão de armas” cap 36 é metáfora de Annette, não parentesco. Johannes mantém projeto de alimentar Aegis com Devouring Apocalypse, sem saber que Annette é sua manifestação. Cap 35 enumera ALFA a PAPA sem discriminar nomes e efetivos, corroborando designações mas não chefias.
+
+Operação Meteoro: âncoras instaladas, Bravo/Charlie designadas para região dos Vajras, Delta/Echo para costa; distribuições de **missão**, sem mudança permanente de especialidade. ALFA a PAPA voltam para rearmamento; Infinity desloca-se à Barragem e depois simula retorno orbital. Cap 39 Lenka e Annette treinam coordenação de dados; Iroha opera rádio cap 41; Tsubaki autoriza início da operação na Sede, mantendo autoridade local. Narrador informa que Johannes descobriu Barragem e lançou dispositivo oculto; efeito ainda pendente. Daigo Oguruma tenta manipular Alisa, que finge obediência, sem que isso prove imunidade universal. Dante usa provocação no treino; texto atribui a ela recuperação emocional simplificada, distinta de cuidado clínico real.
+
+**A20-18:** cap 36 usa Sakuya em grupo Fenrir antes designado Sakura; pode ser grafia/nova personagem, não fundir sem prova. **A20-19:** cap 36 diz cinco frentes, mas lista quatro itens; quinta frente ausente. **A20-20:** origem da “filha” de Slayer e quatro modelos não é esclarecida. **A20-21:** “efeito hipnótico” de Oguruma e mudança de Alisa são descritos de modo fantástico e comprimido; tratar como enredo, sem explicação psicológica factual. **Evento:** mostrar trajetória de Annette com espaço próprio, conflito científico de Johannes e controle de dados de Iroha/Lenka/Tsubaki. Diagramas 14.1/13.4. Arco 20: 1440/2045; 19/25 completos. **Retomada exata: linha 1441.**
