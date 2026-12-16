@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10227567,
-      "linhas": 208147,
-      "sha256": "f361b38a5f79550ec08791a841bad5064dc96f918c753341545ac231e61cda7f",
+      "bytes": 10253200,
+      "linhas": 208889,
+      "sha256": "9ee1acf95895fe6edf0e89b0d8628d1c69fbe47550f561ad3c884d02b87b496e",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1791075,
-          "linhas": 60096,
+          "bytes": 1816708,
+          "linhas": 60838,
           "linha_inicial": 148052,
-          "sha256": "6be5ed61a4ff1eda4f897b494b0cff14964c1acf73e809fcac13a40c849d4699",
+          "sha256": "0d7de46cc0060f8b27082c65a50c033171769a3a7a09e1647b7504286a29154b",
           "extra": false,
           "capitulos": [
             {
@@ -7933,19 +7933,19 @@
             {
               "t": "Capítulo 15 — Alguém chegou antes",
               "n": "15",
-              "p": 1832,
+              "p": 3095,
               "x": false
             },
             {
               "t": "Capítulo 16 — O Vali na porta",
               "n": "16",
-              "p": 1658,
+              "p": 3042,
               "x": false
             },
             {
               "t": "Capítulo 17 — O quadro na parede",
               "n": "17",
-              "p": 1621,
+              "p": 3038,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T08:11:38.582Z",
+    "quando": "2026-12-16T08:19:42.346Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10227567,
-        "sha256": "f361b38a5f79550ec08791a841bad5064dc96f918c753341545ac231e61cda7f",
+        "bytes": 10253200,
+        "sha256": "9ee1acf95895fe6edf0e89b0d8628d1c69fbe47550f561ad3c884d02b87b496e",
         "partes": 26
       },
       {
