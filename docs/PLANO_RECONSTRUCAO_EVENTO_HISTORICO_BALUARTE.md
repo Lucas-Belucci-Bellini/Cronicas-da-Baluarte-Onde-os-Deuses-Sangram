@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 12.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -969,6 +969,12 @@ flowchart TD
  ITO16 --- RESD16[Reset temporal mencionado: relação com arco 14 pendente]
  ITO16 --- CIEI16[Laboratórios e engenharia ficcional]
  ITO16 --- STK16[Indústrias Stark e Fundação Wayne: vínculos institucionais relatados]
+ ITO16 --- SAI17[Academia Saikai: vida escolar arco 17]
+ ITO16 --- RES17[Complexo residencial associado à Baluarte]
+ ITO16 --- URU17[Pilares de Uru: estruturas dimensionais ficcionais]
+ ITO16 --> COM17[Distritos comerciais e passarelas]
+ COM17 --> SHOP17[Shopping e fliperama]
+ ITO16 --- REI17[Organização Rei Leão: instituição externa]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1001,7 +1007,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 11.7
+## 14. Diagrama de comando das equipes — versão 11.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1653,6 +1659,19 @@ flowchart TD
  BAY16 --- MEM16[Bumblebee, Ironhide e Ratchet]
  B --- KOJ16[Kojou Akatsuki: personagem central em Itogami]
  KOJ16 --- BT16
+ B --- FOX17[FOXTROT: líder Foxtrot-1 reconfirmado cap 2]
+ B --- SHO17[Shockwave: pesquisa dimensional]
+ CHI16 --- EQ17[Coordenação circunstancial ALFA até MIKE cap 4]
+ B --- IND17[INDIA: análise de fenômenos mágicos]
+ MI16 --- M78A17[MIKE-7 e MIKE-8: identificações; nomes pendentes]
+ MAR16 --- SP17[Homem-Aranha: presença confirmada]
+ MAR16 --- WO17[Wolverine: presença confirmada]
+ MAR16 --- DP17[Deadpool: presença confirmada]
+ NAT16 --- MAR16
+ KOJ16 --- MEM17[Memórias anteriores preservadas]
+ MEM17 --- YAZ17[Motoki Yaze: não recorda Sorna]
+ KOJ16 --- YUK17[Yukina Himeragi: Organização Rei Leão]
+ ASA16 --- KAN17[Kanade: investigação paralela; identidade pendente]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2309,3 +2328,7 @@ Final cap 31 e caps 32–35. Slayer declara Sorna Protetorado de Pesquisa; forç
 ### Arco 16 — encerramento verificado
 
 Arquivo 16-operacao-ceu-em-ambar.md, SHA d83b359dc6fcea7de50bb43f5c6be0a89364405d, 1419 linhas pela contagem do conteúdo integral, incluindo linhas vazias finais. A oitava passagem já alcançou o final do capítulo 35; consulta 1441–1620 vazia. Corrige-se o limite nominal anterior de 1440, sem alterar a fonte. Arco 16 concluído. Treze equipes ALFA a MIKE, Tatsuya associado à liderança JULIETT, 60 pupilos MIKE, Nublar Posto Sentinela, Sorna Protetorado de Pesquisa, Itogami e Autobots Bayverso. Pendências: administração permanente das ilhas, liderança permanente MIKE e DELTA, distribuição Marvel e continuidade do reset temporal. Diagramas 12.4/11.7 mantidos, pois não há novas relações nesta verificação. Progresso 16/25 (64%). Próxima leitura: historias/cronicas-da-baluarte/17-a-ilusao-de-itogami.md, linha 1. Originais, main e Vercel preservados.
+
+### Arco 17 — primeira passagem (linhas 1–180)
+
+Fonte 17-a-ilusao-de-itogami.md, SHA f2be4279be42290f28f4798c41b9adc047961112. Caps 1–4 e início 5. Kojou preserva memórias de Sorna, Yaze não; Asagi investiga anomalias, Kanade investiga pilares, identidade pendente. Yukina pertence à Organização Rei Leão. Academia Saikai, complexo residencial, pilares Uru, distritos comerciais, passarelas, shopping e fliperama. FOXTROT-1 líder reconfirmado cap 2, nome pessoal pendente; Shockwave pesquisa dimensional, VEGA coordenação informacional, INDIA análise mágica, MIKE-7 e 8 identificações sem nomes. Chief coordena circunstancialmente ALFA a MIKE, Slayer autoridade geral, Anos especialista dimensional, Dante participação circunstancial. Natasha Romanoff, Homem-Aranha, Wolverine e Deadpool presentes, equipes específicas pendentes. Kojou valoriza normalidade e proteção de terceiros, Asagi curiosidade, Yukina disciplina, Anos confiança, Chief pragmatismo, Homem-Aranha humor. Reset desigual nas memórias, relação com arco 14 pendente. Monitoramento de estudantes e privacidade registrados criticamente, sem detalhes operacionais ou sexualização. Para evento: convivência escolar, comércio, lazer, humor e exposição dimensional fictícia. Diagramas 12.5/11.8. Progresso 16/25 (64%). Retomada arco 17 linha 181. Originais, main e Vercel preservados.
