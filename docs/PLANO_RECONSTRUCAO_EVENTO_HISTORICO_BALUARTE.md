@@ -4085,3 +4085,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 53 — A área dos deuses:** 3.286 palavras (16,43 min). Serafall fotografa Slayer com seu consentimento; Deadpool participa da brincadeira. Slayer cumpre a partida prometida, antes de retomar o posto. Corrigida a referência à quarta noite: ela ainda ocorrerá no dia seguinte.
 - **Estrutura e continuidade:** 90 títulos e 90 encerramentos preservados; Loki continua observando sem que sua ameaça seja antecipada. Contagem aproximada inclui Markdown. Arcos 1–25 intactos.
 - **Diagramas cumulativos:** mestre v15.44 e comando v14.47; diálogos e turnos de vigilância não mudam a hierarquia. Próximo lote: capítulos 54–56.
+
+
+### Passagem 31 — quinta noite e preparação, capítulos 54–56 (16/12/2026)
+
+- **Capítulo 54 — Os jovens e as equipes:** 3.448 palavras estimadas (17,24 min a 200 palavras/min). Depois da conversa entre Zeus e Kratos, Slayer combina com Rias como oferecer distância aos dois na cerimônia seguinte e reconhece a autoridade da família sobre as saídas do palácio. Loki permanece observador, sem intervenção antecipada.
+- **Capítulo 55 — Contagem zero:** 3.505 palavras (17,53 min). Issei aceita explicitamente o teste de reflexo; Kiba e Xenovia recebem limites de contato e a espada de treino de Shirou é descrita como madeira ajustada ao peso, coerente com a cópia mágica de dez minutos mostrada no capítulo 36. O Balance Breaker continua surgindo sem contagem.
+- **Capítulo 56 — O que o Shockwave sente:** 3.329 palavras (16,65 min). A festa é identificada como **quinta noite**, após a quarta do capítulo 54 e a manhã seguinte do capítulo 55. Deadpool ajuda a organizar a visita das crianças à mão de Optimus, respeitando os limites indicados pelo próprio Autobot.
+- **Pendência de continuidade para 57:** o capítulo seguinte volta à manhã do quinto dia e deve sinalizar o recuo temporal antes de alcançar o alerta da quinta noite. Estrutura com 90 títulos e 90 encerramentos preservada; arcos 1–25 intactos.
+- **Diagramas cumulativos:** mestre v15.45 e comando v14.48. Próximo lote: capítulos 57–59.

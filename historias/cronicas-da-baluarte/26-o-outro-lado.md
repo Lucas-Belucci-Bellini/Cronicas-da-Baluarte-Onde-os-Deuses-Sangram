@@ -37841,6 +37841,30 @@ O Zeus ficou parado na mesa da comida um tempo comprido. Depois subiu a escada. 
 
 O Zeus subiu. E, pelo resto da noite, não riu alto nenhuma vez.
 
+Rias veio da mesa dos jovens e encontrou Slayer ainda perto do buffet.
+
+**Rias:**
+
+— Você avisou que eles podiam conversar longe do salão. Eles escolheram ficar.
+
+**Slayer:**
+
+— Escolheram. Amanhã vou perguntar a cada um se querem distância durante a cerimônia. O encontro de hoje não é uma promessa de amizade.
+
+Rias seguiu o olhar dele até a coluna de Loki, no alto. O deus não tocara em ninguém; também não perdera uma palavra.
+
+**Rias:**
+
+— E ele?
+
+**Slayer:**
+
+— Ainda está procurando uma reação. Por isso prefiro combinar com você as saídas, em vez de surpreender o palácio com uma ordem minha.
+
+**Rias:**
+
+— Então combinamos. Meu pai conhece o salão melhor do que nós dois.
+
 ### O herdeiro e o guerreiro
 
 O Sairaorg esperou até o salão voltar a conversar antes de procurar o Kratos. Não chegou com desafio. Deixou a taça na mesa e ficou a uma distância que não obrigava o outro a aceitar companhia.
@@ -38299,13 +38323,17 @@ O Azazel mandou o Kiba e a Xenovia atacarem.
 
 **Azazel:**
 
-— Os dois juntos. Sem pegar leve. Ele chama a armadura quando quiser. Se não chamar, apanha.
+— Os dois juntos, por etapas. Issei, você aceita o teste? Se a armadura não vier, eles param antes de encostar.
 
 **Issei:**
 
-— Espera, o quê?!
+— Aceito. Mas me avisa quando começar.
 
-A Xenovia já estava vindo. Com uma espada de treino grande, pesada, das que o Shirou tinha deixado com ela. O Kiba vinha do outro lado, rápido, com duas espadas finas que tinham nascido da mão dele.
+**Azazel:**
+
+— Agora.
+
+Xenovia avançou com uma espada de madeira que Shirou ajustara para imitar o peso da Durandal. Kiba veio do outro lado, rápido, com duas espadas finas nascidas da mão dele.
 
 O Issei levantou o braço esquerdo.
 
@@ -38467,13 +38495,21 @@ Ele virou as costas. Voltou para a parede.
 
 **Slayer:**
 
-— Xenovia. Ataca.
+— Quer testar se consegue chamar sem contar, mesmo sabendo que a Xenovia vai avançar? Pode dizer não.
 
-A Xenovia atacou. Sem aviso. Direto na cabeça do Issei, sentado no chão.
+**Issei:**
+
+— Quero. Sem contagem.
+
+**Slayer:**
+
+— Xenovia, quando ele se levantar, ataca com a espada de treino. Para antes do contato se a armadura não vier.
+
+Issei se levantou, respirou uma vez e fez sinal. Xenovia avançou sem contagem, na direção do ombro dele.
 
 A armadura estava lá antes da espada.
 
-O Issei nem percebeu que tinha chamado. Não pensou. Não fechou o olho. Não contou. A armadura só estava lá, vermelha, inteira, e a espada da Xenovia bateu no capacete e quebrou ao meio.
+Issei nem percebeu que tinha chamado. Não pensou. Não fechou o olho. Não contou. A armadura só estava lá, vermelha, inteira. Xenovia reduziu o golpe como combinado; ainda assim, a espada de treino bateu na placa do ombro e quebrou ao meio.
 
 O pátio ficou quieto.
 
@@ -39139,7 +39175,7 @@ Ele voltou para a ponte. O Price acompanhou com o olhar e, dessa vez, não fez p
 
 ## Capítulo 56 — O que o Shockwave sente
 
-### Antes da quarta noite
+### Antes da quinta noite
 
 No fim da tarde, a Akeno estava no convés quatro com a xícara vazia que tinha devolvido ao Price. Limpava a porcelana com um pano, embora ela já estivesse limpa.
 
@@ -39225,7 +39261,7 @@ Ela guardou o comunicador no bolso. A Rias ofereceu-se para acompanhá-la, mas a
 
 — Quando quiser falar, você sabe onde fica a chaleira.
 
-Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa, a Baluarte se preparava para a quarta noite: o Soap conferia o baralho, o Dante discutia com o barman por mensagem, e o Price testava o canal de retorno.
+Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa, a Baluarte se preparava para a quinta noite: o Soap conferia o baralho, o Dante discutia com o barman por mensagem, e o Price testava o canal de retorno.
 
 **Deadpool:**
 
@@ -39245,9 +39281,9 @@ Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa
 
 Deadpool achou aquilo uma ótima estratégia e foi procurar um prato. A Akeno atravessou o portal sem que ninguém fizesse da decisão dela um anúncio.
 
-### A quarta noite
+### A quinta noite
 
-A quarta noite foi a mais bonita.
+A quinta noite foi a mais bonita.
 
 Todo mundo que esteve lá disse isso depois. Os velhos, que não diziam que nada era bonito fazia séculos. Os jovens. Os criados. Os deuses.
 
@@ -39258,6 +39294,20 @@ Foi a noite em que a Akeno serviu chá para o pai dela.
 ### A praça
 
 Do lado de fora do palácio, o Optimus manteve uma das mãos aberta perto do chão. As crianças subiam com a ajuda dos adultos e sentavam na palma, duas ou três de cada vez. Ele levantava a mão devagar até a altura das janelas e esperava que elas apontassem o salão.
+
+Deadpool organizava a fila com uma placa feita às pressas: *UMA VOLTA POR CRIANÇA; ADULTOS TAMBÉM CONTAM COMO CRIANÇA SE PEDIREM COM EDUCAÇÃO*. Quando uma mãe perguntou quem era responsável pela atração, ele indicou Optimus.
+
+**Deadpool:**
+
+— Ele decide quantos sobem. Eu só impeço que o tio da terceira fila tente entrar antes da filha.
+
+**Optimus:**
+
+— Wade, agradeço por perguntar antes de oferecer uma segunda volta.
+
+**Deadpool:**
+
+— Aprendi com a primeira fila. E com o seu olhar de desaprovação de quinze metros.
 
 **Criança:**
 
@@ -39695,7 +39745,7 @@ O Slayer olhou para ele. A mão do Kratos estava longe das lâminas, mas os ombr
 
 — Certo.
 
-O Shockwave ampliou o mapa da floresta. Uma marca vermelha piscava entre as árvores, sem se mover. O Price repetiu a ordem: ninguém se aproxima sem autorização. No salão, a quarta noite continuava terminando como uma festa.
+O Shockwave ampliou o mapa da floresta. Uma marca vermelha piscava entre as árvores, sem se mover. O Price repetiu a ordem: ninguém se aproxima sem autorização. No salão, a quinta noite continuava terminando como uma festa.
 
 Na ponte, a Baluarte esperava pela confirmação.
 
