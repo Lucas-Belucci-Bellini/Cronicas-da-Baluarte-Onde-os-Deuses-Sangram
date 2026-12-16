@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.2
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.3
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -377,7 +377,12 @@ flowchart TD
  MAN14 --> BAS14[Base subterrânea ficcional]
  MAN14 --- TO6
  ESC14 --> CON14[Conselho Estudantil]
- ESC14 --> DIS14[Comitê Disciplinar]
+ ESC14 --> DIS14[Comitê Disciplinar: novos protocolos aprovados cap 36]
+ ESC14 --- POS14[Posto avançado declarado cap 45; reconhecimento externo pendente]
+ ESC14 --> PCE14[Portal do campus em instalação cap 46]
+ PCE14 --- TO6
+ ESC14 --- BLA14[Blanche: antagonista derrotada neste episódio]
+ BLA14 --- GUA14[Grande União Asiática: operativos mencionados]
  ESC14 --- ASS14[Associação de Magia]
  ASS14 --- CLA14[Dez Clãs Mestres]
  CLA14 --- YOT14[Família Yotsuba]
@@ -843,7 +848,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.5
+## 14. Diagrama de comando das equipes — versão 9.6
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1278,7 +1283,13 @@ flowchart TD
  B --- VAL14[Valquírias: líder não nomeada cap 20]
  ESCOM14[Primeira Escola de Magia: instituição externa] --> MAY14[Mayumi Saegusa: presidente Conselho Estudantil]
  ESCOM14 --> MARI14[Mari Watanabe: chefe Comitê Disciplinar]
- MARI14 --- AUT14[Autonomia oferecida ao grupo Baluarte cap 31; limites pendentes]
+ MARI14 --- AUT14[Autonomia oferecida cap 31; protocolos aprovados cap 36; limites pendentes]
+ MAY14 --> SUZ14[Suzune Ichihara: estrategista do Conselho cap 33]
+ MAY14 --- MIY14
+ MIY14 --- MARI14
+ MARI14 --- TAT14
+ TAT14 --- RESP14[Responsável direto pelo grupo na escola cap 36; não comando permanente INDIA]
+ AUT14 --- KOJ14
  ESCOM14 --- TAT14[Tatsuya Shiba: interlocutor; acordo de cooperação cap 28]
  TAT14 --- MIY14[Miyuki Shiba: irmã]
  TAT14 --- BT14[BT-7274: colaboração analítica]
@@ -1882,3 +1893,7 @@ Final cap 16, caps 17–21 e parte 22. Itogami declarada Capital da Superfície 
 ### Arco 14 — quinta passagem (linhas 721–900)
 
 Final cap 22, caps 23–31 e início 32. Mansão dos Espectros em Tóquio, base subterrânea ficcional construída pela Charlie, conexão com Terra Oca cap 26. Abril de 2095 explícito cap 24; relação com cronologia geral posterior a 2106 pendente, não presumir viagem temporal específica. Primeira Escola de Magia, Conselho Estudantil presidido por Mayumi Saegusa, Comitê Disciplinar chefiado por Mari Watanabe cap 31. Mari oferece autonomia ao grupo Baluarte, Slayer aceita; limites e aprovação das medidas propostas pendentes, não implica substituição da direção. Não transportar punições físicas escolares para o evento. Tatsuya e Miyuki conhecem a Baluarte; BT-7274 colabora em análise fictícia, Tatsuya aceita cooperação cap 28 condicionada à análise de protocolos, não filiação permanente. Maya Yotsuba demonstra suspeita; cargo exato pendente. Associação de Magia e Dez Clãs Mestres mencionados. Cap 30 almoço coletivo: Erika curiosa e competitiva, Leo sociável, Mikihiko sensível à magia, Honoka receptiva, Shizuku reservada, Mizuki curiosa, Misha gentil, Yukina protetora, Mayumi diplomática e provocadora, Katsuto e Mari cautelosos; Tatsuya analítico, Miyuki preocupada com irmão, Anos elegante e irônico, Kojou bem-humorado, Slayer lacônico. Azusa Nakajou e Chiyoda Kanon aparecem cap 31, cargos não explicitados. Para evento: mesas interculturais, recepção acadêmica voluntária, atividades educativas e diálogo entre autoridades independentes. Diagramas 10.2/9.5. Retomada arco 14 linha 901. Originais, main e Vercel preservados.
+
+### Arco 14 — sexta passagem (linhas 901–1080)
+
+Caps 33–45 e parte 46. Suzune Ichihara estrategista do Conselho cap 33. Mayumi aprova novos protocolos do Comitê cap 36, Miyuki designada elo entre Conselho e grupo disciplinar, Tatsuya responsável direto pelo grupo na escola; não implica comando permanente da INDIA ou superioridade sobre Slayer. Kojou confirma ingresso no Comitê cap 39. Mari mantém cargo de chefe, Mayumi presidência. Azusa demonstra interesse científico; Tatsuya analítico e preocupado com preservação da escola, Mayumi questiona intervenção e autonomia, Mari questiona limites, Suzune observadora. BT oferece auxílio tecnológico fictício a Tatsuya cap 41, aplicação não confirmada. Blanche derrotada neste episódio, operativos da Grande União Asiática mencionados; não presumir extinção das organizações. Primeira Escola declarada posto avançado cap 45, portal do campus em instalação cap 46; reconhecimento jurídico externo e conclusão do portal pendentes. Abril de 2095 reconfirmado cap 43. Distinguir aprovação interna de legitimidade externa e posições dos personagens de fatos independentes. Não transportar coerção ou punição física escolar ao evento. Para evento: palestras acadêmicas, mediação de conflitos, participação voluntária dos conselhos e exposições tecnológicas fictícias. Diagramas 10.3/9.6. Retomada arco 14 linha 1081. Originais, main e Vercel preservados.
