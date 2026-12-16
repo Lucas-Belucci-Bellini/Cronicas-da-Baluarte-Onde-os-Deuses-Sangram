@@ -5806,6 +5806,149 @@ Ele poderia ter falado com ela na quinta-feira, quando a sentira no telhado. Nã
 
 Seu silêncio também tinha um custo: a menina continuaria imaginando o que havia visto. Jin-Woo sabia disso. Por enquanto, preferia conter os soldados e deixar que as perguntas seguissem o caminho que os próprios estudantes escolhessem.
 
+
+### A menina que percebeu
+
+Na manhã de sexta-feira, Koneko chegou à Academia Kuoh com o pacote de balas ainda fechado na mochila. Não tinha dormido tão mal quanto imaginara. O que a incomodava era mais simples: antes de contar a Rias, tratara uma pessoa que nunca lhe fizera mal como alguém que precisava ser vigiado.
+
+No pátio, encontrou Kiba ajudando um professor a recolher cadeiras depois de uma atividade. Ficou perto até ele perceber sua presença.
+
+**Kiba:**
+
+— Bom dia, Koneko. Aconteceu alguma coisa?
+
+Ela não gostava de perguntas grandes. Escolheu uma pequena.
+
+**Koneko:**
+
+— Como você sabe quando alguém é perigoso?
+
+Kiba colocou a última cadeira no lugar.
+
+**Kiba:**
+
+— Às vezes não sei. Acho que a dificuldade está justamente aí.
+
+**Koneko:**
+
+— Se alguém esconde uma coisa, isso não significa que vai atacar.
+
+**Kiba:**
+
+— Não. Nós também escondemos coisas.
+
+Koneko olhou para o chão. A sombra do banco se estendia até perto de seus sapatos, perfeitamente normal. Mesmo assim, custava a não se lembrar do corredor.
+
+**Koneko:**
+
+— Ontem eu disse à Buchou que segui um aluno. Ela não ficou brava.
+
+**Kiba:**
+
+— Ela deve ter ficado preocupada.
+
+**Koneko:**
+
+— Ficou.
+
+Kiba esperou. Não tentou adivinhar o nome do estudante nem a natureza da descoberta.
+
+**Koneko:**
+
+— Acho que queria uma prova para ela não se preocupar. E fiz ela se preocupar mais.
+
+**Kiba:**
+
+— Então da próxima vez você pode contar a pergunta antes de sair procurando a resposta.
+
+Ela assentiu. Ficou mais um instante e tirou uma bala do pacote. Ofereceu outra a Kiba, que agradeceu. Era um gesto pequeno, mas Koneko saiu dali com a sensação de que não precisava vigiar os próprios pensamentos como se fossem uma segunda missão.
+
+### A sombra no corredor de sexta
+
+Depois da segunda aula, Jin-Woo encontrou um aviso da secretaria sobre a reunião de adaptação dos transferidos. O papel não exigia uma resposta dele; o responsável pelo programa já recebera uma carta. Mesmo assim, leu com atenção. Havia ali um esforço para tratar seus colegas como estudantes de verdade, não como um grupo uniforme sem rosto.
+
+No corredor, viu Koneko junto à máquina de bebidas. Ela o percebeu também. O silêncio entre os dois durou apenas alguns segundos, mas Jin-Woo reconheceu a mesma atenção cautelosa de quarta-feira.
+
+Dessa vez, seus soldados permaneceram quietos.
+
+Koneko segurou a alça da mochila. Poderia fingir que não o conhecia. Poderia perguntar o que estava escondido no chão. Em vez disso, fez uma reverência breve, como faria com qualquer colega mais velho.
+
+**Koneko:**
+
+— Bom dia.
+
+**Jin-Woo:**
+
+— Bom dia.
+
+Ele continuou caminhando, sem fazer perguntas. Koneko ficou perto da máquina, ouvindo os passos se afastarem. A sombra atravessou a faixa de luz da janela e não se moveu de maneira estranha. Não era uma prova de que ela tivesse imaginado tudo. Era apenas o resultado daquela manhã.
+
+Quando Issei a encontrou na saída da aula, ela contou o cumprimento.
+
+**Issei:**
+
+— E ele falou com você?
+
+**Koneko:**
+
+— Falou. Duas palavras.
+
+**Issei:**
+
+— Isso parece um começo.
+
+Koneko abriu o pacote de balas.
+
+**Koneko:**
+
+— É só bom dia, Issei-senpai.
+
+**Issei:**
+
+— Às vezes é assim que começa.
+
+Ela não respondeu. Mas, no clube, acrescentou ao registro de Rias que Jin-Woo a cumprimentara normalmente. Akeno anotou a informação na mesma página em que estava a primeira observação, sem apagar nenhuma. Era importante que o caderno pudesse guardar as duas coisas.
+
+### O que pode ser dito
+
+Mais tarde, Rias reuniu o clube por alguns minutos. Não para discutir uma nova estratégia de vigilância, mas para decidir como reagiriam caso outro estudante também notasse algo incomum.
+
+**Rias:**
+
+— Ninguém vai espalhar boatos sobre os transferidos. E ninguém vai tentar forçar uma revelação.
+
+Xenovia cruzou os braços.
+
+**Xenovia:**
+
+— Mas se houver algum risco real?
+
+**Rias:**
+
+— Nós agimos diante do risco. Não antes, só porque alguém nos causa estranheza.
+
+**Akeno:**
+
+— Podemos continuar observando a escola como sempre fazemos. Só precisamos lembrar que há pessoas dos dois lados.
+
+Issei concordou. Ainda não sabia quem era Jin-Woo nem de onde vinham os sinais percebidos por Ddraig. Tinha prometido não esconder dúvidas e começava a entender que isso também incluía aceitar quando seus amigos não tinham respostas.
+
+Koneko ficou com a última bala na mão. Pensou em sua própria natureza, na irmã, nas coisas que guardava porque ainda não sabia como dizer. Um colega também podia ter razões para o silêncio. Não precisava gostar de não saber. Precisava apenas não transformar o desconhecido numa acusação.
+
+**Koneko:**
+
+— Se eu sentir alguma coisa de novo, conto primeiro.
+
+Rias fez um pequeno aceno.
+
+**Rias:**
+
+— É tudo que eu peço.
+
+No fim da reunião, Issei perguntou se podia guardar a cópia de sua anotação no caderno de matemática. Rias permitiu, desde que ele marcasse claramente quais frases eram observações e quais eram impressões. Ele escreveu «não confirmado» na margem, numa letra grande demais.
+
+Koneko viu e pensou que às vezes a palavra mais importante de uma página era justamente aquela.
+
 ### O exército quieto
 
 Na casa pequena, no quarto do segundo andar, que era um quarto de verdade, o Sung Jin-Woo estava deitado na cama, de casaco preto e botas, com a camuflagem desligada, olhando o teto.
