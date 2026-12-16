@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1103,6 +1103,10 @@ flowchart TD
  JURA23 --> PORT23[Portal 25 km Terra Oca: operacional cap 2]
  JURA23 --> ORB23[Lanca de Tita e Estacao Sentinela: operacionais cap 3]
  JURA23 --> INF223[Infinity 2 de 26 km: quilha em construcao cap 4]
+ INF223 --> DREAD23[Infinity Dreadnought: nome oficial cap 15]
+ JURA23 --- TEMP23[Tempest: intercambio aceito cap 8; alianca proposta cap 13]
+ JURA23 --- LUB23[Lubelius: Hinata envia Litus investigar cap 16]
+ JURA23 --> MAG23[MagLev para Tempest e estradas: propostas cap 17]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1135,7 +1139,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.9
+## 14. Diagrama de comando das equipes — versão 14.10
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2000,6 +2004,11 @@ flowchart TD
  B --- OPT23[Optimus: participa do codigo da Infinity 2]
  B --- SH23[Shockwave aliado: participa do codigo da Infinity 2]
  B --- VEGA23[VEGA: ocultacao, logistica e estacao orbital]
+ B --- CHIEF23[Chief/Alfa: recebe emissarios de Tempest cap 8]
+ B --- RIM23[Rimuru: lider Tempest e proponente de alianca]
+ RIM23 --> BEN23[Benimaru: comandante e emissario]
+ RIM23 --> SHUNA23[Shuna: emissaria e diplomacia]
+ B --- HIN23[Hinata/Lubelius: ator externo; manda Litus observar]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3065,3 +3074,12 @@ Fonte: [arco 23](../historias/cronicas-da-baluarte/23-tempestade-de-aco-e-magia.
 Infinity de 5,6 km chega ao Plano Central/Tensura, perto de Jura. Nagumo e VEGA identificam alta concentração de magículas e instauram ocultação. **Cidade da Baluarte** é iniciada no litoral com refinarias, ferrovia MagLev e depósitos; cap 2 apresenta essas instalações como já operantes e um **portal de 25 km para Terra Oca** testado, enquanto cap 1 ainda fala em fundações e refinarias a iniciar. **A23-01:** ritmo de construção de horas para cidade de 350 km, portal e estoques massivos requer cronologia e logística explícitas na reescrita; não tomar medidas como comprovadas fora da narração. Cap 3 ergue Elevador Orbital/Lança de Titã e Estação Sentinela em poucas horas; Veldora percebe mudança gravitacional apesar da ocultação visual. Cap 4 registra **semanas de construção** e só 5 km de quilha da Infinity 2, cujo alvo é 26 km. Jaegers Cherno Alpha, Crimson Typhoon e Gipsy Danger trabalham na obra sob coordenação de Pentecost. Optimus e Shockwave aliado chegam cap 5 para ajudar no código.
 
 **A23-02:** narrativa chama nave anterior de 5,6 km e nova de 26 km; não tratar Infinity 2 como concluída. **A23-03:** cap 1 diz nave invisível para olhos, magia e sensores; cap 3 Veldora sente deslocamento gravitacional, limite da ocultação, não detecção visual direta. **A23-04:** cidade é erguida em costa de Jura sem negociação com Tempest localizada até aqui; status territorial pendente. **Vozes:** Nagumo e VEGA dominam engenharia e decisões no início; Slayer fala em ordens curtas e muitas vezes permanece silencioso. Optimus formula propósito protetor, Shockwave racionaliza. **Evento:** apresentar tecnologia como ficção, participação e crédito dos construtores/Jaegers, e diálogo futuro sobre território e impactos locais. Diagramas 15.6/14.9. Arco 23: 190/3168; 22/25 completos. **Retomada exata: linha 191.**
+
+
+### Passagem 2 — linhas 191–700, fim cap 5 e capítulos 6–17 (parcial)
+
+Cap 6 descreve esqueleto de 26 km estabilizado, 26 baias de Jaegers e milhares de aeronaves/blindados na Infinity 2; cap 7 já aciona motor, provoca abalo em Jura e mostra desembarque. Shockwave aliado cria Predacons mecânicos que coletam núcleos de monstros; **A23-05:** captura de criaturas na mata sem autorização local, tópico de tensão ecológica e diplomática. Souei relata a Rimuru. Benimaru e Shuna chegam como emissários de Tempest cap 8; Chief os recebe. Shuna sugere intercâmbio, VEGA aceita visita de Rimuru em 48h. Rimuru, Veldora e Milim chegam já cap 9, sem passagem explícita das 48h: **A23-06**. Slayer e dois visitantes fazem treino caps 10–12, encerrado sem execução; **A23-07:** cap 11 VEGA “traduz pensamento” do Slayer, apesar de ele falar diretamente em outros momentos, recurso desnecessário que acentua o problema de voz indicado pelo autor.
+
+Rimuru **propõe aliança** e rota de comércio/tecnologia cap 13; Slayer olha para ele e “sela acordo silencioso”, porém não há termos escritos nem confirmação expressa da parte da Baluarte. **A23-08:** tratar como proposta com aceitação sinalizada, não tratado formal. Cap 13 põe Infinity 2 em **85%**; cap 6 já a chamara de fábrica de guerra completa e cap 7 acionara motores, cap 15 diz pronta mas ainda com ajustes, cap 17 **92%**: distinguir casco/sistemas/operação em vez de uma porcentagem única. Cap 14 teste de empuxo causa abalo colateral; Slayer manda instalar dissipadores e cap 15 diz rede de sigilo gravitacional concluída. **A23-09:** mesmo após sigilo “absoluto”, Hinata percebe o efeito e envia Litus investigar cap 16. Em cap 15 Slayer batiza a nave de **UNSC Infinity Dreadnought**, enquanto a Infinity original de 5,6 km permanece separada.
+
+Cap 17 Slayer propõe MagLev elevado e melhorias de estradas entre Cidade da Baluarte e Tempest, menciona gosto do grupo por **carros e corridas**. Proposta, não obra concluída até linha 700. É referência importante para o futuro Evento Histórico Parte 3 com automóveis, mas deve conciliar segurança e vontade dos moradores de Tempest. **A23-10:** cap 8 descreve Cidade da Baluarte como 300 km, cap 2 como 350 km; escala precisa ser fixada. **Vozes:** Nagumo apresenta ironia e entusiasmo técnico; Shuna é diplomática, Benimaru vigilante, Veldora brincalhão, Rimuru busca acordo, Optimus insiste em proteção. Slayer dá ordens, mas também fala de conforto dos soldados, limita o dano colateral e sugere conectividade/estradas. **Evento:** exposição de construção e veículos, intercâmbio cultural proposto por Shuna, corrida organizada apenas após regras locais, diálogo sobre efeitos ambientais e autonomia de Tempest. Diagramas 15.7/14.10. Arco 23: 700/3168; 22/25 completos. **Retomada exata: linha 701.**
