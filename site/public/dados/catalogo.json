@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10294656,
+      "bytes": 10296344,
       "linhas": 209713,
-      "sha256": "e5f25a72cbe7114713aab556b9a130deffc55cb179505aff2e5f680444551e13",
+      "sha256": "7e5b799987a6ee39b4367213302849105579b5b95404bd3786123a36d5a346ff",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1858164,
+          "bytes": 1859852,
           "linhas": 61662,
           "linha_inicial": 148052,
-          "sha256": "6c3bdd9ef6392db6f58fd29288f0610ef8dadac7aead339bfc20d2f27a2f9a2d",
+          "sha256": "3abe079d0d680a1f007cd9f063eaf0c9030a3de2f617435a01134d036dfd4257",
           "extra": false,
           "capitulos": [
             {
@@ -8095,7 +8095,7 @@
             {
               "t": "Capítulo 42 — A travessia",
               "n": "42",
-              "p": 3594,
+              "p": 3597,
               "x": false
             },
             {
@@ -8113,7 +8113,7 @@
             {
               "t": "Capítulo 45 — Os Maous",
               "n": "45",
-              "p": 3517,
+              "p": 3522,
               "x": false
             },
             {
@@ -8131,31 +8131,31 @@
             {
               "t": "Capítulo 48 — Os jovens demônios",
               "n": "48",
-              "p": 3348,
+              "p": 3359,
               "x": false
             },
             {
               "t": "Capítulo 49 — A festa",
               "n": "49",
-              "p": 3424,
+              "p": 3521,
               "x": false
             },
             {
               "t": "Capítulo 50 — Balance Breaker",
               "n": "50",
-              "p": 3260,
+              "p": 3267,
               "x": false
             },
             {
               "t": "Capítulo 51 — Zeus e Kratos",
               "n": "51",
-              "p": 3622,
+              "p": 3628,
               "x": false
             },
             {
               "t": "Capítulo 52 — A Baluarte se enturma",
               "n": "52",
-              "p": 3460,
+              "p": 3461,
               "x": false
             },
             {
@@ -8167,7 +8167,7 @@
             {
               "t": "Capítulo 54 — Os jovens e as equipes",
               "n": "54",
-              "p": 3448,
+              "p": 3452,
               "x": false
             },
             {
@@ -8185,7 +8185,7 @@
             {
               "t": "Capítulo 57 — Antes do lobo",
               "n": "57",
-              "p": 3075,
+              "p": 3091,
               "x": false
             },
             {
@@ -8203,7 +8203,7 @@
             {
               "t": "Capítulo 60 — Todo mundo fica sabendo",
               "n": "60",
-              "p": 3157,
+              "p": 3163,
               "x": false
             },
             {
@@ -8221,7 +8221,7 @@
             {
               "t": "Capítulo 63 — A assembleia dos vizinhos",
               "n": "63",
-              "p": 3198,
+              "p": 3271,
               "x": false
             },
             {
@@ -8239,13 +8239,13 @@
             {
               "t": "Capítulo 66 — A rotina da Baluarte",
               "n": "66",
-              "p": 3319,
+              "p": 3336,
               "x": false
             },
             {
               "t": "Capítulo 67 — A casa de Issei",
               "n": "67",
-              "p": 3159,
+              "p": 3173,
               "x": false
             },
             {
@@ -8263,13 +8263,13 @@
             {
               "t": "Capítulo 70 — A frente da casa",
               "n": "70",
-              "p": 3393,
+              "p": 3399,
               "x": false
             },
             {
               "t": "Capítulo 71 — A abertura do Evento Histórico Parte 3",
               "n": "71",
-              "p": 3258,
+              "p": 3281,
               "x": false
             },
             {
@@ -8299,7 +8299,7 @@
             {
               "t": "Capítulo 76 — A noite dos portais",
               "n": "76",
-              "p": 3158,
+              "p": 3169,
               "x": false
             },
             {
@@ -8329,7 +8329,7 @@
             {
               "t": "Capítulo 81 — Quer conhecer?",
               "n": "81",
-              "p": 3218,
+              "p": 3222,
               "x": false
             },
             {
@@ -8353,7 +8353,7 @@
             {
               "t": "Capítulo 85 — O irmão que acabara de chegar",
               "n": "85",
-              "p": 3100,
+              "p": 3109,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T16:33:37.615Z",
+    "quando": "2026-12-16T17:52:49.159Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10294656,
-        "sha256": "e5f25a72cbe7114713aab556b9a130deffc55cb179505aff2e5f680444551e13",
+        "bytes": 10296344,
+        "sha256": "7e5b799987a6ee39b4367213302849105579b5b95404bd3786123a36d5a346ff",
         "partes": 26
       },
       {
