@@ -2817,7 +2817,7 @@ O Issei sentou na cama.
 
 — O que incomoda você?
 
-### Dois dragões
+### Duas certezas
 
 **Ddraig:**
 
@@ -2839,7 +2839,7 @@ O Issei ficou parado.
 
 **Ddraig:**
 
-*Dois. Talvez mais. Dois eu sinto bem.*
+*Dois eu reconheço como dragões. Há outras duas presenças que não consigo classificar. E talvez existam mais.*
 
 Ele parou, como quem procura a palavra.
 
@@ -2866,6 +2866,22 @@ O Ddraig parou de novo.
 **Ddraig:**
 
 *Ele é um rei. Mas não daqui. Um rei que não é deste mundo. Eu não sei explicar melhor.*
+
+**Issei:**
+
+— E as outras duas?
+
+**Ddraig:**
+
+*Uma parece ter alguma coisa de dragão, mas a energia que a envolve não se parece com nada que eu conheça. A outra é igualmente estranha. Não sei sequer se estou percebendo criaturas inteiras ou apenas ecos delas.*
+
+**Issei:**
+
+— Então são quatro?
+
+**Ddraig:**
+
+*Quatro sinais, parceiro. Não quatro dragões confirmados. Existe uma diferença.*
 
 **Issei:**
 
@@ -3009,7 +3025,7 @@ E embaixo, em lista:
 
 5. Coisa grande no céu (o Ddraig viu).
 
-6. Dois dragões. Um pequeno e velho perto de um transferido. Um grande, rei, de outro mundo."
+6. Dois dragões reconhecidos. Um pequeno e velho perto de um transferido. Um grande, rei, de outro mundo. Outros dois sinais sem identificação."
 
 Ele olhou para a lista um tempo.
 
@@ -3071,7 +3087,7 @@ Arthur deixou o livro de química aberto na página errada. Tinha tentado aprend
 
 *Acho que percebeu primeiro o outro. O rei. Depois me encontrou perto de você.*
 
-Arthur sabia quem era “o rei”. Sylvie usava aquela palavra para Kamish desde que tinham chegado a Kuoh. Ele podia pedir que o dragão ficasse na nave, mas isso não apagaria os dias em que Kamish cruzara o céu sob camuflagem nem o rastro que deixara para outro dragão farejar.
+Arthur pensou em Kezess. A descrição de Sylvie parecia apontar para ele, mas não havia como saber exatamente o que Ddraig percebia. Kamish também existia, ligado às sombras de Jin-Woo, e Serrat mantinha seu vínculo com o Slayer. Arthur não sabia se a percepção daquele dragão distinguia essas naturezas. Precisaria perguntar antes de tirar conclusões.
 
 **Arthur (mentalmente):**
 
