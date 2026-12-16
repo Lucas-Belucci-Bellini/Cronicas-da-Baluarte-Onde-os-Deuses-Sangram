@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 9.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 9.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -364,6 +364,9 @@ flowchart TD
  URU14 --- POR14[Portal em preparação cap 6]
  ITO14 --- RL14[Organização Rei Leão]
  ITO14 --- LIN14[Três Grandes Linhagens]
+ ITO14 --- ALD14[Aldegyr: reino mencionado]
+ URU14 --- CT14[Convergência temporal ficcional: relação causal ainda pendente]
+ CT14 --- MF14[Memórias de acontecimentos futuros cap 9]
  ARTE13 --- INC13[Incêndio da capital relatado por Mashas cap 45]
  SAINT13 --> DUR13[Durandal: reconhecimento ficcional da herdeira cap 46]
  SAINT13 --> ENTR13[Entradas: praça central, templo de Mosha, cemitério]
@@ -821,7 +824,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.1
+## 14. Diagrama de comando das equipes — versão 9.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1245,6 +1248,11 @@ flowchart TD
  RLCO14[Organização Rei Leão: liderança pendente] --> YUK14[Yukina Himeragi: missão de acompanhamento]
  ASA14[Asagi Aiba: especialista local] --- MOG14[Mogwai: IA local]
  YUK14 --- KOJ14[Kojou Akatsuki: Quarto Progenitor]
+ KOJ14 --- NAT14[Natsuki Minamiya: autoridade circunstancial na reunião]
+ KOJ14 --- NAG14[Nagisa: irmã]
+ KOJ14 --- YAZ14[Motoki Yaze: percepção mágica]
+ KOJ14 --- LF14[La Folia Rihavein: princesa de Aldegyr]
+ KOJ14 --- CTCO14[Sayaka, Kanon e Yuma: afetadas pela convergência temporal]
  TIG13 --- REG13
  REG13 --- LIM13[Lim e Titta: apoio à comitiva cap 51]
  EXT13 --- PAY13[Paylor Sakaki: médico cap 55]
@@ -1818,3 +1826,7 @@ Final cap 55 e cap 56; consulta 1741–1920 vazia. Fonte SHA 480e28e417dd922d78a
 ### Arco 14 — primeira passagem (linhas 1–180)
 
 Caps 1–6 e início da reunião de emergência. Itogami ilha artificial no Pacífico, Academia Saikai, Kojou Akatsuki Quarto Progenitor, Asagi Aiba e Motoki Yaze colegas. Yukina Himeragi vinculada à Organização Rei Leão, missão de acompanhamento de Kojou; liderança da organização desconhecida. Três Grandes Linhagens mencionadas sem composição. FOXTROT: Foxtrot 1 explicitamente líder da esquadrilha cap 2, nome, vice e demais integrantes pendentes; VEGA coordena, Shockwave colabora cientificamente. Pilares de Uru e portal dimensional em preparação, anexação declarada por Shockwave não consumada. Mogwai IA local associada a Asagi. Kojou deseja normalidade e protege terceiros; Yukina disciplinada, Asagi persistente, Yaze sarcástico, Mogwai atento ao bem-estar, Chief valoriza disciplina, Shockwave tecnocrático. Para evento: representação cultural de Itogami, exposições educacionais e tecnologia dimensional fictícia, diálogo com autoridades locais; participação ainda proposta. Diagramas 9.8/9.1. Retomada arco 14 linha 181. Originais, main e Vercel preservados.
+
+### Arco 14 — segunda passagem (linhas 181–360)
+
+Final cap 6, caps 7–9 e parte 10. Nagisa Akatsuki irmã de Kojou; Natsuki Minamiya, Bruxa do Vazio, orienta reunião circunstancial, sem cargo formal na Baluarte. Yaze percebe mana; Asagi assume iniciativa analítica; Yukina mantém vínculo Rei Leão. Sayaka Kirasaka, La Folia Rihavein (princesa de Aldegyr), Kanon Kanase e Yuma Tokoyogi chegam por fenômeno temporal cap 9. Memórias futuras não equivalem a eventos já ocorridos. Asagi associa fenômeno aos pilares de Uru, causalidade não demonstrada independentemente. Mogwai identifica estado sobrenatural de Singularidade cap 10; doze Familiares presentes espiritualmente, manifestação integral pendente. FOXTROT presente, sem novos nomes ou cargos. Kojou valoriza amigos e vida cotidiana; Natsuki cautelosa e firme; Nagisa hospitaleira; La Folia mantém compostura; Shockwave instrumentaliza fenômenos, sem endossar coerção. Para evento: representação cultural de Aldegyr e Itogami, exposição educativa sobre cronologia ficcional e inteligências artificiais; participação depende de acontecimentos posteriores e consentimento. Diagramas 9.9/9.2. Retomada arco 14 linha 361. Originais, main e Vercel preservados.
