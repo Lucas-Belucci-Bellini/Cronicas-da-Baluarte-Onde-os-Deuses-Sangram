@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.28
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.29
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1177,6 +1177,10 @@ flowchart TD
  A26K013 --> A26GH713[Cap 7: Ghost e limites de Issei; diálogo com Kiba e Rias]
  A26K013 --> A26SO813[Cap 8: Sona propõe conversa formal com responsável]
  A26SO813 -.-> A26AZ913[Cap 9: Azazel e Price; continuidade em revisão]
+ A26K013 --> A26C9P14[Cap 9: Azazel visita Price e Rias aceita dialogo formal]
+ A26K013 --> A26C10E14[Cap 10: Erika e Kiba conversam depois de kendo]
+ A26K013 --> A26C11K14[Cap 11: Koneko percebe as sombras de Jin-Woo e relata a Rias]
+ A26C11K14 -.-> A26JIN14[Jin-Woo: exercito na sombra; natureza draconica a confirmar]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1209,7 +1213,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.31
+## 14. Diagrama de comando das equipes — versão 14.32
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2162,6 +2166,10 @@ flowchart TD
  A26CO13 --> A26SC13[Shockwave: registros limitados por ordem de Slayer]
  A26CO13 -.-> A26SO13[Sona: conselho estudantil e autonomia escolar]
  A26SO13 --- A26RI13[Rias: clube de ocultismo e prudência nos contatos]
+ A26CO13 --> A26AZ14[Azazel: visita Price como professor]
+ A26SO13 --> A26CONV14[Conselho: convite de adaptacao aos transferidos]
+ A26RI13 --- A26KON14[Koneko e Issei: observacao compartilhada com Rias]
+ A26CO13 --- A26JIN14C[Jin-Woo: autonomia do Monarca das Sombras]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3839,3 +3847,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - Cap. 8: Sona e Tsubaki diferenciam responsabilidades escolares e suspeitas, redigem convite de adaptação aos 68 transferidos; a ordem de Slayer contra acompanhamento indevido fica preservada.
 - Commits narrativos: 7866aff91e6272679acafb9e43e697fb5ec5ed4d (ampliação) e 01bef002777308198923a6f6b2bd60ef64a6bf5f (ajuste de ordem cronológica).
 - Diagramas cumulativos atualizados (mestre 15.28, comando 14.31). A revisão não altera arcos 1–25. Restam avaliação de Serrat em Kuoh, checagem de Albion no capítulo 16 e validação final da continuidade.
+
+
+### Passagem 14 — leitura e primeira intervenção capítulos 9–11 (#187)
+- Cap. 9: caderno de Issei alinhado com cap. 6; diálogo entre Rias e Issei após visita de Azazel, compatível com convite de Sona. 2.069 palavras estimadas (10,35 min).
+- Cap. 10: conversa sem espadas entre Kiba e Erika, contextualizando limites e intenção sem novo duelo. 2.387 palavras (11,94 min).
+- Cap. 11: Koneko diferencia sensação e prova, relata a Rias o que sentiu no corredor e a aproximação por conta própria; Issei reforça decisão anterior de não esconder dúvidas. Ajustado início para quarta-feira da semana seguinte, evitando que conversa do cap. 11 preceda cap. 9 de sexta. 1.900 palavras (9,50 min).
+- Commits narrativos: b7aa1a551aa4ac6c0fc892e109f2829562bc97e8, e404e3dd3d8d30ba26003adf646f25066c302b91 e fe1922804d17ed7a4d505941c937b4de589f5732. Confirmação: 90 títulos preservados, sem alteração dos arcos 1–25.
+- Cap. 16 inspecionado: Albion afirma reconhecer dois dragões desconhecidos, ecoando a certeza parcial de Ddraig; encontro com Slayer no portão mostra uma presença não dracônica. A regra de quatro sinais permanece hipótese narrativa, sem atribuir identidades certas a Kamish/Serrat.
+- Diagramas atualizados: mestre v15.29 e comando v14.32; alterações editoriais provisórias. Capítulos 9–11 ainda abaixo de 15 minutos, expandir posteriormente com ações e consequências, sem enchimento.
