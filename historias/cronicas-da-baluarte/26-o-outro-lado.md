@@ -30599,6 +30599,24 @@ Ela quis saber como as equipes dividiam os turnos, onde os visitantes podiam des
 
 — Então eu devo um.
 
+Ela parou diante da janela do hangar e olhou para o céu roxo.
+
+**Serafall:**
+
+— A Sona ficou em Kuoh. Vocês avisaram que chegaram?
+
+**Deadpool:**
+
+— A Rias avisou. Eu me ofereci para mandar uma foto fazendo pose de chegada, mas me disseram que sua irmã prefere informações com horário e local.
+
+**Price:**
+
+— E ela recebeu as informações. Se quiser falar com a Sona, pedimos ao castelo um canal privado.
+
+**Serafall:**
+
+— Quero. Depois da visita. Ela vai fingir que não estava preocupada, e eu vou fingir que acredito.
+
 Quando voltaram ao hangar, ela devolveu o mapa e cumprimentou o BT outra vez, prometendo mostrar a foto para a irmã. Deadpool pediu uma cópia. O Price disse que ele podia pedir depois do almoço.
 
 ### O Ajuka e o Shockwave
@@ -31216,8 +31234,6 @@ O Sirzechs olhou para os colegas. A Serafall ainda segurava a varinha, mas tinha
 — Não exagera, Falbium.
 
 O Price deixou que a frase assentasse. Não tentou convencê-los de que a Baluarte era especial. Só tomou outro gole e esperou que decidissem o que fariam com a resposta.
-
-O Price pegou a xícara de novo.
 
 **Price:**
 
@@ -31959,7 +31975,7 @@ Durou dez minutos a mais.
 
 ### O que o dragão velho sabe
 
-O Sirzechs apareceu na montanha quando já era noite, com uma cesta de comida que a mãe tinha mandado e que ninguém tinha pedido.
+Na noite seguinte, Sirzechs apareceu na montanha com uma cesta de comida que a mãe tinha mandado e que ninguém tinha pedido.
 
 O Issei dormia de cara na pedra. O Arthur tinha voltado para a nave. Só o Tannin estava acordado, deitado do outro lado da montanha, com um olho aberto, brilhando no escuro.
 
@@ -32146,8 +32162,6 @@ A Koneko olhou para a Asia. A Asia já segurava a garrafa, esperando que ela se 
 O Slayer saiu primeiro e pediu ao corredor para liberar o elevador. Não ficou esperando na porta do quarto. Não transformou um desmaio em interrogatório nem em relatório diante de todos. Só garantiu que a Koneko tivesse água, comida, atendimento e uma pessoa de confiança ao lado.
 
 No caminho, a Koneko perguntou à Asia se podia voltar a treinar à tarde. A Asia respondeu que primeiro ela precisava dormir. Não era uma ordem da Baluarte, nem uma regra de Azazel. Era o pedido de uma amiga que tinha acabado de encontrá-la no chão.
-
-### O que a Koneko não quer usar
 
 ### O que a Koneko não quer usar
 
