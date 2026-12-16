@@ -4022,3 +4022,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 32 — O chá a bordo:** 4.773 palavras (23,86 min). Price explica que não agenda conversas por Slayer, sem voltar à imagem de um comandante quase mudo. Deadpool abre espaço no corredor e oferece água aos recém-chegados enquanto Soap propõe truco. Rias mantém a pergunta sobre Kuoh para fazer ao responsável pela escolha; não antecipar a resposta.
 - **Continuidade:** nenhum visitante recebe posto na Baluarte ao embarcar. Pulseiras identificam visitas; Sona permanece em Kuoh. A primeira noite na nave não resolve as tensões com Ghost, Kezess ou Sirzechs.
 - **Diagramas cumulativos:** mestre v15.37 e comando v14.40. Próximo lote: capítulos 33–35, com atenção à duração dos capítulos 33 e 35.
+
+
+### Passagem 24 — cotidiano na Infinity, capítulos 33–35 (16/12/2026)
+
+- **Capítulo 33 — O convés doze:** 4.661 palavras estimadas (23,31 min a 200 palavras/min). Condensadas apresentações e descrições repetidas sem retirar os encontros com Shea, Hajime, BT, Optimus, os Jaegers, Saber, Misha e Dante. Slayer conversa com Issei sobre a função dissuasória dos Jaegers, os custos humanos e a própria máquina; oferece uma visita futura. O sundae foi situado após o almoço para corrigir a ordem das cenas.
+- **Capítulo 34 — A ponte:** 4.359 palavras (21,80 min). Deadpool entra no canal de comunicação com uma piada sobre o chá de uma moradora, enquanto Slayer conversa com Kiba sobre a raiva, o treino e as pessoas a proteger. A marca no chão e o quadragésimo segundo aceno mantêm sua função narrativa.
+- **Capítulo 35 — A biblioteca escondida:** 4.891 palavras (24,46 min). A entrada da equipe de Arthur foi condensada, preservando o caderno de Stannard, a conversa entre Kathyln e Rias e o encontro com Sylvie. A reação de Benio aos demônios e a reunião da tarde seguem como estavam.
+- **Estrutura e duração:** 90 títulos e 90 encerramentos preservados. As estimativas incluem marcação Markdown e não substituem uma leitura em voz alta. Nenhum arquivo narrativo dos arcos 1–25 foi alterado nesta passagem.
+- **Diagramas cumulativos:** mestre v15.38 e comando v14.41. Este lote aprofunda relações já registradas, sem alterar vínculos de comando. Próximo lote: capítulos 36–38.
