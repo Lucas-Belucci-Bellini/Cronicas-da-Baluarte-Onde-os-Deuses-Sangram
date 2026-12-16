@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 13.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 14.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1045,6 +1045,9 @@ flowchart TD
  GE20 --> MEMOR20[Abrigo de Iroha: memorial com Crucible cap 22]
  GE20 --> RIO20[Desfiladeiro e rio: confronto Dyaus Pita caps 24-25]
  FE20 --> HANG20[Setor privado Baluarte na Sede: uso de Pelicans cap 23]
+ GE20 --> BARR20[Abrigo da Barragem: comunidade civil e arvores cap 29]
+ BARR20 --> QG20[QG Avancado Baluarte em construcao cap 30; engenheiros Terra Oca cap 32]
+ AEG20 --> ANN20[Annette: surgimento no complexo cap 33; desfecho pendente]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1077,7 +1080,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 13.2
+## 14. Diagrama de comando das equipes — versão 13.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1858,6 +1861,9 @@ flowchart TD
  U120 --- IRO20[Iroha Utsugi: integrada por declaracao de Slayer cap 23; formalizacao Fenrir pendente]
  U120 --- LEAL20[Juramento silencioso ao Slayer cap 22; dupla lealdade sem ato juridico]
  LID20 --- SEG20[Lindow conduz missao sigilosa da Unidade 1 cap 21]
+ LID20 --- BARRC20[Lindow protege comunidade na Barragem; lideranca formal civil pendente]
+ B --- ENG20[Engenheiros da Terra Oca: concluem QG cap 32, chefia nao indicada]
+ TSU20 --- LIC20[Licenca obrigatoria a Lenka, Iroha e Alisa cap 32]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2748,3 +2754,12 @@ Na missão em ruínas, Lindow distribui duplas e metas locais; Slayer/Chief acom
 Caps 20–25 (parcial). Lenka sai da Sede sem autorização na moto Baluarte, movido pela exclusão dos civis e lembranças de perda. Iroha Utsugi reaparece viva no antigo abrigo; ela afirma que Slayer a resgatou no passado. Narração confirma sua presença atual, mas mecanismo e cronologia do resgate têm apenas falas resumidas, sem cena histórica observada. **A20-12:** cap 21 relata morte autoinfligida anterior e em seguida explica sobrevivência por intervenção de Slayer, sem transição explícita; preservar versões e evitar presumir ressurreição generalizada. Lindow lidera Unidade 1 em viagem sigilosa num Pelican; cap 22 descreve “juramento silencioso de lealdade” ao Slayer, atitude narrativa coletiva, sem ato formal que extinga vínculo Fenrir. Slayer declara Iroha na Unidade 1 cap 23, enquanto autoridade de Tsubaki sobre composição fora confirmada cap 16: **A20-13**, formalização e anuência Fenrir pendentes. Emblema Baluarte de Iroha e equipamento indicam vínculo pessoal, cargo/divisão não nomeados.
 
 Slayer cria memorial com lâmina Crucible no abrigo; recurso energético duradouro é afirmação da cena, manutenção futura desconhecida. Ele usa outra lâmina depois, não inferir estoque infinito pelo gesto teatral. Dyaus Pita aparece no desfiladeiro, desloca ameaça dos Vajras e causa perda civil; Lenka, Iroha e Alisa caem no rio, Sakura/Kota retornam por ordem de Slayer. Alisa apresenta choque e Iroha cuida dela; estado posterior pendente. Motos retornam automaticamente, propriedade/recuperação futura a conferir. Cap 25 inicia com trio vivo e equipamento instável. **A20-14:** cap 20 situa saída de Lenka à noite e cap 21 encontro às 15h, intervalo possível mas não narrado. **Evento:** memorial dos sobreviventes, histórias pessoais e responsabilidade com civis excluídos; relato de Iroha requer curadoria cuidadosa, sem converter poder excepcional em regra universal. Diagramas 13.9/13.2. Arco 20 900/2045, 19/25 completos. **Retomada exata: linha 901.**
+
+
+### Arco 20 — passagem 6 (linhas 901–1140/2045)
+
+Final cap 25, caps 26–33 parcial. Lindow recebe sinalizador de Slayer e localiza Lenka, Iroha e Alisa no quinto dia; leva-os ao **Abrigo da Barragem**, comunidade civil protegida fora da jurisdição Fenrir, com crianças e árvores. Cap 30 converte armazém em QG Avançado Baluarte com purificação e radar; engenharia da Terra Oca continua a construção cap 32. Propriedade territorial e consentimento coletivo dos residentes não formalizados; Lindow discorda inicialmente da escala, Slayer defende autonomia civil. As árvores repelirem Aragamis é interpretação de Lindow apoiada pela ausência observada dentro do perímetro, sem experimento completo. Lenka testa ampola Oracle; efeito estabilizador da God Arc observado, extrapolação evolutiva é conclusão dele.
+
+Alisa recupera arma até cap 31 (transição entre cenas) e aceita melhoria tecnológica. Cap 32 afirma trauma removido por interface, relato ficcional que contrasta com sofrimento mostrado antes; não recomendar apagamento de trauma como cuidado real ou prova de ausência de consequências. Lindow aceita upgrade. Tsubaki concede licença obrigatória ao trio, sob sugestão de Lindow, autoridade Fenrir ainda ativa. Johannes apresenta Operação Meteoro a Slayer e recebe exigência de reforço; vistoria/alteração do projeto, sem aliança geral. Cap 33 ALFA com Slayer e Rokuro infiltra Aegis; **Slayer Ghost** é descrito aqui como drone tático, não automaticamente Ghost da Bravo. Annette surge de biomassa após reação atribuída à armadura por narrador; destino pendente.
+
+**A20-15:** cap 26/27 repete cuidado de Lenka e jaqueta azul em Alisa, sem segunda perda de arma; cap 31 a arma já está recuperada, sem cena explícita de retirada do rio. **A20-16:** Lindow promete espera mínima dez dias, mas encontra grupo no quinto dia; promessa parece pedido para não ser procurado, não duração efetiva do encontro. **A20-17:** QG chamado primeiro fora da jurisdição Fenrir; outras bases interdimensionais já existem, portanto primeiro deve ser lido no contexto local. **Evento:** comunidade da Barragem com voz própria, ecologia fictícia e debate de autonomia; não reduzir moradores a infraestrutura militar. Diagramas 14.0/13.3. Arco 20: 1140/2045, 19/25 completos. **Retomada exata: linha 1141.**
