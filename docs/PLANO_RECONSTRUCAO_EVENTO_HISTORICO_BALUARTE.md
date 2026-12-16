@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 12.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -947,6 +947,15 @@ flowchart TD
  ING16 --- REB16[Ilha próxima ao Equador: Rebirth relatado]
  SOR16 --> EMB16[Complexo de Administração Embriônica: posto Baluarte cap 21]
  ING16 --- SIT16[13 sítios InGen e rivais: lista integral pendente]
+ SOR16 --> AER16[Aeroporto de Sorna]
+ SOR16 --> SUB16[Subestação 4: antiga BioSyn]
+ SOR16 --> CAM16[Laboratório móvel de bioanálise e exogeologia]
+ SOR16 --> HER16[Vale dos herbívoros]
+ SOR16 --> HID16[Sistema hidrográfico: contaminação relatada]
+ SOR16 --- SUBT16[Complexo subterrâneo: investigação pendente]
+ NUB16 --- DAT16[Centro de dados privado: administração desconhecida]
+ SOR16 --- ESP16[Espinossauro Alfa: protegido cap 23]
+ SOR16 --- RAPS16[Velociraptors de Sorna: preservação cap 25]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -979,7 +988,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 11.4
+## 14. Diagrama de comando das equipes — versão 11.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1597,6 +1606,17 @@ flowchart TD
  B --- BIOCO16[BioSyn: organização externa]
  BIOCO16 --- DOD16[Lewis Dodgson: associado segundo Wu]
  VEG16 --- REG16[Análise de registros históricos cap 21]
+ MI16 --- MIB16[MIKE-BRAVO]
+ MIB16 --- KAI16[Irmãos Kaidonovsky: liderança circunstancial cap 24]
+ MIA16 --- M1A16[MIKE-1 Blade e MIKE-2 Hammer]
+ MIB16 --- M1B16[MIKE-13 Tank, 14 Wall, 19 Chains, 20 Forge, 21 Iron, 22 Bunker]
+ B --- DELS16[DELTA em Sorna: comando circunstancial Wei Tang cap 22]
+ DELS16 --- GHO16[Ghost DELTA-37: coordenação circunstancial; identidade distinta não resolvida]
+ DELS16 --- SHA16[Shade 38 e Cipher 39]
+ DELS16 --- VEC16[Vector 41, Static 42, Pulse 43]
+ DELS16 --- ECH16[Echo 45: distinto da equipe ECHO]
+ DELS16 --- NUL16[Null: número pendente]
+ DELS16 --- CATD16[Catalogação cap 27: liderança Echo, Wraith e Proxy]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2237,3 +2257,7 @@ Final cap 13, caps 14–16 e início 17. Henderson lidera delegação política 
 ### Arco 16 — quinta passagem (linhas 721–900)
 
 Final cap 17, caps 18–21 e início 22. Malcolm questiona existência de outras instalações, Claire inicialmente desconhece. Masrani solicita investigação, Slayer autoriza; Batman e Coringa colaboram circunstancialmente, coerção registrada criticamente, não modelo de conduta. Wu relata Sorna Sítio B, Saint-Hubert Sítio C, Cinco Mortes com Matanceros, Muerta e Pena, BioSyn e Lewis Dodgson, santuário italiano e ilha próxima ao Equador associada a Rebirth. Treze sítios InGen e rivais mencionados, lista integral pendente; relatos sob coerção não equivalem a confirmação independente. Complexo de Administração Embriônica em Sorna torna-se posto Baluarte cap 21. MIKE décima terceira equipe alfabética explicitamente enumerada cap 21; MIKE-ALPHA com 12 pupilos e Raleigh em liderança circunstancial cap 20; MIKE-DELTA nomeada, líder permanente pendente. Relação dos 60 pupilos com 30 células anteriores pendente. Cooper coordena pupilos, VEGA analisa registros, Titus identifica anomalia. Vale dos Gipsosferas, setor de preservação, flora pré-histórica e herbívoros. Marcadores genéticos ficcionais cap 19 entram em tensão com exigência de pureza anterior. Para evento: jardim paleobotânico, exposição educativa de conservação, debate de ética científica e representação das equipes sem presumir cargos. Diagramas 12.1/11.4. Progresso 15/25 (60%). Retomada arco 16 linha 901. Originais, main e Vercel preservados.
+
+### Arco 16 — sexta passagem (linhas 901–1080)
+
+Final cap 22, caps 23–26 e início 27. Raleigh reconfirmado MIKE-ALPHA; irmãos Kaidonovsky lideram MIKE-BRAVO circunstancialmente. MIKE-1 Blade, 2 Hammer, 13 Tank, 14 Wall, 19 Chains, 20 Forge, 21 Iron, 22 Bunker. Irmãos Wei Tang comandam DELTA em Sorna cap 22; não substituir Itami sem confirmação de reorganização permanente. DELTA-37 Ghost, 38 Shade, 39 Cipher, 41 Vector, 42 Static, 43 Pulse, 45 Echo; Null, Wraith e Proxy sem número confirmado. Ghost coordena grupo circunstancial cap 25; não presumir Simon Riley. Echo, Wraith e Proxy lideram catalogação cap 27. Echo distinto de equipe ECHO e velociraptor. Aeroporto Sorna, Subestação 4 antiga BioSyn, laboratório móvel de bioanálise e exogeologia, vale dos herbívoros, sistema hidrográfico contaminado, complexo subterrâneo e centro de dados privado Nublar de administração desconhecida. Espinossauro Alfa protegido cap 23 e velociraptors preservados cap 25. Slayer distingue proteção de animais e contenção de ameaças; preocupação com sofrimento animal e recuperação ambiental cap 26. Estimativa ficcional de 70% das espécies afetadas segundo analistas e 72 horas de estabilização segundo VEGA, não resultado confirmado. Para evento: educação ambiental, exposição paleontológica, recuperação de ecossistemas e representação nominal das equipes. Diagramas 12.2/11.5. Progresso 15/25 (60%). Retomada arco 16 linha 1081. Originais, main e Vercel preservados.
