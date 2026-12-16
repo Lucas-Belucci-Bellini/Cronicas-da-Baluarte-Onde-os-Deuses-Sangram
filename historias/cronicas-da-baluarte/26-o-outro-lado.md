@@ -3107,7 +3107,7 @@ Depois escreveu embaixo, menor:
 
 "Não contar pra Buchou ainda. Descobrir quem é quem primeiro."
 
-Fechou o caderno, guardou embaixo do colchão, apagou a luz e, finalmente, dormiu.
+Fechou o caderno, guardou embaixo do colchão, apagou a luz e tentou dormir.
 
 O copo ficou na mesa, ao alcance da mão. Pela manhã, ele pretendia contar ao Kiba ao menos a parte dos dragões. Ao menos era o que dizia a si mesmo enquanto procurava uma posição confortável. O item sete, que não havia escrito, continuava na cabeça: “Perguntar por que alguém com uma nave daquele tamanho precisa se esconder de estudantes.”
 
@@ -3140,6 +3140,36 @@ O dragão não respondeu. Issei aceitou o silêncio. Não precisava resolver a h
 — Boa noite.
 
 *Boa noite, parceiro.*
+
+### O que contar
+
+Ainda deitado, Issei pensou na promessa que fizera a Asia. Não queria acordar ninguém, mas também não queria começar o dia seguinte fingindo que a conversa não tinha acontecido.
+
+Havia uma parte que poderia contar sem precisar explicar as outras: Ddraig havia percebido algo que não compreendia.
+
+Parecia pouco. Talvez fosse justamente por isso que precisava começar ali.
+
+**Issei:**
+
+— Você se importa se eu falar disso com o Kiba?
+
+**Ddraig:**
+
+*Desde que não transforme minhas dúvidas em afirmações.*
+
+— Eu consigo fazer isso.
+
+*Espero que consiga.*
+
+Issei puxou o cobertor. Lembrou de todas as vezes em que tinha ouvido uma história pela metade e completado o resto com a própria imaginação. Não era uma qualidade que desejava levar para aquela conversa.
+
+Pensou também no dragão pequeno. Se Ddraig estava certo, aquela criatura tinha percebido sua presença. Talvez, em outra casa, alguém estivesse tendo uma conversa semelhante àquela.
+
+A ideia era estranhamente reconfortante. Não porque significasse que os recém-chegados eram amigos, mas porque significava que a dúvida podia existir dos dois lados.
+
+Na manhã seguinte, teria de escolher entre a curiosidade e a promessa de conversar com os amigos. Naquele momento, acreditava que seria fácil cumprir a promessa.
+
+Finalmente adormeceu.
 
 ### A Sylvie
 
@@ -3438,6 +3468,78 @@ Ele não tinha ouvido um passo. Nenhum. Nem quando o Riley chegou atrás dele, n
 **Ddraig:**
 
 *Esse aí é dos bons.*
+
+### A conversa que ficou faltando
+
+Quando chegou em casa, Issei encontrou Asia na sala, tentando terminar uma atividade de matemática. Ela levantou os olhos quando ouviu a porta.
+
+**Asia:**
+
+— Você chegou.
+
+— Cheguei.
+
+Ele deixou a mochila perto da escada. Tinha imaginado várias maneiras de contar o que acontecera. Nenhuma delas parecia boa agora que havia alguém esperando uma resposta.
+
+— Eu fiz uma coisa meio idiota.
+
+Asia colocou o lápis sobre a mesa.
+
+— O que aconteceu?
+
+Issei contou que havia tentado seguir um dos estudantes e que o rapaz o mandara voltar para casa. Não tentou apresentar aquilo como uma vitória. Não tinha descoberto o que queria descobrir e havia incomodado alguém que não lhe devia explicações.
+
+**Asia:**
+
+— Você está bem?
+
+— Estou.
+
+— E o Kiba sabe?
+
+Issei baixou os olhos.
+
+— Ainda não.
+
+Asia esperou. Ele sabia o que ela estava esperando.
+
+— Eu vou falar com ele.
+
+— Obrigada.
+
+Ela voltou à atividade. Issei ficou de pé por alguns segundos, sem saber se a conversa tinha terminado.
+
+— Você não vai brigar comigo?
+
+— Você já sabe que fez uma coisa errada.
+
+Ele puxou uma cadeira e sentou.
+
+**Issei:**
+
+— O que você está fazendo?
+
+— Frações.
+
+— Ah.
+
+Asia sorriu.
+
+— Você pode me ajudar?
+
+Issei olhou para a folha. Descobriu que sabia resolver a primeira questão, mas não a segunda. Os dois passaram alguns minutos tentando entender o enunciado.
+
+Mais tarde, quando conversou com Kiba, pediu desculpas por não ter ouvido o conselho dele. Kiba não exigiu uma explicação longa.
+
+**Kiba:**
+
+— Da próxima vez, converse comigo antes de decidir.
+
+**Issei:**
+
+— Tá.
+
+Não era uma promessa de que nunca mais faria uma escolha ruim. Era uma promessa de que tentaria não transformar os amigos em espectadores das consequências.
 
 ### A 141
 
@@ -3834,6 +3936,46 @@ A Sona guardou uma pasta na sacola de papel.
 **Sona:**
 
 — Vou ouvir o que ela sabe. Depois decido o que fazer com o que nós sabemos.
+
+### O trabalho de uma presidente
+
+Antes de sair, Sona precisou atender uma estudante que tinha perdido o prazo de inscrição para uma atividade do conselho. A menina entrou pedindo desculpas e segurando uma folha amassada.
+
+Sona leu o documento.
+
+**Sona:**
+
+— Você conversou com a professora responsável?
+
+— Ainda não.
+
+— Então vamos começar por aí.
+
+A estudante explicou que havia entendido errado a data. Sona pediu a Tsubaki que confirmasse se ainda havia vagas. Havia uma.
+
+Quando a menina saiu, agradecendo, Sona ficou olhando para a folha amassada.
+
+**Tsubaki:**
+
+— Um erro normal.
+
+**Sona:**
+
+— Sim.
+
+O contraste com as pastas dos transferidos era evidente, mas Sona não queria confundir uma irregularidade administrativa com uma conclusão sobre o caráter de alguém.
+
+**Sona:**
+
+— Nosso trabalho continua sendo receber estudantes. Inclusive aqueles que não entendemos.
+
+Tsubaki assentiu.
+
+— E se as explicações não forem suficientes?
+
+— Vamos tratar disso quando tivermos explicações.
+
+Sona colocou a folha na pasta da atividade. A escola não podia deixar de funcionar por causa de uma dúvida que ainda não sabia resolver.
 
 ### Rias e Sona
 
