@@ -9700,7 +9700,7 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T18:00:50.265Z",
+    "quando": "2026-12-16T20:36:09.415Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
