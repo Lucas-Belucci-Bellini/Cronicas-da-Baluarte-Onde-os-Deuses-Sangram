@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.10
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1113,6 +1113,10 @@ flowchart TD
  TEMP23 --> INGR23[Ingrassia: visita Shuna/Yoshida e negocios Rimuru caps 33-40]
  TEMP23 --> ARENA23[Arena de 50 mil: proposta para festival cap 38]
  DREAD23 --> VELREST23[Restaurante Veldora: intencao futura cap 40]
+ TEMP23 --> LAB23[Labirinto Ramiris: 250 andares, hub junto ao Coliseu caps 43-50]
+ LAB23 --> VEL25023[Veldora aceita guardar andar 250 cap 48]
+ TEMP23 --- SAR23[Sarion: Elmesia recebe convite; viagem contestada caps 44-48]
+ TEMP23 --- BLU23[Blumund: Fuze recebe convite e alerta cap 41]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1145,7 +1149,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.12
+## 14. Diagrama de comando das equipes — versão 14.13
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2023,6 +2027,11 @@ flowchart TD
  RIM23 --> YOS23[Yoshida: aceita ir a Tempest apos desafio culinario]
  RIM23 --> MJ23[Mjollmile: aceita cargo de marketing e financas cap 40]
  RIM23 --> SHU23[Shuna: diplomata e aprendiz de confeitaria]
+ RIM23 --- RAM23[Ramiris: parceira labirinto, 20% de receita prometidos]
+ RIM23 --- VEL23[Veldora: guardiao do andar 250 e restaurante proposto]
+ B --- V23[V: mencionado como parceiro de Ellen e missao Jin-Woo]
+ B --- ELM23[Elmesia: imperatriz; convite ao festival]
+ ELM23 --- ER23[Erald: pai de Ellen; autorizacao forjada em cap 47]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3113,3 +3122,12 @@ Três Luminários atacam e Slayer protege inclusive soldados de Lubelius cap 26;
 Slayer explica relação de cuidado com Annette e origem ligada ao Projeto Aegis caps 30–32; Annette faz amizade com Milim. **A23-17:** cap 30 descreve Annette como quase incapaz de controlar fome, cap 32 Slayer afirma que ela regula bem; reconciliar condição e agência dela, sem reduzi-la a arma. Festival de Tempest ganha comida, corrida e demonstração da Dreadnought. Shuna busca aprendizado com Yoshida em Ingrassia; vence desafio de confeitaria e ele aceita mudar-se para Tempest caps 33–35. **A23-18:** cap 34 soldados da Baluarte enviam agressores por portal a um ambiente mortal sem processo, enquanto cap 35 trata mudança da confeitaria como sucesso; representar como abuso/questão ética em reescrita, não método normativo da instituição. Slayer vai explorar Ingrassia e comenta semelhança com Argent D'Nur, oportunidade rara de fala pessoal além de comando cap 35.
 
 Escolta de Shuna/Rimuru começa com 12 soldados, dois M-ATV e um Abrams; cap 35 adiciona 36 soldados, seis M-ATV e três Abrams para Yoshida. Cap 36 chama “36 soldados em prontidão” e também mantém 12 originais; **A23-19:** distinguir força adicionada de total no local. Rimuru convida Mjöllmile para marketing/finanças de Tempest e ele aceita cap 40; cargo de Tempest, não cargo Baluarte. Arena de 50 mil, transporte de convidados, turismo e restaurante de Veldora na Dreadnought são **projetos/anúncios** caps 38–40, não instalações já inauguradas. Voo inaugural continua planejado para festival cap 39. **A23-20:** cap 39 diz nave capaz de escolher data de chegada, capacidade alegada por Rimuru, sem demonstração. **Vozes:** Shuna, Yoshida e Mjöllmile têm objetivos próprios; humor de Veldora e Rimuru atravessa logística; Slayer mostra curiosidade por Ingrassia e fala de Annette. **Evento:** confeitaria, culinária e turismo como parte da personalidade Baluarte; proporcionar cena aos personagens civis e questionar uso excessivo de blindados na cidade. Diagramas 15.9/14.12. Arco 23: 1640/3168; 22/25 completos. **Retomada exata: linha 1641.**
+
+
+### Passagem 5 — linhas 1641–2050, capítulos 41–51 (parcial)
+
+Rimuru convida Fuze e Yuuki Kagurazaka ao festival por meio de Blumund cap 41; Fuze se preocupa com exibição da Dreadnought e presença de Milim. Cap 42 Ramiris aparece, com Beretta, e quer participar das novidades; cap 43 ela negocia **labirinto de 250 andares** e 20% das receitas, obra iniciada por Ramiris/Baluarte. Caps 48–50 mostram instalação quase concluída e Veldora aceita ser guardião do andar 250, com acesso à cozinha da Dreadnought; pulseira de retorno de três usos é testada com Beretta no mundo ficcional. **A23-21:** cap 43 planeja 250 andares, cap 48 já os mostra quase prontos e cap 49 povoados, tempo de obra comprimido. **A23-22:** expressão “pulseiras de ressurreição” cap 50 descreve retirada antes do limiar crítico, não ressurreição literal comprovada.
+
+Sarion recebe convite: Elmesia quer ir, Erald se opõe, Ellen e V apresentam relação amorosa caps 44–48. Elmesia usa sinete de Erald enquanto ele está incapaz de responder: **A23-23**, isso não é consentimento nem autorização válida apenas porque a narrativa chama “oficial”; reescrita deve reconhecer falsificação e reação política. V relata possível retorno temporal no mundo de Sung Jin-Woo e missão futura; é **hipótese dele**, não evento já realizado. **A23-24:** cap 45 descreve compras anteriores de Elmesia/Ellen na Terra Oca e Dreadnought, mas cap 44 introduz a imperatriz como quem apenas ouviu notícias da tecnologia; continuidade de informação e deslocamentos precisa ser tratada. Fuze e Elmesia mantêm autonomia política, não viram integrantes da Baluarte por convite.
+
+Festival continua em preparação: arena, turismo, gastronomia e voo inaugural planejado; cap 42 chama Dreadnought pronta para voo, cap 39 ainda 98%, e cap 43 constrói labirinto. **A23-25:** cap 41 afirma que nave pairará sobre Tempest durante o festival, anúncio de Rimuru, ainda não fato observado. **Vozes:** Fuze reage com pânico cômico; Ramiris negocia e se empolga com criação, Veldora escolhe função ligada a mangá/comida, Shuna freia conflito, Elmesia provoca Erald, Ellen afirma própria escolha. Slayer aparece pouco nesses capítulos e é descrito sobretudo como símbolo ameaçador; oportunidade de mostrar sua curiosidade e humor já vistos no cap 35. **Evento:** reservar áreas de labirinto/culinária, encontro de delegações com consentimento real, espaços para famílias e amizades; observar a diferença entre convite, presença e adesão formal. Diagramas 15.10/14.13. Arco 23: 2050/3168; 22/25 completos. **Retomada exata: linha 2051.**
