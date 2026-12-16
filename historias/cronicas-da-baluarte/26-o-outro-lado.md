@@ -5464,7 +5464,7 @@ Wade começou a procurar canetas nos bolsos. Erika olhou para Saber, que estava 
 
 ### O corredor
 
-A Koneko Toujou percebeu numa quarta-feira, no corredor do primeiro andar, na troca de aula.
+A Koneko Toujou percebeu numa quarta-feira da semana seguinte, no corredor do primeiro andar, na troca de aula.
 
 Ela estava indo da sala de música para a sala de matemática, com o livro embaixo do braço e um pacote de bala de morango na mão. Andava devagar, como sempre. A Koneko nunca tinha pressa. Era a mais nova do clube, a mais baixa, a que menos falava, e a que comia mais doce por dia do que qualquer outra pessoa da escola. Os outros alunos achavam ela fofa. Ninguém chegava perto, porque ela tinha um jeito de olhar que dava vontade de não chegar perto.
 
@@ -5500,7 +5500,7 @@ Não falou nada para ninguém. Guardou a bala no bolso e foi para a aula de mate
 
 O Issei tinha tentado seguir um transferido e tinha falhado. A Koneko sabia disso, porque o Issei tinha contado no clube, envergonhado, e tinha mostrado onde estava escrito no caderno de matemática dele: "Riley. Rua da fábrica. Sumiu em 10 seg. Apareceu ATRÁS."
 
-Ela não ia cometer o mesmo erro.
+Ela não ia cometer o mesmo erro. Ainda assim, estava prestes a tomar uma decisão parecida: buscar respostas sozinha, sem conversar primeiro com os amigos.
 
 Na quinta, quando o Jin-Woo saiu da escola, a Koneko não saiu atrás dele. Saiu dez minutos antes, pelo portão da frente. Deu a volta no quarteirão. Subiu num muro baixo atrás da loja de conveniência. Do muro, pulou para o telhado da lavanderia. Do telhado da lavanderia, para o telhado da casa do lado. Ninguém olhava para os telhados. Ninguém nunca olhava.
 
@@ -5614,17 +5614,27 @@ A Koneko olhou para ele. Pela primeira vez na conversa, olhou direto.
 
 **Koneko:**
 
-— Desde quando você pensa assim, senpai?
+— Você disse que não ia mais esconder as coisas da Buchou.
+
+O Issei ficou sem resposta. Lembrou do Kiba, do Riley e da própria promessa.
 
 **Issei:**
 
-— Sei lá. Desde que eu achei o caderno da Buchou, acho.
+— Disse. E estava certo quando disse. A gente pode contar o que você sentiu sem fingir que entende tudo.
+
+**Koneko:**
+
+— Você acha que ela vai acreditar?
+
+**Issei:**
+
+— Eu acredito em você. Isso já é alguma coisa.
 
 A Koneko tirou a bala de morango do bolso, desembrulhou, pôs na boca.
 
 **Koneko:**
 
-— Tá.
+— Então entra comigo. Eu conto.
 
 ### O que Koneko não contou
 
@@ -5680,11 +5690,23 @@ Koneko segurou a maçaneta.
 
 — Acho que ninguém sabe.
 
-Quando entraram, Rias levantou os olhos do caderno vermelho. Perguntou se eles tinham tido um bom dia. Koneko respondeu que sim. Não era toda a verdade, mas tampouco era uma mentira. Havia tido aulas, encontrado colegas e aprendido que uma sombra podia carregar um silêncio enorme.
+Quando entraram, Rias levantou os olhos do caderno vermelho. Perguntou se eles tinham tido um bom dia. Koneko respondeu que não sabia. Rias fechou o caderno e deixou espaço para ela se sentar.
+
+Koneko contou primeiro o que sentira no corredor. Depois explicou que voltara a observar Jin-Woo e que não sabia o que havia visto. Rias escutou sem interromper. Quando terminou, perguntou se Koneko estava bem e se alguém havia se aproximado dela. Koneko disse que estava bem e que ninguém havia falado com ela.
+
+**Rias:**
+
+— Obrigada por me contar. Da próxima vez, venha até mim antes de tentar descobrir sozinha.
+
+**Koneko:**
+
+— Tá.
+
+Akeno aproximou uma xícara de chá da mesa. Koneko ficou olhando a própria mão sobre o pires. Não tinha deixado de ter medo do que havia sentido, mas já não estava carregando a pergunta sozinha.
 
 Naquela noite, colocou o pacote de balas na mesa do quarto e separou uma folha em branco. Escreveu duas frases: “Eu senti alguma coisa”. “Eu não sei o que era”.
 
-Ficou olhando as palavras até perceber que elas podiam existir juntas. Talvez fosse esse o começo da conversa que precisava ter.
+Ficou olhando as palavras até perceber que elas podiam existir juntas. Agora, a conversa que precisava ter já tinha começado.
 
 ### O exército quieto
 
