@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 13.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1042,6 +1042,9 @@ flowchart TD
  GE20 --> AEG20[Ilha Aegis: construcao Fenrir no mar; capacidade alegada cap 16]
  FE20 --> RES20A[Area residencial, distribuicao de alimentos, portao e centro de missoes]
  GE20 --> RUI20[Ruinas urbanas: missao Unidade 1 caps 17-19]
+ GE20 --> MEMOR20[Abrigo de Iroha: memorial com Crucible cap 22]
+ GE20 --> RIO20[Desfiladeiro e rio: confronto Dyaus Pita caps 24-25]
+ FE20 --> HANG20[Setor privado Baluarte na Sede: uso de Pelicans cap 23]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1074,7 +1077,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 13.1
+## 14. Diagrama de comando das equipes — versão 13.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1852,6 +1855,9 @@ flowchart TD
  U120 --> MEM20[Lenka, Alisa, Kota Fujiki, Soma e Sakura]
  NOV20 --- NUC20C[Extracao nucleo Ouroboros cap 15]
  DESC20 --- OBS20[Slayer e Chief observam missao Fenrir cap 17; sem comando formal da U1]
+ U120 --- IRO20[Iroha Utsugi: integrada por declaracao de Slayer cap 23; formalizacao Fenrir pendente]
+ U120 --- LEAL20[Juramento silencioso ao Slayer cap 22; dupla lealdade sem ato juridico]
+ LID20 --- SEG20[Lindow conduz missao sigilosa da Unidade 1 cap 21]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2735,3 +2741,10 @@ Fim cap 14, caps 15–19 (parcial). Ouroboros neutralizado por ação combinada,
 Na missão em ruínas, Lindow distribui duplas e metas locais; Slayer/Chief acompanham, sem substituir chefia formal Fenrir. Lenka usa manopla, God Arc compacta e moto de interceptação Baluarte; no cap 17 moto está pronta para acionamento, deslocamento efetivo mencionado no 18, a confirmar. Cena de rádio cap 18 diferencia humor de Dante/Lindow, crítica de Sakura, reserva de Soma, resposta de Benio, constrangimento de Rokuro e orientação técnica de Slayer. A fala de Slayer sobre mulheres e idade é autorrelato hiperbólico, não cronologia verificada; comentário generalizante de personagens não define todas as mulheres. No cap 19 civis são barrados por regra de compatibilidade Fenrir, desencadeando crise de valores de Lenka. Não inferir que a Baluarte aprovou essa regra; desfecho dos civis pendente.
 
 **A20-09:** “Bem-vindos à Baluarte” caps 14–15 é saudação ampla do Slayer, sem documento de adesão individual de toda Unidade 1 ou Fenrir. **A20-10:** projeto Aegis anunciado como refúgio universal por Johannes/Kota sem capacidade demonstrada. **A20-11:** extração do núcleo e custódia unilateral são fatos narrados, legitimidade contestada por Johannes; preservar a disputa. **Evento:** cultura alimentar e famílias da Sede, crítica à exclusão civil, laboratório de restauração como projeto histórico; vozes Fenrir mantidas. Diagramas desenhados 13.8/13.1. Arco 20: 720/2045, 19/25 completos. **Retomada exata: linha 721.**
+
+
+### Arco 20 — passagem 5 (linhas 721–900/2045)
+
+Caps 20–25 (parcial). Lenka sai da Sede sem autorização na moto Baluarte, movido pela exclusão dos civis e lembranças de perda. Iroha Utsugi reaparece viva no antigo abrigo; ela afirma que Slayer a resgatou no passado. Narração confirma sua presença atual, mas mecanismo e cronologia do resgate têm apenas falas resumidas, sem cena histórica observada. **A20-12:** cap 21 relata morte autoinfligida anterior e em seguida explica sobrevivência por intervenção de Slayer, sem transição explícita; preservar versões e evitar presumir ressurreição generalizada. Lindow lidera Unidade 1 em viagem sigilosa num Pelican; cap 22 descreve “juramento silencioso de lealdade” ao Slayer, atitude narrativa coletiva, sem ato formal que extinga vínculo Fenrir. Slayer declara Iroha na Unidade 1 cap 23, enquanto autoridade de Tsubaki sobre composição fora confirmada cap 16: **A20-13**, formalização e anuência Fenrir pendentes. Emblema Baluarte de Iroha e equipamento indicam vínculo pessoal, cargo/divisão não nomeados.
+
+Slayer cria memorial com lâmina Crucible no abrigo; recurso energético duradouro é afirmação da cena, manutenção futura desconhecida. Ele usa outra lâmina depois, não inferir estoque infinito pelo gesto teatral. Dyaus Pita aparece no desfiladeiro, desloca ameaça dos Vajras e causa perda civil; Lenka, Iroha e Alisa caem no rio, Sakura/Kota retornam por ordem de Slayer. Alisa apresenta choque e Iroha cuida dela; estado posterior pendente. Motos retornam automaticamente, propriedade/recuperação futura a conferir. Cap 25 inicia com trio vivo e equipamento instável. **A20-14:** cap 20 situa saída de Lenka à noite e cap 21 encontro às 15h, intervalo possível mas não narrado. **Evento:** memorial dos sobreviventes, histórias pessoais e responsabilidade com civis excluídos; relato de Iroha requer curadoria cuidadosa, sem converter poder excepcional em regra universal. Diagramas 13.9/13.2. Arco 20 900/2045, 19/25 completos. **Retomada exata: linha 901.**
