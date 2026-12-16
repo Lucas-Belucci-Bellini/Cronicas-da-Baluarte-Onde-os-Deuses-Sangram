@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 13.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1038,6 +1038,10 @@ flowchart TD
  LAB20 --> DUAL20[Projeto Deidade: Veste e Unidade de Assalto demonstradas caps 10-12]
  INF20 --> RUS20[Resgate de transporte e Su-35 russos no hangar caps 11-13]
  GE20 --> OURO20[Ouroboros: ameaca detectada cap 13, confronto cap 14]
+ OURO20 --> NUC20[Nucleo extraido por November cap 15; custodia Baluarte para pesquisa]
+ GE20 --> AEG20[Ilha Aegis: construcao Fenrir no mar; capacidade alegada cap 16]
+ FE20 --> RES20A[Area residencial, distribuicao de alimentos, portao e centro de missoes]
+ GE20 --> RUI20[Ruinas urbanas: missao Unidade 1 caps 17-19]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1070,7 +1074,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 13.0
+## 14. Diagrama de comando das equipes — versão 13.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1843,6 +1847,11 @@ flowchart TD
  B --- NAG20[Nagumo: piloto da Infinity caps 12-14; identidade com Hajime incerta]
  B --- TAT20[Tatsuya Shiba: intervem contra Ouroboros cap 14]
  B --- BRUS20[Su-35 russos customizados Baluarte: pilotos nao nomeados cap 12]
+ TSU20 --> U120[Unidade 1 Fenrir reorganizada cap 16]
+ U120 --> LID20[Lindow Amamiya: lider]
+ U120 --> MEM20[Lenka, Alisa, Kota Fujiki, Soma e Sakura]
+ NOV20 --- NUC20C[Extracao nucleo Ouroboros cap 15]
+ DESC20 --- OBS20[Slayer e Chief observam missao Fenrir cap 17; sem comando formal da U1]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2717,3 +2726,12 @@ Fim do cap 9, caps 10–14 (parcial). Projeto Deidade mostra **Veste de Combate*
 A Infinity usa camuflagem óptica e hangar amplo; cap 12 dá comprimento 5,6 km, compatível com “quase 6” do cap 6, divergente do 5,69 km anterior sem escolha definitiva. “Nagumo” recebe ordem de Slayer no cap 12; cap 13 a chama **piloto** e cap 14 “Nagumo Hajime”, mas cap 19 anterior usa Hajime/Nagumo como possível duplicação: **A20-06**, identidade e papel até aqui não estabilizados. Nagumo ordena subida à órbita diante de novo sinal, cap 14 mostra reversão para confronto com Ouroboros, sequência possivelmente deliberada; não registrar nave como permanentemente orbital. M808 Scorpion e T-14 Armata narrados como artilharia na nave; equipes proprietárias não explicitadas. Tatsuya Shiba emprega tecnologia/magia fictícia; desfecho do confronto ainda pendente.
 
 **A20-07:** cap 10 afirma Sistema Dual exclusivo de Lenka por sua compatibilidade, declaração de Sakaki sem estudo de outros usuários. **A20-08:** “Nagumo, todos para dentro” cap 12 é ordem ambígua quanto ao destinatário, não prova de comando de Nagumo sobre pilotos russos. **Evento:** evolução documentada da interface de Lenka, resgate aéreo e participação própria da Fenrir; contextualizar tecnologias como ficção, sem criar dispositivo real ou patente nova. Diagramas desenhados 13.7/13.0. Progresso arco 20: 540/2045, 19/25 completos. **Retomada exata: arco 20, linha 541.**
+
+
+### Arco 20 — passagem 4 (linhas 541–720/2045)
+
+Fim cap 14, caps 15–19 (parcial). Ouroboros neutralizado por ação combinada, **NOVEMBER extrai o núcleo** e Slayer declara custódia Baluarte para testes; Johannes contesta propriedade. A proposta de regenerar biosfera é promessa de Slayer, ainda não resultado. Projeto Aegis de Johannes ocupa **ilha em construção no mar**, capacidade para toda a humanidade é fala de Kota atribuída ao diretor, não dado confirmado. No cap 16 **Tsubaki reorganiza Unidade 1**, com Lindow líder, Lenka, Alisa, Kota Fujiki, Soma e Sakura; grupo institucional Fenrir apesar de apoio técnico Baluarte. Kota apresenta família, mãe e irmã Erina; distribuição de comida com emblema Baluarte é vista na área interna. A reação da mãe à designação mostra custo familiar, enquanto Lenka contrasta segurança interna e fome externa.
+
+Na missão em ruínas, Lindow distribui duplas e metas locais; Slayer/Chief acompanham, sem substituir chefia formal Fenrir. Lenka usa manopla, God Arc compacta e moto de interceptação Baluarte; no cap 17 moto está pronta para acionamento, deslocamento efetivo mencionado no 18, a confirmar. Cena de rádio cap 18 diferencia humor de Dante/Lindow, crítica de Sakura, reserva de Soma, resposta de Benio, constrangimento de Rokuro e orientação técnica de Slayer. A fala de Slayer sobre mulheres e idade é autorrelato hiperbólico, não cronologia verificada; comentário generalizante de personagens não define todas as mulheres. No cap 19 civis são barrados por regra de compatibilidade Fenrir, desencadeando crise de valores de Lenka. Não inferir que a Baluarte aprovou essa regra; desfecho dos civis pendente.
+
+**A20-09:** “Bem-vindos à Baluarte” caps 14–15 é saudação ampla do Slayer, sem documento de adesão individual de toda Unidade 1 ou Fenrir. **A20-10:** projeto Aegis anunciado como refúgio universal por Johannes/Kota sem capacidade demonstrada. **A20-11:** extração do núcleo e custódia unilateral são fatos narrados, legitimidade contestada por Johannes; preservar a disputa. **Evento:** cultura alimentar e famílias da Sede, crítica à exclusão civil, laboratório de restauração como projeto histórico; vozes Fenrir mantidas. Diagramas desenhados 13.8/13.1. Arco 20: 720/2045, 19/25 completos. **Retomada exata: linha 721.**
