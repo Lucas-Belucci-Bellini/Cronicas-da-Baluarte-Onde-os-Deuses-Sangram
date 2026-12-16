@@ -6,12 +6,15 @@ import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
+import android.os.Build;
 import android.webkit.WebResourceError;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.webkit.ServiceWorkerClient;
+import android.webkit.ServiceWorkerController;
 
 import org.json.JSONObject;
 
@@ -21,6 +24,8 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.io.ByteArrayInputStream;
 import java.nio.charset.StandardCharsets;
+import java.util.HashMap;
+import java.util.Map;
 
 /**
  * Biblioteca Baluarte para Android.
@@ -41,6 +46,8 @@ public class MainActivity extends Activity {
     // Não depende da janela de publicação da Vercel.
     private static final String LEITOR = "https://baluarte.local/arco26";
     private static final String RAW = "https://raw.githubusercontent.com/" + BuildConfig.REPO + "/main/historias/cronicas-da-baluarte/26-o-outro-lado.md";
+    private static final String GITHUB_MAIN = "https://raw.githubusercontent.com/" + BuildConfig.REPO + "/main";
+    private static final String GITHUB_DADOS = "https://raw.githubusercontent.com/" + BuildConfig.REPO + "/app-data/site/public";
     private WebView web;
 
     @Override
@@ -58,10 +65,22 @@ public class MainActivity extends Activity {
         s.setUseWideViewPort(true);
         s.setUserAgentString(s.getUserAgentString() + " BibliotecaBaluarteApp/" + BuildConfig.VERSION_NAME);
 
+        // Os Service Workers do site tambem recebem os dados atuais, nao apenas a cache da Vercel.
+        if (Build.VERSION.SDK_INT >= 24) {
+            ServiceWorkerController.getInstance().setServiceWorkerClient(new ServiceWorkerClient() {
+                @Override
+                public WebResourceResponse shouldInterceptRequest(WebResourceRequest request) {
+                    return respostaGitHub(request.getUrl());
+                }
+            });
+        }
+
         web.setWebViewClient(new WebViewClient() {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
                 Uri uri = req.getUrl();
+                WebResourceResponse atualizado = respostaGitHub(uri);
+                if (atualizado != null) return atualizado;
                 if ("baluarte.local".equals(uri.getHost()) && "/arco26".equals(uri.getPath())) {
                     return paginaLeitor();
                 }
@@ -119,6 +138,54 @@ public class MainActivity extends Activity {
             startActivity(new Intent(Intent.ACTION_VIEW, u));
         } catch (ActivityNotFoundException e) {
             // nenhum app para abrir: fica onde está
+        }
+    }
+
+    /**
+     * O site da Vercel fornece apenas a interface visual. As partes Markdown são
+     * buscadas da main; os índices regenerados pelo GitHub Actions vêm de app-data.
+     * Para arquivos indisponíveis, devolve null e preserva a versão do site.
+     */
+    private WebResourceResponse respostaGitHub(Uri pedido) {
+        if (!"https".equals(pedido.getScheme()) || !HOST.equals(pedido.getHost())) return null;
+        String caminho = pedido.getEncodedPath();
+        if (caminho == null) return null;
+        String origem;
+        String tipo;
+        if (caminho.startsWith("/historias/") && caminho.endsWith(".md")
+                && !caminho.contains("..") && !caminho.contains("%2e")) {
+            origem = GITHUB_MAIN + caminho;
+            tipo = "text/markdown";
+        } else if (caminho.startsWith("/dados/") && caminho.endsWith(".json")
+                && !caminho.contains("..") && !caminho.contains("%2e")) {
+            String nome = caminho.substring("/dados/".length());
+            if (!nome.equals("catalogo.json") && !nome.equals("atlas.json")
+                    && !nome.equals("estatisticas.json") && !nome.equals("garagem.json")
+                    && !nome.equals("arsenal.json") && !nome.equals("fotos-personagens.json")) return null;
+            origem = GITHUB_DADOS + caminho;
+            tipo = "application/json";
+        } else {
+            return null;
+        }
+        try {
+            HttpURLConnection c = (HttpURLConnection) new URL(origem).openConnection();
+            c.setConnectTimeout(9000);
+            c.setReadTimeout(25000);
+            c.setRequestProperty("Accept", tipo);
+            c.setRequestProperty("Cache-Control", "no-cache");
+            if (c.getResponseCode() != 200) {
+                c.disconnect();
+                return null;
+            }
+            WebResourceResponse resposta = new WebResourceResponse(tipo, "UTF-8", c.getInputStream());
+            Map<String, String> cabecalhos = new HashMap<>();
+            cabecalhos.put("Cache-Control", "no-store");
+            cabecalhos.put("Access-Control-Allow-Origin", "*");
+            resposta.setResponseHeaders(cabecalhos);
+            return resposta;
+        } catch (Exception e) {
+            // Sem conexao com GitHub: permitir que o proprio site tente a copia guardada.
+            return null;
         }
     }
 
