@@ -7269,6 +7269,33 @@ Issei ergueu a cabeça, surpreso.
 Gasper apontou a linha. Durante alguns segundos os dois discutiram apenas números, e aquilo foi bom.
 
 
+### Um convite sem tela
+
+Na hora do chá, Rias deixou um recado junto à porta do quarto: naquele dia ninguém precisaria apresentar relatório sobre os transferidos. O clube se reuniria para conversar sobre as tarefas da semana, e Gasper poderia aparecer quando quisesse.
+
+Gasper ouviu os passos no corredor e abriu a porta só o suficiente para ver a folha. O convite não exigia uma resposta. Isso fazia diferença.
+
+Mais tarde, uma voz conhecida veio da sala.
+
+**Issei:**
+
+— Se alguém souber por que minha bicicleta está fazendo aquele barulho, pode me ajudar?
+
+Kiba respondeu que provavelmente faltava óleo na corrente. Xenovia perguntou se aquilo podia ser resolvido com uma espada. Akeno disse que preferia não testar. Gasper riu antes de perceber que estava rindo.
+
+Ele se aproximou da porta. Ainda não queria entrar na sala inteira, onde todos poderiam olhar para ele ao mesmo tempo, mas conseguiu ficar à vista durante alguns segundos. Rias foi a primeira a notar. Não anunciou sua chegada nem pediu que contasse o que tinha acontecido com o computador.
+
+**Rias:**
+
+— Tem chá, se quiser.
+
+**Gasper:**
+
+— O-obrigado. Talvez daqui a pouco.
+
+Depois voltou para o quarto e deixou a porta entreaberta. O pendrive vermelho continuou guardado. A fotografia permanecia uma pergunta, mas não precisava ocupar todos os minutos de seu dia. Do lado de fora, os amigos discutiam a corrente de uma bicicleta. A conversa continuou sem ele, e continuaria quando decidisse participar.
+
+
 <!-- fim do capítulo 13 -->
 
 ## Capítulo 14 — Um contrato com o Dante
