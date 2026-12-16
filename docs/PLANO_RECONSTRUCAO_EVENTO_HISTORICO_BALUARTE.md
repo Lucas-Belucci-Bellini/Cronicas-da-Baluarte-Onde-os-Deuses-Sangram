@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.3
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.4
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1084,6 +1084,11 @@ flowchart TD
  TF22 --> EGI22[Egito: tumba dos Primes, piramides e perimetro NEST]
  TF22 --> MATR22[Matriz da Lideranca: fragmentada no cap 3]
  INF20 --> FRT22[Quarenta aeronaves ECHO-FOXTROTT-GOLF-HOTEL cap 5]
+ TF22 --> USA22[Estados Unidos: jurisdicao Baluarte reivindicada caps 10-12]
+ USA22 --> CHI22[Chicago: centro de infraestrutura proposto cap 10]
+ USA22 --> WAS22[Washington: Infinity chega, protestos politicos cap 11-12]
+ WAS22 --> PORT22[Portal Terra Oca de 5 km: construcao iniciada cap 12]
+ WAS22 --> QGW22[Fortaleza Washington: projeto e fundacoes cap 12]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1116,7 +1121,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.6
+## 14. Diagrama de comando das equipes — versão 14.7
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1962,6 +1967,9 @@ flowchart TD
  B --- DEC22[Decepticons: Megatron, Starscream e Soundwave antagonistas]
  B --- AER22[Cap 5: ECHO F-35, FOXTROTT F-22, GOLF A-10, HOTEL Su-57]
  B --- SHW22[Shockwave: analise e comunicacoes com Nagumo na Infinity]
+ NEST22 --- INC22[Morshower declara incorporacao a Baluarte cap 10; alcance politico contestado]
+ AUT22 --- OPT22[Optimus restaurado cap 8; coopera na derrota de Fallen cap 10]
+ NEST22 --> MOR22[Morshower: general; acordo relatado por holograma cap 10]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2982,3 +2990,12 @@ Fonte: [arco 22](../historias/cronicas-da-baluarte/22-o-despertar-do-ferro.md), 
 Infinity chega à Terra da crise Fallen; capítulo 22 anterior anunciou também Cybertron, mas aqui o destino realizado é órbita terrestre e Egito. **NEST**, Major William Lennox, Simmons e grupo de Sam/Mikaela/Leo são externos; conversa por canal interceptado e depois contato direto não equivale a integração institucional. Optimus Prime deste mundo está morto no início; corpo sob proteção de Lennox/Baluarte, reativação ainda pendente. Matriz da Liderança se desfaz em fragmentos na tumba dos Primes cap 3. Shockwave atua com Nagumo em comunicações e rastreio; relação passada com Soundwave é afirmação de Slayer, não genealogia técnica comprovada. Soundwave detecta entrada da Infinity, enquanto a nave tenta ocultar a presença.
 
 No Egito, Baluarte monta perímetro com NEST. **Cap 5 distribui explicitamente 40 aeronaves:** ECHO dez F-35, FOXTROTT dez F-22, GOLF dez A-10, HOTEL dez Su-57, em duas esquadrilhas cada. É forte evidência contra mapa de equipes do arco 21 cap 53 (ECHO Jaegers, FOXTROTT Ghost, GOLF/Hotel não aéreos). Registrar ambas as versões, sem transferências documentadas. CHARLIE “Blue Team” recebe ordem de cobertura aérea cap 4, mas não há explicação de plataforma aeronáutica: **A22-01**. Quantidades por esta missão, não frota total. Slayer fala extensamente com Shockwave e Lennox, delega engenharia e esquadrilhas; Simmons mantém humor de observador civil. **A22-02:** cap 1 pede silêncio rádio, cap 2 estabelece contato com Lennox, mudança tática não explicitada. **Evento:** patrimônio das pirâmides e história Cybertron com curadoria, maquetes de aeronaves e mapa de colaboração NEST/Baluarte, preservando autonomia de Autobots. Diagramas 15.3/14.6. Arco 22: 180/1384; 21/25 completos. **Retomada exata: linha 181.**
+
+
+### Passagem 2 — linhas 181–360, fim cap 6 e capítulos 8–12 (parcial)
+
+Devastator se forma perto de Gizé e ameaça pirâmide; cap 9 diz que Godzilla o destruiu, sem cena direta de desfecho entre os trechos. Sam reconstitui Matriz após visão dos Primes e restaura Optimus cap 8; experiência metafísica de Sam é narrada como visão, não testemunhada por demais personagens. Megatron/Starscream escapam cap 9. Slayer e Optimus derrotam The Fallen cap 10. O **General Morshower** declara incorporação da NEST à estrutura Baluarte em nome do governo e aliados; uma autorização militar é narrada, mas um congressista contesta cessão de soberania e o presidente ainda não expressou aceitação própria no cap 12. Distinguir incorporação da NEST de transferência automática do Estado.
+
+Slayer propõe Chicago como centro, depois reivindica controle dos EUA inteiros; Morshower diz que detalhes serão tratados em Washington. Na capital, Slayer anuncia jurisdição nacional e construção imediata, sob protestos políticos. **Portal de 5 km** próximo ao Pentágono: construção iniciada, não conexão operacional comprovada ainda. **Fortaleza Washington**: projeto e fundações, não sede concluída. Espaço para Infinity, FOXTROTT/F-22 e hangares ECHO/Jaegers são especificações planejadas. **A22-03:** cap 5 ECHO opera F-35, cap 12 ECHO Jaegers; mantém conflito de composição, talvez função mista, sem transferência declarada. **A22-04:** cap 9 atribui destruição do Devastator a Godzilla em diálogo/narração breve, cap 6 deixa ameaça aberta; registrar salto de cena. **A22-05:** Morshower chama Slayer comandante supremo do território, mas Senado questiona legitimidade; patente militar e soberania civil diferentes.
+
+**Evento:** mapa da cronologia Egito–Washington, arquitetura do portal e fortaleza com estado planejado, parceria NEST/Autobots e divergência sobre autoridade. Diagramas 15.4/14.7. Arco 22 360/1384; 21/25 completos. **Retomada exata: linha 361.**
