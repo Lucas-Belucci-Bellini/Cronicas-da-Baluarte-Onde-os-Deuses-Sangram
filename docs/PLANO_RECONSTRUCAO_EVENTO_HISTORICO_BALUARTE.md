@@ -4031,3 +4031,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 35 — A biblioteca escondida:** 4.891 palavras (24,46 min). A entrada da equipe de Arthur foi condensada, preservando o caderno de Stannard, a conversa entre Kathyln e Rias e o encontro com Sylvie. A reação de Benio aos demônios e a reunião da tarde seguem como estavam.
 - **Estrutura e duração:** 90 títulos e 90 encerramentos preservados. As estimativas incluem marcação Markdown e não substituem uma leitura em voz alta. Nenhum arquivo narrativo dos arcos 1–25 foi alterado nesta passagem.
 - **Diagramas cumulativos:** mestre v15.38 e comando v14.41. Este lote aprofunda relações já registradas, sem alterar vínculos de comando. Próximo lote: capítulos 36–38.
+
+
+### Passagem 25 — treinos e retorno a Kuoh, capítulos 36–38 (16/12/2026)
+
+- **Capítulo 36 — O Ghost e o irmão:** 4.737 palavras estimadas (23,69 min a 200 palavras/min). Slayer conversa com Koneko sobre seus limites e sua escolha de pedir apoio; Deadpool distribui água depois do treino, sem transformar a insegurança dela em piada. Preservadas as cenas de Dante, dos aviões e da conversa entre Ghost e Sirzechs.
+- **Capítulo 37 — Sombras e balanços:** 4.731 palavras (23,66 min). A equipe BRAVO assume que sua observação teve custo para Rias e os amigos. Rias pede a lista das imagens mantidas, sem aceitar automaticamente as desculpas. Slayer e Kratos conversam na estufa enquanto Asia mantém a iniciativa de rezar.
+- **Capítulo 38 — A porta do porão:** 4.944 palavras (24,72 min). Condensada a passagem pelo salão OSCAR e pelas instalações DELTA, mantendo os personagens apresentados e os dois portais distintos. Slayer explica que a Terra Oca também é casa, e que uma visita requer combinar com seus moradores. O retorno a Kuoh continua pelo armário da casa pequena.
+- **Estrutura e continuidade:** 90 títulos e 90 marcadores de fim mantidos; arcos 1–25 não alterados. A decisão de Rias sobre os registros da BRAVO segue aberta. Estimativas de duração por divisão em 200 palavras/minuto incluem marcação Markdown.
+- **Diagramas cumulativos:** mestre v15.39 e comando v14.42; as alterações ampliam relações de visita, cuidado e responsabilidade, sem criar hierarquia entre a família Gremory e a Baluarte. Próximo lote: capítulos 39–41.
