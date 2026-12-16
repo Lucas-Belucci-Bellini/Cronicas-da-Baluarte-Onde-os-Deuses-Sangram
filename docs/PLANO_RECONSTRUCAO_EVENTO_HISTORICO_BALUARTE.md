@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.10
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.11
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1117,6 +1117,9 @@ flowchart TD
  LAB23 --> VEL25023[Veldora aceita guardar andar 250 cap 48]
  TEMP23 --- SAR23[Sarion: Elmesia recebe convite; viagem contestada caps 44-48]
  TEMP23 --- BLU23[Blumund: Fuze recebe convite e alerta cap 41]
+ TEMP23 --- KHUS23[Tengu/Montanhas Khusha: rota proposta, territorio sagrado cap 55]
+ TEMP23 --- FAL23[Falmen: Youm rei; divida perdoada cap 60]
+ TEMP23 --> FLIGHT23[Voo inaugural Dreadnought: prometido para festival cap 59]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1149,7 +1152,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.13
+## 14. Diagrama de comando das equipes — versão 14.14
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2032,6 +2035,11 @@ flowchart TD
  B --- V23[V: mencionado como parceiro de Ellen e missao Jin-Woo]
  B --- ELM23[Elmesia: imperatriz; convite ao festival]
  ELM23 --- ER23[Erald: pai de Ellen; autorizacao forjada em cap 47]
+ RIM23 --- GAZ23[Gazel: rei Dwargon; critica diplomacia]
+ RIM23 --- YOU23[Youm: rei Falmen; divida perdoada]
+ RIM23 --- GOZ23[Gozu e Mezu: tribos juram lealdade a Tempest]
+ RIM23 --- MOM23[Momiji: lider Tengu; alianca e casamento propostos]
+ B --- DAN23[Dante: humor na recepcao Tengu cap 56]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3131,3 +3139,10 @@ Rimuru convida Fuze e Yuuki Kagurazaka ao festival por meio de Blumund cap 41; F
 Sarion recebe convite: Elmesia quer ir, Erald se opõe, Ellen e V apresentam relação amorosa caps 44–48. Elmesia usa sinete de Erald enquanto ele está incapaz de responder: **A23-23**, isso não é consentimento nem autorização válida apenas porque a narrativa chama “oficial”; reescrita deve reconhecer falsificação e reação política. V relata possível retorno temporal no mundo de Sung Jin-Woo e missão futura; é **hipótese dele**, não evento já realizado. **A23-24:** cap 45 descreve compras anteriores de Elmesia/Ellen na Terra Oca e Dreadnought, mas cap 44 introduz a imperatriz como quem apenas ouviu notícias da tecnologia; continuidade de informação e deslocamentos precisa ser tratada. Fuze e Elmesia mantêm autonomia política, não viram integrantes da Baluarte por convite.
 
 Festival continua em preparação: arena, turismo, gastronomia e voo inaugural planejado; cap 42 chama Dreadnought pronta para voo, cap 39 ainda 98%, e cap 43 constrói labirinto. **A23-25:** cap 41 afirma que nave pairará sobre Tempest durante o festival, anúncio de Rimuru, ainda não fato observado. **Vozes:** Fuze reage com pânico cômico; Ramiris negocia e se empolga com criação, Veldora escolhe função ligada a mangá/comida, Shuna freia conflito, Elmesia provoca Erald, Ellen afirma própria escolha. Slayer aparece pouco nesses capítulos e é descrito sobretudo como símbolo ameaçador; oportunidade de mostrar sua curiosidade e humor já vistos no cap 35. **Evento:** reservar áreas de labirinto/culinária, encontro de delegações com consentimento real, espaços para famílias e amizades; observar a diferença entre convite, presença e adesão formal. Diagramas 15.10/14.13. Arco 23: 2050/3168; 22/25 completos. **Retomada exata: linha 2051.**
+
+
+### Passagem 6 — linhas 2051–2440, fim cap 51 e capítulos 52–62 (parcial)
+
+Conselho de Tempest decide deixar Slayer fora de audiência para evitar intimidação cap 51, mas Rimuru o convoca cap 52 para intimidar líderes Gozu/Mezu, que prometem parar hostilidades e depois juram lealdade a **Tempest** cap 53. **A23-26:** mudança de decisão ocorre em capítulo seguinte sem reflexão; lealdade obtida por medo difere de acordo livre. Filhos de Dagruel entram para treino com Shion, sem adesão à Baluarte. Elfos deslocados recebem proposta de refúgio no labirinto, investigação sobre Cazac segue cap 54. Tengu de Momiji contestam túnel nas Montanhas Khusha; Kaede propõe aliança e casamento Momiji–Benimaru cap 55. **A23-27:** proposta de Kaede e bênção de Hakurou não constituem consentimento dos dois; Momiji/Albis disputam em tom cômico cap 56, sem casamento confirmado. Dante chega para brincar com a situação e oferece exemplo da energia irreverente que o autor quer preservar.
+
+Slayer alerta Rimuru para comportamento do grupo do Herói da Luz cap 57, mas baseia previsão em caracterização genérica; chegada ainda pendente. Gazel critica impacto diplomático da Dreadnought cap 58 e Youm, rei de Falmen, visita cap 59. Rimuru **perdoa dívida de guerra de Falmen** cap 60 e Slayer apoia por estabilidade; decisão de Rimuru sobre sua dívida, não transferência de recurso da Baluarte. Rimuru parte em Pelican para Academia de Engracia cap 61, com conversa Yuuki iniciada cap 62. **A23-28:** caps 56 e 59 dizem Dreadnought já flutuar sobre Tempest, mas cap 58 anuncia saída da baia apenas no clímax e cap 59 promete “primeiro voo oficial” futuro; separar deslocamento preliminar de inauguração ou corrigir posição. **A23-29:** cap 57 chama quatro itens de “cinco pontos” e só enumera quatro antes do quinto, recurso dramático compreensível, mas contagem precisa. **Vozes:** Gazel repreende Rimuru como aliado, Youm tem preocupação administrativa e humor, Dante provoca, Momiji recusa obra invasiva em montanha sagrada, Slayer fala ao justificar apoio econômico. **Evento:** exibir trajetos de diplomacia, culinária e territórios com consulta local, humor Dante, participação de chefes civis e respeito a adesões voluntárias. Diagramas 15.11/14.14. Arco 23: 2440/3168; 22/25 completos. **Retomada exata: linha 2441.**
