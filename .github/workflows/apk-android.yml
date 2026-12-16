@@ -32,6 +32,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Empacotar biblioteca completa
+        run: |
+          cd site
+          npm ci
+          npm run build
+          cd ..
+          mkdir -p android/app/src/main/assets/biblioteca
+          cp -a site/dist/. android/app/src/main/assets/biblioteca/
+          test -f android/app/src/main/assets/biblioteca/index.html
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
