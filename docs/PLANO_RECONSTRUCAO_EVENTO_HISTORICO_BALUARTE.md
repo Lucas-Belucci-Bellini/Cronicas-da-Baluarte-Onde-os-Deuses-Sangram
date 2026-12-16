@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -998,6 +998,12 @@ flowchart TD
  DANOS17 --- MAN17
  SAI17 --- VAZ17
  RESD16 --- DISTMEM17[Alteração localizada de memórias cap 20: evento distinto; relação pendente]
+ ITO16 --- PORT17[Porto de Itogami: recepção diplomática]
+ PORT17 --- OCE17[Oceanus Grave: navio de Vatler]
+ P70417 --- RECUP17[Câmaras de recuperação Stark: tecnologia ficcional]
+ P70417 --- CMD17[Centro de comando cap 25]
+ LAZ17 --- MULT17[Salão multifuncional]
+ VAZ17 --- GAB17[Gabinete de Natsuki]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1030,7 +1036,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 12.2
+## 14. Diagrama de comando das equipes — versão 12.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1736,6 +1742,16 @@ flowchart TD
  NAT17 --- FISC17[Fiscalização local e exigência de autorização cap 19]
  KOJ16 --- AUTON17[Autonomia questionada caps 20 a 21; comando não confirmado]
  YUK17 --- AUTON17
+ B --- VAT17[Dimitrie Vatler: líder de comitiva externa]
+ VAT17 --- SAY17[Sayaka Kirasaka: escolta diplomática Rei Leão cap 24]
+ SAY17 --- YUK17
+ YUK17 --- ESC17[Escolta oficial de Kojou: convite cap 25]
+ ESC17 --- KOJ16
+ MI16 --- RECUPCO17[Apoio à recuperação cap 23]
+ STARK16 --- RECUPCO17
+ NAT17 --- DIP17[Interlocução diplomática local caps 24 a 25]
+ DIP17 --- VAT17
+ DP17 --- APRES17[Apresentador informal cap 21]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2412,3 +2428,7 @@ Final cap 13, caps 14–16 e início 17. Festa Histórica explicitamente denomin
 ### Arco 17 — quinta passagem (linhas 721–900)
 
 Final cap 17, caps 18–20 e início 21. Asagi e Yaze descobrem identidade de Kojou como Quarto Progenitor; Strange e Wanda alteram suas memórias no cap 20, com aprovação de Slayer. Intervenção localizada distinta do reset anterior, relação causal não confirmada. Equipes permanentes de Strange e Wanda pendentes. Natsuki exige autorização para novos eventos cap 19 e reafirma autoridade local; não subordinada. Slayer organiza recuperação das instalações, Chief colabora. Kojou questiona autonomia, Yukina demonstra preocupação, Wanda ambivalência, Strange confiança técnica, Yaze solidariedade, Asagi persistência. Centralidade de Kojou não comprova comando. Consequências materiais, escolares, comunitárias e de comunicação da Festa Histórica registradas criticamente; não reproduzir consumo de álcool por menores, condutas perigosas, ocultação ou violação de consentimento. Para evento: manutenção, autorização civil, programação adequada, comunicação acessível e autonomia dos participantes. Diagramas 12.9/12.2. Progresso 16/25 (64%). Retomada arco 17 linha 901. Originais, main e Vercel preservados.
+
+### Arco 17 — sexta passagem (linhas 901–1080)
+
+Final cap 21, caps 22–24 e parte 25. Sayaka Kirasaka retorna como escolta da comitiva de Dimitrie Vatler pela Organização Rei Leão. Vatler lidera delegação externa e envia convite ao prédio 704 para banquete no Oceanus Grave; comparecimento ainda não confirmado. Yukina designada escolta de Kojou segundo comunicação institucional. Natsuki interlocutora local, sem subordinação à Baluarte. Porto de Itogami, Oceanus Grave, câmaras de recuperação Stark, centro de comando, gabinete de Natsuki e salão multifuncional. MIKE auxilia recuperação; recruta sob tutela de Slayer cap 25 não comprova comando permanente. Deadpool apresentador informal, Kratos orientador circunstancial, Chief acompanha atividades. Competição extrema termina em exaustão; apostas e uso de orçamento público são contradições narrativas, não propostas. Alterações corporais sobrenaturais são ficção, não referência de saúde. Para evento: recepção diplomática, banquete, apresentação humorística, atividades recreativas seguras e apoio médico. Diagramas 13.0/12.3. Progresso 16/25 (64%). Retomada arco 17 linha 1081. Originais, main e Vercel preservados.
