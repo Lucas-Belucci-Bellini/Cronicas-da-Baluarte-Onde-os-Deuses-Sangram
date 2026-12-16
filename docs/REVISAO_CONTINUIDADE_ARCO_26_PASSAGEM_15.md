@@ -1,0 +1,15 @@
+# Revisão de continuidade — Arco 26
+
+### Passagem 15 — auditoria de continuidade 9–11 (16/12/2026)
+
+Leitura direta da versão de trabalho do arco 26, capítulos 6–12, com foco em 9–11. Esta passagem é **diagnóstico**, não expansão concluída: mantêm-se as contagens preliminares de 2.069, 2.387 e 1.900 palavras (200 palavras/min) da Passagem 14, até nova medição.
+
+- **Capítulo 9, cronologia:** a subseção «O convite que ainda faltava» começa com «Naquele mesmo fim de tarde, antes de deixar o laboratório», depois da visita às 17h, permanência até 18h05 e encontro de Azazel com Rias e Issei na esquina. Reescrever a transição como conversa depois da visita, em local inequívoco, sem afirmar que Rias ainda estava no laboratório. A frase «vou falar com ela amanhã» precisa respeitar que a visita ocorre **sexta-feira**; sábado é possível, mas não presumir dia letivo.
+- **Capítulo 9, expansão:** construir consequências da visita para Azazel e Price, além de resposta formal ao convite de Sona. Evitar tratar a segurança de Price como prova de que ele é superior a todos os personagens; Azazel conhece seus próprios limites e não identificou a tecnologia. Fazer Rias escolher comunicação e verificação, não confronto.
+- **Capítulo 10, expansão:** aprofundar o que Kiba e Erika descobrem por meio de cooperação escolar ou outra conversa sem transformar a escola em arena. Preservar o treino controlado e a supervisão do professor, o contraste com Xenovia e Saber e o comentário de Shirou sobre o convite mal formulado. A aula acontece **terça-feira**, depois da sexta anterior.
+- **Capítulo 11, duplicidade:** após «Então entra comigo. Eu conto», a subseção «O que Koneko não contou» reinicia a hesitação à porta, repetindo parte da decisão que Koneko e Issei já tomaram. Fundir os dois momentos em um único processo emocional, distinguindo o que ela sentiu, o que observou e o que ainda não pode provar. Reduzir repetição antes de expandir.
+- **Capítulo 11, ética e consequência:** há observação por telhados na quinta-feira apesar da lição anterior do Issei sobre seguir Ghost; reconhecer a falha como escolha equivocada e sustentar a consequência em conversa com Rias. Jin-Woo percebe Koneko, mas não a ameaça; suas ordens às sombras oferecem contraste com o medo dela, sem revelar prematuramente toda a natureza do Monarca.
+- **Cronologia global:** cap. 9 sexta-feira; cap. 10 terça-feira seguinte; cap. 11 quarta e quinta da mesma semana. Conferir se a ida de Koneko ao clube depois da observação de quinta não contradiz o horário escolar e o cap. 12, que abre em uma sexta posterior.
+- **Regra dracônica:** preservar «dois dragões reconhecidos e dois sinais não classificados» do cap. 6, a percepção parcial de Albion no cap. 16 e o status não confirmado de Kamish/Serrat; não converter quatro sinais em quatro dragões identificados.
+
+**Próxima intervenção narrativa:** expandir 9–11 em blocos de duas ou três unidades de cena, medir 3.000–5.000 palavras por capítulo, rever transições e então atualizar os diagramas cumulativos apenas com relações efetivamente escritas. Os arcos 1–25 permanecem intocados; não realizar merge.
