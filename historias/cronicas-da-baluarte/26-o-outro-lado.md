@@ -8983,6 +8983,51 @@ Issei riscou uma seta que havia desenhado ligando todos os sinais ao portão. Su
 No lado de fora, Kuoh continuava silenciosa. Nenhum dos dois dragões sabia dizer quem eram aquelas presenças. Por uma noite, aceitar não saber era a única decisão responsável que podiam tomar.
 
 
+### O que Bikou resolveu guardar
+
+Antes de deixar Kuoh, Bikou encontrou um banco vazio na plataforma e se sentou. Vali permaneceu alguns passos adiante, olhando o painel de horários. O companheiro ainda tentava encaixar a cena do portão em alguma história conhecida.
+
+**Bikou:**
+
+— Eu ia contar para todo mundo que você fez uma viagem e voltou sem lutar.
+
+Vali virou o rosto.
+
+**Vali:**
+
+— Pode contar.
+
+Bikou não esperava aquela resposta. Mexeu no pacote de amendoins, procurando o último.
+
+**Bikou:**
+
+— Mas acho que não vou. Eles vão transformar isso numa história que não aconteceu.
+
+**Vali:**
+
+— Que história?
+
+**Bikou:**
+
+— A de que você foi derrotado. Ou a de que encontrou um inimigo. Nenhuma das duas é verdade.
+
+Vali considerou por um instante. Não havia tomado um golpe, não fizera um desafio e não recebera uma ameaça. Mesmo assim, saía da cidade sabendo menos sobre a própria medida de força do que quando chegara.
+
+**Vali:**
+
+— Então diga que eu encontrei uma pergunta.
+
+**Bikou:**
+
+— Isso parece ainda mais ridículo.
+
+**Vali:**
+
+— Melhor que inventar uma luta.
+
+O trem chegou com um aviso alto. Bikou se levantou e seguiu Vali. Guardaria a história, pelo menos por enquanto, como uma visita interrompida, não como prova de qualquer ranking de poder.
+
+
 <!-- fim do capítulo 16 -->
 
 ## Capítulo 17 — O quadro na parede
@@ -9505,6 +9550,47 @@ Gasper segurou a ponta do cobertor.
 Ele assentiu. Akeno ofereceu mais chá; desta vez Gasper aceitou. Era um gesto pequeno, mas feito diante dos outros sem precisar se esconder inteiramente.
 
 Do outro lado da sala, Issei observou a cena. Durante semanas, pensara que coragem era sair para procurar uma resposta antes de todo mundo. Agora via que também podia ser abrir a porta por alguns minutos e dizer que ainda não estava pronto.
+
+
+### O dia seguinte começa agora
+
+Rias guardou o envelope numa pasta de documentos escolares. Só poderia entregá-lo na segunda-feira, quando a secretaria estivesse aberta. O resto do clube começava a se dispersar.
+
+Akeno fechou a caixa dos alfinetes. Kiba recolheu os pedaços de barbante que haviam tirado do quadro. Xenovia examinou a sala, como se procurasse uma última objeção à decisão.
+
+**Xenovia:**
+
+— Parece pouco, depois de tanta coisa.
+
+**Rias:**
+
+— É pouco. Mas é algo que podemos fazer sem colocar ninguém contra a parede.
+
+Issei perguntou se devia entregar o envelope em mãos. Rias negou.
+
+**Rias:**
+
+— Pela secretaria. Assim ele chega à pessoa responsável sem parecer que estamos cercando a casa de novo.
+
+Koneko aprovou com um aceno. Sua própria tentativa de conseguir respostas sozinha ainda era recente demais para que a esquecesse.
+
+**Koneko:**
+
+— E se ele não responder até quarta?
+
+**Rias:**
+
+— Nós esperamos. Não vamos trocar a palavra convite por cobrança só porque estamos ansiosos.
+
+Asia olhou o envelope, depois o papel em branco que ficara sobre a mesa. Pegou a folha e escreveu uma pequena lista de coisas para a próxima reunião: chá, xícaras, lugares para todos. Acrescentou uma última palavra no canto: «escutar».
+
+Akeno leu e sorriu.
+
+**Akeno:**
+
+— Acho que essa é a parte mais importante.
+
+A sala foi ficando vazia. Quando Rias apagou a luz, o envelope ficou guardado, e o quadro permaneceu na parede. Nenhum dos dois oferecia uma resposta pronta. Juntos, eram uma maneira de lembrar por que a próxima pergunta precisava ser diferente das anteriores.
 
 
 <!-- fim do capítulo 17 -->
