@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.35
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.36
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1215,6 +1215,10 @@ flowchart TD
   A26TREINO21 --> A26VOO21[Cap 25: primeiro voo sobre a proa; janela acesa sem resposta de radio]
   A26VOO21 --> A26PULSO21[Cap 26: Gasper e Sona correlacionam pulso com uso da casa]
   A26PULSO21 -.-> A26VOZ21[Rias rejeita imitar o sinal; contato por voz ainda pendente]
+  A26PULSO21 --> A26MESA22[Cap 27: Baluarte debate receber a tripulacao; sem consenso automatico]
+  A26MESA22 --> A26CHAMADO22[Cap 28: Rias e Sirzechs falam em radio com a propria voz]
+  A26CHAMADO22 --> A26CONVITE22[Cap 29: Infinity envia coordenadas e horario de aproximacao]
+  A26CONVITE22 -.-> A26CHEGADA22[Chegada ao hangar permanece no capitulo 30]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1247,7 +1251,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.38
+## 14. Diagrama de comando das equipes — versão 14.39
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2240,6 +2244,11 @@ flowchart TD
   A26GASRAD20 --> A26PULSO21C[Cap 26: Gasper identifica pulso; Rias rejeita imitacao]
   A26CO13 --> A26SLDEC21[Slayer reafirma sinal aberto e exige contato franco]
   A26SLDEC21 -.-> A26TRIP21[Visita nao autorizada ainda; sem subordinacao entre grupos]
+  A26SLDEC21 --> A26CONS22[Cap 27: Arthur reune opinioes; Slayer escuta e pede acolhimento voluntario]
+  A26CONS22 --- A26DEAD22[Deadpool considera como evitar susto aos visitantes]
+  A26CONS22 --> A26ORDEM22[Cap 29: Slayer autoriza preparar hangar e responder apos pouso da tripulacao]
+  A26ORDEM22 --> A26SHOCK22[Shockwave transmite coordenadas; Cooper e BT conferem atracadores]
+  A26ORDEM22 -.-> A26RI13[Rias continua lider da propria comitiva]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3985,3 +3994,13 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 26 — Um sinal que não devia estar ali:** 3.373 palavras (16,86 min). Gasper e Sona correlacionam o pulso à casa; Rias recusa copiá-lo para se passar pela Baluarte. Slayer reafirma a ordem anterior de manter o sinal e explicita por que não quer resposta clandestina ao computador de Gasper. O pulso ainda não se torna uma conversa nem concede acesso.
 - **Continuidade:** Sirzechs percebe a nave sem compartilhamento automático da percepção com os demais. A decisão técnica de voo é de Azazel; a finalidade e a comunicação são de Rias. A escuta no prédio velho continua com Gasper e Sona, sem integração das duas cadeias de comando.
 - **Diagramas cumulativos:** mestre v15.35 e comando v14.38, ampliados sem apagar entradas anteriores. Próximo lote: capítulos 27–29, até a véspera da chegada à Infinity.
+
+
+### Passagem 22 — reconstrução narrativa dos capítulos 27–29 (16/12/2026)
+
+- **Capítulo 27 — O que a Baluarte acha:** 3.501 palavras (17,50 min a 200 palavras/min). Deadpool traz humor à reunião e também pergunta como receber sem assustar os visitantes. Slayer responde ao debate, preserva a decisão para depois da fala de Rias e pede acolhimento voluntário dos membros que encontrarão colegas da escola.
+- **Capítulo 28 — Aqui é Rias Gremory:** 3.243 palavras (16,21 min). A transmissão de Rias e Sirzechs continua sem resposta imediata. A repetição integral da fala por Shockwave cede lugar a um relatório sobre quem ouviu e se houve reação. Slayer reconhece o gesto de Rias e decide responder com honestidade, sem antecipar a autorização para pousar.
+- **Capítulo 29 — Deixa pousar:** 3.228 palavras (16,14 min). Mantidas a autorização de Slayer, a preparação do hangar e a resposta enviada à noite. Slayer explica o prazo: não alterar em voo a rota de uma tripulação que ainda não recebeu coordenadas. Rias permanece comandante de sua visita; chegada ao hangar ocorre somente no capítulo 30.
+- **Diagramas:** mestre v15.36 e comando v14.39, sem apagar as entradas cumulativas anteriores.
+- **Página dos diagramas:** mostra sete relações por vez, limita a lista inicial a cinquenta nós pesquisáveis, oferece navegação anterior/próxima e evita a lista integral de relações sob o grafo. A origem de dados e os diagramas cumulativos permanecem completos.
+- **Próximo lote:** capítulos 30–32; a chegada à Infinity deve acontecer no 30 e as consequências começam nos seguintes.

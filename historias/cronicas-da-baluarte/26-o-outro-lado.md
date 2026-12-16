@@ -15937,6 +15937,24 @@ O V falou pouco.
 
 — O menino da caixa é bom. O Azazel é bom. A presidente de óculos é muito boa. Eles vão achar o resto sozinhos. É questão de tempo. A gente pode escolher se eles acham com a nossa ajuda ou sem.
 
+Deadpool apareceu na porta com dois copos de café e um pacote de biscoito de morango. Tinha vindo atraído pela reunião e ficado do lado de fora até ouvir a última frase de V.
+
+**Deadpool:**
+
+— Se a votação for sobre esconder a casa de uma garota que já achou a casa, meu voto é para economizar cortina. E alguém pode avisar o piloto que aqui dentro tem um robô enorme? Eu queria ver a cara dele, mas não quero que ele desmaie em cima do manche.
+
+**Optimus:**
+
+— Eu consigo esperar fora do hangar, se isso ajudar.
+
+O humor saiu do rosto de Wade por um instante.
+
+**Deadpool:**
+
+— Não era para te mandar embora, grandão. Era para não receber visita com susto. A gente sabe fazer isso sem apagar metade da sala?
+
+Price tomou um dos cafés. Arthur percebeu que ninguém tinha feito a pergunta daquele jeito até então.
+
 O Tatsuya, que tinha passado a reunião inteira de braços cruzados, calado, disse só uma coisa.
 
 **Tatsuya:**
@@ -16289,13 +16307,27 @@ Silêncio.
 
 — Você quer que eu prepare alguma coisa?
 
-O Slayer ficou muito tempo parado. Depois virou a cabeça, devagar, e olhou para a tela pequena do canto. Para o parquinho vazio, com o balanço ainda mexendo um pouco, onde a menina tinha pulado.
+O Slayer olhou para a tela pequena do canto. O balanço ainda se mexia no parquinho vazio.
 
-Olhou um tempo.
+**Slayer:**
 
-E voltou a olhar para a cidade.
+— A sala de reunião ficou cheia. Faltou perguntar aos sessenta e oito que vão encontrar os colegas do outro lado da rampa.
 
-Não disse nada.
+**Shockwave:**
+
+— Quer uma segunda reunião?
+
+**Slayer:**
+
+— Não. Pergunta a Price quem aceita recebê-los no hangar, se houver convite. Ninguém será posto na frente deles só para provar que a Baluarte não tem medo.
+
+**Shockwave:**
+
+— E a resposta para a aeronave?
+
+**Slayer:**
+
+— Primeiro vou ouvir o que Rias tem a dizer. Com a voz dela, como prometeu.
 
 O Shockwave piscou o olho único uma vez e deixou as duas telas abertas.
 
@@ -16863,33 +16895,39 @@ Silêncio.
 
 **Shockwave:**
 
-— Eu gravei tudo. Você quer ouvir de novo?
+— Eu gravei tudo. Quer ouvir de novo?
 
-O Slayer não respondeu.
+**Slayer:**
 
-O Shockwave esperou um tempo. Depois, sem tocar a gravação, começou a repetir. Com a voz dele mesmo, grave, plana, sem nenhuma emoção. Palavra por palavra. Na ordem.
+— Eu estava aqui, Shockwave. Quero ouvir o que ficou de fora.
 
-**Shockwave:**
-
-— "Aqui é Rias Gremory. Eu estou chamando a nave que está parada em cima do mar, ao lado da cidade de Kuoh. Eu sei que vocês estão aí. Eu não consigo ver vocês."
-
-O Price olhou para o Shockwave, depois para o Slayer. O Arthur também.
+O olho único do cientista voltou ao painel. Ele separou o registro da frequência em que Rias falara da lista de faixas que Gasper também havia usado.
 
 **Shockwave:**
 
-— "Este avião está desarmado. Os canhões estão vazios. Não tem nenhuma munição a bordo. Nós não viemos brigar."
+— O operador de uma base militar registrou parte da transmissão como interferência. Ainda não há reação oficial. Na nave, cinquenta e oito dos sessenta e oito transferidos abriram o canal voluntariamente. Os outros dez estavam de turno ou sem sinal.
 
-Ele continuou. A casa de dois andares. Os sessenta e oito. O chá. O sundae. O homem perigoso. "Eu não sei quem vocês são." "Eu acho justo que eu saiba quem vocês são." "Aqui é Rias Gremory. Eu estou aqui. Eu vou voltar."
+**Price:**
 
-E a altura do estalo. "Eu não quero que a primeira coisa que vocês ouçam de mim seja uma mentira." "Eu só quero que vocês saibam que a gente sabe." "O homem de chapéu me disse uma vez que o céu de Kuoh é bonito."
+— E alguém respondeu por conta própria?
 
-E o Sirzechs. Inteiro. Até "Obrigado pela atenção".
+**Shockwave:**
 
-Quando o Shockwave terminou, a ponte estava em silêncio.
+— Ninguém. Eu mantive a transmissão interna aberta; não dei ordem de silêncio.
 
-O Slayer continuava de pé, de frente para a janela, olhando a cidade.
+**Slayer:**
 
-Não disse nada.
+— Certo. Ela falou diante dos dela, e os nossos puderam ouvir. Quando houver resposta, não vai ser um truque na frequência do portal.
+
+**Arthur:**
+
+— Você acredita nela?
+
+O Slayer olhou para o ponto em que o avião havia desaparecido atrás da costa.
+
+**Slayer:**
+
+— Acredito que ela subiu num avião cujos sensores não enxergam o nosso casco e disse quem era, sem esconder o irmão nem imitar nossos sinais. Isso basta para eu responder com a mesma honestidade. Ainda preciso decidir como.
 
 Mas, lá embaixo, na rua estreita, na frente da casa pequena de dois andares, alguém tinha parado no portão e estava olhando para cima. Um homem de bigode, de camisa de flanela, que não era o Price, porque o Price estava na ponte. Era o senhor da esquina, com a vassoura na mão. Ele olhou para o céu um tempo, sem saber por quê, coçou a cabeça e voltou a varrer.
 
@@ -17009,7 +17047,7 @@ Silêncio.
 
 O Slayer continuou olhando a cidade.
 
-E então, pela primeira vez em muito tempo, ele se virou.
+Então ele se virou para o painel.
 
 Não totalmente. Só de lado. O suficiente para o capacete apontar para o painel, para a tela do meio, para o avião cinza tomando sol no campo verde.
 
@@ -17083,15 +17121,13 @@ O Slayer já tinha voltado para a janela.
 
 **Shockwave:**
 
-— Por quê hoje não?
+— Por que hoje não?
 
-Silêncio. O Price respondeu no lugar dele, baixinho, para o Shockwave.
+**Slayer:**
 
-**Price:**
+— Porque ela já saiu de casa esperando mais um voo de observação. Não vou mudar a rota de um avião cheio de gente no meio do ar. Prepara o hangar, confirma os atracadores com Cooper e BT, e manda as coordenadas quando a tripulação estiver no chão.
 
-— Porque hoje ela vai subir, falar, e descer sem resposta mais uma vez. E de noite, quando ela estiver achando que não vai dar certo, o rádio dela vai tocar.
-
-O Shockwave olhou para o Price. Depois para o Slayer. O Slayer não corrigiu.
+Price assentiu. Era uma resposta melhor do que deixar Rias acreditar, por mais uma noite, que a nave gostava de fazê-la esperar.
 
 **Shockwave:**
 
