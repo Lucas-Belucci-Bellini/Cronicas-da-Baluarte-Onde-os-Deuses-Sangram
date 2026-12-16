@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 14.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 14.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1071,6 +1071,8 @@ flowchart TD
  MATO21 --> EXCL21[Zona de Exclusao: encontro Slayer-Yakumo caps 22-24]
  U1021 --> REUN21[Reuniao de chefes das dez unidades caps 25-28]
  MATO21 --> ARQB21[Arquivos Baluarte citados por Yakumo e Ren; autenticidade pendente]
+ MATO21 --> AZ21[Residencia Azuma e ilha vulcanica: Banquete anunciado caps 29-35]
+ AZ21 --> SKY21[Forma Skyward de Yuuki em combate caps 31-35]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1103,7 +1105,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.1
+## 14. Diagrama de comando das equipes — versão 14.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1927,6 +1929,10 @@ flowchart TD
  KY21 --- PRO21[Kyouka propoe ignorar ordens de Toquio sem aval Baluarte cap 25]
  REN21 --- VOT21[Ren planeja anuncio de soberania apos cinco dias; nao consumado]
  YUUK21 --- KR21[Kratos ou Katros: instrutor cap 24-26; grafia divergente]
+ MATOORG21 --> HIM21[Himari Azuma: vice-chefe da 7a cap 30]
+ MATOORG21 --> YAC21[Yachiho Azuma: vice-chefe da 6a cap 30]
+ CAP21 --- FUB21[Fubuki: chefe da familia Azuma; mae de Himari]
+ HIM21 --- YUUK21[Vinculo de combate Skyward; autonomia de Yuuki em disputa]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2902,3 +2908,12 @@ Kyouka e Shushu contestam treino de Yuuki; Kratos impede a intervenção. **A21-
 Kyouka propõe a Ren ignorar futuras ordens de Tóquio sem crivo da Baluarte; Ren **planeja** anúncio de soberania após cinco dias e condiciona decisão à observação. Até linha 1080 anúncio não ocorreu. Tenka descreve Terra Oca como mil vezes maior e com Japão/Tóquio internos: testemunho dela, dimensões ainda pendentes. **A21-20:** cap 26 muda grafia Kratos para Katros, sem indicar personagem novo; manter variante textual e não criar membro. **A21-21:** Ren marca reunião em cinco dias cap 25, Slayer dá prazo dez dias para treino cap 26, cap 27 já reúne todas as chefes; cronologia da reunião e preparo não explicada. **A21-22:** cap 27 diz todas presentes, mas menciona cadeira vazia de Kyouka (1048).
 
 **Vozes e consequências:** Tenka preocupa-se com segurança mental de Yuuki, Kyouka defende vínculo com ele, Ren calcula ruptura política, Fubuki protege interesses da família, Yakumo reavalia orgulho, Yuuki busca autonomia mas treinamento descrito é coercitivo e arriscado. **Evento:** exposição de debates políticos com distinção entre proposta e mudança efetiva; cultura das unidades, arquivo histórico com etiqueta de alegação e acompanhamento ético do treino. Diagramas 14.8/14.1. Arco 21 1080/1929, 20/25 completos. **Retomada exata: linha 1081.**
+
+
+### Passagem 6 — linhas 1081–1320, fim cap 28 e capítulos 29–35 (parcial)
+
+Fubuki Azuma, chefe da família, anuncia Banquete Azuma em cinco dias e chega à 7ª. Himari é filha dela e **vice-chefe da 7ª**; Yachiho **vice-chefe da 6ª**, Tenka chefe da 6ª, Kyouka chefe da 7ª, explicitados cap 30. Yuuki ainda é chamado zelador nesse mesmo quadro, apesar do anúncio anterior de “soldado Baluarte”: **A21-23**, títulos simultâneos e possível transição não formalizada. Annette persuade Slayer a sair para convivência; gesto casual e fala dele contrariam uma voz sempre monolítica. Ilha vulcânica e residência Azuma passam a ser cenário do confronto familiar; conexão logística entre elas não narrada. Forma **Skyward** de Yuuki usada com Himari, combate contra Homare e Fubuki. Fubuki testa e pressiona filha; consequência física para Yuuki no fim da passagem ainda pendente.
+
+**A21-24:** cap 31 inicia após fechamento de portal na ilha, embora cap 30 termine na porta da base; viagem e início do Banquete omitidos. **A21-25:** cap 29 e 30 repetem anúncio do Banquete, com mesma espera de cinco dias, sem indicar nova contagem. **A21-26:** descrições de “contrato/recompensa” vinculam Yuuki a contato coercitivo e disputa de posse; registrar como problema de autonomia e consentimento, sem reproduzir detalhes íntimos ou usar em evento. **A21-27:** Fubuki pressiona Himari pela linhagem e desempenho, mas não se conclui que toda família concorda.
+
+**Evento:** pavilhão de cultura e política Azuma pode mostrar genealogia, funções e rivalidades com curadoria crítica; preservar Yuuki como pessoa com escolha própria. Diagramas 14.9/14.2. Arco 21 1320/1929, 20/25 completos. **Retomada exata: linha 1321.**
