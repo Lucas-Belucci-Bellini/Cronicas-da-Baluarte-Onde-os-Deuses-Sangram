@@ -3814,3 +3814,7 @@ Arco 25 confirma vínculo mental Slayer–Serrat análogo a Arthur–Sylvie e pr
 
 ### Passagem 11 — lote de capítulos 4–6 (#187)
 Cap. 4: 3017 palavras; cap. 5: 2988, corrigida cozinha para térreo; cap. 6: 2630, novas seções O nome das coisas e Uma pergunta para amanhã, além de diálogo Arthur–Sylvie. Mantida distinção entre sinais e dragões confirmados. Commit c8bc26be583d3fc3f9c5e30d1615d46f9dc31f3b. 90 títulos preservados. Contagem preliminar inclui Markdown; caps. 5–6 abaixo da meta. Revisar transições de sono e caderno no cap. 6, localização de Serrat e capítulo 16. Diagramas inalterados. Lotes de 2–3 capítulos conforme complexidade.
+
+
+### Passagem 12 — capítulos 6–8 (#187)
+Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 palavras). Cap. 7: A conversa que ficou faltando, consequências da escolha de Issei e diálogo com Asia/Kiba (2305). Cap. 8: O trabalho de uma presidente, distinção entre irregularidade e julgamento de estudantes (2466). Commit 82bf71514ec56d1c39f48c8cc93b035e07bf6a8e. 90 títulos preservados. Todos ainda abaixo de 3000 palavras preliminares; revisão integral pendente. Diagramas inalterados. Próximo: consolidar 6–8 antes de avançar 9–11.
