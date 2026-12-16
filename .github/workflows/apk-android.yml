@@ -1,6 +1,7 @@
 # Monta o APK da Biblioteca Baluarte e publica no GitHub Releases.
 #
-# O app abre o site publicado na Vercel, então capítulos novos aparecem sozinhos no app.
+# A interface usa o site publicado na Vercel; os textos e índices são atualizados pela main do GitHub
+# por meio da branch app-data e das interceptações nativas da WebView.
 # Este workflow só roda quando o próprio app muda (pasta android/) ou quando alguém aperta
 # "Run workflow" na aba Actions. Cada execução vira a release app-v<número>, e o app
 # avisa na abertura que tem versão nova.
@@ -64,4 +65,4 @@ jobs:
           gh release create "app-v$N" biblioteca-baluarte.apk \
             --title "App Baluarte 1.$N" \
             --latest \
-            --notes "APK da Biblioteca Baluarte para Android, montado a partir de ${GITHUB_SHA::7}. Os capítulos se atualizam sozinhos pelo site; instale este APK só se o app avisar que tem versão nova."
+            --notes "APK da Biblioteca Baluarte para Android, montado a partir de ${GITHUB_SHA::7}. Os capítulos e o catálogo são atualizados pela main do GitHub, independentemente da Vercel; reinstale apenas quando o aplicativo mudar."
