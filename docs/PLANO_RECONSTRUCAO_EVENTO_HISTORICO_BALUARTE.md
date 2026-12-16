@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.20
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.21
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1147,6 +1147,11 @@ flowchart TD
  GUILD24 --> RED24[Portal Vermelho: Han Song-Yi e grupo resgatados caps 44-50]
  RED24 --> CASTLE24[Castelo Demoniaco: Jin-Woo e Slayer buscam elixir caps 53-57]
  CASTLE24 --> ORC24[Guilda Hunters: incursao e Orcs Superiores caps 59-60]
+ ORC24 --> TOUR24[Convidados conhecem Dreadnought e Terra Oca caps 63-65]
+ CASTLE24 --> MOM24[Elixir desperta Park Kyung-Hye cap 69]
+ MOM24 --> JEJU24[Operacao Jeju: Baluarte e cacadores caps 70-72]
+ JEJU24 --> SCHOOL24[Escola de Jin-Ah: resgate e danos caps 76-79]
+ SCHOOL24 --> AHJIN24[Ahjin: primeiro Rank A e sombras mineradoras cap 80]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1179,7 +1184,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.23
+## 14. Diagrama de comando das equipes — versão 14.24
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2104,6 +2109,10 @@ flowchart TD
  JIN24 --- HEE24[Park Heejin: cacadora Tigre Branco; escolhe proteger grupo]
  JIN24 --- GO24[Go Gun-Hee: presidente Associacao; parceria proposta]
  JIN24 --- CHA24B[Cha Hae-In: vice Hunters; investiga Jin-Woo]
+ JIN24 --- KIH24[Son Ki-Hoon: lideranca do Grupo B Hunters]
+ JIN24 --- MOTHER24[Park Kyung-Hye: mae; desperta do Sono Eterno cap 69]
+ JIN24 --- JINHO24B[Yoo Jinho: vice-mestre Ahjin]
+ JIN24 --- SOO24[Yu Soo-Hyun: terceiro membro Ahjin]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3305,3 +3314,19 @@ Jin-Woo e Slayer entram no Castelo Demoníaco para reunir ingredientes do elixir
 **A24-60:** cap 37 estabelece Jin-Woo acima de Antares, com exército de dez milhões; cap 56 diz que precisa ganhar 16 níveis, que seu poder está “praticamente no Rank S” e teme não vencer boss final. Distinguir poder real do Monarca, capacidade do corpo após reset e leitura pública de mana; a narração atual mistura níveis incompatíveis. **A24-61:** caps 53–57 alternam busca do elixir e visita à Associação, mas cap 56 resume semana no Castelo e cap 57 ainda fala em voltar para buscar ingredientes; fixar que parte do elixir está pronta e que parte não, e data de cada deslocamento. **A24-62:** cap 55 visita à Terra Oca ocorre por elevador subterrâneo desde Seul, enquanto caps anteriores estabelecem portal dimensional; escolher se é acesso físico, portal disfarçado ou combinação, pois geografia e segurança dependem disso. **A24-63:** cap 58 fala em **dezessete equipes** de ALFA a QUEBEC, mas listas recorrentes omitem LIMA e dão apenas dezesseis; resolver elenco e números antes de desenhar organograma. **A24-64:** cap 58 Slayer presenteia Go Gun-Hee com elixir enquanto Jin-Woo ainda o procura para a mãe; esclarecer se é fórmula diferente, amostra, estoque existente ou contradição. **A24-65:** cap 59 chama Jin-Woo de “Rank E” no trabalho depois do reconhecimento como Rank S cap 56; disfarce conhecido só por alguns ou cronologia fora de ordem? A Guilda/Associação têm registros públicos que precisam ser conciliados. **A24-66:** cap 60 Slayer entra armado com esquadrão na incursão de terceiros sob pretexto de ajudar; Son Ki-Hoon aceita intimidado. Não contar como convite livre ou liderança formal da Guilda Hunters. **A24-67:** a história de Il-Hwan em Washington corre em paralelo, mas falta continuidade imediata após a ameaça final do cap 54; acompanhar consequência quando reaparecer.
 
 **Vozes:** Jin-Ah e a mãe dão motivo pessoal ao elixir, Go Gun-Hee tem desejo próprio de proteger o país, Cha investiga por que Jin-Woo difere dos demais, Ki-Hoon tenta manter seu grupo vivo. Slayer conversa com o presidente e Jin-Woo, porém a chegada em massa eclipsa as decisões institucionais. **Evento:** guardar o acolhimento dos visitantes e a conversa com liderança civil como referências, com consentimento e limites do apoio. Diagramas 15.20/14.23. Arco 24: 4725/10668; 23/25 completos. **Retomada exata: linha 4726.**
+
+### Passagem 10 — varredura estrutural das linhas 4726–6145, capítulos 61–70
+
+Jin-Woo e Baluarte salvam o Grupo B da Hunters e derrotam Kargalgan; sua sombra é rebatizada Fang caps 61–63. Cha Hae-In, Son Ki-Hoon e Woo Jin-Chul conhecem a Dreadnought e a Terra Oca, depois retornam com comunicadores e compromisso de silêncio caps 63–65. Reavaliação pública anuncia Jin-Woo Rank S cap 66, enquanto Jinho resolve a questão da própria guilda. Baluarte invade o Castelo Demoníaco em força e vence Baran cap 68; Jin-Woo enfim prepara o elixir e desperta sua mãe cap 69. Deadpool participa da recepção na base. Go Gun-Hee convoca Jin-Woo para operação de Jeju; treinamento com japoneses e Goto Ryuji antecedem a partida cap 70.
+
+**A24-68:** cap 56 já fez reavaliação de Jin-Woo e oficializou novo Rank S; cap 66 repete avaliação e anúncio como se fosse primeira vez. Separar aferição preliminar e cerimônia pública, se essa for a intenção, ou fundir cenas. **A24-69:** cap 37 fixa exército de **dez milhões**; cap 66 anuncia **três bilhões**, sem recrutamento, reset adicional ou explicação de escala. Escolher contagem e distinguir exército de Jin-Woo de tropas da Baluarte. **A24-70:** cap 68 chama “dezessete equipes” no início e “dezesseis equipes” no ataque final, além de lista sem LIMA; revisão do elenco permanece necessária. **A24-71:** cap 58 dá elixir a Go Gun-Hee antes da missão por ingredientes de Jin-Woo encerrar no cap 68 e da mãe despertar no 69; corrigir precedência ou revelar fonte distinta. **A24-72:** cap 65 convidados juram silêncio depois de presenciar estrutura militar; verificar se receberam informação, opção de saída e limites de confidencialidade sem coação. **A24-73:** cap 69 Deadpool aparece e fala na base; usar sua presença real ao recompor personalidade coletiva, sem inventar participação anterior. **A24-74:** cap 70 começa preparação para Jeju; registrar quem aceita entrar na operação entre caçadores coreanos/japoneses e Baluarte, evitando trocar liderança por força de fato.
+
+**Vozes:** cap 65 Slayer brinca com Jin-Woo sobre seu interesse em Cha e ameaça mandar Chief cantar canção de ninar, exemplo claro de sua personalidade falante. Jin-Woo tem cena íntima com a mãe cap 69; Cha demonstra curiosidade e Ki-Hoon decide pelo grupo. **Evento:** passeio pela nave, acolhimento médico e banquete de reencontro são referências de comunidade, mas acesso a áreas e segredos precisa de fronteiras. Diagramas 15.21/14.24. Arco 24: 6145/10668; 23/25 completos. **Retomada exata: linha 6146.**
+
+### Passagem 11 — varredura estrutural das linhas 6146–7431, capítulos 71–80
+
+Jeju reúne caçadores, tropas e Baluarte; Slayer comanda desembarque, Jin-Woo e sombras enfrentam formigas e Rainha, enquanto Beru confronta seu eu anterior caps 71–72. Americanos, com Norma Selner, sondam Jin-Woo cap 73. Em Seul, Jinho e Jin-Woo batizam a guilda Ahjin, e Cha Hae-In confessa interesse por Jin-Woo cap 74. Governo americano considera legado de Kamish cap 75. Jin-Woo participa de incursão em Busan enquanto a escola de Jin-Ah sofre invasão de orcs; Slayer e Baluarte chegam, mas a escola registra mortes e danos caps 76–79. Yu Soo-Hyun entra na Ahjin e Cha vê foto dela com Jin-Woo. A primeira raid Rank A da Ahjin mostra sombras minerando e lutando sob observação de Woo Jin-Chul cap 80.
+
+**A24-75:** cap 72 apresenta grande operação Jeju e ainda deixa confronto Beru–seu eu anterior/Goto em aberto; cap 73 já se passa na Associação em dia seguinte sem fechar claramente todos os fios. Fixar desfecho, retirada e mortos. **A24-76:** cap 78 usa tanque e Apache junto às salas com estudantes; cap 79 relata mortes e danos. Mostrar evacuação, responsabilidade e resposta pós-incidente, sem resumir a missão a “resgate perfeito”. **A24-77:** cap 76 situa Jin-Woo em Busan quando escola de Jin-Ah é atacada; cap 79 ele diz a Go Gun-Hee que mandou Slayer levar guarda-chuva à irmã e foi para Busan. A explicação é forte como cuidado familiar, mas precisa coincidir com vigilância e tempo de resposta. **A24-78:** cap 72 inclui **ROMEO** ao fim da lista de equipes; versões anteriores tinham ALFA–QUEBEC e omitiram LIMA. Não acrescentar ROMEO retroativamente ao organograma sem esclarecer origem. **A24-79:** cap 74 cria Ahjin em escritório modesto e cap 80 já faz primeira raid Rank A; cap 38 mencionava prédio de 30 bilhões prometido por Jinho. Local da sede, transferência e cronologia devem convergir. **A24-80:** relação Jin-Woo/Cha torna-se explícita caps 74, 76 e 79; não reduzi-la a ciúme por foto. A negociação de Cha sobre trabalho/guilda e seu papel como caçadora são parte da personagem. **A24-81:** cap 75 trata Kamish como dragão morto cujos restos estão guardados; o plano cap 23 mencionou precisar de Kamish vivo na segunda volta. Explicar por que a intervenção não o salvou ou ajustar o plano.
+
+**Vozes:** Slayer coordena Jeju e protege escola, mas o silêncio narrado em alguns trechos contradiz suas conversas dos capítulos 65 e 70. Jinho dá nome e estrutura à Ahjin; Cha escolhe expor sentimentos e continua caçadora; Jin-Ah e estudantes não devem virar cenário para prova de poder. **Evento:** memória da operação inclui trabalho de socorro e perdas, enquanto a guilda e o banquete oferecem espaço cotidiano. Diagramas 15.21/14.24. Arco 24: 7431/10668; 23/25 completos. **Retomada exata: linha 7432.**
