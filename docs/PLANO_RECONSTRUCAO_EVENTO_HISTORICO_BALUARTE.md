@@ -3806,3 +3806,7 @@ Cap. 6 afirma dois dragões percebidos claramente, talvez mais. A descrição do
 
 ### Passagem 9 — identificação do dragão do Slayer
 Autor confirmou que o dragão do Slayer é o de DOOM: The Dark Ages (Serrat). Não presumir que aprimoramentos cibernéticos anulam sua assinatura dracônica. Proposta: Ddraig distingue Sylvie e Kezess, percebe sinais de Kamish e Serrat sem classificação segura; demais sombras dependem de manifestação. Confirmar localização de Serrat na cronologia e revisar capítulos 6 e 16 antes de fixar a regra. Nenhuma alteração narrativa ou de diagramas nesta passagem.
+
+
+### Passagem 10 — correção inicial da percepção dracônica (#187)
+Arco 25 confirma vínculo mental Slayer–Serrat análogo a Arthur–Sylvie e presença de Serrat na nave antes da travessia. Busca nominal no arco 26 não encontrou Serrat antes da intervenção. Cap. 6 agora distingue dois dragões reconhecidos de dois sinais não classificados; Arthur considera Kezess, Kamish e Serrat sem afirmar identidades que não pode verificar. Removida atribuição categórica do rei a Kamish. Atualizado caderno de Issei. Commit 672f4a14d56d61ce253fdac8b5fefbdb968a9194; 2081 palavras preliminares, 90 títulos preservados. Localização de Serrat em Kuoh e correspondência dos sinais ainda não confirmadas. Revisar capítulo 16 e referências posteriores; completar expansão dos capítulos 4–6. Diagramas inalterados.
