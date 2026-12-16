@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 9.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 9.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -358,6 +358,12 @@ flowchart TD
  PAL13 --> PAT13[Pátio antigravitacional]
  PAL13 --- OCE13[Oceano interno: Godzilla observado]
  PAL13 --- PLA13[Planícies: Kong observado]
+ B --- ITO14[Itogami: ilha artificial no Pacífico; anexação não confirmada]
+ ITO14 --> SAI14[Academia Saikai]
+ ITO14 --> URU14[Pilares de Uru: estruturas dimensionais fictícias]
+ URU14 --- POR14[Portal em preparação cap 6]
+ ITO14 --- RL14[Organização Rei Leão]
+ ITO14 --- LIN14[Três Grandes Linhagens]
  ARTE13 --- INC13[Incêndio da capital relatado por Mashas cap 45]
  SAINT13 --> DUR13[Durandal: reconhecimento ficcional da herdeira cap 46]
  SAINT13 --> ENTR13[Entradas: praça central, templo de Mosha, cemitério]
@@ -815,7 +821,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.0
+## 14. Diagrama de comando das equipes — versão 9.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1232,6 +1238,13 @@ flowchart TD
  TIG13 --- DIN13[Dinastia Vorn: Vachell e demais herdeiros]
  DIN13 --- CHIEF9
  DIN13 --- VEGED13[VEGA: educação científica]
+ B --> FOX14[FOXTROT: reconhecimento aéreo]
+ FOX14 --> F114[Foxtrot 1: líder da esquadrilha cap 2; nome e vice pendentes]
+ FOX14 --- VEG14[VEGA: coordenação]
+ VEG14 --- SWL10
+ RLCO14[Organização Rei Leão: liderança pendente] --> YUK14[Yukina Himeragi: missão de acompanhamento]
+ ASA14[Asagi Aiba: especialista local] --- MOG14[Mogwai: IA local]
+ YUK14 --- KOJ14[Kojou Akatsuki: Quarto Progenitor]
  TIG13 --- REG13
  REG13 --- LIM13[Lim e Titta: apoio à comitiva cap 51]
  EXT13 --- PAY13[Paylor Sakaki: médico cap 55]
@@ -1801,3 +1814,7 @@ Final cap 49, caps 50–54 e início 55. Ganelon removido após julgamento procl
 ### Arco 13 — encerramento (linhas 1561–fim)
 
 Final cap 55 e cap 56; consulta 1741–1920 vazia. Fonte SHA 480e28e417dd922d78a197773e7410c3b5979541. Vachell Vorn, filho de Eleonora e Tigre, nomeado; filha de Ludmila sem nome, outros herdeiros mencionados. Cinco anos após fechamento do portal, Brune e Zhcted são províncias de império unificado; Tigre denominado Rei Único, família reside permanentemente no palácio da Terra Oca. Administração detalhada e atribuições formais das demais lideranças pendentes. VEGA ensina ciências, Chief atua como mentor; não inferir nova filiação institucional dos herdeiros. Kong e Godzilla autônomos, convivência descrita com respeito. Portal de Alsace continua restrito, ingresso mediante convite da coroa segundo narrativa; não generalizar a todos os portais. Cronologia: quase um ano até cap 55, cinco anos desde fechamento no cap 56, Vachell descrito com cinco anos; intervalo aproximado a esclarecer. Aparência do cabelo de Vachell descrita diferentemente nos caps 55 e 56; preservar divergência. Tigre valoriza respeito e educação; Chief demonstra proximidade familiar, Jin-Woo humor. Para evento: atividades educativas adequadas à idade, exposições científicas e culturais, representação voluntária do império e respeito à privacidade familiar; não presumir acesso ao palácio. Diagramas 9.7/9.0. Arco 13 concluído, 56 capítulos; progresso 13/25 (52%). Próximo arco 14, linha 1. Originais, main e Vercel preservados.
+
+### Arco 14 — primeira passagem (linhas 1–180)
+
+Caps 1–6 e início da reunião de emergência. Itogami ilha artificial no Pacífico, Academia Saikai, Kojou Akatsuki Quarto Progenitor, Asagi Aiba e Motoki Yaze colegas. Yukina Himeragi vinculada à Organização Rei Leão, missão de acompanhamento de Kojou; liderança da organização desconhecida. Três Grandes Linhagens mencionadas sem composição. FOXTROT: Foxtrot 1 explicitamente líder da esquadrilha cap 2, nome, vice e demais integrantes pendentes; VEGA coordena, Shockwave colabora cientificamente. Pilares de Uru e portal dimensional em preparação, anexação declarada por Shockwave não consumada. Mogwai IA local associada a Asagi. Kojou deseja normalidade e protege terceiros; Yukina disciplinada, Asagi persistente, Yaze sarcástico, Mogwai atento ao bem-estar, Chief valoriza disciplina, Shockwave tecnocrático. Para evento: representação cultural de Itogami, exposições educacionais e tecnologia dimensional fictícia, diálogo com autoridades locais; participação ainda proposta. Diagramas 9.8/9.1. Retomada arco 14 linha 181. Originais, main e Vercel preservados.
