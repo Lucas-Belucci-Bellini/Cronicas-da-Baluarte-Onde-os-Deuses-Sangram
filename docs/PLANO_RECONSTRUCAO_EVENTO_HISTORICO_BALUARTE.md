@@ -3773,3 +3773,7 @@ Por volta de três da manhã, Goodsky investiga pessoalmente a névoa urbana, a 
 **Diagrama de Comando 14.61 (incremento cumulativo proposto):** Slayer/Baluarte → ALFA (quatro novos Shadowkeepers); equipe de Arthur/TANGO (linha verde e integrantes nomeados); quatro Shadowkeepers do refúgio permanecem em Dicathen sem presumir ligação operacional permanente. Imperador permanece associado à âncora/Etistin; autoridade de Dicathen, governo de Kuoh e hierarquia do Submundo são distintos. Autonomia política de Kezess e outros líderes externos permanece sem revisão automática.
 
 **Próxima passagem:** leitura crítica sequencial do Arco 26, começando pelos capítulos 1–5, seguida de auditoria de continuidade do 6 ao 20. Nenhum arco original modificado nesta passagem.
+
+
+### Passagem 2 — Issue #187: diagnóstico dos capítulos 1–5
+Meta de 15–25 minutos por capítulo, referência de 200 palavras/minuto. Contagem preliminar incluindo Markdown: cap. 1: 4420 palavras; 2: 2890; 3: 2356; 4: 1865; 5: 2269. Todos possuem encerramento. Prioridades: preservar a transição de Etistin e a identidade social de Kezess; aprofundar a recepção escolar e a curiosidade de Rias; desenvolver o diálogo com Akeno, a evolução de Issei como observador e a autonomia de Ellie nas conversas familiares. Evitar repetição e preservar os ganchos. Diagnóstico estrutural, não revisão integral. Nenhum arco alterado.
