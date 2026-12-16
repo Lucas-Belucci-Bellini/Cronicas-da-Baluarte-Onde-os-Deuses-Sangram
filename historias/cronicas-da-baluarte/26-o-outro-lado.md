@@ -39999,7 +39999,7 @@ O Hajime resmungou algo sobre não ser babá de botão. Akeno riu, despediu-se e
 
 ### O último dia
 
-O quinto dia amanheceu cinza no Submundo. Mais cinza do que roxo. O céu baixo, pesado, sem vento.
+Mais cedo naquele quinto dia, antes do alerta que encerraria a festa, o Submundo amanheceu cinza. Mais cinza do que roxo. O céu baixo, pesado, sem vento.
 
 Na ponte da Infinity, o Hajime tirou os pés do painel pela primeira vez em uma semana.
 
@@ -40419,7 +40419,7 @@ O Kratos desceu os degraus. Parou do lado da armadura. Não a três metros. Do l
 
 **Slayer:**
 
-— Vou.
+— Não. Quero interceptar os dois antes do palácio. O problema é que a assinatura desaparece quando alguém se aproxima. Price deixou as saídas prontas caso Loki consiga passar pelo perímetro.
 
 **Kratos:**
 
@@ -40427,7 +40427,7 @@ O Kratos desceu os degraus. Parou do lado da armadura. Não a três metros. Do l
 
 **Slayer:**
 
-— Porque se eu for até a floresta, ele foge. Se ele vier, ele não foge mais.
+— Se eu avançar sozinho pela floresta, Loki foge e pode soltar o lobo onde não temos equipe. Prefiro cercar as rotas e manter os convidados perto das saídas. Não vou usar o salão como isca.
 
 O Kratos ficou quieto. Olhando para baixo. Para o palácio. Para o salão, lá embaixo, onde os criados já arrumavam as mesas da última noite.
 
@@ -40437,7 +40437,7 @@ O Kratos ficou quieto. Olhando para baixo. Para o palácio. Para o salão, lá e
 
 **Slayer:**
 
-— É.
+— Se aparecer, eu afasto dos convidados. Você não precisa esperar por mim para proteger quem estiver perto.
 
 **Kratos:**
 
@@ -40675,108 +40675,6 @@ Houve um breve silêncio no canal. Price respondeu primeiro.
 
 Uma risada curta atravessou o canal. O minuto passou. Depois, as luzes piscaram.
 
-### Um minuto antes
-
-O Price recebeu a confirmação do perímetro no comunicador. Nenhuma mudança. Nenhum movimento visível. Ainda assim, repetiu as posições uma última vez, voz baixa, para não chamar atenção dos convidados.
-
-**Price:**
-
-— Bravo, confirma leste.
-
-**Bravo:**
-
-— Leste livre.
-
-**Price:**
-
-— Charlie?
-
-**Charlie:**
-
-— Veículos prontos.
-
-**Price:**
-
-— Médico?
-
-**Asia, pelo canal:**
-
-— Pronta.
-
-O Slayer ouvia pelo comunicador, mas olhava para o salão. A Rias sorria para alguma coisa que Issei tinha dito. A Koneko aceitara um doce da mesa. A Sona conversava com Sirzechs. A vida seguia acontecendo, e ele não queria que as pessoas passassem a noite inteira olhando para as portas.
-
-O Kratos aproximou-se da escadaria. A mão dele pairava perto das correntes.
-
-**Kratos:**
-
-— Se ele vier, eu vou.
-
-**Slayer:**
-
-— Eu sei.
-
-**Kratos:**
-
-— Se trouxer o lobo, você fica com o lobo.
-
-**Slayer:**
-
-— Eu sei.
-
-**Kratos:**
-
-— Não deixe o Loki falar com você.
-
-O Slayer virou um pouco o capacete.
-
-**Slayer:**
-
-— Não planejava conversar.
-
-O Price entrou no canal.
-
-**Price:**
-
-— E ninguém sai do plano por orgulho. Se aparecer uma abertura, vocês recuam e deixam a equipe limpar o salão.
-
-**Slayer:**
-
-— Entendido.
-
-**Kratos:**
-
-— Entendido.
-
-O Soap respirou fundo antes de responder. O Ghost deu dois toques no comunicador, confirmando que estava pronto. O Slayer observou cada um deles em suas posições.
-
-**Slayer:**
-
-— Obrigado.
-
-Houve um breve silêncio no canal. Price respondeu primeiro.
-
-**Price:**
-
-— Depois você paga o café.
-
-**Slayer:**
-
-— O Soap que fez.
-
-**Soap:**
-
-— E ficou uma tragédia.
-
-**Ghost:**
-
-— Ainda está na cozinha.
-
-**Slayer:**
-
-— Então ninguém paga.
-
-Uma risada curta atravessou o canal. O minuto passou. Depois, as luzes piscaram.
-
 ### O discurso que não foi feito
 
 O Sirzechs esperou o Slayer perto da escadaria antes de subir para o discurso. Tinha uma folha dobrada no bolso e a mão apoiada no corrimão.
@@ -40848,6 +40746,8 @@ Não era alto. Era fundo. Tão fundo que as taças tremeram nas mesas sem ningu�
 **Ddraig:**
 
 *Parceiro. Agora.*
+
+No comunicador de Price, duas mensagens se sobrepuseram: a BRAVO ainda via a floresta vazia; Shockwave acabara de localizar a assinatura **dentro** do jardim do palácio. Loki tinha contornado o perímetro por magia antes que alguém pudesse interceptá-lo.
 
 A armadura vermelha estava lá. Sem contagem. O Issei nem percebeu que tinha chamado.
 
@@ -40985,75 +40885,33 @@ Depois abriu a mão.
 
 ### As Lâminas do Caos
 
-O Loki caiu de joelho no chão de pedra preta. Tossiu. Levantou a cabeça. Viu o Kratos.
-
-E entendeu.
+Loki caiu de joelhos, viu Kratos e recuou até a escadaria.
 
 **Loki:**
 
 — Você é o grego. O que matou...
 
-A primeira lâmina pegou no ombro dele antes que terminasse a frase.
+A corrente de uma das Lâminas do Caos passou entre os dois e se prendeu à capa dele. Kratos puxou. Loki tentou desaparecer em fumaça, reapareceu três degraus acima e encontrou a segunda lâmina atravessada no caminho. A escadaria se partiu sob o impacto.
 
-Não cortou. Prendeu. A ponta entrou no ombro, por cima da clavícula, e a corrente esticou, e o Kratos puxou, e o Loki voou pelo salão até ele, de cara, e o Kratos pegou ele no ar pelo pescoço com a mão esquerda e bateu ele no chão.
-
-O chão de pedra preta rachou em estrela.
-
-O Loki gritou. Fogo verde saiu das mãos dele, no rosto do Kratos. O Kratos não fechou os olhos. A pele dele queimou e ele não fechou os olhos. Ele levantou o Loki do chão pelo pescoço e bateu de novo. E de novo. A terceira vez abriu um buraco no piso do salão de Lúcifer, e os criados que ainda estavam escondidos atrás das colunas taparam os ouvidos.
-
-O Loki se desfez em fumaça na mão dele. Uma ilusão. Reapareceu no alto da escadaria, ofegante, com sangue escuro, quase preto, escorrendo do ombro.
-
-O Kratos jogou a segunda lâmina.
-
-A corrente atravessou o salão inteiro, cantando, e a lâmina se enrolou na perna do Loki duas vezes antes de cravar na coxa. O Kratos puxou. O Loki caiu da escadaria de costas, bateu em cada degrau, e foi arrastado pelo chão do salão, deixando uma risca escura na pedra, até os pés do Kratos.
+Fogo verde cobriu as mãos do deus. As cópias dele surgiram em torno das famílias que ainda procuravam as saídas. Kratos não as perseguiu; cortou a magia que as sustentava e voltou ao único Loki que respirava diante dele.
 
 **Loki:**
 
-— Espera... espera, eu sou deus... os outros vão...
-
-O Kratos pisou no peito dele. Puxou as duas lâminas de volta, ao mesmo tempo, e o Loki gritou de um jeito que nenhum demônio do Submundo esqueceu depois. Depois o Kratos cravou as duas no chão. Uma em cada mão do Loki. Atravessando. Prendendo as mãos dele na pedra preta.
-
-As mãos que faziam magia. Que faziam cópias. Que faziam fogo verde. Pregadas no chão.
-
-O Loki parou de gritar. Ficou só respirando. Rápido. Curto.
-
-O Kratos se ajoelhou em cima dele. Um joelho no peito. Pegou a cabeça do Loki com as duas mãos. Uma de cada lado do rosto. Grandes. Cheias de cicatriz.
+— Eu sou deus. Os outros vão...
 
 **Kratos:**
 
-— Você trouxe um lobo para uma festa de crianças.
+— Você trouxe Fenrir para uma festa de crianças. Também já ouvi um deus dizer que só os de cima importavam.
 
-**Loki:**
+Odin desceu um degrau, mas parou. Os criados tinham saído. Rory guiava as últimas crianças pelo corredor, e Slayer mantinha o lobo desacordado longe delas. Kratos esperou que a porta se fechasse.
 
-— Era... só... para os deuses...
+Loki tentou chamar o fogo outra vez. Kratos o derrubou e desferiu o golpe final. A luz verde desapareceu. Quando o silêncio voltou, Loki não se moveu mais.
 
-**Kratos:**
+Kratos ficou imóvel por um momento. Depois recolheu as lâminas e olhou para a área elevada, onde Zeus e Odin ainda estavam de pé. Não pediu aprovação. Também não comemorou.
 
-— Eu já ouvi isso. De outro deus. Num outro mundo. Ele também achou que só os deuses importavam.
+Ele deixou o salão pela porta lateral, para que a equipe médica e os anfitriões pudessem entrar sem passar por ele.
 
-O Loki tentou falar mais alguma coisa. O Kratos não deixou.
-
-Ele bateu a cabeça do Loki na pedra.
-
-Uma vez. A pedra rachou mais.
-
-Duas vezes. O Loki parou de tentar falar.
-
-Três vezes. Quatro. Cinco. O Kratos não gritava. Não falava. Só batia. Com o rosto sem expressão nenhuma, com a tatuagem vermelha brilhando, com os olhos parados, com o mesmo ritmo, como quem martela um prego, e cada batida fazia o salão inteiro tremer, e cada batida o barulho ficava mais molhado, e mais baixo, e mais curto.
-
-Na décima, o Kratos parou.
-
-Soltou a cabeça. Levantou. Puxou as duas lâminas da pedra. As correntes voltaram para os antebraços dele, enrolando sozinhas, com aquele barulho de elo em elo.
-
-O que estava no chão do salão de Lúcifer não se mexia mais.
-
-O Kratos olhou para aquilo um tempo. Depois olhou para cima. Para a área dos deuses. Para o Zeus, de raios apagados, de mão tremendo. Para o Odin, de lança abaixada.
-
-Não disse nada. Não precisou.
-
-Depois virou as costas. Andou até a mesa da comida, a única que ainda estava de pé. Pegou um guardanapo. E limpou as lâminas. Devagar. Uma de cada vez.
-
-### Continuem
+### As escolhas depois do ataque
 
 O salão ficou em silêncio por um tempo que ninguém soube medir.
 
@@ -41073,13 +40931,13 @@ Ninguém se mexeu.
 
 **Slayer:**
 
-— A festa continua.
+— Price, confirma os feridos. Rias, Sirzechs: o salão é de vocês. Se quiserem encerrar, a gente ajuda a levar todos para casa.
 
-Silêncio.
+Rias olhou para a porta por onde as crianças haviam saído. Sirzechs chamou a equipe médica e pediu que ninguém voltasse ao centro até os criados terminarem a limpeza. A música permaneceu desligada.
 
-**Slayer:**
+**Sirzechs:**
 
-— Continuem.
+— A cerimônia continua depois que todos estiverem seguros. Quem quiser ir embora pode ir agora. Ninguém precisa provar coragem ficando.
 
 E virou para o canto do salão, para uma porta lateral onde, sem ninguém ter visto chegar, um homem de terno azul, magro, de maleta na mão, estava de pé, olhando o lobo dormindo com um interesse muito educado.
 
@@ -41111,15 +40969,15 @@ O Slayer olhou para o Fenrir. Para os dentes de luz fria, quietos dentro da boca
 
 **Slayer:**
 
-— Treino.
+— Primeiro, entender os dentes. Depois decidir se existe um treino seguro. Ninguém vai entrar com ele numa sala só para provar força.
 
 O G-Man sorriu. Um sorriso fino, com pausas no lugar errado. Ajeitou a gravata. Andou até o lobo, pôs a mão de leve no focinho dele, como quem cumprimenta um cachorro velho.
 
 E os dois sumiram. O homem e o lobo. Sem luz. Sem barulho. Só não estavam mais ali.
 
-O Bumblebee, lá fora, na praça, depois de um tempo comprido, ligou o rádio. Bem baixo. Uma valsa. A mesma da noite anterior.
+Mais tarde, quando a equipe médica terminou e as portas foram reabertas, Bumblebee ligou o rádio na praça. Bem baixo. A mesma valsa da noite anterior.
 
-E, devagar, como da primeira vez, como no refeitório, como sempre, a festa voltou.
+Alguns convidados voltaram às mesas. Outros foram para casa. Os que ficaram conversaram baixo enquanto os criados preparavam a assinatura do acordo.
 
 ### O salão reaprende a respirar
 
@@ -41163,11 +41021,11 @@ Do outro lado, Issei continuava de armadura. A Rias tinha as duas mãos nos ombr
 
 **Issei:**
 
-— O Slayer disse que a festa continua.
+— O Sirzechs disse que a cerimônia continua.
 
 **Rias:**
 
-— E a festa está continuando. Você pode respirar agora.
+— Quando todos estiverem seguros. A sua parte terminou; pode respirar agora.
 
 O Issei olhou para o Slayer, como se precisasse ouvir dele também. O comandante fez um gesto curto com a cabeça.
 
@@ -41187,7 +41045,7 @@ O vermelho desapareceu. Issei ficou de joelhos, respirando com dificuldade. A Ri
 
 Ele soltou uma risada fraca. O som arrancou outra da Akeno, que ainda segurava a mão da Koneko. A tensão começou a ceder, não porque tivesse acabado, mas porque ninguém ali precisava carregá-la sozinho.
 
-O Kratos terminou de limpar as lâminas e viu a mesa que a Asia havia ocupado. Ela não estava mais lá. Havia deixado um prato de fruta ao lado dele. A última fatia roxa tinha um guardanapo dobrado por cima.
+Kratos voltou pela porta lateral quando a equipe médica terminou. Viu a mesa em que Asia estivera antes do ataque. Ela não estava mais lá, mas havia deixado um prato de fruta ao lado dele. A última fatia roxa tinha um guardanapo dobrado por cima.
 
 Ele olhou para o prato por um longo momento. Depois guardou a fruta no bolso da túnica.
 
@@ -41445,7 +41303,7 @@ Sirzechs olhou para a escadaria vazia. O Slayer se afastou antes que ele respond
 
 ### Depois do silêncio
 
-A festa voltou. Mas não do mesmo jeito.
+Antes da conversa das quatro da manhã na ponte, a cerimônia tinha sido retomada no palácio. O clima era outro.
 
 Os criados trouxeram tapetes e cobriram o buraco no chão. Ninguém perguntou o que tinha embaixo. Os vidros da janela grande foram varridos em dez minutos, e alguém pendurou uma cortina no buraco. O Leo e os Kaidonovsky, que tinham descido da nave sem ninguém chamar, puseram as mesas de volta no lugar, todas, em fila, do jeito certo.
 
@@ -41481,7 +41339,7 @@ O Kratos ficou um tempo calado. Depois empurrou na direção dela um prato de fr
 
 — Come.
 
-A Asia comeu. E, depois de um tempo, a Kanon sentou do lado dela. E a Ellie, que tinha descido com a família do Arthur e escapado da mãe, sentou do outro lado. E a Koneko. E o Kota, com três pães. E a mesa do Kratos, que ninguém queria, ficou cheia.
+Asia comeu. Depois Kanon se sentou ao lado dela. Ellie veio com os pais e pediu para ficar com Asia; a mãe concordou e permaneceu perto. Koneko e Kota chegaram com três pães. A mesa de Kratos, antes vazia, ficou cheia.
 
 ### Os deuses
 
@@ -41541,7 +41399,7 @@ O Slayer não respondeu.
 
 **Slayer:**
 
-— Eu sei o que os dentes dele fazem. Por isso eu quero ele.
+— Eu sei o que os dentes dele fazem. Por isso ele fica contido até entendermos como funcionam.
 
 **Odin:**
 
@@ -41549,7 +41407,7 @@ O Slayer não respondeu.
 
 **Slayer:**
 
-— Para treino.
+— Talvez para treino. Se conseguirmos reproduzir o risco sem colocar ninguém diante dele.
 
 O Odin olhou para ele. Com o olho bom. Um olhar comprido.
 
@@ -41569,11 +41427,11 @@ E riu. Baixinho. Não a risada de antes. Uma mais velha.
 
 **Odin:**
 
-— O Imperador Vermelho. Treinando contra os dentes do Fenrir.
+— O Imperador Vermelho. Quer prepará-lo para encontrar dentes como aqueles.
 
 **Slayer:**
 
-— Um dia.
+— Um dia, se ele quiser e se a equipe conseguir fazer isso com segurança.
 
 **Odin:**
 

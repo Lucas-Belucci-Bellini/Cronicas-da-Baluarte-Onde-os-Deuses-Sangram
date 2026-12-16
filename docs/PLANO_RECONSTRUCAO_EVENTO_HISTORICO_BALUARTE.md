@@ -4094,3 +4094,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 56 — O que o Shockwave sente:** 3.329 palavras (16,65 min). A festa é identificada como **quinta noite**, após a quarta do capítulo 54 e a manhã seguinte do capítulo 55. Deadpool ajuda a organizar a visita das crianças à mão de Optimus, respeitando os limites indicados pelo próprio Autobot.
 - **Pendência de continuidade para 57:** o capítulo seguinte volta à manhã do quinto dia e deve sinalizar o recuo temporal antes de alcançar o alerta da quinta noite. Estrutura com 90 títulos e 90 encerramentos preservada; arcos 1–25 intactos.
 - **Diagramas cumulativos:** mestre v15.45 e comando v14.48. Próximo lote: capítulos 57–59.
+
+
+### Passagem 32 — ataque de Loki e repercussões, capítulos 57–59 (16/12/2026)
+
+- **Capítulo 57 — Antes do lobo:** 3.075 palavras estimadas (15,38 min a 200 palavras/min). A abertura assinala o retorno à manhã do quinto dia, depois de o capítulo 56 mostrar sua noite. Removida uma seção inteira de “Um minuto antes” duplicada. Slayer planeja interceptar Loki e Fenrir antes do palácio; as rotas de evacuação são contingência, não uso dos convidados como isca.
+- **Capítulo 58 — O Loki e o Fenrir:** 3.152 palavras (15,76 min). Loki contorna o perímetro por magia e entra no jardim interno. Preservados o combate, a morte de Loki por Kratos e o destino provisório de Fenrir. A violência foi narrada sem repetição gráfica; Slayer prioriza feridos e devolve a decisão de retomar a cerimônia a Rias e Sirzechs. O lobo permanece contido até haver estudo e eventual treino seguro.
+- **Capítulo 59 — Uma cerveja:** 3.260 palavras (16,30 min). O início situa expressamente a volta às horas anteriores à conversa das quatro da manhã vista no capítulo 58. O salão retoma a cerimônia em tom contido; a família de Ellie acompanha sua aproximação a Asia e Kratos. Odin e Slayer discutem uma eventual simulação de treino, sem expor Issei aos dentes reais de Fenrir.
+- **Continuidade:** mantidos o acordo entre facções, as conversas de Kratos com Asia e a reflexão de Slayer, Price e Ghost após o ataque. 90 títulos e marcadores preservados; arcos 1–25 intactos.
+- **Diagramas cumulativos:** mestre v15.46 e comando v14.49. Próximo lote: capítulos 60–62, transição para Kuoh e início da preparação do Evento Histórico Parte 3.
