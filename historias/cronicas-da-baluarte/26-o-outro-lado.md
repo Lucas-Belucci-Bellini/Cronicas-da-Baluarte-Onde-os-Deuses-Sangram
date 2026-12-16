@@ -1882,6 +1882,46 @@ Issei ficou sem resposta. Kiba não acrescentou nada. A funcionária devolveu a 
 
 Ao chegar à sala, Issei decidiu que não precisava se tornar outra pessoa para ajudar Rias. Precisava apenas aprender a usar melhor aquilo que já tinha.
 
+### A mesa do clube
+
+Antes de a reunião começar, Issei percebeu que havia uma cadeira sobrando perto da mesa. Puxou a cadeira para o círculo e colocou os livros que estavam sobre ela na estante.
+
+Kiba perguntou se esperavam mais alguém.
+
+— Não sei. Achei melhor deixar espaço.
+
+A resposta pareceu estranha até para Issei. Nos últimos dias, tinha ouvido falar tanto dos alunos novos que começara a imaginar como seria conversar com um deles sem ter nenhuma pergunta preparada.
+
+Koneko olhou para a cadeira.
+
+— Você vai convidar alguém?
+
+— Não agora. Talvez um dia.
+
+Ela voltou ao livro que estava lendo.
+
+Issei sentou e abriu o próprio caderno. Havia exercícios incompletos, uma anotação sobre a próxima prova e um desenho que fizera durante uma aula particularmente longa. Virou a página e escreveu uma pergunta: o que eu sei?
+
+Ficou olhando para ela.
+
+Não escreveu nomes. Não escreveu conclusões. Pensou no que Rias lhe contara e percebeu que quase tudo ainda precisava de uma explicação. Embaixo da pergunta, escreveu outra: o que eu estou supondo?
+
+As duas perguntas pareciam semelhantes. Não eram.
+
+Kiba viu a página quando passou para pegar um livro.
+
+— Isso é para alguma matéria?
+
+— Mais ou menos.
+
+— Parece um bom começo.
+
+Issei fechou o caderno. Não tinha encontrado uma resposta, mas tinha encontrado uma maneira de admitir que não possuía uma.
+
+Quando Rias chegou, ele ofereceu a cadeira que havia separado. Ela agradeceu e colocou a bolsa no chão.
+
+A reunião podia começar.
+
 ### Maluca
 
 No dia seguinte, depois da aula, a Rias contou tudo para a Akeno, na sala do clube.
@@ -2483,6 +2523,160 @@ Ele pôs a xícara na mesa.
 O Price não respondeu. Ficou olhando o Kezess olhar a rua, e tomou o chá dele, e não disse nada, porque às vezes não dizer nada era o certo.
 
 O gato preto pulou do muro e foi embora.
+
+### Uma tarde sem títulos
+
+Na cozinha, Price levantou para buscar mais água. Kezess ficou sentado, observando a xícara vazia.
+
+Havia uma pequena diferença entre aquela mesa e as mesas que conhecia. Ninguém tinha escolhido o lugar dele com antecedência. Ninguém esperava que ele começasse a falar antes dos demais. O silêncio não significava uma ordem.
+
+Quando Price voltou, perguntou se ele queria mais chá.
+
+**Kezess:**
+
+— Quero.
+
+Price serviu as duas xícaras.
+
+Do lado de fora, alguém deixou cair uma sacola. Uma laranja rolou pela calçada e parou junto ao muro. A vizinha recolheu a fruta, conversou com o rapaz que carregava a sacola e continuou andando.
+
+Kezess acompanhou a cena.
+
+**Kezess:**
+
+— Eles se conhecem?
+
+**Price:**
+
+— Acho que não.
+
+**Kezess:**
+
+— Então por que ela parou?
+
+**Price:**
+
+— Porque a laranja caiu.
+
+Kezess esperou uma explicação adicional. Ela não veio.
+
+Em Epheotus, ele estava acostumado a procurar intenções por trás dos gestos mais simples. Aquilo não significava que todos os gestos fossem calculados. Significava que ele raramente tinha a oportunidade de descobrir a diferença.
+
+**Kezess:**
+
+— Você gosta deste lugar?
+
+**Price:**
+
+— Gosto da hora do chá.
+
+**Kezess:**
+
+— Não foi o que perguntei.
+
+**Price:**
+
+— Ainda estou conhecendo o lugar.
+
+Kezess aceitou a resposta. Era uma resposta incompleta, mas não era uma promessa nem uma declaração de lealdade.
+
+Pensou em Windsom, na planta perto da janela e nas conversas que os dois tinham mantido desde a travessia. Talvez devesse perguntar o que Windsom achava daquele mundo. Não como quem pede um relatório, mas como quem deseja ouvir uma opinião.
+
+Terminou o chá.
+
+**Kezess:**
+
+— Amanhã, às cinco?
+
+**Price:**
+
+— Se eu estiver por aqui.
+
+Kezess levantou. A possibilidade de Price não estar ali no dia seguinte não o incomodou tanto quanto imaginara.
+
+### O dia que Ellie queria contar
+
+Antes do jantar, Ellie estava sentada perto da janela do convés quatro com uma folha de papel sobre os joelhos. Boo dormia ao lado dela.
+
+Alice chegou trazendo roupas dobradas.
+
+**Alice:**
+
+— O que você está fazendo?
+
+**Ellie:**
+
+— Uma lista.
+
+Alice colocou as roupas sobre uma cadeira e sentou ao lado da filha.
+
+Na folha havia desenhos de uma árvore, uma mesa, uma janela e várias pessoas. Algumas tinham nomes escritos embaixo. Outras ainda não tinham rosto.
+
+**Alice:**
+
+— Quem são essas?
+
+**Ellie:**
+
+— Não sei. São as pessoas que eu ainda não conheci.
+
+Alice olhou novamente para a folha.
+
+**Ellie:**
+
+— Todo dia o Elijah volta com alguma coisa para contar. Mesmo quando ele fala que não aconteceu nada, aconteceu alguma coisa.
+
+**Alice:**
+
+— E você também tem coisas para contar.
+
+**Ellie:**
+
+— Tenho. Mas vocês estavam aqui quando aconteceram.
+
+Alice não encontrou uma resposta imediata. Até então, tinha pensado principalmente em como manter a família reunida. A filha estava perguntando por outra coisa: a oportunidade de ter experiências próprias.
+
+**Alice:**
+
+— O que você gostaria de aprender?
+
+Ellie começou a enumerar matérias que conhecia e outras cujos nomes tinha ouvido de Elijah. Queria entender os livros daquele mundo. Queria descobrir por que algumas palavras eram escritas de um jeito e pronunciadas de outro. Queria ter alguém da idade dela com quem conversar.
+
+Alice ouviu até o fim.
+
+**Alice:**
+
+— Podemos começar a aprender algumas dessas coisas juntas.
+
+**Ellie:**
+
+— Mas você não sabe tudo.
+
+**Alice:**
+
+— Ainda bem. Assim eu também aprendo.
+
+Ellie riu e entregou a folha para a mãe.
+
+Alice não prometeu uma escola naquele momento. Ainda havia perguntas sobre como seria a vida da família naquele lugar. Mas decidiu que a vontade de Ellie precisava fazer parte das conversas, em vez de ser tratada como uma questão para resolver depois.
+
+Quando Reynolds apareceu na porta, Ellie mostrou o desenho a ele também.
+
+**Reynolds:**
+
+— E esse aqui sou eu?
+
+**Ellie:**
+
+— Não. É uma árvore.
+
+Ele olhou para o desenho mais uma vez.
+
+**Reynolds:**
+
+— Ah. Uma árvore muito bonita.
+
+Alice guardou a folha sobre a mesa, perto dos pratos que usariam no jantar. Não queria que ela desaparecesse entre os outros papéis.
 
 ### A pergunta da Ellie
 
