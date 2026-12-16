@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.5
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -399,6 +399,12 @@ flowchart TD
  QGC14 --> LAB14[Laboratórios técnicos]
  QGC14 --> PAR14[Bloco de Contenção de Paradoxos cap 66]
  CN14 --> SPD14[Arena Speed Shooting: competição mágica ficcional]
+ CN14 --> BB14[Arena Battle Board: competição ficcional]
+ CN14 --> MON14[Arena Monolith Code: ambiente reconfigurável]
+ CN14 --> IAAR14[IA das arenas e proteção dos participantes]
+ QGC14 --> TRI14[Portais de triagem]
+ QGC14 --> AUD14[Grande Salão de Audiências]
+ B --- MDA14[Martelo da Alvorada: sistema orbital ficcional; vínculo com outros sistemas pendente]
  ECO14 --- GRAV14[Gravidade binária e sol artificial: explicação ficcional]
  PCE14 --- TO6
  ESC14 --- BLA14[Blanche: antagonista derrotada neste episódio]
@@ -868,7 +874,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 9.8
+## 14. Diagrama de comando das equipes — versão 9.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1321,6 +1327,12 @@ flowchart TD
  NOVE14 --- MAS14[Ichijou Masaki: destaque da Terceira Escola; comando não confirmado]
  NOVE14 --- BT14
  TAT14 --- OFCO14[Coordenação da oficina temporária cap 63]
+ TAT14 --- EQP14[Primeira Escola: liderança circunstancial cap 76]
+ EQP14 --> LEO14[Leonhard Saijo]
+ EQP14 --> ERI14[Erika Chiba]
+ MAS14 --- EQT14[Terceira Escola: equipe da prova]
+ EQT14 --> GEO14[George: estrategista]
+ EQT14 --> CARD14[Cardinal: integrante mencionado; identidade pendente]
  NOVE14 --- HON14[Honoka Mitsui: recorde da primeira prova cap 62]
  B --- GM14[G-Man: autoridade circunstancial na contenção cap 66; vínculo formal pendente]
  GM14 --- EMP14[Empregadores mencionados; identidade desconhecida]
@@ -1936,3 +1948,7 @@ Caps 47–57 e início 58. Portal escolar operacional e permanente caps 47–50;
 ### Arco 14 — oitava passagem (linhas 1261–1440)
 
 Final cap 58 e caps 59–67. Slayer defende preservação e coexistência com fauna; explicações ecológicas são ficcionais. QG descrito em montanha de cristal, equivalência com Nexo de Ferro não explicitada. Kong observado nas florestas superiores, Shimo na cordilheira gelada, Godzilla Evolved próximo ao QG seguindo ao Oceano Central; não inferir comando humano sobre Titãs. Restaurante principal cap 60, salão panorâmico e alimentação coletiva. Cap 61 Slayer declara lazer e descanso direitos dos cidadãos, mérito como critério de acesso e responsabilidade; posição institucional enunciada, não comprovação de aplicação universal. Nova declaração de abertura após cap 55, possível repetição narrativa. Chief apresenta mapa holográfico. Honoka supera recorde da primeira prova cap 62, Tatsuya apoio técnico e coordenação de oficina temporária cap 63 sob supervisão Slayer. Aço de Titã e CADs são tecnologia fictícia. Caps 64–67 tentativa de apropriação de tecnologia por agentes associados a Saegusa e Itsuwa, contida; não atribuir responsabilidade coletiva aos clãs ou Mayumi. Bloco de Contenção de Paradoxos cap 66, G-Man exerce autoridade circunstancial, empregadores não identificados, vínculo formal e garantias jurídicas pendentes. Não equiparar automaticamente a instalações de contenção anteriores. Tatsuya enfatiza prioridades e conhecimento, Honoka criatividade, Mayumi curiosidade, Mari reconsidera escala institucional, G-Man enigmático. Para evento: precedente de gastronomia, mirantes protegidos, exposições ambientais, oficinas educativas e competições virtuais não perigosas; preservar autonomia dos Titãs e distinguir lazer de seleção institucional. Diagramas 10.5/9.8. Retomada arco 14 linha 1441. Originais, main e Vercel preservados.
+
+### Arco 14 — nona passagem (linhas 1441–1620)
+
+Final cap 67, caps 68–80 e início 81. Battle Board caps 68–70: Erika primeira e Leo segundo, IA da arena e proteção automática ficcionais. Monolith Code caps 74–80: arena reconfigurável, Primeira Escola vence; Tatsuya coordena Leo e Erika circunstancialmente, não substitui Vorn II na INDIA. Terceira Escola: Masaki, George estrategista e Cardinal mencionados cap 76; Cardinal pode conflitar com título de Masaki no cap 53, identidade pendente. Saijo Leonhard e grafias anteriores de Leo preservadas. Project Deus interceptado cap 71, tecnologia proibida ficcional; não atribuir culpa coletiva aos clãs. Portais de triagem, Grande Salão de Audiências, Martelo da Alvorada sistema orbital ficcional cap 72, equivalência com sistemas anteriores e comando permanente pendentes. Slayer emprega ameaças coercitivas contra representantes; registrar criticamente, sem tratar como procedimento legítimo ou modelo para o festival. G-Man observa cap 70, vínculo formal ainda desconhecido. Tatsuya valoriza cooperação, Erika adaptabilidade, Leo determinação e humor, Masaki orgulho e dificuldade de adaptação, George estratégia, Mayumi preocupação política. Para evento: competições digitais acessíveis, desafios cooperativos não perigosos, camarotes e espaços de reunião; não reproduzir riscos físicos ou coerção. Diagramas 10.6/9.9. Retomada arco 14 linha 1621. Originais, main e Vercel preservados.
