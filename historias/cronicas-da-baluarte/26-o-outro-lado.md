@@ -28219,6 +28219,16 @@ O céu foi ficando mais escuro. Azul. Azul-marinho. Quase preto.
 
 E as estrelas apareceram. De dia. Muitas.
 
+A pulseira de Rias vibrou antes de a costa desaparecer. Uma mensagem de Sona esperava na tela: *Vi vocês subirem. O clube e a casa do Issei estão bem. Avisem quando chegarem.* Rias respondeu que Sirzechs guiava a nave e que ela enviaria notícia assim que fosse seguro abrir o canal de novo.
+
+**Issei:**
+
+— Ela ficou olhando lá de baixo?
+
+**Rias:**
+
+— Ficou. E ainda está cuidando de Kuoh enquanto a gente viaja. Quando voltarmos, vou contar tudo sem fazer ela arrancar cada detalhe de mim.
+
 A Asia encostou as mãos no vidro.
 
 **Asia:**
@@ -29021,6 +29031,18 @@ O Price acionou um canal de comunicação. O painel mostrou uma sequência de op
 
 — Mantém assim. Não vamos catalogar uma cidade inteira porque ela olhou para cima.
 
+**Deadpool (pelo comunicador):**
+
+— Posso levar uma placa de “visitantes, não invasores” para a rampa? Eu fiz em três idiomas. Um deles talvez seja desenho de pizza.
+
+**Slayer:**
+
+— Guarda a placa. A Rias e o irmão dela vão apresentar a gente. Você pode preparar água para quem chegar depois.
+
+**Deadpool:**
+
+— Água, copos e zero confete. Entendido.
+
 O Azazel levantou as mãos, aceitando a resposta. Depois começou a rabiscar no próprio caderno, mas virou a página para que ninguém achasse que estava copiando dados da tela.
 
 **Azazel:**
@@ -29545,6 +29567,8 @@ No alto, a voz do Price chegou pelo comunicador preso ao pulso da Rias.
 
 — Entendido. Estamos com a minha família.
 
+Antes de guardar a pulseira, Rias escreveu a Sona: *Chegamos. Todos bem. O céu é roxo mesmo.* Pediu a Sirzechs que a enviasse pelo canal do castelo para Kuoh. Não queria deixar a amiga esperando apenas uma confirmação da nave.
+
 **Slayer (pelo comunicador):**
 
 — Bom. Se aparecer mais gente, deixa seu irmão explicar. Não precisa responder por todo o Submundo.
@@ -29973,6 +29997,20 @@ Rias ainda estava com eles. O Sirzechs tinha ficado no castelo, e ela queria aju
 
 — Não preciso. Quero saber quem pode precisar de ajuda.
 
+Ela tocou a pulseira, lembrando da conversa com Sam Fisher.
+
+**Rias:**
+
+— A BRAVO me enviou a lista das fotos. Quero que apaguem as pessoais. Guardem apenas os registros necessários para explicar o que observaram em Kuoh, e quero saber quem tem acesso.
+
+**Slayer:**
+
+— É justo. Sam vai confirmar cada exclusão com você. Eu autorizei a vigilância; a responsabilidade por ela é minha também. Se houver outra preocupação, me diga diretamente.
+
+**Rias:**
+
+— Vou dizer. Obrigada por não tratar isso como detalhe.
+
 **Rias:**
 
 — Meu pai vai querer saber se vocês têm intenção de ficar.
@@ -30301,7 +30339,7 @@ O Slayer ficou quieto um tempo comprido. O Sirzechs esperou. Tinha aprendido com
 
 **Slayer:**
 
-— Ela não passou sozinha.
+— Ela não passou sozinha. Você trouxe a direção. Shockwave percebeu quando a corrente mudou e a Infinity ajustou o casco. Eu só decidi confiar em vocês dois e manter a travessia.
 
 **Sirzechs:**
 
@@ -30309,7 +30347,7 @@ O Slayer ficou quieto um tempo comprido. O Sirzechs esperou. Tinha aprendido com
 
 **Slayer:**
 
-— Então não foi só a mão.
+— Foi o que eu disse. Nenhum de nós teria conseguido sozinho.
 
 **Sirzechs:**
 
@@ -30319,7 +30357,7 @@ O capacete virou um pouco. Para o fundo da ponte. Para o lugar entre as duas col
 
 **Slayer:**
 
-— Pergunta para quem olhou o corredor o tempo todo.
+— Pergunta para quem olhou o corredor o tempo todo. Ele pode mostrar a parte que mediu.
 
 **Shockwave:**
 

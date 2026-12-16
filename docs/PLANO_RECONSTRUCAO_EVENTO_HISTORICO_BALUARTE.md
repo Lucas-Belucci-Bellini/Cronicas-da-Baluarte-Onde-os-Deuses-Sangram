@@ -4049,3 +4049,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 41 — Vamos:** cerca de 3.587 palavras (17,94 min). Preservada a decisão cômica do “Blz” após a apresentação do mapa. Deadpool ajuda a localizar visitantes na preparação de partida, enquanto Slayer coordena as equipes e reforça as regras de acolhimento.
 - **Continuidade:** o perigo de Kuoh continua uma hipótese investigada, não uma identidade nem data revelada. A viagem ao Submundo de Sirzechs não é a viagem ao inferno de origem do Slayer. 90 títulos e 90 marcadores finais preservados; arcos 1–25 não alterados.
 - **Diagramas cumulativos:** mestre v15.40 e comando v14.43, sem converter cooperação entre Slayer e Sirzechs em relação hierárquica. Próximo lote: capítulos 42–44.
+
+
+### Passagem 27 — travessia e chegada ao Submundo, capítulos 42–44 (16/12/2026)
+
+- **Capítulo 42 — A travessia:** 3.594 palavras estimadas (17,97 min a 200 palavras/min). Rias recebe notícia de Sona antes da travessia e reconhece que a amiga continua cuidando de Kuoh. Mantidos o desvio de corrente, a coordenação de Sirzechs, Shockwave, Arthur e Slayer e o acolhimento dos passageiros na sala comum.
+- **Capítulo 43 — A chegada:** 3.556 palavras (17,78 min). Deadpool prepara a recepção sem interferir na apresentação da família Gremory. Rias envia notícia da chegada a Sona pelos canais do castelo. A Baluarte evita catalogar os habitantes do vale e aguarda a autorização local para a descida.
+- **Capítulo 44 — A casa Gremory:** 3.486 palavras (17,43 min). Rias cobra a exclusão das fotos privadas da BRAVO e o controle de acesso aos registros restantes; Slayer assume responsabilidade pela vigilância. Na conversa noturna com Sirzechs, a travessia é descrita como trabalho conjunto entre guia, Shockwave e nave, com parte do mecanismo ainda por explicar.
+- **Continuidade:** o retorno de informação a Sona fica explícito; a decisão sobre registros pessoais nasce do pedido de Rias no capítulo 37. O Submundo de Sirzechs permanece distinto do inferno conhecido pelo Slayer. 90 títulos e 90 marcadores de fim preservados, sem alteração dos arcos 1–25.
+- **Diagramas cumulativos:** mestre v15.41 e comando v14.44, registrando cooperação e responsabilidade sem transferir a autoridade territorial da família Gremory. Próximo lote: capítulos 45–47.
