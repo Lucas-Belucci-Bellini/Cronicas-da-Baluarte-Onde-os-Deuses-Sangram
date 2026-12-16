@@ -1181,6 +1181,10 @@ flowchart TD
  A26K013 --> A26C10E14[Cap 10: Erika e Kiba conversam depois de kendo]
  A26K013 --> A26C11K14[Cap 11: Koneko percebe as sombras de Jin-Woo e relata a Rias]
  A26C11K14 -.-> A26JIN14[Jin-Woo: exercito na sombra; natureza draconica a confirmar]
+ A26C9P14 --> A26BRIDGE16[Cap 9: Price e Azazel mantem dialogo; resposta formal ao conselho]
+ A26C10E14 --> A26KENDO16[Cap 10: Kiba e Erika cooperam no dojo e evitam novo duelo]
+ A26C11K14 --> A26RESP16[Cap 11: Koneko relata a Rias; hipoteses separadas de observacoes]
+ A26RESP16 -.-> A26JIN14
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -2170,6 +2174,11 @@ flowchart TD
  A26SO13 --> A26CONV14[Conselho: convite de adaptacao aos transferidos]
  A26RI13 --- A26KON14[Koneko e Issei: observacao compartilhada com Rias]
  A26CO13 --- A26JIN14C[Jin-Woo: autonomia do Monarca das Sombras]
+ A26PR13 --- A26FORM16[Price: compromisso escolar pelos 68 transferidos]
+ A26FORM16 -.-> A26SO13
+ A26AZ14 --- A26LIM16[Azazel reconhece limites da propria investigacao]
+ A26RI13 --- A26KIB16[Kiba: contato escolar com Erika sem comando da Baluarte]
+ A26KON14 -.-> A26JIN14C
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
