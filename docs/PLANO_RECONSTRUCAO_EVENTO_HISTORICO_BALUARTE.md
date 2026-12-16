@@ -4040,3 +4040,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 38 — A porta do porão:** 4.944 palavras (24,72 min). Condensada a passagem pelo salão OSCAR e pelas instalações DELTA, mantendo os personagens apresentados e os dois portais distintos. Slayer explica que a Terra Oca também é casa, e que uma visita requer combinar com seus moradores. O retorno a Kuoh continua pelo armário da casa pequena.
 - **Estrutura e continuidade:** 90 títulos e 90 marcadores de fim mantidos; arcos 1–25 não alterados. A decisão de Rias sobre os registros da BRAVO segue aberta. Estimativas de duração por divisão em 200 palavras/minuto incluem marcação Markdown.
 - **Diagramas cumulativos:** mestre v15.39 e comando v14.42; as alterações ampliam relações de visita, cuidado e responsabilidade, sem criar hierarquia entre a família Gremory e a Baluarte. Próximo lote: capítulos 39–41.
+
+
+### Passagem 26 — festa e convite ao Submundo, capítulos 39–41 (16/12/2026)
+
+- **Capítulo 39 — O dragão e o Slayer:** cerca de 4.494 palavras (22,47 min a 200 palavras/min). Slayer participa da festa, conversa com moradores e só então volta à porta para acompanhar o corredor. Na ponte, distingue os demônios de Rias daqueles que enfrentou. Ao responder sobre Kuoh, explica que há sinais de perigo ainda inconclusivos e promete compartilhar as provas confirmadas; Rias registra a incerteza no caderno de Issei.
+- **Capítulo 40 — O convite:** cerca de 3.823 palavras (19,12 min). A fala sobre o inferno de origem do Slayer mantém o contraste futuro com o Submundo de Sirzechs, sem antecipar a viagem planejada para os capítulos 81–85. Gasper recebe opções concretas de viagem e apoio do Slayer sem pressão para enfrentar seu medo sozinho.
+- **Capítulo 41 — Vamos:** cerca de 3.587 palavras (17,94 min). Preservada a decisão cômica do “Blz” após a apresentação do mapa. Deadpool ajuda a localizar visitantes na preparação de partida, enquanto Slayer coordena as equipes e reforça as regras de acolhimento.
+- **Continuidade:** o perigo de Kuoh continua uma hipótese investigada, não uma identidade nem data revelada. A viagem ao Submundo de Sirzechs não é a viagem ao inferno de origem do Slayer. 90 títulos e 90 marcadores finais preservados; arcos 1–25 não alterados.
+- **Diagramas cumulativos:** mestre v15.40 e comando v14.43, sem converter cooperação entre Slayer e Sirzechs em relação hierárquica. Próximo lote: capítulos 42–44.
