@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.8
+## 13. Diagrama mestre cumulativo da Baluarte — versão 10.9
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -402,7 +402,14 @@ flowchart TD
  CN14 --> BB14[Arena Battle Board: competição ficcional]
  CN14 --> INT14[Intercâmbio permanente: convite às nove escolas cap 81]
  INT14 --- ESC14
- B --- YOK14[Yokohama: soberania declarada cap 82; reconhecimento pendente]
+ B --- YOK14[Yokohama: protetorado descrito arco 15 cap 1; reconhecimento externo pendente]
+ YOK14 --> AER15[Aeroporto Internacional: gestão Baluarte]
+ ESC14 --> ELEV15[Elevadores de vidro para Terra Oca]
+ ESC14 --> RES15[Complexo residencial estudantil]
+ ESC14 --- CUR15[Currículo híbrido superfície e Terra Oca]
+ TO6 --> SIL15[Silos: Gipsy Danger e Striker Eureka]
+ TO6 --> MED15[Ala médica cap 4]
+ TO6 --> TRE15[Centro de treinamento]
  YOK14 --> AUDY14[Auditório da Competição de Teses]
  TO6 --> CCT14[Centro de Comando Tático: relação com QG pendente]
  YOK14 --- GAA14[Grande Aliança Asiática: neutralizada segundo cap 86]
@@ -882,7 +889,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 10.1
+## 14. Diagrama de comando das equipes — versão 10.2
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1344,6 +1351,16 @@ flowchart TD
  B --- YOKCO14[Yokohama: presença ALFA, BRAVO, DELTA e INDIA cap 83; sem mudança de comando]
  YOKCO14 --- ALFEND14[ALFA: Space Marines e Chief reconfirmados cap 86]
  TAT14 --- FAN14[Fantasma da Baluarte: denominação narrativa, não patente]
+ B --> JUL15[JULIETT: identificada cap 2; comando pendente]
+ B --> KIL15[KILO: núcleo Strike the Blood]
+ KIL15 --- KOJ14
+ B --> LIM15[LIMA: núcleo Maou Gakuin]
+ LIM15 --- DILCO14
+ INDIA14 --- ERI14
+ INDIA14 --- LEO14
+ STARS15[STARS: organização externa USNA] --> LINA15[Angelina Kudou Shields: comandante confirmada]
+ LINA15 --- ESCOM14
+ BT14 --- JC15[Jack Cooper: coordenação com BT cap 1]
  TAT14 --- OFCO14[Coordenação da oficina temporária cap 63]
  TAT14 --- EQP14[Primeira Escola: liderança circunstancial cap 76]
  EQP14 --> LEO14[Leonhard Saijo]
@@ -1978,3 +1995,7 @@ Final cap 81, caps 82–85 e parte 86. Convite oficial às nove escolas para int
 ### Arco 14 — décima primeira passagem e encerramento (linha 1801 até EOF)
 
 Cap 86 final. ALFA com Space Marines e Chief reconfirmada. ONU e autoridades japonesas contestam atuação da Baluarte; Slayer reivindica jurisdição escolar, sem reconhecimento independente. GAA neutralizada segundo narrador; não presumir dissolução jurídica. Tatsuya denominado Fantasma da Baluarte, não patente nem comando permanente; BT o acompanha nos hangares da Terra Oca, equivalência com instalações anteriores pendente. Encerramento do arco confirmado. Síntese: Itogami, Dilhade e Primeira Escola são núcleos distintos; Vorn II lidera INDIA, Itami DELTA, Foxtrot 1 lidera esquadrilha, Tatsuya coordena grupo escolar e oficina temporária; não fundir autoridades. Concurso das Nove Escolas fornece precedentes de recepção, gastronomia, alojamento, exposições e intercâmbio voluntário. Separar propostas de festival de coerção e conflito narrados. Pendências: cronologia 2095/2106, escala territorial, reconhecimento político, comandantes não nomeados e efetivação do intercâmbio. Diagramas 10.8/10.1. Progresso 14/25 (56%). Próxima leitura: arco 15 linha 1. Originais, main e Vercel preservados.
+
+### Arco 15 — primeira passagem (linhas 1–180)
+
+Fonte 15-as-cinzas-do-amanha.md SHA 4b09795d32e3f16d0e1ad4347e77c3b1a453088c. Caps 1–4, início em 1 de novembro após Yokohama. Narrador descreve protetorado oficial, reconhecimento externo ainda não demonstrado. ALFA explicitamente liderada por Chief; DELTA presente, BRAVO na recepção. KILO associada a Kojou e núcleo Strike the Blood, LIMA a Anos e núcleo Maou Gakuin; cargos permanentes não explicitados. JULIETT identificada cap 2, líder e vice desconhecidos. Erika e Leo aparecem associados à INDIA, sem substituir Vorn II. Angelina Kudou Shields (Lina/Angie Sirius) comandante STARS, organização externa USNA, intercâmbio com Shizuku Kitayama; não presumir adesão à Baluarte. Jack Cooper coordena com BT, que mantém vínculo com Tatsuya. Aeroporto sob gestão Baluarte, elevadores de vidro, silos Gipsy Danger e Striker Eureka, currículo híbrido, complexo residencial, centro de treinamento e ala médica. Tatsuya questiona decisões do Slayer, Lina dividida entre dever e autonomia, Chief presta auxílio. Vigilância coercitiva e exposição de estudantes a perigo são elementos críticos da narrativa, não modelos de evento. Para festival: recepção de intercambistas, transporte acessível, exposições estáticas, assistência médica e atividades acadêmicas voluntárias. Diagramas 10.9/10.2. Progresso 14/25 (56%). Retomada arco 15 linha 181. Originais, main e Vercel preservados.
