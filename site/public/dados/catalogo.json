@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10281603,
-      "linhas": 209762,
-      "sha256": "23aabb1fb279d1729ba3a7592585e01370b3627d0592028c9e9711acb5f96a54",
+      "bytes": 10283456,
+      "linhas": 209800,
+      "sha256": "e7f4089552c91c0e58c019750c62f60e08c207fa9c2fd7801f4b6f6ebc24b96d",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1845111,
-          "linhas": 61711,
+          "bytes": 1846964,
+          "linhas": 61749,
           "linha_inicial": 148052,
-          "sha256": "613b7b29ad270083de0322328ce5a6ce0bd59b4d445f9d3c38d61770dafc9dbe",
+          "sha256": "6ccac78223c91d4850ddff139ba184a6f6a1a2c00bfeea760fa64569384439b2",
           "extra": false,
           "capitulos": [
             {
@@ -8095,19 +8095,19 @@
             {
               "t": "Capítulo 42 — A travessia",
               "n": "42",
-              "p": 3507,
+              "p": 3594,
               "x": false
             },
             {
               "t": "Capítulo 43 — A chegada",
               "n": "43",
-              "p": 3458,
+              "p": 3556,
               "x": false
             },
             {
               "t": "Capítulo 44 — A casa Gremory",
               "n": "44",
-              "p": 3364,
+              "p": 3486,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T11:37:43.283Z",
+    "quando": "2026-12-16T11:39:58.885Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10281603,
-        "sha256": "23aabb1fb279d1729ba3a7592585e01370b3627d0592028c9e9711acb5f96a54",
+        "bytes": 10283456,
+        "sha256": "e7f4089552c91c0e58c019750c62f60e08c207fa9c2fd7801f4b6f6ebc24b96d",
         "partes": 26
       },
       {
