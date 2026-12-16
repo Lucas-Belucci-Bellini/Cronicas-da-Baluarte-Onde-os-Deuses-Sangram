@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 9.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 9.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -342,7 +342,10 @@ flowchart TD
  PORT13 --- TO6
  MUNDO13 --> WHIS13[Floresta Whispering: operação de Khaba cap 40]
  BRUNE13 --> ARTE13[Artesium: capital citada cap 44]
- ARTE13 --> SAINT13[Saint-Groel: santuário descrito; visita ainda planejada]
+ ARTE13 --> SAINT13[Saint-Groel: santuário visitado cap 46; patrimônio de Brune]
+ ARTE13 --> NICE13[Palácio de Nice: sede real]
+ ARTE13 --- INC13[Incêndio da capital relatado por Mashas cap 45]
+ SAINT13 --> DUR13[Durandal: reconhecimento ficcional da herdeira cap 46]
  SAINT13 --> ENTR13[Entradas: praça central, templo de Mosha, cemitério]
  MUNDO13 --> DIN13[Dinant: planície de confronto]
  D --> L[Liga da Justiça / Vingadores]
@@ -798,7 +801,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 8.7
+## 14. Diagrama de comando das equipes — versão 8.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1209,7 +1212,10 @@ flowchart TD
  ELL13 --- TECV13[Colaboração Ellen e BT: blindagem do satélite]
  TITTA13 --- LOGT13[Logística alimentar e cuidado dos trabalhadores cap 17]
  ECHO11 --- ENGE13[Engenheiro não nomeado no projeto orbital cap 17]
- EXT13 --- REG13[Loire Bastien revelada como Regin Estelle cap 43]
+ EXT13 --- REG13[Regin Estelle: legitimidade reconhecida pela Durandal cap 46; coroação pendente]
+ REG13 --- TIG13
+ EXT13 --- MASH13[Mashas Rodant: administrador veterano; vínculo com Vorn]
+ REG13 --- VORPOL13[Vorn: apoio político circunstancial cap 48]
  REG13 --> CASA13[Herdeira de Brune; linhagem Charles e prova no santuário pendentes]
  TIG13 --> DIP13[Cap 43: designado para política e diplomacia; Slayer comando militar]
  EXT13 --- KHA13[Khaba: general de flanco Muozinel; morto cap 40]
@@ -1759,3 +1765,7 @@ Fonte: [arco 13](../historias/cronicas-da-baluarte/13-o-reino-desconhecido.md), 
 **Legitimidade e cultura:** Loire Bastien, prisioneiro extraído por Bravo, revela-se princesa Regin Estelle, herdeira tida como morta em Dinant; identidade confirmada pela narração e memórias compartilhadas de Vincennes, prova institucional ainda planejada. Artesium é capital. Saint-Groel, complexo sagrado com arquivos e relíquias, teria entradas na praça central, Templo de Mosha e cemitério. Regin relata vínculo de sangue da Casa Charles, Durandal e mito do Rei da Bala Mágica; santuário ainda não visitado. Hipótese de Slayer sobre terminal biológico é interpretação, não tecnologia comprovada.
 
 **Pendências:** **A13-12**, extração/captura de Loire e interferência Charles surgem sem preparação explícita; não inventar batalha anterior. **A13-13**, cap 42 encerra derrota de Muozinel, cap 43 volta a planejar bombardeio sem esclarecer se nova etapa ou retomada narrativa. A13-10 permanece: controle do arco de Vorn não comprova resgate de Titta. Slayer mantém falas extensas e perguntas técnicas; Regin preocupa-se com legitimidade, Vorn admite limites enquanto endurece ameaças. **Propostas:** memória histórica com curadoria local; preservar debate entre poder político, militar e conhecimento especializado, sem exposição de relíquias como propriedade Baluarte. Diagramas 9.4/8.7. **Retomada: arco 13, linha 1201.**
+
+### Arco 13 — continuação (linhas 1201–1380)
+
+Caps 45–48 e início do 49. Mashas Rodant, administrador veterano, informa incêndio de Artesium atribuído a Ganelon. Saint-Groel visitado cap 46; Durandal reconhece Regin Estelle por mecanismo ficcional de autenticação, confirmando legitimidade narrativa, não coroação formal. Dragão Negro e Thenardier derrotados; Ganelon permanece no Palácio de Nice ao início do cap 49. Itami reconfirmado líder Delta cap 45; Chief lidera ALFA circunstancialmente cap 48, Titus mantém Ultramarines, Vorn recebe responsabilidade política e apoio a Regin. Não confundir soberania de Brune com autoridade Baluarte. Regin teme falta de testemunhas, Tigre encoraja, Chief explica registro visual com calma, Slayer delega explicações técnicas, Optimus auxilia remoção de destroços. VEGA e Delta colaboram na divulgação pública da prova; caps 47 e 48 repetem a transmissão, não presumir dois eventos distintos. A aceitação popular descrita não comprova unanimidade nem substitui procedimentos políticos. Para evento: projeções históricas não violentas, curadoria de Brune, participação de Regin e Vorn como proposta, demonstração de comunicação holográfica fictícia. Diagramas 9.5/8.8. Retomada: arco 13, linha 1381. Arcos originais e Vercel preservados.
