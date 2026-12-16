@@ -4076,3 +4076,30 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Capítulo 50 — Balance Breaker:** 3.260 palavras (16,30 min). Mantidos o encontro de Koneko e Kuroka, a transformação de Issei, a decisão de Koneko sobre perseguir a irmã e o aviso da presença de Odin e Zeus. A demonstração aos conselheiros é previamente combinada: caças sem armamento ativo sobre o platô desocupado, guardas avisados e área reservada para os visitantes.
 - **Continuidade:** a autonomia de Koneko permanece central; Rias conhece a observação de segurança de Ghost. A apresentação não altera a promessa de Slayer de evitar surpresas militares aos moradores. 90 títulos e 90 marcadores de fim preservados; arcos 1–25 não alterados.
 - **Diagramas cumulativos:** mestre v15.43 e comando v14.46. Próximo lote: capítulos 51–53; a passagem 29 conclui a primeira metade dos 90 capítulos do Arco 26.
+
+
+### Passagem 30 — Kratos, deuses e convivência, capítulos 51–53 (16/12/2026)
+
+- **Capítulo 51 — Zeus e Kratos:** 3.622 palavras estimadas (18,11 min a 200 palavras/min). Deadpool ajuda Kratos sem fazer humor com sua lembrança traumática. Slayer conversa com Rias sobre a exposição pública do conflito e pede que ela participe da escolha dos lugares para a noite seguinte. A segurança do palácio permanece com a família anfitriã.
+- **Capítulo 52 — A Baluarte se enturma:** 3.460 palavras (17,30 min). Slayer cumpre parte do turno de vigilância, passa pela mesa de truco e promete uma partida quando for rendido. A convivência não depende de ele permanecer imóvel na escadaria a noite inteira.
+- **Capítulo 53 — A área dos deuses:** 3.286 palavras (16,43 min). Serafall fotografa Slayer com seu consentimento; Deadpool participa da brincadeira. Slayer cumpre a partida prometida, antes de retomar o posto. Corrigida a referência à quarta noite: ela ainda ocorrerá no dia seguinte.
+- **Estrutura e continuidade:** 90 títulos e 90 encerramentos preservados; Loki continua observando sem que sua ameaça seja antecipada. Contagem aproximada inclui Markdown. Arcos 1–25 intactos.
+- **Diagramas cumulativos:** mestre v15.44 e comando v14.47; diálogos e turnos de vigilância não mudam a hierarquia. Próximo lote: capítulos 54–56.
+
+
+### Passagem 31 — quinta noite e preparação, capítulos 54–56 (16/12/2026)
+
+- **Capítulo 54 — Os jovens e as equipes:** 3.448 palavras estimadas (17,24 min a 200 palavras/min). Depois da conversa entre Zeus e Kratos, Slayer combina com Rias como oferecer distância aos dois na cerimônia seguinte e reconhece a autoridade da família sobre as saídas do palácio. Loki permanece observador, sem intervenção antecipada.
+- **Capítulo 55 — Contagem zero:** 3.505 palavras (17,53 min). Issei aceita explicitamente o teste de reflexo; Kiba e Xenovia recebem limites de contato e a espada de treino de Shirou é descrita como madeira ajustada ao peso, coerente com a cópia mágica de dez minutos mostrada no capítulo 36. O Balance Breaker continua surgindo sem contagem.
+- **Capítulo 56 — O que o Shockwave sente:** 3.329 palavras (16,65 min). A festa é identificada como **quinta noite**, após a quarta do capítulo 54 e a manhã seguinte do capítulo 55. Deadpool ajuda a organizar a visita das crianças à mão de Optimus, respeitando os limites indicados pelo próprio Autobot.
+- **Pendência de continuidade para 57:** o capítulo seguinte volta à manhã do quinto dia e deve sinalizar o recuo temporal antes de alcançar o alerta da quinta noite. Estrutura com 90 títulos e 90 encerramentos preservada; arcos 1–25 intactos.
+- **Diagramas cumulativos:** mestre v15.45 e comando v14.48. Próximo lote: capítulos 57–59.
+
+
+### Passagem 32 — ataque de Loki e repercussões, capítulos 57–59 (16/12/2026)
+
+- **Capítulo 57 — Antes do lobo:** 3.075 palavras estimadas (15,38 min a 200 palavras/min). A abertura assinala o retorno à manhã do quinto dia, depois de o capítulo 56 mostrar sua noite. Removida uma seção inteira de “Um minuto antes” duplicada. Slayer planeja interceptar Loki e Fenrir antes do palácio; as rotas de evacuação são contingência, não uso dos convidados como isca.
+- **Capítulo 58 — O Loki e o Fenrir:** 3.152 palavras (15,76 min). Loki contorna o perímetro por magia e entra no jardim interno. Preservados o combate, a morte de Loki por Kratos e o destino provisório de Fenrir. A violência foi narrada sem repetição gráfica; Slayer prioriza feridos e devolve a decisão de retomar a cerimônia a Rias e Sirzechs. O lobo permanece contido até haver estudo e eventual treino seguro.
+- **Capítulo 59 — Uma cerveja:** 3.260 palavras (16,30 min). O início situa expressamente a volta às horas anteriores à conversa das quatro da manhã vista no capítulo 58. O salão retoma a cerimônia em tom contido; a família de Ellie acompanha sua aproximação a Asia e Kratos. Odin e Slayer discutem uma eventual simulação de treino, sem expor Issei aos dentes reais de Fenrir.
+- **Continuidade:** mantidos o acordo entre facções, as conversas de Kratos com Asia e a reflexão de Slayer, Price e Ghost após o ataque. 90 títulos e marcadores preservados; arcos 1–25 intactos.
+- **Diagramas cumulativos:** mestre v15.46 e comando v14.49. Próximo lote: capítulos 60–62, transição para Kuoh e início da preparação do Evento Histórico Parte 3.

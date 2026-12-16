@@ -35453,6 +35453,26 @@ O Kratos mastigou. Não pediu que ele fosse embora. O Slayer ficou no degrau, ol
 
 O Kratos olhou para ele. Depois empurrou o prato vazio de lado e pegou uma fruta.
 
+Deadpool apareceu com dois copos de água. Viu que Kratos ainda olhava de vez em quando para a área dos deuses e dispensou a piada que já tinha pronta.
+
+**Deadpool:**
+
+— A cozinha separou água para quem ficou de pé a noite inteira. Deixo aqui?
+
+**Kratos:**
+
+— Deixe.
+
+Deadpool pôs um copo ao alcance dele e ofereceu o outro ao Slayer.
+
+**Slayer:**
+
+— Obrigado, Wade. E pede ao Price para trocar comigo depois. Quero conversar com a Rias antes de ela ir embora.
+
+**Deadpool:**
+
+— Recado entregue. Prometo não chamar isso de folga.
+
 **Kratos:**
 
 — Você também fica olhando.
@@ -35580,6 +35600,24 @@ O Issei olhou para o salão. Para a Rias, dançando com o Kiba, porque o Kiba ti
 *Ele está esperando por isso faz um mês.*
 
 ### O primeiro passo
+
+Price cobriu o pé da escadaria por alguns minutos. Slayer encontrou Rias perto da mesa dos jovens, já sem os olhares presos na área dos deuses.
+
+**Slayer:**
+
+— Desculpa pela cena com Kratos. Eu devia ter falado com ele mais perto. Você recebeu os convidados; não era justo deixar o salão inteiro descobrir uma guerra antiga daquele jeito.
+
+**Rias:**
+
+— Meu irmão já está conversando com Zeus. O que eu preciso saber para amanhã?
+
+**Slayer:**
+
+— Kratos sabe que não é o mesmo homem. Ainda assim, vou perguntar a ele se prefere outra mesa. Zeus também pode escolher distância. Ninguém aqui precisa encenar paz para uma fotografia.
+
+**Rias:**
+
+— Obrigada por me avisar antes de decidir os lugares.
 
 O Issei levantou da cadeira e levou o prato até a mesa. A conversa com o Ddraig não tinha acabado, mas ele precisava dizer aquilo a alguém que não estivesse dentro do braço.
 
@@ -36237,9 +36275,7 @@ O Sirzechs sentou. O Price permaneceu por perto, fingindo que só protegia o suc
 
 ### O pé da escadaria
 
-O Slayer não se espalhou.
-
-Ficou no pé da escadaria, encostado na parede, do lado da balaustrada de mármore. A noite inteira. Do mesmo jeito que na primeira.
+O Slayer continuou a maior parte da noite no pé da escadaria, onde via a área dos deuses e a saída lateral. Quando Price assumiu o posto, ele atravessou o salão para ouvir o nobre de monóculo acusar Soap de inventar regras no truco. Voltou com uma carta na mão e uma história sobre ter perdido para o mesmo truque anos antes. O nobre exigiu revanche; Slayer prometeu uma partida depois do turno.
 
 Os deuses passavam perto dele quando desciam para pegar comida, ou quando subiam de volta. E todos olhavam. Alguns de lado. Alguns direto. A mulher de olhos dourados parou na frente dele uma vez, olhou para o visor um tempo comprido e foi embora sem dizer nada. O irmão de cabeça de chacal cheirou o ar perto dele e fez uma careta. A velha quieta do canto nem olhou. Mas, quando passou, inclinou a cabeça.
 
@@ -36975,6 +37011,20 @@ A Serafall gritou. Encostou do lado da armadura, levantou o celular, fez o V com
 
 A foto ficou boa. A Serafall mostrou para todo mundo no salão a noite inteira.
 
+Deadpool pediu licença para entrar na próxima. Serafall quis uma foto com os dois, mas o Slayer apontou para a escadaria.
+
+**Slayer:**
+
+— Quando Price me render. Até lá, você consegue uma foto do Wade explicando ao nobre por que perdeu no truco.
+
+**Deadpool:**
+
+— Isso pode levar a noite toda.
+
+**Serafall:**
+
+— Melhor ainda. Eu tenho espaço no celular.
+
 ### O Ajuka, o Shockwave e o Zeoticus
 
 Numa varanda lateral, longe da música, o Ajuka e o Shockwave continuavam a conversa da madrugada. O Shockwave não cabia no salão, então estava do lado de fora da varanda, de pé no jardim, com o olho amarelo na altura da balaustrada. O Ajuka estava sentado nela, de pernas para fora, com um caderno no colo, desenhando.
@@ -37161,7 +37211,7 @@ O Sirzechs riu. A Baluarte não tinha resolvido a paz entre facções naquela no
 
 ### O canto do Loki
 
-O Slayer ficou no pé da escadaria a noite inteira. Como nas outras.
+Price assumiu a escadaria por vinte minutos, e Slayer cumpriu a promessa da véspera: sentou na mesa do truco com o nobre de monóculo. Perdeu uma rodada, ganhou outra e ouviu Soap discutir as regras nas duas. Deadpool marcou o placar num guardanapo que ninguém conseguiu ler. Depois Slayer agradeceu a partida e voltou ao posto.
 
 E o Loki ficou na coluna dele. Como nas outras.
 
@@ -37291,19 +37341,19 @@ O Price apareceu ao lado do Slayer com a bandeja de chá. Não perguntou o que t
 
 **Price:**
 
-— Mais uma noite.
+— Amanhã tem mais uma noite.
 
 **Slayer:**
 
-— Quatro.
+— A quarta. Se o Loki continuar conversando sem agir, deixamos a equipe aproveitar.
 
 **Price:**
 
-— Quatro noites.
+— E você aproveita também quando eu te render.
 
 **Slayer:**
 
-— Quatro.
+— Combinado.
 
 O Price deixou a caneca na balaustrada. O Slayer não bebeu. Mesmo assim, o chá ficou ali, perto o bastante para que ele pudesse pegar quando quisesse.
 
@@ -37791,6 +37841,30 @@ O Zeus ficou parado na mesa da comida um tempo comprido. Depois subiu a escada. 
 
 O Zeus subiu. E, pelo resto da noite, não riu alto nenhuma vez.
 
+Rias veio da mesa dos jovens e encontrou Slayer ainda perto do buffet.
+
+**Rias:**
+
+— Você avisou que eles podiam conversar longe do salão. Eles escolheram ficar.
+
+**Slayer:**
+
+— Escolheram. Amanhã vou perguntar a cada um se querem distância durante a cerimônia. O encontro de hoje não é uma promessa de amizade.
+
+Rias seguiu o olhar dele até a coluna de Loki, no alto. O deus não tocara em ninguém; também não perdera uma palavra.
+
+**Rias:**
+
+— E ele?
+
+**Slayer:**
+
+— Ainda está procurando uma reação. Por isso prefiro combinar com você as saídas, em vez de surpreender o palácio com uma ordem minha.
+
+**Rias:**
+
+— Então combinamos. Meu pai conhece o salão melhor do que nós dois.
+
 ### O herdeiro e o guerreiro
 
 O Sairaorg esperou até o salão voltar a conversar antes de procurar o Kratos. Não chegou com desafio. Deixou a taça na mesa e ficou a uma distância que não obrigava o outro a aceitar companhia.
@@ -38249,13 +38323,17 @@ O Azazel mandou o Kiba e a Xenovia atacarem.
 
 **Azazel:**
 
-— Os dois juntos. Sem pegar leve. Ele chama a armadura quando quiser. Se não chamar, apanha.
+— Os dois juntos, por etapas. Issei, você aceita o teste? Se a armadura não vier, eles param antes de encostar.
 
 **Issei:**
 
-— Espera, o quê?!
+— Aceito. Mas me avisa quando começar.
 
-A Xenovia já estava vindo. Com uma espada de treino grande, pesada, das que o Shirou tinha deixado com ela. O Kiba vinha do outro lado, rápido, com duas espadas finas que tinham nascido da mão dele.
+**Azazel:**
+
+— Agora.
+
+Xenovia avançou com uma espada de madeira que Shirou ajustara para imitar o peso da Durandal. Kiba veio do outro lado, rápido, com duas espadas finas nascidas da mão dele.
 
 O Issei levantou o braço esquerdo.
 
@@ -38417,13 +38495,21 @@ Ele virou as costas. Voltou para a parede.
 
 **Slayer:**
 
-— Xenovia. Ataca.
+— Quer testar se consegue chamar sem contar, mesmo sabendo que a Xenovia vai avançar? Pode dizer não.
 
-A Xenovia atacou. Sem aviso. Direto na cabeça do Issei, sentado no chão.
+**Issei:**
+
+— Quero. Sem contagem.
+
+**Slayer:**
+
+— Xenovia, quando ele se levantar, ataca com a espada de treino. Para antes do contato se a armadura não vier.
+
+Issei se levantou, respirou uma vez e fez sinal. Xenovia avançou sem contagem, na direção do ombro dele.
 
 A armadura estava lá antes da espada.
 
-O Issei nem percebeu que tinha chamado. Não pensou. Não fechou o olho. Não contou. A armadura só estava lá, vermelha, inteira, e a espada da Xenovia bateu no capacete e quebrou ao meio.
+Issei nem percebeu que tinha chamado. Não pensou. Não fechou o olho. Não contou. A armadura só estava lá, vermelha, inteira. Xenovia reduziu o golpe como combinado; ainda assim, a espada de treino bateu na placa do ombro e quebrou ao meio.
 
 O pátio ficou quieto.
 
@@ -39089,7 +39175,7 @@ Ele voltou para a ponte. O Price acompanhou com o olhar e, dessa vez, não fez p
 
 ## Capítulo 56 — O que o Shockwave sente
 
-### Antes da quarta noite
+### Antes da quinta noite
 
 No fim da tarde, a Akeno estava no convés quatro com a xícara vazia que tinha devolvido ao Price. Limpava a porcelana com um pano, embora ela já estivesse limpa.
 
@@ -39175,7 +39261,7 @@ Ela guardou o comunicador no bolso. A Rias ofereceu-se para acompanhá-la, mas a
 
 — Quando quiser falar, você sabe onde fica a chaleira.
 
-Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa, a Baluarte se preparava para a quarta noite: o Soap conferia o baralho, o Dante discutia com o barman por mensagem, e o Price testava o canal de retorno.
+Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa, a Baluarte se preparava para a quinta noite: o Soap conferia o baralho, o Dante discutia com o barman por mensagem, e o Price testava o canal de retorno.
 
 **Deadpool:**
 
@@ -39195,9 +39281,9 @@ Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa
 
 Deadpool achou aquilo uma ótima estratégia e foi procurar um prato. A Akeno atravessou o portal sem que ninguém fizesse da decisão dela um anúncio.
 
-### A quarta noite
+### A quinta noite
 
-A quarta noite foi a mais bonita.
+A quinta noite foi a mais bonita.
 
 Todo mundo que esteve lá disse isso depois. Os velhos, que não diziam que nada era bonito fazia séculos. Os jovens. Os criados. Os deuses.
 
@@ -39208,6 +39294,20 @@ Foi a noite em que a Akeno serviu chá para o pai dela.
 ### A praça
 
 Do lado de fora do palácio, o Optimus manteve uma das mãos aberta perto do chão. As crianças subiam com a ajuda dos adultos e sentavam na palma, duas ou três de cada vez. Ele levantava a mão devagar até a altura das janelas e esperava que elas apontassem o salão.
+
+Deadpool organizava a fila com uma placa feita às pressas: *UMA VOLTA POR CRIANÇA; ADULTOS TAMBÉM CONTAM COMO CRIANÇA SE PEDIREM COM EDUCAÇÃO*. Quando uma mãe perguntou quem era responsável pela atração, ele indicou Optimus.
+
+**Deadpool:**
+
+— Ele decide quantos sobem. Eu só impeço que o tio da terceira fila tente entrar antes da filha.
+
+**Optimus:**
+
+— Wade, agradeço por perguntar antes de oferecer uma segunda volta.
+
+**Deadpool:**
+
+— Aprendi com a primeira fila. E com o seu olhar de desaprovação de quinze metros.
 
 **Criança:**
 
@@ -39645,7 +39745,7 @@ O Slayer olhou para ele. A mão do Kratos estava longe das lâminas, mas os ombr
 
 — Certo.
 
-O Shockwave ampliou o mapa da floresta. Uma marca vermelha piscava entre as árvores, sem se mover. O Price repetiu a ordem: ninguém se aproxima sem autorização. No salão, a quarta noite continuava terminando como uma festa.
+O Shockwave ampliou o mapa da floresta. Uma marca vermelha piscava entre as árvores, sem se mover. O Price repetiu a ordem: ninguém se aproxima sem autorização. No salão, a quinta noite continuava terminando como uma festa.
 
 Na ponte, a Baluarte esperava pela confirmação.
 
@@ -39899,7 +39999,7 @@ O Hajime resmungou algo sobre não ser babá de botão. Akeno riu, despediu-se e
 
 ### O último dia
 
-O quinto dia amanheceu cinza no Submundo. Mais cinza do que roxo. O céu baixo, pesado, sem vento.
+Mais cedo naquele quinto dia, antes do alerta que encerraria a festa, o Submundo amanheceu cinza. Mais cinza do que roxo. O céu baixo, pesado, sem vento.
 
 Na ponte da Infinity, o Hajime tirou os pés do painel pela primeira vez em uma semana.
 
@@ -40319,7 +40419,7 @@ O Kratos desceu os degraus. Parou do lado da armadura. Não a três metros. Do l
 
 **Slayer:**
 
-— Vou.
+— Não. Quero interceptar os dois antes do palácio. O problema é que a assinatura desaparece quando alguém se aproxima. Price deixou as saídas prontas caso Loki consiga passar pelo perímetro.
 
 **Kratos:**
 
@@ -40327,7 +40427,7 @@ O Kratos desceu os degraus. Parou do lado da armadura. Não a três metros. Do l
 
 **Slayer:**
 
-— Porque se eu for até a floresta, ele foge. Se ele vier, ele não foge mais.
+— Se eu avançar sozinho pela floresta, Loki foge e pode soltar o lobo onde não temos equipe. Prefiro cercar as rotas e manter os convidados perto das saídas. Não vou usar o salão como isca.
 
 O Kratos ficou quieto. Olhando para baixo. Para o palácio. Para o salão, lá embaixo, onde os criados já arrumavam as mesas da última noite.
 
@@ -40337,7 +40437,7 @@ O Kratos ficou quieto. Olhando para baixo. Para o palácio. Para o salão, lá e
 
 **Slayer:**
 
-— É.
+— Se aparecer, eu afasto dos convidados. Você não precisa esperar por mim para proteger quem estiver perto.
 
 **Kratos:**
 
@@ -40575,108 +40675,6 @@ Houve um breve silêncio no canal. Price respondeu primeiro.
 
 Uma risada curta atravessou o canal. O minuto passou. Depois, as luzes piscaram.
 
-### Um minuto antes
-
-O Price recebeu a confirmação do perímetro no comunicador. Nenhuma mudança. Nenhum movimento visível. Ainda assim, repetiu as posições uma última vez, voz baixa, para não chamar atenção dos convidados.
-
-**Price:**
-
-— Bravo, confirma leste.
-
-**Bravo:**
-
-— Leste livre.
-
-**Price:**
-
-— Charlie?
-
-**Charlie:**
-
-— Veículos prontos.
-
-**Price:**
-
-— Médico?
-
-**Asia, pelo canal:**
-
-— Pronta.
-
-O Slayer ouvia pelo comunicador, mas olhava para o salão. A Rias sorria para alguma coisa que Issei tinha dito. A Koneko aceitara um doce da mesa. A Sona conversava com Sirzechs. A vida seguia acontecendo, e ele não queria que as pessoas passassem a noite inteira olhando para as portas.
-
-O Kratos aproximou-se da escadaria. A mão dele pairava perto das correntes.
-
-**Kratos:**
-
-— Se ele vier, eu vou.
-
-**Slayer:**
-
-— Eu sei.
-
-**Kratos:**
-
-— Se trouxer o lobo, você fica com o lobo.
-
-**Slayer:**
-
-— Eu sei.
-
-**Kratos:**
-
-— Não deixe o Loki falar com você.
-
-O Slayer virou um pouco o capacete.
-
-**Slayer:**
-
-— Não planejava conversar.
-
-O Price entrou no canal.
-
-**Price:**
-
-— E ninguém sai do plano por orgulho. Se aparecer uma abertura, vocês recuam e deixam a equipe limpar o salão.
-
-**Slayer:**
-
-— Entendido.
-
-**Kratos:**
-
-— Entendido.
-
-O Soap respirou fundo antes de responder. O Ghost deu dois toques no comunicador, confirmando que estava pronto. O Slayer observou cada um deles em suas posições.
-
-**Slayer:**
-
-— Obrigado.
-
-Houve um breve silêncio no canal. Price respondeu primeiro.
-
-**Price:**
-
-— Depois você paga o café.
-
-**Slayer:**
-
-— O Soap que fez.
-
-**Soap:**
-
-— E ficou uma tragédia.
-
-**Ghost:**
-
-— Ainda está na cozinha.
-
-**Slayer:**
-
-— Então ninguém paga.
-
-Uma risada curta atravessou o canal. O minuto passou. Depois, as luzes piscaram.
-
 ### O discurso que não foi feito
 
 O Sirzechs esperou o Slayer perto da escadaria antes de subir para o discurso. Tinha uma folha dobrada no bolso e a mão apoiada no corrimão.
@@ -40748,6 +40746,8 @@ Não era alto. Era fundo. Tão fundo que as taças tremeram nas mesas sem ningu�
 **Ddraig:**
 
 *Parceiro. Agora.*
+
+No comunicador de Price, duas mensagens se sobrepuseram: a BRAVO ainda via a floresta vazia; Shockwave acabara de localizar a assinatura **dentro** do jardim do palácio. Loki tinha contornado o perímetro por magia antes que alguém pudesse interceptá-lo.
 
 A armadura vermelha estava lá. Sem contagem. O Issei nem percebeu que tinha chamado.
 
@@ -40885,75 +40885,33 @@ Depois abriu a mão.
 
 ### As Lâminas do Caos
 
-O Loki caiu de joelho no chão de pedra preta. Tossiu. Levantou a cabeça. Viu o Kratos.
-
-E entendeu.
+Loki caiu de joelhos, viu Kratos e recuou até a escadaria.
 
 **Loki:**
 
 — Você é o grego. O que matou...
 
-A primeira lâmina pegou no ombro dele antes que terminasse a frase.
+A corrente de uma das Lâminas do Caos passou entre os dois e se prendeu à capa dele. Kratos puxou. Loki tentou desaparecer em fumaça, reapareceu três degraus acima e encontrou a segunda lâmina atravessada no caminho. A escadaria se partiu sob o impacto.
 
-Não cortou. Prendeu. A ponta entrou no ombro, por cima da clavícula, e a corrente esticou, e o Kratos puxou, e o Loki voou pelo salão até ele, de cara, e o Kratos pegou ele no ar pelo pescoço com a mão esquerda e bateu ele no chão.
-
-O chão de pedra preta rachou em estrela.
-
-O Loki gritou. Fogo verde saiu das mãos dele, no rosto do Kratos. O Kratos não fechou os olhos. A pele dele queimou e ele não fechou os olhos. Ele levantou o Loki do chão pelo pescoço e bateu de novo. E de novo. A terceira vez abriu um buraco no piso do salão de Lúcifer, e os criados que ainda estavam escondidos atrás das colunas taparam os ouvidos.
-
-O Loki se desfez em fumaça na mão dele. Uma ilusão. Reapareceu no alto da escadaria, ofegante, com sangue escuro, quase preto, escorrendo do ombro.
-
-O Kratos jogou a segunda lâmina.
-
-A corrente atravessou o salão inteiro, cantando, e a lâmina se enrolou na perna do Loki duas vezes antes de cravar na coxa. O Kratos puxou. O Loki caiu da escadaria de costas, bateu em cada degrau, e foi arrastado pelo chão do salão, deixando uma risca escura na pedra, até os pés do Kratos.
+Fogo verde cobriu as mãos do deus. As cópias dele surgiram em torno das famílias que ainda procuravam as saídas. Kratos não as perseguiu; cortou a magia que as sustentava e voltou ao único Loki que respirava diante dele.
 
 **Loki:**
 
-— Espera... espera, eu sou deus... os outros vão...
-
-O Kratos pisou no peito dele. Puxou as duas lâminas de volta, ao mesmo tempo, e o Loki gritou de um jeito que nenhum demônio do Submundo esqueceu depois. Depois o Kratos cravou as duas no chão. Uma em cada mão do Loki. Atravessando. Prendendo as mãos dele na pedra preta.
-
-As mãos que faziam magia. Que faziam cópias. Que faziam fogo verde. Pregadas no chão.
-
-O Loki parou de gritar. Ficou só respirando. Rápido. Curto.
-
-O Kratos se ajoelhou em cima dele. Um joelho no peito. Pegou a cabeça do Loki com as duas mãos. Uma de cada lado do rosto. Grandes. Cheias de cicatriz.
+— Eu sou deus. Os outros vão...
 
 **Kratos:**
 
-— Você trouxe um lobo para uma festa de crianças.
+— Você trouxe Fenrir para uma festa de crianças. Também já ouvi um deus dizer que só os de cima importavam.
 
-**Loki:**
+Odin desceu um degrau, mas parou. Os criados tinham saído. Rory guiava as últimas crianças pelo corredor, e Slayer mantinha o lobo desacordado longe delas. Kratos esperou que a porta se fechasse.
 
-— Era... só... para os deuses...
+Loki tentou chamar o fogo outra vez. Kratos o derrubou e desferiu o golpe final. A luz verde desapareceu. Quando o silêncio voltou, Loki não se moveu mais.
 
-**Kratos:**
+Kratos ficou imóvel por um momento. Depois recolheu as lâminas e olhou para a área elevada, onde Zeus e Odin ainda estavam de pé. Não pediu aprovação. Também não comemorou.
 
-— Eu já ouvi isso. De outro deus. Num outro mundo. Ele também achou que só os deuses importavam.
+Ele deixou o salão pela porta lateral, para que a equipe médica e os anfitriões pudessem entrar sem passar por ele.
 
-O Loki tentou falar mais alguma coisa. O Kratos não deixou.
-
-Ele bateu a cabeça do Loki na pedra.
-
-Uma vez. A pedra rachou mais.
-
-Duas vezes. O Loki parou de tentar falar.
-
-Três vezes. Quatro. Cinco. O Kratos não gritava. Não falava. Só batia. Com o rosto sem expressão nenhuma, com a tatuagem vermelha brilhando, com os olhos parados, com o mesmo ritmo, como quem martela um prego, e cada batida fazia o salão inteiro tremer, e cada batida o barulho ficava mais molhado, e mais baixo, e mais curto.
-
-Na décima, o Kratos parou.
-
-Soltou a cabeça. Levantou. Puxou as duas lâminas da pedra. As correntes voltaram para os antebraços dele, enrolando sozinhas, com aquele barulho de elo em elo.
-
-O que estava no chão do salão de Lúcifer não se mexia mais.
-
-O Kratos olhou para aquilo um tempo. Depois olhou para cima. Para a área dos deuses. Para o Zeus, de raios apagados, de mão tremendo. Para o Odin, de lança abaixada.
-
-Não disse nada. Não precisou.
-
-Depois virou as costas. Andou até a mesa da comida, a única que ainda estava de pé. Pegou um guardanapo. E limpou as lâminas. Devagar. Uma de cada vez.
-
-### Continuem
+### As escolhas depois do ataque
 
 O salão ficou em silêncio por um tempo que ninguém soube medir.
 
@@ -40973,13 +40931,13 @@ Ninguém se mexeu.
 
 **Slayer:**
 
-— A festa continua.
+— Price, confirma os feridos. Rias, Sirzechs: o salão é de vocês. Se quiserem encerrar, a gente ajuda a levar todos para casa.
 
-Silêncio.
+Rias olhou para a porta por onde as crianças haviam saído. Sirzechs chamou a equipe médica e pediu que ninguém voltasse ao centro até os criados terminarem a limpeza. A música permaneceu desligada.
 
-**Slayer:**
+**Sirzechs:**
 
-— Continuem.
+— A cerimônia continua depois que todos estiverem seguros. Quem quiser ir embora pode ir agora. Ninguém precisa provar coragem ficando.
 
 E virou para o canto do salão, para uma porta lateral onde, sem ninguém ter visto chegar, um homem de terno azul, magro, de maleta na mão, estava de pé, olhando o lobo dormindo com um interesse muito educado.
 
@@ -41011,15 +40969,15 @@ O Slayer olhou para o Fenrir. Para os dentes de luz fria, quietos dentro da boca
 
 **Slayer:**
 
-— Treino.
+— Primeiro, entender os dentes. Depois decidir se existe um treino seguro. Ninguém vai entrar com ele numa sala só para provar força.
 
 O G-Man sorriu. Um sorriso fino, com pausas no lugar errado. Ajeitou a gravata. Andou até o lobo, pôs a mão de leve no focinho dele, como quem cumprimenta um cachorro velho.
 
 E os dois sumiram. O homem e o lobo. Sem luz. Sem barulho. Só não estavam mais ali.
 
-O Bumblebee, lá fora, na praça, depois de um tempo comprido, ligou o rádio. Bem baixo. Uma valsa. A mesma da noite anterior.
+Mais tarde, quando a equipe médica terminou e as portas foram reabertas, Bumblebee ligou o rádio na praça. Bem baixo. A mesma valsa da noite anterior.
 
-E, devagar, como da primeira vez, como no refeitório, como sempre, a festa voltou.
+Alguns convidados voltaram às mesas. Outros foram para casa. Os que ficaram conversaram baixo enquanto os criados preparavam a assinatura do acordo.
 
 ### O salão reaprende a respirar
 
@@ -41063,11 +41021,11 @@ Do outro lado, Issei continuava de armadura. A Rias tinha as duas mãos nos ombr
 
 **Issei:**
 
-— O Slayer disse que a festa continua.
+— O Sirzechs disse que a cerimônia continua.
 
 **Rias:**
 
-— E a festa está continuando. Você pode respirar agora.
+— Quando todos estiverem seguros. A sua parte terminou; pode respirar agora.
 
 O Issei olhou para o Slayer, como se precisasse ouvir dele também. O comandante fez um gesto curto com a cabeça.
 
@@ -41087,7 +41045,7 @@ O vermelho desapareceu. Issei ficou de joelhos, respirando com dificuldade. A Ri
 
 Ele soltou uma risada fraca. O som arrancou outra da Akeno, que ainda segurava a mão da Koneko. A tensão começou a ceder, não porque tivesse acabado, mas porque ninguém ali precisava carregá-la sozinho.
 
-O Kratos terminou de limpar as lâminas e viu a mesa que a Asia havia ocupado. Ela não estava mais lá. Havia deixado um prato de fruta ao lado dele. A última fatia roxa tinha um guardanapo dobrado por cima.
+Kratos voltou pela porta lateral quando a equipe médica terminou. Viu a mesa em que Asia estivera antes do ataque. Ela não estava mais lá, mas havia deixado um prato de fruta ao lado dele. A última fatia roxa tinha um guardanapo dobrado por cima.
 
 Ele olhou para o prato por um longo momento. Depois guardou a fruta no bolso da túnica.
 
@@ -41345,7 +41303,7 @@ Sirzechs olhou para a escadaria vazia. O Slayer se afastou antes que ele respond
 
 ### Depois do silêncio
 
-A festa voltou. Mas não do mesmo jeito.
+Antes da conversa das quatro da manhã na ponte, a cerimônia tinha sido retomada no palácio. O clima era outro.
 
 Os criados trouxeram tapetes e cobriram o buraco no chão. Ninguém perguntou o que tinha embaixo. Os vidros da janela grande foram varridos em dez minutos, e alguém pendurou uma cortina no buraco. O Leo e os Kaidonovsky, que tinham descido da nave sem ninguém chamar, puseram as mesas de volta no lugar, todas, em fila, do jeito certo.
 
@@ -41381,7 +41339,7 @@ O Kratos ficou um tempo calado. Depois empurrou na direção dela um prato de fr
 
 — Come.
 
-A Asia comeu. E, depois de um tempo, a Kanon sentou do lado dela. E a Ellie, que tinha descido com a família do Arthur e escapado da mãe, sentou do outro lado. E a Koneko. E o Kota, com três pães. E a mesa do Kratos, que ninguém queria, ficou cheia.
+Asia comeu. Depois Kanon se sentou ao lado dela. Ellie veio com os pais e pediu para ficar com Asia; a mãe concordou e permaneceu perto. Koneko e Kota chegaram com três pães. A mesa de Kratos, antes vazia, ficou cheia.
 
 ### Os deuses
 
@@ -41441,7 +41399,7 @@ O Slayer não respondeu.
 
 **Slayer:**
 
-— Eu sei o que os dentes dele fazem. Por isso eu quero ele.
+— Eu sei o que os dentes dele fazem. Por isso ele fica contido até entendermos como funcionam.
 
 **Odin:**
 
@@ -41449,7 +41407,7 @@ O Slayer não respondeu.
 
 **Slayer:**
 
-— Para treino.
+— Talvez para treino. Se conseguirmos reproduzir o risco sem colocar ninguém diante dele.
 
 O Odin olhou para ele. Com o olho bom. Um olhar comprido.
 
@@ -41469,11 +41427,11 @@ E riu. Baixinho. Não a risada de antes. Uma mais velha.
 
 **Odin:**
 
-— O Imperador Vermelho. Treinando contra os dentes do Fenrir.
+— O Imperador Vermelho. Quer prepará-lo para encontrar dentes como aqueles.
 
 **Slayer:**
 
-— Um dia.
+— Um dia, se ele quiser e se a equipe conseguir fazer isso com segurança.
 
 **Odin:**
 
@@ -42371,9 +42329,9 @@ Quanto pesava a armadura. *Ninguém sabe.* O Price disse que o banco do bar tinh
 
 De onde ele vinha. *De um lugar onde ele ia para o inferno para os demônios pararem.* O jardim ficou quieto quando o Azazel disse isso. Depois um rapaz perguntou, baixinho, se os demônios de lá eram como eles. O Azazel disse que não. Que os de lá não acenavam.
 
-Se ele tinha rosto. *Ninguém nunca viu.* O Price disse que nem ele.
+Se ele tirava o capacete. *Tirava.* Price lembrou que alguns já tinham dividido mesa com ele sem a armadura; ninguém devia uma fotografia aos curiosos do jardim.
 
-Se ele tinha nome. *Tinha. Ninguém usa.*
+Se ele tinha nome. *Tinha.* A equipe o chamava de Slayer porque era o nome pelo qual ele respondia.
 
 Se a nave ia ficar. O Sirzechs respondeu essa. *Enquanto for convidada.*
 
@@ -42393,7 +42351,7 @@ O Price ficou um tempo quieto. Depois olhou para a escadaria. Para o Issei, sent
 
 **Price:**
 
-— Para um dia.
+— Para estudo. Ninguém vai treinar com um animal daqueles sem antes entender como contê-lo.
 
 ### Lá em cima
 
@@ -42433,29 +42391,11 @@ Ninguém lá embaixo conseguia ver a janela daquela distância.
 
 Mas o Issei, no degrau, acenou de volta.
 
-O Price esperou até o jardim esvaziar. Depois chamou o Slayer pelo comunicador e avisou que a equipe estava pronta para partir. A resposta veio clara, sem ruído:
-
-**Slayer:**
-
-— Recebido. Vamos para casa.
-
-Rias ainda estava no jardim quando a nave começou a se afastar. Issei ficou ao lado dela, olhando as luzes diminuírem.
-
-**Issei:**
-
-— Você acha que eles voltam?
-
-**Rias:**
-
-— Acho que agora sabem o caminho.
-
-Ela segurou a mão dele. No alto, a Infinity virou um ponto luminoso e desapareceu entre as nuvens.
-
 ### O registro da noite
 
 Shockwave pediu autorização para enviar os registros do incidente ao conselho do Submundo. A resposta demorou até o fim da tarde. O Sirzechs queria que as famílias recebessem primeiro uma explicação direta, sem versões inventadas circulando junto com os boatos.
 
-O comandante reuniu Rias, Sona, Azazel, Price e Slayer numa sala de comunicação da Infinity. Na tela, Shockwave projetou o mapa do palácio com as rotas de evacuação marcadas em azul.
+Slayer reuniu Rias, Sona, Azazel e Price numa sala de comunicação da Infinity. Na tela, Shockwave projetou o mapa do palácio com as rotas de evacuação marcadas em azul.
 
 **Shockwave:**
 
@@ -42607,7 +42547,7 @@ Rias aceitou a resposta sem brincar com ela. Às vezes, uma frase curta era bast
 
 ### Uma porta aberta
 
-Sirzechs apareceu com a carta de agradecimento assinada e uma segunda folha: um convite para que representantes da Baluarte visitassem o Submundo quando quisessem. Sem agenda oficial, sem negociação obrigatória, sem cerimônia.
+Sirzechs apareceu com uma folha: um convite para que representantes da Baluarte visitassem o Submundo quando quisessem. Sem agenda oficial, sem negociação obrigatória, sem cerimônia.
 
 **Sirzechs:**
 
@@ -42677,147 +42617,9 @@ Quando os anfitriões partiram, o Price cutucou o ombro da armadura.
 
 O Slayer não respondeu, mas não saiu da sala. Ficou com a equipe até a última luz do Submundo desaparecer atrás do horizonte.
 
-### O próximo destino
-
-Naquela noite, a rota de retorno apareceu no painel principal. A Infinity se preparava para deixar o Submundo ao amanhecer. Os sistemas estavam verificados, as equipes reunidas, os convidados acomodados.
-
-O Slayer chamou Hajime, Shockwave e Price à ponte.
-
-**Slayer:**
-
-— Confirmem a rota para a Terra.
-
-**Hajime:**
-
-— Confirmada.
-
-**Shockwave:**
-
-— Comunicações e navegação estáveis.
-
-**Price:**
-
-— Equipes prontas.
-
-O Slayer ficou olhando para o mapa. No registro, o próximo ponto era o bairro humano onde a nave costumava se esconder. A equipe regressaria ao mundo conhecido. Pelo menos por alguns dias.
-
-**Hajime:**
-
-— Alguma coisa mais, comandante?
-
-**Slayer:**
-
-— Não. Amanhã a gente vai para casa.
-
-**Price:**
-
-— E descansa?
-
-**Slayer:**
-
-— Se deixarem.
-
-**Price:**
-
-— Eu vou cobrar.
-
-Lá embaixo, o Issei levantou a mão uma última vez. O Slayer acenou de volta. Desta vez, com o braço inteiro.
-
-### A carta de Sirzechs
-
-Depois que os jovens foram embora, Sirzechs pediu para subir até a ponte. Não levou guardas, nem a Grayfia. Levava apenas uma folha dobrada e uma expressão de quem tinha passado a manhã respondendo às mesmas perguntas.
-
-O Hajime viu o círculo de transporte abrir e tirou os pés do painel.
-
-**Hajime:**
-
-— A ponte está aberta para convidados, desde que não apertem nada.
-
-**Sirzechs:**
-
-— Não pretendo apertar nada.
-
-**Hajime:**
-
-— Todo mundo diz isso.
-
-O Slayer fez um sinal para deixá-lo passar. Sirzechs subiu até a janela, observou o Submundo por alguns segundos e entregou a folha.
-
-**Sirzechs:**
-
-— É o agradecimento oficial. Eu escrevi três versões e joguei as três fora.
-
-**Slayer:**
-
-— Então por que trouxe essa?
-
-**Sirzechs:**
-
-— Porque a Grayfia disse que eu devia parar de tentar fazer um discurso e escrever uma carta.
-
-O Slayer abriu a folha. Havia poucas linhas, escritas à mão. Agradeciam à equipe por proteger os convidados e ofereciam ajuda futura, sem condições ou exigências.
-
-**Slayer:**
-
-— Vou guardar.
-
-**Sirzechs:**
-
-— Achei que você talvez dissesse que não precisa.
-
-**Slayer:**
-
-— Não preciso. Ainda assim, vou guardar.
-
-Sirzechs olhou para a manta de Issei, dobrada no banco perto da janela.
-
-**Sirzechs:**
-
-— Ele deixou isso aqui?
-
-**Slayer:**
-
-— Deixou.
-
-**Sirzechs:**
-
-— Parece que vocês estão ficando amigos.
-
-**Slayer:**
-
-— Ele está aprendendo.
-
-**Sirzechs:**
-
-— E você?
-
-O Slayer não respondeu. O V virou uma página do livro no degrau. O Hajime retomou o painel, embora continuasse ouvindo.
-
-**Sirzechs:**
-
-— Quando vocês voltarem, a Rias vai sentir falta deles.
-
-**Slayer:**
-
-— Eles podem visitar.
-
-**Sirzechs:**
-
-— Isso é um convite?
-
-**Slayer:**
-
-— É uma possibilidade.
-
-**Sirzechs:**
-
-— Vou aceitar como convite.
-
-O Slayer guardou a carta no compartimento interno da armadura. Sirzechs agradeceu sem insistir e voltou para o círculo de transporte.
-
 ### Preparativos de partida
 
-Ao cair da tarde, a Infinity começou a recolher as equipes de apoio. Os Jaegers foram presos nas baias; os aviões voltaram aos hangares. Os veículos terrestres foram conferidos duas vezes. Ninguém queria deixar equipamento para trás no Submundo.
+Mais tarde naquela noite, a Infinity começou a recolher as equipes de apoio. Os Jaegers foram presos nas baias; os aviões voltaram aos hangares. Os veículos terrestres foram conferidos duas vezes. Ninguém queria deixar equipamento para trás no Submundo.
 
 O Pentecost passou pelos pilotos da MIKE. Conferiu os assentos, ouviu cada resposta e pediu para todos descansarem antes da partida. O Itami guardou o mangá na mochila, mas a Rory ficou no pátio até o portal da Terra Oca se fechar.
 
@@ -42917,9 +42719,147 @@ O Hajime olhou para ele, procurando ironia. Não encontrou.
 
 — Certo.
 
+### O próximo destino
+
+Naquela noite, a rota de retorno apareceu no painel principal. A Infinity se preparava para deixar o Submundo ao amanhecer. Os sistemas estavam verificados, as equipes reunidas e os alojamentos dos convidados prontos para a viagem.
+
+O Slayer chamou Hajime, Shockwave e Price à ponte.
+
+**Slayer:**
+
+— Confirmem a rota para a Terra.
+
+**Hajime:**
+
+— Confirmada.
+
+**Shockwave:**
+
+— Comunicações e navegação estáveis.
+
+**Price:**
+
+— Equipes prontas.
+
+O Slayer ficou olhando para o mapa. No registro, o próximo ponto era o bairro humano onde a nave costumava se esconder. A equipe regressaria ao mundo conhecido. Pelo menos por alguns dias.
+
+**Hajime:**
+
+— Alguma coisa mais, comandante?
+
+**Slayer:**
+
+— Não. Amanhã a gente vai para casa.
+
+**Price:**
+
+— E descansa?
+
+**Slayer:**
+
+— Se deixarem.
+
+**Price:**
+
+— Eu vou cobrar.
+
+Lá embaixo, o Issei levantou a mão uma última vez. O Slayer acenou de volta. Desta vez, com o braço inteiro.
+
+### A carta de Sirzechs
+
+Antes de a ponte fechar para o descanso, Sirzechs pediu para subir. Não levou guardas, nem a Grayfia. Levava apenas uma folha dobrada e uma expressão de quem tinha passado a manhã respondendo às mesmas perguntas.
+
+O Hajime viu o círculo de transporte abrir e tirou os pés do painel.
+
+**Hajime:**
+
+— A ponte está aberta para convidados, desde que não apertem nada.
+
+**Sirzechs:**
+
+— Não pretendo apertar nada.
+
+**Hajime:**
+
+— Todo mundo diz isso.
+
+O Slayer fez um sinal para deixá-lo passar. Sirzechs subiu até a janela, observou o Submundo por alguns segundos e entregou a folha.
+
+**Sirzechs:**
+
+— É o agradecimento oficial. Eu escrevi três versões e joguei as três fora.
+
+**Slayer:**
+
+— Então por que trouxe essa?
+
+**Sirzechs:**
+
+— Porque a Grayfia disse que eu devia parar de tentar fazer um discurso e escrever uma carta.
+
+O Slayer abriu a folha. Havia poucas linhas, escritas à mão. Agradeciam à equipe por proteger os convidados e ofereciam ajuda futura, sem condições ou exigências.
+
+**Slayer:**
+
+— Vou guardar.
+
+**Sirzechs:**
+
+— Achei que você talvez dissesse que não precisa.
+
+**Slayer:**
+
+— Não preciso. Ainda assim, vou guardar.
+
+Sirzechs olhou para a manta de Issei, dobrada no banco perto da janela.
+
+**Sirzechs:**
+
+— Ele deixou isso aqui?
+
+**Slayer:**
+
+— Deixou.
+
+**Sirzechs:**
+
+— Parece que vocês estão ficando amigos.
+
+**Slayer:**
+
+— Ele está aprendendo.
+
+**Sirzechs:**
+
+— E você?
+
+O Slayer não respondeu. O V virou uma página do livro no degrau. O Hajime retomou o painel, embora continuasse ouvindo.
+
+**Sirzechs:**
+
+— Quando vocês voltarem, a Rias vai sentir falta deles.
+
+**Slayer:**
+
+— Eles podem visitar.
+
+**Sirzechs:**
+
+— Isso é um convite?
+
+**Slayer:**
+
+— É uma possibilidade.
+
+**Sirzechs:**
+
+— Vou aceitar como convite.
+
+O Slayer guardou a carta no compartimento interno da armadura. Sirzechs agradeceu sem insistir e voltou para o círculo de transporte.
+
 ### O último encontro
 
-Na manhã seguinte, a Rias, o Issei e os outros foram ao pátio acompanhar a partida. Sirzechs e Grayfia também estavam lá. A equipe Baluarte formou uma linha sem formalidade; alguns acenavam, outros carregavam caixas até o transporte.
+Na manhã seguinte, Rias, Issei e os outros foram ao pátio para embarcar com a Baluarte. Sirzechs e Grayfia vieram se despedir. A equipe formou uma linha sem formalidade; alguns acenavam, outros carregavam caixas até o transporte.
 
 Issei se aproximou do Slayer com a manta dobrada nos braços.
 
@@ -42943,7 +42883,7 @@ O Slayer pegou a manta e devolveu. Issei guardou debaixo do braço.
 
 **Slayer:**
 
-— Quando você estiver pronto.
+— Quando tivermos uma forma segura de simular o risco e você quiser participar.
 
 **Issei:**
 
@@ -42951,7 +42891,7 @@ O Slayer pegou a manta e devolveu. Issei guardou debaixo do braço.
 
 **Slayer:**
 
-— Eu aviso quando você não estiver.
+— A gente decide junto. Não há data marcada.
 
 Issei riu, mas a Rias pareceu menos convencida.
 
@@ -43003,7 +42943,7 @@ Ela estendeu a mão. O Slayer olhou para ela por um instante antes de apertá-la
 
 — Vou guardar também.
 
-O Issei ergueu a mão para um cumprimento. O Slayer respondeu com um gesto curto. A rampa se fechou. Quando a Infinity começou a subir, os jovens permaneceram no pátio até a nave desaparecer nas nuvens.
+Issei ergueu a mão para um cumprimento. Slayer respondeu com um gesto curto e indicou o transporte dos visitantes. Rias e o grupo embarcaram primeiro; Sirzechs e Grayfia ficaram no pátio acenando até a Infinity desaparecer nas nuvens.
 
 No alto, o Hajime ajustou o curso. O Price chegou à ponte e ficou ao lado do Slayer.
 
