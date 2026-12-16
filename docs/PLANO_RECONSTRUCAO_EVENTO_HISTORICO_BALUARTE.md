@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.0
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.1
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1075,6 +1075,8 @@ flowchart TD
  AZ21 --> SKY21[Forma Skyward de Yuuki em combate caps 31-35]
  QGC21 --> ENF21[Enfermaria Baluarte: Himari tratada cap 38]
  QGC21 --> PAT21[Patio de treinamento: encontro Aoba-Tenka e Yuuki-Slayer caps 39-43]
+ QGC21 --> TANQ21[Tanque de recuperacao Argent de Yuuki cap 46]
+ INF20 --> ALOJ21[Alojamento e armaria de Yuuki na Infinity cap 49]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1107,7 +1109,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.3
+## 14. Diagrama de comando das equipes — versão 14.4
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1939,6 +1941,10 @@ flowchart TD
  HIM21 --- TRAT21[Tratamento por Slayer e Annette cap 38; consentimento não narrado]
  MATOORG21 --- AOB21[Aoba Wakura: irma de Yuuki; contesta treino]
  TE21 --- ESP21[Tenka se declara futura esposa cap 38; acordo com Yuuki pendente]
+ YUUK21 --- HER21[Slayer chama herdeiro da Baluarte cap 45; cargo formal pendente]
+ AOB21 --- CUID21[Contesta risco do treino e retirada de Yuuki caps 44-48]
+ KUU21 --- CUID21
+ KY21 --- CUID21
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2932,3 +2938,10 @@ Himari supera Fubuki no confronto, usa técnica combinada e depois fica inconsci
 **A21-28:** cap 38 tratamento de Himari afirma transfusão e alteração celular, sem etapa de escolha dela; não transformar em prática médica real. **A21-29:** cap 43 volta a chamar Mira comandante da 2ª, reforçando A21-05 e contradizendo 4ª do cap 10. **A21-30:** cap 37 Slayer diz que “Baluarte assume” Himari, mas Fubuki autoriza cuidado; nenhuma transferência de filiação dela é documentada. **A21-31:** resposta de Kuusetsu a Dante usa linguagem de adesão por medo, mas não há ato institucional. **A21-32:** aparição de Yuuki após “um dia de treino” cap 41 e alterações físicas marcantes podem ser compressão fantástica, sem cronologia fisiológica confiável.
 
 **Vozes:** Himari reivindica valor dos vínculos fora da linhagem, Fubuki mistura dureza e cuidado, Aoba protege irmão, Kyouka desafia métodos, Dante suaviza tensão com humor, Kuusetsu calcula sobrevivência. **Evento:** história das unidades e da família Azuma sem validar posse de pessoas, pavilhão de artefatos/tecnologia fictícia com consentimento marcado, espaço de convivência Dante–Kuusetsu como exemplo de diálogo inesperado. Diagramas 15.0/14.3. Arco 21 1560/1929; 20/25 completos. **Retomada exata: linha 1561.**
+
+
+### Passagem 8 — linhas 1561–1760, fim cap 43 e capítulos 44–49 (parcial)
+
+Treino Slayer–Yuuki encerra após 150 quedas narradas; Slayer o chama **“herdeiro da Baluarte”**, expressão de reconhecimento, sem ato sucessório ou comando atribuído. Yuuki recebe recuperação em tanque Argent e conversa com Kyouka, Tenka, Aoba e Kuusetsu, que contestam o risco; ele promete priorizar sobrevivência. Annette descreve mudanças corporais, declaração técnica de personagem dentro da ficção, não avaliação médica real. Depois, Tenka o transporta para alojamento privado sem pedido expresso, e o grupo disputa cuidado dele; Yuuki pede fim da briga e busca espaço próprio. Cap 49 confirma armaria e alojamento designado na Infinity, mas chama QG da Baluarte “nas entranhas” da nave, em tensão com QG próximo à 7ª do cap 19.
+
+**A21-33:** cap 46 chama protagonista de “Yuuki Rito”, enquanto demais capítulos usam **Yuuki Wakura**; provável nome misturado, não personagem novo. **A21-34:** cap 45 “herdeiro” não equivale a sucessor legal de Slayer ou promoção formal. **A21-35:** “QG Central perto da 7ª” cap 19 e “QG da Baluarte dentro da Infinity” cap 49 podem ser instalações distintas, terminologia ainda ambígua. **A21-36:** deslocamento de Yuuki sem concordância e disputas sobre seu corpo/cuidado exigem manter agência dele na análise; não reproduzir detalhes íntimos. **Evento:** narrativa de recuperação e limites do treinamento; participação de familiares e colegas com voz própria, sem tornar o sofrimento espetáculo. Diagramas 15.1/14.4. Arco 21 1760/1929; 20/25 completos. **Retomada exata: linha 1761.**
