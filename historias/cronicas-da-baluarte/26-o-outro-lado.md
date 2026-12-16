@@ -2435,6 +2435,88 @@ Agora ele não sabia.
 
 *Dragão tem cuidado.*
 
+O Issei quase respondeu que aquilo era a mesma coisa com outro nome. Não respondeu. Havia um limite para as piadas que ele podia fazer quando a voz no seu braço estava escolhendo cada palavra.
+
+Do corredor veio um ruído de porta. Passos leves. A Asia apareceu na entrada do quarto com um copo d'água na mão, de pijama e com o cabelo todo torto de sono.
+
+**Asia:**
+
+— Você também não consegue dormir?
+
+O Issei olhou para o relógio. Passava da meia-noite. Normalmente ele teria dito que sim e mudado de assunto. Mas a Asia ficou ali, sem entrar, esperando uma resposta de verdade.
+
+**Issei:**
+
+— Estou pensando na Buchou.
+
+Ela entrou, sentou na cadeira da mesa e segurou o copo com as duas mãos.
+
+**Asia:**
+
+— Ela disse que estava bem.
+
+**Issei:**
+
+— Ela sempre diz isso quando não quer preocupar a gente.
+
+**Asia:**
+
+— Você também.
+
+Ele soltou o ar pelo nariz. A Asia podia falar baixo, mas sabia acertar.
+
+**Issei:**
+
+— A Akeno viu armas que não estavam lá. A Buchou ficou andando em círculos por causa de uma casa. E eu estava junto das duas, olhando para tudo aquilo como se fosse uma terça-feira normal.
+
+**Asia:**
+
+— Você segurou a Rias quando ela precisava descansar. Isso não é ficar olhando.
+
+**Issei:**
+
+— Não responde o que tem na cidade.
+
+A Asia acompanhou o olhar dele até a janela. Não dava para ver a nave dali. Para ela, o vidro mostrava só o poste da esquina e um pedaço do telhado da casa vizinha.
+
+**Asia:**
+
+— Se tem alguém escondido, a gente conta para o grupo amanhã. Todo mundo junto. A Koneko percebe coisas que nós não percebemos. O Kiba também. Não precisa descobrir sozinho de madrugada.
+
+O Ddraig se mexeu dentro do braço dele, quase como uma tosse contida. O Issei puxou a manga do pijama até o pulso.
+
+**Issei:**
+
+— Eu não quero acordar a Rias com outra coisa que não sei explicar.
+
+**Asia:**
+
+— Então não acorde. Mas amanhã não faça de conta que esqueceu.
+
+Ela se levantou e deixou o copo na mesa para ele.
+
+**Asia:**
+
+— E, se sair para investigar, avise antes. Eu fico muito preocupada quando você desaparece sem dizer para onde foi.
+
+O Issei prometeu. Esperou os passos dela sumirem no corredor. Só então olhou de novo para o braço.
+
+**Issei:**
+
+— Você podia ter falado com ela.
+
+**Ddraig:**
+
+*Ela não estava falando comigo.*
+
+— Ela estava certa — disse o Issei, pegando o copo. — Sobre não ir sozinho.
+
+O dragão demorou um pouco.
+
+**Ddraig:**
+
+*Então escute o que ela disse, parceiro.*
+
 ### O caderno do Issei
 
 O Issei pensou em levantar, atravessar o corredor e acordar a Rias.
@@ -2474,6 +2556,8 @@ Depois escreveu embaixo, menor:
 "Não contar pra Buchou ainda. Descobrir quem é quem primeiro."
 
 Fechou o caderno, guardou embaixo do colchão, apagou a luz e, finalmente, dormiu.
+
+O copo ficou na mesa, ao alcance da mão. Pela manhã, ele pretendia contar ao Kiba ao menos a parte dos dragões. Ao menos era o que dizia a si mesmo enquanto procurava uma posição confortável. O item sete, que não havia escrito, continuava na cabeça: “Perguntar por que alguém com uma nave daquele tamanho precisa se esconder de estudantes.”
 
 ### A Sylvie
 
@@ -2515,6 +2599,44 @@ O Arthur fechou o livro.
 
 *Ele é forte. Mais forte do que o garoto sabe usar. E ele é curioso. Curioso é pior que perigoso.*
 
+Arthur deixou o livro de química aberto na página errada. Tinha tentado aprender a tabela periódica durante uma hora e ainda não sabia para que servia metade dela. A informação sobre o dragão no braço de Issei, pelo menos, fazia sentido imediato.
+
+**Arthur (mentalmente):**
+
+*Ele percebeu você por causa da escola?*
+
+**Sylvie (mentalmente):**
+
+*Acho que percebeu primeiro o outro. O rei. Depois me encontrou perto de você.*
+
+Arthur sabia quem era “o rei”. Sylvie usava aquela palavra para Kamish desde que tinham chegado a Kuoh. Ele podia pedir que o dragão ficasse na nave, mas isso não apagaria os dias em que Kamish cruzara o céu sob camuflagem nem o rastro que deixara para outro dragão farejar.
+
+**Arthur (mentalmente):**
+
+*O garoto contou a alguém?*
+
+**Sylvie (mentalmente):**
+
+*Não sei. Ele falou com o dragão. Eu não ouvi as palavras, só senti os dois prestando atenção em mim. Não vou entrar na cabeça dele para descobrir.*
+
+Arthur tirou os olhos da janela. Era por isso que confiava nela. Sylvie podia chegar perto o bastante para sentir medo e curiosidade, mas sabia que perceber uma mente não dava direito de abri-la.
+
+**Arthur (mentalmente):**
+
+*Não entre. Eu falo com o Slayer amanhã. Se Issei vier perguntar, a gente responde o que puder, olhando para ele. Nada de levar um esquadrão até a casa dele.*
+
+**Sylvie (mentalmente):**
+
+*Você acha que o Slayer concorda?*
+
+Arthur lembrou do jeito como o comandante conversara com a Rias sem mandar ninguém avançar. Lembrou também da quantidade de gente armada escondida atrás da porta do porão. Não havia resposta fácil.
+
+**Arthur (mentalmente):**
+
+*Vou pedir. E vou dizer que o dragão dele já viu o suficiente para saber quando estiverem mentindo.*
+
+A raposa permaneceu imóvel no telhado por alguns instantes. Uma moto passou na rua. Alguém chamou por um cachorro em um quintal distante. Kuoh continuava soando como qualquer cidade pequena, o que tornava aquele diálogo silencioso ainda mais estranho.
+
 O Arthur ficou um tempo calado, olhando a janela.
 
 **Arthur (mentalmente):**
@@ -2548,6 +2670,70 @@ O Issei tinha passado dois dias olhando os transferidos com o caderno debaixo do
 Ele nunca falava com ninguém de fora do grupo. Nunca sentava de costas para a porta. Na hora do almoço, comia de pé, na janela, olhando o pátio. E, quando ia embora, ia sozinho. Sempre sozinho. Sempre pelo portão dos fundos. Sempre num horário diferente.
 
 O Issei achou que, se alguém ia levar ele até algum lugar, era o Riley.
+
+Na manhã anterior, ele tinha cumprido metade da promessa feita à Asia. Encontrara o Kiba no corredor do clube, antes de a Rias chegar, e lhe contara o que o Ddraig sentira na cidade.
+
+O Kiba fechou a porta antes de responder. A Asia estava na mesa, preparando chá. Ela ergueu os olhos quando ouviu a palavra “dragões” e não disse “eu avisei”, embora tivesse todo o direito.
+
+**Kiba:**
+
+— O Ddraig reconheceu algum deles?
+
+**Issei:**
+
+— É justamente isso. Ele disse que não conhece. Um é pequeno e fica perto de um transferido. O outro é grande. Chamou o grande de rei.
+
+O Kiba olhou para a janela, depois para o braço esquerdo do Issei.
+
+**Kiba:**
+
+— E o que você quer fazer com essa informação?
+
+**Issei:**
+
+— Descobrir quem são. Se a Buchou estiver cercada por gente que ela nem consegue enxergar, eu quero poder dizer pelo menos um nome.
+
+**Asia:**
+
+— Isso é diferente de ir atrás de um deles sozinho.
+
+O Issei fez uma careta. Ela se lembrava de cada palavra da conversa da madrugada.
+
+**Kiba:**
+
+— A gente conta para a Rias. O que Ddraig sentiu é informação, mesmo sem saber se eles são inimigos.
+
+**Issei:**
+
+— Hoje. Quando ela terminar a reunião com a Sona. Eu conto.
+
+Não contou naquele dia. A reunião se estendeu, a Akeno precisou da Rias para refazer a proteção da sala, e quando o grupo voltou a se reunir já era tarde. No dia seguinte, Issei levou o caderno para a escola. Pensou em abrir na frente da Buchou três vezes. Em todas, viu o quanto ela ainda parecia cansada e quis aparecer com algo mais sólido que a palavra “talvez”.
+
+O Kiba percebeu. Não o pressionou diante dos outros. Na saída, segurou a alça da mochila dele.
+
+**Kiba:**
+
+— Você prometeu contar. Eu posso ir com você.
+
+**Issei:**
+
+— Eu sei. Só quero confirmar uma coisa primeiro.
+
+**Kiba:**
+
+— Issei.
+
+**Issei:**
+
+— Não vou brigar com ninguém. Só observar.
+
+O Kiba soltou a mochila, sem gostar da resposta.
+
+**Kiba:**
+
+— Então me liga se acontecer qualquer coisa. Qualquer coisa mesmo.
+
+O Issei guardou o número na discagem rápida. Tinha dito “só observar” com sinceridade. Naquele momento, acreditava que conseguiria fazer exatamente isso.
 
 ### Seguindo
 
@@ -2748,6 +2934,58 @@ O Price pensou. Pensou de verdade. Olhando o mapa dobrado em cima da mesa.
 **Price:**
 
 — Nada. A gente não faz nada com o garoto. Ninguém encosta nele. Ninguém assusta mais do que o Ghost já assustou. Ele é um garoto curioso numa escola. A gente deixa ele ser curioso.
+
+O comunicador sobre a mesa acendeu com um ponto verde. O Price tocou nele, e a voz do Slayer veio da outra ponta. Não parecia alguém que tivesse sido acordado; parecia alguém que já estava trabalhando havia horas.
+
+**Slayer:**
+
+— O Arthur falou comigo sobre o dragão no braço do Issei. E agora vocês estão me dizendo que ele seguiu o Ghost. Quanto ele viu?
+
+**Ghost:**
+
+— Um estudante desaparecendo na esquina. Depois viu minha cara de estudante. Mais nada.
+
+**Slayer:**
+
+— Para um garoto com Ddraig no braço, “mais nada” já é o bastante para fazer perguntas. Price, eu não quero uma patrulha cercando a casa dele. A família não tem culpa da nossa operação.
+
+**Price:**
+
+— Já dei essa ordem.
+
+**Slayer:**
+
+— Ótimo. E se ele voltar, ninguém põe a mão nele. O Issei atravessou coisa demais para ser tratado como alvo só porque está prestando atenção. A Rias ainda nem sabe que estamos aqui de verdade. Quero falar com ela antes de alguma das nossas equipes resolver improvisar diplomacia na calçada.
+
+Soap ergueu a sobrancelha para Ghost. Ghost não reagiu.
+
+**Ghost:**
+
+— Eu mandei ele voltar para casa. Só isso.
+
+**Slayer:**
+
+— Fez certo. Na próxima vez, se ele fizer uma pergunta, responda a que você puder. Se não puder, diga que não pode. O garoto vai farejar uma mentira a quilômetros, mesmo sem o dragão ajudar.
+
+**Price:**
+
+— E o contato com a Rias?
+
+O Slayer olhou para alguma coisa fora da câmera. Uma tela, talvez. Quando respondeu, o tom estava menos militar.
+
+**Slayer:**
+
+— Eu cuido disso. Já deixamos ela andando em círculos tempo suficiente.
+
+O ponto verde apagou. Soap empurrou uma carta sobre a mesa, sem olhar para ela.
+
+**Soap:**
+
+— Ele fala bastante quando envolve os garotos.
+
+**Ghost:**
+
+— Ele fala bastante sempre que acha que alguém pode fazer besteira.
 
 **Ghost:**
 
