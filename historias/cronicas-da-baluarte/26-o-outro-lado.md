@@ -40885,31 +40885,73 @@ Depois abriu a mão.
 
 ### As Lâminas do Caos
 
-Loki caiu de joelhos, viu Kratos e recuou até a escadaria.
+O Loki caiu de joelho no chão de pedra preta. Tossiu. Levantou a cabeça. Viu o Kratos.
+
+E entendeu.
 
 **Loki:**
 
 — Você é o grego. O que matou...
 
-A corrente de uma das Lâminas do Caos passou entre os dois e se prendeu à capa dele. Kratos puxou. Loki tentou desaparecer em fumaça, reapareceu três degraus acima e encontrou a segunda lâmina atravessada no caminho. A escadaria se partiu sob o impacto.
+A primeira lâmina pegou no ombro dele antes que terminasse a frase.
 
-Fogo verde cobriu as mãos do deus. As cópias dele surgiram em torno das famílias que ainda procuravam as saídas. Kratos não as perseguiu; cortou a magia que as sustentava e voltou ao único Loki que respirava diante dele.
+Não cortou. Prendeu. A ponta entrou no ombro, por cima da clavícula, e a corrente esticou, e o Kratos puxou, e o Loki voou pelo salão até ele, de cara, e o Kratos pegou ele no ar pelo pescoço com a mão esquerda e bateu ele no chão.
+
+O chão de pedra preta rachou em estrela.
+
+O Loki gritou. Fogo verde saiu das mãos dele, no rosto do Kratos. O Kratos não fechou os olhos. A pele dele queimou e ele não fechou os olhos. Ele levantou o Loki do chão pelo pescoço e bateu de novo. E de novo. A terceira vez abriu um buraco no piso do salão de Lúcifer, e os criados que ainda estavam escondidos atrás das colunas taparam os ouvidos.
+
+O Loki se desfez em fumaça na mão dele. Uma ilusão. Reapareceu no alto da escadaria, ofegante, com sangue escuro, quase preto, escorrendo do ombro.
+
+O Kratos jogou a segunda lâmina.
+
+A corrente atravessou o salão inteiro, cantando, e a lâmina se enrolou na perna do Loki duas vezes antes de cravar na coxa. O Kratos puxou. O Loki caiu da escadaria de costas, bateu em cada degrau, e foi arrastado pelo chão do salão, deixando uma risca escura na pedra, até os pés do Kratos.
 
 **Loki:**
 
-— Eu sou deus. Os outros vão...
+— Espera... espera, eu sou deus... os outros vão...
+
+O Kratos pisou no peito dele. Puxou as duas lâminas de volta, ao mesmo tempo, e o Loki gritou de um jeito que nenhum demônio do Submundo esqueceu depois. Depois o Kratos cravou as duas no chão. Uma em cada mão do Loki. Atravessando. Prendendo as mãos dele na pedra preta.
+
+As mãos que faziam magia. Que faziam cópias. Que faziam fogo verde. Pregadas no chão.
+
+O Loki parou de gritar. Ficou só respirando. Rápido. Curto.
+
+O Kratos se ajoelhou em cima dele. Um joelho no peito. Pegou a cabeça do Loki com as duas mãos. Uma de cada lado do rosto. Grandes. Cheias de cicatriz.
 
 **Kratos:**
 
-— Você trouxe Fenrir para uma festa de crianças. Também já ouvi um deus dizer que só os de cima importavam.
+— Você trouxe um lobo para uma festa de crianças.
 
-Odin desceu um degrau, mas parou. Os criados tinham saído. Rory guiava as últimas crianças pelo corredor, e Slayer mantinha o lobo desacordado longe delas. Kratos esperou que a porta se fechasse.
+**Loki:**
 
-Loki tentou chamar o fogo outra vez. Kratos o derrubou e desferiu o golpe final. A luz verde desapareceu. Quando o silêncio voltou, Loki não se moveu mais.
+— Era... só... para os deuses...
 
-Kratos ficou imóvel por um momento. Depois recolheu as lâminas e olhou para a área elevada, onde Zeus e Odin ainda estavam de pé. Não pediu aprovação. Também não comemorou.
+**Kratos:**
 
-Ele deixou o salão pela porta lateral, para que a equipe médica e os anfitriões pudessem entrar sem passar por ele.
+— Eu já ouvi isso. De outro deus. Num outro mundo. Ele também achou que só os deuses importavam.
+
+O Loki tentou falar mais alguma coisa. O Kratos não deixou.
+
+Ele bateu a cabeça do Loki na pedra.
+
+Uma vez. A pedra rachou mais.
+
+Duas vezes. O Loki parou de tentar falar.
+
+Três vezes. Quatro. Cinco. O Kratos não gritava. Não falava. Só batia. Com o rosto sem expressão nenhuma, com a tatuagem vermelha brilhando, com os olhos parados, com o mesmo ritmo, como quem martela um prego, e cada batida fazia o salão inteiro tremer, e cada batida o barulho ficava mais molhado, e mais baixo, e mais curto.
+
+Na décima, o Kratos parou.
+
+Soltou a cabeça. Levantou. Puxou as duas lâminas da pedra. As correntes voltaram para os antebraços dele, enrolando sozinhas, com aquele barulho de elo em elo.
+
+O que estava no chão do salão de Lúcifer não se mexia mais.
+
+O Kratos olhou para aquilo um tempo. Depois olhou para cima. Para a área dos deuses. Para o Zeus, de raios apagados, de mão tremendo. Para o Odin, de lança abaixada.
+
+Não disse nada. Não precisou.
+
+Depois virou as costas. Andou até a mesa da comida, a única que ainda estava de pé. Pegou um guardanapo. E limpou as lâminas. Devagar. Uma de cada vez.
 
 ### As escolhas depois do ataque
 
@@ -41045,7 +41087,7 @@ O vermelho desapareceu. Issei ficou de joelhos, respirando com dificuldade. A Ri
 
 Ele soltou uma risada fraca. O som arrancou outra da Akeno, que ainda segurava a mão da Koneko. A tensão começou a ceder, não porque tivesse acabado, mas porque ninguém ali precisava carregá-la sozinho.
 
-Kratos voltou pela porta lateral quando a equipe médica terminou. Viu a mesa em que Asia estivera antes do ataque. Ela não estava mais lá, mas havia deixado um prato de fruta ao lado dele. A última fatia roxa tinha um guardanapo dobrado por cima.
+Kratos terminou de limpar as lâminas e viu a mesa que Asia havia ocupado. Ela não estava mais lá. Havia deixado um prato de fruta ao lado dele. A última fatia roxa tinha um guardanapo dobrado por cima.
 
 Ele olhou para o prato por um longo momento. Depois guardou a fruta no bolso da túnica.
 
@@ -43105,6 +43147,54 @@ Deadpool abriu um sorriso por baixo da máscara.
 
 — Ainda.
 
+### A casa não estava vazia
+
+Quando o transporte pousou, a equipe esperava que a propriedade estivesse escura. Em vez disso, havia luz na cozinha, uma bicicleta encostada no muro e o som de alguém varrendo o pátio. A Baluarte tinha mantido o bairro funcionando durante a ausência.
+
+A cozinheira do turno da manhã apareceu à porta com um pano no ombro.
+
+**Cozinheira:**
+
+— Vocês voltaram. Tem café.
+
+**Price:**
+
+— Bom dia para você também.
+
+**Cozinheira:**
+
+— Bom dia. Vocês voltaram.
+
+O Slayer parou no portão e olhou a casa. O corredor estava limpo, as plantas tinham sido regadas e alguém deixara uma pilha de correspondência sobre a mesa. Não era uma base esperando o comandante; era uma casa que seguia viva.
+
+**Slayer:**
+
+— Quem ficou no comando?
+
+**Hajime:**
+
+— A administração local.
+
+**Slayer:**
+
+— Quem?
+
+Hajime abriu a lista. A cozinheira, duas pessoas da manutenção, um representante de cada equipe de plantão e a moradora que presidira a assembleia.
+
+**Slayer:**
+
+— Quero agradecer a todos.
+
+**Price:**
+
+— Depois do café.
+
+O Slayer olhou para a caneca que lhe ofereceram.
+
+**Slayer:**
+
+— Depois do café.
+
 ### A casa ao lado
 
 Issei descobriu que a nave tinha voltado pelo barulho do caminhão estacionando perto da casa. Saiu de casa com o cabelo amassado e uma camiseta do time da escola. A Rias veio logo atrás, ainda com uma mala da viagem.
@@ -43193,104 +43283,6 @@ O Slayer olhou a placa, a oficina, os caminhões e os moradores começando a sai
 
 — Então vou precisar de uma caneta que não exploda.
 
-### O portão
-
-Naquela noite, Rias e Issei voltaram para casa. A equipe não os seguiu, mas o Slayer ficou junto ao portão, acompanhando a rua quieta. A propriedade da Baluarte ficava quase ao lado da casa de Issei; as janelas ainda estavam apagadas.
-
-O Price parou perto dele.
-
-**Price:**
-
-— Você autorizou a expansão.
-
-**Slayer:**
-
-— Eu sei.
-
-**Price:**
-
-— Não sabia que tinha crescido tanto.
-
-**Slayer:**
-
-— Não sabia.
-
-**Price:**
-
-— Vai cancelar?
-
-O Slayer olhou para a rua. Um morador cumprimentou Soap. Duas crianças passaram de bicicleta perto da oficina. Na casa de Issei, a luz da cozinha acendeu.
-
-**Slayer:**
-
-— Não. Vou descobrir o que construíram antes de decidir o que fazer.
-
-Price assentiu. Ao longe, um motor acelerou por um segundo e morreu.
-
-**Slayer:**
-
-— Deadpool.
-
-**Price:**
-
-— Ele disse que não ia fazer nada hoje.
-
-**Slayer:**
-
-— Foi por isso que eu perguntei.
-
-O portão da oficina fechou. Atrás dele, alguém riu. O bairro dormiu sem saber que a Baluarte já começava a preparar mais uma ideia histórica.
-
-
-
-### A casa não estava vazia
-
-Quando o transporte pousou, a equipe esperava que a propriedade estivesse escura. Em vez disso, havia luz na cozinha, uma bicicleta encostada no muro e o som de alguém varrendo o pátio. A Baluarte tinha mantido o bairro funcionando durante a ausência.
-
-A cozinheira do turno da manhã apareceu à porta com um pano no ombro.
-
-**Cozinheira:**
-
-— Vocês voltaram. Tem café.
-
-**Price:**
-
-— Bom dia para você também.
-
-**Cozinheira:**
-
-— Bom dia. Vocês voltaram.
-
-O Slayer parou no portão e olhou a casa. O corredor estava limpo, as plantas tinham sido regadas e alguém deixara uma pilha de correspondência sobre a mesa. Não era uma base esperando o comandante; era uma casa que seguia viva.
-
-**Slayer:**
-
-— Quem ficou no comando?
-
-**Hajime:**
-
-— A administração local.
-
-**Slayer:**
-
-— Quem?
-
-Hajime abriu a lista. A cozinheira, duas pessoas da manutenção, um representante de cada equipe de plantão e a moradora que presidira a assembleia.
-
-**Slayer:**
-
-— Quero agradecer a todos.
-
-**Price:**
-
-— Depois do café.
-
-O Slayer olhou para a caneca que lhe ofereceram.
-
-**Slayer:**
-
-— Depois do café.
-
 ### A rua muda de nome
 
 No passeio pelo bairro, Rias reparou que algumas placas tinham mudado. Não eram mais nomes de operações ou códigos das equipes. A rua da oficina agora se chamava Rua do Pátio. A praça do Setor 5 tinha recebido o nome de uma moradora antiga. O campo de nomes ainda estava sendo atualizado.
@@ -43373,49 +43365,6 @@ A resposta foi curta e mudou a conversa. O Slayer ergueu o copo.
 
 Price olhou para Slayer. O comandante não respondeu com uma promessa; assentiu, como quem guardaria aquela frase junto dos relatórios.
 
-### A rua ao entardecer
-
-No fim do dia, o Slayer caminhou sozinho até a esquina. Issei saiu de casa e o encontrou perto da placa da Rua do Pátio.
-
-**Issei:**
-
-— Muita coisa mudou enquanto vocês estavam fora.
-
-**Slayer:**
-
-— Mudou.
-
-**Issei:**
-
-— Você vai ficar bravo?
-
-**Slayer:**
-
-— Ainda estou entendendo.
-
-**Issei:**
-
-— Isso é melhor do que ficar bravo.
-
-O Slayer olhou para a oficina, para o pátio e para as casas acesas.
-
-**Slayer:**
-
-— Amanhã quero conhecer cada setor.
-
-**Issei:**
-
-— Eu posso ir junto.
-
-**Slayer:**
-
-— Pode.
-
-Naquele momento, o bairro ainda não parecia um evento. Parecia um lugar onde as pessoas precisavam trabalhar, descansar e resolver problemas. A próxima ideia de Deadpool esperaria até que todos soubessem o que tinham nas mãos.
-
-
-
-
 ### A reunião que podia esperar
 
 Depois do almoço, Price separou os relatórios por urgência. A maior parte podia esperar; uma bomba de água precisava de peça, e a clínica queria confirmar o horário de atendimento noturno. O Slayer pediu para ver os dois casos.
@@ -43469,6 +43418,99 @@ Rias saiu à varanda e confirmou que o som chegava até a casa. Deadpool, no pá
 **Slayer:**
 
 — Combinado.
+
+### A rua ao entardecer
+
+No fim do dia, o Slayer caminhou sozinho até a esquina. Issei saiu de casa e o encontrou perto da placa da Rua do Pátio.
+
+**Issei:**
+
+— Muita coisa mudou enquanto vocês estavam fora.
+
+**Slayer:**
+
+— Mudou.
+
+**Issei:**
+
+— Você vai ficar bravo?
+
+**Slayer:**
+
+— Ainda estou entendendo.
+
+**Issei:**
+
+— Isso é melhor do que ficar bravo.
+
+O Slayer olhou para a oficina, para o pátio e para as casas acesas.
+
+**Slayer:**
+
+— Amanhã quero conhecer cada setor.
+
+**Issei:**
+
+— Eu posso ir junto.
+
+**Slayer:**
+
+— Pode.
+
+Naquele momento, o bairro ainda não parecia um evento. Parecia um lugar onde as pessoas precisavam trabalhar, descansar e resolver problemas. A próxima ideia de Deadpool esperaria até que todos soubessem o que tinham nas mãos.
+
+
+
+
+### O portão
+
+Naquela noite, Rias e Issei voltaram para casa. A equipe não os seguiu, mas o Slayer ficou junto ao portão, acompanhando a rua quieta. A propriedade da Baluarte ficava quase ao lado da casa de Issei; as janelas ainda estavam apagadas.
+
+O Price parou perto dele.
+
+**Price:**
+
+— Você autorizou a expansão.
+
+**Slayer:**
+
+— Eu sei.
+
+**Price:**
+
+— Não sabia que tinha crescido tanto.
+
+**Slayer:**
+
+— Não sabia.
+
+**Price:**
+
+— Vai cancelar?
+
+O Slayer olhou para a rua. Um morador cumprimentou Soap. Duas crianças passaram de bicicleta perto da oficina. Na casa de Issei, a luz da cozinha acendeu.
+
+**Slayer:**
+
+— Não. Vou descobrir o que construíram antes de decidir o que fazer.
+
+Price assentiu. Ao longe, um motor acelerou por um segundo e morreu.
+
+**Slayer:**
+
+— Deadpool.
+
+**Price:**
+
+— Ele disse que não ia fazer nada hoje.
+
+**Slayer:**
+
+— Foi por isso que eu perguntei.
+
+O portão da oficina fechou. Atrás dele, alguém riu. O bairro dormiu sem saber que a Baluarte já começava a preparar mais uma ideia histórica.
+
+
 
 ### A mensagem do Submundo
 
@@ -43683,7 +43725,7 @@ O mapa não era uma lista de reclamações. Mostrava em quais horários a escola
 
 — Tira.
 
-Deadpool enrolou a faixa no pescoço. O Slayer puxou uma cadeira e sentou. A equipe fez o mesmo. Pela primeira vez desde a volta, ninguém falava de Loki, Fenrir ou diplomacia. O problema era uma vizinhança que cresceu sem que seu comandante visse.
+Deadpool enrolou a faixa no pescoço. O Slayer puxou uma cadeira e sentou. A equipe fez o mesmo. A reunião semanal já tinha tratado dos barulhos e dos caminhos; agora precisavam encarar a escala da expansão sem se esconder atrás de um mapa. O problema era uma vizinhança que cresceu sem que seu comandante visse.
 
 **Hajime:**
 
@@ -43711,7 +43753,7 @@ Deadpool baixou a mão.
 
 **Price:**
 
-— Foi o setor de logística. A localização foi aprovada pela Rias, pelo Sirzechs e pelo conselho da Baluarte, depois da primeira visita ao mundo humano.
+— Foi o setor de logística. O conselho da Baluarte aprovou as compras depois da primeira visita ao mundo humano. A Rias e o Sirzechs só tinham visto o projeto de uma base de apoio.
 
 **Rias:**
 
@@ -44102,7 +44144,7 @@ Rias e Issei voltaram para casa atravessando a rua. No outro lado, a Baluarte co
 
 ### O arquivo das propriedades
 
-Hajime trouxe os contratos originais para a reunião. Cada aquisição tinha uma história: uma oficina falida, um galpão vazio, casas que os antigos donos tinham vendido, terrenos comprados para ampliar a clínica e ruas internas que já pertenciam à administração local. O mapa de nove setores não tinha surgido numa semana; tinha sido desenhado ao longo de quase um ano.
+Na reunião seguinte, Hajime trouxe os contratos originais. Cada aquisição tinha uma história: uma oficina falida, um galpão vazio, casas que os antigos donos tinham vendido, terrenos comprados para ampliar a clínica e ruas internas que já pertenciam à administração local. O mapa de nove setores não tinha surgido numa semana; tinha sido desenhado ao longo de quase um ano.
 
 **Issei:**
 
@@ -44210,9 +44252,9 @@ Issei riu.
 
 Rias viu que o assunto ainda parecia estranho para ele. Em vez de pressionar, perguntou se podia visitar a varanda algum dia. O Slayer respondeu que sim.
 
-### A ata final
+### A ata provisória
 
-Ao fechar a reunião, Sona leu as decisões: nove setores reconhecidos, caminhos residenciais protegidos, portais registrados, plantão comunitário e revisão anual. O evento dependia de outra votação.
+Ao fechar a reunião, Sona leu as decisões provisórias: nove setores reconhecidos, caminhos residenciais protegidos, portais registrados, plantão comunitário e revisão anual. O evento dependia de outra votação.
 
 **Deadpool:**
 
