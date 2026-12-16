@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 11.1
+## 13. Diagrama mestre cumulativo da Baluarte — versão 11.2
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -420,7 +420,12 @@ flowchart TD
  B --- ORB15[Estação espacial UNSC: identidade pendente]
  B --- FRO15[Frota de 25 encouraçados: comando pendente]
  B --- USN15[USNA: organização externa]
- USN15 --> YUK15[Projeto Brawler Yukon Modernizado]
+ USN15 --> YUK15[Projeto Brawler Yukon Modernizado: neutralizado cap 11; recuperação pendente]
+ ESC14 --> ROB15[Laboratório de robótica: investigação Pixie caps 12–13]
+ TO6 --> RT15[Residência de Tatsuya: acolhimento Pixie proposto]
+ TO6 --> REU15[Reunião ALFA até LIMA cap 14]
+ B --- ESTG15[Estaleiros internacionais: presença de especialistas anunciada]
+ FEN15 --- CHA15[Abismo Challenger: região associada à Fenda]
  USN15 --> NOR15[Estaleiro Norfolk]
  TO6 --> COMP15[Comportas e elevadores de superfície]
  YOK14 --- SAG15[Baía de Sagami: crise cap 7]
@@ -906,7 +911,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 10.4
+## 14. Diagrama de comando das equipes — versão 10.5
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1379,6 +1384,13 @@ flowchart TD
  LINA15 --- PY15[Major Shields: supervisão Projeto Yukon cap 10]
  TAT14 --- EX15[Coordenação circunstancial ALFA, BRAVO e INDIA cap 9]
  B --- TEN15[Tendo Choi: acompanhamento manutenção Jaegers cap 9]
+ B --- ALR15[ALFA: Chief, Titus, Dante e Vergil reconfirmados cap 13]
+ B --- MIX15[12 equipes mistas internacionais anunciadas cap 14; distintas das alfabéticas]
+ MIX15 --- ESP15[Especialistas UNSC e veteranos russos e americanos; líderes pendentes]
+ TAT14 --- PIX15[Pixie: acolhimento proposto cap 13]
+ PIX15 --- HON14
+ PIX15 --- MIZ15[Mizuki Shibata: identificação da relação psiónica]
+ LIM15 --- INV15[Investigação dimensional cap 14]
  B --- PIL15[Slayer: piloto DEUS IRAE cap 11]
  B --- SAGCO15[Sagami: ALFA, BRAVO, CHARLIE, DELTA, ECHO, INDIA, KILO e LIMA presentes; coordenação circunstancial]
  INDIA14 --- ERI14
@@ -2032,3 +2044,7 @@ Final cap 4, caps 5–7 e início 8. Ala médica LIMA explicitada por Anos cap 5
 ### Arco 15 — terceira passagem (linhas 361–540)
 
 Final cap 8, caps 9–10 e parte 11. Seis Jaegers explicitados: Gipsy Danger, Striker Eureka, Cherno Alpha, Crimson Typhoon, Coyote Tango e DEUS IRAE. Slayer afirma preservação dos seis em sua realidade; não equiparar automaticamente às listas de outros arcos. Tendo Choi acompanha manutenção com engenheiros, cargo formal pendente. Tatsuya lidera exercícios de ALFA, BRAVO e INDIA cap 9, função circunstancial sem substituir comandantes permanentes. Angelina chamada major e supervisiona Projeto Yukon externo USNA cap 10, vínculo institucional continua; não presumir incorporação à INDIA. Anos referência LIMA. Slayer piloto DEUS IRAE cap 11. Hangar principal, Hangar Alfa, porto de conexão, estação espacial UNSC sem nome e frota de 25 encouraçados identificados; comando e equivalências pendentes. Godzilla, Kong e Shimo descritos por Angelina como guardiões, sem inferir subordinação. Brawler Yukon Modernizado comprometido por Parasitas, desfecho pendente. Washington e Norfolk aparecem na sequência, relação geográfica narrativa pendente. Honoka associada a anomalia ainda não esclarecida. Transferência tecnológica anunciada por Slayer, não presumir entrega integral. Para evento: exposição histórica estática dos seis Jaegers, reconhecimento de equipes de manutenção, intercâmbio científico e recepção internacional. Diagramas 11.1/10.4. Progresso 14/25 (56%). Retomada arco 15 linha 541. Originais, main e Vercel preservados.
+
+### Arco 15 — quarta passagem (linhas 541–720)
+
+Final cap 11, caps 12–13 e início 14. Yukon neutralizado, recuperação definitiva e situação dos pilotos pendentes. Raiju derrotado segundo cap 14; identidade em relação aos arcos anteriores pendente. Robô escolar 3H e laboratório de robótica; Pixie surge associada a padrões emocionais involuntários de Honoka, conforme explicação de Mizuki e da própria entidade. Pixie comunica-se por telepatia e declara vínculo com Tatsuya; Slayer propõe acolhimento na residência de Tatsuya na Terra Oca, efetivação pendente. Não confundir vínculo pessoal com patente ou comando. Hipótese de Pixie sobre a Fenda e Slayer não verificada. ALFA nominalmente Chief, Titus, Dante e Vergil cap 13, BRAVO até LIMA presentes coletivamente. Gilgamesh, Mikihiko, Erika, Leo e Mizuki participam, sem nova filiação formal. Angelina questiona motivações dos Parasitas. Cap 14 Slayer anuncia envio de 12 equipes mistas a estaleiros internacionais, especialistas UNSC e veteranos russos e americanos; não equiparar às equipes alfabéticas, líderes e composição individual pendentes. LIMA realiza investigação dimensional; Abismo Challenger associado à Fenda. Ameaças e coerção internacional são posições do personagem, não reconhecimento jurídico. Para evento: exposição de robótica ficcional, acolhimento de entidades não hostis, intercâmbio científico e representação das equipes de engenharia, respeitando privacidade e autonomia. Diagramas 11.2/10.5. Progresso 14/25 (56%). Retomada arco 15 linha 721. Originais, main e Vercel preservados.
