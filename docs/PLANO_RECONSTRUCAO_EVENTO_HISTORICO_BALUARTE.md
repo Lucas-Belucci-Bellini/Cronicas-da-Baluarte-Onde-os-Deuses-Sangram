@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 12.6
+## 13. Diagrama mestre cumulativo da Baluarte — versão 12.7
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -979,6 +979,11 @@ flowchart TD
  LAZ17 --- FEST17[Precedente de convivência das treze equipes]
  SAI17 --> TER17[Terraço escolar: convivência cap 8]
  COM17 --> SUL17[Distrito Sul: comércio e gastronomia]
+ ITO16 --- KEY17[Keystone Gate: complexo central]
+ KEY17 --- REL17[Braço Direito do Santo: estabilidade mágica ficcional]
+ ITO16 --- VAZ17[Escritório no Vazio: Natsuki]
+ RES17 --- HOL17[Visualização holográfica Stark e UNSC]
+ LAZ17 --- CELE17[Confraternização cap 13]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1011,7 +1016,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 11.9
+## 14. Diagrama de comando das equipes — versão 12.0
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1687,6 +1692,17 @@ flowchart TD
  AER17 --- GOL17[GOLF: divisão aérea reconfirmada]
  B --- NAT17[Natsuki Minamiya: Bruxa do Vazio cap 9]
  SHO17 --- ASA17[Asagi: investigação independente; colaboração não confirmada]
+ CHI16 --- CORAI17[Cortana: IA associada ao Chief]
+ NAT17 --- GUA17[Guardiã local: cooperação circunstancial sem autorização oficial]
+ NAT17 --- AST17[Astarte: custódia cap 12]
+ B --- LOT17[Igreja de Lotharingia: organização externa]
+ LOT17 --- RUD17[Rudolf Eustach: diácono derrotado cap 12]
+ ITO16C17[Autoridades externas de Itogami] --- CUR17[Conselho de Curadores: mencionado cap 9]
+ ITO16C17 --- NAT17
+ KOJ16 --- REG17[Regulus Aurum: primeiro familiar cap 12]
+ DAN17 --- VER17[Vergil: especialista dimensional]
+ IND17 --- INV17[Investigação conjunta DELTA e INDIA cap 11]
+ INV17 --- DELS16
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2351,3 +2367,7 @@ Fonte 17-a-ilusao-de-itogami.md, SHA f2be4279be42290f28f4798c41b9adc047961112. C
 ### Arco 17 — segunda passagem (linhas 181–360)
 
 Final cap 5, caps 6–8 e início 9. Confraternização das treze equipes ALFA a MIKE no espaço coletivo de lazer do complexo residencial, precedente canônico direto para Evento Histórico. Dante anfitrião informal e brincalhão, Slayer reservado e preocupado com organização, Chief discreto, Homem-Aranha joga cartas com INDIA sem comprovar filiação, Thor e Kratos conversam. Quatro equipes aéreas mencionadas por Dante, FOXTROT e GOLF identificadas neste contexto; lista completa pendente. Yukina condiciona colaboração à proteção de civis; Fury negocia acordo circunstancial cap 7 e reconhece interlocução ética, sem filiação permanente. VEGA e Shockwave atuam na administração informacional; Asagi investiga independentemente, não presumir colaboração. Referência a Daisy, coelha de Slayer, cap 8, evidencia dimensão tranquila da personalidade. Terraço escolar, Distrito Sul e comércio. Natsuki Minamiya, Bruxa do Vazio, reaparece cap 9. Para evento: confraternização interequipes, gastronomia, jogos de cartas, conversas informais e espaços de lazer apropriados, com proteção civil e respeito à privacidade; não reproduzir práticas inseguras ou coerção. Diagramas 12.6/11.9. Progresso 16/25 (64%). Retomada arco 17 linha 361. Originais, main e Vercel preservados.
+
+### Arco 17 — terceira passagem (linhas 361–540)
+
+Final cap 9, caps 10–12 e início 13. Cortana associada ao Chief, distinta de VEGA. Natsuki professora e guardiã local, cooperação circunstancial sem autorização oficial cap 11, proteção civil como condição; não subordinada à Baluarte. Conselho de Curadores mencionado. Rudolf Eustach diácono da Igreja de Lotharingia, Astarte ser artificial, Rudolf derrotado e Astarte sob custódia de Natsuki cap 12. Keystone Gate, Setor Central, Braço Direito do Santo associado à estabilidade mágica ficcional, escritório no Vazio, visualização holográfica Stark–UNSC. DELTA e INDIA investigação conjunta; ALFA, CHARLIE e FOXTROT apoio circunstancial, sem alteração de lideranças permanentes. Regulus Aurum primeiro familiar de Kojou segundo cap 12. Chief mediador, Dante comunicativo e provocador, Vergil reservado e eficiente, Tatsuya analítico, Anos confiante, Natsuki protetora e desconfiada, Deadpool humor, Kratos reservado, Bumblebee sociável. Confraternização cap 13 reforça precedente social; para evento usar gastronomia, entretenimento apropriado à idade, exposição holográfica e diálogo com autoridades civis. Diagramas 12.7/12.0. Progresso 16/25 (64%). Retomada arco 17 linha 541. Originais, main e Vercel preservados.
