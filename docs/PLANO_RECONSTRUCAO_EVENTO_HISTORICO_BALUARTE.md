@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.27
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.28
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1171,6 +1171,12 @@ flowchart TD
  ADV25 --> CROWN25[Tres coroas anunciam Alacrya e Seis Lancas cap 20]
  CROWN25 --> XAC25[Arthur entra Academia Xyrus e comite disciplinar caps 21-23]
  XAC25 --> INF25[Conquista e enfermaria caps 24-25]
+ B --> A26K013[Arco 26: Kuoh caps 1 a 8; reconstrução em andamento]
+ A26K013 --> A26DR613[Cap 6: Ddraig distingue dois dragões reconhecidos e dois sinais incertos]
+ A26DR613 -.-> A26SH613[Kamish e Serrat: assinaturas a confirmar no universo de Kuoh]
+ A26K013 --> A26GH713[Cap 7: Ghost e limites de Issei; diálogo com Kiba e Rias]
+ A26K013 --> A26SO813[Cap 8: Sona propõe conversa formal com responsável]
+ A26SO813 -.-> A26AZ913[Cap 9: Azazel e Price; continuidade em revisão]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1203,7 +1209,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.30
+## 14. Diagrama de comando das equipes — versão 14.31
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2150,6 +2156,12 @@ flowchart TD
  B --- LANCE25[Seis Lancas: defensores nomeados pelas coroas; aliados]
  ARTH25 --- ELI25[Elijah: colega da Academia Xyrus]
  ARTH25 --- FAM25[Familia Leywin: visita Arthur na enfermaria cap 25]
+ S --> A26CO13[Arco 26: coordenação da chegada a Kuoh]
+ A26CO13 --> A26PR13[Price: contato e responsável pelos estudantes]
+ A26CO13 --> A26GH13[Ghost: reação ao interesse de Issei]
+ A26CO13 --> A26SC13[Shockwave: registros limitados por ordem de Slayer]
+ A26CO13 -.-> A26SO13[Sona: conselho estudantil e autonomia escolar]
+ A26SO13 --- A26RI13[Rias: clube de ocultismo e prudência nos contatos]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3818,3 +3830,12 @@ Cap. 4: 3017 palavras; cap. 5: 2988, corrigida cozinha para térreo; cap. 6: 263
 
 ### Passagem 12 — capítulos 6–8 (#187)
 Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 palavras). Cap. 7: A conversa que ficou faltando, consequências da escolha de Issei e diálogo com Asia/Kiba (2305). Cap. 8: O trabalho de uma presidente, distinção entre irregularidade e julgamento de estudantes (2466). Commit 82bf71514ec56d1c39f48c8cc93b035e07bf6a8e. 90 títulos preservados. Todos ainda abaixo de 3000 palavras preliminares; revisão integral pendente. Diagramas inalterados. Próximo: consolidar 6–8 antes de avançar 9–11.
+
+
+### Passagem 13 — consolidação dos capítulos 6–8 (#187)
+- Revisados capítulos 6, 7 e 8 da versão em trabalho: 3.190, 3.037 e 3.119 palavras estimadas, respectivamente; todos acima do limite preliminar de 15 minutos a 200 palavras/minuto.
+- Cap. 6: corrigida a anotação de Issei para comunicar sua incerteza a Kiba e Rias; preservadas as duas presenças dracônicas reconhecidas e dois sinais de origem incerta, sem confirmar Kamish ou Serrat indevidamente; acrescentada uma manhã de reflexão com Asia. A passagem de Sylvie/Arthur permanece na mesma noite, antes da manhã seguinte.
+- Cap. 7: desenvolvidos o pedido de desculpas de Issei, a conversa com Kiba e a comunicação a Rias; a cena da 141 permanece na tarde do encontro, antes da cena da manhã seguinte. Revisão de continuidade com capítulos 8–9 pendente.
+- Cap. 8: Sona e Tsubaki diferenciam responsabilidades escolares e suspeitas, redigem convite de adaptação aos 68 transferidos; a ordem de Slayer contra acompanhamento indevido fica preservada.
+- Commits narrativos: 7866aff91e6272679acafb9e43e697fb5ec5ed4d (ampliação) e 01bef002777308198923a6f6b2bd60ef64a6bf5f (ajuste de ordem cronológica).
+- Diagramas cumulativos atualizados (mestre 15.28, comando 14.31). A revisão não altera arcos 1–25. Restam avaliação de Serrat em Kuoh, checagem de Albion no capítulo 16 e validação final da continuidade.
