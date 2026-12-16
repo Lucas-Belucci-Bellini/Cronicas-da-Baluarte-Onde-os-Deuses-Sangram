@@ -26199,7 +26199,7 @@ O Slayer olhou para todo mundo. Um tempo comprido. A Rias sentiu o estômago ape
 
 **Slayer:**
 
-— Continuem.
+— Continuem. Só afastem a alabarda da cozinha. A Rory sabe dançar, mas o teto novo não aguenta outra demonstração.
 
 O Deadpool apareceu ao lado dele com um prato de bolo, sem fazer alarde pela primeira vez naquela noite.
 
@@ -26257,13 +26257,11 @@ O Deadpool deixou o prato numa mesa próxima, ao alcance de quem quisesse pegar.
 
 — Eu precisava perguntar.
 
-Uma palavra só.
-
 O Bumblebee ligou a música de novo. Mais alta. A Rory terminou o giro. O Soap gritou alguma coisa. E a festa voltou, do jeito que tinha parado, de uma vez.
 
 O Slayer não foi embora.
 
-Ficou na porta. De pé. Olhando. A Rias, do meio da festa, olhava para ele de vez em quando. Ele continuava lá. Uma hora inteira. Sem entrar. Sem sair. Como alguém que fica na beira da piscina vendo as crianças nadarem.
+Entrou para perguntar a Koneko se a mesa de queda de braço ainda suportava mais uma rodada e avisou Leo de que a cozinha precisava de ajuda com as bandejas. Quando viu Gasper debaixo da mesa, abaixou a cabeça para ouvi-lo pedir outra música ao Bumblebee e disse que era uma boa escolha. Depois voltou à porta, onde podia acompanhar a festa e o corredor. A Rias o encontrou lá mais de uma vez naquela hora.
 
 Na terceira vez que ela olhou, o Price estava do lado dele, de xícara na mão. Os dois falavam alguma coisa. A Rias não ouvia. Mas viu o Price rir. E viu o capacete do Slayer virar um pouco para o Price, como quem responde.
 
@@ -26285,7 +26283,7 @@ Os dois pararam de falar quando ela chegou.
 
 **Slayer:**
 
-— Porque eu sou grande demais para festa. As pessoas param.
+— Com esta armadura, atravessar o salão vira uma procissão. Eu já falei com a Koneko, o Leo e o Gasper. Agora alguém precisa cuidar da porta e deixar vocês aproveitarem.
 
 **Rias:**
 
@@ -26293,7 +26291,7 @@ Os dois pararam de falar quando ela chegou.
 
 **Slayer:**
 
-— Porque eu fiquei na porta.
+— Porque voltei para cá. Se eu tentar dançar, a nave inteira para para assistir, e o Soap nunca vai me deixar esquecer.
 
 A Rias pensou nisso.
 
@@ -26313,7 +26311,7 @@ O Slayer ficou quieto. Lá dentro, a Koneko tinha derrubado o Thomas Andre de no
 
 **Slayer:**
 
-— A porta é o melhor lugar.
+— Hoje, a porta é o melhor lugar.
 
 **Rias:**
 
@@ -26321,7 +26319,7 @@ O Slayer ficou quieto. Lá dentro, a Koneko tinha derrubado o Thomas Andre de no
 
 **Slayer:**
 
-— Porque dá para ver todo mundo. E ninguém entra sem passar por mim.
+— Dá para ver todo mundo. Se alguém precisar de ajuda, eu chego primeiro. E, se a Rory tentar entrar na cozinha com aquela alabarda, também.
 
 A Rias olhou para ele. Para a armadura enorme, verde-escura, arranhada, de pé na porta de um refeitório cheio de gente dançando, de gente comendo bolo, de gente cantando música de criança. Tomando conta.
 
@@ -26557,13 +26555,13 @@ Como quem olha para um garoto que acenou para o céu quarenta e duas vezes.
 
 **Slayer:**
 
-— Não são esses demônios.
+— Não são esses demônios. Eu precisei aprender a diferença antes de confiar em quem mora aqui.
 
 Silêncio.
 
 **Slayer:**
 
-— Esses acenam.
+— Esses acenam. E têm gente esperando que voltem para casa.
 
 O Issei não conseguiu respirar.
 
@@ -26705,7 +26703,7 @@ Ela abriu a boca para perguntar de novo.
 
 **Slayer:**
 
-— Porque é aqui que vai passar.
+— Porque é aqui que pode passar. Encontramos sinais, mas ainda não temos uma data nem uma explicação que eu possa defender diante de vocês. Se eu disser mais do que sei, vocês vão preparar a cidade para o perigo errado.
 
 A Rias fechou a boca.
 
@@ -26729,7 +26727,7 @@ O capacete virou. Um pouco. Para ela.
 
 **Slayer:**
 
-— Para quem estiver embaixo.
+— Se acontecer, pode ser perigoso para quem estiver embaixo. Por isso estamos aqui, investigando e preparando rotas de abrigo. Vou dividir com você o que conseguirmos confirmar.
 
 A Rias ficou olhando para a faixa escura do visor. Para o reflexo da cidade nela. Para o próprio reflexo, pequeno, de cabelo vermelho, do lado da cidade.
 
@@ -26747,11 +26745,11 @@ A Rias ficou olhando para a faixa escura do visor. Para o reflexo da cidade nela
 
 **Slayer:**
 
-— Ficar em cima.
+— Ficar em cima. E conversar com você sobre Kuoh antes de tomar qualquer decisão que afete a cidade.
 
 E virou o capacete de volta para a janela.
 
-A Rias entendeu que era tudo. Que não ia ter mais nada. Não hoje.
+A Rias entendeu que era tudo o que ele podia afirmar naquele dia. A promessa de compartilhar provas era algo que ela poderia cobrar.
 
 Ficou parada um tempo. Depois, devagar, fez uma reverência. Pequena. Do jeito que fazia para o pai. E voltou para o elevador.
 
@@ -26773,7 +26771,7 @@ As portas do elevador fecharam.
 
 **Issei:**
 
-— Ele não pode contar. Não é que não quer. Eu acho que ele não pode.
+— Ele não sabe tudo. E parece que isso o incomoda mais do que ele mostra.
 
 A Rias olhou para ele.
 
@@ -26783,7 +26781,7 @@ A Rias olhou para ele.
 
 **Issei:**
 
-— Porque ele fechou a mão.
+— Porque ele fechou a mão quando falou do risco. Como se quisesse ter uma resposta melhor para você.
 
 A Rias ficou quieta o resto da descida. Mas, quando o elevador parou no convés quatro e as portas abriram, ela não saiu logo. Ficou um instante parada, olhando para o tubo de luz por onde eles tinham descido.
 
@@ -26795,7 +26793,7 @@ Depois saiu.
 
 Na sala grande, pegou a xícara de chá do chão, já fria, e tomou mesmo assim. E, no caderno do Issei, que estava em cima do sofá, ela escreveu uma linha, com a letra bonita dela, embaixo da última que ele tinha escrito:
 
-*Vai passar alguma coisa por Kuoh. Eles vieram ficar em cima.*
+*Pode passar alguma coisa por Kuoh. A Baluarte encontrou sinais e prometeu compartilhar provas. Eles vieram ficar em cima.*
 
 Depois fechou o caderno e não disse mais nada sobre isso o dia inteiro.
 
@@ -27079,7 +27077,7 @@ Então o capacete se mexeu. Um pouco. Para o lado. Para o Sirzechs.
 
 — Lugar de demônio.
 
-O Slayer ficou quieto mais um instante. E depois disse a frase mais comprida que alguém do grupo da Rias tinha ouvido ele dizer.
+O Slayer ficou quieto mais um instante. Quando falou, a voz perdeu a leveza que tivera na festa.
 
 **Slayer:**
 
@@ -27509,7 +27507,7 @@ O Slayer parou do lado dele. Na janela redonda. Não disse nada. O Gasper també
 
 **Slayer:**
 
-— Vocês vão com o seu irmão. Ou com a gente. Ou ficam. Vocês escolhem.
+— Vocês podem ir com Sirzechs, viajar com a gente ou ficar em Kuoh com quem combinar. A Rias decide pela equipe depois de ouvir cada um, e você pode mudar de ideia antes de partirmos.
 
 O Gasper apertou as mãos uma na outra.
 
@@ -27539,7 +27537,7 @@ O Gasper pensou. Pensou no V, no degrau, mostrando a tela. No Shockwave, mostran
 
 **Slayer:**
 
-— Então leva isso junto.
+— Então leva essa lembrança junto. Não como ordem para ser corajoso. Como prova de que existe lugar onde você pode respirar sem pedir desculpas por existir.
 
 **Gasper:**
 
@@ -27547,7 +27545,7 @@ O Gasper pensou. Pensou no V, no degrau, mostrando a tela. No Shockwave, mostran
 
 **Slayer:**
 
-— Que aqui ninguém olhou. Se lá alguém olhar, você lembra que aqui ninguém olhou. E que aqui é perto. Tem uma porta.
+— Se lá alguém olhar assim, lembra que aqui ninguém olhou. Conta para a Rias, para o Issei ou para mim. E, se precisar sair, a nave vai estar perto. Você não tem que suportar isso sozinho para provar nada a ninguém.
 
 O Gasper olhou para a armadura. Para o visor escuro. Depois para o próprio reflexo no vidro da janela redonda. Um menino de jaqueta verde, de cabelo loiro, de olhos vermelhos, sem caixa.
 
@@ -27567,7 +27565,7 @@ O Slayer não respondeu logo.
 
 **Slayer:**
 
-— Eu achei gente para ir junto. Aí passou.
+— Encontrei gente disposta a ir comigo. O medo não desapareceu de uma vez; deixou de decidir por mim. Pode ser assim com você também.
 
 O Gasper ficou quieto. Depois, muito devagar, encostou o ombro no braço da armadura. Só o ombro. De leve. Do jeito que tinha encostado no ombro do V, no degrau da ponte.
 
@@ -27947,7 +27945,23 @@ O capitão fechou os olhos por um instante.
 
 — Obrigado.
 
-A resposta surpreendeu o Issei mais do que a repreensão. O Slayer acompanhava a preparação sem ficar parado esperando relatórios. Perguntava pelos setores, conferia os nomes, chamava cada equipe pelo canal correto. O capacete não escondia que ele conhecia aquelas vozes; quando alguém respondia, a mão dele passava para a linha seguinte no painel.
+**Deadpool (por outro canal):**
+
+— E minha equipe confirmou que não há ninguém perdido entre os conveses. Encontrei o Gasper com a Asia, a Ellie com os pais e o Dante onde ele disse que estaria pela primeira vez na semana.
+
+**Dante:**
+
+— Eu ouço esse canal, Wade.
+
+**Slayer:**
+
+— Ótimo. Então vocês dois ouviram as instruções. Fiquem perto dos visitantes quando cruzarmos.
+
+**Deadpool:**
+
+— Entendido, chefe. Hoje eu sou o sujeito responsável. Não contem isso para o Soap.
+
+O agradecimento ao Soap surpreendeu Issei mais do que a repreensão. O Slayer acompanhava a preparação sem ficar parado esperando relatórios. Perguntava pelos setores, conferia os nomes, chamava cada equipe pelo canal correto. O capacete não escondia que ele conhecia aquelas vozes; quando alguém respondia, a mão dele passava para a linha seguinte no painel.
 
 **Slayer:**
 
