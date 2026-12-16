@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 11.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 11.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -913,6 +913,11 @@ flowchart TD
  ING16 --- IND16[Indominus Rex: híbrido ficcional]
  B --- SEN16[Academia Sentinela: campus na Virgínia]
  SEN16 --- INT16[Intercâmbio de 90 alunos cap 1]
+ NUB16 --> CTR16[Centro de controle do parque]
+ NUB16 --> LAB16[Laboratório de criação]
+ NUB16 --> ANI16[Instalações de pesquisa animal]
+ NUB16 --- BE16[Base Echo: instalação temporária distinta da equipe ECHO]
+ ING16 --- MAS16[Masrani Global: organização externa]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -945,7 +950,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 11.0
+## 14. Diagrama de comando das equipes — versão 11.1
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1516,6 +1521,22 @@ flowchart TD
  B --- INGCO16[InGen: organização externa]
  INGCO16 --- WU16[Henry Wu: cientista]
  INGCO16 --- CLA16[Claire Dearing: gerente de operações]
+ LIN16 --- BRL16[BRAVO: liderança circunstancial de Lina cap 8]
+ SENCO16 --- JAC16[Jack Cooper: responsável pelos pupilos cap 5]
+ JAC16 --- BT16[BT-7274: apoio analítico]
+ JAC16 --- INS16[Raleigh, Mako e irmãos Kaidonovsky: instrutores]
+ B --- TIT16[Titus: liderança conjunta ALFA e CHARLIE cap 7; cargo permanente pendente]
+ B --- CHI16[Master Chief: liderança ALFA reconfirmada]
+ B --- AUT16[Autobots: organização aliada]
+ AUT16 --> OPT16[Optimus Prime: líder]
+ AUT16 --- BUM16[Bumblebee]
+ INGCO16 --- HOS16[Vic Hoskins: chefe de segurança]
+ INGCO16 --- OWE16[Owen Grady: especialista em comportamento animal]
+ OWE16 --- BAR16[Barry Sembène: colaborador]
+ OWE16 --- RAP16[Blue, Charlie, Delta e Echo: velociraptors, não equipes]
+ INGCO16 --- LOW16[Lowery Cruthers e Vivian: sala de controle]
+ INGCO16 --- SIM16[Simon Masrani: executivo]
+ CLA16 --- SOB16[Zach e Gray Mitchell: sobrinhos]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2140,3 +2161,7 @@ Fim do cap 30 confirmado por consulta adicional sem conteúdo a partir da linha 
 ### Arco 16 — primeira passagem (linhas 1–180)
 
 Caps 1–3 e início 4. Ilha Nublar, InGen, Hilton, Centro de Visitantes e campus da Academia Sentinela na Virgínia. Slayer autoridade central; Tatsuya lidera contingente e é associado explicitamente a Juliett. Trinta líderes e sessenta pupilos, 90 alunos em 30 células de três; não equivaler células circunstanciais a equipes permanentes. Anos, Lina e Vorn II entre líderes, designações completas pendentes; Anos interlocutor político. Asagi coordenação informacional, VEGA análise científica. Henry Wu cientista, Claire Dearing gerente de operações; Zach e Gray Mitchell sobrinhos, Zara assistente. Indominus Rex híbrido, instabilidade dimensional explicada por ciência ficcional. Asagi inicialmente na Virgínia e depois no Hilton sem transição explícita. Duas versões do episódio do cap 3, não contar como eventos separados. Participação de estudantes em operações perigosas é conflito narrativo, não modelo de festival. Para evento: intercâmbio científico supervisionado, exposição paleontológica educativa, hotelaria e centro de visitantes, transparência institucional e bem-estar animal. Diagramas 11.7/11.0. Progresso 15/25 (60%). Retomada arco 16 linha 181. Originais, main e Vercel preservados.
+
+### Arco 16 — segunda passagem (linhas 181–360)
+
+Final cap 4, caps 5–7 e parte 8. Owen Grady especialista em comportamento animal, Barry Sembène colaborador, Vic Hoskins chefe de segurança InGen, Lowery Cruthers e Vivian sala de controle, Simon Masrani executivo, Claire gerente de operações e tia de Zach e Gray Mitchell, Henry Wu chefe científico. Blue, Charlie, Delta e Echo são velociraptors, distintos das equipes homônimas. Centro de controle, laboratório de criação, instalações de pesquisa animal e Base Echo temporária; não confundir Base Echo com equipe ECHO. Cap 5 Jack Cooper responsável pelos 60 pupilos, BT apoio analítico, Raleigh, Mako e irmãos Kaidonovsky instrutores. Cap 7 Master Chief e Titus associados à liderança conjunta ALFA e CHARLIE, não atribuir automaticamente comando permanente CHARLIE a Titus. Cap 8 Lina lidera BRAVO circunstancialmente, não substituir Price e Ford sem confirmação. CHARLIE solicitada cap 5, omitida no resumo e reaparece cap 7. Optimus líder Autobots, Bumblebee presente; variante específica não confirmada. Owen demonstra preocupação com bem-estar animal, Claire enfrenta tensão administrativa, Masrani questiona segurança, Hoskins instrumentaliza animais, Optimus prioriza proteção civil. Indominus escapa no cap 7; desfecho pendente. Detenção de Wu e envolvimento de estudantes em conflito são tensões narrativas, não modelos de evento. Para festival: educação paleontológica, conservação, exposições de Autobots e atividades supervisionadas. Diagramas 11.8/11.1. Progresso 15/25 (60%). Retomada arco 16 linha 361. Originais, main e Vercel preservados.
