@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 10.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 11.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -409,6 +409,14 @@ flowchart TD
  ESC14 --- CUR15[Currículo híbrido superfície e Terra Oca]
  TO6 --> SIL15[Silos: Gipsy Danger e Striker Eureka]
  TO6 --> MED15[Ala médica cap 4]
+ MED15 --> ML15[Ala médica LIMA cap 5; relação administrativa com ala geral pendente]
+ TO6 --> ANF15[Anfiteatro de simulações fictícias cap 6]
+ ANF15 --> OBS15[Sala de observação]
+ TO6 --> VAL15[Vale de testes dos Jaegers]
+ TO6 --> COMP15[Comportas e elevadores de superfície]
+ YOK14 --- SAG15[Baía de Sagami: crise cap 7]
+ B --- ONU15[Auditório ONU Nova York: comunicação cap 8]
+ SAG15 --- FEN15[Fenda: retorno relatado; relação com arcos anteriores pendente]
  TO6 --> TRE15[Centro de treinamento]
  YOK14 --> AUDY14[Auditório da Competição de Teses]
  TO6 --> CCT14[Centro de Comando Tático: relação com QG pendente]
@@ -889,7 +897,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 10.2
+## 14. Diagrama de comando das equipes — versão 10.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1356,6 +1364,10 @@ flowchart TD
  KIL15 --- KOJ14
  B --> LIM15[LIMA: núcleo Maou Gakuin]
  LIM15 --- DILCO14
+ LIM15 --> MEDCO15[Ala médica própria cap 5; responsável não nomeado]
+ DILCO14 --- LINA15
+ LINA15 --- INDIA14
+ B --- SAGCO15[Sagami: ALFA, BRAVO, CHARLIE, DELTA, ECHO, INDIA, KILO e LIMA presentes; coordenação circunstancial]
  INDIA14 --- ERI14
  INDIA14 --- LEO14
  STARS15[STARS: organização externa USNA] --> LINA15[Angelina Kudou Shields: comandante confirmada]
@@ -1999,3 +2011,7 @@ Cap 86 final. ALFA com Space Marines e Chief reconfirmada. ONU e autoridades jap
 ### Arco 15 — primeira passagem (linhas 1–180)
 
 Fonte 15-as-cinzas-do-amanha.md SHA 4b09795d32e3f16d0e1ad4347e77c3b1a453088c. Caps 1–4, início em 1 de novembro após Yokohama. Narrador descreve protetorado oficial, reconhecimento externo ainda não demonstrado. ALFA explicitamente liderada por Chief; DELTA presente, BRAVO na recepção. KILO associada a Kojou e núcleo Strike the Blood, LIMA a Anos e núcleo Maou Gakuin; cargos permanentes não explicitados. JULIETT identificada cap 2, líder e vice desconhecidos. Erika e Leo aparecem associados à INDIA, sem substituir Vorn II. Angelina Kudou Shields (Lina/Angie Sirius) comandante STARS, organização externa USNA, intercâmbio com Shizuku Kitayama; não presumir adesão à Baluarte. Jack Cooper coordena com BT, que mantém vínculo com Tatsuya. Aeroporto sob gestão Baluarte, elevadores de vidro, silos Gipsy Danger e Striker Eureka, currículo híbrido, complexo residencial, centro de treinamento e ala médica. Tatsuya questiona decisões do Slayer, Lina dividida entre dever e autonomia, Chief presta auxílio. Vigilância coercitiva e exposição de estudantes a perigo são elementos críticos da narrativa, não modelos de evento. Para festival: recepção de intercambistas, transporte acessível, exposições estáticas, assistência médica e atividades acadêmicas voluntárias. Diagramas 10.9/10.2. Progresso 14/25 (56%). Retomada arco 15 linha 181. Originais, main e Vercel preservados.
+
+### Arco 15 — segunda passagem (linhas 181–360)
+
+Final cap 4, caps 5–7 e início 8. Ala médica LIMA explicitada por Anos cap 5; responsável médico e relação com ala geral pendentes. Anos atua como mentor de Angelina, Tatsuya colabora, Chief presta apoio. Anfiteatro de simulações ficcionais, sala de observação, vale de testes dos Jaegers, comportas e elevadores de superfície. Baía de Sagami e auditório ONU Nova York identificados. Cap 7 ALFA e BRAVO sob coordenação circunstancial de Chief e Slayer; CHARLIE, DELTA, ECHO, INDIA, KILO e LIMA presentes, sem alteração formal de comando. Angelina acompanha INDIA, vínculo permanente não confirmado; situação STARS pendente. Kojou e Anos reconfirmados como referências de KILO e LIMA, cargos formais ainda não explícitos. Knifehead e Leatherback reaparecem e são derrotados; origem e identidade em relação aos primeiros arcos pendentes. Slattern no cap 6 é simulação, não presença física. Slayer afirma fechamento anterior da Fenda e suspeita de nova ameaça, hipótese ainda não confirmada. Cap 8 comunicação à ONU. Registrar coerção e exposição de estudantes a riscos como tensões narrativas, não modelos de treinamento ou festival. Para evento: assistência médica, exposições de Jaegers, simulações recreativas não perigosas e recepção diplomática. Diagramas 11.0/10.3. Progresso 14/25 (56%). Retomada arco 15 linha 361. Originais, main e Vercel preservados.
