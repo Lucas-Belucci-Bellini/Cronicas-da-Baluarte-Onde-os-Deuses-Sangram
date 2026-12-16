@@ -1191,6 +1191,12 @@ flowchart TD
  A26GASPER17 --> A26PEND17[Pendrive desconectado: conteudo ainda nao revelado]
  A26K013 --> A26DANTE17[Cap 14: Dante chama Issei para contrato e entrega moeda de procedencia incerta]
  A26DANTE17 -.-> A26MOEDA17[Moeda de Dicathen segundo Price: sem identificacao independente do clube]
+ A26K013 --> A26PORTO18[Cap 15: Rias constata intervencao anterior contra renegado no porto]
+ A26PORTO18 -.-> A26DIALOG18[Rias exige coordenacao sem negar a protecao da cidade]
+ A26K013 --> A26VALI18[Cap 16: Vali recua do portao do Slayer sem confronto]
+ A26VALI18 -.-> A26DRAG18[Albion e Ddraig: dois dragoes reconhecidos; sinais restantes nao classificados]
+ A26K013 --> A26QUADRO18[Cap 17: clube distingue observacao de hipotese]
+ A26QUADRO18 --> A26CONVITE18[Rias prepara convite formal a Price para quarta as 17h]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -2191,6 +2197,11 @@ flowchart TD
  A26V17 -.-> A26GASP17[Gasper: membro do clube de Rias; nao subordinado a Baluarte]
  A26CO13 --- A26DAN17[Dante: contrato individual com Issei; responsabilidade perante Price]
  A26DAN17 -.-> A26RGC17[Rias: autoridade territorial e sobre contratos de seu clube]
+ A26PR13 --- A26LEON18[Leon e Erika: intervencao no porto sob coordenacao de Price]
+ A26LEON18 -.-> A26RI13[Rias: autoridade territorial de Kuoh e interlocutora, nao subordinada]
+ A26CO13 --- A26SLAYER18[Slayer: mantem a rotina e nao provoca Vali no portao]
+ A26SLAYER18 -.-> A26VALI18C[Vali: visitante externo; nenhum vinculo de comando]
+ A26RI13 --- A26CLUBE18[Clube Gremory: convite civil a Price, sem transferencia de autoridade]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3897,3 +3908,12 @@ Cap. 6: corrigida transição de sono e acrescentada seção O que contar (2834 
 - **Estrutura:** 90 capítulos e 90 marcadores do Arco 26 preservados. Arquivos narrativos dos arcos 1–25 não foram alterados por este lote. Contagem aproximada inclui marcação Markdown; revisão estilística integral ainda não concluída.
 - **Diagramas cumulativos:** acrescentadas conexões efetivamente narradas. Mestre v15.31; comando v14.34, sem equiparar laços sociais a subordinação. O original histórico dos diagramas permanece no planejamento.
 - **Pendências de continuidade:** harmonizar as datas no início do cap. 13 e a expressão «segunda-feira» após o contrato de terça no cap. 14; checar consequências da moeda e do pendrive antes de reescritas futuras. O próximo lote cobre 15–17.
+
+
+### Passagem 18 — consolidação narrativa dos capítulos 15–17 (16/12/2026)
+
+- **Capítulo 15 — Alguém chegou antes:** 3.095 palavras estimadas (15,48 min a 200 palavras/min). Rias distingue a necessidade de proteger Kuoh da preocupação legítima com quem intervém sem coordenação. Leon e Erika discutem com Price as consequências e limites de ocultação. Kiba reconhece que associar um corte à Erika não é prova de sua participação.
+- **Capítulo 16 — O Vali na porta:** 3.042 palavras (15,21 min). Vali e Bikou saem sem combate; o encontro com o Slayer não é ranking confirmado de poder. Albion mantém percepção de **dois dragões não identificados**; Ddraig continua distinguindo **dois sinais adicionais não classificados**, sem identificação arbitrária de Kamish, Serrat ou de qualquer outra presença. Não equiparar o Slayer a dragão.
+- **Capítulo 17 — O quadro na parede:** 3.038 palavras (15,19 min). O clube passa a classificar observação, relato e hipótese, remove ligações especulativas do quadro e faz convite educado a Price, com horário compatível com o cap. 18 (quarta às 17h). Asia reafirma que Ellie é amiga, não pista de investigação; Gasper conserva autonomia para decidir o que revelar.
+- **Integridade do lote:** 90 títulos e 90 marcadores de encerramento preservados. Nenhum arquivo dos arcos 1–25 nem do aplicativo Android foi alterado nesta passagem. Contagens aproximadas incluem a marcação Markdown. Diagramas cumulativos ampliados com conexões narradas (mestre v15.32; comando v14.35), sem confundir visitas, parcerias ou dever territorial com subordinação.
+- **Próxima etapa editorial:** capítulos 18–20, acompanhando a conversa formal com Price e os efeitos do primeiro acordo.
