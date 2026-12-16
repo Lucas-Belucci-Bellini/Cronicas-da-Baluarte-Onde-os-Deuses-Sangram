@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.5
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1089,6 +1089,16 @@ flowchart TD
  USA22 --> WAS22[Washington: Infinity chega, protestos politicos cap 11-12]
  WAS22 --> PORT22[Portal Terra Oca de 5 km: construcao iniciada cap 12]
  WAS22 --> QGW22[Fortaleza Washington: projeto e fundacoes cap 12]
+ B --- WASOP22[Portal Terra Oca em Washington: operacional cap 13]
+ WASOP22 --> MAM22[Tanques Mammoth e suprimentos; cidade em obras]
+ B --- CHIIND22[Chicago: centro industrial em construcao cap 15]
+ B --- CHERN22[Chernobyl: celula de combustivel da Arca cap 18]
+ CHERN22 --> MOON22[Arca recuperada da Lua cap 22]
+ MOON22 --> SENT22[Sentinel reativado, vigiado e depois exilado]
+ B --- PILL22[Pilares: cinco no estoque federal; outros na Arca]
+ PILL22 --> BRIDGE22[Ponte Lincoln ativada cap 29 e destruida cap 30]
+ B --- DES22[Decepticons dispersos pelo planeta; lideranca foge cap 39]
+ DES22 --> NEWCY22[Nova Cybertron em planeta remoto cap 41]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1121,7 +1131,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.7
+## 14. Diagrama de comando das equipes — versão 14.8
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1970,6 +1980,17 @@ flowchart TD
  NEST22 --- INC22[Morshower declara incorporacao a Baluarte cap 10; alcance politico contestado]
  AUT22 --- OPT22[Optimus restaurado cap 8; coopera na derrota de Fallen cap 10]
  NEST22 --> MOR22[Morshower: general; acordo relatado por holograma cap 10]
+ B --- NEST22[NEST: incorporacao declarada por Morshower cap 10]
+ NEST22 --> LEN22[Lennox: Tenente-Coronel e comando de campo]
+ B --- AUT22[Autobots locais: aliam-se e optam por integracao cap 42]
+ AUT22 --> OPT22B[Optimus local: lider dos Autobots]
+ B --- OPTOR22[Optimus universo original: visita e retorna cap 42]
+ B --- SHB22[Shockwave Baluarte: ciencia, seguranca e rastreio]
+ B --- NAG22[Nagumo: comando da Infinity na missao lunar]
+ B --- BT22[BT-7274 e Cooper: patrulha e busca na Arca]
+ B --- ECH22[ECHO: F-35 cap 5; transporte cap 22; Jaegers planejados cap 12]
+ B --- DEL22[DELTA: engenharia em Chicago e logistica cap 31]
+ B --- GMA22[G-Man: custodia e isca de Sentinel caps 29 e 33]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2999,3 +3020,28 @@ Devastator se forma perto de Gizé e ameaça pirâmide; cap 9 diz que Godzilla o
 Slayer propõe Chicago como centro, depois reivindica controle dos EUA inteiros; Morshower diz que detalhes serão tratados em Washington. Na capital, Slayer anuncia jurisdição nacional e construção imediata, sob protestos políticos. **Portal de 5 km** próximo ao Pentágono: construção iniciada, não conexão operacional comprovada ainda. **Fortaleza Washington**: projeto e fundações, não sede concluída. Espaço para Infinity, FOXTROTT/F-22 e hangares ECHO/Jaegers são especificações planejadas. **A22-03:** cap 5 ECHO opera F-35, cap 12 ECHO Jaegers; mantém conflito de composição, talvez função mista, sem transferência declarada. **A22-04:** cap 9 atribui destruição do Devastator a Godzilla em diálogo/narração breve, cap 6 deixa ameaça aberta; registrar salto de cena. **A22-05:** Morshower chama Slayer comandante supremo do território, mas Senado questiona legitimidade; patente militar e soberania civil diferentes.
 
 **Evento:** mapa da cronologia Egito–Washington, arquitetura do portal e fortaleza com estado planejado, parceria NEST/Autobots e divergência sobre autoridade. Diagramas 15.4/14.7. Arco 22 360/1384; 21/25 completos. **Retomada exata: linha 361.**
+
+
+### Passagem 3 — linhas 361–700, capítulos 13–23 (parcial)
+
+Portal de 5 km em Washington aparece **estabilizado e operacional** cap 13, com tanques Mammoth e recursos da Terra Oca. Fortaleza Washington progride de fundações cap 12 para 60% cap 15; Chicago entra em obras industriais, com Maglev e defesas costeiras. Na reunião com chefes de Estado, Slayer impõe doutrina de desarmamento e tutela: **A22-06**, não tratar ultimato como acordo diplomático ou legitimidade reconhecida. O texto contrapõe governança coercitiva e proteção, material para questionamento por civis e aliados. BT-7274 e Cooper patrulham Washington com breve humor; Slayer fala bastante, mas sobretudo em ordens e ameaças.
+
+Célula de combustível da Arca encontrada em Chernobyl caps 16–18; Shockwave aliado distingue seu equivalente Decepticon. Mearing retém dados da Apollo 11, depois apresenta documentos e astronautas sob coerção. **A22-07:** cap 19 promete quatro horas; cap 20 passa diretamente à entrega, sem transição de tempo. **A22-08:** cap 20 Mearing sofre ferimento após já ter cumprido parte da exigência; registrar como conduta narrada, não como procedimento institucional recomendável. Cinco pilares são retirados do estoque federal cap 21, mas a quantidade total na Arca não é fixada. Arca inteira é rebocada da Lua e depositada em Washington caps 22–23. **A22-09:** cap 21 manda posicionar Infinity sobre Mar da Tranquilidade; cap 22 fala em cratera da Arca, sem coordenadas reconciliadas. ECHO recebe ordem de transporte lunar cap 22, função diferente de F-35/Jaegers, mantendo conflito de composição.
+
+**Evento:** pavilhões sobre engenharia da Terra Oca e Cybertron, memória da Apollo 11 e consulta civil sobre uso dos portais; Sam e os Autobots preservam protagonismo. Diagramas 15.5/14.8. Arco 22: 700/1384; 21/25 completos. **Retomada exata: linha 701.**
+
+### Passagem 4 — linhas 701–1000, fim cap 23 e capítulos 24–32 (parcial)
+
+Sentinel é reativado com a Matriz cap 24, reage com pânico e depois fica em vigilância por suspeita de acordo com Megatron. Cap 26 ele aceita circulação limitada, mas não confessa. Laserbeak tenta infiltrar-se e é banido por portal Doom cap 27. Shockwave Baluarte estabiliza pilares com Argent; ressonância permite ao inimigo localizar quatro pilares em depósito secundário NEST cap 28. Sentinel ativa ponte diante do Memorial Lincoln cap 29, **apesar do rastreador, vigilância permanente e bloqueio prometidos**: **A22-10**, brecha precisa de causa dramatizada. **A22-11:** cap 28 diz que Megatron levou quatro pilares menores para a Lua; cap 29 diz que Sentinel posicionou “os quatro pilares” em Washington; não está estabelecido se são outros quatro ou erro de localização. **A22-12:** cap 29 introduz tropas Baluarte caçando na Lua sem despacho narrado; cap 30 relata dois milhões de Decepticons dispersos na Terra, escala abrupta diante de uma ponte aberta apenas durante a batalha.
+
+G-Man exila Sentinel cap 29, depois Slayer o usa como isca em Nevada cap 33; a custódia muda, não morte no primeiro exílio. Optimus destrói o Pilar Mestre cap 30. Cap 31 fixa ALFA–Quebec e Autobots na defesa de Washington, cria 250 unidades blindadas de busca; ECHO/Foxtrott/Golf/Hotel são aviação, DELTA logística. **A22-13:** cap 22 chama ECHO transporte, cap 31 aviação; função exata e efetivo permanecem incertos. **A22-14:** “250 Divisões” são descritas como equipes de dez veículos cada, termo militar incompatível com escala; conservar expressão original com nota.
+
+**Vozes:** Optimus protege seu mentor mas aceita evidência de traição; Shockwave aliado é analítico; G-Man coopera com agenda própria; o Slayer fala em quase todos os capítulos, porém seu tom aqui é predominantemente punitivo. **Evento:** história dos pilares com uma linha do tempo verificada, debate entre autonomia Autobot e segurança, exposição de veículos sem celebrar coerção. Diagramas 15.5/14.8. Arco 22: 1000/1384. **Retomada exata: linha 1001.**
+
+### Passagem 5 — linhas 1001–1384, fim cap 32 e capítulos 33–42; arco encerrado
+
+Busca global usa 250 unidades, com contagens narradas de 89 mil e depois 300 mil baixas Decepticons; cap 39 diz 1 milhão ao longo de um ano. Shockwave inimigo passa a comando analógico e rede subterrânea, encontra base de contingência da Arca e motor de salto. Slayer responde com varredura sônica. Na virada do ano, Megatron, Starscream, Soundwave e Shockwave escapam para planeta remoto, onde iniciam infraestrutura chamada Nova Cybertron caps 38–41. Sentinel, abandonado em Nevada, ataca e é morto pelo Slayer cap 40. Autobots locais **escolhem** integrar a hierarquia permanente da Baluarte cap 42; Optimus do universo original retorna ao próprio mundo. Sam recebe cápsula Argent e equipamento como presente opcional, não prova ingresso seu na organização.
+
+**A22-15:** cap 30 afirma pelo menos dois milhões dispersos; cap 33 diz 89 mil destruídos e “2 milhões restantes”, enquanto cap 32 alude a 1,9 milhão; números aproximados/conflitantes, sem balanço exato. **A22-16:** cap 36 apresenta dois Optimus, um “original” e um “da Baluarte”, mas a chegada do original não foi localizada nesta leitura; manter identidades separadas, conferir arcos anteriores. **A22-17:** cap 39 fogos mascaram assinatura do motor, porém Infinity registra pico de energia; fuga bem-sucedida, detecção parcial. **A22-18:** cap 42 Slayer diz que os quatro líderes “ainda vivem” e supõe reconstrução lenta; não há perseguição atual nem tratado. **A22-19:** capítulo 42 menciona Jazz morto antes da chegada, sem lista estável de perdas neste arco. **A22-20:** “um ano” de campanha surge cap 39, embora a narrativa até então comprimisse horas/dias; explicitar salto temporal na futura reescrita.
+
+**Síntese:** Egito e batalha Fallen levam à NEST incorporada por declaração militar; Washington e Chicago tornam-se centros Baluarte; tecnologia da Arca desencadeia traição de Sentinel e fuga Decepticon; Autobots locais aderem voluntariamente. Conservar disputa política, autonomia dos Autobots e incertezas de numeração de equipes. **Evento:** relíquias e veículos históricos, bancada de ciência fictícia, memória das cidades atingidas e debate público sobre alianças; espaço de interação para Optimus, Cooper/BT, Sam, Shockwave aliado e Morshower, com Slayer menos reduzido a ordens. **Arco 22 concluído:** 1–1384, 42 capítulos numerados (capítulo 7 ausente), 5 passagens; progresso **22/25 (88%)**. Diagramas 15.5/14.8. Originais preservados. **Retomada exata: arco 23 linha 1. Sem enviar à main antes de concluir o 25 e a issue #183.**
