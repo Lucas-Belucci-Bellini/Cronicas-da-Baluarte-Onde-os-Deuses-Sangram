@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10279580,
-      "linhas": 209720,
-      "sha256": "595d035863553cd6f8ec1d78912acd10875a2276e1e7293416c5d03622a2109a",
+      "bytes": 10279383,
+      "linhas": 209748,
+      "sha256": "93975d324087fcdb8bd542ad56b6e918ad0fcfca18adbaaeb2fa11f42127011d",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 1843088,
-          "linhas": 61669,
+          "bytes": 1842891,
+          "linhas": 61697,
           "linha_inicial": 148052,
-          "sha256": "7882e90cf2f57ba8cee14008385e5e9a72fa6ebbcbce722c85f63d237941b0e9",
+          "sha256": "35da6578aec76ca35036a08ea269ee0bcf2971649c561690af00ec535bfea68e",
           "extra": false,
           "capitulos": [
             {
@@ -8059,19 +8059,19 @@
             {
               "t": "Capítulo 36 — O Ghost e o irmão",
               "n": "36",
-              "p": 4645,
+              "p": 4737,
               "x": false
             },
             {
               "t": "Capítulo 37 — Sombras e balanços",
               "n": "37",
-              "p": 4604,
+              "p": 4731,
               "x": false
             },
             {
               "t": "Capítulo 38 — A porta do porão",
               "n": "38",
-              "p": 5245,
+              "p": 4944,
               "x": false
             },
             {
@@ -9700,14 +9700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-16T11:31:55.573Z",
+    "quando": "2026-12-16T11:35:16.948Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10279580,
-        "sha256": "595d035863553cd6f8ec1d78912acd10875a2276e1e7293416c5d03622a2109a",
+        "bytes": 10279383,
+        "sha256": "93975d324087fcdb8bd542ad56b6e918ad0fcfca18adbaaeb2fa11f42127011d",
         "partes": 26
       },
       {
