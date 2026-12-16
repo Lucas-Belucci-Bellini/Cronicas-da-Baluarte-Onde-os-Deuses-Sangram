@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.13
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.14
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1126,6 +1126,8 @@ flowchart TD
  DREAD23 --> JIN23[Salto rumo ao mundo de Jin-Woo caps 79-80]
  JIN23 --> SEO24[Seul: chegada Dreadnought e despertar Jin-Woo caps 1-4]
  SEO24 --- ILH24[Sung Il-Hwan: defende o filho e recebe apoio]
+ SEO24 --> FAMS24[Familia Sung reunida e convidada para Dreadnought caps 6-7]
+ SEO24 --> SHAD24[Exercito Bellion chega e reconhece Jin-Woo cap 9]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1158,7 +1160,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.16
+## 14. Diagrama de comando das equipes — versão 14.17
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2055,6 +2057,11 @@ flowchart TD
  JIN24 --- ILH24C[Sung Il-Hwan: pai; aliado local]
  JIN24 --- BERU24[Beru: comandante das sombras]
  B --- QP24[QUEBEC e PAPA: perimetro de civis cap 1]
+ JIN24 --> BELL24[Bellion: Grao-Marechal das sombras cap 9]
+ JIN24 --> IGR24[Igris: cavaleiro das sombras]
+ JIN24 --- CHA24[Cha Hae-In: cacadora e relacao pessoal ainda aberta]
+ B --- THOM24[Thomas Andre: cacador aliado local]
+ B --- DANTE24[Dante: provoca Jin-Woo em cena familiar]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3187,3 +3194,10 @@ Fonte: [arco 24](../historias/cronicas-da-baluarte/24-o-despertar-do-monarca.md)
 Dreadnought chega a Seul quando Sung Il-Hwan tenta proteger o filho Jin-Woo dos Monarcas das Geadas e das Feras. Slayer ordena mobilização de ALFA a QUEBEC **sem LIMA** e atribui QUEBEC/PAPA ao perímetro civil; Rimuru envia Il-Hwan à enfermaria. Jin-Woo desperta poder de Ashborne cap 4, reconhece Slayer por memórias alternativas narradas, pede para perseguir Monarca das Feras; Slayer o chama “guerreiro da Baluarte”. **A24-01:** fala de Slayer e resposta “sim, senhor” confirmam aceitação na cena, mas não posto, equipe ou registro formal. **A24-02:** cap 23 fim prometia esperar momento de ressurreição; cap 24 o encontra entre vida/morte e Il-Hwan ainda defende, sequência plausível, mas deslocamentos de dezenas de líderes e defesa civil muito comprimidos. **A24-03:** cap 1 lista 16 designações, omite LIMA que aparecera antes; preservar conflito das listas. **A24-04:** Slayer lança adversário através de prédios em Seul ao mesmo tempo que ordena proteger civis; danos e evacuação não são esclarecidos.
 
 **Vozes:** Slayer fala extensamente, com provocações e palavrões; o problema de “mudo” é específico de outros trechos/arcos, não uma característica fixa dele. Jin-Woo procura validação, Rimuru coordena defesa, Il-Hwan prioriza filho, Beru age como protetor. **Evento:** memória da cooperação em Seul centrada também em defesa de civis, reunificação familiar e consequências urbanas; poder não deve substituir relações. Diagramas 15.13/14.16. Arco 24: 220/10668; 23/25 completos. **Retomada exata: linha 221.**
+
+
+### Passagem 2 — linhas 221–500, fim cap 4 e capítulos 5–10 (parcial)
+
+Jin-Woo persegue Monarca das Feras e retorna dizendo tê-lo derrotado; Slayer derrota Monarca das Geadas cap 5. **A24-05:** cap 5 cita morte da Monarca dos Insetos sem cena ou preparação neste arco; verificar arco anterior/tempo. A família Sung se reúne, Il-Hwan é descrito como estabilizado por tecnologia Argent e Slayer oferece residência na Dreadnought caps 6–7. O pai aceita; concordância individual de mãe, irmã e Cha Hae-In não aparece ainda. **A24-06:** Slayer diz “vocês três... ou possivelmente quatro” à família de Jin-Woo, mas o núcleo mãe/pai/irmã/Jin-Woo já soma quatro; a insinuação sobre Cha confunde contagem. Cap 8 Cha conversa com Jin-Woo e Thomas Andre se junta à defesa; portal roxo abre cap 9, mas traz **Bellion e exército de Ashborne**, que reconhecem Jin-Woo. Slayer manda aguardar e cede o comando do encontro a Jin-Woo; gesto de confiança, não ameaça. Cap 10 Dreadnought recebe a força das sombras e Slayer descreve capacidade da nave.
+
+**A24-07:** cap 5 descreve cidade protegida pelo manto de sombras após luta que lançou adversários através de edifícios; resposta civil e reconstrução faltam. **A24-08:** lista ALFA–QUEBEC novamente sem LIMA cap 8, apesar de LIMA estar no inventário do arco 19 cap 78; conflito de designações. **A24-09:** cap 6 põe todos os convidados e centenas de soldados diante de casa da família, escala espacial abrupta para momento íntimo. **Vozes:** Slayer provoca inimigos mas também demonstra cuidado com Il-Hwan e família, confia em Jin-Woo para liderar as sombras; Dante brinca com a vida pessoal dele. Jin-Woo alterna poder e vulnerabilidade familiar; Cha é interlocutora, não só romance implícito. **Evento:** espaço da família Sung e reconhecimento dos aliados locais, arquitetura da Dreadnought, história do exército de Bellion; dar respiro humano após batalhas. Diagramas 15.14/14.17. Arco 24: 500/10668; 23/25 completos. **Retomada exata: linha 501.**
