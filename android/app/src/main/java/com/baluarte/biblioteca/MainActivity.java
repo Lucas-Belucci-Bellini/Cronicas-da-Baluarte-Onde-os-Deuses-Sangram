@@ -37,7 +37,7 @@ public class MainActivity extends Activity {
     private static final String HOST = Uri.parse(BuildConfig.SITE).getHost();
     private static final String APK = "https://github.com/" + BuildConfig.REPO + "/releases/latest/download/biblioteca-baluarte.apk";
 
-    // Página de leitura do Arco 26 servida a partir do arquivo público do GitHub.
+    // Leitor opcional do Arco 26, nunca a tela inicial.
     // Não depende da janela de publicação da Vercel.
     private static final String LEITOR = "https://baluarte.local/arco26";
     private static final String RAW = "https://raw.githubusercontent.com/" + BuildConfig.REPO + "/main/historias/cronicas-da-baluarte/26-o-outro-lado.md";
@@ -88,11 +88,11 @@ public class MainActivity extends Activity {
         verificarVersaoNova();
     }
 
-    /** Link do site aberto de fora (WhatsApp, navegador): vai direto para a página. */
+    /** Abre a biblioteca completa por padrao; links externos do site mantem seu destino. */
     private String enderecoInicial(Intent i) {
         Uri u = i != null ? i.getData() : null;
         if (u != null && HOST.equals(u.getHost())) return u.toString();
-        return LEITOR;
+        return BuildConfig.SITE;
     }
 
     @Override
