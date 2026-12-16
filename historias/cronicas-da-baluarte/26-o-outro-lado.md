@@ -8200,6 +8200,226 @@ Ela levantou o rosto.
 
 — Por que eles estão nos ajudando?
 
+### Não era uma vitória
+
+O clube continuou reunido depois que Rias fez a pergunta. Akeno trouxe água para Asia e deixou uma xícara de chá diante de Koneko, que nem a tocou. A hora tardia não ajudava ninguém a pensar com clareza.
+
+**Xenovia:**
+
+— Se eles chegaram primeiro, impediram que outra pessoa fosse atacada.
+
+**Rias:**
+
+— Isso é verdade. Mas não responde à minha pergunta.
+
+Kiba puxou uma cadeira sem sentar. Na memória dele, o corte da parede parecia cada vez menos uma prova simples de força e cada vez mais um aviso de que alguém havia agido sem falar com os responsáveis por Kuoh.
+
+**Kiba:**
+
+— Nós sabemos o que encontramos. Não sabemos o que pretendiam ao deixar o local daquele jeito.
+
+**Issei:**
+
+— Podiam ter ido embora sem deixar nada.
+
+**Akeno:**
+
+— E algumas coisas desapareceram diante de nós. Alguém também quis impedir que soubéssemos tudo.
+
+Rias assentiu. Não queria transformar uma intervenção possivelmente necessária em ameaça por orgulho ferido. Também não podia fingir que o território era uma palavra vazia só porque os desconhecidos haviam sido mais rápidos.
+
+**Rias:**
+
+— Vamos registrar o que ocorreu e avisar os canais responsáveis. Sem inventar identidade para quem agiu.
+
+**Xenovia:**
+
+— Você acha que foi Erika?
+
+Kiba demorou antes de responder.
+
+**Kiba:**
+
+— Eu pensei nela quando vi o corte. Foi uma associação. Não uma prova.
+
+Rias escreveu a frase. Era diferente de desenhar uma seta no quadro e esquecer que o barbante tinha sido colocado por mãos humanas.
+
+### A decisão de Leon
+
+Na Infinity, Leon esperava na sala de relatórios com uma caneca esquecida entre as mãos. Erika estava encostada à parede, olhando para o chão. Price entrou sem pressa.
+
+**Price:**
+
+— Os moradores estão seguros agora?
+
+**Leon:**
+
+— A ameaça acabou. O local ficou sob observação até o grupo da cidade chegar.
+
+**Price:**
+
+— Eles viram alguma coisa que devíamos explicar?
+
+Erika ergueu o rosto.
+
+**Erika:**
+
+— Viram a parede. E acho que um deles reconheceu o tipo de corte.
+
+**Leon:**
+
+— Nós também deixamos objetos para trás, por descuido. Depois fizemos a recuperação quando os outros já estavam lá.
+
+Price não precisou elevar a voz para que a sala se tornasse mais silenciosa.
+
+**Price:**
+
+— Proteger gente não nos dá licença para humilhar quem também estava tentando protegê-la.
+
+Erika se endireitou.
+
+**Erika:**
+
+— Eu não queria humilhar ninguém.
+
+**Price:**
+
+— Eu sei. E é por isso que estou dizendo antes que aconteça de novo.
+
+Leon assentiu. Não estavam ali para disputar a autoridade de Rias, e uma equipe capaz de resolver um problema rápido ainda podia produzir outros problemas com a maneira como saía de cena.
+
+**Leon:**
+
+— Devo procurar o clube e explicar?
+
+**Price:**
+
+— Não sem combinar. Nós temos uma reunião escolar encaminhada. Uma conversa pode ser mais útil do que uma segunda surpresa.
+
+Erika ficou alguns instantes pensando no treino de kendô. Kiba tinha segurado o ritmo quando poderia ter tentado impressionar. Ela não gostava de imaginar que a mesma pessoa agora olhasse para o trabalho dela como se a considerasse um perigo.
+
+### A pergunta que ficou
+
+Na manhã de sexta-feira, Issei chegou à escola cansado e encontrou Kiba diante dos armários. Os dois quase não falaram sobre o porto durante o caminho até a sala.
+
+**Issei:**
+
+— A Buchou ficou brava por terem entrado antes dela.
+
+**Kiba:**
+
+— Ficou preocupada por não saber quem tomou a decisão. É diferente.
+
+Issei tirou o caderno da mochila. Nele havia uma página nova: «Alguém agiu antes da equipe de Kuoh». Embaixo, escrevera «Possível proteção de civis» e «Sem identificação confirmada». Era a primeira vez que uma notícia assustadora ocupava tão pouco espaço.
+
+**Kiba:**
+
+— Acho que você está aprendendo.
+
+**Issei:**
+
+— Ainda quero saber por quê.
+
+**Kiba:**
+
+— Eu também. Mas talvez a resposta venha de uma pergunta feita à pessoa certa.
+
+Na janela da sala, Kuoh parecia absolutamente comum. As pessoas iam trabalhar, os alunos corriam para não perder a aula, e ninguém sabia que duas equipes desconhecidas tinham passado pela mesma noite tentando impedir que a cidade sofresse mais.
+
+Issei fechou o caderno. Não sabia se podia confiar nos transferidos. Sabia, pelo menos, que era melhor tentar conversar do que transformar cada dúvida em uma nova perseguição.
+
+
+### A responsabilidade que não terminou no porto
+
+Na tarde de sexta-feira, Rias voltou à sala do clube antes dos outros. Pôs sobre a mesa o aviso recebido dos familiares e duas folhas de anotações. Não havia uma linha sequer que dissesse o nome de quem havia agido no galpão.
+
+Akeno entrou trazendo chá e ficou observando o papel.
+
+**Akeno:**
+
+— Você está tentando encontrar uma acusação?
+
+**Rias:**
+
+— Estou tentando encontrar uma maneira justa de contar o que aconteceu.
+
+Ela apontou para a primeira folha. Havia nela um horário aproximado, a localização do alerta e a confirmação de que o clube encontrara a ameaça já neutralizada. Na segunda folha, escrevera apenas as perguntas: quem agira, por que não avisara e que cuidado teriam com outras ocorrências.
+
+**Akeno:**
+
+— E onde entra o fato de que alguém foi protegido?
+
+**Rias:**
+
+— Na primeira linha. Antes de qualquer queixa nossa.
+
+Akeno assentiu. Rias não estava acostumada a agradecer a uma presença que nem sequer sabia nomear. Tampouco estava disposta a permitir que sua responsabilidade pela cidade fosse reduzida ao orgulho de ter chegado primeiro.
+
+**Rias:**
+
+— Eu queria ter evitado a primeira perda também.
+
+**Akeno:**
+
+— Todos queríamos.
+
+O silêncio que se seguiu não exigiu conforto fácil. Havia acontecimentos para os quais uma frase bonita não servia de reparação.
+
+**Rias:**
+
+— Se encontrarmos o responsável, quero falar sobre coordenação. Se ele disser que não teve tempo de avisar, eu vou escutar. Mas preciso que entenda por que não podemos descobrir tudo sempre depois.
+
+Akeno deixou a xícara junto ao caderno.
+
+**Akeno:**
+
+— Isso parece uma conversa. Não uma ameaça.
+
+Pela janela, o pátio estava cheio de alunos voltando das atividades. Rias olhou para eles e percebeu que o centro da questão estava ali. A cidade não era um tabuleiro em que duas equipes competiam para chegar primeiro. Era o lugar onde todas aquelas pessoas viviam.
+
+### O que Erika carregou para a aula
+
+Erika chegou à Academia Kuoh na mesma sexta-feira com os livros organizados e o uniforme impecável. A disciplina das coisas pequenas ajudava quando não queria pensar em outra coisa. Na mochila havia o material de aula e um formulário do clube de kendô.
+
+Encontrou Kiba junto à escada. Ele a cumprimentou sem fazer perguntas sobre o porto. Erika quase perguntou se ele havia estado lá. Não o fez. Um encontro de alunos não precisava se transformar em interrogatório.
+
+**Erika:**
+
+— O professor disse que os novatos vão precisar de ajuda na semana que vem.
+
+**Kiba:**
+
+— Eu vi o aviso. Podemos preparar exercícios simples.
+
+**Erika:**
+
+— Sem espetáculo?
+
+**Kiba:**
+
+— Foi o que prometemos.
+
+Erika sorriu, mas Kiba percebeu que ela estava distraída.
+
+**Kiba:**
+
+— Você está bem?
+
+A pergunta a surpreendeu. Havia imaginado tantas reações diferentes para quando o visse que não preparara resposta para aquela.
+
+**Erika:**
+
+— Estou. Só tive uma noite difícil.
+
+**Kiba:**
+
+— Então não precisamos falar de treino agora.
+
+Ela agradeceu. Os dois caminharam até a sala de aula comentando a quantidade de alunos inscritos. Quando se separaram, Erika percebeu que Kiba lhe oferecera uma saída simples: podia continuar sendo colega dele sem precisar provar nada naquele corredor.
+
+Mais tarde, no caderno do clube, Kiba anotou que a organização da atividade estava avançando. Não escreveu que ela parecia nervosa. Tinha sido uma impressão, não um fato que pertencesse ao relatório.
+
+
 <!-- fim do capítulo 15 -->
 ## Capítulo 16 — O Vali na porta
 
@@ -8533,6 +8753,283 @@ Silêncio entre os dois. Um silêncio de dois dragões velhos que se odiavam hav
 
 Nenhum dos dois disse mais nada. Não precisava.
 
+### Um encontro que não virou desafio
+
+Bikou só falou depois que deixaram a rua estreita para trás. Andou ao lado de Vali por uma avenida comercial, tentando encontrar uma pergunta que não soasse como provocação.
+
+**Bikou:**
+
+— Ele disse alguma coisa para você?
+
+**Vali:**
+
+— Não.
+
+**Bikou:**
+
+— Então por que parece que vocês conversaram durante uma hora?
+
+Vali olhou para as vitrines. Na porta de uma padaria, um funcionário organizava placas de promoção. Pessoas atravessavam a rua carregando sacolas. Kuoh não parecia uma cidade onde dois dragões antigos haviam acabado de perder uma certeza.
+
+**Vali:**
+
+— Porque eu fui até lá esperando uma resposta.
+
+**Bikou:**
+
+— Uma luta.
+
+**Vali:**
+
+— Talvez. Mas agora sei que não tenho o direito de exigir que ele aceite.
+
+Bikou soltou uma risada curta, surpresa.
+
+**Bikou:**
+
+— Você, falando de direito?
+
+**Vali:**
+
+— Não confunda paciência com desistência.
+
+Ele disse aquilo sem irritação. Era o que mais incomodava Bikou: Vali podia continuar interessado em alguém forte sem precisar provocá-lo naquele instante.
+
+### O erro possível de Albion
+
+Albion permaneceu em silêncio até que o barulho da rua ficou para trás.
+
+**Albion:**
+
+*O homem no portão não é um dos dois dragões que senti.*
+
+**Vali:**
+
+— Então sua percepção estava errada?
+
+**Albion:**
+
+*Minha interpretação do caminho até a casa pode ter sido. Reconheço duas presenças dracônicas desconhecidas em Kuoh. Não sei se estavam naquela casa, nem posso explicar os outros sinais de que ouvi falar.*
+
+Vali parou por um segundo.
+
+**Vali:**
+
+— Você estava me guiando por uma presença e eu achei que era a resposta para todas.
+
+**Albion:**
+
+*Você queria que fosse.*
+
+A frase ficou entre os dois. Albion conhecia o próprio orgulho, e conhecia o de Vali. Um dragão antigo podia distinguir algo familiar sem compreender sua origem; não podia transformar um reconhecimento incompleto no mapa de uma cidade inteira.
+
+**Vali:**
+
+— Então ainda temos duas perguntas.
+
+**Albion:**
+
+*Talvez mais.*
+
+**Vali:**
+
+— Ótimo.
+
+Bikou, que não ouvira a conversa inteira, viu apenas Vali sorrir de novo. Desta vez o sorriso parecia menos perigoso para quem estivesse do outro lado da rua.
+
+### O que o portão protegia
+
+Na casa pequena, Price soube que duas pessoas tinham parado em frente à residência. A informação chegou sem sirene, sem formação de combate e sem pedido de reforços. O Slayer continuava perto da entrada, como se o episódio não tivesse interrompido nada.
+
+**Price:**
+
+— Precisamos conversar sobre visitas que não foram convidadas.
+
+Slayer voltou o rosto em direção a ele.
+
+**Price:**
+
+— Não estou falando de você. Estou falando deles.
+
+Shockwave mostrou uma anotação curta, sem oferecer uma análise definitiva. Havia sinais que os instrumentos detectavam e sinais que não conseguiam classificar. Nenhum deles, por si, autorizava chamar o visitante de inimigo.
+
+**Shockwave:**
+
+— Eles se afastaram. Não houve confronto.
+
+**Price:**
+
+— Então vamos deixar assim. A casa também é um lugar onde os mais novos precisam poder voltar sem encontrar uma plateia na porta.
+
+Slayer não respondeu. Mas, quando Price perguntou se a rotina da casa poderia continuar, ele fez um aceno.
+
+Era uma decisão menos dramática do que uma ameaça. Tinha consequências maiores para quem morava ali.
+
+### Um pão amassado
+
+Em casa, Issei entregou à mãe o pacote de pão. Ela tirou uma unidade, examinou o formato e olhou para o filho.
+
+**Mãe de Issei:**
+
+— Você sentou em cima dele?
+
+**Issei:**
+
+— Não foi de propósito.
+
+**Mãe de Issei:**
+
+— Então foi sem querer que você transformou o pão em um caderno?
+
+Issei tentou rir. Não conseguiu esconder que estava preocupado. Sua mãe não insistiu; pediu apenas que lavasse as mãos antes de ajudar a arrumar a mesa.
+
+Mais tarde, no quarto, ele contou a Ddraig o que escrevera no caderno. O nome de Vali, o recuo, o rapaz no portão. Nenhum deles sabia por que o encontro terminara daquele jeito.
+
+**Ddraig:**
+
+*Não confunda uma decisão prudente com uma medida exata da força de alguém.*
+
+**Issei:**
+
+— Então não dá para dizer que ele é mais forte que o Vali?
+
+**Ddraig:**
+
+*Você pode dizer que Vali escolheu ir embora. Isso nós vimos.*
+
+Issei acrescentou uma linha embaixo da anotação: «Vali recuou; motivo não confirmado». Deixou o resto da página em branco.
+
+
+### O caminho até o trem
+
+Quando o sol começou a baixar, Vali e Bikou voltaram em direção à estação. O mesmo trajeto que parecera longo na chegada passou depressa. Vali não falou de uma revanche imediata. Olhava a cidade como quem reconhece que uma resposta pode estar diante dos olhos sem se revelar.
+
+Bikou comprou outra porção de amendoins numa banca. Entregou metade a Vali, que recusou.
+
+**Bikou:**
+
+— Você veio atrás de dragões e encontrou um rapaz que não quis conversar. Bela tarde.
+
+**Vali:**
+
+— Eu vim atrás de uma sensação que Albion não conhecia.
+
+**Bikou:**
+
+— E continua sem conhecer.
+
+**Vali:**
+
+— Sim.
+
+Bikou mastigou devagar.
+
+**Bikou:**
+
+— Então foi uma viagem perdida?
+
+Vali observou um grupo de estudantes atravessar a rua para pegar o último trem da tarde. Pareciam apenas preocupados com horários e deveres. Ele não estava acostumado a olhar para estudantes sem imaginar que poder escondiam.
+
+**Vali:**
+
+— Não. Descobri que existem perguntas para as quais eu não consigo exigir resposta.
+
+Bikou o encarou. Quase fez outra piada, mas percebeu que Vali falava sério.
+
+No vagão, Vali escolheu a janela outra vez. Albion permaneceu quieto. O silêncio do dragão não parecia derrota; parecia uma mente antiga reorganizando certezas que nunca tinha precisado examinar.
+
+### O que Ddraig se recusou a nomear
+
+Naquela noite, Issei voltou a perguntar se o rapaz do portão podia ser um dos dragões percebidos anteriormente. O quarto estava escuro. Sobre a mesa, o caderno de matemática ainda tinha a página aberta.
+
+**Issei:**
+
+— Você disse que existiam dois dragões que não conhecia. E mais dois sinais. Ele estava no meio de tudo isso?
+
+**Ddraig:**
+
+*Você está somando coisas diferentes, parceiro.*
+
+**Issei:**
+
+— Mas estavam todos perto da mesma casa.
+
+**Ddraig:**
+
+*Perto não significa igual. Eu reconheci duas presenças como dracônicas. As outras duas não consegui classificar. O homem no portão é outra observação. Não tenho como ligar tudo com certeza.*
+
+Issei se sentou na cama. Era uma resposta frustrante, mas ao menos não fingia resolver a pergunta.
+
+**Issei:**
+
+— O Albion vai querer descobrir.
+
+**Ddraig:**
+
+*E você também.*
+
+**Issei:**
+
+— Quero. Só não vou seguir ninguém de novo.
+
+Houve um silêncio.
+
+**Ddraig:**
+
+*Isso já é alguma coisa.*
+
+Issei riscou uma seta que havia desenhado ligando todos os sinais ao portão. Substituiu-a por pontos de interrogação. Não parecia tão bonito quanto antes. Era mais correto.
+
+No lado de fora, Kuoh continuava silenciosa. Nenhum dos dois dragões sabia dizer quem eram aquelas presenças. Por uma noite, aceitar não saber era a única decisão responsável que podiam tomar.
+
+
+### O que Bikou resolveu guardar
+
+Antes de deixar Kuoh, Bikou encontrou um banco vazio na plataforma e se sentou. Vali permaneceu alguns passos adiante, olhando o painel de horários. O companheiro ainda tentava encaixar a cena do portão em alguma história conhecida.
+
+**Bikou:**
+
+— Eu ia contar para todo mundo que você fez uma viagem e voltou sem lutar.
+
+Vali virou o rosto.
+
+**Vali:**
+
+— Pode contar.
+
+Bikou não esperava aquela resposta. Mexeu no pacote de amendoins, procurando o último.
+
+**Bikou:**
+
+— Mas acho que não vou. Eles vão transformar isso numa história que não aconteceu.
+
+**Vali:**
+
+— Que história?
+
+**Bikou:**
+
+— A de que você foi derrotado. Ou a de que encontrou um inimigo. Nenhuma das duas é verdade.
+
+Vali considerou por um instante. Não havia tomado um golpe, não fizera um desafio e não recebera uma ameaça. Mesmo assim, saía da cidade sabendo menos sobre a própria medida de força do que quando chegara.
+
+**Vali:**
+
+— Então diga que eu encontrei uma pergunta.
+
+**Bikou:**
+
+— Isso parece ainda mais ridículo.
+
+**Vali:**
+
+— Melhor que inventar uma luta.
+
+O trem chegou com um aviso alto. Bikou se levantou e seguiu Vali. Guardaria a história, pelo menos por enquanto, como uma visita interrompida, não como prova de qualquer ranking de poder.
+
+Quando as portas se fecharam, Vali ficou olhando a plataforma vazia pelo vidro. Não havia conquistado nada, e era a primeira vez em muito tempo que isso não lhe parecia um desperdício. A resposta que procurava continuava em Kuoh, mas a cidade não lhe devia uma explicação.
+
+
 <!-- fim do capítulo 16 -->
 
 ## Capítulo 17 — O quadro na parede
@@ -8852,6 +9349,251 @@ A Rias suspirou e passou a mão no cabelo da Asia.
 E a Rias foi apagar a luz, pensando no convite, e ninguém na sala ligou uma coisa à outra.
 
 O quadro ficou na parede, no escuro, com o barbante vermelho e a moeda no meio.
+
+### Barbante não é prova
+
+Rias pediu que Issei prendesse uma folha nova ao quadro, sem conectá-la às outras. Nela escreveu três palavras: «Visto», «Ouvido» e «Suposto».
+
+**Rias:**
+
+— Precisamos saber qual dessas palavras descreve cada papel.
+
+Xenovia olhou a parede coberta de barbante.
+
+**Xenovia:**
+
+— Se tirarmos tudo que é suposição, vai sobrar pouco.
+
+**Akeno:**
+
+— É melhor sobrar pouco do que fingirmos que sabemos mais.
+
+Kiba soltou a linha que ligava o nome de Erika ao corte do armazém. Não negou o pensamento que tivera. Apenas deixou claro que o pensamento não identificava ninguém.
+
+**Kiba:**
+
+— O treino me fez lembrar dela. Não a vi no porto.
+
+Koneko afastou outra linha, aquela que parecia ligar diretamente as sombras de Jin-Woo à origem dos sinais dracônicos.
+
+**Koneko:**
+
+— Eu senti presenças. Não sei o que são.
+
+Gasper ergueu a cabeça do cobertor. A própria experiência com o borrão cabia naquela distinção: vira uma forma, sofrera uma intervenção, mas ainda não conseguia explicar nenhuma das duas.
+
+**Gasper:**
+
+— P-posso escrever que alguém mexeu no meu computador?
+
+**Rias:**
+
+— Pode. É o que você presenciou.
+
+Quando terminaram, o quadro parecia menos imponente. Também parecia mais honesto. As linhas que restavam indicavam acontecimentos compartilhados, não explicações prontas.
+
+### A decisão de Asia
+
+Asia aguardou que os outros terminassem de falar. Na sexta anterior, contara a Rias sobre Ellie. Agora se aproximou do quadro e ficou olhando a palavra «criança», escrita numa anotação antiga.
+
+**Asia:**
+
+— A Ellie não precisa entrar aí.
+
+Rias voltou a cabeça.
+
+**Rias:**
+
+— Eu concordo.
+
+**Asia:**
+
+— Eu gosto de conversar com ela. Não sei de onde é a família dela. Mas não quero que meu encontro com ela vire uma pista sobre outras pessoas.
+
+Issei abriu a boca, como se fosse sugerir que alguém poderia reconhecer a menina. Fechou antes de falar. Lembrou da conversa em casa e de como Asia não queria que uma amizade fosse tratada como interrogatório.
+
+Rias tirou o papel com o nome de Ellie de uma pilha que ainda não havia sido presa.
+
+**Rias:**
+
+— Então fica fora do quadro. Se alguma coisa importante acontecer, você pode contar. Mas não vamos transformar sua amiga em objeto da nossa investigação.
+
+Asia assentiu. O alívio veio rápido, sem precisar que ela explicasse mais.
+
+### O convite escrito
+
+Quando decidiram convidar um representante dos transferidos, Rias pegou uma folha limpa e escreveu a primeira versão do bilhete. Leu em voz alta.
+
+**Rias:**
+
+— «Gostaríamos de conversar sobre alguns acontecimentos recentes em Kuoh».
+
+Akeno ergueu uma sobrancelha.
+
+**Akeno:**
+
+— Parece uma convocação.
+
+Kiba concordou.
+
+**Kiba:**
+
+— Se queremos começar como colegas de escola, é melhor convidar como colegas.
+
+Rias amassou o papel e tentou outra vez. Desta vez agradeceu a atenção que os transferidos davam à rotina escolar e sugeriu um chá na sala do clube. Não exigiu que revelassem a origem, a formação ou os segredos do grupo.
+
+**Rias:**
+
+— Quarta-feira, às cinco. Assim não atrapalhamos as aulas.
+
+**Akeno:**
+
+— E eu preparo o chá que prometi.
+
+A palavra «prometi» fez Issei rir. Não tinha havido promessa formal; havia a decisão de receber alguém com educação. Akeno considerava isso suficiente.
+
+Koneko observou que uma pergunta honesta ainda podia receber um não. Rias concordou.
+
+**Rias:**
+
+— Se eles não vierem, vamos aceitar a resposta. Nosso convite não pode ser uma ordem disfarçada.
+
+Por um momento, todos ficaram olhando para a carta. A parede continuava cheia de mistérios, mas a próxima decisão cabia num envelope pequeno.
+
+### Um quadro para lembrar limites
+
+Antes de ir embora, Issei ficou sozinho diante do quadro. Havia passado semanas contando passos, anotando portas e tentando adivinhar a história de gente que não conhecia.
+
+Agora o barbante vermelho terminava em perguntas. Algumas nunca teriam resposta. Outras dependeriam de confiança, não de uma investigação mais longa.
+
+Ele pensou no Ghost, em Gasper, em Koneko e na maneira como Rias insistira para que ninguém fosse seguido outra vez. O caderno de matemática ainda guardava números que não fechavam. Pela primeira vez, isso não parecia um fracasso.
+
+Rias apagou a luz e chamou Issei da porta.
+
+**Rias:**
+
+— Vamos. Amanhã ainda temos aula.
+
+Issei guardou a caneta. O quadro ficou no escuro. Os nomes e os objetos continuavam ali, mas não eram mais uma lista de pessoas que precisavam ser desmascaradas. Eram lembretes de como perguntar sem tomar para si o direito à resposta.
+
+
+### As perguntas que cabiam no envelope
+
+Quando Rias terminou a segunda versão do convite, pediu que Akeno o lesse sem pensar nos segredos dos transferidos. Queria saber se soava como um convite verdadeiro para alguém que acabara de chegar à cidade.
+
+**Akeno:**
+
+— Está melhor. Mas você ainda escreveu «esclarecer a situação».
+
+**Rias:**
+
+— Isso parece uma convocação?
+
+**Akeno:**
+
+— Um pouco. Pense em como gostaria de ser recebida se estivesse numa escola onde ninguém conhecesse sua família.
+
+Rias retirou a expressão. Escreveu que o clube gostaria de conhecer o representante dos alunos novos e conversar sobre a convivência em Kuoh. Uma pergunta importante poderia ser feita durante o encontro, mas não precisava dominar o papel inteiro.
+
+Kiba leu a carta depois.
+
+**Kiba:**
+
+— Se ele aceitar, precisamos estar preparados para escutar a resposta. Inclusive se disser que não pode explicar alguma coisa.
+
+**Rias:**
+
+— Eu sei.
+
+**Xenovia:**
+
+— E se não explicar nada?
+
+**Rias:**
+
+— Então pelo menos teremos conversado sem perseguir ninguém.
+
+Issei lembrou da visita a Dante e da facilidade com que um contrato aparentemente simples havia virado uma investigação. Não queria repetir isso com uma xícara de chá.
+
+**Issei:**
+
+— A gente não vai esconder o quadro e depois fingir que nunca teve dúvida, né?
+
+**Rias:**
+
+— Não precisamos mentir. Só não precisamos jogar todas as nossas suspeitas sobre a mesa antes de dizer boa tarde.
+
+Akeno concordou. Uma conversa podia ser franca sem ser agressiva. O convite ficou sobre a mesa até a tinta secar, e depois Rias o colocou em um envelope simples.
+
+### Gasper e a palavra certa
+
+Gasper olhou para o quadro mais uma vez antes de Akeno recolher as canecas. A própria anotação estava perto da margem, longe da moeda e das armas.
+
+**Gasper:**
+
+— Buchou... quando ele vier, vocês vão perguntar do computador?
+
+Rias se aproximou sem tocar na folha dele.
+
+**Rias:**
+
+— Posso perguntar se há alguém responsável pela segurança digital. Mas não vou obrigar você a reviver a experiência para conseguir uma resposta.
+
+Gasper segurou a ponta do cobertor.
+
+**Gasper:**
+
+— Eu ainda não sei se quero falar com a pessoa que fez aquilo.
+
+**Rias:**
+
+— Não precisa decidir hoje.
+
+Ele assentiu. Akeno ofereceu mais chá; desta vez Gasper aceitou. Era um gesto pequeno, mas feito diante dos outros sem precisar se esconder inteiramente.
+
+Do outro lado da sala, Issei observou a cena. Durante semanas, pensara que coragem era sair para procurar uma resposta antes de todo mundo. Agora via que também podia ser abrir a porta por alguns minutos e dizer que ainda não estava pronto.
+
+
+### O dia seguinte começa agora
+
+Rias guardou o envelope numa pasta de documentos escolares. Só poderia entregá-lo na segunda-feira, quando a secretaria estivesse aberta. O resto do clube começava a se dispersar.
+
+Akeno fechou a caixa dos alfinetes. Kiba recolheu os pedaços de barbante que haviam tirado do quadro. Xenovia examinou a sala, como se procurasse uma última objeção à decisão.
+
+**Xenovia:**
+
+— Parece pouco, depois de tanta coisa.
+
+**Rias:**
+
+— É pouco. Mas é algo que podemos fazer sem colocar ninguém contra a parede.
+
+Issei perguntou se devia entregar o envelope em mãos. Rias negou.
+
+**Rias:**
+
+— Pela secretaria. Assim ele chega à pessoa responsável sem parecer que estamos cercando a casa de novo.
+
+Koneko aprovou com um aceno. Sua própria tentativa de conseguir respostas sozinha ainda era recente demais para que a esquecesse.
+
+**Koneko:**
+
+— E se ele não responder até quarta?
+
+**Rias:**
+
+— Nós esperamos. Não vamos trocar a palavra convite por cobrança só porque estamos ansiosos.
+
+Asia olhou o envelope, depois o papel em branco que ficara sobre a mesa. Pegou a folha e escreveu uma pequena lista de coisas para a próxima reunião: chá, xícaras, lugares para todos. Acrescentou uma última palavra no canto: «escutar».
+
+Akeno leu e sorriu.
+
+**Akeno:**
+
+— Acho que essa é a parte mais importante.
+
+A sala foi ficando vazia. Quando Rias apagou a luz, o envelope ficou guardado, e o quadro permaneceu na parede. Nenhum dos dois oferecia uma resposta pronta. Juntos, eram uma maneira de lembrar por que a próxima pergunta precisava ser diferente das anteriores.
+
 
 <!-- fim do capítulo 17 -->
 
