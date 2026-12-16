@@ -4931,6 +4931,88 @@ O Issei engoliu seco.
 
 Ele virou e foi embora, andando devagar, assobiando, com as mãos no bolso.
 
+### O convite que ainda faltava
+
+Naquele mesmo fim de tarde, antes de deixar o laboratório, Rias encontrou uma mensagem de Sona em seu telefone. Não era uma ordem, nem uma cobrança. Sona queria saber se Rias concordava com a proposta de chamar o responsável pelos intercambistas para uma conversa oficial.
+
+Rias leu duas vezes. Azazel havia saído havia pouco da casa dos recém-chegados, e ela ainda tentava compreender a expressão que ele fizera ao voltar. O professor parecera impressionado. Mais do que impressionado: satisfeito por ter encontrado algo que não sabia nomear.
+
+Issei estava sentado perto da bancada, olhando os próprios dedos.
+
+**Rias:**
+
+— A Sona quer conversar com o responsável por eles.
+
+**Issei:**
+
+— O senhor do chá?
+
+**Rias:**
+
+— Provavelmente.
+
+**Issei:**
+
+— O Azazel-sensei falou que ele parecia tranquilo.
+
+Rias guardou o telefone.
+
+**Rias:**
+
+— Ele disse que o homem não tinha medo. Não é a mesma coisa.
+
+Issei pensou um pouco.
+
+**Issei:**
+
+— Eu também não tenho medo do Kiba. Mas quando ele fica sério eu sei que é melhor prestar atenção.
+
+Rias olhou para ele. A comparação era simples e surpreendentemente adequada.
+
+**Rias:**
+
+— Você está tentando me fazer rir?
+
+**Issei:**
+
+— Não. Quer dizer, se funcionar, eu aceito.
+
+Ela soltou uma risada curta. Depois voltou a olhar a mensagem.
+
+**Rias:**
+
+— Eu fui até a casa deles esperando que alguma coisa finalmente explicasse o que vi. Agora o Azazel também não sabe explicar.
+
+**Issei:**
+
+— Mas ele foi até lá. Conversou com alguém.
+
+**Rias:**
+
+— E voltou com mais perguntas.
+
+**Issei:**
+
+— Talvez seja assim que a gente começa.
+
+Rias escreveu para Sona que concordava com um convite sem acusações e gostaria de participar da conversa. Não decidiu quem eram os recém-chegados. Não decidiu confiar neles. Apenas escolheu uma maneira de fazer a pergunta.
+
+**Rias:**
+
+— Vou falar com ela amanhã.
+
+**Issei:**
+
+— E comigo?
+
+Rias guardou o telefone e apoiou a mão no caderno dele.
+
+**Rias:**
+
+— Você vai terminar seus exercícios de matemática antes de tentar resolver o mistério do universo.
+
+Issei fez uma careta. Pela primeira vez em vários dias, ela pareceu satisfeita com alguma coisa que podia realmente controlar.
+
 ### Na ponte
 
 Na Infinity, o Price contou tudo para o Slayer.
@@ -5126,6 +5208,98 @@ A Saber demorou um segundo para responder. Um segundo só.
 E sorriu, como quem acabou de contar uma piada, e foi embora.
 
 A Xenovia ficou parada no armário, segurando a espada de bambu, sem saber se tinha entendido aquilo como piada ou não.
+
+### Uma conversa sem espadas
+
+Na saída do ginásio, Kiba encontrou Erika perto dos armários. Ela havia voltado para buscar uma garrafa de água. Shirou estava alguns passos adiante, conversando com um colega sobre o horário das aulas.
+
+Erika abriu um sorriso ao vê-lo.
+
+**Erika:**
+
+— Ei. Gostei do treino.
+
+**Kiba:**
+
+— Eu também.
+
+O silêncio que veio em seguida não era exatamente constrangedor. Era apenas a primeira vez em que os dois estavam perto sem um professor anunciando o próximo exercício.
+
+Erika apoiou a garrafa na bancada.
+
+**Erika:**
+
+— O que eu disse no final... sobre fazer de verdade. Soou esquisito?
+
+Kiba pensou na pergunta. Poderia dizer que não, ser educado e encerrar a conversa. Mas havia passado os últimos dias tentando entender quando a educação começava a se parecer com uma forma de esconder alguma coisa.
+
+**Kiba:**
+
+— Soou como se você quisesse provar alguma coisa.
+
+Erika deixou o sorriso diminuir.
+
+**Erika:**
+
+— Não era isso.
+
+**Kiba:**
+
+— Então o que era?
+
+Ela demorou um instante.
+
+**Erika:**
+
+— Faz tempo que eu não encontro alguém com quem um treino parece uma conversa. Eu gostei. Acabei falando de um jeito errado.
+
+Kiba assentiu. A explicação não respondia às perguntas sobre a velocidade dela, mas respondia a uma pergunta mais simples e talvez mais importante.
+
+**Kiba:**
+
+— Eu também gostei. Só prefiro que a gente continue com bambu. É uma escola.
+
+**Erika:**
+
+— Justo.
+
+Shirou olhou de longe, percebeu que os dois não estavam discutindo e continuou sua conversa.
+
+**Erika:**
+
+— Você participa de algum clube?
+
+**Kiba:**
+
+— Participo.
+
+**Erika:**
+
+— De kendô?
+
+**Kiba:**
+
+— Não. De pesquisa.
+
+Ela ergueu as sobrancelhas.
+
+**Erika:**
+
+— Isso eu não esperava.
+
+Kiba sorriu.
+
+**Kiba:**
+
+— Nem todo mundo é exatamente o que parece.
+
+A frase saiu antes que ele pensasse. Erika pareceu perceber o duplo sentido, mas teve a delicadeza de não perguntar.
+
+**Erika:**
+
+— Verdade.
+
+Ficaram um instante olhando os estudantes saírem do ginásio. Quando se despediram, não combinaram outro duelo. Era cedo para isso. Mas tinham conseguido conversar cinco minutos sem que nenhum dos dois precisasse esconder uma espada atrás das costas.
 
 ### No clube
 
@@ -5451,6 +5625,66 @@ A Koneko tirou a bala de morango do bolso, desembrulhou, pôs na boca.
 **Koneko:**
 
 — Tá.
+
+### O que Koneko não contou
+
+A caminho do clube, Koneko parou diante da porta e escutou as vozes lá dentro. Rias perguntava a Akeno se havia encontrado alguma explicação para as imagens que vira. Akeno respondeu que não. Depois mudou de assunto e ofereceu mais chá.
+
+Koneko ficou com a mão na maçaneta.
+
+Tinha decidido não contar sobre Jin-Woo porque Rias parecia cansada. Mas, no corredor, enquanto Issei anotava sua história, percebera outra coisa: ela também estava com medo. Não sabia se do homem que passara por ela, das sombras que o seguiam ou da possibilidade de dizer em voz alta o que havia sentido.
+
+Issei apareceu ao lado dela.
+
+**Issei:**
+
+— Você ainda quer guardar aquilo?
+
+Koneko olhou para a porta.
+
+**Koneko:**
+
+— Quero pensar antes de falar.
+
+**Issei:**
+
+— Eu entendo.
+
+Ela ergueu os olhos. Issei parecia prestes a acrescentar alguma coisa e desistiu.
+
+**Koneko:**
+
+— Você contou sobre os dragões?
+
+**Issei:**
+
+— Contei. Mas só a parte que o Ddraig sabe. Não fiquei inventando o resto.
+
+Koneko ficou em silêncio. Era uma resposta diferente da que esperava.
+
+**Koneko:**
+
+— A Buchou ficou brava?
+
+**Issei:**
+
+— Não. Fez perguntas.
+
+Koneko segurou a maçaneta.
+
+**Koneko:**
+
+— Eu não sei responder todas.
+
+**Issei:**
+
+— Acho que ninguém sabe.
+
+Quando entraram, Rias levantou os olhos do caderno vermelho. Perguntou se eles tinham tido um bom dia. Koneko respondeu que sim. Não era toda a verdade, mas tampouco era uma mentira. Havia tido aulas, encontrado colegas e aprendido que uma sombra podia carregar um silêncio enorme.
+
+Naquela noite, colocou o pacote de balas na mesa do quarto e separou uma folha em branco. Escreveu duas frases: “Eu senti alguma coisa”. “Eu não sei o que era”.
+
+Ficou olhando as palavras até perceber que elas podiam existir juntas. Talvez fosse esse o começo da conversa que precisava ter.
 
 ### O exército quieto
 
