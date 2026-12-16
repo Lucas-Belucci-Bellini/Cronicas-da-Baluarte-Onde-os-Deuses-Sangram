@@ -3794,3 +3794,7 @@ Nova seção O que fica de fora, antes de A luz. Desenvolve a perspectiva domés
 
 ### Passagem 6 — capítulos 3–4 (#187)
 Cap. 3: complemento sobre comunidade, 2950→3040 palavras estimadas (15,2 min). Cap. 4: novas seções Depois do jantar, Uma manhã comum e Antes de voltar à janela; desenvolvem escuta, privacidade, amizade e confiança entre Issei, Asia, Kiba, Rias, Akeno e Koneko. 1865→2720 palavras (13,6 min), ainda abaixo da meta. Commit 3995229e6b7317e181adbdd8a863609a4c684200. Preservados 90 títulos; revisão integral, cronologia e contagem limpa pendentes. Diagramas inalterados. Próximo: completar cap. 4 e desenvolver cap. 5.
+
+
+### Passagem 7 — capítulos 4–5 (#187)
+Cap. 4: A mesa do clube, distinção entre observação e suposição, 2720→2971 palavras preliminares (14,86 min). Cap. 5: Uma tarde sem títulos e O dia que Ellie queria contar, desenvolvendo convivência de Kezess e Price, autonomia de Ellie e escuta de Alice; 2269→2941 palavras (14,71 min). Ambos ainda ligeiramente abaixo da meta. Commit b9422e47e3b3d4264c6b2b5b8d7fb4b24cd71ae1. 90 títulos preservados. Revisar contradição térreo/andar superior da cozinha e contagem do elenco antes da validação; diagramas inalterados. Próximo: consolidar capítulos 4–5 e avançar ao 6.
