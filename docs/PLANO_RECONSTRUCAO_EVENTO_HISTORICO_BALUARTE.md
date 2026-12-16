@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 13.4
+## 13. Diagrama mestre cumulativo da Baluarte — versão 13.6
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1029,6 +1029,12 @@ flowchart TD
  B --- X4217[Ilha X-42: base reivindicada cap 42; reconhecimento pendente]
  X4217 --- PX17[Portal dimensional em preparação]
  PX17 --- P70417
+ B --- GE20[Mundo God Eater: contato pela Infinity, arco 20 caps 1-4]
+ GE20 --> FE20[Sede do Extremo Oriente da Fenrir: instalacao externa]
+ FE20 --> CIV20[Setor civil e patio: invasao de Aragami caps 2-4]
+ B --- INF20[UNSC Infinity: vigilancia orbital e capsulas de insercao caps 1-4]
+ INF20 --> LAB20[Laboratorio Infinity: visita de Sakaki e pesquisa Oracle-Argent cap 8]
+ LAB20 --> MOD20[Modulo de Interface Argent: projeto simulado cap 9, sem aplicacao]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1061,7 +1067,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 12.7
+## 14. Diagrama de comando das equipes — versão 12.9
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1818,6 +1824,18 @@ flowchart TD
  PES417 --- MI16
  NAT17 --- ETICA17[Divergência ética sobre proteção imediata cap 41]
  B --- CMDAR17[Arca-7: comandante não identificado]
+ B --- FEN20[Fenrir: instituicao externa, cooperacao de campo cap 4]
+ FEN20 --> JOH20[Johannes von Schicksal: diretor]
+ FEN20 --> SAK20[Paylor Sakaki: pesquisador]
+ FEN20 --> TSU20[Tsubaki Amamiya: capita e autoridade sobre recruta]
+ FEN20 --> HIB20[Hibari Takeda: comunicacoes]
+ FEN20 --> LEN20[Lenka Utsugi: recruta Novo Tipo]
+ FEN20 --> LIND20[Lindow, Soma e Sakura: combatentes, chefias pendentes]
+ B --- DESC20[Slayer coordena descida da Infinity; apoio a Lenka caps 2-4]
+ DESC20 --- ROK20[Rokuro, Dante, Vergil, Kratos, Chief, Anos, Gilgamesh, Cooper, Optimus, Bumblebee convocados]
+ FEN20 --- NOV20[Equipe November: recebe Sakaki na Infinity caps 8-9; colaboracao]
+ FEN20 --- TSB20[Johannes encaminha visitantes a Tsubaki cap 7; autoridade local]
+ DESC20 --- PER20[Optimus, Bumblebee e BT: perimetro temporario cap 7]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2663,3 +2681,23 @@ Final cap. 65, caps. 66–69 e parte 70. Kamui relata origem Basara das pernas d
 
 ### Arco 19 — passagens finais 16–17 (2701–3016/3016)
 Final cap.70 e caps.71–79. Arima declara aliança; Seigen, Subaru e Ryogo testemunham trajetória das Estrelas Gêmeas. Shimon e Mayura revelam relacionamento. PAPA fundada cap.75 por Rokuro e Benio; Shimon, Mayura e Kamui incorporados cap.78; liderança formal não especificada. OSCAR reúne Ultramarines, Dark Angels, Grey Knights e Adeptus Custodes; liderança pendente. Residência no Setor Residencial de Elite perto da Base Nexus, conexão Nexo-Terra Oca, arquitetura japonesa e tecnologia residencial. Setor Alpha abriga banquete. Cap.77 origem de Rokuro apresentada em diálogo ambíguo (Abe no Seimei/Cataclismo). Cap.78 novos trajes preto/vermelho e preto/lilás: conferir issue #183 sem presumir novas referências. Cap.79 anuncia God Eater. Divergências: 15 equipes declaradas versus 16 designações ALFA–PAPA; LIMA associada a Anos versus Price/Soap/Ghost anteriormente; Infinity 5,69 e 5,6 km. Mestre 15.22: Terra Oca, Nexus, Setor Alpha, residência, portal, Infinity e God Eater; comando 15.15: PAPA cinco integrantes e OSCAR, preservar demais associações com divergências explícitas. Evento: celebração, arquitetura residencial, aliança e fundação PAPA. 58 referências preservadas. Arco 19 concluído 3016/3016, 19/25 arcos (76%). Diagramas visuais e upload pendentes. Originais preservados nesta atualização.
+
+
+## Continuação da análise — arcos 20–25 (16/12/2026)
+
+Base sincronizada com main no merge `92073a5` da PR #184; nova branch `codex/analise-arcos-20-25`. O diário registra 19/25 arcos concluídos. Há diferença entre versões **propostas no diário** (mestre 15.22/comando 15.15) e versões **efetivamente desenhadas antes desta passagem** (13.4/12.7). Conservar propostas como pendência de integração; a passagem abaixo eleva o desenho existente a 13.5/12.8. 58 referências visuais relatadas pelo autor continuam com arquivos de imagem a localizar. Originais preservados.
+
+### Arco 20 — passagem 1 (linhas 1–180/2045)
+
+Caps 1–4 e começo do 5. A **Sede do Extremo Oriente da Fenrir** possui setor civil, pátio, hangar, câmara de indução e comunicações. Johannes von Schicksal é diretor; Paylor Sakaki conduz teste de Fator P73 e Células Oracle; Tsubaki Amamiya (chamada capitã por Hibari no cap 3) exerce autoridade sobre Lenka, recém-recrutado Novo Tipo. Hibari opera comunicações. Lindow, Soma e Sakura intervêm na defesa; vínculo exato com Unidade 1 e chefias individuais ainda pendentes. Lenka desobedece por urgência civil, resiste mas precisa de treinamento; Soma critica imprudência, Lindow combina humor e iniciativa, Sakura oferece suporte, Tsubaki tenta protegê-lo. Essas são funções Fenrir, sem adesão à Baluarte confirmada.
+
+A **UNSC Infinity** observa teste por sinais obtidos indevidamente (cap 1); o método é descrito como hackeamento, não tratado de compartilhamento. Slayer convoca companheiros pelo nome e dirige descida de cápsulas nos caps 2–4. Dante mantém humor, Kratos intensidade, Vergil reserva, Gilgamesh superioridade, Optimus postura moral; Chief, Cooper/BT e Bumblebee participam. Slayer fala em frases longas de motivação e ordens, depois sarcasmo com os God Eaters. Cooperação de combate de Lindow/Soma/Sakura não constitui incorporação institucional. A God Arc, pulseira e Células Oracle são tecnologia biológica da Fenrir; cápsulas e Infinity são Baluarte/UNSC. Quantidade de cápsulas ou pessoal desta operação não mede frota total.
+
+**A20-01:** cap 2 diz Lenka único Novo Tipo ali; sua raridade local não autoriza conclusão mundial. **A20-02:** cap 4 enumera cinco cápsulas adicionais, mas agrupa Chief/Cooper e Optimus/Bumblebee em itens conjuntos; contagem de ocupantes por cápsula incerta. **A20-03:** haver cientista Sakaki conduzindo indução não equivale a consentimento esclarecido; registrar consequência psicológica de Lenka e conflito de autoridade. **Evento histórico:** percurso de instituições externas e ciência fictícia, memória civil e presença de vozes próprias Fenrir. Diagramas desenhados 13.5/12.8; propostas posteriores 15.22/15.15 ainda a reconciliar. Progresso: 19/25 arcos completos, arco 20 180/2045. **Retomada exata: arco 20, linha 181.**
+
+
+### Arco 20 — passagem 2 (linhas 181–360/2045)
+
+Caps 5–9 (parcial). Slayer instrui Lenka a manejar a God Arc e fala com humor seco, depois orienta proteção dos civis mesmo diante da escala da Infinity. **Infinity** aproxima-se da Sede do Extremo Oriente; o texto diz “quase 6 km”, estimativa que não resolve 5,6/5,69 km. Johannes interpreta chegada como ameaça à autoridade; Sakaki como oportunidade científica. Fenrir conserva direção local: Johannes manda avaliar danos e remete visitantes à capitã Tsubaki (cap 7). Slayer determina perímetro temporário a Optimus, Bumblebee e BT, sujeito a varredura e retorno à nave, sem indicação de ocupação permanente. Lenka ampara Hibari; o desmaio dela dá contraste humano ao poder percebido, sem retirar competência profissional prévia.
+
+Sakaki recebe autorização de Slayer para visitar laboratório da Infinity; **NOVEMBER** o conduz e um engenheiro da equipe participa do desenho do Módulo de Interface Argent. Tecnologia de interface Oracle-Argent é **projeto/simulação no cap 9**, aplicação a Lenka planejada, não tratamento consumado. A fala do técnico sobre a natureza da Energia Argent é caracterização e afirmação de personagem, não prova científica independente. **A20-04:** “Sede Leste” no cap 9 parece denominação abreviada da Sede do Extremo Oriente, identidade geográfica não demonstrada explicitamente. **A20-05:** dispositivo proposto promete ligação neural indolor e estabilidade por simulações; resultados clínicos ainda não verificados. **Evento:** laboratório histórico de tecnologias fictícias, diferenciar protótipo de uso real; mostrar as reações distintas de Johannes, Sakaki, Tsubaki, Hibari e Lenka. Diagramas desenhados 13.6/12.9. Progresso arco 20: 360/2045; 19/25 completos. **Retomada exata: arco 20, linha 361.**
