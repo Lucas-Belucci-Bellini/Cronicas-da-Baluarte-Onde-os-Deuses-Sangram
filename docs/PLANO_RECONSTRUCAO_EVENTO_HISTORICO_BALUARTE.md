@@ -3790,3 +3790,7 @@ Capítulo 2: seção nova A carteira vazia, antes de A sacada. Arthur experiment
 
 ### Passagem 5 — expansão do capítulo 3 (#187)
 Nova seção O que fica de fora, antes de A luz. Desenvolve a perspectiva doméstica de Rias, a possibilidade de saudade dos recém-chegados e a confiança com Akeno sem antecipar a revelação final. Contagem preliminar 2356→2950 palavras, 11,78→14,75 minutos; ainda abaixo do mínimo. Commit ced080565a3bea70cfb4b0e79be454d8df8204d2. Preservados os 90 títulos. Revisar cronologia da semana e coerência com capítulo 4 antes de validar. Diagramas não alterados. Próximo: completar capítulo 3 e desenvolver capítulo 4.
+
+
+### Passagem 6 — capítulos 3–4 (#187)
+Cap. 3: complemento sobre comunidade, 2950→3040 palavras estimadas (15,2 min). Cap. 4: novas seções Depois do jantar, Uma manhã comum e Antes de voltar à janela; desenvolvem escuta, privacidade, amizade e confiança entre Issei, Asia, Kiba, Rias, Akeno e Koneko. 1865→2720 palavras (13,6 min), ainda abaixo da meta. Commit 3995229e6b7317e181adbdd8a863609a4c684200. Preservados 90 títulos; revisão integral, cronologia e contagem limpa pendentes. Diagramas inalterados. Próximo: completar cap. 4 e desenvolver cap. 5.
