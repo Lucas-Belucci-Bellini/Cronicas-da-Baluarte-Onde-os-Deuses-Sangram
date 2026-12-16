@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 14.9
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.0
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1073,6 +1073,8 @@ flowchart TD
  MATO21 --> ARQB21[Arquivos Baluarte citados por Yakumo e Ren; autenticidade pendente]
  MATO21 --> AZ21[Residencia Azuma e ilha vulcanica: Banquete anunciado caps 29-35]
  AZ21 --> SKY21[Forma Skyward de Yuuki em combate caps 31-35]
+ QGC21 --> ENF21[Enfermaria Baluarte: Himari tratada cap 38]
+ QGC21 --> PAT21[Patio de treinamento: encontro Aoba-Tenka e Yuuki-Slayer caps 39-43]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1105,7 +1107,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.2
+## 14. Diagrama de comando das equipes — versão 14.3
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -1933,6 +1935,10 @@ flowchart TD
  MATOORG21 --> YAC21[Yachiho Azuma: vice-chefe da 6a cap 30]
  CAP21 --- FUB21[Fubuki: chefe da familia Azuma; mae de Himari]
  HIM21 --- YUUK21[Vinculo de combate Skyward; autonomia de Yuuki em disputa]
+ MATOORG21 --> KUU21[Kuusetsu: Deusa do Trovao; observa com Dante cap 40, filiação pendente]
+ HIM21 --- TRAT21[Tratamento por Slayer e Annette cap 38; consentimento não narrado]
+ MATOORG21 --- AOB21[Aoba Wakura: irma de Yuuki; contesta treino]
+ TE21 --- ESP21[Tenka se declara futura esposa cap 38; acordo com Yuuki pendente]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -2917,3 +2923,12 @@ Fubuki Azuma, chefe da família, anuncia Banquete Azuma em cinco dias e chega à
 **A21-24:** cap 31 inicia após fechamento de portal na ilha, embora cap 30 termine na porta da base; viagem e início do Banquete omitidos. **A21-25:** cap 29 e 30 repetem anúncio do Banquete, com mesma espera de cinco dias, sem indicar nova contagem. **A21-26:** descrições de “contrato/recompensa” vinculam Yuuki a contato coercitivo e disputa de posse; registrar como problema de autonomia e consentimento, sem reproduzir detalhes íntimos ou usar em evento. **A21-27:** Fubuki pressiona Himari pela linhagem e desempenho, mas não se conclui que toda família concorda.
 
 **Evento:** pavilhão de cultura e política Azuma pode mostrar genealogia, funções e rivalidades com curadoria crítica; preservar Yuuki como pessoa com escolha própria. Diagramas 14.9/14.2. Arco 21 1320/1929, 20/25 completos. **Retomada exata: linha 1321.**
+
+
+### Passagem 7 — linhas 1321–1560, fim cap 35 e capítulos 36–43 (parcial)
+
+Himari supera Fubuki no confronto, usa técnica combinada e depois fica inconsciente; Fubuki a ampara e permite cuidado Baluarte. Na enfermaria, Slayer diz que ele e Annette fizeram estabilização Argent; efeito imediato descrito, **consentimento de Himari não narrado**, evolução clínica pendente. Aoba Wakura, irmã de Yuuki, exige vê-lo e questiona tratamento; Tenka se apresenta como “futura esposa” sem compromisso recíproco em cena, não casamento. Dante usa humor ao assistir disputa Aoba/Tenka; Kyouka preocupa-se com repercussão. Kuusetsu, Deusa do Trovão, chega e conversa informalmente, escolhe observar por autopreservação: **não prova rendição formal, tratado ou ingresso Baluarte**. Yuuki sai do treino com Kratos e desafia Slayer; encontro na arena continua cap 43, resultado pendente.
+
+**A21-28:** cap 38 tratamento de Himari afirma transfusão e alteração celular, sem etapa de escolha dela; não transformar em prática médica real. **A21-29:** cap 43 volta a chamar Mira comandante da 2ª, reforçando A21-05 e contradizendo 4ª do cap 10. **A21-30:** cap 37 Slayer diz que “Baluarte assume” Himari, mas Fubuki autoriza cuidado; nenhuma transferência de filiação dela é documentada. **A21-31:** resposta de Kuusetsu a Dante usa linguagem de adesão por medo, mas não há ato institucional. **A21-32:** aparição de Yuuki após “um dia de treino” cap 41 e alterações físicas marcantes podem ser compressão fantástica, sem cronologia fisiológica confiável.
+
+**Vozes:** Himari reivindica valor dos vínculos fora da linhagem, Fubuki mistura dureza e cuidado, Aoba protege irmão, Kyouka desafia métodos, Dante suaviza tensão com humor, Kuusetsu calcula sobrevivência. **Evento:** história das unidades e da família Azuma sem validar posse de pessoas, pavilhão de artefatos/tecnologia fictícia com consentimento marcado, espaço de convivência Dante–Kuusetsu como exemplo de diálogo inesperado. Diagramas 15.0/14.3. Arco 21 1560/1929; 20/25 completos. **Retomada exata: linha 1561.**
