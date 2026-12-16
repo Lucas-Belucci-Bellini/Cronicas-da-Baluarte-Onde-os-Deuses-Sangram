@@ -285,7 +285,7 @@ Estado: arco 03 parcialmente revisado até linha 1080; próxima passagem linha 1
 
 Final do capítulo 19, capítulos 20–21 e parte do 22. O conflito familiar entre Saburo e Yorinobu revela divergências sobre poder e longevidade. Saburo passa de custodiado a convidado sob vigilância no Ninho do Fantasma. Rin e Archer estudam o Simulacro de Comando. Songbird (So Mi) contata V e solicita auxílio à presidente Myers da NUSA; V relata melhora do Relic, sem confirmação de cura definitiva. Para o evento, registrar possíveis relações diplomáticas com Arasaka e NUSA, sem presumir alianças permanentes; explorar autonomia, ética tecnológica e diferenças de personalidade. Próxima leitura: linha 1261.
 
-## 13. Diagrama mestre cumulativo da Baluarte — versão 15.7
+## 13. Diagrama mestre cumulativo da Baluarte — versão 15.8
 
 Mapa conceitual, não planta geográfica. Consolida a revisão editorial registrada dos arcos 01–10 e a continuação do arco 11, com cobertura exata no diário ao final. Arestas representam relações narrativas, não necessariamente hierarquia formal. Atualizar a cada passagem; manter fatos históricos separados de propostas e confirmar estado no arco 25.
 
@@ -1107,6 +1107,9 @@ flowchart TD
  JURA23 --- TEMP23[Tempest: intercambio aceito cap 8; alianca proposta cap 13]
  JURA23 --- LUB23[Lubelius: Hinata envia Litus investigar cap 16]
  JURA23 --> MAG23[MagLev para Tempest e estradas: propostas cap 17]
+ TEMP23 --> RACE23[Corrida Rokuro / cavaleiros em via protegida caps 18-19]
+ TEMP23 --- LUBTR23[Trégua com Lubelius apos crise dos Luminarios caps 26-28]
+ JURA23 --> FEST23[Festival de Fundacao e voo inaugural: planejados cap 29]
 ```
 
 Pendências: composição final das organizações, geografia atual, situação de Newton, V e demais personagens, relações políticas, infraestrutura dos arcos 04–25 e identificação do evento histórico. Somente este documento de planejamento foi alterado.
@@ -1139,7 +1142,7 @@ Final do capítulo 38, capítulos 39–41 e título do 42. Slayer redefine o obj
 
 Capítulos 42–44 e início do 45. Graal selado, Gilgamesh aceita aliança formalizada e recebe títulos de Guardião do Graal e Executor do Baluarte. Kirei sob custódia. Protocolo Graal ativo como sensor de anomalias, com integração UNSC e Arasaka; geração energética ainda não confirmada. Capítulo 44 deixa equipe mágica na dimensão do Graal, enquanto 45 situa Rin e integração do Cálice na Fortaleza: verificar transição. Para o evento, exposição histórica do Protocolo Graal e reconhecimento das equipes, sem presumir cargos futuros. Próxima linha 2521.
 
-## 14. Diagrama de comando das equipes — versão 14.10
+## 14. Diagrama de comando das equipes — versão 14.11
 
 Registro editorial de relações e responsabilidades históricas, não organograma operacional. Não confundir liderança de missão com cargo permanente; não inventar comandantes ausentes. Confirmar mudanças nos arcos seguintes. Fontes cumulativas: diários dos arcos 01–11 abaixo, com título e linha quando há numeração repetida. Identificadores preservam o histórico; mudanças de função não apagam relações anteriores.
 
@@ -2009,6 +2012,10 @@ flowchart TD
  RIM23 --> BEN23[Benimaru: comandante e emissario]
  RIM23 --> SHUNA23[Shuna: emissaria e diplomacia]
  B --- HIN23[Hinata/Lubelius: ator externo; manda Litus observar]
+ B --- QUE23[QUEBEC: Lenka e Iroha impedem ataque cap 25]
+ B --- JUL23[JULIET: sargento transporta Hinata e cavaleiros caps 22-23]
+ HIN23 --> LIT23[Litus: missao de observacao e relato]
+ HIN23 --- LUM23[Luminous: lider divina de Lubelius; tregua cap 28]
 ```
 
 Regra de escrita: consultar ficha de cada equipe antes de criar diálogos; preservar o líder confirmado, distinguir autoridade institucional de coordenação temporária, não substituir a voz de todos pelo Slayer, e sinalizar lacunas. Para cada equipe registrar nome, líder, vice se confirmado, integrantes, atribuições, arco/capítulo, alterações e grau de confirmação. Não inferir hierarquia a partir de popularidade ou poder. Nenhum original alterado.
@@ -3083,3 +3090,12 @@ Cap 6 descreve esqueleto de 26 km estabilizado, 26 baias de Jaegers e milhares d
 Rimuru **propõe aliança** e rota de comércio/tecnologia cap 13; Slayer olha para ele e “sela acordo silencioso”, porém não há termos escritos nem confirmação expressa da parte da Baluarte. **A23-08:** tratar como proposta com aceitação sinalizada, não tratado formal. Cap 13 põe Infinity 2 em **85%**; cap 6 já a chamara de fábrica de guerra completa e cap 7 acionara motores, cap 15 diz pronta mas ainda com ajustes, cap 17 **92%**: distinguir casco/sistemas/operação em vez de uma porcentagem única. Cap 14 teste de empuxo causa abalo colateral; Slayer manda instalar dissipadores e cap 15 diz rede de sigilo gravitacional concluída. **A23-09:** mesmo após sigilo “absoluto”, Hinata percebe o efeito e envia Litus investigar cap 16. Em cap 15 Slayer batiza a nave de **UNSC Infinity Dreadnought**, enquanto a Infinity original de 5,6 km permanece separada.
 
 Cap 17 Slayer propõe MagLev elevado e melhorias de estradas entre Cidade da Baluarte e Tempest, menciona gosto do grupo por **carros e corridas**. Proposta, não obra concluída até linha 700. É referência importante para o futuro Evento Histórico Parte 3 com automóveis, mas deve conciliar segurança e vontade dos moradores de Tempest. **A23-10:** cap 8 descreve Cidade da Baluarte como 300 km, cap 2 como 350 km; escala precisa ser fixada. **Vozes:** Nagumo apresenta ironia e entusiasmo técnico; Shuna é diplomática, Benimaru vigilante, Veldora brincalhão, Rimuru busca acordo, Optimus insiste em proteção. Slayer dá ordens, mas também fala de conforto dos soldados, limita o dano colateral e sugere conectividade/estradas. **Evento:** exposição de construção e veículos, intercâmbio cultural proposto por Shuna, corrida organizada apenas após regras locais, diálogo sobre efeitos ambientais e autonomia de Tempest. Diagramas 15.7/14.10. Arco 23: 700/3168; 22/25 completos. **Retomada exata: linha 701.**
+
+
+### Passagem 3 — linhas 701–1230, fim cap 17 e capítulos 18–29 (parcial)
+
+Rimuru diz que precisa consultar seu povo antes de aceitar o convite de integrar Tempest/Baluarte cap 17; cap 18 já afirma que aceitou, sem mostrar consulta ou termos: **A23-11**. Ferreiros de Tempest entram nas oficinas e Kaijin colabora com Nagumo/Shockwave; isso prova colaboração técnica, mas não filiação individual de todos. Estrada concluída e corrida Rokuro–cavaleiros de Tempest caps 18–19; Veldora dá largada e há barreiras de proteção cap 19. Litus a observa, retorna a Hinata e relata nave/abalo. **A23-12:** pista é “nova rodovia” e zona de drift 04, mas a separação entre trânsito comum, fauna e participantes precisa ficar clara na reescrita. A cena comprova que carros e cultura automotiva já são personalidade da Baluarte, referência direta para o Evento Histórico Parte 3 com carros.
+
+Cap 20 aparece duas vezes: título principal em 786 e subtítulo `### Capítulo 20` em 822, com segunda versão do relatório/conselho. **A23-13:** não contar como capítulo 21 separado; escolher uma versão ou integrar sem repetição na futura revisão. Hinata parte com Litus, Baco, Fritz e Arnaud; em Blumund vê comboio Baluarte e pede carona. Sargento da **JULIET** autoriza transporte mediante guarda das armas, devolvidas ao desembarque. Na viagem, ele e outros soldados contam sobre família e colônia Nova Ágata, dando **voz civil e pessoal** à Baluarte. A conversa altera a impressão de Hinata. Lenka/Iroha da **QUEBEC** detêm avanço de Leonard cap 25; Rimuru e Hinata pedem pausa e Slayer manda baixar armas. **A23-14:** cap 25 conclui desescalada, cap 26 abre dizendo que QUEBEC ainda mantinha armas apontadas; definir postura após ordem.
+
+Três Luminários atacam e Slayer protege inclusive soldados de Lubelius cap 26; Luminous chega, conversa com Rimuru/Slayer e aceita trégua para examinar a situação caps 27–28. **A23-15:** cap 28 afirma “trégua formal”, mas apresenta aceitação verbal de visita/festival, sem pacto escrito ou relação permanente. Cap 29 banquete aproxima Hinata, Fritz, Benimaru, Lindow e Annette; Annette chama Slayer de pai, relação apresentada pela cena, sem explicação de origem aqui. **A23-16:** cap 29 menciona Festival de Fundação e voo inaugural planejado; até linha 1230 a nave ainda não decolou. **Vozes:** Veldora e Rokuro trazem humor e desafio; Hinata tem ceticismo e apego a elementos de sua antiga cultura; soldados JULIET têm família, interesses e amizade; Luminous e Slayer discutem responsabilidade de liderança. Slayer fala menos que os mediadores em vários encontros, mas protege ambos os lados e desescala quando solicitado. **Evento:** corrida em circuito delimitado com decisão dos moradores, oficinas e culinária, espaço para relatos de soldados e família, encontro diplomático sem confundir trégua com aliança. Diagramas 15.8/14.11. Arco 23: 1230/3168; 22/25 completos. **Retomada exata: linha 1231.**
