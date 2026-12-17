@@ -50892,6 +50892,24 @@ Deadpool ofereceu uma solução: fazer os três grupos tocarem a mesma música, 
 
 Chief confirmou a mudança. Não comandava artistas, mas organizava turnos, caminhos e pontos de comunicação. Uma cantora pediu que retirassem dois guardas de uniforme da frente do palco porque o público pensaria que havia uma emergência. Chief explicou que eram os responsáveis pela passagem técnica. Os dois mudaram de posição, permanecendo equipados e visíveis para quem precisava encontrá-los. A cantora testou o microfone outra vez e disse que agora podia enxergar a plateia.
 
+### O coro que ninguém convidou
+
+Quando o quarteto de Dicathen terminou de afinar, a banda de Hong Kong ainda testava uma batida no setor vizinho. A primeira nota de um grupo caiu exatamente sobre o intervalo do outro. Bumblebee reconheceu o encaixe e repetiu os dois sons pelo rádio. Uma fileira de soldados que carregava cadeiras marcou o ritmo com passos. O resultado não parecia ensaio nem espetáculo: parecia uma cidade respondendo a si mesma por alguns segundos.
+
+Deadpool apareceu no microfone disposto a batizar a colaboração de “guerra dos três palcos”. A produtora do palco principal pediu que escutasse antes de anunciar. O terceiro som vinha do mirante: não era música, mas uma equipe conferindo o equipamento de projeção. Wade o tinha contado como instrumento sem perguntar a ninguém. A técnica do mirante explicou que a sequência era um teste e que precisaria terminar antes da apresentação noturna. Wade corrigiu o título para “duas bandas e uma máquina impaciente”. A plateia gostou mais da correção que da primeira piada.
+
+O Slayer foi ao mirante com Rias. Uma soldada da MIKE, que morava no distrito e assumira um turno extra por escolha própria, disse que o teste não podia mudar de horário sem alterar sua pausa. Ele perguntou quanto faltava. Nove minutos. Em vez de mandar os músicos esperar em silêncio, pediu que a produtora lhes explicasse a situação. O quarteto decidiu usar a pausa para conhecer os instrumentos da banda de Hong Kong. Um músico descobriu que ambos afinavam uma corda de modo parecido por motivos completamente diferentes. Começaram a trocar notas sem amplificação.
+
+**Rias:**
+
+— Você prometeu descanso aos soldados e agora está contando minutos de teste.
+
+**Slayer:**
+
+— Estou contando para ela poder ir descansar. Se eu mudar o relógio sem perguntar, ela perde a pausa e ganha outra promessa vaga.
+
+A soldada ouviu e respondeu que ele podia parar de explicar seu próprio turno por ela. O Slayer concordou. Ela confirmou pessoalmente aos músicos quando o teste terminou. Wade tentou dar pontos ao cronômetro; a técnica do mirante pediu que os guardasse para algo menos previsível.
+
 ### O palco que não cabia no mapa
 
 O ensaio do instrumento chegou com uma surpresa que os números não mostravam. Quando a primeira nota saiu, uma visitante de outra realidade reconheceu a sequência como parte de uma canção fúnebre. Para o músico, era uma abertura de celebração. A mulher não pediu que parassem; queria apenas saber o que seria anunciado antes da apresentação para que seus acompanhantes não pensassem que havia ocorrido uma perda. Rias conversou com os dois. O músico não pretendia apagar o significado que a melodia tinha para os visitantes. A mulher não queria transformar a própria tradição na única tradução possível. Escreveram uma introdução breve que nomeava as duas leituras, e o artista decidiu tocar a segunda parte da peça, menos ambígua, primeiro.
@@ -50903,6 +50921,16 @@ A transmissão mostrou rostos diferentes: alguns fecharam os olhos; outros procu
 A estrutura principal era larga o suficiente para receber apresentações de mundos diferentes sem desmontagem completa. Ainda assim, uma delegação trouxe um instrumento que só funcionava com uma ressonância mágica específica. Arthur reconheceu o padrão antes de os técnicos tentarem ligá-lo à rede elétrica. Pediu que mantivessem a demonstração na área de contenção da arena, com transmissão ao palco. O músico reclamou que uma tela não substituía estar diante do público. Rias foi ouvi-lo. Descobriu que a parte importante da apresentação era a resposta das pessoas ao som, não a presença física do objeto.
 
 Shockwave propôs uma solução: um microfone isolado e retorno imediato nos três telões, enquanto uma pequena plateia acompanharia de perto na arena. O músico testou. A ressonância atravessou o sistema como luz dourada, sem tocar as estruturas do palco. Nas arquibancadas, crianças ergueram os braços para ver as formas que o som desenhava no ar. O artista admitiu que nunca o tinham ouvido de tão longe. Arthur ficou satisfeito por não ter ligado o instrumento à tomada comum.
+
+### Uma canção que encontrou outro caminho
+
+A visitante que reconhecera uma despedida na melodia ficou para ouvir o ensaio revisto. Não estava sozinha. Uma cozinheira da Baluarte, a caminho da própria pausa, parou perto dela e disse que aquela sequência lhe lembrava os primeiros dias em Hong Kong, quando a equipe aprendera a distinguir música de aviso pelo modo como as pessoas reagiam. Não era a mesma lembrança nem o mesmo mundo. As duas ouviram juntas sem exigir uma tradução única.
+
+O músico percebeu o grupo crescente e perguntou se devia levar a peça para o palco maior. A visitante respondeu que o espaço pequeno permitia escutar a respiração de quem tocava. A produtora concordou. Wade reclamou que sua competição imaginária de palcos perderia audiência se todos escolhessem o menor. A cozinheira disse que ele poderia ir lá e descobrir por que as pessoas ficavam. Foi. Voltou mais quieto que o habitual e, por alguns minutos, não registrou nenhum ponto.
+
+Do outro lado da praça, uma cantora da banda de Hong Kong perdeu a voz no meio do aquecimento. Disse que podia continuar se cantasse mais baixo. A banda preferiu deixar a parte dela para depois e convidou uma soldada da Baluarte que conhecia o refrão. A soldada recusou o microfone, mas se ofereceu para tocar um instrumento simples enquanto a cantora descansava. Não havia substituição grandiosa. A música mudou de forma porque uma pessoa precisava de água e tempo.
+
+O Slayer ouviu a nova versão e comentou com Price que a banda tinha feito em dois minutos o que algumas equipes demoravam horas para aceitar numa operação: trocar a função de alguém sem tratar a pausa como fraqueza. Price respondeu que a comparação era justa desde que ele não transformasse os músicos em exemplo num briefing. O comandante prometeu poupá-los. Rias, próxima o bastante para ouvir, percebeu que ele tinha palavras para explicar a própria experiência; escolhia quando elas serviam às pessoas e quando viravam peso sobre o que faziam.
 
 ### A lista de quem não aparecia
 
@@ -50930,7 +50958,7 @@ Rias notou que ele falava bastante com todo mundo. Perguntava o que faltava, res
 
 O artista do instrumento mágico encontrou a visitante que reconhecera a melodia fúnebre. Ela contou que a segunda parte lhe lembrava uma celebração familiar. Ele disse que ambas tinham origem numa despedida antiga em seu mundo. Não precisaram decidir qual interpretação venceria. Trocaram os nomes das músicas que gostavam de tocar em casa. Rias viu os dois saírem por caminhos diferentes da praça, cada um levando uma pergunta que não havia trazido.
 
-Mais tarde, VEGA reuniu em um painel a programação atualizada. A apresentação que atrasara por causa do vocalista aparecia no horário real, sem fingir que fora planejada assim. A banda pediu que não anunciassem culpa de ninguém. O sistema usou a frase “ordem ajustada para a apresentação”. Rias viu o músico chegar à arquibancada com a avó, agora sentada confortavelmente. O episódio deixara uma mudança pequena no painel e uma lembrança boa para os dois. A Baluarte podia controlar palcos gigantes; não controlava o tempo que alguém precisava para acompanhar a família até a cadeira.
+Mais tarde, VEGA reuniu em um painel a situação atual dos palcos. A apresentação que atrasara por causa do vocalista aparecia no horário real, sem fingir que fora planejada assim. A banda pediu que não anunciassem culpa de ninguém. O sistema usou a frase “ordem ajustada para a apresentação”. Rias viu o músico chegar à arquibancada com a avó, agora sentada confortavelmente. O episódio deixara uma mudança pequena no painel e uma lembrança boa para os dois. A Baluarte podia controlar palcos gigantes; não controlava o tempo que alguém precisava para acompanhar a família até a cadeira.
 
 No intervalo seguinte, a banda de Hong Kong perdeu um vocalista por um motivo que nem a Baluarte podia resolver com poder: ele ficara preso numa conversa com a avó, que não encontrava o caminho da arquibancada. O músico avisou que chegaria em dez minutos. Wade se ofereceu para cantar a primeira canção. A banda, Chief e metade da plateia disseram não ao mesmo tempo. A cantora principal preferiu trocar a ordem do repertório e começar por uma peça instrumental. O Slayer perguntou se ela precisava de outro microfone ou de mais tempo. Precisava que a entrada lateral continuasse livre quando o colega chegasse. Ele pediu isso à equipe do setor.
 
@@ -50952,7 +50980,9 @@ Akeno prometeu chamar. Encontrou-o meia hora depois na arquibancada, ouvindo uma
 
 Quando os três palcos finalmente tocaram em horários alternados, a cidade pareceu ganhar profundidade. A música do quarteto acompanhou os visitantes até o portal; a banda de Hong Kong recebeu os que vinham da garagem; o mirante aguardou o pôr do sol. Ninguém precisou competir pelo volume. Deadpool, no microfone entre atrações, anunciou que a Baluarte acabara de inventar uma tecnologia revolucionária chamada “esperar a vez”. Chief cortou a transmissão antes que a frase ganhasse uma segunda parte.
 
-O Slayer ouviu a primeira música inteira ao lado de Rias, sem tirar o uniforme nem a arma segura no suporte. Uma criança perguntou se ele era parte da exposição. Ele respondeu que não, mas podia mostrar onde estava o palco seguinte. A menina apontou para a placa desenhada por Wade e disse que já sabia. O Slayer reconheceu, contra a vontade, que o desenho funcionara.
+O Slayer ouviu a primeira música inteira ao lado de Rias, sem tirar o uniforme; a arma continuava presa ao suporte da armadura. Uma criança perguntou se ele era parte da exposição. Ele respondeu que não, mas podia mostrar onde estava o palco seguinte. A menina apontou para a placa desenhada por Wade e disse que já sabia. O Slayer reconheceu, contra a vontade, que o desenho funcionara.
+
+Na rua seguinte, um motor respondeu ao fim da canção antes que o próximo grupo começasse. Dante e a mecânica da CHARLIE discutiam onde estacionar o vermelho para que os visitantes pudessem vê-lo sem fechar o caminho de carga. Wade ouviu o motor e tentou incluí-lo na disputa musical que ninguém tinha aceitado. A mecânica lhe entregou uma placa de orientação no lugar de um microfone. Ele a segurou, apontou para a oficina e anunciou que o palco seguinte tinha rodas, mas ainda precisava da autorização de quem morava naquela rua. Rias viu pessoas seguirem a indicação e outras ficarem para ouvir o quarteto. A festa podia ter vários centros sem exigir que todos escolhessem o mesmo.
 
 <!-- fim do capítulo 80 -->
 
