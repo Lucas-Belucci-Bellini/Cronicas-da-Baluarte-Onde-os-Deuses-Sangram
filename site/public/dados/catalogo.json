@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10787882,
-      "linhas": 215412,
-      "sha256": "997f7d47207f336cff5a9dbe78045f7544c127a61cd153a0e6d5f7f0f6a8cb7b",
+      "bytes": 10228958,
+      "linhas": 204363,
+      "sha256": "29dc6f301eee2a69305db41452d13b4c4c6e03e12693392668b7b73e6a50bbbc",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2351390,
-          "linhas": 67361,
+          "bytes": 1792466,
+          "linhas": 56312,
           "linha_inicial": 148052,
-          "sha256": "591455e797d81850e94df2bd85dff5ff0ae490342abc5f51b2ea9d7f4ce9d334",
+          "sha256": "e19d2bd5aa065be70dcd4ae21ec9cf035b444b9606d9ad1d70b441ad7a0de479",
           "extra": false,
           "capitulos": [
             {
@@ -7879,13 +7879,13 @@
             {
               "t": "Capítulo 6 — O Ddraig não tem certeza",
               "n": "6",
-              "p": 3190,
+              "p": 2838,
               "x": false
             },
             {
               "t": "Capítulo 7 — Volta pra casa, garoto",
               "n": "7",
-              "p": 3037,
+              "p": 2305,
               "x": false
             },
             {
@@ -8315,255 +8315,81 @@
               "x": false
             },
             {
-              "t": "Capítulo 79 — A noite mais alta",
+              "t": "Capítulo 79 — O distrito acorda",
               "n": "79",
-              "p": 3356,
+              "p": 2224,
               "x": false
             },
             {
-              "t": "Capítulo 80 — O Evento Histórico Parte 3",
+              "t": "Capítulo 80 — Três palcos, uma cidade",
               "n": "80",
-              "p": 3546,
+              "p": 2221,
               "x": false
             },
             {
-              "t": "Capítulo 81 — Quer conhecer?",
+              "t": "Capítulo 81 — A rua dos motores",
               "n": "81",
-              "p": 3232,
+              "p": 2135,
               "x": false
             },
             {
-              "t": "Capítulo 82 — Quinze minutos",
+              "t": "Capítulo 82 — Dois portais, mil caminhos",
               "n": "82",
-              "p": 3100,
+              "p": 2074,
               "x": false
             },
             {
-              "t": "Capítulo 83 — O nome não explica o lugar",
+              "t": "Capítulo 83 — O pátio dos gigantes",
               "n": "83",
-              "p": 3123,
+              "p": 2070,
               "x": false
             },
             {
-              "t": "Capítulo 84 — O caminho de volta",
+              "t": "Capítulo 84 — A arena das impossibilidades",
               "n": "84",
-              "p": 3140,
+              "p": 2047,
               "x": false
             },
             {
-              "t": "Capítulo 85 — O irmão que acabara de chegar",
+              "t": "Capítulo 85 — O caso do carro desaparecido",
               "n": "85",
-              "p": 3110,
+              "p": 2008,
               "x": false
             },
             {
-              "t": "Capítulo 86 — As mesmas pessoas da primeira visita",
+              "t": "Capítulo 86 — Uma mesa para Kratos",
               "n": "86",
-              "p": 3096,
+              "p": 2160,
               "x": false
             },
             {
-              "t": "Capítulo 87 — O que coube em quinze minutos",
+              "t": "Capítulo 87 — O céu cabe no mirante",
               "n": "87",
-              "p": 3105,
+              "p": 2054,
               "x": false
             },
             {
-              "t": "Capítulo 88 — Paraíso para quem?",
+              "t": "Capítulo 88 — Antes da noite mais alta",
               "n": "88",
-              "p": 3111,
+              "p": 2068,
               "x": false
             },
             {
-              "t": "Capítulo 89 — Perguntem para mim",
+              "t": "Capítulo 89 — A noite mais alta",
               "n": "89",
-              "p": 3565,
+              "p": 2309,
               "x": false
             },
             {
-              "t": "Capítulo 90 — Dois pedidos",
+              "t": "Capítulo 90 — O Evento Histórico Parte 3",
               "n": "90",
-              "p": 3656,
+              "p": 2756,
               "x": false
             },
             {
-              "t": "Capítulo 91 — Guerra sem fim",
+              "t": "Capítulo 91 — O bairro depois da festa",
               "n": "91",
-              "p": 3134,
-              "x": false
-            },
-            {
-              "t": "Capítulo 92 — Todos aos postos",
-              "n": "92",
-              "p": 3132,
-              "x": false
-            },
-            {
-              "t": "Capítulo 93 — O tamanho da pergunta",
-              "n": "93",
-              "p": 3066,
-              "x": false
-            },
-            {
-              "t": "Capítulo 94 — Dez minutos",
-              "n": "94",
-              "p": 3055,
-              "x": false
-            },
-            {
-              "t": "Capítulo 95 — Aqui estamos",
-              "n": "95",
-              "p": 3050,
-              "x": false
-            },
-            {
-              "t": "Capítulo 96 — Antes do nome",
-              "n": "96",
-              "p": 3055,
-              "x": false
-            },
-            {
-              "t": "Capítulo 97 — A porta que ficou aberta",
-              "n": "97",
-              "p": 3036,
-              "x": false
-            },
-            {
-              "t": "Capítulo 98 — A ordem e a rua",
-              "n": "98",
-              "p": 3055,
-              "x": false
-            },
-            {
-              "t": "Capítulo 99 — A primeira travessia",
-              "n": "99",
-              "p": 3105,
-              "x": false
-            },
-            {
-              "t": "Capítulo 100 — O relógio que parou",
-              "n": "100",
-              "p": 3043,
-              "x": false
-            },
-            {
-              "t": "Capítulo 101 — Aprender o terreno",
-              "n": "101",
-              "p": 3036,
-              "x": false
-            },
-            {
-              "t": "Capítulo 102 — Os nomes no muro",
-              "n": "102",
-              "p": 3044,
-              "x": false
-            },
-            {
-              "t": "Capítulo 103 — Duas cidades",
-              "n": "103",
-              "p": 3038,
-              "x": false
-            },
-            {
-              "t": "Capítulo 104 — Os Sentinelas",
-              "n": "104",
-              "p": 2410,
-              "x": false
-            },
-            {
-              "t": "Capítulo 105 — Uma língua para ficar",
-              "n": "105",
-              "p": 2369,
-              "x": false
-            },
-            {
-              "t": "Capítulo 106 — A armadura e o homem",
-              "n": "106",
-              "p": 2359,
-              "x": false
-            },
-            {
-              "t": "Capítulo 107 — O poder oferecido",
-              "n": "107",
-              "p": 2522,
-              "x": false
-            },
-            {
-              "t": "Capítulo 108 — Argent D'Nur",
-              "n": "108",
-              "p": 2257,
-              "x": false
-            },
-            {
-              "t": "Capítulo 109 — A versão que chegou ao salão",
-              "n": "109",
-              "p": 2285,
-              "x": false
-            },
-            {
-              "t": "Capítulo 110 — Os que abriram a porta",
-              "n": "110",
-              "p": 2433,
-              "x": false
-            },
-            {
-              "t": "Capítulo 111 — A prisão sem relógio",
-              "n": "111",
-              "p": 2222,
-              "x": false
-            },
-            {
-              "t": "Capítulo 112 — Depois da prisão",
-              "n": "112",
-              "p": 2182,
-              "x": false
-            },
-            {
-              "t": "Capítulo 113 — Uma Terra que ainda lutava",
-              "n": "113",
-              "p": 2161,
-              "x": false
-            },
-            {
-              "t": "Capítulo 114 — O Ícone do Pecado",
-              "n": "114",
-              "p": 2139,
-              "x": false
-            },
-            {
-              "t": "Capítulo 115 — Davoth",
-              "n": "115",
-              "p": 2149,
-              "x": false
-            },
-            {
-              "t": "Capítulo 116 — O último selo",
-              "n": "116",
-              "p": 2273,
-              "x": false
-            },
-            {
-              "t": "Capítulo 117 — Hong Kong",
-              "n": "117",
-              "p": 2255,
-              "x": false
-            },
-            {
-              "t": "Capítulo 118 — O que a Baluarte mudou",
-              "n": "118",
-              "p": 2239,
-              "x": false
-            },
-            {
-              "t": "Capítulo 119 — As perguntas de volta",
-              "n": "119",
-              "p": 2169,
-              "x": false
-            },
-            {
-              "t": "Capítulo 120 — O caminho de casa",
-              "n": "120",
-              "p": 2219,
+              "p": 2160,
               "x": false
             }
           ]
@@ -9880,14 +9706,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-17T00:22:50.156Z",
+    "quando": "2026-12-17T01:07:53.354Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10787882,
-        "sha256": "997f7d47207f336cff5a9dbe78045f7544c127a61cd153a0e6d5f7f0f6a8cb7b",
+        "bytes": 10228958,
+        "sha256": "29dc6f301eee2a69305db41452d13b4c4c6e03e12693392668b7b73e6a50bbbc",
         "partes": 26
       },
       {
