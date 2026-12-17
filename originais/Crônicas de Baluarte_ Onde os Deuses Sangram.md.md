@@ -198159,661 +198159,169 @@ Perto da oficina, Dante e dois músicos testaram uma batida baixa para não inco
 
 ## Capítulo 75 — O palco e a oficina
 
-### A disputa de som
+### O ensaio que atravessou a parede
 
-No quinto dia, a equipe de som encontrou um problema: o palco apontava para as casas. O Deadpool queria começar mesmo assim. A Rias mostrou o mapa acústico, e os técnicos giraram as caixas para o centro da praça.
+No quinto dia, Dante voltou à oficina com o desenho do suporte de carga no bolso e uma guitarra nas costas. A mecânica da CHARLIE perguntou qual dos dois projetos pretendia terminar. Ele disse que o suporte estava quase pronto, mas a banda da noite anterior queria testar uma música com o som do motor vermelho. Ela lembrava que a última tentativa tinha deslocado uma peça da bancada. Dante lembrava também; trouxera uma base de isolamento para não repetir o erro.
 
-**Deadpool:**
+O teste aconteceu com o carro parado. Soap marcou um ritmo no tambor e Bumblebee respondeu pelo próprio sistema de som. O motor de Dante entrou apenas por alguns segundos. As notas não saíram como esperavam: a vibração chegou à mesa de montagem, apesar da base, e uma chave começou a andar sozinha em direção à borda.
 
-— A música vai ficar menos alta.
+A mecânica desligou o teste. Pegou a chave antes que caísse e a ergueu diante dos músicos.
 
-**Rias:**
+**Mecânica da CHARLIE:**
 
-— Vai ficar audível sem invadir as casas.
-
-**Slayer:**
-
-— Faz o teste.
-
-O teste passou. O volume máximo ficou registrado no painel, e a equipe concordou em encerrar no horário.
-
-### Desafio de oficina
-
-A CHARLIE organizou uma atividade para montar e desmontar uma roda de carro em tempo controlado. Não havia corrida; o objetivo era precisão. Issei tentou, errou a posição do macaco e parou antes de continuar.
-
-**Mecânica:**
-
-— Boa. Você parou quando percebeu que não estava firme.
-
-**Issei:**
-
-— Eu achei que o carro ia cair.
-
-**Slayer:**
-
-— Perceber isso antes é habilidade.
-
-O Sairaorg fez a mesma atividade e terminou mais rápido, mas esqueceu de conferir uma trava. A mecânica marcou o erro.
-
-**Sairaorg:**
-
-— Então perdi.
-
-**Mecânica:**
-
-— Então aprendeu.
-
-### O palco da Baluarte
-
-À noite, Deadpool apresentou os artistas. Houve música, histórias engraçadas e um número do Dante que envolvia cartas e uma mesa, mas nenhuma arma. Kratos recusou cantar. O Optimus leu um poema curto que as crianças tinham escrito para ele.
-
-O Slayer ficou no fundo, conversando com moradores. Uma criança perguntou se ele sempre usava armadura.
-
-**Slayer:**
-
-— Quase sempre.
-
-**Criança:**
-
-— E quando não usa?
-
-**Slayer:**
-
-— Eu continuo sendo eu.
-
-A criança assentiu como se aquela fosse uma resposta importante. O evento crescia, mas ainda parecia um encontro de pessoas, não uma operação.
-
-
-
-### O palco aberto
-
-No quinto dia, Deadpool abriu o palco para quem quisesse participar. Não havia teste nem inscrição complicada. Os moradores apresentaram música, truques, histórias e uma peça curta sobre a primeira semana dos vizinhos da Infinity. O Slayer foi representado por um ator que falava muito mais do que ele.
-
-**Slayer:**
-
-— Eu não falo assim.
-
-**Rias:**
-
-— Na peça, você fala até demais.
-
-**Deadpool:**
-
-— É uma interpretação livre.
-
-### A equipe também sobe
-
-Soap tocou guitarra com o Bumblebee. Dante fez um número de cartas que terminou com o baralho inteiro dentro do chapéu do Ghost. Price leu uma história curta que inventou para uma criança sobre um capitão que se perdeu no caminho da cozinha.
-
-Quando chamaram o Slayer, ele recusou. Issei não insistiu. Minutos depois, o comandante subiu ao palco apenas para agradecer aos moradores e às equipes pelo trabalho.
-
-**Slayer:**
-
-— Eu costumo falar quando há um problema. Hoje não há. Então só vou dizer que gostei de ver vocês aqui.
-
-Ele desceu antes dos aplausos terminarem. Deadpool não fez piada.
-
-### A oficina responde
-
-Depois do palco, a CHARLIE exibiu projetos dos moradores. Saji apresentou uma caixa de ferramentas organizada por cor; Kiba ajudou uma criança a explicar um carrinho elétrico simples. O veículo percorreu a pista devagar, e todos comemoraram como se tivesse vencido uma corrida.
-
-**Mecânica:**
-
-— Isso é tunagem também. Você muda algo para o veículo funcionar melhor para quem vai usar.
-
-**Issei:**
-
-— Então não é só deixar mais rápido.
-
-**Mecânica:**
-
-— Nunca foi.
-
-### O fim da noite
-
-O público ficou mais tempo do que nos dias anteriores, mas a música encerrou no horário combinado. O Slayer caminhou com Rias até o portão.
-
-**Rias:**
-
-— Você falou no palco.
-
-**Slayer:**
-
-— Falei.
-
-**Rias:**
-
-— E gostou.
-
-**Slayer:**
-
-— Gostei.
-
-Ela sorriu, satisfeita por não precisar arrancar a resposta dele. Atrás deles, a praça era limpa pelos próprios participantes. O evento continuava no dia seguinte.
-
-
-
-
-### A inscrição aberta
-
-O palco ficou disponível para apresentações espontâneas. A Sona manteve uma lista simples, com ordem e tempo máximo, para ninguém monopolizar o microfone. Mesmo assim, Deadpool conseguiu colocar três apresentações na lista sob nomes diferentes. Foi descoberto quando as três tinham a mesma letra.
-
-**Sona:**
-
-— Você já está inscrito como Deadpool.
-
-**Deadpool:**
-
-— E os outros dois?
-
-**Price:**
-
-— Também são você.
-
-**Deadpool:**
-
-— O público nunca saberá.
-
-### O truque do Dante
-
-Dante abriu a noite com um truque de cartas. O baralho desapareceu, reapareceu dentro de uma caixa de pão e terminou nas mãos do Ghost. O Ghost examinou as cartas, fez um gesto para a plateia e guardou o baralho no bolso.
+— Este é o quarto integrante da banda? Porque está tentando fugir.
 
 **Dante:**
 
-— Você estragou o final.
+— Não caiu.
 
-**Ghost:**
+**Mecânica da CHARLIE:**
 
-— Eu devolvi o baralho.
+— Porque eu estava olhando. Vamos para outro lugar.
 
-A plateia aplaudiu mais o Ghost do que o truque. Deadpool chamou aquilo de “roubo artístico”.
+Rias chegara com Sona para conferir a placa da rua externa. Viu os músicos carregarem a base até a praça. Ninguém os expulsara da oficina; a oficina tinha trabalho que não podia ser feito com a bancada tremendo. Deadpool quis chamar a mudança de “turnê mundial de vinte metros”. Dante respondeu que uma turnê pequena ainda podia vender ingressos. A soldado da ALFA perguntou a quem ele venderia, já que ninguém tinha convidado os vizinhos. Ele guardou os ingressos imaginários.
 
-### O microfone do Slayer
+No centro da praça, a equipe de som encontrou um problema diferente. As caixas apontavam para a rua de uma soldado que trabalharia cedo no dia seguinte. Ela não queria proibir a música, mas a casa não era um palco. Rias mostrou o caminho por onde o som chegava à janela. Tony ofereceu uma solução dimensional; a soldado pediu que primeiro girassem as caixas. Resolveram a maior parte com as mãos. O efeito fictício ficou como apoio para o que não alcançavam, sem substituir o acordo com quem morava ali.
 
-Rias entregou ao Slayer o microfone para agradecer aos voluntários. Ele tentou devolver sem falar, mas a praça já estava em silêncio. Então ficou.
+### Um nome antes da primeira canção
 
-**Slayer:**
+A banda improvisada não conseguia escolher nome. Wade propôs doze, todos rejeitados. Bumblebee sugeriu que começassem a tocar antes que a discussão consumisse a tarde. Soap entrou com a guitarra; Dante respondeu; dois músicos do Submundo que passavam pelo portal ouviram e se juntaram. Não havia uma apresentação anunciada. Havia uma roda de pessoas parando para descobrir se a canção existia.
 
-— A Baluarte costuma chegar quando existe um problema. Hoje vocês nos deixaram chegar quando não havia nenhum. Isso muda a forma como a gente se conhece. Obrigado por abrirem espaço para nós.
+Price trouxe um quadro pequeno para que quem precisasse usar a praça soubesse por quanto tempo os cabos permaneceriam no chão. Sona marcou a faixa livre para carrinhos de comida e a rota da clínica. Wade escreveu no topo “festival da guerra sonora”. Price apagou “guerra”. A soldado que morava perto escreveu embaixo: “termina quando eu precisar dormir”. Os músicos assinaram, um por um. Dante disse que nunca assinara um contrato de show mais curto.
 
-Ele passou o microfone para Rias. Não acrescentou nada. Os aplausos começaram perto das mesas dos moradores e se espalharam pela praça.
+Issei, Kiba e Saji chegaram da oficina carregando o suporte de carga recém-montado para o carro vermelho. A mecânica da CHARLIE não o liberaria para uso sem inspeção, mas quis mostrá-lo ao soldado da cozinha que precisava transportar caixas. O homem observou as medidas, apontou um canto que poderia machucar uma mão durante o descarregamento e pediu que o arredondassem. Dante aceitou. O suporte que começara como provocação das crianças ganhava uma finalidade que ele não previra.
 
-### Depois do palco
+**Dante:**
 
-Quando a programação terminou, o Slayer ajudou a desmontar o suporte do microfone. Price o viu e perguntou se aquilo também fazia parte do discurso.
+— Eu queria ganhar uma discussão com o carro da BRAVO.
 
-**Slayer:**
+**Cozinheiro:**
 
-— Não. Isso faz parte de guardar o equipamento.
-
-**Price:**
-
-— Claro.
+— Pode ganhar entregando a comida inteira.
 
 **Slayer:**
 
-— Você pode ajudar.
+— O segundo prêmio dura mais.
 
-Price pegou a outra ponta. Deadpool apareceu com uma caixa de cabos e começou a enrolar todos ao contrário. O trabalho levou mais tempo, mas terminou com todos rindo.
+O comandante aparecera para conferir a passagem da clínica e permaneceu ouvindo. Rias notou que ele não estava apenas esperando uma tarefa. Perguntou se a banda tinha escolhido nome. Ao ouvir que não, disse que as equipes ALFA a TANGO também demoraram a encontrar um jeito de se reconhecer sem depender de uma pessoa só. Tinham nomes fáceis de chamar pelo rádio; fora preciso mais tempo para aprender como cada grupo trabalhava. Dante perguntou se aquela era uma sugestão de nome. O Slayer respondeu que era uma sugestão de tocar juntos antes de batizar a primeira canção.
 
+### Uma plateia com outro plano
 
+O teste virou música e a música atraiu gente do circuito. Um piloto do carro rosa pediu que sincronizassem o ritmo com sua volta. A responsável pela pista disse que as duas atividades podiam coexistir, mas ninguém usaria a música como sinal de largada. Uma faixa termina quando os músicos decidem; um carro só sai quando a inspeção e o semáforo permitem. O piloto aceitou ouvir de dentro dos boxes enquanto esperava.
 
+Deadpool inventou um placar entre bandas e motores mesmo sem haver disputa. As pessoas começaram a votar com gestos que ele não definira. Um grupo da oficina ergueu ferramentas sem soltá-las; os músicos responderam levantando palhetas. Wade declarou empate histórico. A mecânica da CHARLIE perguntou se o empate lhe devolveria a bancada que Dante ocupara durante o teste. Ele devolveu. O placar não pagava horas de trabalho.
 
-### Batalha de bandas e motores
+Kratos chegou à praça com a família que encontrara no quarto dia. A criança do desenho da porta queria ouvir a banda. Ele ficou perto da passagem, onde podia sair se o volume aumentasse. Optimus, do outro lado, acompanhava o ritmo sem entrar na rua estreita. Uma menina perguntou se os gigantes também tinham música de trabalho. Optimus contou sobre transmissões que usavam para manter contato em viagens longas. Não fingiu que toda lembrança era alegre. Escolheu uma história de retorno, porque a criança perguntara sobre voltar para casa.
 
-No quinto dia, o palco recebeu uma disputa musical entre bandas, enquanto a pista fazia baterias curtas em horários alternados. A regra do evento era que os motores ficavam desligados durante as apresentações acústicas. Deadpool tentou sincronizar a bateria dos carros com a música; Shockwave recusou a ideia até provar que os sistemas estavam separados.
+Rias viu a avó da soldado do Setor 5 sentar à mesa sombreada. A distância e as caixas reposicionadas permitiam conversar. Wade percebeu que a mesa estava ocupada e, antes de aproximar o microfone, pediu à soldado se os visitantes queriam ouvir anúncios dali. Ela respondeu que não. Ele levou o aparelho para o outro lado. Dante o observou e comentou que o mercenário estava aprendendo. Wade disse que estava colecionando formas novas de ser barulhento sem escolher o ouvido errado.
 
-**Shockwave:**
+### A oficina entra na canção
 
-— A sincronização não interfere no semáforo.
+A mecânica da CHARLIE apareceu na praça com um punhado de peças de treino. Pediu à banda uma pausa curta. Em vez de anunciar uma competição, mostrou o suporte de carga e pediu a quem transportava coisas pelo bairro que apontasse problemas antes de instalá-lo. Um médico disse que uma caixa maior não passaria pelo corredor da clínica. Uma cozinheira observou que o suporte precisaria ser lavado. Um soldado da TANGO pediu que a peça pudesse ser retirada sem ferramentas raras.
 
-**Slayer:**
-
-— E se perder sinal?
-
-**Shockwave:**
-
-— A pista fecha.
-
-**Slayer:**
-
-— Testa antes.
-
-### O Slayer dá a largada
-
-Depois de três testes, o Slayer aceitou acionar o semáforo de uma bateria. A plateia pediu que ele contasse. Ele ficou parado diante do painel.
-
-**Deadpool:**
-
-— Três! Dois! Um!
-
-**Slayer:**
-
-— Verde.
-
-A luz mudou. Os carros arrancaram e a praça respondeu com um rugido de aplausos. O Slayer assistiu à volta completa sem sair do posto. Quando terminou, Deadpool tentou entrevistá-lo.
-
-**Deadpool:**
-
-— Como se sente depois de dar a largada mais importante do multiverso?
-
-**Slayer:**
-
-— Normal.
-
-**Deadpool:**
-
-— Eu sabia que você ia dizer isso.
-
-### A música depois da corrida
-
-O show começou quando os carros voltaram ao estacionamento. Rias e Sona subiram ao palco com a banda local para uma música. Issei ficou perto da frente, cantando errado e sem vergonha. O Price bateu palmas no ritmo; Kratos continuou sentado, mas Asia viu os dedos dele acompanhando a melodia.
-
-O evento tinha duas velocidades: pista e descanso. A equipe alternava as duas para que o barulho fosse parte da festa sem engolir todo o bairro.
-
-
-
-
-### O palco baixa o volume
-
-No quinto dia, a praça recebeu uma batalha de bandas. Ao mesmo tempo, os carros fariam baterias curtas na pista, em intervalos entre as apresentações. Shockwave sincronizou o semáforo com a iluminação do palco, mas deixou o controle de segurança independente. O Slayer exigiu um teste com a pista vazia.
-
-**Shockwave:**
-
-— Se a sincronização falhar, o semáforo continua operacional.
-
-**Slayer:**
-
-— Testa.
-
-O painel passou por três ciclos. Verde, amarelo, vermelho. O palco piscou junto, sem interferir nos sinais. Deadpool observou a sequência e pediu para incluir uma luz roxa.
-
-**Shockwave:**
-
-— Não há luz roxa no protocolo.
-
-**Deadpool:**
-
-— Por isso seria especial.
-
-**Price:**
-
-— Não.
-
-### A segunda largada do Slayer
-
-A primeira bateria foi entre CHARLIE e FOXTROTT. O público pediu ao Slayer que acionasse o sinal. Ele subiu ao painel, conferiu com Shockwave e esperou a confirmação da pista.
-
-**Deadpool:**
-
-— Três! Dois! Um!
-
-**Slayer:**
-
-— Verde.
-
-Os carros arrancaram e a arquibancada respondeu como se o som viesse de um estádio. O Slayer ficou no painel até os veículos completarem a volta. Depois passou o controle a Shockwave e foi sentar com o Price.
-
-**Price:**
-
-— Você saiu do posto.
-
-**Slayer:**
-
-— Shockwave assumiu.
-
-**Price:**
-
-— E você veio assistir.
-
-**Slayer:**
-
-— Foi o combinado.
-
-### A banda entra na corrida
-
-Entre baterias, a banda tocava no palco. O público cantava com os motores ainda quentes ao fundo. A apresentação mais popular foi uma música que Bumblebee misturou com sons de ignição e batidas da equipe de percussão. A mecânica da CHARLIE dançou com a ferramenta na mão até Sona lembrá-la de largá-la antes de entrar na roda.
-
-Rias e Sona subiram ao palco para cantar com os músicos locais. Issei ficou na frente, desafinado e feliz. O Slayer bateu palmas no ritmo.
+Dante anotou tudo no verso do desenho. Deadpool ofereceu uma canção para cada objeção. A mecânica disse que três minutos de silêncio seriam mais úteis. Wade contou os segundos em voz baixa até perceber que continuava falando. Issei pegou o papel e desenhou uma borda arredondada como vira no curso. A mecânica corrigiu uma medida e devolveu o lápis. Não era uma apresentação de tecnologia pronta; era um projeto que mudava diante de quem teria de usá-lo.
 
 **Rias:**
 
-— Você está gostando?
+— Você vai deixar o público decidir seu carro?
+
+**Dante:**
+
+— O carro continua meu. A peça é para levar o que eles carregam todos os dias.
 
 **Slayer:**
 
-— Estou.
+— Se uma ideia nossa não aguenta a pergunta de quem vai usá-la, não está pronta para a rua.
 
-**Rias:**
-
-— Sem “tentando”?
+A resposta veio sem tom de discurso. Ele tinha visto o mesmo erro com portais, mapas e blindagem. Rias perguntou se havia aprendido a dizer isso antes ou depois de chegar à Baluarte. Por um instante, ele olhou para a armadura, depois para as mãos sujas de Dante.
 
 **Slayer:**
 
-— Sem “tentando”.
+— Antes. Demorei mais para aceitar quando alguém me dizia a mesma coisa.
 
-### A corrida dos mecânicos
+Ela não pediu a história inteira ali. A banda voltou com uma melodia mais baixa, acompanhada por batidas medidas em peças de treino. A oficina emprestara objetos inertes; nenhum motor precisava rugir para provar que também tinha voz na praça.
 
-No fim da tarde, houve uma bateria de carrinhos de ferramenta. As equipes empurravam seus carrinhos pela pista curta, sem motores, e precisavam passar por cones e paradas de sinal. A CHARLIE venceu; a equipe do Soap ficou em segundo porque ele fez uma curva larga demais para evitar um cone.
+### O carro rosa responde
 
-**Soap:**
+Na pista fechada, o piloto do carro rosa decidiu responder à banda de um modo que não dependesse de acelerar no meio da música. Pediu ao técnico de luz uma faixa de cores que acompanhasse a próxima volta. O técnico respondeu que seu trabalho era iluminar as barreiras e a saída; não apagaria os sinais para montar um espetáculo. O piloto sugeriu projetar as cores na lataria, sem tocar nos semáforos. A ideia foi levada à responsável pela pista, que aceitou um teste com o carro parado.
 
-— Eu protegi o cone.
+Deadpool apareceu com o título “Corrida Sinfônica”. A responsável riscou “corrida”: haveria uma volta de demonstração quando os músicos terminassem, nada sincronizado com uma largada. Wade manteve “Sinfônica” porque achou a palavra bonita. O técnico instalou uma projeção simples na área dos boxes. Na primeira tentativa, a pintura rosa devolveu uma cor tão forte que um motorista confundiu a faixa cenográfica com o sinal de entrada. Pararam antes de qualquer veículo se mover. Mudaram a posição da luz até a rota ficar clara.
 
-**Ghost:**
+**Piloto do rosa:**
 
-— O cone estava bem.
+— Se a projeção engana um motorista parado, vai enganar mais gente em movimento.
 
-**Soap:**
+**Técnico:**
 
-— Agora está melhor.
+— Exatamente. Obrigado por ter visto antes de defender minha ideia.
 
-O Slayer entregou a todos uma medalha de papel feita pelas crianças. Não houve reclamação sobre o prêmio.
+O piloto riu. Na volta liberada, o carro não precisou vencer ninguém. A lataria refletiu a música que ainda saía da praça e o público acompanhou com palmas. Dante, da borda da oficina, afirmou que seu vermelho faria melhor. A mecânica respondeu que o suporte de carga ainda esperava inspeção e que a rivalidade podia esperar junto. Ele convidou o piloto do rosa para jantar depois. Seria mais fácil discutir cores numa mesa do que com motores ligados.
 
-### A música depois dos motores
+Uma soldado residente levou a filha até a arquibancada. A menina apontou que a luz parecia atravessar o carro em vez de ficar sobre ele. O técnico explicou que era uma ilusão de superfície, sem pedir que ela se encantasse. Ela disse que gostara mais de ver o piloto parar quando a cor ficara confusa. O pai dela, um dos soldados de pista, concordou. Rias ouviu e pensou que o evento ensinava coisas que nenhum palco planejava ensinar.
 
-À noite, os veículos foram estacionados e a pista fechou. O evento continuou no palco, sem ruído de motor. Price ficou perto do Slayer durante a última apresentação.
+### O microfone muda de dono
 
-**Price:**
+No intervalo, Sona abriu o microfone para quem quisesse agradecer a alguém pelo trabalho da semana. Não fez inscrição longa. Pediu nomes e um limite simples de tempo para que a cozinha pudesse anunciar quando a comida estivesse pronta. Soap contou uma história curta sobre um capitão que se perdera procurando café; Price corrigiu três detalhes sem negar que se perdera. A soldada da ALFA falou da placa reposicionada junto à árvore. O pai dela, presente de novo, aplaudiu mais que os músicos.
 
-— Você parece menos preocupado com o barulho.
+Dante tentou um truque com cartas. O baralho apareceu nas mãos de Ghost, que o guardou no bolso antes do final. A plateia gostou do erro. Deadpool chamou o truque de “colaboração involuntária”. Ghost devolveu as cartas quando Dante pediu. Ninguém precisou repetir o número para fingir que saíra perfeito.
 
-**Slayer:**
-
-— Sei de onde vem agora.
-
-**Price:**
-
-— E sabe quando termina.
+Rias entregou o microfone ao Slayer para que agradecesse aos soldados que haviam aberto os próprios quarteirões. Ele não gostou da surpresa. Esperou que a praça parasse de conversar, e a pausa o fez perceber quantas pessoas conhecia pelo nome.
 
 **Slayer:**
 
-— Também.
+— Nós compramos casas e montamos máquinas. Isso não tornou o bairro uma casa. Vocês fizeram isso quando decidiram morar aqui, corrigir o que construímos e receber gente mesmo sabendo que daria trabalho. Eu sei que alguns de vocês estão cansados. Não vou chamar cansaço de ingratidão. Se precisarem fechar uma porta, fechem. Quem vier pela festa pode respeitar isso.
 
-A música acabou no horário combinado. No dia seguinte, mais equipes e carros viriam pelo portal.
+Ele devolveu o microfone antes dos aplausos. A soldada do Setor 5 levantou o copo para ele, mas não foi ao palco. Tinha pedido que girassem uma caixa; agora alguém reconhecia o direito de pedir outra mudança amanhã. Rias não disse ao Slayer que falara muito. Sabia que ele falaria mais quando tivesse algo que quisesse dizer, e aquele era o momento dele, não uma prova que ela aplicara.
 
+### O copo e a caixa errada
 
+Depois das falas, a cozinha abriu uma mesa para os adultos de folga. Havia cerveja, além de água, suco e comida. Um soldado da TANGO escolheu beber e deixou o crachá de plantão com a colega que assumiria seu posto. Soap aceitou um copo depois de confirmar que não precisaria dirigir nem operar a pista. Issei e os outros jovens permaneceram nas mesas de refrigerante, discutindo o desenho do suporte de Dante. Nenhum deles precisava de bebida alcoólica para entrar na brincadeira.
 
+Wade, que bebera com Soap, tentou ajudar a guardar cabos. Pegou uma caixa com a etiqueta “oficina” e a levou ao portal, convencido de que era material vindo da Infinity. A técnica de som percebeu a falta antes de desligar a mesa. Encontraram Wade no meio do caminho, orgulhoso por ter evitado que alguém tropeçasse. A caixa era de conectores que seriam usados no palco de novo no dia seguinte. Ele voltou carregando-a, pediu desculpas e deixou que a técnica conferisse cada item. A primeira consequência da cerveja não foi uma catástrofe: foi uma caminhada a mais e uma meia hora de trabalho que ela não precisava ter tido.
 
-### O ensaio geral
+**Técnica de som:**
 
-Antes da bateria principal, Shockwave pediu que a pista ficasse vazia para testar a sincronização de luz e som. A banda ficou no palco; os carros, nos boxes. O semáforo fez três ciclos. Cada luz correspondia a um sinal claro, sem depender da música.
-
-**Slayer:**
-
-— Repete com o som desligado.
-
-**Shockwave:**
-
-— Executando.
-
-O ciclo funcionou. Depois repetiram com a música. Também funcionou. A equipe de manutenção, que costumava evitar o palco, acabou ficando para assistir ao teste.
-
-### A bateria de equipes mistas
-
-A corrida seguinte juntou piloto, navegador e mecânico de equipes diferentes. Issei ficou na navegação com Sairaorg ao volante e a mecânica da CHARLIE no rádio. Rias assistia da arquibancada com Sona.
-
-**Sairaorg:**
-
-— Você fala a curva. Eu cuido do carro.
-
-**Issei:**
-
-— E ela cuida do rádio.
-
-**Mecânica:**
-
-— Eu cuido para vocês dois não inventarem nada.
-
-A largada veio. Issei chamou cada curva; Sairaorg manteve o carro no trajeto. A dupla não foi a mais rápida, mas fez a volta mais limpa. No final, Issei saiu do carro com o punho erguido. A Rias aplaudiu como se eles tivessem vencido.
-
-### O Slayer também erra
-
-Quando Deadpool desafiou o Slayer para testar um simulador, o comandante aceitou. Não era corrida real: o jogo projetava uma pista na tela e media o tempo. Slayer escolheu o veículo errado, bateu na primeira curva virtual e terminou atrás de todos.
+— Da próxima vez, pergunta antes de levar qualquer coisa.
 
 **Deadpool:**
 
-— Você perdeu para o Soap.
+— Da próxima vez, me dê uma caixa vazia para eu parecer útil.
 
 **Slayer:**
 
-— Eu vi.
+— Da próxima vez, descansa. Ela já disse o que precisava.
 
-**Soap:**
+Wade aceitou. Sentou com Soap e ficou ouvindo a praça sem microfone. Quando a técnica voltou, encontrou os conectores organizados e uma etiqueta nova escrita por ele: “não confundir com portal”. Ela deixou a etiqueta por uma noite, mais como lembrança da trapalhada do que como instrução oficial.
 
-— Quer revanche?
+Rias perguntou ao Slayer por que não tomara o copo oferecido a ele. Respondeu que não queria beber enquanto observava a praça e que poderia escolher outra hora. Não transformou a decisão em regra para os adultos de folga. O que exigia deles era honestidade sobre o próprio estado e respeito a quem precisava trabalhar. Rias concordou. Em Itogami, ouvira histórias de noites em que pequenas decisões acabaram exigindo explicações enormes. Kuoh já começava a escrever suas próprias, uma caixa perdida de cada vez.
 
-**Slayer:**
+### Um corredor para amanhã
 
-— Depois.
+Enquanto o palco descansava, uma equipe vinda da Infinity pediu para conhecer a passagem para a Terra Oca. Arthur estava entre os visitantes e explicou que o portal não terminava numa praça vazia: havia pesquisadores, moradores e trabalho do outro lado. O grupo perguntou se poderia levar instrumentos, ferramentas e um veículo pequeno para uma visita no dia seguinte. A resposta dependia de quem receberia tudo aquilo, não da capacidade da máquina de abrir a passagem.
+
+Rias ajudou a marcar um corredor de espera que não atravessasse a cozinha. A soldada residente do Setor 5 apontou que uma fita no chão não bastaria quando chegassem pessoas de vários mundos ao mesmo tempo. Sona propôs receber grupos pequenos, ouvir quem morava em cada destino e mudar o trajeto se o acesso de trabalho ficasse ocupado. Wade pediu para ser nomeado guia oficial. Arthur ofereceu a ele uma tarefa menor: explicar a diferença entre levar alguém para conhecer um lugar e ocupar esse lugar como se fosse cenário.
 
 **Deadpool:**
 
-— Isso é o começo de uma rivalidade histórica.
+— Posso explicar com um desenho?
 
-**Price:**
+**Arthur:**
 
-— É um jogo.
+— Se o desenho tiver gente vivendo dos dois lados.
 
-A equipe riu. Slayer permaneceu na mesa para a próxima rodada, agora usando o veículo correto.
+Wade desenhou dois portais, uma mesa, uma casa e uma pessoa apontando para a casa com uma expressão irritada. Arthur achou a pessoa pequena demais; Wade a redesenhou maior. Rias guardou o papel para usar na orientação do dia seguinte. Não era um plano completo, mas dizia algo que o mapa de luzes esquecia: os mundos conectados à festa não tinham sido construídos para entretê-la.
 
-### O palco depois da largada
+O Slayer conferiu o corredor e pediu que Price mantivesse uma rota alternativa para quem precisasse voltar à Infinity sem visitar a Terra Oca. Depois voltou à praça. A banda o esperava para a última canção, mas ninguém o chamou ao palco de novo. A conversa sobre portais ficaria para o sexto dia, quando os convidados e anfitriões pudessem responder uns aos outros.
 
-A noite terminou com uma apresentação de bandas. O Slayer perdeu a revanche do simulador por pouco e culpou o controle. Soap ofereceu o próprio controle, e Price disse que aquilo era desculpa. Rias puxou o comandante para perto do palco, e ele ficou até a música final.
+### Uma batida a mais
 
+A última música foi interrompida por uma leitura errada no telão da oficina. O sistema mostrava que o suporte de carga tinha sido aprovado para uso; a inspeção ainda estava pendente. Um soldado que acompanhava a peça percebeu o aviso antes que alguém a levasse ao circuito. Shockwave encontrou a origem: o quadro havia confundido “modelo aceito para revisão” com “peça liberada”. Desligou o selo verde e escreveu a condição por extenso.
 
+Wade chamou aquilo de vitória da linguagem comum sobre o botão bonito. Shockwave não discordou. Dante estava desapontado por adiar o teste, mas preferiu guardar a peça a deixá-la sair com uma aprovação que ninguém dera. A cozinheira, que precisava dela para transportar caixas, perguntou quando teria uma resposta. A mecânica prometeu uma inspeção pela manhã, não um resultado favorável. Era uma diferença pequena para quem queria festa e grande para quem teria de usar o suporte.
 
+A banda retomou do ponto onde parara. Não tentou reproduzir o começo exato. O público acompanhou o refrão novo que surgiu no intervalo, feito de duas palavras que um técnico dissera enquanto corrigia o telão. Deadpool quis reivindicar autoria; os músicos lembraram que ele estava longe do microfone quando as palavras apareceram. Ele pediu coautoria pelo entusiasmo. Ganharam risos e nenhuma assinatura.
 
-### O teste antes do show
-
-A equipe de som e a oficina fizeram um ensaio completo antes da abertura. Os carros permaneceram nos boxes; a banda tocou no palco; Shockwave coordenou a sequência de luzes. O Slayer acompanhou do centro da praça, observando se os sinais continuavam claros mesmo com a música alta.
-
-No terceiro ciclo, uma luz do palco piscou junto com o amarelo do semáforo. A banda parou. Shockwave isolou o circuito e pediu um novo teste.
-
-**Slayer:**
-
-— Não precisa cancelar. Separa os sistemas e confere de novo.
-
-**Shockwave:**
-
-— Executando.
-
-A equipe trabalhou por vinte minutos. O problema era um cabo ligado ao painel errado. Depois de corrigido, repetiram o ensaio duas vezes.
-
-### A corrida dos boxes
-
-Enquanto a banda descansava, os mecânicos organizaram uma competição de carrinhos de ferramenta. Cada equipe empurrava o próprio carrinho por uma pista curta, desviava de cones e parava no sinal. Nada de motor, apenas força e coordenação.
-
-Soap quase virou o carrinho na curva, mas Ghost segurou a caixa de chaves.
-
-**Soap:**
-
-— Eu estava fazendo uma curva dramática.
-
-**Ghost:**
-
-— Você estava perdendo as ferramentas.
-
-**Soap:**
-
-— Mas não perdi.
-
-A equipe da CHARLIE venceu. O Slayer entregou medalhas de papel feitas pelas crianças, uma para cada equipe. Deadpool recebeu a sua com a inscrição “não empurre o carrinho de ré”.
-
-### A bateria interrompida
-
-A corrida seguinte começou com três carros. Na primeira curva, um piloto percebeu que o volante estava vibrando e pediu para parar. O sinal amarelo acendeu. Os outros reduziram e terminaram a volta atrás do carro de segurança.
-
-A mecânica examinou o veículo. O piloto esperou ao lado dela, irritado por ter perdido a bateria. O Slayer aproximou-se.
-
-**Slayer:**
-
-— Você fez o que devia.
-
-**Piloto:**
-
-— Eu queria correr.
-
-**Slayer:**
-
-— E vai correr outra vez quando estiver pronto.
-
-A equipe encontrou um parafuso solto no conjunto da direção. O piloto ficou pálido ao ver a peça. Depois agradeceu ao mecânico que tinha percebido.
-
-### A música que salva o intervalo
-
-Enquanto o carro era revisado, a banda continuou sem amplificação. Bumblebee acompanhou no rádio, em volume baixo. Os visitantes se aproximaram do palco e formaram uma roda. A pausa deixou de parecer espera e virou outro momento da festa.
-
-Rias chamou Slayer para assistir com ela. Ele veio e ficou ao lado de Issei.
-
-**Issei:**
-
-— Você está gostando da música?
-
-**Slayer:**
-
-— Estou.
-
-**Issei:**
-
-— Sem olhar para o semáforo?
-
-O Slayer olhou para o painel uma vez e depois voltou à banda.
-
-**Slayer:**
-
-— Estou aprendendo.
-
-### O retorno do piloto
-
-Depois da revisão, o veículo passou por um teste curto sem público. O piloto voltou à pista na bateria seguinte e completou a volta. A arquibancada aplaudiu mais a chegada dele do que a vitória do carro azul.
-
-O Slayer encontrou o piloto depois.
-
-**Slayer:**
-
-— Melhor agora?
-
-**Piloto:**
-
-— Muito.
-
-**Slayer:**
-
-— Então valeu a pausa.
-
-A equipe encerrou o dia com a banda no palco e os carros em exposição. Price recolheu o rádio por alguns minutos; Deadpool ficou com o microfone, mas deixou a música falar mais alto.
-
-
-### A banda pede uma pausa
-
-Depois da corrida dos mecânicos, a banda pediu cinco minutos de silêncio antes do próximo set. O público continuou conversando, mas sem música. A pausa pareceu estranha no início; logo, as mesas se encheram de conversas que o palco vinha cobrindo.
-
-**Músico:**
-
-— A gente queria ouvir o bairro também.
-
-Deadpool passou o microfone a uma moradora que recitou um poema curto sobre o som das ferramentas pela manhã. O público aplaudiu. Ela devolveu o microfone e foi sentar com a família.
-
-**Slayer:**
-
-— Você não vai chamar mais ninguém?
-
-**Deadpool:**
-
-— Estou deixando o silêncio trabalhar.
-
-**Price:**
-
-— Marca essa data.
-
-A banda voltou ao palco com uma canção mais lenta. Os motores permaneceram desligados. A pausa entrou na programação do dia seguinte por sugestão do conselho.
-
-### O erro do Slayer
-
-Na bateria seguinte, o Slayer aceitou dar a largada. Ele apertou o botão quando o semáforo ainda estava no amarelo. O sistema bloqueou os carros, mas a plateia percebeu o engano.
-
-**Slayer:**
-
-— Eu errei o sinal.
-
-**Deadpool:**
-
-— Quer tentar de novo?
-
-**Slayer:**
-
-— Quero que o técnico confira o painel primeiro.
-
-O técnico verificou o tempo do semáforo. O problema não era o equipamento: o Slayer havia se adiantado. Ele explicou a sequência aos pilotos e fez a segunda largada corretamente. A equipe não transformou o erro em escândalo nem fingiu que não aconteceu.
-
-**Issei:**
-
-— Você podia ter culpado o botão.
-
-**Slayer:**
-
-— Não era culpa dele.
-
-### O final de noite sem pódio
-
-A última corrida do dia terminou com dois carros empatados. O público pediu uma volta de desempate, mas um dos pilotos avisou que o freio estava aquecendo. O Slayer encerrou a bateria e chamou a equipe de inspeção.
-
-**Piloto:**
-
-— Eu queria terminar.
-
-**Slayer:**
-
-— Você terminou a corrida quando avisou.
-
-O carro foi levado ao box e os dois pilotos dividiram o troféu simbólico da bateria. A banda tocou durante a desmontagem das barreiras. Quando o palco apagou, a equipe guardou o equipamento e conferiu o chão da praça.
-
-### O ensaio da banda vizinha
-
-Uma banda local pediu para usar o palco no fim da tarde. O equipamento estava reservado, mas o grupo não fazia parte da programação. Sona verificou o horário e encontrou uma janela de vinte minutos antes da apresentação principal.
-
-**Sona:**
-
-— Pode ser um ensaio aberto. Sem amplificação alta.
-
-**Deadpool:**
-
-— Vinte minutos é pouco.
-
-**Slayer:**
-
-— É o tempo que existe.
-
-O grupo tocou duas músicas e convidou os moradores a cantar junto. A apresentação principal começou no horário. Os músicos locais ficaram para assistir e ajudaram a carregar os instrumentos depois.
-
-### O microfone passa de mão
-
-No encerramento, o apresentador perguntou se alguém queria agradecer a equipe. Uma criança pegou o microfone e agradeceu aos mecânicos por deixarem ver os carros. Depois, a moradora da ronda agradeceu aos músicos por encerrarem no horário.
-
-**Deadpool:**
-
-— O microfone está passando mais do que eu.
-
-**Price:**
-
-— Esse era o plano.
-
-O Slayer falou por último, sem discurso preparado. Disse apenas que no dia seguinte os motores voltariam, mas a praça também teria música e descanso. Os moradores responderam com aplausos, e o palco foi desligado antes das dez.
-
-### A canção dos boxes
-
-Os mecânicos escolheram uma música para tocar durante a inspeção final. A banda acompanhou com instrumentos acústicos, sem motores ligados. O público ouviu a lista de verificações junto da melodia: pneus, freios, cinto, comunicação, rota de saída.
-
-**Issei:**
-
-— Isso é uma música ou um checklist?
-
-**Slayer:**
-
-— Se você lembrar dos dois, funciona.
-
-Deadpool tentou rimar “calibragem” com “largada”. A banda recusou a letra, mas deixou que ele tocasse um tambor pequeno. O ritmo ficou torto e animou os boxes.
+Quando a música terminou, a avó da soldado do Setor 5 já tinha ido embora. A mesa sombreada continuava ocupada por duas pessoas conversando sem gritar. Price pediu que o palco baixasse a luz antes de desligar o som. Os carros permaneceram nos boxes; a pista teria outro momento. O quinto dia tinha começado com um motor tentando entrar numa música e terminara com uma peça esperando inspeção. A praça estava cheia, mas quem morava ali ainda podia fechar a própria janela.
 
 <!-- fim do capítulo 75 -->
 
