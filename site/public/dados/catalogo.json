@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10917603,
+      "bytes": 10918081,
       "linhas": 208461,
-      "sha256": "ed0a835b54063155faea7b550a488d6f7b80daa4f52b64b357dbd4e11cd373fd",
+      "sha256": "b3be877259dd6ae08c1ba9b30753892611e32d928fe2f085057c55e89f82427d",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2481111,
+          "bytes": 2481589,
           "linhas": 60410,
           "linha_inicial": 148052,
-          "sha256": "96a7e587d874a8fbbf07b671aaaa9163ecbb7738300e2995a63ad16383ce9fad",
+          "sha256": "a70c7158893703465312e150d0486f39daba53ba285bd2245941eee6ed5411cb",
           "extra": false,
           "capitulos": [
             {
@@ -8221,7 +8221,7 @@
             {
               "t": "Capítulo 63 — A assembleia dos vizinhos",
               "n": "63",
-              "p": 3311,
+              "p": 3389,
               "x": false
             },
             {
@@ -9958,14 +9958,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-17T19:24:59.005Z",
+    "quando": "2026-12-17T19:28:08.600Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10917603,
-        "sha256": "ed0a835b54063155faea7b550a488d6f7b80daa4f52b64b357dbd4e11cd373fd",
+        "bytes": 10918081,
+        "sha256": "b3be877259dd6ae08c1ba9b30753892611e32d928fe2f085057c55e89f82427d",
         "partes": 26
       },
       {
