@@ -1,6 +1,6 @@
 # Oficina editorial — origem do Slayer
 
-Estes arquivos são **capítulos em revisão**, ainda fora do arco publicado. A [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218) acompanha o trabalho e o [plano 90–131](../../../docs/PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md) define a ordem pretendida. O [rascunho integral anterior](../arco-26-viagens-ao-inferno-doom.md) continua intacto.
+Estes arquivos preservam a **versão de trabalho** dos capítulos 90–131, agora integrada ao [arco 26](../../cronicas-da-baluarte/26-o-outro-lado.md). A [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218) acompanha a revisão e o [plano 90–131](../../../docs/PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md) registra a estrutura. O [rascunho integral anterior](../arco-26-viagens-ao-inferno-doom.md) continua preservado. Alterações futuras no texto publicado devem ser feitas no arquivo do arco.
 
 | Faixa | Estado nesta oficina |
 | --- | --- |
@@ -18,6 +18,6 @@ Estes arquivos são **capítulos em revisão**, ainda fora do arco publicado. A 
 | 112 | Rascunho escrito: guerra maior dos Sentinelas e primeiro Atlan, com limitações da máquina original e distinção explícita do DEUS IRAE. |
 | 113 | Rascunho escrito: Serrat, Atlan e aliados em campanha, com a diferença entre a máquina original e o futuro DEUS IRAE. |
 | 114 | Rascunho adaptado: vazamento da rota, ataque ao portão interno e julgamento, com a cena repetida removida e os nomes alinhados à nova sequência. |
-| 115–131 | Primeira versão integral escrita; capítulos ainda curtos para a meta de 15–25 minutos. Revisar ritmo, ampliar cenas e conferir toda a cronologia antes da integração. |
+| 115–131 | Integrados ao arco 26 após ampliação e conferência estrutural; manter a revisão literária e de duração em acompanhamento na issue. |
 
-Não reunir estes arquivos automaticamente com a história principal. Quando todos os capítulos estiverem prontos, deslocar a corrida e a manhã seguinte atualmente numeradas 90–91 para 132–133, reconstruir o original reunido e verificar a biblioteca. A identidade **Atlan modificado = DEUS IRAE** é decisão confirmada pelo autor para esta continuidade, não um fato a atribuir aos jogos.
+A corrida e a manhã seguinte foram deslocadas para os capítulos 132–133. O original reunido e a biblioteca foram regenerados e verificados. A identidade **Atlan modificado = DEUS IRAE** é decisão confirmada pelo autor para esta continuidade, não um fato a atribuir aos jogos.

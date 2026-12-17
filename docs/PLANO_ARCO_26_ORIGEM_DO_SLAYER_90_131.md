@@ -1,8 +1,8 @@
 # Arco 26 — plano da origem do Slayer, capítulos 90–131
 
-> **Estado:** planejamento editorial solicitado pelo autor. A sequência completa ainda **não foi escrita nem recolocada** na história principal. O [rascunho integral das duas viagens](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) permanece preservado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218). A sequência ativa termina, por enquanto, com a corrida e a manhã seguinte nos capítulos 90–91. Ao inserir esta versão, deslocar essas cenas para depois do 131, sem apagá-las.
+> **Estado:** sequência 90–131 integrada ao arco 26; corrida e manhã seguinte deslocadas para 132–133. O [rascunho integral anterior](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) permanece preservado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218).
 
-**Andamento:** a [oficina editorial](../historias/rascunhos/origem-slayer-90-131/LEIA-ME.md) contém uma primeira versão de 90–131. Os capítulos 115–131 ainda precisam de ampliação e revisão de continuidade. O texto publicado permanece inalterado até a revisão da sequência inteira.
+**Andamento:** a [oficina editorial](../historias/rascunhos/origem-slayer-90-131/LEIA-ME.md) preserva a versão integrada de 90–131. A história principal agora chega ao capítulo 133. A revisão literária e de duração continua acompanhada pela issue #218.
 
 ## O que esta revelação precisa responder
 
@@ -72,7 +72,7 @@ O presente da festa enquadra a conversa. A primeira visita de Rias mostra uma **
 | 130 | Depois do combate, a PPDC vê uma ameaça possível; Slayer encontra Pentecost, Mako e os pilotos. Checam danos, identidade do Campeão e limites da ajuda. | O primeiro contato transforma vitória em responsabilidade. |
 | 131 | No presente, Rias e o grupo confrontam o relato com o que sabiam. Slayer responde o que pode e reconhece o que não sabe; Infinity volta à festa. | A chegada à PPDC ganha sentido sem apagar o começo já publicado. |
 
-**Após o 131:** deslocar a corrida final e a manhã seguinte, hoje nos capítulos 90–91, para **132–133** quando os novos capítulos estiverem prontos. A corrida não ocorre durante a missão da Infinity. O capítulo 133 mantém as consequências duradouras no bairro. Não renumerar a história ativa apenas para abrir espaço vazio.
+**Após o 131:** a corrida final e a manhã seguinte passaram para **132–133**. A corrida acontece após o retorno da Infinity; o capítulo 133 mantém as consequências duradouras no bairro.
 
 ## Verificações obrigatórias antes da redação
 
@@ -84,4 +84,4 @@ O presente da festa enquadra a conversa. A primeira visita de Rias mostra uma **
 6. **Escala e perspectiva:** Rias vê uma área isolada na primeira visita e uma região maior da nave. Não estabelecer uma medida exata para todo o Inferno a partir de uma janela.
 7. **Duração:** buscar 15–25 minutos de leitura por capítulo, com cenas, decisões e diálogo próprios; não alongar resumos de missões para bater contagem. Conferir progressão e repetição a cada bloco antes de integrar.
 
-O rascunho da issue #218 é matéria-prima: preservar boas cenas, falas e reações, mas reordenar ou substituir as partes que contradizem os jogos, a identidade Atlan/DEUS IRAE ou o arco 1. A integração final exige leitura de continuidade, atualização do original combinado, Atlas, testes do site e revisão em PR.
+O rascunho da issue #218 permanece como matéria-prima preservada. A versão integrada reordenou ou substituiu trechos que contradiziam os jogos, a identidade Atlan/DEUS IRAE ou o arco 1. O original combinado, o Atlas e o site foram regenerados; a revisão literária continua acompanhada pela issue.
