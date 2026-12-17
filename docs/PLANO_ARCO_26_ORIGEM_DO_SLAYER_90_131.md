@@ -2,7 +2,7 @@
 
 > **Estado:** planejamento editorial solicitado pelo autor. A sequência completa ainda **não foi escrita nem recolocada** na história principal. O [rascunho integral das duas viagens](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) permanece preservado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218). A sequência ativa termina, por enquanto, com a corrida e a manhã seguinte nos capítulos 90–91. Ao inserir esta versão, deslocar essas cenas para depois do 131, sem apagá-las.
 
-**Andamento:** a [oficina editorial](../historias/rascunhos/origem-slayer-90-131/LEIA-ME.md) contém cenas separadas e ainda em revisão para 90–101, o novo capítulo 102, a adaptação do 103 e rascunhos de 104–110. A faixa 111–131 ainda precisa ser escrita. O texto publicado permanece inalterado até a revisão da sequência inteira.
+**Andamento:** a [oficina editorial](../historias/rascunhos/origem-slayer-90-131/LEIA-ME.md) contém capítulos em revisão de 90–112. A faixa 113–131 ainda precisa ser escrita. O texto publicado permanece inalterado até a revisão da sequência inteira.
 
 ## O que esta revelação precisa responder
 
@@ -21,7 +21,7 @@ O relato é do Slayer, que fala, escolhe palavras, interrompe a si mesmo e respo
 | *DOOM (2016)*, *Eternal* e *The Ancient Gods* | Despertar, invasão da Terra, Ícone do Pecado, confronto com Davoth e selamento posterior. | A saída desse selamento e a ponte para *Pacific Rim* são próprias da fanfic. |
 | Arco 1 da Baluarte | DEUS IRAE/Atlan modificado com 160 m, Campeão do Inferno na baía, combate inferior a noventa segundos, reação dos pilotos e primeira conversa com Pentecost. | Mostrar o lado do Slayer sem alterar a ordem e os fatos observados pela PPDC. |
 
-As informações oficiais usadas para a ordem geral são a [antologia da Bethesda](https://gear.bethesda.net/blogs/news/doom-anthology), a [apresentação de *The Dark Ages* e do Atlan](https://doom.bethesda.net/en), a [descrição de *Revelations*](https://slayersclub.bethesda.net/en-US/news/doom-the-dark-ages-revelations-revealed), o [guia de *Eternal*](https://slayersclub.bethesda.net/en-US/news/doom-eternal-campaign-guide) e a [apresentação de *The Ancient Gods – Part Two*](https://bethesda.net/en-US/news/ancient-gods-part-two). Conferir acontecimentos específicos nos jogos antes de redigir cada bloco; páginas promocionais não substituem o texto das cenas. *DOOM 3* aparece como reinterpretação na antologia, não como episódio automático da mesma vida.
+As informações oficiais usadas para a ordem geral são a [antologia da Bethesda](https://gear.bethesda.net/blogs/news/doom-anthology), a [apresentação de *The Dark Ages* e do Atlan](https://doom.bethesda.net/en), a [descrição de *Revelations*](https://slayersclub.bethesda.net/en-US/news/doom-the-dark-ages-revelations-revealed), o [guia de *Eternal*](https://slayersclub.bethesda.net/en-US/news/doom-eternal-campaign-guide) e a [apresentação de *The Ancient Gods – Part Two*](https://bethesda.net/en-US/news/ancient-gods-part-two). Uma [entrevista com os criadores sobre *Revelations*](https://frvr.com/blog/news/doom-the-dark-ages-revelations-devs-are-not-allowed-to-say-if-the-dlc-marks-the-end-of-the-dark-ages-era-but-its-a-satisfying-ending-nonetheles/) esclarece que o DLC não alcança o aprisionamento anterior a 2016. Conferir acontecimentos específicos nos jogos antes de redigir cada bloco; páginas promocionais não substituem o texto das cenas. *DOOM 3* aparece como reinterpretação na antologia, não como episódio automático da mesma vida.
 
 ## Estrutura dos capítulos
 
@@ -54,7 +54,7 @@ O presente da festa enquadra a conversa. A primeira visita de Rias mostra uma **
 | 112 | *The Dark Ages*: guerra em larga escala, escolhas táticas e presença do Atlan **original**. | O leitor encontra a máquina antes de ela se tornar o DEUS IRAE. |
 | 113 | Atlan, Serrat e aliados em campanha; delimitar o que a máquina podia fazer naquela fase. | A versão de 160 m ainda não existe aqui. |
 | 114 | Rupturas de confiança, manipulação e consequências da campanha dos Sentinelas. | Por que ele desconfia de promessas de vitória sem custo. |
-| 115 | A fase de *Revelations* e a prisão ligada a essa era, conferida contra o jogo. | Esta prisão precede *DOOM (2016)*; não é o selo após Davoth. |
+| 115 | A fase de *Revelations* e a lacuna posterior até o aprisionamento anterior a *DOOM (2016)*. | O DLC não mostra esse aprisionamento; separá-lo do selo após Davoth. |
 | 116 | O despertar em *DOOM (2016)* e o retorno à luta em Marte. | O que mudou enquanto esteve ausente. |
 | 117 | Argent, UAC e Samuel Hayden: cooperar não significa concordar. | O Slayer pode ser direto e falar muito sem perder sua firmeza. |
 | 118 | Desfecho da campanha de 2016 e separação do Slayer do objetivo de Hayden. | A guerra continua sem uma resposta simples. |
@@ -78,7 +78,7 @@ O presente da festa enquadra a conversa. A primeira visita de Rias mostra uma **
 
 1. **Primeiro capítulo do arco 1:** a PPDC observa o Campeão antes da chegada do DEUS IRAE; o impacto na baía e a luta vêm antes do contato no heliponto. O antigo rascunho do capítulo 126 antecipa um chamado à PPDC antes da queda: corrigir esse ponto ao reutilizar o material.
 2. **Atlan = DEUS IRAE:** decisão do autor para esta fanfic. Evitar apresentá-los como duas máquinas. O Atlan dos jogos e sua versão modificada devem ser distinguíveis no tempo e na escala; não chamar a alteração de fato oficial de *DOOM*.
-3. **Duas prisões/selamentos:** a fase anterior a 2016 e o selo posterior a Davoth não são o mesmo episódio. Conferir *Revelations* antes de fixar detalhes de sua prisão.
+3. **Duas prisões/selamentos:** o aprisionamento anterior a 2016 e o selo posterior a Davoth não são o mesmo episódio. *Revelations* sucede *The Dark Ages* e não encerra com o Slayer no sarcófago anterior a 2016; a passagem entre esses fatos permanece uma lacuna do cânone e não deve ser atribuída ao DLC.
 4. **Alianças antes da PPDC:** o arco 1 mostra Optimus, Chief, Dante, Vergil, Kratos, Jin-Woo e outros acessíveis ao Slayer. O relato deve explicar quando os conheceu na continuidade da fanfic, sem colocá-los retroativamente nas cenas canônicas dos jogos.
 5. **Vozes:** o arco 1 contém uma frase que o retrata como alguém que “nunca precisa” falar, mas já lhe dá diálogo no capítulo 3. Tratar o silêncio do combate como foco naquela luta, não como incapacidade ou isolamento permanente.
 6. **Escala e perspectiva:** Rias vê uma área isolada na primeira visita e uma região maior da nave. Não estabelecer uma medida exata para todo o Inferno a partir de uma janela.
