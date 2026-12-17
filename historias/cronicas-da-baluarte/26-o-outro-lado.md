@@ -49936,607 +49936,173 @@ O Slayer ouviu a conversa e acrescentou que os soldados com filhos deveriam esco
 
 ## Capítulo 74 — O bairro acorda
 
-### A primeira manhã
+### Quem chegou sem querer ver a pista
 
-O quarto dia do evento começou com cheiro de pão, carne na brasa e café. As churrasqueiras ao ar livre abriram no horário combinado. A oficina recebeu visitantes em grupos pequenos. A pista de demonstração permaneceu fechada até a inspeção final.
+Na manhã do quarto dia, as primeiras famílias entraram pelo portão carregando bolsas, brinquedos e perguntas. O circuito ainda estava fechado. Algumas tinham vindo porque ouviram falar de carros e Jaegers; outras queriam almoçar com soldados que só viam entre missões. A representante dos moradores recebeu o primeiro grupo e explicou a diferença entre a praça aberta e os alojamentos. Mostrou o caminho da clínica, o banheiro acessível e a área onde as crianças poderiam esperar enquanto os adultos procuravam conhecidos.
 
-Deadpool vestia um avental com a frase “chef de segurança alimentar”. Price verificou a temperatura dos refrigeradores e encontrou etiquetas em tudo.
+A filha de uma soldado da ALFA correu até a mãe antes que Rias terminasse de entregar o mapa. A soldado estava de uniforme e trazia uma caixa de ferramentas; deixou a caixa numa bancada antes de abraçá-la. A menina perguntou se podia entrar na casa onde a mãe morava. A soldado disse que sim, mas primeiro terminaria um serviço rápido. Rias viu que a resposta era diferente da que um visitante qualquer receberia. Aquele quarto era casa de alguém, não parte da exposição.
 
-**Price:**
+**Rias:**
 
-— Quem organizou isso?
+— Posso levar sua filha até a praça enquanto você termina?
 
-**Deadpool:**
+**Soldado da ALFA:**
 
-— A Sona. Eu só desenhei os adesivos.
+— Obrigada. Mostra onde fica o banco azul. Ela acha que fui eu quem pintou.
 
-### As histórias da equipe
+A menina respondeu que sabia que a mãe não tinha pintado, mas queria conferir se a cor continuava igual. Rias levou-a até lá. No caminho, passaram pelo carro da BRAVO que ganhara uma placa de papelão e nenhum troféu. A menina preferiu o banco. A mãe lhe enviara uma fotografia dele meses antes, quando a praça ainda estava em obra. Agora podia sentar-se ali.
 
-Em vez de um palco com discursos, o evento começou com mesas de conversa. Cada equipe contou uma história curta de viagem, missão ou vida cotidiana. O público ouviu o Soap descrever uma operação que terminou porque ele perdeu a chave do veículo, e depois o Ghost contar a mesma história com os detalhes certos.
+Issei apareceu com uma caixa de água e sucos. Deadpool o seguia oferecendo medalhas de papel a quem chegasse sem pedir uma fotografia de um gigante. A menina pegou uma medalha, olhou para Optimus ao longe e disse que pediria a fotografia depois. Wade declarou que o prêmio continuava válido porque a ordem das ações importava. Issei perguntou quem escrevera aquela regra. Wade respondeu que acabara de escrevê-la.
 
-**Soap:**
+### O tamanho de uma conversa
 
-— A chave não foi perdida. Foi reposicionada.
+Optimus recebeu as famílias no Pátio dos Gigantes, mas ficou longe da passagem principal. Crianças precisavam poder escolher se queriam se aproximar. Uma delas se assustou com a sombra do Jaeger inerte e pediu para voltar à praça. O pai aceitou. Optimus se abaixou o quanto o espaço permitia e disse que o pátio continuaria ali se ela mudasse de ideia. A criança perguntou se ele ficaria também. Ele respondeu que ficaria até a troca da equipe de visitação.
 
-**Ghost:**
-
-— Dentro da geladeira.
-
-O Slayer falou depois. Não contou uma batalha. Falou sobre voltar para um lugar e encontrar gente que esperava por você.
-
-**Slayer:**
-
-— A equipe não é só quem luta junto. É quem percebe quando alguém voltou cansado e deixa comida na mesa.
-
-O Price olhou para ele, lembrando do café que o comandante tinha bebido no Submundo. Deadpool baixou o microfone por um momento, respeitando a pausa.
-
-### A primeira apresentação
-
-À tarde, os carros foram exibidos na pista fechada. O público ficou atrás das barreiras. Os motores aceleraram apenas o bastante para demonstrar o trabalho da oficina. Não houve disputa de velocidade.
-
-Issei assistiu ao lado de Rias e perguntou se poderia fazer uma volta como passageiro. O Slayer conferiu o veículo, o piloto e o equipamento antes de permitir.
-
-**Slayer:**
-
-— Uma volta. Com cinto. Se quiser parar, avisa.
-
-**Issei:**
-
-— Entendido.
-
-Rias também embarcou. A volta foi curta, segura e ainda assim barulhenta o bastante para fazer Deadpool narrar como se fosse uma final de campeonato. Quando voltaram, Issei ria; Rias fingia que não tinha gostado.
-
-
-
-### A festa das famílias
-
-O quarto dia foi dedicado às famílias do bairro. As crianças receberam mapas ilustrados dos setores, com desenhos em vez de códigos. A equipe de saúde ofereceu uma visita guiada à clínica, e o Optimus mostrou como funcionava a área de abrigo.
-
-Rias acompanhou um grupo de crianças. O Slayer ficou na praça, onde uma menina perguntou se poderia conhecer os soldados.
-
-**Slayer:**
-
-— Pode, se eles também quiserem.
-
-**Criança:**
-
-— Eles são seus amigos?
-
-**Slayer:**
-
-— São minha equipe. E meus amigos.
-
-Ela perguntou qual era a diferença. O Slayer chamou Price, que explicou que às vezes as duas coisas eram a mesma coisa e às vezes não.
-
-### O mapa de lembranças
-
-Rias organizou uma mesa onde os visitantes podiam marcar de onde tinham vindo. No fim do dia, o mapa estava cheio de pontos: Terra, Submundo, Terra Oca e lugares que ninguém sabia pronunciar. O Issei tentou escrever o nome de cada mundo corretamente.
-
-**Sona:**
-
-— Você não precisa memorizar todos.
-
-**Issei:**
-
-— Quero lembrar de quem veio.
-
-O Slayer ouviu e ajudou a escrever três nomes que Issei não conhecia. Falou com cada visitante para confirmar a pronúncia.
-
-### A história de Kratos
-
-À noite, a equipe abriu espaço para histórias sem combate. Kratos contou sobre aprender a viver com a família depois de uma vida inteira de guerra. Não explicou tudo, mas falou do silêncio em casa e de como seus filhos tinham ensinado que ficar também era uma escolha.
-
-Asia ouviu perto da mesa. O Slayer não desviou o olhar.
+Kratos observava do outro lado, sentado à sombra. Um garoto lhe perguntou por que ele não estava junto aos gigantes. Kratos disse que alguns deles ocupavam menos espaço quando se sentavam. O garoto pensou na resposta como se fosse uma charada. Depois lhe mostrou um desenho da máquina enorme. Tinha acrescentado portas e janelas em lugares onde não havia nenhuma.
 
 **Kratos:**
 
-— Força serve para proteger. Mas não ensina como permanecer.
+— Quem mora aí?
 
-O salão ficou quieto. Então uma criança perguntou se ele sabia fazer panquecas. Kratos respondeu que não. Soap prometeu ensinar no dia seguinte.
+**Garoto:**
 
-**Kratos:**
+— Quem couber.
 
-— Não preciso aprender.
+Kratos devolveu o desenho com cuidado. Não corrigiu as proporções. Rias, que passava com a menina do banco azul, ouviu a conversa e perguntou se ele pretendia contar alguma história às crianças. Ele disse que não tinha preparado uma. O garoto pediu uma sobre a vez em que uma coisa grande precisou de ajuda de uma coisa pequena. Kratos ficou em silêncio tempo suficiente para decidir que podia contar algo sem transformar sua vida num espetáculo. Falou de uma porta pesada, de duas pessoas empurrando e da terceira que percebeu a tranca ainda fechada. O garoto disse que essa terceira pessoa tinha vencido. Kratos respondeu que ninguém precisava vencer para a porta abrir.
 
-**Asia:**
+Deadpool tentou registrar “campeonato de portas” no papelão. A filha da soldado da ALFA disse que a história não tinha competição. Ele escreveu “cancelado por decisão do público” e foi buscar mais lápis. O Slayer viu o quadro ao passar. Perguntou a Kratos se precisava de uma saída daquela roda. Kratos respondeu que as crianças não lhe tinham pedido uma lição sobre deuses; por isso ficaria mais um pouco.
 
-— Pode aprender mesmo assim.
+### O caminho dos pais
 
-Kratos não recusou de novo.
+A praça encheu depois do almoço. Mães, pais e responsáveis procuravam soldados que conheciam pelo nome, enquanto visitantes de outros mundos tentavam entender os setores. A rota para os alojamentos voltou a confundir alguém: uma placa temporária que indicava “área residencial” parecia convidar o público a entrar. Sona pediu que o aviso fosse refeito com as palavras “acesso somente com moradores”. Uma soldado que vivia naquela rua disse que preferia receber sua família sem ter de mostrar um documento a cada porta. O posto concordou em usar a lista de convidados autorizados pelos residentes, sem publicar nomes no quadro da praça.
 
+Rias acompanhou a soldado até a entrada para ver se a mudança funcionava. Encontrou o pai dela esperando ao lado de duas crianças menores. Ele não reclamou do controle; queria saber por que o mapa público o conduzia ao Pátio dos Gigantes. A soldado explicou que aquela era a rota de visitantes, não a de casa. O pai riu: tinha atravessado meio mundo para almoçar com a filha e quase terminara diante de um robô maior que seu prédio.
 
-
-
-### O mapa vira brincadeira
-
-Os mapas ilustrados dos nove setores ganharam adesivos. As crianças podiam marcar onde tinham brincado, comido ou visto uma apresentação. O painel ficou tão colorido que Shockwave pediu uma cópia digital antes que alguém colasse adesivos sobre as rotas de emergência.
-
-**Criança:**
-
-— A nave fica no setor dez?
-
-**Shockwave:**
-
-— A nave não pertence aos setores.
-
-**Criança:**
-
-— Então fica no céu?
+O Slayer chegou com uma versão corrigida do mapa, ainda sem impressão final. Pediu ao pai que o levasse pelo caminho que realmente usaria, para descobrir onde as setas deixavam de fazer sentido. O homem mostrou duas esquinas. Na primeira, a cor do setor era parecida com a da clínica. Na segunda, a placa ficava atrás de uma árvore. O comandante marcou ambos os pontos.
 
 **Slayer:**
 
-— Essa resposta serve.
+— O mapa funcionava para quem o fez. Não para quem chegou agora.
 
-Rias conduziu uma visita à clínica. A equipe médica mostrou a sala de descanso e explicou que era possível pedir ajuda sem interromper a festa inteira. Akeno acompanhou as crianças que preferiam lugares silenciosos; Koneko ficou na área de jogos, fingindo que não estava participando.
+**Pai da soldado:**
 
-### O pequeno Optimus
-
-Optimus sentou no gramado e deixou as crianças compararem o tamanho das mãos. Nenhuma subiu nele sem permissão; cada uma perguntou antes, e ele respondia com calma. Issei ajudou a organizar a fila.
-
-**Issei:**
-
-— Uma de cada vez. Ele consegue ouvir todo mundo, mas não precisa gritar.
-
-Uma menina perguntou ao Optimus se ele sentia falta de casa. Ele disse que sim, mas que amigos podiam fazer um lugar novo parecer familiar. Rias ouviu e olhou para a praça cheia.
-
-### Histórias que aproximam
-
-Na mesa comunitária, moradores contaram como tinham chegado ao bairro. Um trabalhava na oficina; outra conheceu a equipe médica durante uma emergência; uma família tinha se mudado por causa da proximidade da clínica. A Baluarte ouviu histórias de gente que não era soldado nem convidado de outro mundo.
-
-Slayer ficou na roda. Quando lhe perguntaram se ele pretendia permanecer, respondeu sem prometer o que não podia garantir.
+— Vocês constroem portais e perdem para uma árvore?
 
 **Slayer:**
 
-— Enquanto a equipe estiver aqui, vou cuidar para que este lugar continue seguro.
+— Frequentemente. A árvore estava aqui primeiro.
 
-A moradora que tinha perguntado sobre reclamações assentiu. A promessa era limitada, mas concreta.
+Rias riu, e o pai da soldado também. A equipe de manutenção moveu a placa sem tocar na árvore. Era uma correção permanente o bastante para valer além daquela semana. A soldado levou a família para almoçar quando terminou o turno. Nenhum deles precisava explicar a festa inteira antes de comer.
 
+### Um carro para quem não queria correr
 
+Issei encontrou um grupo de crianças junto ao carro da BRAVO. Uma delas queria saber se poderia dar uma volta. A soldada proprietária explicou que o veículo continuava trabalhando e não entraria no circuito naquele dia. Em vez de prometer uma experiência que não podia oferecer, abriu a porta com o motor desligado e mostrou onde guardavam as caixas de ferramentas durante a reforma. As crianças fizeram perguntas sobre bancos, rádio e a porta de cor diferente. Ninguém perguntou a velocidade máxima.
 
+Dante chegou para defender o vermelho, estacionado a poucos metros. Disse que o seu carro era mais bonito. Uma menina perguntou se também podia levar remédios à clínica. Ele admitiu que não tinha preparado espaço para caixas. Deadpool anotou “BRAVO 1, vermelho 0” num placar que ninguém havia pedido. Dante protestou. A mecânica da CHARLIE sugeriu que ele resolvesse a diferença construindo um suporte de carga removível. Ele aceitou pela provocação, mas pediu que a oficina o ajudasse a fazer algo que não atrapalhasse os passageiros.
 
-### Os pequenos também correm
+A soldada da BRAVO participou do desenho. O desafio deixou de ser beleza contra utilidade quando descobriram que o suporte poderia servir à cozinha durante as entregas. A menina que fizera a pergunta escolheu a cor de uma peça cenográfica. A peça verdadeira ficou sem tinta até passar pela inspeção. Wade inventou um troféu para a primeira ideia que obrigara Dante a pensar em bagagens. A criança disse que preferia ver a peça funcionando. Deadpool suspendeu o prêmio.
 
-O quarto dia reservou a pista menor para carrinhos elétricos. As crianças escolhiam equipes, criavam bandeiras e davam nomes aos veículos. O Optimus montou uma arquibancada com caixas vazias; os pais sentaram no chão para acompanhar.
+Rias observou Issei explicar a diferença entre a bancada de treino e o suporte que seria usado de verdade. Ele sabia pouco, mas sabia agora quando não tocar. Kiba, ao lado, mostrou à criança como marcar uma medida num papel sem encostar no carro. A oficina ganhara plateia no dia anterior; naquele dia precisava aprender a dizer sim a perguntas e não a pressas.
 
-A corrida tinha largada por semáforo, curvas largas e uma linha de chegada feita de fita colorida. Koneko ficou como juíza. Deadpool tentou inscrever um carrinho sem piloto, alegando que o veículo era “autônomo e emocionalmente preparado”.
+### O uniforme na fotografia
 
-**Koneko:**
+A menina do banco azul pediu uma fotografia com a mãe. A soldado olhou para o uniforme marcado de trabalho e perguntou se a filha preferia esperar até que pudesse trocar de roupa. A menina disse que queria aquela roupa. Era assim que reconhecia a mãe nas chamadas de vídeo feitas entre missões, e as marcas de giz mostravam que ela tinha ajudado a pintar o bairro.
 
-— Precisa ter uma criança inscrita.
+Rias ofereceu o telefone para tirar a foto. No enquadramento, a caixa de ferramentas ocupava metade da imagem. A soldado tentou tirá-la. A menina pediu que ficasse. Queria mostrar aos colegas que a mãe trabalhava com coisas que podiam ser consertadas, não só com máquinas que pareciam grandes demais para alguém tocar. Optimus passou ao fundo. A soldado perguntou se elas deveriam refazer a fotografia para incluí-lo por inteiro. A menina respondeu que a mãe já estava inteira.
 
-**Deadpool:**
-
-— Posso ser criança por cinco minutos?
-
-**Koneko:**
-
-— Não.
-
-### Rias no banco do passageiro
-
-Issei ganhou uma bateria de demonstração com a Rias no banco ao lado. A mecânica acompanhou o percurso. O carro percorreu a pista devagar, parou no sinal vermelho e esperou o verde. Issei fez a curva sem acelerar demais.
+O Slayer ouviu a última frase enquanto voltava da pista. Não comentou a fotografia. A menina se aproximou e perguntou por que ele também continuava de uniforme num dia de festa. Ele se agachou para não obrigá-la a olhar para cima o tempo todo. Disse que aquele traje fazia parte do que usava para trabalhar e que não precisava fingir ser outra pessoa para descansar com os amigos. O equipamento permaneceria com quem sabia usá-lo. A filha da soldado respondeu que a mãe também dizia isso sobre as ferramentas, só que costumava deixá-las no lugar errado na cozinha de casa. A mãe protestou; o Slayer admitiu que fazia o mesmo com algumas peças.
 
 **Rias:**
 
-— Você está mais concentrado do que quando luta.
-
-**Issei:**
-
-— No carro, não tem armadura para me salvar.
-
-**Mecânica:**
-
-— Tem cinto, freio e uma equipe olhando. Mas você ainda precisa dirigir com atenção.
-
-Na chegada, Issei perguntou se Rias tinha gostado. Ela disse que sim e admitiu que tinha segurado o apoio do banco na curva.
-
-### O desfile dos moradores
-
-À tarde, os moradores levaram seus próprios carros para uma exposição parada. Alguns estavam velhos, outros tinham sido restaurados pela oficina. Cada pessoa contou uma memória ligada ao veículo. Um homem mostrou a caminhonete que usava para levar a família em viagens; uma mulher trouxe a moto que herdara da irmã.
-
-O Slayer ouviu todas as histórias. Deadpool, que tinha chegado para narrar, baixou o microfone e deixou que cada dono falasse.
-
-**Morador:**
-
-— O carro não é rápido. Mas me trouxe até aqui.
+— Eu esperava uma resposta solene.
 
 **Slayer:**
 
-— Então fez o que precisava.
+— Ela perguntou sobre roupa, não sobre uma guerra.
 
-O aplauso foi maior do que para os veículos mais caros.
+A menina pediu uma segunda fotografia. Desta vez incluiu o banco azul e, ao fundo, uma pequena parte da sombra de Optimus. Gostou das duas por razões diferentes. Rias enviou os arquivos para a soldado sem publicar nenhum nome ou endereço. A família escolheria depois o que mostrar aos outros. A festa enchia as ruas de câmeras, mas isso não tornava a vida dos moradores propriedade do público.
 
+### O pedido de silêncio
 
+Uma avó chegou para ver a neta, soldado do Setor 5, e pediu uma mesa longe da música. A praça tinha bancos livres, mas todos ficavam perto do palco ou da pista. Rias chamou a representante dos moradores. A mulher mostrou um corredor sombreado que não fazia parte do mapa de atrações. A avó sentou ali e disse que conseguiria conversar sem gritar. Outras duas famílias se juntaram depois.
 
+Wade apareceu com um microfone e anunciou que descobrira “a mesa secreta da paz”. A avó pediu que ele desligasse o aparelho antes de apontar para ela. Ele obedeceu. Sentou por um momento, recebeu um prato e conseguiu conversar numa voz normal. Quando quis voltar a narrar a festa, deixou o microfone ligado na mesa de som para não começar a falar alto sem perceber.
 
-### O grid dos pequenos
+O Slayer foi levado ao mesmo canto por uma soldado que achou que ele precisava comer. Ele reconheceu a avó, que lhe perguntou se todos os eventos da Baluarte exigiam tanta maquinaria. O comandante disse que as equipes tinham crescido demais para caber numa única sala e continuavam ruins em pedir mesas menores. Ela respondeu que a mesa pequena era a melhor parte que vira. Ele não discutiu.
 
-O quarto dia começou com uma pista menor montada no gramado. Carrinhos elétricos davam voltas em curvas largas, com mini semáforos e bandeiras coloridas. As crianças escolhiam as cores das equipes e decoravam os veículos com adesivos. O Optimus construiu uma arquibancada baixa com caixas reforçadas; os pais sentaram no chão ao redor.
-
-Deadpool apareceu com um carrinho sem piloto e um capacete grande demais para a cabeça.
-
-**Deadpool:**
-
-— Inscrevo o veículo autônomo.
-
-**Koneko:**
-
-— Só crianças podem pilotar.
-
-**Deadpool:**
-
-— E se eu disser que sou criança por dentro?
-
-**Koneko:**
-
-— Não.
-
-A equipe médica conferiu os cintos e a carga das baterias. A largada ficou por conta do Slayer, que se abaixou para ficar na altura das crianças.
-
-**Slayer:**
-
-— Quando o sinal ficar verde, começa. Se ficar vermelho, para. Entenderam?
-
-As crianças assentiram. Uma perguntou se podia buzinar. O Slayer confirmou.
-
-### Issei e Rias no carro de demonstração
-
-Mais tarde, Issei pediu para dar uma volta na pista grande. A mecânica da CHARLIE escolheu um carro de demonstração, colocou Rias no banco ao lado e ficou no banco traseiro. O Slayer verificou os cintos e explicou os sinais.
-
-**Slayer:**
-
-— Uma volta. Segue a linha. Se fechar, você para.
-
-**Issei:**
-
-— Entendi.
-
-**Rias:**
-
-— E se ele começar a narrar a própria volta?
-
-**Slayer:**
-
-— Aí eu paro o carro.
-
-Issei riu. A volta foi lenta, mas a arquibancada tratou como uma final. Ele parou no vermelho, esperou a liberação e completou o circuito sem tocar nas barreiras. Rias admitiu que tinha segurado o apoio na curva.
-
-**Issei:**
-
-— Você estava com medo?
-
-**Rias:**
-
-— Eu estava observando.
-
-**Mecânica:**
-
-— Estava segurando o apoio.
-
-Rias olhou para ela, e todos riram.
-
-### O banco do passageiro
-
-Depois da exposição, a dona da caminhonete ofereceu a Rias uma volta curta pelo circuito, em velocidade de demonstração. Rias aceitou e chamou a filha da moradora para escolher a música. A menina preferiu ouvir o motor, porque conhecia o barulho desde as viagens de família.
-
-**Moradora:**
-
-— Meu pai dizia que uma boa viagem termina com todo mundo ainda disposto a contar a história.
-
-Rias olhou para as arquibancadas. Slayer conversava com Issei e apontava as marcas de desaceleração. Deadpool tentava tirar uma fotografia em que aparecessem a caminhonete, a moto e a bicicleta elétrica; nunca conseguia enquadrar as três.
-
-Quando o veículo parou, Rias contou à menina que também tinha memórias ligadas a viagens, mas quase nenhuma começava num carro. A menina pediu uma história da Infinity. Rias prometeu contar na área de descanso, longe da pista. A caminhonete voltou à exposição, ainda com a música desligada.
-
-### O fim de tarde
-
-As crianças escolheram um carrinho azul como vencedor da bateria. O troféu era um volante de brinquedo pintado de dourado. Deadpool tentou pedir recurso, mas Koneko mostrou a contagem dos votos. Ele aceitou o resultado e pediu para segurar o troféu na foto.
-
-À noite, as famílias visitantes ocuparam o gramado. O evento ficou menos barulhento, mas ainda havia motores sendo discutidos em cada mesa. Issei ficou com Sairaorg examinando o mapa da pista para o dia seguinte. O Slayer sentou perto deles e explicou por que a curva mais fechada tinha uma área de escape maior.
-
-**Sairaorg:**
-
-— Você também está ensinando pilotagem agora?
-
-**Slayer:**
-
-— Estou explicando o mapa.
-
-**Issei:**
-
-— Ele sempre diz isso.
-
-Rias escutou e sorriu. O quarto dia terminou com os carros guardados e as crianças ainda contando qual deles tinha sido o mais rápido.
-
-
-
-
-### A professora no grid
-
-Natsuki chegou sem avisar, atraída pelo barulho e pelo portal aberto para visitantes. Viu os carrinhos, a pista grande e Deadpool no microfone. A primeira coisa que perguntou foi se alguém tinha feito uma aposta envolvendo os alunos.
-
-**Deadpool:**
-
-— Não com dinheiro. Só pontos e um volante dourado.
-
-**Natsuki:**
-
-— Ainda é uma competição.
-
-**Rias:**
-
-— As crianças estão pilotando carrinhos elétricos.
-
-Natsuki olhou a pista, os cintos, a área médica e as barreiras. Depois viu a Koneko como juíza e o Issei ajudando a fila.
-
-**Natsuki:**
-
-— Eu vou ficar de olho.
-
-**Slayer:**
-
-— Pode ficar na área de convidados. A equipe técnica cuida da pista.
-
-Ela arqueou a sobrancelha por ouvir uma ordem sem arrogância. Depois sentou ao lado de Rias e assistiu à bateria. Quando uma criança perdeu o controle do carrinho e parou antes da curva, Natsuki foi a primeira a aplaudir.
-
-### O prêmio de consolação
-
-O carrinho de Deadpool foi desclassificado por não ter piloto. Ele protestou até Koneko entregar uma medalha de participação.
-
-**Deadpool:**
-
-— Isso não é um prêmio.
-
-**Koneko:**
-
-— É uma medalha.
-
-**Deadpool:**
-
-— Está escrito “tentou”.
-
-**Koneko:**
-
-— Exato.
-
-O Slayer colocou a medalha no próprio carro de Deadpool. Ele ficou satisfeito e pediu que a foto fosse publicada. Sona autorizou depois de conferir se nenhuma criança aparecia sem permissão.
-
-### A noite das famílias
-
-Quando os motores pararam, a banda tocou uma música tranquila. Natsuki conversou com os moradores sobre a oficina, e Rias mostrou a sala de descanso. Issei levou a professora até a mesa de sobremesas.
-
-**Natsuki:**
-
-— Vocês fazem tudo virar competição.
-
-**Issei:**
-
-— Nem tudo.
-
-**Deadpool, do outro lado:**
-
-— Quem consegue pegar a última torta sem derrubar o prato?
-
-Natsuki fechou os olhos. O Slayer apareceu com uma segunda torta e colocou na mesa.
-
-**Slayer:**
-
-— Resolvido.
-
-A competição morreu antes de começar. Deadpool comeu a primeira torta e declarou empate.
-
-
-
-
-### Natsuki confere a pista
-
-Natsuki percorreu a pista infantil com uma prancheta na mão. Conferiu as barreiras, a área de espera e o espaço entre os carrinhos. A Koneko explicou o procedimento; o Slayer ficou por perto, sem tomar a conversa para si.
-
-**Natsuki:**
-
-— E se uma criança se assustar no meio da volta?
-
-**Koneko:**
-
-— O carrinho para no controle remoto.
-
-**Natsuki:**
-
-— E quem controla?
-
-**Koneko:**
-
-— Eu e a equipe médica.
-
-Natsuki verificou o botão de parada e o testou. A pista parou imediatamente. Ela fez mais uma anotação e assentiu.
-
-**Natsuki:**
-
-— Certo. Podem começar.
-
-Deadpool se aproximou com o carrinho sem piloto.
-
-**Natsuki:**
-
-— Esse não.
-
-**Deadpool:**
-
-— Eu nem perguntei.
-
-**Natsuki:**
-
-— Você estava pensando.
-
-### Uma vitória pequena
-
-A primeira bateria teve seis crianças. Uma delas largou atrasada porque ficou olhando para a arquibancada. A Koneko esperou, e os outros pilotos também. Quando o carrinho azul finalmente partiu, a praça inteira aplaudiu.
-
-Ele não ganhou. Terminou em quarto e voltou ao box sorrindo. Issei se agachou para falar com o piloto.
-
-**Issei:**
-
-— Gostou?
-
-**Criança:**
-
-— Quero tentar de novo.
-
-O Slayer entregou-lhe uma medalha de participação. A criança perguntou se ele tinha uma para o carrinho. O Slayer encontrou um adesivo da equipe e colou na lateral.
-
-### A família de Rias
-
-Venelana e Sirzechs visitaram o evento na parte da tarde. Rias acompanhou os pais pela exposição de carros. O Lorde Gremory parou diante de um veículo antigo restaurado por um morador. O dono contou que o carro tinha sido do pai.
-
-**Lorde Gremory:**
-
-— O que importa é a história que ele carrega.
-
-O Slayer ouviu de longe e concordou. Rias olhou para a equipe em volta: a Baluarte não estava apenas exibindo máquinas; estava dando espaço para os moradores apresentarem o que significava para eles.
-
-**Venelana:**
-
-— Esse lugar está mais vivo do que quando chegamos.
-
-**Rias:**
-
-— E ainda tem mais carros do que eu esperava.
-
-**Sirzechs:**
-
-— Isso parece ser a especialidade deles.
-
-### A corrida dos pais
-
-No fim do dia, alguns adultos pediram uma bateria amistosa de carrinhos elétricos. Natsuki aceitou participar, desde que as regras fossem as mesmas para todos. O carrinho dela era preto, pequeno e tinha uma sombrinha presa atrás.
-
-**Deadpool:**
-
-— Professora, o veículo tem uma vantagem aerodinâmica.
-
-**Natsuki:**
-
-— É uma sombrinha.
-
-A largada começou. Natsuki terminou em segundo, atrás de Venelana. A arquibancada comemorou como se fosse a final da noite.
-
-**Natsuki:**
-
-— Não comentem isso na escola.
-
-**Issei:**
-
-— Eu não vi nada.
-
-O Slayer deu a ela uma medalha de papel. Natsuki guardou no bolso e fingiu que não se importava.
-
-
-### O intervalo da tarde
-
-Depois das atividades das famílias, a praça teve um intervalo sem competição. Os carros ficaram estacionados, as crianças correram no espaço marcado e os adultos conversaram à sombra. Rias sentou no meio-fio com a filha de uma moradora, que lhe mostrou um desenho da família ao lado de um carro azul.
-
-**Rias:**
-
-— Quem está dirigindo?
-
-**Criança:**
-
-— Minha mãe. Ela nunca dirige, mas aqui ela vai aprender.
-
-A mãe ouviu e riu, dizendo que começaria pela oficina e talvez um dia sentasse no banco do motorista. Issei ofereceu ajuda com as instruções básicas, mas a mecânica lembrou que todo treino teria supervisão.
-
-O Slayer trouxe água e distribuiu às mesas. Uma família perguntou se a equipe também descansava. Ele respondeu que faria um turno curto e depois passaria a ronda para Price.
-
-**Slayer:**
-
-— A gente não consegue aproveitar se todos estiverem trabalhando.
-
-**Rias:**
-
-— Demorou para perceber isso?
-
-**Slayer:**
-
-— Estou praticando.
-
-### O carro que veio de casa
-
-Um morador trouxe um carro pequeno que restaurara com o pai. Não era rápido e não tinha pintura chamativa. As crianças se reuniram ao redor, e ele contou que o pai lhe ensinara a trocar o óleo quando ainda era adolescente.
-
-**Morador:**
-
-— Ele não pôde vir hoje. Está descansando em casa.
-
-**Issei:**
-
-— Então a gente pode levar uma foto para ele?
-
-O homem aceitou. Rias organizou uma foto com o carro, mas deixou o dono escolher quem apareceria. O Slayer ficou atrás, fora do centro; Deadpool o puxou para a imagem e Price entrou por último, fingindo que não queria.
-
-**Price:**
-
-— Uma foto. Sem cópia em cartaz.
-
-**Deadpool:**
-
-— Uma foto, enviada ao dono. Promessa.
-
-O morador levou a imagem ao pai naquela noite. No dia seguinte, o senhor mandou um bilhete agradecendo à equipe e perguntando quando poderia visitar a exposição.
-
-### A última bateria das famílias
-
-As crianças encerraram o dia numa corrida de carrinhos empurrados, sem motor. Os pais fizeram a largada; os pequenos escolheram quem conduzia. Issei entrou no último carrinho, que era pequeno demais para ele, e avançou alguns metros antes de parar.
-
-**Rias:**
-
-— A regra dizia que o carrinho tinha que caber no piloto.
-
-**Issei:**
-
-— Coube por pouco.
-
-**Slayer:**
-
-— Não coube.
-
-As crianças riram e deram a ele um carrinho maior, de transporte. A bateria terminou sem placar. O prêmio foi uma fita colorida que cada participante amarrou na própria alça.
-
-### A visita dos avós
-
-À tarde, os pais da moradora do carro antigo chegaram. O senhor caminhava devagar e não queria passar perto do circuito. Issei os encontrou na entrada e levou os dois pelo caminho silencioso até a exposição.
-
-**Senhor:**
-
-— Então foi esse carro que vocês consertaram.
-
-**Morador:**
-
-— Foi. Mas metade do trabalho foi do meu pai.
-
-**Slayer:**
-
-— A gente guardou espaço para vocês sentarem.
-
-O casal ficou no banco, assistindo ao desfile de carros do outro lado da praça. O filho contou a história da peça recuperada. Quando a banda começou, o senhor pediu para chegar um pouco mais perto. A equipe ajustou o trajeto, não o volume.
-
-### O lanche no banco
-
-Rias levou suco e pão para os visitantes. O senhor agradeceu e perguntou se todos os eventos da Baluarte eram tão barulhentos.
-
-**Rias:**
-
-— Não. Mas os históricos costumam ser.
-
-**Senhor:**
+**Avó:**
 
 — E por que se chama histórico?
 
-O Slayer olhou para Deadpool, que carregava uma caixa de guardanapos.
+**Slayer:**
+
+— Porque alguém sempre precisa explicar depois o que aconteceu.
+
+**Avó:**
+
+— Você parece cansado da explicação antes da hora.
 
 **Slayer:**
 
-— Porque depois temos que explicar o que aconteceu.
+— Um pouco. Mas prefiro explicar uma festa a explicar outra guerra.
 
-O senhor riu e pediu que alguém lhe contasse a história completa no próximo encontro. O filho prometeu. A família ficou até o fim do desfile e saiu pelo corredor acessível.
+A mulher ergueu o copo de suco. Não pediu que ele transformasse a frase em discurso. A neta chegou, sentou ao lado e contou que teria folga no fim do turno. Ficaram os três em silêncio por alguns minutos, ouvindo a música de longe em vez de fingir que ela não existia.
+
+### O desfile que mudou de nome
+
+No fim da tarde, alguns veículos se reuniram para uma passagem lenta pelo circuito. As crianças que tinham visitado o carro da BRAVO queriam ver o vermelho de Dante e o azul da CHARLIE. A mecânica concordou com uma volta de demonstração, sem disputa de tempo. O suporte de carga do vermelho ainda era apenas desenho; Dante colocou o papel no painel para não esquecer.
+
+Deadpool anunciou um “desfile dos vencedores”. A soldada da BRAVO disse que seu carro nem participaria. Wade mudou o título para “desfile dos que quiseram aparecer”. O azul passou primeiro, seguido pelo vermelho e por duas motos de soldados residentes. Optimus acompanhou da área reservada sem entrar no circuito. A menina que se assustara com o Jaeger voltou ao pátio com o pai e pediu uma fotografia agora que sabia onde a sombra terminava. Ele fotografou apenas depois de perguntar se ela ainda queria.
+
+Um mecânico percebeu que a fila da arquibancada avançava sobre a rota de famílias que voltavam aos alojamentos. Parou o próximo veículo e pediu ajuda para mover as barreiras móveis. Um visitante resmungou que a apresentação perderia o ritmo. A soldada da ALFA respondeu que o caminho de casa vinha antes de uma volta que podia esperar. O próprio visitante segurou uma barreira ao ver a avó passar com a neta.
+
+Rias pensou na primeira noite, quando o silêncio da casa Hyoudou a fizera acreditar que nada acontecia. Agora via uma pausa que todo mundo conseguia enxergar. A festa não desapareceu durante aqueles minutos. As crianças continuaram discutindo cores de carros; os pilotos conversaram junto aos boxes; os soldados corrigiram um erro. Quando a rota ficou livre, a última moto completou a volta sob aplausos que não eram menores por terem esperado.
+
+### Uma porta que não era cenário
+
+Depois da última volta, a família que saía do Setor 5 parou diante de uma casa decorada com pequenas luzes. A fachada parecia fazer parte do percurso de visitantes, mas era alojamento de uma soldado. Um homem pediu à esposa que o fotografasse na varanda. A moradora apareceu antes que ele subisse o primeiro degrau. Não falou alto. Perguntou se ele entraria na varanda de uma casa desconhecida em sua própria rua.
+
+O homem desceu imediatamente e pediu desculpas. Explicou que seguira as luzes e uma seta que começava no circuito. A seta indicava o mirante, não a casa, mas terminava visualmente na varanda. Rias chegou com Sona e viu que o erro podia acontecer de novo. A soldado queria conservar as luzes: tinha instalado parte delas para os colegas que voltavam à noite, antes de a festa existir. Não aceitaria apagá-las só porque visitantes confundiam sua porta com uma atração.
+
+Sona moveu a seta e pediu a um soldado da manutenção que testasse o caminho com quem não conhecia o setor. Issei fez o percurso desde a pista e parou no mesmo lugar do visitante. A nova posição ainda apontava para a casa quando se aproximava pela lateral. Tentaram outra parede. Dessa vez o mirante ficava evidente e a varanda parecia o que era: uma entrada particular.
+
+**Soldada:**
+
+— As luzes ficam. A placa pode mudar quantas vezes precisar.
+
+**Rias:**
+
+— Fica assim. Se alguém voltar a errar, você avisa primeiro a nós, não precisa discutir com cada pessoa na porta.
+
+A moradora aceitou, mas pediu que não transformassem a reclamação dela em motivo para fechar todo o setor. Gostava de ouvir a música e receber amigos na praça. Queria poder voltar para casa sem apresentar um ingresso. O Slayer, ao saber da conversa, pediu que a sinalização fosse avaliada também depois da desmontagem das coberturas. Uma placa correta durante a festa podia se tornar confusa quando o cenário mudasse. O trabalho de amanhã tinha começado com uma pessoa pedindo para não usar sua varanda como fotografia.
+
+### O que fica quando as famílias vão embora
+
+À noite, as primeiras famílias saíram com desenhos e fotografias. A filha da soldado da ALFA levou para casa uma imagem do banco azul, não da mãe diante de um Jaeger. O pai da outra soldado prometeu voltar pela rota certa. A avó pediu que guardassem a mesa sombreada para quem precisasse conversar no dia seguinte. Rias anotou o pedido, sem garantir que aquele canto permaneceria vazio quando os outros setores crescessem.
+
+Os soldados residentes discutiram quais estruturas deveriam ficar depois do evento: a placa movida para longe da árvore, o banco baixo perto da praça e uma passagem mais clara para a clínica. A cobertura que ainda ocupava parte do pátio seria desmontada. Nada foi decidido apenas porque uma delegação elogiara o cenário; quem morava ali precisava conviver com as escolhas quando os convidados partissem.
+
+O Slayer chegou ao conselho local ainda com uma marca de giz no uniforme. Não sabia quem a fizera. A representante perguntou se ele concordava com a nova placa. Ele pediu que a soldado da rua respondesse primeiro. Ela disse que sim e que queria uma luz discreta para lê-la ao voltar de turno. A proposta foi registrada para o dia seguinte. Wade ofereceu uma luz enorme em formato de troféu; a soldado recusou antes que ele terminasse a frase.
+
+**Rias:**
+
+— Hoje você conseguiu ficar na mesa por mais de três minutos.
+
+**Slayer:**
+
+— A avó da soldado não me deixou sair antes de terminar o prato.
+
+**Rias:**
+
+— Ela comanda melhor que você.
+
+**Slayer:**
+
+— Hoje, sim.
+
+A praça continuou acesa por mais algum tempo, mas o som baixou. Do lado de fora da residência Hyoudou, os grilos já não precisavam competir com as oficinas. Rias soube que o dia seguinte traria outros visitantes, talvez outros problemas e certamente mais ideias de Wade. Naquela noite, lembraria primeiro do banco azul que uma criança quis ver outra vez.
+
+Perto da oficina, Dante e dois músicos testaram uma batida baixa para não incomodar quem dormia. A mecânica da CHARLIE os fez parar quando a vibração deslocou uma pequena peça sobre a bancada. Eles ajudaram a encontrá-la antes de guardar os instrumentos. Wade ofereceu um nome para o grupo, depois outro, depois pediu que os três escolhessem sozinhos. Não escolheram. Prometeram tentar de novo quando a oficina estivesse livre e a equipe de som pudesse ouvi-los. Rias viu o convite surgir de uma peça perdida e desconfiou que o quinto dia teria música mesmo que ninguém a colocasse num quadro.
 
 <!-- fim do capítulo 74 -->
 

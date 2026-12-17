@@ -50,7 +50,7 @@ Cada capítulo novo precisa de uma ação própria, diálogo que distinga os per
 
 ## Revisão após as novas diretrizes da issue #216
 
-**Estado do texto:** o capítulo 71 já apresenta a festa surgindo à noite entre as equipes, o isolamento da casa Hyoudou e Rias descobrindo o evento aproximadamente duas horas depois. Os capítulos 72–73 agora acompanham o segundo e o terceiro dia em ordem, com música, disputas e uma aula de oficina surgindo das pessoas, além de repercussões no bairro. Os capítulos anteriores ainda descrevem uma programação detalhada, e os capítulos 74–89 ainda seguem uma agenda de atrações por dia. As tabelas anteriores descrevem essa versão existente, não o formato final aprovado. A revisão da issue permanece aberta.
+**Estado do texto:** o capítulo 71 já apresenta a festa surgindo à noite entre as equipes, o isolamento da casa Hyoudou e Rias descobrindo o evento aproximadamente duas horas depois. Os capítulos 72–74 acompanham os dias seguintes em ordem, com música, disputas, oficina e a chegada das famílias surgindo das pessoas, além de repercussões no bairro. Os capítulos anteriores ainda descrevem uma programação detalhada, e os capítulos 75–89 ainda seguem uma agenda de atrações por dia. As tabelas anteriores descrevem essa versão existente, não o formato final aprovado. A revisão da issue permanece aberta.
 
 ### Precedentes a conferir no arco 17
 
@@ -76,6 +76,6 @@ Conferir também o Evento Histórico de Xyrus para distinguir suas complicaçõe
 
 - Nos capítulos 61, 69, 79, 88 e 91 há referências a uma casa separada de Rias ou a ela e Issei como vizinhos; devem apontar para a única residência Hyoudou, onde Rias e seu grupo ficam.
 - O capítulo 70 antecipa uma revelação diurna da infraestrutura; a surpresa noturna deve ser a festa em funcionamento e sua escala, sem fingir que a construção ficou invisível durante semanas.
-- Os capítulos 71–73 foram reescritos com a descoberta noturna e os dois dias seguintes. Conferir suas ligações com o plano detalhado no capítulo 70 e o dia das famílias no 74; preservar a diferença entre horários de segurança e programação de atrações.
+- Os capítulos 71–74 foram reescritos com a descoberta noturna e os três dias seguintes. Conferir suas ligações com o plano detalhado no capítulo 70 e o encontro de música e oficina no 75; preservar a diferença entre horários de segurança e programação de atrações.
 - A progressão 79–89 hoje se parece com uma programação institucional. Na revisão, as atrações podem continuar existindo, mas surgem de iniciativas dos personagens, rivalidades e improvisos, com soldados participando.
 - A corrida final e o balanço atuais, capítulos 90–91, são preservados até a integração da origem do Slayer em 90–131; então passam para 132–133, com ganchos e repercussões revisados.
