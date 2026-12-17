@@ -194759,15 +194759,15 @@ Ele não teve a resposta grandiosa que esperava, mas saiu com três pessoas disp
 
 ### A agenda dos quatro dias
 
-Deadpool voltou com uma programação distribuída pela semana. O primeiro dia teria exposição e churrasco; o segundo, aulas e música; o terceiro, visitantes pelo portal; o quarto, demonstrações no circuito fechado. Um dia entre as atividades principais seria de descanso, com a praça aberta sem som amplificado.
+Deadpool voltou com uma lista de possibilidades distribuídas pela semana: exposição, churrasco, aulas, música, visitantes pelo portal e, quando o circuito estivesse liberado, demonstrações de carros. Não eram atrações prometidas para dias específicos. O quadro fixava horários de abertura dos espaços, descanso das equipes e limites de som. Cada responsável ainda teria de decidir se queria propor uma atividade dentro deles.
 
 **Issei:**
 
-— Isso parece uma semana inteira.
+— Isso poderia ocupar uma semana inteira.
 
 **Deadpool:**
 
-— É uma semana inteira.
+— Ou mais, se as pessoas quiserem. Eu só pedi espaço para a primeira noite.
 
 **Rias:**
 
@@ -194779,7 +194779,7 @@ Ele mostrou escalas de voluntários e equipes remuneradas. Ninguém seria chamad
 
 — A festa não pode depender de uma pessoa só.
 
-Deadpool anotou no canto da programação: “Nada de herói indispensável”. O conselho aceitou analisar a agenda, ainda sem aprová-la.
+Deadpool anotou no canto da folha: “Nada de herói indispensável”. O conselho aceitou analisar os limites de uso, ainda sem aprovar qualquer atração.
 
 ### A lista de convidados
 
@@ -194825,7 +194825,7 @@ Ele reposicionou os sinais junto com Shockwave. A equipe repetiu o percurso e de
 
 — Até ninguém precisar adivinhar por onde passar.
 
-A terceira caminhada funcionou. O ensaio levou mais tempo do que o esperado, mas a programação ficou legível para quem nunca estivera na base.
+A terceira caminhada funcionou. O ensaio levou mais tempo do que o esperado, mas as rotas e os horários de serviço ficaram legíveis para quem nunca estivera na base. Ninguém precisava saber de antemão que música tocaria para encontrar a clínica.
 
 ### A lista de voluntários
 
@@ -196931,11 +196931,11 @@ Rias e Issei observaram a equipe montar as últimas mesas. O movimento era inten
 
 **Issei:**
 
-— E amanhã começa o evento.
+— E amanhã a praça abre.
 
 **Rias:**
 
-— Amanhã começa a festa. O evento histórico ainda depende deles.
+— Amanhã começa uma confraternização. O tamanho que ela terá depende deles.
 
 O Slayer chegou perto com o capacete e a armadura de sempre.
 
@@ -197108,19 +197108,19 @@ Deadpool fez uma continência teatral. Ninguém riu até ele abaixar a mão e co
 
 ### O nome oficial
 
-O cartaz definitivo foi revelado no portão: “Evento Histórico Parte 3 — Baderna de Bairro sobre Rodas”. Abaixo do título, em letras menores, estavam os horários, os nomes dos responsáveis e as regras de convivência. Deadpool queria escrever “o maior da história”, mas os moradores votaram por deixar o título falar por si.
+O cartaz autorizado foi revelado no portão: “Abertura da praça e das oficinas”. Abaixo, em letras menores, estavam os horários de uso dos espaços, os contatos de plantão e as regras de convivência. Deadpool tinha feito outra versão, com “Evento Histórico Parte 3 — Baderna de Bairro sobre Rodas” em letras enormes. Os moradores guardaram essa folha no mural de propostas. Ninguém havia votado uma programação capaz de sustentar aquele nome.
 
 **Issei:**
 
-— Pelo menos agora sabemos o que vai acontecer.
+— Pelo menos agora sabemos o que vai abrir.
 
 **Rias:**
 
-— Sabemos o que está planejado.
+— Sabemos onde pedir ajuda se alguma coisa crescer além do planejado.
 
 **Slayer:**
 
-— Amanhã começa. Se alguma coisa mudar, avisamos.
+— Amanhã a praça abre. Se alguma coisa mudar, avisamos.
 
 Do outro lado do portão, a oficina ligou um motor apenas para a checagem técnica. O som percorreu a rua, grave e breve. Os vizinhos ouviram, olharam para o cartaz e voltaram às suas tarefas. A Baluarte não tinha escondido o tamanho da ideia. Tinha colocado a ideia em público, com espaço para o bairro dizer sim, pedir ajustes ou exigir que parasse.
 
@@ -197183,7 +197183,7 @@ Rias sorriu. O Slayer também deixou escapar um breve riso, quase coberto pelo m
 
 **Slayer:**
 
-— Amanhã começa o evento. A baderna ainda precisa obedecer ao horário.
+— Amanhã a praça abre. Se a baderna começar, ainda precisa obedecer ao horário.
 
 **Issei:**
 
@@ -197229,7 +197229,7 @@ O Slayer agradeceu sem pedir que ele apoiasse o evento. A representante assinou 
 
 ### A cidade recebe os visitantes
 
-Os convidados do Submundo chegaram em grupos pequenos. A equipe não abriu o portal de imediato; primeiro, Rias mostrou as regras e a representante explicou a diferença entre setores residenciais e espaços comuns. Sirzechs agradeceu à moradora e perguntou se podia ajudar a levar caixas.
+Uma pequena equipe do Submundo chegou para conferir a rota dos visitantes antes da abertura. O portal ficou em modo de acesso supervisionado; primeiro, Rias mostrou as regras e a representante explicou a diferença entre setores residenciais e espaços comuns. Sirzechs acompanhara a equipe e perguntou à moradora se podia ajudar a levar caixas.
 
 **Moradora:**
 
@@ -197239,13 +197239,13 @@ Os convidados do Submundo chegaram em grupos pequenos. A equipe não abriu o por
 
 — Entendido.
 
-Deadpool viu o rei carregando caixas e cochichou para Price que aquela seria a foto oficial do evento. Price mandou guardar o celular até o visitante permitir.
+Deadpool viu Sirzechs carregando caixas e cochichou para Price que aquela seria a foto oficial da abertura. Price mandou guardar o celular até o visitante permitir.
 
 **Slayer:**
 
 — Primeiro recebemos as pessoas. Depois tiramos fotos.
 
-Os visitantes atravessaram, receberam os mapas e se misturaram aos moradores. A praça encheu antes mesmo de começar a programação.
+Os integrantes da equipe receberam os mapas, testaram o caminho de volta e saíram pelo portal ainda naquela tarde. A praça esvaziou de novo. Sirzechs combinou de retornar quando estivesse aberta ao público; ninguém lhe prometeu uma atração específica para assistir.
 
 ### A noite antes da abertura
 
@@ -197365,7 +197365,7 @@ Perto da meia-noite, o Slayer conferiu o quadro da praça uma última vez. Os ho
 
 — Então a gente resolve amanhã.
 
-As luzes do circuito se apagaram na sequência. Só as lanternas de orientação ficaram acesas. O bairro estava pronto para o Evento Histórico Parte 3, mas não parecia que a festa tinha tomado conta de tudo. As casas continuavam iluminadas, as cozinhas fechavam e os moradores sabiam onde encontrar ajuda.
+As luzes do circuito se apagaram na sequência. Só as lanternas de orientação ficaram acesas. O bairro estava pronto para abrir a praça e as oficinas, não para executar a folha de atrações que Wade imaginara. As casas continuavam iluminadas, as cozinhas fechavam e os moradores sabiam onde encontrar ajuda. Ninguém ali previa que uma provocação entre mecânicos bastaria para fazer a primeira noite crescer muito além do cartaz.
 
 <!-- fim do capítulo 70 -->
 

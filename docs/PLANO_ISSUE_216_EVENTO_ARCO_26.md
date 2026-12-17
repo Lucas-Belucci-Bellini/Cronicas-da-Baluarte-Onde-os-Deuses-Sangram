@@ -14,17 +14,19 @@
 
 Os nove setores já citados no arco agrupam três quarteirões cada. Os números são orientação para a narrativa, não um endereço real.
 
-| Setor | Quarteirões | Função na festa |
+| Setor | Quarteirões | Núcleo estabelecido no capítulo 69 |
 | --- | --- | --- |
-| Portão da Baluarte | 1–3 | Entrada, informação, semáforos e acesso à residência Hyoudou, externa aos 27 quarteirões. |
-| Rua das Oficinas | 4–6 | Tunagem, exposição de projetos, inspeção e mecânicos. |
-| Circuito Fechado | 7–9 | Pista, boxes e arquibancadas; ruas residenciais fora da corrida. |
-| Praça das Mesas | 10–12 | Cozinhas, churrasqueiras e gastronomia dos convidados. |
-| Palco das Vozes | 13–15 | Shows simultâneos, apresentações e telões. |
-| Pátio dos Gigantes | 16–18 | Jaegers, Autobots, naves e equipamento com sistemas de demonstração inertes. |
-| Praça dos Portais | 19–21 | Acesso autorizado à Infinity e à Terra Oca, com fluxos distintos. |
-| Arena de Ensaios | 22–24 | Disputas sobrenaturais com contenção e versões cenográficas para a plateia. |
-| Mirante das Estrelas | 25–27 | Projeções aeroespaciais, espetáculo remoto e vista do distrito. |
+| 1 | 1–3 | Residências de soldados; acesso próximo à casa Hyoudou, externa aos 27 quarteirões. |
+| 2 | 4–6 | Oficinas, projetos de carros, inspeção e mecânicos. |
+| 3 | 7–9 | Refeitório e churrasqueiras de teste. |
+| 4 | 10–12 | Clínica e rota médica livre. |
+| 5 | 13–15 | Praça comum, bancos e apresentações temporárias. |
+| 6 | 16–18 | Veículos de apoio e alojamentos. |
+| 7 | 19–21 | Alojamentos de soldados em expansão. |
+| 8 | 22–24 | Quadras, salão multiuso e área silenciosa. |
+| 9 | 25–27 | Plataforma de portais e galpões para eventos. |
+
+As atrações posteriores usam áreas desses setores sem redefinir a numeração. O circuito ocupa trechos técnicos fechados e não atravessa ruas residenciais; o mirante é uma instalação temporária, não um décimo setor.
 
 ## Sequência capítulo a capítulo
 
@@ -50,7 +52,7 @@ Cada capítulo novo precisa de uma ação própria, diálogo que distinga os per
 
 ## Revisão após as novas diretrizes da issue #216
 
-**Estado do texto:** o capítulo 71 apresenta a festa surgindo à noite entre as equipes, o isolamento da casa Hyoudou e Rias descobrindo o evento aproximadamente duas horas depois. Os capítulos 72–87 acompanham os dias seguintes em ordem, com música, disputas, oficina, famílias, palco, portais, mesas de comida, chegadas ao distrito, uma exposição de carros, a arena, o mistério do veículo de homenagem, a mesa de Kratos e o mirante; a piada de Wade atravessa mundos e cria consequências logísticas e diplomáticas. O capítulo 80 amplia a resposta espontânea dos palcos e preserva uniformes e equipamento; o 82 mostra Infinity e Terra Oca como lugares habitados; o 83 relaciona o DEUS IRAE ao Atlan modificado sem antecipar a origem; o 84 mostra o Slayer participando de uma tarefa em dupla. Os capítulos 88–91 foram revistos como intervalo, preparação e classificação, corrida final e manhã das consequências. Nos capítulos 89–90 há apenas duas voltas na final; Wade pilota enquanto Soap narra, e a CHARLIE vence por pontos de precisão após trocar uma roda. O capítulo 91 registra custos, reparos e decisões sujeitas a revisão dos moradores. Os capítulos 61–70 ainda descrevem uma programação detalhada e precisam ser alinhados ao formato aprovado; a revisão da issue permanece aberta.
+**Estado do texto:** o capítulo 71 apresenta a festa surgindo à noite entre as equipes, o isolamento da casa Hyoudou e Rias descobrindo o evento aproximadamente duas horas depois. Os capítulos 72–87 acompanham os dias seguintes em ordem, com música, disputas, oficina, famílias, palco, portais, mesas de comida, chegadas ao distrito, uma exposição de carros, a arena, o mistério do veículo de homenagem, a mesa de Kratos e o mirante; a piada de Wade atravessa mundos e cria consequências logísticas e diplomáticas. O capítulo 80 amplia a resposta espontânea dos palcos e preserva uniformes e equipamento; o 82 mostra Infinity e Terra Oca como lugares habitados; o 83 relaciona o DEUS IRAE ao Atlan modificado sem antecipar a origem; o 84 mostra o Slayer participando de uma tarefa em dupla. Os capítulos 88–91 foram revistos como intervalo, preparação e classificação, corrida final e manhã das consequências. Nos capítulos 89–90 há apenas duas voltas na final; Wade pilota enquanto Soap narra, e a CHARLIE vence por pontos de precisão após trocar uma roda. O capítulo 91 registra custos, reparos e decisões sujeitas a revisão dos moradores. Nos capítulos 66 e 70, a agenda formal passou a descrever apenas horários de uso, serviços e a abertura da praça, preservando o crescimento espontâneo da festa no 71. O capítulo 69 fixa a numeração dos nove setores conforme o mapa acima. A revisão dos demais trechos de 61–70 permanece aberta.
 
 ### Precedentes a conferir no arco 17
 
