@@ -199175,6 +199175,18 @@ Rias acompanhou o grupo autorizado à Infinity. Não era sua primeira visita, ma
 
 Shockwave apareceu num visor para explicar os limites da visita. Não eram segredos apresentados como espetáculo; eram áreas de trabalho. O grupo poderia ver uma maquete do convés de comando, uma oficina com equipamentos desligados e uma janela de observação. Não poderia atravessar uma porta apenas porque o Slayer conhecia alguém do outro lado. Issei perguntou se o comandante seguiria as mesmas restrições. Shockwave respondeu que ele tinha autorização diferente e ainda assim recebia uma recusa quando a situação exigia. O Slayer, pelo canal, confirmou com um comentário sobre a frequência irritante da última parte.
 
+### O som que subiu à Infinity
+
+Issei cumpriu a promessa feita à oficina. Levou à nave um arquivo com os sons dos carros de demonstração e avisou a Rias pelo telefone quando entrou no portal. Ela não precisou procurá-lo depois de duas horas de silêncio: recebeu também o horário em que ele pretendia voltar. Milo, morador da Infinity, ofereceu-se para guiá-los até a área de recepção. Issei perguntou se poderia mostrar o áudio à filha da visitante que perdera as voltas. Ela estava no fim do turno e aceitou ouvir alguns minutos.
+
+O primeiro som era o carro azul da CHARLIE. A soldado reconheceu o motor antes de ver a fotografia, porque ajudara a enviar uma peça à oficina meses antes. O segundo vinha da caminhonete de faróis diferentes. Ela riu quando o pai explicou a disputa improvisada da rua. Tinha trabalhado no lado da Infinity que fornecera o primeiro farol e defendia, sem qualquer argumento técnico, que aquele era o mais bonito. Issei mostrou a ela a foto da plateia discutindo as duas cores. A discussão recomeçou num corredor de nave sem que nenhum carro precisasse atravessar o portal.
+
+Milo pediu para ouvir também. Disse que a Infinity guardava registros de batalhas, consertos e viagens, mas quase nunca alguém trazia o som de uma rua em festa para o acervo comum. Não queria transformá-lo em material militar. Perguntou aos donos dos veículos se podia guardar uma cópia numa coleção de histórias dos moradores. Issei prometeu levar a pergunta à oficina, sem conceder autorização em nome deles.
+
+Rias olhou pelas janelas da nave. Havia gente seguindo para turnos, crianças voltando de uma atividade e uma mãe que esperava a filha sair do trabalho para comer. A Infinity precisava estar pronta para uma guerra; naquele momento também precisava de um banco livre para uma conversa sobre faróis. O Slayer encontrou o grupo na saída. Issei lhe perguntou se a nave tinha alguma gravação parecida de antes da Baluarte. O comandante disse que havia lembranças de outros lugares, nem todas fáceis de ouvir. Quando pudessem conversar com calma, escolheria o que contar. Rias percebeu que ele não fugia da pergunta; estava escolhendo a hora e o público para uma história que não caberia num corredor.
+
+Issei enviou a mensagem de retorno antes de atravessar. A mãe dele respondeu com um pedido simples: se ainda estivesse perto da cozinha da nave, trouxesse um pão que ela gostara na última visita. Milo indicou o balcão de visitantes, sem abrir a cozinha de serviço. O rapaz voltou a Kuoh com o pão, o arquivo original e a certeza de que perdera a disputa dos faróis para alguém que nem estivera na rua.
+
 ### Terra Oca sem virar cenário
 
 No pátio da Terra Oca, Arthur encontrou uma jovem que queria mostrar a Kezess um projeto de iluminação para a praça de Kuoh. Tinha desenhado linhas de magia capazes de acompanhar música sem gastar energia do portal. Kezess analisou o diagrama e começou a questionar a origem da fonte. A jovem respondeu duas perguntas e travou na terceira. Arthur interveio apenas para lembrar que o projeto era de demonstração, não uma proposta de alimentar a cidade inteira. Kezess reformulou a pergunta: como ela saberia que a luz parou quando a música acabou? A jovem mostrou o interruptor manual e o limite de tempo. Ele assentiu, sem elogio. Para ela, foi o bastante para voltar ao ensaio com mais confiança.
@@ -199186,6 +199198,16 @@ Uma sombra de Jin-Woo levou para o pátio uma caixa destinada à praça de Kuoh.
 No outro portal, Arthur explicava a uma delegação por que a Terra Oca não era um salão alugado para a festa. Havia gente vivendo e trabalhando perto do pátio; as visitas seguiriam uma rota curta e voltariam ao distrito sem invadir locais de pesquisa. Kezess ouviu a explicação com a expressão de quem esperava encontrar uma cerimônia formal. Deadpool apareceu com um crachá escrito “guia honorário”, desenhado por ele mesmo. Arthur tirou o crachá, devolveu-o virado e pediu que o visitante escolhesse entre acompanhar o grupo ou ficar fazendo placas. Kezess escolheu observar as pessoas que entravam.
 
 Uma criança perguntou se a gravidade mudaria ao atravessar. Arthur respondeu que não naquele caminho; o portal mantinha uma transição estável. Ela atravessou, olhou em volta e pareceu decepcionada por ainda conseguir segurar o próprio boné. O Slayer, que chegara para verificar a troca de turno, disse que uma passagem sem surpresa era um elogio ao trabalho dos técnicos. A menina decidiu que preferia chegar com o boné mesmo.
+
+### Uma compra que não era lembrança
+
+Depois de ver o projeto de luz, Rias acompanhou Arthur por um corredor que levava ao mercado próximo ao pátio. Não fazia parte da visita guiada comum; ele pedira autorização aos moradores para mostrar onde a própria equipe comprava materiais. Um vendedor reconheceu Arthur, perguntou pela máquina cristalina que aparecera na festa e reclamou que três visitantes de Kuoh tinham tentado comprar uma peça de reparo como se fosse recordação. Eles não levaram nada: o objeto estava reservado para quem trabalhava ali.
+
+Rias encontrou os três diante de uma banca de comida. Tinham pedido desculpas e agora queriam saber o que podiam comprar sem atrapalhar a rotina do mercado. O vendedor mostrou peças pequenas feitas para visitantes e explicou quais materiais não saíam daquela região sem acordo. Wade, que viera com outro grupo, tentou chamar a conversa de “leilão diplomático de parafusos”. Arthur respondeu que era uma venda comum e que nem tudo precisava virar troféu. Wade comprou uma pequena ferramenta permitida e recebeu um recibo que não sabia onde guardar no uniforme. Rias indicou o bolso certo antes que ele o perdesse.
+
+Kezess observou a negociação. A jovem do projeto de luz perguntou se ele achava que devia mostrar a invenção em Kuoh. Ele disse que o lugar de onde vinha não era depósito de efeitos para a festa; se quisesse ir, levaria o próprio trabalho, explicaria os limites e voltaria quando decidisse. Arthur achou a resposta mais generosa que o tom sugeria. A jovem riu e disse que ainda não sabia se viajaria. Preferia terminar um teste em casa antes de receber aplausos num mundo que não conhecia.
+
+A visita custou tempo ao grupo de Rias, mas devolveu uma distinção que as filas de portais escondiam. Uma pessoa podia atravessar para admirar uma máquina, comprar uma lembrança ou encontrar um amigo; quem morava do outro lado continuaria vivendo quando ela fosse embora. Ao retornar à praça de Kuoh, Rias viu o vendedor do bairro externo entregar pão à cozinha da Baluarte. Pensou que dois mercados separados por mundos diferentes tinham pedido a mesma coisa aos visitantes: respeitar o trabalho antes de transformar cada objeto em atração.
 
 ### O destino que não estava no bilhete
 
@@ -199210,6 +199232,8 @@ Ao fim da tarde, a fila da Infinity parou por três minutos. Um sensor havia mos
 — Por uma pessoa que podia ter ficado do lado errado de uma porta. O papel nos ajudou a encontrá-la.
 
 O portal reabriu. Rias viu que a festa não ignorava o peso de uma viagem entre mundos. Também não a transformava numa ameaça constante. Quando o fluxo voltou, a atendente pediu ao próximo visitante que guardasse o bilhete até chegar à praça. Era uma instrução simples, nascida de uma nave enorme e de um pedaço de papel no chão.
+
+Do outro lado da praça, um grupo recém-chegado perguntava se o Jaeger do Pátio dos Gigantes caminharia entre as casas. A atendente respondeu que não: a máquina permaneceria inerte, e quem quisesse conhecer sua história poderia conversar com os técnicos. Issei mostrou a rota no mapa, mas um visitante perguntou por que alguém montaria uma máquina tão grande apenas para deixá-la parada. O Slayer, que passava para conferir a saída do portal, disse que o tamanho não desaparecia quando o motor desligava. Também não era preciso acordar uma máquina de guerra para provar que a Baluarte sabia fazê-lo. Rias guardou a resposta. Depois de um dia vendo as pessoas atrás de cada passagem, queria ouvir quem conhecia aquela máquina por dentro.
 
 <!-- fim do capítulo 82 -->
 
