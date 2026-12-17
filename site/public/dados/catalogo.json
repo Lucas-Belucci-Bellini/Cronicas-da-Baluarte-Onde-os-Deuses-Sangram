@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10931156,
-      "linhas": 208537,
-      "sha256": "adfa8a05f5c2bc04c171235a5fa1b64cf5455af7d40a9ed32b1c92ad92fd0ffa",
+      "bytes": 10933195,
+      "linhas": 208543,
+      "sha256": "15b621c342912b9397ae28b8f15d78801203562f80f584bf8e44df1a5e6ef989",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2494664,
-          "linhas": 60486,
+          "bytes": 2496703,
+          "linhas": 60492,
           "linha_inicial": 148052,
-          "sha256": "9285629a6a5572c5bc9d48fe56e21fe545c8af7837ee3314b574af8ad6ec0747",
+          "sha256": "23d96d4fb86ac251157bcf1e86daa5d750e34a09bea6a6586d1a7dbb24284aa8",
           "extra": false,
           "capitulos": [
             {
@@ -8317,7 +8317,7 @@
             {
               "t": "Capítulo 79 — O distrito acorda",
               "n": "79",
-              "p": 3010,
+              "p": 3346,
               "x": false
             },
             {
@@ -9958,14 +9958,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-17T20:43:01.171Z",
+    "quando": "2026-12-17T20:44:08.245Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10931156,
-        "sha256": "adfa8a05f5c2bc04c171235a5fa1b64cf5455af7d40a9ed32b1c92ad92fd0ffa",
+        "bytes": 10933195,
+        "sha256": "15b621c342912b9397ae28b8f15d78801203562f80f584bf8e44df1a5e6ef989",
         "partes": 26
       },
       {
