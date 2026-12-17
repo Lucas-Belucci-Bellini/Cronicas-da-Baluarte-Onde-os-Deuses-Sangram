@@ -4,7 +4,7 @@ Fonte da escaleta e dos critérios: [issue #235](https://github.com/Lucas-Belucc
 
 ## Situação editorial
 
-Os capítulos 134–150 estão em primeiro rascunho no ramo `codex/arco26-150`. Os capítulos 1–133 permanecem preservados. O texto novo ainda precisa de expansão e revisão individual: a meta da issue é 15–25 minutos de leitura por capítulo, e a primeira versão está abaixo dela. Não integrar à `main` antes da revisão, da regeneração do original e dos testes da biblioteca.
+Os capítulos 134–150 estão em revisão no ramo `codex/arco26-150`. Os capítulos 1–133 permanecem preservados. O texto novo ainda precisa de expansão e revisão individual: a meta da issue é 15–25 minutos de leitura por capítulo, e a versão atual está abaixo dela. A Biblioteca Baluarte calcula a duração em `site/src/main.ts` com **230 palavras por minuto**; portanto, o intervalo exibido de 15–25 minutos corresponde aproximadamente a **3.450–5.750 palavras por capítulo**. Não integrar à `main` antes da revisão, da regeneração do original e dos testes da biblioteca.
 
 ## Linha de continuidade
 
@@ -21,7 +21,7 @@ Os capítulos 134–150 estão em primeiro rascunho no ramo `codex/arco26-150`. 
 
 ## Revisão pendente
 
-1. Ampliar as cenas de 134–150 até a duração alvo, dando a cada capítulo um conflito próprio e consequência verificável.
+1. Ampliar as cenas de 134–150 até a duração alvo mostrada no site, dando a cada capítulo um conflito próprio e consequência verificável, sem repetição para aumentar a contagem.
 2. Conferir calendário, vozes, presença da Baluarte nos 27 quarteirões e regras de acesso à Terra Oca.
 3. Corrigir português e remover repetições entre capítulos de rotina.
 4. Verificar 150 capítulos consecutivos, regenerar o original, executar build e testes do site.
