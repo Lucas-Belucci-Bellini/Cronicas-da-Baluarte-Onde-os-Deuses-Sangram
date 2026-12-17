@@ -60408,3 +60408,794 @@ No quadro comunitário, alguém escrevera: "Obrigado. A praça continua aberta a
 Wade apareceu com uma chave de depósito e perguntou onde guardar o cone dourado. Price apontou a oficina. O comandante indicou uma prateleira que não bloqueava a passagem. Rias observou os três discutirem o destino de um objeto ridículo com a mesma seriedade prática que haviam usado para fechar o portal. A festa tinha acabado; a Baluarte continuava capaz de fazer outra loucura. Dessa vez, porém, o bairro tinha nomes, atas e pessoas que podiam responder antes que ela começasse.
 
 <!-- fim do capítulo 133 -->
+
+
+## Capítulo 134 — A manhã depois
+
+### Uma rua sem arquibancada
+
+No segundo dia depois da corrida, Issei acordou com um som que confundiu com o sinal de largada. Sentou na cama, procurou o telefone e descobriu que era o caminhão de pão freando diante da esquina. Durante dez dias, qualquer ruído antes das sete parecera anúncio de uma atração. Agora a rua voltava a ter entregas, portas e gente que precisava chegar ao trabalho.
+
+Rias estava à mesa com a mãe dele. Havia um calendário aberto entre as duas, e nenhuma delas olhava para a fotografia da festa que Issei deixara presa à geladeira. A mãe apontou a data do encerramento das aulas daquele período. Faltavam poucos dias para as férias; os professores ainda esperavam os últimos trabalhos. Issei perguntou se uma participação histórica numa corrida interdimensional poderia valer como justificativa. Recebeu duas respostas negativas antes de terminar a frase.
+
+— Você foi passageiro numa volta simbólica — disse Rias.
+
+— E ainda preciso da assinatura no formulário da escola — acrescentou a mãe.
+
+Issei aceitou o pão e olhou pela janela. Um soldado da Baluarte, ainda de uniforme, tentava manobrar uma bicicleta carregada de compras sem tocar nos vasos da entrada. A praça além do portão continuava aberta. Os bancos, a água e a placa provisória permaneciam; o palco e as barreiras tinham saído. Era a primeira vez que ele enxergava a distância real entre a casa da família Hyoudou e o Setor 5 sem uma fila de visitantes no meio.
+
+Rias quis acompanhar o trajeto que fariam até a escola quando o calendário normal voltasse. Não era uma inspeção militar. Queria saber se as novas placas de circulação permitiam que alguém atravessasse o bairro sem pedir instruções a cada esquina. Issei levou a mochila por hábito e, ao perceber, reclamou que ela parecia mais pesada depois da festa. Rias disse que os cadernos não tinham aumentado de tamanho enquanto ele assistia às corridas.
+
+Na entrada do distrito, a sentinela reconheceu os dois e indicou que o atalho pelo pátio da oficina estava fechado para manutenção. A rua pública continuava livre. Issei ia protestar pela caminhada extra quando viu uma técnica empurrar um carrinho com uma peça suspensa por cintas. Se ele tivesse entrado pelo atalho, teria feito a técnica parar para abrir passagem.
+
+— Eu teria esperado — disse.
+
+— Ela também — respondeu Rias. — É por isso que o aviso veio antes.
+
+Uma mulher que não conheciam lia a placa ao lado do portão. Procurava a aula mensal de mecânica mencionada na festa e tinha vindo cedo para perguntar sobre inscrição. A sentinela mostrou a data ainda provisória e o contato da oficina, sem prometer uma vaga. Issei começou a explicar o carrinho que ajudara a montar, mas Rias o lembrou de que a mulher pedira um horário, não uma demonstração. Ele apontou o número certo. Quando ela seguiu, disse que precisava aprender a responder primeiro à pergunta feita.
+
+### A fotografia sem palco
+
+No Setor 3, Price e a representante dos soldados residentes escolhiam onde colocar as fotografias autorizadas da festa. Wade sugerira uma parede inteira para o carro rosa. A representante trouxera uma imagem diferente: três soldados segurando a porta da clínica enquanto uma família visitante procurava atendimento. Não havia explosão, prêmio ou gente olhando para a câmera. Price perguntou se todos na imagem concordavam com a exposição. Faltava a resposta de uma das pessoas; a fotografia ficou virada para baixo até que ela fosse consultada.
+
+Slayer chegou da ronda com a armadura marcada de poeira e um registro de manutenção na mão. Perguntou à representante por que uma lixeira nova fora colocada diante da rampa da clínica. Alguém a mudara para facilitar o recolhimento. O resultado impedira a passagem de uma cadeira de rodas. Price tomou nota; o Slayer e Issei moveram a lixeira para a marca que a equipe de limpeza usara antes da festa.
+
+— Você podia ter mandado alguém fazer isso — observou Issei.
+
+— Podia. Eu estava aqui.
+
+— E a foto do carro rosa? — perguntou Wade, aparecendo com um rolo de fita.
+
+— Se tiver autorização, vai para o mural da oficina. A parede da clínica não é sua garagem.
+
+Wade começou a argumentar que o carro tinha prestado serviços à moral de várias realidades. A representante disse que preferia ver a fotografia depois que a mecânica aprovasse o estado do veículo. Ele recolheu a fita. Rias percebeu que o comandante continuava respondendo às piadas com frases próprias, sem o silêncio solene que tanta gente esperava dele.
+
+Perto dos bancos, a soldado que morava no Setor 6 dividia com uma colega as horas de plantão da semana. A festa tinha atraído visitas suficientes para que ambas trocassem turnos. Agora precisavam devolver uma tarde livre a quem abrira mão dela. A colega recusou o primeiro horário porque a filha viria visitá-la. O Slayer ouviu a negociação, conferiu que havia cobertura no posto e assinou a troca quando as duas concordaram. Não chamou aquilo de recompensa heroica. Era tempo devido.
+
+Issei reconheceu no banco mais próximo o menino que fizera perguntas sobre os Jaegers. Estava com o pai, um soldado do distrito, esperando a mãe sair de uma consulta. A criança quis saber quando haveria outra corrida. Issei respondeu que não sabia. O pai agradeceu pela resposta, porque durante a festa toda promessa parecia surgir mais rápido que a permissão para cumpri-la. Wade ofereceu uma corrida de miniaturas na garagem algum dia. O Slayer exigiu que ele dissesse o dia apenas depois de combinar com os moradores. Wade escreveu “algum dia” no próprio braço e guardou a caneta.
+
+### O que continua aberto
+
+No fim da manhã, Rias e Issei encontraram Sona diante do quadro comunitário. Três colunas tinham substituído o cartaz das atrações: decisões tomadas, pendências e propostas. A aula da oficina estava na segunda coluna, à espera de responsável e inscrição. A placa definitiva da praça estava na terceira. O ponto de água tinha nome e turno de manutenção na primeira.
+
+Rias acrescentou uma pergunta que recebera de uma família de fora: o caminho até a praça ainda seria acessível depois das férias? Sona não respondeu com a lembrança da festa. Mostrou o mapa de circulação, as partes abertas aos visitantes e o portão que exigia autorização. A praça permanecia aberta nos horários publicados; os alojamentos continuavam residências militares, não cenário de passeio.
+
+— Fica fácil confundir quando todo mundo entrou para ver os carros — disse Issei.
+
+— Então a placa precisa explicar melhor — respondeu Sona, passando a pergunta para as pendências.
+
+Slayer leu o quadro por cima do ombro deles. Não apagou “propostas” nem moveu a aula para “decididas” só porque gostava da ideia. Pediu a Sona que reservasse um espaço para reclamações de quem vivia fora dos vinte e sete quarteirões. Rias poderia levar as da casa dos Hyoudou, mas não seria responsável por representar uma rua inteira. Issei sugeriu uma caixa de mensagens; Sona aceitou desde que alguém tivesse a tarefa de responder, e não apenas de recolher papéis.
+
+Na volta, cruzaram com o caminhão de pão outra vez. O motorista fez a curva sem precisar esperar um carro de corrida, mas precisou reduzir para uma criança atravessar acompanhada pelo pai. Issei já ia comentar que a festa pelo menos tinha acabado com os atrasos. Rias apontou o relógio: ele ainda chegaria à escola a tempo. Não havia motivo para transformar toda espera em prejuízo.
+
+Ao entrarem na casa dos Hyoudou, Issei tirou da mochila o formulário que esquecera de entregar. A mãe dele pediu que preenchesse antes do almoço. Rias abriu o caderno de seu próprio clube. Lá fora, o distrito continuava vivo sem música sobre as casas. A Baluarte permanecia perto o bastante para ouvir uma reclamação; a família continuava do lado de fora do perímetro, livre para fazer uma.
+
+<!-- fim do capítulo 134 -->
+
+
+## Capítulo 135 — As contas da festa
+
+### Uma nota sem destinatário
+
+Sona recebeu a primeira cobrança da manhã numa folha dobrada quatro vezes. Não era uma conta alta: uma motorista de entregas pedira reembolso por uma viagem extra depois que o desvio da festa a mandara ao portão errado. O problema estava no nome do responsável. Três setores haviam usado o mesmo desenho de seta em horários diferentes. Cada um podia apontar o outro, e nenhum podia devolver à motorista a hora perdida.
+
+Ela chamou Price, a representante dos soldados residentes e a técnica que cuidara das placas. O Slayer apareceu porque assinara a decisão de manter a rua aberta. Wade se sentou numa cadeira livre com a expressão de quem esperava uma audiência sobre crimes contra o entretenimento. Sona lhe entregou uma pilha de recibos.
+
+— Hoje você confere números — disse ela.
+
+— Vocês sabem que eu tenho uma reputação.
+
+— Então confira direito. Seu nome está no relatório do desvio.
+
+Wade reconheceu a seta que desenhara numa madrugada. A placa não estava errada quando fora instalada; alguém a levara para outro cruzamento depois da troca de turno. Price puxou os registros. A mudança tinha sido feita porque um caminhão maior não cabia na rota original. Os dois responsáveis haviam anotado a exceção em canais diferentes e nenhum avisara a equipe que entregaria os pedidos no dia seguinte.
+
+— O erro foi nosso — disse Slayer. — Paga a viagem adicional e corrige o procedimento.
+
+— Não quero que vocês digam que aceitei dinheiro para parar de reclamar — respondeu a motorista, que ouvira tudo da porta.
+
+Sona pediu que entrasse e lesse a descrição antes de assinar. O texto registrava o desvio, a hora e a compensação, sem exigir que ela declarasse o assunto encerrado. A motorista acrescentou uma linha à mão: ainda aguardava resposta sobre como receberia avisos futuros. Sona aceitou a emenda.
+
+Issei chegara com Rias para devolver um mapa emprestado. Ficou na parede, tentando calcular quantos desvios semelhantes poderiam ter acontecido em dez dias. Rias tocou seu braço quando percebeu que ele contava os recibos como se cada um fosse uma falha irreparável. A motorista tinha vindo porque esperava ser ouvida. Se a mesa a mandasse embora, aí teriam criado outra.
+
+### A voz do padeiro
+
+O padeiro do dia anterior voltou com a lista de encomendas não atendidas. Havia três tipos de perda misturados: uma entrega atrasada pelo fechamento de uma rua, ingredientes que ele comprara antecipadamente por acreditar que a fila passaria diante da barraca e porções que vendera depois, quando a equipe mudara a sinalização. Não queria um número inventado por boa vontade; precisava de uma conta que pudesse mostrar à própria família.
+
+A cozinheira da Baluarte trouxe os registros das mesas. Sona separou os períodos. A primeira proposta de pagamento incluía tudo que o padeiro pedira. Ele olhou o papel e apontou as porções que conseguira vender.
+
+— Se vocês pagarem por essas também, amanhã alguém diz que menti — falou.
+
+Slayer pediu a Sona que revisasse a conta com ele ali. Price ofereceu cópias dos horários de fechamento. A cozinheira reconheceu que fizera um pedido adicional sem confirmar se a barraca teria acesso ao portão. Não cabia ao padeiro suportar essa parte só porque a cozinha depois encontrara outro fornecedor.
+
+Wade tentou chamar a reunião de “julgamento do pão”. O padeiro lhe estendeu um recibo de dois dias antes, com o nome de Wade escrito claramente na linha de retirada de uma caixa.
+
+— Esse aqui você ainda não pagou.
+
+O silêncio de meio segundo fez Issei rir antes de conseguir se conter. Wade verificou o próprio bolso, encontrou o comprovante de transferência e o mostrou. O pagamento existia; a barraca não tinha lançado a baixa por causa da mesma troca de sistema que confundira as rotas. A descoberta retirou a suspeita de ambos. Wade, menos disposto a narrar, ajudou a comparar as linhas restantes. Seu comentário seguinte foi uma pergunta útil sobre uma diferença de horário.
+
+No fim, o padeiro recebeu uma proposta corrigida e dois dias para avaliá-la. Sona não o pressionou a aceitar naquela sala. Ele levou uma cópia. Disse que passaria na praça quando a primeira turma da oficina fosse anunciada; o filho queria ver as ferramentas. A conta não o transformara em amigo da Baluarte, mas permitira que voltasse sem receio de ser tratado como inconveniente.
+
+### O turno que ninguém contou
+
+A representante dos moradores abriu outra pasta. Durante a festa, soldados que moravam no Setor 7 tinham coberto turnos adicionais para orientar visitantes perdidos. Alguns receberam folga equivalente. Outros continuavam na escala comum porque seu trabalho não aparecera no sistema: ajudaram fora do posto formal, depois de levar crianças de volta aos familiares ou abrir passagem para técnicos. A equipe de comando havia agradecido em público. Agradecimento não liberava uma tarde na agenda.
+
+Price pediu nomes e horários. A representante recusou fazer uma lista baseada apenas em memória; não queria favorecer quem falava mais alto. Os rádios guardavam chamados, e cada setor tinha uma pessoa que poderia confirmar as trocas. Slayer concordou em abrir uma semana para correção dos registros. A revisão seria feita com os próprios soldados, sem converter toda gentileza da festa em hora de serviço, mas sem esconder serviço real sob a palavra “voluntário”.
+
+Rias perguntou quem resolveria uma divergência entre um residente e o oficial do turno. Price apontou o acordo comunitário, assinado antes do evento: a representante do setor participaria da conferência. Sona não tomaria uma decisão sobre a vida de quem morava ali sem ouvi-lo. Rias poderia relatar efeitos sobre os vizinhos externos, como a motorista, mas não comandaria alojamentos da Baluarte.
+
+Uma soldada da MIKE entrou no meio da conversa. Tinha ouvido o próprio nome no corredor e queria corrigir um ponto: na noite do concerto, cobrira um posto porque a colega precisava buscar a filha. Não queria que a colega perdesse a folga por parecer ausente. Price registrou a troca das duas como elas a haviam feito, conferiu o horário com o plantão e mostrou a tela antes de salvar. A representante pediu que o mesmo procedimento fosse oferecido aos outros setores.
+
+— É mais lento — observou Issei.
+
+— Consertar uma escala errada depois é pior — disse a soldada. — Eu quero saber quando posso dormir.
+
+Slayer não respondeu com uma frase sobre sacrifício. Perguntou qual dos turnos seguintes ela preferia trocar. A soldada escolheu uma manhã. Price verificou a cobertura e confirmou. Quando ela saiu, Wade disse que a planilha acabara de derrotar uma crise multiversal em poder de intimidação. Sona respondeu que a planilha tinha perdido várias batalhas naquela semana e ainda estava tentando melhorar.
+
+### Um prazo que se pode cobrar
+
+Ao entardecer, Sona publicou o quadro de pendências. Não continha nomes de pessoas que haviam pedido ajuda médica, detalhes da vida dos soldados nem valores que os comerciantes não autorizassem divulgar. Mostrava o tipo de problema, o responsável pelo próximo passo e a data em que haveria resposta. A motorista encontrou sua linha, agora com o canal de avisos futuros. O padeiro encontrou a própria análise marcada como proposta em avaliação. O turno dos residentes aparecia como revisão aberta.
+
+O Slayer leu cada linha antes de assinar. Wade perguntou se também precisava assinar o caso do pão. Price disse que bastava entregar à contabilidade o comprovante que trouxera. Ele o fez sem montar um espetáculo ao redor do gesto. Na saída, a motorista perguntou quando a Baluarte faria outra festa. Slayer olhou para os recibos ainda sobre a mesa.
+
+— Não enquanto esta conta estiver aberta.
+
+Ela respondeu que a pergunta fora uma provocação. Ele disse que a resposta também tinha sido, mas manteria o prazo do mesmo jeito. Rias ouviu os dois e percebeu que a capacidade da Baluarte de reunir mundos tinha deixado uma obrigação bem terrestre: atender o telefone na data prometida.
+
+<!-- fim do capítulo 135 -->
+
+
+## Capítulo 136 — O bairro que ficou
+
+### Nove setores, uma pergunta
+
+O mapa dos vinte e sete quarteirões voltou à mesa por um motivo menor que a festa. Uma família convidada procurava um quarto para passar a noite depois de perder o horário de retorno à Terra Oca. O balcão de informações indicara uma casa com a placa “apoio a convidados”, mas o imóvel estava em manutenção. A visitante perguntou se uma das residências próximas poderia receber o grupo. Quem a atendera não quis responder em nome de quem vivia ali.
+
+Rias ouviu a pergunta enquanto acompanhava Issei até a oficina. A casa dos Hyoudou ficava fora do limite adquirido. Oferecer o próprio sofá seria decisão da família, e o casal visitante já tinha quatro pessoas e bagagens demais para uma solução improvisada. Sona apareceu com a lista dos alojamentos e marcou a diferença que a festa tinha escondido: casas de soldados não eram quartos livres porque alguém os via da rua.
+
+— A placa foi nossa — disse ela. — A gente precisa achar uma acomodação autorizada.
+
+Shockwave verificou a próxima janela do portal e uma hospedagem civil em Kuoh que aceitava os visitantes. Havia tempo para chegar à segunda opção. A família escolheu ficar na cidade e recebeu o endereço por escrito. O atendente do balcão mudou a placa da casa de apoio antes que outra pessoa atravessasse nove setores atrás de uma cama que não existia.
+
+Issei perguntou se o mapa não poderia mostrar todas as casas ocupadas para evitar confusão. A representante dos residentes, que viera conferir o aviso, recusou. Um mapa público podia distinguir residência, serviço e caminho de visitante sem publicar a porta de cada soldado. Sona concordou. Propôs uma caminhada com Rias e Issei para testar o percurso e a linguagem das placas, sem transformar a vida dos moradores em atração.
+
+### A rua onde alguém dorme
+
+No primeiro setor, um soldado lavava a louça depois do turno noturno. A janela estava aberta, e Deadpool falava alto no rádio da esquina. O homem não gritou nem chamou o comandante: fechou a janela e enviou uma mensagem no canal do bairro. Wade recebeu o aviso pelo próprio rádio, reduziu o volume e perguntou se o limite valia também para sua voz sem amplificação. Price respondeu que o limite valia principalmente para ela.
+
+Slayer vinha com o grupo, sem escolta especial. Olhou a casa e perguntou à representante se o plantão noturno dos moradores constava dos horários de ruído. Ela mostrou a regra feita antes da festa. Constava, mas o equipamento de som usado nos testes ainda seguia uma exceção temporária que vencera no último dia do evento. Shockwave retirou a exceção. Nenhum discurso sobre respeito teria acordado menos gente que essa alteração concreta.
+
+No Setor 2, a oficina tinha uma fachada que parecia convite permanente. Issei avistou a bancada onde aprendera a verificar uma roda e quis entrar. A mecânica da CHARLIE estava trabalhando num veículo em serviço. Indicou o caminho da sala de visitas, separada por uma porta. Não era desconfiança de Issei; era a diferença entre ensinar uma turma e deixar alguém caminhar entre peças que precisavam estar prontas no fim do turno. Ele ficou do lado certo e aproveitou para perguntar quando a aula seria anunciada. “Depois que eu terminar esta inspeção e souber quem pode ensinar”, respondeu ela. Rias anotou a frase para que a placa provisória não prometesse uma data.
+
+O Setor 3 ainda cheirava a carvão, mas as churrasqueiras estavam frias. Um cozinheiro tirava medidas para um toldo menor que o usado no festival. Queria proteger quem preparava as refeições sem cobrir toda a praça. Uma soldada residente perguntou se a sombra alcançaria a mesa que ela usava com os colegas depois do plantão. Ele marcou o chão com fita para que pudessem testar antes de comprar o tecido. Issei disse que durante a festa teria chamado aquilo de atraso. O cozinheiro respondeu que agora havia tempo de descobrir onde a chuva caía.
+
+Na clínica do quarto setor, a rampa permanecia livre desde a mudança da lixeira. Uma criança visitante esperava com o pai, soldado alojado ali perto, enquanto a médica concluía uma consulta. O pai explicou que a filha morava em outra parte de Kuoh com a mãe; vinha vê-lo nos dias combinados. Rias não pediu detalhes. O encontro bastava para tornar visível o que os mapas resumiam: a casa era residência de um integrante da Baluarte, mesmo quando sua família atravessava o portão para visitá-lo.
+
+### As portas que não são portais
+
+No quinto setor, a praça podia ser usada por vizinhos nos horários publicados. Havia dois bancos ocupados, uma fonte de água e um aviso com as áreas de acesso. No sexto, os veículos de apoio entravam por uma rua própria. Sona propôs manter a cor do chão que distinguia os caminhos, mas retirar as setas gigantes da festa. A representante dos residentes pediu que testassem a nova marca sob chuva. Rias lembrava de quantas pessoas tinham confundido luz de atração com sinal de saída; concordou que desenho bonito não bastava.
+
+O sétimo setor tinha mais casas. Uma soldada saiu com uma sacola de roupas para lavar e cumprimentou Slayer sem parar. Ele perguntou se o quadro de turnos já mostrava a folga corrigida. Mostrava. Ela aproveitou para dizer que a campainha comunitária tocava também no fim do seu turno de sono. Hajime anotou o problema e prometeu separar chamadas de entrega das chamadas de emergência. O Slayer pediu um teste com os moradores antes de instalar qualquer solução. A soldada seguiu caminho; não precisara pedir licença para ser uma pessoa a caminho da lavanderia.
+
+No oitavo setor, uma quadra de estudo voltava a receber soldados que tentavam terminar cursos à distância entre missões. Um deles reconheceu Issei como o passageiro do carro azul. Issei abriu a boca para contar a volta inteira. O homem mostrou o relógio: tinha uma prova em vinte minutos. Issei lhe desejou sorte e guardou a história. Rias achou que a festa produzira pelo menos uma habilidade nova nele.
+
+O nono setor terminava junto aos galpões e aos portais autorizados. Shockwave explicava a dois visitantes por que um cartão da festa não abriria a passagem para a Infinity. A autorização era para uma visita datada, não para acesso permanente à nave. Eles aceitaram e perguntaram como solicitar outra. Receberam o procedimento, não uma promessa de aprovação.
+
+Sona reuniu as anotações da caminhada. Havia placas a corrigir em quatro setores, uma campainha a testar e um toldo que ainda precisava de voto. Nada disso mudava a regra residencial. Os vinte e sete quarteirões pertenciam à Baluarte; seus moradores eram soldados e demais integrantes em serviço da organização, com casas onde podiam descansar e receber visitas conforme as normas locais. Os antigos donos haviam vendido os imóveis antes da ocupação. Nenhum vizinho civil tinha sido deslocado para completar o mapa.
+
+— E a nossa casa? — perguntou Issei, apontando para fora da linha.
+
+— Continua sendo da sua família — respondeu Slayer. — Vocês não precisam de um carimbo meu para entrar nela.
+
+Rias reparou que ele falara isso diante dos soldados, não só para tranquilizá-la. A proximidade entre as duas ruas criava cooperação e incômodo; não criava autoridade da Baluarte sobre a família Hyoudou. Issei disse que o carimbo talvez ajudasse a justificar a bagunça do quarto. O Slayer respondeu que não assinaria tal documento sob nenhuma circunstância. A representante dos residentes riu antes de seguir para a própria casa.
+
+Ao fim da tarde, a família hospedada em Kuoh voltou ao balcão para agradecer pelo endereço. Não pedira um quarto militar; precisava de um lugar para dormir. O atendente mostrou a placa corrigida. Do lado de fora, a Infinity era apenas um ponto escondido acima das nuvens, e as casas tinham luz acesa nas janelas. Rias guardou o mapa. Agora conseguia atravessá-lo sem confundir cada porta com uma passagem para outra história.
+
+<!-- fim do capítulo 136 -->
+
+
+## Capítulo 137 — Os dias de folga
+
+### O preço de uma tarde vazia
+
+Na primeira tarde de férias da escola, Issei acordou depois do almoço e descobriu que ninguém marcara uma visita, uma patrulha ou uma apresentação de carros. A ausência de plano o deixou desconfiado. Passara tanto tempo correndo entre portais que cinco horas livres pareciam um erro no calendário.
+
+Asia preparava chá na cozinha dos Hyoudou. Rias revisava o último aviso do clube antes de fechar a pasta. Akeno telefonou para perguntar se elas queriam passar no mercado; o preço de alguns ingredientes tinha mudado depois da festa, e a cozinheira da Baluarte prometera indicar onde encontrá-los sem atravessar nenhum portal. Issei disse que iria junto. Rias olhou a camiseta com a estampa do carro azul que ele vestia pela terceira vez naquela semana.
+
+— Você tem outra? — perguntou.
+
+— Tenho. Esta aqui está limpa.
+
+— Essa não foi a pergunta.
+
+No mercado, encontraram Soap diante de uma prateleira de macarrão. Ele usava uniforme e carregava o equipamento regulamentar mesmo em horário de folga, como era costume da equipe. Tentava descobrir qual pacote tinha sido pedido por Ghost, que lhe enviara uma fotografia cortada bem na parte do nome. Issei ofereceu ajuda. Soap respondeu que já pedira uma imagem melhor, mas Ghost mandara apenas “o de sempre”. Rias identificou a marca por uma faixa vermelha na embalagem. Soap agradeceu como se ela tivesse resolvido uma operação delicada.
+
+— Vocês não têm um sistema para isso? — perguntou Issei.
+
+— Temos. Chama-se pedir direito. Nem sempre funciona.
+
+Akeno apareceu com frutas, ouviu a conversa e quis saber se a expressão “o de sempre” também servia para escolher um presente. Soap disse que, se servisse, teria evitado muitos aniversários difíceis. Asia encontrou o pacote exato numa prateleira mais baixa e descobriu que a faixa vermelha era uma promoção de outra marca. A investigação recomeçou. Pela primeira vez, Issei ficou contente por uma missão da Baluarte não exigir armadura.
+
+### Uma mesa para quatro
+
+Perto da saída, a mecânica da CHARLIE entregava peças pequenas a um fornecedor. A transação não tinha relação com a corrida; eram fechos para uniformes cuja fixação falhara durante a festa. Ela reconheceu Rias e explicou que não procurava outro troféu. Queria que uma soldada pudesse brincar com a filha sem perder o emblema no chão de novo.
+
+O fornecedor precisava confirmar uma medida. A mecânica chamou Chief pelo rádio, mas ele estava numa reunião. Não esperou uma ordem dele para usar o paquímetro da loja e comparar a peça com uma amostra. A primeira servia no tecido, mas prendia mal a correia do equipamento. A segunda aguentava a correia, mas exigia força demais para ser aberta com luvas. Nenhuma foi comprada. O homem propôs voltar com outro desenho, e ela aceitou a data, sem transformar a pressa da festa numa razão para levar algo errado.
+
+Do lado de fora, Issei sugeriu que a equipe da oficina poderia fazer a peça sozinha. A mecânica disse que poderia, mas isso tiraria tempo da revisão dos veículos e de quem precisava descansar. Às vezes a escolha mais difícil de uma organização capaz de fabricar máquinas gigantes era pagar outra pessoa por uma peça pequena.
+
+Convidou o grupo para um lanche quando terminasse o turno. Akeno aceitou. Rias perguntou se a sala de convivência dos soldados estaria aberta a visitantes. Estaria, com registro na entrada. Ninguém precisou fingir que se tratava de uma visita diplomática. Na mesa, a mecânica queria ouvir como tinha sido a volta simbólica de Issei sem a narração de Wade. Ele tentou contar cada curva. Asia pediu primeiro a parte em que ele esperara o sinal vermelho, porque essa tinha sido a sua preocupação. Issei descreveu o semáforo, a visão curta dentro do capacete e o alívio de chegar ao outro lado sem obrigar ninguém a frear por sua causa.
+
+Uma soldada que morava no setor juntou-se a eles com um livro escolar de matemática. Preparava uma prova à distância para mudar de função no próximo ano. Issei perguntou por que alguém escolheria estudar nas férias de outra pessoa. Ela respondeu que suas próprias férias seriam em outra semana; naquele dia, tinha duas horas livres e preferia usá-las para aprender. Akeno lhe passou uma folha em branco para resolver um exercício sem rabiscar a página do livro. Conversaram sobre frações enquanto Dante, à mesa vizinha, discutia com Vergil a quantidade correta de molho numa massa. O desacordo dos irmãos parecia mais antigo que a cidade.
+
+### A rua que não precisava de público
+
+No caminho para casa, Rias encontrou Slayer sentado na varanda de sua residência, com uma caneca e uma peça de metal sobre a mesa. O capacete continuava no lugar; a armadura também. Ele não estava consertando uma arma. A peça era o suporte do pequeno portão, que batia quando o vento mudava. Price dissera que um técnico passaria no dia seguinte. Slayer tentara resolver antes e descobrira que faltava uma arruela do tamanho certo.
+
+— A oficina vai abrir amanhã — disse Issei.
+
+— Eu sei. Não é emergência.
+
+Rias perguntou se podia ficar um momento. Slayer apontou duas cadeiras. Issei se sentou no degrau; Akeno e Asia seguiram para a casa Hyoudou com as compras, combinando voltar para o jantar. Por alguns minutos, ouviram apenas a rua. Uma bicicleta passou. O portão bateu uma vez. Slayer não se levantou para fingir que podia consertá-lo sem a peça.
+
+— Você contou uma guerra de mundos inteiros — disse Rias. — E agora está esperando uma arruela.
+
+— É a parte boa de voltar. Um problema pode esperar até amanhã.
+
+Issei perguntou se ele realmente conseguia descansar sabendo que a Infinity estava acima das nuvens. Slayer demorou a responder. Disse que havia turnos, pessoas capazes de decidir sem chamá-lo e sinais que chegariam se algo exigisse sua presença. Não afirmava que toda inquietação sumira. Confiar na equipe era uma prática, não uma sensação constante.
+
+Rias não pediu mais uma história do Inferno. Ainda tinha notas suficientes para ordenar e perguntas que não precisavam de resposta no degrau de uma casa. Disse que gostaria de conversar com ele depois, sobre o que tinha visto e o que ele escolhera contar diante dos outros. Slayer respondeu que sim, sem transformar o convite em compromisso urgente.
+
+Price passou na rua, viu o suporte sobre a mesa e entregou uma arruela embrulhada num papel. Tinha encontrado a medida na oficina. Slayer olhou a peça e depois para ele.
+
+— Você disse amanhã.
+
+— Eu ia passar por aqui mesmo.
+
+Wade apareceu atrás de Price com uma segunda arruela, pintada de rosa. Disse que oferecia uma opção com personalidade. O Slayer guardou a peça de Price e devolveu a rosa para que Wade a usasse na própria garagem. Issei quis votar. Rias disse que a porta era do Slayer e que nem toda decisão do bairro precisava de uma eleição interdimensional.
+
+O portão deixou de bater. Eles continuaram sentados por mais alguns minutos, embora já não houvesse nada a reparar. Quando Issei voltou para casa, percebeu que aquele tinha sido o primeiro dia de férias em que não esperara o próximo alarme. A cidade continuava capaz de surpreendê-lo. Naquela tarde, bastava o barulho normal de uma rua onde as pessoas moravam.
+
+<!-- fim do capítulo 137 -->
+
+
+## Capítulo 138 — Os cadernos esquecidos
+
+### Uma lista que não era de armamento
+
+Na semana anterior ao fim das férias, Issei procurou o caderno de matemática e encontrou um bilhete de entrada da Infinity. Encontrou também a fotografia do carro azul, duas canetas sem tampa e um cartão de visita de uma oficina da Terra Oca. O caderno não estava em nenhuma das três gavetas. A mãe dele apareceu à porta e perguntou se já verificara a mochila usada no último dia de aula. Ele respondeu que sim antes de fazê-lo. Quando abriu a mochila, o caderno estava ali.
+
+Rias assistiu à descoberta sem comemorar. Tinha diante de si uma lista de livros, formulários e horários da Academia Kuoh. O clube precisaria reservar uma sala para a primeira reunião após as férias; a escola queria saber quem guardara o material antes da pausa. Akeno lembrava de ter levado uma pasta. Kiba achava que deixara outra no armário do clube. Koneko disse apenas que, se alguém tivesse guardado os biscoitos com os documentos, já não haveria biscoitos.
+
+Foram à escola com autorização da secretaria para recuperar os materiais. Nada de missão oculta, camuflagem ou reunião secreta. Os portões estavam abertos a poucos funcionários e estudantes com pendências. Issei estranhou atravessar o pátio vazio. Depois do distrito cheio de portais, a escola parecia pequena. Akeno observou que seria melhor lembrar disso antes de encher cada intervalo com histórias da festa.
+
+A sala do clube tinha cheiro de papel fechado. Kiba encontrou uma pilha de atas sob uma caixa de decoração antiga. Issei abriu o armário errado e descobriu três cartazes de eventos escolares que nunca tinham acontecido. Rias pediu que não jogasse nada fora sem conferir a data; uma proposta adiada podia voltar ao calendário. Koneko localizou a chave de um segundo armário atrás de um livro de registros. A pasta que procuravam estava lá, junto de um trabalho de Issei que ele jurava ter entregue.
+
+— Você entregou — disse Akeno, lendo o nome no envelope. — Para este armário.
+
+Issei tentou argumentar que, tecnicamente, o trabalho chegara à escola. Rias disse que o professor continuava sem vê-lo. Escreveram uma nota explicando o atraso e levaram o envelope à secretaria. Issei preferiu admitir o erro a inventar um ataque interdimensional. A funcionária aceitou o material para encaminhamento, sem prometer que a nota alteraria a avaliação.
+
+### O corredor conhecido
+
+Na saída, encontraram Saji carregando caixas de livros para o conselho estudantil. Sona havia organizado a devolução dos materiais durante as férias, com a mesma disciplina que usara nas contas da festa. Issei perguntou se ela conseguia fazer uma planilha até para um caderno esquecido. Saji respondeu que conseguia e que a planilha tinha encontrado duas caixas dadas como perdidas. Rias ofereceu ajuda para as restantes. Sona pediu que verificassem primeiro as etiquetas; uma caixa destinada à biblioteca havia sido colocada na sala de esportes por engano.
+
+Os alunos levaram a caixa certa pelo corredor. Issei percebeu que não havia ninguém da Baluarte ali naquele momento. A falta não significava abandono. A escola tinha seu próprio trabalho, seus próprios responsáveis e problemas que não pediam um Jaeger. Kiba, que caminhava ao lado dele, disse que seria estranho voltar às aulas depois de ver o Slayer narrar a própria história dentro da Infinity. Issei respondeu que também seria estranho fingir que as lições da escola tinham deixado de importar.
+
+— A senhora da secretaria não aceitaria essa desculpa — observou Koneko.
+
+— Ela nem aceitou a minha, e eu tinha um armário envolvido.
+
+Na biblioteca, a caixa continha livros de geografia do Japão. Uma página marcada mostrava Kyoto. Akeno perguntou se aquela era a matéria do próximo período. A bibliotecária explicou que os professores ainda fechavam o calendário; havia uma proposta de viagem escolar, mas as datas e instruções oficiais viriam depois da volta. Rias pediu que Issei não anunciasse uma excursão com base numa página de livro. Ele já tinha o telefone na mão. Guardou-o.
+
+Do lado de fora, o grupo passou pela quadra onde tinham treinado e discutido assuntos que pareciam enormes antes de conhecer outros mundos. Nenhum deles precisava fingir que a escola continuava igual. Rias sabia que a rotina mudaria com o que aprenderam, ainda que os professores chamassem a turma pelo mesmo número. Pediu a Akeno que separasse a primeira reunião do clube para tarefas escolares e pendências reais. Haveria tempo para falar da viagem quando a escola a anunciasse.
+
+### O que vai na mochila
+
+Na volta ao bairro, Issei mostrou a Rias que agora tinha caderno, livros e formulário no mesmo compartimento. Ela perguntou se a garrafa de água estava fechada. Não estava. Ele a apertou antes de perder mais uma página para uma distração. Perto da casa Hyoudou, viram uma soldada da Baluarte saindo para o turno com uma sacola pequena de material de estudo. Era a mesma mulher que conversara sobre frações na sala de convivência. Issei lhe contou que encontrara o caderno e perguntou como tinha sido a prova.
+
+Ela ainda não recebera o resultado. Disse que isso não a dispensava de estudar para a próxima. Perguntou a Issei se o trabalho achado no armário teria nota. Ele respondeu que também esperava uma resposta. Nenhum dos dois transformou a espera em competição. A soldada seguiu para o posto; Issei entrou em casa e colocou os livros na mesa, não na gaveta de lembranças da festa.
+
+Rias ficou um instante com o mapa do caminho para a Academia Kuoh aberto no telefone. A casa dos Hyoudou, a praça dos soldados, a escola e os portais cabiam na mesma tela, mas tinham autoridades e ritmos diferentes. O que viria depois das férias ainda não tinha sido anunciado. Naquela noite, bastava preparar a mochila e deixar que o próximo período começasse quando chegasse.
+
+<!-- fim do capítulo 138 -->
+
+
+## Capítulo 139 — O que Rias ouviu
+
+### Duas viagens no mesmo caderno
+
+Rias abriu o caderno da Infinity na mesa dos Hyoudou e encontrou três versões da primeira visita. Na página escrita ainda na festa, anotara que o Slayer a levara por uma passagem curta, limpara a região por quinze minutos e voltara para perguntar se aquele Inferno se parecia com o Submundo dela. Na página da manhã seguinte, a frase aparecia menor e o medo, maior. Numa terceira nota, feita depois da travessia da nave inteira, ela acrescentara: “Aquilo era apenas uma parte”.
+
+Não quis reduzir as páginas a uma única lembrança. A primeira viagem tinha acontecido porque aceitara a pergunta dele. A segunda, porque ela, Sirzechs e os outros pediram para entender melhor onde ele passara tanto tempo lutando. Entre as duas havia uma conversa, um alerta geral e a decisão de pessoas da Infinity de assumir posições. Se escrevesse apenas “fomos ao Inferno”, apagaria quem escolhera ir e quem tinha ficado em terra.
+
+Issei entrou com dois copos de água. Viu os nomes nas margens e perguntou se Rias preparava o relato para o irmão. Ela disse que sim, mas não sabia quanto de sua própria reação cabia num relatório. Issei se sentou sem tocar nas folhas.
+
+— Você não precisa parecer corajosa em todas as linhas — disse.
+
+— Nem preciso fazer todo mundo reviver o que eu vi para acreditar em mim.
+
+Ele concordou. Havia visto a mobilização da Infinity e ouvido o Slayer contar parte do passado. Não vira a primeira região ao lado dela. Quando Rias descreveu um titã que passara ao longe durante a segunda travessia, Issei lembrou um tamanho diferente. A nave mudara de posição entre as observações. Em vez de discutir qual lembrança era “a verdadeira”, marcaram os pontos de onde cada um olhara. O titã não precisava de um número inventado para ter sido grande o suficiente para alterar a decisão dos pilotos.
+
+Rias separou quatro tipos de frase com marcas nas margens: o que testemunhara, o que outro visitante testemunhara, o que o Slayer narrara sobre a própria vida e o que os arquivos da Baluarte sustentavam. Akeno, chamada para conferir a sequência dos alertas, apontou uma linha em que Rias escrevera “todos os soldados viajaram”. Não era verdade. O pessoal que vivia na Infinity assumira os postos da nave; as equipes destacadas em terra permaneceram onde precisavam estar. Rias corrigiu. A diferença importava para o irmão, que poderia confundir prontidão total com abandono de Kuoh.
+
+### O rosto que a armadura escondia
+
+Rias parou nas páginas sobre o Atlan. O nome antigo e o nome DEUS IRAE apareciam em folhas diferentes, como se fossem máquinas separadas. O Slayer explicara que o DEUS IRAE era o Atlan transformado pela continuidade da Baluarte, com outro tamanho e outra função quando surgira diante da PPDC. A mudança acontecera depois das guerras dos jogos que ele descrevera. Rias escreveu a ligação entre os nomes e riscou uma seta que sugeria ter sido sempre igual.
+
+Kiba, que passara para entregar documentos do clube, leu a anotação com a permissão dela. Perguntou se o relato começaria em Hong Kong. Rias respondeu que não. Para os leitores das Crônicas, Hong Kong era onde o Slayer chegara; para ele, era uma chegada depois de uma vida inteira de perdas, alianças e escolhas. Isso não dava a Rias o direito de preencher cada silêncio. Algumas lacunas permaneciam porque ele não lembrava de tudo ou porque não quisera contar diante de todos.
+
+— Você vai escrever que ele parecia diferente depois? — perguntou Kiba.
+
+Rias pensou no homem que discutira uma arruela com Price e devolvera uma peça rosa a Wade. Pensou também na voz com que descrevera mundos caídos. Não eram duas pessoas. Escreveu que, em Kuoh, ele falava com a equipe, fazia perguntas, aceitava correções e às vezes escolhia calar para que outra pessoa terminasse. A armadura escondia o rosto; não apagava as decisões.
+
+Issei encontrou uma passagem em que o nome de um técnico aparecia ao lado de um erro cometido durante a abertura do segundo selo. A informação viera de um relatório interno mostrado apenas ao grupo da nave. Rias retirou o nome da cópia destinada ao irmão. O fato relevante era que a equipe reconhecera o risco e mudara o plano. Expor uma pessoa sem necessidade não tornaria a história mais honesta.
+
+### Quem pode contar
+
+No fim da tarde, Rias levou um resumo ao Slayer. Encontrou-o no pátio, conversando com uma soldada sobre a rota de uma entrega. Esperou a conversa terminar; não interromperia um problema atual para pedir que ele abrisse outra parte do passado. Quando ficaram sozinhos, mostrou as quatro marcas das margens e explicou a quem pretendia enviar o texto.
+
+Ele leu em silêncio por alguns minutos. Parou na frase “o Slayer suportou aquilo sozinho”. Devolveu a folha.
+
+— Não sozinho. Nem antes, nem depois. Muita gente morreu comigo por perto; isso não faz desaparecer quem ficou vivo e ajudou.
+
+Rias apagou a palavra. Ele também apontou uma passagem em que a explicação sobre Davoth soava como certeza absoluta de todos os presentes. Parte fora o relato dele, parte viera dos registros; não cabia fazer cada visitante concordar com a interpretação. Rias corrigiu ali mesmo.
+
+— Posso mandar ao Sirzechs? — perguntou.
+
+— Pode mandar o que é seu. O que é meu, eu acabei de conferir.
+
+Ela perguntou se ele queria ler uma versão final. Ele disse que sim, mas não exigiu controlar as impressões dela. Rias guardou o caderno. A primeira visita fora curta e brutal; a segunda, maior que a linguagem que tinham para descrevê-la. O relato não precisava diminuir nenhuma das duas para proteger o leitor. Precisava mostrar de onde vinha cada afirmação e deixar espaço para quem ainda escolheria fazer perguntas.
+
+Na casa dos Hyoudou, Issei perguntou se a revisão mudara muito. Rias respondeu que uma palavra, “sozinho”, tinha mudado o centro de uma página inteira. Ele olhou para os nomes dos aliados na margem e compreendeu. A história de como o Slayer chegara não terminava no momento em que uma máquina caíra na baía. Também passava por quem abrira a porta depois.
+
+<!-- fim do capítulo 139 -->
+
+
+## Capítulo 140 — A conversa com Sirzechs
+
+### Uma palavra para dois lugares
+
+Sirzechs recebeu Rias numa sala sem guardas à porta. Grayfia estava presente porque também atravessara a Infinity e conhecia parte do que a irmã descrevia. Sobre a mesa havia o resumo da festa, o relato das duas viagens e um terceiro papel em branco. Rias escolhera trazê-lo para anotar dúvidas, em vez de supor que seu irmão precisaria apenas concordar.
+
+Ele começou pelo termo que mais confundia quem não estivera lá: Inferno. No Submundo que conheciam, havia famílias, instituições, escolas e conflitos políticos. O Inferno de onde o Slayer viera não era o mesmo lugar com um nome mais dramático. A primeira viagem mostrara uma região hostil. A segunda revelara uma guerra que atravessara mundos e eras. Sirzechs passou o dedo pelas páginas sem tentar encaixar aquele território nos mapas que governava.
+
+— Eu também perguntei se eram comparáveis — disse Rias. — Ele não respondeu por mim. Levou-me até onde eu pudesse ver uma diferença.
+
+Grayfia lembrou que a viagem maior exigira alerta total na nave. O anúncio assustara visitantes que só tinham visto uma pequena incursão. Rias acrescentou que o Slayer não transformara o susto em prova de coragem. Dera tempo para que os passageiros entendessem o que assumiam. Sirzechs perguntou se todos tinham podido recusar. Ela disse que sim; algumas equipes tinham ficado em terra, e ninguém devia ser contado como covarde por cumprir o posto.
+
+No relato, Sirzechs parou na parte em que o Slayer perguntara quantos mundos poderiam cair. A pergunta não lhe dera um número. Dera uma escala que ele não soubera imaginar. Ele não pediu uma cifra mais confortável para apresentar ao seu governo. Perguntou quais conclusões Rias considerava suas, e quais viriam de documentos da Baluarte ainda indisponíveis a eles.
+
+Rias mostrou as marcas do caderno. O que vira podia defender. O que o Slayer narrara exigia atribuição. O que não sabia permanecia em branco. Grayfia aprovou a distinção, mas perguntou se o irmão planejava divulgar a parte mais sensível. Sirzechs disse que qualquer comunicado político viria depois de consultar Rias e os próprios visitantes. Não usaria o passado de um aliado como anúncio de ameaça para obter vantagem diante de outros demônios.
+
+### O que não pertence a Rias
+
+A conversa voltou aos vinte e sete quarteirões. O resumo da festa mencionava comerciantes, soldados alojados, vizinhos externos e portais. Sirzechs perguntou se a presença de Rias nas reuniões lhe dera responsabilidade formal pelo distrito. Ela respondeu que não. Ajudara a registrar dúvidas e apontara efeitos sobre a casa dos Hyoudou e outras ruas. Quem administrava as casas era a Baluarte, junto dos representantes dos integrantes que moravam nelas.
+
+— E se alguém no Submundo disser que você poderia ordenar o uso do portal? — perguntou.
+
+— Vou dizer que não posso.
+
+Sirzechs assentiu. A relação era importante justamente porque não dependia de transformar a organização em extensão da família Gremory. Rias podia pedir apoio, negociar acesso e recusar uma proposta. A Baluarte podia fazer o mesmo. Grayfia observou que o festival tornara visível uma rede de capacidades extraordinárias, mas também uma rede de obrigações: trânsito, contas, sono dos soldados, privacidade das casas. Sirzechs precisava entender ambas antes de prometer cooperação a outra pessoa.
+
+Ele perguntou se Rias julgava seguro manter o canal de contato depois da partida futura da Infinity. A pergunta a surpreendeu. Ainda não havia anúncio de partida. Ele explicou que uma nave capaz de viajar entre realidades não ficaria eternamente sobre Kuoh por conveniência diplomática. Rias respondeu que discutiria qualquer plano quando a própria Baluarte o apresentasse. Não queria antecipar decisões sobre casas e tropas que não lhe pertenciam.
+
+Grayfia apontou para a fotografia autorizada dos bancos permanentes. Uma criança visitava o pai na praça; ao fundo, uma sentinela orientava outra família. A imagem dizia mais sobre a permanência do distrito que a visão da Infinity sobre as nuvens. Sirzechs perguntou se Rias temia que a cidade sentisse falta da festa. Ela respondeu que sentiria, mas falta não era motivo para exigir outra. O melhor sinal de que Kuoh tinha acolhido aqueles vizinhos seria poder encontrá-los também numa terça-feira sem música.
+
+### Um resumo que não encerra ninguém
+
+Rias entregou ao irmão a versão corrigida do relato. Ele leu a observação do Slayer sobre não ter lutado sozinho e fechou os olhos por um instante. Quando voltou a falar, não disse que agora compreendia tudo. Disse que compreendia melhor por que certas perguntas tinham demorado tanto a ser feitas.
+
+— Você quer que eu conte ao restante do nosso povo? — perguntou.
+
+— Quero que primeiro conversemos com quem esteve na nave. Alguns ainda precisam decidir como falar da própria experiência. O que vimos não se torna propriedade do Submundo porque eu sou sua irmã.
+
+Sirzechs concordou em organizar uma conversa limitada, sem transformar o encontro em audiência. Grayfia se ofereceu para conferir os nomes de quem viajara e de quem não viajara, para que uma lembrança coletiva não apagasse diferenças importantes. Rias agradeceu. O papel em branco sobre a mesa recebeu três perguntas, não três conclusões: quem desejava falar, o que podia ser compartilhado e qual apoio os visitantes precisavam depois.
+
+Na despedida, Sirzechs perguntou se ela ainda conseguia enxergar o bairro de Kuoh sem pensar no Inferno. Rias lembrou a voz da mãe de Issei chamando para jantar, Soap perdido no mercado diante de dois pacotes de macarrão e o Slayer esperando uma arruela para o portão. Disse que conseguia, mas que as imagens conviviam. O irmão não lhe pediu que escolhesse uma.
+
+Quando Rias atravessou de volta a passagem autorizada, o portão da Baluarte fechou no horário previsto. A casa Hyoudou continuava acesa do outro lado da rua. Sirzechs permaneceria no seu mundo com perguntas próprias; ela voltava ao seu cotidiano sem fingir que o que vira tinha desaparecido. As férias estavam quase no fim. Em breve a escola reabriria, e seria preciso entrar por aqueles portões com o mesmo caderno que agora guardava histórias muito maiores que uma aula.
+
+<!-- fim do capítulo 140 -->
+
+
+## Capítulo 141 — Portões novamente abertos
+
+### O primeiro sinal
+
+A Academia Kuoh reabriu numa manhã sem portais no pátio. Issei chegou cedo demais porque calculara o trajeto usando os desvios da festa; as ruas estavam livres, e o ônibus já não precisava contornar a praça. Ficou diante do portão com a mochila nas costas, observando os estudantes se cumprimentarem como se o mundo não tivesse crescido durante as férias.
+
+Asia veio da casa dos Hyoudou com Rias. Akeno encontrou as duas perto do mural de clubes. Kiba conferia o horário das salas, enquanto Koneko parecia mais interessada em saber se a cantina mudara o cardápio. Issei começou a explicar que conhecera uma oficina capaz de consertar um carro de outra realidade. Um colega perguntou se isso tinha sido num jogo. Issei percebeu a facilidade da resposta e disse apenas que ajudara numa oficina do bairro. Era verdade suficiente para aquele corredor.
+
+Rias não lhe pedira que fingisse que nada acontecera. Pediu que lembrasse que a escola não era uma apresentação pública da Baluarte. Alunos e professores tinham direito a um primeiro dia que não fosse tomado por segredos de outros mundos. Issei perguntou se podia ao menos mencionar o festival, que parte da cidade vira. Rias disse que sim; o que se passara nas viagens ao Inferno e nos sistemas da Infinity pertencia a conversas diferentes.
+
+Na sala, o professor conferiu a lista de presença e parou no nome de Issei. Tinha recebido o trabalho encontrado no armário durante as férias. A nota de atraso explicava a troca, mas não apagava o prazo. Ele aceitaria corrigir o conteúdo com desconto na pontuação. Issei agradeceu sem contar uma aventura para justificar o erro. Um estudante à frente virou para trás, surpreso com a resposta simples. Issei ficou surpreso também.
+
+O primeiro sinal tocou. A mesma mesa, os mesmos colegas e a janela voltada para a rua pareciam menores do que na lembrança de Issei. Ao abrir o caderno, encontrou entre as páginas o cartão da soldada que estudava para mudar de função. Ela escrevera: “Pergunte antes de assumir que sabe”. Issei guardou o cartão e copiou a data no alto da folha. Estar de volta não exigia esquecer a festa; exigia comparecer à aula.
+
+### O clube sem plateia
+
+No intervalo, Rias entrou na sala do clube. Havia cartazes para organizar, uma ata que precisava de assinatura e uma janela emperrada desde antes das férias. Akeno sugeriu que pedissem a Hajime uma dobradiça. Kiba disse que primeiro avisariam a manutenção da escola. Koneko conseguiu abrir a janela com cuidado, revelando que um papel antigo estava preso no trilho. O conserto coube a eles sem chamar ninguém da Infinity.
+
+Sona apareceu para combinar o uso da sala no fim da semana. O conselho estudantil precisava de espaço para receber formulários dos alunos; o clube de Rias tinha reservado o mesmo horário no calendário antigo. Rias mostrou o pedido de reserva atualizado. Sona encontrou o próprio registro: copiara a data errada ao reabrir a agenda. Admitiu a falha e propôs dividir os horários em duas partes. Akeno observou que a presidente acabara de sobreviver a uma crise de calendário sem projetar uma planilha na parede. Sona respondeu que a planilha viria à tarde.
+
+Do corredor veio um rumor sobre a festa. Um estudante dizia que uma nave enorme tinha pousado atrás da escola. Outro jurava ter visto um robô dirigindo um carro. Issei queria corrigir os dois. Kiba o lembrou de que uma correção detalhada poderia revelar mais do que o boato. Rias saiu para responder a uma pergunta concreta: não houve pouso no pátio, e as vias escolares não foram usadas como pista. Sobre fotografias públicas do festival, indicou o mural autorizado do bairro. O rumor perdeu parte da graça quando encontrou uma explicação verificável.
+
+No almoço, Koneko trouxe comida da cantina e declarou que sentira falta de uma fila com começo e fim. Issei disse que na festa as filas também tinham começo, só que às vezes terminavam em outra realidade. Asia preferiu o cardápio que sabia pedir sem um mapa. Akeno imaginou o que Wade faria com os nomes dos pratos e decidiu que o refeitório estava melhor sem ele como apresentador.
+
+### Uma saída comum
+
+O dia terminou com tarefas para casa e um aviso sobre a reunião de responsáveis no mês seguinte. Nenhum professor anunciou Kyoto ainda. Rias guardou a ata do clube para discutir com os demais antes de assinar. Issei enviou à mãe uma mensagem dizendo que saíra da escola e voltaria pelo caminho normal. Ela respondeu com um lembrete sobre o trabalho de matemática.
+
+Ao atravessarem a rua perto dos vinte e sete quarteirões, viram dois soldados em serviço trocando o turno no portão e uma moradora da Baluarte levando compras para casa. A sentinela os cumprimentou. Não pediu que entrassem, nem os tratou como convidados de um espetáculo. A casa dos Hyoudou estava mais adiante, fora do perímetro.
+
+Rias perguntou a Issei como fora a primeira aula. Ele pensou nos mundos que vira, na folha de exercícios sobre a mesa e no trabalho atrasado que ainda teria uma nota. Respondeu que fora comum e cansativa. Depois acrescentou que gostara de saber a hora exata em que terminaria. Rias concordou. A escola reabrira seus portões; eles também precisavam aprender a voltar por eles.
+
+<!-- fim do capítulo 141 -->
+
+
+## Capítulo 142 — Uma volta às aulas
+
+### Um exercício que não era simulação
+
+No segundo dia de aula, o professor pediu aos alunos que planejassem uma atividade em grupo com orçamento limitado. Issei sugeriu começar pela rota de entrada, saída e água disponível. Três colegas olharam para ele como se tivesse proposto construir uma base militar. Ele percebeu que repetira, quase palavra por palavra, uma preocupação de Sona na festa.
+
+— É uma apresentação de história — disse um colega. — Precisamos de cartazes.
+
+— Eu sei. Mas se a sala estiver ocupada, o cartaz não entra.
+
+A colega que cuidava do material concordou com ele pela metade. Precisavam reservar a sala; não precisavam de um plano de evacuação para vinte pessoas. Issei aceitou a correção. Na Baluarte, vira ideias pequenas crescerem até ocupar nove setores. Aquela tarefa continuava pequena, e havia algo agradável em deixá-la assim.
+
+Kiba, no grupo vizinho, organizou referências sem assumir que todos queriam a mesma parte. Uma estudante pediu para apresentar, outra preferia pesquisar e a terceira queria desenhar. Ele lhes deu espaço antes de sugerir qualquer mudança. Ao passar, Akeno observou que o festival ensinara à equipe pelo menos duas coisas: perguntar e parar de explicar quando a resposta já estava clara. Issei perguntou qual delas aprendera. Ela disse que ainda avaliava.
+
+No corredor, Koneko encontrou uma fotografia da corrida colada ao mural sem indicação de autor. Reconheceu o carro azul, mas também uma criança visível no fundo. Tirou a foto e levou ao conselho estudantil para conferir a autorização antes de recolocá-la. O aluno que a publicara protestou: a imagem circulava no bairro. Sona explicou que circulação não significava consentimento para qualquer uso, especialmente dentro da escola. O estudante aceitou procurar uma imagem do carro sem pessoas identificáveis. Issei ofereceu uma que a oficina autorizara. O mural ganhou o carro, e a criança voltou a ser apenas uma criança com direito a não estar nele.
+
+### O peso do que se conta
+
+Na reunião do clube, Rias colocou sobre a mesa duas pastas. Uma era da escola, com propostas de atividade e horários. A outra continha as notas das viagens ao Inferno que revisara com Slayer. Não as misturou. Disse que quem quisesse conversar sobre a experiência poderia fazê-lo depois das tarefas do clube, em grupo menor e com a possibilidade de sair.
+
+Asia pediu que começassem pela escola. Tinha uma prova próxima e precisava de ajuda com a matéria. Issei fingiu surpresa por uma aula ocupar a agenda da Academia Kuoh. Koneko lhe entregou o livro na página certa. Akeno resolveu o primeiro exercício com Asia, enquanto Kiba conferia a ata. Rias viu que oferecer conversa sobre o passado não significava exigir que todos a tivessem naquele dia.
+
+Quando a sala esvaziou, Kiba ficou. Perguntou se o Slayer se lembrava do que acontecera entre o segundo selo e a chegada ao mundo da PPDC. Rias disse que algumas etapas vinham de registros dos aliados, porque ele não podia relatar o tempo em que estivera inconsciente. Kiba queria saber como era contar uma vida com pedaços escritos por outras pessoas. Rias respondeu que não sabia por ele. Sabia que o Slayer corrigira a palavra “sozinho” e aceitado que ela escrevesse o que vira sem tomar posse de suas lembranças.
+
+Issei apareceu à porta para pedir o livro que deixara na sala. Ouviu apenas o fim da conversa. Perguntou se Kiba precisava de companhia no caminho de casa. Kiba aceitou. Não fizeram de uma pergunta difícil o assunto de todos os corredores.
+
+### Uma competição sem troféu
+
+Depois da aula, o grupo encontrou Wade diante de uma loja, tentando convencer Price de que deveria entregar um troféu a quem passasse uma semana inteira sem usar a palavra “portal” na escola. Vestia o uniforme habitual, com o equipamento preso, sem pedir que a cidade o confundisse com um funcionário da Academia. Price perguntou por que ele estava tão perto do portão. Wade tinha ido buscar uma encomenda que a loja enviara ao endereço errado.
+
+— Você está criando um campeonato para não admitir que errou o número da casa — disse Sona, que passava por ali.
+
+— As duas coisas podem ser verdade.
+
+Issei quis entrar na disputa. Rias lembrou que acabara de dizer “portal” duas vezes. Wade anunciou uma categoria de recuperação. Price lhe entregou o pacote e mandou que levasse a peça à oficina antes de inventar regras novas. Wade foi, mas prometeu desenhar uma medalha que não precisaria ser fabricada.
+
+Asia riu. O comentário de Wade transformara por um minuto o caminho de volta numa extensão da festa. Depois a rua voltou a ter ônibus, estudantes e moradores de uniforme carregando compras. Issei percebeu que não precisava escolher entre lembrar o Evento Histórico e entregar o trabalho de história. A atividade do grupo estaria pronta no prazo se ele reservasse a sala. Mandou uma mensagem aos colegas com a pergunta certa, sem mapa dimensional anexado.
+
+<!-- fim do capítulo 142 -->
+
+
+## Capítulo 143 — Os novos vizinhos
+
+### Uma entrega na porta errada
+
+A volta às aulas mudou o trânsito diante dos vinte e sete quarteirões mais do que a desmontagem do circuito. Pela manhã, estudantes passavam pelo portão ao mesmo tempo que soldados saíam para os turnos. Uma entrega de material escolar destinada à Academia Kuoh foi deixada no Setor 1 porque o motorista lembrava do depósito usado durante a festa. A sentinela percebeu o nome da escola na etiqueta antes que o caminhão partisse.
+
+Não abriu as caixas nem as levou para dentro da base. Chamou o motorista, confirmou o endereço e mostrou a entrada correta do colégio. Ele se desculpou e disse que o aplicativo ainda usava o desvio temporário do evento. Shockwave já pedira a correção do mapa; o serviço externo demoraria alguns dias para atualizar. A sentinela anotou o caso para que outros turnos soubessem explicar, sem transformar a escola em dependência da Baluarte.
+
+Issei assistiu à conversa a caminho da aula. Perguntou se poderia levar uma caixa para ajudar. O motorista respondeu que tinha carrinho e pessoal na escola; precisava apenas chegar ao portão certo. Issei guardou a oferta e chegou antes do sinal. A professora depois confirmou que os livros tinham sido entregues inteiros. Nenhum deles soube o nome da sentinela; ela voltou ao posto antes que a história virasse notícia.
+
+### Gente que volta para casa
+
+No fim do turno, a mesma soldada entrou numa das casas do Setor 1. Tirou a mochila de serviço da passagem, conferiu o rádio e encontrou um bilhete de sua colega de residência: a máquina de lavar fazia um barulho novo e talvez precisasse de reparo. A colega era médica da Baluarte, trabalhava na clínica e dormia naquela casa quando não estava em plantão. As duas tinham funções diferentes e a mesma preocupação com roupa limpa antes da semana seguinte.
+
+Chamaram a manutenção comunitária. O técnico chegou de uniforme, verificou que a máquina estava desnivelada e mostrou como a vibração se transmitia ao piso. Não prometeu uma máquina nova para resolver um pé ajustável. A médica perguntou se poderiam instalar uma base que não incomodasse o vizinho do outro lado da parede. O técnico disse que testaria com ele presente, para não decidir pelo silêncio de alguém que estava em turno noturno.
+
+Rias viu a equipe reunir-se na entrada quando voltou da escola. Não entrou na casa. A moradora explicou por que o teste teria de esperar até a tarde. Issei achou engraçado que soldados preparados para atravessar realidades dependessem de horário combinado para ligar uma máquina de lavar. A médica respondeu que uma guerra não dava a ninguém o direito de acordar o vizinho por descuido.
+
+Na rua seguinte, um cozinheiro carregava legumes para o refeitório e uma sacola menor para casa. Issei perguntou como sabia quais eram seus. O homem apontou duas notas de compra distintas. Durante a festa, a cozinha tivera de corrigir registros porque ingredientes pessoais e de serviço haviam sido colocados na mesma mesa. Agora mantinha a separação, mesmo para uma cebola. Rias percebeu que o bairro militar sobreviveria ao espetáculo se continuasse a distinguir orçamento público, trabalho e vida privada.
+
+### A fronteira do convite
+
+Um estudante da Academia Kuoh apareceu com a fotografia do carro vermelho de Dante. Queria saber se o piloto morava em uma das casas e se podia bater à porta para pedir uma assinatura. A sentinela disse que não indicaria endereço residencial. Havia um canal público para a oficina e um horário de visitas anunciado, se o piloto quisesse participar. O rapaz ficou decepcionado, mas aceitou escrever a pergunta no formulário.
+
+Deadpool surgiu atrás da sentinela e ofereceu autógrafo próprio para a fotografia. O estudante perguntou se ele era o dono do carro rosa. Wade respondeu que sim e fez pose. O rapaz não tinha a foto rosa. Wade disse que respeitava uma coleção incompleta, embora a desaprovasse artisticamente. A sentinela lhe deu a lista de peças que ele deveria entregar ao depósito. Ele levou as caixas enquanto ainda explicava ao estudante onde o horário público seria divulgado.
+
+Slayer acompanhara a troca pelo rádio e apareceu no portão para verificar o procedimento. Não precisava de relatório sobre uma ameaça. Queria saber se a informação da oficina estava visível da calçada. A placa fora movida depois da festa e agora ficava atrás de um vaso. Ele e a sentinela recolocaram o aviso numa posição legível. Rias apontou que a nova posição também permitia a um aluno ler sem avançar sobre o limite do setor.
+
+— É o objetivo — disse Slayer. — Um convite para a oficina não é convite para a casa de ninguém.
+
+Issei lembrou a própria varanda, que ficava fora da área comprada. Também não gostaria que visitantes da festa aparecessem à sua janela porque haviam visto uma fotografia no mural. Contou ao estudante que Dante costumava comparecer às demonstrações quando tinha tempo, mas que ninguém prometera sua presença. O rapaz preencheu o formulário e seguiu para a escola.
+
+À noite, algumas casas tinham luz acesa e outras, cortinas fechadas para quem dormiria antes do próximo plantão. A Infinity ainda permanecia acima de Kuoh, mas a vida ali já não dependia da nave ser visível. Eram residências de integrantes da Baluarte, não quartos reservados para a próxima celebração. A sentinela passou o turno ao colega, repetiu o aviso sobre o aplicativo desatualizado e foi para a própria casa dentro do distrito. Do lado de fora, Rias e Issei cruzaram a rua até a família Hyoudou, como vinham fazendo antes e depois do Evento Histórico.
+
+<!-- fim do capítulo 143 -->
+
+
+## Capítulo 144 — Uma aula comum
+
+### Uma pergunta no quadro
+
+A professora de literatura escreveu no quadro uma pergunta que não exigia tecnologia de outro mundo: quem pode contar a história de uma cidade? Pediu que cada aluno escolhesse um lugar conhecido e descrevesse como pessoas diferentes o veriam. Issei pensou imediatamente na praça. Para ele, era onde vira carros e portais. Para a soldada do Setor 6, era o caminho de casa depois de um turno. Para a motorista, tinha sido a rota bloqueada por uma arquibancada. Nenhuma descrição anulava as outras.
+
+Rias estava em outra turma, mas recebera a mesma atividade. Escolheu o portão da Academia Kuoh. Antes, era uma linha entre a vida do clube e as ruas da cidade. Depois da festa, vira alunos atravessá-lo com histórias que não poderiam explicar por inteiro. Escreveu sobre a escolha de não transformar toda lembrança em anúncio. A professora leu o início e pediu que mostrasse uma cena, não apenas uma conclusão. Rias acrescentou o estudante que perguntara pelo autógrafo de Dante e aceitara o horário público em vez de ir à casa do piloto. O texto ficou mais claro.
+
+No intervalo, Issei mostrou o próprio parágrafo a Asia. Ela disse que a motorista merecia aparecer pelo nome, se ele o soubesse e tivesse autorização. Ele não sabia. Podia escrever “a motorista” e descrever a conversa que ouvira, sem fingir intimidade. Asia escolheu para a atividade a cozinha dos Hyoudou. Era lugar de refeições, avisos sobre escola e encontros entre pessoas que vinham de mundos diferentes. A mãe de Issei não precisava de um portal para fazer alguém se sentar e comer.
+
+Koneko escreveu apenas seis linhas sobre o banco da praça. A professora pediu mais detalhes. Ela trouxe três: a madeira ainda cheirava a tinta recente, a sombra mudava à tarde e uma criança escolhera aquele banco para esperar o pai. Não precisou aumentar a frase com uma lição sobre convivência. Akeno, ao ler, disse que tinha visto o mesmo lugar como ponto de onde se ouvia a banda. Koneko respondeu que era por isso que a atividade pedia mais de uma pessoa.
+
+### O bilhete
+
+Depois da aula, a professora entregou a Issei o trabalho que ele achara no armário. A correção estava feita, com o desconto de prazo anunciado. Ele olhou a nota e perguntou o que deveria melhorar. Havia confundido duas datas num parágrafo. Antes, tentaria argumentar que o texto fora escrito durante uma semana caótica. Desta vez marcou as datas certas no caderno. A professora disse que poderia revisar o trecho para aprender, ainda que a nota não mudasse.
+
+No clube, Rias encontrou uma mensagem de Slayer perguntando se a placa de acesso à praça continuava clara para estudantes. Não era ordem nem convite para uma reunião. Ela mostrou a pergunta a Issei, que pensou no colega com a fotografia do carro. Respondeu que a informação estava legível, mas o formulário de visita não explicava quando uma resposta seria enviada. O Slayer agradeceu e encaminhou a observação a quem cuidava do horário. Issei gostou de não precisar apresentar a solução inteira.
+
+Kiba trouxe outra notícia: o conselho estudantil queria que os clubes propusessem atividades para o próximo mês. Akeno sugeriu um encontro de leitura; Koneko, uma tarde sem microfone; Issei quis uma oficina de carros. Rias pediu que cada proposta incluísse quem a organizaria e qual espaço precisava. A oficina, se viesse, dependeria do calendário da mecânica da CHARLIE e da escola. Não bastava um entusiasmo de corredor.
+
+Sona entrou para recolher as propostas. Quando viu “tarde sem microfone”, perguntou se era uma crítica ao conselho. Koneko respondeu que era uma atividade muito popular depois do Evento Histórico. Sona aceitou a folha. Disse que o silêncio talvez fosse o item mais difícil de reservar num calendário cheio.
+
+### O caminho inteiro
+
+Na saída, a chuva começou antes de todos abrirem os guarda-chuvas. Issei ofereceu o próprio a Asia e acabou correndo com Kiba até a cobertura de uma loja. Um soldado da Baluarte atravessou a rua em direção ao turno, uniforme molhado, equipamento protegido. Não pediu passagem especial. Esperou o sinal como os estudantes.
+
+Rias viu a cena do outro lado e lembrou a pergunta do quadro. Um visitante da festa talvez descrevesse aquele homem como parte de uma força capaz de lutar contra deuses. A pessoa atrás dele na faixa veria um vizinho respeitando o semáforo. Ambos eram reais; nenhuma descrição precisava engolir a outra.
+
+Quando chegaram à casa dos Hyoudou, a mãe de Issei pediu que deixassem os sapatos molhados na entrada. O assunto da aula veio à mesa enquanto secavam as mochilas. Ela achou boa a escolha de Asia e corrigiu um detalhe: na cozinha, nem toda conversa terminava em acordo, mas todos precisavam deixar espaço para o jantar. Issei anotou a frase para a revisão do texto. Tinha passado um dia inteiro na escola sem alarme, sem combate e sem viagem. Havia, ainda assim, algo novo a escrever.
+
+<!-- fim do capítulo 144 -->
+
+
+## Capítulo 145 — O calendário de Kyoto
+
+### Uma data circulada a lápis
+
+O anúncio apareceu primeiro no quadro da Academia Kuoh, não num portal. A escola planejava uma viagem de estudos a Kyoto para um período futuro do calendário. Havia reunião de responsáveis, formulários e orientações ainda por publicar. As datas provisórias estavam circuladas a lápis. Issei leu “Kyoto” e começou a falar como se as malas já estivessem prontas. Rias apontou a palavra “provisório”.
+
+A professora responsável explicou à turma o propósito da viagem. Visitariam lugares históricos e fariam atividades ligadas às matérias do período. O roteiro definitivo dependia de autorizações e horários locais. Ninguém sairia naquela semana. Cada estudante receberia instruções antes de decidir o que levar. Issei perguntou se poderia levar um caderno de desenhos da oficina. A professora respondeu que poderia levar um caderno; o uso dele durante as atividades seria assunto para a programação final.
+
+No intervalo, colegas propuseram hotéis, comidas e fotografias. Rias ouviu sem corrigir a empolgação de cada um, mas interveio quando um aluno disse que a Baluarte certamente abriria um portal direto para o destino. A escola organizava sua própria excursão. Usar uma passagem militar por conveniência não fazia parte do anúncio.
+
+— Mas vocês conhecem gente que poderia fazer isso — disse o aluno.
+
+— Conhecer não transforma a viagem da escola em operação deles.
+
+Issei apoiou Rias, embora a ideia do portal lhe parecesse confortável por um segundo. Lembrou a família que não pudera atravessar sem autorização depois da festa e a distinção entre um bilhete de visita e uma porta permanentemente aberta. Se a turma fosse a Kyoto, iria nos termos combinados pela escola. Akeno disse que até a ausência de um portal poderia render histórias suficientes.
+
+### Um roteiro que ainda não existe
+
+No conselho estudantil, Sona conferiu as perguntas recolhidas das turmas. Algumas tinham resposta: havia reunião marcada para os responsáveis e prazo previsto para documentos. Outras não: o itinerário e os custos finais dependiam de confirmação. Recusou preencher as lacunas com suposições. Saji sugeriu uma folha de perguntas frequentes separando “definido” e “em estudo”. Sona aprovou e pediu que ele escrevesse a primeira versão.
+
+Rias levou ao clube uma cópia do aviso. Asia queria saber se a família Hyoudou precisaria assinar algum documento por ela; seria tratado com os responsáveis conforme a orientação da escola. Kiba perguntou se os clubes teriam atividades próprias no passeio. Não havia confirmação. Koneko só queria saber se a cantina venderia algo para levar no ônibus. Também não havia confirmação. O grupo riu da quantidade de respostas suspensas.
+
+Issei tentou desenhar um mapa de Kyoto com base em lembranças vagas. Akeno corrigiu a posição de uma estação, depois admitiu que também não tinha certeza. Rias guardou o mapa até que recebessem o roteiro oficial. Não era falta de imaginação: naquela semana, cada um tinha aula, família e tarefas suficientes para não viver uma excursão antes da hora.
+
+À tarde, encontraram a representante dos soldados residentes diante do quadro comunitário. Ela soubera do anúncio pela filha que estudava fora da área comprada. Perguntou se os estudantes passariam pelo distrito para embarcar. Rias respondeu que ainda não existia local de encontro. A representante explicou que poderia ajustar horários de entrega se a escola precisasse de uma rua livre, desde que recebesse um pedido real. Não reservaria o setor inteiro com base num rumor.
+
+Slayer ouviu a conversa quando saiu da oficina. Issei lhe contou da futura viagem com a animação de quem já via a cidade pela janela. O comandante perguntou quando seria. Issei começou a responder e percebeu que não sabia a data. Mostrou o aviso provisório.
+
+— Então ainda é uma possibilidade com calendário — disse Slayer. — Quando virar plano, vocês vão saber.
+
+Rias reparou que ele olhara também para um alerta discreto no próprio rádio. Não interrompeu a conversa nem o mostrou ao grupo. Algo exigia a atenção da Baluarte, mas a escola não tinha de trocar seu calendário por uma notícia que ainda não lhe pertencia.
+
+### Antes da partida, a escola
+
+Na casa Hyoudou, o pai de Issei pediu o formulário quando fosse distribuído. Queria ler as condições antes de assinar. Issei disse que o formulário ainda não existia. O pai respondeu que, nesse caso, não havia nada a assinar naquela noite. A mãe perguntou se ele já terminara a atividade de literatura. Issei admitiu que ainda faltava revisar as duas datas.
+
+Rias anotou “Kyoto, depois” no próprio caderno, ao lado de uma lista de tarefas do clube. A futura viagem não anulava o que acabara de aprender em Kuoh. A praça mantinha bancos, os soldados continuavam nas casas e a Infinity ainda vigiava do alto. Nenhum daqueles fatos garantia que a nave estaria ali quando a turma partisse para Kyoto. Ela não perguntaria ao Slayer por uma decisão que ele ainda não anunciara; quando viesse, ouviria a explicação diretamente.
+
+O aviso da escola ficou preso à geladeira ao lado da foto do carro azul. Uma data a lápis, um destino no mapa e muitas condições em aberto. Kyoto não começara. Pela primeira vez, Issei achou que esperar o roteiro poderia ser parte da viagem.
+
+<!-- fim do capítulo 145 -->
+
+
+## Capítulo 146 — A reunião dos clubes
+
+### Uma sala, dois calendários
+
+A reunião dos clubes começou com um problema simples: três grupos queriam a mesma sala na tarde de quinta-feira. Sona abriu a planilha; Rias trouxe as propostas em papel. O clube de leitura precisava de silêncio, a oficina escolar queria mesas resistentes e o grupo de música precisava de espaço para instrumentos. Issei sugeriu juntar todos, até a representante do clube de leitura perguntar como alguém ouviria um poema ao lado de uma bateria.
+
+Kiba encontrou uma sala menor para leitura. Akeno propôs que a oficina usasse o pátio coberto quando não chovesse, mas a professora responsável lembrou que ferramentas exigiriam autorização e supervisão. A proposta voltou à mesa como atividade futura, ainda sem data. O grupo de música manteve a sala maior. Ninguém perdeu a reunião por não conseguir organizar tudo num dia.
+
+Depois, os estudantes falaram de Kyoto. Sona leu apenas o que a escola já confirmara: destino, intenção de viagem e reunião de responsáveis. Rias pediu que os clubes não anunciassem apresentações ou visitas próprias durante o passeio. Poderiam preparar perguntas para os professores, não programas paralelos. Issei reclamou que ela tinha apagado suas melhores ideias antes de ouvi-las. Ela respondeu que as ouvira no caminho para a escola e que algumas eram boas para outro momento.
+
+Koneko encontrou no quadro uma anotação de “festival de boas-vindas”. Perguntou se aquilo significava repetir o Evento Histórico. Era uma atividade comum da Academia Kuoh, planejada antes das férias. Akeno disse que a escola tinha sorte de não pedir a Wade para escolher o nome. Issei propôs um troféu para o clube que usasse menos alto-falantes. Sona aceitou considerar a ideia se fosse apenas um desenho e não mais um objeto que precisaria entrar no orçamento.
+
+### O sinal acima das nuvens
+
+Enquanto os estudantes discutiam salas, Shockwave reuniu no convés da Infinity três registros que não vinham de Kuoh. Eram sinais de uma realidade cuja cidade principal aparecia nos mapas como Tóquio. Não havia pedido de socorro confirmado, tratado de intervenção ou autorização para colocar tropas numa rua. O padrão indicava uma possível necessidade de observação; ainda não explicava quem vivia ali nem o que estava acontecendo.
+
+Chief pediu que separassem fatos de inferências. VEGA tinha coordenadas suficientes para reconhecer a rota; não tinha contexto social confiável. Uma leitura de energia poderia ser tecnologia, uma condição biológica daquele mundo ou simples ruído de passagem. Slayer olhou as imagens de uma cidade comum, cheia de pessoas caminhando sob letreiros. Não aceitou que um sensor lhe dissesse quem era inimigo.
+
+— Primeiro descobrimos o que sabemos — disse. — Depois decidimos quem vai e por quê.
+
+Price perguntou o que aconteceria com a guarnição de Kuoh se a Infinity precisasse partir. O Slayer apontou para os mapas dos nove setores. As casas não eram um acampamento a desmontar. Os soldados alojados, as equipes de manutenção e a clínica continuariam com responsabilidades locais. Qualquer transferência precisaria respeitar turnos e residências. Shockwave avaliaria os canais de apoio pela Terra Oca antes de alguém prometer socorro a Rias.
+
+Wade, convocado para uma reunião posterior, viu apenas a capa sem classificação do arquivo. Perguntou se a missão era acabar com outro festival. Chief respondeu que ninguém sabia ainda qual era a missão. Wade disse que, nesse caso, deixaria os troféus guardados. Slayer mandou confirmar as leituras em silêncio. A cidade abaixo da nave tinha aulas, comerciantes e casas ocupadas; não seria acordada por uma hipótese.
+
+### O aviso que ainda não era público
+
+No fim da reunião dos clubes, Rias recebeu uma mensagem curta de Sona sobre o quadro de visitas da Baluarte: os horários de acesso à Infinity seriam revistos nos próximos dias. Sona também não sabia a razão. Rias respondeu que aguardaria um comunicado direto antes de transmitir qualquer conclusão ao grupo. Não queria que uma agenda alterada virasse boato de retirada.
+
+Issei percebeu que ela guardara o telefone sem explicar. Perguntou se havia problema. Rias disse que existia uma mudança de horário, não uma emergência. Voltaram juntos ao assunto do clube. Asia escolhera um livro para a atividade de leitura; Kiba verificaria a sala; Akeno levaria aos professores a proposta de uma oficina quando a supervisão estivesse definida.
+
+Ao saírem da Academia Kuoh, a sombra da Infinity não aparecia no céu. A nave permanecia camuflada, como em tantos dias. Rias olhou para a rua dos vinte e sete quarteirões e viu a sentinela de serviço cumprimentar uma soldada que voltava para casa. Se uma nova missão surgisse, essas pessoas precisariam saber o que aconteceria com seu trabalho e com a rua onde dormiam. Rias não imaginou uma despedida em nome delas.
+
+No convés, Slayer pediu uma reunião das equipes para o dia seguinte. Disse a Chief que falaria primeiro com quem teria de executar qualquer decisão, depois com os aliados de Kuoh. Não chamaria estudantes à nave para preencher silêncio com rumores. A cidade de Tóquio permaneceu como ponto num mapa, à espera de perguntas melhores.
+
+<!-- fim do capítulo 146 -->
+
+
+## Capítulo 147 — A convocação do Slayer
+
+### Quem fica na rua
+
+O Slayer convocou as equipes para uma reunião que começou pelos mapas de Kuoh, não pelas imagens da próxima realidade. Price apresentou os postos permanentes dos nove setores: clínica, oficina, circulação, manutenção das casas e resposta local. Os soldados que moravam nos vinte e sete quarteirões permaneceriam ali. Alguns trabalhavam em turnos ligados à Infinity, mas sua residência não seria tratada como bagagem da nave. Quem recebesse uma designação diferente teria substituição, prazo e escolha discutidos pelo comando responsável.
+
+Chief mostrou a escala da tripulação da Infinity. As equipes de Alfa a Tango tinham integrantes com funções distintas; a partida não exigia embarcar todo soldado da Baluarte. O pessoal que vivia e servia na nave continuaria a bordo. O pessoal destacado em terra continuaria nos seus postos. Um integrante da FOXTROT perguntou se isso deixaria o distrito sem apoio pesado. Shockwave mostrou as rotas de comunicação e o canal de resposta pela Terra Oca. Ainda precisavam testar cada passagem antes de prometer tempo de chegada.
+
+Wade levantou a mão. Queria saber quem guardaria o troféu da corrida. A representante dos residentes respondeu antes do Slayer: o troféu do voto popular pertencia à oficina que montara o carro, e a oficina ficava. Wade disse que a pergunta tinha sido logística. Price admitiu que, por uma vez, era verdade. A piada não interrompeu a lista de pessoas que precisavam de cobertura na clínica.
+
+Uma soldada perguntou se a partida anunciada mudaria seu direito de continuar na casa onde vivia. Slayer respondeu que não. A propriedade era da Baluarte, mas os acordos de residência e a representação dos setores continuariam valendo. Não haveria despejo para liberar quartos a visitantes nem esvaziamento da rua para fazer a saída da Infinity parecer maior. Se um posto precisasse de nova função, o morador afetado participaria da decisão.
+
+### O que se sabe da rota
+
+Só depois de fechar a escala local o Slayer abriu a imagem do outro mundo. Tóquio aparecia como uma cidade densamente habitada. Havia sinais que mereciam investigação, mas o relatório ainda não permitia classificar habitantes, instituições ou conflitos. O objetivo inicial seria observar, entender as regras locais e proteger a própria equipe sem se anunciar como solução para problemas que não compreendia.
+
+— Já sabemos quem precisa de ajuda? — perguntou uma médica.
+
+— Não o bastante — respondeu Slayer. — E é por isso que a primeira equipe vai ouvir antes de oferecer qualquer coisa.
+
+Chief pediu separação entre segurança da nave e contato com a cidade. VEGA avaliaria a camuflagem. A presença da Infinity não deveria alterar a rotina de quem estava embaixo por simples descuido. Uma técnica propôs usar contatos e imóveis de apoio existentes, mas o Slayer pediu verificação atual de cada endereço antes de aprovar qualquer uso. Um mapa antigo não dava direito de ocupar um lugar só porque a Baluarte já passara por ali.
+
+Optimus perguntou como ficariam os aliados que não pertenciam à Baluarte. Não seriam incluídos automaticamente na missão; receberiam informação compatível com os compromissos que tivessem assumido e escolheriam se ofereceriam apoio. Kratos disse que não se opunha a partir, mas queria terminar uma conversa com a cozinheira sobre o depósito das grelhas. Wade declarou que isso era a frase mais ameaçadora da reunião. O Slayer respondeu que a cozinheira tinha razão em querer seu depósito desobstruído.
+
+### Antes de avisar os vizinhos
+
+Após a reunião, Price encontrou o Slayer diante do desenho infantil dos vinte e sete quarteirões preso à prancheta. A casa dos Hyoudou ocupava o centro da folha, embora estivesse fora da área comprada. Price perguntou se ele falaria com Rias naquele dia.
+
+— Depois que Shockwave confirmar o apoio — respondeu. — Ela merece uma resposta que funcione.
+
+Shockwave testou o primeiro canal pela Terra Oca com a guarnição de Kuoh. A mensagem chegou, mas a confirmação voltou por uma rota mais lenta que a prevista. Ajustaram a lista de contatos e repetiram. Na segunda tentativa, a médica do Setor 4 recebeu o aviso, identificou a prioridade e respondeu com o procedimento correto. O teste não simulou uma batalha; mostrou que havia pessoas dos dois lados capazes de entender um pedido.
+
+Slayer pediu à representante dos residentes que explicasse a mudança aos setores antes da comunicação externa. Ela quis uma folha simples: quem permanecia, quais serviços continuavam, quais horários poderiam mudar e a quem recorrer se o plano falhasse. Sona, convidada para conferir a clareza do texto, riscou uma frase que dizia “apoio garantido” sem prazo ou condição. O Slayer aceitou a correção. Não queria que a confiança dos moradores dependesse de uma promessa maior que o canal.
+
+Ao fim do dia, a notícia tinha chegado às casas da Baluarte antes de virar rumor na Academia Kuoh. Rias recebeu um convite para conversar no dia seguinte, com a opção de levar os amigos que precisassem entender a decisão. O Slayer não lhe enviou coordenadas da outra realidade. Mandou o que já podia afirmar: haveria uma nova missão, e Kuoh continuaria habitada pela Baluarte.
+
+<!-- fim do capítulo 147 -->
+
+
+## Capítulo 148 — Casas com as luzes acesas
+
+### Uma conversa no mapa
+
+Rias chegou à sala de reunião com Issei, Akeno, Kiba, Koneko e Asia. Trouxe o aviso provisório de Kyoto dobrado no caderno, embora soubesse que a viagem escolar ainda não tinha data final. Slayer esperava com Price, Sona, Shockwave e a representante dos soldados residentes. Havia um mapa de Kuoh sobre a mesa e outro da Terra Oca na tela. Não havia imagem da nova missão.
+
+— Antes da viagem de vocês para Kyoto, vamos precisar sair com a Infinity — disse Slayer. — Outra missão. Ainda estamos definindo o que encontraremos. Não vou pedir que vocês assumam essa parte.
+
+Issei olhou primeiro para a janela. A nave estava camuflada; nunca a via dali, mas costumava saber que se encontrava acima da cidade. Perguntou se os vinte e sete quarteirões seriam fechados. A representante respondeu que morava ali e continuaria morando. As casas pertenciam à Baluarte e ficariam ocupadas por seus integrantes. Os únicos moradores dentro da área adquirida seriam pessoas da organização; familiares e amigos poderiam visitar conforme as regras, sem virar residentes por causa da festa.
+
+— E nossa casa? — perguntou Asia.
+
+— Continua com a família Hyoudou, fora da área comprada — respondeu Sona, mostrando a linha no mapa. — A Baluarte não determina quem mora com vocês.
+
+Rias perguntou sobre a clínica, a oficina e a praça. Price explicou os serviços que continuariam, os horários que voltariam ao normal e quem responderia por cada setor. A praça manteria o acesso publicado. A oficina ainda precisava marcar a primeira aula aberta; o convite não desapareceria porque a nave partia, mas também não seria anunciado antes de haver instrutor e bancada. Wade, do corredor, perguntou se o troféu ficaria. A representante disse que já respondera àquela pergunta. Ele agradeceu pela consistência do governo local.
+
+### Uma rota de ajuda
+
+Shockwave mostrou a passagem pela Terra Oca. A guarnição de Kuoh manteria contato com o posto de apoio autorizado naquele mundo. Se Rias precisasse de ajuda, começaria pelos soldados presentes no distrito; se a situação exigisse recursos externos, eles acionariam o canal da Terra Oca. Havia identificação, horários de abertura e responsáveis. O portal não era uma porta livre para qualquer estudante, nem promessa de que a Infinity voltaria no mesmo minuto.
+
+— Eu prefiro saber isso agora — disse Rias. — Se pedirmos ajuda, quero que o pedido chegue a alguém que possa responder.
+
+Slayer mostrou o teste feito no dia anterior. A primeira confirmação fora lenta; a segunda, correta. Não escondeu o erro inicial. Disse que haveria novos testes após a partida e que a representante dos residentes poderia informar Rias se o procedimento mudasse. Ela confirmou que não se tornaria mensageira privada de uma família: o contato para aliados de Kuoh ficaria no posto com escala de serviço.
+
+Kiba perguntou se a nova missão tornava a Baluarte menos disponível para conflitos do Submundo. Slayer disse que disponibilidade dependeria da situação, dos compromissos existentes e das pessoas que permanecessem em terra. Sirzechs receberia um aviso próprio. Não havia aliança que obrigasse a guarnição a deixar seus moradores sem proteção para responder a qualquer chamado. Akeno perguntou se isso incluía pedidos da escola. Sona respondeu que a escola continuava responsável pela excursão; apoio militar só seria assunto diante de necessidade real e autorização correspondente.
+
+Issei ficou quieto por tempo suficiente para Rias perguntar o que pensava. Ele disse que se acostumara a ouvir motores da Infinity, mesmo sem vê-la. Slayer respondeu que também se acostumara a voltar à rua e encontrar a casa dos Hyoudou acesa. A partida não apagaria as pessoas que viveriam ali. Essa frase não substituiu o incômodo de Issei, mas lhe deu um lugar concreto para procurá-las.
+
+### A pergunta de Rias
+
+Rias esperou os outros terminarem de olhar o mapa antes de fazer sua pergunta. Queria saber se o Slayer partia por causa do que tinham visto no Inferno, ou se a nova realidade apresentava um problema próprio. Ele respondeu que os sensores não indicavam a mesma assinatura daquela guerra. Não classificaria outro mundo por medo do anterior.
+
+— Então você ainda não sabe quem encontrará — disse ela.
+
+— Não. E vou me lembrar disso quando chegar.
+
+Ela pensou no relato revisado com ele, nas palavras que riscara e no direito de cada pessoa contar a própria experiência. Perguntou se os moradores da cidade nova saberiam que a Infinity estava acima deles. O Slayer disse que não no primeiro momento; a nave permaneceria camuflada enquanto a equipe avaliava como se aproximar sem tomar a história local para si. Não prometeu invisibilidade perfeita nem autorizou contato indiscriminado.
+
+Ao saírem, Asia pediu à representante dos residentes o horário da praça para visitar a soldada que conhecera na festa. Recebeu o horário e a orientação de avisar antes. Issei perguntou a Wade se podia voltar à garagem do carro rosa. Wade respondeu que sim, quando a mecânica autorizasse visitas; o carro ainda esperava uma peça. A vida do distrito continuava cheia de pequenas permissões, convites e limites.
+
+Rias guardou o mapa da Terra Oca junto do aviso de Kyoto. Eram planos diferentes. A excursão da escola ainda viria; a missão da Baluarte partiria antes. Pela primeira vez desde que soubera da mudança, conseguiu imaginar a rua sem a Infinity sobre as nuvens e ainda assim habitada. Isso não tornou a despedida fácil. Tornou-a verdadeira.
+
+<!-- fim do capítulo 148 -->
+
+
+## Capítulo 149 — Antes de Kyoto
+
+### A mala que não era da escola
+
+Na véspera da partida da Infinity, Issei entrou na casa dos Hyoudou e encontrou uma mala aberta na sala. Pensou que alguém decidira começar a arrumar a viagem a Kyoto com semanas de antecedência. Era de um técnico da nave que viera devolver à família uma fotografia emprestada durante o festival. A mãe de Issei o convidara para jantar; ele passaria pela Terra Oca antes de subir a bordo.
+
+— Eu quase perguntei se cabia um Jaeger na excursão — admitiu Issei.
+
+— Na excursão ainda não cabe nem a sua lista de documentos — respondeu Rias.
+
+O aviso da escola permanecia na geladeira. A reunião de responsáveis aconteceria depois da saída da nave. O calendário de Kyoto continuava nas mãos da Academia Kuoh. Ninguém mudaria a data para fazer uma despedida conjunta com a Baluarte, e ninguém da turma embarcaria na missão para não ficar de fora.
+
+Depois do jantar, Rias levou Issei e Asia à praça. Os bancos estavam ocupados por soldados que terminavam um turno e por familiares em visita. A representante dos residentes conferia uma lista de lâmpadas; uma luz da passagem entre o Setor 5 e o 6 piscava. Price prometera trocar a peça no dia seguinte. Era um problema pequeno que sobreviveria à partida da Infinity e exigia uma pessoa em terra para resolvê-lo.
+
+Wade apareceu com duas fotografias. Numa, o carro rosa cruzava a linha de chegada. Na outra, Issei esperava o sinal vermelho antes da volta simbólica. Ofereceu a segunda. Issei perguntou por que não lhe dera a primeira, mais dramática. Wade respondeu que o carro rosa não era dele, ao menos não legalmente, e que Issei parecia concentrado na foto menos espetacular. A frase surpreendeu os dois. Wade pediu que não fosse repetida em público; tinha uma imagem a preservar.
+
+### Um acordo sem cerimônia
+
+Slayer encontrou Rias perto da placa provisória da praça. Sirzechs enviara uma confirmação de recebimento do aviso sobre a partida. O irmão não pedia uma reunião solene; queria saber se o canal pela Terra Oca fora testado com Grayfia. Shockwave fizera o teste naquela tarde. Rias leu a resposta e disse que poderia explicar os limites do apoio ao irmão quando o visse.
+
+— Você não precisa responder por nós — disse Slayer.
+
+— Nem você pela viagem da escola.
+
+Ele aceitou a correção com um pequeno gesto do capacete. Perguntou se Issei ainda procurava um modo de entrar na missão escondido. Rias disse que Issei tinha mais perguntas que malas e que continuaria em Kuoh. O Slayer respondeu que isso era bom: na cidade nova, a equipe precisaria de espaço para aprender antes de receber convidados.
+
+Rias quis saber se ele tinha alguma mensagem para o grupo que viajara ao Inferno com ele. Ele pensou por um instante. Não pediu que guardassem segredo absoluto nem que contassem tudo. Disse que poderiam lembrar o que tinham visto sem usar aquelas imagens para medir a dor de outras pessoas. O mundo seguinte talvez tivesse horrores diferentes. Não queria que um soldado dissesse a um desconhecido que sua perda era pequena porque existia um Inferno maior.
+
+Rias assentiu. Aquela observação não caberia no relatório como ordem. Caberia no modo como escutaria o próximo relato. Perguntou se ele voltaria a conversar sobre o passado quando se encontrassem novamente. Slayer respondeu que sim, e que também queria saber como a escola lidaria com uma excursão sem a ajuda dos portais. Ela disse que provavelmente com formulários, ônibus e atrasos. Ele respondeu que Price entenderia os formulários melhor que Wade.
+
+Na oficina, Dante entregou a mecânica da CHARLIE uma chave limpa e o recibo de reposição daquela que arranhara. Vergil observou que uma chave não precisava de discurso. Dante disse que só faria um se Wade começasse. Kratos se despediu da cozinheira depois de verificar onde as grelhas ficariam guardadas. Optimus conversou com a equipe de circulação sobre um cruzamento que precisaria continuar livre. Cada pessoa partia ou permanecia com uma tarefa terminada, não com a obrigação de posar numa fotografia única.
+
+### Luzes em lados diferentes
+
+Antes de voltar para casa, Issei acompanhou Asia até a porta do Setor 4. A soldada que conheciam assumiria plantão na clínica na manhã seguinte. Disse que a Infinity partiria, mas o telefone da clínica não mudaria. Asia perguntou se poderia continuar visitando a amiga da praça. A soldada respondeu que sim, nos horários combinados, e pediu que levasse a receita do pão que a mãe de Issei fizera para a equipe.
+
+Issei olhou para as casas. Algumas pessoas embarcariam na nave; outras já dormiam ali para trabalhar cedo. A rua da Baluarte não seria uma lembrança deixada para trás. A família Hyoudou também não se mudaria de lugar para permanecer perto dela.
+
+No quarto, Issei deixou a fotografia do semáforo sobre a mesa e preparou a mochila escolar para o dia seguinte. Não arrumou mala de Kyoto. A excursão ainda não tinha começado. Rias, na sala, conferiu o aviso da escola e a lista de contatos da Terra Oca. Guardou ambos em pastas diferentes. Poderia sentir falta da Infinity e continuar responsável pelos próprios compromissos.
+
+Ao longe, um motor breve soou na oficina, seguido por alguém pedindo que o teste esperasse a manhã. A rua ficou quieta. Não houve contagem regressiva pública. Os amigos se despediriam no horário certo, e a cidade teria um dia seguinte mesmo depois que a nave desaparecesse de seu céu.
+
+<!-- fim do capítulo 149 -->
+
+
+## Capítulo 150 — O próximo universo
+
+### A última conferência
+
+A Infinity não acordou Kuoh com uma sirene. No convés, as equipes designadas confirmaram postos e horários; em terra, a guarnição recebeu a escala do dia como receberia em qualquer manhã. Price percorreu o mapa dos nove setores com a representante dos residentes. A clínica tinha médica e substituta. A oficina tinha responsável pelo turno e pela aula ainda em preparação. O portão da praça tinha horário publicado. Vinte e sete quarteirões continuariam ocupados por integrantes da Baluarte depois que a nave saísse.
+
+Shockwave testou o canal com a Terra Oca uma última vez. A primeira chamada chegou à guarnição de Kuoh; a resposta passou pelo posto autorizado e voltou à Infinity. Os tempos foram registrados sem arredondar para parecerem menores. Slayer pediu que a folha ficasse no portão de serviço e que Rias recebesse uma cópia do procedimento, não um código de acesso permanente. Uma rota de ajuda precisava de pessoas responsáveis em cada ponta.
+
+Wade perguntou quem assumiria a defesa do carro rosa. A mecânica da CHARLIE disse que o carro ficaria na oficina até receber a peça correta, como qualquer outro veículo. Ele lhe entregou a chave e fez uma continência exagerada. Ela pediu a continência em volume menor para não acordar os vizinhos. Wade conseguiu obedecer durante quase um minuto.
+
+No corredor da nave, Chief confirmou que a camuflagem estava pronta para a travessia e para a chegada. VEGA ainda não tinha informação suficiente sobre a cidade de destino para sugerir contatos. A primeira tarefa seria observar. O Slayer olhou a imagem de Tóquio sem aumentar os sinais que os sensores tinham marcado. Pessoas caminhavam em ruas que, para elas, eram tão comuns quanto a de Kuoh naquela manhã. Ele não permitiria que um relatório incompleto as transformasse em alvos.
+
+### O portão de Kuoh
+
+Rias e os amigos encontraram Slayer na entrada do distrito antes de seguirem para a Academia Kuoh. Não houvera convocação de estudantes para ver uma partida militar. Vieram porque a casa dos Hyoudou ficava perto e porque queriam se despedir. Issei trouxe a fotografia do semáforo; não para devolvê-la, mas para mostrar que a colocara na mochila com os livros. O Slayer perguntou se a escola aceitava lembranças no meio dos cadernos. Issei respondeu que aceitava desde que o trabalho de matemática estivesse na pasta certa.
+
+Asia agradeceu pela ajuda que recebera das equipes. Slayer disse que a clínica continuava aberta e que a amizade com a soldada do Setor 4 não precisava de autorização da Infinity. Kiba pediu que avisassem se a rota de apoio mudasse. Shockwave prometeu atualizar o posto local, não enviar coordenadas de outra realidade a um grupo escolar. Akeno desejou boa viagem e acrescentou que, desta vez, esperava que Wade não comprasse mais uma rua enquanto o comandante estivesse fora. Wade, que ouvira pelo rádio, respondeu que sua conta no cartório tinha sido suspensa por excesso de imaginação. Price disse que a conta nunca existira.
+
+Koneko perguntou se a praça manteria os bancos. A representante dos residentes, ao lado deles, respondeu que sim e mostrou a manutenção marcada para o mês seguinte. Era uma resposta melhor que uma promessa de retorno triunfal. Rias viu que as pessoas que poderiam cumprir a decisão continuariam ali.
+
+Ela foi a última a falar com Slayer. Não repetiu o relato do Inferno nem lhe pediu para explicar o mundo novo antes de conhecê-lo. Disse que contaria a Sirzechs como funcionava o apoio pela Terra Oca e que esperaria o calendário oficial de Kyoto. O passeio escolar ainda não acontecera. A nova missão não precisava cancelá-lo.
+
+— Vocês vão continuar a vida de vocês — disse Slayer. — A gente cuida da nossa parte. Se precisarem de ajuda, comecem pelas tropas daqui. A Terra Oca mantém o apoio autorizado.
+
+Rias respondeu que faria isso. Perguntou se ele se lembraria de perguntar às pessoas de Tóquio o que elas próprias precisavam. Ele inclinou o capacete.
+
+— Foi o que vocês me ensinaram a repetir antes de atravessar.
+
+Issei abriu a boca para dizer que tinha ajudado muito naquela lição. Rias disse que ele tinha, principalmente quando aprendera a esperar o sinal vermelho. O grupo riu. Slayer não se despediu com uma ordem. Ficou junto ao portão até eles cruzarem a rua em direção à escola.
+
+### Uma cidade continua, outra espera
+
+No alto, a Infinity iniciou a travessia sem quebrar a camuflagem sobre Kuoh. A passagem foi monitorada pela tripulação; o acesso dimensional de apoio em terra permaneceu sob responsabilidade da guarnição. Quando a nave deixou aquela realidade, o mapa dos nove setores continuou aceso no posto local. Uma soldada respondeu ao telefone da clínica. O padeiro chegou para receber a avaliação final da encomenda pendente. A sentinela mostrou a um visitante o horário da praça. Nada disso exigia que o comandante estivesse na sala.
+
+Na Academia Kuoh, o primeiro sinal da manhã tocou. Issei tirou o caderno correto da mochila. Rias encontrou no mural um aviso de que a reunião sobre Kyoto seria confirmada em breve. Akeno fez uma anotação para o clube, Kiba seguiu para a aula e Koneko perguntou se ainda haveria tempo de passar na cantina no intervalo. A vida deles não ficara pequena porque a nave partira. Tinha ruas, pessoas e escolhas suficientes para continuar.
+
+Do outro lado da passagem, os sensores da Infinity reconheceram o contorno de Tóquio. A nave permaneceu camuflada acima da cidade. Nenhuma equipe desceu; nenhuma porta foi aberta. Os dados ainda não diziam quem ali procurava abrigo, quem oferecia ajuda ou por que certos sinais divergiam dos registros esperados. O Slayer pediu que guardassem as perguntas antes de escrever respostas.
+
+Price encontrou no console uma fotografia do distrito de Kuoh, tirada depois da festa: bancos, casas acesas e a rua livre para uma entrega. Slayer pediu que a mantivessem no arquivo de acesso rápido. Não era uma lembrança de território conquistado. Era prova de que partir não precisava significar abandonar.
+
+VEGA confirmou o ponto de observação. A cidade nova seguia seu dia sem saber que a Infinity estava acima dela. Slayer olhou para as luzes e disse à equipe:
+
+— Primeiro, escutem.
+
+A história de Kuoh continuaria com quem ficara. A próxima começaria quando Tóquio pudesse responder por si.
+
+<!-- fim do capítulo 150 -->
