@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10918867,
-      "linhas": 208461,
-      "sha256": "1fe3f2a6aea81a3add042b3537225ca8e4780d487e0b128798019054b78f2365",
+      "bytes": 10931156,
+      "linhas": 208537,
+      "sha256": "adfa8a05f5c2bc04c171235a5fa1b64cf5455af7d40a9ed32b1c92ad92fd0ffa",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2482375,
-          "linhas": 60410,
+          "bytes": 2494664,
+          "linhas": 60486,
           "linha_inicial": 148052,
-          "sha256": "38a4973b4d042aded0d38ee65fc30c075f758ec042707c3a70652fa005ebbd1d",
+          "sha256": "9285629a6a5572c5bc9d48fe56e21fe545c8af7837ee3314b574af8ad6ec0747",
           "extra": false,
           "capitulos": [
             {
@@ -8209,13 +8209,13 @@
             {
               "t": "Capítulo 61 — De volta ao bairro",
               "n": "61",
-              "p": 3339,
+              "p": 3657,
               "x": false
             },
             {
               "t": "Capítulo 62 — Vinte e sete quarteirões e uma planilha",
               "n": "62",
-              "p": 3346,
+              "p": 3484,
               "x": false
             },
             {
@@ -8269,7 +8269,7 @@
             {
               "t": "Capítulo 71 — Duas horas sem barulho",
               "n": "71",
-              "p": 3158,
+              "p": 3731,
               "x": false
             },
             {
@@ -8323,7 +8323,7 @@
             {
               "t": "Capítulo 80 — Três palcos, uma cidade",
               "n": "80",
-              "p": 3024,
+              "p": 3371,
               "x": false
             },
             {
@@ -8353,7 +8353,7 @@
             {
               "t": "Capítulo 85 — O caso do carro desaparecido",
               "n": "85",
-              "p": 3006,
+              "p": 3306,
               "x": false
             },
             {
@@ -8377,7 +8377,7 @@
             {
               "t": "Capítulo 89 — A noite antes da última volta",
               "n": "89",
-              "p": 2401,
+              "p": 2712,
               "x": false
             },
             {
@@ -9958,14 +9958,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-17T20:33:41.140Z",
+    "quando": "2026-12-17T20:43:01.171Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10918867,
-        "sha256": "1fe3f2a6aea81a3add042b3537225ca8e4780d487e0b128798019054b78f2365",
+        "bytes": 10931156,
+        "sha256": "adfa8a05f5c2bc04c171235a5fa1b64cf5455af7d40a9ed32b1c92ad92fd0ffa",
         "partes": 26
       },
       {
