@@ -198327,581 +198327,169 @@ Quando a música terminou, a avó da soldado do Setor 5 já tinha ido embora. A 
 
 ## Capítulo 76 — A noite dos portais
 
-### Destinos autorizados
+### A primeira porta não trouxe uma delegação
 
-No sexto dia, a plataforma do Setor 9 abriu portais apenas para visitas confirmadas. O Submundo enviou Sirzechs, Grayfia e Azazel. A Terra Oca mandou uma equipe de reconhecimento. Cada grupo passou por registro, orientação e uma rota acompanhada até a praça.
+No sexto dia, a primeira pessoa a atravessar o portal da Infinity não trazia convite oficial. Era uma soldado da MIKE, ainda de uniforme, carregando uma caixa enorme de placas para os setores. Havia prometido entregar o material na noite anterior e encontrara a nave inteira discutindo se as palavras “entrada” e “saída” bastavam para visitantes de mundos diferentes. Chegara com vinte versões e uma expressão de quem já não queria ouvir nenhuma outra.
+
+Issei ajudou a baixar a caixa. A soldado apontou uma placa que tinha setas para três direções. Deadpool disse que parecia um campeonato de fuga. Ela respondeu que ele próprio pedira aquela versão. Wade examinou a assinatura no canto do projeto e admitiu que parecia a sua. O Slayer escolheu duas placas simples, pediu a Sona que conferisse os nomes dos destinos e deixou as outras para uma mesa onde visitantes pudessem sugerir palavras melhores. A primeira abertura do dia terminara em ortografia, não em fanfarra.
+
+Sirzechs voltou do Submundo pouco depois, acompanhado por Grayfia. Tinha passado parte dos dias anteriores em Kuoh, ido resolver compromissos e retornado antes que a irmã percebesse sua ausência. Grayfia não trazia traje de cerimônia para a Baluarte nem esperava que a recebessem com um. A primeira coisa que perguntou foi onde ficava a área de descanso dos visitantes que chegavam cansados. A soldado da MIKE indicou a praça sombreada, orgulhosa de uma das placas que sobrevivera à revisão.
+
+**Grayfia:**
+
+— E quem decide quando fecham as passagens?
 
 **Shockwave:**
 
-— O portal permanecerá fechado entre chegadas.
+— Cada destino confirma a própria janela. Ninguém fica preso numa festa porque outro mundo perdeu a hora.
+
+Wade abriu a boca para dar nome à regra. Sirzechs lhe entregou uma caixa menor de cartões de identificação para carregar. Wade aceitou a missão e declarou que o Submundo acabara de reconhecer sua importância logística. Grayfia respondeu que reconhecera duas mãos livres.
+
+### O veículo que não cabia no nome
+
+A segunda passagem trouxe Arthur e uma equipe da Terra Oca. Vinham conhecer os quarteirões e entregar peças prometidas à oficina. Entre as caixas havia um veículo baixo, de estrutura cristalina, feito para atravessar terreno irregular. Não tinha rodas como os carros de Kuoh; movia-se por apoios que pareciam aparecer apenas quando tocavam o solo. Um pesquisador que o acompanhava explicou que não era um brinquedo de exposição. Precisava voltar antes do fim da noite.
+
+Dante se aproximou como quem encontrara um rival. A mecânica da CHARLIE apareceu atrás dele e pediu que ninguém tentasse conduzir a máquina sem perguntar ao dono. O pesquisador aceitou mostrar como ela se movia num espaço reservado do pátio. Bastou um metro. A estrutura atravessou a própria sombra sem ruído, e Wade anunciou que o veículo perdera a categoria “melhor motor” por não ter um motor que ele pudesse ouvir.
+
+**Arthur:**
+
+— Ele não veio competir.
 
 **Deadpool:**
 
-— Isso reduz a chance de entrada triunfal.
-
-**Price:**
-
-— Era essa a ideia.
-
-Rias recebeu Sirzechs. Issei cumprimentou Azazel e logo foi puxado para uma conversa sobre a armadura vermelha. O Slayer passou pelo grupo, ouviu as perguntas e ficou para responder.
-
-### Uma visita inesperada, mas aprovada
-
-Um grupo de moradores perguntou por que os portais não podiam ser usados por qualquer pessoa. Sona explicou que cada destino tinha regras próprias e que uma abertura sem coordenação poderia colocar os dois lados em risco.
+— Isso é o que todo favorito diz antes de ver o placar.
 
 **Slayer:**
 
-— Se quiserem visitar outro mundo, a gente organiza a visita. Não vamos abrir uma porta sem saber quem está do outro lado.
+— O dono disse que volta hoje. Se gastar a noite inventando pontos, você vai ser o primeiro a ajudar a embarcar as caixas.
 
-**Moradora:**
+Wade escreveu “retorno pontual” como categoria nova. O pesquisador riu pela primeira vez desde que chegara. Aceitou uma volta curta no circuito fechado depois que a própria equipe verificasse o piso. Não seria corrida contra um carro terrestre: a comparação não dizia nada sobre máquinas construídas para lugares diferentes. Dante insistiu que uma volta lado a lado ainda poderia ser bonita. Arthur disse que beleza não era motivo suficiente para mudar a finalidade de um veículo emprestado.
 
-— E se for uma emergência?
+Rias observou a conversa. O Slayer não silenciara Dante; deixara o dono decidir. Isso não impediu que os pilotos continuassem desenhando uma corrida impossível no guardanapo da mesa. Wade chamou o desenho de “Grande Prêmio das Regras que Ainda Não Existem”. A mecânica da CHARLIE acrescentou: “e que talvez nunca existam”.
+
+### O pátio inventa outra escala
+
+Perto do veículo cristalino, um pequeno grupo da Terra Oca tentou comparar a máquina com o carro vermelho de Dante. Ele não conhecia a unidade de medida que usavam para a inclinação do solo; eles não entendiam por que a lataria terrestre precisava brilhar tanto. Bumblebee entrou na conversa oferecendo a própria história de transformações. Optimus, que observava de longe, perguntou se todos tinham considerado a largura da passagem antes de convidar mais veículos ao pátio.
+
+A pergunta chegou tarde para uma das motos da Baluarte. O piloto vinha do Setor 6 com ferramentas para a oficina e encontrou a fila de curiosos diante do galpão. Desligou o motor, desceu e empurrou a moto pela rota de serviço. Arthur pediu aos visitantes que abrissem espaço. Não houve irritação: vários se ofereceram para levar a caixa, mas ninguém sabia onde ela precisava chegar. O piloto explicou. Uma visitante da Terra Oca a carregou até o setor certo e voltou com uma pergunta sobre a pintura da moto. Descobriram que duas marcas eram de reparos, a terceira uma escolha pessoal do piloto.
+
+Deadpool acrescentou ao placar “melhor pintura com explicação incompleta”. O piloto respondeu que não devia explicação por toda marca da própria máquina. Wade riscou a categoria sem fazer discurso. Em vez disso, inventou “melhor trajeto a pé com moto desligada” e deu o prêmio a quem acabara de atravessar a multidão. O piloto aceitou um copo de água, não a medalha de papel. Era difícil competir com alguém que queria apenas entregar ferramentas antes de escurecer.
+
+Rias encontrou a visitante que ajudara no transporte. Ela imaginava que a Baluarte possuía veículos capazes de mover qualquer carga por qualquer portal. Rias mostrou o corredor estreito entre dois boxes. A tecnologia criava caminhos improváveis; as pessoas ainda precisavam passar umas pelas outras. Arthur ouviu e disse que a Terra Oca tinha o mesmo problema em locais onde os mapas mostravam espaço vazio, mas o trabalho do dia já o ocupava. Optaram por limitar a exposição a uma máquina de cada vez. O pátio continuou impressionante sem virar depósito de todos os mundos.
+
+### Uma palavra atravessa melhor que uma máquina
+
+Na mesa de placas, uma curandeira do Submundo leu “retorno” e perguntou se indicava a volta para casa ou a saída da praça. A soldado da MIKE percebeu que usara a mesma palavra para duas coisas distintas. Sona separou as setas: uma para o portão da cidade, outra para os portais. A curandeira escreveu os termos que sua equipe usaria e pediu a Rias que lesse em voz alta. Issei tentou repetir. Errou, e ela o corrigiu sem constrangimento.
+
+Logo chegaram visitantes da Terra Oca com outra pergunta. No mundo deles, uma palavra que a placa traduzia como “guarda” também podia significar “acompanha”. Um soldado da Baluarte apontou para o posto e explicou a diferença com gestos. Os visitantes entenderam o trajeto e deixaram uma sugestão para a placa seguinte. A mesa começou a parecer menos um depósito de sinalização e mais uma conversa entre mundos.
+
+Wade quis transformar as traduções num jogo. A curandeira aceitou uma rodada, desde que ninguém usasse uma palavra desconhecida como senha de entrada. Ela ensinou a ele uma despedida simples. Ele pronunciou errado e acabou desejando a alguém “boa manutenção”. A mecânica da CHARLIE disse que era um voto útil para sua equipe. Rias anotou a expressão correta antes que Wade a colocasse num cartaz.
+
+O Slayer passou e ouviu os dois nomes para “casa” que os visitantes tinham escrito. Perguntou qual deles servia para o lugar de onde se sai e para onde se espera voltar. Arthur respondeu que nem sempre era o mesmo. O comandante guardou a distinção. Quando Issei lhe perguntou se conhecia uma palavra equivalente de onde viera, ele disse que conhecera várias, e que algumas tinham deixado de apontar para o lugar que ele imaginava. Não desviou do assunto; apenas prometeu responder melhor quando a noite não exigisse que contassem quantas pessoas atravessavam cada porta.
+
+### A tela que todo mundo viu
+
+À tarde, Deadpool conseguiu projetar o próprio placar improvisado num painel de orientação. Pensava que o painel mostraria apenas a praça. Shockwave descobriu a transmissão quando a Infinity perguntou por que o veículo cristalino liderava uma categoria chamada “silêncio ofensivo” e Optimus aparecia em segundo na categoria “melhor caminhão que não se inscreveu”. O sinal também chegara ao pátio da Terra Oca, onde ninguém sabia quem era Dante ou por que o nome dele aparecia cercado de chamas desenhadas à mão.
+
+O problema não era vazamento de dados: Wade só transmitira piadas, nomes autorizados dos participantes e desenhos ruins. Mas as telas de orientação tinham virado anúncio de algo que não existia. Uma equipe da Infinity desceu ao portal perguntando a que horas começaria a corrida interdimensional. Três visitantes da Terra Oca vieram junto, querendo ver a máquina cristalina antes que ela voltasse. Em poucos minutos, a fila ocupou metade da praça e bloqueou a passagem para a cozinha.
+
+Shockwave cortou a transmissão. Wade protestou que o público a adorara. Price perguntou quem carregaria as mesas para abrir o caminho. Wade levantou a mão antes que alguém o obrigasse. Tony apareceu com uma solução tecnológica para separar as imagens por destino. A cozinheira apontou para a fila diante da própria porta e perguntou se ele conseguiria separar pessoas tão depressa quanto imagens. Tony guardou a proposta e ajudou a mover uma mesa.
 
 **Slayer:**
 
-— Existe um protocolo separado. Também tem responsáveis definidos.
+— Você fez uma piada atravessar três mundos. Agora três mundos estão aqui esperando que a piada tenha horário.
 
-O grupo aceitou a explicação. Mais tarde, o portal trouxe uma pequena banda convidada. A apresentação começou no horário e terminou no horário. Deadpool lamentou cada minuto, mas ajudou a guardar os instrumentos.
+**Deadpool:**
 
-### A praça se conecta
+— Posso explicar que não tem?
 
-Ao anoitecer, as luzes da praça se acenderam em sequência, guiando os visitantes da plataforma até as churrasqueiras. Não havia portal aberto no meio da festa; apenas uma passagem controlada, com recepção e lista de chegada.
+**Slayer:**
+
+— Pode. Depois ajuda o pesquisador a embarcar a máquina na hora que ele combinou.
+
+Wade pegou o microfone e contou que não haveria competição oficial. Haveria uma volta de demonstração, se o dono do veículo mantivesse a autorização. A multidão resmungou e, aos poucos, deixou a passagem livre. O pesquisador aceitou a volta porque ainda queria mostrar a máquina, não para justificar o placar. Arthur pediu que Wade corrigisse também as telas da Terra Oca. Shockwave enviou uma mensagem clara, sem desenhos.
+
+### Uma volta que não tinha vencedor
+
+No circuito fechado, o veículo cristalino avançou quase sem som. O carro azul da CHARLIE percorreu a mesma curva depois, não ao lado. As duas máquinas não disputavam tempo. O público aplaudiu a primeira pelo movimento que parecia impossível e a segunda pela precisão numa pista feita para rodas. Dante ficou com o vermelho nos boxes, observando. Disse ao pesquisador que gostaria de conhecer a máquina em seu próprio terreno algum dia. O pesquisador respondeu que talvez pudesse mostrar uma rota segura, se Arthur aprovasse a visita. Não prometeu emprestar o veículo.
+
+Wade desenhou uma taça com duas alças e anunciou empate. A mecânica da CHARLIE tirou o giz de sua mão e escreveu no centro: “duas demonstrações diferentes”. A plateia aplaudiu a correção. Issei perguntou se aquilo significava que ninguém vencera. O Slayer respondeu que não tinha visto ninguém perder. Era raro que ele falasse assim de um circuito; Rias lhe lançou um olhar. Ele acrescentou que Dante ainda tentaria transformar a lembrança numa competição por mais uma semana.
+
+O pesquisador verificou os apoios da máquina antes de voltar ao portal. Uma peça trazida na caixa da Terra Oca ficou na oficina, destinada ao suporte de carga de Dante; não era tecnologia milagrosa, mas um material que a equipe concordara em testar sem pressa. A máquina cristalina embarcou no horário. Wade carregou uma das caixas e acompanhou o grupo até a saída. Seu placar finalmente registrou um resultado verificável: “retorno pontual, uma vez”.
+
+### A notícia que chegou sem contexto
+
+Grayfia recebeu uma mensagem do Submundo com a imagem do placar de Wade. Alguém perguntava se Sirzechs representava oficialmente o governo numa disputa de veículos da Baluarte. Ele aparecia no canto da fotografia, segurando duas caixas, sob a legenda “categoria mobiliário, vice-campeão”. Grayfia mostrou a tela a Rias. A irmã levou alguns segundos para conseguir responder sem rir.
+
+**Sirzechs:**
+
+— Não sabia que ainda estava em segundo lugar.
+
+**Grayfia:**
+
+— A pergunta é séria. Quem recebeu a imagem não viu as caixas, só a palavra “campeão”.
+
+Rias contou que Wade tinha inventado os pontos na noite da abertura. Sirzechs propôs enviar uma explicação breve antes que alguém transformasse uma piada em anúncio diplomático. Grayfia escreveu que ele participava como convidado e ajudava a equipe a mover bancos, sem competição reconhecida. Wade se ofereceu para assinar a mensagem como árbitro do torneio. Ela recusou. Ele pediu então que ao menos corrigisse a posição no placar. Grayfia respondeu que não alimentaria o placar com uma resposta oficial.
+
+O Slayer ouviu a troca e perguntou se a imagem tinha exposto alguma informação privada. Não tinha: o problema era a história que as pessoas inventavam com uma fotografia incompleta. Ele pediu a Shockwave que mantivesse o quadro de orientação fora das brincadeiras futuras. Rias pensou na ironia: a Baluarte guardara segredos capazes de alterar mundos, mas agora precisava explicar por que um rei carregara cadeiras. Sirzechs disse que, entre as duas tarefas, preferia a segunda. Grayfia guardou o telefone e foi ajudá-lo na fila da cozinha.
+
+### A cozinha recebe a notícia tarde demais
+
+Os visitantes extras atraídos pelo placar chegaram à praça antes que a cozinha soubesse quantos eram. Não faltava comida; faltavam lugares, pratos limpos e uma pessoa que explicasse que o grupo da Terra Oca não tinha confirmado refeição. A cozinheira da ALFA viu a fila formar-se junto à porta que precisara ser liberada para carga e chamou Wade, ainda com o microfone na mão.
+
+**Cozinheira:**
+
+— Você prometeu jantar em alguma das telas?
+
+**Deadpool:**
+
+— Prometi uma volta. O público inventou o resto.
+
+**Cozinheira:**
+
+— O público está segurando bandejas na minha entrada.
+
+Ele desceu do carro de som e levou mesas vazias de outro setor para a lateral da praça. Sirzechs e Grayfia ajudaram a separar quem queria comer de quem só esperava a demonstração. A curandeira traduziu as etiquetas para os visitantes que não reconheciam os pratos. Uma soldado da cozinha avisou que a comida da própria equipe não seria retirada para servir pessoas que entraram sem reserva. Os visitantes da Terra Oca aceitaram esperar a próxima leva e compartilharam frutas que tinham trazido para a viagem.
+
+O arranjo virou uma mesa inesperada. Dante levou pão, a curandeira explicou uma especiaria do Submundo e Optimus respondeu à pergunta de uma criança sobre se Autobots precisavam jantar. Ele disse que não daquela forma, mas que ficar à mesa também servia para ouvir. Wade tentou dar pontos à resposta. A cozinheira lhe entregou uma pilha de pratos para lavar antes que pudesse criar outra categoria.
+
+Depois da volta do veículo cristalino, parte do público foi embora sem comer. A cozinha ficou com comida pronta a mais e uma entrega marcada para o dia seguinte. A soldada da ALFA pediu que nenhuma sobra fosse enviada a outro mundo sem saber quem a receberia; combinou com os residentes uma refeição no setor médico e com quem trabalharia de madrugada. O erro de expectativa do placar virara deslocamento de mesas, atraso de serviço e horas de limpeza. Ainda assim, a cozinheira admitiu que a mesa improvisada rendia boas conversas. Pediu apenas que Wade avisasse na próxima vez antes de convidar três mundos de uma vez.
+
+Wade respondeu que não os convidara. A cozinheira apontou para o próprio nome dele nas telas desligadas. Ele aceitou que, mesmo quando a intenção era uma piada, alguém precisava lidar com quem aparecia para vê-la.
+
+### A outra margem da festa
+
+Ao cair da noite, Rias atravessou a praça com Grayfia. A visitante tinha ouvido música, visto uma tela mal utilizada e encontrado uma mesa onde alguém ensinava palavras de despedida. Disse que não sabia se o Evento Histórico era uma festa, uma obra pública ou uma operação de transporte. Rias respondeu que, naquele dia, as três coisas disputaram o mesmo espaço. Grayfia concordou que isso explicava por que a Baluarte precisava de vinte e sete quarteirões e ainda assim faltavam bancos.
+
+Uma curandeira do Submundo pediu para sair mais cedo. Tinha pacientes esperando. Shockwave confirmou a passagem sem perguntar por que ela não ficaria até a última música. Issei a acompanhou à mesa de palavras e repetiu a despedida com menos erros. Ela lhe ensinou outra, mais curta. O portal fechou depois que atravessou, deixando uma praça um pouco menos cheia e uma cadeira disponível para quem acabara de chegar.
+
+Wade tentou recuperar o microfone. Price perguntou se tinha outra competição para anunciar. Ele disse que não; queria agradecer ao pesquisador por ter deixado as pessoas verem a máquina sem entregar sua propriedade à curiosidade delas. Price permitiu uma frase. Wade usou três, mas nenhuma prometeu corrida para o dia seguinte.
+
+O Slayer ficou junto ao portão com Rias. A Infinity aparecia em uma das telas, de volta às informações de viagem. O pátio da Terra Oca já não recebia pontuação inventada. A soldado da MIKE recolhia as placas que sobraram para revisar com quem as leria amanhã.
 
 **Rias:**
 
-— Agora entendo por que construíram a plataforma.
+— Uma piada sua atravessou três mundos hoje.
+
+**Deadpool, passando com a caixa:**
+
+— Quatro. O Submundo compartilhou a imagem num grupo de família.
+
+Sirzechs, ao lado de Grayfia, confirmou com um gesto que não queria explicar. O Slayer olhou para Wade, para as mesas deslocadas e para a fila que enfim desaparecera.
 
 **Slayer:**
 
-— Ela serve para aproximar, desde que a gente saiba quando fechar.
-
-O Slayer ficou na entrada por mais uma hora, recebendo gente pelo nome. Deadpool observou a fila organizada e admitiu que aquilo também podia ser divertido.
-
-
-
-### O corredor de mundos
-
-No sexto dia, a plataforma do Setor 9 ganhou uma sequência de visitas guiadas. Os portais abriram em horários diferentes: uma praça no Submundo, a base da Terra Oca, um hangar da Infinity e um jardim de outro mundo aliado. Nenhum visitante atravessava sem guia, mas a praça conseguia receber todos sem virar um saguão de aeroporto.
-
-Deadpool prendeu uma faixa de recepção por cima do traje vermelho, sem tirar as armas dos coldres, e carimbava os mapas com um selo que dizia “sobreviveu à viagem”. Sona confiscou o carimbo quando ele começou a marcar as mãos das crianças.
+— Amanhã você confere o destino antes de tocar numa tela.
 
 **Deadpool:**
 
-— Era uma lembrança.
-
-**Sona:**
-
-— Era tinta permanente.
-
-### Rias entre os convidados
-
-Rias recebeu Sirzechs e Grayfia, depois acompanhou um grupo de jovens pelo pátio. Issei ficou perto de Sairaorg e mostrou a oficina. A conversa entre os dois voltou ao combate, mas o Slayer interveio quando percebeu que estavam comparando força em vez de falar da demonstração.
+— E se a tela disser que sente minha falta?
 
 **Slayer:**
 
-— Hoje vocês vieram como convidados. A área de treino fica fechada.
+— Pergunta ao Shockwave se ela está falando sério.
 
-**Sairaorg:**
-
-— Entendido.
-
-**Issei:**
-
-— A gente pode conversar sem transformar tudo em desafio.
-
-**Sairaorg:**
-
-— Podemos tentar.
-
-Eles voltaram para a praça, onde Kiba os esperava com comida.
-
-### Música em duas margens
-
-À noite, uma banda do Submundo tocou no palco enquanto o Bumblebee respondia pelo rádio da praça. As melodias se alternavam, depois começaram a se misturar. O resultado não parecia com nada que qualquer um conhecesse. Optimus marcou o ritmo com palmas lentas. Deadpool tentou dançar em cima de uma mesa, e o Slayer o mandou descer antes que a mesa quebrasse.
-
-**Deadpool:**
-
-— Eu estava elevando a apresentação.
-
-**Slayer:**
-
-— Você estava elevando o risco.
-
-**Deadpool:**
-
-— A diferença é pequena.
-
-**Price:**
-
-— A diferença é a mesa.
-
-A noite terminou com uma foto coletiva. Ninguém ficou perfeitamente alinhado; alguns olharam para a câmera errada, e Kratos saiu no meio do quadro. A foto foi pendurada no refeitório no dia seguinte.
-
-
-
-
-### A fila dos portais
-
-O sexto dia teve visitas de vários mundos. As chegadas foram separadas em horários, mas os convidados começaram a conversar entre si na área de recepção e formaram uma fila única. Um grupo trazia instrumentos, outro caixas de presentes, e uma delegação do Submundo trazia uma bandeja coberta que ninguém queria abrir no meio do corredor.
-
-Deadpool assumiu a recepção e carimbou os mapas com “chegou inteiro”. Sona tomou o carimbo quando ele começou a marcar mãos.
-
-**Deadpool:**
-
-— Foi uma lembrança.
-
-**Sona:**
-
-— Era tinta permanente.
-
-Rias levou Sirzechs e Grayfia até a praça. Issei encontrou Sairaorg e mostrou os setores. O Slayer ficou na entrada do portal, cumprimentando cada visitante e confirmando se tinha alguém esperando por eles.
-
-### O protocolo também acolhe
-
-Um visitante ficou nervoso ao atravessar o portal. Shockwave percebeu a hesitação e manteve a abertura estável enquanto a equipe explicava o processo. O homem decidiu voltar ao seu mundo e o portal foi fechado sem pressão.
-
-**Slayer:**
-
-— Ele pode voltar outro dia.
-
-**Shockwave:**
-
-— Registro atualizado.
-
-Rias acompanhou a pessoa até a saída, enquanto Deadpool levou a caixa de presentes para a mesa. A regra de acesso não impedia a hospitalidade; garantia que todos soubessem onde estavam.
-
-### Música de dois mundos
-
-À noite, músicos do Submundo tocaram com Bumblebee. A banda misturou instrumentos e sons eletrônicos. O primeiro número ficou estranho. O segundo fez toda a praça bater palmas no mesmo ritmo. Até Kratos acompanhou com a mão na mesa.
-
-**Asia:**
-
-— O senhor gostou?
-
-**Kratos:**
-
-— O ritmo é bom.
-
-**Asia:**
-
-— Isso quer dizer que gostou.
-
-Ele não respondeu, mas ficou até o fim da música.
-
-
-
-
-### Visitantes pelo portal
-
-No sexto dia, os portais trouxeram novos convidados e peças para as oficinas. Cada grupo atravessava em horário marcado, passava pela recepção e recebia pulseiras. Deadpool fazia a locução. Sona conferia a lista. O Slayer cumprimentava quem chegava.
-
-**Visitante:**
-
-— Disseram que vocês têm corrida.
-
-**Slayer:**
-
-— Temos pista fechada.
-
-**Visitante:**
-
-— E corrida na rua?
-
-**Slayer:**
-
-— Não.
-
-Deadpool apareceu ao lado.
-
-**Deadpool:**
-
-— Mas temos churrasco.
-
-### Uma largada interdimensional
-
-A atração do dia reuniu carros de mundos diferentes numa bateria de exibição. Os veículos tinham designs que ninguém reconheceria na Terra: rodas flutuantes, motores silenciosos, carroceria orgânica e um modelo que parecia feito de cristal. Todos passaram pela inspeção da CHARLIE e correram na pista fechada.
-
-Rias observou um dos carros virar uma curva sem tocar o chão.
-
-**Rias:**
-
-— Isso ainda conta como carro?
-
-**Mecânica:**
-
-— Tem volante, freio e piloto. Para mim, conta.
-
-**Issei:**
-
-— Quero ver o Slayer dirigir um desses.
-
-**Slayer:**
-
-— Não.
-
-### A recepção continua
-
-Um grupo chegou atrasado e encontrou a última bateria começando. Em vez de atravessar a multidão, foi conduzido à arquibancada por Kiba. Rias conversou com os convidados sobre o Submundo; Price explicou a logística dos setores. O festival juntava mundos sem transformar ninguém em atração.
-
-À noite, a banda convidada tocou enquanto os mecânicos desmontavam as peças de demonstração. O portal fechou no horário e o setor voltou ao silêncio.
-
-
-
-
-### Visitantes, peças e motores novos
-
-No sexto dia, os portais trouxeram equipes de pilotos, mecânicos e visitantes de vários mundos. Algumas pessoas carregavam peças; outras traziam carros inteiros em plataformas de transporte. A recepção separou os grupos, registrou os veículos e os encaminhou à oficina.
-
-Deadpool carimbava os mapas com “chegou inteiro”. Sona confiscou o carimbo depois que ele tentou usá-lo numa criança.
-
-**Deadpool:**
-
-— Era uma lembrança.
-
-**Sona:**
-
-— Era tinta permanente.
-
-**Slayer:**
-
-— Só os mapas.
-
-Deadpool devolveu o carimbo e passou a desenhar bandeirinhas nos cartões.
-
-### Uma inspeção entre mundos
-
-O carro de um grupo do Submundo tinha rodas de metal negro e um motor que ronronava como uma fera. A CHARLIE pediu para examiná-lo junto com o mecânico visitante. No início, o piloto não queria que ninguém tocasse na máquina.
-
-**Piloto:**
-
-— Em nossa terra, a equipe conhece o próprio carro.
-
-**Mecânica:**
-
-— Aqui a pista é nossa. Preciso saber que ele vai responder aos sinais.
-
-O Slayer interveio antes que a conversa virasse disputa.
-
-**Slayer:**
-
-— Vocês conhecem a máquina. Nós conhecemos a pista. Inspecionem juntos.
-
-Os mecânicos trocaram ferramentas e começaram a falar a mesma língua: folga, pressão, temperatura e frenagem. A tensão diminuiu. O carro passou pela verificação.
-
-### A bateria interdimensional
-
-A bateria reuniu veículos da Terra, do Submundo e da Terra Oca. A pista fechou para espectadores; a arquibancada ficou atrás das barreiras. Os carros fizeram duas voltas, cada um com um guia de pista em comunicação. Um veículo flutuante passou a curva sem tocar o chão; outro espalhou faíscas frias que se apagavam antes de chegar ao asfalto.
-
-**Deadpool:**
-
-— Isso é um carro ou uma estrela cadente com documentação?
-
-**Shockwave:**
-
-— O registro está correto.
-
-**Deadpool:**
-
-— A papelada estraga qualquer metáfora.
-
-### O carro cristalino
-
-Na segunda volta, o carro cristalino sentiu uma vibração e o piloto encostou no box. O circuito continuou, mas o Slayer foi até a equipe perguntar se precisavam de ajuda. O mecânico visitante pediu uma ferramenta que não tinha trazido. A CHARLIE emprestou a sua.
-
-**Mecânico visitante:**
-
-— Vocês deixam qualquer um usar as ferramentas?
-
-**Mecânica da CHARLIE:**
-
-— Se estivermos juntos e soubermos o que estamos fazendo.
-
-O reparo levou meia hora. Quando o carro voltou a funcionar, os pilotos bateram palmas. O público acompanhou. A corrida tinha parado por um problema e recomeçado como uma festa de oficina.
-
-### Uma mesa cheia de idiomas
-
-Depois da bateria, os pilotos almoçaram juntos. A conversa começou com peças e terminou com histórias de família, viagens e primeiros carros. O Slayer sentou com eles. Falou do transporte que levou sua equipe para casa depois de uma missão difícil.
-
-**Slayer:**
-
-— Não era o mais rápido. Era o que ainda funcionava quando precisávamos dele.
-
-A mecânica assentiu.
-
-**Mecânica:**
-
-— Esse é o tipo de carro que vale a pena manter.
-
-A praça continuava barulhenta do lado de fora. No refeitório, porém, o grupo ouviu as histórias até o fim, sem precisar gritar por cima dos motores.
-
-
-
-
-### O portal vira arquibancada
-
-No sexto dia, os visitantes começaram a chegar antes da abertura do portal. O setor de recepção preparou mapas, credenciais e transporte para os boxes. Um grupo do Submundo trouxe bandeiras; os pilotos da Terra Oca trouxeram capacetes; os mecânicos da Infinity trouxeram peças sobressalentes.
-
-Deadpool queria que cada equipe atravessasse ao som de uma música diferente. Sona organizou um horário por grupo, e Bumblebee tocava pequenos trechos entre uma chegada e outra. A fila virou uma arquibancada improvisada para quem já tinha chegado.
-
-**Deadpool:**
-
-— Isso é logística com trilha sonora.
-
-**Price:**
-
-— Isso é fila organizada.
-
-**Deadpool:**
-
-— Pode ser as duas coisas.
-
-### O motor que ninguém conhecia
-
-O veículo cristalino passou pela inspeção e chamou atenção de todos. Seu motor não fazia ruído; emitia uma vibração que os técnicos sentiam no chão. Shockwave comparou as leituras com o manual trazido pelo piloto. A mecânica da CHARLIE pediu que o sistema fosse explicado antes de liberarem a pista.
-
-O piloto mostrou o controle de desaceleração. O Slayer fez perguntas até entender o funcionamento.
-
-**Slayer:**
-
-— Se perder o sinal do guia?
-
-**Piloto:**
-
-— O motor reduz e para na área de escape.
-
-**Slayer:**
-
-— Demonstra sem público.
-
-O teste foi feito com os portões fechados. O motor parou exatamente onde deveria. Só então a bateria foi autorizada.
-
-### A volta silenciosa
-
-O carro cristalino correu sem ronco, enquanto os outros faziam a pista tremer. O contraste deixou a arquibancada confusa: todos esperavam ouvir o veículo se aproximar, mas ele aparecia na curva sem aviso sonoro. A equipe colocou painéis luminosos na lateral do percurso para mostrar sua posição.
-
-**Deadpool:**
-
-— O único carro que chega sem avisar!
-
-**Slayer:**
-
-— E com sinalização visível.
-
-**Deadpool:**
-
-— A piada continua válida.
-
-A bateria terminou sem incidentes. O carro passou a ser o favorito de metade da praça.
-
-### A noite de histórias
-
-Depois da corrida, os visitantes se reuniram com os moradores. Um piloto contou que o veículo cristalino pertencia à família havia gerações. A mecânica explicou como respeitar uma máquina sem deixar de testar seus limites. O Slayer ouviu e falou sobre o transporte que tinha levado sua equipe de volta para casa.
-
-**Slayer:**
-
-— O melhor veículo não é o mais rápido. É aquele em que você confia quando precisa voltar.
-
-O piloto assentiu. A conversa seguiu até a cozinha chamar todos para jantar.
-
-
-
-
-### O protocolo de chegada
-
-As equipes visitantes chegaram com veículos que não cabiam nos transportes terrestres comuns. A plataforma do Setor 9 abriu acessos específicos para os carregamentos, e a recepção distribuiu os grupos por galpões. A equipe de cada mundo precisava apresentar documentação, responsável e instruções de operação.
-
-Deadpool tentou chamar o processo de “desfile de importação”. Sona corrigiu para “entrada técnica”.
-
-**Deadpool:**
-
-— A segunda expressão é menos divertida.
-
-**Sona:**
-
-— Mas explica o que está acontecendo.
-
-### A carruagem do Submundo
-
-Um veículo negro, com rodas de metal e detalhes de prata, chegou pelo portal acompanhado por quatro guardas. O piloto explicou que a máquina respondia a comandos de voz. A mecânica da CHARLIE pediu para verificar o sistema de frenagem. O piloto concordou, mas quis permanecer ao lado do carro durante todo o procedimento.
-
-**Slayer:**
-
-— Você conhece o veículo. A equipe conhece o circuito. Os dois precisam estar de acordo.
-
-A inspeção aconteceu com os dois mecânicos trabalhando juntos. O sistema passou. O piloto agradeceu à CHARLIE e pediu para conhecer os carros da oficina.
-
-### A máquina de areia
-
-Uma equipe da Terra Oca trouxe um veículo de rodas largas, feito para terreno instável. A demonstração aconteceria numa faixa de areia preparada perto do Setor 6. O veículo atravessou o trecho sem levantar poeira para a arquibancada. As crianças ficaram impressionadas; Deadpool tentou chamar de “carro de praia interdimensional”.
-
-**Piloto:**
-
-— Não é para praia.
-
-**Deadpool:**
-
-— Agora é.
-
-### A chegada sem alarde
-
-O carro cristalino voltou à pista. Não fazia ruído de motor; apenas uma vibração baixa no chão. Para que os espectadores acompanhassem, Shockwave instalou painéis luminosos nas curvas. O veículo passou por cada uma sem tocar no asfalto, e a praça ficou quieta, observando.
-
-**Rias:**
-
-— Depois de tantos motores, o silêncio chama atenção.
-
-**Slayer:**
-
-— A equipe pensou nisso.
-
-**Rias:**
-
-— Você fala como se não tivesse acompanhado cada detalhe.
-
-**Slayer:**
-
-— Eu acompanhei.
-
-Ela riu.
-
-### O idioma das oficinas
-
-Depois das demonstrações, os mecânicos de diferentes mundos se reuniram em volta de um motor aberto. No começo, usavam tradutores. Depois passaram a apontar, desenhar e trocar ferramentas. A conversa ficou tão animada que o Slayer precisou lembrar que a praça ainda tinha uma programação.
-
-**Mecânica da CHARLIE:**
-
-— Só mais cinco minutos.
-
-**Slayer:**
-
-— Dez. Depois vocês comem.
-
-**Mecânico visitante:**
-
-— Combinado.
-
-Deadpool trouxe comida para a oficina e deixou os mecânicos continuarem falando enquanto comiam. Ao anoitecer, tinham montado um plano de intercâmbio de peças e uma lista de projetos futuros.
-
-### A praça intercultural
-
-A noite reuniu pilotos e moradores em mesas mistas. Os visitantes contaram histórias sobre o primeiro carro que dirigiram. Price contou que aprendeu a conduzir em estrada de terra. Kratos disse que preferia caminhar. Asia perguntou se ele já tinha viajado em algum veículo.
-
-**Kratos:**
-
-— Já.
-
-**Asia:**
-
-— Gostou?
-
-**Kratos:**
-
-— Era necessário.
-
-Deadpool ofereceu um lugar no carro rosa para a próxima volta. Kratos recusou. A Asia aceitou como passageira numa volta lenta, com a equipe técnica no banco da frente. Quando voltou, estava sorrindo.
-
-**Kratos:**
-
-— Foi seguro?
-
-**Asia:**
-
-— Foi.
-
-Ele assentiu, satisfeito.
-
-
-### A fila que precisava de sombra
-
-O portal recebeu mais visitantes do que a previsão. A fila avançava devagar porque cada pessoa precisava se registrar e receber as instruções. A equipe abriu o espaço de espera ao lado, com água e bancos, e avisou que ninguém perderia a entrada por precisar sentar.
-
-**Visitante:**
-
-— A gente vai conseguir entrar antes do show?
-
-**Rias:**
-
-— Não sei. Mas não vamos acelerar a checagem.
-
-Uma criança começou a ficar impaciente. Issei sentou com ela e explicou quais mundos estavam representados na praça. Deadpool distribuiu cartões com o mapa, dessa vez sem desenhar uma rota para dentro das casas.
-
-**Deadpool:**
-
-— Aprendi com as placas.
-
-**Slayer:**
-
-— Continua aprendendo.
-
-A organização passou a chamar grupos menores, mantendo a passagem livre. A fila demorou mais, mas o corredor não bloqueou os moradores que iam à clínica.
-
-### A mesa de palavras
-
-Na praça, a equipe de Rias organizou uma mesa de expressões e saudações. Visitantes escreviam como diziam “bem-vindo” em seus mundos. Uma curandeira ensinou uma palavra do Submundo; uma moradora respondeu com uma expressão local. Issei tentou repetir o som e errou duas vezes.
-
-**Curandeira:**
-
-— A terceira tentativa foi melhor.
-
-**Issei:**
-
-— Você está sendo gentil.
-
-**Rias:**
-
-— Ela está sendo diplomática.
-
-Slayer passou pela mesa e deixou uma palavra que Price usava para desejar boa sorte antes de uma missão. Não explicou a origem. O visitante que a ouviu agradeceu e a repetiu com cuidado.
-
-### A vistoria depois das visitas
-
-No fim da noite, Shockwave fechou o portal e conferiu os registros. A representante dos moradores acompanhou a contagem dos visitantes; a equipe médica verificou a área de espera. Todos os cartões temporários tinham sido devolvidos.
-
-**Representante:**
-
-— Não foi tão assustador quanto eu pensava.
-
-**Shockwave:**
-
-— Porque as pessoas sabiam onde estavam e para onde podiam ir.
-
-**Slayer:**
-
-— O protocolo só vale se as pessoas entendem.
-
-Sona incluiu a mesa de saudações e a área de espera nos registros da noite. O portal conectara mundos, mas também revelara problemas simples de fila, sombra e informação. Todos entrariam na revisão do dia seguinte.
-
-### O visitante que precisava voltar cedo
-
-Um dos convidados recebeu notícia de que sua família precisava dele em casa. Ele deixou a atividade antes do fim, mas o grupo de passagem já estava fechado. A equipe cancelou a próxima entrada, confirmou a rota de retorno e acompanhou o visitante sem apressá-lo.
-
-**Visitante:**
-
-— Desculpe interromper a programação.
-
-**Slayer:**
-
-— Você não interrompeu nada. A gente organiza a saída.
-
-Rias perguntou se alguém do Submundo poderia acompanhá-lo. Ele preferiu voltar sozinho, com o guia de viagem entregue no início. A plataforma reabriu apenas para aquela saída e foi fechada novamente.
-
-**Shockwave:**
-
-— Registro encerrado. Sem pendências.
-
-**Issei:**
-
-— Parece simples quando todo mundo sabe o que fazer.
-
-**Slayer:**
-
-— É esse o trabalho.
-
-### A última saudação
-
-Antes de deixar a Terra, o visitante passou pela mesa de palavras e escreveu uma expressão de despedida. A curandeira traduziu para Rias, e Issei repetiu com menos erros que na noite anterior. A moradora que recebeu os primeiros convidados guardou o cartão na biblioteca.
-
-O portal não servia apenas como porta de chegada. Também permitia que alguém voltasse quando precisava, sem que a festa exigisse que ficasse até o fim. A equipe encerrou as visitas públicas e deixou a noite livre para os moradores.
+A praça inteira riu. Não era uma conclusão limpa. A cozinha perdera horas de serviço, o quadro de orientação precisava ser refeito e haveria gente em outros mundos repetindo a história da corrida que nunca existira. Era exatamente o tipo de problema que a Baluarte produziria ao tentar relaxar junta. Rias guardou uma das placas com a palavra “retorno” escrita dos dois lados. Antes de colocá-la, teria de decidir a qual casa cada seta apontava.
 
 <!-- fim do capítulo 76 -->
 
