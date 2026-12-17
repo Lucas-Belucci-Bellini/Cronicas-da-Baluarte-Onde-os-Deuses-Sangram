@@ -43818,11 +43818,11 @@ Sona revisou os valores. A proposta inicial cabia na área da praça; a versão 
 
 **Rias:**
 
-— Se vai ter evento, quero saber o que as pessoas vão fazer.
+— Antes de convidar alguém, quero saber quais espaços vocês conseguem abrir sem tomar as casas dos moradores.
 
 **Deadpool:**
 
-— Churrasco, música, oficinas, visitas, carros, corrida, desfile, jogos e uma surpresa.
+— A cozinha pode servir churrasco, a oficina pode receber visitas, e talvez alguém traga um carro. O resto só existe na minha cabeça por enquanto.
 
 **Price:**
 
@@ -43836,7 +43836,7 @@ Sona revisou os valores. A proposta inicial cabia na área da praça; a versão 
 
 — Então não está aprovada.
 
-Deadpool anotou “surpresa sob análise” e fechou a pasta.
+Deadpool anotou “surpresa sob análise” e fechou a pasta. Sona deixou claro que a planilha autorizaria estrutura, responsáveis e limites de uso; não seria uma programação capaz de obrigar as equipes a se divertir por horário.
 
 ### A visita pelos setores
 
@@ -46242,7 +46242,7 @@ Depois do almoço, Deadpool convocou uma “reunião criativa” na garagem. Pri
 
 **Deadpool:**
 
-— A proposta é simples: um evento de bairro para apresentar os setores, mostrar os carros, abrir as churrasqueiras e receber convidados.
+— A proposta é simples: abrir áreas comuns do bairro para receber convidados. Se os mecânicos quiserem mostrar carros e a cozinha quiser acender as churrasqueiras, já temos onde fazer isso.
 
 **Slayer:**
 
@@ -46266,7 +46266,7 @@ Deadpool anotou “não estender a tarde” no quadro. O Slayer olhou por cima d
 
 — Eu? Nunca.
 
-O Price puxou o quadro. No verso, havia uma lista longa de nomes, fornecedores, palco, cozinha móvel, oficinas e “surpresa final”.
+O Price puxou o quadro. No verso, havia uma lista longa de nomes, fornecedores, palco, cozinha móvel, oficinas e “surpresa final”. Era o inventário de possibilidades de Wade, não uma agenda aprovada.
 
 **Price:**
 
@@ -46748,7 +46748,7 @@ Rias ajudou a separar quem já tinha sido convidado e quem ainda precisava de co
 
 Deadpool reduziu a lista e pediu que os convidados respondessem. Alguns não poderiam vir; outros perguntaram se podiam trazer crianças. A equipe médica preparou orientações e a cozinha contou os lugares.
 
-### O bairro experimenta a programação
+### O bairro experimenta a estrutura
 
 O conselho decidiu fazer um ensaio sem público. As equipes montaram uma mesa de exposição, uma estação de água e as placas de circulação. Os moradores caminharam pelas rotas como se fossem visitantes. Uma placa apontava para a oficina, mas escondia a entrada da clínica; outra direcionava todos para o corredor dos boxes.
 
@@ -46802,7 +46802,7 @@ O Slayer conferiu a escala e encontrou o mesmo morador inscrito em três turnos.
 
 — A gente não mede compromisso por quantas horas alguém se sobrecarrega.
 
-O voluntário ficou com um turno e ofereceu os outros a dois vizinhos. O cronograma ganhou substitutos e pausas. A programação começava a depender de uma comunidade, não de sacrifícios individuais.
+O voluntário ficou com um turno e ofereceu os outros a dois vizinhos. A escala de apoio ganhou substitutos e pausas. A infraestrutura começava a depender de uma comunidade, não de sacrifícios individuais.
 
 ### A rodada dos jogos
 
@@ -47848,7 +47848,7 @@ O Slayer leu a cláusula em voz alta e perguntou se todos entenderam. Uma pessoa
 
 ### A autorização condicional
 
-O conselho não deu uma aprovação irrestrita. Liberou a montagem por etapas: primeiro as áreas de alimentação e convivência, depois a vistoria da rota e, só então, o circuito de carros. Se a equipe médica ou os moradores apontassem um risco sem solução, a pista seria retirada da programação.
+O conselho não deu uma aprovação irrestrita. Liberou a montagem por etapas: primeiro as áreas de alimentação e convivência, depois a vistoria da rota e, só então, o circuito de carros. Se a equipe médica ou os moradores apontassem um risco sem solução, a pista não seria aberta.
 
 Deadpool leu a decisão até o fim e assinou como responsável pela produção. Não pediu exceção.
 
@@ -48036,7 +48036,7 @@ Deadpool olhou para os desenhos dos semáforos, depois assentiu.
 
 — A oficina, a comida e a música continuam. Não vou insistir numa pista que não serve.
 
-O conselho marcou a última inspeção para a manhã seguinte. A decisão podia reduzir a programação, mas não reduziria o respeito ao bairro. O evento ainda era uma possibilidade, não uma certeza.
+O conselho marcou a última inspeção para a manhã seguinte. A decisão podia reduzir os espaços disponíveis, mas não reduziria o respeito ao bairro. A confraternização ainda era uma possibilidade, não uma certeza.
 
 ### O teste com a praça cheia
 
@@ -49017,11 +49017,11 @@ O Slayer confirmou que os soldados alojados de cada setor escolheram representan
 
 **Rias:**
 
-— Vocês prepararam uma festa inteira enquanto diziam que estavam só organizando a praça.
+— Vocês montaram espaço para uma festa enorme enquanto diziam que estavam só organizando a praça.
 
 **Slayer:**
 
-— Organizamos a praça. A festa foi aprovada depois.
+— Aprovamos o uso dos espaços, não uma sequência de atrações. Quando as equipes se juntarem, ninguém vai conseguir escrever a noite antes de ela acontecer.
 
 **Issei:**
 
@@ -49422,7 +49422,7 @@ Rias reconheceu soldados que vira em reuniões formais. Um carregava bancos enqu
 
 — Primeiro, onde está Issei?
 
-Deadpool respondeu antes de Akeno. Sua voz vinha de um pequeno alto-falante preso a um carrinho de ferramentas. Não havia palco principal para ele; havia uma roda de pessoas diante de uma mesa com cartões coloridos.
+Deadpool respondeu antes de Akeno. Sua voz vinha de um pequeno alto-falante preso a um carrinho de ferramentas. Não havia palco principal para ele; havia uma roleta improvisada com cartões coloridos presos a uma roda de oficina. Issei ajudava a girá-la e a descartar desafios que exigissem dirigir, beber ou mexer em equipamento de serviço. Restaram provas de improviso, desenhos de carros impossíveis e tarefas cômicas que qualquer visitante podia recusar.
 
 **Deadpool:**
 

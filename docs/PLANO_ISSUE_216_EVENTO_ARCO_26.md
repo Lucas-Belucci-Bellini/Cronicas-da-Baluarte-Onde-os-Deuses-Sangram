@@ -5,10 +5,10 @@
 - Os 27 quarteirões pertencem à Baluarte e são habitados por seus soldados. A residência da família Hyoudou fica fora da área comprada; Rias e seu grupo residem com Issei. Não há expulsão de moradores para realizar a festa.
 - A Baluarte mantém uniforme, armas e equipamento conforme sua função. A pista é fechada e separada das ruas residenciais; as exposições militares são inertes ou cenográficas.
 - A festa ocupa vários dias. Os capítulos 61–78 apresentam bairro, preparação e primeiras atrações. Os capítulos 79–89 acompanham a escalada das atrações até a noite anterior à final; as iniciativas surgem das pessoas, sem uma programação rígida de festival.
-- As duas viagens ao Inferno de DOOM foram retiradas provisoriamente da sequência ativa por decisão do autor. O texto integral dos antigos capítulos 90–129 está [preservado como rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) e será trabalhado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218).
-- A final da corrida está no capítulo 90. A manhã seguinte e as consequências estão no 91 e ganham registro no Atlas quando um fato estável surgir.
+- As duas viagens ao Inferno de DOOM e a origem do Slayer estão integradas aos capítulos 90–131. O texto antigo continua [preservado como rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) para consulta na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218).
+- A final da corrida está no capítulo 132. A manhã seguinte e as consequências estão no 133; os capítulos 134–150, em revisão na [issue #235](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/235), desenvolvem seus efeitos duradouros.
 
-**Próxima etapa aprovada pelo autor:** planejar os capítulos 90–131 para a origem do Slayer, dos jogos de *DOOM* à chegada ao mundo de *Pacific Rim*. [Plano capítulo a capítulo](PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md). Quando essa narrativa for escrita e integrada, a corrida e a manhã seguinte passam para 132–133; o texto atual permanece preservado até lá.
+**Integração concluída:** os capítulos 90–131 narram as viagens e a origem do Slayer, dos jogos de *DOOM* à chegada ao mundo de *Pacific Rim*. A corrida e a manhã seguinte foram deslocadas para 132–133. Ver o [plano capítulo a capítulo](PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md).
 
 ## Mapa narrativo dos 27 quarteirões
 
@@ -42,17 +42,19 @@ As atrações posteriores usam áreas desses setores sem redefinir a numeração
 | 86 | Kratos procura sossego, encontra a Praça das Mesas e ajuda uma família a participar. |
 | 87 | O espetáculo aeroespacial remoto conecta o mirante, a Infinity e a Terra Oca. |
 | 88 | A festa respira antes da noite mais alta; Rias percebe quem mantém tudo funcionando. |
-| 89 | Noite de preparação da corrida final, preservada e revisada do antigo capítulo 79. |
-| 90 | Corrida final e encerramento, deslocados da parte diurna do antigo capítulo 80. |
-| 91 | Manhã seguinte, balanço, descobertas e consequências duradouras. |
+| 89 | Classificação e noite anterior à corrida final; a conversa com Slayer conduz à primeira viagem. |
+| 90–131 | Duas viagens ao Inferno de DOOM, mobilização da Infinity e relato da origem do Slayer. |
+| 132 | Corrida final e encerramento do Evento Histórico Parte 3. |
+| 133 | Manhã seguinte, balanço, descobertas e consequências duradouras. |
+| 134–150 | Epílogo em revisão: cotidiano de Kuoh, volta às aulas, Kyoto futura e partida da Infinity. |
 
 ## Critérios de revisão
 
-Cada capítulo novo precisa de uma ação própria, diálogo que distinga os personagens e uma mudança perceptível para o seguinte. O tamanho das atrações deve ter causa e custo narrativos, sem virar catálogo. Conferir os ganchos 78→79 e 89→90; conferir numeração, marcadores, original combinado, Atlas e biblioteca antes do PR. Os arcos 1–25 permanecem intocados.
+Cada capítulo novo precisa de uma ação própria, diálogo que distinga os personagens e uma mudança perceptível para o seguinte. O tamanho das atrações deve ter causa e custo narrativos, sem virar catálogo. Conferir os ganchos 78→79, 89→90, 131→132 e 133→134; conferir numeração, marcadores, original combinado, Atlas e biblioteca antes da publicação. Os arcos 1–25 permanecem intocados.
 
 ## Revisão após as novas diretrizes da issue #216
 
-**Estado do texto:** o capítulo 71 apresenta a festa surgindo à noite entre as equipes, o isolamento da casa Hyoudou e Rias descobrindo o evento aproximadamente duas horas depois. Os capítulos 72–87 acompanham os dias seguintes em ordem, com música, disputas, oficina, famílias, palco, portais, mesas de comida, chegadas ao distrito, uma exposição de carros, a arena, o mistério do veículo de homenagem, a mesa de Kratos e o mirante; a piada de Wade atravessa mundos e cria consequências logísticas e diplomáticas. O capítulo 80 amplia a resposta espontânea dos palcos e preserva uniformes e equipamento; o 82 mostra Infinity e Terra Oca como lugares habitados; o 83 relaciona o DEUS IRAE ao Atlan modificado sem antecipar a origem; o 84 mostra o Slayer participando de uma tarefa em dupla. Os capítulos 88–91 foram revistos como intervalo, preparação e classificação, corrida final e manhã das consequências. Nos capítulos 89–90 há apenas duas voltas na final; Wade pilota enquanto Soap narra, e a CHARLIE vence por pontos de precisão após trocar uma roda. O capítulo 91 registra custos, reparos e decisões sujeitas a revisão dos moradores. Nos capítulos 66 e 70, a agenda formal passou a descrever apenas horários de uso, serviços e a abertura da praça, preservando o crescimento espontâneo da festa no 71. O capítulo 69 fixa a numeração dos nove setores conforme o mapa acima. A revisão dos demais trechos de 61–70 permanece aberta.
+**Estado do texto:** o capítulo 71 apresenta a festa surgindo à noite entre as equipes, o isolamento da casa Hyoudou e Rias descobrindo o evento aproximadamente duas horas depois. Issei participa da roleta cômica de Wade sem álcool; Rias encontra Sirzechs e ajuda a corrigir uma calçada obstruída. Os capítulos 72–89 acompanham os dias seguintes, com música, disputas, oficina, famílias, palco, portais, exposição de carros, arena, o mistério do veículo de homenagem, a mesa de Kratos e o mirante. A festa cresce por decisões dos participantes; a montagem de 61–70 define espaços e limites, não uma agenda de atrações. A corrida final ocupa o 132 e o balanço do bairro, o 133. A revisão editorial do evento permanece aberta na issue #216.
 
 ### Precedentes a conferir no arco 17
 
@@ -76,8 +78,7 @@ Conferir também o Evento Histórico de Xyrus para distinguir suas complicaçõe
 
 ### Pontos de continuidade já identificados
 
-- Nos capítulos 61 e 69 ainda é necessário conferir referências a uma casa separada de Rias ou a ela e Issei como vizinhos. Nos capítulos 79, 88 e 91 revistos, Rias e seu grupo ficam na residência Hyoudou, externa aos 27 quarteirões.
+- A família Hyoudou e o grupo de Rias ficam na mesma residência, externa aos 27 quarteirões; a revisão dos capítulos 61 e 69 retirou referências a outra casa.
 - O capítulo 70 antecipa uma revelação diurna da infraestrutura; a surpresa noturna deve ser a festa em funcionamento e sua escala, sem fingir que a construção ficou invisível durante semanas.
-- Os capítulos 71–91 foram revisados com a descoberta noturna, os dias seguintes e a final. Conferir suas ligações com o plano detalhado no capítulo 70; preservar a diferença entre horários de segurança e atrações espontâneas.
-- A progressão 79–89 hoje se parece com uma programação institucional. Na revisão, as atrações podem continuar existindo, mas surgem de iniciativas dos personagens, rivalidades e improvisos, com soldados participando.
-- A corrida final e o balanço atuais, capítulos 90–91, são preservados até a integração da origem do Slayer em 90–131; então passam para 132–133, com ganchos e repercussões revisados.
+- Os capítulos 71–89 preservam a descoberta noturna e a escalada espontânea; continuar distinguindo horários de segurança de atrações inventadas pelos participantes.
+- A corrida final e o balanço estão integrados em 132–133; o epílogo 134–150 amplia consequências sem reencenar a festa.
