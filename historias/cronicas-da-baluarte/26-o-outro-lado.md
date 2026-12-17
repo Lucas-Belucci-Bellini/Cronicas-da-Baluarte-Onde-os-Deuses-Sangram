@@ -44202,7 +44202,7 @@ O texto passou a exigir autorização do conselho e aviso prévio. A representan
 
 ### A lista de reclamações
 
-Rias e Sona convocaram uma reunião aberta no pátio do Setor 3. A equipe esperava meia dúzia de moradores. Apareceram mais de cem, alguns com cadeiras dobráveis, outros com crianças no colo e quase todos com uma lista de perguntas.
+A representante dos soldados alojados convocou uma reunião aberta no pátio do Setor 3, com a ajuda de Sona e Rias. A equipe esperava meia dúzia de moradores. Apareceram mais de cem, alguns com cadeiras dobráveis, outros acompanhados de filhos que os visitavam e quase todos com uma lista de perguntas.
 
 Deadpool tentou assumir a mesa principal. Price o mandou sentar no fundo. O Slayer ficou de pé perto da saída com a armadura e o equipamento de serviço, mas com o mesmo jeito de quem conseguia ouvir a sala inteira.
 
@@ -44230,11 +44230,11 @@ Deadpool tentou assumir a mesa principal. Price o mandou sentar no fundo. O Slay
 
 — Continua antes das dez.
 
-Rias anotou cada resposta. Sona fez uma coluna para responsáveis e outra para prazos. O Slayer não interrompeu ninguém, mesmo quando a pergunta se repetia. Quando um homem perguntou se a Baluarte pretendia tomar as casas dos moradores, ele respondeu diretamente.
+Rias anotou cada resposta como vizinha afetada pelo trânsito e pelo barulho. Sona fez uma coluna para responsáveis e outra para prazos. O Slayer não interrompeu ninguém, mesmo quando a pergunta se repetia. Quando um soldado perguntou se a Baluarte poderia tirá-los dos alojamentos para abrir espaço para o evento, ele respondeu diretamente.
 
 **Slayer:**
 
-— Não. As casas são de vocês. Se alguém da equipe disser o contrário, fala comigo.
+— As casas pertencem à Baluarte. Mas são o lar de vocês enquanto estiverem alojados aqui. Ninguém vai retirar um morador por causa de uma festa. Mudança de uso ou transferência precisa ser discutida antes com quem mora na casa. Se alguém disser o contrário, fala comigo.
 
 **Morador:**
 
@@ -44242,9 +44242,9 @@ Rias anotou cada resposta. Sona fez uma coluna para responsáveis e outra para p
 
 **Slayer:**
 
-— Price. Rias. Sona. A administração tem mais de uma pessoa.
+— Price, Sona ou a representante do seu setor. Está no acordo que assinamos. A Rias pode levar uma reclamação dos vizinhos de fora, mas a decisão sobre os alojamentos é nossa e de vocês.
 
-O homem pareceu surpreso por ele não dizer “minha equipe resolve”. A Rias percebeu e acrescentou que os moradores teriam representação nas decisões sobre os espaços compartilhados.
+O homem pareceu surpreso por ele não dizer “minha equipe resolve”. Rias percebeu e acrescentou que os soldados alojados teriam representação nas decisões sobre os espaços compartilhados.
 
 ### A votação da placa
 
