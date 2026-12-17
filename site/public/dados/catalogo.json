@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10933195,
-      "linhas": 208543,
-      "sha256": "15b621c342912b9397ae28b8f15d78801203562f80f584bf8e44df1a5e6ef989",
+      "bytes": 10937143,
+      "linhas": 208561,
+      "sha256": "9c27791d99977d8088f3b0a26dcc18bcd9c5ca84c106c786a9796559802df8e1",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2496703,
-          "linhas": 60492,
+          "bytes": 2500651,
+          "linhas": 60510,
           "linha_inicial": 148052,
-          "sha256": "23d96d4fb86ac251157bcf1e86daa5d750e34a09bea6a6586d1a7dbb24284aa8",
+          "sha256": "69a9a28f5757f0a1682a0ccef93a5994171ab770d3330bde1688c604c6e1a10a",
           "extra": false,
           "capitulos": [
             {
@@ -8341,7 +8341,7 @@
             {
               "t": "Capítulo 83 — O pátio dos gigantes",
               "n": "83",
-              "p": 3009,
+              "p": 3294,
               "x": false
             },
             {
@@ -8365,7 +8365,7 @@
             {
               "t": "Capítulo 87 — O céu cabe no mirante",
               "n": "87",
-              "p": 3000,
+              "p": 3354,
               "x": false
             },
             {
@@ -9958,14 +9958,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-17T20:44:08.245Z",
+    "quando": "2026-12-17T20:45:42.333Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10933195,
-        "sha256": "15b621c342912b9397ae28b8f15d78801203562f80f584bf8e44df1a5e6ef989",
+        "bytes": 10937143,
+        "sha256": "9c27791d99977d8088f3b0a26dcc18bcd9c5ca84c106c786a9796559802df8e1",
         "partes": 26
       },
       {
