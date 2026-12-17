@@ -199455,6 +199455,28 @@ Arthur consultou o registro de movimentação. O carro tinha sido liberado pela 
 
 Wade e Issei ofereceram ajuda. Price aceitou com a condição de que não improvisassem interrogatórios. Wade perguntou se podia ao menos usar um chapéu de detetive. Ninguém proibiu o chapéu. Kezess acompanhou os dois porque queria entender por que o objeto importava tanto se existiam carros mais rápidos e armas maiores no pátio. Issei explicou que as placas tinham nomes de gente que raramente aparecia em fotos. O carro era um jeito de colocar a oficina no centro do festival por um dia.
 
+### O boato chega primeiro
+
+Rias lembrava de ter visto o carro sob a cobertura ao sair da arena. Disse a Price a hora aproximada e a posição. Não era prova de onde a máquina estava agora, mas impedia que a busca começasse como lenda. Wade já tinha desenhado um chapéu de detetive no papelão quando um visitante afirmou que o veículo fora levado por um portal. Outro disse que o vira passar no circuito. Um terceiro garantiu que pertencera a um piloto da PPDC. Rias pediu que repetissem apenas o que tinham visto com os próprios olhos. O homem do portal admitiu que não vira carro nenhum, só uma plataforma vazia. O da pista confundira a pintura com a do azul da CHARLIE. O último tinha lido a placa de homenagem, não a ficha do veículo.
+
+Sirzechs recebeu no telefone uma fotografia da vaga vazia com a pergunta “a Baluarte perdeu um carro?”. Grayfia, ao lado, recomendou que não respondessem com uma certeza que ainda não tinham. Sirzechs escreveu que a equipe verificava um deslocamento interno e que ninguém informara furto ou ameaça. Wade achou a mensagem sem graça. Grayfia respondeu que uma mensagem oficial não precisava competir com ele.
+
+A soldada residente responsável pelo corredor de carga apontou outra consequência: curiosos paravam diante da oficina procurando pistas e fechavam a passagem das entregas. O Slayer pediu a dois soldados de folga que orientassem os visitantes de volta à praça, sem transformar a busca em operação de guerra. Um deles queria ajudar a procurar o carro de verdade; o comandante disse que o registro da plataforma e as pessoas que a usaram seriam mais úteis que vinte pessoas espalhadas pelos quarteirões. O soldado aceitou e levou a fila consigo.
+
+**Slayer:**
+
+— Se o carro estiver no bairro, encontramos quem o moveu. Se estiver fora, os portões têm registro. Primeiro, cada um diga o que sabe.
+
+**Deadpool:**
+
+— Posso dizer o que imagino depois?
+
+**Slayer:**
+
+— Pode. Mas separado, e com um chapéu bem grande para ninguém confundir.
+
+Wade colocou o chapéu. Rias percebeu que o comandante não o mandara calar; dera à brincadeira um lugar onde não atrapalhasse a investigação. Era um gesto pequeno, e naquele bairro gestos pequenos já tinham salvado ruas inteiras de boatos maiores.
+
 ### Três versões da mesma autorização
 
 Wade montou um quadro de pistas numa bancada que ainda tinha marcas de tinta. Escreveu “quem”, “por quê” e “café” em três colunas. Arthur riscou a terceira e acrescentou “última posição confirmada”. Kezess examinou a fotografia da criança e perguntou por que todos tinham assumido que a imagem era recente. A menina, chamada para confirmar, mostrou que o relógio do telão aparecia num canto. O detalhe deu a primeira hora confiável da manhã. Wade declarou que a pequena testemunha estava contratada. A mãe respondeu que ela tinha uma apresentação de música à tarde e não largaria o grupo para caçar um carro o dia inteiro.
@@ -199481,6 +199503,16 @@ Optimus reconheceu a pintura. Vira o carro ser levado numa plataforma baixa, sem
 
 — Uma hipótese entre muitas. A investigação precisa de imaginação.
 
+### A pintura tinha donos
+
+No mirante, Rias encontrou os mecânicos que prepararam o carro. Um deles estava aborrecido por descobrir o deslocamento pela voz de Wade. Não achava que o veículo fora roubado; achava que tinham transformado meses de trabalho em acessório de uma projeção sem perguntar à equipe. A técnica de iluminação mostrou a autorização assinada. O mecânico não contestou a assinatura. Contestou que ninguém o avisara quando mudaram a hora da fotografia.
+
+Kezess perguntou por que não bastava tirar uma imagem nova. O mecânico apontou os nomes pintados nas laterais. Algumas pessoas não estariam presentes no fim do dia porque seus turnos acabariam antes. Tinham combinado a fotografia no pátio para que todos aparecessem com o veículo. Se o carro voltasse tarde, a equipe seria substituída por um cenário vazio. Arthur ouviu e propôs fotografar primeiro os trabalhadores no mirante, onde o carro estava agora, depois levar a máquina ao pátio para quem chegasse mais tarde. A técnica concordou em ceder a luz natural antes de ligar qualquer projeção.
+
+Rias chamou a soldada da CHARLIE, que estava na oficina, e explicou a mudança sem prometer em nome dela. A soldada tinha uma pausa marcada. Disse que podia subir se alguém cobrisse a bancada por meia hora; não deixaria uma máquina aberta para cumprir uma fotografia. O Slayer encontrou a pessoa do turno seguinte e perguntou se queria antecipar a troca. Ela aceitou. Os dois mecânicos restantes vieram a pé, discutindo se o farol esquerdo do carro precisava estar aceso na imagem. Wade quis decidir por votação pública. A soldada disse que a equipe escolheria. Ele ganhou o cargo de segurar uma caixa de peças fora do enquadramento.
+
+A fotografia saiu com tinta, suor, uniforme e uma pessoa que insistira em trazer um pano para limpar a última marca do para-brisa. Kezess olhou o resultado e percebeu por que a placa de homenagem não era adereço. Os nomes não davam brilho ao carro; apontavam para quem teria de consertá-lo quando a projeção acabasse. Pediu uma cópia, mas o mecânico perguntou primeiro se todos na imagem concordavam. O convidado aceitou esperar a resposta. Para Wade, isso foi o ponto mais improvável do caso.
+
 ### O problema que não era só uma palavra
 
 Quando a notícia do carro reaparecido chegou ao palco, Wade já havia prometido ao público que resolveria o caso antes do pôr do sol. Poderia simplesmente anunciar que encontraram o veículo no mirante. Pediu, porém, que Arthur e a técnica subissem com ele para explicar a confusão. A técnica recusou ser transformada em culpada de uma piada. Arthur propôs mostrar o formulário com a palavra ambígua e a correção feita por todos, sem nomes. Wade aceitou. No palco, disse que o carro não fugira, não fora roubado e, para sua decepção, não aprendera a dirigir sozinho. Estivera onde uma equipe o colocara para uma apresentação autorizada. O erro fora não dizer à oficina quando voltaria.
@@ -199491,7 +199523,7 @@ No corredor, a criança fotógrafa encontrou Wade sem o chapéu e disse que ele 
 
 Rias percebeu que ninguém esquecera o erro, mas também ninguém precisava carregá-lo como vergonha. A Baluarte consertara a ficha, devolvera o carro e ganhara uma história ridícula o bastante para ser contada na mesa. Arthur guardou uma cópia do formulário antigo para lembrar por que “depois” não serve como horário. Wade guardou a fotografia da equipe de investigação. Kezess pediu que a dele não fosse usada como cartaz sem perguntar antes. Wade, surpreendentemente, prometeu perguntar.
 
-A técnica não podia simplesmente devolvê-lo. O palco usaria a pintura como superfície de projeção, e toda a equipe tinha ajustado a luz a partir dela. O mecânico do prêmio, ao chegar, também não queria que o carro fosse movimentado de novo antes de revisar as placas. Price juntou os dois. Havia tempo para fotografar o veículo no mirante e levá-lo de volta por uma rota curta antes da cerimônia; a projeção poderia ser testada com uma maquete depois. O mecânico pediu que ninguém prometesse o carro ao palco sem consultar a oficina na próxima vez. A técnica concordou. Wade pediu que escrevessem isso numa placa enorme, para que ele pudesse ignorá-la de modo dramático. Price respondeu que o primeiro a ler seria ele.
+A técnica não podia simplesmente devolvê-lo. O palco usaria a pintura como superfície de projeção, e toda a equipe tinha ajustado a luz a partir dela. O mecânico do prêmio, depois da fotografia, também não queria que o carro fosse movimentado de novo antes de revisar as placas. Price juntou os dois. A fotografia no mirante já tinha sido feita. Havia tempo para levar o veículo de volta por uma rota curta antes da cerimônia; a projeção poderia ser testada com uma maquete depois. O mecânico pediu que ninguém prometesse o carro ao palco sem consultar a oficina na próxima vez. A técnica concordou. Wade pediu que escrevessem isso numa placa enorme, para que ele pudesse ignorá-la de modo dramático. Price respondeu que o primeiro a ler seria ele.
 
 Kezess observou o carro durante o teste de luz. Os nomes dos mecânicos apareceram ampliados sobre o chão. Entendeu, enfim, por que a ausência importara. Não se tratava do preço da máquina. Uma homenagem podia falhar se quem a organizava esquecesse para quem era feita.
 
@@ -199508,6 +199540,12 @@ Arthur guardou uma cópia da fotografia. Kezess perguntou por quê. Não era a p
 O carro voltou ao box com uma hora de folga. Nenhum portal fora usado para escondê-lo, ninguém havia apostado a máquina numa corrida secreta e Wade não perdera a memória de uma noite anterior. Ainda assim, uma foto dele usando chapéu ao lado de Kezess e Arthur começou a circular pela festa com a legenda “equipe de investigação”. Kezess pediu a retirada da imagem. A criança que a tirara ofereceu outra, desta vez com todos olhando para a câmera. Ele aceitou a segunda e disse que a primeira continuava ruim. Wade declarou que isso era a coisa mais honesta que alguém dissera sobre suas fotos.
 
 Rias encontrou o Slayer junto ao carro, conferindo se os nomes nas placas estavam corretos. Ele perguntou se ela achara o caso interessante. Ela respondeu que sim, sobretudo por ter terminado sem um inimigo secreto. A Baluarte estava acostumada a ameaças imensas. Precisava também aprender a corrigir uma autorização mal escrita antes que uma homenagem desaparecesse no meio da própria festa.
+
+À noite, Sona mostrou a Rias duas imagens que circulavam em grupos diferentes. A primeira era a vaga vazia com uma legenda alarmada. A segunda mostrava os mecânicos ao lado do carro, no mirante, com a hora da fotografia. Quem recebera apenas a primeira ainda perguntava pelo “desaparecimento”. Grayfia ajudou a enviar a segunda aos contatos do Submundo que tinham visto a pergunta inicial, acompanhada de uma frase curta: deslocamento autorizado, horário corrigido, equipe fotografada. Não era controle sobre todas as histórias que os convidados contariam. Era uma forma de não deixar uma suspeita ocupar o lugar de um fato conhecido.
+
+Deadpool quis anexar sua fotografia com o chapéu. A criança que a tirara disse que ele podia mostrar a amigos, mas não fingir que resolvera o caso sozinho. Arthur concordou. Kezess, surpreendendo os dois, pediu que incluíssem a imagem da menina apontando o relógio no telão. Ela era a pessoa que dera a primeira hora confiável. Wade respondeu que a promoção de assistente para investigadora principal estava aprovada, embora ninguém lhe tivesse pedido a aprovação.
+
+O Slayer ouviu a conversa e perguntou à menina o que desejava como prêmio. Ela queria chegar a tempo da apresentação de música. Ele mostrou a rota mais curta até o palco, sem cortá-la pelo corredor de carga. Rias ficou com a impressão de que aquela era a única recompensa que fazia sentido: a criança voltaria à própria festa depois de ajudar os adultos a encontrar um carro que nunca saíra da festa da Baluarte.
 
 <!-- fim do capítulo 85 -->
 
