@@ -49756,604 +49756,181 @@ Deadpool tentou registrar a frase como anúncio oficial do terceiro dia. Price r
 
 ## Capítulo 73 — A oficina ganha plateia
 
-### Demonstrações
+### A aula que nasceu de uma disputa
 
-No terceiro dia, a oficina apresentou os carros preparados. Não havia corrida em rua: cada demonstração acontecia na pista fechada, com barreiras e espaço para espectadores. A mecânica da CHARLIE explicou as alterações. Issei fez perguntas sobre motores; Sairaorg quis saber como o carro se comportava na curva.
+Na manhã do terceiro dia, a oficina tinha mais visitantes do que pilotos. A mecânica da CHARLIE esperava seis pessoas para a aula de manutenção básica que escolhera como prêmio da disputa da noite anterior. Apareceram vinte e três. Issei trouxe duas cadeiras da praça e descobriu que elas não resolviam o problema: metade do grupo queria ver a bancada, a outra metade queria fazer perguntas sem entrar no caminho dos mecânicos.
 
-**Mecânica:**
-
-— Hoje ninguém compete. A gente mostra o que foi construído.
-
-**Deadpool:**
-
-— Competição amistosa?
-
-**Slayer:**
-
-— Não.
-
-**Deadpool:**
-
-— Uma disputa de aplausos?
-
-**Price:**
-
-— Também não.
-
-### Os vizinhos participam
-
-Os moradores puderam votar no carro favorito e visitar a oficina em grupos. Crianças receberam modelos de papel e aprenderam a identificar ferramentas. Koneko escolheu o veículo mais simples; Deadpool votou em todos e teve os votos anulados.
-
-**Deadpool:**
-
-— A democracia está sob ataque.
-
-**Sona:**
-
-— A votação tem uma cédula por pessoa.
-
-**Deadpool:**
-
-— E se eu for várias pessoas por dentro?
-
-**Sona:**
-
-— Continua sendo uma cédula.
-
-### Um problema pequeno
-
-Um sensor de temperatura interrompeu uma demonstração. A equipe desligou o carro e explicou a pausa aos visitantes. O problema foi resolvido sem pressa; o evento seguiu com música e comida enquanto a oficina fazia a inspeção.
-
-Slayer acompanhou a equipe e ouviu o relatório completo. Quando confirmaram que estava seguro, autorizou a retomada para o dia seguinte.
-
-**Issei:**
-
-— Você podia só ter mandado continuar.
-
-**Slayer:**
-
-— Podia. Mas não sabia se estava seguro.
-
-**Issei:**
-
-— Certo.
-
-**Slayer:**
-
-— Festa grande também precisa de gente que saiba parar.
-
-Issei assentiu. Depois voltou à praça com Rias e os outros. Naquela noite, o palco recebeu músicos do Submundo e da Terra. A mistura ficou estranha por uma canção e perfeita na seguinte.
-
-
-
-### A competição que não era corrida
-
-No terceiro dia, a oficina organizou demonstrações em sequência. Cada equipe apresentaria uma modificação útil: suspensão para terrenos difíceis, motores mais silenciosos, sistemas de iluminação e adaptação para transporte de carga. A plateia votaria no projeto mais criativo, não no mais rápido.
-
-Deadpool tentou transformar a votação num campeonato. Sona entregou a ele uma prancheta e o nomeou responsável por contar os votos.
-
-**Deadpool:**
-
-— Isso é uma punição disfarçada de confiança.
-
-**Sona:**
-
-— É uma responsabilidade.
-
-**Deadpool:**
-
-— Pior ainda.
-
-### Issei aprende na oficina
-
-A mecânica da CHARLIE mostrou a Issei como trocar uma roda num veículo de exposição. Kiba e Saji acompanharam. Issei se atrapalhou com a chave, mas perguntou antes de forçar a peça.
-
-**Mecânica:**
-
-— Boa pergunta. Se estivesse preso, a gente usaria outra ferramenta.
-
-**Issei:**
-
-— Eu achei que precisava fazer força.
-
-**Slayer:**
-
-— Força sem entender o problema só muda o problema de lugar.
-
-**Issei:**
-
-— Você fala isso como se já tivesse quebrado alguma coisa.
-
-O Slayer olhou para a ferramenta na mão dele.
-
-**Slayer:**
-
-— Já.
-
-O Issei esperou uma história. O Slayer não contou, mas ficou para assistir à troca até o fim.
-
-### O carro vencedor
-
-A votação escolheu um veículo de carga compacto construído para ajudar nas entregas do bairro. A mecânica ficou surpresa; esperava que os jovens votassem no carro azul mais chamativo.
-
-**Saji:**
-
-— O azul era bonito. Esse resolve um problema.
-
-**Mecânica:**
-
-— Então vocês entenderam a oficina.
-
-Deadpool anunciou o resultado com solenidade exagerada e entregou ao grupo vencedor uma chave inglesa dourada de plástico. A plateia riu, e o prêmio ficou pendurado na oficina como troféu.
-
-### Uma volta de demonstração
-
-A pista fechada recebeu uma única volta em baixa velocidade, com o veículo de carga levando caixas de comida até a praça. As crianças acompanharam atrás das barreiras, e o Optimus caminhou ao lado para que todos vissem a escala do projeto.
-
-**Optimus:**
-
-— Um bom veículo não precisa ser o mais rápido. Precisa levar aquilo que importa até quem precisa.
-
-A frase virou o lema improvisado da oficina. Deadpool mandou imprimir num adesivo e colou na própria máscara.
-
-
-
-
-### A exposição vira desfile
-
-A apresentação de veículos começou como planejado. Cada equipe mostrou uma adaptação: transporte de carga, acesso a terreno difícil, mobilidade silenciosa e veículos para manutenção. Mas a praça estava tão cheia que os visitantes pediram para ver os carros circulando juntos. A CHARLIE organizou uma volta lenta, com as barreiras fechadas e os pedestres atrás da linha de segurança.
-
-O desfile ganhou uma trilha sonora improvisada. Bumblebee tocava no rádio; Deadpool narrava os modelos; Dante fazia comentários sobre pintura; a mecânica explicava cada modificação. O resultado parecia um salão de automóveis interdimensional apresentado por uma equipe que não sabia ficar quieta.
-
-**Deadpool:**
-
-— À esquerda, temos um veículo de manutenção que provavelmente tem mais juízo do que eu!
-
-**Mecânica:**
-
-— Provavelmente?
-
-**Deadpool:**
-
-— Com certeza.
-
-### O carro de Issei
-
-Saji e Issei ajudaram a conduzir um pequeno veículo elétrico de demonstração. A mecânica foi no banco ao lado, enquanto Kiba observava da linha marcada. Eles fizeram o percurso devagar, pararam no sinal e esperaram a indicação da equipe.
-
-**Issei:**
-
-— Parece estranho parar numa pista vazia.
-
-**Mecânica:**
-
-— O sinal não é decoração.
-
-Issei esperou a luz verde. O veículo seguiu. Na volta, uma criança aplaudiu como se ele tivesse vencido uma corrida. Issei acenou e devolveu o veículo sem sair da área autorizada.
-
-### O semáforo que quase ganhou voz
-
-Deadpool queria instalar um alto-falante no semáforo para que ele anunciasse cada demonstração. Shockwave explicou que o sistema de sinalização devia permanecer claro e simples. Deadpool então fez os anúncios por conta própria, usando um megafone.
-
-**Deadpool:**
-
-— Luz verde: demonstração autorizada. Luz amarela: esperem. Luz vermelha: parem. Luz roxa: alguém confundiu o painel.
-
-**Shockwave:**
-
-— Não existe luz roxa.
-
-**Deadpool:**
-
-— Ainda.
-
-O Slayer tomou o megafone.
-
-**Slayer:**
-
-— Sinalização não é parte do show.
-
-**Deadpool:**
-
-— A frase já é parte do show.
-
-### Uma falha vira conversa
-
-No meio da tarde, o sensor de temperatura de um veículo acusou uma leitura fora do padrão. A demonstração foi interrompida. A equipe técnica isolou o carro e levou os visitantes para a praça. Não houve pânico: os responsáveis explicaram o que estavam fazendo e o cronograma seguiu com outras atrações.
-
-Issei ficou perto do Slayer, olhando o trabalho.
-
-**Issei:**
-
-— Você não ficou irritado porque atrasou.
-
-**Slayer:**
-
-— Atraso não é falha. Ignorar o aviso seria.
-
-**Issei:**
-
-— E se o público reclamar?
-
-**Slayer:**
-
-— A gente explica.
-
-Quando a equipe confirmou que o veículo estava seguro, o Slayer agradeceu aos técnicos. A demonstração ficou para o dia seguinte. Deadpool anunciou a pausa sem exagerar e, por uma vez, não tentou transformar a situação em piada.
-
-
-
-
-### A pista vira oficina
-
-No terceiro dia, a programação foi invertida: primeiro a tunagem, depois as corridas. Os visitantes podiam acompanhar os mecânicos e escolher uma equipe para apoiar. A oficina ficou tão cheia que abriram as portas laterais e montaram bancadas extras na praça.
-
-A CHARLIE explicava suspensão; a FOXTROTT cuidava de motores; a ECHO mostrava sistemas elétricos; Shockwave monitorava o semáforo e os limites da pista. Deadpool passava de bancada em bancada, fazendo perguntas que começavam úteis e terminavam em ideias absurdas.
-
-**Deadpool:**
-
-— E se a buzina tocar uma música diferente para cada curva?
-
-**Shockwave:**
-
-— O condutor precisa ouvir os avisos.
-
-**Deadpool:**
-
-— Então só uma musiquinha.
-
-**Slayer:**
-
-— Não.
-
-### Issei tenta tunar
-
-A mecânica deixou Issei ajudar a trocar as rodas de um carro de demonstração. Kiba segurava o manual. Sairaorg ficou encarregado de não deixar Deadpool “ajudar”. Issei trabalhou devagar e conferiu cada etapa antes de apertar a última porca.
-
-**Mecânica:**
-
-— Boa. Agora marca a posição e chama alguém para conferir.
-
-**Issei:**
-
-— Eu achei que precisava fazer tudo sozinho.
-
-**Slayer:**
-
-— Um carro não sabe quem apertou a peça. Só sabe se ela está segura.
-
-**Issei:**
-
-— Isso serve para mais coisas do que carro.
-
-**Slayer:**
-
-— Serve.
-
-Rias acompanhava do outro lado da bancada. Quando Issei terminou, a equipe inspecionou a roda e aprovou o trabalho. Ele ficou mais feliz com aquilo do que com o passeio de carro do dia anterior.
-
-### A corrida de aparência
-
-À tarde, houve um desfile de carros personalizados. A regra era simples: não importava potência, só criatividade. Um veículo da KILO tinha uma pintura que mudava de cor; um da CHARLIE parecia uma churrasqueira ambulante, embora estivesse vazio; o carro rosa de Deadpool agora tinha buzina normal e documentos no porta-luvas.
-
-O público votou com fichas coloridas. As crianças escolheram um carrinho pequeno decorado como a Infinity. Deadpool ficou em segundo e declarou que a votação tinha “favorecido a nave”.
-
-**Rias:**
-
-— A nave é mais bonita.
-
-**Deadpool:**
-
-— Isso não ajuda meu recurso.
-
-### A largada de Issei
-
-Issei pediu para participar de uma volta de demonstração. A mecânica confirmou o carro, a pista e o cinto. O Slayer repetiu as condições.
-
-**Slayer:**
-
-— Uma volta. Sem ultrapassar. Se o sinal fechar, você para.
-
-**Issei:**
-
-— Entendi.
-
-Rias ficou na arquibancada. O carro de Issei saiu atrás dos outros, seguiu as marcas e parou no semáforo vermelho mesmo com a pista livre. A multidão vaiou brincando. Quando o sinal ficou verde, ele completou a volta e cruzou a linha sob aplausos.
-
-Ao descer, ele procurou primeiro a Rias. Depois olhou para o Slayer.
-
-**Slayer:**
-
-— Boa volta.
-
-**Issei:**
-
-— Sem contar.
-
-**Slayer:**
-
-— Sem contar.
-
-Deadpool colocou uma medalha de papel no pescoço dele. A Baluarte inteira comemorou como se Issei tivesse vencido o campeonato.
-
-
-
-
-### O carro que veio de outro mundo
-
-O terceiro dia recebeu uma equipe de pilotos do Submundo. O veículo deles parecia uma carruagem baixa com rodas de metal negro e um motor que ronronava como uma fera. A CHARLIE pediu para inspecioná-lo antes de qualquer demonstração. Os visitantes aceitaram, embora tivessem trazido o próprio mecânico.
-
-**Piloto:**
-
-— Em nossa terra, ninguém toca no motor antes da corrida.
-
-**Mecânica:**
-
-— Aqui a gente confere junto.
-
-O Slayer entrou na conversa antes que virasse disputa.
-
-**Slayer:**
-
-— Vocês conhecem o veículo. A equipe conhece a pista. Façam a inspeção juntos.
-
-Os dois mecânicos trocaram ferramentas e nomes de peças. Em poucos minutos, estavam discutindo como amigos que tinham se conhecido numa oficina.
-
-### Um circuito de demonstração
-
-A pista recebeu veículos com estilos diferentes: carros baixos, um modelo de carga, máquinas adaptadas para areia e o veículo do Submundo. Não eram de rua; foram transportados até o circuito e ficaram guardados no setor técnico quando não estavam em uso. A multidão escolheu favoritos pelas cores, pelo som e pelo jeito de fazer a curva.
-
-O piloto do Submundo perguntou se podia acelerar mais na reta. Shockwave confirmou o limite da pista. A mecânica verificou os pneus. O Slayer olhou para o piloto.
-
-**Slayer:**
-
-— Você conhece o carro. Se sentir que algo mudou, volta ao box.
-
-**Piloto:**
-
-— Entendido.
-
-### A volta impossível
-
-Na demonstração, o carro negro soltou uma trilha de faíscas frias que se apagavam no ar. Não era fogo nem fumaça quente; era um efeito mágico controlado pelo próprio motor. O público levantou. Deadpool quase perdeu a voz narrando a curva.
-
-**Deadpool:**
-
-— Isso é um carro ou uma estrela cadente com documentação?
-
-**Shockwave:**
-
-— O registro está correto.
-
-**Deadpool:**
-
-— A documentação realmente estraga qualquer metáfora.
-
-O carro terminou a volta. A equipe técnica fez nova inspeção antes de estacioná-lo.
-
-### Issei aprende a ler a pista
-
-Issei observou as marcas no asfalto e perguntou à mecânica por que algumas curvas tinham cores diferentes. Ela explicou o ponto de frenagem, a área de escape e a linha segura. O Slayer se juntou, apontando onde os pilotos costumavam olhar antes de virar.
-
-**Issei:**
-
-— Então você olha para onde quer sair, não para onde está o carro.
-
-**Slayer:**
-
-— Exato.
-
-**Issei:**
-
-— Isso também serve em combate.
-
-**Slayer:**
-
-— Serve para decidir antes de ficar sem espaço.
-
-Rias ouviu e disse que os dois conseguiam transformar qualquer conversa em treino. O Slayer respondeu que, dessa vez, era só uma pista.
-
-### O som dos motores
-
-À noite, os carros ficaram estacionados na praça, motores desligados, enquanto os pilotos contavam como tinham sido construídos. As crianças fizeram perguntas. Os moradores trouxeram comida. A festa continuou sem corrida, mas ainda falava de carros em cada mesa.
-
-O evento estava apenas no terceiro dia, e o bairro já tinha virado uma oficina aberta, uma arquibancada e um churrasco enorme ao mesmo tempo.
-
-
-
-
-### O treinamento dos mecânicos
-
-A manhã começou com uma oficina aberta. Os visitantes aprenderam a identificar desgaste de pneu, conferir pressão e entender o painel dos veículos. O Slayer participou como aluno. A mecânica mostrou como ler uma marca na borracha; ele fez perguntas específicas e anotou a resposta no comunicador.
-
-**Mecânica:**
-
-— Você já sabia isso?
-
-**Slayer:**
-
-— Sabia o básico. Não sabia o que vocês mudaram no composto.
-
-**Issei:**
-
-— Você anota tudo?
-
-**Slayer:**
-
-— O que pode ser útil depois.
-
-Deadpool tentou anotar a receita da marinada no mesmo bloco e recebeu um olhar da mecânica.
-
-### A corrida de demonstração
-
-Os veículos do Submundo e da Terra foram alinhados lado a lado. Antes da largada, os pilotos apertaram as mãos e trocaram nomes das máquinas. A plateia escolheu favoritos, mas a equipe anunciou que a bateria seria de exibição, sem prêmio de velocidade.
-
-**Deadpool:**
-
-— E o prêmio de estilo?
-
-**Sona:**
-
-— Existe.
-
-**Deadpool:**
-
-— Finalmente, uma autoridade que entende o esporte.
-
-Os carros fizeram duas voltas em ritmos diferentes. Um veículo do Submundo deixou um rastro de faíscas frias; o carro azul da CHARLIE respondeu com luzes sincronizadas. O público gritava a cada passagem.
-
-### Uma parada fora do roteiro
-
-O carro cristalino sentiu uma vibração e o piloto encostou no box. O circuito continuou, mas o Slayer foi até a equipe e perguntou se precisavam de ajuda. O mecânico visitante pediu um instrumento que não tinha trazido. A CHARLIE emprestou o seu.
-
-**Mecânico visitante:**
-
-— Vocês deixam qualquer um usar as ferramentas?
+A soldado da ALFA, que perdera a rodada por deixar uma ferramenta sob o pano, pediu que ninguém transformasse o erro dela em uma lenda. Depois usou o mesmo pano como primeiro exemplo. Colocou uma peça sobre a bancada, cobriu-a e pediu a cada visitante que dissesse quantas peças havia ali. Issei contou uma. A mecânica levantou o pano e mostrou duas. Uma peça pequena tinha sido esquecida junto à maior.
 
 **Mecânica da CHARLIE:**
 
-— Se a gente estiver junto e souber o que está sendo feito.
-
-O reparo levou meia hora. Quando o veículo voltou a funcionar, os pilotos bateram palmas. O público também. A corrida tinha parado por um problema e recomeçado como uma festa de oficina.
-
-### O guia dos boxes
-
-Rias ajudou Sona a organizar visitas aos boxes. Cada grupo tinha alguns minutos para conversar com os mecânicos e tirar fotos. Issei acompanhou uma criança que queria ver o carro do Deadpool.
-
-**Criança:**
-
-— Ele dirige rápido?
+— Ontem foi assim que uma câmera perdeu a vez de ir para a pista. Hoje ninguém está correndo; podem olhar de novo.
 
 **Issei:**
 
-— Ele dirige bem quando escuta a mecânica.
+— Você montou uma aula inteira porque alguém quase perdeu uma peça?
 
-Deadpool ouviu.
+**Soldado da ALFA:**
+
+— Montamos porque todo mundo acha que lembra onde deixou a própria chave. Até o dia em que não lembra.
+
+Deadpool quis anunciar a aula como “o maior campeonato de não perder parafusos do multiverso”. A mecânica lhe entregou uma caixa de ferramentas para catalogar. Ele começou a dar nomes às peças. A soldado deixou que continuasse apenas enquanto o número gravado em cada uma permanecesse legível. Um visitante perguntou se ele realmente era responsável pelo curso. Wade apontou para as duas mulheres e respondeu que era responsável pelo setor de comentários inúteis, sujeito a fiscalização permanente.
+
+Rias chegou com Sona, que procurava quem pudesse revisar uma placa solta na esquina. A mecânica mostrou a bancada cheia e indicou um soldado residente que estava de folga naquele momento. Ele aceitou fazer o serviço depois de terminar a aula como aluno. Sona esperou. Era uma placa importante, mas não uma emergência, e o direito daquele homem à própria manhã não desaparecia porque sabia usar ferramentas.
+
+### O carro que não parecia vencer
+
+Do lado de fora, Dante tirou a cobertura do vermelho. Cumprira a promessa de deixar a máquina parada na noite anterior. A mecânica conferiu os suportes e permitiu uma volta de demonstração mais tarde. Ao lado, o carro azul da CHARLIE tinha perdido a câmera de transmissão, mas ganhara um suporte novo. O piloto preferiu testar sem imagem outra vez. Queria saber se o carro estava pronto antes de mostrar a volta aos outros.
+
+Um terceiro veículo, pequeno e com a lataria de cores diferentes, apareceu no pátio conduzido por dois soldados da BRAVO. Não era novo, brilhante nem rápido. Eles o tinham usado para transportar equipamento pelo bairro durante a reforma. Uma das portas precisara de uma peça de outro mundo, improvisada numa viagem à Infinity. Deadpool se aproximou esperando uma história de velocidade. Recebeu uma lista de cargas, três reparos e o relato de uma subida em que o carro quase não avançou.
 
 **Deadpool:**
 
-— Isso vai para o cartaz!
+— Vocês trouxeram o herói mais cansado da frota.
 
-**Mecânica:**
+**Soldada da BRAVO:**
 
-— Depois da revisão.
+— Ele trouxe comida para a equipe quando seu carro rosa ainda era uma ideia no papel.
 
-### A mesa dos pilotos
+Wade tocou a lataria com respeito exagerado. Escreveu “veterano” numa placa de papelão e pediu autorização antes de colocá-la no para-brisa. A soldada aceitou, contanto que tirasse o papel para dirigir. Uma criança visitante preferiu fotografar aquele carro ao vermelho de Dante. Queria saber por que uma porta tinha tonalidade diferente. Dante começou a explicar uma técnica de pintura; a soldada da BRAVO interrompeu para dizer a verdade: não tinham encontrado tinta igual.
 
-No fim do dia, os pilotos almoçaram juntos, sem equipes separadas. Contaram histórias de carros quebrados, corridas perdidas e viagens longas. O Slayer sentou com eles. Falou pouco no começo, mas quando perguntaram sobre o veículo que mais gostava, descreveu o transporte que tinha levado sua equipe para casa depois de uma missão difícil.
+**Dante:**
 
-**Slayer:**
+— A verdade é menos elegante.
 
-— Não era o mais rápido. Era o que ainda funcionava quando precisávamos dele.
+**Soldada da BRAVO:**
 
-A mecânica assentiu.
+— Também é mais fácil de consertar da próxima vez.
 
-**Mecânica:**
+O Slayer chegou a tempo de ouvir. Perguntou se o veículo ainda precisava de trabalho. A soldada respondeu que um barulho novo aparecera na suspensão durante a noite. Ele se ofereceu para ajudar a erguer o carro depois da aula. Ela aceitou sem chamá-lo de comandante. Para aquela tarefa, precisavam de mais uma pessoa e de alguém que soubesse quando parar de apertar uma peça.
 
-— Esse é o tipo de carro que vale a pena manter.
+### Issei aprende a ouvir
 
-A conversa seguiu para a oficina, para as famílias e para as lembranças associadas aos veículos. O evento continuava barulhento do lado de fora, mas os boxes tinham virado um lugar de histórias.
-
-
-### A lista de quem aprendeu
-
-No fim da oficina, a mecânica pediu que cada participante escrevesse uma coisa que aprendera. Issei anotou “não começar pelo motor”. Kiba escreveu “perguntar antes de tocar”. Saji registrou “medir duas vezes”. Deadpool escreveu “não usar peça sem conferir o manual”.
-
-**Mecânica:**
-
-— Isso é específico.
-
-**Deadpool:**
-
-— Foi uma lição cara.
-
-O Slayer leu as fichas e perguntou quem gostaria de voltar no dia seguinte para uma aula de freios. Quase todos levantaram a mão. A mecânica explicou que haveria menos carros na demonstração e mais tempo para perguntas.
+Quando as bancadas abriram para os visitantes, Issei ficou com uma pequena montagem de treino. Queria terminar antes de Kiba. A mecânica não lhes dera cronômetro, mas Wade desenhara um no papelão. Kiba começou mais devagar, leu a indicação e colocou cada peça no recipiente marcado. Issei tentou guardar a sequência de cabeça. Terminou primeiro; a peça montada não encaixou.
 
 **Issei:**
 
-— Então a oficina é melhor quando os motores estão desligados?
+— Eu fiz igual.
 
-**Mecânica:**
+**Kiba:**
 
-— Às vezes. Dá para ouvir as pessoas.
-
-Rias tirou uma foto do mural de aprendizado, com permissão dos participantes. Ela enviou uma cópia ao grupo do conselho, não às redes públicas.
-
-### A pane da caixa de som
-
-No início da noite, uma caixa de som parou no palco. A equipe não aumentou o volume das outras para compensar. Os técnicos desligaram o equipamento e verificaram a conexão. A banda segurou a pausa conversando com o público.
-
-**Músico:**
-
-— Quem aqui veio pelo churrasco?
-
-Várias mãos subiram. A banda perguntou quem tinha vindo pelos carros, e o barulho foi ainda maior.
-
-**Deadpool:**
-
-— E quem veio para ver se o Slayer dança?
-
-O Slayer, de pé ao lado do palco, respondeu sem levantar a voz:
-
-**Slayer:**
-
-— A caixa pode continuar desligada.
-
-O público riu. Em poucos minutos, a equipe substituiu o cabo. A banda retomou com volume menor, e os técnicos anotaram a peça para trocar antes do próximo show.
-
-### A oficina fechada por descanso
-
-Quando o último grupo saiu, a mecânica fechou as portas e deixou um aviso: a oficina reabriria na manhã seguinte. Alguns visitantes quiseram continuar olhando os carros, mas os moradores ajudaram a indicar a saída.
+— Você virou a parte de baixo.
 
 **Issei:**
 
-— Todo mundo parece saber para onde ir agora.
+— Ela parece igual dos dois lados.
 
-**Slayer:**
+**Mecânica da CHARLIE:**
 
-— Aprenderam o mapa.
+— Parece quando você olha de longe. Encosta aqui.
 
-**Issei:**
+Ela não consertou por ele. Mostrou uma pequena marca no metal, deixada para que alguém trabalhando com pouca luz soubesse a direção. Issei desmontou, reposicionou e fez o encaixe. Wade riscou o tempo imaginário do quadro. O rapaz reclamou que perdera a disputa. A mecânica disse que aprendera a coisa certa antes de sair do box. Se quisesse competir, teria tempo no circuito; ali, cada pessoa podia repetir até entender.
 
-— E você?
+Rias viu Issei pedir outra peça. Ele não precisava provar nada para ela, e talvez por isso tenha aprendido mais rápido quando deixou de olhar para o quadro. Koneko se juntou à bancada e encontrou a marca no primeiro toque. Issei lhe pediu que não anunciasse o resultado. Ela respondeu que Wade já tinha anunciado por ambos.
 
-**Slayer:**
+Na área dos motores, Sairaorg perguntou por que o carro da BRAVO continuava em uso com tantas peças trocadas. A soldada respondeu que a manutenção era feita antes que um problema pequeno se tornasse uma pane na estrada. Sairaorg contou que no seu mundo alguns equipamentos recebiam tanta cerimônia que ninguém admitia quando precisavam de reparo. A soldada mostrou a porta de cor diferente. Ali não havia como fingir que tudo saíra perfeito da fábrica. Tinham continuado a trabalhar mesmo assim.
 
-— Ainda estou aprendendo quem mora em cada casa.
+### Uma moto para atravessar a praça
 
-Ele guardou as fichas da oficina na caixa de registros. O evento não produzia apenas voltas e aplausos; deixava conhecimento que os moradores poderiam usar depois que os boxes desmontassem.
+A aula ficou sem bancada quando uma motocicleta parou na porta. O piloto, um soldado que morava no Setor 6, não pretendia inscrevê-la na pista. Tinha prometido entregar remédios à clínica antes da troca de turno e descobrira que a rota indicada no mapa estava ocupada por uma fila de visitantes. Não queria atravessar a multidão com o veículo ligado. Pediu um caminho alternativo.
 
-### A aula que virou conversa
+Sona mostrou duas opções. A primeira passava pela área de alimentação; a segunda exigia abrir um portão de serviço que deveria permanecer fechado para os carros da demonstração. Rias sugeriu que alguém levasse a caixa a pé pela rua residencial. O piloto aceitou, mas precisava de uma pessoa para ficar com a moto enquanto retirava o capacete e conferia os nomes dos destinatários.
 
-Na manhã seguinte, a oficina recebeu uma turma nova. Em vez de começar com motores, a mecânica pediu que cada pessoa contasse algo que gostaria de consertar ou aprender. Uma vizinha queria ajustar o freio da bicicleta; um visitante queria entender os semáforos; Issei pediu para aprender a trocar um pneu.
+Issei se ofereceu. A soldada da ALFA pediu que ele apenas segurasse o veículo parado; nenhuma chave seria transferida. Ele obedeceu e aproveitou para perguntar por que a moto tinha marcas de três cores na carenagem. O piloto explicou que cada marca correspondia a um reparo feito num mundo diferente. Não era decoração. Dante se aproximou e perguntou se podia fotografá-la. O dono aceitou depois que a caixa fosse entregue. Naquele momento, a moto tinha um destino mais importante que a vitrine.
 
-**Mecânica:**
+Asia veio da clínica para receber a entrega. Conferiu a caixa junto ao piloto e agradeceu a todos. Depois observou a fila que impedira a passagem. O problema não terminaria com aquela encomenda; a clínica receberia outras durante a semana. Sona pediu que um soldado residente a acompanhasse para marcar um corredor claro, sem mover a entrada da oficina para a porta de ninguém. A solução não apareceu num holograma. Apareceu quando três pessoas percorreram o caminho com uma caixa vazia nas mãos.
 
-— Começamos pelos freios. Pneu furado pode esperar meia hora.
+Wade queria dar à moto o prêmio de “veículo mais útil sem ter competido”. O piloto respondeu que aceitava apenas uma coisa: não fechar aquele corredor amanhã. Deadpool escreveu o pedido na parte de baixo do placar, onde os pontos não o cobririam. Issei devolveu a moto ao descanso e pensou que a festa tinha carros suficientes para encher uma arquibancada, mas um veículo parado diante da clínica ainda podia ensinar mais sobre o bairro.
 
-**Issei:**
+### A volta que precisou esperar
 
-— Eu achei que seria o contrário.
+O vermelho de Dante estava pronto quando a pista recebeu a primeira inspeção. Aconteceu então uma falha banal: um portão de serviço não fechava por inteiro. A dobra dimensional que isolava o som funcionava; o trinco de metal, não. Um mecânico da equipe de pista pediu dez minutos. A arquibancada começou a se encher, e Wade se preparava para narrar a largada quando Price ergueu a mão.
 
-**Slayer:**
+**Price:**
 
-— Agora você sabe.
+— Ninguém entra até o portão fechar.
 
-Deadpool ficou encarregado das ferramentas e repetiu em voz alta cada item que entregava. A turma riu quando ele chamou a chave de torque de “chave dramática”, mas devolveu tudo certo.
+**Dante:**
 
-### O certificado sem corrida
+— Eu já estou dentro.
 
-No encerramento, a oficina entregou cartões de participação. Não havia classificação. Cada pessoa escolheu o próximo tema: elétrica, pneus, freios ou manutenção preventiva. A lista de interesse ocupou o mural inteiro.
+**Price:**
 
-**Issei:**
+— Então você é o primeiro a esperar.
 
-— Nem todo mundo veio para ver carro correr.
+O Slayer inspecionou a peça com a mecânica da CHARLIE. Ela encontrou uma arruela de tamanho errado. A peça tinha vindo de um estoque usado na montagem das coberturas, não da oficina do circuito. Ninguém sabia quem a pegara. Price pediu que parassem de procurar culpados entre os visitantes e conferissem primeiro as caixas que restavam. Deadpool ofereceu uma arruela cenográfica, enorme e dourada. A mecânica não riu até ele admitir que a trouxera apenas para a piada e guardar o objeto de volta.
+
+O soldado que Sona procurara para a placa retornou à oficina depois da aula. Trazia uma caixa com arruelas corretas: tinha visto uma igual na manutenção da esquina. A troca levou menos tempo que a discussão sobre qual caixa continha a peça. O portão fechou. A plateia aplaudiu o metal sem ter certeza de por que o fazia. Price anunciou apenas que a pista estava liberada. Dante disse que aquilo já era cerimônia suficiente.
+
+Rias ficou ao lado do Slayer enquanto o vermelho entrava na curva.
 
 **Rias:**
 
-— Alguns vieram aprender a não depender dos outros para tudo.
+— Você podia ter chamado a Infinity para resolver o portão.
 
-O Slayer guardou uma cópia da lista para a oficina continuar depois do evento. O espaço de tunagem estava cheio, mas a atividade mais concorrida foi uma aula básica de manutenção.
+**Slayer:**
+
+— Podia. Eles teriam vindo até aqui para descobrir a mesma arruela. Às vezes a pessoa de que precisamos já está dando aula no quarteirão ao lado.
+
+A volta de Dante foi rápida e limpa. Ele voltou aos boxes pedindo outra. A mecânica disse que primeiro queria saber se a suspensão do carro da BRAVO estava bem. Dante ofereceu ajuda. A soldada da BRAVO aceitou depois de lembrar a ele que o veículo não era troféu de exposição. Precisava voltar a levar coisas no dia seguinte.
+
+### O prêmio que Wade não conseguiu entregar
+
+Wade inventou uma votação entre os carros estacionados. Queria premiar o mais bonito, o mais rápido e o mais improvável de ter sobrevivido à reforma. Ninguém preenchera uma cédula. Ele desenhou três taças no papelão e pediu que as pessoas apontassem. Algumas escolheram o vermelho, outras o azul; a criança da porta diferente levou metade dos visitantes até o carro da BRAVO. A soldada protestou que não inscrevera o veículo.
+
+**Deadpool:**
+
+— Inscrição espontânea. É a melhor categoria.
+
+**Soldada da BRAVO:**
+
+— Não vamos levar taça para uma garagem onde falta espaço para peças.
+
+Wade tentou oferecer uma taça menor. Ela pediu, em vez disso, que as pessoas ajudassem a encontrar um ruído na suspensão. O público foi diminuindo à medida que percebia que o prêmio exigia trabalho de verdade. Ficaram Dante, duas mecânicas, o Slayer e três soldados que tinham usado o carro durante a reforma. Issei pediu permissão para observar. A soldada permitiu, com uma condição: não tocaria em nada sem que alguém lhe dissesse o nome e a função.
+
+O ruído vinha de uma proteção desalinhada, não da peça trazida da Infinity. Corrigiram o encaixe. Quando a soldada ligou o motor, o som antigo estava de volta. Wade escreveu no papelão que o carro da BRAVO vencera por “continuar servindo depois da cerimônia que não houve”. A soldada leu, pensou por um momento e pediu para ficar com aquela frase. Não queria a taça. Queria mostrar aos companheiros que o trabalho deles tinha sido visto.
+
+Rias acompanhou a cena com Sirzechs, que chegara ao pátio trazendo água para quem estava debaixo do carro. Ele perguntou se aquela era a grande competição automotiva anunciada por Deadpool. Rias respondeu que talvez fosse a versão mais sincera. O irmão deixou as garrafas na bancada e foi chamado para ajudar a transportar a proteção antiga. Wade adicionou pontos à categoria mobiliário sem avisá-lo.
+
+### O cartaz que não cabia na oficina
+
+A criança da porta diferente desenhou o carro da BRAVO numa folha grande demais para a parede do box. O papel mostrava três cores, quatro rodas de tamanhos improváveis e uma fileira de pessoas empurrando o veículo por uma rua cheia de mesas. A soldada reconheceu dois colegas na pintura, embora nenhum dos dois se parecesse muito com o desenho. Wade apontou um terceiro boneco e afirmou ser ele. A criança respondeu que aquele era o mecânico que segurara a lanterna. Wade pediu desculpas à lanterna.
+
+A soldada queria levar o cartaz para o alojamento, mas não havia espaço sem cobrir o quadro de turnos. O Slayer sugeriu o salão comum, onde ficavam informações da reforma. A criança pediu que o desenho permanecesse perto do carro por uma noite, para que os outros soldados que o haviam dirigido pudessem vê-lo. A mecânica da CHARLIE encontrou uma parede livre sob a cobertura temporária. Colaram ali, longe da saída de emergência e das ferramentas.
+
+Um dos soldados chegou quando as luzes da oficina já baixavam. Tinha passado o dia no setor médico, ajudando a organizar o acesso de visitantes. Reconheceu o carro e riu ao ver que fora desenhado empurrando-o. Contou à criança que naquela subida tinham precisado parar duas vezes, não porque o motor falhara, mas porque um colega queria terminar o lanche antes de continuar. A criança acrescentou ao desenho uma sacola na mão do boneco. Cada pessoa que reconhecia a cena corrigia uma coisa; o cartaz ficava menos exato e mais parecido com uma lembrança compartilhada.
+
+Rias perguntou à soldada se guardaria a placa de “veterano” feita por Wade. Ela respondeu que sim, mas não no para-brisa. O carro precisaria trabalhar. A placa e o desenho iriam para o salão depois que a cobertura fosse desmontada. Não seria uma exposição formal de heróis mecânicos. Seria um jeito de lembrar por que a equipe quis comprar e reformar aquelas ruas: havia pessoas que viviam ali entre uma missão e outra.
+
+Quando Wade voltou para buscar seu papelão de pontos, a criança o impediu de retirar a placa antes que o último soldado pudesse ler. Ele aceitou uma condição que não inventara. Ficou ao lado do desenho, explicando para quem chegava que a porta colorida valia mais que a taça dourada que tinha planejado entregar. Pela primeira vez naquela tarde, ninguém pediu que ele baixasse a voz. Os que passavam queriam ouvir a história completa.
+
+### A oficina fecha uma porta
+
+Ao anoitecer, a mecânica da CHARLIE fechou uma das portas. A outra permaneceu aberta para quem ainda precisava guardar ferramentas e registrar reparos. Visitantes pediram mais uma demonstração. Ela mostrou o quadro: a equipe que mantivera a pista e a aula funcionando chegara ao fim do turno. Haveria gente de plantão para emergências, não para prolongar a diversão de quem chegara tarde.
+
+O Slayer ficou com ela enquanto anotava o que precisava ser feito no dia seguinte. A arruela errada voltaria para a caixa de montagem, claramente marcada. A placa da esquina tinha sido reparada. O carro da BRAVO receberia uma revisão completa depois que deixasse de transportar comida naquela semana. A aula aberta continuaria, mas em grupos menores para que todos vissem a bancada sem bloquear os boxes.
+
+**Slayer:**
+
+— A proposta era descanso. Hoje vocês trabalharam mais do que em alguns turnos normais.
+
+**Mecânica da CHARLIE:**
+
+— Eu escolhi dar a aula. Amanhã escolho ficar só com os meus carros por metade do dia. Você consegue dizer isso aos visitantes sem pedir desculpas por mim?
+
+**Slayer:**
+
+— Consigo. E se alguém reclamar, mando falar comigo.
+
+Ela disse que preferia responder sozinha à primeira reclamação. Ele concordou. Não precisava assumir a voz de quem morava e trabalhava no bairro para demonstrar que a apoiava.
+
+Issei devolveu a peça de treino antes de sair. A mecânica perguntou o que ele aprendera. Ele respondeu que uma marca minúscula podia dizer de que lado uma coisa encaixava e que terminar primeiro não ajudava se tivesse de desmontar tudo. Wade disse que era um péssimo slogan para a corrida final. O Slayer respondeu que era um bom aviso para quem pretendia chegar inteiro a ela.
+
+Na praça, uma família visitante pediu a Rias para conhecer a oficina no dia seguinte. Ela explicou os horários de descanso e prometeu mostrar a área aberta ao público quando a equipe voltasse. Não ofereceu a bancada de ninguém como atração permanente. Ao passar pelo carro da BRAVO, viu a placa de papelão guardada no painel, já sem cobrir o para-brisa. Não havia taça. Havia um veículo pronto para trabalhar outra vez, uma aula marcada para quem quisesse aprender e uma porta fechada na hora escolhida por quem a abriria amanhã.
+
+A família da criança perguntou se o salão comum abriria no dia seguinte. Outros visitantes queriam trazer filhos que só tinham ouvido falar dos carros e dos gigantes. Rias não prometeu que a oficina repetiria a aula para todos. Perguntou à representante dos soldados residentes quais espaços poderiam receber famílias sem transformar os alojamentos em corredor público. A representante indicou a praça, o pátio e uma área sombreada perto do mirante; pediu que a rota da clínica continuasse desimpedida. Rias anotou. O quarto dia não nasceria de uma lista de atrações que alguém precisasse cumprir. Nasceria das pessoas que chegariam com crianças e fariam perguntas diferentes daquelas feitas por pilotos.
+
+O Slayer ouviu a conversa e acrescentou que os soldados com filhos deveriam escolher se queriam trabalhar ou passar parte do dia com eles. A representante disse que já estava recolhendo essas escolhas. Deadpool perguntou se haveria uma categoria especial para pais exaustos. Ela respondeu que sim, se o prêmio fosse uma cadeira de verdade.
 
 <!-- fim do capítulo 73 -->
 
