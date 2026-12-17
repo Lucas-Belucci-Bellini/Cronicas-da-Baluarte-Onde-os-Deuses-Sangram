@@ -1,0 +1,16 @@
+# Guia de leitura
+
+## História principal
+
+Leia os arquivos numerados de [`historias/cronicas-da-baluarte/`](../historias/cronicas-da-baluarte/) em ordem. O [arco 1](../historias/cronicas-da-baluarte/01-a-chegada-do-caos.md) apresenta a chegada da Baluarte a Hong Kong. O [arco 26](../historias/cronicas-da-baluarte/26-o-outro-lado.md) depende das relações e dos acontecimentos anteriores.
+
+Na [Biblioteca Baluarte](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/), o sumário permite escolher arco e capítulo, continuar a leitura e baixar histórias para acesso offline. A contagem exibida ali vem dos arquivos publicados; os textos seguem em revisão.
+
+## Material de consulta
+
+- [Equipes da Baluarte](../historias/equipes-da-baluarte/): personagens, unidades e nave. Pode antecipar revelações da narrativa.
+- [Atlas e diagramas](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/atlas): relações entre lugares, pessoas e instituições. Contém spoilers e hipóteses de continuidade identificadas como tal.
+- [Roteiro](../historias/roteiro/) e [planejamento](./): ideias editoriais, não necessariamente fatos publicados.
+- [GTA — A Caveira em Los Santos](../historias/gta-a-caveira-em-los-santos/): fanfic separada, sem ordem obrigatória com as Crônicas.
+
+Para conferir se os arquivos foram preparados sem perda, use a [página de integridade](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/integridade).

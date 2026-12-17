@@ -1,55 +1,63 @@
-# Crônicas da Baluarte: Onde os Deuses Sangram
+<div align="center">
 
-**Uma fanfic crossover sobre mundos que colidem, alianças improváveis e uma força que nunca chega discretamente.**
+![Capa original das Crônicas da Baluarte: dois portais se encontram diante de uma fortaleza](docs/imagens/capa-baluarte.svg)
 
-Quando uma ameaça surge no mundo de *Pacific Rim*, o Doom Slayer e a Baluarte entram em cena. O que começa com Jaegers e Kaiju cresce para uma história em que tecnologia, magia, deuses, demônios e exércitos de realidades diferentes precisam dividir o mesmo espaço. Há batalhas enormes, mas também gente tentando viver depois delas — e uma equipe que consegue transformar até uma festa em um “Evento Histórico”.
+# Crônicas da Baluarte
 
-[**Ler na Biblioteca Baluarte**](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/) · [**Começar pelo arco 1**](historias/cronicas-da-baluarte/01-a-chegada-do-caos.md) · [**Baixar o APK Android**](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/releases/latest/download/biblioteca-baluarte.apk)
+### Onde os Deuses Sangram
 
-> **Conteúdo:** linguagem forte, humor adulto, guerra e violência gráfica. A intensidade varia entre os arcos. Esta história não é voltada ao público infantil.
+**Fantasia épica · Ficção científica · Ação · Multiverso**
 
-## A história em poucas linhas
+*Quando mundos incompatíveis se encontram, nenhuma realidade permanece igual.*
 
-A **Baluarte** é o elemento original que liga este crossover: equipes, bases, portais e a nave **Infinity Dreadnought** permitem que pessoas e conflitos de universos diferentes se encontrem. O Slayer está no centro de muitas dessas decisões, mas a história também acompanha os aliados, os soldados e os moradores afetados por cada operação.
+[Começar pelo arco 1](historias/cronicas-da-baluarte/01-a-chegada-do-caos.md) · [Ler na Biblioteca](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/) · [Escolher um arco](historias/cronicas-da-baluarte/)
 
-O tom muda junto com os personagens. Uma missão pode exigir planejamento militar e terminar em uma conversa na cozinha; uma celebração pode reunir Deadpool, carros, churrasqueiras e visitantes de outros mundos. A Baluarte tem força para mudar o rumo de uma guerra, mas seus integrantes também discutem, fazem piadas e precisam lidar com as consequências do que fazem.
+</div>
 
-Entre os universos que aparecem na narrativa estão *Pacific Rim*, *DOOM*, *Transformers*, *Halo*, *The Beginning After the End*, *God of War*, *Devil May Cry*, *Solo Leveling*, *Warhammer 40,000* e *High School DxD*. Esta é uma continuidade própria de fanfic: a presença de uma franquia não significa que todos os seus personagens apareçam em todos os arcos.
+---
 
-## Por onde começar
+## A história
+
+Uma ameaça surge no mundo de *Pacific Rim*. O Doom Slayer chega a Hong Kong com o DEUS IRAE e aliados de outras realidades. A partir desse encontro, a **Baluarte** cresce como uma organização interdimensional: constrói bases, reúne equipes e tenta proteger pessoas quando magia, tecnologia e forças sobrenaturais atravessam as mesmas portas.
+
+As Crônicas acompanham as batalhas e o que acontece depois delas. Há cidades para reconstruir, alianças para negociar e gente que precisa voltar para casa. Também há a personalidade da Baluarte: soldados que não abandonam seus uniformes, Deadpool discutindo com a oficina e um Evento Histórico que transforma um bairro inteiro numa festa de carros e portais.
+
+> **Aviso de conteúdo:** a obra inclui guerra, violência ficcional, linguagem forte e temas maduros. A intensidade varia entre os arcos. Consulte os [avisos editoriais](docs/AVISOS-DE-CONTEUDO.md) antes da leitura.
+
+## Escolha seu caminho
 
 | Quero… | Abra… |
 | --- | --- |
-| Ler desde o começo | [Arco 1 — A Chegada do Caos](historias/cronicas-da-baluarte/01-a-chegada-do-caos.md) |
-| Escolher um arco ou continuar de onde parei | [Biblioteca Baluarte](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/) |
-| Consultar as equipes e a nave | [Equipes da Baluarte](historias/equipes-da-baluarte/) |
-| Ver relações entre personagens, lugares e organizações | [Diagramas da fanfic](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/atlas) — contém spoilers e pontos em revisão |
-| Explorar veículos, equipamentos e setores da Infinity | [Arsenal](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/arsenal) |
+| Ler desde o início | [Arco 1 — A Chegada do Caos](historias/cronicas-da-baluarte/01-a-chegada-do-caos.md) |
+| Continuar pelo navegador | [Biblioteca Baluarte](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/) |
+| Entender a ordem dos arcos | [Guia de leitura](docs/GUIA-DE-LEITURA.md) |
+| Conhecer equipes e a Infinity | [Equipes da Baluarte](historias/equipes-da-baluarte/) |
+| Explorar lugares e relações, com spoilers | [Atlas e diagramas](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/atlas) |
+| Ver veículos e equipamentos | [Arsenal](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/arsenal) |
+| Conferir os textos publicados | [Integridade da biblioteca](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/integridade) |
 
-**Ordem recomendada:** leia os arcos de 1 a 26. Cada arquivo em [`historias/cronicas-da-baluarte/`](historias/cronicas-da-baluarte/) corresponde a um arco. O [arco 26 — O Outro Lado](historias/cronicas-da-baluarte/26-o-outro-lado.md) começa depois dos acontecimentos dos anteriores; entrar direto nele revela alianças e eventos importantes.
+A leitura principal segue os arquivos numerados em [`historias/cronicas-da-baluarte/`](historias/cronicas-da-baluarte/). O [arco 26 — O Outro Lado](historias/cronicas-da-baluarte/26-o-outro-lado.md) revela acontecimentos anteriores; comece por ele apenas se aceitar spoilers. A obra está em desenvolvimento e revisão. A biblioteca calcula capítulos, palavras e integridade a partir dos arquivos publicados, evitando uma contagem fixa aqui.
 
-## Leia do seu jeito
+## O que há na biblioteca
 
-- **No navegador:** a [Biblioteca Baluarte](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/) oferece busca, sumário por arco, ajustes de fonte e tema, marcação de capítulos lidos e opção de baixar histórias para leitura offline.
-- **No celular:** a página [App](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/app) explica como instalar o site como PWA. Também há um [APK para Android](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/releases/latest/download/biblioteca-baluarte.apk). Os textos do APK recebem atualizações da biblioteca; uma nova instalação só é necessária quando o próprio aplicativo muda.
-- **Em Markdown:** os arcos estão em [`historias/cronicas-da-baluarte/`](historias/cronicas-da-baluarte/). O arquivo reunido fica em [`originais/`](originais/).
-
-## O que há neste repositório
-
-| Pasta | Conteúdo |
+| Coleção | Conteúdo |
 | --- | --- |
-| [`historias/cronicas-da-baluarte/`](historias/cronicas-da-baluarte/) | Os 26 arcos da história principal, em arquivos separados. |
-| [`historias/equipes-da-baluarte/`](historias/equipes-da-baluarte/) | Nave, equipes e material de consulta do elenco. |
-| [`historias/roteiro/`](historias/roteiro/) e [`docs/`](docs/) | Ideias, planejamento, revisão e notas de continuidade. Podem conter spoilers e propostas ainda não incorporadas à narrativa. |
-| [`originais/`](originais/) | Textos reunidos usados para conferir a integridade das partes. |
-| [`site/`](site/) e [`android/`](android/) | Código da biblioteca de leitura e do aplicativo Android. |
-| [`ferramentas/`](ferramentas/) | Separação, verificação, estatísticas e preparação dos conteúdos. |
+| [Crônicas da Baluarte](historias/cronicas-da-baluarte/) | História principal, separada por arcos. |
+| [Equipes da Baluarte](historias/equipes-da-baluarte/) | Nave, organização, elenco e material de consulta. |
+| [Roteiro](historias/roteiro/) | Planejamento e ideias que podem não ter entrado na narrativa. |
+| [GTA — A Caveira em Los Santos](historias/gta-a-caveira-em-los-santos/) | Fanfic de continuidade independente, disponível na mesma biblioteca. |
 
-O repositório também guarda [uma fanfic de GTA com continuidade própria](historias/gta-a-caveira-em-los-santos/). Ela aparece na biblioteca, mas não faz parte do crossover da Baluarte.
+O crossover integra elementos de *Pacific Rim*, *DOOM*, *Transformers*, *Halo*, *The Beginning After the End*, *God of War*, *Devil May Cry*, *Solo Leveling*, *Warhammer 40,000*, *High School DxD* e outras obras conforme os capítulos. A Baluarte é o núcleo autoral que liga esses encontros. [Veja o catálogo editorial de universos e referências](docs/UNIVERSOS.md); uma inspiração visual não equivale à participação de uma franquia na história.
 
-### Para desenvolver o site
+## Ler no celular
 
-Com **Node.js 22+** instalado:
+- **Site e PWA:** a [Biblioteca](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/) oferece busca, sumário, ajustes de leitura e download de histórias para uso offline. A [página App](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/app) explica a instalação do site.
+- **Android:** há um [APK publicado nas Releases](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/releases/latest/download/biblioteca-baluarte.apk). O aplicativo abre a biblioteca e consulta conteúdo atualizado; mudanças no aplicativo exigem um novo APK. [Entenda as diferenças e a atualização](docs/APLICATIVOS.md).
+- **Markdown:** os arcos estão em [`historias/`](historias/), e os textos reunidos ficam em [`originais/`](originais/).
+
+## Para quem desenvolve ou revisa
+
+O site fica em [`site/`](site/), o aplicativo Android em [`android/`](android/) e as ferramentas de separação e estatísticas em [`ferramentas/`](ferramentas/). Com **Node.js 22+** instalado:
 
 ```bash
 cd site
@@ -57,12 +65,10 @@ npm ci
 npm run dev
 ```
 
-`npm run preparar` atualiza o catálogo e os dados a partir dos textos. `npm test` executa as verificações do site; `npm run build` gera a versão de publicação. Para a verificação completa das partes e dos originais, use [`build.sh`](build.sh), que também requer Rust e as ferramentas de C++/Assembly. O plano de cortes está em [`historias/plano.json`](historias/plano.json).
+`npm run preparar` reconstrói catálogo, partes e dados do leitor. `npm test` executa as verificações do site; `npm run build` gera a versão de publicação. Para conferir partes e originais byte a byte e por SHA-256, exportar imagens, gerar estatísticas e compilar o site, use [`build.sh`](build.sh), que também requer Rust e as ferramentas de C++/Assembly. O plano de cortes está em [`historias/plano.json`](historias/plano.json).
 
-## Estado da obra
+[Guia de desenvolvimento e integridade](docs/DESENVOLVIMENTO.md) · [Aplicativos e plataformas](docs/APLICATIVOS.md) · [Créditos](docs/CREDITOS.md)
 
-A fanfic segue em desenvolvimento e revisão. Há **26 arcos** no repositório; o arco 26 contém **90 capítulos**. Cenas, continuidade e material de apoio podem receber ajustes. As notas de planejamento registram possibilidades e dúvidas, enquanto os capítulos contam o que efetivamente acontece na história.
+## Direitos e autoria
 
-## Direitos
-
-*Crônicas da Baluarte* é uma obra de fã, sem vínculo oficial com as franquias usadas no crossover. Personagens e universos de terceiros pertencem aos respectivos titulares. A Baluarte e os elementos originais deste projeto são criação do autor da fanfic.
+*Crônicas da Baluarte* é uma obra de fã não oficial. As franquias e personagens de terceiros pertencem a seus respectivos titulares. A Baluarte e seus elementos originais são criação do autor da fanfic. Esta capa foi criada para o repositório com formas vetoriais originais; [créditos e uso de imagens](docs/CREDITOS.md).
