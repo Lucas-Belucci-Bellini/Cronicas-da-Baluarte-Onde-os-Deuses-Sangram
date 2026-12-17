@@ -9,6 +9,7 @@ Estes arquivos são **capítulos em revisão**, ainda fora do arco publicado. A 
 | 102 | Rascunho escrito: observação estável do vale, escala dos titãs, limites da missão e transição para a vida anterior do Slayer. |
 | 103 | Vida do fuzileiro e transferência para Marte: adaptação com a ordem contra civis e Daisy; entrada ajustada para seguir o 102. |
 | 104–105 | Phobos, passagem e Deimos: novos rascunhos narrativos. |
-| 106–131 | A escrever e conferir com os jogos e com a chegada à PPDC no arco 1. |
+| 106 | Rascunho escrito: retorno à Terra invadida, Daisy, abertura do espaçoporto para a evacuação e decisão de continuar combatendo. Conferir ritmo e transição para *DOOM 64*. |
+| 107–131 | A escrever e conferir com os jogos e com a chegada à PPDC no arco 1. |
 
 Não reunir estes arquivos automaticamente com a história principal. Quando todos os capítulos estiverem prontos, deslocar a corrida e a manhã seguinte atualmente numeradas 90–91 para 132–133, reconstruir o original reunido e verificar a biblioteca. A identidade **Atlan modificado = DEUS IRAE** é decisão confirmada pelo autor para esta continuidade, não um fato a atribuir aos jogos.
