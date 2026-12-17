@@ -198631,670 +198631,163 @@ Ele veio atrás dela e leu os papéis. Disse que amanhã escolheriam o que preci
 
 ## Capítulo 78 — A lista que não terminava
 
-### O inventário
+### Três pranchetas e uma caixa surpresa
 
-No oitavo dia, Price mandou contar tudo que ainda estava guardado: comida, equipamento, cabos, tendas, combustível, ferramentas e caixas que Deadpool insistia serem “surpresas”. A lista ocupou três pranchetas.
+Price encontrou o quadro de pedidos no oitavo dia com mais folhas do que deixara na noite anterior. A cozinha pedia mesas que suportassem panelas maiores. A oficina precisava identificar melhor os veículos autorizados. Os soldados residentes queriam uma entrada livre para voltar dos turnos sem atravessar a fila do circuito. Entre os pedidos, Wade anexara uma folha que dizia apenas “surpresa, talvez confete”.
 
 **Price:**
 
-— Por que há uma caixa escrita “talvez confete”?
+— Não existe categoria “talvez” num inventário.
 
 **Deadpool:**
 
-— Porque ainda estou decidindo.
+— É por isso que a surpresa continua viva.
 
 **Slayer:**
 
-— Decide agora.
+— Abre a caixa.
 
-**Deadpool:**
+Dentro havia pequenos papéis coloridos, um troféu de cozinha e uma placa com o nome “Grande Corrida do Churrasco”. Wade tinha imaginado que nove mesas de comida poderiam competir pelo voto do bairro. Não avisara a nenhuma delas. A cozinheira da ALFA pegou a placa, leu e perguntou por que a comida precisava correr. Wade explicou que a corrida seria simbólica. Ela respondeu que sua equipe acabara de passar a manhã contando pratos e que um símbolo não os lavaria.
 
-— Confete biodegradável.
+Kratos chegou à porta da cozinha procurando um lugar tranquilo para comer. Wade viu a oportunidade e anunciou que ele seria juiz da disputa. Kratos continuou andando. A cozinheira não o chamou de volta para julgar; perguntou se queria ajudar a cortar uma peça grande demais para as facas pequenas. Ele aceitou. Wade escreveu no papelão “juiz recusou, cozinheiro em observação”.
 
-**Sona:**
-
-— Desde que não seja lançado perto dos portais.
-
-### O evento cresce
-
-Mais convidados chegaram: equipes da Baluarte, aliados de outros mundos, famílias e amigos. A capacidade da praça estava próxima do limite. A administração suspendeu novos convites até todos os setores serem reavaliados.
+Rias recebeu o inventário real. Havia comida suficiente para os turnos previstos, mas a transmissão do placar no sexto dia trouxera visitantes extras. Nem todos tinham reservado refeição. Algumas famílias viriam buscar soldados no fim do expediente; outras decidiriam ficar depois de ver os carros. O problema não era fome imediata. Era a diferença entre servir quem contara com aquela mesa e prometer pratos a quem aparecesse por causa de uma piada.
 
 **Rias:**
 
-— Ainda cabe mais gente?
-
-**Shockwave:**
-
-— Não sem reduzir as áreas de circulação.
-
-**Slayer:**
-
-— Então não cabe.
-
-Deadpool olhou para a lista de convidados e cancelou os convites não confirmados. Fez isso resmungando, mas fez.
-
-### A visita de Kratos
-
-Kratos passou a tarde ajudando a equipe a mover bancadas. Quando alguém pediu para ele posar ao lado de uma churrasqueira, recusou. A Asia perguntou se ele queria comer; ele aceitou e sentou-se à mesa comunitária.
-
-**Asia:**
-
-— Está gostando do evento?
-
-**Kratos:**
-
-— Está organizado.
-
-**Asia:**
-
-— Isso é um elogio?
-
-**Kratos:**
-
-— É.
-
-Ela riu. Kratos não sorriu, mas ficou mais um pouco.
-
-
-
-### O banquete das nove mesas
-
-No oitavo dia, cada setor preparou uma mesa com comida ou uma história de sua equipe. Havia pratos da Terra, receitas do Submundo, frutas da Terra Oca e sobremesas que o laboratório insistiu em identificar antes de servir. Deadpool montou uma “mesa surpresa”, mas a Asia conferiu os ingredientes e colocou etiquetas antes que alguém provasse.
-
-**Asia:**
-
-— Todo mundo precisa saber o que está comendo.
-
-**Deadpool:**
-
-— A surpresa agora é saber que está tudo identificado.
-
-### A mesa de Kratos
-
-Kratos ficou responsável por uma grelha. Não gostava de cozinhar para tanta gente, mas aceitou quando Asia se ofereceu para ajudá-lo. Ele cortava as porções; ela servia. A fila andava rápido, e ninguém precisava pedir duas vezes.
-
-**Asia:**
-
-— O senhor está sorrindo.
-
-**Kratos:**
-
-— Não estou.
-
-**Asia:**
-
-— Está um pouco.
-
-Ele voltou ao trabalho sem responder. O Slayer apareceu e pegou um prato.
-
-**Slayer:**
-
-— Está bom.
-
-**Kratos:**
-
-— Eu sei.
-
-### Histórias de mesa
-
-Cada grupo contou uma memória curta. O Soap falou de um jantar improvisado depois de uma missão. A mecânica contou como aprendeu a consertar motores com a mãe. Sona relatou que guardava uma lista de coisas que queria fazer fora das obrigações políticas. Issei perguntou se ela tinha começado. Ela respondeu que sim, e que o primeiro item era uma tarde sem reuniões.
-
-**Sona:**
-
-— Hoje já conta.
-
-Rias brindou com um copo de suco. O Slayer sentou e ouviu todas as histórias, até as que se alongaram. Quando chegou sua vez, falou da primeira equipe que confiou nele sem exigir que explicasse tudo.
-
-**Slayer:**
-
-— Eu demorei para entender que confiança também é deixar os outros escolherem por si mesmos.
-
-Price não desviou o olhar. O silêncio breve depois da fala não era pesado; era o tipo de silêncio que dava espaço para as palavras ficarem.
-
-
-
-
-### Nove mesas, nove histórias
-
-No oitavo dia, cada setor montou uma mesa de comida ou de lembranças. Havia receitas da Terra, pratos do Submundo, frutas da Terra Oca e sobremesas que Shockwave identificou uma por uma antes de permitir que fossem servidas. Deadpool montou uma mesa surpresa, mas Asia conferiu os ingredientes e colocou etiquetas.
-
-**Deadpool:**
-
-— A surpresa agora é saber o que tem dentro.
-
-**Asia:**
-
-— Assim as pessoas podem escolher.
-
-### A grelha de Kratos
-
-Kratos ficou encarregado de uma churrasqueira. Não gostava de cozinhar para tanta gente, mas aceitou quando Asia se ofereceu para ajudar. Ele cortava as porções; ela servia. A fila andava sem pressa. O Slayer chegou e pegou um prato.
-
-**Slayer:**
-
-— Está bom.
-
-**Kratos:**
-
-— Eu sei.
-
-**Asia:**
-
-— Vou considerar isso um elogio ao cozinheiro.
-
-Kratos não contestou. Depois, sentou ao lado dela e comeu com os convidados.
-
-### Receitas e lembranças
-
-Soap contou sobre um jantar improvisado depois de uma missão. A mecânica falou de como aprendeu a consertar motores com a mãe. Sona revelou uma lista de coisas que queria fazer fora das obrigações políticas; a primeira era passar uma tarde sem reuniões.
-
-**Sona:**
-
-— Hoje já conta.
-
-Rias ergueu o copo. Issei perguntou ao Slayer se ele tinha uma lista parecida.
-
-**Slayer:**
-
-— Nunca fiz uma.
-
-**Issei:**
-
-— Quer começar?
-
-O Slayer olhou para a mesa, para os colegas e para os moradores conversando sem precisar dele.
-
-**Slayer:**
-
-— Talvez.
-
-### O pedido de Price
-
-Depois da rodada de histórias, Price pediu ao Slayer que o ajudasse a levar pratos para a cozinha. Não era uma desculpa para uma conversa grave. A pia estava cheia e Soap precisava de espaço para servir quem acabara de chegar.
+— Se abrirmos mais mesas, quem cozinha e quem limpa?
 
 **Price:**
 
-— A equipe ouviu o que você disse. Não precisa repetir para provar nada.
+— Quem quiser oferecer, com turno e descanso escolhidos. Nada de tirar gente da própria folga porque o cartaz ficou bonito.
 
-**Slayer:**
+O Slayer pediu que os soldados moradores fossem ouvidos antes de ocupar outras ruas. A praça podia receber uma mesa extra; o corredor da clínica, não. A representante local sugeriu o pátio onde os mecânicos costumavam almoçar. A oficina concordou se a área fosse devolvida depois da última refeição. Wade ajudou a levar bancos e não chamou aquilo de classificação.
 
-— Eu sei. Ainda acho que devia ter dito antes.
+### A grelha que chegou de carro
 
-**Price:**
+A soldada da BRAVO trouxe o veículo de porta colorida para transportar uma grelha dobrável do depósito. O carro tinha trabalhado a semana inteira e continuava com a placa de “veterano” guardada no painel. Dante vinha atrás com o vermelho, agora equipado com o suporte de carga aprovado na manhã anterior. A peça levava mesas desmontadas; ele precisara esperar a inspeção antes de usá-la. Ao estacionar, declarou que finalmente ganhara a discussão com a BRAVO: seu carro podia transportar coisas também.
 
-— Então diz outra coisa quando fizer sentido. Hoje segura essa bandeja.
+**Soldada da BRAVO:**
 
-Deadpool veio atrás com uma pilha exagerada de copos; Koneko retirou metade antes que caíssem. No caminho de volta, o Slayer escolheu uma mesa diferente daquela em que começara a noite. Conversou com a mecânica sobre a mãe dela e ouviu o fim da história sem procurar uma frase para encerrar.
-
-### A churrascada dos setores
-
-No oitavo dia, cada setor montou uma churrasqueira ou uma mesa de pratos. O cheiro de carne se misturou ao de pão, queijo, legumes e sobremesas. Havia filas separadas para as grelhas e mapas indicando onde encontrar cada comida. Deadpool circulava com uma bandeja como se fosse um repórter de gastronomia.
-
-**Deadpool:**
-
-— Setor 3: costela. Setor 5: espetinho. Setor 8: sobremesa. Setor 9: eu não sei, mas tem um portal para buscar mais.
-
-**Price:**
-
-— O portal não é serviço de entrega.
-
-**Deadpool:**
-
-— Ainda.
-
-### Corrida antes do jantar
-
-A última bateria da tarde colocou equipes mistas: piloto, mecânico e navegador de setores diferentes. Cada carro completava voltas e parava nos pontos de sinalização. O objetivo era coordenação, e não velocidade pura. Issei ficou na equipe com Sairaorg e a mecânica da CHARLIE.
-
-**Sairaorg:**
-
-— Você navega.
-
-**Issei:**
-
-— Eu?
-
-**Mecânica:**
-
-— Você conhece o percurso. Avise a curva e o semáforo.
-
-Issei deu as instruções no rádio. A equipe terminou em segundo lugar, mas foi a única que parou exatamente na área marcada para trocar o navegador. A mecânica chamou isso de vitória técnica.
-
-### Kratos ensina a grelha
-
-Kratos cuidou da grelha principal. Asia servia e organizava as porções. Quando a fila ficou grande, o Slayer assumiu uma tábua e ajudou a cortar. Kratos olhou para ele.
-
-**Kratos:**
-
-— Segure firme.
-
-**Slayer:**
-
-— Eu sei.
-
-**Kratos:**
-
-— Então corte.
-
-Os dois trabalharam em silêncio por alguns minutos. Depois Soap chegou com mais pão e contou uma história longa sobre a primeira vez em que queimou um jantar. Kratos disse que a carne dele estava melhor. Soap aceitou como elogio.
-
-### A noite no pátio
-
-Depois das corridas, as equipes sentaram juntas. Música, comida e provocações se misturaram. Deadpool foi eleito “pior fiscal de filas” e recebeu um troféu em forma de cone. Ele aceitou com orgulho.
-
-
-
-
-### A baderna das mesas
-
-No oitavo dia, os nove setores abriram mesas de churrasco e comida. A fila principal se dividiu em três, mas os visitantes começaram a trocar pratos e receitas. Em pouco tempo, a área virou uma feira barulhenta: alguém explicava o tempero do Submundo, outro defendia o pão da Terra e Deadpool tentava convencer todos de que molho apimentado era um grupo alimentar.
-
-**Asia:**
-
-— As etiquetas precisam ficar visíveis.
-
-**Deadpool:**
-
-— Até no molho?
-
-**Asia:**
-
-— Principalmente no molho.
-
-### O desafio do churrasco
-
-Soap propôs uma competição de acompanhamentos. Não era para comer rápido: cada equipe prepararia um prato e os moradores votariam no sabor. Kratos ficou na grelha principal; Asia cuidou da mesa; Dante entrou com uma receita que descreveu como “carne com mais carne”.
-
-**Soap:**
-
-— Isso não é uma receita.
+— O meu já transportou a grelha. Você trouxe quatro pernas de mesa.
 
 **Dante:**
 
-— É uma filosofia.
-
-A mecânica da CHARLIE apresentou queijo coalho com ervas. Sona trouxe um prato do Submundo. Rias e Issei ajudaram a servir. A fila ficou tão grande que Price abriu uma quarta mesa.
-
-### O sabor de cada mundo
-
-Os visitantes provaram as receitas e votaram. Uma carne escura do Submundo ganhou a votação dos adultos; o queijo coalho ganhou das crianças. Deadpool tentou votar duas vezes e foi flagrado pela Koneko.
-
-**Koneko:**
-
-— Uma ficha por pessoa.
+— As pernas são essenciais.
 
 **Deadpool:**
 
-— Eu tenho duas personalidades.
+— Pontuação provisória: BRAVO vence por cheiro, Dante vence por geometria.
 
-**Koneko:**
+A cozinheira da ALFA lembrou que a grelha ainda estava apagada. Wade apagou “cheiro”. Os dois veículos não entraram na pista para provar nada. Tinham levado equipamentos de um setor a outro e precisavam sair do caminho antes de a praça encher. Dante ofereceu ajuda para montar a mesa. A soldada aceitou, contanto que ele não transformasse cada parafuso em uma revanche.
 
-— Uma ficha.
+Kratos passou com a peça de carne e pediu um lugar onde a fumaça não fosse à janela de quem morava no setor. A representante indicou a frente do pátio, de onde o ar seguia para a praça. O Slayer ajudou a mover a grelha antes de acendê-la. Wade perguntou se aquele era o início oficial do desafio. Kratos respondeu que era o início do trabalho de alimentar pessoas. Não acrescentou nada, e a resposta perdeu a aparência de sermão quando ele pediu a Wade que trouxesse água para os cozinheiros.
 
-O Slayer provou cada prato e deu sua opinião sem transformar a escolha em ordem. Quando chegou ao prato de Soap, disse que precisava de mais sal. Soap aceitou o conselho e preparou uma segunda versão.
+A placa “Grande Corrida do Churrasco” ficou encostada atrás das mesas. Uma criança perguntou se os cozinheiros não queriam competir. A soldada da ALFA respondeu que podia haver brincadeira depois que todos estivessem servidos. A criança ofereceu uma ideia melhor para o prêmio: a equipe que terminasse primeiro ajudaria a lavar os pratos da outra. Wade disse que essa competição tinha a pior recompensa já inventada. A cozinheira respondeu que, por isso mesmo, era justa.
 
-### Corrida entre refeições
+### A churrasqueira que perdeu para uma porta
 
-No meio do almoço, começou uma bateria curta. As telas da praça transmitiram a corrida para quem estava na fila. A cada passagem dos carros, as pessoas levantavam os pratos para não derrubar a comida. Deadpool narrava, mas Soap assumiu o microfone por um minuto para explicar por que os veículos desaceleravam na curva.
+A Infinity enviou uma segunda grelha no começo da tarde. Era dobrável no catálogo e grande demais na prática. Dois soldados da TANGO a trouxeram até o portal, onde descobriram que o módulo passava pela abertura, mas não fazia a curva entre o galpão e a praça sem ocupar a passagem inteira. Um dos soldados sugeriu desmontá-la. O outro tinha certeza de que podia girá-la. Optimus observou o trajeto e perguntou onde pretendiam montá-la depois. Ninguém soube responder sem apontar para uma mesa já ocupada.
 
-**Soap:**
-
-— Eles não estão perdendo tempo. Estão escolhendo a linha.
-
-**Slayer:**
-
-— Boa explicação.
-
-**Soap:**
-
-— Obrigado. Posso voltar à grelha?
-
-**Slayer:**
-
-— Pode.
-
-O público aplaudiu quando a corrida terminou e voltou à mesa. A baderna tinha chegado ao ponto em que ninguém precisava escolher entre assistir e comer: o evento fazia os dois acontecerem juntos.
-
-### Kratos serve a última mesa
-
-Kratos serviu até o fim da tarde. Asia sentou com ele depois que a fila diminuiu. O Slayer chegou e ajudou a limpar a grelha.
-
-**Kratos:**
-
-— Você não precisa fazer isso.
-
-**Slayer:**
-
-— Eu sei.
-
-**Kratos:**
-
-— Então por quê?
-
-**Slayer:**
-
-— A equipe ainda está trabalhando.
-
-Kratos entregou a ele uma escova. Não houve mais conversa. Os dois terminaram a limpeza juntos. Deadpool apareceu com uma medalha de papel para o “campeão da grelha”, e Kratos deixou Asia colocá-la na mesa, não nele.
-
-
-
-
-### A fila atravessa a praça
-
-A manhã do oitavo dia começou com filas em todos os setores. O cheiro das churrasqueiras atraiu visitantes do portal, moradores e equipes que tinham passado a noite na oficina. A equipe de cozinha separou pratos por estação e colocou placas com ingredientes. Mesmo assim, a fila da carne dobrou a esquina.
-
-**Soap:**
-
-— Precisamos de mais uma grelha.
-
-**Price:**
-
-— Temos espaço?
-
-**Mecânica:**
-
-— No pátio lateral, se afastarmos a exposição dos carros.
-
-**Slayer:**
-
-— Faz isso. Mantém a passagem da clínica livre.
-
-Os moradores ajudaram a carregar mesas. A fila foi dividida por pratos, e a praça voltou a fluir. Deadpool passou a anunciar os menus como se fossem atrações de corrida.
-
-### A corrida acompanha o almoço
-
-A bateria do meio-dia foi transmitida nos telões. Na reta, os convidados gritavam; na churrasqueira, os cozinheiros viravam a carne sem perder o ritmo. Soap alternava entre o microfone e a grelha.
+Wade se ofereceu para anunciar “a maior churrasqueira já vista em Kuoh”. A cozinheira da ALFA quis saber quantas pessoas a operariam e quantas horas levaria para esfriar. O manual tinha números. A equipe do turno não tinha pessoal para cumprir todos. Kratos, que ainda ajudava na grelha comum, pediu que trouxessem apenas a parte menor do módulo, se fosse útil. Descobriram que não era: a cozinha já tinha fogo suficiente; o gargalo eram pratos, sombra e braços para carregar comida.
 
 **Deadpool:**
 
-— O carro da KILO abre por dentro!
+— Investimos num monumento culinário e perdemos para um banco de praça?
 
-**Soap:**
+**Cozinheira:**
 
-— A linguiça da DELTA está pronta!
+— Perdemos para a curva do galpão. O banco é nosso aliado.
 
-Os dois anúncios saíram juntos. A praça respondeu aos dois. O Slayer passou com pratos para a equipe de manutenção, e Issei ofereceu-se para ajudar.
+O Slayer pediu que devolvessem o módulo à Infinity antes que alguém o instalasse por orgulho. Os soldados da TANGO aceitaram, embora um deles confessasse que tinha passado a manhã imaginando a fotografia. Tony propôs projetar a churrasqueira em tamanho real sobre a parede, só para que vissem como ficaria. A cozinheira permitiu dez segundos. A projeção cobriu a saída da cozinha. Todos riram, e Tony desligou antes que a sombra confundisse os visitantes.
 
-**Slayer:**
+Em vez da máquina, a Infinity mandou bandejas, recipientes e uma cobertura leve. O carro da BRAVO trouxe as peças pequenas até a praça. Optimus ajudou a orientar a entrega sem bloquear o acesso dos moradores. Wade desenhou a grande grelha rejeitada no papelão e escreveu abaixo: “perdeu para uma esquina”. O desenho virou uma das lembranças preferidas dos soldados, justamente porque ninguém precisou limpar a máquina no fim da noite.
 
-— Leva estes para o box. Depois volta para comer.
+### Nove mesas, nenhuma chefia única
 
-Issei entregou as porções aos mecânicos, ouviu duas explicações sobre pneus e voltou com ainda mais perguntas.
+A comida veio de vários mundos, mas não de uma lista fechada de atrações. Uma equipe da Terra Oca trouxe uma receita que podia ser servida fria. Uma curandeira do Submundo apareceu com um tempero que precisava ficar longe de um prato destinado a visitantes sensíveis a ele. Soldados da Baluarte cuidaram das carnes e de opções sem carne; familiares que visitavam os alojamentos ofereceram pães, frutas e sobremesas. Ninguém foi obrigado a cozinhar para pertencer à festa.
 
-### O troféu da grelha
+Sona fez etiquetas claras para os ingredientes. Rias percorreu as mesas com Asia e descobriu que uma palavra traduzida do Submundo parecia indicar pimenta, mas designava outra especiaria. A curandeira corrigiu a placa. Issei tentou repetir o nome e recebeu outra lição de pronúncia. Wade escreveu a palavra errada no papelão como se fosse o nome de um chef lendário. A curandeira o fez apagar antes que alguém confundisse a piada com informação sobre o prato.
 
-A competição de comida terminou com votação dos moradores. A equipe de Kratos e Asia ficou em primeiro; Soap ganhou o prêmio de apresentação; Dante recebeu o prêmio de “ideia mais confusa”, por seu prato de carne com carne. Deadpool tentou concorrer em todas as categorias.
-
-**Sona:**
-
-— Você não preparou nenhum prato.
-
-**Deadpool:**
-
-— Eu trouxe energia.
-
-**Koneko:**
-
-— Energia não é comida.
-
-Kratos aceitou o troféu sem fazer discurso. Asia agradeceu por ele. O Slayer pegou um pedaço da grelha e confirmou que estava bom.
-
-**Kratos:**
-
-— Você já disse isso.
-
-**Slayer:**
-
-— Ainda é verdade.
-
-### O que Issei aprende
-
-No fim da tarde, Issei ajudou a levar caixas de bebidas sem álcool até as mesas. Um visitante agradeceu e perguntou se ele trabalhava na Baluarte. Issei respondeu que era amigo dos vizinhos. O Slayer ouviu de longe e sorriu sem dizer nada.
+No meio do almoço, dois soldados residentes perceberam que as mesas extras fechavam a passagem usada para levar roupas à lavanderia comum. Não era emergência, mas era a rota deles. A representante local pediu a Dante que movesse o vermelho, estacionado perto da esquina, e aos visitantes que levantassem os bancos por um minuto. Dante obedeceu sem transformar o pedido em um duelo. A fila abriu, o carrinho passou, e os bancos voltaram numa posição melhor.
 
 **Rias:**
 
-— Ele está se sentindo em casa.
+— Um mapa dos nove setores parecia suficiente no papel.
 
 **Slayer:**
 
-— Ele está em casa.
+— No papel ninguém leva roupa, pratos e uma grelha pela mesma rua.
 
-Rias olhou para o mapa dos setores. A casa dela ficava logo ali, do outro lado da rua.
+Ele não estava irritado com a mesa; ajudou a mover a última. Rias observou que a organização mais bem equipada que conhecia continuava precisando perguntar ao vizinho por onde ele passava para lavar a roupa. O Slayer respondeu que equipamentos eram bons para carregar, registrar e proteger; ainda não tinham aprendido a morar no lugar de ninguém.
 
-### A última mesa
+### Kratos encontra a mesa errada
 
-Quando a fila diminuiu, Asia e Kratos sentaram no fim da mesa. O salão ainda estava barulhento; os carros voltariam à pista depois do intervalo. Kratos serviu água para Asia e ficou escutando-a falar sobre a recepção do Submundo.
+Quando a cozinha finalmente liberou as pessoas de folga, Kratos procurou a mesa sombreada do quarto dia. Estava ocupada por uma avó, duas crianças e um soldado da Baluarte que tentava explicar por que seu turno começara tarde. A avó o convidou a sentar. Kratos disse que pretendia comer em silêncio. Ela respondeu que todos naquela mesa pretendiam a mesma coisa, até Wade encontrá-los. Ele sentou.
 
-Deadpool aproximou-se para pedir uma entrevista. Kratos apontou para a fila de pratos.
+A criança do desenho da porta tinha feito outro. Desta vez, uma grelha com rodas gigantes corria contra um carro pequeno. Kratos perguntou quem ganhava. A criança disse que a grelha, porque o carro parava para comer. Ele levou um momento para entender a lógica, depois aceitou. A avó perguntou se a receita que ele ajudara a preparar era de sua terra. Ele disse que lembrava algumas técnicas de lá, mas a mistura fora feita pela equipe daquela cozinha. Não queria receber crédito por uma mesa que muitas mãos sustentavam.
 
-**Kratos:**
+Deadpool apareceu com o troféu de cozinha. A avó apontou para a grelha no desenho e disse que Wade podia premiá-la, desde que não trouxesse o microfone à mesa. Ele deixou a peça no banco e perguntou a Kratos se podia registrar “cozinheiro em observação” como categoria permanente. Kratos respondeu que, se registrasse, também teria de escrever o nome de quem lavara cada panela. Wade olhou para a montanha de pratos e desistiu de um título que exigiria uma lista maior que a de Price.
 
-— Ajude a limpar.
+O Slayer encontrou Rias perto da mesa. Ela perguntou se ele também procurava silêncio. Respondeu que procurava o soldado que receberia a entrega da cozinha no turno da noite. O homem estava ali, terminando o prato antes de voltar ao trabalho. O comandante esperou. Rias percebeu que, meses antes, talvez interpretasse a espera como vigilância. Agora via alguém que queria dar a uma pessoa dez minutos para comer.
 
-**Deadpool:**
+### A disputa que enfim aconteceu
 
-— Isso vai para a entrevista?
+Wade ainda queria usar o troféu da caixa. A cozinheira da ALFA propôs uma disputa que não atrapalhasse as filas: cada mesa escreveria a história de uma receita, sem revelar quem a preparara. Os visitantes escolheriam aquela que mais gostariam de levar para casa. O prêmio seria contar a história ao lado da grelha, sem tocar no trabalho de quem ainda servia. Deadpool aceitou porque podia ler os textos com vozes dramáticas. Kratos aceitou participar só depois que a cozinheira confirmou que ninguém julgaria seu prato como se tivesse sido feito sozinho.
 
-**Kratos:**
+A primeira história vinha da Terra Oca e falava de uma viagem interrompida por chuva, em que um alimento simples foi dividido entre desconhecidos. A segunda era de uma soldada da Baluarte que aprendera a cozinhar com o pai por telefone durante um turno distante. A terceira descrevia uma sobremesa do Submundo que Grayfia associava a uma visita de infância. Dante tentou escrever a quarta como se fosse um duelo entre duas panelas. Wade leu com entusiasmo, mas a criança do banco azul perguntou quem tinha comido no fim. Dante percebeu que esquecera de incluir pessoas na própria história. Acrescentou uma mesa, quatro cadeiras e um pai que chegara atrasado.
 
-— Não.
+Os votos não foram contados por mundo. Uma visitante colocou dois cartões na mesma caixa porque gostara de ambas as lembranças. Sona sugeriu que escolhesse uma; a cozinheira disse que a disputa já tinha cumprido o propósito. A mesa passou a conversar sobre receitas que cada um sabia fazer e sobre quem lhes ensinara. Wade declarou empate geral, erguendo o troféu sem entregá-lo a ninguém. Kratos pediu que o deixasse na cozinha para servir de peso aos papéis que o vento tentava levar. O prêmio mais ambicioso do dia acabou segurando histórias escritas à mão.
 
-Deadpool pegou os pratos.
+Rias ouviu o pai da soldada reconhecer a receita no texto antes que a filha lhe contasse que era dela. Não havia Jaeger, portal ou carro na lembrança. Ainda assim, ele tinha atravessado a praça para ouvi-la e ficaria para lavar pratos. Wade viu e não inventou pontos. Pela primeira vez, a ausência de placar pareceu parte da brincadeira.
 
+### O cheiro chega onde a música não chega
 
+Ao longo do dia, o isolamento dimensional manteve a música da festa distante das ruas externas. Não segurou o cheiro das grelhas. Uma comerciante que vendia pão fora dos vinte e sete quarteirões apareceu no portão querendo saber por que seus clientes tinham desaparecido antes do almoço e voltado perguntando por uma receita de outro mundo. Não pedia indenização nem convite; queria informação para decidir quanto pão faria no dia seguinte.
 
+Rias a levou até a cozinha. A cozinheira da ALFA não queria substituir o comércio do bairro externo. Comprara parte dos ingredientes ali na semana anterior e agora precisava de mais pão para quem chegaria tarde. A comerciante propôs entregar uma fornada se soubesse a hora e o acesso de carga. Price conferiu a rota com um soldado residente. O acordo foi simples, pago como compra comum, sem tornar a padaria parceira oficial de um evento que ninguém lhe perguntara se queria integrar.
 
-### A sobremesa muda de lugar
+**Comerciante:**
 
-Depois que a fila da carne foi dividida, a sobremesa virou o novo gargalo. A mesa ficava perto da saída do circuito e atraía crianças bem na hora em que os carros voltavam aos boxes. Sona fechou a passagem por alguns minutos enquanto a equipe movia as bandejas para a área de descanso.
-
-**Deadpool:**
-
-— Estamos reposicionando o prêmio principal do dia.
-
-**Soap:**
-
-— Se você anunciar isso no microfone, vão vir mais duzentas pessoas.
+— Vocês têm portais para tudo e estão comprando pão na minha rua.
 
 **Slayer:**
 
-— Então primeiro movemos a mesa. Depois avisamos quem está esperando.
+— Se o seu pão chega quente e você quer vender, não há motivo para procurar outro mundo.
 
-Uma moradora levou água aos voluntários. Issei ajudou a marcar a nova fila com fita no chão; Rias verificou se a rota até a clínica permanecia livre. Quando Deadpool finalmente anunciou a sobremesa, conseguiu mencionar o caminho certo antes do nome do bolo.
+Wade perguntou se poderia anunciar a fornada como “pão interdimensional”. Ela disse que não. Era pão do bairro. Ele anotou o nome correto e ofereceu uma placa menor, sem pontos nem taça. A comerciante aceitou depois de conferir que indicava a própria loja, não a cozinha da Baluarte.
 
-### Corrida antes da sobremesa
+A conversa expôs outra consequência da festa. Alguns estabelecimentos externos tinham mais movimento; outros perdiam clientes nos horários em que o distrito oferecia comida. Sona pediu aos comerciantes interessados que registrassem observações, sem prometer resolver a economia de Kuoh numa noite. Sirzechs, ouvindo, comentou que alterar vinte e sete quarteirões tinha alcance muito além dos contratos de compra. Rias respondeu que o tamanho de uma festa também se media pelo que mudava nas ruas onde ela não acontecia.
 
-No meio do almoço, os carros voltaram à pista. Cada equipe precisava completar voltas e parar nos pontos de sinalização. A plateia acompanhava as telas enquanto segurava os pratos.
+A fornada chegou quando a cozinha preparava o jantar. Uma soldada da BRAVO ajudou a descarregar e voltou ao próprio turno. A comerciante observou os uniformes, os carros e uma grelha vinda de outro mundo. Depois reconheceu o próprio pão numa mesa e pareceu menos deslocada. Não precisava compreender toda a Baluarte para negociar com as pessoas que agora moravam perto dela.
 
-Issei e Sairaorg participaram como navegador e piloto. A mecânica da CHARLIE ficou no rádio. Issei chamou as curvas, Sairaorg manteve o carro na linha; o time terminou em segundo.
+### A fila muda de lugar
 
-**Issei:**
+À tarde, a mesa de sobremesas atraiu quem saía da pista. Dante tinha acabado uma volta no vermelho e trouxe o piloto do rosa para provar um doce da Terra Oca. Os dois começaram a discutir qual dos carros apareceria melhor numa fotografia diante do portal. Wade aproveitou para criar “prêmio de sobremesa mais fotogênica”, sem perguntar aos cozinheiros. A fila virou uma curva longa, fechando a saída de um carrinho de alimentos.
 
-— A gente foi mais rápido na última volta.
+A curandeira do Submundo tentou passar e foi impedida por pessoas que achavam que esperavam o mesmo doce. Explicou que precisava levar uma porção a alguém que saía pelo portal antes do fim do dia. Rias a acompanhou pela lateral. Sona pediu que a fila fosse dividida: quem queria fotografar pratos não precisava ocupar o mesmo caminho de quem queria comer. Wade pegou seu papelão e escreveu “foto” de um lado, “comida” do outro. Era uma solução simples para uma confusão que ele ajudara a criar.
 
-**Mecânica:**
+O soldado responsável pelo turno da noite apareceu para retirar as caixas prometidas. O Slayer o viu antes que começasse a chamar. A cozinha tinha separado comida para quem trabalharia até tarde. Dante ofereceu o suporte de carga do vermelho para levá-la; o soldado preferiu o carro da BRAVO, porque conhecia a rota e sabia onde descarregar. Dante protestou por meio segundo e ajudou a empilhar as caixas no veículo da rival. A soldada da BRAVO disse que as pernas de mesa do vermelho tinham sido úteis mais cedo. Ele aceitou o elogio como vitória parcial.
 
-— E mais limpo na primeira.
+### A última porção
 
-O Slayer assentiu para Issei. O público aplaudiu quando ele devolveu o carro ao box. Depois da corrida, todos voltaram à mesa.
+Quando as grelhas baixaram, ainda havia comida, mas nem tudo poderia ser guardado da mesma forma. A cozinheira da ALFA decidiu o que seguiria para os turnos de madrugada, o que seria dividido na praça e o que precisaria ser consumido antes de perder qualidade. Nenhuma caixa seria enviada a outro mundo só porque havia um portal aberto. A curandeira confirmou que seu grupo já tinha recebido a porção pedida e voltou para casa no horário combinado.
 
-### A mesa dos que chegaram tarde
-
-Quando as filas diminuíram, Asia e Kratos sentaram juntos. Deadpool pediu uma entrevista; Kratos apontou para a pilha de pratos.
-
-**Kratos:**
-
-— Ajude a limpar.
-
-**Deadpool:**
-
-— Isso vai para a entrevista?
-
-**Kratos:**
-
-— Não.
-
-Deadpool pegou os pratos. O Slayer ajudou também, e Price os viu trabalhando sem qualquer anúncio.
+Rias ajudou a contar pratos. Issei lavou parte deles com Saji; Deadpool lavou os que sobraram depois que a criança cobrou a própria regra. Kratos apagou a grelha e levou a última porção de pão à mesa onde a avó ainda conversava. Ela tinha comida suficiente. Pediu que entregasse a alguém que chegara tarde da oficina. Ele obedeceu e voltou sem cerimônia.
 
 **Price:**
 
-— Agora sim, o verdadeiro evento histórico.
+— Quantos prêmios houve afinal?
+
+**Deadpool:**
+
+— Um troféu de cozinha, nenhum campeão e uma quantidade vergonhosa de pratos.
 
 **Slayer:**
 
-— Lavar pratos?
+— Então registra os pratos. O troféu pode esperar.
 
-**Price:**
-
-— Todo mundo fazendo sua parte.
-
-
-### A receita que atravessou o portal
-
-Um visitante trouxe uma mistura de especiarias de seu mundo e perguntou se podia usá-la na churrasqueira. Soap conferiu os ingredientes com a equipe médica por causa de alergias; depois, os dois prepararam uma porção separada, com utensílios limpos.
-
-**Soap:**
-
-— Se ficar ruim, a culpa é do portal.
-
-**Visitante:**
-
-— Se ficar bom, a receita é minha.
-
-**Soap:**
-
-— Acordo justo.
-
-O cheiro atraiu gente das nove mesas. Kratos experimentou primeiro e aprovou com um aceno. Deadpool tentou adivinhar cada ingrediente e errou todos.
-
-**Deadpool:**
-
-— Tem canela?
-
-**Visitante:**
-
-— Não.
-
-**Deadpool:**
-
-— Pimenta doce?
-
-**Visitante:**
-
-— Também não.
-
-**Slayer:**
-
-— Para de adivinhar e come.
-
-A receita entrou no caderno do refeitório, com o nome do visitante e uma nota sobre os ingredientes que não podiam ser substituídos.
-
-### As mesas se misturam
-
-No início, os grupos sentaram com conhecidos. A equipe do Setor 3 ficou perto da churrasqueira; os visitantes do Submundo, junto à fonte; Issei e Rias, com os amigos. Sona sugeriu trocar cartões de perguntas leves entre as mesas: qual comida lembrava casa, qual música alguém ensinaria, qual ferramenta já tinha salvado um dia.
-
-**Issei:**
-
-— A minha ferramenta é uma espátula.
-
-**Rias:**
-
-— Isso é porque você cozinha?
-
-**Issei:**
-
-— Porque eu viro a carne antes de queimar.
-
-O Slayer respondeu que a ferramenta mais útil era o rádio. Uma moradora disse que era uma chave de fenda, porque sempre encontrava uma dobradiça solta. As mesas começaram a trocar histórias e pratos.
-
-### A limpeza compartilhada
-
-Quando a refeição terminou, a equipe não deixou a limpeza para um turno invisível. Os convidados levaram bandejas, os moradores separaram recicláveis e os soldados desmontaram as grelhas. Uma pessoa reclamou que a fila de lavagem era longa demais; a cozinha abriu uma segunda cuba.
-
-**Rias:**
-
-— Isso também faz parte do evento?
-
-**Slayer:**
-
-— Se sujou, sim.
-
-**Deadpool:**
-
-— Vou incluir no cartaz do ano que vem: “Venha pela carne, fique pela louça”.
-
-Price entregou a ele uma pilha de bandejas. Deadpool parou de escrever e começou a lavar.
-
-### A mesa de quem chegou depois
-
-Os visitantes que chegaram depois do almoço encontraram as mesas quase cheias. Os moradores abriram uma mesa extra no pátio, separada das grelhas. Cada pessoa trouxe algo pequeno: pão, fruta, uma bebida sem álcool ou um prato de seu mundo.
-
-**Issei:**
-
-— A gente não planejou uma décima mesa.
-
-**Moradora:**
-
-— A gente planejou espaço para mais gente.
-
-O Slayer ajudou a carregar os bancos. Rias convidou os visitantes a se apresentarem, mas ninguém foi obrigado a falar. Um homem ficou só ouvindo as histórias até se sentir confortável para participar.
-
-### O que a churrasqueira ensina
-
-Soap mostrou aos jovens como controlar o fogo sem desperdiçar carvão. Kratos explicou como dividir o trabalho para que ninguém ficasse preso à grelha. Deadpool assumiu a função de entregar pratos, embora tenha tentado carimbar cada um com um desenho de semáforo.
-
-**Soap:**
-
-— A gente precisa de mãos, não de carimbos.
-
-**Deadpool:**
-
-— Minhas mãos fazem os dois.
-
-**Kratos:**
-
-— Então faça o trabalho.
-
-Deadpool começou a servir. O jantar terminou com as mesas misturadas, os pratos vazios e uma lista de receitas que a cozinha guardaria para encontros futuros.
-
-### A sobremesa atravessa as mesas
-
-Quando a última bandeja de sobremesa saiu da cozinha, passou por todas as mesas. A receita vinha do Setor 2 e tinha sido preparada junto com a visitante do Submundo. Kratos cortou as porções; Asia anotou os ingredientes; Deadpool distribuiu guardanapos sem fazer malabarismo.
-
-**Soap:**
-
-— Você está aprendendo.
-
-**Deadpool:**
-
-— A sobremesa é delicada.
-
-**Slayer:**
-
-— E os pratos também.
-
-Uma criança em visita pediu a receita para levar à família. A cozinha copiou num cartão e incluiu a observação sobre alergias. As mesas ficaram abertas até o fim do horário e, depois, os moradores ajudaram a apagar as grelhas.
-
-### O último prato
-
-Kratos percebeu que uma criança ainda não tinha conseguido provar a receita visitante. Guardou uma porção e levou até a mesa dos voluntários, perguntando primeiro à família se havia alguma restrição alimentar.
-
-**Criança:**
-
-— Tem pimenta?
-
-**Kratos:**
-
-— Tem pouca. Você pode escolher outra coisa.
-
-Ela escolheu o pão. Kratos deixou o prato ao alcance e voltou à grelha. Rias observou que ele conhecia melhor o bairro do que fingia.
-
-**Kratos:**
-
-— Eu estava ouvindo.
-
-O jantar terminou com comida suficiente para quem chegara tarde. A equipe apagou as brasas e anotou a receita para a biblioteca.
+Oito dias depois de terem começado a abrir o bairro, a lista ainda crescia. Havia pedidos novos de sombra, água, bancos e rotas que não terminassem numa fila. A representante dos soldados residentes não chamou isso de fracasso. O espaço estava sendo usado de modos que nenhum desenho antecipara. Pediu ao Slayer que guardasse as propostas até a reunião do dia seguinte, quando decidiriam quais melhorias ficariam depois da festa. Ele concordou. A placa da corrida do churrasco continuou atrás das mesas, sem largada nem vencedor. Era uma piada que o bairro entenderia melhor do que qualquer troféu entregue em palco.
 
 <!-- fim do capítulo 78 -->
 
