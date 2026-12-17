@@ -2,7 +2,7 @@
 
 > **Estado:** planejamento editorial solicitado pelo autor. A sequência completa ainda **não foi escrita nem recolocada** na história principal. O [rascunho integral das duas viagens](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) permanece preservado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218). A sequência ativa termina, por enquanto, com a corrida e a manhã seguinte nos capítulos 90–91. Ao inserir esta versão, deslocar essas cenas para depois do 131, sem apagá-las.
 
-**Andamento:** a [oficina editorial](../historias/rascunhos/origem-slayer-90-131/LEIA-ME.md) contém cenas separadas e ainda em revisão para 90–101, o novo capítulo 102, a adaptação do 103 e rascunhos de 104–107. A faixa 108–131 ainda precisa ser escrita. O texto publicado permanece inalterado até a revisão da sequência inteira.
+**Andamento:** a [oficina editorial](../historias/rascunhos/origem-slayer-90-131/LEIA-ME.md) contém cenas separadas e ainda em revisão para 90–101, o novo capítulo 102, a adaptação do 103 e rascunhos de 104–108. A faixa 109–131 ainda precisa ser escrita. O texto publicado permanece inalterado até a revisão da sequência inteira.
 
 ## O que esta revelação precisa responder
 

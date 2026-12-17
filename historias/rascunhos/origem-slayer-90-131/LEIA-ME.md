@@ -11,6 +11,7 @@ Estes arquivos são **capítulos em revisão**, ainda fora do arco publicado. A 
 | 104–105 | Phobos, passagem e Deimos: novos rascunhos narrativos. |
 | 106 | Rascunho escrito: retorno à Terra invadida, Daisy, abertura do espaçoporto para a evacuação e decisão de continuar combatendo. Conferir ritmo e transição para *DOOM 64*. |
 | 107 | Rascunho escrito: quarentena, Mãe dos Demônios e escolha de permanecer no Inferno. Conferir a transição para os Sentinelas. |
-| 108–131 | A escrever e conferir com os jogos e com a chegada à PPDC no arco 1. |
+| 108 | Rascunho escrito: chegada ferido a Argent D’Nur, desconfiança dos Sentinelas, primeiros gestos de cuidado e encaminhamento à arena. |
+| 109–131 | A escrever e conferir com os jogos e com a chegada à PPDC no arco 1. |
 
 Não reunir estes arquivos automaticamente com a história principal. Quando todos os capítulos estiverem prontos, deslocar a corrida e a manhã seguinte atualmente numeradas 90–91 para 132–133, reconstruir o original reunido e verificar a biblioteca. A identidade **Atlan modificado = DEUS IRAE** é decisão confirmada pelo autor para esta continuidade, não um fato a atribuir aos jogos.
