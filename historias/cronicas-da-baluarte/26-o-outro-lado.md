@@ -42858,7 +42858,7 @@ Shockwave conferiu o mapa e ampliou a área.
 
 — Vinte e sete quarteirões, organizados em nove setores de três quarteirões cada, usando esta residência como referência. A propriedade principal fica a uma quadra da casa de Issei Hyoudou.
 
-O mapa marcava também os alojamentos: todas as casas adquiridas eram ocupadas por soldados da Baluarte, inclusive mecânicos, cozinheiros, técnicos e equipe médica em serviço. Os antigos proprietários tinham vendido os imóveis e saído antes da ocupação. A residência Hyoudou ficava fora do limite comprado; Issei, sua família e o grupo de Rias que morava com eles eram vizinhos e convidados, não moradores da Baluarte. Crianças e familiares vistos nas praças vinham visitar os militares, não residiam nos vinte e sete quarteirões. Nas reuniões, "moradores" significava soldados alojados; "equipe" indicava quem estava de serviço. Mecânicos, cozinheiros e médicos também eram da Baluarte.
+O mapa marcava também os alojamentos: todas as casas adquiridas eram ocupadas por soldados da Baluarte, inclusive mecânicos, cozinheiros, técnicos e equipe médica em serviço. Os antigos moradores tinham sido realocados para outras ruas de Kuoh e cidades próximas antes da ocupação; os imóveis passaram formalmente à Baluarte. A residência Hyoudou ficava fora do limite comprado; Issei, sua família e o grupo de Rias que morava com eles eram vizinhos e convidados, não moradores da Baluarte. Crianças e familiares vistos nas praças vinham visitar os militares, não residiam nos vinte e sete quarteirões. Nas reuniões, "moradores" significava soldados alojados; "equipe" indicava quem estava de serviço. Mecânicos, cozinheiros e médicos também eram da Baluarte.
 
 O Slayer virou o capacete.
 
@@ -42877,6 +42877,36 @@ O Slayer virou o capacete.
 **Hajime:**
 
 — No papel, ainda é suporte.
+
+Rias observou as datas. Tantas famílias tinham mudado de endereço ao longo de onze meses, mas ninguém na escola comentara a transformação de vinte e sete quarteirões. A mãe de Issei falava dos soldados da esquina como se sempre tivessem morado ali.
+
+**Rias:**
+
+— Onde estão as pessoas que viviam nessas casas? E por que ninguém notou que saíram?
+
+Uma sombra se ergueu junto ao mapa antes de Jin-Woo aparecer na sala. Ele não pediu que Shockwave respondesse por ele.
+
+**Jin-Woo:**
+
+— Elas foram realocadas. Têm endereços reais. Eu alterei as lembranças dos civis sobre a mudança: antigos moradores, vizinhos e quem acompanhava a rotina das ruas. Para eles, a transferência foi comum e o distrito da Baluarte parece fazer parte da paisagem há mais tempo. Ninguém percebeu a substituição.
+
+Issei olhou outra vez para a casa da própria família, fora da linha comprada. Entendeu por que seus pais nunca tinham estranhado o novo tamanho do bairro. Rias não desviou os olhos de Jin-Woo.
+
+**Rias:**
+
+— Vocês mudaram as memórias da minha vizinhança para montar uma base e preparar uma festa?
+
+**Jin-Woo:**
+
+— A base veio primeiro. A festa veio depois. Fui eu que fiz. Não vou fingir que uma assinatura de compra explica a parte que falta.
+
+O Slayer virou o capacete para ele.
+
+**Slayer:**
+
+— Você devia ter me contado antes de eu assinar qualquer expansão. Mais ninguém toca nessas lembranças. Quero saber quem foi realocado, para onde e quem responde por cada pessoa se algo faltar na vida nova.
+
+Jin-Woo confirmou. Não prometeu que a revelação tornaria a escolha menor. Shockwave separou os contratos do registro da intervenção nas memórias. Os documentos de propriedade eram reais; a lembrança que os civis tinham da transição, não. Rias percebeu que a rua aparentemente normal escondia uma decisão muito mais invasiva do que as churrasqueiras ainda apagadas.
 
 Do outro lado da rua, Deadpool saiu de uma casa com uma tigela de cereal, vestindo um robe que tinha “síndico honorário” bordado nas costas.
 
@@ -43528,7 +43558,7 @@ Deadpool baixou a mão.
 
 **Rias:**
 
-— Eu aprovei alojamento e uma base de apoio. Não um bairro inteiro.
+— Eu tinha visto alojamentos e uma base de apoio. Ninguém me disse que mudariam um bairro inteiro — nem as lembranças dos meus vizinhos.
 
 **Hajime:**
 
@@ -43915,7 +43945,7 @@ Rias e Issei voltaram para casa atravessando a rua. No outro lado, a Baluarte co
 
 ### O arquivo das propriedades
 
-Na reunião seguinte, Hajime trouxe os contratos originais. Cada aquisição tinha uma história: uma oficina falida, um galpão vazio, casas vendidas por antigos donos e entregues vazias, terrenos comprados para ampliar a clínica e ruas internas que já pertenciam à administração local. O mapa de nove setores não tinha surgido numa semana; tinha sido desenhado ao longo de quase um ano.
+Na reunião seguinte, Hajime trouxe os contratos originais e os registros das realocações. Cada aquisição tinha uma história: uma oficina falida, um galpão vazio, famílias transferidas para novas casas antes de entregarem as antigas, terrenos comprados para ampliar a clínica e ruas internas que já pertenciam à administração local. O mapa de nove setores não tinha surgido numa semana; tinha sido desenhado ao longo de quase um ano. Em outra pasta estavam as alterações de memória feitas por Jin-Woo para que os civis recordassem as mudanças como parte comum da vida de Kuoh. As duas pastas precisavam ser lidas juntas.
 
 **Issei:**
 
@@ -43934,6 +43964,8 @@ Na reunião seguinte, Hajime trouxe os contratos originais. Cada aquisição tin
 — Muitos projetos eram operacionais.
 
 O Slayer leu as datas e percebeu que alguns contratos tinham sido assinados durante missões. Não se lembrava da reunião que aprovou o pacote final.
+
+Rias pediu o registro das famílias realocadas, sem nomes expostos à assembleia. Jin-Woo mostrou que as mudanças tinham acontecido e que cada novo endereço existia. Ela não confundiu isso com consentimento para alterar memórias. Issei pensou nos pais: quando perguntasse há quanto tempo o soldado da esquina morava ali, ouviria uma lembrança colocada por outra pessoa. O Slayer separou a questão do uso da praça. A festa ainda podia ser discutida; a intervenção nas lembranças exigia uma conversa própria que não terminaria com um voto sobre churrasqueiras.
 
 **Slayer:**
 
@@ -49410,6 +49442,18 @@ No Pátio dos Gigantes, um Jaeger inerte servia de fundo para uma fotografia de 
 
 Rias reconheceu soldados que vira em reuniões formais. Um carregava bancos enquanto discutia com um piloto sobre a próxima volta. Uma médica de folga ajudava a organizar uma mesa e parava a conversa toda vez que alguém bloqueava a saída da clínica. A festa não tinha apagado o cuidado deles com o bairro. Tinha tornado visível quantos deles viviam ali.
 
+Então um semáforo acendeu onde, pela manhã, havia apenas uma faixa no asfalto. Do portal autorizado do Setor 9 saiu uma fila de carros personalizados da Terra Oca, cada um com uma pintura impossível de ignorar. Os primeiros foram diretamente para os boxes. Os seguintes tocaram a buzina em ritmos diferentes, e a banda da oficina respondeu como se aquilo fosse parte de uma música que ensaiara havia semanas. Não era. O baterista errou a entrada, riu e continuou. Uma motocicleta apareceu por último com rodas luminosas; seu piloto desceu, entregou a chave e correu para abraçar uma soldada que não via desde a última campanha. Wade gritou que aquilo valia “dez pontos por entrada dramática e vinte por não derrubar ninguém”.
+
+No circuito fechado, Bumblebee assumiu a forma de carro para provar a Dante que podia fazer uma curva sem derrapar. Dante respondeu que uma curva sem derrapagem não era argumento, era desculpa. A mecânica da CHARLIE se recusou a dar largada enquanto dois carrinhos de comida cruzavam a faixa de retorno. Os condutores eram sombras de Jin-Woo, cada uma segurando uma bandeja maior do que seu próprio corpo. Jin-Woo as chamou de volta. Uma delas voltou com uma torta inteira e a colocou aos pés de Kratos, confundindo-o com o responsável pela cozinha. Kratos ergueu a torta e procurou o nome escrito na caixa. Wade anunciou “campeão interdimensional de entregas ao destinatário errado”. A cozinheira tomou a caixa antes que a disputa virasse um campeonato de sobremesas perdidas.
+
+Uma projeção gigantesca do Jaeger inerte surgiu acima do Pátio dos Gigantes, dançando os movimentos de uma equipe que testava o sistema de exibição. A máquina verdadeira permaneceu desligada. O holograma, porém, pareceu dar um passo sobre a praça. Metade dos visitantes levantou os braços; a outra metade se abaixou. Optimus, que rebocava três churrasqueiras móveis para fora da passagem, parou no exato ponto em que a sombra projetada atravessava o asfalto. Wade marcou a sombra do Jaeger como “primeiro veículo a cruzar a linha de chegada sem sair do lugar”. Os pilotos exigiram revisão do placar. Não havia placar oficial. Houve uma discussão enorme mesmo assim.
+
+No mirante, técnicos que ainda montavam uma tela transmitiram por engano os pontos inventados de Wade para os nove setores. Em segundos, uma equipe do refeitório perguntou por que a cozinha tinha menos pontos que um carro parado. Uma soldada da FOXTROT respondeu pelo rádio que tinha transportado mais mesas que qualquer piloto. Wade criou outra categoria; Soap passou a narrá-la sem consultar ninguém. Rias viu nomes, números e desenhos mudarem nos telões depressa demais para acompanhar. O Slayer apareceu no meio da praça e perguntou quem ligara o placar à rede de exibição. Tony levantou a mão com a expressão de quem tinha acabado de descobrir que um teste inofensivo podia virar uma convocação coletiva.
+
+— Desliga a pontuação dos canais de serviço — disse o Slayer. — A brincadeira fica na festa.
+
+Tony cortou a ligação com os painéis operacionais. Os telões da praça continuaram mostrando os pontos falsos porque as equipes pediram que não os apagasse. Não havia prêmio real nem ordem de competir; ainda assim, cada setor parecia disposto a inventar uma prova antes que o vizinho pensasse numa melhor. A bandeja da torta errada voltou à cozinha, o Jaeger parou de dançar, e Bumblebee enfim recebeu autorização para a curva. Tudo isso aconteceu antes de Rias terminar de atravessar a praça.
+
 **Rias:**
 
 — Mas que porra é essa?
@@ -50882,6 +50926,18 @@ Na manhã dos ensaios, o primeiro som não veio do palco principal. Veio de trê
 
 Deadpool ofereceu uma solução: fazer os três grupos tocarem a mesma música, cada um ignorando os outros. A banda de Hong Kong recusou. O quarteto quis ouvir a proposta antes de recusá-la. O Slayer pediu a cada responsável cinco minutos de ensaio e levou Rias para o ponto onde as ondas se encontravam. Ali a melodia se tornava ruído. Não era risco de batalha; era o tipo de falha que transformava um festival grandioso numa experiência cansativa.
 
+O problema durou exatamente até Bumblebee captar a batida das oficinas pelo rádio. Ele entrou na praça com a carroceria coberta de luzes e reproduziu o ritmo pelo próprio sistema de som. Um carro da TANGO respondeu com o grave do motor; os técnicos da Terra Oca fizeram o semáforo piscar no compasso. O quarteto, que recusara tocar a mesma canção, improvisou por cima daquilo. A banda de Hong Kong veio atrás. De repente havia três músicas distintas, um Transformer fazendo a ponte entre elas e uma fila de soldados batucando nas caixas de ferramentas. A praça inteira virou palco antes que alguém descobrisse quem tinha aberto a apresentação.
+
+Wade surgiu no telão montado sobre o capô rosa. Chamou aquilo de *Primeiro Grande Engarrafamento Musical Interdimensional*. O sistema de tradução ofereceu versões do nome em seis línguas e uma delas apareceu no céu como projeção de vinte metros. Kezess, que acabara de sair do portal, ergueu os olhos para a própria comitiva e perguntou se aquela era a recepção diplomática. Dante passou derrapando dentro do trecho de demonstração, parou na marca e abriu a porta: disse que era, agora. Arthur riu antes de conseguir impedir.
+
+Rias esperou a reação do Slayer. Ele não pediu silêncio nem fingiu que aquilo constava no cronograma. Pegou um microfone, entrou no meio da batida e anunciou os dois limites que importavam: a pista continuava separada da praça e a saída das casas continuava livre. Depois apontou para Bumblebee.
+
+**Slayer:**
+
+— Você começou. Então termina a música. Wade, se inventar uma quarta banda, vai ter de tocar nela.
+
+Wade agarrou um triângulo da cozinha e aceitou o desafio. O som metálico saiu atrasado, toda a praça percebeu, e o baterista resolveu repetir o erro como refrão. Quando a música enfim parou, ninguém soube dizer se tinha assistido a um ensaio, a uma corrida ou a um acidente artístico. O Slayer chamou de festa. A produtora pediu quinze minutos para descobrir que grupos ainda tinham horário. Rias ajudou, rindo da expressão de Kezess diante do letreiro que continuava flutuando sobre a própria cabeça.
+
 **Slayer:**
 
 — Separar as caixas do palco dois. A música do mirante pode usar fones no ensaio e abrir no espetáculo. Wade, você não é o quarto palco.
@@ -51404,6 +51460,12 @@ Arthur consultou o registro de movimentação. O carro tinha sido liberado pela 
 
 Wade e Issei ofereceram ajuda. Price aceitou com a condição de que não improvisassem interrogatórios. Wade perguntou se podia ao menos usar um chapéu de detetive. Ninguém proibiu o chapéu. Kezess acompanhou os dois porque queria entender por que o objeto importava tanto se existiam carros mais rápidos e armas maiores no pátio. Issei explicou que as placas tinham nomes de gente que raramente aparecia em fotos. O carro era um jeito de colocar a oficina no centro do festival por um dia.
 
+Antes que chegassem à primeira esquina, Wade pôs na tela da praça um retrato falado do carro com a palavra **PROCURADO**. Era uma piada; o sistema da Infinity, recebendo apenas a imagem e a palavra, lançou o retrato também nos painéis dos portais. Os visitantes começaram a apontar para qualquer veículo com mais de duas cores. Uma oficina da Terra Oca mandou pelo Setor 9 um carro pintado de maneira parecida, só para dizer que não era aquele. Atrás dele vieram mais três, cada qual querendo provar que sua pintura era pior. Em minutos, a investigação tinha uma fila de sósias motorizados e um júri espontâneo que gritava notas da calçada.
+
+Jin-Woo enviou sombras para manter a fila longe da rota residencial. Wade anunciou que os suspeitos tinham ganhado escolta sobrenatural. Uma sombra, instruída apenas a procurar o desenho, voltou carregando uma miniatura do carro sobre a palma da mão. Issei tentou explicar a diferença. Outra sombra entregou a ele um carrinho de brinquedo da área infantil. Kezess olhou para os dois e, pela primeira vez naquela semana, perguntou a Arthur se havia alguma chance de os soldados estarem fazendo aquilo de propósito. Arthur apontou para o cartaz de Wade. Havia uma chance enorme.
+
+O Slayer mandou retirar **PROCURADO** dos painéis de viagem, mas deixou a fila de carros semelhantes desfilar uma vez no trecho de exposição; os pilotos já tinham entrado e a plateia queria vê-los. Deu a Wade uma condição: anunciar em voz alta que nenhum daqueles veículos era o prêmio e que a busca real cabia a Arthur e aos registros. Wade aceitou. No microfone, apresentou cada sósia como “absolvido por excesso de personalidade”. Rias viu um homem que podia convocar exércitos resolver o tumulto fazendo espaço para a brincadeira sem transformar a brincadeira em informação falsa.
+
 ### O boato chega primeiro
 
 Rias lembrava de ter visto o carro sob a cobertura ao sair da arena. Disse a Price a hora aproximada e a posição. Não era prova de onde a máquina estava agora, mas impedia que a busca começasse como lenda. Wade já tinha desenhado um chapéu de detetive no papelão quando um visitante afirmou que o veículo fora levado por um portal. Outro disse que o vira passar no circuito. Um terceiro garantiu que pertencera a um piloto da PPDC. Rias pediu que repetissem apenas o que tinham visto com os próprios olhos. O homem do portal admitiu que não vira carro nenhum, só uma plataforma vazia. O da pista confundira a pintura com a do azul da CHARLIE. O último tinha lido a placa de homenagem, não a ficha do veículo.
@@ -51817,6 +51879,20 @@ O Slayer acompanhara a parada pelo rádio. Em vez de perguntar quem falhara, qui
 ### Quem decide parar
 
 As baterias aconteceram no início da tarde. O carro azul da CHARLIE fez uma volta limpa; o vermelho de Dante perdeu tempo numa saída larga e compensou na reta seguinte; a máquina cristalina do Submundo passou quase sem som. O carro compacto construído pelos moradores recebeu aplausos antes mesmo de cruzar a linha. Para quem ajudara a montar a suspensão, vê-lo inteiro na segunda volta valia mais que qualquer placar. Wade fez uma ultrapassagem elegante e comemorou tão cedo que quase esqueceu a curva. Price deixou esse trecho na gravação.
+
+Foi quando uma equipe da Infinity decidiu que a arquibancada merecia ver a corrida de cima. Não moveram a pista: abriram uma janela de imagem sobre ela, tão grande que os carros pareciam atravessar o céu entre os telhados. Outra equipe projetou o mapa da Terra Oca sob as rodas, e as curvas passaram a mudar de cor conforme cada piloto completava a volta. O vermelho de Dante apareceu sobre uma cratera luminosa; o compacto dos moradores cruzou uma constelação; a máquina cristalina devolveu a projeção em mil fragmentos. Na rua, os carros continuavam no mesmo circuito e na mesma velocidade. Acima, parecia que nove mundos tinham concordado em disputar a mesma esquina.
+
+Wade narrou a ultrapassagem de dentro do carro rosa, sem acesso ao canal oficial, usando um transmissor de brincadeira que a banda da oficina lhe dera. Bumblebee retransmitiu a fala por meio segundo, acrescentou um comentário seco sobre a curva que Wade quase perdera e cortou o áudio antes do palavrão seguinte. A arquibancada explodiu em risadas. Dante exigiu revanche contra o robô que nem correra; Bumblebee respondeu com três notas de uma música de vitória. Optimus, parado além da barreira, ergueu uma placa escrita à mão: **EU VI A CURVA**. Até o Slayer, ao lado de Rias, teve de baixar a cabeça para esconder que estava rindo.
+
+**Rias:**
+
+— Você tem certeza de que a final vai ser maior que a classificação?
+
+**Slayer:**
+
+— Não. Essa é a parte preocupante e a parte boa. Eles ainda estão inventando coisas.
+
+Ele apontou para o painel de controle, onde a equipe da Infinity já disputava com os músicos quem escolheria o cenário da próxima volta. Price deixou a discussão acontecer até o limite combinado para projeções. A corrida não parou de ser corrida; ganhou uma plateia que gritava por um carro pequeno cruzando estrelas fabricadas sobre a própria casa.
 
 Um piloto da Terra Oca saiu do veículo e pediu para não correr no dia seguinte. Os instrumentos estavam normais, mas ele sentia que a direção reagia tarde quando o peso mudava. A mecânica fez outra inspeção. Encontrou pneus corretos, alinhamento correto e uma folga minúscula que só apareceu quando ela reproduziu a manobra descrita por ele. Poderia reparar o conjunto naquela noite. O piloto agradeceu e manteve a decisão: não queria aprender se confiava no carro no meio de uma final.
 

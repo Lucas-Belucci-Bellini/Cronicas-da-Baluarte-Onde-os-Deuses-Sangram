@@ -2,7 +2,7 @@
 
 ## Continuidade fixada
 
-- Os 27 quarteirões pertencem à Baluarte e são habitados por seus soldados. A residência da família Hyoudou fica fora da área comprada; Rias e seu grupo residem com Issei. Não há expulsão de moradores para realizar a festa.
+- Os 27 quarteirões pertencem à Baluarte e são habitados por seus soldados. Os antigos moradores foram realocados antes da ocupação; Jin-Woo alterou as lembranças dos civis para que ninguém percebesse a substituição. A residência da família Hyoudou fica fora da área comprada; Rias e seu grupo residem com Issei. A festa acontece depois dessa transformação e não cria uma nova expulsão.
 - A Baluarte mantém uniforme, armas e equipamento conforme sua função. A pista é fechada e separada das ruas residenciais; as exposições militares são inertes ou cenográficas.
 - A festa ocupa vários dias. Os capítulos 61–78 apresentam bairro, preparação e primeiras atrações. Os capítulos 79–89 acompanham a escalada das atrações até a noite anterior à final; as iniciativas surgem das pessoas, sem uma programação rígida de festival.
 - As duas viagens ao Inferno de DOOM e a origem do Slayer estão integradas aos capítulos 90–131. O texto antigo continua [preservado como rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) para consulta na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218).
@@ -78,7 +78,7 @@ Conferir também o Evento Histórico de Xyrus para distinguir suas complicaçõe
 
 ### Pontos de continuidade já identificados
 
-- A família Hyoudou e o grupo de Rias ficam na mesma residência, externa aos 27 quarteirões; a revisão dos capítulos 61 e 69 retirou referências a outra casa.
+- A família Hyoudou e o grupo de Rias ficam na mesma residência, externa aos 27 quarteirões; a revisão dos capítulos 61 e 69 retirou referências a outra casa. Os pais de Issei, como civis, também não perceberam a troca das casas ao redor após a alteração das lembranças.
 - O capítulo 70 antecipa uma revelação diurna da infraestrutura; a surpresa noturna deve ser a festa em funcionamento e sua escala, sem fingir que a construção ficou invisível durante semanas.
 - Os capítulos 71–89 preservam a descoberta noturna e a escalada espontânea; continuar distinguindo horários de segurança de atrações inventadas pelos participantes.
 - A corrida final e o balanço estão integrados em 132–133; o epílogo 134–150 amplia consequências sem reencenar a festa.
