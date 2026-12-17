@@ -6,8 +6,8 @@ Estes arquivos são **capítulos em revisão**, ainda fora do arco publicado. A 
 | --- | --- |
 | 90–94 | Cenas da primeira viagem separadas do rascunho anterior; ainda precisam de revisão de ritmo e transição. |
 | 95–101 | Cenas da conversa e da mobilização separadas do rascunho anterior com numeração provisória; precisam de revisão de transição e ritmo. |
-| 102 | A escrever: chegada ao ponto de observação e entrada no relato, sem repetir o começo do 103. |
-| 103 | Vida do fuzileiro e transferência para Marte: adaptação com a ordem contra civis e Daisy. |
+| 102 | Rascunho escrito: observação estável do vale, escala dos titãs, limites da missão e transição para a vida anterior do Slayer. |
+| 103 | Vida do fuzileiro e transferência para Marte: adaptação com a ordem contra civis e Daisy; entrada ajustada para seguir o 102. |
 | 104–105 | Phobos, passagem e Deimos: novos rascunhos narrativos. |
 | 106–131 | A escrever e conferir com os jogos e com a chegada à PPDC no arco 1. |
 

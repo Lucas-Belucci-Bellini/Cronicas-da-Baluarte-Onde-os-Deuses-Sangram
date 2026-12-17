@@ -2,7 +2,7 @@
 
 > **Estado:** planejamento editorial solicitado pelo autor. A sequência completa ainda **não foi escrita nem recolocada** na história principal. O [rascunho integral das duas viagens](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) permanece preservado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218). A sequência ativa termina, por enquanto, com a corrida e a manhã seguinte nos capítulos 90–91. Ao inserir esta versão, deslocar essas cenas para depois do 131, sem apagá-las.
 
-**Andamento:** a [oficina editorial](../historias/rascunhos/origem-slayer-90-131/LEIA-ME.md) contém cenas separadas e ainda em revisão para 90–101, adaptação do 103 e novos rascunhos de 104–105. O capítulo 102 e a faixa 106–131 ainda precisam ser escritos. O texto publicado permanece inalterado até a revisão da sequência inteira.
+**Andamento:** a [oficina editorial](../historias/rascunhos/origem-slayer-90-131/LEIA-ME.md) contém cenas separadas e ainda em revisão para 90–101, o novo capítulo 102, a adaptação do 103 e rascunhos de 104–105. A faixa 106–131 ainda precisa ser escrita. O texto publicado permanece inalterado até a revisão da sequência inteira.
 
 ## O que esta revelação precisa responder
 
@@ -41,7 +41,7 @@ O presente da festa enquadra a conversa. A primeira visita de Rias mostra uma **
 | 99 | Sirzechs pergunta o tamanho do Inferno; Slayer devolve a pergunta sobre o tamanho da realidade e os mundos perdidos. | Nenhum número chutado resolve a dimensão do conflito. |
 | 100 | Dez minutos para a travessia. Slayer define onde os convidados ficarão e o que fazer se houver retirada. | Ele não confunde coragem com ausência de plano. |
 | 101 | Infinity atravessa; comunicação e sensores revelam o alcance parcial da área. | A segunda viagem começa de fato. |
-| 102 | A nave chega ao ponto de observação. Titãs distantes tornam a primeira visita pequena em comparação; Slayer começa pelo homem que era antes da lenda. | O cenário abre a memória, em vez de substituir a história. |
+| 102 | A nave estabiliza a observação. Titãs distantes tornam a primeira visita pequena em comparação; Slayer estabelece os limites da missão e começa pelo homem que era antes da lenda. | O cenário abre a memória, em vez de substituir a história. |
 | 103 | Vida de fuzileiro e a primeira decisão de desobedecer a uma ordem injusta. | Sua identidade existia antes da armadura. |
 | 104 | Experimentos e abertura dos portais em Marte; o primeiro contato com o Inferno. | A guerra não começou em Hong Kong. |
 | 105 | Combates e sobreviventes na crise do primeiro *DOOM*. | O custo humano aparece junto da ação. |
