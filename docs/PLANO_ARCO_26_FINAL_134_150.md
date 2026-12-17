@@ -9,6 +9,7 @@ Os capítulos 134–150 estão em revisão no ramo `codex/arco26-150`. Os capít
 ## Linha de continuidade
 
 - 133 encerra a festa e mostra a escola ainda funcionando; 134 situa os últimos dias antes das férias.
+- Os antigos moradores dos 27 quarteirões foram realocados antes da ocupação. Jin-Woo alterou as lembranças dos civis sobre a transição; a família Hyoudou continua fora do perímetro, mas seus integrantes civis não perceberam a troca das casas vizinhas.
 - 137 inicia as férias; 138 prepara o retorno; 141 mostra a Academia Kuoh reaberta.
 - 145 anuncia Kyoto como viagem escolar futura. O passeio não acontece neste arco.
 - 147–150 separam tripulação da Infinity e guarnição de Kuoh. Os vinte e sete quarteirões permanecem como residências de integrantes da Baluarte; a casa Hyoudou fica fora da área adquirida.
