@@ -199347,6 +199347,26 @@ Wade protestou que a mesa caíra por motivos artísticos. O Slayer lembrou que e
 
 Rias participou de uma prova em que precisava separar pequenos pontos de energia sem tocar a borda iluminada. Pediu confirmação de que a contenção reconhecia sua energia de destruição. Sona e os técnicos já haviam testado, mas repetiram o limite diante dela. Rias completou a figura devagar, interrompendo quando percebeu uma vibração que a plateia não via. Ganhou pontos por parar e reajustar, não por fingir que o primeiro traço fora perfeito. Issei aplaudiu alto demais e foi lembrado por Koneko de que a próxima prova exigia silêncio.
 
+### O comandante recebe um cubo
+
+Arthur encontrou o Slayer perto da saída e lembrou o convite feito no Pátio dos Gigantes. Tinha preparado uma tarefa em dupla: conduzir um cubo de madeira por um corredor que mudava de forma, sem tocar nas paredes. Um participante controlaria o caminho; o outro, o cubo. Rias se ofereceu para formar dupla com ele. Deadpool anunciou “o duelo que decidirá se a Baluarte consegue transportar um objeto escolar”. O Slayer disse que, se a tarefa fosse tão fácil, Wade poderia tentar depois. O mercenário aceitou imediatamente.
+
+Rias abriu a primeira passagem. O Slayer moveu o cubo com cuidado maior do que a plateia esperava de alguém acostumado a armas enormes. Na segunda curva, ela viu uma parede aproximar-se e avisou. Ele interrompeu o movimento antes de corrigir. O público aplaudiu por achar que era o truque final. Ainda faltava metade do caminho. A próxima mudança veio do lado de Rias; dessa vez, o Slayer avisou primeiro, e ela precisou escolher entre uma rota curta e uma segura. Escolheu a segura. Terminaram sem derrubar o cubo e perderam para uma dupla de soldados que conhecia melhor o mecanismo.
+
+**Deadpool:**
+
+— Vocês foram derrotados por móveis.
+
+**Slayer:**
+
+— Fomos derrotados por gente que conversou melhor com os móveis.
+
+A soldada vencedora ouviu e corrigiu: tinham conversado uma com a outra. O comandante aceitou a correção diante de todos. Rias perguntou o que ele teria feito se estivessem num corredor de verdade. Ele respondeu que protegeria a pessoa com quem estivesse, não o cubo. Arthur lembrou que era por isso que a arena usava objetos pequenos: podiam discutir escolhas sem pedir que alguém se machucasse para demonstrar coragem.
+
+Wade tentou a tarefa com Koneko. No primeiro movimento, ela pediu que ele parasse de narrar e olhasse para a parede. Ele obedeceu por sete segundos, tempo suficiente para superar a primeira curva. Na segunda, anunciou que estava vencendo; o cubo bateu de leve numa borda. Koneko disse que ele tinha falado antes de ouvir. Wade pediu revanche em silêncio. A plateia pediu o mesmo. Na tentativa seguinte, ele passou por mais duas curvas e perdeu a última por apontar para os próprios pontos no quadro. Koneko lhe entregou o cubo para devolver à mesa.
+
+Rias saiu da arena com o Slayer. Perguntou se ele se incomodara de perder diante de soldados da própria equipe. Ele respondeu que não: aquelas pessoas treinavam para dizer a um comandante quando parasse, mesmo que ele quisesse avançar. Se a plateia visse apenas que eram rápidas, perderia a parte que tornava o trabalho delas necessário. A resposta soou menos como moral de competição e mais como lembrança de alguém que já precisara aprender a escutar.
+
 ### O campeão da tarefa pequena
 
 Antes da prova das gotas, duas equipes tentaram proteger uma pequena ponte de madeira colocada no centro da arena. Uma usava magia; a outra, um campo tecnológico da Baluarte. O objetivo não era impedir um inimigo real, e sim manter a ponte estável enquanto um carrinho de brinquedo a atravessava. A primeira equipe criou uma barreira tão forte que o carrinho bateu nela e voltou para trás. A plateia riu, mas o juiz não marcou ponto. Proteger o objeto significava permitir que cumprisse sua função, não apenas impedir que se quebrasse.
@@ -199385,6 +199405,18 @@ No fim da rodada, um sensor registrou uma forma fora do espaço previsto. A pare
 
 Deadpool perguntou se podia anunciar “quase aconteceu uma calamidade dimensional”. Arthur disse que não. O episódio já tinha graça suficiente: um objeto que cabia no bolso parara a competição entre figuras capazes de rasgar montanhas. Wade anunciou a verdade e a plateia riu. Kezess quis saber por que o protocolo fora seguido mesmo após identificarem a peça. A soldado vencedora das gotas respondeu que um erro pequeno não deixava de ser erro porque a pessoa mais forte do recinto achava que conseguiria resolvê-lo.
 
+### A arena invade a rua por um minuto
+
+Um dos visitantes saiu da arquibancada contando que o Slayer perdera uma batalha para um cubo. Na Rua das Oficinas, a frase chegou transformada em “o Slayer perdeu o controle da arena”. Um mecânico que só ouvira metade da história perguntou se precisavam de ajuda. Outro trouxe ferramentas. Em menos de cinco minutos, três pessoas apareceram na porta da arena preparadas para consertar algo que não quebrara.
+
+Wade achou a confusão excelente e quase a anunciou. Price pegou o microfone antes que ele aumentasse a lenda. Rias explicou aos mecânicos o que acontecera e convidou um deles a tentar o corredor. Ele entrou ainda segurando uma chave de boca, percebeu que não precisava dela e a deixou na bancada. A primeira curva o pegou de surpresa. Pediu à colega que o orientasse de fora. Ela conseguiu ver o caminho melhor que ele. Terminaram juntos, e o mecânico disse que agora entendia por que o comandante perdera: de dentro, as paredes pareciam mover-se antes que alguém tivesse tempo de nomeá-las.
+
+A notícia corrigida voltou à oficina acompanhada de um desenho. Alguém colocou o cubo numa miniatura de carro e escreveu “sem motor, máxima dificuldade”. A equipe da pista pediu que Wade não usasse o título como inscrição verdadeira, lembrando o carro fantasma. Ele guardou a placa de papelão para mostrar na praça. O rumor tinha atravessado dois setores e voltado como piada, sem que ninguém precisasse esconder o erro original.
+
+Na arena, uma corrente de ar passou pela abertura usada pelos visitantes. A jovem soldado que treinava com gotas percebeu a mudança antes do sensor. Kezess propôs fechar a passagem; ela preferiu tentar de novo com a corrente presente, desde que o juiz concordasse. Arthur disse que um exercício de controle só era útil se as condições fossem conhecidas por todos. Anunciou o vento à plateia, sem dramatizá-lo. Wade, do fundo, pediu que o vento recebesse número de competidor. A soldado respondeu que ele já tinha vencido duas gotas e não precisava de ajuda para se gabar.
+
+O Slayer viu Arthur rir. Mais cedo, o outro homem tratara cada tarefa como avaliação; agora aceitava que um detalhe fora do desenho pudesse tornar a atividade melhor. A arena continuava contida, mas a festa entrava por suas portas com histórias, visitantes e uma placa ridícula. Ninguém precisava derrubar uma parede para que o dia tivesse consequências fora dali.
+
 ### O prêmio que não brilhava
 
 A soldado vencedora pediu que o troféu ficasse na sala comum da equipe até o fim do festival. Não queria levá-lo ao quarto e obrigar os colegas a pedir licença para vê-lo. Kezess perguntou se ela não preferia guardá-lo como conquista pessoal. Preferia, respondeu, lembrar que o treino fora feito com gente que a corrigira quando confundiu velocidade com controle. Arthur levou a peça até a sala e voltou dizendo que havia uma fila de colegas apontando erros no nome gravado. O gravador consertou uma letra antes que a placa fosse fotografada para o arquivo.
@@ -199408,6 +199440,8 @@ No caminho para as mesas, Kezess repetiu a resposta da soldado sobre a leitura c
 Rias não venceu a final. A soldado das gotas levou o troféu, uma peça de vidro feita por técnicos da Terra Oca e gravada com os nomes de quem montara a arena. Kezess pediu para examiná-la. Em vez de avaliar o material, leu os nomes. Arthur perguntou se o convidado agora entendia a celebração. Kezess respondeu que entendia uma parte: a Baluarte oferecia palco a capacidades que uma guerra grande demais costuma esconder.
 
 O Slayer ouviu e acrescentou que a festa existia também para essas pessoas continuarem sendo mais que a função de combate. Rias lembrou que ele dissera isso com menos palavras quando chegara a Kuoh; agora tinha tempo para explicá-lo. A arena esvaziou sem um estrondo. Seu maior espetáculo fora tornar visível o cuidado de quem sabia parar antes de ultrapassar uma linha.
+
+Ao sair, Rias passou pela praça onde o carro preparado para a fotografia dos mecânicos aguardava sob uma cobertura. A pintura reunia cores das equipes, e os nomes de quem ajudara a montar o circuito apareciam nas laterais. Wade queria dar ao veículo um troféu por “melhor uso de todas as tintas disponíveis”. A soldada da CHARLIE pediu que não o tocasse antes de o fotógrafo chegar. Ele respondeu que aprendera a diferença entre uma placa de brincadeira e uma autorização real. Rias viu o carro ali, inteiro, antes de voltar para a casa Hyoudou. No dia seguinte, lembraria exatamente de onde o deixara.
 
 <!-- fim do capítulo 84 -->
 
