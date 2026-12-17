@@ -18,6 +18,6 @@ Estes arquivos são **capítulos em revisão**, ainda fora do arco publicado. A 
 | 112 | Rascunho escrito: guerra maior dos Sentinelas e primeiro Atlan, com limitações da máquina original e distinção explícita do DEUS IRAE. |
 | 113 | Rascunho escrito: Serrat, Atlan e aliados em campanha, com a diferença entre a máquina original e o futuro DEUS IRAE. |
 | 114 | Rascunho adaptado: vazamento da rota, ataque ao portão interno e julgamento, com a cena repetida removida e os nomes alinhados à nova sequência. |
-| 115–131 | A escrever e conferir com os jogos e com a chegada à PPDC no arco 1. |
+| 115–131 | Primeira versão integral escrita; capítulos ainda curtos para a meta de 15–25 minutos. Revisar ritmo, ampliar cenas e conferir toda a cronologia antes da integração. |
 
 Não reunir estes arquivos automaticamente com a história principal. Quando todos os capítulos estiverem prontos, deslocar a corrida e a manhã seguinte atualmente numeradas 90–91 para 132–133, reconstruir o original reunido e verificar a biblioteca. A identidade **Atlan modificado = DEUS IRAE** é decisão confirmada pelo autor para esta continuidade, não um fato a atribuir aos jogos.
