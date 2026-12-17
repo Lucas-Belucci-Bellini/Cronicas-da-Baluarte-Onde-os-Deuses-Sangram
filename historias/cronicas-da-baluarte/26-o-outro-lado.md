@@ -51546,6 +51546,24 @@ O cozinheiro concordou. A menina escolheu a versão simples e depois voltou para
 
 Rias chegou com Sirzechs, recém-chegado ao distrito. Ele esperava encontrar o Slayer num salão de recepção e acabou ao lado de Kratos, uma família e travessas empilhadas. Perguntou se havia assentos livres. A cozinheira apontou dois. Nenhuma pessoa da Baluarte trocou o uniforme por traje formal para recebê-lo; Sirzechs tampouco pediu isso. Conversaram enquanto uma soldado de plantão conferia a fila e um músico se preparava para tocar no setor seguinte.
 
+### O jogo que Kratos não conhecia
+
+A filha de uma soldado da MIKE deixou um pequeno baralho sobre a mesa. Queria ensinar à mãe um jogo de cartas aprendido na Infinity, mas a mulher ainda estava no turno. Kratos perguntou se a menina precisava de alguém para guardar o lugar. Ela disse que precisava de um adversário. Ele examinou as cartas e respondeu que não conhecia as regras. A menina sorriu como se fosse a melhor notícia da noite.
+
+Issei sentou ao lado para explicar. Fez isso rápido demais, pulando a parte em que uma carta podia trocar de valor conforme o que acontecesse na rodada. Kratos jogou uma peça aparentemente forte e perdeu para a menor. A menina ergueu os braços; Wade, que passava levando pratos, anunciou uma vitória histórica da infância sobre os panteões. Kratos perguntou pela regra omitida. Issei admitiu que também a esquecera. A menina mostrou o desenho no verso da carta. O jogo recomeçou, agora com todos sabendo o mesmo.
+
+Rias chegou antes da terceira rodada. Viu Kratos demorar a escolher uma carta e perguntou se precisava de ajuda. Ele respondeu que a menina tinha construído uma armadilha honesta e que pretendia entendê-la. Não havia constrangimento em perder num jogo que acabara de aprender. Quando a mãe terminou o turno, encontrou a filha ensinando Kratos a vencer a própria primeira jogada. Pediu licença para entrar. A menina passou a carta da vez à mãe; Kratos ficou com as duas adversárias e perdeu de novo.
+
+**Deadpool:**
+
+— Registro oficial: duas derrotas e nenhum reino incendiado.
+
+**Kratos:**
+
+— Registro incorreto. Foram três derrotas.
+
+Wade conferiu com a criança e corrigiu no papelão. Um soldado que conhecera Kratos apenas de histórias de guerra pediu para ver o baralho. A menina ofereceu uma partida, não uma fotografia. Ele aceitou. O deus saiu da mesa com menos silêncio do que procurara, mas com a satisfação de ter sido tratado como alguém capaz de aprender regras novas sem que isso diminuísse nada do que vivera.
+
 ### A pergunta do irmão
 
 Sirzechs perguntou a Kratos se ele confiava no modo como a Baluarte misturava celebração e prontidão. Kratos respondeu que não confiava em um nome ou em uma festa. Confiava nas decisões que vira naquele dia: a arena parara por uma peça fora de lugar, a cozinha identificara ingredientes antes de servir e o Slayer aceitara que outros comandassem setores que conheciam melhor. Essas escolhas podiam falhar amanhã; por isso eram repetidas. Sirzechs reconheceu a resposta de alguém que já enfrentara promessas grandiosas demais.
@@ -51566,6 +51584,24 @@ Sirzechs quis saber como Rias se sentia depois de tantos dias entre aliados que 
 
 Kratos ouviu seu nome e disse que o canto não era tão tranquilo agora. Sirzechs pediu desculpas. Kratos respondeu que não queria expulsá-los; apenas apreciava uma conversa em que ninguém exigia uma lição sobre guerra a cada frase. A criança ofereceu-lhe mais pão. Ele aceitou. Rias entendeu que a pergunta de Sirzechs merecia uma resposta posterior, longe da mesa. Por enquanto, estar ali era a resposta suficiente.
 
+### A mesa não era de Kratos
+
+Quando Sirzechs e Rias saíram para falar com uma equipe do portal, a cozinheira perguntou à representante dos soldados residentes se a mesa sombreada deveria continuar montada depois da festa. Tinham usado o canto por anos para caixas e descanso rápido. Com mais bancos, virara um lugar onde famílias conversavam longe do palco. A representante disse que a decisão cabia aos moradores do setor, não a Kratos nem ao conselho de visitantes. Marcou uma conversa curta para o fim do turno.
+
+Kratos ouviu seu nome e perguntou por que o tinham associado à mesa. A cozinheira respondeu que Wade a chamava de “refúgio do deus rabugento”. A soldada residente que acabara de chegar do trabalho disse que também gostava do canto antes de saber quem sentava ali. Wade apareceu para defender o apelido. Ela lhe pediu outro que sobrevivesse quando os convidados partissem. Ele escreveu três sugestões e as deixou sobre a bancada, sem exigir que escolhessem nenhuma.
+
+A família da menina do baralho participou da conversa. A mãe queria uma mesa para visitas fora do horário de festa; a filha, um lugar onde pudesse ensinar o jogo sem que um microfone interrompesse. Outro soldado precisava da passagem livre para entregar comida à enfermaria. Moveram os bancos alguns passos e testaram com um carrinho. O canto continuava tranquilo e a rota, aberta. O Slayer passou, observou o teste e perguntou à representante se precisavam de material para fixar a cobertura depois do evento. Ela respondeu que primeiro decidiriam se queriam a cobertura permanente. Ele concordou e foi buscar outra mesa para quem chegava.
+
+**Kratos:**
+
+— Eu vim comer. Acabei testemunhando uma votação sobre móveis.
+
+**Cozinheira:**
+
+— Você pode voltar amanhã. A mesa será de quem estiver aqui.
+
+Ele aceitou o convite sem pedir reserva. Rias, de volta, percebeu que a melhor consequência da presença de Kratos não era uma placa com seu nome. Era a conversa que os residentes fariam mesmo se ele estivesse em outro mundo no dia seguinte.
+
 ### Quando a mesa cresceu
 
 A menina voltou antes de ir embora para agradecer a Kratos pelo pão. Ele disse que a cozinha o fizera. Ela respondeu que ele soubera qual prato oferecer sem decidir por ela. Kratos não encontrou uma resposta rápida. A mãe chamou a filha, e ele apenas desejou que aproveitasse a música. Rias viu que uma escolha pequena podia ser lembrada por quem a recebera de um modo que ninguém previra ao abrir a mesa.
@@ -51581,6 +51617,10 @@ No fim do turno, a cozinheira pediu que levassem pratos ao ponto de lavagem. Kra
 Wade voltou com pratos vazios e anunciou que a mesa secreta tinha sido descoberta. A cozinheira corrigiu: ele trouxera metade dos convidados até ali por falar dela no microfone. Kratos levantou-se para ceder lugar a quem chegava, mas a família pediu que terminasse de comer. A cozinha abriu outra mesa ao lado. O espaço tranquilo perdeu parte do silêncio e ganhou uma conversa em que ninguém precisava representar uma lenda.
 
 Ao sair, Kratos encontrou o Slayer na porta. O comandante perguntou se precisava de alguma coisa. Kratos respondeu que a comida fora boa e a música, tolerável à distância. Slayer disse que registraria o elogio como aprovação do setor. Kratos ameaçou negar ter dito qualquer coisa se Wade transformasse a frase em cartaz. O Slayer prometeu mantê-la fora do alcance do microfone. Foi uma promessa pequena que a Baluarte podia cumprir.
+
+Na saída, uma soldada do mirante pediu uma porção de comida para a equipe que preparava a apresentação do céu. A cozinheira guardara pratos para eles, mas não sabia se o turno acabaria antes de a comida esfriar. Kratos ajudou a levar as bandejas até o carrinho sem perguntar que máquina seria lançada. A soldada explicou que nenhuma sairia de Kuoh: o bairro veria uma transmissão distante, luzes cenográficas e uma parte do céu que continuaria escura. Ele respondeu que preferia conhecer primeiro essa parte escura. A soldada apontou o caminho de um canto sem projeção, criado a pedido dos residentes.
+
+Rias acompanhou Kratos até a porta. Ele disse que talvez fosse ao mirante, desde que Wade não anunciasse sua chegada como evento. Ela prometeu não contar. Depois o viu parar para esperar a menina do baralho e a mãe passarem com suas cartas. Ele as cumprimentou pelo nome. O céu podia ser enorme naquela noite; aquela mesa já tinha deixado nele uma lembrança pequena do tamanho certo.
 
 <!-- fim do capítulo 86 -->
 
