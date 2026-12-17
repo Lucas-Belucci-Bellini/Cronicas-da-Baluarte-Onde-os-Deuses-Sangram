@@ -51660,6 +51660,16 @@ O Slayer chegou para verificar a rota de saída. A multidão ocupava a faixa que
 
 — Wade tentaria colocar uma porta gigante no palco. Não dê ideia.
 
+### Estrelas na lataria
+
+Enquanto a equipe remota conferia os dados, o técnico de luz percebeu que a projeção desenhava uma faixa sobre a lataria dos carros estacionados perto do mirante. O vermelho de Dante parecia coberto por constelações; o azul da CHARLIE devolvia pontos de luz em outra direção. Wade anunciou que a festa inventara uma exposição automotiva celeste. A mecânica da CHARLIE pediu que primeiro confirmassem se a luz interferia nas placas de orientação. Não interferia. Os carros estavam parados e os pilotos já tinham encerrado as demonstrações naquela área.
+
+Dante chamou o dono da caminhonete de faróis diferentes para comparar reflexos. O homem disse que seu veículo parecia ter vindo de dois céus, um em cada farol. Wade escreveu “melhor carro intergaláctico que ainda precisa de revisão” no papelão. O piloto respondeu que a revisão acabara naquela manhã; queria apenas ficar ali com os colegas. Optimus observou a rua iluminada e disse que os veículos carregavam histórias de viagem mesmo sem sair do bairro. Dante, pela primeira vez no dia, não tentou transformar a frase em disputa.
+
+Rias chamou Issei para ver a luz sobre o carro da BRAVO. A porta de cor diferente devolvia estrelas mais fracas que o resto da carroceria. Issei disse que preferia assim: dava para reconhecer o reparo. A soldada que dirigia o veículo chegou com uma caixa de comida para o turno da noite e pediu que não fizessem dele peça de exposição permanente. Ficaria mais alguns minutos e depois voltaria ao trabalho. Wade anotou no quadro que o “céu móvel” tinha hora para ir embora. A soldada aprovou o título apenas porque ele lembrava aos visitantes que o carro ainda pertencia à rotina de alguém.
+
+O Slayer chegou ao mirante enquanto a praça tentava escolher o reflexo mais bonito. Rias perguntou qual ele preferia. Ele apontou para uma janela da casa próxima, agora fora do alcance da projeção. Lá alguém podia decidir se veria as luzes ou fecharia a cortina. Não era uma resposta contra os carros; era a condição que permitia aos carros brilhar sem tomar a noite de todo mundo. Em seguida escolheu a caminhonete, porque os dois faróis continuavam diferentes mesmo sob o mesmo céu. Dante protestou que o comandante escolhera por simpatia. Ele respondeu que toda votação de Wade era assim.
+
 ### A contagem que parou
 
 Enquanto aguardavam o sinal remoto, um coro improvisado começou a repetir os últimos números da contagem, apesar de Wade ter anunciado a pausa. Chief pediu ao locutor que explicasse novamente. Wade fez sem ironia: a equipe havia parado por conferência, a transmissão continuava ativa, e ninguém deveria interpretar o silêncio como acidente. A plateia reduziu a voz. Uma criança perguntou se o foguete também esperava as pessoas terminarem de contar. Shockwave respondeu pelo telão que era o contrário: as pessoas esperavam o sistema estar pronto. Houve risos discretos. O menino da miniatura disse que preferia assim, porque não queria que sua nave imaginária partisse antes de todos embarcarem.
@@ -51669,6 +51679,16 @@ Na plataforma remota, a equipe encontrou uma leitura fora da faixa e repetiu o t
 Quando a transmissão iniciou, a plataforma remota apareceu como um ponto branco cercado de escuridão. A engenheira contou os estágios do teste sem revelar informações que a equipe não autorizara compartilhar. Faltando pouco para a partida, o sinal de confirmação demorou. A contagem parou. Algumas pessoas acharam que era parte do show; outras começaram a murmurar que havia ocorrido uma falha. Wade ergueu o microfone, leu o aviso que recebera e disse a verdade: aguardavam uma confirmação, sem emergência no mirante. A plateia esperou.
 
 Shockwave enviou a liberação. O veículo partiu na plataforma remota, visto nos telões e convertido em trilhas de luz acima do distrito. Não houve onda de choque em Kuoh. A projeção atravessou os nove setores, passando pelo Pátio dos Gigantes e pela Praça dos Portais antes de se dissolver sobre o circuito. Jin-Woo usou sombras para mostrar, sobre uma parede, as diferentes formas como crianças haviam desenhado a mesma trajetória. Nenhuma substituía a transmissão. Juntas, faziam o bairro participar dela.
+
+### O mesmo instante em dois lugares
+
+Na Infinity, uma soldada acompanhava a transmissão durante a troca do turno. Sua mãe estava no mirante de Kuoh e enviara uma mensagem dizendo onde se sentara, sem exigir resposta imediata. Milo mostrou à soldada um quadro com o atraso esperado entre a plataforma remota, a nave e o bairro. Não era uma falha se os aplausos chegassem em tempos diferentes. Cada lugar recebia a notícia pelo caminho que podia manter.
+
+A soldada enviou uma fotografia do corredor da Infinity para a mãe. Na imagem, três colegas de uniforme seguravam copos de café e olhavam para uma tela muito menor que o céu projetado de Kuoh. A mãe respondeu com uma fotografia da própria cadeira, vazia ao lado dela. Escreveu que guardaria o lugar para outra noite. A soldada estava de serviço; não fingiu que poderia atravessar o portal só porque a festa parecia próxima. Disse que queria ouvir depois como o filho de uma visitante descrevera o foguete. O menino da miniatura, ao descobrir que alguém na nave queria sua explicação, ensaiou uma frase e depois decidiu que falaria como tinha visto, não como a engenheira falara.
+
+Sirzechs chegou ao mirante com Grayfia quando a contagem estava parada. Achou graça de encontrar o Slayer esperando um sinal de outro mundo com a mesma paciência que dedicara à placa de um banco. Perguntou se a demora o preocupava. O comandante disse que uma pausa anunciada era melhor que uma partida em que ninguém soubesse por que avançava. Grayfia concordou, mas observou que o público precisava de uma explicação, não só de uma luz vermelha. Wade estava dando essa explicação. Pela primeira vez, Sirzechs ouviu o mercenário usar o microfone para reduzir a ansiedade, não ampliá-la.
+
+Quando a confirmação chegou, Kuoh viu a transmissão antes de ouvir a reação da Infinity. A mãe da soldada aplaudiu e, segundos depois, recebeu no telefone o som dos colegas da filha comemorando no corredor. Não era sincronismo perfeito. Era uma resposta atravessando distâncias reais e fictícias. Rias percebeu que a Baluarte não precisava projetar um único céu sobre todos para fazer da noite uma lembrança compartilhada.
 
 ### O aplauso que chegou atrasado
 
@@ -51691,6 +51711,10 @@ O teste terminou antes de a última projeção se apagar. A engenheira recebeu o
 Kezess ficou perto da borda do mirante olhando o lugar onde a trilha sumira. Arthur perguntou o que achara. Ele respondeu que um povo capaz de fazer o céu parecer próximo para quem nunca viajaria nele precisava lembrar que a proximidade era construída por muita gente. Arthur achou a fala inesperadamente gentil. Wade achou longa demais para um cartaz. O Slayer disse que, desta vez, o cartaz não era necessário.
 
 Na descida, Rias encontrou uma soldado recolhendo fitas de orientação para que não soltassem durante a noite. O espetáculo mais distante do festival terminava com alguém cuidando do chão sob os pés da plateia. Ela ajudou a enrolar uma das fitas antes de voltar para a música.
+
+No chão da praça, Wade tentava convencer os pilotos a deixarem os carros sob a última luz por uma fotografia. A soldada da BRAVO precisava sair com a entrega da noite; Dante queria buscar uma peça antes de cobrir o vermelho; a mecânica da CHARLIE tinha desligado o azul e ido descansar. Wade percebeu que seu grande quadro de veículos celestes durara apenas alguns minutos. Tirou uma fotografia dos espaços vazios ao lado dos carros que ficaram. Para ele, parecia a prova de que a melhor festa nunca parava no enquadramento que planejara.
+
+Rias enviou à soldada da Infinity a frase do menino sobre o lançamento. A resposta veio com atraso: ela agradecia a explicação e dizia que, da nave, o foguete parecera menor que o trabalho de quem esperara por ele. Rias mostrou a mensagem ao Slayer. Ele leu, guardou o telefone e olhou para o canto escuro do mirante, ainda visível entre as projeções que se apagavam. A música dos outros setores voltava a ser o som mais forte. Na manhã seguinte haveria novas perguntas, outras rodas e talvez outra disputa por uma vaga na pista. Aquela noite, ao menos, podia terminar sem que ninguém precisasse declarar vencedor o céu.
 
 <!-- fim do capítulo 87 -->
 
