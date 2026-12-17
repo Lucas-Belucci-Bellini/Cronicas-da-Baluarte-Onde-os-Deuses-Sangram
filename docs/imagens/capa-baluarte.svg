@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Crônicas da Baluarte</title>
+  <desc id="descricao">Dois portais luminosos, um dourado e um azul, iluminam a silhueta de uma fortaleza e uma nave no horizonte.</desc>
+  <defs>
+    <linearGradient id="fundo" x2="1" y2="1"><stop stop-color="#0b1323"/><stop offset=".55" stop-color="#171b31"/><stop offset="1" stop-color="#0a101b"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#e7a83d" stop-opacity=".5"/><stop offset="1" stop-color="#e7a83d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="horizonte"><stop stop-color="#d39538"/><stop offset=".5" stop-color="#f4d687"/><stop offset="1" stop-color="#78c9d8"/></linearGradient>
+  </defs>
+  <path fill="url(#fundo)" d="M0 0h1200v420H0z"/>
+  <circle cx="600" cy="210" r="270" fill="url(#aura)"/>
+  <g fill="#e8e5d6" opacity=".65"><circle cx="98" cy="72" r="2"/><circle cx="257" cy="42" r="1.5"/><circle cx="366" cy="114" r="1"/><circle cx="816" cy="57" r="2"/><circle cx="1049" cy="91" r="1.5"/><circle cx="1118" cy="187" r="1"/><circle cx="178" cy="210" r="1"/><circle cx="943" cy="224" r="1.5"/></g>
+  <ellipse cx="421" cy="205" rx="94" ry="148" fill="none" stroke="#e4ac54" stroke-width="12" opacity=".9"/>
+  <ellipse cx="779" cy="205" rx="94" ry="148" fill="none" stroke="#79c7d8" stroke-width="12" opacity=".9"/>
+  <ellipse cx="421" cy="205" rx="68" ry="121" fill="#d89939" opacity=".13"/>
+  <ellipse cx="779" cy="205" rx="68" ry="121" fill="#70c3dc" opacity=".13"/>
+  <path d="M0 355q160-52 310-7 133-70 290-32 144-43 290 21 151-45 310 10v73H0z" fill="#111722"/>
+  <path d="M486 324v-56h35v-35h23v-24h29v24h24v-61h27v61h25v-24h30v24h22v35h34v56z" fill="#090e18" stroke="#d3a256" stroke-width="2"/>
+  <path d="M572 324v-45q28-28 56 0v45" fill="#172131"/>
+  <path d="M473 105h254l-45 17H518z" fill="#a9c8d4" opacity=".68"/>
+  <path d="M484 107h232l-78-31h-74z" fill="#24384c" stroke="#b9c9c9" stroke-width="2"/>
+  <path d="M0 367h1200" stroke="url(#horizonte)" stroke-width="3" opacity=".65"/>
+  <text x="600" y="385" fill="#f7ead5" font-family="Georgia,serif" font-size="25" text-anchor="middle" letter-spacing="5">ONDE OS DEUSES SANGRAM</text>
+</svg>

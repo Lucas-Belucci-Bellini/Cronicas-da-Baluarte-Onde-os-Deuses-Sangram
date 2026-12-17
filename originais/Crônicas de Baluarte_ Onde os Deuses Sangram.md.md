@@ -150818,6 +150818,7 @@ A Alice suspirou e passou a mão no cabelo da filha.
 A Ellie voltou a comer. Mas, do jeito que ela mastigava, devagar, olhando para o Elijah, a Alice sabia que aquilo não ia ficar só no "a gente vai ver".
 
 <!-- fim do capítulo 5 -->
+
 ## Capítulo 6 — O Ddraig não tem certeza
 
 ### Meia-noite
@@ -151340,85 +151341,6 @@ Lá longe, a três quilômetros, o Ddraig parou de sentir.
 
 <!-- fim do capítulo 6 -->
 
-
-### A diferença entre ouvir e entender
-
-Já no começo da manhã, Issei acordou com o barulho de pratos na cozinha. Ficou alguns segundos olhando para o teto, tentando lembrar se tinha sonhado com uma montanha ou com uma raposa. O caderno embaixo do colchão devolveu a resposta antes que ele se lembrasse de todas as perguntas.
-
-Levantou e foi até a mesa. O copo de água deixado por Asia estava vazio. Ele havia bebido o resto durante a madrugada, sem nem perceber. Na cozinha, a mãe perguntava se ele preferia torrada ou arroz. O pai procurava as chaves, que estavam exatamente onde as deixara na noite anterior.
-
-Nada na casa indicava que havia uma nave escondida sobre a cidade.
-
-Issei sentou e pegou a torrada.
-
-**Mãe de Issei:**
-
-— Você está com cara de quem passou a noite acordado.
-
-**Issei:**
-
-— Estudei um pouco.
-
-**Pai de Issei:**
-
-— Matemática?
-
-Issei hesitou.
-
-**Issei:**
-
-— Mais ou menos.
-
-Asia olhou para ele por cima da caneca. Não o desmentiu, mas também não tentou salvar sua explicação.
-
-Depois do café, quando ficaram um instante sozinhos no corredor, ela perguntou:
-
-**Asia:**
-
-— Você pensou no que conversamos?
-
-**Issei:**
-
-— Pensei. Vou falar com o Kiba.
-
-**Asia:**
-
-— Sobre o que está te preocupando?
-
-**Issei:**
-
-— Sobre o que eu sei. E sobre o que não sei.
-
-Asia pareceu satisfeita.
-
-**Asia:**
-
-— Acho que isso é importante.
-
-Issei colocou o caderno na mochila, desta vez sem esconder a capa entre os outros livros. Ainda não estava pronto para mostrar tudo a Rias. Mas havia uma diferença entre preparar uma conversa e preparar uma descoberta que só ele conheceria. Na noite anterior, confundira as duas coisas.
-
-No caminho para a escola, o Ddraig comentou, sem que Issei perguntasse:
-
-**Ddraig:**
-
-*Você não contou sobre a quarta presença.*
-
-**Issei:**
-
-— Porque nem você sabe o que é.
-
-*Exatamente.*
-
-Issei quase tropeçou na própria mochila.
-
-**Issei:**
-
-— Você está concordando comigo?
-
-*Não se acostume.*
-
-Ele soltou uma risada e continuou andando. O mistério permanecia. Pela primeira vez, contudo, ele não sentia que precisava enfrentá-lo antes do sinal da primeira aula.
-
 ## Capítulo 7 — Volta pra casa, garoto
 
 ### O mais calado
@@ -151832,161 +151754,6 @@ O ponto verde apagou. Soap empurrou uma carta sobre a mesa, sem olhar para ela.
 O Ghost não respondeu. Mas ficou ali encostado na parede, olhando para o nada, e o Soap, que conhecia ele havia muito tempo, percebeu que, por baixo da máscara, o Ghost estava quase achando graça.
 
 <!-- fim do capítulo 7 -->
-
-
-### O que um silêncio significa
-
-Na manhã seguinte, Issei chegou à escola mais cedo do que de costume. Encontrou Kiba perto do corredor dos clubes, carregando uma pilha de folhas para a professora responsável pelas atividades extracurriculares.
-
-**Issei:**
-
-— Você tem um minuto?
-
-Kiba olhou o rosto dele, depois as folhas.
-
-**Kiba:**
-
-— Tenho. Mas preciso entregar isso primeiro.
-
-Issei foi junto. Esperaram a professora conferir a lista de presença de um clube, responder a uma pergunta sobre o ginásio e devolver duas folhas com anotações. Issei começou a ficar impaciente, mas não disse nada.
-
-Quando saíram da sala, Kiba parou junto à janela.
-
-**Kiba:**
-
-— Agora pode falar.
-
-Issei contou de novo o encontro com Riley. Desta vez, sem tentar fazê-lo parecer uma história engraçada. Contou também o que ouvira de Ddraig sobre os sinais desconhecidos.
-
-Kiba ouviu sem interromper.
-
-**Kiba:**
-
-— Você disse ontem que tinha ido apenas observar.
-
-**Issei:**
-
-— Eu sei. Só que ele percebeu. E depois eu fiquei pensando que, se fosse alguém fazendo isso comigo, eu também não gostaria.
-
-**Kiba:**
-
-— É um bom começo.
-
-Issei tirou o caderno da mochila e mostrou as anotações. Kiba leu a lista devagar. Não comentou as palavras “rei” nem “espadas” até chegar à última linha.
-
-**Kiba:**
-
-— Esta parte é diferente.
-
-**Issei:**
-
-— Qual?
-
-**Kiba:**
-
-— Você escreveu que o Ddraig reconheceu dois dragões. Não que existam somente dois. É importante não misturar essas coisas.
-
-Issei assentiu.
-
-**Issei:**
-
-— Tem outras duas presenças que ele não conseguiu identificar.
-
-**Kiba:**
-
-— Então é isso que vamos dizer.
-
-**Issei:**
-
-— Para a Buchou?
-
-**Kiba:**
-
-— Para ela. E para a Akeno. Nós não precisamos entregar uma conclusão pronta.
-
-A palavra “entregar” incomodou Issei por um segundo. Ele lembrava da expressão de Rias quando percebera que havia algo na cidade que não conseguia compreender. Não queria aumentar aquela preocupação.
-
-**Issei:**
-
-— Ela já está cansada.
-
-**Kiba:**
-
-— Eu sei. Mas esconder uma dúvida porque alguém está cansado também é decidir por essa pessoa.
-
-Issei ficou quieto. Nunca tinha pensado daquela maneira.
-
-Kiba devolveu o caderno.
-
-**Kiba:**
-
-— E, se você quiser conversar com Riley, vai precisar começar pedindo desculpas. Não perguntando onde ele mora ou o que está escondendo.
-
-**Issei:**
-
-— Acho que ele não vai querer conversar comigo.
-
-**Kiba:**
-
-— Pode ser. Isso também é uma resposta que você vai ter de respeitar.
-
-O sinal tocou. Kiba retomou o caminho para a sala. Issei ficou mais um instante junto à janela, vendo os estudantes passarem pelo pátio.
-
-Riley cruzou o portão com a mochila em um ombro. Não olhou na direção dele. Issei sentiu vontade de chamá-lo e decidiu não fazê-lo naquele momento. Pela primeira vez desde que começara a observar os transferidos, esperou porque aquela era uma escolha, não porque tinha perdido alguém de vista.
-
-### O fim da tarde na casa dos Hyoudou
-
-No fim do dia, Issei encontrou o pai consertando a dobradiça de um armário. A mãe preparava o jantar. Asia tinha espalhado livros sobre a mesa, satisfeita porque finalmente resolvera as frações.
-
-**Pai de Issei:**
-
-— Como foi a escola?
-
-**Issei:**
-
-— Estranha.
-
-**Pai de Issei:**
-
-— Tem dia que é.
-
-O pai apertou um parafuso, testou a porta e fez uma careta quando ela continuou torta.
-
-**Pai de Issei:**
-
-— Quer segurar aqui um segundo?
-
-Issei segurou a porta. O pai ajustou a dobradiça. Não fizeram nenhum discurso sobre confiança ou responsabilidade. Levaram alguns minutos até que o armário fechasse direito.
-
-**Pai de Issei:**
-
-— Pronto. Agora funciona.
-
-Issei soltou a porta e testou o resultado.
-
-**Issei:**
-
-— Por que não chamou alguém para arrumar?
-
-**Pai de Issei:**
-
-— Porque eu sabia o que estava errado. Só precisava de outra pessoa segurando a peça.
-
-Issei achou que a comparação era óbvia demais para comentar. Ainda assim, guardou-a consigo.
-
-Quando Rias telefonou perguntando se ele estaria disponível no dia seguinte, ele respondeu que sim. Depois acrescentou, antes de perder a coragem:
-
-**Issei:**
-
-— Buchou, eu tenho uma coisa para contar. Não é uma emergência. Só uma coisa que eu não entendi direito.
-
-Do outro lado da linha, Rias ficou um instante em silêncio.
-
-**Rias:**
-
-— Então nós vamos ouvir amanhã.
-
-Issei agradeceu. Desligou e sentou para jantar com a família. Era uma noite comum. Essa normalidade não resolvia o mistério dos alunos novos, mas lembrava por que ele não queria transformar tudo em uma briga.
 
 ## Capítulo 8 — Papéis perfeitos demais
 
@@ -153833,6 +153600,7 @@ O professor apareceu à porta e ouviu a última frase.
 Os dois concordaram. Quando os primeiros alunos do clube chegaram, Kiba e Erika estavam guardando os equipamentos danificados, não se preparando para um duelo. O professor decidiu que aquele era um começo melhor.
 
 <!-- fim do capítulo 10 -->
+
 ## Capítulo 11 — O cheiro das sombras
 
 ### O corredor
@@ -156472,6 +156240,7 @@ Mais tarde, no caderno do clube, Kiba anotou que a organização da atividade es
 
 
 <!-- fim do capítulo 15 -->
+
 ## Capítulo 16 — O Vali na porta
 
 ### Branco
@@ -202722,161 +202491,797 @@ O jantar terminou com comida suficiente para quem chegara tarde. A equipe apagou
 
 <!-- fim do capítulo 78 -->
 
-## Capítulo 79 — A noite mais alta
+## Capítulo 79 — O distrito acorda
 
-### Preparação do encerramento
+### Depois da última mesa
 
-No nono dia, a praça recebeu a maior programação: música, apresentação de veículos, churrasco e uma homenagem aos moradores que tinham ajudado a construir os setores. A equipe verificou as rotas e distribuiu pulseiras. As churrasqueiras funcionaram em turnos, com cozinha separada e água disponível por toda parte.
+Rias ainda tinha no bolso um bilhete da demonstração de carros do dia seguinte. No verso, alguém escrevera o horário da troca dos portais. A informação não parecia romântica, mas permitia que ela levasse Issei à exposição e voltasse a tempo de receber o irmão. Guardou o papel enquanto as linhas de cor acendiam no chão. O festival tinha escala impossível; seu dia continuaria sendo feito de encontros marcados por pessoas que esperavam vê-la.
 
-Deadpool queria chamar a noite de “o caos definitivo”. O Slayer riscou o nome do cartaz.
-
-**Deadpool:**
-
-— “A grande noite”?
-
-**Rias:**
-
-— “Noite de encerramento”.
-
-**Deadpool:**
-
-— Vocês são muito bons em tirar o brilho das coisas.
-
-**Price:**
-
-— E em evitar incêndios.
-
-### A apresentação
-
-O Optimus e o Bumblebee participaram da abertura. Os carros desfilaram devagar na pista fechada, sem competição. A música aumentou até o limite aprovado e a praça inteira cantou junto. Não houve explosões, invasões ou portais surpresa. Deadpool declarou que aquilo era uma injustiça contra a tradição.
-
-**Slayer:**
-
-— A tradição continua amanhã.
-
-**Deadpool:**
-
-— Essa frase é ameaçadora.
-
-### O discurso de Rias
-
-Rias agradeceu aos moradores e à Baluarte por terem ouvido as regras. Issei falou depois, sem discurso preparado, sobre como era estranho morar perto de uma nave e acabar tratando os pilotos como vizinhos.
+O oitavo dia terminara com Kratos apagando a grelha e a criança escolhendo pão em vez da receita mais apimentada. Rias pensou que finalmente havia visto a festa inteira. Então a iluminação da avenida central diminuiu, e nove linhas de cor apareceram no chão, uma para cada setor. Não eram sirenes. As casas continuaram acesas, e os soldados que moravam nelas não correram para posições de combate. Abriram as portas para receber as delegações esperadas na manhã seguinte.
 
 **Issei:**
 
-— Eu ainda não entendi os nove setores. Mas sei onde bater quando preciso de ajuda.
+— Isso ainda estava escondido?
 
-O Slayer estava perto do palco. Acenou para ele. Dessa vez, o público viu.
+**Slayer:**
 
+— A estrutura, não. A programação, um pouco. Wade só recebe a lista completa depois que a oficina confirma que não há nada preso ao palco com fita.
 
+Deadpool, que ouvira do outro lado da praça, informou que fita era uma tecnologia subestimada. Price pediu que devolvesse a prancheta antes de defender a tese. Rias riu, mas acompanhou o Slayer até o mapa colocado na entrada. Os 27 quarteirões não eram um espaço vazio comprado para um espetáculo. Eram ruas onde soldados da Baluarte moravam, cozinhavam, reparavam veículos e dormiam quando o turno permitia. As casas de Issei e Rias continuavam próximas, com acesso próprio. O caminho dos visitantes precisava passar por esse bairro sem transformar cada porta residencial em atração.
 
-### O último ensaio
+### Nove setores, uma vizinhança
 
-No nono dia, as equipes prepararam as atrações finais. A praça receberia uma apresentação dos Autobots, uma exibição de veículos da oficina, música ao vivo, mesas comunitárias e um desfile de lanternas no encerramento. A equipe de segurança percorreu cada rota. Os moradores escolheram onde queriam assistir e quais ruas continuariam livres.
+O mapa tinha outra dificuldade: todos sabiam chegar ao palco, mas uma equipe vinda de fora não sabia sair dali para a própria hospedagem. As setas de retorno ficavam pequenas quando a luz cenográfica acendia. Sona pediu que apagassem a projeção por um minuto e caminhou com Rias desde a mesa até a rua residencial. Na terceira esquina, a placa “saída” apontava para um portão que abriria apenas no dia seguinte. A soldado que morava ao lado explicou que usava aquele caminho para voltar do turno e que ninguém a consultara quando a placa fora instalada.
+
+VEGA tinha seguido o desenho aprovado. O desenho estava errado. O Slayer ouviu sem procurar um culpado no turno da montagem. Pediu que a soldado mostrasse o caminho que usava. Ela levou o grupo por uma rua com menos luz, onde as casas ficavam a poucos passos das instalações do festival. Rias ouviu panelas, uma conversa sobre uniformes lavados e uma televisão ligada. A rota de retorno passaria ali apenas para residentes; visitantes seriam encaminhados por uma passagem paralela. VEGA redesenhou ambas e fez os painéis indicar qual servia a qual grupo.
+
+**Sona:**
+
+— Isso é o que significa dizer que os 27 quarteirões têm moradores.
+
+**Slayer:**
+
+— E que os moradores são da Baluarte. Se não perguntarmos a eles, não adianta dizer que organizamos a festa para nossa gente.
+
+Issei quis saber se haveria alguma restrição de som. A soldado disse que motores, música e gente cantando no caminho de casa não a incomodavam. O que a faria levantar da cama seria o estrondo de uma bomba caindo. Deadpool, que aparecera com uma caixa de luzes, perguntou se a frase incluía os efeitos sonoros do palco. O Slayer pegou a lista dos efeitos. Eram gravações, sem explosões reais. A soldado pediu que deixassem o horário no quadro da rua para ninguém acordar achando que a guerra tinha alcançado Kuoh. Wade prometeu escrever “barulho de mentirinha” em letras grandes. Sona preferiu “efeitos cenográficos”. A placa usou a expressão dela e uma ilustração dele.
+
+No fim do teste, a soldado encontrou o próprio nome no quadro de plantões de amanhã. Poderia assistir ao show depois de sair. Não pediu que mudassem a escala; apenas quis que o trajeto de volta continuasse livre quando a plateia se espalhasse. O Slayer anotou. Rias percebeu que esse tipo de pedido talvez nunca entrasse numa canção sobre a Baluarte, mas determinava se a festa seria lembrada com prazer pelos que acordariam ali depois.
+
+VEGA projetou o mapa sobre uma mesa comum. Três quarteirões por setor: entrada e informação; oficinas; circuito fechado; mesas; palcos; pátio dos gigantes; portais; arena; mirante. A linha da corrida não atravessava as ruas das casas. Os portais tinham filas separadas e paravam de receber pessoas antes da troca de turno da Infinity. No pátio, Jaegers e máquinas de guerra ficariam com sistemas de demonstração inertes. A parte que parecia absurda era, justamente, a mais fácil de fotografar. A parte que demorara a noite inteira fora negociar por onde alguém com um prato quente voltaria à própria casa quando o palco enchesse.
+
+Uma soldado apontou para a rua onde morava. O mapa enviava visitantes por um atalho que existia no desenho, mas passava diante da janela de quem entraria de serviço ao amanhecer. VEGA redesenhou a linha. Slayer não alegou que ela deveria aceitar barulho por ser da Baluarte. Ela aceitava motores e música; queria que a porta não virasse corredor. Issei percebeu a diferença. O bairro não temia uma festa. Queria continuar sendo bairro durante ela.
 
 **Rias:**
 
-— Parece que todo o bairro vai estar aqui.
-
-**Price:**
-
-— Quase todo. Alguém precisa ficar no plantão.
+— Você montou uma cidade dentro da cidade.
 
 **Slayer:**
 
-— Turnos curtos. Depois todos participam.
+— Ela já existia. Estamos pedindo emprestadas as ruas comuns por alguns dias. Se eu fingir que são cenário, quem mora aqui vai me lembrar na próxima assembleia.
 
-### A conversa no portão
+### A primeira chegada
 
-Um dos moradores perguntou ao Slayer se ele tinha medo de que o evento saísse do controle.
+Dois artistas da Terra Oca discordaram sobre onde sua apresentação deveria acontecer. Um queria o palco principal; outro dizia que a ressonância do instrumento só faria sentido num espaço menor, onde os ouvintes pudessem responder. Rias foi chamada porque ambos a conheciam de uma delegação anterior. Não escolheu por prestígio. Pediu que explicassem o que o público precisaria ver e ouvir. VEGA calculou que o palco pequeno receberia o primeiro grupo e os telões transmitiriam a resposta para o corredor central. O artista que preferia a praça temeu parecer excluído. Slayer disse que o tamanho do palco não seria anúncio de importância e pediu que o programa apresentasse os dois pelo trabalho, sem ranking. Eles aceitaram fazer um ensaio antes de decidir a duração.
 
-**Slayer:**
+O ensaio não aconteceu naquela noite. O técnico pediu que descansassem para preservar o instrumento e a voz. Deadpool anunciou que havia sido derrotado pela recomendação mais sensata do festival. A produtora respondeu que a recomendação vinha de alguém cujo trabalho era garantir que o show existisse amanhã. Por alguns minutos, os visitantes e a Baluarte concordaram em fazer a coisa menos espetacular disponível: guardar as caixas e dormir.
 
-— Tenho.
+O primeiro grupo de convidados não veio por portal. Chegou numa pequena caravana pela rua de acesso, trazendo roupas de palco, instrumentos e uma pergunta que ninguém no posto esperava: onde poderiam guardar um cenário feito de papel fino sem que o vento dos veículos o destruísse? O guarda consultou o mapa. A área de carga prevista ficava perto da garagem, onde os motores ainda eram testados. Sugeriu o depósito do Palco das Vozes, mas não podia abrir a porta sem o responsável. O Slayer apareceu antes que a conversa virasse impaciência.
 
-**Morador:**
+— Você não precisa resolver isso sozinho — disse ao guarda. — Chama a produção do palco. Eles conhecem a carga.
 
-— E mesmo assim autorizou?
+O responsável veio com um carrinho. Conferiu que os painéis caberiam na passagem e pediu que a caravana avançasse até uma cobertura lateral. Um dos músicos comentou que esperava encontrar máquinas impossíveis, não um homem medindo uma porta. O Slayer respondeu que máquinas impossíveis custavam ainda mais para consertar quando alguém ignorava a medida. A piada fez o visitante aceitar o atraso sem sentir que a apresentação era menos importante.
 
-**Slayer:**
+Rias acompanhou a chegada de uma segunda delegação, formada por técnicos da PPDC que vinham explicar uma exposição de Jaegers. Traziam uma maquete, fotografias autorizadas e uma caixa com peças de manutenção. Na lista enviada ao festival, a caixa fora descrita como “material de demonstração”, expressão que a segurança interpretara como equipamento ativo. Chief pediu que abrissem o recipiente no setor de inspeção. A técnica responsável ficou irritada: nada ali poderia ser ligado. O Slayer ouviu a explicação, viu as peças e pediu que corrigissem a descrição no registro. Não dispensou a inspeção porque conhecia a equipe; também não a prolongou para mostrar autoridade. A caixa seguiu para o pátio com os técnicos.
 
-— Medo não decide sozinho. A gente prepara, observa e muda o plano se precisar.
+— Agora entendo por que a palavra “visitante” não basta — disse Rias.
 
-**Morador:**
+— Nem “soldado” — respondeu Chief. — Um mora aqui e está de folga. Outro está de serviço. O caminho de cada um muda.
 
-— Parece diferente de como a Baluarte costuma ser descrita.
+Na entrada, uma placa dizia onde pedir ajuda sem exigir que alguém conhecesse a cadeia de comando da Baluarte. Uma menina perguntou ao guarda se podia levar a avó até uma mesa com menos barulho. O soldado indicou a Praça das Mesas, mas percebeu que a rota passava pelo ensaio de um palco. Chamou uma colega que conhecia o caminho pela sombra. A avó agradeceu; a menina perguntou se o guarda também poderia ir ao show quando acabasse o turno. Ele disse que trocaria de posto antes do fim da música.
 
-**Slayer:**
+Rias olhou para as casas atrás deles. Se a Baluarte tivesse montado apenas uma fachada impressionante, as pequenas dúvidas se acumulariam até que ninguém aproveitasse o dia. O distrito começava a funcionar porque havia gente que podia responder a uma pergunta banal sem precisar chamar o comandante para cada placa.
 
-— A Baluarte também sabe ouvir. Só não é a parte que contam primeiro.
+Um portal de serviço trouxe caixas de ingredientes da Terra Oca. O responsável pela cozinha recusou metade: a lista tinha unidades de medida de outro mundo e ninguém sabia se “um barril” significava o mesmo volume. Jin-Woo apareceu com duas sombras carregando recipientes etiquetados. Price pediu que as deixasse ao lado da balança, não no meio da fila. Uma sombra obedeceu. A outra ficou segurando um barril no ar, aguardando uma instrução que não recebera. Deadpool colocou um chapéu de cozinheiro sobre a massa escura. Jin-Woo tirou o chapéu sem deixar o barril cair.
 
-### O começo da noite mais alta
+— Se a criatura consegue carregar uma tonelada, consegue esperar trinta segundos — disse Jin-Woo.
 
-Ao anoitecer, as lanternas foram distribuídas. Cada uma tinha uma luz fria e segura, programada para apagar no horário combinado. As crianças escreveram desejos em pequenos cartões e prenderam nos cordões. O Optimus ergueu a primeira fileira para que todos vissem.
+— A fila não — respondeu a cozinheira.
 
-Deadpool subiu ao palco, olhou para a praça cheia e esqueceu a piada que havia preparado.
+Foi ela quem decidiu a ordem. As sombras levaram suprimentos conforme as medidas eram confirmadas, e o portal voltou a funcionar sem bloquear os visitantes. Rias observou que um monarca capaz de mover um exército inteiro estava recebendo ordens de uma cozinha. Jin-Woo pareceu achar isso perfeitamente razoável. O jantar não sairia da sombra se faltasse sal na bancada.
 
-**Deadpool:**
+### O quarto aceso
 
-— Eu queria dizer alguma coisa muito engraçada. Mas… obrigado por terem vindo.
+Na última ronda, a soldado do mapa passou pela banca de bicicletas. O mecânico havia deixado um bilhete para a menina: poderia retirar o veículo cedo, antes de o público ocupar a avenida. Rias leu a hora e percebeu que era anterior à primeira atração. O festival fora planejado por meses; uma retirada combinada na véspera ainda mudava a experiência de quem morava ali. A soldado colocou uma luz pequena junto à porta para que a criança a encontrasse sem atravessar a área de carga.
 
-A Rias olhou para ele, surpresa. Deadpool percebeu e recuperou o tom.
+Antes de dormir, o Slayer recebeu uma mensagem de uma das equipes de terra. O grupo não pedia autorização de combate. Queria confirmar se poderia manter aberta uma banca de reparos de bicicletas durante a programação maior, já que a rua técnica receberia carros de exposição. Price pensara em fechar tudo que não estivesse na lista. A soldado explicou que a banca servia moradores do bairro e que uma criança deixara a bicicleta ali para buscar no dia seguinte. O Slayer pediu a rota de acesso. Havia espaço para a banca sem invadir a pista. Price atualizou o quadro e reconheceu que a vida do distrito não precisava parar para a festa parecer organizada.
 
-**Deadpool:**
+— Eu comprei uma área para minha gente morar — disse o Slayer a Rias mais tarde, quando ela perguntou sobre a mensagem. — Se o evento impedir alguém de buscar a própria bicicleta, o mapa está errado.
 
-— Pronto. Momento sincero concluído. Música!
+Rias pensou nos nove setores iluminados. O maior Evento Histórico da Baluarte começava com um limite muito pequeno: a bicicleta voltaria para sua dona. Ela não precisava saber ainda como o céu do mirante seria transformado; bastava entender por que o comandante se lembraria daquela banca quando todo mundo olhasse para cima.
 
-A banda começou. O Slayer permaneceu entre os convidados, não no portão.
+Mais tarde, Rias e Issei caminharam para casa pelo caminho que VEGA acabara de corrigir. Havia música distante, um motor sendo testado na oficina e soldados conversando numa varanda sobre quem lavaria a louça. Issei perguntou se o Slayer tinha intenção de dormir antes do dia maior. Rias viu a luz da casa dele acesa quase ao lado da sua. Então apagou. Um minuto depois, a oficina o chamou pelo rádio para perguntar sobre uma peça de exposição. Ele respondeu que o responsável era o mecânico de plantão e que a peça não sairia sem assinatura. A luz não voltou.
 
+**Issei:**
 
-
-
-### A manhã do encerramento
-
-O nono dia começou com uma inspeção geral. A equipe revisou as rotas, as estruturas, a clínica e o acesso ao portal. Os moradores escolheram lugares de onde assistiriam ao desfile e quais ruas manteriam livres. Ninguém foi convocado para trabalhar; os turnos foram preenchidos por voluntários e equipes.
-
-Rias ajudou a organizar as lanternas. Issei e Sairaorg fizeram uma última volta pela praça. O Slayer conferiu os nomes da equipe de plantão e liberou cada pessoa depois de concluir o turno.
-
-### O portão depois da pergunta
-
-O morador que havia perguntado sobre o medo voltou com uma cadeira dobrável. Queria assistir à final sem entrar na arquibancada cheia. Price mostrou um ponto de observação junto ao portão, fora da rota dos carros e perto da saída residencial.
-
-**Morador:**
-
-— Você não tentou me convencer a gostar da festa.
-
-**Slayer:**
-
-— Eu queria que você pudesse voltar para casa quando quisesse. Gostar é decisão sua.
-
-Deadpool trouxe uma garrafa de água e, surpreendentemente, não ofereceu propaganda do evento. O morador aceitou a cadeira, mas deixou claro que ainda achava o som alto. Price anotou o comentário para a revisão da manhã seguinte. A Baluarte tinha recebido uma visita sem transformá-la em voto favorável.
-
-### Lanternas de todo o bairro
-
-Quando escureceu, cada setor trouxe uma lanterna para a praça. As crianças escreveram desejos em cartões; os adultos escreveram agradecimentos. O Optimus ergueu a primeira fileira, depois passou as lanternas para que a luz percorresse a multidão.
-
-Deadpool subiu ao palco, olhou a praça cheia e esqueceu a piada que preparara.
-
-**Deadpool:**
-
-— Eu queria dizer algo engraçado. Mas obrigado por terem vindo.
+— Ele conseguiu mesmo delegar.
 
 **Rias:**
 
-— Você pode guardar a piada para amanhã.
+— Pelo menos até alguém descobrir onde está o interruptor da churrasqueira do Wade.
+
+Do outro lado da rua, Price já tinha descoberto. A churrasqueira estava desligada. O distrito pôde descansar algumas horas antes de acordar para a maior programação que a Baluarte já anunciara.
+
+<!-- fim do capítulo 79 -->
+
+## Capítulo 80 — Três palcos, uma cidade
+
+### Três músicas ao mesmo tempo
+
+Antes de qualquer ensaio, o Slayer encontrou a produtora do palco principal tentando explicar a um artista visitante por que ninguém lhe pedira traje formal. Ele trouxera roupa de apresentação e confundira a ausência de ternos entre os organizadores com falta de interesse. A produtora mostrou os soldados de uniforme, as ferramentas e os pontos de comunicação. Estavam vestidos para a função que cumpriam. Quem subisse ao palco usaria o que fosse adequado à própria arte; ninguém precisava imitar a aparência de outro mundo para ser recebido. O visitante relaxou quando viu a mesma regra aplicada a Dante, que chegara de casaco, e a Kratos, que não pretendia mudar coisa alguma para uma fotografia.
+
+Rias reconheceu uma postura que vira em reuniões da Baluarte. O Slayer não julgava respeito pela semelhança das roupas. Perguntou ao artista o que sua apresentação exigia: espaço para mover o instrumento e um banco firme. A produtora providenciou ambos. O visitante respondeu que preferia isso a uma recepção solene com o banco errado.
+
+Na manhã do nono dia, o primeiro som não veio do palco principal. Veio de três lugares. Um quarteto de Dicathen afinava instrumentos sob uma cobertura leve; uma banda de Hong Kong testava os microfones perto das mesas; no mirante, técnicos da Infinity calibravam uma apresentação que usaria o céu como tela. VEGA mostrou a Slayer um desenho de ondas sonoras que se cruzavam bem no meio do corredor central. Se todos começassem juntos, ninguém ouviria a própria apresentação.
+
+Deadpool ofereceu uma solução: fazer os três grupos tocarem a mesma música, cada um ignorando os outros. A banda de Hong Kong recusou. O quarteto quis ouvir a proposta antes de recusá-la. O Slayer pediu a cada responsável cinco minutos de ensaio e levou Rias para o ponto onde as ondas se encontravam. Ali a melodia se tornava ruído. Não era risco de batalha; era o tipo de falha que transformava um festival grandioso numa experiência cansativa.
+
+**Slayer:**
+
+— Separar as caixas do palco dois. A música do mirante pode usar fones no ensaio e abrir no espetáculo. Wade, você não é o quarto palco.
 
 **Deadpool:**
 
-— Amanhã tenho uma caixa inteira.
+— Ainda.
 
-A música começou. O Slayer ficou no meio dos convidados, não no portão.
+Chief confirmou a mudança. Não comandava artistas, mas organizava turnos, caminhos e pontos de comunicação. Uma cantora pediu que retirassem dois guardas de uniforme da frente do palco porque o público pensaria que havia uma emergência. Chief explicou que eram os responsáveis pela passagem técnica. Os dois mudaram de posição, permanecendo equipados e visíveis para quem precisava encontrá-los. A cantora testou o microfone outra vez e disse que agora podia enxergar a plateia.
 
+### O palco que não cabia no mapa
 
+O ensaio do instrumento chegou com uma surpresa que os números não mostravam. Quando a primeira nota saiu, uma visitante de outra realidade reconheceu a sequência como parte de uma canção fúnebre. Para o músico, era uma abertura de celebração. A mulher não pediu que parassem; queria apenas saber o que seria anunciado antes da apresentação para que seus acompanhantes não pensassem que havia ocorrido uma perda. Rias conversou com os dois. O músico não pretendia apagar o significado que a melodia tinha para os visitantes. A mulher não queria transformar a própria tradição na única tradução possível. Escreveram uma introdução breve que nomeava as duas leituras, e o artista decidiu tocar a segunda parte da peça, menos ambígua, primeiro.
 
+Slayer ouviu o ajuste e se lembrou de quando chegara a Argent D'Nur sem conhecer a palavra para uma ordem simples. Perguntou ao músico se a mudança feria a apresentação. Não, respondeu ele; agora as pessoas entenderiam que a música começava numa pergunta. Deadpool tentou resumir aquilo no microfone e ficou, pela primeira vez, sem uma piada imediata. Rias sugeriu que deixasse o músico apresentar a própria peça. Wade entregou-lhe o microfone com uma reverência exagerada, mas ficou quieto enquanto a primeira nota se espalhava pelo palco.
+
+A transmissão mostrou rostos diferentes: alguns fecharam os olhos; outros procuraram a origem da luz no teto. Um soldado que voltara de serviço parou ao lado da irmã e ouviu até o fim. Não era o show mais alto do festival. Rias percebeu que a Baluarte havia construído uma praça imensa e mesmo assim conseguira preservar um momento que precisava de silêncio.
+
+A estrutura principal era larga o suficiente para receber apresentações de mundos diferentes sem desmontagem completa. Ainda assim, uma delegação trouxe um instrumento que só funcionava com uma ressonância mágica específica. Arthur reconheceu o padrão antes de os técnicos tentarem ligá-lo à rede elétrica. Pediu que mantivessem a demonstração na área de contenção da arena, com transmissão ao palco. O músico reclamou que uma tela não substituía estar diante do público. Rias foi ouvi-lo. Descobriu que a parte importante da apresentação era a resposta das pessoas ao som, não a presença física do objeto.
+
+Shockwave propôs uma solução: um microfone isolado e retorno imediato nos três telões, enquanto uma pequena plateia acompanharia de perto na arena. O músico testou. A ressonância atravessou o sistema como luz dourada, sem tocar as estruturas do palco. Nas arquibancadas, crianças ergueram os braços para ver as formas que o som desenhava no ar. O artista admitiu que nunca o tinham ouvido de tão longe. Arthur ficou satisfeito por não ter ligado o instrumento à tomada comum.
+
+### A lista de quem não aparecia
+
+O emblema perdido acabou levando à revisão de fechos em outras peças de uniforme usadas no festival. Não era uma reforma de toda a Baluarte naquela manhã. A oficina separou um lote de substituição para quem estivesse de serviço nos setores mais movimentados. Chief avisou aos soldados que podiam pedir o ajuste sem apresentar uma história heroica para justificar a troca. A mulher da limpeza encontrou menos emblemas no chão no dia seguinte; considerou esse resultado melhor que qualquer agradecimento formal.
+
+Nos bastidores, a mulher da limpeza mostrou a Rias uma segunda planilha. Não era sobre lixo. Registrava objetos perdidos: uma luva infantil, uma peça de figurino, três bilhetes de portal e um pequeno emblema de equipe. A organização tinha decidido deixar tudo num balcão do Portão da Baluarte, mas ninguém anunciara o local durante os shows. Rias ajudou a levar o emblema até lá. Pertencia a um soldado que voltaria ao turno naquela noite e não queria explicar ao chefe como perdera a identificação numa apresentação de música.
+
+Chief encontrou o homem antes da troca. Pediu que conferisse o emblema, registrou a devolução e não fez sermão. O soldado contou que o havia retirado para uma fotografia com a filha. A menina aparecera com um uniforme de brinquedo e insistira em colocar os dois símbolos lado a lado. O emblema escorregara no momento da foto. Chief sugeriu um fecho melhor para o dia seguinte. A mulher da limpeza disse que já encontrara outros dois caídos na semana e pediu que a oficina testasse a peça. O problema virou tarefa de manutenção, não piada contra um pai distraído.
+
+Rias voltou ao palco quando a banda de Hong Kong começava a tocar. A filha do soldado estava na primeira fila, mostrando a fotografia a quem quisesse ver. O Slayer apareceu com uma pequena sacola de fechos novos da oficina. Entregou-a a Chief e não ficou esperando aplauso. Uma festa que reunia mundos também podia melhorar um uniforme por causa de um objeto perdido no chão.
+
+Rias acompanhou o Slayer por trás dos painéis. Havia técnicos trocando cabos, cozinheiros medindo água, soldados indicando o caminho de volta às casas. Uma mulher da limpeza reclamou que os cartazes apontavam para o palco e não para os recipientes de descarte. Deadpool se ofereceu para desenhar setas gigantes. Ela pediu setas legíveis. Ele a acompanhou até a primeira placa, fez um desenho simples e foi elogiado por não acrescentar um rosto nele. Ficou ofendido durante quinze segundos.
+
+**Rias:**
+
+— Você não está vendo metade dos shows.
+
+**Slayer:**
+
+— Se eu precisar ouvir cada música pessoalmente para acreditar que o setor funciona, montei a equipe errada. Mas vou ver o fim daquela apresentação quando a cozinha terminar a troca.
+
+Rias notou que ele falava bastante com todo mundo. Perguntava o que faltava, respondia a uma provocação, corrigia uma informação, aceitava uma correção. O comandante que ela encontrara em combate não era um homem condenado ao silêncio. Estava, naquela manhã, ocupado demais para fingir que sua imagem era mais importante que a festa.
+
+### A primeira nota inteira
+
+O artista do instrumento mágico encontrou a visitante que reconhecera a melodia fúnebre. Ela contou que a segunda parte lhe lembrava uma celebração familiar. Ele disse que ambas tinham origem numa despedida antiga em seu mundo. Não precisaram decidir qual interpretação venceria. Trocaram os nomes das músicas que gostavam de tocar em casa. Rias viu os dois saírem por caminhos diferentes da praça, cada um levando uma pergunta que não havia trazido.
+
+Mais tarde, VEGA reuniu em um painel a programação atualizada. A apresentação que atrasara por causa do vocalista aparecia no horário real, sem fingir que fora planejada assim. A banda pediu que não anunciassem culpa de ninguém. O sistema usou a frase “ordem ajustada para a apresentação”. Rias viu o músico chegar à arquibancada com a avó, agora sentada confortavelmente. O episódio deixara uma mudança pequena no painel e uma lembrança boa para os dois. A Baluarte podia controlar palcos gigantes; não controlava o tempo que alguém precisava para acompanhar a família até a cadeira.
+
+No intervalo seguinte, a banda de Hong Kong perdeu um vocalista por um motivo que nem a Baluarte podia resolver com poder: ele ficara preso numa conversa com a avó, que não encontrava o caminho da arquibancada. O músico avisou que chegaria em dez minutos. Wade se ofereceu para cantar a primeira canção. A banda, Chief e metade da plateia disseram não ao mesmo tempo. A cantora principal preferiu trocar a ordem do repertório e começar por uma peça instrumental. O Slayer perguntou se ela precisava de outro microfone ou de mais tempo. Precisava que a entrada lateral continuasse livre quando o colega chegasse. Ele pediu isso à equipe do setor.
+
+Rias encontrou a avó no caminho, guiada por uma soldado que morava na rua. Ela reconheceu o neto no telão e reclamou que ele sempre achava que podia correr mais que o relógio. Chegou à arquibancada quando a peça instrumental terminava. O vocalista entrou na música seguinte, sem que a plateia soubesse que a ordem fora alterada. Depois agradeceu à equipe, não ao Slayer especificamente. O comandante pareceu preferir assim.
+
+No palco do quarteto, um cabo se soltou de uma luz cenográfica e deixou um lado da apresentação na sombra. Um técnico pediu três minutos para prender a peça. O músico disse que podia continuar sem aquela luz. A produtora concordou, mas desligou o circuito até que a área fosse conferida. O público viu a segunda canção quase no escuro, iluminada apenas pelas formas do instrumento. Algumas pessoas a acharam mais bonita. O técnico não aceitou isso como motivo para deixar o cabo solto: antes do próximo grupo, fixou-o corretamente. Rias gostou da distinção entre transformar um imprevisto em arte e usá-lo como desculpa para ignorar o reparo.
+
+No mirante, Shockwave confirmou que a apresentação noturna aguardava o sinal da plataforma remota. Wade pediu uma prévia nos telões. Recebeu um diagrama sem os detalhes que a equipe ainda precisava verificar. Disse que parecia uma lição de geometria. Shockwave respondeu que, se ele esperasse até a noite, veria a diferença. O Slayer ouviu a troca e perguntou ao sistema se a equipe tinha tempo de descanso antes da transmissão. Tinha. Mandou que o usassem. O maior festival da Baluarte não precisava de técnicos exaustos para parecer grande.
+
+**Akeno:**
+
+— Você está perdendo a parte mais divertida por perguntar quem dormiu.
+
+**Slayer:**
+
+— Estou tentando não perder a parte em que todo mundo chega ao final inteiro. Depois quero ouvir a banda. Se Wade tocar o microfone outra vez, você me chama.
+
+Akeno prometeu chamar. Encontrou-o meia hora depois na arquibancada, ouvindo uma música que não reconhecia. Ele perguntou quem a escrevera. Ela apontou para um dos músicos de Hong Kong. O Slayer ficou até o fim e foi agradecer. O artista comentou que esperava uma pergunta sobre o volume do palco. Recebeu uma sobre a letra. A resposta ocupou o tempo de duas músicas, e o comandante ouviu sem consultar o rádio a cada frase.
+
+Quando os três palcos finalmente tocaram em horários alternados, a cidade pareceu ganhar profundidade. A música do quarteto acompanhou os visitantes até o portal; a banda de Hong Kong recebeu os que vinham da garagem; o mirante aguardou o pôr do sol. Ninguém precisou competir pelo volume. Deadpool, no microfone entre atrações, anunciou que a Baluarte acabara de inventar uma tecnologia revolucionária chamada “esperar a vez”. Chief cortou a transmissão antes que a frase ganhasse uma segunda parte.
+
+O Slayer ouviu a primeira música inteira ao lado de Rias, sem tirar o uniforme nem a arma segura no suporte. Uma criança perguntou se ele era parte da exposição. Ele respondeu que não, mas podia mostrar onde estava o palco seguinte. A menina apontou para a placa desenhada por Wade e disse que já sabia. O Slayer reconheceu, contra a vontade, que o desenho funcionara.
+
+<!-- fim do capítulo 80 -->
+
+## Capítulo 81 — A rua dos motores
+
+### O carro que ninguém podia tocar
+
+Na Rua das Oficinas, uma faixa anunciava a exposição de veículos personalizados. Sob ela, um carro azul permanecia coberto por tecido cinza. Dante queria saber por que o dono o guardava se viera para mostrá-lo. O mecânico respondeu que a apresentação seria ao meio-dia e que, até lá, ninguém tocaria nos ajustes. Dante aproximou o dedo do tecido apenas para ver o homem levantar a chave de roda. Vergil, ao lado, observou que uma ameaça sem espada ainda podia ser convincente.
+
+**Dante:**
+
+— Eu só queria ver a pintura.
+
+**Mecânico:**
+
+— E eu só quero que o freio passe na inspeção antes de você inventar uma corrida.
+
+O Slayer chegou com Issei. Disse que a inscrição na exposição não autorizava ninguém a usar a pista. O mecânico abriu o capô para mostrar o trabalho feito por três soldados que moravam no setor: uma peça de um veículo da Infinity adaptada apenas como interface de diagnóstico, suspensão reconstruída para o circuito fechado e uma pintura com linhas que lembravam portais. Nenhum sistema de combate estava ligado ao carro. O orgulho dos três vinha de fazê-lo percorrer a curva mais lenta sem perder estabilidade, uma façanha menos vistosa que qualquer arma da Baluarte.
+
+### Rivalidade com regra
+
+O carro de Dante chegou à inspeção com uma pintura recém-feita que ainda cheirava a oficina. Vergil olhou para o capô e disse que o desenho parecia mais rápido que o motor. Dante respondeu que bastaria uma volta para descobrir. A mecânica responsável pelo circuito não entrou na disputa. Pediu que ambos mostrassem pneus, freios e os suportes usados para prender equipamentos que não faziam parte do carro original. Vergil trouxe a ficha completa. Dante trouxe a ficha dobrada dentro de uma luva e faltava uma assinatura.
+
+— O carro está pronto — disse ele.
+
+— A assinatura indica quem conferiu a peça depois do último ajuste — respondeu a mecânica. — Pode ser você. Faça a inspeção comigo.
+
+Dante passou dez minutos ao lado dela, apontando cada fixação. Encontraram uma mangueira que encostaria no metal quente depois de duas voltas. Não havia problema na demonstração curta, mas a final do dia seguinte teria outro ritmo. A mecânica trocou o suporte e pediu que ele assinasse o ajuste. Vergil observou da porta. Dante perguntou se ainda achava o carro apenas bonito. Vergil disse que agora talvez chegasse inteiro ao fim. Para os dois, era quase uma declaração de afeto.
+
+Issei acompanhou a inspeção e perguntou por que tanta atenção a um suporte se a Baluarte possuía veículos capazes de atravessar portais. O Slayer respondeu que o portal não diminuía o preço de uma roda solta numa curva com plateia. Na pista fechada, ninguém estava correndo para salvar uma cidade. Podiam escolher parar e fazer direito. A mecânica aprovou a resposta, mas avisou que ele também teria de trazer qualquer veículo pessoal à mesma mesa se quisesse participar.
+
+### Uma volta vista de dentro
+
+Quando Rias voltou à arquibancada, encontrou Sona explicando a um visitante por que a área de escape estava vazia apesar de haver tantos carros em exposição. Ele sugerira colocar uma barraca ali. Sona apontou para a curva e o motivo ficou evidente. Rias percebeu que a pista não era apenas uma faixa pintada; era também o espaço que a Baluarte escolhera não ocupar, mesmo quando cada metro poderia render mais fotografias.
+
+Rias foi convidada para acompanhar uma demonstração como passageira, com capacete e cinto. Aceitou depois de conferir que o piloto era um dos mecânicos da casa e que a velocidade seria a mesma usada para mostrar a pista aos visitantes. Da arquibancada, o circuito parecera uma sequência de curvas. De dentro, cada marca no chão tinha uma função: uma linha indicava onde a área de escape começava, outra onde os pilotos reduziriam antes da entrada dos boxes. O mecânico mostrou o ponto em que o sol refletia no painel e podia esconder um semáforo. Por isso haviam mudado o ângulo da luz na véspera.
+
+— Você não precisa memorizar tudo — disse ele. — Só quero que saiba por que a pista não cruza a rua da sua casa.
+
+Rias viu o portão residencial ao longe. A corrida passava perto o bastante para que Issei ouvisse motores da janela e longe o bastante para não transformar a porta dele em obstáculo. Quando saiu do carro, não descreveu a volta como perigosa. Descreveu como uma maneira de ver quanto trabalho havia entre um ronco de motor e uma curva limpa. Dante disse que ela acabara de se tornar comentarista técnica e que Wade perderia o emprego. Wade respondeu que não recebia salário por comentar, o que Price considerou a melhor notícia do dia.
+
+Dante encontrou seu nome numa tabela de pilotos de demonstração. Alguém escrevera “se aparecer no horário” ao lado. Ele acusou Vergil. Vergil respondeu que teria escrito “se aparecer com o carro”. Deadpool confessou a frase e propôs apostar um prato de sobremesa em quem completaria uma volta mais limpa. Price autorizou a disputa somente com veículos aprovados, pista fechada e velocidade limitada na área de plateia. Dante chamou isso de transformar uma rivalidade em aula de direção. O Slayer respondeu que, se a rivalidade sobrevivesse a uma curva feita direito, valeria assistir.
+
+Optimus Prime aproximou-se da exposição com cuidado para não bloquear a passagem. Crianças pediram que escolhesse seu carro favorito. Ele disse que um veículo merecia ser julgado por quem poderia usá-lo e consertá-lo, não por seu tamanho ou origem. A resposta pareceu séria demais até que apontou para um carrinho construído por alunos da oficina do capítulo 64. Tinha uma roda menor e uma carroceria torta, mas o painel explicava cada reparo feito pelos próprios estudantes. Os construtores quase derrubaram a placa de tão rápido que correram para agradecer.
+
+Rias perguntou se Optimus participaria da volta. Ele disse que seu tamanho mudaria o circuito inteiro. Poderia acompanhar o desfile em área reservada, sem transformar uma pista feita para carros em prova de força. O Slayer concordou. A Baluarte organizava a maior exposição que já fizera sem exigir que toda presença extraordinária se convertesse em competição.
+
+### O teste do azul
+
+O carro azul recebeu uma segunda fotografia, desta vez com os três mecânicos ao lado. O primeiro registro mostrava apenas a pintura refletida no telão; o novo mostrava as pessoas que passariam a tarde ouvindo o motor depois que a plateia fosse embora. Rias pediu uma cópia para o mural da casa. Um dos mecânicos brincou que a imagem talvez fosse usada para provar que ele saíra da oficina por cinco minutos. O Slayer respondeu que aquela era uma acusação que a Baluarte sobreviveria.
+
+O parafuso solto tornou-se motivo de conversa entre os visitantes que esperavam a próxima volta. Um deles dizia que, numa festa desse tamanho, qualquer parada pequena pareceria vergonha para a Baluarte. A mecânica ouviu e entregou-lhe o objeto retirado. Era leve, comum e sem história grandiosa. Explicou que justamente por isso poderia escapar ao olhar de quem procurava apenas falhas espetaculares. O homem pediu desculpas pelo comentário. Ela respondeu que preferia receber a pergunta durante a inspeção a ouvir uma desculpa depois de alguém tropeçar na pista.
+
+O piloto do carro azul voltou para concluir a demonstração. Na curva final reduziu antes do ponto indicado, não porque tivesse medo do carro, mas porque a plateia infantil se levantara de uma vez ao ver a pintura refletida no telão. A distância de segurança era suficiente; o movimento ainda o distraiu. Disse isso ao sair. O responsável pelo setor ajustou a posição das primeiras cadeiras para a apresentação seguinte. O piloto não recebeu uma bronca por admitir o que percebeu. Recebeu agradecimento por deixar a próxima volta mais fácil de acompanhar.
+
+Rias perguntou ao Slayer se ele conseguiria aceitar uma corrida em que ninguém tentasse chegar ao limite. Ele respondeu que uma demonstração tinha outro objetivo. Queria ver o que os pilotos fariam quando um detalhe inesperado mudasse a volta. Não torcia por falha, mas preferia conhecer a reação deles antes da final. Issei disse que isso soava menos divertido que escolher um vencedor. Dante, passando perto, anunciou que era possível fazer as duas coisas. Vergil respondeu que primeiro Dante precisava escolher um horário em que aparecesse na largada. A rivalidade voltou a ocupar o espaço que lhe cabia: uma provocação entre irmãos, não uma ordem para a oficina ignorar o trabalho.
+
+Ao meio-dia, o mecânico retirou o tecido. A pintura refletiu a luz do palco como se o carro carregasse duas aberturas pequenas nas portas. A plateia aplaudiu antes que o motor ligasse. Na primeira volta de demonstração, o piloto ouviu um ruído curto na curva final e parou no box. Wade, com microfone, anunciou que a máquina talvez estivesse criando suspense. O mecânico o mandou calar por um minuto. Havia um parafuso de acabamento solto, preso perto da roda; não comprometia os freios, mas poderia cair na pista e atrapalhar o próximo carro.
+
+O piloto quis terminar a volta. O Slayer pediu que o mecânico decidisse. O homem retirou a peça, mostrou ao piloto e liberou a saída depois de conferir o trecho. O atraso durou quatro minutos. Wade comentou que a Baluarte tinha parado um carro inteiro por um parafuso. Uma criança à frente dele respondeu que era melhor perder quatro minutos do que o próximo piloto perder uma roda. Wade entregou o microfone a ela por três segundos e disse que a oficina acabara de contratar uma comentarista mais competente.
+
+### O que se ganha sem correr
+
+Na saída, a turma da oficina mostrou a Rias uma lista de projetos para o dia seguinte. Não queriam construir um carro mais rápido que o azul; queriam fazer um painel em que visitantes pudessem ouvir como o som de um motor mudava quando uma peça estava mal ajustada. Um estudante já gravara exemplos no telefone. A mecânica pediu que retirassem qualquer dado de veículos em serviço e usassem apenas máquinas da aula. Eles concordaram. Se o painel funcionasse, até uma criança entenderia por que os mecânicos paravam um piloto antes que um ruído pequeno virasse dano maior.
+
+Issei se ofereceu para testar. O primeiro áudio lhe pareceu igual ao segundo. Um aluno explicou a diferença e o convidou a ouvir de novo, agora prestando atenção depois do terceiro segundo. Issei acertou. Rias viu seu entusiasmo crescer: ele não se tornara especialista, mas tinha uma pergunta nova para fazer quando voltasse à oficina. O Slayer disse aos estudantes que isso era um bom resultado para um festival. A atração não precisava formar engenheiros em uma tarde. Podia deixar as pessoas curiosas o bastante para respeitar quem fazia o trabalho.
+
+Depois dos prêmios, um estudante da oficina perguntou a Optimus se um carro pequeno podia realmente fazer diferença para uma organização de naves. Optimus apontou para o carrinho construído por ele e seus colegas. A pergunta correta, disse, era para quem o veículo fora feito. Um transporte que leva uma pessoa ao trabalho no horário certo não precisa ser do tamanho de um titã para mudar seu dia. O estudante respondeu que o carrinho ainda não levava ninguém. Era uma maquete. Optimus aceitou a correção: então a diferença estava no que tinham aprendido a consertar juntos, e o veículo seguinte seria melhor.
+
+O Slayer ouviu a conversa e ofereceu à turma um turno na oficina após o festival, se os responsáveis aceitassem. Não prometeu entregar peças militares nem um motor impossível. A mecânica propôs começar pelo suporte que quase atrapalhara Dante. O estudante quis saber se o famoso caçador de demônios deixaria que sua falha virasse aula. Dante disse que preferia chamar de “experimento educativo não planejado”. Vergil afirmou que a primeira metade da frase ainda estava em disputa. Rias saiu rindo, enquanto os alunos pediam para ver a mangueira que tinha provocado tanta conversa.
+
+Dante e Vergil fizeram a volta em horários distintos, cada um alegando que o outro recebera pista melhor. A medição mostrou que Dante fora mais rápido numa reta, Vergil mais preciso nas curvas. O troféu da exposição não foi para nenhum dos dois. Foi entregue aos três mecânicos do carro azul e aos estudantes do carrinho, por categorias diferentes. Dante protestou que uma competição sem vitória dele era suspeita. Vergil respondeu que, pela primeira vez, concordava com o resultado. Issei riu; os mecânicos já discutiam como melhorar o parafuso.
+
+Rias viu o Slayer parar para conversar com os pilotos derrotados e com quem limpava a pista. Ele entendia a importância do espetáculo, mas parecia igualmente satisfeito em ver uma oficina ganhar plateia. Uma festa com carros podia ser sobre velocidade. Naquele setor, era também sobre saber quem mantinha cada máquina inteira depois da volta.
+
+<!-- fim do capítulo 81 -->
+
+## Capítulo 82 — Dois portais, mil caminhos
+
+### A fila que não era única
+
+Na Praça dos Portais, duas molduras de luz ficavam em lados opostos. A da Infinity recebia grupos pequenos para visitas a áreas autorizadas da nave. A da Terra Oca abria para um pátio preparado para delegações e demonstrações. Um homem com uma caixa de lembranças entrou na fila errada e descobriu que seu bilhete o enviaria para a Infinity. Não ficou contrariado. Perguntou apenas se havia uma cozinha a bordo. A atendente explicou que sim, mas que o passeio não incluía a cozinha de serviço. Ele voltou à linha da Terra Oca, onde sua irmã o esperava.
+
+Rias achou graça da troca até ver quantas pessoas seguravam bilhetes parecidos. Jin-Woo havia oferecido sombras para transportar bagagens; Shockwave conseguia identificar cada portal e cada visitante; ainda assim, uma placa na altura errada confundia quem chegava com as mãos ocupadas. Sona mudou as setas de posição. Uma sombra manteve a placa no lugar enquanto a equipe a fixava. VEGA atualizou os mapas. A fila passou a se dividir antes do ponto de inspeção, sem que os visitantes precisassem voltar contra o fluxo.
+
+**Jin-Woo:**
+
+— Posso levar todas as caixas de uma vez.
+
+**Sona:**
+
+— E pode deixar cada uma na porta correta?
+
+Ele examinou os bilhetes. Um lote fora impresso com duas cores quase idênticas. Pediu que alguém as identificasse pelo nome, não pela cor. No fim, sombras capazes de enfrentar exércitos passaram a transportar caixas conforme uma estudante lia destinos em voz alta. Issei disse que a cena parecia uma vitória de Sona sobre a física. Ela respondeu que era só uma fila organizada.
+
+### A nave vista por quem mora nela
+
+Uma visitante perguntou a Milo se alguém nascido na Infinity preferia morar em terra. Ele disse que algumas famílias dividiam o tempo, outras não. A nave tinha ruas internas, rotina e vizinhos; o distrito de Kuoh oferecia céu aberto e outra forma de vizinhança. A pergunta não tinha uma resposta universal. Rias pensou no cuidado com que os dois portais registravam quem atravessava. Não estavam distribuindo turistas entre atrações. Ligavam casas que podiam pertencer às mesmas pessoas.
+
+No retorno, ela viu uma soldado acenar para alguém no convés e receber resposta de uma janela. A mulher levava um pacote pequeno para a mãe, que ficara a bordo durante a festa. Jin-Woo ofereceu uma sombra para carregá-lo. Ela agradeceu e disse que queria entregar pessoalmente. Ele aceitou, sem tratar a recusa como desperdício de poder.
+
+O residente que guiava Rias chamava-se Milo. Não usava um posto de combate naquela semana; cuidava de uma pequena biblioteca de bordo. Perguntou se os visitantes preferiam ver uma maquete do convés ou o corredor de leitura. Metade escolheu a maquete, metade o corredor. Shockwave abriu uma segunda rota com outro guia. Milo levou Rias, Issei e duas famílias para uma sala onde livros de papel ficavam ao lado de terminais. Issei esperava encontrar manuais de armas. Viu receitas, histórias infantis e um volume sobre manutenção de jardins em espaços fechados.
+
+**Issei:**
+
+— Vocês têm jardins numa nave de guerra?
+
+**Milo:**
+
+— Temos gente que quer lembrar como uma planta cresce. Alguns jardins são pequenos. O livro serve também para quem mora no distrito em Kuoh.
+
+Uma menina pediu emprestado um livro para levar à festa. Milo explicou que o empréstimo entre a nave e o bairro precisava de um registro diferente, porque o portal fecharia à noite. Ela achou a regra pouco romântica. O Slayer, que chegara para acompanhar a troca de grupos, respondeu que perder um livro emprestado não era o fim do mundo, mas alguém teria de saber onde procurá-lo se a menina quisesse a continuação. Milo registrou o nome dela e prometeu separar o próximo volume. A menina saiu satisfeita. Rias percebeu que a Infinity não era só a base de uma frota; era uma casa suficientemente grande para esquecer livros entre mundos.
+
+No corredor seguinte, uma funcionária de manutenção pediu passagem com um carrinho. Os visitantes se encostaram à parede. Ela agradeceu e explicou que precisava chegar a uma sala onde o ar estava mais quente que o previsto. Não era emergência; era trabalho que não podia ser adiado porque havia turistas. Rias perguntou se a visita atrapalhava. A mulher disse que atrapalharia se fingissem que todo corredor pertencia à exposição. Do modo como Milo organizara os grupos, ainda havia espaço para ambos. O Slayer fez uma anotação no programa do dia: reduzir o intervalo entre visitas naquele trecho durante a troca de filtros.
+
+Rias acompanhou o grupo autorizado à Infinity. Não era sua primeira visita, mas agora a nave recebia famílias, soldados em folga e pessoas que só queriam ver a exposição de tecnologias. Um residente mostrou o corredor onde fotografias de equipes estavam presas à parede. Pediu aos visitantes que não bloqueassem a passagem para tirar imagens. Havia crianças indo para uma atividade na sala seguinte, e aquela rota também era casa. Rias se lembrou da soldado que corrigira o mapa do bairro: a Infinity era colossal, mas o mesmo problema cabia num corredor estreito.
+
+Shockwave apareceu num visor para explicar os limites da visita. Não eram segredos apresentados como espetáculo; eram áreas de trabalho. O grupo poderia ver uma maquete do convés de comando, uma oficina com equipamentos desligados e uma janela de observação. Não poderia atravessar uma porta apenas porque o Slayer conhecia alguém do outro lado. Issei perguntou se o comandante seguiria as mesmas restrições. Shockwave respondeu que ele tinha autorização diferente e ainda assim recebia uma recusa quando a situação exigia. O Slayer, pelo canal, confirmou com um comentário sobre a frequência irritante da última parte.
+
+### Terra Oca sem virar cenário
+
+No pátio da Terra Oca, Arthur encontrou uma jovem que queria mostrar a Kezess um projeto de iluminação para a praça de Kuoh. Tinha desenhado linhas de magia capazes de acompanhar música sem gastar energia do portal. Kezess analisou o diagrama e começou a questionar a origem da fonte. A jovem respondeu duas perguntas e travou na terceira. Arthur interveio apenas para lembrar que o projeto era de demonstração, não uma proposta de alimentar a cidade inteira. Kezess reformulou a pergunta: como ela saberia que a luz parou quando a música acabou? A jovem mostrou o interruptor manual e o limite de tempo. Ele assentiu, sem elogio. Para ela, foi o bastante para voltar ao ensaio com mais confiança.
+
+Rias acompanhou a conversa e depois perguntou a Arthur se ele achara a exigência justa. Ele disse que Kezess podia soar duro, mas a pergunta sobre desligar era boa. Também sabia que uma apresentação de festival não era exame de uma vida inteira. Foi dizer isso à jovem antes que ela interpretasse o silêncio do visitante como reprovação total. A Baluarte recebia gente poderosa de muitos mundos; precisava impedir que a presença deles transformasse cada trabalho pequeno numa prova impossível.
+
+Uma sombra de Jin-Woo levou para o pátio uma caixa destinada à praça de Kuoh. Arthur percebeu o erro pela etiqueta. Não culpou a sombra. O comando de transporte usara uma abreviação que valia para dois pontos. Jin-Woo mudou a ordem e pediu que a equipe escrevesse os destinos completos. Kezess observou que até um exército disciplinado podia errar por causa de uma palavra curta. Arthur perguntou se ele desejava registrar a frase para usar numa reunião. Kezess disse que preferia vê-la corrigida na próxima caixa.
+
+No outro portal, Arthur explicava a uma delegação por que a Terra Oca não era um salão alugado para a festa. Havia gente vivendo e trabalhando perto do pátio; as visitas seguiriam uma rota curta e voltariam ao distrito sem invadir locais de pesquisa. Kezess ouviu a explicação com a expressão de quem esperava encontrar uma cerimônia formal. Deadpool apareceu com um crachá escrito “guia honorário”, desenhado por ele mesmo. Arthur tirou o crachá, devolveu-o virado e pediu que o visitante escolhesse entre acompanhar o grupo ou ficar fazendo placas. Kezess escolheu observar as pessoas que entravam.
+
+Uma criança perguntou se a gravidade mudaria ao atravessar. Arthur respondeu que não naquele caminho; o portal mantinha uma transição estável. Ela atravessou, olhou em volta e pareceu decepcionada por ainda conseguir segurar o próprio boné. O Slayer, que chegara para verificar a troca de turno, disse que uma passagem sem surpresa era um elogio ao trabalho dos técnicos. A menina decidiu que preferia chegar com o boné mesmo.
+
+### O destino que não estava no bilhete
+
+A atendente passou a escrever o nome do destino em voz alta antes de entregar cada autorização. Uma visitante corrigiu a pronúncia de Terra Oca; outra perguntou se “Infinity” era a nave ou o corredor de embarque. O posto respondeu às duas sem impaciência. Rias pensou que uma fila de portais parecia impressionante à distância, mas de perto funcionava como qualquer estação: alguém precisava perguntar se o bilhete era para o lugar certo.
+
+O incidente do registro tinha outra consequência. Um visitante mais velho, ao ouvir que os portais haviam parado, pensou que não conseguiria voltar à Terra Oca antes de precisar de medicação. A atendente verificou o horário com ele e chamou a equipe de saúde do setor. O medicamento estava na bolsa do grupo, não do outro lado da passagem; ninguém precisava abrir uma exceção às pressas. Mesmo assim, descobriram que o aviso de parada aparecera apenas em texto num painel alto. Pessoas sentadas na praça não o viam. VEGA acrescentou uma mensagem sonora calma e um funcionário passou a repetir a informação na altura das mesas.
+
+Rias ficou ao lado do homem enquanto a fila voltava a andar. Ele disse que se sentira tolo por se assustar com três minutos. Ela respondeu que um portal fechado por três minutos não significava a mesma coisa para quem tinha atravessado mundos a vida inteira e para quem dependia daquela rota para voltar a uma pessoa ou a um remédio. O Slayer ouviu a conversa e pediu que a equipe não chamasse a parada de “atraso insignificante” no relatório. Fora curta e resolvida; a reação dos visitantes também era parte do que tinham de aprender.
+
+Do lado da Infinity, Milo recebeu o grupo seguinte com a nova instrução. Mostrou primeiro a saída, depois as fotografias. Issei brincou que era um passeio muito organizado para uma festa da Baluarte. Milo respondeu que o caos estava nos carros de Wade e que ele preferia que os livros continuassem nas prateleiras. No fim, Issei comprou um marcador com a silhueta da nave e prometeu devolver o livro que a menina emprestara caso ela esquecesse. Milo disse que essa era a primeira oferta de garantia feita por alguém que não havia pegado o livro.
+
+O Slayer atravessou de volta para Kuoh antes do encerramento das visitas. Shockwave confirmou que as áreas técnicas voltariam à rotina. Jin-Woo recolheu as sombras de transporte, mas deixou duas ajudando a desmontar as placas provisórias. Sona pediu que a placa corrigida permanecesse para o último grupo da noite. O setor tinha recebido milhares de perguntas e uma falha de registro; terminava com uma direção mais clara para quem viesse amanhã. Rias achou que essa era uma escala adequada para medir o sucesso de dois portais: não quantas pessoas podiam atravessar de uma vez, mas quantas sabiam voltar.
+
+Ao fim da tarde, a fila da Infinity parou por três minutos. Um sensor havia mostrado diferença entre a contagem de entradas e saídas. Chief bloqueou novos grupos. Jin-Woo recolheu as sombras usadas no transporte para que não fossem contadas como visitantes. O número continuou errado. Uma atendente encontrou um bilhete amassado preso sob a mesa: uma pessoa retornara pela Terra Oca depois de visitar a nave, usando uma autorização de ligação entre os pátios. A travessia fora permitida, mas a saída não fora registrada. Corrigiram o registro com a pessoa presente, sem tratar o caso como desaparecimento.
+
+**Rias:**
+
+— Vocês mobilizaram metade do setor por um papel.
+
+**Chief:**
+
+— Por uma pessoa que podia ter ficado do lado errado de uma porta. O papel nos ajudou a encontrá-la.
+
+O portal reabriu. Rias viu que a festa não ignorava o peso de uma viagem entre mundos. Também não a transformava numa ameaça constante. Quando o fluxo voltou, a atendente pediu ao próximo visitante que guardasse o bilhete até chegar à praça. Era uma instrução simples, nascida de uma nave enorme e de um pedaço de papel no chão.
+
+<!-- fim do capítulo 82 -->
+
+## Capítulo 83 — O pátio dos gigantes
+
+### Máquinas que não precisavam provar nada
+
+O Pátio dos Gigantes fora anunciado como exposição. Ainda assim, quando um Jaeger apareceu atrás da estrutura de contenção, a plateia se calou por um instante. Havia visto imagens de máquinas enormes em telões. Ver o metal acima das casas, sem que ele desse um passo, era diferente. Mako apareceu diante da maquete de um joelho articulado e disse que o Jaeger verdadeiro permaneceria desligado. Não precisava andar pelo bairro para mostrar o que custara construir e manter uma máquina daquela escala.
+
+Um piloto da PPDC abriu o painel da maquete. Crianças esperavam ver uma arma; encontraram cabos, amortecedores e anotações de reparo. Raleigh contou que certa missão quase fora perdida por uma peça pequena que ninguém fotografaria num pôster. O mecânico que o acompanhava corrigiu o nome da peça. Raleigh aceitou a correção e convidou o homem a explicar o resto. A plateia riu quando a explicação virou uma discussão amigável sobre quem havia esquecido uma chave na oficina anos antes.
+
+Do outro lado, Optimus Prime acompanhava visitantes entre veículos Autobots, todos em posições e modos autorizados para a exposição. Uma menina quis saber se podia tocar na roda de um deles. O Autobot perguntou antes ao responsável pelo espaço, que conferiu se a área estava desligada e liberou uma aproximação. Ela encostou a mão no metal e disse que esperava que fosse mais quente. Optimus respondeu que uma máquina também podia preferir a sombra num dia de festa.
+
+### A vitrine de armaduras
+
+Perto da Praetor antiga havia uma peça de um Jaeger que Mako escolhera pessoalmente: um painel externo deformado durante uma operação em Hong Kong. A placa não dizia que a máquina vencera sozinha. Descrevia como pilotos, equipe de reparo e moradores de uma área costeira ajudaram a abrir espaço para o retorno. Um visitante perguntou por que expor um objeto quebrado num festival. Mako respondeu que as máquinas novas chegavam acompanhadas de desenhos brilhantes; as usadas mostravam o trabalho que continuava depois da primeira fotografia.
+
+O Slayer comparou o painel com a placa de sua armadura. Na época em que chegara ao mundo da PPDC, o DEUS IRAE dominara as imagens do primeiro combate. Ele sabia que muita gente interpretara a chegada como solução automática para a guerra inteira. Mako apontou para os nomes dos técnicos: sem eles, um Jaeger que sobrevivesse a uma luta talvez não se levantasse na seguinte. Rias perguntou se a exposição não corria o risco de transformar o dano em espetáculo. Mako disse que por isso as placas incluíam quem o reparara, o que fora aprendido e o que continuava incerto. O metal não estava ali como troféu de dor.
+
+Uma piloto jovem contou que vira o painel numa oficina quando ainda era estudante. O que a atraíra não fora o tamanho do estrago, mas o bilhete preso no verso: “não ligue antes de conferir a junta”. Ela encontrara a pessoa que escrevera o aviso e aprendera por que a frase era tão específica. Agora ajudava visitantes a ver o mesmo lugar sem que precisassem entrar numa máquina ativa. O Slayer pediu que o nome dela fosse acrescentado ao programa de apresentação. Não como convidada especial por ter uma história triste, mas como guia que sabia explicar a peça melhor que qualquer comandante.
+
+**Rias:**
+
+— Vocês vieram com armas gigantes e acabaram falando de bilhetes.
+
+**Slayer:**
+
+— Quem esquece o bilhete passa a conhecer a arma de um jeito pior.
+
+O Slayer encontrou Rias diante de uma versão antiga de sua armadura. Não a Praetor que vestia, mas uma peça remendada, semelhante às que usara antes dos Sentinelas. A placa descrevia o dano, o reparo e o nome dos técnicos que haviam permitido conservá-la. Rias perguntou por que aquela parte da exposição estava entre Jaegers e naves. Ele respondeu que não queria que as pessoas vissem apenas máquinas completas. Algumas haviam sobrevivido porque alguém soube dizer que uma junta precisava ser refeita.
+
+Deadpool ofereceu uma visita guiada à vitrine. Começou a inventar um nome pomposo para cada arranhão. O Slayer o interrompeu no segundo: um risco vinha de uma queda, não de uma batalha lendária. Wade alegou que “queda lendária” ainda era uma categoria. Rias pediu a versão verdadeira. O Slayer contou que escorregara ao carregar um equipamento que não cabia na passagem. A pessoa que o viu, em vez de rir, pediu que deixasse a carga no chão e medisse a porta. Wade apontou para Rias e disse que ela acabara de descobrir o segredo de metade dos relatórios da Baluarte: até os guerreiros mais fortes precisam olhar para a largura da porta.
+
+### O problema da fotografia
+
+O fotógrafo entregou a cada grupo uma cópia digital com os nomes conferidos pelos próprios participantes. A mulher da manutenção preferiu que seu nome aparecesse ao lado da oficina, não sob a silhueta do Jaeger; era ali que trabalhava. Mako pediu a correção sem hesitar. A exposição tinha sido montada para mostrar relações entre pessoas e máquinas, e a legenda fazia parte dessa relação.
+
+Rias viu a imagem atualizada e reconheceu um padrão dos setores que visitara: um mapa, uma ficha ou uma legenda errada podiam diminuir alguém sem produzir uma explosão. Corrigir esses detalhes era menos vistoso que erguer um titã; tornava a festa mais fiel a quem a fizera.
+
+Optimus recebeu uma pergunta diferente das das crianças. Um antigo piloto queria saber se os Autobots tinham dificuldade em ser vistos como pessoas quando apareciam na forma de veículos. Optimus respondeu que a dificuldade mudava conforme quem olhava. Em combate, ser tratado como equipamento podia fazer aliados esquecerem que ele escolheria por si. Numa festa de carros, o risco era mais leve, mas ainda existia. Por isso aceitara a exposição apenas com a equipe ciente de que cada Autobot poderia interromper a apresentação se não se sentisse confortável.
+
+O piloto assentiu e contou que conhecera sensação parecida quando alguém falava de um Jaeger como se os pilotos dentro fossem peças. Os dois ficaram conversando enquanto crianças esperavam outra fotografia. A fila não parou: um guia chamou o próximo grupo para a maquete. Rias viu uma conversa importante acontecer sem exigir que todo o festival escutasse. A grandeza do pátio não impedia um encontro discreto.
+
+Deadpool, ao saber que Optimus tinha direito de interromper a exposição, perguntou se o mesmo valia para ele. Price disse que ele tinha direito de interromper o próprio microfone a qualquer momento. Wade respondeu que precisava pensar seriamente sobre a oferta. Optimus inclinou a cabeça, sem saber se aquilo era uma ameaça ou uma piada. O Slayer disse que, com Wade, a diferença dependia da hora.
+
+Ao fim da tarde, a fila da fotografia voltou a crescer. Um fotógrafo mais novo percebeu que a silhueta de Optimus escondia o nome dos mecânicos na parede atrás dele. Pediu autorização para mudar o ângulo e trazer a placa para o quadro. Optimus se moveu um passo, cuidadoso com a área marcada no chão. A fotografia final mostrou máquina, Autobot e nomes legíveis. O mecânico que escrevera a placa pediu uma cópia para a oficina. O fotógrafo ficou orgulhoso de ter resolvido um problema que não dependia da lente mais cara, mas de prestar atenção no que a imagem dizia.
+
+O pátio tinha um ponto de observação alto, de onde os visitantes podiam enquadrar o Jaeger, a silhueta da Infinity projetada ao longe e Optimus no mesmo quadro. Em dez minutos a fila travou porque todos queriam ficar exatamente no centro. Chief propôs distribuir horários. O fotógrafo responsável sugeriu três pontos diferentes, cada um com uma perspectiva melhor de uma parte da exposição. A plateia se dividiu. Uma senhora escolheu o ponto da maquete, dizendo que a máquina inteira era grande demais para caber na foto que enviaria à família. O mecânico sorriu; seu trabalho cabia.
+
+Jin-Woo passou com sombras transportando peças cenográficas. Uma delas parou no ponto de fotografia e ergueu uma caixa como se quisesse aparecer. Wade declarou que a sombra exigia crédito. Jin-Woo disse que ela aguardava autorização para cruzar a fila. Rias percebeu que toda figura grandiosa do pátio tinha, naquele momento, um problema comum: espaço, paciência e uma foto que não saía como se imaginara.
+
+### Um ruído diferente
+
+Quando a maquete voltou a acender, Mako pediu que o técnico responsável explicasse a correção no microfone. Ele hesitou; preferia trabalhar atrás da bancada. Ela não o forçou a fazer um discurso. Ficou ao lado enquanto ele mostrava o conector substituído e dizia duas frases sobre a inspeção. A criança que tinha o tio na equipe reconheceu a voz e acenou da arquibancada. O técnico respondeu antes de voltar ao painel. A exposição continuou, agora com uma pessoa a mais que o público sabia nomear.
+
+Depois que a luz voltou, Mako convidou o grupo para uma demonstração sem movimento da máquina real. Uma mesa interativa mostrava o que dois pilotos precisavam perceber juntos dentro de um Jaeger. Um visitante escolhia manter a mão sobre um círculo; outro ajustava um indicador para acompanhar um sinal de equilíbrio. Sozinhos, os dois comandos pareciam fáceis. Quando o programa introduzia uma mudança de peso inesperada, cada participante precisava avisar o outro antes de corrigir. Duas crianças riram ao errar. Raleigh disse que a simulação era gentil: numa máquina verdadeira, o custo de não falar no momento certo seria maior.
+
+Rias tentou a mesa com Issei. Ele corrigiu o indicador depressa demais e tirou a mão do círculo para gesticular. A tela mostrou o Jaeger virtual perdendo estabilidade. Na segunda tentativa, Rias anunciou o que via e Issei esperou o sinal. Conseguiram atravessar o percurso. Issei perguntou se aquilo significava que poderiam pilotar um Jaeger. Mako respondeu que significava apenas que os dois tinham aprendido a conversar durante um teste de três minutos. Treinamento real levaria muito mais tempo, e nenhuma atração do festival oferecia autorização para combate. Issei aceitou; a pequena vitória já lhe bastava.
+
+Uma soldado da Baluarte experimentou com a mãe, que viera visitar o bairro. A mãe não conhecia a máquina, mas sabia quando a filha ficava em silêncio por concentração. Perguntou se podia tocar no indicador. A filha explicou; juntas foram mais devagar que Rias e Issei e cometeram menos erros. O resultado atraiu uma fila de famílias. Mako viu que a exposição tinha encontrado um modo de mostrar a dificuldade de coordenação sem fingir que uma guerra era brincadeira. O Jaeger parado ao fundo ganhava outro sentido: não era apenas metal monumental, era uma exigência de confiança entre pessoas.
+
+Optimus acompanhou a demonstração de longe. Rias perguntou se o mesmo problema existia entre Autobots. Ele respondeu que a forma mudava, mas aliados também precisavam comunicar o que percebiam antes que uma decisão rápida se tornasse erro de todos. O Slayer, ouvindo, citou a primeira ponte que defendera com os Sentinelas. Não disse que as duas guerras eram iguais. Disse que, em ambas, fora necessário aprender a responder quando alguém gritava “volte” em vez de tomar a ordem como insulto.
+
+No encerramento da visita, Mako abriu a parte de trás do painel interativo. Havia cabos comuns, uma placa substituível e duas etiquetas com os nomes de quem fizera a adaptação para o festival. A criança que antes pedira para tocar na roda apontou para uma delas: era o nome do tio. Ele trabalhara à noite para que a mesa estivesse pronta. Mako convidou-o para a fotografia com os pilotos. Ele recusou o centro, mas ficou ao lado da maquete, segurando a peça que havia consertado. A menina achou que essa era a melhor foto do dia.
+
+Perto do fim da visita, uma fonte de luz na maquete falhou. Alguns visitantes olharam para o Jaeger, esperando que o gigante acordasse. Mako abriu o painel e encontrou um conector frouxo no sistema de demonstração. O responsável pela exposição o substituiu. O Jaeger real permaneceu desligado e seguro. O ruído que todos tinham ouvido vinha de um ventilador de palco, não de uma arma. O Slayer pediu que a placa fosse atualizada: “demonstração interrompida por manutenção”, sem transformar uma falha simples em ataque imaginário.
+
+Rias saiu do pátio com a impressão de ter visto menos poder do que esperava e mais pessoas. Achou isso melhor. A Baluarte podia expor titãs e naves; escolhera também dar microfone a quem conhecia parafusos, horários e a vida depois da batalha.
+
+<!-- fim do capítulo 83 -->
+
+## Capítulo 84 — A arena das impossibilidades
+
+### O desafio que podia ser visto
+
+A Arena de Ensaios tinha arquibancadas menores que as do circuito e paredes transparentes de contenção. Arthur explicou ao público que ninguém testaria o limite de um poder ali. As disputas eram de precisão, controle e criatividade: mover uma peça sem tocar nas outras, criar uma forma que durasse dez segundos, proteger um objeto enquanto outro participante tentava confundir o sensor. A plateia esperava uma explosão. Recebeu primeiro um cubo de madeira e três pessoas discutindo se ele estava no lugar certo.
+
+**Deadpool:**
+
+— O campeonato mundial de não derrubar o cubo.
+
+**Arthur:**
+
+— Você perdeu na demonstração.
+
+Wade protestou que a mesa caíra por motivos artísticos. O Slayer lembrou que ele tinha esbarrado nela com o microfone. A discussão fez a plateia entender a regra mais rápido que a apresentação formal.
+
+Rias participou de uma prova em que precisava separar pequenos pontos de energia sem tocar a borda iluminada. Pediu confirmação de que a contenção reconhecia sua energia de destruição. Sona e os técnicos já haviam testado, mas repetiram o limite diante dela. Rias completou a figura devagar, interrompendo quando percebeu uma vibração que a plateia não via. Ganhou pontos por parar e reajustar, não por fingir que o primeiro traço fora perfeito. Issei aplaudiu alto demais e foi lembrado por Koneko de que a próxima prova exigia silêncio.
+
+### O campeão da tarefa pequena
+
+Antes da prova das gotas, duas equipes tentaram proteger uma pequena ponte de madeira colocada no centro da arena. Uma usava magia; a outra, um campo tecnológico da Baluarte. O objetivo não era impedir um inimigo real, e sim manter a ponte estável enquanto um carrinho de brinquedo a atravessava. A primeira equipe criou uma barreira tão forte que o carrinho bateu nela e voltou para trás. A plateia riu, mas o juiz não marcou ponto. Proteger o objeto significava permitir que cumprisse sua função, não apenas impedir que se quebrasse.
+
+A segunda equipe reduziu o campo e deixou o carrinho passar. A ponte rangeu, mas permaneceu inteira. A soldado que controlava o painel pediu outra tentativa para mostrar que conseguiria melhorar a estabilidade. O juiz autorizou um teste fora da competição. Kezess observou com interesse: aqueles jovens disputavam a precisão de uma força que, em outro contexto, poderia arrasar a ponte. Arthur explicou que a Baluarte aprendera a não chamar de “controle” apenas a capacidade de parar algo. Às vezes controlar era deixar passar na velocidade certa.
+
+Issei quis tentar a prova com Rias. Ele se ofereceu para mover o carrinho enquanto ela mantinha uma proteção leve. Rias aceitou, mas perguntou se o objetivo era vencer ou demonstrar. Issei respondeu que gostaria de vencer; Koneko lembrou que os dois tinham apenas uma tentativa. Na metade, o carrinho desviou porque Issei olhara para a arquibancada ao ouvir seu nome. Rias manteve a ponte inteira, mas o objeto saiu da faixa. Perderam pontos e ganharam uma fotografia de Issei fazendo cara de surpresa diante de um carrinho de brinquedo. Wade pediu a imagem para o telão. Rias negou, depois mudou de ideia quando Issei concordou em escrever a legenda.
+
+— “Distraído por incentivo da plateia” — leu ele.
+
+— É a versão gentil — disse Koneko.
+
+O Slayer não participou. Ajudou a arrumar a ponte para o grupo seguinte e perguntou ao técnico se a borda metálica poderia interferir nos sensores. Não podia, segundo a leitura. Kezess quis saber por que ele perguntava algo tão pequeno enquanto uma competição de poderes acontecia. O Slayer respondeu que vira máquinas errarem por menos. Arthur percebeu que o convidado talvez entendesse o comandante melhor a partir de uma pergunta técnica do que de qualquer discurso sobre coragem.
+
+Kezess observava a arena desde a entrada. Arthur esperava que o convidado criticasse o tamanho dos desafios. Em vez disso, ele perguntou por que uma jovem soldado recebera aplausos ao manter três gotas de água suspensas em alturas diferentes. O juiz explicou que o feito parecia simples para quem olhava, mas exigia controle constante sem consumir a reserva de energia do setor. Kezess pediu para ver a medição. Arthur riu: depois de tanto poder diante deles, o detalhe que capturara a atenção do visitante era uma planilha.
+
+Uma criança o desafiou a repetir a prova usando somente uma mão. Kezess olhou para Arthur, que confirmou as regras. Ele ergueu as gotas com facilidade. Na terceira, uma corrente de ar vinda da arquibancada alterou o resultado. Kezess corrigiu o movimento e terminou sem ultrapassar a linha. A criança observou que ele demorara dois segundos a mais que a soldado. O juiz confirmou. Kezess aceitou a classificação. Arthur guardou a expressão do convidado como a melhor lembrança da arena: ninguém sabia se ele estava irritado ou impressionado.
+
+### Uma contenção para um erro real
+
+Um visitante perguntou ao Slayer por que a Baluarte não montara uma arena maior, capaz de mostrar a força total de Rias ou Kezess. Ele apontou para o mapa do distrito: uma demonstração assim exigiria outro lugar, outra equipe e outra finalidade. A festa não devia pedir aos convidados que provassem o quanto poderiam destruir para merecer aplausos. Rias, ouvindo, disse que preferia ter sido convidada a mostrar onde parava. O visitante aceitou a resposta e voltou à arquibancada para acompanhar uma prova que agora entendia melhor.
+
+Depois da pausa, a jovem soldado das gotas pediu para repetir a medição sob a corrente de ar que atrapalhara Kezess. Não queria provar que era mais forte. Queria saber se sua técnica resistia quando alguém na arquibancada se movia. O juiz abriu um treino curto. Ela perdeu duas gotas, manteve uma e identificou o ponto em que o fluxo mudava. Kezess sugeriu uma correção que exigiria mais poder. Ela testou e percebeu que a reserva cairia antes do fim da prova. Preferiu alterar a posição da mão. O resultado foi menos bonito, mais estável.
+
+— Você não aceitou meu método — disse Kezess.
+
+— Aceitei a pergunta — respondeu ela. — A resposta que cabe no meu turno é outra.
+
+Arthur escondeu um sorriso. Rias achou que aquela troca valera mais que a classificação. Kezess não insistiu. Pediu para ver o registro da reserva depois do treino. A soldado o mostrou. Havia respeito no modo como os dois examinavam o mesmo número sem precisar concordar sobre a solução.
+
+O pequeno erro da peça metálica não foi apagado da apresentação. O locutor explicou por que o campo mudara de cor e por que interromperam a prova. Uma visitante perguntou se isso significava que a arena era insegura. O técnico respondeu que o sistema detectara um objeto fora do lugar e fizera exatamente o que fora programado para fazer: parar antes de permitir outra ação. Não pediu confiança cega. Mostrou o registro, a peça retirada e o teste feito antes da retomada. A visitante decidiu ficar para a final.
+
+Deadpool tentou vender a peça como lembrança do “dia em que um parafuso venceu os deuses”. Price informou que ela pertencia ao inventário da arena. Wade perguntou se podia vender uma fotografia. O técnico respondeu que uma fotografia, sem insinuar que o objeto era mágico ou perigoso, não lhe dizia respeito. Wade tirou uma foto ruim da peça sobre uma mesa. Ninguém comprou. Mais tarde uma criança a desenhou com uma coroa, e essa imagem recebeu mais atenção que a tentativa de venda.
+
+No fim da rodada, um sensor registrou uma forma fora do espaço previsto. A parede transparente mudou de cor, e a prova parou. Um participante tinha deixado cair uma pequena peça metálica junto ao limite; sua energia refletira nela e criara uma leitura errada. Arthur pediu que todos mantivessem posição enquanto a equipe identificava o objeto. O Slayer não entrou para arrancar a peça. O técnico de arena desligou o campo, recolheu o metal com ferramenta própria e demonstrou que nada atravessara a parede. A prova recomeçou com o chão limpo.
+
+Deadpool perguntou se podia anunciar “quase aconteceu uma calamidade dimensional”. Arthur disse que não. O episódio já tinha graça suficiente: um objeto que cabia no bolso parara a competição entre figuras capazes de rasgar montanhas. Wade anunciou a verdade e a plateia riu. Kezess quis saber por que o protocolo fora seguido mesmo após identificarem a peça. A soldado vencedora das gotas respondeu que um erro pequeno não deixava de ser erro porque a pessoa mais forte do recinto achava que conseguiria resolvê-lo.
+
+### O prêmio que não brilhava
+
+A soldado vencedora pediu que o troféu ficasse na sala comum da equipe até o fim do festival. Não queria levá-lo ao quarto e obrigar os colegas a pedir licença para vê-lo. Kezess perguntou se ela não preferia guardá-lo como conquista pessoal. Preferia, respondeu, lembrar que o treino fora feito com gente que a corrigira quando confundiu velocidade com controle. Arthur levou a peça até a sala e voltou dizendo que havia uma fila de colegas apontando erros no nome gravado. O gravador consertou uma letra antes que a placa fosse fotografada para o arquivo.
+
+A final reuniu três tarefas numa sequência. Primeiro, manter uma luz pequena acesa sem ampliar o brilho além da área marcada. Depois, conduzir um objeto frágil por uma passagem em movimento. Por fim, explicar ao juiz o que fariam se a contenção desse uma leitura contraditória. A última parte surpreendeu os competidores. Uma pessoa poderia pontuar muito nas duas primeiras e perder a prova se prometesse continuar sem verificar o painel. O juiz deixara isso claro no começo; a plateia só entendera a importância depois da peça metálica.
+
+A soldado das gotas escolheu uma luz simples que mal aparecia nos telões. Outro participante produziu uma figura magnífica que cobriu a parede inteira e recebeu aplausos, mas ultrapassou a área por poucos centímetros. No objeto frágil, ela demorou quase o tempo máximo. Em vez de puxá-lo com força, ajustou a direção várias vezes. Kezess acompanhou o indicador da reserva. A plateia começou a contar os segundos e Arthur pediu que parassem: o barulho não fazia parte da prova e poderia mudar a concentração. O silêncio que veio depois era tão denso que se ouvia o carrinho da cozinha passando do lado de fora.
+
+Na pergunta final, a soldado disse que pararia, pediria nova leitura e avisaria a outra pessoa responsável pela contenção antes de mover o objeto. O juiz perguntou se ela faria isso mesmo se pudesse concluir nos segundos restantes. Ela respondeu que a vitória não lhe daria o direito de usar a plateia como parte de um teste. Levou o troféu por uma margem pequena. O participante da figura luminosa foi até ela e pediu para aprender o movimento da segunda tarefa. Ela pediu que ele lhe ensinasse a desenhar uma forma tão bonita sem gastar toda a reserva.
+
+**Rias:**
+
+— Essa é a final que a Baluarte escolheu mostrar?
+
+**Slayer:**
+
+— Escolheu mostrar que eles podem competir e ainda sair querendo aprender um com o outro. Se eu quisesse só a maior explosão, não precisaria de uma arena.
+
+No caminho para as mesas, Kezess repetiu a resposta da soldado sobre a leitura contraditória. Arthur esperou uma crítica. Kezess perguntou em que outras áreas da Baluarte ela era usada. Arthur apontou para a oficina, os portais e a Infinity. Não era uma regra bonita criada para o festival. Era uma prática que o festival colocara sob uma luz onde até os visitantes mais poderosos podiam vê-la.
+
+Rias não venceu a final. A soldado das gotas levou o troféu, uma peça de vidro feita por técnicos da Terra Oca e gravada com os nomes de quem montara a arena. Kezess pediu para examiná-la. Em vez de avaliar o material, leu os nomes. Arthur perguntou se o convidado agora entendia a celebração. Kezess respondeu que entendia uma parte: a Baluarte oferecia palco a capacidades que uma guerra grande demais costuma esconder.
+
+O Slayer ouviu e acrescentou que a festa existia também para essas pessoas continuarem sendo mais que a função de combate. Rias lembrou que ele dissera isso com menos palavras quando chegara a Kuoh; agora tinha tempo para explicá-lo. A arena esvaziou sem um estrondo. Seu maior espetáculo fora tornar visível o cuidado de quem sabia parar antes de ultrapassar uma linha.
+
+<!-- fim do capítulo 84 -->
+
+## Capítulo 85 — O caso do carro desaparecido
+
+### Uma vaga vazia demais
+
+O carro do prêmio não estava no lugar onde a fotografia oficial seria feita. Não era um veículo de corrida, e ninguém poderia sair com ele sem atravessar três postos. Tinha uma pintura que reunia as cores das equipes e placas com nomes dos mecânicos que prepararam o circuito. Deadpool descobriu a vaga vazia cinco minutos antes de entrar no palco. Anunciou que havia um mistério. Price tirou o microfone da mão dele antes que a palavra “sequestro” se transformasse em manchete.
+
+Arthur consultou o registro de movimentação. O carro tinha sido liberado pela oficina naquela manhã, sem indicação de destino. Kezess, que aguardava perto da exposição, perguntou por que uma organização capaz de rastrear portais não sabia onde estava um automóvel. Arthur respondeu que era exatamente a pergunta que tentava resolver. O Slayer disse que não chamaria uma equipe de combate por causa de uma vaga. Pediu aos responsáveis que conferissem as rotas de exposição e avisassem se algum acesso estava comprometido.
+
+Wade e Issei ofereceram ajuda. Price aceitou com a condição de que não improvisassem interrogatórios. Wade perguntou se podia ao menos usar um chapéu de detetive. Ninguém proibiu o chapéu. Kezess acompanhou os dois porque queria entender por que o objeto importava tanto se existiam carros mais rápidos e armas maiores no pátio. Issei explicou que as placas tinham nomes de gente que raramente aparecia em fotos. O carro era um jeito de colocar a oficina no centro do festival por um dia.
+
+### Três versões da mesma autorização
+
+Wade montou um quadro de pistas numa bancada que ainda tinha marcas de tinta. Escreveu “quem”, “por quê” e “café” em três colunas. Arthur riscou a terceira e acrescentou “última posição confirmada”. Kezess examinou a fotografia da criança e perguntou por que todos tinham assumido que a imagem era recente. A menina, chamada para confirmar, mostrou que o relógio do telão aparecia num canto. O detalhe deu a primeira hora confiável da manhã. Wade declarou que a pequena testemunha estava contratada. A mãe respondeu que ela tinha uma apresentação de música à tarde e não largaria o grupo para caçar um carro o dia inteiro.
+
+No trajeto até o Pátio dos Gigantes, encontraram um tapete de proteção deslocado. Arthur quase o incluiu como prova. Um trabalhador explicou que havia sido movido para limpar o piso depois de uma criança derramar suco. A cena não tinha relação com o carro. Kezess perguntou se uma investigação precisava registrar também as pistas descartadas. Arthur disse que sim, para não voltar a acusar o tapete meia hora depois. Wade anotou “suco inocente” no quadro. Price, ao ver a foto enviada por Arthur, perguntou se aquilo era mesmo a melhor forma de usar um terminal da Baluarte. A resposta honesta era que ainda não tinham um método melhor que conversar com quem estava ali.
+
+Uma senhora reconheceu a plataforma baixa usada para transportar o carro. Trabalhava numa barraca de bebidas e lembrava do barulho de uma roda que rangia. Indicou a direção do mirante. Não precisava saber o nome da técnica de iluminação para ser útil. Wade quis agradecer com uma fala grandiosa sobre cidadãos que salvam o dia. Ela pediu que ele apenas afastasse o quadro de pistas da entrada da barraca. Arthur fez isso. Kezess observou que, no festival, até a investigação de um objeto perdido era reorganizada por alguém que precisava atender uma fila.
+
+Quando encontraram a ficha assinada, Arthur não concluiu que a técnica havia agido sem autorização. A assinatura mostrava autorização real, com instrução de retorno ambígua. Kezess pareceu decepcionado com a falta de um culpado. Não porque quisesse punição, explicou, mas porque uma causa sem intenção era mais difícil de encerrar. Arthur disse que a solução seria melhorar a frase e a comunicação entre palco e oficina. Wade perguntou se poderiam ao menos chamar o erro de “o vilão do dia”. A técnica, já avisada, respondeu que aceitaria esse título para a palavra “depois”, desde que não fosse impresso no crachá dela.
+
+No primeiro setor, uma atendente disse que o carro seguira para as mesas. No segundo, um mecânico jurou tê-lo visto perto do palco. No terceiro, uma criança mostrou uma fotografia em que a pintura aparecia atrás de Optimus. Wade concluiu que havia três carros idênticos e que o prêmio aprendera a se multiplicar. Arthur colocou as fotos em ordem. A imagem das mesas era antiga, tirada na preparação; a do palco mostrava outro veículo com uma faixa parecida; a da criança era atual. O carro passara pelo Pátio dos Gigantes.
+
+Optimus reconheceu a pintura. Vira o carro ser levado numa plataforma baixa, sem motor ligado. O condutor apresentara uma ficha de deslocamento assinada. Kezess quis saber por quem. O nome era de uma técnica de iluminação. Encontraram-na no Mirante das Estrelas, cercada de cabos e profundamente surpresa ao descobrir que alguém procurava o carro. Ela tinha pedido a peça central da fotografia do espetáculo daquela noite. Na ficha, “retornar ao box antes da apresentação” fora digitado como “retornar depois da apresentação”. Uma palavra transformara o prêmio em desaparecido.
+
+**Deadpool:**
+
+— Eu gostaria de registrar que estava certo sobre o mistério.
+
+**Arthur:**
+
+— Você disse que o carro tinha fugido para começar outra vida.
+
+**Deadpool:**
+
+— Uma hipótese entre muitas. A investigação precisa de imaginação.
+
+### O problema que não era só uma palavra
+
+Quando a notícia do carro reaparecido chegou ao palco, Wade já havia prometido ao público que resolveria o caso antes do pôr do sol. Poderia simplesmente anunciar que encontraram o veículo no mirante. Pediu, porém, que Arthur e a técnica subissem com ele para explicar a confusão. A técnica recusou ser transformada em culpada de uma piada. Arthur propôs mostrar o formulário com a palavra ambígua e a correção feita por todos, sem nomes. Wade aceitou. No palco, disse que o carro não fugira, não fora roubado e, para sua decepção, não aprendera a dirigir sozinho. Estivera onde uma equipe o colocara para uma apresentação autorizada. O erro fora não dizer à oficina quando voltaria.
+
+A plateia riu da primeira frase e ouviu a segunda. Um mecânico levantou o braço para mostrar que a placa de homenagem seria vista na cerimônia como previsto. A técnica ficou fora do palco, acompanhando o teste de luz. Kezess perguntou a Arthur por que era importante explicar um equívoco tão pequeno a tanta gente. Arthur apontou para o mecânico: durante uma hora, alguém achara que uma homenagem feita por meses talvez não acontecesse. O tamanho do público não tornava o problema maior, mas podia ajudar a corrigir a versão que circulava entre ele.
+
+No corredor, a criança fotógrafa encontrou Wade sem o chapéu e disse que ele parecia menos detetive. Wade respondeu que o caso terminara e que aposentara o personagem invicto. Ela perguntou quantos casos havia resolvido. Ele começou a contar a história do carro; Arthur lembrou que a criança tinha feito a fotografia decisiva. Wade corrigiu o título para “assistente do detetive mirim”. A menina exigiu que seu nome viesse primeiro. Kezess, ouvindo, sugeriu que todos fossem simplesmente chamados pelo nome. Wade disse que isso acabaria com metade da diversão. A criança respondeu que ainda seria mais fácil encontrá-la nas fotos.
+
+Rias percebeu que ninguém esquecera o erro, mas também ninguém precisava carregá-lo como vergonha. A Baluarte consertara a ficha, devolvera o carro e ganhara uma história ridícula o bastante para ser contada na mesa. Arthur guardou uma cópia do formulário antigo para lembrar por que “depois” não serve como horário. Wade guardou a fotografia da equipe de investigação. Kezess pediu que a dele não fosse usada como cartaz sem perguntar antes. Wade, surpreendentemente, prometeu perguntar.
+
+A técnica não podia simplesmente devolvê-lo. O palco usaria a pintura como superfície de projeção, e toda a equipe tinha ajustado a luz a partir dela. O mecânico do prêmio, ao chegar, também não queria que o carro fosse movimentado de novo antes de revisar as placas. Price juntou os dois. Havia tempo para fotografar o veículo no mirante e levá-lo de volta por uma rota curta antes da cerimônia; a projeção poderia ser testada com uma maquete depois. O mecânico pediu que ninguém prometesse o carro ao palco sem consultar a oficina na próxima vez. A técnica concordou. Wade pediu que escrevessem isso numa placa enorme, para que ele pudesse ignorá-la de modo dramático. Price respondeu que o primeiro a ler seria ele.
+
+Kezess observou o carro durante o teste de luz. Os nomes dos mecânicos apareceram ampliados sobre o chão. Entendeu, enfim, por que a ausência importara. Não se tratava do preço da máquina. Uma homenagem podia falhar se quem a organizava esquecesse para quem era feita.
+
+### O detetive sem caso
+
+Na noite seguinte, a placa corrigida continuava na oficina. Um piloto perguntou quem havia decidido colocá-la ali. O mecânico explicou o caso sem aumentar a história: um carro autorizado para dois usos, uma palavra ambígua e uma equipe que perdera uma hora procurando o que estava à vista. O piloto leu a ficha nova e disse que usaria o mesmo campo de horário para o próprio veículo. A graça da investigação não impedira que deixasse uma melhoria concreta.
+
+Mais tarde, Rias encontrou a técnica e o mecânico revisando juntos o formulário usado para pedir veículos de exposição. Não eram amigos de longa data. Tinham se irritado um com o outro naquela manhã e ainda discordavam sobre quanto tempo o carro poderia ficar sob as luzes. Mesmo assim, escreveram dois horários claros e um campo para a pessoa que autorizaria cada movimento. A criança da fotografia trouxe seu aparelho e pediu que posassem ao lado do carro. Os dois recusaram no começo. Kezess apontou que, se a imagem mostrasse apenas o prêmio, a história do dia voltaria a perder quem o manteve no lugar certo. A técnica aceitou. O mecânico ficou ao lado, segurando o formulário como se fosse um troféu estranho.
+
+O Slayer viu a foto no telão pequeno da oficina e perguntou a Price se a investigação mobilizara algum posto que deveria estar em outra área. Não. Chief mantivera os turnos; Arthur e Wade eram visitantes disponíveis naquele intervalo, e Kezess participara por curiosidade. O comandante pareceu satisfeito. Não queria que um mistério cômico se tornasse desculpa para retirar gente da segurança do circuito. Price respondeu que, para uma vez, Wade tinha seguido o limite estabelecido. Wade apareceu e exigiu que a frase fosse colocada no relatório oficial. Price disse que faria isso se ele devolvesse o chapéu emprestado ao setor de figurino. Wade retirou-o lentamente, como alguém entregando uma condecoração.
+
+Arthur guardou uma cópia da fotografia. Kezess perguntou por quê. Não era a prova de uma ameaça superada, disse Arthur; era a prova de que três pessoas com poderes e posições desproporcionais tinham passado uma manhã seguindo um carro porque os mecânicos mereciam aparecer na cerimônia. Kezess respondeu que o resumo soava ridículo. Arthur concordou. Era uma das melhores lembranças do festival até ali.
+
+O carro voltou ao box com uma hora de folga. Nenhum portal fora usado para escondê-lo, ninguém havia apostado a máquina numa corrida secreta e Wade não perdera a memória de uma noite anterior. Ainda assim, uma foto dele usando chapéu ao lado de Kezess e Arthur começou a circular pela festa com a legenda “equipe de investigação”. Kezess pediu a retirada da imagem. A criança que a tirara ofereceu outra, desta vez com todos olhando para a câmera. Ele aceitou a segunda e disse que a primeira continuava ruim. Wade declarou que isso era a coisa mais honesta que alguém dissera sobre suas fotos.
+
+Rias encontrou o Slayer junto ao carro, conferindo se os nomes nas placas estavam corretos. Ele perguntou se ela achara o caso interessante. Ela respondeu que sim, sobretudo por ter terminado sem um inimigo secreto. A Baluarte estava acostumada a ameaças imensas. Precisava também aprender a corrigir uma autorização mal escrita antes que uma homenagem desaparecesse no meio da própria festa.
+
+<!-- fim do capítulo 85 -->
+
+## Capítulo 86 — Uma mesa para Kratos
+
+### Onde a música não chegava inteira
+
+O corredor da cozinha também era passagem para quem voltava do turno. Uma soldado entrou com o uniforme manchado de poeira de oficina e perguntou se ainda havia jantar. A cozinheira disse que guardara uma porção, como fazia nos dias comuns. A mulher estranhou ver Kratos sentado ali; ele respondeu que a mesa não tinha reserva em seu nome. Ela se sentou com colegas e começou a contar que uma criança da exposição de Jaegers lhe ensinara a usar a maquete antes que ela encontrasse a própria equipe. Kratos ouviu sem transformar a história em lição. Quando a soldado disse que se sentira embaraçada, respondeu que quem aprende algo numa festa pode agradecer em vez de fingir que já sabia.
+
+Rias chegou justamente quando a mulher contava a parte da maquete em que perdera o equilíbrio virtual. A soldado achou que a princesa do Submundo talvez não quisesse ouvir uma conversa de oficina. Rias pediu que terminasse. Ela também errara o teste com Issei. As duas compararam os momentos em que olharam para o lado errado e acabaram rindo da mesma falha. Kratos continuou comendo. Era o lugar mais quieto que encontrara, mas não precisava ser vazio.
+
+Kratos procurou um lugar para sentar sem precisar ouvir o palco, o circuito e o microfone de Deadpool ao mesmo tempo. Encontrou uma mesa atrás da cozinha, onde o som da festa chegava suavizado pelo ruído das panelas. Não estava tentando fugir dos convidados. Queria terminar uma refeição antes que alguém pedisse uma fotografia com o homem que carregava histórias de deuses nas costas.
+
+Uma família de soldados pediu licença para ocupar a mesa ao lado. A criança reconheceu Kratos como o homem que lhe oferecera pão no dia anterior. Quis saber se ele mesmo preparara o prato. Ele respondeu que ajudara a grelha, não a receita. A mãe pediu que a menina deixasse o visitante comer. Kratos disse que a pergunta não atrapalhava. O que atrapalhava era Wade aparecer com uma câmera grande demais para o corredor.
+
+**Deadpool:**
+
+— Encontrei o setor secreto da paz.
+
+**Kratos:**
+
+— Então fale baixo para que continue secreto.
+
+Wade baixou a voz por quatro segundos. A cozinheira o colocou para levar pratos a uma mesa distante. Jin-Woo, passando pelo corredor com uma caixa de ingredientes, enviou uma sombra para ajudá-lo. Wade tentou conversar com ela; a sombra não respondeu, o que o deixou mais falante ainda. Kratos viu os dois desaparecerem e voltou ao prato. A criança perguntou se isso acontecia sempre. Ele disse que, naquela organização, o silêncio era uma atração mais rara que qualquer nave.
+
+### A receita que não tinha dono
+
+A dúvida sobre o molho alcançou outra mesa. Um visitante de Dicathen dizia que reconhecia a especiaria e que, no mundo dele, ela era usada em quantidades menores. O cozinheiro respondeu que a própria receita já a diluía. A cozinheira da Baluarte pediu que os dois provassem a versão servida antes de continuar a discussão. Eles experimentaram, fizeram caretas diferentes e acabaram concordando em oferecer um aviso de sabor forte além do aviso de ingrediente. A placa ganhou duas linhas. Ninguém precisou decidir qual tradição culinária estava correta para permitir que uma família escolhesse o prato.
+
+Kratos ajudou a colocar as travessas em ordem. Um soldado que o reconhecera de campanhas antigas perguntou se ele se sentia estranho servindo comida enquanto naves e Jaegers estavam expostos a poucos quarteirões. Kratos respondeu que já vira cidades arruinadas por guerras em que todos sabiam brandir uma arma e poucos sabiam manter uma mesa disponível depois. O soldado esperara uma resposta mais curta; recebeu ainda uma instrução para levar água ao cozinheiro, que trabalhava perto do calor havia horas.
+
+**Soldado:**
+
+— Você está me dando uma ordem?
+
+**Kratos:**
+
+— Estou lhe mostrando uma pessoa com sede.
+
+O soldado levou a jarra. Voltou com outra para a mesa. Rias notou que a fala de Kratos não transformava a cozinha em campo de batalha. Dava peso ao que a cozinha já fazia, sem tomar o trabalho dos responsáveis para si.
+
+A cozinha recebia pratos de várias realidades, mas uma bandeja chegara sem identificação suficiente para ser servida. A responsável sabia o nome dos ingredientes, não as restrições alimentares de quem os preparara. Kratos chamou o cozinheiro visitante. O homem ficou ofendido por pensarem que sua comida era perigosa. A cozinheira explicou que não julgava o sabor; precisava saber o que havia no molho antes de oferecer a alguém que podia ser alérgico. O visitante descreveu a receita. Encontraram uma especiaria que exigia aviso. Fizeram uma placa legível e serviram o prato ao lado de uma versão sem ela.
+
+**Kratos:**
+
+— Se quer que o prato seja lembrado, permita que as pessoas saibam o que estão escolhendo.
+
+O cozinheiro concordou. A menina escolheu a versão simples e depois voltou para provar a outra com autorização da mãe. Gostou de ambas. Kratos não proclamou vencedor. Disse que uma mesa capaz de oferecer escolha era melhor que um desafio feito para envergonhar quem recusasse.
+
+Rias chegou com Sirzechs, recém-chegado ao distrito. Ele esperava encontrar o Slayer num salão de recepção e acabou ao lado de Kratos, uma família e travessas empilhadas. Perguntou se havia assentos livres. A cozinheira apontou dois. Nenhuma pessoa da Baluarte trocou o uniforme por traje formal para recebê-lo; Sirzechs tampouco pediu isso. Conversaram enquanto uma soldado de plantão conferia a fila e um músico se preparava para tocar no setor seguinte.
+
+### A pergunta do irmão
+
+Sirzechs perguntou a Kratos se ele confiava no modo como a Baluarte misturava celebração e prontidão. Kratos respondeu que não confiava em um nome ou em uma festa. Confiava nas decisões que vira naquele dia: a arena parara por uma peça fora de lugar, a cozinha identificara ingredientes antes de servir e o Slayer aceitara que outros comandassem setores que conheciam melhor. Essas escolhas podiam falhar amanhã; por isso eram repetidas. Sirzechs reconheceu a resposta de alguém que já enfrentara promessas grandiosas demais.
+
+Rias perguntou se Kratos realmente viera ao festival para descansar. Ele disse que sim e que quase conseguira. A cozinheira ofereceu mais pão sem perguntar pelo passado dele, e a menina queria saber se o molho tinha pimenta. Era o tipo de conversa que podia ter em qualquer mundo onde pessoas ainda dividissem comida. Não pretendia fazer da mesa um símbolo de redenção. Queria terminar o prato enquanto estava quente. Sirzechs deixou o assunto onde estava e pediu uma porção da receita sem especiaria forte.
+
+Sirzechs observara o desfile de carros de longe e perguntara a Rias se ela entendia por que o Slayer montara uma celebração daquele tamanho. Ela respondeu que tinha hipóteses: agradecer às equipes, oferecer aos aliados um lugar para conversar fora da guerra, mostrar ao bairro que pertencia a quem morava ali. Talvez o comandante quisesse também provar a si mesmo que conseguia organizar uma coisa cujo objetivo era apenas ser vivida. Kratos ouviu essa última parte e olhou para a mesa, onde a criança tentava cortar o pão com uma faca sem fio. Não comentou a análise. Ajudou-a a escolher uma peça que funcionasse.
+
+— Vocês o conhecem há mais tempo — disse Sirzechs a Kratos. — Ele sempre falou tanto quanto agora?
+
+— Quando tinha com quem falar e achava que valia a pena ser ouvido, sim. Também passou tempo demais respondendo apenas ao perigo. A Baluarte lhe dá outros assuntos.
+
+Rias lembrou do Slayer discutindo uma churrasqueira e o nome de uma peça de carro com a mesma intensidade que usava ao explicar uma rota de retirada. Não era que ele mudasse de personalidade ao sair da armadura; continuava vestido para agir se precisasse. O que mudava era o tipo de pergunta que as pessoas ao redor faziam. Sirzechs guardou a resposta, ainda sem saber que, naquela noite, ouviria uma pergunta do próprio comandante sobre o Inferno.
+
+Uma música começou no palco distante. A criança reconheceu a melodia que ouvira mais cedo na arena e perguntou se Kratos sabia dançar. Ele disse que não daria demonstração. A mãe respondeu que ninguém pedira uma. A menina queria apenas saber se a música lhe agradava. Kratos considerou por um instante e disse que sim, sobretudo porque dali podia ouvi-la sem perder a conversa. Rias achou a resposta mais franca que uma demonstração de dança teria sido.
+
+Sirzechs quis saber como Rias se sentia depois de tantos dias entre aliados que podiam alterar uma cidade inteira para celebrar. Ela respondeu que o tamanho já não era a parte mais surpreendente. O que a impressionava era o modo como uma cozinheira podia dizer não a um monarca, um mecânico podia parar um carro que todos queriam ver e Kratos podia encontrar um canto tranquilo sem que o bairro parasse por causa dele.
+
+Kratos ouviu seu nome e disse que o canto não era tão tranquilo agora. Sirzechs pediu desculpas. Kratos respondeu que não queria expulsá-los; apenas apreciava uma conversa em que ninguém exigia uma lição sobre guerra a cada frase. A criança ofereceu-lhe mais pão. Ele aceitou. Rias entendeu que a pergunta de Sirzechs merecia uma resposta posterior, longe da mesa. Por enquanto, estar ali era a resposta suficiente.
+
+### Quando a mesa cresceu
+
+A menina voltou antes de ir embora para agradecer a Kratos pelo pão. Ele disse que a cozinha o fizera. Ela respondeu que ele soubera qual prato oferecer sem decidir por ela. Kratos não encontrou uma resposta rápida. A mãe chamou a filha, e ele apenas desejou que aproveitasse a música. Rias viu que uma escolha pequena podia ser lembrada por quem a recebera de um modo que ninguém previra ao abrir a mesa.
+
+No canto da mesa, uma visitante anotava receitas que encontrara nos nove setores. Perguntou a Kratos o nome do pão que a criança escolhera. Ele não sabia. A menina sabia e foi buscar a cozinheira para escrever corretamente. O caderno ganhou uma página com ingredientes, origem e uma observação sobre quem o preparara naquela noite. Wade quis acrescentar uma classificação de “nível de caos” a cada prato. A cozinheira disse que poderia fazer isso no próprio caderno, não no das receitas que seriam publicadas pela biblioteca. Ele aceitou, com a condição de que Kratos experimentasse a sobremesa mais alta da escala. Kratos respondeu que sobremesa não precisava de escala. Mesmo assim provou um pedaço e pediu outro para a criança, depois de confirmar com a mãe que podia.
+
+Quando Rias deixou a cozinha, a música parecia menos distante. O setor não tinha ficado silencioso; ela é que aprendera a reconhecer as vozes entre o som dos palcos. Sirzechs a acompanhou sem exigir a resposta longa prometida. A noite ainda teria carros, luzes e perguntas. Naquela mesa, por enquanto, ninguém precisava ser maior que a própria fome.
+
+A cozinha organizou uma segunda mesa sem transformar Kratos em anfitrião obrigatório. Ele ficou porque queria terminar a sobremesa. Um velho piloto da PPDC sentou-se perto e perguntou se o homem enorme também tivera dificuldade para encontrar sossego numa nave. Kratos respondeu que a Infinity tinha lugares tranquilos; o problema era Wade encontrá-los antes. O piloto contou que, em Hong Kong, técnicos também aprendiam a reconhecer o som de uma pessoa que traria uma ideia capaz de atrasar a manutenção. Trocaram histórias sem comparar qual guerra fora pior. A menina, satisfeita, decidiu que homens assustadores podiam conversar sobre gente inconveniente como qualquer vizinho.
+
+No fim do turno, a cozinheira pediu que levassem pratos ao ponto de lavagem. Kratos ergueu uma pilha; o piloto levou outra menor. Wade tentou recolher todas as travessas para provar que era útil e quase bloqueou a passagem. A cozinheira distribuiu cargas menores. Ninguém discutiu a capacidade de Wade. O corredor tinha largura limitada, e a água precisava continuar chegando. O Slayer passou no momento em que Kratos carregava a última bandeja e perguntou se alguém o convocara para trabalho. Kratos respondeu que ajudara porque estava ali. O comandante aceitou, sem transformar a cena em prova de humildade para uma plateia que não existia.
+
+Wade voltou com pratos vazios e anunciou que a mesa secreta tinha sido descoberta. A cozinheira corrigiu: ele trouxera metade dos convidados até ali por falar dela no microfone. Kratos levantou-se para ceder lugar a quem chegava, mas a família pediu que terminasse de comer. A cozinha abriu outra mesa ao lado. O espaço tranquilo perdeu parte do silêncio e ganhou uma conversa em que ninguém precisava representar uma lenda.
+
+Ao sair, Kratos encontrou o Slayer na porta. O comandante perguntou se precisava de alguma coisa. Kratos respondeu que a comida fora boa e a música, tolerável à distância. Slayer disse que registraria o elogio como aprovação do setor. Kratos ameaçou negar ter dito qualquer coisa se Wade transformasse a frase em cartaz. O Slayer prometeu mantê-la fora do alcance do microfone. Foi uma promessa pequena que a Baluarte podia cumprir.
+
+<!-- fim do capítulo 86 -->
+
+## Capítulo 87 — O céu cabe no mirante
+
+### Um lançamento que não sairia dali
+
+Antes da abertura ao público, uma equipe testou a projeção sobre o mirante vazio. As luzes cobriram a fachada de uma casa próxima por alguns segundos. O morador saiu à janela e perguntou se veria aquela claridade durante a noite inteira. Shockwave conferiu o ângulo; não deveria alcançar a residência. A lente havia sido colocada na marca do ensaio anterior, deslocada quando moveram as cadeiras. Ajustaram o suporte. O teste seguinte deixou a janela escura e a trajetória inteira sobre a área prevista.
+
+O Slayer agradeceu ao morador por ter avisado. O homem respondeu que não se incomodava com a música, mas tinha turno cedo e preferia escolher quando olhar para o céu. A frase acompanhou Rias pelo resto da noite. A festa da Baluarte podia parecer capaz de mudar o horizonte; ainda precisava pedir licença à janela de quem morava nela.
+
+O espetáculo aeroespacial começaria no Mirante das Estrelas, mas nenhum foguete seria lançado sobre Kuoh. Shockwave mostrou a Rias as três camadas da apresentação: uma transmissão de uma plataforma remota, uma projeção da Infinity que indicaria a trajetória e luzes cenográficas no bairro. O público poderia acompanhar um teste real sem que uma máquina atravessasse o espaço das casas. Deadpool lamentou que o título “lançamento do quintal” tivesse sido rejeitado. Chief respondeu que o título não era o único problema da proposta.
+
+Uma engenheira da UNSC conferiu o sinal com técnicos da Terra Oca. O atraso entre a plataforma remota e os telões mudava alguns segundos conforme a conexão. Se fizessem uma contagem regressiva rígida no bairro, o público poderia gritar “zero” antes de a transmissão mostrar o veículo partir. A solução parecia pequena: avisar que a contagem no mirante acompanharia o sinal recebido, não um relógio local. Wade disse que poderia improvisar. A engenheira disse que essa era a razão para lhe entregar o texto por escrito.
+
+### O céu que todos viam de lugares diferentes
+
+Um mapa do mirante mostrava a trajetória de foguete como linha simples. Uma mulher perguntou se a nave cruzaria o céu de Kuoh de verdade. A engenheira explicou que a linha era uma projeção e que o teste partia de uma plataforma distante, escolhida para não levar riscos ao bairro. A mulher parecia desapontada. Queria mostrar ao filho algo que tivesse acontecido diante deles, não um filme. O Slayer pediu que a engenheira explicasse o que era real em cada camada: a partida transmitida, os dados recebidos pela Infinity e a arte de luz criada no distrito. O menino ouviu e decidiu que queria ver as três. A mãe disse que ele passaria a noite perguntando qual ponto do céu pertencia a qual sistema. A engenheira ofereceu um cartão com a legenda.
+
+No outro lado da plataforma, um soldado que morava no setor mantinha uma pequena luneta para os visitantes. Não apontava para o foguete remoto; mostrava uma faixa do céu local sem projeção. Alguns reclamaram que não viam nada grandioso. A família de Dicathen ficou por vários minutos procurando a constelação que não encontrara no mapa. O soldado lhes mostrou como identificar um conjunto de estrelas diferente, e eles o compararam ao desenho de casa. Rias pensou que a Baluarte poderia ter preenchido todo o céu com luzes. Deixara um canto escuro para quem quisesse lembrar que havia coisas acima das próprias máquinas.
+
+Optimus apareceu no mirante e foi recebido por um menino que trazia uma miniatura de nave. Queria saber se poderia construir uma parecida quando crescesse. Optimus perguntou o que a nave deveria fazer. O garoto disse que levaria pessoas a ver outros mundos e depois as traria de volta para o jantar. A resposta fez o Slayer erguer o visor. A engenheira da UNSC explicou que construir um veículo começa por perguntas assim, antes da forma das asas. Wade sugeriu que a miniatura tivesse uma buzina. O menino respondeu que, no espaço, ninguém precisaria ouvi-la. Wade passou o resto da subida tentando inventar uma razão.
+
+Rias subiu ao mirante com Issei e encontrou visitantes de mundos que nomeavam as estrelas de maneiras incompatíveis. Uma família de Dicathen procurava no mapa celeste uma constelação que não existia acima de Kuoh. Um piloto da PPDC apontou para uma linha parecida e explicou que era outro desenho. Optimus, menor na projeção do que no pátio real, comentou que talvez a graça estivesse em poder olhar para o mesmo céu sem exigir que todos trouxessem o mesmo mapa.
+
+O Slayer chegou para verificar a rota de saída. A multidão ocupava a faixa que ele esperara manter livre. Não mandou todos descer. Perguntou à responsável pelo setor quantas pessoas ainda viriam e onde poderiam ficar sem bloquear a escada. Ela abriu uma segunda plataforma, já inspecionada, e enviou metade do fluxo para lá. Sirzechs observou que a Baluarte tinha construído um mirante para um espetáculo distante e ainda assim precisava resolver o velho problema de gente parada diante da porta.
+
+**Slayer:**
+
+— Universos diferentes, mesma porta.
+
+**Issei:**
+
+— Essa devia ser a frase do evento.
+
+**Slayer:**
+
+— Wade tentaria colocar uma porta gigante no palco. Não dê ideia.
+
+### A contagem que parou
+
+Enquanto aguardavam o sinal remoto, um coro improvisado começou a repetir os últimos números da contagem, apesar de Wade ter anunciado a pausa. Chief pediu ao locutor que explicasse novamente. Wade fez sem ironia: a equipe havia parado por conferência, a transmissão continuava ativa, e ninguém deveria interpretar o silêncio como acidente. A plateia reduziu a voz. Uma criança perguntou se o foguete também esperava as pessoas terminarem de contar. Shockwave respondeu pelo telão que era o contrário: as pessoas esperavam o sistema estar pronto. Houve risos discretos. O menino da miniatura disse que preferia assim, porque não queria que sua nave imaginária partisse antes de todos embarcarem.
+
+Na plataforma remota, a equipe encontrou uma leitura fora da faixa e repetiu o teste. O atraso durou mais do que o previsto na programação do palco. Price perguntou se deveriam passar à atração seguinte. A engenheira disse que ainda não tinham uma previsão confiável. O Slayer propôs manter as telas mostrando o estado verdadeiro e liberar as pessoas para circular, sem prender todos à contagem. Alguns foram comer, outros permaneceram. Quando o sinal chegou, VEGA avisou os setores com antecedência suficiente para quem quisesse voltar ao mirante. A apresentação não fingiu que o espera fora parte do roteiro. Isso fez a partida, quando veio, parecer uma conquista de pessoas trabalhando, não um truque de luz infalível.
+
+Quando a transmissão iniciou, a plataforma remota apareceu como um ponto branco cercado de escuridão. A engenheira contou os estágios do teste sem revelar informações que a equipe não autorizara compartilhar. Faltando pouco para a partida, o sinal de confirmação demorou. A contagem parou. Algumas pessoas acharam que era parte do show; outras começaram a murmurar que havia ocorrido uma falha. Wade ergueu o microfone, leu o aviso que recebera e disse a verdade: aguardavam uma confirmação, sem emergência no mirante. A plateia esperou.
+
+Shockwave enviou a liberação. O veículo partiu na plataforma remota, visto nos telões e convertido em trilhas de luz acima do distrito. Não houve onda de choque em Kuoh. A projeção atravessou os nove setores, passando pelo Pátio dos Gigantes e pela Praça dos Portais antes de se dissolver sobre o circuito. Jin-Woo usou sombras para mostrar, sobre uma parede, as diferentes formas como crianças haviam desenhado a mesma trajetória. Nenhuma substituía a transmissão. Juntas, faziam o bairro participar dela.
+
+### O aplauso que chegou atrasado
+
+O cartão do menino ganhou outra pergunta no verso: “o que ficou invisível na transmissão?”. Ele escreveu que havia técnicos trabalhando longe das câmeras, um morador pedindo sombra na janela e gente esperando a confirmação correta antes de contar até zero. A engenheira leu a resposta e pediu que ele a deixasse copiar para o mural da equipe remota. O garoto aceitou, desde que a buzina de Wade não aparecesse como parte do foguete. A condição foi fácil de cumprir.
+
+O menino da miniatura trouxe o cartão com as três camadas de espetáculo para mostrar a uma amiga que chegara tarde. Explicou a diferença entre transmissão, dados e projeção sem repetir palavra por palavra a fala da engenheira. Disse que o foguete remoto era real e que as luzes de Kuoh eram uma forma de acompanhá-lo, não uma cópia mentirosa. A amiga perguntou qual dos dois preferia. Ele respondeu que gostava de saber onde cada coisa acontecera. A engenheira ouviu e pediu permissão para usar a explicação na apresentação do dia seguinte. O menino quis que seu nome aparecesse no cartão novo. Ela concordou.
+
+No painel de dados, Shockwave registrou a medição que causara a pausa da contagem. Não foi uma falha grave, mas teria sido se ignorada. Chief perguntou se a informação deveria aparecer no resumo público. A engenheira respondeu que sim, com contexto: a equipe conferira a leitura, repetira o teste e só então prosseguira. O Slayer aprovou. A Baluarte tinha poder para fazer uma projeção atravessar 27 quarteirões; não precisava fingir que um teste real nunca exigia espera.
+
+Rias viu o último grupo descer pela rota escura. Alguns carregavam cartões, outros fotografias de estrelas que não conheciam. Kezess parou diante da placa com os nomes dos técnicos. Arthur perguntou se ele levaria alguma lembrança. Disse que lembraria da contagem interrompida. Arthur achou que seria crítica. Kezess explicou que se impressionara menos com a partida que com a decisão coletiva de esperar por uma medida correta diante de uma plateia impaciente. O lançamento remoto podia ter sido visto de qualquer tela. Aquela decisão ele observara ali.
+
+No fim, Wade apareceu no mirante com a buzina que havia prometido ao menino. Era apenas uma peça cenográfica, sem ligação com qualquer nave. O garoto apertou o botão e ouviu um som ridículo. Disse que não a colocaria no espaço, mas talvez no carrinho que construía com os amigos. Wade considerou isso uma vitória. A engenheira pediu que a buzina não fosse testada perto dos instrumentos. O menino obedeceu; Wade precisou de um segundo lembrete.
+
+Depois da transmissão, a engenheira recebeu uma mensagem da equipe remota. Havia uma lista longa de verificações que só começariam de manhã. Wade perguntou se podia anunciar que “o futuro tinha sido inaugurado”. Ela respondeu que podia anunciar o teste concluído, o que já era bastante. Ele repetiu exatamente isso no microfone, com uma pausa dramática antes de “concluído”. A plateia aplaudiu de novo. Talvez, pensou Rias, não fosse preciso prometer o futuro inteiro para tornar uma noite memorável.
+
+Chief mandou desmontar somente as luzes que atrapalhariam o caminho dos moradores. As demais ficaram para a noite de encerramento. O soldado da luneta pediu que uma projeção sobre sua plataforma fosse apagada por alguns minutos para mostrar outra vez o céu local. Shockwave atendeu. Kezess olhou por último. Não reconheceu o desenho de estrelas que vira em seu mundo, mas não pediu que o substituíssem. Anotou o nome de duas que Arthur lhe mostrara. O grande espetáculo interdimensional terminava com alguém aprendendo a nomear um ponto pequeno de luz.
+
+O teste terminou antes de a última projeção se apagar. A engenheira recebeu os dados e sorriu pela primeira vez naquela noite. Rias perguntou se tudo tinha funcionado. Ela respondeu que a parte pública sim; a avaliação técnica ainda levaria tempo. Não prometeu que cada medição fora perfeita para não estragar a festa. Disse que o veículo havia completado o percurso previsto e que a equipe teria trabalho pela manhã. A plateia aplaudiu essa notícia suficiente.
+
+Kezess ficou perto da borda do mirante olhando o lugar onde a trilha sumira. Arthur perguntou o que achara. Ele respondeu que um povo capaz de fazer o céu parecer próximo para quem nunca viajaria nele precisava lembrar que a proximidade era construída por muita gente. Arthur achou a fala inesperadamente gentil. Wade achou longa demais para um cartaz. O Slayer disse que, desta vez, o cartaz não era necessário.
+
+Na descida, Rias encontrou uma soldado recolhendo fitas de orientação para que não soltassem durante a noite. O espetáculo mais distante do festival terminava com alguém cuidando do chão sob os pés da plateia. Ela ajudou a enrolar uma das fitas antes de voltar para a música.
+
+<!-- fim do capítulo 87 -->
+
+## Capítulo 88 — Antes da noite mais alta
+
+### O intervalo entre atrações
+
+No circuito, um piloto terminava de limpar o carro depois da demonstração. Não competiria na final; sua equipe havia escolhido outro veículo. Rias perguntou se se sentia deixado de lado. Ele respondeu que preferia a função que recebera: verificar o trajeto ao amanhecer e dizer aos finalistas onde a luz do sol bateria primeiro. A festa dava troféus a pilotos, mas as corridas só seriam justas se alguém soubesse como a pista mudava entre a noite e a manhã. Issei pediu para acompanhá-lo na inspeção. O piloto aceitou, desde que ele aparecesse antes da largada e não fingisse que uma volta de observação era competição.
+
+Perto dali, uma menina usava o semáforo de brinquedo para explicar ao irmão menor quando um carro podia sair do box. Confundiu a cor de aviso com a de largada. Uma soldado corrigiu sem tirar o objeto de sua mão. O menino perguntou se as crianças teriam uma corrida própria. A soldado apontou para a área de carrinhos de oficina, onde não havia motores. O irmão correu para ver. Rias guardou a cena: numa organização conhecida por titãs, alguém ensinava a diferença entre esperar e avançar com três luzes de plástico.
+
+Depois do mirante, Rias esperava que a programação diminuísse. Encontrou o contrário: os telões anunciavam a noite de preparação da final, a oficina liberava os últimos carros da exposição, e cozinheiros reorganizavam as mesas para receber quem chegaria tarde. O festival parecia capaz de continuar sem fim porque cada setor tinha uma razão própria para manter a luz acesa. Ainda assim, às margens do corredor central, pessoas faziam pausas. Uma soldado lia uma mensagem da família. Dois mecânicos descansavam em cadeiras dobráveis. Sona conferia números com um copo de água na mão.
+
+Rias se sentou ao lado de Sona. Perguntou se ela se divertira. Sona respondeu que sim, sobretudo quando a fila dos portais deixou de retornar contra a passagem. Rias acusou a amiga de transformar qualquer festa em um problema de circulação. Sona disse que poder chegar ao lugar desejado sem perder os amigos no caminho era uma forma de diversão. As duas ficaram em silêncio durante uma música distante, satisfeitas por não precisar justificar cada minuto da noite.
+
+### A foto que cabia inteira
+
+As três fotografias revelaram outra coisa: alguns soldados estavam em turno quando as imagens foram feitas e não apareciam em nenhuma. A mulher da cozinha apontou os nomes no quadro de plantão. Wade propôs fotografá-los ao fim da noite, mas eles sairiam em horários diferentes. Shockwave ofereceu uma montagem digital; Chief preferiu perguntar se as pessoas queriam participar antes de colocar rostos num cartaz. Algumas aceitaram uma foto posterior, outras pediram que seus nomes aparecessem sem imagem. O painel do festival passou a mostrar ambas as opções. Não era a solução que Wade imaginara, porém evitava transformar ausência por trabalho em ausência da história.
+
+Rias viu uma fotografia de Price segurando uma prancheta enquanto duas crianças faziam caretas atrás dele. Ele não soubera que estavam ali. Wade quis publicá-la no telão central. Price pediu que a mostrassem primeiro às famílias. Elas aceitaram, e a imagem apareceu por alguns segundos entre apresentações, recebendo mais risos que o retrato oficial. Price afirmou que não faria outra foto. Chief mostrou que já havia uma terceira em que ele sorria discretamente ao ver as crianças. A discussão durou o caminho inteiro até a oficina.
+
+Slayer apareceu na imagem dos moradores por engano: fora chamado para mover uma mesa no instante do disparo. Wade declarou que finalmente havia uma prova de que o comandante trabalhava em festas. O Slayer apontou para as outras quarenta pessoas no quadro e perguntou por que Wade escolhera justamente aquela. Wade respondeu que todas eram importantes, mas só uma podia confiscá-lo do microfone. Rias achou que a piada funcionava porque ele sabia que o comandante responderia, não porque temesse ficar sem voz.
+
+Deadpool reuniu pessoas para uma fotografia de equipe. Começou com Slayer, Price, Chief e Rias. Quando Optimus chegou, o enquadramento ficou impossível. Quando Jin-Woo ofereceu sombras para segurar a câmera, Wade percebeu que uma delas também aparecia na imagem. Kratos recusou ficar no centro e aceitou uma posição perto da mesa. A cozinheira exigiu que os trabalhadores do turno estivessem na foto se ela seria usada para representar a festa. A plateia cresceu até ninguém caber.
+
+**Deadpool:**
+
+— Precisamos de uma câmera maior.
+
+**Shockwave:**
+
+— Precisamos de três fotografias e uma legenda correta.
+
+O Slayer concordou. Fizeram uma imagem das equipes, outra dos moradores do distrito e uma terceira dos visitantes. Wade reclamou que a solução não era grandiosa o bastante. Depois viu a soldado que corrigira o mapa apontar a própria janela na foto dos moradores e pediu uma cópia. O tamanho da Baluarte não cabia num único quadro. Isso deixou de ser defeito.
+
+### A conversa que ficou para depois
+
+Sirzechs encontrou um lugar na arquibancada ao lado de Issei. O rapaz tentou oferecer uma explicação completa dos nove setores, percebeu que não lembrava a ordem e apontou para o mapa. Sirzechs preferiu ouvi-lo contar o que mais gostara. Issei falou dos carros; depois, sem planejar, falou da biblioteca da Infinity e do livro que uma criança emprestara. Rias ouviu o irmão comentar que a Baluarte se tornava menos abstrata quando uma nave de guerra precisava registrar um empréstimo. Ela concordou. A pergunta maior continuou esperando, mas a conversa já tinha começado pelo cotidiano certo.
+
+Sirzechs mostrou à irmã uma mensagem de um conhecido que perguntava se o festival era uma demonstração política da Baluarte. Rias disse que havia política em abrir portais, receber delegações e mostrar poder, mas a pergunta parecia esquecer os soldados que moravam ali. Sirzechs concordou. Não responderia com uma frase sobre amizade entre mundos antes de ver como o bairro passaria a manhã seguinte. Queria saber se a celebração deixaria trabalho, custo ou algum benefício duradouro para quem abrira as próprias ruas.
+
+Rias levou-o à banca de reparos de bicicletas que continuara aberta. A criança do capítulo anterior buscara sua bicicleta e pedalava devagar numa área permitida, longe do circuito. O mecânico disse que a oficina da Baluarte lhe emprestara uma ferramenta e que devolveria depois da festa. Sirzechs observou que aquela troca não apareceria num comunicado diplomático. Rias respondeu que talvez devesse aparecer no modo como falariam da Baluarte: uma organização capaz de levar naves a outros mundos e de lembrar que uma menina precisava voltar para casa sobre duas rodas.
+
+No caminho de volta, Sirzechs perguntou se Rias confiava no Slayer o bastante para fazer uma pergunta que ainda guardava. Ela não explicou qual. Disse que confiava para perguntar e para ouvir uma resposta que talvez não gostasse. O irmão não pressionou. A música recomeçou no palco, e ambos decidiram deixá-la ocupar os minutos seguintes. A pergunta viria naquela noite por escolha dela, não como obrigação de uma conversa iniciada à mesa.
+
+Sirzechs encontrou Rias perto da rua da oficina. Queria ouvir como ela se sentia entre pessoas que falavam de portais e máquinas de guerra com a mesma naturalidade com que discutiam comida. Ela respondeu que ainda não sabia dar uma frase. O irmão sugeriu que conversassem depois da programação principal. Não estava ali para exigir relatório ou apresentá-la a um salão formal. Tinha sido convidado ao festival, e a Baluarte o recebera com mapa, prato e um lugar na arquibancada.
+
+Issei apareceu com um bilhete da última demonstração de carros. Perguntou se os dois queriam assistir. Sirzechs aceitou. Rias olhou para a oficina e viu o Slayer discutindo com Wade sobre a churrasqueira cromada. Reconheceu a familiaridade da cena. Também se lembrou de que o homem por trás do visor conhecia um Inferno que ela não conseguia imaginar. Não o interrompeu naquela hora. Ainda haveria tempo para perguntas que exigissem outro lugar.
+
+### A noite que precisava de todos
+
+Quando o primeiro acorde do palco principal saiu, a soldado que morava junto à entrada fechou a janela por causa da luz, não do som. Da varanda ainda podia ver a rua em que trabalhara por anos. Agora havia visitantes apontando para placas que ela ajudara a corrigir. O Slayer a encontrou a caminho do posto e perguntou se a rota residencial permanecia livre. Ela respondeu que sim. Ele agradeceu e seguiu sem pedir relatório maior. Rias viu o gesto e soube por que aquela mulher se sentia dona da festa tanto quanto qualquer pessoa no palco.
+
+Antes de ir ao palco, Rias passou pela casa do Slayer. A porta estava entreaberta e uma caixa de ferramentas ocupava metade da entrada. Ele saía com um rádio numa mão e um prato na outra. Perguntou se ela precisava de alguma coisa. Ela disse que não, mas tinha visto Sirzechs e queria apresentar os dois depois do show. Slayer respondeu que o conhecia de reuniões anteriores, porém ficaria feliz em conversar sem mesa de negociação no meio. Rias percebeu que já começava a esperar respostas curtas dele e recebeu, em vez disso, uma explicação sobre a luz do mirante que tinham ajustado para não invadir a janela de um vizinho.
+
+— Você vai conseguir assistir a alguma coisa? — perguntou.
+
+— À abertura. Depois Price cobre meu turno por meia hora. E, se Wade tentar trocar o nome do festival no palco, estarei perto do interruptor do microfone.
+
+Ela riu. Aquela conversa ficou com ela quando a música começou. O Inferno de Doom ainda não fora mencionado, mas o contraste que a levaria a perguntar sobre ele já estava diante dos olhos: o mesmo homem capaz de atravessar uma guerra discutia o descanso de um vizinho e o microfone de um amigo inconveniente. Não era um personagem silencioso esperando que outros definissem seu passado. Talvez por isso Rias soubesse, mais tarde, que poderia perguntar e receber uma resposta difícil.
+
+Uma última reunião de setor aconteceu antes de o palco principal acender. Não foi transmitida ao público. Price queria confirmar que ninguém assumira dois turnos seguidos por insistência própria. Jin-Woo disse que podia manter sombras trabalhando sem fadiga humana, mas que as pessoas que as orientavam precisavam trocar de posto. Optimus verificou com a equipe se sua presença no pátio não bloquearia a desmontagem noturna. Kratos perguntou à cozinheira onde guardar a grelha para que ainda pudesse ser usada no dia seguinte. Wade pediu cinco minutos extras no microfone e recebeu três. O Slayer ouviu cada responsável e devolveu decisões aos setores.
+
+Rias ficou na porta. Não era uma sala de comando em guerra, embora todos tivessem experiência suficiente para reconhecê-la se uma ameaça surgisse. Tratavam de descanso, instrumentos, comida e uma corrida ainda por acontecer. O Slayer notou a presença dela e perguntou se queria participar. Ela respondeu que preferia ver como terminavam. Ele aceitou. Quando os responsáveis saíram, ficou apenas a lista de horários no quadro e um prato que Wade esquecera sobre a mesa. O comandante o levou à cozinha antes de voltar à praça.
+
+A luz dourada chegou à fachada da casa de Rias. Issei, do outro lado, abriu a janela para ouvir a primeira música. Soldados da Baluarte permaneceram nos turnos de segurança, de uniforme e equipados, enquanto os que estavam de folga ocupavam mesas e arquibancadas. Não havia fingimento de que a organização se tornara outra coisa por uma noite. Ela usava tudo que era para permitir que uma festa grande demais coubesse nas ruas onde morava.
+
+No quadro de plantões, Chief trocou dois nomes para que um soldado pudesse ver a apresentação da filha e outro assumisse um turno que já tinha planejado cumprir. Price revisou a mudança. Jin-Woo ofereceu sombras para transportar as cadeiras do mirante. Kratos ajudou a levar mesas sem anunciar que estava ajudando. Optimus permaneceu no pátio até que a última família terminasse a visita. Deadpool ensaiou uma abertura menos longa depois que a banda lhe mostrou quanto tempo restava antes da música.
+
+O Slayer passou pelos setores sem pedir que os responsáveis refizessem o trabalho para sua inspeção. Quando encontrou uma decisão que não entendeu, perguntou. Quando discordou, ouviu a resposta. Rias percebeu que aquela era a personalidade da Baluarte com o volume abaixado: gente extraordinária fazendo uma festa absurda funcionar porque aceitava ser contrariada por quem conhecia a tarefa.
+
+Ao fim do circuito, a luz do palco principal mudou para dourado. A maior noite do festival estava prestes a começar. Rias guardou o bilhete no bolso, chamou Issei e foi assistir. A pergunta sobre o Inferno ainda não tinha sido feita. A festa merecia aquele intervalo antes de mudar de assunto.
+
+<!-- fim do capítulo 88 -->
+
+## Capítulo 89 — A noite mais alta
 
 ### Preparativos para a corrida final
 
-O nono dia começou com a pista fechada para inspeção. À noite haveria as últimas baterias de classificação; a grande final ficaria para o décimo dia. Os carros foram revisados, os pneus conferidos e cada piloto passou pelo briefing. A praça preparava um desfile de lanternas para depois da corrida.
+A classificação já terminara quando Rias voltou ao circuito; a pista estava fechada para a última inspeção. À noite haveria as últimas baterias de classificação; a grande final ficaria para o décimo dia. Os carros foram revisados, os pneus conferidos e cada piloto passou pelo briefing. A praça preparava um desfile de lanternas para depois da corrida.
 
 Rias ajudou a separar os assentos. Issei ficou com a equipe de apoio, organizando os mapas. Slayer passou por cada box e perguntou se alguém tinha dúvidas. Não era uma ordem disfarçada; queria saber se todos estavam prontos.
 
@@ -202892,7 +203297,7 @@ O morador decidiu ficar para assistir.
 
 ### A noite mais alta
 
-As lanternas foram distribuídas ao redor da praça. Deadpool anunciou a final; Price explicou as equipes; Sona confirmou as regras. A corrida teria duas voltas, sem contato entre os veículos. A plateia escolheu uma equipe favorita e começou a cantar nomes.
+As lanternas foram distribuídas ao redor da praça. Deadpool anunciou os finalistas da corrida do dia seguinte; Price explicou as equipes; Sona confirmou as regras. A corrida teria duas voltas, sem contato entre os veículos. A plateia escolheu uma equipe favorita e começou a cantar nomes.
 
 O Slayer ficou junto ao semáforo. Rias o chamou para assistir com ela, mas ele mostrou o painel.
 
@@ -203223,28 +203628,6 @@ Um piloto pediu mais uma volta para se acostumar ao trajeto. A vistoria permitiu
 
 — É para ficar calmo quando tiver gente também.
 
-### A conversa com quem desistiu
-
-Um piloto informou que não participaria da corrida final. O carro estava pronto, mas ele não se sentia confortável com a curva do Setor 8. Deadpool foi até ele, preparado para tentar convencê-lo; o Slayer o acompanhou e pediu que ouvisse primeiro.
-
-**Piloto:**
-
-— Eu não quero travar a corrida. Só não confio na minha reação ali.
-
-**Slayer:**
-
-— Então não corre.
-
-**Piloto:**
-
-— Posso ficar na exposição?
-
-**Deadpool:**
-
-— Pode. E pode ajudar a entregar as bandeiras, se quiser.
-
-O piloto aceitou. A vaga não foi preenchida às pressas; a bateria foi reduzida para manter o espaço e a distância previstos.
-
 ### O bairro pendura lanternas
 
 No fim do ensaio, os moradores acenderam lanternas ao longo das ruas. Não apontavam para o circuito; marcavam os caminhos de volta para casa. Cada setor escolheu uma cor, e o conselho garantiu que as luzes não atrapalhassem os quartos.
@@ -203268,34 +203651,6 @@ Ele ajudou a pendurar a última lanterna na entrada do Setor 6. Issei ficou obse
 — Amanhã vai parecer muitas coisas ao mesmo tempo.
 
 O bairro fechou a noite em preparação. O piloto que desistira ficou com os moradores, distribuindo mapas e apontando o caminho da clínica. A final teria menos carros, mas mais gente responsável por ela.
-
-### A manhã da final
-
-O conselho abriu a praça cedo. Cada setor conferiu sua lanterna; a equipe médica testou o caminho; os mecânicos revisaram os carros. O piloto que desistira ficou responsável por entregar as bandeiras aos participantes.
-
-**Piloto:**
-
-— Ainda não quero estar no carro. Mas quero ver a corrida.
-
-**Slayer:**
-
-— Então você tem o melhor lugar para observar.
-
-Ele sorriu e distribuiu as bandeiras. A vaga de piloto permaneceu vazia, lembrando à equipe que ninguém precisava ocupar todos os espaços só porque estavam disponíveis.
-
-### A ordem da largada
-
-Os participantes escolheram a ordem por sorteio. Um dos carros falhou na partida e precisou voltar ao box. Em vez de dar vantagem automática ao próximo, a equipe esperou a vistoria e explicou a pausa ao público.
-
-**Deadpool:**
-
-— A final vai atrasar.
-
-**Slayer:**
-
-— Então avisamos.
-
-O apresentador informou o motivo sem expor o piloto. A equipe trocou uma conexão e o carro passou na inspeção. A corrida começou oito minutos depois, com todos cientes do ajuste.
 
 ### As lanternas se acendem
 
@@ -203341,7 +203696,7 @@ Os dois riram. A praça se recolheu para a noite. Cada carro ficou em seu box, e
 
 ### O primeiro lugar vazio
 
-Antes da final, o espaço do piloto que desistira permaneceu vazio na formação. Ninguém ocupou o lugar. O apresentador explicou que ele preferira apoiar a equipe de pista e que essa decisão também fazia parte do evento.
+No quadro da largada do dia seguinte, o espaço do piloto que desistira permaneceu vazio. Ninguém ocupou o lugar. O apresentador explicou que ele preferira apoiar a equipe de pista e que essa decisão também fazia parte do evento.
 
 **Deadpool:**
 
@@ -203353,7 +203708,7 @@ Antes da final, o espaço do piloto que desistira permaneceu vazio na formação
 
 O piloto levantou uma bandeira verde. O público respondeu com aplausos, e a largada ocorreu sem pressa. Os carros partiram no intervalo indicado pelos fiscais, cada equipe ouvindo os sinais.
 
-### A inspeção final dos boxes
+### A conferência dos boxes
 
 Antes de abrir os portões, os mecânicos conferiram cada fixação, e o piloto que desistira acompanhou a equipe com o checklist. A arquibancada esperava; ninguém pediu que acelerassem.
 
@@ -203369,7 +203724,7 @@ Antes de abrir os portões, os mecânicos conferiram cada fixação, e o piloto 
 
 — Você está ajudando a corrida a acontecer.
 
-Ele assinou a última ficha. Os boxes abriram, e a final começou com cada equipe sabendo quem respondia pelo carro.
+Ele assinou a última ficha. Os boxes foram fechados para a noite; a final começaria no dia seguinte com cada equipe sabendo quem respondia pelo carro.
 
 ### A praça espera
 
@@ -203381,598 +203736,15 @@ Com as fichas conferidas, as equipes se recolheram para descansar. As lanternas 
 
 **Slayer:**
 
-— E hoje todo mundo dorme.
+— A pista descansa. A festa, nem tanto.
 
-O portão fechou no horário. A final esperaria até a manhã.
+O acesso ao circuito fechou no horário. Na praça, a música e as churrasqueiras continuavam; a final esperaria até a manhã.
 
-<!-- fim do capítulo 79 -->
+<!-- fim do capítulo 89 -->
 
-## Capítulo 80 — O Evento Histórico Parte 3
-### A largada final
+## Capítulo 90 — Quer conhecer?
 
-O décimo dia começou com a pista fechada e os nove setores cheios. O circuito da final passava pelos galpões técnicos, contornava a praça e voltava à reta principal. As ruas residenciais ficavam fora do trajeto. Semáforos controlavam cada trecho; as equipes de apoio estavam nos pontos de parada.
-
-O público lotou as arquibancadas. Os telões transmitiam a volta para as churrasqueiras. O portal da Infinity abriu uma janela de visitantes, e Rias, Issei, Sona e Sairaorg chegaram juntos.
-
-Deadpool subiu ao palco com o microfone.
-
-**Deadpool:**
-
-— Dez dias de comida, música, oficina, portais e motores. Hoje, a última bateria!
-
-Price apontou para o cronômetro.
-
-**Price:**
-
-— Sem inventar regras.
-
-**Deadpool:**
-
-— Só vou inventar adjetivos.
-
-### O circuito acorda
-
-Antes do pôr do sol, os nove setores começaram a se preparar. A equipe de cozinha acendeu as grelhas; a oficina colocou os finalistas em linha; os técnicos revisaram semáforos e câmeras. Os moradores abriram as janelas e ocuparam a arquibancada. O portal da Infinity recebeu a última leva de visitantes.
-
-A Baluarte fechou o circuito e deixou as ruas residenciais livres. Havia sinalizadores em cada curva, áreas de escape e pontos de parada. O som dos motores se misturava à música do palco.
-
-### A grande volta dos vinte e sete quarteirões
-
-A noite final não teria uma pista única. A equipe organizou um circuito fechado que passava pelas áreas técnicas dos nove setores, sem cruzar ruas abertas nem entradas de casas. Havia semáforos em cada trecho, fiscais nos pontos de mudança e veículos de apoio seguindo a corrida. As churrasqueiras continuavam funcionando na praça central, onde telas mostravam o percurso.
-
-A largada reuniu os carros mais queridos pelo público: o azul da CHARLIE, o carro rosa de Deadpool, o veículo compacto dos moradores e dois modelos interdimensionais. A bateria não premiava apenas quem cruzasse primeiro: pontos eram dados por precisão, coordenação e respeito aos sinais.
-
-Deadpool narrava como se o mundo inteiro estivesse assistindo.
-
-**Deadpool:**
-
-— O carro rosa vem por fora! A CHARLIE segura a curva! O veículo dos moradores está parado no vermelho— e corretamente! Isso também é espetáculo!
-
-**Price:**
-
-— Você está narrando um semáforo.
-
-**Deadpool:**
-
-— O semáforo merece.
-
-### O desfile de abertura
-
-Antes da corrida, cada equipe deu uma volta lenta com bandeiras. Os carros de mundos diferentes avançavam lado a lado: o azul da CHARLIE, o rosa de Deadpool, o vermelho de Dante, o cristalino do Submundo e o veículo dos moradores. Os Autobots iluminaram a reta com faixas coloridas.
-
-Deadpool narrava e errava nomes de propósito. Rias corrigia os detalhes; Price corrigia o horário; Slayer só observava a pista.
-
-**Deadpool:**
-
-— E lá vem o carro da Rias!
-
-**Rias:**
-
-— Não é meu carro.
-
-**Deadpool:**
-
-— Ainda.
-
-### A grande volta
-
-Na noite final, os nove setores acenderam as luzes em sequência. O portal da Infinity abriu sua última janela de visita. Os carros ficaram alinhados na pista fechada, os Autobots ocuparam a praça e as churrasqueiras serviram a última rodada de comida. O evento não tinha uma atração principal; cada setor contribuiu com uma parte.
-
-Deadpool narrava do palco. Price assumiu o microfone quando ele começou a inventar títulos para cada visitante.
-
-**Price:**
-
-— O evento vai continuar. Os nomes inventados, não.
-
-**Deadpool:**
-
-— O público merece contexto!
-
-### A corrida que atravessa os setores
-
-Os carros alinharam. O azul da CHARLIE, o rosa de Deadpool, o vermelho de Dante, o cristalino do Submundo, o compacto dos moradores e os veículos da Terra Oca. O semáforo acendeu. Na contagem, a praça inteira bateu os pés.
-
-O verde abriu a largada. Os motores rugiram ao mesmo tempo. O azul saiu na frente; o vermelho ganhou espaço na primeira curva. A máquina cristalina não fazia ruído, mas seus painéis luminosos mostravam a posição para a arquibancada.
-
-**Deadpool:**
-
-— O rosa está por fora! O Dante tenta a curva! O azul segura a liderança! O cristalino aparece onde ninguém ouviu!
-
-**Shockwave:**
-
-— A posição está visível.
-
-**Deadpool:**
-
-— Eu sei, mas a frase ficou boa.
-
-### A decisão no box
-
-Na terceira passagem pelo Setor 2, o carro azul entrou no box com uma leitura irregular na roda traseira. A mecânica ergueu a mão antes de qualquer piloto perguntar pelo tempo perdido. O Slayer viu a telemetria, mas não falou por cima dela.
-
-**Mecânica:**
-
-— Se sairmos agora, a roda aguenta uma volta. A final tem duas.
-
-**Piloto:**
-
-— Troca. Prefiro terminar direito.
-
-Deadpool narrava a corrida pela praça. Ao ver a CHARLIE parada, quase anunciou uma pane; Rias pediu que aguardasse a equipe confirmar. A roda foi trocada e o carro voltou atrás dos demais. Na arquibancada, Issei bateu palmas antes de saber se haveria recuperação.
-
-**Slayer:**
-
-— Você viu a leitura e parou. Essa é a parte que eu queria que os outros vissem.
-
-**Mecânica:**
-
-— Então fala quando eu não estiver tentando apertar uma porca.
-
-Ele recuou. No rádio, Price riu baixo. O carro azul entrou outra vez no circuito, agora com uma volta inteira para alcançar os líderes.
-
-### A pausa na curva
-
-Na segunda volta, o carro vermelho reduziu ao perceber uma peça solta na pista. O piloto avisou pelo rádio. O semáforo do setor mudou para amarelo; os demais desaceleraram. Uma equipe recolheu a peça e liberou o circuito em menos de um minuto.
-
-A plateia fez silêncio durante a pausa e voltou a gritar quando o verde acendeu. O Slayer acompanhou o rádio, mas não interferiu; a equipe de pista estava fazendo o trabalho.
-
-**Rias:**
-
-— Você está deixando acontecer.
-
-**Slayer:**
-
-— Eles sabem o que fazer.
-
-**Issei:**
-
-— E você confia.
-
-**Slayer:**
-
-— Confio.
-
-A corrida recomeçou.
-
-### Issei e Rias na arquibancada
-
-Rias e Issei assistiam ao lado de Sairaorg. Cada vez que o circuito aparecia na tela, o público gritava como se os carros estivessem passando pela praça. Quando o carro da CHARLIE precisou parar por causa de uma leitura, o Slayer pediu atualização pelo rádio e aguardou. A equipe confirmou que o piloto estava bem e a corrida continuou sem ele, conforme combinado.
-
-**Issei:**
-
-— Você não tentou mandar parar tudo.
-
-**Slayer:**
-
-— O carro estava seguro e o piloto pediu para a bateria continuar.
-
-**Rias:**
-
-— Você deixou os outros decidirem.
-
-**Slayer:**
-
-— Eles conhecem o que estão fazendo.
-
-Issei sorriu. O Slayer finalmente se sentou na arquibancada depois que a equipe de controle assumiu o painel.
-
-### A linha de chegada
-
-Na última volta, o carro rosa entrou na reta pela parte externa. Deadpool berrou seu próprio nome no microfone até Price afastá-lo da mesa de som. O azul da CHARLIE saiu do último semáforo um instante depois; a troca no box custara tempo, mas deixara o carro estável na curva mais apertada.
-
-O vermelho de Dante reduziu cedo para não tocar no veículo dos moradores. A máquina cristalina fez a curva quase sem som, para espanto da arquibancada. Rias procurou o rosto do Slayer. Ele não acompanhava só a posição do azul: contava os sinais de todos os fiscais.
-
-**Rias:**
-
-— Você consegue torcer por alguém enquanto confere a pista?
-
-**Slayer:**
-
-— Pelo azul. Pelo rosa. Por todos chegarem.
-
-O azul cruzou primeiro por precisão acumulada nos setores. O rosa chegou logo depois, com mais aplausos do que seu piloto esperava. A máquina cristalina e o carro dos moradores completaram a volta sem disputar espaço. Só então Slayer soltou o rádio e bateu palmas.
-
-### O troféu de semáforo
-
-A CHARLIE venceu a final por precisão. O carro rosa ganhou o prêmio de criatividade; o veículo dos moradores recebeu o prêmio do público; e a máquina cristalina ganhou um troféu especial pela volta silenciosa. Deadpool entregou os prêmios e guardou para si um semáforo de brinquedo.
-
-**Deadpool:**
-
-— Esse é meu troféu.
-
-**Price:**
-
-— Você não ganhou.
-
-**Deadpool:**
-
-— Eu apresentei.
-
-O Slayer deixou que ele ficasse com o brinquedo.
-
-### A volta de Issei
-
-Depois da final, a equipe fez uma volta simbólica com Issei como navegador do carro azul. A mecânica dirigia; Sairaorg acompanhava pelo rádio; Rias assistia ao lado do Slayer. O veículo percorreu o circuito devagar, com as luzes da praça piscando em sequência.
-
-**Issei, pelo rádio:**
-
-— Curva à direita. Semáforo verde. Segue.
-
-A arquibancada respondeu a cada indicação. O carro cruzou a linha e parou no box. Issei desceu sob aplausos, rindo.
-
-**Slayer:**
-
-— Boa navegação.
-
-**Issei:**
-
-— Eu não errei nenhuma curva.
-
-**Slayer:**
-
-— Não.
-
-### O bairro inteiro
-
-Rias e Issei ficaram no centro da praça. Sona dançou com Saji. Kiba conduziu o desfile de lanternas. Akeno ficou com as crianças, Asia distribuiu água e Kratos, depois de servir a última mesa, sentou ao lado dela sem procurar uma saída.
-
-O Slayer percorreu os nove setores. Em cada um, alguém o parou para agradecer, pedir uma foto ou perguntar sobre uma tarefa. Ele respondeu. No Setor 8, uma menina lhe entregou um desenho da Infinity com nove casas ao redor.
-
-**Slayer:**
-
-— Você desenhou tudo isso?
-
-**Menina:**
-
-— Eu desenhei a nave. Meu irmão fez as casas.
-
-**Slayer:**
-
-— Ficou bom.
-
-Ele guardou o desenho na placa da armadura.
-
-### A última noite de churrasco
-
-As churrasqueiras abriram a última rodada. As equipes dividiram as mesas com os moradores. Kratos e Asia serviram juntos. Soap contou o resultado das corridas a quem tinha perdido a transmissão. Rias e Sona conversaram com os convidados. O Slayer percorreu a praça, respondendo às pessoas sem se esconder atrás da armadura.
-
-Quando Deadpool chamou todos para o último brinde, Price permitiu que ele usasse o microfone.
-
-**Deadpool:**
-
-— À baderna que deu certo!
-
-**Rias:**
-
-— À vizinhança!
-
-**Slayer:**
-
-— À equipe. Toda ela.
-
-O coro veio de todos os setores. As luzes dos semáforos mudaram uma última vez, sincronizadas com a música.
-
-### Quem não subiu ao pódio
-
-Depois dos prêmios, o piloto do carro vermelho procurou a mecânica da CHARLIE. Queria saber se o tempo perdido no box tinha parecido injusto. Ela mostrou a roda substituída e contou o que vira na leitura.
-
-**Piloto:**
-
-— Eu teria arriscado.
-
-**Mecânica:**
-
-— Ainda bem que não era o seu carro.
-
-Dante, dono do vermelho, riu e ofereceu ajuda para guardar as ferramentas. Deadpool apareceu com o cone dourado de consolação debaixo do braço.
-
-**Deadpool:**
-
-— Proponho uma categoria nova: melhor derrota com bom humor.
-
-**Slayer:**
-
-— Você ficaria em segundo.
-
-**Deadpool:**
-
-— Isso é perseguição pessoal.
-
-As crianças decidiram que o cone ficaria na praça, onde qualquer participante poderia pousar para uma foto. O prêmio improvisado acabou mais disputado do que o troféu de velocidade.
-
-### O último brinde
-
-Sirzechs e Rias agradeceram aos moradores e às equipes. Deadpool pediu que todos erguessem um copo — cada um com a bebida que escolhesse — e brindou ao bairro.
-
-**Deadpool:**
-
-— À casa que ficou grande sem deixar de ser casa!
-
-**Rias:**
-
-— Aos vizinhos!
-
-**Slayer:**
-
-— À equipe. Toda ela.
-
-A praça respondeu em coro. As lanternas subiram alguns metros, ficaram suspensas e apagaram no horário programado. Ninguém foi embora de imediato.
-
-### A conversa na beira da pista
-
-Rias encontrou Slayer junto à barreira já sem carros. Ele tinha recebido um desenho da criança que acompanhara os ensaios: vinte e sete quarteirões agrupados em nove cores, um veículo em cada setor e a casa de Issei maior do que o pátio inteiro.
-
-**Rias:**
-
-— Ela desenhou a nossa casa no centro.
-
-**Slayer:**
-
-— Para ela, o caminho começa ali.
-
-**Rias:**
-
-— Para você, onde começa?
-
-Ele apontou a oficina, depois a cozinha e a porta por onde os vizinhos chegavam. Não escolheu um lugar.
-
-**Slayer:**
-
-— Depende de quem eu estou esperando.
-
-Rias guardou a resposta. Ao longe, Deadpool tentava convencer Price de que o semáforo de brinquedo era patrimônio histórico. Ninguém precisava decidir naquela noite se a festa tinha sido grande o bastante. Ela ainda ocupava todas as conversas.
-
-### As últimas mesas
-
-Os moradores decidiram terminar o churrasco com o que restara, sem abrir novas grelhas. Kratos dividiu o pão com os técnicos; Issei ajudou Soap a limpar uma chapa. Rias conversou com a jovem curandeira do Submundo, que prometeu voltar para visitar a clínica.
-
-**Curandeira:**
-
-— Da próxima vez, quero conhecer a biblioteca.
-
-**Sona:**
-
-— Ela estará aberta. A gente te mostra o catálogo.
-
-Deadpool levou as placas para o depósito e trouxe de volta uma pequena, com o nome “Praça da Travessia”. Os moradores decidiram pendurá-la no salão como lembrança do evento.
-
-### A desmontagem começa
-
-Depois da última música, o Slayer subiu ao palco para agradecer aos moradores, às equipes e aos visitantes. O discurso foi curto. Ele citou os turnos de limpeza, os ajustes pedidos pela assembleia, a equipe médica e os pilotos que tinham parado quando algo não parecia certo.
-
-**Slayer:**
-
-— A festa foi grande porque muita gente cuidou dela. Obrigado por fazerem a baderna caber no bairro.
-
-Deadpool pegou o microfone.
-
-**Deadpool:**
-
-— E obrigado por ninguém deixar eu colocar um tanque na pista.
-
-**Price:**
-
-— Isso nunca esteve na proposta.
-
-**Deadpool:**
-
-— Exatamente. Vocês foram excelentes em impedir ideias que nem chegaram ao papel.
-
-O público riu. A banda tocou uma última música sem amplificação, enquanto os técnicos começaram a retirar os cabos. Os visitantes foram encaminhados ao portal em grupos pequenos. A plataforma fechou assim que o último cartão foi devolvido.
-
-### A última música pede ajuda
-
-Quando a banda anunciou a última canção, uma pilha de copos ainda estava na mesa da praça. A cantora chamou voluntários para levá-los à cozinha antes de tocar. Issei pegou uma bandeja; Saji levou outra. Deadpool quis transformar a tarefa em competição, mas Koneko já havia dividido a pilha por mesas.
-
-**Koneko:**
-
-— Se correrem com copos, vocês limpam o chão também.
-
-**Deadpool:**
-
-— Eu retiro a ideia.
-
-O Slayer carregou os bancos que bloqueavam a rota de saída. Price conferiu se os visitantes tinham transporte marcado. Quando a música começou, ninguém estava preso numa fila de despedida. Rias viu os moradores dançando entre espaços que voltariam a ser praça na manhã seguinte.
-
-### O último visitante do portal
-
-O portal não fechou enquanto ainda houvesse convidados do outro lado da praça. A jovem curandeira do Submundo chegou atrasada, ajudando uma moradora a encontrar o estojo que havia esquecido na clínica. Shockwave manteve o horário de retorno aberto por mais alguns minutos, com Price informado.
-
-**Curandeira:**
-
-— Eu achei que vocês iam me deixar aqui até a próxima festa.
-
-**Slayer:**
-
-— Se quisesse ficar, a gente arrumava um quarto. Para voltar, temos esta janela.
-
-Rias acompanhou a despedida. Sirzechs já tinha partido com Grayfia; ela prometeu à curandeira enviar os contatos da clínica. Quando o portal fechou, a praça pareceu menor pela primeira vez. Ainda havia comida, luz e risadas, mas os mundos convidados tinham voltado às próprias casas.
-
-### A garagem em silêncio
-
-Com os carros desligados, a mecânica registrou quais peças tinham sido emprestadas e quais precisavam de manutenção. O carro azul voltou ao elevador. Deadpool depositou o cone dourado ao lado do carrinho de carga dos moradores; Dante cobriu o vermelho com uma lona que tinha um remendo antigo.
-
-**Mecânica:**
-
-— Amanhã vocês me devolvem as chaves. Hoje eu só quero saber que ninguém ficou preso no box.
-
-Slayer passou pela porta e viu a lista de turnos. Havia gente suficiente para a limpeza do dia seguinte. Ele não acrescentou o próprio nome por cima de todos; perguntou onde precisava estar.
-
-**Mecânica:**
-
-— Na reunião. Vou mandar alguém que trabalhou na pista falar das curvas.
-
-**Slayer:**
-
-— Combinado.
-
-Do lado de fora, o barulho do bairro já era o de conversa. A festa tinha deslocado os móveis da cidade, mas não tinha perdido as pessoas que precisariam voltar a usá-los.
-
-### O semáforo de brinquedo
-
-Deadpool tentou levar o semáforo de brinquedo para sua casa. A criança que ajudara a pintar a base o seguiu até o portão e pediu que ficasse no salão comum. Ele parou, olhou para o troféu e entregou a peça a ela.
-
-**Deadpool:**
-
-— Você venceu a disputa de custódia.
-
-**Criança:**
-
-— Você pode visitar.
-
-Price ouviu a promessa e exigiu que Deadpool avisasse antes de entrar no salão durante as aulas. O Slayer, ao lado, não interferiu. A criança carregou o semáforo com as duas mãos e escolheu a prateleira de baixo para que os menores também pudessem vê-lo. Era uma regra melhor do que qualquer uma que a equipe teria escrito sozinha.
-
-### O relatório da manhã seguinte
-
-No dia seguinte, o conselho fez a última reunião. Os gastos foram apresentados, os problemas foram registrados e as estruturas emprestadas voltaram à oficina. O circuito seria desmontado; os bancos e pontos de água ficariam na praça. A área de churrasco permaneceria disponível mediante reserva comunitária.
-
-**Moradora:**
-
-— A gente vai fazer de novo?
-
-Deadpool olhou para o Slayer antes de responder.
-
-**Deadpool:**
-
-— Só se vocês quiserem. E com uma proposta menor na primeira página.
-
-**Price:**
-
-— Isso seria histórico.
-
-**Slayer:**
-
-— Vamos esperar a avaliação antes de prometer outro.
-
-O conselho aprovou a ideia de uma revisão em três meses, sem marcar uma nova festa. Rias e Issei atravessaram a rua para casa. O Slayer ficou no portão vendo os vizinhos voltarem à rotina.
-
-### A avaliação dos pilotos
-
-Depois da final, o conselho dos alojamentos ouviu pilotos, mecânicos e soldados de folga. A equipe vencedora elogiou a sinalização; outra pediu uma curva mais larga; o Setor 4 confirmou que os alertas de rádio continuaram audíveis sob a música. O soldado que não assistiu à corrida confirmou que a saída da unidade ficou desobstruída.
-
-**Morador:**
-
-— Os motores foram a melhor parte. Melhor ainda foi saber que minha unidade poderia sair se precisasse.
-
-**Slayer:**
-
-— Isso era importante para nós.
-
-**Morador:**
-
-— Então mantenham na próxima proposta.
-
-Deadpool anotou. O conselho não aprovou uma nova edição; marcou apenas uma avaliação futura. A praça continuaria disponível sem pista, e o circuito seria retirado.
-
-### Os troféus voltam para o salão
-
-Os troféus foram colocados no salão comum, não na sala da Baluarte. Cada placa dizia o que premiava: precisão, criatividade, cooperação e contribuição dos moradores. Issei ajudou a fixar a prateleira na altura das crianças.
-
-**Issei:**
-
-— O voto popular ficou no meio.
-
-**Slayer:**
-
-— Para todos verem.
-
-**Deadpool:**
-
-— E o troféu do carro rosa?
-
-**Price:**
-
-— Vai na oficina, depois que você limpar a tinta.
-
-Deadpool suspirou, pegou um pano e começou a limpar. Os troféus não eram uma coleção militar; lembravam as pessoas que tinham construído a baderna juntas.
-
-### O domingo da limpeza
-
-No domingo, os moradores abriram a praça para quem quisesse ajudar a desmontar. Alguns tiraram as fitas, outros guardaram os bancos. A equipe recolheu barreiras e semáforos. A área de descanso ficou por último, para que todos pudessem sentar durante as pausas.
-
-**Rias:**
-
-— Parece menor agora.
-
-**Slayer:**
-
-— A gente já sabe o tamanho.
-
-**Issei:**
-
-— E sabe onde vai guardar tudo.
-
-**Slayer:**
-
-— Essa foi a parte histórica.
-
-**Deadpool:**
-
-— A história mais improvável: organização de depósito.
-
-O grupo riu e terminou o trabalho. A praça ficou limpa, o portal fechado e as oficinas abertas para manutenção. O Evento Histórico Parte 3 acabou sem apagar a rotina que o tornara possível. Quando a noite caiu, moradores, equipe e visitantes se despediram pelo portão, já combinando quem passaria na casa de quem na semana seguinte.
-
-### O bairro depois do barulho
-
-Naquela noite, a oficina estava fechada, as churrasqueiras limpas e a plataforma apagada. Uma criança brincava com a fita colorida que recebera na corrida de carrinhos. No quadro comunitário, alguém escreveu: “Obrigado. A praça continua aberta amanhã”.
-
-O Slayer leu a frase. Price parou ao lado dele.
-
-**Price:**
-
-— Você gostou?
-
-**Slayer:**
-
-— Gostei de como terminou.
-
-**Price:**
-
-— Sem explosão, sem portal instável, sem deus aparecendo.
-
-**Slayer:**
-
-— E com bastante barulho.
-
-**Price:**
-
-— É a Baluarte.
-
-O Slayer olhou a rua que agora conhecia por nomes, não por setores. A baderna acabara. O bairro continuava ali, com suas portas, seus caminhos e suas pessoas. Dessa vez, o evento histórico deixara algo além de histórias exageradas: uma praça compartilhada e vizinhos que sabiam como cobrar a próxima ideia.
-
-### A última ata
-
-Sona leu a ata final no salão, com os moradores presentes. O documento registrava os horários cumpridos, os incidentes resolvidos, os gastos e as melhorias que permaneceriam. O conselho aprovou sem pedir que o relatório apagasse os momentos difíceis.
-
-**Sona:**
-
-— A festa foi um sucesso, mas houve duas interrupções e uma pane.
-
-**Deadpool:**
-
-— E ninguém precisou fingir que não houve.
-
-**Slayer:**
-
-— É assim que a gente aprende.
-
-A ata foi pendurada ao lado do mapa dos nove setores. Issei acrescentou uma fotografia da praça antes e depois da montagem. O mural mostrava o tamanho da baderna e o trabalho necessário para desmontá-la.
-
-**Rias:**
-
-— Agora está tudo registrado.
-
-**Slayer:**
-
-— Ainda falta viver o resto do bairro.
-
-O grupo saiu do salão junto. Do lado de fora, o portão entre as casas estava aberto; os moradores passavam para a feira, e Soap chamava a equipe para o almoço. A rotina voltava, mas ninguém voltava ao ponto de antes.
-
-<!-- fim do capítulo 80 -->
-
-## Capítulo 81 — Quer conhecer?
-
-*Na tarde anterior ao último dia do Evento Histórico Parte 3. A viagem de Rias e o retorno que viria depois aconteceram antes da corrida final e do encerramento narrados no capítulo 80.*
+*Na noite anterior à corrida final do Evento Histórico Parte 3. A festa ainda acontecia enquanto Rias se aproximava do Slayer.*
 
 ### O problema com a churrasqueira
 
@@ -204580,9 +204352,9 @@ Rias deu um passo, depois outro. O campo envolveu seus ombros, e uma claridade r
 
 O chão da Infinity deixou de estar sob seus pés.
 
-<!-- fim do capítulo 81 -->
+<!-- fim do capítulo 90 -->
 
-## Capítulo 82 — Quinze minutos
+## Capítulo 91 — Quinze minutos
 
 ### Quando ela abriu os olhos
 
@@ -205140,9 +204912,9 @@ Ao longe, o céu continuava vermelho.
 
 — Certo. Vamos começar pela parte que o nome atrapalha.
 
-<!-- fim do capítulo 82 -->
+<!-- fim do capítulo 91 -->
 
-## Capítulo 83 — O nome não explica o lugar
+## Capítulo 92 — O nome não explica o lugar
 
 ### Uma palavra só
 
@@ -205760,9 +205532,9 @@ Era estranho que um som tão absurdo ajudasse a organizar uma experiência tão 
 
 Rias guardou a lembrança sem tentar torná-la mais digna. A história verdadeira já era estranha o suficiente.
 
-<!-- fim do capítulo 83 -->
+<!-- fim do capítulo 92 -->
 
-## Capítulo 84 — O caminho de volta
+## Capítulo 93 — O caminho de volta
 
 ### As marcas no arco
 
@@ -206316,9 +206088,9 @@ Guardou o último equipamento, conferiu o retorno e deixou espaço para ela se a
 
 Quando o comandante perguntou se podia seguir, ela respondeu sem hesitar. Já tinha escolhido ficar diante do desconhecido. Agora escolhia voltar para as pessoas que a esperavam.
 
-<!-- fim do capítulo 84 -->
+<!-- fim do capítulo 93 -->
 
-## Capítulo 85 — O irmão que acabara de chegar
+## Capítulo 94 — O irmão que voltou à praça
 
 ### A música ainda estava tocando
 
@@ -206462,9 +206234,9 @@ O Slayer foi falar com Price, a poucos passos. Não desapareceu. Rias sabia onde
 
 Então viu o cabelo vermelho perto da entrada.
 
-### Sirzechs naquela tarde
+### Sirzechs naquela noite
 
-Sirzechs acabava de chegar para acompanhar os dias finais do evento. Tinha participado de outras visitas ao bairro, mas os compromissos do governo o mantiveram longe durante a maior parte daquele dia. Grayfia vinha ao lado, escutando uma explicação de Sona sobre a programação final.
+Sirzechs voltava à praça depois de uma reunião que o afastara por parte da noite. Tinha passado pela cozinha mais cedo e prometera conversar com Rias após as apresentações. Grayfia vinha ao lado, escutando uma explicação de Sona sobre a programação final.
 
 Ele viu Rias e ergueu a mão.
 
@@ -206838,9 +206610,9 @@ Akeno concordou e perguntou se devia trazer água. Rias respondeu que sim.
 
 Sirzechs observou a troca e percebeu que a conversa já começava ali, no modo como as pessoas ofereciam coisas possíveis em vez de exigir uma explicação imediata. Ele podia ajudar da mesma maneira. Acompanhou as duas de volta ao pátio.
 
-<!-- fim do capítulo 85 -->
+<!-- fim do capítulo 94 -->
 
-## Capítulo 86 — As mesmas pessoas da primeira visita
+## Capítulo 95 — As mesmas pessoas da primeira visita
 
 ### A mesa ficou pequena
 
@@ -207400,9 +207172,9 @@ Rias voltou ao primeiro passo no vale. Dessa vez, ao contar, não estava sozinha
 
 Então encontrou a próxima frase. Não havia pressa naquela sala.
 
-<!-- fim do capítulo 86 -->
+<!-- fim do capítulo 95 -->
 
-## Capítulo 87 — O que coube em quinze minutos
+## Capítulo 96 — O que coube em quinze minutos
 
 ### A paisagem na voz dela
 
@@ -207972,9 +207744,9 @@ Issei aproximou a jarra sem perguntar e encheu seu copo. Rias agradeceu com um g
 
 O medo ainda existia. Agora tinha companhia, palavras e perguntas ao redor. A diferença não era suficiente para resolver tudo, mas era suficiente para continuar. Os amigos permaneceram atentos ao lado dela.
 
-<!-- fim do capítulo 87 -->
+<!-- fim do capítulo 96 -->
 
-## Capítulo 88 — Paraíso para quem?
+## Capítulo 97 — Paraíso para quem?
 
 ### A palavra de Sirzechs
 
@@ -208556,9 +208328,9 @@ O Slayer apontou o prato na direção do capitão.
 
 Price disse que falaria com Soap. Rias abriu a porta da sala, e todos se voltaram para receber o homem sobre quem tinham passado tanto tempo falando. A conversa agora teria outra voz.
 
-<!-- fim do capítulo 88 -->
+<!-- fim do capítulo 97 -->
 
-## Capítulo 89 — Perguntem para mim
+## Capítulo 98 — Perguntem para mim
 
 ### O prato na reunião
 
@@ -209186,9 +208958,9 @@ Gasper ficou junto à porta.
 
 Rias sentiu o peso da resposta. O pedido estava feito e aceito, mas a história ainda pertencia a quem a vivera. Por enquanto, bastava terem começado pela pessoa certa.
 
-<!-- fim do capítulo 89 -->
+<!-- fim do capítulo 98 -->
 
-## Capítulo 90 — Dois pedidos
+## Capítulo 99 — Dois pedidos
 
 ### O que fariam com aquilo
 
@@ -209814,10 +209586,9 @@ Price repetiu os nomes dos que haviam escolhido ir, para ninguém ser incluído 
 
 O Slayer assentiu apenas uma vez. Não abriu um portal no pátio. Pediu a Price uma ligação reservada com Shockwave, e a festa continuou por mais alguns minutos sem saber o que aquele pedido acabara de colocar em movimento.
 
-<!-- fim do capítulo 90 -->
+<!-- fim do capítulo 99 -->
 
-
-## Capítulo 91 — Guerra sem fim
+## Capítulo 100 — Guerra sem fim
 
 ### A chamada reservada
 
@@ -210131,9 +209902,9 @@ Rias ouviu a banda de longe. Pouco antes, pedir ao Slayer que contasse seu passa
 
 A ordem também chegou aos conveses menos visíveis. Uma operadora que nunca pilotara um veículo fechou o arquivo em que trabalhava e passou a acompanhar as portas de contenção; sua colega assumiu a tarefa interrompida para que nada ficasse perdido só porque a nave mudou de função. O alerta total não selecionava apenas quem sabia lutar. Selecionava tudo o que precisava continuar funcionando enquanto a Infinity estivesse longe de Kuoh.
 
-<!-- fim do capítulo 91 -->
+<!-- fim do capítulo 100 -->
 
-## Capítulo 92 — Todos aos postos
+## Capítulo 101 — Todos aos postos
 
 ### O corredor que mudou de direção
 
@@ -210455,9 +210226,9 @@ Rias guardou a frase. O alerta total tinha escala enorme, mas sua lógica se rev
 
 Quando a última confirmação chegou, a ponte não comemorou. Shockwave apenas marcou o horário e autorizou a troca do painel âmbar pelo verde. Rias viu nisso uma disciplina diferente da que imaginara: a contagem estava correta porque alguém se recusara a chamar uma ausência de detalhe administrativo.
 
-<!-- fim do capítulo 92 -->
+<!-- fim do capítulo 101 -->
 
-## Capítulo 93 — O tamanho da pergunta
+## Capítulo 102 — O tamanho da pergunta
 
 ### Por que tudo isso?
 
@@ -210757,9 +210528,9 @@ Ela assentiu. No corredor, encontraram Issei discutindo com Kiba se conseguiriam
 
 Sirzechs voltou ao sentido de sua pergunta inicial: nenhum governante gostaria de ouvir que nem seu convidado mais experiente sabia delimitar o perigo. Ainda assim, preferia aquela incerteza declarada a uma cifra que parecesse sólida até o primeiro mundo fora do mapa. Disse isso a Rias. Ela respondeu que, depois do vale, também teria preferido uma descrição menos segura e mais verdadeira.
 
-<!-- fim do capítulo 93 -->
+<!-- fim do capítulo 102 -->
 
-## Capítulo 94 — Dez minutos
+## Capítulo 103 — Dez minutos
 
 ### A terceira resposta
 
@@ -211007,9 +210778,9 @@ A contagem chegou a zero sem que ele a desse. Por alguns segundos, todos permane
 
 No posto de retorno, uma técnica marcou a posição de cada visitante no painel de saída. Rias perguntou por que o mapa mantinha duas portas disponíveis mesmo se todos estivessem juntos. A técnica explicou que uma rota podia falhar apenas para um grupo, e que ninguém deveria descobrir a alternativa enquanto corria. Issei repetiu o caminho até conseguir indicá-lo sem apontar para a tela. Kiba fez o mesmo, depois pediu que a técnica apagasse a iluminação de teste. Ainda encontraram a faixa no chão. O pequeno exercício não tornou o Inferno menos perigoso; tornou uma escolha possível caso a luz se apagasse.
 
-<!-- fim do capítulo 94 -->
+<!-- fim do capítulo 103 -->
 
-## Capítulo 95 — Aqui estamos
+## Capítulo 104 — Aqui estamos
 
 ### O último céu conhecido
 
@@ -211277,9 +211048,9 @@ Rias pediu a Shockwave que mantivesse a comparação com os prédios visível po
 
 Koneko pediu à operadora uma informação mais simples que a altura dos titãs: quantas portas separavam a sala de observação da rota de retirada. A operadora respondeu e deixou que ela conferisse no mapa. Eram as mesmas portas indicadas antes da partida. A continuidade daquele detalhe ajudou mais que uma nova descrição do vale. Asia perguntou se podia enviar a Gasper uma mensagem sem imagens, apenas confirmando que todos tinham chegado. Shockwave liberou o texto pelo canal protegido, com aviso de atraso. O grupo tivera o direito de escolher a viagem; Gasper também tinha o direito de saber que os amigos continuavam juntos. O Slayer aguardou a confirmação de envio antes de levar todos para a sala onde contaria sua história.
 
-<!-- fim do capítulo 95 -->
+<!-- fim do capítulo 104 -->
 
-## Capítulo 96 — Antes do nome
+## Capítulo 105 — Antes do nome
 
 ### Uma cadeira de frente para a janela
 
@@ -211553,9 +211324,9 @@ Sirzechs pensou no modo como chamara o Submundo de paraíso em comparação com 
 
 O Slayer soltou o ar. Olhou uma última vez para a imagem da própria armadura refletida no vidro e começou a falar da primeira vez em que uma ordem e uma pessoa real ficaram em lados opostos de uma porta.
 
-<!-- fim do capítulo 96 -->
+<!-- fim do capítulo 105 -->
 
-## Capítulo 97 — A porta que ficou aberta
+## Capítulo 106 — A porta que ficou aberta
 
 ### O primeiro chamado
 
@@ -211789,9 +211560,9 @@ Rias não confundiu a resposta com uma promessa de nunca errar. Era a forma de a
 
 O Slayer apoiou a garrafa na mesa. A lembrança seguinte vinha depois daquela porta: uma ordem que não era apenas incompleta, mas contrária ao que ele via. Ele não a contaria antes de ter certeza de que os amigos compreendiam a diferença.
 
-<!-- fim do capítulo 97 -->
+<!-- fim do capítulo 106 -->
 
-## Capítulo 98 — A ordem e a rua
+## Capítulo 107 — A ordem e a rua
 
 ### O mapa dizia vazio
 
@@ -212003,9 +211774,9 @@ O relato mudou a maneira como Rias via a primeira travessia. Na pedra branca, o 
 
 A tela da sala mostrou uma pequena mudança no vale. Shockwave comunicou que o titã distante continuava fora da rota da nave. O Slayer agradeceu e voltou à história. A passagem que o levaria ao Inferno não se abrira para uma demonstração. Surgira no meio de uma operação em que ele ainda tentava trazer pessoas para casa.
 
-<!-- fim do capítulo 98 -->
+<!-- fim do capítulo 107 -->
 
-## Capítulo 99 — A primeira travessia
+## Capítulo 108 — A primeira travessia
 
 ### A porta não esperou
 
@@ -212229,9 +212000,9 @@ Shockwave registrou a distinção apenas no arquivo autorizado da operação. N�
 
 O Slayer olhou pela janela protegida. A linha escura que atravessava o vale ainda estava lá. Não era a mesma entrada pela qual o técnico escapara. Era uma das muitas estradas que aprenderia a percorrer depois. Naquela primeira noite, porém, tudo que ele sabia era que a porta humana se fechara e que uma voz familiar podia vir da direção errada.
 
-<!-- fim do capítulo 99 -->
+<!-- fim do capítulo 108 -->
 
-## Capítulo 100 — O relógio que parou
+## Capítulo 109 — O relógio que parou
 
 ### A primeira noite não terminou
 
@@ -212445,9 +212216,9 @@ No vidro, Shockwave indicou que a Infinity permanecia fora das rotas dos titãs.
 
 — Foi assim que o tempo passou para mim no começo: sinais, fome, luta e a pergunta se a próxima marca seria para outra pessoa ou para mim mesmo. Eu ainda não era um mito. Era alguém que tinha medo de esquecer o caminho de casa.
 
-<!-- fim do capítulo 100 -->
+<!-- fim do capítulo 109 -->
 
-## Capítulo 101 — Aprender o terreno
+## Capítulo 110 — Aprender o terreno
 
 ### O erro que fez barulho
 
@@ -212681,9 +212452,9 @@ A luz da torre piscou uma vez. Shockwave a registrou sem alterar a posição da 
 
 — Aprender o terreno não me tornou dono dele. Tornou possível fazer a próxima pergunta antes que alguém pagasse por uma resposta apressada.
 
-<!-- fim do capítulo 101 -->
+<!-- fim do capítulo 110 -->
 
-## Capítulo 102 — Os nomes no muro
+## Capítulo 111 — Os nomes no muro
 
 ### A primeira pessoa que o corrigiu
 
@@ -212897,9 +212668,9 @@ A luz distante na torre reapareceu. Três pulsos, uma pausa irregular. Rias olho
 
 Nara lhe ensinara isso antes de qualquer grande arma ou título: perguntar o que um sinal significava podia ser a primeira forma de não abandonar alguém.
 
-<!-- fim do capítulo 102 -->
+<!-- fim do capítulo 111 -->
 
-## Capítulo 103 — Duas cidades
+## Capítulo 112 — Duas cidades
 
 ### A cidade que ainda respondia
 
@@ -213107,9 +212878,9 @@ No vale diante da Infinity, a luz da torre apareceu mais uma vez. Shockwave info
 
 Rias viu que o relato das duas cidades alterava a decisão presente. Ele não se aproximaria da torre porque desejava encontrar uma pessoa. Também não a ignoraria porque uma leitura automática a chamava de ruína. Primeiro tentaria aprender se o sinal respondia. Se respondesse, perguntaria do que precisava.
 
-<!-- fim do capítulo 103 -->
+<!-- fim do capítulo 112 -->
 
-## Capítulo 104 — Os Sentinelas
+## Capítulo 113 — Os Sentinelas
 
 ### O intervalo que ele não conseguia medir
 
@@ -213259,9 +213030,9 @@ Rias guardou a frase. Não anulava a lenda; dava a ela pessoas que a versão cur
 
 Do lado de fora da Infinity, a luz distante na torre continuava irregular. Shockwave confirmou que as equipes embarcadas permaneciam nos postos. O Slayer não pediu que interrompessem o registro para ouvir sua história. Elas tinham trabalho próprio. Ele continuou a falar para os visitantes, agora sobre o tempo em que aquele posto dos Sentinelas deixara de parecer apenas outro lugar onde se esconder.
 
-<!-- fim do capítulo 104 -->
+<!-- fim do capítulo 113 -->
 
-## Capítulo 105 — Uma língua para ficar
+## Capítulo 114 — Uma língua para ficar
 
 ### O nome de cada ferramenta
 
@@ -213419,9 +213190,9 @@ Asia sorriu. A lembrança não prometia que essas pessoas sobreviveriam à guerr
 
 Na ponte da Infinity, a TANGO confirmou que uma rotação de turnos fora concluída. Gente se substituía sem abandonar o posto. O Slayer ouviu os nomes e continuou. A mesa dos Sentinelas e a nave atual não eram a mesma casa, mas uma ensinara a reconhecer a outra.
 
-<!-- fim do capítulo 105 -->
+<!-- fim do capítulo 114 -->
 
-## Capítulo 106 — A armadura e o homem
+## Capítulo 115 — A armadura e o homem
 
 ### O que a antiga não suportava
 
@@ -213561,9 +213332,9 @@ Chief enviou da ponte uma atualização curta: a contagem atual da Infinity tamb
 
 Na memória, os ferreiros haviam preparado um traje para um homem que não pararia de entrar em lugares perigosos. No presente, uma nave inteira insistia em preparar também a saída.
 
-<!-- fim do capítulo 106 -->
+<!-- fim do capítulo 115 -->
 
-## Capítulo 107 — O poder oferecido
+## Capítulo 116 — O poder oferecido
 
 ### A promessa
 
@@ -213721,9 +213492,9 @@ O nome Doom Slayer começou a circular antes que o homem sentado à mesa o aceit
 
 Rias não pediu que o revelasse. O que queria entender estava na diferença entre responder a uma chamada e deixar que uma lenda decidisse todas as suas ações. O Slayer olhou para a Infinity, para as confirmações dos postos e para o grupo que tinha pedido a própria história. O poder que recebera naquele tempo ainda estava com ele. Agora havia gente suficiente para lembrar que uma resposta forte não era sempre a resposta certa.
 
-<!-- fim do capítulo 107 -->
+<!-- fim do capítulo 116 -->
 
-## Capítulo 108 — Argent D'Nur
+## Capítulo 117 — Argent D'Nur
 
 ### Uma cidade que não era só muralha
 
@@ -213839,9 +213610,9 @@ Asia agradeceu em silêncio. A frase deixava espaço para os que sobreviveram se
 
 Shockwave enviou um aviso: a luz na torre distante aparecera de novo. Rias levantou os olhos. O Slayer pediu que a análise continuasse e voltou à lembrança. A nave estava num lugar de guerra, mas ainda tinha tempo para distinguir um sinal presente de uma história passada.
 
-<!-- fim do capítulo 108 -->
+<!-- fim do capítulo 117 -->
 
-## Capítulo 109 — A versão que chegou ao salão
+## Capítulo 118 — A versão que chegou ao salão
 
 ### Uma vitória contada cedo demais
 
@@ -213979,9 +213750,9 @@ Uma rota de suprimentos foi atacada três vezes apesar de cada mudança de horá
 
 Rias olhou pela janela. O Inferno estava à frente, mas a história que o trouxera ali passava também por um salão onde palavras se tornavam ordens e suspeitas podiam destruir aliados. O comandante ainda não chegara à traição. Primeiro precisara aprender que nem toda informação errada vinha de alguém disposto a trair.
 
-<!-- fim do capítulo 109 -->
+<!-- fim do capítulo 118 -->
 
-## Capítulo 110 — Os que abriram a porta
+## Capítulo 119 — Os que abriram a porta
 
 ### A rota que vazou
 
@@ -214095,7 +213866,7 @@ O Slayer voltou ao corredor interno depois que retiraram os corpos. A pedra aind
 
 — Eu podia ter passado aquele dia inteiro procurando alguém para matar — disse o Slayer. — Havia inimigos reais. Também havia uma dobradiça para consertar, gente para transferir e uma lista de vivos que precisava chegar às famílias. Eu não fiz tudo isso. Aprendi a não atrapalhar quem fazia.
 
-Rias lembrou a pergunta que fizera ao irmão no capítulo 85: se deveriam contar ao grupo o que ela vira. Na época pensara sobretudo no peso da imagem. Agora entendia que uma imagem sem contexto poderia transformar o Slayer numa resposta simples: monstro de um lado, herói solitário do outro. A história que ouviram tinha pessoas colaborando, errando, discordando e sendo traídas. A gravidade do Inferno ficava maior, não menor, por causa disso.
+Rias lembrou a pergunta que fizera ao irmão no capítulo 94: se deveriam contar ao grupo o que ela vira. Na época pensara sobretudo no peso da imagem. Agora entendia que uma imagem sem contexto poderia transformar o Slayer numa resposta simples: monstro de um lado, herói solitário do outro. A história que ouviram tinha pessoas colaborando, errando, discordando e sendo traídas. A gravidade do Inferno ficava maior, não menor, por causa disso.
 
 Um novo aviso veio da ponte da Infinity. Shockwave detectara movimento próximo à torre distante; não se dirigia à nave. Chief recomendou manter o curso de observação e todas as equipes nos postos. O Slayer pediu que a decisão fosse registrada com as condições de revisão. Sirzechs ouviu a precisão e pensou em Edria: a pessoa que obrigara um comandante lendário a distinguir hipótese de prova ainda influenciava uma nave de outro mundo.
 
@@ -214127,9 +213898,9 @@ Sirzechs apreciou a pergunta. Governantes também são convidados a parecer sufi
 
 Akeno olhou para a ponte. A Infinity mantinha três rotas, postos separados e autoridade distribuída. Não era perfeita; podia falhar. Mas a organização tinha sido construída por um homem que conhecia o preço de confiar em uma única pessoa no portão.
 
-<!-- fim do capítulo 110 -->
+<!-- fim do capítulo 119 -->
 
-## Capítulo 111 — A prisão sem relógio
+## Capítulo 120 — A prisão sem relógio
 
 ### O caminho que parecia retirada
 
@@ -214253,9 +214024,9 @@ Rias lembrou do momento em que Shockwave negara a progressão da Infinity por ca
 
 No vale atual, os titãs continuavam longe. A nave não precisava entrar numa prisão para ouvir como uma foi aberta. A sala permanecia conectada à ponte, e outra pessoa cuidava do ciclo da rota de retorno. O Slayer tomou água antes de falar do que encontrou ao sair.
 
-<!-- fim do capítulo 111 -->
+<!-- fim do capítulo 120 -->
 
-## Capítulo 112 — Depois da prisão
+## Capítulo 121 — Depois da prisão
 
 ### Um posto que já não existia
 
@@ -214393,9 +214164,9 @@ Rias ouviu a diferença. A segunda parte da frase precisara ser aprendida depois
 
 Uma nova rota começou a aparecer nos mapas dos Sentinelas. Ligava áreas infernais a um mundo que o Slayer reconhecia por sinais de tecnologia humana. O caminho não seria uma volta simples para a cozinha antiga. Ainda assim, pela primeira vez em muito tempo, uma direção conhecida entrou na conversa.
 
-<!-- fim do capítulo 112 -->
+<!-- fim do capítulo 121 -->
 
-## Capítulo 113 — Uma Terra que ainda lutava
+## Capítulo 122 — Uma Terra que ainda lutava
 
 ### O sinal humano
 
@@ -214507,9 +214278,9 @@ Xenovia ergueu o rosto. Conhecia o nome dos relatos anteriores, mas nunca ouvira
 
 — Antes de falar dele, lembrem do hospital e da estação. Um monstro enorme só parece ser toda a guerra quando se esquece de quem precisa sair do caminho antes que ele chegue.
 
-<!-- fim do capítulo 113 -->
+<!-- fim do capítulo 122 -->
 
-## Capítulo 114 — O Ícone do Pecado
+## Capítulo 123 — O Ícone do Pecado
 
 ### O nome antes da visão
 
@@ -214639,9 +214410,9 @@ O Slayer assentiu, mas não começou por uma luta. Primeiro falou das versões d
 
 A sala ficou quieta. O grupo tinha pedido história, não uma lista de feitos. O Slayer estava cumprindo o pedido mesmo quando demorava a chegar ao nome que todos já conheciam.
 
-<!-- fim do capítulo 114 -->
+<!-- fim do capítulo 123 -->
 
-## Capítulo 115 — Davoth
+## Capítulo 124 — Davoth
 
 ### As versões do começo
 
@@ -214759,9 +214530,9 @@ Xenovia queria saber como ele derrotara Davoth. O Slayer prometeu contar no cap�
 
 A Infinity permaneceu no ponto de observação. O Inferno diante da janela não desaparecera só porque Davoth fora morto. Essa era uma resposta que a paisagem dava antes de qualquer palavra do Slayer: derrotar uma figura central não apagava automaticamente tudo que suas forças tinham construído.
 
-<!-- fim do capítulo 115 -->
+<!-- fim do capítulo 124 -->
 
-## Capítulo 116 — O último selo
+## Capítulo 125 — O último selo
 
 ### A luta que ele não chamou de final
 
@@ -214887,9 +214658,9 @@ Uma abertura surgiu onde antes só havia contenção. O Slayer não soube de ime
 
 O vale do Inferno permaneceu diante da Infinity. O passado do Slayer não terminara com Davoth. Nem começara de novo sem cicatrizes. A próxima parte da história levaria Rias ao mundo de *Pacific Rim*, que ela conhecia pelos relatos da Baluarte, agora visto pelos olhos de um homem recém-saído de um sarcófago.
 
-<!-- fim do capítulo 116 -->
+<!-- fim do capítulo 125 -->
 
-## Capítulo 117 — Hong Kong
+## Capítulo 126 — Hong Kong
 
 ### A água antes da cidade
 
@@ -215003,9 +214774,9 @@ Hong Kong não curou séculos de guerra. Deu ao Slayer uma necessidade nova: fic
 
 Rias pensou nos vinte e sete quarteirões de Kuoh, agora protegidos por soldados de terra enquanto a Infinity visitava o Inferno. A longa distância entre aquela baía e a festa de carros não apagava a relação: em ambos os lugares, a Baluarte só podia permanecer se a vida continuasse depois do espetáculo.
 
-<!-- fim do capítulo 117 -->
+<!-- fim do capítulo 126 -->
 
-## Capítulo 118 — O que a Baluarte mudou
+## Capítulo 127 — O que a Baluarte mudou
 
 ### Um nome para ficar
 
@@ -215135,9 +214906,9 @@ Rias pensou nos 27 quarteirões de Kuoh. Enquanto a Infinity estava longe, solda
 
 No horizonte, os titãs continuavam a caminhar. A Baluarte não tornara o Inferno pequeno. Tornara possível que o Slayer se sentasse diante dele e contasse uma história sem precisar ser o único responsável por cada porta da nave.
 
-<!-- fim do capítulo 118 -->
+<!-- fim do capítulo 127 -->
 
-## Capítulo 119 — As perguntas de volta
+## Capítulo 128 — As perguntas de volta
 
 ### O que a paisagem não respondeu
 
@@ -215267,9 +215038,9 @@ Shockwave informou que as rotas de retirada continuavam estáveis. A luz da torr
 
 Rias respirou fundo. O Inferno continuava enorme, e a paisagem ainda era pior do que a pedra branca. Mas a pergunta que trouxera à nave começara a mudar: não apenas “como ele sobreviveu?”, e sim “quem o ajudou a continuar sendo alguém capaz de voltar?”.
 
-<!-- fim do capítulo 119 -->
+<!-- fim do capítulo 128 -->
 
-## Capítulo 120 — O caminho de casa
+## Capítulo 129 — O caminho de casa
 
 ### A última lembrança
 
@@ -215409,4 +215180,622 @@ Sirzechs não ofereceu a comparação fácil que fizera no corredor, chamando o 
 
 Rias concordou. Ainda haveria perguntas, e algumas não teriam resposta. O Slayer levou o prato à mesa antes de verificar a oficina. Quando o primeiro semáforo acendeu, a Baluarte continuava de uniforme, armada e pronta para agir se precisasse. Também continuava ali para assistir a uma corrida de carros com os amigos.
 
-<!-- fim do capítulo 120 -->
+<!-- fim do capítulo 129 -->
+
+## Capítulo 130 — O Evento Histórico Parte 3
+
+### A largada final
+
+O décimo dia começou com a pista fechada e os nove setores cheios. O circuito da final passava pelos galpões técnicos, contornava a praça e voltava à reta principal. As ruas residenciais ficavam fora do trajeto. Semáforos controlavam cada trecho; as equipes de apoio estavam nos pontos de parada.
+
+O público lotou as arquibancadas. Os telões transmitiam a volta para as churrasqueiras. O portal da Infinity abriu uma janela de visitantes, e Rias, Issei, Sona e Sairaorg chegaram juntos.
+
+Deadpool subiu ao palco com o microfone.
+
+**Deadpool:**
+
+— Dez dias de comida, música, oficina, portais e motores. Hoje, a última bateria!
+
+Price apontou para o cronômetro.
+
+**Price:**
+
+— Sem inventar regras.
+
+**Deadpool:**
+
+— Só vou inventar adjetivos.
+
+### O circuito acorda
+
+Antes do pôr do sol, os nove setores começaram a se preparar. A equipe de cozinha acendeu as grelhas; a oficina colocou os finalistas em linha; os técnicos revisaram semáforos e câmeras. Os moradores abriram as janelas e ocuparam a arquibancada. O portal da Infinity recebeu a última leva de visitantes.
+
+A Baluarte fechou o circuito e deixou as ruas residenciais livres. Havia sinalizadores em cada curva, áreas de escape e pontos de parada. O som dos motores se misturava à música do palco.
+
+### A grande volta dos vinte e sete quarteirões
+
+A noite final não teria uma pista única. A equipe organizou um circuito fechado que passava pelas áreas técnicas dos nove setores, sem cruzar ruas abertas nem entradas de casas. Havia semáforos em cada trecho, fiscais nos pontos de mudança e veículos de apoio seguindo a corrida. As churrasqueiras continuavam funcionando na praça central, onde telas mostravam o percurso.
+
+A largada reuniu os carros mais queridos pelo público: o azul da CHARLIE, o carro rosa de Deadpool, o veículo compacto dos moradores e dois modelos interdimensionais. A bateria não premiava apenas quem cruzasse primeiro: pontos eram dados por precisão, coordenação e respeito aos sinais.
+
+Deadpool narrava como se o mundo inteiro estivesse assistindo.
+
+**Deadpool:**
+
+— O carro rosa vem por fora! A CHARLIE segura a curva! O veículo dos moradores está parado no vermelho— e corretamente! Isso também é espetáculo!
+
+**Price:**
+
+— Você está narrando um semáforo.
+
+**Deadpool:**
+
+— O semáforo merece.
+
+### O desfile de abertura
+
+Antes da corrida, cada equipe deu uma volta lenta com bandeiras. Os carros de mundos diferentes avançavam lado a lado: o azul da CHARLIE, o rosa de Deadpool, o vermelho de Dante, o cristalino do Submundo e o veículo dos moradores. Os Autobots iluminaram a reta com faixas coloridas.
+
+Deadpool narrava e errava nomes de propósito. Rias corrigia os detalhes; Price corrigia o horário; Slayer só observava a pista.
+
+**Deadpool:**
+
+— E lá vem o carro da Rias!
+
+**Rias:**
+
+— Não é meu carro.
+
+**Deadpool:**
+
+— Ainda.
+
+### A grande volta
+
+Na noite final, os nove setores acenderam as luzes em sequência. O portal da Infinity abriu sua última janela de visita. Os carros ficaram alinhados na pista fechada, os Autobots ocuparam a praça e as churrasqueiras serviram a última rodada de comida. O evento não tinha uma atração principal; cada setor contribuiu com uma parte.
+
+Deadpool narrava do palco. Price assumiu o microfone quando ele começou a inventar títulos para cada visitante.
+
+**Price:**
+
+— O evento vai continuar. Os nomes inventados, não.
+
+**Deadpool:**
+
+— O público merece contexto!
+
+### A corrida que atravessa os setores
+
+Os carros alinharam. O azul da CHARLIE, o rosa de Deadpool, o vermelho de Dante, o cristalino do Submundo, o compacto dos moradores e os veículos da Terra Oca. O semáforo acendeu. Na contagem, a praça inteira bateu os pés.
+
+O verde abriu a largada. Os motores rugiram ao mesmo tempo. O azul saiu na frente; o vermelho ganhou espaço na primeira curva. A máquina cristalina não fazia ruído, mas seus painéis luminosos mostravam a posição para a arquibancada.
+
+**Deadpool:**
+
+— O rosa está por fora! O Dante tenta a curva! O azul segura a liderança! O cristalino aparece onde ninguém ouviu!
+
+**Shockwave:**
+
+— A posição está visível.
+
+**Deadpool:**
+
+— Eu sei, mas a frase ficou boa.
+
+### A decisão no box
+
+Na terceira passagem pelo Setor 2, o carro azul entrou no box com uma leitura irregular na roda traseira. A mecânica ergueu a mão antes de qualquer piloto perguntar pelo tempo perdido. O Slayer viu a telemetria, mas não falou por cima dela.
+
+**Mecânica:**
+
+— Se sairmos agora, a roda aguenta uma volta. A final tem duas.
+
+**Piloto:**
+
+— Troca. Prefiro terminar direito.
+
+Deadpool narrava a corrida pela praça. Ao ver a CHARLIE parada, quase anunciou uma pane; Rias pediu que aguardasse a equipe confirmar. A roda foi trocada e o carro voltou atrás dos demais. Na arquibancada, Issei bateu palmas antes de saber se haveria recuperação.
+
+**Slayer:**
+
+— Você viu a leitura e parou. Essa é a parte que eu queria que os outros vissem.
+
+**Mecânica:**
+
+— Então fala quando eu não estiver tentando apertar uma porca.
+
+Ele recuou. No rádio, Price riu baixo. O carro azul entrou outra vez no circuito, agora com uma volta inteira para alcançar os líderes.
+
+### A pausa na curva
+
+Na segunda volta, o carro vermelho reduziu ao perceber uma peça solta na pista. O piloto avisou pelo rádio. O semáforo do setor mudou para amarelo; os demais desaceleraram. Uma equipe recolheu a peça e liberou o circuito em menos de um minuto.
+
+A plateia fez silêncio durante a pausa e voltou a gritar quando o verde acendeu. O Slayer acompanhou o rádio, mas não interferiu; a equipe de pista estava fazendo o trabalho.
+
+**Rias:**
+
+— Você está deixando acontecer.
+
+**Slayer:**
+
+— Eles sabem o que fazer.
+
+**Issei:**
+
+— E você confia.
+
+**Slayer:**
+
+— Confio.
+
+A corrida recomeçou.
+
+### Issei e Rias na arquibancada
+
+Rias e Issei assistiam ao lado de Sairaorg. Cada vez que o circuito aparecia na tela, o público gritava como se os carros estivessem passando pela praça. Quando o carro da CHARLIE precisou parar por causa de uma leitura, o Slayer pediu atualização pelo rádio e aguardou. A equipe confirmou que o piloto estava bem e a corrida continuou sem ele, conforme combinado.
+
+**Issei:**
+
+— Você não tentou mandar parar tudo.
+
+**Slayer:**
+
+— O carro estava seguro e o piloto pediu para a bateria continuar.
+
+**Rias:**
+
+— Você deixou os outros decidirem.
+
+**Slayer:**
+
+— Eles conhecem o que estão fazendo.
+
+Issei sorriu. O Slayer finalmente se sentou na arquibancada depois que a equipe de controle assumiu o painel.
+
+### A linha de chegada
+
+Na última volta, o carro rosa entrou na reta pela parte externa. Deadpool berrou seu próprio nome no microfone até Price afastá-lo da mesa de som. O azul da CHARLIE saiu do último semáforo um instante depois; a troca no box custara tempo, mas deixara o carro estável na curva mais apertada.
+
+O vermelho de Dante reduziu cedo para não tocar no veículo dos moradores. A máquina cristalina fez a curva quase sem som, para espanto da arquibancada. Rias procurou o rosto do Slayer. Ele não acompanhava só a posição do azul: contava os sinais de todos os fiscais.
+
+**Rias:**
+
+— Você consegue torcer por alguém enquanto confere a pista?
+
+**Slayer:**
+
+— Pelo azul. Pelo rosa. Por todos chegarem.
+
+O azul cruzou primeiro por precisão acumulada nos setores. O rosa chegou logo depois, com mais aplausos do que seu piloto esperava. A máquina cristalina e o carro dos moradores completaram a volta sem disputar espaço. Só então Slayer soltou o rádio e bateu palmas.
+
+### O troféu de semáforo
+
+A CHARLIE venceu a final por precisão. O carro rosa ganhou o prêmio de criatividade; o veículo dos moradores recebeu o prêmio do público; e a máquina cristalina ganhou um troféu especial pela volta silenciosa. Deadpool entregou os prêmios e guardou para si um semáforo de brinquedo.
+
+**Deadpool:**
+
+— Esse é meu troféu.
+
+**Price:**
+
+— Você não ganhou.
+
+**Deadpool:**
+
+— Eu apresentei.
+
+O Slayer deixou que ele ficasse com o brinquedo.
+
+### A volta de Issei
+
+Depois da final, a equipe fez uma volta simbólica com Issei como navegador do carro azul. A mecânica dirigia; Sairaorg acompanhava pelo rádio; Rias assistia ao lado do Slayer. O veículo percorreu o circuito devagar, com as luzes da praça piscando em sequência.
+
+**Issei, pelo rádio:**
+
+— Curva à direita. Semáforo verde. Segue.
+
+A arquibancada respondeu a cada indicação. O carro cruzou a linha e parou no box. Issei desceu sob aplausos, rindo.
+
+**Slayer:**
+
+— Boa navegação.
+
+**Issei:**
+
+— Eu não errei nenhuma curva.
+
+**Slayer:**
+
+— Não.
+
+### O bairro inteiro
+
+Rias e Issei ficaram no centro da praça. Sona dançou com Saji. Kiba conduziu o desfile de lanternas. Akeno ficou com as crianças, Asia distribuiu água e Kratos, depois de servir a última mesa, sentou ao lado dela sem procurar uma saída.
+
+O Slayer percorreu os nove setores. Em cada um, alguém o parou para agradecer, pedir uma foto ou perguntar sobre uma tarefa. Ele respondeu. No Setor 8, uma menina lhe entregou um desenho da Infinity com nove casas ao redor.
+
+**Slayer:**
+
+— Você desenhou tudo isso?
+
+**Menina:**
+
+— Eu desenhei a nave. Meu irmão fez as casas.
+
+**Slayer:**
+
+— Ficou bom.
+
+Ele guardou o desenho na placa da armadura.
+
+### A última noite de churrasco
+
+As churrasqueiras abriram a última rodada. As equipes dividiram as mesas com os moradores. Kratos e Asia serviram juntos. Soap contou o resultado das corridas a quem tinha perdido a transmissão. Rias e Sona conversaram com os convidados. O Slayer percorreu a praça, respondendo às pessoas sem se esconder atrás da armadura.
+
+Quando Deadpool chamou todos para o último brinde, Price permitiu que ele usasse o microfone.
+
+**Deadpool:**
+
+— À baderna que deu certo!
+
+**Rias:**
+
+— À vizinhança!
+
+**Slayer:**
+
+— À equipe. Toda ela.
+
+O coro veio de todos os setores. As luzes dos semáforos mudaram uma última vez, sincronizadas com a música.
+
+### Quem não subiu ao pódio
+
+Depois dos prêmios, o piloto do carro vermelho procurou a mecânica da CHARLIE. Queria saber se o tempo perdido no box tinha parecido injusto. Ela mostrou a roda substituída e contou o que vira na leitura.
+
+**Piloto:**
+
+— Eu teria arriscado.
+
+**Mecânica:**
+
+— Ainda bem que não era o seu carro.
+
+Dante, dono do vermelho, riu e ofereceu ajuda para guardar as ferramentas. Deadpool apareceu com o cone dourado de consolação debaixo do braço.
+
+**Deadpool:**
+
+— Proponho uma categoria nova: melhor derrota com bom humor.
+
+**Slayer:**
+
+— Você ficaria em segundo.
+
+**Deadpool:**
+
+— Isso é perseguição pessoal.
+
+As crianças decidiram que o cone ficaria na praça, onde qualquer participante poderia pousar para uma foto. O prêmio improvisado acabou mais disputado do que o troféu de velocidade.
+
+### O último brinde
+
+Sirzechs e Rias agradeceram aos moradores e às equipes. Deadpool pediu que todos erguessem um copo — cada um com a bebida que escolhesse — e brindou ao bairro.
+
+**Deadpool:**
+
+— À casa que ficou grande sem deixar de ser casa!
+
+**Rias:**
+
+— Aos vizinhos!
+
+**Slayer:**
+
+— À equipe. Toda ela.
+
+A praça respondeu em coro. As lanternas subiram alguns metros, ficaram suspensas e apagaram no horário programado. Ninguém foi embora de imediato.
+
+### A conversa na beira da pista
+
+Rias encontrou Slayer junto à barreira já sem carros. Ele tinha recebido um desenho da criança que acompanhara os ensaios: vinte e sete quarteirões agrupados em nove cores, um veículo em cada setor e a casa de Issei maior do que o pátio inteiro.
+
+**Rias:**
+
+— Ela desenhou a nossa casa no centro.
+
+**Slayer:**
+
+— Para ela, o caminho começa ali.
+
+**Rias:**
+
+— Para você, onde começa?
+
+Ele apontou a oficina, depois a cozinha e a porta por onde os vizinhos chegavam. Não escolheu um lugar.
+
+**Slayer:**
+
+— Depende de quem eu estou esperando.
+
+Rias guardou a resposta. Ao longe, Deadpool tentava convencer Price de que o semáforo de brinquedo era patrimônio histórico. Ninguém precisava decidir naquela noite se a festa tinha sido grande o bastante. Ela ainda ocupava todas as conversas.
+
+### As últimas mesas
+
+Os moradores decidiram terminar o churrasco com o que restara, sem abrir novas grelhas. Kratos dividiu o pão com os técnicos; Issei ajudou Soap a limpar uma chapa. Rias conversou com a jovem curandeira do Submundo, que prometeu voltar para visitar a clínica.
+
+**Curandeira:**
+
+— Da próxima vez, quero conhecer a biblioteca.
+
+**Sona:**
+
+— Ela estará aberta. A gente te mostra o catálogo.
+
+Deadpool levou as placas para o depósito e trouxe de volta uma pequena, com o nome “Praça da Travessia”. Os moradores decidiram pendurá-la no salão como lembrança do evento.
+
+### A desmontagem começa
+
+Depois da última música, o Slayer subiu ao palco para agradecer aos moradores, às equipes e aos visitantes. O discurso foi curto. Ele citou os turnos de limpeza, os ajustes pedidos pela assembleia, a equipe médica e os pilotos que tinham parado quando algo não parecia certo.
+
+**Slayer:**
+
+— A festa foi grande porque muita gente cuidou dela. Obrigado por fazerem a baderna caber no bairro.
+
+Deadpool pegou o microfone.
+
+**Deadpool:**
+
+— E obrigado por ninguém deixar eu colocar um tanque na pista.
+
+**Price:**
+
+— Isso nunca esteve na proposta.
+
+**Deadpool:**
+
+— Exatamente. Vocês foram excelentes em impedir ideias que nem chegaram ao papel.
+
+O público riu. A banda tocou uma última música sem amplificação, enquanto os técnicos começaram a retirar os cabos. Os visitantes foram encaminhados ao portal em grupos pequenos. A plataforma fechou assim que o último cartão foi devolvido.
+
+### A última música pede ajuda
+
+Quando a banda anunciou a última canção, uma pilha de copos ainda estava na mesa da praça. A cantora chamou voluntários para levá-los à cozinha antes de tocar. Issei pegou uma bandeja; Saji levou outra. Deadpool quis transformar a tarefa em competição, mas Koneko já havia dividido a pilha por mesas.
+
+**Koneko:**
+
+— Se correrem com copos, vocês limpam o chão também.
+
+**Deadpool:**
+
+— Eu retiro a ideia.
+
+O Slayer carregou os bancos que bloqueavam a rota de saída. Price conferiu se os visitantes tinham transporte marcado. Quando a música começou, ninguém estava preso numa fila de despedida. Rias viu os moradores dançando entre espaços que voltariam a ser praça na manhã seguinte.
+
+### O último visitante do portal
+
+O portal não fechou enquanto ainda houvesse convidados do outro lado da praça. A jovem curandeira do Submundo chegou atrasada, ajudando uma moradora a encontrar o estojo que havia esquecido na clínica. Shockwave manteve o horário de retorno aberto por mais alguns minutos, com Price informado.
+
+**Curandeira:**
+
+— Eu achei que vocês iam me deixar aqui até a próxima festa.
+
+**Slayer:**
+
+— Se quisesse ficar, a gente arrumava um quarto. Para voltar, temos esta janela.
+
+Rias acompanhou a despedida. Sirzechs já tinha partido com Grayfia; ela prometeu à curandeira enviar os contatos da clínica. Quando o portal fechou, a praça pareceu menor pela primeira vez. Ainda havia comida, luz e risadas, mas os mundos convidados tinham voltado às próprias casas.
+
+### A garagem em silêncio
+
+Com os carros desligados, a mecânica registrou quais peças tinham sido emprestadas e quais precisavam de manutenção. O carro azul voltou ao elevador. Deadpool depositou o cone dourado ao lado do carrinho de carga dos moradores; Dante cobriu o vermelho com uma lona que tinha um remendo antigo.
+
+**Mecânica:**
+
+— Amanhã vocês me devolvem as chaves. Hoje eu só quero saber que ninguém ficou preso no box.
+
+Slayer passou pela porta e viu a lista de turnos. Havia gente suficiente para a limpeza do dia seguinte. Ele não acrescentou o próprio nome por cima de todos; perguntou onde precisava estar.
+
+**Mecânica:**
+
+— Na reunião. Vou mandar alguém que trabalhou na pista falar das curvas.
+
+**Slayer:**
+
+— Combinado.
+
+Do lado de fora, o barulho do bairro já era o de conversa. A festa tinha deslocado os móveis da cidade, mas não tinha perdido as pessoas que precisariam voltar a usá-los.
+
+### O semáforo de brinquedo
+
+Deadpool tentou levar o semáforo de brinquedo para sua casa. A criança que ajudara a pintar a base o seguiu até o portão e pediu que ficasse no salão comum. Ele parou, olhou para o troféu e entregou a peça a ela.
+
+**Deadpool:**
+
+— Você venceu a disputa de custódia.
+
+**Criança:**
+
+— Você pode visitar.
+
+Price ouviu a promessa e exigiu que Deadpool avisasse antes de entrar no salão durante as aulas. O Slayer, ao lado, não interferiu. A criança carregou o semáforo com as duas mãos e escolheu a prateleira de baixo para que os menores também pudessem vê-lo. Era uma regra melhor do que qualquer uma que a equipe teria escrito sozinha.
+
+<!-- fim do capítulo 130 -->
+
+## Capítulo 131 — O bairro depois da festa
+
+### O relatório da manhã seguinte
+
+Antes de abrirem as planilhas, a Praça das Mesas parecia uma versão menor de si mesma. Uma cadeira estava no lugar errado, duas bandeiras permaneciam presas à cobertura e o primeiro caminhão de limpeza esperava que alguém liberasse a passagem. O Slayer chegou de uniforme com um copo de café. Deadpool apareceu usando o chapéu de detetive, agora com uma fita de campeão da corrida amarrada em volta. Price perguntou se a peça tinha sido devolvida ao setor de figurino. Wade respondeu que a devolvera e a pegara emprestada de novo com assinatura. Mostrou o recibo. Price não conseguiu contestar o papel.
+
+Rias encontrou Sirzechs perto do mural de fotografias. O irmão não havia dormido muito depois da conversa sobre o Inferno, mas não transformou a festa numa nota de rodapé. Apontou a imagem da cozinha, com Kratos e a criança do pão, e disse que a mostraria a quem insistisse em definir a Baluarte apenas pelas armas. Rias respondeu que a imagem não apagaria a guerra que tinham visto. Sirzechs concordou; justamente por isso precisava existir ao lado das outras, sem fingir que uma fotografia contava tudo.
+
+No dia seguinte, o conselho fez a última reunião. Os gastos foram apresentados, os problemas foram registrados e as estruturas emprestadas voltaram à oficina. O circuito seria desmontado; os bancos e pontos de água ficariam na praça. A área de churrasco permaneceria disponível mediante reserva comunitária.
+
+**Moradora:**
+
+— A gente vai fazer de novo?
+
+Deadpool olhou para o Slayer antes de responder.
+
+**Deadpool:**
+
+— Só se vocês quiserem. E com uma proposta menor na primeira página.
+
+**Price:**
+
+— Isso seria histórico.
+
+**Slayer:**
+
+— Vamos esperar a avaliação antes de prometer outro.
+
+O conselho aprovou a ideia de uma revisão em três meses, sem marcar uma nova festa. Rias e Issei atravessaram a rua para casa. O Slayer ficou no portão vendo os vizinhos voltarem à rotina.
+
+### A avaliação dos pilotos
+
+Uma delegação da PPDC pediu cópia dos dados da pista, não para construir uma corrida igual em Hong Kong, mas para estudar como os semáforos e as rotas de evacuação haviam permanecido legíveis durante um evento cheio de visitantes. Mako acrescentou que a exposição do Jaeger recebera perguntas que os técnicos raramente ouviam em bases militares. Queria guardar algumas respostas para futuras visitas de famílias à PPDC. Chief ofereceu os diagramas públicos e separou o que dependia de sistemas da Baluarte. Não era uma venda de tecnologia; era uma troca de práticas que ambas as organizações poderiam testar por conta própria.
+
+Na oficina, o mecânico do carro azul descobriu que três pessoas haviam pedido para aprender reparos básicos depois da exposição. Uma era Issei. Outra, um soldado que morava no Setor 6. A terceira era a criança que identificara o horário na fotografia do carro “desaparecido”. Ela não podia entrar em todas as áreas da oficina, mas poderia participar da aula de carrinhos com responsável presente. O mecânico abriu um horário mensal na sala comunitária. O festival deixava uma atividade pequena e repetível em vez de prometer uma nova edição gigantesca toda semana.
+
+Depois da final, o conselho dos alojamentos ouviu pilotos, mecânicos e soldados de folga. A equipe vencedora elogiou a sinalização; outra pediu uma curva mais larga; o Setor 4 confirmou que os alertas de rádio continuaram audíveis sob a música. O soldado que não assistiu à corrida confirmou que a saída da unidade ficou desobstruída.
+
+**Morador:**
+
+— Os motores foram a melhor parte. Melhor ainda foi saber que minha unidade poderia sair se precisasse.
+
+**Slayer:**
+
+— Isso era importante para nós.
+
+**Morador:**
+
+— Então mantenham na próxima proposta.
+
+Deadpool anotou. O conselho não aprovou uma nova edição; marcou apenas uma avaliação futura. A praça continuaria disponível sem pista, e o circuito seria retirado.
+
+### Os troféus voltam para o salão
+
+Havia um troféu que ninguém esperava: a equipe dos portais entregara uma placa à atendente que percebeu o bilhete amassado sob a mesa. Ela recusou recebê-la sozinha. O erro de registro tinha sido descoberto porque Chief parara o fluxo, Jin-Woo recolhera as sombras e outra atendente conferira quem saíra pela Terra Oca. Gravaram os nomes dos três responsáveis e deixaram espaço para a equipe do turno assinar o verso. Wade achou a placa pouco brilhante para uma história de portais entre mundos. A atendente respondeu que preferia poder vê-la sobre uma mesa sem precisar de um guindaste.
+
+Kezess apareceu na fotografia da investigação do carro, agora impressa ao lado da ficha corrigida. Pediu a Arthur que não a usasse em documentos formais. Arthur prometeu. Guardaria uma cópia na própria mesa porque o visitante passara uma manhã perguntando por horários, rodas rangendo e pessoas que preparavam uma homenagem. Kezess disse que aquilo soava menos absurdo quando Arthur não incluía o chapéu de Wade. Arthur respondeu que o chapéu era a parte que tornava a história completa.
+
+Os troféus foram colocados no salão comum, não na sala da Baluarte. Cada placa dizia o que premiava: precisão, criatividade, cooperação e contribuição dos moradores. Issei ajudou a fixar a prateleira na altura das crianças.
+
+**Issei:**
+
+— O voto popular ficou no meio.
+
+**Slayer:**
+
+— Para todos verem.
+
+**Deadpool:**
+
+— E o troféu do carro rosa?
+
+**Price:**
+
+— Vai na oficina, depois que você limpar a tinta.
+
+Deadpool suspirou, pegou um pano e começou a limpar. Os troféus não eram uma coleção militar; lembravam as pessoas que tinham construído a baderna juntas.
+
+### O domingo da limpeza
+
+As compras inexplicáveis da véspera apareceram durante a desmontagem. Uma equipe encontrara seiscentos marcadores de página encomendados depois da visita à biblioteca da Infinity. Milo reconheceu o pedido: um visitante perguntara se poderia levar um para cada pessoa que ajudara a montar os palcos, e o formulário convertera “sessenta” em “seiscentos”. Ninguém precisava de tantos marcadores. Em vez de fingir que o erro era lembrança planejada, distribuíram uma parte às bibliotecas das delegações que os quisessem e guardaram o restante para futuras leituras. Milo pediu que o formulário mostrasse a quantidade por extenso na próxima vez.
+
+Deadpool descobriria depois que havia comprado uma pequena placa iluminada com a frase “o carro não fugiu”. Não lembrava por que achara necessário pagar por ela. Arthur suspeitou que fosse consequência da própria piada; Wade acusou Kezess de tê-lo convencido. Kezess negou. A placa acabou na oficina, onde o mecânico a ligava apenas quando alguém escrevia um destino ambíguo numa ficha. Era ridícula e útil ao mesmo tempo, o que a tornava difícil de descartar.
+
+No domingo, os moradores abriram a praça para quem quisesse ajudar a desmontar. Alguns tiraram as fitas, outros guardaram os bancos. A equipe recolheu barreiras e semáforos. A área de descanso ficou por último, para que todos pudessem sentar durante as pausas.
+
+**Rias:**
+
+— Parece menor agora.
+
+**Slayer:**
+
+— A gente já sabe o tamanho.
+
+**Issei:**
+
+— E sabe onde vai guardar tudo.
+
+**Slayer:**
+
+— Essa foi a parte histórica.
+
+**Deadpool:**
+
+— A história mais improvável: organização de depósito.
+
+O grupo riu e terminou o trabalho. A praça ficou limpa, o portal fechado e as oficinas abertas para manutenção. O Evento Histórico Parte 3 acabou sem apagar a rotina que o tornara possível. Quando a noite caiu, moradores, equipe e visitantes se despediram pelo portão, já combinando quem passaria na casa de quem na semana seguinte.
+
+### O bairro depois do barulho
+
+Issei passou pela praça a caminho da escola e viu a menina devolver o marcador de livro que levara da Infinity. Milo tinha deixado uma caixa de devoluções no posto, com autorização para ser recolhida no próximo turno de portal. Issei colocou o volume ao lado. A visita entre mundos gerara uma rotina pequena, que sobreviveria ao fechamento do palco. Rias perguntou se ele sentia falta da música. Ele respondeu que ainda ouvia motores na oficina; o bairro apenas voltara a escolher quando aumentar o volume.
+
+Na reunião com delegações, Sirzechs propôs manter um canal de contato para eventos civis, sem prometer acesso automático aos portais da Baluarte. A Terra Oca ofereceu compartilhar o formato das placas de informação que funcionara melhor; a PPDC enviaria comentários sobre a exposição. Nenhum acordo transformou o distrito em território de outro governo. Os 27 quarteirões continuavam casas e postos da Baluarte, com Issei e Rias como vizinhos. A festa gerara interesse diplomático, mas o conselho local decidiria o que cabia na praça antes que qualquer visitante anunciasse outra celebração ali.
+
+Rias falou com a soldado que corrigira o caminho residencial no primeiro mapa. Perguntou se o barulho fora demais. A mulher disse que os motores tinham sido altos, a música também, e que dormira depois do turno porque soubera quando o som terminaria. Acrescentou que preferia uma semana assim a uma única noite ouvindo bombas se aproximarem. Rias não respondeu com uma frase de efeito. Ajudou-a a carregar duas cadeiras de volta para o depósito e perguntou se ainda queria que a banca de bicicletas ficasse aberta. A soldado disse que a menina já havia buscado a sua e que outras pessoas trouxeram as próprias.
+
+Naquela noite, a oficina estava fechada, as churrasqueiras limpas e a plataforma apagada. Uma criança brincava com a fita colorida que recebera na corrida de carrinhos. No quadro comunitário, alguém escreveu: “Obrigado. A praça continua aberta amanhã”.
+
+O Slayer leu a frase. Price parou ao lado dele.
+
+**Price:**
+
+— Você gostou?
+
+**Slayer:**
+
+— Gostei de como terminou.
+
+**Price:**
+
+— Sem explosão, sem portal instável, sem deus aparecendo.
+
+**Slayer:**
+
+— E com bastante barulho.
+
+**Price:**
+
+— É a Baluarte.
+
+O Slayer olhou a rua que agora conhecia por nomes, não por setores. A baderna acabara. O bairro continuava ali, com suas portas, seus caminhos e suas pessoas. Dessa vez, o evento histórico deixara algo além de histórias exageradas: uma praça compartilhada e vizinhos que sabiam como cobrar a próxima ideia.
+
+### A última ata
+
+O balanço econômico também precisava de limites. As barracas tinham vendido mais comida do que previram, mas algumas receberam visitantes em horários diferentes dos anunciados e perderam ingredientes. A Baluarte não tratou o saldo total como prova de que cada responsável se saíra bem. A cozinha ofereceu repor material de quem seguira as instruções e fora prejudicado pela mudança de fluxo; as próximas propostas precisariam incluir essa possibilidade desde o começo. O mecânico do Setor 6 lembrou que a aula mensal de oficina dependeria de ferramentas guardadas, não de um anúncio bonito. Sona registrou ambos os custos antes de marcar a praça como “legado do evento”.
+
+Sirzechs pediu uma cópia do relato público da festa. Rias disse que escreveria a parte que testemunhara, incluindo a ida ao Inferno, mas não colocaria a experiência no mesmo folheto das corridas. O irmão concordou. Haveria uma conversa própria com quem participara das duas viagens, e o Slayer poderia corrigir fatos de sua história sem ser obrigado a transformá-la em atração. A distinção deixava o festival inteiro à vista e preservava a gravidade do que tinham visto fora dele.
+
+Slayer ouviu a proposta e disse que preferia responder perguntas em pessoa quando o grupo estivesse pronto. Também queria receber uma cópia da ata da praça. Deadpool perguntou qual documento ele leria primeiro. O comandante respondeu que começaria pelo que tinha decisões para a semana seguinte: água, bancos, turnos e a oficina. A história do Inferno não desapareceria por esperar a reunião certa. A praça, por sua vez, não podia esperar sem alguém responsável por abrir o portão no dia seguinte.
+
+A ata separou fatos de planos. Ficariam os bancos, os pontos de água, a sala mensal de oficina e um procedimento melhor para registrar visitantes que cruzassem portais diferentes. A repetição do festival, uma nova pista e um palco permanente continuavam propostas. Sona insistiu na distinção porque uma frase no relatório poderia virar promessa para moradores que nunca tinham votado nela. Wade queria escrever “Evento Histórico Parte 4” numa linha final. O conselho deixou uma folha em branco para ideias futuras. Ele achou isso quase tão perigoso quanto dar-lhe o microfone.
+
+Sona leu a ata final no salão, com os moradores presentes. O documento registrava os horários cumpridos, os incidentes resolvidos, os gastos e as melhorias que permaneceriam. O conselho aprovou sem pedir que o relatório apagasse os momentos difíceis.
+
+**Sona:**
+
+— A festa foi um sucesso, mas houve duas interrupções e uma pane.
+
+**Deadpool:**
+
+— E ninguém precisou fingir que não houve.
+
+**Slayer:**
+
+— É assim que a gente aprende.
+
+A ata foi pendurada ao lado do mapa dos nove setores. Issei acrescentou uma fotografia da praça antes e depois da montagem. O mural mostrava o tamanho da baderna e o trabalho necessário para desmontá-la.
+
+**Rias:**
+
+— Agora está tudo registrado.
+
+**Slayer:**
+
+— Ainda falta viver o resto do bairro.
+
+O grupo saiu do salão junto. Do lado de fora, o portão entre as casas estava aberto; os moradores passavam para a feira, e Soap chamava a equipe para o almoço. A rotina voltava, mas ninguém voltava ao ponto de antes.
+
+<!-- fim do capítulo 131 -->
