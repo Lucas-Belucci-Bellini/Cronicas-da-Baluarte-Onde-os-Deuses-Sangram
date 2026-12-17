@@ -1,6 +1,6 @@
 # Plano editorial — Evento Histórico: Projeto X, Nível Baluarte
 
-> **Atualização de continuidade (issues #216 e #218):** este arquivo registra hipóteses antigas e o histórico de revisão. Para o estado narrativo atual dos 27 quarteirões, dos moradores da Baluarte e da sequência dos capítulos 79–91, consulte [o mapa editorial do arco 26](PLANO_ISSUE_216_EVENTO_ARCO_26.md). As viagens ao Inferno foram preservadas em [rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) para revisão posterior. As propostas de realocação de moradores e de outras numerações abaixo foram superadas.
+> **Atualização de continuidade (issues #216 e #218):** este arquivo registra hipóteses antigas e o histórico de revisão. Para o estado narrativo atual dos 27 quarteirões, dos moradores da Baluarte e da sequência dos capítulos 79–91, consulte [o mapa editorial do arco 26](PLANO_ISSUE_216_EVENTO_ARCO_26.md). As viagens ao Inferno foram preservadas em [rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md); a [nova sequência 90–131](PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md) está planejada, ainda não escrita. As propostas de realocação de moradores e de outras numerações abaixo foram superadas.
 
 > **Status:** proposta de reconstrução, NÃO cânone confirmado. **Ideia matriz:** Slayer. **Fonte visual:** imagem aérea enviada pelo autor com duas fileiras de casas e corredor central marcado em vermelho. **Escopo:** primeiro planejar; não reescrever nem alterar os 25 arcos originais.
 

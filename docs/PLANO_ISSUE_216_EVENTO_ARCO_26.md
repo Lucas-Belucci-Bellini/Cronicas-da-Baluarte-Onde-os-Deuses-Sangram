@@ -8,6 +8,8 @@
 - As duas viagens ao Inferno de DOOM foram retiradas provisoriamente da sequência ativa por decisão do autor. O texto integral dos antigos capítulos 90–129 está [preservado como rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) e será trabalhado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218).
 - A final da corrida está no capítulo 90. A manhã seguinte e as consequências estão no 91 e ganham registro no Atlas quando um fato estável surgir.
 
+**Próxima etapa aprovada pelo autor:** planejar os capítulos 90–131 para a origem do Slayer, dos jogos de *DOOM* à chegada ao mundo de *Pacific Rim*. [Plano capítulo a capítulo](PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md). Quando essa narrativa for escrita e integrada, a corrida e a manhã seguinte passam para 132–133; o texto atual permanece preservado até lá.
+
 ## Mapa narrativo dos 27 quarteirões
 
 Os nove setores já citados no arco agrupam três quarteirões cada. Os números são orientação para a narrativa, não um endereço real.
