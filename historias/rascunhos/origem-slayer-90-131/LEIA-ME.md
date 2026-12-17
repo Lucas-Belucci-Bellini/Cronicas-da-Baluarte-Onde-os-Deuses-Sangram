@@ -1,0 +1,14 @@
+# Oficina editorial — origem do Slayer
+
+Estes arquivos são **capítulos em revisão**, ainda fora do arco publicado. A [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218) acompanha o trabalho e o [plano 90–131](../../../docs/PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md) define a ordem pretendida. O [rascunho integral anterior](../arco-26-viagens-ao-inferno-doom.md) continua intacto.
+
+| Faixa | Estado nesta oficina |
+| --- | --- |
+| 90–94 | Cenas da primeira viagem separadas do rascunho anterior; ainda precisam de revisão de ritmo e transição. |
+| 95–101 | Cenas da conversa e da mobilização separadas do rascunho anterior com numeração provisória; precisam de revisão de transição e ritmo. |
+| 102 | A escrever: chegada ao ponto de observação e entrada no relato, sem repetir o começo do 103. |
+| 103 | Vida do fuzileiro e transferência para Marte: adaptação com a ordem contra civis e Daisy. |
+| 104–105 | Phobos, passagem e Deimos: novos rascunhos narrativos. |
+| 106–131 | A escrever e conferir com os jogos e com a chegada à PPDC no arco 1. |
+
+Não reunir estes arquivos automaticamente com a história principal. Quando todos os capítulos estiverem prontos, deslocar a corrida e a manhã seguinte atualmente numeradas 90–91 para 132–133, reconstruir o original reunido e verificar a biblioteca. A identidade **Atlan modificado = DEUS IRAE** é decisão confirmada pelo autor para esta continuidade, não um fato a atribuir aos jogos.

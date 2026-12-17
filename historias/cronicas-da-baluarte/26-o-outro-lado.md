@@ -42858,7 +42858,7 @@ Shockwave conferiu o mapa e ampliou a área.
 
 — Vinte e sete quarteirões, organizados em nove setores de três quarteirões cada, usando esta residência como referência. A propriedade principal fica a uma quadra da casa de Issei Hyoudou.
 
-O mapa marcava também os alojamentos: todas as casas adquiridas eram ocupadas por soldados da Baluarte, inclusive mecânicos, cozinheiros, técnicos e equipe médica em serviço. Os antigos proprietários tinham vendido os imóveis e saído antes da ocupação. A casa de Issei e a de Rias ficavam fora do limite comprado; eles eram vizinhos e convidados, não moradores da Baluarte. Crianças e familiares vistos nas praças vinham visitar os militares, não residiam nos vinte e sete quarteirões. Nas reuniões, "moradores" significava soldados alojados; "equipe" indicava quem estava de serviço. Mecânicos, cozinheiros e médicos também eram da Baluarte.
+O mapa marcava também os alojamentos: todas as casas adquiridas eram ocupadas por soldados da Baluarte, inclusive mecânicos, cozinheiros, técnicos e equipe médica em serviço. Os antigos proprietários tinham vendido os imóveis e saído antes da ocupação. A residência Hyoudou ficava fora do limite comprado; Issei, sua família e o grupo de Rias que morava com eles eram vizinhos e convidados, não moradores da Baluarte. Crianças e familiares vistos nas praças vinham visitar os militares, não residiam nos vinte e sete quarteirões. Nas reuniões, "moradores" significava soldados alojados; "equipe" indicava quem estava de serviço. Mecânicos, cozinheiros e médicos também eram da Baluarte.
 
 O Slayer virou o capacete.
 
@@ -43953,7 +43953,7 @@ O Slayer leu as datas e percebeu que alguns contratos tinham sido assinados dura
 
 ### A diferença entre comprar e pertencer
 
-A representante dos moradores pediu que os contratos fossem explicados sem termos jurídicos. Sona resumiu o que era propriedade da Baluarte, o que era área pública e o que era compartilhado. Nenhuma casa de Issei, Rias ou de outros civis da cidade havia sido incluída nas compras. Dentro dos vinte e sete quarteirões, as casas eram alojamentos da Baluarte; o uso comum seguia as regras internas discutidas pelos soldados que moravam ali.
+A representante dos moradores pediu que os contratos fossem explicados sem termos jurídicos. Sona resumiu o que era propriedade da Baluarte, o que era área pública e o que era compartilhado. A casa dos Hyoudou, onde Rias e seu grupo residiam, e as demais casas civis da cidade não haviam sido incluídas nas compras. Dentro dos vinte e sete quarteirões, as casas eram alojamentos da Baluarte; o uso comum seguia as regras internas discutidas pelos soldados que moravam ali.
 
 **Moradora:**
 
@@ -44052,7 +44052,7 @@ Na reunião seguinte, Sona mostrou o orçamento dos nove setores. A área era gr
 
 **Hajime:**
 
-— Não. Os alojamentos são mantidos pela Baluarte. Nenhum custo da expansão será repassado à casa de Issei, à de Rias ou a outros vizinhos fora dos vinte e sete quarteirões.
+— Não. Os alojamentos são mantidos pela Baluarte. Nenhum custo da expansão será repassado à casa dos Hyoudou, onde Rias e seu grupo estão, nem a outros vizinhos fora dos vinte e sete quarteirões.
 
 **Moradora:**
 
@@ -48144,11 +48144,11 @@ O Slayer assinou a decisão como representante da equipe.
 
 ### O convite de Issei
 
-Issei olhou o mapa por mais tempo que os outros. Encontrou a própria rua e viu a casa de Rias marcada como ponto de apoio, sem qualquer indicação de propriedade da Baluarte.
+Issei olhou o mapa por mais tempo que os outros. Encontrou a própria rua e viu a casa dos Hyoudou, onde Rias e o grupo estavam hospedados, marcada como ponto de apoio, sem qualquer indicação de propriedade da Baluarte.
 
 **Issei:**
 
-— Vocês deixaram nossas casas fora do mapa.
+— Vocês deixaram a nossa casa fora do mapa.
 
 **Hajime:**
 
@@ -54456,7 +54456,7 @@ O oitavo dia terminara com Kratos apagando a grelha e a criança escolhendo pão
 
 — A estrutura, não. A programação, um pouco. Wade só recebe a lista completa depois que a oficina confirma que não há nada preso ao palco com fita.
 
-Deadpool, que ouvira do outro lado da praça, informou que fita era uma tecnologia subestimada. Price pediu que devolvesse a prancheta antes de defender a tese. Rias riu, mas acompanhou o Slayer até o mapa colocado na entrada. Os 27 quarteirões não eram um espaço vazio comprado para um espetáculo. Eram ruas onde soldados da Baluarte moravam, cozinhavam, reparavam veículos e dormiam quando o turno permitia. As casas de Issei e Rias continuavam próximas, com acesso próprio. O caminho dos visitantes precisava passar por esse bairro sem transformar cada porta residencial em atração.
+Deadpool, que ouvira do outro lado da praça, informou que fita era uma tecnologia subestimada. Price pediu que devolvesse a prancheta antes de defender a tese. Rias riu, mas acompanhou o Slayer até o mapa colocado na entrada. Os 27 quarteirões não eram um espaço vazio comprado para um espetáculo. Eram ruas onde soldados da Baluarte moravam, cozinhavam, reparavam veículos e dormiam quando o turno permitia. A casa dos Hyoudou, onde Issei e o grupo de Rias estavam, continuava próxima, com acesso próprio. O caminho dos visitantes precisava passar por esse bairro sem transformar cada porta residencial em atração.
 
 ### Nove setores, uma vizinhança
 
@@ -55216,7 +55216,7 @@ Uma última reunião de setor aconteceu antes de o palco principal acender. Não
 
 Rias ficou na porta. Não era uma sala de comando em guerra, embora todos tivessem experiência suficiente para reconhecê-la se uma ameaça surgisse. Tratavam de descanso, instrumentos, comida e uma corrida ainda por acontecer. O Slayer notou a presença dela e perguntou se queria participar. Ela respondeu que preferia ver como terminavam. Ele aceitou. Quando os responsáveis saíram, ficou apenas a lista de horários no quadro e um prato que Wade esquecera sobre a mesa. O comandante o levou à cozinha antes de voltar à praça.
 
-A luz dourada chegou à fachada da casa de Rias. Issei, do outro lado, abriu a janela para ouvir a primeira música. Soldados da Baluarte permaneceram nos turnos de segurança, de uniforme e equipados, enquanto os que estavam de folga ocupavam mesas e arquibancadas. Não havia fingimento de que a organização se tornara outra coisa por uma noite. Ela usava tudo que era para permitir que uma festa grande demais coubesse nas ruas onde morava.
+A luz dourada chegou à fachada da casa dos Hyoudou. Issei abriu a janela de seu quarto para ouvir a primeira música; Rias estava no mesmo andar. Soldados da Baluarte permaneceram nos turnos de segurança, de uniforme e equipados, enquanto os que estavam de folga ocupavam mesas e arquibancadas. Não havia fingimento de que a organização se tornara outra coisa por uma noite. Ela usava tudo que era para permitir que uma festa grande demais coubesse nas ruas onde morava.
 
 No quadro de plantões, Chief trocou dois nomes para que um soldado pudesse ver a apresentação da filha e outro assumisse um turno que já tinha planejado cumprir. Price revisou a mudança. Jin-Woo ofereceu sombras para transportar as cadeiras do mirante. Kratos ajudou a levar mesas sem anunciar que estava ajudando. Optimus permaneceu no pátio até que a última família terminasse a visita. Deadpool ensaiou uma abertura menos longa depois que a banda lhe mostrou quanto tempo restava antes da música.
 
@@ -56243,7 +56243,7 @@ O grupo riu e terminou o trabalho. A praça ficou limpa, o portal fechado e as o
 
 Issei passou pela praça a caminho da escola e viu a menina devolver o marcador de livro que levara da Infinity. Milo tinha deixado uma caixa de devoluções no posto, com autorização para ser recolhida no próximo turno de portal. Issei colocou o volume ao lado. A visita entre mundos gerara uma rotina pequena, que sobreviveria ao fechamento do palco. Rias perguntou se ele sentia falta da música. Ele respondeu que ainda ouvia motores na oficina; o bairro apenas voltara a escolher quando aumentar o volume.
 
-Na reunião com delegações, Sirzechs propôs manter um canal de contato para eventos civis, sem prometer acesso automático aos portais da Baluarte. A Terra Oca ofereceu compartilhar o formato das placas de informação que funcionara melhor; a PPDC enviaria comentários sobre a exposição. Nenhum acordo transformou o distrito em território de outro governo. Os 27 quarteirões continuavam casas e postos da Baluarte, com Issei e Rias como vizinhos. A festa gerara interesse diplomático, mas o conselho local decidiria o que cabia na praça antes que qualquer visitante anunciasse outra celebração ali.
+Na reunião com delegações, Sirzechs propôs manter um canal de contato para eventos civis, sem prometer acesso automático aos portais da Baluarte. A Terra Oca ofereceu compartilhar o formato das placas de informação que funcionara melhor; a PPDC enviaria comentários sobre a exposição. Nenhum acordo transformou o distrito em território de outro governo. Os 27 quarteirões continuavam casas e postos da Baluarte, com a família Hyoudou e o grupo de Rias na casa vizinha. A festa gerara interesse diplomático, mas o conselho local decidiria o que cabia na praça antes que qualquer visitante anunciasse outra celebração ali.
 
 Rias falou com a soldado que corrigira o caminho residencial no primeiro mapa. Perguntou se o barulho fora demais. A mulher disse que os motores tinham sido altos, a música também, e que dormira depois do turno porque soubera quando o som terminaria. Acrescentou que preferia uma semana assim a uma única noite ouvindo bombas se aproximarem. Rias não respondeu com uma frase de efeito. Ajudou-a a carregar duas cadeiras de volta para o depósito e perguntou se ainda queria que a banca de bicicletas ficasse aberta. A soldado disse que a menina já havia buscado a sua e que outras pessoas trouxeram as próprias.
 

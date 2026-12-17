@@ -2,7 +2,7 @@
 
 ## Continuidade fixada
 
-- Os 27 quarteirões pertencem à Baluarte e são habitados por seus soldados, com as casas de Issei e Rias fora desse grupo. Não há expulsão de moradores para realizar a festa.
+- Os 27 quarteirões pertencem à Baluarte e são habitados por seus soldados. A residência da família Hyoudou fica fora da área comprada; Rias e seu grupo residem com Issei. Não há expulsão de moradores para realizar a festa.
 - A Baluarte mantém uniforme, armas e equipamento conforme sua função. A pista é fechada e separada das ruas residenciais; as exposições militares são inertes ou cenográficas.
 - A festa ocupa vários dias. Os capítulos 61–78 apresentam bairro, preparação e primeiras atrações. Os capítulos 79–89 mostram a maior programação no dia anterior à final.
 - As duas viagens ao Inferno de DOOM foram retiradas provisoriamente da sequência ativa por decisão do autor. O texto integral dos antigos capítulos 90–129 está [preservado como rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) e será trabalhado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218).
@@ -16,7 +16,7 @@ Os nove setores já citados no arco agrupam três quarteirões cada. Os números
 
 | Setor | Quarteirões | Função na festa |
 | --- | --- | --- |
-| Portão da Baluarte | 1–3 | Entrada, informação, semáforos e acesso às casas próximas de Issei e Rias. |
+| Portão da Baluarte | 1–3 | Entrada, informação, semáforos e acesso à residência Hyoudou, externa aos 27 quarteirões. |
 | Rua das Oficinas | 4–6 | Tunagem, exposição de projetos, inspeção e mecânicos. |
 | Circuito Fechado | 7–9 | Pista, boxes e arquibancadas; ruas residenciais fora da corrida. |
 | Praça das Mesas | 10–12 | Cozinhas, churrasqueiras e gastronomia dos convidados. |
@@ -47,3 +47,35 @@ Os nove setores já citados no arco agrupam três quarteirões cada. Os números
 ## Critérios de revisão
 
 Cada capítulo novo precisa de uma ação própria, diálogo que distinga os personagens e uma mudança perceptível para o seguinte. O tamanho das atrações deve ter causa e custo narrativos, sem virar catálogo. Conferir os ganchos 78→79 e 89→90; conferir numeração, marcadores, original combinado, Atlas e biblioteca antes do PR. Os arcos 1–25 permanecem intocados.
+
+## Revisão após as novas diretrizes da issue #216
+
+**Estado do texto:** o arco ativo ainda segue em grande parte uma abertura programada às dez da manhã no capítulo 71, com palcos, mapas e dez dias de atividades. A cena pedida pelo autor, na qual Rias descobre a festa já em andamento depois de aproximadamente duas horas, ainda precisa ser escrita. As tabelas anteriores descrevem a versão existente, não o formato final aprovado. A revisão da issue permanece aberta.
+
+### Precedentes a conferir no arco 17
+
+| Capítulos | Elemento a observar | Uso novo em Kuoh |
+| --- | --- | --- |
+| 6, 13–14 | Confraternização, improviso de Wade e consequências da noite | Disputas e títulos inventados no momento; reações no dia seguinte sem repetir as cenas. |
+| 16, 18–24 | Logística desproporcional, limites da tecnologia e confusões | Infraestrutura dos 27 quarteirões viabiliza a festa, mas não elimina seus custos. |
+| 32–36 | Escalada coletiva e repercussão | O distrito inteiro participa; registrar danos, reparos e impacto social posterior. |
+
+Conferir também o Evento Histórico de Xyrus para distinguir suas complicações das de Kuoh. Não alterar o arco 17.
+
+### Ordem dramática da nova abertura
+
+1. Concluir a transformação física dos 27 quarteirões: infraestrutura deliberada, atividades sem programação rígida. Mostrar quais mudanças serão desmontadas e quais integrarão o bairro.
+2. Iniciar à noite com uma confraternização da equipe que cresce por provocações e rivalidades. Soldados anônimos de folga participam e lidam com imprevistos. Deadpool inventa classificações e troféus depois que as disputas começam.
+3. Isolar dimensionalmente o som na residência Hyoudou para permitir o descanso da família. Rias ouve grilos e percebe a ausência do barulho habitual das oficinas. O quarto de Issei está vazio; ela acorda seu grupo na mesma casa.
+4. Aproximadamente duas horas após o começo, Rias e o grupo saem e encontram música, multidões, carros e motos personalizados, oficinas, motores, drift em área própria e atividades sobrenaturais simultâneas. Issei já participa da roleta cômica de Wade, sem álcool. A surpresa de Rias deve aparecer em diálogo próprio, sem virar uma sequência de exclamações repetidas.
+5. Tony ou VEGA explica apenas o efeito ficcional que mantém o exterior aparentemente quieto. O efeito não cancela danos, trabalho, repercussões nem o direito dos moradores de apontar problemas.
+6. Rias confronta a ironia da Baluarte sigilosa ter transformado 27 quarteirões para descansar. Encontra Sirzechs no meio da festa e aprende algo novo sobre a equipe em uma conversa, além da surpresa inicial.
+7. Prosseguir com acidentes cômicos, reparos e consequências sociais e diplomáticas. Bebidas alcoólicas pertencem apenas às cenas de adultos. Preservar o respeito de Deadpool aos relacionamentos e excluir profissionais do sexo, infidelidade e sexualização como atração.
+
+### Pontos de continuidade já identificados
+
+- Nos capítulos 61, 69, 79, 88 e 91 há referências a uma casa separada de Rias ou a ela e Issei como vizinhos; devem apontar para a única residência Hyoudou, onde Rias e seu grupo ficam.
+- O capítulo 70 antecipa uma revelação diurna da infraestrutura; a surpresa noturna deve ser a festa em funcionamento e sua escala, sem fingir que a construção ficou invisível durante semanas.
+- O capítulo 71 começa com abertura formal; reestruturar a entrada de Rias e as cenas seguintes antes de chamar essa etapa de resolvida.
+- A progressão 79–89 hoje se parece com uma programação institucional. Na revisão, as atrações podem continuar existindo, mas surgem de iniciativas dos personagens, rivalidades e improvisos, com soldados participando.
+- A corrida final e o balanço atuais, capítulos 90–91, são preservados até a integração da origem do Slayer em 90–131; então passam para 132–133, com ganchos e repercussões revisados.
