@@ -1,5 +1,7 @@
 # Arco 26 — duas viagens ao Inferno de Doom
 
+> **Plano arquivado:** por decisão posterior do autor, os antigos capítulos 90–129 saíram da sequência ativa. O texto completo está [preservado no rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md), e a reconstrução foi transferida para a [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218). Os números abaixo descrevem a versão anterior; não indicam a ordem atual.
+
 ## Andamento editorial
 
 - A visita curta de Rias começa no capítulo 90. Os pedidos do grupo aparecem nos capítulos 98–99; a Infinity se prepara nos capítulos 100–104 e chega à região maior no 104.

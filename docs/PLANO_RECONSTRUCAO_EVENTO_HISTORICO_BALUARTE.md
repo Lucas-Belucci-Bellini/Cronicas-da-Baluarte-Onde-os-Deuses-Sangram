@@ -1,6 +1,6 @@
 # Plano editorial — Evento Histórico: Projeto X, Nível Baluarte
 
-> **Atualização de continuidade (issue #216):** este arquivo registra hipóteses antigas e o histórico de revisão. Para o estado narrativo atual dos 27 quarteirões, dos moradores da Baluarte e da sequência dos capítulos 79–131, consulte [o mapa editorial do arco 26](PLANO_ISSUE_216_EVENTO_ARCO_26.md) e [o plano das viagens ao Inferno](PLANO_ARCO_26_INFERNO_DOOM_90_129.md). As propostas de realocação de moradores e de outras numerações abaixo foram superadas.
+> **Atualização de continuidade (issues #216 e #218):** este arquivo registra hipóteses antigas e o histórico de revisão. Para o estado narrativo atual dos 27 quarteirões, dos moradores da Baluarte e da sequência dos capítulos 79–91, consulte [o mapa editorial do arco 26](PLANO_ISSUE_216_EVENTO_ARCO_26.md). As viagens ao Inferno foram preservadas em [rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) para revisão posterior. As propostas de realocação de moradores e de outras numerações abaixo foram superadas.
 
 > **Status:** proposta de reconstrução, NÃO cânone confirmado. **Ideia matriz:** Slayer. **Fonte visual:** imagem aérea enviada pelo autor com duas fileiras de casas e corredor central marcado em vermelho. **Escopo:** primeiro planejar; não reescrever nem alterar os 25 arcos originais.
 
@@ -1174,10 +1174,10 @@ flowchart TD
  CROWN25 --> XAC25[Arthur entra Academia Xyrus e comite disciplinar caps 21-23]
  XAC25 --> INF25[Conquista e enfermaria caps 24-25]
  B --> A26K013[Arco 26: Kuoh caps 1 a 8; reconstrução em andamento]
- A26K013 --> A26F216[Arco 26 caps 61 a 131: Evento Historico Parte 3]
+ A26K013 --> A26F216[Arco 26 caps 61 a 91: Evento Historico Parte 3]
  A26F216 --> A26D216[Kuoh: 27 quarteiroes da Baluarte em nove setores; casas de Rias e Issei fora]
- A26F216 --> A26H216[Caps 90 a 129: duas viagens ao Inferno de Doom]
- A26F216 --> A26R216[Caps 130 e 131: corrida final e consequencias no bairro]
+ A26F216 -.-> A26H216[Viagens ao Inferno de Doom: rascunho na issue 218]
+ A26F216 --> A26R216[Caps 90 e 91: corrida final e consequencias no bairro]
  A26K013 --> A26DR613[Cap 6: Ddraig distingue dois dragões reconhecidos e dois sinais incertos]
  A26DR613 -.-> A26SH613[Kamish e Serrat: assinaturas a confirmar no universo de Kuoh]
  A26K013 --> A26GH713[Cap 7: Ghost e limites de Issei; diálogo com Kiba e Rias]

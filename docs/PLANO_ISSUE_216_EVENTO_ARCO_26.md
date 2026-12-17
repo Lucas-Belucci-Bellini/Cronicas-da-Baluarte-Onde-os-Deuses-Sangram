@@ -5,8 +5,8 @@
 - Os 27 quarteirões pertencem à Baluarte e são habitados por seus soldados, com as casas de Issei e Rias fora desse grupo. Não há expulsão de moradores para realizar a festa.
 - A Baluarte mantém uniforme, armas e equipamento conforme sua função. A pista é fechada e separada das ruas residenciais; as exposições militares são inertes ou cenográficas.
 - A festa ocupa vários dias. Os capítulos 61–78 apresentam bairro, preparação e primeiras atrações. Os capítulos 79–89 mostram a maior programação no dia anterior à final.
-- A visita curta de Rias ao Inferno começa no capítulo 90. A mobilização e a viagem da Infinity vêm depois, ainda antes da corrida final. A tripulação residente e as equipes ALFA–TANGO embarcam; soldados alojados em terra permanecem no distrito.
-- O retorno da Infinity acontece no capítulo 129. A final da corrida e o encerramento vêm nos capítulos 130–131. A manhã seguinte e as consequências continuam no 131 e ganham registro no Atlas quando um fato estável surgir.
+- As duas viagens ao Inferno de DOOM foram retiradas provisoriamente da sequência ativa por decisão do autor. O texto integral dos antigos capítulos 90–129 está [preservado como rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) e será trabalhado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218).
+- A final da corrida está no capítulo 90. A manhã seguinte e as consequências estão no 91 e ganham registro no Atlas quando um fato estável surgir.
 
 ## Mapa narrativo dos 27 quarteirões
 
@@ -39,10 +39,9 @@ Os nove setores já citados no arco agrupam três quarteirões cada. Os números
 | 87 | O espetáculo aeroespacial remoto conecta o mirante, a Infinity e a Terra Oca. |
 | 88 | A festa respira antes da noite mais alta; Rias percebe quem mantém tudo funcionando. |
 | 89 | Noite de preparação da corrida final, preservada e revisada do antigo capítulo 79. |
-| 90–129 | Duas viagens ao Inferno e relato do Slayer, deslocados dos antigos capítulos 81–120. |
-| 130 | Corrida final e encerramento, deslocados da parte diurna do antigo capítulo 80. |
-| 131 | Manhã seguinte, balanço, descobertas e consequências duradouras. |
+| 90 | Corrida final e encerramento, deslocados da parte diurna do antigo capítulo 80. |
+| 91 | Manhã seguinte, balanço, descobertas e consequências duradouras. |
 
 ## Critérios de revisão
 
-Cada capítulo novo precisa de uma ação própria, diálogo que distinga os personagens e uma mudança perceptível para o seguinte. O tamanho das atrações deve ter causa e custo narrativos, sem virar catálogo. Conferir os ganchos 78→79, 89→90 e 129→130; conferir numeração, marcadores, original combinado, Atlas e biblioteca antes do PR. Os arcos 1–25 permanecem intocados.
+Cada capítulo novo precisa de uma ação própria, diálogo que distinga os personagens e uma mudança perceptível para o seguinte. O tamanho das atrações deve ter causa e custo narrativos, sem virar catálogo. Conferir os ganchos 78→79 e 89→90; conferir numeração, marcadores, original combinado, Atlas e biblioteca antes do PR. Os arcos 1–25 permanecem intocados.
