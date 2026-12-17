@@ -199247,6 +199247,16 @@ Um piloto da PPDC abriu o painel da maquete. Crianças esperavam ver uma arma; e
 
 Do outro lado, Optimus Prime acompanhava visitantes entre veículos Autobots, todos em posições e modos autorizados para a exposição. Uma menina quis saber se podia tocar na roda de um deles. O Autobot perguntou antes ao responsável pelo espaço, que conferiu se a área estava desligada e liberou uma aproximação. Ela encostou a mão no metal e disse que esperava que fosse mais quente. Optimus respondeu que uma máquina também podia preferir a sombra num dia de festa.
 
+### A sombra atravessa o bairro
+
+A posição do Jaeger inerte tinha sido calculada para não fechar a rua. Ninguém calculara como sua sombra cairia sobre a praça quando o sol mudasse. Por alguns minutos, o banco azul ficou escuro no horário em que famílias costumavam sentar ali. Uma soldada residente observou que aquilo seria ótimo numa tarde quente e péssimo para a pequena horta que os colegas mantinham perto do banco. Mako foi ouvir antes que alguém propusesse mover a máquina por uma questão de fotografia.
+
+Optimus e um técnico da PPDC caminharam com ela até a horta. A sombra se deslocaria em menos de uma hora; naquele dia não prejudicaria as plantas. O técnico marcou o período para as próximas visitas. Wade anunciou que o Jaeger ganhara o prêmio de “maior guarda-sol com instruções de manutenção”. A soldada respondeu que a horta ainda tinha prioridade sobre troféus. Ele desenhou uma pequena planta ao lado da categoria e deixou a placa longe da terra.
+
+O Slayer acompanhou a conversa e disse a Mako que, no mundo da PPDC, lembrava de ver máquinas enormes alterarem a percepção de bairros inteiros. Ali, o pátio fora preparado para a festa, mas continuava cercado por casas de soldados. Mako respondeu que o tamanho de um Jaeger sempre alcançava pessoas que não estavam no cockpit. Era uma das razões para deixar a exposição imóvel. Rias ouviu e perguntou se o DEUS IRAE, quando apareceu diante da PPDC, fizera a mesma sombra. O Slayer disse que a máquina modificada projetara uma sombra maior e respostas muito menos simples. Não era a hora de contar aquela história inteira entre visitantes; prometeu voltar ao assunto quando pudessem falar também de onde viera o Atlan original.
+
+A menina que antes se assustara com o Jaeger chegou com o pai. Viu a sombra sobre o banco e perguntou se a máquina estava andando. A soldada mostrou as marcas no chão: o sol se movia, o Jaeger não. A menina repetiu o teste alguns minutos depois e ficou satisfeita. A exposição lhe dera um modo de perceber uma coisa gigante sem precisar que ela se mexesse para impressioná-la.
+
 ### A vitrine de armaduras
 
 Perto da Praetor antiga havia uma peça de um Jaeger que Mako escolhera pessoalmente: um painel externo deformado durante uma operação em Hong Kong. A placa não dizia que a máquina vencera sozinha. Descrevia como pilotos, equipe de reparo e moradores de uma área costeira ajudaram a abrir espaço para o retorno. Um visitante perguntou por que expor um objeto quebrado num festival. Mako respondeu que as máquinas novas chegavam acompanhadas de desenhos brilhantes; as usadas mostravam o trabalho que continuava depois da primeira fotografia.
@@ -199285,6 +199295,16 @@ O pátio tinha um ponto de observação alto, de onde os visitantes podiam enqua
 
 Jin-Woo passou com sombras transportando peças cenográficas. Uma delas parou no ponto de fotografia e ergueu uma caixa como se quisesse aparecer. Wade declarou que a sombra exigia crédito. Jin-Woo disse que ela aguardava autorização para cruzar a fila. Rias percebeu que toda figura grandiosa do pátio tinha, naquele momento, um problema comum: espaço, paciência e uma foto que não saía como se imaginara.
 
+### O caminhão que queria um crachá de gigante
+
+A equipe da PPDC precisava levar um painel de demonstração do depósito ao pátio. O reboque oficial estava ocupado em outra entrega. A soldada da BRAVO ofereceu seu veículo de porta colorida; a peça cabia na carroceria com proteção adequada. Dante apareceu com o vermelho e o suporte de carga aprovado. A mecânica da CHARLIE mediu a peça e disse que o vermelho poderia carregar apenas as partes menores. Dante aceitou a tarefa menos vistosa porque ajudaria a montar o painel completo.
+
+Deadpool escreveu “competição de transporte de braço de gigante” num cartão. O técnico da PPDC corrigiu que a peça não era um braço. Wade trocou por “competição de peça que parece braço de longe”. Mako pediu que deixasse os motoristas trabalhar. Ele guardou o cartão e foi segurar uma das caixas menores. Sirzechs, presente no pátio, perguntou se aquela era a disputa de carros que Rias comentara. Ela respondeu que, naquele momento, os veículos estavam fazendo o que justificara a compra dos quarteirões: transportar coisas para que outras pessoas pudessem se encontrar.
+
+No trajeto, uma roda do carrinho de apoio emperrou. A soldada da BRAVO preferiu parar a avançar com o painel mal apoiado. Dante, que seguia atrás, desceu e ofereceu uma ferramenta. O técnico da PPDC tinha a peça certa; precisava de alguém para erguer a lateral do carrinho enquanto a trocava. O Slayer e Dante ajudaram. Optimus observou, grande demais para entrar naquela passagem estreita sem atrapalhar. Quando o carrinho voltou a andar, Wade declarou que Optimus tinha vencido a categoria “melhor decisão de não ajudar com as próprias mãos”. O Autobot respondeu que às vezes observar era a melhor ajuda que podia oferecer.
+
+A peça chegou ao pátio sem uma volta de circuito ou foto triunfal. Mako conferiu as conexões antes de abrir a demonstração. A soldada da BRAVO voltou a transportar suprimentos; Dante levou o suporte vermelho para a oficina, onde queria ajustar uma borda que o técnico tocara ao descarregar. Os visitantes que esperavam viram parte do trabalho. Quando a maquete acendeu, alguns sabiam que a luz dependia também de um carrinho consertado no meio da rua.
+
 ### Um ruído diferente
 
 Quando a maquete voltou a acender, Mako pediu que o técnico responsável explicasse a correção no microfone. Ele hesitou; preferia trabalhar atrás da bancada. Ela não o forçou a fazer um discurso. Ficou ao lado enquanto ele mostrava o conector substituído e dizia duas frases sobre a inspeção. A criança que tinha o tio na equipe reconheceu a voz e acenou da arquibancada. O técnico respondeu antes de voltar ao painel. A exposição continuou, agora com uma pessoa a mais que o público sabia nomear.
@@ -199302,6 +199322,10 @@ No encerramento da visita, Mako abriu a parte de trás do painel interativo. Hav
 Perto do fim da visita, uma fonte de luz na maquete falhou. Alguns visitantes olharam para o Jaeger, esperando que o gigante acordasse. Mako abriu o painel e encontrou um conector frouxo no sistema de demonstração. O responsável pela exposição o substituiu. O Jaeger real permaneceu desligado e seguro. O ruído que todos tinham ouvido vinha de um ventilador de palco, não de uma arma. O Slayer pediu que a placa fosse atualizada: “demonstração interrompida por manutenção”, sem transformar uma falha simples em ataque imaginário.
 
 Rias saiu do pátio com a impressão de ter visto menos poder do que esperava e mais pessoas. Achou isso melhor. A Baluarte podia expor titãs e naves; escolhera também dar microfone a quem conhecia parafusos, horários e a vida depois da batalha.
+
+Arthur encontrou Mako na saída do pátio e perguntou como os dois pilotos decidiam qual movimento fazer quando viam coisas diferentes. Ela apontou para a simulação: primeiro precisavam dizer o que percebiam; depois escolhiam uma resposta que ambos pudessem sustentar. Arthur observou que a Arena de Ensaios faria demonstrações de magia e habilidade mais tarde, muitas delas individuais. Mako sugeriu que pedisse aos participantes para mostrar também o que faziam quando um colega precisava interromper o exercício. Uma pausa podia revelar mais controle que o golpe mais brilhante.
+
+Rias levou a ideia a Sona. A arena já tinha proteção e equipe própria; não precisavam transformar a sugestão em ordem da PPDC. Bastava perguntar aos participantes se queriam demonstrar uma habilidade em dupla. Slayer ouviu e disse que aceitaria participar de uma rodada se ela tivesse propósito além de provar força. Arthur sorriu: encontraria um desafio pequeno o bastante para que ninguém precisasse destruir o cenário e difícil o bastante para exigir conversa. Wade pediu que o nomeasse “duelo de quem sabe parar”. Mako respondeu que, dessa vez, o título não era ruim. O técnico da maquete, que fechava o painel atrás deles, pediu para assistir. Tinha passado o dia mostrando como duas pessoas dividiam o trabalho; queria ver se os combatentes também sabiam fazê-lo diante de uma plateia.
 
 <!-- fim do capítulo 83 -->
 
