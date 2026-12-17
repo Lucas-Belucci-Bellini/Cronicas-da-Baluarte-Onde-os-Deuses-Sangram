@@ -208651,6 +208651,42 @@ Na volta, cruzaram com o caminhão de pão outra vez. O motorista fez a curva se
 
 Ao entrarem na casa dos Hyoudou, Issei tirou da mochila o formulário que esquecera de entregar. A mãe dele pediu que preenchesse antes do almoço. Rias abriu o caderno de seu próprio clube. Lá fora, o distrito continuava vivo sem música sobre as casas. A Baluarte permanecia perto o bastante para ouvir uma reclamação; a família continuava do lado de fora do perímetro, livre para fazer uma.
 
+### As duas versões da mesma rua
+
+À tarde, uma senhora parou diante da antiga casa no Setor 4. Trazia um pacote de sementes e procurava a soldado que vivia ali. Rias reconheceu a mulher do registro de realocação que Jin-Woo lhe mostrara, embora nunca a tivesse encontrado pessoalmente. A senhora explicava à sentinela que morara naquela rua antes de se mudar para perto da filha. Lembrava de ter conhecido a nova ocupante durante a entrega das chaves. O registro dizia que elas só haviam se encontrado meses depois, numa loja de jardinagem. A lembrança da entrega fora construída para preencher o intervalo.
+
+A sentinela chamou a moradora. Ela veio de uniforme, ainda segurando um pano de limpeza, e recebeu as sementes como um presente inesperado. A senhora perguntou se o sol continuava batendo no quintal depois das três. A soldado respondeu que sim e mostrou a pequena horta atrás da casa. Nenhuma das duas parecia desconfortável. Rias, parada do outro lado da rua, percebeu que a falsidade não estava no afeto que surgira depois. Estava no pedaço do passado que a senhora usava para explicar por que se sentia à vontade para voltar.
+
+Issei se aproximou com o formulário escolar finalmente entregue. Quis perguntar à visitante se sentia falta da casa. Rias pediu que esperasse. Não porque a pergunta fosse proibida, mas porque já sabiam que a resposta viria de uma memória alterada. A senhora se despediu sem notar os dois. A moradora guardou as sementes e voltou à horta. Só então Issei perguntou o que fariam com aquela informação.
+
+**Rias:**
+
+— Não vou abordar uma pessoa na calçada para dizer que sua vida está errada. Mas também não vou fingir que aquilo foi só uma mudança de endereço.
+
+Foram à sala de atendimento dos residentes. Jin-Woo estava ali com Price e a representante do Setor 4, discutindo o registro de uma reparação na casa. Rias contou o encontro. Não pediu que a soldado fosse afastada nem que a senhora fosse submetida a outra intervenção. Queria saber quantos antigos moradores tinham voltado aos quarteirões e se a Baluarte distinguia o que acontecera de verdade da versão plantada nas lembranças.
+
+Jin-Woo abriu duas listas. A primeira continha os endereços reais de quem se mudara e os documentos da transferência. A segunda, restrita, descrevia as lembranças modificadas. Não eram a mesma coisa, confirmou. Alguns antigos moradores lembravam de uma mudança comum; outros recordavam conversas que nunca ocorreram. Ele tinha alterado também a percepção de vizinhos civis, inclusive dos pais de Issei, para que a substituição de tantas famílias não parecesse repentina. Issei se irritou ao ouvir o nome dos próprios pais numa lista. Seu pai continuava capaz de decidir o que fazer hoje, mas uma pergunta simples sobre ontem podia receber uma história escrita por outra pessoa.
+
+**Issei:**
+
+— Se eu perguntar ao meu pai quando conheceu o soldado da esquina, ele vai me responder com a sua voz?
+
+**Jin-Woo:**
+
+— Vai responder com a voz dele. A lembrança, porém, não nasceu de uma experiência dele. Eu sei a diferença.
+
+Price não tentou encerrar a conversa dizendo que o bairro estava mais seguro. Perguntou a Jin-Woo quem autorizara cada alteração e onde estavam os limites de acesso aos registros. A resposta não coube numa frase. Houve uma decisão do grupo que conduzia a expansão; faltara, entretanto, uma forma de responsabilizar os autores diante de quem recebera uma memória nova sem poder aceitar ou recusar. O Slayer chegou antes de terminarem e ouviu esse trecho de pé, sem interromper Rias.
+
+Ela esperava que ele protegesse a decisão por ter assinado a compra das casas. Em vez disso, ele separou a assinatura dos imóveis da intervenção nas pessoas. Repetiu que não autorizaria novas alterações. Pediu um relatório das consequências conhecidas e um canal para que qualquer antigo morador pudesse reclamar de mudança, contrato ou promessa descumprida sem que sua lembrança fosse novamente manipulada para facilitar a resposta. A representante perguntou como alguém reclamaria daquilo que não sabia ter acontecido. Ninguém na sala tinha uma resposta pronta. Registraram a pergunta como problema central, não como detalhe a esconder sob a palavra *acompanhamento*.
+
+Quando saíram, a soldado do Setor 4 regava as sementes recebidas. Ela viu Rias e levantou a mão. Rias respondeu ao cumprimento. Não transformaria aquela mulher numa intrusa da própria casa: ela morava ali, trabalhava ali e não tinha criado a lembrança falsa da visitante. Também não usaria a gentileza entre as duas como prova de que nada havia sido retirado de ninguém. Levou as duas verdades consigo até a casa dos Hyoudou, onde os pais de Issei discutiam o jantar sem saber por que o filho os observava com tanto cuidado.
+
+Ele começou a perguntar ao pai sobre o soldado da esquina e parou no meio da frase. O homem pensou que ele esquecera o nome do vizinho. Issei respondeu que queria saber se o pai gostava de morar naquela rua agora. A resposta veio sem hesitação: gostava de poder caminhar até a padaria, reclamava do trânsito na hora da escola e ainda não entendia por que a Baluarte precisava de tantos carros. Era uma opinião sobre o presente, não uma recordação do passado. Issei conseguiu ouvi-la sem tentar corrigir o que o pai não sabia.
+
+Rias voltou ao calendário. As aulas acabariam em poucos dias, e nenhuma lição escolar diria o que fazer com aquela diferença entre um contrato real e uma história lembrada. Escreveu ao lado do horário do clube: *conversar de novo com Jin-Woo; não deixar a questão sumir quando a Infinity partir*. A festa terminara, mas suas decisões continuavam presentes na rua, no quintal e na memória de quem pensava que o bairro sempre fora daquele jeito.
+
+Antes de dormir, ela releu o bilhete. Acrescentou o nome da representante dos soldados residentes. Queria ouvir quem mantinha aquelas casas como lar, não apenas quem decidira comprá-las. Depois escreveu o da senhora das sementes sem registrar seu endereço. Não a procuraria para extrair uma resposta naquela semana. Guardaria a possibilidade de ouvi-la se a própria mulher voltasse com uma dúvida. Era pouco diante do tamanho da intervenção, mas impedia que o silêncio de uma pessoa fosse tomado como concordância.
+
 <!-- fim do capítulo 134 -->
 
 
@@ -208722,6 +208758,24 @@ Slayer não respondeu com uma frase sobre sacrifício. Perguntou qual dos turnos
 
 Ao entardecer, Sona publicou o quadro de pendências. Não continha nomes de pessoas que haviam pedido ajuda médica, detalhes da vida dos soldados nem valores que os comerciantes não autorizassem divulgar. Mostrava o tipo de problema, o responsável pelo próximo passo e a data em que haveria resposta. A motorista encontrou sua linha, agora com o canal de avisos futuros. O padeiro encontrou a própria análise marcada como proposta em avaliação. O turno dos residentes aparecia como revisão aberta.
 
+### A conta anterior à festa
+
+Uma última pasta chegou depois de o quadro ser publicado. Reunia os custos da mudança das famílias que tinham vivido nos vinte e sete quarteirões. A tesouraria da Baluarte pagara transporte, diferença de aluguel por um período definido e reparos em duas casas de destino. O valor estava numa conta separada porque a mudança antecedera o Evento Histórico. Sona perguntou por que Price a trouxera naquele dia.
+
+— Porque a festa fez todo mundo perguntar quem morava aqui antes — respondeu ele. — Se separarmos demais as contas, parece que a rua começou quando Wade acendeu a primeira churrasqueira.
+
+Rias pediu para ler o resumo sem nomes. Havia despesas pagas e compromissos futuros. Uma família ainda esperava a instalação de uma rampa no novo endereço. A obra prometida fora adiada por causa de uma peça de reposição. A família não precisava saber que havia uma festa em Kuoh para cobrar o que lhe fora prometido. Slayer ligou ao responsável pela obra. Pediu a data real de entrega, o motivo do atraso e um contato direto para a família, sem obrigá-la a atravessar uma cadeia de oficiais.
+
+Sona marcou a resposta como pendente até que alguém confirmasse com a própria família. Issei perguntou se os antigos moradores sabiam por que tinham sido realocados. Jin-Woo demorou a responder. Alguns lembravam os motivos verdadeiros da venda; outros tinham uma versão suavizada da transição. Todos possuíam contratos reais. Nenhum contrato, porém, dizia que receberiam uma lembrança nova. A reparação financeira e a questão da memória não podiam ser somadas numa coluna para produzir um saldo positivo.
+
+**Slayer:**
+
+— A rampa se resolve com obra. As lembranças exigem outra decisão. Não usem uma para dizer que pagamos a outra.
+
+Wade deixou o lápis sobre a mesa. Pediu para ver as datas da rampa e encontrou um intervalo em que a oficina da Baluarte tivera material disponível. Price perguntou se isso significava que a equipe falhara. Ainda não sabiam; a peça podia não servir. Chamaram a técnica responsável, que comparou as especificações e confirmou que a peça do estoque era diferente. Wade, contrariado por não ter resolvido o caso com uma descoberta dramática, ajudou a procurar o fornecedor certo. A família recebeu uma nova previsão naquela noite, acompanhada da explicação do atraso.
+
+Sona recusou acrescentar a pasta inteira ao quadro público. Não exporia endereços e acordos de pessoas que já tinham perdido o controle sobre parte da própria história. Acrescentou uma linha sobre compromissos de realocação, com responsável e data de revisão. Rias pediu uma cópia restrita para acompanhar a cobrança depois que a Infinity partisse. O Slayer concordou com acesso aos marcos e às respostas, sem lhe entregar dados pessoais de cada família. Ela aceitou: precisava poder cobrar a Baluarte, não possuir a vida dos antigos moradores numa pasta.
+
 O Slayer leu cada linha antes de assinar. Wade perguntou se também precisava assinar o caso do pão. Price disse que bastava entregar à contabilidade o comprovante que trouxera. Ele o fez sem montar um espetáculo ao redor do gesto. Na saída, a motorista perguntou quando a Baluarte faria outra festa. Slayer olhou para os recibos ainda sobre a mesa.
 
 Antes de receber resposta, ela mostrou uma fotografia do desvio feita da cabine. Um cone escondia a metade inferior da seta; mesmo alguém que conhecesse Kuoh poderia ter escolhido o portão errado. Price pediu licença para anexar a imagem ao relatório, ocultando a placa do caminhão. A motorista concordou e apontou mais um detalhe: à noite, a seta refletia a luz dos faróis em direção oposta. A equipe que instalara o aviso só o testara a pé, de dia. Sona alterou o procedimento para que futuras rotas fossem conferidas do ponto de vista de quem as usaria. Não prometeu que não errariam nunca mais. Prometeu que aquela fotografia estaria na revisão seguinte.
@@ -208731,6 +208785,42 @@ Issei quis saber se deveria procurar outras pessoas que tinham dirigido no festi
 — Não enquanto esta conta estiver aberta.
 
 Ela respondeu que a pergunta fora uma provocação. Ele disse que a resposta também tinha sido, mas manteria o prazo do mesmo jeito. Rias ouviu os dois e percebeu que a capacidade da Baluarte de reunir mundos tinha deixado uma obrigação bem terrestre: atender o telefone na data prometida.
+
+### O prazo encontra a rua
+
+Na manhã seguinte, a motorista voltou. Trazia a resposta da empresa de mapas: a correção já aparecia no aplicativo dela, mas o desvio noturno ainda enviava caminhões grandes para a rua errada. Sona caminhou com ela até o cruzamento ao cair da tarde. Price acompanhou em silêncio. A motorista mostrou o ponto onde parava para enxergar a placa e desligou o motor; o reflexo dos faróis do veículo atrás tornava a seta quase invisível. No teste diurno, todos tinham dito que a posição era boa. Da cabine, à noite, não era.
+
+Um soldado sugeriu uma placa maior. A motorista pediu que não ocupassem mais a calçada. Preferia uma orientação no ponto anterior, onde ainda podia escolher a rota. Price marcou o lugar, mas havia uma banca comercial perto dali. Foram falar com a proprietária. Ela conhecia o problema: três motoristas já lhe haviam pedido informações no meio do atendimento. Concordou em ter uma indicação na parede externa se pudesse ler o texto antes e se a Baluarte arcasse com a retirada quando a rota deixasse de ser necessária. Sona registrou as condições. O lugar não se tornava propriedade da organização porque ajudava a resolver um erro dela.
+
+Issei viera para observar a revisão. Quando a motorista lhe entregou a folha de reclamação para comparar as versões, viu que ela tinha escrito uma frase nova: *não quero dirigir a mesma volta amanhã*. Entendeu que a cobrança nunca fora só pelo combustível. Ela fizera entregas durante a festa, suportara filas e gostara de algumas atrações; ainda precisava que uma decisão de dez segundos tomada numa mesa não lhe custasse outra manhã de trabalho.
+
+A placa nova foi instalada com a motorista e a comerciante presentes. Não houve cerimônia. Wade apareceu com duas setas de papelão e perguntou qual parecia mais emocionante. A motorista apontou a versão sem desenho. Ele fingiu uma derrota profunda e depois segurou a escada enquanto a técnica fixava o aviso. Price pediu que ficasse até o teste com um caminhão. Wade ficou. Viu o motorista seguinte reduzir no ponto certo e seguir sem entrar na rua residencial. Pela primeira vez, não tentou transformar o resultado em placar.
+
+Na volta, Sona levou à representante dos residentes a correção dos turnos. A soldada da MIKE recebera a manhã de descanso que escolhera; outras duas preferiram manter o pagamento de horas adicionais. Ninguém recebeu a mesma solução por padrão. A representante assinou depois de falar com as três, não antes. O padeiro ainda tinha um dia para responder à proposta, e a família da rampa aguardava a peça certa. O quadro não estava vazio. Estava mais confiável que na tarde em que fora pendurado.
+
+Rias encontrou o Slayer diante da linha de realocação. Ele não fingiu que uma data no quadro resolveria a alteração das memórias. Disse que manteria a revisão aberta mesmo depois da partida da nave. Ela perguntou quem o cobraria quando estivesse em outro mundo. Ele apontou para Price, para a representante do bairro e para a cópia que entregara a ela. Nenhum deles deveria depender da boa vontade de alguém ausente. Rias respondeu que voltaria ao assunto. O Slayer disse que contava com isso, sem transformar a promessa em aprovação do que Jin-Woo fizera.
+
+Sona ficou na sala depois que os outros saíram. Organizou as folhas por data e percebeu uma diferença que passara despercebida: o mesmo portão aparecia com dois nomes nos registros, um usado durante a montagem e outro depois da abertura ao público. A motorista recebera avisos sobre “Entrada Norte” enquanto o aplicativo mostrava “Acesso do Setor 1”. Nenhuma placa nova resolveria o problema se o próximo aviso por telefone repetisse a nomenclatura antiga. Ela chamou Shockwave e pediu uma lista única de nomes para os acessos civis. Não precisava que o sistema comandasse a cidade; precisava que a equipe inteira usasse a mesma palavra quando alguém perguntasse por onde passar.
+
+Rias a encontrou inclinada sobre os papéis e ofereceu ajuda. Sona entregou-lhe as mensagens enviadas a comerciantes externos. Algumas prometiam uma resposta “em breve”; outras davam uma data. Nenhuma explicava o que aconteceria se a pessoa responsável estivesse em missão quando a data chegasse. Fizeram uma segunda versão, curta, que indicava o contato local e a substituição. Rias percebeu que a escolha parecia pequena justamente porque quem a tomava tinha poder para partir. Para quem mantinha uma loja ao lado dos vinte e sete quarteirões, um número que ninguém atendesse seria a diferença entre conversar com a Baluarte e falar com uma parede.
+
+**Sona:**
+
+— Eu não queria que uma festa virasse uma prefeitura paralela.
+
+**Rias:**
+
+— Nem eu. Mas quem fechou a rua por dez dias tem de responder pelo que ficou aberto.
+
+Sona corrigiu uma expressão no quadro. Onde escrevera *concluído* para a motorista, mudou para *em verificação*. O pagamento da viagem extra estava resolvido; a rota ainda não. Quando o padeiro entregou a resposta no fim do prazo, aceitou a compensação dos ingredientes que não conseguira usar e recusou a oferta de exclusividade para a banca futura. Queria vender a quem entrasse na loja, fosse soldado ou estudante, sem transformar o acordo em contrato de fidelidade. A cozinheira da Baluarte levou a resposta ao setor de compras. Disse que continuaria adquirindo pão dele quando fosse bom para ambos e sem usar o reembolso como moeda de negociação.
+
+Ao fechar a porta, Sona percebeu que a mesa de contas tinha alterado o modo de falar da festa. Naquela manhã, chamavam qualquer reclamação de rescaldo do evento. Agora havia uma rampa prometida antes, uma placa instalada durante e um fornecedor que talvez trabalhasse com o bairro depois. As datas importavam porque cada obrigação nascera de uma decisão diferente. Ela guardou os documentos em pastas separadas e deixou no quadro público apenas a pergunta que unia todos: quem responderia quando a pessoa voltasse para cobrar?
+
+Wade voltou para devolver a prancheta. Encontrou Sona sozinha e perguntou se a divisão das pastas significava que alguém finalmente sabia quanto custara o Evento Histórico. Ela disse que podia somar combustível, reparos, turnos e contratos. O número não responderia quanto custara a um pai perder uma tarde com a filha ou quanto valera para uma soldada revê-la na praça. Wade alegou que, se ela começasse a medir sentimentos, nunca terminariam. Sona concordou. Por isso não os incluía como crédito para reduzir dívidas que a Baluarte podia pagar.
+
+Ele ficou mais um momento, olhando a linha da rampa. Perguntou se a família sabia que uma pessoa desconhecida havia descoberto a peça errada. Sona respondeu que receberia apenas a informação necessária para acompanhar a obra. Wade pareceu desapontado; gostava de uma conclusão em que alguém entrava pela porta para agradecer. Acabou aceitando que o melhor final para aquela tarefa seria uma rampa instalada e uma família capaz de usá-la sem conhecer o nome de ninguém da festa.
+
+Ao sair, ele encontrou o padeiro no portão. Recebeu uma sacola com o pão que comprara na semana anterior, agora entregue no horário certo. Perguntou se a conta entre os dois estava encerrada. O homem disse que sim, aquela conta. A próxima compra começaria do zero. Wade levou o pão à cozinha e anotou o valor numa folha nova, desta vez sem desenho de troféu. Sona viu pela janela e, pela primeira vez naquele dia, fechou uma pasta sem achar que alguém teria de reabri-la amanhã.
 
 <!-- fim do capítulo 135 -->
 
@@ -208792,6 +208882,36 @@ Rias perguntou se os residentes tinham algum lugar para discutir problemas sem a
 Rias reparou que ele falara isso diante dos soldados, não só para tranquilizá-la. A proximidade entre as duas ruas criava cooperação e incômodo; não criava autoridade da Baluarte sobre a família Hyoudou. Issei disse que o carimbo talvez ajudasse a justificar a bagunça do quarto. O Slayer respondeu que não assinaria tal documento sob nenhuma circunstância. A representante dos residentes riu antes de seguir para a própria casa.
 
 Ao fim da tarde, a família hospedada em Kuoh voltou ao balcão para agradecer pelo endereço. Não pedira um quarto militar; precisava de um lugar para dormir. O atendente mostrou a placa corrigida. Do lado de fora, a Infinity era apenas um ponto escondido acima das nuvens, e as casas tinham luz acesa nas janelas. Rias guardou o mapa. Agora conseguia atravessá-lo sem confundir cada porta com uma passagem para outra história.
+
+### Uma casa que não era uma escala
+
+A caminhada teria terminado ali se a representante não tivesse recebido uma mensagem do Setor 7. Um soldado da ECHO voltara da Infinity com a ordem de assumir serviço em Kuoh. Sua antiga casa no distrito estava ocupada por uma colega que recebera a chave durante sua ausência. A lista de turnos o tratava como residente desde antes da missão; a lista de moradia, não. Ele esperava no corredor com duas malas e uma caixa de livros, recusando a sugestão de dormir num posto técnico. Não precisava de abrigo improvisado por uma noite. Precisava saber onde viveria no dia seguinte.
+
+O Slayer chegou com Rias e Issei. A colega saiu da casa ao ouvir o movimento e explicou que ninguém lhe dissera que o antigo ocupante voltaria. Tinha pintado uma parede, instalado uma estante e enviado o endereço à família. O soldado olhou pela janela e reconheceu o próprio banco, que deixara no depósito antes de partir. Não pediu que ela saísse. Pediu que alguém admitisse que as duas pessoas haviam recebido a mesma casa em documentos diferentes.
+
+Price abriu os registros. A missão do soldado fora prorrogada duas vezes; em cada prorrogação, o sistema retirara uma marca provisória da residência. Quando a colega foi designada, a casa aparecia disponível. Nenhum responsável conversara com o homem sobre a mudança. O erro tinha a forma de um campo vazio, mas tinha caixas na calçada e uma família que esperava visitar a soldado na semana seguinte.
+
+**Slayer:**
+
+— Não vou decidir por vocês dois que uma pessoa se muda hoje para consertar um registro nosso. Quero as opções de verdade.
+
+A representante encontrou uma casa vaga no mesmo setor, menor, com acesso à lavanderia que o soldado usava antes. Outra ficava no Setor 5, perto da oficina onde ele trabalharia. Ele pediu para visitar as duas, não para receber a que estivesse mais fácil de entregar. A colega ofereceu devolver o banco; ele respondeu que era da sala comum, não dele. Rias percebeu que ambos tentavam ser razoáveis enquanto a organização tinha produzido o problema. Pediu a Price que registrasse a decisão deles depois, sem chamar de favor a possibilidade de escolher.
+
+Issei carregou a caixa de livros até a sala comum. Perguntou se o soldado sentia falta da Infinity. Ele disse que sim, sobretudo dos amigos no corredor onde morara durante a missão. Também queria voltar a uma rua onde pudesse abrir a janela sem ver metal dos dois lados. Nenhuma das duas respostas anulava a outra. Passara anos defendendo que as equipes tinham casas mesmo quando a nave parecia apenas máquina de guerra; agora precisava que o comando lembrasse que uma casa em terra também não era número de vaga.
+
+Ao anoitecer, o soldado escolheu a residência perto da oficina. A colega ajudou a levar as malas e lhe mostrou a parede que pintara na outra casa. Ele disse que a cor ficara melhor do que quando a deixara. Price corrigiu os dois registros diante deles e ofereceu ajuda para instalar a estante no endereço novo. O soldado aceitou apenas para a peça mais pesada. Não queria que uma escolta de mudança invadisse o primeiro jantar em casa. O Slayer assinou a correção e pediu uma revisão de outras designações prorrogadas. Pela primeira vez na tarde, a representante fechou o mapa sem dizer que todo setor estava resolvido.
+
+### Quando os moradores fecharam a porta
+
+Na reunião daquela noite, a representante pediu que o Slayer e Price explicassem o erro e depois aguardassem do lado de fora. Não era uma expulsão; era o horário reservado para que os residentes discutissem propostas sem responder ao comandante sentado na sala. Wade quis ficar como “morador honorário”. A representante perguntou qual casa tinha seu nome no registro. Ele mostrou a chave do depósito de cones. Foi convidado a deixar a chave sobre a mesa de manutenção e sair com os outros.
+
+Rias e Issei esperaram na praça. Ouviram vozes, mas não palavras. Havia divergência. Alguns residentes achavam que uma casa livre devia ser mantida para quem voltasse de missão sem aviso. Outros diziam que isso deixaria uma porta vazia enquanto colegas precisavam morar perto do trabalho. A solução proposta não foi reservar cada imóvel indefinidamente. Foi tornar obrigatória uma conversa antes de retirar de uma pessoa o vínculo com a residência, com prazo para resposta e registro de onde ela preferiria morar ao voltar. Um soldado da ALFA perguntou o que ocorreria quando alguém não pudesse responder durante uma operação. A sala decidiu que o caso ficaria pendente para a representante e o comando, sem desaparecer do sistema por silêncio automático.
+
+Quando chamaram Price de volta, entregaram o texto a ele. Slayer entrou apenas depois. Leu a proposta, perguntou quem assumiria o custo de uma mudança causada por erro de registro e recebeu a resposta que esperavam dele: a Baluarte. Não corrigiu a redação para soar mais militar. Pediu que a regra fosse testada com as três designações prorrogadas que Price encontrara e que o resultado voltasse à assembleia antes da publicação final. A representante aceitou. Não queria uma ordem bonita que funcionasse só no caso de quem estivera presente para reclamar.
+
+Issei, do lado de fora, viu o soldado da ECHO sair com um pequeno vaso na mão. A colega o presenteara com uma muda da planta que crescera junto à janela que ambos, em tempos diferentes, chamaram de sua. Ele disse que ainda não sabia onde a colocaria. A representante apontou a varanda da casa nova; tinha sol parecido. Não era um gesto capaz de apagar o erro da Baluarte. Era uma forma de duas pessoas continuarem vizinhas sem fingir que não tinham sido colocadas em conflito.
+
+Rias comentou que a Infinity partiria algum dia e que muitos registros mudariam de novo. O Slayer não disse quando. Olhou para as janelas do setor, algumas acesas, outras escuras porque seus moradores trabalhavam à noite. Uma base podia transferir equipes com uma ordem. Uma vizinhança precisava saber quem recolheria o correio, regaria a planta e responderia ao chamado da porta depois que a nave sumisse do céu. Ele prometeu levar a regra para o planejamento da próxima missão. A representante respondeu que promessas sobre o futuro eram úteis apenas se alguém naquela sala pudesse cobrá-las. Price guardou a ata com o nome da responsável local na primeira página.
 
 <!-- fim do capítulo 136 -->
 
