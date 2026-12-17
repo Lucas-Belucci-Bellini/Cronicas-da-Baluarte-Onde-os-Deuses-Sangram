@@ -50442,592 +50442,139 @@ A praça inteira riu. Não era uma conclusão limpa. A cozinha perdera horas de 
 
 <!-- fim do capítulo 76 -->
 
-## Capítulo 77 — O dia em que tudo quase atrasou
+## Capítulo 77 — O carro que não entrou
 
-### Pane na oficina
+### Um nome no lugar errado
 
-No sétimo dia, uma falha elétrica desligou parte da oficina e apagou os semáforos da pista. Ninguém se feriu; a equipe interrompeu as demonstrações e isolou a área. O evento continuou nas churrasqueiras e no palco.
+No sétimo dia, a responsável pela pista encontrou um veículo inscrito para uma bateria que ninguém reconhecia. O registro dizia “Campeão do Silêncio Ofensivo” e indicava uma volta de demonstração antes do almoço. Não havia dono, número de box nem máquina esperando no portão. Havia apenas a fotografia torta do veículo cristalino da Terra Oca, que voltara ao próprio mundo na noite anterior.
 
-Deadpool pegou um megafone.
-
-**Deadpool:**
-
-— Atenção, a pista está temporariamente fechada. Não tentem correr na rua. A rua continua sendo uma rua.
-
-**Price:**
-
-— Boa mensagem. Sem improvisar mais.
-
-### Trabalho em equipe
-
-Shockwave encontrou o circuito defeituoso. A mecânica da CHARLIE isolou a alimentação. O Slayer ajudou a retirar visitantes da oficina, enquanto Rias e Sona atualizaram o quadro de avisos.
-
-**Issei:**
-
-— Posso ajudar?
-
-**Slayer:**
-
-— Leva água para a equipe e não entra na área isolada.
-
-**Issei:**
-
-— Certo.
-
-Ele cumpriu a tarefa, voltou com as garrafas e perguntou se alguém precisava de mais. O Slayer agradeceu sem transformar aquilo em treinamento.
-
-### Uma pausa necessária
-
-A pista não reabriu naquele dia. Deadpool reclamou por alguns minutos, depois ajudou a levar comida para os mecânicos. A Rias ficou com a equipe de manutenção até a energia voltar aos setores residenciais.
-
-**Slayer:**
-
-— A festa pode esperar.
-
-**Rias:**
-
-— As pessoas também podem esperar quando sabem o motivo.
-
-À noite, o palco tocou música acústica. A praça ficou menor, mais calma, e o evento continuou sem fingir que nada tinha acontecido.
-
-
-
-### Três atrações ao mesmo tempo
-
-O sétimo dia começou com o cronograma funcionando bem demais. Na praça, a equipe de cozinha preparava almoço; na oficina, os projetos eram apresentados; no palco, uma banda fazia passagem de som. Às duas da tarde, três atividades começaram ao mesmo tempo porque Deadpool tinha lido “14h” em três linhas diferentes e acreditado que aquilo era intencional.
-
-**Price:**
-
-— Você marcou tudo para o mesmo horário.
+A mecânica da CHARLIE chamou Shockwave. Deadpool apareceu antes dele, achou o nome excelente e perguntou se a inscrição contava como vitória antecipada. A responsável pela pista mostrou a tela: o problema não era um título absurdo, mas uma vaga real ocupada no controle de entrada. A bateria seguinte não abriria enquanto o sistema esperasse o carro inexistente.
 
 **Deadpool:**
 
-— Eu queria testar a capacidade logística.
-
-**Slayer:**
-
-— Teste encerrado.
-
-### A praça se reorganiza
-
-Em vez de cancelar o dia, Rias e Sona dividiram os grupos. A demonstração da oficina foi adiada vinte minutos; a banda tocou um set acústico no pátio lateral; a cozinha abriu uma segunda linha para distribuir refeições. Os moradores ajudaram a apontar os caminhos, e os visitantes acompanharam sem empurrões.
-
-Issei ficou com Kiba perto da entrada e orientou quem chegava. Quando uma senhora se confundiu com as placas, o Slayer veio pessoalmente acompanhá-la até o lugar onde os netos estavam.
-
-**Senhora:**
-
-— O senhor não precisava vir comigo.
-
-**Slayer:**
-
-— Eu estava indo para o mesmo lado.
-
-Ele não estava. A senhora percebeu, mas aceitou a companhia.
-
-### O relatório de Deadpool
-
-À noite, Deadpool apresentou sua análise do “teste logístico”. O documento tinha gráficos desenhados à mão e concluía que o bairro conseguia suportar várias atrações simultâneas, desde que não fossem marcadas na mesma hora.
-
-**Sona:**
-
-— Isso é só um cronograma.
-
-**Deadpool:**
-
-— Um cronograma com arco dramático.
-
-**Price:**
-
-— Amanhã você consulta a equipe antes de desenhar o arco.
-
-Deadpool aceitou. O Slayer pediu que a equipe de eventos revisasse o próximo dia. A festa ficou maior, mas a resposta da Baluarte também ficou melhor: menos gritos, mais conversa e responsabilidade compartilhada.
-
-
-
-
-### A praça sem horário
-
-No sétimo dia, três atrações começaram juntas. A banda testou o som enquanto a cozinha abria e a oficina conduzia uma visita. O cronograma mostrava cada atividade em linhas separadas; Deadpool olhou apenas para a hora e concluiu que eram simultâneas.
-
-Price interrompeu a confusão com o rádio. Sona reorganizou os grupos. A música passou para um pátio menor, a demonstração atrasou vinte minutos e a cozinha abriu uma segunda linha.
-
-**Deadpool:**
-
-— O plano falhou.
-
-**Slayer:**
-
-— O plano mudou.
-
-**Deadpool:**
-
-— Essa é uma forma mais bonita de dizer.
-
-**Price:**
-
-— É a forma correta.
-
-### Issei orienta os convidados
-
-Issei e Kiba ficaram na entrada indicando os caminhos. Uma senhora perdeu o grupo e parou perto da oficina. Issei chamou o Slayer pelo comunicador, e o comandante veio pessoalmente acompanhá-la até a praça.
-
-**Senhora:**
-
-— Não precisava vir.
-
-**Slayer:**
-
-— Eu estava indo para o mesmo lado.
-
-Issei olhou para o mapa. O comandante estava indo para o lado oposto. Mesmo assim, ele aceitou a explicação.
-
-### O pedido de desculpas
-
-Deadpool pediu desculpas a Sona por ignorar o cronograma. Disse que queria que ninguém tivesse um minuto vazio e tinha confundido “mais atrações” com “melhor evento”. Sona aceitou e pediu que ele ajudasse a divulgar a pausa da tarde.
-
-Ele fez o anúncio sem piada. O público descansou, os voluntários comeram e a praça voltou mais animada depois. O erro não acabou com o evento; mudou a maneira como a equipe organizava o próximo dia.
-
-
-
-
-### A rua fica cheia
-
-No sétimo dia, os visitantes se aglomeraram perto da pista. As entradas continuavam abertas, mas o fluxo ficou lento. Os semáforos de serviço seguraram a chegada de veículos e Price pediu que a banda reduzisse o volume enquanto Sona reorganizava a fila.
-
-Deadpool apareceu com um cone laranja na cabeça, alegando ser o “cone-chefe”. O Slayer tirou o cone e colocou-o no chão, onde devia ficar.
-
-**Deadpool:**
-
-— Eu estava sinalizando minha autoridade.
-
-**Slayer:**
-
-— Sinaliza com palavras.
-
-### A pista interrompida
-
-Uma luz de alerta acendeu num dos carros antes da largada. A equipe interrompeu a bateria, e a multidão soltou um “aaah” coletivo. A mecânica explicou o motivo no microfone; ninguém vaiou. Os pilotos esperaram enquanto a CHARLIE verificava o veículo.
-
-**Issei:**
-
-— A festa não ficou parada.
-
-**Slayer:**
-
-— Tem outras coisas acontecendo.
-
-A oficina colocou uma demonstração de tunagem no palco lateral. Os carros que estavam prontos fizeram uma volta mais tarde. O carro com alerta ficou no galpão até a inspeção terminar.
-
-### Deadpool organiza a fila
-
-Sona entregou a Deadpool um colete refletivo e um mapa. Ele direcionou os visitantes sem inventar atalhos e ainda ajudou uma família a encontrar a área de descanso. Ao final, devolveu o mapa sem uma piada escrita no verso.
-
-**Price:**
-
-— Está aprendendo.
-
-**Deadpool:**
-
-— Não conta para ninguém.
-
-A multidão dispersou por setores, e a pista reabriu quando a equipe técnica autorizou. A noite terminou mais tarde, mas dentro do horário combinado.
-
-
-
-
-### O semáforo enlouquece
-
-No sétimo dia, Deadpool conseguiu convencer Shockwave a sincronizar os semáforos com a música do palco. O problema foi que a banda mudou o ritmo no meio do teste. As luzes amarelas começaram a piscar em sequência, os painéis acenderam setas em três direções e o locutor automático anunciou “largada” quando os carros estavam nos boxes.
-
-A pista estava vazia. Mesmo assim, todos os pilotos correram para conferir seus veículos. O público levantou como se uma corrida surpresa fosse começar.
-
-**Price:**
-
-— Desliga o sistema.
+— Posso cancelar minha própria piada?
 
 **Shockwave:**
 
-— Executando.
-
-A iluminação apagou. Deadpool ainda segurava o microfone.
-
-**Deadpool:**
-
-— O sistema está apenas criando expectativa.
-
-**Slayer:**
-
-— O sistema está desligado.
-
-**Deadpool:**
-
-— Expectativa escura.
-
-### O plano B tem rodas
-
-A banda tocou sem sincronização e Shockwave reiniciou o controlador. Durante o intervalo, a mecânica da CHARLIE organizou uma demonstração de troca de pneu. Os pilotos entravam no box, a equipe fazia o serviço e saíam para uma volta curta. A ideia não estava no programa, mas ajudou a manter o público entretido enquanto a pista era verificada.
-
-Issei e Sairaorg foram convidados a ajudar na troca. Eles erraram a primeira posição do macaco e pararam antes de mexer no carro. A mecânica explicou o ponto correto. Na segunda tentativa, terminaram sem pressa.
-
-**Issei:**
-
-— A gente demorou mais que a equipe.
-
-**Mecânica:**
-
-— Vocês fizeram certo. O tempo vem depois.
-
-O Slayer ouviu e completou: “E só vale quando está todo mundo seguro.” Issei assentiu.
-
-### O susto do carro fantasma
-
-Quando a pista reabriu, um carro de demonstração autônomo ligou os faróis no estacionamento e começou a seguir as marcas do circuito. Não havia piloto dentro. O sensor havia recebido uma ordem de teste antiga. O veículo não alcançou a pista porque Shockwave fechou o portão automático.
-
-A plateia viu as luzes acenderem e começou a gritar que o carro fantasma ia correr. Deadpool narrou por cinco segundos, até o Slayer cortar o microfone e explicar que era uma falha de programação.
-
-**Slayer:**
-
-— Não é atração. É um erro.
-
-**Deadpool:**
-
-— Mas foi uma entrada dramática.
-
-**Slayer:**
-
-— E acabou.
-
-A mecânica desligou o veículo. O sistema foi revisado, e o carro ficou exposto com uma placa explicando o que ocorrera. As crianças o chamaram de “Fantasma Azul”.
-
-### A bateria volta
-
-À tarde, a pista reabriu com o semáforo manual. Os pilotos fizeram duas voltas. A arquibancada gritava os nomes das equipes; o Slayer permaneceu perto do box, mas deixou Shockwave controlar a largada.
+— Ainda não sabemos se foi a sua piada.
 
 **Price:**
 
-— Você está aprendendo a confiar no painel.
+— Sabemos que começou a circular ontem. Primeiro descobrimos como chegou aqui. Ninguém troca o quadro enquanto a pista estiver ativa.
+
+A pista foi pausada. Wade pegou o megafone e anunciou que os carros deveriam permanecer nos boxes, não migrar para a rua. Um soldado da BRAVO, que morava perto da oficina, já ajudava os visitantes a encontrar sombra. A cozinha continuava servindo, mas uma fila nova se formou diante da barreira: gente que queria ver o carro misterioso, mais atraída pelo nome que por qualquer máquina real.
+
+Rias chegou com Issei. Ele reconheceu a fotografia do veículo da Terra Oca e contou que ajudara a carregá-lo até o portal. A máquina não estava escondida em Kuoh. Shockwave confirmou o retorno registrado pelo pesquisador. Alguém ou alguma coisa transformara o placar informal de Wade numa inscrição da pista depois da partida.
+
+### O papelão presta depoimento
+
+Wade trouxe o papelão da praça para provar que escrevera apenas “retorno pontual”. O nome “Campeão do Silêncio Ofensivo” aparecia mais acima, na lista de categorias inventadas. Tony comparou a fotografia projetada com o arquivo do painel de orientação usado no dia anterior. O quadro da pista e a tela pública tinham recebido a mesma cópia de uma lista. Uma interface de festa tratara o título como nome de veículo.
+
+**Tony:**
+
+— Construímos um portal que leva gente entre mundos e deixamos duas telas discutirem o significado de uma piada.
+
+**Shockwave:**
+
+— Não discutiram. Uma importou texto de outra sem saber que era texto informal.
+
+**Deadpool:**
+
+— Eu voto na versão em que as telas discutiram. Tem mais personalidade.
+
+O Slayer pediu que os três falassem com a responsável pela pista, não com a multidão. Precisava saber o que aquela vaga alterara além do horário. Ela mostrou a linha reservada no portão e uma segunda linha: o circuito de luzes esperava o veículo fantasma para liberar o próximo. Nenhum carro entrara indevidamente. A falha havia parado a operação como deveria, mas não permitia que prosseguisse.
+
+A mecânica da CHARLIE perguntou se poderiam apagar a inscrição. Shockwave respondeu que sim, depois de preservar o registro do erro. Sem isso, no dia seguinte alguém veria uma bateria atrasada e acreditaria que fora culpa do piloto seguinte. O Slayer concordou. A equipe tinha o direito de saber por que esperara e de impedir a repetição. Wade ofereceu-se para escrever uma explicação legível. Price aceitou, desde que o primeiro rascunho não tivesse categorias de pontos.
+
+Rias ficou com Issei para orientar quem esperava. Alguns insistiam que “carro fantasma” era atração surpresa. Ela disse a verdade: um nome incorreto bloqueou a pista, e o veículo da fotografia já tinha voltado para casa. Uma criança quis saber se podia chamá-lo de fantasma mesmo assim. Issei respondeu que apelidos eram livres; horários de largada, não.
+
+### A notícia corre mais depressa que o carro
+
+A fotografia do “Campeão do Silêncio Ofensivo” reapareceu no telefone de Rias com uma legenda nova: “veículo desaparece antes da largada”. Alguém a compartilhara desde a Terra Oca, onde o pesquisador dono da máquina perguntava se ela havia sido devolvida por inteiro. Shockwave confirmou a chegada no pátio de origem, mas o homem queria saber por que ainda a viam numa tela de Kuoh. Grayfia ofereceu-se para traduzir a mensagem de esclarecimento a quem a recebera no Submundo. Três lugares contavam três versões de uma ausência.
+
+Wade sugeriu mandar uma fotografia da praça vazia com a frase “o fantasma está bem”. Arthur recusou. O pesquisador não conhecia o suficiente da piada para achar graça. Arthur falou com ele pelo portal de comunicação e deixou que o próprio dono descrevesse o estado do veículo. A máquina estava no galpão de casa, com uma peça de proteção removida para revisão. Nenhuma corrida ocorreria sem seu consentimento. Depois de ouvir isso, Wade pediu desculpas pelo título ter viajado além da brincadeira. O pesquisador respondeu que o título era engraçado; a parte estranha fora descobrir que sua máquina tinha sido inscrita em uma prova depois de voltar.
+
+Issei observou que o carro da BRAVO talvez tivesse uma categoria mais segura: “veículo que sabe onde dorme”. A soldada da BRAVO riu, mas disse que naquela semana até ele passara duas noites em garagens diferentes por causa de entregas. Wade escreveu a categoria no papelão e a riscou imediatamente. Não resolveria a inscrição fantasma criando outra.
+
+Rias levou a notícia correta à fila. Uma visitante disse que tinha atravessado o portal só para ver o veículo ausente. Rias pediu desculpas pelo anúncio, mostrou o horário das demonstrações reais e perguntou se ela queria permanecer por escolha própria. A visitante aceitou conhecer a oficina, onde encontrou o suporte de carga de Dante ainda sem liberação. Saiu com uma pergunta sobre materiais, não com a fotografia que planejara tirar. A falsa expectativa continuava sendo um problema; também podia abrir uma conversa nova quando alguém contava a verdade cedo.
+
+### O bairro procura outro caminho
+
+A pausa trouxe problemas fora dos boxes. Uma equipe que entregaria comida pelo corredor ao lado da pista encontrou a fila parada na passagem. Sona levou dois soldados residentes para abrir uma rota pela praça. A cozinha perguntou se o caminho novo teria espaço para carrinhos; não bastava desenhar uma linha num mapa. Testaram com um carrinho vazio antes de transportar as bandejas.
+
+No meio da mudança, um grupo de músicos começou a tocar sob a cobertura onde os pilotos esperavam. Não tinham recebido convite; queriam fazer o tempo passar. Price pediu que mantivessem livre a entrada da clínica. Eles se deslocaram alguns metros. Deadpool transformou a espera num “festival do carro que não veio” e anunciou que o prêmio seria oferecido ao primeiro que encontrasse uma maneira de divertir pessoas sem inventar uma largada.
+
+A soldada que morava perto da oficina trouxe dois bancos do salão comum. Disse que poderiam ficar ali até a pista reabrir, mas precisaria deles para a reunião dos residentes à noite. Wade escreveu o prazo no próprio papelão. Era a primeira regra daquela brincadeira que não inventara e a mais importante para quem teria de devolver os bancos.
+
+O Slayer viu os músicos, a cozinha e os bancos improvisados. Não mandou apagar a festa porque a pista parara. Também não fingiu que o atraso não custava trabalho. A soldada da CHARLIE estava revisando o sistema em seu dia de folga; ele pediu que outra pessoa assumisse quando a revisão terminasse, mesmo que a pista ainda não abrisse. Ela respondeu que queria concluir o diagnóstico. Ele aceitou esse limite e marcou um substituto para o turno seguinte.
+
+### A hora em que o verde não veio
+
+Quando Shockwave removeu a inscrição fantasma do quadro ativo, o semáforo continuou vermelho. A plateia fez um som de decepção que chegou à praça. Tony verificou o painel e encontrou um segundo efeito da mesma confusão: o horário público ainda anunciava a demonstração inexistente. Os dois sistemas não se corrigiriam apenas porque o nome fora apagado de um deles.
+
+Wade levantou a mão. Tinha pedido que o placar aparecesse nas telas de orientação, mas não sabia que uma cópia iria para a pista. Não alegou que ninguém o avisara. Disse que tinha feito uma brincadeira numa tela grande e que agora precisavam desfazê-la em mais de um lugar. Shockwave respondeu que a falha de separação também era responsabilidade de quem montara as telas. Nenhum dos dois ganhou o direito de culpar só o outro.
+
+O Slayer ouviu e perguntou à responsável pela pista o que precisaria ver para voltar a operar. Ela listou três coisas: quadro sem vaga fantasma, semáforo respondendo a um teste vazio e confirmação independente de um técnico que não participara da correção. Tony quis acelerar a última etapa. Price disse que alguém descansado a faria melhor. Chamaram uma técnica da MIKE que acabara de chegar da Infinity; ela recebera apenas a informação de que havia uma pausa, não a explicação inteira. Encontrou uma linha duplicada no painel secundário que os outros tinham deixado passar.
+
+**Técnica da MIKE:**
+
+— Se eu soubesse qual resposta vocês queriam, talvez tivesse concordado com ela. Prefiro ter visto isto primeiro.
 
 **Slayer:**
 
-— Estou confiando no Shockwave.
+— É por isso que pedi outra pessoa.
+
+Corrigiram a linha. O teste vazio acendeu vermelho, amarelo e verde na ordem esperada. Ninguém aplaudiu ainda. A responsável repetiu com a iluminação da praça ligada, porque era assim que os carros voltariam a enxergar o percurso. Só então autorizou uma volta lenta.
+
+### A pista vazia ganha público
+
+Durante o teste, a arquibancada permaneceu ocupada. Os pilotos estavam nos boxes e a pista, vazia. Uma criança perguntou ao pai por que todos olhavam para luzes que não deixavam ninguém correr. Ele disse que era assim que saberiam se poderiam confiar nelas quando um carro entrasse. O Slayer ouviu e respondeu que a criança tinha entendido a parte importante. Ela perguntou se ele sempre assistia a semáforos com tanta atenção. Ele disse que às vezes uma luz errada custava mais que uma máquina grande.
+
+Deadpool, sem microfone, montou uma “corrida de sombras” com pequenos carros de papel sobre a mureta da arquibancada. Não havia pneus nem pista em uso. A criança escolheu o azul. Koneko escolheu um recorte sem cor e perguntou se ele podia vencer sem ter sido pintado. Wade deu a ela um lápis; ela recusou. A corrida imaginária terminou em empate porque um vento levou metade dos papéis. A soldada residente que limparia o setor pediu que recolhessem todos antes de o teste começar de novo. Wade e as crianças desceram para buscar os recortes.
+
+No caminho, encontraram a placa da rota médica caída atrás de um banco. Não fora o vento da brincadeira; a fita já se soltava desde a noite anterior. A soldada chamou Sona. A pista estava parada por um erro de painel, mas a pausa permitiu corrigir um problema que nenhum monitor indicaria. Quando a placa ficou firme, a soldada perguntou a Wade se ele ainda tinha todos os carros de papel. Ele contou um por um. Faltava o sem cor de Koneko. Ela o encontrou preso sob o próprio sapato e entregou à criança que o escolhera. A menina decidiu guardá-lo como lembrança de uma corrida que tinha acontecido apenas enquanto a verdadeira esperava.
+
+A técnica da MIKE chegou nesse momento. Viu a arquibancada olhando para o semáforo e perguntou se a multidão sabia que ainda não havia liberação. Price respondeu que sim; tinham informado de modo claro. Ela confessou que esperava encontrar gritos. Havia conversa, música baixa e uma plateia interessada no conserto. Isso não tornava o trabalho menos sério. Tornava visível para quem ele era feito.
+
+### A primeira volta de verdade
+
+O carro azul da CHARLIE saiu primeiro. Não era o mais rápido da fila; era o que tinha passado pela vistoria antes da pausa. A mecânica não pediu que a plateia fingisse que o dia recomeçara do zero. O piloto completou a volta e parou diante da linha, esperando o sinal de entrada nos boxes. Veio correto. A arquibancada aplaudiu um carro que apenas voltara inteiro.
+
+Dante entrou depois com o vermelho. Tinha usado a espera para arredondar um canto do suporte de carga. Ainda não o instalara. Quando viu a placa “Campeão do Silêncio Ofensivo” escrita por Wade no muro dos espectadores, pediu que não apagassem. Serviria para lembrar que uma máquina emprestada ganhara uma disputa sem estar presente. A mecânica respondeu que a placa poderia ficar na praça, não no painel de largada. Wade concordou tão rápido que Price desconfiou de outra piada. Não havia. O mercenário parecia satisfeito por poder rir do erro agora que ele estava explicado.
+
+Rias encontrou Sirzechs perto do portão. Ele tinha recebido uma mensagem perguntando se a competição fantasma também o envolvia. Disse que sua classificação em mobiliário não mudara. Ela respondeu que talvez fosse melhor nunca permitir que Wade tivesse acesso a uma tela de novo. O Slayer, ouvindo, discordou: o acesso podia existir, mas o conteúdo de brincadeira não voltaria a alimentar a operação. Rias disse que parecia uma distinção óbvia. Tony respondeu que muitas falhas começam assim, com algo óbvio até que duas pessoas usam a mesma palavra para coisas diferentes.
+
+### O custo que não aparecia no painel
+
+Quando a pista voltou, a cozinha ainda lidava com a mudança de horário. Os pilotos que almoçariam cedo chegaram junto com visitantes do portal e ocuparam a mesa destinada a uma equipe de limpeza. A cozinheira da ALFA não os expulsou. Pediu que levassem os pratos para a área aberta e ajudassem a montar outra mesa para quem trabalhara durante a pausa. Dante carregou bancos; o piloto do carro rosa trouxe água; Wade, que já devia desculpas à cozinha pelo dia anterior, lavou mais uma pilha de travessas.
+
+Uma soldada residente mostrou a Rias seu registro de turno. Teria de ficar uma hora a mais para orientar visitantes que ainda perguntavam pelo carro da Terra Oca. O Slayer ofereceu uma troca. Ela aceitou depois de confirmar que o substituto conhecia a rota e que a própria folga não seria empurrada para outro dia. Não queria gratidão em público. Queria chegar em casa a tempo de falar com a família. Rias anotou a hora da troca, não o nome da soldada num cartaz de homenagem.
+
+Sona recebeu outra consequência: a rua externa tinha sido usada por gente que buscava a entrada da pista e encontrara a placa antiga, ainda legível de uma direção. Ela saiu com dois soldados para virar o aviso. O problema não aparecia na tela que Shockwave corrigira. Existia porque pessoas reais andavam por caminhos diferentes do previsto. Um vizinho civil perguntou se a pista ficaria fechada pelo resto da semana. Sona respondeu que a operação voltara, mas não prometeu que outra pausa seria impossível. Ele agradeceu a sinceridade; precisava planejar o trajeto de manhã, não ganhar garantia sobre uma festa.
+
+O Slayer voltou aos boxes e encontrou Wade sentado junto ao papelão, sem piada pronta. Perguntou se ele achava que tinha estragado o dia. Wade disse que sim para algumas pessoas. O comandante respondeu que a piada tinha iniciado a confusão, mas a falha existia porque a Baluarte misturara duas funções que deveriam ficar separadas. Wade poderia corrigir sua parte sem carregar sozinho o erro da equipe inteira. O mercenário pensou um pouco, levantou e foi perguntar à cozinha o que ainda precisava ser lavado.
+
+### O relatório mais engraçado do dia
+
+No fim da tarde, Wade entregou a Price uma folha com quatro linhas. A primeira dizia que um veículo havia sido inscrito sem estar presente. A segunda, que a pista pausara antes de receber qualquer carro. A terceira, que a cozinha e os soldados residentes reorganizaram o espaço enquanto a equipe corrigia o quadro. A quarta, que ninguém deveria usar um placar inventado como fonte de autorização. Não havia troféus, piadas ou desenhos. Price leu duas vezes.
 
 **Price:**
 
-— É o que eu disse.
-
-No final, Deadpool voltou ao microfone e pediu que o público escolhesse o melhor momento do dia. A votação escolheu o carro fantasma, apesar da insistência de Shockwave de que aquilo não devia contar.
-
-**Shockwave:**
-
-— Foi uma falha.
+— Você escreveu isto sozinho?
 
 **Deadpool:**
 
-— Uma falha com excelente presença de palco.
+— A mecânica da CHARLIE corrigiu a palavra “inscrito”. Eu tinha escrito “convocado pelo destino”.
 
-O Slayer deixou que o prêmio fosse um adesivo, mas fez questão de que a descrição dissesse “incidente técnico, não corrida”. A noite terminou com música e a equipe rindo do apelido do carro.
+Ela assinou ao lado dele. Shockwave anexou o registro técnico. A soldada dos bancos deixou uma nota: os bancos tinham sido devolvidos, embora Wade os chamasse agora de “arquibancada reserva do fantasma”. O Slayer pediu que guardassem os dois textos, o técnico e o humano. Um explicava como o erro acontecera; o outro mostrava o trabalho que custara corrigir.
 
+A festa seguia no bairro. A cozinha servia tarde para quem perdera o horário, os músicos tinham descoberto uma canção nova durante a espera, e a pista terminaria o dia com menos voltas do que prometera. Rias percebeu que a pausa não era apenas um intervalo entre atrações. Tinha feito pessoas de setores diferentes trabalhar juntas e dado aos visitantes uma história que contariam de modo cada vez menos exato. A versão escrita precisava permanecer por perto.
 
+Wade guardou o papelão do placar, desta vez longe das telas. No verso, escreveu uma última pontuação: “carro fantasma, zero voltas; equipe, todos os turnos”. A mecânica da CHARLIE viu e deixou. Aquele resultado não serviria de autorização para nada. Serviria para lembrar que nenhum campeão inventado valia mais que quem abrira a pista de novo.
 
+Rias passou pelo quadro de pedidos antes de voltar à casa Hyoudou. Havia mais folhas do que no início do dia: a cozinha queria mesas sobressalentes, a oficina pedia identificação separada para projetos e veículos liberados, os residentes queriam uma rota externa que não mudasse sempre que alguém inventasse uma atração. No meio, uma criança sugerira uma placa para o carro de papel sem cor. Rias colocou esse pedido numa coluna de ideias, não de urgências. Era a primeira vez que via o bairro escrever uma lista tão longa sem esperar que o Slayer respondesse a tudo sozinho.
 
-### O turno de quem não corre
-
-Depois que a pista reabriu, a equipe fez uma pausa para trocar os turnos. Alguns pilotos foram descansar; outros assumiram a recepção. O Ghost ficou no portão, o Soap voltou à cozinha, e o Slayer pediu para ver a escala completa.
-
-**Slayer:**
-
-— Quem ainda não parou desde cedo?
-
-Price indicou dois técnicos da iluminação e uma moradora que estava ajudando a distribuir mapas. O Slayer chamou os três para descanso e pediu que outros assumissem suas tarefas.
-
-**Técnica:**
-
-— Só mais uma bateria.
-
-**Slayer:**
-
-— Não. Você já fez três turnos.
-
-**Técnica:**
-
-— O público está esperando.
-
-**Slayer:**
-
-— O público pode esperar. Você vai descansar.
-
-Deadpool ouviu e anunciou no microfone que haveria um intervalo técnico. Para surpresa de Price, não fez piada com isso. Os visitantes aproveitaram para comer, e os músicos tocaram uma faixa acústica.
-
-### A segunda falha do painel
-
-Durante a pausa, Shockwave descobriu que um dos controladores ainda tentava sincronizar com a música. Ele desligou a conexão e pediu para testar manualmente. A cada ciclo, a equipe repetia as luzes e conferia o rádio. Sona ficou com a lista de checagem; Rias manteve o público informado.
-
-**Shockwave:**
-
-— Semáforo independente. Rádio independente. Painel do palco isolado.
-
-**Slayer:**
-
-— Confirmação visual?
-
-**Shockwave:**
-
-— Três observadores em cada setor.
-
-**Price:**
-
-— Então pode voltar.
-
-O sistema passou no teste. Shockwave não comemorou; anotou a falha e iniciou uma revisão completa. Deadpool perguntou se podia ajudar. Shockwave respondeu que sim, desde que ele não tocasse em nenhum botão.
-
-**Deadpool:**
-
-— Sou excelente em tarefas sem botões.
-
-### O fantasma recebe um nome
-
-As crianças fizeram uma placa para o carro autônomo que tinha ligado sozinho: “Fantasma Azul — não correr sem piloto”. A mecânica pendurou a placa perto do veículo. O Slayer pediu que adicionassem a causa do problema e o aviso de que o carro estava desligado.
-
-**Criança:**
-
-— Mas aí fica menos misterioso.
-
-**Slayer:**
-
-— Fica mais claro.
-
-A criança pensou um pouco e escreveu as duas coisas. Mais tarde, visitantes paravam para ler o aviso e perguntavam sobre o incidente. Shockwave explicava a falha. Deadpool contava uma versão dramatizada. O Slayer corrigia os detalhes.
-
-### O jantar depois do susto
-
-A corrida voltou ao programa, mas a equipe decidiu encerrar mais cedo naquela noite. Os pilotos concordaram. O jantar foi servido no pátio, e todos sentaram juntos. O Slayer ficou ao lado de Shockwave.
-
-**Slayer:**
-
-— Você identificou a falha rápido.
-
-**Shockwave:**
-
-— O registro apontava uma ordem de teste antiga.
-
-**Slayer:**
-
-— Mesmo assim, você resolveu.
-
-Shockwave processou a resposta e agradeceu. Deadpool ouviu e disse que aquele elogio devia ser registrado como “evento histórico dentro do evento histórico”. O Slayer permitiu a piada.
-
-
-
-
-### O teste visto da arquibancada
-
-Sona pediu uma verificação fora da sala técnica. A equipe sabia qual luz esperar; os espectadores não. Rias chamou a representante e três moradores para assistir ao teste, com os carros parados.
-
-**Representante:**
-
-— Da arquibancada, o amarelo parece verde quando a banda acende o palco.
-
-Shockwave reposicionou a luminária. Deadpool desligou o efeito de luz da música sem que Price precisasse pedir. Issei caminhou até a curva e repetiu o sinal pelo rádio; os fiscais confirmaram.
-
-**Slayer:**
-
-— Agora o piloto e o fiscal veem a mesma cor.
-
-A bateria só foi liberada depois dos dois testes. Rias explicou o atraso no microfone. Parte do público também tinha enxergado a cor errada e agradeceu por terem parado.
-
-### O fantasma administrativo
-
-Deadpool contou a história do carro autônomo a um grupo de visitantes. Na versão dele, a máquina acordara sozinha, ignorara o semáforo e exigira um troféu. Shockwave ouviu duas frases e apareceu com o registro da falha.
-
-**Shockwave:**
-
-— Recebeu uma ordem antiga de teste. Não exigiu nada.
-
-**Deadpool:**
-
-— Então é um fantasma administrativo.
-
-**Slayer:**
-
-— Isso eu aceito. Desde que você mostre a placa com a causa real.
-
-A criança que escrevera “Fantasma Azul” virou a placa para os visitantes lerem os dois lados: o nome da brincadeira e o aviso técnico. O grupo riu, mas ninguém pediu para ligar o carro. Pela primeira vez, Deadpool conseguiu contar a história sem esconder a parte em que a equipe parou a pista.
-
-### A pergunta na mesa de Shockwave
-
-Depois do jantar, Shockwave ainda revisava o registro antigo. Deadpool sentou diante dele com um prato e, por uma vez, não tocou em nenhum botão.
-
-**Deadpool:**
-
-— Vai passar a noite tentando achar quem deixou aquela ordem no sistema?
-
-**Shockwave:**
-
-— Quero saber quando entrou. Não preciso inventar um culpado antes disso.
-
-Slayer puxou outra cadeira. Price assumiria a primeira revisão da manhã; o controlador continuaria desligado.
-
-**Slayer:**
-
-— Uma falha de três turnos não vai se resolver se você perder o seu.
-
-Shockwave guardou o registro. Na mesa ao lado, um morador já contava uma versão da história do carro fantasma com rodas voadoras. Deadpool corrigiu só a cor: o carro era rosa. Pelo resto, deixou a lenda crescer.
-
-### A oficina fica quieta
-
-Depois do susto do carro fantasma, a oficina fechou por uma hora. Não houve punição coletiva. A mecânica e o responsável pelo veículo revisaram a montagem juntos, enquanto Issei e Saji ficaram do lado de fora, esperando notícias.
-
-**Issei:**
-
-— Eu ouvi o barulho e achei que tinha acontecido algo pior.
-
-**Slayer:**
-
-— O alarme fez o que devia. Todo mundo parou.
-
-Price confirmou que ninguém se machucara e que a peça solta não tinha sido projetada para a pista. O responsável assumiu o erro e ajudou a preparar uma ficha de inspeção mais clara.
-
-**Mecânica:**
-
-— A ficha não vai impedir todo erro. Vai ajudar a gente a encontrar antes.
-
-O Slayer concordou. A oficina reabriu com uma inspeção em dupla para qualquer carro que fosse circular. O público foi avisado do motivo da pausa, sem expor quem cometera o erro.
-
-### O nome na placa
-
-As crianças batizaram o veículo cenográfico de “Fantasma”. Pediram para manter o nome, mas não queriam que ele parecesse perigoso. Deadpool desenhou uma pequena estrela na placa, com a aprovação dos responsáveis.
-
-**Criança:**
-
-— Ele assusta um pouco, mas é nosso.
-
-**Deadpool:**
-
-— Então ele precisa de um nome que não assuste quem não quer susto.
-
-**Criança:**
-
-— Fantasma de Mentira.
-
-**Price:**
-
-— Esse nome é honesto.
-
-O carrinho ficou estacionado na área de exposição, sem motor e com uma placa explicando o defeito que causara o susto. Alguns visitantes pararam para ler. A equipe não transformou a falha em segredo nem em espetáculo.
-
-### A ronda depois da pane
-
-Quando os boxes fecharam, o Slayer fez uma ronda com o responsável pelo carro. O homem parecia envergonhado.
-
-**Piloto:**
-
-— Eu revisei a peça. Não sei como deixei passar.
-
-**Slayer:**
-
-— Você avisou quando percebeu. Isso também conta.
-
-**Piloto:**
-
-— Ainda assim, fui eu que montei.
-
-**Slayer:**
-
-— Amanhã você ajuda a revisar o checklist. Depois decide se quer voltar a pilotar.
-
-O piloto aceitou. Ao passarem pelo portão, viram os moradores sentados perto do jardim. O bairro ainda falava do susto, mas já falava também do jeito como a equipe parara tudo para cuidar de quem estava na pista.
-
-### O resultado da inspeção
-
-Na manhã seguinte, a inspeção confirmou a origem da peça solta. Não havia falha no carro inteiro, mas o checklist novo exigia que duas pessoas assinassem a fixação antes de qualquer volta. O piloto ajudou a marcar a peça e a explicar como o defeito começara.
-
-**Mecânica:**
-
-— Você pode escolher ficar fora da pista hoje.
-
-**Piloto:**
-
-— Quero voltar. Mas só depois da vistoria.
-
-**Slayer:**
-
-— Então é isso que vai acontecer.
-
-Ele participou da exposição pela manhã e fez uma volta lenta depois que a ficha foi aprovada. Não tentou compensar o susto com velocidade. Os espectadores aplaudiram quando estacionou.
-
-### A conversa depois da pane
-
-Antes da largada, o piloto pediu desculpas à equipe e aos moradores que tinham se assustado. A moradora do Setor 5 disse que não esperava um pedido, mas agradeceu por ele não fingir que nada acontecera.
-
-**Piloto:**
-
-— Eu ainda quero correr. Só quero que vocês saibam que ouvi o que falaram.
-
-**Moradora:**
-
-— Então corre com cuidado.
-
-Deadpool pensou em transformar o momento em anúncio, mas guardou o microfone. O pedido foi entre aquelas pessoas, não uma atração. A bateria começou no horário previsto.
-
-### A segunda pausa
-
-Na tarde seguinte, o alarme do painel de novo interrompeu uma demonstração, desta vez por falha de leitura do sensor. Ninguém entrou na pista. Shockwave desligou o circuito e chamou os técnicos.
-
-**Issei:**
-
-— De novo?
-
-**Slayer:**
-
-— Melhor parar duas vezes do que ignorar uma.
-
-O sensor foi testado manualmente e substituído. A equipe avisou ao público que a atividade voltaria somente depois de novo teste. O intervalo foi preenchido por uma conversa com os mecânicos sobre como reconhecer sinais de falha.
-
-**Deadpool:**
-
-— Posso chamar de aula surpresa?
-
-**Price:**
-
-— Pode chamar de pausa técnica.
-
-**Deadpool:**
-
-— Menos chamativo.
-
-**Slayer:**
-
-— Mais claro.
-
-A demonstração recomeçou depois da confirmação. Os visitantes aplaudiram a equipe técnica, não a velocidade dos carros.
-
-### O painel corrigido
-
-Depois da segunda pausa, Shockwave mostrou a revisão do sensor ao conselho. O painel agora exibia palavras além das luzes: “pista fechada”, “vistoria” e “liberada”. Os moradores testaram os avisos sem som e acertaram o significado.
-
-**Representante:**
-
-— Agora eu sei se preciso sair do caminho ou só esperar.
-
-**Shockwave:**
-
-— Esse era o objetivo.
-
-O Slayer assinou a liberação ao lado da equipe técnica. A bateria recomeçou, mas a pista não voltou imediatamente ao ritmo anterior. Os pilotos fizeram uma volta lenta, e só depois retomaram as disputas.
-
-### O turno termina
-
-Quando a demonstração acabou, o técnico que substituíra o sensor entregou o rádio ao próximo turno. O Slayer conferiu o nome na escala, agradeceu e saiu da pista. A equipe não deixou ninguém ficar de plantão sozinho para compensar a pausa.
-
-**Price:**
-
-— Está satisfeito com a resposta?
-
-**Slayer:**
-
-— Estou satisfeito que paramos.
-
-O relatório ficou no quadro para a revisão da manhã.
+Ele veio atrás dela e leu os papéis. Disse que amanhã escolheriam o que precisava ser feito, o que podia esperar e o que nunca deveria ter sido prometido. Rias perguntou se a festa acabaria antes da lista. Ele respondeu que talvez, mas o bairro continuaria ali. Ela deixou uma caneta presa ao quadro para o próximo morador acrescentar o que faltasse. No alto da folha, Wade desenhara um pequeno carro fantasma; embaixo, a soldada da CHARLIE escrevera a hora real em que a pista voltou. As duas informações cabiam na mesma página, contanto que ninguém confundisse uma com a outra.
 
 <!-- fim do capítulo 77 -->
 
