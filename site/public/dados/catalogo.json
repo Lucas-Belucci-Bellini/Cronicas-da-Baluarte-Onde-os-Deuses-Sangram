@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10918081,
+      "bytes": 10918867,
       "linhas": 208461,
-      "sha256": "3ef6d677fef738bd2d8e577e06b93479cf514b943f93abbf8a6714b172a678c0",
+      "sha256": "1fe3f2a6aea81a3add042b3537225ca8e4780d487e0b128798019054b78f2365",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2481589,
+          "bytes": 2482375,
           "linhas": 60410,
           "linha_inicial": 148052,
-          "sha256": "9c16bb164fd5b4b14a07c87fc66708dec5ada0172011ec11441d9fb38bfe8216",
+          "sha256": "38a4973b4d042aded0d38ee65fc30c075f758ec042707c3a70652fa005ebbd1d",
           "extra": false,
           "capitulos": [
             {
@@ -8215,7 +8215,7 @@
             {
               "t": "Capítulo 62 — Vinte e sete quarteirões e uma planilha",
               "n": "62",
-              "p": 3300,
+              "p": 3346,
               "x": false
             },
             {
@@ -8239,7 +8239,7 @@
             {
               "t": "Capítulo 66 — A rotina da Baluarte",
               "n": "66",
-              "p": 3396,
+              "p": 3418,
               "x": false
             },
             {
@@ -8263,13 +8263,13 @@
             {
               "t": "Capítulo 70 — A frente da casa",
               "n": "70",
-              "p": 3513,
+              "p": 3532,
               "x": false
             },
             {
               "t": "Capítulo 71 — Duas horas sem barulho",
               "n": "71",
-              "p": 3123,
+              "p": 3158,
               "x": false
             },
             {
@@ -9958,14 +9958,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-17T19:29:45.052Z",
+    "quando": "2026-12-17T20:33:41.140Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10918081,
-        "sha256": "3ef6d677fef738bd2d8e577e06b93479cf514b943f93abbf8a6714b172a678c0",
+        "bytes": 10918867,
+        "sha256": "1fe3f2a6aea81a3add042b3537225ca8e4780d487e0b128798019054b78f2365",
         "partes": 26
       },
       {
