@@ -198795,7 +198795,9 @@ Oito dias depois de terem começado a abrir o bairro, a lista ainda crescia. Hav
 
 ### Depois da última mesa
 
-Rias ainda tinha no bolso um bilhete da demonstração de carros do dia seguinte. No verso, alguém escrevera o horário da troca dos portais. A informação não parecia romântica, mas permitia que ela levasse Issei à exposição e voltasse a tempo de receber o irmão. Guardou o papel enquanto as linhas de cor acendiam no chão. O festival tinha escala impossível; seu dia continuaria sendo feito de encontros marcados por pessoas que esperavam vê-la.
+Rias ainda tinha no bolso um bilhete da oficina. No verso, alguém escrevera o horário de troca dos portais. A informação permitia que ela levasse Issei para ver os carros e voltasse a tempo de ajudar os visitantes que chegariam da Infinity. Sirzechs já conhecia a praça e não precisava de uma recepção nova. Guardou o papel enquanto as linhas de cor acendiam no chão. O festival tinha escala impossível; seu dia continuaria sendo feito de encontros marcados por pessoas que esperavam vê-la.
+
+A padaria da rua externa entregara a última fornada há pouco. A comerciante deixara uma nota perguntando se a cozinha queria a mesma quantidade no dia seguinte. Rias não respondeu em nome dos cozinheiros; levou o papel até a soldada da ALFA, que calculou o consumo real antes de confirmar metade da encomenda. A festa alterava o comércio além dos quarteirões comprados, mas ninguém tinha direito de prometer vendas futuras para impressionar um visitante. Issei levou a resposta de volta pelo portão e retornou com uma pequena sacola: pão que a comerciante guardara para a própria família Hyoudou. Não fazia parte do inventário da Baluarte. Rias achou bom lembrar que ainda existiam gestos fora das contas do evento.
 
 O oitavo dia terminara com Kratos apagando a grelha e a criança escolhendo pão em vez da receita mais apimentada. Rias pensou que finalmente havia visto a festa inteira. Então a iluminação da avenida central diminuiu, e nove linhas de cor apareceram no chão, uma para cada setor. Não eram sirenes. As casas continuaram acesas, e os soldados que moravam nelas não correram para posições de combate. Abriram as portas para receber as delegações esperadas na manhã seguinte.
 
@@ -198805,7 +198807,7 @@ O oitavo dia terminara com Kratos apagando a grelha e a criança escolhendo pão
 
 **Slayer:**
 
-— A estrutura, não. A programação, um pouco. Wade só recebe a lista completa depois que a oficina confirma que não há nada preso ao palco com fita.
+— A estrutura, não. As possibilidades, um pouco. Wade só recebe a lista de coisas que podem funcionar depois que a oficina confirma que não há nada preso ao palco com fita.
 
 Deadpool, que ouvira do outro lado da praça, informou que fita era uma tecnologia subestimada. Price pediu que devolvesse a prancheta antes de defender a tese. Rias riu, mas acompanhou o Slayer até o mapa colocado na entrada. Os 27 quarteirões não eram um espaço vazio comprado para um espetáculo. Eram ruas onde soldados da Baluarte moravam, cozinhavam, reparavam veículos e dormiam quando o turno permitia. A casa dos Hyoudou, onde Issei e o grupo de Rias estavam, continuava próxima, com acesso próprio. O caminho dos visitantes precisava passar por esse bairro sem transformar cada porta residencial em atração.
 
@@ -198841,6 +198843,26 @@ Uma soldado apontou para a rua onde morava. O mapa enviava visitantes por um ata
 
 ### A primeira chegada
 
+Uma caravana entrou pelo portão antes da hora anunciada. Não trazia autoridades. Era um grupo de mecânicos da Baluarte que trabalhara fora do distrito e decidira passar a noite em seus alojamentos antes de visitar os carros dos colegas. Vinham com duas motos, uma caminhonete customizada e um reboque que parecia pequeno até revelar uma segunda fileira de rodas. O guarda do portão pediu a lista de veículos. Um dos pilotos respondeu que o reboque tinha nome, mas ainda não tinha vaga. Wade, ouvindo, inventou para ele uma categoria no placar. A responsável pelo acesso mandou o mercenário guardar o giz até encontrarem espaço para as rodas reais.
+
+A fila não era longa; era barulhenta. Soldados residentes vieram reconhecer os amigos, discutir modificações e perguntar por que a caminhonete tinha um farol de cada cor. A equipe de fora explicava que reparara um lado numa oficina da Infinity e o outro em Kuoh. Dante apareceu com o vermelho, disposto a comparar a pintura. A soldada do portão lembrou que ambos precisavam sair da faixa de entrada. Eles deslocaram os carros para o pátio e continuaram a discussão sem bloquear ninguém.
+
+**Rias:**
+
+— Então essa é a delegação que esperávamos?
+
+**Slayer:**
+
+— São mecânicos voltando para casa. A delegação ainda está escolhendo onde guardar um palco de papel.
+
+**Deadpool:**
+
+— Eles têm uma caminhonete com dois faróis diferentes. Isso já é cultura internacional.
+
+O Slayer deixou Wade conduzir o grupo à oficina, pois ele sabia onde havia vagas e conhecia os pilotos pelo nome. Price pediu apenas que não prometesse corrida naquela noite. Wade prometeu não anunciar nenhuma. Três minutos depois, a oficina inteira estava apostando qual farol parecia mais cansado. Ninguém precisou ligar um motor. Uma soldado desenhou no papelão de Wade duas pequenas luzes, uma de cada cor, e escreveu “empate técnico entre casas”.
+
+A chegada espalhou gente pelos nove setores sem uma abertura formal. Um mecânico foi direto à cozinha, outro à lavanderia, dois pararam diante do carro da BRAVO para ler a placa de “veterano”. A soldada que o dirigia perguntou se tinham trazido a peça que pedira na semana anterior. Tinham esquecido, mas lembravam onde estava. Ela não se ofendeu: pediu que enviassem no próximo turno, depois os convidou para comer. Rias viu a diferença entre uma comitiva e pessoas que tinham endereço no lugar. A infraestrutura gigantesca da Baluarte podia trazer mundos até a praça; ainda precisava suportar alguém chegando tarde e descobrindo que esquecera uma peça.
+
 Dois artistas da Terra Oca discordaram sobre onde sua apresentação deveria acontecer. Um queria o palco principal; outro dizia que a ressonância do instrumento só faria sentido num espaço menor, onde os ouvintes pudessem responder. Rias foi chamada porque ambos a conheciam de uma delegação anterior. Não escolheu por prestígio. Pediu que explicassem o que o público precisaria ver e ouvir. VEGA calculou que o palco pequeno receberia o primeiro grupo e os telões transmitiriam a resposta para o corredor central. O artista que preferia a praça temeu parecer excluído. Slayer disse que o tamanho do palco não seria anúncio de importância e pediu que o programa apresentasse os dois pelo trabalho, sem ranking. Eles aceitaram fazer um ensaio antes de decidir a duração.
 
 O ensaio não aconteceu naquela noite. O técnico pediu que descansassem para preservar o instrumento e a voz. Deadpool anunciou que havia sido derrotado pela recomendação mais sensata do festival. A produtora respondeu que a recomendação vinha de alguém cujo trabalho era garantir que o show existisse amanhã. Por alguns minutos, os visitantes e a Baluarte concordaram em fazer a coisa menos espetacular disponível: guardar as caixas e dormir.
@@ -198871,7 +198893,13 @@ Foi ela quem decidiu a ordem. As sombras levaram suprimentos conforme as medidas
 
 ### O quarto aceso
 
-Na última ronda, a soldado do mapa passou pela banca de bicicletas. O mecânico havia deixado um bilhete para a menina: poderia retirar o veículo cedo, antes de o público ocupar a avenida. Rias leu a hora e percebeu que era anterior à primeira atração. O festival fora planejado por meses; uma retirada combinada na véspera ainda mudava a experiência de quem morava ali. A soldado colocou uma luz pequena junto à porta para que a criança a encontrasse sem atravessar a área de carga.
+Mais tarde, Rias encontrou a representante dos soldados residentes diante de uma mesa cheia de sugestões. A mulher separava pedidos que a festa criara dos que já existiam antes dela. O banco baixo da praça ficaria. Uma cobertura temporária sairia ao fim do evento. A rua que os mecânicos usavam para voltar à oficina precisava de uma faixa mais clara, com ou sem visitantes. O Slayer estava presente, mas a representante não lhe entregou a decisão pronta para assinar. Pediu que escutasse dois soldados que discordavam sobre manter a passagem aberta durante a noite.
+
+Um trabalhava cedo e queria silêncio. O outro chegava tarde e precisava passar sem contornar três quarteirões. Não discutiam se a Baluarte podia festejar. Discutiam como continuariam vivendo ali depois que os convidados fossem embora. Rias sugeriu um trajeto com luz baixa, sem conduzir público pelo setor residencial. VEGA mostrou duas opções. A representante pediu que as testassem a pé antes de escolher. O Slayer concordou. Guardou a caneta e acompanhou os dois pela rua.
+
+Wade veio atrás com um pequeno troféu para “melhor rota de volta para casa”. A representante pediu que não entregasse prêmio a uma decisão que ainda não tinham tomado. Ele carregou o troféu como lanterna improvisada, erguendo-o perto de uma placa que a luz do setor não alcançava. O objeto era inútil como autoridade e surpreendentemente útil para encontrar a seta. Wade prometeu não mencionar esse resultado no placar.
+
+Na última ronda, a soldado do mapa passou pela banca de bicicletas. O mecânico havia deixado um bilhete para a menina: poderia retirar o veículo cedo, antes de o público ocupar a avenida. Rias leu a hora e percebeu que era anterior à primeira atração. A infraestrutura fora planejada por meses; uma retirada combinada na véspera ainda mudava a experiência de quem morava ali. A soldado colocou uma luz pequena junto à porta para que a criança a encontrasse sem atravessar a área de carga.
 
 Antes de dormir, o Slayer recebeu uma mensagem de uma das equipes de terra. O grupo não pedia autorização de combate. Queria confirmar se poderia manter aberta uma banca de reparos de bicicletas durante a programação maior, já que a rua técnica receberia carros de exposição. Price pensara em fechar tudo que não estivesse na lista. A soldado explicou que a banca servia moradores do bairro e que uma criança deixara a bicicleta ali para buscar no dia seguinte. O Slayer pediu a rota de acesso. Havia espaço para a banca sem invadir a pista. Price atualizou o quadro e reconheceu que a vida do distrito não precisava parar para a festa parecer organizada.
 
@@ -198889,7 +198917,7 @@ Mais tarde, Rias e Issei caminharam para casa pelo caminho que VEGA acabara de c
 
 — Pelo menos até alguém descobrir onde está o interruptor da churrasqueira do Wade.
 
-Do outro lado da rua, Price já tinha descoberto. A churrasqueira estava desligada. O distrito pôde descansar algumas horas antes de acordar para a maior programação que a Baluarte já anunciara.
+Do outro lado da rua, Price já tinha descoberto. A churrasqueira estava desligada. O distrito pôde descansar algumas horas antes de descobrir o que tantos visitantes fariam juntos quando acordassem.
 
 <!-- fim do capítulo 79 -->
 
