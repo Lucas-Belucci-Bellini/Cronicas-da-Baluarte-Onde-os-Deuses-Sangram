@@ -4,7 +4,7 @@
 
 - Os 27 quarteirões pertencem à Baluarte e são habitados por seus soldados. A residência da família Hyoudou fica fora da área comprada; Rias e seu grupo residem com Issei. Não há expulsão de moradores para realizar a festa.
 - A Baluarte mantém uniforme, armas e equipamento conforme sua função. A pista é fechada e separada das ruas residenciais; as exposições militares são inertes ou cenográficas.
-- A festa ocupa vários dias. Os capítulos 61–78 apresentam bairro, preparação e primeiras atrações. Os capítulos 79–89 mostram a maior programação no dia anterior à final.
+- A festa ocupa vários dias. Os capítulos 61–78 apresentam bairro, preparação e primeiras atrações. Os capítulos 79–89 acompanham a escalada das atrações até a noite anterior à final; as iniciativas surgem das pessoas, sem uma programação rígida de festival.
 - As duas viagens ao Inferno de DOOM foram retiradas provisoriamente da sequência ativa por decisão do autor. O texto integral dos antigos capítulos 90–129 está [preservado como rascunho](../historias/rascunhos/arco-26-viagens-ao-inferno-doom.md) e será trabalhado na [issue #218](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/218).
 - A final da corrida está no capítulo 90. A manhã seguinte e as consequências estão no 91 e ganham registro no Atlas quando um fato estável surgir.
 
@@ -50,7 +50,7 @@ Cada capítulo novo precisa de uma ação própria, diálogo que distinga os per
 
 ## Revisão após as novas diretrizes da issue #216
 
-**Estado do texto:** o capítulo 71 já apresenta a festa surgindo à noite entre as equipes, o isolamento da casa Hyoudou e Rias descobrindo o evento aproximadamente duas horas depois. Os capítulos 72–87 acompanham os dias seguintes em ordem, com música, disputas, oficina, famílias, palco, portais, mesas de comida, chegadas ao distrito, uma exposição de carros, a arena, o mistério do veículo de homenagem, a mesa de Kratos e o mirante; a piada de Wade atravessa mundos e cria consequências logísticas, diplomáticas e uma falha no quadro da pista. O capítulo 80 amplia a resposta espontânea dos palcos e preserva uniformes e equipamento; o 82 mostra Infinity e Terra Oca como lugares habitados; o 83 relaciona o DEUS IRAE ao Atlan modificado sem antecipar a origem; o 84 mostra o Slayer participando de uma tarefa em dupla. Os capítulos anteriores ainda descrevem uma programação detalhada, e os capítulos 88–89 ainda seguem uma agenda de atrações por dia. As tabelas anteriores descrevem essa versão existente, não o formato final aprovado. A revisão da issue permanece aberta.
+**Estado do texto:** o capítulo 71 apresenta a festa surgindo à noite entre as equipes, o isolamento da casa Hyoudou e Rias descobrindo o evento aproximadamente duas horas depois. Os capítulos 72–87 acompanham os dias seguintes em ordem, com música, disputas, oficina, famílias, palco, portais, mesas de comida, chegadas ao distrito, uma exposição de carros, a arena, o mistério do veículo de homenagem, a mesa de Kratos e o mirante; a piada de Wade atravessa mundos e cria consequências logísticas e diplomáticas. O capítulo 80 amplia a resposta espontânea dos palcos e preserva uniformes e equipamento; o 82 mostra Infinity e Terra Oca como lugares habitados; o 83 relaciona o DEUS IRAE ao Atlan modificado sem antecipar a origem; o 84 mostra o Slayer participando de uma tarefa em dupla. Os capítulos 88–91 foram revistos como intervalo, preparação e classificação, corrida final e manhã das consequências. Nos capítulos 89–90 há apenas duas voltas na final; Wade pilota enquanto Soap narra, e a CHARLIE vence por pontos de precisão após trocar uma roda. O capítulo 91 registra custos, reparos e decisões sujeitas a revisão dos moradores. Os capítulos 61–70 ainda descrevem uma programação detalhada e precisam ser alinhados ao formato aprovado; a revisão da issue permanece aberta.
 
 ### Precedentes a conferir no arco 17
 
@@ -74,8 +74,8 @@ Conferir também o Evento Histórico de Xyrus para distinguir suas complicaçõe
 
 ### Pontos de continuidade já identificados
 
-- Nos capítulos 61, 69, 79, 88 e 91 há referências a uma casa separada de Rias ou a ela e Issei como vizinhos; devem apontar para a única residência Hyoudou, onde Rias e seu grupo ficam.
+- Nos capítulos 61 e 69 ainda é necessário conferir referências a uma casa separada de Rias ou a ela e Issei como vizinhos. Nos capítulos 79, 88 e 91 revistos, Rias e seu grupo ficam na residência Hyoudou, externa aos 27 quarteirões.
 - O capítulo 70 antecipa uma revelação diurna da infraestrutura; a surpresa noturna deve ser a festa em funcionamento e sua escala, sem fingir que a construção ficou invisível durante semanas.
-- Os capítulos 71–87 foram revisados com a descoberta noturna e os dias seguintes. Conferir suas ligações com o plano detalhado no capítulo 70 e o intervalo antes da final no 88; preservar a diferença entre horários de segurança e programação de atrações.
+- Os capítulos 71–91 foram revisados com a descoberta noturna, os dias seguintes e a final. Conferir suas ligações com o plano detalhado no capítulo 70; preservar a diferença entre horários de segurança e atrações espontâneas.
 - A progressão 79–89 hoje se parece com uma programação institucional. Na revisão, as atrações podem continuar existindo, mas surgem de iniciativas dos personagens, rivalidades e improvisos, com soldados participando.
 - A corrida final e o balanço atuais, capítulos 90–91, são preservados até a integração da origem do Slayer em 90–131; então passam para 132–133, com ganchos e repercussões revisados.
