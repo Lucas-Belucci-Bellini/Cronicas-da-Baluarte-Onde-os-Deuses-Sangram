@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11268995,
-      "linhas": 205580,
-      "sha256": "abee659b2d6c2ea3d9d8fc83c761b5d397d80734925a8e6c246dd64b713941a6",
+      "bytes": 11300071,
+      "linhas": 206941,
+      "sha256": "0eea5f68da8a2975e3fc1d3d0196afdc8f77a02bdc8728e5d97c66dec1decffd",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2678017,
-          "linhas": 55588,
+          "bytes": 2709093,
+          "linhas": 56949,
           "linha_inicial": 148052,
-          "sha256": "04a9b505f3b1ed33d2f41e64a037a884378fe04fcd847e2e9e7956c3d96f7924",
+          "sha256": "393521848d47dea4d16b4ee319b29afb790cb415f7a1bbb3b1070fe55aeb1f2d",
           "extra": false,
           "capitulos": [
             {
@@ -7957,19 +7957,19 @@
             {
               "t": "Capítulo 19 — A casa do Issei cresce",
               "n": "19",
-              "p": 1336,
+              "p": 2836,
               "x": false
             },
             {
               "t": "Capítulo 20 — Férias de verão",
               "n": "20",
-              "p": 1155,
+              "p": 2799,
               "x": false
             },
             {
               "t": "Capítulo 21 — O plano",
               "n": "21",
-              "p": 1310,
+              "p": 3400,
               "x": false
             },
             {
@@ -8753,7 +8753,7 @@
           "titulo": "Entre Humanos e Monstros",
           "bytes": 154486,
           "linhas": 1941,
-          "linha_inicial": 203640,
+          "linha_inicial": 205001,
           "sha256": "51c4d8ea65fd1c2876e3fa337d4b3c11834638618922f11a0a17c75cf4c0f991",
           "extra": false,
           "capitulos": [
@@ -10155,14 +10155,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-18T04:53:16.814Z",
+    "quando": "2026-12-18T15:09:48.430Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11268995,
-        "sha256": "abee659b2d6c2ea3d9d8fc83c761b5d397d80734925a8e6c246dd64b713941a6",
+        "bytes": 11300071,
+        "sha256": "0eea5f68da8a2975e3fc1d3d0196afdc8f77a02bdc8728e5d97c66dec1decffd",
         "partes": 27
       },
       {
