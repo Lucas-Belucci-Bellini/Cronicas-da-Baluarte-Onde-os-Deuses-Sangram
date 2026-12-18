@@ -6,9 +6,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 
 - Base deste lote: `a9e85e3`, após os PRs #238 e #241.
 - Branch: `codex/issue-239-reescrita`.
-- Fase 1 em andamento com 19/30 capítulos conferidos (1–10 e 22–30). As versões herdadas de 11–21 ainda exigem comparação integral.
+- Fase 1 em andamento com 27/30 capítulos conferidos (1–18 e 22–30). As versões herdadas de 19–21 ainda exigem comparação integral.
 - Fase 2: 0/30 (31–60).
-- Acumulado de 19/60 capítulos reescritos e conferidos.
+- Acumulado de 27/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -27,14 +27,14 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 8 — Papéis perfeitos demais | 3119 | 2836 | Reescrito e conferido | `427b50b` |
 | Capítulo 9 — Chá às cinco | 3146 | 2920 | Reescrito e conferido | `837990d` |
 | Capítulo 10 — Educação física | 3195 | 2802 | Reescrito e conferido | `837990d` |
-| Capítulo 11 — O cheiro das sombras | 3042 | 1190 | Versão herdada; preservação a auditar | `ea9648f` |
-| Capítulo 12 — A Asia e a Ellie | 3223 | 1298 | Versão herdada; preservação a auditar | `ea9648f` |
-| Capítulo 13 — O computador do Gasper | 3169 | 1242 | Versão herdada; preservação a auditar | `36caa07` |
-| Capítulo 14 — Um contrato com o Dante | 3177 | 1336 | Versão herdada; preservação a auditar | `36caa07` |
-| Capítulo 15 — Alguém chegou antes | 3095 | 1072 | Versão herdada; preservação a auditar | `36caa07` |
-| Capítulo 16 — O Vali na porta | 3042 | 1360 | Versão herdada; preservação a auditar | `85e5fba` |
-| Capítulo 17 — O quadro na parede | 3038 | 1090 | Versão herdada; preservação a auditar | `85e5fba` |
-| Capítulo 18 — De longe | 3362 | 1355 | Versão herdada; preservação a auditar | `85e5fba` |
+| Capítulo 11 — O cheiro das sombras | 3042 | 2793 | Reescrito e conferido | `476508c` |
+| Capítulo 12 — A Asia e a Ellie | 3223 | 2874 | Reescrito e conferido | `476508c` |
+| Capítulo 13 — O computador do Gasper | 3169 | 2897 | Reescrito e conferido | `39afa84` |
+| Capítulo 14 — Um contrato com o Dante | 3177 | 2749 | Reescrito e conferido | `39afa84` |
+| Capítulo 15 — Alguém chegou antes | 3095 | 2580 | Reescrito e conferido | `5b56224` |
+| Capítulo 16 — O Vali na porta | 3042 | 2651 | Reescrito e conferido | `5b56224` |
+| Capítulo 17 — O quadro na parede | 3038 | 2642 | Reescrito e conferido | `d659ea0` |
+| Capítulo 18 — De longe | 3362 | 3140 | Reescrito e conferido | `d659ea0` |
 | Capítulo 19 — A casa do Issei cresce | 3289 | 2836 | Versão herdada; preservação a auditar | `bdef4ca` |
 | Capítulo 20 — Férias de verão | 3205 | 2799 | Versão herdada; preservação a auditar | `bdef4ca` |
 | Capítulo 21 — O plano | 3789 | 3400 | Versão herdada; preservação a auditar | `bdef4ca` |
@@ -64,6 +64,17 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 9. **Chá às cinco** — Mantidos o laboratório, os biscoitos, o chá e a contagem dos cômodos. Recompostas as conversas de sexta e a resposta de sábado, a rasura de Price e a divisão das responsabilidades na cozinha.
 10. **Educação física** — Preservados o treino, a observação de Xenovia e o humor de Wade. Recuperados os dois encontros de Erika e Kiba, o pedido de desculpas, as anotações separadas e a aula dos iniciantes. Corrigida a forma verbal no duelo.
 
+## Comparação editorial dos capítulos 11–18
+
+11. **O cheiro das sombras** — Recuperados os relatos sobre a sombra e a decisão de Jin-Woo de conter os soldados. Preservados o percurso, o bom-dia de sexta, as anotações do clube e a pergunta de Koneko a Sona.
+12. **A Asia e a Ellie** — Mantidos a cura, Wilbeck, a coleira de Boo e os sinais do Laço. Recuperados a conversa dos pais antes da ida de Reynolds à 141, o pedido de Arthur, o desenho e a dúvida de Asia sobre confiança.
+13. **O computador do Gasper** — Preservados o filtro, a interferência de V e a cópia desconectada. Restituídas as conversas com Price, o tempo de Gasper para decidir, a correção da conta e a brincadeira da bicicleta. Corrigida a antecipação da revelação da nave.
+14. **Um contrato com o Dante** — Mantidos o contrato, a bicicleta e o sundae. Separadas a bronca e a conversa do dia seguinte. Recuperadas a análise da moeda, a aula e a troca na janela. Corrigida a referência à professora.
+15. **Alguém chegou antes** — Recuperados o transporte de Issei, o exame da parede e a sequência da intervenção de Leon e Erika. Preservados a vítima, o debate de responsabilidade, o registro de Rias e o reencontro com Kiba. A associação com Erika permanece hipótese.
+16. **O Vali na porta** — Preservados o recuo e a incerteza dos dragões. Restaurados o pão, a decisão de manter a rotina, a conversa na plataforma antes do embarque e o diálogo dos dois Imperadores. Ddraig manda levar o pão já comprado.
+17. **O quadro na parede** — Recuperadas as pistas, as objeções, a revisão da carta e a escolha de Gasper. Corrigidas a repetição da revelação de Asia e a saída prematura da sala. Ellie permanece fora do quadro.
+18. **De longe** — Preservados a entrega a Soap, o chá e o pacto de proteção. Recuperados o papel de Ghost, as perguntas individuais e o relato na ponte. Price lembra do episódio de V sem pressionar Gasper.
+
 ## Comparação editorial dos capítulos 22–30
 
 Cada original foi lido integralmente antes da substituição. Os nove capítulos conservam todas as divisões de cena originais; isso foi verificado automaticamente como apoio, não como substituto da comparação narrativa. A comparação editorial manteve as ações, participantes, informações relevantes e desfechos descritos abaixo.
@@ -83,13 +94,13 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Pendências de continuidade
 
 - Capítulo 31 chama a voz do Slayer de “a mesma voz do rádio”, embora os capítulos 29–30 atribuam a transmissão operacional ao controle da nave e a preparação a Shockwave. Conferir o restante do contexto ao iniciar a fase 2; não alterar silenciosamente a identidade do transmissor.
-- A fase 1 anterior apresenta reduções e fusões de seções nos capítulos 11–18. Isso não prova perda de conteúdo, mas exige comparação integral com `dea9908` antes de certificar preservação. O PR #241 revisou 19–21; esses textos também precisam de auditoria, sem substituir o trabalho recente do autor por versões antigas.
+- As cenas ausentes em 1–18 foram recuperadas. O PR #241 revisou 19–21; esses textos também precisam de auditoria, sem substituir o trabalho recente do autor por versões antigas.
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
 
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 11–21 e 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 19–21 e 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -98,4 +109,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Começar pela auditoria integral do capítulo 11 contra `dea9908`, avançar por 11–21 e registrar acontecimentos preservados ou restaurados em cada um. Os capítulos 22–30 já estão incorporados, comparados e commitados; não reaplicar seus rascunhos. Depois de verificar a fase 1, ler integralmente o capítulo 31 (somente seu início foi consultado) e prosseguir em lotes até 60. As fases 3–5 exigem leitura completa das respectivas instruções nos comentários da issue #239 antes da execução.
+Começar pela auditoria integral do capítulo 19 contra `dea9908`, avançar por 19–21 e registrar acontecimentos preservados ou restaurados em cada um. Os capítulos 22–30 já estão incorporados, comparados e commitados; não reaplicar seus rascunhos. Depois de verificar a fase 1, ler integralmente o capítulo 31 (somente seu início foi consultado) e prosseguir em lotes até 60. As fases 3–5 exigem leitura completa das respectivas instruções nos comentários da issue #239 antes da execução.
