@@ -4,7 +4,7 @@ Fonte da escaleta e dos critérios: [issue #235](https://github.com/Lucas-Belucc
 
 ## Situação editorial
 
-Os capítulos 134–150 estão em revisão no ramo `codex/arco26-150`. Os capítulos 1–133 permanecem preservados. O texto novo ainda precisa de expansão e revisão individual: a meta da issue é 15–25 minutos de leitura por capítulo, e a versão atual está abaixo dela. A Biblioteca Baluarte calcula a duração em `site/src/main.ts` com **230 palavras por minuto**; portanto, o intervalo exibido de 15–25 minutos corresponde aproximadamente a **3.450–5.750 palavras por capítulo**. Não integrar à `main` antes da revisão, da regeneração do original e dos testes da biblioteca.
+Os capítulos 134–150 foram ampliados e revisados, mantendo os capítulos 1–133. A Biblioteca Baluarte arredonda a duração a partir de **230 palavras por minuto**. Os 17 capítulos finais têm entre **3.336 e 3.521 palavras**, todos com **15 minutos exibidos**. O original foi regenerado a partir das 26 partes; o build e os 14 testes da biblioteca passaram. A revisão de continuidade confirma 150 capítulos consecutivos.
 
 ## Linha de continuidade
 
@@ -20,10 +20,9 @@ Os capítulos 134–150 estão em revisão no ramo `codex/arco26-150`. Os capít
 
 **Arco 27: Tokyo Ghoul — Entre Humanos e Monstros.** O planejamento independente de 200 capítulos está na [issue #227](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/227). A história desse arco começará pelo capítulo 1, sem consumir a numeração de `O Outro Lado`.
 
-## Revisão pendente
+## Conferências de fechamento
 
-1. Ampliar as cenas de 134–150 até a duração alvo mostrada no site, dando a cada capítulo um conflito próprio e consequência verificável, sem repetição para aumentar a contagem.
-2. Conferir calendário, vozes, presença da Baluarte nos 27 quarteirões e regras de acesso à Terra Oca.
-3. Corrigir português e remover repetições entre capítulos de rotina.
-4. Verificar 150 capítulos consecutivos, regenerar o original, executar build e testes do site.
-5. Publicar na `main` e atualizar a issue #235 com o resultado.
+- Kyoto permanece como viagem futura, sem passeio neste arco; a reunião informativa precede a reunião final de responsáveis.
+- A tripulação residente da Infinity embarca; os soldados residentes dos 27 quarteirões permanecem em Kuoh, com apoio local e canal autorizado pela Terra Oca.
+- A Infinity alcança Tóquio no capítulo 150 sem antecipar o primeiro contato do arco 27.
+- Contagem verificada pelo mesmo módulo do site (`dividirCapitulos` e `contarPalavras`); `npm run build` e `npm test` aprovados.
