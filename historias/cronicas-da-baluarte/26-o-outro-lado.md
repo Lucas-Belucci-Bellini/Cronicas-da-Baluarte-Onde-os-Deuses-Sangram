@@ -2544,111 +2544,57 @@ A três quilômetros de distância, o Ddraig parou de senti-la.
 
 ### O mais calado
 
-O Issei escolheu o Ghost porque o Ghost era o mais calado.
+Issei escolheu o Ghost porque o Ghost era o mais calado.
 
-Ele não sabia que se chamava Ghost. Na escola, ele se chamava Simon Riley, terceiro ano, turma C. Na lista de chamada, só Riley. Os professores falavam "Riley" e ele respondia "presente" com uma voz tão grave e tão sem vontade que a sala inteira ficava em silêncio por um segundo depois, como se ele tivesse dito outra coisa.
+Não sabia que ele se chamava Ghost. Na escola, o nome na lista era Simon Riley, terceiro ano, turma C. Os professores chamavam "Riley" e ele respondia "presente" numa voz tão grave e desinteressada que a sala inteira ficava muda por um segundo depois, como se ele tivesse dito alguma outra coisa.
 
-O Issei tinha passado dois dias olhando os transferidos com o caderno debaixo do braço. Tinha descoberto que eles se dividiam em grupos e que cada grupo tinha um jeito. Os da 141, como ele ouviu um deles chamar uma vez sem querer, eram três. O chefe era o de chapéu de pescador, o John Price, que todo mundo, até os professores, chamava de "senhor" sem saber por quê. Tinha o MacTavish, que ria de tudo e era simpático com todo mundo. Tinha o Riley, que não ria de nada. Dos três, o Riley era o mais estranho.
+Issei passara dois dias observando os transferidos com o caderno de matemática debaixo do braço. Descobrira que se dividiam em grupos e que cada grupo tinha um jeito próprio. Os da 141 — como ouvira um deles soltar sem querer no corredor — andavam em três mais próximos. O chefe era o mais velho de chapéu de pescador, John Price, a quem até alguns professores acabavam chamando de "senhor" sem perceber por quê. Tinha o MacTavish, que ria de tudo e falava com meio mundo. E tinha o Riley, que não ria de nada.
 
-Ele nunca falava com ninguém de fora do grupo. Nunca sentava de costas para a porta. Na hora do almoço, comia de pé, na janela, olhando o pátio. E, quando ia embora, ia sozinho. Sempre sozinho. Sempre pelo portão dos fundos. Sempre num horário diferente.
+Riley nunca conversava com ninguém de fora. Nunca sentava de costas para uma porta. No intervalo, comia o lanche de pé junto à janela, vigiando o pátio inteiro. E, na hora de ir embora, saía sempre sozinho, sempre pelo portão dos fundos, sempre num horário diferente.
 
-O Issei achou que, se alguém ia levar ele até algum lugar, era o Riley.
+Issei concluiu que, se alguém ia levá-lo até alguma resposta, era o Riley.
 
-Na manhã anterior, ele tinha cumprido metade da promessa feita à Asia. Encontrara o Kiba no corredor do clube, antes de a Rias chegar, e lhe contara o que o Ddraig sentira na cidade.
+Na manhã anterior, cumprira metade da promessa feita à Asia: interceptara Kiba no corredor do clube antes da chegada de Rias e contara tudo o que Ddraig sentira na cidade. Kiba fechara a porta antes de responder; Asia, preparando chá na mesa, erguera os olhos ao ouvir a palavra *dragões*, mas não dissera "eu avisei", embora tivesse todo o direito. Kiba propusera contar à Rias naquela mesma tarde. Issei concordara, só que a reunião de Rias com Sona esticou demais e, no dia seguinte, ao vê-la ainda cansada, ele quis esperar por algo mais sólido do que um "talvez".
 
-O Kiba fechou a porta antes de responder. A Asia estava na mesa, preparando chá. Ela ergueu os olhos quando ouviu a palavra “dragões” e não disse “eu avisei”, embora tivesse todo o direito.
+Na saída da escola, Kiba segurou a alça da mochila dele antes que sumisse no corredor.
 
 **Kiba:**
 
-— O Ddraig reconheceu algum deles?
+— Você prometeu contar. Se quiser ir atrás de alguma pista, eu vou junto.
 
 **Issei:**
 
-— É justamente isso. Ele disse que não conhece. Um é pequeno e fica perto de um transferido. O outro é grande. Chamou o grande de rei.
+— Eu sei. Só quero checar uma coisa rápida. Não vou brigar com ninguém. Só olhar.
 
-O Kiba olhou para a janela, depois para o braço esquerdo do Issei.
-
-**Kiba:**
-
-— E o que você quer fazer com essa informação?
-
-**Issei:**
-
-— Descobrir quem são. Se a Buchou estiver cercada por gente que ela nem consegue enxergar, eu quero poder dizer pelo menos um nome.
-
-**Asia:**
-
-— Isso é diferente de ir atrás de um deles sozinho.
-
-O Issei fez uma careta. Ela se lembrava de cada palavra da conversa da madrugada.
-
-**Kiba:**
-
-— A gente conta para a Rias. O que Ddraig sentiu é informação, mesmo sem saber se eles são inimigos.
-
-**Issei:**
-
-— Hoje. Quando ela terminar a reunião com a Sona. Eu conto.
-
-Não contou naquele dia. A reunião se estendeu, a Akeno precisou da Rias para refazer a proteção da sala, e quando o grupo voltou a se reunir já era tarde. No dia seguinte, Issei levou o caderno para a escola. Pensou em abrir na frente da Buchou três vezes. Em todas, viu o quanto ela ainda parecia cansada e quis aparecer com algo mais sólido que a palavra “talvez”.
-
-O Kiba percebeu. Não o pressionou diante dos outros. Na saída, segurou a alça da mochila dele.
-
-**Kiba:**
-
-— Você prometeu contar. Eu posso ir com você.
-
-**Issei:**
-
-— Eu sei. Só quero confirmar uma coisa primeiro.
-
-**Kiba:**
-
-— Issei.
-
-**Issei:**
-
-— Não vou brigar com ninguém. Só observar.
-
-O Kiba soltou a mochila, sem gostar da resposta.
-
-**Kiba:**
-
-— Então me liga se acontecer qualquer coisa. Qualquer coisa mesmo.
-
-O Issei guardou o número na discagem rápida. Tinha dito “só observar” com sinceridade. Naquele momento, acreditava que conseguiria fazer exatamente isso.
+Kiba soltou a alça sem gostar nada da resposta, mas fez Issei prometer que ligaria na mesma hora se acontecesse qualquer coisa. Issei colocou o número dele na discagem rápida e jurou para si mesmo que seria apenas uma caminhada de observação.
 
 ### Seguindo
 
-Na quinta-feira, às quatro e dez, o Riley saiu pelo portão dos fundos.
+Na quinta-feira, às quatro e dez, Riley atravessou o portão dos fundos.
 
-O Issei saiu trinta segundos depois. Ele tinha treinado aquilo na cabeça a noite inteira. Trinta segundos. Distância de meio quarteirão. Nunca olhar direto. Fingir que estava indo para a loja de conveniência. Ele tinha visto num filme.
+Issei saiu trinta segundos depois. Ensaiara o plano na cabeça a noite inteira: trinta segundos de atraso, meio quarteirão de distância, jamais encarar direto, fingir que ia comprar alguma coisa na loja de conveniência. Exatamente como nos filmes.
 
-O Riley andava devagar. Não olhava para trás. Mão no bolso. Mochila num ombro. Parecia um aluno qualquer voltando para casa.
+Riley caminhava sem pressa, mão no bolso, mochila pendurada num ombro só, sem olhar para trás nenhuma vez — um estudante comum voltando para casa.
 
-Ele atravessou a rua do mercado. O Issei atravessou também, meio quarteirão atrás.
+Cruzou a rua do mercado; Issei cruzou meio quarteirão atrás. Dobrou a esquina da padaria; Issei dobrou também. Passou pela lavanderia, pelo salão, pela oficina de bicicletas; Issei seguiu olhando vitrines de esguelha como quem escolhe aro de bicicleta.
 
-Ele virou na rua da padaria. O Issei virou.
+Na esquina seguinte, Riley parou um segundo para olhar o celular. Issei estacou na calçada oposta, fingindo admirar sapatos numa vitrine enquanto acompanhava pelo reflexo do vidro.
 
-Ele passou pela frente da lavanderia, do salão de beleza, da loja de bicicleta. O Issei passou também, fingindo olhar as bicicletas, de canto de olho.
+Riley guardou o aparelho e dobrou a esquina.
 
-Ele parou numa esquina, olhando o celular. O Issei parou do outro lado da rua, de frente para uma vitrine de sapatos, e ficou olhando o reflexo dele no vidro.
+Issei contou até cinco, atravessou a rua quase trotando e virou no mesmo canto.
 
-O Riley guardou o celular e virou a esquina.
+A rua adiante era comprida, reta, sem nenhuma travessa lateral por uns cem metros. De um lado erguia-se o muro alto e liso de uma fábrica desativada; do outro alinhavam-se casas com portões altos e cadeados fechados.
 
-O Issei contou até cinco, atravessou a rua quase correndo e virou a mesma esquina.
+Não havia ninguém.
 
-A rua do outro lado da esquina era comprida. Reta. Sem nenhuma entrada lateral durante uns cem metros. De um lado, um muro alto de uma fábrica velha. Do outro, uma fileira de casas com portão fechado.
+Issei parou no meio da calçada.
 
-Não tinha ninguém.
+Olhou até o fim da reta: vazia. Olhou o muro: alto demais e sem apoio. Olhou os portões: todos trancados por fora. Olhou para os telhados: nada.
 
-O Issei parou no meio da calçada.
+Dez segundos. Ficaram no máximo dez segundos entre eles, e Riley sumira no meio de uma rua reta sem saída.
 
-Olhou para a frente. Ninguém. Olhou para o muro. Liso, alto, sem nada para subir. Olhou para os portões. Fechados, todos, com cadeado. Olhou para cima. Nada.
-
-Dez segundos. Ele tinha ficado dez segundos atrás do Riley, no máximo. E o Riley tinha sumido numa rua de cem metros, reta, sem saída.
-
-O Issei ficou ali parado, de mochila, com o coração batendo nas orelhas.
+Issei permaneceu parado com a mochila nas costas e o coração martelando nos ouvidos.
 
 ### Atrás
 
@@ -2656,25 +2602,23 @@ O Issei ficou ali parado, de mochila, com o coração batendo nas orelhas.
 
 — Volta pra casa, garoto.
 
-A voz veio de trás dele.
+A voz veio das costas dele.
 
-Não do lado. Não de longe. De trás. A meio metro. Baixa e grave, a mesma voz que dizia "presente" na chamada da turma C.
+Não da esquina, não de longe — a meio metro atrás da nuca. Baixa, seca, a mesma voz que respondia "presente" na chamada da turma C.
 
-O Issei virou tão rápido que quase caiu.
+Issei girou nos calcanhares tão rápido que quase perdeu o equilíbrio.
 
-O Riley estava ali. De uniforme. Mochila num ombro. Mão no bolso. Exatamente do jeito que estava quando virou a esquina, só que agora atrás do Issei, entre ele e a esquina por onde o Issei tinha vindo. Como se tivesse estado ali o tempo todo.
+Riley estava plantado ali, de uniforme completo, mochila num ombro só e mão no bolso, bloqueando exatamente a esquina por onde Issei acabara de entrar. Como se tivesse nascido naquele ponto da calçada.
 
-A camuflagem não tinha falhado. O Issei não via máscara, nem fuzil, nem nada. Via um aluno alto, de cabelo curto loiro, com uma cara comum, de olhos azuis, olhando para ele sem expressão nenhuma.
+A camuflagem não oscilou. Issei não viu máscara de caveira nem fuzil; viu um jovem alto de cabelos loiros curtos, rosto comum e olhos azuis completamente inexpressivos.
 
-Mas o jeito de olhar não era comum.
+Mas o jeito de olhar não tinha nada de comum.
 
-O Issei já tinha sido olhado por gente perigosa. O Kokabiel tinha olhado para ele. O Vali tinha olhado para ele. O Riser. A Raynare. Ele conhecia aquele olhar de quem estava medindo se valia a pena.
-
-O Riley não estava medindo nada. O Riley já tinha medido. Muito antes. Talvez dois dias antes, quando o Issei começou a olhar.
+Issei já encarara gente perigosa de perto — Kokabiel, Vali, Riser, Raynare. Conhecia aquele olhar que avalia o adversário para decidir quanto trabalho ele vai dar. Riley não estava medindo nada. Já tinha medido tudo dois dias atrás, no instante em que Issei começara a observá-lo na escola.
 
 **Issei:**
 
-— Eu... eu só estava...
+— Eu... só estava...
 
 **Ghost:**
 
@@ -2686,27 +2630,25 @@ O Riley não estava medindo nada. O Riley já tinha medido. Muito antes. Talvez 
 
 **Ghost:**
 
-— A loja de conveniência é pro outro lado.
+— A loja de conveniência fica pro lado oposto.
 
-O Issei abriu a boca e fechou.
+Issei abriu a boca e fechou sem som.
 
-O Riley não chegou mais perto. Não ameaçou. Não fez nada. Só ficou ali, de pé, olhando.
-
-Dentro do braço do Issei, o Ddraig estava parado. Atento. O Issei sentia ele atento. Mas o Ddraig não falou nada.
+Riley não avançou um passo nem ergueu o tom. Apenas ficou parado ali, imóvel. Dentro do braço de Issei, Ddraig continuava desperto e atento em silêncio absoluto.
 
 **Ghost:**
 
 — Volta pra casa, garoto.
 
-Disse a mesma coisa. Do mesmo jeito. Como se fosse a única coisa que tinha para dizer.
+Repetiu as mesmas palavras, no mesmo tom, como se não houvesse mais nada a negociar.
 
-E o Issei voltou.
+E Issei voltou.
 
-Passou do lado dele, devagar, sem tirar os olhos dele, de costas para a rua comprida. Virou a esquina. E só aí virou de frente e andou. Rápido. Sem correr, porque correr ia ser pior.
+Passou ao lado dele devagar, de lado para não dar as costas até alcançar a esquina. Só então virou de frente e acelerou o passo — sem correr, porque correr seria pior.
 
-Na metade do caminho para casa, ele percebeu uma coisa e parou no meio da calçada.
+Na metade do caminho até os Hyoudou, estacou no meio da calçada quando o detalhe finalmente caiu na ficha.
 
-Ele não tinha ouvido um passo. Nenhum. Nem quando o Riley chegou atrás dele, nem quando ele estava lá. A rua estava em silêncio, de tarde, e um homem do tamanho do Riley tinha chegado a meio metro das costas dele sem fazer barulho nenhum.
+Não ouvira um único passo. Nenhum raspar de sola no asfalto, num fim de tarde silencioso, enquanto um sujeito daquele tamanho se colocava a meio metro das suas costas.
 
 **Ddraig:**
 
@@ -2720,89 +2662,17 @@ Ele não tinha ouvido um passo. Nenhum. Nem quando o Riley chegou atrás dele, n
 
 *Esse aí é dos bons.*
 
-### A conversa que ficou faltando
-
-Quando chegou em casa, Issei encontrou Asia na sala, tentando terminar uma atividade de matemática. Ela levantou os olhos quando ouviu a porta.
-
-**Asia:**
-
-— Você chegou.
-
-— Cheguei.
-
-Ele deixou a mochila perto da escada. Tinha imaginado várias maneiras de contar o que acontecera. Nenhuma delas parecia boa agora que havia alguém esperando uma resposta.
-
-— Eu fiz uma coisa meio idiota.
-
-Asia colocou o lápis sobre a mesa.
-
-— O que aconteceu?
-
-Issei contou que havia tentado seguir um dos estudantes e que o rapaz o mandara voltar para casa. Não tentou apresentar aquilo como uma vitória. Não tinha descoberto o que queria descobrir e havia incomodado alguém que não lhe devia explicações.
-
-**Asia:**
-
-— Você está bem?
-
-— Estou.
-
-— E o Kiba sabe?
-
-Issei baixou os olhos.
-
-— Ainda não.
-
-Asia esperou. Ele sabia o que ela estava esperando.
-
-— Eu vou falar com ele.
-
-— Obrigada.
-
-Ela voltou à atividade. Issei ficou de pé por alguns segundos, sem saber se a conversa tinha terminado.
-
-— Você não vai brigar comigo?
-
-— Você já sabe que fez uma coisa errada.
-
-Ele puxou uma cadeira e sentou.
-
-**Issei:**
-
-— O que você está fazendo?
-
-— Frações.
-
-— Ah.
-
-Asia sorriu.
-
-— Você pode me ajudar?
-
-Issei olhou para a folha. Descobriu que sabia resolver a primeira questão, mas não a segunda. Os dois passaram alguns minutos tentando entender o enunciado.
-
-Mais tarde, quando conversou com Kiba, pediu desculpas por não ter ouvido o conselho dele. Kiba não exigiu uma explicação longa.
-
-**Kiba:**
-
-— Da próxima vez, converse comigo antes de decidir.
-
-**Issei:**
-
-— Tá.
-
-Não era uma promessa de que nunca mais faria uma escolha ruim. Era uma promessa de que tentaria não transformar os amigos em espectadores das consequências.
+Quando chegou em casa, encontrou Asia sentada à mesa da sala tentando resolver uma lista de frações. Issei largou a mochila ao pé da escada e não inventou desculpa nenhuma: admitiu que fizera besteira ao seguir um dos alunos novos e que fora mandado de volta antes mesmo de descobrir qualquer coisa. Asia apenas perguntou se ele estava inteiro, lembrou da promessa feita a Kiba e pediu ajuda na primeira questão de matemática antes de deixá-lo subir. Mais tarde, no clube, Issei pediu desculpas ao amigo também. Kiba só assentiu e pediu que, da próxima vez, não decidisse por conta própria.
 
 ### A 141
 
-O Ghost chegou na casa pequena às quatro e quarenta.
+Ghost cruzou os fundos da casa pequena às quatro e quarenta, desceu pelo portal do porão e subiu ao convés da 141.
 
-Entrou pela porta dos fundos, desceu pelo porão, passou pelo portal e subiu para o convés da 141, onde o Price estava sentado na mesa de sempre, com o mapa de Kuoh aberto, e o Soap estava jogando paciência com um baralho velho.
-
-O Ghost tirou a camuflagem com dois toques. A máscara de caveira apareceu de novo. Ele se encostou na parede.
+Price analisava o mapa de Kuoh aberto sobre a mesa; Soap jogava paciência no canto com um baralho gasto. Com dois toques na placa do antebraço, Ghost desligou a projeção. A máscara de caveira e o equipamento tático voltaram ao lugar enquanto ele encostava na parede.
 
 **Price:**
 
-— E aí?
+— E então?
 
 **Ghost:**
 
@@ -2810,11 +2680,11 @@ O Ghost tirou a camuflagem com dois toques. A máscara de caveira apareceu de no
 
 **Soap:**
 
-— O de cabelo castanho? O da ruiva?
+— O de cabelo castanho da ruiva?
 
 **Ghost:**
 
-— Esse.
+— Esse mesmo.
 
 **Price:**
 
@@ -2822,37 +2692,37 @@ O Ghost tirou a camuflagem com dois toques. A máscara de caveira apareceu de no
 
 **Ghost:**
 
-— Até a rua da fábrica velha. Trinta segundos atrás. Meio quarteirão. Fingiu olhar bicicleta, fingiu olhar sapato. Usou o reflexo da vitrine.
+— Rua da fábrica velha. Trinta segundos de atraso, meio quarteirão de distância. Fingiu olhar bicicleta, fingiu olhar sapato. Usou o reflexo da vitrine para me acompanhar.
 
-O Soap riu, de leve.
+Soap soltou uma risada curta.
 
 **Soap:**
 
-— Usou o reflexo da vitrine. Que fofo.
+— Reflexo da vitrine. Que bonitinho.
 
 **Ghost:**
 
-— Não é fofo. É certo. É o que você faz quando não sabe fazer.
+— Não é bonitinho. É o básico certo quando você não tem treino nenhum.
 
-O Price dobrou o mapa.
+Price dobrou o mapa com cuidado.
 
 **Price:**
 
-— E o que você fez?
+— O que você fez?
 
 **Ghost:**
 
-— Fiquei atrás dele. Mandei ele voltar pra casa.
+— Fechei atrás dele e mandei ir para casa.
 
 **Price:**
 
-— E ele voltou?
+— E foi?
 
 **Ghost:**
 
-— Voltou. De costas, olhando pra mim, até virar a esquina. Não correu.
+— De costas até a esquina, sem tirar o olho de mim. Não saiu correndo.
 
-O Price ficou um tempo calado.
+Price ficou quieto por alguns segundos antes de pedir a leitura completa.
 
 **Price:**
 
@@ -2860,7 +2730,7 @@ O Price ficou um tempo calado.
 
 **Ghost:**
 
-— Coragem, tem. Muita. Treino, nenhum. Nada. Zero. Ele andava fazendo barulho com o sapato. Atravessou a rua sem olhar. Parou numa esquina sem verificar o que tinha do outro lado. Se fosse uma operação, morria na segunda rua.
+— Coragem, sobra. Treinamento, zero. Faz barulho com o sapato, cruza rua sem checar ângulo e dobra esquina cega. Numa operação real, morria na segunda quadra.
 
 **Price:**
 
@@ -2868,9 +2738,9 @@ O Price ficou um tempo calado.
 
 **Ghost:**
 
-— Mas não correu.
+— Não correu.
 
-O Price olhou para o Soap. O Soap tinha parado de jogar.
+Soap largou a carta na mesa, olhando de um para o outro.
 
 **Price:**
 
@@ -2882,75 +2752,47 @@ O Price olhou para o Soap. O Soap tinha parado de jogar.
 
 **Soap:**
 
-— E o que a gente faz?
+— E o que fazemos?
 
-O Price pensou. Pensou de verdade. Olhando o mapa dobrado em cima da mesa.
+Price pensou por um instante sobre o mapa dobrado.
 
 **Price:**
 
-— Nada. A gente não faz nada com o garoto. Ninguém encosta nele. Ninguém assusta mais do que o Ghost já assustou. Ele é um garoto curioso numa escola. A gente deixa ele ser curioso.
+— Nada. Ninguém cerca a casa do garoto, ninguém ameaça a família dele. É só um moleque curioso tentando proteger a turma dele.
 
-O comunicador sobre a mesa acendeu com um ponto verde. O Price tocou nele, e a voz do Slayer veio da outra ponta. Não parecia alguém que tivesse sido acordado; parecia alguém que já estava trabalhando havia horas.
+Um ponto verde piscou no comunicador da mesa. Price abriu o canal, e a voz seca do Slayer preencheu o compartimento.
 
 **Slayer:**
 
-— O Arthur falou comigo sobre o dragão no braço do Issei. E agora vocês estão me dizendo que ele seguiu o Ghost. Quanto ele viu?
+— Arthur avisou sobre o dragão no braço dele. Quanto o garoto viu?
 
 **Ghost:**
 
-— Um estudante desaparecendo na esquina. Depois viu minha cara de estudante. Mais nada.
+— Um aluno sumindo na esquina e depois meu disfarce comum. Só isso.
 
 **Slayer:**
 
-— Para um garoto com Ddraig no braço, “mais nada” já é o bastante para fazer perguntas. Price, eu não quero uma patrulha cercando a casa dele. A família não tem culpa da nossa operação.
+— Já chega para ele voltar a perguntar. Mantém a família fora disso. Se perguntar de novo, responde o que der. Se não puder, diz que não pode. O dragão fareja mentira.
 
 **Price:**
 
-— Já dei essa ordem.
+— E a garota ruiva?
 
 **Slayer:**
 
-— Ótimo. E se ele voltar, ninguém põe a mão nele. O Issei atravessou coisa demais para ser tratado como alvo só porque está prestando atenção. A Rias ainda nem sabe que estamos aqui de verdade. Quero falar com ela antes de alguma das nossas equipes resolver improvisar diplomacia na calçada.
+— Eu falo com ela depois.
 
-Soap ergueu a sobrancelha para Ghost. Ghost não reagiu.
-
-**Ghost:**
-
-— Eu mandei ele voltar para casa. Só isso.
-
-**Slayer:**
-
-— Fez certo. Na próxima vez, se ele fizer uma pergunta, responda a que você puder. Se não puder, diga que não pode. O garoto vai farejar uma mentira a quilômetros, mesmo sem o dragão ajudar.
-
-**Price:**
-
-— E o contato com a Rias?
-
-O Slayer olhou para alguma coisa fora da câmera. Uma tela, talvez. Quando respondeu, o tom estava menos militar.
-
-**Slayer:**
-
-— Eu cuido disso. Já deixamos ela andando em círculos tempo suficiente.
-
-O ponto verde apagou. Soap empurrou uma carta sobre a mesa, sem olhar para ela.
+O canal desligou. Soap empurrou uma carta para o monte sem olhar para ela.
 
 **Soap:**
 
-— Ele fala bastante quando envolve os garotos.
-
-**Ghost:**
-
-— Ele fala bastante sempre que acha que alguém pode fazer besteira.
-
-**Ghost:**
-
-— E quando ele chegar perto demais?
+— O chefe anda econômico até demais pelo rádio, mas pelo menos não deixou ninguém cercar o quarteirão. — Virou para Ghost. — E se o garoto chegar perto demais da casa?
 
 **Price:**
 
-— Aí a gente vê.
+— Aí nós resolvemos na hora.
 
-O Ghost não respondeu. Mas ficou ali encostado na parede, olhando para o nada, e o Soap, que conhecia ele havia muito tempo, percebeu que, por baixo da máscara, o Ghost estava quase achando graça.
+Ghost não respondeu. Ficou encostado à parede olhando para o vazio, e Soap — que o conhecia havia anos demais para não notar — percebeu que, por trás da máscara de caveira, o tenente estava quase achando graça do garoto.
 
 <!-- fim do capítulo 7 -->
 
@@ -2958,51 +2800,43 @@ O Ghost não respondeu. Mas ficou ali encostado na parede, olhando para o nada, 
 
 ### O conselho estudantil
 
-A sala do conselho estudantil da Academia Kuoh ficava no terceiro andar do prédio novo, no fim do corredor, e era a sala mais arrumada da escola.
+A sala do conselho estudantil ficava no terceiro andar do prédio novo, bem no fim do corredor, e era o cômodo mais organizado da Academia Kuoh.
 
-Tinha uma mesa comprida. Cadeiras iguais. Armários de arquivo de metal cinza, com etiqueta em cada gaveta. Uma planta num vaso que alguém regava todo dia às sete e meia. E, na cabeceira da mesa, sentada com as costas retas e os óculos na ponta do nariz, a presidente do conselho, Souna Shitori.
+Mesa comprida, cadeiras alinhadas, arquivos de aço cinza com etiquetas datilografadas em cada gaveta e uma samambaia junto à janela regada sempre às sete e meia em ponto. Na cabeceira sentava-se a presidente, Souna Shitori — postura reta, óculos apoiados no nariz fino. Para o colégio, uma aluna exemplar; para quem conhecia o outro lado da cidade, Sona Sitri, herdeira de uma das casas mais antigas do Submundo e amiga — além de rival desde a infância — de Rias Gremory.
 
-Para a escola, ela se chamava Souna Shitori. Para quem sabia, ela se chamava Sona Sitri, herdeira da casa Sitri, uma das famílias de demônios mais antigas do Submundo, e a melhor amiga, e a maior rival, da Rias Gremory desde que as duas eram crianças.
-
-Do lado dela, de pé, a vice-presidente, Tsubaki Shinra. Alta, séria, de óculos também, segurando uma pilha de pastas.
+Ao lado dela permanecia Tsubaki Shinra, vice-presidente, alta, séria e segurando uma pilha grossa de dossiês.
 
 **Tsubaki:**
 
-— São sessenta e oito, presidente.
+— Sessenta e oito pastas, presidente.
 
 **Sona:**
 
-— Eu sei quantos são, Tsubaki.
+— Eu sei o número, Tsubaki.
 
 **Tsubaki:**
 
-— Eu terminei de revisar as últimas onze hoje de manhã.
+— Terminei de revisar as últimas onze agora de manhã.
 
 **Sona:**
 
-— E?
+— E então?
 
-A Tsubaki pôs a pilha de pastas na mesa. Abriu a de cima. Depois a de baixo. Depois mais três, espalhadas, lado a lado.
+Tsubaki pousou o maço na mesa, abriu a pasta de cima, depois a de baixo e alinhou outras três lado a lado.
 
 **Tsubaki:**
 
-— Todas iguais.
+— Idênticas.
 
-A Sona tirou os óculos, limpou nas mangas e pôs de novo.
+Sona tirou os óculos, limpou as lentes na manga do blazer e tornou a colocá-los.
 
 **Sona:**
 
-— Iguais como?
+— Idênticas em que sentido?
 
 **Tsubaki:**
 
-— Perfeitas.
-
-Ela apontou.
-
-**Tsubaki:**
-
-— Histórico escolar. Notas. Certidão. Carta de transferência. Atestado médico. Comprovante de endereço. Assinatura dos responsáveis. Tudo. Carimbo no lugar certo. Data no formato certo. Nenhuma rasura. Nenhum erro de digitação. Nenhum campo em branco.
+— Perfeitas demais. Histórico escolar, boletins, certidões, cartas de transferência, atestados médicos, comprovantes de endereço e autorizações dos responsáveis. Todos os carimbos no ângulo exato. Datas no mesmo padrão. Nenhuma rasura, nenhum erro de digitação, nenhum campo em branco.
 
 **Sona:**
 
@@ -3010,109 +2844,97 @@ Ela apontou.
 
 **Tsubaki:**
 
-— Em nenhuma das sessenta e oito, presidente. Eu procurei.
+— Em nenhuma das sessenta e oito. Eu conferi linha por linha.
 
-A Sona pegou uma das pastas. Abriu. Leu. Fechou. Pegou outra. Leu. Fechou.
-
-**Sona:**
-
-— Tsubaki. Quantas transferências a gente recebe por ano, normalmente?
-
-**Tsubaki:**
-
-— Umas quinze, vinte.
+Sona pegou uma pasta, folheou, fechou e repetiu com outra.
 
 **Sona:**
 
-— E quantas vêm sem nenhum erro?
+— Tsubaki, quantas transferências recebemos num ano comum?
 
 **Tsubaki:**
 
-— Nenhuma. Nunca. Sempre falta alguma coisa. O atestado vem vencido. O carimbo vem torto. A mãe assina no lugar do pai. A escola antiga escreve o nome errado. Sempre.
+— Entre quinze e vinte.
+
+**Sona:**
+
+— Quantas chegam sem um único erro?
+
+**Tsubaki:**
+
+— Nunca chegou nenhuma. Sempre falta um atestado vencido, um carimbo torto, o nome da mãe trocado com o do pai ou a escola anterior errando uma sílaba. Sempre.
 
 **Sona:**
 
 — Sempre.
 
-Ela fechou a pasta e pôs em cima das outras.
+Ela fechou a última pasta em cima da pilha.
 
 **Sona:**
 
-— Nenhuma escola de verdade manda papel assim. Nenhuma família de verdade manda papel assim. Isso aqui não foi feito por gente.
+— Nenhuma secretaria comum produz sessenta e oito pastas assim. Isso não passou pela mão de gente comum.
 
 ### O Saji
 
-A porta abriu. O Saji Genshirou entrou de costas, carregando duas caixas de papelão empilhadas, com o queixo apoiado em cima para não deixar cair.
+A porta abriu com um empurrão de costas. Saji Genshirou entrou equilibrando duas caixas de papelão apoiadas contra o queixo.
 
 **Saji:**
 
-— Presidente, trouxe as fichas do clube de natação, onde a senhora quer que...
+— Presidente, trouxe as fichas do clube de natação, onde a senhora quer que eu...
 
-Ele viu as pastas espalhadas na mesa. Viu a cara da Sona. Viu a cara da Tsubaki.
+Parou no meio do passo ao ver o mar de pastas abertas e as expressões fechadas de Sona e Tsubaki.
 
 **Saji:**
 
-— ...eu ponho isso aqui no canto e saio?
+— ...deixo no canto e saio de fininho?
 
 **Sona:**
 
-— Põe no canto. E fica.
+— Deixe no canto e fique.
 
-O Saji pôs as caixas no canto e ficou, de pé, desconfortável, como sempre ficava quando a Sona mandava ele ficar.
-
-**Sona:**
-
-— Saji. Você é da mesma turma de alguns transferidos.
-
-**Saji:**
-
-— Três. O Saijou, o Fujiki e o tal de Cooper.
+Saji largou as caixas e ficou de pé perto da porta, desconfortável como sempre acontecia quando era chamado sem saber por quê.
 
 **Sona:**
 
-— E o que você acha deles?
-
-O Saji pensou.
+— Saji, há transferidos na sua turma.
 
 **Saji:**
 
-— O Saijou é gente boa. Grandão. Me ajudou a carregar o projetor ontem. O Fujiki é engraçado, fala demais, vive comendo. O Cooper eu não sei. Ele senta no fundo e fica olhando a janela.
+— Três. O Saijou, o Fujiki e o tal do Cooper.
 
 **Sona:**
 
-— Nada de estranho?
+— O que você reparou neles?
+
+Saji coçou a nuca, pensando rápido.
 
 **Saji:**
 
-— Estranho como?
-
-A Sona empurrou uma pasta para ele.
+— O Saijou é gente boa, grandalhão, me ajudou a carregar o projetor ontem. O Fujiki é barulhento, vive mastigando alguma coisa e falando pelos cotovelos. O Cooper fica quieto lá no fundo olhando pela janela.
 
 **Sona:**
 
-— Lê isso.
-
-O Saji leu. Demorou. Leu de novo.
+— Nada fora do comum?
 
 **Saji:**
 
-— É uma ficha de transferência.
+— Como assim?
+
+Sona deslizou uma das pastas até ele. Saji leu devagar, virou a folha, leu outra vez.
+
+**Saji:**
+
+— É só uma ficha de transferência.
 
 **Sona:**
 
-— É uma ficha de transferência perfeita. Sessenta e oito fichas perfeitas.
+— Uma ficha impecável. Igual a outras sessenta e sete.
 
 **Saji:**
 
-— Tá, mas...
+— Bom... talvez a escola antiga deles tenha uma secretária muito caprichosa? Ou o programa de intercâmbio cuide bem da papelada?
 
-Ele coçou a cabeça.
-
-**Saji:**
-
-— Vai ver eles tiveram sorte, presidente. Vai ver a escola antiga deles é muito organizada. Vai ver o tal programa de intercâmbio tem uma secretária muito boa.
-
-A Sona olhou para ele por cima dos óculos.
+Sona lançou um olhar curto por cima da armação dos óculos.
 
 **Sona:**
 
@@ -3124,9 +2946,9 @@ A Sona olhou para ele por cima dos óculos.
 
 **Sona:**
 
-— Eu não acredito em sorte.
+— Eu não acredito em coincidência desse tamanho.
 
-O Saji virou a pasta para o lado dele e passou o dedo pela linha do responsável. Leu o nome outra vez, em voz alta.
+Saji inclinou a folha para conferir a linha final.
 
 **Saji:**
 
@@ -3136,119 +2958,65 @@ O Saji virou a pasta para o lado dele e passou o dedo pela linha do responsável
 
 — E pelos outros sessenta e sete.
 
-Ela puxou outra ficha. Depois mais uma. O mesmo nome, escrito com a mesma inclinação, mas não com a mesma tinta. Não parecia uma fotocópia. Alguém tinha se dado ao trabalho de fazer assinaturas diferentes o suficiente para parecerem feitas em dias distintos.
+Ela abriu mais três pastas lado a lado. O mesmo nome em todas, escrito na mesma inclinação — porém com pequenas variações na pressão da caneta, como se alguém tivesse tomado o cuidado de assinar cada uma à mão para não parecer fotocópia.
 
 **Saji:**
 
-— Pode ser o responsável pelo programa de intercâmbio. Isso acontece.
+— Se ele coordena o intercâmbio, assinar por todos faz sentido, presidente. Vai chamar o homem por causa de uma letra bonita?
 
 **Sona:**
 
-— Pode. Quero saber se ele vem à reunião de responsáveis no mês que vem.
+— Por causa de sessenta e oito assinaturas perfeitas sem uma única entrevista prévia com a diretoria.
 
-O Saji ergueu os olhos.
+Tsubaki fechou devagar as pastas espalhadas sobre a mesa.
+
+**Tsubaki:**
+
+— Também acompanhei alguns horários. O Saijou ficou depois da aula ajudando a zeladora a carregar caixas de limpeza. O Fujiki guiou dois calouros perdidos até o laboratório. O Cooper resgatou um gato preso na janela alta da biblioteca.
 
 **Saji:**
 
-— Presidente, você vai chamar um homem por causa de uma assinatura bonita?
-
-**Sona:**
-
-— Por causa de sessenta e oito. E não vou chamar só ele. Vou perguntar à diretoria qual foi a última vez que aceitou uma turma inteira de um único programa sem entrevistar ninguém.
-
-A Tsubaki fechou as pastas que estavam abertas. Não foi um gesto de quem desistiu. Era o jeito dela de impedir que alguém entrasse e visse a mesa.
+— Isso soa mais como ficha de boa conduta, Tsubaki-senpai.
 
 **Tsubaki:**
 
-— Eu também observei as aulas. O Saijou ficou depois do horário para levar material de limpeza à zeladora. O Fujiki ajudou dois alunos do primeiro ano que tinham se perdido. O Cooper pegou um gato que ficou preso na janela da biblioteca.
+— Exatamente. Por isso estamos separando fatos de suspeitas antes de decidir qualquer coisa.
 
-**Saji:**
+Sona assentiu. Era exatamente por essa frieza justa que confiava em Tsubaki.
 
-— Isso parece ficha de boa conduta, Tsubaki-senpai.
+**Sona:**
+
+— Ninguém confronta os transferidos e ninguém os segue na rua. Enquanto eu responder por esta sala, a escola continua sendo uma escola. Vamos mandar apenas um convite formal ao responsável — sem acusações, pedindo uma conversa sobre adaptação e clubes.
+
+Saji soltou o ar aliviado e sugeriu deixar o propósito claro logo na primeira linha, para o homem não achar que se tratava de uma emboscada. Sona concordou de imediato e mandou Tsubaki redigir a carta para a secretaria entregar no dia seguinte, antes de recolher onze pastas numa sacola de papel.
 
 **Tsubaki:**
 
-— Parece. Por isso estou contando. Se a gente transformar qualquer gentileza em suspeita, vai deixar de enxergar o que eles fazem de verdade.
-
-A Sona deu um pequeno aceno. Ela preferia trabalhar com Tsubaki por causa disso: a vice-presidente sabia olhar sem decidir a resposta antes.
+— Vai falar com a Rias agora?
 
 **Sona:**
 
-— Ninguém confronta os transferidos. Ninguém os segue até em casa. A escola continua sendo uma escola enquanto eu estiver nesta sala.
-
-O Saji pareceu aliviado. A Tsubaki, nem tanto.
-
-**Tsubaki:**
-
-— Vai falar com a Rias?
-
-A Sona guardou uma pasta na sacola de papel.
-
-**Sona:**
-
-— Vou ouvir o que ela sabe. Depois decido o que fazer com o que nós sabemos.
-
-### O trabalho de uma presidente
-
-Antes de sair, Sona precisou atender uma estudante que tinha perdido o prazo de inscrição para uma atividade do conselho. A menina entrou pedindo desculpas e segurando uma folha amassada.
-
-Sona leu o documento.
-
-**Sona:**
-
-— Você conversou com a professora responsável?
-
-— Ainda não.
-
-— Então vamos começar por aí.
-
-A estudante explicou que havia entendido errado a data. Sona pediu a Tsubaki que confirmasse se ainda havia vagas. Havia uma.
-
-Quando a menina saiu, agradecendo, Sona ficou olhando para a folha amassada.
-
-**Tsubaki:**
-
-— Um erro normal.
-
-**Sona:**
-
-— Sim.
-
-O contraste com as pastas dos transferidos era evidente, mas Sona não queria confundir uma irregularidade administrativa com uma conclusão sobre o caráter de alguém.
-
-**Sona:**
-
-— Nosso trabalho continua sendo receber estudantes. Inclusive aqueles que não entendemos.
-
-Tsubaki assentiu.
-
-— E se as explicações não forem suficientes?
-
-— Vamos tratar disso quando tivermos explicações.
-
-Sona colocou a folha na pasta da atividade. A escola não podia deixar de funcionar por causa de uma dúvida que ainda não sabia resolver.
+— Vou ouvir o que ela descobriu antes de decidirmos o próximo passo.
 
 ### Rias e Sona
 
-A Sona foi até o prédio velho no fim da tarde, sozinha, com as pastas numa sacola de papel.
+Sona subiu as escadas rangentes do prédio velho no fim da tarde, carregando a sacola contra o peito.
 
-Subiu a escada de madeira que rangia. Bateu duas vezes na porta do clube. A Akeno abriu, viu quem era, e não sorriu do jeito que costumava sorrir para a Sona. Sorriu de um jeito cansado.
+Bateu duas vezes. Quando Akeno abriu, não havia no rosto dela o sorriso provocador de sempre — apenas um cansaço contido.
 
 **Akeno:**
 
-— Sona-sama. A Rias está esperando você.
+— Sona-sama. A Rias estava te esperando.
 
 **Sona:**
 
-— Ela não sabia que eu vinha.
+— Eu não avisei que vinha.
 
 **Akeno:**
 
-— Ela está esperando você faz duas semanas. Ela só não sabia que era hoje.
+— Ela te espera há duas semanas. Só não sabia que seria hoje.
 
-A Rias estava na mesa do fundo, com o caderno vermelho aberto na frente dela. Quando viu a Sona entrar com a sacola, fechou o caderno. Depois abriu de novo.
-
-As duas se olharam. Elas se conheciam havia tanto tempo que não precisavam de muita conversa para saber que estavam pensando a mesma coisa.
+Na mesa dos fundos, Rias mantinha o caderno vermelho aberto diante de si. Ao ver a sacola de papel nas mãos da amiga, fechou a capa, depois tornou a abrir. Conheciam-se desde crianças; bastava um olhar para saberem por que estavam ali.
 
 **Sona:**
 
@@ -3258,43 +3026,29 @@ As duas se olharam. Elas se conheciam havia tanto tempo que não precisavam de m
 
 — Os transferidos.
 
-A Sona tirou as pastas da sacola e pôs em cima da mesa. A Rias empurrou o caderno vermelho para o lado delas.
+Durante meia hora quase não falaram, trocando caderno e pastas em silêncio. Sona examinou as setenta e quatro voltas na rua estreita e a vigília na esquina; Rias conferiu os carimbos sem desvio, as datas exatas e a ausência absoluta de erros humanos.
 
-Ficaram meia hora em silêncio, lendo o que a outra tinha.
-
-A Sona leu a tabela. As setenta e quatro voltas. A noite na esquina. A Rias leu as fichas. Os carimbos. As datas. A falta de erros.
-
-Depois a Akeno contou. Contou de novo o que tinha contado para a Rias. O segundo inteiro. As vinte espadas. As cinquenta armas. A Sona ouviu sem interromper, o que era raro, e quando a Akeno terminou, ela ficou olhando para a janela, para o pátio, que estava vazio.
+Depois Akeno repetiu o relato do segundo inteiro no pátio: pelo menos vinte espadas e cinquenta armas de fogo ocultas sob os uniformes escolares. Sona ouviu sem interromper uma única vez, fitando o pátio vazio pela vidraça quando ela terminou.
 
 **Sona:**
 
-— Você tem certeza?
+— Você tem certeza absoluta desse número?
 
 **Akeno:**
 
-— Tenho.
+— Absoluta.
+
+Sona retirou os óculos e ficou segurando a armação entre os dedos.
 
 **Sona:**
 
-— Vinte espadas.
+— Rias... isso pode ser outra facção.
 
-**Akeno:**
-
-— No mínimo.
-
-A Sona tirou os óculos de novo. Dessa vez não limpou. Só ficou segurando.
+Era a primeira vez que alguém colocava aquilo em palavras.
 
 **Sona:**
 
-— Rias. Isso pode ser outra facção.
-
-Era a primeira vez que alguém dizia aquilo em voz alta.
-
-A Rias já tinha pensado. A Akeno também. Mas ninguém tinha dito. E agora a Sona tinha dito, com a voz calma que ela usava para dizer coisas que ela sabia que eram verdade.
-
-**Sona:**
-
-— Três facções assinaram a paz faz poucas semanas. Anjos, anjos caídos e demônios. E agora aparecem sessenta e oito pessoas, armadas, numa escola que é território de duas herdeiras do Submundo. Com papéis que nenhum humano faria. Logo depois da cúpula. Logo depois do Vali sair.
+— Três facções acabaram de assinar a paz. Anjos, caídos e demônios. E logo depois da cúpula, logo depois da partida do Vali, surgem sessenta e oito desconhecidos armados dentro do território de duas herdeiras do Submundo, com documentos que humano nenhum produziria.
 
 **Rias:**
 
@@ -3306,339 +3060,117 @@ A Rias já tinha pensado. A Akeno também. Mas ninguém tinha dito. E agora a So
 
 **Rias:**
 
-— Pode não ser.
+— Ou pode não ser.
 
 **Sona:**
 
-— Pode não ser.
-
-As duas se olharam.
-
-**Sona:**
-
-— Eu devia avisar o meu irmã... a minha irmã. Eu devia avisar o Submundo.
+— Eu devia avisar minha irmã. Avisar o Submundo.
 
 **Rias:**
 
-— Não.
+— Não! — Rias ergueu a mão depressa. — Ainda não, Sona. Por favor.
 
-A Sona levantou a sobrancelha.
+**Sona:**
+
+— Por que não?
 
 **Rias:**
 
-— Ainda não. Por favor.
+— Porque estão aqui há quase duas semanas e não tocaram num único fio de cabelo de ninguém. Não atacaram alunos, não invadiram áreas restritas, não nos procuraram. Vão para a aula, almoçam no refeitório, entram no clube de jardinagem. Se fosse a Brigada do Caos, você sabe que já teriam atacado.
 
 **Sona:**
 
-— Por quê?
-
-A Rias demorou para responder. Olhou para o caderno vermelho. Para as fichas. Para a Akeno.
+— Ou estão aguardando um momento exato.
 
 **Rias:**
 
-— Porque eles estão aqui faz quase duas semanas e não fizeram nada. Nada. Não atacaram ninguém. Não procuraram ninguém. Não mexeram com nenhum aluno. Eles vão para a aula, comem no refeitório, entram no clube de jardinagem. Se fosse a Brigada, Sona, a gente já teria visto. A Brigada não espera.
+— E se nós chamarmos o Submundo agora, e descer uma tropa armada pronta para guerra numa escola cheia de humanos inocentes contra gente que ainda não levantou um dedo contra nós? — Rias sustentou o olhar firme da amiga. — Me dê mais um pouco de tempo. Eu quero descobrir quem eles são antes que alguém decida à força no meu lugar.
+
+Sona recolocou os óculos devagar e reuniu as onze pastas de volta na sacola.
 
 **Sona:**
 
-— Talvez eles estejam esperando o momento certo.
+— Por enquanto. Mas mandei um convite oficial ao responsável deles para conversar nesta próxima semana. E se houver qualquer movimento suspeito — qualquer um, Rias —, eu aviso no mesmo minuto.
 
 **Rias:**
 
-— Talvez. E se a gente avisar o Submundo, e o Submundo mandar alguém, e esse alguém chegar aqui de espada na mão, e eles não forem inimigos... a gente começa uma guerra que não precisava começar. Numa escola. Cheia de humano.
-
-A Sona ficou calada.
-
-**Rias:**
-
-— Me dá mais um tempo. Eu quero saber quem eles são antes de alguém decidir o que eles são.
-
-A Sona pôs os óculos de volta. Juntou as pastas. Guardou na sacola.
-
-**Sona:**
-
-— Por enquanto.
-
-**Rias:**
-
-— Por enquanto.
-
-**Sona:**
-
-— E se acontecer qualquer coisa, Rias. Qualquer coisa. Eu aviso no mesmo minuto.
-
-**Rias:**
-
-— Eu sei.
-
-### O limite de uma suspeita
-
-Sona saiu do clube com a sacola de documentos apoiada contra o peito. Tsubaki a aguardava no corredor. Não perguntou imediatamente o que Rias havia dito. Conhecia a amiga o bastante para saber quando precisava primeiro caminhar em silêncio.
-
-Desceram juntas até o pátio. Já não havia estudantes correndo atrás da bola, mas alguém ainda ensaiava música em uma sala aberta. O som de um instrumento desafinado chegava e desaparecia com o vento.
-
-**Tsubaki:**
-
-— A conversa ajudou?
-
-**Sona:**
-
-— Ajudou a entender por que Rias está hesitando.
-
-**Tsubaki:**
-
-— E você?
-
-Sona ajustou os óculos.
-
-**Sona:**
-
-— Eu continuo sem gostar dos documentos.
-
-**Tsubaki:**
-
-— Isso não era uma resposta.
-
-Sona parou perto da escada.
-
-**Sona:**
-
-— Eu não quero que a escola vire uma disputa sobre quem encontrou primeiro uma irregularidade. Mas também não quero fingir que sessenta e oito matrículas aparecem do nada sem que ninguém precise explicar.
-
-Tsubaki apoiou a mão no corrimão.
-
-**Tsubaki:**
-
-— Então temos duas responsabilidades.
-
-**Sona:**
-
-— Sim. Com os alunos que já estão aqui e com os que acabaram de chegar.
-
-O número sessenta e oito parecia muito diferente quando era dito em voz alta. Não representava somente pastas. Representava pessoas que haviam sido chamadas à frente da classe, que precisavam encontrar salas e entender horários, que poderiam estar escondendo algo ou apenas tentando viver onde ainda não conheciam ninguém.
-
-**Tsubaki:**
-
-— Podemos pedir uma conversa com o responsável pelos intercambistas. Um convite formal. Sem acusação.
-
-**Sona:**
-
-— Se recusarem?
-
-**Tsubaki:**
-
-— Saberemos que recusaram. Nada além disso.
-
-Sona pensou um pouco.
-
-**Sona:**
-
-— Não vamos usar outros estudantes para descobrir coisas sobre eles. Nem fazer perguntas disfarçadas de amizade.
-
-Tsubaki concordou.
-
-**Sona:**
-
-— Podemos preparar as questões que qualquer escola faria. Responsáveis, necessidades dos alunos, adaptação. O restante fica fora da sala do conselho até termos um motivo real.
-
-**Tsubaki:**
-
-— Posso redigir o convite?
-
-**Sona:**
-
-— Pode. Eu reviso antes de enviar.
-
-Continuaram andando. Um estudante as cumprimentou de longe; Sona respondeu com a mesma formalidade de sempre. Só depois de ele passar percebeu que estava carregando a sacola de papéis com força demais. Afrouxou os dedos.
-
-**Sona:**
-
-— Rias estava certa numa coisa.
-
-**Tsubaki:**
-
-— Qual?
-
-**Sona:**
-
-— Se nós errarmos, os alunos vão sofrer primeiro.
-
-**Tsubaki:**
-
-— Então é bom que você esteja pensando neles antes de pensar em vencer a discussão.
-
-Sona não respondeu. Era uma das poucas ocasiões em que ficava satisfeita por sua vice-presidente não tentar concordar com tudo.
-
-### Uma proposta simples
-
-Na sala do conselho, Saji encontrou as duas discutindo a redação do convite. Havia uma folha em branco na mesa e uma xícara de chá esquecida perto do armário.
-
-**Saji:**
-
-— Vocês ainda estão aqui?
-
-**Sona:**
-
-— Estamos preparando uma reunião.
-
-Ele leu a primeira linha da folha.
-
-**Saji:**
-
-— “Solicitamos a presença do responsável pelos estudantes transferidos.” Parece sério.
-
-**Tsubaki:**
-
-— É sério.
-
-**Saji:**
-
-— Não seria melhor dizer que queremos conversar sobre a adaptação deles? Assim a pessoa sabe do que se trata.
-
-Sona olhou para ele.
-
-**Sona:**
-
-— Tem razão.
-
-Saji ficou surpreso com a rapidez da resposta.
-
-**Saji:**
-
-— Eu tenho?
-
-**Sona:**
-
-— Tem. Uma reunião precisa deixar claro o seu propósito.
-
-Tsubaki alterou a frase. Acrescentou que o conselho estudantil podia oferecer orientações sobre os clubes e as atividades da escola. Também perguntou se havia necessidades específicas que a administração ainda não conhecia.
-
-Quando terminou, leu o texto em voz alta. Não havia ameaças, nem suposições, nem perguntas impossíveis de responder. Havia um pedido de conversa.
-
-Sona assinou o documento e o deixou preparado para a secretaria.
-
-**Sona:**
-
-— Se houver um problema, começaremos por ouvir. Se não houver, teremos dado as boas-vindas como deveríamos ter feito.
-
-Saji recolheu a própria mochila.
-
-**Saji:**
-
-— Então espero que seja só uma reunião chata.
-
-**Tsubaki:**
-
-— Pela primeira vez, acho que todos nós esperamos isso.
+— Eu sei que avisa.
 
 ### Gente que procura erro pequeno
 
-Na Infinity, o Shockwave sabia que as fichas tinham sido lidas.
+Na ponte da Infinity, Shockwave já sabia cada vez que aquelas pastas tinham sido abertas.
 
-Ele sabia porque o V tinha posto uma marca invisível no papel, uma tinta que só os sensores da nave viam e que mudava um pouco de cor cada vez que alguém encostava. E as sessenta e oito fichas tinham mudado de cor dezenas de vezes nos últimos três dias. A maioria na sala do conselho estudantil. Onze delas, hoje, no prédio velho.
+V aplicara uma tinta reativa invisível nas bordas dos papéis; cada toque humano ou demoníaco deixava uma pequena variação de espectro registrada na telemetria da nave. As sessenta e oito fichas haviam piscado dezenas de vezes nos últimos três dias — a maioria na sala do conselho estudantil, e onze delas naquela tarde no prédio de madeira.
 
-O V estava sentado na cadeira dele, no canto da ponte, com os pés em cima do painel, olhando a tela.
+Largado na cadeira do canto com os pés sobre a borda do console, V acompanhava os pontos na tela.
 
 **V:**
 
-— Elas leram tudo. A de óculos leu cada uma umas quatro vezes.
+— A de óculos leu tudo umas quatro vezes. E está encafifada porque não encontrou um único erro. Eu bem que avisei para você deixar um carimbo torto ou uma data trocada.
 
 **Shockwave:**
 
-— Eu sei.
+— A perfeição foi deliberada.
+
+V tirou os pés do console.
 
 **V:**
 
-— Elas acharam estranho que não tem erro nenhum. Eu falei pra você botar uns errinhos. Um carimbo torto. Uma data trocada.
+— Deliberada?
 
 **Shockwave:**
 
-— Eu não pus de propósito.
-
-O V tirou os pés do painel.
+— Quem procura erros pequenos encontra erros pequenos e segue o rastro até quem os cometeu. Se eu deixasse uma falha de carimbo, elas puxariam o fio por ali. Sem erro nenhum, sabem que há algo errado, mas não encontram ponta solta para puxar.
 
 **V:**
 
-— De propósito?
+— Mesmo assim, sabem que é artificial.
 
 **Shockwave:**
 
-— Gente que procura erro grande acha erro grande. Gente que procura erro pequeno passa a vida procurando erro pequeno. Se eu deixasse um carimbo torto, elas iam achar o carimbo torto, iam ficar satisfeitas, e iam começar a procurar o resto. Sem erro nenhum, elas não têm de onde puxar o fio.
+— Saber que é artificial não revela o que somos. Apenas confirma o fato.
+
+V o encarou por alguns segundos.
 
 **V:**
 
-— Mas elas sabem que tem alguma coisa errada.
-
-**Shockwave:**
-
-— Elas sabem que é perfeito demais. Saber que é perfeito demais não diz o que é. Só diz que é.
-
-O V ficou olhando para ele um tempo.
-
-**V:**
-
-— Você é muito estranho, sabia?
+— Você pensa de um jeito muito estranho, sabia?
 
 **Shockwave:**
 
 — Sim.
 
-A porta da ponte abriu atrás deles. O Slayer entrou sem escolta, segurando dois copos de café. Deixou um ao lado do V e o outro na mesa de Shockwave. Nenhum dos dois pediu. O V puxou o seu imediatamente; Shockwave examinou o copo como se fosse mais um dado.
+A porta da ponte se abriu. O Slayer entrou, parou atrás dos dois consoles e fixou o visor no mapa onde os onze sinais piscavam no prédio antigo.
 
 **Slayer:**
 
-— A Sona mostrou as fichas à Rias?
+— Desliga os marcadores.
+
+V endireitou as costas na cadeira; Shockwave virou o olho único para o comandante.
+
+**Shockwave:**
+
+— A resposta delas à anomalia documental fornece dados sobre o protocolo local de reação.
+
+**Slayer:**
+
+— Elas são duas estudantes tentando proteger a escola. Não são cobaias. Desliga.
+
+Shockwave permaneceu imóvel por um instante, depois executou o comando. Os pontos luminosos no mapa da Kuoh perderam intensidade até sumir.
+
+**Slayer:**
+
+— Sem mais truque de papelada. Se chamarem o responsável pela escola, eu ou o Price vamos lá e falamos na mesa.
 
 **V:**
 
-— Onze. E a Rias mostrou o caderno dela. As duas estão comparando tudo agora.
-
-O Slayer ficou olhando a marca das pastas na tela. Não havia nomes de estudantes ali, só pontos acesos sobre um mapa da escola. Ainda assim, sabia que os pontos eram pessoas reais mexendo em papel real.
+— Quer que eu prepare uma sala na casa para receber visita?
 
 **Slayer:**
 
-— Você apostou que elas não encontrariam um erro, Shockwave. Encontraram um padrão. O mesmo responsável em todas as fichas.
+— Uma mesa e cadeiras. O Price cuida do chá.
 
-**Shockwave:**
-
-— Eu contei com isso.
-
-**Slayer:**
-
-— Você podia ter me contado antes de usar a escola como parte de um experimento.
-
-O olho de Shockwave moveu-se para ele. V parou com o café a meio caminho da boca.
-
-**Shockwave:**
-
-— A reação delas nos informa se são capazes de distinguir uma ameaça de uma anomalia.
-
-**Slayer:**
-
-— Elas são duas garotas tentando manter sessenta e oito alunos seguros. Não são suas cobaias. Você vai parar de marcar papel que passa pelas mãos delas.
-
-Shockwave não respondeu de imediato. A tela à frente dele mostrou a tinta de rastreamento perdendo intensidade, pasta por pasta.
-
-**Shockwave:**
-
-— Marcadores desligados. As informações coletadas permanecem no registro.
-
-**Slayer:**
-
-— Para a gente saber o que já fez. Não para repetir.
-
-O V assobiou baixinho, mas não fez piada. Conhecia o tom do comandante. O Slayer pegou a pasta digital da operação e fechou a janela com um gesto.
-
-**Slayer:**
-
-— Se a Rias ou a Sona vierem perguntar quem responde por esses estudantes, eu falo com elas. O Price não precisa sustentar uma mentira sozinho. E nenhum de vocês vai inventar outro documento perfeito para ganhar mais uma semana.
-
-**V:**
-
-— Você quer que eu prepare uma sala?
-
-**Slayer:**
-
-— Uma mesa. Cadeiras. Chá, se o Price insistir. O resto é conversa.
+Saiu da ponte tão silencioso quanto entrara, deixando V olhando para a tela agora limpa.
 
 <!-- fim do capítulo 8 -->
 
@@ -3646,35 +3178,29 @@ O V assobiou baixinho, mas não fez piada. Conhecia o tom do comandante. O Slaye
 
 ### O professor
 
-O Azazel tinha virado professor da Academia Kuoh fazia pouco tempo.
+Fazia pouco tempo que Azazel havia assumido o posto de professor na Academia Kuoh.
 
-Ele era o governador dos anjos caídos. Tinha milhares de anos. Tinha doze asas pretas, que guardava quando estava na escola. Tinha inventado metade dos artefatos sagrados artificiais que existiam no mundo e tinha uma coleção de Sacred Gears que nenhum outro ser vivo tinha. E, depois da cúpula, como parte do acordo de paz, tinha pedido para ser conselheiro do Clube de Pesquisa do Oculto e professor de química da escola, porque, nas palavras dele, "eu quero ver o Dragão Imperador Vermelho crescer de perto, e a escola tem um laboratório ótimo".
+Governador dos anjos caídos, dono de milênios de memória e criador da metade dos artefatos artificiais em circulação, ele recolhia suas doze asas negras sob um jaleco aberto e um par de chinelos. Como parte do acordo firmado na cúpula de paz, pedira para atuar como conselheiro do Clube de Pesquisa do Oculto e titular de química — nas próprias palavras, porque queria acompanhar o crescimento do Dragão Imperador Vermelho de perto e o laboratório da escola tinha bom equipamento. Os alunos o adoravam; o restante do corpo docente ainda tentava entender de onde ele surgira.
 
-Ele dava aula de jaleco aberto e chinelo. Os alunos adoravam ele. Os professores não sabiam o que pensar.
+Naquela sexta-feira, depois da última aula, Rias entrou no laboratório carregando o caderno vermelho, as onze pastas que Sona deixara e o caderno de matemática de Issei — que o garoto finalmente entregara a ela após conversar com Kiba, vermelho de vergonha até o pescoço.
 
-Na sexta-feira, depois da última aula, a Rias entrou na sala dele no laboratório de química com o caderno vermelho, as fichas que a Sona tinha deixado com ela e o caderno de matemática do Issei, que ele finalmente havia mostrado a ela depois de conversar com Kiba, vermelho de vergonha.
-
-Ela pôs tudo em cima da bancada, entre um bico de Bunsen e uma estante de tubos de ensaio.
+Ela pousou a pilha sobre a bancada, entre um bico de Bunsen e uma estante de tubos de ensaio.
 
 **Rias:**
 
-— Azazel-sensei. Eu preciso que o senhor leia isso.
+— Azazel-sensei. Preciso que o senhor leia isto aqui.
 
-O Azazel levantou a sobrancelha. Pegou o caderno vermelho. Leu. Pegou as fichas. Leu. Pegou o caderno do Issei. Leu. Parou na parte em que Issei separara o que Ddraig reconhecia do que ainda não sabia identificar. Leu de novo.
+Azazel ergueu uma sobrancelha. Leu o caderno vermelho inteiro. Examinou os dossiês perfeitos. Por fim abriu o caderno de Issei e parou na linha em que o garoto separava o que Ddraig reconhecia daquilo que o dragão não sabia classificar. Releu a folha duas vezes.
 
-Demorou uns vinte minutos.
+Levou uns vinte minutos, enquanto Rias esperava de braços cruzados.
 
-A Rias ficou de pé esperando, de braços cruzados.
+Quando fechou o último caderno sobre os outros, Azazel olhou para a pilha em silêncio — e então desatou a rir.
 
-Quando o Azazel terminou, ele fechou o último caderno, pôs em cima dos outros, e ficou olhando para a pilha um tempo.
-
-Depois riu.
-
-Não uma risada pequena. Uma risada de verdade, alta, de cabeça para trás, que fez um tubo de ensaio tremer na estante.
+Não foi um riso educado. Foi uma gargalhada franca, jogando a cabeça para trás até fazer os tubos de ensaio tilintarem no suporte de metal.
 
 **Rias:**
 
-— Isso não tem graça.
+— Isso não tem a menor graça!
 
 **Azazel:**
 
@@ -3682,23 +3208,17 @@ Não uma risada pequena. Uma risada de verdade, alta, de cabeça para trás, que
 
 **Rias:**
 
-— Por quê?
+— Por quê?!
 
 **Azazel:**
 
-— Porque eu não sei.
+— Porque eu não faço ideia! — enxugou o canto do olho com o polegar. — Rias, eu tenho sei lá quantos milênios nas costas. Vi anjo cair, vi deus morrer, vi demônio negociar alma por um prato quente. Conheço cada facção, cada linhagem e cada criatura esquisita escondida entre o Céu e o Submundo. E estou olhando para essas fichas, para o seu caderno e para a lista do seu peão... e não faço a menor ideia do que seja isso.
 
-Ele enxugou o olho.
-
-**Azazel:**
-
-— Rias. Eu tenho sei lá quantos mil anos. Eu já vi tudo. Eu já vi anjo cair. Eu já vi deus morrer. Eu já vi demônio fazer acordo com humano para ganhar uma sopa. Eu conheço cada facção, cada família, cada bicho estranho que existe entre o céu e o Submundo. E eu estou olhando para essas fichas, e para esse caderno, e para essa lista do seu peão, e eu não sei o que é.
-
-Ele pôs a mão em cima da pilha.
+Pousou a palma aberta sobre a pilha.
 
 **Azazel:**
 
-— Faz muito tempo que eu não sei alguma coisa.
+— Saber que uma criatura existe não é o mesmo que saber o nome dela. Faz décadas que nada me pega assim de surpresa.
 
 **Rias:**
 
@@ -3706,89 +3226,71 @@ Ele pôs a mão em cima da pilha.
 
 **Azazel:**
 
-— Isso é ótimo.
-
-**Rias:**
-
-— Então o senhor não vai dizer nada?
-
-**Azazel:**
-
-— Não. Porque eu não tenho nada para dizer. Mas eu vou fazer uma coisa.
+— Isso é ótimo. — Abriu seu próprio bloco e rabiscou um lembrete rápido: conversar com Issei e Ddraig em outro momento, sem pressa nem alarde. — Não diga nada ainda a ninguém de fora. Eu não tenho explicação para dar agora, mas vou fazer uma visita antes do jantar.
 
 ### A visita
 
-Às cinco da tarde em ponto, o Azazel bateu na porta da casa pequena da rua estreita.
+Às cinco da tarde em ponto, Azazel bateu à porta da casa pequena na rua estreita.
 
-Ele tinha trocado o jaleco por uma camisa e o chinelo por um sapato. Tinha comprado um pacote de biscoito na padaria da esquina, porque achava que visita sem biscoito era falta de educação. E tinha vindo andando, sem pressa, com as mãos no bolso, como um professor que passa por acaso na casa de um aluno.
-
-A senhora da esquina, regando as plantas, viu ele bater e ficou contente. Mais um vizinho.
+Trocara o jaleco e os chinelos por uma camisa comum e sapatos fechados, e trouxera um pacote de biscoitos da padaria da esquina porque achava falta de educação chegar de mãos vazias. Na calçada ao lado, a senhora das plantas olhou satisfeita para o visitante simpático de sorriso fácil.
 
 A porta abriu.
 
-Quem abriu foi um homem de cinquenta e poucos anos, de bigode, de camisa de flanela e chapéu de pescador. Com uma xícara de chá na mão.
+Diante dele surgiu um homem na casa dos cinquenta anos, bigode espesso, camisa de flanela e chapéu de pescador, segurando uma xícara fumegante. Era o que os olhos viam; sob a projeção óptica, o colete tático e a pistola na coxa permaneciam exatamente onde Price os usava o dia inteiro.
 
-Era o que a camuflagem mostrava. Por baixo da camisa de flanela, o colete tático continuava no lugar, e a pistola na coxa também. O Price não tirava nenhum dos dois nem para atender a porta.
-
-Os dois se olharam.
-
-O Azazel sentiu na hora. Não sabia o quê. Mas sentiu. Aquele homem, que parecia um aposentado inglês qualquer, estava olhando para ele do mesmo jeito que ele estava olhando para o homem. Medindo. Pesando. Sabendo que o outro estava medindo e pesando.
+Os dois trocaram um olhar de um segundo — e Azazel sentiu na hora. Aquele senhor com cara de inglês aposentado o examinava exatamente com o mesmo peso de quem conhece campos de batalha antigos, sabendo perfeitamente que também estava sendo medido.
 
 **Azazel:**
 
-— Boa tarde. Eu sou o professor de química dos seus... sobrinhos? Alunos? Eu sou o professor de química da escola.
+— Boa tarde. Sou o professor de química dos seus... sobrinhos? Alunos? Enfim, dou aula na escola deles.
 
 **Price:**
 
-— Boa tarde, professor. Eu sou o responsável pelo intercâmbio. Pode me chamar de John.
+— Boa tarde, professor. Sou o coordenador do intercâmbio. Pode me chamar de John.
 
 **Azazel:**
 
 — Azazel.
 
-O Price não piscou ao ouvir o nome. O Azazel reparou que ele não piscou.
+Price não piscou uma fração de milímetro ao ouvir o nome de um governador caído. Azazel registrou o detalhe imediatamente.
 
 **Azazel:**
 
-— Eu estava passando. Trouxe biscoito.
+— Estava passando pela região e trouxe biscoitos.
 
-O Price olhou para o pacote de biscoito.
+Price baixou o olhar para o pacote.
 
 **Price:**
 
-— Entre. Eu acabei de fazer chá.
+— Entre. Acabei de passar o chá.
 
 ### Duas pessoas que escondem coisa
 
-A sala da casa pequena era pequena.
+A sala era pequena e arrumada: sofá de dois lugares, poltrona, mesinha de centro, televisão antiga num rack de madeira, estante com poucos livros e janela com cortina clara. Ao lado via-se a cozinha, uma mesa de quatro lugares, pia, fogão e chaleira.
 
-Um sofá de dois lugares, uma poltrona, uma mesinha de centro, uma TV velha num móvel de madeira, uma estante com uns livros. Um tapete. Uma janela com cortina. Tudo limpo, tudo arrumado, tudo comum. Do lado, a cozinha. Uma mesa de quatro lugares. Uma pia. Um fogão. Uma chaleira.
-
-O Azazel sentou na poltrona. O Price trouxe outra xícara, pôs chá, sentou no sofá. Abriu o pacote de biscoito e pôs em cima da mesinha.
-
-Ficaram um tempo em silêncio, tomando chá.
+Azazel acomodou-se na poltrona; Price serviu duas xícaras, abriu o pacote de biscoitos na mesinha e sentou-se no sofá.
 
 **Azazel:**
 
-— Ótimo chá.
+— Excelente chá.
 
 **Price:**
 
-— Obrigado. O segredo é a água. A água daqui é boa.
+— Obrigado. O segredo está na água. A água daqui tem outro sabor.
 
 **Azazel:**
 
-— Daqui. Kuoh?
+— Daqui de Kuoh?
 
 **Price:**
 
 — Daqui.
 
-O Azazel pegou um biscoito.
+Azazel pegou um biscoito.
 
 **Azazel:**
 
-— Então. Intercâmbio.
+— Então... intercâmbio.
 
 **Price:**
 
@@ -3796,11 +3298,11 @@ O Azazel pegou um biscoito.
 
 **Azazel:**
 
-— De onde?
+— De onde vêm esses rapazes?
 
 **Price:**
 
-— De vários lugares. Os meninos vêm de lugares diferentes. Inglaterra. Estados Unidos. Alemanha. Alguns de bem mais longe.
+— De vários lugares. Inglaterra, Estados Unidos, Alemanha. Alguns de bem mais longe.
 
 **Azazel:**
 
@@ -3810,11 +3312,11 @@ O Azazel pegou um biscoito.
 
 — Bem mais longe.
 
-O Azazel sorriu. O Price sorriu de volta, um sorriso pequeno, embaixo do bigode.
+Azazel sorriu; Price devolveu um sorriso breve sob o bigode.
 
 **Azazel:**
 
-— E o senhor cuida de todos sozinho?
+— E o senhor dá conta de sessenta e oito sozinho?
 
 **Price:**
 
@@ -3822,11 +3324,11 @@ O Azazel sorriu. O Price sorriu de volta, um sorriso pequeno, embaixo do bigode.
 
 **Azazel:**
 
-— E todos moram aqui.
+— Morando todos aqui?
 
 **Price:**
 
-— O endereço é aqui.
+— O endereço de registro é este.
 
 **Azazel:**
 
@@ -3836,53 +3338,35 @@ O Azazel sorriu. O Price sorriu de volta, um sorriso pequeno, embaixo do bigode.
 
 — Foi o que eu respondi.
 
-O Azazel riu de novo. Mais baixo que no laboratório, mas de verdade.
+Azazel soltou uma risada baixa e sincera.
 
 **Azazel:**
 
-— Eu faço pesquisa, sabe. Fora da escola. Pesquisa sobre... coisas raras. Fenômenos. Gente com talentos fora do comum. É o meu hobby.
+— Eu pesquiso coisas raras fora do horário escolar, sabe. Fenômenos, talentos incomuns. É o meu passatempo. E seus rapazes parecem muito interessantes.
 
 **Price:**
 
-— Hobby interessante.
+— São bons garotos. Fazem os deveres. Alguns até fazem direito.
 
 **Azazel:**
 
-— E eu acho que os seus meninos são muito interessantes.
-
-**Price:**
-
-— Eles são bons meninos. Estudam. Fazem a lição. Alguns até fazem a lição direito.
-
-**Azazel:**
-
-— O de cabelo branco e casaco azul nunca falou uma palavra na minha aula.
+— O de cabelo branco e casaco azul nunca pronunciou uma sílaba na minha aula.
 
 **Price:**
 
 — O Vergil é tímido.
 
-O Azazel olhou para o Price. O Price olhou para o Azazel. Os dois sabiam que o Vergil não era tímido. Os dois sabiam que o outro sabia.
+Encararam-se em silêncio por dois segundos. Ambos sabiam que Vergil não tinha nada de tímido; ambos sabiam que o outro sabia.
 
-Enquanto tomava chá, o Azazel foi olhando a sala. Devagar. Sem virar a cabeça demais. A porta da cozinha. A escada para o andar de cima, estreita, de madeira. Uma porta pequena embaixo da escada, que devia ser o porão. Uma porta no corredor, que devia ser um banheiro. A janela.
-
-Ele contou de cabeça. Sala, cozinha, banheiro, porão. Em cima, pela largura da casa, três quartos pequenos, talvez quatro.
-
-Sessenta e oito alunos.
-
-A conta não fechava. Não fechava de jeito nenhum. E, de algum jeito, olhando para aquela sala pequena e arrumada, com a TV velha e o tapete, ele também não conseguia achar onde ela não fechava. Não tinha magia no ar. Nenhuma. Ele sentiria. Não tinha portal, nem selo, nem círculo, nem nada que ele conhecesse.
-
-Tinha só uma casa pequena. E um homem de bigode tomando chá.
+Enquanto bebia o chá, Azazel correu os olhos pela planta baixa sem mexer o pescoço: sala, cozinha, corredor estreito de banheiro, porta do porão sob a escada de madeira e o lance apertado levando a três ou quatro quartos mínimos no máximo. Não havia rastro de magia dimensional no ar, nem círculo oculto, nem selo conhecido. Apenas uma casa comum e um homem de bigode segurando uma xícara.
 
 ### Não mexam
 
-O Azazel ficou uma hora.
+Azazel ficou exatamente uma hora.
 
-Conversaram sobre chá. Sobre a Inglaterra, onde o Azazel tinha passado uns séculos e o Price tinha nascido. Sobre a escola. Sobre a diferença entre uma boa xícara e uma xícara qualquer. O Price contou uma história sobre um sargento que tinha conhecido, que fazia o pior chá do mundo, e o Azazel riu. O Azazel contou uma história sobre um amigo dele que tinha tentado fazer chá com água benta, e o Price não entendeu a piada, mas riu também, por educação.
+Conversaram sobre chá, sobre a Inglaterra — onde Azazel passara alguns séculos e Price nascera — e sobre velhos conhecidos excêntricos. Price contou de um sargento que fazia o pior chá do exército; Azazel contou de um amigo que tentara ferver folhas com água benta. Nenhum dos dois entregou nada real, e ambos saíram satisfeitos com a conversa.
 
-Ninguém disse nada de verdade. E os dois sabiam disso, e os dois gostaram.
-
-Às seis e cinco, o Azazel levantou.
+Às seis e cinco, Azazel levantou-se.
 
 **Azazel:**
 
@@ -3890,49 +3374,47 @@ Ninguém disse nada de verdade. E os dois sabiam disso, e os dois gostaram.
 
 **Price:**
 
-— Obrigado pelo biscoito, professor.
+— Obrigado pelos biscoitos, professor.
 
-O Azazel parou na porta. Olhou para a sala pequena mais uma vez.
+Na soleira, Azazel lançou um último olhar pela sala pequena.
 
 **Azazel:**
 
-— A sua casa é maior do que parece.
+— Sua casa é bem maior por dentro do que parece na calçada.
 
-O Price não respondeu. Só sorriu, embaixo do bigode, e segurou a porta aberta.
+Price não respondeu. Só segurou a porta aberta com um meio sorriso sob o bigode.
 
 ### Depois
 
-A Rias estava esperando o Azazel na esquina da rua de trás, encostada num muro, com o Issei do lado. Ela não tinha deixado o Issei ir junto e não tinha conseguido não vir.
+Na esquina da rua de trás, já fora da vista da casa, Rias esperava encostada ao muro com Issei ao lado — ela proibira o peão de acompanhá-la até a porta, mas não conseguira voltar para casa sem ouvir o resultado.
 
 **Rias:**
 
-— E aí?
-
-O Azazel parou na frente deles, com as mãos no bolso.
+— E então?
 
 **Azazel:**
 
-— Eles servem um chá ótimo.
+— Servem um chá excelente.
 
 **Rias:**
 
-— Sensei.
+— Sensei!
 
 **Azazel:**
 
-— É verdade. Um dos melhores que eu já tomei.
+— É sério. Dos melhores que já provei.
 
 **Rias:**
 
-— Sensei. O que o senhor viu?
+— O que o senhor viu lá dentro?
 
-O Azazel ficou um tempo olhando para ela. O sorriso dele ficou menor. Não sumiu, mas ficou menor.
+O sorriso de Azazel encolheu até virar um vinco sério.
 
 **Azazel:**
 
-— Eu vi um homem que já fez coisas que nem eu, nem você, nem o seu irmão imaginam. E que não tem medo de mim. Nem um pouco. E não é porque não sabe quem eu sou. É porque sabe e não liga.
+— Vi um homem que já carregou peso que nem eu, nem você e nem o Sirzechs imaginamos. E que não sente medo de mim. Não porque ignore quem eu sou — ele sabe, e mesmo assim não se importa.
 
-O Issei engoliu seco.
+Issei engoliu em seco ao lado da presidente.
 
 **Azazel:**
 
@@ -3946,285 +3428,53 @@ O Issei engoliu seco.
 
 — Ainda.
 
-Ele virou e foi embora, andando devagar, assobiando, com as mãos no bolso.
+Virou as costas e seguiu rua abaixo assobiando, mãos nos bolsos.
 
-### O convite que ainda faltava
+Poucos passos depois, enquanto caminhavam de volta para a casa dos Hyoudou, o celular de Rias vibrou com uma mensagem de Sona perguntando se concordava com o envio do convite formal do conselho estudantil ao responsável pelos intercambistas. Rias releu duas vezes, sentindo o peso da fala de Azazel, e respondeu que concordava — desde que fosse uma conversa de escola, em dia letivo, sem transformar o sábado numa emboscada apressada.
 
-Naquela sexta-feira, depois de Azazel se despedir deles na esquina, Rias recebeu uma mensagem de Sona no telefone. Ainda estava na calçada, diante da rua estreita. A visita tinha terminado, mas ela não sentia que estivesse mais perto de uma explicação. Não era uma ordem, nem uma cobrança. Sona queria saber se Rias concordava com a proposta de chamar o responsável pelos intercambistas para uma conversa oficial.
+— E eu? — perguntou Issei, olhando o caderno fechado debaixo do braço.
 
-Rias leu duas vezes. Azazel havia saído havia pouco da casa dos recém-chegados, e ela ainda tentava compreender a expressão que ele fizera ao voltar. O professor parecera impressionado. Mais do que impressionado: satisfeito por ter encontrado algo que não sabia nomear.
+— Você termina seus exercícios de matemática antes de tentar desvendar outro mistério — respondeu ela, guardando o aparelho.
 
-Issei estava ao lado dela, junto ao muro da esquina, olhando os próprios dedos.
+### Na ponte e o convite
 
-**Rias:**
+Naquela noite, na ponte da Infinity, Price relatou a visita inteira ao Slayer: os biscoitos, o chá, o nome, a pergunta sobre os cômodos e a frase na soleira da porta. Falou de pé, de chapéu na mão.
 
-— A Sona quer conversar com o responsável por eles.
-
-**Issei:**
-
-— O senhor do chá?
-
-**Rias:**
-
-— Provavelmente.
-
-**Issei:**
-
-— O Azazel-sensei falou que ele parecia tranquilo.
-
-Rias guardou o telefone.
-
-**Rias:**
-
-— Ele disse que o homem não tinha medo. Não é a mesma coisa.
-
-Issei pensou um pouco.
-
-**Issei:**
-
-— Eu também não tenho medo do Kiba. Mas quando ele fica sério eu sei que é melhor prestar atenção.
-
-Rias olhou para ele. A comparação era simples e surpreendentemente adequada.
-
-**Rias:**
-
-— Você está tentando me fazer rir?
-
-**Issei:**
-
-— Não. Quer dizer, se funcionar, eu aceito.
-
-Ela soltou uma risada curta. Depois voltou a olhar a mensagem.
-
-**Rias:**
-
-— Eu fui até a casa deles esperando que alguma coisa finalmente explicasse o que vi. Agora o Azazel também não sabe explicar.
-
-**Issei:**
-
-— Mas ele foi até lá. Conversou com alguém.
-
-**Rias:**
-
-— E voltou com mais perguntas.
-
-**Issei:**
-
-— Talvez seja assim que a gente começa.
-
-Rias escreveu para Sona que concordava com um convite sem acusações e gostaria de participar da conversa. Não decidiu quem eram os recém-chegados. Não decidiu confiar neles. Apenas escolheu uma maneira de fazer a pergunta.
-
-**Rias:**
-
-— Vou responder agora. E perguntar quando ela pode nos receber. Não precisamos transformar sábado em dia de reunião só porque estamos preocupados.
-
-**Issei:**
-
-— E comigo?
-
-Rias guardou o telefone e apoiou a mão no caderno dele.
-
-**Rias:**
-
-— Você vai terminar seus exercícios de matemática antes de tentar resolver o mistério do universo.
-
-Issei fez uma careta. Pela primeira vez em vários dias, ela pareceu satisfeita com alguma coisa que podia realmente controlar.
-
-### O que um convite muda
-
-Na manhã de sábado, Price encontrou o envelope deixado pela secretaria entre as correspondências da casa. Era um pedido de reunião. Não havia ameaças nem perguntas sobre a origem dos transferidos; havia questões sobre adaptação escolar, atividades e responsáveis. Por isso ele o leu duas vezes.
-
-**Price:**
-
-— Sona Sitri. Presidente do conselho. Ela assina como estudante, não como herdeira.
-
-Ghost estava perto da janela, segurando uma caneca.
-
-**Ghost:**
-
-— E você vai responder como responsável ou como capitão?
-
-**Price:**
-
-— Como responsável. Eles estão matriculados. Alguém precisa responder por isso.
-
-Ele pegou papel e caneta. Poderia entregar uma resposta impecável feita por Shockwave. Não queria repetir o erro dos formulários. Escreveu com a própria letra, riscou uma palavra, substituiu outra. Na segunda linha agradeceu a atenção ao bem-estar dos estudantes e sugeriu um encontro com a direção e o conselho na semana seguinte. Não prometeu explicações que não tinha autorização para oferecer.
-
-**Ghost:**
-
-— Vai contar ao Slayer?
-
-**Price:**
-
-— Antes de enviar. Mas não vou pedir ao Shockwave que revise minha caligrafia.
-
-Ghost levantou a caneca.
-
-**Ghost:**
-
-— Uma decisão sensata.
-
-Naquela mesma manhã, Rias recebeu a confirmação de Sona: a secretaria faria o convite chegar oficialmente e a conversa seria agendada para um dia letivo. Ao lado dela, Issei entendeu que a pergunta podia continuar aberta sem obrigá-los a vigiar uma casa inteira.
-
-### Na ponte
-
-Na Infinity, o Price contou tudo para o Slayer.
-
-O nome. O biscoito. O chá. As perguntas. A frase da porta. Contou de pé, na ponte, de chapéu na mão, do jeito que contava as coisas importantes.
-
-O Slayer ouviu tudo, de costas, olhando a janela grande. Não disse nada. Não fez nada. Quando o Price terminou, ele continuou olhando a janela.
-
-O Price esperou um pouco. Depois pôs o chapéu.
-
-Ele entendeu como aprovação. Fazia tempo que tinha aprendido a entender o silêncio do Slayer, e aquele silêncio, especificamente, queria dizer: continua.
+O Slayer ouviu tudo de costas, olhando as luzes da cidade através do vidro panorâmico, sem pronunciar uma palavra quando o relatório acabou. Price esperou alguns segundos, recolocou o chapéu e deu o assunto por aprovado.
 
 **Shockwave:**
 
-— Ele contou os cômodos.
+— Ele contou os cômodos da planta térrea.
 
 **Price:**
 
-— Eu vi.
+— Eu percebi.
 
 **Shockwave:**
 
-— A conta dele não fechou.
+— A matemática dele não fechou.
 
 **Price:**
 
-— A conta de ninguém fecha, Shockwave.
+— A de ninguém fecha, Shockwave.
 
 **Shockwave:**
 
 — A minha fecha.
 
+Na manhã seguinte de sábado, Price encontrou o envelope do conselho estudantil entre as correspondências da casa pequena — assinado formalmente por Souna Shitori como presidente dos estudantes, solicitando uma conversa na semana seguinte sobre adaptação escolar, atividades e clubes.
 
-
-### Quando ninguém sabe
-
-O Azazel voltou ao laboratório ainda naquela sexta-feira. Havia deixado os biscoitos na casa de Price e trazido uma constatação incômoda: nenhuma de suas técnicas habituais tinha encontrado o limite daquela sala. Ele apoiou o casaco numa cadeira e abriu o caderno que Rias lhe mostrara antes da visita.
-
-Na página do Issei, quatro sinais continuavam separados por uma linha. Dois que Ddraig reconhecia como dragões. Dois que ele não sabia classificar.
-
-Azazel pegou um lápis e desenhou dois círculos em torno das palavras, não dos números. Era fácil transformar um indício em identidade quando se tinha pressa. Ele conhecia estudiosos que haviam arruinado décadas de pesquisa assim.
-
-**Azazel:**
-
-— Saber que uma criatura existe não é saber o nome dela.
-
-A voz saiu para a sala vazia. Ele guardou o caderno, porque não era dele, e escreveu num bloco próprio: pedir autorização para conversar com Issei e Ddraig, sem exigir resposta imediata. A visita à casa dos transferidos já havia sido uma investigação disfarçada de cortesia. Uma segunda visita, sem motivo declarado, não seria cortesia nenhuma.
-
-No corredor, uma professora perguntou se havia algo errado. Azazel respondeu que estava revendo uma hipótese.
-
-**Professora:**
-
-— De química?
-
-**Azazel:**
-
-— De convivência, desta vez.
-
-Ela achou que ele estava brincando. Ele não esclareceu.
-
-Mais tarde, recebeu de Rias uma mensagem curta: Sona preferia uma reunião com horário e pauta. Azazel releu e aprovou a escolha. Era mais fácil ser audacioso quando os riscos recaíam sobre outras pessoas. Era melhor que a decisão partisse de quem tinha de garantir que a escola continuasse aberta na segunda-feira.
-
-### A resposta que não era uma rendição
-
-No sábado, antes de levar a carta à secretaria, Price mostrou a Slayer a minuta da resposta. O comandante leu em silêncio, ao lado de uma janela da Infinity que exibia o céu de Kuoh.
-
-**Slayer:**
-
-— Você prometeu uma reunião.
-
-**Price:**
-
-— Prometi escutar. E responder ao que couber à escola.
-
-**Slayer:**
-
-— Eles vão querer saber mais.
-
-**Price:**
-
-— Eu também quereria.
-
-Slayer devolveu a folha. Havia nela uma palavra corrigida à mão. Não se parecia com as sessenta e oito fichas impecáveis, e isso era quase um alívio.
-
-**Slayer:**
-
-— Não use os alunos como escudo para nossas perguntas. Se houver algo que precisemos explicar, a responsabilidade é nossa.
-
-**Price:**
-
-— Entendido.
-
-Do outro lado do corredor, Soap tentava convencer Ghost de que uma reunião entre pais e professores era mais assustadora do que uma missão. Ghost não respondeu. Price ouviu a última frase, guardou a carta e foi embora antes que a piada ganhasse público.
-
-O encontro não estava resolvido. As diferenças entre as partes continuavam enormes. Mas, pela primeira vez desde a chegada, existia uma mesa que ambos os lados pretendiam ocupar por escolha própria.
-
-
-
-### Quem assina pelos sessenta e oito
-
-Na casa pequena, a carta de Price ainda estava sobre a mesa quando Soap entrou com uma sacola de compras. Deixou pão, leite e um pacote de açúcar perto da chaleira. Olhou o envelope e, depois, o capitão.
-
-**Soap:**
-
-— Correspondência boa ou ruim?
-
-**Price:**
-
-— Responsabilidade escolar.
-
-**Soap:**
-
-— Ah. Pior que ruim.
-
-Price não achou graça. Estava diante de um problema que não podia resolver apenas com uma ordem: sessenta e oito estudantes transferidos, muitas histórias diferentes e um único nome repetido em todas as fichas.
-
-**Price:**
-
-— Se uma professora quiser saber quem vai ajudar um dos rapazes que esteja com dificuldade, eu preciso ter resposta.
-
-**Soap:**
-
-— Você não pode ajudar os sessenta e oito sozinho.
-
-**Price:**
-
-— Exatamente.
-
-O capitão abriu uma folha nova. Começou a listar situações comuns: estudante doente, reunião com responsável, atividade cancelada, atraso, falta de material. Nenhuma dependia de armamentos ou de tecnologia da Infinity. Dependiam de alguém que atendesse ao telefone.
-
-Ghost entrou na cozinha enquanto Price escrevia.
+Ghost, apoiado junto à janela com sua caneca, observou o capitão ler a carta duas vezes antes de pegar papel e caneta comuns em vez de acionar o Shockwave.
 
 **Ghost:**
 
-— Quer dividir as tarefas?
-
-Price passou a folha para ele.
+— Vai responder como capitão ou como responsável?
 
 **Price:**
 
-— Quero que todos saibam com quem falar. Eles podem estar representando um papel, mas a escola não é um cenário descartável.
+— Como responsável. Eles estão matriculados. Se uma professora precisar falar com alguém porque um rapaz está doente ou atrasado, precisa existir um telefone que atenda de verdade.
 
-Soap pegou o pacote de açúcar e ficou olhando a lista.
-
-**Soap:**
-
-— E se alguém perguntar por que temos gente de mundos diferentes na mesma casa?
-
-**Price:**
-
-— Não inventamos uma família que não existe. Dizemos que o programa reúne estudantes de origens diferentes e que vamos responder pelas necessidades deles. O que não podemos explicar, encaminhamos à liderança.
-
-No alto da escada, ouviu-se uma discussão sobre quem havia deixado uma mochila no corredor. Price ergueu a cabeça.
-
-**Price:**
-
-— E alguém vai resolver aquilo antes que o primeiro aluno tropece.
-
-Soap foi até a porta, ainda segurando o açúcar. Ghost ficou com a folha. A rotina de uma casa com sessenta e oito transferidos exigia mais disciplina do que um formulário perfeito jamais demonstraria.
+Escreveu a resposta com a própria letra, riscando uma palavra errada e reescrevendo acima, aceitando o encontro em horário escolar sem prometer revelações fora do alcance. Mostrou o rascunho ao Slayer antes de enviar — o comandante apenas assentiu uma vez, lembrando que a responsabilidade seria da liderança e não dos jovens em sala —, e depois encarregou Soap e Ghost de organizarem uma escala real para avisos e ocorrências da casa. Mesmo numa operação encoberta, a escola continuava sendo uma escola.
 
 <!-- fim do capítulo 9 -->
 
