@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11334450,
-      "linhas": 210683,
-      "sha256": "63050d94c426d585300f32c0fafdec80bffe6c7f3e62cb73374aa04fa2d37d31",
+      "bytes": 11375940,
+      "linhas": 211181,
+      "sha256": "7653f34b048142fe3394398b292cf5773754ffeed650e70793d8541838b1d79f",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -8751,22 +8751,34 @@
         {
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
-          "bytes": 41350,
-          "linhas": 329,
+          "bytes": 82840,
+          "linhas": 827,
           "linha_inicial": 210355,
-          "sha256": "cfdb39edc396baf9f1cdf2a1edaa6f789aa169fd7cd39a29b0f08f36ab5ac1cd",
+          "sha256": "32b54e96dd14413f343cc7aa81611bb1de7e2968b4c30a5975fe102d0bd8359b",
           "extra": false,
           "capitulos": [
             {
               "t": "Capítulo 1 — O espaço entre os prédios",
               "n": "1",
-              "p": 3393,
+              "p": 3343,
               "x": false
             },
             {
               "t": "Capítulo 2 — A cidade que não esperava",
               "n": "2",
-              "p": 3349,
+              "p": 3340,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — Os endereços no papel",
+              "n": "3",
+              "p": 3338,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — A vitrine em frente",
+              "n": "4",
+              "p": 3346,
               "x": false
             }
           ]
@@ -10083,14 +10095,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-18T01:36:17.548Z",
+    "quando": "2026-12-18T01:45:44.003Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11334450,
-        "sha256": "63050d94c426d585300f32c0fafdec80bffe6c7f3e62cb73374aa04fa2d37d31",
+        "bytes": 11375940,
+        "sha256": "7653f34b048142fe3394398b292cf5773754ffeed650e70793d8541838b1d79f",
         "partes": 27
       },
       {
