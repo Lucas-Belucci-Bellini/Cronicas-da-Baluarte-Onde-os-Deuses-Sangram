@@ -6,9 +6,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 
 - Base deste lote: `a9e85e3`, após os PRs #238 e #241.
 - Branch: `codex/issue-239-reescrita`.
-- Fase 1 em andamento com 13/30 capítulos conferidos (1–4 e 22–30). As versões herdadas de 5–21 ainda exigem comparação integral.
+- Fase 1 em andamento com 19/30 capítulos conferidos (1–10 e 22–30). As versões herdadas de 11–21 ainda exigem comparação integral.
 - Fase 2: 0/30 (31–60).
-- Acumulado de 13/60 capítulos reescritos e conferidos.
+- Acumulado de 19/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -21,12 +21,12 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 2 — A lista | 3240 | 3134 | Reescrito e conferido | `cd00c76` |
 | Capítulo 3 — A casa onde não cabe ninguém | 3040 | 2943 | Reescrito e conferido | `6601aea` |
 | Capítulo 4 — O pátio | 3017 | 2995 | Reescrito e conferido | `6601aea` |
-| Capítulo 5 — O lado de dentro | 2988 | 2200 | Versão herdada; preservação a auditar | `ff2a2c8` |
-| Capítulo 6 — O Ddraig não tem certeza | 2838 | 1691 | Versão herdada; preservação a auditar | `ff2a2c8` |
-| Capítulo 7 — Volta pra casa, garoto | 2305 | 1639 | Versão herdada; preservação a auditar | `7143cf3` |
-| Capítulo 8 — Papéis perfeitos demais | 3119 | 1847 | Versão herdada; preservação a auditar | `7143cf3` |
-| Capítulo 9 — Chá às cinco | 3146 | 1770 | Versão herdada; preservação a auditar | `7143cf3` |
-| Capítulo 10 — Educação física | 3195 | 1470 | Versão herdada; preservação a auditar | `ea9648f` |
+| Capítulo 5 — O lado de dentro | 2988 | 2942 | Reescrito e conferido | `4f5a0eb` |
+| Capítulo 6 — O Ddraig não tem certeza | 2838 | 2604 | Reescrito e conferido | `4f5a0eb` |
+| Capítulo 7 — Volta pra casa, garoto | 2305 | 2177 | Reescrito e conferido | `427b50b` |
+| Capítulo 8 — Papéis perfeitos demais | 3119 | 2836 | Reescrito e conferido | `427b50b` |
+| Capítulo 9 — Chá às cinco | 3146 | 2920 | Reescrito e conferido | `837990d` |
+| Capítulo 10 — Educação física | 3195 | 2802 | Reescrito e conferido | `837990d` |
 | Capítulo 11 — O cheiro das sombras | 3042 | 1190 | Versão herdada; preservação a auditar | `ea9648f` |
 | Capítulo 12 — A Asia e a Ellie | 3223 | 1298 | Versão herdada; preservação a auditar | `ea9648f` |
 | Capítulo 13 — O computador do Gasper | 3169 | 1242 | Versão herdada; preservação a auditar | `36caa07` |
@@ -55,6 +55,15 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 3. **A casa onde não cabe ninguém** — Preservados a suspeita sobre os 68 moradores, a foto, Ddraig e os dez dias na escola. Recuperadas as conversas sobre saudade e justiça e a pergunta sobre comunidade. Corrigidos o livro esquecido, a posição das luzes e o número de estudantes no banco.
 4. **O pátio** — Preservados os 74 trajetos, o cochilo, a contagem de Akeno e as observações de Issei. Recuperados o jantar, o pedido de desculpas, a biblioteca, a cadeira e o conselho de Koneko. A causa da oscilação volta a ser incerta.
 
+## Comparação editorial dos capítulos 5–10
+
+5. **O lado de dentro** — Mantidos o segundo de falha, a decisão do Slayer, a aula de Anos e a luz da luva. Corrigida a função do Flipper. Restaurados o chá com a laranja, a lista de Ellie, a brincadeira de Reynolds e a promessa de Alice.
+6. **O Ddraig não tem certeza** — Preservadas as duas certezas e os dois sinais incertos. Restauradas a promessa a Asia, a conversa sobre nomes e a cautela de Arthur e Sylvie. Corrigida a referência à manhã da observação e a janela do quarto.
+7. **Volta pra casa, garoto** — Mantidos o percurso e o encontro com Ghost. Recuperados o aviso de Kiba, as frações com Asia, as desculpas e a ordem de proteger a família. Corrigida a inversão da piada de Soap sobre o Slayer.
+8. **Papéis perfeitos demais** — Preservados os depoimentos e as 68 assinaturas. Restaurados a aluna atrasada, o debate com Tsubaki, a revisão de Saji e o limite imposto por Slayer ao monitoramento. O convite agora é redigido depois da conversa com Rias.
+9. **Chá às cinco** — Mantidos o laboratório, os biscoitos, o chá e a contagem dos cômodos. Recompostas as conversas de sexta e a resposta de sábado, a rasura de Price e a divisão das responsabilidades na cozinha.
+10. **Educação física** — Preservados o treino, a observação de Xenovia e o humor de Wade. Recuperados os dois encontros de Erika e Kiba, o pedido de desculpas, as anotações separadas e a aula dos iniciantes. Corrigida a forma verbal no duelo.
+
 ## Comparação editorial dos capítulos 22–30
 
 Cada original foi lido integralmente antes da substituição. Os nove capítulos conservam todas as divisões de cena originais; isso foi verificado automaticamente como apoio, não como substituto da comparação narrativa. A comparação editorial manteve as ações, participantes, informações relevantes e desfechos descritos abaixo.
@@ -74,13 +83,13 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Pendências de continuidade
 
 - Capítulo 31 chama a voz do Slayer de “a mesma voz do rádio”, embora os capítulos 29–30 atribuam a transmissão operacional ao controle da nave e a preparação a Shockwave. Conferir o restante do contexto ao iniciar a fase 2; não alterar silenciosamente a identidade do transmissor.
-- A fase 1 anterior apresenta reduções e fusões de seções nos capítulos 2–18. Isso não prova perda de conteúdo, mas exige comparação integral com `dea9908` antes de certificar preservação. O PR #241 revisou 19–21; esses textos também precisam de auditoria, sem substituir o trabalho recente do autor por versões antigas.
+- A fase 1 anterior apresenta reduções e fusões de seções nos capítulos 11–18. Isso não prova perda de conteúdo, mas exige comparação integral com `dea9908` antes de certificar preservação. O PR #241 revisou 19–21; esses textos também precisam de auditoria, sem substituir o trabalho recente do autor por versões antigas.
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
 
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 5–21 e 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 11–21 e 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -89,4 +98,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Começar pela auditoria integral do capítulo 5 contra `dea9908`, avançar por 5–21 e registrar acontecimentos preservados ou restaurados em cada um. Os capítulos 22–30 já estão incorporados, comparados e commitados; não reaplicar seus rascunhos. Depois de verificar a fase 1, ler integralmente o capítulo 31 (somente seu início foi consultado) e prosseguir em lotes até 60. As fases 3–5 exigem leitura completa das respectivas instruções nos comentários da issue #239 antes da execução.
+Começar pela auditoria integral do capítulo 11 contra `dea9908`, avançar por 11–21 e registrar acontecimentos preservados ou restaurados em cada um. Os capítulos 22–30 já estão incorporados, comparados e commitados; não reaplicar seus rascunhos. Depois de verificar a fase 1, ler integralmente o capítulo 31 (somente seu início foi consultado) e prosseguir em lotes até 60. As fases 3–5 exigem leitura completa das respectivas instruções nos comentários da issue #239 antes da execução.
