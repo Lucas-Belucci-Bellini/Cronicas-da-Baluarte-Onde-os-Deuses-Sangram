@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11293100,
-      "linhas": 210354,
-      "sha256": "dcfc564c936f3682f8f00385d678d90696a646702a0efc055e55925a0a98cc54",
+      "bytes": 11334450,
+      "linhas": 210683,
+      "sha256": "63050d94c426d585300f32c0fafdec80bffe6c7f3e62cb73374aa04fa2d37d31",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -8747,6 +8747,29 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "27-entre-humanos-e-monstros.md",
+          "titulo": "Entre Humanos e Monstros",
+          "bytes": 41350,
+          "linhas": 329,
+          "linha_inicial": 210355,
+          "sha256": "cfdb39edc396baf9f1cdf2a1edaa6f789aa169fd7cd39a29b0f08f36ab5ac1cd",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — O espaço entre os prédios",
+              "n": "1",
+              "p": 3393,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — A cidade que não esperava",
+              "n": "2",
+              "p": 3349,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
@@ -10060,15 +10083,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-18T01:16:53.543Z",
+    "quando": "2026-12-18T01:36:17.548Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11293100,
-        "sha256": "dcfc564c936f3682f8f00385d678d90696a646702a0efc055e55925a0a98cc54",
-        "partes": 26
+        "bytes": 11334450,
+        "sha256": "63050d94c426d585300f32c0fafdec80bffe6c7f3e62cb73374aa04fa2d37d31",
+        "partes": 27
       },
       {
         "id": "equipes-da-baluarte",
