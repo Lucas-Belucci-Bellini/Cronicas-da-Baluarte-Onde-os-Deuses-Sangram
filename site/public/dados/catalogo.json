@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 10937143,
-      "linhas": 208561,
-      "sha256": "9c27791d99977d8088f3b0a26dcc18bcd9c5ca84c106c786a9796559802df8e1",
+      "bytes": 11293100,
+      "linhas": 210354,
+      "sha256": "dcfc564c936f3682f8f00385d678d90696a646702a0efc055e55925a0a98cc54",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2500651,
-          "linhas": 60510,
+          "bytes": 2856608,
+          "linhas": 62303,
           "linha_inicial": 148052,
-          "sha256": "69a9a28f5757f0a1682a0ccef93a5994171ab770d3330bde1688c604c6e1a10a",
+          "sha256": "58893c97b883d48a42935a686fd099fce6ac900d8b7b8169d283964051ff4c0b",
           "extra": false,
           "capitulos": [
             {
@@ -8642,6 +8642,108 @@
               "t": "Capítulo 133 — O bairro depois da festa",
               "n": "133",
               "p": 2627,
+              "x": false
+            },
+            {
+              "t": "Capítulo 134 — A manhã depois",
+              "n": "134",
+              "p": 3521,
+              "x": false
+            },
+            {
+              "t": "Capítulo 135 — As contas da festa",
+              "n": "135",
+              "p": 3486,
+              "x": false
+            },
+            {
+              "t": "Capítulo 136 — O bairro que ficou",
+              "n": "136",
+              "p": 3452,
+              "x": false
+            },
+            {
+              "t": "Capítulo 137 — Os dias de folga",
+              "n": "137",
+              "p": 3464,
+              "x": false
+            },
+            {
+              "t": "Capítulo 138 — Os cadernos esquecidos",
+              "n": "138",
+              "p": 3455,
+              "x": false
+            },
+            {
+              "t": "Capítulo 139 — O que Rias ouviu",
+              "n": "139",
+              "p": 3351,
+              "x": false
+            },
+            {
+              "t": "Capítulo 140 — A conversa com Sirzechs",
+              "n": "140",
+              "p": 3395,
+              "x": false
+            },
+            {
+              "t": "Capítulo 141 — Portões novamente abertos",
+              "n": "141",
+              "p": 3370,
+              "x": false
+            },
+            {
+              "t": "Capítulo 142 — Uma volta às aulas",
+              "n": "142",
+              "p": 3338,
+              "x": false
+            },
+            {
+              "t": "Capítulo 143 — Os novos vizinhos",
+              "n": "143",
+              "p": 3367,
+              "x": false
+            },
+            {
+              "t": "Capítulo 144 — Uma aula comum",
+              "n": "144",
+              "p": 3417,
+              "x": false
+            },
+            {
+              "t": "Capítulo 145 — O calendário de Kyoto",
+              "n": "145",
+              "p": 3351,
+              "x": false
+            },
+            {
+              "t": "Capítulo 146 — A reunião dos clubes",
+              "n": "146",
+              "p": 3377,
+              "x": false
+            },
+            {
+              "t": "Capítulo 147 — A convocação do Slayer",
+              "n": "147",
+              "p": 3421,
+              "x": false
+            },
+            {
+              "t": "Capítulo 148 — Casas com as luzes acesas",
+              "n": "148",
+              "p": 3339,
+              "x": false
+            },
+            {
+              "t": "Capítulo 149 — Antes de Kyoto",
+              "n": "149",
+              "p": 3341,
+              "x": false
+            },
+            {
+              "t": "Capítulo 150 — O próximo universo",
+              "n": "150",
+              "p": 3371,
               "x": false
             }
           ]
@@ -9958,14 +10060,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-17T20:45:42.333Z",
+    "quando": "2026-12-18T01:16:53.543Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 10937143,
-        "sha256": "9c27791d99977d8088f3b0a26dcc18bcd9c5ca84c106c786a9796559802df8e1",
+        "bytes": 11293100,
+        "sha256": "dcfc564c936f3682f8f00385d678d90696a646702a0efc055e55925a0a98cc54",
         "partes": 26
       },
       {
