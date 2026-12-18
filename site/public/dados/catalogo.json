@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11426263,
-      "linhas": 211816,
-      "sha256": "24b524c1b39d8e4f6225cab1cb278a8603cb6ee5da943d62c90c645aea9fdaa6",
+      "bytes": 11433814,
+      "linhas": 212003,
+      "sha256": "1e400540352d34a2d340d24261b22497541f03acd16f341152e721c0e56280e3",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -8751,10 +8751,10 @@
         {
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
-          "bytes": 133163,
-          "linhas": 1462,
+          "bytes": 140714,
+          "linhas": 1649,
           "linha_inicial": 210355,
-          "sha256": "5b9818a8bb04784ee9518bf6ee29f29f7ce5775ab5ef46e75e3472a5f42b4e7a",
+          "sha256": "f68d6d6ffc7609b9822ed8062ef102237724c382259cc82cf6f746e8cc8ac0a9",
           "extra": false,
           "capitulos": [
             {
@@ -8803,6 +8803,18 @@
               "t": "Capítulo 8 — Uma xícara para um desconhecido",
               "n": "8",
               "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — Rostos conhecidos, nomes desconhecidos",
+              "n": "9",
+              "p": 588,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — O peso de uma palavra",
+              "n": "10",
+              "p": 543,
               "x": false
             }
           ]
@@ -10119,14 +10131,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-18T03:43:21.757Z",
+    "quando": "2026-12-18T03:45:08.169Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11426263,
-        "sha256": "24b524c1b39d8e4f6225cab1cb278a8603cb6ee5da943d62c90c645aea9fdaa6",
+        "bytes": 11433814,
+        "sha256": "1e400540352d34a2d340d24261b22497541f03acd16f341152e721c0e56280e3",
         "partes": 27
       },
       {
