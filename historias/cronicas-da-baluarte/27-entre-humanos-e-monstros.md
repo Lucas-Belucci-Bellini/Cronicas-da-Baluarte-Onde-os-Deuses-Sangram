@@ -825,3 +825,377 @@ Touka assentiu. Não precisava conceder confiança a uma vitrine vazia. Também 
 Mara recebeu de Leila a confirmação de que Sato terminara a medição. A persiana seria instalada depois da reunião sobre a calha. A equipe da Baluarte continuaria usando a sala técnica sem expor mesas ou câmeras à rua. Quando mostrou o relatório ao Slayer, ele perguntou se alguém do Anteiku tinha sido abordado. Mara disse que não. Sabiam que um café trabalhava ali e que pessoas entravam e saíam. Era tudo.
 
 Mais tarde, Kaneki encontrou o guarda-chuva esquecido numa sala da universidade. Hide reivindicou a vitória de sua teoria mais recente, embora tivesse apontado três lugares diferentes durante o dia. Kaneki deixou que ele falasse enquanto voltavam para casa. A discussão não chegaria aos sensores da Infinity; tampouco precisaria chegar para existir. O prédio oposto ao Anteiku continuava à espera de uma função. O café já tinha uma, feita de turnos, livros, clientes e escolhas que ninguém do outro lado da rua podia resumir num mapa.
+
+## Capítulo 5 — Duas salas sob a cidade
+
+### A chave de Mori
+
+Na terça-feira seguinte, Mori abriu o portão do edifício de escritórios dez minutos antes dos visitantes chegarem. A obra no térreo terminara na véspera. Ele tinha passado a semana recusando pedidos de entrada de proprietários que acreditavam que uma data de compra valia mais do que uma fita de segurança. A empresa de Leila, ao contrário, aceitara esperar. Isso não lhe dava confiança automática, mas permitia começar a inspeção sem uma discussão na porta.
+
+Leila chegou com Mizuno e Nascimento. A projeção óptica mostrava três profissionais de manutenção. Sob ela, Leila e Nascimento conservavam uniforme e equipamento. A roupa aparente não tirava o peso das botas; por isso Nascimento seguia a uma distância que não obrigasse Mori a dividir o mesmo degrau. Mara permaneceu na Infinity, responsável pela retirada se o acesso de serviço falhasse. A Baluarte não transformaria uma vistoria de duas salas numa invasão com escolta.
+
+Mori entregou a Leila um livro antigo de inspeções. Na capa havia poeira acumulada em torno do desenho de uma maçaneta. A unidade subterrânea pertencera a três empresas em quinze anos, e cada uma a chamara por um nome diferente: arquivo, laboratório seco, sala técnica. Nenhuma descrição mudava o concreto. Havia duas salas, um corredor, uma saída para a escada comum e dutos que serviam ao edifício superior. O restante existia em esboços de expansão não aprovados.
+
+**Mori:**
+
+— Se vocês vieram procurar a instalação do folheto de venda, devo avisar antes de descermos: o folheto fez a sala parecer maior.
+
+**Leila:**
+
+— Descobrimos isso. Hoje quero saber o que ela permite de verdade.
+
+Mori inclinou a cabeça, surpreso por não precisar defender a trena. Conduziu o grupo pela escada. No último lance, a parede mostrava uma linha escura onde a umidade subira durante uma estação de chuvas antiga. Ele apontou a marca antes que Leila a interpretasse como vazamento atual. No corredor, uma caixa de cadeiras dobráveis esperava retirada. Eram da escola de idiomas do andar superior, guardadas ali durante as obras. Ayumi tinha combinado buscá-las na sexta-feira.
+
+Nascimento deslocou a mão na direção da caixa, imaginando como liberaria a passagem. Parou antes de tocá-la. A propriedade da Baluarte incluía as salas, mas aquele objeto tinha dona e data de retirada. Mori percebeu o gesto.
+
+**Mori:**
+
+— Se incomodar, posso pedir que venham antes.
+
+**Nascimento:**
+
+— Sexta-feira está bem. Nosso trabalho pode esperar até lá.
+
+Leila anotou que a rota de saída não ficaria livre para uso permanente enquanto as cadeiras estivessem no corredor. Não culpou Ayumi por um acordo feito antes de a Baluarte aparecer. A primeira sala tinha uma mesa de metal, três pontos de energia e uma luminária que acendia devagar. A segunda, menor, conservava prateleiras para documentos. O ar não era agradável, mas não havia cheiro de máquina superaquecida nem sinal de gente morando ali. Era possível construir um posto técnico pequeno. Não era possível fingir que aquele piso tinha se transformado, só por estar abaixo da terra, no centro de comando de uma cidade.
+
+### O desenho de Shockwave
+
+Shockwave acompanhava a vistoria por uma transmissão limitada ao interior da propriedade. Recebia medidas, estado de portas e leitura dos circuitos; a câmera não apontava para o corredor público. Sobre a mesa da Infinity, ele montou uma planta na escala correta. Duas salas ocupavam o centro. A linha que representava a escada comum tinha outra cor, indicando que não podia receber equipamento da Baluarte nem controle exclusivo.
+
+Wade entrou carregando uma maquete feita de caixas pequenas. Uma delas era grande demais para a planta. Tinha escrito *Centro Secreto de Operações Extremamente Secreto* no teto de papelão.
+
+**Wade:**
+
+— Antes de me dizerem que não cabe, observem que já reduzi o tamanho da fonte.
+
+Shockwave colocou a caixa sobre a planta. Cobria a escada e metade da sala de idiomas acima. Wade retirou a maquete por conta própria.
+
+**Shockwave:**
+
+— O nome ocupa menos espaço que o seu projeto. A estação de apoio caberia na primeira sala se o número de operadores fosse pequeno e o fluxo de pessoas continuasse controlado pelos acordos existentes.
+
+**Wade:**
+
+— Então o centro secreto é uma mesa e um armário.
+
+**Shockwave:**
+
+— A sala da Infinity que você usou para construir essa caixa também é uma mesa e um armário. A função não melhora quando se aumenta o desenho.
+
+O Slayer ouviu a troca ao entrar. Perguntou por que a Baluarte precisava de uma instalação no subsolo se a nave oferecia mais espaço e equipamento. Price respondeu que certos trabalhos se beneficiariam de um endereço fixo: manutenção de imóveis, guarda de documentos locais, reuniões agendadas com contratados e um ponto de retorno caso uma equipe ficasse sem contato com a Infinity. Nenhuma dessas funções exigia vigiar o distrito ou guardar armamento pesado. O Slayer quis que cada uma tivesse uma pessoa responsável e uma condição para suspender o uso.
+
+Chief acrescentou que não queria um posto cuja única rota de saída passasse por uma porta controlada por quem não sabia da existência dele. Shockwave mostrou a segunda rota: a sala técnica da própria Baluarte, ligada por um acesso ficcional de curto alcance à Infinity. A ligação não alterava o prédio acima nem criava um túnel sob casas vizinhas. Precisaria ser testada sem ocupantes antes de alguém contar com ela numa emergência. Até lá, a escada comum continuaria sendo a saída real e suas regras continuariam valendo.
+
+**Slayer:**
+
+— Não chamem a passagem de saída segura antes de ver alguém atravessá-la no pior dia possível. E ninguém vai fechá-la para a escola por causa dos nossos equipamentos.
+
+Mori não ouviu a conversa da nave. Na sala, mostrava a Leila onde um proprietário anterior tentara instalar uma porta dupla. O projeto fracassara porque bloquearia a passagem dos outros usuários do edifício. A moldura vazia permanecia como lembrança concreta de uma ideia que coubera no papel e não na vida do prédio. Leila enviou a fotografia à equipe de Shockwave. Não para copiar uma solução, mas para evitar repeti-la.
+
+### O som atrás da parede
+
+No fim da inspeção, um ruído grave atravessou o piso. Nascimento tocou o rádio por reflexo. Em DOOM, um som daquela profundidade podia anunciar algo vivo. Mori consultou o relógio.
+
+**Mori:**
+
+— O trem das onze. Dá para sentir mais do que ouvir aqui embaixo.
+
+Outro trem passou quatro minutos depois. A mesa vibrou, o livro de inspeções deslizou um centímetro e a luminária deixou de piscar. Nascimento afastou a mão do rádio. Não havia inimigo atrás da parede. Havia uma cidade movendo pessoas sob seus pés, sem pedir opinião aos ocupantes da sala técnica.
+
+Leila perguntou se a vibração comprometia as prateleiras. Mori mostrou fixações antigas e recomendou substituí-las antes de guardar arquivos. Não propôs amortecer o prédio inteiro; propôs prender bem o que era da Baluarte. Na Infinity, Shockwave retirou de sua planta uma peça de comunicação sensível que teria funcionado mal naquele ambiente. Ouvira o trem pelos sensores, mas precisara do nome dado por Mori para interpretar o que media.
+
+Jin-Woo, na ponte, acompanhou a alteração. Poderia cobrir aquele corredor com sombras e transformar cada vibração em aviso. Em vez disso, perguntou a Chief se uma ronda humana bastaria durante as primeiras visitas. Chief respondeu que uma ronda de dois técnicos, com horários conhecidos e nenhum acesso fora do contrato, era mais adequada. A cidade não precisava de uma presença invisível para que uma prateleira permanecesse de pé.
+
+### Quando a luz apaga
+
+Mori estava prestes a fechar o livro quando a lâmpada se apagou. O corredor e as duas salas mergulharam num escuro que durou apenas o tempo de alguém inspirar. Nascimento tinha uma luz presa ao uniforme, oculta pela projeção do casaco. Levou a mão até ela e parou. Se a acendesse, Mori veria um foco sair de um lugar onde a roupa aparente não possuía bolso nem suporte. Leila acendeu a lanterna comum que trouxera para a inspeção. A luz dela mostrou a escada.
+
+**Mori:**
+
+— A obra ainda mexe no quadro do andar térreo. Devem ter desligado o circuito errado. Vamos subir antes de procurar a causa.
+
+Leila concordou. A unidade não estava ocupada, e não havia equipamento que justificasse mantê-los ali. Pediu a Nascimento que seguisse por último para verificar se ninguém ficara na segunda sala. Ele encontrou apenas a pasta de medidas de Mizuno sobre a mesa. Apanhou-a, fechou a porta e subiu. A luz da lanterna bastou para os três; a armadura não precisou provar que podia vencer uma escada no escuro.
+
+No térreo, Mori ligou para o encarregado da obra. O eletricista confirmou o desligamento e pediu que não retornassem antes de verificar o circuito. Leila cancelou a parte restante da visita. Mizuno começou a procurar outra data; Mori disse que o laudo poderia ser enviado primeiro por escrito. Nascimento entregou a pasta a ela. Não havia urgência em descer de novo só para terminar uma lista que a equipe podia completar depois.
+
+Na Infinity, o aviso de perda de energia tinha chegado antes da chamada de Mori. A tela de Shockwave marcara “falha de ambiente”. Price quis saber se isso acionara alguma resposta automática. Não acionara. O sistema aguardara confirmação da equipe em terra. O Slayer aprovou a pausa, mas pediu que registrassem a distância entre o aviso e a explicação de Mori. Se o alerta eletrônico fosse sempre tratado como verdade final, uma equipe poderia reagir com força a um eletricista fazendo seu trabalho.
+
+**Shockwave:**
+
+— A informação do sensor era correta: a energia caiu. A conclusão sobre perigo ainda não existia.
+
+**Slayer:**
+
+— Mantenha as duas coisas separadas. O que aconteceu e o que achamos que significa.
+
+Wade observou que a segunda frase servia para metade dos relatórios que já vira na Baluarte. Price respondeu que por isso continuavam precisando escrevê-la. A interrupção custara uma hora de trabalho. Chief rearranjou a escala sem pedir a Mori que acelerasse a verificação para compensar o tempo da nave. O relógio da cidade e o da missão não precisavam correr juntos.
+
+Quando a energia voltou, Leila recebeu uma mensagem da administradora: Ayumi buscaria as cadeiras na sexta-feira como combinado. A instalação subterrânea permaneceria fechada até depois disso. Não cabia aos soldados retirar objetos de terceiros para ganhar um dia. O Slayer perguntou se alguém tinha motivo para contestar. Ninguém tinha.
+
+### Um nome menor
+
+Na tarde seguinte, Chief reuniu Mara, Leila e Shockwave para decidir o que realmente ficaria nas duas salas. Uma mesa dobrável, documentos de manutenção, uma caixa de ferramentas e um meio de contato com a Infinity formavam a proposta inicial. Nada de monitores voltados para ruas, prateleiras de armas ou aposentos. Qualquer funcionário da Baluarte que precisasse dormir permaneceria na nave ou usaria um imóvel autorizado para habitação. O subsolo era um lugar de trabalho, não um atalho para criar moradores invisíveis.
+
+Mara perguntou se a área técnica merecia um nome de operação. Wade reapareceu com a maquete remendada, ainda grande demais. Chief tomou a caneta e escreveu *Anexo Mori* numa folha. Leila recusou: Mori não escolhera emprestar o nome a um posto da Baluarte. Price propôs *Unidade Técnica 3*. Era preciso, mas a sala ficava em outro endereço que não o imóvel três. Shockwave sugeriu usar o número do contrato, desde que não aparecesse no letreiro externo. Ninguém precisaria decorar uma identidade heroica para encontrar uma mesa.
+
+**Wade:**
+
+— Vocês acabaram de transformar uma base subterrânea em um armário com burocracia.
+
+**Mara:**
+
+— Você ouviu a parte do trem, da escola e da escada compartilhada. O armário já seria ambicioso.
+
+**Wade:**
+
+— Então quero pelo menos uma cadeira que não balance quando o trem passar.
+
+Leila anotou a cadeira na lista. Não porque Wade insistira, mas porque a vibração incomodaria qualquer técnico que tentasse trabalhar ali por horas. Uma escolha útil podia nascer de uma piada sem que a piada virasse ordem.
+
+Um fuzileiro chamado Daichi pediu para participar da primeira escala do subsolo. Tinha treinado para entrar em edifícios hostis e conhecia o equipamento de comunicação que caberia na mesa. Chief perguntou qual tarefa desejava assumir. Daichi abriu um relatório sobre ghouls e disse que uma posição discreta no vigésimo distrito permitiria responder depressa a qualquer ataque. Havia também um mapa desenhado por ele, com setas saindo da unidade em direção a ruas onde a Baluarte ainda não tinha direito de patrulhar.
+
+O Slayer pediu que Daichi guardasse o mapa por um instante. O soldado achou que receberia uma proibição sem explicação. Em vez disso, o comandante perguntou quantas das ocorrências marcadas tinham hora, vítimas identificadas e confirmação independente. Duas tinham registros públicos verificáveis; as demais eram relatos repetidos entre sites ou hipóteses da própria equipe. Daichi disse que poderia esperar por confirmação sem deixar de estar preparado.
+
+**Slayer:**
+
+— Estar preparado é manter a equipe treinada e o caminho de retirada funcionando. Pintar pessoas desconhecidas como inimigos antes de saber quem são é outra coisa.
+
+**Daichi:**
+
+— Se eu esperar demais, alguém pode morrer. Foi o que aprendemos no Inferno.
+
+O Slayer não o corrigiu sobre o medo. Também estivera tarde demais em lugares de onde ninguém voltara. Olhou de novo as setas. Cada uma atravessava uma rua com apartamentos, lojas e gente que não fazia parte de uma batalha. A rapidez de uma unidade armada só ajudaria se a equipe soubesse onde entrar, a quem proteger e quando parar.
+
+**Slayer:**
+
+— No Inferno, você conhecia o que estava atacando. Aqui, uma palavra apareceu num noticiário. Se alguém pedir ajuda, responda. Se testemunhar uma agressão, proteja quem puder. Esta sala não vira licença para sair caçando uma categoria de pessoas.
+
+Daichi fechou a folha. Não parecia convencido de que Tóquio seria segura; o Slayer também não estava. Chief ofereceu a ele um posto na revisão das rotas de emergência da Infinity, com treino de resposta civil e comunicação com a equipe médica. Daichi aceitou porque era trabalho concreto, não uma ordem para esquecer o que vira em outras guerras. Perguntou se poderia voltar ao projeto do subsolo quando soubessem mais. Slayer respondeu que sim, desde que trouxesse perguntas novas em vez das mesmas setas.
+
+Mara viu Daichi sair. Conhecia a vontade de medir uma cidade pelas zonas de risco. Na primeira vistoria, também pensara em como proteger a porta antes de saber quem a usava. O mapa de Daichi não seria destruído; poderia ajudar um dia a planejar socorro. Por enquanto, ficaria numa pasta de hipóteses, separado das rotas aprovadas. Um soldado frustrado não era um soldado descartado. Precisava de tarefa e de gente capaz de discutir o que seus reflexos tentavam decidir por ele.
+
+Shockwave apresentou a possibilidade de ampliar o espaço por meios dimensionais, criando uma sala maior fora do volume físico comprado. O Slayer pediu duas respostas antes de discutir: quem seria responsável pela saída se o acesso falhasse e qual autoridade local teria direito de saber que um endereço comum era usado como porta para outro lugar. Nenhuma resposta estava pronta. A proposta ficou pendente. As duas salas continuaram duas salas.
+
+Isso decepcionou um engenheiro que esperava construir uma central de pesquisa logo na chegada. Leila o convidou a revisar o problema de fixação das prateleiras. Ele respondeu que tinha treinamento para sistemas muito mais complexos. Ela concordou e mostrou a fotografia do livro deslizando com o trem.
+
+**Leila:**
+
+— Justamente por isso você pode nos dizer como impedir que um arquivo caia na cabeça de quem vier depois.
+
+O engenheiro ficou, mediu o espaço e desenhou uma solução simples. Ao terminar, pediu para acompanhar a instalação na semana seguinte. A tarefa não era menos importante por caber numa sala pequena. Era a primeira que aquela sala podia receber sem fazer alguém pagar o preço de uma ambição maior.
+
+### A pessoa que fecha a porta
+
+Na sexta-feira, Ayumi retirou as cadeiras com a ajuda de dois alunos adultos. Mori abriu a unidade antes de eles chegarem e mostrou o caminho. Leila aguardou no andar de cima. A projeção do casaco escondia seu uniforme, mas ela não desceu para vigiar a operação. As cadeiras pertenciam à turma; a turma sabia carregá-las. Quando os alunos passaram, Nascimento se ofereceu para segurar uma porta que batia com o vento. Não tomou as cadeiras de suas mãos. Uma das alunas agradeceu e perguntou se a empresa abriria ali. Ele respondeu que preparavam um pequeno espaço técnico, sem atendimento naquele subsolo. Era uma descrição verdadeira e suficiente.
+
+Ayumi viu as marcas antigas de umidade na escada. Perguntou a Mori se a passagem continuaria segura para as aulas. Ele mostrou o relatório da obra e a porta de saída verificada. Prometeu avisá-la se qualquer trabalho afetasse o trajeto. Leila acrescentou que a empresa manteria o corredor livre. Ayumi pediu o aviso por escrito, como fizera no conjunto comercial. Ela receberia no mesmo dia. A Baluarte não precisava que todos confiassem na palavra de um estranho de casaco escuro; podia oferecer uma obrigação que continuaria válida quando o turno mudasse.
+
+Depois que todos saíram, Mara e Shockwave desceram para um teste vazio do acesso ficcional. Não transportaram pessoas, apenas um marcador sem valor, e interromperam a experiência quando uma leitura oscilou com a passagem do trem. Chief decidiu que a rota não contaria como saída até que vários testes confirmassem estabilidade. A porta comum continuaria aberta nos horários de trabalho, e uma equipe nunca ficaria ali sem poder subir por ela. O resultado não entraria nos documentos de Mori; o que dizia respeito a ele era que a unidade não passaria a receber gente escondida atrás de uma porta que ele precisava manter.
+
+Mori apagou a luz ao fim do dia e girou a chave. Do lado de fora, a cidade parecia igual à da semana anterior. Uma escola continuava usando a passagem, um trem fazia a mesa vibrar, um eletricista corrigira um circuito e um novo proprietário decidira não ampliar uma sala com base num folheto. Ele não sabia o nome da Infinity. Sabia quem atenderia se a umidade voltasse. Para quem fechava aquele portão toda noite, essa informação valia mais que a grandeza prometida por uma apresentação.
+
+No trem de volta, Mori ouviu dois passageiros discutirem uma notícia sobre violência em outro distrito. Um deles queria que toda entrada de prédio tivesse uma guarda permanente. O outro perguntou quem pagaria e quem verificaria os guardas. Mori não entrou na discussão. Lembrou o jovem que segurara a porta para Ayumi, o fuzileiro que ele não sabia ser fuzileiro. A cidade estava cheia de pessoas que pareciam cumprir funções simples e talvez carregassem histórias que ele desconhecia. Isso não tornava prudente desconfiar de todas; tampouco dispensava perguntas quando alguém pedia acesso a um lugar de trabalho.
+
+Ao chegar em casa, encontrou uma mensagem de Mizuno solicitando a cópia do laudo elétrico para o proprietário vizinho. Enviou o documento e escreveu que as cadeiras já tinham saído. Era a parte da missão que podia explicar a qualquer pessoa: uma sala seca, uma saída aberta, um circuito que funcionava. O resto não lhe pertencia. Guardou a chave no gancho ao lado da porta e marcou a próxima visita no calendário. Na manhã seguinte, avisaria a Ayumi que a passagem continuava livre; tinha prometido e podia cumprir. Não sabia que, no céu acima de Tóquio, outros também anotavam aquele mesmo horário por motivos muito diferentes.
+
+Na nave, o Slayer recebeu a planta revisada. Cabia numa única página sem reduzir as letras. Price perguntou se o comandante achava a instalação pequena demais para uma organização do tamanho da Baluarte.
+
+**Slayer:**
+
+— É do tamanho que compramos e do tamanho que sabemos usar. Se precisarmos de mais, teremos de explicar a quem divide a rua por quê.
+
+Guardou a folha. A Baluarte tinha uma base subterrânea em Tóquio, mas não um reino sob os pés de pessoas que ignoravam sua presença. Naquela semana, a diferença começava por uma escada que continuava aberta. O próximo turno receberia o mesmo mapa, com a aula, os reparos e a data da visita de Mori marcados em letras grandes.
+
+## Capítulo 6 — O turno que mantém a nave no céu
+
+### Antes da troca
+
+Iara descobriu o problema pelo modo como Milo fechou um livro.
+
+Não foi um estrondo. A tampa bateu duas vezes porque a mesa da biblioteca vibrava num ritmo que a Infinity não costumava ter. Crianças levantaram a cabeça. Milo segurou as folhas que estavam próximas da borda e pediu que continuassem a leitura em outra mesa. Iara, que passava pelo corredor no fim do turno, colocou a mão no batente. A vibração vinha de dentro da nave. No painel de serviço, uma linha mostrava que o sistema encarregado de manter a camuflagem sobre Tóquio estava trabalhando mais do que o previsto.
+
+Ela não acionou alerta de ataque. Chamou Bento, seu parceiro na manutenção do turno seguinte, e pediu uma leitura independente. Ele apareceu com uniforme e ferramentas, ainda com o café do refeitório na mão. Confirmou o esforço anormal e procurou o efeito no restante da Infinity. Energia e suporte de vida estavam estáveis; a biblioteca era o primeiro lugar onde a vibração se tornara incômoda. O corredor das moradias receberia a mesma frequência se esperassem horas.
+
+**Bento:**
+
+— O comandante vai querer saber antes de desligarmos alguma coisa.
+
+**Iara:**
+
+— Vai. Mas primeiro quero dizer o que podemos desligar sem apagar a casa de ninguém.
+
+Milo se aproximou com uma pilha de cadernos. Não pediu uma previsão heroica. Precisava saber se moveria as atividades das crianças para a sala de música. Bento explicou que ainda não conheciam a causa, mas que a biblioteca podia continuar aberta por enquanto. Iara pediu que ele guardasse os materiais frágeis e avisasse se o ruído aumentasse. Milo aceitou sem tratar os técnicos como pessoas que interrompiam uma aula por capricho.
+
+Na ponte, Chief recebeu a informação durante uma revisão de mapas. VEGA sugeriu aumentar a potência de outro módulo para compensar. Shockwave interrompeu a proposta. Compensar sem entender o desvio poderia transferir a vibração para outro setor e esconder o consumo extra. Iara mostrou a sequência de leituras: o esforço começara quando o sistema passara a manter imagens detalhadas de várias ruas ao mesmo tempo, além da camuflagem. A nave podia reduzir a coleta visual e continuar fora da visão dos habitantes. Não havia contrato que exigisse observar cada janela de Tóquio.
+
+O Slayer entrou na ponte a tempo de ouvir a última frase.
+
+**Slayer:**
+
+— Reduzam a coleta. Preservem a camuflagem e o conforto de quem mora aqui. Se algum setor precisar de imagem, justifique o pedido.
+
+**Chief:**
+
+— A equipe de terra perderá o acompanhamento contínuo de algumas ruas.
+
+**Slayer:**
+
+— Tem rádio, horários e uma rota de retorno. Não vamos fazer crianças estudarem numa mesa que treme para vigiar uma esquina sem motivo.
+
+Iara recebeu a ordem com alívio e uma tarefa nova. Precisaria verificar se o esforço desaparecia quando o mapa fosse simplificado. Não era garantia de que encontrara a causa. Era uma mudança reversível com efeitos que podiam ser medidos. Bento marcou o início do ajuste e seguiu para a biblioteca, onde Milo olhava as mãos das crianças sobre os cadernos para ver se a vibração diminuía. Um menino perguntou se a nave estava com frio. Bento respondeu que uma máquina podia fazer barulho por muitos motivos e que ainda estavam descobrindo aquele.
+
+**Milo:**
+
+— Se ela estiver com frio, não deixem Wade escolher um cobertor para a Infinity inteira.
+
+As crianças riram. Bento também, depois de ver que a mesa já vibrava menos. A piada deu a Milo tempo para mudar de atividade sem transformar a sala numa plateia de uma pane. Na ponte, Iara anotou a queda do esforço. Ainda faltava examinar por que a coleta detalhada tinha sido ativada para ruas que nenhum plano de missão mencionava.
+
+### A pergunta do mapa
+
+Shockwave rastreou a origem da mudança. Um analista incluíra uma opção chamada “observar tudo” ao criar o primeiro mapa de Tóquio. A opção servia durante a travessia, quando a Infinity precisava escolher um ponto seguro no céu. Depois da chegada, continuara ligada por inércia. Ninguém a pedira para a semana seguinte. Nenhum oficial quis manter o recurso por uma razão específica; cada turno presumira que o anterior o considerava necessário.
+
+Iara ouviu a explicação sem chamar o analista de incompetente. Um botão deixado ligado podia ser o resultado de um erro pequeno, mas o custo fora pago pela biblioteca e seria pago pelos alojamentos se ninguém o notasse. Pediu que a ordem de transição entre travessia e observação incluísse uma revisão de carga. Shockwave escreveu a correção ao lado do campo que o analista usara. O nome dele permaneceu no histórico, assim como o da pessoa que detectara o efeito. Apagar um nome não ensinaria a próxima equipe a perguntar por quê.
+
+Jin-Woo entrou durante a conversa. Ofereceu sombras como observadores nos setores que deixariam de receber imagens. O Slayer olhou para ele antes de responder. A proposta resolvia um problema que acabavam de descobrir não ser necessário resolver. Além disso, sombras contínuas nas ruas repetiriam a vigilância por outro meio.
+
+**Slayer:**
+
+— Não troque uma tela ligada sem motivo por uma pessoa invisível no mesmo lugar.
+
+**Jin-Woo:**
+
+— Eu sei. Estava pensando no risco de perdermos um pedido de ajuda.
+
+**Slayer:**
+
+— Então fortaleça o canal pelo qual alguém pode pedir. Não invente um pedido antes que exista.
+
+Jin-Woo aceitou trabalhar com Chief na rota de resposta da equipe terrestre. Havia uma diferença entre estar disponível e ocupar, sem ser visto, os espaços de quem não solicitara presença. Em Kuoh, aquela diferença tinha sido atravessada de modo terrível. Ele não queria descobrir em Tóquio uma versão mais sofisticada do mesmo erro.
+
+Price levou o novo mapa ao posto de operações. Em vez de dezenas de janelas, mostrava apenas rotas de acesso aos imóveis da Baluarte, condições meteorológicas e avisos públicos da cidade. Uma emergência específica poderia abrir uma imagem pelo tempo necessário, com motivo e responsável. O mapa parecia menos impressionante para quem entrava na sala. Parecia mais útil a Iara, que conseguia ver qual carga correspondia a uma decisão real.
+
+Wade entrou e olhou a tela quase vazia.
+
+**Wade:**
+
+— Perdi a parte em que transformamos Tóquio num quebra-cabeça de três peças?
+
+**Price:**
+
+— Você perdeu a parte em que descobrimos que uma peça estava sacudindo a biblioteca.
+
+**Wade:**
+
+— Nesse caso, voto pelo quebra-cabeça pequeno. Milo já me proibiu de entrar com o carro de brinquedo que faz barulho.
+
+O Slayer perguntou se Wade respeitara a proibição. Ele disse que deixara o brinquedo no corredor, mas Milo o encontrara porque o carro ainda tocava uma sirene. Price mandou desligá-lo antes que a conversa virasse outro relatório de manutenção. Wade obedeceu. Não precisou de discurso sobre responsabilidade; a biblioteca já lhe mostrara o resultado do ruído.
+
+### A segunda leitura
+
+A vibração caiu, mas não desapareceu. Iara conferiu a sala da biblioteca com a palma aberta sobre a mesa. Precisava de silêncio para perceber o ritmo; as crianças, que tinham terminado a leitura, aguardavam o retorno das atividades. Milo propôs usar outra sala por um turno. Iara disse que não queria expulsá-los do lugar só porque o painel mostrava um número menor. Se a mesa ainda se movia, o problema ainda tocava a vida deles.
+
+No compartimento técnico, Bento encontrou um suporte gasto. Não estava quebrado; perdera parte do ajuste depois de meses de travessias e mudanças de carga. Seria possível trocá-lo sem afetar a camuflagem, mas alguém teria de liberar a peça de reserva e programar uma breve pausa nos equipamentos próximos. Bento pediu a Iara que conferisse o diagnóstico antes de abrirem o compartimento. Ela passou os dedos por uma marca de vibração e concordou com a causa provável. Não disse “resolvido” antes de ver a biblioteca quieta.
+
+O almoxarifado tinha uma peça compatível. Outra equipe a reservara para um veículo de apoio, ainda estacionado no hangar. Bento falou com a responsável pelo veículo. A mecânica explicou que seu trabalho não era urgente, mas que precisava de uma nova data, pois havia prometido o carro a uma equipe de transporte. Iara transferiu a reserva com o nome das duas equipes no registro. Uma peça não mudava de dono por ser chamada de missão prioritária; mudava depois de as pessoas afetadas ajustarem o que tinham combinado.
+
+Wade ouviu que seu carro de brinquedo não era o único veículo esperando um componente. Ofereceu-se para buscar a reserva no almoxarifado, dizendo que finalmente participaria de uma corrida que podia vencer a pé. Bento lhe entregou a etiqueta e o advertiu para não abrir a embalagem. Wade voltou com a peça certa, sem desenho novo na caixa. A mecânica do hangar confirmou que recebera o aviso de reposição. Price registrou a entrega e, para irritação de Wade, não escreveu “operação especial” em lugar nenhum.
+
+Enquanto trabalhavam, Chief manteve um canal aberto apenas para segurança da nave. A equipe médica e as casas internas não ficaram sem energia; a biblioteca mudou de atividade por vinte minutos, e Milo avisou às famílias a razão. Não houve sirene geral. Um problema real não precisava ser escondido dos moradores nem apresentado como início de guerra. Um pai perguntou se a aula da tarde seria cancelada. Milo consultou Iara, recebeu uma previsão com margem e respondeu que avisaria antes do almoço. Era informação menos dramática e mais útil que uma promessa de conserto imediato.
+
+Na pequena janela técnica do imóvel subterrâneo, um aviso de conexão apareceu fora do horário combinado. Shockwave suspeitou de interferência causada pela manutenção da Infinity. Leila lembrou que nenhum teste com pessoas fora autorizado e pediu que o acesso em terra permanecesse fechado. O aviso sumiu depois da troca do suporte, mas Chief manteve a suspensão até uma verificação separada. Não havia pressa em anunciar uma rota de retirada que ainda reagia a problemas da nave. Mori e Ayumi continuavam usando a escada comum, sem saber da hipótese que ocupava os oficiais.
+
+**Iara:**
+
+— Se o acesso depende de uma peça que vibra quando olhamos Tóquio demais, não temos duas saídas independentes. Temos uma e uma esperança.
+
+**Shockwave:**
+
+— Concordo. O relatório do subsolo manterá a passagem como experimental.
+
+O Slayer escutou sem pedir uma solução antes do fim do turno. A conclusão podia parecer pequena depois das tecnologias que carregavam: a saída segura ainda era a escada que Mori mostrara. Aceitá-la impedia que um soldado fosse enviado ao subsolo sob uma premissa falsa. Bento terminou a substituição, fechou o compartimento e esperou a segunda leitura. A mesa da biblioteca parou de vibrar.
+
+### As casas dentro da Infinity
+
+No corredor residencial, uma soldada da equipe DELTA tentava fazer uma criança terminar a tarefa escolar. A menina queria desenhar Tóquio, mas as únicas imagens disponíveis eram mapas públicos autorizados para a aula. Perguntou à mãe por que não podia ver a cidade inteira pelas telas da ponte. A soldada respondeu que morar acima de um lugar não dava a ninguém o direito de olhar dentro de suas casas. A menina achou a resposta estranha. De sua janela, em Kuoh, sempre pudera olhar a rua. A mãe explicou que também lá havia cortinas e portas que continuavam sendo dos outros.
+
+Iara ouviu a conversa ao passar. Levava a prancheta de manutenção e um lanche que não tivera tempo de comer. A menina mostrou o desenho: uma nave sem cor pairava sobre prédios que pareciam livros empilhados. Havia um ponto vazio onde seria a biblioteca. Iara perguntou se podia acrescentá-la, mas a criança disse que ainda não sabia desenhar o interior. Milo, que chegava pelo corredor, ofereceu abrir a sala depois do almoço para que ela desenhasse de memória. Não precisariam pedir à ponte outra imagem da cidade para completar uma casa que já conheciam.
+
+Bento apareceu com o aviso final. A vibração permanecia ausente depois de dois turnos de leitura. Milo recolocou os cadernos na mesa antiga e chamou as crianças para conferir se ela balançava. Elas pousaram as mãos, esperaram e anunciaram que a nave estava quieta. Iara não chamou aquilo de teste técnico; era o resultado que justificara todo o trabalho. O suporte poderia passar em números e ainda falhar se quem vivia ali não conseguisse usar a biblioteca.
+
+**Milo:**
+
+— A mesa voltou. Vocês podem continuar a leitura antes que Wade descubra uma sirene nova.
+
+**Bento:**
+
+— Ele já perguntou se pode instalar uma no meu armário de ferramentas. Eu disse que o armário tem direito ao silêncio.
+
+Milo deixou uma cadeira para Iara. Ela sentou por cinco minutos, comeu o lanche e ouviu a menina explicar o desenho. A Infinity aparecia como uma linha quase invisível, mas a biblioteca tinha portas grandes. Iara não corrigiu a proporção. Para quem vivia a bordo, um lugar onde se podia abrir um livro era maior que uma sombra no céu.
+
+Uma mensagem da guarnição de Kuoh chegou no turno seguinte. Pedia confirmação de uma peça para a clínica, não notícias de Tóquio. Bento encaminhou a solicitação ao estoque, e uma técnica residente em terra respondeu que tinha encontrado substituto local. O canal de apoio pela Terra Oca continuava funcionando sem que alguém precisasse abrir uma passagem naquele dia. Iara anotou a troca na mesma prancheta em que registrara a vibração. A Baluarte continuava em dois lugares; abandonar as tarefas de Kuoh para contemplar a cidade nova seria outra forma de esquecer quem dependia deles.
+
+O Slayer leu a prancheta durante a troca de turno. Perguntou a Iara há quanto tempo ela estava acordada. Ela informou as horas de serviço, omitindo o tempo em que ficara para confirmar a segunda leitura. Bento a denunciou sem cerimônia. Slayer pediu que passasse o posto para a equipe seguinte e descansasse. Iara protestou que conhecia melhor o comportamento do módulo. Ele respondeu que por isso escrevera o que a próxima equipe precisaria ver. Uma nave que dependesse da exaustão de uma técnica para continuar escondida não estava pronta para explorar mundo algum.
+
+**Iara:**
+
+— Se a vibração voltar, quero ser chamada antes de alterarem a configuração.
+
+**Slayer:**
+
+— Chamaremos se o registro não bastar. Agora deixe o registro trabalhar por você.
+
+Iara entregou a prancheta. Não gostou de sair antes de um último olhar para o painel, mas atravessou o corredor quando percebeu que as crianças voltavam a ler na mesa. O trabalho tinha um fim naquele dia, mesmo que a Infinity permanecesse no céu durante a noite. Bento cumpriu a passagem de turno sem transformar o descanso dela em favor pessoal. Era parte da escala.
+
+### A equipe que recebe
+
+Ruan assumiu o turno da noite e leu a prancheta antes de olhar a tela. Estava habituado a receber problemas traduzidos em uma palavra — “resolvido”, “pendente”, “urgente” —, mas Iara deixara a sequência inteira: o ruído na biblioteca, a coleta visual excessiva, a peça trocada e a passagem do subsolo ainda não confiável. A última linha dizia que a mesa continuava quieta. Ruan foi conferir pessoalmente. Milo trancava a biblioteca, mas o deixou entrar por um minuto. O técnico pousou a mão no mesmo canto que Iara marcara. Não havia vibração.
+
+Na volta, encontrou Chief junto à ponte. Um pedido de outra equipe queria reativar por duas horas a imagem detalhada do distrito. A justificativa era “a cidade pode apresentar risco”. Ruan mostrou o consumo registrado antes da correção e perguntou qual risco, em qual rua, exigia a observação. O solicitante ainda não tinha um caso; queria estar pronto. Chief devolveu o pedido com espaço para uma necessidade específica. Não era uma recusa de socorro. Era a diferença entre preparar uma resposta e manter milhares de janelas sob a lente da Infinity enquanto ninguém solicitava ajuda.
+
+**Ruan:**
+
+— Se um aviso confirmado chegar às duas da manhã, posso abrir a imagem necessária por um período curto. A camuflagem continuará estável.
+
+**Chief:**
+
+— Deixe o procedimento visível para o próximo turno. Não quero que alguém ache que desligamos a capacidade de olhar.
+
+Ruan escreveu a condição ao lado do painel, sem criar um atalho automático. Shockwave revisou a frase para deixar claro quem poderia autorizar o uso e como encerrá-lo. Uma função poderosa não precisava permanecer ativa para provar que existia. Tinha de estar disponível quando uma razão concreta a tornasse útil.
+
+Mais tarde, Leila chamou da sala técnica do imóvel três. Uma manutenção de persiana começaria no dia seguinte, e ela queria confirmar que o enlace de voz funcionaria sem o mapa detalhado. Ruan respondeu, pediu que ela repetisse a hora e ouviu o ruído do trem ao fundo. O canal estava limpo. Não precisava ver o rosto de Sato na rua nem o interior do Anteiku para saber que a equipe poderia pedir retirada se algo falhasse.
+
+**Leila:**
+
+— A escada de Mori continua nossa saída em terra. A passagem experimental fica fechada.
+
+**Ruan:**
+
+— Confirmado. Se mudarem a regra, a atualização precisa chegar ao meu posto antes da próxima visita.
+
+Leila agradeceu. No capítulo anterior de suas vidas, a palavra “confirmado” muitas vezes tinha antecedido uma corrida rumo ao perigo. Ali, significava que uma técnica podia acompanhar uma obra local sem descobrir tarde demais que o plano da nave fora alterado. Ruan marcou a hora da chamada. Depois verificou se a guarnição de Kuoh recebera a resposta da clínica. Recebera. O rádio permaneceu silencioso por quase uma hora, e ele não tentou preencher o silêncio com mais imagens.
+
+Em Tóquio, a cidade continuava acesa. Touka terminava um exercício escolar; Emi deixara a bicicleta perto da porta; Mori preparava um laudo para a visita seguinte. Nenhum deles ouviu o ajuste que fizera a biblioteca da Infinity parar de tremer. A invisibilidade da nave escondia seus soldados, mas não tornava irreais as pessoas que liam, trabalhavam e dormiam dentro dela. Iara compreendia isso melhor que a maioria dos oficiais: uma camuflagem bem mantida tinha valor também porque permitia que a vida a bordo seguisse sem medo.
+
+Quando Iara acordou, encontrou o relatório de Ruan à sua espera. A equipe seguinte tinha conservado a configuração reduzida, recusado um pedido genérico de vigilância e testado o canal com Leila. Ela leu cada linha antes de tocar no painel. A nave continuava estável sem que ela tivesse permanecido acordada para protegê-la. Bento apareceu com duas canecas de café e perguntou se podia finalmente chamar o problema de encerrado.
+
+**Iara:**
+
+— A vibração, sim. A revisão de quando ligamos coisas sem perguntar por quê, não.
+
+**Bento:**
+
+— Essa revisão vai durar mais que o nosso turno.
+
+**Iara:**
+
+— Então precisa de mais gente que nós dois.
+
+Entregaram juntos uma recomendação curta a Chief. Não pediam um novo sistema capaz de decidir por todos. Pediam que, ao mudar de travessia para observação, a equipe conferisse quais recursos continuavam necessários e quem sofreria os efeitos da carga. Milo receberia a mesma comunicação que a ponte se a biblioteca voltasse a vibrar. Ruan ficaria autorizado a suspender uma coleta excessiva sem aguardar que alguém no comando percebesse a mesa balançar. O Slayer aprovou a revisão, desde que as pessoas de cada setor pudessem relatar efeitos que os sensores não medissem.
+
+No fim do turno, o Slayer recebeu o relatório de Ruan e uma nota de Milo. A nota não tinha números. Dizia que a aula terminara, que os cadernos não escorregaram da mesa e que a criança deixara na biblioteca um desenho da nave com portas grandes. O comandante colocou a nota junto às leituras técnicas. Chief perguntou se queria anexá-la ao relatório formal.
+
+**Slayer:**
+
+— Quero que quem planejar a próxima carga saiba para que serve manter essa nave estável.
+
+Chief anexou a nota com a autorização de Milo. Também registrou o nome de Iara, Bento e Ruan ao lado das decisões que cada um tomara, para que o próximo turno soubesse a quem perguntar se uma leitura mudasse. No mapa de Tóquio, as ruas continuavam linhas pequenas. Na biblioteca, alguém voltaria de manhã para procurar o desenho. A equipe técnica manteria a Infinity invisível sem transformar aquela cidade em objeto de observação permanente. Era trabalho de todos os turnos, inclusive dos que nunca apareceriam numa fotografia de missão.
