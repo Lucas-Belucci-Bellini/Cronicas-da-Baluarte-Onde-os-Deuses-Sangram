@@ -1798,3 +1798,144 @@ Acima de Tóquio, a Infinity permanecia distante da rotina dos estudantes. Nenhu
 Para Kaneki, o dia seguinte ainda era apenas uma promessa de novas conversas.
 
 A cidade não lhe ofereceu aviso algum.
+
+
+## Capítulo 13 — A notícia da madrugada
+
+O telefone de Hide tocou quando ele estava terminando uma atividade da universidade. A ligação vinha de um hospital. Kaneki havia sofrido um acidente e passara por uma cirurgia de emergência.
+
+Hide precisou ouvir o nome do hospital duas vezes. Anotou o endereço no verso de uma folha de exercícios e saiu.
+
+Na recepção, descobriu que ainda não poderia visitar o amigo. Uma funcionária explicou que a equipe médica acompanhava sua recuperação.
+
+**Hide:**
+
+— Ele vai ficar bem?
+
+A funcionária respondeu que o médico responsável poderia esclarecer a situação quando estivesse disponível.
+
+Hide sentou-se. Pela primeira vez naquela semana, não conseguiu pensar em nenhuma brincadeira.
+
+### Uma informação incompleta
+
+Na Infinity, Bento encontrou uma notícia breve sobre um acidente urbano. O texto mencionava duas pessoas envolvidas e uma investigação em andamento.
+
+A informação entrou no resumo cotidiano da cidade, junto de notícias sobre transporte, obras públicas e serviços municipais. Não havia motivo para relacioná-la aos ghouls.
+
+Iara observou que a reportagem ainda não esclarecia as circunstâncias do ocorrido.
+
+**Iara:**
+
+— Melhor esperar uma atualização.
+
+O registro permaneceu aberto. Nenhuma equipe foi enviada.
+
+Na biblioteca, Milo procurava uma tradução para o título de um romance japonês. Encontrou duas versões diferentes e pediu ajuda a Leila para compreender a diferença. A vida na nave continuava, alheia à preocupação de Hide.
+
+### O visitante ausente
+
+Touka percebeu que os estudantes não haviam aparecido naquela tarde. Não estranhou imediatamente. A universidade tinha seus próprios horários, e clientes habituais também faltavam.
+
+Yoshimura pediu que ela conferisse uma entrega. Enquanto organizava os produtos, Touka ouviu comentários sobre o acidente entre dois frequentadores.
+
+Um deles dizia conhecer a região. O outro admitiu que havia lido apenas o título da notícia.
+
+Quando o café fechou, Yoshimura permaneceu alguns minutos diante da janela. A cidade guardava muitas histórias que não chegavam inteiras ao balcão.
+
+### Entre dois dias
+
+Kaneki recuperou a consciência no hospital. Uma enfermeira explicou onde ele estava e chamou o médico.
+
+As lembranças do encontro com Rize eram confusas. Kaneki queria saber o que havia acontecido com ela e por que estava internado.
+
+O médico informou que Rize não sobrevivera e que um transplante de emergência havia permitido salvar a vida dele.
+
+Kaneki permaneceu em silêncio.
+
+Não conseguia conciliar aquela notícia com a lembrança de uma conversa sobre literatura. Tudo que havia planejado para a semana parecia pertencer a outra pessoa.
+
+Quando recebeu autorização para ver Hide, encontrou o amigo trazendo uma sacola com materiais da universidade.
+
+**Hide:**
+
+— Não precisa se preocupar com as aulas agora. Eu trouxe as anotações para quando você quiser.
+
+Kaneki agradeceu. Tentou perguntar quanto tempo havia passado, mas interrompeu a própria frase.
+
+Hide colocou a sacola sobre a mesa e ficou ao lado da cama.
+
+Nenhum deles sabia ainda que a recuperação de Kaneki seria apenas o começo de uma mudança muito maior.
+
+## Capítulo 14 — O gosto do desconhecido
+
+A primeira dificuldade apareceu durante uma refeição no hospital. Kaneki descobriu que alimentos familiares haviam se tornado desagradáveis. A princípio, atribuiu a mudança à recuperação da cirurgia.
+
+Comunicou o problema à equipe médica. Recebeu orientações para acompanhamento e avaliação caso os sintomas persistissem.
+
+A explicação parecia razoável, mas não diminuía sua inquietação.
+
+Hide voltou com notícias da universidade. Contou que os professores haviam sido informados da ausência e que o trabalho entregue pelos dois recebera uma boa avaliação.
+
+**Hide:**
+
+— Quando você voltar, eu vou cobrar metade do crédito por ter organizado aquelas folhas.
+
+Kaneki tentou acompanhar a conversa. Queria falar sobre os livros, as aulas e qualquer assunto que não envolvesse o hospital.
+
+Quando Hide saiu, porém, a preocupação retornou.
+
+### A biblioteca e o laboratório
+
+Shockwave analisava o conjunto limitado de informações públicas sobre os ghouls. Havia afirmações sobre diferenças fisiológicas, mas nenhuma documentação clínica confiável à disposição da Baluarte.
+
+Jin-Woo encontrou o cientista diante de uma tela cheia de perguntas ainda sem resposta.
+
+**Jin-Woo:**
+
+— Você conseguiu confirmar alguma coisa?
+
+**Shockwave:**
+
+— Confirmei que os relatos são insuficientes para estabelecer uma conclusão biológica.
+
+Nascimento perguntou se havia uma pesquisa formal em andamento.
+
+**Shockwave:**
+
+— Não. Para isso seriam necessárias evidências que ainda não possuímos.
+
+O Slayer determinou que nenhuma pessoa fosse submetida a exames sem consentimento. A orientação passou a integrar os registros preliminares.
+
+Milo entrou na sala pouco depois, procurando Leila. Trazia um livro recém-adquirido e queria saber se poderia emprestá-lo a outros leitores antes que a tradução estivesse pronta.
+
+A discussão científica terminou sem uma descoberta. A biblioteca, por outro lado, ganhou seu primeiro empréstimo da nova coleção.
+
+### O retorno
+
+Depois da alta, Kaneki encontrou seu apartamento exatamente como o havia deixado. O livro permanecia sobre a mesa. A bolsa da universidade estava junto à cadeira.
+
+A familiaridade dos objetos ofereceu algum conforto.
+
+Entretanto, os sintomas continuaram. Kaneki percebeu que precisava procurar respostas médicas e entender o que havia mudado. A palavra ghoul, que antes pertencia às reportagens, começou a ocupar seus pensamentos de maneira diferente.
+
+Ele não queria aceitar uma conclusão baseada apenas no medo.
+
+Abriu o celular e encontrou uma mensagem de Hide perguntando se precisava de companhia. Respondeu que ainda estava se recuperando e agradeceu pela preocupação.
+
+### O café do outro lado
+
+Wade retornou ao Anteiku acompanhado de Leila. Ela pretendia agradecer pela indicação da livraria. Yoshimura recebeu os dois e perguntou se haviam encontrado o que procuravam.
+
+**Leila:**
+
+— Sim. A coleção ainda é pequena, mas já tem leitores.
+
+Touka trouxe os pedidos. Reconheceu a mulher que trabalhava no imóvel em frente e finalmente associou seu rosto a um nome quando Wade a chamou.
+
+A descoberta era banal. Ainda assim, representava uma pequena mudança na relação entre os estabelecimentos.
+
+Quando os dois saíram, Yoshimura recolheu as xícaras.
+
+Em outra parte da cidade, Kaneki olhava para o livro que não conseguia terminar. Precisava descobrir como continuar vivendo naquela realidade desconhecida.
+
+A Baluarte ainda não sabia seu nome.
