@@ -1460,3 +1460,190 @@ Do outro lado da rua, as luzes do imóvel três se apagaram. Touka terminou o se
 Na universidade, Kaneki guardou o livro na bolsa. Hide o esperava perto da saída.
 
 A noite chegou sem anunciar o que reservara para nenhum deles.
+
+
+## Capítulo 9 — Rostos conhecidos, nomes desconhecidos
+
+Na manhã seguinte, Touka chegou ao Anteiku com a impressão de que havia esquecido alguma coisa. Conferiu a bolsa, os cadernos e as chaves. Estava tudo ali. A sensação permaneceu.
+
+Do outro lado da rua, Leila conversava com Mori sobre uma janela que precisava de reparos. O homem apontava para o vidro com a expressão de quem já havia explicado o mesmo problema três vezes.
+
+Touka reconheceu Leila. Não sabia seu nome, mas lembrava de tê-la visto em outro estabelecimento durante uma caminhada pelo bairro.
+
+**Touka:**
+
+— Aquele pessoal trabalha em mais de um lugar?
+
+Yoshimura acompanhou seu olhar.
+
+**Yoshimura:**
+
+— Talvez. Você poderia perguntar quando forem clientes.
+
+Ela voltou a organizar as mesas. Não tinha certeza de que desejava uma resposta. O que a incomodava era perceber mudanças numa rua que conhecia havia tanto tempo.
+
+Emi apareceu antes do início das aulas, procurando um caderno que acreditava ter deixado no café. Touka encontrou o objeto perto da janela.
+
+**Emi:**
+
+— Minha professora ia me matar.
+
+**Touka:**
+
+— Da próxima vez, confere a bolsa antes de sair.
+
+Emi agradeceu e correu para alcançar o ônibus. Touka observou a menina partir. Quando voltou ao balcão, Yoshimura havia separado uma pilha de contas para conferir.
+
+### Uma janela que não fechava
+
+Mori tinha razão sobre a janela. Leila percebeu isso quando tentou fechá-la e encontrou resistência. O reparo seria simples para um especialista, mas ela não era especialista em janelas.
+
+**Leila:**
+
+— Vou pedir que alguém venha avaliar.
+
+**Mori:**
+
+— Alguém daqui?
+
+**Leila:**
+
+— Sim. Você conhece algum profissional?
+
+Mori indicou uma empresa do bairro. A decisão permitia que o serviço fosse realizado por quem conhecia os materiais disponíveis naquela cidade.
+
+Na Infinity, Mara recebeu a atualização e perguntou se a janela interferia no funcionamento do imóvel.
+
+**Leila:**
+
+— Interfere na vida de quem precisa trabalhar aqui quando chove.
+
+Mara aprovou a despesa. A resposta não exigia uma reunião do comando.
+
+Mais tarde, Nascimento encontrou uma lista de pequenos reparos acumulados. Algumas solicitações tinham sido classificadas como pouco importantes. Ele pediu que os responsáveis conversassem com os funcionários antes de definir prioridades.
+
+Uma cadeira desconfortável não era uma emergência. Entretanto, para alguém que passava o expediente inteiro nela, também não era uma abstração.
+
+### O intervalo
+
+Hide encontrou Kaneki na saída de uma aula. Trazia duas folhas com anotações que pretendia comparar com as do amigo.
+
+**Hide:**
+
+— Acho que escrevi uma palavra que nem existe.
+
+Kaneki examinou a folha.
+
+**Kaneki:**
+
+— Existe. Você só escreveu duas vezes a mesma sílaba.
+
+**Hide:**
+
+— Então inventei uma versão melhorada.
+
+Os dois passaram parte do intervalo corrigindo as anotações. Quando terminaram, Hide sugeriu que voltassem ao café em outro dia. Kaneki concordou, desde que conseguissem terminar o trabalho da universidade primeiro.
+
+A conversa seguiu para assuntos que não tinham importância para ninguém além deles. Uma prova próxima, um professor que falava rápido demais, um livro que Kaneki queria encontrar.
+
+### A rua de sempre
+
+No fim do expediente, Touka viu Leila novamente. Dessa vez, a mulher acompanhava um profissional que carregava uma caixa de ferramentas. Mori os recebeu na entrada.
+
+Não aconteceu nada particularmente estranho. Ainda assim, Touka guardou a lembrança.
+
+Dentro do Anteiku, Yoshimura colocou uma xícara diante de um cliente habitual que parecia preocupado com as notícias da cidade. Escutou suas dúvidas sem oferecer respostas que não possuía.
+
+Touka percebeu que conhecia aquele cliente havia meses e ainda ignorava grande parte de sua vida.
+
+Talvez o mesmo valesse para os novos vizinhos.
+
+## Capítulo 10 — O peso de uma palavra
+
+A televisão da sala de descanso da Infinity transmitia uma reportagem sobre os ghouls. A apresentadora alternava informações confirmadas com declarações de moradores assustados. O tradutor apresentou as duas coisas com a mesma voz neutra.
+
+Iara pediu que aumentassem o volume. Bento deixou a caneca sobre a mesa.
+
+**Bento:**
+
+— Eles sabem o que aconteceu?
+
+**Iara:**
+
+— Sabem que existe uma investigação. O restante parece vir de entrevistas.
+
+Ruan chegou durante a reportagem e perguntou por que todos estavam olhando para a televisão. Iara explicou o assunto.
+
+Quando o programa terminou, as perguntas continuaram.
+
+### Uma reunião sem respostas prontas
+
+Nascimento levou o tema à reunião do turno. Shockwave ouviu o resumo sem interromper. Jin-Woo perguntou quais informações haviam sido verificadas independentemente.
+
+A resposta era: poucas.
+
+**Price:**
+
+— Temos relatos de pessoas assustadas. Isso merece atenção, mas não nos diz tudo sobre quem vive aqui.
+
+**Shockwave:**
+
+— Uma denominação pública não constitui uma classificação científica.
+
+Wade, que normalmente encontrava uma piada para qualquer situação, permaneceu quieto durante alguns segundos.
+
+**Wade:**
+
+— Então ainda não sabemos nem se todo mundo está falando da mesma coisa.
+
+O Slayer concordou. Pediu que as equipes mantivessem as atividades previstas e não tirassem conclusões sobre indivíduos com base apenas em rumores.
+
+**Slayer:**
+
+— Não confundam uma pergunta com uma resposta.
+
+A reunião terminou sem que a Baluarte declarasse uma nova missão. Não havia informação suficiente para isso.
+
+### O que chega ao balcão
+
+No Anteiku, Touka ouviu dois clientes discutindo a mesma reportagem. Um deles dizia que a cidade estava ficando perigosa. O outro reclamava que as notícias repetiam as mesmas imagens sem esclarecer o caso.
+
+Yoshimura serviu os pedidos. Touka recolheu os pratos de uma mesa próxima.
+
+Ela conhecia o peso que aquelas palavras carregavam. Não precisava participar da discussão para sentir seus efeitos.
+
+Quando os clientes foram embora, encontrou uma colher esquecida no chão. Guardou-a junto aos utensílios que precisavam ser lavados.
+
+**Yoshimura:**
+
+— Você pode terminar mais cedo hoje, se precisar estudar.
+
+**Touka:**
+
+— Ainda falta limpar duas mesas.
+
+Ele assentiu. Não insistiu.
+
+### Duas perguntas
+
+Na universidade, Hide mostrou a Kaneki uma notícia no celular. Kaneki leu o título e devolveu o aparelho.
+
+**Kaneki:**
+
+— Você acha que algum dia vão explicar isso direito?
+
+**Hide:**
+
+— Espero que sim. Seria bom entender antes de sair acreditando em tudo.
+
+Kaneki abriu o livro que trazia na bolsa. Não conseguiu retomar a leitura imediatamente.
+
+Pensou na diferença entre conhecer uma palavra e conhecer aquilo que ela descrevia. Nos livros, essa diferença podia ser resolvida virando algumas páginas. Na cidade, talvez não fosse tão simples.
+
+Na Infinity, Shockwave encerrou seu registro com duas perguntas ainda abertas. O que a população chamava de ghoul? E quais evidências sustentavam as afirmações feitas sobre essas pessoas?
+
+Nenhuma das duas recebeu resposta naquela noite.
+
+O Slayer encontrou o registro entre os documentos do turno. Não acrescentou uma ordem de investigação. Acrescentou apenas uma observação: qualquer descoberta futura precisaria considerar as pessoas afetadas por ela.
+
+Em Tóquio, as luzes do Anteiku continuaram acesas até o fechamento. Touka terminou as tarefas, recolheu a bolsa e saiu para casa. A cidade permanecia a mesma, embora as palavras usadas para descrevê-la parecessem cada vez mais pesadas.
