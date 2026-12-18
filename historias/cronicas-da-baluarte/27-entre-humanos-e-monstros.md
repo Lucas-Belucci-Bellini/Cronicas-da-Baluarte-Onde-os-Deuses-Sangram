@@ -10,19 +10,31 @@ Não havia voz na transmissão. Havia um cruzamento sob a Infinity, uma mulher t
 
 Wade observou a gravação por cima do ombro de VEGA.
 
+**Wade:**
+
 — A primeira operação desta realidade vai se chamar “deixar uma pessoa consertar a própria bicicleta”?
 
-— Se você quiser escrever o relatório, sim — respondeu Price. — Mas não vai pôr um brasão na roda.
+**Price:**
+
+— Se você quiser escrever o relatório, sim. Mas não vai pôr um brasão na roda.
 
 O Slayer estava diante do mapa que Chief preparara durante a travessia. O vigésimo distrito aparecia em linhas brancas. Sobre ele havia camadas separadas: trânsito, serviços públicos visíveis, endereços das propriedades registradas e ocorrências que os sensores ainda não conseguiam explicar. A última camada tinha mais pontos do que Chief gostaria. O Slayer a desligou. Queria ver primeiro as ruas que as pessoas usavam sem saber que estavam sendo observadas.
 
-— Quantos dos nossos estão em terra? — perguntou.
+**Slayer:**
 
-— Nenhum — disse Chief. — A nave chegou, estabilizou a camuflagem e permaneceu no ponto aprovado. A equipe de reconhecimento aguarda sua ordem.
+— Quantos dos nossos estão em terra?
+
+**Chief:**
+
+— Nenhum. A nave chegou, estabilizou a camuflagem e permaneceu no ponto aprovado. A equipe de reconhecimento aguarda sua ordem.
+
+**Slayer:**
 
 — E quantos precisam descer agora?
 
 Chief olhou novamente a escala. Não confundiu uma pergunta com uma armadilha.
+
+**Chief:**
 
 — Quatro para conferir o primeiro imóvel. Dois podem fazer a vistoria. Os outros dois cobrem a retirada se a passagem falhar. Ainda não sabemos como o equipamento óptico se comporta entre os prédios daqui.
 
@@ -30,9 +42,15 @@ Shockwave girou uma imagem do edifício. Era estreito, com uma fachada antiga e 
 
 Price pediu a cadeia de documentos mais uma vez. Havia um registro de venda, impostos pagos e contrato de manutenção. Faltava a confirmação de que o andar superior permanecia vazio naquela semana. O último relatório era anterior à travessia.
 
-— Se alguém entrou depois, a gente volta — disse ele.
+**Price:**
 
-— Mesmo que seja um invasor? — perguntou um operador.
+— Se alguém entrou depois, a gente volta.
+
+**Operador:**
+
+— Mesmo que seja um invasor?
+
+**Price:**
 
 — Principalmente se não soubermos quem é. Um arquivo atrasado não nos dá o direito de apontar arma para a primeira pessoa que encontrarmos.
 
@@ -40,9 +58,13 @@ O Slayer aprovou a vistoria com uma condição: nenhuma equipe se aproximaria do
 
 Wade ergueu a mão outra vez.
 
+**Wade:**
+
 — Posso pelo menos chamar o prédio de Embaixada do Nada Suspeito?
 
-— Você pode chamar de imóvel três — respondeu o Slayer. — Se conseguir lembrar o número.
+**Slayer:**
+
+— Você pode chamar de imóvel três. Se conseguir lembrar o número.
 
 Price riu. Chief não. Estava olhando o relógio do transporte público, tentando encontrar uma hora em que a saída de uma equipe passasse pelo serviço da própria Baluarte sem cruzar uma multidão. A cidade oferecia intervalos pequenos, e ele não pretendia mover semáforos para criar um maior.
 
@@ -50,9 +72,15 @@ Price riu. Chief não. Estava olhando o relógio do transporte público, tentand
 
 A sargento Mara entrou na sala de equipamentos com o uniforme completo, capacete, rádio e arma protegida. Ninguém lhe entregou roupas civis. Um técnico ajustou o módulo óptico preso ao colete. No espelho, sua imagem tomou a forma de uma mulher de casaco escuro e mochila simples. A projeção acompanhou um passo, depois um segundo. Quando ela levantou o braço depressa, o contorno do casaco atrasou uma fração de segundo.
 
-— Muito visível — disse ela.
+**Mara:**
 
-— A quinze metros, numa câmera comum, passa — respondeu o técnico.
+— Muito visível.
+
+**Técnico:**
+
+— A quinze metros, numa câmera comum, passa.
+
+**Mara:**
 
 — A dois metros de alguém que olha para mim, não passa.
 
@@ -62,9 +90,13 @@ O Slayer chegou antes de ela pedir outra calibração. Mara esperava que ele aut
 
 O atraso apareceu de novo.
 
-— Sem rua cheia — disse ele. — Use a entrada de serviço do nosso prédio. Se houver alguém no corredor, recue.
+**Slayer:**
+
+— Sem rua cheia. Use a entrada de serviço do nosso prédio. Se houver alguém no corredor, recue.
 
 Mara perguntou se a equipe poderia desligar os módulos assim que entrasse.
+
+**Slayer:**
 
 — Portas fechadas, prédio conferido, ninguém de fora: sim. Não quero um soldado acreditando que a projeção é uma pele nova.
 
@@ -72,9 +104,15 @@ Shockwave acrescentou uma nota. O módulo alterava a luz que um observador receb
 
 Na plataforma, o cabo Nascimento conferiu a lista de quatro nomes. Ele era da Infinity, vivia a bordo e tinha permanecido na nave durante a despedida de Kuoh. A lembrança de uma janela iluminada no Setor 7 ainda estava recente. Perguntou a Mara se a missão em Tóquio exigiria que morassem no imóvel.
 
-— Por enquanto, exige que a gente descubra se a escada aguenta uma pessoa — disse ela. — Depois alguém pergunta se o prédio precisa de moradores.
+**Mara:**
+
+— Por enquanto, exige que a gente descubra se a escada aguenta uma pessoa. Depois alguém pergunta se o prédio precisa de moradores.
+
+**Nascimento:**
 
 — A Baluarte comprou sem saber da escada?
+
+**Mara:**
 
 — Comprou com uma vistoria antiga. Prédios continuam envelhecendo quando ninguém está olhando.
 
@@ -88,11 +126,15 @@ O imóvel cheirava a tinta antiga e papel guardado. Leila verificou a porta, as 
 
 Mara ergueu a mão. Os quatro pararam. O cabo Nascimento não levou a arma à frente; aproximou-se da parede para deixar a passagem livre. Leila examinou o vaso e a marca circular no chão. Alguém o movera recentemente. Ela mostrou o contrato no tablet: a administradora do prédio mantinha autorização para entrar uma vez por semana e cuidar das plantas deixadas pelo antigo dono até que o espaço tivesse uso definido.
 
-— Não é uma ocupação — disse ela. — É uma pessoa com chave e tarefa combinada.
+**Leila:**
+
+— Não é uma ocupação. É uma pessoa com chave e tarefa combinada.
 
 Mara pediu o horário da visita. A planilha dizia “terça-feira, pela manhã”, sem minuto exato. Era terça-feira. A equipe tinha escolhido uma janela quieta para a cidade, mas coincidira com o trabalho de alguém naquele prédio.
 
-— Recuamos? — perguntou Nascimento.
+**Nascimento:**
+
+— Recuamos?
 
 Leila conferiu o corredor. Nenhuma porta estava aberta. O elevador, pequeno demais para a armadura de Mara, permanecia parado. A administradora podia estar no terraço ou ter acabado de sair. A resposta correta não vinha da ausência de passos.
 
@@ -114,13 +156,19 @@ No rádio, Chief anunciou uma alteração. O fluxo de pedestres na rua lateral a
 
 Mara pediu que Leila conferisse a nota. Era uma caixa de materiais de escritório solicitada semanas antes pela administradora. Não havia arma, peça de nave ou objeto que revelasse a Baluarte. Alguém teria de assinar o recebimento. O plano inicial previa que o prédio estivesse desocupado até a primeira vistoria; ninguém havia cancelado a entrega. Uma tarefa esquecida pela administração encontrara os soldados antes do primeiro encontro programado com a cidade.
 
-— Posso assumir como responsável técnica — disse Leila. — Meu nome está no contrato de manutenção.
+**Leila:**
 
-— Com a armadura à mostra, não — respondeu Mara.
+— Posso assumir como responsável técnica. Meu nome está no contrato de manutenção.
+
+**Mara:**
+
+— Com a armadura à mostra, não.
 
 Leila ativou o módulo. O casaco projetado caiu sobre o uniforme. Caminhou pelo corredor e ergueu a mão na velocidade que usaria para receber um pacote. A manga acompanhou. Mara observou também os sapatos. A projeção mostrava calçados comuns, mas as botas reais continuavam pesadas. Se o motorista olhasse para os pés ou esbarrasse nela, teria uma pergunta que não poderia responder com “é só um casaco”.
 
-— Fique dentro da porta — disse Mara. — Assine, pegue a caixa, feche. Se houver outra pessoa com ele, me avise antes de abrir.
+**Mara:**
+
+— Fique dentro da porta. Assine, pegue a caixa, feche. Se houver outra pessoa com ele, me avise antes de abrir.
 
 Leila pediu uma alternativa: a administradora poderia autorizar a entrega num armário externo com código, conforme a nota. O motorista já estava diante do armário. Ela ligou para a mulher, confirmou o número e enviou a instrução pelo aplicativo da entrega. O motorista guardou a caixa, fotografou a porta e foi embora. Nenhum soldado precisou representar o papel de um civil. Leila desligou a camuflagem e Mara soltou o ar que prendia desde o aviso.
 
@@ -128,7 +176,9 @@ Wade ouviu o relato e declarou que aquela era a primeira vitória estratégica d
 
 O Slayer ficou no rádio depois que os outros se afastaram. Pediu a Leila que registrasse o armário de entregas como parte do funcionamento do prédio. Queria evitar que a próxima equipe abrisse a porta porque ignorava a solução já disponível. Ela disse que faria isso, mas perguntou se o comandante realmente queria ler o relatório inteiro de um armário.
 
-— Quero que a pessoa que vier depois leia — respondeu ele. — Eu preciso saber apenas que você decidiu com informação suficiente.
+**Slayer:**
+
+— Quero que a pessoa que vier depois leia. Eu preciso saber apenas que você decidiu com informação suficiente.
 
 Leila voltou à janela mal vedada. A resposta a deixou menos preocupada do que uma inspeção surpresa do comandante. Naquela missão, uma decisão correta tinha de sobreviver à troca de turnos. Não adiantava depender da lembrança de uma única pessoa ou da presença permanente da Infinity sobre o mesmo quarteirão.
 
@@ -138,13 +188,21 @@ Na ponte, a camada de ocorrências voltou ao mapa por alguns segundos. VEGA havi
 
 O Slayer não fingiu que a possibilidade era pequena. Na guerra de onde viera, aprendera o custo de chegar tarde. Também conhecia o dano causado por quem entrava numa casa convencido de já saber quem era o inimigo.
 
-— Mostre o que sabemos de um desses lugares — pediu.
+**Slayer:**
+
+— Mostre o que sabemos de um desses lugares.
 
 O operador abriu um registro. Havia um endereço aproximado, duas manchetes repetidas por fontes diferentes e uma fotografia tirada depois que a rua fora isolada. Nenhum nome de vítima. Nenhuma confirmação sobre o que tinha acontecido antes do isolamento.
 
-— Se eu mandar uma equipe armada agora, o que ela vai procurar? — perguntou o Slayer.
+**Slayer:**
+
+— Se eu mandar uma equipe armada agora, o que ela vai procurar?
+
+**Operador:**
 
 — A causa da agressão.
+
+**Slayer:**
 
 — Isso não é uma pessoa nem um lugar. É uma pergunta. Quem, na rua, vai entender por que quatro desconhecidos chegaram com equipamento de guerra?
 
@@ -152,19 +210,29 @@ O operador manteve os olhos na tela. Chief respondeu por ele: ninguém. A Baluar
 
 Shockwave separou a informação em três colunas. Ocorrências verificadas, relatos ainda sem confirmação e hipóteses internas. A terceira coluna ficou fora da rota das equipes. VEGA recebeu a ordem de manter as origens de cada alerta, para que a repetição de uma notícia não parecesse confirmação independente. Wade, que costumava preencher silêncio com uma graça, perguntou se havia um campo para coisas que eles simplesmente não entendiam. Shockwave criou um. Chamou-o de perguntas abertas.
 
-— Você vai dar esse nome até para o formulário de manutenção? — perguntou Price.
+**Price:**
 
-— Se a alternativa for “ameaça desconhecida”, sim — respondeu Shockwave.
+— Você vai dar esse nome até para o formulário de manutenção?
+
+**Shockwave:**
+
+— Se a alternativa for “ameaça desconhecida”, sim.
 
 Uma mensagem de Kuoh chegou pela rede autorizada. A guarnição confirmava que a clínica abrira no horário e que o corredor de apoio da Terra Oca permanecia estável. Nada exigia uma decisão do Slayer. Ele leu a mensagem e a encaminhou para Chief, que tinha a responsabilidade de conservar o canal durante a operação. Deixar soldados em Kuoh significava aceitar que eles continuassem trabalhando sem pedir bênção para cada porta aberta.
 
 Na tela menor da ponte, Nascimento apareceu ao lado de Leila. A vistoria estava quase terminada. Confirmaram a saída livre, a janela pendente e o disjuntor que permaneceria desligado. O andar superior não receberia pessoal até o laudo do eletricista. O térreo poderia servir de ponto administrativo depois de uma verificação simples da porta e da rede de água. Ainda não havia motivo para instalar câmeras diante do café ou de qualquer residência. Mara pediu autorização para encerrar a equipe.
 
-— Encerramento aprovado — disse Chief. — A sala técnica fica lacrada para o próximo turno.
+**Chief:**
 
-— E o café? — perguntou o operador que sugerira a patrulha.
+— Encerramento aprovado. A sala técnica fica lacrada para o próximo turno.
+
+**Operador:**
+
+— E o café?
 
 Mara olhou para a cortina fechada.
+
+**Mara:**
 
 — Continuou servindo café. Foi tudo que vimos.
 
@@ -176,7 +244,11 @@ Mara retirou o módulo óptico e o colocou na mesa de avaliação. O técnico pe
 
 Price esperou o Slayer sair da ponte para mostrar a ele a folha de serviço da equipe. Havia três pendências materiais e nenhuma identificação de pessoa local. Em Kuoh, aquela ausência teria parecido uma missão fracassada para alguns dos soldados mais novos. O Slayer perguntou a Price se a equipe voltara inteira e se alguém na rua ficara pior por causa da visita.
 
-— Sim para a primeira. Não há sinal disso para a segunda — respondeu Price. — Ainda é cedo para chamar de sucesso.
+**Price:**
+
+— Sim para a primeira. Não há sinal disso para a segunda. Ainda é cedo para chamar de sucesso.
+
+**Slayer:**
 
 — É cedo para chamar de qualquer coisa maior que uma vistoria.
 
@@ -184,9 +256,15 @@ Price dobrou a folha. Gostava de um comandante que podia dar essa resposta depoi
 
 No corredor da Infinity, Wade apareceu com um caderno na mão. Continuava em branco, exceto por uma linha que escrevera ao ouvir o relatório: *Não sabemos por que a planta estava na escada, mas alguém cuidou dela.* Mostrou a página ao Slayer como se fosse uma descoberta científica. O comandante leu.
 
-— Você tem uma pergunta? — disse.
+**Slayer:**
+
+— Você tem uma pergunta?
+
+**Wade:**
 
 — Tenho. Se a pessoa do café vir a mesma equipe entrando em três prédios, quanto tempo até perguntar por quê?
+
+**Slayer:**
 
 — Menos do que você imagina. Por isso vamos decidir quem pode ir a cada endereço e para fazer o quê. Sem colecionar fachadas.
 
@@ -202,21 +280,31 @@ No segundo dia, a chuva apagou do mapa da Infinity uma certeza que parecia peque
 
 Nas fotografias compradas com o prédio, a porta abria para uma rua limpa. Mara descobriu uma poça junto ao degrau e um toldo quebrado que despejava água sobre quem tentasse usar a fechadura. O técnico da nave sugeriu uma peça provisória que poderia ser instalada em minutos. Leila pediu que aguardasse. Havia uma calha do prédio vizinho terminando perto da porta; sem conversar com a administradora e o responsável pela outra fachada, uma correção rápida podia mandar a água para dentro de uma loja alheia.
 
-— É uma poça, não uma fronteira entre mundos — resmungou Wade, ouvindo a discussão pelo rádio.
+**Wade:**
 
-— Para quem pisa nela toda manhã, é a porta de casa — disse Mara.
+— É uma poça, não uma fronteira entre mundos.
+
+**Mara:**
+
+— Para quem pisa nela toda manhã, é a porta de casa.
 
 O Slayer não apareceu na rua para decidir o formato de uma calha. Aprovou apenas o envio da equipe que tinha autorização para estar no imóvel e pediu a Leila um horário para conversar com o profissional local. O resto da Baluarte continuou na Infinity. Nascimento desceu com ela e Mara, ainda sob a projeção óptica. Os três usavam seus uniformes e equipamentos completos; aos olhos de quem passava, pareciam trabalhadores chegando a um prédio comercial. Caminhavam sem encostar nos outros. A chuva não anulava o peso das botas nem o som das placas sob a roupa projetada.
 
 No fim da rua, uma mulher de capa amarela parou a bicicleta de entregas sob a cobertura de uma papelaria. Observou os três por um momento. Nascimento pensou que tivesse visto a borda falhar em sua projeção e endireitou o braço. Ela, porém, olhava a água acumulada junto à porta.
 
-— Vão conseguir entrar por aí? — perguntou.
+**Emi:**
+
+— Vão conseguir entrar por aí?
 
 Leila respondeu que tinham a chave, mas esperariam o responsável pela manutenção. A mulher apontou a rua lateral. O antigo zelador usava aquela passagem nos dias de chuva. Depois montou na bicicleta e seguiu antes que alguém lhe pedisse um nome. Para ela, havia uma porta ruim e três pessoas molhadas. Para Nascimento, a conversa tinha parecido um interrogatório porque ele sabia o que carregava sob o casaco que ela via.
 
-— Ela não perguntou quem somos — disse ele, já dentro da sala técnica.
+**Nascimento:**
 
-— E nós não perguntamos quem ela é — respondeu Leila. — A informação sobre a passagem basta.
+— Ela não perguntou quem somos.
+
+**Leila:**
+
+— E nós não perguntamos quem ela é. A informação sobre a passagem basta.
 
 Mara viu a bicicleta desaparecer na esquina. A cidade continuava oferecendo ajuda em frases curtas sem ter assumido compromisso com a nave. Isso tornava mais difícil, e mais necessário, não converter cada gesto em permissão para entrar na vida de alguém.
 
@@ -228,9 +316,15 @@ Leila o recebeu no térreo. Sua projeção mostrava o mesmo casaco da primeira v
 
 Sato passou o dedo pela madeira e apontou a origem da fresta. A peça podia ser substituída, mas o encaixe exigia tempo de secagem. Leila perguntou se poderia manter a sala fechada durante esse período. Ele disse que seria melhor. Depois examinou a calha. A água vinha de duas fontes, uma daquele prédio e outra do vizinho. Não aconselhou desmontar nada sem o consentimento do outro proprietário.
 
-— Eu disse a mesma coisa — comentou Leila pelo rádio, sem ativar a transmissão externa.
+**Leila:**
 
-— Você quer um troféu? — perguntou Wade.
+— Eu disse a mesma coisa.
+
+**Wade:**
+
+— Você quer um troféu?
+
+**Leila:**
 
 — Quero uma autorização por escrito para conversar com o vizinho.
 
@@ -256,9 +350,13 @@ Na Infinity, o mesmo alerta apareceu em uma tela. Um operador marcou o endereço
 
 O Slayer pediu que uma equipe médica verificasse quais serviços da cidade recebiam pedidos de ajuda e de que maneira a Baluarte poderia oferecer apoio se surgisse uma necessidade concreta. Não autorizou um desembarque médico na rua da notícia. A ordem incomodou um soldado que tinha servido no Inferno de DOOM. Ele lembrava a urgência de abrir caminho entre ruínas e não suportava olhar uma ocorrência sem se mover.
 
-— Se fosse nossa gente lá, você esperaria? — perguntou ele.
+**Soldado:**
+
+— Se fosse nossa gente lá, você esperaria?
 
 O Slayer sustentou a pergunta.
+
+**Slayer:**
 
 — Eu iria atrás da pessoa. Não chamaria uma manchete de mapa. Se você quer ajudar alguém, descubra primeiro onde ela está e quem já está cuidando dela.
 
@@ -286,11 +384,17 @@ Quando as placas foram retiradas, Emi já seguira para outra entrega. A dona da 
 
 À noite, Nascimento pediu licença para visitar a biblioteca da Infinity. Milo mantinha uma coleção de jornais digitais de cada mundo atravessado, mas o cabo queria um mapa de transporte de Tóquio impresso. As imagens na ponte mostravam trajetos ideais. No papel, conseguia marcar com a mão os lugares em que precisara parar, esperar e voltar. Milo lhe entregou duas folhas e perguntou por que a segunda tinha o desenho de uma escada.
 
-— Porque me retiraram dela antes que eu fizesse besteira — disse Nascimento.
+**Nascimento:**
+
+— Porque me retiraram dela antes que eu fizesse besteira.
 
 Milo quis saber se havia sido ferido. Ele explicou que não; a escada só era estreita demais para um soldado sob camuflagem conversar sem risco de esbarrar em alguém. Milo, que tinha visto a tecnologia projetar roupas civis na nave, franziu a testa.
 
+**Milo:**
+
 — Então não é uma roupa de verdade.
+
+**Nascimento:**
 
 — Não. E eu esqueci disso por um minuto.
 
@@ -304,9 +408,15 @@ O Slayer o encontrou assim. Shockwave explicou por que o registro individual tin
 
 Wade apareceu com dois copos de café da cozinha de bordo. Ofereceu um a Shockwave e perguntou se já podiam atravessar a rua para comparar o café local. Shockwave respondeu que um copo não justificava apresentar um grupo armado ao primeiro comércio encontrado. Wade disse que sabia e que estava ensaiando a pergunta para quando fossem convidados. O Slayer tomou o segundo copo e devolveu o primeiro a Wade.
 
-— Você pode comprar café como qualquer cliente quando a presença em terra estiver regularizada — disse. — Mas não vai transformar o balconista em relatório sem ele saber.
+**Slayer:**
+
+— Você pode comprar café como qualquer cliente quando a presença em terra estiver regularizada. Mas não vai transformar o balconista em relatório sem ele saber.
+
+**Wade:**
 
 — Acabou de arruinar meu plano de avaliação gastronômica secreta.
+
+**Slayer:**
 
 — Ótimo. Faça um plano melhor.
 
@@ -322,8 +432,396 @@ Na esquina seguinte, parou para responder a uma mensagem da irmã. A menina quer
 
 Na Infinity, Chief mostrou ao Slayer a escala refeita. Em vez de ocupar três imóveis no primeiro dia, verificariam um de cada vez. A instalação subterrânea que constava no inventário continuaria fechada até que os responsáveis técnicos avaliassem saídas, acesso e uso real; não serviria de atalho para evitar os limites do prédio acima. O Slayer perguntou se a redução deixava os moradores da nave sem suprimentos. Chief disse que não: tinham provisões e uma rota de retorno. A urgência era deles, porque queriam compreender a cidade depressa. Não era uma urgência imposta por Tóquio.
 
-— Então esta é a escala — disse o Slayer. — Se uma emergência de verdade aparecer, mudamos. Se não, aprendemos o caminho.
+**Slayer:**
+
+— Então esta é a escala. Se uma emergência de verdade aparecer, mudamos. Se não, aprendemos o caminho.
 
 Chief assinalou o turno seguinte. A equipe médica continuaria a estudar como se prestava socorro naquela realidade. Leila participaria da visita da calha. Mara revisaria a camuflagem com Nascimento. Price ficaria responsável por confirmar que cada imóvel do inventário correspondia ao que existia na rua. Wade recebeu uma tarefa que o fez protestar: ler os avisos da cidade antes de escolher uma rota para o café. O Slayer disse que ele podia chamar isso de reconhecimento gastronômico se o nome o ajudasse a cumprir o serviço.
 
-O mapa mostrou outra vez as fachadas do vigésimo distrito. O espaço entre o imóvel três e o Anteiku permanecia vazio de qualquer ligação formal. A Baluarte havia encontrado uma administradora, um reparador, uma vizinha de papelaria e uma ciclista. Nenhum deles pedira que uma nave os protegesse; todos tinham alterado, com ações pequenas, a maneira como a equipe poderia usar um único prédio. Era a primeira impressão que o Slayer queria conservar. Não a de uma cidade que aguardava seu comando, mas a de uma cidade que já trabalhava quando ele chegou.
+O mapa mostrou outra vez as fachadas do vigésimo distrito. O espaço entre o imóvel três e o Anteiku permanecia vazio de qualquer ligação formal. A Baluarte havia encontrado uma administradora, um reparador, uma vizinha de papelaria e uma ciclista. Nenhum deles pedira que uma nave os protegesse; todos tinham alterado, com ações pequenas, a maneira como a equipe poderia usar um único prédio. Leila deixou no quadro a hora da próxima visita de Sato e o telefone de Mizuno, para que o turno seguinte não confundisse silêncio com abandono. Era a primeira impressão que o Slayer queria conservar. Não a de uma cidade que aguardava seu comando, mas a de uma cidade que já trabalhava quando ele chegou.
+
+## Capítulo 3 — Os endereços no papel
+
+### A lista que parecia vazia
+
+No terceiro dia, Price descobriu que a Baluarte possuía menos espaço em Tóquio do que o inventário sugeria.
+
+O documento tinha doze endereços. Três eram salas pequenas no mesmo conjunto comercial; dois, depósitos alugados a longo prazo; outros tinham restrições de uso que impediam qualquer atividade militar. Um prédio permanecia fechado para obras. A instalação subterrânea constava no inventário técnico, mas sua entrada dependia de uma vistoria ainda não concluída. Se Price somasse as linhas como quem contava bases, pareceria que podiam espalhar equipes pela cidade. Se lesse os contratos, obteria uma sala de trabalho, algumas prateleiras e muitas obrigações.
+
+**Slayer:**
+
+— Quem fez a compra?
+
+**Price:**
+
+— Uma frente administrativa que veio em visitas curtas antes da Infinity. Encontraram imóveis à venda por meio de representantes locais. Contratos, pagamentos e impostos estão documentados. Não houve morador retirado para abrir espaço. Mas as visitas foram feitas antes de termos um retrato confiável do uso atual.
+
+Jin-Woo estava à mesa. Conhecia o peso da última frase. Em Kuoh, os antigos moradores dos vinte e sete quarteirões tinham sido transferidos e memórias civis alteradas para esconder a mudança. A Baluarte ainda devia explicações sobre isso. Ele não queria que “sem morador retirado” virasse uma conclusão confortável apenas porque um contrato dizia que a sala estava desocupada.
+
+**Jin-Woo:**
+
+— Precisamos falar com quem administra cada endereço. E conferir sem fazer alguém esquecer que estivemos lá.
+
+O Slayer olhou para ele. Não precisou repetir a proibição de mudar lembranças. Jin-Woo a tinha dito antes que alguém pedisse. Price anotou o método: documentos, vistoria consentida, confirmação de uso e registro de divergências. Uma sombra poderia atravessar paredes; não seria enviada para resolver um problema de cadastro.
+
+Shockwave exibiu a classificação dos endereços. Um deles ficava na rua do café Anteiku. A administradora já falara com Leila sobre a janela e a calha. Outro, mais distante, tinha um contrato que mencionava aulas de idioma no andar superior, mas o sistema da Baluarte o marcava como “livre após as dezessete horas”. Price quis saber quem definira isso. A equipe de compra havia lido o horário de um anúncio antigo, não a cláusula de locação assinada meses depois.
+
+**Slayer:**
+
+— Livre para quê?
+
+**Price:**
+
+— Para nós, segundo uma planilha. Não segundo a pessoa que tem a chave.
+
+Leila recebeu a tarefa de comparar as duas versões. Não levaria soldados para contar mesas e cadeiras. Pediria uma visita à administradora local, Mizuno, que coordenava as propriedades desde antes da compra. Mizuno sabia que atendia uma empresa discreta com recursos estrangeiros; não sabia da nave. O que importava naquela reunião era o direito das pessoas que já usavam as salas, não o espetáculo de revelar quem financiara o contrato.
+
+Wade leu a lista por cima do ombro de Price e perguntou se os depósitos cabiam no projeto de garagem que desenhara para uma futura frota de carros. Price apontou uma linha: o primeiro media menos que a cozinha da Infinity; o segundo guardava documentos de um inquilino. Wade riscou os carros do desenho.
+
+**Wade:**
+
+— Estou sendo oprimido por metros quadrados.
+
+**Leila:**
+
+— Pela primeira vez, um limite objetivo que você aceita.
+
+**Wade:**
+
+— Não disse que aceito. Disse que o papel ganhou a primeira rodada.
+
+O Slayer permitiu que a piada terminasse, então pediu a Price uma tabela mais honesta. Colunas para propriedade, uso real, pessoa responsável e compromissos pendentes. Nenhuma coluna para “capacidade de ocupação” até que os dados anteriores estivessem confirmados. O inventário deixaria de parecer um mapa de conquista.
+
+### A sala depois das cinco
+
+Mizuno chegou ao conjunto comercial com uma pasta de documentos e um guarda-chuva ainda molhado. Leila apresentou-se como responsável técnica da empresa. Price ficou na Infinity, disponível pelo rádio. Nascimento acompanhou Leila para conferir a segurança da sala destinada à Baluarte, mas recebeu uma tarefa específica: olhar o extintor e a saída de emergência. Não precisava rondar o prédio.
+
+No andar superior, uma porta estava aberta. Dentro, seis adultos repetiam frases em japonês com uma professora. A aula terminaria às cinco e meia. A planilha da Baluarte marcava o espaço livre às cinco. Mizuno explicou que o horário tinha sido ampliado no último semestre e que o contrato fora renovado pelo proprietário anterior antes da venda. A compra incluíra a locação existente. Nada autorizava o novo dono a interromper a aula.
+
+Leila sentiu o rosto aquecer sob o capacete escondido. Tinha defendido em reunião que as salas estavam vazias no fim da tarde. Agora via pessoas de caderno aberto, tentando pronunciar palavras sem medo de errar na frente dos colegas. Um homem perto da janela levantou a cabeça. Não pediu explicações; apenas esperou que os visitantes fechassem a porta para poder ouvir a professora. Leila o atendeu.
+
+**Leila:**
+
+— O contrato está no nosso arquivo?
+
+**Mizuno:**
+
+— Enviei a atualização depois da venda. Talvez tenha ficado com a administração anterior.
+
+**Leila:**
+
+— Então falhamos ao copiar o registro. A turma não tem nada a corrigir por isso.
+
+Mizuno assentiu sem se apressar a absolver a empresa. Era seu trabalho lembrar a novos proprietários que um imóvel continuava tendo gente dentro depois de mudar de nome no cartório. Leila pediu a cláusula atual e uma lista de outros usos compartilhados. Mizuno mostrou que a sala térrea da Baluarte tinha uma servidão de passagem: alunos podiam atravessar o corredor lateral para acessar a saída de emergência. O corredor nunca poderia ser bloqueado por caixas ou equipamentos, mesmo quando não houvesse aula.
+
+Nascimento conferiu a porta de saída. A barra funcionava, mas havia uma caixa de livros usada para impedir que o vento fechasse a porta interna. Ele a moveu para fora do caminho e perguntou à professora se podia deixá-la junto à mesa. Ela disse que sim e agradeceu. Foi a única conversa que teve com a turma. Voltou para Leila com uma medida simples: a rota livre tinha a largura exigida pelo contrato, contanto que ninguém a usasse como depósito.
+
+Price ouviu o relatório e retirou o endereço da escala de instalação. Uma equipe da Baluarte podia trabalhar no térreo sob certas condições; não podia transformá-lo em posto de passagem de soldados armados enquanto alunos entravam e saíam. O Slayer perguntou se havia outra sala para a tarefa planejada. Havia, na Infinity. A equipe ficaria na nave. Não custaria à turma uma tarde de aula.
+
+Jin-Woo pediu para falar com Leila depois da reunião. Ela esperava uma sugestão de vigilância invisível sobre o prédio, mas ele quis saber como pedir desculpas sem se apresentar como responsável por um dano que ainda não tinham causado. Leila disse que a correção mais útil era enviar à professora e à administradora um aviso claro: a renovação seria respeitada, a passagem continuaria aberta e a aula não precisaria adaptar o horário. Se alguém tivesse sido impedido de usar a sala, aí seria preciso tratar o prejuízo concreto. Jin-Woo concordou. Desta vez, nenhuma lembrança seria reescrita para fazer uma planilha parecer certa.
+
+### O número sob o chão
+
+O terceiro endereço da tarde não tinha fachada própria. No registro aparecia como uma unidade técnica abaixo de um antigo edifício de escritórios. A equipe de compra a chamara de instalação subterrânea. O nome sugeria uma base pronta; Mizuno mostrou uma planta com duas salas, um corredor de serviço e um acesso que não podia ser usado durante obras no prédio superior. A Baluarte tinha adquirido a unidade legalmente. Não tinha adquirido a escada comum, a rua, a rede pública nem o direito de abrir uma saída nova sem licença.
+
+Price pediu que Shockwave reduzisse o desenho na tela. A versão preparada para os oficiais transformara as duas salas em um espaço enorme porque não mostrava a escala. Colocada ao lado da planta de Mizuno, a suposta instalação cabia dentro de um pequeno depósito da Infinity.
+
+**Wade:**
+
+— Há bastante lugar para meus carros, afinal.
+
+**Price:**
+
+— Para uma miniatura de cada um.
+
+Leila não levou a equipe para baixo. O acesso estava fechado por uma obra documentada, e a visita exigia a presença do responsável pelo prédio. Mizuno ofereceu marcar uma inspeção para a semana seguinte. Nascimento conferiu apenas a placa na entrada e o aviso de segurança. A pintura da seta estava nova; alguém trabalhava ali, embora o inventário da Baluarte tratasse a unidade como um ponto adormecido à espera de ordens.
+
+**Nascimento:**
+
+— Por que compramos antes de saber se poderíamos usar?
+
+Leila separou duas respostas. A equipe administrativa procurara lugares capazes de sustentar uma presença pequena sem deslocar moradores. A compra preservara uma opção. O erro fora transformar a opção numa promessa operacional antes de conferir as condições. Nascimento pediu que as duas frases entrassem no relatório. Se apenas a primeira sobrevivesse, alguém no futuro culparia os trabalhadores da obra por um atraso que nascera na mesa da Baluarte.
+
+Na nave, o Slayer reuniu os responsáveis pela aquisição. Um deles trouxe uma apresentação com fotografias, valores e projeções de expansão. O comandante pediu o anexo que mostrava locações e restrições. Não estava na apresentação, embora existisse no contrato. O responsável explicou que pretendia oferecer primeiro uma visão geral. O Slayer respondeu que uma visão geral sem a vida que ocupava os lugares produziria uma decisão errada com aparência de certeza.
+
+**Jin-Woo:**
+
+— Kuoh nos ensinou o preço de decidir por quem mora numa rua. Não há truque que torne o erro menor depois.
+
+O funcionário da aquisição olhou para ele. Conhecia o caso dos antigos moradores, mas ninguém da equipe o havia confrontado daquela maneira. Disse que não propusera mudar memória alguma. Jin-Woo concordou. A comparação não era uma acusação; era um limite. Em Tóquio, ainda estavam a tempo de não chamar uma sala de vazia porque o contrato era complicado de ler.
+
+Shockwave pediu acesso aos documentos originais de cada compra. Não para traçar perfis de inquilinos, mas para confirmar se um endereço fora vendido com obrigações que o inventário omitira. Price dividiu a revisão entre duas pessoas, de modo que a mesma equipe que justificara a aquisição não fosse a única a declarar sua correção. O Slayer manteve as ordens de ocupação suspensas até o primeiro resultado. Nem a viagem da Infinity, nem o custo das propriedades justificavam pressionar quem já tinha um acordo assinado.
+
+No hangar, Optimus observava as equipes rearranjarem caixas que originalmente iriam para o térreo do conjunto comercial. Um técnico perguntou onde deveria pôr o material; o espaço de armazenamento da nave já estava marcado para outra tarefa. Optimus abriu uma das caixas. Havia estações de comunicação, cabos e suportes. Não eram armas, mas ocupariam todo o corredor que os alunos usavam para sair da sala. Pediu que o técnico as levasse de volta ao estoque da Infinity e registrasse o tempo adicional. O atraso apareceria na escala da Baluarte, onde pertencia, em vez de desaparecer no dia da professora.
+
+Wade chegou com um desenho da cidade feito sobre uma folha de manutenção. Tinha pintado doze pontos como se fossem postos de uma corrida. Optimus pediu que lesse o novo inventário. Wade comparou a folha com o desenho e apagou oito marcas. Em duas, escreveu “gente trabalhando”; em uma, “obra”; na última, um ponto de interrogação tão grande que cobriu a rua inteira. O comandante Autobot perguntou por que ele ainda conservava as setas ligando os pontos restantes.
+
+**Wade:**
+
+— Porque gosto de mapas. E porque alguém vai querer fingir que comprou uma cidade quando vir esses contratos.
+
+**Optimus:**
+
+— Um contrato pode abrir uma porta. Não pode obrigar a cidade a nos receber.
+
+Wade dobrou a folha e a colocou no bolso. Optimus conhecia a diferença entre possuir uma rota e ter a confiança de quem vivia ao longo dela. Em mundos anteriores, veículos da Baluarte tinham levado ajuda a pessoas que a pediram e assustado outras que só viram máquinas enormes vindo em sua direção. Ele não queria que o primeiro sinal de sua chegada a Tóquio fosse um motor à porta de uma aula.
+
+Mais tarde, o Slayer encontrou caixas novamente organizadas no estoque. Chief explicou que a mudança custaria três turnos de trabalho. O comandante perguntou se alguém precisava justificar o atraso a uma autoridade civil. Chief disse que não, pois a instalação ainda não fora anunciada, mas que o custo apareceria no relatório interno. Slayer pediu que a razão também aparecesse: a rota de emergência pertencia a um uso anterior à Baluarte. Se algum oficial lesse apenas “atraso logístico”, poderia tentar recuperá-lo pressionando Mizuno ou Ayumi. Uma frase correta no relatório evitaria a próxima decisão errada.
+
+### Uma professora e uma planilha
+
+Ao fim da aula, a professora encontrou Mizuno perto da escada. Chamava-se Ayumi. Perguntou se os visitantes eram os novos proprietários. Mizuno disse que representavam a empresa, mas não participavam da escola. Ayumi não gostava de ouvir que alguém possuía uma sala na qual trabalhava sem saber que a turma existia. Tinha recebido, um mês antes, um aviso automático sobre a mudança de titularidade. O aviso prometia continuidade; nenhuma pessoa aparecera para confirmá-la.
+
+Leila, ainda ali, ofereceu uma conversa curta. Ayumi aceitou, mantendo os alunos fora dela. Explicou que a aula não terminava sempre no mesmo minuto: havia pessoas que precisavam de mais tempo para uma leitura, e ela não as expulsaria no meio de uma frase para cumprir a estimativa de um sistema. Leila mostrou a cláusula renovada e disse que o horário permaneceria conforme o contrato. O problema era da cópia interna da Baluarte, não da turma.
+
+**Ayumi:**
+
+— A empresa tem nome?
+
+Leila deu o nome sob o qual a compra fora registrada e o contato de Mizuno. Não inventou uma história sobre famílias que investiam em imóveis nem revelou a Infinity no céu. Ayumi escreveu o endereço de contato num caderno, ao lado do dia da próxima aula. Queria saber a quem reclamar se um dia encontrasse caixas no corredor. Era uma pergunta justa. Leila prometeu resposta por aquele canal e pediu permissão para enviar o aviso escrito também à professora.
+
+Ayumi concordou. O interesse dela não era descobrir o segredo dos visitantes. Era conseguir abrir a porta na semana seguinte. Quando desceu, encontrou um aluno procurando a palavra que esquecera no exercício. Ficou com ele mais três minutos. Mizuno notou que a aula terminara depois do horário no qual a planilha da Baluarte teria ocupado a sala. Se os soldados tivessem vindo com caixas, o atraso de uma frase teria virado confronto.
+
+No corredor, Nascimento ouviu Ayumi repetir a pronúncia sem elevar a voz. Lembrou Milo corrigindo crianças na biblioteca da Infinity. A sala era pequena, e o trabalho não apareceria em nenhum mapa estratégico. Ainda assim, alguém saía dali sabendo pedir ajuda no idioma da cidade. Ele acrescentou isso ao relatório de uso: “aulas regulares; pessoas presentes; passagem de emergência necessária”. Não escreveu que a turma era simpática ou importante para o plano da nave. Ela não precisava ser importante para a Baluarte para ter direito de continuar.
+
+### Os imóveis que restaram
+
+Na reunião da noite, Price apresentou o inventário refeito. Dos doze endereços, cinco tinham ocupantes ou contratos de terceiros; três exigiam manutenção antes de qualquer uso; dois guardavam apenas materiais administrativos; um estava ligado à obra subterrânea; o último era o imóvel diante do Anteiku, ainda com a janela e a calha pendentes. Os números não se somavam como doze portas disponíveis. Algumas linhas se referiam ao mesmo prédio. Outras apontavam um direito futuro, não um espaço presente.
+
+Chief perguntou quanto isso mudaria a missão. Price disse que a Baluarte podia manter presença pequena e legítima, com equipes que soubessem por que estavam em cada sala. Não podia instalar um quartel invisível nos intervalos da cidade. Shockwave afirmou que a Infinity continuaria camuflada enquanto verificavam necessidades reais. A nave tinha recursos próprios; não precisava forçar uma loja de esquina a virar extensão de um hangar.
+
+Wade pediu para dizer algo sem piada. Todos olharam para ele, o que o fez reclamar da falta de confiança. Tinha visto a turma pela imagem do corredor liberada por Nascimento. Não ouvira nomes nem gravara rostos. Disse que, em Kuoh, a Baluarte aprendera tarde demais que “evento histórico” podia soar divertido para quem organizava e assustador para quem precisava chegar à própria casa. Ali, a expressão “imóvel disponível” produzia a mesma cegueira em escala menor. Preferia encontrar uma cafeteria que os aceitasse como clientes a descobrir depois que tinham deslocado uma aula para estacionar uma máquina.
+
+**Slayer:**
+
+— Você escreveu isso no seu caderno?
+
+**Wade:**
+
+— Se eu escrever, perde o efeito de eu ter dito em voz alta.
+
+Price guardou a folha com um sorriso. O Slayer não transformou a fala numa política inteira. Pediu somente que os próximos pedidos de espaço viessem com a resposta de Mizuno e de quem tivesse um contrato. A pessoa que trabalhava no endereço poderia discordar. Se discordasse, os oficiais teriam de apresentar outra solução, não uma ameaça mais convincente.
+
+Jin-Woo ficou depois que os demais saíram. Perguntou se a revisão dos imóveis deveria constar do relatório que a Baluarte preparava sobre Kuoh e suas memórias alteradas. O Slayer disse que eram assuntos diferentes, mas que a mudança de método só teria valor se não servisse para esconder o que aconteceu antes. A responsabilidade por Kuoh continuava aberta. Em Tóquio, não tentariam provar que tinham aprendido por meio de um discurso; teriam de mostrar isso em cada porta que escolhessem abrir.
+
+Mais tarde, Leila recebeu de Ayumi uma resposta ao aviso enviado. A professora confirmava o horário da próxima aula e perguntava se a passagem lateral estaria livre. Leila verificou a escala, respondeu que sim e copiou Mizuno. Era o primeiro compromisso escrito da Baluarte com alguém daquela cidade que não cabia numa planilha de compra. Não prometia amizade, proteção universal ou o fim de um conflito que ainda desconheciam. Prometia que, na quinta-feira, uma porta continuaria abrindo para quem já a usava.
+
+Mizuno também enviou um pequeno histórico dos imóveis. O prédio em frente ao Anteiku tinha abrigado uma loja de artigos de escritório antes de ficar vazio; o aluguel do café do outro lado da rua não tinha relação com a compra. Leila riscou do mapa uma seta desenhada por alguém da equipe entre as duas fachadas. Proximidade não era parceria. Confirmou com Mizuno que o antigo letreiro fora retirado e que a administradora guardava a chave da vitrine para a próxima vistoria. O café continuava onde estava, atendendo seus clientes, enquanto o novo proprietário do prédio oposto ainda decidia se teria algo digno de colocar atrás do vidro.
+
+Antes de dormir, Nascimento leu a cópia da mensagem para Ayumi. Disse a Mara que preferia uma missão em que pudesse explicar a alguém por que estava presente, sem depender de uma imagem falsa. Mara respondeu que isso talvez acontecesse quando a cidade soubesse quem eles eram, e que até lá o limite da camuflagem precisava permanecer visível para a própria equipe. Ele guardou o módulo no armário e revisou a escala da manhã. Seu nome não estava em nenhuma visita externa. Não era punição; havia trabalho a bordo e uma porta em terra que já tinha gente suficiente esperando por ela.
+
+Do alto, a Infinity podia cobrir várias ruas com uma sombra que ninguém via. Na sala de aula, Ayumi apagou o quadro antes de sair. A Baluarte tinha o título de propriedade; ela tinha a chave, o horário e seis pessoas que voltariam para estudar. O Slayer deixou o novo inventário aberto na mesa. Pediu que a próxima escala fosse escrita a partir das portas que podiam ser usadas, e não do número de pontos comprados. Price acrescentou o horário da aula à escala e enviou a correção aos responsáveis pelo transporte. Nenhuma caixa voltaria àquela passagem por engano. Mizuno recebeu uma cópia legível e confirmou a restrição de acesso. Pela primeira vez desde a chegada, os endereços não pareciam pontos vazios à espera de ocupação. Pareciam partes de uma cidade que existia antes da nave e continuaria depois dela.
+
+## Capítulo 4 — A vitrine em frente
+
+### O café abre primeiro
+
+Touka chegou ao Anteiku antes da primeira entrega. Encontrou Yoshimura conferindo os grãos e uma das mesas junto à janela fora do lugar. Endireitou-a. Gostava de saber por onde passaria com uma bandeja quando o salão enchesse; não era uma mania que explicaria a qualquer cliente. Do outro lado da rua, a antiga loja de artigos de escritório continuava fechada, mas alguém retirara a folha amarelada que cobria metade da vitrine. Agora o vidro mostrava um espaço vazio e uma luminária apagada.
+
+**Touka:**
+
+— Mudou de dono?
+
+Yoshimura olhou pela janela sem abandonar o café que preparava.
+
+**Yoshimura:**
+
+— A administradora mencionou uma venda. Ainda não sabe o que vão abrir.
+
+**Touka:**
+
+— Então vão aparecer caminhões na hora do almoço.
+
+**Yoshimura:**
+
+— Se aparecerem, pedimos que deixem a entrada livre.
+
+A resposta era tão simples que Touka não insistiu. Havia outros problemas que uma cafeteria podia resolver antes de inventar os que ainda não tinham chegado. Ela colocou as xícaras no balcão e abriu a porta. Um homem que passava com pressa pediu café para viagem. Dois estudantes entraram depois, discutindo se tinham tempo de sentar antes da aula. A loja oposta desapareceu atrás das tarefas do turno.
+
+Na Infinity, Leila recebeu as imagens da vitrine vazia. Não eram fotografias dos clientes do Anteiku. Mizuno havia documentado o estado do imóvel durante a vistoria e apontado a folha retirada por Sato. O vidro permitiria luz para dentro, mas também faria qualquer movimento da equipe parecer parte do cenário de quem tomava café em frente. Leila pediu persianas antes de instalar mesa ou telas. Price perguntou se isso faria a loja parecer ainda mais misteriosa. Ela respondeu que uma sala fechada para manutenção parecia uma sala fechada para manutenção; equipamento brilhando atrás de vidro novo chamaria atenção desnecessária.
+
+Wade propôs uma solução que chamou de elegância total: uma placa enorme com o desenho de uma xícara, para que os vizinhos pensassem tratar-se de outro café. Leila recusou antes que ele escolhesse o tamanho. Não tinham uma cozinha, um cardápio nem intenção de atender clientes. Um letreiro falso criaria expectativas reais. Chief sugeriu usar apenas o nome da empresa registrado na compra, depois que soubessem qual serviço público aquele endereço poderia cumprir.
+
+**Wade:**
+
+— Vocês não deixam nem eu perder dinheiro honestamente com café ruim.
+
+**Slayer:**
+
+— Você pode perder seu dinheiro como cliente. Não vai abrir uma loja para disfarçar um posto que ainda nem precisamos.
+
+Wade guardou o desenho. A fala do Slayer não o impediu de olhar a rua no mapa. Um café diante de uma sala vazia oferecia a oportunidade perfeita para espiar sem sair do prédio. Justamente por isso o comandante não queria uma câmera apontada para a fachada oposta. O objetivo da vistoria era saber se a Baluarte poderia usar o próprio imóvel; não reunir rostos de pessoas que escolheram uma mesa para ler em paz.
+
+### Uma frase no salão
+
+Perto do meio-dia, um cliente deixou o telefone sobre a mesa do Anteiku com uma notícia aberta. Falava de mais um caso violento em Tóquio. O homem perguntou ao amigo se o café tinha alguma recomendação para quem precisava voltar tarde para casa. Touka trouxe as bebidas e ouviu a resposta do amigo antes de alcançar o balcão: disse que, se visse um ghoul, não esperaria a polícia para resolver o problema.
+
+O comentário veio com uma risada curta. Touka não acompanhou. Segurou a bandeja firme até a borda deixar de bater em seus dedos. Não conhecia aqueles homens. Não sabia se tinham perdido alguém, se repetiam uma manchete ou se gostavam de parecer corajosos à mesa. Sabia apenas que o conselho deles cabia numa xícara e podia ferir pessoas que trabalhavam na mesma sala.
+
+Yoshimura aproximou-se para recolher um prato. Não mandou Touka sorrir. Pediu que ela verificasse o pedido da mesa do fundo. Ela passou atrás do balcão, conferiu duas vezes um bilhete que já conhecia e voltou quando o assunto tinha mudado. O cliente pediu mais açúcar como se nada tivesse acontecido. Ela lhe entregou o pote. Trabalhar no café exigia atos pequenos de controle que nenhum deles enxergava.
+
+Um estudante de cabelo escuro, sentado perto dos livros, ergueu a cabeça quando o homem usou a palavra *ghoul*. O amigo ao lado dele fez uma observação em voz baixa; o estudante não respondeu imediatamente. Touka reconheceu os dois como visitantes ocasionais. Não tinha motivo para confiar neles nem para decidir, pela maneira como reagiram a uma palavra, o que fariam diante de uma pessoa real. Levou a conta a outra mesa e deixou que tivessem sua conversa.
+
+Quando o salão esvaziou, Yoshimura recolheu o telefone que o cliente esquecera. Guardou-o no balcão para a devolução. Touka perguntou por que ele não respondera à ameaça em voz alta. Yoshimura limpou a mesa antes de falar.
+
+**Yoshimura:**
+
+— Você queria que ele entendesse, ou que todos nesta sala olhassem para você?
+
+**Touka:**
+
+— Queria que ele pensasse antes de falar sobre matar alguém.
+
+**Yoshimura:**
+
+— Isso é justo. Podemos escolher um momento em que ele consiga escutar. Não vou pedir que você finja que a frase foi inofensiva.
+
+Touka pegou o pano da mão dele. Não lhe prometeu paciência. O cliente voltaria pelo telefone e talvez repetisse a piada. Ela poderia entregar o aparelho sem transformar o balcão em tribunal; também não precisava concordar com ele. A diferença entre conter a raiva e declarar o comentário aceitável importava para ela. Yoshimura não tentou resolvê-la com uma instrução única.
+
+No intervalo, Touka foi à cozinha e encontrou um pacote que uma colega da escola deixara para ela. Havia um bilhete convidando-a a experimentar um doce caseiro. A colega não sabia por que Touka sempre recusava comida depois da aula. Touka guardou o bilhete e ficou olhando o pacote fechado. Aceitar o cuidado de alguém sem poder aceitar o presente era uma habilidade cansativa, aprendida por repetição. Yoshimura entrou para buscar xícaras e percebeu que ela não tocara no doce.
+
+**Yoshimura:**
+
+— Você pode agradecer pelo gesto sem prometer que vai comer.
+
+**Touka:**
+
+— Ela vai perguntar se gostei. Sempre pergunta.
+
+**Yoshimura:**
+
+— Então talvez você precise de uma resposta que seja sua, mesmo que seja curta.
+
+Touka queria uma resposta que não ferisse a amiga nem obrigasse a inventar uma história inteira. Dobrou o bilhete, colocou-o no bolso do avental e decidiu escrever depois da escola. Não contaria um segredo que poderia pôr outras pessoas em risco. Também não trataria a colega como alguém ingênuo só por oferecer comida. A vontade de ser vista e o medo de ser descoberta cabiam no mesmo bolso, separados por um pedaço de papel.
+
+Uma menina entrou no café com a mãe antes que Touka voltasse ao balcão. A criança estava aborrecida porque molhara a manga na chuva; a mãe procurava um lugar onde pudesse secá-la e esperar o transporte. Touka trouxe um pano limpo e mostrou uma mesa perto da parede, longe do ar que entrava pela porta. A menina apontou o pacote de doce sobre a bancada e perguntou se estava à venda. Touka disse que não. Quando a menina pediu desculpas, ela respondeu que perguntar não era um erro.
+
+A mãe pediu duas bebidas quentes e quis saber se a loja em frente abriria uma papelaria nova. Touka olhou para a vitrine sem letreiro. Poderia inventar uma resposta para parecer informada sobre a própria rua. Disse apenas que havia obras e que Sato parecia cuidar do espaço. A mãe comentou que gostava da papelaria da esquina e esperava que a passagem continuasse livre. Touka concordou. A menina, já com a manga seca, desenhou com o dedo uma linha no vidro embaçado; não era uma seta para a loja nova, só um caminho torto até o sinal.
+
+Depois que saíram, Touka limpou o vidro. A marca desapareceu, mas ela ainda lembrava o rosto da criança perguntando se podia tocar no doce. O cliente do telefone também passara por aquela porta. Nenhum dos dois representava todos os humanos. Touka sabia disso, embora o conhecimento não apagasse a frase que ouvira no almoço. Voltou à cozinha, guardou o pacote com o bilhete e preparou o balcão para a próxima mesa. Yoshimura não lhe pediu um sorriso. Ela preferia que o trabalho mostrasse, em algumas horas, o que ainda não conseguia dizer sobre pertencer àquela rua.
+
+### Do lado de fora
+
+Sato apareceu na loja em frente para medir as persianas. Tinha sido contratado pelo responsável técnico que Mizuno apresentara, e sua tarefa cabia no contrato. Trouxe uma régua longa, amostras de tecido resistente e a notícia de que a calha seria discutida com o vizinho na quinta-feira. Leila ativou a projeção do casaco antes de abrir a porta, mas manteve a conversa no interior vazio, longe de quem caminhava na calçada. Mara esperou na sala técnica; não havia razão para quatro soldados acompanharem uma medição.
+
+Sato perguntou se a empresa pretendia usar o salão para atendimento. Leila explicou que começariam com um escritório técnico de acesso agendado. Ainda não havia data de abertura. Ele recomendou uma persiana que deixasse entrar luz sem expor as mesas. Conhecia o lado da rua que recebia sol no fim da tarde; o catálogo enviado pela Infinity mostrava apenas medidas. Leila escolheu a amostra depois de olhar o reflexo no vidro. De frente, conseguia ver as mesas do Anteiku mesmo com a luminária apagada. Recuou dois passos e o ângulo mudou.
+
+**Leila:**
+
+— Deste lado, precisamos de privacidade para quem estiver dentro. E de uma janela que não vire observatório para a loja da frente.
+
+**Sato:**
+
+— Posso colocar a persiana mais perto do vidro. Quando abrirem, a luz entra por cima. Ninguém precisa sentar olhando para o outro balcão.
+
+Leila pediu a instalação. Não disse a Sato o motivo completo de sua preocupação. Ele não precisava conhecer a Infinity para ajudar a escolher uma peça adequada à rua. Quando saiu, parou diante da papelaria para marcar a visita da calha. Touka, do outro lado, o viu mostrar a régua à vizinha e reconheceu alguém que já consertara a fechadura do Anteiku anos antes. Se Sato participava da obra, a loja nova talvez tivesse um proprietário que ouvia profissionais locais. A conclusão era provisória; ela voltou para dentro antes de observá-lo por mais tempo.
+
+### Dois clientes e um livro
+
+O estudante de cabelo escuro voltou ao balcão para pagar a própria conta e a do amigo. Touka viu que ele carregava um livro marcado por tiras de papel. Não perguntou o que lia. O amigo, Hide, falou por ambos enquanto procurava moedas no bolso: queria saber se tinham deixado um guarda-chuva preto na visita anterior. Yoshimura verificou o cesto de objetos esquecidos. Havia dois, e nenhum tinha o cabo descrito. Hide agradeceu mesmo assim.
+
+**Hide:**
+
+— Ken, eu disse que você o deixou na universidade.
+
+**Kaneki:**
+
+— Você disse que eu o esqueci no trem.
+
+**Hide:**
+
+— Minhas teorias evoluem. Você só precisa acompanhar a pesquisa.
+
+Touka entregou o troco sem sorrir, mas Hide recebeu a expressão como parte da conversa e não como um desafio. Kaneki pediu desculpas pela demora. Ela disse que a fila estava vazia. Os dois saíram discutindo o caminho de volta, primeiro sob a cobertura da entrada, depois no sinal de pedestres. Do lado de fora, Kaneki abriu o livro sobre a palma para proteger uma página da água que caía da marquise. Hide puxou o amigo pelo braço antes que o sinal fechasse. Não eram protagonistas de uma reportagem na tela da Infinity. Eram dois jovens tentando não perder um guarda-chuva e chegar a tempo à próxima aula.
+
+Yoshimura percebeu que Touka acompanhara os dois até a esquina.
+
+**Yoshimura:**
+
+— Conhece algum deles?
+
+**Touka:**
+
+— Só de servir café. O falante sempre parece lembrar de metade das coisas pelo outro.
+
+**Yoshimura:**
+
+— E o outro lembra de trazer o dinheiro da conta.
+
+Touka pousou as moedas no lugar correto do caixa. A observação não era uma sentença sobre amizade; vinha de ver os dois dividir uma tarefa pequena sem combinar. Ela tinha amigos na escola que também sabiam quando deixá-la em paz. Havia dias em que o café parecia uma ponte entre vidas comuns e segredos que não podiam ser ditos em voz alta. Naquele momento, era só um lugar onde alguém procurara um guarda-chuva.
+
+O cliente que esquecera o telefone voltou antes do fim do turno. Touka pegou o aparelho no balcão. Ele agradeceu, mas acrescentou uma pergunta sobre a notícia que lera ali. Queria saber se o dono do café achava seguro fechar tarde. Yoshimura respondeu que os funcionários tinham caminhos de volta e que todos deveriam poder chegar em casa com segurança. O homem insistiu que a cidade estaria melhor se eliminasse qualquer suspeito antes de esperar confirmação.
+
+Touka abriu a boca. Yoshimura não a interrompeu; estava ao lado, deixando que ela decidisse se falaria. Ela apoiou a mão no balcão, sem deixar a bandeja tremer.
+
+**Touka:**
+
+— Se for só uma suspeita, como você sabe quem está condenando?
+
+O homem olhou para o telefone. Talvez esperasse uma risada solidária ou uma resposta sobre trancas, não uma pergunta. Disse que reconheceria alguém perigoso. Touka quis perguntar como, mas viu que já conseguira fazê-lo parar por um segundo. O homem guardou o aparelho, agradeceu de novo e saiu. Não mudou de opinião diante dela. Também não transformou o café numa cena maior. Yoshimura esperou que a porta fechasse.
+
+**Yoshimura:**
+
+— Você perguntou o que queria perguntar.
+
+**Touka:**
+
+— Ele não respondeu.
+
+**Yoshimura:**
+
+— É possível que ainda esteja tentando encontrar uma resposta.
+
+Touka não sabia se gostava daquela esperança. Sabia que preferia ter usado a própria voz. Limpou a borda do balcão, levou as xícaras à cozinha e preparou-se para sair rumo à escola. Quando trocou de avental, a antiga loja em frente voltou a aparecer pela janela. Nenhum letreiro tinha sido colocado. Sato fechava a porta com uma chave, e uma pessoa de casaco escuro aguardava do lado de dentro. Touka não reconheceu a pessoa, mas a posição das duas sombras parecia a de trabalhadores terminando um serviço. Não havia motivo para persegui-las.
+
+Na escola, a colega que deixara o pacote perguntou pelo bilhete antes de perguntar pelo doce. Touka respondeu que o guardara. A colega sorriu e disse que tinha feito mais do que precisava; bastava saber se o convite para estudar depois da aula continuava de pé. Touka percebeu que passara horas ensaiando uma desculpa para uma pergunta que ninguém fizera. Poderia aceitar a companhia sem transformar a mesa de estudos numa refeição.
+
+**Touka:**
+
+— Hoje tenho turno. Amanhã podemos revisar a matéria antes de eu ir ao café.
+
+**Colega:**
+
+— Levo os apontamentos. Você traz o livro que entende melhor que eu.
+
+Touka concordou. Quando a aula começou, guardou o bilhete no caderno em vez de escondê-lo no fundo da bolsa. A colega continuava sem saber por que ela recusava comida, e Touka não sabia quando seria possível explicar. Mas uma resposta curta tinha conservado o que as duas podiam escolher naquele dia. Ao voltar ao Anteiku no fim da tarde, encontrou Yoshimura preparando a troca de turno. Disse apenas que estudaria com uma amiga no dia seguinte. Ele perguntou se precisaria sair um pouco mais tarde. Touka confirmou; ele ajustou o horário sem pedir que ela justificasse a amizade.
+
+### Uma palavra no relatório
+
+Na Infinity, o turno de análise reuniu notícias públicas suficientes para que a palavra *ghoul* aparecesse pela primeira vez num resumo entregue ao Slayer. O relatório ainda não dizia o que a Baluarte sabia sobre essas pessoas; dizia o que diferentes fontes da cidade afirmavam. Algumas frases as tratavam como ameaça única. Outras falavam de casos específicos. Shockwave separou as origens, horários e lacunas. Não inseriu a classificação de demônio que alguns soldados conheceriam melhor.
+
+Um oficial jovem, que estivera na campanha do Inferno de DOOM, olhou a lista de agressões e pediu autorização para preparar armamento pesado. O Slayer não o ridicularizou. Pediu que apontasse qual ocorrência estava confirmada, onde uma equipe armada poderia ajudar sem atingir civis e quem, naquela realidade, tinha responsabilidade pela investigação. O oficial não tinha essas respostas. Baixou a mão antes de receber outra ordem.
+
+**Slayer:**
+
+— O que conhecemos do Inferno não nos dá o direito de nomear esta cidade. Se alguém estiver em perigo, vamos agir com o que soubermos de verdade. Até lá, ninguém vira alvo por uma palavra num relatório.
+
+Price perguntou se deveriam suspender todo o levantamento. O Slayer respondeu que não. Ignorar notícias também seria escolher uma resposta antes de conhecer o problema. A equipe poderia ler, comparar e preparar perguntas. Não poderia gravar os clientes de um café para encaixá-los numa hipótese. Shockwave retirou da tela a marca que um programa automático colocara sobre o estabelecimento em frente ao imóvel três. Aparecera porque a notícia mencionava o distrito, não aquela loja. A palavra no mapa tinha viajado mais depressa que a evidência.
+
+Leila contou da persiana e da proposta de escritório técnico. A aprovação de uso público ainda dependia de verificar a instalação, os acessos e os documentos da empresa local. Slayer perguntou por que escolheram aquele endereço se o trabalho podia ser feito na nave. Ela respondeu que um imóvel disponível oferecia um ponto estável para manutenção e contratos com profissionais da cidade, sem obrigá-los a se aproximar do Anteiku. Mas, se não houvesse atividade legítima suficiente, poderiam deixá-lo fechado e pagar por isso. O custo da compra não seria motivo para inventar uma missão diante de uma vitrine.
+
+Wade colocou o desenho da xícara sobre a mesa. Tinha reduzido o tamanho até caber na palma.
+
+**Wade:**
+
+— Posso usar isso para lembrar qual rua tem o café de verdade? Sem letreiro, sem frota, sem esconder um tanque no balcão.
+
+**Price:**
+
+— Como marca no seu caderno, pode. Se aparecer na fachada, a gente recolhe a caneta.
+
+O Slayer não sorriu, mas deixou o desenho onde estava. Wade tinha ouvido um limite e procurava um jeito de ficar perto da missão sem ocupar o espaço de alguém. Essa era uma melhora que merecia ser preservada, mesmo se viesse acompanhada de uma piada sobre café.
+
+### O vidro de cada lado
+
+Ao fechar o Anteiku, Touka apagou as luzes do salão antes de sair com Yoshimura. A rua refletiu o interior por um instante: mesas vazias, o pano dobrado, o cesto onde guardavam objetos perdidos. No vidro oposto, a loja sem letreiro refletia o semáforo e a porta da papelaria. Nada nela anunciava a Infinity. Era apenas mais um espaço que talvez voltasse a ter uso. Touka perguntou a Yoshimura se o novo vizinho abriria cedo.
+
+**Yoshimura:**
+
+— Ainda não sabemos. Quando abrir, veremos que tipo de vizinho é.
+
+Touka assentiu. Não precisava conceder confiança a uma vitrine vazia. Também não queria passar a noite inteira imaginando que toda mudança na rua escondia uma ameaça. Guardou a chave no bolso e foi embora. Na calçada, o café ficava às suas costas e a loja à frente por apenas alguns passos, até ela dobrar a esquina rumo à própria vida.
+
+Mara recebeu de Leila a confirmação de que Sato terminara a medição. A persiana seria instalada depois da reunião sobre a calha. A equipe da Baluarte continuaria usando a sala técnica sem expor mesas ou câmeras à rua. Quando mostrou o relatório ao Slayer, ele perguntou se alguém do Anteiku tinha sido abordado. Mara disse que não. Sabiam que um café trabalhava ali e que pessoas entravam e saíam. Era tudo.
+
+Mais tarde, Kaneki encontrou o guarda-chuva esquecido numa sala da universidade. Hide reivindicou a vitória de sua teoria mais recente, embora tivesse apontado três lugares diferentes durante o dia. Kaneki deixou que ele falasse enquanto voltavam para casa. A discussão não chegaria aos sensores da Infinity; tampouco precisaria chegar para existir. O prédio oposto ao Anteiku continuava à espera de uma função. O café já tinha uma, feita de turnos, livros, clientes e escolhas que ninguém do outro lado da rua podia resumir num mapa.
