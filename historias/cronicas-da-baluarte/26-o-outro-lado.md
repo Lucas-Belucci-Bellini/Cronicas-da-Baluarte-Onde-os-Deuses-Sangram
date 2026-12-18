@@ -4482,7 +4482,7 @@ V assobiou entre os dentes e guardou a piada para si. Conhecia aquele tom. Com u
 
 Fazia pouco tempo que Azazel havia assumido o posto de professor na Academia Kuoh.
 
-Governador dos anjos caídos, dono de milênios de memória e criador da metade dos artefatos artificiais em circulação, ele recolhia suas doze asas negras sob um jaleco aberto e um par de chinelos. Como parte do acordo firmado na cúpula de paz, pedira para atuar como conselheiro do Clube de Pesquisa do Oculto e titular de química — nas próprias palavras, porque queria acompanhar o crescimento do Dragão Imperador Vermelho de perto e o laboratório da escola tinha bom equipamento. Os alunos o adoravam; o restante do corpo docente ainda tentava entender de onde ele surgira.
+Governador dos anjos caídos, dono de milênios de memória e criador de metade dos artefatos sagrados artificiais do mundo, Azazel tinha uma coleção de Sacred Gears que ninguém mais conseguira reunir. Na escola, recolhia as doze asas negras e dava aula de jaleco aberto e chinelos. Como parte do acordo firmado na cúpula de paz, pedira para atuar como conselheiro do Clube de Pesquisa do Oculto e titular de química — nas próprias palavras, porque queria acompanhar o crescimento do Dragão Imperador Vermelho de perto e o laboratório da escola tinha bom equipamento. Os alunos o adoravam; o restante do corpo docente ainda tentava entender de onde ele surgira.
 
 Naquela sexta-feira, depois da última aula, Rias entrou no laboratório carregando o caderno vermelho, as onze pastas que Sona deixara e o caderno de matemática de Issei — que o garoto finalmente entregara a ela após conversar com Kiba, vermelho de vergonha até o pescoço.
 
@@ -4514,13 +4514,13 @@ Não foi um riso educado. Foi uma gargalhada franca, jogando a cabeça para trá
 
 **Azazel:**
 
-— Porque eu não faço ideia! — enxugou o canto do olho com o polegar. — Rias, eu tenho sei lá quantos milênios nas costas. Vi anjo cair, vi deus morrer, vi demônio negociar alma por um prato quente. Conheço cada facção, cada linhagem e cada criatura esquisita escondida entre o Céu e o Submundo. E estou olhando para essas fichas, para o seu caderno e para a lista do seu peão... e não faço a menor ideia do que seja isso.
+— Porque eu não faço ideia! — enxugou o canto do olho com o polegar. — Rias, eu tenho sei lá quantos milênios nas costas. Vi anjo cair, vi deus morrer, vi demônio fazer acordo com humano por um prato de sopa. Conheço cada facção, cada linhagem e cada criatura esquisita escondida entre o Céu e o Submundo. E estou olhando para essas fichas, para o seu caderno e para a lista do seu peão... e não faço a menor ideia do que seja isso.
 
 Pousou a palma aberta sobre a pilha.
 
 **Azazel:**
 
-— Saber que uma criatura existe não é o mesmo que saber o nome dela. Faz décadas que nada me pega assim de surpresa.
+— Nem me lembro da última vez que eu não soube alguma coisa.
 
 **Rias:**
 
@@ -4528,7 +4528,15 @@ Pousou a palma aberta sobre a pilha.
 
 **Azazel:**
 
-— Isso é ótimo. — Abriu seu próprio bloco e rabiscou um lembrete rápido: conversar com Issei e Ddraig em outro momento, sem pressa nem alarde. — Não diga nada ainda a ninguém de fora. Eu não tenho explicação para dar agora, mas vou fazer uma visita antes do jantar.
+— Isso é ótimo.
+
+**Rias:**
+
+— Então o senhor não vai dizer nada?
+
+**Azazel:**
+
+— Dizer o quê? Ainda não tenho explicação pra te dar. Mas tem uma coisa que eu posso fazer.
 
 ### A visita
 
@@ -4554,7 +4562,7 @@ Os dois trocaram um olhar de um segundo — e Azazel sentiu na hora. Aquele senh
 
 — Azazel.
 
-Price não piscou uma fração de milímetro ao ouvir o nome de um governador caído. Azazel registrou o detalhe imediatamente.
+Price ouviu o nome sem piscar. Azazel registrou o detalhe imediatamente.
 
 **Azazel:**
 
@@ -4644,7 +4652,15 @@ Azazel soltou uma risada baixa e sincera.
 
 **Azazel:**
 
-— Eu pesquiso coisas raras fora do horário escolar, sabe. Fenômenos, talentos incomuns. É o meu passatempo. E seus rapazes parecem muito interessantes.
+— Eu pesquiso coisas raras fora do horário escolar, sabe. Fenômenos, talentos incomuns. É o meu passatempo.
+
+**Price:**
+
+— Passatempo interessante.
+
+**Azazel:**
+
+— E seus rapazes parecem muito interessantes.
 
 **Price:**
 
@@ -4660,13 +4676,17 @@ Azazel soltou uma risada baixa e sincera.
 
 Encararam-se em silêncio por dois segundos. Ambos sabiam que Vergil não tinha nada de tímido; ambos sabiam que o outro sabia.
 
-Enquanto bebia o chá, Azazel correu os olhos pela planta baixa sem mexer o pescoço: sala, cozinha, corredor estreito de banheiro, porta do porão sob a escada de madeira e o lance apertado levando a três ou quatro quartos mínimos no máximo. Não havia rastro de magia dimensional no ar, nem círculo oculto, nem selo conhecido. Apenas uma casa comum e um homem de bigode segurando uma xícara.
+Entre um gole e outro, Azazel fez as contas. Sala, cozinha, uma porta no corredor que devia dar no banheiro. Debaixo da escada de madeira, outra, provavelmente do porão. Pela largura da fachada, caberiam lá em cima três quartos pequenos. Quatro, com boa vontade.
+
+Sessenta e oito alunos.
+
+A conta não fechava. O que o intrigava, enquanto examinava a velha televisão e o tapete, era não descobrir onde a casa o enganava. Não sentia magia alguma. Se havia ali um portal, um círculo ou um selo, era de uma espécie que ele desconhecia. Apenas uma casa comum e um homem de bigode segurando uma xícara.
 
 ### Não mexam
 
-Azazel ficou exatamente uma hora.
+Azazel ficou pouco mais de uma hora.
 
-Conversaram sobre chá, sobre a Inglaterra — onde Azazel passara alguns séculos e Price nascera — e sobre velhos conhecidos excêntricos. Price contou de um sargento que fazia o pior chá do exército; Azazel contou de um amigo que tentara ferver folhas com água benta. Nenhum dos dois entregou nada real, e ambos saíram satisfeitos com a conversa.
+Conversaram sobre chá, sobre a Inglaterra — onde Azazel passara alguns séculos e Price nascera — sobre a escola e sobre a diferença entre uma boa xícara de chá e uma qualquer. Azazel riu da história de um sargento que, segundo Price, fazia o pior chá do mundo. Em troca, contou a de um amigo que tentara preparar chá com água benta. Price riu por educação. Não entendera a piada. Nenhum dos dois entregou nada real, e ambos saíram satisfeitos com a conversa.
 
 Às seis e cinco, Azazel levantou-se.
 
@@ -4732,13 +4752,91 @@ Issei engoliu em seco ao lado da presidente.
 
 Virou as costas e seguiu rua abaixo assobiando, mãos nos bolsos.
 
-Poucos passos depois, enquanto caminhavam de volta para a casa dos Hyoudou, o celular de Rias vibrou com uma mensagem de Sona perguntando se concordava com o envio do convite formal do conselho estudantil ao responsável pelos intercambistas. Rias releu duas vezes, sentindo o peso da fala de Azazel, e respondeu que concordava — desde que fosse uma conversa de escola, em dia letivo, sem transformar o sábado numa emboscada apressada.
+### O convite que ainda faltava
 
-— E eu? — perguntou Issei, olhando o caderno fechado debaixo do braço.
+Ainda ouviam o assobio de Azazel quando o telefone de Rias vibrou. Sona queria saber se Rias concordava com a proposta de chamar o responsável pelos intercambistas para uma conversa oficial.
 
-— Você termina seus exercícios de matemática antes de tentar desvendar outro mistério — respondeu ela, guardando o aparelho.
+Rias leu a mensagem duas vezes. Ainda via o sorriso do professor ao voltar da visita. Como podia alguém ficar tão satisfeito por ter encontrado uma coisa que não sabia explicar?
 
-### Na ponte e o convite
+Issei estava ao lado dela, junto ao muro da esquina, olhando os próprios dedos.
+
+**Rias:**
+
+— A Sona quer conversar com o responsável por eles.
+
+**Issei:**
+
+— O senhor do chá?
+
+**Rias:**
+
+— Provavelmente.
+
+**Issei:**
+
+— O Azazel-sensei falou que ele parecia tranquilo.
+
+Rias guardou o telefone.
+
+**Rias:**
+
+— Ele disse que o homem não tinha medo. Não é a mesma coisa.
+
+Issei pensou um pouco.
+
+**Issei:**
+
+— Eu também não tenho medo do Kiba. Mas quando ele fica sério eu sei que é melhor prestar atenção.
+
+Rias olhou para ele. A comparação era simples e surpreendentemente adequada.
+
+**Rias:**
+
+— Você está tentando me fazer rir?
+
+**Issei:**
+
+— Não. Quer dizer, se funcionar, eu aceito.
+
+Ela soltou uma risada curta. Depois voltou a olhar a mensagem.
+
+**Rias:**
+
+— Eu fui até a casa deles esperando que alguma coisa finalmente explicasse o que vi. Agora o Azazel também não sabe explicar.
+
+**Issei:**
+
+— Mas ele foi até lá. Conversou com alguém.
+
+**Rias:**
+
+— E voltou com mais perguntas.
+
+**Issei:**
+
+— Talvez seja assim que a gente começa.
+
+Rias abriu a resposta. Podia concordar com o convite sem decidir, ali na calçada, até onde confiava naqueles estranhos.
+
+**Rias:**
+
+— Vou responder agora. E perguntar quando ela pode nos receber. Não precisamos transformar sábado em dia de reunião só porque estamos preocupados.
+
+**Issei:**
+
+— E eu?
+
+Rias pediu a Sona que evitasse qualquer acusação no convite e que a incluísse na conversa. Enviou a mensagem.
+
+Guardou o telefone e apoiou a mão no caderno dele.
+
+**Rias:**
+
+— Você vai terminar seus exercícios de matemática antes de tentar resolver o mistério do universo.
+
+Issei fez uma careta. Pela primeira vez em vários dias, ela pareceu satisfeita com alguma coisa que podia realmente controlar.
+
+### Na ponte
 
 Naquela noite, na ponte da Infinity, Price relatou a visita inteira ao Slayer: os biscoitos, o chá, o nome, a pergunta sobre os cômodos e a frase na soleira da porta. Falou de pé, de chapéu na mão.
 
@@ -4764,19 +4862,166 @@ O Slayer ouviu tudo de costas, olhando as luzes da cidade através do vidro pano
 
 — A minha fecha.
 
-Na manhã seguinte de sábado, Price encontrou o envelope do conselho estudantil entre as correspondências da casa pequena — assinado formalmente por Souna Shitori como presidente dos estudantes, solicitando uma conversa na semana seguinte sobre adaptação escolar, atividades e clubes.
+### Quando ninguém sabe
 
-Ghost, apoiado junto à janela com sua caneca, observou o capitão ler a carta duas vezes antes de pegar papel e caneta comuns em vez de acionar o Shockwave.
+Naquela mesma sexta, Azazel voltou ao laboratório sem os biscoitos e com um problema que começava a incomodá-lo. Nenhuma de suas técnicas habituais lhe revelara onde, afinal, terminava a sala de John Price. Ele apoiou o casaco numa cadeira e abriu o caderno que Rias lhe mostrara antes da visita.
 
-**Ghost:**
+Na página do Issei, quatro sinais continuavam separados por uma linha. Dois que Ddraig reconhecia como dragões. Dois que ele não sabia classificar.
 
-— Vai responder como capitão ou como responsável?
+Azazel pegou um lápis e desenhou dois círculos em torno das palavras, não dos números. Era fácil transformar um indício em identidade quando se tinha pressa. Ele conhecia estudiosos que haviam arruinado décadas de pesquisa assim.
+
+**Azazel:**
+
+— Saber que uma criatura existe não é saber o nome dela.
+
+A voz saiu para a sala vazia. Fechou o caderno de Issei e puxou o próprio bloco. *Pedir licença para conversar com Issei e Ddraig. Dar aos dois tempo para responder.* A visita à casa dos transferidos já havia sido uma investigação disfarçada de cortesia. Uma segunda visita, sem motivo declarado, não seria cortesia nenhuma.
+
+No corredor, uma professora perguntou se havia algo errado. Azazel respondeu que estava revendo uma hipótese.
+
+**Professora:**
+
+— De química?
+
+**Azazel:**
+
+— De convivência, desta vez.
+
+Ela achou que ele estava brincando. Ele não esclareceu.
+
+Mais tarde, recebeu de Rias uma mensagem curta: Sona preferia uma reunião com horário e pauta. Azazel releu e aprovou a escolha. Era mais fácil ser audacioso quando os riscos recaíam sobre outras pessoas. Era melhor que a decisão partisse de quem tinha de garantir que a escola continuasse aberta na segunda-feira.
+
+### O que um convite muda
+
+Na manhã de sábado, Price encontrou o envelope deixado pela secretaria entre as correspondências da casa. Era um pedido de reunião. Não havia ameaças nem perguntas sobre a origem dos transferidos; havia questões sobre adaptação escolar, atividades e responsáveis. Por isso ele o leu duas vezes.
 
 **Price:**
 
-— Como responsável. Eles estão matriculados. Se uma professora precisar falar com alguém porque um rapaz está doente ou atrasado, precisa existir um telefone que atenda de verdade.
+— Sona Sitri. Aqui ela assina Souna Shitori, presidente do conselho. É a estudante que está convidando a gente. A herdeira ficou de fora.
 
-Escreveu a resposta com a própria letra, riscando uma palavra errada e reescrevendo acima, aceitando o encontro em horário escolar sem prometer revelações fora do alcance. Mostrou o rascunho ao Slayer antes de enviar — o comandante apenas assentiu uma vez, lembrando que a responsabilidade seria da liderança e não dos jovens em sala —, e depois encarregou Soap e Ghost de organizarem uma escala real para avisos e ocorrências da casa. Mesmo numa operação encoberta, a escola continuava sendo uma escola.
+Ghost estava perto da janela, segurando uma caneca.
+
+**Ghost:**
+
+— E você vai responder como responsável ou como capitão?
+
+**Price:**
+
+— Como responsável. Eles estão matriculados. Alguém precisa responder por isso.
+
+Pegou papel e caneta. Uma resposta de Shockwave sairia impecável. Já bastavam os formulários. Na primeira linha, riscou uma palavra e espremeu outra por cima, na própria letra. Na segunda linha agradeceu a atenção ao bem-estar dos estudantes e sugeriu um encontro com a direção e o conselho na semana seguinte. Não prometeu explicações que não tinha autorização para oferecer.
+
+**Ghost:**
+
+— Vai contar ao Slayer?
+
+**Price:**
+
+— Antes de enviar. Mas não vou pedir ao Shockwave que revise minha caligrafia.
+
+Ghost levantou a caneca.
+
+**Ghost:**
+
+— Uma decisão sensata.
+
+Naquela mesma manhã, Rias recebeu a confirmação de Sona: o convite seguira pela secretaria e a conversa seria agendada para um dia letivo. Ao lado dela, Issei entendeu que a pergunta podia continuar aberta sem obrigá-los a vigiar uma casa inteira.
+
+### A resposta que não era uma rendição
+
+No sábado, antes de levar a carta à secretaria, Price mostrou a Slayer a minuta da resposta. O comandante leu em silêncio, ao lado de uma janela da Infinity que exibia o céu de Kuoh.
+
+**Slayer:**
+
+— Você prometeu uma reunião.
+
+**Price:**
+
+— Prometi escutar. E responder ao que couber à escola.
+
+**Slayer:**
+
+— Eles vão querer saber mais.
+
+**Price:**
+
+— Eu também quereria.
+
+Slayer devolveu a folha. Havia nela uma palavra corrigida à mão. Não se parecia com as sessenta e oito fichas impecáveis, e isso era quase um alívio.
+
+**Slayer:**
+
+— Não use os alunos como escudo para nossas perguntas. Se houver algo que precisemos explicar, a responsabilidade é nossa.
+
+**Price:**
+
+— Entendido.
+
+Do outro lado do corredor, Soap tentava convencer Ghost de que uma reunião entre pais e professores era mais assustadora do que uma missão. Ghost não respondeu. Price ouviu a última frase, guardou a carta e foi embora antes que a piada ganhasse público.
+
+Ainda faltava acertar a data. Pela primeira vez desde a chegada, porém, os dois lados tinham escolhido sentar à mesma mesa.
+
+
+### Quem assina pelos sessenta e oito
+
+Na casa pequena, a carta de Price ainda estava sobre a mesa quando Soap entrou com uma sacola de compras. Deixou pão, leite e um pacote de açúcar perto da chaleira. Olhou o envelope e, depois, o capitão.
+
+**Soap:**
+
+— Correspondência boa ou ruim?
+
+**Price:**
+
+— Responsabilidade escolar.
+
+**Soap:**
+
+— Ah. Pior que ruim.
+
+Price não riu. Sessenta e oito histórias diferentes e o nome dele no fim de cada ficha. Dar uma ordem não ia resolver aquilo.
+
+**Price:**
+
+— Se uma professora quiser saber quem vai ajudar um dos rapazes que esteja com dificuldade, eu preciso ter resposta.
+
+**Soap:**
+
+— Você não pode ajudar os sessenta e oito sozinho.
+
+**Price:**
+
+— Exatamente.
+
+Numa folha nova, Price foi anotando tudo que podia acontecer numa manhã de aula. Um aluno doente, uma convocação de responsável, uma atividade cancelada, um atraso, material esquecido. Ao lado de cada linha deixou espaço para um nome. De pouco adiantava ter a Infinity inteira à disposição se, quando a escola ligasse, ninguém atendesse ao telefone.
+
+Ghost entrou na cozinha enquanto Price escrevia.
+
+**Ghost:**
+
+— Quer dividir as tarefas?
+
+Price passou a folha para ele.
+
+**Price:**
+
+— Quero que todos saibam com quem falar. Eles podem estar representando um papel, mas a escola não é um cenário descartável.
+
+Soap pegou o pacote de açúcar e ficou olhando a lista.
+
+**Soap:**
+
+— E se alguém perguntar por que temos gente de mundos diferentes na mesma casa?
+
+**Price:**
+
+— Não inventamos uma família que não existe. Dizemos que o programa reúne estudantes de origens diferentes e que vamos responder pelas necessidades deles. O que não podemos explicar, encaminhamos à liderança.
+
+No alto da escada, ouviu-se uma discussão sobre quem havia deixado uma mochila no corredor. Price ergueu a cabeça.
+
+**Price:**
+
+— E alguém vai resolver aquilo antes que o primeiro aluno tropece.
+
+Soap foi até a porta, ainda segurando o açúcar. Ghost ficou com a folha. A rotina de uma casa com sessenta e oito transferidos exigia mais disciplina do que um formulário perfeito jamais demonstraria.
 
 <!-- fim do capítulo 9 -->
 
@@ -4788,9 +5033,9 @@ Na terça-feira, a aula de educação física do segundo ano, turma B, foi de ke
 
 Não era o habitual; o professor preferia futebol ou vôlei. Mas o clube de kendô recebera quatro inscrições na mesma semana — algo inédito fazia anos — e ele decidira aproveitar o embalo para organizar uma aula especial no dojô do ginásio.
 
-Os alunos ajoelharam-se em fileiras sobre o assoalho de madeira, com as espadas de bambu alinhadas ao lado e apenas protetor de cabeça e luvas. Na ponta da fila ficava Kiba Yuuto. Embora fosse da turma A, o professor pedira o auxílio de alguém experiente com espadas, e o "príncipe do segundo ano" — educado, paciente e admirado pela escola inteira sem que ninguém suspeitasse de que era o Cavaleiro da casa Gremory capaz de forjar lâminas do ar — aceitara na hora. Ao lado dele ajoelhava-se Xenovia, aluna da turma B que jamais reclamava de qualquer atividade envolvendo espadas, mesmo tendo deixado a Durandal embrulhada longe dali.
+Os alunos ajoelharam-se em fileiras sobre o assoalho de madeira, com as espadas de bambu alinhadas ao lado e apenas protetor de cabeça e luvas. Na ponta da fila ficava Kiba Yuuto. Embora fosse da turma A, o professor pedira o auxílio de alguém experiente com espadas, e o "príncipe do segundo ano" — educado, paciente e admirado pela escola inteira sem que ninguém suspeitasse de que era o Cavaleiro da casa Gremory capaz de criar qualquer espada que imaginasse — aceitara na hora. Ao lado dele ajoelhava-se Xenovia, aluna da turma B que jamais reclamava de qualquer atividade envolvendo espadas.
 
-Mais para o meio da fila estavam quatro transferidos: uma garota ruiva de rabo de cavalo e sorriso travesso, Erika Chiba; uma loira baixa de olhos verdes e postura reta como estátua, Arturia — chamada de Saber por conta de um suposto apelido antigo —; um rapaz sério de cabelo ruivo-escuro e olhar firme, Shirou Emiya; e um jovem tranquilo de sorriso fácil, Lay Glanzudlii.
+Mais para o meio da fila estavam quatro transferidos: uma garota ruiva de rabo de cavalo e sorriso travesso, Erika Chiba; uma loira baixa de olhos verdes e postura reta como estátua, Arturia — chamada de Saber por conta de um apelido de infância, segundo os amigos —; um rapaz sério de cabelo ruivo-escuro e olhar firme, Shirou Emiya; e um jovem tranquilo de sorriso fácil, Lay Glanzudlii.
 
 Assim que os observou ajoelhados, Kiba sentiu um aperto indefinido no estômago.
 
@@ -4822,9 +5067,9 @@ Os dois avançaram ao centro do dojô, ajustaram os protetores faciais, empunhar
 
 Erika atacou primeiro.
 
-Veio com o golpe mais básico do kendô — um corte vertical direto à cabeça —, porém numa velocidade tão seca que metade da turma só escutou o estalo seco do bambu contra bambu quando Kiba subiu a guarda. O professor arregalou os olhos.
+Veio com o golpe mais básico do kendô — um corte vertical direto à cabeça —, porém tão depressa que a maioria só ouviu o estalo do bambu contra bambu quando Kiba subiu a guarda. O professor arregalou os olhos.
 
-Kiba recuou meio passo. Não pela força do impacto, mas pela precisão do contato no pulso e no ombro: ela não batera com força máxima. Baterá exatamente na medida necessária para que ele bloqueasse sem precisar revelar o quanto realmente conseguia aparar.
+Kiba recuou um passo. Sentiu a vibração subir do punho ao ombro e entendeu o que acabara de acontecer. Erika usara a força exata para que ele pudesse se defender sem mostrar à turma do que era capaz.
 
 Ela estava se segurando.
 
@@ -4892,77 +5137,105 @@ Houve uma pausa de exatamente um segundo.
 
 — Com uma espada que tirei de uma pedra.
 
-Sorriu como quem acabara de contar uma piada boba e saiu andando pelo corredor, deixando Xenovia imóvel diante do armário segurando duas espadas de bambu.
+Sorriu como quem acabara de contar uma piada boba e saiu andando pelo corredor, deixando Xenovia imóvel diante do armário com a espada de bambu na mão, sem saber se devia ter rido.
 
-### O outro lado da aula
+### Uma conversa sem espadas
 
-No fim da tarde, enquanto guardavam os protetores após o professor pedir que voltassem na semana seguinte para auxiliar os novatos, Shirou encarou Erika sem disfarçar.
+Na saída do ginásio, Kiba encontrou Erika perto dos armários. Ela havia voltado para buscar uma garrafa de água. Shirou estava alguns passos adiante, conversando com um colega sobre o horário das aulas.
 
-**Shirou:**
-
-— "Sem bambu" foi desnecessário.
+Erika abriu um sorriso ao vê-lo.
 
 **Erika:**
 
-— Foi um convite!
+— Ei. Gostei do treino.
 
-**Shirou:**
+**Kiba:**
 
-— Foi uma ameaça dita com sorriso. — Virou-se para Saber, parada à porta. — E a parte da pedra?
+— Eu também.
 
-**Saber:**
+Esperaram um pelo outro. No dojô, àquela altura, o professor já teria anunciado o próximo exercício.
 
-— Não menti.
-
-**Shirou:**
-
-— Tampouco explicou.
-
-Saber deu de ombros num movimento mínimo, fazendo Erika cair na gargalhada. Os três caminharam até a casa pequena, onde encontraram Deadpool empoleirado no muro com um pacote aberto de salgadinhos — Price proibira terminantemente que ele fosse matriculado na Kuoh desde o dia em que Wade perguntara se podia cursar "química aplicada a explosões" como eletiva.
-
-**Deadpool:**
-
-— Duelo de bambu sem ninguém me chamar para segurar plaquinha colorida com nota? Estou profundamente ferido.
+Erika apoiou a garrafa na bancada.
 
 **Erika:**
 
-— Era uma aula normal, Wade.
+— O que eu disse no final... sobre fazer de verdade. Soou esquisito?
 
-**Deadpool:**
+O “imagina” de costume quase escapou. Nos últimos dias, Kiba começara a se perguntar quanta coisa conseguia esconder atrás das boas maneiras.
 
-— Escola cheia de gente sensata é um desperdício do meu talento artístico.
+**Kiba:**
 
-A porta da casa abriu antes que ele continuasse. O Slayer parou no batente com o comunicador na mão.
+— Soou como se você quisesse provar alguma coisa.
 
-**Slayer:**
-
-— O professor ligou agradecendo. Mas o Kiba e a outra garota saíram cheios de perguntas.
-
-Erika baixou os olhos; o recado era claro, e ela sabia que não adiantaria fingir amadorismo diante de outro espadachim treinado.
+Erika deixou o sorriso diminuir.
 
 **Erika:**
 
-— Errei na medida no final.
+— Não era isso.
 
-**Slayer:**
+**Kiba:**
 
-— Na semana que vem, volta lá e ajuda os iniciantes. Se o garoto aparecer, conversa direito com ele.
+— Então o que era?
 
-**Deadpool:**
+Ela demorou um instante.
 
-— Posso fazer as plaquinhas do treino?
+**Erika:**
 
-**Slayer:**
+— Fazia tempo que treinar com alguém não parecia tanto uma conversa. Eu gostei. Acabei falando de um jeito errado.
 
-— Faz uma proibindo armas na aula. Desenha uma caveira triste.
+Kiba assentiu. Continuava sem saber até onde ia a velocidade de Erika. Pelo menos, agora sabia por que ela tinha sorrido.
 
-Wade saiu catando canetas nos bolsos enquanto Saber escondia um sorriso discreto.
+**Kiba:**
 
-### No clube e depois
+— Eu também gostei. Só prefiro que a gente continue com bambu. É uma escola.
 
-Naquela mesma terça à tarde, na sala do Clube de Pesquisa do Oculto, Kiba relatou o treino inteiro à Rias — a calibração milimétrica dos golpes, o desafio sem bambu — enquanto Xenovia descrevia a postura de Saber e a resposta estranha sobre uma espada tirada de uma pedra.
+**Erika:**
 
-Rias ouviu tudo sentada no sofá com os dois cadernos ao lado.
+— Justo.
+
+Shirou olhou de longe, percebeu que os dois não estavam discutindo e continuou sua conversa.
+
+**Erika:**
+
+— Você participa de algum clube?
+
+**Kiba:**
+
+— Participo.
+
+**Erika:**
+
+— De kendô?
+
+**Kiba:**
+
+— Não. De pesquisa.
+
+Ela ergueu as sobrancelhas.
+
+**Erika:**
+
+— Isso eu não esperava.
+
+Kiba sorriu.
+
+**Kiba:**
+
+— Nem todo mundo é exatamente o que parece.
+
+A frase saiu antes que ele pensasse. Erika pareceu perceber o duplo sentido, mas teve a delicadeza de não perguntar.
+
+**Erika:**
+
+— Verdade.
+
+Ficaram um instante olhando os estudantes saírem do ginásio. Quando se despediram, não combinaram outro duelo. Era cedo para isso. Mas tinham conseguido conversar cinco minutos sem que nenhum dos dois precisasse esconder uma espada atrás das costas.
+
+### No clube
+
+Naquela mesma terça à tarde, na sala do Clube de Pesquisa do Oculto, Kiba relatou o treino inteiro a Rias — o cuidado dos dois em se conter, o desafio sem bambu — enquanto Xenovia descrevia a postura de Saber e a resposta estranha sobre uma espada tirada de uma pedra.
+
+Rias ouviu tudo sentada no sofá com o caderno vermelho no colo e o de matemática de Issei ao lado.
 
 **Rias:**
 
@@ -4972,29 +5245,289 @@ Rias ouviu tudo sentada no sofá com os dois cadernos ao lado.
 
 — Eles não são estudantes que praticam kendô, Buchou. São espadachins fingindo ser estudantes que praticam kendô.
 
-Da janela, onde passara a vigiar o pátio todas as tardes desde aquele segundo de revelação, Akeno virou o rosto devagar.
+Da janela, onde passara a vigiar o pátio todas as tardes desde aquele segundo de revelação, Akeno virou o rosto devagar. Nunca mais tinha visto nada.
 
 **Akeno:**
 
-— Vinte espadas, no mínimo. Estou começando a achar que contei pouco.
-
-Na tarde de quarta-feira, Kiba voltou ao dojô para entregar um formulário administrativo atrasado quando Erika separava espadas de bambu em boas condições e peças precisando de reparo. Sem protetores nem plateia, ela parou a contagem assim que ele entrou.
-
-**Erika:**
-
-— Sobre ontem... o convite "sem bambu". Desculpa. Foi um jeito torto de dizer que fazia tempo que um treino não parecia uma conversa de verdade.
-
-Kiba observou a pilha organizada por ela por um instante antes de responder.
+— Vinte espadas.
 
 **Kiba:**
 
-— Tudo bem. Só prefiro continuar com bambu. Ainda estamos numa escola.
+— Hum?
+
+**Akeno:**
+
+— Contei pelo menos vinte. Estou começando a achar que contei pouco.
+
+### O outro lado da aula
+
+No fim da tarde, Erika devolveu o protetor de cabeça ao armário do ginásio. O professor agradeceu outra vez pela demonstração e pediu que ela voltasse na semana seguinte para ajudar o clube. Ela disse que pensaria. Esperou ele sair antes de olhar para Shirou.
+
+**Shirou:**
+
+— “Sem bambu” foi desnecessário.
 
 **Erika:**
 
-— Justo.
+— Foi um convite.
 
-Quando o professor apareceu à porta, os dois já combinavam juntos uma demonstração lenta na semana seguinte para ensinar fundamentos aos novatos sem transformar o ginásio em competição. Mais tarde, no clube, Kiba contou a Rias apenas os fatos separados — o duelo técnico numa linha, o pedido de desculpas em outra, sem setas apressadas ligando os dois.
+**Shirou:**
+
+— Foi uma ameaça que você falou sorrindo.
+
+Erika passou a mão pela nuca. Gostara de Kiba. Ele entendera logo de saída que ela estava se contendo e fizera o mesmo, sem tentar se exibir para a turma. Será que o tinha assustado?
+
+**Erika:**
+
+— Já expliquei o que quis dizer. Você acha que eu devia pedir desculpa também?
+
+**Shirou:**
+
+— Você devia fazer mais vezes o que fez ali nos armários. Conversar com ele por cinco minutos sem uma espada na mão.
+
+Saber, que tinha parado na porta, olhou para os dois.
+
+**Saber:**
+
+— A moça da Durandal fez uma pergunta. Eu respondi.
+
+**Shirou:**
+
+— A parte da pedra?
+
+**Saber:**
+
+— Não menti.
+
+**Shirou:**
+
+— Você também não explicou.
+
+Saber levantou um ombro, um movimento mínimo. Erika começou a rir. Shirou suspirou, mas acabou rindo junto. Os três desceram as escadas para a casa pequena, onde as bicicletas dos transferidos ficavam alinhadas no quintal como se todos fossem voltar dali para famílias normais.
+
+Deadpool estava sentado no muro, com um saco de salgadinho equilibrado no joelho. Não vestia uniforme escolar. Price já tinha deixado claro que Wade não pisaria na Kuoh Academy como aluno depois de ele perguntar se podia declarar “química aplicada a explosões” como matéria eletiva.
+
+**Deadpool:**
+
+— Ouvi falar de um duelo de espadas de bambu. E nenhum de vocês me chamou? Estou magoado. Posso fazer uma plaquinha de pontuação na próxima? Tenho canetas coloridas.
+
+**Erika:**
+
+— Não teve pontuação. Era aula.
+
+**Deadpool:**
+
+— Isso explica por que todo mundo voltou com os mesmos dentes. Uma escola cheia de gente responsável é um desperdício da minha criatividade.
+
+Antes que Wade pudesse demonstrar sua criatividade, Slayer apareceu à porta com o comunicador na mão. Erika conhecia aquela expressão. O comandante já devia estar fazendo a conta de quantas pessoas tinham assistido à aula.
+
+**Slayer:**
+
+— O professor me ligou. Disse que você e o Kiba foram os melhores alunos que já passaram pelo dojô. Pediu que voltasse.
+
+**Erika:**
+
+— Ele ficou satisfeito, então.
+
+**Slayer:**
+
+— O professor ficou. O Kiba saiu com perguntas. A Xenovia também. O objetivo de uma aula não era fazer dois membros da Rias entenderem que temos espadachins treinados para guerra.
+
+Erika baixou os olhos. Ainda sentia no pulso a resposta de Kiba, tão clara quanto as palavras que tinham trocado nos armários.
+
+**Erika:**
+
+— Eu errei. Mas ele também percebeu que eu estava me segurando. Não ia funcionar fingir que nunca segurei uma espada.
+
+O Slayer encostou o ombro no batente. A voz perdeu o peso de ordem.
+
+**Slayer:**
+
+— Eu sei. Não estou pedindo para você virar outra pessoa. Na próxima semana, vá ao clube se quiser. Ajude o professor, ensine a turma e, se o Kiba aparecer, converse. Ele tem o direito de perguntar por que você o convidou para lutar de verdade.
+
+**Shirou:**
+
+— Foi o que eu falei.
+
+**Slayer:**
+
+— Então, pela primeira vez hoje, alguém me poupou trabalho.
+
+Deadpool ergueu a mão cheia de farelo.
+
+**Deadpool:**
+
+— Posso fazer as plaquinhas?
+
+**Slayer:**
+
+— Pode fazer uma para lembrar que é proibido entrar armado numa aula de educação física.
+
+**Deadpool:**
+
+— Isso não é uma plaquinha divertida.
+
+**Slayer:**
+
+— Faça bonita. Desenhe uma caveira triste.
+
+Wade começou a procurar canetas nos bolsos. Erika olhou para Saber, que estava tentando esconder um sorriso. Pela primeira vez desde o duelo, a ideia de encontrar Kiba outra vez parecia menos uma luta e mais uma conversa que ela devia a ele.
+
+
+### O clube depois da aula
+
+Na quarta-feira, o professor de kendô deixou uma caixa de equipamentos na porta do dojô e pediu ajuda para conferir o material antes da reunião do clube. Kiba tinha ido devolver um formulário de atividades. Erika estava ali porque aceitara ajudar os alunos novos a organizar as espadas de bambu.
+
+Nenhum dos dois vestia protetor. Não havia plateia.
+
+**Erika:**
+
+— Você voltou.
+
+**Kiba:**
+
+— Faltou uma assinatura.
+
+Ele levantou a folha. Erika examinou a prancheta, percebeu a tinta fresca e riu.
+
+**Erika:**
+
+— Uma desculpa muito elaborada.
+
+**Kiba:**
+
+— Uma desculpa administrativa. A presidente do conselho aprovaria.
+
+O professor passou entre eles, deixou a lista sobre a mesa e pediu que organizassem os equipamentos em pares. Erika começou a separar as peças pelo estado de conservação, não pelo tamanho. Kiba percebeu e a acompanhou sem precisar de instruções. Em pouco tempo havia uma pilha para os materiais em boas condições e outra para os que precisavam de reparo.
+
+**Erika:**
+
+— É mais fácil perceber quem precisa de ajuda quando ninguém está tentando ganhar.
+
+Kiba olhou para a pilha de protetores.
+
+**Kiba:**
+
+— Na hora, achei que você estava me testando.
+
+**Erika:**
+
+— Quis. Depois percebi que estava falando com alguém, não avaliando uma arma.
+
+Ela ficou séria por um instante.
+
+**Erika:**
+
+— Ontem eu expliquei o convite, mas esqueci o principal. Desculpa pelo “sem bambu”. Foi uma maneira ruim de dizer que gostei de treinar com você.
+
+**Kiba:**
+
+— Obrigado por explicar.
+
+Erika ainda esperava que ele dissesse mais alguma coisa quando Kiba retomou a contagem. Para aceitar o pedido de desculpas, não precisava exigir dela a história de sua vida.
+
+**Kiba:**
+
+— Podemos ajudar a turma a aprender os movimentos básicos na próxima aula. Sem competição.
+
+**Erika:**
+
+— Isso eu consigo fazer.
+
+Quando o professor voltou, encontrou os materiais separados e os dois discutindo se era melhor demonstrar os exercícios devagar ou deixar que cada iniciante encontrasse o próprio ritmo. Dessa vez, nenhum dos dois precisou se esforçar para parecer aluno.
+
+### Uma informação que Kiba não transformou em prova
+
+Naquela tarde, Kiba contou a Rias que Erika pedira desculpas. O clube ouviu sem interromper. Xenovia quis saber se tinham marcado outro treino. Kiba disse que não.
+
+**Xenovia:**
+
+— Então você não descobriu se ela é mais forte.
+
+**Kiba:**
+
+— Não era o assunto.
+
+Rias fechou o caderno vermelho.
+
+**Rias:**
+
+— E o que você descobriu?
+
+**Kiba:**
+
+— Que ela se importa com o que disse. Isso não explica as armas, mas importa.
+
+Akeno pousou a xícara no pires. Pela primeira vez, uma notícia sobre os transferidos não acrescentava nada à lista de suspeitas. Continuava vendo com nitidez as vinte espadas. Custava-lhe, porém, ver uma ameaça na menina que voltara ao dojô para pedir desculpas.
+
+**Rias:**
+
+— Vamos registrar as duas coisas separadas.
+
+Kiba assentiu. No caderno, Rias escreveu a observação do duelo numa linha e o pedido de desculpas em outra. Não havia seta ligando uma à outra. Ainda não.
+
+
+### O professor não queria campeões
+
+Na semana seguinte, o professor de educação física encontrou Kiba no corredor, ficha do clube de kendô em punho. Pela cara dele, já tinha respondido uma vez a mais à pergunta sobre a revanche.
+
+**Professor:**
+
+— Desde terça-feira todo mundo quer saber quem ganharia se vocês não tivessem parado.
+
+**Kiba:**
+
+— Não era uma competição, professor.
+
+**Professor:**
+
+— Eu sei. Só que é difícil convencer uma turma disso quando dois alunos parecem tão bons.
+
+Kiba pensou em Erika e no pedido de desculpas. O que mais lhe interessara naquele encontro não tinha sido a velocidade de um golpe, e sim a decisão dela de voltar para conversar.
+
+**Kiba:**
+
+— Podemos fazer uma demonstração diferente.
+
+**Professor:**
+
+— Como assim?
+
+**Kiba:**
+
+— Mostrar como alguém aprende. Com erros, correções e tempo. Sem tentar impressionar.
+
+O professor ficou olhando para ele, depois sorriu.
+
+**Professor:**
+
+— Isso seria uma aula de verdade.
+
+Kiba encontrou Erika perto do dojô. Ela ouviu a proposta e não perguntou quem seria o adversário. Perguntou apenas quantos iniciantes estariam presentes e de quanto espaço precisariam.
+
+**Erika:**
+
+— Você quer ensinar devagar.
+
+**Kiba:**
+
+— Quero que ninguém ache que precisa ser como nós para começar.
+
+**Erika:**
+
+— Eu consigo fazer isso. Mas talvez eu tenha de pedir desculpas ao professor por transformar a última aula num espetáculo.
+
+**Kiba:**
+
+— Ele prefere que você ajude a turma na próxima.
+
+O professor apareceu à porta e ouviu a última frase.
+
+**Professor:**
+
+— Prefiro mesmo. E vocês vão me prometer que nenhum iniciante sai achando que precisa saber tudo de uma vez.
+
+Os dois prometeram. Quando os primeiros alunos entraram, encontraram Kiba e Erika guardando o material danificado. Ninguém perguntou pela revanche. Para o professor, a aula já começava bem.
 
 <!-- fim do capítulo 10 -->
 
