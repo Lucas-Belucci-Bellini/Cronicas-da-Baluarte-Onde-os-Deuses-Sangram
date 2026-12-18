@@ -6,9 +6,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 
 - Base deste lote: `a9e85e3`, após os PRs #238 e #241.
 - Branch: `codex/issue-239-reescrita`.
-- Fase 1: há versões alteradas dos 30 capítulos. Nove capítulos (22–30) foram lidos integralmente, reescritos e comparados neste trabalho. A certificação de preservação dos capítulos herdados 1–21 continua pendente; portanto a fase NÃO está declarada concluída.
+- Fase 1 em andamento com 13/30 capítulos conferidos (1–4 e 22–30). As versões herdadas de 5–21 ainda exigem comparação integral.
 - Fase 2: 0/30 (31–60).
-- Acumulado 1–60: 9 capítulos reescritos e conferidos neste lote; 21 versões herdadas aguardando auditoria; 30 capítulos ainda não iniciados. Não declarar 60/60 ou mesmo fase 1 concluída sem essa conferência.
+- Acumulado de 13/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -17,10 +17,10 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 
 | Capítulo e título | Original | Atual | Status | Commit da versão |
 | --- | ---: | ---: | --- | --- |
-| Capítulo 1 — A travessia | 4420 | 4517 | Versão herdada; preservação a auditar | `fc7a714` |
-| Capítulo 2 — A lista | 3240 | 2787 | Versão herdada; preservação a auditar | `fc7a714` |
-| Capítulo 3 — A casa onde não cabe ninguém | 3040 | 2283 | Versão herdada; preservação a auditar | `fc7a714` |
-| Capítulo 4 — O pátio | 3017 | 1954 | Versão herdada; preservação a auditar | `ff2a2c8` |
+| Capítulo 1 — A travessia | 4420 | 4519 | Reescrito e conferido | `cd00c76` |
+| Capítulo 2 — A lista | 3240 | 3134 | Reescrito e conferido | `cd00c76` |
+| Capítulo 3 — A casa onde não cabe ninguém | 3040 | 2943 | Reescrito e conferido | `6601aea` |
+| Capítulo 4 — O pátio | 3017 | 2995 | Reescrito e conferido | `6601aea` |
 | Capítulo 5 — O lado de dentro | 2988 | 2200 | Versão herdada; preservação a auditar | `ff2a2c8` |
 | Capítulo 6 — O Ddraig não tem certeza | 2838 | 1691 | Versão herdada; preservação a auditar | `ff2a2c8` |
 | Capítulo 7 — Volta pra casa, garoto | 2305 | 1639 | Versão herdada; preservação a auditar | `7143cf3` |
@@ -48,6 +48,13 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 29 — Deixa pousar | 3228 | 1942 | Reescrito e comparado com original | `73aab88` |
 | Capítulo 30 — O atracador | 3479 | 1978 | Reescrito e comparado com original | `73aab88` |
 
+## Comparação editorial dos capítulos 1–4
+
+1. **A travessia** — Preservados o afastamento de Etistin, a estabilização da quilha, os 42 minutos de luzes, a camuflagem, a casa de 112 m², os portais e as equipes. Corrigidos o intervalo desde o pedido ao Slayer e a referência temporal da segunda ocorrência.
+2. **A lista** — Preservados os grupos, as luvas, as saídas e o vislumbre de Rias. Restauradas a mangueira aberta, a idade informada ao capitão e a aula completa com Arthur, a festa da escola, o colega e a professora orientando a aluna no intervalo.
+3. **A casa onde não cabe ninguém** — Preservados a suspeita sobre os 68 moradores, a foto, Ddraig e os dez dias na escola. Recuperadas as conversas sobre saudade e justiça e a pergunta sobre comunidade. Corrigidos o livro esquecido, a posição das luzes e o número de estudantes no banco.
+4. **O pátio** — Preservados os 74 trajetos, o cochilo, a contagem de Akeno e as observações de Issei. Recuperados o jantar, o pedido de desculpas, a biblioteca, a cadeira e o conselho de Koneko. A causa da oscilação volta a ser incerta.
+
 ## Comparação editorial dos capítulos 22–30
 
 Cada original foi lido integralmente antes da substituição. Os nove capítulos conservam todas as divisões de cena originais; isso foi verificado automaticamente como apoio, não como substituto da comparação narrativa. A comparação editorial manteve as ações, participantes, informações relevantes e desfechos descritos abaixo.
@@ -73,7 +80,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–21 e 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 5–21 e 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -82,4 +89,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Começar pela auditoria integral do capítulo 1 contra `dea9908`, avançar por 1–21 e registrar acontecimentos preservados ou restaurados em cada um. Os capítulos 22–30 já estão incorporados, comparados e commitados; não reaplicar seus rascunhos. Depois de verificar a fase 1, ler integralmente o capítulo 31 (somente seu início foi consultado) e prosseguir em lotes até 60. As fases 3–5 exigem leitura completa das respectivas instruções nos comentários da issue #239 antes da execução.
+Começar pela auditoria integral do capítulo 5 contra `dea9908`, avançar por 5–21 e registrar acontecimentos preservados ou restaurados em cada um. Os capítulos 22–30 já estão incorporados, comparados e commitados; não reaplicar seus rascunhos. Depois de verificar a fase 1, ler integralmente o capítulo 31 (somente seu início foi consultado) e prosseguir em lotes até 60. As fases 3–5 exigem leitura completa das respectivas instruções nos comentários da issue #239 antes da execução.

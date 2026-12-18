@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 11249158,
-      "linhas": 205930,
-      "sha256": "a853892db5e001376ac5827f656e5cc48e4b078fc75a05bc52125a87c6ce3bf0",
+      "bytes": 11261570,
+      "linhas": 206376,
+      "sha256": "533fd0e36b777aa3e239fc633c380ad2a463e9ab8c35e8778bc8de9a3e8b2160",
       "partes": [
         {
           "ordem": 0,
@@ -266,16 +266,16 @@
           "titulo": "O Outro Lado",
           "tipo": "texto",
           "linha_inicial": 148052,
-          "linhas": 55938,
-          "bytes": 2658180,
-          "sha256": "aa1fbe886c7ca2ffa42794ce4535de1b739b507248d03aa88a1ce2e32de003c6"
+          "linhas": 56384,
+          "bytes": 2670592,
+          "sha256": "1b6756ee33a01cc4874670ef33c62925b498ff16cb7a4602549bc14bc44f8df5"
         },
         {
           "ordem": 26,
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
           "tipo": "texto",
-          "linha_inicial": 203990,
+          "linha_inicial": 204436,
           "linhas": 1941,
           "bytes": 154486,
           "sha256": "51c4d8ea65fd1c2876e3fa337d4b3c11834638618922f11a0a17c75cf4c0f991"
