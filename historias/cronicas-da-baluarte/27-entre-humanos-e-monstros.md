@@ -1647,3 +1647,154 @@ Nenhuma das duas recebeu resposta naquela noite.
 O Slayer encontrou o registro entre os documentos do turno. Não acrescentou uma ordem de investigação. Acrescentou apenas uma observação: qualquer descoberta futura precisaria considerar as pessoas afetadas por ela.
 
 Em Tóquio, as luzes do Anteiku continuaram acesas até o fechamento. Touka terminou as tarefas, recolheu a bolsa e saiu para casa. A cidade permanecia a mesma, embora as palavras usadas para descrevê-la parecessem cada vez mais pesadas.
+
+
+## Capítulo 11 — O mundo além das páginas
+
+Hide colocou uma folha sobre a mesa da biblioteca universitária. No alto, havia uma lista de tarefas. Quase todas estavam riscadas.
+
+**Hide:**
+
+— Finalmente. Só falta descobrir se a conclusão faz sentido.
+
+Kaneki releu o último parágrafo. O trabalho discutia como diferentes narradores podiam interpretar o mesmo acontecimento. Hide havia escolhido um exemplo cotidiano; Kaneki, um exemplo literário. Juntos, precisavam demonstrar por que as duas interpretações não eram necessariamente incompatíveis.
+
+**Kaneki:**
+
+— Acho que estamos tentando decidir qual dos dois está certo, quando a pergunta é por que eles enxergam coisas diferentes.
+
+Hide puxou a cadeira.
+
+**Hide:**
+
+— Isso é muito melhor do que a minha conclusão.
+
+Eles trabalharam até que a bibliotecária anunciasse o encerramento do turno. Do lado de fora, Hide propôs uma comemoração pelo fim do trabalho. Kaneki sugeriu o Anteiku.
+
+### A encomenda de Milo
+
+Na Infinity, Milo procurava um livro que pudesse recomendar aos visitantes da biblioteca. Havia obras de vários mundos nas estantes, mas poucas tinham relação com a cidade que agora ocupava as conversas da tripulação.
+
+Wade encontrou o garoto comparando duas capas.
+
+**Wade:**
+
+— Se você estiver escolhendo um presente para mim, aceito qualquer coisa que tenha figuras.
+
+**Milo:**
+
+— Você disse que aquele café era bom. Será que eles deixam as pessoas lerem lá?
+
+**Wade:**
+
+— Desde que não confundam o livro com o cardápio, provavelmente.
+
+Milo decidiu pedir a Leila que procurasse uma livraria local quando tivesse tempo. Não queria uma coleção inteira, apenas conhecer alguma história que as crianças daquela cidade também pudessem ler.
+
+Leila recebeu o pedido enquanto organizava as despesas do imóvel. Acrescentou a livraria à lista de assuntos pessoais que pretendia resolver no fim de semana.
+
+### O cliente que voltava
+
+Wade entrou no Anteiku naquela tarde e encontrou Touka atrás do balcão.
+
+**Touka:**
+
+— O mesmo pedido?
+
+**Wade:**
+
+— Já tenho um pedido habitual? Estou evoluindo socialmente.
+
+Ela anotou o café sem responder à brincadeira. Wade escolheu uma mesa e ficou lendo um folheto sobre uma exposição cultural. Quando Yoshimura passou por perto, perguntou se havia uma livraria nas redondezas.
+
+O gerente indicou uma que conhecia. Wade agradeceu.
+
+Pouco depois, Hide e Kaneki chegaram. Encontraram uma mesa livre e começaram a discutir o trabalho que haviam acabado de entregar. Kaneki trazia um romance na bolsa, mas Hide insistiu que ele deixasse a leitura para depois do café.
+
+Touka levou os pedidos. Conhecia aqueles dois o suficiente para perceber que Hide estava comemorando por ambos.
+
+Do outro lado da sala, Wade terminou sua bebida, pagou e saiu. Nenhum dos estudantes prestou atenção especial nele.
+
+### Uma história emprestada
+
+Ao retornar, Wade entregou a Milo um pequeno catálogo da livraria. O garoto escolheu três títulos para pesquisar, perguntando se seria possível adquirir versões em japonês e traduções.
+
+Nascimento passou pela biblioteca durante a conversa. Ao perceber que Milo pretendia montar uma pequena seleção de literatura local, sugeriu que ele conversasse com os bibliotecários da nave.
+
+A proposta ganhou um espaço próprio na programação cultural. Não era necessário que cada iniciativa da Infinity tivesse relação com uma missão.
+
+Naquela noite, Kaneki retomou seu romance. Milo abriu o catálogo novamente. Em lugares que nenhum dos dois sabia estarem tão próximos, ambos encontraram na leitura uma maneira de conhecer mundos diferentes do seu.
+
+## Capítulo 12 — Antes que a cidade mudasse
+
+Mori entregou a Leila o comprovante do reparo da janela. O serviço estava concluído, e pela primeira vez desde a chegada da equipe o cômodo podia ser usado durante uma tarde de chuva sem que ninguém precisasse afastar os móveis.
+
+Leila assinou o recebimento e agradeceu ao profissional. Mori permaneceu perto da porta.
+
+**Mori:**
+
+— Vocês pretendem ficar muito tempo?
+
+**Leila:**
+
+— Ainda não temos uma data para sair.
+
+**Mori:**
+
+— Então seria bom conhecerem o pessoal da rua.
+
+A sugestão não fazia parte de nenhum relatório. Mesmo assim, Leila a considerou importante.
+
+### Uma cidade que não era um relatório
+
+Na Infinity, Mara apresentou ao Slayer as despesas da semana. Entre elas estavam reparos, materiais de escritório e livros.
+
+**Mara:**
+
+— A instalação está funcionando dentro dos limites autorizados. O restante ainda depende de avaliação.
+
+O Slayer conferiu as solicitações pendentes. Perguntou se havia reclamações de moradores ou funcionários. Mara mencionou o problema da janela e explicou que já estava resolvido.
+
+Jin-Woo observou a lista de livros adquiridos.
+
+**Jin-Woo:**
+
+— Milo conseguiu o que queria?
+
+**Mara:**
+
+— Parte. Alguns títulos ainda precisam de tradução.
+
+O Slayer autorizou a continuidade da iniciativa cultural. Depois, voltou aos registros das notícias locais. Os documentos não ofereciam uma explicação conclusiva sobre os ghouls.
+
+**Slayer:**
+
+— Continuem distinguindo o que sabemos daquilo que apenas ouvimos.
+
+Shockwave registrou a orientação. Nenhum resultado científico havia sido produzido até aquele momento.
+
+### O próximo encontro
+
+Kaneki passou parte da tarde no Anteiku. Hide havia saído mais cedo para resolver compromissos pessoais, deixando o amigo com seu livro.
+
+Rize estava entre os clientes. Kaneki reconheceu o título que ela carregava e percebeu que os dois compartilhavam um interesse literário. A possibilidade de conversar sobre uma obra que conhecia bem o deixou menos preocupado com o próprio nervosismo.
+
+Touka recolheu os pedidos das mesas próximas. Yoshimura continuou atendendo os clientes habituais.
+
+A conversa entre Kaneki e Rize começou pelos livros. Para Kaneki, aquele encontro representava uma oportunidade de conhecer alguém com quem pudesse discutir histórias sem precisar explicar por que elas eram importantes para ele.
+
+Quando Hide recebeu uma mensagem do amigo contando sobre a conversa, respondeu desejando que tudo corresse bem e lembrando Kaneki de não esquecer os compromissos da universidade.
+
+### A última noite comum
+
+Milo organizou os primeiros livros da nova seleção cultural. Wade apareceu para conferir se havia algum título com ilustrações. Iara e Bento terminaram seus turnos. Leila fechou a documentação do imóvel.
+
+No Anteiku, Touka guardou o avental e separou os materiais da escola para o dia seguinte.
+
+Kaneki voltou para casa pensando no encontro que havia combinado com Rize. Colocou o livro sobre a mesa, conferiu os horários da universidade e deixou a bolsa preparada.
+
+Acima de Tóquio, a Infinity permanecia distante da rotina dos estudantes. Nenhum integrante da Baluarte conhecia a importância daquele encontro.
+
+Para Kaneki, o dia seguinte ainda era apenas uma promessa de novas conversas.
+
+A cidade não lhe ofereceu aviso algum.
