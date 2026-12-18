@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11417465,
-      "linhas": 211555,
-      "sha256": "bf9f1d76a06e9ea8488ed67dab61c1bc622d7a118dc81e86ad2572d84943d318",
+      "bytes": 11426263,
+      "linhas": 211816,
+      "sha256": "24b524c1b39d8e4f6225cab1cb278a8603cb6ee5da943d62c90c645aea9fdaa6",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -8751,10 +8751,10 @@
         {
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
-          "bytes": 124365,
-          "linhas": 1201,
+          "bytes": 133163,
+          "linhas": 1462,
           "linha_inicial": 210355,
-          "sha256": "9e611ebdc21c7217cd6076ed7f02e9a385f96bb786f5ecf91aba988b15dcd328",
+          "sha256": "5b9818a8bb04784ee9518bf6ee29f29f7ce5775ab5ef46e75e3472a5f42b4e7a",
           "extra": false,
           "capitulos": [
             {
@@ -8791,6 +8791,18 @@
               "t": "Capítulo 6 — O turno que mantém a nave no céu",
               "n": "6",
               "p": 3343,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — O preço de uma aparência",
+              "n": "7",
+              "p": 811,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — Uma xícara para um desconhecido",
+              "n": "8",
+              "p": 541,
               "x": false
             }
           ]
@@ -10107,14 +10119,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-18T01:53:28.483Z",
+    "quando": "2026-12-18T03:43:21.757Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11417465,
-        "sha256": "bf9f1d76a06e9ea8488ed67dab61c1bc622d7a118dc81e86ad2572d84943d318",
+        "bytes": 11426263,
+        "sha256": "24b524c1b39d8e4f6225cab1cb278a8603cb6ee5da943d62c90c645aea9fdaa6",
         "partes": 27
       },
       {
