@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 11629020,
-      "linhas": 211555,
-      "sha256": "a6c01ba95036e3030f492eb97486a8988d2fbfe7867cff2d6e59fa0d873808fb",
+      "bytes": 11373493,
+      "linhas": 210655,
+      "sha256": "e65cb47946c169eb6db881c2f1ffd2b06c193d24bbbae7036d1c6bdacd2720ae",
       "partes": [
         {
           "ordem": 0,
@@ -17,8 +17,8 @@
           "tipo": "texto",
           "linha_inicial": 1,
           "linhas": 1486,
-          "bytes": 117047,
-          "sha256": "843713271de4d524adf801a23d237ae93b9cbc2143338f05df4815dfcd5de24d"
+          "bytes": 115561,
+          "sha256": "f47f8ea2470d3edef824563566a3ef5adde289214696d8236267f110e86ec469"
         },
         {
           "ordem": 1,
@@ -27,8 +27,8 @@
           "tipo": "texto",
           "linha_inicial": 1487,
           "linhas": 833,
-          "bytes": 66878,
-          "sha256": "eb7305b35eb90abea0eef74b4f27678a1d5fbb8bfe187fa6be4776d9fd1b4dd4"
+          "bytes": 66045,
+          "sha256": "063108399e53fed6984f551f8c3c3ab32d6ae63f5c01ad7520d1f91d2fcbcf05"
         },
         {
           "ordem": 2,
@@ -37,8 +37,8 @@
           "tipo": "texto",
           "linha_inicial": 2320,
           "linhas": 2562,
-          "bytes": 195193,
-          "sha256": "fddad6217ff2a8ca4a22a04622f05bdddcb4d72cfe604793c6618c7418a32eca"
+          "bytes": 192631,
+          "sha256": "7efe976ad4db31aa0f980c3de855c05fb6cd018fb8954efd63e555eff94deedc"
         },
         {
           "ordem": 3,
@@ -47,8 +47,8 @@
           "tipo": "texto",
           "linha_inicial": 4882,
           "linhas": 984,
-          "bytes": 84417,
-          "sha256": "9c109c2c198afd3646be489bead04305126ba5bb913ff18b3d0e880b4d6237fc"
+          "bytes": 83433,
+          "sha256": "d54111a317a1e4defc9b2901e854bb337f110bea341fe62061b169e3a31f3161"
         },
         {
           "ordem": 4,
@@ -57,8 +57,8 @@
           "tipo": "texto",
           "linha_inicial": 5866,
           "linhas": 2502,
-          "bytes": 210853,
-          "sha256": "01891d6781cd1305d4feeccdc2a4b2b8903b33869aee6cb52fdbd535596a82c0"
+          "bytes": 208351,
+          "sha256": "ebf78a0633b4a92df6eecc8a392bf9ec7f5e4caf528739917a6d22b85276e455"
         },
         {
           "ordem": 5,
@@ -67,8 +67,8 @@
           "tipo": "texto",
           "linha_inicial": 8368,
           "linhas": 1561,
-          "bytes": 136566,
-          "sha256": "648f2c1301601efe42706dd1456af45c01e31fc923e7a1e0d678d91122521ae2"
+          "bytes": 135005,
+          "sha256": "3b8c0295bf80e0e653bea0a14e5ee9e73dcaf5be03eeed97688ffef8c1630376"
         },
         {
           "ordem": 6,
@@ -77,8 +77,8 @@
           "tipo": "texto",
           "linha_inicial": 9929,
           "linhas": 928,
-          "bytes": 100793,
-          "sha256": "34a486bf8307e94f782f5eb5620b4f0eb73a957491ebf5d568f977ebf3fcd25e"
+          "bytes": 99865,
+          "sha256": "5a3fda7782714ac0d4fa819fe6afe57c9f7aeec1210e60124cc53ac1b9177435"
         },
         {
           "ordem": 7,
@@ -87,8 +87,8 @@
           "tipo": "texto",
           "linha_inicial": 10857,
           "linhas": 768,
-          "bytes": 67897,
-          "sha256": "ccd5449d7fc6882c0d5bf7aae853f5621ea7dfe415f7f2976bca8a5f97b97764"
+          "bytes": 67129,
+          "sha256": "e26d1546f9672a2ff25c8b92ae0ecfcaab79eb4e1340735c436c1f04666abbf3"
         },
         {
           "ordem": 8,
@@ -97,8 +97,8 @@
           "tipo": "texto",
           "linha_inicial": 11625,
           "linhas": 804,
-          "bytes": 102677,
-          "sha256": "5d3e4bfcde5ff90ddc2589e7fa4a0a8496e2d3628088632a8f72dcc215ae581a"
+          "bytes": 101873,
+          "sha256": "add77523ba3fe88d05c9e1d5846ef3fda8bf86706f3f8957b0088a4e0e3a86bf"
         },
         {
           "ordem": 9,
@@ -107,8 +107,8 @@
           "tipo": "texto",
           "linha_inicial": 12429,
           "linhas": 1441,
-          "bytes": 171168,
-          "sha256": "bef5b5ba7447ffd1e7634a7a933afc390c376665ef6c4d1269428ba0cb83812a"
+          "bytes": 169727,
+          "sha256": "7c477d89184863fc55cf8fb0588ffd600ec7cec7d33b10d789e459d89ac5a350"
         },
         {
           "ordem": 10,
@@ -117,8 +117,8 @@
           "tipo": "texto",
           "linha_inicial": 13870,
           "linhas": 2085,
-          "bytes": 198521,
-          "sha256": "38cd569b594f81bb85d797cdea1f34db4bd0821c5b0547fcc477a6d585b79202"
+          "bytes": 196436,
+          "sha256": "2236d971459d23ca25c8703c7d1a21ab0777fe8b30ffa4353ffb3f804c0ccda4"
         },
         {
           "ordem": 11,
@@ -127,8 +127,8 @@
           "tipo": "texto",
           "linha_inicial": 15955,
           "linhas": 1672,
-          "bytes": 153868,
-          "sha256": "d12c08793450896bb4351631db3f20af54860835e6e99e9e51b044cbd3edf6aa"
+          "bytes": 152196,
+          "sha256": "edc30758102517e6fc94fb3a10c23d49f22e2720bc2438887c2b993b8299e526"
         },
         {
           "ordem": 12,
@@ -137,8 +137,8 @@
           "tipo": "texto",
           "linha_inicial": 17627,
           "linhas": 1616,
-          "bytes": 165181,
-          "sha256": "447b2cb5b9771d3c895f1a8f46e374f7c0bcf62317a1c2a2e14543a903ab4587"
+          "bytes": 163565,
+          "sha256": "fac387ed556b8994af3c629d03e9a8d6d2bb419d5ed6754635e54eb24450c10f"
         },
         {
           "ordem": 13,
@@ -147,8 +147,8 @@
           "tipo": "texto",
           "linha_inicial": 19243,
           "linhas": 1813,
-          "bytes": 203398,
-          "sha256": "919764ceb1501c8f031b7c18d88bd6757f4f99b72df991ccf077f662d8cb5823"
+          "bytes": 201585,
+          "sha256": "4a5fcc1e776f7abd028416fee13ea324fa20d89d36747667f3be818be05f5d9d"
         },
         {
           "ordem": 14,
@@ -157,8 +157,8 @@
           "tipo": "texto",
           "linha_inicial": 21056,
           "linhas": 1364,
-          "bytes": 118288,
-          "sha256": "a5de6a94d2185c2d73c420ca55800cf749e636c9bd3d027c536679ef796170fd"
+          "bytes": 116924,
+          "sha256": "f36f71cfd94ccd40873f0bf3322633b9d9f02429f5bc18a04af3bd6666ec427e"
         },
         {
           "ordem": 15,
@@ -167,8 +167,8 @@
           "tipo": "texto",
           "linha_inicial": 22420,
           "linhas": 1418,
-          "bytes": 139638,
-          "sha256": "30a036683a0c136ad4553398e19f925db7cd08f902616c18d6223603730f4bf0"
+          "bytes": 138220,
+          "sha256": "dc09f5a3de4ad8e4f9d580021ab4151fa0df8cd0ddd61ece0043030199cd6345"
         },
         {
           "ordem": 16,
@@ -177,8 +177,8 @@
           "tipo": "texto",
           "linha_inicial": 23838,
           "linhas": 3659,
-          "bytes": 377354,
-          "sha256": "ef7fa814b433ebedf52e865c8ca49f344539e9923a18fbb4c492da40d268d66e"
+          "bytes": 373695,
+          "sha256": "54d2decfef811f6427b75c5ebe837251b6305763ed4735db6a6963a83d9f7987"
         },
         {
           "ordem": 17,
@@ -187,8 +187,8 @@
           "tipo": "texto",
           "linha_inicial": 27497,
           "linhas": 1886,
-          "bytes": 203367,
-          "sha256": "0a24cb1f7c440e0bbd6acd57a0d39e56c159ff292d0281f7c7ea9745f453ad2f"
+          "bytes": 201481,
+          "sha256": "8ccff1d2fe311309ab72a4378027932e8778782870b8532372fea54d0c47597a"
         },
         {
           "ordem": 18,
@@ -197,8 +197,8 @@
           "tipo": "texto",
           "linha_inicial": 29383,
           "linhas": 3018,
-          "bytes": 287340,
-          "sha256": "f73261ed582000dd5773dd735f72ba6576a02689298e849853f4d95eac63b3cf"
+          "bytes": 284322,
+          "sha256": "61b87fc4c74d67fd01f902e190c8d3a7e95db861f2d59cf6ace1aaefe1ccf080"
         },
         {
           "ordem": 19,
@@ -207,8 +207,8 @@
           "tipo": "texto",
           "linha_inicial": 32401,
           "linhas": 2045,
-          "bytes": 193042,
-          "sha256": "1ff90df135ed200b88d6ce2525883e7cce4d809ecb50027d7b35c915579a8c6c"
+          "bytes": 190997,
+          "sha256": "b9f856d50ab0620e438b657949c46d4e9f341254d38e0b090a18e253a7ff47f0"
         },
         {
           "ordem": 20,
@@ -217,8 +217,8 @@
           "tipo": "texto",
           "linha_inicial": 34446,
           "linhas": 1929,
-          "bytes": 179718,
-          "sha256": "22b698bf3e5bf46615b5e46c0e70706a1181783f5bf68b18306a035545082ab6"
+          "bytes": 177789,
+          "sha256": "bacbc50b8b51f4a732829d2a6fca85910c709b0826903e56bfdb1a51ae0eb89a"
         },
         {
           "ordem": 21,
@@ -227,8 +227,8 @@
           "tipo": "texto",
           "linha_inicial": 36375,
           "linhas": 1384,
-          "bytes": 129451,
-          "sha256": "27e5b6fb6f18f5be624b08a399058452f8740d36301777e54ef8ef91d2ca65a8"
+          "bytes": 128067,
+          "sha256": "2aaa32d0483d4ac77a9df1393a5c9535d3e0bb40e0b1cf8cb81a7e0733ce2790"
         },
         {
           "ordem": 22,
@@ -237,8 +237,8 @@
           "tipo": "texto",
           "linha_inicial": 37759,
           "linhas": 3168,
-          "bytes": 301756,
-          "sha256": "032807cc5557df8862f4278bdb9ed00160ca55323fa9c422ae61b88cdda6a3bf"
+          "bytes": 298588,
+          "sha256": "891fc2ef24fdaa00c1d06bdccd6b1714c84828fa29e1657025f7840dee842e7c"
         },
         {
           "ordem": 23,
@@ -247,8 +247,8 @@
           "tipo": "texto",
           "linha_inicial": 40927,
           "linhas": 10668,
-          "bytes": 1143605,
-          "sha256": "791a91c7aa05c8891677616aeb88b335f17ce88f3baf40c964d4f7b0bf85b0a1"
+          "bytes": 1132937,
+          "sha256": "4917858a35cbeed5aeee4cc8295d99756a90a852c294510f56e44bdfcbde4324"
         },
         {
           "ordem": 24,
@@ -257,8 +257,8 @@
           "tipo": "texto",
           "linha_inicial": 51595,
           "linhas": 96457,
-          "bytes": 3536527,
-          "sha256": "8960086e6d6d16d1a9b04f3da3ab3a41c4dc9bda9bca03711bc433fd72e00ee1"
+          "bytes": 3440070,
+          "sha256": "6483350e6a401eaf63e1e25a796ec8a90db4abf3786fa1ab07c39117448fc704"
         },
         {
           "ordem": 25,
@@ -266,19 +266,19 @@
           "titulo": "O Outro Lado",
           "tipo": "texto",
           "linha_inicial": 148052,
-          "linhas": 62303,
-          "bytes": 2918911,
-          "sha256": "6efcb926bacfedb27905dcdd02e46b07e97a479727c0de697f565331c5715f08"
+          "linhas": 60663,
+          "bytes": 2782515,
+          "sha256": "6ed8aef88a07a528655ddc957a85a77ec3de3abb240f1e31fc2a07c86e3fe1cc"
         },
         {
           "ordem": 26,
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
           "tipo": "texto",
-          "linha_inicial": 210355,
-          "linhas": 1201,
-          "bytes": 125566,
-          "sha256": "3fb270b4d61bad7c852d47b3f89d5fd863c36ddb40b9a3cd5bc8d271f3333a0c"
+          "linha_inicial": 208715,
+          "linhas": 1941,
+          "bytes": 154486,
+          "sha256": "51c4d8ea65fd1c2876e3fa337d4b3c11834638618922f11a0a17c75cf4c0f991"
         }
       ]
     },

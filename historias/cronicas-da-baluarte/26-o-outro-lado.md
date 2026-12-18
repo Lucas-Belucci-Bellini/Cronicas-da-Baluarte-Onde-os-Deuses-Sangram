@@ -6,7 +6,7 @@
 
 Às quatro horas da manhã, no alto da muralha do porto de Etistin, um sentinela de dezessete anos piscou.
 
-Fazia três semanas que ele subia ali todas as noites e olhava para a nave. A cidade inteira olhava. Era impossível ignorar aquele casco escuro ocupando o céu do lado do mar, com as luzinhas acesas nas janelas, como uma cidade suspensa que alguém tivesse esquecido de descer. As mães apontavam para os filhos; os pescadores calculavam a maré pela sombra dela na água.
+Fazia três semanas que ele subia ali todas as noites e olhava para a nave. A cidade inteira olhava. Era impossível ignorar aquele casco escuro ocupando o céu do lado do mar, com as luzinhas acesas nas janelas, como uma cidade suspensa que alguém tivesse esquecido de descer. As mães mostravam a nave aos filhos. Os pescadores calculavam a maré por ela.
 
 Quando o rapaz abriu os olhos, o céu sobre o mar estava vazio.
 
@@ -396,7 +396,7 @@ E, ao lado da TANGO, duas presenças que não tinham estado na despedida de Etis
 
 Kathyln Glayder vestia roupa de viagem e trazia os braços livres da caixa da coroa pela primeira vez em um mês. Ao seu lado, Curtis tentava sustentar a postura rígida que aprendera com a QUEBEC, sem muito sucesso porque os olhos não paravam de correr pelo hangar.
 
-Tinham subido a rampa às três e meia da manhã, vinte minutos antes da contagem final. Kathyln carregava uma única mochila; Curtis, duas. Ela deixara a coroa sob os cuidados de Priscilla com um bilhete para Virion e dissera a Price, ao pé da rampa, que meses atrás fizera um pedido ao Slayer e viera cobrar agora. Price olhara para os dois, acionara o comunicador e ouvira uma única palavra do Slayer — ninguém sabia qual.
+Tinham subido a rampa às três e meia da manhã, vinte minutos antes da contagem final. Kathyln carregava uma única mochila; Curtis, duas. Ela deixara a coroa sob os cuidados de Priscilla com um bilhete para Virion e dissera a Price, ao pé da rampa, que semanas antes fizera um pedido ao Slayer e viera cobrar agora. Price olhara para os dois, acionara o comunicador e ouvira uma única palavra do Slayer — ninguém sabia qual.
 
 E ali estavam.
 
@@ -538,7 +538,7 @@ Quatro Shadowkeepers saíram dele em silêncio.
 
 Eram altos, vestidos de armadura escura com filetes de ouro fosco, capas longas e elmos sem rosto cortados por uma única fenda nos olhos. Alinharam-se ao lado da ALFA e ficaram imóveis.
 
-O silêncio do hangar mudou de peso. Os quatro do refúgio haviam permanecido em Dicathen sem freio nem ordens; os quatro de faixa verde continuavam atrás da TANGO. Estes eram outros quatro.
+O silêncio do hangar mudou de peso. Os quatro do refúgio haviam permanecido em Dicathen sem freio, sem sinal, sem esperar ordens; os quatro de faixa verde continuavam atrás da TANGO. Estes eram outros quatro.
 
 **Slayer:**
 
@@ -580,7 +580,7 @@ Tessia endireitou os ombros.
 
 Não deu justificativa alguma; nunca dava.
 
-No canto, o Windsom quase deixou o vaso escapar pela segunda vez naquela noite. O Kezess sustentou o olhar no capacete do Slayer por um instante longo, depois atravessou o piso do hangar sem pressa e parou ao lado do Darvus — que deu meio passo para o lado por puro instinto. O Windsom seguiu logo atrás, abraçado à planta.
+No canto, o Windsom quase deixou o vaso escapar pela segunda vez desde a partida. O Kezess sustentou o olhar no capacete do Slayer por um instante longo, depois atravessou o piso do hangar sem pressa e parou ao lado do Darvus — que deu meio passo para o lado por puro instinto. O Windsom seguiu logo atrás, abraçado à planta.
 
 Tessia permaneceu imóvel por um segundo antes de olhar para Arthur na plataforma. Ele a fitava de volta, meio sem jeito, com a Sylvie no ombro.
 
@@ -732,7 +732,7 @@ O Soap virou o pescoço para o Price.
 
 **Soap:**
 
-— Eu passei dos trinta faz tempo.
+— Tenho trinta e poucos anos, capitão.
 
 **Price:**
 
@@ -808,7 +808,7 @@ O 47 permaneceu pétreo. Sam Fisher coçou a barba rala de três dias e resmungo
 
 — JULIETT: Tatsuya Shiba, Miyuki Shiba, Erika Chiba, Leonhard Saijou, Mikihiko Yoshida, Mizuki Shibata, Honoka Mitsui, Shizuku Kitayama, Mayumi Saegusa, Masaki Ichijou, Angelina Kudou Shields.
 
-A equipe inteira trocou olhares aliviados. Eram, de longe, os únicos ali que sabiam exatamente o que fazer com uma carteira escolar. Erika bateu uma palma animada; Tatsuya apenas assentiu.
+A equipe inteira trocou olhares aliviados. Eram, de longe, os que menos precisariam fingir que viviam numa sala de aula. Erika bateu uma palma animada; Tatsuya apenas assentiu.
 
 **Shockwave:**
 
@@ -822,7 +822,7 @@ O Anos sorriu como quem acabara de ganhar uma aposta fácil.
 
 **Sasha:**
 
-— Você não reprovou, Anos. O cristal de medição explodiu.
+— Você não reprovou, Anos. O instrumento quebrou.
 
 **Anos:**
 
@@ -886,7 +886,7 @@ Ele abriu uma das pretas. Dentro descansava uma luva sem dedos, preta e fosca, n
 
 **Shockwave:**
 
-— Data Glove. Uso contínuo. Controla a comunicação com a nave, o mapa, a posição de cada equipe e a camuflagem óptica.
+— Data Glove. Uso contínuo. Controla a comunicação com a nave, o mapa, a posição de cada integrante e a camuflagem óptica.
 
 Ele vestiu a peça na própria mão descomunal; o material contraiu-se e esticou-se até ajustar-se como segunda pele.
 
@@ -1002,11 +1002,11 @@ A rua tinha só nove casas de cada lado. Àquela hora, a senhora da esquina rega
 
 Contou vinte. Depois trinta. Trinta e cinco.
 
-Quando o quadragésimo estudante pisou na calçada, ela fechou a torneira com a mangueira pingando nos próprios pés, concluiu que o sol da manhã lhe pregava peças na vista e entrou depressa para tomar o remédio da pressão.
+Quando o quadragésimo estudante pisou na calçada, ela largou a mangueira aberta, com os pés encharcados, concluiu que o sol da manhã lhe pregava peças na vista e entrou depressa para tomar o remédio da pressão.
 
 No porão, o portal azul girava sem parar: do lado do hangar havia fila ordenada; do lado da rua, os alunos saíam pela porta da frente como se aquela residência modesta tivesse quatro quarteirões de fundo — o que, de certa forma, era verdade.
 
-Price foi o último a cruzar o batente. Puxou a porta, olhou para a mangueira abandonada na calçada da esquina e para a cortina da vizinha se fechando devagar.
+Price foi o último a cruzar o batente. Puxou a porta, olhou para a água correndo da mangueira até o bueiro e viu a porta da vizinha se fechar devagar.
 
 **Price (pela luva):**
 
@@ -1024,15 +1024,75 @@ Price foi o último a cruzar o batente. Puxou a porta, olhou para a mangueira ab
 
 — Terá amanhã.
 
-Para quem nunca sentara numa carteira comum — ou já esquecera havia décadas como era esse tipo de rotina —, as primeiras horas de aula trouxeram uma estranheza silenciosa. Na turma de Arthur, uma professora apresentou os novos alunos com naturalidade, sem pedir explicações sobre família ou origem, e um colega da fila ao lado pediu ajuda para achar a página do livro antes de comentar sobre uma atividade em dupla e um festival que se aproximava no calendário. Sem títulos, sem alarde, sem cobrança. Arthur ficou olhando para a folha aberta por um momento antes de responder que também não tinha ideias para o trabalho — e percebeu que, ali dentro, não saber todas as respostas não provocava crise nenhuma.
+### A carteira vazia
+
+A professora terminou de escrever o próprio nome no quadro e se virou. Alguns alunos ainda conversavam de costas para ela. Arthur viu a menina da primeira fila cutucar o vizinho com a ponta do lápis.
+
+**Professora:**
+
+— Antes de começar, queria pedir uma coisa a vocês. Pra quem chegou hoje, é tudo novo. E mesmo pra quem já estudava aqui vai mudar um bocado de coisa. Tenham paciência uns com os outros, tá bem?
+
+A menina ergueu a mão.
+
+**Aluna:**
+
+— Professora, os alunos novos vão ficar até o fim do ano?
+
+**Professora:**
+
+— Ainda não sei. Mas hoje eles estão aqui. E por hoje isso basta.
+
+Arthur esperou que ela continuasse. A professora pegou o livro.
+
+Fazia tanto tempo que ele tentava prever o que viria depois, o que teria de decidir e quem sofreria as consequências, que quase esquecera que um dia podia começar assim. Alguém fazia uma pergunta importante, a resposta ficava pra depois e a aula começava mesmo assim.
+
+Na carteira ao lado, um rapaz folheava o livro de trás pra frente. Arthur inclinou o seu para que ele visse o número da página.
+
+**Colega:**
+
+— Valeu.
+
+O rapaz baixou a cabeça e voltou a escrever. Arthur ainda ficou virado para ele uns instantes, à espera das perguntas de costume. Sobre a família, sobre os títulos, sobre alguma coisa que, por ser quem era, ele já devia saber.
+
+A primeira pergunta só veio quando a professora distribuiu as folhas da atividade em duplas. Àquela altura Arthur já sabia que o vizinho adorava desenhar, detestava matemática e andava preocupado com uma data marcada no calendário da sala. Ia ter uma festa na escola e ninguém na turma tinha decidido o que fazer.
+
+**Colega:**
+
+— E você, tem alguma ideia?
+
+Arthur olhou para a folha em branco entre os dois.
+
+**Arthur:**
+
+— Ainda não.
+
+**Colega:**
+
+— Então somos dois.
+
+Arthur sorriu. Pela primeira vez naquela manhã, sentiu-se à vontade com a própria ignorância.
+
+No intervalo, a professora ficou na sala empilhando os livros que tinham sobrado. Ao lado da pilha esperavam os cadernos por conferir e uma lista cheia de nomes que ela ainda precisava aprender. A semana mal começara e já havia muito mais dúvidas do que previra.
+
+Uma aluna voltou à porta.
+
+**Aluna:**
+
+— Professora, onde fica a biblioteca?
+
+Ela largou os livros e foi até o corredor mostrar o caminho.
+
+Ao sair, Arthur ainda ouviu a professora dando as indicações. Tentou imaginar quantas vezes, ao longo daquele dia, centenas de pessoas que sabiam de cor o caminho da biblioteca teriam de parar o que estavam fazendo por causa deles.
+
+Talvez fosse por aí que devesse começar a conhecer aquele mundo. Pelo que mudava na vida de quem já morava ali quando eles chegavam.
 
 ### A sacada
 
 A Academia Kuoh dividia-se em dois prédios: o novo, amplo e claro, onde funcionavam as salas de aula, e o antigo, escondido atrás das árvores no fundo do terreno, construído em madeira escura e cercado por boatos de assombração.
 
-No segundo andar do prédio velho, atrás de cortinas pesadas, sofás de couro e um círculo mágico oculto sob o assoalho, ficava o Clube de Pesquisa do Oculto.
+No segundo andar do prédio velho, atrás de cortinas pesadas, sofás de couro e um círculo mágico desenhado no chão, longe dos olhos de quem passava lá fora, ficava o Clube de Pesquisa do Oculto.
 
-Às sete e cinquenta e dois da manhã, Rias Gremory apoiava-se na sacada estreita do clube, segurando uma xícara de chá enquanto observava o portão principal lá embaixo. Tinha o hábito de fazer isso de vez em quando: gostava da agitação matinal dos alunos, daquela normalidade humana que aprendera a estimar sem saber exatamente quando começara.
+Pouco antes da primeira aula, às sete e cinquenta e dois, Rias Gremory apoiava-se na sacada estreita do clube, segurando uma xícara de chá enquanto observava o portão principal lá embaixo. Tinha o hábito de fazer isso de vez em quando: gostava da agitação matinal dos alunos, daquela normalidade humana que aprendera a estimar sem saber exatamente quando começara.
 
 O portão estava movimentado como de costume.
 
@@ -1168,13 +1228,13 @@ A casa dos Hyoudou ficava a vinte minutos a pé da escola pelo trajeto habitual.
 
 — Eu sei onde fica a sua casa, Issei. Eu moro lá.
 
-O Issei coçou a nuca e acompanhou o passo. Depois de meses dividindo o mesmo teto, já sabia que quando Rias cortava o assunto desse jeito era porque tomara uma decisão que não pretendia explicar no meio da calçada. Ao lado dele, Asia segurava as alças da mochila com as duas mãos, olhando cada fachada nova com a curiosidade de quem ainda achava qualquer rua comum um passeio bonito.
+Issei coçou a nuca e acompanhou o passo. Depois de meses dividindo o mesmo teto, já sabia que quando Rias cortava o assunto desse jeito era porque tomara uma decisão que não pretendia explicar no meio da calçada. Ao lado dele, Asia segurava as alças da mochila com as duas mãos, olhando cada fachada nova com a curiosidade de quem ainda achava qualquer rua comum um passeio bonito.
 
 Atravessaram uma avenida, dobraram duas esquinas e entraram numa travessa estreita de casas geminadas quase idênticas — um poste de luz na ponta, uma bicicleta apoiada contra o muro baixo.
 
 Rias desacelerou.
 
-Do lado esquerdo, uma casa de dois andares exibia paredes claras, telhado escuro, portão baixo e um quadrado de grama aparada. Havia uma cortina branca no vidro de cima e, encostada à lateral, uma garagem que não constava em nenhum mapa antigo do bairro.
+Do lado esquerdo, uma casa de dois andares exibia paredes claras, telhado escuro, portão baixo e um quadrado de grama aparada. Havia uma cortina branca no vidro de cima e, encostada à lateral, uma garagem que Issei juraria que ontem não estava ali. O que era curioso, já que nunca tinha passado naquela rua.
 
 Quando se aproximavam da calçada, a porta da frente se abriu.
 
@@ -1294,7 +1354,7 @@ Issei não teve resposta pronta. Rias soltou o ar, descruzou os braços e afundo
 
 — Hum.
 
-Ela não parecia nem um pouco convencida, mas o cansaço nos ombros denunciava o acúmulo das últimas semanas — a cúpula das facções, Azazel assumindo cargo de professor na escola, a partida de Vali. Issei comeu o último biscoito, desejou boa noite e subiu para dormir, supondo que uma boa noite de sono resolveria o resto.
+Ela não parecia nem um pouco convencida, mas o cansaço nos ombros denunciava o peso daquele fim de ano — a cúpula das facções, Azazel assumindo cargo de professor na escola, a partida de Vali. Issei comeu o último biscoito, desejou boa noite e subiu para dormir, supondo que uma boa noite de sono resolveria o resto.
 
 Rias continuou sentada na sala vazia até a mãe de Issei chamá-la para o jantar.
 
@@ -1346,13 +1406,13 @@ Não era sujeira de lente nem nuvem esticada pelo vento. Era uma mancha extensa 
 
 **Rias:**
 
-— Que a câmera velha dele deve ter quebrado de vez e que talvez esteja na hora de desistir.
+— Que vai levar a câmera pro conserto. E olha o que ele escreveu aqui no fim. Depois de onze anos, justamente agora que conseguiu fotografar alguma coisa, ele acha que está velho demais pra isso. Que talvez seja hora de parar.
 
 Issei encarou as bordas retas no meio das estrelas.
 
 **Issei:**
 
-— Bom... câmera velha quebra mesmo, né?
+— Bom... pode ser defeito da câmera mesmo, né?
 
 Rias não respondeu.
 
@@ -1362,7 +1422,7 @@ Piscou.
 
 E o céu sobre Kuoh — alto, muito acima dos telhados — falhou.
 
-Foi exatamente como no portão da escola. Por menos de um instante, o azul perfeito dobrou-se em torno de uma silhueta colosal, reta, maciça, do tamanho de um bairro ou de uma cidade inteira suspensa sobre as casas. Então o ar se fechou de novo, devolvendo apenas nuvens e céu limpo.
+Foi exatamente como no portão da escola. Por menos de um instante, o azul perfeito dobrou-se em torno de uma silhueta colossal, reta, maciça, do tamanho de um bairro ou de uma cidade inteira suspensa sobre as casas. Então o ar se fechou de novo, devolvendo apenas nuvens e céu limpo.
 
 Rias segurou o tecido da cortina com força.
 
@@ -1396,7 +1456,7 @@ Issei encostou ao lado dela, apertando os olhos contra a claridade da manhã. C�
 
 — Continua olhando. Sem desviar.
 
-Ele obedeceu. Piscou três vezes seguidas. Continuava vazio. Começava a achar que Akeno teria razão se dissesse que Rias precisava descansar — até que algo dentro do seu braço esquerdo se mexeu.
+Ele obedeceu. Piscou três vezes seguidas. Continuava vazio. De esguelha, viu os dedos de Rias ainda crispados na cortina. Já estava mais preocupado com ela do que com o céu quando alguma coisa se mexeu dentro do braço esquerdo dele.
 
 Não doeu. Era um peso conhecido, um calor denso subindo pela pele, como se uma criatura imensa adormecida ali dentro tivesse acabado de abrir um olho.
 
@@ -1416,7 +1476,7 @@ E Ddraig enxergou. Issei não via nada, mas o dragão via.
 
 **Ddraig:**
 
-*Interessante.*
+*Bom.*
 
 Outro silêncio breve antes de a voz grave ressoar de novo dentro da mente dele.
 
@@ -1430,15 +1490,135 @@ Os dez dias seguintes correram em aparente normalidade. Ao menos foi o que toda 
 
 Os sessenta e oito transferidos misturaram-se às turmas e viraram parte da paisagem escolar. As garotas do segundo ano descobriram em menos de uma semana que havia um rapaz de cabelos brancos e casaco azul chamado Vergil que nunca dirigia a palavra a ninguém — e decidiram que isso era o evento mais fascinante do trimestre. No primeiro ano, os meninos admiravam um tal de Leo, capaz de levantar sozinho uma mesa inteira do refeitório quando precisava trocar de lugar. O clube de kendô ganhou quatro inscritos numa única tarde. O clube de jardinagem recebeu uma aluna silenciosa de fios prateados, Misha, que cuidava dos canteiros como se conversasse com cada flor.
 
-No terceiro ano, um estudante de cabelos claros chamado Kezess ganhou fama por atravessar aulas inteiras de história em silêncio absoluto — e, na única vez em que abriu a boca, corrigir o professor sobre uma dinastia obscura que sequer constava no livro didático. O primo dele, Windsom, pediu permissão à professora de biologia para levar uma planta de casa e apareceu no dia seguinte com um vaso prateado que não deixava ninguém tocar.
+No terceiro ano, um estudante de cabelos claros chamado Kezess ganhou fama por atravessar aulas inteiras de história em silêncio absoluto — e, na única vez em que abriu a boca, corrigir o professor sobre uma dinastia da qual o próprio professor nunca ouvira falar. O primo dele, Windsom, pediu permissão à professora de biologia para levar uma planta de casa e apareceu no dia seguinte com um vaso que não deixava ninguém tocar.
 
 Na sala dos professores, o titular de matemática comentava espantado sobre um tal de Tatsuya, que terminava os cálculos antes de o enunciado acabar no quadro, enquanto o professor de educação física admitia não saber se dava bronca num certo John por recusar-se a tirar o chapéu de pescador ou se pedia que lhe ensinasse a fazer flexões com um braço só sem derrubá-lo.
 
-Entre a papelada do clube, das tarefas comuns e das conversas rápidas à mesa de jantar dos Hyoudou, Rias ainda tentou convencer a si mesma de que talvez fossem apenas jovens estrangeiros tentando lidar com a saudade de casa em silêncio. Mas a explicação durava pouco sempre que a memória voltava para o tamanho daquela casa na travessa estreita.
+### O que fica de fora
 
-Ninguém mais na escola parecia notar nada fora do lugar.
+Naquela semana, a mãe de Issei encontrou Rias na cozinha com as mãos em volta de uma xícara fria.
 
-Ninguém, exceto Rias. E logo ela não estaria mais sozinha nisso.
+**Mãe de Issei:**
+
+— Não gostou do chá?
+
+**Rias:**
+
+— Gostei, sim. Desculpe.
+
+**Mãe de Issei:**
+
+— Ora, não precisa pedir desculpa por causa de chá.
+
+Abriu a geladeira, espiou o que havia nas prateleiras e, ainda de costas, perguntou o que Rias gostaria de comer no jantar. Quando se virou, continuava à espera de uma resposta. Rias já tinha tomado decisões bem mais difíceis em menos tempo.
+
+**Rias:**
+
+— O que a senhora quiser fazer.
+
+**Mãe de Issei:**
+
+— Então amanhã você escolhe.
+
+Logo os pratos começaram a sair do armário. Rias acompanhou a conta em silêncio. A mãe de Issei sabia de cabeça quantos lugares pôr à mesa, inclusive o dela.
+
+Aos poucos, Rias ia conhecendo a história daquela casa. Já sabia por que certas coisas continuavam guardadas mesmo depois de perderem a serventia, sabia quais compras iam render discussão e conhecia de cor as fotografias que todo mundo esquecia de tirar da estante. Dava para descobrir um pouco de cada um dos Hyoudou só de andar pela sala.
+
+Da outra casa, só conseguia dizer quantas pessoas não cabiam lá dentro.
+
+**Rias:**
+
+— A senhora já teve vizinhos que vieram de muito longe?
+
+**Mãe de Issei:**
+
+— Já. Por quê?
+
+**Rias:**
+
+— Estava pensando nos alunos novos.
+
+**Mãe de Issei:**
+
+— Ah, os do intercâmbio. O Issei me contou. Devem estar com saudade de casa.
+
+Rias baixou os olhos para o chá. Tinha passado dias tentando descobrir de onde eles vinham e o que queriam em Kuoh. Em nenhuma das hipóteses que levantara lhe ocorrera que alguém pudesse estar sentindo falta da própria mesa de jantar.
+
+**Rias:**
+
+— E se eles não quiserem falar de onde vieram?
+
+**Mãe de Issei:**
+
+— Então não querem, ué. Tem coisa que demora até a gente conseguir contar.
+
+Mais tarde, na escola, Rias ainda pensava na facilidade com que a mãe de Issei aceitara aquela possibilidade. Encontrou Akeno às voltas com um pedido de um professor, duas atividades atrasadas e a lista de materiais do clube que precisavam de reposição.
+
+**Akeno:**
+
+— Você anda longe, Rias.
+
+Rias puxou uma cadeira.
+
+**Rias:**
+
+— Estou tentando entender uma coisa.
+
+**Akeno:**
+
+— Pode dividir comigo?
+
+**Rias:**
+
+— Ainda não sei como explicar.
+
+Akeno pousou a caneta.
+
+**Akeno:**
+
+— A explicação pode esperar. Me conta como você está se sentindo.
+
+Rias alisou a folha que tinha à frente. Como presidente, sempre achara que devia chegar a uma conversa dessas com uma resposta pronta. Era bem mais fácil apresentar uma conclusão do que olhar nos olhos de Akeno e admitir que não fazia ideia do que fazer.
+
+**Rias:**
+
+— Detesto não entender o que está acontecendo na minha própria escola.
+
+**Akeno:**
+
+— Isso eu já sabia.
+
+**Rias:**
+
+— E detesto pensar que talvez eu esteja sendo injusta com alguém.
+
+Akeno levou um momento para responder.
+
+**Akeno:**
+
+— Uma coisa não exclui a outra. Você pode ter motivo pra se preocupar e ainda assim estar enganada sobre eles.
+
+Rias assentiu, a contragosto. Puxou para si o pedido do professor e começou a redigir a resposta enquanto Akeno separava as atividades por data. Quando terminaram, percebeu que, por alguns minutos, sua maior preocupação tinha sido encontrar as palavras certas para uma carta do clube. O mistério podia esperar um pouco.
+
+Já de saída, Akeno se virou.
+
+**Akeno:**
+
+— Amanhã você vem tomar chá?
+
+**Rias:**
+
+— Venho.
+
+**Akeno:**
+
+— Então está combinado.
+
+Rias guardou os papéis. Ainda não tinha contado tudo à amiga. Quando contasse, ao menos se pouparia o trabalho de fingir certeza.
+
+Na manhã seguinte, entre os documentos do clube, encontrou uma atividade escolar esquecida. Leu duas vezes a pergunta sobre o significado de comunidade. Dias antes teria respondido sem hesitar. Agora lhe vinham à cabeça a professora, os vizinhos, a família que a acolhera e aqueles estudantes que mal conhecia. Quanto da história uns dos outros precisavam saber para dividir uma rua, uma sala de aula?
+
+Guardou a folha para devolver ao dono. A pergunta a acompanhou pelo resto da manhã.
 
 ### A luz
 
@@ -1446,13 +1626,13 @@ No décimo dia, perto das seis da tarde, Rias sentou-se no sofá de couro do clu
 
 Olhava pela janela dos fundos.
 
-Lá embaixo, o pátio dava para um banco comprido sob a copa de uma árvore. Quase todos os alunos já tinham ido embora, mas cinco ou seis transferidos conversavam ali embaixo. Ela já reconhecia alguns: Arthur, o ruivo; Tessia, a moça de cabelo claro; um rapaz corpulento chamado Darvus que ria alto; e um garoto mais novo, de fios escuros, um passo afastado do banco.
+Lá embaixo, o pátio dava para um banco comprido sob a copa de uma árvore. Quase todos os alunos já tinham ido embora, mas seis ou sete transferidos conversavam ali embaixo. Ela já reconhecia alguns: Arthur, o ruivo; Tessia, a moça de cabelo claro; um rapaz corpulento chamado Darvus que ria alto; e um garoto mais novo, de fios escuros, um passo afastado do banco.
 
 O sol já baixara além dos telhados, mergulhando a sombra da árvore no cinza do crepúsculo.
 
 E os antebraços deles brilhavam.
 
-Era uma luz fraca, azulada, na face esquerda de cada braço, oscilando conforme gesticulavam. Quando o grandalhão bateu duas vezes no próprio antebraço, o brilho piscou e mudou de desenho antes de estabilizar.
+Era uma luz fraca, azulada, no antebraço esquerdo de cada um, como a tela de um celular vista de longe, oscilando conforme gesticulavam. Quando o grandalhão bateu duas vezes no próprio antebraço, o brilho piscou.
 
 A porta do clube rangeu. Akeno entrou trazendo a bandeja de chá de sempre.
 
@@ -1478,7 +1658,7 @@ Akeno pousou a bandeja na mesa de centro e parou atrás do sofá, acompanhando o
 
 — Dos transferidos, ali embaixo da árvore. Está vendo? No antebraço esquerdo de todos eles.
 
-Akeno semicerrrou os olhos contra o vidro escurecido pela tarde.
+Akeno semicerrou os olhos contra o vidro escurecido pela tarde.
 
 **Akeno:**
 
@@ -1494,7 +1674,7 @@ Akeno semicerrrou os olhos contra o vidro escurecido pela tarde.
 
 **Rias:**
 
-— Eles não usam isso dentro da sala. Perguntei hoje para a Kiryuu, que divide turma com três deles; ela jurou que nunca viu relógio nenhum.
+— Eles não usam isso dentro da sala. Perguntei hoje para a Kiryuu, que divide turma com três deles. Ela jurou que nunca viu relógio nenhum.
 
 Akeno calou-se.
 
@@ -1502,17 +1682,23 @@ Rias abaixou os papéis no colo e baixou a voz, como quem confessa algo de que d
 
 **Rias:**
 
-— Cinco noites atrás eu precisei voltar tarde ao prédio porque tinha esquecido um caderno. Já passava das onze. Quando cortei caminho pela rua de trás do mercadinho, vi um grupo deles saindo perto daquele bar pequeno da esquina.
+— Cinco noites atrás eu precisei voltar tarde ao prédio porque tinha esquecido um livro. Eram umas onze. Quando cortei caminho pela rua de trás do mercadinho, vi um grupo deles saindo pra beber naquele barzinho da esquina.
 
 **Akeno:**
 
-— Alunos do colégio saindo de um bar às onze da noite?
+— Alunos do colégio, bebendo?
 
 **Rias:**
 
 — Foi o que eu pensei na hora. Cheguei a dar um passo para ir lá dar uma bronca como presidente do clube. Mas parei na calçada oposta, olhei bem... e pisquei.
 
 Ela respirou fundo.
+
+**Akeno:**
+
+— E então?
+
+Rias tornou a olhar para as luzes sob a árvore.
 
 **Rias:**
 
@@ -1522,7 +1708,7 @@ Lá fora, o grupo sob a árvore se levantou e seguiu em direção ao portão dos
 
 **Rias:**
 
-— Então pisquei de novo, e havia apenas adolescentes de uniforme escolar, um deles comprando chiclete na máquina da calçada.
+— Então pisquei de novo, e havia alunos de uniforme e mochila, um deles comprando chiclete na máquina da calçada.
 
 Akeno continuou imóvel atrás do sofá, encarando o pátio agora vazio.
 
@@ -1596,13 +1782,227 @@ Ela entrou, sentou-se no chão ao lado dele e recolheu o caderno com cuidado, co
 
 Issei não sabia o que dizer para consertar uma conta impossível. Então fez a única coisa que sabia na hora: ficou calado ali ao lado dela, dividindo o peso antes de descerem para a mesa.
 
-No dia seguinte, antes da aula de literatura, Kiba o alcançou no corredor carregando uma pilha de livros para devolver à biblioteca e pegou metade do peso quando Issei ofereceu ajuda. Caminharam em silêncio por alguns passos até Issei perguntar se parecia distraído demais ultimamente. Kiba ajeitou os livros no braço e respondeu sem rodeios que Issei sempre percebia quando alguém perto dele estava sobrecarregado — só ainda não sabia muito bem o que fazer depois de perceber.
+### Depois do jantar
 
-— Se precisar de um par de olhos a mais no clube, você avisa — disse Kiba antes de entrar na biblioteca. — É para isso que a gente está lá.
+À mesa, a mãe de Issei quis saber como tinha sido o dia na escola. O pai ainda resmungava por causa de uma notícia que ouvira no rádio. Asia ofereceu mais arroz.
+
+Quando Issei se decidiu a responder, a tigela de arroz já tinha dado a volta na mesa.
+
+**Asia:**
+
+— Aconteceu alguma coisa?
+
+**Issei:**
+
+— Estou pensando.
+
+**Asia:**
+
+— Em quê?
+
+Ele olhou para Rias. Ela estava ocupada servindo a própria comida. Não parecia querer conversar sobre o caderno diante de todos, e ele não queria decidir por ela.
+
+**Issei:**
+
+— Na escola.
+
+A mãe dele abriu um sorriso.
+
+**Mãe de Issei:**
+
+— Finalmente.
+
+O pai concordou com tanta solenidade que a Asia acabou rindo. Issei protestou, mas também riu. Por alguns instantes, o assunto desapareceu.
+
+Depois do jantar, ele ajudou a recolher os pratos. Asia ficou ao lado dele, secando os copos.
+
+**Asia:**
+
+— Você pode me contar se estiver preocupado.
+
+**Issei:**
+
+— Eu sei.
+
+Ele colocou um prato no escorredor.
+
+**Issei:**
+
+— Sabe quando você vê que alguém precisa de ajuda, mas não faz ideia do que fazer?
+
+Asia pensou antes de responder.
+
+**Asia:**
+
+— Muitas vezes.
+
+**Issei:**
+
+— E o que você faz?
+
+**Asia:**
+
+— Pergunto. Às vezes a pessoa só quer companhia. Às vezes quer ficar sozinha. Não dá para saber sempre.
+
+Issei passou o dedo pela espuma na borda da pia. Desde que descera para jantar, tentava descobrir por onde os vinte e oito que faltavam poderiam ter entrado na casa. E nem sequer tinha perguntado a Rias se ela queria que ele fizesse as contas também.
+
+Quando voltou para a sala, Rias estava lendo. Ele sentou na outra ponta do sofá.
+
+**Issei:**
+
+— Buchou.
+
+**Rias:**
+
+— Sim?
+
+**Issei:**
+
+— Desculpa por ter lido mais do que devia.
+
+Ela fechou o livro.
+
+**Rias:**
+
+— Eu também devia ter conversado com você antes.
+
+**Issei:**
+
+— Não precisa me contar tudo. Só queria que soubesse que pode contar comigo.
+
+Rias demorou a responder.
+
+**Rias:**
+
+— Obrigada, Issei.
+
+Ele assentiu. Não tentou transformar a conversa em outra coisa. Ficou ali até ela voltar ao livro, ouvindo o som da televisão e dos pratos na cozinha.
+
+### Uma manhã comum
+
+Na manhã seguinte, Issei encontrou Kiba perto da sala de aula. O colega carregava alguns livros que uma professora tinha pedido para devolver à biblioteca.
+
+**Issei:**
+
+— Quer ajuda?
+
+Kiba prontamente lhe passou metade da pilha.
+
+**Kiba:**
+
+— Obrigado.
+
+Caminharam juntos. No corredor, dois estudantes discutiam sobre uma prova, uma menina procurava uma amiga e um professor tentava convencer a turma a entregar uma atividade no prazo.
+
+**Issei:**
+
+— Kiba, você acha que eu presto atenção nas coisas?
+
+**Kiba:**
+
+— Depende das coisas.
+
+**Issei:**
+
+— Estou falando sério.
+
+Kiba ajustou os livros nos braços.
+
+**Kiba:**
+
+— Acho que você percebe quando alguém está triste. Nem sempre sabe o que fazer depois, mas percebe.
+
+Issei não esperava aquela resposta.
+
+**Issei:**
+
+— E quando eu não percebo?
+
+**Kiba:**
+
+— Alguém pode avisar. É para isso que existem amigos.
+
+Na biblioteca, a funcionária agradeceu pelos livros e pediu que os dois esperassem enquanto conferia os títulos. Issei olhou para as estantes. Havia livros que nunca tinha aberto e assuntos que nunca tinha tentado entender.
+
+**Issei:**
+
+— Às vezes eu acho que todo mundo sabe alguma coisa que eu não sei.
+
+**Kiba:**
+
+— Provavelmente sabe. E você também sabe coisas que nós não sabemos.
+
+**Issei:**
+
+— Tipo o quê?
+
+**Kiba:**
+
+— Como fazer a Asia rir quando ela está nervosa.
+
+Issei ficou sem resposta. Kiba não acrescentou nada. A funcionária devolveu a ficha assinada, e os dois saíram.
+
+Quando voltou à sala, Issei ainda pensava em Asia rindo à mesa na noite anterior. Aquilo ele sabia fazer. Talvez pudesse ajudar Rias sem ter de virar outra pessoa.
+
+### A mesa do clube
+
+Naquela tarde, Issei encontrou uma cadeira perto da mesa do clube servindo de apoio para uma pilha de livros. Guardou os volumes na estante e trouxe a cadeira para a roda.
+
+**Kiba:**
+
+— A gente está esperando mais alguém?
+
+**Issei:**
+
+— Não sei. Achei melhor deixar espaço.
+
+A resposta pareceu estranha até para Issei. Nos últimos dias, tinha ouvido falar tanto dos alunos novos que começara a imaginar como seria conversar com um deles sem ter nenhuma pergunta preparada.
+
+Koneko olhou para a cadeira.
+
+**Koneko:**
+
+— Você vai convidar alguém?
+
+**Issei:**
+
+— Não agora. Talvez um dia.
+
+Ela voltou ao livro que estava lendo.
+
+Issei sentou e abriu o próprio caderno. Havia exercícios incompletos, uma anotação sobre a próxima prova e um desenho que fizera durante uma aula particularmente longa. Virou a página e escreveu em cima, bem no meio da linha, *O que eu sei?*
+
+Ficou olhando para ela.
+
+Chegou a encostar a ponta do lápis no papel. Quase tudo o que lhe vinha à cabeça era uma tentativa de explicar as contas de Rias. Mais abaixo, escreveu *O que eu estou supondo?*
+
+As duas perguntas pareciam semelhantes. Não eram.
+
+Kiba viu a página quando passou para pegar um livro.
+
+**Kiba:**
+
+— Isso é para alguma matéria?
+
+**Issei:**
+
+— Mais ou menos.
+
+**Kiba:**
+
+— Parece um bom começo.
+
+Issei fechou o caderno. Pela primeira vez, não ficou com vergonha de deixar duas perguntas sem resposta.
+
+Quando Rias chegou, ele ofereceu a cadeira que havia separado. Ela agradeceu e colocou a bolsa no chão.
+
+A reunião podia começar.
+
+Issei ainda não sabia se algum dos estudantes novos aceitaria um convite para conhecer o clube. Mas a ideia de uma conversa comum, sem que ninguém precisasse provar coisa alguma, parecia cada vez menos estranha. Ele decidiu guardar aquela possibilidade para quando todos estivessem mais tranquilos.
 
 ### Maluca
 
-Naquela tarde, depois do último sinal, Rias despejou tudo para Akeno na sala do clube.
+No dia seguinte, depois da aula, Rias despejou tudo para Akeno na sala do clube.
 
 Contou do portão, da foto noturna, do céu dobrando por uma fração de segundo. Contou do caderno vermelho, das setenta e quatro voltas, da vigília solitária na esquina, das luzes azuis sob a árvore e da rua atrás do mercadinho. Falou tudo de um fôlego só, andando de um lado para o outro diante da lareira apagada com a xícara esfriando entre os dedos.
 
@@ -1642,7 +2042,7 @@ Rias congelou no meio do tapete.
 
 **Akeno:**
 
-— Eu sei que você viu alguma coisa. Só que está vendo no escuro, de madrugada, cansada e sem comer direito.
+— Eu sei que você viu alguma coisa. Mas repara em que horas isso acontece. À noite, de madrugada, com o sol baixo... E você caindo de sono.
 
 Levantou-se e tirou a xícara fria da mão da amiga.
 
@@ -1664,15 +2064,61 @@ Koneko interrompeu o doce por um instante e observou os dois sem mover um múscu
 
 Rias aproximou-se e deitou a cabeça na almofada sobre o colo de Issei. Em menos de dois minutos estava dormindo pesado.
 
-### O segundo
+### Antes de voltar à janela
 
-A sala mergulhou num silêncio manso. Akeno recolheu as xícaras frias para a bandeja, observando Rias respirar devagar.
+Enquanto Rias descansava, Kiba recolheu as xícaras. Koneko afastou o prato de doces para abrir espaço na mesa.
+
+**Kiba:**
+
+— Ela está cansada.
+
+**Akeno:**
+
+— Muito.
+
+Koneko olhou para o sofá.
 
 **Koneko:**
 
-— Ela está exausta. Mas isso não significa que esteja errada.
+— Isso não significa que esteja errada.
 
-Akeno parou com a xícara a meio caminho da bandeja, olhou para a pequena torre de cabelo branco e assentiu uma vez, sem discutir. Sem fazer barulho no assoalho, caminhou até a janela dos fundos — a mesma de onde Rias vira os antebraços acesos na véspera.
+Akeno parou com uma xícara na mão.
+
+**Akeno:**
+
+— Eu sei.
+
+**Koneko:**
+
+— Então diga isso quando ela acordar.
+
+Não havia acusação na voz de Koneko. Era uma observação simples, e talvez por isso Akeno tenha demorado a responder.
+
+Ela conhecia Rias havia tempo suficiente para saber que a amiga podia carregar preocupações demais. Também sabia que tentar protegê-la de todas as preocupações não era a mesma coisa que respeitar suas decisões.
+
+**Akeno:**
+
+— Eu vou dizer.
+
+Kiba colocou as xícaras na bandeja.
+
+**Kiba:**
+
+— Podemos conversar juntos depois. Não precisamos resolver tudo hoje.
+
+Akeno concordou. O clube tinha enfrentado situações que nenhuma escola comum saberia explicar. Mesmo assim, ali estavam três pessoas tentando decidir como cuidar de uma amiga sem diminuir a importância do que ela dizia.
+
+Akeno percebeu que tinha falado sobre o cansaço de Rias porque era uma explicação familiar. Era mais fácil aceitar uma causa conhecida do que admitir que talvez houvesse algo que ela própria não compreendia.
+
+Não queria cometer esse erro outra vez.
+
+Koneko voltou ao doce. Kiba abriu um livro. Por um momento, ninguém falou.
+
+Do lado de fora, o vento moveu as folhas da árvore do pátio.
+
+### O segundo
+
+Akeno ficou um tempo observando Rias dormir. Depois, pisando de leve para não fazer ranger o assoalho, foi até a janela dos fundos, a mesma de onde Rias vira as luzes nos braços dos transferidos.
 
 Não sabia bem o que buscava ao encostar no vidro. Talvez quisesse confirmar que o cansaço pregara uma peça na amiga; talvez temesse o contrário.
 
@@ -1688,13 +2134,13 @@ E piscou.
 
 O pátio inteiro mudou diante dela.
 
-Não foi um lampejo rápido de quatro centésimos como no portão. Durou um segundo inteiro — um segundo interminável em que algo lá no alto pareceu tropeçar ao tentar ler sua natureza dupla e deixou a cobertura óptica cair para ela.
+Rias falara de uma fração de segundo. Para Akeno, durou um segundo inteiro. Talvez fosse o esforço que fazia para enxergar, talvez a quantidade de gente reunida no pátio. Ou talvez, lá em cima, alguma coisa estivesse tentando se ajustar a ela pela primeira vez.
 
-Todas as camuflagens dos sessenta e oito oscilaram juntas.
+As camuflagens de todos os transferidos no pátio oscilaram juntas.
 
 E Akeno contou.
 
-Uma espada larga descansava nas costas do rapaz de casaco vermelho; outra pendia na cintura do irmão de casaco azul. Uma lâmina descomunal, larga feito uma porta de madeira, apoiava-se nas costas de um gigante em armadura escura que caminhava sozinho. Uma espada brilhava na mão da loira blindada; outra junto a uma jovem ruiva de rabo de cavalo; duas lâminas — uma negra, outra branca — nas mãos de um rapaz de cabelos ruivo-escuros; uma lâmina curva de madeira presa à cintura de outro jovem de cabelo branco. E mais. E mais.
+Uma espada larga descansava nas costas do rapaz de casaco vermelho; outra pendia na cintura do rapaz de casaco azul. Uma lâmina descomunal, larga feito uma porta de madeira, apoiava-se nas costas de um gigante em armadura escura que caminhava sozinho. Uma espada brilhava na mão da loira de armadura; outra na mão de uma jovem ruiva de rabo de cavalo; duas lâminas — uma negra, outra branca — nas mãos de um rapaz de cabelos ruivo-escuros; uma lâmina curva de madeira presa à cintura de outro jovem de cabelo branco. E mais. E mais.
 
 Depois vieram as armas de fogo. Fuzis curtos e longos, pistolas em coldres de coxa, rifles com luneta, um cano grosso e pesado cujo nome ela nem conhecia, uma escopeta. Um homem usando máscara de caveira levava um fuzil cruzado no peito e duas pistolas nos quadris; o homem mais velho de bigode e chapéu carregava seu rifle com naturalidade de décadas; e, mais assustador que todos os fuzis juntos, um homem alto de óculos escuros e olhos vermelhos reluzentes carregava apenas uma pistola na mão, caminhando como quem não precisava de reforço nenhum.
 
@@ -1780,7 +2226,7 @@ Não havia nenhuma palhaçada no rosto de Issei, nenhum sorriso forçado para al
 
 ### Um segundo inteiro
 
-Na ponte da Infinity, o Shockwave encarava a mesma linha vermelha havia quarenta minutos.
+Na ponte da Infinity, Shockwave encarava a mesma linha vermelha havia quarenta minutos.
 
 O alerta disparara às cinco e cinquenta e três da tarde, horário de Kuoh. Não fora um piscar de quatro centésimos como o do portão principal; fora uma abertura de um segundo inteiro. Em todos os sessenta e oito ao mesmo tempo.
 
@@ -1820,7 +2266,7 @@ Price tomou um gole devagar.
 
 **Shockwave:**
 
-— Pelo rastreamento da frequência ocular captada através da vidraça, ela não apenas enxergou o contorno real. Ela contou.
+— Medi o movimento dos olhos dela através da janela. Ela passou de um alvo a outro. Estava contando.
 
 **Price:**
 
@@ -1830,17 +2276,17 @@ Price tomou um gole devagar.
 
 — O armamento.
 
-Price apoiou a caneca na borda do painel. O olho único de Shockwave baixou até a cerâmica encostada em seus controles e não disse nada — o que, vindo dele, já era protesto suficiente.
+Price apoiou a caneca na borda do painel. Shockwave baixou o olho único até a caneca e não disse nada — o que, vindo dele, já era protesto suficiente.
 
 **Price:**
 
 — Por que abriu por um segundo inteiro desta vez?
 
-Shockwave ampliou a imagem da janela de madeira. A névoa ao redor da jovem parecia ainda mais complexa que a da ruiva.
+Shockwave ampliou a imagem da janela de madeira. A névoa ao redor da jovem parecia ainda mais densa que a da ruiva.
 
 **Shockwave:**
 
-— Ela carrega duas assinaturas distintas dentro de si. Uma semelhante à da primeira observadora; a outra é luz — antiga, densa, incompatível com a primeira. Quando forçou a percepção, os dois vetores puxaram a compensação óptica em direções opostas. A projeção travou aberta até que ela piscasse de novo.
+— Ela carrega duas assinaturas distintas dentro de si. Uma semelhante à da primeira observadora; a outra é luz — antiga, de uma natureza que desconheço. Quando forçou a percepção, os dois vetores puxaram a compensação óptica em direções opostas. A projeção travou aberta até que ela piscasse de novo.
 
 **Price:**
 
@@ -1878,9 +2324,9 @@ Não perguntou o motivo. Havia muito tempo aprendera a não perguntar quando o S
 
 Naquela noite, o porão da casa pequena na rua estreita ficou lotado.
 
-Do lado da casa, descia-se por uma escada simples de madeira até um cômodo baixo com uma lâmpada nua e uma máquina de lavar encostada ao canto. Três passos à frente, porém, quem atravessava o portal invisível saía num salão amplo como um ginásio, equipado com carteiras, mesas e um quadro-negro trazido do convés oito.
+Do lado da casa, descia-se por uma escada simples de madeira até um cômodo de dois metros de altura com uma lâmpada nua e uma máquina de lavar encostada ao canto. Três passos à frente, porém, quem atravessava o portal invisível saía num salão amplo como um ginásio, equipado com carteiras, mesas e um quadro-negro trazido do convés oito.
 
-Os sessenta e oito ocupavam os assentos — alguns mantendo a projeção ligada, outros à vontade. Master Chief sentara-se numa cadeira reforçada sob medida que tomava o espaço de três pessoas; Wesker permanecia encostado à parede do fundo, de braços cruzados e óculos escuros, dentro de um porão sem janelas, à noite.
+Os sessenta e oito ocupavam os assentos — alguns mantendo a projeção ligada, outros à vontade. Sem a camuflagem, Master Chief sentara-se numa cadeira reforçada sob medida que tomava o espaço de três pessoas; Wesker permanecia encostado à parede do fundo, de braços cruzados e óculos escuros, dentro de um porão sem janelas, à noite.
 
 Diante do quadro, segurando um pedaço de giz, estava Anos Voldigoad.
 
@@ -1894,7 +2340,7 @@ Silêncio absoluto.
 
 — Quando o professor diz "boa noite, turma", espera-se que a turma responda "boa noite, professor".
 
-**Sessenta e oito vozes, sem entusiasmo:**
+**Turma, sem entusiasmo:**
 
 — Boa noite, professor.
 
@@ -1938,11 +2384,11 @@ Escreveu abaixo: *2. FORMAÇÃO*.
 
 **Anos:**
 
-— Vocês caminham em formação tática pelos corredores. A 141 avança em diamante; a BRAVO fecha em cunha; o Hound Wolf anda em fila indiana com o último virando a cabeça a cada dez passos. Estudantes não andam assim. Estudantes se deslocam em bloco — um bolo torto que para bem no meio da passagem para olhar uma tela qualquer e atrapalha o corredor inteiro.
+— Vocês caminham em formação tática pelos corredores. A 141 avança em diamante; a BRAVO fecha em cunha; o Hound Wolf anda em fila indiana com o último andando de costas. Estudantes não andam assim. Estudantes se deslocam em bloco — um bolo torto que para bem no meio da passagem para olhar uma tela qualquer e atrapalha o corredor inteiro.
 
 **Price:**
 
-— Não vou mandar meus homens atrapalharem a passagem de propósito, Voldigoad. Vai contra cinquenta anos de doutrina.
+— Não vou mandar meus homens atrapalharem a passagem de propósito, Voldigoad. Vai contra tudo que eu ensinei.
 
 **Anos:**
 
@@ -1976,7 +2422,7 @@ Ghost encarou o quadro por longos segundos através das fendas da máscara de ca
 
 — Não.
 
-Ao lado dele, Soap soltou uma gargalhada curta — não de piada nenhuma, só da secura com que Ghost dissera aquele "não". Como a risada do escocês sempre vinha alta e sem freio, o pessoal da BRAVO começou a rir da risada dele, Dante riu porque o barulho contagiava e, em menos de um minuto, metade do porão ria junto — exceto Ghost, Vergil, Agente 47 e Wesker, que continuavam imóveis.
+Ao lado dele, Soap soltou uma gargalhada curta — não de piada nenhuma, só da secura com que Ghost dissera aquele "não". Como a risada do escocês sempre vinha alta e sem freio, o pessoal da BRAVO começou a rir da risada dele, Dante riu porque o barulho contagiava e, em menos de um minuto, o porão inteiro ria junto — exceto Ghost, Vergil, Agente 47 e Wesker, que continuavam imóveis.
 
 Anos esperou com o giz erguido, exibindo um sorriso satisfeito.
 
@@ -2016,7 +2462,7 @@ Dante ergueu a mão lá do meio, ainda enxugando o canto do olho.
 
 ### A luz do braço
 
-Assim que Anos largou o giz, V subiu à frente sem pedir licença, tomou o pedaço branco da mão dele e desenhou um antebraço no quadro.
+Terminada a aula, V foi até o quadro, tirou o giz da mão de Anos sem pedir licença e desenhou um antebraço no quadro.
 
 **V:**
 
@@ -2040,13 +2486,13 @@ Darvus levantou na hora. Kota foi atrás. Depois de olhar para os lados, Chief e
 
 **V:**
 
-— Vou ampliar a escala da sua interface hoje à noite.
+— Vou aumentar a sua tela.
 
 Girou de frente para o grupo.
 
 **V:**
 
-— E o Flipper fica sempre no bolso. Se algum colega tirar foto de vocês sem querer e tentar jogar na rede, ele intercepta antes de subir. Eu vejo da nave e limpo.
+— E o Flipper fica sempre no bolso. É a ligação de vocês com a rede deste mundo. Se alguém tirar uma foto de vocês, mesmo sem querer, ele avisa. Se a foto cair na internet, avisa de novo. Eu vejo e resolvo.
 
 Na segunda fileira, Arthur levantou a mão.
 
@@ -2060,7 +2506,7 @@ Na segunda fileira, Arthur levantou a mão.
 
 **Arthur:**
 
-— A da luva. No claro ninguém nota, mas de tarde, na sombra do pátio, dá para ver de longe. Hoje embaixo da árvore a do Darvus estava acesa feito lanterna.
+— A da luva. No claro ninguém nota, mas de tarde, na sombra do pátio, dá para ver de longe. Hoje embaixo da árvore dava pra ver a do Darvus lá da janela do prédio velho.
 
 V encarou o desenho no quadro e depois baixou o olhar para o próprio pulso, onde o filete azul brilhava firme.
 
@@ -2070,7 +2516,7 @@ V encarou o desenho no quadro e depois baixou o olhar para o próprio pulso, ond
 
 **Shockwave (simultaneamente pelas sessenta e oito luvas):**
 
-— A observadora da janela comentou exatamente essa luminosidade com a colega há minutos. Captei pela vibração da vidraça.
+— A observadora da janela comentou exatamente essa luminosidade com a colega no dia em que viram o grupo sob a árvore. Captei pela vibração da vidraça.
 
 **V:**
 
@@ -2080,17 +2526,21 @@ V encarou o desenho no quadro e depois baixou o olhar para o próprio pulso, ond
 
 — Vidro vibra. Som é vibração.
 
-V soltou um suspiro longo, tirou um retalho de papel do bolso, rabiscou *reduzir brilho da luva* e tornou a dobrá-lo dentro da jaqueta. O bilhete ficaria esquecido ali por semanas no meio de outras urgências — e as luzes azuladas continuariam acesas nos pulsos.
+**V:**
+
+— Tá bom. Amanhã eu diminuo o brilho. Pode deixar que eu vou anotar.
+
+Com um suspiro, tirou um retalho de papel do bolso, rabiscou *reduzir brilho da luva* e tornou a dobrá-lo dentro da jaqueta. O bilhete ficaria esquecido ali por muito tempo, entre outras urgências. Ninguém cobraria a mudança — e as luzes azuladas continuariam acesas nos pulsos.
 
 ### Chá às cinco
 
-No térreo da casa real — a cozinha pequena de verdade, com pia comum e janela voltada para a calçada —, Kezess sentou-se à mesa de quatro lugares.
+A primeira vez que Kezess se demorou na casa foi antes daquela aula, na cozinha do térreo. Ali, a torneira puxava água da rua e a janela sobre a pia dava para a calçada.
 
-Passava pela casa duas vezes por dia havia dez dias, oculto sob a imagem de estudante por cima das vestes de Epheotus, mas sempre seguia direto pelo portal até a janela do convés quatro, onde Windsom vigiava a planta prateada. Naquela décima primeira tarde, porém, às cinco horas, perguntou a Price onde ficava a cozinha de verdade. Price respondeu que ele próprio descia ali todo fim de tarde porque a água da cidade dava outro gosto ao chá.
+Passava pela casa duas vezes por dia havia dez dias, oculto sob a imagem de estudante por cima das vestes de Epheotus, mas sempre seguia direto pelo portal até a janela do convés quatro, onde Windsom regava a planta. Naquela décima primeira tarde, porém, às cinco horas, perguntou a Price onde ficava a cozinha de verdade. Price indicou a porta ao lado da escada. Disse que ele próprio descia ali todo fim de tarde porque a água da cidade dava outro gosto ao chá.
 
 Kezess ficou.
 
-Sentados frente a frente à mesa estreita, observavam a rua pela vidraça. A senhora da esquina regava as flores; um garoto passou pedalando; um gato preto caminhou pelo topo do muro vizinho. Quando uma sacola plástica rasgou na mão de um rapaz na calçada e uma laranja rolou até o meio-fio, a senhora largou a mangueira na hora só para apanhá-la e devolvê-la com duas palavras amigas — sem esperar favor nem troca, apenas porque a fruta tinha caído.
+Sentados frente a frente à mesa de quatro lugares, observavam a rua pela vidraça. A senhora da esquina regava as flores; um garoto passou pedalando; um gato preto caminhou pelo topo do muro vizinho.
 
 **Kezess:**
 
@@ -2144,11 +2594,183 @@ Price apenas sustentou o silêncio ao lado dele e terminou seu chá. Às vezes, 
 
 Do lado de fora, o gato preto saltou do muro e sumiu entre as cercas.
 
+### Uma tarde sem títulos
+
+Price se levantou para buscar mais água. Kezess ficou com a xícara vazia entre as mãos.
+
+Das quatro cadeiras, escolhera aquela porque dali via a rua. Em qualquer outra mesa que frequentava, alguém teria escolhido por ele antes mesmo de sua chegada. E, se ficasse tanto tempo calado, os demais ainda estariam esperando permissão para falar.
+
+**Price:**
+
+— Mais chá?
+
+**Kezess:**
+
+— Quero.
+
+Price serviu as duas xícaras.
+
+Do lado de fora, alguém deixou cair uma sacola. Uma laranja rolou pela calçada e parou junto ao muro. A vizinha recolheu a fruta, conversou com o rapaz que carregava a sacola e continuou andando.
+
+Kezess acompanhou a cena.
+
+**Kezess:**
+
+— Eles se conhecem?
+
+**Price:**
+
+— Acho que não.
+
+**Kezess:**
+
+— Então por que ela parou?
+
+**Price:**
+
+— Porque a laranja caiu.
+
+Kezess esperou pelo resto da explicação. Price bebeu o chá.
+
+Em Epheotus, teria passado o resto da tarde se perguntando o que a mulher queria do rapaz. Quantas vezes, em todos aqueles anos, a explicação teria sido tão simples quanto uma laranja no chão?
+
+**Kezess:**
+
+— Você gosta deste lugar?
+
+**Price:**
+
+— Gosto da hora do chá.
+
+**Kezess:**
+
+— Não foi o que perguntei.
+
+**Price:**
+
+— Ainda estou conhecendo o lugar.
+
+Kezess se deu por satisfeito. Tinha feito uma pergunta e recebido uma resposta pela metade. Nem uma promessa, nem um juramento de lealdade. Que descanso.
+
+Pensou em Windsom, na planta perto da janela e nas conversas que os dois tinham mantido desde a travessia. Deu-lhe vontade de perguntar a Windsom o que achava daquele mundo. Ia ter de escolher bem as palavras ou acabaria ouvindo um relatório.
+
+Terminou o chá.
+
+**Kezess:**
+
+— Amanhã, às cinco?
+
+**Price:**
+
+— Se eu estiver por aqui.
+
+Kezess levantou. A possibilidade de Price não estar ali no dia seguinte não o incomodou tanto quanto imaginara.
+
+### O dia que Ellie queria contar
+
+Antes do jantar, junto à janela do convés quatro, Ellie equilibrava uma folha nos joelhos. Ao lado dela, Boo dormia.
+
+Alice chegou trazendo roupas dobradas.
+
+**Alice:**
+
+— O que você está fazendo?
+
+**Ellie:**
+
+— Uma lista.
+
+Alice colocou as roupas sobre uma cadeira e sentou ao lado da filha.
+
+Na folha havia desenhos de uma árvore, uma mesa, uma janela e várias pessoas. Algumas tinham nomes escritos embaixo. Outras ainda não tinham rosto.
+
+**Alice:**
+
+— Quem são essas?
+
+**Ellie:**
+
+— Não sei. São as pessoas que eu ainda não conheci.
+
+Alice olhou novamente para a folha.
+
+**Ellie:**
+
+— Todo dia o Elijah volta com alguma coisa para contar. Mesmo quando ele fala que não aconteceu nada, aconteceu alguma coisa.
+
+**Alice:**
+
+— E você também tem coisas para contar.
+
+**Ellie:**
+
+— Tenho. Mas vocês estavam aqui quando aconteceram.
+
+Alice olhou para as figuras sem rosto. Desde a travessia, fizera de tudo para manter a família junta. Só agora lhe ocorria o quanto a filha queria chegar à mesa com uma história que ninguém ali conhecesse.
+
+**Alice:**
+
+— O que você gostaria de aprender?
+
+Ellie foi contando nos dedos as matérias que conhecia. Quando os dedos acabaram, ainda sobravam algumas de que só ouvira Elijah falar.
+
+**Ellie:**
+
+— E eu queria ler os livros daqui. Tem palavra que se escreve de um jeito e na hora de falar sai outra coisa. Queria saber por quê.
+
+Passou o dedo por uma das figuras sem rosto.
+
+**Ellie:**
+
+— Também queria ter alguém da minha idade pra conversar.
+
+Alice ouviu até o fim.
+
+**Alice:**
+
+— Podemos começar a aprender algumas dessas coisas juntas.
+
+**Ellie:**
+
+— Mas você não sabe tudo.
+
+**Alice:**
+
+— Ainda bem. Assim eu também aprendo.
+
+Ellie riu e entregou a folha para a mãe.
+
+Uma escola ainda era mais do que Alice podia prometer. Mas, da próxima vez que discutissem o futuro da família, a lista de Ellie ia estar na mesa.
+
+Quando Reynolds apareceu na porta, Ellie mostrou o desenho a ele também.
+
+**Reynolds:**
+
+— E esse aqui sou eu?
+
+**Ellie:**
+
+— Não. É uma árvore.
+
+Ele olhou para o desenho mais uma vez.
+
+**Reynolds:**
+
+— Ah. Uma árvore muito bonita.
+
+Alice guardou a folha sobre a mesa, perto dos pratos que usariam no jantar. Não queria que ela desaparecesse entre os outros papéis.
+
+Reynolds ficou mais um pouco à janela. Quando Alice lhe mostrou a lista inteira, ele também entendeu o que a filha procurava entre aquelas pessoas sem rosto. Combinaram conversar depois do jantar, os três juntos. Ellie teria voz desde o começo.
+
 ### A pergunta da Ellie
 
 À noite, no convés quatro, a família jantava junta em volta da mesa: Alice, Reynolds, Ellie e Elijah, com Boo estendida embaixo das cadeiras ocupando metade do piso. No pulso da menina, o Laço rosa mexia-se de leve por conta própria, como sempre fazia quando estava satisfeito.
 
-Elijah voltara da escola com a expressão de quem atravessara um campo de batalha. Sentara, devorara dois pratos de arroz e não soltara uma sílaba até Alice perguntar como fora o dia.
+Elijah voltara da escola com a expressão de quem atravessara um campo de batalha. Sentara, devorara dois pratos de arroz e não soltara uma sílaba até Alice se dirigir a ele.
+
+**Alice:**
+
+— Como foi hoje, Elijah?
 
 **Elijah:**
 
@@ -2212,7 +2834,7 @@ Sob a mesa, a ursa ergueu a cabeça pesada ao ouvir o nome.
 
 — E eu tenho o Laço.
 
-A fita deu dois toques rápidos e firmes no pulso dela — o mesmo sinal da parede, *estou aqui*.
+A fita deu dois toques rápidos e firmes no pulso dela — o código que os dois tinham combinado no corredor durante a travessia, *estou aqui*.
 
 Alice soltou um suspiro longo e passou a mão pelos cabelos claros da filha.
 
@@ -2248,7 +2870,7 @@ Ergueu o braço esquerdo na penumbra e olhou para a mão vazia.
 
 **Issei:**
 
-— Hoje de manhã, na janela, quando a Buchou mandou eu olhar para o céu... você viu alguma coisa, não viu?
+— Naquela manhã, na janela, quando a Buchou mandou eu olhar para o céu... você viu alguma coisa, não viu?
 
 O Dragão Imperador Vermelho levou alguns segundos para responder — raro nele, que quase sempre falava com a pressa arrogante de quem já testemunhara eras inteiras.
 
@@ -2262,7 +2884,7 @@ O Dragão Imperador Vermelho levou alguns segundos para responder — raro nele,
 
 **Ddraig:**
 
-*Algo imenso pairando sobre a cidade. Não tem cheiro de dragão, nem de anjo, nem de demônio. Não parece feito de nada que exista neste mundo.*
+*Algo imenso pairando sobre a cidade. Não tem cheiro de dragão, nem de anjo, nem de demônio. Não reconheço o cheiro. Não sei o que é.*
 
 **Issei:**
 
@@ -2292,7 +2914,7 @@ Issei parou com as mãos nos joelhos.
 
 **Ddraig:**
 
-*Não. Eu conheço o Albion e conheço todos os dragões deste mundo — os grandes, os menores, os que dormem e os que vagueiam. Estes aqui não são daqui.*
+*Não. Eu conheço o Albion e conheço todos os dragões deste mundo — os grandes, os menores, os que dormem e os que vagueiam. Estes eu nunca encontrei.*
 
 **Issei:**
 
@@ -2320,13 +2942,13 @@ Um arrepio subiu pela nuca de Issei.
 
 **Ddraig:**
 
-*O segundo é diferente. É colosal. Esconde a escala, mas a presença pesa como uma montanha imóvel de olhos fechados. Mais velho do que eu, talvez. E ele é...*
+*O segundo é diferente. É colossal. Esconde o tamanho, mas a presença pesa como uma montanha imóvel de olhos fechados. Mais velho do que eu, talvez. E ele é...*
 
 Outra pausa longa.
 
 **Ddraig:**
 
-*É um rei. Um rei vindo de outro lugar. Não sei explicar melhor do que isso.*
+*É um rei. Um rei de outro mundo. Não sei explicar melhor do que isso.*
 
 **Issei:**
 
@@ -2380,6 +3002,8 @@ Um rangido leve veio do corredor. A porta abriu uma fresta, e Asia apareceu de p
 
 — Você também perdeu o sono?
 
+Issei olhou o relógio. Passava da meia-noite. Podia dizer que sim e mudar de assunto, mas Asia continuou à porta à espera de uma resposta de verdade.
+
 **Issei:**
 
 — Estou pensando na Buchou.
@@ -2392,7 +3016,17 @@ Ela entrou sem fazer barulho, sentou-se na cadeira da escrivaninha e apoiou o co
 
 **Issei:**
 
-— Ela sempre diz isso quando não quer preocupar a gente. — Ele soltou o ar pesado. — A Akeno contou cinquenta armas. A Rias passou a madrugada rondando uma casa impossível. E eu estava ali, no meio de tudo, olhando sem ver nada.
+— Ela sempre diz isso quando não quer preocupar a gente.
+
+**Asia:**
+
+— Você também.
+
+Issei soltou o ar pelo nariz. Asia quase sussurrava, mas sabia acertar.
+
+**Issei:**
+
+— A Akeno contou cinquenta armas. A Rias passou a madrugada rondando uma casa impossível. E eu estava ali, no meio de tudo, olhando sem ver nada.
 
 **Asia:**
 
@@ -2400,29 +3034,155 @@ Ela entrou sem fazer barulho, sentou-se na cadeira da escrivaninha e apoiou o co
 
 **Issei:**
 
-— Mas não explica quem invadiu a cidade.
+— Mas isso não explica o que tem lá fora.
 
 Asia acompanhou o olhar dele até a janela escura, onde só apareciam o poste da esquina e parte do telhado vizinho.
 
 **Asia:**
 
-— Se há alguém escondido aqui, amanhã a gente divide com todo mundo. O Kiba percebe coisas que você não vê; a Koneko também. Não tente resolver sozinho de madrugada. E, se sair para procurar resposta, me avise antes. Eu fico apavorada quando você some sem dizer onde foi.
+— Se há alguém escondido aqui, amanhã a gente divide com todo mundo. O Kiba percebe coisas que você não vê; a Koneko também. Não tente resolver sozinho de madrugada.
 
-Issei puxou a manga do pijama sobre o pulso esquerdo e prometeu. Esperou até os passos leves sumirem de volta pelo corredor antes de baixar os olhos para o braço.
+No braço de Issei, Ddraig deu um jeito de pigarrear sem fazer som. Issei puxou a manga do pijama até o pulso.
 
 **Issei:**
 
-— Ela está certa, não está? Sobre não ir sozinho e sobre não precisar saber tudo na marra.
+— Eu não quero acordar a Rias com outra coisa que não sei explicar.
+
+**Asia:**
+
+— Então não acorde. Mas amanhã não faça de conta que esqueceu.
+
+Ela se levantou e deixou o copo na mesa para ele.
+
+**Asia:**
+
+— E, se sair para investigar, avise antes. Eu fico muito preocupada quando você desaparece sem dizer para onde foi.
+
+Issei prometeu. Esperou os passos dela sumirem no corredor. Só então olhou de novo para o braço.
+
+**Issei:**
+
+— Você podia ter falado com ela.
 
 **Ddraig:**
 
-*Não confunda desconhecimento com fraqueza, parceiro. Mas sim — escute o que a garota disse.*
+*Ela não estava falando comigo.*
+
+Issei pegou o copo.
+
+**Issei:**
+
+— Ela estava certa. Sobre não ir sozinho.
+
+O dragão demorou um pouco.
+
+**Ddraig:**
+
+*Então escute o que ela disse, parceiro.*
+
+### O nome das coisas
+
+Issei ainda segurava o copo quando voltou a falar.
+
+**Issei:**
+
+— Você sempre soube que era um dragão?
+
+**Ddraig:**
+
+*Que pergunta é essa?*
+
+**Issei:**
+
+— Uma pergunta normal.
+
+Issei tentou adivinhar se tinha ofendido o dragão. Era difícil julgar pelo silêncio.
+
+**Ddraig:**
+
+*Eu sabia o que era antes de conhecer muitas das palavras que vocês usam para me descrever.*
+
+Issei olhou para a mão.
+
+**Issei:**
+
+— Então talvez eles saibam o que são, mesmo que você não saiba.
+
+**Ddraig:**
+
+*É evidente.*
+
+**Issei:**
+
+— Não parece tão evidente quando você fala deles.
+
+Ddraig não respondeu imediatamente.
+
+Issei tomou outro gole. Na escola, quando não sabia a resposta, fazia uma piada, mudava de assunto ou, em último caso, prometia estudar em casa. Nunca imaginara que um dia ia reconhecer no Dragão Imperador Vermelho aquela mesma vontade de escapar de uma pergunta.
+
+**Ddraig:**
+
+*Não confunda desconhecimento com fraqueza.*
+
+**Issei:**
+
+— Eu não confundi.
+
+**Ddraig:**
+
+*Ótimo.*
+
+**Issei:**
+
+— Mas você também não precisa saber tudo.
+
+Ddraig ficou quieto.
+
+Havia quanto tempo, pensou Issei, Ddraig não podia admitir uma dúvida sem que alguém aproveitasse a deixa para desafiá-lo?
+
+**Issei:**
+
+— Se eu encontrasse um deles amanhã, o que você gostaria de perguntar?
+
+**Ddraig:**
+
+*De onde veio.*
+
+**Issei:**
+
+— Só isso?
+
+**Ddraig:**
+
+*Para começar.*
+
+Issei assentiu.
+
+**Issei:**
+
+— Eu perguntaria o nome.
+
+**Ddraig:**
+
+*O nome não explica a natureza de uma criatura.*
+
+**Issei:**
+
+— Mas aí eu sei como chamar o sujeito.
+
+Um resmungo grave vibrou no braço de Issei.
+
+**Ddraig:**
+
+*Você tem um argumento, parceiro.*
+
+Issei colocou o copo na mesa. Pela primeira vez naquela noite, pensar nos dragões não lhe pareceu exclusivamente assustador. Havia uma diferença entre encontrar algo que não conhecia e encontrar um inimigo.
 
 ### O caderno do Issei
 
-Por um momento, Issei pensou em atravessar o corredor e acordar Rias.
+Mesmo assim, Issei chegou a ir até a porta. Bastava atravessar o corredor e acordar Rias.
 
-Ficou com a mão na maçaneta, decidindo. Ela dormira no colo dele à tarde por exaustão pura; dera setenta e quatro voltas pelo bairro; Akeno quase a chamara de maluca. Acordá-la às duas da manhã para dizer que havia dois dragões desconhecidos na cidade e mais dois sinais estranhos que nem Ddraig sabia classificar — sem nome, sem rosto, sem prova — só pioraria tudo.
+Ficou com a mão na maçaneta, decidindo. Ela dormira no colo dele à tarde por exaustão pura; dera setenta e quatro voltas pelo bairro; Akeno quase a chamara de maluca. Acordá-la de madrugada para dizer que havia dois dragões desconhecidos na cidade e mais dois sinais estranhos que nem Ddraig sabia classificar — sem nome, sem rosto, sem prova — só pioraria tudo.
 
 Ele soltou a maçaneta.
 
@@ -2446,13 +3206,89 @@ Releu a lista inteira e acrescentou em letras menores no pé da página:
 
 *Contar para o Kiba amanhã. Depois conversar com a Buchou sem inventar certeza.*
 
-Mesmo sem escrever o sétimo item, a pergunta continuou martelando na cabeça enquanto escondia o caderno embaixo do colchão e apagava a luz: por que alguém dono de uma nave daquele tamanho precisava se disfarçar de estudante?
+Mesmo sem escrever o sétimo item, a pergunta continuou martelando na cabeça enquanto escondia o caderno embaixo do colchão e apagava a luz: por que alguém com uma nave daquele tamanho precisava se esconder de estudantes?
+
+### Uma pergunta para amanhã
+
+Deitado de lado, com o copo ao alcance da mão, Issei se lembrou da conversa com Kiba na biblioteca. O amigo dissera que cada um sabia coisas que os outros não sabiam. Na ocasião, ele tinha achado aquilo uma maneira educada de dizer que precisava estudar mais.
+
+Agora a frase fazia outro sentido.
+
+Ddraig conhecia dragões. Rias conhecia a cidade. Akeno conhecia Rias. Asia sabia ouvir quando os outros estavam ocupados demais tentando responder. Nenhum deles tinha todas as respostas.
+
+E os transferidos, provavelmente, conheciam coisas que nenhum integrante do clube tinha sequer imaginado.
+
+Imaginou um dos transferidos na cadeira que tinha puxado para a roda no clube. Já não parecia uma ideia tão absurda.
+
+**Issei:**
+
+— Ddraig?
+
+**Ddraig:**
+
+*Ainda estou aqui.*
+
+**Issei:**
+
+— Quando você conheceu o Albion, vocês conversaram?
+
+**Ddraig:**
+
+*Isso foi há muito tempo.*
+
+**Issei:**
+
+— Não foi o que perguntei.
+
+O dragão não respondeu. Issei aceitou o silêncio. Não precisava resolver a história inteira de Ddraig naquela madrugada.
+
+**Issei:**
+
+— Boa noite.
+
+**Ddraig:**
+
+*Boa noite, parceiro.*
+
+### O que contar
+
+O boa-noite durou até Issei virar para o outro lado. Tinha prometido a Asia que de manhã contaria tudo. Restava saber por onde começar.
+
+Ensaiou em silêncio a primeira frase. *Kiba, o Ddraig sentiu uma coisa que nem ele sabe explicar.*
+
+Parecia pouco. Talvez fosse justamente por isso que precisava começar ali.
+
+**Issei:**
+
+— Você se importa se eu falar disso com o Kiba?
+
+**Ddraig:**
+
+*Desde que não transforme minhas dúvidas em afirmações.*
+
+**Issei:**
+
+— Eu consigo fazer isso.
+
+**Ddraig:**
+
+*Espero que consiga.*
+
+Issei puxou o cobertor. Lembrou de todas as vezes em que tinha ouvido uma história pela metade e completado o resto com a própria imaginação. Não era uma qualidade que desejava levar para aquela conversa.
+
+E o dragão pequeno? Se também sentira Ddraig, quem sabe, em outra casa, alguém estivesse acordado àquela hora, escolhendo com o mesmo cuidado as palavras para contar a história pelo outro lado.
+
+A ideia era estranhamente reconfortante. Não porque significasse que os recém-chegados eram amigos, mas porque significava que a dúvida podia existir dos dois lados.
+
+Na manhã seguinte, teria de escolher entre a curiosidade e a promessa de conversar com os amigos. Naquele momento, acreditava que seria fácil cumprir a promessa.
+
+Finalmente adormeceu.
 
 ### A Sylvie
 
 Do outro lado da cidade, sobre as telhas da casa pequena na rua estreita, uma raposa branca e preta permanecia deitada olhando a noite.
 
-Não era uma raposa comum. Era Sylvie, na forma compacta que mantinha para circular perto de Arthur sem atrair olhares curiosos. De longe, parecia apenas um gato de pelagem estranha; de perto, ninguém ousava chegar perto demais.
+A semelhança com uma raposa enganava. Era Sylvie, na forma compacta que mantinha para circular perto de Arthur sem atrair olhares curiosos. De longe, parecia apenas um gato de pelagem estranha; de perto, ninguém ousava chegar perto demais.
 
 Olhava na direção da casa dos Hyoudou, a três quilômetros dali. Não enxergava as paredes — nem precisava.
 
@@ -2488,7 +3324,7 @@ Arthur fechou o livro de uma vez.
 
 *É forte. Mais forte do que o garoto sabe usar. E está curioso. Curioso costuma dar mais trabalho que perigoso.*
 
-Arthur encarou a janela fechada.
+Arthur reabriu o livro na página errada. Um dragão preso no braço de Issei fazia muito mais sentido para ele do que a tabela periódica.
 
 **Arthur (mentalmente):**
 
@@ -2506,7 +3342,9 @@ Arthur pensou em Kezess. A descrição apontava direto para ele, embora não hou
 
 **Sylvie (mentalmente):**
 
-*Não sei. Ele conversou com o dragão; senti a atenção dos dois virada para cá, mas não vou invadir a cabeça dele para descobrir.*
+*Não sei. Ele conversou com o dragão. Não ouvi as palavras, só senti os dois prestando atenção em mim. E não vou entrar na cabeça dele pra descobrir.*
+
+Era por isso que Arthur confiava nela. Sylvie podia chegar perto o bastante para sentir medo ou curiosidade e ainda assim sabia onde parar.
 
 **Arthur (mentalmente):**
 
@@ -2516,11 +3354,29 @@ Arthur pensou em Kezess. A descrição apontava direto para ele, embora não hou
 
 *Acha que o Slayer concorda?*
 
+Arthur pensou na contenção do comandante diante das suspeitas de Rias. Depois se lembrou de quanta gente armada havia atrás da porta do porão. Queria poder dar a Sylvie uma resposta melhor.
+
 **Arthur (mentalmente):**
 
 *Vou pedir. E vou avisar que o dragão dele já viu o bastante para farejar mentira na hora.*
 
-Uma moto passou longe na avenida; algum vizinho chamou um cachorro no quintal. Tudo soava banal demais para uma conversa daquelas. Arthur demorou um segundo antes de acrescentar:
+Uma moto passou longe na avenida; algum vizinho chamou um cachorro no quintal. Tudo soava banal demais para uma conversa daquelas. Arthur ficou olhando a janela. Como explicaria aquilo ao Slayer sem fazer de Issei um problema só por carregar uma presença que os outros não compreendiam? Ele próprio sabia muito bem como era isso.
+
+No telhado, Sylvie ergueu a cabeça.
+
+**Sylvie (mentalmente):**
+
+*Está pensando em mim?*
+
+**Arthur (mentalmente):**
+
+*Também. Imagina se alguém resolvesse quem nós somos antes de falar com a gente.*
+
+**Sylvie (mentalmente):**
+
+*Então não faça isso com ele.*
+
+Arthur assentiu. Aquela parte, pelo menos, dependia dele.
 
 **Arthur (mentalmente):**
 
@@ -2534,7 +3390,7 @@ Uma moto passou longe na avenida; algum vizinho chamou um cachorro no quintal. T
 
 *Aí nós conversamos com ele. Só não agora.*
 
-A raposa ergueu-se sobre as telhas, espreguiçou o dorso e saltou pela janela aberta para dentro do quarto. Aninhou-se na cama bem em cima do livro de química fechado, encostou o focinho no braço de Arthur e fechou os olhos.
+A raposa ergueu-se sobre as telhas, espreguiçou o dorso e saltou pela janela aberta para dentro do quarto. Aninhou-se na cama bem em cima do livro de química aberto, encostou o focinho no braço de Arthur e fechou os olhos.
 
 A três quilômetros de distância, o Ddraig parou de senti-la.
 
@@ -2548,25 +3404,75 @@ Issei escolheu o Ghost porque o Ghost era o mais calado.
 
 Não sabia que ele se chamava Ghost. Na escola, o nome na lista era Simon Riley, terceiro ano, turma C. Os professores chamavam "Riley" e ele respondia "presente" numa voz tão grave e desinteressada que a sala inteira ficava muda por um segundo depois, como se ele tivesse dito alguma outra coisa.
 
-Issei passara dois dias observando os transferidos com o caderno de matemática debaixo do braço. Descobrira que se dividiam em grupos e que cada grupo tinha um jeito próprio. Os da 141 — como ouvira um deles soltar sem querer no corredor — andavam em três mais próximos. O chefe era o mais velho de chapéu de pescador, John Price, a quem até alguns professores acabavam chamando de "senhor" sem perceber por quê. Tinha o MacTavish, que ria de tudo e falava com meio mundo. E tinha o Riley, que não ria de nada.
+Issei passara dois dias observando os transferidos com o caderno de matemática debaixo do braço. Descobrira que se dividiam em grupos e que cada grupo tinha um jeito próprio. Os da 141 — como ouvira um deles soltar sem querer no corredor — eram três. O chefe era o mais velho de chapéu de pescador, John Price, a quem até alguns professores acabavam chamando de "senhor" sem perceber por quê. Tinha o MacTavish, que ria de tudo e falava com meio mundo. E tinha o Riley, que não ria de nada.
 
 Riley nunca conversava com ninguém de fora. Nunca sentava de costas para uma porta. No intervalo, comia o lanche de pé junto à janela, vigiando o pátio inteiro. E, na hora de ir embora, saía sempre sozinho, sempre pelo portão dos fundos, sempre num horário diferente.
 
 Issei concluiu que, se alguém ia levá-lo até alguma resposta, era o Riley.
 
-Na manhã anterior, cumprira metade da promessa feita à Asia: interceptara Kiba no corredor do clube antes da chegada de Rias e contara tudo o que Ddraig sentira na cidade. Kiba fechara a porta antes de responder; Asia, preparando chá na mesa, erguera os olhos ao ouvir a palavra *dragões*, mas não dissera "eu avisei", embora tivesse todo o direito. Kiba propusera contar à Rias naquela mesma tarde. Issei concordara, só que a reunião de Rias com Sona esticou demais e, no dia seguinte, ao vê-la ainda cansada, ele quis esperar por algo mais sólido do que um "talvez".
-
-Na saída da escola, Kiba segurou a alça da mochila dele antes que sumisse no corredor.
+Na manhã anterior, cumprira metade da promessa feita à Asia: interceptara Kiba no corredor do clube antes da chegada de Rias e contara tudo o que Ddraig sentira na cidade. Kiba fechara a porta antes de responder; Asia, preparando chá na mesa, erguera os olhos ao ouvir a palavra *dragões*, mas não dissera "eu avisei", embora tivesse todo o direito.
 
 **Kiba:**
 
-— Você prometeu contar. Se quiser ir atrás de alguma pista, eu vou junto.
+— O Ddraig reconheceu algum deles?
 
 **Issei:**
 
-— Eu sei. Só quero checar uma coisa rápida. Não vou brigar com ninguém. Só olhar.
+— É justamente isso. Ele disse que não conhece. Um é pequeno e fica perto de um transferido. O outro é grande. Chamou o grande de rei.
 
-Kiba soltou a alça sem gostar nada da resposta, mas fez Issei prometer que ligaria na mesma hora se acontecesse qualquer coisa. Issei colocou o número dele na discagem rápida e jurou para si mesmo que seria apenas uma caminhada de observação.
+Kiba desviou os olhos da janela para o braço esquerdo de Issei.
+
+**Kiba:**
+
+— E o que você quer fazer com essa informação?
+
+**Issei:**
+
+— Descobrir quem são. Se a Buchou estiver cercada por gente que ela nem consegue enxergar, eu quero poder dizer pelo menos um nome.
+
+**Asia:**
+
+— Isso é diferente de ir atrás de um deles sozinho.
+
+Issei fez uma careta. Podia ter contado com Asia para lembrar até a última palavra daquela madrugada.
+
+**Kiba:**
+
+— A gente conta para a Rias. O que Ddraig sentiu é informação, mesmo sem saber se eles são inimigos.
+
+**Issei:**
+
+— Hoje. Quando ela terminar a reunião com a Sona. Eu conto.
+
+Não contou. A reunião com Sona se estendeu pela tarde e, quando terminou, Akeno ainda precisou da ajuda de Rias para refazer a proteção da sala. Já era tarde quando todos se reuniram outra vez.
+
+No dia seguinte, Issei levou o caderno para a escola. Pensou em abrir na frente da Buchou três vezes. Em todas, viu o quanto ela ainda parecia cansada e quis aparecer com algo mais sólido que a palavra “talvez”.
+
+Kiba viu as três tentativas. Esperou até ficarem a sós na saída para segurar a alça da mochila do amigo.
+
+**Kiba:**
+
+— Você prometeu contar. Eu posso ir com você.
+
+**Issei:**
+
+— Eu sei. Só quero confirmar uma coisa primeiro.
+
+**Kiba:**
+
+— Issei.
+
+**Issei:**
+
+— Não vou brigar com ninguém. Só observar.
+
+Kiba soltou a mochila, sem gostar da resposta.
+
+**Kiba:**
+
+— Então me liga se acontecer qualquer coisa. Qualquer coisa mesmo.
+
+Issei guardou o número na discagem rápida. Tinha dito “só observar” com sinceridade. Naquele momento, acreditava que conseguiria fazer exatamente isso.
 
 ### Seguindo
 
@@ -2602,7 +3508,7 @@ Issei permaneceu parado com a mochila nas costas e o coração martelando nos ou
 
 — Volta pra casa, garoto.
 
-A voz veio das costas dele.
+A voz veio de trás.
 
 Não da esquina, não de longe — a meio metro atrás da nuca. Baixa, seca, a mesma voz que respondia "presente" na chamada da turma C.
 
@@ -2614,7 +3520,7 @@ A camuflagem não oscilou. Issei não viu máscara de caveira nem fuzil; viu um 
 
 Mas o jeito de olhar não tinha nada de comum.
 
-Issei já encarara gente perigosa de perto — Kokabiel, Vali, Riser, Raynare. Conhecia aquele olhar que avalia o adversário para decidir quanto trabalho ele vai dar. Riley não estava medindo nada. Já tinha medido tudo dois dias atrás, no instante em que Issei começara a observá-lo na escola.
+Issei já encarara gente perigosa de perto — Kokabiel, Vali, Riser, Raynare. Conhecia aquele olhar que avalia o adversário para decidir quanto trabalho ele vai dar. Riley não estava medindo nada. Talvez já tivesse medido tudo dois dias atrás, no instante em que Issei começara a observá-lo na escola.
 
 **Issei:**
 
@@ -2644,9 +3550,9 @@ Repetiu as mesmas palavras, no mesmo tom, como se não houvesse mais nada a nego
 
 E Issei voltou.
 
-Passou ao lado dele devagar, de lado para não dar as costas até alcançar a esquina. Só então virou de frente e acelerou o passo — sem correr, porque correr seria pior.
+Passou por ele devagar e seguiu de costas até a esquina, sem tirar os olhos de Riley. Só então virou de frente e acelerou o passo — sem correr, porque correr seria pior.
 
-Na metade do caminho até os Hyoudou, estacou no meio da calçada quando o detalhe finalmente caiu na ficha.
+Na metade do caminho até os Hyoudou, estacou no meio da calçada quando enfim caiu a ficha.
 
 Não ouvira um único passo. Nenhum raspar de sola no asfalto, num fim de tarde silencioso, enquanto um sujeito daquele tamanho se colocava a meio metro das suas costas.
 
@@ -2662,7 +3568,107 @@ Não ouvira um único passo. Nenhum raspar de sola no asfalto, num fim de tarde 
 
 *Esse aí é dos bons.*
 
-Quando chegou em casa, encontrou Asia sentada à mesa da sala tentando resolver uma lista de frações. Issei largou a mochila ao pé da escada e não inventou desculpa nenhuma: admitiu que fizera besteira ao seguir um dos alunos novos e que fora mandado de volta antes mesmo de descobrir qualquer coisa. Asia apenas perguntou se ele estava inteiro, lembrou da promessa feita a Kiba e pediu ajuda na primeira questão de matemática antes de deixá-lo subir. Mais tarde, no clube, Issei pediu desculpas ao amigo também. Kiba só assentiu e pediu que, da próxima vez, não decidisse por conta própria.
+### A conversa que ficou faltando
+
+Quando chegou em casa, Issei encontrou Asia na sala, tentando terminar uma atividade de matemática. Ela levantou os olhos quando ouviu a porta.
+
+**Asia:**
+
+— Você chegou.
+
+**Issei:**
+
+— Cheguei.
+
+Ele deixou a mochila perto da escada. Tinha imaginado várias maneiras de contar o que acontecera. Nenhuma delas parecia boa agora que havia alguém esperando uma resposta.
+
+**Issei:**
+
+— Eu fiz uma coisa meio idiota.
+
+Asia colocou o lápis sobre a mesa.
+
+**Asia:**
+
+— O que aconteceu?
+
+**Issei:**
+
+— Fui atrás do Riley, um dos transferidos. E ele me mandou voltar pra casa.
+
+Dito em voz alta, parecia ainda pior. Não descobrira nada e ainda tinha incomodado um cara que não lhe devia explicação nenhuma.
+
+**Asia:**
+
+— Você está bem?
+
+**Issei:**
+
+— Estou.
+
+**Asia:**
+
+— E o Kiba sabe?
+
+Issei baixou os olhos.
+
+**Issei:**
+
+— Ainda não.
+
+Asia não retomou o lápis. Issei sabia o que faltava dizer.
+
+**Issei:**
+
+— Eu vou falar com ele.
+
+**Asia:**
+
+— Obrigada.
+
+Ela voltou à atividade. Issei ficou de pé por alguns segundos, sem saber se a conversa tinha terminado.
+
+**Issei:**
+
+— Você não vai brigar comigo?
+
+**Asia:**
+
+— Você já sabe que fez uma coisa errada.
+
+Ele puxou uma cadeira e sentou.
+
+**Issei:**
+
+— O que você está fazendo?
+
+**Asia:**
+
+— Frações.
+
+**Issei:**
+
+— Ah.
+
+Asia sorriu.
+
+**Asia:**
+
+— Você pode me ajudar?
+
+A primeira ele soube fazer. Na segunda, depois de alguns minutos com as cabeças juntas sobre a folha, ainda tentavam descobrir o que a questão pedia.
+
+Mais tarde, quando conversou com Kiba, pediu desculpas por não ter ouvido o conselho dele. Kiba não exigiu uma explicação longa.
+
+**Kiba:**
+
+— Da próxima vez, converse comigo antes de decidir.
+
+**Issei:**
+
+— Tá.
+
+Não podia prometer que nunca mais faria besteira. Podia, pelo menos, dar aos amigos a chance de dizer alguma coisa antes.
 
 ### A 141
 
@@ -2758,13 +3764,13 @@ Price pensou por um instante sobre o mapa dobrado.
 
 **Price:**
 
-— Nada. Ninguém cerca a casa do garoto, ninguém ameaça a família dele. É só um moleque curioso tentando proteger a turma dele.
+— Nada. Ninguém encosta no garoto. O susto que o Ghost deu nele já basta. É um aluno curioso. Deixem que ele seja curioso.
 
 Um ponto verde piscou no comunicador da mesa. Price abriu o canal, e a voz seca do Slayer preencheu o compartimento.
 
 **Slayer:**
 
-— Arthur avisou sobre o dragão no braço dele. Quanto o garoto viu?
+— O Arthur veio falar comigo sobre o dragão no braço do Issei. Agora vocês me dizem que o garoto seguiu o Ghost. Quanto ele viu?
 
 **Ghost:**
 
@@ -2772,21 +3778,51 @@ Um ponto verde piscou no comunicador da mesa. Price abriu o canal, e a voz seca 
 
 **Slayer:**
 
-— Já chega para ele voltar a perguntar. Mantém a família fora disso. Se perguntar de novo, responde o que der. Se não puder, diz que não pode. O dragão fareja mentira.
+— Pra um garoto com o Ddraig no braço, isso já rende muita pergunta. Price, não quero patrulha em volta da casa dele. A família não tem culpa da nossa operação.
 
 **Price:**
 
-— E a garota ruiva?
+— Já dei essa ordem.
 
 **Slayer:**
 
-— Eu falo com ela depois.
+— Ótimo. Se ele voltar, ninguém põe a mão nele. O Issei já passou por coisa demais pra virar alvo só porque presta atenção. A Rias nem sabe que estamos aqui de verdade. Quero falar com ela antes que alguma equipe nossa resolva improvisar diplomacia na calçada.
+
+Soap ergueu uma sobrancelha para Ghost. A máscara continuou imóvel.
+
+**Ghost:**
+
+— Só mandei ele voltar pra casa.
+
+**Slayer:**
+
+— Fez bem. Da próxima vez, se ele perguntar, responde o que puder. Se não puder, diz isso. O garoto fareja mentira de longe, mesmo sem a ajuda do dragão.
+
+**Price:**
+
+— E o contato com a Rias?
+
+Slayer desviou os olhos para fora do campo da câmera. Quando voltou a falar, já não parecia estar dando ordens.
+
+**Slayer:**
+
+— Deixa comigo. Já fizemos ela andar em círculos por tempo demais.
 
 O canal desligou. Soap empurrou uma carta para o monte sem olhar para ela.
 
 **Soap:**
 
-— O chefe anda econômico até demais pelo rádio, mas pelo menos não deixou ninguém cercar o quarteirão. — Virou para Ghost. — E se o garoto chegar perto demais da casa?
+— Até que ele fala bastante quando o assunto é a garotada.
+
+**Ghost:**
+
+— Ele fala bastante sempre que acha que alguém vai fazer besteira.
+
+Ghost voltou os olhos para Price.
+
+**Ghost:**
+
+— E quando o garoto chegar perto demais?
 
 **Price:**
 
@@ -2804,7 +3840,7 @@ A sala do conselho estudantil ficava no terceiro andar do prédio novo, bem no f
 
 Mesa comprida, cadeiras alinhadas, arquivos de aço cinza com etiquetas datilografadas em cada gaveta e uma samambaia junto à janela regada sempre às sete e meia em ponto. Na cabeceira sentava-se a presidente, Souna Shitori — postura reta, óculos apoiados no nariz fino. Para o colégio, uma aluna exemplar; para quem conhecia o outro lado da cidade, Sona Sitri, herdeira de uma das casas mais antigas do Submundo e amiga — além de rival desde a infância — de Rias Gremory.
 
-Ao lado dela permanecia Tsubaki Shinra, vice-presidente, alta, séria e segurando uma pilha grossa de dossiês.
+Ao lado dela permanecia Tsubaki Shinra, vice-presidente, alta, séria, também de óculos, segurando uma pilha grossa de dossiês.
 
 **Tsubaki:**
 
@@ -2862,7 +3898,7 @@ Sona pegou uma pasta, folheou, fechou e repetiu com outra.
 
 **Tsubaki:**
 
-— Nunca chegou nenhuma. Sempre falta um atestado vencido, um carimbo torto, o nome da mãe trocado com o do pai ou a escola anterior errando uma sílaba. Sempre.
+— Nunca chegou nenhuma. Ou o atestado venceu, ou o carimbo saiu torto, ou a mãe assinou no lugar do pai. Quando vem tudo certo, a escola anterior errou o nome. Sempre.
 
 **Sona:**
 
@@ -2958,15 +3994,25 @@ Saji inclinou a folha para conferir a linha final.
 
 — E pelos outros sessenta e sete.
 
-Ela abriu mais três pastas lado a lado. O mesmo nome em todas, escrito na mesma inclinação — porém com pequenas variações na pressão da caneta, como se alguém tivesse tomado o cuidado de assinar cada uma à mão para não parecer fotocópia.
+Ela abriu mais três pastas lado a lado. O mesmo nome em todas, escrito na mesma inclinação — porém com variações de tinta, como se alguém tivesse tomado o cuidado de assinar cada uma à mão para não parecer fotocópia.
 
 **Saji:**
 
-— Se ele coordena o intercâmbio, assinar por todos faz sentido, presidente. Vai chamar o homem por causa de uma letra bonita?
+— Se ele coordena o intercâmbio, assinar por todos faz sentido, presidente.
 
 **Sona:**
 
-— Por causa de sessenta e oito assinaturas perfeitas sem uma única entrevista prévia com a diretoria.
+— É possível. Quero ver se ele vem à reunião de responsáveis no mês que vem.
+
+Saji levantou os olhos da ficha.
+
+**Saji:**
+
+— Vai chamar o homem por causa de uma letra bonita?
+
+**Sona:**
+
+— Por causa de sessenta e oito. E vou perguntar à diretoria quando foi a última vez que aceitou uma turma inteira de um único programa sem entrevistar ninguém.
 
 Tsubaki fechou devagar as pastas espalhadas sobre a mesa.
 
@@ -2980,15 +4026,15 @@ Tsubaki fechou devagar as pastas espalhadas sobre a mesa.
 
 **Tsubaki:**
 
-— Exatamente. Por isso estamos separando fatos de suspeitas antes de decidir qualquer coisa.
+— Exato. Se começarmos a desconfiar até de uma gentileza, logo vamos parar de enxergar o que eles fazem de verdade.
 
 Sona assentiu. Era exatamente por essa frieza justa que confiava em Tsubaki.
 
 **Sona:**
 
-— Ninguém confronta os transferidos e ninguém os segue na rua. Enquanto eu responder por esta sala, a escola continua sendo uma escola. Vamos mandar apenas um convite formal ao responsável — sem acusações, pedindo uma conversa sobre adaptação e clubes.
+— Ninguém confronta os transferidos e ninguém os segue na rua. Enquanto eu responder por esta sala, a escola continua sendo uma escola.
 
-Saji soltou o ar aliviado e sugeriu deixar o propósito claro logo na primeira linha, para o homem não achar que se tratava de uma emboscada. Sona concordou de imediato e mandou Tsubaki redigir a carta para a secretaria entregar no dia seguinte, antes de recolher onze pastas numa sacola de papel.
+Saji relaxou os ombros. Tsubaki continuou de olho na sacola de papel em que Sona guardava onze das pastas.
 
 **Tsubaki:**
 
@@ -2997,6 +4043,54 @@ Saji soltou o ar aliviado e sugeriu deixar o propósito claro logo na primeira l
 **Sona:**
 
 — Vou ouvir o que ela descobriu antes de decidirmos o próximo passo.
+
+### O trabalho de uma presidente
+
+Sona já ia sair quando uma aluna apareceu à porta. Entre um pedido de desculpas e outro, estendeu uma folha amassada. Tinha perdido o prazo de inscrição numa atividade do conselho.
+
+Sona leu o documento.
+
+**Sona:**
+
+— Você conversou com a professora responsável?
+
+**Aluna:**
+
+— Ainda não.
+
+**Sona:**
+
+— Então vamos começar por aí.
+
+A estudante explicou que havia entendido errado a data. Sona pediu a Tsubaki que confirmasse se ainda havia vagas. Havia uma.
+
+Quando a menina saiu, agradecendo, Sona ficou olhando para a folha amassada.
+
+**Tsubaki:**
+
+— Um erro normal.
+
+**Sona:**
+
+— Sim.
+
+Sona alisou o canto da folha com a unha. A data errada dizia tão pouco sobre aquela menina quanto a impecável papelada dos outros dizia sobre eles.
+
+**Sona:**
+
+— Nosso trabalho continua sendo receber estudantes. Inclusive aqueles que não entendemos.
+
+Tsubaki assentiu.
+
+**Tsubaki:**
+
+— E se as explicações não forem suficientes?
+
+**Sona:**
+
+— Vamos tratar disso quando tivermos explicações.
+
+Sona colocou a folha na pasta da atividade. A escola não podia deixar de funcionar por causa de uma dúvida que ainda não sabia resolver.
 
 ### Rias e Sona
 
@@ -3036,7 +4130,15 @@ Depois Akeno repetiu o relato do segundo inteiro no pátio: pelo menos vinte esp
 
 **Akeno:**
 
-— Absoluta.
+— Tenho.
+
+**Sona:**
+
+— Vinte espadas?
+
+**Akeno:**
+
+— No mínimo.
 
 Sona retirou os óculos e ficou segurando a armação entre os dedos.
 
@@ -3061,6 +4163,12 @@ Era a primeira vez que alguém colocava aquilo em palavras.
 **Rias:**
 
 — Ou pode não ser.
+
+**Sona:**
+
+— Pode não ser.
+
+As duas se encararam.
 
 **Sona:**
 
@@ -3090,11 +4198,179 @@ Sona recolocou os óculos devagar e reuniu as onze pastas de volta na sacola.
 
 **Sona:**
 
-— Por enquanto. Mas mandei um convite oficial ao responsável deles para conversar nesta próxima semana. E se houver qualquer movimento suspeito — qualquer um, Rias —, eu aviso no mesmo minuto.
+— Por enquanto.
+
+**Rias:**
+
+— Por enquanto.
+
+**Sona:**
+
+— E se houver qualquer movimento suspeito — qualquer um, Rias —, eu aviso no mesmo minuto.
 
 **Rias:**
 
 — Eu sei que avisa.
+
+### O limite de uma suspeita
+
+Tsubaki esperava no corredor. Bastou ver como Sona apertava a sacola contra o peito para guardar as perguntas até o fim da escada.
+
+Desceram juntas até o pátio. Já não havia estudantes correndo atrás da bola, mas alguém ainda ensaiava música em uma sala aberta. O som de um instrumento desafinado chegava e desaparecia com o vento.
+
+**Tsubaki:**
+
+— A conversa ajudou?
+
+**Sona:**
+
+— Ajudou a entender por que Rias está hesitando.
+
+**Tsubaki:**
+
+— E você?
+
+Sona ajustou os óculos.
+
+**Sona:**
+
+— Eu continuo sem gostar dos documentos.
+
+**Tsubaki:**
+
+— Isso não era uma resposta.
+
+Sona parou perto da escada.
+
+**Sona:**
+
+— Eu não quero que a escola vire uma disputa sobre quem encontrou primeiro uma irregularidade. Mas também não quero fingir que sessenta e oito matrículas aparecem do nada sem que ninguém precise explicar.
+
+Tsubaki apoiou a mão no corrimão.
+
+**Tsubaki:**
+
+— Então temos duas responsabilidades.
+
+**Sona:**
+
+— Sim. Com os alunos que já estão aqui e com os que acabaram de chegar.
+
+Sona tentou imaginar sessenta e oito pessoas se levantando, uma depois da outra, para se apresentar a uma sala de desconhecidos. Até os horários e os números das salas deviam ser novidade para elas. Podiam estar escondendo alguma coisa. Também podiam estar tentando encontrar seu lugar em Kuoh.
+
+**Tsubaki:**
+
+— Podemos pedir uma conversa com o responsável pelos intercambistas. Um convite formal. Sem acusação.
+
+**Sona:**
+
+— Se recusarem?
+
+**Tsubaki:**
+
+— Saberemos que recusaram. Nada além disso.
+
+Sona pensou um pouco.
+
+**Sona:**
+
+— Não vamos usar outros estudantes para descobrir coisas sobre eles. Nem fazer perguntas disfarçadas de amizade.
+
+Tsubaki concordou.
+
+**Sona:**
+
+— Podemos preparar as questões que qualquer escola faria. Responsáveis, necessidades dos alunos, adaptação. O restante fica fora da sala do conselho até termos um motivo real.
+
+**Tsubaki:**
+
+— Posso redigir o convite?
+
+**Sona:**
+
+— Pode. Eu reviso antes de enviar.
+
+Continuaram andando. Um estudante as cumprimentou de longe; Sona respondeu com a mesma formalidade de sempre. Só depois de ele passar percebeu que estava carregando a sacola de papéis com força demais. Afrouxou os dedos.
+
+**Sona:**
+
+— Rias estava certa numa coisa.
+
+**Tsubaki:**
+
+— Qual?
+
+**Sona:**
+
+— Se nós errarmos, os alunos vão sofrer primeiro.
+
+**Tsubaki:**
+
+— Então é bom que você esteja pensando neles antes de pensar em vencer a discussão.
+
+Sona não respondeu. Era uma das poucas ocasiões em que ficava satisfeita por sua vice-presidente não tentar concordar com tudo.
+
+### Uma proposta simples
+
+Quando Saji voltou ao conselho, as duas ainda discutiam a primeira linha do convite. Ao lado da folha, quase toda em branco, esfriava uma xícara de chá.
+
+**Saji:**
+
+— Vocês ainda estão aqui?
+
+**Sona:**
+
+— Estamos preparando uma reunião.
+
+Ele leu a primeira linha da folha.
+
+**Saji:**
+
+— “Solicitamos a presença do responsável pelos estudantes transferidos.” Parece sério.
+
+**Tsubaki:**
+
+— É sério.
+
+**Saji:**
+
+— Não seria melhor dizer que queremos conversar sobre a adaptação deles? Assim a pessoa sabe do que se trata.
+
+Sona olhou para ele.
+
+**Sona:**
+
+— Tem razão.
+
+Saji ficou surpreso com a rapidez da resposta.
+
+**Saji:**
+
+— Eu tenho?
+
+**Sona:**
+
+— Tem. Uma reunião precisa deixar claro o seu propósito.
+
+Tsubaki alterou a frase. Acrescentou que o conselho estudantil podia oferecer orientações sobre os clubes e as atividades da escola. Também perguntou se havia necessidades específicas que a administração ainda não conhecia.
+
+Tsubaki leu a nova versão em voz alta. Dessa vez, até para quem só ouvisse a primeira frase, soava como um convite.
+
+Sona assinou o documento e o deixou preparado para a secretaria.
+
+**Sona:**
+
+— Se houver um problema, começaremos por ouvir. Se não houver, teremos dado as boas-vindas como deveríamos ter feito.
+
+Saji recolheu a própria mochila.
+
+**Saji:**
+
+— Então espero que seja só uma reunião chata.
+
+**Tsubaki:**
+
+— Pela primeira vez, acho que todos nós esperamos isso.
 
 ### Gente que procura erro pequeno
 
@@ -3140,37 +4416,63 @@ V o encarou por alguns segundos.
 
 — Sim.
 
-A porta da ponte se abriu. O Slayer entrou, parou atrás dos dois consoles e fixou o visor no mapa onde os onze sinais piscavam no prédio antigo.
+A porta se abriu atrás deles. Slayer entrou sozinho, com dois cafés que ninguém tinha pedido. Deixou um ao lado de V, que o puxou na mesma hora, e outro diante de Shockwave, que passou a estudar o copo.
 
 **Slayer:**
 
-— Desliga os marcadores.
-
-V endireitou as costas na cadeira; Shockwave virou o olho único para o comandante.
-
-**Shockwave:**
-
-— A resposta delas à anomalia documental fornece dados sobre o protocolo local de reação.
-
-**Slayer:**
-
-— Elas são duas estudantes tentando proteger a escola. Não são cobaias. Desliga.
-
-Shockwave permaneceu imóvel por um instante, depois executou o comando. Os pontos luminosos no mapa da Kuoh perderam intensidade até sumir.
-
-**Slayer:**
-
-— Sem mais truque de papelada. Se chamarem o responsável pela escola, eu ou o Price vamos lá e falamos na mesa.
+— A Sona mostrou as fichas à Rias?
 
 **V:**
 
-— Quer que eu prepare uma sala na casa para receber visita?
+— Onze. E a Rias mostrou o caderno dela. As duas passaram meia hora comparando tudo.
+
+Slayer examinou o mapa de Kuoh. Só pontos de luz, nenhum nome. Por trás de cada mudança de cor havia alguém virando uma página.
 
 **Slayer:**
 
-— Uma mesa e cadeiras. O Price cuida do chá.
+— Você apostou que elas não encontrariam um erro, Shockwave. Encontraram um padrão. O mesmo responsável em todas as fichas.
 
-Saiu da ponte tão silencioso quanto entrara, deixando V olhando para a tela agora limpa.
+**Shockwave:**
+
+— Eu contei com isso.
+
+**Slayer:**
+
+— Você podia ter me contado antes de usar a escola como parte de um experimento.
+
+O olho de Shockwave moveu-se para ele. V parou com o café a meio caminho da boca.
+
+**Shockwave:**
+
+— A reação delas nos informa se são capazes de distinguir uma ameaça de uma anomalia.
+
+**Slayer:**
+
+— Elas são duas garotas tentando manter sessenta e oito alunos seguros. Não são suas cobaias. Você vai parar de marcar papel que passa pelas mãos delas.
+
+Shockwave não respondeu de imediato. A tela à frente dele mostrou a tinta de rastreamento perdendo intensidade, pasta por pasta.
+
+**Shockwave:**
+
+— Marcadores desligados. As informações coletadas permanecem no registro.
+
+**Slayer:**
+
+— Para a gente saber o que já fez. Não para repetir.
+
+V assobiou entre os dentes e guardou a piada para si. Conhecia aquele tom. Com um gesto, Slayer fechou a pasta digital da operação.
+
+**Slayer:**
+
+— Se a Rias ou a Sona vierem perguntar quem responde por esses estudantes, eu falo com elas. O Price não precisa sustentar uma mentira sozinho. E nenhum de vocês vai inventar outro documento perfeito para ganhar mais uma semana.
+
+**V:**
+
+— Você quer que eu prepare uma sala?
+
+**Slayer:**
+
+— Uma mesa. Cadeiras. Chá, se o Price insistir. O resto é conversa.
 
 <!-- fim do capítulo 8 -->
 
@@ -3180,7 +4482,7 @@ Saiu da ponte tão silencioso quanto entrara, deixando V olhando para a tela ago
 
 Fazia pouco tempo que Azazel havia assumido o posto de professor na Academia Kuoh.
 
-Governador dos anjos caídos, dono de milênios de memória e criador da metade dos artefatos artificiais em circulação, ele recolhia suas doze asas negras sob um jaleco aberto e um par de chinelos. Como parte do acordo firmado na cúpula de paz, pedira para atuar como conselheiro do Clube de Pesquisa do Oculto e titular de química — nas próprias palavras, porque queria acompanhar o crescimento do Dragão Imperador Vermelho de perto e o laboratório da escola tinha bom equipamento. Os alunos o adoravam; o restante do corpo docente ainda tentava entender de onde ele surgira.
+Governador dos anjos caídos, dono de milênios de memória e criador de metade dos artefatos sagrados artificiais do mundo, Azazel tinha uma coleção de Sacred Gears que ninguém mais conseguira reunir. Na escola, recolhia as doze asas negras e dava aula de jaleco aberto e chinelos. Como parte do acordo firmado na cúpula de paz, pedira para atuar como conselheiro do Clube de Pesquisa do Oculto e titular de química — nas próprias palavras, porque queria acompanhar o crescimento do Dragão Imperador Vermelho de perto e o laboratório da escola tinha bom equipamento. Os alunos o adoravam; o restante do corpo docente ainda tentava entender de onde ele surgira.
 
 Naquela sexta-feira, depois da última aula, Rias entrou no laboratório carregando o caderno vermelho, as onze pastas que Sona deixara e o caderno de matemática de Issei — que o garoto finalmente entregara a ela após conversar com Kiba, vermelho de vergonha até o pescoço.
 
@@ -3212,13 +4514,13 @@ Não foi um riso educado. Foi uma gargalhada franca, jogando a cabeça para trá
 
 **Azazel:**
 
-— Porque eu não faço ideia! — enxugou o canto do olho com o polegar. — Rias, eu tenho sei lá quantos milênios nas costas. Vi anjo cair, vi deus morrer, vi demônio negociar alma por um prato quente. Conheço cada facção, cada linhagem e cada criatura esquisita escondida entre o Céu e o Submundo. E estou olhando para essas fichas, para o seu caderno e para a lista do seu peão... e não faço a menor ideia do que seja isso.
+— Porque eu não faço ideia! — enxugou o canto do olho com o polegar. — Rias, eu tenho sei lá quantos milênios nas costas. Vi anjo cair, vi deus morrer, vi demônio fazer acordo com humano por um prato de sopa. Conheço cada facção, cada linhagem e cada criatura esquisita escondida entre o Céu e o Submundo. E estou olhando para essas fichas, para o seu caderno e para a lista do seu peão... e não faço a menor ideia do que seja isso.
 
 Pousou a palma aberta sobre a pilha.
 
 **Azazel:**
 
-— Saber que uma criatura existe não é o mesmo que saber o nome dela. Faz décadas que nada me pega assim de surpresa.
+— Nem me lembro da última vez que eu não soube alguma coisa.
 
 **Rias:**
 
@@ -3226,7 +4528,15 @@ Pousou a palma aberta sobre a pilha.
 
 **Azazel:**
 
-— Isso é ótimo. — Abriu seu próprio bloco e rabiscou um lembrete rápido: conversar com Issei e Ddraig em outro momento, sem pressa nem alarde. — Não diga nada ainda a ninguém de fora. Eu não tenho explicação para dar agora, mas vou fazer uma visita antes do jantar.
+— Isso é ótimo.
+
+**Rias:**
+
+— Então o senhor não vai dizer nada?
+
+**Azazel:**
+
+— Dizer o quê? Ainda não tenho explicação pra te dar. Mas tem uma coisa que eu posso fazer.
 
 ### A visita
 
@@ -3252,7 +4562,7 @@ Os dois trocaram um olhar de um segundo — e Azazel sentiu na hora. Aquele senh
 
 — Azazel.
 
-Price não piscou uma fração de milímetro ao ouvir o nome de um governador caído. Azazel registrou o detalhe imediatamente.
+Price ouviu o nome sem piscar. Azazel registrou o detalhe imediatamente.
 
 **Azazel:**
 
@@ -3342,7 +4652,15 @@ Azazel soltou uma risada baixa e sincera.
 
 **Azazel:**
 
-— Eu pesquiso coisas raras fora do horário escolar, sabe. Fenômenos, talentos incomuns. É o meu passatempo. E seus rapazes parecem muito interessantes.
+— Eu pesquiso coisas raras fora do horário escolar, sabe. Fenômenos, talentos incomuns. É o meu passatempo.
+
+**Price:**
+
+— Passatempo interessante.
+
+**Azazel:**
+
+— E seus rapazes parecem muito interessantes.
 
 **Price:**
 
@@ -3358,13 +4676,17 @@ Azazel soltou uma risada baixa e sincera.
 
 Encararam-se em silêncio por dois segundos. Ambos sabiam que Vergil não tinha nada de tímido; ambos sabiam que o outro sabia.
 
-Enquanto bebia o chá, Azazel correu os olhos pela planta baixa sem mexer o pescoço: sala, cozinha, corredor estreito de banheiro, porta do porão sob a escada de madeira e o lance apertado levando a três ou quatro quartos mínimos no máximo. Não havia rastro de magia dimensional no ar, nem círculo oculto, nem selo conhecido. Apenas uma casa comum e um homem de bigode segurando uma xícara.
+Entre um gole e outro, Azazel fez as contas. Sala, cozinha, uma porta no corredor que devia dar no banheiro. Debaixo da escada de madeira, outra, provavelmente do porão. Pela largura da fachada, caberiam lá em cima três quartos pequenos. Quatro, com boa vontade.
+
+Sessenta e oito alunos.
+
+A conta não fechava. O que o intrigava, enquanto examinava a velha televisão e o tapete, era não descobrir onde a casa o enganava. Não sentia magia alguma. Se havia ali um portal, um círculo ou um selo, era de uma espécie que ele desconhecia. Apenas uma casa comum e um homem de bigode segurando uma xícara.
 
 ### Não mexam
 
-Azazel ficou exatamente uma hora.
+Azazel ficou pouco mais de uma hora.
 
-Conversaram sobre chá, sobre a Inglaterra — onde Azazel passara alguns séculos e Price nascera — e sobre velhos conhecidos excêntricos. Price contou de um sargento que fazia o pior chá do exército; Azazel contou de um amigo que tentara ferver folhas com água benta. Nenhum dos dois entregou nada real, e ambos saíram satisfeitos com a conversa.
+Conversaram sobre chá, sobre a Inglaterra — onde Azazel passara alguns séculos e Price nascera — sobre a escola e sobre a diferença entre uma boa xícara de chá e uma qualquer. Azazel riu da história de um sargento que, segundo Price, fazia o pior chá do mundo. Em troca, contou a de um amigo que tentara preparar chá com água benta. Price riu por educação. Não entendera a piada. Nenhum dos dois entregou nada real, e ambos saíram satisfeitos com a conversa.
 
 Às seis e cinco, Azazel levantou-se.
 
@@ -3430,13 +4752,91 @@ Issei engoliu em seco ao lado da presidente.
 
 Virou as costas e seguiu rua abaixo assobiando, mãos nos bolsos.
 
-Poucos passos depois, enquanto caminhavam de volta para a casa dos Hyoudou, o celular de Rias vibrou com uma mensagem de Sona perguntando se concordava com o envio do convite formal do conselho estudantil ao responsável pelos intercambistas. Rias releu duas vezes, sentindo o peso da fala de Azazel, e respondeu que concordava — desde que fosse uma conversa de escola, em dia letivo, sem transformar o sábado numa emboscada apressada.
+### O convite que ainda faltava
 
-— E eu? — perguntou Issei, olhando o caderno fechado debaixo do braço.
+Ainda ouviam o assobio de Azazel quando o telefone de Rias vibrou. Sona queria saber se Rias concordava com a proposta de chamar o responsável pelos intercambistas para uma conversa oficial.
 
-— Você termina seus exercícios de matemática antes de tentar desvendar outro mistério — respondeu ela, guardando o aparelho.
+Rias leu a mensagem duas vezes. Ainda via o sorriso do professor ao voltar da visita. Como podia alguém ficar tão satisfeito por ter encontrado uma coisa que não sabia explicar?
 
-### Na ponte e o convite
+Issei estava ao lado dela, junto ao muro da esquina, olhando os próprios dedos.
+
+**Rias:**
+
+— A Sona quer conversar com o responsável por eles.
+
+**Issei:**
+
+— O senhor do chá?
+
+**Rias:**
+
+— Provavelmente.
+
+**Issei:**
+
+— O Azazel-sensei falou que ele parecia tranquilo.
+
+Rias guardou o telefone.
+
+**Rias:**
+
+— Ele disse que o homem não tinha medo. Não é a mesma coisa.
+
+Issei pensou um pouco.
+
+**Issei:**
+
+— Eu também não tenho medo do Kiba. Mas quando ele fica sério eu sei que é melhor prestar atenção.
+
+Rias olhou para ele. A comparação era simples e surpreendentemente adequada.
+
+**Rias:**
+
+— Você está tentando me fazer rir?
+
+**Issei:**
+
+— Não. Quer dizer, se funcionar, eu aceito.
+
+Ela soltou uma risada curta. Depois voltou a olhar a mensagem.
+
+**Rias:**
+
+— Eu fui até a casa deles esperando que alguma coisa finalmente explicasse o que vi. Agora o Azazel também não sabe explicar.
+
+**Issei:**
+
+— Mas ele foi até lá. Conversou com alguém.
+
+**Rias:**
+
+— E voltou com mais perguntas.
+
+**Issei:**
+
+— Talvez seja assim que a gente começa.
+
+Rias abriu a resposta. Podia concordar com o convite sem decidir, ali na calçada, até onde confiava naqueles estranhos.
+
+**Rias:**
+
+— Vou responder agora. E perguntar quando ela pode nos receber. Não precisamos transformar sábado em dia de reunião só porque estamos preocupados.
+
+**Issei:**
+
+— E eu?
+
+Rias pediu a Sona que evitasse qualquer acusação no convite e que a incluísse na conversa. Enviou a mensagem.
+
+Guardou o telefone e apoiou a mão no caderno dele.
+
+**Rias:**
+
+— Você vai terminar seus exercícios de matemática antes de tentar resolver o mistério do universo.
+
+Issei fez uma careta. Pela primeira vez em vários dias, ela pareceu satisfeita com alguma coisa que podia realmente controlar.
+
+### Na ponte
 
 Naquela noite, na ponte da Infinity, Price relatou a visita inteira ao Slayer: os biscoitos, o chá, o nome, a pergunta sobre os cômodos e a frase na soleira da porta. Falou de pé, de chapéu na mão.
 
@@ -3462,19 +4862,166 @@ O Slayer ouviu tudo de costas, olhando as luzes da cidade através do vidro pano
 
 — A minha fecha.
 
-Na manhã seguinte de sábado, Price encontrou o envelope do conselho estudantil entre as correspondências da casa pequena — assinado formalmente por Souna Shitori como presidente dos estudantes, solicitando uma conversa na semana seguinte sobre adaptação escolar, atividades e clubes.
+### Quando ninguém sabe
 
-Ghost, apoiado junto à janela com sua caneca, observou o capitão ler a carta duas vezes antes de pegar papel e caneta comuns em vez de acionar o Shockwave.
+Naquela mesma sexta, Azazel voltou ao laboratório sem os biscoitos e com um problema que começava a incomodá-lo. Nenhuma de suas técnicas habituais lhe revelara onde, afinal, terminava a sala de John Price. Ele apoiou o casaco numa cadeira e abriu o caderno que Rias lhe mostrara antes da visita.
 
-**Ghost:**
+Na página do Issei, quatro sinais continuavam separados por uma linha. Dois que Ddraig reconhecia como dragões. Dois que ele não sabia classificar.
 
-— Vai responder como capitão ou como responsável?
+Azazel pegou um lápis e desenhou dois círculos em torno das palavras, não dos números. Era fácil transformar um indício em identidade quando se tinha pressa. Ele conhecia estudiosos que haviam arruinado décadas de pesquisa assim.
+
+**Azazel:**
+
+— Saber que uma criatura existe não é saber o nome dela.
+
+A voz saiu para a sala vazia. Fechou o caderno de Issei e puxou o próprio bloco. *Pedir licença para conversar com Issei e Ddraig. Dar aos dois tempo para responder.* A visita à casa dos transferidos já havia sido uma investigação disfarçada de cortesia. Uma segunda visita, sem motivo declarado, não seria cortesia nenhuma.
+
+No corredor, uma professora perguntou se havia algo errado. Azazel respondeu que estava revendo uma hipótese.
+
+**Professora:**
+
+— De química?
+
+**Azazel:**
+
+— De convivência, desta vez.
+
+Ela achou que ele estava brincando. Ele não esclareceu.
+
+Mais tarde, recebeu de Rias uma mensagem curta: Sona preferia uma reunião com horário e pauta. Azazel releu e aprovou a escolha. Era mais fácil ser audacioso quando os riscos recaíam sobre outras pessoas. Era melhor que a decisão partisse de quem tinha de garantir que a escola continuasse aberta na segunda-feira.
+
+### O que um convite muda
+
+Na manhã de sábado, Price encontrou o envelope deixado pela secretaria entre as correspondências da casa. Era um pedido de reunião. Não havia ameaças nem perguntas sobre a origem dos transferidos; havia questões sobre adaptação escolar, atividades e responsáveis. Por isso ele o leu duas vezes.
 
 **Price:**
 
-— Como responsável. Eles estão matriculados. Se uma professora precisar falar com alguém porque um rapaz está doente ou atrasado, precisa existir um telefone que atenda de verdade.
+— Sona Sitri. Aqui ela assina Souna Shitori, presidente do conselho. É a estudante que está convidando a gente. A herdeira ficou de fora.
 
-Escreveu a resposta com a própria letra, riscando uma palavra errada e reescrevendo acima, aceitando o encontro em horário escolar sem prometer revelações fora do alcance. Mostrou o rascunho ao Slayer antes de enviar — o comandante apenas assentiu uma vez, lembrando que a responsabilidade seria da liderança e não dos jovens em sala —, e depois encarregou Soap e Ghost de organizarem uma escala real para avisos e ocorrências da casa. Mesmo numa operação encoberta, a escola continuava sendo uma escola.
+Ghost estava perto da janela, segurando uma caneca.
+
+**Ghost:**
+
+— E você vai responder como responsável ou como capitão?
+
+**Price:**
+
+— Como responsável. Eles estão matriculados. Alguém precisa responder por isso.
+
+Pegou papel e caneta. Uma resposta de Shockwave sairia impecável. Já bastavam os formulários. Na primeira linha, riscou uma palavra e espremeu outra por cima, na própria letra. Na segunda linha agradeceu a atenção ao bem-estar dos estudantes e sugeriu um encontro com a direção e o conselho na semana seguinte. Não prometeu explicações que não tinha autorização para oferecer.
+
+**Ghost:**
+
+— Vai contar ao Slayer?
+
+**Price:**
+
+— Antes de enviar. Mas não vou pedir ao Shockwave que revise minha caligrafia.
+
+Ghost levantou a caneca.
+
+**Ghost:**
+
+— Uma decisão sensata.
+
+Naquela mesma manhã, Rias recebeu a confirmação de Sona: o convite seguira pela secretaria e a conversa seria agendada para um dia letivo. Ao lado dela, Issei entendeu que a pergunta podia continuar aberta sem obrigá-los a vigiar uma casa inteira.
+
+### A resposta que não era uma rendição
+
+No sábado, antes de levar a carta à secretaria, Price mostrou a Slayer a minuta da resposta. O comandante leu em silêncio, ao lado de uma janela da Infinity que exibia o céu de Kuoh.
+
+**Slayer:**
+
+— Você prometeu uma reunião.
+
+**Price:**
+
+— Prometi escutar. E responder ao que couber à escola.
+
+**Slayer:**
+
+— Eles vão querer saber mais.
+
+**Price:**
+
+— Eu também quereria.
+
+Slayer devolveu a folha. Havia nela uma palavra corrigida à mão. Não se parecia com as sessenta e oito fichas impecáveis, e isso era quase um alívio.
+
+**Slayer:**
+
+— Não use os alunos como escudo para nossas perguntas. Se houver algo que precisemos explicar, a responsabilidade é nossa.
+
+**Price:**
+
+— Entendido.
+
+Do outro lado do corredor, Soap tentava convencer Ghost de que uma reunião entre pais e professores era mais assustadora do que uma missão. Ghost não respondeu. Price ouviu a última frase, guardou a carta e foi embora antes que a piada ganhasse público.
+
+Ainda faltava acertar a data. Pela primeira vez desde a chegada, porém, os dois lados tinham escolhido sentar à mesma mesa.
+
+
+### Quem assina pelos sessenta e oito
+
+Na casa pequena, a carta de Price ainda estava sobre a mesa quando Soap entrou com uma sacola de compras. Deixou pão, leite e um pacote de açúcar perto da chaleira. Olhou o envelope e, depois, o capitão.
+
+**Soap:**
+
+— Correspondência boa ou ruim?
+
+**Price:**
+
+— Responsabilidade escolar.
+
+**Soap:**
+
+— Ah. Pior que ruim.
+
+Price não riu. Sessenta e oito histórias diferentes e o nome dele no fim de cada ficha. Dar uma ordem não ia resolver aquilo.
+
+**Price:**
+
+— Se uma professora quiser saber quem vai ajudar um dos rapazes que esteja com dificuldade, eu preciso ter resposta.
+
+**Soap:**
+
+— Você não pode ajudar os sessenta e oito sozinho.
+
+**Price:**
+
+— Exatamente.
+
+Numa folha nova, Price foi anotando tudo que podia acontecer numa manhã de aula. Um aluno doente, uma convocação de responsável, uma atividade cancelada, um atraso, material esquecido. Ao lado de cada linha deixou espaço para um nome. De pouco adiantava ter a Infinity inteira à disposição se, quando a escola ligasse, ninguém atendesse ao telefone.
+
+Ghost entrou na cozinha enquanto Price escrevia.
+
+**Ghost:**
+
+— Quer dividir as tarefas?
+
+Price passou a folha para ele.
+
+**Price:**
+
+— Quero que todos saibam com quem falar. Eles podem estar representando um papel, mas a escola não é um cenário descartável.
+
+Soap pegou o pacote de açúcar e ficou olhando a lista.
+
+**Soap:**
+
+— E se alguém perguntar por que temos gente de mundos diferentes na mesma casa?
+
+**Price:**
+
+— Não inventamos uma família que não existe. Dizemos que o programa reúne estudantes de origens diferentes e que vamos responder pelas necessidades deles. O que não podemos explicar, encaminhamos à liderança.
+
+No alto da escada, ouviu-se uma discussão sobre quem havia deixado uma mochila no corredor. Price ergueu a cabeça.
+
+**Price:**
+
+— E alguém vai resolver aquilo antes que o primeiro aluno tropece.
+
+Soap foi até a porta, ainda segurando o açúcar. Ghost ficou com a folha. A rotina de uma casa com sessenta e oito transferidos exigia mais disciplina do que um formulário perfeito jamais demonstraria.
 
 <!-- fim do capítulo 9 -->
 
@@ -3486,9 +5033,9 @@ Na terça-feira, a aula de educação física do segundo ano, turma B, foi de ke
 
 Não era o habitual; o professor preferia futebol ou vôlei. Mas o clube de kendô recebera quatro inscrições na mesma semana — algo inédito fazia anos — e ele decidira aproveitar o embalo para organizar uma aula especial no dojô do ginásio.
 
-Os alunos ajoelharam-se em fileiras sobre o assoalho de madeira, com as espadas de bambu alinhadas ao lado e apenas protetor de cabeça e luvas. Na ponta da fila ficava Kiba Yuuto. Embora fosse da turma A, o professor pedira o auxílio de alguém experiente com espadas, e o "príncipe do segundo ano" — educado, paciente e admirado pela escola inteira sem que ninguém suspeitasse de que era o Cavaleiro da casa Gremory capaz de forjar lâminas do ar — aceitara na hora. Ao lado dele ajoelhava-se Xenovia, aluna da turma B que jamais reclamava de qualquer atividade envolvendo espadas, mesmo tendo deixado a Durandal embrulhada longe dali.
+Os alunos ajoelharam-se em fileiras sobre o assoalho de madeira, com as espadas de bambu alinhadas ao lado e apenas protetor de cabeça e luvas. Na ponta da fila ficava Kiba Yuuto. Embora fosse da turma A, o professor pedira o auxílio de alguém experiente com espadas, e o "príncipe do segundo ano" — educado, paciente e admirado pela escola inteira sem que ninguém suspeitasse de que era o Cavaleiro da casa Gremory capaz de criar qualquer espada que imaginasse — aceitara na hora. Ao lado dele ajoelhava-se Xenovia, aluna da turma B que jamais reclamava de qualquer atividade envolvendo espadas.
 
-Mais para o meio da fila estavam quatro transferidos: uma garota ruiva de rabo de cavalo e sorriso travesso, Erika Chiba; uma loira baixa de olhos verdes e postura reta como estátua, Arturia — chamada de Saber por conta de um suposto apelido antigo —; um rapaz sério de cabelo ruivo-escuro e olhar firme, Shirou Emiya; e um jovem tranquilo de sorriso fácil, Lay Glanzudlii.
+Mais para o meio da fila estavam quatro transferidos: uma garota ruiva de rabo de cavalo e sorriso travesso, Erika Chiba; uma loira baixa de olhos verdes e postura reta como estátua, Arturia — chamada de Saber por conta de um apelido de infância, segundo os amigos —; um rapaz sério de cabelo ruivo-escuro e olhar firme, Shirou Emiya; e um jovem tranquilo de sorriso fácil, Lay Glanzudlii.
 
 Assim que os observou ajoelhados, Kiba sentiu um aperto indefinido no estômago.
 
@@ -3520,9 +5067,9 @@ Os dois avançaram ao centro do dojô, ajustaram os protetores faciais, empunhar
 
 Erika atacou primeiro.
 
-Veio com o golpe mais básico do kendô — um corte vertical direto à cabeça —, porém numa velocidade tão seca que metade da turma só escutou o estalo seco do bambu contra bambu quando Kiba subiu a guarda. O professor arregalou os olhos.
+Veio com o golpe mais básico do kendô — um corte vertical direto à cabeça —, porém tão depressa que a maioria só ouviu o estalo do bambu contra bambu quando Kiba subiu a guarda. O professor arregalou os olhos.
 
-Kiba recuou meio passo. Não pela força do impacto, mas pela precisão do contato no pulso e no ombro: ela não batera com força máxima. Baterá exatamente na medida necessária para que ele bloqueasse sem precisar revelar o quanto realmente conseguia aparar.
+Kiba recuou um passo. Sentiu a vibração subir do punho ao ombro e entendeu o que acabara de acontecer. Erika usara a força exata para que ele pudesse se defender sem mostrar à turma do que era capaz.
 
 Ela estava se segurando.
 
@@ -3590,77 +5137,105 @@ Houve uma pausa de exatamente um segundo.
 
 — Com uma espada que tirei de uma pedra.
 
-Sorriu como quem acabara de contar uma piada boba e saiu andando pelo corredor, deixando Xenovia imóvel diante do armário segurando duas espadas de bambu.
+Sorriu como quem acabara de contar uma piada boba e saiu andando pelo corredor, deixando Xenovia imóvel diante do armário com a espada de bambu na mão, sem saber se devia ter rido.
 
-### O outro lado da aula
+### Uma conversa sem espadas
 
-No fim da tarde, enquanto guardavam os protetores após o professor pedir que voltassem na semana seguinte para auxiliar os novatos, Shirou encarou Erika sem disfarçar.
+Na saída do ginásio, Kiba encontrou Erika perto dos armários. Ela havia voltado para buscar uma garrafa de água. Shirou estava alguns passos adiante, conversando com um colega sobre o horário das aulas.
 
-**Shirou:**
-
-— "Sem bambu" foi desnecessário.
+Erika abriu um sorriso ao vê-lo.
 
 **Erika:**
 
-— Foi um convite!
+— Ei. Gostei do treino.
 
-**Shirou:**
+**Kiba:**
 
-— Foi uma ameaça dita com sorriso. — Virou-se para Saber, parada à porta. — E a parte da pedra?
+— Eu também.
 
-**Saber:**
+Esperaram um pelo outro. No dojô, àquela altura, o professor já teria anunciado o próximo exercício.
 
-— Não menti.
-
-**Shirou:**
-
-— Tampouco explicou.
-
-Saber deu de ombros num movimento mínimo, fazendo Erika cair na gargalhada. Os três caminharam até a casa pequena, onde encontraram Deadpool empoleirado no muro com um pacote aberto de salgadinhos — Price proibira terminantemente que ele fosse matriculado na Kuoh desde o dia em que Wade perguntara se podia cursar "química aplicada a explosões" como eletiva.
-
-**Deadpool:**
-
-— Duelo de bambu sem ninguém me chamar para segurar plaquinha colorida com nota? Estou profundamente ferido.
+Erika apoiou a garrafa na bancada.
 
 **Erika:**
 
-— Era uma aula normal, Wade.
+— O que eu disse no final... sobre fazer de verdade. Soou esquisito?
 
-**Deadpool:**
+O “imagina” de costume quase escapou. Nos últimos dias, Kiba começara a se perguntar quanta coisa conseguia esconder atrás das boas maneiras.
 
-— Escola cheia de gente sensata é um desperdício do meu talento artístico.
+**Kiba:**
 
-A porta da casa abriu antes que ele continuasse. O Slayer parou no batente com o comunicador na mão.
+— Soou como se você quisesse provar alguma coisa.
 
-**Slayer:**
-
-— O professor ligou agradecendo. Mas o Kiba e a outra garota saíram cheios de perguntas.
-
-Erika baixou os olhos; o recado era claro, e ela sabia que não adiantaria fingir amadorismo diante de outro espadachim treinado.
+Erika deixou o sorriso diminuir.
 
 **Erika:**
 
-— Errei na medida no final.
+— Não era isso.
 
-**Slayer:**
+**Kiba:**
 
-— Na semana que vem, volta lá e ajuda os iniciantes. Se o garoto aparecer, conversa direito com ele.
+— Então o que era?
 
-**Deadpool:**
+Ela demorou um instante.
 
-— Posso fazer as plaquinhas do treino?
+**Erika:**
 
-**Slayer:**
+— Fazia tempo que treinar com alguém não parecia tanto uma conversa. Eu gostei. Acabei falando de um jeito errado.
 
-— Faz uma proibindo armas na aula. Desenha uma caveira triste.
+Kiba assentiu. Continuava sem saber até onde ia a velocidade de Erika. Pelo menos, agora sabia por que ela tinha sorrido.
 
-Wade saiu catando canetas nos bolsos enquanto Saber escondia um sorriso discreto.
+**Kiba:**
 
-### No clube e depois
+— Eu também gostei. Só prefiro que a gente continue com bambu. É uma escola.
 
-Naquela mesma terça à tarde, na sala do Clube de Pesquisa do Oculto, Kiba relatou o treino inteiro à Rias — a calibração milimétrica dos golpes, o desafio sem bambu — enquanto Xenovia descrevia a postura de Saber e a resposta estranha sobre uma espada tirada de uma pedra.
+**Erika:**
 
-Rias ouviu tudo sentada no sofá com os dois cadernos ao lado.
+— Justo.
+
+Shirou olhou de longe, percebeu que os dois não estavam discutindo e continuou sua conversa.
+
+**Erika:**
+
+— Você participa de algum clube?
+
+**Kiba:**
+
+— Participo.
+
+**Erika:**
+
+— De kendô?
+
+**Kiba:**
+
+— Não. De pesquisa.
+
+Ela ergueu as sobrancelhas.
+
+**Erika:**
+
+— Isso eu não esperava.
+
+Kiba sorriu.
+
+**Kiba:**
+
+— Nem todo mundo é exatamente o que parece.
+
+A frase saiu antes que ele pensasse. Erika pareceu perceber o duplo sentido, mas teve a delicadeza de não perguntar.
+
+**Erika:**
+
+— Verdade.
+
+Ficaram um instante olhando os estudantes saírem do ginásio. Quando se despediram, não combinaram outro duelo. Era cedo para isso. Mas tinham conseguido conversar cinco minutos sem que nenhum dos dois precisasse esconder uma espada atrás das costas.
+
+### No clube
+
+Naquela mesma terça à tarde, na sala do Clube de Pesquisa do Oculto, Kiba relatou o treino inteiro a Rias — o cuidado dos dois em se conter, o desafio sem bambu — enquanto Xenovia descrevia a postura de Saber e a resposta estranha sobre uma espada tirada de uma pedra.
+
+Rias ouviu tudo sentada no sofá com o caderno vermelho no colo e o de matemática de Issei ao lado.
 
 **Rias:**
 
@@ -3670,29 +5245,289 @@ Rias ouviu tudo sentada no sofá com os dois cadernos ao lado.
 
 — Eles não são estudantes que praticam kendô, Buchou. São espadachins fingindo ser estudantes que praticam kendô.
 
-Da janela, onde passara a vigiar o pátio todas as tardes desde aquele segundo de revelação, Akeno virou o rosto devagar.
+Da janela, onde passara a vigiar o pátio todas as tardes desde aquele segundo de revelação, Akeno virou o rosto devagar. Nunca mais tinha visto nada.
 
 **Akeno:**
 
-— Vinte espadas, no mínimo. Estou começando a achar que contei pouco.
-
-Na tarde de quarta-feira, Kiba voltou ao dojô para entregar um formulário administrativo atrasado quando Erika separava espadas de bambu em boas condições e peças precisando de reparo. Sem protetores nem plateia, ela parou a contagem assim que ele entrou.
-
-**Erika:**
-
-— Sobre ontem... o convite "sem bambu". Desculpa. Foi um jeito torto de dizer que fazia tempo que um treino não parecia uma conversa de verdade.
-
-Kiba observou a pilha organizada por ela por um instante antes de responder.
+— Vinte espadas.
 
 **Kiba:**
 
-— Tudo bem. Só prefiro continuar com bambu. Ainda estamos numa escola.
+— Hum?
+
+**Akeno:**
+
+— Contei pelo menos vinte. Estou começando a achar que contei pouco.
+
+### O outro lado da aula
+
+No fim da tarde, Erika devolveu o protetor de cabeça ao armário do ginásio. O professor agradeceu outra vez pela demonstração e pediu que ela voltasse na semana seguinte para ajudar o clube. Ela disse que pensaria. Esperou ele sair antes de olhar para Shirou.
+
+**Shirou:**
+
+— “Sem bambu” foi desnecessário.
 
 **Erika:**
 
-— Justo.
+— Foi um convite.
 
-Quando o professor apareceu à porta, os dois já combinavam juntos uma demonstração lenta na semana seguinte para ensinar fundamentos aos novatos sem transformar o ginásio em competição. Mais tarde, no clube, Kiba contou a Rias apenas os fatos separados — o duelo técnico numa linha, o pedido de desculpas em outra, sem setas apressadas ligando os dois.
+**Shirou:**
+
+— Foi uma ameaça que você falou sorrindo.
+
+Erika passou a mão pela nuca. Gostara de Kiba. Ele entendera logo de saída que ela estava se contendo e fizera o mesmo, sem tentar se exibir para a turma. Será que o tinha assustado?
+
+**Erika:**
+
+— Já expliquei o que quis dizer. Você acha que eu devia pedir desculpa também?
+
+**Shirou:**
+
+— Você devia fazer mais vezes o que fez ali nos armários. Conversar com ele por cinco minutos sem uma espada na mão.
+
+Saber, que tinha parado na porta, olhou para os dois.
+
+**Saber:**
+
+— A moça da Durandal fez uma pergunta. Eu respondi.
+
+**Shirou:**
+
+— A parte da pedra?
+
+**Saber:**
+
+— Não menti.
+
+**Shirou:**
+
+— Você também não explicou.
+
+Saber levantou um ombro, um movimento mínimo. Erika começou a rir. Shirou suspirou, mas acabou rindo junto. Os três desceram as escadas para a casa pequena, onde as bicicletas dos transferidos ficavam alinhadas no quintal como se todos fossem voltar dali para famílias normais.
+
+Deadpool estava sentado no muro, com um saco de salgadinho equilibrado no joelho. Não vestia uniforme escolar. Price já tinha deixado claro que Wade não pisaria na Kuoh Academy como aluno depois de ele perguntar se podia declarar “química aplicada a explosões” como matéria eletiva.
+
+**Deadpool:**
+
+— Ouvi falar de um duelo de espadas de bambu. E nenhum de vocês me chamou? Estou magoado. Posso fazer uma plaquinha de pontuação na próxima? Tenho canetas coloridas.
+
+**Erika:**
+
+— Não teve pontuação. Era aula.
+
+**Deadpool:**
+
+— Isso explica por que todo mundo voltou com os mesmos dentes. Uma escola cheia de gente responsável é um desperdício da minha criatividade.
+
+Antes que Wade pudesse demonstrar sua criatividade, Slayer apareceu à porta com o comunicador na mão. Erika conhecia aquela expressão. O comandante já devia estar fazendo a conta de quantas pessoas tinham assistido à aula.
+
+**Slayer:**
+
+— O professor me ligou. Disse que você e o Kiba foram os melhores alunos que já passaram pelo dojô. Pediu que voltasse.
+
+**Erika:**
+
+— Ele ficou satisfeito, então.
+
+**Slayer:**
+
+— O professor ficou. O Kiba saiu com perguntas. A Xenovia também. O objetivo de uma aula não era fazer dois membros da Rias entenderem que temos espadachins treinados para guerra.
+
+Erika baixou os olhos. Ainda sentia no pulso a resposta de Kiba, tão clara quanto as palavras que tinham trocado nos armários.
+
+**Erika:**
+
+— Eu errei. Mas ele também percebeu que eu estava me segurando. Não ia funcionar fingir que nunca segurei uma espada.
+
+O Slayer encostou o ombro no batente. A voz perdeu o peso de ordem.
+
+**Slayer:**
+
+— Eu sei. Não estou pedindo para você virar outra pessoa. Na próxima semana, vá ao clube se quiser. Ajude o professor, ensine a turma e, se o Kiba aparecer, converse. Ele tem o direito de perguntar por que você o convidou para lutar de verdade.
+
+**Shirou:**
+
+— Foi o que eu falei.
+
+**Slayer:**
+
+— Então, pela primeira vez hoje, alguém me poupou trabalho.
+
+Deadpool ergueu a mão cheia de farelo.
+
+**Deadpool:**
+
+— Posso fazer as plaquinhas?
+
+**Slayer:**
+
+— Pode fazer uma para lembrar que é proibido entrar armado numa aula de educação física.
+
+**Deadpool:**
+
+— Isso não é uma plaquinha divertida.
+
+**Slayer:**
+
+— Faça bonita. Desenhe uma caveira triste.
+
+Wade começou a procurar canetas nos bolsos. Erika olhou para Saber, que estava tentando esconder um sorriso. Pela primeira vez desde o duelo, a ideia de encontrar Kiba outra vez parecia menos uma luta e mais uma conversa que ela devia a ele.
+
+
+### O clube depois da aula
+
+Na quarta-feira, o professor de kendô deixou uma caixa de equipamentos na porta do dojô e pediu ajuda para conferir o material antes da reunião do clube. Kiba tinha ido devolver um formulário de atividades. Erika estava ali porque aceitara ajudar os alunos novos a organizar as espadas de bambu.
+
+Nenhum dos dois vestia protetor. Não havia plateia.
+
+**Erika:**
+
+— Você voltou.
+
+**Kiba:**
+
+— Faltou uma assinatura.
+
+Ele levantou a folha. Erika examinou a prancheta, percebeu a tinta fresca e riu.
+
+**Erika:**
+
+— Uma desculpa muito elaborada.
+
+**Kiba:**
+
+— Uma desculpa administrativa. A presidente do conselho aprovaria.
+
+O professor passou entre eles, deixou a lista sobre a mesa e pediu que organizassem os equipamentos em pares. Erika começou a separar as peças pelo estado de conservação, não pelo tamanho. Kiba percebeu e a acompanhou sem precisar de instruções. Em pouco tempo havia uma pilha para os materiais em boas condições e outra para os que precisavam de reparo.
+
+**Erika:**
+
+— É mais fácil perceber quem precisa de ajuda quando ninguém está tentando ganhar.
+
+Kiba olhou para a pilha de protetores.
+
+**Kiba:**
+
+— Na hora, achei que você estava me testando.
+
+**Erika:**
+
+— Quis. Depois percebi que estava falando com alguém, não avaliando uma arma.
+
+Ela ficou séria por um instante.
+
+**Erika:**
+
+— Ontem eu expliquei o convite, mas esqueci o principal. Desculpa pelo “sem bambu”. Foi uma maneira ruim de dizer que gostei de treinar com você.
+
+**Kiba:**
+
+— Obrigado por explicar.
+
+Erika ainda esperava que ele dissesse mais alguma coisa quando Kiba retomou a contagem. Para aceitar o pedido de desculpas, não precisava exigir dela a história de sua vida.
+
+**Kiba:**
+
+— Podemos ajudar a turma a aprender os movimentos básicos na próxima aula. Sem competição.
+
+**Erika:**
+
+— Isso eu consigo fazer.
+
+Quando o professor voltou, encontrou os materiais separados e os dois discutindo se era melhor demonstrar os exercícios devagar ou deixar que cada iniciante encontrasse o próprio ritmo. Dessa vez, nenhum dos dois precisou se esforçar para parecer aluno.
+
+### Uma informação que Kiba não transformou em prova
+
+Naquela tarde, Kiba contou a Rias que Erika pedira desculpas. O clube ouviu sem interromper. Xenovia quis saber se tinham marcado outro treino. Kiba disse que não.
+
+**Xenovia:**
+
+— Então você não descobriu se ela é mais forte.
+
+**Kiba:**
+
+— Não era o assunto.
+
+Rias fechou o caderno vermelho.
+
+**Rias:**
+
+— E o que você descobriu?
+
+**Kiba:**
+
+— Que ela se importa com o que disse. Isso não explica as armas, mas importa.
+
+Akeno pousou a xícara no pires. Pela primeira vez, uma notícia sobre os transferidos não acrescentava nada à lista de suspeitas. Continuava vendo com nitidez as vinte espadas. Custava-lhe, porém, ver uma ameaça na menina que voltara ao dojô para pedir desculpas.
+
+**Rias:**
+
+— Vamos registrar as duas coisas separadas.
+
+Kiba assentiu. No caderno, Rias escreveu a observação do duelo numa linha e o pedido de desculpas em outra. Não havia seta ligando uma à outra. Ainda não.
+
+
+### O professor não queria campeões
+
+Na semana seguinte, o professor de educação física encontrou Kiba no corredor, ficha do clube de kendô em punho. Pela cara dele, já tinha respondido uma vez a mais à pergunta sobre a revanche.
+
+**Professor:**
+
+— Desde terça-feira todo mundo quer saber quem ganharia se vocês não tivessem parado.
+
+**Kiba:**
+
+— Não era uma competição, professor.
+
+**Professor:**
+
+— Eu sei. Só que é difícil convencer uma turma disso quando dois alunos parecem tão bons.
+
+Kiba pensou em Erika e no pedido de desculpas. O que mais lhe interessara naquele encontro não tinha sido a velocidade de um golpe, e sim a decisão dela de voltar para conversar.
+
+**Kiba:**
+
+— Podemos fazer uma demonstração diferente.
+
+**Professor:**
+
+— Como assim?
+
+**Kiba:**
+
+— Mostrar como alguém aprende. Com erros, correções e tempo. Sem tentar impressionar.
+
+O professor ficou olhando para ele, depois sorriu.
+
+**Professor:**
+
+— Isso seria uma aula de verdade.
+
+Kiba encontrou Erika perto do dojô. Ela ouviu a proposta e não perguntou quem seria o adversário. Perguntou apenas quantos iniciantes estariam presentes e de quanto espaço precisariam.
+
+**Erika:**
+
+— Você quer ensinar devagar.
+
+**Kiba:**
+
+— Quero que ninguém ache que precisa ser como nós para começar.
+
+**Erika:**
+
+— Eu consigo fazer isso. Mas talvez eu tenha de pedir desculpas ao professor por transformar a última aula num espetáculo.
+
+**Kiba:**
+
+— Ele prefere que você ajude a turma na próxima.
+
+O professor apareceu à porta e ouviu a última frase.
+
+**Professor:**
+
+— Prefiro mesmo. E vocês vão me prometer que nenhum iniciante sai achando que precisa saber tudo de uma vez.
+
+Os dois prometeram. Quando os primeiros alunos entraram, encontraram Kiba e Erika guardando o material danificado. Ninguém perguntou pela revanche. Para o professor, a aula já começava bem.
 
 <!-- fim do capítulo 10 -->
 
@@ -3702,7 +5537,7 @@ Quando o professor apareceu à porta, os dois já combinavam juntos uma demonstr
 
 Koneko Toujou percebeu na quarta-feira da semana seguinte, durante a troca de aulas no corredor do primeiro andar.
 
-Caminhava devagar da sala de música para a de matemática com o livro apoiado no braço e um pacote de balas de morango na mão. Como a mais nova, a mais baixa e a mais silenciosa do clube, passava despercebida como uma garota fofa de olhar impassível que comia doces demais. Ninguém costumava puxar conversa à toa com ela.
+Caminhava devagar da sala de música para a de matemática com o livro apoiado no braço e um pacote de balas de morango na mão. Era a mais nova, a mais baixa e a mais calada do clube. Em consumo diário de doces, ganhava da escola inteira. Os colegas a achavam uma graça, pelo menos até ela olhar de volta. Poucos se arriscavam a puxar conversa.
 
 O corredor fervilhava de alunos. Vindo no sentido contrário surgiu um rapaz solitário do terceiro ano: cabelos pretos caídos na testa, rosto fino, olhar cansado de quem dorme pouco, uniforme comum. Sung Jin-Woo — ela reconhecera o nome da lista que Rias mostrara a todos.
 
@@ -3710,13 +5545,13 @@ Ele passou ao lado dela.
 
 E Koneko estacou no meio do fluxo, com a bala parada a meio caminho da boca. Um aluno do segundo ano esbarrou nas suas costas, pediu desculpas apressado e seguiu andando; ela mal sentiu.
 
-Não fora nada que seus olhos tivessem visto. Fora uma sensação funda sob a pele — ligada à natureza que ela costumava esconder, à sua irmã, ao que existia por baixo daquele uniforme comum.
+Não fora nada que seus olhos tivessem visto. Começara como um cheiro, mas logo ela o sentiu por baixo da pele — ligada à natureza que ela costumava esconder, à sua irmã, ao que existia por baixo daquele uniforme comum.
 
 A sombra dele.
 
 Estendida à frente dos sapatos dele pela luz inclinada da janela, a sombra de Sung Jin-Woo tinha gente dentro. Muita gente. Um exército inteiro perfilado em silêncio no escuro, aguardando ordens — e todos lá dentro tinham percebido no mesmo instante que ela sentira, e virado a cabeça em sua direção.
 
-Koneko deu um passo involuntário para trás. Jin-Woo sequer diminuiu o ritmo, dobrou o corredor e sumiu. Ela guardou a bala no bolso e assistiu à aula de matemática inteira sem ouvir uma palavra do professor.
+Koneko deu um passo involuntário para trás. Jin-Woo sequer diminuiu o ritmo, dobrou o corredor e sumiu. Só o sinal a tirou dali. Sem dizer nada a ninguém, guardou a bala no bolso e assistiu à aula de matemática inteira sem ouvir uma palavra do professor.
 
 ### De longe
 
@@ -3724,7 +5559,7 @@ Issei tentara seguir um transferido e fracassara — Koneko sabia disso muito be
 
 Ela não pretendia cometer o mesmo erro. Ainda assim, cometeu um parecido ao decidir ir atrás de resposta sozinha antes de avisar o grupo.
 
-Na quinta-feira, saiu dez minutos antes pelo portão da frente, contornou o quarteirão, subiu o muro baixo nos fundos da lavanderia e avançou pelos telhados, ocultando-se atrás de caixas d'água e platibandas. Lá de cima, acompanhou Jin-Woo a dois quarteirões de distância seguindo o trajeto desenhado dezenas de vezes no caderno da Rias. Ele não olhou para o alto uma única vez.
+Na quinta-feira, saiu dez minutos antes pelo portão da frente, contornou o quarteirão, subiu no muro atrás da loja de conveniência e saltou para o telhado da lavanderia. Dali passou para a casa vizinha e seguiu pelo alto, ocultando-se atrás de caixas d'água e platibandas. Lá de cima, acompanhou Jin-Woo a dois quarteirões de distância seguindo o trajeto marcado por setenta e quatro trajetos no caderno da Rias. Ele não olhou para o alto uma única vez.
 
 Na rua estreita, Koneko agachou atrás de uma antena de TV quatro casas antes da residência pequena. Lá embaixo, Jin-Woo abriu o portãozinho, pisou no retalho de grama e parou diante da porta procurando a chave no bolso.
 
@@ -3736,39 +5571,119 @@ Jin-Woo destrancou a porta e entrou. Koneko permaneceu agachada atrás da antena
 
 ### O que ela contou
 
-De volta ao prédio velho, Koneko encontrou Issei no corredor segurando o caderno de matemática. Não inventou rodeios.
+Na quinta-feira, depois de observar Jin-Woo entrar na casa, Koneko voltou à escola pelo caminho comum. A bolsa parecia mais pesada, embora só tivesse um livro e um pacote de balas. No corredor do clube encontrou Issei, que carregava o caderno de matemática.
 
 **Koneko:**
 
-— Preciso contar uma coisa. Mas não sei explicar direito.
+— Preciso contar uma coisa. Não sei explicar.
 
-Issei parou na hora, ouvindo em silêncio enquanto ela descrevia as presenças dentro da sombra no corredor e o movimento no gramado naquela tarde. Quando admitiu que o observara do telhado sem avisar ninguém antes, Issei não fez piada nenhuma.
+Issei parou imediatamente.
 
 **Issei:**
 
-— Eu fiz exatamente a mesma burrada. Vamos entrar juntos. A gente anota só o que você sentiu e o que viu de fato, sem inventar o resto.
+— Eu também não sabia explicar o que Ddraig sentiu. Kiba me ajudou a separar o que eu sabia do que eu achava.
 
-Abriu o caderno e anotou com ela três frases curtas — o corredor de quarta, a sombra se movendo na quinta, a falta de explicação — incluindo a própria decisão errada de segui-lo sozinha. Diante da porta da sala do clube, Koneko hesitou por um segundo; Issei apenas segurou a maçaneta e esperou que ela entrasse no próprio tempo.
+Koneko contou do corredor de quarta-feira. Disse que sentira pessoas dentro da sombra de Jin-Woo, que as presenças haviam notado sua percepção e que ela se assustara. Depois contou que, na quinta, observara o transferido à distância e vira a sombra se mover. Quando chegou à parte do telhado, a voz ficou ainda mais baixa.
 
-Sentada no sofá enquanto Akeno servia o chá, Koneko contou tudo sem esconder a ida pelos telhados. Rias perguntou imediatamente se Jin-Woo a ameaçara ou se alguém a seguira de volta; diante da dupla negativa, soltou o ar aliviada.
+**Issei:**
+
+— Você foi atrás dele?
+
+**Koneko:**
+
+— Não cheguei perto. Mas fui.
+
+Issei se lembrou da voz de Riley a meio metro da nuca. A última coisa que lhe passou pela cabeça foi fazer piada.
+
+**Issei:**
+
+— Eu fiz a mesma coisa. E não gostei quando me mandaram parar, embora eles estivessem certos.
+
+Koneko levou a mão ao pacote de balas, mas não abriu.
+
+**Koneko:**
+
+— A Buchou está cansada.
+
+**Issei:**
+
+— Eu sei. Só que, se escondermos isso, vamos repetir o meu erro. Posso entrar com você.
+
+**Koneko:**
+
+— Eu não tenho prova.
+
+**Issei:**
+
+— Você tem o que sentiu. A gente pode dizer só isso.
+
+Abriu o caderno e pulou uma linha entre cada frase.
+
+*Quarta. Koneko sentiu presenças na sombra de Jin-Woo.*
+
+*Quinta. Viu a sombra se mexer sozinha.*
+
+*Não sabe explicar o que sentiu.*
+
+Acrescentou que ela tinha seguido Jin-Woo sem falar com Rias antes. Só fechou o caderno quando Koneko terminou de ler e assentiu.
+
+Na porta do clube, hesitou uma única vez. Issei não tentou falar por ela. Apenas abriu a porta e esperou.
+
+Rias estava junto ao sofá. Enquanto Akeno arrumava o chá, Koneko se sentou, pacote de balas entre as mãos, e contou tudo de novo. Dessa vez, a voz não baixou quando chegou à parte do telhado.
 
 **Rias:**
 
-— Obrigada por contar a verdade e por não transformar impressão em certeza. Mas ninguém deste clube sai atrás deles sozinho outra vez. Se não houve ameaça nenhuma, não vamos tratá-lo como inimigo.
+— Ele fez alguma coisa contra você?
+
+**Koneko:**
+
+— Não.
+
+**Rias:**
+
+— Alguém seguiu você na volta?
+
+**Koneko:**
+
+— Também não.
+
+**Rias:**
+
+— Obrigada por vir até mim. E obrigada por não dizer que sabe mais do que sabe.
+
+**Koneko:**
+
+— Eu devia ter contado antes de ir atrás dele.
+
+**Rias:**
+
+— Devia. Não quero que nenhum de vocês faça isso sozinho. Se ele não ameaçou ninguém, nós não vamos transformar a curiosidade em motivo para persegui-lo.
+
+Issei olhou para o caderno. Pela primeira vez, as anotações não eram uma lista de alvos a observar: eram perguntas que o grupo podia discutir com cuidado.
 
 **Akeno:**
 
-— E se ele notou que você percebeu algo, talvez também esteja se perguntando quem nós somos.
+— Se ele percebeu que alguém o observava, talvez também esteja se perguntando quem somos nós.
 
-Koneko concordou em silêncio enquanto tomava o chá quente com as duas mãos. Pela primeira vez, o medo daquela sombra parecia dividir espaço com cautela.
+Koneko assentiu. A ideia não fazia o exército escondido parecer menor, mas mudava alguma coisa. Havia outra pessoa do outro lado do mistério.
+
+Rias fechou o caderno e passou o chá para Koneko. Ninguém exigiu que ela repetisse a experiência. Ninguém sugeriu uma nova vigia. Ela tomou o primeiro gole com as duas mãos em volta da xícara.
+
+### O que Jin-Woo escolheu não fazer
+
+À noite, Jin-Woo ainda pensava no instante em que todos os seus soldados tinham virado a cabeça para uma menina de cabelo branco. O que ela teria entendido daquilo? Sentir as sombras era uma coisa. Saber o que havia nelas era outra.
+
+Por pouco não falara com ela no portão. Mas, se a garota já se assustara no corredor, como se sentiria ao ouvi-lo chamá-la do esconderijo a quatro casas de distância? Fora a Kuoh para estudar. Não precisava mostrar a todos o que era capaz de fazer.
+
+Seu silêncio também tinha um custo: a menina continuaria imaginando o que havia visto. Jin-Woo sabia disso. Por enquanto, preferia conter os soldados e deixar que as perguntas seguissem o caminho que os próprios estudantes escolhessem.
 
 ### O exército quieto
 
-Naquela mesma noite, no quarto verdadeiro do segundo andar da casa pequena, Sung Jin-Woo estava estirado na cama de casaco preto e botas, com a camuflagem desligada, fitando o teto.
+No quarto de verdade do segundo andar da casa pequena, Sung Jin-Woo estava estirado na cama de casaco preto e botas, com a camuflagem desligada, fitando o teto.
 
 Ele sabia.
 
-Sentira a garota miúda de cabelo claro parar no corredor de quarta-feira e notara as sombras virarem o rosto lá dentro — reconhecendo nela um rastro antigo, não humano, de natureza bestial que nem seus soldados sabiam nomear. E sentira perfeitamente a vigia dela em cima do telhado na quinta. Não olhara para cima porque suas sombras enxergavam por ele, e não a abordara na calçada para não assustá-la à toa.
+Sentira a garota miúda de cabelo claro parar no corredor de quarta-feira e notara as sombras virarem o rosto lá dentro — reconhecendo nela um rastro antigo, não humano, de natureza bestial que nem seus soldados sabiam nomear. E sentira perfeitamente a vigia dela em cima do telhado na quinta. Não olhara para cima porque suas sombras enxergavam por ele, mesmo com os olhos dele voltados para a porta.
 
 Ergueu a mão diante da lâmpada do quarto e encarou a silhueta projetada na parede.
 
@@ -3784,11 +5699,71 @@ Falou baixo, quase num murmúrio firme.
 
 A sombra não respondeu. Mas recolheu-se inteira ao contorno exato de uma mão imóvel — e, nas profundezas escuras dentro dela, um exército inteiro abaixou a cabeça.
 
-### Sexta-feira
+### A menina que percebeu
 
-Na manhã seguinte, Koneko chegou mais cedo à escola. Ajudando Kiba a recolher cadeiras no pátio, dividiu uma bala com ele e admitiu que tentara achar uma prova sozinha para poupar Rias, acabando por preocupá-la ainda mais. Kiba apenas lembrou que eles próprios também guardavam segredos.
+Na sexta, Koneko chegou à escola com as balas de morango ainda guardadas na mochila. Dormira melhor do que esperava. O que a incomodava à luz do dia era lembrar que tinha subido num telhado para vigiar alguém que nunca lhe fizera mal.
 
-Horas depois, junto à máquina de bebidas do corredor, deu de cara com Jin-Woo. O silêncio suspendeu-se entre os dois por dois segundos; desta vez, nenhuma sombra no chão se moveu fora do lugar. Koneko segurou a alça da mochila e fez uma reverência breve de aluna mais nova.
+No pátio, encontrou Kiba ajudando um professor a recolher cadeiras depois de uma atividade. Ficou perto até ele perceber sua presença.
+
+**Kiba:**
+
+— Bom dia, Koneko. Aconteceu alguma coisa?
+
+Koneko tentou resumir a dúvida numa frase só.
+
+**Koneko:**
+
+— Como você sabe quando alguém é perigoso?
+
+Kiba colocou a última cadeira no lugar.
+
+**Kiba:**
+
+— Às vezes não sei. Acho que a dificuldade está justamente aí.
+
+**Koneko:**
+
+— Se alguém esconde uma coisa, isso não significa que vai atacar.
+
+**Kiba:**
+
+— Não. Nós também escondemos coisas.
+
+Koneko olhou para o chão. A sombra do banco se estendia até perto de seus sapatos, perfeitamente normal. Mesmo assim, era difícil não se lembrar do corredor.
+
+**Koneko:**
+
+— Ontem eu disse à Buchou que segui um aluno. Ela não ficou brava.
+
+**Kiba:**
+
+— Ela deve ter ficado preocupada.
+
+**Koneko:**
+
+— Ficou.
+
+Kiba esperou. Não tentou adivinhar o nome do estudante nem a natureza da descoberta.
+
+**Koneko:**
+
+— Acho que queria uma prova para ela não se preocupar. E fiz ela se preocupar mais.
+
+**Kiba:**
+
+— Então da próxima vez você pode contar a pergunta antes de sair procurando a resposta.
+
+Ela assentiu. Ficou mais um instante e tirou uma bala do pacote. Ofereceu outra a Kiba, que agradeceu. Quando se afastou, já não estava repassando a conversa à procura de algo que devia ter guardado para si.
+
+### A sombra no corredor de sexta
+
+Depois da segunda aula, Jin-Woo encontrou um aviso da secretaria sobre a reunião de adaptação dos transferidos. O papel não exigia uma resposta dele; o responsável pelo programa já recebera uma carta. Mesmo assim, leu com atenção. Havia ali um esforço para tratar seus colegas como estudantes de verdade, não como um grupo uniforme sem rosto.
+
+No corredor, viu Koneko junto à máquina de bebidas. Ela o percebeu também. O silêncio entre os dois durou apenas alguns segundos, mas Jin-Woo reconheceu a mesma atenção cautelosa de quarta-feira.
+
+Dessa vez, seus soldados permaneceram quietos.
+
+Koneko segurou a alça da mochila. Poderia fingir que não o conhecia. Poderia perguntar o que estava escondido no chão. Em vez disso, fez uma reverência breve, como faria com qualquer colega mais velho.
 
 **Koneko:**
 
@@ -3798,7 +5773,176 @@ Horas depois, junto à máquina de bebidas do corredor, deu de cara com Jin-Woo.
 
 — Bom dia.
 
-Seguiu andando sem perguntas. Antes de voltar para a casa dos Hyoudou com Issei e Asia, Koneko parou à porta entreaberta do conselho estudantil para perguntar a Sona se os transferidos tinham acesso livre a qualquer clube da escola, recebendo uma confirmação tranquila e a indicação do quadro de avisos. No clube, Rias registrou o cumprimento normal na mesma página das anotações sobre a sombra — mantendo fatos e hipóteses separados enquanto a rotina da escola seguia em frente.
+Ele continuou caminhando, sem fazer perguntas. Koneko ficou perto da máquina, ouvindo os passos se afastarem. Na faixa de sol junto à janela, a sombra acompanhou os passos dele até a curva do corredor. Koneko confiava no que sentira na quarta. Naquela manhã, porém, tudo o que tinha para contar cabia em duas palavras.
+
+Quando Issei a encontrou na saída da aula, ela contou o cumprimento.
+
+**Issei:**
+
+— E ele falou com você?
+
+**Koneko:**
+
+— Falou. Duas palavras.
+
+**Issei:**
+
+— Isso parece um começo.
+
+Koneko abriu o pacote de balas.
+
+**Koneko:**
+
+— É só bom dia, Issei-senpai.
+
+**Issei:**
+
+— Às vezes é assim que começa.
+
+Ela não respondeu. Mas, no clube, acrescentou ao registro de Rias que Jin-Woo a cumprimentara normalmente. Akeno anotou a informação na mesma página em que estava a primeira observação, sem apagar nenhuma. Era importante que o caderno pudesse guardar as duas coisas.
+
+### O que pode ser dito
+
+Mais tarde, Rias reuniu o clube por alguns minutos. Se outro aluno percebesse alguma coisa e viesse perguntar, o que diriam?
+
+**Rias:**
+
+— Ninguém vai espalhar boatos sobre os transferidos. E ninguém vai tentar forçar uma revelação.
+
+Xenovia cruzou os braços.
+
+**Xenovia:**
+
+— Mas se houver algum risco real?
+
+**Rias:**
+
+— Nós agimos diante do risco. Não antes, só porque alguém nos causa estranheza.
+
+**Akeno:**
+
+— Podemos continuar observando a escola como sempre fazemos. Só precisamos lembrar que há pessoas dos dois lados.
+
+Issei concordou. Ainda não sabia quem era Jin-Woo nem de onde vinham os sinais percebidos por Ddraig. Tinha prometido não esconder dúvidas e começava a entender que isso também incluía aceitar quando seus amigos não tinham respostas.
+
+Koneko girou a última bala entre os dedos. Se alguém lhe perguntasse agora pela irmã, ou pelo que ela própria era, nem saberia por onde começar. Talvez Jin-Woo tivesse tanta dificuldade quanto ela. Ia ter de aguentar a curiosidade sem fazer dela uma acusação.
+
+**Koneko:**
+
+— Se eu sentir alguma coisa de novo, conto primeiro.
+
+Rias fez um pequeno aceno.
+
+**Rias:**
+
+— É tudo que eu peço.
+
+No fim da reunião, Issei perguntou se podia guardar a cópia de sua anotação no caderno de matemática. Rias permitiu, desde que ele marcasse claramente quais frases eram observações e quais eram impressões. Ele escreveu «não confirmado» na margem, numa letra grande demais.
+
+Koneko viu e pensou que às vezes a palavra mais importante de uma página era justamente aquela.
+
+### O que um relato muda
+
+Ao fim da tarde, Rias deixou na mesa do clube o caderno vermelho, o de matemática e a lista de horários das reuniões escolares. Pela primeira vez em dias, ia voltar para casa sem aquela pilha.
+
+**Akeno:**
+
+— Você vai continuar anotando tudo?
+
+**Rias:**
+
+— Vou. Mas quero parar de tratar cada linha como se fosse uma sentença.
+
+Ela apontou para o registro sobre Jin-Woo. Havia três observações de Koneko, uma decisão errada de segui-lo e um cumprimento normal no corredor. O que faltava era justamente a explicação.
+
+**Akeno:**
+
+— O que fazemos com uma página que termina em pergunta?
+
+**Rias:**
+
+— Guardamos a pergunta. E deixamos que a resposta venha de uma conversa, se ela acontecer.
+
+Issei entrou com Asia, trazendo uma caixa de biscoitos da cozinha. Koneko pegou um antes de sentar. O clube parecia mais tranquilo, embora nada de importante tivesse sido esclarecido.
+
+**Asia:**
+
+— Vocês estão falando dos alunos novos?
+
+**Rias:**
+
+— Estamos falando de como recebê-los sem esquecer que são alunos.
+
+Asia assentiu. Aquilo fazia sentido para ela. Sempre acreditara que a primeira obrigação diante de alguém desconhecido era perguntar se precisava de alguma coisa.
+
+**Koneko:**
+
+— Eu disse bom dia para ele.
+
+Asia pareceu contente.
+
+**Asia:**
+
+— Então amanhã talvez diga de novo.
+
+Amanhã era sábado. Koneko quase corrigiu Asia, mas gostou de imaginar a segunda-feira. Podia dizer bom dia outra vez só porque tinha cruzado com ele no corredor.
+
+Rias reuniu as folhas e anotou uma última regra na capa do caderno: «Distinguir observação, hipótese e decisão». Issei leu por cima de seu ombro.
+
+**Issei:**
+
+— Você podia escrever também «não seguir ninguém sem conversar com o grupo».
+
+**Rias:**
+
+— Posso. Inclusive porque você já sabe a importância disso.
+
+Ele fez uma careta, mas concordou. Koneko terminou o biscoito. Não protestou contra a regra. Era mais fácil respeitá-la depois de ter sido ouvida.
+
+
+### Um lugar na escola
+
+Antes de ir embora, Koneko passou diante da sala do conselho estudantil. A porta estava entreaberta. Tsubaki organizava pastas em um armário e Sona lia uma lista de atividades.
+
+Sona levantou os olhos ao perceber Koneko no corredor.
+
+**Sona:**
+
+— Precisa de alguma coisa?
+
+**Koneko:**
+
+— Não. Só estava passando.
+
+Ela hesitou. Havia passado dois dias tentando transformar um desconhecido em resposta. Agora via alguém organizando questões pequenas para alunos que talvez também se sentissem deslocados.
+
+**Koneko:**
+
+— Os transferidos podem entrar em qualquer clube?
+
+**Sona:**
+
+— Desde que cumpram as regras e haja vagas, como todos os outros. Por quê?
+
+**Koneko:**
+
+— Curiosidade.
+
+Sona não insistiu. Mostrou o quadro de avisos, com horários e nomes dos professores responsáveis. Koneko agradeceu e continuou pelo corredor.
+
+Não fazia ideia de qual clube Jin-Woo escolheria, se é que queria entrar em algum. Tampouco ia perguntar por ele. Ali, diante daquele quadro, cabia a ele decidir o que os colegas iam conhecer primeiro a seu respeito.
+
+Na saída, encontrou Issei esperando Asia junto ao portão. Ele perguntou por que estava demorando. Koneko respondeu que tinha ido olhar os avisos.
+
+**Issei:**
+
+— Alguma coisa interessante?
+
+**Koneko:**
+
+— Os clubes continuam abertos.
+
+Pela cara de Issei, era a notícia mais sem graça que ela já trouxera. Koneko não explicou. Depois daquela semana, saber que algumas coisas continuavam como sempre lhe parecia uma ótima descoberta.
 
 <!-- fim do capítulo 11 -->
 
@@ -3826,7 +5970,7 @@ Asia já cruzava o parquinho correndo antes mesmo de pensar.
 
 Ajoelhou-se na areia ao lado dela e, esquecendo por completo que estava em local aberto numa cidade humana, pousou as duas mãos sobre o ferimento.
 
-As mãos acenderam em verde-claro. Os anéis nos dedos de Asia brilharam com a luz morna e serena do *Twilight Healing* — o dom sagrado que já a fizera ser chamada de santa, depois de bruxa, e depois de nada. Em cinco segundos, o sangue sumiu, o corte fechou e a pele voltou lisa como antes.
+As mãos acenderam em verde-claro. Os dois anéis nos dedos de Asia brilharam com a luz morna e serena do *Twilight Healing* — a Sacred Gear que possuía desde criança e que já a fizera ser chamada de santa, depois de bruxa, e depois de nada. Em cinco segundos, o sangue sumiu, o corte fechou e a pele voltou lisa como antes.
 
 Asia recolheu as mãos. A luz apagou.
 
@@ -3854,7 +5998,7 @@ Asia piscou.
 
 **Ellie:**
 
-— Doeu em você? Porque quando a Boo... quer dizer, quando alguém que eu conheço faz uma coisa assim, às vezes cansa.
+— Doeu em você? Porque quando a Boo... quer dizer, quando alguém que eu conheço faz uma coisa assim, às vezes dói.
 
 Asia ficou sem fala. Nunca ninguém reagira diante dela daquele jeito — sem medo, sem desconfiança, com a empolgação leve de quem assiste a um truque divertido numa festa.
 
@@ -3864,7 +6008,15 @@ Asia ficou sem fala. Nunca ninguém reagira diante dela daquele jeito — sem me
 
 **Ellie:**
 
-— Que bom! — Levantou-se sacudindo a areia do short, dobrou o joelho duas vezes para testar e sorriu. — Nem dói mais. Obrigada. Eu sou a Ellie.
+— Que bom! — Levantou-se sacudindo a areia do short, dobrou o joelho duas vezes para testar e sorriu. — Nem dói mais. Obrigada.
+
+**Asia:**
+
+— De nada.
+
+**Ellie:**
+
+— Eu sou a Ellie.
 
 **Asia:**
 
@@ -3878,13 +6030,27 @@ Asia ficou sem fala. Nunca ninguém reagira diante dela daquele jeito — sem me
 
 — Igual o continente.
 
-Riram juntas. Asia apressou-se em acreditar que a garotinha devia ter tomado a luz por uma lanterna escondida ou coisa de mágica infantil — mal sabendo que, onde Ellie morava, havia gente que sacava espadas do ar, uma moça que virava dragão, uma ursa maior que uma carroça dormindo sob a mesa e uma fita viva no próprio pulso.
+Riram juntas. Asia apressou-se em acreditar que a garotinha devia ter tomado a luz por uma lanterna escondida ou coisa de mágica infantil — mal sabendo que, onde Ellie morava, havia gente que sacava espadas do ar, uma moça que virava dragão, uma ursa do tamanho de um carro dormindo sob a mesa e uma fita viva no próprio pulso. Mesmo que a menina contasse, pensou Asia, quem acreditaria? Para Ellie, a luz verde mal entrava na lista das coisas mais estranhas daquela semana.
 
-Passaram uma hora inteira juntas: Ellie ensinou a escalar o trepa-trepa por fora, Asia cantou uma cantiga antiga num idioma que Ellie não conhecia e ambas apostaram altura nos balanços até Asia pedir arrego rindo. Quando o sol começou a baixar, Ellie saltou da corrente.
+Passaram uma hora inteira juntas: Ellie ensinou a escalar o trepa-trepa por fora, Asia cantou uma cantiga antiga num idioma que Ellie não conhecia e ambas apostaram altura nos balanços até Asia se assustar com a altura e parar. Ellie continuou sozinha, rindo. Quando o sol começou a baixar, Ellie saltou da corrente.
 
 **Ellie:**
 
-— Preciso ir antes de escurecer, senão minha mãe briga. Você vem na sexta que vem?
+— Preciso ir antes de escurecer, senão minha mãe briga.
+
+**Asia:**
+
+— Você mora perto?
+
+**Ellie:**
+
+— Mais ou menos.
+
+Ela espiou a fileira de árvores na divisa do parque.
+
+**Ellie:**
+
+— Você vem semana que vem?
 
 **Asia:**
 
@@ -3900,7 +6066,7 @@ Correu em direção à fileira de árvores grossas que separava o parquinho da r
 
 Atrás dos troncos, a sombra de uma árvore mais larga se moveu.
 
-Não era sombra de árvore: era Wilbeck, deixado ali por Elijah antes da aula porque Alice só autorizara a saída ao parquinho se alguém de confiança fosse junto. Ao lado dele, encolhida no mato, estava Boo — usando uma coleira preta adaptada por V com luzinha azul discreta que, vista de fora, transformava uma ursa gigante num cão peludo cochilando na moita.
+Era Wilbeck, a sombra de Elijah. Ellie tinha avistado o parquinho da janela do convés e insistido tanto que Alice concordara, desde que alguém fosse junto. Mas, naquela manhã, todos em quem confiava tinham aula. Antes de sair, Elijah mandara Wilbeck acompanhar a menina. Desde então ele vigiava, sem rosto nem forma, rente às raízes. Ao lado dele, encolhida no mato, estava Boo — usando uma coleira preta com uma luzinha azul. Na semana anterior, V adaptara uma Data Glove ao pescoço da ursa. Quem olhasse para a moita veria um cachorro grande e peludo cochilando.
 
 Quando Ellie caiu, os dois tinham erguido a cabeça na hora. Quando Asia correra, haviam parado. E, quando a luz verde curara o joelho sem causar dor, Wilbeck observara em silêncio e deixara acontecer.
 
@@ -3914,7 +6080,13 @@ A ursa soltou um bufo grave que a coleira traduziu para fora como um latido comu
 
 ### Em casa
 
-Durante o jantar no convés quatro, Ellie contou tudo sem tomar fôlego até apoiar a perna inteira em cima da mesa para provar.
+No jantar do convés quatro, enfim era a vez de Ellie contar uma história que a família ainda não conhecia.
+
+**Ellie:**
+
+— ...e aí ela pôs as mãos assim, ó, bem aqui no meu joelho. Ficou tudo verde, mãe! Parecia uma lanterna, só que quentinha, e aí o ralado sumiu. Olha!
+
+Pôs a perna em cima da mesa. Alice a tirou de lá.
 
 **Alice:**
 
@@ -3922,7 +6094,13 @@ Durante o jantar no convés quatro, Ellie contou tudo sem tomar fôlego até apo
 
 **Ellie:**
 
-— Mas olha, mãe! Sumiu tudo! Ela se chama Asia, igual ao continente, e canta uma música linda! Posso ir sexta que vem de novo?
+— Mas olha, mãe! Sumiu tudo!
+
+Alice olhou. Nem sinal do ralado.
+
+**Ellie:**
+
+— Ela se chama Asia, igual ao continente, e canta uma música linda! Posso ir sexta que vem de novo?
 
 Alice olhou para Reynolds, que parara o garfo no ar. Na cadeira ao lado, Elijah fechara a expressão de repente.
 
@@ -3936,43 +6114,341 @@ Alice olhou para Reynolds, que parara o garfo no ar. Na cadeira ao lado, Elijah 
 
 **Elijah:**
 
-— É da minha escola. Anda com o garoto de cabelo castanho no clube daquela ruiva do prédio velho.
+— É da minha escola.
 
-No pulso da menina, o Laço deu dois toques rápidos — *estou aqui* — e logo em seguida mais dois, bem lentos. Ninguém precisou traduzir o sinal novo: *presta atenção*.
+**Ellie:**
 
-Naquela noite, Reynolds desceu ao convés da 141 para relatar tudo a Price e Arthur. Os dois ouviram em silêncio até ele terminar.
+— Sério?!
 
-**Price:**
+**Elijah:**
 
-— E ninguém mais viu?
+— Anda com o garoto de cabelo castanho no clube daquela ruiva do prédio velho.
+
+No pulso da menina, o Laço deu dois toques rápidos — *estou aqui* — e logo em seguida mais dois, bem lentos. Ninguém tinha combinado o significado dos dois toques lentos. Mesmo assim, todos à mesa tiveram a mesma impressão. *Presta atenção.*
+
+### O que Asia escolheu dizer
+
+Mais cedo, a caminho dos Hyoudou, Asia só percebeu que tinha atravessado duas vezes a mesma rua quando se viu de volta à calçada de onde saíra. Ainda pensava na maneira como Ellie tinha recebido a luz verde. A menina não tinha exigido uma explicação nem perguntado por que Asia fizera algo impossível. Quisera saber se doía. Depois agradecera e a chamara para brincar.
+
+Quando entrou na cozinha dos Hyoudou, encontrou Issei procurando alguma coisa no armário.
+
+**Issei:**
+
+— Asia? Você demorou. Está tudo bem?
+
+**Asia:**
+
+— Está. Eu conheci uma menina no parquinho.
+
+Issei tirou a cabeça do armário. Encontrar alguém novo normalmente não deixava Asia tão pensativa.
+
+**Issei:**
+
+— Ela foi legal?
+
+**Asia:**
+
+— Muito. Ela se chama Ellie. Caiu brincando e eu usei minha cura nela.
+
+Issei deixou o pacote que segurava sobre a mesa.
+
+**Issei:**
+
+— Alguém viu?
+
+**Asia:**
+
+— Ela viu. Não tinha mais ninguém perto. E acho que não ficou assustada.
+
+Issei puxou uma cadeira. Quantos anos? Que roupa usava? Pra que lado tinha ido? E a família? Lembrou-se do caderno, da rua da fábrica e de Riley atrás dele. Fez uma pergunta só.
+
+**Issei:**
+
+— Você ficou assustada?
+
+Asia pareceu surpresa. Pensou antes de responder.
+
+**Asia:**
+
+— No começo. Eu achei que ela fosse me tratar como as pessoas me tratavam antes. Mas ela me agradeceu.
+
+Issei sentou na cadeira em frente. Não entendia inteiramente o passado de Asia. Sabia apenas que ela guardava lembranças difíceis e que uma pergunta insistente podia fazer uma boa tarde parecer um interrogatório.
+
+**Issei:**
+
+— Então você fez uma amiga.
+
+**Asia:**
+
+— Acho que sim. Ela quer me encontrar na sexta que vem.
+
+**Issei:**
+
+— A gente pode contar para a Buchou que você usou sua Sacred Gear perto de uma desconhecida. Não porque você fez algo errado ao ajudar, mas porque é bom ela saber.
+
+Asia assentiu. Se ficasse calada por medo da reação de Rias, estaria fazendo justamente o que pedira a Issei que não fizesse.
+
+**Asia:**
+
+— Eu queria contar. Só não quero que a Rias ache que Ellie é perigosa porque não teve medo.
+
+**Issei:**
+
+— A gente conta isso também.
+
+A mãe de Issei entrou para avisar que o jantar estava quase pronto. Olhou para os dois sentados solenemente à mesa e perguntou se tinham brigado. Issei negou tão depressa que ela desconfiou. Asia riu, e a conversa voltou a parecer uma conversa de casa.
+
+### A confiança de Alice
+
+Na Infinity, Ellie precisou contar a história três vezes antes que Alice conseguisse pedir à filha que ficasse à mesa mais um pouquinho.
+
+**Alice:**
+
+— Você pode voltar ao parquinho. Mas preciso saber quem vai acompanhar você.
+
+Ellie olhou imediatamente para Boo, deitada perto da porta.
+
+**Ellie:**
+
+— Ela ficou comigo o tempo todo!
+
+**Alice:**
+
+— Eu sei. E estou feliz que tenha ficado. Só quero combinar antes, como fizemos hoje.
+
+Reynolds recolheu os pratos enquanto Elijah examinava o Laço no pulso da irmã. Os dois toques lentos ainda não tinham explicação.
+
+**Elijah:**
+
+— Você sentiu alguma coisa quando Asia acendeu aquela luz?
+
+**Ellie:**
+
+— Ele encostou aqui. Igual quando quer que eu preste atenção. Mas não doeu, nem fiquei com medo.
+
+Elijah não tentou traduzir o gesto como ameaça. Não sabia o que o Laço tinha reconhecido.
+
+**Elijah:**
+
+— Então vamos perguntar a ele com calma, outro dia. Não inventar resposta.
+
+Alice olhou para o filho. Aquilo lhe pareceu mais importante do que o brilho verde em si.
+
+**Alice:**
+
+— Você não precisa descobrir os segredos de uma amiga para continuar sendo amiga dela, Ellie.
+
+**Ellie:**
+
+— Eu sei. Mas posso levar um desenho para ela na próxima sexta?
+
+**Alice:**
+
+— Pode.
+
+A menina saiu da mesa pensando em lápis de cor. Alice ficou ali mais um momento, vendo Reynolds acomodar Boo num canto onde o animal não atrapalharia a passagem.
 
 **Reynolds:**
 
-— Só a Ellie, o Wilbeck e a Boo. E a garota ficou nervosa olhando ao redor depois, achando que minha filha era só uma criança qualquer.
+— Price vai querer saber de tudo.
 
-Arthur e Price trocaram o mesmo olhar silencioso de tantas reuniões em Dicathen e Etistin: depois de duas semanas sendo observados pela ruiva, agora a Baluarte sabia algo sobre o clube que o clube ignorava que eles sabiam.
+**Alice:**
 
-**Arthur:**
+— E vai saber o que é necessário. Só não quero que transformem a tarde dela numa operação.
 
-— Nós não vamos usar isso. Não vamos usar a Ellie, nem a amizade dela, nem essa moça. Ela ajudou uma criança sozinha achando que podia se meter em encrenca.
+Reynolds concordou. Sabia quanto custara à família conseguir uma tarde daquelas para Ellie.
 
-Price sustentou o olhar por um segundo e tomou um gole de chá.
+### Um olhar
+
+Naquela noite, Reynolds desceu ao convés da 141 para falar com Price. Encontrou Arthur lá também.
+
+Os dois ouviram em silêncio.
+
+**Reynolds:**
+
+— A menina loira do clube da ruiva. Ela curou a Ellie. Com as mãos. Luz verde. No meio do parquinho. Achando que ninguém estava vendo.
 
 **Price:**
 
-— Concordo. — Pousou a xícara. — Mas a gente lembra.
+— E não estava?
 
-### Do outro lado
+**Reynolds:**
 
-Asia voltou para casa pensativa e contou a Issei na cozinha antes do jantar que usara o *Twilight Healing* em uma criança que conhecera no parquinho, aliviada por a menina não ter sentido medo. Mais tarde, os dois relataram tudo a Rias. Apesar da cautela recente, Rias recusou-se a tratar a garota como suspeita ou pedir para alguém vigiá-la, deixando Asia livre para voltar na semana seguinte.
+— A Ellie estava. O Wilbeck estava. A Boo estava.
 
-No sábado de manhã, no convés quatro, Ellie gastou quatro folhas tentando desenhar os dois balanços perfeitos até Alice lembrar que o sentimento valia mais que os traços; acabou desenhando as duas meninas sob o sol com um círculo verde entre elas e escrevendo *"Obrigada por brincar comigo"*. Na mesma manhã, voltando da mercearia, Asia esbarrou com Koneko sentada num muro baixo e perguntou o que levar para alguém que acabara de conhecer.
+**Arthur:**
+
+— Ela sabe que a Ellie é nossa?
+
+**Reynolds:**
+
+— Não. A Ellie disse que ela ficou nervosa depois. Que olhou em volta pra ver se alguém tinha visto. Achou que a Ellie era só uma criança.
+
+Price e Arthur trocaram um olhar.
+
+Desde as reuniões em Etistin, nas salas de guerra de Dicathen, bastava aquele olhar para que ambos soubessem que alguma coisa tinha mudado.
+
+Havia duas semanas que acompanhavam as descobertas de Rias sem que ela suspeitasse. O portão, a foto, as luzes, as espadas.
+
+Agora era o contrário.
+
+O clube da ruiva não tinha como saber que a Baluarte acabara de descobrir o segredo da garota loira que rezava no balanço.
+
+**Arthur:**
+
+— A gente não usa isso.
+
+Price sustentou o olhar de Arthur.
+
+**Arthur:**
+
+— A gente não usa a Ellie. Não usa a amizade dela. Não usa a moça. Ela curou uma criança que ela não conhecia, sozinha, achando que podia se meter em encrenca por isso. A gente não usa isso.
+
+Price deixou passar alguns segundos.
+
+**Price:**
+
+— Concordo.
+
+Ele tomou um gole de chá.
+
+**Price:**
+
+— Mas a gente lembra.
+
+### O que Rias anotou
+
+Naquela noite, Asia contou a Rias o encontro no parquinho. Issei ficou por perto, mas deixou que ela falasse. Rias ouviu a descrição do ferimento, da luz verde, da surpresa de Ellie e da promessa de se encontrarem outra vez.
+
+**Rias:**
+
+— Você está bem?
+
+**Asia:**
+
+— Estou. Só fiquei nervosa depois. Eu achei que não devia ter usado a cura onde alguém pudesse ver.
+
+Rias fechou o caderno. Não queria que Asia aprendesse a hesitar diante de alguém que precisava de ajuda só por causa das suspeitas recentes.
+
+**Rias:**
+
+— Você ajudou uma criança. Isso não é motivo para pedir desculpas.
+
+**Asia:**
+
+— Mas a gente não sabe quem ela é.
+
+**Rias:**
+
+— Não sabe. E isso também não é motivo para tratá-la como um problema.
+
+Ao reabrir o caderno, escreveu apenas *Ellie, criança. Parquinho perto da igreja. Viu Asia curá-la. Nenhum sinal de hostilidade.* Abaixo da nota, o papel ficou em branco, sem setas nem nomes de transferidos.
+
+**Issei:**
+
+— Você vai investigar?
+
+**Rias:**
+
+— Não vou mandar ninguém seguir uma criança, Issei. Se ela aparecer outra vez, Asia pode conversar como conversaria com qualquer amiga.
+
+Asia soltou o ar. Podia cumprir a promessa. Na sexta seguinte estaria no balanço.
+
+### O desenho de sexta
+
+No sábado de manhã, Ellie espalhou sobre a mesa do convés quatro uma caixa de lápis de cor, três folhas e uma borracha já muito usada. Alice preparava o café quando percebeu que a filha havia desenhado o mesmo balanço quatro vezes.
+
+**Alice:**
+
+— Não está gostando dos desenhos?
+
+**Ellie:**
+
+— O balanço fica torto. E a Asia estava no outro, mas eu não sei desenhar alguém balançando.
+
+Alice puxou uma cadeira. Na primeira tentativa, entre dois riscos azuis e uma árvore enorme, Asia flutuava no ar. Na segunda, Ellie passara tanto a borracha que da amiga quase só sobrava o cabelo loiro.
+
+**Alice:**
+
+— Por que você quer que fique perfeito?
+
+**Ellie:**
+
+— Porque ela fez uma coisa bonita. Eu queria dar uma coisa bonita também.
+
+Alice apoiou os cotovelos na mesa.
+
+**Alice:**
+
+— Talvez ela goste mais de saber como você se sentiu do que de uma árvore perfeita.
+
+Ellie pensou por alguns segundos e pegou outra folha. Desenhou duas crianças nos balanços, o sol na ponta do papel e um pequeno círculo verde entre as duas. Depois escreveu, com uma letra grande: «Obrigada por brincar comigo».
+
+**Ellie:**
+
+— Agora está bom.
+
+Boo levantou a cabeça debaixo da mesa. Ellie mostrou o desenho para ela, que respondeu com uma bufada satisfeita. O Laço em seu pulso fez um único toque, leve. Ellie guardou a folha numa pasta para não amassar.
+
+Na porta, Reynolds viu a filha concentrada e não interrompeu. Uma amizade feita num parquinho tinha chegado à casa sem exigir explicações sobre mundos, tecnologia ou segredos. Era assim que ele preferia que continuasse.
+
+### Uma pergunta de Asia
+
+No mesmo sábado, Asia passou pela pequena mercearia perto da casa dos Hyoudou. Tinha ido comprar chá para a senhora Hyoudou e ficou alguns minutos diante de uma prateleira de doces. Não sabia se Ellie gostava de chocolate, balas ou biscoitos. Achou melhor não comprar nada antes de perguntar.
+
+No caminho de volta encontrou Koneko sentada no muro baixo da rua lateral, abrindo um pacote de doces.
 
 **Koneko:**
 
-— Leva tempo. Conversar. Talvez brincar de novo.
+— Asia-senpai.
 
-Asia agradeceu o conselho — mantendo o nome e a tarde da nova amiga apenas para si, não por segredo, mas por respeito.
+**Asia:**
+
+— Bom dia, Koneko. Posso perguntar uma coisa?
+
+Koneko ofereceu uma bala antes de responder. Asia aceitou.
+
+**Asia:**
+
+— Quando você conhece alguém e essa pessoa parece gostar de você, como sabe se pode confiar nela?
+
+Koneko guardou o pacote no bolso. A pergunta a lembrava de Jin-Woo, do corredor e da decisão que tomara de não transformar suas impressões numa acusação.
+
+**Koneko:**
+
+— Não dá para saber tudo no primeiro dia.
+
+**Asia:**
+
+— Eu sei. Só que ela me viu usar minha cura. E eu não sei o que ela vai pensar quando lembrar.
+
+**Koneko:**
+
+— Ela agradeceu?
+
+**Asia:**
+
+— Agradeceu. Depois nós brincamos.
+
+**Koneko:**
+
+— Então foi isso que aconteceu. Não precisa imaginar outra conversa no lugar da que vocês tiveram.
+
+Asia baixou os olhos para a sacola de chá. Já tinha imaginado uma dúzia de versões para a tarde no parque. Em nenhuma delas Ellie ria tanto quanto tinha rido de verdade.
+
+**Asia:**
+
+— Você acha que eu devo levar alguma coisa?
+
+Koneko mostrou o pacote de doces.
+
+**Koneko:**
+
+— Leva tempo pra ficar com ela. Pra conversar. Quem sabe brincar de novo.
+
+Asia riu. A sugestão fazia mais sentido do que escolher um presente para alguém que acabara de conhecer. As duas caminharam juntas até a esquina. Na despedida, Koneko perguntou se a menina tinha nome. Asia respondeu que sim, mas não acrescentou endereço, família ou escola.
+
+Pela primeira vez, guardar uma informação não lhe pareceu mentira. Pareceu respeito.
 
 <!-- fim do capítulo 12 -->
 
@@ -3986,7 +6462,7 @@ Não oficialmente, é claro: tinha um quarto próprio no prédio antigo, ao lado
 
 Meio-vampiro e segundo Bispo de Rias, carregava nos olhos o *Forbidden Balor View*, capaz de congelar o tempo de tudo o que fitava sempre que entrava em pânico. E Gasper entrava em pânico com quase tudo: gente, barulho, luz do sol, sair do quarto.
 
-Mas, encolhido dentro da caixa com o notebook aceso no colo, não tinha medo de nada. Ali dentro, ele era bom no que fazia. Negociava pactos pela rede — algo que nenhum outro demônio da casa Gremory sabia fazer — e encontrava qualquer fotografia, arquivo ou registro esquecido em servidores alheios. Às vezes levava horas; mas sempre achava.
+Mas, encolhido dentro da caixa com o notebook aceso no colo, não tinha medo de nada. Ali dentro, ele era bom no que fazia. Vendia de tudo pela internet, negociava pactos pela rede — algo que nenhum outro demônio da casa Gremory sabia fazer — e encontrava qualquer fotografia, arquivo ou registro esquecido em servidores alheios. Às vezes levava horas; mas sempre achava.
 
 Até aquela segunda-feira — depois das descobertas de sexta e do encontro no parquinho — ninguém lhe pedira nada sobre os transferidos. Quem apareceu foi Issei, sentando-se no chão diante da abertura de papelão.
 
@@ -4000,7 +6476,17 @@ Até aquela segunda-feira — depois das descobertas de sexta e do encontro no p
 
 **Issei:**
 
-— Você consegue limpar o borrão para ver o que tem atrás?
+— Dá pra melhorar a foto?
+
+Do outro lado do papelão, silêncio.
+
+**Gasper:**
+
+— M-melhorar como?
+
+**Issei:**
+
+— Sei lá. Tirar o borrão pra ver o que tem atrás.
 
 Fez-se um segundo de silêncio antes do som rápido de teclas começar lá dentro.
 
@@ -4024,7 +6510,7 @@ Gasper parou de digitar.
 
 Olhou para a tela e sentiu as mãos gelarem.
 
-Era uma nave. Uma nave colossal pairando sobre Kuoh — tão grande que, se a proporção da lente estivesse correta, cobria bairros inteiros de uma ponta à outra.
+Era uma nave. Uma nave colossal pairando sobre Kuoh — tão grande que, se a proporção da lente estivesse correta, cobria a cidade inteira. Até aquela tarde, Gasper só tinha visto algo assim em filmes, jogos e desenhos.
 
 Com os dedos tremendo, moveu o cursor para ampliar mais uma vez.
 
@@ -4066,7 +6552,7 @@ Shockwave girou o olho único na direção dele.
 
 **V:**
 
-— O garoto da caixa no prédio antigo achou o arquivo bruto da foto do telhado. Invadiu a nuvem do sujeito pela senha do gato e rodou um filtro próprio. Estava a dois minutos de enxergar o casco inteiro.
+— O garoto da caixa no prédio antigo achou o arquivo bruto da foto do telhado. Invadiu a nuvem do sujeito pela senha do gato e rodou um filtro próprio. Já dava pra ver a proa, Shockwave.
 
 **Shockwave:**
 
@@ -4078,33 +6564,369 @@ Shockwave girou o olho único na direção dele.
 
 **Shockwave:**
 
-— Você o assustou. E o algoritmo que ele escreveu era rudimentar ou eficaz?
+— Você assustou ele.
 
 **V:**
 
-— Feio que dói, comentado em três idiomas, mas funcionou bem demais para a idade dele.
+— Ele ia ver a nave.
 
-O alarme discreto de intervenção em rede disparou também na estação de Price. Mais tarde naquela noite, o capitão chamou V pelo comunicador e cortou o assunto sem rodeios: proteger a nave era obrigatório, mas invadir o computador pessoal de um estudante para deixar recadinho irônico transformava defesa em intimidação gratuita. V tirou os pés do console, ouviu calado e encerrou qualquer monitoramento ativo sobre o garoto, deixando os sensores restritos apenas à segurança da nave.
+**Shockwave:**
 
-O que nem V nem os sensores da Infinity sabiam era que, quatro minutos antes de o arquivo desaparecer da tela, Gasper seguira seu hábito antigo de precaução: copiara o arquivo bruto para um pendrive vermelho pequeno e o escondera dentro da meia, desconectado de qualquer rede ao alcance do Flipper One.
+— Ele ia.
+
+No visor do Flipper One, V viu a linha verde que o ligava ao notebook de Gasper piscar até se apagar.
+
+**V:**
+
+— Ele é bom, sabia? O garoto. Ele é muito bom. Bom demais para a idade. Escreveu aquele filtro sozinho. Eu vi o código. É sujo, é feio, tem comentário em três línguas. Mas funciona. Se ele tivesse mais uns dois minutos...
+
+**Shockwave:**
+
+— Mas não teve.
+
+**V:**
+
+— Não teve.
+
+V se espreguiçou e tornou a pôr os pés no painel. O olho de Shockwave acompanhou o movimento.
+
+Quatro minutos antes de perder a imagem, Gasper fizera uma coisa que passara despercebida a V e a todos os sensores da nave. Copiara o original para um pequeno pendrive vermelho, tirara o dispositivo do notebook e o escondera onde, desde criança, guardava tudo que não podia perder.
+
+O Flipper One podia vasculhar a rede inteira. Desconectado, o pendrive estava fora de alcance.
+
+Estava na meia do Gasper, dentro de uma caixa de papelão, num quarto com a janela coberta de papel-alumínio.
+
+Até ali o bilhete de V não chegava.
 
 ### No clube
 
-Issei ouviu o grito lá do corredor e correu chamar Rias.
+Issei ouviu o grito do corredor e correu chamar Rias.
 
-Quando ela chegou e sentou no chão diante da caixa, não forçou nada — esperou vinte minutos em silêncio até Gasper colocar a cabeça para fora enrolado no cobertor, de olhos vermelhos, e contar gaguejando sobre o borrão, a nave, o arquivo evaporado e o cursor andando sozinho na tela sem disparar nenhum dos três alertas que ele instalara.
+Rias se sentou no chão, junto à abertura da caixa. Esperou em silêncio por vinte minutos até aparecer, enrolado no cobertor, o rosto de Gasper. Tinha os olhos vermelhos.
+
+E aí ele contou. Gaguejando. Chorando um pouco. O filtro. O borrão. A forma. O arquivo sumindo. O cursor. As letras.
 
 **Gasper:**
 
-— E-eu acho que vi uma forma enorme, Buchou... mas vai que foi erro do filtro...
+— T-tinha alguém, Buchou. N-no meu computador. Do outro lado. Mexendo. Escrevendo. E eu n-não vi entrar. Eu sempre vejo quando alguém entra. Sempre. Eu tenho t-três programas que avisam. Nenhum avisou.
+
+A Rias passou a mão no cabelo dele, por cima do cobertor.
 
 **Rias:**
 
-— Então registramos exatamente isso: você viu uma silhueta que parecia uma nave, e alguém invadiu seu computador para apagar. Não precisa provar mais nada hoje.
+— Você viu alguma coisa, Gasper? No borrão? Antes de sumir?
 
-Do lado de fora no corredor, Issei e Kiba o alcançaram depois que Rias saiu. Issei pediu desculpas sinceras por ter jogado o pedido em cima dele sem pensar no susto que podia causar, e prometeu não cobrar mais nada.
+O Gasper olhou para ela. Olhou para o Issei, que estava de pé na porta. Olhou de novo para ela.
 
-Na manhã seguinte, Akeno deixou o café da manhã à porta do quarto com um bilhete gentil sem tocar no assunto da foto, e Issei passou meia hora sentado no corredor estudando matemática — arrancando até uma correção tímida de Gasper pela fresta quando esqueceu de trocar um sinal negativo. Mais tarde, ouvindo pelo vão da porta o pessoal discutir como consertar a corrente barulhenta da bicicleta de Issei, Gasper riu baixo antes de perceber e ficou ali um pouco, deixando a porta entreaberta. O pendrive vermelho seguia guardado em segurança numa gaveta, esperando o momento em que ele mesmo decidisse olhar de novo.
+**Gasper:**
+
+— Eu acho que vi. Mas eu não tenho certeza. E se eu falar e estiver errado...
+
+**Rias:**
+
+— Tudo bem. Não precisa falar agora.
+
+Ela levantou.
+
+Foi até a janela coberta de papel-alumínio e ficou olhando para ela, como se desse para ver através.
+
+Durante duas semanas, ela tinha juntado coisas. Gente que oscilava. Espadas. Armas. Dragões. Sombras. Papéis perfeitos. Um homem que não tinha medo do Azazel.
+
+Agora tinha mais uma.
+
+Eles tinham alguém que mexia em computador melhor que o Gasper. Melhor que qualquer pessoa que ela conhecia. Alguém que entrava sem ser visto e saía deixando bilhete.
+
+E que tinha deixado o bilhete educado.
+
+### A culpa de Issei
+
+No corredor, Issei ainda ouvia a própria voz naquela manhã. *Dá pra melhorar a foto?* Tão fácil perguntar aquilo. Nem por um instante lhe ocorrera perguntar se Gasper queria se meter na investigação ou se estava pronto para o que podia encontrar.
+
+Kiba encontrou Issei sentado no degrau, com o caderno fechado.
+
+**Kiba:**
+
+— A Buchou disse que Gasper está descansando.
+
+**Issei:**
+
+— Eu pedi para ele olhar a imagem.
+
+**Kiba:**
+
+— Eu sei.
+
+**Issei:**
+
+— Era para ajudar. E agora ele está assustado até dentro da caixa.
+
+Kiba não respondeu imediatamente. Olhou para a porta fechada do quarto.
+
+**Kiba:**
+
+— Você podia pedir desculpas pelo jeito que pediu. Não precisa fingir que a investigação foi só sua, mas precisa assumir sua parte.
+
+Issei virou o caderno fechado entre as mãos. Tinha começado a escrever ali para dividir as dúvidas com os amigos. Agora estava passando o trabalho de resolvê-las adiante.
+
+**Issei:**
+
+— Eu não perguntei se ele queria fazer isso.
+
+**Kiba:**
+
+— Então pergunte o que ele quer agora.
+
+Issei foi até a porta e bateu duas vezes. Não entrou.
+
+**Issei:**
+
+— Gasper? Sou eu. Desculpa por ter pedido aquela coisa sem pensar no que podia acontecer. Você não precisa procurar mais nada para mim.
+
+Houve um ruído de tecido dentro da caixa. Depois uma voz pequena.
+
+**Gasper:**
+
+— Eu... eu queria tentar. Só não queria que alguém aparecesse no meu computador daquele jeito.
+
+**Issei:**
+
+— Eu sei. Quer que eu fique aqui?
+
+Outro silêncio.
+
+**Gasper:**
+
+— Pode ficar do lado de fora um pouco?
+
+Issei sentou junto à porta. Não fez perguntas sobre a imagem. Kiba ficou com ele por alguns minutos, até precisar voltar ao clube.
+
+### A diferença entre vencer e ajudar
+
+Na ponte da Infinity, V ainda pensava no filtro que Gasper escrevera. Tinha sido uma boa solução para um problema difícil. O elogio deixado na tela, porém, não tinha sido recebido como elogio.
+
+Price soube do ocorrido quando Shockwave registrou uma intervenção na rede ligada aos estudantes da Kuoh. Pediu que V explicasse o que fizera.
+
+**Price:**
+
+— O garoto estava no próprio quarto?
+
+**V:**
+
+— Estava.
+
+**Price:**
+
+— E você resolveu anunciar que podia controlar o computador dele?
+
+**V:**
+
+— Ele estava prestes a encontrar a Infinity naquela fotografia.
+
+Price apoiou a mão na mesa. Até ali, os dois concordavam.
+
+**Price:**
+
+— Você podia ter comunicado o risco. Em vez disso fez questão de ser visto.
+
+V ia repetir que a foto precisava sumir. Só que Price estava perguntando pelo bilhete.
+
+**V:**
+
+— Eu achei que ele ia gostar de saber que o trabalho dele era bom.
+
+**Price:**
+
+— Você entrou sem ser convidado e assustou um estudante. Ele não tem como distinguir um elogio de uma ameaça nessas condições.
+
+Shockwave acompanhou a conversa em silêncio. Seus modelos previam pouco espaço para equívocos numa mensagem tão curta. Gasper lera cada palavra exatamente como V a escrevera. Ainda assim, recebera uma ameaça onde V pretendia fazer um elogio.
+
+**Price:**
+
+— Não repitam isso. A proteção da nave continua, mas os estudantes não viram adversários só por serem curiosos.
+
+V tirou os pés do painel.
+
+**V:**
+
+— Entendido.
+
+### O limite de uma fotografia
+
+Rias voltou ao quarto de Gasper mais tarde. Desta vez não levou caderno. Sentou no chão e perguntou se ele queria conversar. A resposta demorou, mas veio.
+
+**Gasper:**
+
+— Eu achei que tinha visto uma coisa enorme. P-parecia uma nave. Agora não sei se vi de verdade ou se foi o programa que inventou bordas.
+
+Rias lembrou das imagens que ela própria vira oscilar no portão. Era tentador somar uma silhueta a todas as outras observações e chamar aquilo de certeza.
+
+**Rias:**
+
+— Então vamos escrever que você viu um contorno que parecia uma nave. E que alguém interrompeu seu trabalho. São duas informações diferentes.
+
+Gasper abriu um pouco a entrada da caixa.
+
+**Gasper:**
+
+— Você não está brava comigo?
+
+**Rias:**
+
+— Estou preocupada com você. E gostaria que, da próxima vez, a gente combinasse como investigar antes de começar.
+
+Ele assentiu. O pendrive escondido continuou onde estava. Gasper lembrava que o guardara, mas ainda não queria colocá-lo sobre a mesa. Precisava voltar a confiar no quarto antes de confiar numa descoberta.
+
+Rias não percebeu o silêncio sobre o pequeno objeto. Saiu depois de perguntar se ele queria jantar com o grupo ou receber um prato ali. Gasper escolheu comer no quarto, com a porta aberta.
+
+### A manhã seguinte
+
+Na terça, Gasper acordou antes do despertador. Da escuridão da caixa, via o notebook fechado na mesinha. Em qualquer outra manhã já estaria com ele no colo.
+
+Ouviu três batidas suaves na porta.
+
+**Akeno:**
+
+— Trouxe café da manhã. Posso deixar aqui fora?
+
+**Gasper:**
+
+— P-pode.
+
+A bandeja ficou no chão, do lado da porta. Akeno não insistiu para que ele saísse. Gasper esperou até os passos se afastarem e buscou a comida.
+
+Na bandeja havia um bilhete escrito à mão: «Se você precisar de ajuda, estamos na sala ao lado». Não havia pergunta sobre a fotografia. Não havia cobrança.
+
+Na metade do pão, Gasper releu o bilhete. Caberia inteiro na janela branca que se abrira na tela na véspera. Só que aquelas letras ele conhecia. E podia escolher quando responder.
+
+Mais tarde, Issei voltou com um livro de matemática.
+
+**Issei:**
+
+— Eu preciso estudar. Posso ficar aqui no corredor?
+
+**Gasper:**
+
+— V-você não vai perguntar da foto?
+
+**Issei:**
+
+— Não. Preciso entender essas contas antes que a Akeno veja minha nota.
+
+O barulho de páginas virando ocupou o corredor por quase meia hora. Gasper conseguiu ligar o notebook sem abrir nenhuma pasta antiga. Conferiu o horário, ouviu uma música baixa e fechou a tampa. A fotografia podia esperar. Por enquanto, o quarto voltava a ser dele.
+
+### O que V não viu
+
+Na Infinity, V recebeu de Shockwave um relatório resumido sobre a conexão encerrada. A assinatura do computador estava inativa. Nenhuma nova tentativa de acesso à fotografia havia sido detectada.
+
+**V:**
+
+— Ele desistiu.
+
+**Shockwave:**
+
+— Você observou ausência de conexão. Desistência é uma interpretação.
+
+V fez uma careta.
+
+**V:**
+
+— Precisa estragar toda frase que eu digo?
+
+**Shockwave:**
+
+— Apenas as que você apresenta como conclusão.
+
+V releu o horário do último contato. Sabia até em quantas línguas o garoto comentava o próprio código. De onde tirara a ideia de que Gasper queria competir com ele?
+
+**V:**
+
+— Eu podia ter feito diferente.
+
+**Shockwave:**
+
+— Sim.
+
+**V:**
+
+— Essa era a parte em que você dizia alguma coisa reconfortante.
+
+**Shockwave:**
+
+— Sua proteção funcionou. Sua comunicação, não.
+
+V apagou a janela do relatório e pediu que o registro da intervenção ficasse restrito à equipe responsável. Não precisava transformar um estudante assustado em assunto de ponte. Pelo mesmo motivo, não pediu que Shockwave examinasse a rotina de Gasper.
+
+Na tela ficaram apenas os dados sobre a ocultação da Infinity.
+
+### O pendrive vermelho
+
+No fim da terça-feira, Gasper encontrou o pendrive quando foi procurar uma meia limpa. Estava onde o deixara, protegido do computador e do mundo. Pegou o objeto, sentou no chão da caixa e ficou observando o plástico vermelho.
+
+A cópia podia conter uma resposta. Também podia conter só uma imagem borrada e um monte de artefatos criados pelo filtro. Ele ainda não sabia. O que sabia era que abrir o arquivo outra vez significava voltar à pergunta que o assustara.
+
+Houve uma batida na porta. Era Rias, perguntando se ele gostaria de participar da reunião do clube por alguns minutos.
+
+**Gasper:**
+
+— Hoje não. M-mas talvez outro dia.
+
+**Rias:**
+
+— Está bem. Guardamos um lugar para você.
+
+Gasper guardou o pendrive numa caixinha e a empurrou até o fundo da gaveta, longe do notebook. Podia entregá-lo ou mesmo destruí-lo. Por ora, queria que a escolha continuasse sendo sua.
+
+No corredor, Issei esperava com o livro aberto. Gasper espiou por um instante e percebeu um erro numa das contas.
+
+**Gasper:**
+
+— I-Issei-senpai... você esqueceu de trocar o sinal.
+
+Issei ergueu a cabeça, surpreso.
+
+**Issei:**
+
+— Sério? Ah, não. De novo?
+
+Gasper apontou a linha. Durante alguns segundos os dois discutiram apenas números, e aquilo foi bom.
+
+### Um convite sem tela
+
+Na hora do chá, Rias deixou um recado junto à porta do quarto: naquele dia ninguém precisaria apresentar relatório sobre os transferidos. O clube se reuniria para conversar sobre as tarefas da semana, e Gasper poderia aparecer quando quisesse.
+
+Gasper ouviu os passos no corredor e abriu a porta só o suficiente para ver a folha. O convite não exigia uma resposta. Isso fazia diferença.
+
+Mais tarde, uma voz conhecida veio da sala.
+
+**Issei:**
+
+— Se alguém souber por que minha bicicleta está fazendo aquele barulho, pode me ajudar?
+
+**Kiba:**
+
+— Já tentou passar óleo na corrente?
+
+**Xenovia:**
+
+— Dá pra resolver com uma espada?
+
+**Akeno:**
+
+— Eu preferia que a gente não fizesse essa experiência.
+
+Gasper só percebeu que estava rindo quando precisou tomar fôlego.
+
+Ele se aproximou da porta. Ainda não queria entrar na sala inteira, onde todos poderiam olhar para ele ao mesmo tempo, mas conseguiu ficar à vista durante alguns segundos. Rias foi a primeira a notar. Não anunciou sua chegada nem pediu que contasse o que tinha acontecido com o computador.
+
+**Rias:**
+
+— Tem chá, se quiser.
+
+**Gasper:**
+
+— O-obrigado. Talvez daqui a pouco.
+
+Depois voltou para o quarto e deixou a porta entreaberta. O pendrive vermelho continuou guardado. A fotografia permanecia uma pergunta, mas não precisava ocupar todos os minutos de seu dia. Do lado de fora, os amigos discutiam a corrente de uma bicicleta. A conversa continuou sem ele, e continuaria quando decidisse participar.
 
 <!-- fim do capítulo 13 -->
 
@@ -4114,17 +6936,35 @@ Na manhã seguinte, Akeno deixou o café da manhã à porta do quarto com um bil
 
 Todo demônio da casa Gremory precisava cumprir contratos.
 
-Não era tarefa escolar nem rotina do clube; era o ofício que fortalecia um demônio, construía nome e pagava serviços. Um humano segurava um folheto distribuído na madrugada pelos morcegos familiares de Rias — panfletos simples com um círculo mágico impresso e a promessa *"Seus desejos serão realizados"* —, desejava algo com força e evocava o servo correspondente.
+Era assim que se ganhava força, nome e posição. O pagamento podia vir em dinheiro, num favor ou em alguma esquisitice que o humano tivesse em casa e o demônio resolvesse levar. Um humano segurava um folheto distribuído na madrugada pelos morcegos familiares de Rias — panfletos simples com um círculo mágico impresso e a promessa *"Seus desejos serão realizados"* —, desejava algo com força e evocava o servo correspondente.
 
-Issei começara distribuindo folhetos de bicicleta e até hoje atendia os chamados pedalando, porque era o único da casa Gremory sem magia suficiente para atravessar círculos de teletransporte. O círculo até acendia sob os pés dele, girava... e o deixava exatamente no mesmo lugar.
+De madrugada, os pequenos morcegos invisíveis deixavam os papéis em caixas de correio, bancos de praça e para-brisas. Issei começara distribuindo folhetos de bicicleta e até hoje atendia os chamados pedalando, porque era o único da casa Gremory sem magia suficiente para atravessar círculos de teletransporte. O círculo até acendia sob os pés dele, girava... e o deixava exatamente no mesmo lugar. Já se acostumara à humilhação.
 
-Na terça-feira, às nove e meia da noite, o celular de contratos tocou na sala do clube. Akeno atendeu, anotou o endereço num bloco e encarou o papel por dois segundos antes de virá-lo para Issei.
+Na terça-feira, às nove e meia da noite, o celular de contratos tocou na sala do clube. Akeno atendeu, anotou o endereço num bloco e encarou o papel por dois segundos antes de chamar Issei.
+
+**Akeno:**
+
+— Issei-kun.
+
+**Issei:**
+
+— Sim?
+
+**Akeno:**
+
+— Tem um chamado pra você.
+
+**Issei:**
+
+— Onde?
+
+Akeno virou o bloco.
 
 Era o endereço da casa pequena na rua estreita.
 
 ### Quem chamou
 
-Dante encontrara o folheto preso no para-brisa de um carro diante da padaria pela manhã. Gostara do desenho — o círculo vermelho parecia coisa demoníaca, e ele entendia bastante disso, além de carregar metade desse sangue contra a vontade, como Vergil fazia questão de lembrar sempre que podia. Achou graça, enfiou o papel no bolso e esqueceu.
+Dante encontrara o folheto preso no para-brisa de um carro diante da padaria pela manhã. Gostara do desenho — o círculo vermelho parecia coisa demoníaca, e ele passara a vida matando demônios. Também era meio demônio, detalhe que preferia esquecer e que Vergil adorava lembrar. Leu a promessa de realizar desejos. Achou graça, enfiou o papel no bolso e esqueceu.
 
 À noite, largado sozinho no sofá da casa pequena com os pés na mesinha assistindo a uma reprise na TV enquanto o pessoal jantava lá em cima na nave, encontrou o papel amassado no bolso bem na hora em que passou um comercial de sorvete.
 
@@ -4140,9 +6980,13 @@ O papel esquentou entre seus dedos.
 
 Dezoito minutos depois, Issei freou a bicicleta diante do portãozinho baixo, suado em camiseta e bermuda, com o folheto no bolso e o coração disparado.
 
-Discutira cinco minutos no clube contra Rias, Akeno e Kiba. Ninguém queria que ele entrasse ali à noite, mas recusar um chamado formal exigiria explicação oficial ao Submundo — e Rias ainda não queria chamar atenção do Submundo. Além do mais, Issei insistira antes que decidissem por ele: queria ver aquela casa por dentro.
+Durante cinco minutos, Rias, Akeno e Kiba tinham falado ao mesmo tempo na sala do clube. Issei também sentira vontade de ficar lá. Ninguém queria que ele entrasse ali à noite, mas recusar um chamado formal exigiria explicação oficial ao Submundo — e Rias ainda não queria chamar atenção do Submundo. Antes que decidissem por ele, Issei se adiantara.
 
-Respirou fundo e bateu à porta.
+**Issei:**
+
+— Eu vou. Eu quero ir. Quero ver lá dentro.
+
+A sala estava iluminada. Da calçada dava para ouvir a televisão. Issei respirou fundo e bateu.
 
 ### O pedido
 
@@ -4162,7 +7006,7 @@ Issei reconheceu o terceiro-anista na hora — o irmão barulhento do cara calad
 
 — Fui eu! Entra aí.
 
-A sala correspondia exatamente à descrição de Azazel: sofá de dois lugares, poltrona, mesinha de centro, TV antiga, estante com poucos livros e tapete limpo. Dante jogou os pés de volta na mesinha e apontou a poltrona; Issei sentou bem na beirada, pronto para saltar.
+A sala correspondia exatamente à descrição de Azazel: sofá de dois lugares, poltrona, mesinha de centro, TV antiga ligada num programa de culinária, janela, estante com poucos livros e tapete limpo. Dante jogou os pés de volta na mesinha e apontou a poltrona; Issei sentou bem na beirada, pronto para saltar.
 
 **Issei:**
 
@@ -4202,7 +7046,7 @@ Mas, junto ao capacho da entrada e na sapateira ao lado, alinhavam-se botas dema
 
 Sob a escada, a porta do porão estava entreaberta numa fresta estreita: degraus de madeira, lâmpada pendurada, ponta de máquina de lavar — e, vindo de lá de baixo como através de paredes espessas, um murmúrio abafado de dezenas de vozes, igual a um refeitório lotado na hora do almoço.
 
-Antes que Issei dissesse algo, a porta da cozinha abriu e Vergil atravessou a sala — cabelo branco penteado para trás, casaco azul, livro fechado na mão, rosto pétreo — passando entre os dois sem sequer olhar para o sofá ou para o visitante antes de subir a escada.
+Dante mudava de canal. Antes que Issei dissesse algo, a porta da cozinha abriu e Vergil atravessou a sala — cabelo branco penteado para trás, casaco azul, livro fechado na mão, rosto pétreo — passando entre os dois sem sequer olhar para o sofá ou para o visitante antes de subir a escada. Uma porta bateu lá em cima. Dante nem virou a cabeça.
 
 **Dante:**
 
@@ -4218,15 +7062,25 @@ Antes que Issei dissesse algo, a porta da cozinha abriu e Vergil atravessou a sa
 
 Issei teve quase certeza de que não era.
 
-### O sundae e o pagamento
+### O sundae
 
-Pedalou até uma loja vinte e quatro horas do outro lado do bairro, comprou sorvete de baunilha, calda de morango, morangos em conserva, chantili e bolachinhas de canudo com o próprio dinheiro — contrato funcionava assim — e voltou para montar tudo numa tigela funda na cozinha pequena, onde vinte canecas secavam no escorredor.
+Pedalou até uma loja vinte e quatro horas do outro lado do bairro, comprou sorvete de baunilha, calda de morango, morangos em conserva, chantili e bolachinhas de canudo com o próprio dinheiro — primeiro o demônio resolvia o problema, depois recebia — e voltou à cozinha pequena, onde vinte canecas secavam no escorredor.
+
+Entre a chaleira e a mesa de quatro lugares, Dante tirou do armário uma tigela funda. Issei caprichou nas camadas de sorvete, calda, morangos e chantili. Mais calda por cima e, para arrematar, a bolachinha.
 
 Dante devorou o sundae em pé junto à pia em menos de três minutos, raspando a tigela com a colher de sopa.
 
 **Dante:**
 
-— Você é um ótimo demônio. O melhor que eu já conheci. E olha que eu conheci muitos.
+— Isso! Isso aqui! Você é um ótimo demônio.
+
+**Issei:**
+
+— Obrigado?
+
+**Dante:**
+
+— Sério. O melhor que eu já conheci. E olha que eu conheci muitos.
 
 Issei estacou com o pano de prato na mão.
 
@@ -4240,41 +7094,269 @@ Dante parou com a colher erguida, percebendo que escorregara na língua.
 
 — Modo de dizer.
 
-Na porta de saída, enfiou a mão no bolso e entregou o pagamento. Era uma moeda grossa de prata gasta pelas bordas — mais pesada que qualquer moeda japonesa — estampada com o perfil de um rei coroado de um lado e uma muralha cercada de letras irreconhecíveis do outro. Não era inglês, japonês nem escrita demoníaca.
+### O pagamento
+
+Na saída, Dante tirou a mão do bolso do casaco e a estendeu, fechada, para Issei.
+
+**Dante:**
+
+— O pagamento.
+
+Uma moeda caiu na palma de Issei.
+
+Pesava mais que qualquer outra que já tivesse segurado. Prata, talvez. As bordas grossas tinham o desgaste de muitos anos passando de mão em mão. De um lado, o perfil de um homem coroado. Do outro, um castelo, ou talvez uma muralha, cercado de letras.
+
+Issei virou a moeda para tentar ler.
+
+Não era japonês. Não era inglês. Não era nenhuma coisa que ele já tinha visto, nem nos livros da Rias, nem nas paredes do Submundo, nem nos círculos mágicos. Eram letras de outro lugar.
 
 **Issei:**
 
-— Isso vale quanto?
+— Isso é... dinheiro de onde?
 
 **Dante:**
 
-— Lá de onde veio, umas duas cervejas. Aqui, você decide. O contrato é seu.
+— De longe.
 
-Guardou a moeda no bolso com zíper e pedalou de volta para casa mais rápido do que jamais pedalara.
+**Issei:**
+
+— Vale quanto?
+
+**Dante:**
+
+— Lá, umas duas cervejas. Aqui, sei lá. Você que sabe. O contrato é seu.
+
+Ele sorriu, aquele sorriso largo, e fechou a porta.
+
+O Issei ficou na calçada, de bicicleta do lado, com a moeda na mão, debaixo do poste.
+
+Ele não tinha descoberto como sessenta e oito pessoas cabiam naquela casa. Não tinha visto nenhuma espada. Nenhuma arma. Nenhum dragão.
+
+Mas tinha visto dezoito pares de bota numa casa de cento e poucos metros quadrados, e um colete tático pendurado do lado de uma capa de elfa. Uma escada que descia para um porão de onde vinha barulho de cantina. Vinte canecas no escorredor. Um homem que tinha conhecido "muitos" demônios.
+
+E agora segurava o que, para ele, era dinheiro de um lugar que nem existia.
+
+Ele guardou a moeda no bolso da bermuda, fechou o zíper, e pedalou para casa mais rápido do que tinha pedalado na vida.
 
 ### Bronca
 
-Mais tarde, no convés da 141, Price encarou a tigela vazia e lambida sobre a mesa.
+No convés da 141, a bordo da Infinity, Price examinava o que restara do sundae. Uma tigela lambida e um fio de calda no fundo.
 
 **Price:**
 
-— Você evocou um demônio local com um folheto para dentro da casa segura. Ele viu as botas, viu a fresta do porão, viu o seu irmão... e você pagou o garoto com uma moeda de Dicathen.
+— Dante.
 
-**Dante:**
-
-— Eu chamei um sundae, o demônio veio de brinde. A porta do porão foi o Leo quem deixou aberta, ninguém controla onde o Vergil anda... — Parou por um segundo. — Tá, a moeda foi mancada minha. Mas o garoto trabalhou direito, achei justo dar algo legal.
+Na cadeira em frente, pés sobre a mesa, Dante não ergueu os olhos.
 
 **Price:**
 
-— O garoto merecia um pagamento honesto que não levantasse perguntas que você não pretende responder. Se ele te procurar amanhã, não invente história.
-
-Na ponte lá em cima, Slayer ouviu tudo pelo canal sem dar uma palavra. Dante voltou para a cadeira procurando no celular alguma sorveteria que fechasse mais tarde.
-
-Na manhã seguinte no clube, Rias, Kiba, Akeno e Xenovia examinaram a moeda sobre uma toalha limpa antes de guardá-la num envelope marcado *"Origem desconhecida; pagamento aceito em contrato"*, decididos a não transformar o pagamento num pretexto para novas perseguições. E, no intervalo de quarta-feira na escola — depois de Dante resumir numa redação que *trabalho é quando alguém precisa de algo e você resolve, principalmente se for pequeno* —, Issei apenas agradeceu pelo serviço esquisito de terça à noite.
+— Você chamou um demônio. Daqui. Com um folheto. Para dentro da nossa casa.
 
 **Dante:**
 
-— Se achar outro lugar com sundae daquele tamanho, me avisa.
+— Eu chamei um sundae. O demônio veio junto.
+
+**Price:**
+
+— Ele viu as botas.
+
+**Dante:**
+
+— Eu não sabia que as botas eram segredo.
+
+**Price:**
+
+— Ele viu a porta do porão aberta.
+
+**Dante:**
+
+— Eu não deixei a porta do porão aberta. Foi o Leo.
+
+**Price:**
+
+— Ele viu o seu irmão.
+
+**Dante:**
+
+— Isso não é culpa minha. Ninguém consegue impedir o Vergil de ser visto andando de um lado para o outro com cara de quem é melhor que todo mundo.
+
+**Price:**
+
+— E você deu uma moeda de Dicathen para ele.
+
+Dante tirou os pés da mesa. Pensou melhor. Pôs de volta.
+
+**Dante:**
+
+— É. Essa foi ruim.
+
+Price pousou a tigela e respirou fundo.
+
+**Price:**
+
+— O Slayer vai saber.
+
+**Dante:**
+
+— O Slayer sempre sabe.
+
+E, lá em cima, na ponte, o Slayer já sabia. Tinha ouvido tudo pela luva do Price. Não tinha dito nada.
+
+O Dante, na cadeira, pegou o celular e começou a procurar outra sorveteria que abrisse até mais tarde. Não parecia nem um pouco arrependido.
+
+### A moeda no caderno
+
+Issei chegou em casa com a moeda ainda no bolso. Antes de subir para o quarto, encontrou Asia lavando uma xícara e contou que o contrato tinha terminado.
+
+**Asia:**
+
+— A pessoa ficou satisfeita?
+
+**Issei:**
+
+— Muito. Acho que nunca vi alguém tão feliz com sorvete.
+
+Asia riu. Issei quase riu também, mas a moeda pesava na mão. Ele a colocou sobre a mesa, do lado da xícara.
+
+**Asia:**
+
+— Que bonita. De onde é?
+
+**Issei:**
+
+— Não sei. Foi o pagamento.
+
+Ela observou o desenho da muralha, sem tocá-lo. Não reconheceu as letras. Issei pensou em pedir ao Ddraig que explicasse. Lembrou que o dragão já tinha admitido desconhecer muita coisa daquela cidade.
+
+**Issei:**
+
+— Amanhã vou mostrar para a Buchou. Não quero guardar sozinho.
+
+Asia concordou. Antes de subir, Issei anotou no caderno o horário do chamado, o endereço, o pedido e o pagamento. Escreveu também que ouvira vozes perto do porão. Não acrescentou que havia um portal ali. Não tinha visto nenhum.
+
+### A quarta-feira da casa pequena
+
+Na manhã seguinte, Price chamou Dante à cozinha. Depois de uma noite para pensar, queria saber quanto daquela visita Issei podia ter entendido. Dante apareceu com uma fatia de pão na mão.
+
+**Price:**
+
+— Você sabe o que ele viu?
+
+**Dante:**
+
+— Uma casa, uma TV e o melhor sundae da cidade.
+
+Price continuou olhando.
+
+**Dante:**
+
+— Tá. As botas, o casaco do Vergil e a porta do porão. Mas o garoto não entrou em lugar nenhum que eu não deixasse.
+
+**Price:**
+
+— Você não devia ter usado o contrato para trazer alguém até aqui sem combinar.
+
+**Dante:**
+
+— Eu sei.
+
+O reconhecimento surpreendeu Price mais do que qualquer piada. Por hábito, Dante apalpou o bolso vazio do casaco.
+
+**Dante:**
+
+— Ele fez o trabalho. Achei que merecia algo interessante.
+
+**Price:**
+
+— Merecia uma explicação honesta sobre o pagamento. Não um objeto que vai levantar perguntas que você não pretende responder.
+
+Dante mastigou em silêncio. Podia derrotar criaturas impossíveis, mas continuava tendo dificuldade com a ideia de que um gesto impulsivo podia dar trabalho aos outros.
+
+**Dante:**
+
+— Se ele perguntar de novo, eu respondo o que puder. Sem inventar história.
+
+**Price:**
+
+— É o mínimo.
+
+### O registro de Rias
+
+No clube, Rias colocou a moeda sobre uma toalha limpa. Kiba observou a inscrição. Akeno tentou reconhecer o material. Xenovia disse que não se parecia com nenhuma moeda do Submundo que conhecia.
+
+Issei contou tudo de novo, dessa vez sem esconder que aceitara o chamado também porque queria entrar na casa.
+
+**Rias:**
+
+— Você foi atender um contrato. Também foi investigar.
+
+**Issei:**
+
+— Fui. Eu disse que queria ver lá dentro. Devia ter explicado melhor o que ia procurar.
+
+Rias examinou a moeda sem lhe atribuir uma origem. Não havia prova de que o objeto fosse mágico. Só não era familiar.
+
+**Rias:**
+
+— Você fez bem em trazer o pagamento. Mas não quero que ninguém use contratos como desculpa para visitar pessoas sobre as quais temos suspeitas.
+
+**Issei:**
+
+— Foi o Dante que chamou.
+
+**Rias:**
+
+— Eu sei. E você escolheu aceitar. A escolha também importa.
+
+Issei assentiu. Kiba aproximou o caderno e separou as observações em linhas: botas, ruído do porão, moeda, fala de Dante. Akeno sugeriu que a origem do pagamento fosse tratada como pergunta, não conclusão.
+
+No fim da reunião, Issei recolheu a moeda. Era um objeto pequeno demais para explicar a casa e interessante demais para fingirem que não existia. O melhor que podiam fazer era guardá-lo e continuar conversando.
+
+### Uma conversa sobre trabalho
+
+Na quarta-feira, a professora responsável pelas atividades de adaptação pediu que cada aluno escrevesse uma frase sobre o que considerava trabalho. Issei ficou olhando a folha vazia. Pensou no contrato da terça, no caminho de bicicleta e no sundae.
+
+Dante, duas fileiras à frente, escreveu alguma coisa em menos de dez segundos e começou a desenhar uma espada na margem. A professora se aproximou, olhou o desenho e pediu que Dante desenvolvesse a resposta.
+
+**Dante:**
+
+— Trabalho é quando alguém precisa de uma coisa e você resolve.
+
+**Professora:**
+
+— Mesmo se a coisa for pequena?
+
+**Dante:**
+
+— Principalmente se for pequena. As grandes já chegam com muita gente querendo mandar.
+
+Alguns alunos riram. Issei olhou outra vez para a folha. Na noite anterior, achara ridículo pedalar pelo bairro atrás de uma bolachinha. Mas Dante tinha pedido aquela bolachinha e ela estava lá, em cima do chantili. Pela primeira vez soube o que escrever.
+
+No intervalo, Issei se aproximou da janela onde Dante estava comendo um sanduíche.
+
+**Issei:**
+
+— Você gostou mesmo do sundae?
+
+**Dante:**
+
+— Estou pensando nele desde ontem.
+
+**Issei:**
+
+— Então... obrigado por ter levado o contrato a sério. Do seu jeito.
+
+Dante parou de mastigar e ergueu as sobrancelhas.
+
+**Dante:**
+
+— Você que fez o trabalho. Eu só comi.
+
+Issei olhou para o corredor cheio de alunos. Não perguntou sobre a moeda, o porão ou as botas. Dante pareceu perceber que havia perguntas não feitas. Desta vez não tentou provocá-las.
+
+**Dante:**
+
+— Ei. Se você achar outro lugar que faça sundae daquele tamanho, me avisa.
 
 **Issei:**
 
@@ -4282,7 +7364,53 @@ Na manhã seguinte no clube, Rias, Kiba, Akeno e Xenovia examinaram a moeda sobr
 
 **Dante:**
 
-— Agora sim você está falando como profissional.
+— Aí sim. Negócios.
+
+O sinal os separou. Issei voltou para a aula pensando no orgulho que sentira ao ver Dante raspar a tigela.
+
+### A moeda e o que ela não prova
+
+Mais tarde, de volta ao clube, Issei entregou a moeda a Rias. Ela a guardou num envelope de papel, separada dos demais objetos de estudo, e tornou a tirá-la diante dos colegas. Não havia brilho mágico em torno dela, nem reação perceptível à presença de Akeno.
+
+**Rias:**
+
+— Eu queria que todos olhassem para isso sem decidir antes o que significa.
+
+Kiba examinou as letras.
+
+**Kiba:**
+
+— Não conheço o alfabeto.
+
+**Xenovia:**
+
+— Eu também não. Mas isso não prova que seja de outro mundo.
+
+**Issei:**
+
+— Dante disse que era de longe.
+
+**Akeno:**
+
+— «Longe» pode significar muita coisa.
+
+Rias colocou o envelope sobre a mesa e escreveu na frente *Origem desconhecida. Pagamento aceito em contrato.* A moeda não seria vendida nem usada para provocar Dante. Poderiam voltar a perguntar sobre sua procedência, caso houvesse uma oportunidade natural, mas não tratariam o objeto como autorização para seguir o rapaz.
+
+**Asia:**
+
+— Ele pareceu gentil com o Issei.
+
+**Issei:**
+
+— Foi. Estranho, mas gentil.
+
+Rias sorriu de leve.
+
+**Rias:**
+
+— As duas coisas podem ser verdade ao mesmo tempo.
+
+Koneko pegou uma bala. Kiba viu a moeda desaparecer no envelope. Pelo estado em que Issei chegara, esperava sair daquela reunião com alguma tarefa urgente. Rias guardou o envelope e, para alívio dele, deixou a pergunta para outra hora.
 
 <!-- fim do capítulo 14 -->
 
@@ -4292,27 +7420,65 @@ Na manhã seguinte no clube, Rias, Kiba, Akeno e Xenovia examinaram a moeda sobr
 
 O chamado veio às onze e dez da noite de quinta-feira.
 
-O celular de Rias vibrou na cabeceira; em menos de um minuto ela estava vestida à porta do quarto de Issei. Um demônio renegado — servo que matara ou abandonara o mestre e enlouquecera caçando humanos — acabara de se instalar perto do armazém sete, no porto de Kuoh. Já fizera uma vítima: um morador de rua que dormia ali.
+Rias atendeu ao segundo toque. Escutou, desligou e, em menos de um minuto, estava vestida à porta do quarto de Issei.
 
-Como Kuoh era território Gremory, o extermínio cabia a Rias.
+**Rias:**
 
-Às onze e vinte e cinco reuniram-se no círculo mágico da sala do clube: Rias, Akeno, Kiba, Koneko, Xenovia com a Durandal embrulhada em pano e Asia nervosa de mãos juntas — deixando Gasper seguro em seu quarto. O brilho vermelho girou, transportou todos e deixou Issei para trás no piso apagado. Dez segundos depois, Akeno retornou pelo círculo, segurou a mão dele e o levou junto como sempre fazia.
+— Issei, levanta. Tem um renegado.
+
+Ele saltou da cama. Um demônio que fugia do mestre ou o matava ficava à solta no mundo humano. Quase sempre perdia o juízo e começava a devorar gente.
+
+Pela lei do Submundo, cabia ao demônio de classe alta responsável pelo território caçá-lo e matá-lo. Em Kuoh, cabia a Rias.
+
+**Rias:**
+
+— Um galpão abandonado no porto, perto do armazém sete. Os familiares sentiram a presença dele faz meia hora. É grande, forte. Já devorou um homem que dormia lá, um morador de rua.
+
+Issei sentiu o estômago revirar.
+
+**Issei:**
+
+— Vai todo mundo?
+
+**Rias:**
+
+— Todo mundo.
+
+### O caminho
+
+Às onze e vinte e cinco reuniram-se no círculo mágico da sala do clube: Rias, Akeno, Kiba, Koneko, Xenovia com a Durandal embrulhada em pano e Asia nervosa de mãos juntas — Gasper continuava na caixa e ninguém teve coragem de tirá-lo de lá àquela hora.
+
+O brilho vermelho girou, transportou todos e deixou Issei para trás no piso apagado. Dez segundos depois, Akeno retornou pelo círculo, segurou a mão dele e o levou junto como sempre fazia.
+
+**Issei:**
+
+— Desculpa.
+
+**Akeno:**
+
+— Um dia você consegue, Issei-kun.
 
 ### O galpão
 
-O porto à meia-noite cheirava a sal, água parada e ferrugem.
+Perto da meia-noite, ouviam o mar batendo de leve no cais. O ar cheirava a sal e ferrugem. Nos armazéns de metal, quase todos abandonados, os números brancos ainda se liam no escuro.
 
-Uma das folhas metálicas da porta do armazém sete jazia arrancada e torta no chão. Rias ordenou a formação padrão: Kiba e Xenovia à frente, Koneko no flanco, Akeno na retaguarda ao lado dela, Asia protegida atrás e Issei com a manopla vermelha já invocada.
+Uma das folhas metálicas da porta do armazém sete jazia arrancada e torta no chão. Rias ordenou a formação padrão: Kiba e Xenovia à frente, Koneko no flanco, Akeno na retaguarda ao lado dela, Asia protegida atrás e Issei a seu lado. Ele levantou o braço esquerdo. A manopla vermelha envolveu a mão e a joia verde brilhou no dorso.
 
 **Boosted Gear:**
 
 *Boost.*
 
-Entraram no galpão escuro cortado por feixes frios de luar vindos das frestas do telhado.
+Kiba criou uma espada no ar. Xenovia desembrulhou a Durandal, Koneko fechou os punhos e faíscas amarelas correram entre os dedos de Akeno. Entraram.
+
+### Morto
+
+O luar atravessava os buracos do telhado e se espalhava em manchas brancas pelas poças, entre caixotes velhos e correntes penduradas.
 
 E estacaram todos.
 
-No meio de uma poça iluminada pela lua, o renegado jazia imóvel. Tinha o tamanho de um caminhão pequeno: tronco pálido de mulher sobre um corpo híbrido de aranha e cavalo. Estava morto.
+No meio de uma poça iluminada pela lua, o renegado jazia imóvel. Tinha o tamanho de um caminhão pequeno: tronco de mulher, pele cinzenta e cabelo comprido, sujo, sobre quatro patas de uma criatura entre cavalo e aranha. Jazia de lado, olhos abertos. Morto.
+
+Rias avançou primeiro. Issei acompanhou-a sem baixar a manopla.
 
 Sem marcas de luta longa ao redor. Apenas três furos pequenos, redondos e agrupados bem no meio da testa, além de um corte diagonal único do ombro esquerdo ao quadril direito — limpo como se traçado a régua.
 
@@ -4320,7 +7486,19 @@ Kiba ajoelhou-se junto ao corpo, examinando a ferida sem tocar.
 
 **Kiba:**
 
-— Não houve magia aqui, Buchou. Nenhum resquício sagrado nem demoníaco. Foi só lâmina pura. E técnica absurda.
+— Não houve magia aqui, Buchou.
+
+**Rias:**
+
+— Tem certeza?
+
+**Kiba:**
+
+— Nenhum cheiro, nenhum calor. Uma espada sagrada teria deixado queimaduras. Uma demoníaca também deixaria algum vestígio. Aqui foi só a lâmina. E alguém muito, muito bom.
+
+**Akeno:**
+
+— No ar também não sinto magia. Mal dá pra sentir a nossa.
 
 Akeno apagou as faíscas dos dedos e caminhou até um caixote lateral. Agachou e apontou o concreto molhado.
 
@@ -4332,7 +7510,27 @@ Três cápsulas douradas de bala reluziam na fresta de luar. Rias se aproximou e
 
 A um centímetro da ponta dos seus dedos, as três cápsulas simplesmente desapareceram — não rolaram, não caíram numa fresta: sumiram no ar, deixando apenas cimento úmido e vazio.
 
-Do outro lado do galpão, Xenovia chamou da parede metálica. Um corte horizontal de três metros atravessava a chapa de aço de cinco milímetros de espessura na altura do peito, deixando vazar a luz amarela do poste da rua lá fora. As bordas eram lisas, sem dobra nem queimadura. Quando Kiba passou o dedo de leve, tirou a mão com um fio de sangue na ponta.
+Rias continuou de mão estendida.
+
+### A parede
+
+**Xenovia:**
+
+— Buchou, aqui!
+
+Do outro lado do galpão, Xenovia examinava a parede metálica. Um corte horizontal de três metros atravessava a chapa de aço de cinco milímetros de espessura na altura do peito, deixando vazar a luz amarela do poste da rua lá fora. As bordas eram lisas, sem dobra nem queimadura. Quando Kiba passou o dedo de leve, tirou a mão com um fio de sangue na ponta.
+
+**Kiba:**
+
+— Ainda está afiado.
+
+**Xenovia:**
+
+— São uns cinco milímetros de metal.
+
+**Kiba:**
+
+— Eu sei.
 
 **Xenovia:**
 
@@ -4348,35 +7546,87 @@ Em silêncio, Kiba lembrou de uma garota ruiva sorrindo atrás da grade de um pr
 
 A trezentos metros dali, no telhado do armazém onze, duas supostas caixas-d'água observavam a cena pela borda — na verdade Leon S. Kennedy, com a pistola silenciada ao lado da mão, e Erika Chiba com a espada embainhada atravessada no colo.
 
-Shockwave identificara a movimentação daquela assinatura não humana bem antes dos morcegos da Rias e vira o ataque às dez e vinte. Às dez e vinte e dois, Slayer decidira em uma única frase: *"Ninguém de Kuoh se machuca por causa disso enquanto a gente estiver aqui."*
+Estavam ali desde as dez e quarenta. Bem antes dos morcegos de Rias, Shockwave percebera que uma das poucas presenças não humanas catalogadas na primeira noite ganhava força e se deslocava para o porto. Às dez e vinte, vira o ataque ao homem que dormia no galpão e avisara Slayer. Às dez e vinte e dois, Slayer decidira em uma única frase: *"Ninguém de Kuoh se machuca por causa disso enquanto a gente estiver aqui."*
 
-Price enviara os dois da vigia mais próxima. Tudo levara quarenta segundos: Leon entrara pela porta caída e disparara três tiros certeiros na cabeça; quando o monstro girara rugindo, Erika descera pelo telhado e o partira ao meio com força sobrando até rasgar a parede de aço atrás dele — erro de medida pelo qual ouviria sermão de Price a semana inteira.
+Os dois estavam de vigia ali perto. Price escolhera Leon pela experiência com criaturas que um dia tinham sido gente, Erika pela rapidez. Tudo levara quarenta segundos: Leon entrara pela porta caída e disparara três tiros certeiros na cabeça; quando o monstro girara rugindo, Erika descera pelo telhado e o atingira uma única vez com força sobrando até rasgar a parede de aço atrás dele — erro de medida pelo qual ouviria sermão de Price a semana inteira.
 
-Lá embaixo no pátio, Erika viu o garoto loiro parar diante do corte na parede.
+Quando o círculo vermelho acendeu na frente do armazém sete, a Erika tinha prendido a respiração.
 
 **Erika (sussurrando):**
 
-— Ele reconheceu o corte.
+— Eles chegaram.
 
 **Leon (sussurrando):**
 
-— E você deixou cápsula no chão, gênio?
+— Eu vi.
+
+**Erika:**
+
+— O loirinho está ali. O do kendô.
+
+**Leon:**
+
+— Eu vi.
+
+**Erika:**
+
+— Ele está olhando o meu corte.
+
+**Leon:**
+
+— Erika.
+
+**Erika:**
+
+— Que foi?
+
+**Leon:**
+
+— Você deixou cápsula no chão?
+
+A Erika olhou para ele.
 
 **Erika:**
 
 — Eu não atiro, Leon. Eu corto. As cápsulas são suas.
 
-Leon fechou os olhos e tocou a placa da luva.
+O Leon fechou os olhos.
 
 **Leon (pela luva):**
 
-— V. Armazém sete. Três cápsulas junto ao caixote.
+— V. Cápsulas. Armazém sete. Três. Do lado do caixote.
 
 **V (pela luva):**
 
-— Já vi. A ruiva está esticando a mão... pronto. Sumiram.
+— Já estou vendo. A ruiva está indo pegar.
 
-Lá embaixo, Rias ficou congelada com os dedos pairando sobre o concreto vazio. Leon sentiu uma ponta de pena antes de avisar Price que estavam recuando pelo telhado.
+Silêncio.
+
+**V:**
+
+— Pronto. Sumiram.
+
+**Leon:**
+
+— Como você fez isso?
+
+**V:**
+
+— Você não quer saber.
+
+Lá embaixo, a Rias estava parada com a mão esticada para um chão vazio. Mesmo de longe, Leon viu a expressão de Rias mudar quando ela entendeu que alguém acabara de tirar as cápsulas de seu alcance.
+
+Ele sentiu um pouco de pena.
+
+**Leon (pela luva):**
+
+— Price. Feito. Eles chegaram. Estão olhando. A gente vai embora.
+
+**Price (pela luva):**
+
+— Vão.
+
+Os dois se arrastaram para trás, pela borda do telhado, e sumiram.
 
 ### Por quê
 
@@ -4384,7 +7634,15 @@ O grupo retornou à sala do clube quase à uma da manhã. Ninguém se sentou log
 
 Rias parou diante da lareira apagada, repassando tudo em voz alta: alguém detectara o renegado antes dos familiares, matara em segundos sem magia e fizera as cápsulas sumirem debaixo do nariz dela — dentro do seu próprio território.
 
-Então, ao se virar, sua expressão mudou da irritação para o cálculo quieto.
+**Akeno:**
+
+— Rias...
+
+**Rias:**
+
+— Eu sei quem foi. Todos nós sabemos.
+
+Ninguém respondeu. Rias ficou olhando o círculo apagado no chão. Quando voltou a falar, a raiva cedera lugar a uma dúvida.
 
 **Rias:**
 
@@ -4394,7 +7652,11 @@ Então, ao se virar, sua expressão mudou da irritação para o cálculo quieto.
 
 — Mais vítimas. Ou fugido para dentro da cidade.
 
-Rias caminhou devagar até o sofá.
+**Rias:**
+
+— E eles sabiam disso.
+
+Rias caminhou devagar até o sofá e se sentou.
 
 **Rias:**
 
@@ -4408,9 +7670,223 @@ Rias caminhou devagar até o sofá.
 
 — Por que eles estão nos ajudando?
 
-Enquanto Rias anotava a ocorrência — colocando a proteção dos civis na primeira linha antes de qualquer queixa sobre invasão de território e decidindo buscar coordenação caso surgisse diálogo —, na Infinity Price cobrava Leon e Erika com igual firmeza: salvar vidas não autorizava ninguém a humilhar quem também cuidava da cidade, e a reunião escolar marcada abriria um canal melhor do que novas surpresas noturnas.
+### Não era uma vitória
 
-Na sexta-feira de manhã, ao cruzar com Kiba junto às escadas da escola, Erika limitou-se a combinar os exercícios simples dos novatos de kendô para a semana seguinte. Kiba não mencionou o porto nem o corte no aço — e ambos agradeceram em silêncio por poderem caminhar até a sala apenas como dois colegas antes do sinal.
+O clube continuou reunido depois que Rias fez a pergunta. Akeno trouxe água para Asia e deixou uma xícara de chá diante de Koneko, que nem a tocou. A hora tardia não ajudava ninguém a pensar com clareza.
+
+**Xenovia:**
+
+— Se eles chegaram primeiro, impediram que outra pessoa fosse atacada.
+
+**Rias:**
+
+— Isso é verdade. Mas não responde à minha pergunta.
+
+Kiba puxou uma cadeira e ficou com as mãos no encosto. Toda vez que fechava os olhos, via a luz da rua atravessando a parede do galpão. Quem abrira aquela fenda nem precisara falar com os responsáveis pela cidade.
+
+**Kiba:**
+
+— Nós sabemos o que encontramos. Não sabemos o que pretendiam ao deixar o local daquele jeito.
+
+**Issei:**
+
+— Podiam ter ido embora sem deixar nada.
+
+**Akeno:**
+
+— E algumas coisas desapareceram diante de nós. Alguém também quis impedir que soubéssemos tudo.
+
+Rias assentiu. Não queria transformar uma intervenção possivelmente necessária em ameaça por orgulho ferido. Também não podia fingir que o território era uma palavra vazia só porque os desconhecidos haviam sido mais rápidos.
+
+**Rias:**
+
+— Vamos registrar o que ocorreu e avisar os canais responsáveis. Sem inventar identidade para quem agiu.
+
+**Xenovia:**
+
+— Você acha que foi Erika?
+
+Kiba demorou antes de responder.
+
+**Kiba:**
+
+— Eu pensei nela quando vi o corte. Foi uma associação. Não uma prova.
+
+Rias anotou as palavras exatas de Kiba. Fez questão de incluir a última frase.
+
+### A decisão de Leon
+
+Na Infinity, Leon esperava na sala de relatórios com uma caneca esquecida entre as mãos. Erika estava encostada à parede, olhando para o chão. Price entrou sem pressa.
+
+**Price:**
+
+— Os moradores estão seguros agora?
+
+**Leon:**
+
+— A ameaça acabou. O local ficou sob observação até o grupo da cidade chegar.
+
+**Price:**
+
+— Eles viram alguma coisa que devíamos explicar?
+
+Erika ergueu o rosto.
+
+**Erika:**
+
+— Viram a parede. E acho que um deles reconheceu o tipo de corte.
+
+**Leon:**
+
+— Nós também deixamos objetos para trás, por descuido. Depois fizemos a recuperação quando os outros já estavam lá.
+
+Price não precisou elevar a voz para que a sala se tornasse mais silenciosa.
+
+**Price:**
+
+— Proteger gente não nos dá licença para humilhar quem também estava tentando protegê-la.
+
+Erika se endireitou.
+
+**Erika:**
+
+— Eu não queria humilhar ninguém.
+
+**Price:**
+
+— Eu sei. E é por isso que estou dizendo antes que aconteça de novo.
+
+Leon assentiu. Tinham levado quarenta segundos para resolver o problema no galpão. A lembrança da mão de Rias suspensa sobre o chão vazio ia durar bem mais.
+
+**Leon:**
+
+— Devo procurar o clube e explicar?
+
+**Price:**
+
+— Não sem combinar. Nós temos uma reunião escolar encaminhada. Uma conversa pode ser mais útil do que uma segunda surpresa.
+
+Erika ficou alguns instantes pensando no treino de kendô. Kiba tinha segurado o ritmo quando poderia ter tentado impressionar. Ela não gostava de imaginar que a mesma pessoa agora olhasse para o trabalho dela como se a considerasse um perigo.
+
+### A pergunta que ficou
+
+Na manhã de sexta-feira, Issei chegou à escola cansado e encontrou Kiba diante dos armários. Os dois quase não falaram sobre o porto durante o caminho até a sala.
+
+**Issei:**
+
+— A Buchou ficou brava por terem entrado antes dela.
+
+**Kiba:**
+
+— Ficou preocupada por não saber quem tomou a decisão. É diferente.
+
+Issei tirou o caderno da mochila. Nele havia uma página nova: «Alguém agiu antes da equipe de Kuoh». Embaixo, escrevera «Possível proteção de civis» e «Sem identificação confirmada». Era a primeira vez que uma notícia assustadora ocupava tão pouco espaço.
+
+**Kiba:**
+
+— Acho que você está aprendendo.
+
+**Issei:**
+
+— Ainda quero saber por quê.
+
+**Kiba:**
+
+— Eu também. Mas talvez a resposta venha de uma pergunta feita à pessoa certa.
+
+Na janela da sala, Kuoh parecia absolutamente comum. As pessoas iam trabalhar, os alunos corriam para não perder a aula, e ninguém sabia que duas equipes desconhecidas tinham passado pela mesma noite tentando impedir que a cidade sofresse mais.
+
+Issei fechou o caderno. Não sabia se podia confiar nos transferidos. Sabia, pelo menos, que era melhor tentar conversar do que transformar cada dúvida em uma nova perseguição.
+
+### A responsabilidade que não terminou no porto
+
+Na tarde de sexta-feira, Rias voltou à sala do clube antes dos outros. Pôs sobre a mesa o aviso recebido dos familiares e duas folhas de anotações. Não havia uma linha sequer que dissesse o nome de quem havia agido no galpão.
+
+Akeno entrou trazendo chá e ficou observando o papel.
+
+**Akeno:**
+
+— Você está tentando encontrar uma acusação?
+
+**Rias:**
+
+— Estou tentando encontrar uma maneira justa de contar o que aconteceu.
+
+Ela apontou para a primeira folha. Havia nela um horário aproximado, a localização do alerta e a confirmação de que o clube encontrara a ameaça já neutralizada. Na segunda folha, escrevera apenas as perguntas: quem agira, por que não avisara e que cuidado teriam com outras ocorrências.
+
+**Akeno:**
+
+— E onde entra o fato de que alguém foi protegido?
+
+**Rias:**
+
+— Na primeira linha. Antes de qualquer queixa nossa.
+
+Akeno assentiu. Rias não estava acostumada a agradecer a uma presença que nem sequer sabia nomear. Tampouco estava disposta a permitir que sua responsabilidade pela cidade fosse reduzida ao orgulho de ter chegado primeiro.
+
+**Rias:**
+
+— Eu queria ter evitado a primeira perda também.
+
+**Akeno:**
+
+— Todos queríamos.
+
+Akeno não tentou consolá-la. Por um tempo, as duas ficaram olhando a primeira linha do aviso dos familiares.
+
+**Rias:**
+
+— Se encontrarmos o responsável, quero falar sobre coordenação. Se ele disser que não teve tempo de avisar, eu vou escutar. Mas preciso que entenda por que não podemos descobrir tudo sempre depois.
+
+Akeno deixou a xícara junto ao caderno.
+
+**Akeno:**
+
+— Isso parece uma conversa. Não uma ameaça.
+
+No pátio, os alunos voltavam das atividades. Dali a pouco se espalhariam pelas ruas de Kuoh. Para cada um deles, o que importava era chegar em casa em segurança. Pouco fazia diferença quem chegara primeiro ao porto.
+
+### O que Erika carregou para a aula
+
+Horas antes, Erika chegara à Academia Kuoh com os livros organizados e o uniforme impecável. Enquanto alinhava os livros e conferia cada botão, conseguia passar alguns instantes sem pensar no porto. Na mochila havia o material de aula e um formulário do clube de kendô.
+
+Encontrou Kiba junto à escada. Ele a cumprimentou sem fazer perguntas sobre o porto. Erika quase perguntou se ele havia estado lá. Não o fez. Um encontro de alunos não precisava se transformar em interrogatório.
+
+**Erika:**
+
+— O professor disse que os novatos vão precisar de ajuda na semana que vem.
+
+**Kiba:**
+
+— Eu vi o aviso. Podemos preparar exercícios simples.
+
+**Erika:**
+
+— Sem espetáculo?
+
+**Kiba:**
+
+— Foi o que prometemos.
+
+Erika sorriu, mas Kiba percebeu que ela estava distraída.
+
+**Kiba:**
+
+— Você está bem?
+
+A pergunta a surpreendeu. Havia imaginado tantas reações diferentes para quando o visse que não preparara resposta para aquela.
+
+**Erika:**
+
+— Estou. Só tive uma noite difícil.
+
+**Kiba:**
+
+— Então não precisamos falar de treino agora.
+
+Ela agradeceu. Os dois caminharam até a sala de aula comentando a quantidade de alunos inscritos. Quando se separaram, Erika percebeu que Kiba lhe oferecera uma saída simples: podia continuar sendo colega dele sem precisar provar nada naquele corredor.
+
+Mais tarde, no caderno do clube, Kiba anotou que a organização da atividade estava avançando. Não escreveu que ela parecia nervosa. Tinha sido uma impressão, não um fato que pertencesse ao relatório.
 
 <!-- fim do capítulo 15 -->
 
@@ -4420,7 +7896,7 @@ Na sexta-feira de manhã, ao cruzar com Kiba junto às escadas da escola, Erika 
 
 Vali Lucifer chegou a Kuoh num sábado, às três da tarde, de trem, como qualquer passageiro comum.
 
-Poderia ter vindo voando ou aberto um círculo mágico no meio da praça. Preferiu o trem, sentado junto à janela enquanto Bikou descascava amendoins ao lado, porque quando ficava curioso gostava de chegar devagar. Fazia poucas semanas que traíra a cúpula, Azazel e os caídos para unir-se à Brigada do Caos — onde lhe prometiam lutas contra os adversários mais fortes que existiam. Agora estava de volta à cidade do Dragão Imperador Vermelho.
+Poderia ter vindo voando ou aberto um círculo mágico no meio da praça. Preferiu o trem, sentado junto à janela enquanto Bikou descascava amendoins ao lado, porque quando ficava curioso gostava de chegar devagar. Fazia poucas semanas que traíra a cúpula, os caídos e Azazel, que o criara, para unir-se à Brigada do Caos — onde lhe prometiam lutas contra os adversários mais fortes que existiam. Agora estava de volta à cidade do Dragão Imperador Vermelho.
 
 E não viera por causa de Issei.
 
@@ -4440,9 +7916,45 @@ E não viera por causa de Issei.
 
 — Não assim.
 
-Na *Divine Dividing* abrigava-se Albion, o Dragão Imperador Branco, rival milenar de Ddraig. Dias antes, de madrugada, ele despertara dentro de Vali dizendo ter sentido *dois* dragões desconhecidos na cidade de Ddraig — *"Eu conheço todos os dragões deste mundo, Vali. Esses eu não conheço."* E, quando Vali perguntara se eram fortes, Albion respondera apenas *"Um deles é..."* e silenciara por tempo demais.
+### O que o Albion sentiu
 
-Vali sorrira naquela noite.
+Albion, o Dragão Imperador Branco, habitava a *Divine Dividing*, o par de asas brancas que Vali exibia em combate. A rivalidade dele com Ddraig já durava milênios quando os dois atrapalharam uma guerra e acabaram presos em Sacred Gears. Desde então passavam de portador em portador, à espera do próximo confronto.
+
+Na semana anterior, no meio da madrugada, Albion despertara num lugar que Vali não revelaria a ninguém.
+
+**Albion:**
+
+*Vali.*
+
+**Vali:**
+
+— Hum.
+
+**Albion:**
+
+*Tem dragões na cidade do Ddraig.*
+
+**Vali:**
+
+— O Ddraig.
+
+**Albion:**
+
+*Outros. Dois. Eu não conheço. Eu conheço todos os dragões deste mundo, Vali. Esses eu não conheço.*
+
+Vali se sentara na cama.
+
+**Vali:**
+
+— Fortes?
+
+**Albion:**
+
+*Um deles é...*
+
+A pausa se alongara muito além do que Albion costumava precisar para avaliar um adversário.
+
+Vali sorrira.
 
 ### A rua estreita
 
@@ -4450,7 +7962,7 @@ Descendo da estação com as mãos nos bolsos e Bikou resmungando logo atrás, d
 
 Mas havia outra coisa do outro lado do bairro.
 
-Dobrou duas esquinas e entrou na rua estreita de casas gêmeas: poste na ponta, bicicleta encostada no muro, portãozinho baixo à esquerda e gramado curto diante de uma residência de dois andares. Vali estacou na calçada oposta.
+Atravessou uma avenida, dobrou duas esquinas e entrou na rua estreita de casas gêmeas: poste na ponta, bicicleta encostada no muro, portãozinho baixo à esquerda e gramado curto diante de uma residência de dois andares. Vali estacou na calçada oposta.
 
 **Bikou:**
 
@@ -4484,7 +7996,7 @@ Vali atravessou a rua.
 
 Quando seus sapatos tocaram a calçada da frente, a porta da casa abriu.
 
-Saiu um rapaz alto e magro de cabelo escuro, vestindo o uniforme da Kuoh amassado como quem o vestira às pressas num sábado qualquer. Era o que a camuflagem exibia; por baixo dela, cada placa da armadura seguia exatamente no lugar. O rosto permanecia meio virado para o fim da rua, imóvel, sem expressão alguma.
+Saiu um rapaz alto e magro de cabelo escuro, vestindo o uniforme da Kuoh amassado como quem o vestira às pressas num sábado qualquer. Era o que a camuflagem exibia; por baixo dela, cada placa da armadura seguia exatamente no lugar. Ninguém naquele mundo vira o rosto escondido pelo capacete. O rosto permanecia meio virado para o fim da rua, imóvel, sem expressão alguma.
 
 Desceu os dois degraus, cruzou o retalho de grama e parou do lado de dentro do portãozinho baixo, que lhe batia na cintura.
 
@@ -4526,31 +8038,19 @@ Vali virou e caminhou rua abaixo de mãos nos bolsos; Bikou acompanhou quase cor
 
 **Bikou:**
 
-— Você recuou. Você nunca recua.
+— Você recuou.
+
+**Vali:**
+
+— Recuei.
+
+**Bikou:**
+
+— Você nunca recua.
 
 **Vali:**
 
 — Eu sei. — Baixou os olhos para a própria mão direita, que tremia de leve, e fechou o punho até estancar o tremor. — Outro dia, Bikou. Quando eu ficar forte o bastante para ele achar que vale a pena.
-
-### O erro e o retorno
-
-Enquanto caminhavam de volta à estação — Bikou comprando outro saquinho de amendoins e decidindo não espalhar versões distorcidas pela Brigada do Caos sobre uma luta que não existira —, Albion quebrou o silêncio.
-
-**Albion:**
-
-*O homem no portão não era nenhum dos dois dragões que senti.*
-
-**Vali:**
-
-— Você me guiou errado?
-
-**Albion:**
-
-*Reconheço duas presenças dracônicas desconhecidas em Kuoh. Não sei se estavam dentro daquela casa nem consigo explicar os outros sinais que rondam a cidade. Você quis acreditar que a resposta estava toda atrás daquela porta.*
-
-Vali quase sorriu no vagão do trem enquanto olhava a plataforma deslizar atrás do vidro. Saía sem combate, sem resposta e com duas perguntas abertas — e pela primeira vez isso não parecia perda de tempo.
-
-Na casa pequena, Price registrou a passagem dos dois visitantes não convidados sem soar alarme nenhum, mantendo apenas o cuidado básico para que a rotina dos mais novos não virasse exibição na calçada. Slayer apenas assentiu, voltando para dentro.
 
 ### Quem viu
 
@@ -4558,29 +8058,337 @@ Issei saíra para comprar pão a pedido da mãe. Por puro hábito depois de sete
 
 Escondido atrás do poste da esquina com a sacola na mão, viu tudo: o cabelo prateado de Vali, Bikou atrás, o sorriso arrogante da cúpula, o estudante magro surgindo no portão... e Vali Lúcifer dando um passo atrás e indo embora.
 
-Só saiu de trás do poste quando o rapaz atrás do portão entrou e fechou a porta.
+Vali quase o vencera em combate. Enfrentara Azazel. Anunciara diante de todos que queria lutar com deuses, com o Grande Vermelho, com os mais fortes que existiam. E bastara um aluno de uniforme amassado atrás de um portão de jardim para fazê-lo recuar.
+
+Mesmo depois que Vali sumiu, Issei não saiu de trás do poste. O rapaz continuou olhando para o lado até que, por fim, virou as costas, subiu os dois degraus e entrou.
+
+A porta fechou.
 
 **Issei:**
 
-— Ddraig. O Vali recuou. Ele estava com medo?
+— Ddraig.
 
 **Ddraig:**
 
-*Não. O Branco não recuou por medo. Recuou por conta. Fez o cálculo e a conta não fechou a favor dele. Isso é pior que medo — medo passa, conta não.*
-
-Issei olhou para baixo: esmagara a sacola de pão inteira contra o punho.
+*Eu vi, parceiro.*
 
 **Issei:**
 
-— E o cara do portão? Ele é um dos dragões?
-
-Demorou um tempo longo até Ddraig responder — e quando falou, recusou-se a misturar os rastros.
+— Ele recuou. O Vali recuou.
 
 **Ddraig:**
 
-*Não some coisas diferentes só porque estavam na mesma rua, parceiro. Reconheci dois dragões, dois sinais sem classificação, e o homem no portão é outra coisa que não vou nomear no escuro. Vai levar o pão. Sua mãe está esperando.*
+*Recuou.*
 
-Quando chegou em casa com o saco achatado, sua mãe ergueu a massa amassada perguntando se ele sentara em cima do pão para transformá-lo num caderno. Issei tentou rir, lavou as mãos para ajudar na mesa e, à noite no quarto, riscou uma seta apressada no caderno de matemática substituindo por pontos de interrogação: *"Vali recuou; motivo não confirmado."*
+**Issei:**
+
+— Ele estava com medo?
+
+O Ddraig demorou.
+
+**Ddraig:**
+
+*Não. O branco não recuou por medo.*
+
+**Issei:**
+
+— Então por quê?
+
+**Ddraig:**
+
+*Recuou por conta. Ele fez a conta, parceiro. E a conta deu errado para ele. Isso é pior que medo. Medo passa. Conta não.*
+
+O Issei olhou para a porta fechada da casa pequena. O pacote de pão estava esmagado na mão dele.
+
+**Issei:**
+
+— E o cara do portão? O que você sentiu?
+
+O Ddraig não respondeu.
+
+O Issei esperou. Esperou um tempo comprido.
+
+**Issei:**
+
+— Ddraig?
+
+**Ddraig:**
+
+*Vai levar o pão pra casa, parceiro. Sua mãe está esperando.*
+
+### Um encontro que não virou desafio
+
+A duas esquinas dali, Bikou já decidira que preferia estar bem longe quando chegasse aquele “outro dia”. Seguiu ao lado de Vali pela avenida comercial, procurando uma pergunta que não soasse como provocação.
+
+**Bikou:**
+
+— Ele disse alguma coisa para você?
+
+**Vali:**
+
+— Não.
+
+**Bikou:**
+
+— Então por que parece que vocês conversaram durante uma hora?
+
+Vali olhou para as vitrines. Na porta de uma padaria, um funcionário organizava placas de promoção. Pessoas atravessavam a rua carregando sacolas. Kuoh não parecia uma cidade onde dois dragões antigos haviam acabado de perder uma certeza.
+
+**Vali:**
+
+— Porque eu fui até lá esperando uma resposta.
+
+**Bikou:**
+
+— Uma luta.
+
+**Vali:**
+
+— Talvez. Mas agora sei que não tenho o direito de exigir que ele aceite.
+
+Bikou soltou uma risada curta, surpresa.
+
+**Bikou:**
+
+— Você, falando de direito?
+
+**Vali:**
+
+— Não confunda paciência com desistência.
+
+Ele disse aquilo sem irritação. Era o que mais incomodava Bikou: Vali podia continuar interessado em alguém forte sem precisar provocá-lo naquele instante.
+
+### O erro possível de Albion
+
+Albion permaneceu em silêncio até que o barulho da rua ficou para trás.
+
+**Albion:**
+
+*O homem no portão não é um dos dois dragões que senti.*
+
+**Vali:**
+
+— Então sua percepção estava errada?
+
+**Albion:**
+
+*Minha interpretação do caminho até a casa pode ter sido. Reconheço duas presenças dracônicas desconhecidas em Kuoh. Não sei se estavam naquela casa, nem posso explicar os outros sinais de que ouvi falar.*
+
+Vali parou por um segundo.
+
+**Vali:**
+
+— Você estava me guiando por uma presença e eu achei que era a resposta para todas.
+
+**Albion:**
+
+*Você queria que fosse.*
+
+Vali engoliu a réplica. Albion conhecia bem o orgulho dele. E, para um dragão com o orgulho de Albion, admitir que podia ter errado o caminho devia ter custado caro.
+
+**Vali:**
+
+— Então ainda temos duas perguntas.
+
+**Albion:**
+
+*Talvez mais.*
+
+**Vali:**
+
+— Ótimo.
+
+Bikou, que não ouvira a conversa inteira, viu apenas Vali sorrir de novo. Desta vez o sorriso parecia menos perigoso para quem estivesse do outro lado da rua.
+
+### O que o portão protegia
+
+Quando Price recebeu a notícia dos dois visitantes, Slayer ainda estava junto à entrada da casa pequena. Nenhuma sirene tocara, ninguém tomara posição nem pedira reforços.
+
+**Price:**
+
+— Precisamos conversar sobre visitas que não foram convidadas.
+
+Slayer voltou o rosto em direção a ele.
+
+**Price:**
+
+— Não estou falando de você. Estou falando deles.
+
+Shockwave mostrou uma anotação curta, sem oferecer uma análise definitiva. Havia sinais que os instrumentos detectavam e sinais que não conseguiam classificar. Nenhum deles, por si, autorizava chamar o visitante de inimigo.
+
+**Shockwave:**
+
+— Eles se afastaram. Não houve confronto.
+
+**Price:**
+
+— Então vamos deixar assim. A casa também é um lugar onde os mais novos precisam poder voltar sem encontrar uma plateia na porta.
+
+Slayer não respondeu. Mas, quando Price perguntou se a rotina da casa poderia continuar, ele fez um aceno.
+
+Naquela tarde, quem voltasse para casa encontraria o portão livre.
+
+### O caminho até o trem
+
+Quando o sol começou a baixar, Vali e Bikou voltaram em direção à estação. O mesmo trajeto que parecera longo na chegada passou depressa. Vali não falou de uma revanche imediata. Olhava a cidade como quem reconhece que uma resposta pode estar diante dos olhos sem se revelar.
+
+Bikou comprou outra porção de amendoins numa banca. Entregou metade a Vali, que recusou.
+
+**Bikou:**
+
+— Você veio atrás de dragões e encontrou um rapaz que não quis conversar. Bela tarde.
+
+**Vali:**
+
+— Eu vim atrás de uma sensação que Albion não conhecia.
+
+**Bikou:**
+
+— E continua sem conhecer.
+
+**Vali:**
+
+— Sim.
+
+Bikou mastigou devagar.
+
+**Bikou:**
+
+— Então foi uma viagem perdida?
+
+Vali observou um grupo de estudantes atravessar a rua para pegar o último trem da tarde. Pareciam apenas preocupados com horários e deveres. Ele não estava acostumado a olhar para estudantes sem imaginar que poder escondiam.
+
+**Vali:**
+
+— Não. Descobri que existem perguntas para as quais eu não consigo exigir resposta.
+
+Bikou o encarou. Quase fez outra piada, mas percebeu que Vali falava sério.
+
+### O que Bikou resolveu guardar
+
+Na estação, Bikou encontrou um banco vazio na plataforma e se sentou. Vali permaneceu alguns passos adiante, olhando o painel de horários. O companheiro ainda tentava encaixar a cena do portão em alguma história conhecida.
+
+**Bikou:**
+
+— Eu ia contar para todo mundo que você fez uma viagem e voltou sem lutar.
+
+Vali virou o rosto.
+
+**Vali:**
+
+— Pode contar.
+
+Bikou não esperava aquela resposta. Mexeu no pacote de amendoins, procurando o último.
+
+**Bikou:**
+
+— Mas acho que não vou. Eles vão transformar isso numa história que não aconteceu.
+
+**Vali:**
+
+— Que história?
+
+**Bikou:**
+
+— A de que você foi derrotado. Ou a de que encontrou um inimigo. Nenhuma das duas é verdade.
+
+Vali considerou por um instante. Não havia tomado um golpe, não fizera um desafio e não recebera uma ameaça. Mesmo assim, saía da cidade sabendo menos sobre a própria medida de força do que quando chegara.
+
+**Vali:**
+
+— Então diga que eu encontrei uma pergunta.
+
+**Bikou:**
+
+— Isso parece ainda mais ridículo.
+
+**Vali:**
+
+— Melhor que inventar uma luta.
+
+O alto-falante anunciou a chegada do trem. Bikou se levantou e seguiu Vali. Guardaria a história para si. Conhecia bem a turma da Brigada. Antes de acabar de contar a visita, já estariam discutindo quem era mais forte.
+
+Vali escolheu a janela de novo. Albion seguia calado, às voltas com certezas tão antigas que nunca precisara examinar. Quando as portas se fecharam, Vali ficou olhando a plataforma vazia pelo vidro. Não havia conquistado nada, e era a primeira vez em muito tempo que isso não lhe parecia um desperdício. A resposta que procurava continuava em Kuoh, mas a cidade não lhe devia uma explicação.
+
+### Um pão amassado
+
+Em casa, Issei entregou à mãe o pacote de pão. Ela tirou uma unidade, examinou o formato e olhou para o filho.
+
+**Mãe de Issei:**
+
+— Você sentou em cima dele?
+
+**Issei:**
+
+— Não foi de propósito.
+
+**Mãe de Issei:**
+
+— Então foi sem querer que você transformou o pão em um caderno?
+
+Issei tentou rir. Não conseguiu esconder que estava preocupado. Sua mãe não insistiu; pediu apenas que lavasse as mãos antes de ajudar a arrumar a mesa.
+
+Mais tarde, no quarto, ele contou a Ddraig o que escrevera no caderno. O nome de Vali, o recuo, o rapaz no portão. Nenhum deles sabia por que o encontro terminara daquele jeito.
+
+**Ddraig:**
+
+*Não confunda uma decisão prudente com uma medida exata da força de alguém.*
+
+**Issei:**
+
+— Então não dá para dizer que ele é mais forte que o Vali?
+
+**Ddraig:**
+
+*Você pode dizer que Vali escolheu ir embora. Isso nós vimos.*
+
+Issei acrescentou uma linha à anotação. *Vali recuou. Motivo não confirmado.* Deixou o resto da página em branco.
+
+### O que Ddraig se recusou a nomear
+
+Naquela noite, Issei voltou a perguntar se o rapaz do portão podia ser um dos dragões percebidos anteriormente. O quarto estava escuro. Sobre a mesa, o caderno de matemática ainda tinha a página aberta.
+
+**Issei:**
+
+— Você disse que existiam dois dragões que não conhecia. E mais dois sinais. Ele estava no meio de tudo isso?
+
+**Ddraig:**
+
+*Você está somando coisas diferentes, parceiro.*
+
+**Issei:**
+
+— Mas estavam todos perto da mesma casa.
+
+**Ddraig:**
+
+*Perto não significa igual. Eu reconheci duas presenças como dracônicas. As outras duas não consegui classificar. O homem no portão é outra observação. Não tenho como ligar tudo com certeza.*
+
+Issei se sentou na cama. Era uma resposta frustrante, mas ao menos não fingia resolver a pergunta.
+
+**Issei:**
+
+— O Albion vai querer descobrir.
+
+**Ddraig:**
+
+*E você também.*
+
+**Issei:**
+
+— Quero. Só não vou seguir ninguém de novo.
+
+Houve um silêncio.
+
+**Ddraig:**
+
+*Isso já é alguma coisa.*
+
+Issei riscou a seta que ligava todos os sinais ao portão. Nos lugares em que o traço cruzava a página, deixou uma série de pontos de interrogação. O resultado ficou feio, mas pelo menos podia mostrar o caderno a Rias sem precisar corrigir nada em voz alta.
+
+No lado de fora, Kuoh continuava silenciosa. Nenhum dos dois dragões sabia dizer quem eram aquelas presenças. Por uma noite, aceitar não saber era a única decisão responsável que podiam tomar.
+
+### Os dois dragões
 
 Naquela mesma madrugada, num quarto escuro longe de Kuoh, Vali fitava o teto de olhos abertos. Na casa dos Hyoudou, Issei fazia o mesmo. E, pela trilha invisível entre os dois Portadores por onde se provocavam havia milênios, o Dragão Branco falou com o Vermelho.
 
@@ -4656,7 +8464,29 @@ Ao meio-dia Akeno chegou trazendo Gasper enrolado no cobertor, acomodou-o no sof
 
 Bem ao centro, em letra firme de Rias: *"68. Uma casa de dois andares."*
 
-Ao redor, ligados por alfinetes e barbantes: a primeira oscilação no portão e o homem de chapéu com fuzil; a foto borrada do blog e *"Isso é novo" (Ddraig)*; as luzes azuis nos antebraços; os dois nobres, a elfa e doze mercenários com um de máscara de caveira saindo perto do bar; as setenta e quatro voltas; as vinte espadas e cinquenta armas; *"Andam em formação. O de trás olha pra trás. Não riem quando o professor cai"*; dois dragões reconhecidos (um pequeno e antigo, um rei de outro mundo) e dois sinais sem classificação; Riley sumindo em dez segundos na rua da fábrica; sessenta e oito fichas impecáveis; o chá de Azazel (*"Não tem medo de mim"*); kendô, Erika, Saber e a pedra; Sung Jin-Woo e a sombra viva; o borrão de Gasper e *"Boa tentativa"*; o sundae de Dante, dezoito pares de botas, colete e capa verde no cabide, vozes de cantina no porão e a moeda de prata com o rei coroado e letras desconhecidas colada com fita adesiva bem no meio; o renegado do porto abatido com três tiros e um corte impossível antes de as cápsulas evaporarem; e, no canto inferior, a letra torta de Issei escrita naquela manhã:
+Issei seguiu com os olhos o barbante que partia do portão da escola. Na primeira oscilação, Rias vira o homem de chapéu de pescador com um fuzil. Perto dali estava a fotografia do sujeito das teorias da conspiração, com o borrão de bordas retas. Na margem, a reação de Ddraig. *Isso é novo.*
+
+Mais acima, as luzes nos antebraços esquerdos, visíveis até no escuro. Na saída do bar, dois nobres, uma elfa e doze mercenários, um deles de máscara de caveira. Abaixo das setenta e quatro voltas de Rias, as contas que nunca fechavam. Ao lado da contagem de Akeno, Issei reconheceu a própria letra.
+
+*Andam em formação. O de trás olha pra trás. Não riem quando o professor cai.*
+
+Dera aos dragões uma folha inteira. Um pequeno, muito antigo. O outro, um rei enorme, de outro mundo. Os dois sinais que Ddraig não conseguira identificar ficavam à parte.
+
+A anotação sobre Riley ainda lhe causava um arrepio. *Rua da fábrica. Sumiu em dez segundos. Apareceu ATRÁS.*
+
+Mais adiante, as sessenta e oito fichas perfeitas e o comentário de Azazel depois do chá. *Ele não tem medo de mim. Sabe quem eu sou e não liga.*
+
+O papel de Erika no kendô quase cobria o de Saber e a espada na pedra. Koneko fizera questão de deixar à vista as duas observações sobre Sung Jin-Woo. A sombra cheia de gente. A sombra que se mexera sozinha.
+
+Gasper reconhecera um contorno no borrão antes de o arquivo sumir. *Boa tentativa.*
+
+Ao lado do pedido de sundae, mal coubera tudo o que Issei encontrara na casa de Dante. Dezoito pares de botas, o colete ao lado da capa verde, barulho de cantina no porão. E a frase que escapara entre duas colheradas. *Conheci muitos demônios.*
+
+Presa com fita adesiva no meio do quadro, a moeda prateada exibia o perfil do rei. Tinham anotado no papel o que a cortiça escondia do outro lado, a muralha e as letras que ninguém sabia ler.
+
+O fio do kendô descia até o porto. Três furos na testa do renegado, um corte reto como régua, as cápsulas que tinham sumido e a parede de metal cortada como manteiga.
+
+No canto de baixo, Issei prendera a última folha, escrita naquela manhã.
 
 *"Vali. Sábado, 15h20. Foi na casa. Aluno alto parou no portão. Vali recuou. Disse 'outro dia'. Ddraig disse que recuou por conta."*
 
@@ -4682,7 +8512,7 @@ Todos encararam a parede em silêncio — Rias à frente, Akeno ao lado, Kiba e 
 
 **Gasper (sob o cobertor):**
 
-— E têm alguém que mexe em computador melhor que eu.
+— E eles t-têm alguém que mexe em c-computador melhor que eu.
 
 ### A conclusão
 
@@ -4696,13 +8526,19 @@ Aproximou-se e apontou o primeiro papel junto ao portão.
 
 **Issei:**
 
-— Faz quase um mês que estão aqui. Têm dezenas de armas, alguém que faz o Vali dar passo para trás, um exército dentro de uma sombra. Podiam ter feito qualquer coisa. E o que fizeram? Foram à escola, entraram no clube de jardinagem, treinaram kendô, tomaram chá com o Azazel-sensei, pediram um sundae. Mataram um renegado que já comia gente antes que fizesse mais vítimas. O Riley me pegou sozinho numa rua vazia e só me mandou voltar para casa. Apagaram a foto do Gasper deixando um bilhete educado.
+— Faz quase um mês que estão aqui. Têm dezenas de armas, alguém que faz o Vali dar passo para trás, um exército dentro de uma sombra. Podiam ter feito qualquer coisa. E o que fizeram? Foram à escola, entraram no clube de jardinagem, treinaram kendô, tomaram chá com o Azazel-sensei, pediram um sundae. Mataram um renegado que já comia gente antes que fizesse mais vítimas. O Riley me pegou sozinho numa rua vazia e só me mandou voltar para casa.
+
+Issei hesitou diante da anotação de Gasper.
+
+**Issei:**
+
+— Apagaram a foto e deixaram um bilhete. Até educado, se a gente ler sem saber como apareceu. Eu sei que te assustaram, Gasper.
 
 Virou-se para eles, quase sem fôlego.
 
 **Issei:**
 
-— Eles não machucaram ninguém. Nenhum aluno, nenhum morador, nenhum de nós. A Akeno-san viu as armas porque eles deixaram ver. Não sei quem são... mas até hoje não fizeram mal nenhum a ninguém.
+— Eles não machucaram ninguém. Nenhum aluno, nenhum morador, nenhum de nós. A gente seguiu, contou, anotou, e eles sabiam. Aposto que a Akeno-san só viu as armas porque deixaram. Não sei quem são... mas até hoje não fizeram mal nenhum a ninguém.
 
 Rias encarou o peão por um longo instante. Ele passara a tarde inteira trabalhando no mural, brigando com Koneko sobre onde prender a nota da sombra, sem fazer uma única piada sequer.
 
@@ -4710,23 +8546,343 @@ Rias encarou o peão por um longo instante. Ele passara a tarde inteira trabalha
 
 — Issei... você tem razão.
 
-### A decisão e os limites
+### A decisão
 
-Rias voltou-se para o quadro, depois para todo o grupo.
+Rias entrelaçou os dedos atrás das costas e examinou o quadro mais uma vez.
+
+Depois virou para todos.
 
 **Rias:**
 
-— Chega de seguir. Chega de espiar. Chega de passar madrugada na esquina contando gente. Vamos perguntar direto, com educação. Vou mandar um convite pela secretaria na segunda-feira chamando o representante deles para tomar chá aqui no clube, na quarta às cinco.
+— Chega de seguir. Chega de espiar. Chega de ficar acordada na esquina contando gente.
 
-Antes de recolher o material, ela ainda pediu que Issei prendesse uma folha com três cabeçalhos — *Visto*, *Ouvido*, *Suposto* — para que não confundissem suposição com prova: Kiba soltou o barbante ligando Erika ao corte do armazém; Koneko ressaltou que sentira presenças sem saber nomeá-las; Gasper pediu apenas que Rias não o forçasse a reviver o susto da invasão se fosse mencionar segurança digital no chá. Juntas, Rias e Akeno ajustaram a redação do convite até tirar qualquer tom de intimação — escrevendo apenas como colegas de escola convidando para conversar sobre convivência em Kuoh.
+**Akeno:**
 
-Ao final da tarde, quando quase todos já saíam, Asia parou diante do mural.
+— E o que a gente faz?
+
+**Rias:**
+
+— A gente pergunta.
+
+**Kiba:**
+
+— Pergunta?
+
+**Rias:**
+
+— Direto. Com educação. Vou convidar o representante deles pra tomar chá aqui no clube.
+
+**Xenovia:**
+
+— E se ele não vier?
+
+**Rias:**
+
+— Ele vem.
+
+**Xenovia:**
+
+— Como você sabe?
+
+**Rias:**
+
+— Porque o Azazel foi lá, e eles abriram a porta.
+
+A Akeno sorriu. Pela primeira vez em muitos dias, um sorriso de verdade.
+
+**Akeno:**
+
+— Eu vou preparar o melhor chá que eu tenho.
+
+**Rias:**
+
+— Prepara.
+
+### Barbante não é prova
+
+Rias pediu que Issei prendesse uma folha nova ao quadro, sem conectá-la às outras. Nela escreveu três palavras: «Visto», «Ouvido» e «Suposto».
+
+**Rias:**
+
+— Precisamos saber qual dessas palavras descreve cada papel.
+
+Xenovia olhou a parede coberta de barbante.
+
+**Xenovia:**
+
+— Se tirarmos tudo que é suposição, vai sobrar pouco.
+
+**Akeno:**
+
+— É melhor sobrar pouco do que fingirmos que sabemos mais.
+
+Kiba soltou a linha que ligava o nome de Erika ao corte do armazém. Não negou o pensamento que tivera. Apenas deixou claro que o pensamento não identificava ninguém.
+
+**Kiba:**
+
+— O treino me fez lembrar dela. Não a vi no porto.
+
+Koneko afastou outra linha, aquela que parecia ligar diretamente as sombras de Jin-Woo à origem dos sinais dracônicos.
+
+**Koneko:**
+
+— Eu senti presenças. Não sei o que são.
+
+Gasper ergueu a cabeça do cobertor. A própria experiência com o borrão cabia naquela distinção: vira uma forma, sofrera uma intervenção, mas ainda não conseguia explicar nenhuma das duas.
+
+**Gasper:**
+
+— P-posso escrever que alguém mexeu no meu computador?
+
+**Rias:**
+
+— Pode. É o que você presenciou.
+
+Quando terminaram, o quadro parecia menos imponente. Também parecia mais honesto. As linhas que restavam indicavam acontecimentos compartilhados, não explicações prontas.
+
+### A amiga do parquinho
+
+Quando começaram a recolher os fios soltos, Asia se levantou do sofá.
+
+A cabeça ainda doía. Entre espadas, armas e sombras, perdera o fio da conversa mais de uma vez. Havia, porém, uma coisa que queria deixar clara.
 
 **Asia:**
 
-— Buchou... eu também conheci alguém. No parquinho perto da igreja. Uma menina chamada Ellie que caiu do escorregador e eu curei o joelho dela. Ela achou legal e combinamos de nos ver na sexta. Não quero que ela vire pista no quadro.
+— Buchou.
 
-Rias sorriu cansada, afagou o cabelo da amiga e retirou qualquer nota sobre a criança de perto do mural — lembrando apenas que tomasse cuidado da próxima vez. Apagou a luz da sala pensando no chá de quarta-feira, sem que ninguém ali ligasse o nome da garotinha do escorregador ao quadro coberto de barbante vermelho no escuro.
+**Rias:**
+
+— Sim, Asia?
+
+**Asia:**
+
+— Lembra da Ellie? A menina do parquinho perto da igreja, que caiu do escorregador. Quando eu curei o joelho dela, foi sem querer. Quer dizer, querendo. Mas sem pensar.
+
+A Rias levantou as sobrancelhas.
+
+**Rias:**
+
+— Você ficou preocupada porque foi no meio do parquinho?
+
+**Asia:**
+
+— Não tinha ninguém. Eu olhei. E ela era só uma criança. Ela achou que era um truque. Ela achou legal.
+
+A Rias suspirou e passou a mão no cabelo da Asia.
+
+**Rias:**
+
+— Tudo bem. Da próxima vez, cuidado.
+
+**Asia:**
+
+— Ela é muito fofa. A gente vai se ver de novo na sexta.
+
+**Rias:**
+
+— Que bom, Asia.
+
+### A decisão de Asia
+
+Asia apontou para a palavra *criança* numa das folhas que ainda esperavam sobre a mesa. Era o registro que Rias fizera na noite em que soubera da cura.
+
+**Asia:**
+
+— A Ellie não precisa entrar aí.
+
+Rias voltou a cabeça.
+
+**Rias:**
+
+— Eu concordo.
+
+**Asia:**
+
+— Eu gosto de conversar com ela. Não sei de onde é a família dela. Mas não quero que meu encontro com ela vire uma pista sobre outras pessoas.
+
+Issei abriu a boca, como se fosse sugerir que alguém poderia reconhecer a menina. Fechou antes de falar. Lembrou da conversa em casa e de como Asia não queria que uma amizade fosse tratada como interrogatório.
+
+Rias tirou o papel com o nome de Ellie de uma pilha que ainda não havia sido presa.
+
+**Rias:**
+
+— Então fica fora do quadro. Se alguma coisa importante acontecer, você pode contar. Mas não vamos transformar sua amiga em objeto da nossa investigação.
+
+Asia assentiu. O alívio veio rápido, sem precisar que ela explicasse mais.
+
+### O convite escrito
+
+Quando decidiram convidar um representante dos transferidos, Rias pegou uma folha limpa e escreveu a primeira versão do bilhete. Leu em voz alta.
+
+**Rias:**
+
+— «Gostaríamos de conversar sobre alguns acontecimentos recentes em Kuoh».
+
+Akeno ergueu uma sobrancelha.
+
+**Akeno:**
+
+— Parece uma convocação.
+
+Kiba concordou.
+
+**Kiba:**
+
+— Se queremos começar como colegas de escola, é melhor convidar como colegas.
+
+Rias amassou o papel e tentou outra vez. Desta vez agradeceu a atenção que os transferidos davam à rotina escolar e sugeriu um chá na sala do clube. Não exigiu que revelassem a origem, a formação ou os segredos do grupo.
+
+**Rias:**
+
+— Quarta-feira, às cinco. Assim não atrapalhamos as aulas.
+
+**Akeno:**
+
+— E eu preparo o chá que prometi.
+
+Issei riu do jeito solene com que Akeno disse “prometi”. Para ela, oferecer o melhor chá da casa já era dar a palavra.
+
+Koneko observou que uma pergunta honesta ainda podia receber um não. Rias concordou.
+
+**Rias:**
+
+— Se eles não vierem, vamos aceitar a resposta. Nosso convite não pode ser uma ordem disfarçada.
+
+Por um momento, todos ficaram olhando para a carta. A parede continuava cheia de mistérios, mas a próxima decisão cabia num envelope pequeno.
+
+### As perguntas que cabiam no envelope
+
+Rias passou a segunda versão a Akeno.
+
+**Rias:**
+
+— Esquece o quadro por um instante. Imagina que acabou de chegar a Kuoh. Você aceitaria?
+
+**Akeno:**
+
+— Está melhor. Mas você ainda escreveu «esclarecer a situação».
+
+**Rias:**
+
+— Isso parece uma convocação?
+
+**Akeno:**
+
+— Um pouco. Pense em como gostaria de ser recebida se estivesse numa escola onde ninguém conhecesse sua família.
+
+Rias retirou a expressão. Escreveu que o clube gostaria de conhecer o representante dos alunos novos e conversar sobre a convivência em Kuoh. Uma pergunta importante poderia ser feita durante o encontro, mas não precisava dominar o papel inteiro.
+
+Kiba leu a carta depois.
+
+**Kiba:**
+
+— Se ele aceitar, precisamos estar preparados para escutar a resposta. Inclusive se disser que não pode explicar alguma coisa.
+
+**Rias:**
+
+— Eu sei.
+
+**Xenovia:**
+
+— E se não explicar nada?
+
+**Rias:**
+
+— Então pelo menos teremos conversado sem perseguir ninguém.
+
+Issei lembrou da visita a Dante e da facilidade com que um contrato aparentemente simples havia virado uma investigação. Não queria repetir isso com uma xícara de chá.
+
+**Issei:**
+
+— A gente não vai esconder o quadro e depois fingir que nunca teve dúvida, né?
+
+**Rias:**
+
+— Não precisamos mentir. Só não precisamos jogar todas as nossas suspeitas sobre a mesa antes de dizer boa tarde.
+
+Akeno concordou. Assim que a tinta secou, Rias guardou o cartão num envelope branco.
+
+### Gasper e a palavra certa
+
+Gasper olhou para o quadro mais uma vez antes de Akeno recolher as canecas. A própria anotação estava perto da margem, longe da moeda e das armas.
+
+**Gasper:**
+
+— Buchou... quando ele vier, vocês vão perguntar do computador?
+
+Rias se aproximou sem tocar na folha dele.
+
+**Rias:**
+
+— Posso perguntar se há alguém responsável pela segurança digital. Mas não vou obrigar você a reviver a experiência para conseguir uma resposta.
+
+Gasper segurou a ponta do cobertor.
+
+**Gasper:**
+
+— Eu ainda não sei se quero falar com a pessoa que fez aquilo.
+
+**Rias:**
+
+— Não precisa decidir hoje.
+
+Ele assentiu. Akeno ofereceu mais chá; desta vez Gasper aceitou. Era um gesto pequeno, mas feito diante dos outros sem precisar se esconder inteiramente.
+
+Do outro lado da sala, Issei observou a cena. Durante semanas, pensara que coragem era sair para procurar uma resposta antes de todo mundo. Agora via que também podia ser abrir a porta por alguns minutos e dizer que ainda não estava pronto.
+
+### O dia seguinte começa agora
+
+Rias guardou o envelope numa pasta de documentos escolares. Só poderia entregá-lo na segunda-feira, quando a secretaria estivesse aberta. O resto do clube começava a se dispersar.
+
+Akeno fechou a caixa dos alfinetes. Kiba recolheu os pedaços de barbante que haviam tirado do quadro. Xenovia examinou a sala, como se procurasse uma última objeção à decisão.
+
+**Xenovia:**
+
+— Parece pouco, depois de tanta coisa.
+
+**Rias:**
+
+— É pouco. Mas é algo que podemos fazer sem colocar ninguém contra a parede.
+
+Issei perguntou se devia entregar o envelope em mãos. Rias negou.
+
+**Rias:**
+
+— Pela secretaria. Assim ele chega à pessoa responsável sem parecer que estamos cercando a casa de novo.
+
+Koneko aprovou com um aceno. Sua própria tentativa de conseguir respostas sozinha ainda era recente demais para que a esquecesse.
+
+**Koneko:**
+
+— E se ele não responder até quarta?
+
+**Rias:**
+
+— Nós esperamos. Não vamos trocar a palavra convite por cobrança só porque estamos ansiosos.
+
+Asia olhou o envelope, depois o papel em branco que ficara sobre a mesa. Pegou a folha e escreveu uma pequena lista de coisas para a próxima reunião: chá, xícaras, lugares para todos. Acrescentou uma última palavra no canto: «escutar».
+
+Akeno leu e sorriu.
+
+**Akeno:**
+
+— Acho que essa é a parte mais importante.
+
+### Um quadro para lembrar limites
+
+Antes de ir embora, Issei ficou sozinho diante do quadro. Havia passado semanas contando passos, anotando portas e tentando adivinhar a história de gente que não conhecia.
+
+Agora o barbante vermelho terminava em perguntas. Algumas nunca teriam resposta. Outras dependeriam de confiança, não de uma investigação mais longa.
+
+Ele pensou no Ghost, em Gasper, em Koneko e na maneira como Rias insistira para que ninguém fosse seguido outra vez. O caderno de matemática ainda guardava números que não fechavam. Pela primeira vez, isso não parecia um fracasso.
+
+Rias apagou a luz e chamou Issei da porta.
+
+**Rias:**
+
+— Vamos. Amanhã ainda temos aula.
+
+Issei guardou a caneta e foi atrás dela. Na parede escura ficaram os nomes, o barbante e a moeda. Ninguém na sala tinha ligado a menina do escorregador a qualquer um daqueles papéis.
 
 <!-- fim do capítulo 17 -->
 
@@ -4736,31 +8892,104 @@ Rias sorriu cansada, afagou o cabelo da amiga e retirou qualquer nota sobre a cr
 
 O envelope branco com o selo do Clube de Pesquisa do Oculto foi entregue na manhã de segunda-feira pela secretaria da escola. Como a funcionária não conhecia todos os sessenta e oito intercambistas, passou o cartão ao primeiro deles que cruzou o balcão: Soap.
 
-No corredor, Soap leu o convite escrito com a letra inclinada de Rias Gremory chamando o responsável para um chá na quarta-feira às cinco no prédio velho. Riu baixo, guardou no bolso e mandou mensagem pela luva.
+Dentro, na letra inclinada de Rias, vinha um cartão escrito à mão.
+
+"Ao responsável pelos alunos do programa de intercâmbio.
+
+O Clube de Pesquisa do Oculto gostaria de convidá-lo para um chá, nesta quarta-feira, às cinco da tarde, na sala do clube, no prédio velho da Academia Kuoh.
+
+Seria uma honra conhecê-lo e conversar sobre a convivência em Kuoh.
+
+Rias Gremory
+Presidente"
+
+Soap leu o cartão no corredor, riu e guardou o envelope no bolso. Tocou na luva.
 
 **Soap (pela luva):**
 
-— Capitão. A ruiva mandou convite para chá. Quarta, às cinco.
-
-Houve um segundo de silêncio na linha.
+— Capitão. A ruiva mandou um convite. Pra chá.
 
 **Price (pela luva):**
 
-— Às cinco... Ela fez a lição de casa.
+— Pra quando?
 
-### Quem vai
+**Soap:**
 
-Na terça à noite, na ponte da Infinity, Price comunicou a ida ao Slayer.
+— Quarta, às cinco.
+
+Silêncio na luva.
 
 **Price:**
 
-— Convite formal, escrito à mão. Ela sabe da hora do chá pelo professor. Eu vou. E levo o Ghost, porque o garoto vai estar lá e precisa ouvir a resposta de frente em vez de tentar segui-lo por mais duas semanas. Você não vai.
+— Às cinco.
 
-O Slayer permaneceu olhando a janela panorâmica e apenas assentiu uma vez de lado.
+**Soap:**
+
+— É.
+
+**Price:**
+
+— Ela fez a lição de casa.
+
+### Quem vai
+
+Na terça à noite, Price levou o convite à ponte da Infinity.
+
+**Price:**
+
+— Ela convidou o responsável. Às cinco. Na sala do clube. É um convite formal. Escrito à mão. Ela sabe que é chá às cinco porque o professor contou.
+
+Slayer continuou de costas, diante da janela panorâmica.
+
+**Price:**
+
+— Eu vou.
+
+O Slayer não disse nada.
+
+**Price:**
+
+— Eu levo o Ghost.
+
+Uma ligeira inclinação da cabeça do comandante bastou para Price entender a pergunta.
+
+**Price:**
+
+— O garoto vai estar lá, chefe. Depois daquela história de seguir o Ghost pela cidade, vai ter perguntas. Melhor levar quem pode responder do que passar mais duas semanas vendo o garoto tentar de novo.
+
+Slayer voltou a olhar pela janela.
+
+**Price:**
+
+— Você não vai.
+
+Não era pergunta. O Slayer não respondeu. Não precisava.
 
 **Shockwave:**
 
-— Ninguém mais da ALFA desce. Ninguém desliga camuflagem. A sala possui um círculo mágico no assoalho ligado a outro ponto; pisem ao lado dele. E, Price... não minta para ela. Percebi pela escuta que ela identifica alterações sutis de voz.
+— Ninguém da ALFA vai, além de vocês dois. Ninguém com camuflagem desligada. A sala do clube tem um círculo mágico no chão. Eu não sei o que ele faz. Eu sei que ele é ligado a outro lugar. Pisem do lado.
+
+**Price:**
+
+— Do lado.
+
+**Shockwave:**
+
+— E Price.
+
+**Price:**
+
+— Hum?
+
+**Shockwave:**
+
+— Não minta para ela.
+
+O Price ficou olhando para ele.
+
+**Shockwave:**
+
+— Ela tem um jeito de perceber. A primeira observadora. Eu vi ela ouvir as pessoas na escola. Ela percebe quando a voz muda. Você não precisa contar nada. Mas não minta.
 
 **Price:**
 
@@ -4768,11 +8997,13 @@ O Slayer permaneceu olhando a janela panorâmica e apenas assentiu uma vez de la
 
 **Shockwave:**
 
-— Você mente constantemente.
+— Você mente o tempo todo.
 
 **Price:**
 
-— Nunca para quem merece a verdade.
+— Eu nunca minto para quem merece a verdade.
+
+O Shockwave pensou.
 
 **Shockwave:**
 
@@ -4782,113 +9013,563 @@ O Slayer permaneceu olhando a janela panorâmica e apenas assentiu uma vez de la
 
 Às quatro e cinquenta e oito da quarta-feira, Rias esperava de pé no centro da sala com o cabelo preso — algo raro nela — enquanto Akeno dispunha o melhor jogo de chá em porcelana branca e ouro vindo do Submundo. Kiba postava-se junto à janela, Xenovia perto da porta, Koneko e Asia no sofá, Gasper numa caixa menor de papelão no canto com a fenda virada para a mesa, e Issei ao lado da lareira diante do quadro coberto por um pano branco.
 
-Às cinco em ponto soaram passos na escada de madeira: um par firme, outro absolutamente silencioso. Duas batidas educadas na porta aberta.
+Ninguém falava. Às cinco em ponto, ouviram passos firmes na escada de madeira. Pelo som, vinha uma pessoa só. Duas batidas discretas no batente da porta aberta.
 
 **Price:**
 
 — Com licença.
 
-Entrou primeiro como um terceiro-anista de cabelo castanho tirando o chapéu de pescador da cabeça com cortesia. Logo atrás veio Riley, mãos nos bolsos, varrendo portas, janelas e rostos em menos de um segundo antes de pousar os olhos em Issei. Ambos contornaram perfeitamente o círculo mágico desenhado no chão sem sequer olhar para baixo — detalhe que Rias registrou imediatamente.
+### Chá
 
-Price sentou no sofá diante dela; Ghost ficou de pé encostado à parede junto à porta.
+Price entrou primeiro, com a aparência de um aluno sonolento do terceiro ano, de cabelo castanho. Tirou o chapéu de pescador da cabeça com cortesia. Logo atrás, sem produzir um passo audível, veio Riley, mãos nos bolsos, varrendo portas, janelas e rostos em menos de um segundo antes de pousar os olhos em Issei. Issei sustentou o olhar.
 
-**Price:**
-
-— John Price, responsável pelos rapazes. Este é Riley; veio comigo porque sempre vem comigo. — Provou o chá servido por Akeno. — Excelente. Plantação de família?
+Rias deu um passo à frente.
 
 **Rias:**
 
-— Da minha família. Senhor Price, serei direta: de onde vocês vieram?
-
-### De onde e inimigos
-
-Price pousou a xícara no pires com calma, avaliando não se ia mentir, mas quanto da verdade cabia na mesa.
+— Boa tarde. Eu sou a Rias Gremory. Presidente do clube. Obrigada por ter vindo.
 
 **Price:**
 
-— De longe. Mais longe do que a senhorita imagina — e acho que imagina bastante.
+— Boa tarde. John Price. O responsável pelos meninos. Este é o Riley. Ele veio comigo porque ele sempre vem comigo.
 
 **Rias:**
 
-— A Akeno viu armas. Muitas. Espadas também.
+— Sentem, por favor.
+
+Price aceitou o lugar no sofá. Riley preferiu ficar de pé atrás dele, encostado na parede junto à porta.
+
+Nenhum dos dois olhou para o chão. Ambos passaram a um palmo da borda do círculo mágico, sem pisar nele.
+
+Rias reparou.
+
+A Akeno serviu o chá. O Price pegou a xícara, cheirou, tomou um gole. Ficou parado um instante.
 
 **Price:**
 
-— Eu sei. Assim como sei que a senhorita viu na sacada do primeiro dia e na janela de casa olhando para o céu. Nós não escondemos melhor porque não quisemos. É falta de educação esconder tudo da dona da casa.
+— Isso é muito bom.
 
-Rias prendeu o fôlego; Kiba retesou junto à janela. Price apenas tomou outro gole tranquilo.
+**Akeno:**
+
+— Obrigada. É de uma plantação da família da Buchou.
+
+**Price:**
+
+— A família da senhorita tem bom gosto.
+
+**Rias:**
+
+— Minha família tem muitas plantações.
+
+**Price:**
+
+— Imagino.
+
+A Rias sentou na frente dele. Com a xícara no colo. As costas retas.
+
+**Rias:**
+
+— Senhor Price. Eu vou ser direta.
+
+**Price:**
+
+— Eu agradeço.
+
+### De onde
+
+**Rias:**
+
+— De onde vocês vieram?
+
+Price pousou a xícara no pires. Rias se preparara para vê-lo escolher uma mentira. Em vez disso, teve a impressão de que ele calculava quanto da verdade podia contar.
+
+**Price:**
+
+— De longe.
+
+**Rias:**
+
+— Isso é o que o senhor disse para o Azazel.
+
+**Price:**
+
+— É o que eu digo para todo mundo. Porque é verdade.
+
+**Rias:**
+
+— Longe quanto?
+
+**Price:**
+
+— Mais longe do que a senhorita imagina. E eu acho que a senhorita imagina bastante.
+
+A Rias ficou calada. O Issei, do lado da lareira, viu a mão dela apertar a xícara.
+
+**Rias:**
+
+— A Akeno viu armas. Muitas. Espadas. Muitas.
+
+**Price:**
+
+— Eu sei.
+
+**Rias:**
+
+— O senhor sabe que ela viu?
+
+**Price:**
+
+— A senhorita também viu. Na sacada. No primeiro dia. E na janela de casa, olhando o céu.
+
+A Rias prendeu a respiração. A Akeno parou de servir. O Kiba se mexeu, perto da janela.
+
+O Price não fez nada. Só tomou mais um gole de chá.
+
+**Price:**
+
+— Nós sabemos o que a senhorita vê. Nós não escondemos melhor porque não quisemos.
+
+**Rias:**
+
+— Por quê?
+
+**Price:**
+
+— Porque a senhorita é a dona da casa. E é falta de educação esconder tudo da dona da casa.
+
+### Inimigos
+
+A Rias pôs a xícara na mesa.
 
 **Rias:**
 
 — Vocês são nossos inimigos?
 
-Price correu os olhos por cada rosto da sala — Akeno, Kiba, Xenovia perto da Durandal embrulhada, Koneko, Asia, a caixa no canto, Issei — antes de voltar à herdeira Gremory.
+Price demorou a responder. Seu olhar passou por Akeno e Kiba, deteve-se na mão de Xenovia junto ao pano que envolvia a Durandal e seguiu até o sofá. Ao lado de Koneko, Asia apertava as mãos uma contra a outra. Ele olhou ainda para a caixa no canto e para Issei.
+
+Voltou para a Rias.
 
 **Price:**
 
-— Não de vocês. Temos muitos inimigos, senhorita, sempre tivemos. Mas não vocês, nem seus alunos, nem os moradores desta cidade.
+— Não de vocês.
+
+O ar da sala mudou. Ficou mais leve, mas não muito.
 
 **Rias:**
 
-— O renegado no porto era território meu.
+— "Não de vocês." Então de alguém.
 
 **Price:**
 
-— Ele já matara um homem e faria outras vítimas. Peço desculpas por entrarmos sem avisar — não havia tempo de pedir licença.
+— Senhorita. Nós somos inimigos de muita gente. Sempre fomos. Mas não de vocês. Nem dos seus alunos. Nem da sua cidade. Nem dos humanos daqui. Isso eu posso dizer.
 
-Rias abriu a boca e tornou a fechá-la: ensaiara dias uma cobrança dura sobre território, e ele acabara de assumir o pedido de desculpas antes da primeira acusação.
+**Rias:**
 
-### O garoto e as perguntas da sala
+— O renegado. No porto.
 
-Issei deu um passo à frente junto à lareira.
+**Price:**
+
+— Ele comeu um homem que dormia lá. Ia comer outros.
+
+**Rias:**
+
+— Era o meu território.
+
+**Price:**
+
+— Eu sei. E peço desculpa por ter entrado nele sem pedir. Não ia dar tempo de pedir.
+
+Rias ficou sem resposta.
+
+Passara dias ensaiando o que diria sobre o porto. Não chegara à segunda frase e o homem já lhe pedira desculpas.
+
+### O garoto
+
+O Issei deu um passo à frente. Do lado da lareira.
 
 **Issei:**
 
-— Senhor Price... posso perguntar por que ele me seguiu?
+— Senhor Price.
 
-Todos viraram para Ghost junto à porta. O tenente respondeu no mesmo tom grave de sempre.
-
-**Ghost:**
-
-— Eu não te segui, garoto. Você me seguiu. Eu só fiquei atrás.
-
-Kiba quase deixou escapar um riso; Koneko soltou um som curto que parecia risada; Price ergueu a xícara para esconder o sorriso sob o bigode.
+O Price virou para ele.
 
 **Issei:**
 
-— Tá... eu segui.
+— Posso perguntar uma coisa?
+
+**Price:**
+
+— Pode.
+
+O Issei olhou para o Riley, encostado na parede, atrás do sofá.
+
+**Issei:**
+
+— Por que ele me seguiu?
+
+A sala inteira olhou para o Riley.
+
+Sem se afastar da parede, Riley respondeu na voz grave que Issei conhecia da chamada da turma C e da rua da fábrica.
 
 **Ghost:**
 
-— Mal. Fazendo barulho com o sapato. — Pausou um instante. — Mas não correu. E quando disse que não sabemos tudo, é verdade: não sabemos. Da próxima vez, use a pergunta em vez de tentar vir atrás.
+— Eu não te segui, garoto.
 
-Dentro de Issei, Ddraig murmurou para não nomear o que ainda não distinguira; o garoto assentiu em silêncio, estranhamente aliviado por admitir o erro sem ser punido nem zombado.
+**Issei:**
 
-Akeno e Kiba questionaram se Price realmente respondia por sessenta e oito pessoas e como lidariam com futuras emergências em Kuoh. Price não prometeu perfeição nem pedir licença se um civil corresse risco imediato, mas concordou com Rias em estabelecer um canal discreto de contato — sem envolver a secretaria da escola ou vizinhos comuns.
+— Seguiu. Você apareceu atrás de mim.
 
-Então um ruído de papelão chamou atenção para o canto. Gasper erguera um centímetro a tampa da caixa.
+**Ghost:**
+
+— Você me seguiu. Eu só fiquei atrás.
+
+O Issei abriu a boca. Fechou. Pensou.
+
+Era verdade.
+
+Do lado da janela, o Kiba quase riu. A Koneko, no sofá, fez um barulho baixo que podia ter sido uma risada.
+
+Price escondeu o sorriso atrás da xícara.
+
+**Issei:**
+
+— Tá. Eu te segui.
+
+**Ghost:**
+
+— Mal.
+
+**Issei:**
+
+— Eu sei.
+
+**Ghost:**
+
+— Fazendo barulho com o sapato.
+
+**Issei:**
+
+— Eu sei!
+
+**Ghost:**
+
+— Mas não correu.
+
+O Issei parou.
+
+Riley já voltara a observar a sala. Issei ficou ali junto à lareira, tentando entender como três palavras daquele sujeito podiam deixá-lo tão orgulhoso.
+
+
+### O que significa responder
+
+Akeno esperou Price terminar o chá antes de fazer a pergunta que estava guardando desde a entrada dos visitantes.
+
+**Akeno:**
+
+— Quando o senhor diz que não são nossos inimigos, está falando só das pessoas desta sala?
+
+Price pousou a xícara.
+
+**Price:**
+
+— Estou falando da escola, das famílias, da senhora que rega as plantas na esquina e do vendedor que guarda pão para os rapazes quando chegamos tarde. Gente que não pediu para entrar numa disputa que não é dela.
+
+**Akeno:**
+
+— E pode responder por sessenta e oito pessoas?
+
+**Price:**
+
+— Posso responder pelas decisões que tomamos e exigir que cada um assuma as próprias. Não posso garantir que ninguém erre. Se alguém errar, vamos ter de lidar com as consequências.
+
+Rias ergueu os olhos. Era uma resposta menos confortável do que uma promessa absoluta. Justamente por isso, pareceu mais séria.
+
+**Kiba:**
+
+— No porto vocês chegaram antes de nós.
+
+**Price:**
+
+— Chegamos.
+
+**Kiba:**
+
+— E depois desapareceram.
+
+**Price:**
+
+— Também.
+
+**Kiba:**
+
+— Se acontecer de novo, nós continuaremos sem saber se havia uma ameaça ou outro grupo agindo por conta própria.
+
+Price pensou antes de responder.
+
+**Price:**
+
+— Da próxima vez, quero que a senhorita Gremory receba a informação que puder receber. O que não posso fazer é garantir que sempre haverá tempo de pedir autorização antes de proteger alguém.
+
+Xenovia soltou um som de desagrado.
+
+**Xenovia:**
+
+— Então o senhor pretende repetir a intervenção?
+
+**Price:**
+
+— Pretendo repetir a decisão de não abandonar uma pessoa em perigo. Pretendo melhorar tudo que aconteceu em volta dela.
+
+Rias observou o rosto de Xenovia. A amiga ainda não concordava, mas deixara de olhar para o homem como se ele tivesse acabado de declarar guerra ao clube.
+
+### As perguntas que não cabem na mesa
+
+Issei olhava para a borda do pano branco que cobria o quadro. Um pedaço de barbante vermelho aparecia por baixo.
+
+**Issei:**
+
+— E se a gente perguntar alguma coisa que o senhor não pode responder?
+
+**Price:**
+
+— Eu digo que não posso responder.
+
+**Issei:**
+
+— Sem inventar uma explicação?
+
+**Price:**
+
+— Não preciso inventar nada para dizer não.
+
+Issei pensou na moeda, nos sinais dracônicos, nas noites observando a casa. Havia perguntas demais. Não queria transformar aquela visita em outro capítulo de seu caderno de matemática.
+
+*Você ainda não sabe distinguir tudo o que sentiu*, observou Ddraig.
+
+*Eu sei*, respondeu Issei mentalmente.
+
+*Então não dê nome ao que não reconhecemos.*
+
+Issei concordou. Ddraig não identificara todas as presenças, e uma sensação desconhecida não se tornava um dragão conhecido só porque ele desejava organizar a própria lista.
+
+**Issei:**
+
+— Passei semanas tentando descobrir vocês antes de perguntar qualquer coisa.
+
+Ghost, junto à porta, virou o rosto.
+
+**Ghost:**
+
+— Percebi.
+
+**Issei:**
+
+— Eu sei que percebeu. Vocês percebem tudo?
+
+**Ghost:**
+
+— Não.
+
+**Issei:**
+
+— Essa foi a primeira resposta que me tranquilizou.
+
+Kiba abafou uma risada. Até Koneko ergueu um canto da boca.
+
+**Ghost:**
+
+— Você tinha uma boa pergunta. Preferiu me seguir pela cidade.
+
+**Issei:**
+
+— Eu sei. Foi uma escolha ruim.
+
+**Ghost:**
+
+— Agora sabe.
+
+A resposta não vinha com elogio nem punição. Era suficiente. Issei sentiu que, naquela sala, poderia continuar aprendendo sem precisar fingir que já conhecia todos os perigos.
+
+### A voz da caixa
+
+Um ruído de papelão fez as pessoas olharem para o canto. Gasper tinha levantado um pouco a tampa da caixa.
 
 **Gasper:**
 
-— Senhor Price... quando alguém mexe no computador de outra pessoa achando que está ajudando, precisa avisar?
-
-Price olhou com respeito para a caixa sem saber ao certo do que se tratava.
+— Senhor Price?
 
 **Price:**
 
-— Precisa. Consertar um erro não dá a ninguém o direito de decidir o que o dono deve sentir. Se quiser escrever sua pergunta depois, eu leio. Posso não ter autorização para responder, mas eu leio.
+— Estou ouvindo.
 
-Gasper soltou a ponta do cobertor e deixou a tampa entreaberta. Koneko observou em silêncio — *"Se eu perguntar uma coisa, diz a verdade?"* / *"A que eu puder contar"* / *"Então não pergunto hoje"* — guardando suas dúvidas sobre Jin-Woo para outro momento.
+**Gasper:**
 
-### O acordo pequeno
+— Quando alguém faz uma coisa com um computador... achando que está ajudando... precisa avisar a pessoa?
 
-A conversa completou uma hora exata. Price não entregou nomes, mundos nem objetivos; riu apenas ao suspirar sobre a bronca que Dante levara por causa da moeda. Ainda assim, Rias percebeu que a voz dele não falseara uma única vez.
+Price olhou para a caixa, depois para Rias. Lembrou-se do bilhete de V. Se era disso que o garoto falava, deixaria que ele próprio dissesse.
 
-Quando a segunda xícara esfriou, ela pôs as mãos no colo.
+**Price:**
+
+— Precisa. Principalmente se mexeu numa coisa que pertencia a outra pessoa.
+
+**Gasper:**
+
+— Mesmo se consertou tudo?
+
+**Price:**
+
+— Mesmo assim. Consertar um problema não dá o direito de decidir sozinho o que o dono deve sentir.
+
+A caixa se abriu outro centímetro. Gasper tinha esperado uma resposta técnica, talvez uma regra sobre permissões e senhas. O homem à mesa respondera sobre pessoas.
+
+**Gasper:**
+
+— Então posso escrever uma pergunta depois? Não quero falar dela agora.
+
+**Price:**
+
+— Pode. Eu leio. Talvez não possa responder, mas leio.
+
+Akeno viu os dedos de Gasper soltarem a ponta do cobertor. Ele ainda tinha medo, mas acabava de escolher como faria a próxima pergunta.
+
+Asia permaneceu quieta ao lado dele. Sabia que a pergunta não lhe pertencia.
+
+### O compromisso que não aparece no mapa
+
+Rias caminhou até a janela. Do lado de fora, uma funcionária da escola recolhia os últimos papéis deixados no pátio. A mulher não sabia que um representante de uma organização interdimensional tomava chá a poucos metros dela. Não precisava saber.
 
 **Rias:**
 
-— Não vou descobrir quem vocês são hoje. Então quero um acordo: os alunos comuns, professores, pais e a senhora da esquina ficam fora disso. Ninguém mexe com eles, aconteça o que acontecer entre nós.
+— Eu cresci ouvindo que Kuoh era minha responsabilidade. Depois do porto, fiquei com raiva porque alguém entrou no território que eu devia proteger. Mas também fiquei com raiva de mim mesma por não ter percebido o perigo.
+
+Price não interrompeu.
+
+**Rias:**
+
+— Se eu exigir que me contem tudo, vou pedir um controle que nem eu tenho. Se aceitar que cada um aja por conta própria, vou deixar as pessoas no meio de decisões de que nunca participaram.
+
+**Price:**
+
+— Então precisamos de uma regra que funcione nos dias comuns, não apenas quando algo acontece.
+
+**Rias:**
+
+— Um meio de contato.
+
+**Price:**
+
+— Um meio de contato.
+
+**Akeno:**
+
+— De preferência sem precisar vigiar a casa dos vizinhos.
+
+**Price:**
+
+— Eu agradeceria.
+
+Kiba se aproximou da mesa.
+
+**Kiba:**
+
+— E sem usar a escola para mandar recados sobre assuntos que podem colocar professores em risco.
+
+Rias concordou. Procuraria Sona para pensar num canal discreto, que não dependesse da secretária, dos alunos comuns ou da senhora Fumiko. Seria um gesto pequeno; para fazê-lo funcionar, os dois lados precisariam respeitar respostas que não gostassem.
+
+**Rias:**
+
+— Eu não vou entregar Kuoh a vocês.
+
+**Price:**
+
+— Não pedimos a cidade.
+
+**Rias:**
+
+— Também não vou pedir licença para cuidar dela.
+
+**Price:**
+
+— Nem deveria.
+
+**Rias:**
+
+— Mas posso aceitar ajuda e avisar quando precisar.
+
+**Price:**
+
+— Isso parece um começo.
+
+Rias olhou o pano sobre o quadro. Um mês de investigação e, para combinar uma forma de pedir ajuda, bastara sentar com aquele homem e lhe dizer o que a preocupava.
+
+### O que fica na sala
+
+Akeno levou mais água quente. Ninguém precisou pedir. O gesto devolveu à sala um pouco da aparência de reunião de clube, com xícaras, biscoitos e alguém preocupado se o chá ia esfriar.
+
+**Koneko:**
+
+— Se eu perguntar uma coisa, o senhor vai dizer a verdade?
+
+Price virou para ela.
+
+**Price:**
+
+— A verdade que eu puder contar.
+
+Koneko olhou para o fundo da xícara.
+
+**Koneko:**
+
+— Então não vou perguntar hoje.
+
+**Price:**
+
+— Tudo bem.
+
+Ela tinha uma pergunta sobre Jin-Woo, outra sobre a sombra que observara e uma terceira sobre o que ele sabia de sua própria tentativa de segui-lo. Nenhuma precisava ser feita para provar coragem a quem estava na sala.
+
+Rias voltou à cadeira. Akeno sentou ao lado dela. Issei se afastou do quadro escondido. Gasper deixou a tampa da caixa levantada.
+
+Era uma mudança quase invisível. Os dois visitantes não haviam revelado de onde vinham. O clube continuava sem saber quem comandava os sessenta e oito. A nave permanecia escondida. Ainda assim, a reunião já não parecia uma disputa.
+
+**Rias:**
+
+— Se estabelecermos esse acordo, quero que continue valendo quando discordarmos.
+
+**Price:**
+
+— Especialmente quando discordarmos, senhorita.
+
+Ela respirou antes de formular o pedido que importava. Havia tantas perguntas que poderiam continuar esperando. A segurança das pessoas comuns, não.
+
+
+### O acordo pequeno
+
+Ao longo daquela hora, Rias perguntou pelo céu. Price achava o céu de Kuoh muito bonito. E a casa? Bastante confortável, obrigado. Só quando ela mencionou a moeda é que o capitão suspirou e admitiu que Dante levara uma bela bronca por causa daquilo.
+
+Rias ainda não sabia de que mundo vinham, o que faziam ali ou a quem obedeciam. Passara a conversa inteira à escuta de uma hesitação, de uma mudança no tom de Price. Conhecia bem aqueles sinais. Não os ouvira uma única vez.
+
+Quando a segunda xícara esfriou, Rias pousou as mãos no colo.
+
+**Rias:**
+
+— Senhor Price. Eu não vou conseguir saber quem vocês são hoje.
+
+**Price:**
+
+— Não, senhorita.
+
+**Rias:**
+
+— Então eu quero combinar uma coisa.
+
+**Price:**
+
+— Pode.
+
+**Rias:**
+
+— Os alunos comuns. Os humanos da escola. Os professores. Os pais. A senhora da esquina. Ninguém mexe com eles. Nem vocês, nem nós. Nunca. Aconteça o que acontecer entre vocês e nós.
 
 Price pousou a xícara, levantou-se e estendeu a mão lisa de terceiro-anista — sob a qual ela agora sabia existir a mão calejada de um veterano de cinquenta anos.
 
@@ -4898,31 +9579,75 @@ Price pousou a xícara, levantou-se e estendeu a mão lisa de terceiro-anista �
 
 Ela apertou. Era uma única regra. Mas era a primeira.
 
-### Sozinhos e Mantém
+### Sozinhos
 
-Quando os passos desceram a escada e desapareceram, Akeno recolheu a xícara vazia de Price.
+Depois que a porta fechou e os passos sumiram na escada, ninguém falou por um tempo.
+
+Foi a Akeno que quebrou o silêncio, pegando a xícara do Price na mesa.
 
 **Akeno:**
 
-— Ele bebeu as duas inteiras.
+— Ele bebeu tudo. As duas.
 
 **Kiba:**
 
-— Não mentiu nenhuma vez, Buchou. E também não revelou quase nada.
-
-Rias soltou uma risada cansada olhando para a porta fechada.
+— Ele não mentiu nenhuma vez, Buchou.
 
 **Rias:**
 
-— Passei um mês achando que estava espionando eles, Akeno... e eles estavam me deixando espionar.
+— Eu sei.
 
-Às seis e dez, na ponte da Infinity, Price relatou tudo ao Slayer — o chá, o pedido de desculpas pelo porto, a pergunta de Issei, o aperto de mão.
+**Kiba:**
+
+— E também não disse nada.
+
+**Rias:**
+
+— Eu sei.
+
+Ela estava olhando para a porta.
+
+**Rias:**
+
+— Ele sabia de tudo. Da sacada. Da janela de casa. Do céu. Ele sabia que eu vi. Eles sempre souberam.
+
+**Akeno:**
+
+— E deixaram.
+
+**Rias:**
+
+— E deixaram.
+
+Ela riu. Baixinho. Uma risada cansada.
+
+**Rias:**
+
+— Eu passei um mês achando que eu estava espionando eles, Akeno. E eles estavam me deixando espionar.
+
+### Mantém
+
+Às seis e dez, Price já estava na ponte da Infinity, diante de Slayer.
+
+Começou pelo chá. Repetiu o “não de vocês”, o pedido de desculpas pelo porto, a pergunta do garoto e a resposta de Ghost. Ao chegar ao acordo, descreveu o aperto de mão.
+
+O Slayer ouviu de costas, como sempre.
 
 **Price:**
 
-— Ela é bem mais esperta do que a idade mostra, chefe. Fez o único acordo que importava. E o garoto mudou: há um mês teria seguido o Ghost outra vez. Hoje perguntou de frente.
+— Ela é mais esperta do que a idade dela, chefe. Muito mais. Sabia de antemão quais perguntas eu ia deixar sem resposta. Fez mesmo assim. E fez o acordo certo. O único que importava.
 
-O Slayer ficou imóvel em silêncio por alguns instantes antes de falar primeiro.
+O Slayer ficou calado.
+
+**Price:**
+
+— E o garoto mudou. O Ghost disse. Eu vi. Um mês atrás ele seguiria o Ghost de novo. Hoje ele perguntou.
+
+O Slayer continuou calado.
+
+Price esperou.
+
+Pela primeira vez em muito tempo, Slayer se adiantou à pergunta do capitão.
 
 **Slayer:**
 
@@ -4936,7 +9661,7 @@ O Slayer ficou imóvel em silêncio por alguns instantes antes de falar primeiro
 
 A casa dos Hyoudou dormiu com dois andares e acordou com seis.
 
-Issei acordou às seis e quinze porque a cama estava num lugar que não existia na véspera. O colchão, o travesseiro e o cobertor eram os mesmos. O quarto em volta tinha triplicado: janela enorme, armário embutido e, pendurado no teto, um lustre.
+Issei foi o primeiro a acordar, às seis e quinze, porque a cama estava num lugar que não existia na véspera. O colchão, o travesseiro e o cobertor eram os mesmos. O quarto em volta tinha triplicado: janela enorme, armário embutido e, pendurado no teto, um lustre.
 
 Um lustre.
 
@@ -4972,7 +9697,7 @@ No meio do tapete estavam os pais, de pijama, de boca aberta.
 
 — E uma sala de cinema.
 
-A mãe passou a mão na tampa do piano com os olhos molhados. Issei não teve coragem de dizer que o concurso não existia, que a carta saíra da pena do mordomo dos Gremory e que a casa crescera numa noite porque Lorde Gremory achava que a filha merecia morar num lugar maior.
+A mãe passou a mão na tampa do piano com os olhos molhados. Issei não teve coragem de dizer que o concurso não existia, que a carta saíra da pena do mordomo dos Gremory e que a casa crescera numa noite por obra da magia de Lorde Gremory, um dos demônios mais poderosos do Submundo. O pai de Rias achava que a filha merecia morar num lugar maior.
 
 **Issei:**
 
@@ -5016,7 +9741,7 @@ A risada saiu sem pedir licença. Começou numa bufada pelo nariz, cresceu, e el
 
 — Desculpa, Buchou. É que ninguém aqui liga para tamanho de casa, né? Eles enfiam sessenta e oito pessoas numa casa de dois andares. E o seu pai enfia uma piscina e um elevador numa casa de cinco pessoas. Em uma noite.
 
-Rias pensou no porão e no barulho de cantina que ele tinha contado. E riu também, de cabeça para trás, a mão no peito, de uniforme no meio da sala nova. Foi a primeira vez naquele mês que riu de verdade. A mãe de Issei, sem entender nada, riu junto.
+Issei apontou pela janela, na direção da rua estreita. Rias pensou no porão e no barulho de cantina que ele tinha contado. E riu também, de cabeça para trás, a mão no peito, de uniforme no meio da sala nova. Foi a primeira vez naquele mês que riu de verdade. A mãe de Issei, sem entender nada, riu junto.
 
 ### Lá do outro lado
 
@@ -5236,7 +9961,7 @@ Rias assentiu. O conselho era tão simples que constrangia mais do que qualquer 
 
 ### A janela de Asia
 
-Asia só escolheu o quarto no fim da tarde. Não quis o maior, nem o que ficava perto da escada principal. Parou diante de uma janela voltada para uma árvore com pássaros, sentada na cadeira, com uma folha no colo.
+Asia só escolheu o quarto no fim da tarde. Não quis o maior, nem o que ficava perto da escada principal. Escolheu o que dava para uma árvore cheia de pássaros. Rias a encontrou sentada junto à janela, uma folha de papel no colo.
 
 **Rias:**
 
@@ -5424,7 +10149,7 @@ Depois de guardar a fotografia, o pai de Issei percorreu os cômodos com um cade
 
 **Pai do Issei:**
 
-— A casa ganhou seis andares. As contas vão descobrir isso?
+— A casa agora tem seis andares. As contas vão descobrir isso?
 
 **Mãe do Issei:**
 
@@ -5508,9 +10233,9 @@ Issei dobrou o bilhete e pôs no bolso. Mais tarde, no quarto novo, debaixo do l
 
 O último dia de aula antes das férias de verão caiu numa sexta-feira de sol.
 
-A Academia Kuoh estava barulhenta do jeito que só fica quando ninguém mais precisa fingir que vai prestar atenção. Os professores tinham desistido da matéria: filme, jogo, conversa. As janelas estavam abertas, e as cigarras cantavam tão alto que entravam em qualquer sala.
+A Academia Kuoh estava barulhenta do jeito que só fica quando ninguém mais precisa fingir que vai prestar atenção. Os professores tinham desistido da matéria: filme, jogo, conversa. As janelas estavam abertas, e o canto das cigarras entrava por todas elas.
 
-Os sessenta e oito estavam lá. Pela primeira vez desde o primeiro dia, não pareciam transferidos. A camuflagem era a mesma. O que tinha mudado era o mês.
+Os sessenta e oito estavam lá. Pela primeira vez desde o primeiro dia, não pareciam transferidos. A camuflagem era a mesma. Bastara um mês para que os colegas se acostumassem a tê-los por perto.
 
 Leo sentava em cima de uma mesa do refeitório, com três alunos do primeiro ano em volta, contando uma história que ninguém entendia direito e que mesmo assim fazia todo mundo rir. Misha, no jardim, ensinava duas meninas do clube de jardinagem a podar uma roseira. Kota tinha vencido o campeonato de pão de curry contra um terceiro-anista que ninguém achava que dava para vencer. Soap virara o melhor amigo de metade do segundo ano e o pesadelo do professor de inglês, porque falava a língua melhor do que ele, num sotaque que ninguém imitava.
 
@@ -5540,7 +10265,7 @@ No portão dos fundos, Riley passou por Issei. Não parou. Não olhou. Só disse
 
 — Boas férias, garoto.
 
-Quando Issei virou para responder, o corredor já estava vazio.
+Quando Issei se virou para responder, Riley já tinha sumido do portão.
 
 **Issei:**
 
@@ -5696,7 +10421,7 @@ Nenhum dos dois mencionou a nave acima das nuvens.
 
 ### A diferença entre pergunta e ameaça
 
-Antes de Sirzechs chegar ao clube, Rias voltou a conversar com Issei sobre o que significaria pedir acesso à Infinity. Ele ainda olhava o céu como quem espera uma porta entre duas nuvens.
+Antes de Sirzechs chegar ao clube, Rias voltou a conversar com Issei sobre o que significaria pedir acesso à nave que ela suspeitava estar sobre Kuoh. Ele ainda olhava o céu como quem espera uma porta entre duas nuvens.
 
 **Issei:**
 
@@ -5808,7 +10533,7 @@ O sorriso dele continuava, só que mais curioso.
 
 — Rias. Por quê?
 
-Ela contou. De pé, na frente da lareira, sem sentar, na ordem em que tinha acontecido. A sacada no primeiro dia. Os alunos que estavam, não estavam e estavam de novo. O vizinho de Issei. A casa de dois andares. Os dezoito pares de botas. O barulho de cantina no porão. O chá com o homem de chapéu de pescador, que sabia de tudo e não contou nada. O aluno magro, de cabelo escuro, que fizera Vali dar um passo para trás. A janela de casa à noite, Issei ao lado, e a coisa que ela vira no céu e que, quando olhou de novo, já não estava.
+De pé diante da lareira, Rias contou o que vinha acontecendo. A sacada no primeiro dia. Os alunos que estavam, não estavam e estavam de novo. O vizinho de Issei. A casa de dois andares. Os dezoito pares de botas. O barulho de cantina no porão. O chá com o homem de chapéu de pescador, que sabia de tudo e não contou nada. O aluno magro, de cabelo escuro, que fizera Vali dar um passo para trás. A janela de casa de manhã cedo, Issei ao lado, e a coisa que ela vira no céu e que, quando olhou de novo, já não estava.
 
 Foi até o quadro e bateu o dedo no papel do meio. *68. Uma casa de dois andares.*
 
@@ -5822,7 +10547,7 @@ Foi até o quadro e bateu o dedo no papel do meio. *68. Uma casa de dois andares
 
 **Rias:**
 
-— Se aquilo é uma nave, ela tem que receber alguma coisa. Nenhuma nave daquele tamanho fica no céu sem conversar com quem é do céu.
+— Se aquilo é uma nave, deve receber outras aeronaves. Pelo menos as militares. Nenhuma nave daquele tamanho fica no céu sem conversar com quem é do céu.
 
 **Sirzechs:**
 
@@ -6032,7 +10757,7 @@ Saiu do quarto de pijama, cabelo em pé, e deu de cara com Sirzechs no corredor 
 
 — Dormi. No sexto andar tem um quarto de hóspedes muito confortável. Quem fez essa reforma tem bom gosto.
 
-Issei não soube o que responder. Quem pagara a reforma era o próprio Sirzechs. Ele estava elogiando a si mesmo e não parecia ter percebido.
+Issei não soube o que responder. Lorde Gremory tinha feito a reforma, mas quem pagara a conta fora o próprio Sirzechs. Ele estava elogiando a si mesmo e não parecia ter percebido.
 
 **Issei:**
 
@@ -6096,7 +10821,7 @@ A mãe fritava ovo com a cara de quem acha que a menina não está comendo direi
 
 Asia sentou ao lado e empurrou o prato na direção dela, sem dizer nada. Rias pegou um pedaço sem tirar os olhos do caderno. Asia sorriu. Tinha funcionado.
 
-Issei sentou do outro lado e espiou a lista. A letra continuava bonita mesmo cansada.
+Issei sentou do outro lado e espiou a lista. Mesmo cansada, Rias ainda caprichava na letra.
 
 *Avião. Tripulação. Pista. Frequências. Pintura. O que dizer.*
 
@@ -6190,7 +10915,7 @@ Pegou a caneta vermelha e escreveu, embaixo de *Avião*: *Militar.*
 
 **Issei:**
 
-— Andam mesmo. Eu reparei no primeiro dia.
+— Andam mesmo. Comecei a reparar depois que encontrei o caderno da Buchou.
 
 **Rias:**
 
@@ -6214,7 +10939,7 @@ A pergunta ficou no meio da sala. Rias demorou.
 
 **Rias:**
 
-— Eles moram em Kuoh faz um mês. Andam pela escola. Tomam chá com o Azazel. O Dante comprou sundae para o Issei. O homem de chapéu me recebeu na sala dele e me deixou ir embora. A Saber fez reverência para a Xenovia na escada. Se quisessem atirar na gente, já tinham atirado.
+— Eles moram em Kuoh faz um mês. Andam pela escola. Tomam chá com o Azazel. O Dante chamou o Issei pra fazer um sundae. O homem de chapéu veio até esta sala, tomou chá com a gente e apertou a minha mão. A Saber fez reverência para a Xenovia na escada. Se quisessem atirar na gente, já tinham atirado.
 
 **Xenovia:**
 
@@ -6456,7 +11181,7 @@ Eram as fichas dos transferidos, as mesmas do começo do mês, quando os papéis
 
 **Sona:**
 
-— Eles entram e saem em grupos. Nunca mais de seis de uma vez. Nunca na mesma hora dois dias seguidos. Mas sempre, sempre, a luz do segundo andar pisca um segundo antes. Eu não sei o que é. É a única coisa que se repete.
+— Nos horários que anotei, eles entraram e saíram em grupos de seis no máximo. Nunca na mesma hora dois dias seguidos. Mas sempre, sempre, a luz do segundo andar pisca um segundo antes. Eu não sei o que é. É a única coisa que se repete.
 
 Rias pegou a folha. Olhou para Sona.
 
@@ -6506,7 +11231,7 @@ Rias pegou a caneta vermelha e escreveu *retorno* ao lado de *frequências*. Iss
 
 ### Na ponte
 
-Na Infinity, às nove e quinze, Shockwave tinha a sala do clube numa tela pequena, no canto do painel. Não era câmera. Era reconstrução: calor, movimento, o desenho das vozes contra o vidro. Dava para saber quem falava, quanto tempo e em que tom. Não dava para saber o que diziam, não com certeza.
+Mais cedo, às nove e quinze, na Infinity, Shockwave tinha a sala do clube numa tela pequena, no canto do painel. Não era câmera. Era reconstrução: calor, movimento, o desenho das vozes contra o vidro. Dava para saber quem falava, quanto tempo e em que tom. Não dava para saber o que diziam, não com certeza.
 
 Shockwave não precisava de certeza para tudo.
 
@@ -6518,7 +11243,7 @@ O Slayer estava na janela grande. Como sempre.
 
 **Shockwave:**
 
-— A assinatura forte passou a noite na casa do garoto. Às oito, reunião no prédio velho. Sete presentes, mais a assinatura forte. Duração: cinquenta e dois minutos. Às nove e oito, a assinatura forte saiu da cidade. Direção: sul. Ainda não sei para onde.
+— A assinatura forte passou a noite na casa do garoto. Às oito, reunião no prédio velho. Oito membros do clube, mais a assinatura forte. Duração: cinquenta e dois minutos. Às nove e oito, a assinatura forte saiu da cidade. Direção: sul. Ainda não sei para onde.
 
 Price estava sentado no degrau da plataforma, chapéu no joelho, comendo uma maçã. Tinha descido do quarto só para ouvir aquilo. Não admitia, mas tinha descido.
 
@@ -6728,177 +11453,139 @@ Windsom não respondeu. Pegou o regador de novo e voltou para a planta. Não sab
 
 ### A sala do rádio
 
-O Gasper levou três dias para montar a sala.
+Gasper levou três dias para montar a sala.
 
-Ele escolheu uma sala do segundo andar do prédio velho que ninguém usava fazia anos, com janela virada para o mar. Pediu para o Kiba e a Xenovia carregarem as mesas. Pediu para a Koneko carregar o resto, porque o resto era pesado e a Koneko não reclamava. Pediu para a Akeno passar os fios de energia, porque a Akeno sabia mexer com eletricidade melhor do que qualquer eletricista da cidade, e sorria de um jeito que deixava o Gasper nervoso enquanto fazia isso.
+Escolheu um cômodo abandonado no segundo andar do prédio velho, com a janela voltada para o mar. Kiba e Xenovia carregaram as mesas; Koneko ficou com o restante, pesado demais para ele e aparentemente leve demais para merecer uma reclamação dela. Akeno cuidou da energia. Entendia de eletricidade melhor que qualquer eletricista de Kuoh, embora seu sorriso, toda vez que pegava um fio, fizesse Gasper recuar um pouco.
 
-E pediu para o Issei não tocar em nada.
-
-**Issei:**
-
-— Nada mesmo?
+A Issei coube uma instrução específica.
 
 **Gasper:**
 
-— N-nada, Issei-senpai. Por favor.
+— N-não encoste em nada, Issei-senpai. Por favor.
 
 **Issei:**
 
-— Eu posso segurar o fio.
+— Nada mesmo? Posso pelo menos segurar o fio.
 
 **Gasper:**
 
 — Não pode.
 
-Era a primeira vez que o Gasper dizia não para o Issei. O Issei ficou tão surpreso que obedeceu.
+Issei ficou olhando para ele. Nunca ouvira uma negativa tão firme sair daquela boca; obedeceu antes de pensar em protestar.
 
-No terceiro dia, a sala estava pronta. Tinha seis rádios em cima de duas mesas compridas, de tamanhos e marcas diferentes, alguns comprados, alguns emprestados, um que a Sona tinha arranjado com o conselho estudantil sem explicar de onde. Tinha três computadores, cada um ligado a uma caixinha preta do tamanho de um maço de cigarro, com uma antena fina saindo de cima.
+Ao fim do terceiro dia, seis rádios de marcas e tamanhos diferentes ocupavam duas mesas compridas. Alguns tinham sido comprados, outros emprestados. Sona conseguira um com o conselho estudantil e não explicara de onde viera. Junto deles, três computadores estavam conectados a pequenas caixas pretas, cada uma com sua antena fina.
 
-**Rias:**
-
-— O que é isso?
-
-**Gasper:**
-
-— Rádio definido por software, Buchou. A caixinha pega o sinal. O computador decide o que ouvir. Com isso, eu não preciso girar botão. Eu digo para o computador "escuta de tal número até tal número" e ele escuta.
+Rias apontou para uma das caixas.
 
 **Rias:**
 
-— Todos?
+— E essas fazem o quê?
 
 **Gasper:**
 
-— Um pedaço de cada vez. Mas um pedaço grande. E rápido.
+— São rádios definidos por software, Buchou. A caixa recebe o sinal; o computador escolhe o que escutar. Eu marco uma faixa no programa e ele procura. Não preciso ficar girando um botão.
 
-No telhado do prédio velho, presa na antiga caixa d'água, tinha uma antena nova. Comprida, fina, de metal, virada para o mar. A Akeno tinha instalado. Na primeira noite, ela tinha subido no telhado com a antena no ombro, de uniforme, sem pedir ajuda, e o Issei tinha ficado lá embaixo segurando a escada, sem fazer nada, só porque segurar a escada era a única coisa que tinham deixado ele fazer.
+**Rias:**
 
-E tinha uma parede inteira coberta de papel.
+— Escuta tudo ao mesmo tempo?
 
-Era a lista.
+**Gasper:**
+
+— Um pedaço por vez. Mas um pedaço grande, e depressa.
+
+A antena principal já estava no telhado, presa à antiga caixa-d'água e apontada para o mar. Akeno a instalara na primeira noite, subindo com o metal comprido no ombro, ainda de uniforme. Issei segurara a escada lá embaixo. Fora a única tarefa que lhe tinham permitido fazer.
+
+Agora ele descobria que havia mais uma coisa na sala além dos aparelhos: uma parede inteira coberta de papel.
 
 ### A lista das frequências
 
-A lista tinha começado num caderno. Tinha passado para uma planilha no computador. E, no fim do segundo dia, a Rias tinha mandado imprimir tudo e colar na parede, porque ela pensava melhor quando via as coisas grandes.
+A lista começara num caderno, passara a uma planilha e, no fim do segundo dia, Rias mandara imprimir tudo. Precisava enxergar o conjunto sem rolar uma tela.
 
-O Kiba e a Sona tinham feito a maior parte. O Kiba sabia de coisas militares, porque tinha lido muito sobre espadas e, a partir das espadas, sobre guerras, e a partir das guerras, sobre tudo o mais. A Sona sabia onde procurar. Tinha passado duas tardes na biblioteca municipal, uma tarde na biblioteca da universidade e uma noite inteira em fóruns de radioamador na internet, usando um apelido que ninguém do conselho estudantil podia descobrir.
+Kiba e Sona tinham feito a maior parte da pesquisa. O interesse dele por espadas o levara às guerras e, delas, ao restante do mundo militar. Sona sabia onde procurar o que ele desconhecia. Passara duas tardes na biblioteca municipal, outra na universitária e uma noite em fóruns de radioamadores, usando um apelido que ninguém do conselho estudantil podia descobrir.
 
-**Sona:**
-
-— A parte fácil são as públicas.
-
-Ela estava de pé na frente da parede, de óculos, com uma régua na mão, apontando.
+Diante da parede, de óculos e régua na mão, ela começou pelas faixas públicas.
 
 **Sona:**
 
-— Aviação civil fica numa faixa. Aviação militar fica em outra, mais alta. Tem a frequência de emergência dos aviões comuns, que todo piloto escuta. E tem a frequência de emergência militar, que todo piloto militar do mundo deveria escutar. Dois-quatro-três ponto zero.
+— A aviação civil usa esta região. A militar, outra, mais alta. Há frequências de emergência nas duas. A militar que nos interessa é duzentos e quarenta e três megahertz: dois-quatro-três ponto zero. Chamam de guarda.
 
 **Issei:**
 
-— Dois-quatro-três?
+— E qualquer avião atende?
 
 **Sona:**
 
-— Duzentos e quarenta e três megahertz. Chamam de guarda. Se você precisar falar com um avião militar e não souber a frequência dele, você chama no guarda. Ele está ouvindo. Ou deveria estar.
+— Um piloto militar deveria estar ouvindo. Se você não conhece a frequência dele, tenta contato ali.
 
-A Rias escreveu num papel e colou no meio da parede, maior que os outros.
+Rias escreveu numa folha e a pregou no centro, acima das outras.
 
 *243.0 — guarda.*
 
 **Rias:**
 
-— Essa é a primeira que a gente tenta. Quando estiver no ar.
+— Começamos por essa quando estivermos no ar.
 
 **Sona:**
 
-— Essa é a óbvia. Se eles escutam alguma coisa, escutam essa. Mas, se eles não quiserem responder, também não vão responder por ela.
+— É a escolha óbvia. Mas uma frequência conhecida não obriga ninguém a responder.
 
 **Rias:**
 
-— Então a gente precisa das outras.
+— Por isso precisamos do resto.
+
+A régua desceu pela parede: bases aéreas, porta-aviões, canais que mudavam de hora em hora, identificações que ofereciam apenas nomes-código. Até países que já não existiam tinham deixado números naquela pesquisa.
 
 **Sona:**
 
-— As outras são o problema.
-
-Ela foi descendo a régua pela parede. Frequências de base aérea. Frequências de porta-aviões. Frequências que mudavam a cada hora, de propósito, para ninguém escutar. Frequências que não tinham número, só nome-código. Frequências de países que não existiam mais.
-
-**Sona:**
-
-— Muitas mudam. Muitas são secretas. Muitas a gente nunca vai achar. O que a gente pode fazer é escutar tudo, faixa por faixa, e anotar onde tem alguém falando. E depois ver se alguma dessas falas não bate com nada.
+— Parte disso é secreto. Parte muda, parte nunca vamos encontrar. Podemos varrer as faixas e registrar o que ouvirmos. Depois procuramos o que não combina com o restante.
 
 **Rias:**
 
-— Uma voz que não devia estar ali.
+— Uma voz fora do lugar.
 
 **Sona:**
 
-— Ou um ruído. Ou um silêncio onde devia ter barulho.
+— Um ruído também serve. Ou silêncio onde deveria haver ruído.
 
-O Issei olhou para a parede. Era uma parede enorme. Cheia de números pequenos.
-
-**Issei:**
-
-— A gente vai escutar tudo isso?
-
-**Gasper:**
-
-— O computador vai.
+Issei acompanhou a régua até a última folha. A parede parecia maior agora.
 
 **Issei:**
 
-— E a gente?
+— Vamos ter que ouvir tudo isso?
 
 **Gasper:**
 
-— A gente vai escutar o que o computador achar estranho.
+— O computador procura. Nós ouvimos o que ele achar estranho.
 
 ### O Azazel
 
-O Azazel apareceu no quarto dia, sem avisar, como sempre.
+Azazel apareceu no quarto dia, sem avisar. Entrou de jaleco aberto, mãos nos bolsos, e parou entre as mesas.
 
-Entrou pela porta da sala do rádio de jaleco aberto, com as mãos no bolso, e parou no meio da sala. Olhou os rádios. Olhou os computadores. Olhou a parede de papel. Olhou o Gasper, que tinha entrado embaixo da mesa no segundo em que a porta abriu.
+Olhou os rádios, as telas, a parede. Gasper desaparecera debaixo de uma mesa ao ouvir a porta; só uma ponta do sapato continuava à vista.
 
-E começou a rir.
-
-Não foi uma risada educada. Foi uma risada de verdade, de quem não aguenta. Ele riu tanto que teve que se apoiar no batente da porta.
+Azazel começou a rir. Precisou apoiar a mão no batente.
 
 **Azazel:**
 
-— Rias. Rias, Rias, Rias.
+— Rias... Você está querendo telefonar para eles pelo rádio?
 
 **Rias:**
 
-— Bom dia, Azazel-sensei.
+— Bom dia, Azazel-sensei. Estou.
 
 **Azazel:**
 
-— Você quer ligar para eles.
-
-**Rias:**
-
-— Quero.
-
-**Azazel:**
-
-— Pelo rádio.
-
-**Rias:**
-
-— Pelo rádio.
-
-**Azazel:**
-
-— De dentro de um avião de guerra emprestado pelo seu irmão.
+— De dentro de um avião de guerra emprestado pelo seu irmão?
 
 **Rias:**
 
 — Alugado.
 
-Ele riu de novo. Depois parou, de repente, enxugou um olho com o dedo e ficou sério do jeito que só o Azazel conseguia ficar: rápido, e sem aviso.
+Ele riu de novo, enxugou um olho e ficou sério com uma rapidez que deixou Issei desconfiado.
 
 **Azazel:**
 
-— É a ideia mais idiota que eu já ouvi em muito tempo. E eu tenho muito tempo.
+— Faz muito tempo que não escuto uma ideia tão idiota. E eu tenho muito tempo.
 
 **Rias:**
 
@@ -6906,51 +11593,43 @@ Ele riu de novo. Depois parou, de repente, enxugou um olho com o dedo e ficou s�
 
 **Azazel:**
 
-— E é capaz de funcionar.
+— O pior é que pode funcionar.
 
-A Rias não disse nada. Mas o Issei viu os ombros dela descerem um pouco, como se ela estivesse segurando um peso fazia quatro dias e tivesse acabado de poder pôr no chão.
+Os ombros de Rias baixaram. Issei só então percebeu como estavam tensos desde que a escuta começara.
 
-O Azazel foi até a mesa dos rádios. Abaixou para olhar embaixo dela.
-
-**Azazel:**
-
-— Gasper-kun. Sai daí.
-
-**Gasper:**
-
-— N-não.
+Azazel puxou uma cadeira e se abaixou para olhar sob a mesa.
 
 **Azazel:**
 
-— Eu não vim brigar. Eu vim ajudar.
+— Pode sair, Gasper-kun. Vim ajudar.
 
 **Gasper:**
 
-— Ajudar como?
+— A-ajudar como?
 
-O Azazel puxou uma cadeira, sentou do lado do computador e começou a mexer no programa como quem já tinha mexido naquilo a vida inteira.
+Em vez de insistir, Azazel sentou diante do computador e abriu o programa.
 
 **Azazel:**
 
-— Você está varrendo faixa por faixa, do começo ao fim. É organizado. É bonito. É lento. Eles não vão estar onde você começa, nem onde você termina. Se eles falam por rádio, falam pouco, curto, e numa faixa que ninguém usa. E ninguém usa porque tem barulho demais. Escuta onde tem barulho.
+— Você varre do começo ao fim. Bem organizado. Também muito lento. Se eles usam rádio, devem transmitir pouco, por instantes, onde ninguém costuma ouvir. Procure nas faixas com ruído.
 
-O Gasper saiu de baixo da mesa. Só a cabeça. Depois os ombros.
+A cabeça de Gasper surgiu sob a borda da mesa.
 
 **Gasper:**
 
-— Onde tem barulho?
+— No barulho?
 
 **Azazel:**
 
 — Onde os outros desistiram de escutar.
 
-Ele digitou mais um pouco. Na tela, uma linha que estava passando devagar da esquerda para a direita começou a pular, voltar, parar em lugares diferentes.
+Digitou por mais alguns segundos. A linha que percorria a tela começou a saltar, voltando a certos trechos e abandonando outros.
 
 **Azazel:**
 
-— E ensina o computador a gostar de coisa que repete. Um piloto falando é bagunça. Uma máquina falando com outra máquina repete. Mesmo intervalo, mesmo tamanho. Se aquela nave fala com a casa de dois andares, ela fala como máquina.
+— E procure repetição. Um piloto conversa sem manter um padrão perfeito. Máquinas trocam sinais de tamanho parecido, em intervalos parecidos. Se a nave fala com aquela casa, é por aí que eu começaria.
 
-O Gasper estava inteiro fora da mesa agora. Sentado no chão, do lado da cadeira do Azazel, olhando a tela com os olhos enormes.
+Gasper já estava sentado no chão, inteiramente fora do esconderijo, perto da cadeira.
 
 **Gasper:**
 
@@ -6960,29 +11639,29 @@ O Gasper estava inteiro fora da mesa agora. Sentado no chão, do lado da cadeira
 
 — Eu sei.
 
-Ele se levantou, ajeitou o jaleco e olhou para a Rias.
+Levantou-se, ajeitou o jaleco e voltou a atenção para Rias.
 
 **Azazel:**
 
-— Eu tomei chá com o homem de chapéu, sabe. Mais de uma vez. Ele não me contou nada também. Mas uma coisa eu aprendi: ele gosta de gente que vai até o fim. Ele não gosta de gente que fica no meio.
+— Tomei chá com o homem de chapéu mais de uma vez. Não consegui arrancar respostas dele também. Mas aprendi uma coisa: ele gosta de quem vai até o fim.
 
 **Rias:**
 
-— Isso é um conselho?
+— Está me aconselhando a continuar?
 
 **Azazel:**
 
-— É fofoca. Mas faz o que quiser com ela.
+— Estou fazendo fofoca. O uso fica por sua conta.
 
 ### Estática
 
-Depois veio a estática.
+Nos dias seguintes, Issei descobriu quanto barulho cabia no ar.
 
-Dias de estática. O Issei nunca tinha imaginado que existisse tanto barulho no ar. Quando o Gasper deixava o som ligado, a sala ficava cheia de um chiado grosso, de mar sem água, que subia e descia, às vezes com um apito no meio, às vezes com uma voz.
+Quando Gasper ligava o áudio, o chiado tomava a sala. Subia, recuava, abria espaço para um apito. Bastava uma voz atravessá-lo para todos interromperem o que faziam.
 
-As vozes eram as piores. Porque cada voz fazia todo mundo parar.
+Um piloto de carga pediu autorização para descer num aeroporto do outro lado do país, em inglês carregado de sotaque. Depois veio um barco de pesca. Em outra ocasião, um radioamador de Hokkaido contou a um conhecido de Okinawa que a neta passara na faculdade.
 
-Uma vez foi um piloto de avião de carga falando inglês com sotaque, pedindo autorização para descer num aeroporto do outro lado do país. Uma vez foi um barco de pesca. Uma vez foi um radioamador velho, de Hokkaido, contando para outro radioamador velho, de Okinawa, que a neta dele tinha passado na faculdade. A Asia ficou tão contente pela neta do senhor que quase pegou o microfone para dar parabéns. A Koneko segurou o braço dela.
+Asia estendeu a mão para o microfone, contente por uma menina que nunca vira. Koneko segurou seu braço.
 
 **Koneko:**
 
@@ -6994,7 +11673,7 @@ Uma vez foi um piloto de avião de carga falando inglês com sotaque, pedindo au
 
 **Koneko:**
 
-— Se a gente falar, eles sabem que a gente está escutando.
+— Se falarmos, vão saber que estamos escutando.
 
 **Asia:**
 
@@ -7004,135 +11683,121 @@ Uma vez foi um piloto de avião de carga falando inglês com sotaque, pedindo au
 
 — Os de lá de cima.
 
-A Asia soltou o microfone devagar. Pediu desculpas para o rádio, baixinho. Ninguém riu.
+Asia soltou o microfone e pediu desculpas ao rádio, baixinho. Ninguém riu.
 
-A Koneko dormia encostada no rádio grande, à tarde, quando o sol batia na janela. Dizia que o chiado era bom para dormir. O Issei não acreditava, até que, no sexto dia, ele mesmo acordou com a bochecha grudada no caderno e o chiado na orelha, e percebeu que tinha dormido uma hora inteira.
+À tarde, Koneko dormia junto ao aparelho maior, no pedaço de chão aquecido pelo sol. Dizia que o chiado ajudava. Issei não acreditou até acordar, no sexto dia, com a bochecha colada ao caderno. Tinha perdido uma hora.
 
-O caderno era a outra coisa que o Issei fazia.
+O caderno se tornara sua responsabilidade. Como no quadro dos sessenta e oito, anotava tudo: hora, frequência, som, nome de quem ouvira. Não entendia metade dos números, mas deixava cada ocorrência registrada em sua letra torta. No fim do dia, Gasper conferia as páginas com os dados do computador.
 
-Ele anotava. Tudo. Igual tinha feito no quadro dos sessenta e oito. Hora. Frequência. O que tinha sido ouvido. Quem tinha ouvido. Ele não entendia metade dos números, mas anotava do mesmo jeito, na letra torta dele, e no fim do dia mostrava para o Gasper, e o Gasper conferia com o computador.
+Uma anotação o fez parar.
 
 **Gasper:**
 
-— Issei-senpai. Você anotou que às três e doze tinha "um barulho tipo panela".
+— Às três e doze você escreveu “barulho tipo panela”.
 
 **Issei:**
 
-— Tinha.
+— Bateu duas vezes.
 
 **Gasper:**
 
-— O computador não pegou.
+— O programa não marcou nada.
 
 **Issei:**
 
-— Mas tinha. Eu ouvi. Tipo panela batendo. Duas vezes.
+— Mas eu ouvi.
 
-O Gasper olhou para o computador. Olhou para o caderno. Voltou a gravação das três e doze e ouviu de novo, com o fone, de olhos fechados.
-
-**Gasper:**
-
-— ...tinha.
-
-**Issei:**
-
-— Eu disse.
+Gasper voltou à gravação. Pôs os fones, fechou os olhos e escutou. Issei esperou, sem saber se devia insistir mais.
 
 **Gasper:**
 
-— Era um navio. Um sinal de navio. Mas o computador achou que era barulho, porque era curto demais.
+— Tinha mesmo. É um sinal de navio. Foi tão curto que o computador descartou como ruído.
 
-Ele mudou alguma coisa no programa. Depois olhou para o Issei de um jeito novo.
+Alterou o filtro e olhou outra vez para o caderno.
 
 **Gasper:**
 
-— Você pode continuar anotando.
+— Continue anotando, Issei-senpai.
 
-O Issei continuou.
+Issei continuou.
 
 ### Turno da noite
 
-Na sétima noite, o turno da madrugada ficou com o Issei e a Koneko.
+Na sétima noite, Issei e Koneko ficaram com a madrugada. A escala de Rias estava afixada junto à porta: Gasper e Azazel pela manhã; Akeno e Kiba à tarde; Asia e Xenovia no começo da noite. Issei se oferecera para o período da meia-noite às seis antes que alguém reclamasse do horário. Koneko dissera apenas que iria junto.
 
-Não tinha sido sorteio. A Rias tinha feito uma escala, com nome e horário, e colado do lado da porta. O Gasper e o Azazel de manhã. A Akeno e o Kiba de tarde. A Asia e a Xenovia no começo da noite. E o Issei e a Koneko da meia-noite às seis, porque o Issei tinha se oferecido antes de todo mundo e a Koneko tinha dito "eu vou junto" sem explicar por quê.
-
-A sala ficava diferente de madrugada. O chiado parecia mais alto. As luzes das telas pareciam mais azuis. Lá fora, pela janela, o mar não se via, só se ouvia, de longe, um barulho grosso que subia e descia como o chiado do rádio.
-
-O Issei estava sentado na cadeira do Gasper, com o fone num ouvido só e o caderno aberto. A Koneko estava no chão, encostada no rádio grande, com as pernas esticadas e um pacote de biscoito no colo.
+Àquela hora, a luz das telas parecia mais azul. O mar desaparecera da janela, mas seu rumor distante se misturava à estática. Issei mantinha um ouvido livre e o caderno aberto; Koneko estava no chão, encostada no rádio, com biscoitos no colo.
 
 **Issei:**
 
-— Koneko-chan. Por que você quis ficar com a madrugada?
+— Por que você quis esse turno?
 
-A Koneko mastigou o biscoito inteiro antes de responder.
+Ela terminou de mastigar antes de responder.
 
 **Koneko:**
 
-— Porque de madrugada tem menos gente no ar. Se eles falarem, é mais fácil ouvir.
+— Tem menos gente transmitindo. Fica mais fácil escutar.
 
 **Issei:**
 
 — Só por isso?
 
-Ela ficou quieta. Depois, sem olhar para ele:
+O pacote estalou entre os dedos dela.
 
 **Koneko:**
 
-— E porque o rapaz das sombras sai de madrugada.
+— O rapaz das sombras sai de madrugada.
 
-O Issei virou a cadeira.
+Issei girou a cadeira.
 
 **Issei:**
 
-— O Sung Jin-Woo?
+— Sung Jin-Woo?
 
 **Koneko:**
 
-— Ele sai da casa às duas. Volta às quatro. Toda noite. Eu sinto quando ele passa. É o mesmo cheiro daquele dia.
+— Às duas. Volta às quatro. Toda noite. Sinto quando ele passa.
 
-Ela tinha contado do cheiro no dia em que tudo foi parar no quadro. Do cheiro frio, de coisa que não estava viva e também não estava morta, que tinha passado por ela no corredor da escola e feito o pelo da nuca dela arrepiar inteiro.
+Era o cheiro que ela descrevera diante do quadro: frio, de algo que não parecia vivo nem morto. Sentira-o no corredor da escola, e o pelo da nuca se arrepiara.
 
 **Issei:**
 
-— E aonde ele vai?
+— Sabe aonde ele vai?
 
 **Koneko:**
 
-— Não sei. Eu não sigo.
+— Não sigo.
 
 **Issei:**
 
 — Por quê?
 
-A Koneko olhou para ele, finalmente. Os olhos dela, no escuro da sala, brilhavam um pouco.
+Ela ergueu os olhos para ele.
 
 **Koneko:**
 
-— Porque você seguiu o Ghost e ele te pegou em meio quarteirão. E o rapaz das sombras é pior que o Ghost.
+— Você seguiu o Ghost. Durou meio quarteirão. Esse é pior.
 
-O Issei não conseguiu discordar. Voltou para o caderno.
+Issei voltou ao caderno sem encontrar uma boa resposta.
 
-Às duas e três da manhã, a Koneko levantou a cabeça de repente. Ficou parada, com o nariz para cima, como um gato que ouviu um passarinho.
+Às duas e três, Koneko levantou o rosto e ficou imóvel.
 
 **Issei:**
 
-— Ele saiu?
+— Saiu?
 
 **Koneko:**
 
 — Saiu.
 
-Às duas e quatro, no fone do Issei, no meio do chiado de uma faixa que ninguém usava, alguma coisa fez um estalo. Curto. Seco. Como uma unha batendo num copo.
-
-O Issei anotou.
+Um minuto depois, no chiado de uma faixa que ninguém usava, Issei ouviu um estalo seco. Escreveu:
 
 *2:04. Estalo. Tipo unha no copo. Uma vez.*
 
-Não pensou mais nisso. Koneko, porém, marcou a hora na margem do caderno com a ponta do lápis.
+Ia deixar a anotação ali, como as outras, mas Koneko marcou a hora na margem.
 
 **Koneko:**
 
-— Foi um minuto depois que ele saiu.
+— Um minuto depois dele.
 
 **Issei:**
 
@@ -7140,85 +11805,83 @@ Não pensou mais nisso. Koneko, porém, marcou a hora na margem do caderno com a
 
 **Koneko:**
 
-— Eu acho que foram duas coisas na mesma hora. É diferente.
+— Acho que aconteceram duas coisas quase juntas. É diferente.
 
-Issei escreveu *coincidência?* ao lado do estalo, com um ponto de interrogação grande o bastante para Gasper ver pela manhã. Às quatro e dez, quando Koneko disse que o rapaz das sombras tinha voltado, ele estava cochilando em cima do caderno e não ouviu nada. Mas o computador ouviu. E guardou.
+Issei acrescentou *coincidência?*, com uma interrogação grande para Gasper encontrar pela manhã.
+
+Às quatro e dez, Koneko avisou que Jin-Woo voltara. Issei já cochilava sobre o caderno e não ouviu nada. O computador, porém, escutou. E guardou.
 
 ### A Rias no telhado
 
-Na oitava noite, a Rias subiu no telhado do prédio velho.
+Na oitava noite, Rias subiu ao telhado. As cigarras cantavam no calor; da janela lá embaixo vinham luz amarela e o chiado que já acompanhava todos os dias. A antena continuava apontada para o mar.
 
-A antena da Akeno estava lá, presa na caixa d'água, apontando para o mar. A noite estava quente. As cigarras cantavam. Lá embaixo, pela janela da sala do rádio, saía uma luz amarela e o chiado de sempre.
-
-A Akeno estava sentada na beirada do telhado, olhando o céu.
+Akeno estava sentada na beirada.
 
 **Rias:**
 
-— Você também não consegue dormir.
+— Você também não consegue dormir?
 
 **Akeno:**
 
-— Eu consigo. Eu não quero.
+— Consigo. Não quero.
 
-A Rias sentou do lado dela. As duas ficaram quietas um tempo.
+Rias se acomodou ao lado dela. Por algum tempo, nenhuma falou.
 
 **Akeno:**
 
-— Rias. Posso perguntar uma coisa que você não vai gostar?
+— Posso fazer uma pergunta de que você não vai gostar?
 
 **Rias:**
 
-— Você sempre pergunta.
+— Desde quando precisa pedir?
 
 **Akeno:**
 
 — E se eles nunca responderem?
 
-A Rias abraçou os joelhos.
+Rias abraçou os joelhos.
 
 **Rias:**
 
-— Então a gente vai ter passado o verão inteiro escutando o senhor de Hokkaido.
+— Passamos o verão ouvindo o senhor de Hokkaido.
 
 **Akeno:**
 
-— A neta dele passou na faculdade.
+— Pelo menos a neta dele passou na faculdade.
 
 **Rias:**
 
 — Eu ouvi.
 
-As duas riram baixinho.
+Riram baixo. Akeno esperou o riso terminar.
 
 **Akeno:**
 
-— Eu estou falando sério.
+— Estou falando sério.
 
 **Rias:**
 
-— Eu sei. E a resposta séria é que eles vão responder. Não pelo rádio, talvez. Talvez nem do jeito que a gente pensa. Mas eles sempre responderam. O vizinho apareceu no primeiro dia. O homem de chapéu me recebeu. O aluno magro foi até a porta quando o Vali apareceu. Eles não somem. Eles só escolhem a hora.
+— Eu sei. Acho que vão responder. Talvez não pelo rádio. Mas pensa: o vizinho apareceu no primeiro dia, o homem de chapéu me recebeu, o aluno magro foi até a porta quando Vali chegou. Eles sempre fazem alguma coisa. Escolhem quando.
 
 **Akeno:**
 
-— E você quer escolher a hora no lugar deles.
+— E você quer escolher por eles.
 
-A Rias pensou.
+Rias demorou a responder.
 
 **Rias:**
 
-— Eu quero que eles saibam que a gente sabe. O resto é com eles.
+— Quero que saibam que nós sabemos. Depois disso, a escolha é deles.
 
-Lá no alto, onde as duas não conseguiam ver, a Infinity estava parada, do mesmo jeito que estava fazia um mês.
+Acima das duas, invisível, a Infinity permanecia onde estava havia um mês.
 
 ### Férias na casa pequena
 
-Enquanto o prédio velho escutava o céu, a casa pequena de dois andares tinha entrado de férias.
-
-Não que alguém de fora percebesse. Para a rua estreita, a casa continuava a mesma: parede clara, telhado escuro, portãozinho baixo. O senhor da casa da esquina, que varria a calçada toda manhã às sete, achava só que o pessoal do intercâmbio tinha começado a acordar mais tarde. E que o rapaz de casaco vermelho tinha começado a sair de casa todo dia às duas da tarde, sem falta, e a voltar às duas e meia com a boca suja de sorvete.
+Na rua estreita, a casa de dois andares parecia a mesma: paredes claras, telhado escuro, portão baixo. O vizinho que varria a calçada às sete só notara que os intercambistas acordavam mais tarde. E que o rapaz de casaco vermelho saía às duas da tarde e voltava meia hora depois com sorvete na boca.
 
 **Senhor da esquina:**
 
-— Morango de novo?
+— Morango outra vez?
 
 **Dante:**
 
@@ -7230,15 +11893,17 @@ Não que alguém de fora percebesse. Para a rua estreita, a casa continuava a me
 
 **Dante:**
 
-— Já tentaram me deixar doente de coisa muito pior.
+— Já tentaram com coisa muito pior.
 
-O senhor riu, porque achou que era piada. O Dante riu também, porque achou que o senhor tinha entendido.
+O vizinho riu da piada. Dante riu com ele, satisfeito por se considerar compreendido.
 
-Dentro da casa, a vida de férias da Baluarte era uma bagunça organizada. O porão continuava com o portal azul girando, e a fila do hangar continuava existindo, mas era menor, porque ninguém tinha mais aula para ir. O Leo tinha descoberto que os três do primeiro ano moravam a duas ruas dali e tinha começado a jogar bola com eles no terreno baldio do fim do quarteirão, de tarde, quando o calor baixava. Jogava mal de propósito. Os três achavam que ele era ruim de verdade e tinham começado a ensinar.
+No porão, o portal azul continuava girando. Ainda havia fila no hangar, embora menor agora que ninguém precisava ir à aula. Leo descobrira que os três alunos do primeiro ano moravam a duas ruas dali. Quando o calor cedia, jogava bola com eles no terreno baldio.
+
+Jogava mal de propósito. Os três, convencidos de que tinham encontrado alguém que precisava de ajuda, assumiram a tarefa de ensiná-lo.
 
 **Aluno do primeiro ano:**
 
-— Não, Leo-senpai, é com a parte de dentro do pé.
+— Com a parte de dentro do pé, Leo-senpai.
 
 **Leo:**
 
@@ -7246,61 +11911,57 @@ Dentro da casa, a vida de férias da Baluarte era uma bagunça organizada. O por
 
 **Aluno do primeiro ano:**
 
-— Mais ou menos. Tenta de novo.
+— Quase. Tenta de novo.
 
-O Leo tentava de novo. Errava de novo. Os três suspiravam juntos, como professores pacientes.
+Leo errava outra vez, e os três suspiravam com paciência de professores.
 
-A Misha tinha conseguido convencer o zelador da escola a deixar ela regar o jardim nas férias, e passava as manhãs lá, sozinha, com uma mangueira e um chapéu de palha. O Tatsuya estava ensinando a Ellie a jogar xadrez, no sofá da sala, e perdendo, o que ninguém achava possível e o Tatsuya não comentava.
+Misha convencera o zelador a deixá-la regar o jardim da escola durante as férias. Passava as manhãs entre as plantas, com mangueira e chapéu de palha. Tatsuya ensinava xadrez a Ellie no sofá e perdia. Ninguém entendia como; ele não oferecia explicações.
 
-E, no segundo andar, no quarto que era um quarto de verdade, o Elijah estava sentado no parapeito da janela com um livro no colo, olhando para a rua.
-
-A Ellie apareceu na porta.
+No quarto verdadeiro do segundo andar, Elijah mantinha um livro no colo, sentado no parapeito. Ellie o encontrou olhando para fora.
 
 **Ellie:**
 
-— Você está olhando para o prédio velho de novo.
+— Está olhando o prédio velho de novo.
 
 **Elijah:**
 
-— Estou olhando para a rua.
+— Estou olhando a rua.
 
 **Ellie:**
 
-— A rua que vai para o prédio velho.
+— A rua que vai para lá.
 
-O Elijah fechou o livro.
+Ele fechou o livro.
 
 **Elijah:**
 
-— Eles montaram uma antena no telhado. Grande. Virada para o mar. A Akeno subiu sozinha com ela no ombro.
+— Montaram uma antena. Akeno carregou sozinha até o telhado.
 
 **Ellie:**
 
-— E isso é ruim?
+— Isso é ruim?
 
 **Elijah:**
 
-— Não sei. O Arthur diz que não. O Price acha graça. O Ghost não gosta.
+— Arthur acha que não. Price acha graça. Ghost não gosta.
 
 **Ellie:**
 
-— O Ghost não gosta de nada.
+— Ghost não gosta de nada.
 
 **Elijah:**
 
-— O Ghost gosta do chá que você faz. Ele toma tudo e diz que está ruim.
+— Do seu chá ele gosta. Bebe tudo antes de dizer que está ruim.
 
-A Ellie riu e jogou uma almofada nele. O Elijah pegou no ar, sem tirar os olhos da janela.
+Ellie riu e atirou uma almofada. Elijah a pegou no ar, ainda de olho na janela.
 
 **Ellie:**
 
-— Você acha que eles vão conseguir? Subir lá?
-
-O Elijah ficou um tempo calado.
+— Você acha que eles conseguem subir?
 
 **Elijah:**
 
-— Eu acho que a Rias não desiste fácil. E eu acho que o Slayer não decidiu ainda. Enquanto ele não decidir, ninguém sabe.
+— Rias não parece desistir fácil. Mas Slayer ainda não decidiu. Enquanto isso, ninguém sabe.
 
 **Ellie:**
 
@@ -7310,73 +11971,63 @@ O Elijah ficou um tempo calado.
 
 — Principalmente ele.
 
-Deadpool apareceu na porta com duas casquinhas de sorvete, uma em cada mão, e a máscara enrolada até o nariz. Elijah fechou o livro antes que uma gota caísse na página.
+Deadpool apareceu com duas casquinhas e a máscara enrolada até o nariz. Elijah afastou o livro do sorvete.
 
 **Deadpool:**
 
-— Reunião do comitê "olhar para a antena alheia"? Trouxe suprimentos. O Dante garante que morango ajuda a interpretar sinais misteriosos.
+— Reunião do comitê de observar a antena alheia? Trouxe suprimentos. Dante diz que morango ajuda a decifrar sinais misteriosos.
 
 **Ellie:**
 
-— A Asia pode estar lá no prédio. Ela é minha amiga, Wade.
+— Asia pode estar lá dentro, Wade. Ela é minha amiga.
 
-Ele ofereceu uma casquinha a Ellie. A outra ficou na mão dele.
+Ele lhe entregou uma das casquinhas.
 
 **Deadpool:**
 
-— Então vou guardar as piadas sobre o clube para quando ela estiver aqui e puder me dizer que são ruins. Prometo não aparecer na janela deles para dar susto.
+— Então guardo as piadas para quando ela vier e puder dizer que são ruins. Prometo não aparecer na janela deles para assustar ninguém.
 
-Elijah aceitou a promessa com um aceno. Não porque confiasse nas promessas de Wade em geral, mas porque ele tinha chamado Asia pelo nome depois de ouvir Ellie.
+Elijah assentiu. Não confiava nas promessas de Wade em geral, mas ouvira a mudança depois que Ellie mencionara Asia.
 
-Lá na rua, o Dante voltava do sorvete, de casaco vermelho, assobiando. Parou na frente do portão. Olhou para cima, para a janela do segundo andar. Viu o Elijah. Levantou a casquinha, como quem faz um brinde.
-
-O Elijah levantou o livro de volta.
+Na calçada, Dante voltou assobiando, parou no portão e viu Elijah à janela. Ergueu a casquinha num brinde. Elijah ergueu o livro.
 
 ### Na ponte
 
-**Shockwave:**
-
-— Slayer. Alguém está varrendo as faixas militares a partir do prédio velho.
-
-Era de manhã. O Slayer estava na janela.
+Na manhã seguinte, Shockwave chamou Slayer, que estava junto à janela.
 
 **Shockwave:**
 
-— Começou faz oito dias. No começo, de forma linear. Faixa por faixa, do começo ao fim. No quarto dia mudou o padrão. Agora varre de forma irregular, com preferência pelas faixas mais ruidosas, e com um filtro para sinais repetitivos curtos. É um bom filtro.
+— A varredura do prédio velho está em andamento há oito dias. Inicialmente, seguia as faixas em ordem. No quarto dia, mudou. Agora prioriza regiões ruidosas e procura sinais curtos, repetitivos. O filtro é bom.
 
-O V estava encostado no painel do lado, de braços cruzados, com o livro fechado debaixo do braço. Tinha sido o V quem brincou de gato e rato com o computador do Gasper, semanas antes. Ele sabia exatamente quem estava do outro lado.
+V estava encostado num painel, com o livro sob o braço. Conhecia o responsável: semanas antes, brincara de gato e rato com aquele computador.
 
 **V:**
 
-— É o vampiro. O menino da caixa.
+— O vampiro. O menino da caixa.
 
 **Shockwave:**
 
-— Com ajuda. O padrão do quarto dia não é dele. É de alguém mais velho.
+— Recebeu ajuda. O padrão novo sugere alguém mais experiente.
 
 **V:**
 
-— O Azazel.
+— Azazel.
 
 **Shockwave:**
 
-— É a hipótese mais provável.
+— A hipótese mais provável.
 
-**V:**
-
-— O menino é bom. O Azazel o deixou melhor.
-
-O Price, sentado no degrau de sempre, levantou a cabeça.
+Price levantou a cabeça do degrau onde estava sentado.
 
 **Price:**
 
-— Eles vão achar alguma coisa?
+— Eles vão encontrar alguma coisa?
 
-O Shockwave não respondeu logo. O olho único piscou uma vez, devagar.
+O olho único de Shockwave piscou antes da resposta.
 
 **Shockwave:**
 
-— As comunicações da Infinity não passam por nenhuma faixa que eles conheçam. O que passa pelo ar, entre a nave e a casa, passa em frequências que ninguém deste mundo usa, com potência baixa, por menos de um segundo. Os Data Gloves falam entre si do mesmo jeito.
+— A Infinity não usa as faixas que conhecem. As transmissões entre a nave e a casa duram menos de um segundo, têm baixa potência e usam frequências que ninguém deste mundo utiliza. Os Data Gloves funcionam da mesma maneira.
 
 **Price:**
 
@@ -7384,49 +12035,49 @@ O Shockwave não respondeu logo. O olho único piscou uma vez, devagar.
 
 **Shockwave:**
 
-— Eu disse que eles não conhecem as faixas. Eu não disse que eles não vão achar.
+— Eu disse que não conhecem as faixas. Não disse que não vão encontrá-las.
 
-O Price olhou para o V. O V deu de ombros.
+V deu de ombros quando Price o encarou.
 
 **V:**
 
-— O menino da caixa é bom, capitão.
+— O garoto é bom. Azazel o deixou melhor.
 
-O Price ficou um tempo calado. Depois olhou para as costas do Slayer.
+Price voltou-se para Slayer.
 
 **Price:**
 
-— Chefe. Se eles acharem, a gente fecha?
+— Se acharem, fechamos o canal?
 
-O Slayer se afastou da janela. Na tela, a varredura do Gasper seguia paciente, sem tocar em nenhum sistema da nave.
+Slayer se afastou da janela. A varredura avançava na tela sem tocar nos sistemas da nave.
 
 **Slayer:**
 
-— Não fecha. Ele está escutando o céu, não tentando entrar na Infinity.
+— Não. Ele está escutando o céu. Não está tentando entrar aqui.
 
 **Shockwave:**
 
-— Deixar um padrão identificável no ar aumenta a chance de localizarem a casa e o casco.
+— Um padrão identificável aumenta a possibilidade de localizarem a casa e o casco.
 
 **Slayer:**
 
-— A casa já foi localizada. O casco, o irmão dela já viu. Se alterarmos tudo no instante em que o garoto chegar perto, vamos dizer que encontramos a pergunta dele e fugimos.
+— Já acharam a casa. O irmão dela viu o casco. Se mudarmos tudo assim que o garoto chegar perto, vão entender que ouvimos a pergunta e fugimos.
 
 V pousou o livro no painel.
 
 **V:**
 
-— Posso mandar uma frase para o computador dele. Sem assinatura.
+— Posso deixar uma frase no computador. Sem assinatura.
 
 **Slayer:**
 
-— Sem entrar no computador dele. Ele merece ouvir uma resposta dirigida a ele, quando decidirmos responder. Não uma voz escondida na máquina.
+— Sem entrar no computador dele. Quando respondermos, ele vai saber que a resposta é para ele. Nada de uma voz escondida na máquina.
 
-Price tirou o chapéu do joelho e o pôs na cabeça.
+Price apanhou o chapéu do joelho e o colocou na cabeça.
 
 **Price:**
 
-— Entendido. Porta aberta, rádio ligado, dedo longe do gatilho.
+— Porta aberta, rádio ligado, dedo longe do gatilho.
 
 **Slayer:**
 
@@ -7434,39 +12085,34 @@ Price tirou o chapéu do joelho e o pôs na cabeça.
 
 <!-- fim do capítulo 22 -->
 
+
 ## Capítulo 23 — O avião
 
 ### A ligação
 
-O Sirzechs tinha ligado no quinto dia da escuta, três noites antes da conversa de Rias e Akeno no telhado, às onze e vinte da noite.
+Sirzechs ligara na quinta noite da escuta, três noites antes de Rias e Akeno conversarem no telhado.
 
-A Rias estava na sala do rádio, sentada no chão do lado da Koneko, com a cabeça encostada na parede de papel, ouvindo o chiado sem prestar atenção. O celular vibrou no bolso. Ela olhou o nome na tela e levantou tão rápido que derrubou o pacote de biscoito da Koneko.
-
-**Rias:**
-
-— Irmão.
-
-**Sirzechs (no telefone):**
-
-— Consegui.
-
-Ela não disse nada. Ficou parada no meio da sala, com o celular na orelha, e o Issei, que estava na cadeira do Gasper com o fone num ouvido só, viu o rosto dela mudar. Não foi um sorriso. Foi outra coisa. Uma coisa de quem tinha passado cinco dias com medo de que ninguém conseguisse.
-
-**Sirzechs (no telefone):**
-
-— Amanhã cedo. Eu mando um carro. Leva todo mundo.
+Às onze e vinte, Rias estava no chão da sala do rádio, junto de Koneko, com a cabeça encostada na parede de papel. O chiado já não exigia sua atenção. O celular vibrou; ao reconhecer o nome, ela se levantou tão depressa que derrubou o pacote de biscoitos da colega.
 
 **Rias:**
 
-— Onde?
+— Irmão?
 
-**Sirzechs (no telefone):**
+**Sirzechs (ao telefone):**
+
+— Consegui. Amanhã cedo mando um carro. Leve todo mundo.
+
+Da cadeira de Gasper, Issei viu o rosto dela mudar. Não chegou a ser um sorriso. Parecia o alívio de alguém que passara cinco dias se preparando para uma recusa.
+
+**Rias:**
+
+— Aonde vamos?
+
+**Sirzechs (ao telefone):**
 
 — Você vai ver.
 
-E desligou.
-
-A Rias ficou olhando o celular. Depois olhou para o Issei, para a Koneko, para o chiado, para a parede cheia de números.
+A ligação terminou. Rias olhou para o celular, depois para os dois que a observavam.
 
 **Rias:**
 
@@ -7476,11 +12122,7 @@ A Rias ficou olhando o celular. Depois olhou para o Issei, para a Koneko, para o
 
 — O avião?
 
-**Rias:**
-
-— O avião.
-
-A Koneko catou os biscoitos do chão, um por um, sem pressa, e pôs de volta no pacote.
+Rias assentiu. Koneko recolheu os biscoitos um a um, devolvendo-os ao pacote.
 
 **Koneko:**
 
@@ -7488,105 +12130,81 @@ A Koneko catou os biscoitos do chão, um por um, sem pressa, e pôs de volta no 
 
 ### A pista
 
-O carro chegou às seis da manhã. Era uma van preta, grande, com vidro escuro, dirigida por um homem de terno que não disse uma palavra o caminho inteiro. Couberam todos: a Rias, a Akeno, o Kiba, a Xenovia, a Koneko, a Asia, o Gasper, numa caixa de papelão nova que o Kiba carregou no colo, e o Issei, espremido na janela.
+Uma van preta chegou às seis. O motorista de terno abriu espaço para todos e não disse uma palavra durante a viagem. Rias, Akeno, Kiba, Xenovia, Koneko e Asia se acomodaram; Issei ficou espremido junto à janela. Gasper viajou numa caixa nova, no colo de Kiba.
 
-A Sona tinha ficado. Disse que alguém precisava cuidar da sala do rádio. Ninguém acreditou que fosse só isso, mas ninguém discutiu.
+Sona permanecera em Kuoh para cuidar da sala do rádio. Ninguém acreditava que fosse seu único motivo, mas ninguém discutira.
 
-A van saiu de Kuoh pelo sul. Pegou a estrada costeira, depois uma estrada menor, depois uma estrada de terra que subia entre plantações de chá e descia de novo, e depois uma estrada que não era bem uma estrada, só duas marcas de pneu no mato alto. O Issei começou a ficar enjoado na terceira curva. Na sétima, a Asia segurou a mão dele sem dizer nada.
+Saíram pelo sul e seguiram a costa. A estrada se estreitou, tornou-se de terra e subiu entre plantações de chá. Depois restaram apenas duas marcas de pneus no capim. Na terceira curva, Issei começou a enjoar; na sétima, Asia segurou sua mão em silêncio.
 
-Às oito e quinze, a van parou.
+A van parou às oito e quinze, diante de um portão velho de arame. Uma placa enferrujada recebera tinta nova: *Propriedade particular.* Além dela, a grama aparada se estendia até uma faixa de asfalto que desaparecia na névoa. No fim da pista estava o hangar.
 
-Na frente deles tinha um portão de arame, velho, com uma placa enferrujada que alguém tinha pintado de novo por cima, em letra simples: *Propriedade particular.* Atrás do portão, um campo enorme, plano, de grama cortada baixa. No meio do campo, uma faixa de asfalto cinza, comprida, que ia de uma ponta à outra até sumir na névoa da manhã. E no fim do asfalto, um hangar.
+Issei nunca vira um tão grande. O teto curvo lembrava meio tubo deitado; as paredes de metal ondulado eram verde-escuras, e as portas de correr estavam abertas pela metade.
 
-Era o maior hangar que o Issei já tinha visto. Curvo em cima, como meio cano deitado. De metal ondulado, pintado de verde-escuro, com as portas de correr abertas pela metade.
-
-O Sirzechs estava na frente do hangar. De camisa branca, de novo. Com as mãos no bolso. Parecia muito contente.
-
-**Sirzechs:**
-
-— Bom dia.
+Sirzechs esperava diante delas, de camisa branca, mãos nos bolsos e uma expressão satisfeita.
 
 **Rias:**
 
-— Onde a gente está?
+— Onde estamos?
 
 **Sirzechs:**
 
-— Numa pista particular. Era de um homem que devia um favor muito antigo à nossa família. O favor foi pago faz muito tempo, mas ele ficou contente de ajudar de novo. Ninguém vem aqui. Ninguém pergunta nada. Do lado do mar tem uma enseada, e daqui até o lugar que você me mostrou são vinte minutos de voo.
+— Numa pista particular. O dono devia um favor antigo à família. Já pagou faz tempo, mas ficou contente em ajudar outra vez. Ninguém vem aqui fazer perguntas. Há uma enseada do lado do mar; até o lugar que você me mostrou são vinte minutos de voo.
 
 **Rias:**
 
 — E o avião?
 
-O Sirzechs não respondeu. Só virou de lado e apontou para a porta do hangar com a mão aberta, como um mágico que mostra a cartola.
+Ele se afastou da porta e estendeu a mão para o interior do hangar.
 
 ### O AC-130
 
-O Issei entrou primeiro. Não porque fosse corajoso. Porque estava mais perto da porta.
+Issei entrou primeiro porque estava mais perto. Parou tão depressa que Xenovia precisou desviar dele.
 
-E parou.
+O avião parecia ocupar o hangar inteiro. Seu cinza fosco absorvia a luz das lâmpadas, sem o brilho de um carro novo. Tinha quatro hélices, duas por asa, maiores que Issei; a cauda quase alcançava o teto. Sob o nariz arredondado, uma bolha escura lembrava um olho fechado.
 
-O avião ocupava o hangar inteiro.
+Os canhões saíam pelo lado esquerdo da fuselagem. Um era mais fino e comprido; outro, grosso e curto, parecia uma chaminé deitada. Todos apontavam para o mesmo lado.
 
-Era cinza. Não um cinza bonito, de carro novo. Um cinza fosco, escuro, sem brilho nenhum, que engolia a luz das lâmpadas do teto em vez de refletir. Tinha quatro hélices, duas em cada asa, cada uma maior que a altura do Issei. A cauda subia lá no alto, quase no teto do hangar. O nariz era arredondado, com uma janela na frente e, embaixo dela, uma espécie de bolha escura, redonda, que parecia um olho fechado.
-
-E do lado esquerdo do corpo do avião, na altura da barriga, saíam os canhões.
-
-Não um. Vários. Um mais fino, comprido. Outro grosso, curto, que parecia um cano de chaminé deitado. Saindo de buracos no metal, apontando para o lado, todos para o mesmo lado, como se o avião inteiro tivesse sido feito para olhar para a esquerda.
-
-O Issei não conseguiu dizer nada.
-
-A Xenovia entrou atrás dele. Parou do lado. Ficou olhando os canhões um tempo.
+Xenovia ficou um tempo olhando aquelas bocas de metal.
 
 **Xenovia:**
 
-— Para que servem os canhões?
+— Para que tantos canhões?
 
-A Rias entrou por último. Parou entre os dois. Olhou o avião de cima a baixo, devagar, como se estivesse lendo.
+Rias chegou por último. Percorreu a aeronave com os olhos antes de responder.
 
 **Rias:**
 
-— Para ninguém achar que é brincadeira.
+— Para ninguém achar que estamos brincando.
 
-O Kiba deu a volta pelo nariz do avião, passando a mão no metal sem encostar.
+Kiba contornou o nariz, mantendo a mão próxima à fuselagem sem tocá-la.
 
 **Kiba:**
 
-— É de verdade. Não é réplica. Isso é um obuseiro de cento e cinco milímetros, Buchou. É um canhão de artilharia. De exército. Eles botaram um canhão de exército dentro de um avião.
+— É de verdade, Buchou. Aquele é um obuseiro de cento e cinco milímetros. Puseram artilharia de exército dentro de um avião.
 
 **Akeno:**
 
-— E o outro?
+— E o menor?
 
 **Kiba:**
 
-— Um canhão automático. Menor. Mais rápido. E aquela bolha embaixo do nariz é câmera. Infravermelho. Ele enxerga de noite como se fosse de dia.
+— Automático. Atira mais rápido. A bolha sob o nariz abriga câmera infravermelha, para enxergar à noite.
 
 **Issei:**
 
-— Como você sabe tudo isso?
-
-O Kiba deu de ombros.
+— Onde você aprendeu tudo isso?
 
 **Kiba:**
 
-— Eu li.
+— Lendo.
 
-A Koneko estava parada embaixo da asa, olhando para cima, para a hélice mais próxima. Ela era tão pequena do lado daquilo que parecia uma boneca deixada no chão.
-
-**Koneko:**
-
-— É grande.
-
-**Sirzechs:**
-
-— É.
+Sob a asa, Koneko precisava inclinar a cabeça para olhar a hélice. A proximidade do avião a fazia parecer ainda menor.
 
 **Koneko:**
 
-— Grande quanto aquilo lá em cima?
+— É grande. Grande como aquilo lá em cima?
 
-O Sirzechs olhou para ela. O sorriso dele não sumiu, mas ficou mais fino.
+O sorriso de Sirzechs diminuiu.
 
 **Sirzechs:**
 
@@ -7594,67 +12212,65 @@ O Sirzechs olhou para ela. O sorriso dele não sumiu, mas ficou mais fino.
 
 ### Por dentro
 
-A rampa ficava na traseira. Era uma parte inteira do chão do avião que descia até o asfalto, como uma língua de metal, e por ela dava para entrar andando. O Sirzechs subiu primeiro e todo mundo foi atrás.
+Sirzechs os conduziu pela rampa traseira, uma seção inteira do piso baixada até o asfalto. Lá dentro, o espaço se estreitava num corredor de metal. Tubos e cabos percorriam o teto; caixas presas por correias se apertavam entre os equipamentos. As paredes, de um verde-claro gasto, exibiam etiquetas em inglês: *Fire extinguisher. Oxygen. Do not step.*
 
-Por dentro, o avião era um corredor comprido e escuro, com o teto cheio de canos, fios e caixas presas por correias. O chão era de metal com furinhos. As paredes eram de metal pintado de verde-claro, gasto, com etiquetas em inglês coladas em tudo: *Fire extinguisher. Oxygen. Do not step.* Cheirava a óleo, a borracha velha e a alguma coisa queimada fazia muito tempo.
+Issei pisou no chão perfurado sentindo cheiro de óleo, borracha velha e alguma coisa que queimara havia muito tempo.
 
-No meio do corredor, do lado esquerdo, ficavam os canhões. Por dentro eram ainda maiores. Tinham assento, alavanca, caixa de munição do lado, presa no chão. As caixas estavam vazias. A Rias foi conferir uma por uma, abrindo as tampas, olhando dentro.
-
-**Rias:**
-
-— Vazias.
-
-**Sirzechs:**
-
-— Você pediu.
+Vistos por dentro, os canhões eram maiores. Tinham assentos, alavancas e caixas de munição fixadas ao piso. Rias abriu cada tampa e examinou o fundo.
 
 **Rias:**
 
-— Eu pedi para a Sona. A Sona pediu para mim. Eu não pedi para você.
+— Estão vazias.
 
 **Sirzechs:**
 
-— A Sona me ligou.
+— Como você pediu.
 
-A Rias abriu a boca. Fechou. Não sabia se ficava brava ou agradecida. Ficou as duas coisas.
+**Rias:**
 
-Mais para a frente, perto da cabine, tinha uma salinha fechada, com uma porta de correr. Dentro, telas. Muitas telas, pequenas, quadradas, antigas, com teclados embaixo e cadeiras na frente, presas no chão. O Gasper saiu da caixa de papelão sem que ninguém pedisse, foi até a salinha e ficou parado na porta, com a boca aberta.
+— Eu não pedi a você. Conversei com a Sona sobre isso.
+
+**Sirzechs:**
+
+— Ela me ligou.
+
+Rias abriu a boca e desistiu da resposta. Ainda decidia se estava irritada ou agradecida quando Gasper saiu sozinho da caixa.
+
+Perto da cabine, uma porta de correr dava para a sala dos sensores. Telas pequenas, quadradas e antigas ocupavam os postos, com teclados e cadeiras presas ao chão. Gasper parou na entrada.
 
 **Gasper:**
 
-— Isso... é a sala dos sensores.
+— É daqui que eles veem tudo?
 
 **Kiba:**
 
-— É de onde eles veem o alvo. Câmeras, radar, rádio.
+— Os alvos. Câmeras, radar, rádios...
 
 **Gasper:**
 
-— Rádio?
+— Rádios?
 
 **Kiba:**
 
 — Muitos.
 
-O Gasper entrou na sala. Sentou numa das cadeiras. Pôs a mão em cima de um dos teclados, devagar, como quem faz carinho em bicho.
+Gasper sentou e pousou os dedos num teclado, devagar, como se procurasse não assustar um animal.
 
 **Gasper:**
 
-— Buchou. Eu quero ficar aqui.
+— Buchou, quero ficar aqui.
 
 **Rias:**
 
-— Você vai ficar aí.
+— Esse posto é seu.
 
-E, na frente de tudo, a cabine. Pequena, apertada, com dois assentos lado a lado, um painel cheio de reloginhos, botões e alavancas, e as janelas da frente, de onde dava para ver o fundo do hangar e a porta aberta, com a luz da manhã entrando.
-
-O Issei ficou na porta da cabine, olhando o painel.
+Na frente, a cabine era apertada, com dois assentos lado a lado e um painel que Issei não sabia por onde começar a olhar. Havia mostradores, botões, alavancas. Pelas janelas, a luz da manhã atravessava a porta do hangar.
 
 **Issei:**
 
-— Quem vai pilotar isso?
+— Quem vai pilotar?
 
-Todo mundo olhou para o Sirzechs. O Sirzechs olhou para o painel.
+Todos se voltaram para Sirzechs. Ele examinou o painel.
 
 **Sirzechs:**
 
@@ -7662,51 +12278,41 @@ Todo mundo olhou para o Sirzechs. O Sirzechs olhou para o painel.
 
 ### A pintura
 
-Na volta para fora, a Rias parou do lado da porta lateral do avião, perto da rampa, e ficou olhando para o metal cinza.
-
-Não tinha nada pintado ali. Nenhuma bandeira. Nenhum número. Nenhuma letra. Só cinza.
+Ao descer, Rias parou junto à porta lateral. Não havia bandeira, número ou letra sobre o cinza.
 
 **Sirzechs:**
 
-— Eu mandei tirar tudo. O que tinha antes era de um país, e esse avião não é mais desse país. Eu achei que você ia querer decidir o que vai em cima.
+— Mandei apagar as identificações. Eram de um país ao qual o avião já não pertence. Achei melhor deixar você escolher.
 
 **Issei:**
 
-— Bota o brasão da Gremory. Grande. No lado.
+— O brasão Gremory. Bem grande, aqui do lado.
 
 **Rias:**
 
-— Não.
-
-**Issei:**
-
-— Por quê?
-
-**Rias:**
-
-— Porque a gente não vai lá como Gremory. A gente não vai lá como demônio. Se eu puser o nosso brasão grande do lado do avião, é como se eu dissesse que a família inteira está subindo, armada. Não é isso.
+— Não. Pareceria que a família inteira está chegando armada. Não vamos falar em nome de todos os Gremory, nem de todos os demônios.
 
 **Akeno:**
 
-— Então vai sem nada?
+— Sem marca nenhuma, então?
 
-A Rias pensou. Passou a mão no metal, devagar.
+Rias passou a palma pelo metal.
 
 **Rias:**
 
-— Vai cinza. Militar. Sem bandeira de ninguém, porque não é de ninguém. E, aqui, do lado da porta, pequeno, do tamanho de uma mão, o nosso brasão. Para quem chegar perto saber quem bateu.
-
-O Sirzechs sorriu.
+— Cinza, militar, sem bandeira. Mas um brasão pequeno junto à porta. Do tamanho de uma mão. Quem chegar perto vai saber quem bateu.
 
 **Sirzechs:**
 
-— Eu mando pintar hoje.
+— Mando pintar hoje.
 
 **Rias:**
 
-— Não. Eu pinto.
+— Eu mesma pinto.
 
-Ela pintou naquela tarde mesmo. Com um pincel pequeno, uma lata de tinta vermelha e o Kiba segurando o molde de papel que a Akeno tinha recortado. Levou duas horas. Ficou torto num canto. A Rias olhou, pensou em refazer, e deixou como estava.
+Naquela tarde, Akeno recortou um molde de papel e Kiba o segurou contra a fuselagem. Rias trabalhou com um pincel pequeno e tinta vermelha por duas horas. Quando afastou o molde, encontrou um canto torto.
+
+Ficou olhando para ele, com o pincel suspenso, e decidiu deixar.
 
 **Rias:**
 
@@ -7714,113 +12320,93 @@ Ela pintou naquela tarde mesmo. Com um pincel pequeno, uma lata de tinta vermelh
 
 ### Irmão e irmã
 
-No fim da tarde, quando os outros já estavam na van esperando, a Rias ficou para trás.
-
-O Sirzechs estava sentado na ponta da rampa, com os cotovelos nos joelhos, olhando o sol descer atrás das plantações de chá. Ela sentou do lado dele. A tinta vermelha ainda estava na ponta dos dedos dela, e ela esfregava um dedo no outro sem conseguir tirar.
+Os outros já esperavam na van quando Rias se sentou ao lado do irmão, na ponta da rampa. Sirzechs apoiava os cotovelos nos joelhos, observando o sol baixar sobre as plantações de chá. Ela esfregava os dedos manchados, sem conseguir tirar o vermelho.
 
 **Rias:**
 
-— Por que você está fazendo isso?
+— Por que está fazendo tudo isso? O avião, a pista... Você até adiou a festa.
+
+Ele apanhou uma pedrinha e a girou entre os dedos.
 
 **Sirzechs:**
 
-— Isso o quê?
+— Lembra do dragão que você jurava morar no lago atrás de casa?
 
 **Rias:**
 
-— Tudo. O avião. A pista. A festa adiada. Você não precisava.
-
-O Sirzechs não respondeu logo. Pegou uma pedrinha do asfalto e ficou girando entre os dedos.
+— Irmão...
 
 **Sirzechs:**
 
-— Você lembra quando era pequena e jurou que tinha um dragão morando no lago atrás de casa?
+— Você tinha seis anos. Passou uma semana anotando cada movimento da água. Papai ria, mamãe mandava entrar para jantar. Fui o único que sentou para olhar com você.
 
 **Rias:**
 
-— Irmão.
+— E era uma enguia.
 
 **Sirzechs:**
 
-— Você tinha seis anos. Passou uma semana inteira sentada na beira do lago, com um caderno, anotando quando a água mexia. Ninguém acreditou. O pai riu. A mãe mandou você entrar para jantar. Eu fui o único que sentou do seu lado para olhar.
+— Uma enguia enorme. Você tinha razão sobre haver alguma coisa lá.
+
+Rias riu e encostou a cabeça no ombro dele. Ainda sabia fazer aquele gesto de quando era pequena, quando ninguém estava olhando.
 
 **Rias:**
 
-— E não tinha dragão nenhum.
+— Desta vez é maior.
 
 **Sirzechs:**
 
-— Não tinha. Era uma enguia enorme. Mas você estava certa de que tinha alguma coisa lá. E tinha.
+— Maior que tudo que eu já vi.
 
-A Rias riu, baixinho, e encostou a cabeça no ombro dele, como fazia quando era pequena e ninguém estava olhando.
+Ele jogou a pedra no mato.
+
+**Sirzechs:**
+
+— Por isso não estou aqui só como seu irmão. Há algo desse tamanho sobre uma cidade sob responsabilidade de uma das nossas famílias. Lúcifer precisa saber o que é. Se eu não for com você, alguém vai querer ir sem você. E pode levar os canhões carregados.
+
+Rias ergueu a cabeça.
 
 **Rias:**
 
-— Dessa vez é maior que uma enguia.
+— Já sabem no Submundo?
 
 **Sirzechs:**
 
-— Dessa vez é maior que tudo que eu já vi.
-
-Ele jogou a pedrinha longe, no mato.
-
-**Sirzechs:**
-
-— E é por isso que eu estou aqui. Não é só por você. Se tem uma coisa daquele tamanho parada em cima de uma cidade que é sua, que é de um dos nossos, o Lúcifer tem que saber o que é. Se eu não for ver com você, alguém mais vai querer ir ver sem você. E esse alguém não vai subir com os canhões vazios.
-
-A Rias levantou a cabeça.
+— Ainda não. Mas adiei a festa dos jovens demônios na última hora, sem explicar. Os mais velhos vão perguntar. Nem todos com educação.
 
 **Rias:**
 
-— Alguém do Submundo já sabe?
+— Quanto tempo temos?
 
 **Sirzechs:**
 
-— Ainda não. Mas eu adiei a festa dos jovens demônios na última hora, sem explicar. Os velhos vão perguntar. Uns vão perguntar com educação. Outros, não. Eu não tenho o verão inteiro, Rias.
+— Algumas semanas. Depois preciso dar uma resposta. Prefiro levar o que eu tiver visto a deixar um boato falar por mim.
+
+Rias olhou para o brasão pequeno junto à porta.
 
 **Rias:**
 
-— Quanto tempo?
+— Então não podemos errar.
 
 **Sirzechs:**
 
-— Umas semanas. Depois disso, eu vou ter que dar uma resposta. E eu prefiro que a resposta seja minha, e não um boato.
+— Podemos errar muita coisa. Só não podemos fazê-los acreditar que somos inimigos.
 
-Ela ficou quieta. Olhou para o avião atrás deles, para o brasão pequeno e torto do lado da porta.
-
-**Rias:**
-
-— Então a gente não pode errar.
+Levantou-se, bateu a poeira da calça e lhe ofereceu a mão.
 
 **Sirzechs:**
 
-— A gente pode errar muito. Só não pode errar do jeito que faz eles acharem que somos inimigos.
+— Vamos. Estão esperando. E lave esses dedos antes do jantar, ou a mãe do Issei vai achar que é sangue.
 
-Ele se levantou, limpou a calça e estendeu a mão para ela.
+Na volta, o motorista continuou calado e quase ninguém falou. O sol atravessava o vidro escuro de lado, alaranjando os rostos. Gasper dormia na caixa, no colo de Kiba, abraçado a um manual de rádio encontrado na sala dos sensores. Ninguém tivera coragem de tirá-lo de seus braços.
 
-**Sirzechs:**
-
-— Vai. Eles estão esperando. E lava essa mão antes de jantar, que a mãe do Issei vai achar que é sangue.
-
-Na van, na volta, ninguém falou muito. O motorista de terno continuava mudo. O sol entrava de lado pelo vidro escuro, alaranjado, e batia no rosto de todo mundo.
-
-O Gasper estava dormindo dentro da caixa de papelão, no colo do Kiba, com a tampa aberta. Tinha dormido abraçado num manual de rádio que tinha achado na sala dos sensores e que ninguém teve coragem de tirar dele.
-
-A Koneko estava do lado do Issei, olhando pela janela.
+Koneko olhava pela janela ao lado de Issei.
 
 **Koneko:**
 
-— Senpai.
+— Senpai. Vai sentir medo quando subirmos?
 
-**Issei:**
-
-— Hum?
-
-**Koneko:**
-
-— Quando a gente subir, você vai ficar com medo?
-
-O Issei pensou. Pensou no ronco que ele ainda não tinha ouvido, na altura que ele ainda não conhecia, na coisa enorme e quieta que o Lúcifer via e ele não.
+Ele pensou no motor que ainda não ouvira, na altura, na coisa que Sirzechs conseguia ver e ele não.
 
 **Issei:**
 
@@ -7830,29 +12416,19 @@ O Issei pensou. Pensou no ronco que ele ainda não tinha ouvido, na altura que e
 
 — Eu também.
 
-Ela continuou olhando pela janela. Depois, sem virar a cabeça, encostou o ombro no braço dele. Só um pouco. Do jeito que um gato encosta quando não quer que ninguém perceba.
-
-O Issei não disse nada. Ficou quieto até Kuoh, para não estragar.
+Sem se voltar, ela encostou de leve o ombro no braço dele. Issei permaneceu quieto até Kuoh, com receio de que uma palavra estragasse aquilo.
 
 ### Na ponte
 
-Na Infinity, às duas da tarde, o Shockwave abriu uma tela nova no meio do painel e, pela primeira vez em semanas, chamou alguém que não era o Slayer.
-
-**Shockwave:**
-
-— Capitão Price.
-
-O Price estava no quarto dele, deitado, de chapéu na cara. Ouviu o chamado pelo Data Glove e levantou sem pressa. Chegou na ponte dez minutos depois, com a camisa de flanela aberta por cima do colete, que, longe da cidade, ele não se dava mais ao trabalho de esconder.
+Às duas da tarde do dia seguinte, Shockwave abriu uma imagem no painel da Infinity e chamou Price. O capitão estava deitado no quarto, com o chapéu sobre o rosto. Atendeu ao Data Glove e chegou à ponte dez minutos depois, usando a camisa de flanela aberta sobre o colete que já não precisava esconder longe da cidade.
 
 **Price:**
 
-— Diz.
+— O que temos?
 
-O Shockwave não disse nada. Só aumentou a imagem.
+Shockwave ampliou a imagem das câmeras do casco. Campo verde, pista cinza, hangar curvo. Um pequeno trator puxava o avião para fora.
 
-Era uma foto tirada do alto, de muito alto, pelas câmeras do casco. Um campo verde, plano. Uma pista cinza. Um hangar curvo, de metal. E, na frente do hangar, puxado para fora por um trator pequeno, para tomar sol, o avião.
-
-O Price ficou olhando muito tempo.
+Price ficou diante da tela sem falar.
 
 **Price:**
 
@@ -7860,141 +12436,117 @@ O Price ficou olhando muito tempo.
 
 **Shockwave:**
 
-— Lockheed AC-130. Variante de canhão. Quatro motores turbo-hélice. Armamento do lado esquerdo. Sem marcas nacionais. Sem número de série visível. Um símbolo pequeno, vermelho, do lado da porta de entrada, pintado à mão. Corresponde ao brasão da família da observadora principal.
+— Lockheed AC-130. Quatro motores turbo-hélice, armamento lateral esquerdo. Sem marcas nacionais nem número de série visível. O símbolo vermelho junto à entrada corresponde à família da observadora principal. Pintado à mão.
 
 **Price:**
 
-— Ela pintou o nome dela na porta.
+— Ela pôs o nome na porta.
 
-**Shockwave:**
-
-— É o que parece.
-
-O Arthur tinha entrado atrás do Price. A Sylvie, no ombro dele, esticou o pescoço para ver melhor a tela.
+Arthur entrara atrás dele. Sylvie esticou o pescoço sobre seu ombro.
 
 **Arthur:**
 
 — Você conhece esse avião.
 
-**Price:**
-
-— Conheço.
-
-Ele não disse mais nada por um tempo. Tirou o chapéu. Passou a mão no cabelo curto, grisalho. Pôs o chapéu de volta.
+Price tirou o chapéu, passou a mão pelo cabelo grisalho e tornou a colocá-lo.
 
 **Price:**
 
-— Uma vez, faz muito tempo, numa noite muito ruim, a gente estava no chão. Eu e uns rapazes bons, que eu não vou ver de novo. Tinha uma vila inteira atrás da gente, e a vila inteira queria a gente morto. A gente andava de casa em casa, no escuro, sem saber de onde ia vir o próximo tiro.
+— Conheço. Numa noite ruim, faz muito tempo, estávamos numa vila. Eu e uns bons rapazes que não vou ver outra vez. Passávamos de casa em casa no escuro, sem saber de onde viria o próximo tiro. Parecia que a vila inteira queria nos matar.
 
-Ele parou.
-
-**Price:**
-
-— E lá em cima, dando volta, tinha um desses. A gente não via. Só ouvia. O motor, longe, girando. E toda vez que alguém aparecia numa janela, numa porta, num telhado, alguma coisa lá de cima falava antes da gente. A gente chegou do outro lado da vila vivo. Todos.
-
-O Arthur não disse nada.
-
-*Ele está contente de ver o avião*, disse a Sylvie, baixinho, na cabeça dele. *E triste. As duas coisas.*
+Calou-se. Arthur esperou.
 
 **Price:**
 
-— Para quem está embaixo e do lado certo, não existe som mais bonito que esse motor. Para quem está do outro lado...
+— Havia um desses dando voltas lá em cima. Só ouvíamos o motor. Quando alguém surgia numa porta, numa janela, num telhado, ele respondia antes que precisássemos. Atravessamos a vila vivos. Todos nós.
 
-Ele não terminou.
+*Ele está contente de ver o avião*, Sylvie disse baixinho, na mente de Arthur. *E triste também.*
+
+**Price:**
+
+— Se você está no chão, do lado certo, não existe som melhor que esse motor. Do outro lado...
+
+Não terminou.
 
 **Arthur:**
 
-— E de que lado a gente está?
+— E nós estamos de qual lado?
 
-O Price olhou para a tela. Para o avião cinza, sem bandeira, com o brasão pequeno e torto do lado da porta.
+Price observou o cinza sem bandeira, o pequeno brasão torto.
 
 **Price:**
 
-— Do lado de cima. Que é um lado que esse avião nunca teve que enfrentar.
+— De cima. Um lado que esse avião nunca precisou enfrentar.
 
 ### O Ghost
 
-O Ghost tinha ouvido tudo pelo Data Glove. Ele sempre ouvia. Naquela noite, às onze, ele saiu da casa pequena de dois andares pela porta dos fundos, de máscara, sem avisar ninguém, e foi para o sul.
+Ghost acompanhara a conversa pelo Data Glove. Às onze daquela noite, saiu mascarado pela porta dos fundos da casa pequena, sem avisar ninguém.
 
-Não usou carro. Não usou veículo. O Slayer tinha dito no primeiro dia que ninguém descia de veículo, e o Ghost não tinha esquecido. Foi a pé, correndo, pelo meio do mato, pelo lado das plantações de chá, pelo leito seco de um riacho. Levou duas horas e meia. Chegou na pista particular às uma e trinta e três da manhã e se deitou no meio do mato alto, a cento e vinte metros do hangar, com o binóculo no rosto.
+Seguiu para o sul a pé. Slayer proibira veículos desde o primeiro dia; essa regra ele não esquecera. Correu por duas horas e meia, atravessando mato, plantações de chá e o leito seco de um riacho. À uma e trinta e três, estava deitado no capim, a cento e vinte metros do hangar, com o binóculo diante dos olhos.
 
-O avião estava lá. Do lado de fora, tomando sereno. O hangar estava fechado. Tinha uma luz acesa numa casinha do lado, onde devia morar o vigia. Nenhum cachorro. Nenhuma câmera que ele conseguisse ver.
+O AC-130 passava a noite do lado de fora. Hangar fechado, rampa recolhida. Havia luz na casa do vigia, mas nenhum cachorro ou câmera que Ghost conseguisse identificar.
 
-Ele ficou ali uma hora inteira, sem se mexer, olhando o avião. O nariz arredondado. A bolha embaixo. Os canhões do lado. A rampa fechada. O brasão pequeno.
+Ele observou por uma hora. Nariz, sensores, canhões, brasão. Não mudou de posição.
 
-Às duas e quarenta, a porta da casinha abriu.
+Às duas e quarenta, a porta da casinha se abriu.
 
-Não era o vigia.
+O homem que saiu não era o vigia. Alto, ruivo, de camisa branca, trazia uma xícara. Caminhou até o avião e olhou diretamente para onde Ghost estava.
 
-Era um homem alto, de cabelo vermelho, de camisa branca, com uma xícara na mão. Ele saiu da casinha, andou até o meio do asfalto, parou do lado do avião e olhou para o mato.
+Ghost reteve o ar.
 
-Não para o mato em geral. Para o ponto exato, a cento e vinte metros, onde o Ghost estava deitado.
-
-O Ghost não se mexeu. Não respirou.
-
-O homem levantou a xícara, como quem brinda.
+Sirzechs ergueu a xícara num brinde.
 
 **Sirzechs:**
 
 — Boa noite.
 
-Ele não gritou. Falou no tom de quem fala com alguém do outro lado da mesa. E, mesmo assim, o Ghost ouviu cada palavra, como se ele estivesse do lado.
+Falava sem esforço, como se houvesse uma mesa entre os dois, não cento e vinte metros de escuridão. Ghost ouviu cada palavra.
 
 **Sirzechs:**
 
-— Pode dizer para quem quer que tenha mandado você que o avião está vazio. Sem munição. A minha irmã fez questão. Ela não quer brigar com ninguém. Ela só quer conhecer vocês.
+— Pode avisar quem o mandou que não há munição no avião. Minha irmã fez questão. Ela quer conhecer vocês, não brigar.
 
-Ele tomou um gole.
+Tomou um gole.
 
 **Sirzechs:**
 
-— Eu, por outro lado, ainda não decidi o que eu quero.
+— Eu ainda não decidi o que quero.
 
-E voltou para a casinha. A porta fechou. A luz apagou.
+Voltou para dentro. A porta se fechou e a luz apagou.
 
-O Ghost ficou mais dez minutos deitado no mato, sem se mexer, olhando a porta da casinha. Depois recuou, de costas, de barriga no chão, até sair do alcance da luz da lua, e só então se levantou.
+Ghost esperou dez minutos. Recuou de barriga no chão até deixar a área iluminada pela lua; só então se levantou para a corrida de volta.
 
-Voltou correndo. Duas horas e meia. Chegou na casa pequena de dois andares às cinco e meia da manhã, com o sol nascendo, e encontrou o Price sentado no degrau da porta da frente, de chapéu, com duas xícaras de chá do lado.
-
-O Price não perguntou aonde ele tinha ido. Só estendeu uma das xícaras.
+Chegou às cinco e meia, com o dia clareando. Price o aguardava no degrau da frente, de chapéu, com duas xícaras de chá. Estendeu uma sem perguntar aonde ele fora.
 
 **Price:**
 
 — E então?
 
-O Ghost sentou. Pegou a xícara. Ficou um tempo olhando a rua vazia.
+Ghost sentou-se, segurando a xícara entre as mãos.
 
 **Ghost:**
 
-— O avião está vazio.
+— O avião está vazio. O irmão dela me viu. A cento e vinte metros, capitão. No escuro, de máscara, deitado no mato.
+
+Price bebeu um pouco de chá.
 
 **Price:**
 
-— E?
+— Disse alguma coisa?
 
 **Ghost:**
 
-— E o irmão me viu. A cento e vinte metros. No escuro. De máscara. Deitado.
+— A irmã quer nos conhecer. Ele ainda não decidiu o que quer.
 
-O Price tomou um gole de chá.
+Price soltou um riso pelo nariz.
 
 **Price:**
 
-— E o que ele disse?
+— Pelo menos foi honesto.
 
 **Ghost:**
 
-— Que a irmã quer conhecer a gente. E que ele ainda não decidiu o que quer.
-
-O Price ficou quieto. Depois riu, baixo, pelo nariz.
-
-**Price:**
-
-— Pelo menos ele é honesto.
-
-**Ghost:**
-
-— Eu não confio nele, capitão.
+— Não confio nele.
 
 **Price:**
 
@@ -8002,177 +12554,146 @@ O Price ficou quieto. Depois riu, baixo, pelo nariz.
 
 **Ghost:**
 
-— Eu estou falando sério.
+— Estou falando sério.
 
 **Price:**
 
 — Eu também.
 
-O Data Glove do Ghost vibrou no pulso. Uma mensagem. Uma linha só, sem assinatura, sem hora, do jeito que só uma pessoa na nave escrevia.
+A luva vibrou. Ghost leu a única linha, sem assinatura ou horário, e reconheceu o modo de escrever.
 
 *Da próxima vez, avisa.*
 
-O Ghost olhou para a tela um tempo. Depois para o Price.
-
 **Ghost:**
 
-— Ele sabia.
+— Ele sabia. E deixou.
 
 **Price:**
 
-— Ele sempre sabe, Riley.
+— Ele sempre sabe. Se não impediu, queria saber o que você encontraria.
 
-**Ghost:**
-
-— E não me parou.
-
-O Price terminou o chá, pôs a xícara no degrau e se levantou, estalando as costas.
+Price esvaziou a xícara e se levantou, estalando as costas.
 
 **Price:**
 
-— Se ele não te parou, é porque queria saber o que você ia ver. Vai dormir. Você correu cinco horas no escuro para descobrir que um demônio de camisa branca enxerga bem.
+— Vá dormir. Cinco horas correndo no escuro para descobrir que um demônio de camisa branca enxerga bem.
 
 **Ghost:**
 
-— Não foi só isso que eu descobri.
+— Descobri mais que isso.
 
-**Price:**
-
-— Não?
-
-O Ghost ficou um tempo calado, com a xícara entre as mãos.
+Price esperou. Ghost olhava a rua vazia.
 
 **Ghost:**
 
-— Ele estava sozinho, capitão. Às duas e quarenta da manhã. Na frente de um avião vazio. Tomando chá. Esperando alguém aparecer.
+— Ele estava sozinho, tomando chá na frente de um avião desarmado às duas e quarenta da manhã. Esperando. Ninguém espera assim se não quer muito que alguém apareça.
 
-**Price:**
+O capitão entrou sem responder e deixou a porta aberta.
 
-— E?
-
-**Ghost:**
-
-— E ninguém espera desse jeito se não quiser muito que alguém apareça.
-
-O Price não respondeu. Entrou na casa e deixou a porta aberta atrás dele.
-
-Na cozinha, o Data Glove dele acendeu. O Slayer chamava da ponte. Price atendeu antes de tirar o chapéu.
+Na cozinha, seu Data Glove acendeu. Atendeu antes de tirar o chapéu.
 
 **Slayer:**
 
-— O Ghost voltou inteiro?
+— Ghost voltou inteiro?
 
 **Price:**
 
-— Voltou. Sirzechs o viu e falou com ele. Disse que o avião está sem munição. Disse também que não decidiu o que quer de nós.
+— Voltou. Sirzechs o viu e conversou. Confirmou que não há munição. Disse que ainda não decidiu o que quer de nós.
 
-Houve um intervalo curto. Price conhecia aquele silêncio: o Slayer estava escolhendo as palavras, não abandonando a conversa.
+O silêncio durou pouco. Price conhecia aquela pausa: Slayer procurava as palavras.
 
 **Slayer:**
 
-— Justo. Eu também não decidi o que quero dele. Mas a irmã deixou claro o que quer: uma conversa.
+— Justo. Também não sei o que quero dele. A irmã foi clara: quer conversar.
 
 **Price:**
 
-— E se ele resolver vir antes dela?
+— E se ele vier antes dela?
 
 **Slayer:**
 
-— Você me liga. Não transforma um encontro entre irmãos numa disputa entre comandantes.
+— Me chama. Não transforma uma conversa entre irmãos numa disputa entre comandantes.
 
-Price olhou pela janela. Ghost ainda estava no degrau, com as duas xícaras vazias. Teria que lhe contar a última parte depois que ele dormisse.
+Pela janela, Price ainda via Ghost no degrau, junto das duas xícaras vazias. Contaria essa última parte depois que o tenente dormisse.
 
 <!-- fim do capítulo 23 -->
+
 
 ## Capítulo 24 — A tripulação
 
 ### Quem pilota
 
-A pergunta do Issei ficou dois dias sem resposta.
+A pergunta de Issei ficou dois dias sem resposta.
 
-O Sirzechs tinha conseguido o avião, a pista, o hangar, a tinta, o silêncio do vigia e o combustível para um verão inteiro. Não tinha conseguido piloto. Ele mesmo admitiu, sentado na escada da rampa, com o queixo apoiado na mão, olhando para o painel da cabine pela porta aberta.
+Sirzechs arranjara avião, pista, hangar, tinta, combustível para o verão e o silêncio do vigia. Agora estava sentado na rampa com o queixo na mão, olhando na direção da cabine vazia.
 
 **Sirzechs:**
 
-— Eu podia trazer gente da família. Mas gente da família ia contar para outra gente da família. E daqui a uma semana o Submundo inteiro ia saber que o Lúcifer alugou um avião de guerra para a irmã ir visitar uma nave invisível.
+— Posso trazer pilotos da família. Mas eles vão contar a alguém, que vai contar a outro. Em uma semana, todo o Submundo saberá que aluguei um avião de guerra para minha irmã visitar uma nave invisível.
 
 **Rias:**
 
-— E gente daqui? Humanos?
+— E um humano daqui?
 
 **Sirzechs:**
 
-— Humanos que pilotam isso trabalham para algum exército. E exército nenhum vai deixar um piloto dele levar um avião desses para conversar com uma coisa que nenhum radar enxerga.
+— Quem pilota uma coisa dessas trabalha para forças armadas. Nenhuma vai emprestar um piloto para esse passeio sem começar a fazer perguntas.
 
-Ficaram os dois em silêncio, sentados na rampa, olhando o asfalto.
+Rias ficou ao lado dele, contemplando o asfalto. O ronco de uma motocicleta interrompeu o silêncio.
 
-Foi aí que o Azazel chegou.
-
-Ele chegou de moto. Uma moto preta, grande, barulhenta, que ele estacionou de qualquer jeito do lado do hangar. Tirou o capacete, sacudiu o cabelo e veio andando com as mãos no bolso da jaqueta, olhando para o avião como uma criança olha para uma vitrine.
+Azazel estacionou a moto preta de qualquer jeito junto ao hangar. Tirou o capacete, sacudiu o cabelo e se aproximou com as mãos nos bolsos da jaqueta, sem desviar os olhos do AC-130.
 
 **Azazel:**
 
-— Então é esse.
+— Então é esse. Feio e lindo. Sempre quis ver um de perto.
 
 **Rias:**
 
 — Bom dia, Azazel-sensei.
 
-**Azazel:**
-
-— Lindo. Feio e lindo. Eu sempre quis ver um de perto.
-
 **Sirzechs:**
 
-— Você sabe pilotar isso?
+— Você sabe pilotar?
 
-O Azazel olhou para ele como se ele tivesse perguntado se peixe sabe nadar.
-
-**Azazel:**
-
-— Lúcifer. Eu passei os últimos séculos estudando tudo o que os humanos inventaram. Tudo. Eu tenho uma coleção de manuais de avião que ocupa um andar inteiro de um prédio que você não sabe que existe. Eu já pilotei biplano de madeira. Já pilotei caça. Já pilotei helicóptero de resgate numa tempestade, só para ver como era. Isso aqui...
-
-Ele bateu a mão de leve no metal da rampa.
+Azazel o encarou como se a pergunta fosse uma provocação.
 
 **Azazel:**
 
-— Isso aqui é um ônibus com asa.
+— Lúcifer, passei séculos estudando as invenções humanas. Minha coleção de manuais de aviação ocupa um andar inteiro de um prédio que você nem sabe que existe. Já pilotei biplano de madeira, caça, helicóptero de resgate no meio de tempestade, só para experimentar.
 
-A Rias não acreditou totalmente. Mas também não tinha outra opção.
+Bateu de leve na rampa.
+
+**Azazel:**
+
+— Isto aqui é um ônibus com asas.
+
+Rias olhou para os quatro motores. A comparação não a tranquilizou tanto quanto ele parecia esperar, mas resolvia o problema.
 
 **Rias:**
 
-— Você pilota.
+— Então você pilota.
 
 **Azazel:**
 
-— Eu pilotava de graça. Mas como você está pedindo, eu cobro em chá. Do homem de chapéu. Quando a gente chegar lá.
+— Eu faria de graça. Já que está pedindo, cobro em chá. Do homem de chapéu, quando chegarmos.
 
 **Rias:**
 
-— Isso não é comigo.
+— Não posso prometer por ele.
 
 **Azazel:**
 
-— Então eu cobro dele.
+— Cobro pessoalmente.
 
 ### Os postos
 
-O Azazel fez a lista na mesma tarde, num papel de pão, encostado na asa.
-
-Num avião daqueles, de verdade, iam umas doze ou treze pessoas. Eles eram nove, contando o Sirzechs. Então cada um ia ter que fazer o trabalho de mais de um.
+Naquela tarde, encostado à asa, Azazel distribuiu os postos numa folha de papel de pão. Eram nove além dele, ainda menos que as doze ou treze pessoas de uma tripulação completa. Teriam de acumular funções.
 
 **Azazel:**
 
-— Piloto: eu. Copiloto: alguém que aprenda rápido e não entre em pânico.
+— Piloto, eu. Copiloto, alguém que aprenda depressa e mantenha a cabeça no lugar. Kiba-kun.
 
-Ele olhou para o grupo.
-
-**Azazel:**
-
-— Kiba-kun.
-
-O Kiba piscou.
+Kiba piscou.
 
 **Kiba:**
 
@@ -8180,271 +12701,237 @@ O Kiba piscou.
 
 **Azazel:**
 
-— Você leu tudo sobre esse avião. Você é o mais calmo daqui. E você é rápido. Copiloto não precisa saber pilotar. Precisa saber o que o piloto vai precisar antes de ele pedir.
+— Você leu tudo que encontrou, é calmo e é rápido. Vai aprender os procedimentos comigo. Quero que saiba do que preciso antes de eu pedir.
 
-**Kiba:**
-
-— Eu...
+Kiba ia responder, mas desistiu. Issei percebeu que ele endireitara os ombros.
 
 **Azazel:**
 
-— Você aprende.
+— Engenharia de voo: motores, combustível, parte elétrica. Preciso de alguém que entenda de energia.
 
-O Kiba não discutiu. Mas o Issei viu que ele ficou um pouco mais reto depois disso.
-
-**Azazel:**
-
-— Engenheira de voo. Cuida dos motores, do combustível, da elétrica. Alguém que entenda de energia.
-
-Todo mundo olhou para a Akeno. A Akeno sorriu.
+Todos olharam para Akeno.
 
 **Akeno:**
 
-— Eu adoro energia.
+— Adoro energia.
 
 **Azazel:**
 
-— Eu sei. Sala dos sensores e rádio: o Gasper, porque ele já está morando lá dentro, e a Rias, porque é ela quem fala. Na rampa, cuidando da carga, das portas e de tudo que não estiver preso: alguém forte, que não tenha medo de altura.
+— Sei disso. Gasper fica nos sensores e no rádio, onde já está morando. Rias vai com ele; é quem fará contato. Na rampa, alguém forte para cuidar das portas, da carga e de tudo que ameaçar sair do lugar.
 
 **Koneko:**
 
 — Eu.
 
-Ninguém perguntou se ela tinha medo de altura. Era a Koneko.
+Ninguém perguntou se ela tinha medo de altura.
+
+Azazel apontou os postos laterais.
 
 **Azazel:**
 
-— Nos canhões, mesmo vazios, porque alguém tem que estar lá se alguém olhar: a Xenovia e a Asia. Vocês observam pela janela do lado e avisam o que virem.
+— Xenovia e Asia, junto aos canhões. Continuam vazios, mas, se olharem para dentro, verão os postos ocupados. Observem pelas janelas e avisem o que aparecer.
 
 **Xenovia:**
 
-— Eu posso ficar com o canhão grande?
+— Fico com o grande?
 
 **Azazel:**
 
-— Pode. Ele não atira.
+— Não vai disparar.
 
 **Xenovia:**
 
-— Eu sei. Mas eu quero ficar com ele.
+— Eu sei. Quero mesmo assim.
 
 **Asia:**
 
-— E eu fico com o pequeno?
+— Então fico com o menor?
 
 **Azazel:**
 
-— Você fica do lado da Xenovia e cuida de quem passar mal.
+— Fica perto dela e atende quem passar mal.
 
-A Asia ficou contente. Era o trabalho que ela teria escolhido.
+Asia sorriu. Era a tarefa que escolheria.
 
-O Issei esperou. Ninguém falou o nome dele.
+Issei esperou mais um pouco, até ter certeza de que não ouviria seu nome.
 
 **Issei:**
 
 — E eu?
 
-O Azazel olhou para ele um tempo. Depois sorriu.
-
 **Azazel:**
 
-— Você fica na janela da frente da sala dos sensores. Do lado da Rias. E anota.
+— Na janela da frente da sala dos sensores, perto de Rias. Com o caderno.
 
 **Issei:**
 
-— Anota?
+— Vou anotar?
 
 **Azazel:**
 
-— Tudo. Igual você faz no caderno. Hora, altura, o que a gente vê, o que a gente não vê. Você é o único daqui que já pegou um barulho de panela que o computador não pegou. Se alguma coisa lá em cima fizer barulho de panela, eu quero que alguém anote.
+— Hora, altitude, o que vemos, o que desaparece. Você ouviu aquele barulho de panela que o computador ignorou. Se o céu fizer barulho de panela, quero isso escrito.
 
-O Issei não soube se aquilo era um elogio ou uma piada. Decidiu que era um elogio.
-
-**Azazel:**
-
-— E o Lúcifer...
+Issei decidiu aceitar como elogio. Era mais agradável que tentar descobrir se havia uma piada escondida ali.
 
 **Sirzechs:**
 
-— Eu vou na rampa. Do lado da Koneko-chan.
+— Eu fico na rampa, com Koneko-chan.
 
 **Azazel:**
 
-— Fazendo o quê?
+— Em qual função?
 
-O Sirzechs sorriu.
+Sirzechs sorriu.
 
 **Sirzechs:**
 
-— Sendo o primeiro que eles veem se abrirem a porta.
+— Ser o primeiro que enxergam quando a porta abrir.
 
 ### O treino
 
-Durante uma semana inteira, eles treinaram no chão.
+Passaram uma semana no chão.
 
-O Azazel não deixou ninguém voar antes de saber o que fazer quando o avião estivesse no ar. Fez cada um aprender o próprio posto. Fez cada um aprender o posto do lado. Fez todo mundo aprender o que fazer se alguma coisa desse errado.
+Azazel exigiu que cada um conhecesse o próprio posto, o posto ao lado e os procedimentos para quando algo desse errado. Não haveria decolagem antes disso.
 
-Cinto. Primeiro, o cinto. Os assentos tinham cintos de quatro pontas, que prendiam nos ombros e na cintura e fechavam numa fivela redonda no peito. O Issei levou vinte minutos para conseguir fechar o dele na primeira vez. Na segunda, dez. No fim da semana, fechava de olho fechado.
+Começaram pelos cintos de quatro pontas. As tiras dos ombros e da cintura convergiam numa fivela redonda, e Issei levou vinte minutos para fechá-la na primeira tentativa. Na segunda, dez. Ao fim da semana, conseguia de olhos fechados.
 
-Fone. Depois do cinto, o fone. Dentro do avião, com os quatro motores ligados, ninguém ia ouvir ninguém. Cada posto tinha um fone grande, de concha, com um microfone na frente da boca, ligado num fio que ia até a parede. Para falar com todo mundo, apertava um botão. Para falar com o piloto, apertava outro. Para falar com o mundo lá fora, só a Rias e o Gasper podiam apertar.
+Vieram os fones de concha, ligados à parede por fios. Com os quatro motores funcionando, não adiantaria gritar pelo corredor. Um botão abria o intercom para todos; outro chamava o piloto. Só Rias e Gasper usariam o rádio externo.
 
 **Azazel:**
 
-— Ninguém aperta o botão do rádio de fora. Ninguém. Nem sem querer. Se alguém falar besteira no rádio de fora, quem estiver escutando vai ouvir. E a gente não sabe quem está escutando.
+— Prestem atenção em qual botão apertam. Não sabemos quem estará ouvindo lá fora.
 
 **Issei:**
 
-— E se eu apertar sem querer?
+— E se eu apertar o errado sem querer?
 
 **Azazel:**
 
-— Aí você aprende a não apertar sem querer.
+— É para isso que estamos treinando antes de subir.
 
-Sinais com a mão. Porque o fone podia falhar. Porque alguém podia estar sem fone, na rampa, no vento. O Azazel ensinou uma lista de sinais que ele disse que eram os de verdade, usados em aviões de verdade, e mais uns que ele inventou na hora, e todo mundo teve que aprender os dois tipos, porque ninguém sabia quais eram os inventados.
+Se os fones falhassem, ou alguém estivesse na rampa, precisariam das mãos. Azazel ensinou sinais que dizia serem usados na aviação e outros que inventava no momento. Ninguém sabia distinguir uns dos outros; todos aprenderam a lista inteira.
 
 **Azazel:**
 
-— Polegar para cima: tudo bem. Mão aberta, balançando: espera. Dedo cortando o pescoço: desliga. Mão na cabeça: preciso de ajuda.
+— Polegar para cima, tudo bem. Mão aberta balançando, espera. Dedo no pescoço, desliga. Mão na cabeça, preciso de ajuda.
 
 **Xenovia:**
 
-— E se eu quiser dizer que vi alguma coisa?
+— E para avisar que vi alguma coisa?
 
 **Azazel:**
 
-— Aponta.
+— Aponte.
 
 **Xenovia:**
 
-— Só aponta?
+— Só isso?
 
 **Azazel:**
 
-— Aponta com força.
+— Com bastante convicção.
 
-A Koneko treinou a rampa. Abrir, fechar, prender, soltar. Ela aprendeu a usar a alavanca, o cabo de segurança, a corda que se prendia no cinto para ninguém cair quando a rampa estivesse aberta no ar. Aprendeu em dois dias. No terceiro, estava ensinando o Sirzechs.
+Koneko passou dois dias abrindo, fechando e travando a rampa, praticando com a alavanca e o cabo preso ao cinto. No terceiro dia, ensinava Sirzechs a se prender para não cair quando a porta estivesse aberta no ar.
 
 **Koneko:**
 
-— Não, Lúcifer-sama. O gancho é aqui.
+— Esse gancho, Lúcifer-sama. Aqui.
 
 **Sirzechs:**
 
-— Aqui?
+— Este?
 
-**Koneko:**
+Ela indicou o ponto outra vez. Ele finalmente acertou.
 
-— Aqui.
-
-**Sirzechs:**
-
-— Ah.
-
-O Kiba passava o dia inteiro na cabine. Sentado no banco do copiloto, com o manual aberto no colo, apontando para cada reloginho do painel e repetindo o nome em voz baixa, como quem decora oração. À noite, quando todo mundo voltava para Kuoh, ele ficava. Dormia no hangar, num colchonete, embaixo da asa. Ninguém pediu para ele fazer isso.
+Kiba se instalou no banco do copiloto. Lia o manual com o dedo sobre cada mostrador, repetindo os nomes em voz baixa. Quando os outros voltavam a Kuoh, estendia um colchonete sob a asa. Ninguém lhe pedira para ficar.
 
 **Akeno:**
 
-— Kiba-kun. Você vai ficar doente.
+— Vai adoecer desse jeito, Kiba-kun.
 
 **Kiba:**
 
-— Só mais uma página.
+— Falta só uma página.
 
 **Akeno:**
 
-— Faz três noites que é só mais uma página.
+— Essa página dura três noites?
 
 **Kiba:**
 
-— São muitas páginas.
+— São muitas.
 
-Na quinta noite, o Azazel ficou também.
-
-Ele apareceu no hangar às dez, com duas latas de café gelado e um pacote de bolacha, e sentou no banco do piloto como se fosse a poltrona da casa dele. O Kiba estava no banco do lado, com o manual no colo, a lanterna na boca e o dedo num botão.
+Na quinta noite, Azazel apareceu às dez com duas latas de café gelado e um pacote de bolachas. Encontrou Kiba com a lanterna entre os dentes e o manual aberto. Sentou-se no posto do piloto.
 
 **Azazel:**
 
-— Larga isso.
+— Largue isso um pouco.
 
-O Kiba tirou a lanterna da boca.
+Kiba tirou a lanterna da boca.
 
 **Kiba:**
 
-— Eu ainda não decorei o painel de cima.
+— Ainda não decorei o painel de cima.
 
 **Azazel:**
 
-— Você não precisa decorar. Precisa entender.
+— Quero que entenda. Decorar vem depois. Tome. E feche os olhos.
 
-Ele estendeu uma lata de café. O Kiba pegou, meio sem jeito.
+Kiba pegou o café, hesitou e obedeceu.
 
 **Azazel:**
 
-— Fecha os olhos.
+— Motor três esquentando.
+
+A mão de Kiba procurou um mostrador no painel central, depois uma alavanca.
 
 **Kiba:**
 
-— Para quê?
+— Confiro a temperatura e aviso o piloto. Se continuar subindo, reduzo a potência e peço à engenheira que confira o óleo.
 
 **Azazel:**
 
-— Fecha.
+— Pode abrir.
 
-O Kiba fechou.
+A mão estava no lugar certo.
 
 **Azazel:**
 
-— Motor três está esquentando. O que você faz?
+— Você sabe mais do que acredita.
 
-O Kiba ficou um segundo parado. Depois a mão dele subiu, sozinha, sem abrir os olhos, e parou em cima de um reloginho no painel do meio. Depois foi para uma alavanca do lado.
+Kiba ficou olhando os próprios dedos antes de recolhê-los.
 
 **Kiba:**
 
-— Confiro a temperatura. Aviso o piloto. Se continuar subindo, reduzo a potência dele e peço para a engenheira conferir o óleo.
+— Por que está fazendo isso por nós? Ensinando, pilotando... Não precisava.
+
+Azazel abriu sua lata e bebeu um gole comprido.
 
 **Azazel:**
 
-— Abre.
-
-O Kiba abriu. A mão dele estava exatamente em cima da alavanca certa.
-
-**Azazel:**
-
-— Viu? Você já sabe. Só não acredita que sabe.
-
-O Kiba olhou para a própria mão. Depois para o Azazel.
+— Resposta bonita ou verdadeira?
 
 **Kiba:**
 
-— Por que o senhor está fazendo isso? Ensinando a gente. Pilotando. O senhor não precisa.
-
-O Azazel abriu a lata dele e tomou um gole comprido.
+— Verdadeira.
 
 **Azazel:**
 
-— Você quer a resposta bonita ou a verdadeira?
+— Inveja.
 
-**Kiba:**
-
-— A verdadeira.
+Esperou, mas Kiba não riu.
 
 **Azazel:**
 
-— Eu estou com inveja.
+— Vivo há muito tempo. Vi quase tudo neste mundo e nos que encostam nele. Faz séculos que nada me surpreende assim. Agora há uma coisa no céu que não consigo ver, gente que não consigo entender, até um chá cuja origem me escapa. Fui três vezes conversar com aquele homem. Saí das três sem respostas.
 
-O Kiba esperou.
-
-**Azazel:**
-
-— Eu vivo há muito tempo, Kiba-kun. Já vi quase tudo o que existe nesse mundo e nos outros que encostam nele. Faz séculos que nada me surpreende de verdade. E, de repente, aparece uma coisa no céu que eu não consigo ver, cheia de gente que eu não consigo ler, servindo um chá que eu não consigo descobrir de onde vem. Eu tomei chá com aquele homem três vezes. Três. E saí das três sem saber nada.
-
-Ele pôs a lata no painel, com cuidado, longe dos botões.
+Pousou a lata longe dos botões.
 
 **Azazel:**
 
-— A Rias teve a ideia de bater na porta. Eu não tive. Eu fiquei sentado tomando chá. Então, se ela vai bater, eu quero pelo menos ser quem leva ela até a porta.
+— Rias decidiu bater na porta. Eu fiquei tomando chá. Já que ela vai, quero ao menos levá-la até lá.
 
-O Kiba não disse nada. Abriu a lata dele e tomou um gole. O café estava gelado e doce demais.
+Kiba abriu seu café. Era doce demais e estava gelado.
 
 **Kiba:**
 
@@ -8458,47 +12945,39 @@ O Kiba não disse nada. Abriu a lata dele e tomou um gole. O café estava gelado
 
 — Por tudo.
 
-O Azazel fez um gesto com a mão, como quem espanta mosca.
+Azazel dispensou o agradecimento com um gesto.
 
 **Azazel:**
 
-— Painel de cima. Fecha os olhos. Bomba de combustível dois parou.
+— Painel superior. Feche os olhos. Falha na bomba de combustível dois.
 
-O Kiba fechou os olhos e a mão dele subiu de novo.
+A mão de Kiba subiu novamente.
 
 ### O primeiro voo de treino
 
-No oitavo dia, o Azazel disse que eles iam subir.
+No oitavo dia, com céu limpo e pouco vento, Azazel anunciou a decolagem. Ainda não iriam até a nave. Fariam um circuito sobre o campo e a enseada, apenas para descobrir como se comportavam no ar.
 
-Não até o lugar. Ainda não. Só subir, dar uma volta grande em cima do campo, sobre o mar da enseada, e descer. Para ver como cada um se comportava no ar.
+Ele conferiu cada fivela com a mão antes de assumir a cabine. Kiba leu a lista de procedimentos em voz alta enquanto o piloto acionava os comandos.
 
-O dia estava bonito. Céu limpo, pouco vento. O Azazel fez todo mundo entrar, sentar e fechar o cinto. Conferiu cada fivela com a mão. Depois foi para a cabine, sentou, pôs o fone e começou a apertar botões numa ordem que o Kiba ia lendo em voz alta numa lista.
-
-Os motores pegaram um de cada vez.
-
-Primeiro, um barulho fino, de assobio. Depois, as hélices começando a girar devagar, devagar, e o barulho engrossando, e engrossando, até virar um ronco que entrava pelo chão de metal, pelo assento, pelos ossos. O Issei sentiu os dentes vibrando. A Asia segurou a mão dele de novo. A Xenovia, do lado do canhão grande, estava sorrindo como uma criança.
+Os motores despertaram um de cada vez. O assobio inicial engrossou com o giro das hélices até atravessar o piso e os bancos. Issei sentiu o ronco nos dentes. Asia segurou sua mão; Xenovia sorria junto ao canhão grande.
 
 **Azazel (no fone):**
 
-— Todo mundo me ouvindo?
+— Estão ouvindo?
 
-Polegares para cima por todo o avião.
+Os polegares se ergueram.
 
 **Azazel (no fone):**
 
-— Então segura.
+— Então segurem.
 
-O avião andou. Saiu do hangar, virou na ponta da pista, parou. O ronco subiu mais ainda. E então o avião correu.
+O avião taxiou até a cabeceira, alinhou e parou por um instante. Quando voltou a se mover, Issei foi pressionado contra o encosto. O capim corria pela janelinha, borrado. O fim da pista se aproximava rápido demais.
 
-Correu pela pista inteira, chacoalhando, cada vez mais rápido, e o Issei sentiu o corpo sendo empurrado contra o encosto, e olhou pela janelinha da sala dos sensores e viu o mato passando, borrado, e o fim da pista chegando, e pensou que não ia dar tempo, que não ia dar tempo, que eles iam bater no fim do campo...
+Ele teve certeza de que não daria tempo.
 
-E o chão sumiu.
+Então o chão desapareceu.
 
-O avião subiu. Inclinado. Pesado. Devagar no começo e depois mais rápido. O campo ficou pequeno. O hangar ficou do tamanho de uma caixa de fósforo. A enseada apareceu, azul, brilhando, e depois o mar inteiro, e depois a costa, comprida, com as cidades pequenas, e lá longe, no horizonte, uma mancha que podia ser Kuoh.
-
-Ninguém falou nada no fone. Ninguém conseguia.
-
-Foi a Rias quem falou primeiro.
+O campo encolheu. O hangar virou uma caixinha, a enseada se abriu em azul e a costa apareceu além dela, salpicada de cidades. Ao longe, uma mancha podia ser Kuoh. Durante alguns instantes, ninguém falou.
 
 **Rias (no fone):**
 
@@ -8506,43 +12985,35 @@ Foi a Rias quem falou primeiro.
 
 **Azazel (no fone):**
 
-— Eu disse.
+— Eu avisei.
 
-O Azazel inclinou o avião para a esquerda. Inclinou muito. O mundo, pela janelinha, virou de lado. O mar ficou em cima. O céu ficou embaixo. Ou o contrário. O Issei não sabia mais.
+A asa esquerda desceu. Pela janela de Issei, céu e mar trocaram de posição; ele já não sabia qual estava em cima.
 
 **Azazel (no fone):**
 
-— É assim que ele voa quando está trabalhando. Sempre inclinado para a esquerda, dando volta em cima do alvo, com os canhões apontados para baixo. Vocês precisam se acostumar com isso. Lá em cima, é assim que a gente vai ficar. Dando volta.
+— É a órbita de trabalho dele. Inclinado à esquerda, canhões voltados para baixo. Precisamos nos acostumar. Quando chegarmos lá, vamos circular.
 
-O avião deu uma volta. Duas. Três.
+Uma volta. Duas. Três.
 
-Na quarta, o Issei apertou o botão de chamar ajuda. Não o do rádio de fora. O outro. E pôs a mão na cabeça, como o Azazel tinha ensinado.
+Na quarta, Issei acionou o pedido de ajuda no intercom — o botão certo — e levou a mão à cabeça.
 
 **Asia (no fone):**
 
 — Issei-san!
 
-A Asia soltou o cinto, segurou na alça do teto e veio pelo corredor balançando, com a mão já brilhando, verde, morna. Chegou na sala dos sensores no instante em que o Issei se dobrava para a frente, branco como papel, com a mão na boca.
+Ela soltou o cinto e atravessou o corredor segurando as alças do teto. Sua mão já brilhava quando chegou à sala dos sensores. Issei se dobrara, branco, com a palma sobre a boca.
 
-Ele não vomitou. Foi por pouco. A Asia pôs a mão na testa dele, a luz verde se espalhou, e o enjoo foi embora devagar, como água escorrendo pelo ralo.
+Asia tocou sua testa. A luz verde se espalhou morna, e o enjoo cedeu aos poucos. Ele não chegou a vomitar.
 
-**Issei (fraco):**
+**Issei:**
 
 — Desculpa.
 
 **Asia:**
 
-— Não tem por que pedir desculpa.
+— Não precisa se desculpar.
 
-No fone, alguém fez um barulho abafado. Parecia uma risada segurada.
-
-**Rias (no fone):**
-
-— Xenovia.
-
-**Xenovia (no fone):**
-
-— Eu não ri.
+Um ruído abafado saiu pelos fones.
 
 **Rias (no fone):**
 
@@ -8550,13 +13021,19 @@ No fone, alguém fez um barulho abafado. Parecia uma risada segurada.
 
 **Xenovia (no fone):**
 
-— Eu quase ri. Não é a mesma coisa.
+— Não ri.
 
-O Azazel endireitou o avião. O mundo voltou para o lugar. E, no fone, a voz dele veio mais séria do que antes.
+Rias repetiu o nome dela.
+
+**Xenovia (no fone):**
+
+— Quase ri. É diferente.
+
+O avião nivelou. Azazel perdeu o tom de brincadeira.
 
 **Azazel (no fone):**
 
-— Ninguém ri de quem passa mal no ar. Nunca. Hoje foi ele. Amanhã pode ser qualquer um. Inclusive eu.
+— Não se ri de quem passa mal no ar. Hoje foi ele; amanhã pode ser você. Pode ser eu.
 
 **Xenovia (no fone):**
 
@@ -8566,9 +13043,9 @@ O Azazel endireitou o avião. O mundo voltou para o lugar. E, no fone, a voz del
 
 — Tudo bem. Eu também ia quase rir.
 
-Eles desceram quarenta minutos depois. O pouso foi duro, com um baque que fez todo mundo pular no assento, e o Azazel disse "ops" no fone de um jeito que ninguém gostou. Mas desceram. Inteiros.
+Pousaram quarenta minutos depois. O impacto fez todos saltarem nos assentos, e o “ops” de Azazel pelo intercom não ajudou. Ainda assim, quando a rampa baixou, conseguiram caminhar até o asfalto quente, um pouco tortos, mas inteiros.
 
-Quando a rampa abriu e todo mundo saiu andando torto para o asfalto quente, o Sirzechs foi o último a descer. Parou no fim da rampa, olhou para o céu, para o lado do mar, e ficou um tempo quieto.
+Sirzechs foi o último. Parou no fim da rampa, olhando para o mar.
 
 **Rias:**
 
@@ -8576,205 +13053,173 @@ Quando a rampa abriu e todo mundo saiu andando torto para o asfalto quente, o Si
 
 **Sirzechs:**
 
-— Ela não se mexeu.
+— A nave não se moveu. Passamos a vinte quilômetros, demos quatro voltas. Nada.
 
 **Rias:**
 
-— A nave?
+— É bom ou ruim?
+
+Ele demorou a responder.
 
 **Sirzechs:**
 
-— A gente passou a vinte quilômetros dela. Deu quatro voltas. E ela não se mexeu nem um pouco.
+— É de quem não tem medo de avião.
 
-**Rias:**
-
-— Isso é bom ou ruim?
-
-O Sirzechs pensou.
-
-**Sirzechs:**
-
-— Isso é de quem não tem medo de avião.
-
-Azazel chamou Asia antes que ela descesse para a van. A voz dele tinha perdido o humor do pouso.
+Antes de Asia entrar na van, Azazel a chamou. Não havia humor em sua voz.
 
 **Azazel:**
 
-— Você chegou ao Issei rápido. Obrigado. Na próxima, avisa pelo fone e prende a corda antes de soltar o cinto. Se eu precisar virar de repente, não consigo segurar o avião e você ao mesmo tempo.
+— Obrigado por chegar tão rápido ao Issei. Na próxima, avise pelo fone e prenda o cabo antes de soltar o cinto. Se eu precisar virar de repente, não consigo segurar você também.
 
-Asia olhou para o cabo junto à rampa. Tinha treinado aquilo no chão; no ar, com Issei chamando por ajuda, esquecera.
+Asia olhou para o cabo junto à rampa. Treinara aquele gesto no chão; quando ouvira Issei, esquecera.
 
 **Asia:**
 
-— Eu ouvi ele e fui. Desculpa. Vou fazer direito.
+— Fui sem pensar. Desculpa. Vou fazer direito.
 
 **Issei:**
 
-— Fui eu que chamei.
+— Eu que chamei.
 
 **Azazel:**
 
-— E fez certo. Ninguém aqui vai pedir que você pare de chamar quando estiver mal. A gente só vai preparar quem vem atender.
+— E fez certo. Continue chamando quando precisar. Vamos preparar melhor quem vai ajudar.
 
-Xenovia se aproximou e conferiu, com Asia, qual cabo alcançava a sala dos sensores. Koneko mostrou o gancho que usava na rampa. O treino seguinte começaria por ali.
+Xenovia conferiu com Asia qual cabo alcançava os sensores. Koneko mostrou o gancho que utilizava. O próximo treino começaria por ali.
 
 ### O que dizer
 
-À noite, de volta à casa de seis andares, a Rias sentou na cama com o caderno no colo e abriu na página do "o que dizer".
-
-Continuava em branco. Com as tentativas riscadas.
-
-Ela escreveu de novo.
+Na casa de seis andares, naquela noite, Rias abriu o caderno sobre a cama. A página reservada ao primeiro contato ainda era uma coleção de rasuras.
 
 *Aqui é Rias Gremory. Peço permissão para me aproximar.*
 
-Leu. Riscou o "peço". Escreveu "solicito". Leu de novo. Riscou "solicito". Voltou para "peço".
+Trocou *peço* por *solicito*. Leu de novo e voltou à primeira escolha.
 
-A porta do quarto abriu um pouco. O Issei pôs a cabeça para dentro.
+Issei apareceu na fresta da porta.
 
 **Issei:**
 
-— Buchou. A senhora ainda está acordada.
+— Ainda acordada, Buchou?
 
 **Rias:**
 
-— Estou tentando escrever o que dizer.
+— Tentando descobrir o que dizer.
 
-O Issei entrou, sentou na ponta da cama e olhou para o caderno.
-
-**Issei:**
-
-— "Aqui é Rias Gremory. Peço permissão para me aproximar."
+Ele sentou na ponta da cama e leu a frase.
 
 **Rias:**
 
-— É ruim?
+— Ficou ruim?
 
 **Issei:**
 
-— É educado.
+— Educado.
 
 **Rias:**
 
-— Educado é ruim?
+— Isso é ruim?
 
-O Issei pensou um tempo. Pensou de verdade, do jeito que ele vinha aprendendo a pensar naquele último mês, devagar, sem pressa de achar a resposta engraçada.
-
-**Issei:**
-
-— Eu acho que eles já sabem que a senhora é educada. Eles viram a senhora na sacada no primeiro dia. Viram a senhora tomar chá com o homem de chapéu. Viram tudo. Eu acho que o que eles não sabem é se a senhora vai continuar vindo.
-
-A Rias ficou olhando para ele.
+Issei pensou. No último mês, vinha aprendendo a esperar pela resposta em vez de correr atrás da primeira graça que pudesse fazer.
 
 **Issei:**
 
-— Então talvez a senhora não precise pedir. Talvez a senhora só precise dizer que está ali. E que vai voltar.
+— Eles já sabem que a senhora é educada. Viram a sacada no primeiro dia, o chá com o homem de chapéu... Viram tudo. Talvez ainda não saibam se vai continuar tentando.
 
-A Rias olhou para o caderno. Pegou a caneta. Escreveu embaixo, numa linha nova, sem riscar nada:
+Rias deixou a caneta parar.
+
+**Issei:**
+
+— Talvez baste dizer que está ali. E que vai voltar.
+
+Ela escreveu numa linha nova, sem riscar:
 
 *Aqui é Rias Gremory. Eu estou aqui. Eu vou voltar.*
 
-Não ficou bom. Mas ficou mais perto.
+Ainda não era exatamente o que queria. Estava mais perto.
 
 ### No hangar da Infinity
 
-No convés doze, no hangar grande da Infinity, onde os veículos da Baluarte dormiam em fila embaixo de lonas, alguém tinha posto a imagem do voo de treino numa tela de parede.
-
-Não tinha sido de propósito. O Cooper estava conferindo uma lista de manutenção com o BT e tinha deixado a tela ligada no canal do Shockwave. Quando o avião cinza apareceu, inclinado, dando volta em cima do mar, os dois pararam o que estavam fazendo.
+Durante o voo de treino, no hangar do convés doze, Cooper e BT haviam parado diante de uma tela de parede. Conferiam uma lista de manutenção entre as fileiras de veículos cobertos por lonas; Cooper deixara o canal de Shockwave ligado quando o avião apareceu.
 
 **Cooper:**
 
-— BT. Olha isso.
+— BT, olha. Um gunship daqui.
 
 **BT:**
 
-— Estou olhando, Jack.
+— Estou vendo, Jack. Modelo antigo, motores a hélice, pouca blindagem, armamento lateral fixo. A velocidade estimada é inferior à de qualquer aeronave deste hangar.
 
 **Cooper:**
 
-— É um gunship. Um gunship de verdade. Daqui.
+— Está com inveja.
 
 **BT:**
 
-— Modelo antigo. Motores a hélice. Sem blindagem significativa. Armamento lateral fixo. Velocidade máxima estimada inferior à de qualquer veículo aéreo deste hangar.
+— Não possuo essa capacidade.
 
 **Cooper:**
 
-— Você está com inveja.
+— Porque ele é bonito.
+
+A luz azul de BT piscou. Houve um intervalo antes da resposta.
 
 **BT:**
 
-— Eu não tenho capacidade de sentir inveja, Jack.
+— A silhueta é funcional e reconhecível. Segundo alguns critérios humanos, a palavra é aplicável.
+
+Cooper riu alto. Ao fundo, Optimus interrompeu o trabalho numa junta do braço, ainda segurando uma ferramenta comprida.
+
+**Optimus:**
+
+— O que estão fazendo, Jack?
 
 **Cooper:**
 
-— Você está com inveja porque ele é bonito.
+— Aprendendo a voar para chegar aqui, senhor.
 
-O BT ficou um segundo em silêncio. A luz azul do olho dele piscou devagar.
+Optimus guardou a ferramenta e se aproximou. Cada passo fazia o piso vibrar um pouco. Parou atrás dos dois quando o avião iniciava a quarta volta.
+
+**Optimus:**
+
+— Sabem que estamos vendo?
+
+**Cooper:**
+
+— Shockwave acha que o irmão da menina sabe. Os outros, não.
+
+Optimus acompanhou o pequeno avião inclinado sobre o mar.
+
+**Optimus:**
+
+— Então voam na direção de algo que não enxergam. Nem sabem se alguém os observa. Acreditam que há alguém e continuam.
+
+**Cooper:**
+
+— Isso.
+
+**Optimus:**
+
+— Na minha guerra, chamávamos isso de coragem.
 
 **BT:**
 
-— O avião tem uma silhueta funcional e reconhecível. Admito que a palavra "bonito" é aplicável segundo alguns critérios humanos.
-
-O Cooper riu alto. Do fundo do hangar, onde o Optimus estava de pé conferindo uma junta do braço com uma ferramenta comprida, veio a voz grave de sempre.
+— Em minha programação, seria risco operacional elevado.
 
 **Optimus:**
 
-— O que eles estão fazendo, Jack?
+— Os dois costumam andar juntos, BT.
 
-**Cooper:**
-
-— Aprendendo a voar, senhor. Para vir até aqui.
-
-O Optimus parou. Pôs a ferramenta no suporte. Veio andando até a tela, devagar, cada passo fazendo o chão de metal vibrar um pouco, e parou atrás dos dois, olhando de cima.
-
-Na tela, o avião dava a quarta volta. Inclinado. Pesado. Teimoso.
-
-**Optimus:**
-
-— Eles sabem que a gente pode ver?
-
-**Cooper:**
-
-— O Shockwave acha que o irmão da menina sabe. Os outros, não.
-
-**Optimus:**
-
-— Então eles estão voando para uma coisa que não veem, sem saber se alguém está olhando, só porque acham que tem alguém lá.
-
-**Cooper:**
-
-— É.
-
-O Optimus ficou um bom tempo quieto.
-
-**Optimus:**
-
-— Na minha guerra, quando alguém fazia isso, a gente chamava de coragem.
-
-**BT:**
-
-— Na minha programação, chamaria de risco operacional elevado.
-
-**Optimus:**
-
-— As duas coisas costumam andar juntas, BT.
-
-O avião endireitou na tela e começou a descer. O Cooper desligou o canal, mas ficou olhando a tela preta mais um tempo.
+O avião nivelou e começou a descer. Cooper desligou o canal, mas demorou a tirar os olhos da tela preta.
 
 ### Da janela do convés quatro
 
-Da janela do convés quatro, o Ghost e o Price tinham visto o voo inteiro.
+Price e Ghost também tinham acompanhado o treino. Shockwave ampliara a imagem no vidro do convés quatro: o avião roncando em suas órbitas, pequeno e pesado, a vinte quilômetros do casco.
 
-O Shockwave tinha posto a imagem no vidro, ampliada, com o avião cinza dando as quatro voltas inclinadas a vinte quilômetros do casco. Pequeno, pesado, roncando. Lento como um besouro.
-
-O Price estava de braços cruzados. O Ghost estava de máscara, encostado na parede, do lado da planta do Windsom.
+Price estava de braços cruzados. Ghost se encostara à parede junto da planta de Windsom, com a máscara cobrindo o rosto.
 
 **Price:**
 
 — E então?
-
-O Ghost ficou um tempo calado.
 
 **Ghost:**
 
@@ -8782,11 +13227,11 @@ O Ghost ficou um tempo calado.
 
 **Price:**
 
-— Voam.
+— Mas voam.
 
 **Ghost:**
 
-— O piloto inclina demais. O pouso foi uma pancada. A menina loira saiu do posto sem prender a corda. Alguém passou mal na quarta volta.
+— Inclinação demais, pouso duro. A loira saiu do posto sem o cabo. Alguém passou mal na quarta volta.
 
 **Price:**
 
@@ -8794,113 +13239,108 @@ O Ghost ficou um tempo calado.
 
 **Ghost:**
 
-— O garoto.
+— Ele.
 
-Eles ficaram olhando o avião descer, lá longe, na pista do campo verde, levantando poeira.
+O avião tocou a pista distante, levantando poeira. Ghost continuou a observá-lo.
 
 **Ghost:**
 
-— Mas na terceira volta o piloto já estava inclinando menos. E na quarta, quando o garoto passou mal, a loira de cabelo comprido chegou nele em onze segundos. Pelo corredor. Com o avião de lado.
+— Na terceira volta o piloto já inclinava menos. E a menina de cabelo comprido chegou ao garoto em onze segundos. Com o corredor de lado.
 
 **Price:**
 
-— Você contou.
+— Contou?
 
 **Ghost:**
 
-— Eu sempre conto.
+— Sempre conto.
 
-O Price riu pelo nariz.
+Price riu pelo nariz.
 
 **Price:**
 
-— E qual é o veredito, tenente?
+— Então qual é o veredito, tenente?
 
-O Ghost descruzou os braços. Olhou para o Price, depois para a imagem, depois para o fundo do convés, onde a porta para a ponte estava fechada.
+Ghost afastou-se da parede. Olhou a imagem, depois a porta fechada da ponte, no fundo do convés.
 
 **Ghost:**
 
-— Voam mal. Mas melhoram rápido.
+— Voam mal. Melhoram rápido.
 
 <!-- fim do capítulo 24 -->
+
 
 ## Capítulo 25 — Primeiro voo
 
 ### A manhã
 
-Três semanas depois do último dia de aula, numa terça-feira de céu limpo, a Rias acordou às quatro da manhã sem despertador.
+Na terça-feira, três semanas depois do último dia de aula, Rias se levantou às quatro. Não precisou de despertador. Passara a noite olhando o teto e ouvindo a casa: ar-condicionado, geladeira, o ronco baixo de Issei no quarto ao lado. De vez em quando, Asia dizia uma palavra em italiano durante o sono.
 
-Não tinha dormido. Tinha ficado deitada, de olho aberto, olhando o teto do quarto novo, ouvindo a casa de seis andares respirar. O ar-condicionado. A geladeira lá embaixo. O Issei roncando, baixinho, no quarto do lado. A Asia falando dormindo, em italiano, uma palavra só, de vez em quando.
+Tomou banho e vestiu a roupa separada na véspera. Pela primeira vez naquele verão, deixou o uniforme guardado. Usou calça escura de tecido grosso, mangas compridas e a jaqueta verde-oliva que Azazel trouxera para cada um, todas iguais, sem nome ou marca. Ele dissera que era roupa de tripulação. Diante do espelho do corredor, Rias se achou parecida com alguém saindo para trabalhar.
 
-Às quatro, ela levantou, tomou banho, pôs a roupa que tinha separado na véspera e desceu.
-
-Não era o uniforme. Pela primeira vez no verão, não era o uniforme. Era uma calça escura, de tecido grosso, uma blusa de manga comprida e uma jaqueta verde-oliva, com bolsos, que o Azazel tinha trazido numa sacola para cada um, todas do mesmo modelo, sem nome e sem marca. Ele tinha dito que era o que tripulação de avião usava. A Rias não sabia se era verdade. Mas, olhando no espelho do corredor, pela primeira vez ela pareceu a si mesma alguém que estava indo trabalhar.
-
-Na cozinha, a mãe do Issei já estava acordada. De roupão. Fazendo bolinho de arroz.
+Na cozinha, a mãe de Issei já preparava bolinhos de arroz, de roupão.
 
 **Mãe do Issei:**
 
-— Eu sabia que vocês iam sair cedo.
+— Sabia que iam sair cedo.
 
 **Rias:**
 
-— Como a senhora sabia?
+— Como?
 
 **Mãe do Issei:**
 
-— Vocês passaram a semana inteira falando baixo na escada. Quando criança fala baixo na escada, é porque vai fazer alguma coisa cedo.
+— Passaram a semana cochichando na escada. Criança que faz isso está planejando alguma coisa de manhã.
 
-A Rias não soube o que responder. A mãe do Issei não sabia de nada. Não sabia de demônio, não sabia de avião, não sabia de nave. Achava que a Rias e os amigos tinham entrado num clube de aeromodelismo nas férias, porque foi o que o Issei disse quando ela perguntou por que eles voltavam todo dia com cheiro de óleo.
+Rias não encontrou resposta. A mulher desconhecia os demônios, o avião e a nave. Acreditava na explicação de Issei: tinham entrado num clube de aeromodelismo, por isso voltavam com cheiro de óleo.
 
-Ela embrulhou os bolinhos num pano, dez, um para cada um e um sobrando, e pôs na mão da Rias.
+Ela embrulhou dez bolinhos num pano e entregou o pacote a Rias.
 
 **Mãe do Issei:**
 
-— Para o lanche. Aeromodelismo dá fome.
+— Levem para o lanche. Aeromodelismo dá fome.
 
 **Rias:**
 
-— Obrigada, senhora.
+— Obrigada.
 
 **Mãe do Issei:**
 
-— E cuida dele.
+— E cuide dele.
 
-Ela não disse de quem. Não precisava.
+Não precisou dizer o nome.
 
 ### A sala do rádio
 
-A Sona estava na sala do rádio do prédio velho às cinco. Sozinha. Com um fone na cabeça, um microfone na frente da boca, três telas ligadas e uma garrafa térmica de chá do lado.
-
-Ela tinha montado aquilo na véspera, com o Gasper. Um rádio que falava com o avião. Uma linha direta, numa frequência que eles tinham escolhido juntos, longe de tudo o que a lista dizia que os militares usavam. Para o caso de alguma coisa dar errado. Para o caso de alguém precisar de alguém no chão.
+Sona estava sozinha no prédio velho às cinco. Três telas iluminavam sua mesa; uma garrafa térmica aguardava junto ao microfone. Na véspera, ela e Gasper haviam preparado uma linha direta com o avião, numa frequência distante das faixas militares da lista. Se alguma coisa desse errado, haveria alguém no chão para ouvir.
 
 **Sona (no rádio):**
 
-— Torre Kuoh para Gremory. Me ouve?
+— Torre Kuoh para Gremory. Está me ouvindo?
 
-Demorou um pouco. Depois, a voz da Rias, com o chiado do campo no fundo.
+A resposta veio depois de um intervalo, com a estática do campo ao fundo.
 
 **Rias (no rádio):**
 
-— Gremory para Torre Kuoh. Te ouço. Que nome é esse?
+— Gremory para Torre Kuoh. Estou. De onde saiu esse nome?
 
 **Sona (no rádio):**
 
-— O Azazel disse que tinha que ter nome. Eu escolhi o menos ridículo.
+— Azazel exigiu um. Escolhi o menos ridículo.
 
 **Rias (no rádio):**
 
-— Qual era o mais ridículo?
+— Quais eram os outros?
 
 **Sona (no rádio):**
 
-— O Issei sugeriu "Dragão Vermelho Um". O Azazel sugeriu "Corvo Caído". A Xenovia sugeriu "Durandal Voadora". Eu fingi que não ouvi nenhum dos três.
+— “Dragão Vermelho Um”, sugestão de Issei. “Corvo Caído”, de Azazel. Xenovia queria “Durandal Voadora”. Ignorei os três.
 
-Do outro lado, a Rias ficou em silêncio. Depois veio um barulho abafado que podia ser uma tosse. Ou uma risada.
+Rias produziu um som que podia ser uma tosse.
 
 **Rias (no rádio):**
 
-— "Durandal Voadora" não é tão ruim.
+— O último nem é tão ruim.
 
 **Sona (no rádio):**
 
@@ -8910,25 +13350,23 @@ Do outro lado, a Rias ficou em silêncio. Depois veio um barulho abafado que pod
 
 — Gremory está ótimo.
 
-A Sona tirou o fone de uma orelha, serviu chá da garrafa térmica e ficou olhando pela janela, para o mar. O sol ainda não tinha nascido direito. O céu estava cinza-azulado, com uma faixa laranja fina em cima da água.
+Sona afastou um lado do fone e serviu chá. Além da janela, uma faixa laranja se formava sobre o mar, sob o céu cinza-azulado. Também não dormira. Passara a noite conferindo frequências já conferidas; preferia a lista à perspectiva de ficar em casa imaginando o avião.
 
-Ela não tinha dormido também. Tinha passado a noite na sala do rádio, sozinha, conferindo as frequências uma por uma, com a lista na parede. Não porque precisasse. Porque, se ficasse em casa, ia ficar olhando para o teto pensando no avião, e preferia olhar para a lista.
-
-Às seis e dez, a voz do Azazel entrou no rádio dela, misturada com o ronco dos motores.
+Às seis e dez, o ronco dos motores acompanhou a voz de Azazel.
 
 **Azazel (no rádio):**
 
-— Torre Kuoh, Gremory. Motores ligados. Taxiando. Decolagem em dois minutos.
+— Torre Kuoh, Gremory. Motores ligados, taxiando. Decolamos em dois minutos.
 
 **Sona (no rádio):**
 
-— Gremory, Torre Kuoh. Entendido.
+— Entendido, Gremory.
 
-Ela não sabia se aquilo era o jeito certo de responder. Tinha lido num fórum. Pareceu certo.
+Esperou ter usado a resposta correta. Aprendera num fórum.
 
 **Azazel (no rádio):**
 
-— Você fala como controladora de verdade, Sitri-san.
+— Parece uma controladora de verdade, Sitri-san.
 
 **Sona (no rádio):**
 
@@ -8940,43 +13378,33 @@ Ela não sabia se aquilo era o jeito certo de responder. Tinha lido num fórum. 
 
 ### Decolagem
 
-O avião subiu às seis e doze.
+Subiram às seis e doze.
 
-Dessa vez o Issei não fechou os olhos. Ficou olhando pela janelinha da sala dos sensores enquanto a pista corria embaixo, e o fim do campo chegava, e o chão sumia, e a enseada aparecia, e depois o mar. O estômago dele deu uma volta. Ele respirou fundo, contou até dez, do jeito que a Asia tinha ensinado, e a volta passou.
+Issei manteve os olhos abertos enquanto a pista passava pela janela e o campo cedia lugar à enseada. Sentiu o estômago virar, respirou fundo e contou até dez, como Asia ensinara. A sensação passou.
 
-Do lado dele, a Rias estava sentada na frente do painel de rádio, de fone, com o caderno aberto no colo. O Gasper estava na cadeira do lado, com as duas mãos em cima de dois teclados ao mesmo tempo, mexendo em botões sem olhar para eles.
+Rias estava diante do rádio, de fones, caderno no colo. Gasper trabalhava ao lado dela, as mãos divididas entre dois teclados, encontrando os comandos sem olhar.
 
 **Gasper (no fone):**
 
-— Todas as frequências da lista estão abertas, Buchou. O computador está escutando. Se alguém falar em qualquer uma delas, ele grava e me avisa.
+— A varredura da lista está ativa, Buchou. Se encontrar uma transmissão, o computador grava e me avisa.
 
 **Rias (no fone):**
 
-— E a gente?
+— E nós ouvimos o que ele separar.
 
-**Gasper (no fone):**
-
-— A gente escuta o que ele mandar.
+Gasper confirmou. Da cabine, Azazel anunciou a subida para três mil metros e os vinte minutos estimados até o ponto.
 
 **Azazel (no fone):**
 
-— Vinte minutos até o ponto. Subindo para três mil metros. Todo mundo bem?
+— Todos bem?
 
-Polegares para cima. O Issei mostrou o dele para a janelinha da cabine, mesmo sabendo que ninguém lá via.
+Issei ergueu o polegar na direção da cabine, embora soubesse que ninguém ali podia vê-lo.
 
-Na rampa, a Koneko e o Sirzechs estavam sentados no banco de lona preso na parede, lado a lado, com os cintos de segurança presos no cabo do teto. A rampa estava fechada. O Sirzechs estava de olhos fechados, com as mãos cruzadas no colo, como quem cochila num trem.
-
-**Koneko:**
-
-— Lúcifer-sama.
-
-**Sirzechs:**
-
-— Hum.
+Na traseira, Koneko e Sirzechs dividiam um banco de lona. Estavam presos ao cabo do teto, diante da rampa fechada. Sirzechs mantinha os olhos fechados e as mãos no colo, tranquilo como um passageiro de trem.
 
 **Koneko:**
 
-— O senhor está dormindo?
+— Está dormindo, Lúcifer-sama?
 
 **Sirzechs:**
 
@@ -8984,135 +13412,101 @@ Na rampa, a Koneko e o Sirzechs estavam sentados no banco de lona preso na pared
 
 **Koneko:**
 
-— De olho fechado?
+— De olhos fechados?
 
 **Sirzechs:**
 
-— É mais fácil.
+— Assim é mais fácil.
 
 ### O ponto
 
-Às seis e trinta e quatro, o Azazel disse no fone que eles tinham chegado.
+Às seis e trinta e quatro, Azazel anunciou a chegada às coordenadas de Rias e iniciou uma curva suave à esquerda. O mar azul-escuro, manchado de espuma, inclinou-se na janela. Ao longe, era possível reconhecer a escola de Kuoh e o telhado do prédio velho.
 
-**Azazel (no fone):**
-
-— Estamos em cima do lugar que a Rias marcou. Três mil metros. Mar embaixo. Céu em volta. Começando a volta para a esquerda. Inclinação leve.
-
-O avião inclinou. O mundo, pela janelinha, virou um pouco de lado. Lá embaixo, o mar estava azul-escuro, com umas manchas de espuma branca. Lá longe, a costa, e Kuoh, pequena, com a escola e o prédio velho que dava para reconhecer pelo telhado. Em volta, nada. Céu.
+No céu ao redor, nada.
 
 **Rias (no fone):**
 
-— Gasper.
+— Gasper?
 
 **Gasper (no fone):**
 
-— Nada, Buchou. Nenhuma voz. Nenhum sinal. O de sempre. O chiado.
+— Só a estática de sempre, Buchou.
 
 **Rias (no fone):**
 
-— Câmera?
+— Tente a câmera.
 
-O Gasper mexeu num botão. Uma das telas pequenas acendeu, verde, com a imagem da câmera que ficava na bolha debaixo do nariz. Mostrava o mar. Depois, quando ele girou, mostrava o céu. Céu verde, porque a câmera via tudo verde, com uns pontinhos brancos, que eram as nuvens. E mais nada.
+Uma tela acendeu em verde. Gasper girou o sensor sob o nariz, passando do mar para o céu. Surgiram nuvens claras na imagem. Mais nada.
 
 **Gasper (no fone):**
 
-— A câmera não vê nada.
+— A câmera não encontra. No radar, só nossas referências, o mar e um barco de pesca a doze quilômetros.
+
+Rias olhou pela janela para o lugar onde tinha certeza de que havia alguma coisa.
 
 **Rias (no fone):**
 
-— Radar?
+— Irmão. Ela está aí?
 
-**Gasper (no fone):**
-
-— O radar vê a gente, o mar e um barco de pesca a doze quilômetros. Só.
-
-A Rias olhou pela janelinha. Para o céu. Para o lado de onde ela tinha certeza de que a nave estava.
-
-Nada.
-
-**Rias (no fone):**
-
-— Irmão.
-
-Na rampa, o Sirzechs abriu os olhos.
+Sirzechs abriu os olhos, soltou o cinto do assento e se aproximou da janela redonda da porta lateral, a que trazia o brasão. Demorou a responder.
 
 **Sirzechs (no fone):**
 
-— Estou aqui.
+— Está. À direita, por fora da nossa volta.
 
 **Rias (no fone):**
 
-— Ela está aí?
-
-O Sirzechs não respondeu logo. Soltou o cinto, levantou, foi até a janelinha redonda que ficava na porta lateral, a do brasão, e olhou para fora.
-
-Ficou olhando um bom tempo.
+— Perto?
 
 **Sirzechs (no fone):**
 
-— Está.
+— Consigo ver as janelas.
 
-**Rias (no fone):**
-
-— Onde?
-
-**Sirzechs (no fone):**
-
-— À nossa direita. Do lado de fora da volta. Bem perto.
-
-**Rias (no fone):**
-
-— Perto quanto?
-
-**Sirzechs (no fone):**
-
-— O suficiente para eu ver as janelas.
-
-O fone inteiro ficou em silêncio.
+O intercom ficou em silêncio.
 
 **Azazel (no fone):**
 
-— Lúcifer. Eu estou pilotando um avião de quarenta toneladas e você está me dizendo que tem uma coisa do lado da minha asa que eu não vejo.
+— Estou pilotando quarenta toneladas e você acaba de me dizer que há uma coisa ao lado da asa que eu não enxergo.
 
 **Sirzechs (no fone):**
 
-— Você está longe dela. Não se preocupa. Ela é grande, mas a gente está do lado de fora. Se continuar nessa volta, não encosta.
+— Ainda estamos longe dela. É grande, mas estamos por fora. Mantenha esta curva e não encostamos.
 
 **Azazel (no fone):**
 
-— "Se continuar nessa volta."
+— “Mantenha esta curva.”
 
 **Sirzechs (no fone):**
 
-— Continua nessa volta, Azazel.
+— Isso, Azazel.
 
 **Azazel (no fone):**
 
-— Eu vou continuar nessa volta até o fim da minha vida.
+— Vou manter até o fim da minha vida.
 
 ### O que o Sirzechs vê
 
-O Issei tinha anotado tudo até ali. Hora, altura, inclinação, o que o Gasper tinha dito, o que o Sirzechs tinha dito. Mas parou na palavra "janelas". Ficou com a caneta no ar.
+Issei registrara tudo até a palavra *janelas*. Então a caneta parou.
 
 **Issei (no fone):**
 
-— Lúcifer-sama. Como é?
+— Como ela é, Lúcifer-sama?
 
 **Rias (no fone):**
 
-— Issei.
+— Issei...
 
 **Issei (no fone):**
 
 — Desculpa. Mas como é?
 
-O Sirzechs estava com a testa quase encostada no vidro da janelinha. Demorou para responder. Quando respondeu, falou devagar, escolhendo cada palavra, como quem descreve um sonho que já está esquecendo.
+Sirzechs quase encostou a testa no vidro. Falou devagar.
 
 **Sirzechs (no fone):**
 
-— Escura. Comprida. Muito comprida. Não dá para ver o fim dela daqui. Lisa, mas não lisa como vidro. Lisa como pedra de rio. Com linhas. Com janelas pequenas, muitas, em fila, algumas acesas. E lá na frente, no alto, uma janela maior que todas as outras.
+— Escura. Comprida demais para eu ver o fim daqui. Lisa como pedra de rio, com linhas sobre o casco. Há fileiras de janelas pequenas; algumas estão acesas. Mais à frente, no alto, uma bem maior.
 
-Ele parou.
+Interrompeu a descrição.
 
 **Sirzechs (no fone):**
 
@@ -9124,63 +13518,53 @@ Ele parou.
 
 **Sirzechs (no fone):**
 
-— Não sei. Está longe. É só uma silhueta. De pé. Parada.
+— Não consigo distinguir. Só uma silhueta em pé.
 
-A Rias apertou o caderno no colo.
+Rias apertou o caderno contra as pernas.
 
 **Rias (no fone):**
 
-— Olhando para a gente?
+— Olha para nós?
 
 **Sirzechs (no fone):**
 
-— Olhando para a cidade.
+— Para a cidade.
 
-A Rias ficou quieta um tempo. Depois, muito baixo:
+Ela abaixou os olhos.
 
 **Rias (no fone):**
 
-— Claro que está.
+— Claro.
 
 ### A rampa
 
-Na terceira volta, a Koneko pediu para abrir a rampa.
+Na terceira volta, Koneko pediu para abrir um pouco a rampa.
 
-Não muito. Só um pouco. Só para sentir o ar.
+Azazel recusou de início: era perigoso e não via utilidade. Ela insistiu. Talvez não pudesse enxergar a nave, mas Jin-Woo tinha um cheiro; a nave também podia ter.
 
-O Azazel não queria. Disse que era perigoso, que não precisava, que não ia adiantar nada. A Koneko disse que ia adiantar. Que ela não via, mas que talvez sentisse. Que o rapaz das sombras tinha cheiro, e que talvez a nave também tivesse.
+Rias autorizou. Koneko prendeu o cabo ao cinto, conferiu duas vezes e acionou a alavanca. A rampa desceu com um zumbido até a metade. O vento gelado tomou a traseira, obrigando Sirzechs a segurar uma alça do teto.
 
-A Rias deixou.
+Koneko avançou de quatro, devagar, o cabo esticado atrás dela. Perto da beira, o vento lhe fez os olhos lacrimejarem. O mar estava três mil metros abaixo.
 
-A Koneko prendeu o cabo de segurança no cinto, conferiu duas vezes, puxou a alavanca. A rampa desceu devagar, com um zumbido de motor, até ficar meio aberta, como uma boca bocejando. O vento entrou de uma vez, gelado, barulhento, enchendo a traseira do avião. O Sirzechs segurou na alça do teto. A Koneko foi até a beira, de quatro, devagar, com o cabo esticado atrás dela, e pôs o rosto para fora.
+Fechou os olhos e respirou.
 
-O mar estava três mil metros lá embaixo. O vento batia no rosto dela tão forte que os olhos encheram d'água.
+Sal, água, frio. Esperou, procurando algo além daquilo. Por um longo momento, não encontrou.
 
-Ela fechou os olhos. Respirou.
-
-Primeiro, só o cheiro do mar. Sal. Água. Frio.
-
-Depois, mais nada. Muito tempo de mais nada.
-
-E então, muito fraco, no fundo, por baixo do sal, quase sumindo no vento, um cheiro que ela conhecia.
-
-Não era o do rapaz das sombras. Era outro. Era o cheiro do porão da casa pequena de dois andares. O cheiro que o Issei tinha descrito e ela tinha sentido uma vez, de longe, passando na rua: metal limpo, óleo bom, e uma coisa que ela não sabia o nome. Uma coisa de máquina que funcionava fazia muito tempo e nunca tinha parado.
-
-A Koneko abriu os olhos.
+Depois veio um traço quase perdido no vento. Não era o cheiro de Jin-Woo. Era o do porão da casa pequena: metal limpo, óleo bom e algo que ela não sabia nomear, uma máquina em funcionamento havia muito tempo. Issei o descrevera; ela própria o sentira de longe, ao passar pela rua.
 
 **Koneko (no fone):**
 
-— Está aqui.
+— Está aqui. O cheiro do porão.
 
 **Rias (no fone):**
 
-— Você sente?
+— Você sentiu?
 
 **Koneko (no fone):**
 
-— O mesmo cheiro da casa. Do porão. Está aqui.
+— O mesmo.
 
-Ninguém disse nada. A Koneko ficou mais um minuto na beira da rampa, de olho aberto agora, olhando para o lugar onde não tinha nada. Depois recuou, devagar, e puxou a alavanca. A rampa subiu. O vento parou. O silêncio que ficou parecia mais alto que o barulho.
+Ficou mais um minuto olhando o espaço vazio. Recuou e fechou a rampa. Depois do vento, até o ronco constante dos motores parecia abafado.
 
 ### Na ponte
 
@@ -9188,113 +13572,101 @@ Ninguém disse nada. A Koneko ficou mais um minuto na beira da rampa, de olho ab
 
 — Terceira volta completa.
 
-Na ponte da Infinity, a imagem do avião estava no meio do vidro, grande, nítida, com uma linha vermelha em volta marcando a trajetória. O avião dava a volta pelo lado de fora da proa, a uma distância que o Shockwave mostrava num número pequeno, no canto: 3,1 quilômetros.
+A imagem do avião ocupava o vidro da ponte. Uma linha vermelha desenhava sua órbita por fora da proa; no ponto mais próximo, o número indicava 3,1 quilômetros.
 
-O Arthur estava do lado do painel, com a Sylvie no ombro. Tinha chegado no começo da primeira volta e não tinha saído mais.
-
-**Arthur:**
-
-— Ele não vai bater no casco?
-
-**Shockwave:**
-
-— Eu já calculei. Não.
+Arthur chegara durante a primeira volta e permanecia junto ao painel, com Sylvie no ombro.
 
 **Arthur:**
 
-— E se o piloto errar?
+— Não vai atingir o casco?
 
 **Shockwave:**
 
-— O piloto não vai errar. O piloto está inclinando menos a cada volta, para ficar mais longe. Ele não sabe que a gente está aqui. Mas sabe que tem alguma coisa. Está voando com medo da asa direita.
-
-*Ele está certo de ter medo*, disse a Sylvie.
-
-O Price estava sentado no degrau de sempre. Não estava comendo nada dessa vez.
-
-**Price:**
-
-— A rampa abriu.
-
-**Shockwave:**
-
-— Na terceira volta, por noventa e dois segundos. A menor do grupo, a de cabelo branco, foi até a beira. Presa por cabo. Ficou de rosto para fora.
-
-**Price:**
-
-— Fazendo o quê?
-
-**Shockwave:**
-
-— Cheirando.
-
-O Price olhou para o Shockwave.
-
-**Price:**
-
-— Cheirando.
-
-**Shockwave:**
-
-— É a menina que reconheceu o Sung Jin-Woo pelo cheiro no corredor da escola. É a hipótese mais provável.
-
-O Price ficou quieto. Depois balançou a cabeça devagar, com um meio sorriso.
-
-**Price:**
-
-— Eles estão usando tudo o que têm. Rádio, câmera, radar, nariz.
+— A trajetória não cruza a nave.
 
 **Arthur:**
 
-— E não acharam nada.
+— E se ele errar?
+
+**Shockwave:**
+
+— Está reduzindo a inclinação a cada passagem, aumentando a distância. Não vê o casco, mas sabe que há algo ali. Voa preocupado com a asa direita.
+
+*Tem razão para se preocupar*, comentou Sylvie.
+
+No degrau habitual, Price acompanhava a tela sem comer nada.
 
 **Price:**
 
-— Acharam, filho. Só não conseguem provar.
+— Abriram a rampa.
 
-Lá na frente, na janela grande, o Slayer estava de pé. Como sempre. Olhando a cidade.
+**Shockwave:**
 
-Na terceira volta, quando o avião passou pelo ponto mais perto da proa, a 3,1 quilômetros, com o ronco dos motores entrando fraco pelo casco, o Slayer virou a cabeça para acompanhar a passagem.
+— Por noventa e dois segundos. A menor, de cabelo branco, chegou à borda presa pelo cabo. Aparentemente, procurava um cheiro.
 
-O Price tinha visto. O Arthur também.
+**Price:**
+
+— Um cheiro?
+
+**Shockwave:**
+
+— Ela reconheceu Sung Jin-Woo assim no corredor da escola. É a hipótese mais provável.
+
+Price balançou a cabeça, quase sorrindo.
+
+**Price:**
+
+— Rádio, câmera, radar, nariz. Estão usando tudo.
 
 **Arthur:**
 
-— Não pediram entrada. Por que continuam aqui?
+— Sem encontrar nada.
+
+**Price:**
+
+— Encontraram, filho. Ainda não conseguem provar.
+
+Na janela maior, Slayer olhava a cidade. Quando o avião passou pelo ponto mais próximo, com o ronco chegando fraco através do casco, virou a cabeça para acompanhá-lo.
+
+Arthur e Price perceberam.
+
+**Arthur:**
+
+— Por que insistem? Nem pediram para entrar.
 
 **Slayer:**
 
-— Porque ainda estão tentando mostrar que vieram sem atacar. O avião é uma escolha estranha para isso.
+— Ainda estão tentando mostrar que vieram sem atacar. Escolheram um jeito estranho.
 
 **Price:**
 
-— Eu diria que é uma escolha muito estranha.
+— Muito estranho.
 
 **Slayer:**
 
-— E esvaziaram cada canhão. Não vou fingir que essa parte não conta.
+— Mas esvaziaram todos os canhões. Isso também conta.
 
-Price olhou de novo para a marca vermelha junto à porta. Sabia que o Slayer tinha visto aquilo também. Rias assinara a visita pequena, à mão; nenhum dos dois confundiria o gesto com uma bandeira de guerra.
+Price olhou o vermelho junto à porta. O comandante também o vira: Rias assinara a visita à mão, num espaço pequeno. Nenhum dos dois confundia aquilo com uma bandeira de guerra.
 
-Na quarta volta, quando o avião começou a se afastar para voltar à pista, o Kezess entrou na ponte pela porta lateral, de túnica, com as mãos nas costas e cara de quem tinha sido acordado.
+Na quarta volta, quando o avião iniciou o retorno, Kezess entrou de túnica e mãos às costas, com expressão de quem fora acordado.
 
 **Kezess:**
 
-— Eles estão dando voltas em cima de nós.
+— Estão dando voltas em cima de nós.
 
 **Shockwave:**
 
-— Em torno da proa. Do lado de fora.
+— Em torno da proa. Por fora.
 
 **Kezess:**
 
-— Em cima de nós. Como moscas em volta de uma mesa.
+— Como moscas em volta de uma mesa.
 
 **Price:**
 
-— Moscas educadas. Trouxeram os canhões vazios.
+— Moscas educadas. Esvaziaram os canhões.
 
-O Kezess olhou para ele como se ele tivesse dito uma coisa muito estranha. Depois olhou para o avião, que ficava pequeno no vidro, voltando para o campo verde.
+Kezess o encarou, depois acompanhou o avião diminuindo na tela.
 
 **Kezess:**
 
@@ -9302,11 +13674,11 @@ O Kezess olhou para ele como se ele tivesse dito uma coisa muito estranha. Depoi
 
 **Price:**
 
-— Por isso eles não são de Epheotus.
+— Eles não são de Epheotus.
 
 ### Torre Kuoh
 
-Na sala do rádio, a Sona ouviu as quatro voltas pelo fone. Não as conversas de dentro do avião, que eram no fone deles. Só o que o Azazel mandava para ela de vez em quando, curto, seco, como quem confere se o fio ainda está ligado.
+Sona acompanhou o voo pelas chamadas curtas de Azazel. Não ouvia as conversas do intercom; recebia apenas as confirmações de que tudo continuava bem.
 
 **Azazel (no rádio):**
 
@@ -9314,47 +13686,43 @@ Na sala do rádio, a Sona ouviu as quatro voltas pelo fone. Não as conversas de
 
 **Sona (no rádio):**
 
-— Entendido, Gremory.
+— Entendido.
 
-Às seis e quarenta e sete, a voz do Azazel veio diferente.
+Às seis e quarenta e sete, a informação mudou.
 
 **Azazel (no rádio):**
 
-— Torre Kuoh, Gremory. Rampa aberta. Por pouco tempo. A pequena quer cheirar o céu.
+— Rampa aberta por pouco tempo. A pequena quer cheirar o céu.
 
-A Sona apertou a xícara de chá com as duas mãos.
+Sona agarrou a xícara com as duas mãos.
 
 **Sona (no rádio):**
 
-— Ela está presa?
+— Está presa?
 
 **Azazel (no rádio):**
 
-— Presa duas vezes. A Rias conferiu.
+— Duas vezes. Rias conferiu.
 
 **Sona (no rádio):**
 
 — Entendido.
 
-Ela pôs a xícara na mesa. A mão estava tremendo um pouco. Ela olhou para a mão como quem olha para uma coisa que não é dela, e esperou até parar.
+Pousou a xícara e observou o tremor dos dedos até passar.
 
-Pela janela da sala, lá longe, em cima do mar, ela conseguia ver o avião. Um pontinho cinza, pequeno, dando volta devagar, inclinado, brilhando de vez em quando quando o sol batia na asa. E do lado dele, onde ela sabia que tinha alguma coisa, só céu. Céu azul. Limpo. Vazio.
+Pela janela, via o avião como um ponto cinza sobre o mar. Às vezes o sol refletia na asa inclinada. Ao lado dele, onde sabia que havia alguma coisa, o céu continuava azul e vazio.
 
-Ela ficou olhando aquele céu vazio por muito tempo.
+**Sona:**
 
-**Sona (para si mesma):**
+— Volte inteira, Rias.
 
-— Volta inteira, Rias.
-
-Ninguém ouviu. Ela não tinha apertado o botão.
+Não apertara o botão. Ninguém a ouviu.
 
 ### A janela que acendeu
 
-O avião pousou às sete e quarenta. Melhor que no treino. Ainda com baque, mas um baque menor.
+Pousaram às sete e quarenta. Ainda houve impacto, menor que no treino. Ninguém comemorou. Desceram devagar, de jaquetas verdes e fones ao pescoço, com um cansaço que não vinha do esforço físico.
 
-Ninguém comemorou. Todo mundo saiu andando devagar pela rampa, de jaqueta verde, de fone pendurado no pescoço, cansado de um jeito que não era do corpo. A Rias saiu por último. Sentou na ponta da rampa, no mesmo lugar onde tinha sentado com o irmão, e ficou olhando para o céu do lado do mar.
-
-O Issei sentou do lado dela. A Asia trouxe os bolinhos de arroz da mãe do Issei. Ninguém comeu.
+Rias foi a última. Sentou na ponta da rampa, no mesmo lugar da conversa com Sirzechs. Issei se acomodou ao lado; Asia trouxe os bolinhos. Ninguém pegou um.
 
 **Rias:**
 
@@ -9362,143 +13730,122 @@ O Issei sentou do lado dela. A Asia trouxe os bolinhos de arroz da mãe do Issei
 
 **Issei:**
 
-— A Koneko-chan sentiu o cheiro.
+— Koneko sentiu o cheiro.
 
 **Rias:**
 
-— Um cheiro. O meu irmão viu as janelas. E ninguém respondeu nada. A gente deu quatro voltas do lado deles, de avião de guerra, de brasão na porta, e eles fingiram que a gente não existia.
+— E meu irmão viu as janelas. Quatro voltas com um avião de guerra, o brasão na porta... Nem uma resposta.
 
 **Issei:**
 
-— A gente ainda não falou nada no rádio.
+— Ainda não falamos com eles pelo rádio.
 
 **Rias:**
 
-— Eu sei. Era o combinado. Primeiro aparecer. Depois falar.
+— Eu sei. Primeiro aparecer, depois falar. Foi o combinado.
 
-Ela abraçou os joelhos.
-
-**Rias:**
-
-— Mas eu achei... eu achei que eles iam fazer alguma coisa. Qualquer coisa.
-
-O Sirzechs desceu a rampa atrás deles, de mãos no bolso. Parou do lado da irmã.
-
-**Sirzechs:**
-
-— Eles fizeram.
-
-A Rias olhou para cima.
+Abraçou os joelhos.
 
 **Rias:**
 
-— O quê?
+— Achei que fariam alguma coisa. Qualquer coisa.
+
+Sirzechs parou ao lado deles, mãos nos bolsos.
 
 **Sirzechs:**
 
-— Na terceira volta. Quando a gente passou mais perto. A silhueta na janela grande virou a cabeça para nós.
+— Fizeram. Na terceira volta, a silhueta da janela maior virou a cabeça para nós.
 
-A Rias não disse nada. Ficou olhando para o irmão.
+Rias ergueu o rosto.
 
 **Sirzechs:**
 
-— Foi pouco. Um segundo. Mas virou. E na quarta volta, quando a gente estava indo embora, uma janela acendeu na lateral. Lá no meio. Uma só. Ficou acesa enquanto a gente se afastava. E apagou quando a gente sumiu atrás da costa.
+— Durou um segundo. Na quarta, quando saímos, uma janela no meio da lateral acendeu. Ficou assim até desaparecermos atrás da costa.
 
 **Issei:**
 
-— Alguém estava olhando a gente ir embora?
+— Alguém acompanhou nossa saída?
 
 **Sirzechs:**
 
-— Alguém estava olhando a gente ir embora.
+— Sim.
 
-A Rias abaixou a cabeça. Ficou um tempo assim, com a testa nos joelhos. O Issei achou que ela estava chorando e ficou sem saber o que fazer com as mãos.
-
-Mas, quando ela levantou a cabeça, estava sorrindo.
+Rias baixou a testa até os joelhos. Issei pensou que chorava e não soube o que fazer com as mãos. Quando ela tornou a olhar para o irmão, sorria.
 
 **Rias:**
-
-— Então eles viram.
-
-**Sirzechs:**
 
 — Eles viram.
 
-Ela pegou um bolinho de arroz da mão da Asia e comeu inteiro, de uma vez, sem cerimônia, como o Issei nunca tinha visto ela comer nada.
+**Sirzechs:**
+
+— Viram.
+
+Ela pegou um bolinho da mão de Asia e o comeu de uma vez, sem cerimônia. Issei nunca a vira comer assim.
 
 **Rias:**
 
-— Amanhã a gente volta.
+— Amanhã voltamos.
 
 ### O caderno
 
-Naquela noite, na sala do rádio, o Issei passou a limpo o que tinha anotado no avião.
+Naquela noite, Issei se sentou na cadeira de Gasper com dois cadernos. Precisava passar as anotações a limpo; escrever com o avião inclinado deformara sua letra a ponto de nem ele conseguir entendê-la.
 
-Não porque alguém pediu. Porque a letra dele, com o avião de lado, tinha ficado tão torta que nem ele entendia. Ele sentou na cadeira do Gasper, com o caderno do voo de um lado e um caderno novo do outro, e foi copiando devagar, linha por linha.
+Copiou devagar:
 
-*6:12. Decolagem. Não fechei o olho. Estômago deu uma volta. Contei até dez. Passou.*
+*6:12. Decolagem. Fiquei de olhos abertos. Estômago virou; contei até dez e passou.*
 
-*6:34. No ponto. 3.000 metros. Volta para a esquerda.*
+*6:34. Chegamos ao ponto. Três mil metros. Curva à esquerda.*
 
-*6:35. Gasper: nada no rádio. Câmera: nada. Radar: um barco de pesca.*
+*6:35. Gasper: nada no rádio ou na câmera. Barco de pesca no radar.*
 
-*6:38. Lúcifer-sama: "Está. À nossa direita. Bem perto." Viu as janelas.*
+*6:38. Lúcifer-sama viu as janelas, à direita, bem perto.*
 
-*6:39. Azazel-sensei disse que vai continuar nessa volta até o fim da vida dele.*
+*6:39. Azazel-sensei pretende manter essa curva pelo resto da vida.*
 
-Ele parou nessa linha. Pensou se devia copiar. Copiou.
+Hesitou diante da última frase, mas a deixou.
 
-*6:41. Lúcifer-sama descreveu. Escura. Comprida. Lisa como pedra de rio. Janelas em fila. Uma janela grande na frente, no alto. Alguém de pé nela.*
+*6:41. Descrição: escura, comprida, lisa como pedra de rio. Janelas em fila; uma maior no alto, à frente. Uma pessoa em pé.*
 
-*6:47. Koneko-chan abriu a rampa. 92 segundos. Sentiu o cheiro do porão da casa. "Está aqui."*
+*6:47. Koneko abriu a rampa por 92 segundos. Reconheceu o cheiro do porão. Disse: “Está aqui.”*
 
-*6:53. Terceira volta. A silhueta virou a cabeça. (Lúcifer-sama contou depois.)*
+*6:53. Na terceira volta, a silhueta virou a cabeça. Lúcifer-sama contou depois.*
 
-*7:02. Quarta volta. Uma janela acendeu na lateral. Ficou acesa até a gente ir embora.*
+*7:02. Quarta volta. Uma janela lateral acendeu e ficou acesa durante nossa saída.*
 
-*7:40. Pouso. Baque menor que no voo de treino.*
+*7:40. Pouso melhor que no treino.*
 
-*7:45. A Buchou comeu um bolinho de arroz inteiro de uma vez.*
+*7:45. Buchou comeu um bolinho inteiro de uma vez.*
 
-A Sona estava sentada do outro lado da sala, conferindo as gravações do dia com o Gasper. Ela levantou a cabeça e olhou para o Issei.
-
-**Sona:**
-
-— Hyoudou-kun.
-
-**Issei:**
-
-— Sim?
+Sona interrompeu a conferência das gravações com Gasper e olhou para ele.
 
 **Sona:**
 
-— Por que você anotou que a Rias comeu um bolinho de arroz?
+— Por que registrou o bolinho, Hyoudou-kun?
 
-O Issei olhou para a última linha. Ficou um pouco vermelho.
+Issei ficou um pouco vermelho ao reler a frase.
 
 **Issei:**
 
-— Porque foi a primeira vez que ela comeu alguma coisa direito em três semanas. E porque foi quando eu soube que ia dar certo.
+— Faz três semanas que ela não come direito. Foi quando achei que daria certo.
 
-A Sona olhou para ele mais um tempo. Depois voltou para as gravações, sem dizer nada.
+Sona o observou mais um instante e voltou às gravações.
 
-Mas, no dia seguinte, o Issei achou um bilhete dentro do caderno novo, na letra pequena e certinha da presidente do conselho.
+No dia seguinte, ele encontrou um bilhete no caderno novo, em letra pequena e regular:
 
-*Continua anotando tudo. Inclusive os bolinhos.*
+*Continue anotando tudo. Inclusive os bolinhos.*
 
 <!-- fim do capítulo 25 -->
+
 
 ## Capítulo 26 — Um sinal que não devia estar ali
 
 ### O segundo voo
 
-O segundo voo foi no dia seguinte, como a Rias tinha dito. E foi igual ao primeiro, só que mais longo.
-
-Cinco voltas, em vez de quatro. Inclinação menor. O Azazel tinha passado a noite fazendo contas no papel de pão, encostado na asa, e tinha chegado à conclusão de que, se o Sirzechs estava certo sobre o tamanho daquilo, ele preferia ficar um pouco mais longe.
+Voltaram no dia seguinte, como Rias prometera. Fizeram cinco voltas em vez de quatro, com menor inclinação. Azazel passara a noite calculando no papel de pão, encostado à asa. Se Sirzechs tinha razão sobre o tamanho da nave, preferia aumentar a distância.
 
 **Azazel (no fone):**
 
-— Lúcifer. Quanto longe a gente está agora?
+— Lúcifer, quanto estamos deixando entre nós e ela?
 
 **Sirzechs (no fone):**
 
@@ -9506,113 +13853,81 @@ Cinco voltas, em vez de quatro. Inclinação menor. O Azazel tinha passado a noi
 
 **Azazel (no fone):**
 
-— Isso não é um número.
+— Quero um número.
+
+Sirzechs olhou pela janela por alguns instantes.
 
 **Sirzechs (no fone):**
 
-— Você quer um número?
-
-**Azazel (no fone):**
-
-— Eu quero um número.
-
-O Sirzechs olhou pela janelinha um tempo.
-
-**Sirzechs (no fone):**
-
-— Três quilômetros e pouco. Do lado de fora da ponta.
+— Três quilômetros e pouco, por fora da ponta.
 
 **Azazel (no fone):**
 
 — E o comprimento dela?
 
-O Sirzechs não respondeu logo.
-
 **Sirzechs (no fone):**
 
-— Você vai querer esse número?
+— Tem certeza de que quer esse número?
 
 **Azazel (no fone):**
 
-— ...não. Não vou.
+— Pensando melhor, não.
 
-Ninguém falou no rádio de fora. Era o combinado. Primeiro aparecer. Depois falar. A Rias passou as cinco voltas inteiras com o caderno no colo, aberto na página do "o que dizer", e com o dedo em cima do botão do rádio de fora, sem apertar. O Issei viu. Não disse nada.
+Ninguém chamou a nave pelo rádio externo. Rias manteve o caderno aberto na página do primeiro contato, com o dedo próximo ao botão, sem apertá-lo. Issei viu e não comentou.
 
-Na quinta volta, a janela da lateral acendeu de novo. A mesma. O Sirzechs contou no fone. Ficou acesa até eles irem embora.
+Na quinta volta, Sirzechs avisou que a mesma janela lateral acendera. Ficou acesa até eles partirem. Koneko não pediu para abrir a rampa; já sabia que a nave estava ali.
 
-Na rampa, a Koneko não abriu dessa vez. Disse que não precisava. Que já sabia.
-
-E, quando o avião pousou, ninguém sentou na ponta da rampa para olhar o céu. Todo mundo foi direto para a van. A Rias foi a última a entrar. Antes de fechar a porta, olhou para o avião, para o brasão torto do lado da porta, e disse baixinho, para ninguém:
+Depois do pouso, foram direto para a van. Rias entrou por último. Antes de fechar a porta, olhou o brasão torto no avião.
 
 **Rias:**
 
-— Da próxima vez, eu falo.
+— Na próxima, eu falo.
 
 ### O estalo
 
-O Gasper achou o sinal no quarto dia depois do primeiro voo, às três e quarenta da tarde, e quase desmaiou.
+Gasper encontrou o sinal quatro dias depois do primeiro voo, às três e quarenta da tarde.
 
-Não foi de susto. Foi de alegria. A Akeno, que estava na sala do rádio com ele, viu o Gasper ficar branco, depois vermelho, depois começar a tremer, e achou que ele tinha passado mal. Foi até ele com a mão já levantada para ver se tinha febre. Ele empurrou a mão dela, sem querer, e apontou para a tela.
-
-**Gasper:**
-
-— A-Akeno-senpai. Olha. Olha. Olha isso.
-
-Na tela tinha uma linha. Uma linha comprida, horizontal, cheia de risquinhos verticais pequenos, que era como o computador mostrava o barulho do ar. A maior parte era bagunça. Risquinhos de todos os tamanhos, sem ordem.
-
-Mas, em alguns pontos, tinha um risco diferente. Fino. Muito fino. Muito curto. Sempre do mesmo tamanho. Sempre na mesma altura.
-
-**Akeno:**
-
-— O que é?
+Akeno o viu empalidecer diante da tela, ficar vermelho e começar a tremer. Aproximou-se para conferir se tinha febre, mas ele afastou sua mão sem perceber.
 
 **Gasper:**
 
-— É o estalo do Issei-senpai.
+— A-Akeno-senpai. Olha isso!
+
+O computador representava o ruído do ar numa linha horizontal coberta de pequenos traços. Quase todos variavam de tamanho e altura. Alguns, porém, eram finos, curtos e iguais.
 
 **Akeno:**
 
-— O quê?
+— O que encontrou?
 
-O Gasper puxou o caderno do Issei, que ficava em cima da mesa, e abriu na página da sétima noite. Apontou para a linha na letra torta.
+Gasper puxou o caderno de Issei e abriu na sétima noite da escuta.
 
 *2:04. Estalo. Tipo unha no copo. Uma vez.*
 
 **Gasper:**
 
-— O computador gravou. Eu nunca tinha olhado direito, porque era um só, e era muito curto, e ele mesmo achou que era barulho. Mas eu ensinei o computador a procurar coisa repetida, como o Azazel-sensei falou. E ele procurou nas gravações de todas as noites, desde o primeiro dia.
+— Esse estalo. A gravação estava aqui, mas eu não tinha examinado direito. Era tão curto que o programa o tratou como ruído. Depois do conselho de Azazel-sensei, mandei procurar repetições em todas as noites, desde a primeira.
 
-Ele mexeu no programa. A linha na tela mudou. Virou uma coluna de linhas, uma em cima da outra, uma para cada noite. E em quase todas, no mesmo lugar, mais ou menos na mesma hora, tinha o risco fino.
+As linhas se empilharam na tela, uma para cada noite. Os traços estreitos apareciam quase sempre nas mesmas regiões.
 
 **Gasper:**
 
-— Duas e alguma coisa da manhã. Toda noite. Quase toda noite. E de novo às quatro e alguma coisa.
+— Perto das duas. Depois, perto das quatro. Quase todas as noites.
 
 **Akeno:**
 
 — O rapaz das sombras.
 
-O Gasper levantou a cabeça.
-
-**Gasper:**
-
-— O quê?
+Ele se voltou para ela.
 
 **Akeno:**
 
-— A Koneko disse que o rapaz das sombras sai da casa às duas e volta às quatro. Toda noite.
+— Koneko disse que ele sai às duas e volta às quatro.
 
-Os dois ficaram se olhando. Depois o Gasper voltou para a tela, mais rápido.
-
-**Gasper:**
-
-— E não é só de noite.
-
-Ele mexeu mais. A coluna de linhas desceu, desceu, mostrando o dia inteiro. E o risco fino aparecia de dia também. Menos. Mas aparecia. De manhã cedo. À tarde. Às vezes três, quatro vezes seguidas, com poucos minutos de diferença.
+Gasper passou a percorrer os dados mais depressa. Havia ocorrências durante o dia: pela manhã, à tarde, às vezes três ou quatro separadas por poucos minutos.
 
 **Gasper:**
 
-— Ele não está numa faixa da lista. Está acima de tudo. Muito acima. Numa altura que ninguém usa, porque lá em cima o sinal não vai longe. E é fraco. Muito, muito fraco. E dura menos de um segundo. Menos de um décimo de segundo.
+— Não está em nenhuma faixa da lista. É muito acima. O sinal é fraco, o alcance parece curto... Dura menos de um décimo de segundo.
 
 **Akeno:**
 
@@ -9620,59 +13935,39 @@ Ele mexeu mais. A coluna de linhas desceu, desceu, mostrando o dia inteiro. E o 
 
 **Gasper:**
 
-— Não. Não é voz. É máquina falando com máquina.
+— Não. Parece máquina falando com máquina.
 
-A Akeno ficou um tempo calada, olhando a tela. Depois sorriu. Não o sorriso de sempre, o que deixava o Gasper nervoso. Outro. Um sorriso de quem achou uma coisa que estava procurando fazia muito tempo.
-
-**Akeno:**
-
-— Gasper-kun.
-
-**Gasper:**
-
-— S-sim?
+Akeno ficou diante da tela. Sorriu sem a malícia que costumava deixá-lo nervoso.
 
 **Akeno:**
 
-— Você acabou de achar a porta.
+— Gasper-kun, acho que você encontrou a porta.
 
 ### A Sona
 
-A Sona chegou meia hora depois, com a pasta das fichas debaixo do braço e o rosto mais sério do que o normal, o que não era pouco.
+Sona chegou meia hora depois, com as fichas sob o braço. Sentou-se ao lado dele e abriu a pasta. Comparou as horas dos sinais com suas anotações de quem entrava e saía da casa pequena.
 
-Ela não disse nada quando entrou. Sentou do lado do Gasper, abriu a pasta em cima da mesa e começou a comparar. Folha por folha. Hora por hora. A coluna de riscos finos na tela e as anotações dela nas margens das fichas: quem entrava na casa de dois andares, quem saía, a que horas, quantos.
+Trabalhou por quarenta minutos sem ser interrompida. Rias chegou no meio da conferência e esperou atrás da cadeira, de braços cruzados.
 
-Levou quarenta minutos. Ninguém falou com ela durante os quarenta minutos. A Rias chegou no meio e ficou de pé atrás da cadeira, com os braços cruzados, esperando.
-
-No fim, a Sona tirou os óculos, esfregou os olhos e pôs os óculos de volta.
+Por fim, Sona tirou os óculos e esfregou os olhos.
 
 **Sona:**
 
-— Bate.
+— Os horários coincidem. Quase todos. Há um pulso segundos antes das entradas e saídas que registrei. Quando anotei a luz do segundo andar piscando, também há um pulso naquele minuto.
+
+Virou uma folha para Rias.
+
+**Sona:**
+
+— Dia doze, dezoito e três: luz piscou, quatro pessoas entraram, uma de casaco vermelho. O sinal foi às dezoito, dois e cinquenta e oito.
 
 **Rias:**
 
-— O quê?
+— Dois segundos antes.
 
 **Sona:**
 
-— Tudo. Quase tudo. Toda vez que eu anotei alguém entrando ou saindo daquela casa, tem um risco desses um pouco antes. Segundos antes. E toda vez que eu anotei a luz do segundo andar piscando, tem um risco no mesmo minuto.
-
-Ela virou uma folha para a Rias ver.
-
-**Sona:**
-
-— Aqui. Dia doze. Seis da tarde e três minutos. Eu anotei: "luz pisca, entram quatro, um de casaco vermelho". O computador do Gasper pegou um risco às seis e dois e cinquenta e oito.
-
-**Rias:**
-
-— Cinco segundos antes.
-
-**Sona:**
-
-— Cinco segundos antes. Aqui. Dia catorze. Onze da noite. Eu anotei: "luz pisca, sai um, alto, cabelo escuro, sozinho". Risco às dez e cinquenta e nove e cinquenta e cinco.
-
-A Rias pegou a folha. Leu. Leu de novo.
+— Aqui, dia catorze, às onze da noite: saiu um homem alto, de cabelo escuro, sozinho. Pulso às vinte e duas, cinquenta e nove e cinquenta e cinco.
 
 **Rias:**
 
@@ -9680,85 +13975,59 @@ A Rias pegou a folha. Leu. Leu de novo.
 
 **Sona:**
 
-— Provavelmente.
+— Provavelmente. Ainda não sei o que o sinal diz, só quando aparece. Está ligado ao movimento naquela casa.
 
-**Rias:**
-
-— Então isso é...
-
-**Sona:**
-
-— Eu não sei o que é. Eu sei quando acontece. E acontece toda vez que alguém usa aquela casa para ir ou voltar.
-
-O Gasper, na cadeira, falou baixinho.
+Gasper falou baixo, sem tirar os olhos das linhas.
 
 **Gasper:**
 
-— É como um interfone.
+— Um interfone.
 
-Todo mundo olhou para ele.
+As três olharam para ele.
 
 **Gasper:**
 
-— Quando alguém toca o interfone de um prédio, o interfone faz um barulho lá em cima, no apartamento, antes de a pessoa abrir a porta. Isso aqui é o barulho do interfone. A casa avisa a nave que alguém vai passar. Ou a nave avisa a casa. Um segundo antes.
+— A campainha toca no apartamento antes de alguém abrir a porta lá embaixo. Talvez a casa avise a nave quando alguém vai passar. Ou seja o contrário. O pulso vem antes da passagem.
 
-A Rias ficou olhando para o Gasper. Depois para a tela. Depois para a Sona.
+Rias passou da tela às folhas de Sona.
 
 **Rias:**
 
-— A gente consegue tocar esse interfone?
+— Conseguimos tocar esse interfone?
 
 ### O Azazel e o interfone
 
-O Azazel achou a ideia ótima e impossível ao mesmo tempo.
-
-Ele chegou à noite, de moto, ouviu a história inteira encostado no batente da porta, comendo uma maçã, e no fim jogou o miolo na lixeira do canto, de longe, e acertou.
+Azazel chegou de moto à noite e ouviu tudo no batente, comendo uma maçã. Ao terminar, acertou o miolo na lixeira do outro lado da sala.
 
 **Azazel:**
 
-— Vocês acharam o fio de cobre deles. Parabéns. Isso é mais do que eu achei em três chás.
+— Encontraram o fio deles. Mais do que consegui em três chás.
 
 **Rias:**
 
-— E dá para tocar?
+— Podemos usar?
 
 **Azazel:**
 
-— Dá para tentar. Não dá para saber se vai funcionar. Vocês sabem em que altura o sinal está. Sabem quanto ele dura. Não sabem o que ele diz. É como saber o número do telefone de alguém, mas não a língua que a pessoa fala.
+— Tentar, sim. Sabemos a frequência e a duração. Não sabemos o conteúdo. Temos o telefone, mas desconhecemos a língua de quem atende.
 
 **Gasper:**
 
-— A gente podia... copiar.
+— Podíamos gravar um pulso e... devolver. Igualzinho.
+
+Azazel pensou por tempo suficiente para Rias levar a proposta a sério.
 
 **Azazel:**
 
-— Copiar o quê?
-
-**Gasper:**
-
-— O estalo. Gravar um e mandar de volta. Igualzinho.
-
-O Azazel pensou. A Rias viu ele pensar e soube que a ideia era boa, porque o Azazel nunca pensava em ideia ruim por mais de um segundo.
-
-**Azazel:**
-
-— Se vocês mandarem um estalo igual ao deles, a nave vai ouvir um estalo igual ao dela. Vai achar que é a casa. Ou vai perceber que não é. Uma das duas.
-
-**Rias:**
-
-— E aí?
-
-**Azazel:**
-
-— E aí ela faz alguma coisa. Ou não faz. Mas se fizer alguma coisa, é porque escutou. E se escutou, vocês têm um jeito de falar com ela que não é o guarda que todo mundo escuta.
+— A nave pode achar que veio da casa. Ou perceber a diferença. Se reagir, ao menos sabemos que ouviu. Teríamos um canal além do guarda, que qualquer um escuta.
 
 **Sona:**
 
-— Isso pode ser perigoso.
+— Também podemos criar um problema.
 
 **Azazel:**
 
-— Tudo isso é perigoso, Sitri-san. Vocês alugaram um avião de guerra.
+— Vocês alugaram um avião de guerra, Sitri-san. O problema começou antes.
 
 **Sona:**
 
@@ -9766,33 +14035,33 @@ O Azazel pensou. A Rias viu ele pensar e soube que a ideia era boa, porque o Aza
 
 **Azazel:**
 
-— Você ajudou a escolher a cor.
+— Ajudou a escolher a cor.
 
-A Sona ficou vermelha, o que ninguém naquela sala tinha visto antes, e voltou para as fichas sem responder.
-
-**Rias:**
-
-— A gente não vai copiar.
-
-Todo mundo olhou para ela.
+Sona ficou vermelha e baixou os olhos para as fichas. Ninguém ali lembrava de tê-la visto corar daquele jeito.
 
 **Rias:**
 
-— Se a gente mandar o estalo deles de volta, é como se a gente estivesse fingindo ser eles. É como entrar na casa pela janela fingindo que mora lá. Eu não quero que a primeira coisa que eles ouçam de nós seja uma mentira.
+— Não vamos copiar.
+
+Gasper voltou-se para ela.
+
+**Rias:**
+
+— Mandar o sinal deles é fingir que somos eles. Quero bater à porta, não entrar pela janela dizendo que moro lá. A primeira coisa que ouvirem de mim não vai ser mentira.
 
 **Azazel:**
 
-— Então o que você quer?
+— Qual é a alternativa?
 
-A Rias foi até a parede de papel. Ficou olhando a lista de frequências um tempo. Depois pegou uma caneta e escreveu, num papel novo, embaixo do papel grande do guarda:
+Ela foi até a parede, pegou uma folha e escreveu sob a frequência de guarda:
 
 *A altura do estalo.*
 
 **Rias:**
 
-— Eu quero falar na altura deles. Com a minha voz. No dia em que eu for falar. Não fingindo ser eles. Falando como eu.
+— Transmitir nessa frequência. Minha voz, meu nome. Quando eu falar, eles precisam saber quem está chamando.
 
-O Azazel olhou para ela. Depois, devagar, sorriu.
+Azazel sorriu devagar.
 
 **Azazel:**
 
@@ -9800,55 +14069,31 @@ O Azazel olhou para ela. Depois, devagar, sorriu.
 
 ### Duas presidentes
 
-Mais tarde, quando todo mundo tinha ido embora e só ficaram as duas na sala do rádio, a Sona fechou a pasta das fichas e ficou com as mãos em cima dela, sem abrir de novo.
+Quando ficaram sozinhas, Sona fechou a pasta e manteve as mãos sobre ela. Rias se sentara no chão junto ao rádio grande, ocupando o lugar de Koneko.
 
 **Sona:**
 
-— Rias.
+— Percebe o que temos aqui?
 
 **Rias:**
 
-— Hum.
+— A frequência deles.
 
 **Sona:**
 
-— Você percebeu o que a gente fez hoje?
+— Registros ligando uma casa na nossa cidade a uma coisa invisível no céu. Pessoas entrando, saindo, um sinal fora das faixas que conhecemos. Minha letra, o computador de Gasper. Se isso chegar às mãos erradas no Submundo, alguém usa como motivo para guerra.
 
-A Rias estava sentada no chão, encostada no rádio grande, no lugar da Koneko. Levantou a cabeça.
+Rias encarou a pasta.
 
 **Rias:**
 
-— A gente achou a frequência deles.
+— Eu sei. Por isso recusei a cópia. Se fingirmos ser eles, damos uma razão para nos tratarem como inimigos. Se eu chamar com meu nome e não quiserem responder, sou só insistente.
+
+Sona resistiu por um momento, mas sorriu.
 
 **Sona:**
 
-— A gente provou que eles andam pela nossa cidade usando uma porta que a gente não vê, que fala com uma nave que a gente não vê, por um rádio que ninguém nesse mundo usa. Com a minha letra e o computador do Gasper. Em papel.
-
-Ela bateu de leve na pasta.
-
-**Sona:**
-
-— Isso aqui, se cair na mão errada, no Submundo, vira motivo para guerra.
-
-A Rias ficou quieta.
-
-**Rias:**
-
-— Eu sei.
-
-**Sona:**
-
-— Sabe mesmo?
-
-**Rias:**
-
-— Sei. É por isso que eu não quis copiar o estalo. Se eu fingir ser eles, e eles descobrirem, a gente vira inimigo na hora. Se eu falar como eu, e eles não quiserem ouvir, a gente só vira chato.
-
-A Sona olhou para ela um tempo. Depois, contra a vontade, sorriu um pouco.
-
-**Sona:**
-
-— Você sempre foi chata.
+— Chata. Sempre foi.
 
 **Rias:**
 
@@ -9856,13 +14101,13 @@ A Sona olhou para ela um tempo. Depois, contra a vontade, sorriu um pouco.
 
 **Sona:**
 
-— Eu sou organizada. É diferente.
+— Sou organizada.
 
-As duas riram baixinho. Do lado de fora, as cigarras cantavam. O chiado do rádio continuava, grosso, de mar sem água.
+Riram baixo. As cigarras se misturavam à estática que continuava enchendo a sala.
 
 **Sona:**
 
-— Eu vou guardar isso no cofre do conselho. Ninguém abre aquele cofre além de mim.
+— Vou guardar no cofre do conselho. Só eu abro.
 
 **Rias:**
 
@@ -9870,87 +14115,59 @@ As duas riram baixinho. Do lado de fora, as cigarras cantavam. O chiado do rádi
 
 **Sona:**
 
-— Não agradece. Se der errado, eu vou te culpar pelo resto da vida.
+— Se der errado, a culpa será sua pelo resto da vida.
 
 **Rias:**
 
 — E se der certo?
 
-A Sona pensou.
+Sona considerou a pergunta.
 
 **Sona:**
 
-— Se der certo, eu quero ser a primeira a ver a cara do homem de chapéu quando você subir naquela rampa.
+— Quero ver a cara do homem de chapéu quando você subir na rampa.
 
 ### O rapaz das sombras
 
-Naquela noite, às duas e dois, o Sung Jin-Woo saiu pela porta dos fundos da casa pequena de dois andares.
+Às duas e dois, Jin-Woo saiu pelos fundos da casa pequena, de casaco preto e botas, com a camuflagem desligada. A rua estava deserta.
 
-De casaco preto. De botas. Com a camuflagem desligada, porque não tinha ninguém acordado na rua para ver. Ele saía toda noite. Ninguém da Baluarte perguntava aonde. Ele ia para as montanhas atrás da cidade, longe de tudo, e passava duas horas lá, sozinho, no escuro, deixando as sombras dele saírem para esticar as pernas. Era o único jeito de elas ficarem quietas durante o dia.
+Fazia aquilo todas as noites. Ia às montanhas, longe da cidade, e deixava as sombras se movimentarem por duas horas. Assim permaneciam quietas durante o dia. Ninguém na Baluarte lhe perguntava aonde ia.
 
-Mas, naquela noite, antes de ir para as montanhas, ele fez uma volta.
+Naquela madrugada, desviou antes de seguir para o morro. Passou pelo portão dos fundos da escola e parou do outro lado da rua, diante do prédio velho. A janela do segundo andar estava acesa; da fresta vinha o chiado baixo do rádio. A antena apontava para o mar.
 
-Passou pela rua da escola. Pelo portão dos fundos. Parou na frente do prédio velho, no escuro, do outro lado da rua, e olhou para cima.
+Lá dentro, Koneko ergueu o rosto. O cheiro frio estava perto demais.
 
-A janela do segundo andar estava acesa. Amarela. Com o chiado do rádio saindo baixinho pela fresta. E, no telhado, a antena da Akeno, fina, comprida, apontando para o mar.
-
-Ele ficou olhando um tempo. Não fez nada. Só olhou.
-
-Lá dentro, sentada no chão, encostada no rádio grande, a Koneko levantou a cabeça de repente.
-
-O cheiro. Frio. Perto. Muito perto. Do lado de fora.
-
-Ela não se mexeu. Ficou parada, com o pelo da nuca todo arrepiado, olhando para a janela, sem coragem de ir até ela.
-
-Do lado dela, na cadeira, o Issei estava cochilando em cima do caderno.
-
-**Koneko (bem baixo):**
-
-— Senpai.
-
-O Issei acordou.
-
-**Issei:**
-
-— Hum?
+Ficou imóvel, arrepiada, sem coragem de ir à janela. Issei cochilava sobre o caderno na cadeira ao lado.
 
 **Koneko:**
 
-— Ele está lá fora.
+— Senpai. Ele está lá fora.
 
-O Issei sentou direito na cadeira. Olhou para a janela. Não viu nada. A janela mostrava só a luz amarela da sala refletida no vidro.
+Issei endireitou-se e olhou o vidro. Só encontrou o reflexo amarelo da sala.
 
 **Issei:**
 
-— O rapaz das sombras?
+— Jin-Woo?
 
 **Koneko:**
 
 — Olhando para cá.
 
-O Issei pensou em levantar. Pensou em ir até a janela. Pensou no Ghost, meio quarteirão, o reflexo na vitrine. Ficou sentado.
+Issei pensou em se levantar. Lembrou de Ghost, do meio quarteirão, do reflexo na vitrine. Permaneceu sentado e procurou a caneta.
 
-E fez a única coisa que achou que fazia sentido. Pegou o caderno. Anotou.
+*2:06. O rapaz das sombras parou diante do prédio. Koneko sentiu.*
 
-*2:06. O rapaz das sombras parou na frente do prédio. A Koneko sentiu.*
+Da rua, Jin-Woo viu o vulto do garoto curvado, escrevendo. Observou mais um pouco e seguiu para as montanhas.
 
-Do lado de fora, na rua escura, o Sung Jin-Woo viu a sombra do garoto na janela, curvada em cima de alguma coisa, escrevendo. Ficou olhando mais um pouco.
-
-Depois virou e foi embora, para as montanhas, sem pressa.
-
-No computador do Gasper, às duas e seis e catorze segundos, apareceu um risco fino na tela. Só um. Fora de hora.
-
-Ninguém sabia o que ele tinha dito. Nem quem.
+Às duas, seis e catorze segundos, apareceu um traço fino no computador de Gasper. Um pulso fora do horário esperado. Na sala, ninguém sabia quem transmitira, nem o que dizia.
 
 ### Nas montanhas
 
-As montanhas atrás de Kuoh ficavam a quarenta minutos de caminhada da casa pequena. Para o Sung Jin-Woo, eram oito.
+O caminho levaria quarenta minutos a pé. Jin-Woo o percorria em oito.
 
-Ele parou numa clareira que tinha achado na primeira semana, no alto de um morro coberto de pinheiro, de onde dava para ver a cidade inteira, as luzes, a escola, o prédio velho, o mar. Ficou de pé no meio da clareira, no escuro, com as mãos no bolso do casaco.
+Parou na clareira descoberta na primeira semana, no alto de um morro de pinheiros. Dali enxergava Kuoh, a escola, o prédio velho e o mar. Manteve as mãos nos bolsos e deixou as sombras saírem.
 
-E deixou as sombras saírem.
-
-Elas saíram do chão, em volta dele, devagar, como fumaça subindo de água fria. Primeiro as pequenas. Depois as grandes. Soldados de armadura escura, sem rosto, com olhos que brilhavam fraco, azul e roxo. Um cavaleiro alto, de capa vermelha, com uma espada nas costas, que se ajoelhou na frente dele sem que ele pedisse. Uma coisa comprida, de muitas pernas e asas, que ficou de pé do lado do cavaleiro, de braços cruzados, com a cabeça inclinada.
+Elas surgiram ao redor, como fumaça sobre água fria. Pequenas primeiro, depois maiores: soldados de armadura escura, olhos azuis e roxos brilhando onde não havia rostos. Um cavaleiro de capa vermelha, espada às costas, ajoelhou-se diante dele. A seu lado, uma figura de muitas pernas e asas inclinou a cabeça.
 
 **Beru:**
 
@@ -9958,91 +14175,71 @@ Elas saíram do chão, em volta dele, devagar, como fumaça subindo de água fri
 
 **Jin-Woo:**
 
-— Esticar as pernas. Duas horas. Ninguém desce do morro.
+— Duas horas para esticar as pernas. Ninguém desce do morro.
 
-As sombras se espalharam pela clareira, pelo mato, entre os pinheiros, em silêncio. Algumas começaram a treinar luta entre si, sem barulho. Outras só ficaram paradas, olhando a cidade, como turistas.
-
-O cavaleiro de capa vermelha continuou ajoelhado.
+As sombras se espalharam entre os pinheiros. Algumas treinavam sem ruído; outras observavam as luzes da cidade. O cavaleiro continuou ajoelhado.
 
 **Jin-Woo:**
 
-— Igris. Pode levantar.
+— Pode levantar, Igris.
 
-O cavaleiro levantou. Ficou do lado dele, olhando para baixo, para a cidade. E, com a ponta do dedo de metal, apontou.
-
-Para o prédio velho. Para a janela amarela do segundo andar.
-
-O Jin-Woo olhou.
+Ele obedeceu e ficou ao lado do rei. Apontou com um dedo de metal para a janela amarela do prédio velho.
 
 **Jin-Woo:**
 
-— Eu sei. A menina gato sentiu a gente.
+— Eu sei. A menina gato sentiu nossa presença.
 
-O Igris não falava. Mas inclinou a cabeça, como quem pergunta.
-
-**Jin-Woo:**
-
-— Não. A gente não vai fazer nada. Eu só queria ver de perto quem estava escutando.
-
-Ele ficou um tempo quieto, olhando a janela lá longe.
+Igris inclinou a cabeça, numa pergunta silenciosa.
 
 **Jin-Woo:**
 
-— O garoto estava anotando. Com a cara enfiada num caderno. Igual a um aluno de cursinho antes da prova.
+— Não vamos fazer nada. Quis ver de perto quem estava ouvindo.
 
-Ele quase riu. Não riu. Mas quase.
+Continuou olhando as luzes.
 
 **Jin-Woo:**
 
-— Eu já fui assim. Faz muito tempo.
+— O garoto estava enfiado num caderno, como aluno de cursinho antes da prova.
 
-O Beru, do lado, abaixou a cabeça de inseto, devagar, como quem concorda sem entender.
+Quase riu.
 
-Lá embaixo, na cidade, a luz amarela da sala do rádio continuou acesa até quase de manhã.
+**Jin-Woo:**
 
-Às quatro e dez, a Koneko levantou a cabeça de novo.
+— Já fui assim. Faz tempo.
 
-**Koneko:**
+Beru baixou a cabeça como se concordasse, sem parecer entender. A janela continuou acesa quase até amanhecer.
 
-— Voltou.
-
-O Issei estava acordado dessa vez. Tinha ficado acordado de propósito, com o caderno no colo, esperando.
+Às quatro e dez, Koneko sentiu Jin-Woo de volta. Issei estava acordado; esperara de propósito, caderno no colo.
 
 **Issei:**
 
-— Ele parou aqui de novo?
+— Parou aqui outra vez?
 
 **Koneko:**
 
-— Não. Passou direto. Mas devagar.
+— Passou direto. Devagar.
 
-O Issei anotou. Depois ficou olhando a página um tempo.
+Issei anotou, mas não largou a caneta.
 
 **Issei:**
 
-— Koneko-chan. Você acha que ele estava bravo? Por a gente estar escutando?
+— Estava bravo por estarmos escutando?
 
-A Koneko pensou. Fechou os olhos, como quem procura um cheiro que já foi embora.
+Ela fechou os olhos, procurando a impressão que restara.
 
 **Koneko:**
 
-— Não. Bravo tem outro cheiro.
+— Não. Raiva tem outro cheiro.
 
 **Issei:**
 
-— E o que ele tinha?
+— O que você sentiu?
 
 **Koneko:**
 
-— Curiosidade.
+— Curiosidade. Como a nossa.
 
-Ela abriu os olhos e olhou para o Issei.
-
-**Koneko:**
-
-— Igual a gente.
-
-O Issei escreveu isso também, embaixo da hora, entre parênteses.
+Ele acrescentou, entre parênteses:
 
 *(Curiosidade. Igual a gente.)*
 
@@ -10050,69 +14247,47 @@ O Issei escreveu isso também, embaixo da hora, entre parênteses.
 
 **Shockwave:**
 
-— Slayer. Eles acharam.
+— Slayer. Encontraram.
 
-Era de manhã. O Slayer estava na janela.
+O comandante estava à janela naquela manhã.
 
 **Shockwave:**
 
-— O menino da caixa identificou a frequência dos pulsos de sincronização entre a nave e o portal da casa. Cruzou os horários com registros de entrada e saída que alguém do grupo vinha fazendo à mão, por observação direta, desde o começo do mês. A correlação é quase perfeita.
+— Gasper identificou a frequência dos pulsos de sincronização entre a Infinity e o portal da casa. Compararam os horários com registros manuais de entradas e saídas, feitos desde o começo do mês. A correlação é quase perfeita.
 
-O Price, no degrau, assobiou baixo.
+Price assobiou baixo no degrau.
 
 **Price:**
 
-— A menina de óculos.
+— A de óculos. Eu disse no primeiro dia que era perigosa.
 
 **Shockwave:**
 
-— A presidente do conselho estudantil. Sim.
+— A presidente do conselho estudantil. O senhor disse que ela “ia dar trabalho”. Está registrado.
 
-**Price:**
-
-— Eu falei que ela era perigosa no primeiro dia.
-
-**Shockwave:**
-
-— O senhor falou que ela "ia dar trabalho". Eu registrei.
-
-O V estava encostado no painel do lado, como sempre. Abriu o livro que tinha debaixo do braço, olhou uma página qualquer, fechou de novo.
+V abriu o livro, olhou uma página e tornou a fechá-lo.
 
 **V:**
 
-— Tem mais.
+— Há mais.
 
 **Shockwave:**
 
-— Tem. A observadora principal discutiu a possibilidade de copiar o pulso e transmitir de volta, se passando pelo portal. E recusou.
+— Consideraram retransmitir uma cópia do pulso. Rias recusou. Pela reconstrução da conversa, não quer iniciar contato imitando o portal. Pretende usar a própria voz na frequência identificada.
 
-**Price:**
-
-— Recusou?
-
-**Shockwave:**
-
-— Recusou. Reconstruindo pela entonação e pela duração das falas, a justificativa foi que não queria que a primeira comunicação fosse uma imitação. Quer transmitir na mesma frequência, com a própria voz, quando decidir transmitir.
-
-O Price ficou um bom tempo calado.
+Price ficou calado por um momento.
 
 **Price:**
 
 — Essa menina...
 
-Ele não terminou. Não precisava.
+Não terminou. Shockwave voltou o olho único para Slayer.
 
 **Shockwave:**
 
-— Eu posso mudar a frequência dos pulsos agora. Em segundos. Eles perderiam o rastro e teriam que começar do zero. Levariam semanas. Talvez nunca achassem de novo.
+— Posso mudar a frequência em segundos. Perderiam o rastro. Precisariam de semanas para encontrá-lo outra vez, se conseguissem. Devo fechar?
 
-Ele virou o olho único para o fundo da ponte.
-
-**Shockwave:**
-
-— Slayer. Eu fecho?
-
-O Slayer se virou para o painel. A ordem que dera quando Gasper apenas varria o céu continuava em vigor; agora havia uma frequência identificada e uma escolha de Rias de não imitar o sinal.
+Slayer se aproximou do painel. A descoberta tornava concreta a situação que já discutira quando Gasper começara a varredura.
 
 **Slayer:**
 
@@ -10120,31 +14295,29 @@ O Slayer se virou para o painel. A ordem que dera quando Gasper apenas varria o 
 
 **Shockwave:**
 
-— Mesmo depois de terem correlacionado o pulso à casa?
+— Mesmo com a ligação entre o pulso e a casa identificada?
 
 **Slayer:**
 
-— Principalmente agora. Eles encontraram um jeito de bater, e ela decidiu não fingir que tem a chave. Se mudarmos a frequência neste momento, estaremos respondendo a essa decisão com uma porta batida na cara.
+— Encontraram como bater à porta. Ela escolheu não fingir que tinha a chave. Mudar tudo agora seria responder batendo a porta na cara dela.
 
 **Price:**
 
-— Você quer que eu vá falar com ela?
+— Quer que eu converse com ela?
 
 **Slayer:**
 
-— Ainda não. Quando falar, quero ouvir o que ela pedir sem o motor do avião por cima. Até lá, ninguém manda recado pelo computador do garoto nem pelo pulso do portal.
-
-O Shockwave piscou o olho único uma vez. Devagar.
+— Ainda não. Quero ouvir o que vai pedir, sem o motor do avião por cima. Até lá, ninguém deixa recado no computador do garoto nem no sinal do portal.
 
 **Shockwave:**
 
 — Entendido.
 
-O Price olhou para o V. O V já estava olhando para ele, com aquele meio sorriso de quem sabia alguma coisa antes de todo mundo.
+Price encontrou V já olhando para ele, com um meio sorriso.
 
 **V:**
 
-— Ele está deixando a porta destrancada, capitão.
+— Está deixando a porta destrancada, capitão.
 
 **Price:**
 
@@ -10152,7 +14325,7 @@ O Price olhou para o V. O V já estava olhando para ele, com aquele meio sorriso
 
 **V:**
 
-— Ele raramente deixa porta destrancada.
+— Não é comum.
 
 **Price:**
 
@@ -10160,61 +14333,54 @@ O Price olhou para o V. O V já estava olhando para ele, com aquele meio sorriso
 
 <!-- fim do capítulo 26 -->
 
+
 ## Capítulo 27 — O que a Baluarte acha
 
 ### A mesa
 
-O Arthur foi quem pediu a reunião. Ninguém esperava.
+Arthur surpreendeu Shockwave ao pedir uma reunião.
 
-Ele não era de pedir reunião. Era de ir até o Slayer e falar, ou de não falar nada. Mas, depois do segundo voo do avião cinza, que tinha dado mais cinco voltas em volta da proa sem dizer uma palavra no rádio, ele foi até o Shockwave e pediu, com a Sylvie no ombro, que juntasse quem quisesse dar opinião.
+Costumava procurar Slayer diretamente, ou guardar para si o que pensava. Depois das cinco voltas do segundo voo, porém, pedira que reunisse quem quisesse opinar. A descoberta da frequência e a recusa de Rias em imitar o sinal deram mais peso ao pedido.
 
 **Shockwave:**
 
-— Opinião sobre o quê?
+— Opinar sobre o quê?
 
 **Arthur:**
 
-— Sobre deixar eles chegarem.
+— Deixar que cheguem até nós.
 
-O Shockwave não respondeu logo. Depois mandou a mensagem.
+Shockwave demorou um instante antes de enviar a mensagem.
 
-Antes da reunião, o Arthur subiu para o convés quatro e ficou um tempo na janela, olhando a cidade, com a Sylvie no ombro.
+Enquanto os outros se organizavam, Arthur subiu à janela do convés quatro. Via a rua da casa pequena, os dois balanços da praça e a antena sobre o prédio velho.
 
-*Você está nervoso*, ela disse.
+*Está nervoso*, disse Sylvie em seu ombro.
 
 *Um pouco.*
 
-*Você já falou com reis. Com asuras. Com o Kezess, na frente de todo mundo.*
+*Já falou diante de reis, asuras, Kezess. Por que agora?*
 
-*É diferente.*
+Arthur acompanhou com os olhos a rua lá embaixo.
 
-*Por quê?*
+*Antes eu pedia alguma coisa para mim. Para nós. Desta vez é por alguém que nem sabe meu nome.*
 
-O Arthur pensou. Lá embaixo, a rua estreita da casa pequena. O parquinho da praça, com dois balanços. O prédio velho, com a antena fina no telhado.
+Sylvie encostou a cabeça em seu rosto, como fazia quando ele era mais novo e não conseguia dormir.
 
-*Porque das outras vezes eu estava pedindo alguma coisa para mim. Para nós. Dessa vez eu estou pedindo para alguém que nem sabe o meu nome.*
+*Ela sabe. Está no quadro: Arthur, ruivo, ao lado de Tessia. Vi pelas câmeras de Shockwave.*
 
-A Sylvie ficou quieta um tempo. Depois encostou a cabeça pequena no rosto dele, do jeito que fazia quando ele era mais novo e não conseguia dormir.
+Ele riu sem esperar.
 
-*Ela sabe o seu nome*, disse a Sylvie. *Está no quadro da parede dela. Arthur. Ruivo. Do lado da Tessia. Eu vi pela câmera do Shockwave.*
+*Então sabe mais do que imaginei.*
 
-O Arthur riu, sem querer.
+*Sobre todos nós. É por isso que Kezess fica bravo.*
 
-*Então ela já me conhece melhor do que eu achava.*
+A reunião aconteceu no convés três, atrás da ponte. Cadeiras de tamanhos diferentes ladeavam a mesa escura; a janela comprida ao fundo mostrava o céu e a cidade. Arthur encontrou mais gente do que esperava.
 
-*Ela conhece todos nós melhor do que a gente acha. É isso que deixa o Kezess bravo.*
+Price deixou o chapéu à frente do lugar escolhido. Ghost permaneceu mascarado junto à parede, de braços cruzados. V trouxe o livro. Kezess ocupou a cabeceira com a naturalidade de quem não concebia outro assento; Windsom ficou atrás dele, segurando o vaso da planta prateada que não gostava de deixar sozinha.
 
-A sala de reunião da Infinity ficava no convés três, atrás da ponte. Tinha uma mesa comprida, de metal escuro, com cadeiras dos dois lados, de tamanhos diferentes, porque a Baluarte tinha gente de tamanhos muito diferentes. Uma janela comprida, na parede do fundo, mostrava o céu e, embaixo, a cidade.
+Anos ainda usava o uniforme de Kuoh — gostara do corte — e sentou de lado, um braço no encosto. Elijah e Tatsuya também vieram. Optimus ficou perto da porta, grande demais para qualquer cadeira, com a cabeça próxima ao teto. Shockwave participava por uma tela, sem abandonar a ponte.
 
-Vieram mais pessoas do que o Arthur esperava.
-
-O Price, de chapéu na mesa. O Ghost, de máscara, encostado na parede, porque não sentava em reunião. O V, com o livro. O Kezess, na cabeceira, porque sentava na cabeceira de qualquer mesa onde estivesse, e o Windsom de pé atrás dele, com a planta prateada no vaso, que ele tinha trazido porque não gostava de deixar sozinha. O Anos, de uniforme da Kuoh ainda, porque dizia que tinha gostado do corte, sentado de lado na cadeira com um braço no encosto. O Elijah. O Tatsuya. O Optimus, que não cabia em cadeira nenhuma e ficou de pé no fundo, perto da porta, com a cabeça quase no teto.
-
-E o Shockwave, no canto, numa tela, porque não saía da ponte.
-
-O Slayer não veio.
-
-Todo mundo sabia que ele não vinha. Mas todo mundo sabia também que ele estava ouvindo.
+Slayer não veio. Todos esperavam a ausência. Todos sabiam que acompanharia a conversa.
 
 **Arthur:**
 
@@ -10224,283 +14390,267 @@ Todo mundo sabia que ele não vinha. Mas todo mundo sabia também que ele estava
 
 — Seja breve.
 
-O Arthur respirou. A Sylvie apertou as garras no ombro dele, de leve.
+As garras de Sylvie apertaram de leve seu ombro.
 
-*Fala do jeito que você me falou ontem*, ela disse. *Do jeito simples.*
-
-**Arthur:**
-
-— A menina lá embaixo, a Rias, passou o mês inteiro tentando descobrir quem a gente é. Ela não atacou ninguém. Não mandou ninguém atrás da gente. Não contou para o Submundo inteiro. Ela fez um quadro na parede, montou uma sala de rádio e alugou um avião. Subiu com os canhões vazios. Pintou o nome dela na porta, pequeno, à mão, torto. Deu nove voltas em volta da nave sem dizer uma palavra. E achou a frequência dos nossos portais e decidiu não usar para fingir que era a gente.
-
-Ele olhou para cada um da mesa.
+*Diga como me disse ontem. Simples.*
 
 **Arthur:**
 
-— Eu acho que ela merece uma resposta.
+— Rias passou um mês tentando descobrir quem somos. Não atacou ninguém, não mobilizou uma força contra nós, não contou ao Submundo inteiro. Montou um quadro, uma sala de rádio, conseguiu um avião. Esvaziou os canhões e pintou um brasão pequeno, à mão. Nove voltas ao redor da nave sem nos chamar. Depois encontrou nossa frequência e recusou a chance de fingir ser um dos nossos.
+
+Olhou os rostos ao redor da mesa.
+
+**Arthur:**
+
+— Acho que merece uma resposta.
 
 ### O Price
 
-O Price foi o primeiro a falar depois do Arthur. Não levantou. Ficou encostado na cadeira, girando o chapéu na mão.
+Price girou o chapéu nas mãos, recostado.
 
 **Price:**
 
-— Eu concordo com o garoto. Mas por outro motivo.
+— Concordo. Por outro motivo: ela vai continuar voltando.
 
 **Arthur:**
 
-— Qual?
+— Mesmo se não fizermos nada?
 
 **Price:**
 
-— Porque ela vai continuar voltando. De qualquer jeito. A gente pode ficar parado aqui o verão inteiro fingindo que não está vendo, e ela vai continuar subindo. Toda manhã. Com o irmão na rampa e a gatinha cheirando o vento. Até alguém lá de baixo, que não é ela, perceber que uma família de demônios anda dando voltas num AC-130 em cima do mar todo dia de manhã e resolver vir ver o que é.
+— Todo dia. Com o irmão na rampa e a menina procurando cheiro no vento. Até alguém perceber que uma família de demônios passa as manhãs circulando sobre o mar num AC-130 e decidir investigar também.
 
-Ele pôs o chapéu na mesa.
+Pousou o chapéu.
 
 **Price:**
 
-— Prefiro falar com ela do que com quem vier depois dela.
+— Prefiro conversar com ela a esperar quem vem depois.
 
 ### O Ghost
 
 **Ghost:**
 
-— Eu não confio no irmão.
+— Não confio no irmão.
 
-Todo mundo virou para a parede. O Ghost não tinha se mexido. Continuava de braços cruzados, de máscara.
+As atenções se voltaram para a parede. Ghost não mudara de posição.
 
 **Ghost:**
 
-— A menina, tudo bem. A menina é honesta. Mas o irmão me viu no mato, a cento e vinte metros, de noite. Ninguém me vê a cento e vinte metros de noite. E ele disse, com essas palavras, que ainda não tinha decidido o que queria.
+— A menina parece honesta. Ele me viu no mato a cento e vinte metros, de noite. E disse que ainda não decidiu o que quer.
 
 **Arthur:**
 
-— Ele estava sendo sincero.
+— Foi sincero.
 
 **Ghost:**
 
-— Exatamente. Ele é um dos quatro que mandam num lugar inteiro. E ele foi sincero com um homem de máscara deitado no mato. Um homem que pode fazer isso, pode fazer qualquer coisa. Se a gente deixar aquele avião chegar, ele vem junto. E ele não vem para tomar chá.
-
-O Price olhou para ele.
+— Justamente. Um dos quatro governantes de um mundo falando assim com um mascarado escondido no escuro. Se recebermos o avião, recebemos esse homem. Não vem só pelo chá.
 
 **Price:**
 
-— Riley. Ele veio com os canhões vazios.
+— Veio sem munição, Riley.
 
 **Ghost:**
 
-— Ele não precisa de canhão, capitão.
+— Ele não precisa de canhão.
 
-Ninguém respondeu a isso.
+Ninguém respondeu imediatamente.
 
 ### O Kezess
 
-O Kezess, na cabeceira, tinha ouvido tudo com o queixo levantado e os dedos cruzados em cima da mesa.
+Kezess mantinha os dedos cruzados sobre a mesa e o queixo erguido.
 
 **Kezess:**
 
-— A ideia toda é indigna.
+— A situação inteira é indigna. Uma criança chega sem convite num carro de ferro voador, ronda nossa casa, e discutimos se merece entrar. Em Epheotus, só se chegava aos asuras quando chamado. Quem insistia não voltava para contar.
 
-**Arthur:**
+**Anos:**
 
-— Indigna?
+— Explica a falta de visitas.
+
+Kezess virou o rosto devagar. Anos continuava acomodado de lado, sorrindo. Já fora rei demônio em outro mundo; não parecia disposto a temer outro rei naquela mesa.
+
+**Anos:**
+
+— Também tive um castelo onde ninguém entrava sem convite. Silencioso, digno. Um tédio.
 
 **Kezess:**
 
-— Uma criança sobe num carro de ferro voador, sem ser convidada, e dá voltas em torno da nossa casa como um cachorro em volta de uma árvore. E a nossa resposta é discutir se ela merece ser recebida. Em Epheotus, ninguém chegava até os asuras sem ser chamado. Quem tentava não voltava para contar.
+— Não compare.
 
 **Anos:**
 
-— E por isso ninguém nunca foi visitar vocês.
+— Tem razão. O meu era menor.
 
-O Kezess virou a cabeça devagar.
-
-O Anos estava sentado de lado, com o braço no encosto, sorrindo, com aquela tranquilidade de quem já tinha sido rei de demônio em outro mundo e não via motivo para ficar nervoso com nenhum outro rei.
+Price cobriu a boca com a mão. Elijah examinou a superfície da mesa. Atrás da cabeceira, Windsom ficou imóvel com o vaso.
 
 **Anos:**
 
-— Eu também já tive um castelo onde ninguém entrava sem ser chamado. Por muito tempo. Era muito silencioso. Muito digno. Muito chato.
+— Ela é demônia. O irmão é um rei demônio. Quero conhecer como vivem aqui, assim como querem nos conhecer. Não vejo indignidade nisso, Lorde Indrath.
 
 **Kezess:**
 
-— Não é a mesma coisa.
+— Aqui você é um rei sem trono.
 
 **Anos:**
 
-— Não. O meu era menor.
+— E você, um dragão de uniforme escolar. Estamos todos fora de lugar.
 
-O Price escondeu a boca atrás da mão. O Elijah olhou para a mesa com muita atenção. O Windsom, atrás da cadeira do Kezess, ficou absolutamente imóvel, com a planta nas mãos.
-
-**Anos:**
-
-— A menina é demônia. O irmão dela é um rei demônio. Eu sou um rei demônio. Eu tenho curiosidade de saber como eles fazem as coisas aqui. Ela tem curiosidade de saber como nós fazemos. Isso não é indigno, Lorde Indrath. Isso é a coisa mais normal do mundo.
-
-**Kezess:**
-
-— Você é um rei sem trono, aqui.
-
-**Anos:**
-
-— E você é um dragão de uniforme de escola. Estamos todos fora do lugar.
-
-O Kezess não respondeu. Olhou para a janela. O Windsom, atrás dele, ergueu o regador e regou a planta. Ninguém soube se era resposta.
+Kezess desviou para a janela. Windsom ergueu o regador e molhou a planta. Ninguém soube interpretar o gesto.
 
 ### O resto
 
-O V falou pouco.
+V falou sem se alongar.
 
 **V:**
 
-— O menino da caixa é bom. O Azazel é bom. A presidente de óculos é muito boa. Eles vão achar o resto sozinhos. É questão de tempo. A gente pode escolher se eles acham com a nossa ajuda ou sem.
+— Gasper é bom. Azazel também. A presidente do conselho é muito boa. Vão descobrir o restante. Podemos decidir se será com nossa ajuda.
 
-Deadpool apareceu na porta com dois copos de café e um pacote de biscoito de morango. Tinha vindo atraído pela reunião e ficado do lado de fora até ouvir a última frase de V.
+Deadpool apareceu na porta com dois cafés e biscoitos de morango. Ouvira a última frase do corredor.
 
 **Deadpool:**
 
-— Se a votação for sobre esconder a casa de uma garota que já achou a casa, meu voto é para economizar cortina. E alguém pode avisar o piloto que aqui dentro tem um robô enorme? Eu queria ver a cara dele, mas não quero que ele desmaie em cima do manche.
+— Se a votação é sobre esconder a casa de quem já encontrou a casa, voto por economizar cortina. E avisem o piloto sobre o robô enorme. Quero ver a cara dele, mas não desmaiado no manche.
 
 **Optimus:**
 
-— Eu consigo esperar fora do hangar, se isso ajudar.
+— Posso esperar fora do hangar.
 
-O humor saiu do rosto de Wade por um instante.
+Wade perdeu o sorriso por um instante.
 
 **Deadpool:**
 
-— Não era para te mandar embora, grandão. Era para não receber visita com susto. A gente sabe fazer isso sem apagar metade da sala?
+— Não quis expulsar você, grandão. Só receber a visita sem susto. Conseguimos fazer isso sem apagar metade da sala?
 
-Price tomou um dos cafés. Arthur percebeu que ninguém tinha feito a pergunta daquele jeito até então.
+Price pegou um dos cafés. Arthur percebeu que ninguém tinha colocado a questão daquela maneira.
 
-O Tatsuya, que tinha passado a reunião inteira de braços cruzados, calado, disse só uma coisa.
+Tatsuya, calado até então, descruzou os braços.
 
 **Tatsuya:**
 
-— Se eles subirem, eu quero estar no hangar.
+— Quero estar no hangar se subirem.
 
 **Price:**
 
-— Para quê?
+— Por quê?
 
 **Tatsuya:**
 
-— Para ver a cara do piloto quando o avião parar sozinho.
+— Para ver o piloto quando o avião parar sozinho.
 
-O Elijah disse que não sabia. Que tinha sentado na mesma sala de aula que o Kiba e a Xenovia um mês inteiro, e que eles eram boas pessoas, mas que isso não queria dizer que o mundo deles era bom.
+Elijah não tinha uma posição tão clara.
 
-E o Optimus, lá do fundo, com a cabeça quase no teto, demorou muito para falar. Quando falou, a sala inteira parou.
+**Elijah:**
+
+— Passei um mês na mesma sala que Kiba e Xenovia. São boas pessoas. Isso não me diz se o mundo deles também é. Não sei o que escolher.
+
+Optimus demorou a falar. Quando sua voz veio do fundo, os outros pararam para ouvir.
 
 **Optimus:**
 
-— Eu já estive do lado de quem chega sem ser chamado. Num planeta que não era o meu, numa guerra que não era deles. E o que eu lembro é de quem abriu a porta.
+— Já fui quem chegou sem convite. A um planeta que não era meu, trazendo uma guerra que não era deles. O que lembro é de quem abriu a porta.
 
-Ele não disse mais nada.
+Não acrescentou nada.
 
 ### Depois da mesa
 
-A reunião acabou sem ninguém dizer que tinha acabado. As pessoas foram se levantando, uma de cada vez, saindo pela porta. O Optimus saiu abaixado, para não bater no batente. O Anos saiu assobiando. O Kezess saiu por último, sem olhar para ninguém, com o Windsom e a planta atrás.
+A reunião se desfez aos poucos, sem anúncio. Optimus se abaixou para atravessar a porta; Anos saiu assobiando. Kezess foi o último a deixar a sala, acompanhado por Windsom e a planta.
 
-No corredor, longe da sala, o Kezess parou de repente. O Windsom parou também, um passo atrás, como sempre.
-
-**Kezess:**
-
-— Windsom.
-
-**Windsom:**
-
-— Meu senhor.
+Mais adiante no corredor, parou.
 
 **Kezess:**
 
-— O rei demônio sem trono me chamou de dragão de uniforme de escola.
+— O rei sem trono me chamou de dragão de uniforme escolar.
 
 **Windsom:**
 
-— Chamou, meu senhor.
+— Sim, meu senhor.
 
 **Kezess:**
 
-— Na frente de todos.
+— Diante de todos.
 
 **Windsom:**
 
-— Na frente de todos, meu senhor.
+— Diante de todos.
 
-O Kezess ficou parado, olhando para a parede do corredor, que não tinha nada para olhar.
+Kezess encarou a parede vazia.
 
 **Kezess:**
 
 — Ele não estava errado.
 
-O Windsom não respondeu. Não sabia se devia responder. Em muitos séculos servindo o Kezess, era a primeira vez que ouvia aquelas três palavras juntas, naquela ordem.
+Windsom não respondeu. Em séculos de serviço, não se lembrava de ouvir aquela admissão assim.
 
 **Kezess:**
 
-— Eu passei um mês sentado numa sala de aula, Windsom. Corrigindo um professor de história que não sabia o nome de uma dinastia. Comendo arroz numa bandeja de plástico. Vestindo isso.
+— Passei um mês numa sala de aula. Corrigi um professor que não sabia o nome de uma dinastia. Comi arroz numa bandeja de plástico.
 
-Ele puxou de leve a manga da túnica, onde, lá na cidade, a camuflagem desenhava um uniforme de terceiro ano.
+Puxou a manga da túnica, sobre a qual a camuflagem desenhava um uniforme de terceiro ano quando descia à cidade.
 
 **Kezess:**
 
-— E a menina sobe num avião de ferro para nos ver. E eu chamo isso de indigno.
+— E chamo de indigna uma menina que sobe para nos ver.
 
 **Windsom:**
 
-— O senhor quer que eu diga alguma coisa, meu senhor?
+— Deseja que eu diga alguma coisa?
 
 **Kezess:**
 
 — Não.
 
-Ele voltou a andar. Dois passos. Três. Parou de novo, sem virar.
+Deu três passos e parou outra vez, sem olhar para trás.
 
 **Kezess:**
 
-— Rega a planta.
+— Regue a planta.
 
 **Windsom:**
 
-— Eu reguei há uma hora, meu senhor.
+— Reguei há uma hora.
 
 **Kezess:**
 
-— Rega de novo.
+— Regue de novo.
 
-O Windsom regou. E, pela primeira vez em muito tempo, sorriu um pouco, de costas para o seu senhor, onde ele não podia ver.
+Windsom obedeceu. De costas para o senhor, permitiu-se um pequeno sorriso.
 
 ---
 
-No convés quatro, o Price encontrou o Ghost na janela, de máscara, olhando a cidade.
+Price encontrou Ghost à janela do convés quatro.
 
 **Price:**
 
-— Você não gostou da reunião.
+— Não gostou da reunião.
 
 **Ghost:**
 
-— Eu não gosto de reunião.
+— Não gosto de reuniões.
 
 **Price:**
 
-— Você não gostou dessa em especial.
+— Dessa, menos ainda.
 
-O Ghost ficou quieto um tempo.
+Ghost deixou passar um momento.
 
 **Ghost:**
 
-— Eu disse o que eu acho, capitão. E vou continuar achando. O irmão é perigoso.
+— Falei o que penso. O irmão é perigoso. Continuo pensando.
 
 **Price:**
 
-— Eu sei que é.
+— Eu também sei que é.
 
 **Ghost:**
 
-— Então por que o senhor está a favor?
+— E quer recebê-lo?
 
-O Price tirou o chapéu, olhou para dentro dele como se tivesse alguma coisa escrita, e pôs de volta.
+Price tirou o chapéu, olhou para dentro e o recolocou.
 
 **Price:**
 
-— Porque perigoso não quer dizer inimigo, Riley. Eu também sou perigoso. Você também. Aquele homem de armadura que fica na janela da ponte é a coisa mais perigosa que eu já conheci, e eu confio a minha vida a ele todo dia.
+— Perigoso não significa inimigo, Riley. Nós dois somos perigosos. O homem de armadura na ponte é o mais perigoso que conheci, e confio minha vida a ele todo dia.
 
 **Ghost:**
 
@@ -10508,31 +14658,31 @@ O Price tirou o chapéu, olhou para dentro dele como se tivesse alguma coisa esc
 
 **Price:**
 
-— É. Ele é nosso. O irmão da menina, não. Ainda.
+— Ele é nosso. O irmão dela ainda não.
 
-O Ghost virou a cabeça. A máscara não mostrava nada. Mas o Price conhecia o Ghost fazia muito tempo.
+Ghost virou o rosto. A máscara escondia sua expressão, mas Price não precisava vê-la.
 
 **Ghost:**
 
-— "Ainda."
+— Ainda.
 
 **Price:**
 
-— Você aprendeu essa palavra com o chefe, igual a mim.
+— Aprendemos a palavra com a mesma pessoa.
 
 ### As férias
 
-Enquanto a mesa falava, lá embaixo, em Kuoh, as férias continuavam.
+Enquanto discutiam na Infinity, Kuoh seguia em férias.
 
-O Dante estava no sorvete. Duas da tarde. Morango. O senhor da esquina já nem perguntava mais. A moça do balcão, uma estudante da universidade que trabalhava ali no verão, tinha começado a separar a casquinha antes de ele chegar.
+Às duas, Dante chegou à sorveteria. O vizinho da esquina já desistira de comentar o hábito; a universitária que trabalhava no balcão durante o verão separava a casquinha antes de vê-lo entrar.
 
 **Moça do sorvete:**
 
-— O de sempre?
+— Morango, como sempre?
 
 **Dante:**
 
-— O de sempre. E um de chocolate para viagem.
+— E um de chocolate para levar.
 
 **Moça do sorvete:**
 
@@ -10540,151 +14690,123 @@ O Dante estava no sorvete. Duas da tarde. Morango. O senhor da esquina já nem p
 
 **Dante:**
 
-— Para o meu irmão. Ele vai dizer que não quer. E vai comer inteiro.
+— Meu irmão. Vai recusar e depois comer inteiro.
 
-No terreno baldio do fim do quarteirão, o Leo estava jogando bola com os três do primeiro ano. Tinha começado a jogar um pouco menos mal. De propósito também. Os três estavam muito orgulhosos dele.
+No terreno baldio, Leo começara a jogar um pouco menos mal. Também de propósito. Os três alunos do primeiro ano acompanhavam o progresso com orgulho.
 
 **Aluno do primeiro ano:**
 
-— Viu? Com a parte de dentro do pé!
+— Viu? A parte de dentro do pé!
 
 **Leo:**
 
-— Vocês são ótimos professores.
+— Aprendi com bons professores.
 
 **Aluno do primeiro ano:**
 
 — A gente sabe.
 
-E, no parquinho da praça do lado da escola, a Ellie estava sentada no balanço. Do lado dela, no balanço vizinho, estava a Asia.
+Na praça junto à escola, Ellie e Asia ocupavam os dois balanços. Tinham se conhecido ali no começo do mês, quando Asia tirara uma farpa do dedo dela sem fazer perguntas. Desde então, voltavam para conversar ou apenas balançar.
 
-As duas tinham se conhecido no começo do mês, naquele mesmo parquinho, quando a Asia ajudou a Ellie a tirar uma farpa do dedo sem perguntar nada. Tinham voltado lá muitas vezes desde então. Às vezes conversavam. Às vezes só balançavam.
-
-Naquela tarde, a Asia estava de jaqueta verde-oliva. Cheirava a óleo de avião.
+Naquela tarde, Asia ainda vestia a jaqueta verde-oliva e cheirava a óleo de avião.
 
 **Ellie:**
 
-— Você está cansada.
+— Está cansada.
 
 **Asia:**
 
-— Um pouco. A gente acorda muito cedo agora.
+— Acordamos muito cedo agora.
 
 **Ellie:**
 
 — Para quê?
 
-A Asia pensou. Não sabia o que podia dizer. Não sabia quem a Ellie era. Sabia só que era a irmã de um dos alunos do intercâmbio, o de cabelo ruivo, e que tinha o cabelo castanho-claro e os olhos parecidos com os dele.
+Asia procurou uma resposta. Conhecia Ellie como irmã do intercambista ruivo, de olhos parecidos com os dele; não sabia quanto podia contar.
 
 **Asia:**
 
-— Para tentar conhecer umas pessoas.
+— Estamos tentando conhecer umas pessoas.
 
 **Ellie:**
 
-— E elas não querem?
+— Elas não querem?
 
 **Asia:**
 
-— A gente não sabe ainda.
+— Ainda não sabemos.
 
-A Ellie balançou um pouco mais alto. Depois parou, arrastando o pé na areia.
+Ellie ganhou um pouco de altura, depois freou os pés na areia.
 
 **Ellie:**
 
-— Eu acho que elas querem.
-
-A Asia olhou para ela.
+— Acho que querem.
 
 **Asia:**
 
 — Por quê?
 
-A Ellie deu de ombros, do jeito que o Arthur dava de ombros quando não queria explicar.
+Ela deu de ombros, como Arthur fazia quando não queria explicar.
 
 **Ellie:**
 
-— Porque é muito difícil ficar tanto tempo do lado de alguém e não querer conhecer.
+— É difícil passar tanto tempo perto de alguém sem querer conhecer.
 
-Ela pulou do balanço, acenou e foi embora correndo, pela rua estreita, na direção da casa pequena de dois andares.
-
-A Asia ficou olhando ela ir. Depois olhou para o céu. Para o lado do mar.
+Saltou do balanço, acenou e correu na direção da casa pequena. Asia a acompanhou com os olhos antes de olhar para o céu sobre o mar.
 
 ### Uma ligação do Submundo
 
-Na casa de seis andares, no quarto de hóspedes do último andar, o Sirzechs estava sentado na beira da cama com o celular na orelha, ouvindo.
-
-Fazia vinte minutos que ele ouvia. Do outro lado, uma voz velha, educada, cheia de pausas compridas, falava das famílias. Das que tinham vindo para a festa e voltado para casa sem festa. Das que estavam perguntando. Das que estavam começando a perguntar alto. De um boato, pequeno ainda, que andava pelos corredores: que o Lúcifer tinha ido para o mundo humano e não voltado, e que a irmã dele estava metida em alguma coisa.
+No quarto de hóspedes do último andar, Sirzechs ouvia o telefone havia vinte minutos. A voz idosa, educada e cheia de pausas falava das famílias que tinham viajado para a festa cancelada. Algumas já perguntavam alto por que Lúcifer continuava no mundo humano. Circulava um boato: sua irmã estava envolvida em alguma coisa.
 
 **Sirzechs:**
 
-— Ela não está metida em nada.
+— Rias não está metida em nada.
 
-A voz do outro lado fez uma pausa comprida.
-
-**Sirzechs:**
-
-— Eu sei que eles estão perguntando. Eu vou responder. Quando eu tiver resposta.
-
-Outra pausa. Mais curta.
+Veio uma pausa comprida.
 
 **Sirzechs:**
 
-— Não. Ninguém precisa vir. Ninguém. Se alguém aparecer em Kuoh sem eu ter chamado, eu vou considerar que essa pessoa não confia no Lúcifer. E vou lembrar disso.
+— Sei que querem explicações. Vou responder quando tiver uma resposta.
 
-Ele disse aquilo sorrindo. A voz do outro lado não respondeu por um bom tempo.
+Outra pausa, menor.
+
+**Sirzechs:**
+
+— Não precisa vir ninguém. Se alguém aparecer em Kuoh sem meu convite, vou entender que não confia em Lúcifer. E vou me lembrar.
+
+Disse sorrindo. O interlocutor ficou calado por bastante tempo.
 
 **Sirzechs:**
 
 — Duas semanas. Talvez menos. Obrigado.
 
-Desligou. Ficou com o celular na mão, olhando a tela apagada.
-
-Bateram na porta. Antes de ele responder, a porta abriu um pouco, e o Issei pôs a cabeça para dentro, com uma bandeja na mão. Duas xícaras de chá e um prato de biscoito.
+Desligou e permaneceu com o celular na mão. Bateram à porta; Issei apareceu com uma bandeja de chá e biscoitos.
 
 **Issei:**
 
-— A mãe mandou. Ela disse que o senhor estava falando no telefone fazia muito tempo e que gente que fala muito no telefone fica com a garganta seca.
+— Minha mãe mandou. Disse que tanto telefone seca a garganta.
 
-O Sirzechs olhou para a bandeja. Depois riu, de verdade, e fez sinal para ele entrar.
+Sirzechs riu de verdade e o chamou para dentro.
 
 **Sirzechs:**
 
-— A sua mãe é uma mulher muito sábia, Issei-kun.
+— Sua mãe é uma mulher sábia.
 
-O Issei pôs a bandeja na mesinha e ficou parado do lado, sem saber se devia sair.
+Issei deixou a bandeja na mesa e hesitou antes de sair.
 
 **Issei:**
 
-— Era do Submundo?
+— Era do Submundo? Estão bravos?
 
 **Sirzechs:**
 
-— Era.
+— Curiosos. É pior.
 
-**Issei:**
-
-— Eles estão bravos?
+Pegou uma xícara.
 
 **Sirzechs:**
 
-— Estão curiosos. É pior.
-
-Ele pegou uma xícara. Tomou um gole.
-
-**Sirzechs:**
-
-— Issei-kun. Posso te pedir uma coisa?
-
-**Issei:**
-
-— Claro.
-
-**Sirzechs:**
-
-— Quando a gente subir, se alguma coisa der errado, se alguém lá de cima fizer alguma coisa que a gente não espera, você fica do lado da Rias. Não do meu. Do dela. Eu me viro.
-
-O Issei não precisou pensar.
+— Preciso pedir uma coisa. Quando subirmos, se algo der errado, fique com Rias. Não comigo. Eu me viro.
 
 **Issei:**
 
@@ -10692,79 +14814,63 @@ O Issei não precisou pensar.
 
 **Sirzechs:**
 
-— Eu sei. Eu só queria ouvir.
+— Sei. Queria ouvir.
 
 ### O que o Slayer escuta
 
-Na ponte, o Slayer estava na janela grande. Como sempre.
+Na ponte, Slayer estava diante da janela. Ao lado, a transcrição da reunião passava pela tela, fala após fala, sem áudio. Em outra, menor, aparecia a praça: Arthur pedira a Shockwave que acompanhasse o lugar onde Ellie brincava. A última legenda continuava visível.
 
-Na tela do painel, do lado dele, a reunião do convés três estava passando sem som, só as falas escritas, uma embaixo da outra, conforme o Shockwave transcrevia. O Arthur. O Price. O Ghost. O Kezess. O Anos. O V. O Tatsuya. O Elijah. O Optimus.
-
-E, numa tela menor, no canto, a câmera de rua que o Shockwave deixava apontada para o parquinho da praça, porque a Ellie brincava lá e o Arthur tinha pedido. A legenda dessa tela também estava ligada. Tinha uma frase só, a última.
-
-*Porque é muito difícil ficar tanto tempo do lado de alguém e não querer conhecer.*
-
-O Shockwave tinha o olho único virado para o Slayer.
+*É difícil passar tanto tempo perto de alguém sem querer conhecer.*
 
 **Shockwave:**
 
-— A reunião terminou. Sem consenso. Quatro a favor de receber, dois contra, três sem posição.
+— A reunião terminou sem consenso. Há apoio ao convite, oposição e ressalvas. Alguns querem participar da recepção sem declarar uma posição.
 
-O Slayer não se mexeu.
-
-**Shockwave:**
-
-— O avião deve subir de novo amanhã cedo. Pelo padrão, esse vai ser o terceiro voo. Pelo que eu reconstruí das conversas no prédio velho, a observadora principal pretende falar no rádio dessa vez.
-
-Silêncio.
+Slayer continuou olhando para fora.
 
 **Shockwave:**
 
-— Você quer que eu prepare alguma coisa?
+— O terceiro voo deve acontecer amanhã. Pelas conversas no prédio velho, Rias pretende transmitir desta vez. Devo preparar alguma coisa?
 
-O Slayer olhou para a tela pequena do canto. O balanço ainda se mexia no parquinho vazio.
+O comandante olhou a tela menor. O balanço ainda se movia, vazio.
 
 **Slayer:**
 
-— A sala de reunião ficou cheia. Faltou perguntar aos sessenta e oito que vão encontrar os colegas do outro lado da rampa.
+— A sala ficou cheia, mas faltou ouvir os sessenta e oito que vão encontrar os colegas do outro lado da rampa.
 
 **Shockwave:**
 
-— Quer uma segunda reunião?
+— Outra reunião?
 
 **Slayer:**
 
-— Não. Pergunta a Price quem aceita recebê-los no hangar, se houver convite. Ninguém será posto na frente deles só para provar que a Baluarte não tem medo.
+— Peça a Price para saber quem quer recebê-los, se houver convite. Ninguém vai ser colocado na frente da visita para demonstrar coragem.
 
 **Shockwave:**
 
-— E a resposta para a aeronave?
+— E a resposta ao avião?
 
 **Slayer:**
 
-— Primeiro vou ouvir o que Rias tem a dizer. Com a voz dela, como prometeu.
+— Primeiro quero ouvir Rias. Com a própria voz, como prometeu.
 
-O Shockwave piscou o olho único uma vez e deixou as duas telas abertas.
+Shockwave confirmou e manteve as duas telas abertas.
 
 ### A véspera
 
-Naquela noite, na casa de seis andares, a Rias não abriu o caderno.
+À noite, Rias deixou o caderno fechado. Sabia o que dizer desde a conversa com Issei à beira da cama, embora ainda lhe faltasse coragem para transformar a frase em uma decisão.
 
-Ela sabia o que ia dizer. Tinha sabido desde a conversa com o Issei na beira da cama. Só não tinha tido coragem de escrever de vez.
-
-Ela desceu para a cozinha às onze, de pijama, para pegar um copo d'água, e encontrou a Akeno sentada na mesa, no escuro, com uma xícara de chá na frente.
+Às onze, desceu de pijama para buscar água. Akeno estava na cozinha escura, com uma xícara à frente.
 
 **Akeno:**
 
-— Também não consegue dormir?
+— Não consegue dormir?
 
 **Rias:**
 
 — Consigo. Não quero.
 
-As duas riram. Era a mesma conversa do telhado, ao contrário.
-
-A Rias sentou do outro lado da mesa. A Akeno empurrou a xícara para ela. A Rias tomou um gole e devolveu.
+Riram da conversa do telhado, agora invertida. Rias se sentou, recebeu a xícara que a amiga empurrou, bebeu um gole e a devolveu.
 
 **Akeno:**
 
@@ -10772,29 +14878,21 @@ A Rias sentou do outro lado da mesa. A Akeno empurrou a xícara para ela. A Rias
 
 **Rias:**
 
-— Amanhã eu falo.
+— Amanhã. Primeiro no guarda, depois nas outras frequências. Por último, na do estalo.
 
 **Akeno:**
 
-— No guarda?
+— Se não responderem?
 
 **Rias:**
 
-— Primeiro no guarda. Depois em todas as da lista. Depois na altura do estalo.
+— Voltamos. Até meu irmão precisar ir embora ou se cansarem de me ouvir.
+
+Akeno girou a xícara entre os dedos.
 
 **Akeno:**
 
-— E se ninguém responder?
-
-**Rias:**
-
-— Então a gente volta no dia seguinte. E no outro. Até o meu irmão ter que voltar para o Submundo, ou até eles se cansarem de ouvir a minha voz.
-
-A Akeno girou a xícara na mesa, devagar.
-
-**Akeno:**
-
-— Rias. Eu nunca te disse isso. Mas quando você começou o quadro da parede, eu achei que era bobagem. Achei que você estava procurando alguma coisa para fazer, porque o mês tinha sido difícil e você não queria pensar no resto.
+— Quando começou aquele quadro, achei bobagem. Pensei que procurava uma distração depois do mês difícil que tivemos. Algo para não pensar no restante.
 
 **Rias:**
 
@@ -10804,239 +14902,184 @@ A Akeno girou a xícara na mesa, devagar.
 
 — Não era.
 
-Ela empurrou a xícara de volta.
+Empurrou o chá outra vez.
 
 **Akeno:**
 
-— Dorme. Amanhã eu quero que a primeira voz que eles ouçam de nós seja uma voz descansada.
+— Vá dormir. Quero que a primeira voz que escutem seja de alguém descansado.
 
-A Rias dormiu. Pouco. Mas dormiu.
+Rias dormiu pouco. Mas dormiu.
 
 <!-- fim do capítulo 27 -->
+
 
 ## Capítulo 28 — Aqui é Rias Gremory
 
 ### O terceiro voo
 
-O terceiro voo subiu às seis e dez de uma quinta-feira com nuvem.
+Decolaram às seis e dez de uma quinta-feira, sob nuvens altas e finas. Azazel olhou para elas com desagrado: já não enxergava a nave com céu limpo, não precisava de outra dificuldade. Sirzechs garantiu que as nuvens não o atrapalhavam.
 
-Não muita. Umas nuvens altas, finas, espalhadas pelo céu como algodão puxado. O Azazel não gostou. Disse que nuvem atrapalhava ver, e que ele já não via nada sem nuvem. O Sirzechs disse que, para ele, nuvem não atrapalhava. O Azazel disse que isso não ajudava em nada.
+**Azazel:**
 
-Ninguém falou muito na decolagem. Ninguém falou muito no caminho. A Rias estava sentada na frente do painel de rádio, de jaqueta verde, de fone, com o caderno fechado no colo. Não precisava mais dele aberto. Tinha decorado.
+— Isso não melhora a minha situação.
 
-O Gasper estava do lado, com as mãos nos dois teclados, conferindo pela décima vez as frequências que estavam abertas. Todas as da lista. E mais uma, nova, que ele tinha programado na véspera, com o Azazel olhando por cima do ombro: a altura do estalo.
+A decolagem e o trajeto foram silenciosos. Rias usava a jaqueta verde, os fones, o caderno fechado no colo. Sabia o que diria. Ao lado, Gasper conferia os canais da lista e aquele que programara na véspera sob a supervisão de Azazel: a frequência do estalo.
 
 **Gasper (no fone):**
 
-— Buchou. O guarda está pronto. As outras estão prontas. A do estalo está pronta.
+— Guarda pronto, Buchou. As outras faixas também. E a do pulso.
 
 **Rias (no fone):**
 
-— Obrigada, Gasper.
+— Obrigada.
 
 **Gasper (no fone):**
 
-— Q-quando a senhora falar, eu vou mandar a sua voz em todas ao mesmo tempo. Uma depois da outra, bem rápido. Igual a gente escuta. Só que ao contrário.
+— Depois do guarda, posso distribuir a gravação pelas outras. A mesma mensagem para todas.
 
-**Rias (no fone):**
+Ela confirmou. Issei, junto à janela, anotou:
 
-— Ao mesmo tempo é melhor.
-
-**Gasper (no fone):**
-
-— Eu sei. Eu fiz ao mesmo tempo.
-
-O Issei estava na janelinha do lado. Com o caderno aberto. Anotou a hora.
-
-*6:31. A Buchou está calma. Eu não.*
+*6:31. Buchou está calma. Eu não.*
 
 ### No ponto
 
-**Azazel (no fone):**
-
-— Estamos no ponto. Três mil metros. Começando a volta. Inclinação mínima. Lúcifer?
-
-**Sirzechs (no fone):**
-
-— Ela está aqui. Do mesmo lugar. Do nosso lado direito.
+Azazel anunciou a chegada a três mil metros e iniciou uma curva com a menor inclinação possível.
 
 **Azazel (no fone):**
 
-— A silhueta?
+— Lúcifer?
 
 **Sirzechs (no fone):**
 
-— Na janela. Como sempre.
+— Mesmo lugar. À direita.
 
-A Rias tirou o caderno do colo e pôs em cima do painel, do lado do botão do rádio de fora. Olhou para o botão. Era só um botão. Quadrado, preto, gasto no meio, de tanta gente que tinha apertado antes dela, em outras guerras, em outros céus.
+**Azazel (no fone):**
+
+— E a pessoa na janela?
+
+**Sirzechs (no fone):**
+
+— Continua lá.
+
+Rias deixou o caderno sobre o painel. O botão do rádio era preto, quadrado, gasto no centro. Outras mãos o tinham pressionado em outros céus, durante guerras que ela desconhecia.
 
 **Rias (no fone):**
 
-— Todo mundo.
+— Vou falar agora. No rádio externo, só eu e meu irmão. Se responderem, deixem comigo. Se não responderem, voltamos para casa e tentamos amanhã.
 
-O fone ficou em silêncio.
+Pela abertura da sala dos sensores, Issei viu os sinais de confirmação: Xenovia junto ao canhão, Asia ao lado, Koneko presa pelo cabo na traseira. Kiba se voltou da cabine e ergueu o polegar pelo vidro.
 
-**Rias (no fone):**
-
-— Eu vou falar agora. Ninguém fala no rádio de fora além de mim e do meu irmão. Se eles responderem, ninguém responde por mim. Se eles não responderem, ninguém diz nada. A gente volta para casa e tenta amanhã.
-
-Polegares para cima por todo o avião. O Issei viu pela janelinha da sala dos sensores: a Xenovia, do lado do canhão grande, com a mão levantada. A Asia, do lado dela. Lá atrás, a Koneko, na rampa, de pé, presa pelo cabo. O Kiba, na cabine, virou a cabeça e fez o sinal para a sala dos sensores pelo vidro.
-
-A Rias respirou fundo.
-
-E apertou o botão.
+Rias respirou e apertou o botão.
 
 ### O guarda
 
 **Rias (no rádio):**
 
-— Aqui é Rias Gremory.
+— Aqui é Rias Gremory. Chamo a nave sobre o mar, junto à cidade de Kuoh. Sei que estão aí. Não consigo vê-los, mas meu irmão consegue. Ele está comigo.
 
-A voz dela saiu firme. O Issei não sabia como. Ele estava tremendo, e não era ele quem estava falando.
+A voz saiu firme. Issei tremia, embora não fosse ele quem falasse.
 
-**Rias (no rádio):**
-
-— Eu estou chamando a nave que está parada em cima do mar, ao lado da cidade de Kuoh. Eu sei que vocês estão aí. Eu não consigo ver vocês. Mas o meu irmão consegue, e ele está aqui comigo.
-
-Ela soltou o botão. Esperou. Um segundo. Dois. Cinco. Dez.
-
-Chiado.
-
-Ela apertou de novo.
+Rias soltou o botão. Esperou dez segundos. Só veio estática.
 
 **Rias (no rádio):**
 
-— Este avião está desarmado. Os canhões estão vazios. Não tem nenhuma munição a bordo. Nós não viemos brigar.
+— Este avião está desarmado. Os canhões estão vazios e não há munição a bordo. Não viemos lutar.
 
-Soltou. Esperou.
+Gasper examinou as telas. Nenhuma resposta.
 
-Chiado.
-
-O Gasper estava de olhos grudados nas telas. Todas as frequências. Todos os riscos. Nada.
-
-**Gasper (no fone, baixinho):**
+**Gasper (no fone):**
 
 — Nada, Buchou.
 
-A Rias assentiu, sem olhar para ele. Apertou de novo.
+Ela assentiu e tornou a transmitir.
 
 **Rias (no rádio):**
 
-— Faz um mês que vocês estão na minha cidade. Vocês entraram na minha escola. Sessenta e oito. Vocês moram numa casa de dois andares que não cabe ninguém. Vocês serviram chá para mim e para o Azazel. Vocês compraram sundae para um dos meus. Vocês fizeram um homem muito perigoso dar um passo para trás sem levantar a mão. E vocês não machucaram ninguém.
+— Estão na minha cidade há um mês. Sessenta e oito de vocês entraram na minha escola. Moram numa casa de dois andares onde não caberiam. Serviram chá para mim e para Azazel. Compraram um sundae para um dos meus amigos. Fizeram um homem perigoso recuar sem levantar a mão. E não feriram ninguém.
 
-Ela parou. Engoliu.
+Engoliu antes de continuar.
 
 **Rias (no rádio):**
 
-— Eu não sei quem vocês são. Eu não sei de onde vocês vieram. Eu não sei por que estão aqui. Mas eu sei que vocês sabem quem eu sou. E eu acho justo que eu saiba quem vocês são.
+— Não sei quem são, de onde vieram ou por que estão aqui. Mas vocês sabem quem eu sou. Acho justo que eu também possa conhecê-los.
 
-Soltou.
-
-Chiado.
+Soltou o botão. O chiado ocupou o espaço outra vez.
 
 ### Todas as frequências
 
-A Rias falou de novo, e de novo, e de novo.
+Rias repetiu o chamado. Gasper o distribuiu pelas faixas da lista: públicas, atribuídas a bases e porta-aviões, identificadas por códigos ou antigas demais para ainda terem o mesmo uso. A voz atravessou aquela manhã por canais que nunca tinham sido feitos para uma apresentação entre vizinhos.
 
-O Gasper mandava a voz dela em todas as frequências da lista. Todas. As públicas, as de base aérea, as de porta-aviões, as que mudavam toda hora, as de nome-código, as de países que não existiam mais. A voz da Rias Gremory atravessou o céu daquela manhã em mais faixas do que qualquer voz já tinha atravessado de uma vez, e em algum lugar, muito longe, num aeroporto militar de algum país, um operador de rádio de plantão levantou a cabeça, ouviu uma moça falando japonês com uma calma estranha sobre uma nave e um sundae, achou que era brincadeira de algum radioamador e anotou no livro de ocorrências, por obrigação.
+Muito longe, num aeroporto militar, um operador ouviu a jovem falando japonês sobre uma nave e um sundae. Supôs uma brincadeira de radioamador e a registrou no livro de ocorrências, por obrigação.
 
-Na sala do rádio do prédio velho, a Sona também ouviu. Não pela linha direta da Torre Kuoh. Pelo alto-falante da mesa, que o Gasper tinha deixado ligado no guarda antes de sair, para ela não ficar sozinha com o chiado.
+Sona escutou pelo alto-falante que Gasper deixara no guarda, não pela linha direta da Torre Kuoh. Estava à janela com uma xícara, observando o ponto cinza circular sobre o mar. Atrás dela, a voz de Rias preencheu a sala vazia.
 
-Ela estava de pé na frente da janela, com a xícara de chá na mão, olhando o pontinho cinza dando volta lá longe, em cima do mar. E a voz da Rias saía do alto-falante atrás dela, enchendo a sala vazia.
+*Estão na minha cidade há um mês.*
 
-"Faz um mês que vocês estão na minha cidade."
+Pousou a xícara no parapeito.
 
-A Sona pôs a xícara no parapeito. Devagar.
+*Não feriram ninguém.*
 
-"Vocês não machucaram ninguém."
+Tirou os óculos e os limpou na blusa, sem necessidade.
 
-Ela tirou os óculos. Limpou na barra da blusa, sem precisar.
+*Acho justo que eu também possa conhecê-los.*
 
-"Eu acho justo que eu saiba quem vocês são."
+Recolocou os óculos.
 
-Pôs os óculos de volta. Ficou olhando o céu vazio do lado do avião.
+**Sona:**
 
-**Sona (sozinha):**
+— Responda. Ela merece uma resposta.
 
-— Responde.
+Nada mudou no rádio. Sona sentou à mesa, pegou uma folha e começou a registrar cada frase, com seu horário. Se algum dia perguntassem o que Rias dissera, alguém teria anotado.
 
-Ninguém respondeu.
+O radioamador de Hokkaido também ouviu. Permaneceu com os fones depois que a transmissão acabou e contou ao amigo de Okinawa à noite. Passaram duas horas tentando imaginar do que se tratava.
 
-**Sona (sozinha):**
-
-— Responde para ela. Ela merece.
-
-O chiado continuou.
-
-A Sona voltou para a mesa, sentou na cadeira do Gasper, pegou o lápis e começou a anotar a hora de cada frase da Rias, uma por uma, numa folha nova, na letra pequena e certinha. Não sabia para quê. Para alguém ter anotado. Para, se um dia alguém perguntasse o que a Rias Gremory tinha dito naquela manhã, ter um papel com tudo.
-
-O senhor de Hokkaido também ouviu. Ficou com o fone na orelha muito tempo depois que a voz parou. Não anotou nada. Mas contou para o amigo de Okinawa naquela noite, e os dois passaram duas horas tentando adivinhar o que era.
-
-Lá em cima, ninguém respondeu.
+Da nave não veio nada.
 
 **Rias (no rádio):**
 
-— Aqui é Rias Gremory. Eu estou aqui. Eu vou voltar.
+— Aqui é Rias Gremory. Estou aqui. Vou voltar.
 
-Chiado.
+Xenovia mantinha as mãos apoiadas na alavanca do canhão vazio. Olhava para o céu à direita, sem encontrar o que Sirzechs via.
 
-Nos canhões, a Xenovia estava com as duas mãos na alavanca do canhão grande, vazio, olhando pela janelinha lateral para o céu do lado direito, onde não tinha nada.
+**Xenovia (no fone, para Asia):**
 
-**Xenovia (no fone, só para a Asia):**
+— Saber. A da escada, que fez a reverência. Acha que está ouvindo?
 
-— Asia.
+Asia olhou pela janela também.
 
 **Asia (no fone):**
 
-— Hum?
+— Acho que sim.
 
 **Xenovia (no fone):**
 
-— A Saber. A da escada. A que fez reverência.
+— Queria que soubesse que respondi direito. Como um cavaleiro. Não tive tempo de explicar.
 
 **Asia (no fone):**
 
-— O que tem?
+— Ela viu.
 
 **Xenovia (no fone):**
 
-— Se ela estiver lá dentro. Se ela estiver ouvindo a Buchou. Você acha que ela ouve?
+— Mesmo assim, queria dizer.
 
-A Asia pensou. Olhou para a janelinha também. Para o mesmo céu vazio.
+Asia pousou a mão sobre a dela.
 
 **Asia (no fone):**
 
-— Eu acho que ela ouve.
+— Quando entrarmos, você diz.
+
+Xenovia sorriu devagar.
 
 **Xenovia (no fone):**
 
-— Eu queria que ela soubesse que eu fiz a reverência de volta do jeito certo. Do jeito dos cavaleiros. Eu não tive tempo de dizer.
+— Quando. Você disse quando.
 
 **Asia (no fone):**
 
-— Ela viu, Xenovia. Ela estava na escada.
+— Disse.
 
-**Xenovia (no fone):**
-
-— Mas eu queria dizer.
-
-A Asia esticou a mão e pôs em cima da mão da Xenovia, na alavanca do canhão vazio.
-
-**Asia (no fone):**
-
-— Então quando a gente entrar, você diz.
-
-A Xenovia olhou para ela. Depois, devagar, sorriu.
-
-**Xenovia (no fone):**
-
-— "Quando." Você disse "quando".
-
-**Asia (no fone):**
-
-— Eu disse.
-
-Na quarta volta, a voz dela já estava um pouco rouca. A Asia trouxe uma garrafinha de água pelo corredor, segurando nas alças do teto, e pôs na mão dela sem dizer nada. A Rias tomou dois goles e devolveu.
+Na quarta volta, a voz de Rias começara a rouquear. Asia atravessou o corredor segurando as alças, levou-lhe uma garrafa e esperou os dois goles antes de recebê-la de volta.
 
 **Rias (no fone):**
 
@@ -11044,121 +15087,91 @@ Na quarta volta, a voz dela já estava um pouco rouca. A Asia trouxe uma garrafi
 
 **Gasper (no fone):**
 
-— Está pronta. Só nela, agora?
+— Só ela?
 
-**Rias (no fone):**
-
-— Só nela.
-
-O Gasper apertou uma tecla. A tela do meio mudou. Mostrava só uma linha agora. A altura do estalo. Fina, quieta, com os risquinhos de sempre do barulho.
-
-A Rias apertou o botão.
+Rias confirmou. Ele mudou a seleção. A tela central passou a exibir uma única faixa, quieta entre os ruídos.
 
 ### A altura do estalo
 
 **Rias (no rádio):**
 
-— Eu sei que essa frequência é de vocês.
+— Sei que esta frequência é de vocês.
 
-Ela falou mais baixo dessa vez. Não por cansaço. Como quem fala com alguém que está perto.
-
-**Rias (no rádio):**
-
-— A gente achou. Não foi fácil. Foi o Gasper e a Sona e o Issei, com um caderno, de madrugada, durante semanas. A gente podia ter copiado o sinal de vocês e mandado de volta, fingindo que era a casa. A gente decidiu não fazer isso. Eu não quero que a primeira coisa que vocês ouçam de mim seja uma mentira.
-
-Soltou. Esperou.
-
-Na tela, a linha continuou quieta.
-
-Ela apertou de novo.
+Falou mais baixo, como se finalmente se aproximasse de quem a escutava.
 
 **Rias (no rádio):**
 
-— Eu não estou pedindo para vocês contarem tudo. Eu não estou pedindo para vocês descerem. Eu não estou pedindo nem para vocês deixarem a gente subir. Eu só quero que vocês saibam que a gente sabe. E que a gente não vai embora.
+— Gasper, Sona e Issei a encontraram. Com um computador, um caderno e semanas de madrugada. Podíamos ter copiado o sinal, fingido ser a casa. Escolhemos não fazer isso. Não quero começar mentindo.
 
-Ela ficou um tempo com o dedo no botão, sem falar. O avião deu meia volta, inclinado, devagar.
+Esperou. A linha permaneceu igual.
 
 **Rias (no rádio):**
 
-— O homem de chapéu me disse uma vez que o céu de Kuoh é bonito. É. Eu moro embaixo dele faz muito tempo. Agora vocês moram em cima dele. Eu acho que a gente devia, pelo menos, se conhecer.
+— Não peço que contem tudo, nem que desçam. Nem estou pedindo para entrar. Quero que saibam que sabemos. E que vamos continuar aqui.
 
-Soltou.
+Manteve o dedo sobre o botão enquanto o avião completava parte da curva.
 
-Chiado.
+**Rias (no rádio):**
 
-O Issei estava com a caneta parada em cima do caderno, sem anotar nada. Não conseguia. Olhava para a Rias, para as costas dela, retas, para o cabelo vermelho preso, para a mão que ainda estava perto do botão.
+— O homem de chapéu me disse que o céu de Kuoh é bonito. É mesmo. Moro embaixo dele há muito tempo. Agora vocês moram lá em cima. Acho que devíamos ao menos nos conhecer.
 
-Ela não chorou. Ele achou que ela ia chorar. Ela não chorou.
+Soltou o botão.
+
+Issei deixara de escrever. Olhava as costas retas de Rias, o cabelo preso, a mão próxima ao rádio. Achou que ela choraria. Não chorou.
 
 ### O Sirzechs
 
-Foi aí que o fone da rampa estalou.
+O intercom da traseira estalou.
 
 **Sirzechs (no fone):**
 
-— Rias. Posso?
+— Posso, Rias?
 
-A Rias virou a cabeça para a porta da sala dos sensores, como se pudesse ver o irmão lá atrás, do outro lado do avião.
+Ela virou o rosto na direção da porta, embora não pudesse vê-lo dali.
 
 **Rias (no fone):**
 
 — Pode.
 
-O Gasper apertou uma tecla. O fone da rampa passou para o rádio de fora. Na mesma altura do estalo.
-
-A voz do Sirzechs entrou no rádio tranquila, quase alegre, como quem cumprimenta um vizinho por cima do muro.
+Gasper passou o posto da rampa para o canal externo, na frequência do pulso. Sirzechs falou como quem cumprimentava um vizinho por cima do muro.
 
 **Sirzechs (no rádio):**
 
-— Bom dia. Meu nome é Sirzechs. Eu sou o irmão dela. No lugar de onde eu venho, eu sou um dos que mandam, e me chamam de Lúcifer, mas aqui em cima isso não importa muito.
+— Bom dia. Sou Sirzechs, irmão dela. De onde venho, sou um dos governantes. Chamam-me de Lúcifer, embora isso aqui não pareça importar muito.
 
-Ele fez uma pausa.
-
-**Sirzechs (no rádio):**
-
-— Eu vejo vocês. Vocês sabem que eu vejo. Eu vi a janela acender na outra vez. Eu vi a cabeça virar. Eu vi o senhor de máscara deitado no mato do lado do meu avião, a cento e vinte metros, numa noite sem lua. Mandem lembranças para ele. Ele é muito bom.
-
-Na cabine, o Azazel fez um barulho que podia ser uma tosse.
+Fez uma pausa curta.
 
 **Sirzechs (no rádio):**
 
-— Eu não sei se eu confio em vocês. Vocês provavelmente não confiam em mim. Isso é justo. Mas a minha irmã confia. E ela não costuma errar sobre essas coisas. Então eu também gostaria de conhecer vocês. Pessoalmente. Quando vocês quiserem.
+— Eu os vejo, e sabem disso. Vi a janela acender, a cabeça se virar. Vi também o homem de máscara no mato perto do avião, a cento e vinte metros, no escuro. Mandem lembranças. Ele é muito bom.
 
-Ele parou de novo.
+Azazel produziu um ruído na cabine que podia passar por tosse.
+
+**Sirzechs (no rádio):**
+
+— Ainda não sei se confio em vocês. Imagino que não confiem em mim. É justo. Minha irmã confia, e costuma julgar bem essas coisas. Gostaria de conhecê-los pessoalmente também. Quando quiserem.
+
+Esperou mais um instante.
 
 **Sirzechs (no rádio):**
 
 — Era isso. Obrigado pela atenção.
 
-E desligou o fone dele.
-
-O avião continuou dando volta. A linha do estalo, na tela do Gasper, continuou quieta. Chiado. Nada.
+Desligou seu microfone. O avião continuou a curva, e a faixa do estalo continuou sem resposta.
 
 ### A volta
 
-A Rias pediu para voltar na sexta volta.
+Na sexta volta, Rias pediu o retorno. Pendurou os fones no gancho e ficou olhando a etiqueta *Oxygen* na parede verde-clara.
 
-Não disse mais nada no rádio. Soltou o botão, tirou o fone, pendurou no gancho do painel. Ficou sentada olhando para a frente, para a parede de metal verde-claro com a etiqueta em inglês que dizia *Oxygen*.
+Issei não encontrou palavras. Permaneceu ao lado dela.
 
-O Issei não sabia o que dizer. Então não disse nada. Só ficou do lado.
+O pouso foi o mais suave até então. Mais tarde, Kiba disse que Azazel fizera de propósito, para não sacudir ninguém. O piloto negou.
 
-O pouso foi o melhor de todos. Quase sem baque. O Kiba disse depois que o Azazel tinha pousado devagar de propósito, para não sacudir ninguém. O Azazel negou.
-
-Quando a rampa abriu e todo mundo foi descendo, a Rias ficou sentada na sala dos sensores mais um tempo, sozinha. O Issei esperou do lado de fora, na porta.
-
-Quando ela saiu, estava com o rosto calmo. Cansado. Mas calmo.
+Rias esperou os outros descerem antes de sair dos sensores. Issei a aguardou à porta. Quando ela apareceu, estava cansada, mas tranquila.
 
 **Issei:**
 
-— Buchou.
-
-**Rias:**
-
-— Eu sei, Issei.
-
-**Issei:**
-
-— Eles ouviram.
+— Eles ouviram, Buchou.
 
 **Rias:**
 
@@ -11166,31 +15179,23 @@ Quando ela saiu, estava com o rosto calmo. Cansado. Mas calmo.
 
 **Issei:**
 
-— Eles ouviram. A senhora falou em todas as frequências do mundo. O senhor de Hokkaido deve ter ouvido. Eles ouviram.
+— Falou em tudo que era frequência. Até o senhor de Hokkaido deve ter ouvido. Eles ouviram.
 
-A Rias olhou para ele. Depois sorriu, um pouco.
+Ela lhe deu um pequeno sorriso.
 
 **Rias:**
 
-— Amanhã a gente volta.
+— Amanhã voltamos.
 
 **Issei:**
 
-— Amanhã a gente volta.
+— Amanhã.
 
-No pé da rampa, o Azazel estava esperando. Tinha tirado o fone e estava com ele pendurado no pescoço, de jaqueta aberta, encostado na roda do trem de pouso.
-
-**Azazel:**
-
-— Rias.
-
-**Rias:**
-
-— Azazel-sensei.
+Azazel esperava junto à roda do trem de pouso, jaqueta aberta, fones no pescoço.
 
 **Azazel:**
 
-— Posso dizer uma coisa? Uma só. Depois eu fico quieto até amanhã.
+— Posso dizer uma coisa? Depois fico quieto até amanhã.
 
 **Rias:**
 
@@ -11198,13 +15203,13 @@ No pé da rampa, o Azazel estava esperando. Tinha tirado o fone e estava com ele
 
 **Azazel:**
 
-— Hoje eu fico.
+— Hoje fico.
 
-Ele olhou para o céu do lado do mar. Depois para ela.
+Olhou o céu sobre o mar antes de encará-la.
 
 **Azazel:**
 
-— Na terceira vez que eu tomei chá com o homem de chapéu, eu perguntei para ele por que ele não me contava nada. Ele disse que não era a pessoa certa para contar. Eu perguntei quem era. Ele disse que a pessoa certa não falava muito, e que, quando falava, era porque tinha decidido.
+— No terceiro chá, perguntei ao homem de chapéu por que não me contava nada. Disse que não era a pessoa certa. Perguntei quem era. Respondeu que essa pessoa falava pouco e, quando falava, já tinha decidido.
 
 **Rias:**
 
@@ -11216,51 +15221,37 @@ Ele olhou para o céu do lado do mar. Depois para ela.
 
 **Rias:**
 
-— E por que o senhor está me contando isso agora?
-
-O Azazel deu de ombros.
+— Por que só me conta agora?
 
 **Azazel:**
 
-— Porque eu passei três chás tentando fazer aquele homem decidir alguma coisa, e não consegui. E você, em três voos, falou mais do que eu falei em três chás. Se alguém vai fazer ele decidir, não vai ser eu.
+— Passei três chás tentando provocar uma decisão. Você disse mais em três voos. Se alguém vai conseguir, não sou eu.
 
-Ele se afastou da roda, pôs as mãos nos bolsos e foi andando para a moto.
+Afastou-se em direção à moto, com as mãos nos bolsos.
 
 **Azazel:**
 
-— Pronto. Fiquei quieto.
+— Pronto. Agora fico quieto.
 
 **Rias:**
 
 — Isso foi muita coisa.
 
-**Azazel (sem virar):**
+**Azazel:**
 
-— Foi uma coisa só. Comprida.
+— Uma coisa comprida.
 
 ### O que se ouviu lá em cima
 
-Eles tinham ouvido.
+Eles tinham ouvido. Muito além da ponte.
 
-Não só a ponte. A nave inteira.
+Shockwave não convocara ninguém, mas deixara o canal interno disponível aos Data Gloves. Às seis e trinta e quatro, umas dez pessoas escutavam. Às seis e quarenta, cerca de cinquenta. Quando Rias entrou na frequência do pulso, às seis e cinquenta, quase todos os sessenta e oito acompanhavam, além de muitos que nunca tinham descido à cidade.
 
-O Shockwave não tinha mandado ninguém ouvir. Mas também não tinha bloqueado. E, na Infinity, qualquer um com um Data Glove podia abrir o canal da ponte, se quisesse. Às seis e trinta e quatro, quando a voz da Rias entrou pela primeira vez no guarda, umas dez pessoas estavam ouvindo. Às seis e quarenta, umas cinquenta. Às seis e cinquenta, quando a voz dela entrou na altura do estalo, mais baixa, dizendo que não queria que a primeira coisa que eles ouvissem fosse uma mentira, quase todos os sessenta e oito estavam ouvindo, e mais muitos outros que nunca tinham descido para a cidade.
+Ellie sentara no chão do convés quatro, junto à planta prateada, com a luva perto do ouvido e os olhos fechados. Elijah estava ao lado. Windsom mantinha o regador suspenso, sem molhar as folhas.
 
-No convés quatro, a Ellie estava sentada no chão, do lado da planta do Windsom, com o pulso levantado e o Data Glove perto do ouvido, de olho fechado. O Elijah estava do lado dela. O Windsom estava de pé, com o regador parado no ar, sem regar.
+No convés seis, Leo interrompera uma partida de cartas. Misha cobria a boca com as duas mãos; Kota tirara o boné. Cooper, BT e Optimus ouviam diante da tela do hangar, em silêncio.
 
-Na sala comum do convés seis, o Leo tinha parado de jogar cartas no meio de uma mão. A Misha estava com as duas mãos na boca. O Kota tinha tirado o boné.
-
-No hangar do convés doze, o Cooper e o BT estavam parados do lado da tela de parede, ouvindo. O Optimus estava atrás. Ninguém dizia nada.
-
-No quarto dele, o Dante estava deitado na cama, de casaco vermelho, com os pés para cima, ouvindo pelo Data Glove com um sorriso enorme na cara. Do lado, sentado na cadeira, de livro fechado no colo, o Vergil ouvia também. Sem sorriso. Mas ouvia. Quando a voz da Rias falou do sundae, o Dante riu alto.
-
-**Dante:**
-
-— Ela lembrou do sundae, Vergil.
-
-**Vergil:**
-
-— Eu ouvi.
+Dante se espalhara na cama, ainda de casaco vermelho, sorrindo para o pulso erguido. Vergil estava na cadeira, livro fechado no colo. Não sorria, mas também não se afastava.
 
 **Dante:**
 
@@ -11268,25 +15259,23 @@ No quarto dele, o Dante estava deitado na cama, de casaco vermelho, com os pés 
 
 **Vergil:**
 
-— Eu ouvi, Dante.
-
-E na ponte, o Price estava de pé. Não sentado no degrau, como sempre. De pé, do lado do painel, com o chapéu na mão. Tinha tirado o chapéu quando a Rias disse que ele tinha falado que o céu de Kuoh era bonito. Não tinha percebido que tinha tirado.
-
-O Arthur estava do lado dele. A Sylvie, no ombro do Arthur, não tinha dito uma palavra na cabeça dele o voo inteiro.
-
-O Ghost estava encostado na parede do fundo, de máscara. Quando o Sirzechs mandou lembranças para ele, ele não se mexeu. Mas o Price, que estava olhando, viu os ombros dele baixarem um pouco. Muito pouco.
-
-**Price:**
-
-— Ele te elogiou, Riley.
-
-**Ghost:**
-
 — Eu ouvi.
 
+**Dante:**
+
+— Do sundae, Vergil.
+
+**Vergil:**
+
+— Ouvi, Dante.
+
+Na ponte, Price estava em pé com o chapéu nas mãos. Tirara-o sem perceber ao ouvir Rias repetir seu comentário sobre o céu de Kuoh. Arthur acompanhava ao lado; Sylvie não dissera uma palavra em sua mente durante todo o voo.
+
+Ghost ficou junto à parede. Quando Sirzechs lhe mandou lembranças, não se moveu, mas Price percebeu os ombros baixarem um pouco.
+
 **Price:**
 
-— No rádio. Na frente de todo mundo.
+— Um elogio, Riley. Pelo rádio, diante de todos.
 
 **Ghost:**
 
@@ -11294,189 +15283,144 @@ O Ghost estava encostado na parede do fundo, de máscara. Quando o Sirzechs mand
 
 ### Palavra por palavra
 
-O avião sumiu atrás da costa às sete e quinze.
+O avião desapareceu atrás da costa às sete e quinze. As conexões internas começaram a se encerrar. Price recolocou o chapéu; Arthur soltou uma respiração longa.
 
-A ponte ficou quieta. As pessoas foram saindo devagar dos canais, uma de cada vez. O Price pôs o chapéu de volta. O Arthur respirou fundo pela primeira vez em quarenta minutos.
-
-O Slayer estava na janela grande. Não tinha se virado em nenhum momento. Não tinha mexido a cabeça. Nem quando a voz da Rias falou da casa de dois andares, nem quando falou do Vali, nem quando o Sirzechs falou dele.
-
-O Shockwave virou o olho único para o fundo da ponte.
+Slayer permanecera à janela durante toda a transmissão. Não se voltara quando Rias mencionou a casa, Vali ou a confiança que depositava neles.
 
 **Shockwave:**
 
-— Slayer.
-
-Silêncio.
-
-**Shockwave:**
-
-— Eu gravei tudo. Quer ouvir de novo?
+— Gravei tudo. Quer ouvir outra vez?
 
 **Slayer:**
 
-— Eu estava aqui, Shockwave. Quero ouvir o que ficou de fora.
+— Eu estava aqui. Quero saber o que não apareceu na conversa.
 
-O olho único do cientista voltou ao painel. Ele separou o registro da frequência em que Rias falara da lista de faixas que Gasper também havia usado.
+Shockwave separou os registros das frequências.
 
 **Shockwave:**
 
-— O operador de uma base militar registrou parte da transmissão como interferência. Ainda não há reação oficial. Na nave, cinquenta e oito dos sessenta e oito transferidos abriram o canal voluntariamente. Os outros dez estavam de turno ou sem sinal.
+— Um operador militar registrou parte do chamado como interferência. Nenhuma reação oficial até agora. Cinquenta e oito dos sessenta e oito transferidos abriram o canal voluntariamente. Dez estavam de turno ou sem sinal.
 
 **Price:**
 
-— E alguém respondeu por conta própria?
+— Alguém tentou responder?
 
 **Shockwave:**
 
-— Ninguém. Eu mantive a transmissão interna aberta; não dei ordem de silêncio.
+— Ninguém. Não dei ordem de silêncio.
 
 **Slayer:**
 
-— Certo. Ela falou diante dos dela, e os nossos puderam ouvir. Quando houver resposta, não vai ser um truque na frequência do portal.
+— Ela falou diante dos dela, os nossos ouviram. Quando respondermos, não será com um truque no sinal do portal.
 
 **Arthur:**
 
-— Você acredita nela?
+— Acredita nela?
 
-O Slayer olhou para o ponto em que o avião havia desaparecido atrás da costa.
+Slayer olhou para onde o avião sumira.
 
 **Slayer:**
 
-— Acredito que ela subiu num avião cujos sensores não enxergam o nosso casco e disse quem era, sem esconder o irmão nem imitar nossos sinais. Isso basta para eu responder com a mesma honestidade. Ainda preciso decidir como.
+— Subiu sem enxergar nosso casco e disse quem era. Não escondeu o irmão, não imitou nossos sinais. Posso responder com a mesma honestidade. Preciso decidir como.
 
-Mas, lá embaixo, na rua estreita, na frente da casa pequena de dois andares, alguém tinha parado no portão e estava olhando para cima. Um homem de bigode, de camisa de flanela, que não era o Price, porque o Price estava na ponte. Era o senhor da esquina, com a vassoura na mão. Ele olhou para o céu um tempo, sem saber por quê, coçou a cabeça e voltou a varrer.
+Lá embaixo, o senhor da esquina parou diante da casa pequena, de flanela e vassoura na mão. Olhou o céu, coçou a cabeça e voltou a varrer, sem saber por que interrompera o trabalho.
 
-O Slayer ficou olhando o senhor varrer até ele entrar em casa.
+Slayer o observou até que entrasse em casa.
 
 <!-- fim do capítulo 28 -->
+
 
 ## Capítulo 29 — Deixa pousar
 
 ### A manhã seguinte
 
-Na manhã seguinte, a Infinity acordou diferente.
+As luzes da Infinity acenderam como sempre. O ar continuou circulando pelos dutos, o café perfumou o refeitório do convés seis. Ainda assim, havia alguma coisa diferente nos corredores: conversas mais baixas, passos que demoravam junto às janelas, gente olhando Kuoh com uma atenção nova.
 
-Não dava para dizer o que era. As luzes eram as mesmas. O barulho do ar nos dutos era o mesmo. O cheiro de café no refeitório do convés seis era o mesmo. Mas as pessoas andavam pelos corredores mais devagar, conversando baixo, e paravam nas janelas para olhar a cidade lá embaixo de um jeito que não olhavam antes.
-
-No refeitório, a Misha estava contando para quem não tinha ouvido. Tinha gente que não tinha ouvido. Gente dos conveses de baixo, das oficinas, do hangar, que estava de turno ou dormindo. Ela contava do jeito que lembrava, com as mãos, com a voz baixa, e as pessoas em volta ouviam sem interromper.
+Misha contava a transmissão aos que estavam de turno ou dormindo quando Rias falara. Usava as mãos enquanto tentava reproduzir as palavras.
 
 **Misha:**
 
-— E aí ela disse que não queria que a primeira coisa que a gente ouvisse dela fosse uma mentira.
+— Ela disse que não queria começar mentindo para nós.
 
 **Alguém do hangar:**
 
-— Ela disse isso?
+— Uma demônia disse isso?
 
 **Misha:**
 
 — Disse.
 
-**Alguém do hangar:**
-
-— Uma demônia?
-
-**Misha:**
-
-— Uma demônia.
-
-O homem do hangar ficou quieto um tempo, mexendo o café com a colher.
+O homem mexeu o café por um momento.
 
 **Alguém do hangar:**
 
-— Lá de onde eu venho, demônio não fala assim.
+— Os demônios de onde venho não falam assim.
 
 **Leo:**
 
-— Lá de onde eu venho também não.
+— Os meus também não.
 
-**Anos (do outro lado da mesa, sem levantar os olhos do prato):**
+Anos continuou com os olhos no prato, do outro lado da mesa.
 
-— Lá de onde eu venho, fala. Às vezes.
+**Anos:**
+
+— Os meus falam. Às vezes.
 
 ### O Price
 
-O Price subiu para a ponte às sete. Mais cedo que de costume. Levava duas xícaras de chá.
+Às sete, mais cedo que de costume, Price chegou à ponte com duas xícaras de chá. Deixou uma ao lado de Slayer no parapeito. Fazia aquilo todos os dias, mesmo sem vê-lo beber.
 
-O Slayer estava na janela. Como sempre. Como se não tivesse saído de lá a noite inteira. O Price não sabia se ele tinha saído. Nunca sabia.
+O comandante estava à janela. Price nunca sabia se ele passara a noite inteira ali.
 
-O Price pôs uma xícara no parapeito da janela, do lado do Slayer, onde ele nunca tomava, e onde o Price deixava todo dia mesmo assim. Ficou com a outra na mão. Encostou no vidro.
-
-Os dois ficaram um tempo olhando a cidade.
+Ficaram olhando a cidade antes de o capitão falar.
 
 **Price:**
 
-— Chefe.
+— Ela volta hoje. Vai subir, fazer as curvas, chamar pelo rádio. Se não respondermos, tenta amanhã. Depois também.
 
-Silêncio.
-
-**Price:**
-
-— Ela vai voltar hoje. Você ouviu. "Amanhã a gente volta." Ela vai subir de novo naquele avião às seis, e vai dar as voltas dela, e vai falar no rádio de novo, e vai descer sem ninguém responder. E amanhã de novo. E depois.
-
-Silêncio.
+Slayer não se moveu.
 
 **Price:**
 
-— E o irmão dela vai ter que voltar para o lugar dele em algum momento. Ele falou de duas semanas no telefone. O Shockwave pegou. Quando ele voltar, vai ter que contar alguma coisa para alguém. E aí não vai ser mais a menina com o caderno e os canhões vazios.
+— O irmão não pode continuar aqui indefinidamente. Pediu duas semanas ao telefone. Quando voltar, terá que contar alguma coisa. A partir daí, talvez não sejam só a menina com o caderno e o avião vazio.
 
-O Slayer não se mexeu.
-
-O Price tomou um gole de chá.
+Price bebeu um gole.
 
 **Price:**
 
-— Eu não estou mandando. Não é meu lugar. Eu só estou dizendo o que eu acho. Do jeito que você me deixa dizer, aqui, de manhã, com o chá.
+— Não estou dando ordem. Só dizendo o que penso, como você me deixa fazer de manhã, com o chá.
 
-Ele terminou a xícara. Ficou um tempo segurando a xícara vazia.
-
-**Price:**
-
-— Ela tirou o meu chapéu ontem. Sabe? Eu nem percebi. Eu estava de pé ouvindo e, quando eu vi, o chapéu estava na minha mão.
-
-Ele riu, baixo, pelo nariz.
+Terminou a bebida e ficou segurando a xícara.
 
 **Price:**
 
-— Faz muito tempo que alguém não tira o meu chapéu.
+— Ela me fez tirar o chapéu ontem. Nem percebi. Estava ouvindo e, quando olhei, já o segurava na mão.
+
+Soltou um riso curto.
+
+**Price:**
+
+— Faz tempo que ninguém consegue isso.
 
 ### A ponte
 
-Às oito, a ponte estava cheia.
+Às oito, a ponte se enchera sem convocação. Arthur e Sylvie, Ghost junto à parede, V com o livro, Tatsuya, Elijah, Anos de uniforme escolar. Kezess entrou pela lateral e escolheu um canto afastado. Windsom o acompanhava com o vaso.
 
-Ninguém tinha chamado. As pessoas foram chegando. O Arthur, com a Sylvie. O Ghost, que se encostou na parede do fundo, no lugar de sempre. O V, com o livro. O Tatsuya. O Elijah. O Anos, de uniforme da Kuoh de novo. O Kezess entrou pela porta lateral, de túnica, com as mãos nas costas, e parou num canto, longe de todo mundo, mas parou. O Windsom atrás dele, com a planta.
-
-Ninguém dizia nada. Todos estavam olhando para as costas do Slayer.
-
-O Shockwave estava no painel. Na tela do meio, o campo verde lá no sul, pela câmera do casco. A pista. O hangar curvo. O avião cinza, puxado para fora pelo trator, tomando sol. Pequenas figuras de jaqueta verde andando em volta dele.
+Na tela de Shockwave, o trator puxava o AC-130 para fora do hangar. Pessoas de jaqueta verde se moviam ao redor dele.
 
 **Shockwave:**
 
-— Eles estão se preparando para o quarto voo. Decolagem estimada em trinta e cinco minutos.
+— Preparação para o quarto voo. Decolagem estimada em trinta e cinco minutos. O canal do pulso está aberto. Há uma transmissão de retorno pronta, se quiser usá-la.
 
-Silêncio.
+Slayer se voltou parcialmente para o painel. Shockwave ampliou a imagem, trazendo o pequeno brasão torto para o centro.
 
-**Shockwave:**
-
-— A frequência da altura do estalo está aberta. Eu deixei pronto um canal de transmissão de volta, caso você queira usar. É só dizer.
-
-O Slayer continuou olhando a cidade.
-
-Então ele se virou para o painel.
-
-Não totalmente. Só de lado. O suficiente para o capacete apontar para o painel, para a tela do meio, para o avião cinza tomando sol no campo verde.
-
-A ponte inteira prendeu a respiração.
-
-O Slayer ficou olhando a tela um tempo. O avião. O brasão pequeno e torto do lado da porta, que dava para ver, se o Shockwave aproximasse a imagem, e o Shockwave aproximou, sem ninguém pedir.
-
-E então ele falou.
+O comandante o observou antes de falar.
 
 **Slayer:**
 
-— Já que esse presidente quer tanto conhecer.
+— Já que esse presidente quer tanto conhecer...
 
-Ele parou. Só um segundo.
+Uma pausa breve.
 
 **Slayer:**
 
@@ -11484,23 +15428,19 @@ Ele parou. Só um segundo.
 
 ### Depois da frase
 
-Durante uns três segundos, ninguém se mexeu.
+Por três segundos, ninguém reagiu.
 
-Depois, tudo ao mesmo tempo.
+Então Price sorriu de um jeito que Arthur raramente via. Recolocou o chapéu, ajustando a aba com cuidado. Arthur soltou o ar; Sylvie produziu um ruído baixo que, em seu corpo de dragão, seria uma risada.
 
-O Price sorriu. Não um sorriso pequeno. Um sorriso de verdade, largo, de quem tinha esperado aquilo fazia um mês e não tinha certeza de que ia ouvir. Ele pôs o chapéu na cabeça, devagar, ajeitou na aba.
+*Ele disse presidente. Guardou quando Price chamou o irmão assim.*
 
-O Arthur respirou. Fundo, comprido, como se tivesse segurado o ar a manhã inteira, e talvez tivesse. A Sylvie, no ombro dele, fez um barulhinho que no corpo de dragão dela era uma risada.
+*Ele guarda tudo*, Arthur respondeu.
 
-*Ele disse "presidente"*, ela disse, na cabeça do Arthur. *O Price chamou o irmão de presidente uma vez, e ele guardou.*
-
-*Ele guarda tudo*, disse o Arthur.
-
-O Tatsuya já estava indo para a porta.
+Tatsuya já se dirigia à porta.
 
 **Tatsuya:**
 
-— Hangar.
+— Vou ao hangar.
 
 **Price:**
 
@@ -11508,95 +15448,65 @@ O Tatsuya já estava indo para a porta.
 
 **Tatsuya:**
 
-— Eu disse que queria estar no hangar.
+— Avisei que queria estar lá.
 
-O V abriu o livro, leu uma linha, fechou de novo, e sorriu para ninguém.
+V abriu o livro numa página, fechou e sorriu. Ghost descruzou os braços, tornou a cruzá-los e não protestou. Kezess fechou os olhos; atrás dele, Windsom regou a planta.
 
-O Ghost, na parede do fundo, descruzou os braços. Ficou parado. Depois cruzou de novo. Não disse nada. Mas também não disse que não.
-
-No canto, o Kezess fechou os olhos devagar, como quem ouve uma notícia que já esperava e não queria. O Windsom, atrás dele, regou a planta.
-
-E o Shockwave, no painel, piscou o olho único uma vez.
-
-**Shockwave:**
-
-— Entendido.
-
-Ele já tinha a frequência pronta. Já tinha as coordenadas prontas. Já tinha, numa tela pequena que ninguém tinha visto, um desenho do hangar do convés doze com um lugar marcado em vermelho, do tamanho exato de um AC-130, e quatro pontos amarelos em volta dele, onde ficavam os atracadores magnéticos.
+Shockwave confirmou a ordem. Já tinha as coordenadas e, numa tela pequena, o espaço do convés doze demarcado para o AC-130. Quatro pontos indicavam os atracadores magnéticos.
 
 **Shockwave:**
 
 — Quando?
 
-O Slayer já tinha voltado para a janela.
-
 **Slayer:**
 
-— Amanhã. De manhã. Hoje não.
+— Amanhã cedo.
 
 **Shockwave:**
 
-— Por que hoje não?
+— Por que não hoje?
 
 **Slayer:**
 
-— Porque ela já saiu de casa esperando mais um voo de observação. Não vou mudar a rota de um avião cheio de gente no meio do ar. Prepara o hangar, confirma os atracadores com Cooper e BT, e manda as coordenadas quando a tripulação estiver no chão.
+— Saíram de casa esperando observar. Quero a tripulação no chão, com tempo de se preparar, quando receber o convite. Deixe o hangar pronto e confira os atracadores com Cooper e BT. Depois mande as coordenadas.
 
-Price assentiu. Era uma resposta melhor do que deixar Rias acreditar, por mais uma noite, que a nave gostava de fazê-la esperar.
-
-**Shockwave:**
-
-— Entendido.
+Price assentiu. Ao menos a espera não continuaria sem explicação.
 
 ### O hangar
 
-O hangar do convés doze levou o dia inteiro para ficar pronto.
+A lista de Shockwave chegou às nove, com o desenho da área de pouso e os quatro atracadores. Tudo que ocupava a aproximação precisava sair.
 
-O Shockwave tinha mandado a lista às nove da manhã. Uma lista comprida, com o desenho do hangar, o lugar vermelho do tamanho de um AC-130 e os quatro pontos amarelos dos atracadores magnéticos. Tudo o que estava no caminho tinha que sair.
-
-E muita coisa estava no caminho.
-
-O Cooper e o BT passaram a manhã puxando veículos para o fundo, um por um, cobrindo com lona. O Optimus ajudou com os maiores, levantando sozinho o que três empilhadeiras não levantavam. O Tatsuya chegou às dez e ficou de pé no meio do hangar, no ponto exato onde a rampa do avião ia encostar, olhando para o teto, onde os atracadores estavam recolhidos.
+Cooper e BT passaram a manhã deslocando veículos para o fundo e cobrindo-os com lonas. Optimus ergueu sozinho os que exigiriam três empilhadeiras. Às dez, Tatsuya se instalou no ponto onde a rampa do avião chegaria, olhando os mecanismos recolhidos acima dele.
 
 **Cooper:**
 
-— Você vai ficar aí o dia inteiro?
-
-**Tatsuya:**
-
-— Vou.
-
-**Cooper:**
-
-— O avião só chega amanhã.
+— Pretende ficar aí o dia inteiro? Só chegam amanhã.
 
 **Tatsuya:**
 
 — Eu sei.
 
-O Cooper olhou para o BT. O BT piscou a luz azul.
+Cooper procurou BT com os olhos.
 
 **BT:**
 
-— Jack, eu sugiro deixar ele aí.
+— Sugiro deixá-lo, Jack.
 
-À tarde, os atracadores foram testados. O Shockwave desceu os quatro braços do teto e do chão, ligou as placas, e a luz azul acendeu nas quatro pontas. O ar do hangar ficou pesado, como antes de tempestade. Os parafusos soltos no chão de uma bancada de ferramenta, lá no fundo, começaram a tremer e escorregar sozinhos na direção das placas, até o Optimus pôr a mão em cima e segurar.
-
-**Optimus:**
-
-— Talvez seja bom tirar tudo que for de metal solto.
-
-**Shockwave (pelo alto-falante):**
-
-— Já está na lista.
+À tarde, testaram os quatro braços do teto e do piso. As placas acenderam em azul. O ar pareceu ganhar peso; parafusos soltos numa bancada começaram a vibrar e deslizar. Optimus os conteve com a mão.
 
 **Optimus:**
 
-— Eu sei. Eu só quis dizer.
+— Precisamos recolher o metal solto.
 
-No fim da tarde, quando o hangar estava limpo, liso e vazio no meio, com os veículos todos dormindo embaixo de lona no fundo, começou a discussão de quem ia estar ali quando a rampa abrisse.
+**Shockwave (no alto-falante):**
 
-Não foi uma discussão comprida.
+— Está na lista.
+
+**Optimus:**
+
+— Sei. Só quis lembrar.
+
+No fim do dia, o centro do hangar estava livre, com os veículos sob lonas ao fundo. Restava escolher quem receberia a visita.
 
 **Price:**
 
@@ -11604,61 +15514,49 @@ Não foi uma discussão comprida.
 
 **Arthur:**
 
-— Eu vou.
+— Também.
 
 **Tatsuya:**
 
-— Eu já estou aqui.
+— Já estou aqui.
 
 **Dante:**
 
-— Eu vou na frente.
+— Quero ficar na frente.
 
-Todo mundo olhou para ele. O Dante estava sentado em cima de uma caixa de metal, de casaco vermelho, comendo uma maçã que não era dele.
+Dante estava sobre uma caixa, comendo uma maçã que não era sua.
 
 **Price:**
 
-— Por que você na frente?
+— Por quê?
 
 **Dante:**
 
-— Porque o garoto do dragão me conhece. Eu comprei sundae para ele. Se a primeira cara que ele vir for a minha, ele não vai sair soltando dragão vermelho para todo lado de susto.
+— O garoto do dragão conhece meu rosto. Comprei sundae para ele. Talvez evite que solte um dragão vermelho no hangar quando se assustar.
 
-O Price pensou. Era, para surpresa de todos, um bom argumento.
+Price considerou o argumento. Para surpresa dos presentes, fazia sentido.
 
 **Price:**
 
 — Riley?
 
-O Ghost estava encostado na parede, de máscara.
-
 **Ghost:**
 
-— Eu vou. Atrás. Longe.
+— Vou ficar atrás. Longe. Quero ver o irmão antes que ele me veja.
 
 **Price:**
 
-— Por quê longe?
+— Ele viu você a cento e vinte metros no escuro.
 
 **Ghost:**
 
-— Para ver o irmão antes que o irmão me veja.
+— Aqui será diferente.
 
-O Price riu pelo nariz.
-
-**Price:**
-
-— Ele já te viu, Riley. A cento e vinte metros. No escuro.
-
-**Ghost:**
-
-— Dessa vez vai ser diferente.
-
-E o Kezess, que tinha descido até o hangar sem ninguém chamar, de túnica, com as mãos nas costas, parou na porta, olhou o hangar limpo e vazio, olhou a linha de gente se formando, e disse, para ninguém:
+Kezess surgiu à porta sem que o chamassem. Examinou o piso limpo e o grupo reunido.
 
 **Kezess:**
 
-— Eu não vou estar aqui.
+— Não estarei aqui.
 
 **Windsom:**
 
@@ -11666,75 +15564,55 @@ E o Kezess, que tinha descido até o hangar sem ninguém chamar, de túnica, com
 
 **Kezess:**
 
-— Vou estar na galeria de cima. Atrás do vidro.
+— Ficarei na galeria, atrás do vidro. Apenas para observar.
 
 **Windsom:**
 
-— Sim, meu senhor.
+— Apenas observar.
 
-**Kezess:**
-
-— Só para ver.
-
-**Windsom:**
-
-— Só para ver, meu senhor.
-
-O Anos, que estava passando pelo corredor, ouviu, parou na porta e sorriu.
+Anos passava no corredor e parou ao ouvir.
 
 **Anos:**
 
-— Eu guardo um lugar do seu lado, Lorde Indrath.
+— Reservo um lugar ao seu lado, Lorde Indrath.
 
-O Kezess não respondeu. Mas também não disse que não.
+Kezess não respondeu. Também não recusou.
 
 ### O quarto voo
 
-O quarto voo foi igual ao terceiro.
+Enquanto preparavam a recepção, o quarto voo repetiu os chamados. Primeiro no guarda, depois nas outras faixas, por fim na do pulso.
 
-A Rias falou no guarda. Falou em todas as frequências. Falou na altura do estalo. Falou "aqui é Rias Gremory, eu estou aqui, eu vou voltar". A voz dela estava menos rouca, porque a Asia tinha feito ela tomar chá de mel a noite inteira.
+**Rias (no rádio):**
 
-O Sirzechs não falou dessa vez. Ficou na rampa, olhando pela janelinha.
+— Aqui é Rias Gremory. Estou aqui. Vou voltar.
+
+O chá com mel que Asia insistira para que bebesse deixara sua voz menos rouca. Sirzechs não transmitiu; observou a nave pela janela lateral.
 
 **Sirzechs (no fone):**
 
-— A silhueta não está na janela grande.
+— A silhueta não está no lugar de sempre. Ficou mais para trás, de lado. Há mais gente junto à janela.
 
 **Rias (no fone):**
 
-— Não?
+— Olhando para nós?
 
 **Sirzechs (no fone):**
 
-— Não. Está mais para trás. De lado. Tem mais gente na janela hoje. Muita gente.
+— Muita gente.
 
-**Rias (no fone):**
-
-— Olhando para a gente?
-
-**Sirzechs (no fone):**
-
-— Olhando para a gente.
-
-Ninguém respondeu no rádio.
-
-Seis voltas. Depois, a volta para casa. O pouso. A rampa. A van. A Rias foi calada o caminho inteiro, olhando pela janela, com o caderno fechado no colo. O Issei sentou do lado dela e não disse nada. Tinha aprendido.
+Ninguém respondeu. Depois de seis voltas, voltaram à pista e à van. Rias seguiu calada, caderno fechado no colo. Issei sentou ao lado e respeitou o silêncio; já aprendera.
 
 ### A noite
 
-Às nove e quarenta da noite, na sala do rádio do prédio velho, estavam a Rias, a Sona, o Gasper, a Koneko e o Issei.
+Às nove e quarenta, cinco pessoas permaneciam na sala do rádio: Rias, Sona, Gasper, Koneko e Issei.
 
-O Azazel tinha ido embora de moto. O Sirzechs tinha ficado na casa de seis andares, falando de novo no telefone, com a porta fechada. O Kiba e a Akeno estavam no hangar, no sul, conferindo o avião para o dia seguinte. A Xenovia e a Asia estavam dormindo.
+Azazel saíra de moto. Sirzechs falava ao telefone atrás da porta fechada na casa de seis andares. Kiba e Akeno conferiam o avião no hangar; Xenovia e Asia dormiam.
 
-A sala estava quieta. Só o chiado. A Koneko estava no chão, encostada no rádio grande, de olho fechado. O Gasper estava na cadeira, com o fone num ouvido só, olhando as telas sem ver. O Issei estava na outra cadeira, com o caderno.
-
-A Sona estava conferindo as gravações do dia, uma por uma, com o lápis na mão.
-
-A Rias estava na janela, olhando o mar escuro.
+Koneko estava no chão, junto ao rádio grande. Gasper olhava as telas com um fone afastado da orelha. Issei mantinha o caderno aberto, e Sona conferia gravações com o lápis na mão. À janela, Rias observava o mar escuro.
 
 **Sona:**
 
-— Rias. Vai para casa.
+— Vá para casa.
 
 **Rias:**
 
@@ -11742,71 +15620,51 @@ A Rias estava na janela, olhando o mar escuro.
 
 **Sona:**
 
-— Você disse isso faz uma hora.
+— Disse isso há uma hora.
 
 **Rias:**
 
-— A mãe do Issei também diz isso.
+— A mãe do Issei também fala assim.
 
 **Sona:**
 
-— A mãe do Issei tem razão.
+— Ela tem razão.
 
-A Rias não se mexeu.
+Às nove e quarenta e três, a tela central apitou. Um som longo, diferente do alerta dos pulsos curtos. Gasper programara aquele aviso semanas antes, quase sem acreditar que o ouviria.
 
-Às nove e quarenta e três, a tela do meio do Gasper apitou.
-
-Não foi o apito de sempre, o do risco fino, curto, que eles já conheciam de cor. Foi outro. Mais longo. Um apito que o Gasper tinha programado semanas antes para uma coisa que ele nunca achou que ia acontecer.
-
-O Gasper olhou para a tela. Ficou branco.
+Ficou branco.
 
 **Gasper:**
 
-— B-Buchou.
+— B-Buchou. Na frequência do estalo. Tem alguém falando.
 
-A Rias virou.
-
-**Gasper:**
-
-— A altura do estalo.
-
-Na tela, a linha fina estava cheia. Não de riscos curtos. De uma coisa comprida, contínua, que subia e descia como uma onda.
-
-**Gasper:**
-
-— Tem alguém falando.
+A linha exibia uma onda contínua onde antes apareciam apenas traços breves.
 
 ### A resposta
 
-A Rias atravessou a sala em dois passos. A Koneko já estava de pé. A Sona tinha largado o lápis. O Issei derrubou a cadeira.
+Rias atravessou a sala. Koneko já estava em pé; Sona largou o lápis. Issei derrubou a cadeira ao se levantar.
 
-O Gasper apertou uma tecla. O alto-falante da mesa ligou.
+Gasper ligou o alto-falante.
 
-E, pela primeira vez, a sala do rádio ouviu uma voz que não era do senhor de Hokkaido, nem de piloto de carga, nem de barco de pesca.
-
-Era uma voz grave. Muito grave. Plana. Sem emoção nenhuma. Que falava japonês perfeito, sem sotaque, como se lesse uma lista.
+A voz era grave, plana, em japonês sem sotaque. Não era pescador, piloto de carga ou radioamador.
 
 **Voz (no rádio):**
 
 — Gremory. Aqui é Infinity.
 
-Ninguém respirou.
+Ninguém interrompeu.
+
+A voz forneceu as coordenadas de aproximação, repetindo os números devagar. Gasper gravava. Issei recolheu o caderno e escreveu com a mão trêmula.
 
 **Voz (no rádio):**
 
-— Coordenadas para aproximação. Latitude...
+— Altitude de aproximação: dois mil e quinhentos metros. Velocidade mínima segura.
 
-E números. Uma fila de números, ditos devagar, um por um, duas vezes. O Gasper já estava gravando. O Issei, sem pensar, tinha pegado o caderno do chão e estava anotando, na letra mais torta que ele já tinha feito na vida.
-
-**Voz (no rádio):**
-
-— Altitude de aproximação: dois mil e quinhentos metros. Velocidade: mínima segura. Proa: ...
-
-Mais números.
+Vieram a proa e as instruções restantes.
 
 **Voz (no rádio):**
 
-— Frequência de aproximação: esta. Horário: amanhã, sete horas.
+— Frequência de aproximação: esta. Amanhã, às sete horas.
 
 Uma pausa.
 
@@ -11814,61 +15672,39 @@ Uma pausa.
 
 — Canhões vazios.
 
-E a linha ficou quieta.
-
-O chiado voltou. Grosso. De mar sem água.
+A transmissão terminou. Voltou a estática.
 
 ### Depois
 
-A sala do rádio ficou em silêncio por muito tempo.
+Gasper cobria a boca com as mãos. Koneko permanecia arrepiada. Sona se sentara muito reta, sem perceber os óculos tortos.
 
-O Gasper estava com as duas mãos na boca. A Koneko estava de pé, parada, com o pelo da nuca arrepiado. A Sona estava sentada, muito reta, com os óculos tortos, sem perceber.
-
-O Issei olhou para o caderno. Para os números. Depois para a Rias.
-
-A Rias estava parada no meio da sala. Com a mão no peito. Olhando para o alto-falante.
+Rias olhava o alto-falante, mão no peito.
 
 **Issei:**
 
-— Buchou.
+— Buchou. Responderam.
 
-Ela não respondeu.
-
-**Issei:**
-
-— Buchou. Eles responderam.
-
-A Rias olhou para ele. E, pela primeira vez desde o primeiro dia de aula, desde a sacada, desde o quadro na parede, desde o avião e as voltas e o rádio e o silêncio, ela chorou.
-
-Não muito. Só os olhos se encheram, e uma lágrima desceu, e ela riu ao mesmo tempo, e passou a mão no rosto, e riu mais.
+Ela se voltou para ele. Depois de tanto tempo entre a sacada, o quadro, as voltas e o rádio, os olhos se encheram. Uma lágrima desceu enquanto ela ria; limpou o rosto e riu novamente.
 
 **Rias:**
 
-— Eles responderam.
+— Responderam.
 
 **Sona:**
 
-— "Canhões vazios."
+— E disseram “canhões vazios”. Ouviram tudo.
 
 **Rias:**
 
-— Ele disse "canhões vazios".
+— Desde o começo.
 
-**Sona:**
+O silêncio virou movimento. Sona ligou para Kiba. Gasper copiou as coordenadas para três computadores, receoso de perdê-las. Koneko desceu a escada saltando degraus para buscar Xenovia e Asia.
 
-— Eles ouviram tudo. Desde o primeiro dia.
-
-**Rias:**
-
-— Desde o primeiro dia.
-
-E então, todo mundo começou a correr.
-
-A Sona pegou o celular e ligou para o Kiba. O Gasper começou a copiar as coordenadas para três computadores diferentes, ao mesmo tempo, com medo de perder. A Koneko saiu pela porta e desceu a escada pulando os degraus de três em três, para ir buscar a Xenovia e a Asia. O Issei ficou parado no meio da sala, com o caderno na mão, sem saber para onde correr, e acabou indo atrás da Rias, que tinha descido para ligar para o irmão.
+Issei ficou sem saber aonde ir, até seguir Rias. Ela ligava para o irmão.
 
 **Rias (no celular):**
 
-— Irmão.
+— Irmão!
 
 **Sirzechs (no celular):**
 
@@ -11876,51 +15712,49 @@ A Sona pegou o celular e ligou para o Kiba. O Gasper começou a copiar as coorde
 
 **Rias (no celular):**
 
-— Como você sabe?
+— Como?
 
 **Sirzechs (no celular):**
 
-— Eu estou na janela. Faz dez minutos que todas as janelas daquela coisa acenderam ao mesmo tempo.
+— Estou na janela. Faz dez minutos que todas as luzes daquela coisa acenderam juntas.
 
 ### A noite antes
 
-Ninguém dormiu direito naquela noite.
+Kiba e Akeno continuaram verificando o avião com o manual aberto. Às duas, Azazel chegou e os mandou dormir no colchonete sob a asa. Conseguiram uma hora.
 
-O Kiba e a Akeno passaram a noite no hangar do sul, conferindo o avião inteiro, parafuso por parafuso, com o manual aberto, até o Azazel chegar às duas da manhã, de moto, e mandar os dois dormirem no colchonete embaixo da asa. Eles dormiram. Uma hora.
+Ele não dormiu. Ficou na cabine escura olhando o céu. Às três, telefonou para alguém cujo nome não revelou. Falou pouco, riu uma vez e desligou.
 
-O Azazel não dormiu. Sentou na cabine, no banco do piloto, com as luzes apagadas, olhando para o céu pela janela da frente. Às três, ligou para alguém. Ninguém soube para quem. Falou pouco, riu uma vez, desligou.
+Xenovia limpou a espada que já estava limpa. Asia rezou baixo para que ninguém se ferisse, dos dois lados.
 
-A Xenovia limpou a espada. A espada estava limpa. Ela limpou mesmo assim.
+Gasper permaneceu no rádio, esperando ouvir a voz outra vez. Às quatro, Sona retirou seus fones, cobriu-o com a própria jaqueta verde e apagou a luz.
 
-A Asia rezou. Baixinho. Pediu que ninguém se machucasse. Dos dois lados.
+Koneko ficou no telhado junto à antena até o amanhecer. Às duas e dois, sentiu o cheiro frio na rua. Jin-Woo parou por um tempo antes de continuar até as montanhas.
 
-O Gasper não conseguiu sair da sala do rádio. Ficou sentado na cadeira, com o fone na orelha, ouvindo a altura do estalo, esperando a voz grave falar de novo. Ela não falou. Às quatro, a Sona tirou o fone da cabeça dele, cobriu ele com a jaqueta verde dela e apagou a luz.
+Sona foi para casa às quatro e meia. Deitou sem trocar o uniforme e olhou o teto. Às cinco, levantou, tomou banho e voltou ao prédio velho. Alguém precisava ser a Torre Kuoh.
 
-A Koneko subiu no telhado do prédio velho e ficou do lado da antena da Akeno, de olho no céu, até o sol nascer. Às duas e dois, sentiu o cheiro frio passar na rua lá embaixo, como toda noite. Dessa vez, o cheiro parou. Ficou parado um bom tempo. E depois foi embora, para as montanhas, sem pressa.
+Sirzechs passou a noite em ligações. Ao Submundo telefonou uma única vez.
 
-A Sona foi para casa às quatro e meia, deitou na cama de uniforme e ficou olhando o teto. Às cinco, levantou, tomou banho, pôs o uniforme de novo e voltou para a sala do rádio. Alguém tinha que ser a Torre Kuoh.
+**Sirzechs:**
 
-O Sirzechs passou a noite no telefone. Ligou para o Submundo uma vez só. Disse uma frase. "Amanhã eu tenho resposta." E desligou antes de ouvirem o resto.
+— Amanhã terei uma resposta.
 
-A Rias deitou às duas. Não dormiu. Às três, levantou, pegou o caderno e abriu na página do "o que dizer". Leu as tentativas riscadas, uma por uma. Depois, embaixo de tudo, escreveu uma coisa nova. Não leu de novo. Fechou o caderno e deitou.
+Desligou antes que perguntassem mais.
 
-E o Issei subiu no telhado da casa de seis andares, à meia-noite, como tinha feito no primeiro dia das férias.
+Rias se deitou às duas, sem conseguir dormir. Uma hora depois, abriu a página das frases riscadas, leu cada tentativa e escreveu algo embaixo. Não releu. Fechou o caderno e voltou para a cama.
 
-Sentou na beirada. Olhou para o céu do lado do mar.
-
-Não viu nada. Céu escuro. Estrelas. A lua.
+À meia-noite, Issei subira ao telhado, como no primeiro dia das férias. Do lugar onde se sentou, o céu sobre o mar ainda era apenas céu: estrelas, escuridão e lua.
 
 **Ddraig:**
 
-*Você ainda não vê.*
+*Ainda não consegue ver.*
 
 **Issei:**
 
-— Amanhã eu vejo.
+— Amanhã consigo.
 
 **Ddraig:**
 
-*Você está com medo.*
+*Está com medo.*
 
 **Issei:**
 
@@ -11930,23 +15764,22 @@ Não viu nada. Céu escuro. Estrelas. A lua.
 
 *Eu também.*
 
-O Issei olhou para a mão esquerda, onde o dragão morava.
+Issei olhou a mão esquerda.
 
 **Issei:**
 
-— Você? Com medo?
+— Você?
 
 **Ddraig:**
 
-*Eu passei a vida inteira sabendo o que era a coisa mais forte do céu. Amanhã, talvez, eu descubra que não sei mais. É um medo diferente. Não é ruim.*
+*Passei a vida sabendo o que era mais forte no céu. Amanhã posso descobrir que não sei. É outro tipo de medo. Não é ruim.*
 
-O Issei ficou quieto. Depois levantou a mão. E acenou para o céu vazio.
+Issei ficou quieto antes de erguer a mão e acenar.
 
-Dessa vez, lá no alto, onde ele não via, uma janela pequena, na lateral da nave, piscou. Uma vez. Rápida. Como quem pisca o olho.
-
-O Issei não viu. Mas, sem saber por quê, sorriu.
+Muito acima, uma janela pequena na lateral da nave piscou uma vez. Ele não viu. Mesmo assim, sem saber por quê, sorriu.
 
 <!-- fim do capítulo 29 -->
+
 
 ## Capítulo 30 — O atracador
 
@@ -11954,27 +15787,15 @@ O Issei não viu. Mas, sem saber por quê, sorriu.
 
 O AC-130 decolou às seis e quarenta e dois.
 
-Dessa vez, ninguém precisou de despertador. Ninguém precisou de bolinho de arroz. A mãe do Issei fez assim mesmo. Pôs na mão da Rias na porta da casa de seis andares, às cinco da manhã, sem perguntar nada. Disse só "cuida dele". De novo.
+Ninguém precisara de despertador. Às cinco, na saída da casa, a mãe de Issei entregara bolinhos a Rias mesmo assim. Não fez perguntas. Repetiu apenas o pedido de que cuidasse dele.
 
-No campo verde, ao sul, o avião cinza estava esperando na ponta da pista, com os quatro motores roncando e o brasão pequeno e torto do lado da porta. O Azazel estava na cabine. O Kiba do lado. A Akeno no painel do engenheiro, atrás deles, com as mãos em cima dos reloginhos dos motores.
+Na pista ao sul, os quatro motores roncavam sob o céu da manhã. O pequeno brasão torto permanecia junto à porta. Cada pessoa ocupou o posto aprendido durante os treinos: Azazel e Kiba na cabine; Akeno no painel de engenharia; Rias e Gasper nos sensores, Issei à janela com o caderno. Xenovia e Asia ficaram junto aos canhões vazios. Koneko e Sirzechs, na rampa.
 
-Na sala dos sensores, a Rias e o Gasper. O Issei na janelinha, com o caderno. Nos canhões vazios, a Xenovia e a Asia. Na rampa, a Koneko e o Sirzechs.
-
-Todo mundo de jaqueta verde-oliva. Todo mundo de fone.
+Dez jaquetas verde-oliva. Dez pares de fones.
 
 **Sona (no rádio):**
 
-— Gremory, Torre Kuoh.
-
-**Rias (no rádio):**
-
-— Torre Kuoh, Gremory. Te ouço.
-
-**Sona (no rádio):**
-
-— Boa sorte.
-
-A Rias sorriu.
+— Gremory, Torre Kuoh. Boa sorte.
 
 **Rias (no rádio):**
 
@@ -11982,59 +15803,53 @@ A Rias sorriu.
 
 **Sona (no rádio):**
 
-— Não é Sona. É Torre Kuoh.
+— Torre Kuoh.
+
+Rias sorriu.
 
 **Rias (no rádio):**
 
 — Obrigada, Torre Kuoh.
 
-O avião correu pela pista e subiu.
+O avião ganhou velocidade e deixou o chão.
 
 ### As coordenadas
 
-As coordenadas não eram as do ponto onde eles sempre davam volta.
+O ponto do convite ficava mais ao sul e mais distante da costa que o lugar das órbitas anteriores. A água era escura; não havia barcos.
 
-Eram mais ao sul. Mais longe da costa. Num lugar de mar aberto, sem barco nenhum, onde a água era mais escura. O Azazel seguiu os números do Gasper. Proa. Altitude. Velocidade. Desceu de três mil para dois mil e quinhentos metros. Reduziu os motores até o avião quase flutuar, pesado, devagar, no limite do que um avião daquele tamanho podia fazer sem cair.
+Azazel seguiu os dados de Gasper. Desceu para dois mil e quinhentos metros e reduziu até a velocidade mínima segura. O avião parecia pesado demais para avançar tão devagar.
 
 **Azazel (no fone):**
 
-— Velocidade mínima segura. É isso. Se eu for mais devagar, a gente cai.
+— Mais lento que isso, não sustenta.
 
 **Kiba (no fone):**
 
-— Faltam quatro quilômetros para as coordenadas.
+— Quatro quilômetros até o ponto.
 
 **Azazel (no fone):**
 
 — Lúcifer?
 
-Na rampa, o Sirzechs estava na janelinha da porta lateral. Não respondeu logo.
+Sirzechs observava pela janela lateral. A resposta demorou.
 
 **Sirzechs (no fone):**
 
-— Ela se mexeu.
+— Ela mudou de lugar durante a noite. Está na nossa frente.
 
 **Azazel (no fone):**
 
-— O quê?
+— Quanto da nossa frente?
 
 **Sirzechs (no fone):**
 
-— A nave. Ela se mexeu durante a noite. Não está mais em cima do mar de Kuoh. Está... aqui. Na nossa frente.
+— Toda.
+
+Kiba viu o piloto afastar uma mão do manche por um segundo e torná-la a pousar.
 
 **Azazel (no fone):**
 
-— Na frente quanto?
-
-**Sirzechs (no fone):**
-
-— Na frente toda.
-
-O Azazel tirou a mão do manche por um segundo. O Kiba viu. Ele pôs a mão de volta.
-
-**Azazel (no fone):**
-
-— Eu estou voando reto, devagar, a dois mil e quinhentos metros, para dentro de uma coisa que eu não vejo e que o Lúcifer diz que está na nossa frente toda.
+— Só para confirmar: voo reto, devagar, para uma coisa invisível que ocupa nossa frente inteira.
 
 **Sirzechs (no fone):**
 
@@ -12042,51 +15857,41 @@ O Azazel tirou a mão do manche por um segundo. O Kiba viu. Ele pôs a mão de v
 
 **Azazel (no fone):**
 
-— Só para eu saber.
+— Certo. Só precisava saber.
+
+Gasper se inclinou sobre a tela.
 
 **Gasper (no fone):**
 
-— Buchou! A frequência!
+— Buchou, a frequência!
 
-Na tela do meio, a altura do estalo estava cheia de novo. E a voz grave entrou no fone de todo mundo ao mesmo tempo.
+A voz grave chegou a todos os fones.
 
 **Voz (no rádio):**
 
-— Gremory. Aqui é Infinity. Mantenham proa, altitude e velocidade. Não manobrem. Não acelerem. Desativando a camuflagem do setor da proa.
+— Gremory, aqui é Infinity. Mantenham proa, altitude e velocidade. Não manobrem. Não acelerem. Desativando camuflagem no setor da proa.
 
 ### A nave
 
-Primeiro foi o céu que mudou.
+O céu tremeu.
 
-Na frente deles, o céu azul da manhã tremeu. Como o ar em cima do asfalto quente no verão. Uma ondulação grande, enorme, que ia de um lado ao outro da janela da cabine, de cima a baixo, sem fim.
+Uma ondulação atravessou o azul à frente, como o ar sobre asfalto quente, mas grande demais para caber nas janelas da cabine. Desceu devagar. Onde passava, revelava escuridão, placas e linhas sobre uma superfície lisa como pedra de rio.
 
-E então o céu se desfez.
+Depois vieram as janelas. Fileiras de luzes, além do alcance do olhar.
 
-Não de uma vez. Devagar. Como água escorrendo de um vidro. A ondulação foi descendo, descendo, e onde ela passava, o azul sumia e aparecia outra coisa.
+Issei finalmente viu a nave.
 
-Escuro. Liso. Liso como pedra de rio. Com linhas. Com placas. Com janelas, milhares de janelas, em fileiras que iam muito além de onde o olho alcançava, algumas acesas, muitas acesas, todas acesas.
+Passara um mês procurando alguma coisa no céu. Agora não sabia onde olhar. A comparação com um prédio fracassava; pensou numa montanha, numa cidade inteira suspensa. Nuvens passavam diante do metal como fumaça. O casco continuava para os lados e para cima, escapando dos limites da janela.
 
-A nave.
-
-O Issei viu.
-
-Pela janelinha da sala dos sensores, pela primeira vez, depois de um mês olhando para o céu vazio, ele viu. E não conseguiu entender o que estava vendo, porque o cérebro dele não sabia o que fazer com uma coisa daquele tamanho. Era como estar na frente de uma montanha. De uma cidade. De um continente de metal, flutuando de lado no céu, com o sol batendo no casco e as nuvens passando pela frente dele como fumaça passando na frente de um prédio.
-
-Ele não conseguia ver o fim. Para a esquerda, a nave continuava. Para a direita, continuava. Para cima, continuava. Ela não cabia na janela. Ela não cabia no céu.
-
-**Issei (no fone, muito baixo):**
+**Issei (no fone):**
 
 — Ah.
 
-Foi a única coisa que ele conseguiu dizer.
+Não encontrou outra palavra.
 
-Ninguém disse nada depois. Ninguém conseguia.
+Azazel estava de boca aberta. O manual de Kiba escorregara para o colo. Akeno permanecia com as mãos no painel sem conseguir olhar os mostradores.
 
-Na cabine, o Azazel estava com a boca aberta. Ele, que tinha vivido séculos, que tinha visto quase tudo, estava com a boca aberta como uma criança. O Kiba tinha soltado o manual no colo. A Akeno estava com as mãos em cima dos reloginhos, parada, sem olhar para eles.
-
-Nos canhões, a Xenovia tinha largado a alavanca do canhão grande e estava com as duas mãos encostadas no vidro da janelinha lateral. A Asia estava rezando de novo. Mais baixo.
-
-Na rampa, a Koneko estava parada, olhando pela janelinha da porta, do lado do Sirzechs. Os olhos dela estavam enormes. O pelo da nuca dela não estava arrepiado. Estava liso. Calmo.
+Xenovia largou a alavanca do canhão e apoiou as palmas no vidro lateral. Asia rezava baixo. Junto de Sirzechs, Koneko observava com os olhos enormes; dessa vez, sem se arrepiar.
 
 **Koneko (no fone):**
 
@@ -12102,129 +15907,91 @@ Na rampa, a Koneko estava parada, olhando pela janelinha da porta, do lado do Si
 
 **Sirzechs (no fone):**
 
-— A casa inteira.
+— Inteira.
 
-E na sala dos sensores, a Rias Gremory estava sentada na frente do painel, de jaqueta verde, de fone, com o caderno fechado no colo, olhando para a coisa que ela tinha passado um mês inteiro procurando.
+Nos sensores, Rias mantinha o caderno fechado e olhava para o que procurara durante um mês. Já chorara na noite anterior. Agora sorriu.
 
-Ela não chorou. Já tinha chorado na noite anterior.
-
-Ela só sorriu.
-
-**Rias (no fone, para ninguém):**
+**Rias (no fone):**
 
 — Achei.
 
 ### Torre Kuoh vê
 
-Na sala do rádio do prédio velho, a Sona ouviu a voz grave dizer "desativando a camuflagem do setor da proa" e largou a xícara.
+Ao ouvir o aviso sobre a camuflagem, Sona largou a xícara e correu à janela. Olhou para o sul, onde o avião desaparecera quinze minutos antes.
 
-Ela não pensou. Levantou da cadeira, foi até a janela e olhou para o sul. Para o mar. Para o lugar, longe, muito longe, quase no horizonte, onde o avião tinha sumido havia quinze minutos.
+A princípio, só havia a linha azul-acinzentada do horizonte. Então uma mancha escura começou a se formar sobre o mar, como tinta se espalhando em papel úmido. Estava longe o bastante para parecer pequena e ainda assim grande demais. Uma ilha comprida que não tocava a água.
 
-No começo, nada. Céu. Mar. A linha do horizonte, reta, azul-acinzentada.
+Sona pousou a mão no vidro.
 
-Depois, a linha do horizonte mudou.
+Na rua, um homem que passeava com o cachorro também parara. O animal latia. Pessoas na praia apontavam para o sul.
 
-Não foi de repente. Foi como uma mancha de tinta escura aparecendo devagar num papel molhado. Lá longe, em cima do mar, onde antes só tinha céu, foi surgindo uma forma. Escura. Comprida. Comprida demais. Tão longe que parecia pequena, e mesmo assim grande demais para estar ali, deitada em cima da água como uma ilha que não encostava no mar.
+A forma começou a desaparecer outra vez, apenas do lado voltado para a cidade, como uma porta encostada. Em menos de um minuto, o céu estava vazio. O homem esfregou os olhos e retomou o passeio; na praia, as pessoas demoraram um pouco antes de se dispersar, rindo entre si.
 
-A Sona ficou parada na janela, com a mão no vidro.
+Sona permaneceu à janela.
 
-Lá embaixo, na rua da escola, um senhor que passeava com o cachorro tinha parado e estava olhando para o sul também. O cachorro latia. Mais longe, na praia, umas pessoas estavam de pé na areia, apontando.
-
-E então, tão devagar quanto tinha aparecido, a forma começou a sumir. Não toda. Só a parte que dava para ver da cidade. Como se alguém tivesse percebido que tinha deixado a porta aberta e encostado de novo, sem fechar.
-
-Em menos de um minuto, era só céu de novo.
-
-Na rua, o senhor do cachorro esfregou os olhos e continuou andando. Na praia, as pessoas ficaram mais um pouco, depois foram embora, rindo de alguma coisa.
-
-A Sona não voltou para a cadeira. Ficou na janela.
-
-**Sona (no rádio, baixinho):**
+**Sona (no rádio):**
 
 — Torre Kuoh vê, Gremory.
 
-Ninguém respondeu. Ela não esperava resposta.
+Não esperou resposta. Repetiu, sem transmitir:
 
-**Sona (sozinha):**
+**Sona:**
 
 — Torre Kuoh vê.
 
 ### A porta
 
-Na barriga da nave, embaixo, um pouco à frente deles, uma parte do casco começou a se abrir.
-
-Não era uma porta. Era maior que uma porta. Era maior que o hangar do campo verde inteiro. Uma placa enorme de metal escuro, retangular, que deslizou para dentro do casco, devagar, sem barulho nenhum que desse para ouvir com os motores ligados. Atrás dela, luz. Luz branca, forte, de lâmpadas grandes. E um espaço enorme, um salão, um galpão, com o chão liso, e coisas cobertas com lona, em fila, lá no fundo.
-
-O hangar.
+Uma placa retangular se moveu sob o casco. A abertura era maior que todo o hangar da pista particular. Atrás dela, lâmpadas brancas iluminavam um piso liso, um espaço vasto e fileiras de volumes cobertos por lonas.
 
 **Voz (no rádio):**
 
-— Gremory. Mantenham proa. Reduzam motores para marcha lenta quando receberem o sinal. Não tentem pousar. Repito: não tentem pousar.
+— Mantenham a proa. Reduzam os motores quando receberem o sinal. Não tentem pousar.
 
 **Azazel (no fone):**
 
-— Como assim não tentar pousar? Eles mandaram a gente vir até aqui para pousar!
+— Como não tentar? Foi para isso que nos chamaram!
 
-**Voz (no rádio):**
-
-— Sinal em três. Dois. Um. Agora.
-
-O Azazel, por instinto, porque a voz tinha mandado com aquele tom de quem não admite discussão, puxou as quatro alavancas dos motores para trás. A marcha lenta. O ronco caiu de uma vez. O avião, que estava no limite da velocidade mínima, começou a perder altura. Afundou. O estômago de todo mundo subiu até a garganta.
+A voz iniciou uma contagem. No sinal, Azazel reduziu os quatro motores. O ronco cedeu; o avião perdeu sustentação e afundou. Issei sentiu o estômago subir.
 
 **Kiba (no fone):**
 
-— A gente está caindo!
+— Estamos caindo!
 
 **Azazel (no fone):**
 
 — Eu sei!
 
-E então o avião parou de cair.
+Então a queda parou.
 
 ### Os atracadores
 
-Não foi uma pancada. Foi uma coisa que nenhum deles tinha sentido antes.
+Não houve choque. O avião pareceu ser agarrado de uma só vez por quatro mãos imensas. A fuselagem gemeu, as correias oscilaram e as caixas vazias saltaram contra os ganchos que as prendiam. Asia soltou um pequeno grito. Xenovia apertou a alavanca com ambas as mãos.
 
-Era como se o avião inteiro tivesse sido segurado. De uma vez. Por quatro mãos invisíveis, enormes, nos quatro cantos. O metal do corpo do avião gemeu. As correias do teto balançaram. As caixas de munição vazias pularam no chão, presas pelos ganchos. A Asia gritou baixinho. A Xenovia segurou na alavanca do canhão grande com as duas mãos.
+Ficaram suspensos sobre o mar, com as hélices girando e nenhuma velocidade para sustentá-los.
 
-E o avião ficou parado no ar.
+Issei enxergou os braços articulados na entrada do hangar, saindo do teto e do piso. Terminavam em placas largas, azuis, posicionadas junto às asas e à cauda. Não encostavam no metal. Mesmo assim, seguravam o avião.
 
-Parado. Com os motores em marcha lenta, as hélices girando devagar, sem fazer força. A dois mil e quinhentos metros de altura. Em cima do mar. Na frente da barriga aberta da nave.
+Começaram a recolhê-lo lentamente. A luz branca avançou pelas janelas enquanto o AC-130 deslizava para dentro, estável como um barco conduzido ao cais.
 
-Sem cair.
-
-Pela janelinha, o Issei viu. Do lado de fora, na boca do hangar, saindo de quatro pontos no chão e no teto, quatro braços de metal escuro, compridos, articulados, terminando em placas largas e planas, que brilhavam com uma luz azul fraca. As placas não encostavam no avião. Ficavam a um palmo do metal, cada uma num canto, na frente das asas e na cauda. E seguravam.
-
-Seguravam sem encostar.
-
-E começaram a puxar.
-
-Devagar. Muito devagar. Para dentro do hangar. O avião deslizou pelo ar como um barco puxado para o cais, sem balançar, sem tremer, com as hélices ainda girando em marcha lenta. A boca do hangar foi crescendo na janela. A luz branca foi entrando pelas janelinhas, pela sala dos sensores, pela cabine.
-
-Na cabine, a Rias tinha soltado o cinto e corrido pelo corredor, segurando nas alças do teto, até a porta da cabine. O Sirzechs tinha vindo da rampa, atrás dela. Os dois chegaram juntos, ficaram de pé atrás dos bancos do piloto e do copiloto, olhando pela janela da frente o hangar chegar.
-
-O Azazel estava com as mãos levantadas, longe do manche, longe de tudo, com uma cara de quem não sabia se ria ou se gritava.
+Rias soltou o cinto e se segurou nas alças ao ir para a cabine. Sirzechs veio da traseira. Pararam atrás dos bancos e viram Azazel com as mãos erguidas, longe dos comandos.
 
 **Azazel:**
 
-— Eu não estou pilotando. Eu quero que fique registrado. Eu não estou pilotando nada.
+— Quero isso registrado. Não estou pilotando. Não estou fazendo absolutamente nada.
 
-O Kiba estava olhando pela janela lateral, para o braço de metal da asa direita, com a placa azul brilhando a um palmo do metal.
+Kiba acompanhava pela lateral uma placa azul suspensa a um palmo da asa.
 
 **Kiba:**
 
-— É magnético. Buchou. É magnético. Eles estão segurando o avião com ímã.
+— É magnético, Buchou. Estão segurando o avião com ímãs.
 
-A Rias olhou para as placas. Para os braços. Para o hangar enorme, branco, chegando. Para a coisa inteira, segurando um avião de quarenta toneladas no ar como quem segura um copo.
-
-E virou para o irmão, do lado dela, dentro da cabine apertada.
+Rias olhou os braços, o hangar que se aproximava, as quarenta toneladas movidas com a facilidade de um copo levado à mesa. Virou-se para Sirzechs.
 
 **Rias:**
 
 — Mas isso é atracador.
 
-O Sirzechs olhou para ela.
-
-Depois, devagar, começou a rir. Baixo, primeiro. Depois mais alto. Riu de verdade, com a mão na barriga, encostado na parede da cabine, como o Issei nunca tinha visto o Lúcifer rir.
+O irmão a encarou. Começou a rir baixo, depois sem conseguir conter. Encostou-se à parede estreita da cabine, com a mão na barriga. Issei nunca ouvira Lúcifer rir assim.
 
 **Sirzechs:**
 
@@ -12232,21 +15999,13 @@ Depois, devagar, começou a rir. Baixo, primeiro. Depois mais alto. Riu de verda
 
 ### Do lado de dentro
 
-No hangar do convés doze, o Tatsuya estava de pé no mesmo ponto onde tinha ficado a tarde inteira na véspera, de braços cruzados, olhando para a boca aberta do hangar.
+Tatsuya esperava no mesmo ponto escolhido na véspera. Ao seu lado estava a pequena recepção: Dante à frente, Price, Arthur com Sylvie e mais alguns. Ghost se mantinha afastado, junto a uma caixa.
 
-Do lado dele, a linha. O Dante na frente. O Price. O Arthur, com a Sylvie. Mais uns poucos. O Ghost, lá atrás, encostado numa caixa de metal, longe.
+Na galeria superior, Kezess observava de mãos às costas. Windsom segurava a planta; Anos sentara no parapeito e balançava um pé.
 
-Na galeria de cima, atrás do vidro, o Kezess de pé, de mãos nas costas. O Windsom do lado, com a planta. O Anos sentado no parapeito, balançando o pé, como quem assiste a uma partida.
+O avião atravessou a abertura entre os braços acesos. Pela cabine, Tatsuya viu Azazel com as mãos para cima, a boca aberta e a expressão de quem acabara de descobrir que seus séculos de experiência não serviam para aquela situação.
 
-E o avião cinza vinha chegando. Pela boca do hangar. Pendurado no ar pelos quatro atracadores, com as placas azuis acesas e as hélices girando devagar, em marcha lenta, como um peixe grande puxado para dentro de um barco.
-
-O Tatsuya olhou para a cabine. Pela janela da frente do avião, dava para ver lá dentro. O banco do piloto. O homem de cabelo escuro, com mechas douradas na franja, que eles tinham visto pela câmera tantas vezes.
-
-Ele estava com as duas mãos levantadas. Longe do manche. Longe de tudo. Com a boca aberta, dizendo alguma coisa que ninguém do lado de fora ouvia, mas que, pelo jeito, era muito sincera.
-
-O Tatsuya ficou olhando aquela cara um tempo.
-
-Depois, pela primeira vez desde que tinha entrado na Infinity, riu alto.
+Tatsuya riu alto. Era a primeira vez que fazia isso desde que entrara na Infinity.
 
 **Price:**
 
@@ -12254,185 +16013,140 @@ Depois, pela primeira vez desde que tinha entrado na Infinity, riu alto.
 
 **Tatsuya:**
 
-— Nada. Eu disse que queria ver a cara do piloto.
+— A cara do piloto. Eu disse que queria ver.
 
 **Price:**
 
-— E?
+— E valeu?
 
 **Tatsuya:**
 
-— Valeu a pena.
+— Cada minuto.
 
-Do lado, o Dante também estava olhando para a cabine. Mas não para o piloto. Para a moça de cabelo vermelho, de pé atrás do banco, virada para o homem de camisa branca do lado dela, dizendo alguma coisa.
+Dante também observava a cabine, mas seguia Rias, que falava com o homem ao lado.
 
 **Dante:**
 
-— O que ela está falando?
+— O que ela disse?
 
-O Shockwave respondeu pelo alto-falante do hangar, sem que ninguém tivesse perguntado para ele.
+**Shockwave (no alto-falante):**
 
-**Shockwave:**
+— Leitura labial aproximada: “Mas isso é atracador.”
 
-— Leitura labial aproximada: "Mas isso é atracador."
-
-O Dante riu tanto que teve que se apoiar no ombro do Price.
+Dante precisou se apoiar no ombro de Price para rir.
 
 ### Dentro
 
-O avião entrou no hangar inteiro. Os braços de metal pararam. Abaixaram o avião devagar, até as rodas encostarem no chão liso, com um toque tão leve que ninguém sentiu. As placas azuis apagaram. Os braços recolheram, para dentro do chão e do teto, sem barulho.
+Os braços pararam quando todo o avião entrou. Baixaram-no até as rodas tocarem o piso tão suavemente que os passageiros mal perceberam. O azul se apagou; os mecanismos se recolheram.
 
-Atrás deles, a boca do hangar começou a fechar. A placa enorme de metal deslizou de volta, devagar, até a luz do céu sumir e ficar só a luz branca das lâmpadas.
-
-**Voz (no rádio):**
-
-— Gremory. Desliguem os motores.
-
-O Azazel desligou. Um por um. As hélices foram parando. O ronco foi sumindo. E, pela primeira vez desde que tinham subido, o avião ficou em silêncio.
-
-Silêncio de verdade. Sem motor. Sem vento. Sem chiado.
-
-Ninguém se mexeu.
+A grande placa fechou a entrada, substituindo a luz do céu pela iluminação branca do hangar.
 
 **Voz (no rádio):**
 
-— Gremory. Bem-vindos a bordo da Infinity. Podem abrir a rampa.
+— Gremory, desliguem os motores.
+
+Azazel obedeceu. As hélices desaceleraram uma após outra. Pela primeira vez desde a decolagem, não havia vento ou ronco ao redor deles.
+
+Ninguém se moveu.
+
+**Voz (no rádio):**
+
+— Bem-vindos à Infinity. Podem abrir a rampa.
 
 ### A rampa
 
-A Koneko abriu.
+Koneko se aproximou da alavanca ainda presa ao cabo, que esquecera de soltar. Antes de acioná-la, olhou para trás.
 
-Ela foi até a alavanca, devagar, com o cabo de segurança ainda preso no cinto, porque tinha esquecido de soltar. Pôs a mão na alavanca. Olhou para trás.
+Rias e Sirzechs estavam no corredor. Os demais se reuniam atrás: Azazel, Kiba, Akeno, Xenovia, Asia, Issei com o caderno e Gasper agarrado à ponta da jaqueta de Kiba.
 
-A Rias estava no meio do corredor. O Sirzechs do lado dela. Atrás, todo mundo: o Azazel, o Kiba, a Akeno, a Xenovia, a Asia, o Gasper, segurando a ponta da jaqueta do Kiba, e o Issei, com o caderno ainda na mão.
-
-A Rias fez que sim com a cabeça.
-
-Antes de Koneko puxar a alavanca, Rias olhou para Gasper. Ele ainda segurava a ponta da jaqueta de Kiba, mas tinha mantido o rádio aberto até todos ouvirem a autorização de entrada.
+Rias assentiu para Koneko e se voltou para o responsável pelo rádio, que mantivera o canal aberto até todos ouvirem a autorização.
 
 **Rias:**
 
-— Foi você que encontrou o caminho. Fica perto de mim quando descermos, está bem?
+— Você encontrou o caminho. Fique perto de mim lá fora.
 
 **Gasper:**
 
-— E-eu fico. Só não me pede para falar primeiro.
+— F-fico. Só não me peça para falar primeiro.
 
 **Rias:**
 
-— Isso eu faço.
+— Essa parte é minha.
 
-A Koneko puxou a alavanca.
+A rampa desceu. Uma fresta de luz branca se alargou até preencher o corredor e alcançar os rostos. A ponta tocou o chão com um pequeno baque.
 
-A rampa desceu. Devagar. Com o zumbido do motor elétrico. A luz branca do hangar entrou primeiro pela fresta, fina, e foi alargando, alargando, enchendo a traseira do avião, enchendo o corredor, batendo no rosto de todo mundo. A rampa encostou no chão liso do hangar com um baque pequeno. E parou.
+Havia umas dez pessoas esperando a vinte passos. Nenhuma arma apontada, nenhuma mão erguida. À frente, um rapaz de cabelo branco, casaco vermelho e mãos nos bolsos sorria como se os recebesse na rua.
 
-Lá fora, na luz, tinha gente.
-
-Não muita. Uns dez. De pé, em linha, a uns vinte passos da ponta da rampa, no chão liso do hangar, com as coisas de lona lá no fundo. Ninguém armado. Ninguém de mão levantada. Só de pé. Esperando.
-
-E na frente de todos, um passo à frente da linha, com as mãos nos bolsos de um casaco vermelho comprido, cabelo branco penteado para trás e um sorriso enorme na cara, estava um rapaz.
-
-O Issei conheceu ele na hora.
-
-Conheceu antes de pensar. Conheceu do jeito que se conhece alguém de longe, numa rua cheia, pelo jeito de ficar de pé. Pelo casaco que não era uniforme e que tinha levado duas advertências. Pelo sorriso. Pela espada nas costas, maior que ele, que agora não tinha nenhuma camuflagem escondendo.
+Issei o reconheceu antes de pensar. O jeito de ficar em pé, o sorriso, o casaco que rendera duas advertências. Agora também via a espada às costas, sem camuflagem.
 
 **Issei:**
 
 — Dante-senpai?
 
-O Dante tirou uma mão do bolso e acenou.
+Dante acenou.
 
 **Dante:**
 
-— E aí, garoto. O sundae era bom, não era?
+— E aí, garoto. O sundae estava bom, não estava?
 
-O Issei não conseguiu responder. Ficou parado no alto da rampa, de jaqueta verde, com o caderno caindo da mão, olhando o rapaz do sorvete de morango parado no meio de um hangar de nave espacial como se estivesse na porta da sorveteria.
+O caderno escorregou nos dedos de Issei. O rapaz do sorvete parecia tão à vontade naquele hangar espacial quanto na porta da sorveteria.
 
-Atrás do Dante, na linha, o Issei foi reconhecendo. Um por um. Devagar. Sem conseguir parar.
+Atrás dele, Issei reconheceu os outros. Price, sem a flanela, de colete e arma na coxa, segurava o chapéu. Arthur levava no ombro um pequeno dragão de escamas escuras. Tatsuya mantinha os braços cruzados; era o rapaz que corrigia o professor de matemática. Mais longe, a máscara de caveira de Riley se destacava junto à caixa.
 
-Um homem de bigode, de chapéu na mão. Sem camisa de flanela. De colete. De arma na coxa. O homem do chá.
+No fundo estava alguém que ele não reconheceu de imediato. Um vulto enorme, inteiramente coberto por armadura escura e capacete fechado. Imóvel, silencioso.
 
-Um rapaz de cabelo ruivo, com um dragão pequeno, de escamas escuras, sentado no ombro. O Arthur. Do quadro da parede. Do lado da Tessia.
-
-Um rapaz alto, de cabelo escuro, de braços cruzados. O Tatsuya. O que corrigia o professor de matemática.
-
-Um homem de máscara. Encostado numa caixa de metal, um pouco atrás, longe dos outros. A máscara de caveira. O Riley. O que tinha pego o Issei em meio quarteirão.
-
-E, no fim da linha, mais atrás que todos, de pé, sozinho, um vulto enorme, de armadura escura. Inteira. Dos pés à cabeça. Com um capacete fechado, liso, sem rosto nenhum à mostra.
-
-Ele não se mexia. Não dizia nada. Só estava ali.
-
-O Issei sentiu o Ddraig ficar muito quieto dentro da mão dele.
+Ddraig ficou muito quieto em sua mão.
 
 ### Intercambistas
 
-A Rias desceu a rampa.
+Rias desceu sozinha. Esquecera os fones no pescoço. As botas soaram secas no metal da rampa e mais fundas quando alcançaram o piso.
 
-Sozinha. Devagar. De jaqueta verde, de botas, com o fone ainda pendurado no pescoço, porque tinha esquecido de tirar. Os passos dela faziam um barulho seco no metal da rampa, e depois um barulho diferente, mais fundo, quando ela pisou no chão liso do hangar.
+Examinou a linha: Dante, Price, Arthur e o dragão, Tatsuya, Ghost. Por último, a armadura.
 
-Parou no pé da rampa. Olhou para a linha. Para o Dante. Para o homem de chapéu. Para o Arthur e o dragão. Para o Tatsuya. Para o homem de máscara.
-
-Para o vulto de armadura, lá atrás.
-
-Ela respirou fundo. Endireitou as costas, do jeito que endireitava na sacada, no primeiro dia de aula, com a xícara de chá na mão.
+Endireitou as costas como na sacada da escola, no primeiro dia.
 
 **Rias:**
 
 — Vocês não são intercambistas.
 
-O hangar inteiro ficou em silêncio.
+Dante riu baixo. Price colocou o chapéu. Arthur escondeu um sorriso olhando o chão; Sylvie abriu um pouco as asas e as recolheu.
 
-O Dante riu, baixinho. O Price pôs o chapéu na cabeça. O Arthur olhou para o chão, escondendo um sorriso. A Sylvie, no ombro dele, abriu as asas pequenas, só um pouco, e fechou de novo.
-
-E, lá atrás, o vulto de armadura deu um passo à frente.
-
-Um só. Pesado. O chão do hangar fez um barulho fundo, de metal batendo em metal.
-
-A linha se abriu para ele passar. Ninguém mandou. Todo mundo sabia.
-
-Ele andou até a frente. Passou pelo Dante. Parou a cinco passos da Rias. Ela teve que levantar a cabeça para olhar para o capacete. Era o dobro do tamanho dela. Ou parecia.
-
-O capacete não tinha rosto. Só uma faixa escura, lisa, onde deviam estar os olhos.
+A figura de armadura deu um passo pesado. A recepção se abriu sem ordem. Ele passou por Dante e parou a cinco passos de Rias, que precisou erguer o rosto para a faixa escura do visor. Parecia duas vezes maior que ela.
 
 **Slayer:**
 
 — E você não é humana.
 
-A voz era grave. Calma. Sem pressa nenhuma.
-
-No alto da rampa, o Issei sentiu o Ddraig se mexer dentro da mão dele. Devagar. Como quem reconhece um cheiro.
+A voz era grave, calma. Na rampa, Issei sentiu Ddraig se mover.
 
 **Ddraig:**
 
 *É ele, garoto.*
 
-**Issei (bem baixo):**
+**Issei:**
 
 — Quem?
 
 **Ddraig:**
 
-*O aluno magro. O do portão. O que fez o Branco recuar. É a mesma coisa. Só que sem a roupa de escola por cima.*
+*O aluno magro. O do portão, que fez o Branco recuar. Sem a roupa da escola por cima.*
 
-O Issei olhou para o vulto de armadura. Para o jeito de ficar de pé, parado, pesado, sem se mexer um centímetro a mais do que precisava. E lembrou da tarde de sábado, do pacote de pão esmagado na mão, do rapaz alto no portão da casa pequena, com o rosto virado para a rua, enquanto o Vali dava um passo para trás.
-
-Era o mesmo jeito de ficar de pé.
+Issei lembrou o pacote de pão amassado na mão, o sábado, Vali recuando diante do rapaz. Reconheceu a imobilidade, o modo de ocupar o espaço sem fazer um movimento a mais que o necessário.
 
 **Slayer:**
 
 — É demônio.
 
-A Rias não recuou.
+Rias não recuou. Continuou olhando o visor, ainda de jaqueta verde, com os fones no pescoço e um resto de tinta vermelha sob a unha.
 
-Ela ficou parada, de cabeça levantada, olhando para a faixa escura do capacete, a cinco passos da coisa mais perigosa que ela já tinha visto. Com o fone pendurado no pescoço. Com a jaqueta verde. Com a tinta vermelha do brasão ainda um pouco na unha do dedo, onde não tinha saído.
-
-E, devagar, sorriu.
+Sorriu e estendeu a mão.
 
 **Rias:**
 
 — Prazer em conhecer vocês.
 
 <!-- fim do capítulo 30 -->
+
 
 ## Capítulo 31 — Os primeiros minutos
 

@@ -1,0 +1,117 @@
+# Reescrita do Arco 26 — issue #239
+
+Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/239) e [#237](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/237).
+
+## Estado em 18/12/2026
+
+- Base deste lote: `a9e85e3`, após os PRs #238 e #241.
+- Branch: `codex/issue-239-reescrita`.
+- Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
+- Fase 2: 0/30 (31–60).
+- Acumulado de 30/60 capítulos reescritos e conferidos.
+- Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
+
+## Contagens e commits
+
+Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e identificação de falas, compatível com a convenção de `contarPalavras` da biblioteca. Original: commit `dea9908`, anterior à execução da issue #237. A contagem não é uma meta de duração.
+
+| Capítulo e título | Original | Atual | Status | Commit da versão |
+| --- | ---: | ---: | --- | --- |
+| Capítulo 1 — A travessia | 4420 | 4519 | Reescrito e conferido | `cd00c76` |
+| Capítulo 2 — A lista | 3240 | 3134 | Reescrito e conferido | `cd00c76` |
+| Capítulo 3 — A casa onde não cabe ninguém | 3040 | 2943 | Reescrito e conferido | `6601aea` |
+| Capítulo 4 — O pátio | 3017 | 2995 | Reescrito e conferido | `6601aea` |
+| Capítulo 5 — O lado de dentro | 2988 | 2942 | Reescrito e conferido | `4f5a0eb` |
+| Capítulo 6 — O Ddraig não tem certeza | 2838 | 2604 | Reescrito e conferido | `4f5a0eb` |
+| Capítulo 7 — Volta pra casa, garoto | 2305 | 2177 | Reescrito e conferido | `427b50b` |
+| Capítulo 8 — Papéis perfeitos demais | 3119 | 2836 | Reescrito e conferido | `427b50b` |
+| Capítulo 9 — Chá às cinco | 3146 | 2920 | Reescrito e conferido | `837990d` |
+| Capítulo 10 — Educação física | 3195 | 2802 | Reescrito e conferido | `837990d` |
+| Capítulo 11 — O cheiro das sombras | 3042 | 2793 | Reescrito e conferido | `476508c` |
+| Capítulo 12 — A Asia e a Ellie | 3223 | 2874 | Reescrito e conferido | `476508c` |
+| Capítulo 13 — O computador do Gasper | 3169 | 2897 | Reescrito e conferido | `39afa84` |
+| Capítulo 14 — Um contrato com o Dante | 3177 | 2749 | Reescrito e conferido | `39afa84` |
+| Capítulo 15 — Alguém chegou antes | 3095 | 2580 | Reescrito e conferido | `5b56224` |
+| Capítulo 16 — O Vali na porta | 3042 | 2651 | Reescrito e conferido | `5b56224` |
+| Capítulo 17 — O quadro na parede | 3038 | 2642 | Reescrito e conferido | `d659ea0` |
+| Capítulo 18 — De longe | 3362 | 3140 | Reescrito e conferido | `d659ea0` |
+| Capítulo 19 — A casa do Issei cresce | 3289 | 2869 | Reescrito e conferido | `7e4bc30` |
+| Capítulo 20 — Férias de verão | 3205 | 2809 | Reescrito e conferido | `7e4bc30` |
+| Capítulo 21 — O plano | 3789 | 3424 | Reescrito e conferido | `7e4bc30` |
+| Capítulo 22 — Todas as frequências | 3792 | 2796 | Reescrito e comparado com original | `cb22800` |
+| Capítulo 23 — O avião | 3677 | 2586 | Reescrito e comparado com original | `cb22800` |
+| Capítulo 24 — A tripulação | 3649 | 2639 | Reescrito e comparado com original | `cb22800` |
+| Capítulo 25 — Primeiro voo | 3534 | 2389 | Reescrito e comparado com original | `b37e9e9` |
+| Capítulo 26 — Um sinal que não devia estar ali | 3373 | 2129 | Reescrito e comparado com original | `b37e9e9` |
+| Capítulo 27 — O que a Baluarte acha | 3501 | 2375 | Reescrito e comparado com original | `297b9de` |
+| Capítulo 28 — Aqui é Rias Gremory | 3244 | 2068 | Reescrito e comparado com original | `297b9de` |
+| Capítulo 29 — Deixa pousar | 3228 | 1942 | Reescrito e comparado com original | `73aab88` |
+| Capítulo 30 — O atracador | 3479 | 1978 | Reescrito e comparado com original | `73aab88` |
+
+## Comparação editorial dos capítulos 1–4
+
+1. **A travessia** — Preservados o afastamento de Etistin, a estabilização da quilha, os 42 minutos de luzes, a camuflagem, a casa de 112 m², os portais e as equipes. Corrigidos o intervalo desde o pedido ao Slayer e a referência temporal da segunda ocorrência.
+2. **A lista** — Preservados os grupos, as luvas, as saídas e o vislumbre de Rias. Restauradas a mangueira aberta, a idade informada ao capitão e a aula completa com Arthur, a festa da escola, o colega e a professora orientando a aluna no intervalo.
+3. **A casa onde não cabe ninguém** — Preservados a suspeita sobre os 68 moradores, a foto, Ddraig e os dez dias na escola. Recuperadas as conversas sobre saudade e justiça e a pergunta sobre comunidade. Corrigidos o livro esquecido, a posição das luzes e o número de estudantes no banco.
+4. **O pátio** — Preservados os 74 trajetos, o cochilo, a contagem de Akeno e as observações de Issei. Recuperados o jantar, o pedido de desculpas, a biblioteca, a cadeira e o conselho de Koneko. A causa da oscilação volta a ser incerta.
+
+## Comparação editorial dos capítulos 5–10
+
+5. **O lado de dentro** — Mantidos o segundo de falha, a decisão do Slayer, a aula de Anos e a luz da luva. Corrigida a função do Flipper. Restaurados o chá com a laranja, a lista de Ellie, a brincadeira de Reynolds e a promessa de Alice.
+6. **O Ddraig não tem certeza** — Preservadas as duas certezas e os dois sinais incertos. Restauradas a promessa a Asia, a conversa sobre nomes e a cautela de Arthur e Sylvie. Corrigida a referência à manhã da observação e a janela do quarto.
+7. **Volta pra casa, garoto** — Mantidos o percurso e o encontro com Ghost. Recuperados o aviso de Kiba, as frações com Asia, as desculpas e a ordem de proteger a família. Corrigida a inversão da piada de Soap sobre o Slayer.
+8. **Papéis perfeitos demais** — Preservados os depoimentos e as 68 assinaturas. Restaurados a aluna atrasada, o debate com Tsubaki, a revisão de Saji e o limite imposto por Slayer ao monitoramento. O convite agora é redigido depois da conversa com Rias.
+9. **Chá às cinco** — Mantidos o laboratório, os biscoitos, o chá e a contagem dos cômodos. Recompostas as conversas de sexta e a resposta de sábado, a rasura de Price e a divisão das responsabilidades na cozinha.
+10. **Educação física** — Preservados o treino, a observação de Xenovia e o humor de Wade. Recuperados os dois encontros de Erika e Kiba, o pedido de desculpas, as anotações separadas e a aula dos iniciantes. Corrigida a forma verbal no duelo.
+
+## Comparação editorial dos capítulos 11–18
+
+11. **O cheiro das sombras** — Recuperados os relatos sobre a sombra e a decisão de Jin-Woo de conter os soldados. Preservados o percurso, o bom-dia de sexta, as anotações do clube e a pergunta de Koneko a Sona.
+12. **A Asia e a Ellie** — Mantidos a cura, Wilbeck, a coleira de Boo e os sinais do Laço. Recuperados a conversa dos pais antes da ida de Reynolds à 141, o pedido de Arthur, o desenho e a dúvida de Asia sobre confiança.
+13. **O computador do Gasper** — Preservados o filtro, a interferência de V e a cópia desconectada. Restituídas as conversas com Price, o tempo de Gasper para decidir, a correção da conta e a brincadeira da bicicleta. Corrigida a antecipação da revelação da nave.
+14. **Um contrato com o Dante** — Mantidos o contrato, a bicicleta e o sundae. Separadas a bronca e a conversa do dia seguinte. Recuperadas a análise da moeda, a aula e a troca na janela. Corrigida a referência à professora.
+15. **Alguém chegou antes** — Recuperados o transporte de Issei, o exame da parede e a sequência da intervenção de Leon e Erika. Preservados a vítima, o debate de responsabilidade, o registro de Rias e o reencontro com Kiba. A associação com Erika permanece hipótese.
+16. **O Vali na porta** — Preservados o recuo e a incerteza dos dragões. Restaurados o pão, a decisão de manter a rotina, a conversa na plataforma antes do embarque e o diálogo dos dois Imperadores. Ddraig manda levar o pão já comprado.
+17. **O quadro na parede** — Recuperadas as pistas, as objeções, a revisão da carta e a escolha de Gasper. Corrigidas a repetição da revelação de Asia e a saída prematura da sala. Ellie permanece fora do quadro.
+18. **De longe** — Preservados a entrega a Soap, o chá e o pacto de proteção. Recuperados o papel de Ghost, as perguntas individuais e o relato na ponte. Price lembra do episódio de V sem pressionar Gasper.
+
+## Comparação editorial dos capítulos 19–21
+
+19. **A casa do Issei cresce** — Preservados a reforma, os seis andares, o bilhete, o retrato, o desenho de Ellie e as despesas. Esclarecidos a autoria da magia, o total de andares e a escolha do quarto de Asia.
+20. **Férias de verão** — Preservados as despedidas, o calendário, a visita de Sirzechs, o pedido de Rias e o aceno. Corrigidos o local da despedida de Riley e a hora da observação do céu. O nome da nave não é antecipado na conversa do clube.
+21. **O plano** — Preservados o adiamento da festa, o papel de Gasper, a objeção de Sona, a comunicação de retorno e a cena de Windsom com Kezess. Corrigidos o pedido de sundae, o anfitrião do chá, o marco do caderno, a ordem dos horários e os oito membros presentes além de Sirzechs.
+
+## Comparação editorial dos capítulos 22–30
+
+Cada original foi lido integralmente antes da substituição. Os nove capítulos conservam todas as divisões de cena originais; isso foi verificado automaticamente como apoio, não como substituto da comparação narrativa. A comparação editorial manteve as ações, participantes, informações relevantes e desfechos descritos abaixo.
+
+| Capítulo | Melhorias e acontecimentos preservados | Correções / ressalvas |
+| --- | --- | --- |
+| 22 | Montagem da sala, pesquisa de Sona/Kiba, ajuda de Azazel, radioamador, caderno de Issei, turno com Koneko, telhado, férias e decisão do Slayer. Diálogos com ritmos próprios e transições mais diretas. | Mantida a hipótese sobre Jin-Woo sem convertê-la em prova. Mantido o limite original de menos de um segundo, sem adotar a precisão inventada no arquivo temporário. |
+| 23 | Telefonema, viagem, pista, avião, caixas vazias, sensores, pintura, conversa entre irmãos, volta na van, memória de Price, visita de Ghost e relato ao comando. | Favor do proprietário já havia sido pago; ele ajuda novamente. Observação do brasão na ponte situada no dia seguinte à pintura. |
+| 24 | Escolha do piloto, todos os postos, semana de treino, conversa de Kiba/Azazel, primeiro voo, enjoo, atendimento, correção de segurança, frase de Rias e reações na Infinity. | Tripulação corrigida para nove além de Azazel (dez pessoas). Não basta ao copiloto desconhecer pilotagem: sua aprendizagem permanece explícita. |
+| 25 | Café da manhã, nomes de rádio, Sona em terra, quatro voltas, descrição da nave, cheiro reconhecido, observadores na ponte, pouso, janela e caderno dos bolinhos. | Dez bolinhos mantidos, removida a afirmação de que sobrava um para tripulação de dez. “Acordou sem dormir” convertido em levantar-se após noite em claro. |
+| 26 | Segundo voo, janela, descoberta, correlação de Sona, recusa de copiar, cofre, visita noturna, Igris/Beru, curiosidade e manutenção do canal. | 18:02:58 até 18:03 são dois segundos, não cinco. Separadas hipótese dos investigadores e confirmação de Shockwave. |
+| 27 | Reunião com todas as posições, Deadpool, reflexão de Kezess, conversa Price/Ghost, férias, sorvete para Vergil, futebol, balanços, pressão do Submundo, pedido a Issei e véspera. | Pedido após segundo voo e reunião após descoberta explicitados. Retirado placar fechado incompatível com posições não declaradas; mantida ausência de consenso. Arthur não nega toda observação anterior do grupo local. |
+| 28 | Terceiro voo, todos os chamados, operador militar, Sona, radioamador, Saber lembrada por Xenovia, Sirzechs, retorno, conversa com Azazel, ouvintes e deliberação do Slayer. | Resolvida contradição “ao mesmo tempo/uma depois da outra” sem inventar detalhes de engenharia. Noite da visita de Ghost descrita como escura, sem negar o luar do capítulo 23. |
+| 29 | Conversas no refeitório, chá de Price, autorização, todas as reações, preparação/teste do hangar, recepção, quarto voo, resposta noturna e a vigília individual de todos. | Eliminada previsão de decolagem às seis feita às sete; preservada preparação às oito e estimativa de 35 minutos. A fala sobre aguardar não presume que o avião já esteja no ar. |
+| 30 | Decolagem, todos os postos, nova posição da nave, revelação do casco, breve avistamento civil, abertura do hangar, captura, humor, recepção, reconhecimentos e apresentação. | “Ninguém armado” corrigido para nenhuma arma apontada: Price tem arma na coxa e Dante tem espada. Mão de Rias estendida no fim, preparando o início já existente do capítulo 31. |
+
+## Pendências de continuidade
+
+- Capítulo 31 chama a voz do Slayer de “a mesma voz do rádio”, embora os capítulos 29–30 atribuam a transmissão operacional ao controle da nave e a preparação a Shockwave. Conferir o restante do contexto ao iniciar a fase 2; não alterar silenciosamente a identidade do transmissor.
+- O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
+
+## Validação
+
+- Numeração 1–150 íntegra e ordenada.
+- Capítulos 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
+- `git diff --check` passou nos commits narrativos.
+- `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
+- `npm run build --prefix site`: passou, incluindo preparação, TypeScript e Vite; quatro coleções com integridade confirmada. Catálogo e estimativas regenerados em `site/public/dados` (saída de build ignorada pelo Git).
+- Original consolidado das Crônicas reconstruído a partir das partes. Atualização de manifesto acompanha os bytes canônicos LF.
+
+## Retomada exata
+
+Iniciar a Fase 2 pelo capítulo 31, com Rias de mão estendida diante do Slayer. Conferir a voz do rádio em 29–31 e manter a posição do grupo na rampa. Avançar até 60 em lotes de dois ou três e verificar a passagem ao 61.
