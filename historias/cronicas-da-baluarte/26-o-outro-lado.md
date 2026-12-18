@@ -6462,7 +6462,7 @@ Não oficialmente, é claro: tinha um quarto próprio no prédio antigo, ao lado
 
 Meio-vampiro e segundo Bispo de Rias, carregava nos olhos o *Forbidden Balor View*, capaz de congelar o tempo de tudo o que fitava sempre que entrava em pânico. E Gasper entrava em pânico com quase tudo: gente, barulho, luz do sol, sair do quarto.
 
-Mas, encolhido dentro da caixa com o notebook aceso no colo, não tinha medo de nada. Ali dentro, ele era bom no que fazia. Negociava pactos pela rede — algo que nenhum outro demônio da casa Gremory sabia fazer — e encontrava qualquer fotografia, arquivo ou registro esquecido em servidores alheios. Às vezes levava horas; mas sempre achava.
+Mas, encolhido dentro da caixa com o notebook aceso no colo, não tinha medo de nada. Ali dentro, ele era bom no que fazia. Vendia de tudo pela internet, negociava pactos pela rede — algo que nenhum outro demônio da casa Gremory sabia fazer — e encontrava qualquer fotografia, arquivo ou registro esquecido em servidores alheios. Às vezes levava horas; mas sempre achava.
 
 Até aquela segunda-feira — depois das descobertas de sexta e do encontro no parquinho — ninguém lhe pedira nada sobre os transferidos. Quem apareceu foi Issei, sentando-se no chão diante da abertura de papelão.
 
@@ -6476,7 +6476,17 @@ Até aquela segunda-feira — depois das descobertas de sexta e do encontro no p
 
 **Issei:**
 
-— Você consegue limpar o borrão para ver o que tem atrás?
+— Dá pra melhorar a foto?
+
+Do outro lado do papelão, silêncio.
+
+**Gasper:**
+
+— M-melhorar como?
+
+**Issei:**
+
+— Sei lá. Tirar o borrão pra ver o que tem atrás.
 
 Fez-se um segundo de silêncio antes do som rápido de teclas começar lá dentro.
 
@@ -6500,7 +6510,7 @@ Gasper parou de digitar.
 
 Olhou para a tela e sentiu as mãos gelarem.
 
-Era uma nave. Uma nave colossal pairando sobre Kuoh — tão grande que, se a proporção da lente estivesse correta, cobria bairros inteiros de uma ponta à outra.
+Era uma nave. Uma nave colossal pairando sobre Kuoh — tão grande que, se a proporção da lente estivesse correta, cobria a cidade inteira. Até aquela tarde, Gasper só tinha visto algo assim em filmes, jogos e desenhos.
 
 Com os dedos tremendo, moveu o cursor para ampliar mais uma vez.
 
@@ -6542,7 +6552,7 @@ Shockwave girou o olho único na direção dele.
 
 **V:**
 
-— O garoto da caixa no prédio antigo achou o arquivo bruto da foto do telhado. Invadiu a nuvem do sujeito pela senha do gato e rodou um filtro próprio. Estava a dois minutos de enxergar o casco inteiro.
+— O garoto da caixa no prédio antigo achou o arquivo bruto da foto do telhado. Invadiu a nuvem do sujeito pela senha do gato e rodou um filtro próprio. Já dava pra ver a proa, Shockwave.
 
 **Shockwave:**
 
@@ -6554,33 +6564,369 @@ Shockwave girou o olho único na direção dele.
 
 **Shockwave:**
 
-— Você o assustou. E o algoritmo que ele escreveu era rudimentar ou eficaz?
+— Você assustou ele.
 
 **V:**
 
-— Feio que dói, comentado em três idiomas, mas funcionou bem demais para a idade dele.
+— Ele ia ver a nave.
 
-O alarme discreto de intervenção em rede disparou também na estação de Price. Mais tarde naquela noite, o capitão chamou V pelo comunicador e cortou o assunto sem rodeios: proteger a nave era obrigatório, mas invadir o computador pessoal de um estudante para deixar recadinho irônico transformava defesa em intimidação gratuita. V tirou os pés do console, ouviu calado e encerrou qualquer monitoramento ativo sobre o garoto, deixando os sensores restritos apenas à segurança da nave.
+**Shockwave:**
 
-O que nem V nem os sensores da Infinity sabiam era que, quatro minutos antes de o arquivo desaparecer da tela, Gasper seguira seu hábito antigo de precaução: copiara o arquivo bruto para um pendrive vermelho pequeno e o escondera dentro da meia, desconectado de qualquer rede ao alcance do Flipper One.
+— Ele ia.
+
+No visor do Flipper One, V viu a linha verde que o ligava ao notebook de Gasper piscar até se apagar.
+
+**V:**
+
+— Ele é bom, sabia? O garoto. Ele é muito bom. Bom demais para a idade. Escreveu aquele filtro sozinho. Eu vi o código. É sujo, é feio, tem comentário em três línguas. Mas funciona. Se ele tivesse mais uns dois minutos...
+
+**Shockwave:**
+
+— Mas não teve.
+
+**V:**
+
+— Não teve.
+
+V se espreguiçou e tornou a pôr os pés no painel. O olho de Shockwave acompanhou o movimento.
+
+Quatro minutos antes de perder a imagem, Gasper fizera uma coisa que passara despercebida a V e a todos os sensores da nave. Copiara o original para um pequeno pendrive vermelho, tirara o dispositivo do notebook e o escondera onde, desde criança, guardava tudo que não podia perder.
+
+O Flipper One podia vasculhar a rede inteira. Desconectado, o pendrive estava fora de alcance.
+
+Estava na meia do Gasper, dentro de uma caixa de papelão, num quarto com a janela coberta de papel-alumínio.
+
+Até ali o bilhete de V não chegava.
 
 ### No clube
 
-Issei ouviu o grito lá do corredor e correu chamar Rias.
+Issei ouviu o grito do corredor e correu chamar Rias.
 
-Quando ela chegou e sentou no chão diante da caixa, não forçou nada — esperou vinte minutos em silêncio até Gasper colocar a cabeça para fora enrolado no cobertor, de olhos vermelhos, e contar gaguejando sobre o borrão, a nave, o arquivo evaporado e o cursor andando sozinho na tela sem disparar nenhum dos três alertas que ele instalara.
+Rias se sentou no chão, junto à abertura da caixa. Esperou em silêncio por vinte minutos até aparecer, enrolado no cobertor, o rosto de Gasper. Tinha os olhos vermelhos.
+
+E aí ele contou. Gaguejando. Chorando um pouco. O filtro. O borrão. A forma. O arquivo sumindo. O cursor. As letras.
 
 **Gasper:**
 
-— E-eu acho que vi uma forma enorme, Buchou... mas vai que foi erro do filtro...
+— T-tinha alguém, Buchou. N-no meu computador. Do outro lado. Mexendo. Escrevendo. E eu n-não vi entrar. Eu sempre vejo quando alguém entra. Sempre. Eu tenho t-três programas que avisam. Nenhum avisou.
+
+A Rias passou a mão no cabelo dele, por cima do cobertor.
 
 **Rias:**
 
-— Então registramos exatamente isso: você viu uma silhueta que parecia uma nave, e alguém invadiu seu computador para apagar. Não precisa provar mais nada hoje.
+— Você viu alguma coisa, Gasper? No borrão? Antes de sumir?
 
-Do lado de fora no corredor, Issei e Kiba o alcançaram depois que Rias saiu. Issei pediu desculpas sinceras por ter jogado o pedido em cima dele sem pensar no susto que podia causar, e prometeu não cobrar mais nada.
+O Gasper olhou para ela. Olhou para o Issei, que estava de pé na porta. Olhou de novo para ela.
 
-Na manhã seguinte, Akeno deixou o café da manhã à porta do quarto com um bilhete gentil sem tocar no assunto da foto, e Issei passou meia hora sentado no corredor estudando matemática — arrancando até uma correção tímida de Gasper pela fresta quando esqueceu de trocar um sinal negativo. Mais tarde, ouvindo pelo vão da porta o pessoal discutir como consertar a corrente barulhenta da bicicleta de Issei, Gasper riu baixo antes de perceber e ficou ali um pouco, deixando a porta entreaberta. O pendrive vermelho seguia guardado em segurança numa gaveta, esperando o momento em que ele mesmo decidisse olhar de novo.
+**Gasper:**
+
+— Eu acho que vi. Mas eu não tenho certeza. E se eu falar e estiver errado...
+
+**Rias:**
+
+— Tudo bem. Não precisa falar agora.
+
+Ela levantou.
+
+Foi até a janela coberta de papel-alumínio e ficou olhando para ela, como se desse para ver através.
+
+Durante duas semanas, ela tinha juntado coisas. Gente que oscilava. Espadas. Armas. Dragões. Sombras. Papéis perfeitos. Um homem que não tinha medo do Azazel.
+
+Agora tinha mais uma.
+
+Eles tinham alguém que mexia em computador melhor que o Gasper. Melhor que qualquer pessoa que ela conhecia. Alguém que entrava sem ser visto e saía deixando bilhete.
+
+E que tinha deixado o bilhete educado.
+
+### A culpa de Issei
+
+No corredor, Issei ainda ouvia a própria voz naquela manhã. *Dá pra melhorar a foto?* Tão fácil perguntar aquilo. Nem por um instante lhe ocorrera perguntar se Gasper queria se meter na investigação ou se estava pronto para o que podia encontrar.
+
+Kiba encontrou Issei sentado no degrau, com o caderno fechado.
+
+**Kiba:**
+
+— A Buchou disse que Gasper está descansando.
+
+**Issei:**
+
+— Eu pedi para ele olhar a imagem.
+
+**Kiba:**
+
+— Eu sei.
+
+**Issei:**
+
+— Era para ajudar. E agora ele está assustado até dentro da caixa.
+
+Kiba não respondeu imediatamente. Olhou para a porta fechada do quarto.
+
+**Kiba:**
+
+— Você podia pedir desculpas pelo jeito que pediu. Não precisa fingir que a investigação foi só sua, mas precisa assumir sua parte.
+
+Issei virou o caderno fechado entre as mãos. Tinha começado a escrever ali para dividir as dúvidas com os amigos. Agora estava passando o trabalho de resolvê-las adiante.
+
+**Issei:**
+
+— Eu não perguntei se ele queria fazer isso.
+
+**Kiba:**
+
+— Então pergunte o que ele quer agora.
+
+Issei foi até a porta e bateu duas vezes. Não entrou.
+
+**Issei:**
+
+— Gasper? Sou eu. Desculpa por ter pedido aquela coisa sem pensar no que podia acontecer. Você não precisa procurar mais nada para mim.
+
+Houve um ruído de tecido dentro da caixa. Depois uma voz pequena.
+
+**Gasper:**
+
+— Eu... eu queria tentar. Só não queria que alguém aparecesse no meu computador daquele jeito.
+
+**Issei:**
+
+— Eu sei. Quer que eu fique aqui?
+
+Outro silêncio.
+
+**Gasper:**
+
+— Pode ficar do lado de fora um pouco?
+
+Issei sentou junto à porta. Não fez perguntas sobre a imagem. Kiba ficou com ele por alguns minutos, até precisar voltar ao clube.
+
+### A diferença entre vencer e ajudar
+
+Na ponte da Infinity, V ainda pensava no filtro que Gasper escrevera. Tinha sido uma boa solução para um problema difícil. O elogio deixado na tela, porém, não tinha sido recebido como elogio.
+
+Price soube do ocorrido quando Shockwave registrou uma intervenção na rede ligada aos estudantes da Kuoh. Pediu que V explicasse o que fizera.
+
+**Price:**
+
+— O garoto estava no próprio quarto?
+
+**V:**
+
+— Estava.
+
+**Price:**
+
+— E você resolveu anunciar que podia controlar o computador dele?
+
+**V:**
+
+— Ele estava prestes a encontrar a Infinity naquela fotografia.
+
+Price apoiou a mão na mesa. Até ali, os dois concordavam.
+
+**Price:**
+
+— Você podia ter comunicado o risco. Em vez disso fez questão de ser visto.
+
+V ia repetir que a foto precisava sumir. Só que Price estava perguntando pelo bilhete.
+
+**V:**
+
+— Eu achei que ele ia gostar de saber que o trabalho dele era bom.
+
+**Price:**
+
+— Você entrou sem ser convidado e assustou um estudante. Ele não tem como distinguir um elogio de uma ameaça nessas condições.
+
+Shockwave acompanhou a conversa em silêncio. Seus modelos previam pouco espaço para equívocos numa mensagem tão curta. Gasper lera cada palavra exatamente como V a escrevera. Ainda assim, recebera uma ameaça onde V pretendia fazer um elogio.
+
+**Price:**
+
+— Não repitam isso. A proteção da nave continua, mas os estudantes não viram adversários só por serem curiosos.
+
+V tirou os pés do painel.
+
+**V:**
+
+— Entendido.
+
+### O limite de uma fotografia
+
+Rias voltou ao quarto de Gasper mais tarde. Desta vez não levou caderno. Sentou no chão e perguntou se ele queria conversar. A resposta demorou, mas veio.
+
+**Gasper:**
+
+— Eu achei que tinha visto uma coisa enorme. P-parecia uma nave. Agora não sei se vi de verdade ou se foi o programa que inventou bordas.
+
+Rias lembrou das imagens que ela própria vira oscilar no portão. Era tentador somar uma silhueta a todas as outras observações e chamar aquilo de certeza.
+
+**Rias:**
+
+— Então vamos escrever que você viu um contorno que parecia uma nave. E que alguém interrompeu seu trabalho. São duas informações diferentes.
+
+Gasper abriu um pouco a entrada da caixa.
+
+**Gasper:**
+
+— Você não está brava comigo?
+
+**Rias:**
+
+— Estou preocupada com você. E gostaria que, da próxima vez, a gente combinasse como investigar antes de começar.
+
+Ele assentiu. O pendrive escondido continuou onde estava. Gasper lembrava que o guardara, mas ainda não queria colocá-lo sobre a mesa. Precisava voltar a confiar no quarto antes de confiar numa descoberta.
+
+Rias não percebeu o silêncio sobre o pequeno objeto. Saiu depois de perguntar se ele queria jantar com o grupo ou receber um prato ali. Gasper escolheu comer no quarto, com a porta aberta.
+
+### A manhã seguinte
+
+Na terça, Gasper acordou antes do despertador. Da escuridão da caixa, via o notebook fechado na mesinha. Em qualquer outra manhã já estaria com ele no colo.
+
+Ouviu três batidas suaves na porta.
+
+**Akeno:**
+
+— Trouxe café da manhã. Posso deixar aqui fora?
+
+**Gasper:**
+
+— P-pode.
+
+A bandeja ficou no chão, do lado da porta. Akeno não insistiu para que ele saísse. Gasper esperou até os passos se afastarem e buscou a comida.
+
+Na bandeja havia um bilhete escrito à mão: «Se você precisar de ajuda, estamos na sala ao lado». Não havia pergunta sobre a fotografia. Não havia cobrança.
+
+Na metade do pão, Gasper releu o bilhete. Caberia inteiro na janela branca que se abrira na tela na véspera. Só que aquelas letras ele conhecia. E podia escolher quando responder.
+
+Mais tarde, Issei voltou com um livro de matemática.
+
+**Issei:**
+
+— Eu preciso estudar. Posso ficar aqui no corredor?
+
+**Gasper:**
+
+— V-você não vai perguntar da foto?
+
+**Issei:**
+
+— Não. Preciso entender essas contas antes que a Akeno veja minha nota.
+
+O barulho de páginas virando ocupou o corredor por quase meia hora. Gasper conseguiu ligar o notebook sem abrir nenhuma pasta antiga. Conferiu o horário, ouviu uma música baixa e fechou a tampa. A fotografia podia esperar. Por enquanto, o quarto voltava a ser dele.
+
+### O que V não viu
+
+Na Infinity, V recebeu de Shockwave um relatório resumido sobre a conexão encerrada. A assinatura do computador estava inativa. Nenhuma nova tentativa de acesso à fotografia havia sido detectada.
+
+**V:**
+
+— Ele desistiu.
+
+**Shockwave:**
+
+— Você observou ausência de conexão. Desistência é uma interpretação.
+
+V fez uma careta.
+
+**V:**
+
+— Precisa estragar toda frase que eu digo?
+
+**Shockwave:**
+
+— Apenas as que você apresenta como conclusão.
+
+V releu o horário do último contato. Sabia até em quantas línguas o garoto comentava o próprio código. De onde tirara a ideia de que Gasper queria competir com ele?
+
+**V:**
+
+— Eu podia ter feito diferente.
+
+**Shockwave:**
+
+— Sim.
+
+**V:**
+
+— Essa era a parte em que você dizia alguma coisa reconfortante.
+
+**Shockwave:**
+
+— Sua proteção funcionou. Sua comunicação, não.
+
+V apagou a janela do relatório e pediu que o registro da intervenção ficasse restrito à equipe responsável. Não precisava transformar um estudante assustado em assunto de ponte. Pelo mesmo motivo, não pediu que Shockwave examinasse a rotina de Gasper.
+
+Na tela ficaram apenas os dados sobre a ocultação da Infinity.
+
+### O pendrive vermelho
+
+No fim da terça-feira, Gasper encontrou o pendrive quando foi procurar uma meia limpa. Estava onde o deixara, protegido do computador e do mundo. Pegou o objeto, sentou no chão da caixa e ficou observando o plástico vermelho.
+
+A cópia podia conter uma resposta. Também podia conter só uma imagem borrada e um monte de artefatos criados pelo filtro. Ele ainda não sabia. O que sabia era que abrir o arquivo outra vez significava voltar à pergunta que o assustara.
+
+Houve uma batida na porta. Era Rias, perguntando se ele gostaria de participar da reunião do clube por alguns minutos.
+
+**Gasper:**
+
+— Hoje não. M-mas talvez outro dia.
+
+**Rias:**
+
+— Está bem. Guardamos um lugar para você.
+
+Gasper guardou o pendrive numa caixinha e a empurrou até o fundo da gaveta, longe do notebook. Podia entregá-lo ou mesmo destruí-lo. Por ora, queria que a escolha continuasse sendo sua.
+
+No corredor, Issei esperava com o livro aberto. Gasper espiou por um instante e percebeu um erro numa das contas.
+
+**Gasper:**
+
+— I-Issei-senpai... você esqueceu de trocar o sinal.
+
+Issei ergueu a cabeça, surpreso.
+
+**Issei:**
+
+— Sério? Ah, não. De novo?
+
+Gasper apontou a linha. Durante alguns segundos os dois discutiram apenas números, e aquilo foi bom.
+
+### Um convite sem tela
+
+Na hora do chá, Rias deixou um recado junto à porta do quarto: naquele dia ninguém precisaria apresentar relatório sobre os transferidos. O clube se reuniria para conversar sobre as tarefas da semana, e Gasper poderia aparecer quando quisesse.
+
+Gasper ouviu os passos no corredor e abriu a porta só o suficiente para ver a folha. O convite não exigia uma resposta. Isso fazia diferença.
+
+Mais tarde, uma voz conhecida veio da sala.
+
+**Issei:**
+
+— Se alguém souber por que minha bicicleta está fazendo aquele barulho, pode me ajudar?
+
+**Kiba:**
+
+— Já tentou passar óleo na corrente?
+
+**Xenovia:**
+
+— Dá pra resolver com uma espada?
+
+**Akeno:**
+
+— Eu preferia que a gente não fizesse essa experiência.
+
+Gasper só percebeu que estava rindo quando precisou tomar fôlego.
+
+Ele se aproximou da porta. Ainda não queria entrar na sala inteira, onde todos poderiam olhar para ele ao mesmo tempo, mas conseguiu ficar à vista durante alguns segundos. Rias foi a primeira a notar. Não anunciou sua chegada nem pediu que contasse o que tinha acontecido com o computador.
+
+**Rias:**
+
+— Tem chá, se quiser.
+
+**Gasper:**
+
+— O-obrigado. Talvez daqui a pouco.
+
+Depois voltou para o quarto e deixou a porta entreaberta. O pendrive vermelho continuou guardado. A fotografia permanecia uma pergunta, mas não precisava ocupar todos os minutos de seu dia. Do lado de fora, os amigos discutiam a corrente de uma bicicleta. A conversa continuou sem ele, e continuaria quando decidisse participar.
 
 <!-- fim do capítulo 13 -->
 
@@ -6590,17 +6936,35 @@ Na manhã seguinte, Akeno deixou o café da manhã à porta do quarto com um bil
 
 Todo demônio da casa Gremory precisava cumprir contratos.
 
-Não era tarefa escolar nem rotina do clube; era o ofício que fortalecia um demônio, construía nome e pagava serviços. Um humano segurava um folheto distribuído na madrugada pelos morcegos familiares de Rias — panfletos simples com um círculo mágico impresso e a promessa *"Seus desejos serão realizados"* —, desejava algo com força e evocava o servo correspondente.
+Era assim que se ganhava força, nome e posição. O pagamento podia vir em dinheiro, num favor ou em alguma esquisitice que o humano tivesse em casa e o demônio resolvesse levar. Um humano segurava um folheto distribuído na madrugada pelos morcegos familiares de Rias — panfletos simples com um círculo mágico impresso e a promessa *"Seus desejos serão realizados"* —, desejava algo com força e evocava o servo correspondente.
 
-Issei começara distribuindo folhetos de bicicleta e até hoje atendia os chamados pedalando, porque era o único da casa Gremory sem magia suficiente para atravessar círculos de teletransporte. O círculo até acendia sob os pés dele, girava... e o deixava exatamente no mesmo lugar.
+De madrugada, os pequenos morcegos invisíveis deixavam os papéis em caixas de correio, bancos de praça e para-brisas. Issei começara distribuindo folhetos de bicicleta e até hoje atendia os chamados pedalando, porque era o único da casa Gremory sem magia suficiente para atravessar círculos de teletransporte. O círculo até acendia sob os pés dele, girava... e o deixava exatamente no mesmo lugar. Já se acostumara à humilhação.
 
-Na terça-feira, às nove e meia da noite, o celular de contratos tocou na sala do clube. Akeno atendeu, anotou o endereço num bloco e encarou o papel por dois segundos antes de virá-lo para Issei.
+Na terça-feira, às nove e meia da noite, o celular de contratos tocou na sala do clube. Akeno atendeu, anotou o endereço num bloco e encarou o papel por dois segundos antes de chamar Issei.
+
+**Akeno:**
+
+— Issei-kun.
+
+**Issei:**
+
+— Sim?
+
+**Akeno:**
+
+— Tem um chamado pra você.
+
+**Issei:**
+
+— Onde?
+
+Akeno virou o bloco.
 
 Era o endereço da casa pequena na rua estreita.
 
 ### Quem chamou
 
-Dante encontrara o folheto preso no para-brisa de um carro diante da padaria pela manhã. Gostara do desenho — o círculo vermelho parecia coisa demoníaca, e ele entendia bastante disso, além de carregar metade desse sangue contra a vontade, como Vergil fazia questão de lembrar sempre que podia. Achou graça, enfiou o papel no bolso e esqueceu.
+Dante encontrara o folheto preso no para-brisa de um carro diante da padaria pela manhã. Gostara do desenho — o círculo vermelho parecia coisa demoníaca, e ele passara a vida matando demônios. Também era meio demônio, detalhe que preferia esquecer e que Vergil adorava lembrar. Leu a promessa de realizar desejos. Achou graça, enfiou o papel no bolso e esqueceu.
 
 À noite, largado sozinho no sofá da casa pequena com os pés na mesinha assistindo a uma reprise na TV enquanto o pessoal jantava lá em cima na nave, encontrou o papel amassado no bolso bem na hora em que passou um comercial de sorvete.
 
@@ -6616,9 +6980,13 @@ O papel esquentou entre seus dedos.
 
 Dezoito minutos depois, Issei freou a bicicleta diante do portãozinho baixo, suado em camiseta e bermuda, com o folheto no bolso e o coração disparado.
 
-Discutira cinco minutos no clube contra Rias, Akeno e Kiba. Ninguém queria que ele entrasse ali à noite, mas recusar um chamado formal exigiria explicação oficial ao Submundo — e Rias ainda não queria chamar atenção do Submundo. Além do mais, Issei insistira antes que decidissem por ele: queria ver aquela casa por dentro.
+Durante cinco minutos, Rias, Akeno e Kiba tinham falado ao mesmo tempo na sala do clube. Issei também sentira vontade de ficar lá. Ninguém queria que ele entrasse ali à noite, mas recusar um chamado formal exigiria explicação oficial ao Submundo — e Rias ainda não queria chamar atenção do Submundo. Antes que decidissem por ele, Issei se adiantara.
 
-Respirou fundo e bateu à porta.
+**Issei:**
+
+— Eu vou. Eu quero ir. Quero ver lá dentro.
+
+A sala estava iluminada. Da calçada dava para ouvir a televisão. Issei respirou fundo e bateu.
 
 ### O pedido
 
@@ -6638,7 +7006,7 @@ Issei reconheceu o terceiro-anista na hora — o irmão barulhento do cara calad
 
 — Fui eu! Entra aí.
 
-A sala correspondia exatamente à descrição de Azazel: sofá de dois lugares, poltrona, mesinha de centro, TV antiga, estante com poucos livros e tapete limpo. Dante jogou os pés de volta na mesinha e apontou a poltrona; Issei sentou bem na beirada, pronto para saltar.
+A sala correspondia exatamente à descrição de Azazel: sofá de dois lugares, poltrona, mesinha de centro, TV antiga ligada num programa de culinária, janela, estante com poucos livros e tapete limpo. Dante jogou os pés de volta na mesinha e apontou a poltrona; Issei sentou bem na beirada, pronto para saltar.
 
 **Issei:**
 
@@ -6678,7 +7046,7 @@ Mas, junto ao capacho da entrada e na sapateira ao lado, alinhavam-se botas dema
 
 Sob a escada, a porta do porão estava entreaberta numa fresta estreita: degraus de madeira, lâmpada pendurada, ponta de máquina de lavar — e, vindo de lá de baixo como através de paredes espessas, um murmúrio abafado de dezenas de vozes, igual a um refeitório lotado na hora do almoço.
 
-Antes que Issei dissesse algo, a porta da cozinha abriu e Vergil atravessou a sala — cabelo branco penteado para trás, casaco azul, livro fechado na mão, rosto pétreo — passando entre os dois sem sequer olhar para o sofá ou para o visitante antes de subir a escada.
+Dante mudava de canal. Antes que Issei dissesse algo, a porta da cozinha abriu e Vergil atravessou a sala — cabelo branco penteado para trás, casaco azul, livro fechado na mão, rosto pétreo — passando entre os dois sem sequer olhar para o sofá ou para o visitante antes de subir a escada. Uma porta bateu lá em cima. Dante nem virou a cabeça.
 
 **Dante:**
 
@@ -6694,15 +7062,25 @@ Antes que Issei dissesse algo, a porta da cozinha abriu e Vergil atravessou a sa
 
 Issei teve quase certeza de que não era.
 
-### O sundae e o pagamento
+### O sundae
 
-Pedalou até uma loja vinte e quatro horas do outro lado do bairro, comprou sorvete de baunilha, calda de morango, morangos em conserva, chantili e bolachinhas de canudo com o próprio dinheiro — contrato funcionava assim — e voltou para montar tudo numa tigela funda na cozinha pequena, onde vinte canecas secavam no escorredor.
+Pedalou até uma loja vinte e quatro horas do outro lado do bairro, comprou sorvete de baunilha, calda de morango, morangos em conserva, chantili e bolachinhas de canudo com o próprio dinheiro — primeiro o demônio resolvia o problema, depois recebia — e voltou à cozinha pequena, onde vinte canecas secavam no escorredor.
+
+Entre a chaleira e a mesa de quatro lugares, Dante tirou do armário uma tigela funda. Issei caprichou nas camadas de sorvete, calda, morangos e chantili. Mais calda por cima e, para arrematar, a bolachinha.
 
 Dante devorou o sundae em pé junto à pia em menos de três minutos, raspando a tigela com a colher de sopa.
 
 **Dante:**
 
-— Você é um ótimo demônio. O melhor que eu já conheci. E olha que eu conheci muitos.
+— Isso! Isso aqui! Você é um ótimo demônio.
+
+**Issei:**
+
+— Obrigado?
+
+**Dante:**
+
+— Sério. O melhor que eu já conheci. E olha que eu conheci muitos.
 
 Issei estacou com o pano de prato na mão.
 
@@ -6716,41 +7094,269 @@ Dante parou com a colher erguida, percebendo que escorregara na língua.
 
 — Modo de dizer.
 
-Na porta de saída, enfiou a mão no bolso e entregou o pagamento. Era uma moeda grossa de prata gasta pelas bordas — mais pesada que qualquer moeda japonesa — estampada com o perfil de um rei coroado de um lado e uma muralha cercada de letras irreconhecíveis do outro. Não era inglês, japonês nem escrita demoníaca.
+### O pagamento
+
+Na saída, Dante tirou a mão do bolso do casaco e a estendeu, fechada, para Issei.
+
+**Dante:**
+
+— O pagamento.
+
+Uma moeda caiu na palma de Issei.
+
+Pesava mais que qualquer outra que já tivesse segurado. Prata, talvez. As bordas grossas tinham o desgaste de muitos anos passando de mão em mão. De um lado, o perfil de um homem coroado. Do outro, um castelo, ou talvez uma muralha, cercado de letras.
+
+Issei virou a moeda para tentar ler.
+
+Não era japonês. Não era inglês. Não era nenhuma coisa que ele já tinha visto, nem nos livros da Rias, nem nas paredes do Submundo, nem nos círculos mágicos. Eram letras de outro lugar.
 
 **Issei:**
 
-— Isso vale quanto?
+— Isso é... dinheiro de onde?
 
 **Dante:**
 
-— Lá de onde veio, umas duas cervejas. Aqui, você decide. O contrato é seu.
+— De longe.
 
-Guardou a moeda no bolso com zíper e pedalou de volta para casa mais rápido do que jamais pedalara.
+**Issei:**
+
+— Vale quanto?
+
+**Dante:**
+
+— Lá, umas duas cervejas. Aqui, sei lá. Você que sabe. O contrato é seu.
+
+Ele sorriu, aquele sorriso largo, e fechou a porta.
+
+O Issei ficou na calçada, de bicicleta do lado, com a moeda na mão, debaixo do poste.
+
+Ele não tinha descoberto como sessenta e oito pessoas cabiam naquela casa. Não tinha visto nenhuma espada. Nenhuma arma. Nenhum dragão.
+
+Mas tinha visto dezoito pares de bota numa casa de cento e poucos metros quadrados, e um colete tático pendurado do lado de uma capa de elfa. Uma escada que descia para um porão de onde vinha barulho de cantina. Vinte canecas no escorredor. Um homem que tinha conhecido "muitos" demônios.
+
+E agora segurava o que, para ele, era dinheiro de um lugar que nem existia.
+
+Ele guardou a moeda no bolso da bermuda, fechou o zíper, e pedalou para casa mais rápido do que tinha pedalado na vida.
 
 ### Bronca
 
-Mais tarde, no convés da 141, Price encarou a tigela vazia e lambida sobre a mesa.
+No convés da 141, a bordo da Infinity, Price examinava o que restara do sundae. Uma tigela lambida e um fio de calda no fundo.
 
 **Price:**
 
-— Você evocou um demônio local com um folheto para dentro da casa segura. Ele viu as botas, viu a fresta do porão, viu o seu irmão... e você pagou o garoto com uma moeda de Dicathen.
+— Dante.
 
-**Dante:**
-
-— Eu chamei um sundae, o demônio veio de brinde. A porta do porão foi o Leo quem deixou aberta, ninguém controla onde o Vergil anda... — Parou por um segundo. — Tá, a moeda foi mancada minha. Mas o garoto trabalhou direito, achei justo dar algo legal.
+Na cadeira em frente, pés sobre a mesa, Dante não ergueu os olhos.
 
 **Price:**
 
-— O garoto merecia um pagamento honesto que não levantasse perguntas que você não pretende responder. Se ele te procurar amanhã, não invente história.
-
-Na ponte lá em cima, Slayer ouviu tudo pelo canal sem dar uma palavra. Dante voltou para a cadeira procurando no celular alguma sorveteria que fechasse mais tarde.
-
-Na manhã seguinte no clube, Rias, Kiba, Akeno e Xenovia examinaram a moeda sobre uma toalha limpa antes de guardá-la num envelope marcado *"Origem desconhecida; pagamento aceito em contrato"*, decididos a não transformar o pagamento num pretexto para novas perseguições. E, no intervalo de quarta-feira na escola — depois de Dante resumir numa redação que *trabalho é quando alguém precisa de algo e você resolve, principalmente se for pequeno* —, Issei apenas agradeceu pelo serviço esquisito de terça à noite.
+— Você chamou um demônio. Daqui. Com um folheto. Para dentro da nossa casa.
 
 **Dante:**
 
-— Se achar outro lugar com sundae daquele tamanho, me avisa.
+— Eu chamei um sundae. O demônio veio junto.
+
+**Price:**
+
+— Ele viu as botas.
+
+**Dante:**
+
+— Eu não sabia que as botas eram segredo.
+
+**Price:**
+
+— Ele viu a porta do porão aberta.
+
+**Dante:**
+
+— Eu não deixei a porta do porão aberta. Foi o Leo.
+
+**Price:**
+
+— Ele viu o seu irmão.
+
+**Dante:**
+
+— Isso não é culpa minha. Ninguém consegue impedir o Vergil de ser visto andando de um lado para o outro com cara de quem é melhor que todo mundo.
+
+**Price:**
+
+— E você deu uma moeda de Dicathen para ele.
+
+Dante tirou os pés da mesa. Pensou melhor. Pôs de volta.
+
+**Dante:**
+
+— É. Essa foi ruim.
+
+Price pousou a tigela e respirou fundo.
+
+**Price:**
+
+— O Slayer vai saber.
+
+**Dante:**
+
+— O Slayer sempre sabe.
+
+E, lá em cima, na ponte, o Slayer já sabia. Tinha ouvido tudo pela luva do Price. Não tinha dito nada.
+
+O Dante, na cadeira, pegou o celular e começou a procurar outra sorveteria que abrisse até mais tarde. Não parecia nem um pouco arrependido.
+
+### A moeda no caderno
+
+Issei chegou em casa com a moeda ainda no bolso. Antes de subir para o quarto, encontrou Asia lavando uma xícara e contou que o contrato tinha terminado.
+
+**Asia:**
+
+— A pessoa ficou satisfeita?
+
+**Issei:**
+
+— Muito. Acho que nunca vi alguém tão feliz com sorvete.
+
+Asia riu. Issei quase riu também, mas a moeda pesava na mão. Ele a colocou sobre a mesa, do lado da xícara.
+
+**Asia:**
+
+— Que bonita. De onde é?
+
+**Issei:**
+
+— Não sei. Foi o pagamento.
+
+Ela observou o desenho da muralha, sem tocá-lo. Não reconheceu as letras. Issei pensou em pedir ao Ddraig que explicasse. Lembrou que o dragão já tinha admitido desconhecer muita coisa daquela cidade.
+
+**Issei:**
+
+— Amanhã vou mostrar para a Buchou. Não quero guardar sozinho.
+
+Asia concordou. Antes de subir, Issei anotou no caderno o horário do chamado, o endereço, o pedido e o pagamento. Escreveu também que ouvira vozes perto do porão. Não acrescentou que havia um portal ali. Não tinha visto nenhum.
+
+### A quarta-feira da casa pequena
+
+Na manhã seguinte, Price chamou Dante à cozinha. Depois de uma noite para pensar, queria saber quanto daquela visita Issei podia ter entendido. Dante apareceu com uma fatia de pão na mão.
+
+**Price:**
+
+— Você sabe o que ele viu?
+
+**Dante:**
+
+— Uma casa, uma TV e o melhor sundae da cidade.
+
+Price continuou olhando.
+
+**Dante:**
+
+— Tá. As botas, o casaco do Vergil e a porta do porão. Mas o garoto não entrou em lugar nenhum que eu não deixasse.
+
+**Price:**
+
+— Você não devia ter usado o contrato para trazer alguém até aqui sem combinar.
+
+**Dante:**
+
+— Eu sei.
+
+O reconhecimento surpreendeu Price mais do que qualquer piada. Por hábito, Dante apalpou o bolso vazio do casaco.
+
+**Dante:**
+
+— Ele fez o trabalho. Achei que merecia algo interessante.
+
+**Price:**
+
+— Merecia uma explicação honesta sobre o pagamento. Não um objeto que vai levantar perguntas que você não pretende responder.
+
+Dante mastigou em silêncio. Podia derrotar criaturas impossíveis, mas continuava tendo dificuldade com a ideia de que um gesto impulsivo podia dar trabalho aos outros.
+
+**Dante:**
+
+— Se ele perguntar de novo, eu respondo o que puder. Sem inventar história.
+
+**Price:**
+
+— É o mínimo.
+
+### O registro de Rias
+
+No clube, Rias colocou a moeda sobre uma toalha limpa. Kiba observou a inscrição. Akeno tentou reconhecer o material. Xenovia disse que não se parecia com nenhuma moeda do Submundo que conhecia.
+
+Issei contou tudo de novo, dessa vez sem esconder que aceitara o chamado também porque queria entrar na casa.
+
+**Rias:**
+
+— Você foi atender um contrato. Também foi investigar.
+
+**Issei:**
+
+— Fui. Eu disse que queria ver lá dentro. Devia ter explicado melhor o que ia procurar.
+
+Rias examinou a moeda sem lhe atribuir uma origem. Não havia prova de que o objeto fosse mágico. Só não era familiar.
+
+**Rias:**
+
+— Você fez bem em trazer o pagamento. Mas não quero que ninguém use contratos como desculpa para visitar pessoas sobre as quais temos suspeitas.
+
+**Issei:**
+
+— Foi o Dante que chamou.
+
+**Rias:**
+
+— Eu sei. E você escolheu aceitar. A escolha também importa.
+
+Issei assentiu. Kiba aproximou o caderno e separou as observações em linhas: botas, ruído do porão, moeda, fala de Dante. Akeno sugeriu que a origem do pagamento fosse tratada como pergunta, não conclusão.
+
+No fim da reunião, Issei recolheu a moeda. Era um objeto pequeno demais para explicar a casa e interessante demais para fingirem que não existia. O melhor que podiam fazer era guardá-lo e continuar conversando.
+
+### Uma conversa sobre trabalho
+
+Na quarta-feira, a professora responsável pelas atividades de adaptação pediu que cada aluno escrevesse uma frase sobre o que considerava trabalho. Issei ficou olhando a folha vazia. Pensou no contrato da terça, no caminho de bicicleta e no sundae.
+
+Dante, duas fileiras à frente, escreveu alguma coisa em menos de dez segundos e começou a desenhar uma espada na margem. A professora se aproximou, olhou o desenho e pediu que Dante desenvolvesse a resposta.
+
+**Dante:**
+
+— Trabalho é quando alguém precisa de uma coisa e você resolve.
+
+**Professora:**
+
+— Mesmo se a coisa for pequena?
+
+**Dante:**
+
+— Principalmente se for pequena. As grandes já chegam com muita gente querendo mandar.
+
+Alguns alunos riram. Issei olhou outra vez para a folha. Na noite anterior, achara ridículo pedalar pelo bairro atrás de uma bolachinha. Mas Dante tinha pedido aquela bolachinha e ela estava lá, em cima do chantili. Pela primeira vez soube o que escrever.
+
+No intervalo, Issei se aproximou da janela onde Dante estava comendo um sanduíche.
+
+**Issei:**
+
+— Você gostou mesmo do sundae?
+
+**Dante:**
+
+— Estou pensando nele desde ontem.
+
+**Issei:**
+
+— Então... obrigado por ter levado o contrato a sério. Do seu jeito.
+
+Dante parou de mastigar e ergueu as sobrancelhas.
+
+**Dante:**
+
+— Você que fez o trabalho. Eu só comi.
+
+Issei olhou para o corredor cheio de alunos. Não perguntou sobre a moeda, o porão ou as botas. Dante pareceu perceber que havia perguntas não feitas. Desta vez não tentou provocá-las.
+
+**Dante:**
+
+— Ei. Se você achar outro lugar que faça sundae daquele tamanho, me avisa.
 
 **Issei:**
 
@@ -6758,7 +7364,53 @@ Na manhã seguinte no clube, Rias, Kiba, Akeno e Xenovia examinaram a moeda sobr
 
 **Dante:**
 
-— Agora sim você está falando como profissional.
+— Aí sim. Negócios.
+
+O sinal os separou. Issei voltou para a aula pensando no orgulho que sentira ao ver Dante raspar a tigela.
+
+### A moeda e o que ela não prova
+
+Mais tarde, de volta ao clube, Issei entregou a moeda a Rias. Ela a guardou num envelope de papel, separada dos demais objetos de estudo, e tornou a tirá-la diante dos colegas. Não havia brilho mágico em torno dela, nem reação perceptível à presença de Akeno.
+
+**Rias:**
+
+— Eu queria que todos olhassem para isso sem decidir antes o que significa.
+
+Kiba examinou as letras.
+
+**Kiba:**
+
+— Não conheço o alfabeto.
+
+**Xenovia:**
+
+— Eu também não. Mas isso não prova que seja de outro mundo.
+
+**Issei:**
+
+— Dante disse que era de longe.
+
+**Akeno:**
+
+— «Longe» pode significar muita coisa.
+
+Rias colocou o envelope sobre a mesa e escreveu na frente *Origem desconhecida. Pagamento aceito em contrato.* A moeda não seria vendida nem usada para provocar Dante. Poderiam voltar a perguntar sobre sua procedência, caso houvesse uma oportunidade natural, mas não tratariam o objeto como autorização para seguir o rapaz.
+
+**Asia:**
+
+— Ele pareceu gentil com o Issei.
+
+**Issei:**
+
+— Foi. Estranho, mas gentil.
+
+Rias sorriu de leve.
+
+**Rias:**
+
+— As duas coisas podem ser verdade ao mesmo tempo.
+
+Koneko pegou uma bala. Kiba viu a moeda desaparecer no envelope. Pelo estado em que Issei chegara, esperava sair daquela reunião com alguma tarefa urgente. Rias guardou o envelope e, para alívio dele, deixou a pergunta para outra hora.
 
 <!-- fim do capítulo 14 -->
 
