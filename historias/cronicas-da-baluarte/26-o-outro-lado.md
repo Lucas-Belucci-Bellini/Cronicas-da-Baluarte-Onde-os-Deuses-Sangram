@@ -9661,7 +9661,7 @@ Pela primeira vez em muito tempo, Slayer se adiantou à pergunta do capitão.
 
 A casa dos Hyoudou dormiu com dois andares e acordou com seis.
 
-Issei acordou às seis e quinze porque a cama estava num lugar que não existia na véspera. O colchão, o travesseiro e o cobertor eram os mesmos. O quarto em volta tinha triplicado: janela enorme, armário embutido e, pendurado no teto, um lustre.
+Issei foi o primeiro a acordar, às seis e quinze, porque a cama estava num lugar que não existia na véspera. O colchão, o travesseiro e o cobertor eram os mesmos. O quarto em volta tinha triplicado: janela enorme, armário embutido e, pendurado no teto, um lustre.
 
 Um lustre.
 
@@ -9697,7 +9697,7 @@ No meio do tapete estavam os pais, de pijama, de boca aberta.
 
 — E uma sala de cinema.
 
-A mãe passou a mão na tampa do piano com os olhos molhados. Issei não teve coragem de dizer que o concurso não existia, que a carta saíra da pena do mordomo dos Gremory e que a casa crescera numa noite porque Lorde Gremory achava que a filha merecia morar num lugar maior.
+A mãe passou a mão na tampa do piano com os olhos molhados. Issei não teve coragem de dizer que o concurso não existia, que a carta saíra da pena do mordomo dos Gremory e que a casa crescera numa noite por obra da magia de Lorde Gremory, um dos demônios mais poderosos do Submundo. O pai de Rias achava que a filha merecia morar num lugar maior.
 
 **Issei:**
 
@@ -9741,7 +9741,7 @@ A risada saiu sem pedir licença. Começou numa bufada pelo nariz, cresceu, e el
 
 — Desculpa, Buchou. É que ninguém aqui liga para tamanho de casa, né? Eles enfiam sessenta e oito pessoas numa casa de dois andares. E o seu pai enfia uma piscina e um elevador numa casa de cinco pessoas. Em uma noite.
 
-Rias pensou no porão e no barulho de cantina que ele tinha contado. E riu também, de cabeça para trás, a mão no peito, de uniforme no meio da sala nova. Foi a primeira vez naquele mês que riu de verdade. A mãe de Issei, sem entender nada, riu junto.
+Issei apontou pela janela, na direção da rua estreita. Rias pensou no porão e no barulho de cantina que ele tinha contado. E riu também, de cabeça para trás, a mão no peito, de uniforme no meio da sala nova. Foi a primeira vez naquele mês que riu de verdade. A mãe de Issei, sem entender nada, riu junto.
 
 ### Lá do outro lado
 
@@ -9961,7 +9961,7 @@ Rias assentiu. O conselho era tão simples que constrangia mais do que qualquer 
 
 ### A janela de Asia
 
-Asia só escolheu o quarto no fim da tarde. Não quis o maior, nem o que ficava perto da escada principal. Parou diante de uma janela voltada para uma árvore com pássaros, sentada na cadeira, com uma folha no colo.
+Asia só escolheu o quarto no fim da tarde. Não quis o maior, nem o que ficava perto da escada principal. Escolheu o que dava para uma árvore cheia de pássaros. Rias a encontrou sentada junto à janela, uma folha de papel no colo.
 
 **Rias:**
 
@@ -10149,7 +10149,7 @@ Depois de guardar a fotografia, o pai de Issei percorreu os cômodos com um cade
 
 **Pai do Issei:**
 
-— A casa ganhou seis andares. As contas vão descobrir isso?
+— A casa agora tem seis andares. As contas vão descobrir isso?
 
 **Mãe do Issei:**
 
@@ -10233,9 +10233,9 @@ Issei dobrou o bilhete e pôs no bolso. Mais tarde, no quarto novo, debaixo do l
 
 O último dia de aula antes das férias de verão caiu numa sexta-feira de sol.
 
-A Academia Kuoh estava barulhenta do jeito que só fica quando ninguém mais precisa fingir que vai prestar atenção. Os professores tinham desistido da matéria: filme, jogo, conversa. As janelas estavam abertas, e as cigarras cantavam tão alto que entravam em qualquer sala.
+A Academia Kuoh estava barulhenta do jeito que só fica quando ninguém mais precisa fingir que vai prestar atenção. Os professores tinham desistido da matéria: filme, jogo, conversa. As janelas estavam abertas, e o canto das cigarras entrava por todas elas.
 
-Os sessenta e oito estavam lá. Pela primeira vez desde o primeiro dia, não pareciam transferidos. A camuflagem era a mesma. O que tinha mudado era o mês.
+Os sessenta e oito estavam lá. Pela primeira vez desde o primeiro dia, não pareciam transferidos. A camuflagem era a mesma. Bastara um mês para que os colegas se acostumassem a tê-los por perto.
 
 Leo sentava em cima de uma mesa do refeitório, com três alunos do primeiro ano em volta, contando uma história que ninguém entendia direito e que mesmo assim fazia todo mundo rir. Misha, no jardim, ensinava duas meninas do clube de jardinagem a podar uma roseira. Kota tinha vencido o campeonato de pão de curry contra um terceiro-anista que ninguém achava que dava para vencer. Soap virara o melhor amigo de metade do segundo ano e o pesadelo do professor de inglês, porque falava a língua melhor do que ele, num sotaque que ninguém imitava.
 
@@ -10265,7 +10265,7 @@ No portão dos fundos, Riley passou por Issei. Não parou. Não olhou. Só disse
 
 — Boas férias, garoto.
 
-Quando Issei virou para responder, o corredor já estava vazio.
+Quando Issei se virou para responder, Riley já tinha sumido do portão.
 
 **Issei:**
 
@@ -10421,7 +10421,7 @@ Nenhum dos dois mencionou a nave acima das nuvens.
 
 ### A diferença entre pergunta e ameaça
 
-Antes de Sirzechs chegar ao clube, Rias voltou a conversar com Issei sobre o que significaria pedir acesso à Infinity. Ele ainda olhava o céu como quem espera uma porta entre duas nuvens.
+Antes de Sirzechs chegar ao clube, Rias voltou a conversar com Issei sobre o que significaria pedir acesso à nave que ela suspeitava estar sobre Kuoh. Ele ainda olhava o céu como quem espera uma porta entre duas nuvens.
 
 **Issei:**
 
@@ -10533,7 +10533,7 @@ O sorriso dele continuava, só que mais curioso.
 
 — Rias. Por quê?
 
-Ela contou. De pé, na frente da lareira, sem sentar, na ordem em que tinha acontecido. A sacada no primeiro dia. Os alunos que estavam, não estavam e estavam de novo. O vizinho de Issei. A casa de dois andares. Os dezoito pares de botas. O barulho de cantina no porão. O chá com o homem de chapéu de pescador, que sabia de tudo e não contou nada. O aluno magro, de cabelo escuro, que fizera Vali dar um passo para trás. A janela de casa à noite, Issei ao lado, e a coisa que ela vira no céu e que, quando olhou de novo, já não estava.
+De pé diante da lareira, Rias contou o que vinha acontecendo. A sacada no primeiro dia. Os alunos que estavam, não estavam e estavam de novo. O vizinho de Issei. A casa de dois andares. Os dezoito pares de botas. O barulho de cantina no porão. O chá com o homem de chapéu de pescador, que sabia de tudo e não contou nada. O aluno magro, de cabelo escuro, que fizera Vali dar um passo para trás. A janela de casa de manhã cedo, Issei ao lado, e a coisa que ela vira no céu e que, quando olhou de novo, já não estava.
 
 Foi até o quadro e bateu o dedo no papel do meio. *68. Uma casa de dois andares.*
 
@@ -10547,7 +10547,7 @@ Foi até o quadro e bateu o dedo no papel do meio. *68. Uma casa de dois andares
 
 **Rias:**
 
-— Se aquilo é uma nave, ela tem que receber alguma coisa. Nenhuma nave daquele tamanho fica no céu sem conversar com quem é do céu.
+— Se aquilo é uma nave, deve receber outras aeronaves. Pelo menos as militares. Nenhuma nave daquele tamanho fica no céu sem conversar com quem é do céu.
 
 **Sirzechs:**
 
@@ -10757,7 +10757,7 @@ Saiu do quarto de pijama, cabelo em pé, e deu de cara com Sirzechs no corredor 
 
 — Dormi. No sexto andar tem um quarto de hóspedes muito confortável. Quem fez essa reforma tem bom gosto.
 
-Issei não soube o que responder. Quem pagara a reforma era o próprio Sirzechs. Ele estava elogiando a si mesmo e não parecia ter percebido.
+Issei não soube o que responder. Lorde Gremory tinha feito a reforma, mas quem pagara a conta fora o próprio Sirzechs. Ele estava elogiando a si mesmo e não parecia ter percebido.
 
 **Issei:**
 
@@ -10821,7 +10821,7 @@ A mãe fritava ovo com a cara de quem acha que a menina não está comendo direi
 
 Asia sentou ao lado e empurrou o prato na direção dela, sem dizer nada. Rias pegou um pedaço sem tirar os olhos do caderno. Asia sorriu. Tinha funcionado.
 
-Issei sentou do outro lado e espiou a lista. A letra continuava bonita mesmo cansada.
+Issei sentou do outro lado e espiou a lista. Mesmo cansada, Rias ainda caprichava na letra.
 
 *Avião. Tripulação. Pista. Frequências. Pintura. O que dizer.*
 
@@ -10915,7 +10915,7 @@ Pegou a caneta vermelha e escreveu, embaixo de *Avião*: *Militar.*
 
 **Issei:**
 
-— Andam mesmo. Eu reparei no primeiro dia.
+— Andam mesmo. Comecei a reparar depois que encontrei o caderno da Buchou.
 
 **Rias:**
 
@@ -10939,7 +10939,7 @@ A pergunta ficou no meio da sala. Rias demorou.
 
 **Rias:**
 
-— Eles moram em Kuoh faz um mês. Andam pela escola. Tomam chá com o Azazel. O Dante comprou sundae para o Issei. O homem de chapéu me recebeu na sala dele e me deixou ir embora. A Saber fez reverência para a Xenovia na escada. Se quisessem atirar na gente, já tinham atirado.
+— Eles moram em Kuoh faz um mês. Andam pela escola. Tomam chá com o Azazel. O Dante chamou o Issei pra fazer um sundae. O homem de chapéu veio até esta sala, tomou chá com a gente e apertou a minha mão. A Saber fez reverência para a Xenovia na escada. Se quisessem atirar na gente, já tinham atirado.
 
 **Xenovia:**
 
@@ -11181,7 +11181,7 @@ Eram as fichas dos transferidos, as mesmas do começo do mês, quando os papéis
 
 **Sona:**
 
-— Eles entram e saem em grupos. Nunca mais de seis de uma vez. Nunca na mesma hora dois dias seguidos. Mas sempre, sempre, a luz do segundo andar pisca um segundo antes. Eu não sei o que é. É a única coisa que se repete.
+— Nos horários que anotei, eles entraram e saíram em grupos de seis no máximo. Nunca na mesma hora dois dias seguidos. Mas sempre, sempre, a luz do segundo andar pisca um segundo antes. Eu não sei o que é. É a única coisa que se repete.
 
 Rias pegou a folha. Olhou para Sona.
 
@@ -11231,7 +11231,7 @@ Rias pegou a caneta vermelha e escreveu *retorno* ao lado de *frequências*. Iss
 
 ### Na ponte
 
-Na Infinity, às nove e quinze, Shockwave tinha a sala do clube numa tela pequena, no canto do painel. Não era câmera. Era reconstrução: calor, movimento, o desenho das vozes contra o vidro. Dava para saber quem falava, quanto tempo e em que tom. Não dava para saber o que diziam, não com certeza.
+Mais cedo, às nove e quinze, na Infinity, Shockwave tinha a sala do clube numa tela pequena, no canto do painel. Não era câmera. Era reconstrução: calor, movimento, o desenho das vozes contra o vidro. Dava para saber quem falava, quanto tempo e em que tom. Não dava para saber o que diziam, não com certeza.
 
 Shockwave não precisava de certeza para tudo.
 
@@ -11243,7 +11243,7 @@ O Slayer estava na janela grande. Como sempre.
 
 **Shockwave:**
 
-— A assinatura forte passou a noite na casa do garoto. Às oito, reunião no prédio velho. Sete presentes, mais a assinatura forte. Duração: cinquenta e dois minutos. Às nove e oito, a assinatura forte saiu da cidade. Direção: sul. Ainda não sei para onde.
+— A assinatura forte passou a noite na casa do garoto. Às oito, reunião no prédio velho. Oito membros do clube, mais a assinatura forte. Duração: cinquenta e dois minutos. Às nove e oito, a assinatura forte saiu da cidade. Direção: sul. Ainda não sei para onde.
 
 Price estava sentado no degrau da plataforma, chapéu no joelho, comendo uma maçã. Tinha descido do quarto só para ouvir aquilo. Não admitia, mas tinha descido.
 
