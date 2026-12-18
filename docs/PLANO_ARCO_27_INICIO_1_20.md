@@ -25,3 +25,4 @@ O anime começa com Kaneki ainda humano, Hide e Rize no café, em meio a notíci
 - Pessoas classificadas como ghouls não são confundidas com demônios do Inferno de DOOM. A hipótese de variante humana e a pesquisa voluntária amadurecem nos capítulos 41–60, conforme a issue.
 - A presença da Baluarte não dá acesso automático a arquivos da CCG, aos segredos do Anteiku ou a conhecimentos que a equipe ainda não adquiriu.
 - Cada capítulo terá aproximadamente 15–25 minutos no contador da Biblioteca Baluarte (230 palavras por minuto, com arredondamento).
+- Nos diálogos, indicar o falante numa linha própria (`**Nome:**`) e colocar a fala no parágrafo seguinte. Aplicar também aos capítulos anteriores deste arco.
