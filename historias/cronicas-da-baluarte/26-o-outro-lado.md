@@ -5537,7 +5537,7 @@ Os dois prometeram. Quando os primeiros alunos entraram, encontraram Kiba e Erik
 
 Koneko Toujou percebeu na quarta-feira da semana seguinte, durante a troca de aulas no corredor do primeiro andar.
 
-Caminhava devagar da sala de música para a de matemática com o livro apoiado no braço e um pacote de balas de morango na mão. Como a mais nova, a mais baixa e a mais silenciosa do clube, passava despercebida como uma garota fofa de olhar impassível que comia doces demais. Ninguém costumava puxar conversa à toa com ela.
+Caminhava devagar da sala de música para a de matemática com o livro apoiado no braço e um pacote de balas de morango na mão. Era a mais nova, a mais baixa e a mais calada do clube. Em consumo diário de doces, ganhava da escola inteira. Os colegas a achavam uma graça, pelo menos até ela olhar de volta. Poucos se arriscavam a puxar conversa.
 
 O corredor fervilhava de alunos. Vindo no sentido contrário surgiu um rapaz solitário do terceiro ano: cabelos pretos caídos na testa, rosto fino, olhar cansado de quem dorme pouco, uniforme comum. Sung Jin-Woo — ela reconhecera o nome da lista que Rias mostrara a todos.
 
@@ -5545,13 +5545,13 @@ Ele passou ao lado dela.
 
 E Koneko estacou no meio do fluxo, com a bala parada a meio caminho da boca. Um aluno do segundo ano esbarrou nas suas costas, pediu desculpas apressado e seguiu andando; ela mal sentiu.
 
-Não fora nada que seus olhos tivessem visto. Fora uma sensação funda sob a pele — ligada à natureza que ela costumava esconder, à sua irmã, ao que existia por baixo daquele uniforme comum.
+Não fora nada que seus olhos tivessem visto. Começara como um cheiro, mas logo ela o sentiu por baixo da pele — ligada à natureza que ela costumava esconder, à sua irmã, ao que existia por baixo daquele uniforme comum.
 
 A sombra dele.
 
 Estendida à frente dos sapatos dele pela luz inclinada da janela, a sombra de Sung Jin-Woo tinha gente dentro. Muita gente. Um exército inteiro perfilado em silêncio no escuro, aguardando ordens — e todos lá dentro tinham percebido no mesmo instante que ela sentira, e virado a cabeça em sua direção.
 
-Koneko deu um passo involuntário para trás. Jin-Woo sequer diminuiu o ritmo, dobrou o corredor e sumiu. Ela guardou a bala no bolso e assistiu à aula de matemática inteira sem ouvir uma palavra do professor.
+Koneko deu um passo involuntário para trás. Jin-Woo sequer diminuiu o ritmo, dobrou o corredor e sumiu. Só o sinal a tirou dali. Sem dizer nada a ninguém, guardou a bala no bolso e assistiu à aula de matemática inteira sem ouvir uma palavra do professor.
 
 ### De longe
 
@@ -5559,7 +5559,7 @@ Issei tentara seguir um transferido e fracassara — Koneko sabia disso muito be
 
 Ela não pretendia cometer o mesmo erro. Ainda assim, cometeu um parecido ao decidir ir atrás de resposta sozinha antes de avisar o grupo.
 
-Na quinta-feira, saiu dez minutos antes pelo portão da frente, contornou o quarteirão, subiu o muro baixo nos fundos da lavanderia e avançou pelos telhados, ocultando-se atrás de caixas d'água e platibandas. Lá de cima, acompanhou Jin-Woo a dois quarteirões de distância seguindo o trajeto desenhado dezenas de vezes no caderno da Rias. Ele não olhou para o alto uma única vez.
+Na quinta-feira, saiu dez minutos antes pelo portão da frente, contornou o quarteirão, subiu no muro atrás da loja de conveniência e saltou para o telhado da lavanderia. Dali passou para a casa vizinha e seguiu pelo alto, ocultando-se atrás de caixas d'água e platibandas. Lá de cima, acompanhou Jin-Woo a dois quarteirões de distância seguindo o trajeto marcado por setenta e quatro trajetos no caderno da Rias. Ele não olhou para o alto uma única vez.
 
 Na rua estreita, Koneko agachou atrás de uma antena de TV quatro casas antes da residência pequena. Lá embaixo, Jin-Woo abriu o portãozinho, pisou no retalho de grama e parou diante da porta procurando a chave no bolso.
 
@@ -5571,39 +5571,119 @@ Jin-Woo destrancou a porta e entrou. Koneko permaneceu agachada atrás da antena
 
 ### O que ela contou
 
-De volta ao prédio velho, Koneko encontrou Issei no corredor segurando o caderno de matemática. Não inventou rodeios.
+Na quinta-feira, depois de observar Jin-Woo entrar na casa, Koneko voltou à escola pelo caminho comum. A bolsa parecia mais pesada, embora só tivesse um livro e um pacote de balas. No corredor do clube encontrou Issei, que carregava o caderno de matemática.
 
 **Koneko:**
 
-— Preciso contar uma coisa. Mas não sei explicar direito.
+— Preciso contar uma coisa. Não sei explicar.
 
-Issei parou na hora, ouvindo em silêncio enquanto ela descrevia as presenças dentro da sombra no corredor e o movimento no gramado naquela tarde. Quando admitiu que o observara do telhado sem avisar ninguém antes, Issei não fez piada nenhuma.
+Issei parou imediatamente.
 
 **Issei:**
 
-— Eu fiz exatamente a mesma burrada. Vamos entrar juntos. A gente anota só o que você sentiu e o que viu de fato, sem inventar o resto.
+— Eu também não sabia explicar o que Ddraig sentiu. Kiba me ajudou a separar o que eu sabia do que eu achava.
 
-Abriu o caderno e anotou com ela três frases curtas — o corredor de quarta, a sombra se movendo na quinta, a falta de explicação — incluindo a própria decisão errada de segui-lo sozinha. Diante da porta da sala do clube, Koneko hesitou por um segundo; Issei apenas segurou a maçaneta e esperou que ela entrasse no próprio tempo.
+Koneko contou do corredor de quarta-feira. Disse que sentira pessoas dentro da sombra de Jin-Woo, que as presenças haviam notado sua percepção e que ela se assustara. Depois contou que, na quinta, observara o transferido à distância e vira a sombra se mover. Quando chegou à parte do telhado, a voz ficou ainda mais baixa.
 
-Sentada no sofá enquanto Akeno servia o chá, Koneko contou tudo sem esconder a ida pelos telhados. Rias perguntou imediatamente se Jin-Woo a ameaçara ou se alguém a seguira de volta; diante da dupla negativa, soltou o ar aliviada.
+**Issei:**
+
+— Você foi atrás dele?
+
+**Koneko:**
+
+— Não cheguei perto. Mas fui.
+
+Issei se lembrou da voz de Riley a meio metro da nuca. A última coisa que lhe passou pela cabeça foi fazer piada.
+
+**Issei:**
+
+— Eu fiz a mesma coisa. E não gostei quando me mandaram parar, embora eles estivessem certos.
+
+Koneko levou a mão ao pacote de balas, mas não abriu.
+
+**Koneko:**
+
+— A Buchou está cansada.
+
+**Issei:**
+
+— Eu sei. Só que, se escondermos isso, vamos repetir o meu erro. Posso entrar com você.
+
+**Koneko:**
+
+— Eu não tenho prova.
+
+**Issei:**
+
+— Você tem o que sentiu. A gente pode dizer só isso.
+
+Abriu o caderno e pulou uma linha entre cada frase.
+
+*Quarta. Koneko sentiu presenças na sombra de Jin-Woo.*
+
+*Quinta. Viu a sombra se mexer sozinha.*
+
+*Não sabe explicar o que sentiu.*
+
+Acrescentou que ela tinha seguido Jin-Woo sem falar com Rias antes. Só fechou o caderno quando Koneko terminou de ler e assentiu.
+
+Na porta do clube, hesitou uma única vez. Issei não tentou falar por ela. Apenas abriu a porta e esperou.
+
+Rias estava junto ao sofá. Enquanto Akeno arrumava o chá, Koneko se sentou, pacote de balas entre as mãos, e contou tudo de novo. Dessa vez, a voz não baixou quando chegou à parte do telhado.
 
 **Rias:**
 
-— Obrigada por contar a verdade e por não transformar impressão em certeza. Mas ninguém deste clube sai atrás deles sozinho outra vez. Se não houve ameaça nenhuma, não vamos tratá-lo como inimigo.
+— Ele fez alguma coisa contra você?
+
+**Koneko:**
+
+— Não.
+
+**Rias:**
+
+— Alguém seguiu você na volta?
+
+**Koneko:**
+
+— Também não.
+
+**Rias:**
+
+— Obrigada por vir até mim. E obrigada por não dizer que sabe mais do que sabe.
+
+**Koneko:**
+
+— Eu devia ter contado antes de ir atrás dele.
+
+**Rias:**
+
+— Devia. Não quero que nenhum de vocês faça isso sozinho. Se ele não ameaçou ninguém, nós não vamos transformar a curiosidade em motivo para persegui-lo.
+
+Issei olhou para o caderno. Pela primeira vez, as anotações não eram uma lista de alvos a observar: eram perguntas que o grupo podia discutir com cuidado.
 
 **Akeno:**
 
-— E se ele notou que você percebeu algo, talvez também esteja se perguntando quem nós somos.
+— Se ele percebeu que alguém o observava, talvez também esteja se perguntando quem somos nós.
 
-Koneko concordou em silêncio enquanto tomava o chá quente com as duas mãos. Pela primeira vez, o medo daquela sombra parecia dividir espaço com cautela.
+Koneko assentiu. A ideia não fazia o exército escondido parecer menor, mas mudava alguma coisa. Havia outra pessoa do outro lado do mistério.
+
+Rias fechou o caderno e passou o chá para Koneko. Ninguém exigiu que ela repetisse a experiência. Ninguém sugeriu uma nova vigia. Ela tomou o primeiro gole com as duas mãos em volta da xícara.
+
+### O que Jin-Woo escolheu não fazer
+
+À noite, Jin-Woo ainda pensava no instante em que todos os seus soldados tinham virado a cabeça para uma menina de cabelo branco. O que ela teria entendido daquilo? Sentir as sombras era uma coisa. Saber o que havia nelas era outra.
+
+Por pouco não falara com ela no portão. Mas, se a garota já se assustara no corredor, como se sentiria ao ouvi-lo chamá-la do esconderijo a quatro casas de distância? Fora a Kuoh para estudar. Não precisava mostrar a todos o que era capaz de fazer.
+
+Seu silêncio também tinha um custo: a menina continuaria imaginando o que havia visto. Jin-Woo sabia disso. Por enquanto, preferia conter os soldados e deixar que as perguntas seguissem o caminho que os próprios estudantes escolhessem.
 
 ### O exército quieto
 
-Naquela mesma noite, no quarto verdadeiro do segundo andar da casa pequena, Sung Jin-Woo estava estirado na cama de casaco preto e botas, com a camuflagem desligada, fitando o teto.
+No quarto de verdade do segundo andar da casa pequena, Sung Jin-Woo estava estirado na cama de casaco preto e botas, com a camuflagem desligada, fitando o teto.
 
 Ele sabia.
 
-Sentira a garota miúda de cabelo claro parar no corredor de quarta-feira e notara as sombras virarem o rosto lá dentro — reconhecendo nela um rastro antigo, não humano, de natureza bestial que nem seus soldados sabiam nomear. E sentira perfeitamente a vigia dela em cima do telhado na quinta. Não olhara para cima porque suas sombras enxergavam por ele, e não a abordara na calçada para não assustá-la à toa.
+Sentira a garota miúda de cabelo claro parar no corredor de quarta-feira e notara as sombras virarem o rosto lá dentro — reconhecendo nela um rastro antigo, não humano, de natureza bestial que nem seus soldados sabiam nomear. E sentira perfeitamente a vigia dela em cima do telhado na quinta. Não olhara para cima porque suas sombras enxergavam por ele, mesmo com os olhos dele voltados para a porta.
 
 Ergueu a mão diante da lâmpada do quarto e encarou a silhueta projetada na parede.
 
@@ -5619,11 +5699,71 @@ Falou baixo, quase num murmúrio firme.
 
 A sombra não respondeu. Mas recolheu-se inteira ao contorno exato de uma mão imóvel — e, nas profundezas escuras dentro dela, um exército inteiro abaixou a cabeça.
 
-### Sexta-feira
+### A menina que percebeu
 
-Na manhã seguinte, Koneko chegou mais cedo à escola. Ajudando Kiba a recolher cadeiras no pátio, dividiu uma bala com ele e admitiu que tentara achar uma prova sozinha para poupar Rias, acabando por preocupá-la ainda mais. Kiba apenas lembrou que eles próprios também guardavam segredos.
+Na sexta, Koneko chegou à escola com as balas de morango ainda guardadas na mochila. Dormira melhor do que esperava. O que a incomodava à luz do dia era lembrar que tinha subido num telhado para vigiar alguém que nunca lhe fizera mal.
 
-Horas depois, junto à máquina de bebidas do corredor, deu de cara com Jin-Woo. O silêncio suspendeu-se entre os dois por dois segundos; desta vez, nenhuma sombra no chão se moveu fora do lugar. Koneko segurou a alça da mochila e fez uma reverência breve de aluna mais nova.
+No pátio, encontrou Kiba ajudando um professor a recolher cadeiras depois de uma atividade. Ficou perto até ele perceber sua presença.
+
+**Kiba:**
+
+— Bom dia, Koneko. Aconteceu alguma coisa?
+
+Koneko tentou resumir a dúvida numa frase só.
+
+**Koneko:**
+
+— Como você sabe quando alguém é perigoso?
+
+Kiba colocou a última cadeira no lugar.
+
+**Kiba:**
+
+— Às vezes não sei. Acho que a dificuldade está justamente aí.
+
+**Koneko:**
+
+— Se alguém esconde uma coisa, isso não significa que vai atacar.
+
+**Kiba:**
+
+— Não. Nós também escondemos coisas.
+
+Koneko olhou para o chão. A sombra do banco se estendia até perto de seus sapatos, perfeitamente normal. Mesmo assim, era difícil não se lembrar do corredor.
+
+**Koneko:**
+
+— Ontem eu disse à Buchou que segui um aluno. Ela não ficou brava.
+
+**Kiba:**
+
+— Ela deve ter ficado preocupada.
+
+**Koneko:**
+
+— Ficou.
+
+Kiba esperou. Não tentou adivinhar o nome do estudante nem a natureza da descoberta.
+
+**Koneko:**
+
+— Acho que queria uma prova para ela não se preocupar. E fiz ela se preocupar mais.
+
+**Kiba:**
+
+— Então da próxima vez você pode contar a pergunta antes de sair procurando a resposta.
+
+Ela assentiu. Ficou mais um instante e tirou uma bala do pacote. Ofereceu outra a Kiba, que agradeceu. Quando se afastou, já não estava repassando a conversa à procura de algo que devia ter guardado para si.
+
+### A sombra no corredor de sexta
+
+Depois da segunda aula, Jin-Woo encontrou um aviso da secretaria sobre a reunião de adaptação dos transferidos. O papel não exigia uma resposta dele; o responsável pelo programa já recebera uma carta. Mesmo assim, leu com atenção. Havia ali um esforço para tratar seus colegas como estudantes de verdade, não como um grupo uniforme sem rosto.
+
+No corredor, viu Koneko junto à máquina de bebidas. Ela o percebeu também. O silêncio entre os dois durou apenas alguns segundos, mas Jin-Woo reconheceu a mesma atenção cautelosa de quarta-feira.
+
+Dessa vez, seus soldados permaneceram quietos.
+
+Koneko segurou a alça da mochila. Poderia fingir que não o conhecia. Poderia perguntar o que estava escondido no chão. Em vez disso, fez uma reverência breve, como faria com qualquer colega mais velho.
 
 **Koneko:**
 
@@ -5633,7 +5773,176 @@ Horas depois, junto à máquina de bebidas do corredor, deu de cara com Jin-Woo.
 
 — Bom dia.
 
-Seguiu andando sem perguntas. Antes de voltar para a casa dos Hyoudou com Issei e Asia, Koneko parou à porta entreaberta do conselho estudantil para perguntar a Sona se os transferidos tinham acesso livre a qualquer clube da escola, recebendo uma confirmação tranquila e a indicação do quadro de avisos. No clube, Rias registrou o cumprimento normal na mesma página das anotações sobre a sombra — mantendo fatos e hipóteses separados enquanto a rotina da escola seguia em frente.
+Ele continuou caminhando, sem fazer perguntas. Koneko ficou perto da máquina, ouvindo os passos se afastarem. Na faixa de sol junto à janela, a sombra acompanhou os passos dele até a curva do corredor. Koneko confiava no que sentira na quarta. Naquela manhã, porém, tudo o que tinha para contar cabia em duas palavras.
+
+Quando Issei a encontrou na saída da aula, ela contou o cumprimento.
+
+**Issei:**
+
+— E ele falou com você?
+
+**Koneko:**
+
+— Falou. Duas palavras.
+
+**Issei:**
+
+— Isso parece um começo.
+
+Koneko abriu o pacote de balas.
+
+**Koneko:**
+
+— É só bom dia, Issei-senpai.
+
+**Issei:**
+
+— Às vezes é assim que começa.
+
+Ela não respondeu. Mas, no clube, acrescentou ao registro de Rias que Jin-Woo a cumprimentara normalmente. Akeno anotou a informação na mesma página em que estava a primeira observação, sem apagar nenhuma. Era importante que o caderno pudesse guardar as duas coisas.
+
+### O que pode ser dito
+
+Mais tarde, Rias reuniu o clube por alguns minutos. Se outro aluno percebesse alguma coisa e viesse perguntar, o que diriam?
+
+**Rias:**
+
+— Ninguém vai espalhar boatos sobre os transferidos. E ninguém vai tentar forçar uma revelação.
+
+Xenovia cruzou os braços.
+
+**Xenovia:**
+
+— Mas se houver algum risco real?
+
+**Rias:**
+
+— Nós agimos diante do risco. Não antes, só porque alguém nos causa estranheza.
+
+**Akeno:**
+
+— Podemos continuar observando a escola como sempre fazemos. Só precisamos lembrar que há pessoas dos dois lados.
+
+Issei concordou. Ainda não sabia quem era Jin-Woo nem de onde vinham os sinais percebidos por Ddraig. Tinha prometido não esconder dúvidas e começava a entender que isso também incluía aceitar quando seus amigos não tinham respostas.
+
+Koneko girou a última bala entre os dedos. Se alguém lhe perguntasse agora pela irmã, ou pelo que ela própria era, nem saberia por onde começar. Talvez Jin-Woo tivesse tanta dificuldade quanto ela. Ia ter de aguentar a curiosidade sem fazer dela uma acusação.
+
+**Koneko:**
+
+— Se eu sentir alguma coisa de novo, conto primeiro.
+
+Rias fez um pequeno aceno.
+
+**Rias:**
+
+— É tudo que eu peço.
+
+No fim da reunião, Issei perguntou se podia guardar a cópia de sua anotação no caderno de matemática. Rias permitiu, desde que ele marcasse claramente quais frases eram observações e quais eram impressões. Ele escreveu «não confirmado» na margem, numa letra grande demais.
+
+Koneko viu e pensou que às vezes a palavra mais importante de uma página era justamente aquela.
+
+### O que um relato muda
+
+Ao fim da tarde, Rias deixou na mesa do clube o caderno vermelho, o de matemática e a lista de horários das reuniões escolares. Pela primeira vez em dias, ia voltar para casa sem aquela pilha.
+
+**Akeno:**
+
+— Você vai continuar anotando tudo?
+
+**Rias:**
+
+— Vou. Mas quero parar de tratar cada linha como se fosse uma sentença.
+
+Ela apontou para o registro sobre Jin-Woo. Havia três observações de Koneko, uma decisão errada de segui-lo e um cumprimento normal no corredor. O que faltava era justamente a explicação.
+
+**Akeno:**
+
+— O que fazemos com uma página que termina em pergunta?
+
+**Rias:**
+
+— Guardamos a pergunta. E deixamos que a resposta venha de uma conversa, se ela acontecer.
+
+Issei entrou com Asia, trazendo uma caixa de biscoitos da cozinha. Koneko pegou um antes de sentar. O clube parecia mais tranquilo, embora nada de importante tivesse sido esclarecido.
+
+**Asia:**
+
+— Vocês estão falando dos alunos novos?
+
+**Rias:**
+
+— Estamos falando de como recebê-los sem esquecer que são alunos.
+
+Asia assentiu. Aquilo fazia sentido para ela. Sempre acreditara que a primeira obrigação diante de alguém desconhecido era perguntar se precisava de alguma coisa.
+
+**Koneko:**
+
+— Eu disse bom dia para ele.
+
+Asia pareceu contente.
+
+**Asia:**
+
+— Então amanhã talvez diga de novo.
+
+Amanhã era sábado. Koneko quase corrigiu Asia, mas gostou de imaginar a segunda-feira. Podia dizer bom dia outra vez só porque tinha cruzado com ele no corredor.
+
+Rias reuniu as folhas e anotou uma última regra na capa do caderno: «Distinguir observação, hipótese e decisão». Issei leu por cima de seu ombro.
+
+**Issei:**
+
+— Você podia escrever também «não seguir ninguém sem conversar com o grupo».
+
+**Rias:**
+
+— Posso. Inclusive porque você já sabe a importância disso.
+
+Ele fez uma careta, mas concordou. Koneko terminou o biscoito. Não protestou contra a regra. Era mais fácil respeitá-la depois de ter sido ouvida.
+
+
+### Um lugar na escola
+
+Antes de ir embora, Koneko passou diante da sala do conselho estudantil. A porta estava entreaberta. Tsubaki organizava pastas em um armário e Sona lia uma lista de atividades.
+
+Sona levantou os olhos ao perceber Koneko no corredor.
+
+**Sona:**
+
+— Precisa de alguma coisa?
+
+**Koneko:**
+
+— Não. Só estava passando.
+
+Ela hesitou. Havia passado dois dias tentando transformar um desconhecido em resposta. Agora via alguém organizando questões pequenas para alunos que talvez também se sentissem deslocados.
+
+**Koneko:**
+
+— Os transferidos podem entrar em qualquer clube?
+
+**Sona:**
+
+— Desde que cumpram as regras e haja vagas, como todos os outros. Por quê?
+
+**Koneko:**
+
+— Curiosidade.
+
+Sona não insistiu. Mostrou o quadro de avisos, com horários e nomes dos professores responsáveis. Koneko agradeceu e continuou pelo corredor.
+
+Não fazia ideia de qual clube Jin-Woo escolheria, se é que queria entrar em algum. Tampouco ia perguntar por ele. Ali, diante daquele quadro, cabia a ele decidir o que os colegas iam conhecer primeiro a seu respeito.
+
+Na saída, encontrou Issei esperando Asia junto ao portão. Ele perguntou por que estava demorando. Koneko respondeu que tinha ido olhar os avisos.
+
+**Issei:**
+
+— Alguma coisa interessante?
+
+**Koneko:**
+
+— Os clubes continuam abertos.
+
+Pela cara de Issei, era a notícia mais sem graça que ela já trouxera. Koneko não explicou. Depois daquela semana, saber que algumas coisas continuavam como sempre lhe parecia uma ótima descoberta.
 
 <!-- fim do capítulo 11 -->
 
@@ -5661,7 +5970,7 @@ Asia já cruzava o parquinho correndo antes mesmo de pensar.
 
 Ajoelhou-se na areia ao lado dela e, esquecendo por completo que estava em local aberto numa cidade humana, pousou as duas mãos sobre o ferimento.
 
-As mãos acenderam em verde-claro. Os anéis nos dedos de Asia brilharam com a luz morna e serena do *Twilight Healing* — o dom sagrado que já a fizera ser chamada de santa, depois de bruxa, e depois de nada. Em cinco segundos, o sangue sumiu, o corte fechou e a pele voltou lisa como antes.
+As mãos acenderam em verde-claro. Os dois anéis nos dedos de Asia brilharam com a luz morna e serena do *Twilight Healing* — a Sacred Gear que possuía desde criança e que já a fizera ser chamada de santa, depois de bruxa, e depois de nada. Em cinco segundos, o sangue sumiu, o corte fechou e a pele voltou lisa como antes.
 
 Asia recolheu as mãos. A luz apagou.
 
@@ -5689,7 +5998,7 @@ Asia piscou.
 
 **Ellie:**
 
-— Doeu em você? Porque quando a Boo... quer dizer, quando alguém que eu conheço faz uma coisa assim, às vezes cansa.
+— Doeu em você? Porque quando a Boo... quer dizer, quando alguém que eu conheço faz uma coisa assim, às vezes dói.
 
 Asia ficou sem fala. Nunca ninguém reagira diante dela daquele jeito — sem medo, sem desconfiança, com a empolgação leve de quem assiste a um truque divertido numa festa.
 
@@ -5699,7 +6008,15 @@ Asia ficou sem fala. Nunca ninguém reagira diante dela daquele jeito — sem me
 
 **Ellie:**
 
-— Que bom! — Levantou-se sacudindo a areia do short, dobrou o joelho duas vezes para testar e sorriu. — Nem dói mais. Obrigada. Eu sou a Ellie.
+— Que bom! — Levantou-se sacudindo a areia do short, dobrou o joelho duas vezes para testar e sorriu. — Nem dói mais. Obrigada.
+
+**Asia:**
+
+— De nada.
+
+**Ellie:**
+
+— Eu sou a Ellie.
 
 **Asia:**
 
@@ -5713,13 +6030,27 @@ Asia ficou sem fala. Nunca ninguém reagira diante dela daquele jeito — sem me
 
 — Igual o continente.
 
-Riram juntas. Asia apressou-se em acreditar que a garotinha devia ter tomado a luz por uma lanterna escondida ou coisa de mágica infantil — mal sabendo que, onde Ellie morava, havia gente que sacava espadas do ar, uma moça que virava dragão, uma ursa maior que uma carroça dormindo sob a mesa e uma fita viva no próprio pulso.
+Riram juntas. Asia apressou-se em acreditar que a garotinha devia ter tomado a luz por uma lanterna escondida ou coisa de mágica infantil — mal sabendo que, onde Ellie morava, havia gente que sacava espadas do ar, uma moça que virava dragão, uma ursa do tamanho de um carro dormindo sob a mesa e uma fita viva no próprio pulso. Mesmo que a menina contasse, pensou Asia, quem acreditaria? Para Ellie, a luz verde mal entrava na lista das coisas mais estranhas daquela semana.
 
-Passaram uma hora inteira juntas: Ellie ensinou a escalar o trepa-trepa por fora, Asia cantou uma cantiga antiga num idioma que Ellie não conhecia e ambas apostaram altura nos balanços até Asia pedir arrego rindo. Quando o sol começou a baixar, Ellie saltou da corrente.
+Passaram uma hora inteira juntas: Ellie ensinou a escalar o trepa-trepa por fora, Asia cantou uma cantiga antiga num idioma que Ellie não conhecia e ambas apostaram altura nos balanços até Asia se assustar com a altura e parar. Ellie continuou sozinha, rindo. Quando o sol começou a baixar, Ellie saltou da corrente.
 
 **Ellie:**
 
-— Preciso ir antes de escurecer, senão minha mãe briga. Você vem na sexta que vem?
+— Preciso ir antes de escurecer, senão minha mãe briga.
+
+**Asia:**
+
+— Você mora perto?
+
+**Ellie:**
+
+— Mais ou menos.
+
+Ela espiou a fileira de árvores na divisa do parque.
+
+**Ellie:**
+
+— Você vem semana que vem?
 
 **Asia:**
 
@@ -5735,7 +6066,7 @@ Correu em direção à fileira de árvores grossas que separava o parquinho da r
 
 Atrás dos troncos, a sombra de uma árvore mais larga se moveu.
 
-Não era sombra de árvore: era Wilbeck, deixado ali por Elijah antes da aula porque Alice só autorizara a saída ao parquinho se alguém de confiança fosse junto. Ao lado dele, encolhida no mato, estava Boo — usando uma coleira preta adaptada por V com luzinha azul discreta que, vista de fora, transformava uma ursa gigante num cão peludo cochilando na moita.
+Era Wilbeck, a sombra de Elijah. Ellie tinha avistado o parquinho da janela do convés e insistido tanto que Alice concordara, desde que alguém fosse junto. Mas, naquela manhã, todos em quem confiava tinham aula. Antes de sair, Elijah mandara Wilbeck acompanhar a menina. Desde então ele vigiava, sem rosto nem forma, rente às raízes. Ao lado dele, encolhida no mato, estava Boo — usando uma coleira preta com uma luzinha azul. Na semana anterior, V adaptara uma Data Glove ao pescoço da ursa. Quem olhasse para a moita veria um cachorro grande e peludo cochilando.
 
 Quando Ellie caiu, os dois tinham erguido a cabeça na hora. Quando Asia correra, haviam parado. E, quando a luz verde curara o joelho sem causar dor, Wilbeck observara em silêncio e deixara acontecer.
 
@@ -5749,7 +6080,13 @@ A ursa soltou um bufo grave que a coleira traduziu para fora como um latido comu
 
 ### Em casa
 
-Durante o jantar no convés quatro, Ellie contou tudo sem tomar fôlego até apoiar a perna inteira em cima da mesa para provar.
+No jantar do convés quatro, enfim era a vez de Ellie contar uma história que a família ainda não conhecia.
+
+**Ellie:**
+
+— ...e aí ela pôs as mãos assim, ó, bem aqui no meu joelho. Ficou tudo verde, mãe! Parecia uma lanterna, só que quentinha, e aí o ralado sumiu. Olha!
+
+Pôs a perna em cima da mesa. Alice a tirou de lá.
 
 **Alice:**
 
@@ -5757,7 +6094,13 @@ Durante o jantar no convés quatro, Ellie contou tudo sem tomar fôlego até apo
 
 **Ellie:**
 
-— Mas olha, mãe! Sumiu tudo! Ela se chama Asia, igual ao continente, e canta uma música linda! Posso ir sexta que vem de novo?
+— Mas olha, mãe! Sumiu tudo!
+
+Alice olhou. Nem sinal do ralado.
+
+**Ellie:**
+
+— Ela se chama Asia, igual ao continente, e canta uma música linda! Posso ir sexta que vem de novo?
 
 Alice olhou para Reynolds, que parara o garfo no ar. Na cadeira ao lado, Elijah fechara a expressão de repente.
 
@@ -5771,43 +6114,341 @@ Alice olhou para Reynolds, que parara o garfo no ar. Na cadeira ao lado, Elijah 
 
 **Elijah:**
 
-— É da minha escola. Anda com o garoto de cabelo castanho no clube daquela ruiva do prédio velho.
+— É da minha escola.
 
-No pulso da menina, o Laço deu dois toques rápidos — *estou aqui* — e logo em seguida mais dois, bem lentos. Ninguém precisou traduzir o sinal novo: *presta atenção*.
+**Ellie:**
 
-Naquela noite, Reynolds desceu ao convés da 141 para relatar tudo a Price e Arthur. Os dois ouviram em silêncio até ele terminar.
+— Sério?!
 
-**Price:**
+**Elijah:**
 
-— E ninguém mais viu?
+— Anda com o garoto de cabelo castanho no clube daquela ruiva do prédio velho.
+
+No pulso da menina, o Laço deu dois toques rápidos — *estou aqui* — e logo em seguida mais dois, bem lentos. Ninguém tinha combinado o significado dos dois toques lentos. Mesmo assim, todos à mesa tiveram a mesma impressão. *Presta atenção.*
+
+### O que Asia escolheu dizer
+
+Mais cedo, a caminho dos Hyoudou, Asia só percebeu que tinha atravessado duas vezes a mesma rua quando se viu de volta à calçada de onde saíra. Ainda pensava na maneira como Ellie tinha recebido a luz verde. A menina não tinha exigido uma explicação nem perguntado por que Asia fizera algo impossível. Quisera saber se doía. Depois agradecera e a chamara para brincar.
+
+Quando entrou na cozinha dos Hyoudou, encontrou Issei procurando alguma coisa no armário.
+
+**Issei:**
+
+— Asia? Você demorou. Está tudo bem?
+
+**Asia:**
+
+— Está. Eu conheci uma menina no parquinho.
+
+Issei tirou a cabeça do armário. Encontrar alguém novo normalmente não deixava Asia tão pensativa.
+
+**Issei:**
+
+— Ela foi legal?
+
+**Asia:**
+
+— Muito. Ela se chama Ellie. Caiu brincando e eu usei minha cura nela.
+
+Issei deixou o pacote que segurava sobre a mesa.
+
+**Issei:**
+
+— Alguém viu?
+
+**Asia:**
+
+— Ela viu. Não tinha mais ninguém perto. E acho que não ficou assustada.
+
+Issei puxou uma cadeira. Quantos anos? Que roupa usava? Pra que lado tinha ido? E a família? Lembrou-se do caderno, da rua da fábrica e de Riley atrás dele. Fez uma pergunta só.
+
+**Issei:**
+
+— Você ficou assustada?
+
+Asia pareceu surpresa. Pensou antes de responder.
+
+**Asia:**
+
+— No começo. Eu achei que ela fosse me tratar como as pessoas me tratavam antes. Mas ela me agradeceu.
+
+Issei sentou na cadeira em frente. Não entendia inteiramente o passado de Asia. Sabia apenas que ela guardava lembranças difíceis e que uma pergunta insistente podia fazer uma boa tarde parecer um interrogatório.
+
+**Issei:**
+
+— Então você fez uma amiga.
+
+**Asia:**
+
+— Acho que sim. Ela quer me encontrar na sexta que vem.
+
+**Issei:**
+
+— A gente pode contar para a Buchou que você usou sua Sacred Gear perto de uma desconhecida. Não porque você fez algo errado ao ajudar, mas porque é bom ela saber.
+
+Asia assentiu. Se ficasse calada por medo da reação de Rias, estaria fazendo justamente o que pedira a Issei que não fizesse.
+
+**Asia:**
+
+— Eu queria contar. Só não quero que a Rias ache que Ellie é perigosa porque não teve medo.
+
+**Issei:**
+
+— A gente conta isso também.
+
+A mãe de Issei entrou para avisar que o jantar estava quase pronto. Olhou para os dois sentados solenemente à mesa e perguntou se tinham brigado. Issei negou tão depressa que ela desconfiou. Asia riu, e a conversa voltou a parecer uma conversa de casa.
+
+### A confiança de Alice
+
+Na Infinity, Ellie precisou contar a história três vezes antes que Alice conseguisse pedir à filha que ficasse à mesa mais um pouquinho.
+
+**Alice:**
+
+— Você pode voltar ao parquinho. Mas preciso saber quem vai acompanhar você.
+
+Ellie olhou imediatamente para Boo, deitada perto da porta.
+
+**Ellie:**
+
+— Ela ficou comigo o tempo todo!
+
+**Alice:**
+
+— Eu sei. E estou feliz que tenha ficado. Só quero combinar antes, como fizemos hoje.
+
+Reynolds recolheu os pratos enquanto Elijah examinava o Laço no pulso da irmã. Os dois toques lentos ainda não tinham explicação.
+
+**Elijah:**
+
+— Você sentiu alguma coisa quando Asia acendeu aquela luz?
+
+**Ellie:**
+
+— Ele encostou aqui. Igual quando quer que eu preste atenção. Mas não doeu, nem fiquei com medo.
+
+Elijah não tentou traduzir o gesto como ameaça. Não sabia o que o Laço tinha reconhecido.
+
+**Elijah:**
+
+— Então vamos perguntar a ele com calma, outro dia. Não inventar resposta.
+
+Alice olhou para o filho. Aquilo lhe pareceu mais importante do que o brilho verde em si.
+
+**Alice:**
+
+— Você não precisa descobrir os segredos de uma amiga para continuar sendo amiga dela, Ellie.
+
+**Ellie:**
+
+— Eu sei. Mas posso levar um desenho para ela na próxima sexta?
+
+**Alice:**
+
+— Pode.
+
+A menina saiu da mesa pensando em lápis de cor. Alice ficou ali mais um momento, vendo Reynolds acomodar Boo num canto onde o animal não atrapalharia a passagem.
 
 **Reynolds:**
 
-— Só a Ellie, o Wilbeck e a Boo. E a garota ficou nervosa olhando ao redor depois, achando que minha filha era só uma criança qualquer.
+— Price vai querer saber de tudo.
 
-Arthur e Price trocaram o mesmo olhar silencioso de tantas reuniões em Dicathen e Etistin: depois de duas semanas sendo observados pela ruiva, agora a Baluarte sabia algo sobre o clube que o clube ignorava que eles sabiam.
+**Alice:**
 
-**Arthur:**
+— E vai saber o que é necessário. Só não quero que transformem a tarde dela numa operação.
 
-— Nós não vamos usar isso. Não vamos usar a Ellie, nem a amizade dela, nem essa moça. Ela ajudou uma criança sozinha achando que podia se meter em encrenca.
+Reynolds concordou. Sabia quanto custara à família conseguir uma tarde daquelas para Ellie.
 
-Price sustentou o olhar por um segundo e tomou um gole de chá.
+### Um olhar
+
+Naquela noite, Reynolds desceu ao convés da 141 para falar com Price. Encontrou Arthur lá também.
+
+Os dois ouviram em silêncio.
+
+**Reynolds:**
+
+— A menina loira do clube da ruiva. Ela curou a Ellie. Com as mãos. Luz verde. No meio do parquinho. Achando que ninguém estava vendo.
 
 **Price:**
 
-— Concordo. — Pousou a xícara. — Mas a gente lembra.
+— E não estava?
 
-### Do outro lado
+**Reynolds:**
 
-Asia voltou para casa pensativa e contou a Issei na cozinha antes do jantar que usara o *Twilight Healing* em uma criança que conhecera no parquinho, aliviada por a menina não ter sentido medo. Mais tarde, os dois relataram tudo a Rias. Apesar da cautela recente, Rias recusou-se a tratar a garota como suspeita ou pedir para alguém vigiá-la, deixando Asia livre para voltar na semana seguinte.
+— A Ellie estava. O Wilbeck estava. A Boo estava.
 
-No sábado de manhã, no convés quatro, Ellie gastou quatro folhas tentando desenhar os dois balanços perfeitos até Alice lembrar que o sentimento valia mais que os traços; acabou desenhando as duas meninas sob o sol com um círculo verde entre elas e escrevendo *"Obrigada por brincar comigo"*. Na mesma manhã, voltando da mercearia, Asia esbarrou com Koneko sentada num muro baixo e perguntou o que levar para alguém que acabara de conhecer.
+**Arthur:**
+
+— Ela sabe que a Ellie é nossa?
+
+**Reynolds:**
+
+— Não. A Ellie disse que ela ficou nervosa depois. Que olhou em volta pra ver se alguém tinha visto. Achou que a Ellie era só uma criança.
+
+Price e Arthur trocaram um olhar.
+
+Desde as reuniões em Etistin, nas salas de guerra de Dicathen, bastava aquele olhar para que ambos soubessem que alguma coisa tinha mudado.
+
+Havia duas semanas que acompanhavam as descobertas de Rias sem que ela suspeitasse. O portão, a foto, as luzes, as espadas.
+
+Agora era o contrário.
+
+O clube da ruiva não tinha como saber que a Baluarte acabara de descobrir o segredo da garota loira que rezava no balanço.
+
+**Arthur:**
+
+— A gente não usa isso.
+
+Price sustentou o olhar de Arthur.
+
+**Arthur:**
+
+— A gente não usa a Ellie. Não usa a amizade dela. Não usa a moça. Ela curou uma criança que ela não conhecia, sozinha, achando que podia se meter em encrenca por isso. A gente não usa isso.
+
+Price deixou passar alguns segundos.
+
+**Price:**
+
+— Concordo.
+
+Ele tomou um gole de chá.
+
+**Price:**
+
+— Mas a gente lembra.
+
+### O que Rias anotou
+
+Naquela noite, Asia contou a Rias o encontro no parquinho. Issei ficou por perto, mas deixou que ela falasse. Rias ouviu a descrição do ferimento, da luz verde, da surpresa de Ellie e da promessa de se encontrarem outra vez.
+
+**Rias:**
+
+— Você está bem?
+
+**Asia:**
+
+— Estou. Só fiquei nervosa depois. Eu achei que não devia ter usado a cura onde alguém pudesse ver.
+
+Rias fechou o caderno. Não queria que Asia aprendesse a hesitar diante de alguém que precisava de ajuda só por causa das suspeitas recentes.
+
+**Rias:**
+
+— Você ajudou uma criança. Isso não é motivo para pedir desculpas.
+
+**Asia:**
+
+— Mas a gente não sabe quem ela é.
+
+**Rias:**
+
+— Não sabe. E isso também não é motivo para tratá-la como um problema.
+
+Ao reabrir o caderno, escreveu apenas *Ellie, criança. Parquinho perto da igreja. Viu Asia curá-la. Nenhum sinal de hostilidade.* Abaixo da nota, o papel ficou em branco, sem setas nem nomes de transferidos.
+
+**Issei:**
+
+— Você vai investigar?
+
+**Rias:**
+
+— Não vou mandar ninguém seguir uma criança, Issei. Se ela aparecer outra vez, Asia pode conversar como conversaria com qualquer amiga.
+
+Asia soltou o ar. Podia cumprir a promessa. Na sexta seguinte estaria no balanço.
+
+### O desenho de sexta
+
+No sábado de manhã, Ellie espalhou sobre a mesa do convés quatro uma caixa de lápis de cor, três folhas e uma borracha já muito usada. Alice preparava o café quando percebeu que a filha havia desenhado o mesmo balanço quatro vezes.
+
+**Alice:**
+
+— Não está gostando dos desenhos?
+
+**Ellie:**
+
+— O balanço fica torto. E a Asia estava no outro, mas eu não sei desenhar alguém balançando.
+
+Alice puxou uma cadeira. Na primeira tentativa, entre dois riscos azuis e uma árvore enorme, Asia flutuava no ar. Na segunda, Ellie passara tanto a borracha que da amiga quase só sobrava o cabelo loiro.
+
+**Alice:**
+
+— Por que você quer que fique perfeito?
+
+**Ellie:**
+
+— Porque ela fez uma coisa bonita. Eu queria dar uma coisa bonita também.
+
+Alice apoiou os cotovelos na mesa.
+
+**Alice:**
+
+— Talvez ela goste mais de saber como você se sentiu do que de uma árvore perfeita.
+
+Ellie pensou por alguns segundos e pegou outra folha. Desenhou duas crianças nos balanços, o sol na ponta do papel e um pequeno círculo verde entre as duas. Depois escreveu, com uma letra grande: «Obrigada por brincar comigo».
+
+**Ellie:**
+
+— Agora está bom.
+
+Boo levantou a cabeça debaixo da mesa. Ellie mostrou o desenho para ela, que respondeu com uma bufada satisfeita. O Laço em seu pulso fez um único toque, leve. Ellie guardou a folha numa pasta para não amassar.
+
+Na porta, Reynolds viu a filha concentrada e não interrompeu. Uma amizade feita num parquinho tinha chegado à casa sem exigir explicações sobre mundos, tecnologia ou segredos. Era assim que ele preferia que continuasse.
+
+### Uma pergunta de Asia
+
+No mesmo sábado, Asia passou pela pequena mercearia perto da casa dos Hyoudou. Tinha ido comprar chá para a senhora Hyoudou e ficou alguns minutos diante de uma prateleira de doces. Não sabia se Ellie gostava de chocolate, balas ou biscoitos. Achou melhor não comprar nada antes de perguntar.
+
+No caminho de volta encontrou Koneko sentada no muro baixo da rua lateral, abrindo um pacote de doces.
 
 **Koneko:**
 
-— Leva tempo. Conversar. Talvez brincar de novo.
+— Asia-senpai.
 
-Asia agradeceu o conselho — mantendo o nome e a tarde da nova amiga apenas para si, não por segredo, mas por respeito.
+**Asia:**
+
+— Bom dia, Koneko. Posso perguntar uma coisa?
+
+Koneko ofereceu uma bala antes de responder. Asia aceitou.
+
+**Asia:**
+
+— Quando você conhece alguém e essa pessoa parece gostar de você, como sabe se pode confiar nela?
+
+Koneko guardou o pacote no bolso. A pergunta a lembrava de Jin-Woo, do corredor e da decisão que tomara de não transformar suas impressões numa acusação.
+
+**Koneko:**
+
+— Não dá para saber tudo no primeiro dia.
+
+**Asia:**
+
+— Eu sei. Só que ela me viu usar minha cura. E eu não sei o que ela vai pensar quando lembrar.
+
+**Koneko:**
+
+— Ela agradeceu?
+
+**Asia:**
+
+— Agradeceu. Depois nós brincamos.
+
+**Koneko:**
+
+— Então foi isso que aconteceu. Não precisa imaginar outra conversa no lugar da que vocês tiveram.
+
+Asia baixou os olhos para a sacola de chá. Já tinha imaginado uma dúzia de versões para a tarde no parque. Em nenhuma delas Ellie ria tanto quanto tinha rido de verdade.
+
+**Asia:**
+
+— Você acha que eu devo levar alguma coisa?
+
+Koneko mostrou o pacote de doces.
+
+**Koneko:**
+
+— Leva tempo pra ficar com ela. Pra conversar. Quem sabe brincar de novo.
+
+Asia riu. A sugestão fazia mais sentido do que escolher um presente para alguém que acabara de conhecer. As duas caminharam juntas até a esquina. Na despedida, Koneko perguntou se a menina tinha nome. Asia respondeu que sim, mas não acrescentou endereço, família ou escola.
+
+Pela primeira vez, guardar uma informação não lhe pareceu mentira. Pareceu respeito.
 
 <!-- fim do capítulo 12 -->
 
