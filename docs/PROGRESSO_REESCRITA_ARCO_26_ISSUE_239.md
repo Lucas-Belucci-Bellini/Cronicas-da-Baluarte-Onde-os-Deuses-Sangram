@@ -1,0 +1,85 @@
+# Reescrita do Arco 26 — issue #239
+
+Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/239) e [#237](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/237).
+
+## Estado em 18/12/2026
+
+- Base deste lote: `a9e85e3`, após os PRs #238 e #241.
+- Branch: `codex/issue-239-reescrita`.
+- Fase 1: há versões alteradas dos 30 capítulos. Nove capítulos (22–30) foram lidos integralmente, reescritos e comparados neste trabalho. A certificação de preservação dos capítulos herdados 1–21 continua pendente; portanto a fase NÃO está declarada concluída.
+- Fase 2: 0/30 (31–60).
+- Acumulado 1–60: 9 capítulos reescritos e conferidos neste lote; 21 versões herdadas aguardando auditoria; 30 capítulos ainda não iniciados. Não declarar 60/60 ou mesmo fase 1 concluída sem essa conferência.
+- Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
+
+## Contagens e commits
+
+Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e identificação de falas, compatível com a convenção de `contarPalavras` da biblioteca. Original: commit `dea9908`, anterior à execução da issue #237. A contagem não é uma meta de duração.
+
+| Capítulo e título | Original | Atual | Status | Commit da versão |
+| --- | ---: | ---: | --- | --- |
+| Capítulo 1 — A travessia | 4420 | 4517 | Versão herdada; preservação a auditar | `fc7a714` |
+| Capítulo 2 — A lista | 3240 | 2787 | Versão herdada; preservação a auditar | `fc7a714` |
+| Capítulo 3 — A casa onde não cabe ninguém | 3040 | 2283 | Versão herdada; preservação a auditar | `fc7a714` |
+| Capítulo 4 — O pátio | 3017 | 1954 | Versão herdada; preservação a auditar | `ff2a2c8` |
+| Capítulo 5 — O lado de dentro | 2988 | 2200 | Versão herdada; preservação a auditar | `ff2a2c8` |
+| Capítulo 6 — O Ddraig não tem certeza | 2838 | 1691 | Versão herdada; preservação a auditar | `ff2a2c8` |
+| Capítulo 7 — Volta pra casa, garoto | 2305 | 1639 | Versão herdada; preservação a auditar | `7143cf3` |
+| Capítulo 8 — Papéis perfeitos demais | 3119 | 1847 | Versão herdada; preservação a auditar | `7143cf3` |
+| Capítulo 9 — Chá às cinco | 3146 | 1770 | Versão herdada; preservação a auditar | `7143cf3` |
+| Capítulo 10 — Educação física | 3195 | 1470 | Versão herdada; preservação a auditar | `ea9648f` |
+| Capítulo 11 — O cheiro das sombras | 3042 | 1190 | Versão herdada; preservação a auditar | `ea9648f` |
+| Capítulo 12 — A Asia e a Ellie | 3223 | 1298 | Versão herdada; preservação a auditar | `ea9648f` |
+| Capítulo 13 — O computador do Gasper | 3169 | 1242 | Versão herdada; preservação a auditar | `36caa07` |
+| Capítulo 14 — Um contrato com o Dante | 3177 | 1336 | Versão herdada; preservação a auditar | `36caa07` |
+| Capítulo 15 — Alguém chegou antes | 3095 | 1072 | Versão herdada; preservação a auditar | `36caa07` |
+| Capítulo 16 — O Vali na porta | 3042 | 1360 | Versão herdada; preservação a auditar | `85e5fba` |
+| Capítulo 17 — O quadro na parede | 3038 | 1090 | Versão herdada; preservação a auditar | `85e5fba` |
+| Capítulo 18 — De longe | 3362 | 1355 | Versão herdada; preservação a auditar | `85e5fba` |
+| Capítulo 19 — A casa do Issei cresce | 3289 | 2836 | Versão herdada; preservação a auditar | `bdef4ca` |
+| Capítulo 20 — Férias de verão | 3205 | 2799 | Versão herdada; preservação a auditar | `bdef4ca` |
+| Capítulo 21 — O plano | 3789 | 3400 | Versão herdada; preservação a auditar | `bdef4ca` |
+| Capítulo 22 — Todas as frequências | 3792 | 2796 | Reescrito e comparado com original | `cb22800` |
+| Capítulo 23 — O avião | 3677 | 2586 | Reescrito e comparado com original | `cb22800` |
+| Capítulo 24 — A tripulação | 3649 | 2639 | Reescrito e comparado com original | `cb22800` |
+| Capítulo 25 — Primeiro voo | 3534 | 2389 | Reescrito e comparado com original | `b37e9e9` |
+| Capítulo 26 — Um sinal que não devia estar ali | 3373 | 2129 | Reescrito e comparado com original | `b37e9e9` |
+| Capítulo 27 — O que a Baluarte acha | 3501 | 2375 | Reescrito e comparado com original | `297b9de` |
+| Capítulo 28 — Aqui é Rias Gremory | 3244 | 2068 | Reescrito e comparado com original | `297b9de` |
+| Capítulo 29 — Deixa pousar | 3228 | 1942 | Reescrito e comparado com original | `73aab88` |
+| Capítulo 30 — O atracador | 3479 | 1978 | Reescrito e comparado com original | `73aab88` |
+
+## Comparação editorial dos capítulos 22–30
+
+Cada original foi lido integralmente antes da substituição. Os nove capítulos conservam todas as divisões de cena originais; isso foi verificado automaticamente como apoio, não como substituto da comparação narrativa. A comparação editorial manteve as ações, participantes, informações relevantes e desfechos descritos abaixo.
+
+| Capítulo | Melhorias e acontecimentos preservados | Correções / ressalvas |
+| --- | --- | --- |
+| 22 | Montagem da sala, pesquisa de Sona/Kiba, ajuda de Azazel, radioamador, caderno de Issei, turno com Koneko, telhado, férias e decisão do Slayer. Diálogos com ritmos próprios e transições mais diretas. | Mantida a hipótese sobre Jin-Woo sem convertê-la em prova. Mantido o limite original de menos de um segundo, sem adotar a precisão inventada no arquivo temporário. |
+| 23 | Telefonema, viagem, pista, avião, caixas vazias, sensores, pintura, conversa entre irmãos, volta na van, memória de Price, visita de Ghost e relato ao comando. | Favor do proprietário já havia sido pago; ele ajuda novamente. Observação do brasão na ponte situada no dia seguinte à pintura. |
+| 24 | Escolha do piloto, todos os postos, semana de treino, conversa de Kiba/Azazel, primeiro voo, enjoo, atendimento, correção de segurança, frase de Rias e reações na Infinity. | Tripulação corrigida para nove além de Azazel (dez pessoas). Não basta ao copiloto desconhecer pilotagem: sua aprendizagem permanece explícita. |
+| 25 | Café da manhã, nomes de rádio, Sona em terra, quatro voltas, descrição da nave, cheiro reconhecido, observadores na ponte, pouso, janela e caderno dos bolinhos. | Dez bolinhos mantidos, removida a afirmação de que sobrava um para tripulação de dez. “Acordou sem dormir” convertido em levantar-se após noite em claro. |
+| 26 | Segundo voo, janela, descoberta, correlação de Sona, recusa de copiar, cofre, visita noturna, Igris/Beru, curiosidade e manutenção do canal. | 18:02:58 até 18:03 são dois segundos, não cinco. Separadas hipótese dos investigadores e confirmação de Shockwave. |
+| 27 | Reunião com todas as posições, Deadpool, reflexão de Kezess, conversa Price/Ghost, férias, sorvete para Vergil, futebol, balanços, pressão do Submundo, pedido a Issei e véspera. | Pedido após segundo voo e reunião após descoberta explicitados. Retirado placar fechado incompatível com posições não declaradas; mantida ausência de consenso. Arthur não nega toda observação anterior do grupo local. |
+| 28 | Terceiro voo, todos os chamados, operador militar, Sona, radioamador, Saber lembrada por Xenovia, Sirzechs, retorno, conversa com Azazel, ouvintes e deliberação do Slayer. | Resolvida contradição “ao mesmo tempo/uma depois da outra” sem inventar detalhes de engenharia. Noite da visita de Ghost descrita como escura, sem negar o luar do capítulo 23. |
+| 29 | Conversas no refeitório, chá de Price, autorização, todas as reações, preparação/teste do hangar, recepção, quarto voo, resposta noturna e a vigília individual de todos. | Eliminada previsão de decolagem às seis feita às sete; preservada preparação às oito e estimativa de 35 minutos. A fala sobre aguardar não presume que o avião já esteja no ar. |
+| 30 | Decolagem, todos os postos, nova posição da nave, revelação do casco, breve avistamento civil, abertura do hangar, captura, humor, recepção, reconhecimentos e apresentação. | “Ninguém armado” corrigido para nenhuma arma apontada: Price tem arma na coxa e Dante tem espada. Mão de Rias estendida no fim, preparando o início já existente do capítulo 31. |
+
+## Pendências de continuidade
+
+- Capítulo 31 chama a voz do Slayer de “a mesma voz do rádio”, embora os capítulos 29–30 atribuam a transmissão operacional ao controle da nave e a preparação a Shockwave. Conferir o restante do contexto ao iniciar a fase 2; não alterar silenciosamente a identidade do transmissor.
+- A fase 1 anterior apresenta reduções e fusões de seções nos capítulos 2–18. Isso não prova perda de conteúdo, mas exige comparação integral com `dea9908` antes de certificar preservação. O PR #241 revisou 19–21; esses textos também precisam de auditoria, sem substituir o trabalho recente do autor por versões antigas.
+- O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
+
+## Validação
+
+- Numeração 1–150 íntegra e ordenada.
+- Capítulos 1–21 e 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
+- `git diff --check` passou nos commits narrativos.
+- `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
+- `npm run build --prefix site`: passou, incluindo preparação, TypeScript e Vite; quatro coleções com integridade confirmada. Catálogo e estimativas regenerados em `site/public/dados` (saída de build ignorada pelo Git).
+- Original consolidado das Crônicas reconstruído a partir das partes. Atualização de manifesto acompanha os bytes canônicos LF.
+
+## Retomada exata
+
+Começar pela auditoria integral do capítulo 1 contra `dea9908`, avançar por 1–21 e registrar acontecimentos preservados ou restaurados em cada um. Os capítulos 22–30 já estão incorporados, comparados e commitados; não reaplicar seus rascunhos. Depois de verificar a fase 1, ler integralmente o capítulo 31 (somente seu início foi consultado) e prosseguir em lotes até 60. As fases 3–5 exigem leitura completa das respectivas instruções nos comentários da issue #239 antes da execução.
