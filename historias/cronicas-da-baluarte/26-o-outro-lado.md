@@ -1228,13 +1228,13 @@ A casa dos Hyoudou ficava a vinte minutos a pé da escola pelo trajeto habitual.
 
 — Eu sei onde fica a sua casa, Issei. Eu moro lá.
 
-O Issei coçou a nuca e acompanhou o passo. Depois de meses dividindo o mesmo teto, já sabia que quando Rias cortava o assunto desse jeito era porque tomara uma decisão que não pretendia explicar no meio da calçada. Ao lado dele, Asia segurava as alças da mochila com as duas mãos, olhando cada fachada nova com a curiosidade de quem ainda achava qualquer rua comum um passeio bonito.
+Issei coçou a nuca e acompanhou o passo. Depois de meses dividindo o mesmo teto, já sabia que quando Rias cortava o assunto desse jeito era porque tomara uma decisão que não pretendia explicar no meio da calçada. Ao lado dele, Asia segurava as alças da mochila com as duas mãos, olhando cada fachada nova com a curiosidade de quem ainda achava qualquer rua comum um passeio bonito.
 
 Atravessaram uma avenida, dobraram duas esquinas e entraram numa travessa estreita de casas geminadas quase idênticas — um poste de luz na ponta, uma bicicleta apoiada contra o muro baixo.
 
 Rias desacelerou.
 
-Do lado esquerdo, uma casa de dois andares exibia paredes claras, telhado escuro, portão baixo e um quadrado de grama aparada. Havia uma cortina branca no vidro de cima e, encostada à lateral, uma garagem que não constava em nenhum mapa antigo do bairro.
+Do lado esquerdo, uma casa de dois andares exibia paredes claras, telhado escuro, portão baixo e um quadrado de grama aparada. Havia uma cortina branca no vidro de cima e, encostada à lateral, uma garagem que Issei juraria que ontem não estava ali. O que era curioso, já que nunca tinha passado naquela rua.
 
 Quando se aproximavam da calçada, a porta da frente se abriu.
 
@@ -1354,7 +1354,7 @@ Issei não teve resposta pronta. Rias soltou o ar, descruzou os braços e afundo
 
 — Hum.
 
-Ela não parecia nem um pouco convencida, mas o cansaço nos ombros denunciava o acúmulo das últimas semanas — a cúpula das facções, Azazel assumindo cargo de professor na escola, a partida de Vali. Issei comeu o último biscoito, desejou boa noite e subiu para dormir, supondo que uma boa noite de sono resolveria o resto.
+Ela não parecia nem um pouco convencida, mas o cansaço nos ombros denunciava o peso daquele fim de ano — a cúpula das facções, Azazel assumindo cargo de professor na escola, a partida de Vali. Issei comeu o último biscoito, desejou boa noite e subiu para dormir, supondo que uma boa noite de sono resolveria o resto.
 
 Rias continuou sentada na sala vazia até a mãe de Issei chamá-la para o jantar.
 
@@ -1406,13 +1406,13 @@ Não era sujeira de lente nem nuvem esticada pelo vento. Era uma mancha extensa 
 
 **Rias:**
 
-— Que a câmera velha dele deve ter quebrado de vez e que talvez esteja na hora de desistir.
+— Que vai levar a câmera pro conserto. E olha o que ele escreveu aqui no fim. Depois de onze anos, justamente agora que conseguiu fotografar alguma coisa, ele acha que está velho demais pra isso. Que talvez seja hora de parar.
 
 Issei encarou as bordas retas no meio das estrelas.
 
 **Issei:**
 
-— Bom... câmera velha quebra mesmo, né?
+— Bom... pode ser defeito da câmera mesmo, né?
 
 Rias não respondeu.
 
@@ -1422,7 +1422,7 @@ Piscou.
 
 E o céu sobre Kuoh — alto, muito acima dos telhados — falhou.
 
-Foi exatamente como no portão da escola. Por menos de um instante, o azul perfeito dobrou-se em torno de uma silhueta colosal, reta, maciça, do tamanho de um bairro ou de uma cidade inteira suspensa sobre as casas. Então o ar se fechou de novo, devolvendo apenas nuvens e céu limpo.
+Foi exatamente como no portão da escola. Por menos de um instante, o azul perfeito dobrou-se em torno de uma silhueta colossal, reta, maciça, do tamanho de um bairro ou de uma cidade inteira suspensa sobre as casas. Então o ar se fechou de novo, devolvendo apenas nuvens e céu limpo.
 
 Rias segurou o tecido da cortina com força.
 
@@ -1456,7 +1456,7 @@ Issei encostou ao lado dela, apertando os olhos contra a claridade da manhã. C�
 
 — Continua olhando. Sem desviar.
 
-Ele obedeceu. Piscou três vezes seguidas. Continuava vazio. Começava a achar que Akeno teria razão se dissesse que Rias precisava descansar — até que algo dentro do seu braço esquerdo se mexeu.
+Ele obedeceu. Piscou três vezes seguidas. Continuava vazio. De esguelha, viu os dedos de Rias ainda crispados na cortina. Já estava mais preocupado com ela do que com o céu quando alguma coisa se mexeu dentro do braço esquerdo dele.
 
 Não doeu. Era um peso conhecido, um calor denso subindo pela pele, como se uma criatura imensa adormecida ali dentro tivesse acabado de abrir um olho.
 
@@ -1476,7 +1476,7 @@ E Ddraig enxergou. Issei não via nada, mas o dragão via.
 
 **Ddraig:**
 
-*Interessante.*
+*Bom.*
 
 Outro silêncio breve antes de a voz grave ressoar de novo dentro da mente dele.
 
@@ -1490,15 +1490,135 @@ Os dez dias seguintes correram em aparente normalidade. Ao menos foi o que toda 
 
 Os sessenta e oito transferidos misturaram-se às turmas e viraram parte da paisagem escolar. As garotas do segundo ano descobriram em menos de uma semana que havia um rapaz de cabelos brancos e casaco azul chamado Vergil que nunca dirigia a palavra a ninguém — e decidiram que isso era o evento mais fascinante do trimestre. No primeiro ano, os meninos admiravam um tal de Leo, capaz de levantar sozinho uma mesa inteira do refeitório quando precisava trocar de lugar. O clube de kendô ganhou quatro inscritos numa única tarde. O clube de jardinagem recebeu uma aluna silenciosa de fios prateados, Misha, que cuidava dos canteiros como se conversasse com cada flor.
 
-No terceiro ano, um estudante de cabelos claros chamado Kezess ganhou fama por atravessar aulas inteiras de história em silêncio absoluto — e, na única vez em que abriu a boca, corrigir o professor sobre uma dinastia obscura que sequer constava no livro didático. O primo dele, Windsom, pediu permissão à professora de biologia para levar uma planta de casa e apareceu no dia seguinte com um vaso prateado que não deixava ninguém tocar.
+No terceiro ano, um estudante de cabelos claros chamado Kezess ganhou fama por atravessar aulas inteiras de história em silêncio absoluto — e, na única vez em que abriu a boca, corrigir o professor sobre uma dinastia da qual o próprio professor nunca ouvira falar. O primo dele, Windsom, pediu permissão à professora de biologia para levar uma planta de casa e apareceu no dia seguinte com um vaso que não deixava ninguém tocar.
 
 Na sala dos professores, o titular de matemática comentava espantado sobre um tal de Tatsuya, que terminava os cálculos antes de o enunciado acabar no quadro, enquanto o professor de educação física admitia não saber se dava bronca num certo John por recusar-se a tirar o chapéu de pescador ou se pedia que lhe ensinasse a fazer flexões com um braço só sem derrubá-lo.
 
-Entre a papelada do clube, das tarefas comuns e das conversas rápidas à mesa de jantar dos Hyoudou, Rias ainda tentou convencer a si mesma de que talvez fossem apenas jovens estrangeiros tentando lidar com a saudade de casa em silêncio. Mas a explicação durava pouco sempre que a memória voltava para o tamanho daquela casa na travessa estreita.
+### O que fica de fora
 
-Ninguém mais na escola parecia notar nada fora do lugar.
+Naquela semana, a mãe de Issei encontrou Rias na cozinha com as mãos em volta de uma xícara fria.
 
-Ninguém, exceto Rias. E logo ela não estaria mais sozinha nisso.
+**Mãe de Issei:**
+
+— Não gostou do chá?
+
+**Rias:**
+
+— Gostei, sim. Desculpe.
+
+**Mãe de Issei:**
+
+— Ora, não precisa pedir desculpa por causa de chá.
+
+Abriu a geladeira, espiou o que havia nas prateleiras e, ainda de costas, perguntou o que Rias gostaria de comer no jantar. Quando se virou, continuava à espera de uma resposta. Rias já tinha tomado decisões bem mais difíceis em menos tempo.
+
+**Rias:**
+
+— O que a senhora quiser fazer.
+
+**Mãe de Issei:**
+
+— Então amanhã você escolhe.
+
+Logo os pratos começaram a sair do armário. Rias acompanhou a conta em silêncio. A mãe de Issei sabia de cabeça quantos lugares pôr à mesa, inclusive o dela.
+
+Aos poucos, Rias ia conhecendo a história daquela casa. Já sabia por que certas coisas continuavam guardadas mesmo depois de perderem a serventia, sabia quais compras iam render discussão e conhecia de cor as fotografias que todo mundo esquecia de tirar da estante. Dava para descobrir um pouco de cada um dos Hyoudou só de andar pela sala.
+
+Da outra casa, só conseguia dizer quantas pessoas não cabiam lá dentro.
+
+**Rias:**
+
+— A senhora já teve vizinhos que vieram de muito longe?
+
+**Mãe de Issei:**
+
+— Já. Por quê?
+
+**Rias:**
+
+— Estava pensando nos alunos novos.
+
+**Mãe de Issei:**
+
+— Ah, os do intercâmbio. O Issei me contou. Devem estar com saudade de casa.
+
+Rias baixou os olhos para o chá. Tinha passado dias tentando descobrir de onde eles vinham e o que queriam em Kuoh. Em nenhuma das hipóteses que levantara lhe ocorrera que alguém pudesse estar sentindo falta da própria mesa de jantar.
+
+**Rias:**
+
+— E se eles não quiserem falar de onde vieram?
+
+**Mãe de Issei:**
+
+— Então não querem, ué. Tem coisa que demora até a gente conseguir contar.
+
+Mais tarde, na escola, Rias ainda pensava na facilidade com que a mãe de Issei aceitara aquela possibilidade. Encontrou Akeno às voltas com um pedido de um professor, duas atividades atrasadas e a lista de materiais do clube que precisavam de reposição.
+
+**Akeno:**
+
+— Você anda longe, Rias.
+
+Rias puxou uma cadeira.
+
+**Rias:**
+
+— Estou tentando entender uma coisa.
+
+**Akeno:**
+
+— Pode dividir comigo?
+
+**Rias:**
+
+— Ainda não sei como explicar.
+
+Akeno pousou a caneta.
+
+**Akeno:**
+
+— A explicação pode esperar. Me conta como você está se sentindo.
+
+Rias alisou a folha que tinha à frente. Como presidente, sempre achara que devia chegar a uma conversa dessas com uma resposta pronta. Era bem mais fácil apresentar uma conclusão do que olhar nos olhos de Akeno e admitir que não fazia ideia do que fazer.
+
+**Rias:**
+
+— Detesto não entender o que está acontecendo na minha própria escola.
+
+**Akeno:**
+
+— Isso eu já sabia.
+
+**Rias:**
+
+— E detesto pensar que talvez eu esteja sendo injusta com alguém.
+
+Akeno levou um momento para responder.
+
+**Akeno:**
+
+— Uma coisa não exclui a outra. Você pode ter motivo pra se preocupar e ainda assim estar enganada sobre eles.
+
+Rias assentiu, a contragosto. Puxou para si o pedido do professor e começou a redigir a resposta enquanto Akeno separava as atividades por data. Quando terminaram, percebeu que, por alguns minutos, sua maior preocupação tinha sido encontrar as palavras certas para uma carta do clube. O mistério podia esperar um pouco.
+
+Já de saída, Akeno se virou.
+
+**Akeno:**
+
+— Amanhã você vem tomar chá?
+
+**Rias:**
+
+— Venho.
+
+**Akeno:**
+
+— Então está combinado.
+
+Rias guardou os papéis. Ainda não tinha contado tudo à amiga. Quando contasse, ao menos se pouparia o trabalho de fingir certeza.
+
+Na manhã seguinte, entre os documentos do clube, encontrou uma atividade escolar esquecida. Leu duas vezes a pergunta sobre o significado de comunidade. Dias antes teria respondido sem hesitar. Agora lhe vinham à cabeça a professora, os vizinhos, a família que a acolhera e aqueles estudantes que mal conhecia. Quanto da história uns dos outros precisavam saber para dividir uma rua, uma sala de aula?
+
+Guardou a folha para devolver ao dono. A pergunta a acompanhou pelo resto da manhã.
 
 ### A luz
 
@@ -1506,13 +1626,13 @@ No décimo dia, perto das seis da tarde, Rias sentou-se no sofá de couro do clu
 
 Olhava pela janela dos fundos.
 
-Lá embaixo, o pátio dava para um banco comprido sob a copa de uma árvore. Quase todos os alunos já tinham ido embora, mas cinco ou seis transferidos conversavam ali embaixo. Ela já reconhecia alguns: Arthur, o ruivo; Tessia, a moça de cabelo claro; um rapaz corpulento chamado Darvus que ria alto; e um garoto mais novo, de fios escuros, um passo afastado do banco.
+Lá embaixo, o pátio dava para um banco comprido sob a copa de uma árvore. Quase todos os alunos já tinham ido embora, mas seis ou sete transferidos conversavam ali embaixo. Ela já reconhecia alguns: Arthur, o ruivo; Tessia, a moça de cabelo claro; um rapaz corpulento chamado Darvus que ria alto; e um garoto mais novo, de fios escuros, um passo afastado do banco.
 
 O sol já baixara além dos telhados, mergulhando a sombra da árvore no cinza do crepúsculo.
 
 E os antebraços deles brilhavam.
 
-Era uma luz fraca, azulada, na face esquerda de cada braço, oscilando conforme gesticulavam. Quando o grandalhão bateu duas vezes no próprio antebraço, o brilho piscou e mudou de desenho antes de estabilizar.
+Era uma luz fraca, azulada, no antebraço esquerdo de cada um, como a tela de um celular vista de longe, oscilando conforme gesticulavam. Quando o grandalhão bateu duas vezes no próprio antebraço, o brilho piscou.
 
 A porta do clube rangeu. Akeno entrou trazendo a bandeja de chá de sempre.
 
@@ -1538,7 +1658,7 @@ Akeno pousou a bandeja na mesa de centro e parou atrás do sofá, acompanhando o
 
 — Dos transferidos, ali embaixo da árvore. Está vendo? No antebraço esquerdo de todos eles.
 
-Akeno semicerrrou os olhos contra o vidro escurecido pela tarde.
+Akeno semicerrou os olhos contra o vidro escurecido pela tarde.
 
 **Akeno:**
 
@@ -1554,7 +1674,7 @@ Akeno semicerrrou os olhos contra o vidro escurecido pela tarde.
 
 **Rias:**
 
-— Eles não usam isso dentro da sala. Perguntei hoje para a Kiryuu, que divide turma com três deles; ela jurou que nunca viu relógio nenhum.
+— Eles não usam isso dentro da sala. Perguntei hoje para a Kiryuu, que divide turma com três deles. Ela jurou que nunca viu relógio nenhum.
 
 Akeno calou-se.
 
@@ -1562,17 +1682,23 @@ Rias abaixou os papéis no colo e baixou a voz, como quem confessa algo de que d
 
 **Rias:**
 
-— Cinco noites atrás eu precisei voltar tarde ao prédio porque tinha esquecido um caderno. Já passava das onze. Quando cortei caminho pela rua de trás do mercadinho, vi um grupo deles saindo perto daquele bar pequeno da esquina.
+— Cinco noites atrás eu precisei voltar tarde ao prédio porque tinha esquecido um livro. Eram umas onze. Quando cortei caminho pela rua de trás do mercadinho, vi um grupo deles saindo pra beber naquele barzinho da esquina.
 
 **Akeno:**
 
-— Alunos do colégio saindo de um bar às onze da noite?
+— Alunos do colégio, bebendo?
 
 **Rias:**
 
 — Foi o que eu pensei na hora. Cheguei a dar um passo para ir lá dar uma bronca como presidente do clube. Mas parei na calçada oposta, olhei bem... e pisquei.
 
 Ela respirou fundo.
+
+**Akeno:**
+
+— E então?
+
+Rias tornou a olhar para as luzes sob a árvore.
 
 **Rias:**
 
@@ -1582,7 +1708,7 @@ Lá fora, o grupo sob a árvore se levantou e seguiu em direção ao portão dos
 
 **Rias:**
 
-— Então pisquei de novo, e havia apenas adolescentes de uniforme escolar, um deles comprando chiclete na máquina da calçada.
+— Então pisquei de novo, e havia alunos de uniforme e mochila, um deles comprando chiclete na máquina da calçada.
 
 Akeno continuou imóvel atrás do sofá, encarando o pátio agora vazio.
 
@@ -1656,13 +1782,227 @@ Ela entrou, sentou-se no chão ao lado dele e recolheu o caderno com cuidado, co
 
 Issei não sabia o que dizer para consertar uma conta impossível. Então fez a única coisa que sabia na hora: ficou calado ali ao lado dela, dividindo o peso antes de descerem para a mesa.
 
-No dia seguinte, antes da aula de literatura, Kiba o alcançou no corredor carregando uma pilha de livros para devolver à biblioteca e pegou metade do peso quando Issei ofereceu ajuda. Caminharam em silêncio por alguns passos até Issei perguntar se parecia distraído demais ultimamente. Kiba ajeitou os livros no braço e respondeu sem rodeios que Issei sempre percebia quando alguém perto dele estava sobrecarregado — só ainda não sabia muito bem o que fazer depois de perceber.
+### Depois do jantar
 
-— Se precisar de um par de olhos a mais no clube, você avisa — disse Kiba antes de entrar na biblioteca. — É para isso que a gente está lá.
+À mesa, a mãe de Issei quis saber como tinha sido o dia na escola. O pai ainda resmungava por causa de uma notícia que ouvira no rádio. Asia ofereceu mais arroz.
+
+Quando Issei se decidiu a responder, a tigela de arroz já tinha dado a volta na mesa.
+
+**Asia:**
+
+— Aconteceu alguma coisa?
+
+**Issei:**
+
+— Estou pensando.
+
+**Asia:**
+
+— Em quê?
+
+Ele olhou para Rias. Ela estava ocupada servindo a própria comida. Não parecia querer conversar sobre o caderno diante de todos, e ele não queria decidir por ela.
+
+**Issei:**
+
+— Na escola.
+
+A mãe dele abriu um sorriso.
+
+**Mãe de Issei:**
+
+— Finalmente.
+
+O pai concordou com tanta solenidade que a Asia acabou rindo. Issei protestou, mas também riu. Por alguns instantes, o assunto desapareceu.
+
+Depois do jantar, ele ajudou a recolher os pratos. Asia ficou ao lado dele, secando os copos.
+
+**Asia:**
+
+— Você pode me contar se estiver preocupado.
+
+**Issei:**
+
+— Eu sei.
+
+Ele colocou um prato no escorredor.
+
+**Issei:**
+
+— Sabe quando você vê que alguém precisa de ajuda, mas não faz ideia do que fazer?
+
+Asia pensou antes de responder.
+
+**Asia:**
+
+— Muitas vezes.
+
+**Issei:**
+
+— E o que você faz?
+
+**Asia:**
+
+— Pergunto. Às vezes a pessoa só quer companhia. Às vezes quer ficar sozinha. Não dá para saber sempre.
+
+Issei passou o dedo pela espuma na borda da pia. Desde que descera para jantar, tentava descobrir por onde os vinte e oito que faltavam poderiam ter entrado na casa. E nem sequer tinha perguntado a Rias se ela queria que ele fizesse as contas também.
+
+Quando voltou para a sala, Rias estava lendo. Ele sentou na outra ponta do sofá.
+
+**Issei:**
+
+— Buchou.
+
+**Rias:**
+
+— Sim?
+
+**Issei:**
+
+— Desculpa por ter lido mais do que devia.
+
+Ela fechou o livro.
+
+**Rias:**
+
+— Eu também devia ter conversado com você antes.
+
+**Issei:**
+
+— Não precisa me contar tudo. Só queria que soubesse que pode contar comigo.
+
+Rias demorou a responder.
+
+**Rias:**
+
+— Obrigada, Issei.
+
+Ele assentiu. Não tentou transformar a conversa em outra coisa. Ficou ali até ela voltar ao livro, ouvindo o som da televisão e dos pratos na cozinha.
+
+### Uma manhã comum
+
+Na manhã seguinte, Issei encontrou Kiba perto da sala de aula. O colega carregava alguns livros que uma professora tinha pedido para devolver à biblioteca.
+
+**Issei:**
+
+— Quer ajuda?
+
+Kiba prontamente lhe passou metade da pilha.
+
+**Kiba:**
+
+— Obrigado.
+
+Caminharam juntos. No corredor, dois estudantes discutiam sobre uma prova, uma menina procurava uma amiga e um professor tentava convencer a turma a entregar uma atividade no prazo.
+
+**Issei:**
+
+— Kiba, você acha que eu presto atenção nas coisas?
+
+**Kiba:**
+
+— Depende das coisas.
+
+**Issei:**
+
+— Estou falando sério.
+
+Kiba ajustou os livros nos braços.
+
+**Kiba:**
+
+— Acho que você percebe quando alguém está triste. Nem sempre sabe o que fazer depois, mas percebe.
+
+Issei não esperava aquela resposta.
+
+**Issei:**
+
+— E quando eu não percebo?
+
+**Kiba:**
+
+— Alguém pode avisar. É para isso que existem amigos.
+
+Na biblioteca, a funcionária agradeceu pelos livros e pediu que os dois esperassem enquanto conferia os títulos. Issei olhou para as estantes. Havia livros que nunca tinha aberto e assuntos que nunca tinha tentado entender.
+
+**Issei:**
+
+— Às vezes eu acho que todo mundo sabe alguma coisa que eu não sei.
+
+**Kiba:**
+
+— Provavelmente sabe. E você também sabe coisas que nós não sabemos.
+
+**Issei:**
+
+— Tipo o quê?
+
+**Kiba:**
+
+— Como fazer a Asia rir quando ela está nervosa.
+
+Issei ficou sem resposta. Kiba não acrescentou nada. A funcionária devolveu a ficha assinada, e os dois saíram.
+
+Quando voltou à sala, Issei ainda pensava em Asia rindo à mesa na noite anterior. Aquilo ele sabia fazer. Talvez pudesse ajudar Rias sem ter de virar outra pessoa.
+
+### A mesa do clube
+
+Naquela tarde, Issei encontrou uma cadeira perto da mesa do clube servindo de apoio para uma pilha de livros. Guardou os volumes na estante e trouxe a cadeira para a roda.
+
+**Kiba:**
+
+— A gente está esperando mais alguém?
+
+**Issei:**
+
+— Não sei. Achei melhor deixar espaço.
+
+A resposta pareceu estranha até para Issei. Nos últimos dias, tinha ouvido falar tanto dos alunos novos que começara a imaginar como seria conversar com um deles sem ter nenhuma pergunta preparada.
+
+Koneko olhou para a cadeira.
+
+**Koneko:**
+
+— Você vai convidar alguém?
+
+**Issei:**
+
+— Não agora. Talvez um dia.
+
+Ela voltou ao livro que estava lendo.
+
+Issei sentou e abriu o próprio caderno. Havia exercícios incompletos, uma anotação sobre a próxima prova e um desenho que fizera durante uma aula particularmente longa. Virou a página e escreveu em cima, bem no meio da linha, *O que eu sei?*
+
+Ficou olhando para ela.
+
+Chegou a encostar a ponta do lápis no papel. Quase tudo o que lhe vinha à cabeça era uma tentativa de explicar as contas de Rias. Mais abaixo, escreveu *O que eu estou supondo?*
+
+As duas perguntas pareciam semelhantes. Não eram.
+
+Kiba viu a página quando passou para pegar um livro.
+
+**Kiba:**
+
+— Isso é para alguma matéria?
+
+**Issei:**
+
+— Mais ou menos.
+
+**Kiba:**
+
+— Parece um bom começo.
+
+Issei fechou o caderno. Pela primeira vez, não ficou com vergonha de deixar duas perguntas sem resposta.
+
+Quando Rias chegou, ele ofereceu a cadeira que havia separado. Ela agradeceu e colocou a bolsa no chão.
+
+A reunião podia começar.
+
+Issei ainda não sabia se algum dos estudantes novos aceitaria um convite para conhecer o clube. Mas a ideia de uma conversa comum, sem que ninguém precisasse provar coisa alguma, parecia cada vez menos estranha. Ele decidiu guardar aquela possibilidade para quando todos estivessem mais tranquilos.
 
 ### Maluca
 
-Naquela tarde, depois do último sinal, Rias despejou tudo para Akeno na sala do clube.
+No dia seguinte, depois da aula, Rias despejou tudo para Akeno na sala do clube.
 
 Contou do portão, da foto noturna, do céu dobrando por uma fração de segundo. Contou do caderno vermelho, das setenta e quatro voltas, da vigília solitária na esquina, das luzes azuis sob a árvore e da rua atrás do mercadinho. Falou tudo de um fôlego só, andando de um lado para o outro diante da lareira apagada com a xícara esfriando entre os dedos.
 
@@ -1702,7 +2042,7 @@ Rias congelou no meio do tapete.
 
 **Akeno:**
 
-— Eu sei que você viu alguma coisa. Só que está vendo no escuro, de madrugada, cansada e sem comer direito.
+— Eu sei que você viu alguma coisa. Mas repara em que horas isso acontece. À noite, de madrugada, com o sol baixo... E você caindo de sono.
 
 Levantou-se e tirou a xícara fria da mão da amiga.
 
@@ -1724,15 +2064,61 @@ Koneko interrompeu o doce por um instante e observou os dois sem mover um múscu
 
 Rias aproximou-se e deitou a cabeça na almofada sobre o colo de Issei. Em menos de dois minutos estava dormindo pesado.
 
-### O segundo
+### Antes de voltar à janela
 
-A sala mergulhou num silêncio manso. Akeno recolheu as xícaras frias para a bandeja, observando Rias respirar devagar.
+Enquanto Rias descansava, Kiba recolheu as xícaras. Koneko afastou o prato de doces para abrir espaço na mesa.
+
+**Kiba:**
+
+— Ela está cansada.
+
+**Akeno:**
+
+— Muito.
+
+Koneko olhou para o sofá.
 
 **Koneko:**
 
-— Ela está exausta. Mas isso não significa que esteja errada.
+— Isso não significa que esteja errada.
 
-Akeno parou com a xícara a meio caminho da bandeja, olhou para a pequena torre de cabelo branco e assentiu uma vez, sem discutir. Sem fazer barulho no assoalho, caminhou até a janela dos fundos — a mesma de onde Rias vira os antebraços acesos na véspera.
+Akeno parou com uma xícara na mão.
+
+**Akeno:**
+
+— Eu sei.
+
+**Koneko:**
+
+— Então diga isso quando ela acordar.
+
+Não havia acusação na voz de Koneko. Era uma observação simples, e talvez por isso Akeno tenha demorado a responder.
+
+Ela conhecia Rias havia tempo suficiente para saber que a amiga podia carregar preocupações demais. Também sabia que tentar protegê-la de todas as preocupações não era a mesma coisa que respeitar suas decisões.
+
+**Akeno:**
+
+— Eu vou dizer.
+
+Kiba colocou as xícaras na bandeja.
+
+**Kiba:**
+
+— Podemos conversar juntos depois. Não precisamos resolver tudo hoje.
+
+Akeno concordou. O clube tinha enfrentado situações que nenhuma escola comum saberia explicar. Mesmo assim, ali estavam três pessoas tentando decidir como cuidar de uma amiga sem diminuir a importância do que ela dizia.
+
+Akeno percebeu que tinha falado sobre o cansaço de Rias porque era uma explicação familiar. Era mais fácil aceitar uma causa conhecida do que admitir que talvez houvesse algo que ela própria não compreendia.
+
+Não queria cometer esse erro outra vez.
+
+Koneko voltou ao doce. Kiba abriu um livro. Por um momento, ninguém falou.
+
+Do lado de fora, o vento moveu as folhas da árvore do pátio.
+
+### O segundo
+
+Akeno ficou um tempo observando Rias dormir. Depois, pisando de leve para não fazer ranger o assoalho, foi até a janela dos fundos, a mesma de onde Rias vira as luzes nos braços dos transferidos.
 
 Não sabia bem o que buscava ao encostar no vidro. Talvez quisesse confirmar que o cansaço pregara uma peça na amiga; talvez temesse o contrário.
 
@@ -1748,13 +2134,13 @@ E piscou.
 
 O pátio inteiro mudou diante dela.
 
-Não foi um lampejo rápido de quatro centésimos como no portão. Durou um segundo inteiro — um segundo interminável em que algo lá no alto pareceu tropeçar ao tentar ler sua natureza dupla e deixou a cobertura óptica cair para ela.
+Rias falara de uma fração de segundo. Para Akeno, durou um segundo inteiro. Talvez fosse o esforço que fazia para enxergar, talvez a quantidade de gente reunida no pátio. Ou talvez, lá em cima, alguma coisa estivesse tentando se ajustar a ela pela primeira vez.
 
-Todas as camuflagens dos sessenta e oito oscilaram juntas.
+As camuflagens de todos os transferidos no pátio oscilaram juntas.
 
 E Akeno contou.
 
-Uma espada larga descansava nas costas do rapaz de casaco vermelho; outra pendia na cintura do irmão de casaco azul. Uma lâmina descomunal, larga feito uma porta de madeira, apoiava-se nas costas de um gigante em armadura escura que caminhava sozinho. Uma espada brilhava na mão da loira blindada; outra junto a uma jovem ruiva de rabo de cavalo; duas lâminas — uma negra, outra branca — nas mãos de um rapaz de cabelos ruivo-escuros; uma lâmina curva de madeira presa à cintura de outro jovem de cabelo branco. E mais. E mais.
+Uma espada larga descansava nas costas do rapaz de casaco vermelho; outra pendia na cintura do rapaz de casaco azul. Uma lâmina descomunal, larga feito uma porta de madeira, apoiava-se nas costas de um gigante em armadura escura que caminhava sozinho. Uma espada brilhava na mão da loira de armadura; outra na mão de uma jovem ruiva de rabo de cavalo; duas lâminas — uma negra, outra branca — nas mãos de um rapaz de cabelos ruivo-escuros; uma lâmina curva de madeira presa à cintura de outro jovem de cabelo branco. E mais. E mais.
 
 Depois vieram as armas de fogo. Fuzis curtos e longos, pistolas em coldres de coxa, rifles com luneta, um cano grosso e pesado cujo nome ela nem conhecia, uma escopeta. Um homem usando máscara de caveira levava um fuzil cruzado no peito e duas pistolas nos quadris; o homem mais velho de bigode e chapéu carregava seu rifle com naturalidade de décadas; e, mais assustador que todos os fuzis juntos, um homem alto de óculos escuros e olhos vermelhos reluzentes carregava apenas uma pistola na mão, caminhando como quem não precisava de reforço nenhum.
 
