@@ -1199,3 +1199,264 @@ No fim do turno, o Slayer recebeu o relatório de Ruan e uma nota de Milo. A not
 — Quero que quem planejar a próxima carga saiba para que serve manter essa nave estável.
 
 Chief anexou a nota com a autorização de Milo. Também registrou o nome de Iara, Bento e Ruan ao lado das decisões que cada um tomara, para que o próximo turno soubesse a quem perguntar se uma leitura mudasse. No mapa de Tóquio, as ruas continuavam linhas pequenas. Na biblioteca, alguém voltaria de manhã para procurar o desenho. A equipe técnica manteria a Infinity invisível sem transformar aquela cidade em objeto de observação permanente. Era trabalho de todos os turnos, inclusive dos que nunca apareceriam numa fotografia de missão.
+
+
+## Capítulo 7 — O preço de uma aparência
+
+### O que permanece
+
+Mori chegou ao imóvel três com uma pasta de documentos e uma reclamação sobre o tempo. A previsão anunciara sol. A água que escorria de seu guarda-chuva dizia outra coisa.
+
+Leila afastou uma cadeira para que ele pudesse apoiar a pasta. Sobre a mesa havia uma caneca, uma lista de serviços pendentes e uma cópia do desenho que Milo enviara da Infinity.
+
+**Mori:**
+
+— É um navio?
+
+**Leila:**
+
+— Foi o que me disseram.
+
+**Mori:**
+
+— Tem portas demais.
+
+O trabalho daquela manhã era conferir as condições do imóvel antes de receber mais funcionários. Mori não pretendia aprovar nada que ainda precisasse de reparos. Leila tampouco. Os dois descobriram que discordar de uma entrega apressada podia ser uma forma bastante eficiente de concordar.
+
+Na Infinity, Nascimento tinha outra espécie de entrega para avaliar. Os equipamentos de aparência óptica estavam disponíveis, mas ainda havia dúvidas sobre seu emprego. Mara e Wade aguardavam numa sala onde as cadeiras pareciam pequenas demais para metade dos convidados.
+
+**Wade:**
+
+— Finalmente uma missão em que a maior ameaça é o mobiliário.
+
+**Mara:**
+
+— Sente direito.
+
+**Wade:**
+
+— A ameaça acaba de ganhar reforços.
+
+Shockwave entrou acompanhado de Price. Nascimento pediu que cada participante explicasse o que esperava da tecnologia. Mara queria que os integrantes das equipes pudessem conviver com moradores sem causar sustos desnecessários. Wade queria visitar um café. Shockwave insistiu que uma alteração visual não transformava o indivíduo.
+
+**Nascimento:**
+
+— Então ninguém está recebendo autorização para ser outra pessoa.
+
+O Slayer chegou enquanto Mara anotava a frase. Price entregou o relatório de Leila. A passagem experimental continuava indisponível.
+
+**Slayer:**
+
+— Continuem.
+
+Shockwave explicou que uma aparência diferente não mudava o corpo, a voz ou as necessidades de quem utilizava o equipamento.
+
+**Wade:**
+
+— E minha capacidade de irritar pessoas?
+
+**Shockwave:**
+
+— Permanece excepcionalmente estável.
+
+Price fechou os olhos por um instante.
+
+A discussão mudou quando Mara perguntou o que aconteceria se alguém precisasse de ajuda e a tecnologia atrapalhasse o atendimento.
+
+**Slayer:**
+
+— A pessoa vem primeiro.
+
+Jin-Woo, perto da porta, perguntou como os moradores poderiam reclamar de um comportamento inadequado. Nascimento lembrou que Mori já havia recebido uma reclamação sobre o barulho de uma persiana. Ela fora atendida sem transformar o morador em inimigo.
+
+**Nascimento:**
+
+— Começamos por ouvir quem trabalha conosco.
+
+A reunião terminou sem demonstrações espetaculares. Ninguém poderia copiar a identidade de um morador real. A aparência não seria uma desculpa para desrespeitar as regras de convivência.
+
+### Do outro lado da rua
+
+Touka encontrou Emi perto da bicicleta. A menina tentava acomodar uma sacola no cesto sem amassar os cadernos.
+
+**Emi:**
+
+— Você sabe se aquele estabelecimento já abriu?
+
+Touka olhou para a vitrine do outro lado da rua.
+
+**Touka:**
+
+— Ainda não vi ninguém comprando nada.
+
+Emi aceitou a resposta. Tinha uma atividade escolar esquecida e uma corrente de bicicleta que insistia em sujar sua meia.
+
+Touka segurou a sacola enquanto Emi ajeitava os cadernos. Depois voltou ao Anteiku. Havia mesas para limpar e clientes que chegariam em breve.
+
+Yoshimura percebeu que ela havia demorado mais do que esperava.
+
+**Yoshimura:**
+
+— Algum problema?
+
+**Touka:**
+
+— Só a bicicleta da Emi.
+
+Ele colocou uma xícara limpa no balcão. Touka gostava de como ele conseguia fazer uma tarefa pequena sem parecer impaciente para chegar à próxima.
+
+Na rua, Mori saiu carregando a pasta. Parou para conversar com Sato sobre a chuva. Leila permaneceu na entrada, aguardando que ele terminasse.
+
+### A cadeira vazia
+
+Milo encontrou o Slayer na biblioteca. A criança que fizera o desenho da Infinity estava procurando uma folha maior. Queria acrescentar uma cidade inteira à imagem.
+
+**Milo:**
+
+— Ela perguntou se todas as pessoas que vivem lá embaixo poderiam visitar a biblioteca.
+
+O Slayer observou os livros empilhados sobre a mesa.
+
+**Slayer:**
+
+— O que você respondeu?
+
+**Milo:**
+
+— Que não conhecemos todas elas. Mas que uma biblioteca existe para receber leitores.
+
+O comandante considerou a resposta suficiente. Antes de sair, ajudou a afastar uma caixa de livros que ocupava uma cadeira.
+
+Ao fim da tarde, Wade apareceu diante de Nascimento com dinheiro e uma expressão de satisfação exagerada.
+
+**Wade:**
+
+— Orçamento aprovado para a operação cafeína.
+
+**Nascimento:**
+
+— Você não precisa chamar uma compra de operação.
+
+**Wade:**
+
+— Isso vai destruir metade do meu vocabulário.
+
+Mara perguntou se ele sabia o que queria pedir. Wade respondeu que decidiria quando visse o cardápio.
+
+Leila recebeu a extensão do prazo dos reparos. Avisou Mori, que respondeu com um agradecimento curto e voltou a reclamar da previsão do tempo.
+
+No Anteiku, Touka colocou uma cadeira junto à mesa que acabara de limpar. Do lado de fora, a chuva diminuía. Um estudante passou com um livro protegido sob o casaco.
+
+Havia uma cadeira disponível, uma xícara limpa e uma cidade inteira que ainda não sabia o nome da Baluarte.
+
+## Capítulo 8 — Uma xícara para um desconhecido
+
+### O cliente
+
+O sino do Anteiku anunciou um cliente que Touka não reconheceu. Ele examinou o cardápio com uma seriedade incompatível com a simplicidade das opções.
+
+**Wade:**
+
+— Qual desses cafés vocês recomendam para alguém que tomou decisões questionáveis durante toda a semana?
+
+**Touka:**
+
+— Café comum.
+
+**Wade:**
+
+— Excelente. Uma bebida que não julga.
+
+Touka anotou o pedido. O homem escolheu uma mesa e deixou que ela voltasse ao balcão. Não perguntou sobre os outros clientes nem tentou transformar a conversa numa entrevista.
+
+Yoshimura preparou a bebida. O cheiro do café ocupou a sala enquanto a água da chuva escorria pelo vidro.
+
+Wade recebeu a xícara e, por alguns minutos, não disse nada. Havia muito tempo que não se sentava num estabelecimento sem que alguém esperasse dele uma decisão extraordinária. Ali, a única expectativa era que não derrubasse a bebida.
+
+Ele derrubou uma gota no pires.
+
+**Wade:**
+
+— Começamos bem.
+
+Touka trouxe um guardanapo.
+
+### Os livros
+
+Na universidade, Hide encontrou Kaneki sentado com um livro aberto. O amigo parecia tão concentrado que não percebeu quando Hide colocou uma bebida sobre a mesa.
+
+**Hide:**
+
+— Você vai acabar conhecendo melhor os personagens desse livro do que seus colegas.
+
+Kaneki fechou o volume, deixando um marcador entre as páginas.
+
+**Kaneki:**
+
+— Os personagens não reclamam quando fico quieto.
+
+**Hide:**
+
+— Isso porque você ainda não encontrou um livro suficientemente barulhento.
+
+Conversaram sobre as aulas e os trabalhos que precisavam entregar. Kaneki queria terminar a leitura antes de devolver o livro. Hide queria que ele lembrasse de almoçar.
+
+Não havia nada de extraordinário naquela tarde. Era justamente por isso que, muito depois, a lembrança daquele encontro teria importância.
+
+### O relatório que não existia
+
+Quando Wade voltou à Infinity, Price perguntou se havia algum problema a comunicar.
+
+**Wade:**
+
+— O café é bom.
+
+**Price:**
+
+— Mais alguma coisa?
+
+**Wade:**
+
+— A cadeira também.
+
+Price esperou.
+
+**Wade:**
+
+— E eu paguei.
+
+Nascimento ouviu a conversa e decidiu que uma visita comum não precisava virar um relatório sobre os clientes do estabelecimento. Se Wade quisesse recomendar o café, poderia fazê-lo como qualquer pessoa.
+
+Na biblioteca, Milo encontrou a recomendação escrita num pedaço de papel ao lado da máquina de bebidas.
+
+Não havia nomes de moradores, fotografias ou descrições de conversas. Apenas uma frase sobre o café e uma observação de que o atendimento era direto.
+
+Milo guardou o papel para perguntar a Wade, em outra ocasião, se o lugar tinha livros.
+
+### O fim do expediente
+
+Touka recolheu a última xícara da mesa perto da janela. O desconhecido deixara o pires limpo e pagara exatamente o que devia.
+
+Yoshimura perguntou se o dia tinha sido tranquilo.
+
+**Touka:**
+
+— Mais ou menos. Apareceu um sujeito estranho.
+
+**Yoshimura:**
+
+— Estranho como?
+
+Ela pensou na pergunta.
+
+**Touka:**
+
+— Falava demais.
+
+Yoshimura continuou organizando o balcão. Tóquio estava cheia de pessoas que falavam demais e de outras que nunca encontravam palavras suficientes.
+
+Do outro lado da rua, as luzes do imóvel três se apagaram. Touka terminou o serviço e pegou seus materiais escolares.
+
+Na universidade, Kaneki guardou o livro na bolsa. Hide o esperava perto da saída.
+
+A noite chegou sem anunciar o que reservara para nenhum deles.
