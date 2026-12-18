@@ -6,37 +6,37 @@
 
 Às quatro horas da manhã, no alto da muralha do porto de Etistin, um sentinela de dezessete anos piscou.
 
-Fazia três semanas que ele subia na muralha toda noite e olhava a nave. Todo mundo olhava. Era impossível não olhar. Ela ocupava o céu inteiro do lado do mar, escura, com as luzinhas acesas nas janelas, como uma cidade que alguém tinha pendurado ali e esquecido de descer. As mães mostravam para as crianças. Os pescadores calculavam a maré por ela.
+Fazia três semanas que ele subia ali todas as noites e olhava para a nave. A cidade inteira olhava. Era impossível ignorar aquele casco escuro ocupando o céu do lado do mar, com as luzinhas acesas nas janelas, como uma cidade suspensa que alguém tivesse esquecido de descer. As mães apontavam para os filhos; os pescadores calculavam a maré pela sombra dela na água.
 
-Ele piscou. Quando abriu os olhos, o céu do lado do mar estava vazio.
+Quando o rapaz abriu os olhos, o céu sobre o mar estava vazio.
 
-Só estrelas. E a lua baixa em cima da água.
+Só estrelas e a lua baixa acima da arrebentação.
 
-Ele ficou olhando muito tempo para o lugar onde a nave estava. Esfregou os olhos com as costas da mão. Olhou de novo. Vazio.
+Ele encarou o vão escuro por um longo momento. Esfregou o rosto com as costas da mão e olhou de novo. Nada.
 
-Pensou em gritar. Pensou no sargento, que dormia na torre e odiava ser acordado. Pensou que estava acordado desde as oito da noite anterior e que talvez estivesse sonhando de olho aberto, como o avô dizia que acontecia com quem ficava de vigia demais.
+Pensou em gritar. Lembrou do sargento, que dormia na torre de guarda e odiava ser acordado sem motivo. Lembrou que estava de pé desde as oito da noite e que, segundo o avô, quem esticava o turno além da conta começava a sonhar de olho aberto.
 
 Não gritou.
 
 No morro, do outro lado da cidade, o Imperador fechou a mão em volta da estaca.
 
-A linha dourada que saía dela e subia para o céu, fina como fio de cabelo durante três semanas, ficou grossa de uma vez. Ficou quente. Ficou do tamanho de um braço, depois de uma árvore, e depois virou uma coisa redonda e clara no topo do morro, como um sol pequeno que alguém tinha acendido no chão.
+A linha dourada que subia dela para o céu — fina como um fio de cabelo durante três semanas — engrossou de uma vez. Aqueceu. Alargou até ter a espessura de um braço, depois de um tronco, até se abrir no topo da colina como um sol pequeno aceso rente ao chão.
 
-Ele não se mexeu. Não ia se mexer durante quatro minutos.
+O Imperador não se mexeu. Não se mexeria pelos próximos quatro minutos.
 
-Do lado dele, em cima de uma pedra, estava o pano de prato dobrado que o Slayer tinha deixado na noite anterior. Ninguém tinha explicado o pano. O Imperador também não tinha perguntado.
+Ao lado dele, sobre uma pedra, descansava o pano de prato dobrado que o Slayer deixara na noite anterior. Ninguém tinha explicado o pano. O Imperador também não tinha perguntado.
 
-Na muralha, o sentinela viu o sol pequeno acender no morro e pensou que, se estava sonhando, era um sonho bonito.
+Da muralha, o sentinela viu o clarão dourado acender no morro e pensou que, se estivesse mesmo sonhando, pelo menos era um sonho bonito.
 
 ### O corredor
 
-Dentro da Infinity, ninguém sentiu a saída.
+Dentro da Infinity, ninguém sentiu a partida.
 
-Não houve tranco. Não houve barulho. O chá na caneca da Alice, no convés quatro, não tremeu. O Durden, que estava com a colher no meio do caminho entre a tigela e a boca, terminou o caminho e comeu a sopa.
+Não houve tranco nem estrondo. O chá na caneca da Alice, no convés quatro, não tremeu na borda. O Durden, que vinha com a colher no meio do caminho entre a tigela e a boca, completou o movimento e tomou a sopa.
 
-Mas as janelas mudaram.
+O que mudou foram as janelas.
 
-O céu de Etistin sumiu como se alguém tivesse passado um pano molhado no vidro. No lugar dele apareceram faixas. Faixas largas, compridas, de uma cor que ninguém na sala sabia dizer qual era. Não era azul. Não era roxo. Era uma cor que fazia barulho. A Caria tapou os ouvidos sem perceber, e depois tirou as mãos, confusa, porque o barulho não estava nos ouvidos.
+O céu de Etistin sumiu como se alguém tivesse passado um pano úmido no vidro. No lugar dele surgiram faixas largas, compridas, de uma cor que ninguém na sala sabia nomear. Não era azul nem roxo; era uma cor que parecia vibrar. A Caria tapou os ouvidos por reflexo e logo soltou as mãos, confusa, ao perceber que o som não vinha do ar.
 
 **Caria:**
 
@@ -44,15 +44,15 @@ O céu de Etistin sumiu como se alguém tivesse passado um pano molhado no vidro
 
 **Adam:**
 
-— Achei que era eu.
+— Achei que fosse coisa da minha cabeça.
 
 **Angela Rose:**
 
-— É uma nota. Uma nota só. Bem grave.
+— É uma nota só. Bem grave.
 
-No fundo das faixas, longe, passavam sombras. Grandes. Lentas. Do tamanho de montanhas, talvez, ou do tamanho de nada, porque não havia nada perto para comparar. Elas passavam devagar, de um lado para o outro, como peixes no fundo de um lago escuro, e nenhuma delas olhava para a nave.
+No fundo das faixas, muito longe, sombras se moviam devagar. Eram imensas — do tamanho de montanhas, ou talvez sem escala possível porque não havia referência ao redor. Passavam de um lado para o outro, lentas, como peixes no fundo de um lago escuro, sem jamais olhar na direção da nave.
 
-A Ellie apertou a fita rosa que tinha no pulso.
+A Ellie apertou a fita rosa amarrada ao pulso.
 
 **Ellie:**
 
@@ -60,31 +60,31 @@ A Ellie apertou a fita rosa que tinha no pulso.
 
 Ninguém respondeu, porque ninguém sabia.
 
-O comunicador da nave fez um clique.
+O comunicador interno estalou.
 
 **Shockwave (pelo comunicador):**
 
-— Corredor estável. Tempo estimado de travessia, quarenta e dois minutos. Às pessoas do convés quatro, que eu sei que estão na janela grande: as formas ao fundo não são hostis. Não estão interessadas em nós.
+— Corredor estável. Tempo estimado de travessia: quarenta e dois minutos. Às pessoas do convés quatro, que eu sei que estão reunidas diante da janela grande: as formas ao fundo não são hostis. Não estão interessadas em nós.
 
 **Reynolds:**
 
-— Como ele sabe que a gente está na janela?
+— Como é que ele sabe que a gente está na janela?
 
 **Alice:**
 
 — Ele sempre sabe.
 
-Na ponte, o Arthur estava do lado do Slayer, olhando a tela principal. As mesmas faixas. As mesmas sombras.
+Na ponte de comando, o Arthur estava ao lado do Slayer, olhando a tela principal. As mesmas faixas. As mesmas sombras lentas no fundo.
 
 **Arthur:**
 
-— O que é isso, Shockwave? De verdade.
+— O que é isso aqui, Shockwave? De verdade.
 
-O Shockwave não tirou o olho único do painel.
+O Shockwave não desviou o olho único do painel.
 
 **Shockwave:**
 
-— Imagine um rio à noite. Escuro. Largo. Você não vê a outra margem. Você não vê o fundo. Você não sabe onde ele começa nem onde ele termina.
+— Imagine um rio à noite. Escuro e largo. Você não vê a outra margem, não vê o fundo e não sabe onde começa nem onde termina.
 
 **Arthur:**
 
@@ -92,35 +92,35 @@ O Shockwave não tirou o olho único do painel.
 
 **Shockwave:**
 
-— Agora imagine que você precisa atravessar esse rio nadando. Sem luz. Sem saber de que lado vem a correnteza. O que você faz?
+— Agora imagine que precisa atravessar esse rio a nado, sem luz e sem saber de que lado vem a correnteza. O que você faz?
 
-O Arthur pensou.
+O Arthur pensou por um instante.
 
 **Arthur:**
 
-— Eu amarro uma corda numa árvore antes de entrar na água.
+— Amarro uma corda numa árvore antes de entrar na água.
 
 **Shockwave:**
 
-— Correto. A estaca do morro é a árvore. O Imperador está segurando a corda. Enquanto ele segurar, nós sabemos o caminho de volta, e a correnteza não nos leva para onde ela quer.
+— Correto. A estaca no morro é a árvore. O Imperador está segurando a corda. Enquanto ele mantiver o ponto firme, sabemos o caminho de volta e a correnteza não nos arrasta para onde quer.
 
 **Arthur:**
 
-— E as coisas grandes lá no fundo?
+— E aquelas coisas grandes lá no fundo?
 
 **Shockwave:**
 
 — Peixes.
 
-O Arthur esperou mais. Não veio mais.
+O Arthur esperou o resto da explicação, que não veio.
 
 **Sylvie (mentalmente):**
 
-*Ele não sabe.*
+*Ele não faz ideia do que sejam.*
 
 **Arthur (mentalmente):**
 
-*Ele nunca vai admitir que não sabe.*
+*E nunca vai admitir.*
 
 **Sylvie (mentalmente):**
 
@@ -128,85 +128,83 @@ O Arthur esperou mais. Não veio mais.
 
 ### O vaso
 
-No convés quatro, o Windsom estava de pé no meio da sala, com o vaso da planta prateada nas duas mãos.
+No convés quatro, o Windsom permanecia de pé no centro da sala, segurando o vaso da planta prateada com as duas mãos.
 
-Ele tinha trazido o vaso de Epheotus porque não confiava em ninguém para regar. Tinha passado a noite inteira com ele no colo, na ponta do sofá, e quando o Shockwave avisou que faltavam dez minutos, ele tinha se levantado para ver melhor a janela e não tinha sentado de novo.
+Tinha trazido aquele vaso de Epheotus porque não confiava em mais ninguém para regar a terra na medida certa. Passara a noite com ele no colo, na ponta do sofá, e quando o Shockwave dera o aviso de dez minutos havia se levantado para enxergar melhor pela janela. Não tornara a sentar.
 
-Agora ele estava olhando as faixas. A boca um pouco aberta. Os olhos indo de um lado para o outro, tentando medir alguma coisa que não deixava ser medida.
+Observava as faixas coloridas com a boca entreaberta, os olhos correndo de uma ponta à outra do vidro como se tentassem medir algo que recusava medida.
 
-Ele já tinha visto a Baluarte atravessar uma dimensão. Uma vez, no começo de tudo. Tinha achado absurdo na época. Tinha escrito um relatório de onze páginas para o Kezess sobre o tamanho do absurdo.
+Ele já vira a Baluarte rasgar uma dimensão uma vez, lá no começo de tudo, e escrevera um relatório de onze páginas ao Kezess tentando dar conta do absurdo. Isto era outra coisa. Não era um portal aberto à força; era uma estrada. A nave avançava pelo vão entre os mundos com a naturalidade de quem caminha por um corredor conhecido, de chinelo, sem acender a luz.
 
-Isso era outra coisa. Isso não era um portal. Era uma estrada. A nave estava andando por dentro do lugar entre os mundos como quem anda por um corredor de casa, de chinelo, sem acender a luz.
+Uma sombra deslizou um pouco mais perto do vidro. Grande demais. O Windsom recuou um passo.
 
-Uma sombra passou mais perto. Grande demais. O Windsom deu um passo para trás.
+O vaso escorregou dos seus dedos.
 
-O vaso escorregou.
+A mão do Kezess surgiu por baixo antes que o barro caísse um palmo, aparando a base com firmeza, sem derramar um grão de terra. Ele sequer olhara para o lado; continuava de rosto voltado para a janela. Só estendera o braço.
 
-A mão do Kezess apareceu embaixo dele antes de o vaso cair um palmo. Pegou pela base, firme, sem derramar terra. O Kezess não estava olhando. Estava olhando para a janela, do mesmo jeito que o Windsom. Só tinha estendido a mão.
-
-Ele devolveu o vaso.
+Devolveu o vaso ao emissário.
 
 **Windsom:**
 
 — Obrigado.
 
-O Kezess não respondeu. O Windsom segurou o vaso com mais força e olhou para ele de lado.
+O Kezess não disse nada. O Windsom ajeitou o vaso contra o peito e o observou de esguelha.
 
 **Windsom:**
 
-— Você não está impressionado?
+— O senhor não está impressionado?
 
 **Kezess:**
 
 — Estou contido.
 
-O Windsom olhou para a janela de novo. Depois para o Kezess. O rosto do senhor dos dragões estava calmo, as costas retas, o queixo erguido, do jeito que ele ficava no salão dos clãs quando alguém falava uma bobagem e ele não queria que soubessem que era bobagem.
+O Windsom tornou a olhar para a janela, depois para o senhor dos dragões. O semblante do Kezess mantinha a serenidade de sempre — costas eretas, queixo erguido, a mesma postura impecável do salão dos clãs quando alguém dizia uma tolice e ele não se dava ao trabalho de corrigir.
 
-Mas a Helen, que estava sentada no chão perto da parede, com o arco encostado no ombro, viu as mãos dele.
+Mas a Helen, sentada no chão perto da parede com o arco encostado no ombro, reparou nas mãos dele.
 
-As mãos estavam atrás das costas. Apertadas uma na outra. Tão apertadas que os nós dos dedos estavam brancos.
+Estavam cruzadas atrás das costas, os dedos entrelaçados com tanta força que os nós ficavam brancos.
 
-Ela se levantou devagar. Foi até ele. Não disse nada. Só encostou a mão no braço dele, por um segundo, como fazia com o Adam quando ele ia fazer bobagem, e depois voltou para o lugar dela perto da parede.
+Ela se levantou devagar, atravessou a sala e tocou o braço dele por um segundo — o mesmo gesto discreto que usava com o Adam antes de ele fazer bobagem —, depois voltou ao seu canto junto à parede.
 
-O Kezess não olhou para ela. Mas as mãos, atrás das costas, ficaram um pouco menos brancas.
+O Kezess não olhou para ela. Mas os nós dos dedos, atrás das costas, perderam um pouco da palidez.
 
 ### A coisa
 
-O Elijah estava sentado no chão, encostado na Boo.
+O Elijah continuava sentado no chão, encostado no flanco da Boo.
 
-A ursa dormia. Respirava devagar, um ronco grosso, quente, que subia e descia embaixo das costas dele. Ele gostava disso. Gostava de ter uma coisa respirando devagar perto quando a outra coisa, a de dentro, ficava inquieta.
+A ursa dormia pesado, num ronco quente e constante que fazia as costas dele subirem e descerem. Ele gostava daquele ritmo; ajudava a segurar a outra coisa, a que morava dentro dele, quando ela começava a ficar inquieta.
 
-Ela estava inquieta agora.
+Agora ela estava inquieta.
 
-Ele sentiu quando a nave entrou no corredor. Não foi no corpo. Foi mais para dentro. A coisa levantou a cabeça, se é que tinha cabeça, como um cachorro que ouve um barulho no quintal. E começou a andar de um lado para o outro dentro dele.
+Ele sentira o exato instante em que a nave entrou no corredor. Não foi na pele; foi mais fundo. A presença dentro dele ergueu a cabeça — se é que tinha cabeça — como um cão que ouve passos no quintal, e começou a andar de um lado para o outro.
 
-Ele fechou os olhos. Respirou como o Jin-Woo tinha ensinado. Quatro para dentro. Quatro parado. Quatro para fora.
+Elijah fechou os olhos e puxou o ar como o Jin-Woo lhe ensinara. Quatro segundos para dentro. Quatro preso. Quatro para fora.
 
 A coisa não parou.
 
-No canto da sala, onde ninguém olhava, a sombra que ele chamava de Wilbeck se mexeu. Não muito. Só ficou mais escura. Mais perto. Encostou no tornozelo dele, frio, do jeito que fazia à noite quando ele acordava assustado.
+No canto da sala, onde ninguém olhava, a sombra que ele chamava de Wilbeck se mexeu. Ficou apenas mais densa, escorregou pelo piso e encostou no tornozelo dele, fria e firme, como fazia nas noites em que ele acordava assustado.
 
-A coisa diminuiu o passo.
+A presença diminuiu o passo.
 
-Do lado dele, a Ellie, sem tirar os olhos da janela, esticou a mão e apertou a fita do pulso dele. A fita rosa. A irmã gêmea da dela. Apertou e soltou. Apertou e soltou. Duas batidas. O código da parede.
+Ao lado dele, sem tirar os olhos da janela, a Ellie esticou a mão e apertou a fita rosa no pulso do amigo — gêmea da que ela mesma usava. Apertou e soltou. Apertou e soltou. O código da parede.
 
 *Estou aqui.*
 
-O Elijah respondeu do mesmo jeito, com o dedo no joelho dela. Duas batidas.
+Elijah respondeu com dois toques leves no joelho dela.
 
-A coisa sentou.
+A coisa dentro dele finalmente se sentou.
 
-Do outro lado da sala, o Jin-Woo estava encostado na parede de braços cruzados, como sempre. O Kezess estava na janela. Os dois tinham prometido no briefing que ficariam perto do menino durante a travessia. Nenhum dos dois tinha se mexido desde o começo. Mas os dois tinham visto a sombra escurecer, e os dois tinham visto a fita.
+Do outro lado da sala, o Jin-Woo continuava encostado à parede, de braços cruzados. O Kezess permanecia junto ao vidro. Os dois tinham prometido no briefing que ficariam por perto durante a travessia; nenhum dos dois dera um passo sequer, mas ambos tinham visto a sombra escurecer e os dois toques na fita.
 
 O Jin-Woo descruzou os braços. O Kezess soltou as mãos atrás das costas.
 
-Ninguém precisou fazer nada.
+Ninguém precisou intervir.
 
 ### A marca
 
-Na ponte, o Arthur sentiu a mão direita formigar.
+Na ponte, a mão direita do Arthur começou a formigar.
 
-Primeiro só formigou. Depois esquentou. Ele olhou para baixo. Os veios de prata da acclorite, os que subiam pelo braço até depois do cotovelo, estavam se mexendo. Não como raiz sentindo chuva, como antes. Como raiz sentindo água corrente. Esticavam, finos, devagar, apontando para a tela, para as faixas, para as coisas grandes no fundo.
+Logo o formigamento virou calor. Ele baixou os olhos: os veios prateados da acclorite que subiam pelo antebraço além do cotovelo estavam se movendo. Não mais como raízes sentindo umidade distante, e sim como raízes farejando água corrente. Esticavam-se devagar, finos, apontando para a tela principal, para as faixas e para as massas escuras no fundo do corredor.
 
 **Sylvie (mentalmente):**
 
@@ -220,13 +218,11 @@ Primeiro só formigou. Depois esquentou. Ele olhou para baixo. Os veios de prata
 
 *De coisa nova.*
 
-Ele lembrou da Myre. Das duas mãos dela segurando a dele, no último dia em Epheotus. Da voz calma.
+Ele lembrou da Myre, das mãos quentes dela segurando as suas no último dia em Epheotus e da voz serena que não precisava erguer o tom: *Presta atenção no que você quer.*
 
-*Presta atenção no que você quer.*
+O Arthur respirou fundo. Pensou na sala do convés quatro, na mãe segurando a caneca de chá, no pai com a Ellie no colo, no Elijah encostado na Boo, na Tessia com o vestido verde. Pensou em trazer todo mundo inteiro para casa.
 
-O Arthur respirou fundo. Pensou na sala do convés quatro. Na mãe com a caneca de chá. No pai com a Ellie no colo. No Elijah encostado na Boo. Na Tessia de vestido verde. Pensou em todo mundo voltando inteiro.
-
-Os veios pararam de esticar. Ficaram quietos, finos, encostados na pele, como um gato que decidiu deitar.
+Os veios recolheram o avanço e assentaram contra a pele, finos e quietos, como um gato que escolhe deitar.
 
 **Sylvie (mentalmente):**
 
@@ -240,55 +236,53 @@ Os veios pararam de esticar. Ficaram quietos, finos, encostados na pele, como um
 
 *Que não é hora de comer. É hora de chegar.*
 
-Ele fechou a mão. A Sylvie, de raposa, encostou a cabeça no pescoço dele e ficou ali.
+Ele fechou a mão devagar. A Sylvie, em forma de raposa, encostou a cabeça na curva do pescoço dele e ali ficou.
 
 ### A maré
 
-No minuto trinta e um, a nave balançou.
+No trigésimo primeiro minuto, a nave balançou.
 
-Não muito. Mas, para uma nave de vinte e seis quilômetros, um balanço que se sente é um balanço enorme. No convés quatro, o chá da Alice derramou. A Boo acordou. O Darvus segurou o Machado Dois antes que caísse da parede.
+Foi um balanço curto, mas numa embarcação de vinte e seis quilômetros qualquer oscilação perceptível carrega uma força descomunal. No convés quatro, o chá da Alice transbordou pela borda da caneca. A Boo despertou num sobressalto. O Darvus segurou o Machado Dois antes que escapasse do suporte na parede.
 
 **Shockwave (pelo comunicador):**
 
 — Turbulência lateral. Uma corrente cruzando o corredor. Nada fora do previsto.
 
-A nave balançou de novo. Mais forte. Uma das faixas da janela ficou vermelha e depois voltou à cor que fazia barulho.
+A Infinity inclinou de novo, mais forte. Uma das faixas além do vidro tingiu-se de vermelho vivo antes de voltar à cor que zumbia.
 
 **Shockwave (pelo comunicador):**
 
 — Algo um pouco fora do previsto.
 
-Na ponte, o Optimus já estava de pé. Ele não perguntou nada. Saiu pela porta do fundo, que dava para o poço da estrutura central, e o Arthur ouviu, longe, o barulho dele se transformando no meio da queda.
+Na ponte, o Optimus já estava de pé. Não pediu explicação. Saiu pela porta dos fundos que levava ao poço da estrutura central, e o Arthur ainda ouviu, já distante, o estalo metálico dele se transformando em plena queda.
 
 **Shockwave:**
 
-— Prime, setor dezenove, a quilha está torcendo três graus. BT, setor vinte e dois, mesma coisa.
+— Prime, setor dezenove, a quilha está torcendo três graus. BT, setor vinte e dois, mesma leitura.
 
 **BT-7274 (pelo comunicador):**
 
 — Entendido. Indo.
 
-Pela câmera interna, o Arthur viu os dois. O Optimus, de pé no meio do corredor da quilha, as duas mãos espalmadas na parede de metal, segurando. O BT do outro lado, com o Cooper dentro, fazendo a mesma coisa, o olho azul aceso. Dois gigantes segurando uma nave do tamanho de uma cidade com as mãos, como quem segura a porta de casa num dia de vento.
+Pelas câmeras internas, o Arthur acompanhou os dois. O Optimus, plantado no corredor da quilha, com as duas mãos espalmadas contra a antepara de aço, segurando a torção no braço. O BT-7274 do lado oposto, com o Cooper na cabine, repetindo a manobra enquanto o olho azul brilhava no metal escuro. Dois gigantes contendo a estrutura de uma nave do tamanho de uma cidade como quem escora a porta de casa num vendaval.
 
-A nave balançou uma terceira vez. A torção caiu de três graus para um.
+Um terceiro golpe atingiu o casco. A torção caiu de três graus para um.
 
 **Shockwave:**
 
-— Ainda um grau. A corrente é maior do que a estrutura gosta.
+— Ainda temos um grau de desvio. A corrente exerce mais pressão do que a estrutura tolera.
 
-No convés quatro, o Kezess ouviu o comunicador. Fechou os olhos.
+No convés quatro, o Kezess ouviu a transmissão e fechou os olhos.
 
-O Windsom sentiu antes de ver. O ar da sala ficou pesado, denso, com aquele cheiro de tempestade antes da chuva que só existia em Epheotus. O éter. O Kezess abriu as mãos ao lado do corpo, os dedos esticados para o chão, e o éter saiu dele como água de uma represa aberta, não para a janela, para baixo, para a estrutura, para a nave inteira.
+O Windsom sentiu antes de ver: o ar da sala ficou denso, carregado daquele cheiro de tempestade iminente que só existia em Epheotus. Éter puro. O Kezess abriu as mãos junto ao corpo, dedos apontados para o piso, e deixou o éter escorrer como água solta de uma represa — não contra a janela, mas para baixo, percorrendo vigas, conveses e a espinha inteira da nave.
 
-A torção foi a zero.
-
-A nave parou de balançar.
+A leitura de torção zerou. A Infinity estabilizou.
 
 **Shockwave (pelo comunicador):**
 
 — Estrutura estável. Agradeço ao convidado do quarto onze.
 
-O Kezess abriu os olhos. Estava suando um pouco na testa. Muito pouco. Ninguém além do Windsom ia reparar.
+O Kezess abriu os olhos. Havia uma linha discreta de suor na têmpora, mínima, que ninguém além do Windsom notaria.
 
 **Kezess:**
 
@@ -300,41 +294,41 @@ O Kezess abriu os olhos. Estava suando um pouco na testa. Muito pouco. Ninguém 
 
 **Kezess:**
 
-— Não conta para a Myre que eu precisei.
+— Não conte para a Myre que eu precisei fazer isso.
 
-O Windsom segurou o vaso. Olhou para o senhor dos dragões, para a testa suada, para as mãos que agora estavam caídas do lado do corpo, abertas, normais.
+O Windsom olhou para o senhor dos dragões, para o brilho discreto na testa e para as mãos agora relaxadas ao lado do corpo.
 
 **Windsom:**
 
-— Ela vai saber de qualquer jeito.
+— Ela vai descobrir de qualquer maneira.
 
 **Kezess:**
 
-— Eu sei. Mas não conta.
+— Eu sei. Mesmo assim, não conte.
 
-A Helen, perto da parede, riu baixinho. O Kezess fingiu que não ouviu.
+Perto da parede, a Helen soltou uma risada baixa. O Kezess manteve o queixo erguido e fingiu que não ouviu.
 
 ### A saída
 
-No minuto quarenta e dois, as faixas acabaram.
+Aos quarenta e dois minutos, as faixas simplesmente terminaram.
 
-Não diminuíram. Não ficaram mais finas. Só acabaram, como uma música que para no meio. E no lugar delas, pela janela grande do convés quatro, apareceu um céu.
+Não foram afinando até sumir; cortaram de golpe, como uma música interrompida no meio do compasso. No lugar delas, atrás da janela grande do convés quatro, abriu-se um céu noturno.
 
-Um céu de noite. Preto, com poucas estrelas. E embaixo dele, longe, espalhada até onde a vista alcançava, uma coisa que ninguém de Dicathen tinha visto antes.
+Era escuro, com poucas estrelas visíveis. E lá embaixo, espalhada até onde a vista alcançava, estendia-se uma coisa que ninguém de Dicathen jamais vira.
 
 Luz.
 
-Luz no chão. Milhares de pontos. Milhões. Amarelos, brancos, alguns vermelhos piscando. Em fileiras retas, como se alguém tivesse plantado estrelas em canteiros. E entre as fileiras, umas linhas de luz que se mexiam, devagar, como formigas carregando brasa.
+Milhares, milhões de pontos luminosos cobrindo o chão. Amarelos, brancos, outros vermelhos piscando em ritmo certo, alinhados em fileiras retas como se alguém tivesse plantado estrelas em canteiros. Entre as fileiras, filetes de luz deslizavam devagar, feito formigas carregando brasa.
 
-A Ellie encostou a testa no vidro.
+A Ellie encostou a testa no vidro frio.
 
 **Ellie:**
 
-— É uma cidade?
+— Isso é uma cidade?
 
 **Reynolds:**
 
-— Não tem fogo. Olha. Não tem fumaça. É luz sem fogo.
+— Não tem fogo — murmurou, inclinando-se para enxergar melhor. — Olha só. Não tem fumaça nenhuma. É luz sem fogo.
 
 **Durden:**
 
@@ -342,21 +336,21 @@ A Ellie encostou a testa no vidro.
 
 **Arthur (pelo comunicador, da ponte):**
 
-— Não. O Shockwave disse que quase ninguém aqui tem mana. A luz é elétrica. Igual à da nave.
+— Não. O Shockwave disse que quase ninguém neste mundo tem mana. É energia elétrica. Igual à da nave.
 
-A sala inteira ficou quieta, olhando.
+A sala inteira ficou em silêncio diante da vista.
 
-Uma cidade inteira acesa com a mesma luz que tinha nos corredores da Infinity. Sem ninguém segurando fogo na mão. Sem ninguém cansado por manter a luz. Só luz, de noite, para todo mundo, porque sim.
+Uma cidade inteira acesa com a mesma luz que iluminava os corredores da Infinity, sem magos exaustos sustentando chamas, sem tochas queimando óleo. Luz distribuída pela noite inteira, para todo mundo, como a coisa mais banal do mundo.
 
-O Windsom chegou perto da janela. Ficou do lado da Ellie. Olhou para baixo.
+O Windsom aproximou-se da janela e parou ao lado da Ellie.
 
 **Windsom:**
 
 — Eles vivem assim. Todos eles.
 
-Não era pergunta.
+Não esperava resposta.
 
-Na ponte, o Shockwave tirou o olho do painel pela primeira vez desde Etistin.
+Na ponte, o Shockwave afastou o olho do painel pela primeira vez desde que deixaram Etistin. Pelo relógio local daquele lado, ainda passava pouco da uma da madrugada.
 
 **Shockwave:**
 
@@ -364,17 +358,17 @@ Na ponte, o Shockwave tirou o olho do painel pela primeira vez desde Etistin.
 
 ### A camuflagem
 
-A Infinity não desceu.
+A Infinity não baixou altitude.
 
-Ela parou alta, muito acima da cidade, acima das nuvens que passavam devagar por cima das luzes. E, antes de qualquer pessoa lá embaixo olhar para cima, ela sumiu.
+Manteve-se muito acima da cidade, acima da camada lenta de nuvens que cruzava sobre o tapete de luzes. Antes que qualquer olhar lá embaixo se voltasse para o alto, o casco desapareceu.
 
-Não saiu dali. Só deixou de ser vista. A camuflagem óptica, a mesma que tinha escondido a nave em cima de Elenoir no primeiro dia de tudo, ligou no casco inteiro de uma vez. A luz passou em volta dela como água em volta de uma pedra. Quem olhasse para cima veria nuvem, e estrela, e lua. Nunca uma nave de vinte e seis quilômetros.
+Não saiu do lugar; apenas deixou de devolver luz. A camuflagem óptica — a mesma que ocultara a nave sobre Elenoir no primeiro dia da guerra — cobriu os vinte e seis quilômetros de ponta a ponta. Quem olhasse da rua veria apenas nuvens, lua e estrelas esparsas.
 
 **Shockwave:**
 
-— Camuflagem ativa. Nenhuma assinatura de energia saindo do casco. Os sensores locais deste mundo são primitivos. Os sensores não locais deste mundo...
+— Camuflagem ativa. Nenhuma assinatura energética escapando do casco. Os sensores convencionais deste mundo são primitivos. Já os sensores não convencionais...
 
-Ele parou.
+Ele interrompeu a frase por um segundo.
 
 **Slayer:**
 
@@ -382,57 +376,57 @@ Ele parou.
 
 **Shockwave:**
 
-— Existem assinaturas escondidas lá embaixo que eu não reconheço. Poucas. Espalhadas. Nenhuma é humana. Nenhuma parece ter nos visto.
+— Há assinaturas ocultas lá embaixo que eu não reconheço. Poucas, espalhadas pela área urbana. Nenhuma é humana. Nenhuma indica ter notado nossa presença.
 
 **Slayer:**
 
 — Mantém assim.
 
-A noite passou. A nave ficou parada lá em cima, invisível. O pessoal do convés quatro dormiu na sala mesmo, em cima de almofada, encostado na Boo, embaixo do cobertor do Durden. O Windsom não dormiu. Ficou na janela, com o vaso no colo, olhando a cidade até as luzes começarem a apagar, uma a uma, quando o céu ficou cinza.
+A madrugada avançou com a nave imóvel sobre as nuvens. O grupo do convés quatro acabou dormindo ali mesmo pela sala, entre almofadas, encostado na Boo ou dividido sob o cobertor largo do Durden. O Windsom não pregou olho; ficou junto ao vidro com o vaso no colo até as luzes da cidade começarem a apagar, uma a uma, quando o horizonte ficou cinza.
 
-Às seis da manhã, o Shockwave avisou que o V tinha terminado.
+Lá pelas duas da manhã no fuso local, o V já estava trabalhando na rede da cidade; às seis, o Shockwave avisou pelo canal interno que o V tinha terminado.
 
 ### O hangar
 
-Às sete, todo mundo estava no hangar.
+Às sete da manhã, todo mundo ocupava o hangar.
 
-Da ALFA à TANGO, de pé, em blocos, cada equipe no seu canto, como na reunião antes da partida. Os Autobots contra a parede do fundo. Os BTs. A OSCAR, que de novo não cabia e assistia pela tela do convés de cima. Os Chifres Gêmeos perto da porta. A Alice e o Reynolds com a Ellie no meio. O Elijah, de fita no pulso. O Kezess e o Windsom num canto, o Windsom ainda com olheiras e ainda com o vaso.
+Da ALFA à TANGO, cada equipe formava no seu setor, exatamente como antes da travessia. Os Autobots erguiam-se contra a parede do fundo; os BTs perfilavam-se ao lado; a OSCAR, grande demais para o vão, acompanhava pela tela suspensa do convés superior. Os Chifres Gêmeos postaram-se perto da porta, e a família Leywin — Alice, Reynolds, Ellie — ficou junto ao Elijah, que ainda trazia a fita rosa no pulso. Num canto, o Kezess e o Windsom, este de olheiras fundas e ainda agarrado ao vaso.
 
-E, perto da TANGO, duas pessoas que não estavam na reunião de Etistin.
+E, ao lado da TANGO, duas presenças que não tinham estado na despedida de Etistin.
 
-A Kathyln Glayder. De roupa de viagem, sem a caixa da coroa embaixo do braço pela primeira vez em um mês. E o Curtis, do lado dela, tentando ficar parado do jeito que o pessoal da QUEBEC tinha ensinado e não conseguindo, porque estava olhando para tudo.
+Kathyln Glayder vestia roupa de viagem e trazia os braços livres da caixa da coroa pela primeira vez em um mês. Ao seu lado, Curtis tentava sustentar a postura rígida que aprendera com a QUEBEC, sem muito sucesso porque os olhos não paravam de correr pelo hangar.
 
-Os dois tinham subido a rampa às três e meia da manhã. A Kathyln com uma mochila só. O Curtis com duas. Ela tinha deixado a coroa com a Priscilla e um bilhete para o Virion, e tinha dito ao Price, na rampa, que tinha pedido uma coisa ao Slayer semanas atrás e que ia cobrar agora. O Price tinha olhado para ela, olhado para o Curtis, e chamado o Slayer pelo comunicador. O Slayer tinha dito uma palavra só. Ninguém sabia qual.
+Tinham subido a rampa às três e meia da manhã, vinte minutos antes da contagem final. Kathyln carregava uma única mochila; Curtis, duas. Ela deixara a coroa sob os cuidados de Priscilla com um bilhete para Virion e dissera a Price, ao pé da rampa, que meses atrás fizera um pedido ao Slayer e viera cobrar agora. Price olhara para os dois, acionara o comunicador e ouvira uma única palavra do Slayer — ninguém sabia qual.
 
-Eles estavam ali.
+E ali estavam.
 
-O Slayer subiu na plataforma do meio do hangar. De capacete. Sempre de capacete. Do lado dele, o Shockwave, o Price e o Arthur, com a Sylvie no ombro.
+O Slayer subiu à plataforma central, sempre de capacete. Ao lado dele ficaram Shockwave, Price e Arthur, com a Sylvie empoleirada no ombro.
 
-O hangar ficou quieto.
+O murmúrio do hangar morreu de uma vez.
 
 **Slayer:**
 
 — Chegamos.
 
-Ninguém respondeu. Não precisava.
+Ninguém respondeu; não havia o que acrescentar.
 
 **Slayer:**
 
 — Regras.
 
-O Price levantou um dedo, como fazia quando ia contar, e o Slayer começou.
+Price ergueu o indicador, marcando o ritmo da contagem.
 
 **Slayer:**
 
-— Um. A nave fica com a camuflagem ligada. O tempo todo. Ninguém lá embaixo vê a Infinity. Não quero chamar atenção.
+— Um: a nave fica com a camuflagem ligada o tempo todo. Ninguém lá embaixo vê a Infinity. Não quero chamar atenção.
 
-O Price levantou o segundo dedo.
+Price levantou o segundo dedo.
 
 **Slayer:**
 
-— Dois. A gente não desce de nave. Nem de veículo.
+— Dois: ninguém desce de nave nem de veículo.
 
-O Soap, na ALFA, levantou a mão.
+Na fileira da ALFA, o Soap ergueu a mão.
 
 **Soap:**
 
@@ -442,41 +436,41 @@ O Soap, na ALFA, levantou a mão.
 
 — Principalmente as motos voadoras de Los Santos.
 
-Riso baixo na ALFA. O Slayer esperou passar.
+Uma risada baixa correu pela ALFA. O Slayer esperou passar.
 
 **Slayer:**
 
-— A maioria do que a gente tem chamaria atenção. Tanque, Jaeger, helicóptero, carro que voa. Tudo isso fica no hangar.
+— Quase tudo o que temos chamaria atenção imediata. Tanque, Jaeger, helicóptero, carro voador. Fica tudo no hangar.
 
 **Arthur:**
 
 — Então como a gente desce?
 
-O Slayer olhou para o Shockwave. O Shockwave apertou um botão no painel de pulso.
+O Slayer olhou para o Shockwave, que tocou o painel no pulso.
 
-Na tela grande do hangar, apareceu uma casa.
+Na tela principal do hangar apareceu uma casa.
 
-Uma casa pequena. Dois andares. Paredes claras, telhado escuro, um portãozinho baixo na frente, um pedaço de grama. Uma janela com cortina. Numa rua estreita, com outras casas iguais do lado, um poste de luz na esquina e uma bicicleta encostada no muro da casa vizinha.
+Era modesta, de dois andares, paredes claras, telhado escuro, um portão baixo na frente e um retalho estreito de grama. Uma cortina branca aparecia na janela superior. A rua era estreita, ladeada por outras casas quase idênticas, com um poste na esquina e uma bicicleta encostada no muro vizinho.
 
-O hangar inteiro olhou para a casa.
+O hangar inteiro encarou a projeção.
 
 **Durden:**
 
-— É... pequena.
+— É... bem pequena.
 
 **Shockwave:**
 
-— Cento e doze metros quadrados de área construída. Comprada às quatro e dezessete da manhã de hoje, horário local, pelo V, com documentos que o V produziu entre as duas e as quatro.
+— Cento e doze metros quadrados de área construída. Comprada às quatro e dezessete da manhã de hoje, horário local, pelo V, com documentação que ele mesmo produziu entre as duas e as quatro.
 
-O V, na fileira da ALFA, fez uma reverência de mentira.
+Na fila da ALFA, o V ensaiou uma mesura teatral.
 
 **V:**
 
-— A imobiliária abre às seis. Deu tempo.
+— A imobiliária só abria às seis. Deu tempo de sobra.
 
 **Slayer:**
 
-— Três. A casa serve.
+— Três: a casa serve.
 
 **Kezess:**
 
@@ -486,35 +480,35 @@ O V, na fileira da ALFA, fez uma reverência de mentira.
 
 — Para todos.
 
-O Kezess olhou para a casa na tela. Olhou para o hangar. Para os Autobots contra a parede, que eram mais altos que a casa inteira. Para a tela da OSCAR, que nem no hangar cabia.
+O Kezess olhou da casa na tela para a vastidão do hangar — para os Autobots encostados na parede, mais altos que o telhado inteiro daquela residência, e para a transmissão da OSCAR, que nem cabia ali dentro.
 
 **Kezess:**
 
-— Explica.
+— Explique.
 
 **Slayer:**
 
 — Portais.
 
-O Shockwave apertou outro botão. A imagem da casa ficou transparente. Por dentro dela, no porão, numa parede da cozinha, no fundo de um armário do andar de cima, apareceram umas linhas azuis.
+O Shockwave tocou outro comando. A planta da casa ficou translúcida e revelou linhas azuis ligando o porão, um ponto da parede da cozinha e o fundo de um armário do andar superior.
 
 **Shockwave:**
 
-— Estamos instalando agora. Portais fixos ligando pontos da nave a pontos da casa. Quando estiverem prontos, quem passar pela porta do armário do segundo andar sai no convés doze. Quem passar pela porta do porão sai no hangar. A casa é uma porta. Tudo que a nave tem, sai por ela.
+— Estamos concluindo a ancoragem agora. Portais fixos conectam setores da Infinity a pontos internos da casa. Quem atravessar o armário do segundo andar sai no convés doze. Quem descer ao porão sai direto aqui no hangar. A casa é apenas uma porta; tudo o que a nave abriga passa por ela.
 
 **Slayer:**
 
-— Os Shadowkeepers saem por ela. Os Transformers saem por ela. Todas as equipes saem por ela. Ninguém precisa de veículo. Ninguém vê nada.
+— Shadowkeepers, Transformers, todas as equipes. Ninguém precisa de transporte aéreo e ninguém lá fora vê nada.
 
-O Optimus, no fundo, olhou para a casa na tela. Depois para as próprias mãos.
+No fundo do hangar, o Optimus observou a fachada modesta e depois baixou os olhos para as próprias mãos metálicas.
 
 **Optimus:**
 
-— Eu vou precisar me transformar antes de passar pelo armário.
+— Creio que precisarei me transformar antes de passar pelo armário.
 
 **Shockwave:**
 
-— Pelo porão. O portal do porão tem quinze metros de altura do lado da nave e dois do lado da casa. A matemática funciona.
+— Você usará o porão. O portal inferior mede quinze metros de altura do lado da nave e dois do lado da casa. A geometria dá conta.
 
 **Bumblebee (pelo rádio):**
 
@@ -522,43 +516,41 @@ O Optimus, no fundo, olhou para a casa na tela. Depois para as próprias mãos.
 
 **Slayer:**
 
-— Quatro. Lá embaixo, todo mundo usa camuflagem óptica.
+— Quatro: lá embaixo, todo mundo usa camuflagem óptica.
 
-Ele não olhou para ninguém em especial. Olhou para todos.
+Ele varreu o hangar com o visor sem destacar ninguém.
 
 **Slayer:**
 
-— Todas as equipes. Sem exceção. Quem descer, desce parecendo gente comum daqui. Roupa daqui. Cara daqui. Por baixo, cada um é quem é. A arma continua na mão. A equipe continua sendo a equipe. Ninguém lá embaixo manda em ninguém aqui.
+— Todas as equipes, sem exceção. Quem descer vai parecer gente comum daqui — roupa daqui, rosto daqui. Por baixo, cada um continua exatamente quem é. A arma continua no corpo, a equipe continua sendo a equipe. E ninguém daquele mundo manda em ninguém daqui.
 
 **Price:**
 
-— E, pelo que o Shockwave viu, tem uma escola grande perto da casa. Vamos ter que entrar nela. Detalhes depois. Hoje é só isso: ninguém desce sem a camuflagem ligada, e ninguém desce sem autorização.
+— E, pelo levantamento do Shockwave, existe uma escola grande perto da casa. Vamos precisar entrar nela. Os detalhes ficam para depois. Hoje a ordem é simples: ninguém sai sem camuflagem ativa e ninguém desce sem autorização.
 
 ### Os quatro
 
-O Slayer levantou a mão, e a parede atrás da plataforma abriu.
+O Slayer ergueu a mão, e o ar atrás da plataforma se abriu.
 
-Não foi uma porta. Foi um portal. Dourado e negro, redondo, do tamanho de um homem alto, girando devagar, como os que o Arthur tinha visto na estrada de Etistin e no refúgio da Rinia.
+Não era uma porta comum, mas um portal negro e dourado, alto, girando lento como os que o Arthur vira na estrada de Etistin e no refúgio da Rinia.
 
-Quatro Shadowkeepers saíram dele.
+Quatro Shadowkeepers saíram dele em silêncio.
 
-Altos. De armadura escura com detalhes de ouro fosco. Capa longa. Elmo sem rosto, com uma fenda só nos olhos. Pararam em fila, do lado da ALFA, e ficaram ali, imóveis.
+Eram altos, vestidos de armadura escura com filetes de ouro fosco, capas longas e elmos sem rosto cortados por uma única fenda nos olhos. Alinharam-se ao lado da ALFA e ficaram imóveis.
 
-O hangar inteiro ficou em silêncio de outro jeito.
-
-Os quatro do refúgio tinham ficado em Dicathen, sem freio, sem sinal, sem esperar ordem. Os quatro de linha verde estavam atrás da TANGO, onde sempre estavam. Esses eram outros quatro.
+O silêncio do hangar mudou de peso. Os quatro do refúgio haviam permanecido em Dicathen sem freio nem ordens; os quatro de faixa verde continuavam atrás da TANGO. Estes eram outros quatro.
 
 **Slayer:**
 
-— Esses quatro vão com a ALFA. Daqui para frente, são da ALFA.
+— Esses quatro vão com a ALFA. De hoje em diante, fazem parte da ALFA.
 
-O Price olhou para os quatro. Os quatro não olharam para ele. Ele deu de ombros.
+Price examinou os recém-chegados; nenhum devolveu o olhar. Ele deu de ombros.
 
 **Price:**
 
 — Bem-vindos à 141. A gente toma chá às cinco.
 
-Os Shadowkeepers não responderam. Mas um deles, o da ponta, virou a cabeça e olhou para o Soap. O Soap engoliu seco.
+Nenhuma resposta veio dos elmos, mas o Shadowkeeper da ponta virou lentamente a cabeça na direção do Soap. O escocês engoliu em seco.
 
 **Soap:**
 
@@ -570,27 +562,27 @@ Os Shadowkeepers não responderam. Mas um deles, o da ponta, virou a cabeça e o
 
 ### A equipe do Arthur
 
-O Slayer virou para a TANGO.
+O Slayer voltou-se para a TANGO.
 
-A Tessia estava na frente. Sem o vestido verde agora. De farda, com a linha verde costurada na manga e o chapéu de aba larga do Mordrek na cabeça. Atrás dela o Stannard, a Caria, o Darvus. E os quatro de linha verde.
+A Tessia ocupava a frente da formação, já sem o vestido verde: vestia a farda completa, com a faixa verde costurada na manga e o chapéu de aba larga de Mordrek firme na cabeça. Atrás dela alinhavam-se Stannard, Caria, Darvus e os quatro Shadowkeepers de linha verde.
 
-Do lado deles, a Kathyln e o Curtis. E o Elijah, que o Reynolds tinha empurrado de leve pelas costas até ali sem que o menino entendesse por quê.
+Ao lado deles estavam Kathyln, Curtis e o Elijah, que o Reynolds havia empurrado de leve pelas costas até ali sem que o garoto entendesse direito o motivo.
 
 **Slayer:**
 
 — TANGO.
 
-A Tessia endireitou as costas.
+Tessia endireitou os ombros.
 
 **Slayer:**
 
-— Agora que o Arthur está aqui, vocês fazem parte da equipe dele. Você, Tessia, e o seu grupo. O Elijah. A Kathyln. O Curtis. O Kezess. O Windsom.
+— Agora que o Arthur voltou, vocês respondem como equipe dele. Você, Tessia, e o seu grupo. O Elijah, a Kathyln, o Curtis, o Kezess e o Windsom.
 
-Ele não explicou mais nada. Nunca explicava.
+Não deu justificativa alguma; nunca dava.
 
-No canto do hangar, o Windsom quase deixou o vaso cair pela segunda vez naquela noite. O Kezess não disse nada. Ficou um instante parado, olhando para o Slayer. Depois atravessou o hangar, devagar, e parou do lado do Darvus, que deu um passo para o lado sem saber por quê. O Windsom foi atrás, com o vaso.
+No canto, o Windsom quase deixou o vaso escapar pela segunda vez naquela noite. O Kezess sustentou o olhar no capacete do Slayer por um instante longo, depois atravessou o piso do hangar sem pressa e parou ao lado do Darvus — que deu meio passo para o lado por puro instinto. O Windsom seguiu logo atrás, abraçado à planta.
 
-A Tessia ficou parada um segundo. Depois olhou para o Arthur, na plataforma. Ele estava olhando para ela também, sem saber o que dizer, com a Sylvie no ombro.
+Tessia permaneceu imóvel por um segundo antes de olhar para Arthur na plataforma. Ele a fitava de volta, meio sem jeito, com a Sylvie no ombro.
 
 **Sylvie (mentalmente):**
 
@@ -604,25 +596,25 @@ A Tessia ficou parada um segundo. Depois olhou para o Arthur, na plataforma. Ele
 
 *Qualquer coisa. Ela está esperando.*
 
-O Arthur desceu da plataforma. Atravessou o hangar até a TANGO. Parou na frente da Tessia.
+Arthur desceu da plataforma, atravessou o hangar e parou diante da Tessia.
 
 **Arthur:**
 
 — A linha verde continua. Na manga de todo mundo.
 
-A Tessia sorriu. O primeiro sorriso de verdade desde o jantar com o Virion.
+Ela abriu o primeiro sorriso verdadeiro desde o jantar com o Virion.
 
 **Tessia:**
 
 — Eu já costurei a sua.
 
-Ela tirou do bolso da farda uma faixa de pano com uma linha verde bordada e estendeu para ele. Estava pronta. Tinha sido costurada antes. Ela sabia.
+Tirou do bolso da farda uma braçadeira de tecido com o fio verde bordado e estendeu para ele. Já estava pronta havia dias; ela sempre soubera que ele voltaria para o grupo.
 
-O Stannard abriu o caderno e escreveu alguma coisa. O Darvus bateu no ombro do Curtis com tanta força que o Curtis deu um passo para frente.
+Stannard abriu o caderno e rabiscou uma nota. Darvus deu um tapa tão pesado no ombro do Curtis que o príncipe cambaleou um passo à frente.
 
 **Darvus:**
 
-— Bem-vindo, príncipe. Aqui a gente divide a sobremesa.
+— Bem-vindo, alteza. Aqui a regra é dividir a sobremesa.
 
 **Curtis:**
 
@@ -630,13 +622,13 @@ O Stannard abriu o caderno e escreveu alguma coisa. O Darvus bateu no ombro do C
 
 **Price:**
 
-— A QUEBEC te treinou. Agora te empresta. Se você fizer feio, ela te pega de volta.
+— A QUEBEC te treinou e agora está te emprestando. Se fizer feio, ela te puxa de volta.
 
-A Kathyln não disse nada. Ficou do lado do irmão, olhando a faixa verde na mão do Arthur. Depois estendeu o braço, com a manga da roupa de viagem dobrada até o cotovelo, para a Tessia ver.
+Kathyln ficou quieta ao lado do irmão, olhando a braçadeira verde nas mãos de Arthur. Em seguida ergueu o próprio braço, com a manga da roupa de viagem dobrada até o cotovelo, para mostrar à Tessia.
 
-Também já estava costurada. Ela tinha costurado sozinha, no alojamento, na noite anterior, antes de subir a rampa.
+A linha verde já estava lá. Costurada à mão por ela mesma, no alojamento, na véspera de subir a rampa.
 
-O Elijah olhou para a TANGO. Para o Arthur. Para a fita rosa no próprio pulso.
+Elijah olhou ao redor — para a TANGO, para Arthur e para a fita rosa no próprio pulso.
 
 **Elijah:**
 
@@ -644,25 +636,25 @@ O Elijah olhou para a TANGO. Para o Arthur. Para a fita rosa no próprio pulso.
 
 **Arthur:**
 
-— Ninguém aqui sabia, no começo.
+— No começo, ninguém aqui sabia.
 
 **Caria:**
 
-— O Darvus ainda não sabe.
+— E o Darvus ainda não sabe.
 
 **Darvus:**
 
-— Ei.
+— Ei!
 
-O Elijah riu. Pela primeira vez desde que tinha sentido a coisa levantar a cabeça no corredor, ele riu. E, no canto do hangar, onde ninguém olhava, a sombra que ele chamava de Wilbeck ficou um pouco mais clara.
+Elijah riu. Foi a primeira vez que riu desde que a presença dentro dele erguera a cabeça no corredor. No canto do hangar, a sombra que ele chamava de Wilbeck perdeu um pouco da espessura escura.
 
 ### Primeira manhã
 
-O Slayer desceu da plataforma. A reunião tinha acabado.
+Quando o Slayer desceu da plataforma, a reunião estava encerrada.
 
-As equipes começaram a sair, cada uma para o seu convés. O hangar foi esvaziando. O Arthur ficou parado no meio, com a faixa verde na mão, olhando a tela grande, onde a casa pequena continuava aparecendo. A bicicleta encostada no muro do vizinho. A cortina na janela.
+As equipes dispersaram rumo aos respectivos conveses até restar apenas o espaço largo e ecoante. Arthur ficou parado no centro do piso, segurando a braçadeira verde e olhando para a casa modesta na tela grande — a bicicleta apoiada no muro vizinho, a cortina quieta no vidro.
 
-O Kezess parou do lado dele.
+O Kezess parou ao lado dele.
 
 **Kezess:**
 
@@ -674,25 +666,25 @@ O Kezess parou do lado dele.
 
 **Kezess:**
 
-— Para a maior força armada que eu já vi na vida.
+— Para a maior força armada que eu já vi em toda a minha existência.
 
 **Arthur:**
 
 — Pois é.
 
-O Kezess ficou olhando a casa mais um tempo. Depois olhou para a janela do hangar, onde a cidade de luz sem fogo começava a acordar, com as primeiras linhas de formiga andando nas ruas.
+O dragão observou a projeção mais um instante, depois voltou os olhos para a grande janela do hangar, onde a cidade sem fogo começava a despertar com os primeiros filetes de movimento nas avenidas.
 
 **Kezess:**
 
-— Ninguém aqui sabe quem eu sou.
+— Ninguém lá embaixo sabe quem eu sou.
 
-Não era pergunta. O Arthur não respondeu.
+Falou mais para si mesmo do que para o rapaz. Arthur apenas assentiu, sem quebrar o silêncio.
 
-O Kezess ficou ali mais um pouco. Depois virou e foi atrás do Windsom, que estava esperando na porta com o vaso.
+Pouco depois, o Kezess virou-se e seguiu o Windsom, que já esperava junto à porta com o vaso nos braços.
 
-Lá embaixo, na rua estreita, a porta da casa pequena continuava fechada. Ninguém tinha entrado nela ainda. Ninguém tinha saído.
+Lá embaixo, na rua estreita, a porta da casa pequena continuava fechada. Ninguém ainda havia entrado ou saído pela calçada.
 
-Mas a cortina da janela, no andar de cima, se mexeu. Só um pouco. Como se alguém lá dentro tivesse acabado de abrir um armário que dava para outro lugar.
+Mas a cortina branca do segundo andar balançou devagar, como se alguém do lado de dentro tivesse acabado de abrir um armário que dava para outro lugar.
 
 <!-- fim do capítulo 1 -->
 
@@ -700,85 +692,85 @@ Mas a cortina da janela, no andar de cima, se mexeu. Só um pouco. Como se algu�
 
 ### Sessenta e oito
 
-O Shockwave leu a lista às nove da manhã do segundo dia, no hangar, com todo mundo de pé.
+Às nove da manhã do segundo dia, o Shockwave reuniu todo mundo de pé no hangar para ler a lista.
 
-Não foi ideia dele. O Slayer tinha mandado. Tinha descido do convés da ponte às oito, parado do lado do painel, e dito uma palavra só: lista. O Shockwave já tinha a lista pronta desde as três da manhã. Tinha refeito quatro vezes. Na quarta, tinha tirado dois nomes e posto um de volta.
+Não partira dele. Às oito, o Slayer descera da ponte, parara ao lado do painel e soltara uma única palavra: *lista*. O Shockwave já a tinha pronta desde as três da madrugada — e refeita quatro vezes. Na quarta versão, cortara dois nomes e recolocara um.
 
 **Shockwave:**
 
-— A escola se chama Academia Kuoh. Fica a um quilômetro e duzentos metros da casa. Até pouco tempo atrás era só para meninas. Agora aceita os dois. Está no fim do ano letivo, a poucas semanas das férias de verão. Uma escola no fim do ano aceita transferência sem fazer muita pergunta, porque a secretaria está cansada.
+— A escola chama-se Academia Kuoh. Fica a um quilômetro e duzentos metros da casa. Até pouco tempo atrás aceitava apenas alunas; agora é mista. Estamos no fim do ano letivo, a poucas semanas das férias de verão. Nessa altura do calendário, a secretaria aceita transferências sem fazer perguntas demais, porque está exausta.
 
 **V:**
 
-— E porque os papéis estão perfeitos.
+— E porque os papéis estão impecáveis.
 
 **Shockwave:**
 
-— E porque os papéis estão perfeitos.
+— E porque os papéis estão impecáveis.
 
-Ele apertou um botão no painel de pulso. Na tela grande apareceu uma coluna de nomes.
-
-**Shockwave:**
-
-— Quem vai como aluno. Não tem discussão. O Slayer já aprovou.
-
-O hangar ficou quieto. Ele começou.
+Ele acionou o painel de pulso, e uma longa coluna de nomes preencheu a tela principal.
 
 **Shockwave:**
 
-— ALFA. Slayer. Master Chief. Sung Jin-Woo. Shirou Emiya. Saber. Dante. Vergil. Price. MacTavish. Riley. Redfield. Kennedy. Wesker.
+— Estes irão como alunos. Sem discussão. O Slayer já validou cada nome.
 
-O Soap olhou para o Price.
+O hangar ficou quieto. Ele começou a leitura.
+
+**Shockwave:**
+
+— ALFA: Slayer, Master Chief, Sung Jin-Woo, Shirou Emiya, Saber, Dante, Vergil, Price, MacTavish, Riley, Redfield, Kennedy, Wesker.
+
+O Soap virou o pescoço para o Price.
 
 **Soap:**
 
-— A gente vai pra escola, capitão?
+— Escola, capitão? Nós vamos mesmo voltar para a escola?
 
 **Price:**
 
-— A gente vai pra escola, Soap.
+— Vamos para a escola, Soap.
 
 **Soap:**
 
-— Eu tenho trinta e poucos anos.
+— Eu passei dos trinta faz tempo.
 
 **Price:**
 
-— A camuflagem não sabe disso.
+— A camuflagem não tem certidão de nascimento.
 
-O Wesker, de óculos escuros, no canto da ALFA, não disse nada. Só ajeitou a lente com um dedo, devagar, como quem acabou de ouvir uma piada que não achou engraçada e resolveu guardar para depois.
+No canto da ALFA, o Wesker não disse uma palavra. Apenas ajeitou os óculos escuros com um dedo, lento, com a expressão de quem ouvira uma piada sem graça e resolvera anotar o nome do autor para depois.
 
 **Shockwave:**
 
-— A equipe do Arthur. Arthur Leywin. Tessia Eralith. Stannard. Caria. Darvus. Elijah. Kathyln Glayder. Curtis Glayder. Kezess Indrath. Windsom. Os quatro Shadowkeepers de linha verde ficam na casa. Não passam por aluno.
+— Equipe do Arthur: Arthur Leywin, Tessia Eralith, Stannard, Caria, Darvus, Elijah, Kathyln Glayder, Curtis Glayder, Kezess Indrath e Windsom. Os quatro Shadowkeepers de linha verde permanecem na casa; não se passam por estudantes.
 
 O Darvus levantou a mão.
 
 **Darvus:**
 
-— Tem prova?
+— Vai ter prova?
 
 **Shockwave:**
 
-— Tem.
+— Vai.
 
 **Darvus:**
 
-— Eu retiro a pergunta e me arrependo de ter vindo.
+— Retiro a pergunta e já me arrependo da viagem.
 
-O Windsom, do lado da TANGO, com o vaso no braço, virou devagar para o Kezess.
+Ao lado da TANGO, o Windsom, com o vaso encaixado no braço, voltou-se devagar para o Kezess.
 
 **Windsom:**
 
-— O Lorde Indrath. Numa sala de aula.
+— O Lorde Indrath. Sentado numa sala de aula.
 
 **Kezess:**
 
-— Eu ouvi, Windsom.
+— Eu ouvi perfeitamente, Windsom.
 
 **Windsom:**
 
-— De uniforme.
+— De uniforme escolar.
 
 **Kezess:**
 
@@ -786,7 +778,7 @@ O Windsom, do lado da TANGO, com o vaso no braço, virou devagar para o Kezess.
 
 **Shockwave:**
 
-— A camuflagem vai mostrar dois alunos do terceiro ano. Primos. Recém-chegados da Escócia. Calados.
+— A camuflagem projetará dois alunos do terceiro ano. Primos, recém-chegados da Escócia. Reservados.
 
 **Windsom:**
 
@@ -794,65 +786,61 @@ O Windsom, do lado da TANGO, com o vaso no braço, virou devagar para o Kezess.
 
 **Shockwave:**
 
-— O vaso fica em casa.
+— Fica na casa.
 
-O Windsom olhou para o vaso como quem acabou de ouvir uma notícia muito triste. O Kezess, do lado dele, quase sorriu.
+O Windsom olhou para a planta com o pesar de quem recebe um boletim de luto. Ao lado dele, o Kezess quase sorriu.
 
 **Shockwave:**
 
-— BRAVO. Ford Brody. Russell Hampton. Tre Morales. Agente Quarenta e Sete. Sam Fisher. Victor Troska. Ben Kerry. David Armstrong. Matthew Cooper. Nathan MacDade.
+— BRAVO: Ford Brody, Russell Hampton, Tre Morales, Agente Quarenta e Sete, Sam Fisher, Victor Troska, Ben Kerry, David Armstrong, Matthew Cooper, Nathan MacDade.
 
-O 47 não mexeu um músculo. O Sam Fisher coçou o queixo com barba de três dias e falou, baixo, para o Brody:
+O 47 permaneceu pétreo. Sam Fisher coçou a barba rala de três dias e resmungou baixo para Brody:
 
 **Sam Fisher:**
 
-— Eu já me infiltrei em embaixada, em navio, em prisão de segurança máxima. Nunca numa sala de aula.
+— Já me infiltrei em embaixada, cargueiro e prisão de segurança máxima. Nunca numa sala de aula.
 
 **Ford Brody:**
 
-— Dizem que é pior.
+— Dizem que o ensino médio é mais hostil.
 
 **Shockwave:**
 
-— JULIETT. Tatsuya Shiba. Miyuki Shiba. Erika Chiba. Leonhard Saijou. Mikihiko Yoshida. Mizuki Shibata. Honoka Mitsui. Shizuku Kitayama. Mayumi Saegusa. Masaki Ichijou. Angelina Kudou Shields.
+— JULIETT: Tatsuya Shiba, Miyuki Shiba, Erika Chiba, Leonhard Saijou, Mikihiko Yoshida, Mizuki Shibata, Honoka Mitsui, Shizuku Kitayama, Mayumi Saegusa, Masaki Ichijou, Angelina Kudou Shields.
 
-A JULIETT inteira se olhou. Eles eram, de longe, os que menos iam precisar fingir. Já tinham sido alunos a vida inteira. A Erika bateu palma uma vez, animada. O Tatsuya só fez que sim com a cabeça.
+A equipe inteira trocou olhares aliviados. Eram, de longe, os únicos ali que sabiam exatamente o que fazer com uma carteira escolar. Erika bateu uma palma animada; Tatsuya apenas assentiu.
 
 **Shockwave:**
 
-— LIMA. Anos Voldigoad. Misha Necron. Sasha Necron. Lay Glanzudlii. Misa Ilioroagu. Eleonore Bianca. Shin Reglia. Reno.
+— LIMA: Anos Voldigoad, Misha Necron, Sasha Necron, Lay Glanzudlii, Misa Ilioroagu, Eleonore Bianca, Shin Reglia, Reno.
 
-O Anos sorriu. Ele tinha um jeito de sorrir que parecia que tinha acabado de ganhar alguma coisa.
+O Anos sorriu como quem acabara de ganhar uma aposta fácil.
 
 **Anos:**
 
-— Uma academia. Ótimo. Eu já fui diretor, já fui aluno e já fui reprovado numa prova de aptidão por ser forte demais. Conheço o lugar.
+— Uma academia. Perfeito. Já fui diretor, já fui aluno e já reprovei num teste de aptidão por força excessiva. Conheço o terreno.
 
 **Sasha:**
 
-— Você não foi reprovado. O instrumento quebrou.
+— Você não reprovou, Anos. O cristal de medição explodiu.
 
 **Anos:**
 
-— Dá no mesmo, para quem estava corrigindo.
+— Para quem tinha que dar a nota, deu no mesmo.
 
 **Shockwave:**
 
-— PAPA. Rokuro Enmado. Benio Adashino. Shimon Ikaruga. Mayura. Kamui.
+— PAPA: Rokuro Enmado, Benio Adashino, Shimon Ikaruga, Mayura, Kamui. QUEBEC: Lindow Amamiya, Lenka Utsugi, Soma Schicksal, Alisa Ilinichina Amiella, Kota Fujiki, Sakuya Tachibana, Iroha.
+
+Kota comemorou com um soco no ar; Soma revirou os olhos tão forte que quase deu para ouvir.
+
+O Shockwave fez uma breve pausa e voltou o visor para o grupo de farda cinza e verde junto ao Chris Redfield, perto da saída do convés três.
 
 **Shockwave:**
 
-— QUEBEC. Lindow Amamiya. Lenka Utsugi. Soma Schicksal. Alisa Ilinichina Amiella. Kota Fujiki. Sakuya Tachibana. Iroha.
+— E o esquadrão Hound Wolf: Canino, Lobo, Tundra e Night Hawk.
 
-O Kota, da QUEBEC, deu um soquinho no ar. O Soma revirou os olhos tão alto que deu para ouvir.
-
-O Shockwave parou. Olhou a lista. Olhou para o canto do hangar, perto da porta do convés três, onde quatro pessoas de farda cinza e verde estavam de pé, ao lado do Chris Redfield.
-
-**Shockwave:**
-
-— E o esquadrão Hound Wolf. Canino. Lobo. Tundra. Night Hawk.
-
-O Chris virou a cabeça para os quatro. A Tundra, de braços cruzados, levantou as sobrancelhas. O Canino deu um meio sorriso torto.
+Chris olhou para os quatro. Tundra ergueu as sobrancelhas de braços cruzados; Canino soltou um sorriso torto.
 
 **Lobo:**
 
@@ -864,65 +852,63 @@ O Chris virou a cabeça para os quatro. A Tundra, de braços cruzados, levantou 
 
 **Night Hawk:**
 
-— Eu vou ficar no telhado.
+— Eu fico no telhado.
 
 **Chris:**
 
-— Você vai ficar na sala.
+— Você fica na carteira.
 
 O Shockwave baixou o braço.
 
 **Shockwave:**
 
-— Sessenta e oito alunos transferidos. Distribuídos em várias turmas e anos diferentes, para não chamar atenção. Ninguém fica na mesma sala que mais de cinco do próprio grupo.
+— Ao todo, sessenta e oito alunos transferidos, distribuídos entre turmas e séries distintas para não concentrar suspeita. Ninguém dividirá sala com mais de cinco colegas da própria força.
 
 **Price:**
 
-— Sessenta e oito alunos novos numa escola, todos na mesma semana. Isso chama atenção, Shockwave.
+— Sessenta e oito matrículas novas na mesma semana ainda chamam atenção, Shockwave.
 
 **Shockwave:**
 
-— Chama. Mas chama do jeito certo. Vão achar que é um programa de intercâmbio. A secretaria já recebeu uma carta de um programa de intercâmbio. O programa de intercâmbio não existe. A carta existe.
+— Chamam, mas pelo motivo certo. A diretoria acredita tratar-se de um programa de intercâmbio internacional. O programa não existe; o ofício timbrado já chegou lá.
 
 **V:**
 
-— Tem logotipo e tudo. Eu caprichei no logotipo.
+— Tem brasão, carimbo e telefone de contato. Caprichei no logotipo.
 
 ### O braço
 
-Depois da lista, o Shockwave pediu que todos os sessenta e oito viessem até a mesa comprida no meio do hangar.
+Encerrada a chamada, o Shockwave conduziu os sessenta e oito até uma mesa comprida no centro do hangar.
 
-Em cima dela, em fileiras certinhas, tinha sessenta e oito caixas pretas do tamanho de um livro. E, do lado de cada uma, uma caixa menor, laranja e branca.
+Alinhadas sobre o tampo havia sessenta e oito caixas pretas do tamanho de livros médios e, ao lado de cada uma, uma caixinha menor em laranja e branco.
 
-O Shockwave pegou uma das pretas e abriu.
-
-Dentro tinha uma luva sem dedos. Preta, fosca, de um material que parecia couro e não era. Do pulso até o meio do antebraço, ela tinha uma placa curva e fina, com uma tela que acendia quando alguém chegava perto, mostrando umas linhas azuis.
+Ele abriu uma das pretas. Dentro descansava uma luva sem dedos, preta e fosca, num tecido sintético parecido com couro. Do punho até a metade do antebraço estendia-se uma placa curva e fina, cuja tela se iluminava com linhas azuis finas à aproximação da mão.
 
 **Shockwave:**
 
-— Data Glove. Vocês vão usar o tempo todo. É ela que controla tudo. Comunicação com a nave, mapa, localização de cada um de vocês. E a camuflagem.
+— Data Glove. Uso contínuo. Controla a comunicação com a nave, o mapa, a posição de cada equipe e a camuflagem óptica.
 
-Ele calçou a luva na própria mão, que era grande demais para ela, e a luva se ajustou sozinha. Ficou do tamanho certo.
+Ele vestiu a peça na própria mão descomunal; o material contraiu-se e esticou-se até ajustar-se como segunda pele.
 
 **Shockwave:**
 
-— Dois toques na placa, a camuflagem liga. Dois toques de novo, a camuflagem desliga. Segurar o dedo três segundos em cima da placa, ela chama a casa. Não tirem. Não emprestem. Não deixem ninguém daqui encostar.
+— Dois toques na placa ligam a camuflagem; outros dois desligam. Pressionar por três segundos chama o suporte da casa. Não retirem, não emprestem e não deixem ninguém daquele mundo encostar nela.
 
-O Soap pegou uma, calçou e ficou virando o braço, olhando a tela.
+O Soap calçou a dele e ficou girando o antebraço diante dos olhos.
 
 **Soap:**
 
-— Isso é igual àquele troço que a gente via nos filmes, capitão. Os soldados do futuro com o computador no braço.
+— Parece coisa daqueles filmes de soldado do futuro com computador no braço, capitão.
 
 **Price:**
 
-— Você é um soldado do futuro, Soap. Pelo menos para esse mundo aqui.
+— Para o pessoal lá de baixo, Soap, você é um soldado do futuro.
 
 **Shockwave:**
 
-— Se alguém tirar a luva com a camuflagem ligada, a camuflagem cai. Se a luva quebrar, a camuflagem cai. Se a luva ficar sem energia, o que não vai acontecer, a camuflagem cai. Repitam comigo: a luva não sai do braço.
+— Se removerem a luva com a camuflagem ativa, a projeção cai. Se a luva partir, cai. Se falhar a energia — o que não ocorrerá —, cai. Repitam comigo: a luva não sai do braço.
 
-**Sessenta e oito vozes, mais ou menos juntas:**
+**Sessenta e oito vozes, quase em coro:**
 
 — A luva não sai do braço.
 
@@ -930,49 +916,47 @@ O Soap pegou uma, calçou e ficou virando o braço, olhando a tela.
 
 — E a caixinha laranja?
 
-O Shockwave pegou a caixa menor e abriu.
-
-Dentro tinha um aparelho do tamanho de um celular grosso. Branco e laranja, com uma telinha, uns botões e um direcional em cima. Parecia um brinquedo. Não era.
+O Shockwave abriu o estojo menor, revelando um aparelho compacto do tamanho de um celular espesso, branco e laranja, com visor pequeno, botões táteis e um direcional simples. Tinha cara de brinquedo, mas não era.
 
 **Shockwave:**
 
-— Flipper One. Um computador de bolso, desses que o pessoal desse mundo usa para mexer em rede e em sinal. Aqui ele vem modificado. O V cuida de cada um.
+— Flipper One. Um dispositivo portátil usado por técnicos deste mundo para leitura de redes e frequências, porém reconstruído aqui dentro. O V administra a ligação de cada unidade.
 
 **V:**
 
-— Cada um de vocês leva um. Ele conversa com a luva, conversa com a rede daqui, conversa comigo. Se alguma câmera da escola resolver gravar coisa que não devia, o Flipper resolve antes de virar problema. Se alguém precisar abrir uma porta trancada, também resolve.
+— Cada um leva o seu no bolso. Ele conversa com a luva, conversa com a rede local e conversa comigo. Se alguma câmera da escola tentar guardar algo que não deve, o Flipper apaga antes de virar arquivo. Se precisarem abrir uma porta trancada, ele resolve.
 
 **Price:**
 
-— Ninguém precisa abrir porta trancada.
+— Ninguém aqui precisa arrombar porta nenhuma.
 
 **V:**
 
-— Hoje não.
+— Hoje, não.
 
-O Chief pegou a luva dele, olhou, e não calçou. Ficou segurando um tempo.
-
-**Chief:**
-
-— A minha armadura vai ficar embaixo.
-
-**Shockwave:**
-
-— Vai. A camuflagem não tira nada. Ela só mostra outra coisa por cima. Você vai continuar com dois metros e dez e meia tonelada de armadura, e quem olhar vai ver um aluno alto do terceiro ano.
+O Chief segurou a própria luva na palma aberta por alguns segundos antes de vesti-la.
 
 **Chief:**
 
-— E se alguém esbarrar em mim?
+— Minha armadura continua por baixo.
 
 **Shockwave:**
 
-— Vai achar que esbarrou num aluno muito forte.
+— Continua. A projeção não remove massa nem volume; apenas desenha outra imagem ao redor. Você seguirá com dois metros e dez e meia tonelada de Mjolnir. Quem olhar verá apenas um estudante muito alto do terceiro ano.
 
-O Shockwave virou o olho único para o hangar inteiro.
+**Chief:**
+
+— E se alguém esbarrar em mim no corredor?
 
 **Shockwave:**
 
-— Isso vale para todos. Ninguém tira nada. Armadura, farda, traje, colete, máscara, arma. Tudo continua no corpo de vocês, do jeito que está agora. A camuflagem só desenha um aluno da Kuoh por cima. O uniforme da escola vocês nem vão vestir. Ele não existe. Quem olhar vai ver um.
+— Pensará que esbarrou num rapaz com ombros muito sólidos.
+
+O olho único percorreu a fila inteira.
+
+**Shockwave:**
+
+— A regra vale para todos. Armadura, colete, farda, máscara, coldre, bainha. Tudo permanece no corpo como está agora. Vocês sequer vestirão um uniforme escolar real; a luva projeta o tecido por cima.
 
 **Ghost:**
 
@@ -984,57 +968,53 @@ O Shockwave virou o olho único para o hangar inteiro.
 
 **V:**
 
-— E o Dante já me pediu para a camuflagem dele mostrar o casaco vermelho por cima do uniforme. O Vergil pediu o azul. O Price pediu o chapéu. Eu deixei. A escola vai achar que é rebeldia.
+— O Dante pediu para a projeção dele manter um casaco vermelho por cima do uniforme. O Vergil pediu o azul. O Price exigiu o chapéu. Eu liberei. A coordenação vai achar que é rebeldia juvenil.
 
 **Price:**
 
-— É rebeldia.
+— E é rebeldia.
 
-O Slayer, de pé atrás da mesa, pegou a dele por último. Calçou em cima da luva da armadura. Bateu dois toques na placa.
+Por último, o Slayer pegou o próprio equipamento atrás da mesa, calçou a luva por cima da manopla da armadura Praetor e deu dois toques na placa.
 
-E, no lugar do Slayer, ficou um rapaz alto, magro, de cabelo escuro e uniforme de escola, com o rosto meio de lado, virado para a janela. Calado. Sem expressão nenhuma. Um aluno que ninguém repararia duas vezes.
+Onde havia o gigante blindado surgiu um rapaz alto, esguio, de cabelos escuros e uniforme da Kuoh, o rosto meio virado de lado em direção às vigias do hangar, quieto, sem expressão alguma — o tipo de aluno em quem ninguém repara duas vezes no corredor.
 
-O hangar inteiro ficou olhando.
+O hangar inteiro ficou olhando em silêncio.
 
 **Dante:**
 
-— Que coisa mais triste.
+— Que figura mais deprimente.
 
 **Vergil:**
 
-— Ficou ótimo.
+— Ficou excelente.
 
-O rapaz alto não respondeu. Dois toques. E o Slayer estava de volta, de capacete, como sempre.
+O estudante alto não respondeu. Deu dois toques no antebraço, e o Slayer voltou a ocupar o espaço, de capacete verde e armadura pesada.
 
 ### Primeiro dia
 
-No terceiro dia, às sete e quarenta da manhã, a porta da casa pequena da rua estreita abriu.
+No terceiro dia, às sete e quarenta da manhã, a porta da pequena casa na rua estreita se abriu.
 
-Saiu um aluno. Depois outro. Depois um grupo de quatro. Depois mais.
+Saiu um rapaz alto. Depois uma moça loira. Depois um garoto de cabelos claros e outra garota de fios prateados. Em seguida vieram um jovem de cabelo branco e casaco vermelho com ar de quem achava graça da situação e outro idêntico, de casaco azul, logo atrás sem trocar palavra com o primeiro.
 
-A rua era curta. Tinha nove casas de cada lado. Às sete e quarenta, a senhora da casa da esquina estava regando as plantas, como fazia todo dia. Ela viu a porta da casa nova abrir e ficou contente, porque fazia meses que aquela casa estava vazia e ela gostava de vizinho.
+E a fila continuou saindo.
 
-Viu sair um rapaz alto. Depois uma moça loira. Depois um menino de cabelo branco e uma moça de cabelo prateado. Depois um rapaz de cabelo branco, magro, de casaco vermelho, com cara de quem estava achando graça de tudo. Depois outro rapaz de cabelo branco, de casaco azul, que andava atrás dele sem falar com ele.
+A rua tinha só nove casas de cada lado. Àquela hora, a senhora da esquina regava os vasos da calçada como fazia toda manhã. Ficou contente quando a porta se abriu — a casa estava fechada havia meses, e ela apreciava movimento na vizinhança.
 
-Depois mais.
+Contou vinte. Depois trinta. Trinta e cinco.
 
-Ela parou de regar. Ficou contando com a mangueira na mão, molhando o pé.
+Quando o quadragésimo estudante pisou na calçada, ela fechou a torneira com a mangueira pingando nos próprios pés, concluiu que o sol da manhã lhe pregava peças na vista e entrou depressa para tomar o remédio da pressão.
 
-Vinte. Trinta. Trinta e cinco.
+No porão, o portal azul girava sem parar: do lado do hangar havia fila ordenada; do lado da rua, os alunos saíam pela porta da frente como se aquela residência modesta tivesse quatro quarteirões de fundo — o que, de certa forma, era verdade.
 
-Na quadragésima pessoa ela desistiu de contar, achou que tinha se confundido com o sol, e foi para dentro tomar o remédio da pressão.
-
-Lá dentro da casa, no porão, o portal azul girava sem parar. Do lado da nave, o hangar tinha uma fila. Do lado da casa, a fila saía pela porta da frente como se a casa fosse muito maior por dentro do que por fora, o que era verdade.
-
-O Price foi o último a sair. Fechou a porta. Olhou para a rua. Viu a mangueira jogada no chão, a água correndo para o bueiro, e a porta da casa da esquina fechando devagar.
+Price foi o último a cruzar o batente. Puxou a porta, olhou para a mangueira abandonada na calçada da esquina e para a cortina da vizinha se fechando devagar.
 
 **Price (pela luva):**
 
-— Shockwave, a gente devia ter saído em grupos menores.
+— Shockwave, amanhã precisamos dividir essas saídas.
 
-**Shockwave (pela luva):**
+**Shockwave (pelo comunicador da luva):**
 
-— Anotado. A partir de amanhã, três portas de saída. A da frente, a dos fundos e a da garagem. E intervalos de quatro minutos.
+— Registrado. A partir de amanhã operaremos três saídas: porta frontal, fundos e garagem, em intervalos de quatro minutos.
 
 **Price:**
 
@@ -1042,129 +1022,83 @@ O Price foi o último a sair. Fechou a porta. Olhou para a rua. Viu a mangueira 
 
 **Shockwave:**
 
-— Vai ter, amanhã.
+— Terá amanhã.
 
-### A carteira vazia
-
-Na sala de aula, uma professora escrevia o próprio nome no quadro. A turma ainda conversava quando ela se virou.
-
-— Antes de começarmos, quero lembrar uma coisa. Para quem chegou hoje, tudo aqui é novo. Para quem já estudava aqui, algumas coisas também vão mudar. Espero que tenham paciência uns com os outros.
-
-Uma menina da primeira fila levantou a mão.
-
-— Professora, os alunos novos vão ficar até o fim do ano?
-
-— Ainda não sei. Mas hoje eles estão aqui. E hoje isso basta.
-
-A resposta pareceu simples demais para Arthur. Ele tinha passado tanto tempo pensando no que aconteceria depois que quase havia esquecido a possibilidade de existir um dia sem uma decisão definitiva.
-
-Na carteira ao lado, um estudante tentava encontrar uma página do livro. Arthur indicou o número. O rapaz agradeceu e voltou a escrever.
-
-Foi só isso.
-
-Nenhum título. Nenhuma pergunta sobre sua família. Nenhuma expectativa de que ele soubesse mais do que os outros.
-
-Quando a professora distribuiu uma atividade em duplas, Arthur descobriu que o colega gostava de desenhar e detestava matemática. Descobriu também que havia uma festa da escola no calendário, embora ninguém soubesse ainda o que a turma faria.
-
-— Você tem alguma ideia? — perguntou o rapaz.
-
-Arthur olhou para a folha em branco.
-
-— Ainda não.
-
-— Então somos dois.
-
-Pela primeira vez naquela manhã, Arthur achou que não saber a resposta podia ser uma coisa perfeitamente aceitável.
-
-No intervalo, a professora permaneceu na sala, organizando os livros que sobraram. Havia mais nomes para aprender, mais cadernos para conferir e mais dúvidas do que ela esperava encontrar naquela semana. Ainda assim, quando uma aluna voltou para perguntar onde ficava a biblioteca, ela deixou os livros de lado e explicou.
-
-A escola não era apenas um lugar novo para os recém-chegados. Era um lugar antigo para centenas de pessoas que precisariam aprender a dividir seus dias com eles.
-
-Arthur guardou essa ideia quando saiu da sala. Talvez conhecer aquele mundo começasse por descobrir o que a sua chegada significava para quem já morava nele.
+Para quem nunca sentara numa carteira comum — ou já esquecera havia décadas como era esse tipo de rotina —, as primeiras horas de aula trouxeram uma estranheza silenciosa. Na turma de Arthur, uma professora apresentou os novos alunos com naturalidade, sem pedir explicações sobre família ou origem, e um colega da fila ao lado pediu ajuda para achar a página do livro antes de comentar sobre uma atividade em dupla e um festival que se aproximava no calendário. Sem títulos, sem alarde, sem cobrança. Arthur ficou olhando para a folha aberta por um momento antes de responder que também não tinha ideias para o trabalho — e percebeu que, ali dentro, não saber todas as respostas não provocava crise nenhuma.
 
 ### A sacada
 
-A Academia Kuoh tinha dois prédios. O novo, grande, branco, com as salas de aula, onde ficavam os alunos todos. E o velho, no fundo do terreno, atrás de umas árvores, de madeira escura, que quase ninguém usava e que tinha fama de assombrado.
+A Academia Kuoh dividia-se em dois prédios: o novo, amplo e claro, onde funcionavam as salas de aula, e o antigo, escondido atrás das árvores no fundo do terreno, construído em madeira escura e cercado por boatos de assombração.
 
-No segundo andar do prédio velho, numa sala com cortina pesada, sofá de couro e um círculo mágico desenhado no chão que ninguém de fora tinha visto, ficava o Clube de Pesquisa do Oculto.
+No segundo andar do prédio velho, atrás de cortinas pesadas, sofás de couro e um círculo mágico oculto sob o assoalho, ficava o Clube de Pesquisa do Oculto.
 
-E, na sacada estreita do lado de fora dessa sala, às sete e cinquenta e dois da manhã, a Rias Gremory estava de pé, com uma xícara de chá na mão, olhando o portão da escola.
+Às sete e cinquenta e dois da manhã, Rias Gremory apoiava-se na sacada estreita do clube, segurando uma xícara de chá enquanto observava o portão principal lá embaixo. Tinha o hábito de fazer isso de vez em quando: gostava da agitação matinal dos alunos, daquela normalidade humana que aprendera a estimar sem saber exatamente quando começara.
 
-Ela fazia isso de vez em quando. Gostava de ver os alunos chegando. Gostava da escola de manhã. Era uma das poucas coisas daquele mundo humano que ela tinha começado a amar sem perceber quando.
+O portão estava movimentado como de costume.
 
-O portão estava cheio. Como sempre.
+Mas, atravessando o fluxo desordenado de uniformes, vinha gente demais andando do jeito errado.
 
-E, no meio da multidão de uniformes iguais, vinha um grupo que não era como sempre.
+Não era só a quantidade — e eram muitos, muito mais do que cinco ou dez. Era a cadência. Enquanto os estudantes comuns corriam com a mochila num ombro só ou mastigavam pão atrasados, os recém-chegados entravam em trios e quartetos espaçados por intervalos quase idênticos, sem pressa nem atraso, como se uma régua invisível medisse a distância entre cada grupo.
 
-Eram muitos. Muitos mesmo. Ela não sabia quantos, mas não eram cinco nem dez. Entravam pelo portão em pequenos grupos, em fila, sem pressa e sem atraso. E era isso que tinha chamado a atenção dela primeiro. Não o número. O jeito.
+Rias tomou um gole de chá e franziu a testa.
 
-Os alunos normais chegavam de qualquer jeito. Correndo, conversando, comendo pão, com a mochila num ombro só. Esses chegavam em grupos de três e quatro, com a mesma distância entre um grupo e outro. Como se alguém tivesse medido.
+Um rapaz de cabelo branco passou usando um casaco vermelho proibido pelo código da escola, rindo de algo; logo atrás vinha outro de cabelo igualmente branco e casaco azul, o rosto fechado. Uma jovem loira de olhos verdes conversava baixo com um rapaz ruivo. Atrás deles, quatro jovens de corte curto e postura rígida seguiam os passos de um homem mais velho com chapéu de pescador.
 
-A Rias tomou um gole de chá e franziu a testa.
+Espera. Um homem mais velho?
 
-Um rapaz de cabelo branco e casaco vermelho, que não devia estar de casaco vermelho porque não era uniforme, entrou rindo de alguma coisa. Outro rapaz de cabelo branco, de casaco azul, vinha atrás dele, sem rir. Uma moça de cabelo loiro e olhos verdes vinha conversando baixo com um rapaz ruivo. Um grupo de quatro, de cabelo curto e jeito de quem acordava cedo a vida inteira, vinha atrás de um homem mais velho de chapéu de pescador.
+Rias piscou.
 
-Espera. Homem mais velho?
+E por uma fração ínfima de segundo — curta demais para medir, longa demais para esquecer — a entrada da Academia Kuoh mudou diante dos seus olhos.
 
-A Rias piscou.
+O rapaz de chapéu de pescador desapareceu, revelando um homem na casa dos cinquenta anos, bigode espesso, colete tático e um fuzil atravessado no peito. O garoto de casaco vermelho carregava uma espada maior que o próprio tronco nas costas. A loira vestia armadura. E, no centro da multidão, erguia-se uma figura enorme em placas verdes e visor dourado espelhado, sólida como um tanque que aprendera a caminhar.
 
-E, por um instante, por menos que um instante, por um pedaço de tempo tão pequeno que ela nunca ia conseguir dizer quanto, o portão da Academia Kuoh mudou.
+Rias abriu os olhos por completo.
 
-O homem de chapéu de pescador não era um aluno. Era um homem de cinquenta anos, de bigode, de colete tático, com um fuzil atravessado no peito.
+O portão voltara ao normal. Mochilas, cadernos, uniformes idênticos. O homem de bigode era apenas um veterano sonolento do terceiro ano; o casaco vermelho carregava uma alça de bolsa comum; a figura verde reduzira-se a um rapaz excepcionalmente alto caminhando sem pressa pelo pátio.
 
-O rapaz de casaco vermelho tinha uma espada nas costas maior que ele.
-
-A moça loira estava de armadura.
-
-E, no meio de todos eles, mais alto que todos, tinha uma coisa verde. Grande. De capacete espelhado dourado. Como uma armadura que andava sozinha.
-
-A Rias abriu os olhos de novo.
-
-O portão estava normal. Alunos. Uniformes. Mochilas. O homem de chapéu de pescador era um aluno do terceiro ano, de cabelo castanho e cara de sono. O rapaz de casaco vermelho tinha uma mochila. A moça loira estava de uniforme. E o aluno alto, enorme, que ela tinha visto de verde, era só um aluno alto, enorme, de uniforme, caminhando devagar.
-
-A xícara tremeu na mão dela. Um pouco de chá caiu no pires.
+A mão de Rias tremeu o suficiente para derramar um filete de chá no pires.
 
 ### O que a camuflagem foi feita para fazer
 
-Na Infinity, no convés da ponte, uma linha vermelha pequena acendeu num canto da tela do Shockwave e apagou.
+Na ponte da Infinity, uma linha vermelha fina piscou no canto do monitor do Shockwave e apagou em seguida.
 
-Ele viu. Ele via tudo.
-
-**Shockwave:**
-
-— Falha de zero vírgula zero quatro segundos. Setor do portão. Uma observadora.
-
-O Slayer, de pé atrás dele, não disse nada.
+Ele não perdeu o registro.
 
 **Shockwave:**
 
-— Não é defeito.
+— Oscilação de zero vírgula zero quatro segundos. Setor do portão. Uma única observadora.
 
-Ele abriu outra tela. Nela, uma figura em vermelho, de longe, numa sacada de um prédio de madeira. Em volta da figura, uma névoa que os sensores comuns não pegavam e que os sensores do Shockwave só pegavam porque ele tinha passado a noite inteira aprendendo a pegar.
+O Slayer, imóvel atrás da estação de comando, não disse nada.
 
 **Shockwave:**
 
-— A camuflagem óptica foi feita para enganar olhos. Mas eu ajustei para esse mundo. Para enganar olhos e também os sentidos que os olhos daqui têm a mais. Os sentidos dos que enxergam o que os outros não enxergam.
+— Não se trata de defeito estrutural.
+
+Tocou um comando e abriu outra janela. A câmera de longo alcance mostrava uma jovem de cabelos carmesim na sacada do prédio de madeira, rodeada por uma névoa energética sutil que sensores convencionais jamais captariam — mas que os filtros do Shockwave haviam aprendido a isolar durante a madrugada.
+
+**Shockwave:**
+
+— A projeção óptica engana olhos humanos. Para este mundo, adicionei compensação contra percepção sobrenatural. Contudo, quando essa observadora concentra a visão e pisca, o sistema tenta recalibrar para os sentidos dela e atrasa uma fração de segundo. Os humanos ao lado dela não enxergam absolutamente nada.
 
 **Slayer:**
 
-— E ela enxerga.
+— Ela enxerga.
 
 **Shockwave:**
 
-— Ela enxerga muito. Quando ela olha com atenção, e pisca, a camuflagem tenta se ajustar a ela e erra por uma fração de segundo. Só para ela. Os humanos comuns, do lado dela, não veem nada. Nunca vão ver.
+— Enxerga com nitidez incomum.
 
 **Slayer:**
 
-— Corrige?
+— Vai corrigir?
 
-O Shockwave ficou um tempo calado.
+O Shockwave demorou alguns segundos antes de responder.
 
 **Shockwave:**
 
-— Dá. Mas para corrigir eu preciso saber exatamente o que ela é. E para saber, eu preciso que ela continue olhando.
+— Posso corrigir. Mas, para fechar essa brecha em definitivo, preciso identificar com exatidão a natureza energética dela. E, para mapear isso, preciso que continue olhando.
 
-O Slayer olhou para a figura vermelha na tela, pequena, com a xícara na mão.
+O Slayer observou a silhueta pequena na tela, com a xícara ainda erguida na varanda de madeira.
 
 **Slayer:**
 
@@ -1172,29 +1106,29 @@ O Slayer olhou para a figura vermelha na tela, pequena, com a xícara na mão.
 
 ### Quem são
 
-A Akeno Himejima entrou na sala do clube às sete e cinquenta e oito, com uma bandeja de chá nova, porque sabia que a primeira já devia ter esfriado.
+Às sete e cinquenta e oito, Akeno Himejima abriu a porta da sala do clube equilibrando uma nova bandeja de chá, certa de que a primeira já esfriara.
 
-Encontrou a Rias na porta da sacada, ainda de pé, ainda olhando o portão, que agora estava quase vazio. A xícara na mão. O chá no pires.
+Encontrou Rias ainda parada no batente da sacada, olhando para o portão agora quase deserto. O chá pingava devagar no pires.
 
 **Akeno:**
 
 — Buchou?
 
-A Rias não virou.
+Rias não se mexeu.
 
 **Akeno:**
 
 — Rias.
 
-A Rias virou. Estava com uma cara que a Akeno não via fazia muito tempo. Não era medo. Era aquela cara que ela fazia quando estava montando um problema na cabeça e ainda faltava uma peça.
+Quando Rias finalmente se voltou, trazia no rosto uma expressão que Akeno não via fazia meses — não era medo, e sim o vinco obstinado de quem monta um quebra-cabeça faltando uma peça central.
 
 **Rias:**
 
-— Akeno. Você sabia que hoje entraram alunos transferidos?
+— Akeno, você sabia que entraram alunos transferidos hoje?
 
 **Akeno:**
 
-— Ouvi falar. Um programa de intercâmbio, a secretaria disse. Vários de uma vez.
+— Ouvi comentar na secretaria. Um programa de intercâmbio, parece. Vieram vários juntos.
 
 **Rias:**
 
@@ -1202,21 +1136,13 @@ A Rias virou. Estava com uma cara que a Akeno não via fazia muito tempo. Não e
 
 **Akeno:**
 
-— Uns sessenta, eu acho.
+— Sessenta e poucos, pelo que disseram.
 
-A Rias olhou para o portão de novo. Vazio. O sino ia tocar em dois minutos.
-
-**Rias:**
-
-— Akeno.
-
-**Akeno:**
-
-— Sim?
+O sinal de início das aulas soaria em dois minutos. Rias lançou um último olhar ao portão vazio lá embaixo.
 
 **Rias:**
 
-— Quem são esses alunos novos?
+— Akeno... quem são esses alunos novos?
 
 <!-- fim do capítulo 2 -->
 
@@ -1224,13 +1150,11 @@ A Rias olhou para o portão de novo. Vazio. O sino ia tocar em dois minutos.
 
 ### O caminho mais longo
 
-A casa dos Hyoudou ficava a vinte minutos a pé da escola, se a pessoa fosse pelo caminho de sempre.
-
-A Rias, naquela tarde, não foi pelo caminho de sempre.
+A casa dos Hyoudou ficava a vinte minutos a pé da escola pelo trajeto habitual. Naquela tarde, porém, Rias ignorou a esquina de sempre e seguiu em frente.
 
 **Issei:**
 
-— Buchou, a gente virou errado.
+— Buchou, a gente passou da rua.
 
 **Rias:**
 
@@ -1238,33 +1162,29 @@ A Rias, naquela tarde, não foi pelo caminho de sempre.
 
 **Issei:**
 
-— A minha casa é pra lá.
+— A minha casa é pro outro lado.
 
 **Rias:**
 
-— Eu sei onde é a sua casa, Issei. Eu moro nela.
+— Eu sei onde fica a sua casa, Issei. Eu moro lá.
 
-O Issei Hyoudou coçou a cabeça e foi atrás. Ele tinha aprendido, depois de alguns meses vivendo com a Rias, que quando ela respondia assim, curto, era porque já tinha decidido alguma coisa e não ia explicar agora.
+O Issei coçou a nuca e acompanhou o passo. Depois de meses dividindo o mesmo teto, já sabia que quando Rias cortava o assunto desse jeito era porque tomara uma decisão que não pretendia explicar no meio da calçada. Ao lado dele, Asia segurava as alças da mochila com as duas mãos, olhando cada fachada nova com a curiosidade de quem ainda achava qualquer rua comum um passeio bonito.
 
-A Asia, do outro lado, segurava a alça da mochila com as duas mãos e olhava as casas, curiosa. Para a Asia, qualquer rua nova era uma rua bonita.
+Atravessaram uma avenida, dobraram duas esquinas e entraram numa travessa estreita de casas geminadas quase idênticas — um poste de luz na ponta, uma bicicleta apoiada contra o muro baixo.
 
-Eles atravessaram uma avenida, viraram duas esquinas e entraram numa rua estreita, de casas pequenas, todas parecidas. Um poste na esquina. Uma bicicleta encostada num muro.
+Rias desacelerou.
 
-A Rias diminuiu o passo.
+Do lado esquerdo, uma casa de dois andares exibia paredes claras, telhado escuro, portão baixo e um quadrado de grama aparada. Havia uma cortina branca no vidro de cima e, encostada à lateral, uma garagem que não constava em nenhum mapa antigo do bairro.
 
-No meio da rua, do lado esquerdo, tinha uma casa de dois andares, de parede clara e telhado escuro, com um portãozinho baixo e um pedaço de grama. Uma cortina na janela de cima. Do lado dela, pela entrada lateral, uma garagem que o Issei teria jurado que não estava ali, se tivesse passado por ali antes, o que ele nunca tinha.
+Quando se aproximavam da calçada, a porta da frente se abriu.
 
-A porta da frente abriu quando eles passavam.
+Saíram dois estudantes de uniforme da Kuoh: um rapaz ruivo de olhar calmo e uma moça de cabelos cinza-claros com uma discreta braçadeira verde na manga. Ambos inclinaram a cabeça em cumprimento educado e tomaram o rumo oposto da rua.
 
-Saíram dois alunos de uniforme da Kuoh. Um rapaz ruivo, de olhar tranquilo, e uma moça de cabelo cinza-claro, quase branco, com uma faixa verde na manga. Os dois cumprimentaram com a cabeça, educados, e foram embora andando para o outro lado da rua.
-
-A Rias cumprimentou de volta. O Issei também. A Asia acenou.
-
-E a Rias continuou andando, bem devagar, olhando para a casa até ela sumir atrás deles.
+Rias retribuiu o aceno. Issei respondeu também, e Asia ergueu a mão num gesto tímido. Só quando os dois dobraram a esquina é que Rias voltou a andar, devagar, olhando para trás até a casa desaparecer de vista.
 
 **Issei:**
 
-— Os transferidos moram aqui?
+— Os transferidos moram ali?
 
 **Rias:**
 
@@ -1272,7 +1192,7 @@ E a Rias continuou andando, bem devagar, olhando para a casa até ela sumir atr�
 
 **Issei:**
 
-— Quais?
+— Quais deles?
 
 **Rias:**
 
@@ -1280,19 +1200,19 @@ E a Rias continuou andando, bem devagar, olhando para a casa até ela sumir atr�
 
 ### Não faz sentido
 
-A Rias não falou nada até chegar em casa.
+Rias não abriu a boca até cruzar a porta dos Hyoudou.
 
-Tirou o sapato. Cumprimentou a mãe do Issei, que estava na cozinha e perguntou se ela ia querer o arroz do jeito de sempre. Subiu. Desceu de novo. E ficou de pé na sala, no meio do tapete, com os braços cruzados, olhando para a parede como se a parede tivesse feito alguma coisa para ela.
+Tirou os sapatos na entrada, respondeu com educação à mãe de Issei — que da cozinha perguntou se ela gostaria do arroz preparado como sempre —, subiu para deixar a bolsa e desceu logo depois. Parou no meio do tapete da sala, de braços cruzados, encarando a parede como se o papel de parede lhe devesse uma explicação.
 
-O Issei, sentado no sofá com um pacote de biscoito, ficou olhando para ela olhando para a parede.
+Issei, largado no sofá com um pacote de biscoitos, observou a cena mastigando devagar.
 
 **Issei:**
 
-— Buchou.
+— Buchou?
 
 **Rias:**
 
-— Não faz sentido.
+— Não faz sentido algum.
 
 **Issei:**
 
@@ -1308,145 +1228,143 @@ O Issei, sentado no sofá com um pacote de biscoito, ficou olhando para ela olha
 
 **Rias:**
 
-— Alunos transferidos. A Sona me mostrou a lista na hora do almoço. Sessenta e oito. Todos com o mesmo endereço.
+— Alunos transferidos. A Sona me mostrou os registros no horário do almoço. Sessenta e oito fichas. Todas com aquele mesmo endereço.
 
-Ela virou para ele.
+Ela girou nos calcanhares para encará-lo.
 
 **Rias:**
 
-— Aquela casa, Issei. Você viu. Dois andares. Uma sala embaixo, uma cozinha, talvez três quartos em cima. Talvez quatro, se forem pequenos. Quantas pessoas cabem numa casa daquelas?
+— Você viu o tamanho daquela casa, Issei. Dois andares. Uma sala pequena embaixo, cozinha e três ou quatro quartos em cima, no máximo. Quantas pessoas cabem ali dentro?
 
 **Issei:**
 
-— Sei lá. Cinco? Seis, apertado?
+— Sei lá. Cinco? Seis, se apertar?
 
 **Rias:**
 
 — Sessenta e oito.
 
-O Issei pensou um pouco. Pegou outro biscoito.
+Issei franziu a testa e pescou outro biscoito do pacote.
 
 **Issei:**
 
-— Vai ver eles dormem em beliche.
+— Vai ver colocaram beliches.
 
 **Rias:**
 
-— De quantos andares?
+— De dez andares?
 
 **Issei:**
 
-— Vai ver é tipo um albergue. Tipo aqueles hotéis de cápsula, que a pessoa dorme numa gaveta.
+— Ou aqueles hotéis cápsula, sabe? Que o pessoal dorme em gaveta empilhada.
 
 **Rias:**
 
-— Sessenta e oito gavetas em cento e poucos metros quadrados.
+— Sessenta e oito gavetas em pouco mais de cem metros quadrados.
 
 **Issei:**
 
-— Vai ver nem todos dormem lá. Vai ver o endereço é só pro papel.
+— Bom, então o endereço deve ser só de fachada pro papel. Metade deve morar em outro lugar.
 
-A Rias parou. Ficou olhando para ele. Ele achou que tinha dito alguma coisa inteligente e ficou um pouco orgulhoso.
+Rias parou por um instante, fitando-o séria. Issei quase se orgulhou de ter dado uma explicação decente.
 
 **Rias:**
 
-— Hoje, quando a gente passou, saíram dois. Às cinco e dez. Ontem, segundo a senhora da esquina, saíram mais de quarenta de manhã, de uma vez, pela porta da frente.
+— Quando passamos agora há pouco, às cinco e dez, saíram dois. Ontem de manhã, segundo a senhora que mora na esquina daquela rua, saíram mais de quarenta pessoas em fila pela mesma porta da frente.
 
 **Issei:**
 
-— Como você sabe da senhora da esquina?
+— Como é que você conhece a senhora da esquina?
 
 **Rias:**
 
-— A filha dela joga cartas com a sua mãe às quintas.
+— A filha dela joga cartas com a sua mãe toda quinta-feira.
 
-O Issei não tinha uma resposta para isso. A Rias suspirou, descruzou os braços e sentou na outra ponta do sofá.
+Issei não teve resposta pronta. Rias soltou o ar, descruzou os braços e afundou na outra ponta do sofá.
 
 **Rias:**
 
-— Eu estou exagerando, não estou?
+— Estou ficando paranoica, não estou?
 
 **Issei:**
 
-— Um pouquinho.
+— Só um pouquinho.
 
 **Rias:**
 
 — Hum.
 
-Ela não estava convencida. O Issei viu que ela não estava. Mas estava cansada, e era fim de ano, e ela tinha passado as últimas semanas resolvendo as coisas da cúpula, e do Azazel virando professor, e do Vali indo embora. Ele achou que era cansaço. Comeu o último biscoito, desejou boa noite e foi dormir.
+Ela não parecia nem um pouco convencida, mas o cansaço nos ombros denunciava o acúmulo das últimas semanas — a cúpula das facções, Azazel assumindo cargo de professor na escola, a partida de Vali. Issei comeu o último biscoito, desejou boa noite e subiu para dormir, supondo que uma boa noite de sono resolveria o resto.
 
-A Rias ficou na sala, sozinha, até a mãe do Issei chamar para jantar.
+Rias continuou sentada na sala vazia até a mãe de Issei chamá-la para o jantar.
 
 ### A foto
 
-No dia seguinte, o Issei acordou às seis e meia com um barulho de teclado.
+Na manhã seguinte, às seis e meia, Issei acordou com o som rápido e seco de teclas sendo espancadas lá embaixo.
 
-Não era o despertador. Era um barulho rápido, seco, de alguém digitando com raiva. Vinha do andar de baixo.
-
-Ele desceu de pijama, coçando o olho. A Rias estava sentada na mesinha do canto da sala, de roupão, com o notebook do pai do Issei aberto na frente dela, o rosto iluminado de azul pela tela. Tinha uma caneca de chá do lado, intocada. Pelo jeito, ela estava ali fazia tempo.
+Desceu de pijama, coçando o rosto. Rias estava sentada à mesinha de canto da sala, de roupão, iluminada pelo brilho azul do notebook do pai dele. Ao lado do computador descansava uma caneca de chá frio, intocada fazia horas.
 
 **Issei:**
 
-— Buchou? Que horas você acordou?
+— Buchou? Que horas você levantou?
 
 **Rias:**
 
-— Não dormi muito.
+— Quase não dormi.
 
-Ele chegou perto. Na tela tinha uma página de fundo preto e letra verde, cheia de anúncio piscando, com um título enorme em vermelho: "ELES NÃO QUEREM QUE VOCÊ SAIBA". Embaixo, um texto comprido, cheio de pontos de exclamação.
+Ele se aproximou para espiar a tela. Era um fórum antigo de fundo preto e letras verdes, cercado de anúncios piscando sob um título vermelho berrante: *ELES NÃO QUEREM QUE VOCÊ SAIBA*. Abaixo seguia um texto longo lotado de pontos de exclamação.
 
 **Issei:**
 
-— Isso é... teoria da conspiração?
+— Você está lendo site de teoria da conspiração?
 
 **Rias:**
 
-— É.
+— Estou.
 
 **Issei:**
 
-— Desde quando você lê teoria da conspiração?
+— Desde quando você lê isso?
 
 **Rias:**
 
-— Desde as três e quarenta da manhã.
+— Desde as três e quarenta da madrugada.
 
-Ela rolou a página. Embaixo do texto tinha uma foto. Uma foto de céu noturno, tirada de algum telhado de Kuoh. Dava para ver a ponta de uma antena de TV no canto, umas nuvens, a lua.
+Ela rolou a página até uma fotografia noturna tirada de algum telhado de Kuoh. No canto via-se a ponta de uma antena de TV, nuvens baixas e a lua.
 
-E, no meio da foto, ocupando quase a metade de cima, um borrão.
+No centro da imagem, ocupando metade do céu, havia um borrão estranho.
 
-Não era uma mancha de lente. Não era nuvem. Era uma área enorme onde as estrelas pareciam escorregar, como se alguém tivesse passado o dedo na foto molhada. Tinha bordas. Bordas compridas e retas, que não combinavam com nada que existe no céu.
+Não era sujeira de lente nem nuvem esticada pelo vento. Era uma mancha extensa onde a luz das estrelas parecia escorrer como tinta fresca borrada com o dedo — mas limitada por contornos rígidos, linhas retas compridas demais para pertencerem a qualquer fenômeno atmosférico.
 
 **Rias:**
 
-— Resumindo. O dono dessa página mora em Kuoh. Ele tira foto do céu toda noite, porque acha que tem satélite espião vigiando a cidade. Faz isso faz onze anos. Nunca achou nada. Anteontem, ele tirou essa.
+— O autor da página mora em Kuoh. Fotografa o céu toda noite há onze anos procurando satélites espiões. Nunca achou nada. Anteontem registrou isso.
 
 **Issei:**
 
-— E aí?
+— E o que ele disse?
 
 **Rias:**
 
-— E aí que ele mesmo escreveu, no fim do texto, que a máquina dele deve estar com defeito. Que ele vai levar para consertar. Que ele está velho e que talvez seja a hora de parar.
+— Que a câmera velha dele deve ter quebrado de vez e que talvez esteja na hora de desistir.
 
-O Issei olhou a foto de novo. O borrão. As bordas retas.
+Issei encarou as bordas retas no meio das estrelas.
 
 **Issei:**
 
-— Bom. Vai ver a máquina estava com defeito mesmo.
+— Bom... câmera velha quebra mesmo, né?
 
-A Rias não respondeu.
+Rias não respondeu.
 
-Ela levantou da cadeira, foi até a janela da sala e abriu a cortina. O céu estava claro, azul, de manhã cedo, com umas nuvens finas. Ela olhou para cima. Ficou olhando.
+Levantou-se da cadeira, caminhou até a janela da sala e abriu a cortina. A manhã lá fora estava limpa, azul-clara, riscada por poucas nuvens finas. Ela ergueu o rosto para o céu e fixou o olhar lá em cima.
 
 Piscou.
 
-E o céu, bem em cima de Kuoh, alto, muito alto, deu uma bugada.
+E o céu sobre Kuoh — alto, muito acima dos telhados — falhou.
 
-Foi igual ao portão. Igual ao portão da escola no dia anterior. Uma coisa que estava ali e não estava. Por menos de um instante, o azul do céu se dobrou em volta de alguma coisa enorme, comprida, com bordas retas, do tamanho de um bairro inteiro, talvez de uma cidade. E depois desdobrou. E era céu de novo.
+Foi exatamente como no portão da escola. Por menos de um instante, o azul perfeito dobrou-se em torno de uma silhueta colosal, reta, maciça, do tamanho de um bairro ou de uma cidade inteira suspensa sobre as casas. Então o ar se fechou de novo, devolvendo apenas nuvens e céu limpo.
 
-A Rias segurou a cortina com força.
+Rias segurou o tecido da cortina com força.
 
 **Rias:**
 
@@ -1458,15 +1376,13 @@ A Rias segurou a cortina com força.
 
 **Rias:**
 
-— Vem aqui. Olha lá para cima.
+— Agora. Olha lá para cima.
 
-O Issei foi. Ficou do lado dela, na janela. Olhou para cima, para onde ela estava apontando com o queixo.
-
-Céu. Azul. Nuvem fina. Um passarinho.
+Issei encostou ao lado dela, apertando os olhos contra a claridade da manhã. Céu azul, nuvem fina, um pardal cruzando o telhado do vizinho.
 
 **Issei:**
 
-— Olhando.
+— Estou olhando.
 
 **Rias:**
 
@@ -1474,37 +1390,35 @@ Céu. Azul. Nuvem fina. Um passarinho.
 
 **Issei:**
 
-— É o céu, Buchou.
+— É só o céu, Buchou.
 
 **Rias:**
 
-— Continua olhando.
+— Continua olhando. Sem desviar.
 
-Ele continuou. Apertou os olhos. Piscou umas três vezes. Nada. Céu. A Rias estava do lado dele, rígida, com a mão na cortina, e ele começou a ficar um pouco preocupado com ela.
+Ele obedeceu. Piscou três vezes seguidas. Continuava vazio. Começava a achar que Akeno teria razão se dissesse que Rias precisava descansar — até que algo dentro do seu braço esquerdo se mexeu.
 
-Foi aí que, dentro do braço esquerdo dele, alguma coisa se mexeu.
-
-Não doeu. Era uma coisa que ele já conhecia. Um peso. Um calor. Como se alguém muito grande, que estava dormindo dentro dele, tivesse aberto um olho.
+Não doeu. Era um peso conhecido, um calor denso subindo pela pele, como se uma criatura imensa adormecida ali dentro tivesse acabado de abrir um olho.
 
 **Ddraig:**
 
 *...*
 
-O Issei ficou parado.
+Issei congelou junto à janela.
 
 **Issei (baixo):**
 
 — Ddraig?
 
-O Dragão Imperador Vermelho, que morava na Boosted Gear e que falava com o Issei quando queria, e só quando queria, ficou um tempo calado. Um tempo comprido. O Issei sentiu que ele estava olhando. Pelos olhos do Issei, mas olhando de um jeito que o Issei não sabia olhar.
+O Dragão Imperador Vermelho, habitante da Boosted Gear, costumava falar apenas quando bem entendia. Por um momento comprido ele ficou calado, usando os olhos de Issei para fitar o ponto vazio acima das nuvens de uma forma que o garoto não sabia fazer.
 
-E o Ddraig viu. O Issei não, mas o Ddraig viu.
+E Ddraig enxergou. Issei não via nada, mas o dragão via.
 
 **Ddraig:**
 
-*Bom.*
+*Interessante.*
 
-Outro silêncio.
+Outro silêncio breve antes de a voz grave ressoar de novo dentro da mente dele.
 
 **Ddraig:**
 
@@ -1512,121 +1426,35 @@ Outro silêncio.
 
 ### Dez dias
 
-Os dez dias seguintes foram normais.
+Os dez dias seguintes correram em aparente normalidade. Ao menos foi o que toda a Academia Kuoh pensou.
 
-Pelo menos, foi isso que a Academia Kuoh achou.
+Os sessenta e oito transferidos misturaram-se às turmas e viraram parte da paisagem escolar. As garotas do segundo ano descobriram em menos de uma semana que havia um rapaz de cabelos brancos e casaco azul chamado Vergil que nunca dirigia a palavra a ninguém — e decidiram que isso era o evento mais fascinante do trimestre. No primeiro ano, os meninos admiravam um tal de Leo, capaz de levantar sozinho uma mesa inteira do refeitório quando precisava trocar de lugar. O clube de kendô ganhou quatro inscritos numa única tarde. O clube de jardinagem recebeu uma aluna silenciosa de fios prateados, Misha, que cuidava dos canteiros como se conversasse com cada flor.
 
-Os sessenta e oito transferidos se espalharam pelas turmas e viraram parte da paisagem. As meninas do segundo ano descobriram, em menos de uma semana, que tinha um rapaz de cabelo branco e casaco azul, Vergil, que nunca falava com ninguém, e que isso era a coisa mais interessante que já tinha acontecido na escola. Os meninos do primeiro ano descobriram que tinha um rapaz alto, Leo, que carregava a mesa do refeitório sozinho se precisasse mudar de lugar. O clube de kendô recebeu quatro inscrições num dia. O clube de jardinagem recebeu uma, de uma moça de cabelo prateado chamada Misha, que não falava quase nada e cuidava das flores como se elas fossem gente. Um aluno do terceiro ano de cabelo claro, Kezess, ficou famoso por nunca abrir a boca na aula de história e, na única vez que abriu, corrigir o professor sobre uma dinastia de que o professor nunca tinha ouvido falar. O primo dele, Windsom, perguntou à professora de biologia se podia trazer uma planta de casa para a aula. Ela disse que sim. Ele trouxe no dia seguinte, num vaso, e não deixou ninguém encostar.
+No terceiro ano, um estudante de cabelos claros chamado Kezess ganhou fama por atravessar aulas inteiras de história em silêncio absoluto — e, na única vez em que abriu a boca, corrigir o professor sobre uma dinastia obscura que sequer constava no livro didático. O primo dele, Windsom, pediu permissão à professora de biologia para levar uma planta de casa e apareceu no dia seguinte com um vaso prateado que não deixava ninguém tocar.
 
-O professor de matemática do terceiro ano disse na sala dos professores que tinha um aluno novo, um tal de Tatsuya, que resolvia os exercícios antes dele terminar de escrever no quadro. O professor de educação física disse que tinha um outro, um tal de John, que fazia flexão de um braço só sem tirar o chapéu de pescador da cabeça, e que ele não sabia mais se dava bronca por causa do chapéu ou se pedia para ensinar.
+Na sala dos professores, o titular de matemática comentava espantado sobre um tal de Tatsuya, que terminava os cálculos antes de o enunciado acabar no quadro, enquanto o professor de educação física admitia não saber se dava bronca num certo John por recusar-se a tirar o chapéu de pescador ou se pedia que lhe ensinasse a fazer flexões com um braço só sem derrubá-lo.
 
-Ninguém achou estranho.
+Entre a papelada do clube, das tarefas comuns e das conversas rápidas à mesa de jantar dos Hyoudou, Rias ainda tentou convencer a si mesma de que talvez fossem apenas jovens estrangeiros tentando lidar com a saudade de casa em silêncio. Mas a explicação durava pouco sempre que a memória voltava para o tamanho daquela casa na travessa estreita.
 
-Ninguém, menos uma pessoa.
+Ninguém mais na escola parecia notar nada fora do lugar.
 
-### O que fica de fora
-
-Naquela semana, a mãe do Issei encontrou Rias na cozinha, diante de uma xícara que já tinha esfriado.
-
-— Você não gostou do chá?
-
-— Gostei, sim. Desculpe.
-
-— Não precisa pedir desculpa por causa de chá.
-
-Ela abriu a geladeira, conferiu o que havia dentro e perguntou se Rias tinha alguma preferência para o jantar. Rias demorou a responder. Estava acostumada a decidir coisas muito mais complicadas. Naquela cozinha, porém, a pergunta não exigia nenhuma decisão importante.
-
-— O que a senhora quiser fazer.
-
-— Então amanhã você escolhe.
-
-A mãe do Issei voltou a cuidar do jantar. Rias ficou observando a maneira como ela separava os pratos, contando os lugares à mesa sem precisar pensar muito.
-
-Havia algo naquela rotina que não combinava com a inquietação dos últimos dias. A casa dos Hyoudou tinha uma história que Rias conhecia aos poucos: os objetos guardados por costume, as pequenas discussões sobre compras, as fotografias que ninguém se lembrava de tirar da estante. Cada pessoa deixava alguma coisa de si nos cômodos.
-
-A outra casa, em comparação, permanecia uma pergunta.
-
-Mas talvez fosse injusto pensar nela apenas dessa maneira.
-
-— A senhora já teve vizinhos que vieram de muito longe?
-
-— Já. Por quê?
-
-— Estou pensando nos alunos novos.
-
-— Ah, os do intercâmbio. O Issei comentou. Devem estar com saudade de casa.
-
-Rias baixou os olhos para a xícara.
-
-Saudade. Era uma possibilidade que ainda não tinha considerado. Pensara em origens, intenções e explicações impossíveis. Não tinha pensado em alguém sentindo falta da própria mesa de jantar.
-
-— E se eles não quiserem falar sobre o lugar de onde vieram?
-
-— Então não querem. Às vezes demora até a gente conseguir contar certas coisas.
-
-A resposta não resolveu nenhuma das dúvidas de Rias. Mudou, porém, o peso de uma delas.
-
-Mais tarde, na escola, ela encontrou Akeno organizando os papéis do clube. Havia uma solicitação de um professor, duas atividades atrasadas e uma lista de materiais que precisavam ser substituídos.
-
-— Você está distante ultimamente — disse Akeno.
-
-Rias puxou uma cadeira.
-
-— Estou tentando entender uma coisa.
-
-— Uma coisa que você pode dividir comigo?
-
-— Ainda não sei como explicar.
-
-Akeno deixou a caneta sobre a mesa.
-
-— Não precisa começar pela explicação. Pode começar pelo que está sentindo.
-
-Rias olhou para os papéis. Durante muito tempo, tinha acreditado que liderar significava chegar às conversas com uma resposta pronta. Era mais fácil apresentar uma conclusão do que admitir que não sabia o que fazer.
-
-— Eu não gosto de não entender o que acontece na minha própria escola.
-
-— Isso eu já sabia.
-
-— E não gosto da possibilidade de estar sendo injusta com alguém.
-
-Akeno esperou.
-
-— As duas coisas podem ser verdade ao mesmo tempo — disse ela, finalmente. — Você pode estar preocupada e ainda assim não ter razão sobre tudo.
-
-Rias assentiu, embora a resposta não fosse confortável.
-
-As duas terminaram de organizar os documentos. Akeno separou as atividades por data, e Rias escreveu uma resposta para o professor. Por alguns minutos, voltaram a ser apenas duas estudantes cuidando de um clube.
-
-Quando terminaram, Rias percebeu que tinha conseguido pensar em outra coisa sem que o mistério desaparecesse. Talvez fosse possível continuar vivendo enquanto procurava respostas.
-
-Antes de sair, Akeno perguntou:
-
-— Amanhã você vem tomar chá?
-
-— Venho.
-
-— Então está combinado.
-
-Rias guardou os papéis. Não contou tudo naquela tarde. Mas decidiu que, quando finalmente falasse, não tentaria fingir que tinha certeza de algo que ainda não compreendia.
-
-Na manhã seguinte, Rias encontrou uma folha esquecida entre os documentos do clube. Era uma atividade escolar, com uma pergunta sobre o significado de comunidade. Ela leu a pergunta duas vezes. Em outro momento, teria respondido sem hesitar. Agora pensou na professora, nos vizinhos, na família que a acolhera e nos estudantes que mal conhecia. Nenhuma dessas pessoas precisava ter a mesma origem para compartilhar uma rua ou uma sala de aula. Guardou a folha para devolvê-la ao dono. A pergunta, entretanto, ficou com ela durante o resto da manhã.
+Ninguém, exceto Rias. E logo ela não estaria mais sozinha nisso.
 
 ### A luz
 
-No décimo dia, perto das seis da tarde, a Rias estava sentada no sofá de couro da sala do clube, com uma pilha de papel no colo que ela não estava lendo.
+No décimo dia, perto das seis da tarde, Rias sentou-se no sofá de couro do clube com uma pilha de formulários intocados no colo.
 
-Estava olhando pela janela.
+Olhava pela janela dos fundos.
 
-A janela da sala do clube dava para o pátio de trás da escola, onde ficava um banco comprido embaixo de uma árvore. Àquela hora, quase todo mundo já tinha ido embora. Mas, no banco embaixo da árvore, tinha um grupo de transferidos conversando. Seis ou sete. Ela reconhecia alguns de rosto agora. O rapaz ruivo, Arthur. A moça de cabelo cinza, Tessia. Um rapaz grandalhão, Darvus, que ria alto. Um menino mais novo, de cabelo escuro, que ficava sempre um pouco afastado.
+Lá embaixo, o pátio dava para um banco comprido sob a copa de uma árvore. Quase todos os alunos já tinham ido embora, mas cinco ou seis transferidos conversavam ali embaixo. Ela já reconhecia alguns: Arthur, o ruivo; Tessia, a moça de cabelo claro; um rapaz corpulento chamado Darvus que ria alto; e um garoto mais novo, de fios escuros, um passo afastado do banco.
 
-O sol já estava baixo. O pátio estava ficando cinza. Embaixo da árvore, estava quase escuro.
+O sol já baixara além dos telhados, mergulhando a sombra da árvore no cinza do crepúsculo.
 
-E os braços deles estavam acesos.
+E os antebraços deles brilhavam.
 
-Não muito. Uma luz fraca, azulada, no antebraço esquerdo de cada um, como uma tela de celular vista de longe. Ela via a luz se mexer quando eles gesticulavam. Um deles, o grandalhão, bateu duas vezes no próprio braço, e a luz piscou.
+Era uma luz fraca, azulada, na face esquerda de cada braço, oscilando conforme gesticulavam. Quando o grandalhão bateu duas vezes no próprio antebraço, o brilho piscou e mudou de desenho antes de estabilizar.
 
-A porta abriu. A Akeno entrou, com a bandeja, como sempre.
+A porta do clube rangeu. Akeno entrou trazendo a bandeja de chá de sempre.
 
 **Akeno:**
 
@@ -1634,81 +1462,71 @@ A porta abriu. A Akeno entrou, com a bandeja, como sempre.
 
 **Rias:**
 
-— Akeno, vem cá.
+— Akeno, vem até aqui.
 
-A Akeno deixou a bandeja na mesa e foi. Parou atrás do sofá, olhando pela mesma janela.
+Akeno pousou a bandeja na mesa de centro e parou atrás do sofá, acompanhando o olhar da amiga através da vidraça.
 
 **Rias:**
 
-— Por que sai luz do braço deles?
+— Por que o braço deles está aceso?
 
 **Akeno:**
 
-— Do braço de quem?
+— De quem?
 
 **Rias:**
 
-— Deles. Dos transferidos. Ali, embaixo da árvore. Está vendo? No braço esquerdo. Até quando está escuro.
+— Dos transferidos, ali embaixo da árvore. Está vendo? No antebraço esquerdo de todos eles.
 
-A Akeno olhou. Demorou um pouco.
+Akeno semicerrrou os olhos contra o vidro escurecido pela tarde.
 
 **Akeno:**
 
-— Relógio, talvez. Esses relógios novos que acendem.
+— Talvez seja algum modelo novo de relógio digital. Esses que iluminam a pulseira.
 
 **Rias:**
 
-— Todos eles, no mesmo braço, o mesmo relógio, acendendo da mesma cor?
+— Todos eles usando o mesmo relógio, no mesmo braço, acendendo na mesma cor?
 
 **Akeno:**
 
-— Pode ser coisa do intercâmbio. Uniforme do programa.
+— Pode ser algum acessório do programa de intercâmbio.
 
 **Rias:**
 
-— Eles não usam o relógio na sala. Eu perguntei para a Kiryuu, que é da turma de três deles. Ela disse que nunca viu relógio nenhum.
+— Eles não usam isso dentro da sala. Perguntei hoje para a Kiryuu, que divide turma com três deles; ela jurou que nunca viu relógio nenhum.
 
-A Akeno ficou quieta.
+Akeno calou-se.
 
-A Rias abaixou os papéis no colo e falou mais baixo, como quem conta uma coisa que não tem certeza se devia contar.
+Rias abaixou os papéis no colo e baixou a voz, como quem confessa algo de que duvidou até o limite antes de contar.
 
 **Rias:**
 
-— Uns cinco dias atrás, eu voltei para cá de noite. Tinha esquecido um livro. Já era tarde, umas onze. E, quando eu passei pela rua de trás, perto daquele bar pequeno da esquina do mercado, eu vi um grupo deles saindo para beber.
+— Cinco noites atrás eu precisei voltar tarde ao prédio porque tinha esquecido um caderno. Já passava das onze. Quando cortei caminho pela rua de trás do mercadinho, vi um grupo deles saindo perto daquele bar pequeno da esquina.
 
 **Akeno:**
 
-— Alunos do colégio, bebendo?
+— Alunos do colégio saindo de um bar às onze da noite?
 
 **Rias:**
 
-— Foi isso que eu pensei primeiro. Eu ia até lá. Ia falar com eles, como presidente do clube, como aluna mais velha, sei lá. Aí eu parei do outro lado da rua, e olhei, e pisquei.
+— Foi o que eu pensei na hora. Cheguei a dar um passo para ir lá dar uma bronca como presidente do clube. Mas parei na calçada oposta, olhei bem... e pisquei.
 
-Ela parou.
-
-**Akeno:**
-
-— E?
+Ela respirou fundo.
 
 **Rias:**
 
-— E por um momento eu vi outras coisas, Akeno.
+— Por um segundo eu vi outra coisa, Akeno. Dois homens com porte de alta nobreza — gente educada desde criança para ficar de pé daquele jeito. Uma elfa de verdade, com orelhas compridas e capa verde. E doze homens que eu só consigo descrever como mercenários veteranos. Barba, colete tático, armamento pesado por todo o corpo. Um deles usava uma máscara de caveira.
 
-Ela olhou para a janela de novo. Para o banco. Para as luzes fracas nos braços.
-
-**Rias:**
-
-— Eu vi dois caras que pareciam nobres. Do jeito de ficar de pé. Do jeito de olhar a rua. Gente que cresceu num lugar onde ensinam a ficar de pé assim. Eu vi uma elfa. Uma elfa de verdade, Akeno, de orelha comprida, com uma capa verde. E eu vi doze homens que eu só sei chamar de mercenários. Barba, colete, arma. Muitas armas. Um deles de máscara de caveira.
-
-Lá fora, o grupo do banco levantou. Foram embora andando para o portão dos fundos, devagar, conversando, em fila de dois.
+Lá fora, o grupo sob a árvore se levantou e seguiu em direção ao portão dos fundos, conversando baixo em duas fileiras organizadas.
 
 **Rias:**
 
-— Aí eu pisquei de novo, e eram alunos. Uniforme. Mochila. Um deles comprando chiclete na máquina.
+— Então pisquei de novo, e havia apenas adolescentes de uniforme escolar, um deles comprando chiclete na máquina da calçada.
 
-A Akeno não disse nada. Ficou atrás do sofá, olhando o pátio, que agora estava vazio e escuro.
+Akeno continuou imóvel atrás do sofá, encarando o pátio agora vazio.
 
-Ela não sabia o que responder.
+Dessa vez, não encontrou nenhuma explicação educada para oferecer.
 
 <!-- fim do capítulo 3 -->
 
