@@ -6,7 +6,7 @@
 
 Às quatro horas da manhã, no alto da muralha do porto de Etistin, um sentinela de dezessete anos piscou.
 
-Fazia três semanas que ele subia ali todas as noites e olhava para a nave. A cidade inteira olhava. Era impossível ignorar aquele casco escuro ocupando o céu do lado do mar, com as luzinhas acesas nas janelas, como uma cidade suspensa que alguém tivesse esquecido de descer. As mães apontavam para os filhos; os pescadores calculavam a maré pela sombra dela na água.
+Fazia três semanas que ele subia ali todas as noites e olhava para a nave. A cidade inteira olhava. Era impossível ignorar aquele casco escuro ocupando o céu do lado do mar, com as luzinhas acesas nas janelas, como uma cidade suspensa que alguém tivesse esquecido de descer. As mães mostravam a nave aos filhos. Os pescadores calculavam a maré por ela.
 
 Quando o rapaz abriu os olhos, o céu sobre o mar estava vazio.
 
@@ -396,7 +396,7 @@ E, ao lado da TANGO, duas presenças que não tinham estado na despedida de Etis
 
 Kathyln Glayder vestia roupa de viagem e trazia os braços livres da caixa da coroa pela primeira vez em um mês. Ao seu lado, Curtis tentava sustentar a postura rígida que aprendera com a QUEBEC, sem muito sucesso porque os olhos não paravam de correr pelo hangar.
 
-Tinham subido a rampa às três e meia da manhã, vinte minutos antes da contagem final. Kathyln carregava uma única mochila; Curtis, duas. Ela deixara a coroa sob os cuidados de Priscilla com um bilhete para Virion e dissera a Price, ao pé da rampa, que meses atrás fizera um pedido ao Slayer e viera cobrar agora. Price olhara para os dois, acionara o comunicador e ouvira uma única palavra do Slayer — ninguém sabia qual.
+Tinham subido a rampa às três e meia da manhã, vinte minutos antes da contagem final. Kathyln carregava uma única mochila; Curtis, duas. Ela deixara a coroa sob os cuidados de Priscilla com um bilhete para Virion e dissera a Price, ao pé da rampa, que semanas antes fizera um pedido ao Slayer e viera cobrar agora. Price olhara para os dois, acionara o comunicador e ouvira uma única palavra do Slayer — ninguém sabia qual.
 
 E ali estavam.
 
@@ -538,7 +538,7 @@ Quatro Shadowkeepers saíram dele em silêncio.
 
 Eram altos, vestidos de armadura escura com filetes de ouro fosco, capas longas e elmos sem rosto cortados por uma única fenda nos olhos. Alinharam-se ao lado da ALFA e ficaram imóveis.
 
-O silêncio do hangar mudou de peso. Os quatro do refúgio haviam permanecido em Dicathen sem freio nem ordens; os quatro de faixa verde continuavam atrás da TANGO. Estes eram outros quatro.
+O silêncio do hangar mudou de peso. Os quatro do refúgio haviam permanecido em Dicathen sem freio, sem sinal, sem esperar ordens; os quatro de faixa verde continuavam atrás da TANGO. Estes eram outros quatro.
 
 **Slayer:**
 
@@ -580,7 +580,7 @@ Tessia endireitou os ombros.
 
 Não deu justificativa alguma; nunca dava.
 
-No canto, o Windsom quase deixou o vaso escapar pela segunda vez naquela noite. O Kezess sustentou o olhar no capacete do Slayer por um instante longo, depois atravessou o piso do hangar sem pressa e parou ao lado do Darvus — que deu meio passo para o lado por puro instinto. O Windsom seguiu logo atrás, abraçado à planta.
+No canto, o Windsom quase deixou o vaso escapar pela segunda vez desde a partida. O Kezess sustentou o olhar no capacete do Slayer por um instante longo, depois atravessou o piso do hangar sem pressa e parou ao lado do Darvus — que deu meio passo para o lado por puro instinto. O Windsom seguiu logo atrás, abraçado à planta.
 
 Tessia permaneceu imóvel por um segundo antes de olhar para Arthur na plataforma. Ele a fitava de volta, meio sem jeito, com a Sylvie no ombro.
 
@@ -732,7 +732,7 @@ O Soap virou o pescoço para o Price.
 
 **Soap:**
 
-— Eu passei dos trinta faz tempo.
+— Tenho trinta e poucos anos, capitão.
 
 **Price:**
 
@@ -808,7 +808,7 @@ O 47 permaneceu pétreo. Sam Fisher coçou a barba rala de três dias e resmungo
 
 — JULIETT: Tatsuya Shiba, Miyuki Shiba, Erika Chiba, Leonhard Saijou, Mikihiko Yoshida, Mizuki Shibata, Honoka Mitsui, Shizuku Kitayama, Mayumi Saegusa, Masaki Ichijou, Angelina Kudou Shields.
 
-A equipe inteira trocou olhares aliviados. Eram, de longe, os únicos ali que sabiam exatamente o que fazer com uma carteira escolar. Erika bateu uma palma animada; Tatsuya apenas assentiu.
+A equipe inteira trocou olhares aliviados. Eram, de longe, os que menos precisariam fingir que viviam numa sala de aula. Erika bateu uma palma animada; Tatsuya apenas assentiu.
 
 **Shockwave:**
 
@@ -822,7 +822,7 @@ O Anos sorriu como quem acabara de ganhar uma aposta fácil.
 
 **Sasha:**
 
-— Você não reprovou, Anos. O cristal de medição explodiu.
+— Você não reprovou, Anos. O instrumento quebrou.
 
 **Anos:**
 
@@ -886,7 +886,7 @@ Ele abriu uma das pretas. Dentro descansava uma luva sem dedos, preta e fosca, n
 
 **Shockwave:**
 
-— Data Glove. Uso contínuo. Controla a comunicação com a nave, o mapa, a posição de cada equipe e a camuflagem óptica.
+— Data Glove. Uso contínuo. Controla a comunicação com a nave, o mapa, a posição de cada integrante e a camuflagem óptica.
 
 Ele vestiu a peça na própria mão descomunal; o material contraiu-se e esticou-se até ajustar-se como segunda pele.
 
@@ -1002,11 +1002,11 @@ A rua tinha só nove casas de cada lado. Àquela hora, a senhora da esquina rega
 
 Contou vinte. Depois trinta. Trinta e cinco.
 
-Quando o quadragésimo estudante pisou na calçada, ela fechou a torneira com a mangueira pingando nos próprios pés, concluiu que o sol da manhã lhe pregava peças na vista e entrou depressa para tomar o remédio da pressão.
+Quando o quadragésimo estudante pisou na calçada, ela largou a mangueira aberta, com os pés encharcados, concluiu que o sol da manhã lhe pregava peças na vista e entrou depressa para tomar o remédio da pressão.
 
 No porão, o portal azul girava sem parar: do lado do hangar havia fila ordenada; do lado da rua, os alunos saíam pela porta da frente como se aquela residência modesta tivesse quatro quarteirões de fundo — o que, de certa forma, era verdade.
 
-Price foi o último a cruzar o batente. Puxou a porta, olhou para a mangueira abandonada na calçada da esquina e para a cortina da vizinha se fechando devagar.
+Price foi o último a cruzar o batente. Puxou a porta, olhou para a água correndo da mangueira até o bueiro e viu a porta da vizinha se fechar devagar.
 
 **Price (pela luva):**
 
@@ -1024,15 +1024,75 @@ Price foi o último a cruzar o batente. Puxou a porta, olhou para a mangueira ab
 
 — Terá amanhã.
 
-Para quem nunca sentara numa carteira comum — ou já esquecera havia décadas como era esse tipo de rotina —, as primeiras horas de aula trouxeram uma estranheza silenciosa. Na turma de Arthur, uma professora apresentou os novos alunos com naturalidade, sem pedir explicações sobre família ou origem, e um colega da fila ao lado pediu ajuda para achar a página do livro antes de comentar sobre uma atividade em dupla e um festival que se aproximava no calendário. Sem títulos, sem alarde, sem cobrança. Arthur ficou olhando para a folha aberta por um momento antes de responder que também não tinha ideias para o trabalho — e percebeu que, ali dentro, não saber todas as respostas não provocava crise nenhuma.
+### A carteira vazia
+
+A professora terminou de escrever o próprio nome no quadro e se virou. Alguns alunos ainda conversavam de costas para ela. Arthur viu a menina da primeira fila cutucar o vizinho com a ponta do lápis.
+
+**Professora:**
+
+— Antes de começar, queria pedir uma coisa a vocês. Pra quem chegou hoje, é tudo novo. E mesmo pra quem já estudava aqui vai mudar um bocado de coisa. Tenham paciência uns com os outros, tá bem?
+
+A menina ergueu a mão.
+
+**Aluna:**
+
+— Professora, os alunos novos vão ficar até o fim do ano?
+
+**Professora:**
+
+— Ainda não sei. Mas hoje eles estão aqui. E por hoje isso basta.
+
+Arthur esperou que ela continuasse. A professora pegou o livro.
+
+Fazia tanto tempo que ele tentava prever o que viria depois, o que teria de decidir e quem sofreria as consequências, que quase esquecera que um dia podia começar assim. Alguém fazia uma pergunta importante, a resposta ficava pra depois e a aula começava mesmo assim.
+
+Na carteira ao lado, um rapaz folheava o livro de trás pra frente. Arthur inclinou o seu para que ele visse o número da página.
+
+**Colega:**
+
+— Valeu.
+
+O rapaz baixou a cabeça e voltou a escrever. Arthur ainda ficou virado para ele uns instantes, à espera das perguntas de costume. Sobre a família, sobre os títulos, sobre alguma coisa que, por ser quem era, ele já devia saber.
+
+A primeira pergunta só veio quando a professora distribuiu as folhas da atividade em duplas. Àquela altura Arthur já sabia que o vizinho adorava desenhar, detestava matemática e andava preocupado com uma data marcada no calendário da sala. Ia ter uma festa na escola e ninguém na turma tinha decidido o que fazer.
+
+**Colega:**
+
+— E você, tem alguma ideia?
+
+Arthur olhou para a folha em branco entre os dois.
+
+**Arthur:**
+
+— Ainda não.
+
+**Colega:**
+
+— Então somos dois.
+
+Arthur sorriu. Pela primeira vez naquela manhã, sentiu-se à vontade com a própria ignorância.
+
+No intervalo, a professora ficou na sala empilhando os livros que tinham sobrado. Ao lado da pilha esperavam os cadernos por conferir e uma lista cheia de nomes que ela ainda precisava aprender. A semana mal começara e já havia muito mais dúvidas do que previra.
+
+Uma aluna voltou à porta.
+
+**Aluna:**
+
+— Professora, onde fica a biblioteca?
+
+Ela largou os livros e foi até o corredor mostrar o caminho.
+
+Ao sair, Arthur ainda ouviu a professora dando as indicações. Tentou imaginar quantas vezes, ao longo daquele dia, centenas de pessoas que sabiam de cor o caminho da biblioteca teriam de parar o que estavam fazendo por causa deles.
+
+Talvez fosse por aí que devesse começar a conhecer aquele mundo. Pelo que mudava na vida de quem já morava ali quando eles chegavam.
 
 ### A sacada
 
 A Academia Kuoh dividia-se em dois prédios: o novo, amplo e claro, onde funcionavam as salas de aula, e o antigo, escondido atrás das árvores no fundo do terreno, construído em madeira escura e cercado por boatos de assombração.
 
-No segundo andar do prédio velho, atrás de cortinas pesadas, sofás de couro e um círculo mágico oculto sob o assoalho, ficava o Clube de Pesquisa do Oculto.
+No segundo andar do prédio velho, atrás de cortinas pesadas, sofás de couro e um círculo mágico desenhado no chão, longe dos olhos de quem passava lá fora, ficava o Clube de Pesquisa do Oculto.
 
-Às sete e cinquenta e dois da manhã, Rias Gremory apoiava-se na sacada estreita do clube, segurando uma xícara de chá enquanto observava o portão principal lá embaixo. Tinha o hábito de fazer isso de vez em quando: gostava da agitação matinal dos alunos, daquela normalidade humana que aprendera a estimar sem saber exatamente quando começara.
+Pouco antes da primeira aula, às sete e cinquenta e dois, Rias Gremory apoiava-se na sacada estreita do clube, segurando uma xícara de chá enquanto observava o portão principal lá embaixo. Tinha o hábito de fazer isso de vez em quando: gostava da agitação matinal dos alunos, daquela normalidade humana que aprendera a estimar sem saber exatamente quando começara.
 
 O portão estava movimentado como de costume.
 
