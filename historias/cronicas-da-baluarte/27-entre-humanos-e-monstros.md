@@ -6225,3 +6225,1337 @@ Ela pegou a mochila. Na porta, antes de sair, abriu o caderno de capa preta e es
 *Não sei. Mas eles não mentiram.*
 
 <!-- fim do capítulo 24 -->
+
+## Capítulo 25 — Duas versões da mesma cidade
+
+### Refeitório, nível um
+
+O refeitório da instalação embaixo do prédio um tinha sido pensado para quarenta pessoas e quase sempre recebia o dobro. Bancos compridos, mesas de metal, uma parede de azulejo branco onde alguém da ALFA tinha colado um mapa turístico de Tóquio com adesivos de estrelinha nos lugares onde se comia bem.
+
+Era fim de turno. Gaz equilibrava uma bandeja com três tigelas de lámen instantâneo que tinha transformado em lámen de verdade com ovo, cebolinha e o que sobrou de um frango assado. Soap já estava comendo. Price lia o relatório da semana com uma caneca de chá ao lado.
+
+O relatório não era longo. Shockwave tinha escrito, Ratchet tinha revisado, e o título tinha mudado de *Perguntas abertas — 1* para *Perguntas abertas — 4*.
+
+**Gaz:**
+
+— Então é oficial?
+
+**Price:**
+
+— Nada é oficial. É provável.
+
+**Gaz:**
+
+— Provável que o café inteiro seja de ghouls.
+
+**Price:**
+
+— O gerente, a garota de cabelo escuro e o rapaz novo. Ninguém viu nenhum deles comer em semanas. O rapaz novo emagreceu nove quilos depois de um acidente com um transplante. A família que veio buscar pacote na sala dos fundos tinha a mesma assinatura que o Shockwave mediu no túnel. E a garota fez perguntas para a Leila que só faz quem tem alguma coisa a esconder.
+
+Soap parou o hashi no meio do caminho.
+
+**Soap:**
+
+— O café é bom pra caramba.
+
+**Gaz:**
+
+— Não é esse o ponto, Johnny.
+
+**Soap:**
+
+— Pra mim é um dos pontos.
+
+### Uma voz contra
+
+Da mesa ao lado, um soldado da equipe ECHO, um sargento de cabelo raspado chamado Tanner, virou o banco para ficar de frente para eles. Não era hostil. Era só alguém que tinha passado a semana pensando e queria dizer em voz alta.
+
+**Tanner:**
+
+— Desculpa me meter. Mas a gente tá falando de gente que come gente. Literalmente. O Ghost achou um rapaz com a costela quebrada por um deles. Aquela mulher que morreu nas vigas, a da praça, a do relatório da CCG com trinta e tantos alfinetes vermelhos. Eu não tô dizendo pra gente sair caçando. Tô dizendo que talvez tomar café lá toda semana não seja a melhor ideia.
+
+Ninguém respondeu de imediato. Era uma posição razoável, e todo mundo na mesa sabia disso.
+
+Price fechou o relatório.
+
+**Price:**
+
+— Tanner, quem quebrou a costela do rapaz?
+
+**Tanner:**
+
+— Um ghoul.
+
+**Price:**
+
+— Qual?
+
+**Tanner:**
+
+— Sei lá. Um rapaz alto, segundo o Ghost. Da universidade.
+
+**Price:**
+
+— E quem tirou o rapaz ferido de perto dele?
+
+Tanner hesitou.
+
+**Tanner:**
+
+— A garota do café. Pelo que o Shockwave reconstruiu.
+
+**Price:**
+
+— E o rapaz que caiu na própria vida sem pedir, depois de um acidente que alguém causou, e que agora dobra guardanapo e ensina kanji pra uma criança na hora da chuva. Esse fez o quê?
+
+Tanner abriu a boca e fechou.
+
+**Price:**
+
+— Eu não tô dizendo que você tá errado em ter cuidado. Você tá certo. Tenha cuidado. Mas a gente já esteve em lugar onde alguém decidiu que um povo inteiro era culpado pelo que alguns faziam. Você sabe como isso terminou. Eu sei. A gente não faz isso.
+
+### O que o Slayer disse
+
+Mais tarde, quando o refeitório estava quase vazio, Kratos entrou para buscar água. Ouviu o fim de uma conversa entre Gaz e Tanner, que continuavam no mesmo assunto em voz mais baixa.
+
+Kratos encheu a jarra. Não olhou para eles.
+
+**Kratos:**
+
+— Na minha terra, os deuses decidiam que certas criaturas eram monstros. Decidiam antes de elas nascerem. Algumas eram. Muitas só tinham tido o azar de existir do jeito errado no lugar errado.
+
+Tampou a jarra.
+
+**Kratos:**
+
+— Eu matei muitas das duas. Só aprendi a diferença tarde demais.
+
+Saiu. Tanner ficou olhando a porta.
+
+**Gaz:**
+
+— Você sabe que o comandante pensa igual, né?
+
+**Tanner:**
+
+— Sei. Ele falou no primeiro dia. "Ninguém aqui caça por espécie." Eu só... queria ter certeza de que todo mundo tinha pensado nisso de verdade.
+
+**Gaz:**
+
+— Agora pensou.
+
+### A outra mesa
+
+Do outro lado da rua, no mesmo fim de tarde, Yoshimura servia café a um cliente que tinha chegado sozinho e escolhido a mesa do canto.
+
+Era Price. Tinha vindo sem os outros, sem as pastas azuis, sem o pacote de café da semana. Pediu um café coado e ficou olhando a chuva, que tinha voltado.
+
+Touka estava de folga. Kaneki estava na cozinha. O salão tinha dois estudantes perto da janela, debruçados sobre o mesmo caderno, e uma senhora lendo jornal.
+
+Yoshimura levou a xícara. Price agradeceu.
+
+**Yoshimura:**
+
+— O senhor se importa se eu me sentar um minuto?
+
+**Price:**
+
+— É a sua casa.
+
+Yoshimura puxou a cadeira e sentou devagar, do jeito dos velhos, apoiando uma mão na mesa. Ficou um tempo calado, olhando a mesma chuva que Price olhava.
+
+**Yoshimura:**
+
+— Posso lhe fazer uma pergunta que não tem nada a ver com café?
+
+**Price:**
+
+— Pode.
+
+**Yoshimura:**
+
+— Imagine uma cidade. Uma cidade como esta. E imagine que nela vivem duas espécies de pessoas que se parecem muito. Uma delas é muito maior. A outra precisa, para viver, de uma coisa que só a primeira pode dar, e que a primeira não quer, com razão, dar. A segunda não escolheu precisar disso. Nasceu assim.
+
+Price não tirou os olhos da janela.
+
+**Price:**
+
+— Tô imaginando.
+
+**Yoshimura:**
+
+— Na sua opinião, essas duas espécies podem viver na mesma cidade?
+
+Price pensou. Bebeu um gole de café. Era uma pergunta que ele tinha discutido duas horas antes, em outro tom, com outras palavras, num refeitório debaixo da terra.
+
+**Price:**
+
+— Depende do que cada um faz com o que precisa.
+
+**Yoshimura:**
+
+— Explique, por favor.
+
+**Price:**
+
+— Se alguém da segunda espécie mata porque é mais fácil, porque gosta, porque não pensa no outro, esse é perigoso e precisa ser parado. Igual a um homem da primeira que mata pelos mesmos motivos. Agora, se alguém da segunda faz tudo o que pode pra não machucar ninguém, se procura outro jeito, se ajuda quem é da espécie dele a não virar o pior que podia ser... aí eu não vejo por que essa pessoa devesse pagar pelo que outros fizeram.
+
+**Yoshimura:**
+
+— A primeira espécie não pensa assim.
+
+**Price:**
+
+— A maioria não. Na minha experiência, a maioria de qualquer espécie não pensa muito em nada. Mas a maioria não é todo mundo.
+
+Yoshimura sorriu um pouco.
+
+**Yoshimura:**
+
+— É uma resposta generosa.
+
+**Price:**
+
+— É uma resposta de quem já viu muita guerra. Guerra começa sempre do mesmo jeito: alguém decide que o outro lado inteiro é culpado. Depois disso, ninguém mais pergunta quem fez o quê.
+
+### Cuidado dos dois lados
+
+Ficaram um tempo em silêncio. Um dos estudantes da janela riu de alguma coisa no caderno.
+
+**Price:**
+
+— Posso fazer uma pergunta também?
+
+**Yoshimura:**
+
+— Seria justo.
+
+**Price:**
+
+— Nessa cidade que o senhor imaginou. Se alguém de fora chegasse, alguém que não fosse de nenhuma das duas espécies, e quisesse ajudar sem tomar partido de ninguém. O que o senhor diria pra ele?
+
+Yoshimura demorou para responder. Olhou para a cozinha, onde Kaneki lavava louça cantarolando baixinho uma música que não sabia a letra inteira.
+
+**Yoshimura:**
+
+— Diria que tomasse muito cuidado. Com as duas espécies. Porque as duas têm motivos para ter medo, e gente com medo faz coisas que não faria de outro jeito.
+
+**Price:**
+
+— E diria pra ele ir embora?
+
+**Yoshimura:**
+
+— Não. Diria que ficasse, se tivesse paciência. Mas que não prometesse mais do que pode cumprir.
+
+Price terminou o café. Deixou o dinheiro na mesa, a gorjeta exata que o Anteiku nunca cobrava e ele sempre deixava.
+
+**Price:**
+
+— Obrigado pela conversa.
+
+**Yoshimura:**
+
+— Obrigado pela imaginação.
+
+Price se levantou, vestiu o casaco e foi até a porta. Parou ali, com a mão na maçaneta.
+
+**Price:**
+
+— Senhor Yoshimura. Na cidade que o senhor imaginou. A gente que chegou de fora não acha que a segunda espécie é monstro. Achei que o senhor devia saber.
+
+Saiu na chuva sem guarda-chuva, atravessou a rua e entrou no sebo.
+
+### O que ficou na mesa
+
+Yoshimura recolheu a xícara. Ficou parado com ela na mão, olhando a cadeira vazia.
+
+Kaneki apareceu na porta da cozinha, secando as mãos.
+
+**Kaneki:**
+
+— Era o senhor Price?
+
+**Yoshimura:**
+
+— Era.
+
+**Kaneki:**
+
+— Sobre o que vocês conversaram?
+
+Yoshimura pôs a xícara na bandeja.
+
+**Yoshimura:**
+
+— Sobre uma cidade imaginária. E descobri que nós dois imaginamos a mesma.
+
+Não explicou mais. Kaneki não perguntou. Mas naquela noite, quando fechou o café, Yoshimura ficou mais tempo do que o normal na janela do andar de cima, olhando o prédio número três com as luzes acesas, e pensando se era hora de confiar em alguém de novo depois de tantos anos.
+
+<!-- fim do capítulo 25 -->
+
+## Capítulo 26 — O convite
+
+### A decisão lá embaixo
+
+A sala de reunião do nível um tinha uma mesa oval, doze cadeiras e uma tela grande numa das paredes. Na tela, a imagem de Shockwave, que preferia ficar no laboratório do nível dois a subir para reuniões.
+
+O Slayer estava sentado na cabeceira. Sem capacete. Era raro, e quem estava na sala sabia que isso queria dizer que a conversa ia ser longa.
+
+**Doom Slayer:**
+
+— Price.
+
+**Price:**
+
+— Senhor. O gerente me procurou ontem. Falou por hipótese, mas não deixou dúvida. Eles sabem que a gente sabe, ou desconfiam. A garota foi até a Leila. O rapaz reconheceu o Ghost. A família Fueguchi frequenta o sebo. Se a gente continuar fingindo que não percebeu nada, vai chegar um momento em que eles vão achar que estamos esperando a hora certa de fazer alguma coisa.
+
+**Shockwave:**
+
+— Concordo com a avaliação. A ausência de informação está produzindo o mesmo efeito que uma ameaça.
+
+**Leila:**
+
+— E tem a CCG. Um investigador e o parceiro passaram duas vezes pela rua essa semana. Um deles anotou o nome da empresa. Não abriram nada, mas estão olhando.
+
+O Slayer passou a mão pelo rosto.
+
+**Doom Slayer:**
+
+— O que vocês propõem?
+
+**Price:**
+
+— Uma conversa reservada. O gerente, e quem ele quiser trazer. No escritório do sebo, depois do fechamento. A gente conta o suficiente pra eles entenderem que não somos da CCG, não somos caçadores e não estamos aqui por causa deles. E a gente mostra que não está mentindo.
+
+**Doom Slayer:**
+
+— Mostrar como?
+
+**Price:**
+
+— Desligando a camuflagem. Só na sala. Só pra eles.
+
+Ninguém falou por alguns segundos.
+
+**Ratchet:**
+
+— Três pessoas, uma sala fechada, sem janela pra rua. Risco baixo, se eles concordarem em não contar.
+
+**Kratos:**
+
+— Eles têm mais a perder que nós, se contarem.
+
+**Doom Slayer:**
+
+— Não é por isso que eles não vão contar. Eles não vão contar porque também estão escondendo quem são. Quem vive escondido sabe o que custa a verdade de outro.
+
+Ele se levantou.
+
+**Doom Slayer:**
+
+— Autorizado. Revelação parcial. Organização, origem de fora, intenção. Nada da nave, nada do nível dois, nada de números. Price conduz. Leila na sala. Ghost e Kratos também, porque são os dois que eles mais precisam ver sem disfarce. Ninguém armado.
+
+**Price:**
+
+— Entendido.
+
+**Doom Slayer:**
+
+— E Price. Se eles quiserem ir embora no meio, deixa ir.
+
+### O bilhete
+
+O convite chegou no Anteiku num envelope comum, dentro do pacote de café da semana, numa sexta-feira. Price entregou o pacote, pagou, pediu o recibo, e foi embora como sempre. Só que daquela vez, quando Touka abriu o pacote para conferir o peso, havia um envelope dobrado em cima dos grãos.
+
+Dentro, um cartão escrito à mão. Letra firme, um pouco inclinada.
+
+*Senhor Yoshimura,*
+
+*Gostaríamos de continuar a conversa sobre a cidade imaginária. Segunda-feira, às vinte e duas horas, no escritório do sebo Hanamichi, no andar de cima. A porta estará aberta. O senhor pode trazer quem quiser. Pode também não vir, e nada muda entre nós.*
+
+*J. Price*
+
+Touka leu duas vezes. Depois levou para Yoshimura, que estava na sala dos fundos conferindo a lista dos pacotes.
+
+Ele leu uma vez só.
+
+**Touka:**
+
+— É uma armadilha.
+
+**Yoshimura:**
+
+— Talvez.
+
+**Touka:**
+
+— Se for, a gente entra lá e não sai.
+
+**Yoshimura:**
+
+— Se quisessem nos fazer mal, Touka, já teriam feito. Eles sabem onde moramos, quando abrimos, quando fechamos, quem vem buscar pacotes e quando. Não precisam de convite.
+
+Touka não tinha resposta para isso. Odiava não ter.
+
+**Touka:**
+
+— Você vai?
+
+**Yoshimura:**
+
+— Vou.
+
+**Touka:**
+
+— Então eu vou junto.
+
+Yoshimura olhou para ela com uma expressão que Touka conhecia desde criança: a de quem já tinha esperado aquela resposta.
+
+**Yoshimura:**
+
+— Eu ia pedir.
+
+### O Kaneki
+
+Kaneki soube no domingo, quando Yoshimura o chamou para a sala dos fundos depois do turno.
+
+**Yoshimura:**
+
+— Eu gostaria que você também fosse.
+
+**Kaneki:**
+
+— Eu? Por quê?
+
+**Yoshimura:**
+
+— Porque você é diferente de mim e de Touka. Você foi humano até pouco tempo. Você vê as duas coisas. E porque, se essas pessoas forem o que parecem ser, um dia você vai precisar saber quem elas são sem que eu esteja do lado para explicar.
+
+Kaneki ficou calado. Lembrou da máscara de pano no balcão, do homem que tinha levado Hide para o hospital, do menino do sebo dando desconto que inventou.
+
+**Kaneki:**
+
+— Eu vou.
+
+**Yoshimura:**
+
+— Obrigado. Uma coisa, Kaneki. Lá dentro, não importa o que aconteça, não mostre os olhos. Nem você nem Touka. Se eles quiserem nos ver como somos, vão ter que pedir. E nós vamos decidir.
+
+### Segunda-feira, vinte e duas horas
+
+A rua estava vazia. A papelaria da senhora Nishino tinha fechado às oito, a floricultura do senhor Ishida às sete. Só a luz do poste da esquina e, no alto do sebo, uma janela acesa.
+
+Os três atravessaram juntos. Yoshimura na frente, de sobretudo marrom. Touka ao lado, com as mãos nos bolsos e os ombros tensos. Kaneki atrás, olhando para os lados sem saber exatamente o que estava procurando.
+
+A porta do sebo estava destrancada. O sino de metal velho tocou baixo. As prateleiras estavam escuras, mas a escada tinha uma lâmpada acesa no alto.
+
+Subiram.
+
+A porta de vidro fosco com a placa escrita à mão estava aberta.
+
+Dentro, a sala tinha mudado um pouco. As pastas azuis tinham sido empilhadas num canto. A mesa da janela estava vazia. As duas mesas tinham sido juntas no meio da sala, com cadeiras dos dois lados. A janela que dava para a rua tinha a persiana fechada. O gato cinza não estava ali.
+
+Quatro pessoas esperavam.
+
+Leila, de óculos, na ponta da mesa, com uma garrafa térmica e xícaras. Price, de pé, com a boina na mão. O homem da máscara de pano, Ghost, encostado na parede do fundo com os braços cruzados. E um quarto homem que nenhum dos três tinha visto antes: muito alto, careca, com barba cerrada e escura, vestido com um casaco comprido de lã cinza. Estava sentado numa cadeira que parecia pequena demais para ele, com as mãos grandes apoiadas nos joelhos.
+
+O cheiro dele era o mesmo dos irmãos de casaco vermelho e azul. Ferro quente. Pedra depois do fogo. E alguma coisa mais antiga que Kaneki não conseguiu nomear.
+
+**Price:**
+
+— Boa noite. Obrigado por virem.
+
+**Yoshimura:**
+
+— Obrigado pelo convite.
+
+**Leila:**
+
+— Sentem, por favor. Tem chá. E café, que o senhor Price insistiu em comprar no lugar certo.
+
+Ninguém sorriu, mas a tensão diminuiu um pouco.
+
+Yoshimura sentou. Touka ficou de pé atrás da cadeira dele por alguns segundos, depois sentou também, na ponta, onde podia ver a porta. Kaneki sentou ao lado dela.
+
+### O que Price disse primeiro
+
+Price não sentou. Ficou de pé no lado oposto, com a boina ainda na mão.
+
+**Price:**
+
+— Vou ser direto, porque acho que vocês preferem assim. A gente sabe o que vocês são. Desconfiamos há algum tempo e temos quase certeza há alguns dias. Não contamos pra ninguém. Não vamos contar. Não estamos aqui pra caçar vocês, nem pra entregar vocês, nem pra usar vocês pra nada.
+
+Touka ficou rígida. Kaneki sentiu o próprio coração acelerar e teve medo, absurdamente, de que todos na sala pudessem ouvir.
+
+Yoshimura não se mexeu.
+
+**Yoshimura:**
+
+— E o que vocês são?
+
+**Price:**
+
+— É por isso que vocês estão aqui.
+
+Price olhou para Leila, que fez que sim. Olhou para Ghost, que descruzou os braços. Olhou para o homem enorme na cadeira pequena, que não fez nada, mas cujos olhos tinham ficado fixos em Yoshimura desde que ele entrou.
+
+**Price:**
+
+— Antes de qualquer outra coisa, vocês precisam saber de uma. Tudo o que a gente disse até agora pra vocês foi verdade. Os prédios, os inquilinos, o café adiantado, o rapaz no hospital. Nada disso foi mentira.
+
+Fez uma pausa.
+
+**Price:**
+
+— Mas a nossa aparência não é verdadeira.
+
+<!-- fim do capítulo 26 -->
+
+## Capítulo 27 — Além das aparências
+
+### Um som de estática
+
+Não houve luz forte, nem barulho, nem nada do que Kaneki teria imaginado se tivesse tido tempo de imaginar. Price levou a mão ao pulso esquerdo, onde havia um relógio comum de mostrador preto, e apertou a coroa.
+
+Houve um som baixo, parecido com estática de rádio antigo. Durou menos de um segundo.
+
+E Price mudou.
+
+Não muito. Era isso que deixou Kaneki mais confuso no primeiro instante. Continuava sendo o mesmo homem: a mesma barba, a mesma boina, agora presa no cinto, os mesmos olhos. Mas o casaco escuro de lã tinha virado outra coisa, uma jaqueta de tecido grosso com bolsos demais, e por baixo dela havia um colete pesado, cinza-esverdeado, cheio de placas e alças. Um rádio preso no ombro. Uma faca na bainha do peito, de cabo para baixo. E nas costas da mão, que antes era só mão, uma cicatriz antiga que atravessava os nós dos dedos.
+
+**Price:**
+
+— Assim. É mais ou menos isso.
+
+Touka tinha se levantado sem perceber. A cadeira atrás dela arrastou no chão.
+
+**Touka:**
+
+— Isso é... o que é isso?
+
+**Price:**
+
+— Um projetor de luz. Muda o que vocês veem. Não muda peso, cheiro, temperatura. É por isso que vocês sempre sentiram um cheiro estranho na gente. O casaco era de mentira. O óleo de arma e a pólvora não.
+
+Kaneki lembrou do primeiro dia. Óleo, pólvora, charuto. Touka tinha comentado. Ninguém tinha entendido.
+
+### Ghost
+
+O homem encostado na parede apertou alguma coisa na luva.
+
+A máscara de pano azul-escura, a que Kaneki tinha reconhecido no balcão do Anteiku, se desfez como fumaça. No lugar dela havia uma balaclava preta com um rosto pintado em cima: o desenho de uma caveira, branca, com os dentes à mostra e os buracos dos olhos escuros. Os olhos de verdade, atrás dela, eram cinzentos e muito calmos.
+
+O resto dele também mudou. Equipamento parecido com o de Price, mas mais escuro, mais justo, sem nenhum pedaço de cor. Duas pistolas nos coldres. Kaneki reparou que os coldres estavam vazios.
+
+**Ghost:**
+
+— Ninguém armado. Ordem do chefe.
+
+Era a primeira vez que Kaneki ouvia a voz dele de perto. Rouca, baixa, com um sotaque que não era de lugar nenhum que ele conhecesse.
+
+Kaneki ficou olhando a caveira. Devia ter medo. Uma parte dele tinha. Mas a outra parte só conseguia pensar que aquela era a máscara que Hide tinha visto na ambulância, meio desacordado, segurando a mão de alguém. E que Hide não tinha tido medo.
+
+**Kaneki:**
+
+— Foi você.
+
+**Ghost:**
+
+— Fui.
+
+**Kaneki:**
+
+— Eu não agradeci direito no café.
+
+**Ghost:**
+
+— Agradeceu. Eu entendi.
+
+### Kratos
+
+O homem enorme na cadeira pequena não tinha relógio nem luva. Leila fez um gesto com um pequeno controle que tinha no colo, e ele mudou por último.
+
+O casaco cinza sumiu. A pele dele não era da cor de nenhuma pele que Kaneki tivesse visto: branca como cinza fria, como se ele tivesse sido coberto de pó de fogueira e o pó tivesse virado parte do corpo. Uma tatuagem vermelha, larga, descia do alto da cabeça careca, passava pelo olho esquerdo e se espalhava pelo ombro e pelo braço. Cicatrizes em todo lugar onde havia pele à mostra. Uma barba escura e cheia. Nas costas, presa por correias de couro, uma forma que podia ser um machado. Ou a bainha vazia de um.
+
+O cheiro de ferro quente e pedra queimada, de repente, fazia todo o sentido.
+
+Touka recuou um passo. Kaneki viu, com o canto do olho, as íris dela começarem a escurecer.
+
+**Yoshimura:**
+
+— Touka.
+
+Ela parou. Respirou. As íris voltaram.
+
+Kratos não se mexeu. Continuou sentado, as mãos nos joelhos, olhando para Yoshimura.
+
+**Kratos:**
+
+— Ela fez bem em ter medo. Eu também teria.
+
+A voz era grave, lenta, como pedra arrastada.
+
+**Kratos:**
+
+— Mas eu não vim aqui para lutar.
+
+### Leila
+
+Todos olharam para Leila. Ela tirou os óculos, limpou as lentes na blusa e pôs de volta.
+
+**Leila:**
+
+— Eu não uso projetor. Sou só eu mesma, desse jeito. Alguém tinha que preencher os formulários.
+
+Pela primeira vez na noite, Touka soltou o ar de um jeito que quase parecia riso.
+
+### O que cada um viu
+
+Kaneki ia se lembrar daquela sala por muito tempo, e ia se lembrar de um jeito estranho: não das armas, nem da pele de cinza, nem da caveira. Ia se lembrar de que, assim que a camuflagem caiu, todos os cheiros que vinham deixando ele confuso havia semanas se encaixaram. Como quando a gente lê uma página inteira de um livro difícil sem entender nada e, de repente, uma palavra faz o parágrafo todo ganhar sentido.
+
+Não eram ghouls. Não eram humanos comuns. Não eram da CCG. Eram outra coisa, e essa outra coisa tinha passado semanas carregando máquinas de lavar, consertando elevadores, comprando café e pagando gorjeta num lugar que não cobrava gorjeta.
+
+Ele sentiu medo, sim. Mas sentiu principalmente curiosidade. Uma curiosidade enorme, quase infantil, do tipo que ele sentia quando abria um livro de Takatsuki pela primeira vez.
+
+Touka sentiu outra coisa. Sentiu raiva, e só depois entendeu de quê. Raiva de ter passado semanas desconfiando sem saber, de ter ido sozinha até aquela sala com o coração na boca, de ter escrito no caderno *eles não mentiram* sem saber que eles estavam escondendo tudo. E, por baixo da raiva, alívio. Porque se eles tivessem querido machucar alguém, não teriam desligado nada.
+
+Yoshimura não sentiu surpresa. Tinha vivido tempo demais para isso. O que ele sentiu foi reconhecimento. Os olhos de Price, os de Ghost, os de Kratos, tinham uma coisa que ele conhecia: o jeito de olhar de quem já esteve em muitas lutas e decidiu, em algum momento, que a próxima não seria por escolha própria. Ele tinha visto aquele olhar no espelho, muitos anos antes, e depois tinha passado décadas tentando desaprender.
+
+### A pergunta
+
+Price voltou a falar, devagar.
+
+**Price:**
+
+— Não vamos pedir que vocês façam o mesmo. Se um dia vocês quiserem mostrar alguma coisa, vai ser decisão de vocês. A gente só achou que não dava pra continuar sentando no mesmo café, toda semana, fingindo que ninguém sabia de nada.
+
+Silêncio. Leila serviu chá nas xícaras e empurrou três delas para o outro lado da mesa. Ninguém bebeu, mas ninguém recusou.
+
+Yoshimura olhou para a caveira de Ghost. Para a tatuagem vermelha de Kratos. Para a cicatriz na mão de Price. Para Leila, que tinha voltado a parecer só uma senhora de óculos com uma garrafa térmica.
+
+Então juntou as mãos em cima da mesa, como fazia quando conversava com alguém que tinha acabado de chegar ao Anteiku pedindo ajuda.
+
+**Yoshimura:**
+
+— Obrigado por confiarem em nós.
+
+Fez uma pausa.
+
+**Yoshimura:**
+
+— Agora, por favor. Quem são vocês?
+
+<!-- fim do capítulo 27 -->
+
+## Capítulo 28 — Baluarte
+
+### Um nome
+
+Price puxou a cadeira e sentou, enfim. O colete pesado rangeu contra o encosto.
+
+**Price:**
+
+— A gente se chama Baluarte.
+
+Esperou que o nome assentasse.
+
+**Price:**
+
+— É uma organização militar, mas não é um exército de país nenhum. Tem soldados, tem médicos, tem engenheiros, tem gente que cuida de papelada, como a Leila. Tem gente que vocês nunca vão ver e gente que vocês já viram muito, como o MacTavish carregando geladeira escada acima.
+
+**Touka:**
+
+— Militar de onde?
+
+**Price:**
+
+— Essa é a parte difícil.
+
+Ele olhou para Leila. Ela deu de ombros, como quem diz que não havia jeito fácil.
+
+**Price:**
+
+— De nenhum lugar daqui. Nem deste país, nem de nenhum outro que vocês conheçam. A gente veio de fora. De outro mundo. De vários outros mundos, na verdade, porque a Baluarte junta gente de muitos lugares diferentes.
+
+Ninguém riu. Teria sido mais fácil se alguém tivesse rido.
+
+### O que Kaneki perguntou
+
+Kaneki foi o primeiro a falar. Ele mesmo se surpreendeu com isso.
+
+**Kaneki:**
+
+— Outro mundo, tipo outro planeta?
+
+**Price:**
+
+— Às vezes. Às vezes outro lugar que se parece com este, com outra história. Tem mundo onde a guerra é com máquina, tem mundo onde é com magia, tem mundo onde o céu tem duas luas. O Ghost, eu e o MacTavish viemos de um lugar muito parecido com este, só que sem ghouls. O Kratos veio de um lugar onde os deuses andavam na terra.
+
+Kaneki olhou para Kratos. Kratos sustentou o olhar.
+
+**Kaneki:**
+
+— Deuses de verdade?
+
+**Kratos:**
+
+— De verdade. Não eram melhores por isso.
+
+Kaneki sentiu o mesmo arrepio que sentia aos treze anos, quando lia à noite com lanterna debaixo do cobertor. Sabia que devia estar com medo. Estava, um pouco. Mas a outra parte dele queria perguntar mil coisas ao mesmo tempo: como se viaja, quantos mundos, se as pessoas de lá também liam livros, se havia escritores, se algum desses mundos tinha uma biblioteca maior que a da universidade.
+
+Fez só mais uma.
+
+**Kaneki:**
+
+— Quantos mundos vocês já visitaram?
+
+**Price:**
+
+— Alguns. Não vou dar número.
+
+**Kaneki:**
+
+— Por quê?
+
+**Price:**
+
+— Porque número é informação, e informação, aqui, é perigosa pra vocês também. Se alguém da CCG um dia puser vocês numa sala e perguntar, quanto menos vocês souberem de detalhe, melhor.
+
+Kaneki não tinha pensado nisso. Ficou calado.
+
+### O que Touka perguntou
+
+Touka tinha cruzado os braços. Não tinha bebido o chá.
+
+**Touka:**
+
+— Por que aqui?
+
+**Price:**
+
+— Porque a gente precisava descansar entre uma missão e outra, e este lugar parecia calmo.
+
+**Touka:**
+
+— Calmo.
+
+**Price:**
+
+— Parecia. Na primeira semana, o nosso pessoal de análise viu os cartazes da CCG nas lojas e entendeu que não era.
+
+**Touka:**
+
+— E mesmo assim vocês ficaram.
+
+**Price:**
+
+— Ficamos.
+
+**Touka:**
+
+— Por quê? Vocês podiam ir pra outro lugar. Outro mundo, sei lá. Qualquer um.
+
+Price pensou antes de responder. Ghost, da parede, olhou para ele.
+
+**Price:**
+
+— Porque a gente já tinha comprado os prédios, e seiscentas famílias iam ficar sem casa se a gente saísse. Porque a gente gosta do café. E porque, quando a gente percebeu o que tinha nesta cidade, achou que ir embora sem entender seria o mesmo que fingir que não viu.
+
+**Touka:**
+
+— E o que vocês querem com a gente?
+
+**Price:**
+
+— Nada que vocês não queiram dar.
+
+**Touka:**
+
+— Isso não é resposta.
+
+**Price:**
+
+— É a resposta que eu tenho. A gente não veio conquistar nada, nem mandar em ninguém, nem mudar quem manda nesta cidade. Não somos polícia daqui. Não somos juiz daqui. Já erramos feio uma vez, num lugar onde a gente se meteu demais e mexeu no que não devia. Aprendemos.
+
+**Touka:**
+
+— Erraram como?
+
+Price olhou para Leila. Foi Leila quem respondeu.
+
+**Leila:**
+
+— Num lugar onde estivemos antes, alguém decidiu que era mais prático fazer as pessoas esquecerem que tinham nos visto. Mexemos na memória de gente que não tinha pedido nada. Funcionou. E foi errado. A gente não faz mais isso. Em lugar nenhum.
+
+Touka olhou para Kaneki sem querer. Kaneki entendeu por quê. Se tivessem querido apagar o que ele tinha visto, o túnel, a noite do Nishiki, a ambulância, teriam podido. E tinham escolhido o contrário: contar.
+
+### O que Yoshimura perguntou
+
+Yoshimura tinha ouvido tudo com as mãos juntas na mesa. Quando falou, foi devagar.
+
+**Yoshimura:**
+
+— Senhor Price. Eu vou lhe dizer uma coisa que o senhor provavelmente já sabe. O Anteiku não é só um café. Muitas pessoas da nossa espécie dependem de nós. Para comer sem matar. Para ter um lugar para onde ir quando não têm mais nenhum. Para aprender a viver entre os humanos sem que os humanos percebam.
+
+**Price:**
+
+— Eu sei.
+
+**Yoshimura:**
+
+— Se a CCG um dia descobrir vocês, vão olhar para tudo o que está perto de vocês. E nós estamos do outro lado da rua.
+
+**Price:**
+
+— Eu sei disso também.
+
+**Yoshimura:**
+
+— Então o senhor entende que esta conversa me dá uma responsabilidade que eu não tinha ontem. Eu não posso decidir só por mim. Cada passo que eu der na direção de vocês é um passo que muita gente vai dar junto, sem ter escolhido.
+
+Price fez que sim. Não discutiu.
+
+**Price:**
+
+— A gente também tem responsabilidade. Do nosso lado, a regra é a seguinte: ninguém da Baluarte vai entregar vocês, ninguém da Baluarte vai caçar ninguém por ser o que é, e se a CCG vier pra cima do Anteiku por nossa causa, quem resolve somos nós. Não vocês.
+
+**Yoshimura:**
+
+— E se a CCG vier por outra causa?
+
+Price demorou.
+
+**Price:**
+
+— Aí é uma conversa que eu não tenho autoridade pra ter sozinho.
+
+### Quem decide
+
+Kaneki olhou de um para o outro.
+
+**Kaneki:**
+
+— Então quem decide?
+
+Ghost respondeu da parede, sem mudar a posição.
+
+**Ghost:**
+
+— O chefe.
+
+**Touka:**
+
+— Que chefe?
+
+**Price:**
+
+— O nosso comandante. Ele autorizou esta conversa. Ele escolheu quem ia estar nesta sala. Ele disse que, se vocês quisessem ir embora no meio, era pra deixar.
+
+**Touka:**
+
+— Ele é como ele?
+
+Apontou com o queixo para Kratos.
+
+Ghost fez um barulho curto pelo nariz que podia ser riso.
+
+**Ghost:**
+
+— Pior.
+
+**Price:**
+
+— Simon.
+
+**Ghost:**
+
+— É verdade.
+
+Kratos não pareceu ofendido. Talvez tenha até achado graça, se aquele rosto fosse capaz disso.
+
+**Kratos:**
+
+— Ele é o único de nós que eu não gostaria de enfrentar.
+
+Disse isso com calma, como quem informa a previsão do tempo. Touka sentiu os pelos do braço arrepiarem.
+
+### O pedido
+
+Price se inclinou para a frente.
+
+**Price:**
+
+— Senhor Yoshimura. Eu vou ser honesto com o senhor uma última vez esta noite. O comandante pediu que, se a conversa terminasse bem, eu fizesse um convite.
+
+**Yoshimura:**
+
+— Ela terminou bem?
+
+**Price:**
+
+— Isso o senhor que diz.
+
+Yoshimura olhou para Touka. Ela ainda estava de braços cruzados, mas tinha, sem perceber, pegado a xícara de chá e segurava entre as mãos, morna. Olhou para Kaneki, que encarava a tatuagem de Kratos com a mesma expressão de quando encarava uma prateleira nova do sebo.
+
+**Yoshimura:**
+
+— Terminou.
+
+**Price:**
+
+— Então. O comandante quer conhecer o senhor. Pessoalmente. Onde o senhor quiser, quando o senhor quiser. Sem nenhum de nós junto, se preferir.
+
+Yoshimura ficou em silêncio por um longo tempo.
+
+**Yoshimura:**
+
+— Diga a ele que o Anteiku abre às oito. E que o café é por conta da casa.
+
+<!-- fim do capítulo 28 -->
+
+## Capítulo 29 — Doom Slayer
+
+### Depois do fechamento
+
+O comandante não veio às oito da manhã. Veio às onze da noite, na quarta-feira, depois que a última xícara tinha sido lavada e a placa da porta virada para *Fechado*.
+
+Yoshimura ficou sozinho no salão, por escolha. Mandou Touka para casa, e ela foi contrariada. Mandou Kaneki para o andar de cima, e ele foi, mas deixou a porta da escada entreaberta e não dormiu.
+
+A batida na porta foi leve. Duas vezes.
+
+Yoshimura abriu.
+
+O homem do lado de fora era o maior que ele já tinha visto. Não era só alto. Era largo de um jeito que parecia ocupar a calçada inteira, com ombros que roçavam os dois lados do batente. Vestia um sobretudo verde-escuro, comum, e por baixo dele uma camisa cinza. O rosto era de um homem de quarenta e poucos anos, sem barba, cabelo curto, com uma cicatriz fina na têmpora.
+
+Mas o chão da calçada tinha rachado sob os pés dele. Só um pouco. Uma linha fina no concreto, que não estava lá de manhã.
+
+O projetor muda a luz, Yoshimura lembrou. Não muda o peso.
+
+**Doom Slayer:**
+
+— Senhor Yoshimura.
+
+**Yoshimura:**
+
+— Entre, por favor.
+
+O homem se abaixou para passar pela porta. A sineta tocou. Ele olhou para ela com o que, em outro rosto, poderia ser curiosidade.
+
+### O balcão
+
+Yoshimura não ofereceu a mesa do canto. Ofereceu o balcão, onde ele mesmo trabalhava, onde os clientes antigos se sentavam para conversar. O comandante olhou para as banquetas de madeira, avaliou alguma coisa, e ficou de pé.
+
+**Doom Slayer:**
+
+— Melhor não. Elas não foram feitas pra mim.
+
+**Yoshimura:**
+
+— O senhor Soap me disse a mesma coisa sobre as cadeiras.
+
+**Doom Slayer:**
+
+— O MacTavish quebrou uma?
+
+**Yoshimura:**
+
+— Rachou. Ele pediu desculpas para a cadeira.
+
+O comandante ficou um segundo em silêncio. Depois soltou o ar pelo nariz, curto, e Yoshimura entendeu que tinha sido uma risada.
+
+Yoshimura preparou o café sem pressa. Moeu os grãos na hora. Aqueceu a água até o ponto que só ele sabia sem termômetro. Coou devagar, em círculos, do jeito que tinha ensinado Kaneki a fazer. Pôs a xícara no balcão.
+
+O comandante pegou a xícara entre dois dedos, com um cuidado que parecia exagerado e talvez não fosse. Bebeu.
+
+**Doom Slayer:**
+
+— É bom.
+
+**Yoshimura:**
+
+— Obrigado.
+
+**Doom Slayer:**
+
+— Faz tempo que não bebo nada que alguém fez com essa atenção.
+
+### Sem disfarce
+
+O comandante pôs a xícara no balcão. Olhou para o salão vazio, para as mesas, para a vitrine escura e a rua lá fora.
+
+**Doom Slayer:**
+
+— Posso desligar isto? Não gosto de conversar com alguém por trás de uma mentira, mesmo uma de luz.
+
+**Yoshimura:**
+
+— A rua está vazia. As cortinas estão fechadas.
+
+O comandante tocou alguma coisa no peito, por baixo do sobretudo. Houve o mesmo chiado de estática que Kaneki, no alto da escada, tinha ouvido no escritório do sebo.
+
+O sobretudo verde desapareceu. No lugar dele havia uma armadura, verde-escura e gasta, feita de placas sobrepostas que pareciam ter sido amassadas e consertadas muitas vezes. Arranhões fundos, marcas de queimadura, um rasgo no ombro esquerdo remendado com metal de cor diferente. O rosto não mudou. Não havia capacete. Só o rosto de um homem que parecia ter quarenta anos e tinha nos olhos alguma coisa de muito, muito mais velho.
+
+No alto da escada, Kaneki prendeu a respiração.
+
+Yoshimura não se mexeu. Olhou para a armadura de alto a baixo, sem pressa. Depois voltou a olhar para o rosto.
+
+**Yoshimura:**
+
+— Obrigado.
+
+**Doom Slayer:**
+
+— Pelo quê?
+
+**Yoshimura:**
+
+— Pela honestidade. É mais rara do que o senhor imagina, mesmo entre pessoas que não usam armadura.
+
+### Dois velhos
+
+**Doom Slayer:**
+
+— O Price me contou da cidade imaginária.
+
+**Yoshimura:**
+
+— Imaginei que contaria.
+
+**Doom Slayer:**
+
+— Disse que o senhor perguntou se duas espécies podiam viver no mesmo lugar.
+
+**Yoshimura:**
+
+— E ele disse que dependia do que cada um faz com o que precisa.
+
+**Doom Slayer:**
+
+— Eu concordo com ele. Mas vim aqui porque queria ouvir o que o senhor acha.
+
+Yoshimura pegou um pano e começou a secar uma xícara que já estava seca. Era um hábito velho. As mãos precisavam de alguma coisa para fazer enquanto a cabeça trabalhava.
+
+**Yoshimura:**
+
+— Eu acho que já fui o tipo de criatura que os humanos têm razão em temer. Há muitos anos. Fiz coisas que não vou contar ao senhor esta noite, e talvez nunca. Depois, por razões que também não vou contar, decidi que ia passar o resto da vida tentando garantir que outros como eu não precisassem fazer as mesmas coisas.
+
+**Doom Slayer:**
+
+— E conseguiu?
+
+**Yoshimura:**
+
+— Às vezes. Nem sempre. Algumas pessoas vêm aqui e aprendem. Outras vêm, comem o que oferecemos, e voltam para a rua fazer o que sempre fizeram. Eu não posso salvar quem não quer ser salvo.
+
+O comandante ficou calado um tempo.
+
+**Doom Slayer:**
+
+— Eu também matei muito.
+
+Disse sem ênfase. Como um fato.
+
+**Doom Slayer:**
+
+— Muito mais do que o senhor, provavelmente. Por muito mais tempo. A maior parte do que eu matei merecia. Não tenho dúvida disso. Mas houve uma época em que eu era só uma arma apontada pra frente, e não perguntava o que havia na frente. Aprendi a perguntar depois. Tarde.
+
+**Yoshimura:**
+
+— O que fez o senhor aprender?
+
+**Doom Slayer:**
+
+— Gente. A mesma coisa que o senhor, eu acho.
+
+Yoshimura pôs a xícara seca na prateleira.
+
+### O que não era
+
+**Yoshimura:**
+
+— Posso fazer uma pergunta que talvez seja impertinente?
+
+**Doom Slayer:**
+
+— Pode.
+
+**Yoshimura:**
+
+— O senhor Kratos disse à Touka que o senhor é o único de vocês que ele não gostaria de enfrentar. E o senhor Ghost disse que o senhor é pior. O senhor veio até aqui para me mostrar que é mais forte do que eu?
+
+O comandante olhou para ele de um jeito diferente. Direto. Sério.
+
+**Doom Slayer:**
+
+— Não. Se eu quisesse mostrar isso, não precisava ter vindo.
+
+**Yoshimura:**
+
+— Então por quê?
+
+**Doom Slayer:**
+
+— Porque o senhor cuida de gente que ninguém mais cuida, num lugar onde isso pode custar a sua vida. Eu faço a mesma coisa em outro tamanho. Quis conhecer alguém que faz o mesmo trabalho que eu. Não vim decidir o que vocês são. Não vim dizer como vocês devem viver. Vim conversar com outro velho que está cansado de ver os seus morrerem.
+
+Yoshimura ficou imóvel.
+
+No alto da escada, Kaneki sentiu os olhos arderem sem saber por quê.
+
+**Yoshimura:**
+
+— É raro alguém me chamar de velho e eu não me ofender.
+
+**Doom Slayer:**
+
+— Eu sou mais velho que o senhor.
+
+**Yoshimura:**
+
+— Não parece.
+
+**Doom Slayer:**
+
+— Ninguém nunca acredita.
+
+### Uma outra possibilidade
+
+O comandante terminou o café. Pôs a xícara no pires com o mesmo cuidado de antes.
+
+**Doom Slayer:**
+
+— Tenho uma última coisa pra dizer, e depois vou embora.
+
+**Yoshimura:**
+
+— Diga.
+
+**Doom Slayer:**
+
+— Tenho dois cientistas comigo. Um é médico, chama-se Ratchet. O outro é... outra coisa. Chama-se Shockwave. Os dois estão estudando o que conseguiram observar sobre a sua espécie, de longe, sem tocar em ninguém, porque eu proibi que tocassem em alguém sem permissão.
+
+Yoshimura esperou.
+
+**Doom Slayer:**
+
+— Eles têm uma hipótese. Ainda é só uma hipótese. Eles acham que talvez exista um jeito de a sua espécie se alimentar sem depender só do que depende hoje. Não sabem se é possível. Não sabem quanto tempo levaria. Não sabem se funcionaria pra todos. Mas acham que vale a pena perguntar.
+
+O pano parou na mão de Yoshimura.
+
+**Doom Slayer:**
+
+— Eu não vou prometer nada. Não sei se vai dar certo. E não vou deixar ninguém pesquisar nada sem que vocês queiram, entendam e possam parar quando quiserem. Mas se o senhor tiver interesse em ouvir o que eles pensam, a gente pode conversar de novo. Com eles. E com quem o senhor quiser trazer.
+
+Yoshimura pôs o pano no balcão. Olhou para as próprias mãos.
+
+Durante décadas, ele tinha aceitado uma coisa como verdade absoluta: que a sua espécie dependia de um único alimento, que esse alimento era o que era, e que o máximo que se podia fazer era conseguir esse alimento sem matar. Toda a vida dele, todo o Anteiku, tinha sido construída em cima dessa verdade.
+
+E um homem de armadura verde, às onze e meia da noite, num balcão de café, tinha acabado de dizer que talvez ela não fosse absoluta.
+
+**Yoshimura:**
+
+— Eu tenho interesse.
+
+O comandante fez que sim. Tocou o peito. A estática chiou, e o sobretudo verde voltou a cobrir a armadura.
+
+Na porta, se abaixou para passar. Antes de sair, olhou para cima, direto para o alto da escada, onde a porta estava entreaberta.
+
+**Doom Slayer:**
+
+— Boa noite, Kaneki.
+
+E saiu.
+
+No alto da escada, Kaneki ficou sentado no degrau, com o coração disparado, por muito tempo depois que os passos pesados sumiram na rua.
+
+<!-- fim do capítulo 29 -->
+
+## Capítulo 30 — Uma humanidade diferente
+
+### O segundo andar do sebo, outra vez
+
+Não foi no Anteiku. Foi no escritório do sebo, três dias depois, porque Yoshimura achou mais justo que fosse em terreno deles, e porque era mais seguro que ninguém visse luz acesa no café depois do fechamento duas vezes na mesma semana.
+
+As pastas azuis tinham voltado para os cantos. Na mesa do meio, havia uma tela de computador comum, virada para as cadeiras. Leila preparava chá. O gato cinza tinha voltado e dormia na pasta trinta e um, como se ela fosse dele.
+
+Do lado da Baluarte, estavam o comandante, outra vez de sobretudo verde, e Price. Do lado do Anteiku, Yoshimura, Touka e Kaneki.
+
+Na tela, duas imagens. À esquerda, um rosto de metal branco e vermelho, anguloso, com olhos que brilhavam em azul e uma placa no queixo que se mexia quando ele falava: Ratchet, de um laboratório que Yoshimura não podia ver. À direita, uma forma roxa e escura, com um único olho vermelho e redondo no centro do que seria um rosto. Shockwave.
+
+Touka ficou olhando a tela por muito tempo.
+
+**Touka:**
+
+— Eles são...
+
+**Price:**
+
+— Máquinas vivas. De um mundo onde as máquinas pensam. O da esquerda é o médico. O da direita é o cientista.
+
+**Touka:**
+
+— Claro que são.
+
+Disse sem ironia. Já tinha passado do ponto de se surpreender com qualquer coisa.
+
+### A hipótese
+
+Shockwave falou primeiro. A voz era calma, grave, e não tinha nenhuma emoção que Kaneki conseguisse identificar.
+
+**Shockwave:**
+
+— Vou expor o que sabemos e o que não sabemos. A segunda lista é maior.
+
+Na tela, apareceram três colunas de texto simples, sem gráfico nenhum. Kaneki gostou disso. Parecia a anotação de alguém que não queria impressionar ninguém.
+
+**Shockwave:**
+
+— Primeiro: o que observamos sem contato direto. Organismos da sua espécie apresentam uma estrutura celular que não aparece nos humanos comuns desta cidade, ou aparece em quantidade muito baixa. A CCG chama essas estruturas de células Rc. O nome serve.
+
+**Shockwave:**
+
+— Segundo: essas células se concentram em grande quantidade em vocês e permitem as capacidades que vocês têm. Força, regeneração, o órgão que produz as armas biológicas.
+
+**Kaneki:**
+
+— A kagune.
+
+**Shockwave:**
+
+— Correto.
+
+**Shockwave:**
+
+— Terceiro, e mais importante. A mesma estrutura, em quantidade mínima, existe em humanos comuns. Os humanos desta cidade e vocês compartilham quase todo o resto. Esqueleto, sangue, órgãos, a maior parte do código que os constrói. A diferença é grande no efeito e pequena na origem.
+
+Fez uma pausa.
+
+**Shockwave:**
+
+— A hipótese de trabalho é que a sua espécie não é uma espécie separada da humana. É uma variação dela. Uma humanidade diferente.
+
+### Não são demônios
+
+Ninguém disse nada por um tempo.
+
+Touka olhava para a tela com uma expressão que Kaneki nunca tinha visto nela. Não era raiva nem desconfiança. Era alguma coisa mais frágil.
+
+**Touka:**
+
+— Os humanos chamam a gente de monstros.
+
+Foi o comandante quem respondeu. Falou devagar.
+
+**Doom Slayer:**
+
+— Eu passei mais tempo do que você consegue imaginar lutando contra demônios. Demônios de verdade. Criaturas que existem pra destruir, que não têm nada dentro além disso, que não amam ninguém e não têm filhos que leem livros na chuva.
+
+Olhou para Touka.
+
+**Doom Slayer:**
+
+— Vocês não são demônios. Eu sei a diferença. Vocês são gente que nasceu com uma fome que ninguém escolheria ter. Isso é outra coisa.
+
+Touka desviou o olhar. Apertou a xícara de chá com força. Kaneki, ao lado dela, não disse nada, porque não havia nada a dizer que não estragasse aquilo.
+
+### O que não muda
+
+Ratchet falou em seguida. Tinha uma voz mais áspera que a de Shockwave, de quem está acostumado a dar notícias difíceis em voz alta.
+
+**Ratchet:**
+
+— Antes que alguém entenda errado: ninguém aqui está falando em transformar vocês em humanos comuns. Não sabemos se isso seria possível e, mesmo que fosse, não é o que estamos propondo. As capacidades de vocês fazem parte de vocês. A força, a cura, a kagune. Ninguém vai mexer nisso.
+
+**Yoshimura:**
+
+— Então o que vocês estão propondo?
+
+**Ratchet:**
+
+— Investigar uma coisa só. A dependência. Por que o organismo de vocês só aceita um tipo de alimento. Se é uma questão de algum componente específico que o corpo precisa e não consegue produzir, talvez esse componente possa ser obtido de outra forma. Talvez não. A gente não sabe. É isso que a pesquisa serve pra descobrir.
+
+**Shockwave:**
+
+— Pode levar muito tempo. Pode não funcionar. Pode funcionar parcialmente, para alguns e não para outros. Prefiro deixar isso claro agora a criar uma expectativa que depois precise ser desfeita.
+
+Yoshimura fez que sim, devagar.
+
+### As regras
+
+**Doom Slayer:**
+
+— Há regras. Não são negociáveis.
+
+Ele contou nos dedos.
+
+**Doom Slayer:**
+
+— Ninguém participa sem querer. Ninguém participa sem entender o que vai acontecer. Qualquer um pode parar a qualquer momento, sem dar motivo, e o que foi coletado é destruído se a pessoa pedir. Nada sai desta sala nem do laboratório. Nenhum nome vai pra relatório nenhum. E se em algum momento a pesquisa começar a fazer mal a alguém, ela para. Sem discussão.
+
+**Shockwave:**
+
+— Eu teria preferido condições menos restritivas.
+
+**Doom Slayer:**
+
+— Eu sei.
+
+**Shockwave:**
+
+— Mas reconheço que são as condições corretas.
+
+Price olhou para o lado e escondeu alguma coisa que parecia um sorriso.
+
+### Quem vai primeiro
+
+Silêncio. Leila serviu mais chá. O gato se espreguiçou na pasta trinta e um.
+
+Foi Kaneki quem falou.
+
+**Kaneki:**
+
+— Eu posso ajudar.
+
+Todos olharam para ele.
+
+**Kaneki:**
+
+— Eu... eu era humano. Até pouco tempo. E agora não sou. Ou sou as duas coisas, eu não sei. Mas se o que vocês estão dizendo é verdade, que a diferença é pequena na origem, então eu sou a prova disso. Talvez eu seja útil.
+
+Touka virou para ele de repente.
+
+**Touka:**
+
+— Você não precisa...
+
+**Kaneki:**
+
+— Eu sei que não preciso. Eu quero.
+
+**Ratchet:**
+
+— Agradeço. Mas não precisa decidir hoje, garoto. Ninguém precisa. Pensa. Conversa com quem você confia. Volta quando tiver certeza, se tiver.
+
+Kaneki olhou para Yoshimura. Yoshimura não disse nem sim nem não. Só pôs a mão no ombro dele por um momento, como tinha feito na primeira noite na cozinha do Anteiku.
+
+### O que Yoshimura pensou
+
+Mais tarde, quando já tinham voltado para o café e Touka tinha ido para casa e Kaneki tinha subido, Yoshimura ficou sozinho no salão escuro.
+
+Não acendeu a luz. Ficou sentado na mesa do canto, a que os homens da Baluarte sempre escolhiam, olhando a rua pela vitrine.
+
+Pensou em Ryoko e Hinami, que vinham buscar pacote toda semana e voltavam para um apartamento sem nome na porta, sabendo que alguém da CCG ainda procurava pelas duas. Pensou em Touka, que tinha crescido com raiva do mundo por motivos que ele entendia bem demais. Pensou em Kaneki, que tinha acordado num hospital com uma fome que não pediu. Pensou em todas as pessoas que tinham passado pela sala dos fundos do Anteiku ao longo dos anos com um pacote de papel pardo debaixo do braço e vergonha nos olhos.
+
+Pensou, pela primeira vez em décadas, numa coisa que nunca tinha se permitido pensar.
+
+Que talvez um dia aquela sala dos fundos não precisasse existir.
+
+Do outro lado da rua, no prédio número três, uma luz se apagou e outra acendeu. Mais longe, por cima dos telhados, um helicóptero escuro pousou sem barulho no topo do prédio dezoito. No escritório da CCG, a três quilômetros dali, um investigador chamado Amon olhava para um mapa com alfinetes verdes e se perguntava quem usava máscara de pano para correr de madrugada. E em algum lugar que nenhum dos dois lados conhecia, a Infinity esperava em silêncio, camuflada, enquanto a cidade dormia sem saber de nada.
+
+Yoshimura continuou sentado no escuro até o céu começar a clarear.
+
+Não sabia se a hipótese estava certa. Não sabia se a pesquisa ia funcionar. Não sabia se aquelas pessoas iam ficar o tempo suficiente para descobrir.
+
+Mas sabia que, pela primeira vez em muito tempo, tinha uma pergunta que valia a pena fazer.
+
+<!-- fim do capítulo 30 -->
