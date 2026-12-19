@@ -200667,7 +200667,7 @@ Duas linhas se apagaram. Já começavam a se acender de novo quando um terceiro 
 
 Só depois Rias entendeu por que ele escolhera os pilares.
 
-Conhecia até o jeito de aquele lugar lutar.
+Slayer conhecia até o jeito que aquele lugar tinha de lutar.
 
 ### O portão
 
@@ -201569,7 +201569,7 @@ Contaria a história com buzina e tudo.
 
 ### As marcas no arco
 
-Ainda sorria da buzina quando a ligação com Price caiu em silêncio. Do lado de dentro do arco, bem acima de sua cabeça, havia sinais diferentes dos que vira na estrada. Os sulcos na pedra antiga pareciam frescos, o traço apressado.
+Quando Price desligou, Rias ainda sorria por causa da buzina. Do lado de dentro do arco, bem acima de sua cabeça, havia sinais diferentes dos que vira na estrada. Os sulcos na pedra antiga pareciam frescos, o traço apressado.
 
 Slayer ergueu os olhos também.
 
@@ -201617,7 +201617,7 @@ Ele caminhou até onde acabava a sombra. Ficou um tempo olhando os caminhos lá 
 
 — Quinze minutos. Eu também ia me pegar fazendo essa conta. Só que você ligou o relógio hoje, Rias. Quanto tempo acha que eu levei pra aprender o que tinha de fazer aqui?
 
-Ela tornou a olhar as marcas. Alguém o temera a ponto de gravar avisos na pedra. E o próprio Slayer, tendo a chance de explicar por que era invencível, acabava de lhe perguntar quanto tempo levara para aprender.
+Ela tornou a olhar as marcas. Alguém o temera a ponto de gravar avisos na pedra. E o homem de quem tinham tanto medo queria que ela fizesse outra conta. Quantas vezes ele precisara voltar àquele vale para conhecer tão bem os caminhos?
 
 ### O que continuava além da região
 
@@ -202603,7 +202603,7 @@ Aquilo pareceu tirar um peso dos ombros dele.
 
 — Vou estar.
 
-Sirzechs se levantou e estendeu a mão. De pé ao lado dele, Rias viu Akeno perto das flores, à entrada do corredor. A amiga nem tentava disfarçar que estava de olho nela.
+Sirzechs se levantou e estendeu a mão. De pé ao lado dele, Rias viu Akeno perto das flores, à entrada do corredor. A amiga nem tentava disfarçar a preocupação.
 
 Sirzechs abaixou a voz.
 
@@ -202921,7 +202921,7 @@ Azazel torceu a boca.
 
 ### O tamanho da força
 
-Azazel esperou até ter certeza de que Asia terminara. Só então tornou a abrir o caderno.
+Azazel olhou para Asia. Ela tinha mais alguma pergunta? Diante da negativa, virou a página do caderno.
 
 **Azazel:**
 
@@ -203705,7 +203705,7 @@ Dante apareceu por trás dele, rodando as chaves do carro no dedo. Soap bateu no
 
 Rias ficou para ver no que ia dar.
 
-Havia pouco mais de uma hora, o barulho que recebera Slayer num vale significava que o ataque começara. Ali, o mesmo homem ameaçava um mercenário com a perspectiva de passar a noite na cozinha.
+Naquela mesma noite, Rias ouvira um vale inteiro receber Slayer com gritos de guerra. Ali, o mesmo homem ameaçava um mercenário com a perspectiva de passar a noite na cozinha.
 
 Rias ainda conseguia ver o vale se fechasse os olhos.
 
@@ -203845,7 +203845,7 @@ Rias olhou uma vez para o céu antes de se sentar à mesa da arquibancada. As lu
 
 ### O segundo pedido
 
-Assim que os carros recolheram aos boxes, Slayer se levantou para conferir o rádio de Price. Rias, que durante toda a bateria pensara no pedido que tinham feito na cozinha, foi com Sirzechs até ele. Akeno e Issei vieram atrás com os outros. Gasper escolheu um lugar junto à saída da arquibancada. Dali ouviria bem sem ficar cercado.
+Assim que os carros voltaram aos boxes, Slayer se levantou para conferir o rádio de Price. Rias, que durante toda a bateria pensara no pedido que tinham feito na cozinha, foi com Sirzechs até ele. Akeno e Issei vieram atrás com os outros. Gasper escolheu um lugar junto à saída da arquibancada. Dali ouviria bem sem ficar cercado.
 
 **Rias:**
 
@@ -205069,7 +205069,7 @@ A primeira coisa que Slayer quis saber quando recebeu os resultados foi como a c
 
 ### O que cada um leva
 
-Assim que recebeu a pulseira de comunicação, Rias foi conferir a saída que lhe indicaram. Se perdesse a voz no rádio, bastava erguer o pulso e mostrar a luz. Mesmo equipada, continuava sendo uma convidada. Nenhum posto militar a assumir.
+De volta à área de embarque em Kuoh, Rias recebeu a pulseira de comunicação e foi conferir a saída que lhe indicaram. Se perdesse a voz no rádio, bastava erguer o pulso e mostrar a luz. Mesmo equipada, continuava sendo uma convidada. Nenhum posto militar a assumir.
 
 Akeno testou o canal dela e fez Rias repetir a frequência em voz alta. Issei comentou que já tinha estudado para provas mais fáceis. Koneko lembrou que pelo menos naquela ele podia pedir ajuda.
 
@@ -205185,7 +205185,7 @@ Na metade da espera, Azazel tentou obter uma cópia particular do mapa. Shockwav
 
 Azazel guardou o caderno. Ainda teria a quem fazer perguntas, mesmo que voltasse para casa sem uma coordenada sequer.
 
-Aos quatro minutos, Price foi falar com os irmãos Gremory. Fez Sirzechs repetir a instrução que acabara de dar aos dois.
+Quando faltavam quatro minutos, Price foi falar com os irmãos Gremory. Fez Sirzechs repetir a instrução que acabara de dar aos dois.
 
 **Sirzechs:**
 
@@ -205251,7 +205251,9 @@ Issei, já à espera da gozação, demorou um instante a perceber que Slayer fal
 
 ### O último lugar antes da porta
 
-Na sala de preparação, Grayfia pedira acesso para uma última entrega a Sirzechs. O selo de comunicação pessoal não garantia que se falariam durante a viagem. Quando a Infinity voltasse, porém, ela teria como verificar se uma mensagem viera mesmo dele.
+Da conversa com Slayer, Rias levou consigo aquela dúvida sobre a hora de se separar dos amigos. Lembrou-se da despedida do irmão, ainda em Kuoh, antes de a contagem começar.
+
+Grayfia pedira acesso à sala de preparação para uma última entrega a Sirzechs. O selo de comunicação pessoal não garantia que se falariam durante a viagem. Quando a Infinity voltasse, porém, ela teria como verificar se uma mensagem viera mesmo dele.
 
 Sirzechs testou o selo e ficou olhando para Grayfia. Rias achou por bem sair do caminho.
 
@@ -205275,7 +205277,7 @@ Do lado de fora, Gasper acenou para Asia e Xenovia. Asia retribuiu com a mão li
 
 As duas concordaram.
 
-No posto médico, os visitantes ouviram as mesmas perguntas. Alguma tontura? Tinham bebido água? Alguém precisava de mais tempo?
+Também antes de embarcar, os visitantes tinham passado pelo posto médico. A cada um, as mesmas perguntas. Alguma tontura? Tinham bebido água? Alguém precisava de mais tempo?
 
 Azazel quase respondeu que estava ótimo antes de o médico acabar a primeira. Teve de repetir o próprio nome e o canal de retirada antes de receber a pulseira. Acertou os dois.
 
@@ -205287,7 +205289,7 @@ Azazel quase respondeu que estava ótimo antes de o médico acabar a primeira. T
 
 — É pra quando o senhor chegar em casa ainda poder dizer que foi só uma visita.
 
-Rias guardou a frase. Poucas horas antes, a primeira coisa que lhe viera à cabeça ao ouvir o alerta era que tinham exagerado. E se a mecânica tivesse deixado passar aquela caixa presa pela alça? Em que hora da viagem iam descobrir o erro?
+Já na nave, Rias ainda ouvia a voz do médico. Quando o alerta soara, poucas horas antes, a primeira coisa que lhe viera à cabeça era que tinham exagerado. E se a mecânica tivesse deixado passar aquela caixa presa pela alça? Em que hora da viagem iam descobrir o erro?
 
 ### A contagem no vidro
 
@@ -205939,7 +205941,7 @@ Rias tinha um último pedido antes de voltarem ao começo.
 
 **Rias:**
 
-— Se você me contar só como ficou tão forte, vai faltar uma coisa que eu quero muito saber. Conheci um monte de gente na Baluarte que sabe fazer guerra. Queria entender como essa mesma gente aprendeu a escutar um piloto dizer que desistiu, uma moradora reclamar da luz e uma criança exigir que devolvessem o semáforo de brinquedo dela.
+— Se você me contar só como ficou tão forte, vai faltar uma coisa que eu quero muito saber. Conheci um monte de gente na Baluarte que sabe fazer guerra. Queria entender como essa mesma gente aprendeu a escutar um piloto que desistiu, uma moradora que reclamou da luz... Vi uma soldada corrigir uma menina sem nem tirar o semáforo de brinquedo da mão dela. Onde foi que vocês aprenderam isso?
 
 Slayer pensou um pouco.
 
@@ -208677,7 +208679,7 @@ A criança escolheu começar pela de remédios. Podia marcar uma seta nela? Lira
 
 **Slayer:**
 
-— Porque muito tempo depois, quando a Baluarte começou a estudar o que dava pra mudar num Atlan, encontrei arquivo com batalha do começo ao fim e quase nada de quem tinha posto a máquina em pé. Parecia que bastava ir buscar a relíquia e ligar.
+— Porque muito tempo depois, quando fui estudar com os meus aliados o que dava pra mudar num Atlan, encontrei arquivos com batalhas do começo ao fim e quase nada sobre quem tinha posto a máquina em pé. Parecia que bastava ir buscar a relíquia e ligar.
 
 Foram as notas de Hadrik, os mapas de acesso de Mara e os registros das patrulhas de Tarek que lhes permitiram entender por que tinham reforçado uma junta, que limite era perigoso ultrapassar e quem insistira numa saída para o piloto.
 
