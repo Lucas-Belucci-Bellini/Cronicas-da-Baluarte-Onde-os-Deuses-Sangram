@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11471038,
-      "linhas": 216515,
-      "sha256": "3419202d4a0b00e3e146653e808d7b276edb3f4796bdb2deaf34a95f47b3b9ba",
+      "bytes": 11447083,
+      "linhas": 217761,
+      "sha256": "3c8f4257bf933c8af43ec2bd6b9cef3c1d426de9004b09520341e8fdb65af019",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2762328,
-          "linhas": 60803,
+          "bytes": 2738373,
+          "linhas": 62049,
           "linha_inicial": 148052,
-          "sha256": "9dc4beea8a3f076324590c68519099a5903151c1a79e1263089cdeff0d298d0c",
+          "sha256": "409f12a078676a1c49e51187d7a6ed1a4b1588870a04d14b49581d9cf5b79045",
           "extra": false,
           "capitulos": [
             {
@@ -8209,181 +8209,181 @@
             {
               "t": "Capítulo 61 — De volta ao bairro",
               "n": "61",
-              "p": 3657,
+              "p": 3681,
               "x": false
             },
             {
               "t": "Capítulo 62 — Vinte e sete quarteirões e uma planilha",
               "n": "62",
-              "p": 3484,
+              "p": 3602,
               "x": false
             },
             {
               "t": "Capítulo 63 — A assembleia dos vizinhos",
               "n": "63",
-              "p": 3389,
+              "p": 3442,
               "x": false
             },
             {
               "t": "Capítulo 64 — A rua da oficina",
               "n": "64",
-              "p": 3212,
+              "p": 3353,
               "x": false
             },
             {
               "t": "Capítulo 65 — Um portal com endereço",
               "n": "65",
-              "p": 3244,
+              "p": 3265,
               "x": false
             },
             {
               "t": "Capítulo 66 — A rotina da Baluarte",
               "n": "66",
-              "p": 3418,
+              "p": 3482,
               "x": false
             },
             {
               "t": "Capítulo 67 — A casa de Issei",
               "n": "67",
-              "p": 3195,
+              "p": 3282,
               "x": false
             },
             {
               "t": "Capítulo 68 — O barulho atrás do muro",
               "n": "68",
-              "p": 3290,
+              "p": 3316,
               "x": false
             },
             {
               "t": "Capítulo 69 — A cidade que estava escondida",
               "n": "69",
-              "p": 3282,
+              "p": 3422,
               "x": false
             },
             {
               "t": "Capítulo 70 — A frente da casa",
               "n": "70",
-              "p": 3532,
+              "p": 3744,
               "x": false
             },
             {
               "t": "Capítulo 71 — Duas horas sem barulho",
               "n": "71",
-              "p": 3731,
+              "p": 3683,
               "x": false
             },
             {
               "t": "Capítulo 72 — A rua começa a dançar",
               "n": "72",
-              "p": 3025,
+              "p": 2939,
               "x": false
             },
             {
               "t": "Capítulo 73 — A oficina ganha plateia",
               "n": "73",
-              "p": 3042,
+              "p": 2968,
               "x": false
             },
             {
               "t": "Capítulo 74 — O bairro acorda",
               "n": "74",
-              "p": 3053,
+              "p": 3016,
               "x": false
             },
             {
               "t": "Capítulo 75 — O palco e a oficina",
               "n": "75",
-              "p": 3004,
+              "p": 3014,
               "x": false
             },
             {
               "t": "Capítulo 76 — A noite dos portais",
               "n": "76",
-              "p": 3000,
+              "p": 2859,
               "x": false
             },
             {
               "t": "Capítulo 77 — O carro que não entrou",
               "n": "77",
-              "p": 3045,
+              "p": 2941,
               "x": false
             },
             {
               "t": "Capítulo 78 — A lista que não terminava",
               "n": "78",
-              "p": 3024,
+              "p": 3016,
               "x": false
             },
             {
               "t": "Capítulo 79 — O distrito acorda",
               "n": "79",
-              "p": 3346,
+              "p": 3207,
               "x": false
             },
             {
               "t": "Capítulo 80 — Três palcos, uma cidade",
               "n": "80",
-              "p": 3371,
+              "p": 3155,
               "x": false
             },
             {
               "t": "Capítulo 81 — A rua dos motores",
               "n": "81",
-              "p": 3014,
+              "p": 2864,
               "x": false
             },
             {
               "t": "Capítulo 82 — Dois portais, mil caminhos",
               "n": "82",
-              "p": 3008,
+              "p": 2890,
               "x": false
             },
             {
               "t": "Capítulo 83 — O pátio dos gigantes",
               "n": "83",
-              "p": 3294,
+              "p": 3234,
               "x": false
             },
             {
               "t": "Capítulo 84 — A arena das impossibilidades",
               "n": "84",
-              "p": 3008,
+              "p": 2892,
               "x": false
             },
             {
               "t": "Capítulo 85 — O caso do carro desaparecido",
               "n": "85",
-              "p": 3306,
+              "p": 3096,
               "x": false
             },
             {
               "t": "Capítulo 86 — Uma mesa para Kratos",
               "n": "86",
-              "p": 3000,
+              "p": 2984,
               "x": false
             },
             {
               "t": "Capítulo 87 — O céu cabe no mirante",
               "n": "87",
-              "p": 3354,
+              "p": 3044,
               "x": false
             },
             {
               "t": "Capítulo 88 — Antes da noite mais alta",
               "n": "88",
-              "p": 2521,
+              "p": 2400,
               "x": false
             },
             {
               "t": "Capítulo 89 — A noite antes da última volta",
               "n": "89",
-              "p": 2712,
+              "p": 2651,
               "x": false
             },
             {
               "t": "Capítulo 90 — Quer conhecer?",
               "n": "90",
-              "p": 3220,
+              "p": 3248,
               "x": false
             },
             {
@@ -8753,7 +8753,7 @@
           "titulo": "Entre Humanos e Monstros",
           "bytes": 272218,
           "linhas": 7661,
-          "linha_inicial": 208855,
+          "linha_inicial": 210101,
           "sha256": "bc28119d9973dbb03a9768cf1dd39b5b96466442737414496a1d1515e5e77a3a",
           "extra": false,
           "capitulos": [
@@ -10251,14 +10251,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-19T20:10:59.243Z",
+    "quando": "2026-12-19T20:36:58.383Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11471038,
-        "sha256": "3419202d4a0b00e3e146653e808d7b276edb3f4796bdb2deaf34a95f47b3b9ba",
+        "bytes": 11447083,
+        "sha256": "3c8f4257bf933c8af43ec2bd6b9cef3c1d426de9004b09520341e8fdb65af019",
         "partes": 27
       },
       {
