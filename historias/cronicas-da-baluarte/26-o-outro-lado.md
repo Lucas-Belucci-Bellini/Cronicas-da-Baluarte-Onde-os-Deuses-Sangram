@@ -34882,9 +34882,9 @@ Subiram em silêncio até o convés de Slayer. Ali, Deadpool pediu que ele desse
 
 ### O segundo treino
 
-Na manhã do terceiro dia, o Azazel não foi ao pátio.
+Às seis da manhã do terceiro dia, Issei deu pela falta de Azazel no pátio.
 
-Quem estava lá, às seis, sentado no muro rachado, era o Arthur. Com a Sylvie no ombro. E o Tannin deitado do lado de fora, com a cabeça por cima do muro.
+Em cima do muro rachado estava Arthur, com Sylvie no ombro. Do lado de fora, Tannin descansava estendido no chão. Por cima das pedras só aparecia a cabeça.
 
 **Issei:**
 
@@ -34892,7 +34892,7 @@ Quem estava lá, às seis, sentado no muro rachado, era o Arthur. Com a Sylvie n
 
 **Arthur:**
 
-— Dormindo. Ele ficou até as quatro discutindo com o Ajuka e o Shockwave. Ele me pediu para vir no lugar dele.
+— Dormindo. Ficou até as quatro discutindo com Ajuka e Shockwave. Pediu pra eu cobrir a manhã dele.
 
 **Issei:**
 
@@ -34902,11 +34902,11 @@ Quem estava lá, às seis, sentado no muro rachado, era o Arthur. Com a Sylvie n
 
 — Não. Mas eu sei usar uma coisa que mora dentro da gente e que a gente não escolheu.
 
-Ele desceu do muro. Sentou na pedra, de pernas cruzadas, na frente do Issei.
+Arthur saltou do muro e se sentou de pernas cruzadas no piso de pedra, de frente para Issei.
 
 **Arthur:**
 
-— No meu mundo, a magia vem de um núcleo. Aqui, no peito. Quando eu era criança, eu forçava o núcleo. Empurrava. Achava que, se empurrasse mais forte, ele ia dar mais. Ele dava. E depois me cobrava. Eu passei dias de cama por isso.
+— No meu mundo, a magia vem de um núcleo que a gente tem aqui no peito. Quando eu era pequeno, vivia forçando o meu. Achava que quanto mais eu apertasse, mais magia ia sair. E saía mesmo. A conta vinha depois. Cheguei a passar dias de cama.
 
 **Issei:**
 
@@ -34914,17 +34914,17 @@ Ele desceu do muro. Sentou na pedra, de pernas cruzadas, na frente do Issei.
 
 **Arthur:**
 
-— É igual. Você empurra dez vezes e ele te dá a armadura e cobra o corpo. O Vali não empurra. Ele chama. São coisas diferentes.
+— É. Você força dez vezes, ganha a armadura e paga com o corpo. Já o Vali só precisa chamar.
 
 **Issei:**
 
 — Como se chama sem empurrar?
 
-O Arthur olhou para a Sylvie. A Sylvie olhou para o Issei. E a voz dela entrou na cabeça dele. Clara. Antiga.
+Arthur olhou para Sylvie. Ela fixou os olhos em Issei e ele ouviu, dentro da cabeça, uma voz antiga, límpida.
 
-*Você fala com o seu dragão o dia inteiro. Você briga com ele. Você ri com ele. Mas, quando chama a armadura, você para de falar com ele e começa a dar ordem. Ele não gosta de ordem.*
+*Você passa o dia conversando com seu dragão. Briga com ele, ri com ele. Por que, na hora de chamar a armadura, você troca a conversa por uma ordem? Ele não gosta de receber ordens.*
 
-O Issei piscou.
+Issei piscou, atônito.
 
 **Issei:**
 
@@ -34946,17 +34946,17 @@ O Issei piscou.
 
 — Você nunca perguntou.
 
-O Issei fechou os olhos. Não contou. Não empurrou. Pensou no Ddraig. No jeito dele de falar. No "parceiro". No dia em que ele disse "ele gosta de você" no poço dos Jaegers.
+De olhos fechados, Issei deixou os números de lado. Tentou ouvir de memória a voz de Ddraig, a inflexão que ele dava a *parceiro*. Lembrou do dia em que, no poço dos Jaegers, o dragão lhe dissera “ele gosta de você”.
 
 **Issei (baixinho):**
 
 — Ddraig. Vem comigo.
 
-A joia acendeu.
+Um clarão na joia.
 
-Não veio a armadura inteira. Veio o braço. Só o braço esquerdo, vermelho, até o ombro. Sem contagem. Sem peso. E ficou.
+O vermelho revestiu o braço esquerdo até o ombro e parou ali. Issei não contara sequer até um. Esperou o peso cair sobre ele, mas o braço continuava leve. E a armadura continuava ali.
 
-O Issei abriu os olhos. Olhou para o braço. O Tannin levantou a cabeça do muro.
+Quando abriu os olhos para vê-la, Tannin ergueu a cabeça de cima do muro.
 
 **Tannin:**
 
@@ -34966,11 +34966,11 @@ O Issei abriu os olhos. Olhou para o braço. O Tannin levantou a cabeça do muro
 
 — É um começo.
 
-O braço sumiu um minuto depois. Mas o Issei não caiu de joelho.
+Um minuto depois, o vermelho se desfez. Issei continuava de pé.
 
 ### Aprender a chamar
 
-O Issei ficou olhando para a mão esquerda, esperando que a armadura voltasse. Quando ela não voltou, levantou o braço como se pudesse chamar o Ddraig pelo gesto.
+Issei esperou, os olhos na mão esquerda. Chegou a erguer o braço, na esperança de chamar Ddraig de volta só com o gesto.
 
 **Arthur:**
 
@@ -34982,7 +34982,7 @@ O Issei ficou olhando para a mão esquerda, esperando que a armadura voltasse. Q
 
 **Arthur:**
 
-— Funcionou uma vez. Vamos entender por quê antes de fazer vinte tentativas.
+— Funcionou uma vez. Antes de sair tentando mais vinte, vamos descobrir o que deu certo.
 
 **Tannin:**
 
@@ -34992,7 +34992,7 @@ O Issei ficou olhando para a mão esquerda, esperando que a armadura voltasse. Q
 
 — E precisa aprender a parar também.
 
-O Tannin roncou pelo nariz. Não gostou, mas não discutiu. O Slayer chegou ao pátio com uma garrafa de água e a sacola de café que Price tinha preparado. Não perguntou se Issei conseguia repetir. Perguntou se ele queria descansar.
+Tannin bufou, mas guardou para si a objeção. Slayer entrou no pátio com uma garrafa de água e a sacola de café que Price preparara. Sua primeira pergunta a Issei foi se queria descansar.
 
 **Issei:**
 
@@ -35002,7 +35002,7 @@ O Tannin roncou pelo nariz. Não gostou, mas não discutiu. O Slayer chegou ao p
 
 — E seu corpo?
 
-O Issei mexeu os dedos. Não sentia dor. Só um cansaço leve, como depois de correr.
+Issei testou os dedos um a um. Dor nenhuma. Só aquele cansaço leve de quem acabou de correr.
 
 **Issei:**
 
@@ -35012,7 +35012,7 @@ O Issei mexeu os dedos. Não sentia dor. Só um cansaço leve, como depois de co
 
 — Então toma água e depois decide.
 
-O Issei bebeu. A Sylvie saltou do ombro do Arthur e pousou no muro, de frente para ele.
+Enquanto ele bebia, Sylvie saltou do ombro de Arthur para o trecho do muro bem à sua frente.
 
 *A armadura não é uma porta que você arromba*, disse ela na cabeça dele. *É uma resposta que vocês dois dão juntos.*
 
@@ -35032,7 +35032,7 @@ O Issei bebeu. A Sylvie saltou do ombro do Arthur e pousou no muro, de frente pa
 
 — Agora sabe.
 
-O Slayer deixou a conversa seguir. Quando o Issei terminou a água, não pediu para ele tentar de novo. Esperou.
+Slayer os ouviu até o fim. Mesmo depois que Issei esvaziou a garrafa, deixou a iniciativa com ele.
 
 **Issei:**
 
@@ -35042,7 +35042,7 @@ O Slayer deixou a conversa seguir. Quando o Issei terminou a água, não pediu p
 
 — Você pode parar quando quiser.
 
-O Issei assentiu. Fechou os olhos, pensou no Ddraig e chamou. A joia brilhou; o braço vermelho apareceu até o cotovelo. Dessa vez, durou só alguns segundos. Depois sumiu.
+Issei assentiu e fechou os olhos. Pensou em Ddraig e chamou. Ao brilho da joia, o vermelho avançou até o cotovelo. Em poucos segundos já tinha desaparecido.
 
 **Issei:**
 
@@ -35064,9 +35064,9 @@ O Issei assentiu. Fechou os olhos, pensou no Ddraig e chamou. A joia brilhou; o 
 
 — Amanhã ele decide depois do café.
 
-O Tannin olhou para o Slayer, depois para o Issei. Por fim, assentiu. O treino não acabara porque o garoto tinha falhado. Acabara porque ele estava aprendendo a escolher como continuar.
+Tannin olhou de Slayer para Issei e acabou concordando com um aceno. Por hoje, chegava de tentar prolongar o tempo da armadura.
 
-O Arthur pediu mais uma coisa antes de encerrar: que o Issei chamasse o braço de novo e o dispensasse quando quisesse.
+Antes de encerrar, Arthur propôs inverter o exercício. Issei chamaria o braço e escolheria a hora de dispensá-lo.
 
 **Issei:**
 
@@ -35076,7 +35076,7 @@ O Arthur pediu mais uma coisa antes de encerrar: que o Issei chamasse o braço d
 
 — Então pergunta ao Ddraig.
 
-O Issei fechou os olhos. A joia brilhou, e o braço vermelho apareceu até o cotovelo. A primeira vontade foi segurá-lo ali por mais tempo. O Tannin observava do muro, pronto para marcar a duração.
+De olhos fechados, Issei sentiu a joia se acender. Outra vez o vermelho chegou ao cotovelo. A primeira vontade foi de mantê-lo ali só mais um pouco. No muro, Tannin já se preparava para marcar o tempo.
 
 **Ddraig:**
 
@@ -35090,13 +35090,13 @@ O Issei fechou os olhos. A joia brilhou, e o braço vermelho apareceu até o cot
 
 — Do jeito que me chamou para vir. Fala comigo.
 
-O Issei respirou. Em vez de tentar apertar a mão ou se livrar da armadura, disse em voz baixa:
+Issei respirou fundo. Resistiu ao impulso de fechar a mão para se livrar da armadura e murmurou.
 
 **Issei:**
 
 — Obrigado. Pode descansar.
 
-O brilho na joia enfraqueceu. O braço sumiu sem peso, sem golpe, sem derrubá-lo.
+A luz da joia diminuiu aos poucos. O vermelho se foi tão suavemente que Issei nem precisou firmar as pernas.
 
 **Tannin:**
 
@@ -35120,13 +35120,13 @@ O brilho na joia enfraqueceu. O braço sumiu sem peso, sem golpe, sem derrubá-l
 
 **Azazel:**
 
-— Estou ouvindo. O Shockwave também.
+— Agora estou ouvindo. E o Shockwave também.
 
 **Shockwave (pelo comunicador):**
 
 — A duração não é o único indicador. A resposta foi estável e terminou por decisão do usuário.
 
-O Slayer chegou à entrada do pátio com duas toalhas. Entregou uma ao Issei e outra ao Arthur.
+Da entrada do pátio, Slayer trouxe duas toalhas. Entregou uma a Issei e outra a Arthur.
 
 **Slayer:**
 
@@ -35140,11 +35140,11 @@ O Slayer chegou à entrada do pátio com duas toalhas. Entregou uma ao Issei e o
 
 — Você conseguiu escolher quando ele veio e quando foi embora.
 
-O Issei limpou o suor da testa. A Sylvie pulou do muro para o ombro do Arthur.
+Enquanto Issei enxugava a testa, Sylvie tornou a se acomodar no ombro de Arthur.
 
 *Vocês dois se ouviram*, disse ela.
 
-O Issei olhou para o Ddraig.
+Issei procurou o parceiro na joia.
 
 **Ddraig:**
 
@@ -35158,21 +35158,23 @@ O Issei olhou para o Ddraig.
 
 — Amanhã, depois do café e de uma noite de sono.
 
-O Issei reclamou que todo mundo da Baluarte usava comida como argumento. O Arthur respondeu que comida era um argumento excelente. Até o Tannin concordou, embora tenha dito que a refeição dele precisava ser maior.
+Issei reclamou que todo mundo na Baluarte usava comida como argumento. Dos melhores, na opinião de Arthur. Até Tannin concordou, com a ressalva de que, no caso dele, o argumento precisava ser bem maior.
 
 ### A terceira noite
 
-Na terceira noite, o salão já esperava a Baluarte.
+Na terceira noite, havia lugares guardados para a Baluarte.
 
-Não com medo. Com mesa guardada. O chef tinha separado uma torta de fruta roxa para a Koneko e a Shea. O barman tinha preparado o lugar do Dante no balcão. O nobre de monóculo estava sentado na mesa do truco antes das oito, embaralhando sozinho, esperando o Soap.
+O chef reservara uma torta de fruta roxa para Koneko e Shea. Dante tinha lugar cativo no balcão do bar. E ainda nem eram oito quando o nobre de monóculo se instalou à mesa do truco, embaralhando sozinho à espera de Soap.
 
-E, na área dos deuses, alguma coisa tinha mudado também.
+Na galeria também se notava a mudança.
 
-Eles desciam mais. Na primeira noite, tinham ficado lá em cima. Na segunda, desciam para pegar comida e subiam. Na terceira, ficavam.
+A primeira noite, os deuses tinham passado lá em cima. Na segunda, desciam para se servir e voltavam com os pratos. Agora, desciam e ficavam.
 
-O irmão de cabeça de falcão passou meia hora perto da mesa da MIKE, ouvindo o Raleigh e a Mako explicarem como funcionava dividir a cabeça entre duas pessoas, e no fim perguntou se dava para fazer com um falcão. A mulher de olhos dourados sentou com a Saber e a Xenovia e falou de espadas antigas, de reis antigos, de uma ilha no meio de um lago que a Saber conhecia. A Rossweisse, de folga do Odin por uma hora, sentou com a Mayumi e a Akeno e descobriu que gostava de chá do mercado da esquina, que o Price tinha trazido escondido numa lata.
+O irmão de cabeça de falcão ouviu meia hora de explicações de Raleigh e Mako junto à mesa da MIKE sobre como duas pessoas podiam dividir a mesma cabeça. Ao fim, quis saber se dava para fazer aquilo com um falcão.
 
-O deus de cabeça de falcão voltou à mesa da MIKE antes de a noite acabar. Trazia uma pena comprida na mão e queria saber se Raleigh e Mako tinham alguma lembrança compartilhada do que viviam dentro do mesmo corpo.
+Com Saber e Xenovia, a mulher de olhos dourados falou de espadas e reis de outros tempos e de uma ilha no meio de um lago que Saber conhecia bem. De folga de Odin por uma hora, Rossweisse descobriu, na companhia de Mayumi e Akeno, o gosto do chá do mercado da esquina que Price trouxera escondido numa lata. Gostou.
+
+Antes que a noite acabasse, o deus de cabeça de falcão reapareceu na mesa da MIKE com uma pena comprida na mão. Uma dúvida sobre as lembranças que Raleigh e Mako guardavam da vida no mesmo corpo o trouxera de volta.
 
 **Deus de cabeça de falcão:**
 
@@ -35198,7 +35200,7 @@ O deus de cabeça de falcão voltou à mesa da MIKE antes de a noite acabar. Tra
 
 — Ele quer dizer que eu explico por que ele está errado.
 
-O Deus de chacal riu. O outro inclinou a cabeça, interessado.
+O deus de cabeça de chacal riu. O irmão inclinou a cabeça para ouvir melhor.
 
 **Deus de cabeça de falcão:**
 
@@ -35208,7 +35210,7 @@ O Deus de chacal riu. O outro inclinou a cabeça, interessado.
 
 — E vocês dois?
 
-O deus de chacal olhou para o irmão. O de falcão respondeu primeiro.
+Os dois trocaram um olhar. O de cabeça de falcão tomou a dianteira.
 
 **Deus de cabeça de falcão:**
 
@@ -35222,7 +35224,7 @@ O deus de chacal olhou para o irmão. O de falcão respondeu primeiro.
 
 — Então não é tão diferente.
 
-Do outro lado, a mulher de olhos dourados perguntou à Saber por que ela ainda carregava a espada se o rei de uma lenda já não precisava governar.
+Mais adiante, a mulher de olhos dourados quis saber de Saber por que um rei que já não precisava governar ainda carregava a espada de sua lenda.
 
 **Saber:**
 
@@ -35232,21 +35234,21 @@ Do outro lado, a mulher de olhos dourados perguntou à Saber por que ela ainda c
 
 — E quem protege você?
 
-A Saber olhou para a Xenovia, para a Rias e depois para a mesa da Baluarte.
+Os olhos de Saber passaram por Xenovia e Rias antes de pousar na mesa da Baluarte.
 
 **Saber:**
 
 — As pessoas que caminham ao meu lado.
 
-A Xenovia assentiu, satisfeita. A mulher dos olhos dourados não comentou. Mas, quando se levantou, deixou uma taça na mesa da equipe e fez uma reverência curta.
+Xenovia assentiu, satisfeita. A mulher guardou a resposta em silêncio. Ao se levantar, deixou uma taça na mesa da equipe e fez uma breve reverência.
 
-Naquela noite, os deuses já não eram só figuras na área elevada. Alguns conversavam com a Baluarte como vizinhos de mesa. Outros ainda guardavam distância. O salão inteiro parecia ter encontrado um ritmo que não exigia que todos concordassem para que pudessem ficar juntos.
+Alguns deuses ainda preferiam a distância da galeria. Outros, a essa altura, já eram vizinhos de mesa com quem se podia até discordar à vontade.
 
-E a Serafall subiu a escada. De vestido cor-de-rosa. De varinha de brinquedo. Direto para a área dos deuses. Para tirar foto com todos eles, um por um, porque tinha prometido para alguém que ia.
+Serafall, de vestido cor-de-rosa e varinha de brinquedo em punho, resolveu ir atrás dos que ficaram lá em cima. Prometera a alguém tirar uma foto com cada um dos deuses.
 
-Ninguém conseguiu impedir.
+Ninguém conseguiu detê-la.
 
-Ela passou pelo pé da escadaria, onde o Slayer estava, e parou.
+Ela mesma parou ao pé da escada quando viu Slayer.
 
 **Serafall:**
 
@@ -35260,17 +35262,17 @@ Ela passou pelo pé da escadaria, onde o Slayer estava, e parou.
 
 — Tira agora!
 
-O Slayer olhou para ela. Para a varinha. Para o celular estendido.
+O visor passou da varinha para o celular que Serafall lhe estendia.
 
 **Slayer:**
 
 — Uma.
 
-A Serafall gritou. Encostou do lado da armadura, levantou o celular, fez o V com os dedos. O Slayer não fez nada. Ficou parado. Mas ficou.
+Com um gritinho, Serafall se aconchegou à armadura, ergueu o celular e fez um V com os dedos. Slayer concedeu à foto exatamente o que prometera. Ficou.
 
-A foto ficou boa. A Serafall mostrou para todo mundo no salão a noite inteira.
+Saiu tão boa que Serafall passou a noite exibindo a foto pelo salão.
 
-Deadpool pediu licença para entrar na próxima. Serafall quis uma foto com os dois, mas o Slayer apontou para a escadaria.
+Deadpool pediu licença para sair na próxima. Serafall já queria os dois juntos, mas Slayer indicou a escada.
 
 **Slayer:**
 
@@ -35286,7 +35288,7 @@ Deadpool pediu licença para entrar na próxima. Serafall quis uma foto com os d
 
 ### O Ajuka, o Shockwave e o Zeoticus
 
-Numa varanda lateral, longe da música, o Ajuka e o Shockwave continuavam a conversa da madrugada. O Shockwave não cabia no salão, então estava do lado de fora da varanda, de pé no jardim, com o olho amarelo na altura da balaustrada. O Ajuka estava sentado nela, de pernas para fora, com um caderno no colo, desenhando.
+Numa varanda lateral, a salvo da música, Ajuka e Shockwave retomaram a conversa da madrugada. Grande demais para o salão, Shockwave ficara de pé no jardim. Seu olho amarelo dava bem na altura da balaustrada, onde Ajuka se sentara de pernas para fora, desenhando num caderno aberto no colo.
 
 **Ajuka:**
 
@@ -35312,7 +35314,7 @@ Numa varanda lateral, longe da música, o Ajuka e o Shockwave continuavam a conv
 
 — Eu gostaria.
 
-Do lado deles, numa mesa pequena, o Lorde Gremory tomava chá com o Price. O chá do pote de barro, o da família, que o Price tinha provado no primeiro dia e dito que era bom. Agora o Zeoticus tinha mandado trazer chá do mercado da esquina também, numa lata, e os dois estavam provando um, depois o outro, depois o primeiro de novo.
+Na mesinha ao lado, Lorde Gremory e Price conduziam uma prova de chás. Havia o do pote de barro da família, que o capitão aprovara no primeiro dia. Zeoticus mandara trazer também o do mercado da esquina, na lata. Provavam um, passavam ao outro e, na dúvida, voltavam ao primeiro.
 
 **Zeoticus:**
 
@@ -35330,7 +35332,7 @@ Do lado deles, numa mesa pequena, o Lorde Gremory tomava chá com o Price. O ch�
 
 — Depende de quem está na frente.
 
-O Zeoticus riu. O Price tomou o chá dele. Os dois ficaram olhando o salão, de cima da varanda. A Rias passava lá embaixo, de mesa em mesa.
+Zeoticus riu. Price tomou um gole e acompanhou o olhar do anfitrião até o salão, onde Rias circulava entre as mesas.
 
 **Zeoticus:**
 
@@ -35342,15 +35344,15 @@ O Zeoticus riu. O Price tomou o chá dele. Os dois ficaram olhando o salão, de 
 
 **Zeoticus:**
 
-— Ela anda pelo salão como se fosse dela. Antes ela andava como se tivesse que pedir desculpa por estar aqui.
+— Olhe só. Anda pelo salão como se fosse dela. Antes parecia que tinha de pedir desculpas por estar aqui.
 
-O Price olhou para baixo. Para a Rias, parando na mesa do truco, rindo de alguma coisa que o Soap disse.
+Price a viu parar na mesa do truco, rindo de alguma coisa que Soap dissera.
 
 **Price:**
 
 — Ela subiu uma rampa de avião sozinha. Depois disso, salão nenhum assusta.
 
-A Rias ouviu o fim da conversa e se aproximou com uma xícara nas mãos. O Price ofereceu a cadeira vazia. Ela sentou ao lado do pai.
+A caminho da varanda com uma xícara nas mãos, Rias ainda ouviu o fim da conversa. Aceitou a cadeira que Price lhe ofereceu ao lado do pai.
 
 **Rias:**
 
@@ -35372,7 +35374,7 @@ A Rias ouviu o fim da conversa e se aproximou com uma xícara nas mãos. O Price
 
 — Não. Mas ela achava.
 
-Rias olhou para o salão. O Soap ensinava as regras do truco para o chefe dos criados; a Tessia estava conversando com uma família de nobres; a Serafall mostrava uma foto dela com o Slayer para quem passasse.
+Dali, Rias via Soap ensinando truco ao chefe dos criados, Tessia conversando com uma família de nobres e Serafall mostrando a foto com Slayer a quem passasse.
 
 **Rias:**
 
@@ -35382,21 +35384,21 @@ Rias olhou para o salão. O Soap ensinava as regras do truco para o chefe dos cr
 
 — Você não precisa mais.
 
-Ela descansou a mão no braço do pai. Não foi um gesto para os outros verem. O Price levantou para deixar os dois conversarem, mas a Rias chamou-o de volta.
+Rias pousou discretamente a mão no braço do pai. Price se levantou para lhes dar privacidade, mas ela o chamou de volta.
 
 **Rias:**
 
 — Fica. Você também está na conversa.
 
-O Price parou. O Lorde Gremory empurrou a lata de chá para o centro da mesa.
+O capitão parou, e Lorde Gremory empurrou a lata para o meio da mesa.
 
 **Zeoticus:**
 
 — Então ficamos os três.
 
-O Price pegou a lata. A Rias serviu uma xícara para o pai. Por alguns minutos, falaram de coisas pequenas: a festa dos jovens, o uniforme, o gosto do chá, as pessoas que tinham conhecido. A área dos deuses continuava acima do salão, mas ninguém naquela varanda estava tentando impressionar alguém.
+Price pegou a lata. Rias serviu o pai. Passaram da festa dos jovens ao uniforme, do gosto do chá às pessoas que tinham conhecido. Até ali, tão perto da galeria dos deuses, podiam se dar ao luxo de conversar sem a preocupação de impressionar ninguém.
 
-Um dos irmãos de cabeça de animal apareceu com uma taça vazia. O Price ofereceu o bule. O deus aceitou, provou e perguntou se o chá vinha de outro mundo.
+Apareceu o irmão de cabeça de chacal, de taça vazia. Aceitou o bule que Price oferecia, provou o chá e quis saber se vinha de outro mundo.
 
 **Price:**
 
@@ -35410,7 +35412,7 @@ Um dos irmãos de cabeça de animal apareceu com uma taça vazia. O Price oferec
 
 — Uma que não existe aqui.
 
-O deus olhou para a lata, depois para o Price. A Rias esperou uma pergunta sobre tecnologia ou portais. Em vez disso, ele perguntou se o chá era sempre tão simples.
+Vendo o deus examinar a lata e depois o capitão, Rias esperou uma pergunta sobre portais ou tecnologia. O que ele quis saber foi se o chá era sempre tão simples.
 
 **Price:**
 
@@ -35424,13 +35426,13 @@ O deus olhou para a lata, depois para o Price. A Rias esperou uma pergunta sobre
 
 — A gente convive com o estranho todo dia. Uma hora ele vira parte da mesa.
 
-O deus sentou no banco de pedra. A mulher dos olhos dourados veio logo depois, acompanhada pela Saber e pela Xenovia. Não pediu licença formal; perguntou se havia espaço.
+O deus se acomodou no banco de pedra. Logo veio a mulher de olhos dourados com Saber e Xenovia. Dispensou as formalidades e perguntou se ainda cabia mais gente.
 
 **Rias:**
 
 — Tem.
 
-A mulher sentou. A conversa voltou às espadas, mas depois passou para histórias de viagem, para os lugares que cada um chamava de casa e para as pessoas que tinham deixado para trás.
+A nova vizinha de mesa voltou ao assunto das espadas. Dali passaram às viagens, aos lugares que cada um chamava de casa e às pessoas que haviam deixado para trás.
 
 **Mulher de olhos dourados:**
 
@@ -35448,7 +35450,7 @@ A mulher sentou. A conversa voltou às espadas, mas depois passou para história
 
 — Não precisa responder rápido.
 
-O Slayer observava a varanda do pé da escadaria. Viu a Rias cercada por gente que, até poucos dias antes, ela chamaria apenas de deuses e nobres. Viu o Price dividir a lata de chá com desconhecidos. Viu a Serafall atravessar o salão com uma foto em cada mão.
+Do pé da escada, Slayer observou Price repartir a lata de chá entre desconhecidos. Em volta de Rias estavam pessoas que, poucos dias antes, ela só saberia chamar de deuses e nobres. Lá embaixo, Serafall atravessou o salão com uma foto em cada mão.
 
 **Slayer (pelo comunicador):**
 
@@ -35466,19 +35468,19 @@ O Slayer observava a varanda do pé da escadaria. Viu a Rias cercada por gente q
 
 — Manda duas. O Zeoticus está começando a gostar.
 
-O Sirzechs riu. A Baluarte não tinha resolvido a paz entre facções naquela noite. Mas a varanda, que era reservada aos deuses, agora tinha uma mesa extra, três xícaras diferentes e gente de mundos distintos conversando sem saber que horas eram.
+Sirzechs riu. A paz entre as facções ainda estava por resolver. Enquanto isso, na varanda reservada aos deuses, já havia uma mesa a mais, três xícaras diferentes e gente de vários mundos que perdera a hora conversando.
 
 ### O canto do Loki
 
-Price assumiu a escadaria por vinte minutos, e Slayer cumpriu a promessa da véspera: sentou na mesa do truco com o nobre de monóculo. Perdeu uma rodada, ganhou outra e ouviu Soap discutir as regras nas duas. Deadpool marcou o placar num guardanapo que ninguém conseguiu ler. Depois Slayer agradeceu a partida e voltou ao posto.
+Nos vinte minutos em que Price o rendeu, Slayer pagou a promessa da véspera ao nobre de monóculo. Perdeu uma rodada de truco e ganhou a seguinte. Soap contestou as regras nas duas. Deadpool anotou o placar num guardanapo que ninguém foi capaz de decifrar. Slayer agradeceu a partida e reassumiu o posto.
 
-E o Loki ficou na coluna dele. Como nas outras.
+Na coluna de sempre, Loki recebia visitas.
 
-Só que, na terceira noite, o Loki não estava sozinho. De vez em quando, alguém subia a escada e falava com ele baixinho. Um deus menor, que a Rias não conhecia. Um homem de capa cinza. Uma vez, um criado do palácio, que desceu pálido.
+De tempos em tempos, alguém subia para lhe falar ao pé do ouvido. Um deus menor que Rias não conhecia. Um homem de capa cinza. Até um criado do palácio, que desceu pálido.
 
-O Slayer viu todos.
+Nenhum deles escapou a Slayer.
 
-Às onze, a Rossweisse, voltando do chá com a Akeno, parou do lado dele. Não olhou para ele. Olhou para a coluna.
+Às onze, de volta do chá com Akeno, Rossweisse parou ao lado dele sem desviar os olhos da coluna.
 
 **Rossweisse:**
 
@@ -35500,7 +35502,7 @@ O Slayer viu todos.
 
 — O Odin riu. Ele sempre ri.
 
-O Slayer ficou quieto.
+Slayer esperou que ela prosseguisse.
 
 **Rossweisse:**
 
@@ -35510,7 +35512,7 @@ O Slayer ficou quieto.
 
 — Eu estou aqui.
 
-A valquíria olhou para ele, finalmente. Para a armadura. Para o visor.
+Só então a valquíria se voltou para ele, erguendo os olhos pela armadura até o visor.
 
 **Rossweisse:**
 
@@ -35528,9 +35530,9 @@ A valquíria olhou para ele, finalmente. Para a armadura. Para o visor.
 
 — Eu termino.
 
-A Rossweisse não respondeu. Subiu a escada devagar. E, do lado do Odin, na área de cima, ficou o resto da noite de mão perto da espada.
+Sem uma palavra, Rossweisse subiu devagar a escada. Pelo resto da noite, ao lado de Odin, manteve a mão perto da espada.
 
-O Loki desceu quando a música mudou. Não pegou comida. Não trouxe taça. Parou a dois degraus do Slayer, como se tivesse vindo conferir se ele cumpria o que dizia.
+Na mudança de música, Loki desceu de mãos vazias. Parou dois degraus acima de Slayer. Parecia disposto a conferir quanto valia o que acabara de ouvir.
 
 **Loki:**
 
@@ -35548,7 +35550,7 @@ O Loki desceu quando a música mudou. Não pegou comida. Não trouxe taça. Paro
 
 — Uma pergunta vaga.
 
-O Loki sorriu. Olhou para o salão, para a mesa da MIKE, onde os dois irmãos de cabeça animal conversavam com Raleigh e Mako. Depois para o corredor lateral, onde a Rossweisse tinha acabado de subir.
+Sorrindo, Loki passeou os olhos pela mesa da MIKE, onde os dois irmãos conversavam com Raleigh e Mako, e pelo acesso lateral que Rossweisse acabara de usar para voltar à galeria.
 
 **Loki:**
 
@@ -35574,7 +35576,7 @@ O Loki sorriu. Olhou para o salão, para a mesa da MIKE, onde os dois irmãos de
 
 — Pergunto o que ela quer.
 
-O Loki inclinou a cabeça, quase satisfeito.
+Loki inclinou a cabeça com ar quase satisfeito.
 
 **Loki:**
 
@@ -35588,15 +35590,15 @@ O Loki inclinou a cabeça, quase satisfeito.
 
 — E se eu fizer algo que você não espere?
 
-O Slayer não mudou de postura. A mão dele continuou solta ao lado do corpo.
+Ao lado da armadura, a mão de Slayer continuou aberta, os dedos soltos.
 
 **Slayer:**
 
 — Aí eu respondo ao que você fizer.
 
-O sorriso do Loki ficou imóvel por um instante. Depois ele subiu a escada de volta. Não houve ameaça, nem ordem, nem movimento brusco. Só um teste e uma resposta que não lhe dava nada para usar.
+Por um instante, o sorriso de Loki congelou. Voltou à galeria sem ameaças nem gestos bruscos. Tinha posto Slayer à prova e saía dali de mãos tão vazias quanto chegara.
 
-O Price apareceu ao lado do Slayer com a bandeja de chá. Não perguntou o que tinham conversado.
+Price se aproximou com a bandeja de chá. Poupara a Slayer a pergunta na véspera e voltou a poupá-lo agora.
 
 **Price:**
 
@@ -35614,7 +35616,7 @@ O Price apareceu ao lado do Slayer com a bandeja de chá. Não perguntou o que t
 
 — Combinado.
 
-O Price deixou a caneca na balaustrada. O Slayer não bebeu. Mesmo assim, o chá ficou ali, perto o bastante para que ele pudesse pegar quando quisesse.
+Price deixou a caneca na balaustrada. Slayer ainda não bebeu. Bastava estender a mão quando quisesse.
 
 <!-- fim do capítulo 53 -->
 
@@ -35622,7 +35624,7 @@ O Price deixou a caneca na balaustrada. O Slayer não bebeu. Mesmo assim, o chá
 
 ### Antes de entrar no salão
 
-Na quarta noite, o Price reuniu as equipes perto da rampa. Não havia uma pauta de segurança nova; só queria saber quem precisava voltar cedo, quem ficaria no palácio e se alguém estava evitando uma mesa específica.
+Antes de descer para a quarta noite, Price reuniu as equipes junto à rampa. As instruções de segurança continuavam as mesmas. Queria saber quem precisava voltar cedo, quem ficaria no palácio e se havia alguma mesa em particular que alguém preferia evitar.
 
 **Price:**
 
@@ -35640,7 +35642,7 @@ Na quarta noite, o Price reuniu as equipes perto da rampa. Não havia uma pauta 
 
 — Ele embaralhou sozinho ontem. Não acho que queira esperar.
 
-O Slayer olhou a lista de turnos. O Ghost continuaria acompanhando o Diodora, mas sem se aproximar. A equipe médica ficaria de prontidão. O resto podia aproveitar a festa.
+Slayer conferiu a escala. Ghost continuaria de olho em Diodora, à distância. A equipe médica ficaria de prontidão. Para os demais, noite livre.
 
 **Slayer:**
 
@@ -35662,7 +35664,7 @@ O Slayer olhou a lista de turnos. O Ghost continuaria acompanhando o Diodora, ma
 
 — Então essa é a resposta.
 
-O Price entregou a Rias um cartão com o canal de retorno. Não era uma ordem para voltar; era uma saída pronta caso o salão ficasse pesado.
+Price entregou a Rias um cartão com o canal de retorno. Se o salão começasse a pesar, ela teria como sair a qualquer momento.
 
 **Rias:**
 
@@ -35696,31 +35698,31 @@ O Price entregou a Rias um cartão com o canal de retorno. Não era uma ordem pa
 
 — Você pode tentar.
 
-O grupo riu e atravessou a rampa em pequenos grupos. Ninguém marchou junto. O palácio já não os recebia como uma surpresa; havia lugares reservados, nomes que os criados reconheciam e pessoas esperando a próxima conversa.
+Ainda rindo, desceram a rampa aos poucos, sem formar fileiras. No palácio, os criados já sabiam chamar muitos deles pelo nome. Havia lugares reservados e conversas à espera de continuação.
 
 ### A mesa do Sairaorg
 
-O Sairaorg Bael não ia a festa para dançar.
+No Submundo, ninguém esperava ver Sairaorg Bael dançar.
 
-Isso todo mundo no Submundo sabia. Ele ia, cumprimentava os velhos, ficava uma hora de pé num canto, de braços cruzados, e ia embora treinar. Na primeira e na segunda noite, tinha feito exatamente isso.
+Todos conheciam a rotina. Cumprimentava os velhos, passava uma hora de braços cruzados num canto e ia embora treinar. Fizera isso nas duas primeiras noites.
 
-Na terceira, ele não foi embora.
+Na terceira, para surpresa de todos, ficara.
 
-Ele atravessou o salão até a mesa da ALFA. Onde estavam o Chief, de capacete dourado espelhado, o Titus, com o visor do capacete erguido, o Jin-Woo, a Saber e o Shirou. E ficou de pé na frente deles.
+Agora, na quarta, cruzou o salão e se plantou diante da mesa da ALFA. Ali estavam Chief, de visor dourado e espelhado, Titus, com o visor do capacete erguido, Jin-Woo, Saber e Shirou.
 
 **Sairaorg:**
 
 — Eu quero saber quem de vocês é o mais forte.
 
-A mesa ficou quieta.
+Ninguém arriscou uma resposta de imediato.
 
-O Chief olhou para o Titus. O Titus olhou para o Jin-Woo. O Jin-Woo olhou para a Saber. A Saber olhou para o Shirou. O Shirou olhou para o pé da escadaria.
+Chief olhou para Titus, que olhou para Jin-Woo. De Jin-Woo, a vez passou a Saber e dela a Shirou. Shirou olhou para o pé da escada.
 
 **Shirou:**
 
 — Ele.
 
-O Sairaorg olhou para a armadura verde-escura.
+Sairaorg seguiu a indicação até a armadura verde-escura.
 
 **Sairaorg:**
 
@@ -35734,13 +35736,15 @@ O Sairaorg olhou para a armadura verde-escura.
 
 — Hoje.
 
-O Titus pensou. Depois sorriu. Pela primeira vez desde o hangar.
+Titus considerou a pergunta. Então, pela primeira vez desde o hangar, sorriu.
 
 **Titus:**
 
-— Senta. Vamos conversar. Sobre treino. Não sobre briga.
+— Senta. Podemos falar de treino. Briga fica fora da conversa.
 
-O Sairaorg sentou. E ficou a noite inteira. Às onze, o Chief estava explicando a ele como funcionava uma armadura de Spartan. À meia-noite, o Jin-Woo estava mostrando a sombra dele, e o Igris tinha saído do chão e feito uma reverência para o herdeiro dos Bael, que fez uma reverência de volta, muito sério. À uma, o Sairaorg tinha marcado treino com o Titus para o dia seguinte, de manhã, no pátio dos fundos.
+Sairaorg aceitou o assento e ficou a noite inteira. Às onze, aprendia com Chief como funcionava uma armadura de Spartan. À meia-noite, Jin-Woo lhe mostrou a própria sombra. Igris emergiu do chão e fez uma reverência ao herdeiro dos Bael, que a retribuiu com toda a solenidade.
+
+À uma, Titus e Sairaorg já tinham marcado treino para a manhã seguinte no pátio dos fundos.
 
 **Sairaorg:**
 
@@ -35750,7 +35754,7 @@ O Sairaorg sentou. E ficou a noite inteira. Às onze, o Chief estava explicando 
 
 — É grande o suficiente para dois.
 
-O Sairaorg apoiou os antebraços na mesa. Não parecia querer discutir a resposta; parecia querer entender o que havia por trás dela.
+Com os antebraços apoiados na mesa, Sairaorg tentou entender uma coisa que o intrigava desde que se sentara.
 
 **Sairaorg:**
 
@@ -35776,7 +35780,7 @@ O Sairaorg apoiou os antebraços na mesa. Não parecia querer discutir a respost
 
 — Eu prefiro saber quem volta inteiro.
 
-O Sairaorg ficou em silêncio. Olhou para o Chief, que tinha tirado o capacete e escutava a conversa sem interromper.
+Sairaorg buscou os olhos de Chief. Ele tirara o capacete e ouvia os dois em silêncio.
 
 **Sairaorg:**
 
@@ -35798,13 +35802,13 @@ O Sairaorg ficou em silêncio. Olhou para o Chief, que tinha tirado o capacete e
 
 — Como?
 
-O Titus pensou antes de responder.
+Titus escolheu as palavras.
 
 **Titus:**
 
-— Quando você só quer provar alguma coisa, para quando as pessoas param de olhar. Quando quer melhorar, continua depois que elas foram embora.
+— Se a ideia é provar alguma coisa, você para assim que a plateia vai embora. Se é melhorar, continua treinando quando não tem mais ninguém pra ver.
 
-O Sairaorg olhou para o salão. Algumas pessoas ainda observavam a mesa deles, mas a maioria voltara à festa. A pergunta dele não tinha virado um espetáculo.
+Ainda havia uns poucos curiosos de olho neles. O resto do salão voltara à festa. A pergunta que fizera ao chegar sequer rendera um espetáculo.
 
 **Sairaorg:**
 
@@ -35826,27 +35830,27 @@ O Sairaorg olhou para o salão. Algumas pessoas ainda observavam a mesa deles, m
 
 — Vou contar as pausas.
 
-O Sairaorg sorriu. Não era a resposta que esperava, mas pareceu gostar dela.
+A surpresa deu lugar a um sorriso. A julgar pela cara de Sairaorg, até aquela companhia lhe agradava.
 
 ### As outras mesas
 
-O Sairaorg não foi o único.
+Havia outros herdeiros interessados nas equipes.
 
-A herdeira dos Agares, a da discussão na reunião dos jovens, de óculos, séria, foi até a mesa da JULIETT, porque tinha ouvido que lá tinha alguém que calculava as coisas como ela. Achou o Tatsuya. Os dois não sorriram. Sentaram um de frente para o outro. Começaram a falar de estratégia. À meia-noite, tinham enchido três guardanapos de setas. A Miyuki, do lado, tomava chá e olhava os dois com uma cara de quem achava aquilo muito divertido.
+A seriedade por trás dos óculos da herdeira dos Agares era a mesma da discussão na reunião dos jovens. Disseram a ela que na JULIETT havia alguém que calculava tudo como ela. Encontrou Tatsuya. Sem trocar um sorriso sequer, sentaram frente a frente para discutir estratégia. À meia-noite, três guardanapos estavam cobertos de setas. Ao lado, Miyuki se divertia a cada gole de chá.
 
-O rapaz de cabelo verde e tatuagens, o da briga, chegou perto da mesa da DELTA com cara de quem ia provocar. A Rory olhou para ele. Só olhou. Ele foi para outra mesa.
+O rapaz tatuado de cabelo verde, aquele da briga, veio até a DELTA com a provocação escrita na cara. Rory levantou os olhos. Foi o bastante para ele escolher outra mesa.
 
-A Sona sentou com a Asagi e a Kiriha, as três de óculos, e passaram a noite discutindo o caderno do rádio, linha por linha, com o Shockwave confirmando pelo comunicador do pulso da Asagi. A Sona saiu de lá com dezoito páginas novas e a cara mais contente que alguém já tinha visto nela.
+Na mesa de Sona, três pares de óculos se curvavam sobre o caderno do rádio. Ela, Asagi e Kiriha discutiram cada linha, com a confirmação de Shockwave pelo comunicador no pulso de Asagi. A noite rendeu dezoito páginas novas e o ar mais contente que alguém já vira em Sona.
 
-O Saji, o peão da Sona, achou o Kota e o Leo, e descobriu que os três gostavam das mesmas coisas, que eram comer e ficar perto de gente que eles gostavam, e passaram a noite fazendo as duas coisas.
+Saji, o peão dela, descobriu em Kota e Leo dois companheiros de gostos muito parecidos. Os três passaram a noite fazendo o que mais amavam, comendo e ficando perto de gente querida.
 
-E o Diodora Astaroth não chegou perto de ninguém.
+Diodora Astaroth manteve distância de todos.
 
-Ficou numa varanda, sozinho, olhando para a mesa onde a Asia estava sentada com a Kanon e a Sakuya. O Ghost estava encostado numa coluna a cinco metros dele. A noite inteira. Sem olhar para ele. Sem precisar.
+Sozinho numa varanda, observava a mesa onde Asia se sentara com Kanon e Sakuya. A cinco metros dele, encostado a uma coluna, Ghost sequer precisava olhar de frente para saber onde ele estava.
 
 ### Uma presença fora da mesa
 
-O Ghost deixou a coluna por alguns minutos e encontrou o Price no corredor lateral. Não tirou os olhos da varanda onde Diodora estava.
+Por alguns minutos, Ghost deixou a coluna para se encontrar com Price no corredor lateral. Dali ainda tinha a varanda à vista.
 
 **Ghost:**
 
@@ -35864,7 +35868,7 @@ O Ghost deixou a coluna por alguns minutos e encontrou o Price no corredor later
 
 — Se não houver risco imediato, não precisa saber de cada olhar.
 
-O Slayer apareceu no comunicador da pulseira. A festa seguia pelos painéis da nave, mas ele continuava no pé da escadaria.
+Na pulseira, surgiu a imagem de Slayer. Os painéis da nave acompanhavam a festa, mas ele seguia no posto junto à escada.
 
 **Slayer:**
 
@@ -35886,11 +35890,11 @@ O Slayer apareceu no comunicador da pulseira. A festa seguia pelos painéis da n
 
 — Aí continuamos atentos. Sem criar uma cena antes de existir uma.
 
-O Ghost voltou à coluna. O Price permaneceu no corredor, sem ir atrás de Diodora nem de Asia. Quando a Akeno passou, perguntou se ela queria voltar para a mesa. Ela disse que estava bem e seguiu. A equipe deixava as saídas abertas sem transformar todos os convidados em suspeitos.
+Ghost voltou à coluna. Price ficou no corredor, deixando Diodora na varanda e Asia com as amigas. Quando Akeno passou, ofereceu-se para acompanhá-la de volta à mesa. Ela disse que estava bem e seguiu caminho.
 
 ### A mesa da Sona
 
-Quando a Sona fechou o caderno, o Shockwave tinha desenhado um esquema de como a Torre Kuoh poderia detectar a Infinity sem registrar pessoas. Ela conferiu as linhas duas vezes.
+Na última página que Sona conferiu antes de fechar o caderno, deteve-se duas vezes no esquema de Shockwave. A Torre Kuoh poderia detectar a Infinity sem registrar uma única pessoa.
 
 **Sona:**
 
@@ -35908,11 +35912,11 @@ Quando a Sona fechou o caderno, o Shockwave tinha desenhado um esquema de como a
 
 — A sua confiança merece a mesma transparência.
 
-Ela ajeitou os óculos. O Saji percebeu que ela tinha gostado da resposta, embora não fosse dizer isso em voz alta.
+Sona acertou os óculos no nariz. Saji reconheceu no gesto a satisfação que ela dificilmente confessaria em voz alta.
 
 **Sona:**
 
-— Se vocês voltarem a Kuoh, gostaria de instalar um canal de aviso. Não para rastrear a nave. Só para saber quando a frequência muda.
+— Se voltarem a Kuoh, gostaria de instalar um canal de aviso. Basta saber quando a frequência mudar. Não tenho interesse em rastrear a nave.
 
 **Shockwave:**
 
@@ -35926,7 +35930,7 @@ Ela ajeitou os óculos. O Saji percebeu que ela tinha gostado da resposta, embor
 
 — Entendido.
 
-O Price aproximou-se com duas xícaras. Entregou uma à Sona e ficou com a outra.
+Price trouxe duas xícaras. Deu uma a Sona e conservou a outra entre as mãos.
 
 **Price:**
 
@@ -35940,7 +35944,7 @@ O Price aproximou-se com duas xícaras. Entregou uma à Sona e ficou com a outra
 
 — Isso também conta como trabalho.
 
-O Saji encostou no ombro dela. A Sona fechou o caderno com cuidado, como se a noite inteira pudesse escapar se deixasse a capa aberta.
+Saji encostou de leve no ombro dela. Sona fechou o caderno com o cuidado de quem guardava entre as capas a noite inteira.
 
 **Sona:**
 
@@ -35950,17 +35954,17 @@ O Saji encostou no ombro dela. A Sona fechou o caderno com cuidado, como se a no
 
 — Eu também.
 
-O Shockwave guardou o esquema numa pasta visível, sem senha oculta. Disse que a Sona receberia uma cópia pela manhã. Ela agradeceu e voltou para a mesa, onde o Saji já tinha separado um prato para ela.
+Shockwave salvou o esquema numa pasta à vista, sem senha oculta, e prometeu uma cópia pela manhã. Sona agradeceu. Ao voltar à mesa, encontrou o prato que Saji lhe reservara.
 
 ### Zeus e Kratos, de novo
 
-À meia-noite e meia, o Kratos foi pegar comida. E o Zeus desceu para pegar comida.
+À meia-noite e meia, Kratos foi se servir. Da galeria, Zeus descia com a mesma ideia.
 
-Os dois chegaram na mesma mesa ao mesmo tempo.
+Chegaram juntos à mesa de comida.
 
-O salão percebeu antes deles. Uma onda de silêncio. Mesa por mesa. Até chegar no pé da escadaria, onde o Slayer desencostou da parede.
+O salão percebeu primeiro. O silêncio foi passando de mesa em mesa até alcançar a escada. Slayer se afastou da parede.
 
-O Kratos pegou um prato. O Zeus pegou outro. Os dois ficaram lado a lado, de frente para a mesa, sem olhar um para o outro. Faíscas na barba do Zeus. A tatuagem vermelha do Kratos.
+Kratos pegou um prato, Zeus outro. Lado a lado, ambos de olhos na comida. As faíscas na barba branca, a tatuagem vermelha no rosto de Kratos. Rias conhecia bem aquela cena.
 
 **Zeus:**
 
@@ -35978,25 +35982,25 @@ O Kratos pegou um prato. O Zeus pegou outro. Os dois ficaram lado a lado, de fre
 
 — Inclusive.
 
-O Zeus pegou uma fruta. Pôs no prato. A mão dele não tremia agora. Mas o ar em volta estalava mais alto.
+Zeus escolheu uma fruta. Dessa vez a mão que a pousou no prato estava firme, embora os estalos no ar soassem mais altos.
 
 **Zeus:**
 
 — Por quê?
 
-O Kratos ficou um tempo calado. Depois pegou um pedaço de carne. Pôs no prato.
+Só depois de se servir de um pedaço de carne Kratos respondeu.
 
 **Kratos:**
 
 — Porque ele não era pai.
 
-O Zeus não disse nada.
+Zeus esperou.
 
 **Kratos:**
 
 — Ele tinha filhos. Muitos. Mas não era pai. Quando os filhos ficavam grandes demais, ele tinha medo. E deus com medo faz coisa pior que monstro.
 
-O Zeus olhou para ele. Pela primeira vez de perto. Para os olhos. Para a cicatriz.
+Zeus se virou para Kratos. Pela primeira vez, viu de perto os olhos dele, a cicatriz.
 
 **Zeus:**
 
@@ -36008,19 +36012,19 @@ O Zeus olhou para ele. Pela primeira vez de perto. Para os olhos. Para a cicatri
 
 **Zeus:**
 
-— Você vai matar eles?
+— Vai matar meus filhos?
 
 **Kratos:**
 
 — Não são meus para matar.
 
-O Zeus não desviou o olhar. Pela primeira vez, não parecia procurar o guerreiro mais forte do salão. Parecia procurar um pai que tivesse vivido o suficiente para responder sem mentir.
+Zeus sustentou o olhar. Pela primeira vez, parecia procurar naquele rosto o pai que pudesse lhe dar uma resposta honesta, por mais que lhe custasse dá-la.
 
 **Zeus:**
 
 — Você os amava?
 
-O Kratos ficou com a mão sobre o prato. A pergunta demorou a chegar até ele.
+A mão de Kratos parou sobre o prato. Levou tempo para a pergunta chegar até ele.
 
 **Kratos:**
 
@@ -36034,7 +36038,7 @@ O Kratos ficou com a mão sobre o prato. A pergunta demorou a chegar até ele.
 
 — O amor não apaga o que fizeram. Também não apaga o que eu fiz.
 
-O Zeus olhou para a escadaria, onde dois de seus filhos conversavam com os deuses do norte. A barba dele estalou uma vez, mas as faíscas não aumentaram.
+Junto à escada, dois dos filhos de Zeus conversavam com os deuses do norte. Ao vê-los, Zeus ouviu um único estalo na própria barba. As faíscas se mantiveram fracas.
 
 **Zeus:**
 
@@ -36052,7 +36056,7 @@ O Zeus olhou para a escadaria, onde dois de seus filhos conversavam com os deuse
 
 — Então mude o que puder.
 
-O Slayer aproximou-se da mesa. Não ficou entre os dois; parou de lado, com espaço para que Zeus decidisse se queria continuar.
+Slayer chegou pela lateral da mesa, deixando livre o espaço entre os dois. Zeus ainda podia continuar a conversa, se quisesse.
 
 **Slayer:**
 
@@ -36066,21 +36070,21 @@ O Slayer aproximou-se da mesa. Não ficou entre os dois; parou de lado, com espa
 
 — Se quiserem. Não preciso responder por ele.
 
-O Kratos pegou o prato.
+Kratos firmou o prato na mão.
 
 **Kratos:**
 
-— Não.
+— Não preciso de sala.
 
 **Zeus:**
 
 — Nem eu.
 
-O Slayer assentiu. Não tratou a resposta como recusa hostil. O Zeus pediu uma taça de água ao criado e permaneceu à mesa mais um pouco.
+Slayer aceitou a escolha dos dois com um aceno. Zeus pediu uma taça de água ao criado.
 
-Ele pegou o prato. Virou as costas. E foi embora, de volta para a mesa da Baluarte.
+Kratos deu as costas à mesa de comida e levou o prato para junto da Baluarte.
 
-O Zeus ficou parado na mesa da comida um tempo comprido. Depois subiu a escada. Quando passou pelo Slayer, parou.
+Zeus demorou bastante a sair dali. A caminho da galeria, parou ao passar por Slayer.
 
 **Zeus:**
 
@@ -36098,9 +36102,9 @@ O Zeus ficou parado na mesa da comida um tempo comprido. Depois subiu a escada. 
 
 — Ele mesmo. Faz pouco tempo.
 
-O Zeus subiu. E, pelo resto da noite, não riu alto nenhuma vez.
+Pelo resto da noite, lá em cima, ninguém ouviu Zeus dar uma gargalhada.
 
-Rias veio da mesa dos jovens e encontrou Slayer ainda perto do buffet.
+Rias veio da mesa dos jovens e encontrou Slayer ainda junto ao bufê.
 
 **Rias:**
 
@@ -36108,9 +36112,9 @@ Rias veio da mesa dos jovens e encontrou Slayer ainda perto do buffet.
 
 **Slayer:**
 
-— Escolheram. Amanhã vou perguntar a cada um se querem distância durante a cerimônia. O encontro de hoje não é uma promessa de amizade.
+— Amanhã pergunto aos dois, em separado, se querem distância durante a cerimônia. Uma conversa aqui não obriga ninguém a sair amigo.
 
-Rias seguiu o olhar dele até a coluna de Loki, no alto. O deus não tocara em ninguém; também não perdera uma palavra.
+Rias acompanhou o olhar dele até a coluna de Loki. Lá de cima, sem tocar em ninguém, o deus não perdera uma palavra.
 
 **Rias:**
 
@@ -36126,7 +36130,7 @@ Rias seguiu o olhar dele até a coluna de Loki, no alto. O deus não tocara em n
 
 ### O herdeiro e o guerreiro
 
-O Sairaorg esperou até o salão voltar a conversar antes de procurar o Kratos. Não chegou com desafio. Deixou a taça na mesa e ficou a uma distância que não obrigava o outro a aceitar companhia.
+Sairaorg deixou o burburinho voltar ao salão antes de procurar Kratos. Pousou a taça e parou um pouco afastado, dando ao outro a oportunidade de recusar a companhia. Dessa vez vinha sem desafio.
 
 **Sairaorg:**
 
@@ -36144,13 +36148,13 @@ O Sairaorg esperou até o salão voltar a conversar antes de procurar o Kratos. 
 
 — Não era meu inimigo.
 
-O Sairaorg olhou para as Lâminas do Caos nas costas dele.
+Os olhos do herdeiro passaram pelas Lâminas do Caos às costas de Kratos.
 
 **Sairaorg:**
 
 — E se alguém espera que você prove quem é lutando?
 
-O Kratos olhou para a mesa onde o Titus conversava com o Chief.
+Kratos olhou para a mesa onde Titus conversava com Chief.
 
 **Kratos:**
 
@@ -36164,7 +36168,7 @@ O Kratos olhou para a mesa onde o Titus conversava com o Chief.
 
 — Então a pergunta era para você, não para eles.
 
-O Sairaorg absorveu a frase. Não era uma resposta fácil, mas era direta. O Slayer se aproximou para recolher uma taça vazia da mesa.
+Sairaorg ainda digeria a resposta quando Slayer veio recolher uma taça vazia.
 
 **Slayer:**
 
@@ -36186,13 +36190,13 @@ O Sairaorg absorveu a frase. Não era uma resposta fácil, mas era direta. O Sla
 
 — Bom.
 
-O Sairaorg aceitou a resposta e voltou para a mesa. O Kratos pegou outra porção de comida. O Slayer levou a taça para o criado e voltou ao pé da escadaria.
+Satisfeito, Sairaorg voltou à mesa. Kratos se serviu de outra porção. Slayer entregou a taça ao criado a caminho do posto na escadaria.
 
 ### O que o Issei viu
 
-O Issei viu tudo isso da mesa do grupo da Rias. Com o braço esquerdo apoiado na mesa. E, de vez em quando, sem ninguém perceber, ele fechava os olhos e chamava o Ddraig, sem contar. E o braço vermelho vinha. Por baixo da toalha. Até o ombro. E ficava um pouco. E ia.
+Da mesa do grupo de Rias, Issei acompanhara tudo com o cotovelo esquerdo apoiado na borda. De vez em quando, de olhos fechados e braço escondido sob a toalha, chamava Ddraig sem contar. O vermelho subia até perto do ombro, durava um pouco e recuava.
 
-Na décima vez, veio o braço e o ombro. Na décima segunda, o braço, o ombro e um pedaço do peito.
+Na décima vez que a armadura veio, cobriu também o ombro. Na décima segunda, avançou por um pedaço do peito.
 
 **Ddraig (só para ele):**
 
@@ -36206,7 +36210,7 @@ Na décima vez, veio o braço e o ombro. Na décima segunda, o braço, o ombro e
 
 *Eu gosto disso.*
 
-A Koneko, do lado dele, olhou para baixo da toalha. Viu o braço vermelho. Olhou para o Issei.
+Ao lado dele, Koneko espiou sob a toalha. Do braço vermelho, os olhos subiram até o rosto de Issei.
 
 **Koneko:**
 
@@ -36220,7 +36224,7 @@ A Koneko, do lado dele, olhou para baixo da toalha. Viu o braço vermelho. Olhou
 
 — Está conseguindo.
 
-Ela voltou a comer a torta. Mas, por baixo da mesa, encostou o pé no pé dele. De leve. Do jeito que ela fazia quando queria dizer alguma coisa e não sabia como.
+Voltou à torta. Debaixo da mesa, roçou de leve o pé no dele, como fazia quando as palavras não vinham.
 
 **Koneko:**
 
@@ -36238,13 +36242,13 @@ Ela voltou a comer a torta. Mas, por baixo da mesa, encostou o pé no pé dele. 
 
 — Eu não estou caindo.
 
-Ela olhou para o prato quase intocado.
+Koneko indicou com os olhos o prato quase intocado.
 
 **Koneko:**
 
 — Ainda.
 
-O Issei deixou a armadura sumir. A Rias, que voltava da mesa do Sirzechs, percebeu o esforço no rosto dele.
+Issei dispensou a armadura. De volta da mesa de Sirzechs, Rias ainda viu no rosto dele a marca do esforço.
 
 **Rias:**
 
@@ -36262,7 +36266,7 @@ O Issei deixou a armadura sumir. A Rias, que voltava da mesa do Sirzechs, perceb
 
 — Nada. Só estou tentando não prender a respiração.
 
-O Slayer, no pé da escadaria, ouviu a conversa e chegou perto. Não interrompeu a Rias; esperou que ela olhasse para ele.
+A conversa chegou aos ouvidos de Slayer. Ele se aproximou da mesa e esperou até Rias se voltar para ele.
 
 **Slayer:**
 
@@ -36292,7 +36296,7 @@ O Slayer, no pé da escadaria, ouviu a conversa e chegou perto. Não interrompeu
 
 — É pequeno. E importante.
 
-Ele apontou para o prato do Issei.
+Indicou o prato esquecido.
 
 **Slayer:**
 
@@ -36306,11 +36310,11 @@ Ele apontou para o prato do Issei.
 
 — Ele costuma estar certo.
 
-A Koneko empurrou o prato para perto dele. O Issei comeu a torta sem invocar a armadura. Ficou conversando com a Rias e a Koneko, e, quando a música mudou, voltou para a pista. O Ddraig não foi chamado. Ajoelhar no próprio poder tinha sido suficiente por aquela noite.
+Koneko empurrou o prato para junto dele. Dessa vez Issei só teve de dar conta da torta. Ficou de conversa com ela e Rias até a música mudar e chamá-lo de volta à pista. Ddraig pôde descansar pelo resto da noite.
 
 ### O registro da noite
 
-A Sona encontrou o Issei mais tarde, já fora da pista, e pediu licença para anotar o que tinha visto.
+Mais tarde, quando Issei saiu da pista, Sona o procurou para pedir licença para pôr no caderno o que vira.
 
 **Sona:**
 
@@ -36332,7 +36336,7 @@ A Sona encontrou o Issei mais tarde, já fora da pista, e pediu licença para an
 
 — Vou anotar o que aconteceu. O nome do progresso você escolhe.
 
-O Slayer parou ao lado deles com uma jarra de água. Encheu três copos e deixou um perto da Sona.
+Slayer chegou com uma jarra de água, encheu três copos e deixou um ao alcance de Sona.
 
 **Slayer:**
 
@@ -36378,7 +36382,7 @@ O Slayer parou ao lado deles com uma jarra de água. Encheu três copos e deixou
 
 — Precisa. Recuperação também faz parte.
 
-A Sona escreveu a frase. A Rias chegou com duas taças e entregou uma ao Issei.
+Sona registrou até a recuperação. Rias veio com duas taças e passou uma a Issei.
 
 **Rias:**
 
@@ -36396,11 +36400,11 @@ A Sona escreveu a frase. A Rias chegou com duas taças e entregou uma ao Issei.
 
 — Se quiser falar comigo, sabe onde estou.
 
-O Issei assentiu e voltou para a pista com a Rias. A Sona fechou o caderno. O Slayer ficou perto da entrada, mas não acompanhou o Issei com o olhar a cada passo. Por alguns minutos, deixou-o apenas dançar.
+Issei assentiu e voltou à pista com Rias. Sona fechou o caderno. De seu posto perto da entrada, Slayer deu aos dois alguns minutos de dança livres da atenção dele.
 
 ### A última volta
 
-Quando a música terminou, a Rias e o Issei voltaram para a mesa da Baluarte. O Sairaorg já tinha combinado o horário do treino com o Titus. A Sona guardava o caderno. O Kratos comia uma fruta, em silêncio, enquanto o Zeus conversava com dois dos filhos perto da escadaria.
+Ao fim da música, Rias e Issei voltaram à mesa da Baluarte. Sairaorg já acertara o horário com Titus. Sona guardava o caderno. Kratos comia uma fruta em silêncio e, perto da escadaria, Zeus conversava com dois dos filhos.
 
 **Rias:**
 
@@ -36426,7 +36430,7 @@ Quando a música terminou, a Rias e o Issei voltaram para a mesa da Baluarte. O 
 
 — Ele entendeu. Só não aceita perder.
 
-O Issei sentou. A Koneko colocou uma fatia de torta na frente dele. A Rias perguntou se ele ainda queria praticar a armadura. Ele balançou a cabeça.
+Assim que Issei se sentou, Koneko lhe ofereceu uma fatia de torta. À pergunta de Rias sobre mais um pouco de prática com a armadura, ele balançou a cabeça.
 
 **Issei:**
 
@@ -36436,7 +36440,7 @@ O Issei sentou. A Koneko colocou uma fatia de torta na frente dele. A Rias pergu
 
 — Então fica.
 
-O Slayer apareceu para avisar que o transporte estava pronto. Ninguém precisava voltar imediatamente, mas o salão começaria a fechar a área dos deuses. A Rias levantou e agradeceu ao Sirzechs. O Sirzechs disse que a festa continuaria no dia seguinte e pediu que todos voltassem.
+Slayer veio avisar que o transporte estava pronto. Podiam ficar mais um pouco, embora já fossem começar a fechar a galeria dos deuses. Rias se levantou para agradecer a Sirzechs. O irmão lembrou que ainda havia uma noite de festa e pediu que voltassem todos.
 
 **Slayer:**
 
@@ -36450,7 +36454,7 @@ O Slayer apareceu para avisar que o transporte estava pronto. Ninguém precisava
 
 — Certo.
 
-O grupo saiu em pequenos pares. A Serafall levou a Sona até o círculo de transporte, ainda mostrando fotos. O Soap ficou para ajudar o nobre de monóculo a recolher as cartas. O Price esperou o Kratos e o Slayer perto da porta.
+Saíram aos pares. Serafall acompanhou Sona até o círculo de transporte, mostrando mais fotos pelo caminho. Soap ficou para ajudar o nobre de monóculo a recolher as cartas. À porta, Price esperou por Kratos e Slayer.
 
 **Kratos:**
 
@@ -36472,7 +36476,7 @@ O grupo saiu em pequenos pares. A Serafall levou a Sona até o círculo de trans
 
 — É suficiente por hoje.
 
-O Slayer olhou para ele. Não discutiu. A equipe atravessou o portal para a Infinity com a música do salão ainda tocando atrás.
+Slayer olhou para Kratos e deixou que ele tivesse a última palavra. A música ainda vinha do salão quando a equipe atravessou o portal para a Infinity.
 
 <!-- fim do capítulo 54 -->
 
