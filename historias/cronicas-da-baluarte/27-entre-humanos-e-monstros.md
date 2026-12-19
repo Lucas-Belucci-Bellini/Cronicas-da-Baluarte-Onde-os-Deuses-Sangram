@@ -4629,3 +4629,1599 @@ A porta bateu. Kaneki ficou olhando para ela. Depois olhou para Yoshimura.
 — Ela odiava a mim também, no começo. Dá tempo.
 
 <!-- fim do capítulo 18 -->
+
+## Capítulo 19 — Informações contraditórias
+
+### O túnel
+
+Ghost fez o relatório em pé, na sala de reunião do sebo, porque não gostava de sentar para falar.
+
+**Ghost:**
+
+— Túnel de concreto debaixo da ponte da avenida. Dois feridos. Um, o rapaz loiro do Anteiku, humano, desacordado, concussão, costela. O outro, um rapaz de óculos, braço quebrado, roupa rasgada nas costas, consciente por alguns segundos. Quando a ambulância chegou, o segundo tinha sumido.
+
+**Price:**
+
+— Sumido como?
+
+**Ghost:**
+
+— Levantou e foi embora com um braço quebrado enquanto os paramédicos olhavam para a outra maca. Ninguém viu.
+
+Ele colocou o telefone sobre a mesa. Tinha fotografado o túnel antes da polícia chegar: não as pessoas, só o lugar. As rachaduras no teto de concreto. O sangue no chão. As duas marcas de sapato no alto do muro do canal.
+
+**Ghost:**
+
+— O teto rachou de baixo para cima. Alguma coisa bateu nele com força suficiente para isso. Pelo ângulo, era um corpo, arremessado. As marcas no muro estão a dois metros e sessenta. Duas pessoas subiram ali, sem escada, sem apoio, e saíram pelo outro lado.
+
+O Slayer, na cabeceira, olhou as fotos uma por uma.
+
+**Slayer:**
+
+— Ghouls.
+
+**Ghost:**
+
+— É o que eu acho. Não é o que eu sei.
+
+**Slayer:**
+
+— Continue.
+
+**Ghost:**
+
+— Pelo que eu vi, um deles atacou o rapaz loiro. Quebrou a costela dele e bateu a cabeça dele na parede. Mas o rapaz loiro estava vivo quando eu cheguei. Alguém impediu o ataque. Alguém lutou com o atacante e venceu. E esse alguém foi embora, deixou o rapaz vivo no chão e não tocou nele. Tinha sangue humano fresco no túnel inteiro, e ninguém encostou no rapaz.
+
+Ninguém disse nada.
+
+**Ghost:**
+
+— Os folhetos dizem que ghouls são predadores. Que atacam humanos para comer. Pode ser que um deles fosse. Mas tinha pelo menos mais alguém naquele túnel, forte o bastante para fazer aquilo no teto, que teve um humano ferido e sangrando ao alcance da mão e foi embora.
+
+### A pergunta de Shockwave
+
+Shockwave tinha ouvido em silêncio. Quando Ghost terminou, ele se inclinou para a frente.
+
+**Shockwave:**
+
+— Eu preciso de mais dados.
+
+**Slayer:**
+
+— Que dados?
+
+**Shockwave:**
+
+— O relatório da polícia. A ficha médica do rapaz. A ocorrência da CCG, se houver. E uma amostra do sangue do túnel. Se eu tiver o sangue de um ghoul, posso começar a responder metade das perguntas que estão na minha gaveta.
+
+**Slayer:**
+
+— Não.
+
+**Shockwave:**
+
+— O túnel é um lugar público. O sangue foi deixado lá.
+
+**Slayer:**
+
+— O sangue é de alguém. Alguém que não sabe que existimos, não deu permissão e talvez esteja tentando sobreviver numa cidade que paga para matá-lo. Eu não vou recolher o sangue de uma pessoa do chão para pôr numa lâmina sem que ela saiba.
+
+**Shockwave:**
+
+— E a ficha do rapaz?
+
+**Slayer:**
+
+— É do rapaz. Se ele quiser contar alguma coisa, ele conta.
+
+**Shockwave:**
+
+— E o relatório da polícia?
+
+**Slayer:**
+
+— Está num sistema fechado. Você sabe a regra.
+
+Shockwave ficou quieto. Não era uma pausa de raiva. Era uma pausa de cálculo, e todos na mesa sabiam.
+
+**Shockwave:**
+
+— Então eu vou trabalhar com o que é público. Vai ser lento.
+
+**Slayer:**
+
+— Que seja lento.
+
+**Shockwave:**
+
+— Eu não discordo da regra. Quero que saiba disso. Eu só acho que, se tivermos que ajudar alguém um dia, vamos precisar saber o que esse alguém é. E saber leva tempo. Prefiro começar agora.
+
+**Slayer:**
+
+— Comece com o que é público. Se um dia alguém quiser ser estudado, ele vai pedir. E aí você vai ter tudo que precisa.
+
+### Duas versões
+
+Price levou o assunto adiante.
+
+**Price:**
+
+— Comandante, tem outra coisa. A gente vem ouvindo a cidade há semanas. O que a cidade diz é uma coisa só: ghoul é monstro, ghoul come gente, ghoul tem que morrer. A CCG diz a mesma coisa, mais bem escrita. Mas o que a gente vê não bate exatamente.
+
+**Slayer:**
+
+— Explique.
+
+**Price:**
+
+— O vigésimo distrito tem uma das taxas mais baixas de Tóquio, segundo os números da própria CCG. Se os ghouls daqui fossem como os folhetos dizem, seria igual aos outros distritos. Não é. Alguma coisa aqui segura a taxa. E agora o Ghost encontra um ghoul que, ao que parece, impediu outro de comer um humano.
+
+**Gaz:**
+
+— Podia ser briga de território. Bicho brigando por comida.
+
+**Price:**
+
+— Podia. Mas bicho que ganha a briga por comida come a comida.
+
+Gaz não teve resposta.
+
+**Slayer:**
+
+— Então temos duas versões. A da cidade, que diz que todos são iguais. E a da rua, que mostra que não são.
+
+**Jin-Woo:**
+
+— Em Kuoh, os demônios também não eram todos iguais. A Rias não era igual ao Diodora.
+
+**Slayer:**
+
+— Não. E eu não vou julgar uma espécie inteira pelo pior que ela produz. Não fiz isso com os humanos. Não vou fazer com estes.
+
+Ele se levantou.
+
+**Slayer:**
+
+— Quem atacou o rapaz loiro vai responder pelo que fez, se um dia eu souber quem foi. Quem impediu o ataque, eu gostaria de conhecer. Mas ninguém vai procurar nenhum dos dois. Continuem ouvindo.
+
+### A gaveta
+
+Naquela noite, no laboratório do segundo nível, Shockwave tirou da gaveta a pasta com a etiqueta *Perguntas abertas — 1* e espalhou as folhas sobre a mesa.
+
+Ratchet o encontrou assim às duas da manhã.
+
+**Ratchet:**
+
+— Você não dorme?
+
+**Shockwave:**
+
+— Eu não preciso dormir. Você também não.
+
+**Ratchet:**
+
+— Eu gosto de fingir.
+
+Ele puxou um banco e sentou do outro lado da mesa. Shockwave tinha separado as folhas em três pilhas.
+
+**Shockwave:**
+
+— Esta pilha é o que a CCG publica sobre células Rc. Esta é o que as revistas de divulgação científica publicam. Esta é o que eu deduzo das duas.
+
+**Ratchet:**
+
+— E o que você deduz?
+
+**Shockwave:**
+
+— Os humanos têm células Rc. Os ghouls têm células Rc. A diferença, segundo os próprios portões da CCG, é de quantidade. Os portões não detectam uma célula estranha. Detectam uma concentração alta de uma célula comum.
+
+Ele pegou uma folha da terceira pilha.
+
+**Shockwave:**
+
+— Os ghouls não têm uma anatomia diferente. Têm a mesma aparência, os mesmos órgãos visíveis, a mesma língua, as mesmas emoções, segundo todos os relatos. Comem o que comem porque o organismo deles rejeita o resto. Os folhetos falam disso como se fosse uma maldição. Para mim, parece uma intolerância metabólica levada ao extremo.
+
+**Ratchet:**
+
+— Você está dizendo que…
+
+**Shockwave:**
+
+— Estou dizendo que não acho que sejam outra espécie. Não uma espécie que veio de outro lugar, como os demônios do Inferno, ou os de Kuoh. Acho que são uma variação desta. Que humanos e ghouls têm a mesma origem, e que em algum momento uma parte da população tomou outro caminho.
+
+Ratchet ficou olhando para ele por um longo tempo.
+
+**Ratchet:**
+
+— Se isso for verdade, esta cidade inteira está matando primos há gerações.
+
+**Shockwave:**
+
+— Se isso for verdade. Eu não tenho como provar. Não sem sangue, não sem exame, não sem alguém que aceite ser examinado.
+
+Ele juntou as três pilhas numa só e prendeu com clipe. Na capa, abaixo de *Perguntas abertas — 1*, escreveu uma linha nova:
+
+*Hipótese: variação humana. Não confirmada. Não divulgar.*
+
+<!-- fim do capítulo 19 -->
+
+## Capítulo 20 — Um lugar à mesa
+
+### A primeira xícara quebrada
+
+Kaneki quebrou a primeira xícara no primeiro dia, às quatro e dezessete da tarde.
+
+Não foi culpa da xícara. Foi culpa da força. Ele a pegou na pia com a mesma pressão que usaria uma semana antes, mas uma semana antes ele era humano, e agora não era. A porcelana estalou entre os dedos dele como casca de ovo. Os cacos caíram na água.
+
+Touka, do outro lado do balcão, nem se virou.
+
+**Touka:**
+
+— Primeira.
+
+**Kaneki:**
+
+— Desculpa.
+
+**Touka:**
+
+— Não pede desculpa para mim. A xícara é do velho.
+
+**Yoshimura:**
+
+— Tem muitas xícaras no armário.
+
+**Touka:**
+
+— Tem doze. Agora tem onze.
+
+Kaneki recolheu os cacos com cuidado, como se eles também pudessem quebrar de novo. Pegou a xícara seguinte com dois dedos, devagar, tão devagar que a água escorreu pelo pulso.
+
+**Touka:**
+
+— Assim também não. Parece que você está segurando uma bomba.
+
+**Kaneki:**
+
+— E como eu seguro?
+
+**Touka:**
+
+— Como se fosse uma xícara.
+
+Ela atravessou o balcão, pegou uma xícara da pia, lavou, secou e colocou no lugar, tudo num movimento só, sem olhar para as próprias mãos.
+
+**Touka:**
+
+— Você está pensando demais. A força está no corpo. Se você pensar nela, ela vem. Se você esquecer dela, o corpo segura do jeito certo.
+
+**Kaneki:**
+
+— Como eu esqueço da força?
+
+**Touka:**
+
+— Pensa em outra coisa.
+
+**Kaneki:**
+
+— Em quê?
+
+**Touka:**
+
+— Sei lá. Nos seus livros chatos.
+
+Kaneki pensou em Takatsuki Sen. No homem que matava sem saber por quê. Pegou a xícara. Lavou. Secou. Pôs no lugar.
+
+Não quebrou.
+
+Touka não disse nada. Mas Yoshimura, que estava passando café, sorriu para a cafeteira.
+
+### O café
+
+Yoshimura ensinou o café pessoalmente.
+
+Não era só a máquina. Era o moedor manual, a granulação, a água fervendo e descansando trinta segundos antes de tocar o pó. Era o filtro de pano, que precisava ser lavado depois de cada uso e guardado na água fria. Era o jeito de despejar, em círculos, do centro para fora, devagar.
+
+**Yoshimura:**
+
+— A primeira água é só para acordar o café. Você despeja um pouco e espera. Olha.
+
+O pó estufou no filtro, como pão crescendo.
+
+**Yoshimura:**
+
+— Ele está respirando. Se você tiver pressa agora, o café fica amargo. Espera ele terminar.
+
+**Kaneki:**
+
+— Quanto tempo?
+
+**Yoshimura:**
+
+— Até ele terminar. Cada vez é diferente.
+
+Kaneki fez sete xícaras naquela tarde. Yoshimura provou todas. A primeira estava amarga. A segunda estava fraca. A terceira estava queimada. A sétima estava quase boa.
+
+**Yoshimura:**
+
+— Quase. Amanhã você faz mais sete.
+
+**Kaneki:**
+
+— E se não ficar bom?
+
+**Yoshimura:**
+
+— Depois de amanhã, mais sete. Eu levei dez anos para fazer um café de que eu gostasse. Você não tem pressa.
+
+### Os clientes do canto
+
+Às cinco e meia, o sino tocou e os homens do sebo entraram.
+
+Não os quatro. Três. O de suéter azul, o de jaqueta verde e o alto de máscara. Kaneki os reconheceu de antes, de quando ele ainda era um cliente sentado com Hide, sem dar importância. Agora reparou neles de outro jeito. Na fila em que entraram. Na mesa do canto. Em como o alto se sentou de costas para a parede.
+
+E no cheiro. Gente, como todo mundo. E óleo, metal, pólvora velha.
+
+Touka, ao lado dele, disse baixo, sem mexer os lábios:
+
+**Touka:**
+
+— Você vai atender.
+
+**Kaneki:**
+
+— Eu?
+
+**Touka:**
+
+— Você trabalha aqui agora. Vai.
+
+Kaneki pegou o bloco de pedidos. As mãos estavam suando. Foi até a mesa.
+
+**Kaneki:**
+
+— Boa tarde. Já sabem o que vão querer?
+
+O de suéter azul olhou para ele, para o avental marrom, para o tapa-olho, e abriu um sorriso enorme.
+
+**Soap:**
+
+— Olha só! Tem novato!
+
+**Gaz:**
+
+— Soap.
+
+**Soap:**
+
+— Que foi? É bom ter novato. Significa que o lugar está indo bem.
+
+Ele se virou para Kaneki.
+
+**Soap:**
+
+— O de sempre para mim. Cappuccino. Para ele, café da casa. Para o grandão, preto, sem açúcar. E, se tiver, aquele bolo de chá-verde.
+
+Kaneki anotou. Errou o nome do bolo e apagou. Anotou de novo.
+
+**Gaz:**
+
+— Primeiro dia?
+
+**Kaneki:**
+
+— Primeiro dia.
+
+**Gaz:**
+
+— Relaxa. O meu primeiro dia num emprego novo foi muito pior. Eu caí de um helicóptero.
+
+Kaneki não soube se era piada. Gaz sorriu como se fosse. Soap riu alto. O alto de máscara não riu. Estava olhando para Kaneki com aquela atenção que Kaneki já tinha sentido uma vez, semanas antes, do outro lado do salão.
+
+### A máscara
+
+Quando Kaneki trouxe os pedidos, o alto de máscara afastou a própria xícara para o lado antes que ele a colocasse, deixando espaço livre na frente dele. Kaneki pôs a xícara no espaço.
+
+Foi então que reparou na máscara. Preta, de pano, cobrindo o nariz e a boca.
+
+*Tinha um cara enorme, de máscara, segurando a minha mão. Máscara de pano. Preta.*
+
+Kaneki ficou parado com a bandeja vazia nas mãos.
+
+**Ghost:**
+
+— Algum problema?
+
+**Kaneki:**
+
+— Não. Desculpa. É que…
+
+Ele não sabia como perguntar. Não devia perguntar. Touka tinha dito para nunca chamar atenção, nunca fazer perguntas, nunca puxar assunto com quem não precisava.
+
+**Kaneki:**
+
+— O senhor corre no caminho do rio? À noite?
+
+Soap e Gaz pararam de falar. O alto de máscara ficou em silêncio por um segundo.
+
+**Ghost:**
+
+— Às vezes.
+
+**Kaneki:**
+
+— O meu amigo… o meu amigo foi atacado lá. Semana passada. Um homem de máscara ficou com ele na ambulância. Ele disse que o homem foi embora antes de ele poder agradecer.
+
+Ghost não disse que era ele. Também não disse que não era.
+
+**Ghost:**
+
+— Como está o seu amigo?
+
+**Kaneki:**
+
+— Bem. Saiu do hospital ontem. Está reclamando que não tem mais pudim.
+
+Alguma coisa no canto dos olhos do homem se mexeu. Kaneki achou que podia ser um sorriso.
+
+**Ghost:**
+
+— Então ele vai ficar bem.
+
+**Kaneki:**
+
+— Obrigado.
+
+**Ghost:**
+
+— Pelo quê?
+
+Kaneki não respondeu. Fez uma reverência pequena, rápida, e voltou para o balcão com a bandeja.
+
+Ghost ficou olhando para ele. Pensou no túnel. No rapaz quieto que andava sempre ao lado do loiro. No loiro que tinha dito, na ambulância, meio delirante, o nome do amigo três vezes, perguntando onde ele estava. Pensou que o rapaz quieto tinha emagrecido muito, que agora usava tapa-olho e trabalhava no café onde antes só tomava café.
+
+Não pensou em mais nada. Não era da conta dele.
+
+**Soap:**
+
+— O que foi isso?
+
+**Ghost:**
+
+— Nada.
+
+**Soap:**
+
+— Era você? No rio?
+
+**Ghost:**
+
+— Bebe o seu cappuccino, Soap.
+
+### Fechamento
+
+No fim do turno, Touka contou o caixa e Kaneki varreu o salão. Yoshimura lavava o filtro de pano na água fria.
+
+**Touka:**
+
+— Você perguntou ao homem de máscara se ele corria no rio.
+
+**Kaneki:**
+
+— Perguntei.
+
+**Touka:**
+
+— Eu te disse para não fazer perguntas.
+
+**Kaneki:**
+
+— Eu sei. Mas ele salvou o Hide. Eu precisava agradecer.
+
+**Touka:**
+
+— Ele não disse que foi ele.
+
+**Kaneki:**
+
+— Não precisou.
+
+Touka fechou a gaveta do caixa com mais força do que precisava.
+
+**Touka:**
+
+— Aqueles homens viram o túnel. Viram as rachaduras. Se eles juntarem as coisas, vão saber que você estava lá. Você entende isso?
+
+**Kaneki:**
+
+— Entendo.
+
+**Touka:**
+
+— E mesmo assim foi lá agradecer.
+
+**Kaneki:**
+
+— Mesmo assim.
+
+Ela olhou para ele, e por um instante pareceu que ia gritar. Depois não gritou. Pegou a mochila.
+
+**Touka:**
+
+— Você é muito idiota.
+
+**Yoshimura:**
+
+— Ele é muito educado, Touka.
+
+**Touka:**
+
+— É a mesma coisa.
+
+Ela saiu pela porta dos fundos. Kaneki terminou de varrer. Encostou a vassoura no lugar, pendurou o avental no gancho, ao lado do de Touka, e ficou um momento olhando os dois aventais lado a lado.
+
+**Yoshimura:**
+
+— Cansado?
+
+**Kaneki:**
+
+— Muito.
+
+**Yoshimura:**
+
+— É bom. Cansaço de trabalho é um cansaço que dá para dormir.
+
+Kaneki pensou nisso no caminho para casa. Pela primeira vez desde o hospital, não ouviu os corações das pessoas na rua. Ouviu, mas não prestou atenção. Estava pensando nas sete xícaras de café, no bolo de chá-verde, no novato que o de suéter tinha saudado como se fosse uma boa notícia.
+
+Em casa, dormiu oito horas seguidas.
+
+<!-- fim do capítulo 20 -->
+
+## Capítulo 21 — Aprendendo a trabalhar
+
+### O cardápio
+
+Na segunda semana, Touka decidiu que Kaneki precisava decorar o cardápio.
+
+**Touka:**
+
+— Mistura da casa. Mistura forte. Café com leite. Cappuccino. Chá preto, chá verde, chá de cevada no verão. Bolo de chá-verde, bolo de castanha, biscoito amanteigado, torrada com manteiga. É só isso. Não tem mais nada. Se alguém pedir uma coisa que não está aqui, você diz que não tem.
+
+**Kaneki:**
+
+— E se pedirem com educação?
+
+**Touka:**
+
+— Continua não tendo.
+
+**Kaneki:**
+
+— E se insistirem?
+
+**Touka:**
+
+— Aí você me chama.
+
+**Kaneki:**
+
+— E você faz o quê?
+
+**Touka:**
+
+— Eu digo que não tem de um jeito que eles não insistem mais.
+
+Ela disse isso com tanta convicção que Kaneki não duvidou. Escreveu o cardápio num pedaço de papel e guardou no bolso do avental.
+
+Durante a tarde, Touka foi ensinando o resto. Como levar quatro xícaras numa bandeja sem fazer barulho. Como limpar a mesa sem passar o pano em cima do livro de quem estava lendo. Qual cliente gostava de conversar e qual queria silêncio. Que a senhora Nishino, da papelaria, vinha às três, pedia chá preto e nunca deixava gorjeta, mas trazia um lápis novo de presente para o balcão toda segunda-feira, igual fazia com o velho do sebo.
+
+**Kaneki:**
+
+— Você conhece todo mundo.
+
+**Touka:**
+
+— Eu presto atenção. É diferente.
+
+**Kaneki:**
+
+— Por quê?
+
+Touka pegou uma xícara, olhou contra a luz, viu uma mancha e voltou a lavar.
+
+**Touka:**
+
+— Porque quem presta atenção sabe quando alguma coisa muda. E quando alguma coisa muda, às vezes é a CCG.
+
+### O homem de vermelho
+
+Às cinco da tarde de uma quinta-feira, o sino tocou e entrou um homem de casaco vermelho.
+
+Era alto, de cabelo branco despenteado e um sorriso de quem achava o mundo inteiro uma piada boa. Atrás dele veio outro, idêntico no rosto, de casaco azul e cabelo branco penteado para trás, com uma expressão de quem achava o mundo inteiro uma piada ruim.
+
+Sentaram-se na mesa junto à janela. O de vermelho esticou as pernas, cruzou os braços atrás da cabeça e olhou o salão com satisfação.
+
+**Dante:**
+
+— Então é aqui o famoso café.
+
+**Vergil:**
+
+— O Price não chamou de famoso. Chamou de bom.
+
+**Dante:**
+
+— Se o Price chama de bom, é famoso. O Price não elogia nada. O Price acha que pizza é coisa de criança.
+
+Kaneki foi atender. Touka ficou no balcão, observando.
+
+**Kaneki:**
+
+— Boa tarde. Já sabem o que vão querer?
+
+**Dante:**
+
+— Sabe o que eu queria? Um sundae de morango.
+
+Kaneki olhou para o papel no bolso. Olhou para Touka, do outro lado do salão. Touka balançou a cabeça devagar.
+
+**Kaneki:**
+
+— Desculpe. Não temos sundae.
+
+**Dante:**
+
+— Nenhum?
+
+**Kaneki:**
+
+— Não.
+
+**Dante:**
+
+— Nem um pequeno?
+
+**Kaneki:**
+
+— Não temos sorvete.
+
+**Vergil:**
+
+— Dante. É um café.
+
+**Dante:**
+
+— Eu sei que é um café. Mas todo lugar decente tem sundae de morango em algum canto. É uma lei universal.
+
+Kaneki ficou parado. Pensou em chamar Touka. Pensou que Touka diria que não tinha de um jeito que o homem não insistiria mais. Pensou, sem saber por quê, no velho Hanamichi, que guardava livros de Takatsuki Sen embrulhados em jornal para ninguém, e na senhora Nishino, que trazia lápis toda segunda.
+
+**Kaneki:**
+
+— Temos bolo de castanha. E eu posso ver se tem morango na geladeira. Do bolo de aniversário que o dono fez para a filha de uma cliente ontem. Sobrou um pouco. Não é sundae. Mas é morango.
+
+Dante olhou para ele por um segundo. Depois abriu um sorriso tão grande que Kaneki recuou meio passo.
+
+**Dante:**
+
+— Garoto, você é um gênio. Eu aceito.
+
+**Vergil:**
+
+— Café preto. Só isso.
+
+Kaneki foi para a cozinha. Touka o seguiu.
+
+**Touka:**
+
+— Você disse que não tinha. E depois disse que tinha.
+
+**Kaneki:**
+
+— Eu disse que não tinha sundae. É verdade. Tem morango.
+
+**Touka:**
+
+— O morango era para a gente jogar fora amanhã.
+
+**Kaneki:**
+
+— Então é melhor ele comer hoje.
+
+Touka abriu a boca, fechou. Pegou um pratinho, cortou uma fatia de bolo de castanha, colocou ao lado os morangos que sobravam, lavados, e passou o prato para ele sem dizer uma palavra.
+
+Dante comeu tudo e disse que era o melhor sundae que não era sundae que ele já tinha comido na vida. Vergil bebeu o café preto em três goles e não disse nada, mas deixou uma gorjeta que pagava o bolo inteiro.
+
+### O cheiro errado
+
+Quando os dois foram embora, Touka ficou parada na janela, olhando o homem de vermelho e o de azul atravessarem a rua até o sebo.
+
+**Kaneki:**
+
+— O que foi?
+
+Touka não respondeu de imediato.
+
+**Touka:**
+
+— Você sentiu o cheiro deles?
+
+Kaneki pensou. Estava tão preocupado com o sundae que não tinha prestado atenção. Fechou os olhos e tentou lembrar.
+
+O salão ainda guardava o rastro. Café. Morango. E, no lugar onde os dois tinham sentado, um cheiro que não era o de gente. Não tinha aquela coisa quente, doce, viva, que todo humano tinha por baixo, que fazia a boca encher. Tinha outra coisa. Ferro quente. Uma coisa seca, antiga, como pedra depois de um incêndio.
+
+Kaneki abriu os olhos.
+
+**Kaneki:**
+
+— Eles não cheiram a comida.
+
+**Touka:**
+
+— Não.
+
+**Kaneki:**
+
+— Mas também não cheiram a ghoul.
+
+**Touka:**
+
+— Não.
+
+**Kaneki:**
+
+— Então cheiram a quê?
+
+Touka se afastou da janela.
+
+**Touka:**
+
+— Não sei. Nunca senti esse cheiro em ninguém. Os outros do sebo, os de chapéu e de suéter, cheiram a gente. Gente com óleo e pólvora, mas gente. Esses dois não.
+
+Ela pegou o pano e foi limpar a mesa onde eles tinham sentado. Limpou com mais força do que a mesa precisava.
+
+**Touka:**
+
+— Não conta isso para ninguém. Nem pergunta nada para eles. Se eles não cheiram a gente, a gente não sabe o que eles são. E se a gente não sabe o que eles são, eles também não precisam saber o que a gente é.
+
+### Gente comum
+
+O resto da semana foi comum, e Kaneki aprendeu que comum era bom.
+
+Aprendeu que a mesa três balançava se alguém apoiasse o cotovelo na ponta esquerda, e que era só pôr um papel dobrado debaixo do pé. Aprendeu a fazer o café com leite que a dona da floricultura pedia, com o leite um pouco menos quente porque a filha dela bebia junto. Aprendeu que um senhor de oitenta anos chamado Okada vinha às quartas, sentava sozinho, pedia mistura forte e reclamava de tudo, do café, do preço, do tempo, do governo e da síndica nova do prédio dele, que tinha trocado todas as lâmpadas e consertado todas as torneiras e agora ele não tinha mais nada para reclamar.
+
+**Okada:**
+
+— Seis problemas. Ela resolveu seis em duas semanas. Sabe quanto tempo a outra levou para trocar uma lâmpada?
+
+**Kaneki:**
+
+— Quanto?
+
+**Okada:**
+
+— Dois anos. Dois. E essa aí troca no mesmo dia. Não é natural.
+
+Kaneki não soube se era elogio ou reclamação. Touka, do balcão, disse que com o senhor Okada era sempre as duas coisas.
+
+Aprendeu também que Soap e Gaz vinham quase todo dia, às vezes juntos, às vezes separados, e que Soap gostava de puxar assunto. Na quarta visita, Soap perguntou se Kaneki estudava.
+
+**Kaneki:**
+
+— Estudo. Literatura japonesa. Na Kamii.
+
+**Soap:**
+
+— Literatura. Então você lê muito.
+
+**Kaneki:**
+
+— Leio.
+
+**Soap:**
+
+— Tem um garoto lá no sebo, o Milo, que é louco por livro. Lê tudo. Você devia conversar com ele. Vocês iam se dar bem.
+
+**Kaneki:**
+
+— Eu conheço o Milo. Ele me mostrou a primeira edição da Takatsuki.
+
+**Soap:**
+
+— A preta? Ele mostrou a preta para você? Ele não mostra a preta para ninguém. Nem para mim.
+
+**Kaneki:**
+
+— Por quê?
+
+**Soap:**
+
+— Porque eu derrubei café na contracapa de um livro de culinária na primeira semana. Ele nunca me perdoou.
+
+Kaneki riu. Foi um riso curto, surpreso, que saiu antes que ele percebesse. Soap riu junto. Gaz, do outro lado da mesa, balançou a cabeça como quem já ouviu a história do café na contracapa muitas vezes.
+
+Touka viu o riso do balcão. Não disse nada. Mas, no fechamento, enquanto contava o caixa, falou sem olhar para ele:
+
+**Touka:**
+
+— Os do sebo gostam de você.
+
+**Kaneki:**
+
+— Acho que sim.
+
+**Touka:**
+
+— Isso não quer dizer que você pode confiar neles.
+
+**Kaneki:**
+
+— Eu sei.
+
+**Touka:**
+
+— Mas também não quer dizer que você tem que desconfiar.
+
+Kaneki olhou para ela, surpreso. Touka fechou a gaveta do caixa.
+
+**Touka:**
+
+— Eles vêm aqui há um mês. Pagam a conta, deixam gorjeta, não incomodam ninguém, não fazem perguntas. O de máscara salvou o seu amigo. Se fossem da CCG, já teriam feito alguma coisa. Se fossem ghouls, eu saberia.
+
+**Kaneki:**
+
+— Então o que eles são?
+
+**Touka:**
+
+— Não sei. Mas até agora não fizeram nada de errado. É mais do que eu posso dizer de muita gente.
+
+Ela pegou a mochila. Na porta dos fundos, parou.
+
+**Touka:**
+
+— Você dobrou os guardanapos direito hoje.
+
+Saiu antes que ele pudesse responder.
+
+Kaneki olhou para a pilha de guardanapos no balcão. Triângulo, triângulo, enfia a ponta. Todos iguais.
+
+Ficou um tempo olhando, sem saber por que aquilo o deixava tão feliz.
+
+<!-- fim do capítulo 21 -->
+
+## Capítulo 22 — Hinami
+
+### Um guarda-chuva amarelo
+
+Chovia desde o meio da tarde. Não era chuva forte, era a chuva fina de Tóquio que não chega a molhar de verdade mas também não deixa ninguém seco, e o movimento do Anteiku tinha caído para quase nada.
+
+Kaneki secava xícaras atrás do balcão quando a sineta da porta tocou.
+
+Entraram duas pessoas. Uma mulher de uns trinta e poucos anos, cabelo preso, casaco de lã cinza já escuro nos ombros por causa da água. E uma menina pequena, talvez doze anos, talvez menos, segurando um guarda-chuva amarelo fechado com as duas mãos, como quem segura uma coisa que pode fugir.
+
+O cheiro chegou antes de Kaneki pensar em qualquer coisa. Não era o cheiro dos clientes. Era o outro. O cheiro que ele tinha aprendido a reconhecer em Touka, em Yoshimura, em si mesmo quando acordava de manhã.
+
+A mulher olhou direto para ele. Os olhos dela fizeram a mesma conta que os dele.
+
+**Yoshimura:**
+
+— Ryoko. Hinami. Entrem, por favor, vocês estão encharcadas.
+
+O gerente saiu da cozinha enxugando as mãos num pano. Falou com elas do jeito que falava com os clientes antigos, sem pressa, sem cerimônia. A mulher, Ryoko, fez uma pequena reverência. A menina se escondeu meio passo atrás da mãe.
+
+**Yoshimura:**
+
+— Kaneki, você ainda não conhece a família Fueguchi. Ryoko, este é o Kaneki. Está trabalhando conosco há algumas semanas.
+
+**Kaneki:**
+
+— Muito prazer.
+
+**Ryoko:**
+
+— O prazer é nosso.
+
+Ela tinha uma voz baixa e cansada. Não cansada de um dia ruim. Cansada de muitos dias.
+
+Yoshimura levou Ryoko para a sala dos fundos. Kaneki sabia o que havia lá, porque Touka tinha mostrado: um armário refrigerado, pacotes de papel pardo, uma lista escrita à mão com nomes e datas. Ninguém matava para comer. Ninguém que viesse ao Anteiku pedindo ajuda saía sem nada.
+
+A menina ficou no salão. Sentou na ponta de uma cadeira, o guarda-chuva amarelo no colo, os pés sem alcançar o chão.
+
+Kaneki não sabia o que fazer. Lembrou que Touka dizia que a pior coisa num café é deixar alguém sentado sem nada na frente. Encheu um copo de água e levou até a mesa.
+
+**Kaneki:**
+
+— Quer água? Só água. Eu sei que... bom. Água a gente consegue.
+
+A menina olhou para o copo, depois para ele. Pegou com as duas mãos.
+
+**Hinami:**
+
+— Obrigada.
+
+### O livro na mochila
+
+Ela tinha uma mochila pequena, de lona azul, com um chaveiro de coelho pendurado no zíper. Do bolso da frente saía a lombada de um livro. Kaneki reconheceu a capa antes de ler o título. Era uma coletânea de contos infantis que ele tinha lido aos dez anos, uma edição barata, com a capa já mole de tanto ser aberta.
+
+**Kaneki:**
+
+— Você gosta desse?
+
+Hinami puxou o livro para perto, como quem tem medo de que alguém pegue.
+
+**Hinami:**
+
+— Eu leio devagar. Tem palavras que eu não sei.
+
+**Kaneki:**
+
+— Quais?
+
+Ela hesitou. Depois abriu o livro numa página marcada com um pedaço de papel de bala e apontou. Era um kanji complicado, desses que aparecem em histórias antigas e quase em nenhum outro lugar.
+
+Kaneki leu em voz alta. Explicou o que queria dizer. Depois desenhou com o dedo, na mesa molhada pelo copo, as partes que formavam o caractere: o radical de árvore de um lado, o de coração do outro.
+
+**Kaneki:**
+
+— Quando você não souber, tenta separar em pedaços. Quase sempre um pedaço diz do que a palavra trata, e o outro diz como ela soa.
+
+Hinami olhou para o desenho que se desfazia na mesa. Pegou um lápis do bolso da mochila e copiou o caractere na margem do livro, com cuidado, apertando forte.
+
+**Hinami:**
+
+— Árvore e coração.
+
+**Kaneki:**
+
+— Isso.
+
+Ela apontou outra palavra. E outra. Na quinta, já estava rindo baixinho de um nome que soava engraçado. Quando Ryoko voltou da sala dos fundos com um pacote de papel pardo dentro de uma sacola de supermercado, encontrou a filha com o livro aberto e o funcionário novo debruçado sobre a mesa, os dois discutindo se uma raposa podia ou não ser personagem principal.
+
+Ryoko parou na porta. Kaneki viu alguma coisa mudar no rosto dela. Não era alívio exatamente. Era o que vem antes do alívio, quando a pessoa ainda não se permitiu sentir.
+
+### O outro lado da rua
+
+**Hinami:**
+
+— Mãe, ele sabe todas as palavras.
+
+**Kaneki:**
+
+— Não todas. Algumas.
+
+**Ryoko:**
+
+— Ela lê o mesmo livro há um ano. Não temos muitos outros.
+
+Disse isso sem queixa. Só como fato.
+
+Kaneki olhou pela vitrine. Do outro lado da rua, debaixo da chuva, a placa nova do sebo Hanamichi estava acesa. Uma luz amarela, quente, que fazia as lombadas da vitrine parecerem mais bonitas do que provavelmente eram.
+
+**Kaneki:**
+
+— Tem um sebo ali na frente. Reabriu faz pouco. Os livros infantis ficam numa prateleira baixa, perto da janela. São baratos. Alguns custam cinquenta ienes.
+
+Ryoko seguiu o olhar dele. Ficou um tempo calada.
+
+Kaneki sabia o que ela estava pensando, porque ele tinha pensado a mesma coisa nas primeiras semanas. Sair de um lugar seguro. Entrar num lugar cheio de gente. Ficar perto de humanos, de cheiros, de perguntas.
+
+**Ryoko:**
+
+— Quem trabalha lá?
+
+**Kaneki:**
+
+— Um menino de catorze anos que organiza os livros por cor quando ninguém está olhando. E uma senhora que cuida da administração lá em cima. Eu vou junto, se quiser.
+
+Yoshimura, atrás do balcão, não disse nada. Só continuou limpando a máquina de café, de costas, de um jeito que Kaneki entendeu como permissão.
+
+### Hanamichi
+
+O sino do sebo era diferente do sino do Anteiku. Mais grave, de metal velho.
+
+Milo estava sentado num banquinho atrás do balcão com um catálogo aberto no colo e uma caneta atrás da orelha. Levantou a cabeça quando a porta abriu.
+
+**Milo:**
+
+— Boa tarde! Ah, o moço do café. Oi.
+
+**Kaneki:**
+
+— Oi. Elas querem ver os livros infantis.
+
+**Milo:**
+
+— Prateleira da janela. A de baixo é a melhor, eu arrumei ontem. Tem uns de animais e uns de mistério. E tem um de dinossauro que eu acho que está com a página doze faltando, então esse eu dou de graça.
+
+Hinami ficou parada na entrada, segurando o guarda-chuva amarelo. Ryoko pôs a mão no ombro dela e as duas foram até a janela.
+
+Kaneki prestou atenção, sem querer, ao cheiro do lugar. Papel velho. Poeira. Cola de encadernação. Café que alguém tinha deixado esfriar numa caneca em cima do balcão. E o menino, Milo, que tinha cheiro de gente, de sabonete barato e de borracha de apagar.
+
+Nada no sebo cheirava a perigo. Mas havia uma coisa estranha, que ele tinha notado das outras vezes e ainda não sabia nomear. As pessoas daquela organização, os homens grandes que iam ao café, a senhora do andar de cima, tinham um cheiro que não combinava com nada. Não eram ghouls. Mas também não davam a ele a mesma sensação que os outros humanos davam, aquela fome que ele ainda estava aprendendo a ignorar.
+
+Milo era diferente. Milo era só um menino.
+
+Ryoko escolheu dois livros. Hinami escolheu três, depois devolveu um, depois pegou de volta. Quando foram pagar, Milo fez a conta no papel, errou, refez, e cobrou menos do que devia.
+
+**Milo:**
+
+— Primeiro dia da cliente, desconto. É regra.
+
+**Ryoko:**
+
+— Não precisa.
+
+**Milo:**
+
+— Precisa. Eu que inventei, mas é regra.
+
+Ryoko riu. Foi um riso curto, quase de surpresa, como se não estivesse acostumada a ouvir a própria risada.
+
+Na escada que levava ao andar de cima, uma mulher de cabelo grisalho preso num coque apareceu com uma pasta azul debaixo do braço. Leila. Olhou para Ryoko e para Hinami, fez um aceno simpático com a cabeça e continuou descendo para a rua com um guarda-chuva preto.
+
+Ao passar por Kaneki, parou meio segundo.
+
+**Leila:**
+
+— A chuva vai até de madrugada. Se precisarem de um guarda-chuva a mais, tem um balde deles atrás da porta. Ninguém volta para buscar.
+
+E saiu.
+
+### Na volta
+
+Atravessaram de volta para o Anteiku. Hinami levava os livros dentro do casaco para não molhar, apertados contra o peito.
+
+**Hinami:**
+
+— Eles foram legais.
+
+**Ryoko:**
+
+— Foram.
+
+Ryoko olhou para trás uma vez. O sebo, a luz amarela, o menino arrumando a prateleira que elas tinham desarrumado. Depois olhou para os prédios da rua, o de número três logo em frente, com uma janela acesa em quase todo andar, e as cortinas novas que tinham aparecido em várias delas nas últimas semanas.
+
+**Ryoko:**
+
+— Senhor Yoshimura comentou que tem gente nova no bairro.
+
+**Kaneki:**
+
+— Tem. Muita.
+
+**Ryoko:**
+
+— São perigosos?
+
+Kaneki pensou em Ghost, no túnel, na ambulância. Pensou em Soap derrubando a cadeira e pedindo desculpas para a cadeira. Pensou no menino que acabava de dar desconto porque tinha inventado uma regra.
+
+**Kaneki:**
+
+— Eu acho que não para a gente.
+
+Não era uma resposta completa. Ele sabia disso. Ryoko também.
+
+Na porta do Anteiku, Hinami parou e puxou a manga dele.
+
+**Hinami:**
+
+— Você me ensina as palavras do livro novo?
+
+**Kaneki:**
+
+— Ensino. Quando você vier.
+
+Ela fez que sim, muito séria, como quem fecha um contrato. Depois abriu o guarda-chuva amarelo, embora faltassem só três passos até o toldo.
+
+Kaneki ficou olhando as duas descerem a rua até sumirem na esquina. A chuva não parou. A luz do sebo continuou acesa.
+
+Pela primeira vez desde o hospital, ele sentiu que tinha feito alguma coisa útil com o que sabia antes de tudo mudar.
+
+<!-- fim do capítulo 22 -->
+
+## Capítulo 23 — Os investigadores
+
+### Escritório do Distrito 20
+
+O escritório da CCG no Distrito 20 ficava no terceiro andar de um prédio comum, entre uma agência de seguros e uma clínica dentária. Quem passasse na rua não saberia o que funcionava ali, a não ser pela placa discreta ao lado do elevador e pelo detector de metais logo depois da porta.
+
+Amon Koutarou chegou às sete e dez. Tinha dormido quatro horas, tomado banho frio e passado a camisa duas vezes porque a primeira não tinha ficado boa. Era assim todo dia.
+
+A sala dos investigadores era um retângulo de mesas cinza, arquivos de metal e um mapa enorme do distrito preso na parede com alfinetes de cores diferentes. Vermelho para ataques confirmados. Amarelo para desaparecimentos. Azul para avistamentos. Fazia três anos que alguém tinha prometido trocar aquilo por um sistema digital.
+
+Na mesa do fundo, já sentado, estava Mado Kureo.
+
+Mado era o tipo de homem que ninguém esquece depois de ver uma vez. Magro demais, cabelo branco e espetado, olhos que pareciam grandes demais para o rosto, sempre abertos, sempre se mexendo. Usava um sobretudo comprido mesmo dentro da sala e tinha uma maleta de metal encostada na perna da cadeira, onde ninguém mais podia tocar.
+
+Estava comendo um bolinho de arroz e lendo um relatório ao mesmo tempo, com o mesmo interesse pelas duas coisas.
+
+**Mado:**
+
+— Amon. Chegou cedo.
+
+**Amon:**
+
+— O senhor chegou antes.
+
+**Mado:**
+
+— Eu não fui embora.
+
+Amon não soube se era piada. Com Mado, quase nunca sabia.
+
+### O que um investigador acredita
+
+Amon tinha entrado na CCG porque acreditava numa coisa simples: alguém precisava ficar entre as pessoas e aquilo que as caçava. Não tinha uma história trágica para contar sobre isso. Não tinha perdido a família para um ghoul. Tinha crescido num orfanato, lido os jornais, visto as fotos das cenas, e decidido que se havia um trabalho que precisava ser feito, ele ia fazer direito.
+
+Mado era outra coisa. Mado tinha vinte anos de investigação, uma lista de casos encerrados que os novatos estudavam na academia e uma reputação que ia de "gênio" a "louco" dependendo de quem contava. Os outros investigadores do distrito evitavam almoçar com ele. Os superiores toleravam porque ele resolvia o que ninguém mais resolvia.
+
+Amon tinha sido designado parceiro dele havia pouco tempo. Ainda estava aprendendo o ritmo.
+
+Sentou na mesa ao lado e pegou a pilha de relatórios da noite.
+
+**Mado:**
+
+— Começa pelo de cima. É o mais interessante.
+
+### Três coisas fora do lugar
+
+O relatório de cima era sobre Rize Kamishiro.
+
+Amon conhecia o padrão. Uma ghoul que caçava no distrito havia meses, sem método, sem disfarce, deixando corpos onde não deveria. Os alfinetes vermelhos no mapa formavam quase uma trilha. O apelido interno era "a Devoradora", por causa do volume.
+
+E então, havia algumas semanas, a trilha tinha parado.
+
+Nenhum ataque novo com o mesmo padrão. Nenhum avistamento. Coincidia, mais ou menos, com o acidente da construção perto da estação, quando vigas de aço caíram de um guindaste e mataram uma mulher e feriram um estudante. A mulher morta não tinha documentos. O corpo tinha sido levado a um hospital da região e, segundo o relatório, havia uma inconsistência no registro de óbito que ninguém tinha conseguido esclarecer.
+
+**Amon:**
+
+— O senhor acha que era ela.
+
+**Mado:**
+
+— Eu acho que ghouls não param de comer porque ficaram satisfeitos. Ou ela morreu, ou ela se mudou, ou alguém mandou ela parar. Das três, só uma é ruim para nós.
+
+**Amon:**
+
+— Qual?
+
+**Mado:**
+
+— A terceira.
+
+O segundo relatório era sobre um túnel de pedestres sob uma ponte da avenida. Uma patrulha de rotina tinha encontrado, de madrugada, marcas no concreto que não pareciam de acidente. Sangue de mais de uma pessoa. Uma parede com rachaduras em forma de leque, como se alguma coisa pesada tivesse batido ali várias vezes. Um estudante universitário tinha sido levado ao hospital na mesma noite por uma ambulância chamada de um celular sem registro. A ficha dizia "agressão por desconhecidos". O estudante não lembrava de nada útil.
+
+Amon leu com atenção. Uma briga de ghouls. Possivelmente mais de um envolvido. E um humano que tinha sobrevivido, o que não era comum.
+
+**Amon:**
+
+— Quem chamou a ambulância?
+
+**Mado:**
+
+— Um homem grande, de máscara de pano, sotaque estrangeiro. Disse que era vizinho, foi junto na ambulância até o hospital e sumiu na recepção antes de alguém pegar o nome. O número de onde ligou não existe mais.
+
+Amon franziu a testa.
+
+**Amon:**
+
+— E o outro ferido? Tinha sangue de mais de uma pessoa.
+
+**Mado:**
+
+— Os paramédicos viram um segundo rapaz. Quando voltaram para buscar, não estava mais lá.
+
+Amon voltou à primeira parte da resposta.
+
+**Amon:**
+
+— O homem da máscara. Um ghoul não acompanha um humano ferido até o hospital.
+
+**Mado:**
+
+— Não. Um ghoul não faz isso. E um cidadão comum não some da recepção sem deixar nome.
+
+O terceiro relatório não era de crime nenhum. Era um resumo da prefeitura, desses que chegam à CCG por rotina porque alguém decidiu, anos atrás, que mudanças grandes de propriedade no distrito deviam ser informadas.
+
+Cinquenta prédios residenciais, todos de uma incorporadora que tinha falido no ano anterior, tinham sido comprados de uma vez por uma única empresa. Pagamento à vista. Contratos dos inquilinos mantidos sem alteração. Seiscentos apartamentos no total. A empresa compradora tinha um nome comprido e genérico, um registro recente e um endereço de escritório que era, curiosamente, o segundo andar de um sebo.
+
+Amon leu duas vezes.
+
+**Amon:**
+
+— Isso é com a gente?
+
+**Mado:**
+
+— Nada é com a gente até ser. Olha o mapa.
+
+Amon olhou. Mado tinha marcado os cinquenta prédios com alfinetes de uma cor que não existia no código da sala: verde. Estavam espalhados por todo o distrito, mas havia uma concentração perto do centro. Perto da estação. Perto do túnel. E um deles, o número três, ficava exatamente do outro lado da rua de um café chamado Anteiku.
+
+**Amon:**
+
+— O senhor acha que tem relação?
+
+**Mado:**
+
+— Eu acho que três coisas fora do lugar no mesmo bairro, no mesmo mês, são três coisas fora do lugar. Ainda não são uma coisa só. Mas eu gosto de saber onde elas estão.
+
+### A maleta
+
+No fim da manhã, Mado se levantou, vestiu as luvas e pegou a maleta de metal.
+
+**Mado:**
+
+— Vamos andar.
+
+Desceram até a rua. Mado andava rápido e olhava para tudo: janelas, latas de lixo, o jeito como as pessoas seguravam as sacolas. Amon tentava acompanhar o olhar dele e não conseguia.
+
+Passaram em frente a um prédio residencial baixo, na parte norte do distrito. Mado parou.
+
+**Mado:**
+
+— Faz algumas semanas, eu encerrei um caso aqui. Um ghoul macho, adulto. Discreto, cuidadoso, quase não deixava rastro. Tinha uma família.
+
+Amon esperou.
+
+**Mado:**
+
+— Uma companheira e uma filha. Ele morreu tentando fazer as duas fugirem. Não conseguiu, mas elas fugiram assim mesmo.
+
+Disse isso como quem fala do tempo. Depois bateu de leve com dois dedos na maleta de metal, que balançou pendurada na mão dele.
+
+Amon sabia o que havia dentro. Todo investigador sabia. As quinques eram feitas daquilo que os ghouls tinham de mais perigoso, e a CCG não desperdiçava material. Ele mesmo carregava uma, embora ainda não tivesse se acostumado com o peso.
+
+Mas havia alguma coisa no jeito de Mado tocar a maleta que o incomodou. Não era profissional. Era quase carinho.
+
+**Amon:**
+
+— E a mãe e a filha?
+
+**Mado:**
+
+— Ainda estão no distrito. Ghouls não têm família, Amon. Têm hábitos. E hábitos sempre levam de volta para o mesmo lugar.
+
+Amon não respondeu. Pensou numa menina que ele nunca tinha visto, com medo, escondida em algum apartamento do distrito, e se perguntou por que aquela imagem não combinava com os alfinetes vermelhos no mapa.
+
+Guardou a pergunta. Era o tipo de pergunta que um investigador da CCG não devia fazer em voz alta.
+
+### O café do outro lado
+
+Na volta, sem que Amon pedisse, Mado fez um desvio. Passaram pela rua do Anteiku.
+
+Era hora do almoço. O café estava com algumas mesas ocupadas. Do outro lado, o sebo tinha a porta aberta, e um menino magro varria a calçada com uma vassoura maior do que ele. Na frente do prédio número três, um caminhão azul descarregava caixas de papelão. Um homem enorme, de suéter azul, carregava três de uma vez.
+
+Mado diminuiu o passo, mas não parou.
+
+**Mado:**
+
+— Aquele caminhão vem toda semana. A mesma empresa. Sempre caixas. Sempre os mesmos homens.
+
+**Amon:**
+
+— Mudança?
+
+**Mado:**
+
+— Mudança termina, Amon.
+
+O homem do suéter azul olhou para a rua. Por um instante, Amon teve a impressão de que ele olhava diretamente para os dois. Depois o homem sorriu, um sorriso largo e sem malícia, fez um aceno de cabeça para ninguém em particular e entrou no prédio com as caixas.
+
+Mado continuou andando.
+
+**Mado:**
+
+— Anota o nome da empresa. Não abre investigação. Só anota.
+
+**Amon:**
+
+— Por quê?
+
+**Mado:**
+
+— Porque eu ainda não sei o que eles são. E eu não gosto de não saber.
+
+Amon anotou. No caderno, abaixo do nome da empresa, escreveu sem pensar muito: "Máscara de pano. Quem é?"
+
+Depois fechou o caderno e voltou com Mado para o escritório, onde o mapa da parede esperava com seus alfinetes vermelhos, amarelos, azuis e, agora, verdes.
+
+<!-- fim do capítulo 23 -->
+
+## Capítulo 24 — Os vizinhos misteriosos
+
+### O que Touka anotou
+
+Touka tinha um caderno. Não era um diário, ela odiaria que alguém chamasse assim. Era um caderno de capa preta, de papelaria barata, onde ela anotava coisas que precisava lembrar. Horários de turno. Datas de prova. Clientes que olhavam demais.
+
+Nas últimas semanas, uma página inteira tinha ficado para os vizinhos.
+
+O caminhão azul às terças e sextas. Os helicópteros pousando no prédio dezoito, sempre de noite, sempre sem barulho suficiente. O homem do suéter azul que carregava eletrodomésticos sozinho. O homem da máscara de pano que corria de madrugada pelos mesmos caminhos onde os ghouls do distrito caçavam, e que nunca tinha sido atacado. O homem de boina e barba que pagava café adiantado e pedia recibo escrito à mão. Os dois irmãos, o de casaco vermelho e o de casaco azul, que não cheiravam a comida nem a ghoul, e sim a ferro quente e pedra queimada.
+
+E Hide, no hospital, vivo. Graças a "um colega".
+
+No fim da página, ela tinha escrito com letra apertada: *Quantos são?*
+
+Não sabia. Era isso que a incomodava.
+
+### A pergunta direta
+
+Escolheu um sábado de manhã, quando o café ainda estava vazio e Price aparecia sozinho para buscar o quilo de grãos da semana.
+
+Ele chegou às nove e cinco, como sempre. Boina, barba, casaco escuro. Cumprimentou Yoshimura com a cabeça, cumprimentou Kaneki pelo nome, e foi até o balcão onde Touka já tinha deixado o pacote pronto.
+
+Ela não entregou.
+
+**Touka:**
+
+— Posso perguntar uma coisa?
+
+Price olhou para o pacote, depois para ela. Não pareceu surpreso. Pareceu, na verdade, alguém que estava esperando aquela conversa havia algum tempo.
+
+**Price:**
+
+— Pode.
+
+**Touka:**
+
+— Vocês compraram os prédios da rua.
+
+**Price:**
+
+— Compramos.
+
+**Touka:**
+
+— Quantos?
+
+**Price:**
+
+— Cinquenta.
+
+Ela não esperava que ele respondesse. Muito menos com o número. Ficou um segundo sem saber o que perguntar em seguida.
+
+**Touka:**
+
+— Pra quê?
+
+**Price:**
+
+— Para morar. Nosso pessoal precisava de um lugar. Os prédios estavam à venda, a incorporadora tinha quebrado, e quem já morava neles ia ser despejado se ninguém comprasse.
+
+**Touka:**
+
+— E vocês deixaram todo mundo ficar.
+
+**Price:**
+
+— Deixamos. Mesmo aluguel, mesmo contrato. Ninguém foi tirado de casa.
+
+Touka sabia que isso era verdade. Yoriko morava a duas quadras do prédio sete e tinha comentado na escola que a vizinha da avó, uma senhora que morava lá havia trinta anos, achou que ia perder o apartamento e não perdeu. Que o síndico novo tinha consertado o elevador em dois dias. Que o aluguel não subiu.
+
+**Touka:**
+
+— Vocês são da CCG?
+
+**Price:**
+
+— Não.
+
+**Touka:**
+
+— Da polícia?
+
+**Price:**
+
+— Não. Não trabalhamos com a polícia daqui, nem com a CCG, nem com o governo de vocês.
+
+*De vocês.* Touka guardou a expressão.
+
+**Touka:**
+
+— Então são o quê? Uma empresa?
+
+Price pensou antes de responder. Ela percebeu que ele estava escolhendo as palavras, não para enganar, mas para não dizer mais do que podia.
+
+**Price:**
+
+— Uma organização. Grande. Viemos de longe, e vamos ficar um tempo. A gente cuida dos nossos e tenta não atrapalhar ninguém. É o que eu posso dizer agora.
+
+**Touka:**
+
+— Agora.
+
+**Price:**
+
+— Agora.
+
+Ele estendeu a mão para o pacote de café. Touka hesitou, depois empurrou o pacote pelo balcão.
+
+**Price:**
+
+— Mais alguma coisa?
+
+**Touka:**
+
+— O homem da máscara de pano. Foi ele que levou o Hide pro hospital.
+
+Price não respondeu de imediato. Olhou para Kaneki, que tinha parado de secar uma xícara no meio do movimento.
+
+**Price:**
+
+— Foi.
+
+**Touka:**
+
+— Ele viu alguma coisa no túnel?
+
+**Price:**
+
+— Viu o rapaz machucado no chão. Chamou a ambulância. Foi junto até o hospital.
+
+Era uma resposta verdadeira e incompleta, e Touka sabia que ele sabia que ela sabia. Price pagou o café, guardou o recibo dobrado no bolso do casaco, fez um aceno para Yoshimura e saiu.
+
+Na porta, virou meio corpo.
+
+**Price:**
+
+— Se alguém aqui precisar de alguma coisa, o sebo tem um escritório no andar de cima. A senhora Leila atende quem aparecer. Qualquer pessoa.
+
+E foi embora.
+
+### O escritório do andar de cima
+
+Touka não foi naquele dia. Foi três dias depois, no intervalo entre a escola e o turno da tarde, com a mochila nas costas e a sensação de que estava fazendo uma coisa muito idiota.
+
+A escada do sebo era estreita e rangia. No alto havia uma porta de vidro fosco com uma placa de papel escrita à mão: *Administração. Pode entrar.*
+
+Ela entrou.
+
+A sala era menor do que imaginava. Duas mesas, um arquivo de metal, uma janela que dava para a rua e, do outro lado da rua, para a vitrine do Anteiku. Havia pastas azuis empilhadas em todas as superfícies, cada uma com um número na lombada. Um gato cinza dormia em cima de uma delas, a de número trinta e um.
+
+Leila estava atrás da mesa da janela, de óculos, preenchendo um formulário. Levantou os olhos.
+
+**Leila:**
+
+— Boa tarde. Você é a moça do café.
+
+**Touka:**
+
+— Sou.
+
+**Leila:**
+
+— Senta. Quer chá? Só tenho de saquinho, mas a água é boa.
+
+Touka não sentou. Ficou de pé perto da porta.
+
+**Touka:**
+
+— O senhor de boina disse que a senhora atende qualquer pessoa.
+
+**Leila:**
+
+— Atendo. O que você precisa?
+
+Touka não tinha preparado aquela parte. Olhou para as pastas. Para o gato. Para a janela, de onde dava para ver Kaneki limpando as mesas da calçada.
+
+**Touka:**
+
+— Eu queria saber quem vocês são.
+
+Leila tirou os óculos e os dobrou com calma.
+
+**Leila:**
+
+— Essa é a pergunta que todo mundo da rua faz. Os inquilinos perguntam, o pessoal da papelaria pergunta, o senhor da floricultura pergunta. Eu dou a mesma resposta para todo mundo, então vou te dar também, e você decide se acredita.
+
+Ela apontou para as pastas.
+
+**Leila:**
+
+— Cada pasta é um prédio. Dentro tem a lista dos moradores, os contratos, os problemas de encanamento, quem tem cachorro, quem precisa de rampa na entrada. Nós compramos os prédios para morar e decidimos que quem já morava não ia sair. Isso dá trabalho, e o trabalho é meu. Nós somos uma organização que veio de longe, temos muita gente, e a maior parte dessa gente só quer um lugar tranquilo para dormir entre um serviço e outro.
+
+**Touka:**
+
+— Que serviço?
+
+**Leila:**
+
+— Isso eu não posso dizer. Não é segredo por maldade. É segredo porque não é minha decisão.
+
+**Touka:**
+
+— Vocês são perigosos?
+
+Leila pensou.
+
+**Leila:**
+
+— Para quem machuca gente indefesa, alguns de nós são muito. Para o resto, não. A gente tem regras, e a primeira delas é não fazer mal a quem não fez mal a ninguém.
+
+Touka sentiu alguma coisa apertar no peito. *Quem não fez mal a ninguém.* Lembrou de Yoshimura dizendo a Kaneki que ninguém no Anteiku matava para comer. Pensou se essa regra valeria para eles. Pensou se essa mulher de óculos fazia ideia do que estava falando.
+
+Achou que não. Achou que talvez sim.
+
+**Touka:**
+
+— E se alguém tiver feito mal porque não tinha escolha?
+
+Leila olhou para ela por um tempo longo. Touka teve certeza de que tinha falado demais.
+
+**Leila:**
+
+— Aí é uma conversa que eu não sou a pessoa certa para ter. Mas é uma conversa que alguém aqui teria. Com calma. Sem pressa.
+
+Silêncio. O gato se espreguiçou em cima da pasta trinta e um e voltou a dormir.
+
+**Leila:**
+
+— Tem certeza de que não quer o chá?
+
+**Touka:**
+
+— Tenho turno.
+
+**Leila:**
+
+— Então volta outro dia. A porta fica aberta.
+
+### O tamanho das coisas
+
+Na descida, Touka parou no meio da escada. Pela janela do patamar dava para ver o telhado do prédio do lado e, mais longe, por cima dos outros telhados, o prédio dezoito com o heliponto pintado no topo. Havia um helicóptero lá. Escuro, de um modelo que ela não conhecia, parado com as pás imóveis.
+
+Cinquenta prédios. Seiscentos apartamentos. Caminhões. Helicópteros. Um homem de máscara que corria de madrugada sem medo. Dois irmãos que não cheiravam a nada que ela conhecesse.
+
+*Uma organização. Grande.*
+
+Ela tinha pensado em gangue, em empresa de segurança, em seita, em algum grupo rico com dinheiro demais. Nada disso explicava o tamanho. Nada disso explicava por que pessoas assim ficariam num bairro como aquele, comprando café num lugar como aquele, sendo gentis com os inquilinos de prédios velhos.
+
+E nada explicava por que ninguém da CCG tinha aparecido ainda.
+
+### O relatório da Touka
+
+À noite, depois de fechar, ela ficou na cozinha enquanto Yoshimura lavava as últimas xícaras.
+
+Contou tudo. Price, os cinquenta prédios, "não trabalhamos com o governo de vocês", Leila, as pastas, "para quem machuca gente indefesa, alguns de nós são muito". Contou da pergunta que tinha feito e se arrependido de ter feito.
+
+Yoshimura ouviu sem interromper. Secou a última xícara, guardou no armário, dobrou o pano.
+
+**Yoshimura:**
+
+— Ela respondeu com honestidade?
+
+**Touka:**
+
+— Acho que sim. Ela disse o que podia e disse que não podia o resto. Não inventou nada.
+
+**Yoshimura:**
+
+— E você? O que acha deles?
+
+Touka demorou.
+
+**Touka:**
+
+— Eu acho que eles sabem mais sobre a gente do que a gente sabe sobre eles.
+
+**Yoshimura:**
+
+— É possível.
+
+**Touka:**
+
+— E isso não te preocupa?
+
+Yoshimura apagou a luz da cozinha. O salão do Anteiku ficou iluminado só pela luz da rua, e pela vitrine dava para ver a placa do sebo, apagada, e no andar de cima, uma janela ainda acesa.
+
+**Yoshimura:**
+
+— Me preocupa, Touka. Mas há muitos anos eu aprendi a separar as coisas que me preocupam das coisas que me ameaçam. Até agora, eles só fizeram as primeiras.
+
+Ela pegou a mochila. Na porta, antes de sair, abriu o caderno de capa preta e escreveu embaixo de *Quantos são?*, com a mesma letra apertada:
+
+*Não sei. Mas eles não mentiram.*
+
+<!-- fim do capítulo 24 -->
