@@ -11,9 +11,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 2 concluída: 30/30 (31–60).
 - Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
 - Fase 3 incorporada à main pelo PR #288. Base da fase 4 em `ca346e6`.
-- Fase 4 em andamento com 27/30 capítulos (91–120).
-- Acumulado de 117/120 capítulos reescritos e conferidos.
-- Progresso geral de 117/150 capítulos do Arco 26.
+- Fase 4 concluída com 30/30 capítulos (91–120).
+- Acumulado de 120/120 capítulos reescritos e conferidos.
+- Progresso geral de 120/150 capítulos do Arco 26.
 - Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
@@ -139,6 +139,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 115 — O que a prisão não explica | 2037 | 1945 | Reescrito e conferido | `538a3a2` |
 | Capítulo 116 — A mesa de pedra | 1989 | 1933 | Reescrito e conferido | `e7f95a0` |
 | Capítulo 117 — O preço de uma fonte | 1869 | 1834 | Reescrito e conferido | `e7f95a0` |
+| Capítulo 118 — A vitória que não pertenceu a Hayden | 1841 | 1824 | Reescrito e conferido | `eb93cef` |
+| Capítulo 119 — O trecho sem registro | 1820 | 1802 | Reescrito e conferido | `eb93cef` |
+| Capítulo 120 — Uma Terra que ainda lutava | 2126 | 2196 | Reescrito e conferido | `eb93cef` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -391,6 +394,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **116** — O alarme e o movimento do ombro ligam a captura ao despertar. Distinguidos o desconhecimento da instalação e a UAC já vista no capítulo 104. Preservados Hayden, a primeira colaboração com VEGA, os dois arquivos, o cientista, as técnicas, os três sobreviventes de destino incerto e a perseguição a Olivia. A leitura duplicada retoma a cautela na Infinity.
 - **117** — O pacto verificável com Hayden e VEGA passa pelo operador da fundição, os relatórios e a válvula. Esclarecida a contagem dos quatro procurados e dos quatro encontrados sem inventar baixas. Mantidos o atalho da funcionária, a observação de Koneko, o paralelo com a PPDC do Arco 1 e a chegada de Olivia à torre.
 
+## Comparação editorial dos capítulos 118–120
+
+- **118** — A porta do elevador e a lembrança da primeira falha de VEGA dão peso ao resgate e à cópia. Preservados a torre, Lazarus, o Cyberdemon, a retirada médica, a Spider Mastermind e o uso da ligação por Hayden. A consulta a Chief e Shockwave contrasta a retirada forçada com o comando a bordo. A partida permanece distinta dos dois selos.
+- **119** — A linha interrompida separa a expulsão por Hayden da chegada à Terra. A distinção entre DOOM II e Eternal passa pelas redes da nova invasão. Preservados o técnico da rota aliada, a integração de VEGA, a porta, os limites da fortaleza e os sobreviventes sem sinal. As modificações do Atlan continuam posteriores. A escada e Arun preparam a estação do 120.
+- **120** — A luz da estação conduz da barcaça de Nilox à escada de Arun, à água, à escola e à triagem. Preservados a dúvida sobre a Terra natal, as 27 quadras, a sabotagem, os dois relatórios e o alerta do Ícone. A rota necessária para ajudar a Terra prepara Exultia no 121 sem antecipar as decisões dos outros sacerdotes.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -398,7 +407,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–90 e 118–150 idênticos byte a byte à base da fase 4 `ca346e6`.
+- Capítulos 1–90 e 121–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -427,6 +436,6 @@ O [plano da origem do Slayer](PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md) orienta 
 
 Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o selamento. O arco 25 retoma a Máquina Divina e Serrat. A lembrança do Atlan precede o DEUS IRAE de 160 metros visto em Hong Kong. O aprisionamento anterior ao despertar em Marte e o selo posterior a Davoth são episódios distintos.
 
-## Próximo capítulo da fase 4
+## Fechamento da fase 4
 
-Retomar pelo Capítulo 118 — A vitória que não pertenceu a Hayden. Conferir a transição do 120 ao 121 sem alterar o 121.
+Os capítulos 91–120 passaram de 80.842 para 82.513 palavras conforme a tabela. A fase 5 começa no capítulo 121 — A cidade que o reconheceu.
