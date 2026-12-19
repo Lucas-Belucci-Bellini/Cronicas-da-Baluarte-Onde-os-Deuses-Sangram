@@ -205969,61 +205969,77 @@ Antes daquela guerra toda, tinha havido uma escolha.
 
 ### Uma cadeira de frente para a janela
 
-Rias manteve a pergunta por um instante. O Slayer acabara de dizer que recebera uma ordem injusta antes de ir para Marte. A janela da sala protegida continuava mostrando o vale, mas aquela ordem tinha sido dada em outro lugar, por pessoas que ainda chamavam o Inferno de uma hipótese distante. Shockwave mantinha a Infinity na posição de observação e avisaria se qualquer rota de retirada mudasse. O Slayer não precisaria interromper a memória a cada leitura de sensor.
+Rias podia fazer a pergunta. Era por isso que ele esperava de pé, com a cadeira puxada. Mas, ao ver Slayer correr os olhos pelos assentos ocupados, ela se perguntou quantas daquelas pessoas já o teriam ouvido falar de Marte. Talvez uma ou outra, e mesmo assim, aos pedaços.
 
-Rias estava entre Akeno e Sirzechs. Issei ocupava o lugar perto da saída, porque Price pedira que deixassem livre o corredor central. Kiba e Koneko ainda podiam ver a indicação luminosa de retorno. Asia e Xenovia se acomodaram juntas. Azazel colocou o caderno sobre o colo e o manteve fechado. O Slayer ficou de pé por um instante, olhando cadeiras demais para uma história que antes só contava em fragmentos.
+De sua cadeira, entre Akeno e Sirzechs, via todos os amigos. Issei se ajeitara perto da saída, deixando o corredor central livre como Price pedira. Kiba e Koneko tinham à vista a seta iluminada que indicava o caminho de volta. Asia e Xenovia estavam juntas. Azazel descansou o caderno fechado no colo.
 
-**Slayer:**
-
-— Se eu começar pelo Inferno, vocês vão achar que eu sempre fui a pessoa que conseguem ver naquela janela. Não fui.
-
-Ele se sentou. A armadura suportou a cadeira reforçada sem fazer o ruído que fizera na sala de reunião. A falta daquela pequena piada deixou a voz dele mais nítida.
+Da janela vinha a luz do vale. Shockwave manteria a Infinity em posição de observação e avisaria a sala protegida se alguma coisa mudasse nas rotas de retirada. Pela primeira vez desde que haviam chegado, Slayer podia dar as costas aos sensores.
 
 **Slayer:**
 
-— Antes do título, eu sabia a hora de voltar para casa. Isso parece pouco quando se fala de mundos. Não era pouco para mim.
+— Se eu começar por esse lugar aí, vocês vão olhar pela janela e achar que eu sempre fui assim.
 
-Rias não perguntou o nome da casa nem pediu uma fotografia. Deixou a primeira lembrança tomar o espaço que ele escolhera.
+Sentou-se. A cadeira reforçada aguentou o peso da armadura sem um gemido sequer. Dessa vez, ao contrário do que acontecera na sala de reunião, ninguém teve motivo para rir.
+
+**Slayer:**
+
+— Antes de me chamarem de Slayer, eu sabia a que horas ia voltar pra casa. Sei que a gente estava falando do tamanho dos mundos e isso parece uma coisa à toa. Para mim, era importante.
+
+Rias podia ter pedido uma foto da casa. Queria muito ver o lugar onde ele vivia quando o Inferno ainda era uma hipótese tão remota. Esperou para ver o que ele escolheria mostrar.
 
 ### O dia em que nada aconteceu
 
-O que ele lembrou primeiro não foi uma batalha. Foi uma manhã comum: uma luz que entrava por uma persiana torta, a pia precisando de conserto, comida deixada tempo demais no fogo porque ele se distraíra com uma mensagem. O cheiro ainda lhe aparecia às vezes quando Soap esquecia uma panela, e nessas horas não era o Inferno que voltava à memória. Era aquela cozinha antiga.
+Às vezes, quando Soap esquecia uma panela no fogo, o cheiro de comida queimada levava Slayer de volta àquela cozinha.
+
+Era de manhã. A luz passava pelas frestas de uma persiana torta e ele ainda precisava dar um jeito na pia. Chegara uma mensagem, ele se distraíra com a leitura e, quando dera conta da panela, já era tarde.
 
 **Slayer:**
 
-— Eu tinha planos pequenos. Consertar coisas. Ver gente que eu adiava visitar porque achava que sempre haveria outra semana. Eu era bom em chegar cedo para uma missão e ruim em chegar cedo para o jantar.
+— Eu ia consertar a pia. Ia visitar umas pessoas que fazia tempo que eu não via. Se não desse naquela semana, tinha a outra. Engraçado. Pra uma missão eu sempre chegava adiantado. Pro jantar, nunca.
 
 **Issei:**
 
-— Então você já era teimoso antes de tudo.
+— Então a teimosia vem de antes.
 
 **Slayer:**
 
-— Pior. Eu achava que teimosia era o mesmo que saber o que estava fazendo.
+— Era pior. Eu achava que, se insistisse bastante, era porque sabia o que estava fazendo.
 
-A resposta arrancou um sorriso de Akeno. Não era o tipo de frase que o comandante teria dito quando o grupo o encontrara pela primeira vez na Infinity. Talvez tivesse pensado nela, mas agora deixava que os outros a ouvissem.
+Akeno sorriu. Talvez o comandante que os recebera a bordo da Infinity já fizesse esse tipo de piada consigo mesmo. Custava imaginar que, naquele primeiro dia, tivesse deixado escapar uma em voz alta.
 
-Ele contou sobre um colega que guardava ferramentas fora de ordem porque sabia onde cada uma estava; sobre discussões por música alta em um transporte; sobre Daisy, a coelha que precisava ser alimentada antes de ele sair. Não ofereceu nomes que ainda não queria entregar. Falou de gestos. Rias percebeu que os detalhes vinham com facilidade maior do que as datas. Uma vida não precisava ser exata ao segundo para ser real.
+As datas davam trabalho. Os hábitos dos outros vinham com uma facilidade que permitiu a Rias conhecer um pouco deles mesmo sem ouvir os nomes. Um colega guardava as ferramentas numa desordem absoluta e sabia onde encontrar cada uma. No transporte, o volume da música dava briga. E, antes de sair de casa, por mais cedo que fosse, ele tinha que alimentar Daisy, a coelha.
 
 **Asia:**
 
-— Você tinha gente esperando você voltar?
+— Tinha gente esperando você voltar?
 
-O Slayer olhou para as mãos. A pergunta não tinha armadilha. Ainda assim, foi a primeira que tornou difícil continuar.
+Slayer baixou os olhos para as mãos. Rias achou que tinha sido a pergunta mais simples até ali. Foi a primeira que ele teve dificuldade de responder.
 
 **Slayer:**
 
-— Tinha. Algumas pessoas eu via pouco e achava que isso podia esperar. Outras eu via sempre. Demorei para admitir que “sempre” era uma palavra que eu usava sem ter direito.
+— Tinha. Uns eu via de vez em quando. Eram os que podiam esperar até a semana que vem. Outros eu via sempre.
 
-Asia não pediu a lista de perdas. Ele agradeceu com um olhar breve e seguiu.
+Ele ainda olhava para as mãos.
+
+**Slayer:**
+
+— Levei muito tempo para admitir que eu não tinha o direito de dizer “sempre”.
+
+Asia deixou que ficasse por conta dele dizer quem tinha perdido. Slayer agradeceu com um olhar de relance.
 
 ### O que cabia num fim de tarde
 
-Issei voltou à lembrança de Daisy. Não pediu o nome; perguntou quem cuidava dele quando o Slayer saía. O comandante demorou mais a responder a isso do que à descrição da cozinha. Um vizinho tinha uma chave. Em algumas noites, o vizinho deixava um bilhete reclamando do horário, acompanhado de outro dizendo que o animal já comera. O Slayer guardara os bilhetes por um tempo porque eram uma forma de conversa que não exigia que nenhum dos dois admitisse preocupação.
+**Issei:**
+
+— E quando você saía, quem ficava com a Daisy?
+
+A cozinha tinha vindo inteira, de uma vez. Para falar do vizinho que tinha uma chave da casa, Slayer precisou de alguns instantes.
+
+Às vezes, quando voltava tarde da noite, encontrava um bilhete reclamando da hora. Junto vinha outro, avisando que Daisy já tinha comido. Guardara os bilhetes por um tempo. Era um jeito de conversarem sem que um precisasse confessar ao outro que andava preocupado.
 
 **Slayer:**
 
-— Eu sempre dizia que era só um favor. Ele dizia a mesma coisa. Se alguém faltasse, o outro perceberia antes do comando.
+— Eu dizia que era só um favor. Ele também. Mas, se um de nós sumisse, o outro ia dar pela falta antes do comando.
 
 **Asia:**
 
@@ -206031,31 +206047,35 @@ Issei voltou à lembrança de Daisy. Não pediu o nome; perguntou quem cuidava d
 
 **Slayer:**
 
-— Confiava. Fui entender a palavra direito quando já não podia deixar outra chave com ele.
+— Confiava. Fui entender direito o que era isso quando já não dava para deixar outra chave com ele.
 
-A frase ficou entre os assentos. Rias não quis preencher o que ele ainda não contara. Ele pediu água, e Asia estendeu a garrafa sem se levantar. No visor da sala, o titã que antes ocupava toda a borda da janela afastou-se lentamente. A distância entre os dois cenários pareceu ainda maior: lá fora, algo capaz de apagar um quarteirão com um passo; na lembrança, um homem irritado por ter de limpar uma tigela deixada no lugar errado.
+Slayer pediu água. Asia alcançou a garrafa sem precisar sair da cadeira. Enquanto ele bebia, Rias viu no visor da sala o titã se afastar devagar. Pouco antes, mal cabia na borda da janela. Um passo daquele bicho podia arrasar um quarteirão, e ela estava ali imaginando um homem mal-humorado porque alguém tinha deixado no lugar errado a tigela que ele precisava lavar.
 
-O Slayer explicou que sua rotina tinha pequenas disputas. Um colega achava que ele planejava cada turno com cuidado excessivo. Ele achava que o colega improvisava demais. Quando recebiam a mesma tarefa, a primeira meia hora era uma briga sobre o mapa, e a seguinte funcionava porque os dois tinham finalmente prestado atenção ao que o outro vira. A primeira vitória que lhe veio à cabeça não era militar: consertaram uma porta de garagem que emperrava, e o colega declarou que já podia usá-la sem pedir ajuda a ninguém. Ela emperrou de novo no dia seguinte.
+Também no trabalho havia quem perdesse a paciência com Slayer. Um colega jurava que ele gastava tempo demais planejando cada turno. Na opinião do fuzileiro, o colega deixava coisa demais para o improviso. Quando os escalavam juntos, passavam a primeira meia hora debruçados sobre um mapa, brigando. Na meia hora seguinte, já tinham reparado no que o outro vira e o serviço andava que era uma beleza.
+
+A primeira vitória dos dois que lhe ocorreu contar foi o conserto de uma porta de garagem. O colega chegou a anunciar que dali em diante ia poder abrir a porta sem ajuda de ninguém.
+
+No dia seguinte, ela emperrou.
 
 **Slayer:**
 
-— Ficamos do lado de fora na chuva, cada um dizendo que o outro tinha montado a peça ao contrário. A peça estava certa. A parede é que tinha cedido.
+— Ficamos os dois lá fora, tomando chuva, um acusando o outro de ter montado a peça ao contrário. A peça estava certa. A parede é que tinha cedido.
 
 **Kiba:**
 
-— E vocês avisaram o dono?
+— Vocês avisaram o dono?
 
 **Slayer:**
 
-— Depois de parar de discutir. Essa ordem importa.
+— Depois que a gente terminou de discutir. É importante que você saiba em que ordem aconteceu.
 
-Issei soltou uma risada curta. O Slayer acompanhou o som, mas continuou olhando para um ponto da mesa que não existia no presente. Rias percebeu que as recordações eram precisas onde a guerra costumava transformar pessoas em função. O vizinho não era um “civil protegido”. O colega não era apenas “apoio técnico”. Tinham modos de contrariá-lo que sobreviviam na voz dele.
+Issei soltou uma risada. Slayer riu junto, os olhos presos a um ponto da mesa, longe dali. Rias já o ouvira falar de civis e de companheiros de serviço. Agora conseguia ouvir na voz dele até o jeito que aqueles dois homens tinham de contrariá-lo.
 
-Sirzechs perguntou se, naquela época, o Slayer já imaginava que um dia comandaria gente de mundos diferentes. A resposta veio antes que o irmão de Rias terminasse a frase.
+Sirzechs quis saber se, naquele tempo, já se imaginava no comando de gente de mundos diferentes. A resposta atropelou o fim da pergunta.
 
 **Slayer:**
 
-— Eu mal conseguia combinar uma folga com três pessoas. Se alguém me dissesse que eu ia administrar vinte e sete quarteirões, uma nave e as reclamações de Deadpool, acharia que era punição por ter deixado a pia quebrada.
+— Eu mal conseguia combinar uma folga com três pessoas. Se me dissessem que um dia eu ia ter que dar conta de vinte e sete quarteirões, uma nave e as reclamações do Deadpool, ia achar que era castigo por ter deixado a pia quebrada.
 
 **Akeno:**
 
@@ -206063,179 +206083,199 @@ Sirzechs perguntou se, naquela época, o Slayer já imaginava que um dia comanda
 
 **Slayer:**
 
-— Agora alguém na manutenção sabe consertar a pia. Eu só preciso escutar quando me avisam que ela está quebrada.
-
-A resposta trouxe a Baluarte para dentro da lembrança sem apagar o mundo antigo. Price, pelo canal, disse que registraria aquilo como promessa de não tocar nas ferramentas da oficina. O Slayer respondeu que a promessa valia apenas para pias. Rias ouviu a troca e entendeu que a história que pedira não vinha de um homem isolado diante da janela. Havia pessoas no outro lado do comunicador que conheciam as pausas dele e sabiam quando uma brincadeira lhe dava espaço para continuar.
-
-### O soldado antes da lenda
-
-Antes de saber o que era um portal, ele aprendera a obedecer a ordens. Contou isso sem transformar a disciplina em defeito e sem chamá-la de virtude suficiente. Uma equipe precisava de coordenação. Também precisava de alguém capaz de perguntar quem ficaria do lado de fora quando uma porta fosse fechada.
-
-**Slayer:**
-
-— Eu gostava de tarefas claras. Verificar um corredor. Tirar gente de uma zona de risco. Voltar com o mesmo número que saiu. Uma ordem podia ser boa para isso. Podia também ser um jeito de alguém longe do perigo não ouvir o que acontecia no lugar.
-
-Sirzechs se inclinou. Como governante, conhecia a diferença entre uma ordem escrita e a rua onde ela terminava. Não interrompeu, mas o Slayer percebeu que a frase tinha chegado até ele.
-
-**Slayer:**
-
-— Eu não comecei lutando porque queria uma guerra sem fim. Queria fazer meu turno e voltar. Quando digo isso, parece que estou tentando diminuir o que veio depois. Não estou. É a parte que torna o resto pesado.
-
-Rias olhou pela janela. Uma sombra enorme avançava devagar entre as torres. Na lembrança que ele acabara de oferecer, não havia colossos. Havia uma pia defeituosa e alguém esperando por uma refeição. Ela entendeu por que ele começara ali.
-
-**Rias:**
-
-— Você ainda pensa nesse dia comum quando está em combate?
-
-**Slayer:**
-
-— Não durante cada golpe. Isso me mataria e talvez matasse alguém comigo. Penso quando paro. Durante muito tempo eu evitava parar por causa do que vinha junto.
-
-**Kiba:**
-
-— E agora?
-
-**Slayer:**
-
-— Agora tenho gente que me obriga a sentar e comer antes de responder a isso.
-
-Price, ouvindo pelo canal da sala, fez um ruído curto que podia ser concordância. Issei disse que a referência ao refeitório era evidente demais. O Slayer não negou.
-
-### A regra que ninguém escreveu
-
-Xenovia quis saber o que ele havia aprendido antes de encontrar qualquer criatura. O Slayer não respondeu com uma arma. Falou de uma retirada simulada na qual sua equipe completara o percurso dentro do tempo e, ainda assim, esquecera uma pessoa que devia representar um ferido. O instrutor deixou o relógio marcar o sucesso. Depois perguntou a cada um onde estava o colega.
-
-**Slayer:**
-
-— Eu soube repetir o tempo. Não soube repetir o lugar. O instrutor mandou que voltássemos pelo mesmo corredor sem olhar o mapa. Levamos mais tempo para achar uma pessoa sentada e esperando do que para atravessar o prédio inteiro na primeira tentativa.
-
-**Koneko:**
-
-— A equipe mudou o exercício?
-
-**Slayer:**
-
-— Primeiro, mudou a forma de conferir. Depois brigou pelo que devia contar como fim. A gente queria que a prova acabasse quando o último soldado cruzasse a linha. O instrutor queria que acabasse quando quem precisasse de ajuda também cruzasse. Ele ganhou a discussão.
-
-Koneko assentiu. No quadro ao lado da sala, Shockwave mantinha a contagem de todos os residentes da Infinity. A regra podia ter outra origem, mas o princípio era reconhecível. O Slayer não tentou reivindicar que a nave fora construída a partir daquela aula. Disse que precisara reaprender a mesma coisa muitas vezes, em mundos onde os nomes da linha final eram diferentes.
-
-**Sirzechs:**
-
-— Você contou isso a Price quando se conheceram?
-
-**Slayer:**
-
-— Não. Eu contava a versão bonita: nenhum homem deixado para trás. Price perguntou pelo procedimento. Eu achei a pergunta fria. Depois ele me mostrou o que acontece quando a frase não tem uma pessoa designada para contar.
-
-Price entrou no canal, sem imagem. Confirmou que a primeira discussão entre os dois tinha terminado com o Slayer exigindo uma busca adicional e Price exigindo um horário de retorno. Nenhum gostou da condição do outro. Uma médica apresentou o terceiro dado: quanto tempo um ferido conseguiria esperar por atendimento. A decisão final dependeu dos três.
+— Agora tem gente na manutenção que sabe consertar a pia. Minha parte é escutar quando me avisam que ela quebrou.
 
 **Price:**
 
-— Ele costuma contar a parte em que me chama de teimoso.
+— Vou registrar isso como uma promessa de manter as mãos longe das ferramentas da oficina.
 
 **Slayer:**
 
-— É a parte mais fácil de verificar.
+— Só vale pra pias, Price.
+
+Rias tinha até esquecido que o canal estava aberto. Na outra ponta havia gente que conhecia tão bem os silêncios daquele homem que sabia a hora exata de entrar com uma piada e dar a ele um pouco de fôlego.
+
+### O soldado antes da lenda
+
+Muito antes de ouvir falar em portais, o fuzileiro aprendera a obedecer. Gostava de saber onde estariam os companheiros quando precisasse deles. Gostava que pudessem contar com ele também.
+
+**Slayer:**
+
+— Eu me dava bem com tarefa clara. Conferir um corredor. Tirar gente de uma área de risco. Voltar com o mesmo número de pessoas que saiu. Uma ordem bem dada ajudava muito. Agora, quando mandavam fechar uma porta, alguém ali tinha que perguntar quem ia ficar do lado de fora. O sujeito que dava a ordem às vezes estava longe demais para ouvir.
+
+Sirzechs se inclinou na cadeira. Conhecia bem a distância que podia haver entre o papel onde assinava uma ordem e a rua onde ela ia ser cumprida. Slayer viu o movimento e dirigiu a ele as palavras seguintes.
+
+**Slayer:**
+
+— Eu queria cumprir meu turno e ir pra casa. Nunca quis uma guerra sem fim. Às vezes, quando digo isso, parece que estou diminuindo o que veio depois. É justamente o que torna tão difícil contar o resto.
+
+Uma sombra imensa passava devagar entre as torres lá embaixo. Rias começava a entender por que, com tudo aquilo diante dos olhos, ele fizera questão de levá-los primeiro a uma casa onde a pia precisava de conserto e alguém o esperava para o jantar.
+
+**Rias:**
+
+— Quando você está lutando, ainda pensa naquela manhã?
+
+**Slayer:**
+
+— A cada golpe? Eu ia acabar morto. E podia levar alguém comigo. Lembro quando paro. Passei muito tempo evitando parar, por causa do que vinha junto.
+
+**Kiba:**
+
+— E hoje?
+
+**Slayer:**
+
+— Hoje, antes de me deixarem responder a uma pergunta dessas, me obrigam a sentar e comer.
+
+Do comunicador veio um som breve que podia muito bem ser Price concordando. Issei comentou que todo mundo ali sabia como funcionavam as coisas no refeitório. Slayer nem tentou negar.
+
+### A regra que ninguém escreveu
+
+Xenovia quis saber o que ele já trazia do treinamento quando encontrou a primeira criatura. Slayer pediu que imaginasse uma equipe no fim de uma retirada simulada. Todos tinham atravessado o prédio no tempo previsto. O instrutor deixara o relógio registrar a vitória.
+
+Aí perguntara, um por um, onde estava o colega que fazia o papel de ferido.
+
+**Slayer:**
+
+— Eu sabia dizer o tempo certinho. Onde ele estava, não. O instrutor mandou a gente voltar pelo mesmo corredor, sem consultar o mapa. Levamos mais tempo para achar um homem sentado, esperando por nós, do que para atravessar o prédio inteiro da primeira vez.
+
+**Koneko:**
+
+— Mudaram o exercício?
+
+**Slayer:**
+
+— Primeiro a gente mudou o jeito de fazer a conferência. Depois foi uma briga para decidir quando a prova acabava. A gente queria que fosse na hora em que o último soldado cruzasse a linha. O instrutor queria esperar passar também quem precisasse de ajuda. Ele ganhou.
+
+Koneko assentiu, de olho no quadro em que Shockwave mantinha a contagem de todos os moradores da Infinity. Se a ideia viera daquela aula, Slayer não saberia dizer. Ele mesmo precisara aprender a lição muitas vezes. De um mundo para o outro, mudava o que se entendia por linha de chegada.
+
+**Sirzechs:**
+
+— Você contou isso ao Price quando se conheceram?
+
+**Slayer:**
+
+— Não. Contei a versão bonita. Nenhum homem deixado para trás. Ele quis saber como a gente fazia. Achei uma frieza da parte dele. Aí ele me mostrou o que acontece quando todo mundo conhece a frase e ninguém ficou encarregado de contar.
+
+Price voltou ao canal, só a voz. Na primeira discussão dos dois, Slayer exigira mais uma busca. Price insistira em marcar uma hora para equipe voltar. Nenhum dos dois gostara do que o outro exigia. Foi preciso uma médica dizer quanto tempo um ferido aguentaria esperar por atendimento. Só então, com a parte de cada um, puderam decidir.
+
+**Price:**
+
+— Ele costuma contar também a parte em que me chama de teimoso.
+
+**Slayer:**
+
+— É a mais fácil de comprovar.
 
 **Price:**
 
 — A médica também chamou.
 
-Akeno sorriu. Rias percebeu a diferença entre a regra antiga e sua aplicação na Infinity. No passado, o Slayer acreditara que vigiar pessoalmente cada saída bastava. Agora as funções se cruzavam: a equipe de busca, o médico, a ponte e os soldados da base terrestre tinham informações que um único comandante não podia reunir sozinho. Isso não tornava o primeiro soldado menos importante. Mostrava o quanto ele precisara mudar para que a frase sobre não deixar ninguém para trás pudesse resistir a uma operação real.
+Akeno sorriu. Rias pensou em quantas vezes vira Slayer ir conferir pessoalmente uma saída. Houve um tempo em que ele acreditava que isso bastava. Hoje, se precisasse mandar alguém de volta, ia querer ouvir a equipe de busca, o pessoal da enfermaria, a ponte e os soldados na base em terra. Na Baluarte, até para cumprir uma promessa de cinco palavras precisava daquela gente toda.
 
-O Slayer apoiou os cotovelos na mesa. Antes da primeira notícia sobre a fenda, não imaginara que a aula do corredor acabaria sendo medida em cidades. A lembrança simples ainda o incomodava porque ele conhecia o rosto da pessoa que tinham esquecido no exercício. Podia ter sido qualquer um, mas não era “qualquer um” quando finalmente a encontraram.
+Slayer apoiou os cotovelos na mesa. Na época do exercício, muito antes das primeiras notícias de uma fenda, teria achado absurdo imaginar que um dia teria de fazer aquela conta para cidades inteiras. E, mesmo depois de tantas cidades, ainda se incomodava ao lembrar do corredor.
+
+**Slayer:**
+
+— Podia ter sido qualquer um de nós. Mas eu conhecia a cara do sujeito que estava lá sentado quando a gente voltou. Ainda conheço.
 
 ### A ordem que o mandou para Marte
 
-O Slayer deixou a garrafa na mesa. A lembrança seguinte tinha um registro militar, mas ele não quis começar pelo documento. Começou pela rua. Sua unidade recebera uma ordem de abrir fogo contra civis. O oficial que a transmitiu não estava diante das pessoas que seriam atingidas. Na voz do rádio, a distância transformava rostos em uma área do mapa.
+Ele pousou a garrafa. Havia um registro militar do que acontecera depois. Pra contar a Rias que ordem recebera, preferiu começar pela rua.
+
+Os civis estavam ali, à vista da unidade. O oficial que mandou abrir fogo contra eles não estava de frente para aquelas pessoas. Pelo rádio, do jeito que ele falava, bem podia estar indicando uma área no mapa.
 
 **Slayer:**
 
-— Eu disse que não atiraria. Ele repetiu a ordem e mandou os outros prepararem as armas. Havia tempo para mais uma frase. Usei esse tempo para chegar até ele.
+— Eu disse que não ia atirar. Ele repetiu a ordem e mandou os outros prepararem as armas. Dava tempo de dizer mais uma coisa. Usei esse tempo para chegar até ele.
 
 **Kiba:**
 
-— Você o atacou.
+— Você atacou o oficial.
 
 **Slayer:**
 
-— Ataquei. Não vou chamar um soco de argumento. O que eu precisava impedir era a ordem. O que fiz depois disso também teve consequência para a unidade.
+— Ataquei. Dei um soco nele. Não vou chamar isso de argumento. Eu precisava impedir que cumprissem a ordem. E a unidade teve que lidar com o que eu fiz.
 
-Rias esperara que a história viesse como uma façanha simples. Ele a contou de outro modo. Um dos soldados ainda teve de avisar pelo rádio que o fogo fora suspenso. Outro precisou manter as armas voltadas para baixo enquanto todos discutiam quem tinha autoridade para substituí-lo. Nenhum civil fora transformado em inimigo por se encontrar no lugar errado, mas o problema não se resolvera no instante em que o oficial caiu.
+Na cabeça de Rias, a história terminava com o oficial no chão. Só que ainda tinha um soldado no rádio avisando que o fogo estava suspenso. Outro tivera de garantir que as armas continuassem abaixadas enquanto discutiam quem tinha autoridade para assumir o comando. E as pessoas que por pouco não tinham sido tratadas como inimigas, só por estarem ali, continuavam na rua.
 
 **Sirzechs:**
 
-— Se ele tivesse obedecido à sua recusa, você teria feito a mesma coisa?
+— Se ele tivesse aceitado a sua recusa, você teria batido nele?
 
 **Slayer:**
 
-— Não. Eu já tinha dito não. Queria que ele escutasse. Só que, quando mandou os outros atirar, a conversa passou a ter um prazo que não escolhi.
+— Não. Eu já tinha dito que não. Queria que me escutasse. Quando mandou os outros atirarem, foi ele quem decidiu quanto tempo a gente tinha pra conversar.
 
 **Akeno:**
 
 — Você se arrepende?
 
-O comandante olhou para ela antes de responder. Não tentou fabricar uma resposta inspiradora.
+Slayer olhou para ela. Demorou um pouco.
 
 **Slayer:**
 
-— De impedir os tiros, não. De achar que bastava derrubá-lo e o resto se arrumaria, sim. O soldado ao lado dele precisou tomar uma decisão sem ter recebido preparo para aquilo. Uma pessoa na rua não tinha como saber se o próximo oficial daria outra ordem. Eu sobrevivi ao relatório. Elas tiveram de sobreviver ao que a unidade faria depois.
+— De impedir os tiros, não. De achar que era só derrubar aquele homem que o resto se resolvia, sim. O soldado ao lado dele teve que tomar uma decisão para a qual ninguém tinha preparado o rapaz. E quem estava na rua, como ia adivinhar a ordem que o próximo oficial ia dar? Eu tinha que sobreviver ao relatório. Aquela gente tinha que sobreviver à minha unidade.
 
-Issei tinha ouvido histórias de pessoas que desobedeceram ordens ruins e viraram lenda na frase seguinte. Ali a frase seguinte era um turno de trabalho, a remoção do oficial e uma investigação. O Slayer fora transferido para Marte. Não pediu que o grupo tratasse o traslado como prêmio nem como martírio. Era uma punição e uma mudança de mundo. Aceitara a primeira sem deixar que ela definisse se a recusa fora certa.
+Issei conhecia histórias em que um homem desobedecia a uma ordem dessas e na frase seguinte já era uma lenda. No caso de Slayer, ainda havia um turno para cumprir, um oficial para afastar e uma investigação pela frente.
+
+A punição veio na forma de uma transferência. Mandaram o fuzileiro para Marte. Ele aceitou mudar de planeta. Continuava certo de que fizera bem em se recusar a atirar.
 
 ### Marte antes da ruptura
 
-Na instalação próxima às operações da UAC, os dias pareciam longos porque quase tudo se repetia. Ele verificava acesso, equipamento, rotas e comunicação. Os experimentos em Phobos e Deimos pertenciam a outra cadeia de decisões. Os fuzileiros recebiam avisos de segurança, não o quadro inteiro. A distância entre uma anotação técnica e a pessoa que teria de responder a uma falha viria a incomodá-lo mais tarde.
+Na instalação perto das operações da UAC, os dias custavam a passar. A cada turno, os mesmos acessos, equipamentos, rotas e comunicações para conferir. As decisões sobre as experiências em Phobos e Deimos passavam por outras mãos. Aos fuzileiros chegavam os avisos de segurança. Mais tarde, ia incomodá-lo saber quanta coisa podia ficar pelo caminho entre a anotação de um técnico e o aviso a quem teria de acudir numa emergência.
 
 **Azazel:**
 
-— Você sabia que estavam tentando abrir passagens?
+— Já sabia que estavam tentando abrir passagens?
 
 **Slayer:**
 
-— Sabia que havia experiências de transporte. Não sabia o que apareceria quando uma desse errado. Hoje eu consigo apontar sinais nos relatórios antigos. Na época, nenhum deles vinha escrito “Inferno”.
+— Sabia das experiências de transporte. O que ia sair de lá se alguma coisa desse errado, nem ideia. Hoje eu pego um relatório daqueles e vejo os sinais. Na época, nenhum vinha com a palavra “Inferno” escrita em cima.
 
 **Rias:**
 
-— Você perguntou?
+— Você chegou a perguntar?
 
 **Slayer:**
 
-— Perguntei o que minha equipe faria se uma rota deixasse de funcionar. Recebi um procedimento para evacuação. Era útil até o momento em que a rota do procedimento se tornou o problema.
+— Perguntei o que a minha equipe ia fazer se uma das rotas falhasse. Me deram um procedimento de evacuação. Serviu até o dia em que o problema passou a ser justamente a rota por onde a gente devia sair.
 
-Daisy não estava com ele no posto. Havia deixado cuidados combinados na Terra, e a distância reduzia a vida antiga a mensagens que nem sempre chegavam no mesmo dia. Às vezes uma fotografia da coelha vinha acompanhada de reclamações sobre um móvel roído. O Slayer guardou uma delas por mais tempo do que a ordem de transferência. Não contou isso para criar presságio; contou porque, mesmo num lugar que depois se tornaria o começo de uma guerra, ainda havia alguém tentando achar uma forma de mandar uma notícia comum.
+Daisy ficara na Terra, com os cuidados combinados antes da partida. De vez em quando, com um dia ou mais de atraso, chegava a Marte uma fotografia da coelha e, junto, a reclamação de que ela tinha roído algum móvel. Uma dessas fotos durou mais nas mãos de Slayer que a ordem de transferência. Mesmo a tamanha distância, alguém se dava ao trabalho de manter o fuzileiro a par do que se passava em casa.
 
 **Asia:**
 
-— Você pôde voltar para vê-la?
+— Deu tempo de voltar para ver a Daisy?
 
 **Slayer:**
 
-— Não antes de tudo mudar. E não vou dizer agora o que encontrei quando consegui. Ainda não chegamos lá.
+— Antes de tudo mudar, não. E o que eu encontrei quando consegui voltar... Essa parte eu vou deixar pra depois. Ainda não chegamos lá.
 
-Asia assentiu. Ele não devia a ela a pior parte no instante em que acabara de abrir a primeira. Rias percebeu que o homem à mesa marcava os limites do relato sem encerrar as perguntas. O Slayer continuou:
+Asia assentiu. Rias gostou de ver que ele podia dizer até onde queria ir e continuar ali, disposto a ouvir a pergunta seguinte.
 
 **Slayer:**
 
-— Um dia, a rotina terminou sem pedir licença. Primeiro veio a mensagem de Phobos. Depois a notícia de que Deimos não estava onde deveria. Eu não era a pessoa que desenhara aquelas máquinas. Era uma das que teria de atravessar a porta quando alguém parasse de responder.
+— Primeiro chegou a mensagem de Phobos. Depois avisaram que Deimos não estava mais onde devia. Eu não tinha desenhado nenhuma daquelas máquinas. Era um dos sujeitos que iam ter que passar pela porta quando o pessoal do outro lado parasse de responder.
 
-No canal da Infinity, Shockwave confirmou a posição da nave. A palavra “porta” continuava pequena diante do vale que mostrava a janela, mas era a palavra com que o fuzileiro podia começar.
+Shockwave confirmou a posição da Infinity. Diante do vale imenso, Rias tentou imaginar algo das proporções de uma porta. Era por ali que o fuzileiro tinha entrado naquela história.
 
 ### A janela ao fundo
 
-Na tela lateral, Shockwave informou que o titã mais próximo mantinha a rota. Nenhuma ameaça avançava para a nave. O Slayer fez sinal para que a comunicação da sala permanecesse aberta, mas não interrompeu a história. A capacidade de contar dependia daquela vigilância que ele não precisava executar sozinho.
+Na tela lateral, Shockwave informou que o titã mais próximo seguia no mesmo rumo. Nada ameaçava a nave. Sem perder o fio da conversa, Slayer fez sinal para manterem o canal aberto.
 
 **Slayer:**
 
-— Vocês perguntaram onde passei a maior parte do tempo. Estamos aqui. Mas o que me trouxe até este lugar começou onde ainda existiam ruas normais e pessoas fazendo planos para a semana seguinte. Se eu pular isso, conto a história de uma arma, não a minha.
+— Vocês queriam ver onde passei a maior parte do tempo. Aqui está. Só que o caminho até aqui começou numa rua comum, com gente fazendo planos pra semana seguinte. Se eu pular essa parte, vou contar a história de uma arma. A minha vocês vão ficar sem ouvir.
 
-Sirzechs pensou no modo como chamara o Submundo de paraíso em comparação com o vale. A palavra fora uma tentativa de proteger a irmã do horror que ela descrevia. Agora reconhecia que mesmo um homem capaz de atravessar aquele horror carregara consigo algo tão simples quanto querer voltar para casa. Não era um mito que surgira pronto do Inferno.
+Sirzechs se lembrou de ter chamado o Submundo de paraíso em comparação com aquele vale. Ao ouvir a irmã descrever o horror que vira, tentara, com aquela palavra, pôr alguma distância entre Rias e o Inferno. E o homem que tanto tempo vivera ali também conhecera o conforto de saber que no fim do dia ia para casa.
 
 **Sirzechs:**
 
-— Você pode continuar quando quiser. Não estamos contando seus minutos.
+— Continue quando quiser. Ninguém aqui está contando os seus minutos.
 
-O Slayer soltou o ar. Olhou uma última vez para a imagem da própria armadura refletida no vidro e começou a explicar o chamado que enviara sua unidade a Phobos. Antes de ser uma guerra entre mundos, fora um pedido de socorro sem resposta.
+Slayer soltou o ar. Olhou mais uma vez o reflexo da armadura no vidro e voltou ao chamado que levara sua unidade a Phobos.
+
+Antes que houvesse uma guerra entre mundos, alguém pedira socorro. E agora ninguém respondia.
 
 <!-- fim do capítulo 103 -->
 
@@ -206243,185 +206283,267 @@ O Slayer soltou o ar. Olhou uma última vez para a imagem da própria armadura r
 
 ### Uma lua que ainda aparecia no mapa
 
-O Slayer não precisou pedir que Shockwave apagasse a janela. Deixou a planície infernal atrás de si enquanto falava de um lugar onde as pessoas ainda usavam uma tela para verificar se uma lua estava no céu.
+Atrás de Slayer, a planície ia até onde a vista alcançava. Ele poderia ter pedido a Shockwave que escurecesse a janela. Deixou-a como estava e falou de outra tela, bem menor, na qual os homens procuravam uma lua.
 
 **Slayer:**
 
-— Deimos sumiu dos instrumentos. Não foi um aviso poético. A equipe responsável procurou um corpo celeste e encontrou uma ausência onde devia haver uma instalação inteira. Pouco depois, Phobos pediu socorro. Meu grupo recebeu ordem de ir até lá.
+— O aviso demorou a chegar até nós. Quando Phobos pediu socorro, Deimos já tinha sumido dos instrumentos. A equipe que cuidava daquilo procurou um corpo celeste inteiro, com uma instalação em cima. Onde devia estar a lua, nada. A outra ainda aparecia no mapa. Foi pra lá que mandaram a minha unidade.
 
-Azazel abriu o caderno. Queria perguntar o que os cientistas haviam concluído sobre a experiência de transporte. O Slayer levantou uma mão antes que ele começasse.
-
-**Slayer:**
-
-— Sei mais agora do que sabia dentro da nave. Posso falar das duas coisas, mas não vou fingir que a segunda estava na minha cabeça quando a porta abriu.
-
-Azazel fechou o caderno pela metade. Aceitou a distinção. Rias perguntou o que o fuzileiro podia ver da aproximação. O Slayer lembrou de luzes de emergência numa plataforma que deveria responder à chamada, de um corredor vazio e da irritação de perceber que seus colegas ainda repetiam o protocolo de entrada enquanto ninguém do outro lado confirmava a posição dos feridos.
+Azazel abriu o caderno. Queria saber a que conclusão tinham chegado os cientistas responsáveis pelas experiências de transporte. Slayer ergueu a mão.
 
 **Slayer:**
 
-— Não chegamos para limpar o Inferno. Chegamos para encontrar gente da base. Eu queria nomes, números, uma rota de saída. Recebi um mapa antigo e um canal que falhava a cada três chamadas.
+— Hoje eu sei coisas que não sabia a caminho de Phobos. Posso contar também o que descobri depois, se quiser. Só não vá achar que eu estava com tudo isso na cabeça quando a porta se abriu.
 
-O grupo se dividiu para entrar na instalação. Ele ficou na posição externa com a tarefa de proteger a retirada. Não era uma tarefa menor: se a equipe precisasse sair às pressas, alguém teria de manter aquela passagem aberta. No rádio, ouviu primeiro relatórios desconexos. Uma porta não respondia; um setor tinha sido isolado; alguém encontrara sangue onde a lista dizia que não havia pessoal de turno. Depois vieram sons que nenhum deles soube classificar a tempo.
+Azazel aceitou a ressalva e fechou o caderno até a metade. Rias pediu que ele contasse o que dava para ver da nave durante a aproximação.
+
+Luzes de emergência na plataforma. Um corredor deserto. E, dentro da nave, para irritação do fuzileiro, os companheiros repetindo o protocolo de entrada enquanto o pessoal da plataforma, que já devia ter respondido à chamada, não dizia nem onde estavam os feridos.
+
+**Slayer:**
+
+— A gente tinha vindo buscar o pessoal da base. Ninguém ali estava se preparando para limpar o Inferno. Eu queria nomes, quantos eram, por onde dava para sair com eles. Me passaram um mapa velho e um canal que falhava uma vez a cada três chamadas.
+
+A unidade se dividiu na entrada. Coube a ele ficar do lado de fora. Se o grupo precisasse sair correndo, era bom que encontrasse a passagem livre na volta.
+
+A princípio ainda dava para entender os recados que chegavam aos pedaços. Uma porta não respondia. Tinham isolado um setor. Havia sangue num lugar onde, segundo a escala, ninguém trabalhava àquela hora.
+
+Os sons que vieram em seguida, ninguém conseguiu identificar a tempo.
 
 **Kiba:**
 
-— Você entrou sem ordem?
+— Foi aí que você entrou? Sem ordem?
 
 **Slayer:**
 
-— Esperei a confirmação de retirada. Não veio. Chamei três vezes. Na última, ouvi uma voz tentando dizer o número do corredor e outra coisa por cima. Entrei porque o plano de saída só servia se ainda houvesse alguém vivo para usá-lo.
+— Esperei a confirmação da retirada. Não veio. Chamei três vezes. Na última, alguém tentou me passar o número de um corredor. Ouvi outra coisa por cima da voz. De que ia adiantar manter a saída livre se não sobrasse ninguém vivo pra usar?
 
-Ele disse isso sem transformar a decisão em bravata. Antes de avançar, marcou a porta que deveria continuar livre, conferiu a munição e avisou ao posto externo por onde passaria. Foi a última troca de informações completa que teve com a própria equipe naquela operação.
+Antes de entrar, o fuzileiro marcou a porta que devia permanecer desimpedida, conferiu a munição e avisou ao posto externo por onde ia passar. Até o fim daquela operação, nunca mais conseguiu trocar uma mensagem inteira com a própria equipe.
 
 ### O corredor não respondia
 
-O primeiro corpo estava atrás de uma mesa, como se a pessoa tivesse procurado abrigo de algo que entrara pelo teto. O uniforme permitiu identificar o setor, não o nome. O Slayer se ajoelhou para encontrar uma placa de acesso. Ainda segurava a peça quando ouviu passos vindos da sala seguinte. Eram passos humanos, mas sem a pausa de quem vê um companheiro armado à frente.
+Atrás de uma mesa encontrou o primeiro corpo. Pela posição, a pessoa parecia ter tentado se abrigar de alguma coisa que descia do teto. O uniforme dizia em que setor trabalhava. O nome, ninguém saberia por ele.
+
+Ajoelhou-se à procura de uma placa de acesso. Ainda estava com a peça na mão quando ouviu passos na sala ao lado. Reconheceu o andar de um homem. Estranhou que o sujeito, ao dar de cara com um companheiro armado, não hesitasse nem por um instante.
 
 **Slayer:**
 
-— Chamei. Ele virou. Vi o rosto de alguém que podia ter trabalhado ali naquela manhã. O que me olhou de volta já não procurava ajuda.
+— Chamei. Ele virou o rosto. Podia muito bem ter vindo trabalhar naquela manhã. Mas o que olhou pra mim já não estava ali pedindo ajuda.
 
-Rias se endireitou na cadeira. Conhecia possessões e alterações de corpo. A diferença estava em ouvir um homem que ainda não tinha palavras para aquilo contar o instante em que precisou decidir se aquele trabalhador era recuperável. O Slayer não respondeu à pergunta antes que ela fosse feita.
+Rias se aprumou na cadeira. Conhecia possessões, sabia de transformações que podiam acontecer a um corpo. Tinha palavras para aquilo que o fuzileiro ainda tentava entender quando precisou decidir se dava para salvar o homem.
 
 **Rias:**
 
-— Você tentou falar com ele outra vez?
+— Você tentou falar com ele de novo?
 
 **Slayer:**
 
-— Tentei. A coisa avançou. Eu recuei até a porta, porque ainda queria uma saída para nós dois. Quando ele ergueu a arma de um guarda morto e apontou para mim, deixei de ter tempo para mais uma tentativa.
+— Tentei. Aquilo veio na minha direção. Fui recuando até a porta. Ainda queria dar um jeito de sairmos os dois dali. Aí ele levantou a arma de um guarda morto e apontou para mim. Acabou o tempo.
 
-O disparo que o derrubou ecoou no corredor estreito. O Slayer voltou até ele, verificou respiração e pulso mesmo depois de ver o ferimento. Só então recolheu o cartão que lhe permitiu acessar a sala de controle. Não chamou aquilo de vitória. A porta da frente continuava aberta; a chamada dos colegas continuava sem resposta.
+O estampido do tiro que o derrubou reverberou no corredor estreito. Mesmo vendo o estrago que fizera, o fuzileiro voltou e se abaixou junto ao homem. Conferiu a respiração. Procurou o pulso.
 
-Perto do controle, encontrou painéis que exibiam registros da pesquisa da UAC. Havia rotas de transporte entre as duas luas, portas abertas onde não deveria existir caminho e avisos automáticos substituindo operadores que não respondiam. As telas tinham nomes para as falhas: instabilidade, transferência incompleta, perda de sincronização. Nenhum nome explicava o que andava pelos corredores.
+Só então recolheu o cartão que lhe daria acesso à sala de controle. Continuava com uma porta aberta na entrada da base e sem resposta dos companheiros.
+
+Perto da sala, os painéis exibiam os registros da pesquisa da UAC. Havia rotas de transporte entre as duas luas e portas abertas onde, até então, não existia caminho. Na falta dos operadores, mensagens automáticas davam nome a cada falha. Instabilidade. Transferência incompleta. Perda de sincronização.
+
+Nada nos painéis explicava o que andava pelos corredores.
 
 **Issei:**
 
-— Na primeira vez, você achou que era uma arma criada pela UAC?
+— Naquela hora você achou que a UAC tinha criado uma arma?
 
 **Slayer:**
 
-— Pensei que tivessem aberto uma coisa que não conseguiam fechar. Não sabia se a tinham criado. Ainda não sei usar uma frase curta que absolva quem continuou a experiência depois dos primeiros sinais.
+— Achei que tinham aberto alguma coisa e não estavam dando conta de fechar. Se tinham criado aquilo, eu não sabia. Agora, mesmo que não tivessem criado, como é que se desculpa quem viu os primeiros sinais e decidiu tocar a experiência adiante? Até hoje não sei.
 
-Sirzechs percebeu que o comandante não estava tentando fazer de todo pesquisador um cúmplice. Mais tarde conheceria gente da UAC que tentara impedir o desastre; naquele momento, a distinção não lhe devolvia o grupo desaparecido. Ele precisava de uma rota e de uma voz que respondesse.
+Sirzechs reparou no cuidado com que Slayer atribuía a responsabilidade pela decisão. Mais tarde o fuzileiro conheceria gente da UAC que tinha tentado impedir o desastre. Em Phobos, o que queria daqueles painéis era um caminho até os companheiros e, de preferência, uma voz que respondesse quando ele chamasse.
 
 ### O primeiro inimigo que não fora humano
 
-A criatura apareceu na passagem de manutenção. Tinha membros compridos demais para a abertura e uma pele que refletia a luz vermelha do alarme. Não era uma pessoa alterada. O Slayer a ouviu antes de vê-la: unhas tocando a parede de metal, respiração que parecia vir de dois lugares, o som úmido de algo arrastado atrás do corpo.
+Primeiro vieram as unhas, raspando o metal da parede. Depois uma respiração que o fuzileiro juraria ouvir em dois lugares ao mesmo tempo e o ruído molhado de alguma coisa arrastada atrás do corpo.
+
+A criatura surgiu na passagem de manutenção, membros compridos demais para o vão, a pele reluzindo sob a luz vermelha do alarme. Dessa vez ele soube de imediato que aquilo nunca tinha sido gente.
 
 **Slayer:**
 
-— Eu não sabia o nome. Não precisava dele para entender que ela já tinha atravessado a porta da base. Atirei. A primeira rajada não parou a aproximação. A segunda abriu espaço para passar.
+— Não fazia ideia de como se chamava aquele bicho. Mas já tinha passado pela porta da base e vinha na minha direção. Atirei. Continuou vindo. Na segunda rajada, consegui espaço para passar.
 
-O sangue da criatura escureceu o piso e começou a corroer a tinta de uma faixa de segurança. O Slayer se afastou do líquido, mas a manga roçou na borda. Quando olhou, o tecido tinha perdido a camada externa. A armadura que usava naquela época era equipamento de fuzileiro, feita para riscos conhecidos. Não havia uma Praetor para resistir por ele.
+O sangue escureceu o chão. Onde alcançou a faixa de segurança, começou a comer a tinta. O fuzileiro se afastou, mas a manga roçou de leve na borda da poça. Quando virou o braço para olhar, tinha perdido a camada de fora do tecido.
 
-O corredor de manutenção dava acesso a uma área de armazenamento. Ele encontrou uma caixa de suprimentos quase vazia, duas ferramentas úteis e um comunicador sob a mão de um soldado morto. A bateria ainda tinha carga. No registro, a última mensagem do homem não era uma frase heroica. Ele perguntara onde estavam os outros. O Slayer repetiu a pergunta no próprio canal e anotou o número do setor.
+O que vestia naquele tempo era a armadura de um fuzileiro, feita para aguentar os perigos que os homens conheciam. Ainda estava muito longe de receber a Praetor.
+
+Ao fim do corredor de manutenção, numa área de armazenamento, achou uma caixa de suprimentos quase vazia, duas ferramentas que podiam servir e, debaixo da mão de um soldado morto, um comunicador. A bateria ainda tinha carga. Deu para ouvir a última mensagem que o homem enviara. Queria saber onde estavam os outros.
+
+O fuzileiro fez a mesma pergunta no seu canal e anotou o número do setor.
 
 **Asia:**
 
-— Você encontrou alguém da sua unidade?
+— Chegou a encontrar alguém da sua unidade?
 
 **Slayer:**
 
-— Encontrei sinais deles. Uma porta forçada para abrir, munição recolhida de um armário, uma marca de sangue na altura de um ombro. Não vou dizer que vi cada morte. Quando não sei o que aconteceu com alguém, não tenho o direito de escolher um fim só para a história ficar completa.
+— Achei sinais de que tinham passado por ali. Uma porta aberta à força. Tinham levado munição de um armário. Havia uma marca de sangue na altura do ombro. Eu não vi cada um deles morrer, Asia. Quando não sei o que aconteceu com um companheiro, não cabe a mim escolher como ele acabou só para vocês ouvirem a história até o fim.
 
-Uma luz no painel mudou de âmbar para vermelho. O mapa de evacuação da instalação mostrava a saída que ele deixara aberta. Uma segunda marca apareceu atrás dela. Algo estava tentando alcançar o ponto externo. O Slayer correu de volta, encontrou a passagem bloqueada por destroços e ouviu pelo rádio que o posto recuava. Pediu que confirmassem o número de pessoas que ainda tinham com eles. A resposta veio incompleta. Uma nova interferência cortou a transmissão.
+No painel, uma luz passou de âmbar a vermelha. O mapa de evacuação ainda mostrava a saída que deixara livre. Um segundo ponto apareceu atrás dela. Alguma coisa tentava alcançar o posto lá fora.
+
+Correu de volta. Encontrou a passagem entupida de destroços e ouviu no rádio que o posto recuava. Pediu uma contagem de quantas pessoas ainda estavam com eles. No meio da resposta, a interferência voltou a tomar o canal.
 
 **Slayer:**
 
-— Foi a primeira vez em que tive de escolher sem poder ver os dois lados. Podia tentar arrancar os destroços e voltar para uma porta que talvez já estivesse tomada. Podia seguir o rastro da equipe e procurar outra saída. Escolhi continuar atrás deles. Durante muito tempo me perguntei se alguém esperou por mim na primeira porta.
+— Pela primeira vez eu tinha que escolher sem conseguir ver dos dois lados. Podia tirar o entulho e dar de cara com a porta já tomada. Podia continuar no rastro do meu grupo e procurar outra saída. Fui atrás deles.
 
-Rias olhou para a sinalização de retirada da Infinity. A nave tinha redundância, equipes e gente designada a contar cada passageiro. O fuzileiro da lembrança tinha um mapa que deixara de representar o prédio. A diferença não diminuía sua escolha; explicava por que ele não aceitava hoje um relatório que chamasse uma pessoa desaparecida de detalhe.
+A seta de retirada da Infinity brilhava à vista de Rias.
+
+**Slayer:**
+
+— Passei muito tempo me perguntando se alguém ficou me esperando naquela primeira porta.
+
+Na nave, se uma rota falhasse, havia outras. Havia equipes a postos e gente encarregada de conferir cada passageiro. Ele tivera um mapa que já nem correspondia ao prédio. Rias entendia melhor por que, num relatório que passasse pelas mãos dele, uma pessoa desaparecida jamais podia entrar como detalhe.
 
 ### A sala dos nomes
 
-O corredor seguinte terminava num posto de segurança. A porta estava fechada por dentro, e um vidro estreito deixava ver dois uniformes imóveis. O Slayer chamou pelo rádio. Nenhuma resposta. Bateu no metal, identificou a unidade e disse que abriria quando a energia voltasse. Um dos homens levantou a cabeça. Por um instante pareceu reconhecer a voz. Então bateu a testa contra o vidro, uma vez, duas, sem desviar os olhos.
+O corredor seguinte dava num posto de segurança trancado por dentro. Pela estreita faixa de vidro na porta, o fuzileiro distinguiu dois uniformes imóveis. Chamou pelo rádio. Silêncio.
+
+Bateu no metal, identificou a unidade e avisou que abriria a porta assim que voltasse a energia.
+
+Um dos homens ergueu a cabeça. Por um instante, pareceu reconhecer a voz dele. Então bateu com a testa contra o vidro.
+
+Uma vez. Duas. Sem tirar os olhos do fuzileiro.
 
 **Slayer:**
 
-— Eu conhecia aquele homem de vista. Sabia que guardava a fotografia de alguém no armário. O uniforme não me dizia se ainda havia alguém dentro dele capaz de escutar. Isso tornou a porta pior do que a criatura da manutenção.
+— Eu conhecia aquele sujeito de vista. Sabia até que tinha uma fotografia de alguém guardada no armário. Agora eu estava ali, olhando aquele uniforme, sem saber se o homem lá dentro ainda podia me ouvir. Custou mais ficar diante daquela porta do que encarar o bicho da manutenção.
 
-Ele não abriu. Não podia deixar os dois alcançarem o ponto de retirada que ainda tentava proteger. Fez uma marca na moldura para que outra equipe soubesse que havia pessoas transformadas atrás dela e procurou o terminal do posto. O registro de pessoal mostrava os nomes, os horários de entrada, as chamadas que ninguém respondera. Também mostrava um aviso de “normalidade restabelecida” emitido minutos depois do pedido de socorro. O Slayer releu o horário. A frase fora produzida quando a base já estava em silêncio.
+Deixou a porta fechada. Se os dois saíssem, podiam alcançar o ponto de retirada que ainda tentava proteger. Marcou a moldura para avisar a próxima equipe das pessoas transformadas e procurou o terminal do posto.
+
+Na tela, os nomes, os horários de entrada, as chamadas sem resposta. Poucos minutos depois do pedido de socorro, um aviso de “normalidade restabelecida”.
+
+O fuzileiro leu a hora outra vez. Quando deram a situação por resolvida, já não se ouvia uma voz na base inteira.
 
 **Akeno:**
 
-— Foi um sistema automático?
+— A mensagem era automática?
 
 **Slayer:**
 
-— Era uma confirmação que alguém tinha programado para aparecer se o terminal não recebesse uma resposta contrária. Parecia uma pessoa declarando que estava tudo bem. Era só um relógio contando o tempo errado.
+— Alguém programou o terminal para dar o aviso se, passado certo tempo, ninguém dissesse o contrário. Parecia que uma pessoa tinha acabado de informar que estava tudo bem. O que tinha acabado era o prazo.
 
-Shockwave observou, pelo canal, que a Infinity usava confirmações automáticas. O Slayer concordou. A lição não era abandonar máquinas; era saber o que cada sinal realmente provava. Um marcador sem oposição não equivalia a um trabalhador vivo na sala. Na nave, havia operadores capazes de contestar a tela e abrir uma busca. Em Phobos, a tela servira durante minutos como desculpa para não enviar outra equipe.
+Shockwave lembrou pelo canal que a própria Infinity usava confirmações automáticas.
 
-Sirzechs perguntou por que o fuzileiro anotara nomes se ainda tentava sair. Ele respondeu que uma lista poderia impedir que dois homens desaparecessem sob uma categoria genérica: “postos perdidos”. Também precisava que os colegas do lado de fora soubessem qual porta manter fechada se chegassem antes dele. Pegou um cartão, escreveu os nomes e o código da sala, prendeu-o à grade de acesso.
+**Slayer:**
+
+— E faz bem em usar. Agora, se a máquina disser que ninguém contestou o aviso, você dá por certo que o operador está vivo na sala?
+
+Na Infinity havia quem pudesse discordar do que via na tela e mandar uma equipe à procura do homem. Em Phobos, durante minutos preciosos, a mensagem servira de desculpa para adiar o envio de mais gente.
+
+**Sirzechs:**
+
+— Você ainda estava tentando sair. Por que parou para anotar os nomes?
+
+**Slayer:**
+
+— Porque, se escrevessem “postos perdidos”, lá se iam dois homens. E, se o pessoal de fora chegasse antes de eu voltar, precisava saber qual porta manter fechada.
+
+Escreveu os dois nomes e o código da sala num cartão e prendeu-o à grade de acesso.
 
 **Issei:**
 
-— Você voltou para eles?
+— Você voltou pra buscar os dois?
 
 **Slayer:**
 
-— Voltei àquela parte da base. O que encontrei já não me deu a opção que eu queria naquela primeira passagem. Não preciso transformar a decisão de não abrir em certeza sobre tudo que aconteceu depois.
+— Voltei àquela parte da base. Quando cheguei, já não dava para fazer o que eu queria na primeira vez que passei ali. Eu sei por que deixei a porta fechada, Issei. Não sei tudo o que aconteceu depois.
 
-O vidro da sala se estilhaçou atrás dele quando avançou para o setor seguinte. O alarme não tinha energia suficiente para soar, mas o impacto chegou ao corredor. O Slayer correu até um painel de contenção e fechou uma barreira intermediária. Ela desceu torta, deixando um vão perto do piso. Os passos dos homens alcançaram a grade. Ele podia ouvi-los mover a trava sem a precisão que tinham em vida. Não disparou através do metal: a barreira ainda os separava, e atrás deles havia caixas de suprimento de que outra equipe poderia precisar. Reforçou a grade com uma peça de manutenção e marcou no terminal a falha mecânica. Foi um atraso breve, mas deixou o caminho de volta mais difícil.
+Mal avançara para o setor seguinte quando o vidro se estilhaçou atrás dele. Faltava energia para o alarme, mas o som do impacto correu pelo corredor.
+
+Alcançou o painel de contenção e fechou a barreira intermediária. Ela desceu torta. Ainda havia uma fresta junto ao chão quando ouviu os passos chegarem à grade. Pelo barulho, os dois tentavam mexer na trava, sem a destreza que tinham em vida.
+
+Evitou atirar através do metal. A barreira ainda os separava e havia caixas de suprimentos atrás dos homens. Outra equipe podia precisar delas. Reforçou a grade com uma peça de manutenção e registrou a falha mecânica no terminal.
+
+Ganhara pouco tempo. Na volta, ele também teria de se haver com aquela barreira.
 
 ### Uma porta não conta como saída
 
-Na central auxiliar, encontrou o desenho da rota de transporte. As linhas partiam de Phobos e terminavam num campo sem identificação legível. Havia várias tentativas anotadas e poucos relatórios de retorno. Uma gravação de teste mostrava um objeto lançado por uma moldura e visto de novo a poucos metros dali. Outra terminava antes da reaparição. O Slayer não chamou isso de prova de vida ou de morte. Pediu pelo canal qualquer operador que conhecesse os horários. O ruído de resposta veio cortado, mas trouxe uma indicação: o sinal de sua unidade aparecera perto da área de transferência.
+Na central auxiliar, as linhas do desenho da rota de transporte saíam de Phobos e terminavam num campo de identificação ilegível. Muitas tentativas registradas, poucos relatos de retorno. Numa gravação de teste, um objeto lançado por uma moldura reaparecia a poucos metros de distância. A gravação seguinte terminava antes que se pudesse ver se o objeto voltava.
+
+Aquilo dizia pouco sobre as chances de alguém sobreviver à viagem. Chamou pelo canal algum operador que conhecesse os horários dos testes. Entre os cortes da resposta captou uma informação. Tinham recebido um sinal da unidade perto da área de transferência.
 
 **Rias:**
 
-— Então você sabia onde procurar.
+— Então você já sabia onde procurar.
 
 **Slayer:**
 
-— Sabia onde uma máquina tinha ouvido algo. Naquela noite, a diferença entre uma pessoa e o último lugar onde seu rádio funcionou quase me matou.
+— Sabia onde uma máquina tinha captado um sinal. Naquela noite, confundir um homem com o último lugar onde o rádio dele funcionou quase me custou a vida.
 
-Precisava cruzar um depósito para chegar à moldura. A luz falhou quando estava no meio. Parou, ouviu três movimentos: metal contra metal à direita, uma respiração perto do chão e um disparo distante. Baixou o corpo atrás de uma caixa, acendeu a lanterna por menos de um segundo e viu uma das criaturas agarrada ao teto. A luz a fez avançar. Ele atirou na fixação de uma tubulação, não na criatura; vapor se abriu entre os dois, dando-lhe tempo para alcançar a porta oposta. Não foi uma manobra brilhante que pudesse repetir sem custo. O vapor queimou a luva e tornou impossível enxergar a marca de retorno que fizera na parede.
+Para chegar à moldura, precisava atravessar um depósito. Na metade do caminho, a luz se apagou.
 
-O Slayer usou o comunicador do soldado morto para localizar um pulso de energia. A distância diminuía. Cada passo podia levá-lo ao colega que chamara ou a outro objeto carregado pelo mesmo sinal. Ele contou à central externa que seguia o pulso e pediu que deixassem a frequência aberta. A resposta foi uma sequência de palavras quebradas. O posto também estava em retirada.
+Parou. À direita, metal batendo em metal. Perto do chão, uma respiração. Um tiro bem longe.
+
+Abaixou-se atrás de uma caixa. A lanterna ficou acesa menos de um segundo. O bastante para enxergar a criatura agarrada ao teto e para que ela se lançasse sobre ele.
+
+O tiro atingiu a fixação de um cano. Entre os dois abriu-se uma nuvem de vapor, e por trás dela o fuzileiro conseguiu alcançar a porta oposta. Chegou lá com a luva queimada. A marca que deixara na parede para se guiar na volta sumira de vista em meio ao vapor.
+
+Com o comunicador do soldado morto, localizou um pulso de energia. A cada passo, a distância diminuía. Podia estar se aproximando do companheiro que tentara chamá-lo ou de outra coisa que desse o mesmo sinal.
+
+Avisou à central externa que ia seguir o pulso e pediu que mantivessem a frequência aberta. Da resposta, uma sequência de palavras pela metade, entendeu que o pessoal do posto também estava batendo em retirada.
 
 **Koneko:**
 
-— Você pensou em voltar para protegê-los?
+— Pensou em voltar para proteger o pessoal de fora?
 
 **Slayer:**
 
-— Pensei. A barreira que eu tinha fechado estava atrás de mim, e a central parecia saber de uma ameaça pela qual eu não conseguiria passar a tempo. Gritei para que não esperassem. Doeu dizer isso. Teria doído mais deixar que ficassem por uma promessa que eu já não podia cumprir.
+— Pensei. Mas tinha a barreira que eu mesmo tinha fechado. Pelo que entendi da central, havia uma ameaça no caminho e eu não ia conseguir passar a tempo. Gritei que não esperassem por mim. Doeu dizer aquilo. Ia doer mais se eles ficassem lá por uma promessa que eu já não podia cumprir.
 
-Na sala protegida da Infinity, Price confirmou pelo canal que a Baluarte treinava exatamente essa frase: retirar-se quando a janela de resgate se fecha, sem fazer da última pessoa a justificativa para perder a próxima equipe inteira. O Slayer não fingiu que aceitara a regra sem luta quando a ouviu anos depois. Na primeira noite em Phobos, fora obrigado a descobri-la enquanto corria num corredor escuro.
+Price confirmou pelo canal da sala que a Baluarte treinava os seus para dizer justamente aquilo. E para recuar quando já não houvesse tempo de resgatar a última pessoa, por mais difícil que fosse partir sem ela. Do contrário, a próxima perda podia ser uma equipe inteira.
+
+Anos depois de Phobos, quando ouviu a regra, Slayer ainda brigou para aceitá-la. Naquela primeira noite, tivera de descobri-la correndo no escuro.
 
 ### O caminho que a pesquisa abriu
 
-Ele chegou a uma sala em que o ar parecia ter profundidade. Havia paredes, piso e um equipamento de transferência desligado. Mesmo assim, além de uma moldura metálica, o espaço continuava por uma extensão que não cabia na instalação. O Slayer não colocou a mão ali para provar coragem. Lançou uma peça solta. Ela desapareceu por um segundo e voltou coberta de pó que não existia no prédio.
+A sala tinha paredes, piso e um aparelho de transferência desligado. O que chamou a atenção do fuzileiro foi a profundidade do ar. Depois da moldura de metal, a sala continuava por uma distância que não cabia dentro do prédio.
+
+Pegou uma peça solta e a lançou pelo vão. Durante um segundo ela sumiu. Quando voltou, trazia uma camada de um pó que não existia em parte alguma da instalação.
 
 **Azazel:**
 
-— Foi sua primeira visão do Inferno?
+— Foi a primeira vez que você viu o Inferno?
 
 **Slayer:**
 
-— Foi a primeira prova de que não estávamos lidando só com uma fuga dentro da base. Eu ainda chamava aquilo de passagem. O nome veio quando encontrei o que havia do outro lado.
+— Foi quando tive certeza de que a gente estava lidando com mais do que uma fuga dentro da base. Eu ainda chamava aquilo de passagem. Só dei um nome ao lugar depois de ver o que tinha do outro lado.
 
-Na memória, um transmissor de emergência continuava emitindo um sinal fraco além da moldura. Ele comparou a frequência com a do comunicador que achara junto ao soldado. Eram iguais. Não sabia se o aparelho havia sido carregado por alguém da equipe, arrastado por uma criatura ou enviado por uma máquina em falha. Antes de cruzar, voltou ao terminal e deixou sua rota registrada. Se desaparecesse, a próxima equipe precisaria de algo além de um corredor marcado como seguro no mapa antigo.
+De lá vinha o sinal fraco de um transmissor de emergência. Conferiu a frequência com a do comunicador achado sob a mão do soldado. A mesma. Um companheiro podia ter levado o aparelho para lá. Uma criatura podia tê-lo arrastado. Talvez a própria máquina, com defeito, o tivesse enviado.
+
+Voltou ao terminal para registrar o caminho que fizera. Se desaparecesse, a equipe seguinte ia precisar de uma indicação melhor que a de um corredor marcado como seguro num mapa velho.
 
 **Koneko:**
 
-— Você tinha como voltar?
+— E para voltar? Dava?
 
 **Slayer:**
 
-— Tinha uma porta e nenhuma garantia. Não estava pensando em passar anos lá dentro. Pensava no sinal e em quem podia estar segurando o aparelho.
+— Eu tinha uma porta. Garantia, nenhuma. Nem me passou pela cabeça que pudesse ficar anos lá dentro. Só pensava no sinal e em quem podia estar segurando o aparelho.
 
-Ele olhou para a planície fora da janela da Infinity. Rias percebeu que não era nostalgia da batalha. O homem que atravessara Phobos procurava companheiros. O comandante que a trouxera ao Inferno preparara uma nave inteira para não repetir aquela entrada às cegas.
+Ele se virou para a planície além do vidro. Rias tinha ido até ali na companhia de um homem que mobilizara uma nave inteira para entrar no Inferno sabendo por onde sair. Da primeira vez, à procura dos companheiros, ele entrara às cegas.
 
-Shockwave informou que a rota de retirada da Infinity permanecia estável. Slayer agradeceu pelo nome e pediu que os visitantes tivessem água antes do próximo trecho. Issei perguntou se aquela pausa era por eles ou por ele. O comandante respondeu sem ironia.
+Shockwave informou que a rota de retirada seguia estável.
 
 **Slayer:**
 
-— Pelos dois. Se eu atravessar essa parte correndo, vocês vão conhecer a lenda e perder o fuzileiro que entrou naquela base.
+— Obrigado, Shockwave. Vamos ver se todo mundo aqui tem água antes de continuar.
 
-Rias aceitou a água. Quando ele continuou, a peça que desaparecera na moldura ainda estava no chão de Phobos. Do outro lado da passagem, o sinal de socorro piscava uma vez a cada poucos segundos. O Slayer não sabia se estava ouvindo uma pessoa, uma armadilha ou o começo de uma guerra. Deu o primeiro passo para descobrir.
+**Issei:**
+
+— Essa pausa é por nossa causa ou por sua causa?
+
+**Slayer:**
+
+— Pelos dois. Se eu passar correndo por essa parte, vocês vão conhecer a lenda e perder o fuzileiro que entrou naquela base.
+
+Rias aceitou a água. Quando ele retomou o relato, a peça coberta de pó ainda estava no chão de Phobos. Do outro lado da moldura piscava, a cada poucos segundos, o sinal de socorro.
+
+Uma pessoa, uma armadilha, o começo de uma guerra. O fuzileiro deu o primeiro passo para descobrir.
 
 <!-- fim do capítulo 104 -->
 

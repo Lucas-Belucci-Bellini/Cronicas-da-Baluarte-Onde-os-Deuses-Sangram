@@ -11,9 +11,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 2 concluída: 30/30 (31–60).
 - Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
 - Fase 3 incorporada à main pelo PR #288. Base da fase 4 em `ca346e6`.
-- Fase 4 em andamento com 12/30 capítulos (91–120).
-- Acumulado de 102/120 capítulos reescritos e conferidos.
-- Progresso geral de 102/150 capítulos do Arco 26.
+- Fase 4 em andamento com 14/30 capítulos (91–120).
+- Acumulado de 104/120 capítulos reescritos e conferidos.
+- Progresso geral de 104/150 capítulos do Arco 26.
 - Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
@@ -124,6 +124,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 100 — Dez minutos | 3055 | 3062 | Reescrito e conferido | `2f62e58` |
 | Capítulo 101 — Aqui estamos | 3050 | 3145 | Reescrito e conferido | `2f62e58` |
 | Capítulo 102 — Antes do nome | 2734 | 2926 | Reescrito e conferido | `2f62e58` |
+| Capítulo 103 — Antes de Marte | 3000 | 2945 | Reescrito e conferido | `205b02d` |
+| Capítulo 104 — O chamado de Phobos | 2680 | 2810 | Reescrito e conferido | `205b02d` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -340,6 +342,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **101** — A primeira dobra retoma a véspera. A parada de Shockwave e o teste com carga dão consequência à autonomia da ponte. Preservadas ALFA a TANGO, a guarnição em Kuoh e a escala provisória dos titãs, sem confundi-los com o Campeão do Arco 1. Slayer marca o sinal incerto, adia qualquer descida e espera a mensagem a Gasper antes do relato.
 - **102** — A avenida, o símbolo e o tempo de recolher a sonda mantêm a observação sem desembarque. Identificadas as falas e retomados o carro azul, o semáforo e as fitas do Evento Histórico (88–90). A TANGO do Arco 25 tem planos em Kuoh. Slayer separa a vida em casa do título e chega à ordem injusta, sem adiantar a decisão do 103.
 
+## Comparação editorial dos capítulos 103–104
+
+- **103** — A pergunta de Rias abre espaço para a cozinha, Daisy, o vizinho e a garagem. Corrigidos o pronome da coelha e o peso sobre a cadeira. O exercício do ferido e o relato de Price substituem explicações repetidas sobre liderança. Mantidos os civis, o soco, a investigação e a transferência do fuzileiro terrestre do Arco 1. A UAC, Phobos e o sumiço de Deimos preparam o chamado.
+- **104** — A ordem das notícias recebidas no 103 se distingue da ordem do desaparecimento de Deimos e do chamado. Os sons conduzem a busca em Phobos. Mantidos o trabalhador transformado, o equipamento anterior à Praetor do Arco 1, a falsa confirmação, os dois nomes, o recuo do posto e o sinal além da moldura. A comparação com a Infinity evita repetir a explicação de cada risco e sustenta o primeiro passo.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -347,7 +354,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–90 e 103–150 idênticos byte a byte à base da fase 4 `ca346e6`.
+- Capítulos 1–90 e 105–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -378,4 +385,4 @@ Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o se
 
 ## Próximo capítulo da fase 4
 
-Retomar pelo Capítulo 103 — Antes de Marte. Conferir a transição do 120 ao 121 sem alterar o 121.
+Retomar pelo Capítulo 105 — A lua que estava sobre o Inferno. Conferir a transição do 120 ao 121 sem alterar o 121.
