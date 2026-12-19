@@ -1,28 +1,40 @@
-# Arco 27 — Entre Humanos e Monstros: abertura
+# Arco 27 — Entre Humanos e Monstros (Saga Tokyo Ghoul, Arco I) — plano dos caps 1–30
 
-Fonte da escaleta: [issue #227](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/227). Decisão autoral posterior: **usar o anime de Tokyo Ghoul como base**, pois é a versão que o autor conhece. Os 200 capítulos pertencem a este arco; a numeração recomeça em 1 após o capítulo 150 de *O Outro Lado*.
+Fonte: issue #255 (roteiro expandido aprovado, caps locais 1–30), #254 (mestre), #260/#261 (frota e helipontos).
+Lucas escolheu (19/12) reescrever do 1 ao 30, substituindo a versão inicial de 14 caps (Codex, 18/12, baseada na #227).
 
-## Ponto de partida
+## Decisões de execução (Claude)
+- 50 edifícios e 600 apartamentos no Distrito 20, comprados de uma incorporadora falida. 388 apês já tinham inquilinos: contratos e aluguéis mantidos. 212 vagos viram moradia de integrantes. Cada prédio tem um responsável (síndico) da Baluarte. Seis prédios ganharam heliponto no telhado.
+- Leila (administração predial) coordena; Mara, Nascimento e Sato (vidraceiro/zelador local) vêm da versão anterior.
+- Estabelecimento em frente ao Anteiku: sebo (livros usados) com a administração predial no andar de cima. Nome: Livraria Hanamichi.
+- Visitantes recorrentes do Anteiku: Price, Ghost, Soap, Gaz (como nos comentários da #255). Dante aparece no cap 21 (Touka nota que ele não tem cheiro de comida — semente do comentário "O cheiro dos humanos").
+- Instalação subterrânea: sob o prédio 1 (galpão), ligada à Infinity por elevador de carga; departamentos de medicina, pesquisa, logística.
+- Anime como base. Até o cap 30: ep. 1 a 3 (Rize, acidente, fome, Nishiki, Anteiku, Hinami/Ryoko, Mado/Amon). Mado e Amon só recebem a informação sobre o Distrito 20.
+- Briga Kaneki x Nishiki (cap 16): a Touka resolve, como no anime. O Ghost chega depois e só cuida do Hide (ambulância). A Baluarte não vê os kagune.
+- Revelação no cap 27 só para Yoshimura, Touka e Kaneki. A Infinity continua secreta para a cidade.
 
-A Infinity está camuflada sobre Tóquio. A travessia já ocorreu no fim do arco 26; o capítulo 1 do arco 27 mostra o primeiro dia de observação e a decisão de estabelecer presença em terra. A Baluarte mantém seus uniformes, armas e equipamentos; a camuflagem óptica pode fazê-los parecer civis, mas não muda cheiro nem outras propriedades físicas. A organização dispõe de imóveis na cidade, incluindo um ponto diante do Anteiku, cuja origem documental precisa aparecer antes de qualquer ocupação. Nenhuma moradia civil será esvaziada para acomodar a equipe.
+## Caps
+1 Uma nova travessia · 2 Uma cidade aparentemente normal · 3 Os novos proprietários · 4 Do outro lado da rua · 5 A cidade sob a cidade · 6 Aparências · 7 Uma xícara de café · 8 O significado de ghoul · 9 O estudante universitário · 10 Rostos conhecidos · 11 Rize · 12 O acidente · 13 O despertar · 14 A fome · 15 O retorno à universidade · 16 Uma amizade ameaçada · 17 O refúgio · 18 A primeira escolha · 19 Informações contraditórias · 20 Um lugar à mesa · 21 Aprendendo a trabalhar · 22 Hinami · 23 Os investigadores · 24 Os vizinhos misteriosos · 25 Duas versões da mesma cidade · 26 O convite · 27 Além das aparências · 28 Baluarte · 29 Doom Slayer · 30 Uma humanidade diferente
 
-O anime começa com Kaneki ainda humano, Hide e Rize no café, em meio a notícias sobre ghouls ([resumo do episódio 1](https://www.crunchyroll.com/watch/GG1U2E4Q5/tragedy)). A transformação fica para o capítulo 13 da escaleta. Até lá, o elenco local conserva suas escolhas e sua rotina; a Baluarte não intercepta nem substitui as cenas decisivas.
+## Estado ao fim do cap 30
+Infinity camuflada; Baluarte no Distrito 20; Anteiku intacto; Kaneki transformado e com memórias; Hide, Yoshimura, Hinami, Ryoko vivos; Touka começando a confiar; Amon parceiro de Mado; Annette na ALFA (fora de cena); Shockwave preparando pesquisa voluntária; CCG não sabe o que é a Baluarte.
 
-## Causalidade dos primeiros vinte capítulos
+## Continuidade criada nos caps 1–30 (para os próximos arcos)
+- Leila não usa projetor; o resto usa projetor de luz no relógio/luva/peito (muda a luz, não peso, cheiro ou temperatura). O Slayer racha a calçada ao pisar.
+- Milo (14) cuida do sebo; inventou a "regra" de desconto do primeiro dia. Gato cinza "Supervisor" dorme na pasta 31.
+- Hinami aprende kanji com o Kaneki; compra livros no sebo com Ryoko (cap 22). Membros da Baluarte veem as duas sem saber o que são.
+- Mado já matou o pai da Hinami (antes do arco) e diz que mãe e filha "ainda estão no distrito". Mado marca os 50 prédios com alfinetes verdes; Amon anotou o nome da empresa e "Máscara de pano. Quem é?". Nenhuma investigação aberta.
+- Tanner (sargento, equipe ECHO) é a voz interna contra o café; Price e Kratos respondem; regra do Slayer: "ninguém aqui caça por espécie".
+- Cap 26: Slayer autoriza revelação parcial (organização, origem de fora, intenção; nada da nave, nível dois ou números). Na sala: Price, Leila, Ghost, Kratos, sem armas.
+- Cap 28: Leila admite o erro de Kuoh (memórias alteradas) e diz que a Baluarte não faz mais isso.
+- Cap 29: Slayer vai ao Anteiku às 23h, desliga a camuflagem (armadura gasta, sem capacete), conversa de igual para igual e oferece a pesquisa. Cumprimenta o Kaneki, que escutava da escada.
+- Cap 30: Ratchet e Shockwave por tela. Hipótese: variação humana (células Rc em humanos comuns em quantidade mínima). Pesquisa só sobre a dependência alimentar, voluntária, revogável, sem nomes em relatório. Kaneki se oferece; Ratchet pede que pense. Ninguém coletou nada ainda.
 
-| Capítulos | Função narrativa |
-| --- | --- |
-| 1–3 | A chegada vira uma operação de observação delimitada. Um pequeno grupo verifica o prédio de apoio e a situação legal dos imóveis; o resto da Infinity permanece acima da cidade. Problemas cotidianos de Tóquio têm prioridade sobre o desejo da Baluarte de encontrar uma missão. |
-| 4–7 | O imóvel diante do Anteiku é apresentado sem invadir o café. Equipes técnicas preparam a instalação subterrânea fictícia e testam os limites da camuflagem óptica; falhas e dúvidas suspendem atividades em vez de expor civis. |
-| 8–12 | A rotina do Anteiku, da universidade, de Touka, Kaneki e Hide aparece pelo ponto de vista deles. Touka nota repetição de pessoas entre imóveis, mas não conhece a organização. Notícias sobre ghouls produzem versões conflitantes, não uma classificação automática de inimigos. |
-| 13–16 | A transformação de Kaneki segue o anime. O horror pessoal e a autonomia dele permanecem centrais; a Baluarte vê apenas indícios fragmentários. Yoshimura acolhe Kaneki; Hinami e sua família entram na narrativa sem serem usadas como prova de uma tese. |
-| 17–20 | Amon oferece a perspectiva da CCG. Um cliente recorrente aproxima gradualmente os núcleos, mas a pergunta sobre quem são os vizinhos continua sem resposta. O primeiro contato formal permanece reservado para o capítulo 39. |
+## Pendências para o Arco II
+- Kaneki decidir se participa da pesquisa; primeira coleta voluntária.
+- Mado e Amon chegando perto de Ryoko e Hinami (Ryoko sobrevive, conforme a #254).
+- Nishiki sumido desde o cap 16.
+- Annette ainda não apareceu em cena; vira parceira do Amon só depois da morte do Mado (pelo Kratos, mais adiante).
 
-## Limites de continuidade
 
-- Slayer fala e decide em cena, mas não assume as escolhas de Kaneki, Touka ou Yoshimura.
-- Wade traz humor de personagem sem apagar o medo e as perdas locais.
-- Pessoas classificadas como ghouls não são confundidas com demônios do Inferno de DOOM. A hipótese de variante humana e a pesquisa voluntária amadurecem nos capítulos 41–60, conforme a issue.
-- A presença da Baluarte não dá acesso automático a arquivos da CCG, aos segredos do Anteiku ou a conhecimentos que a equipe ainda não adquiriu.
-- Cada capítulo terá aproximadamente 15–25 minutos no contador da Biblioteca Baluarte (230 palavras por minuto, com arredondamento).
-- Nos diálogos, indicar o falante numa linha própria (`**Nome:**`) e colocar a fala no parágrafo seguinte. Aplicar também aos capítulos anteriores deste arco.
+> Este arquivo substitui o plano anterior (issue #227, versão de 14 caps).
