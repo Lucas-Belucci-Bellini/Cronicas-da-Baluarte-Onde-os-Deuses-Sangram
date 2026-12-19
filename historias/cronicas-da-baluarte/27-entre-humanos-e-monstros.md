@@ -230,15 +230,15 @@ Soap leu por cima do ombro dele.
 
 **Price:**
 
-— Pode. Paga com o dinheiro que a administração separou. E guarda o recibo, porque a Leila vai pedir.
+— Pode. Paga com o dinheiro que a administração separou. E guarda o recibo, porque o JARVIS vai pedir.
 
 **Ghost:**
 
-— A Leila sempre pede.
+— O JARVIS sempre pede.
 
 **Price:**
 
-— A Leila é a única pessoa nesta nave que sabe quanto custa um prédio.
+— O JARVIS e o Stark são os únicos nesta nave que sabem quanto custa um prédio. E só um dos dois liga para isso.
 
 Ghost não respondeu. Desdobrou o mapa impresso que Price tinha trazido, apontou com o dedo enluvado um ponto no vigésimo distrito e deixou o dedo ali.
 
@@ -374,45 +374,23 @@ Tinha as mesmas lojas de conveniência de luz branca, as mesmas máquinas de beb
 
 — Para quem quer passar despercebido, é ótimo. Para quem quer entender um lugar, é trabalho.
 
-Entraram numa loja de conveniência. Soap pegou um sanduíche de ovo e um café em lata e ficou parado diante da prateleira de bolinhos de arroz por tempo suficiente para a atendente perguntar se ele precisava de ajuda.
+Entraram numa loja de conveniência. Soap pegou um sanduíche de ovo, um café em lata e, por indicação da atendente, uma moça de crachá escrito *Ayumi*, dois bolinhos de salmão, porque esse acabava antes do meio-dia. No caixa, apontou o cartaz da CCG colado perto da porta: o desenho de um olho de esclera preta e íris vermelha e um número de telefone.
 
 **Soap:**
 
-— Qual é o melhor?
-
-A atendente, uma moça de uns vinte anos com o crachá escrito *Ayumi*, apontou um de salmão sem pensar.
+— As pessoas ligam para isso?
 
 **Ayumi:**
 
-— Esse acaba antes do meio-dia. Se o senhor quer um bom, pega agora.
+— Às vezes. Minha tia ligou porque o vizinho nunca saía de dia. Era enfermeiro do turno da noite.
 
-Soap pegou dois. No caixa, enquanto ela passava os produtos, ele apontou o cartaz colado perto da porta. Era um aviso da CCG, em letras grandes, com o desenho de um olho de esclera preta e íris vermelha e um número de telefone.
-
-**Soap:**
-
-— Isso aí funciona? As pessoas ligam?
-
-Ayumi olhou para o cartaz como se tivesse esquecido que ele estava ali.
-
-**Ayumi:**
-
-— Ligam, às vezes. Minha tia ligou uma vez porque o vizinho dela nunca saía de dia. Era só um enfermeiro do turno da noite.
-
-**Soap:**
-
-— E o vizinho?
-
-**Ayumi:**
-
-— Ficou chateado. Mas foram educados, ela disse. Pediram desculpas.
-
-Ela entregou o troco. Hesitou, depois acrescentou, num tom mais baixo, como quem conta um segredo de pouca importância:
+Ela entregou o troco e acrescentou, mais baixo:
 
 **Ayumi:**
 
 — Aqui no vinte é tranquilo. É o que todo mundo diz. Mas eu não volto a pé depois das onze.
 
-Soap agradeceu, pegou a sacola e saiu. Do lado de fora, Price esperava com as mãos nos bolsos.
+Do lado de fora, Price esperava com as mãos nos bolsos.
 
 **Price:**
 
@@ -424,63 +402,27 @@ Soap agradeceu, pegou a sacola e saiu. Do lado de fora, Price esperava com as m�
 
 ### O motorista de táxi
 
-À tarde, Price e Gaz pegaram um táxi só para ouvir.
-
-O motorista tinha uns cinquenta e poucos anos, foto de dois netos presa no painel e um rádio que tocava baixinho uma estação de música antiga. Quando Gaz perguntou, num japonês fluente que a tradução da luva permitia, se trabalhava à noite, ele riu.
+À tarde, Price e Gaz pegaram um táxi só para ouvir. O motorista tinha foto de dois netos no painel e trinta anos de corrida noturna, que pagava melhor porque tinha gente que não queria andar sozinha.
 
 **Motorista:**
 
-— Trabalho. Corrida da noite paga melhor. Tem gente que não quer andar sozinha.
+— Bêbado, assalto, ghoul. O ghoul é o que dá medo, porque você não sabe quem é. Dizem que o olho muda. Trinta anos dirigindo e nunca vi. Já vi o que sobra, nos jornais.
 
-**Gaz:**
-
-— Por causa dos ghouls?
+Num sinal, um homem de terno atravessou a rua com uma maleta metálica.
 
 **Motorista:**
 
-— Por causa de tudo. Bêbado, assalto, ghoul. Mas o ghoul é o que dá medo, porque você não sabe quem é. Eu já levei gente que podia ser. Não sei.
-
-**Price:**
-
-— Como o senhor saberia?
-
-O motorista olhou para ele pelo retrovisor.
-
-**Motorista:**
-
-— Dizem que o olho muda. Fica preto e vermelho. Mas eu nunca vi. Trinta anos dirigindo e nunca vi. Já vi o que sobra, nos jornais. Isso eu vi.
-
-O táxi parou num sinal. Do lado de fora, um homem de terno atravessava a rua com uma maleta metálica. Dois policiais caminhavam devagar na calçada oposta, sem olhar para ele.
-
-**Motorista:**
-
-— Aquele ali é da CCG. Dá para ver pela maleta. Eles carregam as armas assim.
-
-**Gaz:**
-
-— Que tipo de arma?
-
-**Motorista:**
-
-— Não sei direito. Dizem que é feita dos próprios ghouls.
-
-Ele fez uma careta.
-
-**Motorista:**
-
-— Não gosto de pensar nisso. Mas meu neto quer ser investigador quando crescer. Acha que é herói.
+— Aquele é da CCG. Eles carregam as armas assim. Dizem que são feitas dos próprios ghouls. Meu neto quer ser investigador. Acha que é herói.
 
 **Price:**
 
 — E o senhor acha o quê?
 
-O sinal abriu. O motorista engatou a marcha.
-
 **Motorista:**
 
-— Acho que é um trabalho. Igual ao meu. A diferença é que eu volto para casa com certeza de que levei a pessoa certa ao lugar certo. Eles, eu não sei se têm sempre essa certeza.
+— Que é um trabalho. Igual ao meu.
 
-Price não respondeu. Quando desceram, deu uma gorjeta que o motorista recusou duas vezes antes de aceitar.
+Quando desceram, Price deu uma gorjeta que o motorista recusou duas vezes antes de aceitar.
 
 ### A praça
 
@@ -516,7 +458,7 @@ Ela ajeitou a sacola no braço.
 
 Ela foi embora. Ghost ficou mais um minuto parado diante da fita. Um dos policiais olhou para ele, para o casaco escuro, para a máscara de pano, e não viu nada de especial. Do outro lado do beco, um homem de terno com uma maleta prateada chegou, conversou com os policiais e passou por baixo da fita.
 
-Ghost virou as costas e voltou para o banco. Não tinha autorização para ver o que havia no beco. E, se tivesse, não saberia o que procurar.
+Ghost virou as costas e voltou para o banco. A ordem do Slayer para aquele dia era aprender a cidade, não abrir o que a CCG estava fechando. Ghost guardou o endereço do beco, o horário e a cara do homem da maleta. O resto podia esperar uma ordem diferente.
 
 ### O relatório
 
@@ -534,17 +476,17 @@ Soap contou da atendente. Gaz contou do motorista e do neto que queria ser inves
 
 **Ghost:**
 
-— Não sei. Não entrei.
+— Não sei. Não entrei. A ordem era olhar a cidade. Guardei endereço, hora e a cara do homem da maleta.
 
 **Slayer:**
 
-— Por quê?
+— Certo. Hoje era dia de olhar. Quando eu quiser saber o que tem num beco, você entra.
 
 **Ghost:**
 
-— Porque não era meu lugar. Tinha gente cujo trabalho era entrar.
+— Senhor.
 
-O Slayer ficou em silêncio por um momento. Depois virou para Price.
+O Slayer virou para Price.
 
 **Slayer:**
 
@@ -618,143 +560,157 @@ O olho único brilhou um pouco mais forte, do jeito que brilhava sempre que um p
 
 ### Uma caixa de pastas
 
-A notícia das compras chegou à ponte numa caixa de papelão.
+A notícia das compras chegou à ponte numa caixa de papelão, o que deixou Tony Stark visivelmente ofendido.
 
-Leila a colocou sobre a mesa da sala de planejamento e tirou de dentro cinquenta pastas azuis, uma por prédio, cada uma com uma etiqueta escrita à mão. Era engenheira e administradora da área de imóveis da Baluarte desde antes de Kuoh, e tinha aprendido que o Slayer lia papel com mais atenção do que lia tela.
+**Tony Stark:**
 
-**Leila:**
+— Eu tenho um mapa holográfico do distrito inteiro, em tempo real, com camadas. E o JARVIS imprimiu cinquenta pastas.
 
-— Cinquenta edifícios no vigésimo distrito. Seiscentos apartamentos. Uma incorporadora local faliu no ano passado e o tribunal colocou a carteira inteira à venda. Nossa equipe de aquisição comprou tudo em visitas curtas, antes da travessia, por meio de uma empresa registrada aqui.
+**JARVIS:**
 
-O Slayer abriu a primeira pasta. Planta do prédio, escritura, impostos pagos, fotos da fachada.
+— O comandante lê papel com mais atenção do que lê projeção, senhor. Está registrado em quarenta e uma reuniões.
+
+O Slayer abriu a primeira pasta sem comentar. Planta do prédio, escritura, impostos pagos, fotos da fachada. Steve Rogers estava de pé ao lado da mesa, com os braços cruzados, e Thor tinha se sentado na beirada dela com a naturalidade de quem não sabia que existiam cadeiras.
+
+**JARVIS:**
+
+— Cinquenta edifícios no vigésimo distrito, seiscentos apartamentos. Uma incorporadora local faliu no ano passado e o tribunal pôs a carteira inteira à venda. A equipe de aquisição comprou tudo antes da travessia, por meio de uma empresa registrada aqui. Trezentos e oitenta e oito apartamentos têm inquilinos. Duzentos e doze estão vagos.
 
 **Slayer:**
 
-— Seiscentos apartamentos. Quantos estão vazios?
+— Os inquilinos ficam.
 
-**Leila:**
+**Tony Stark:**
 
-— Duzentos e doze. Os outros trezentos e oitenta e oito têm moradores.
+— Ficam. Contrato, valor e prazo do jeito que estão. Morador antigo é a melhor cobertura que existe: conhece todo mundo da rua, reclama do barulho e chama o síndico antes de chamar a polícia.
 
-**Leila:**
+**Steve Rogers:**
 
-— E ninguém vai sair. Morador antigo é a melhor camuflagem que existe: sabe quem é de fora, reclama do barulho, chama o síndico. Todos os contratos ficam como estão, mesmo valor, mesmo prazo. Para eles, o prédio mudou de dono. Só isso.
+— E são responsabilidade nossa a partir de hoje. Quem mora nos nossos prédios está debaixo da nossa proteção, saiba disso ou não.
 
-**Price:**
-
-— E os duzentos e doze vazios?
-
-**Leila:**
-
-— Viram moradia de integrantes. Gente da nave que queira viver em terra por um tempo, equipes em turno, famílias que tenham interesse. Ninguém é obrigado. Quem descer vai pagar o mesmo aluguel que o vizinho paga.
+O Slayer fez que sim, uma vez. Não era assunto para discussão.
 
 **Wade:**
 
-— Espera. A gente vai pagar aluguel para nós mesmos?
+— Pergunta séria. A gente vai pagar aluguel?
 
-**Leila:**
+**Tony Stark:**
 
-— Vai pagar aluguel para a administração dos prédios. Que paga a manutenção, a limpeza, o zelador, os impostos e o seguro. Se a Baluarte morar de graça e o vizinho pagar, em dois meses o vizinho vai perguntar por quê. E vai ter razão.
-
-Wade abriu a boca, pensou e fechou.
+— Os inquilinos antigos pagam o de sempre. Quanto aos nossos, isso ainda está na mesa do comandante.
 
 **Wade:**
 
-— É irritante quando você tem razão.
+— Então a resposta é "sim, Wade".
 
-**Leila:**
+**JARVIS:**
 
-— Eu tenho razão quase sempre, Wade. Você só repara quando é irritante.
+— A resposta é "ainda não decidido". Mas, no seu caso específico, a administração recomendou caução.
 
-### Não são fortalezas
+### Casa por cima, Baluarte por baixo
 
-O Slayer folheou as pastas uma por uma. Não leu tudo. Leu o suficiente para entender o tipo de lugar que tinham comprado. Prédios de quatro a nove andares, a maioria construída havia vinte ou trinta anos. Escadas estreitas. Varandas com roupa estendida. Um playground em dois deles. Uma lavanderia no térreo de outro. Um galpão de carga com estacionamento no prédio número um, que a pasta descrevia como *antigo depósito da incorporadora*.
+O Slayer folheou as pastas uma por uma. Prédios de quatro a nove andares, a maioria com vinte ou trinta anos. Escadas estreitas, varandas com roupa estendida, um playground em dois deles, uma lavanderia no térreo de outro, um galpão de carga no prédio número um.
 
-**Slayer:**
+Por cima, eram casas. Era isso que a rua ia ver.
 
-— Alguém já propôs transformar algum deles em base?
+Tony girou o tablet sobre a mesa e, apesar das pastas, acendeu o mapa. Os cinquenta prédios apareceram em azul, espalhados pelo distrito. Abaixo deles, em outra camada, uma mancha cinza larga ligava todos os pontos.
 
-**Leila:**
+**Tony Stark:**
 
-— Três pessoas. Eu recusei as três.
-
-**Slayer:**
-
-— Por quê?
-
-**Leila:**
-
-— Porque são casas. Se eu colocar portão de aço, câmera na fachada e guarda na porta, em uma semana o bairro inteiro vai achar que somos uma máfia. E em duas semanas vai ter razão.
-
-O Slayer fechou a pasta.
+— Por cima, moradia. Os apartamentos vagos viram alojamento das equipes que descerem. Alguns andares inteiros viram depósito, oficina, enfermaria de apoio, sala de equipamento. A fachada continua a mesma, a roupa continua estendida na varanda. Por baixo, o resto.
 
 **Slayer:**
 
-— Concordo. Nenhum muro novo, nenhuma câmera para a rua, nenhum guarda na portaria. Os prédios continuam parecendo o que são.
+— Quanto de resto?
+
+**Tony Stark:**
+
+— Tudo. O Wheeljack e a equipe de engenharia começam agora. Um complexo só, embaixo do distrito, ligando os cinquenta prédios. Do tamanho de um bairro. É lá que fica o que uma cidade não pode ver.
+
+Thor se inclinou para olhar a mancha cinza.
+
+**Thor:**
+
+— Uma cidade debaixo de uma cidade. Em Asgard fazíamos o contrário. Púnhamos tudo no alto, para os inimigos verem.
+
+**Steve Rogers:**
+
+— Aqui os inimigos têm cartaz em loja de conveniência. Melhor que não vejam.
+
+### Olhos no distrito
+
+Shockwave levantou o olho de um tablet do outro lado da mesa.
+
+**Shockwave:**
+
+— Proponho que o complexo nasça com capacidade de escuta. Não para a cidade inteira. Para o distrito. Rádio, tráfego, chamadas de emergência, movimentação de veículos oficiais, padrões de desaparecimento. Se a CCG ou qualquer outra coisa se mover dentro do vigésimo distrito, quero saber antes de ler no jornal.
+
+**JARVIS:**
+
+— Posso integrar a rede aos sistemas dos prédios ainda esta semana. Por fora, nada muda. Nenhuma câmera nova na fachada, nenhum guarda na portaria. Por dentro, eu escuto.
+
+**Slayer:**
+
+— Faça.
 
 **Chief:**
 
-— Segurança mínima?
-
-**Slayer:**
-
-— A mesma que qualquer morador do bairro tem. Fechadura boa e vizinho atento. Se precisarmos de mais, temos a nave.
-
-Shockwave, do outro lado da mesa, levantou o olho de um tablet.
+— E a frota?
 
 **Shockwave:**
 
-— Há uma exceção que eu gostaria de propor. A frota.
+— Trinta e três veículos terrestres e cinco aéreos foram autorizados para esta operação. Os terrestres ficam no complexo, com saída pelo galpão do prédio um. Os aéreos precisam pousar sem descer até a nave. Seis dos cinquenta prédios têm laje e estrutura para heliponto. Em Tóquio, heliponto de emergência no telhado é comum. Ninguém estranharia.
 
-O Slayer olhou para ele.
+**Tony Stark:**
 
-**Shockwave:**
+— Reforma com empresa local, alvará e tudo. Por fora, vai parecer só um heliponto.
 
-— Trinta e três veículos terrestres e cinco aéreos foram autorizados para esta operação. Os terrestres cabem no galpão do prédio um e em garagens alugadas. Os aéreos precisam de lugar para pousar sem descer até a nave. Seis dos cinquenta prédios têm laje plana e estrutura suficiente para um heliponto. Prédios em Tóquio têm heliponto de emergência no telhado com frequência. Ninguém estranharia.
+**Thor:**
 
-**Leila:**
+— E por dentro?
 
-— Eu verifiquei. Dá para fazer a reforma com empresa local, alvará, tudo em ordem. E vai parecer só um heliponto.
+**Tony Stark:**
 
-O Slayer pensou por um momento.
+— Por dentro, um heliponto que não cai quando um Mammoth pousa nele.
+
+O Slayer olhou o mapa por um momento.
 
 **Slayer:**
 
-— Seis helipontos. Reforma com empresa da cidade. E quando um Iron Mule ou um Annihilator pousar ali, pousa camuflado, de noite, e sai antes de alguém subir para estender roupa.
+— Seis helipontos. Pouso camuflado, de noite, e decolagem antes de alguém subir para estender roupa.
 
-**Leila:**
+**JARVIS:**
 
-— Anotado.
+— Registrado.
 
 ### Os síndicos
 
 Na semana seguinte, os responsáveis começaram a descer.
 
-Leila tinha escolhido cinquenta pessoas, uma para cada prédio. Não eram oficiais. Eram gente da tripulação residente da Infinity com algum talento para o trabalho chato e necessário de manter uma casa em pé. Um cozinheiro aposentado da cozinha do quinto convés. Uma técnica da casa de máquinas. Um ex-professor da escola de bordo. Uma mãe de três filhos que organizava a escala da lavanderia do setor sete havia oito anos e nunca tinha perdido uma meia.
+JARVIS montou a lista. Steve conversou com cada um antes de entregar a chave. Cinquenta pessoas, uma para cada prédio, quase todas da tripulação residente da Infinity, gente com talento para o trabalho chato e necessário de manter uma casa em pé. Um cozinheiro aposentado da cozinha do quinto convés. Uma técnica da casa de máquinas. Um ex-professor da escola de bordo. Uma mãe de três filhos que organizava a escala da lavanderia do setor sete havia oito anos e nunca tinha perdido uma meia.
 
-Cada um recebeu uma pasta azul, uma chave, uma luva de camuflagem e uma lista curta de regras.
+Cada um recebeu uma pasta azul, uma chave, uma luva de camuflagem, um fone ligado ao JARVIS e uma lista curta.
 
-*Ouvir os moradores antes de mudar qualquer coisa. Consertar o que está quebrado. Não prometer o que não pode cumprir. Não esconder defeitos. Não perguntar o que não é da sua conta.*
+*Ouvir os moradores. Consertar o que está quebrado. Não prometer o que não pode cumprir. Reportar o que não for normal.*
 
 **Mara:**
 
 — Só isso?
 
-Mara era sargento e tinha pedido o prédio sete, onde morava um grupo de estudantes universitários e um senhor de oitenta anos que, segundo a pasta, reclamava de tudo.
+Mara era sargento e tinha pedido o prédio sete, onde moravam um grupo de estudantes universitários e um senhor de oitenta anos que, segundo a pasta, reclamava de tudo.
 
-**Leila:**
+**Steve Rogers:**
 
-— Só isso. O resto vocês aprendem com os moradores.
+— Só isso. O resto você aprende com os moradores.
 
 **Mara:**
 
 — E o senhor de oitenta anos?
 
-**Leila:**
+**Steve Rogers:**
 
-— Vai te ensinar mais que todos os outros juntos.
+— Esse vai te ensinar mais do que todos os outros juntos.
 
-Mara desceu naquela tarde. O senhor, que se chamava Okada, abriu a porta antes que ela tocasse a campainha. Tinha uma lista escrita à mão de sete problemas, do vazamento na torneira do terceiro andar à lâmpada queimada da escada.
+Mara desceu naquela tarde. O senhor, que se chamava Okada, abriu a porta antes que ela tocasse a campainha. Tinha uma lista escrita à mão com sete problemas, do vazamento na torneira do terceiro andar à lâmpada queimada da escada.
 
 **Okada:**
 
@@ -776,7 +732,7 @@ Mara trocou a lâmpada em quinze minutos. O senhor Okada observou de baixo, de b
 
 ### Moradores e inquilinos
 
-O cabo Nascimento ficou com o prédio vinte e dois, que tinha uma lavanderia no térreo e uma família em cada andar. Na primeira semana, consertou duas máquinas de lavar, uma porta de garagem e a campainha de um apartamento do quinto andar que ninguém usava havia anos. Um menino de sete anos passou a esperá-lo na escada para perguntar o que ele ia consertar no dia.
+O cabo Nascimento ficou com o prédio vinte e dois, que tinha uma lavanderia no térreo e uma família em cada andar. Na primeira semana, consertou duas máquinas de lavar, uma porta de garagem e a campainha de um apartamento do quinto andar que ninguém usava havia anos. Um menino de sete anos passou a esperá-lo na escada.
 
 **Menino:**
 
@@ -790,11 +746,11 @@ O cabo Nascimento ficou com o prédio vinte e dois, que tinha uma lavanderia no 
 
 — É uma empresa grande?
 
-Nascimento pensou na Infinity, escondida acima das nuvens.
+Nascimento pensou na Infinity acima das nuvens e no complexo que começava a crescer debaixo dos pés do menino.
 
 **Nascimento:**
 
-— É.
+— Bem grande.
 
 **Menino:**
 
@@ -804,9 +760,9 @@ Nascimento pensou na Infinity, escondida acima das nuvens.
 
 — Porque alguém tem que consertar. E eu gosto.
 
-O menino aceitou a resposta com a seriedade de quem estava decidindo se aquele homem era confiável. Na semana seguinte, trouxe um carrinho de brinquedo com a roda solta.
+Na semana seguinte, o menino trouxe um carrinho de brinquedo com a roda solta.
 
-Nos duzentos e doze apartamentos vazios, os integrantes da Baluarte começaram a chegar aos poucos. Uma família de técnicos da casa de máquinas ocupou o terceiro andar do prédio quinze. Quatro soldados da CHARLIE dividiram dois apartamentos no prédio trinta. Shirou Emiya pediu um apartamento com cozinha grande e recebeu um no prédio doze, onde, em três dias, já tinha sido convidado para jantar por duas vizinhas.
+Nos duzentos e doze apartamentos vagos, os integrantes da Baluarte começaram a chegar. Uma família de técnicos da casa de máquinas ocupou o terceiro andar do prédio quinze. Quatro soldados da CHARLIE dividiram dois apartamentos no prédio trinta, e o apartamento do lado virou o paiol deles, com porta reforçada e um vaso de planta na frente. Shirou Emiya pediu um apartamento com cozinha grande e recebeu um no prédio doze, onde, em três dias, já tinha sido convidado para jantar por duas vizinhas.
 
 **Wade:**
 
@@ -832,47 +788,51 @@ Nos duzentos e doze apartamentos vazios, os integrantes da Baluarte começaram a
 
 — Três vezes, Wade.
 
-### O mapa de Leila
+### O mapa do distrito
 
-No fim da segunda semana, Leila levou um mapa ao Slayer. Era um mapa simples, impresso em papel comum, com cinquenta pontos verdes espalhados pelo vigésimo distrito. Alguns ficavam juntos, em grupos de três ou quatro prédios na mesma rua. Outros estavam sozinhos.
+No fim da segunda semana, Tony levou o mapa de volta à ponte, agora com mais camadas do que o Slayer pediria. Cinquenta prédios em azul. Seis helipontos em amarelo. A mancha cinza do complexo, que já tinha dobrado de tamanho. E, por cima de tudo, uma malha fina de pontos brancos que pulsavam devagar.
 
-**Leila:**
+**JARVIS:**
 
-— Todos os cinquenta com responsável. Os duzentos e doze apartamentos com morador nosso ou em preparação. Nenhuma reclamação formal dos inquilinos antigos. Duas reclamações informais: barulho de obra no prédio dezoito, onde estamos fazendo um dos helipontos, e cheiro de tinta no prédio trinta e um.
+— A escuta do distrito está ativa. Rádio da polícia, chamadas de emergência, tráfego da CCG na região. Nenhuma reclamação formal dos inquilinos. Duas informais: barulho de obra no prédio dezoito, onde fica um dos helipontos, e cheiro de tinta no prédio trinta e um.
 
 **Slayer:**
 
 — Resolveram?
 
-**Leila:**
+**Tony Stark:**
 
-— A obra agora para às cinco. A tinta seca amanhã.
+— A obra agora para às cinco. A tinta seca amanhã. E o Thor prometeu não testar o heliponto do dezoito pousando nele sem aeronave.
 
-O Slayer olhou o mapa por um longo momento. Os pontos verdes cobriam o distrito como pequenas luzes espalhadas. Não eram uma rede militar. Eram endereços.
+**Thor:**
+
+— Prometi não testar *esta semana*.
+
+O Slayer olhou o mapa por um longo momento. Os pontos azuis e a malha branca cobriam o distrito inteiro. Não eram endereços. Era território.
 
 **Slayer:**
 
 — Algum comércio?
 
-**Leila:**
+**Tony Stark:**
 
-— Doze dos prédios têm loja no térreo. Oito estavam alugadas e continuam. Quatro estavam vazias. Uma delas é especial.
+— Doze prédios têm loja no térreo. Oito estavam alugadas e continuam. Quatro vazias. Uma delas é especial.
 
-Ela colocou o dedo num ponto verde no meio de uma rua estreita, entre uma papelaria e uma floricultura.
+Ele pôs o dedo num ponto azul no meio de uma rua estreita, entre uma papelaria e uma floricultura.
 
-**Leila:**
+**Tony Stark:**
 
-— Prédio três. Térreo comercial, dois andares de escritório em cima. Ótimo lugar para a administração predial: fica no centro dos cinquenta, tem acesso de serviço pela rua de trás e uma sala técnica no subsolo. A loja do térreo estava fechada havia um ano. Era um sebo antigo. Os livros ainda estão lá dentro.
+— Prédio três. Térreo comercial, dois andares de escritório em cima, acesso de serviço pela rua de trás e ligação direta com o complexo pelo subsolo. Bom lugar para a administração dos prédios. A loja do térreo estava fechada havia um ano. Era um sebo antigo. Os livros ainda estão lá dentro.
 
 **Slayer:**
 
 — O que tem em volta?
 
-Leila não respondeu de imediato. Puxou uma foto da pasta. Mostrava a fachada do prédio três, uma vitrine empoeirada e, refletido no vidro, o outro lado da rua.
+JARVIS projetou uma foto. A fachada do prédio três, uma vitrine empoeirada e, refletido no vidro, o outro lado da rua.
 
 Do outro lado da rua havia um café pequeno, de toldo escuro e janelas largas, com duas mesas junto ao vidro. Acima da porta, em letras discretas, estava escrito *Anteiku*.
 
-**Leila:**
+**Tony Stark:**
 
 — Bem em frente, um café.
 
@@ -884,7 +844,7 @@ Do outro lado da rua havia um café pequeno, de toldo escuro e janelas largas, c
 
 Touka viu o caminhão antes de ver as pessoas.
 
-Era um caminhão de mudança azul, pequeno, desses que cabiam nas ruas estreitas do vigésimo distrito, e estava parado exatamente diante da vitrine do sebo fechado, do outro lado da rua. Dois homens descarregavam estantes vazias. Uma mulher de cabelo preso e prancheta na mão conferia cada peça antes de deixá-la entrar.
+Era um caminhão de mudança azul, pequeno, desses que cabiam nas ruas estreitas do vigésimo distrito, e estava parado exatamente diante da vitrine do sebo fechado, do outro lado da rua. Dois homens descarregavam estantes vazias. Um terceiro, loiro, de ombros largos e prancheta na mão, conferia cada peça antes de deixá-la entrar.
 
 Touka estava alinhando as cadeiras do Anteiku, como fazia toda manhã antes da escola. Parou com uma cadeira no ar.
 
@@ -906,7 +866,7 @@ Yoshimura levantou os olhos do moedor de café. Do balcão, via a rua inteira pe
 
 — Alguém quis agora.
 
-Touka pôs a cadeira no chão e foi até a janela. Os homens do caminhão usavam uniforme azul-escuro sem logotipo. Um deles, mais jovem, de cabelo curto, carregava duas estantes de uma vez como se não pesassem nada. A mulher da prancheta disse alguma coisa a ele, e ele riu e pôs uma das estantes no chão para carregar direito.
+Touka pôs a cadeira no chão e foi até a janela. Os homens do caminhão usavam uniforme azul-escuro sem logotipo. Um deles, enorme, de barba e cabelo preso, carregava duas estantes de uma vez como se não pesassem nada. O loiro da prancheta disse alguma coisa a ele, e ele riu alto e pôs uma das estantes no chão para carregar direito.
 
 **Touka:**
 
@@ -934,7 +894,7 @@ Yoshimura não respondeu de imediato. Terminou de moer a porção de grãos, bat
 
 — Ela não sabia. Muitos.
 
-Touka observou a mulher da prancheta entrar no sebo e acender a luz. Pela primeira vez em um ano, a vitrine empoeirada mostrou o que havia dentro: estantes altas ainda cheias de livros velhos, uma escada de madeira encostada numa delas, um balcão com um sino de metal em cima.
+Touka observou o homem da prancheta entrar no sebo e acender a luz. Pela primeira vez em um ano, a vitrine empoeirada mostrou o que havia dentro: estantes altas ainda cheias de livros velhos, uma escada de madeira encostada numa delas, um balcão com um sino de metal em cima.
 
 **Touka:**
 
@@ -968,55 +928,43 @@ Ela não achou graça. Saiu para o colégio.
 
 ### Livros de um homem morto
 
-Dentro do sebo, Leila tirou a poeira do balcão com a palma da mão e espirrou duas vezes.
+Dentro do sebo, Tony Stark passou o dedo no balcão, olhou a poeira e limpou o dedo na calça de Thor.
 
-**Nascimento:**
+**Thor:**
 
-— Saúde.
+— Eu vi isso.
 
-**Leila:**
+**Tony Stark:**
 
-— Obrigada. Isso aqui não vê pano há um ano.
+— Era para ver. Isto aqui não vê pano há um ano.
 
-O sebo se chamava Hanamichi, e o nome continuava pintado na vitrine em letras douradas meio apagadas. Nos papéis da compra, constava que o antigo dono, um senhor chamado Hanamichi Shigeru, tinha morrido sem herdeiros que quisessem o negócio, e a incorporadora ficara com o prédio e tudo que havia dentro. Quatro mil e poucos livros. Leila tinha pensado em doá-los. Depois tinha pensado melhor.
+O sebo se chamava Hanamichi, e o nome continuava pintado na vitrine em letras douradas meio apagadas. Nos papéis da compra, o antigo dono, um senhor chamado Hanamichi Shigeru, tinha morrido sem herdeiros que quisessem o negócio, e a incorporadora ficara com o prédio e tudo que havia dentro. Quatro mil e poucos livros.
 
-**Nascimento:**
+**Steve Rogers:**
 
-— Vamos jogar fora?
+— O que a gente faz com eles?
 
-**Leila:**
+**Tony Stark:**
 
-— Vamos vender.
+— Vende. A administração dos prédios precisa de um escritório na rua, e o JARVIS precisa de uma porta que dê para o complexo sem ser uma garagem. O escritório fica em cima. A porta fica nos fundos. E na frente tem uma loja que já era uma loja, com livros que já eram livros, numa rua onde as pessoas se lembram dela. Vitrine fechada com papel pardo e placa de administração predial é um lugar onde ninguém entra. Sebo aberto é um lugar onde qualquer um entra. Qual dos dois chama mais atenção?
 
-**Nascimento:**
-
-— A Baluarte vai abrir uma livraria?
-
-**Leila:**
-
-— A administração dos prédios precisa de um escritório. O escritório fica em cima. Embaixo tem uma loja que já era uma loja, com livros que já eram livros, numa rua onde as pessoas se lembram dela. Se eu fechar a vitrine com papel pardo e colocar uma placa de “administração predial”, vira um lugar onde ninguém entra. Se eu abrir o sebo, vira um lugar onde qualquer um entra. Qual dos dois parece mais suspeito?
-
-Nascimento pensou.
-
-**Nascimento:**
+**Steve Rogers:**
 
 — O fechado.
 
-**Leila:**
+**JARVIS (pelo comunicador):**
 
-— O fechado.
+— O fechado, senhor. Já incluí o estoque no inventário. Há três primeiras edições de Takatsuki Sen na estante da vitrine.
 
-Ela puxou um livro da estante mais próxima. Era um romance antigo, de capa mole, com o nome de alguém escrito a lápis na primeira página e uma data de trinta anos atrás.
+**Tony Stark:**
 
-**Leila:**
+— Viu? O velho tinha gosto. Ninguém joga isso fora.
 
-— Além disso, alguém tem que cuidar disso. O velho gastou a vida juntando. Não vou jogar no lixo porque a gente é de outro mundo.
-
-Shirou Emiya chegou ao meio-dia com uma caixa de ferramentas e uma sacola de pano cheia de bolinhos de arroz. Tinha se oferecido para ajudar na arrumação depois de ouvir Leila dizer, na nave, que as estantes estavam bambas.
+Shirou Emiya chegou ao meio-dia com uma caixa de ferramentas e uma sacola de pano cheia de bolinhos de arroz. Tinha se oferecido para consertar as estantes. O cabo Nascimento, síndico do prédio vinte e dois, veio junto para limpar a vitrine.
 
 **Shirou:**
 
-— Eu conserto as estantes. Alguém sabe ler kanji antigo?
+— Alguém sabe ler kanji antigo?
 
 **Nascimento:**
 
@@ -1024,127 +972,83 @@ Shirou Emiya chegou ao meio-dia com uma caixa de ferramentas e uma sacola de pan
 
 **Shirou:**
 
-— A luva traduz o que você lê. Mas não te diz se o livro é raro.
+— A luva traduz. Não diz se o livro é raro.
 
-Leila apontou para os fundos da loja.
+**Tony Stark:**
 
-**Leila:**
-
-— Milo vai cuidar do catálogo depois da aula. Ele organizou a biblioteca da nave inteira com treze anos. Eu confio mais nele do que em mim com livro.
+— O Milo vai cuidar do catálogo depois da aula. Ele organizou a biblioteca da Infinity inteira com treze anos. Eu confio mais nele do que em mim com livro.
 
 **Shirou:**
 
 — Ele vai ficar insuportável de feliz.
 
-**Leila:**
+**Tony Stark:**
 
-— Eu sei. Por isso eu ainda não contei.
+— Por isso eu ainda não contei.
 
 ### Os vizinhos
 
-No Japão, quem se muda leva um presente aos vizinhos. Leila tinha lido isso num guia da cidade e confirmado com Sato, o vidraceiro do bairro que já consertara janelas de três prédios da Baluarte e se tornara, sem que ninguém combinasse, o principal informante de costumes da administração.
+No Japão, quem se muda leva um presente aos vizinhos. Steve tinha lido isso no guia que o JARVIS preparou e confirmado com Sato, o vidraceiro do bairro que já consertara janelas de três prédios da Baluarte.
 
 **Sato:**
 
-— Uma coisa pequena. Toalha, sabonete, doce. Nada caro, senão parece que a senhora quer alguma coisa.
+— Uma coisa pequena. Doce, toalha. Nada caro, senão parece que o senhor quer alguma coisa.
 
-**Leila:**
+Steve comprou doces de feijão numa confeitaria da avenida e saiu com Tony às três da tarde. Thor ficou no sebo, porque Tony disse que ele não cabia numa papelaria.
 
-— E se eu quiser alguma coisa?
-
-**Sato:**
-
-— Aí a senhora pede depois. Primeiro o doce.
-
-Leila comprou doces de feijão numa confeitaria da avenida, embrulhados em papel simples, e saiu com Nascimento para a rua às três da tarde.
-
-A papelaria ficava à esquerda do sebo. A dona, a senhora Nishino, tinha uns sessenta anos, óculos pendurados numa corrente e a desconfiança cuidadosa de quem já vira três donos passarem pelo prédio ao lado. Recebeu o pacote com as duas mãos e uma reverência pequena.
+A dona da papelaria à esquerda, a senhora Nishino, tinha uns sessenta anos, óculos pendurados numa corrente e a desconfiança de quem já vira três donos passarem pelo prédio ao lado.
 
 **Nishino:**
 
 — Vão reabrir o Hanamichi?
 
-**Leila:**
+**Steve Rogers:**
 
-— Vamos. Com os mesmos livros. E com o nome.
-
-A senhora Nishino olhou para a vitrine, para as letras douradas, e alguma coisa no rosto dela se desmanchou um pouco.
+— Com os mesmos livros. E com o nome.
 
 **Nishino:**
 
 — Ele comprava lápis aqui toda segunda-feira. Quarenta anos. Nunca escreveu com nenhum, que eu saiba. Acho que só gostava de conversar.
 
-**Leila:**
+**Tony Stark:**
 
-— A senhora vai continuar tendo com quem conversar.
+— A senhora vai continuar tendo com quem conversar. Talvez até demais. Eu falo muito.
 
-**Nishino:**
+A senhora Nishino achou aquilo, para surpresa dela mesma, engraçado. Contou que o sobrinho morava no prédio trinta e um e que a tinta tinha fedido a semana inteira. Steve disse que a administração ficava ali em cima, para qualquer coisa.
 
-— Vocês são da empresa que comprou os prédios da incorporadora?
-
-**Leila:**
-
-— Somos.
-
-**Nishino:**
-
-— Meu sobrinho mora no prédio trinta e um. Disse que a tinta fedeu a semana inteira.
-
-**Leila:**
-
-— Secou ontem. Pode dizer a ele que se precisar de qualquer coisa, a administração fica aqui em cima.
-
-A senhora Nishino guardou o pacote debaixo do balcão e disse que passaria para ver os livros. Não prometeu comprar nenhum.
-
-A floricultura ficava à direita. O dono, o senhor Ishida, era um homem de quarenta e poucos anos com as mãos sempre molhadas e uma filha pequena que fazia a lição de casa num banquinho entre os vasos. Ele aceitou o doce, ofereceu em troca um vaso de violetas para a vitrine do sebo e não aceitou recusa.
-
-**Ishida:**
-
-— Livro sem flor é triste. O velho Hanamichi sempre tinha uma.
-
-**Nascimento:**
-
-— Quanto é?
-
-**Ishida:**
-
-— É presente. Vocês trouxeram doce, eu dou flor. Assim ninguém deve nada.
-
-A filha dele, sem levantar os olhos do caderno, perguntou se a loja nova ia ter livro de desenho. Nascimento disse que ia procurar. Ela fez que sim com a cabeça, como quem fecha um negócio.
+Na floricultura à direita, o senhor Ishida aceitou o doce e deu em troca um vaso de violetas para a vitrine, sem aceitar recusa: livro sem flor é triste, o velho sempre tinha uma. A filha dele, sem levantar os olhos do caderno, perguntou se a loja nova ia ter livro de desenho. Steve prometeu procurar. Ela fez que sim, como quem fecha um negócio.
 
 ### O café
 
-Na calçada, de volta, Leila parou diante do sebo e olhou para o outro lado da rua.
+Na calçada, de volta, Tony parou diante do sebo e olhou para o outro lado da rua.
 
-O Anteiku estava com as luzes acesas, embora ainda fosse de tarde. Pelas janelas largas, dava para ver um homem grisalho atrás do balcão e duas ou três mesas ocupadas. Uma moça de avental levava uma bandeja. Era o mesmo café do reflexo na foto da pasta.
+O Anteiku estava com as luzes acesas. Pelas janelas largas, dava para ver um homem grisalho atrás do balcão e duas ou três mesas ocupadas. Era o café do reflexo na foto da pasta três.
 
-**Nascimento:**
+**Steve Rogers:**
 
-— Levamos um doce lá também?
+— Levamos doce lá também?
 
-Leila pensou.
+**Tony Stark:**
 
-**Leila:**
+— Não é vizinho de porta, é vizinho de rua. E é um café. Ninguém leva doce para um café. Entra, senta e pede.
 
-— Não estamos no mesmo prédio. Lá não é vizinho de porta, é vizinho de rua. E é um café. Ninguém leva doce para um café. A gente entra, senta e pede.
-
-**Nascimento:**
+**Steve Rogers:**
 
 — Então a gente entra?
 
-**Leila:**
+**Tony Stark:**
 
-— Hoje não. Estou com poeira até a alma.
+— Hoje não. Estou com poeira até a alma, e o Price nunca me perdoaria se eu fosse primeiro.
 
-Naquela noite, na Infinity, ela contou ao Slayer sobre a papelaria, a floricultura, as violetas e o café. Price estava na sala. Tinha ouvido a palavra café e erguido a cabeça como um cão que ouviu o barulho da coleira.
+Naquela noite, na Infinity, Tony contou ao Slayer sobre a papelaria, a floricultura, as violetas e o café. Price estava na sala. Tinha ouvido a palavra café e erguido a cabeça como um cão que ouviu o barulho da coleira.
 
 **Price:**
 
 — Que tipo de café?
 
-**Leila:**
+**Tony Stark:**
 
-— Pequeno. Antigo. Parece bem cuidado. A dona da papelaria disse que é o melhor café do distrito.
+— Pequeno. Antigo. Bem cuidado. A dona da papelaria disse que é o melhor do distrito. E fica bem em frente à nossa porta, o que, do ponto de vista de vigilância, é ótimo, e do ponto de vista de cafeína, é melhor ainda.
 
 **Price:**
 
@@ -1198,61 +1102,79 @@ O gato desceu da pilha, passou entre as pernas dos dois, cheirou a caixa de ferr
 
 ### Mais fundo
 
-Os dois andares de subsolo da incorporadora eram só o começo.
+Os dois andares de subsolo da incorporadora eram só a porta de entrada.
 
-Shockwave tinha um projeto. Ele o apresentou numa tarde ao Slayer, a Leila e aos chefes de departamento, numa mesa de reunião montada no meio do galpão, entre um empilhador e uma pilha de estrados.
-
-**Shockwave:**
-
-— Abaixo do segundo subsolo há rocha estável por sessenta metros. Podemos escavar sem ruído na superfície, com tecnologia de corte que não transmite vibração. Três níveis. O primeiro para logística, o segundo para pesquisa e medicina, o terceiro para a ligação direta com a nave.
-
-**Leila:**
-
-— Sem ruído mesmo? Tem um prédio residencial do lado.
+Shockwave apresentou o projeto numa tarde, numa mesa montada no meio do galpão, entre um empilhador e uma pilha de estrados. O Slayer, Tony Stark, Chief, Ratchet e os chefes de departamento em volta. JARVIS projetou o distrito sobre a mesa, e Shockwave afundou a imagem até a rocha.
 
 **Shockwave:**
 
-— Sem ruído. Fiz o cálculo considerando um bebê dormindo no terceiro andar do prédio vizinho.
+— Abaixo do vigésimo distrito há rocha estável por centenas de metros. Os cinquenta prédios ficam por cima dela como pregos num tabuleiro. Proponho escavar um complexo só, ligando todos eles. Setor médico. Setor científico. Administração. Logística, oficinas e garagem da frota. Alojamento de reserva. E a ligação direta com a nave.
 
-**Leila:**
+A imagem cresceu na mesa. Não era um bunker. Eram avenidas subterrâneas, praças técnicas, blocos inteiros de salas, galerias que se abriam embaixo de cada um dos cinquenta prédios como raízes embaixo de árvores.
+
+**Tony Stark:**
+
+— Você desenhou um bairro.
+
+**Shockwave:**
+
+— Desenhei o que a operação vai precisar daqui a seis meses. Construir pela metade agora e ampliar depois é ineficiente.
+
+**Chief:**
+
+— E o barulho?
+
+**Shockwave:**
+
+— Nenhum na superfície. A tecnologia de corte não transmite vibração. Fiz o cálculo considerando um bebê dormindo no terceiro andar do prédio vizinho ao galpão.
+
+**Tony Stark:**
 
 — Por que um bebê?
 
 **Shockwave:**
 
-— Porque existe um bebê dormindo no terceiro andar do prédio vizinho. A mãe reclamou do barulho da obra de reforma do galpão ao síndico. O síndico registrou. Eu li o registro.
+— Porque existe um bebê dormindo no terceiro andar do prédio vizinho ao galpão. A mãe reclamou do barulho da reforma ao síndico. O síndico registrou. O JARVIS me repassou o registro.
 
-Leila ficou em silêncio. O Slayer olhou para Shockwave por um momento.
+**JARVIS:**
+
+— A criança se chama Haruto. Dorme mal às terças.
+
+O Slayer olhou para Shockwave por um momento.
 
 **Slayer:**
 
-— E se a escavação acordar o bebê?
+— E se a escavação acordar o Haruto?
 
 **Shockwave:**
 
-— Paramos.
+— Paramos e recalculamos.
 
 **Slayer:**
 
 — Aprovado.
 
-Levou nove dias. Ninguém no prédio vizinho acordou.
+Wheeljack e os engenheiros da Infinity escavaram por semanas. Na superfície, ninguém ouviu nada. O Haruto continuou dormindo mal às terças, mas por outros motivos.
 
-### Departamentos
+### A cidade de baixo
 
-Quando os três níveis ficaram prontos, a Baluarte começou a ocupá-los com o cuidado de quem se muda para uma casa onde ainda não sabe onde fica o interruptor.
+Quando os primeiros setores ficaram prontos, descer até eles era como entrar em outra cidade que alguém tinha esquecido de acender por fora.
 
-No primeiro nível ficou a logística: estoques de comida e água, peças de reposição para os cinquenta prédios, os veículos menores da frota, as luvas de camuflagem em carregadores alinhados como xícaras num armário. Mara organizou a escala. Na parede, alguém pregou um papel escrito à mão: *Quem pegar ferramenta, devolve no lugar. Isso vale para você, Wade.*
+A logística ocupava galerias inteiras: estoques de comida e água, peças de reposição para os cinquenta prédios, a garagem da frota terrestre, oficinas onde os Autobots trabalhavam em tamanho real sem abaixar a cabeça, as luvas de camuflagem em carregadores alinhados como xícaras num armário. Mara organizou a primeira escala de turnos. Na parede da oficina principal, alguém pregou um papel escrito à mão: *Quem pegar ferramenta, devolve no lugar. Isso vale para você, Wade.*
 
-No segundo nível ficaram a pesquisa e a medicina. Ratchet chefiava a ala médica, com uma equipe de doze médicos humanos e dois autobots, e uma enfermaria de vinte leitos que ele torcia para nunca encher. Do outro lado do corredor, o laboratório de Shockwave ocupava três salas, todas brancas, todas vazias, todas esperando.
+A administração ficou num bloco próprio, embaixo dos prédios do centro, com a sala de escuta do JARVIS no meio: paredes de telas mostrando o tráfego do distrito, o rádio da polícia, as chamadas de emergência e um mapa onde cada ponto azul era um prédio da Baluarte. Tony chamava aquilo de sala de estar.
+
+O setor médico era um hospital. Ratchet chefiava, com equipes de médicos humanos e autobots, centro cirúrgico, enfermarias e uma ala de trauma que ele torcia para nunca encher.
+
+Do outro lado da praça técnica, o setor científico de Shockwave ocupava um bloco inteiro: laboratórios de biologia, química, engenharia, uma sala de análise de dados ligada à escuta do JARVIS. A maior parte das bancadas ainda estava limpa.
 
 **Ratchet:**
 
-— Você montou um laboratório inteiro sem saber o que vai pesquisar.
+— Você montou um centro de pesquisa inteiro sem ter uma amostra.
 
 **Shockwave:**
 
-— Eu sei o que vou pesquisar. Não sei se vou poder.
+— Eu sei o que vou pesquisar. Ainda não tenho o material.
 
 **Ratchet:**
 
@@ -1260,15 +1182,15 @@ No segundo nível ficaram a pesquisa e a medicina. Ratchet chefiava a ala médic
 
 **Shockwave:**
 
-— A biologia deles. Quando houver material.
+— A biologia deles.
 
 **Ratchet:**
 
-— E quando vai haver?
+— E quando vai ter material?
 
 **Shockwave:**
 
-— Quando o comandante decidir que vale o risco de alguém notar. Um ghoul que some vira boato. Uma amostra recolhida por gente estranha vira investigação da CCG. Prefiro que o material venha até mim.
+— Quando o comandante decidir que vale o risco de alguém notar. Uma amostra recolhida por gente estranha vira investigação da CCG, e a investigação da CCG anda até o lugar de onde a gente veio. Prefiro que o material venha até mim.
 
 **Ratchet:**
 
@@ -1278,23 +1200,23 @@ No segundo nível ficaram a pesquisa e a medicina. Ratchet chefiava a ala médic
 
 — Num distrito com essa densidade, alguma coisa sempre aparece. A paciência é o instrumento mais barato deste laboratório.
 
-Ratchet olhou para as três salas brancas e vazias.
+Ratchet olhou para as bancadas limpas.
 
 **Ratchet:**
 
-— É o único instrumento deste laboratório.
+— É o único instrumento ligado neste laboratório.
 
 **Shockwave:**
 
 — Por enquanto.
 
-No terceiro nível, um elevador de carga subia até um ponto da cidade onde a Infinity podia baixar um feixe de transporte sem que ninguém visse. Chief chamava aquilo de porta dos fundos. Wade chamava de elevador para o céu. A placa na parede, escrita por Leila, dizia apenas *Acesso restrito*.
+No ponto mais fundo, embaixo do prédio um, ficava a ligação com a nave: um poço por onde a Infinity podia baixar carga e gente sem que ninguém na rua visse. Chief chamava aquilo de porta dos fundos. Wade chamava de elevador para o céu. A placa na parede, escrita pelo próprio Tony, dizia apenas *Acesso restrito. Sim, Wade, você também.*
 
 ### Diferenças
 
-Na primeira noite em que a instalação funcionou por inteiro, metade da ALFA e um pedaço da TANGO acabaram jantando no refeitório do primeiro nível, porque era mais perto do que subir para a nave.
+Na primeira noite em que o setor de logística funcionou por inteiro, metade da ALFA e um pedaço da TANGO acabaram jantando num dos refeitórios do complexo, porque era mais perto do que subir para a nave.
 
-O refeitório era pequeno, com seis mesas compridas e uma cozinha que Shirou tinha inaugurado com um caldeirão de curry. Soap comia o segundo prato. Gaz já estava no terceiro. Dante tinha pedido pizza por telefone, de uma pizzaria da avenida, e o entregador tinha deixado a caixa no portão de carga do galpão sem perguntar nada, o que Dante considerou a maior prova de civilização daquele mundo.
+Era o refeitório mais próximo da garagem, com mesas compridas e uma cozinha que Shirou tinha inaugurado com um caldeirão de curry. Soap comia o segundo prato. Gaz já estava no terceiro. Dante tinha pedido pizza por telefone, de uma pizzaria da avenida, e o entregador tinha deixado a caixa no portão de carga do galpão do prédio um sem perguntar nada, o que Dante considerou a maior prova de civilização daquele mundo.
 
 **Soap:**
 
@@ -1356,7 +1278,7 @@ Soap riu. Gaz riu. Kratos voltou à colher. Mas a frase ficou na mesa, junto com
 
 Às onze da noite, a impressora do laboratório de Shockwave ligou sozinha pela primeira vez.
 
-Era um relatório de vinte páginas, compilado por VEGA a partir de tudo que a cidade publicava. Shockwave o leu em pé, ao lado da impressora, enquanto ela ainda cuspia as últimas folhas.
+Era um relatório de vinte páginas, compilado por VEGA a partir de tudo que a cidade publicava. Era só o ponto de partida. A escuta do JARVIS ainda estava aprendendo o distrito, e Shockwave queria primeiro saber o que a cidade dizia de si mesma. Shockwave o leu em pé, ao lado da impressora, enquanto ela ainda cuspia as últimas folhas.
 
 Havia folhetos oficiais da CCG distribuídos em escolas. Havia trechos de entrevistas de investigadores à imprensa. Havia um artigo de divulgação científica, de uma revista para o público geral, que falava de um tipo de célula presente em níveis altíssimos no corpo dos ghouls, chamada célula Rc, e de portões nas entradas dos prédios da CCG que mediam esse nível em quem passava. Havia uma frase de um folheto escolar, que Shockwave sublinhou duas vezes:
 
@@ -1382,7 +1304,7 @@ Ratchet entrou no laboratório, viu o olho de Shockwave fixo na folha e parou na
 
 Ele juntou as vinte páginas, prendeu com um clipe e escreveu na capa, à mão: *Perguntas abertas — 1.*
 
-Depois guardou a pasta numa gaveta vazia, numa sala vazia, num laboratório que ainda não tinha permissão para pesquisar nada.
+Depois guardou a pasta numa gaveta, ao lado de uma bancada limpa, num laboratório que esperava a primeira amostra.
 
 <!-- fim do capítulo 5 -->
 
@@ -1390,7 +1312,7 @@ Depois guardou a pasta numa gaveta vazia, numa sala vazia, num laboratório que 
 
 ### A sala das luvas
 
-Na manhã seguinte, antes de descer, Price levou os três até a sala das luvas no primeiro nível.
+Na manhã seguinte, antes de descer, Price levou os três até a sala das luvas, no setor de logística do complexo.
 
 As luvas de camuflagem estavam alinhadas nos carregadores, cada uma com uma etiqueta de nome. Eram as mesmas de Kuoh. Shockwave e V as tinham revisado na travessia e mudado só uma coisa: o banco de roupas. Em vez de uniformes escolares, a projeção agora oferecia roupas comuns de Tóquio, catalogadas a partir de vitrines, fotos públicas e anúncios de lojas.
 
@@ -1430,7 +1352,7 @@ Ela leu de um papel.
 
 **Mara:**
 
-— Não sei. Ele disse que é uma pergunta aberta.
+— Ele disse que é uma pergunta aberta. Com o Shockwave, isso quer dizer que ele já tem metade da resposta.
 
 ### O que se vê no espelho
 
@@ -1520,7 +1442,7 @@ Mara anotou alguma coisa na prancheta e não comentou mais nada.
 
 ### O teste da escada
 
-Antes de saírem, Mara fez com que os quatro subissem e descessem a escada do primeiro nível duas vezes, passando por ela no meio do caminho.
+Antes de saírem, Mara fez com que os quatro subissem e descessem a escada de serviço duas vezes, passando por ela no meio do caminho.
 
 Na primeira vez, Soap encostou o ombro no dela sem querer. O suéter azul projetado tocou o braço de Mara, e ela sentiu a placa do colete dele, dura, fria, nada parecida com lã.
 
@@ -1558,15 +1480,23 @@ Wade apareceu na sala das luvas quando os quatro já estavam de saída.
 
 **Price:**
 
-— Porque o Slayer disse quatro pessoas. E porque você vai chegar no café e pedir uma coisa que não existe no cardápio, e o dono vai tentar fazer, e você vai elogiar tanto que ele vai lembrar de você para sempre.
+— Porque o Slayer disse grupos de quatro, e o Rokuro e a Benio já desceram com a cota de casal do dia. E porque você vai chegar no café e pedir uma coisa que não existe no cardápio, e o dono vai tentar fazer, e você vai elogiar tanto que ele vai lembrar de você para sempre.
 
 **Wade:**
 
-— Isso é uma coisa ruim?
+— Espera. O Rokuro já está lá?
+
+**Gaz:**
+
+— Saiu cedo com a Benio. Disse que ia "conhecer a rua".
+
+**Wade:**
+
+— Conhecer a rua é código pra comer doce. Isso é uma coisa ruim?
 
 **Price:**
 
-— Hoje é.
+— Hoje é. Sobre você ir junto, não sobre o doce.
 
 Wade se encostou no batente, cruzou os braços e fez cara de criança proibida de ir ao parque.
 
@@ -1620,7 +1550,7 @@ A senhora Nishino olhou para eles por um segundo, sem parar de varrer. Viu quatr
 
 O sino da porta do Anteiku tocou quando Price a empurrou. A moça do balcão levantou os olhos, disse a frase de boas-vindas que dizia para todo mundo e voltou à xícara que estava limpando.
 
-Ninguém olhou para eles duas vezes.
+Ninguém olhou para eles duas vezes. Ninguém, exceto o casal sentado perto do balcão, que já estava com dois pratos de bolo vazios na mesa e um terceiro a caminho.
 
 <!-- fim do capítulo 6 -->
 
@@ -1638,7 +1568,71 @@ Depois, escolheram a mesa. Havia três livres: uma junto à janela, uma no meio 
 
 Quando o de suéter azul sentou, a cadeira rangeu. Um rangido longo, de madeira se queixando, como se ele pesasse o dobro do que parecia. Ele se ajeitou devagar e a cadeira se calou.
 
-Touka pegou o bloco de pedidos e foi até eles.
+Antes que Touka chegasse à mesa, o rapaz do casal perto do balcão virou na cadeira.
+
+O casal tinha chegado meia hora antes. Ele, de moletom cinza e cabelo escuro bagunçado, com cara de quem tinha sido arrastado para fora de casa. Ela, de cabelo branco preso, vestido azul-escuro e postura de quem nunca na vida tinha se encostado numa cadeira, comendo bolo com a concentração de uma cirurgiã. Já era o segundo pedaço. Tinham pedido o terceiro.
+
+**Soap:**
+
+— Olha só. Tá rápido, né, Rokuro? Levou a mulher pra comer alguma coisa?
+
+O rapaz abriu os braços.
+
+**Rokuro:**
+
+— Ela que me levou! Eu só pago.
+
+**Benio:**
+
+— Ele disse que ia ser rápido.
+
+**Gaz:**
+
+— E foi?
+
+**Benio:**
+
+— Foi. O primeiro bolo acabou rápido. O segundo também.
+
+**Rokuro:**
+
+— O segundo era meu.
+
+**Benio:**
+
+— Você estava demorando.
+
+Soap riu alto demais para o tamanho do salão. Rokuro apontou o garfo para ele.
+
+**Rokuro:**
+
+— Ri mesmo, Soap. Na próxima, ela te leva junto e você descobre quanto custa um sábado.
+
+**Benio:**
+
+— Eu ouvi isso.
+
+**Rokuro:**
+
+— Era um elogio.
+
+**Benio:**
+
+— Não era.
+
+Ela não levantou os olhos do prato. Rokuro esfregou a nuca como quem já sabia onde a conta ia cair mais tarde, em casa.
+
+**Price:**
+
+— Comportem-se. Tem gente tomando café.
+
+**Rokuro:**
+
+— A gente é a gente tomando café, capitão.
+
+Touka, atrás do balcão, registrou tudo sem mudar de expressão. Os quatro se conheciam do casal. E o casal, até aquele momento, tinha sido só um casal: um rapaz falante, uma moça bonita e séria, que comia doce como se fosse uma obrigação sagrada.
+
+Touka pegou o bloco de pedidos e foi até a mesa do canto.
 
 **Touka:**
 
@@ -1703,6 +1697,8 @@ Touka sentia o cheiro de todo mundo que entrava no Anteiku. Não queria. Não co
 Os quatro tinham esse cheiro de gente, como todo mundo. Mas tinham também outra coisa, por cima. Óleo. Um óleo fino, de máquina, que ela não sabia de que máquina era. Metal. Pólvora velha, fraca, entranhada como fumaça em roupa. E o de chapéu cheirava a charuto, embora não estivesse fumando nem tivesse cara de quem fuma em lugar fechado.
 
 Nenhum dos quatro cheirava a escritório. Nenhum cheirava a fábrica. Ela não sabia do que cheiravam.
+
+E o casal também não era normal. Agora que ela prestava atenção, a moça de cabelo branco cheirava a incenso e a papel, papel velho e fino, como o de um templo. O rapaz cheirava a gente, mas por baixo havia uma coisa quente demais, parada, como pedra que passou o dia inteiro no sol. Vinha do braço direito dele. Ele comia com a esquerda.
 
 **Yoshimura:**
 
@@ -1796,51 +1792,173 @@ Touka, que estava enxugando um pires, parou.
 
 **Price:**
 
-— Vamos. Com os livros do velho. A senhora que cuida disso é muito teimosa com esse assunto.
+— Vamos. Com os livros do velho. O homem que cuida disso é muito teimoso com esse assunto.
 
 Yoshimura sorriu.
 
 **Yoshimura:**
 
-— Então ela vai se dar bem com a senhora Nishino.
+— Então ele vai se dar bem com a senhora Nishino.
 
-Combinaram um quilo por semana, entregue às segundas. Price pagou o primeiro mês ali mesmo, em dinheiro, e pediu recibo. Yoshimura escreveu o recibo à mão, num bloco com o nome do café. Price dobrou o papel com cuidado e guardou no bolso do casaco como se fosse documento importante.
+Combinaram um quilo por semana, que Price buscaria toda segunda-feira de manhã. Price pagou o primeiro mês ali mesmo, em dinheiro, e pediu recibo. Yoshimura escreveu o recibo à mão, num bloco com o nome do café. Price dobrou o papel com cuidado e guardou no bolso do casaco como se fosse documento importante.
 
 **Price:**
 
-— A administradora vai me pedir. Ela pede tudo.
+— O administrador vai me pedir. Ele pede tudo.
 
 **Yoshimura:**
 
-— É uma boa qualidade numa administradora.
+— É uma boa qualidade num administrador.
 
-### A conta
+### A mesa que não ia embora
 
-Na hora de pagar, Touka trouxe a conta à mesa. O de suéter azul tirou o dinheiro do bolso e contou a quantia exata, moeda por moeda, e empilhou as moedas sobre a nota de maneira que ela pudesse conferir num olhar. O de jaqueta verde pegou os dois pacotes de biscoito e agradeceu duas vezes.
+A tarde andou. Os clientes da janela pagaram e saíram. Um estudante terminou o trabalho que fazia no notebook e foi embora. A senhora do jornal dobrou o jornal, deixou as moedas e saiu. O casal terminou o terceiro bolo. A mesa do canto pediu mais um café.
 
-Quando se levantaram, a cadeira do de suéter rangeu de novo, longa, sofrida.
+Às cinco e meia, só restavam os seis.
 
-**Soap:**
+Yoshimura percebeu antes de Touka. Viu os quatro da mesa do canto trocarem um olhar curto com o casal. Viu a moça de cabelo branco inclinar a cabeça para o rapaz e dizer alguma coisa baixa, de lado, sem tirar os olhos de Touka. Viu o rapaz parar de sorrir.
 
-— Cadeira velha.
+O que Benio tinha dito a Rokuro, baixo demais para qualquer ouvido humano, e talvez não baixo demais para os do balcão, foi simples.
 
-**Touka:**
+**Benio:**
 
-— Ela é velha, sim. Mas é a primeira vez que reclama assim.
+— Os dois do balcão. Não são Kegare. Mas não são só gente.
 
-Soap sorriu sem graça e não respondeu.
+Rokuro passou a informação para Price com um gesto que ninguém de fora entenderia. Price ficou um tempo olhando a xícara vazia.
 
-Saíram em fila, do mesmo jeito que tinham entrado. O de chapéu primeiro, o alto de máscara por último, olhando a rua para os dois lados antes de pisar na calçada. Na porta, o de chapéu se virou.
+Depois tocou o fone no ouvido.
 
 **Price:**
 
-— Voltamos segunda. Para buscar o café. E provavelmente para tomar outro.
+— Comandante. A mulher do café percebeu a gente pelo cheiro e pelo peso. A Benio diz que os dois daqui não são humanos comuns. Vou me apresentar. Prefiro ser o vizinho que se apresentou do que o mistério do outro lado da rua.
+
+A resposta veio curta.
+
+**Slayer (pelo comunicador):**
+
+— A rua é sua, capitão. Nome e organização. O resto fica para depois.
+
+**Price:**
+
+— Entendido.
+
+Ele se levantou e foi até o balcão. Os outros cinco ficaram onde estavam, mas Touka notou que nenhum deles estava mais relaxado.
+
+**Price:**
+
+— O senhor se importa de virar a placa da porta por cinco minutos?
+
+Yoshimura olhou para ele. Depois olhou para Touka, que tinha parado de secar o pires e segurava o pano com força demais.
+
+**Yoshimura:**
+
+— Touka. A placa, por favor.
+
+Ela demorou um segundo a mais do que devia. Depois foi até a porta, virou a placa para *fechado* e ficou ali, de costas para o vidro, entre os seis e a rua.
+
+### Os seis
+
+**Price:**
+
+— Vocês perceberam que tem alguma coisa errada com a gente. A cadeira, o cheiro, o jeito de sentar. Não adianta fingir que não. Então eu vou dizer quem a gente é, e vocês decidem o que fazer com isso.
+
+Ele levou a mão ao pulso e tocou a placa da luva.
+
+O casaco marrom sumiu. No lugar dele, uma jaqueta de campo com bolsos demais, um colete pesado de placas, rádio no ombro, faca no peito. O chapéu continuou o mesmo. A cicatriz nas costas da mão, que antes não estava ali, estava.
+
+Atrás dele, os outros fizeram o mesmo. O suéter azul de Soap virou colete tático, cinto de munição e uma faca presa na perna, e a cadeira, finalmente, fez sentido. Gaz virou um soldado de boné e equipamento leve. O casaco preto de Ghost virou equipamento escuro, sem nenhuma cor, e a máscara de pano virou uma balaclava com uma caveira pintada.
+
+Rokuro e Benio foram os últimos. O moletom cinza virou uma armadura preta e grafite, atravessada por linhas vermelhas que pulsavam devagar, e o braço direito de Rokuro, por baixo da manga recolhida, era de outra cor, de outra matéria, coberto de marcas que pareciam escrita. O vestido de Benio virou o traje de uma exorcista, branco e vermelho, com talismãs de papel presos na faixa da cintura.
+
+**Price:**
+
+— Capitão John Price. Força-Tarefa 141. Sargento MacTavish, sargento Garrick, tenente Riley.
+
+Apontou o casal.
+
+**Price:**
+
+— Rokuro Enmado e Benio Adashino. Equipe PAPA.
+
+**Rokuro:**
+
+— E casados. Ela vai querer que eu diga isso.
+
+**Benio:**
+
+— Eu não pedi.
+
+**Rokuro:**
+
+— Você ia pedir.
+
+**Price:**
+
+— Somos soldados de uma organização militar chamada Baluarte. Compramos os prédios da rua. Vamos morar aqui por um tempo. Não somos da CCG, nem da polícia, nem do governo deste país, e não estamos aqui por causa de vocês.
+
+Silêncio. A máquina de café estalou ao esfriar.
+
+Touka não se mexia. Tinha os olhos fixos na caveira de Ghost, e Yoshimura, mesmo de onde estava, ouvia o coração dela acelerado.
+
+Yoshimura secou as mãos no avental, devagar.
+
+**Yoshimura:**
+
+— E por que estão nos contando isso?
+
+**Price:**
+
+— Porque vocês iam descobrir de um jeito pior. E porque nós vamos tomar café aqui toda semana.
+
+Yoshimura olhou para os seis. Para a armadura de Rokuro, para os talismãs de Benio, para o homem de caveira que segurava a xícara vazia com cuidado para não fazer barulho.
+
+**Yoshimura:**
+
+— E o que nós somos?
+
+**Price:**
+
+— Isso é assunto de vocês. Não vou perguntar hoje.
+
+Benio olhou para Touka. Touka sustentou o olhar.
+
+**Benio:**
+
+— Você ia pular por cima do balcão se ele tivesse mexido a mão rápido demais.
+
+**Touka:**
+
+— Ia.
+
+**Benio:**
+
+— Eu também.
+
+Foi a primeira vez, desde que os seis tinham entrado, que alguma coisa no rosto de Touka afrouxou um pouco.
+
+Price tocou o pulso. A jaqueta de campo virou casaco marrom de novo. Um a um, os outros voltaram a ser o que a rua via: um professor de matemática, um entregador, um homem alto e calado, um casal de sábado.
+
+**Price:**
+
+— Segunda-feira a gente vem buscar o café.
 
 **Yoshimura:**
 
 — Estaremos aqui.
 
-O sino da porta tocou. Touka ficou olhando os quatro atravessarem a rua e entrarem no sebo, um de cada vez, como quem entra em casa.
+### A conta
+
+Soap contou a quantia exata, moeda por moeda, e empilhou as moedas sobre a nota para que ela pudesse conferir num olhar. Gaz pegou os dois pacotes de biscoito e agradeceu duas vezes. Rokuro pagou os três bolos e reclamou do preço baixinho. Benio ouviu e não disse nada, o que foi pior.
+
+Quando Soap se levantou, a cadeira rangeu de novo, longa, sofrida.
+
+**Soap:**
+
+— Desculpa.
+
+Disse isso para a cadeira.
+
+Saíram em fila. Touka destrancou a porta e virou a placa de volta para *aberto*. Ficou olhando os seis atravessarem a rua e entrarem no sebo, um de cada vez, como quem entra em casa.
 
 **Touka:**
 
@@ -1852,37 +1970,53 @@ O sino da porta tocou. Touka ficou olhando os quatro atravessarem a rua e entrar
 
 **Touka:**
 
-— Eles cheiravam a óleo. E a pólvora.
-
-Yoshimura terminou de lavar a cafeteira antes de responder.
+— Eles são soldados. Com armas. Do outro lado da rua.
 
 **Yoshimura:**
 
-— Muita gente cheira a coisas que a gente não entende, Touka. Um mecânico cheira a óleo. Um caçador cheira a pólvora.
+— São. E vieram nos dizer isso sem que ninguém pedisse.
+
+Ela cruzou os braços.
 
 **Touka:**
 
-— Eles não pareciam mecânicos.
+— A moça de cabelo branco sabe que a gente não é normal.
 
 **Yoshimura:**
 
-— Não. Não pareciam.
+— Sabe. E não perguntou.
 
-Ele pendurou o pano no gancho e foi atender um cliente que acabava de entrar.
+Ele pendurou o pano no gancho e olhou pela vitrine para o sebo.
 
-Do outro lado da rua, dentro do sebo, Gaz entregou os dois pacotes de biscoito a Leila para ela guardar até Wade aparecer, e Price colocou o recibo escrito à mão sobre a mesa dela.
+**Yoshimura:**
 
-**Leila:**
+— Gente que poderia perguntar e escolhe não perguntar, Touka, é rara. Vamos ver se continuam assim.
 
-— Um quilo por semana?
+Do outro lado da rua, no escritório em cima do sebo, Gaz deixou os dois pacotes de biscoito em cima da mesa de Tony Stark para guardar até Wade aparecer, e Price colocou o recibo escrito à mão ao lado deles.
+
+**Tony Stark:**
+
+— Um quilo por semana. E vocês se apresentaram.
 
 **Price:**
 
-— Um quilo por semana. Pode tirar do meu salário se o orçamento reclamar.
+— Com autorização.
 
-**Leila:**
+**Tony Stark:**
 
-— O orçamento não vai reclamar. Eu vou. Mas eu também vou beber.
+— Eu sei. O JARVIS ouviu tudo. Eu só queria ver a sua cara dizendo isso.
+
+**JARVIS:**
+
+— Registro arquivado, capitão. E a mistura de três regiões foi anotada para o caso de o fornecedor um dia falhar.
+
+**Price:**
+
+— Ele não vai falhar.
+
+**Tony Stark:**
+
+— Ninguém aqui está apostando contra o café, Price.
 
 <!-- fim do capítulo 7 -->
 
@@ -1900,9 +2034,9 @@ A reunião foi marcada no sebo, no escritório do segundo andar, porque o Slayer
 
 — Eu quero falar sobre esta cidade dentro da cidade.
 
-Era uma sala comprida, com janelas para a rua de trás, uma mesa de reunião que Leila comprara de segunda mão e doze cadeiras que não combinavam. Na parede, uma estante com os arquivos dos cinquenta prédios. Na mesa, uma garrafa térmica cheia do café de Yoshimura, entregue naquela segunda-feira.
+Era uma sala comprida, com janelas para a rua de trás, uma mesa de reunião que Tony tinha comprado de segunda mão por insistência do JARVIS ("coerência com a fachada, senhor") e doze cadeiras que não combinavam. Na parede, uma estante com os arquivos dos cinquenta prédios. Na mesa, uma garrafa térmica cheia do café de Yoshimura, entregue naquela segunda-feira.
 
-O Slayer subiu pela porta de serviço, sem luva de camuflagem, porque não precisava atravessar rua nenhuma. Sentou-se na cabeceira, de armadura, e a cadeira de segunda mão aguentou como pôde.
+O Slayer subiu pelo acesso do complexo, sem luva de camuflagem, porque não precisava atravessar rua nenhuma. Sentou-se na cabeceira, de armadura, e a cadeira de segunda mão aguentou como pôde.
 
 Estavam lá Price, Ghost, Soap e Gaz. Shockwave, em holoforma humana para caber na escada, ocupava a outra cabeceira com uma pilha de papéis. Ratchet e Jin-Woo, de um lado. Dante e Vergil, do outro, porque Dante tinha pedido para vir e Vergil tinha vindo para ter certeza de que Dante não falasse demais. Kratos estava em pé, encostado na estante, de braços cruzados.
 
@@ -1926,7 +2060,15 @@ Shockwave começou. Não leu o relatório inteiro. Leu os pontos.
 
 — Três fontes diferentes mencionam que ghouls bebem café. Não sei se é verdade.
 
-Price, Soap e Gaz trocaram um olhar. Ninguém disse nada. Ninguém precisou.
+Price, Soap e Gaz trocaram um olhar.
+
+**Price:**
+
+— A Benio disse que os dois do café não são gente comum. Não disse o que são.
+
+**Shockwave:**
+
+— Uma observação de uma exorcista, um rumor sobre café e um café em frente ao nosso prédio. Correlação. Não é prova. Mas está anotado.
 
 **Shockwave:**
 
@@ -1962,83 +2104,47 @@ Ninguém disse nada por um momento.
 
 **Shockwave:**
 
-— Para a CCG, é uma ameaça a ser eliminada. Para a lei, ao que parece, não é uma pessoa: não encontrei um processo, um julgamento, um advogado. Encontrei relatórios de extermínio. Para a população, é um medo que mora ao lado.
-
-**Slayer:**
-
-— E para você?
-
-Shockwave baixou os papéis.
-
-**Shockwave:**
-
-— Para mim, é uma palavra que está fazendo trabalho demais. Ela está sendo usada para dizer “espécie”, “criminoso”, “predador” e “inimigo” ao mesmo tempo. Essas quatro coisas não são a mesma coisa. Um predador não é um criminoso. Um leão não comete assassinato. Um criminoso não é uma espécie. E nem toda espécie é inimiga.
+— Depende de quem classifica. Para a CCG, é alvo. Para a lei, não encontrei processo, julgamento ou advogado, só relatórios de extermínio. Para a população, é um medo que mora ao lado. As três classificações usam a mesma palavra para coisas diferentes: espécie, predador, criminoso, inimigo. Isso torna os dados deles ruins.
 
 **Dante:**
 
-— Um leão que come gente é um problema.
+— Um bicho que come gente é um problema, qualquer que seja o nome.
 
 **Shockwave:**
 
-— Um leão que come gente é um problema. Mas ninguém julga o leão. Mata-se o leão, ou se afasta o leão. O que eu não entendo é o que fazem com um ser que fala, pensa, tem nome, sente medo e precisa comer o que come para não morrer.
+— Concordo. Mas eu quero saber quantos comem gente, quantos matam, e como comem os que não matam. A CCG publica mortes atribuídas. Não publica quantos ghouls existem. Ou não sabe.
 
 **Vergil:**
 
-— Ele mata. É o que fazem com quem mata.
+— Ou não quer saber.
 
 **Shockwave:**
 
-— Todos eles matam?
-
-Vergil não respondeu.
-
-**Shockwave:**
-
-— Eu não sei. Os números da CCG são mortes atribuídas. Não sei quantos ghouls existem. Não sei quantos matam. Não sei como os outros comem, se não matam. Ninguém publica isso. Ou ninguém sabe.
+— Também é uma hipótese. Precisa de dados.
 
 ### Biologia e escolha
 
-O Slayer ficou um tempo calado. Os outros esperaram. Kratos não tinha se mexido da estante.
+O Slayer ficou um tempo calado. Kratos não tinha se mexido da estante.
 
 **Slayer:**
 
-— No Inferno, os demônios não precisavam comer ninguém. Comiam porque queriam. Destruíam porque gostavam. Eu matei todos que encontrei e não me arrependo de nenhum.
-
-Ele apoiou a mão espalmada na mesa.
-
-**Slayer:**
-
-— O que um ser precisa comer é biologia. Não é culpa. Ninguém escolhe o próprio estômago. O que ele faz com essa necessidade, isso é escolha. Se um ghoul mata uma criança porque gosta, ele vai responder por isso. Se um ghoul passa a vida inteira tentando comer sem matar ninguém, ele não é a mesma coisa que o primeiro, mesmo que a palavra seja a mesma.
+— No Inferno, os demônios não precisavam comer ninguém. Comiam porque queriam. Matei todos que encontrei. O que um ser precisa comer é biologia. O que ele faz com isso é outra coisa. Quem matar gente nossa, ou gente debaixo da nossa proteção, responde. O resto, eu quero conhecer antes de decidir.
 
 **Price:**
 
-— E como a gente diferencia um do outro?
+— E a CCG?
 
 **Slayer:**
 
-— Do mesmo jeito que a gente diferencia um homem do outro. Pelo que ele faz. Não pelo que ele é.
-
-**Jin-Woo:**
-
-— A CCG não diferencia.
-
-**Slayer:**
-
-— Eu ainda não sei se não diferencia. Sei que a propaganda deles não diferencia. Antes de julgar quem os caça, eu também quero conhecê-los.
+— A CCG também. Antes de decidir qualquer coisa sobre quem caça, quero saber como caça.
 
 Kratos falou pela primeira vez.
 
 **Kratos:**
 
-— Os deuses do Olimpo me chamavam de monstro. E eu era. Mas fui eu que escolhi ser. Ninguém nasceu me obrigando a ser aquilo.
+— Os deuses me chamavam de monstro. Eu era. Mas fui eu que escolhi. Se estes nascem obrigados a comer o que comem, a pergunta é outra.
 
-Ele descruzou os braços.
-
-**Kratos:**
-
-— Se estes nascem obrigados a comer carne humana, então a pergunta não é se são monstros. A pergunta é se alguém deixou que tivessem escolha.
-
-O silêncio que veio depois foi mais longo.
+Ninguém respondeu. Não era uma frase que pedisse resposta.
 
 ### Nada concluído
 
@@ -2052,7 +2158,11 @@ O silêncio que veio depois foi mais longo.
 
 **Slayer:**
 
-— Ótimo. Continuem conhecendo esta cidade. Ouçam os moradores. Leiam os jornais. Não procurem ghouls. Não fujam deles. Se encontrarem um, não decidam nada sozinhos.
+— Ótimo. Continuem conhecendo esta cidade. Ninguém sai caçando ghoul na rua e ninguém foge de um. Se encontrarem um, reportem antes de decidir qualquer coisa. Shockwave, a biologia é sua. Quando quiser material, me traga o plano.
+
+**Shockwave:**
+
+— Já estou escrevendo.
 
 **Soap:**
 
@@ -2064,7 +2174,7 @@ O Slayer olhou para ele por um momento.
 
 — Então você vai ter tratado alguém como gente, sem saber o que ele era. Eu não vejo problema nenhum nisso.
 
-A reunião acabou ali. O Slayer desceu pela porta de serviço e a Infinity o puxou para cima. Os outros ficaram mais um pouco, terminando a garrafa térmica.
+A reunião acabou ali. O Slayer desceu de volta para o complexo. Os outros ficaram mais um pouco, terminando a garrafa térmica.
 
 Gaz foi até a janela da frente. Do outro lado da rua, o Anteiku acendia as luzes da noite. A moça de avental fechava as persianas. O homem grisalho atrás do balcão secava xícaras.
 
@@ -2366,13 +2476,13 @@ Hide sorriu tão largo que a garçonete, do balcão, revirou os olhos.
 
 Touka viu o primeiro na quarta-feira, às sete e vinte da manhã.
 
-Ela cortava caminho para o colégio pela rua da lavanderia, a que tinha o prédio de apartamentos com a lavanderia no térreo. Na frente da porta, um caminhão azul de mudança. E, descendo do caminhão com uma máquina de lavar nos braços, sozinho, sem carrinho, sem ajuda, estava o homem de suéter azul do Anteiku.
+Ela cortava caminho para o colégio pela rua da lavanderia, a que tinha o prédio de apartamentos com a lavanderia no térreo. Na frente da porta, um caminhão azul de mudança. E, descendo do caminhão com uma máquina de lavar nos braços, sozinho, sem carrinho, sem ajuda, estava o sargento MacTavish. Soap, como os outros o chamavam.
 
-Não usava o suéter. Usava uma camiseta cinza, mas era ele. O mesmo cabelo curto, o mesmo jeito de andar. Carregava a máquina como quem carrega uma caixa de sapatos. Um menino de uns sete anos esperava na porta do prédio e gritou alguma coisa para ele. Ele riu e respondeu.
+Não usava o suéter. Usava uma camiseta cinza projetada por cima do colete que ela agora sabia que estava ali, mas era ele. O mesmo cabelo curto, o mesmo jeito de andar. Carregava a máquina como quem carrega uma caixa de sapatos. Um menino de uns sete anos esperava na porta do prédio e gritou alguma coisa para ele. Ele riu e respondeu.
 
 Touka parou do outro lado da rua.
 
-Uma máquina de lavar pesava, ela sabia, uns sessenta quilos, talvez mais. Ela mesma conseguia carregar uma sem esforço. Mas ela não era humana. Um homem humano carregava uma máquina de lavar com dois amigos, um carrinho e muita reclamação. Não sozinho, rindo, conversando com uma criança.
+Uma máquina de lavar pesava, ela sabia, uns sessenta quilos, talvez mais. Ela mesma conseguia carregar uma sem esforço. Mas ela não era humana. Um homem humano, mesmo um soldado, carregava uma máquina de lavar com dois amigos, um carrinho e muita reclamação. Não sozinho, rindo, conversando com uma criança, num prédio que não era o do sebo.
 
 O homem entrou no prédio. O menino entrou atrás dele. Touka ficou mais um momento parada, depois seguiu para o colégio.
 
@@ -2386,9 +2496,9 @@ Estava voltando do mercado com uma sacola de café em grãos e pacotes de açúc
 
 Um heliponto.
 
-Na portaria do prédio, conversando com um homem de capacete de obra, estava o rapaz de jaqueta verde do Anteiku, o que tinha levado biscoito para um amigo. Segurava uma prancheta, apontava o telhado e falava com uma fluência técnica que não combinava com a jaqueta.
+Na portaria do prédio, conversando com um homem de capacete de obra, estava Gaz, o sargento de boné, o que tinha levado biscoito para um amigo. Segurava uma prancheta, apontava o telhado e falava com uma fluência técnica que não combinava com a jaqueta.
 
-Touka passou devagar. O rapaz da jaqueta não olhou para ela. Mas, quando ela já estava quase na esquina, ouviu o homem do capacete dizer, rindo:
+Touka passou devagar. Gaz não olhou para ela. Mas, quando ela já estava quase na esquina, ouviu o homem do capacete dizer, rindo:
 
 — Para que um prédio residencial precisa de heliponto, eu não sei. Mas pagaram tudo, e no prazo.
 
@@ -2396,7 +2506,7 @@ Touka passou devagar. O rapaz da jaqueta não olhou para ela. Mas, quando ela j�
 
 O terceiro foi o mais fácil, porque não estava se escondendo.
 
-O homem de chapéu e bigode, o que tinha comprado o café, aparecia todo dia no sebo. Às vezes de manhã, às vezes à tarde. Às vezes com a mulher da prancheta, que Touka agora sabia se chamar Leila, porque a senhora Nishino tinha contado. Às vezes com o alto de máscara. Às vezes sozinho, com uma pasta azul debaixo do braço. Entrava no sebo, subia para o escritório e descia uma ou duas horas depois.
+O capitão Price aparecia todo dia no sebo. Às vezes de manhã, às vezes à tarde. Às vezes com o homem de cavanhaque e óculos escuros que mandava no escritório de cima, um tal de Stark, que a senhora Nishino achava "muito simpático e muito barulhento". Às vezes com o tenente da caveira, de máscara de pano. Às vezes sozinho, com uma pasta azul debaixo do braço. Entrava no sebo, subia para o escritório e descia uma ou duas horas depois.
 
 Na terça-feira, ela o viu entrar num prédio de apartamentos a três quadras do Anteiku, com outra pasta azul. Na quinta, o viu sair de um prédio perto da estação.
 
@@ -2406,21 +2516,21 @@ Touka tinha começado a contar.
 
 Na sexta-feira, depois do fechamento, ela contou para Yoshimura.
 
-Contou da máquina de lavar. Do heliponto. Do homem de chapéu entrando em prédios diferentes com pastas iguais. Contou que tinha visto o alto de máscara saindo de um prédio perto do rio às seis da manhã, de corrida, sem suar. Que tinha visto uma moça de uniforme azul-escuro, igual ao do caminhão, trocando uma lâmpada na escada de um prédio da rua do colégio.
+Contou da máquina de lavar. Do heliponto. Do homem de chapéu entrando em prédios diferentes com pastas iguais. Contou que tinha visto o tenente da máscara saindo de um prédio perto do rio às seis da manhã, de corrida, sem suar. Que tinha visto uma moça de uniforme azul-escuro, igual ao do caminhão, trocando uma lâmpada na escada de um prédio da rua do colégio.
 
 **Touka:**
 
-— Pelo menos seis prédios. Talvez mais. É tudo a mesma gente. E não é uma empresa normal.
+— Pelo menos seis prédios. Talvez mais. Não são seis soldados e um escritório. É muita gente.
 
 Yoshimura secava a última xícara.
 
 **Yoshimura:**
 
-— Por que não é normal?
+— O capitão disse que eram uma organização militar.
 
 **Touka:**
 
-— Porque empresa normal não tem funcionário que carrega máquina de lavar sozinho. Porque empresa normal não faz heliponto em prédio de apartamento. Porque empresa normal não tem gente que entra num café e senta de costas para a parede, olhando a porta.
+— Ele disse "soldados". Não disse quantos. Soldado não carrega máquina de lavar sozinho. Prédio de apartamento não precisa de heliponto. E ninguém compra cinquenta prédios para seis pessoas tomarem café.
 
 **Yoshimura:**
 
@@ -2428,37 +2538,21 @@ Yoshimura secava a última xícara.
 
 Ela abriu a boca para responder e fechou. Era verdade.
 
-**Yoshimura:**
-
-— Você está dizendo que eles se comportam como pessoas que têm alguma coisa a temer. Ou alguma coisa a proteger.
-
-**Touka:**
-
-— Estou dizendo que eles não são o que parecem.
-
-**Yoshimura:**
-
-— Ninguém é exatamente o que parece. Nós menos que todos.
-
 Touka ficou em silêncio. Ele pendurou o pano.
 
 **Touka:**
 
-— Você acha que eles são da CCG?
-
-Yoshimura demorou a responder. Tirou os óculos, limpou as lentes na ponta do avental e colocou de volta.
+— Eles disseram quem são. Não disseram o tamanho.
 
 **Yoshimura:**
 
-— Não sei. Não acho que sejam. Investigadores não compram cinquenta prédios. Não consertam lavanderia. E não pagam o café adiantado com recibo.
+— Não. E nós também não dissemos o que somos.
 
-**Touka:**
-
-— Então o quê?
+Tirou os óculos, limpou as lentes na ponta do avental e colocou de volta.
 
 **Yoshimura:**
 
-— Não sei. E, enquanto eu não souber, prefiro que você seja cuidadosa. Sirva o café, seja educada, não pergunte nada. Se eles forem perigosos, vão mostrar. Se não forem, também vão mostrar. As pessoas sempre mostram, com o tempo.
+— Enquanto eu não souber o tamanho, prefiro que você seja cuidadosa. Sirva o café, seja educada, não pergunte nada. Se eles forem perigosos, vão mostrar. Se não forem, também vão mostrar. As pessoas sempre mostram, com o tempo.
 
 **Touka:**
 
@@ -2482,7 +2576,7 @@ Touka não foi dormir de imediato. Sentou-se no parapeito, abraçando os joelhos
 
 Não ia fazer nada. Yoshimura tinha razão: não havia o que fazer. Mas não havia nada que a impedisse de olhar. Na segunda-feira, quando o homem de chapéu viesse buscar o café, ela ia prestar atenção. Na terça, quando o de suéter passasse na rua, ela ia prestar atenção. E na quarta, e na quinta.
 
-Se os novos vizinhos não eram o que pareciam, ela queria saber o que eram antes que eles descobrissem o que ela era.
+Os novos vizinhos tinham dito quem eram. Ela queria saber o que eram de verdade, e quantos, antes que eles resolvessem perguntar o que ela era.
 
 <!-- fim do capítulo 10 -->
 
@@ -2492,9 +2586,9 @@ Se os novos vizinhos não eram o que pareciam, ela queria saber o que eram antes
 
 Milo tinha catorze anos, óculos remendados com fita e a convicção absoluta de que todo livro merecia um lugar.
 
-Quando Leila finalmente contou que o sebo seria reaberto e que ele cuidaria do catálogo, Milo ficou em silêncio por três segundos inteiros, o que para ele era um recorde, e depois perguntou se podia começar naquele mesmo dia. Leila disse que ele tinha aula. Milo disse que fazia o catálogo depois da aula. Leila disse que ele tinha dever de casa. Milo disse que fazia o dever no intervalo. Leila desistiu.
+Quando Tony finalmente contou que o sebo seria reaberto e que ele cuidaria do catálogo, Milo ficou em silêncio por três segundos inteiros, o que para ele era um recorde, e depois perguntou se podia começar naquele mesmo dia. Tony disse que ele tinha aula. Milo disse que fazia o catálogo depois da aula. Steve disse que ele tinha dever de casa. Milo disse que fazia o dever no intervalo. Os dois desistiram.
 
-Ele descia todos os dias às três da tarde, pelo elevador do terceiro nível, com uma mochila cheia de etiquetas e um tablet. Shirou tinha consertado as estantes. Nascimento tinha limpado a vitrine. Milo tirava cada livro da prateleira, lia a capa, a contracapa, a primeira página e às vezes a última, e decidia onde ele ia morar.
+Ele descia todos os dias às três da tarde, pelo poço que ligava o complexo aos fundos do sebo, com uma mochila cheia de etiquetas e um tablet. Shirou tinha consertado as estantes. Nascimento tinha limpado a vitrine. Milo tirava cada livro da prateleira, lia a capa, a contracapa, a primeira página e às vezes a última, e decidia onde ele ia morar.
 
 **Milo:**
 
@@ -2512,9 +2606,9 @@ No quarto dia, ele achou uma caixa no depósito do fundo. Dentro, embrulhados em
 
 **Milo:**
 
-— Leila! Leila, olha isso!
+— Tony! Tony, olha isso!
 
-**Leila:**
+**Tony Stark:**
 
 — É raro?
 
@@ -2522,7 +2616,7 @@ No quarto dia, ele achou uma caixa no depósito do fundo. Dentro, embrulhados em
 
 — Não sei se é raro. Mas alguém guardou com muito cuidado. O velho gostava dela.
 
-**Leila:**
+**Tony Stark:**
 
 — Dela?
 
@@ -2530,15 +2624,15 @@ No quarto dia, ele achou uma caixa no depósito do fundo. Dentro, embrulhados em
 
 — Takatsuki Sen. Ninguém sabe quem ela é, mas todo mundo acha que é mulher. Está no fórum da cidade. Eu li.
 
-Leila olhou para a caixa por um momento.
+Tony olhou para a caixa por um momento.
 
-**Leila:**
+**Tony Stark:**
 
 — Põe na vitrine. Uma prateleira só para ela. Se o velho gostava, alguém do bairro deve gostar também.
 
 Milo arrumou a prateleira naquela tarde. Escreveu uma plaquinha à mão, em japonês com a ajuda da luva: *Coleção de Takatsuki Sen do sr. Hanamichi.* Colocou as violetas do senhor Ishida do lado.
 
-Leila marcou a reabertura para o sábado.
+Tony marcou a reabertura para o sábado. O JARVIS já tinha marcado antes, mas deixou ele achar que tinha sido ideia dele.
 
 ### Amanhã
 
@@ -2708,9 +2802,9 @@ Na vitrine do sebo, Milo colocava o último livro na prateleira de Takatsuki Sen
 
 **Milo:**
 
-— Leila.
+— Senhor Stark.
 
-**Leila:**
+**Tony Stark:**
 
 — Hum?
 
@@ -2718,9 +2812,9 @@ Na vitrine do sebo, Milo colocava o último livro na prateleira de Takatsuki Sen
 
 — Acho que alguém lá no café acabou de ser chamado para sair.
 
-Leila olhou pela vitrine. Viu o rapaz e a moça de cabelo roxo. Viu o rapaz fazer que sim com a cabeça, depressa demais, três vezes.
+Tony olhou pela vitrine. Viu o rapaz e a moça de cabelo roxo. Viu o rapaz fazer que sim com a cabeça, depressa demais, três vezes.
 
-**Leila:**
+**Tony Stark:**
 
 — Como você sabe?
 
@@ -2728,9 +2822,11 @@ Leila olhou pela vitrine. Viu o rapaz e a moça de cabelo roxo. Viu o rapaz faze
 
 — Eu li muito livro.
 
-Leila sorriu e voltou à planilha. Não pensou mais no assunto. Do lado de lá, no café, Ghost estava sentado na mesa do canto, sozinho naquela tarde, com uma xícara de café preto que tinha esfriado. Olhou a moça de cabelo roxo mais uma vez. Não sabia dizer por quê. Ela sorria para o rapaz, inclinada na direção dele, e ele não via mais nada no salão.
+Tony sorriu e voltou à planilha que o JARVIS insistia que ele revisasse. Do lado de lá, no café, Ghost estava sentado na mesa do canto, sozinho naquela tarde, com uma xícara de café preto que tinha esfriado. Olhou a moça de cabelo roxo mais uma vez.
 
-Ghost não tinha nada para relatar. Uma moça bonita convidando um rapaz tímido para um sebo. Era a coisa mais comum do mundo.
+Ela vinha às quintas. Sentava perto da janela. Pedia café e um doce e nunca tocava no doce. Quando passava pelo balcão, a garota de cabelo escuro ficava um pouco mais reta, e o gerente cumprimentava com a mesma cortesia de sempre, só que um segundo mais devagar. Agora ela sorria para o rapaz tímido, inclinada na direção dele, e ele não via mais nada no salão.
+
+Uma moça bonita convidando um rapaz para um sebo era a coisa mais comum do mundo. Ghost anotou mesmo assim: cabelo roxo, quintas-feiras, o doce intocado, o gerente um segundo mais devagar. Não era relatório. Era o tipo de coisa que ele guardava até descobrir para que servia.
 
 Terminou o café frio, deixou o dinheiro exato na mesa e saiu.
 
@@ -2796,9 +2892,9 @@ Kaneki riu. Não conseguiu evitar. Hide desceu das costas dele, ajeitou a mochil
 
 O Hanamichi reabriu num sábado de sol, às dez da manhã.
 
-Não houve festa. Leila não quis. Houve as violetas do senhor Ishida na vitrine, uma placa nova escrita à mão por Milo e a senhora Nishino, que chegou às dez e cinco e comprou um livro de poesia que estava, até a semana anterior, na prateleira de culinária. Pagou, guardou o livro na bolsa e disse a Leila, sem sorrir, que o velho Hanamichi teria gostado da arrumação.
+Não houve festa. Steve achou que não combinava com um sebo, e o JARVIS achou que não combinava com discrição. Houve as violetas do senhor Ishida na vitrine, uma placa nova escrita à mão por Milo e a senhora Nishino, que chegou às dez e cinco e comprou um livro de poesia que estava, até a semana anterior, na prateleira de culinária. Pagou, guardou o livro na bolsa e disse a Tony, sem sorrir, que o velho Hanamichi teria gostado da arrumação.
 
-**Leila:**
+**Tony Stark:**
 
 — A senhora acha?
 
@@ -2808,7 +2904,7 @@ Não houve festa. Leila não quis. Houve as violetas do senhor Ishida na vitrine
 
 Ao longo da manhã entraram umas vinte pessoas. Um professor aposentado que conhecia o velho. Duas estudantes do colégio da rua de cima. Um senhor que procurava mapas antigos. A filha do senhor Ishida, que encontrou o livro de desenho que Nascimento tinha separado para ela e pagou com moedas contadas de um porquinho.
 
-Milo atendia no balcão com o tablet do catálogo e uma alegria que não cabia no corpo. Shirou, de luva de camuflagem e avental, ficou nos fundos com uma chaleira, oferecendo chá a quem quisesse. Leila subia e descia a escada entre o escritório e a loja, como se as duas coisas fossem um trabalho só.
+Milo atendia no balcão com o tablet do catálogo e uma alegria que não cabia no corpo. Shirou, de luva de camuflagem e avental, ficou nos fundos com uma chaleira, oferecendo chá a quem quisesse. Tony subia e descia a escada entre o escritório e a loja, falando com o JARVIS no fone, como se as duas coisas fossem um trabalho só.
 
 ### Dois leitores
 
@@ -2978,25 +3074,27 @@ Kaneki fechou os olhos.
 
 ### O hospital
 
-Alguém chamou a ambulância. Nunca se soube quem. Talvez um morador acordado pelo barulho. Talvez um motorista que passava na avenida.
+Alguém chamou a ambulância de um telefone público da avenida. Nunca se soube quem.
 
-Os paramédicos encontraram dois corpos debaixo das vigas. Uma mulher, morta. Um rapaz, vivo, com o abdome aberto, as pernas quebradas e uma perda de sangue que não devia permitir que ele ainda estivesse respirando. Levaram os dois para o hospital mais próximo.
+Os paramédicos encontraram duas pessoas debaixo das vigas. Uma mulher, que deram como morta no local. Um rapaz, vivo, com o abdome aberto, as pernas quebradas e uma perda de sangue que não devia permitir que ele ainda estivesse respirando. Levaram os dois para o hospital mais próximo.
 
-O cirurgião de plantão naquela noite era um homem de meia-idade, cabelo grisalho penteado para trás, voz calma. Os registros do hospital diriam depois que ele examinou o rapaz em dois minutos e decidiu que só um transplante imediato de vários órgãos o salvaria. Diriam que a doadora compatível estava ali mesmo, na sala ao lado, morta no mesmo acidente. Diriam que não havia tempo para consultar família, porque o rapaz não tinha família próxima, e a mulher não tinha documento nenhum.
+O cirurgião de plantão naquela noite era um homem de meia-idade, cabelo grisalho penteado para trás, voz calma. Os registros do hospital diriam depois que ele examinou o rapaz em dois minutos e decidiu que só um transplante imediato de vários órgãos o salvaria. Diriam que a doadora compatível estava ali mesmo, na sala ao lado, declarada morta no mesmo acidente. Diriam que não havia tempo para consultar família, porque o rapaz não tinha família próxima, e a mulher não tinha documento nenhum.
 
 Uma enfermeira, mais tarde, comentaria com uma colega que nunca tinha visto um médico tão calmo numa cirurgia tão desesperada. Que ele quase sorria. Que pediu para ficar sozinho com os dois corpos por alguns minutos antes de começar. A colega diria que cada médico tinha seu jeito. E as duas esqueceriam o assunto antes do fim do turno.
 
-O nome do cirurgião, nos registros, era Kanou.
+O nome do cirurgião, nos registros, era Kanou. Foi ele também quem assinou a certidão de óbito da mulher sem documento. O que aconteceu com o corpo dela depois disso, os registros não diziam.
 
 ### A notícia
 
-Às seis da manhã, VEGA colocou uma nova linha na coluna de fatos do laboratório de Shockwave.
+Às dez e cinquenta e dois da noite, a escuta do distrito registrou a chamada de emergência: queda de estrutura numa obra, duas vítimas. O JARVIS classificou como acidente civil. A obra não era de nenhum dos cinquenta prédios, ficava a seis quadras do sebo, e nada na chamada falava em ghoul. A ambulância chegou em oito minutos. Não havia ninguém da Baluarte naquela rua, e nada no rádio dizia que deveria haver.
 
-*Acidente em obra no vigésimo distrito. Queda de vigas de aço de uma grua. Uma mulher morta, não identificada. Um estudante universitário em estado grave, transferido para cirurgia. Polícia investiga a segurança da obra.*
+Durante a madrugada, a escuta juntou mais duas linhas: um estudante universitário em cirurgia de emergência no hospital do distrito, e uma certidão de óbito de mulher não identificada, assinada pelo cirurgião de plantão menos de uma hora depois da chegada.
 
-Shockwave leu. A obra não era de nenhum dos cinquenta prédios. Ficava a seis quadras do sebo. Não havia nada na notícia que mencionasse ghouls.
+Às seis da manhã, o JARVIS mandou as três linhas para o laboratório de Shockwave. Shockwave leu duas vezes.
 
-Ele anotou a linha, sem cor e sem marca, e passou à próxima.
+*Mulher sem documento. Óbito assinado em menos de uma hora. Órgãos transplantados sem consulta a família. Procedimento incomum. Ainda não é suspeito. É incomum.*
+
+Ele deixou a linha marcada e passou à próxima.
 
 Às oito, Milo desceu para abrir o sebo e encontrou na porta um rapaz loiro, de fones pendurados no pescoço e olhos vermelhos de quem não tinha dormido.
 
@@ -3020,7 +3118,7 @@ Milo não soube o que responder. Depois respondeu a verdade.
 
 — Estava. Muito.
 
-Hide fez que sim com a cabeça, agradeceu e foi embora correndo, na direção do hospital.
+Hide fez que sim com a cabeça, agradeceu e foi embora correndo, na direção do hospital. Milo subiu a escada e contou ao Tony. Tony contou ao JARVIS. Em dois minutos, a linha marcada no laboratório de Shockwave ganhou um nome: Kaneki Ken, estudante da Universidade Kamii, cliente do Anteiku, que tinha passado a tarde anterior no sebo com a mulher que agora constava como morta.
 
 Kaneki Ken continuava na mesa de operação.
 
@@ -3108,7 +3206,7 @@ Kaneki tinha chegado com o abdome aberto, os rins destruídos, o fígado rompido
 
 **Médico:**
 
-— Da moça que estava com você, sim. Ela não tinha documento, e a família não foi encontrada ainda. Mas o cirurgião avaliou que era a única chance. E ele estava certo. Você está aqui.
+— Da moça que estava com você, sim. Nos nossos registros, ela consta como não identificada, declarada morta pelo doutor Kanou na mesma noite. A família não foi encontrada. O cirurgião avaliou que era a única chance. E ele estava certo. Você está aqui.
 
 **Kaneki:**
 
@@ -3116,7 +3214,7 @@ Kaneki tinha chegado com o abdome aberto, os rins destruídos, o fígado rompido
 
 **Médico:**
 
-— O doutor Kanou. Ele não trabalha mais aqui. Foi transferido para outro hospital na semana passada. Mas deixou o seu caso documentado, e eu vou acompanhar sua recuperação.
+— O doutor Kanou. Ele não trabalha mais aqui. Pediu transferência para outro hospital dois dias depois da sua cirurgia, enquanto você ainda estava apagado. Mas deixou o seu caso documentado, e eu vou acompanhar sua recuperação.
 
 **Hide:**
 
@@ -3260,19 +3358,11 @@ Ele foi até a geladeira.
 
 ### Tudo
 
-Começou pelo pão.
+Começou pelo pão. Virou argila molhada na boca. O presunto cheirava a coisa estragada, o suco descia como vinagre, o leite desceu e voltou, e ele passou dez minutos ajoelhado no chão do banheiro.
 
-Uma fatia de pão de forma, sem nada. Pão era a coisa mais simples do mundo. Kaneki mordeu, mastigou, e o pão virou na boca dele uma massa de argila molhada, com gosto de terra e mofo. Ele cuspiu na pia.
+Depois esquentou o curry instantâneo, o do bom, que tinha comido mil vezes com Hide depois da aula, sentados no chão daquele mesmo apartamento, vendo filme ruim na televisão. O cheiro que antes dava fome agora dava náusea. Ele comeu mesmo assim, porque era o curry dele e de Hide, e porque precisava que pelo menos aquilo continuasse igual. Não continuou.
 
-Tentou o presunto. Cheirava a carne podre. Tentou o ovo, cozido. Tinha gosto de borracha queimada. Tentou o suco. Era ácido como vinagre misturado com sabão. Tentou o leite. O leite desceu, e voltou, e ele passou dez minutos ajoelhado no chão do banheiro, segurando o vaso, até não ter mais nada para pôr para fora.
-
-Levantou-se. Lavou o rosto. Foi até o armário. Esquentou o curry instantâneo, o do bom, que tinha comido mil vezes com Hide depois da aula, sentados no chão daquele mesmo apartamento, vendo filme ruim na televisão. Colocou no prato. Sentou à mesa.
-
-O cheiro do curry encheu a cozinha. Antes, aquele cheiro dava fome. Agora dava náusea.
-
-Ele comeu mesmo assim. Uma colher. Duas. Três. Cada uma descia como vidro moído. Na quarta, vomitou de novo, ali mesmo, no prato.
-
-Kaneki ficou sentado diante do prato sujo, tremendo.
+Kaneki ficou sentado diante do prato, tremendo.
 
 ### Três dias
 
@@ -3356,7 +3446,7 @@ Kaneki entendeu, sentado no chão do banheiro, às duas da manhã, que tinha dei
 
 ### Quinze dias
 
-Kaneki voltou à universidade depois de quinze dias. Não porque estivesse melhor. Porque não aguentava mais o apartamento.
+Kaneki voltou à universidade quinze dias depois da alta, quase um mês depois do acidente. Não porque estivesse melhor. Porque não aguentava mais o apartamento.
 
 Tinha descoberto algumas coisas sozinho, do jeito difícil. Que conseguia beber café, e que o café era a única coisa que tinha o gosto certo. Que conseguia fingir que comia, se mastigasse devagar e cuspisse depois, escondido. Que a fome ia e voltava em ondas, e que nas piores ondas o olho esquerdo escurecia sozinho, e ele precisava cobri-lo com a mão até passar. Que tinha comprado um tapa-olho de farmácia, de gaze branca, e que ninguém achava estranho um estudante que tinha sofrido um acidente usar tapa-olho.
 
@@ -3572,7 +3662,9 @@ Ele soltou o tapa-olho, que caiu nos degraus.
 
 — E aquele seu amigo loiro, barulhento, que acredita em tudo que dizem? Ele cheira muito bem.
 
-Nishiki desceu a escada assobiando. Kaneki ficou no patamar, sozinho, com o tapa-olho no chão e o olho preto e vermelho pulsando no rosto.
+Nishiki desceu a escada assobiando, com a calma de quem acreditava ser dono do lugar. Nos mapas que o JARVIS mantinha do vigésimo distrito, o nome dele ainda não aparecia em lugar nenhum.
+
+Kaneki ficou no patamar, sozinho, com o tapa-olho no chão e o olho preto e vermelho pulsando no rosto.
 
 *Passa no laboratório amanhã, no fim da tarde. Traz seu amigo.*
 
@@ -3888,7 +3980,7 @@ Havia um rapaz loiro desacordado, encostado na parede, com sangue na testa. Havi
 
 Ghost olhou para tudo isso em três segundos. Depois se ajoelhou ao lado do rapaz loiro.
 
-Conhecia o rosto. Era o rapaz barulhento do Anteiku, o que vivia ao lado do rapaz quieto de cabelo escuro. O que tinha aparecido na porta do sebo na manhã do acidente, perguntando se o amigo estava feliz.
+Conhecia o rosto. Era o rapaz barulhento do Anteiku, o que vivia ao lado do rapaz quieto de cabelo escuro. O que, segundo o relatório que o JARVIS tinha mandado para a 141, aparecera na porta do sebo na manhã do acidente, perguntando ao Milo se o amigo estava feliz.
 
 **Ghost:**
 
@@ -3913,6 +4005,22 @@ Ghost olhou para as rachaduras no teto.
 **Ghost:**
 
 — Não sei. Mas não foi um soco.
+
+**Price:**
+
+— Quer que eu mande o Ratchet? Ele chega aí embaixo pelo complexo em quatro minutos.
+
+**Ghost:**
+
+— Não. É um garoto civil, com nome, família e matrícula na universidade. Se ele some hoje e acorda curado num hospital que não existe, amanhã tem polícia procurando por ele, e a primeira porta em que vão bater é a do café em frente ao nosso sebo. Ambulância da cidade. Eu vou junto e mando tudo para o Ratchet.
+
+**Price:**
+
+— Certo. O Ratchet acompanha pelo prontuário. Se o garoto piorar, a gente muda de ideia.
+
+**JARVIS (pelo comunicador):**
+
+— A chamada de emergência já entrou na escuta, capitão. Ambulância despachada do posto da avenida. Estimativa de onze minutos.
 
 O rapaz de óculos, do outro lado do túnel, abriu os olhos. Olhou para Ghost. Por um segundo, só um, os olhos dele mudaram de cor. Depois ele fechou os olhos de novo e não se mexeu mais.
 
@@ -4108,7 +4216,7 @@ Kaneki levantou os olhos.
 
 — Esta cidade é grande. Muita gente morre todos os dias. Algumas escolhem morrer. Algumas morrem sozinhas, em lugares onde ninguém vai procurar por muitos dias. Nós encontramos essas pessoas antes que outros as encontrem. Não matamos. Recolhemos. E dividimos entre os que não conseguem ou não querem caçar.
 
-Kaneki ficou em silêncio. Era horrível. Era horrível de um jeito que ele não conseguia nem medir. E era, ao mesmo tempo, a primeira coisa que ele tinha ouvido em quinze dias que parecia uma saída.
+Kaneki ficou em silêncio. Era horrível. Era horrível de um jeito que ele não conseguia nem medir. E era, ao mesmo tempo, a primeira coisa que ele tinha ouvido desde o hospital que parecia uma saída.
 
 **Yoshimura:**
 
@@ -4132,7 +4240,7 @@ Kaneki olhou para o pacote. Sentiu o cheiro, através do papel. A boca dele se e
 
 Ele não tocou. Mas também não empurrou.
 
-### Uma manhã de segunda-feira
+### O homem de chapéu
 
 Kaneki dormiu no quarto pequeno do andar de cima do café, que Touka usava às vezes. Ela dormiu em casa. Antes de ir, disse a Yoshimura que aquilo era uma péssima ideia.
 
@@ -4160,17 +4268,15 @@ Touka não respondeu.
 
 Touka foi embora batendo a porta dos fundos com mais força do que precisava.
 
-Na manhã seguinte, segunda-feira, o sino da porta da frente tocou às nove e meia. Era o homem de chapéu, o do outro lado da rua, que vinha buscar o quilo de café da semana. Yoshimura o recebeu no balcão com o pacote já pronto.
+Na manhã seguinte, o sino da porta da frente tocou às nove e meia. Era o homem de chapéu, o do outro lado da rua. Não era segunda-feira, e ele não vinha buscar café.
 
 **Price:**
 
-— Bom dia. Pontual como sempre.
+— Bom dia. Não vou demorar.
 
 **Yoshimura:**
 
-— É um prazer ter um cliente que vem buscar.
-
-Price guardou o pacote debaixo do braço. Ia sair, mas parou.
+— Fora do dia. Deve ser importante.
 
 **Price:**
 
@@ -4192,7 +4298,7 @@ Touka, que estava atrás do balcão enxugando xícaras antes de ir para o colég
 
 **Price:**
 
-— Esse mesmo. Achei que o senhor ia querer saber. Ele acordou de madrugada. Concussão e uma costela trincada. Vai ficar bem.
+— Esse mesmo. Achei que o senhor ia querer saber. Ele acordou de madrugada no hospital do distrito. Concussão e uma costela trincada. Vai ficar em observação uns dias, mas vai ficar bem.
 
 Lá em cima, no quarto pequeno, Kaneki estava acordado, deitado no colchão, olhando o teto. Ouviu cada palavra através do piso de madeira, com a audição que agora era dele. Fechou os olhos e soltou o ar que não sabia que estava prendendo.
 
@@ -4526,13 +4632,13 @@ Ela abriu a mochila e tirou uma caixinha de almoço, embrulhada num pano florido
 
 **Touka:**
 
-— Como na frente dela. Mastigo, engulo, sorrio, digo que está ótimo. Depois vou ao banheiro e ponho tudo para fora.
+— Como na frente dela e digo que está ótimo. O corpo devolve depois. Eu dou um jeito de ninguém ver.
 
 Ela disse isso sem drama. Como quem explica um horário de ônibus.
 
 **Touka:**
 
-— Você vai ter que fazer isso. Na universidade. Com o seu amigo. Mastigar devagar, engolir pouco de cada vez, beber muita água. E nunca, nunca deixar alguém ver você vomitando.
+— Com o seu amigo vai ser igual. Ele vai te oferecer comida. Você não vai poder recusar sempre.
 
 **Kaneki:**
 
@@ -4574,7 +4680,7 @@ Não o mesmo da primeira noite, que Kaneki não tinha aberto. Outro, menor. Yosh
 
 **Yoshimura:**
 
-— Você não precisa olhar. Mas precisa comer. Faz dezessete dias, Kaneki-kun. Seu corpo está se consumindo.
+— Você não precisa olhar. Mas precisa comer. Faz dezessete dias que você saiu do hospital sem comer nada que o seu corpo aceite, Kaneki-kun. Ele está se consumindo.
 
 **Kaneki:**
 
@@ -4594,7 +4700,7 @@ Pegou um pedaço.
 
 Comeu.
 
-Tinha gosto. Pela primeira vez em dezessete dias, uma coisa tinha gosto de comida. O corpo inteiro respondeu, como uma planta que recebe água depois de uma seca. A fome recuou. A cabeça clareou. As mãos pararam de tremer.
+Tinha gosto. Pela primeira vez desde o acidente, uma coisa tinha gosto de comida. O corpo inteiro respondeu, como uma planta que recebe água depois de uma seca. A fome recuou. A cabeça clareou. As mãos pararam de tremer.
 
 E Kaneki chorou de novo, de outra maneira. De vergonha, de alívio e de uma tristeza tão grande que não cabia em nenhum nome.
 
@@ -4698,49 +4804,33 @@ Shockwave tinha ouvido em silêncio. Quando Ghost terminou, ele se inclinou para
 
 **Shockwave:**
 
-— O relatório da polícia. A ficha médica do rapaz. A ocorrência da CCG, se houver. E uma amostra do sangue do túnel. Se eu tiver o sangue de um ghoul, posso começar a responder metade das perguntas que estão na minha gaveta.
+— O laudo da polícia. O prontuário do rapaz loiro. A ocorrência da CCG, se houver. E uma amostra do sangue do túnel.
 
 **Slayer:**
 
-— O relatório da polícia, pode puxar. Sem deixar rastro.
+— O laudo, a ocorrência e o prontuário, pode puxar. O JARVIS já tem a escuta do rádio deles e o Ratchet já acompanha o garoto pelo hospital. Sem deixar rastro.
+
+**JARVIS (pelo comunicador):**
+
+— O laudo preliminar da polícia saiu às seis. A CCG mandou dois investigadores ao túnel às duas e quarenta da manhã. Já estão na mesa do senhor Shockwave.
 
 **Shockwave:**
 
-— Eu nunca deixo.
+— E o sangue?
 
 **Slayer:**
 
-— A ficha do rapaz, não precisa. O Ghost está perto dele. O que o rapaz souber, a gente vai saber.
-
-**Shockwave:**
-
-— E o sangue do túnel?
-
-**Slayer:**
-
-— Ainda não.
-
-**Shockwave:**
-
-— É um lugar público. O sangue foi deixado lá.
-
-**Slayer:**
-
-— E a CCG passou por lá de madrugada. Se aparecer gente nossa raspando concreto no mesmo dia, a gente vira a linha de investigação deles. Não quero ser a pista de ninguém.
+— Ainda não. A CCG passou por lá de madrugada. Se aparecer gente nossa raspando concreto no mesmo dia, a gente vira linha de investigação deles. Sangue de chão, contaminado, de dois indivíduos misturados, não vale esse risco.
 
 Shockwave ficou quieto. Não era uma pausa de raiva. Era uma pausa de cálculo, e todos na mesa sabiam.
 
 **Shockwave:**
 
-— Então vou trabalhar com o que é público por mais algum tempo. Vai ser lento.
+— A contaminação reduz o valor da amostra em pelo menos setenta por cento. O risco de exposição é real. Concordo com a matemática.
 
 **Slayer:**
 
-— Vai aparecer coisa melhor que sangue no chão. Quando aparecer, quero vivo, falando e disposto a voltar na semana seguinte. Um que volta vale cem lâminas.
-
-**Shockwave:**
-
-— Concordo com a matemática.
+— Vai aparecer coisa melhor que sangue no chão. Quando aparecer, quero vivo, falando e disposto a voltar na semana seguinte. Um que volta vale cem amostras.
 
 ### Duas versões
 
@@ -4788,7 +4878,7 @@ Ele se levantou.
 
 ### A gaveta
 
-Naquela noite, no laboratório do segundo nível, Shockwave tirou da gaveta a pasta com a etiqueta *Perguntas abertas — 1* e espalhou as folhas sobre a mesa.
+Naquela noite, no bloco científico do complexo, Shockwave tirou da gaveta a pasta com a etiqueta *Perguntas abertas — 1* e espalhou as folhas sobre a mesa.
 
 Ratchet o encontrou assim às duas da manhã.
 
@@ -4808,7 +4898,7 @@ Ele puxou um banco e sentou do outro lado da mesa. Shockwave tinha separado as f
 
 **Shockwave:**
 
-— Esta pilha é o que a CCG publica sobre células Rc. Esta é o que as revistas de divulgação científica publicam. Esta é o que eu deduzo das duas.
+— Esta pilha é o que a CCG publica sobre células Rc. Esta é o que ela não publica: laudos internos, relatórios de campo e registros de portão que a escuta do JARVIS trouxe nas últimas semanas. Esta é o que eu deduzo das duas.
 
 **Ratchet:**
 
@@ -4816,7 +4906,7 @@ Ele puxou um banco e sentou do outro lado da mesa. Shockwave tinha separado as f
 
 **Shockwave:**
 
-— Os humanos têm células Rc. Os ghouls têm células Rc. A diferença, segundo os próprios portões da CCG, é de quantidade. Os portões não detectam uma célula estranha. Detectam uma concentração alta de uma célula comum.
+— Os humanos têm células Rc. Os ghouls têm células Rc. A diferença, segundo os próprios registros dos portões da CCG, é de quantidade. Os portões não detectam uma célula estranha. Detectam uma concentração alta de uma célula comum.
 
 Ele pegou uma folha da terceira pilha.
 
@@ -4836,11 +4926,15 @@ Ratchet ficou olhando para ele por um longo tempo.
 
 **Ratchet:**
 
-— Se isso for verdade, esta cidade inteira está matando primos há gerações.
+— Como médico, eu diria que você está tirando uma conclusão grande de papel.
 
 **Shockwave:**
 
-— Se isso for verdade. Eu não tenho como provar. Não sem sangue, não sem exame, não sem alguém que aceite ser examinado.
+— Por isso é hipótese.
+
+**Shockwave:**
+
+— Eu não tenho como provar. Não sem sangue, não sem exame, não sem alguém que aceite ser examinado. Os papéis da CCG descrevem o que eles matam. Não descrevem o que eles são.
 
 Ele juntou as três pilhas numa só e prendeu com clipe. Na capa, abaixo de *Perguntas abertas — 1*, escreveu uma linha nova:
 
@@ -4854,7 +4948,7 @@ Ele juntou as três pilhas numa só e prendeu com clipe. Na capa, abaixo de *Per
 
 Kaneki quebrou a primeira xícara no primeiro dia, às quatro e dezessete da tarde.
 
-Não foi culpa da xícara. Foi culpa da força. Ele a pegou na pia com a mesma pressão que usaria uma semana antes, mas uma semana antes ele era humano, e agora não era. A porcelana estalou entre os dedos dele como casca de ovo. Os cacos caíram na água.
+Não foi culpa da xícara. Foi culpa da força. Ele a pegou na pia com a mesma pressão que usaria um mês antes, mas um mês antes ele era só humano, e agora não era. A porcelana estalou entre os dedos dele como casca de ovo. Os cacos caíram na água.
 
 Touka, do outro lado do balcão, nem se virou.
 
@@ -5084,7 +5178,7 @@ Kaneki não respondeu. Fez uma reverência pequena, rápida, e voltou para o bal
 
 Ghost ficou olhando para ele. Pensou no túnel. No rapaz quieto que andava sempre ao lado do loiro. No loiro que tinha dito, na ambulância, meio delirante, o nome do amigo três vezes, perguntando onde ele estava. Pensou que o rapaz quieto tinha emagrecido muito, que agora usava tapa-olho e trabalhava no café onde antes só tomava café.
 
-Não pensou em mais nada. Não era da conta dele.
+Pensou nas duas marcas de sapato no alto do muro do canal. Uma delas era de tênis, do tamanho de um pé que podia ser o daquele rapaz. Não era prova. Era a segunda coisa naquele café que não fechava, depois do gerente um segundo mais devagar. Ghost guardou as duas. O rapaz quieto ia entrar no relatório daquela noite com um ponto de interrogação ao lado do nome.
 
 **Soap:**
 
@@ -5352,13 +5446,13 @@ Touka não respondeu de imediato.
 
 Kaneki pensou. Estava tão preocupado com o sundae que não tinha prestado atenção. Fechou os olhos e tentou lembrar.
 
-O salão ainda guardava o rastro. Café. Morango. E, no lugar onde os dois tinham sentado, um cheiro que não era o de gente. Não tinha aquela coisa quente, doce, viva, que todo humano tinha por baixo, que fazia a boca encher. Tinha outra coisa. Ferro quente. Uma coisa seca, antiga, como pedra depois de um incêndio.
+O salão ainda guardava o rastro. Café. Morango. E, no lugar onde os dois tinham sentado, um cheiro que era de gente só pela metade. Tinha um pouco daquela coisa quente, doce, viva, que todo humano tinha por baixo, que fazia a boca encher. Mas fraca, embaixo de outra coisa. Ferro quente. Uma coisa seca, antiga, como pedra depois de um incêndio.
 
 Kaneki abriu os olhos.
 
 **Kaneki:**
 
-— Eles não cheiram a comida.
+— Eles cheiram meio a comida. Meio a outra coisa.
 
 **Touka:**
 
@@ -5380,13 +5474,13 @@ Touka se afastou da janela.
 
 **Touka:**
 
-— Não sei. Nunca senti esse cheiro em ninguém. Os outros do sebo, os de chapéu e de suéter, cheiram a gente. Gente com óleo e pólvora, mas gente. Esses dois não.
+— Não sei. Nunca senti esse cheiro em ninguém. O de chapéu e os três que andam com ele cheiram a gente, com óleo e pólvora, mas gente. O casal que veio com eles na primeira vez cheira a gente e a incenso de templo. Esses dois cheiram a gente e a fogo, e o fogo é maior.
 
 Ela pegou o pano e foi limpar a mesa onde eles tinham sentado. Limpou com mais força do que a mesa precisava.
 
 **Touka:**
 
-— Não conta isso para ninguém. Nem pergunta nada para eles. Se eles não cheiram a gente, a gente não sabe o que eles são. E se a gente não sabe o que eles são, eles também não precisam saber o que a gente é.
+— Não conta isso para ninguém. Nem pergunta nada para eles. Eles não perguntam o que a gente é. A gente não pergunta o que eles são. Foi o combinado.
 
 ### Gente comum
 
@@ -5470,7 +5564,7 @@ Kaneki olhou para ela, surpreso. Touka fechou a gaveta do caixa.
 
 **Touka:**
 
-— Eles vêm aqui há um mês. Pagam a conta, deixam gorjeta, não incomodam ninguém, não fazem perguntas. O de máscara salvou o seu amigo. Se fossem da CCG, já teriam feito alguma coisa. Se fossem ghouls, eu saberia.
+— Eles vêm aqui há quase dois meses. Pagam a conta, deixam gorjeta, não incomodam ninguém, não fazem perguntas. O de máscara salvou o seu amigo. Se fossem da CCG, já teriam feito alguma coisa. Se fossem ghouls, eu saberia.
 
 **Kaneki:**
 
@@ -5478,7 +5572,7 @@ Kaneki olhou para ela, surpreso. Touka fechou a gaveta do caixa.
 
 **Touka:**
 
-— Não sei. Mas até agora não fizeram nada de errado. É mais do que eu posso dizer de muita gente.
+— O de chapéu já disse ao velho quem eles são, no primeiro dia. Se o velho quiser, ele te conta. Eu só sei que até agora não fizeram nada de errado. É mais do que eu posso dizer de muita gente.
 
 Ela pegou a mochila. Na porta dos fundos, parou.
 
@@ -5642,7 +5736,7 @@ Hinami ficou parada na entrada, segurando o guarda-chuva amarelo. Ryoko pôs a m
 
 Kaneki prestou atenção, sem querer, ao cheiro do lugar. Papel velho. Poeira. Cola de encadernação. Café que alguém tinha deixado esfriar numa caneca em cima do balcão. E o menino, Milo, que tinha cheiro de gente, de sabonete barato e de borracha de apagar.
 
-Nada no sebo cheirava a perigo. Mas havia uma coisa estranha, que ele tinha notado das outras vezes e ainda não sabia nomear. As pessoas daquela organização, os homens grandes que iam ao café, a senhora do andar de cima, tinham um cheiro que não combinava com nada. Não eram ghouls. Mas também não davam a ele a mesma sensação que os outros humanos davam, aquela fome que ele ainda estava aprendendo a ignorar.
+Nada no sebo cheirava a perigo. Os homens grandes que iam ao café cheiravam a gente, como Touka tinha dito, mas com óleo, pólvora e metal por cima, e a fome, que ele ainda estava aprendendo a ignorar, não vinha com eles do mesmo jeito. Talvez fosse o metal. Talvez fosse o jeito como olhavam para tudo. Os dois de vermelho e de azul cheiravam a fogo, e desses ele preferia nem lembrar.
 
 Milo era diferente. Milo era só um menino.
 
@@ -5662,11 +5756,11 @@ Ryoko escolheu dois livros. Hinami escolheu três, depois devolveu um, depois pe
 
 Ryoko riu. Foi um riso curto, quase de surpresa, como se não estivesse acostumada a ouvir a própria risada.
 
-Na escada que levava ao andar de cima, uma mulher de cabelo grisalho preso num coque apareceu com uma pasta azul debaixo do braço. Leila. Olhou para Ryoko e para Hinami, fez um aceno simpático com a cabeça e continuou descendo para a rua com um guarda-chuva preto.
+Na escada que levava ao andar de cima, um homem loiro, de ombros largos e camisa de botão, apareceu com uma pasta azul debaixo do braço. Steve, era como os outros o chamavam. Olhou para Ryoko e para Hinami, fez um aceno educado com a cabeça e continuou descendo para a rua com um guarda-chuva preto.
 
 Ao passar por Kaneki, parou meio segundo.
 
-**Leila:**
+**Steve Rogers:**
 
 — A chuva vai até de madrugada. Se precisarem de um guarda-chuva a mais, tem um balde deles atrás da porta. Ninguém volta para buscar.
 
@@ -5756,7 +5850,9 @@ Amon não soube se era piada. Com Mado, quase nunca sabia.
 
 ### O que um investigador acredita
 
-Amon tinha entrado na CCG porque acreditava numa coisa simples: alguém precisava ficar entre as pessoas e aquilo que as caçava. Não tinha uma história trágica para contar sobre isso. Não tinha perdido a família para um ghoul. Tinha crescido num orfanato, lido os jornais, visto as fotos das cenas, e decidido que se havia um trabalho que precisava ser feito, ele ia fazer direito.
+Amon tinha entrado na CCG porque acreditava numa coisa simples: alguém precisava ficar entre as pessoas e aquilo que as caçava.
+
+Tinha crescido num orfanato de igreja, dirigido por um padre estrangeiro chamado Donato Porpora, que ensinava as crianças a rezar, a dividir o pão e a ser gentis umas com as outras. Amon tinha amado aquele homem como se ama um pai. Ainda menino, descobriu o que Donato era e o que ele fazia com algumas das crianças que, segundo o orfanato, tinham sido adotadas. A CCG levou Donato. Amon ficou com a pergunta que nunca contou a ninguém: como não tinha percebido. Desde então, ele não confiava em gentileza que não pudesse verificar, e não perdoava a si mesmo por ter confiado uma vez.
 
 Mado era outra coisa. Mado tinha vinte anos de investigação, uma lista de casos encerrados que os novatos estudavam na academia e uma reputação que ia de "gênio" a "louco" dependendo de quem contava. Os outros investigadores do distrito evitavam almoçar com ele. Os superiores toleravam porque ele resolvia o que ninguém mais resolvia.
 
@@ -5804,7 +5900,7 @@ Amon leu com atenção. Uma briga de ghouls. Possivelmente mais de um envolvido.
 
 **Mado:**
 
-— Um homem grande, de máscara de pano, sotaque estrangeiro. Disse que era vizinho, foi junto na ambulância até o hospital e sumiu na recepção antes de alguém pegar o nome. O número de onde ligou não existe mais.
+— Um homem grande, de máscara de pano, japonês sem sotaque nenhum, o que já é estranho para um homem daquele tamanho naquele caminho. Disse que era vizinho, foi junto na ambulância até o hospital e sumiu na recepção antes de alguém pegar o nome. O número de onde ligou não existe mais.
 
 Amon franziu a testa.
 
@@ -5870,13 +5966,15 @@ Amon esperou.
 
 **Mado:**
 
-— Uma companheira e uma filha. Ele morreu tentando fazer as duas fugirem. Não conseguiu, mas elas fugiram assim mesmo.
+— Uma companheira e uma filha. Ele ficou para trás para que as duas fugissem. Elas fugiram.
 
 Disse isso como quem fala do tempo. Depois bateu de leve com dois dedos na maleta de metal, que balançou pendurada na mão dele.
 
 Amon sabia o que havia dentro. Todo investigador sabia. As quinques eram feitas daquilo que os ghouls tinham de mais perigoso, e a CCG não desperdiçava material. Ele mesmo carregava uma, embora ainda não tivesse se acostumado com o peso.
 
 Mas havia alguma coisa no jeito de Mado tocar a maleta que o incomodou. Não era profissional. Era quase carinho.
+
+Amon sabia pouco da vida dele fora da sala. Sabia, pelos corredores, que a mulher de Mado, Kasuka, tinha sido morta por um ghoul anos antes, e que ele tinha uma filha, Akira, que estudava para ser investigadora. Mado não falava de nenhuma das duas. Talvez por isso falasse das quinques daquele jeito.
 
 **Amon:**
 
@@ -5938,29 +6036,31 @@ Depois fechou o caderno e voltou com Mado para o escritório, onde o mapa da par
 
 Touka tinha um caderno. Não era um diário, ela odiaria que alguém chamasse assim. Era um caderno de capa preta, de papelaria barata, onde ela anotava coisas que precisava lembrar. Horários de turno. Datas de prova. Clientes que olhavam demais.
 
-Nas últimas semanas, uma página inteira tinha ficado para os vizinhos.
+Desde a tarde em que seis clientes tinham desligado as próprias aparências na frente dela, uma página inteira tinha ficado para os vizinhos.
 
-O caminhão azul às terças e sextas. Os helicópteros pousando no prédio dezoito, sempre de noite, sempre sem barulho suficiente. O homem do suéter azul que carregava eletrodomésticos sozinho. O homem da máscara de pano que corria de madrugada pelos mesmos caminhos onde os ghouls do distrito caçavam, e que nunca tinha sido atacado. O homem de boina e barba que pagava café adiantado e pedia recibo escrito à mão. Os dois irmãos, o de casaco vermelho e o de casaco azul, que não cheiravam a comida nem a ghoul, e sim a ferro quente e pedra queimada.
+*Baluarte. Organização militar. Não são da CCG. Não perguntam o que nós somos.* Isso era o que tinham dito. Embaixo, o que ela tinha visto depois.
 
-E Hide, no hospital, vivo. Graças a "um colega".
+O caminhão azul às terças e sextas. Os helicópteros pousando no prédio dezoito, sempre de noite, sempre sem barulho suficiente. O homem do suéter azul que carregava eletrodomésticos sozinho. O tenente Riley, que os outros chamavam de Ghost, correndo toda noite pelo caminho do rio onde os ghouls do distrito caçavam, sem nunca ser atacado. O capitão Price, que pagava o café adiantado e pedia recibo escrito à mão. O loiro de camisa de botão, que todo mundo na rua já chamava de senhor Steve. O homem de cavanhaque que falava sem parar e que a senhora Nishino achava simpático. Os dois irmãos de vermelho e azul, que cheiravam a gente e a fogo.
+
+E Hide, vivo. Graças a Ghost.
 
 No fim da página, ela tinha escrito com letra apertada: *Quantos são?*
 
-Não sabia. Era isso que a incomodava.
+Seis tinham se apresentado. Ela já tinha contado mais de trinta rostos diferentes entrando e saindo do sebo. Era isso que a incomodava.
 
 ### A pergunta direta
 
-Escolheu um sábado de manhã, quando o café ainda estava vazio e Price aparecia sozinho para buscar o quilo de grãos da semana.
+Escolheu uma segunda-feira de manhã, quando o café ainda estava vazio e Price aparecia sozinho para buscar o quilo de grãos da semana.
 
-Ele chegou às nove e cinco, como sempre. Boina, barba, casaco escuro. Cumprimentou Yoshimura com a cabeça, cumprimentou Kaneki pelo nome, e foi até o balcão onde Touka já tinha deixado o pacote pronto.
+Ele chegou às nove e cinco, como sempre. Cumprimentou Yoshimura com a cabeça, cumprimentou Kaneki pelo nome e foi até o balcão onde Touka já tinha deixado o pacote pronto.
 
 Ela não entregou.
 
 **Touka:**
 
-— Posso perguntar uma coisa?
+— Posso perguntar uma coisa, capitão?
 
-Price olhou para o pacote, depois para ela. Não pareceu surpreso. Pareceu, na verdade, alguém que estava esperando aquela conversa havia algum tempo.
+Price olhou para o pacote, depois para ela. Pareceu alguém que estava esperando aquela conversa havia algum tempo.
 
 **Price:**
 
@@ -5968,67 +6068,41 @@ Price olhou para o pacote, depois para ela. Não pareceu surpreso. Pareceu, na v
 
 **Touka:**
 
-— Vocês compraram os prédios da rua.
-
-**Price:**
-
-— Compramos.
-
-**Touka:**
-
-— Quantos?
+— Os prédios da incorporadora. Quantos são de vocês?
 
 **Price:**
 
 — Cinquenta.
 
-Ela não esperava que ele respondesse. Muito menos com o número. Ficou um segundo sem saber o que perguntar em seguida.
+Ela esperava que ele desconversasse. Não esperava o número.
 
 **Touka:**
 
-— Pra quê?
+— Pra quê? Seis pessoas não precisam de cinquenta prédios.
 
 **Price:**
 
-— Para morar. Nosso pessoal precisava de um lugar. Os prédios estavam à venda, a incorporadora tinha quebrado, e quem já morava neles ia ser despejado se ninguém comprasse.
+— Não são seis pessoas. Nosso pessoal precisava de onde morar. Os prédios estavam à venda, a incorporadora tinha quebrado, e quem já morava neles ia ser despejado se ninguém comprasse. Quem morava, ficou. Mesmo aluguel, mesmo contrato.
+
+Touka sabia que essa parte era verdade. Yoriko morava a duas quadras do prédio sete e tinha comentado na escola que a vizinha da avó achou que ia perder o apartamento e não perdeu, que o síndico novo tinha consertado o elevador em dois dias e que o aluguel não subiu.
+
+Também sabia que era só uma parte. Ninguém compra cinquenta prédios para morar e pousa helicóptero no telhado de um deles.
 
 **Touka:**
 
-— E vocês deixaram todo mundo ficar.
+— Quantos vocês são?
 
 **Price:**
 
-— Deixamos. Mesmo aluguel, mesmo contrato. Ninguém foi tirado de casa.
-
-Touka sabia que isso era verdade. Yoriko morava a duas quadras do prédio sete e tinha comentado na escola que a vizinha da avó, uma senhora que morava lá havia trinta anos, achou que ia perder o apartamento e não perdeu. Que o síndico novo tinha consertado o elevador em dois dias. Que o aluguel não subiu.
+— Mais do que cabe neste café. Menos do que cabe nos cinquenta prédios. O número exato não é meu para dar.
 
 **Touka:**
 
-— Vocês são da CCG?
+— E o resto dos prédios? Os apartamentos vazios?
 
 **Price:**
 
-— Não.
-
-**Touka:**
-
-— Da polícia?
-
-**Price:**
-
-— Não. Não trabalhamos com a polícia daqui, nem com a CCG, nem com o governo de vocês.
-
-*De vocês.* Touka guardou a expressão.
-
-**Touka:**
-
-— Então são o quê? Uma empresa?
-
-Price pensou antes de responder. Ela percebeu que ele estava escolhendo as palavras, não para enganar, mas para não dizer mais do que podia.
-
-**Price:**
-
-— Uma organização. Grande. Viemos de longe, e vamos ficar um tempo. A gente cuida dos nossos e tenta não atrapalhar ninguém. É o que eu posso dizer agora.
+— Alguns viraram casa de gente nossa. Outros viraram depósito, oficina, enfermaria. Uma organização grande precisa de lugar para guardar coisas e consertar coisas. É isso que eu posso dizer agora.
 
 **Touka:**
 
@@ -6038,127 +6112,97 @@ Price pensou antes de responder. Ela percebeu que ele estava escolhendo as palav
 
 — Agora.
 
-Ele estendeu a mão para o pacote de café. Touka hesitou, depois empurrou o pacote pelo balcão.
+Touka empurrou o pacote pelo balcão. Price pagou, guardou o recibo dobrado no bolso do casaco e, na porta, virou meio corpo.
 
 **Price:**
 
-— Mais alguma coisa?
-
-**Touka:**
-
-— O homem da máscara de pano. Foi ele que levou o Hide pro hospital.
-
-Price não respondeu de imediato. Olhou para Kaneki, que tinha parado de secar uma xícara no meio do movimento.
-
-**Price:**
-
-— Foi.
-
-**Touka:**
-
-— Ele viu alguma coisa no túnel?
-
-**Price:**
-
-— Viu o rapaz machucado no chão. Chamou a ambulância. Foi junto até o hospital.
-
-Era uma resposta verdadeira e incompleta, e Touka sabia que ele sabia que ela sabia. Price pagou o café, guardou o recibo dobrado no bolso do casaco, fez um aceno para Yoshimura e saiu.
-
-Na porta, virou meio corpo.
-
-**Price:**
-
-— Se alguém aqui precisar de alguma coisa, o sebo tem um escritório no andar de cima. A senhora Leila atende quem aparecer. Qualquer pessoa.
+— Se quiser saber mais do que eu posso dizer, o sebo tem um escritório no andar de cima. Quem cuida da administração é o Stark. Ele responde mais do que eu. Às vezes mais do que devia.
 
 E foi embora.
 
 ### O escritório do andar de cima
 
-Touka não foi naquele dia. Foi três dias depois, no intervalo entre a escola e o turno da tarde, com a mochila nas costas e a sensação de que estava fazendo uma coisa muito idiota.
+Touka foi três dias depois, no intervalo entre a escola e o turno da tarde, com a mochila nas costas e a sensação de que estava fazendo uma coisa muito idiota.
 
-A escada do sebo era estreita e rangia. No alto havia uma porta de vidro fosco com uma placa de papel escrita à mão: *Administração. Pode entrar.*
+A escada do sebo era estreita e rangia. No alto havia uma porta de vidro fosco com uma placa de papel escrita à mão: *Administração. Pode entrar. Não, Wade, você não.*
 
 Ela entrou.
 
-A sala era menor do que imaginava. Duas mesas, um arquivo de metal, uma janela que dava para a rua e, do outro lado da rua, para a vitrine do Anteiku. Havia pastas azuis empilhadas em todas as superfícies, cada uma com um número na lombada. Um gato cinza dormia em cima de uma delas, a de número trinta e um.
+A sala era menor do que imaginava. Duas mesas, um arquivo de metal, uma janela que dava para a vitrine do Anteiku. Pastas azuis empilhadas em todas as superfícies, cada uma com um número na lombada. Um gato cinza dormia em cima da de número trinta e um.
 
-Leila estava atrás da mesa da janela, de óculos, preenchendo um formulário. Levantou os olhos.
+Tony Stark estava com os pés em cima da mesa, falando com alguém que ela não via.
 
-**Leila:**
+**Tony Stark:**
 
-— Boa tarde. Você é a moça do café.
+— Não, JARVIS, eu não vou assinar a quadragésima segunda ata. A quadragésima primeira foi um gesto de boa vontade.
 
-**Touka:**
+**JARVIS (pelo alto-falante):**
 
-— Sou.
+— Temos visita, senhor.
 
-**Leila:**
+Tony tirou os pés da mesa.
 
-— Senta. Quer chá? Só tenho de saquinho, mas a água é boa.
+**Tony Stark:**
 
-Touka não sentou. Ficou de pé perto da porta.
+— A moça do café. Senta. Chá? Só tenho de saquinho. O Steve diz que é falta de respeito com o país, mas o Steve também acha que fita cassete ainda é tecnologia.
 
-**Touka:**
-
-— O senhor de boina disse que a senhora atende qualquer pessoa.
-
-**Leila:**
-
-— Atendo. O que você precisa?
-
-Touka não tinha preparado aquela parte. Olhou para as pastas. Para o gato. Para a janela, de onde dava para ver Kaneki limpando as mesas da calçada.
+Touka não sentou.
 
 **Touka:**
 
-— Eu queria saber quem vocês são.
+— O capitão disse que o senhor responde mais do que ele.
 
-Leila tirou os óculos e os dobrou com calma.
+**Tony Stark:**
 
-**Leila:**
-
-— Essa é a pergunta que todo mundo da rua faz. Os inquilinos perguntam, o pessoal da papelaria pergunta, o senhor da floricultura pergunta. Eu dou a mesma resposta para todo mundo, então vou te dar também, e você decide se acredita.
-
-Ela apontou para as pastas.
-
-**Leila:**
-
-— Cada pasta é um prédio. Dentro tem a lista dos moradores, os contratos, os problemas de encanamento, quem tem cachorro, quem precisa de rampa na entrada. Nós compramos os prédios para morar e decidimos que quem já morava não ia sair. Isso dá trabalho, e o trabalho é meu. Nós somos uma organização que veio de longe, temos muita gente, e a maior parte dessa gente só quer um lugar tranquilo para dormir entre um serviço e outro.
+— O capitão é um homem sábio e um pouco maldoso. Pergunta.
 
 **Touka:**
 
-— Que serviço?
+— O que vocês fazem com cinquenta prédios?
 
-**Leila:**
+Tony apontou para as pastas.
 
-— Isso eu não posso dizer. Não é segredo por maldade. É segredo porque não é minha decisão.
+**Tony Stark:**
+
+— Cada pasta é um prédio. Lista de moradores, contratos, encanamento, quem tem cachorro, quem precisa de rampa na entrada, quem reclama da síndica nova por falta do que reclamar. A gente comprou os prédios para morar e decidiu que quem morava não ia sair. Isso dá trabalho, e o trabalho é meu e da voz no alto-falante.
+
+**JARVIS (pelo alto-falante):**
+
+— Principalmente da voz no alto-falante.
+
+**Touka:**
+
+— E o resto? O caminhão. Os helicópteros. A gente que entra no sebo e não sai.
+
+Tony olhou para ela com mais atenção. Pela primeira vez, não fez piada.
+
+**Tony Stark:**
+
+— O resto é a parte em que uma organização militar mora num bairro. Tem coisa que eu posso dizer e coisa que não é decisão minha. O capitão disse quem a gente é. Ninguém mentiu para vocês. Só não disse o tamanho.
 
 **Touka:**
 
 — Vocês são perigosos?
 
-Leila pensou.
+**Tony Stark:**
 
-**Leila:**
+— Para quem mexe com o que é nosso, alguns de nós são muito. Estes prédios são nossos. Quem mora neles está debaixo da nossa proteção. E a moça que faz o café que a gente bebe toda manhã também conta, se quer saber. Para o resto, a gente é a administração que conserta elevador.
 
-— Para quem mexe com o que é nosso, alguns de nós são muito. E agora estes prédios, e quem mora neles, são nossos. Para o resto, a gente é só a administração que conserta elevador.
-
-Touka sentiu alguma coisa apertar no peito. *O que é nosso.* Olhou pela janela para o Anteiku, do outro lado da rua, dentro do quarteirão que aquela mulher acabava de chamar de deles. Pensou se o café contava. Pensou se essa mulher de óculos fazia ideia do que estava falando.
-
-Achou que não. Achou que talvez sim.
+Touka sentiu alguma coisa apertar no peito. Olhou pela janela para o Anteiku, do outro lado da rua.
 
 **Touka:**
 
 — E se alguém tiver feito mal porque não tinha escolha?
 
-Leila olhou para ela por um tempo longo. Touka teve certeza de que tinha falado demais.
+Tony demorou para responder.
 
-**Leila:**
+**Tony Stark:**
 
-— Aí é uma conversa que eu não sou a pessoa certa para ter. Mas é uma conversa que alguém aqui teria. Com calma. Sem pressa.
+— Aí não é comigo. Quem decide isso é o comandante. Mas é uma conversa que ele teria. Com calma.
 
-Silêncio. O gato se espreguiçou em cima da pasta trinta e um e voltou a dormir.
+O gato se espreguiçou em cima da pasta trinta e um e voltou a dormir.
 
-**Leila:**
+**Tony Stark:**
 
 — Tem certeza de que não quer o chá?
 
@@ -6166,47 +6210,41 @@ Silêncio. O gato se espreguiçou em cima da pasta trinta e um e voltou a dormir
 
 — Tenho turno.
 
-**Leila:**
+**Tony Stark:**
 
-— Então volta outro dia. A porta fica aberta.
+— Então volta outro dia. A porta fica aberta. Menos para o Wade.
 
 ### O tamanho das coisas
 
-Na descida, Touka parou no meio da escada. Pela janela do patamar dava para ver o telhado do prédio do lado e, mais longe, por cima dos outros telhados, o prédio dezoito com o heliponto pintado no topo. Havia um helicóptero lá. Escuro, de um modelo que ela não conhecia, parado com as pás imóveis.
+Na descida, Touka parou no meio da escada. Pela janela do patamar dava para ver, por cima dos telhados, o prédio dezoito com o heliponto pintado no topo. Havia um helicóptero lá. Escuro, de um modelo que ela não conhecia, com as pás imóveis.
 
-Cinquenta prédios. Seiscentos apartamentos. Caminhões. Helicópteros. Um homem de máscara que corria de madrugada sem medo. Dois irmãos que não cheiravam a nada que ela conhecesse.
+Cinquenta prédios. Seiscentos apartamentos. Caminhões. Helicópteros. Uma porta no fundo do sebo por onde entrava mais gente do que saía. Um homem de cavanhaque que falava com uma voz no alto-falante como quem fala com um mordomo.
 
-*Uma organização. Grande.*
-
-Ela tinha pensado em gangue, em empresa de segurança, em seita, em algum grupo rico com dinheiro demais. Nada disso explicava o tamanho. Nada disso explicava por que pessoas assim ficariam num bairro como aquele, comprando café num lugar como aquele, sendo gentis com os inquilinos de prédios velhos.
+Seis pessoas tinham tirado a aparência na frente dela. Ela tinha achado que aquilo era a organização inteira. Agora achava que tinha visto a janela de uma casa muito grande.
 
 E nada explicava por que ninguém da CCG tinha aparecido ainda.
 
 ### O relatório da Touka
 
-À noite, depois de fechar, ela ficou na cozinha enquanto Yoshimura lavava as últimas xícaras.
+À noite, depois de fechar, ela ficou na cozinha enquanto Yoshimura lavava as últimas xícaras. Contou tudo. Os cinquenta prédios, os apartamentos que viravam oficina, o Stark, a voz no alto-falante, "quem mora neles está debaixo da nossa proteção".
 
-Contou tudo. Price, os cinquenta prédios, "não trabalhamos com o governo de vocês", Leila, as pastas, "para quem mexe com o que é nosso, alguns de nós são muito". Contou da pergunta que tinha feito e se arrependido de ter feito.
-
-Yoshimura ouviu sem interromper. Secou a última xícara, guardou no armário, dobrou o pano.
+Yoshimura ouviu sem interromper. Secou a última xícara e dobrou o pano.
 
 **Yoshimura:**
 
-— Ela respondeu com honestidade?
+— Eles responderam com honestidade?
 
 **Touka:**
 
-— Acho que sim. Ela disse o que podia e disse que não podia o resto. Não inventou nada.
+— Acho que sim. Disseram o que podiam e disseram que não podiam o resto. Ninguém inventou nada.
 
 **Yoshimura:**
 
 — E você? O que acha deles?
 
-Touka demorou.
-
 **Touka:**
 
-— Eu acho que eles sabem mais sobre a gente do que a gente sabe sobre eles.
+— Que são muito mais do que seis. E que sabem mais sobre a gente do que a gente sabe sobre eles.
 
 **Yoshimura:**
 
@@ -6214,25 +6252,25 @@ Touka demorou.
 
 **Touka:**
 
-— E isso não te preocupa?
+— Isso não te preocupa?
 
-Yoshimura apagou a luz da cozinha. O salão do Anteiku ficou iluminado só pela luz da rua, e pela vitrine dava para ver a placa do sebo, apagada, e no andar de cima, uma janela ainda acesa.
+Yoshimura apagou a luz da cozinha. Pela vitrine dava para ver a placa do sebo, apagada, e no andar de cima uma janela ainda acesa.
 
 **Yoshimura:**
 
 — Me preocupa, Touka. Mas há muitos anos eu aprendi a separar as coisas que me preocupam das coisas que me ameaçam. Até agora, eles só fizeram as primeiras.
 
-Ela pegou a mochila. Na porta, antes de sair, abriu o caderno de capa preta e escreveu embaixo de *Quantos são?*, com a mesma letra apertada:
+Na porta, antes de sair, ela abriu o caderno de capa preta e escreveu embaixo de *Quantos são?*, com a mesma letra apertada:
 
-*Não sei. Mas eles não mentiram.*
+*Muitos. Mas não mentiram.*
 
 <!-- fim do capítulo 24 -->
 
 ## Capítulo 25 — Duas versões da mesma cidade
 
-### Refeitório, nível um
+### O refeitório do prédio um
 
-O refeitório da instalação embaixo do prédio um tinha sido pensado para quarenta pessoas e quase sempre recebia o dobro. Bancos compridos, mesas de metal, uma parede de azulejo branco onde alguém da ALFA tinha colado um mapa turístico de Tóquio com adesivos de estrelinha nos lugares onde se comia bem.
+Dos refeitórios do complexo, o que ficava embaixo do prédio um era o menor e o mais disputado, porque ficava a dois corredores do poço da nave e a três do acesso ao sebo. Tinha sido pensado para quarenta pessoas e quase sempre recebia o dobro. Bancos compridos, mesas de metal, uma parede de azulejo branco onde alguém da ALFA tinha colado um mapa turístico de Tóquio com adesivos de estrelinha nos lugares onde se comia bem.
 
 Era fim de turno. Gaz equilibrava uma bandeja com três tigelas de lámen instantâneo que tinha transformado em lámen de verdade com ovo, cebolinha e o que sobrou de um frango assado. Soap já estava comendo. Price lia o relatório da semana com uma caneca de chá ao lado.
 
@@ -6244,7 +6282,7 @@ O relatório não era longo. Shockwave tinha escrito, Ratchet tinha revisado, e 
 
 **Price:**
 
-— Nada é oficial. É provável.
+— Nada é oficial. O Shockwave diz que é provável. Os números são dele.
 
 **Gaz:**
 
@@ -6252,7 +6290,7 @@ O relatório não era longo. Shockwave tinha escrito, Ratchet tinha revisado, e 
 
 **Price:**
 
-— O gerente, a garota de cabelo escuro e o rapaz novo. Ninguém viu nenhum deles comer em semanas. O rapaz novo emagreceu nove quilos depois de um acidente com um transplante. A família que veio buscar pacote na sala dos fundos tinha a mesma assinatura que o Shockwave mediu no túnel. E a garota fez perguntas para a Leila que só faz quem tem alguma coisa a esconder.
+— O gerente, a garota de cabelo escuro e o rapaz novo. Ninguém viu nenhum deles comer em semanas. O rapaz novo emagreceu nove quilos depois de um transplante feito com os órgãos de uma mulher que a CCG chama de Devoradora. A Benio diz que a família que busca pacote na sala dos fundos tem o mesmo cheiro do gerente. E a garota fez perguntas para o Stark que só faz quem tem alguma coisa a proteger.
 
 Soap parou o hashi no meio do caminho.
 
@@ -6278,7 +6316,7 @@ Da mesa ao lado, um soldado da equipe ECHO, um sargento de cabelo raspado chamad
 
 **Price:**
 
-— Olha o mapa, Tanner. O café fica do lado do prédio três. Em volta dele mora gente nossa e seiscentas famílias que agora são responsabilidade nossa. O gerente segura o distrito mais calmo de Tóquio, segundo os números da própria CCG. Se esse café fechar amanhã, quem ocupa o lugar dele?
+— Olha o mapa, Tanner. O café fica em frente ao prédio três. Em volta dele mora gente nossa e os inquilinos de trezentos e oitenta e oito apartamentos que agora estão debaixo da nossa proteção. O gerente segura o distrito mais calmo de Tóquio, segundo os números da própria CCG. Se esse café fechar amanhã, quem ocupa o lugar dele?
 
 Tanner pensou.
 
@@ -6288,7 +6326,7 @@ Tanner pensou.
 
 **Price:**
 
-— Os que comem na rua. O distrito é nosso agora. Quem mantém ele calmo interessa. Quem bagunça responde.
+— Os que comem na rua. Esse distrito é nosso. Quem mantém ele calmo interessa. Quem bagunça responde. Essa é a minha leitura, sargento, não uma decisão. Decisão é do comandante, e ele ainda não tomou.
 
 **Tanner:**
 
@@ -6426,7 +6464,7 @@ Ficaram um tempo em silêncio. Um dos estudantes da janela riu de alguma coisa n
 
 **Price:**
 
-— Nessa cidade que o senhor imaginou. Se alguém de fora chegasse, alguém que não fosse de nenhuma das duas espécies, e quisesse ajudar sem tomar partido de ninguém. O que o senhor diria pra ele?
+— Nessa cidade que o senhor imaginou. Se alguém de fora chegasse, alguém que não fosse de nenhuma das duas espécies, e fosse forte o bastante para mudar o equilíbrio dela. O que o senhor diria pra ele?
 
 Yoshimura demorou para responder. Olhou para a cozinha, onde Kaneki lavava louça cantarolando baixinho uma música que não sabia a letra inteira.
 
@@ -6456,7 +6494,7 @@ Price se levantou, vestiu o casaco e foi até a porta. Parou ali, com a mão na 
 
 **Price:**
 
-— Senhor Yoshimura. Na cidade que o senhor imaginou. A gente que chegou de fora não acha que a segunda espécie é monstro. Achei que o senhor devia saber.
+— Senhor Yoshimura. Na cidade que o senhor imaginou. A gente que chegou de fora ainda não decidiu nada sobre a segunda espécie. Mas não chegou achando que ela é monstro. Achei que o senhor devia saber.
 
 Saiu na chuva sem guarda-chuva, atravessou a rua e entrou no sebo.
 
@@ -6492,9 +6530,9 @@ Não explicou mais. Kaneki não perguntou. Mas naquela noite, quando fechou o ca
 
 ### A decisão lá embaixo
 
-A sala de reunião do nível um tinha uma mesa oval, doze cadeiras e uma tela grande numa das paredes. Na tela, a imagem de Shockwave, que preferia ficar no laboratório do nível dois a subir para reuniões.
+A sala de comando do bloco administrativo ficava embaixo dos prédios do centro, a uma parede da sala de escuta do JARVIS. Mesa oval, doze cadeiras, uma tela grande numa das paredes. Na tela, Shockwave, que preferia não sair do bloco científico para reuniões.
 
-O Slayer estava sentado na cabeceira. Sem capacete. Era raro, e quem estava na sala sabia que isso queria dizer que a conversa ia ser longa.
+O Slayer estava na cabeceira, sem capacete. Quem estava na sala sabia que isso queria dizer que a conversa ia ser longa.
 
 **Slayer:**
 
@@ -6502,17 +6540,19 @@ O Slayer estava sentado na cabeceira. Sem capacete. Era raro, e quem estava na s
 
 **Price:**
 
-— Senhor. O gerente me procurou ontem. Falou por hipótese, mas não deixou dúvida. Eles sabem que a gente sabe, ou desconfiam. A garota foi até a Leila. O rapaz reconheceu o Ghost. A família Fueguchi frequenta o sebo. Se a gente continuar fingindo que não percebeu nada, vai chegar um momento em que eles vão achar que estamos esperando a hora certa de fazer alguma coisa.
+— Senhor. O gerente me procurou ontem. Falou de uma cidade imaginária, mas não deixou dúvida. Eles sabem que a gente sabe o que eles são. A garota subiu no escritório e perguntou ao Stark o tamanho da gente. O rapaz novo reconheceu o Ghost. A família Fueguchi frequenta o sebo. No primeiro dia a gente mostrou seis caras. Eles já contaram trinta. Se a gente continuar mostrando só seis, vão achar que o resto está esperando a hora de fazer alguma coisa.
 
 **Shockwave:**
 
 — Concordo com a avaliação. A ausência de informação está produzindo o mesmo efeito que uma ameaça.
 
-**Leila:**
+**Tony Stark:**
 
-— E tem a CCG. Um investigador e o parceiro passaram duas vezes pela rua essa semana. Um deles anotou o nome da empresa. Não abriram nada, mas estão olhando.
+— E tem a CCG. Dois investigadores passaram duas vezes pela rua do sebo esta semana. O Milo viu da vitrine. E o JARVIS pegou no rádio deles um pedido de ficha da nossa empresa à prefeitura.
 
-O Slayer passou a mão pelo rosto.
+**JARVIS (pelo comunicador):**
+
+— Pedido feito por um investigador chamado Mado Kureo. Sem abertura de investigação. Por enquanto, só curiosidade.
 
 **Slayer:**
 
@@ -6520,21 +6560,19 @@ O Slayer passou a mão pelo rosto.
 
 **Price:**
 
-— Uma conversa reservada. O gerente, e quem ele quiser trazer. No escritório do sebo, depois do fechamento. A gente conta o suficiente pra eles entenderem que não somos da CCG, não somos caçadores e não estamos aqui por causa deles. E a gente mostra que não está mentindo.
+— Uma segunda conversa. O gerente e quem ele quiser trazer. No escritório do sebo, depois do fechamento. Na primeira, a gente disse quem era. Nesta, a gente diz o que é a Baluarte, de onde veio e o que quer neste distrito.
 
 **Slayer:**
 
-— Mostrar como?
+— Até onde?
 
 **Price:**
 
-— Desligando a camuflagem. Só na sala. Só pra eles.
-
-Ninguém falou por alguns segundos.
+— Origem, tamanho por alto e intenção. Sem a nave, sem o complexo, sem números.
 
 **Ratchet:**
 
-— Três pessoas, uma sala fechada, sem janela pra rua. Risco baixo, se eles concordarem em não contar.
+— Três convidados, uma sala fechada, sem janela pra rua. Risco baixo.
 
 **Kratos:**
 
@@ -6542,13 +6580,13 @@ Ninguém falou por alguns segundos.
 
 **Slayer:**
 
-— Não é por isso que eles não vão contar. Eles não vão contar porque também estão escondendo quem são. Quem vive escondido sabe o que custa a verdade de outro.
+— Eles não vão contar porque também estão escondendo quem são. E se contarem, o Jin-Woo resolve. Mas eu prefiro que não precise.
 
 Ele se levantou.
 
 **Slayer:**
 
-— Autorizado. Revelação parcial. Organização, origem de fora, intenção. Nada da nave, nada do nível dois, nada de números. Price conduz. Leila na sala. Ghost e Kratos também, porque são os dois que eles mais precisam ver sem disfarce. Ninguém armado.
+— Autorizado. Origem, tamanho por alto, intenção. Nada da nave, nada do complexo, nada de números. Price conduz, porque a rua é dele. Stark responde pelos prédios. Rogers e Thor vão junto, porque o gerente precisa ver que não é só uma equipe. Ghost, porque o rapaz conhece. Kratos, porque eles precisam ver um de nós que não nasceu humano. Ninguém armado.
 
 **Price:**
 
@@ -6560,13 +6598,13 @@ Ele se levantou.
 
 ### O bilhete
 
-O convite chegou no Anteiku num envelope comum, dentro do pacote de café da semana, numa sexta-feira. Price entregou o pacote, pagou, pediu o recibo, e foi embora como sempre. Só que daquela vez, quando Touka abriu o pacote para conferir o peso, havia um envelope dobrado em cima dos grãos.
+O convite chegou numa segunda-feira de manhã, junto com o pagamento do café. Price buscou o quilo da semana, pagou, pediu o recibo como sempre e deixou, em cima do dinheiro, um envelope dobrado.
 
 Dentro, um cartão escrito à mão. Letra firme, um pouco inclinada.
 
 *Senhor Yoshimura,*
 
-*Gostaríamos de continuar a conversa sobre a cidade imaginária. Segunda-feira, às vinte e duas horas, no escritório do sebo Hanamichi, no andar de cima. A porta estará aberta. O senhor pode trazer quem quiser. Pode também não vir, e nada muda entre nós.*
+*Gostaríamos de continuar a conversa sobre a cidade imaginária. Quinta-feira, às vinte e duas horas, no escritório do sebo Hanamichi, no andar de cima. A porta estará aberta. O senhor pode trazer quem quiser. Pode também não vir, e nada muda entre nós.*
 
 *J. Price*
 
@@ -6588,7 +6626,7 @@ Ele leu uma vez só.
 
 **Yoshimura:**
 
-— Se quisessem nos fazer mal, Touka, já teriam feito. Eles sabem onde moramos, quando abrimos, quando fechamos, quem vem buscar pacotes e quando. Não precisam de convite.
+— Se quisessem nos fazer mal, Touka, já teriam feito. Eles sabem onde moramos, quando abrimos, quando fechamos, quem vem buscar pacotes e quando. Na primeira vez, se mostraram. Agora estão convidando. Não é assim que se arma uma armadilha.
 
 Touka não tinha resposta para isso. Odiava não ter.
 
@@ -6612,7 +6650,7 @@ Yoshimura olhou para ela com uma expressão que Touka conhecia desde criança: a
 
 ### O Kaneki
 
-Kaneki soube no domingo, quando Yoshimura o chamou para a sala dos fundos depois do turno.
+Kaneki soube na terça, quando Yoshimura o chamou para a sala dos fundos depois do turno.
 
 **Yoshimura:**
 
@@ -6624,7 +6662,7 @@ Kaneki soube no domingo, quando Yoshimura o chamou para a sala dos fundos depois
 
 **Yoshimura:**
 
-— Porque você é diferente de mim e de Touka. Você foi humano até pouco tempo. Você vê as duas coisas. E porque, se essas pessoas forem o que parecem ser, um dia você vai precisar saber quem elas são sem que eu esteja do lado para explicar.
+— Porque você é diferente de mim e de Touka. Você foi humano até pouco tempo. Você vê as duas coisas. E porque, no dia em que eles se apresentaram, você ainda não estava aqui. Se essas pessoas forem o que parecem ser, um dia você vai precisar saber quem elas são sem que eu esteja do lado para explicar.
 
 Kaneki ficou calado. Lembrou da máscara de pano no balcão, do homem que tinha levado Hide para o hospital, do menino do sebo dando desconto que inventou.
 
@@ -6636,7 +6674,7 @@ Kaneki ficou calado. Lembrou da máscara de pano no balcão, do homem que tinha 
 
 — Obrigado. Uma coisa, Kaneki. Lá dentro, não importa o que aconteça, não mostre os olhos. Nem você nem Touka. Se eles quiserem nos ver como somos, vão ter que pedir. E nós vamos decidir.
 
-### Segunda-feira, vinte e duas horas
+### Quinta-feira, vinte e duas horas
 
 A rua estava vazia. A papelaria da senhora Nishino tinha fechado às oito, a floricultura do senhor Ishida às sete. Só a luz do poste da esquina e, no alto do sebo, uma janela acesa.
 
@@ -6650,11 +6688,11 @@ A porta de vidro fosco com a placa escrita à mão estava aberta.
 
 Dentro, a sala tinha mudado um pouco. As pastas azuis tinham sido empilhadas num canto. A mesa da janela estava vazia. As duas mesas tinham sido juntas no meio da sala, com cadeiras dos dois lados. A janela que dava para a rua tinha a persiana fechada. O gato cinza não estava ali.
 
-Quatro pessoas esperavam.
+Seis pessoas esperavam.
 
-Leila, de óculos, na ponta da mesa, com uma garrafa térmica e xícaras. Price, de pé, com a boina na mão. O homem da máscara de pano, Ghost, encostado na parede do fundo com os braços cruzados. E um quarto homem que nenhum dos três tinha visto antes: muito alto, careca, com barba cerrada e escura, vestido com um casaco comprido de lã cinza. Estava sentado numa cadeira que parecia pequena demais para ele, com as mãos grandes apoiadas nos joelhos.
+Price, de pé, com a boina na mão. Ghost, encostado na parede do fundo, de braços cruzados, com a máscara de pano. Tony Stark na ponta da mesa, com uma garrafa térmica e xícaras que não combinavam entre si. O loiro de camisa de botão, Steve, ao lado dele. O enorme de barba e cabelo preso, que Touka tinha visto carregar estantes duas de cada vez, sentado de lado numa cadeira para caber. E um sexto homem que nenhum dos três tinha visto antes: muito alto, careca, barba cerrada e escura, casaco comprido de lã cinza, numa cadeira pequena demais para ele, com as mãos grandes nos joelhos.
 
-O cheiro dele era o mesmo dos irmãos de casaco vermelho e azul. Ferro quente. Pedra depois do fogo. E alguma coisa mais antiga que Kaneki não conseguiu nomear.
+O cheiro do careca era o mesmo dos irmãos de vermelho e azul, só que mais forte. Ferro quente. Pedra depois do fogo. E alguma coisa mais antiga que Kaneki não conseguiu nomear. O do cabelo preso cheirava a chuva antes de tempestade.
 
 **Price:**
 
@@ -6664,45 +6702,47 @@ O cheiro dele era o mesmo dos irmãos de casaco vermelho e azul. Ferro quente. P
 
 — Obrigado pelo convite.
 
-**Leila:**
+**Tony Stark:**
 
-— Sentem, por favor. Tem chá. E café, que o senhor Price insistiu em comprar no lugar certo.
+— Sentem, por favor. Tem chá. E café, que o capitão insistiu em comprar no lugar certo. O chá fui eu que fiz, então a recomendação é o café.
 
-Ninguém sorriu, mas a tensão diminuiu um pouco.
+**Steve Rogers:**
 
-Yoshimura sentou. Touka ficou de pé atrás da cadeira dele por alguns segundos, depois sentou também, na ponta, onde podia ver a porta. Kaneki sentou ao lado dela.
+— O chá está bom.
+
+**Tony Stark:**
+
+— O Steve acha qualquer coisa boa. Ele passou setenta anos no gelo.
+
+Ninguém entendeu a piada, mas a tensão diminuiu um pouco.
+
+Yoshimura sentou. Touka ficou de pé atrás da cadeira dele por alguns segundos, depois sentou na ponta, onde podia ver a porta. Kaneki sentou ao lado dela.
 
 ### O que Price disse primeiro
 
-Price não sentou. Ficou de pé no lado oposto, com a boina ainda na mão.
+Price não sentou.
 
 **Price:**
 
-— Vou ser direto, porque acho que vocês preferem assim. A gente sabe o que vocês são. Desconfiamos há algum tempo e temos quase certeza há alguns dias. Não contamos pra ninguém. Não vamos contar. Não estamos aqui pra caçar vocês, nem pra entregar vocês, nem pra usar vocês pra nada.
+— Da última vez, eu disse o nosso nome e mostrei seis caras. Era verdade. Era pouco. A garota já percebeu que é pouco, e o senhor também. Então hoje eu vou dizer o resto que eu posso dizer.
 
-Touka ficou rígida. Kaneki sentiu o próprio coração acelerar e teve medo, absurdamente, de que todos na sala pudessem ouvir.
-
-Yoshimura não se mexeu.
-
-**Yoshimura:**
-
-— E o que vocês são?
+Olhou para Kaneki.
 
 **Price:**
 
-— É por isso que vocês estão aqui.
+— E você não estava aqui naquele dia, garoto. Então vai ver tudo de uma vez. Desculpa por isso.
 
-Price olhou para Leila, que fez que sim. Olhou para Ghost, que descruzou os braços. Olhou para o homem enorme na cadeira pequena, que não fez nada, mas cujos olhos tinham ficado fixos em Yoshimura desde que ele entrou.
+Kaneki sentiu o coração acelerar e teve medo, absurdamente, de que todos na sala pudessem ouvir.
 
 **Price:**
 
-— Antes de qualquer outra coisa, vocês precisam saber de uma. Tudo o que a gente disse até agora pra vocês foi verdade. Os prédios, os inquilinos, o café adiantado, o rapaz no hospital. Nada disso foi mentira.
+— Tudo o que a gente disse até agora foi verdade. Os prédios, os inquilinos, o café adiantado, o rapaz no hospital. Nada disso foi mentira.
 
 Fez uma pausa.
 
 **Price:**
 
-— Mas a nossa aparência não é verdadeira.
+— Mas os nossos prédios não são só o que parecem. E nem todos nós somos o que parecemos.
 
 <!-- fim do capítulo 26 -->
 
@@ -6710,67 +6750,61 @@ Fez uma pausa.
 
 ### Um som de estática
 
-Não houve luz forte, nem barulho, nem nada do que Kaneki teria imaginado se tivesse tido tempo de imaginar. Price levou a mão ao pulso esquerdo, onde havia um relógio comum de mostrador preto, e apertou a coroa.
+Não houve luz forte, nem barulho, nem nada do que Kaneki teria imaginado se tivesse tido tempo de imaginar. Price tocou a luva da mão esquerda.
 
 Houve um som baixo, parecido com estática de rádio antigo. Durou menos de um segundo.
 
 E Price mudou.
 
-Não muito. Era isso que deixou Kaneki mais confuso no primeiro instante. Continuava sendo o mesmo homem: a mesma barba, a mesma boina, agora presa no cinto, os mesmos olhos. Mas o casaco escuro de lã tinha virado outra coisa, uma jaqueta de tecido grosso com bolsos demais, e por baixo dela havia um colete pesado, cinza-esverdeado, cheio de placas e alças. Um rádio preso no ombro. Uma faca na bainha do peito, de cabo para baixo. E nas costas da mão, que antes era só mão, uma cicatriz antiga que atravessava os nós dos dedos.
+Não muito. Era isso que deixou Kaneki mais confuso no primeiro instante. Continuava sendo o mesmo homem: a mesma barba, os mesmos olhos. Mas o casaco escuro tinha virado uma jaqueta de tecido grosso com bolsos demais, e por baixo dela havia um colete pesado, cinza-esverdeado, cheio de placas e alças. Um rádio no ombro. A boina, agora presa no cinto. E nas costas da mão, que antes era só mão, uma cicatriz antiga atravessando os nós dos dedos.
+
+Touka e Yoshimura já tinham visto aquilo. Kaneki não.
 
 **Price:**
 
-— Assim. É mais ou menos isso.
+— Projetor de luz. Muda o que vocês veem. Não muda peso, cheiro, temperatura. Por isso a gente sempre cheirou a óleo e pólvora no café. O casaco era de mentira. O óleo não.
 
-Touka tinha se levantado sem perceber. A cadeira atrás dela arrastou no chão.
-
-**Touka:**
-
-— Isso é... o que é isso?
-
-**Price:**
-
-— Um projetor de luz. Muda o que vocês veem. Não muda peso, cheiro, temperatura. É por isso que vocês sempre sentiram um cheiro estranho na gente. O casaco era de mentira. O óleo de arma e a pólvora não.
-
-Kaneki lembrou do primeiro dia. Óleo, pólvora, charuto. Touka tinha comentado. Ninguém tinha entendido.
+Kaneki lembrou do primeiro dia em que tinha servido aquela mesa. Óleo, pólvora, charuto. Agora fazia sentido.
 
 ### Ghost
 
-O homem encostado na parede apertou alguma coisa na luva.
+O homem encostado na parede tocou a luva.
 
-A máscara de pano azul-escura, a que Kaneki tinha reconhecido no balcão do Anteiku, se desfez como fumaça. No lugar dela havia uma balaclava preta com um rosto pintado em cima: o desenho de uma caveira, branca, com os dentes à mostra e os buracos dos olhos escuros. Os olhos de verdade, atrás dela, eram cinzentos e muito calmos.
-
-O resto dele também mudou. Equipamento parecido com o de Price, mas mais escuro, mais justo, sem nenhum pedaço de cor. Duas pistolas nos coldres. Kaneki reparou que os coldres estavam vazios.
+A máscara de pano se desfez como fumaça. No lugar dela havia uma balaclava preta com uma caveira branca pintada, de dentes à mostra. Os olhos de verdade, atrás dela, eram cinzentos e muito calmos. O resto dele também mudou: equipamento parecido com o de Price, mais escuro, sem nenhum pedaço de cor, e dois coldres vazios na coxa.
 
 **Ghost:**
 
 — Ninguém armado. Ordem do chefe.
 
-Era a primeira vez que Kaneki ouvia a voz dele de perto. Rouca, baixa, com um sotaque que não era de lugar nenhum que ele conhecesse.
-
-Kaneki ficou olhando a caveira. Devia ter medo. Uma parte dele tinha. Mas a outra parte só conseguia pensar que aquela era a máscara que Hide tinha visto na ambulância, meio desacordado, segurando a mão de alguém. E que Hide não tinha tido medo.
+Kaneki já tinha ouvido aquela voz no café, por trás da máscara de pano. Sem ela, parecia a mesma voz vinda de um lugar muito mais fundo.
 
 **Kaneki:**
 
-— Foi você.
+— Eu agradeci no café. Mas não sabia direito a quem.
 
 **Ghost:**
 
-— Fui.
+— Agora sabe.
 
-**Kaneki:**
+### O que não é humano
 
-— Eu não agradeci direito no café.
+Thor tocou a luva com o dedo de um jeito desajeitado, como quem nunca tinha se acostumado com ela, e a camisa de trabalho sumiu. No lugar, uma armadura escura de placas, uma capa vermelha presa nos ombros e, encostado na perna da cadeira, um machado de cabo curto que ninguém tinha visto ele trazer. O ar da sala ficou um pouco mais pesado, como antes de chuva.
 
-**Ghost:**
+**Thor:**
 
-— Agradeceu. Eu entendi.
+— Thor. Filho de Odin. Eu carreguei as estantes do sebo.
 
-### Kratos
+**Touka:**
 
-O homem enorme na cadeira pequena não tinha relógio nem luva. Leila fez um gesto com um pequeno controle que tinha no colo, e ele mudou por último.
+— Eu vi.
 
-O casaco cinza sumiu. A pele dele não era da cor de nenhuma pele que Kaneki tivesse visto: branca como cinza fria, como se ele tivesse sido coberto de pó de fogueira e o pó tivesse virado parte do corpo. Uma tatuagem vermelha, larga, descia do alto da cabeça careca, passava pelo olho esquerdo e se espalhava pelo ombro e pelo braço. Cicatrizes em todo lugar onde havia pele à mostra. Uma barba escura e cheia. Nas costas, presa por correias de couro, uma forma que podia ser um machado. Ou a bainha vazia de um.
+**Thor:**
+
+— Duas de cada vez. Para constar.
+
+Depois foi a vez do careca. Kratos puxou a manga do casaco, tocou a luva que usava sem nenhuma vontade e mudou por último.
+
+O casaco cinza sumiu. A pele dele não era de nenhuma cor que Kaneki tivesse visto: branca como cinza fria, como se ele tivesse sido coberto de pó de fogueira e o pó tivesse virado parte do corpo. Uma tatuagem vermelha, larga, descia do alto da cabeça, passava pelo olho esquerdo e se espalhava pelo ombro e pelo braço. Cicatrizes em todo lugar onde havia pele à mostra. Nas costas, presa por correias de couro, a bainha vazia de um machado.
 
 O cheiro de ferro quente e pedra queimada, de repente, fazia todo o sentido.
 
@@ -6782,39 +6816,49 @@ Touka recuou um passo. Kaneki viu, com o canto do olho, as íris dela começarem
 
 Ela parou. Respirou. As íris voltaram.
 
-Kratos não se mexeu. Continuou sentado, as mãos nos joelhos, olhando para Yoshimura.
+Kratos não se mexeu. Continuou sentado, as mãos nos joelhos.
 
 **Kratos:**
 
-— Ela fez bem em ter medo. Eu também teria.
+— Ela fez bem em ter medo. Eu ensinei o meu filho a ter medo do que não conhece. É assim que se chega velho.
 
 A voz era grave, lenta, como pedra arrastada.
 
 **Kratos:**
 
-— Mas eu não vim aqui para lutar.
+— Mas eu não vim aqui para lutar. Vim porque o comandante quis que vocês vissem que nem todos nós nascemos humanos.
 
-### Leila
+### Steve e Tony
 
-Todos olharam para Leila. Ela tirou os óculos, limpou as lentes na blusa e pôs de volta.
+Todos olharam para os dois que não tinham mudado.
 
-**Leila:**
+**Steve Rogers:**
 
-— Eu não uso projetor. Sou só eu mesma, desse jeito. Alguém tinha que preencher os formulários.
+— Eu não uso projetor. Sou isso aí mesmo.
+
+**Tony Stark:**
+
+— Ele é exatamente isso. A gente já tentou melhorar.
+
+**Steve Rogers:**
+
+— Steve Rogers. Eu cuido da gente que mora nos prédios. Ele cuida dos papéis.
+
+**Tony Stark:**
+
+— Tony Stark. Eu cuido dos papéis, da engenharia, de metade da logística e de uma voz que mora no alto-falante e manda em mim. O meu terno fica guardado. Não cabia na escada.
 
 Pela primeira vez na noite, Touka soltou o ar de um jeito que quase parecia riso.
 
 ### O que cada um viu
 
-Kaneki ia se lembrar daquela sala por muito tempo, e ia se lembrar de um jeito estranho: não das armas, nem da pele de cinza, nem da caveira. Ia se lembrar de que, assim que a camuflagem caiu, todos os cheiros que vinham deixando ele confuso havia semanas se encaixaram. Como quando a gente lê uma página inteira de um livro difícil sem entender nada e, de repente, uma palavra faz o parágrafo todo ganhar sentido.
+Kaneki ia se lembrar daquela sala por muito tempo, e ia se lembrar de um jeito estranho: não das armas, nem da pele de cinza, nem da caveira. Ia se lembrar de que, assim que a camuflagem caiu, todos os cheiros que vinham deixando ele confuso havia semanas se encaixaram. Os humanos cheiravam a gente com óleo por cima. Os dois que não eram humanos cheiravam a coisas que não tinham nome na cidade dele. Como quando a gente lê uma página inteira de um livro difícil sem entender nada e, de repente, uma palavra faz o parágrafo todo ganhar sentido.
 
-Não eram ghouls. Não eram humanos comuns. Não eram da CCG. Eram outra coisa, e essa outra coisa tinha passado semanas carregando máquinas de lavar, consertando elevadores, comprando café e pagando gorjeta num lugar que não cobrava gorjeta.
+Ele sentiu medo, sim. Mas sentiu principalmente curiosidade. Uma curiosidade enorme, quase infantil, do tipo que sentia quando abria um livro de Takatsuki pela primeira vez.
 
-Ele sentiu medo, sim. Mas sentiu principalmente curiosidade. Uma curiosidade enorme, quase infantil, do tipo que ele sentia quando abria um livro de Takatsuki pela primeira vez.
+Touka sentiu outra coisa. Sentiu raiva, e só depois entendeu de quê. Raiva de ter achado, por semanas, que seis pessoas eram a organização inteira. De ter escrito no caderno *eles não mentiram* sem perceber o quanto não tinham dito. E, por baixo da raiva, alívio. Porque se eles quisessem machucar alguém, não teriam desligado nada.
 
-Touka sentiu outra coisa. Sentiu raiva, e só depois entendeu de quê. Raiva de ter passado semanas desconfiando sem saber, de ter ido sozinha até aquela sala com o coração na boca, de ter escrito no caderno *eles não mentiram* sem saber que eles estavam escondendo tudo. E, por baixo da raiva, alívio. Porque se eles tivessem querido machucar alguém, não teriam desligado nada.
-
-Yoshimura não sentiu surpresa. Tinha vivido tempo demais para isso. O que ele sentiu foi reconhecimento. Os olhos de Price, os de Ghost, os de Kratos, tinham uma coisa que ele conhecia: o jeito de olhar de quem já esteve em muitas lutas e decidiu, em algum momento, que a próxima não seria por escolha própria. Ele tinha visto aquele olhar no espelho, muitos anos antes, e depois tinha passado décadas tentando desaprender.
+Yoshimura não sentiu surpresa. Tinha vivido tempo demais para isso. O que ele sentiu foi reconhecimento. Os olhos de Price, os de Ghost, os de Kratos, tinham uma coisa que ele conhecia: o jeito de olhar de quem já esteve em muitas lutas e não tem pressa nenhuma de começar a próxima, mas não foge dela. Ele tinha visto aquele olhar no espelho, muitos anos antes.
 
 ### A pergunta
 
@@ -6822,23 +6866,23 @@ Price voltou a falar, devagar.
 
 **Price:**
 
-— Não vamos pedir que vocês façam o mesmo. Se um dia vocês quiserem mostrar alguma coisa, vai ser decisão de vocês. A gente só achou que não dava pra continuar sentando no mesmo café, toda semana, fingindo que ninguém sabia de nada.
+— Não vamos pedir que vocês façam o mesmo. Se um dia quiserem mostrar alguma coisa, vai ser decisão de vocês.
 
-Silêncio. Leila serviu chá nas xícaras e empurrou três delas para o outro lado da mesa. Ninguém bebeu, mas ninguém recusou.
+Tony serviu o chá nas xícaras e empurrou três delas para o outro lado da mesa. Ninguém bebeu, mas ninguém recusou.
 
-Yoshimura olhou para a caveira de Ghost. Para a tatuagem vermelha de Kratos. Para a cicatriz na mão de Price. Para Leila, que tinha voltado a parecer só uma senhora de óculos com uma garrafa térmica.
+Yoshimura olhou para a caveira de Ghost. Para a tatuagem vermelha de Kratos. Para a capa de Thor. Para a cicatriz na mão de Price. Para os dois homens comuns que pareciam, de algum jeito, os mais à vontade da sala.
 
 Então juntou as mãos em cima da mesa, como fazia quando conversava com alguém que tinha acabado de chegar ao Anteiku pedindo ajuda.
 
 **Yoshimura:**
 
-— Obrigado por confiarem em nós.
+— Obrigado por confiarem em nós outra vez.
 
 Fez uma pausa.
 
 **Yoshimura:**
 
-— Agora, por favor. Quem são vocês?
+— No primeiro dia, o senhor nos disse um nome. Agora, por favor. O que é a Baluarte?
 
 <!-- fim do capítulo 27 -->
 
@@ -6850,13 +6894,27 @@ Price puxou a cadeira e sentou, enfim. O colete pesado rangeu contra o encosto.
 
 **Price:**
 
-— A gente se chama Baluarte.
+— Baluarte. O nome o senhor já ouviu. É uma organização militar, mas não é exército de país nenhum. Tem soldados, médicos, engenheiros, cientistas, gente que cuida dos papéis, como o Stark e a voz do alto-falante.
 
-Esperou que o nome assentasse.
+**Tony Stark:**
+
+— Eu cuido de muito mais que papel.
 
 **Price:**
 
-— É uma organização militar, mas não é um exército de país nenhum. Tem soldados, tem médicos, tem engenheiros, tem gente que cuida de papelada, como a Leila. Tem gente que vocês nunca vão ver e gente que vocês já viram muito, como o MacTavish carregando geladeira escada acima.
+— Hoje você cuida de papel.
+
+**Price:**
+
+— Tem gente que vocês nunca vão ver e gente que vocês já viram demais, como o MacTavish carregando geladeira escada acima. E tem uma coisa que não aparece em organização militar nenhuma que vocês conheçam. A Baluarte é uma família. Não no sentido bonito de cartão. No sentido de que quem é nosso não fica para trás, e quem mexe com quem é nosso responde.
+
+**Yoshimura:**
+
+— E o senhor fala por ela?
+
+**Price:**
+
+— Nesta rua, sim. O comandante me deu esta rua. O que passar dela, é com ele.
 
 **Touka:**
 
@@ -6866,7 +6924,7 @@ Esperou que o nome assentasse.
 
 — Essa é a parte difícil.
 
-Ele olhou para Leila. Ela deu de ombros, como quem diz que não havia jeito fácil.
+Ele olhou para Tony. Tony deu de ombros, como quem diz que não havia jeito fácil.
 
 **Price:**
 
@@ -6884,7 +6942,7 @@ Kaneki foi o primeiro a falar. Ele mesmo se surpreendeu com isso.
 
 **Price:**
 
-— Às vezes. Às vezes outro lugar que se parece com este, com outra história. Tem mundo onde a guerra é com máquina, tem mundo onde é com magia, tem mundo onde o céu tem duas luas. O Ghost, eu e o MacTavish viemos de um lugar muito parecido com este, só que sem ghouls. O Kratos veio de um lugar onde os deuses andavam na terra.
+— Às vezes. Às vezes outro lugar que se parece com este, com outra história. Tem mundo onde a guerra é com máquina, tem mundo onde é com magia, tem mundo onde o céu tem duas luas. O Ghost, eu e o MacTavish viemos de um lugar muito parecido com este, só que sem ghouls. O Kratos veio de um lugar onde os deuses andavam na terra. O Thor, de outro, onde os deuses moravam no céu e desciam quando queriam. O Stark e o Rogers vieram de um mundo onde gente comum aprendeu a lutar do lado dos deuses.
 
 Kaneki olhou para Kratos. Kratos sustentou o olhar.
 
@@ -6892,9 +6950,13 @@ Kaneki olhou para Kratos. Kratos sustentou o olhar.
 
 — Deuses de verdade?
 
+**Thor:**
+
+— Alguns de nós ainda somos.
+
 **Kratos:**
 
-— De verdade. Não eram melhores por isso.
+— E não somos melhores por isso.
 
 Kaneki sentiu o mesmo arrepio que sentia aos treze anos, quando lia à noite com lanterna debaixo do cobertor. Sabia que devia estar com medo. Estava, um pouco. Mas a outra parte dele queria perguntar mil coisas ao mesmo tempo: como se viaja, quantos mundos, se as pessoas de lá também liam livros, se havia escritores, se algum desses mundos tinha uma biblioteca maior que a da universidade.
 
@@ -6928,15 +6990,15 @@ Touka tinha cruzado os braços. Não tinha bebido o chá.
 
 **Price:**
 
-— Porque a gente precisava descansar entre uma missão e outra, e este lugar parecia calmo.
+— Porque o comandante escolheu esta cidade para o nosso pessoal ter onde morar entre uma missão e outra. Os prédios foram comprados antes de a gente atravessar. O que a gente sabia daqui dizia que o vigésimo distrito era tranquilo.
 
 **Touka:**
 
-— Calmo.
+— Tranquilo.
 
 **Price:**
 
-— Parecia. Na primeira semana, o nosso pessoal de análise viu os cartazes da CCG nas lojas e entendeu que não era.
+— Para quem não é ghoul, é. Na primeira semana, os nossos analistas viram os cartazes da CCG nas lojas e entenderam o resto.
 
 **Touka:**
 
@@ -6954,7 +7016,7 @@ Price pensou antes de responder. Ghost, da parede, olhou para ele.
 
 **Price:**
 
-— Porque a gente já tinha comprado os prédios, e seiscentas famílias iam ficar sem casa se a gente saísse. Porque a gente gosta do café. E porque, quando a gente percebeu o que tinha nesta cidade, achou que ir embora sem entender seria o mesmo que fingir que não viu.
+— Porque os prédios são nossos, e os inquilinos de trezentos e oitenta e oito apartamentos estão debaixo da nossa proteção. A Baluarte não larga o que é dela porque o bairro ficou complicado. Porque a gente gosta do café. E porque o comandante quis entender esta cidade antes de decidir qualquer coisa sobre ela.
 
 **Touka:**
 
@@ -6984,17 +7046,17 @@ Price pensou antes de responder. Ghost, da parede, olhou para ele.
 
 — E se a gente sair daqui e contar pra todo mundo o que viu?
 
-Price olhou para Leila. Foi Leila quem respondeu, sem mudar o tom de quem preenche formulário.
+Price olhou para Tony. Foi Tony quem respondeu, sem nenhuma piada.
 
-**Leila:**
+**Tony Stark:**
 
 — Tem gente nossa que faz as pessoas esquecerem o que viram. Com precisão. Se o comandante quisesse, vocês três iam acordar amanhã sem lembrar desta sala, e a gente continuaria comprando café do mesmo jeito.
 
 Touka sentiu o estômago gelar.
 
-**Leila:**
+**Tony Stark:**
 
-— Ele não quis. Precisa de vocês sabendo.
+— Ele não quis. Ele quer vocês sabendo.
 
 Touka olhou para Kaneki sem querer. Kaneki entendeu por quê. O túnel, a noite do Nishiki, a ambulância. Eles podiam ter apagado tudo isso de qualquer um, a qualquer hora. E tinham escolhido contar.
 
@@ -7026,7 +7088,7 @@ Price fez que sim. Não discutiu.
 
 **Price:**
 
-— A gente também tem responsabilidade. Do nosso lado, a regra é a seguinte: ninguém da Baluarte vai entregar vocês, ninguém da Baluarte vai caçar ninguém por ser o que é, e se a CCG vier pra cima do Anteiku por nossa causa, quem resolve somos nós. Não vocês.
+— A gente também tem responsabilidade. Do nosso lado, a ordem do comandante é esta: ninguém da Baluarte vai entregar vocês, ninguém da Baluarte vai caçar ninguém por ser o que é, e se a CCG vier pra cima do Anteiku por nossa causa, quem resolve somos nós. Não vocês.
 
 **Yoshimura:**
 
@@ -7126,7 +7188,9 @@ Yoshimura ficou em silêncio por um longo tempo.
 
 ### Depois do fechamento
 
-O comandante não veio às oito da manhã. Veio às onze da noite, na quarta-feira, depois que a última xícara tinha sido lavada e a placa da porta virada para *Fechado*.
+Yoshimura tinha dito que o Anteiku abria às oito. Na segunda-feira seguinte, junto com o recibo do café, Price trouxe a resposta: às oito o café estava cheio de gente que não precisava ver o que o comandante era, e ele preferia não tirar de Yoshimura a escolha de quem veria. Viria depois do fechamento, se o senhor permitisse.
+
+O senhor permitiu. O comandante veio às onze da noite, na quarta-feira, depois que a última xícara tinha sido lavada e a placa da porta virada para *Fechado*.
 
 Yoshimura ficou sozinho no salão, por escolha. Mandou Touka para casa, e ela foi contrariada. Mandou Kaneki para o andar de cima, e ele foi, mas deixou a porta da escada entreaberta e não dormiu.
 
@@ -7200,9 +7264,9 @@ O comandante pôs a xícara no balcão. Olhou para o salão vazio, para as mesas
 
 — A rua está vazia. As cortinas estão fechadas.
 
-O comandante tocou alguma coisa no peito, por baixo do sobretudo. Houve o mesmo chiado de estática que Kaneki, no alto da escada, tinha ouvido no escritório do sebo.
+O comandante tocou a luva da mão esquerda. Houve o mesmo chiado de estática que Kaneki, no alto da escada, tinha ouvido no escritório do sebo.
 
-O sobretudo verde desapareceu. No lugar dele havia uma armadura, verde-escura e gasta, feita de placas sobrepostas que pareciam ter sido amassadas e consertadas muitas vezes. Arranhões fundos, marcas de queimadura, um rasgo no ombro esquerdo remendado com metal de cor diferente. O rosto não mudou. Não havia capacete. Só o rosto de um homem que parecia ter quarenta anos e tinha nos olhos alguma coisa de muito, muito mais velho.
+O sobretudo verde desapareceu. No lugar dele havia uma armadura, verde-escura e gasta, feita de placas sobrepostas que pareciam ter sido amassadas e consertadas muitas vezes. Arranhões fundos, marcas de queimadura, um rasgo no ombro esquerdo remendado com metal de cor diferente. O rosto não mudou. O capacete, de visor escuro, estava preso ao cinto, e ele não fez menção de colocá-lo. Só o rosto de um homem que parecia ter quarenta anos e tinha nos olhos alguma coisa de muito, muito mais velho.
 
 No alto da escada, Kaneki prendeu a respiração.
 
@@ -7304,7 +7368,7 @@ O comandante olhou para ele de um jeito diferente. Direto. Sério.
 
 **Slayer:**
 
-— Porque o senhor segura este distrito, e este distrito agora é meu. Quero conhecer quem divide a rua comigo. E porque o senhor cuida de gente que ninguém mais cuida. Eu faço a mesma coisa em outro tamanho.
+— Porque este distrito está debaixo da minha proteção, e o senhor segura a sua gente dentro dele. O distrito é meu. A sua gente é sua. Quero conhecer quem cuida dela. E porque o senhor cuida de gente que ninguém mais cuida. Eu faço a mesma coisa em outro tamanho.
 
 Yoshimura ficou imóvel.
 
@@ -7316,7 +7380,7 @@ No alto da escada, Kaneki sentiu os olhos arderem sem saber por quê.
 
 **Slayer:**
 
-— Não disse que era só meu.
+— Não disse que a sua gente era minha.
 
 **Yoshimura:**
 
@@ -7348,7 +7412,7 @@ O comandante terminou o café. Pôs a xícara no pires com o mesmo cuidado de an
 
 **Slayer:**
 
-— Tenho dois cientistas comigo. Um é médico, chama-se Ratchet. O outro é... outra coisa. Chama-se Shockwave. Os dois estão estudando o que conseguiram observar sobre a sua espécie, de longe. Mandei esperar por gente que viesse por vontade própria. Amostra roubada responde uma pergunta. Gente que volta responde cem.
+— Tenho dois especialistas comigo. Ratchet é médico. Shockwave é cientista. Um cuida de corpo, o outro de pergunta. Os dois estão estudando o que conseguiram juntar sobre a sua espécie, de longe, sem tocar em ninguém. Mandei esperar por gente que viesse por vontade própria. Amostra roubada responde uma pergunta. Gente que volta responde cem.
 
 Yoshimura esperou.
 
@@ -7372,7 +7436,7 @@ E um homem de armadura verde, às onze e meia da noite, num balcão de café, ti
 
 — Eu tenho interesse.
 
-O comandante fez que sim. Tocou o peito. A estática chiou, e o sobretudo verde voltou a cobrir a armadura.
+O comandante fez que sim. Tocou a luva. A estática chiou, e o sobretudo verde voltou a cobrir a armadura.
 
 Na porta, se abaixou para passar. Antes de sair, olhou para cima, direto para o alto da escada, onde a porta estava entreaberta.
 
@@ -7392,11 +7456,11 @@ No alto da escada, Kaneki ficou sentado no degrau, com o coração disparado, po
 
 Não foi no Anteiku. Foi no escritório do sebo, três dias depois, porque Yoshimura achou mais justo que fosse em terreno deles, e porque era mais seguro que ninguém visse luz acesa no café depois do fechamento duas vezes na mesma semana.
 
-As pastas azuis tinham voltado para os cantos. Na mesa do meio, havia uma tela de computador comum, virada para as cadeiras. Leila preparava chá. O gato cinza tinha voltado e dormia na pasta trinta e um, como se ela fosse dele.
+As pastas azuis tinham voltado para os cantos. Na mesa do meio, havia uma tela de computador comum, virada para as cadeiras. Tony preparava um chá que ninguém tinha pedido. O gato cinza tinha voltado e dormia na pasta trinta e um, como se ela fosse dele.
 
-Do lado da Baluarte, estavam o comandante, outra vez de sobretudo verde, e Price. Do lado do Anteiku, Yoshimura, Touka e Kaneki.
+Do lado da Baluarte, estavam o comandante, outra vez de sobretudo verde, Price e Tony. Do lado do Anteiku, Yoshimura, Touka e Kaneki.
 
-Na tela, duas imagens. À esquerda, um rosto de metal branco e vermelho, anguloso, com olhos que brilhavam em azul e uma placa no queixo que se mexia quando ele falava: Ratchet, de um laboratório que Yoshimura não podia ver. À direita, uma forma roxa e escura, com um único olho vermelho e redondo no centro do que seria um rosto. Shockwave.
+Na tela, duas imagens. À esquerda, um rosto de metal branco e vermelho, anguloso, com olhos que brilhavam em azul e uma placa no queixo que se mexia quando ele falava: Ratchet, de uma enfermaria que Yoshimura não podia ver. À direita, uma forma roxa e escura, com um único olho vermelho e redondo no centro do que seria um rosto. Shockwave.
 
 Touka ficou olhando a tela por muito tempo.
 
@@ -7426,7 +7490,7 @@ Na tela, apareceram três colunas de texto simples, sem gráfico nenhum. Kaneki 
 
 **Shockwave:**
 
-— Primeiro: o que observamos sem contato direto. Organismos da sua espécie apresentam uma estrutura celular que não aparece nos humanos comuns desta cidade, ou aparece em quantidade muito baixa. A CCG chama essas estruturas de células Rc. O nome serve.
+— Primeiro: o que sabemos sem contato direto. Os dados vêm de relatórios e laudos internos da própria CCG, que obtivemos sem que ela saiba. Não examinei nenhum de vocês. Segundo esses laudos, organismos da sua espécie apresentam uma estrutura celular que não aparece nos humanos comuns desta cidade, ou aparece em quantidade muito baixa. A CCG chama essas estruturas de células Rc. O nome serve.
 
 **Shockwave:**
 
@@ -7450,6 +7514,10 @@ Fez uma pausa.
 
 — A hipótese de trabalho é que a sua espécie não é uma espécie separada da humana. É uma variação dela. Uma humanidade diferente.
 
+**Shockwave:**
+
+— Repito: hipótese. Coerente com os dados que tenho. Não confirmada. Para confirmar, eu precisaria de amostras e de exames que ainda não fiz.
+
 ### Não são demônios
 
 Ninguém disse nada por um tempo.
@@ -7464,13 +7532,17 @@ Foi o comandante quem respondeu. Falou devagar.
 
 **Slayer:**
 
-— Eu passei mais tempo do que você consegue imaginar lutando contra demônios. Demônios de verdade. Criaturas que existem pra destruir, que não têm nada dentro além disso, que não amam ninguém e não têm filhos que leem livros na chuva.
+— Eu passei mais tempo do que você consegue imaginar lutando contra demônios. Os do Inferno de onde eu venho. Criaturas que existem pra destruir, que não têm nada dentro além disso, que não amam ninguém e não têm filhos que leem livros na chuva.
+
+**Slayer:**
+
+— Em outro mundo, a gente conheceu gente que também se chamava de demônio. Tinha família, escola, nome antigo e um rei. Não era nada parecido com os meus. Nome não diz o que a coisa é.
 
 Olhou para Touka.
 
 **Slayer:**
 
-— Vocês não são demônios. Eu sei a diferença. Vocês são gente que nasceu com uma fome que ninguém escolheria ter. Isso é outra coisa.
+— Vocês não são o que eu caço. Vocês são gente que nasceu com uma fome que ninguém escolheria ter. Isso é outra coisa.
 
 Touka desviou o olhar. Apertou a xícara de chá com força. Kaneki, ao lado dela, não disse nada, porque não havia nada a dizer que não estragasse aquilo.
 
@@ -7500,7 +7572,7 @@ Yoshimura fez que sim, devagar.
 
 **Slayer:**
 
-— Há regras. Não são negociáveis.
+— Para esta pesquisa, as condições são minhas. Não são negociáveis.
 
 Ele contou nos dedos.
 
@@ -7510,7 +7582,7 @@ Ele contou nos dedos.
 
 **Shockwave:**
 
-— Eu teria preferido condições menos restritivas.
+— Condições menos restritivas produziriam mais dados no curto prazo.
 
 **Slayer:**
 
@@ -7518,13 +7590,13 @@ Ele contou nos dedos.
 
 **Shockwave:**
 
-— Mas reconheço que são as condições corretas.
+— Estas produzem voluntários que voltam. Em dois anos, a amostra é maior. A conta favorece as suas condições. Aceito.
 
 Price olhou para o lado e escondeu alguma coisa que parecia um sorriso.
 
 ### Quem vai primeiro
 
-Silêncio. Leila serviu mais chá. O gato se espreguiçou na pasta trinta e um.
+Silêncio. Tony serviu mais chá. Ninguém tinha terminado o primeiro. O gato se espreguiçou na pasta trinta e um.
 
 Foi Kaneki quem falou.
 
@@ -7566,7 +7638,7 @@ Pensou, pela primeira vez em décadas, numa coisa que nunca tinha se permitido p
 
 Que talvez um dia aquela sala dos fundos não precisasse existir.
 
-Do outro lado da rua, no prédio número três, uma luz se apagou e outra acendeu. Mais longe, por cima dos telhados, um helicóptero escuro pousou sem barulho no topo do prédio dezoito. No escritório da CCG, a três quilômetros dali, um investigador chamado Amon olhava para um mapa com alfinetes verdes e se perguntava quem usava máscara de pano para correr de madrugada. E em algum lugar que nenhum dos dois lados conhecia, a Infinity esperava em silêncio, camuflada, enquanto a cidade dormia sem saber de nada.
+Do outro lado da rua, no prédio número três, uma luz se apagou e outra acendeu. Mais longe, por cima dos telhados, um helicóptero escuro pousou sem barulho no topo do prédio dezoito. No escritório da CCG, a três quilômetros dali, um investigador chamado Amon olhava para um mapa com alfinetes verdes e se perguntava quem usava máscara de pano para correr à noite no caminho do rio. Debaixo de cinquenta prédios, uma cidade de corredores continuava acordada. E em algum lugar que nenhum dos dois lados conhecia, a Infinity esperava em silêncio, camuflada, enquanto a cidade de cima dormia sem saber de nada.
 
 Yoshimura continuou sentado no escuro até o céu começar a clarear.
 
