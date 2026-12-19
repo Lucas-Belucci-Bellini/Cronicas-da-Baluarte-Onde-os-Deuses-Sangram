@@ -9,8 +9,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3: 21/30 (61–90).
-- Acumulado de 81/90 capítulos reescritos e conferidos.
+- Fase 3: 24/30 (61–90).
+- Acumulado de 84/90 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -100,6 +100,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 79 — O distrito acorda | 3346 | 3226 | Reescrito e conferido | `9461888` |
 | Capítulo 80 — Três palcos, uma cidade | 3371 | 3155 | Reescrito e conferido | `9461888` |
 | Capítulo 81 — A rua dos motores | 3014 | 2873 | Reescrito e conferido | `9461888` |
+| Capítulo 82 — Dois portais, mil caminhos | 3008 | 2890 | Reescrito e conferido | `3248336` |
+| Capítulo 83 — O pátio dos gigantes | 3294 | 3232 | Reescrito e conferido | `3248336` |
+| Capítulo 84 — A arena das impossibilidades | 3008 | 2890 | Reescrito e conferido | `3248336` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -271,6 +274,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **80** — O engarrafamento musical e a pausa da MIKE dão lugar às leituras da canção, à ressonância e aos bastidores. A preparação do instrumento vem antes do ensaio, a descoberta do emblema antes da revisão dos fechos e a chegada do vocalista antes do registro de horário. Distintas a rouquidão da cantora e a espera pela avó. O som do motor leva à exposição.
 - **81** — A caminhonete dos dois faróis une os reparos da Infinity e de Kuoh à torcida. Mantidos a disputa dos irmãos, a passageira Rias, os alunos, a escolha da maquete por Optimus e o aviso de Issei. A revelação do azul precede o parafuso e a retomada da volta. Os prêmios vêm antes da pergunta sobre a maquete. Substituída a remissão ao capítulo 64 pela referência à oficina do Setor 2.
 
+## Comparação editorial dos capítulos 82–84
+
+- **82** — Reordenadas a chegada de Rias, a apresentação de Milo, a travessia à Terra Oca e a pausa de três minutos antes dos efeitos na fila. O visitante que pediu os áudios é o pai da soldado. A visita da tarde adianta a entrega prometida para o dia seguinte. Preservados os jardins, o livro, os faróis, a jovem, o mercado, o remédio e as sombras. A experiência dos moradores conduz ao Jaeger.
+- **83** — O Jaeger parado ganha escala pelo barulho dos Autobots e pela sombra na horta. Mantidas a memória da PPDC, a distinção entre Atlan e DEUS IRAE, a escolha de Optimus, os créditos, a entrega, as duplas e o convite à arena. A fila agora se forma antes da distribuição de fotos, e a falha da maquete vem antes do reparo e da identificação do tio.
+- **84** — A proposta de Mako se concretiza na dupla de Rias e Slayer. Preservados o cubo, a ponte, as gotas, o rumor, o troféu e o carro da homenagem. A falha de leitura agora precede sua explicação, e a destinação do prêmio vem depois do resultado. A soldada ganha voz sem repetir a lição de cada prova. A imagem do carro sob a cobertura é uma lembrança da véspera.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -278,7 +287,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 82–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–60 e 85–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -295,4 +304,4 @@ A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO
 
 ## Próximo capítulo da fase 3
 
-Retomar pelo Capítulo 82 — Dois portais, mil caminhos. Conferir a transição do 90 ao 91 sem alterar o 91.
+Retomar pelo Capítulo 85 — O caso do carro desaparecido. Conferir a transição do 90 ao 91 sem alterar o 91.
