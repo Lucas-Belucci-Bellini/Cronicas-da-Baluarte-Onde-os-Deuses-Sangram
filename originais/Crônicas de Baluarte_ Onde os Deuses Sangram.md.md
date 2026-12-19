@@ -209430,6 +209430,18 @@ O Slayer abriu a primeira pasta sem comentar. Planta do prédio, escritura, impo
 
 — Cinquenta edifícios no vigésimo distrito, seiscentos apartamentos. Uma incorporadora local faliu no ano passado e o tribunal pôs a carteira inteira à venda. A equipe de aquisição comprou tudo antes da travessia, por meio de uma empresa registrada aqui. Trezentos e oitenta e oito apartamentos têm inquilinos. Duzentos e doze estão vagos.
 
+**Thor:**
+
+— Como se compra uma rua num mundo onde ninguém nunca pisou?
+
+**JARVIS:**
+
+— Pela mesma ponte de sinal que nos trouxe as transmissões deste mundo, senhor Odinson. Abri a empresa por meio de um escritório de advocacia de Tóquio, contratado por correspondência, e acompanhei o leilão do tribunal pela rede pública. O pagamento veio da venda de metal da Infinity a uma refinadora de Osaka. Uma equipe avançada atravessou num salto curto, entregou a carga, assinou o que exigia assinatura e voltou sem falar com mais ninguém.
+
+**Tony Stark:**
+
+— Quarenta e oito horas de burocracia japonesa. Foi a missão mais perigosa do ano.
+
 **Slayer:**
 
 — Os inquilinos ficam.
@@ -209458,7 +209470,7 @@ O Slayer fez que sim, uma vez. Não era assunto para discussão.
 
 **JARVIS:**
 
-— A resposta é "ainda não decidido". Mas, no seu caso específico, a administração recomendou caução.
+— A resposta é "ainda não decidido". E quem decide não é você, senhor Wilson.
 
 ### Casa por cima, Baluarte por baixo
 
@@ -209822,11 +209834,11 @@ Shirou Emiya chegou ao meio-dia com uma caixa de ferramentas e uma sacola de pan
 
 **Nascimento:**
 
-— A luva traduz.
+— O JARVIS lê pela câmera do telefone.
 
 **Shirou:**
 
-— A luva traduz. Não diz se o livro é raro.
+— O JARVIS lê. Não diz se o livro é raro.
 
 **Tony Stark:**
 
@@ -210654,7 +210666,7 @@ Yoshimura sorriu.
 
 — Então ele vai se dar bem com a senhora Nishino.
 
-Combinaram um quilo por semana, que Price buscaria toda segunda-feira de manhã. Price pagou o primeiro mês ali mesmo, em dinheiro, e pediu recibo. Yoshimura escreveu o recibo à mão, num bloco com o nome do café. Price dobrou o papel com cuidado e guardou no bolso do casaco como se fosse documento importante.
+Combinaram um quilo por semana, que Price buscaria toda segunda-feira de manhã. Price pagou o primeiro mês ali mesmo, em dinheiro, e combinou pagar sempre o mês seguinte adiantado, na primeira segunda-feira. Pediu recibo. Yoshimura escreveu o recibo à mão, num bloco com o nome do café. Price dobrou o papel com cuidado e guardou no bolso do casaco como se fosse documento importante.
 
 **Price:**
 
@@ -211484,7 +211496,7 @@ Tony olhou para a caixa por um momento.
 
 — Põe na vitrine. Uma prateleira só para ela. Se o velho gostava, alguém do bairro deve gostar também.
 
-Milo arrumou a prateleira naquela tarde. Escreveu uma plaquinha à mão, em japonês com a ajuda da luva: *Coleção de Takatsuki Sen do sr. Hanamichi.* Colocou as violetas do senhor Ishida do lado.
+Milo arrumou a prateleira naquela tarde. Escreveu uma plaquinha à mão, em japonês, conferido duas vezes pelo JARVIS: *Coleção de Takatsuki Sen do sr. Hanamichi.* Colocou as violetas do senhor Ishida do lado.
 
 Tony marcou a reabertura para o sábado. O JARVIS já tinha marcado antes, mas deixou ele achar que tinha sido ideia dele.
 
@@ -212840,9 +212852,9 @@ Conhecia o rosto. Era o rapaz barulhento do Anteiku, o que vivia ao lado do rapa
 
 — Ei. Garoto. Consegue me ouvir?
 
-Hide gemeu. Não abriu os olhos. Ghost verificou o pulso, a respiração, as pupilas com a lanterna do relógio. Concussão. Talvez costela quebrada. Vivo.
+Hide gemeu. Não abriu os olhos. Ghost verificou o pulso, a respiração, as pupilas com a lanterna do relógio. Concussão. Talvez uma costela trincada. Vivo.
 
-Ele tirou o telefone e ligou para o número de emergência da cidade. Disse, num japonês sem sotaque graças à luva, que tinha encontrado dois feridos debaixo da ponte da avenida, no caminho do rio. Disse onde. Disse que estava ficando com eles.
+Ele tirou o telefone e ligou para o número de emergência da cidade. Disse, no japonês sem sotaque que a 141 tinha aprendido nos meses de Kuoh, que tinha encontrado dois feridos debaixo da ponte da avenida, no caminho do rio. Disse onde. Disse que estava ficando com eles.
 
 Depois ligou para Price, no rádio.
 
@@ -213636,7 +213648,7 @@ O Slayer, na cabeceira, olhou as fotos uma por uma.
 
 **Ghost:**
 
-— Pelo que eu vi, um deles atacou o rapaz loiro. Quebrou a costela dele e bateu a cabeça dele na parede. Mas o rapaz loiro estava vivo quando eu cheguei. Alguém impediu o ataque. Alguém lutou com o atacante e venceu. E esse alguém foi embora, deixou o rapaz vivo no chão e não tocou nele. Tinha sangue humano fresco no túnel inteiro, e ninguém encostou no rapaz.
+— Pelo que eu vi, um deles atacou o rapaz loiro. Trincou uma costela dele e bateu a cabeça dele na parede. Mas o rapaz loiro estava vivo quando eu cheguei. Alguém impediu o ataque. Alguém lutou com o atacante e venceu. E esse alguém foi embora, deixou o rapaz vivo no chão e não tocou nele. Tinha sangue humano fresco no túnel inteiro, e ninguém encostou no rapaz.
 
 Ninguém disse nada.
 
@@ -213800,7 +213812,7 @@ Ele juntou as três pilhas numa só e prendeu com clipe. Na capa, abaixo de *Per
 
 ### A primeira xícara quebrada
 
-Kaneki quebrou a primeira xícara no primeiro dia, às quatro e dezessete da tarde.
+Kaneki quebrou a primeira xícara no primeiro turno oficial, às quatro e dezessete da tarde, depois de uma semana de treino com o salão fechado, em que Touka o fizera dobrar guardanapo, carregar bandeja vazia e lavar a mesma louça três vezes.
 
 Não foi culpa da xícara. Foi culpa da força. Ele a pegou na pia com a mesma pressão que usaria um mês antes, mas um mês antes ele era só humano, e agora não era. A porcelana estalou entre os dedos dele como casca de ovo. Os cacos caíram na água.
 
@@ -214564,7 +214576,7 @@ Kaneki sabia o que ela estava pensando, porque ele tinha pensado a mesma coisa n
 
 **Kaneki:**
 
-— Um menino de catorze anos que organiza os livros por cor quando ninguém está olhando. E uma senhora que cuida da administração lá em cima. Eu vou junto, se quiser.
+— Um menino de catorze anos que organiza os livros por cor quando ninguém está olhando. E um senhor que fala demais e cuida da administração lá em cima. Eu vou junto, se quiser.
 
 Yoshimura, atrás do balcão, não disse nada. Só continuou limpando a máquina de café, de costas, de um jeito que Kaneki entendeu como permissão.
 
@@ -214726,7 +214738,7 @@ Amon conhecia o padrão. Uma ghoul que caçava no distrito havia meses, sem mét
 
 E então, havia algumas semanas, a trilha tinha parado.
 
-Nenhum ataque novo com o mesmo padrão. Nenhum avistamento. Coincidia, mais ou menos, com o acidente da construção perto da estação, quando vigas de aço caíram de um guindaste e mataram uma mulher e feriram um estudante. A mulher morta não tinha documentos. O corpo tinha sido levado a um hospital da região e, segundo o relatório, havia uma inconsistência no registro de óbito que ninguém tinha conseguido esclarecer.
+Nenhum ataque novo com o mesmo padrão. Nenhum avistamento. Coincidia, mais ou menos, com o acidente da construção perto da estação, quando vigas de aço caíram de um guindaste sobre uma mulher e um estudante. A mulher foi declarada morta no hospital e não tinha documentos. O corpo tinha sido levado a um hospital da região e, segundo o relatório, havia uma inconsistência no registro de óbito que ninguém tinha conseguido esclarecer.
 
 **Amon:**
 
@@ -214836,7 +214848,7 @@ Amon sabia pouco da vida dele fora da sala. Sabia, pelos corredores, que a mulhe
 
 **Mado:**
 
-— Ainda estão no distrito. Ghouls não têm família, Amon. Têm hábitos. E hábitos sempre levam de volta para o mesmo lugar.
+— Sumiram. Não sei onde estão nem como se chamam. Ghouls não têm família, Amon. Têm hábitos. E hábitos sempre levam de volta para o mesmo lugar. Um dia elas aparecem.
 
 Amon não respondeu. Pensou numa menina que ele nunca tinha visto, com medo, escondida em algum apartamento do distrito, e se perguntou por que aquela imagem não combinava com os alfinetes vermelhos no mapa.
 
@@ -214966,7 +214978,7 @@ Também sabia que era só uma parte. Ninguém compra cinquenta prédios para mor
 
 — Agora.
 
-Touka empurrou o pacote pelo balcão. Price pagou, guardou o recibo dobrado no bolso do casaco e, na porta, virou meio corpo.
+Touka empurrou o pacote pelo balcão. Era a primeira segunda-feira do mês. Price pagou o mês seguinte adiantado, como sempre, guardou o recibo dobrado no bolso do casaco e, na porta, virou meio corpo.
 
 **Price:**
 
@@ -215426,7 +215438,7 @@ O Slayer estava na cabeceira, sem capacete. Quem estava na sala sabia que isso q
 
 **Ratchet:**
 
-— Três convidados, uma sala fechada, sem janela pra rua. Risco baixo.
+— Três convidados, uma sala fechada, persiana baixada para a rua. Risco baixo.
 
 **Kratos:**
 
@@ -215440,7 +215452,7 @@ Ele se levantou.
 
 **Slayer:**
 
-— Autorizado. Origem, tamanho por alto, intenção. Nada da nave, nada do complexo, nada de números. Price conduz, porque a rua é dele. Stark responde pelos prédios. Rogers e Thor vão junto, porque o gerente precisa ver que não é só uma equipe. Ghost, porque o rapaz conhece. Kratos, porque eles precisam ver um de nós que não nasceu humano. Ninguém armado.
+— Autorizado. Origem, tamanho por alto, intenção e o que a Baluarte é para quem é dela. Se perguntarem o que acontece se contarem, digam a verdade. Nada da nave, nada do complexo, nada de números. Price conduz, porque a rua é dele. Stark responde pelos prédios. Rogers e Thor vão junto, porque o gerente precisa ver que não é só uma equipe. Ghost, porque o rapaz conhece. Kratos, porque eles precisam ver um de nós que não nasceu humano. Ninguém armado.
 
 **Price:**
 
@@ -215448,11 +215460,11 @@ Ele se levantou.
 
 **Slayer:**
 
-— E Price. Se eles quiserem ir embora no meio, deixa ir.
+— E Price. Se eles quiserem ir embora no meio, deixa ir. Se a conversa terminar bem, convida o gerente para me conhecer. Onde e quando ele quiser.
 
 ### O bilhete
 
-O convite chegou numa segunda-feira de manhã, junto com o pagamento do café. Price buscou o quilo da semana, pagou, pediu o recibo como sempre e deixou, em cima do dinheiro, um envelope dobrado.
+O convite chegou numa segunda-feira de manhã, na hora de buscar o café. Price levou o quilo da semana, assinou a entrega no bloco de recibos, como sempre, e deixou no balcão, em cima do bloco, um envelope dobrado.
 
 Dentro, um cartão escrito à mão. Letra firme, um pouco inclinada.
 
@@ -215642,7 +215654,7 @@ Kaneki já tinha ouvido aquela voz no café, por trás da máscara de pano. Sem 
 
 ### O que não é humano
 
-Thor tocou a luva com o dedo de um jeito desajeitado, como quem nunca tinha se acostumado com ela, e a camisa de trabalho sumiu. No lugar, uma armadura escura de placas, uma capa vermelha presa nos ombros e, encostado na perna da cadeira, um machado de cabo curto que ninguém tinha visto ele trazer. O ar da sala ficou um pouco mais pesado, como antes de chuva.
+Thor tocou a luva com o dedo de um jeito desajeitado, como quem nunca tinha se acostumado com ela, e a camisa de trabalho sumiu. No lugar, uma armadura escura de placas e uma capa vermelha presa nos ombros. A mão direita se fechou no vazio, como quem sente falta de um cabo. O ar da sala ficou um pouco mais pesado, como antes de chuva.
 
 **Thor:**
 
@@ -215654,7 +215666,7 @@ Thor tocou a luva com o dedo de um jeito desajeitado, como quem nunca tinha se a
 
 **Thor:**
 
-— Duas de cada vez. Para constar.
+— Duas de cada vez. Para constar. O meu machado ficou lá embaixo. Ordem do comandante.
 
 Depois foi a vez do careca. Kratos puxou a manga do casaco, tocou a luva que usava sem nenhuma vontade e mudou por último.
 
@@ -216120,7 +216132,7 @@ O comandante pôs a xícara no balcão. Olhou para o salão vazio, para as mesas
 
 O comandante tocou a luva da mão esquerda. Houve o mesmo chiado de estática que Kaneki, no alto da escada, tinha ouvido no escritório do sebo.
 
-O sobretudo verde desapareceu. No lugar dele havia uma armadura, verde-escura e gasta, feita de placas sobrepostas que pareciam ter sido amassadas e consertadas muitas vezes. Arranhões fundos, marcas de queimadura, um rasgo no ombro esquerdo remendado com metal de cor diferente. O rosto não mudou. O capacete, de visor escuro, estava preso ao cinto, e ele não fez menção de colocá-lo. Só o rosto de um homem que parecia ter quarenta anos e tinha nos olhos alguma coisa de muito, muito mais velho.
+O sobretudo verde desapareceu. No lugar dele havia a armadura Praetor, verde-oliva e gasta, de placas sobrepostas, com marcas de garras e de queimaduras que nenhuma oficina tinha tentado esconder. O capacete, de visor escuro, estava preso ao cinto, e ele não fez menção de colocá-lo. O rosto também mudou: a projeção tinha deixado só uma cicatriz fina na têmpora, e o rosto de verdade tinha muitas. Os olhos eram de um azul frio e cansado, de um homem que parecia ter quarenta anos e tinha neles alguma coisa de muito, muito mais velho.
 
 No alto da escada, Kaneki prendeu a respiração.
 
@@ -216344,11 +216356,11 @@ Na tela, apareceram três colunas de texto simples, sem gráfico nenhum. Kaneki 
 
 **Shockwave:**
 
-— Primeiro: o que sabemos sem contato direto. Os dados vêm de relatórios e laudos internos da própria CCG, que obtivemos sem que ela saiba. Não examinei nenhum de vocês. Segundo esses laudos, organismos da sua espécie apresentam uma estrutura celular que não aparece nos humanos comuns desta cidade, ou aparece em quantidade muito baixa. A CCG chama essas estruturas de células Rc. O nome serve.
+— Primeiro: o que sabemos sem contato direto. Os dados vêm de relatórios e laudos internos da própria CCG, que obtivemos sem que ela saiba. Não examinei nenhum de vocês. Segundo esses laudos, todo organismo desta cidade, humano ou não, tem um tipo de célula que a CCG chama de Rc. O nome serve.
 
 **Shockwave:**
 
-— Segundo: essas células se concentram em grande quantidade em vocês e permitem as capacidades que vocês têm. Força, regeneração, o órgão que produz as armas biológicas.
+— Segundo: nos humanos comuns, a quantidade é baixa. Em vocês, é muito alta, e é essa concentração que permite as capacidades que vocês têm. Força, regeneração, o órgão que produz as armas biológicas.
 
 **Kaneki:**
 
@@ -216360,7 +216372,7 @@ Na tela, apareceram três colunas de texto simples, sem gráfico nenhum. Kaneki 
 
 **Shockwave:**
 
-— Terceiro, e mais importante. A mesma estrutura, em quantidade mínima, existe em humanos comuns. Os humanos desta cidade e vocês compartilham quase todo o resto. Esqueleto, sangue, órgãos, a maior parte do código que os constrói. A diferença é grande no efeito e pequena na origem.
+— Terceiro, e mais importante. Fora essa concentração, os humanos desta cidade e vocês compartilham quase todo o resto. Esqueleto, sangue, órgãos, a maior parte do código que os constrói. A diferença é grande no efeito e pequena na origem.
 
 Fez uma pausa.
 
@@ -216444,7 +216456,7 @@ Ele contou nos dedos.
 
 **Shockwave:**
 
-— Estas produzem voluntários que voltam. Em dois anos, a amostra é maior. A conta favorece as suas condições. Aceito.
+— Estas produzem voluntários que voltam. A longo prazo, a amostra é maior. A conta favorece as suas condições. Aceito.
 
 Price olhou para o lado e escondeu alguma coisa que parecia um sorriso.
 
