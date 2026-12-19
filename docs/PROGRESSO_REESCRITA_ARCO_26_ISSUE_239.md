@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 20/30 (31–60).
-- Acumulado de 50/60 capítulos reescritos e conferidos.
+- Fase 2: 22/30 (31–60).
+- Acumulado de 52/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -68,6 +68,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 48 — Os jovens demônios | 3359 | 3179 | Reescrito e conferido | `85d5fa9` |
 | Capítulo 49 — A festa | 3521 | 3265 | Reescrito e conferido | `e847251` |
 | Capítulo 50 — Balance Breaker | 3267 | 3159 | Reescrito e conferido | `e847251` |
+| Capítulo 51 — Zeus e Kratos | 3628 | 3343 | Reescrito e conferido | `ddda761` |
+| Capítulo 52 — A Baluarte se enturma | 3461 | 3356 | Reescrito e conferido | `ddda761` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -169,6 +171,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **49** — Preservados os trajes, as apresentações no hotel, o rádio de Sona, o diálogo com Sairaorg, a dança de Price, a vigilância e a chegada de Kuroka e Bikou. Unificadas as duas versões da saída de Issei e Rias atrás de Koneko.
 - **50** — Mantidos o relato de Kuroka, a escolha de Koneko diante do ki, o despertar do Balance Breaker, o aceno de Slayer, o recuo, a volta, a apresentação ao conselho e o aviso sobre Odin e Zeus. A confirmação de que a ameaça acabou vem após a retirada e o atendimento de Asia. Price distingue a ausência de intervenção na luta do socorro posterior.
 
+## Comparação editorial dos capítulos 51–52
+
+- **51** — Mantidos o desembarque, as posições da Baluarte, os convidados, a tensão entre Kratos e Zeus, a intervenção de Slayer, Loki, o chapéu de Millicas, a conversa com Ddraig e a maçã. Ajustadas a posição das lâminas, que não chegaram a sair das costas, e a volta de Slayer à escada.
+- **52** — Preservados os trinta ensaios, o café, a decisão de Issei, as interações das equipes com cada família, o truco, Odin e Rossweisse, a provocação de Loki e o chá. O baralho fica com o nobre, e a conferência distingue a lista do palácio das mensagens de retorno.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -176,7 +183,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 51–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 53–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -185,4 +192,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar pelo capítulo 51, Zeus e Kratos. A festa grande tem cinco noites. Conferir até a passagem ao 61.
+Continuar no capítulo 53, na manhã do terceiro dia. Conferir até o início do 61.

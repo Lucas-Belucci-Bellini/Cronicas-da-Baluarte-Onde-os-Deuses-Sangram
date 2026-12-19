@@ -181347,7 +181347,7 @@ Lá dentro, de pé diante da janela grande, alguém olhava de volta.
 
 ### Antes da descida
 
-O Sirzechs pediu que a Baluarte chegasse antes da abertura do salão. O Price reuniu as equipes no hangar para explicar o que sabia: a festa duraria cinco noites, os deuses ficariam na área elevada e as famílias do Submundo esperavam uma conversa sobre paz.
+A pedido de Sirzechs, a Baluarte desceria antes que abrissem o salão. No hangar, Price passou às equipes o pouco que sabia. Tinham cinco noites pela frente. Os deuses ocupariam a galeria, e as famílias do Submundo esperavam sair dali com alguma perspectiva de paz.
 
 **Price:**
 
@@ -181365,7 +181365,7 @@ O Sirzechs pediu que a Baluarte chegasse antes da abertura do salão. O Price re
 
 — Então somos inimigos.
 
-O Slayer verificou a lista de quem desceria. O Optimus e o BT ficariam na praça, fora do salão. A equipe de segurança manteria os canais abertos e não pisaria no palácio sem ser chamada.
+Slayer correu os olhos pela lista de desembarque. Optimus e BT ficariam na praça. A segurança, com os canais abertos, só entraria no palácio a chamado.
 
 **Slayer:**
 
@@ -181387,7 +181387,7 @@ O Slayer verificou a lista de quem desceria. O Optimus e o BT ficariam na praça
 
 — Principalmente se for formal.
 
-Kratos estava perto da rampa, com as Lâminas do Caos presas nas costas. O Price foi até ele uma última vez.
+Junto à rampa, Kratos esperava com as Lâminas do Caos às costas. Price resolveu tentar uma última vez.
 
 **Price:**
 
@@ -181405,7 +181405,7 @@ Kratos estava perto da rampa, com as Lâminas do Caos presas nas costas. O Price
 
 — Vou.
 
-O Price olhou para o Slayer. O Slayer não pediu que Kratos as entregasse. Só foi até ele.
+Price procurou o olhar de Slayer. Ele se aproximou de Kratos sem estender a mão para receber as lâminas.
 
 **Slayer:**
 
@@ -181427,7 +181427,7 @@ O Price olhou para o Slayer. O Slayer não pediu que Kratos as entregasse. Só f
 
 — Eu sei. Estou pedindo para você avisar.
 
-Kratos sustentou o olhar do capacete, depois assentiu. O Price não tentou outra vez. A regra não era fazer Kratos parecer desarmado; era garantir que ninguém confundisse a arma com uma ameaça.
+Kratos encarou o visor por um longo instante e assentiu. Price deu o assunto por encerrado. Desde que as mãos de Kratos ficassem à vista, era pouco provável que alguém se sentisse ameaçado.
 
 **Rias:**
 
@@ -181445,85 +181445,79 @@ Kratos sustentou o olhar do capacete, depois assentiu. O Price não tentou outra
 
 — É a resposta que tenho.
 
-Ela percebeu que ele não estava tentando assustá-la nem tranquilizá-la. Estava dizendo a verdade. O Price chamou a equipe para a rampa, e a Baluarte desceu em grupos pequenos, sem marcha nem formação fechada.
+Rias teria preferido ouvir que ele ia ficar por perto. Ao menos podia contar com a sinceridade da resposta. Ao chamado de Price, a Baluarte começou a descer em pequenos grupos, sem o passo marcado das formações.
 
 ### O palácio
 
-A festa grande das famílias foi no palácio de Lúcifer, na capital, e durava cinco noites.
+Desde antes de Sirzechs nascer, o palácio de Lúcifer, na capital, abria as portas durante cinco noites para a grande festa das famílias.
 
-Era assim desde antes de o Sirzechs nascer. Cinco noites de salão aberto, de música, de comida, de conversa de gente velha em varandas, de gente jovem dançando no meio. Naquele ano, tinha sido adiada um mês por causa de uma coisa no céu. E, naquele ano, pela primeira vez em muitos séculos, tinha convidados de fora.
+Os mais velhos punham a conversa em dia nas varandas. Os jovens tomavam a pista de dança. Havia música e comida enquanto houvesse gente de pé. Naquele ano, depois de um mês de adiamento por causa do que pairava no céu, as famílias iam receber, pela primeira vez em séculos, convidados de fora.
 
 Os deuses.
 
-O convite tinha sido do Sirzechs, para falar de paz entre as facções. Mas todo mundo no Submundo sabia por que eles tinham aceitado tão rápido. Não era pela paz. Era pela nave.
+Sirzechs os convidara para discutir a paz entre as facções. No Submundo, porém, até quem acreditava na boa vontade dos deuses atribuía a rapidez da resposta à nave.
 
-A Infinity tinha saído do vale Gremory naquela manhã e atravessado o céu roxo devagar, durante seis horas, até parar em cima da capital. Ficou ali, parada, a vinte e seis quilômetros de casco, fazendo sombra sobre o palácio, sobre as praças, sobre os telhados. As pessoas da capital passaram o dia inteiro na rua, olhando para cima.
+Naquela manhã, a Infinity deixara o vale Gremory. Levara seis horas para atravessar o céu roxo e estacionar sobre a capital. A sombra dos vinte e seis quilômetros de casco passara pelos telhados, pelas praças, até cobrir o palácio. Os moradores passaram o dia na rua, de pescoço esticado.
 
-Às oito da noite, as portas do salão grande abriram.
+Às oito da noite, abriram-se as portas do salão principal.
 
-Era o maior salão que a Rias já tinha visto. Maior que o do hotel da festa dos jovens. Maior que o do castelo do pai dela. Um salão de pedra preta e ouro, com um teto tão alto que os lustres pareciam estrelas, e colunas em fileira dos dois lados, e uma escadaria no fundo que subia para uma área elevada, separada do resto por uma balaustrada de mármore.
+Rias tentou imaginar ali dentro o salão do hotel onde tinha sido a festa dos jovens. Cabia com folga. Até o do castelo de seu pai pareceria pequeno entre aquelas duas fileiras de colunas de pedra preta e ouro. No alto, os lustres tinham o tamanho de estrelas. Ao fundo, uma escadaria levava à galeria reservada aos deuses.
 
-A área dos deuses.
-
-Era lá que eles ficavam. Lá em cima. Olhando o salão de baixo.
+Da balaustrada de mármore, eles podiam ver a festa inteira a seus pés.
 
 ### Os convidados de cima
 
-A Rias contou quando eles chegaram. Não conseguiu evitar. Era o mesmo jeito dela de contar sessenta e oito pessoas saindo de uma casa pequena.
+Rias se pegou contando os recém-chegados. Fizera a mesma coisa ao ver sessenta e oito pessoas saírem de uma casa pequena.
 
-O primeiro foi um velho. De barba branca, comprida. De chapéu largo. De tapa-olho. Com uma lança na mão, que ele usava como bengala, e uma moça de cabelo prateado, de armadura leve, andando atrás dele com cara de quem já tinha pedido para ele andar mais rápido umas cem vezes.
+Primeiro, um velho de barba branca e comprida, tapa-olho e chapéu de abas largas. A cada passo, firmava a ponta da lança no chão como quem se apoia numa bengala. Atrás dele vinha uma moça de cabelos prateados e armadura leve, com cara de quem já lhe pedira umas cem vezes que apertasse o passo.
 
 **Azazel (baixinho, do lado da Rias):**
 
 — Odin. O pai de todos dos nórdicos. A moça é a guarda-costas dele. Uma valquíria.
 
-Depois vieram outros. Deuses que a Rias conhecia de nome e de livro, e que nunca tinha visto. Uma mulher alta, de pele escura e olhos dourados, que ninguém conseguia olhar por muito tempo. Dois irmãos, um de cabeça de chacal, outro de cabeça de falcão. Uma velha de cabelo branco, quieta, que sentou num canto da área de cima e não falou com ninguém.
+Dos que vieram em seguida, Rias só conhecia os nomes que lera nos livros. Uma mulher alta, de pele escura, cujo olhar dourado ninguém sustentava por muito tempo. Dois irmãos, um com cabeça de chacal, outro com cabeça de falcão. Uma velha de cabelos brancos que se acomodou num canto da galeria e não dirigiu a palavra a ninguém.
 
-E, por último, o maior.
+Para contar o último, o maior de todos, Rias teve de se virar.
 
-Ele entrou pela porta principal, não pela dos deuses. Fez questão. Um homem enorme, mais alto que qualquer um no salão, de barba branca e cheia, de cabelo branco e comprido, de peito largo, com uma túnica branca e dourada e um cinto de ouro. Ele andava rindo. Rindo alto, de alguma coisa que só ele sabia. E, quando ele passava, o ar estalava. Pequenos estalos, como quando a gente tira um suéter no escuro. Faíscas.
+Uma gargalhada vinha da entrada principal. Um homem de barba farta e cabelos longos, tão brancos quanto a túnica de bordas douradas, atravessava o salão rindo sozinho. O peito largo, cingido abaixo por um cinturão de ouro, ficava à altura dos olhos dos convidados mais altos. Por onde ele passava o ar estalava, feito lã de suéter tirado no escuro. Rias chegou a ver as faíscas.
 
 **Azazel:**
 
 — Zeus. Do Olimpo. Ele sempre entra pela porta da frente. Ele gosta de ser visto.
 
-O Zeus subiu a escadaria do fundo em quatro passos e foi para a área dos deuses. Pegou uma taça. Virou para o salão. E olhou para baixo, rindo.
-
-Até ver.
+Em quatro passadas, Zeus venceu a escadaria. Pegou uma taça e se debruçou sobre o mármore, ainda às gargalhadas.
 
 ### O olhar
 
-A Baluarte tinha entrado meia hora antes.
+Meia hora antes, a Baluarte já tinha ocupado uma parte do salão.
 
-Cada equipe com a própria roupa de serviço, sem terno nem farda de gala. A 141 inteira. A ALFA inteira. O Arthur e a TANGO. As outras equipes, as que cabiam. O Dante com seu casaco vermelho de sempre. A Rory de roupa preta, com a alabarda apoiada no ombro, de novo. O Optimus não cabia no salão e tinha ficado na praça, do lado de fora, com o Bumblebee, olhando pelas janelas altas, com metade da capital em volta dele tirando foto.
+A 141 e a ALFA vieram completas, junto com Arthur e a TANGO e quantas equipes mais couberam ali. Todos em roupa de serviço. Dante, de casaco vermelho como sempre. Rory, toda de preto, outra vez com a alabarda no ombro. Grande demais para entrar, Optimus espiava pelas janelas altas ao lado de Bumblebee, enquanto metade da capital se acotovelava na praça para tirar uma foto com ele.
 
-E o Slayer.
+Slayer cumprira a promessa de descer.
 
-O Slayer tinha descido. Como tinha prometido.
+Entrara por último, sozinho. A cada passo, aquele som grave de metal contra metal. Como no hangar, abriram caminho sem que ninguém precisasse pedir. Ele passou direto pela mesa da Baluarte e se encostou à parede junto aos primeiros degraus da escada, perto dos deuses. Dali via tudo.
 
-Ele entrou por último. Sozinho. Andando devagar, com aquele barulho fundo de metal em metal, pelo meio do salão, que abriu caminho sem ninguém mandar, como o hangar tinha aberto. Não foi para a mesa da Baluarte. Foi para o pé da escadaria do fundo. E parou ali, de costas para a parede, do lado da balaustrada de mármore. Perto da área dos deuses. Onde dava para ver tudo.
+Rias reconheceu a postura de quando ele ficava à porta do refeitório.
 
-Do mesmo jeito que tinha ficado na porta do refeitório.
+Do lado oposto, junto à mesa de comida, Kratos estava sozinho, de braços cruzados. As correntes mantinham as Lâminas do Caos bem presas às costas, como Price e Slayer as tinham visto na rampa.
 
-O Kratos estava do outro lado do salão, perto da mesa da comida, sozinho, de braços cruzados, com as Lâminas do Caos presas nas costas pelas correntes. Ninguém tinha conseguido fazer ele deixar as lâminas na nave. O Price tinha tentado. O Kratos tinha olhado para o Price. O Price tinha desistido.
+Foi ali que o olhar de Zeus pousou.
 
-O Zeus olhou para baixo. Para o salão. Para a mesa da comida.
+A gargalhada morreu.
 
-E parou de rir.
+Kratos ergueu a cabeça.
 
-O Kratos levantou a cabeça.
+Por cima de quinhentas pessoas, os dois se encararam.
 
-Os dois se olharam.
+Ninguém soube explicar depois como o salão inteiro sentiu aquilo. As cordas desafinaram. Uma taça rachou entre os dedos de um nobre. As faíscas na barba de Zeus subiram até as faces, cada vez mais brancas. Do outro lado do salão, o vermelho da tatuagem de Kratos parecia mais vivo.
 
-Não foi rápido. Não foi um segundo. Foi um olhar comprido, parado, de um lado do salão para o outro, por cima da cabeça de quinhentas pessoas. E o salão inteiro sentiu. Ninguém soube explicar depois como. A música de cordas desafinou sozinha. Uma taça rachou na mão de um nobre. As faíscas em volta do Zeus ficaram mais fortes, mais brancas, e subiram pela barba dele. A tatuagem vermelha no rosto do Kratos parecia mais vermelha.
+Kratos descruzou os braços.
 
-O Kratos descruzou os braços.
+A mão direita foi subindo por trás do ombro, em direção ao cabo de uma das lâminas.
 
-A mão direita subiu, devagar, para trás do ombro. Para o cabo de uma das lâminas.
+Zeus pousou a taça na balaustrada.
 
-O Zeus pôs a taça na balaustrada.
-
-O Issei, perto da Rias, sentiu o Ddraig se encolher tanto dentro do braço que doeu.
+Ao lado de Rias, Issei sentiu Ddraig se encolher dentro de seu braço. Doeu.
 
 **Ddraig (só para ele):**
 
@@ -181537,35 +181531,35 @@ O Issei, perto da Rias, sentiu o Ddraig se encolher tanto dentro do braço que d
 
 *Ele conhece um Zeus. Não esse. Mas para ele não faz diferença.*
 
-A mão do Kratos fechou no cabo. A corrente fez um barulho pequeno, de elo raspando em elo.
+Os dedos de Kratos se fecharam. No silêncio, ouviu-se um elo da corrente roçar no outro.
 
-E uma voz funda, seca, que vinha do pé da escadaria, encheu o salão inteiro.
+Do pé da escada, uma voz grave atravessou o salão.
 
 **Slayer:**
 
 — Kratos.
 
-O Kratos não virou. Mas parou.
+Kratos estacou sem se virar.
 
 **Slayer:**
 
 — Esse não é o mesmo Olimpo.
 
-Silêncio.
+A corrente já não fazia ruído.
 
 **Slayer:**
 
 — Não precisa matar todos os deuses, que nem você fez no seu mundo.
 
-O salão inteiro ouviu. Os nobres ouviram. Os jovens demônios ouviram. Os deuses na área de cima ouviram. A mulher de olhos dourados virou a cabeça devagar para a mesa da comida. O Odin, de chapéu largo, tirou a mão da lança. A valquíria de cabelo prateado ficou branca.
+Dos jovens demônios aos nobres nas varandas, todos ouviram. Na galeria, a mulher de olhos dourados virou devagar o rosto para a mesa de comida. Odin tirou a mão da lança. A valquíria empalideceu.
 
 *Todos os deuses.*
 
-O Kratos ficou parado. A mão no cabo. Os olhos no Zeus. Um tempo comprido. Comprido demais.
+Rias esperou que Kratos soltasse o cabo. Os segundos passavam e ele continuava com os olhos em Zeus, a mão atrás do ombro.
 
-Depois, muito devagar, a mão soltou o cabo. Desceu. Voltou para o lado do corpo.
+Por fim, um a um, os dedos se abriram. O braço desceu junto ao corpo.
 
-O Kratos não tirou os olhos do Zeus. Mas guardou as lâminas.
+As lâminas permaneceram onde estavam.
 
 **Kratos:**
 
@@ -181583,11 +181577,11 @@ O Kratos não tirou os olhos do Zeus. Mas guardou as lâminas.
 
 — Eu sei.
 
-O Kratos virou as costas para a escadaria. Pegou um prato da mesa da comida. E começou a comer, como se nada tivesse acontecido.
+Kratos deu as costas à escadaria, serviu-se de um prato e começou a comer.
 
-Lá em cima, o Zeus continuou olhando para ele mais um tempo. Depois pegou a taça de volta. A mão dele tremia. Um pouco. Quase nada. Mas a Rias, que contava tudo, viu.
+Zeus ainda o observou por algum tempo antes de recolher a taça. A mão tremeu. Coisa mínima, que Rias, com sua mania de contar tudo, percebeu.
 
-E, num canto da área dos deuses, encostado numa coluna, um homem de cabelo comprido, de roupa escura e elegante, com um sorriso fino no rosto, tinha visto tudo também. Ele não estava com medo. Estava interessado.
+Mais alguém tinha acompanhado a cena até o fim. Num canto da galeria, um homem de cabelos compridos e roupas escuras de corte elegante sorria, encostado a uma coluna. Só havia curiosidade naquele sorriso fino.
 
 **Azazel (bem baixinho):**
 
@@ -181601,13 +181595,13 @@ E, num canto da área dos deuses, encostado numa coluna, um homem de cabelo comp
 
 — Um deus nórdico. Da mesma casa do Odin. O que sorri quando os outros ficam quietos.
 
-A Rias olhou para o homem do sorriso fino. O homem do sorriso fino olhou para o pé da escadaria. Para a armadura verde-escura, encostada na parede. E sorriu mais.
+Rias acompanhou a direção do olhar de Loki até a armadura verde-escura junto à parede. O sorriso dele se alargou.
 
 ### Depois do olhar
 
-A música voltou devagar. As conversas voltaram devagar. O salão foi esquecendo, do jeito que salões esquecem, de pouquinho em pouquinho.
+As cordas recuperaram a afinação. Aos poucos, as vozes voltaram a encobrir a música.
 
-O Sirzechs atravessou o salão até o pé da escadaria. Parou do lado do Slayer.
+Sirzechs cruzou o salão e se pôs ao lado de Slayer.
 
 **Sirzechs:**
 
@@ -181619,19 +181613,19 @@ O Sirzechs atravessou o salão até o pé da escadaria. Parou do lado do Slayer.
 
 **Sirzechs:**
 
-— Ele estava com a mão na espada.
+— Ele estava com a mão na lâmina.
 
 **Slayer:**
 
-— Ele sempre está com a mão na espada. Ele não ia. Mas o outro não sabia. Alguém tinha que dizer em voz alta, para o outro ouvir.
+— Ele vive com a mão na lâmina. Eu sabia que ele não ia fazer nada. O outro, lá em cima, não sabia. Precisava ouvir alguém dizer aquilo em voz alta.
 
-O Sirzechs olhou para cima. Para o Zeus, que agora ria de novo, mais alto que antes, alto demais.
+Lá em cima, Zeus voltara a rir. Até mais alto que antes, pensou Sirzechs. Alto demais.
 
 **Sirzechs:**
 
 — "Todos os deuses." É verdade?
 
-O Slayer não respondeu.
+A pergunta ficou sem resposta.
 
 **Sirzechs:**
 
@@ -181653,13 +181647,13 @@ O Slayer não respondeu.
 
 — Por causa do Kratos?
 
-O capacete virou um pouco. Não para o Kratos. Para a coluna do canto da área dos deuses. Para o homem do sorriso fino.
+O visor se inclinou na direção da coluna onde o homem do sorriso fino continuava à espreita.
 
 **Slayer:**
 
 — Não.
 
-O Sirzechs seguiu o olhar. Viu o Loki. Ficou quieto.
+Sirzechs localizou Loki e levou um instante para responder.
 
 **Sirzechs:**
 
@@ -181669,7 +181663,7 @@ O Sirzechs seguiu o olhar. Viu o Loki. Ficou quieto.
 
 — Vai dançar com a sua mulher. Ela está esperando faz dez minutos.
 
-O Sirzechs olhou para trás. A esposa dele estava perto de uma coluna, com o Millicas pela mão, olhando para ele com uma cara que ele conhecia muito bem.
+Junto a outra coluna, a esposa de Sirzechs segurava Millicas pela mão. Sirzechs conhecia bem a expressão com que ela o esperava.
 
 **Sirzechs:**
 
@@ -181681,9 +181675,9 @@ O Sirzechs olhou para trás. A esposa dele estava perto de uma coluna, com o Mil
 
 ### A mesa da Baluarte
 
-O Slayer continuou no pé da escadaria. Não impediu que os outros se afastassem para conversar. A Xenovia e a Saber já discutiam espadas com as mãos; a Tessia ria com a Serafall; o Dante tinha encontrado o buffet e estava sendo vigiado pelo Price a uma distância calculada.
+Do pé da escada, Slayer via os seus se misturarem aos convidados. Xenovia e Saber desenhavam no ar, com as mãos, as espadas que discutiam. Tessia ria com Serafall. Dante descobrira o bufê e Price descobrira a distância exata de onde podia vigiar o prato dele.
 
-O Issei foi até o Price com dois pratos.
+Issei chegou com um prato em cada mão.
 
 **Issei:**
 
@@ -181701,7 +181695,7 @@ O Issei foi até o Price com dois pratos.
 
 — Era para ouvir.
 
-O Issei entregou um dos pratos ao Price. A Rias, que chegava com o Millicas e a esposa do Sirzechs, pegou o outro.
+Price recebeu um dos pratos. O outro ficou com Rias, que acabava de chegar com a cunhada e Millicas.
 
 **Rias:**
 
@@ -181719,7 +181713,7 @@ O Issei entregou um dos pratos ao Price. A Rias, que chegava com o Millicas e a 
 
 — Estou aprendendo que vocês esquecem de comer quando tem muita coisa acontecendo.
 
-O Millicas esticou a mão para o prato. A mãe dele o ergueu para que pudesse escolher um doce. A Rias perguntou se ele queria voltar ao castelo, mas o menino apontou para o uniforme do Price e disse que queria ver o chapéu.
+Millicas já se esticava para alcançar o prato quando a mãe o ergueu no colo para escolher um doce. Rias quis saber se ele estava pronto para voltar ao castelo. O menino apontou para o uniforme de Price. Queria ver o chapéu.
 
 **Price:**
 
@@ -181733,9 +181727,9 @@ O Millicas esticou a mão para o prato. A mãe dele o ergueu para que pudesse es
 
 — Às vezes.
 
-Ele tirou o chapéu e deixou o menino segurá-lo por alguns segundos. Millicas colocou-o torto na própria cabeça e saiu rindo, com a mãe atrás dele.
+Price tirou o chapéu e o emprestou por uns segundos. Tempo suficiente para Millicas enfiá-lo torto na cabeça e sair rindo, com a mãe atrás.
 
-O Kratos continuava na mesa da comida, sozinho. O Slayer desceu dois degraus e parou a uma distância respeitosa.
+Da escada, Slayer desceu os dois últimos degraus e se aproximou da mesa de comida. Deixou algum espaço entre ele e Kratos, que ainda comia sozinho.
 
 **Slayer:**
 
@@ -181749,7 +181743,7 @@ O Kratos continuava na mesa da comida, sozinho. O Slayer desceu dois degraus e p
 
 — Eu vi.
 
-O Kratos mastigou. Não pediu que ele fosse embora. O Slayer ficou no degrau, olhando para o salão, sem usar o silêncio para forçar uma conversa.
+Kratos continuou mastigando. Como ele não pediu que fosse embora, Slayer fez companhia a ele, de frente para o salão. Esperou que o próprio Kratos puxasse conversa.
 
 **Kratos:**
 
@@ -181767,9 +181761,9 @@ O Kratos mastigou. Não pediu que ele fosse embora. O Slayer ficou no degrau, ol
 
 — Não precisam entender tudo para dividir uma mesa.
 
-O Kratos olhou para ele. Depois empurrou o prato vazio de lado e pegou uma fruta.
+Kratos o mediu com os olhos, afastou o prato vazio e escolheu uma fruta.
 
-Deadpool apareceu com dois copos de água. Viu que Kratos ainda olhava de vez em quando para a área dos deuses e dispensou a piada que já tinha pronta.
+Deadpool chegou com dois copos de água e uma piada na ponta da língua. Quando viu os olhares que Kratos ainda lançava à galeria, resolveu guardar a piada.
 
 **Deadpool:**
 
@@ -181779,7 +181773,7 @@ Deadpool apareceu com dois copos de água. Viu que Kratos ainda olhava de vez em
 
 — Deixe.
 
-Deadpool pôs um copo ao alcance dele e ofereceu o outro ao Slayer.
+Pôs um copo ao alcance de Kratos e estendeu o outro a Slayer.
 
 **Slayer:**
 
@@ -181805,7 +181799,7 @@ Deadpool pôs um copo ao alcance dele e ofereceu o outro ao Slayer.
 
 — Só de fora.
 
-O Kratos não respondeu. A Rias, ao longe, chamou o Slayer para conhecer a esposa do Sirzechs. Ele olhou para o salão, conferiu que o Price ainda estava no posto do buffet e fez um gesto para que a Rias esperasse um instante.
+De longe, Rias chamou Slayer para apresentar a cunhada. Price seguia de olho no bufê. Slayer pediu a Rias com um gesto que esperasse um instante.
 
 **Slayer:**
 
@@ -181819,11 +181813,11 @@ O Kratos não respondeu. A Rias, ao longe, chamou o Slayer para conhecer a espos
 
 — Certo.
 
-O Slayer subiu de volta ao pé da escadaria. Kratos ficou com a fruta e com a mesa, sem que ninguém tentasse transformar aquilo numa reconciliação.
+Slayer voltou ao posto na escada. Deixou Kratos em paz com a fruta, dono da mesa inteira.
 
 ### O que o Ddraig disse
 
-Mais tarde, num canto do salão, longe da música, o Issei sentou numa cadeira com um prato de comida no colo que ele não estava comendo.
+Mais tarde, Issei arranjou uma cadeira num canto onde mal se ouvia a música. Esquecido no colo, o prato dele continuava cheio.
 
 **Ddraig:**
 
@@ -181837,7 +181831,7 @@ Mais tarde, num canto do salão, longe da música, o Issei sentou numa cadeira c
 
 *Você viu aquilo. O careca. O velho dos raios. Se aqueles dois brigassem, você ia fazer o quê?*
 
-O Issei pensou.
+Issei tentou refazer a cena desde o instante em que as cordas tinham desafinado.
 
 **Issei:**
 
@@ -181855,7 +181849,7 @@ O Issei pensou.
 
 *Em dez segundos, aquele careca corta um palácio no meio. O velho dos raios queima uma cidade. Dez segundos é muito, parceiro.*
 
-O Issei olhou para a mão esquerda. Para a joia verde.
+A joia verde na mão esquerda atraiu o olhar de Issei.
 
 **Issei:**
 
@@ -181873,7 +181867,7 @@ O Issei olhou para a mão esquerda. Para a joia verde.
 
 *Treino. Talento. E ele não tem medo da armadura. Você tem.*
 
-O Issei ficou quieto.
+Issei demorou a contestar.
 
 **Issei:**
 
@@ -181883,7 +181877,7 @@ O Issei ficou quieto.
 
 *Tem. Na floresta, você teve. Você ganhou a armadura porque quis proteger a gatinha. Foi bonito. Mas, quando ela veio, você ficou com medo dela. Do tamanho dela. Do que ela pedia. Eu senti.*
 
-O Issei não respondeu.
+Dessa vez, faltou resposta.
 
 **Ddraig:**
 
@@ -181897,7 +181891,7 @@ O Issei não respondeu.
 
 *Você aprendeu a ficar em pé na frente de um Lorde Fênix em dez. Cinco é mais do que o suficiente.*
 
-O Issei olhou para o salão. Para a Rias, dançando com o Kiba, porque o Kiba tinha pedido. Para a Koneko, comendo com a Shea. Para a armadura verde-escura no pé da escadaria, encostada na parede, olhando tudo.
+Kiba tinha convidado Rias para dançar. Issei os encontrou no meio da pista, viu Koneko comendo com Shea e, ao fundo, encostada à parede, a armadura verde-escura de onde Slayer vigiava todos eles.
 
 **Issei:**
 
@@ -181917,11 +181911,11 @@ O Issei olhou para o salão. Para a Rias, dançando com o Kiba, porque o Kiba ti
 
 ### O primeiro passo
 
-Price cobriu o pé da escadaria por alguns minutos. Slayer encontrou Rias perto da mesa dos jovens, já sem os olhares presos na área dos deuses.
+Quando Price assumiu a guarda por alguns minutos, Slayer foi encontrar Rias junto à mesa dos jovens. Àquela altura, quase ninguém mais olhava para a galeria.
 
 **Slayer:**
 
-— Desculpa pela cena com Kratos. Eu devia ter falado com ele mais perto. Você recebeu os convidados; não era justo deixar o salão inteiro descobrir uma guerra antiga daquele jeito.
+— Desculpa pela cena com Kratos. Eu podia ter chegado mais perto dele. Você teve o trabalho de receber essa gente toda e eu anunciei uma guerra antiga no meio do seu salão.
 
 **Rias:**
 
@@ -181935,9 +181929,9 @@ Price cobriu o pé da escadaria por alguns minutos. Slayer encontrou Rias perto 
 
 — Obrigada por me avisar antes de decidir os lugares.
 
-O Issei levantou da cadeira e levou o prato até a mesa. A conversa com o Ddraig não tinha acabado, mas ele precisava dizer aquilo a alguém que não estivesse dentro do braço.
+Issei se levantou e devolveu o prato à mesa. Ainda tinha muito a conversar com Ddraig, mas precisava contar aquilo a alguém que vivesse fora de seu braço.
 
-O Slayer continuava no pé da escadaria. O Issei parou perto dele, sem saber se devia interromper. O Slayer virou o capacete.
+A essa altura Slayer já reassumira o posto. Issei hesitou ao pé da escada até o capacete se voltar para ele.
 
 **Slayer:**
 
@@ -181963,7 +181957,7 @@ O Slayer continuava no pé da escadaria. O Issei parou perto dele, sem saber se 
 
 — Posso perder o controle.
 
-O Issei olhou para o salão. A Rias ainda dançava. A Koneko ria de alguma coisa que a Shea tinha dito. Por cima deles, os deuses conversavam na área elevada.
+Rias já estava de volta à pista. Koneko ria de alguma coisa que Shea acabara de dizer. Na galeria acima delas, os deuses conversavam.
 
 **Issei:**
 
@@ -181979,7 +181973,7 @@ O Issei olhou para o salão. A Rias ainda dançava. A Koneko ria de alguma coisa
 
 **Slayer:**
 
-— Você para, entende o que aconteceu e tenta outra vez quando estiver pronto. O objetivo é aprender. Não provar que consegue na primeira tentativa.
+— Você para. Descobre o que aconteceu e, quando estiver pronto, tenta de novo. É pra isso que a gente treina.
 
 **Issei:**
 
@@ -181989,7 +181983,7 @@ O Issei olhou para o salão. A Rias ainda dançava. A Koneko ria de alguma coisa
 
 — A gente confia em você para falar a verdade e pedir ajuda. Isso é suficiente para começar.
 
-O Price aproximou-se, com a última taça de suco na mão.
+Price veio se juntar a eles, a última taça de suco na mão.
 
 **Price:**
 
@@ -182009,17 +182003,15 @@ O Price aproximou-se, com a última taça de suco na mão.
 
 **Issei:**
 
-— Depois da festa?
+— E o café? Depois da festa?
 
 **Slayer:**
 
-— Antes de dormir.
+— Antes de dormir, se você demorar muito pra ir pra cama.
 
-O Issei riu. Era uma risada curta, mas o peito já não parecia tão apertado. Ele voltou para perto do grupo. Não tinha se transformado em Vali, nem conseguido chamar a armadura sem contar. Só tinha dito em voz alta o que queria tentar e o que o assustava.
+Issei soltou uma risada curta e sentiu o aperto no peito ceder. Voltou para junto do grupo ainda a dez segundos de distância do que Vali fazia num instante. Pelo menos conseguira dizer em voz alta o que queria tentar e de que tinha medo.
 
-Naquela noite, isso bastou para começar.
-
-Antes de sair do salão, o Issei passou pela mesa da comida. O Kratos ainda estava ali. Tinha trocado o prato por uma maçã e a segurava sem comer.
+Antes de ir embora, passou pela mesa de comida. Kratos ainda segurava a fruta que escolhera, uma maçã intacta.
 
 **Issei:**
 
@@ -182037,7 +182029,7 @@ Antes de sair do salão, o Issei passou pela mesa da comida. O Kratos ainda esta
 
 — Fiquei.
 
-O Issei esperou. Kratos olhou para a escadaria, onde o Slayer permanecia de guarda.
+Issei esperou. Os olhos de Kratos buscaram Slayer na escadaria.
 
 **Kratos:**
 
@@ -182051,11 +182043,11 @@ O Issei esperou. Kratos olhou para a escadaria, onde o Slayer permanecia de guar
 
 — Ajudou a escolher o que fazer com a raiva.
 
-O Issei olhou para o próprio braço. A armadura que queria dominar parecia muito distante naquele momento.
+Issei baixou os olhos para o braço. Naquele momento parecia tão longe de dominar a armadura.
 
 **Issei:**
 
-— Eu estou tentando fazer isso com medo.
+— Eu estou tentando fazer isso com o medo.
 
 **Kratos:**
 
@@ -182083,9 +182075,9 @@ O Issei assentiu. O Kratos colocou a maçã na mão dele.
 
 — Ele está certo.
 
-O Issei mordeu a maçã e voltou para a mesa dos amigos. O Kratos ficou onde estava, mas, quando o Slayer olhou em sua direção, inclinou a cabeça uma vez. A resposta foi pequena. Mesmo assim, os dois entenderam.
+Issei voltou para a mesa dos amigos mordendo a maçã. Quando o visor de Slayer se voltou para ele, Kratos inclinou a cabeça uma única vez. Os dois se entenderam.
 
-O Slayer voltou ao pé da escadaria. O Zeus já tinha deixado a área elevada, acompanhado por dois conselheiros. O Loki permanecia na coluna. Nada tinha acontecido, mas a noite também não tinha acabado.
+Da escadaria, Slayer tornou a olhar para a galeria. Zeus já saíra acompanhado por dois conselheiros. Loki continuava junto à coluna. Até ali, tudo quieto. Ainda restava um bom pedaço de noite.
 
 **Price:**
 
@@ -182107,7 +182099,7 @@ O Slayer voltou ao pé da escadaria. O Zeus já tinha deixado a área elevada, a
 
 — Entendido.
 
-O Slayer ficou sozinho por alguns minutos. Não porque não confiasse na equipe, mas porque era sua vez de vigiar. Do outro lado do salão, o Issei ria com a Koneko. A festa continuava.
+Por alguns minutos, Slayer ficou sozinho no posto. Era a vez dele. Do outro lado do salão, Issei ria com Koneko ao som da música.
 
 <!-- fim do capítulo 51 -->
 
@@ -182115,15 +182107,15 @@ O Slayer ficou sozinho por alguns minutos. Não porque não confiasse na equipe,
 
 ### O primeiro treino
 
-O Azazel marcou o treino num pátio de pedra atrás do palácio, às seis da manhã, quando a festa ainda dormia.
+Às seis da manhã, enquanto os convidados da festa ainda dormiam, começava o treino que Azazel marcara no pátio de pedra atrás do palácio.
 
-O Issei chegou de olho inchado. O Azazel chegou de café na mão. E o Tannin chegou pelo céu, enorme, e pousou no muro do pátio, que rachou.
+Issei chegou de olhos inchados, Azazel com café na mão. A sombra imensa de Tannin passou sobre os dois. O dragão pousou no muro e a pedra rachou.
 
 **Azazel:**
 
 — Regra um. Chama a armadura.
 
-O Issei chamou. Levantou a mão esquerda. A joia acendeu.
+Issei ergueu a mão esquerda. A joia acendeu.
 
 **Boosted Gear:**
 
@@ -182143,11 +182135,11 @@ O Issei chamou. Levantou a mão esquerda. A joia acendeu.
 
 **Azazel:**
 
-— Precisa para você. O Branco não conta. Você conta porque acha que precisa. Para de achar.
+— Você precisa. O Branco passa muito bem sem isso. Vamos ver o que acontece se você largar essa ideia.
 
-O Issei parou de contar. A joia apagou. Nada aconteceu.
+Assim que Issei se calou, a luz morreu. Da armadura, nem sinal.
 
-O Azazel levantou a mão antes que ele recomeçasse. Pediu que fechasse os olhos e lembrasse do que sentira na floresta, sem voltar à luta inteira. Só o primeiro instante em que percebeu que a Koneko estava em perigo.
+Azazel ergueu a mão para deter a segunda tentativa. Pediu a Issei que fechasse os olhos e voltasse à floresta. Podia deixar de lado a luta inteira. Queria só aquele primeiro instante em que soube que Koneko corria perigo.
 
 **Azazel:**
 
@@ -182165,7 +182157,7 @@ O Azazel levantou a mão antes que ele recomeçasse. Pediu que fechasse os olhos
 
 — De chegar tarde. De não conseguir ajudar.
 
-O Tannin inclinou a cabeça no muro.
+Do alto do muro, Tannin inclinou a cabeça.
 
 **Tannin:**
 
@@ -182177,9 +182169,9 @@ O Tannin inclinou a cabeça no muro.
 
 **Azazel:**
 
-— Segura essa parte. Não a contagem. Não o resultado. A decisão.
+— Aí. Fica com essa decisão. Esquece por um instante a contagem e o que tem de acontecer no fim dela.
 
-O Issei abriu os olhos.
+Issei abriu os olhos.
 
 **Issei:**
 
@@ -182187,7 +182179,7 @@ O Issei abriu os olhos.
 
 **Azazel:**
 
-— Vai fazer. Só que, primeiro, precisa parar de transformar o poder numa prova de que você merece estar no grupo.
+— E vai fazer. Assim que parar de achar que, toda vez que chama a armadura, tem que provar que merece seu lugar no grupo.
 
 **Issei:**
 
@@ -182197,7 +182189,7 @@ O Issei abriu os olhos.
 
 — Então me explica por que fica tão irritado quando falha.
 
-O Issei não respondeu. O Slayer, que acompanhava da sombra do pórtico, deu um passo para o pátio.
+Na falta de resposta, ouviu-se um passo pesado na pedra. Slayer, que assistia ao treino da sombra do pórtico, avançou para o pátio.
 
 **Slayer:**
 
@@ -182211,7 +182203,7 @@ O Issei não respondeu. O Slayer, que acompanhava da sombra do pórtico, deu um 
 
 — Tenta. Só não precisa se punir quando não funciona.
 
-O Issei olhou para a joia verde. O Tannin apoiou as patas dianteiras no muro, atento.
+Issei estudou a joia apagada. No muro, Tannin firmou as patas dianteiras para vê-lo melhor.
 
 **Tannin:**
 
@@ -182229,15 +182221,15 @@ O Issei olhou para a joia verde. O Tannin apoiou as patas dianteiras no muro, at
 
 — Essa foi a regra.
 
-O Issei soltou o ar pelo nariz. O Azazel riu. Mesmo sem fazer a armadura aparecer, o corpo dele pareceu menos rígido.
+Issei soltou o ar pelo nariz, arrancando uma risada de Azazel. Os ombros do rapaz relaxaram um pouco, ainda livres do peso da armadura.
 
 **Azazel:**
 
 — De novo.
 
-Ele tentou de novo. E de novo. Vinte vezes. Trinta. Em todas, quando ele parava de contar, a joia apagava. Quando ele contava, a armadura vinha, no fim da contagem, e caía em cima dele como um prédio, e ele ficava de joelho, sem ar, e ela sumia logo depois.
+Na vigésima tentativa, Issei já sabia o que esperar. Se calasse os números, a joia se apagava. Se continuasse até dez, a armadura desabava sobre ele com o peso de um prédio, punha-o de joelhos e sumia antes que recuperasse o fôlego.
 
-Na trigésima vez, ele ficou deitado na pedra, de cara para o céu roxo.
+Na trigésima, ficou estirado de costas na pedra, olhando o céu roxo.
 
 **Issei:**
 
@@ -182257,7 +182249,7 @@ Na trigésima vez, ele ficou deitado na pedra, de cara para o céu roxo.
 
 ### Café depois do treino
 
-O círculo de retorno abriu no hangar pouco depois das sete. O Issei entrou mancando e tentou esconder que os braços tremiam. O Price viu na hora. O Slayer também.
+Passava das sete quando o círculo de retorno se abriu no hangar. Issei saiu mancando. Ainda tentou disfarçar o tremor nos braços, mas Price e Slayer perceberam de imediato.
 
 **Slayer:**
 
@@ -182271,7 +182263,7 @@ O círculo de retorno abriu no hangar pouco depois das sete. O Issei entrou manc
 
 — Não foi isso que perguntei.
 
-O Issei pensou, depois olhou para o pátio onde o dragão ainda aparecia pela imagem da pulseira.
+Na pequena imagem projetada pela pulseira, Issei ainda via o dragão no pátio. Pensou um pouco antes de responder.
 
 **Issei:**
 
@@ -182281,7 +182273,7 @@ O Issei pensou, depois olhou para o pátio onde o dragão ainda aparecia pela im
 
 — Certo. Senta e come.
 
-O Price puxou uma cadeira. A cozinha tinha deixado café, fruta e pão para ele. O Issei pegou o pão antes mesmo de se sentar.
+Price puxou uma cadeira para ele. Do café que a cozinha deixara separado, com pão e fruta, Issei já tinha pegado o pão antes de se sentar.
 
 **Issei:**
 
@@ -182299,19 +182291,19 @@ O Price puxou uma cadeira. A cozinha tinha deixado café, fruta e pão para ele.
 
 — Isso é o que o Azazel mandou fazer. O que você aprendeu?
 
-O Issei olhou para a mão esquerda.
+Issei consultou a palma da mão esquerda como se pudesse ler ali a resposta.
 
 **Issei:**
 
 — Quando eu tento provar que consigo, fico pensando no resultado. Quando penso na Koneko, eu só quero chegar perto dela.
 
-O Slayer assentiu uma vez.
+Slayer fez um breve aceno de cabeça.
 
 **Slayer:**
 
 — Guarda essa diferença.
 
-O Azazel, que chegara logo atrás, abriu o caderno e anotou a resposta. O Tannin se acomodou no pátio, grande demais para caber no hangar, mas pequeno na tela.
+Azazel vinha logo atrás. Abriu o caderno para registrar a resposta. Na tela da pulseira, Tannin se acomodava no pátio. Era engraçado ver tão pequeno um dragão grande demais até para o hangar.
 
 **Tannin:**
 
@@ -182329,7 +182321,7 @@ O Azazel, que chegara logo atrás, abriu o caderno e anotou a resposta. O Tannin
 
 — Eu também posso decidir quando meu corpo precisa parar.
 
-O Tannin ficou quieto. O Azazel fechou o caderno, surpreso com a resposta. O Slayer não interferiu.
+Tannin se calou. Surpreso, Azazel fechou o caderno. Slayer deixou que os dois se entendessem.
 
 **Tannin:**
 
@@ -182343,7 +182335,7 @@ O Tannin ficou quieto. O Azazel fechou o caderno, surpreso com a resposta. O Sla
 
 — Amanhã.
 
-O Issei tomou o café e ouviu as equipes contando o que fariam naquela noite. A Rory pretendia dançar de novo. O Dante queria descobrir se o barman tinha outra receita. O Soap planejava ensinar truco a mais gente.
+Entre um gole de café e outro, Issei ficou sabendo dos planos das equipes para a noite. Rory ia dançar de novo. Dante queria arrancar outra receita do barman. Soap pretendia ampliar o número de jogadores de truco.
 
 **Issei:**
 
@@ -182369,17 +182361,19 @@ O Issei tomou o café e ouviu as equipes contando o que fariam naquela noite. A 
 
 — O comando já viu você.
 
-O Issei riu. A manhã não tinha produzido uma transformação completa. Mas, no café, a equipe inteira ajudou a separar uma falha de uma decisão ruim. Para ele, isso contou como treino também.
+Issei riu com eles. Chegara ali pensando nas trinta vezes em que falhara. Agora lhe ocorria que, de todas as decisões que tomara naquela manhã, a de parar tinha sido das melhores. Ia contar o café como parte do treino.
 
 ### O segundo dia de festa
 
-Naquela noite, a Baluarte desceu de novo para o palácio. E, na segunda noite, alguma coisa mudou.
+Quando a Baluarte desceu para a segunda noite de festa, Rias logo percebeu a diferença.
 
-Na primeira noite, eles tinham ficado juntos. Numa ponta do salão. Perto das mesas deles. Educados, quietos, olhando. Como visita em casa estranha.
+Na véspera, quase todos tinham ficado numa ponta do salão, em torno das próprias mesas, com a polidez retraída de visita em casa estranha.
 
-Na segunda, eles se espalharam.
+Agora era tentar achar dois deles juntos.
 
-Foi o Soap quem começou, claro. Às nove e dez, ele atravessou o salão até uma mesa de jovens demônios da família Glasya-Labolas, a do rapaz que tinha perguntado da arma na festa dos jovens, sentou sem pedir, tirou o baralho do bolso e disse que ia ensinar um jogo chamado truco. Às nove e meia, a mesa tinha onze pessoas. Às dez, tinha duas mesas juntas. Às dez e meia, um velho nobre de monóculo, que tinha passado a primeira noite inteira olhando a Baluarte com cara de quem sente cheiro ruim, estava sentado na ponta, gritando "truco!" e batendo a carta na mesa.
+Soap deu o exemplo. Às nove e dez, sentou sem pedir licença à mesa dos jovens Glasya-Labolas, a família do rapaz que perguntara pela arma na festa dos jovens. Puxou o baralho do bolso e anunciou que ia ensinar truco. Às nove e meia havia onze pessoas à mesa. Às dez, juntaram outra mesa àquela.
+
+Meia hora depois, Rias reconheceu na ponta o nobre de monóculo que, na véspera, examinara a Baluarte com o nariz franzido de quem sente cheiro ruim. Lá estava o velho batendo a carta na mesa aos berros de “Truco!”.
 
 **Soap:**
 
@@ -182393,21 +182387,21 @@ Foi o Soap quem começou, claro. Às nove e dez, ele atravessou o salão até um
 
 — É quando o senhor perde mais!
 
-O Dante achou o bar. O bar do palácio de Lúcifer, que tinha garrafas de coisas que não existiam em nenhum outro mundo, e um barman velho, de colete preto, que não sorria fazia trezentos anos. Às onze, o barman estava sorrindo. Às onze e meia, estava ensinando o Dante a fazer uma bebida do Submundo que mudava de cor. À meia-noite, o Dante estava ensinando o barman a fazer sundae.
+No bar do palácio de Lúcifer, Dante tinha à disposição garrafas de bebidas que não existiam em nenhum outro mundo. Atrás do balcão, um velho de colete preto que não sorria havia trezentos anos. Às onze, o velho sorria. Às onze e meia, ensinava Dante a preparar uma bebida do Submundo que mudava de cor. À meia-noite, era a vez de Dante ensinar o barman a fazer um sundae.
 
-A Rory dançou. Com todo mundo. Com o Itami, que não sabia dançar. Com um Maou, o Falbium, que acordou da poltrona dele só para isso e depois voltou a dormir. Com uma moça da família Agares, a da festa dos jovens, que perguntou de novo como ela conseguia dançar carregando a alabarda. Com a alabarda, sozinha, no meio do salão, girando, enquanto um círculo de demônios jovens batia palma em volta.
+Rory dançou com Itami, que não sabia dançar, e com o Maou Falbium, que acordou na poltrona só para isso e em seguida voltou a dormir. Dançou com a moça da família Agares que, desde a festa dos jovens, queria saber como ela fazia para dançar carregando a alabarda. A moça perguntou de novo. Por fim, com a própria alabarda por par, Rory girou no meio da roda que os jovens demônios abriram para ela, marcando o ritmo com palmas.
 
-A Shea e a Koneko foram expulsas da mesa de sobremesas às onze e quinze. Pelo chef do palácio. Que, às onze e vinte, trouxe mais sobremesa, pessoalmente, para elas comerem na mesa da Baluarte, porque nunca tinha visto ninguém comer a torta de fruta roxa dele com tanta vontade.
+Às onze e quinze, o chef do palácio expulsou Shea e Koneko da mesa de sobremesas. Às onze e vinte, foi pessoalmente levar mais sobremesa às duas na mesa da Baluarte. Nunca vira ninguém comer sua torta de fruta roxa com tamanho gosto.
 
-O Leo carregou mesas. Ninguém pediu. Ele viu os criados do palácio carregando e foi ajudar. Às dez, metade dos criados chamava ele pelo nome.
+Bastou Leo ver os criados carregando mesas para pegar numa das pontas. Às dez, metade do pessoal do palácio já o chamava pelo nome.
 
-O Arthur e a Tessia conversaram a noite inteira com uma família de demônios do sul, que tinha terras perto de uma floresta, e que queria saber como eram as florestas de elfos. A Sylvie dormiu no ombro de uma menina pequena dessa família, que pediu para segurar o dragão e não largou mais.
+Arthur e Tessia passaram a noite descrevendo as florestas dos elfos a uma família de demônios do sul, dona de terras à beira de uma mata. A menininha da família pedira para segurar Sylvie um pouquinho. Sylvie adormeceu no ombro dela e ficou por lá a noite toda.
 
-E o Anos achou os velhos.
+Quanto a Anos, encontrou os velhos do balcão em meia-lua.
 
-Os mesmos da reunião. Os do balcão em meia-lua. Ele subiu na varanda deles, sentou na balaustrada, de pernas cruzadas, de uniforme da Kuoh, e começou a conversar sobre como governar demônios. Às onze, três velhos estavam furiosos com ele. À meia-noite, os três estavam anotando o que ele dizia.
+Na varanda dos conselheiros, de uniforme da Kuoh e pernas cruzadas sobre a balaustrada, puxou conversa sobre a arte de governar demônios. Às onze, três dos velhos estavam furiosos com ele. À meia-noite, os mesmos três tomavam notas.
 
-A Rias andava pelo salão de mesa em mesa, e em cada mesa tinha alguém da Baluarte, e em cada mesa alguém do Submundo rindo, ou discutindo, ou perguntando. E ela pensou no refeitório do convés seis, na festa que ninguém marcou. No caos. Era o mesmo caos. Só que agora era na casa dela.
+De mesa em mesa, Rias encontrava alguém da Baluarte às voltas com alguém do Submundo. Perguntas, gargalhadas, discussões. Conhecia aquele caos do refeitório do convés seis, da festa que ninguém marcara. Só que agora era na casa dela.
 
 **Rias (para o Price, perto da janela):**
 
@@ -182425,7 +182419,7 @@ A Rias andava pelo salão de mesa em mesa, e em cada mesa tinha alguém da Balua
 
 — Na invasão, ninguém ri.
 
-A Rias olhou para as mesas. O nobre de monóculo tinha acabado de perder uma rodada e acusava o Soap de ter embaralhado as cartas com magia. O Soap jurava que era só prática.
+O nobre de monóculo acabara de perder uma rodada. Acusava Soap de embaralhar com magia, e Soap jurava que era só prática.
 
 **Rias:**
 
@@ -182451,7 +182445,7 @@ A Rias olhou para as mesas. O nobre de monóculo tinha acabado de perder uma rod
 
 — Você é uma das anfitriãs. Também é convidada da festa.
 
-Ela olhou para o uniforme dele, para o chapéu, para a taça de suco. A Rias sabia reconhecer uma ordem, mas o Price não estava dando uma.
+Rias examinou o uniforme, o chapéu e a taça de suco na mão do capitão. Sabia reconhecer uma ordem quando ouvia uma. Aquilo lhe parecia mais uma permissão.
 
 **Rias:**
 
@@ -182461,7 +182455,7 @@ Ela olhou para o uniforme dele, para o chapéu, para a taça de suco. A Rias sab
 
 — Pode. A Baluarte sabe conversar sozinha.
 
-O Slayer apareceu ao lado deles. Tinha deixado a escadaria por menos de um minuto, o suficiente para pegar uma taça de água.
+Slayer se juntou a eles com uma taça de água. Saíra da escadaria havia menos de um minuto, só para buscá-la.
 
 **Slayer:**
 
@@ -182491,11 +182485,11 @@ O Slayer apareceu ao lado deles. Tinha deixado a escadaria por menos de um minut
 
 — É uma boa desculpa.
 
-A Rias riu. Dessa vez, não foi para aliviar uma conversa tensa. Foi porque o salão estava cheio de gente da Baluarte e do Submundo discutindo truco, sobremesa e música. Ela pegou uma taça de água e voltou para a festa sem olhar para cima a cada poucos segundos.
+Rias riu pelo simples prazer de ouvir a Baluarte e o Submundo às voltas com truco, sobremesa e música. Pegou uma taça de água e, dessa vez, conseguiu aproveitar a festa sem conferir a cada instante como iam as coisas lá em cima.
 
 ### O truco
 
-Na mesa do Soap, o nobre de monóculo começou a desconfiar que as regras mudavam cada vez que ele ganhava.
+O nobre de monóculo começava a suspeitar que as regras do truco mudavam sempre que ele ganhava.
 
 **Nobre de monóculo:**
 
@@ -182521,7 +182515,7 @@ Na mesa do Soap, o nobre de monóculo começou a desconfiar que as regras mudava
 
 — Só um pouco.
 
-O velho apontou o dedo para ele. O Soap riu e abriu as mãos. A TANGO assistia de outra mesa, e a Tessia traduziu as regras para dois jovens que tinham chegado no meio do jogo. O Saji e o Issei já discutiam quem devia embaralhar. O Deadpool tentava organizar uma aposta em sobremesas.
+O dedo acusador do velho fez Soap cair na risada, as duas mãos abertas à vista de todos. A TANGO acompanhava de outra mesa. Tessia traduzia as regras para dois jovens recém-chegados, Saji e Issei disputavam a vez de embaralhar e Deadpool tentava organizar uma aposta valendo sobremesas.
 
 **Price:**
 
@@ -182539,7 +182533,7 @@ O velho apontou o dedo para ele. O Soap riu e abriu as mãos. A TANGO assistia d
 
 — Agora tenho uma meta.
 
-O nobre de monóculo comprou uma rodada para a mesa. O Soap perguntou se era uma tradição do Submundo. O velho disse que, depois de perder cinco vezes, era uma tradição pessoal.
+Quando o nobre pagou uma rodada para a mesa inteira, Soap quis saber se era tradição no Submundo. Depois de cinco derrotas, explicou o velho, era uma tradição pessoal.
 
 **Nobre de monóculo:**
 
@@ -182549,7 +182543,7 @@ O nobre de monóculo comprou uma rodada para a mesa. O Soap perguntou se era uma
 
 — Só quando alguém pergunta o que a gente faz além de carregar armas.
 
-O velho olhou para as cartas, depois para a farda do Soap.
+O olhar do velho passou das cartas para a farda de Soap.
 
 **Nobre de monóculo:**
 
@@ -182567,13 +182561,13 @@ O velho olhou para as cartas, depois para a farda do Soap.
 
 — Então jogamos cartas quando o Price está ocupado.
 
-O velho gargalhou. O círculo de gente em volta da mesa aumentou. Ele pediu que o Soap explicasse a diferença entre blefar e trapacear. O Soap respondeu que blefar era parte do jogo e trapacear era motivo para o Price recolher as cartas.
+A gargalhada do velho atraiu mais gente. Agora ele queria saber onde acabava o blefe e começava a trapaça. Fácil, explicou Soap. O blefe fazia parte do jogo. A trapaça era quando Price recolhia o baralho.
 
 **Price:**
 
 — Exatamente.
 
-O Sirzechs parou ao lado da mesa com duas taças de suco. Uma foi para o velho, outra para o Price. A Rias o puxou para jogar a próxima mão.
+Sirzechs chegou com duas taças de suco. Entregou uma ao velho e outra a Price. Assim que o viu de mãos livres, Rias puxou o irmão para a próxima mão.
 
 **Sirzechs:**
 
@@ -182587,15 +182581,15 @@ O Sirzechs parou ao lado da mesa com duas taças de suco. Uma foi para o velho, 
 
 — Isso é verdade.
 
-O Sirzechs sentou. O Price permaneceu por perto, fingindo que só protegia o suco. A conversa e as cartas foram passando de mão em mão. Por alguns minutos, a paz entre facções não foi uma pauta; foi um grupo tentando descobrir se o seis do Soap valia alguma coisa.
+Sirzechs se sentou. Price ficou por perto, a pretexto de proteger o suco. Entre uma carta e outra, a paz que Sirzechs convidara as facções a discutir ia se fazendo ali, na tentativa de descobrir quanto valia aquele seis de Soap.
 
 ### O pé da escadaria
 
-O Slayer continuou a maior parte da noite no pé da escadaria, onde via a área dos deuses e a saída lateral. Quando Price assumiu o posto, ele atravessou o salão para ouvir o nobre de monóculo acusar Soap de inventar regras no truco. Voltou com uma carta na mão e uma história sobre ter perdido para o mesmo truque anos antes. O nobre exigiu revanche; Slayer prometeu uma partida depois do turno.
+Do posto onde passou a maior parte da noite, Slayer via tanto a galeria quanto a saída lateral. Durante uma rendição de Price, atravessou o salão bem a tempo de ouvir o nobre acusar Soap de inventar regras. Voltou com uma carta na mão e a história de como, anos antes, caíra no mesmo truque. O velho exigiu revanche. Slayer prometeu jogar depois do turno.
 
-Os deuses passavam perto dele quando desciam para pegar comida, ou quando subiam de volta. E todos olhavam. Alguns de lado. Alguns direto. A mulher de olhos dourados parou na frente dele uma vez, olhou para o visor um tempo comprido e foi embora sem dizer nada. O irmão de cabeça de chacal cheirou o ar perto dele e fez uma careta. A velha quieta do canto nem olhou. Mas, quando passou, inclinou a cabeça.
+A caminho da mesa de comida, os deuses passavam por ele duas vezes. Alguns o examinavam de soslaio. A mulher de olhos dourados parou bem na frente dele e fitou o visor por um longo tempo antes de seguir em silêncio. O irmão de cabeça de chacal farejou o ar e fez uma careta. A velha quieta do canto passou de olhos baixos, mas inclinou a cabeça ao cumprimentá-lo.
 
-O Odin desceu às onze. De chapéu largo, de lança-bengala, com a valquíria de cabelo prateado atrás. Parou na frente do Slayer.
+Às onze, apareceu sob a aba larga de um chapéu o rosto de Odin. Apoiando-se na lança a cada degrau, seguido pela valquíria de cabelos prateados, desceu até Slayer.
 
 **Odin:**
 
@@ -182613,7 +182607,7 @@ O Odin desceu às onze. De chapéu largo, de lança-bengala, com a valquíria de
 
 — Era.
 
-O Odin olhou para ele com o olho bom. Um olhar velho, cansado, esperto.
+O único olho bom de Odin o examinou com uma esperteza que sobrevivera à idade e ao cansaço.
 
 **Odin:**
 
@@ -182639,7 +182633,7 @@ O Odin olhou para ele com o olho bom. Um olhar velho, cansado, esperto.
 
 — Daqui da escada.
 
-O Odin riu. Uma risada de velho, rouca, de verdade.
+Odin soltou uma risada rouca e sentida.
 
 **Odin:**
 
@@ -182657,31 +182651,31 @@ O Odin riu. Uma risada de velho, rouca, de verdade.
 
 — Ainda.
 
-O Odin subiu a escada de volta, rindo. A valquíria foi atrás. Antes de subir o último degrau, ela olhou para trás, para a armadura. E para o canto da área dos deuses. Para a coluna onde o Loki estava encostado.
+Odin voltou a subir rindo. No penúltimo degrau, Rossweisse olhou para trás. Da armadura, seus olhos passaram à coluna onde Loki estava encostado.
 
-Ela tinha visto também.
+Ela também reparara.
 
-O Loki não tinha descido nenhuma vez naquela noite. Ficou lá em cima, na coluna, com uma taça que não bebia, olhando. Às vezes para o Kratos. Às vezes para o Zeus. Às vezes para o salão, para o caos, para a Baluarte espalhada por todas as mesas.
+A noite inteira, Loki não arredara pé da galeria. De taça intocada na mão, ora observava Kratos, ora Zeus. Às vezes se distraía com a confusão lá embaixo, a Baluarte espalhada por todas as mesas.
 
-E, quase sempre, para o pé da escadaria.
+Quase sempre, porém, seus olhos voltavam ao pé da escada.
 
-Às duas da manhã, quando a festa começou a acabar, o Loki desceu. Passou do lado do Slayer. Bem do lado. Perto demais. E falou baixo, sem parar de andar.
+Eram duas da manhã quando a festa começou a se desfazer e Loki enfim desceu. Passou rente a Slayer, perto demais. Falou baixo, sem diminuir o passo.
 
 **Loki:**
 
 — Bonita armadura.
 
-O Slayer não respondeu.
+Slayer deixou o comentário passar.
 
 **Loki:**
 
 — Eu gosto de coisas que os outros têm medo de tocar.
 
-E foi embora, pela porta dos deuses, sem olhar para trás.
+Saiu pela porta dos deuses sem se voltar.
 
-O Slayer ficou parado. Imóvel. Mas a mão direita dele, solta do lado do corpo, fechou. Devagar. E ficou fechada até a última luz do salão apagar.
+Só a mão direita de Slayer se moveu. Solta ao lado do corpo, foi se fechando devagar. Ainda estava fechada quando se apagou a última luz do salão.
 
-O Price o encontrou na saída, quando os últimos convidados já estavam deixando o palácio. Não perguntou o que o Loki tinha dito. O Slayer podia contar se quisesse.
+Price o alcançou na saída, junto aos últimos convidados que deixavam o palácio. Deixou a critério de Slayer contar o que ouvira.
 
 **Price:**
 
@@ -182699,13 +182693,13 @@ O Price o encontrou na saída, quando os últimos convidados já estavam deixand
 
 — Eu fico.
 
-O Price olhou para a mão fechada. Não mandou que abrisse.
+Price baixou os olhos para o punho cerrado.
 
 **Price:**
 
-— Você percebeu que está apertando.
+— Percebeu que está apertando a mão?
 
-O Slayer baixou os olhos. A mão se abriu. Os dedos demoraram a relaxar.
+Slayer acompanhou o olhar dele. Abriu a mão. Os dedos levaram um pouco mais de tempo para relaxar.
 
 **Slayer:**
 
@@ -182723,7 +182717,7 @@ O Slayer baixou os olhos. A mão se abriu. Os dedos demoraram a relaxar.
 
 — Então não responde ao que ele não disse.
 
-O Slayer virou o capacete para o Price. O conselho veio sem pressão e sem ordem. O Price não tentou ocupar o lugar de quem decidia; só lembrava que uma provocação também podia ser uma armadilha.
+Slayer virou o capacete para o capitão. Conhecia o tom de Price ao dar uma ordem. Ali o amigo só estava lembrando a ele como era fácil cair na armadilha de uma provocação.
 
 **Slayer:**
 
@@ -182733,7 +182727,7 @@ O Slayer virou o capacete para o Price. O conselho veio sem pressão e sem ordem
 
 — Certo.
 
-Os dois atravessaram o corredor lateral. Ao longe, o Dante ainda negociava mais um sundae com o barman. O Soap se despedia do nobre de monóculo, que guardou o baralho no bolso do casaco para a noite seguinte.
+Pelo corredor lateral, ainda ouviam Dante negociar mais um sundae com o barman. Soap se despediu do nobre de monóculo, que guardou o baralho no bolso do casaco para a noite seguinte.
 
 **Price:**
 
@@ -182751,11 +182745,11 @@ Os dois atravessaram o corredor lateral. Ao longe, o Dante ainda negociava mais 
 
 — Deixa ele achar até amanhã.
 
-O Price sorriu. A Baluarte voltaria ao palácio na noite seguinte. Por enquanto, a equipe tinha conseguido deixar o salão cheio de conversas e o Loki sem uma reação que pudesse usar.
+Price sorriu. Amanhã voltariam. A julgar pelas conversas que ainda se ouviam àquela hora, a Baluarte tinha dado aos convidados assunto para a noite seguinte. A Loki, nenhuma reação que pudesse aproveitar.
 
 ### De volta à nave
 
-No hangar, a equipe devolveu as taças emprestadas e largou os casacos nos bancos. O Soap guardou o baralho. O Dante trouxe uma caixa de sobremesa, que o Price confiscou antes de ele chegar à rampa.
+De volta ao hangar, devolveram as taças emprestadas e largaram os casacos nos bancos. Soap já tinha deixado o baralho bem guardado com o velho. Dante bem que tentou fazer o mesmo com uma caixa de sobremesa, mas Price a confiscou antes que ele alcançasse a rampa.
 
 **Dante:**
 
@@ -182781,7 +182775,7 @@ No hangar, a equipe devolveu as taças emprestadas e largou os casacos nos banco
 
 — É logística.
 
-O Kratos atravessou o hangar por último. O Slayer esperava perto do elevador.
+Kratos foi o último a cruzar o hangar. Slayer o esperava junto ao elevador.
 
 **Slayer:**
 
@@ -182803,7 +182797,7 @@ O Kratos atravessou o hangar por último. O Slayer esperava perto do elevador.
 
 — Quer que isso continue assim?
 
-Kratos pensou um tempo.
+Kratos levou algum tempo para decidir.
 
 **Kratos:**
 
@@ -182813,7 +182807,7 @@ Kratos pensou um tempo.
 
 — Certo. Eu aviso o Price.
 
-O Issei apareceu com a maçã na mão, quase toda comida. O Kratos apontou para ela.
+Issei veio ao encontro deles com o que restava de uma maçã na mão. Kratos apontou para o miolo.
 
 **Kratos:**
 
@@ -182827,7 +182821,7 @@ O Issei apareceu com a maçã na mão, quase toda comida. O Kratos apontou para 
 
 — Bom.
 
-O Tannin enviou uma mensagem pelo comunicador de Azazel: estaria no pátio às seis. O Issei respondeu que estaria lá também. O Price escreveu “café antes”, e o Issei acrescentou: “café antes”.
+Pelo comunicador de Azazel, Tannin avisou que estaria no pátio às seis. Issei confirmou presença. Price escreveu “café antes”. Issei repetiu por escrito, para que não restasse dúvida, “café antes”.
 
 **Slayer:**
 
@@ -182849,9 +182843,9 @@ O Tannin enviou uma mensagem pelo comunicador de Azazel: estaria no pátio às s
 
 — Não precisa acreditar. Só toma o café.
 
-O Issei assentiu. O grupo seguiu pelos corredores, ainda rindo da derrota do nobre de monóculo no truco. O Slayer ficou no elevador por alguns segundos, confirmando que todas as equipes tinham voltado, antes de subir à ponte.
+Issei concordou e seguiu com os outros pelos corredores, entre risadas à custa das derrotas do nobre de monóculo. Antes de subir à ponte, Slayer passou alguns segundos no elevador conferindo a volta das equipes.
 
-O Price o esperava com a lista da noite. O Slayer leu os nomes dos que ainda estavam no palácio e conferiu as mensagens de retorno.
+Price o esperava com a lista da noite. Slayer comparou os nomes de quem ainda constava como presente no palácio com as mensagens de retorno.
 
 **Price:**
 
@@ -182869,7 +182863,7 @@ O Price o esperava com a lista da noite. O Slayer leu os nomes dos que ainda est
 
 — Registra as palavras exatas. Sem interpretar.
 
-O Shockwave confirmou que a gravação do canal tinha sido salva. O Slayer agradeceu e desligou o painel.
+Shockwave confirmou que a gravação do canal estava salva. Slayer agradeceu e apagou o painel.
 
 **Price:**
 
@@ -182891,15 +182885,15 @@ O Shockwave confirmou que a gravação do canal tinha sido salva. O Slayer agrad
 
 — Eu cuido da troca. Você pode ir agora.
 
-O Slayer olhou para a escala. O turno seguinte estava completo. Ele guardou a caneca de chá, que continuava intocada, e saiu da ponte.
+A escala mostrava o turno seguinte completo. Slayer guardou a caneca de chá que nem chegara a tocar e se encaminhou para a saída da ponte.
 
 **Slayer:**
 
 — Então eu vou.
 
-O Price sorriu, satisfeito por não ter precisado repetir a ordem.
+Para satisfação de Price, bastara dizer uma vez.
 
-No elevador, o Slayer encontrou o Deadpool voltando da cozinha com duas canecas. Uma delas tinha uma etiqueta escrita “chá estratégico”.
+No elevador, Slayer deu de cara com Deadpool voltando da cozinha com duas canecas. Numa delas, uma etiqueta dizia “chá estratégico”.
 
 **Slayer:**
 
@@ -182917,7 +182911,7 @@ No elevador, o Slayer encontrou o Deadpool voltando da cozinha com duas canecas.
 
 — Chá não estratégico.
 
-O Slayer pegou a caneca simples. O Deadpool ficou com a etiquetada.
+Slayer ficou com a caneca lisa e deixou a etiquetada para Deadpool.
 
 **Deadpool:**
 
@@ -182931,7 +182925,7 @@ O Slayer pegou a caneca simples. O Deadpool ficou com a etiquetada.
 
 — Não dá para discutir com ciência.
 
-Os dois subiram em silêncio. Ao chegar ao convés do Slayer, Deadpool pediu que ele provasse o chá estratégico no dia seguinte. O Slayer respondeu “vamos ver”, o que Deadpool anotou como um “talvez sim”.
+Subiram em silêncio até o convés de Slayer. Ali, Deadpool pediu que ele desse uma chance ao chá estratégico no dia seguinte. Ouviu um “vamos ver” e anotou como “talvez sim”.
 
 <!-- fim do capítulo 52 -->
 
