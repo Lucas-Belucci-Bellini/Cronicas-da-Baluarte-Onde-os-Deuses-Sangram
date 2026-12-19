@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 8/30 (31–60).
-- Acumulado de 38/60 capítulos reescritos e conferidos.
+- Fase 2: 10/30 (31–60).
+- Acumulado de 40/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -56,6 +56,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 36 — O Ghost e o irmão | 4737 | 4470 | Reescrito e conferido | `1a340ea` |
 | Capítulo 37 — Sombras e balanços | 4731 | 4322 | Reescrito e conferido | `9200853` |
 | Capítulo 38 — A porta do porão | 4944 | 4760 | Reescrito e conferido | `9200853` |
+| Capítulo 39 — O dragão e o Slayer | 4494 | 4035 | Reescrito e conferido | `5d83d90` |
+| Capítulo 40 — O convite | 3823 | 3516 | Reescrito e conferido | `5d83d90` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -127,6 +129,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **37** — Preservadas a cobrança de Rias à BRAVO, a saudação de Igris, a partilha do chocolate com Jin-Woo e Baek, a SIERRA, o Laço, Elijah, a oração por Kratos e a conversa de Arthur e Sylvie. A visita dos caçadores é situada antes da saída com Kiba. O chamado de Ellie e a volta da aula coincidem. Ajustada a direção da travessia da rampa de Rias.
 - **38** — Mantidos o salão da OSCAR, a CHARLIE, a QUEBEC, a DELTA, a Terra Oca, o mangá, o armário dos 68, o jantar e o registro de Sona às 9h04. Distinguidos os dois portais pela experiência de Issei. Corrigida a lembrança do treino conforme o 36, em que Issei enfrentou Dante sem espada.
 
+## Comparação editorial dos capítulos 39–40
+
+- **39** — Preservadas a festa e a acolhida de Gasper, a vigília, as perguntas de Ddraig, o aceno lembrado, as dúvidas sobre Kuoh e a promessa de compartilhar provas. Diferenciados reconhecimento do cheiro e desconhecimento de sua origem. O elevador sobe do quatro sem passar pelos andares inferiores e Rias pergunta se Slayer voltará ao salão após ter entrado.
+- **40** — Mantidas a ligação, a distinção entre convite e decisão, a reação de Slayer, a explicação de Price, as conversas das equipes, o direito de Gasper escolher e a mensagem à esposa. A notícia no almoço é marcada como anterior ao chá da tarde. Ajustadas a concordância da contagem de dias e a participação de Sirzechs no aluguel.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -134,7 +141,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 39–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 41–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -143,4 +150,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Retomar em 39, O dragão e o Slayer, na noite do nono dia. O retorno pelo armário no domingo encerra o 38. Seguir até a passagem ao 61.
+Continuar pelo 41, Vamos. Sirzechs chega à ponte com o mapa às nove. Conferir a passagem ao 42 e seguir até o 61.

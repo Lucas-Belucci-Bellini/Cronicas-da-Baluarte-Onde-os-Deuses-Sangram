@@ -172291,35 +172291,37 @@ Desligou o rádio e foi tomar café.
 
 ### A festa que ninguém marcou
 
-Na noite do nono dia, ninguém marcou festa nenhuma.
+Às oito da noite do nono dia, Soap entrou no refeitório do convés seis com uma caixa de som debaixo do braço e anunciou que era aniversário.
 
-Ela aconteceu assim mesmo.
+De quem? Boa pergunta. Ele também não sabia.
 
-Começou com o Soap, claro, que apareceu no refeitório do convés seis às oito da noite com uma caixa de som debaixo do braço e disse que era aniversário de alguém. Ninguém sabia de quem. O Soap também não. Mas disse que, numa nave com quatro milhões e meio de pessoas, alguém tinha que estar fazendo aniversário naquele dia, e que era falta de educação não comemorar.
+Mas, numa nave com quatro milhões e meio de habitantes, alguém havia de fazer aniversário naquele dia. Segundo Soap, seria falta de educação deixar a data passar em branco.
 
-O Leo trouxe as mesas. Todas. Empilhou num canto e montou de novo em fila comprida, do meio do refeitório até a janela. A Shea trouxe a sobremesa, porque era dia da revanche com a Koneko e ela tinha decidido que, se ia perder de novo, ia perder com bolo. A Mayumi e a Akeno trouxeram chá, duas chaleiras cada, e ficaram discutindo qual era melhor até o Price passar, provar as duas e dizer que eram diferentes, e as duas ficarem quietas olhando para ele.
+Leo empilhou as mesas num canto e depois as arrumou numa fila comprida que ia do meio do salão até a janela. Shea cuidou da sobremesa. Era dia de revanche com Koneko e, se fosse perder de novo, queria perder com bolo.
 
-O Bumblebee não cabia no refeitório. Ficou do lado de fora, na porta, agachado, e ligou o rádio. Música. Uma de cada mundo. Uma japonesa, depois uma americana, depois uma coisa que ninguém conhecia, cantada numa língua que só a Tessia e o Arthur sabiam, e os dois cantaram junto, baixinho, e depois uma brasileira, que fez a moça do convés nove que tinha ensinado truco para a 141 levantar da cadeira e puxar o Soap para dançar.
+Mayumi e Akeno trouxeram duas chaleiras cada uma. Discutiam qual das duas fazia o melhor chá quando Price passou. O capitão provou um de cada e declarou que eram diferentes. As duas se calaram e ficaram olhando para ele.
 
-O Gasper ficou embaixo da mesa. Mas ficou. E, de baixo da mesa, ele pedia música pro Bumblebee com o celular, e o Bumblebee tocava, e o Gasper ria sozinho.
+Como não cabia no refeitório, Bumblebee se agachou do lado de fora da porta e ligou o rádio. Tocou uma música de cada mundo. Depois de uma japonesa e uma americana, veio uma canção que só Tessia e Arthur entendiam. Os dois acompanharam baixinho. Aos primeiros acordes de uma música brasileira, a moça do convés nove que ensinara truco à 141 saiu da cadeira e arrastou Soap para dançar.
 
-Uma cadeira raspou no chão do lado do Gasper. Alguém se sentou sem tentar olhar para baixo da mesa.
+Gasper escolheu um lugar debaixo da mesa. Dali fez os pedidos de música pelo celular e, toda vez que Bumblebee atendia a um deles, ria sozinho.
+
+Uma cadeira raspou no piso bem perto dele. Quem se sentou nela teve o cuidado de não espiar por baixo da toalha.
 
 — Tem lugar aí? — perguntou uma voz abafada pela máscara.
 
-O Gasper espiou pela toalha. O homem de vermelho tinha um prato com três fatias de bolo e um copo de refrigerante equilibrado no joelho.
+Gasper levantou uma pontinha do tecido. O homem de vermelho equilibrava no joelho um copo de refrigerante e um prato com três fatias de bolo.
 
 — Você é o Deadpool — disse Gasper.
 
-— Sou. E você é o Gasper. Eu sei porque o Issei fala de você como se estivesse apresentando um amigo para uma entrevista de emprego. “Ele é legal, só fica nervoso com muita gente.” Foi um resumo bem justo, aliás.
+— Sou. E você é o Gasper. O Issei fala de você como quem recomenda um amigo pra uma vaga de emprego. “Ele é legal, só fica nervoso com muita gente.” Até que resumiu bem.
 
-O Gasper puxou a toalha até o queixo.
+Gasper deixou a toalha baixar até o queixo.
 
 — Tem muita gente.
 
-— Tem. A gente pode ficar aqui embaixo. Eu conheço pelo menos quatro pessoas que vieram a festas só pela comida e passaram a noite escondidas atrás de caixas. Uma delas era eu. A caixa tinha rodinhas e foi parar no corredor, mas o plano era bom.
+— Tem mesmo. Se quiser, a gente fica aqui embaixo. Conheço pelo menos quatro pessoas que só vieram à festa pela comida e passaram a noite escondidas atrás de caixas. Eu, por exemplo. A minha tinha rodinhas e foi parar no corredor, mas o plano era bom.
 
-O Gasper soltou uma risada curta. O Deadpool empurrou o prato um pouco para dentro do espaço embaixo da mesa.
+Gasper soltou uma risadinha. Deadpool passou o prato por baixo da toalha.
 
 — Bolo de chocolate. Sem pegadinha. Quer metade?
 
@@ -172327,35 +172329,37 @@ O Gasper soltou uma risada curta. O Deadpool empurrou o prato um pouco para dent
 
 — Eu ia comer as três fatias. Mas posso rever meus compromissos.
 
-O Gasper aceitou um pedaço. O Deadpool não perguntou se ele já estava pronto para sair dali, nem tentou puxá-lo para a festa. Só começou a contar, em voz baixa, a história de como tentara ensinar truco a um grupo que já sabia jogar e fora expulso da mesa por “excesso de blefe teatral”. O Gasper riu de novo, agora sem cobrir a boca.
+Gasper aceitou um pedaço. Deadpool não fez nenhuma tentativa de tirá-lo dali. Em voz baixa, contou como tentara ensinar truco a um grupo que já sabia jogar e acabara expulso da mesa por “excesso de blefe teatral”. Dessa vez Gasper riu sem cobrir a boca.
 
-O Issei viu os dois quando passou com uma bandeja vazia. Parou ao lado da mesa.
+De passagem com uma bandeja vazia, Issei viu os dois e parou.
 
 — Você está cuidando dele?
 
 — Estamos dividindo o bolo — disse Deadpool. — É um acordo de segurança alimentar.
 
-O Gasper fez que sim, sério, com a boca cheia.
+De boca cheia, Gasper confirmou com um aceno solene.
 
 — Ele está bem — disse Issei.
 
-— Eu sei. Eu também fico melhor quando ninguém transforma “estar bem” numa tarefa com prazo.
+— Eu sei. Também fico melhor quando ninguém me dá prazo pra ficar bem.
 
-O Issei não respondeu de imediato. Depois puxou uma cadeira e deixou a bandeja nela.
+Issei pensou um pouco antes de puxar uma cadeira e apoiar a bandeja nela.
 
 — Se precisarem de mais bolo, me avisem.
 
-— Se precisarmos de mais bolo, vou avisar o cozinheiro. Você tem cara de quem tentaria resolver isso roubando uma bandeja inteira.
+— Se faltar bolo, aviso o cozinheiro. Você tem cara de quem ia tentar resolver o problema roubando uma bandeja inteira.
 
 — Eu faria isso?
 
 — Você está pensando nisso agora.
 
-O Issei olhou para a bandeja vazia. Deadpool tinha razão. Ele foi buscar mais pratos para a mesa, e o Gasper continuou rindo debaixo dela.
+Issei baixou os olhos para a bandeja vazia. Pior que estava. Foi buscar mais pratos para a mesa, deixando Gasper às gargalhadas debaixo dela.
 
-A Rias chegou às nove, com o Sirzechs, porque o Issei tinha ido chamar. Parou na porta.
+Issei foi chamar Rias e Sirzechs. Os dois chegaram às nove e pararam na entrada.
 
-O refeitório estava cheio. Cheio de um jeito que ela nunca tinha visto nenhum lugar ficar cheio, nem a festa da família no castelo. Gente de pé em cima das cadeiras. Gente sentada no chão. A Misa e o fã-clube de um lado, cantando a terceira música do Anos, e o Anos no meio delas fingindo que não estava gostando. A Rory girando a alabarda no meio do salão, dançando com ela, e o Itami atrás, pedindo para ela não acertar ninguém. O Thomas Andre de braço apoiado na mesa, desafiando qualquer um para queda de braço, e a Koneko, de boca suja de bolo, sentando na frente dele.
+Nem nas festas de família no castelo Rias vira tanta gente junta. Havia quem se equilibrasse em pé nas cadeiras e quem já tivesse se acomodado no chão. Misa e o fã-clube entoavam a terceira canção em homenagem a Anos, que fingia muito mal não estar gostando. Rory dançava com a alabarda, seguida de perto por Itami, que implorava para que ela não acertasse ninguém.
+
+Com o cotovelo fincado na mesa, Thomas Andre desafiava quem quisesse para uma queda de braço. Koneko se sentou à frente dele sem nem limpar o bolo da boca.
 
 **Thomas Andre:**
 
@@ -172369,17 +172373,17 @@ O refeitório estava cheio. Cheio de um jeito que ela nunca tinha visto nenhum l
 
 — Com você, eu não sei mais.
 
-Ele perdeu. Não de propósito. A mesa rachou no meio. O Leo veio correndo trazer outra.
+Thomas bem que tentou. Perdeu e a mesa rachou no meio. Leo veio correndo com outra.
 
-No canto mais quieto, numa mesa pequena, a Xenovia e a Saber comiam juntas, de espada de madeira encostada na parede, sem falar, do jeito que duas pessoas que treinaram muito juntas comem. O Kiba e a Erika discutiam do lado, de garfo levantado, sobre um golpe que nenhum dos dois concordava. A Asia estava com a Ellie no colo, e a Kanon do lado, e a Titta da INDIA do outro lado, as quatro cantando uma música de criança que só a Ellie sabia a letra inteira.
+No canto mais tranquilo, as espadas de madeira descansavam contra a parede. Xenovia e Saber comiam em silêncio, cansadas demais do treino para conversar. Ao lado delas, de garfos em riste, Kiba e Erika ainda discutiam um golpe. Asia, com Ellie no colo, tinha Kanon de um lado e Titta, da INDIA, do outro. As quatro cantavam uma canção infantil. Só Ellie sabia a letra toda.
 
-E, no balcão alto da parede, sentado numa cadeira que ninguém sabia de onde tinha vindo, o Gilgamesh assistia tudo de taça na mão.
+Do alto do balcão junto à parede, Gilgamesh observava a festa de taça na mão, instalado numa cadeira que ninguém vira chegar.
 
 **Gilgamesh:**
 
 — Que barulho insuportável.
 
-O Dante, de pé do lado dele, de casaco vermelho, com uma fatia de pizza na mão, olhou para cima.
+De casaco vermelho e fatia de pizza na mão, Dante ergueu o rosto para ele.
 
 **Dante:**
 
@@ -172393,15 +172397,15 @@ O Dante, de pé do lado dele, de casaco vermelho, com uma fatia de pizza na mão
 
 — Então por que você trouxe a cadeira?
 
-O Gilgamesh não respondeu. Mas ficou. A festa inteira.
+Gilgamesh não se dignou a responder. Permaneceu no balcão até o fim da festa.
 
-O Vergil passou pela porta, viu o irmão com a pizza, viu a festa, virou as costas e foi embora. Cinco minutos depois voltou, sem dizer nada, pegou uma fatia da pizza da mão do Dante e foi embora de novo.
+Vergil apareceu à porta, viu o irmão com a pizza em meio àquela confusão e deu meia-volta. Cinco minutos depois voltou, tirou uma fatia da mão de Dante e saiu sem dizer palavra.
 
 **Dante:**
 
 — Ei!
 
-A Rias ficou parada na porta, olhando tudo aquilo. O Sirzechs do lado dela, de mãos nos bolsos.
+Rias assistiu a tudo da entrada. Sirzechs continuava a seu lado, as mãos nos bolsos.
 
 **Rias:**
 
@@ -172431,49 +172435,53 @@ A Rias ficou parada na porta, olhando tudo aquilo. O Sirzechs do lado dela, de m
 
 — Eles estão dançando.
 
-O Sirzechs olhou para a sala cheia. Para a Rory girando a alabarda. Para o Gasper embaixo da mesa. Para a Koneko de boca suja de bolo, de braço levantado, vencendo de novo, desta vez o Leo.
+Sirzechs acompanhou um giro de Rory, descobriu Gasper debaixo da mesa e viu Koneko erguer o braço em mais uma vitória, ainda de boca suja de bolo. A vítima da vez era Leo.
 
 **Sirzechs:**
 
-— Talvez as duas coisas não sejam tão diferentes quanto você pensa. Lutar e dançar. Quem sabe fazer uma, normalmente sabe fazer a outra.
+— Talvez lutar e dançar tenham mais em comum do que você pensa. Quem sabe fazer uma coisa costuma se sair bem na outra.
 
-Antes que a Rias respondesse, alguém puxou ela pela mão para dentro.
+Rias ia responder quando sentiu alguém puxá-la pela mão.
 
-Era a Shea. De orelha de coelho mexendo, rindo, de prato de bolo na outra mão.
+Shea ria, as orelhas de coelho irrequietas, um prato de bolo equilibrado na mão livre.
 
 **Shea:**
 
 — A ruiva! A ruiva chegou! Vem, vem, a sua gatinha está ganhando de todo mundo e alguém tem que ver!
 
-E a Rias foi. Puxada. Para o meio da festa. Para o meio do barulho. A Akeno passou uma xícara de chá para ela. A Misa passou o papel com a letra da terceira música. O Soap passou o baralho, porque era a vez dela no truco. A Rory deu uma volta em torno dela, dançando, e disse "fofa" de novo. E o Issei, do outro lado da mesa comprida, viu a Rias rir. Rir alto. Do jeito que ela ria no clube, nos dias bons, antes de tudo.
+Num instante, Rias se viu no meio da algazarra. Akeno lhe deu uma xícara de chá. Misa, a letra da terceira música. Soap lhe passou o baralho porque era a vez dela no truco. Rory rodopiou à sua volta e a chamou de “fofa” outra vez.
 
-Ele anotou no caderno. *21:14. A Buchou riu.* E, na coluna da direita, a do Stannard, a do NÃO DITO: *Ela estava com saudade de rir assim.*
+Da outra ponta da mesa, Issei ouviu Rias rir alto. Conhecia aquela risada dos dias bons no clube, antes de tudo começar.
+
+Abriu o caderno. *21:14. A Buchou riu.*
+
+Na coluna da direita, a que aprendera a fazer com Stannard, escreveu sob o título NÃO DITO. *Ela estava com saudade de rir assim.*
 
 ### Quem ficou na porta
 
-Às dez e meia, a festa parou por um segundo.
+Às dez e meia, o salão inteiro parou por um segundo.
 
-Não foi ninguém que mandou parar. Foi a porta. Quem estava perto da porta parou primeiro. Depois quem estava perto de quem estava perto da porta. Uma onda. Como no café da manhã do primeiro dia.
+A pausa começou junto à porta e foi passando de pessoa em pessoa, como no primeiro café da manhã a bordo.
 
-A armadura estava parada na porta do refeitório.
+Slayer estava na entrada do refeitório.
 
-Não entrou. Ficou na porta, de pé, enchendo o vão inteiro, com o Bumblebee agachado do lado de fora atrás dela. Olhando para dentro. Para as mesas. Para a gente em cima das cadeiras. Para a Rory parada no meio do giro, de alabarda no ar. Para a Rias, com o baralho do Soap na mão.
+A armadura ocupava o vão inteiro. Atrás dela, do lado de fora, Bumblebee continuava agachado. O visor passou pelas mesas, pelos convidados em cima das cadeiras, por Rory suspensa no meio de um giro de alabarda e por Rias, com o baralho de Soap na mão.
 
-O Bumblebee desligou a música.
+Bumblebee cortou a música.
 
-O refeitório inteiro ficou em silêncio. Quatrocentas pessoas olhando para a porta.
+Quatrocentas pessoas se viraram em silêncio para a porta.
 
-O Slayer olhou para todo mundo. Um tempo comprido. A Rias sentiu o estômago apertar. Pensou que ele ia mandar todo mundo dormir. Que ia dizer que era tarde. Que ia ficar bravo com o barulho.
+A cada segundo que passava sem que Slayer dissesse nada, Rias sentia o estômago apertar um pouco mais. Deviam ter feito barulho demais, àquela hora da noite. Lá vinha a ordem de ir dormir.
 
 **Slayer:**
 
 — Continuem. Só afastem a alabarda da cozinha. A Rory sabe dançar, mas o teto novo não aguenta outra demonstração.
 
-O Deadpool apareceu ao lado dele com um prato de bolo, sem fazer alarde pela primeira vez naquela noite.
+Pela primeira vez na noite, Deadpool surgiu sem alarde, com um prato de bolo na mão.
 
 **Deadpool:**
 
-— Chefe, quando alguém atravessa a nave inteira até a festa só para dizer uma palavra, o pessoal costuma chamar de reunião com música.
+— Chefe, quando alguém atravessa a nave inteira só pra dar um aviso numa festa, a gente costuma chamar isso de reunião com música.
 
 **Slayer:**
 
@@ -172483,7 +172491,7 @@ O Deadpool apareceu ao lado dele com um prato de bolo, sem fazer alarde pela pri
 
 — É o jeito mais rápido de descobrir se querem que eu pare.
 
-O Slayer olhou para o prato.
+O visor baixou até o prato.
 
 **Slayer:**
 
@@ -172501,7 +172509,7 @@ O Slayer olhou para o prato.
 
 — Recusa registrada. Sem ressentimentos. Quer saber como o Gasper está?
 
-O visor voltou para ele.
+Deadpool recuperou a atenção do comandante.
 
 **Deadpool:**
 
@@ -172511,7 +172519,7 @@ O visor voltou para ele.
 
 — Bom.
 
-O Deadpool deixou o prato numa mesa próxima, ao alcance de quem quisesse pegar. Não insistiu. Por alguns segundos, os dois ficaram olhando a festa. Aí o Deadpool apontou com o queixo para a pista improvisada.
+Deadpool deixou o prato ao alcance de qualquer um na mesa mais próxima. Por alguns segundos assistiu à festa ao lado de Slayer. Depois apontou com o queixo para a pista improvisada.
 
 **Deadpool:**
 
@@ -172525,21 +172533,21 @@ O Deadpool deixou o prato numa mesa próxima, ao alcance de quem quisesse pegar.
 
 — Eu precisava perguntar.
 
-O Bumblebee ligou a música de novo. Mais alta. A Rory terminou o giro. O Soap gritou alguma coisa. E a festa voltou, do jeito que tinha parado, de uma vez.
+Bumblebee aumentou o volume na volta da música. Rory completou o giro, Soap berrou alguma coisa e a festa recomeçou de uma vez.
 
-O Slayer não foi embora.
+Slayer ficou.
 
-Entrou para perguntar a Koneko se a mesa de queda de braço ainda suportava mais uma rodada e avisou Leo de que a cozinha precisava de ajuda com as bandejas. Quando viu Gasper debaixo da mesa, abaixou a cabeça para ouvi-lo pedir outra música ao Bumblebee e disse que era uma boa escolha. Depois voltou à porta, onde podia acompanhar a festa e o corredor. A Rias o encontrou lá mais de uma vez naquela hora.
+Foi perguntar a Koneko se a mesa aguentava mais uma rodada de queda de braço e avisou Leo de que precisavam de ajuda com as bandejas na cozinha. Junto a Gasper, inclinou a cabeça para ouvir o próximo pedido de música e aprovou a escolha. Depois voltou à porta. Dali tinha vista tanto para o salão quanto para o corredor.
 
-Na terceira vez que ela olhou, o Price estava do lado dele, de xícara na mão. Os dois falavam alguma coisa. A Rias não ouvia. Mas viu o Price rir. E viu o capacete do Slayer virar um pouco para o Price, como quem responde.
+Nas duas primeiras vezes que Rias o procurou com os olhos, ele estava sozinho. Na terceira, Price lhe fazia companhia, de xícara na mão. O som da festa encobria a conversa, mas ela viu o capitão rir e o capacete se voltar um pouco para ele em resposta.
 
-Ela largou o baralho e foi até a porta.
+Deixou o baralho na mesa e foi até lá.
 
-Os dois pararam de falar quando ela chegou.
+A conversa cessou quando ela se aproximou.
 
 **Rias:**
 
-— O senhor não entra?
+— O senhor não volta lá pra dentro?
 
 **Slayer:**
 
@@ -172555,13 +172563,13 @@ Os dois pararam de falar quando ela chegou.
 
 **Rias:**
 
-— Elas pararam um segundo. Depois continuaram.
+— As pessoas pararam só um segundo. Depois continuaram.
 
 **Slayer:**
 
 — Porque voltei para cá. Se eu tentar dançar, a nave inteira para para assistir, e o Soap nunca vai me deixar esquecer.
 
-A Rias pensou nisso.
+Rias tentou imaginar a cena.
 
 **Rias:**
 
@@ -172575,7 +172583,7 @@ A Rias pensou nisso.
 
 — Não cansa?
 
-O Slayer ficou quieto. Lá dentro, a Koneko tinha derrubado o Thomas Andre de novo, e o refeitório inteiro gritou.
+Enquanto Slayer pensava, um grito de vitória sacudiu o refeitório. Koneko acabava de vencer Thomas Andre outra vez.
 
 **Slayer:**
 
@@ -172589,17 +172597,17 @@ O Slayer ficou quieto. Lá dentro, a Koneko tinha derrubado o Thomas Andre de no
 
 — Dá para ver todo mundo. Se alguém precisar de ajuda, eu chego primeiro. E, se a Rory tentar entrar na cozinha com aquela alabarda, também.
 
-A Rias olhou para ele. Para a armadura enorme, verde-escura, arranhada, de pé na porta de um refeitório cheio de gente dançando, de gente comendo bolo, de gente cantando música de criança. Tomando conta.
+Rias contemplou os arranhões na enorme armadura verde-escura. Lá dentro, gente de tantos mundos dançava, comia bolo, cantava música de criança. E ali estava ele, tomando conta.
 
-Ela não disse nada. Ficou do lado dele. Do outro lado do Price. Os três na porta, olhando a festa.
+Em silêncio, ocupou o lado livre de Slayer. Agora eram três à porta, assistindo à festa.
 
-Ficaram assim até meia-noite.
+Ficaram até meia-noite.
 
 ### Insônia
 
-O Issei acordou às três e dez da manhã do décimo dia e não conseguiu dormir de novo.
+Às três e dez da manhã do décimo dia, Issei perdeu o sono.
 
-Não era pesadelo. Não era barulho. O quarto do convés quatro estava quieto como sempre, a luz fraca, a janela mostrando a cidade lá embaixo, pequena, acesa. Ele só acordou. E, quando acordou, sentiu uma coisa no braço esquerdo. Um calor. O Ddraig estava acordado.
+Nenhum pesadelo, nenhum barulho. O quarto do convés quatro continuava em silêncio, na penumbra de sempre. Além da janela, Kuoh era um punhado de luzes lá embaixo. Só o calor que sentia no braço esquerdo fugia à rotina. Ddraig estava acordado.
 
 **Issei (baixinho):**
 
@@ -172625,7 +172633,7 @@ Não era pesadelo. Não era barulho. O quarto do convés quatro estava quieto co
 
 *Ele está lá. Na janela grande. Eu sinto daqui.*
 
-O Issei sentou na cama.
+Issei se sentou na cama.
 
 **Issei:**
 
@@ -172633,9 +172641,9 @@ O Issei sentou na cama.
 
 **Ddraig:**
 
-*Faz dez dias que a gente está nessa nave. Ele falou com a menina da espada, de noite. Com o loiro, na ponte. Com a gatinha, na sala de treino. Com você, no poço dos gigantes. Com a sua Buchou, na porta da festa. Um pouco com cada um. Comigo, nunca. E agora ele está lá. Parado. Sozinho.*
+*Já estamos no décimo dia, parceiro. Ele conversou à noite com a menina da espada. Com o loiro, na ponte. Com a gatinha, na sala de treino. Com você, lá no poço dos gigantes. Até com a sua Buchou, na porta da festa. Um pouco com cada um. Comigo, nunca. E agora está lá sozinho.*
 
-O Issei ficou olhando para a mão esquerda.
+Issei ficou olhando para a própria mão.
 
 **Ddraig:**
 
@@ -172647,39 +172655,39 @@ O Issei ficou olhando para a mão esquerda.
 
 **Ddraig:**
 
-*Eu. Eu sou o Dragão Imperador Vermelho, parceiro. Eu já falei com deuses. Eu já falei com o Dragão Branco mais vezes do que gostaria. Eu quero falar com a coisa que tem cheiro de fogo velho e raiva paciente.*
+*Eu, o Dragão Imperador Vermelho. Já conversei com deuses, parceiro. Já falei com o Dragão Branco mais vezes do que gostaria. Agora quero falar com a coisa que tem cheiro de fogo velho e raiva paciente.*
 
-O Issei pensou na marca gasta no chão. Nos dois pés.
+Issei se lembrou dos dois pés marcados no metal diante da janela.
 
-Levantou.
+Saiu da cama.
 
 ### O elevador de noite
 
-O elevador de vidro estava escuro. Só as luzes dos conveses passando pelo tubo, uma por uma, mais fracas do que de dia. O convés seis, com o refeitório vazio. O nove, com a estufa no escuro e a luz amarela apagada. O doze, lá embaixo, com o hangar e o avião coberto pela lona.
+Do elevador de vidro às escuras, Issei espiou o interior do tubo. As luzes dos conveses abaixo do quatro estavam mais fracas à noite. Pensou no refeitório vazio do seis, na estufa do nove sem a luz amarela e, mais abaixo ainda, no doze, no avião coberto pela lona.
 
-O Issei apertou o botão da ponte. Não sabia se a pulseira de visitante deixava. O elevador subiu mesmo assim.
+Apertou o botão da ponte sem saber se a pulseira de visitante lhe dava acesso. A cabine começou a subir.
 
-Ele pensou no Shockwave. Pensou que o Shockwave devia estar vendo. Pensou que, se o Shockwave não quisesse que ele subisse, o elevador não teria subido.
+Shockwave devia estar vendo aquilo. Se quisesse impedir a visita, o elevador nem teria saído do lugar.
 
-As portas abriram.
+As portas se abriram.
 
 ### A janela grande
 
-A ponte estava quase escura.
+A ponte mal tinha mais luz que o elevador.
 
-As telas do painel estavam apagadas, quase todas. Só algumas luzinhas, verdes e azuis, piscando devagar. O Shockwave não estava no lugar dele, entre as colunas. O V não estava no degrau. Não tinha ninguém.
+Entre tantas telas apagadas, piscavam devagar uns poucos pontos verdes e azuis. O espaço de Shockwave entre as colunas estava vazio. O degrau de V também. A ponte parecia deserta.
 
-Quase ninguém.
+Até Issei olhar para a janela.
 
-Na frente da janela grande, de pé, em cima da marca gasta no chão, de costas para o Issei, estava ele.
+De costas para o elevador, os pés encaixados nas marcas gastas, estava Slayer.
 
-A armadura verde-escura. Os ombros largos. O capacete liso. Os braços soltos do lado do corpo. Imóvel. Olhando para baixo. Para a cidade.
+A luz da cidade recortava o capacete liso e os ombros largos da armadura verde-escura. Os braços pendiam imóveis ao longo do corpo.
 
-O Issei parou na saída do elevador. Não conseguiu dar mais um passo. As pernas não deixavam.
+Issei travou na saída da cabine. As pernas não obedeciam.
 
-O Slayer não virou.
+Slayer continuou de costas.
 
-Mas o Issei sabia que ele sabia. Tinha certeza. Do mesmo jeito que tinha certeza de que o Shockwave estava vendo, de algum lugar.
+Ainda assim, Issei tinha tanta certeza de que o comandante percebera sua chegada quanto de que Shockwave o observava de algum lugar.
 
 **Ddraig:**
 
@@ -172693,59 +172701,55 @@ Mas o Issei sabia que ele sabia. Tinha certeza. Do mesmo jeito que tinha certeza
 
 *Consegue. Você encarou um Lorde Fênix. Você encarou o Kokabiel. Você bateu no Vali. Você consegue andar vinte metros até uma janela.*
 
-O Issei respirou fundo. E andou.
+Issei encheu os pulmões e deu o primeiro passo.
 
-Vinte metros. Pelos degraus que desciam para a frente da ponte. Passo por passo. Até ficar a uns três metros das costas da armadura. Do lado direito. Na mesma distância em que ele tinha ficado da marca no chão, no dia em que acenou pela quadragésima segunda vez.
+Venceu os vinte metros um degrau de cada vez. Parou a uns três metros da armadura, à direita, onde dera o quadragésimo segundo aceno.
 
-Parou.
-
-O Slayer continuou olhando para baixo.
+Slayer continuava de olhos na cidade.
 
 ### O Dragão Imperador Vermelho
 
-A joia verde no dorso da mão esquerda do Issei acendeu sozinha. O Issei não chamou. O Ddraig acendeu sozinho, e a voz dele, que normalmente só o Issei ouvia, saiu da joia. Alta. Grave. Para fora. Para a sala inteira.
+Sem que Issei o chamasse, Ddraig acendeu a joia verde no dorso da mão esquerda do parceiro. A voz que Issei costumava ouvir só por dentro saiu da joia e ressoou, grave e poderosa, pela ponte inteira.
 
 **Ddraig:**
 
 — Eu sou Ddraig. O Dragão Imperador Vermelho. Um dos Dois Dragões Celestiais.
 
-O Slayer não se mexeu.
+A armadura permaneceu imóvel.
 
 **Ddraig:**
 
-— Eu conheço o seu cheiro.
+— Eu reconheço o seu cheiro.
 
-Silêncio.
-
-**Ddraig:**
-
-— Faz um mês que eu conheço. Desde o primeiro dia de aula. Desde a primeira semana, quando eu vi a coisa grande no céu. E senti de novo na tarde do Vali, no portão da casa pequena, com o garoto escondido atrás do poste com o pão na mão. E senti no hangar, no dia do avião.
-
-Silêncio.
+Ddraig esperou em vão uma reação.
 
 **Ddraig:**
 
-— Eu vivi muito tempo. Eu briguei com coisas que vocês chamariam de deuses. Eu fui cortado em pedaços e preso numa luva por Deus em pessoa. Eu conheço o cheiro de quase tudo que existe.
+— Conheço desde o primeiro dia de aula, há um mês. Naquela primeira semana vi a coisa enorme no céu. Depois senti o cheiro outra vez, na tarde em que Vali apareceu no portão da casa pequena e o garoto se escondeu atrás do poste com o pão na mão. E de novo no hangar, no dia do avião.
 
-A joia brilhou mais forte.
+Nenhuma resposta.
 
 **Ddraig:**
 
-— Eu não conheço o seu.
+— Vivi muito tempo. Lutei com criaturas que vocês chamariam de deuses. O próprio Deus me fez em pedaços e me prendeu numa luva. Pelo cheiro, sei dizer o que é quase tudo que existe.
 
-O Slayer continuou olhando para a cidade lá embaixo. O Issei achou que ele não ia responder nada. Que ia ficar ali, de costas, como no primeiro dia, e depois virar e ir embora sem dizer nada.
+O verde da joia se intensificou.
 
-Então o capacete se mexeu.
+**Ddraig:**
 
-Não muito. Um pouco. Para o lado. Para o lado do Issei. Não virou o corpo. Só o capacete. A faixa escura onde deviam estar os olhos ficou apontada, de lado, para a mão esquerda do Issei. Para a joia verde.
+— O seu, eu não sei dizer o que é.
 
-E ele falou.
+Issei já se convencia de que o comandante faria como no primeiro dia. Ficaria de costas, olhando a cidade, até resolver ir embora sem uma palavra.
+
+Então o capacete se moveu.
+
+Só o capacete. O suficiente para que a faixa escura do visor apontasse de lado para a joia na mão esquerda de Issei.
 
 **Slayer:**
 
 — Não conhece.
 
-A voz era funda. Grave. Seca. Cansada. A mesma voz do rádio, do hangar, do poço dos gigantes, da porta da festa. Só que, de madrugada, ainda mais baixa.
+Issei reconheceu o tom grave, seco e cansado que ouvira no hangar, no poço dos gigantes e à porta da festa. No silêncio da madrugada, Slayer falava ainda mais baixo.
 
 **Ddraig:**
 
@@ -172767,7 +172771,7 @@ A voz era funda. Grave. Seca. Cansada. A mesma voz do rádio, do hangar, do poç
 
 — Para quê?
 
-O Slayer ficou quieto um tempo. O capacete voltou a olhar para a cidade.
+Antes de responder, Slayer voltou o rosto para a cidade.
 
 **Slayer:**
 
@@ -172775,9 +172779,9 @@ O Slayer ficou quieto um tempo. O capacete voltou a olhar para a cidade.
 
 ### O que o dragão entende
 
-O Ddraig não disse nada por um tempo.
+Por um tempo, Ddraig se calou.
 
-O Issei sentiu, dentro do braço, uma coisa que nunca tinha sentido no Ddraig. Não era medo. O Ddraig não tinha medo. Era outra coisa. Era o jeito que um soldado velho fica quando encontra outro soldado velho, de outra guerra, e reconhece a cara.
+Issei sentiu algo inédito no braço. Levou um instante para distinguir aquilo de medo. Era como ver um velho soldado reconhecer no rosto de outro, vindo de uma guerra diferente, alguma coisa de si.
 
 **Ddraig:**
 
@@ -172791,11 +172795,11 @@ O Issei sentiu, dentro do braço, uma coisa que nunca tinha sentido no Ddraig. N
 
 — E aqui?
 
-O Slayer não respondeu.
+A pergunta ficou no ar.
 
 **Ddraig:**
 
-— Esse mundo tem demônios. A moça de cabelo vermelho é uma. O irmão dela é um dos quatro que mandam neles. O garoto, que me carrega, é servo dela. Demônio também, agora.
+— Aqui também há demônios. A moça de cabelo vermelho é uma. O irmão dela é um dos quatro que governam os demais. O garoto que me carrega é servo dela. Agora é demônio também.
 
 **Slayer:**
 
@@ -172813,27 +172817,27 @@ O Slayer não respondeu.
 
 — Por quê?
 
-O capacete virou de novo. Dessa vez, não para a joia. Para o Issei. Para o rosto do Issei.
+O capacete girou de novo. Dessa vez, passou pela joia e se ergueu até o rosto de Issei.
 
-O Issei sentiu o corpo inteiro gelar.
+Um frio percorreu o corpo do rapaz.
 
-Ele não via nada. Só a faixa escura do visor. Mas sentiu que, do outro lado daquela faixa, alguém estava olhando para ele. Olhando de verdade. Do jeito que o Windsom tinha olhado. Do jeito que o Shockwave tinha olhado no arquivo das fotos.
+A faixa escura escondia tudo. Ainda assim, Issei se sentiu visto. Conhecia aquela atenção de Windsom e do olho de Shockwave ao abrir o arquivo das fotos.
 
-Como quem olha para um garoto que acenou para o céu quarenta e duas vezes.
+Olhavam para ele e viam o garoto dos quarenta e dois acenos.
 
 **Slayer:**
 
 — Não são esses demônios. Eu precisei aprender a diferença antes de confiar em quem mora aqui.
 
-Silêncio.
+Houve uma pausa.
 
 **Slayer:**
 
 — Esses acenam. E têm gente esperando que voltem para casa.
 
-O Issei não conseguiu respirar.
+O ar faltou a Issei.
 
-O Slayer virou o capacete de volta para a janela.
+O visor se voltou para a janela.
 
 **Slayer:**
 
@@ -172841,37 +172845,37 @@ O Slayer virou o capacete de volta para a janela.
 
 ### Ficar
 
-O Issei não foi dormir.
+Issei ficou.
 
-Ficou ali. Três metros do lado da armadura. De frente para a janela grande. Olhando a cidade lá embaixo.
+A três metros de Slayer, virou-se também para a cidade.
 
-Não disse nada. O Ddraig também não disse mais nada. A joia verde apagou devagar, sozinha. O braço voltou ao normal.
+Ddraig não disse mais nada. A luz da joia se apagou aos poucos e o braço voltou ao normal.
 
-O Slayer não mandou ele sair de novo.
+A ordem de ir dormir não se repetiu.
 
-Ficaram os dois ali. O Issei de pijama e chinelo do convés quatro. A armadura verde-escura em cima da marca gasta no chão. Olhando a mesma cidade.
+Um de pijama e chinelos do convés quatro, o outro de armadura verde-escura sobre as marcas no chão, os dois viram Kuoh acordar.
 
-Lá embaixo, uma luz acendeu numa janela. Depois outra. Alguém acordando cedo para trabalhar. Um caminhão de entrega passou numa rua, com o farol fazendo um risco de luz. O mar, do lado, começou a ficar menos preto. Mais azul. Muito devagar.
+Uma janela se iluminou, depois outra. Alguém que precisava sair cedo para trabalhar. Numa rua, os faróis de um caminhão de entregas traçaram um risco de luz. Devagar, o preto do mar foi cedendo lugar ao azul.
 
-Ficaram até o sol nascer.
+Esperaram juntos o nascer do sol.
 
-Quando a primeira luz do dia bateu na janela grande, alaranjada, e encheu a ponte, o Issei piscou. Esfregou os olhos. Olhou para o lado.
+Quando a primeira luz alaranjada atravessou a janela e inundou a ponte, Issei piscou, esfregou os olhos e olhou para o lado.
 
-O Slayer não estava mais lá.
+Slayer tinha sumido.
 
-Só a marca no chão. Os dois pés gastos. E, do lado, onde o Issei estava de pé, nada.
+Ficaram os dois pés gravados no piso.
 
-O Issei olhou para a marca um tempo. Depois olhou para os próprios pés. De chinelo. No metal liso.
+Issei comparou as marcas com o metal liso sob os chinelos.
 
-Pensou que, se ficasse ali muito tempo, muito tempo mesmo, anos, talvez o metal debaixo dos pés dele também ficasse gasto.
+Se passasse tempo suficiente ali, anos talvez, um dia seus pés também deixariam marcas.
 
-Pensou que não se importaria.
+Descobriu que não se importaria.
 
 ### A Rias na porta
 
-Quando voltou para o convés quatro, às seis e pouco, a Rias estava sentada no tapete da sala grande, do lado da janela, de pernas cruzadas, com uma xícara de chá na mão.
+Passava um pouco das seis quando Issei voltou ao convés quatro. Encontrou Rias sentada de pernas cruzadas no tapete da sala grande, perto da janela, com uma xícara de chá na mão.
 
-Ela olhou para ele quando ele entrou. Olhou para o pijama. Para o chinelo. Para a cara.
+Ela examinou o pijama, os chinelos e, por fim, o rosto dele.
 
 **Rias:**
 
@@ -172885,7 +172889,7 @@ Ela olhou para ele quando ele entrou. Olhou para o pijama. Para o chinelo. Para 
 
 — Ele estava lá.
 
-Não era pergunta.
+Pelo tom, Rias já sabia a resposta.
 
 **Issei:**
 
@@ -172899,19 +172903,19 @@ Não era pergunta.
 
 — Com o Ddraig. E comigo. Um pouco.
 
-A Rias pôs a xícara no chão. Levantou.
+Rias deixou a xícara no chão e se pôs de pé.
 
 **Rias:**
 
 — O que ele disse?
 
-O Issei pensou. Pensou em como contar. Não sabia.
+Issei procurou um jeito de contar. Acabou repetindo as palavras do comandante.
 
 **Issei:**
 
 — Que não são esses demônios.
 
-A Rias ficou parada.
+Rias parou onde estava.
 
 **Rias:**
 
@@ -172919,15 +172923,15 @@ A Rias ficou parada.
 
 **Issei:**
 
-— Eu não sei, Buchou. Ele não disse o resto. Ele disse que lá, de onde ele vem, ele ia ao inferno para os demônios pararem. E que pararam. E, quando o Ddraig perguntou por que ele trouxe a nave para cima da gente, ele disse que não são esses demônios.
+— Não sei, Buchou. Ele não completou. Disse que, lá de onde ele vem, ia ao inferno pros demônios pararem. E eles pararam. Quando o Ddraig quis saber por que ele trouxe a nave pra cima da gente, foi isso que ele respondeu. Que não são esses demônios.
 
-Ele olhou para a Rias.
+Issei procurou os olhos dela.
 
 **Issei:**
 
 — E disse que esses acenam.
 
-A Rias não disse nada por um tempo comprido. Depois, sem pegar a xícara, sem dizer nada, foi andando para o trenzinho.
+Depois de um longo silêncio, Rias deixou a xícara onde estava e tomou o caminho da estação.
 
 **Issei:**
 
@@ -172939,65 +172943,65 @@ A Rias não disse nada por um tempo comprido. Depois, sem pegar a xícara, sem d
 
 ### Por que Kuoh
 
-O elevador subiu de novo. A Rias na frente, o Issei atrás, ainda de pijama.
+O elevador subiu pela segunda vez naquela manhã. Rias ia à frente e Issei, ainda de pijama, logo atrás.
 
-A ponte, agora, estava cheia de luz. O sol da manhã entrando pela janela grande. As telas acesas. O Shockwave de volta no lugar dele, entre as colunas, com o olho amarelo virando para eles quando as portas abriram. O V no degrau, com o livro.
+A luz do sol atravessava a janela de ponta a ponta. As telas estavam acesas. Entre as colunas, o olho amarelo de Shockwave se voltou para a cabine assim que as portas se abriram. V lia no degrau habitual.
 
-E, na janela grande, de novo, em cima da marca, de costas, o Slayer.
+E lá estava Slayer outra vez, de costas para eles, os pés sobre as marcas.
 
-A Rias não parou na saída do elevador. Desceu os degraus direto. Rápido. Sem hesitar. Até ficar a três metros dele. Do lado esquerdo. O contrário do Issei.
+Rias cruzou a saída do elevador sem diminuir o passo. Desceu os degraus e parou a três metros dele, à esquerda, do lado oposto ao que Issei escolhera de madrugada.
 
 **Rias:**
 
 — Bom dia.
 
-O Slayer não se mexeu.
+A armadura não se moveu.
 
 **Rias:**
 
-— Eu tenho uma pergunta. Eu fiz para o capitão. Ele disse que não era dele. Fiz para o Arthur. Ele disse que não era dele. Os dois disseram que era sua. Então eu vim fazer para você.
+— Fiz uma pergunta ao capitão e ele disse que não cabia a ele responder. Perguntei ao Arthur e ouvi a mesma coisa. Os dois me mandaram falar com você. Então aqui estou.
 
-Silêncio.
+Ela esperou um instante.
 
 **Rias:**
 
 — Por que Kuoh?
 
-O Shockwave, no fundo, ficou imóvel. O V fechou o livro.
+Ao fundo, Shockwave ficou imóvel. V fechou o livro.
 
-O Slayer ficou muito tempo calado. Tanto tempo que a Rias achou que não ia ter resposta. Que ia ter que perguntar de novo. Como o Price tinha dito. *Funcionou com o avião.*
+O silêncio se estendeu até Rias começar a achar que teria de insistir. Lembrou o conselho de Price. *Funcionou com o avião.*
 
-Ela abriu a boca para perguntar de novo.
+Abriu a boca para repetir a pergunta.
 
 **Slayer:**
 
-— Porque é aqui que pode passar. Encontramos sinais, mas ainda não temos uma data nem uma explicação que eu possa defender diante de vocês. Se eu disser mais do que sei, vocês vão preparar a cidade para o perigo errado.
+— Porque é aqui que pode passar. Encontramos sinais. Ainda não temos uma data, nem uma explicação que eu possa sustentar diante de vocês. Se eu disser mais do que sei, vocês vão preparar a cidade pro perigo errado.
 
-A Rias fechou a boca.
+Rias engoliu a pergunta e fez outra.
 
 **Rias:**
 
 — O que vai passar?
 
-O Slayer não respondeu.
+Slayer permaneceu calado.
 
 **Rias:**
 
 — Quando?
 
-O Slayer não respondeu.
+Também para isso não houve resposta.
 
 **Rias:**
 
 — É perigoso?
 
-O capacete virou. Um pouco. Para ela.
+O capacete se inclinou um pouco na direção dela.
 
 **Slayer:**
 
-— Se acontecer, pode ser perigoso para quem estiver embaixo. Por isso estamos aqui, investigando e preparando rotas de abrigo. Vou dividir com você o que conseguirmos confirmar.
+— Se acontecer, quem estiver embaixo pode correr perigo. É por isso que estamos investigando e preparando rotas de abrigo. Vou compartilhar com você tudo que pudermos confirmar.
 
-A Rias ficou olhando para a faixa escura do visor. Para o reflexo da cidade nela. Para o próprio reflexo, pequeno, de cabelo vermelho, do lado da cidade.
+Na faixa escura do visor, Rias viu Kuoh refletida e, ao lado da cidade, a própria figura pequena, de cabelo vermelho.
 
 **Rias:**
 
@@ -173015,19 +173019,19 @@ A Rias ficou olhando para a faixa escura do visor. Para o reflexo da cidade nela
 
 — Ficar em cima. E conversar com você sobre Kuoh antes de tomar qualquer decisão que afete a cidade.
 
-E virou o capacete de volta para a janela.
+Ele voltou a olhar pela janela.
 
-A Rias entendeu que era tudo o que ele podia afirmar naquele dia. A promessa de compartilhar provas era algo que ela poderia cobrar.
+Era o que Slayer podia afirmar naquele dia. Rias guardou a promessa de dividir as provas com ela. Essa, pelo menos, poderia cobrar.
 
-Ficou parada um tempo. Depois, devagar, fez uma reverência. Pequena. Do jeito que fazia para o pai. E voltou para o elevador.
+Depois de um momento, inclinou a cabeça na breve reverência que costumava fazer ao pai e voltou para o elevador.
 
-O Issei foi atrás dela. Na porta do elevador, virou uma vez.
+Issei a seguiu. Na porta da cabine, olhou para trás.
 
-O Slayer continuava lá. De costas. Olhando a cidade.
+O comandante permanecia de costas, de frente para a cidade.
 
-Mas, na janela, no reflexo do vidro, o Issei viu uma coisa que não tinha visto antes. A mão direita da armadura, solta do lado do corpo, estava fechada. Fechada com força. Como os dedos do Sirzechs dentro do bolso, no primeiro dia, no hangar.
+No reflexo do vidro, porém, Issei percebeu algo que lhe escapara antes. O braço direito da armadura pendia solto, mas a mão estava fechada com força. Lembrou dos dedos de Sirzechs repuxando o tecido do bolso no primeiro dia, no hangar.
 
-As portas do elevador fecharam.
+As portas se fecharam.
 
 **Issei:**
 
@@ -173041,7 +173045,7 @@ As portas do elevador fecharam.
 
 — Ele não sabe tudo. E parece que isso o incomoda mais do que ele mostra.
 
-A Rias olhou para ele.
+Rias se voltou para ele.
 
 **Rias:**
 
@@ -173051,19 +173055,19 @@ A Rias olhou para ele.
 
 — Porque ele fechou a mão quando falou do risco. Como se quisesse ter uma resposta melhor para você.
 
-A Rias ficou quieta o resto da descida. Mas, quando o elevador parou no convés quatro e as portas abriram, ela não saiu logo. Ficou um instante parada, olhando para o tubo de luz por onde eles tinham descido.
+Rias fez o resto da descida em silêncio. Quando a cabine parou no quatro, ainda demorou um instante junto à porta aberta, os olhos no tubo de luz.
 
 **Rias (baixinho):**
 
 — "Ficar em cima."
 
-Depois saiu.
+Saiu da cabine.
 
-Na sala grande, pegou a xícara de chá do chão, já fria, e tomou mesmo assim. E, no caderno do Issei, que estava em cima do sofá, ela escreveu uma linha, com a letra bonita dela, embaixo da última que ele tinha escrito:
+De volta à sala grande, recolheu a xícara do chão e tomou o chá frio. Viu o caderno de Issei sobre o sofá. Abaixo da última anotação dele acrescentou uma linha em sua letra caprichada.
 
 *Pode passar alguma coisa por Kuoh. A Baluarte encontrou sinais e prometeu compartilhar provas. Eles vieram ficar em cima.*
 
-Depois fechou o caderno e não disse mais nada sobre isso o dia inteiro.
+Fechou o caderno. Pelo resto do dia, não voltou ao assunto.
 
 <!-- fim do capítulo 39 -->
 
@@ -173071,71 +173075,71 @@ Depois fechou o caderno e não disse mais nada sobre isso o dia inteiro.
 
 ### A voz velha
 
-O celular do Sirzechs tocou às seis e meia da manhã do décimo segundo dia.
+Às seis e meia da manhã do décimo segundo dia, o celular de Sirzechs tocou.
 
-Ele estava na sala grande do convés quatro, sentado no braço de um sofá, com uma xícara de chá do mercado da esquina na mão, olhando a cidade pela janela enorme. Já estava acordado fazia uma hora. Tinha acordado esperando aquela ligação.
+Fazia uma hora que ele esperava aquela ligação. Sentado no braço de um sofá da sala grande do convés quatro, observava a cidade pela janela, uma xícara de chá do mercado da esquina na mão.
 
-Olhou a tela. Suspirou. Atendeu.
+Conferiu o nome na tela, suspirou e atendeu.
 
 **Sirzechs:**
 
 — Bom dia.
 
-Do outro lado, a mesma voz velha, educada, cheia de pausas compridas, da ligação de duas semanas antes. Só que dessa vez a voz não fez pausa nenhuma. Falou direto. Rápido. Como quem já tinha esperado demais.
+Reconheceu a voz idosa e cortês da última ligação, quase duas semanas antes. Só faltavam as longas pausas. Dessa vez, as palavras saíam atropeladas, como se o homem já tivesse esperado demais.
 
-O Sirzechs ouviu. Não interrompeu. Tomou um gole do chá.
+Sirzechs deixou que ele falasse e bebeu um gole de chá.
 
-Do outro lado da sala, a Rias, que tinha acordado cedo também e estava sentada no tapete com o caderno do Issei no colo, parou de ler. Ficou olhando para o irmão. O Sirzechs não sorria. Ela conhecia aquela cara. Era a cara que ele fazia nas reuniões dos quatro Satãs, quando alguém falava muito tempo e ele já sabia o que ia responder.
+Na outra ponta da sala, Rias parou de ler. Também madrugara e estava sentada no tapete, com o caderno de Issei no colo. Conhecia aquela expressão séria do irmão das reuniões dos quatro Satãs. Alguém ainda tinha muito a dizer e Sirzechs já sabia o que ia responder.
 
 **Sirzechs:**
 
 — Eu entendo.
 
-Pausa.
+A voz retomou o fôlego.
 
 **Sirzechs:**
 
-— Eu sei que eu disse duas semanas. Fazem doze dias. Eu ainda tenho dois.
+— Sim, eu pedi duas semanas. Faz doze dias. Ainda tenho dois.
 
-Pausa mais curta.
+Dessa vez a réplica foi curta.
 
 **Sirzechs:**
 
 — As famílias podem esperar dois dias. Esperaram um mês pela festa.
 
-A voz do outro lado falou mais alto. O Sirzechs afastou o celular um pouco da orelha. A Rias conseguiu ouvir pedaços. "...o Lorde Gremory..." "...as famílias..." "...ninguém sabe onde o senhor está..." "...dizem que o senhor sumiu dentro de uma coisa no céu..."
+O volume subiu tanto que Sirzechs afastou o celular da orelha. Rias conseguiu pescar alguns trechos. “...o Lorde Gremory...” “...as famílias...” “...ninguém sabe onde o senhor está...” “...dizem que o senhor sumiu dentro de uma coisa no céu...”
 
-O Sirzechs pôs o celular de volta na orelha.
+Sirzechs tornou a encostar o aparelho ao ouvido.
 
 **Sirzechs:**
 
 — Quem disse isso?
 
-A voz respondeu alguma coisa.
+A resposta não chegou até Rias.
 
 **Sirzechs:**
 
 — Ah. Entendo. Então o boato chegou.
 
-Ele ficou um tempo quieto. Olhando para a janela. Para a cidade. Para o céu em volta, que de lá de dentro não parecia céu nenhum, parecia só luz.
+Pela janela, Sirzechs contemplou Kuoh e a claridade em volta. Dali de dentro, o céu parecia feito só de luz.
 
-Depois sorriu. Devagar. Um sorriso que a Rias também conhecia, e que era pior que a cara séria. Era o sorriso de quando ele tinha uma ideia.
+Um sorriso foi se abrindo devagar. Para Rias, aquele era um sinal ainda pior. O irmão tivera uma ideia.
 
 **Sirzechs:**
 
 — Diga às famílias que eu volto em três dias. Com a minha irmã. E com convidados.
 
-Pausa. A voz do outro lado perguntou alguma coisa.
+Pela primeira vez na conversa, a voz do outro lado fez uma longa pausa antes de pedir que ele repetisse.
 
 **Sirzechs:**
 
-— Convidados. Sim. Prepare o castelo. Prepare o salão grande. E avise o meu pai que ele vai precisar olhar para cima.
+— Convidados, sim. Prepare o castelo e o salão grande. Ah, e avise meu pai que ele vai precisar olhar pra cima.
 
-E desligou antes de ouvirem o resto.
+Desligou antes que viesse outra pergunta.
 
 ### A ideia
 
-A Rias levantou do tapete.
+Rias se levantou do tapete.
 
 **Rias:**
 
@@ -173149,11 +173153,11 @@ A Rias levantou do tapete.
 
 — "Convidados"?
 
-O Sirzechs pôs a xícara no braço do sofá.
+Sirzechs apoiou a xícara no braço do sofá.
 
 **Sirzechs:**
 
-— O Submundo está perguntando onde eu estou. Já tem gente dizendo que eu sumi dentro de uma coisa no céu. Um desses boatos chega ao lugar errado, e alguém resolve mandar gente para Kuoh para descobrir sozinho. Eu já disse que não quero ninguém em Kuoh sem eu chamar. Mas eu não vou conseguir segurar isso para sempre.
+— O Submundo inteiro quer saber onde eu me meti. Já corre o boato de que desapareci dentro de uma coisa no céu. Basta isso chegar aos ouvidos errados e alguém vai mandar gente a Kuoh pra investigar por conta própria. Deixei claro que só quero alguém lá quando eu chamar. Não sei quanto tempo ainda consigo sustentar essa ordem.
 
 **Rias:**
 
@@ -173161,9 +173165,9 @@ O Sirzechs pôs a xícara no braço do sofá.
 
 **Sirzechs:**
 
-— Então eu pensei. Se eles querem saber onde eu estou, eu mostro.
+— Então pensei em mostrar a eles onde estou.
 
-A Rias ficou parada.
+Rias parou a meio caminho do sofá.
 
 **Rias:**
 
@@ -173171,7 +173175,7 @@ A Rias ficou parada.
 
 **Sirzechs:**
 
-— Eu quero convidar a Baluarte para o Submundo. É diferente. A festa foi adiada por causa disso aqui. Nada mais justo do que os responsáveis pelo adiamento irem à festa.
+— Quero convidar a Baluarte. A decisão é deles. Tivemos que adiar a festa por causa de tudo isso. Acho justo que os responsáveis pelo adiamento compareçam.
 
 **Rias:**
 
@@ -173189,7 +173193,7 @@ A Rias ficou parada.
 
 — Em cima do castelo, se couber.
 
-A Rias abriu a boca. Fechou. Abriu de novo.
+Rias precisou de duas tentativas para encontrar as palavras.
 
 **Rias:**
 
@@ -173197,15 +173201,15 @@ A Rias abriu a boca. Fechou. Abriu de novo.
 
 **Sirzechs:**
 
-— Você alugou um avião de guerra pintado de cinza para entrar aqui pela porta dos fundos. Eu só estou seguindo o exemplo da família.
+— Você me fez alugar um avião de guerra cinza pra entrar aqui pela porta dos fundos. Estou seguindo o exemplo da família.
 
-A Rias não conseguiu responder. Porque era verdade.
+Contra aquilo, Rias não tinha argumento.
 
 ### O Price
 
-O Price ouviu a ideia às sete e quinze, na sala dele, com o chá na mão.
+Às sete e quinze, Sirzechs já tinha exposto a ideia a Price na sala do capitão.
 
-Não disse nada no começo. Ficou olhando para o Sirzechs por cima da xícara, com aquela cara de quem pesa tudo antes de abrir a boca.
+O capitão o estudava por cima da xícara, pesando cada palavra.
 
 **Price:**
 
@@ -173221,19 +173225,19 @@ Não disse nada no começo. Ficou olhando para o Sirzechs por cima da xícara, c
 
 **Sirzechs:**
 
-— Para uma festa. A dos jovens demônios. As famílias, os herdeiros, os servos deles. Uma reunião. Discursos chatos. Comida boa. Muita gente bem vestida olhando para muita gente bem vestida.
+— A festa dos jovens demônios. As famílias se reúnem com os herdeiros e os servos deles. Discursos chatos, comida boa e muita gente bem vestida olhando pra outra gente bem vestida.
 
 **Price:**
 
 — E para mostrar ao seu povo que o Lúcifer não sumiu.
 
-O Sirzechs sorriu.
+Sirzechs abriu um sorriso.
 
 **Sirzechs:**
 
 — Isso também.
 
-O Price pôs a xícara no pires.
+A xícara de Price voltou ao pires.
 
 **Price:**
 
@@ -173255,11 +173259,11 @@ O Price pôs a xícara no pires.
 
 — E não gosta de demônio.
 
-O Sirzechs ficou quieto um instante.
+Sirzechs hesitou pela primeira vez.
 
 **Sirzechs:**
 
-— O rei de demônios me disse que ele ia ao inferno para eles pararem.
+— Anos me contou que ele ia ao inferno. Pelo que entendi, era pra fazer os demônios pararem.
 
 **Price:**
 
@@ -173269,7 +173273,7 @@ O Sirzechs ficou quieto um instante.
 
 — Todo mundo me diz isso.
 
-O Price levantou. Pegou o chapéu do gancho da parede. Pôs na cabeça.
+Price se levantou, tirou o chapéu do gancho na parede e o pôs na cabeça.
 
 **Price:**
 
@@ -173277,21 +173281,21 @@ O Price levantou. Pegou o chapéu do gancho da parede. Pôs na cabeça.
 
 ### A ponte
 
-Subiram todos. O Price na frente. O Sirzechs do lado dele. A Rias atrás. Depois o Issei, a Akeno, o Kiba, a Koneko, a Xenovia, a Asia, o Gasper, o Azazel. Ninguém tinha chamado o resto do grupo. Mas, quando o Price e o Sirzechs passaram pela sala grande indo para o elevador, todo mundo levantou e foi atrás sem perguntar.
+Quando Price e Sirzechs atravessaram a sala grande a caminho do elevador, Rias foi atrás. Sem que ninguém precisasse chamar, levantaram-se também Issei, Akeno, Kiba, Koneko, Xenovia, Asia, Gasper e Azazel. Subiram todos juntos.
 
-Na ponte, o Shockwave estava no lugar dele, entre as colunas. O V no degrau, com o livro. O Arthur estava lá também, perto do painel, com a Sylvie no ombro, como se soubesse que alguma coisa ia acontecer. Provavelmente sabia. A Sylvie sempre sabia.
+Na ponte, Shockwave ocupava seu lugar entre as colunas. V lia no degrau. Junto ao painel, Arthur esperava com Sylvie no ombro, como se já soubesse que vinha alguma coisa por aí. Provavelmente sabia. Sylvie sempre sabia.
 
-E, na janela grande, de pé em cima da marca gasta no chão, de costas, o Slayer.
+Diante da janela, de costas para eles, Slayer ocupava as duas marcas gastas no piso.
 
-O Price desceu os degraus até ficar a três metros dele. O Sirzechs desceu junto e parou do lado do Price. O resto ficou mais atrás, nos degraus.
+Price e Sirzechs desceram lado a lado até ficarem a três metros da armadura. Os demais se distribuíram pelos degraus atrás deles.
 
 **Price:**
 
 — Chefe. O presidente deles tem um pedido.
 
-O Slayer não se mexeu.
+Slayer continuou de costas.
 
-O Price olhou para o Sirzechs. O Sirzechs entendeu que era a vez dele.
+Um olhar de Price passou a palavra a Sirzechs.
 
 ### O pedido
 
@@ -173299,35 +173303,35 @@ O Price olhou para o Sirzechs. O Sirzechs entendeu que era a vez dele.
 
 — Bom dia.
 
-Silêncio.
+A saudação ficou sem resposta.
 
 **Sirzechs:**
 
-— Eu sou Sirzechs Lucifer. Um dos quatro que governam o Submundo. Irmão da moça de cabelo vermelho que estendeu a mão para o senhor no hangar e ficou com a mão no ar.
+— Sirzechs Lucifer, um dos quatro governantes do Submundo. Também sou irmão da moça de cabelo vermelho que estendeu a mão pro senhor no hangar e acabou com a mão no ar.
 
-Silêncio.
-
-**Sirzechs:**
-
-— Antes de a minha irmã alugar um avião para vir até aqui, ela ia para casa. Para o Submundo. Para uma festa. Uma reunião das famílias de demônios, onde os herdeiros jovens se apresentam. A festa foi adiada. Por minha causa. Porque eu vim para cá.
-
-O Sirzechs pôs as mãos nos bolsos.
+Nem a lembrança do hangar arrancou uma reação da armadura.
 
 **Sirzechs:**
 
-— As famílias estão perguntando onde eu estou. Já tem boato de que eu sumi dentro de uma coisa no céu. Daqui a pouco alguém resolve vir descobrir sozinho, e esse alguém não vai ter canhão vazio, nem brasão pintado à mão na porta.
+— Antes de me pedir um avião pra vir até aqui, minha irmã estava de partida pra casa. Ia ao Submundo participar da festa em que as famílias de demônios apresentam seus jovens herdeiros. Tivemos de adiar a reunião por minha causa. Eu vim pra cá.
 
-Ele parou. Escolheu as próximas palavras com cuidado.
+Sirzechs enfiou as mãos nos bolsos.
 
 **Sirzechs:**
 
-— Então eu queria convidar vocês. Para irem ao Submundo comigo. Para a festa. Como convidados do Lúcifer. Como convidados da casa Gremory.
+— Agora as famílias querem saber onde estou. Dizem até que sumi dentro de uma coisa no céu. Logo alguém vai querer conferir de perto. E duvido que venha com os canhões vazios e um brasão pintado à mão junto à porta.
 
-A ponte ficou em silêncio.
+Escolheu com cuidado as palavras seguintes.
 
-O Slayer continuou de costas, olhando a cidade lá embaixo. Tanto tempo que a Rias, nos degraus, começou a achar que não ia ter resposta nenhuma.
+**Sirzechs:**
 
-Então o capacete se mexeu. Um pouco. Para o lado. Para o Sirzechs.
+— Gostaria que fossem comigo ao Submundo. Que comparecessem à festa como convidados do Lúcifer e da casa Gremory.
+
+Ninguém na ponte se adiantou a responder.
+
+Dos degraus, Rias viu o comandante continuar a contemplar Kuoh por tanto tempo que começou a perder a esperança de ouvi-lo.
+
+Por fim, o capacete se voltou um pouco na direção do irmão.
 
 **Slayer:**
 
@@ -173345,27 +173349,25 @@ Então o capacete se mexeu. Um pouco. Para o lado. Para o Sirzechs.
 
 — Lugar de demônio.
 
-O Slayer ficou quieto mais um instante. Quando falou, a voz perdeu a leveza que tivera na festa.
+Quando Slayer voltou a falar, não havia na voz dele nenhum vestígio da leveza da festa.
 
 **Slayer:**
 
 — Se for o que eu estou pensando, eu já fui.
 
-Silêncio.
+Sirzechs esperou que ele prosseguisse.
 
 **Slayer:**
 
 — Mais de uma vez.
 
-Silêncio.
-
 **Slayer:**
 
 — Não foi legal.
 
-O Sirzechs não disse nada. A Rias, nos degraus, prendeu a respiração. O Issei sentiu o Ddraig se mexer dentro do braço, atento.
+Rias prendeu a respiração. Ao lado dela, Issei sentiu Ddraig se mexer no braço, atento. Sirzechs não abriu a boca.
 
-O capacete virou de volta para a janela.
+O capacete tornou a se voltar para a janela.
 
 **Slayer:**
 
@@ -173373,43 +173375,43 @@ O capacete virou de volta para a janela.
 
 ### Depois da frase
 
-Ninguém soube o que dizer.
+Por alguns instantes, ninguém encontrou uma resposta para aquilo.
 
-O Azazel foi o primeiro a fazer barulho. Uma risada curta, nervosa, pelo nariz, que ele tentou segurar e não conseguiu. A Akeno deu um cutucão nele com o cotovelo.
+Azazel tentou segurar o riso. Escapou-lhe pelo nariz um som curto, nervoso, que lhe valeu uma cotovelada de Akeno.
 
-O Price tirou o chapéu e passou a mão no cabelo. Pôs o chapéu de volta.
+Price tirou o chapéu, alisou o cabelo e tornou a cobri-lo.
 
-O Sirzechs ficou parado. Com as mãos nos bolsos. Olhando para as costas da armadura. A Rias viu, de onde estava, que os dedos dele estavam fechados dentro do bolso de novo. Como no primeiro dia, no hangar.
+Sirzechs não tirava os olhos das costas do comandante. Mesmo dali, Rias viu o tecido dos bolsos repuxado sobre os dedos fechados do irmão. Igualzinho ao primeiro dia no hangar.
 
-Depois, devagar, ele tirou as mãos dos bolsos.
+Então, devagar, ele tirou as mãos dos bolsos.
 
 **Sirzechs:**
 
 — Eu acredito.
 
-O Slayer não respondeu.
+A armadura continuou imóvel.
 
 **Sirzechs:**
 
-— Eu acredito que o senhor já foi a um lugar de demônios e que não foi legal para eles. O rei de demônios me contou. Eu não duvido de nenhuma palavra.
+— Acredito que o senhor já esteve num lugar habitado por demônios e que a visita não foi nada boa pra eles. Ouvi o relato do rei dos demônios. Não duvido de uma palavra.
 
-Ele deu um passo à frente. Só um.
-
-**Sirzechs:**
-
-— Mas eu queria pedir uma coisa. Antes de o senhor dizer não.
-
-O capacete não virou. Mas a Rias teve a impressão de que ele estava ouvindo. Mais do que antes.
+Avançou um único passo.
 
 **Sirzechs:**
 
-— Me deixa explicar o que é o meu Submundo. Não o seu. O meu. Depois o senhor decide.
+— Antes que o senhor recuse o convite, queria pedir uma coisa.
 
-O silêncio durou muito tempo.
+Embora o capacete continuasse voltado para a cidade, Rias teve a impressão de que Slayer escutava com atenção redobrada.
 
-Depois, sem virar, o Slayer levantou a mão direita. Um gesto pequeno. Com dois dedos. Na direção do Price.
+**Sirzechs:**
 
-O Price entendeu. O Issei viu no rosto dele.
+— Me deixe explicar o que é o meu Submundo. O meu. Depois o senhor decide.
+
+A espera voltou a se alongar.
+
+Sem se virar, Slayer ergueu a mão direita e fez um gesto mínimo com dois dedos na direção do capitão.
+
+Pelo rosto de Price, Issei viu que a mensagem chegara inteira.
 
 **Price:**
 
@@ -173421,9 +173423,9 @@ O Price entendeu. O Issei viu no rosto dele.
 
 ### Os degraus
 
-Quando o grupo voltou para o elevador, a Rias ficou para trás. Parou nos degraus, no meio da ponte, olhando para as costas da armadura.
+Na volta ao elevador, Rias deixou o grupo passar. Ficou a meio caminho da subida, olhando para a armadura diante da janela.
 
-O Arthur chegou do lado dela. Com a Sylvie no ombro.
+Arthur parou ao lado dela, Sylvie ainda no ombro.
 
 **Rias:**
 
@@ -173437,15 +173439,15 @@ O Arthur chegou do lado dela. Com a Sylvie no ombro.
 
 — Isso é bom?
 
-O Arthur pensou.
+Arthur pensou antes de responder.
 
 **Arthur:**
 
-— Quando ele não quer uma coisa, ele não diz nada. Vira as costas e vai embora. Como faz com o Gilgamesh toda vez que ele pede trono novo. Dessa vez ele ficou. E mandou o capitão marcar hora.
+— Quando ele não quer, dá as costas e vai embora sem dizer nada. Acontece toda vez que Gilgamesh pede um trono novo. Hoje ele ficou. E mandou o capitão marcar hora.
 
 *Ele está curioso*, disse a Sylvie na cabeça do Arthur. *Faz muito tempo que eu não vejo ele curioso.*
 
-O Arthur não repetiu aquilo para a Rias. Mas sorriu.
+Arthur guardou o comentário para si. O sorriso escapou.
 
 **Rias:**
 
@@ -173463,11 +173465,11 @@ O Arthur não repetiu aquilo para a Rias. Mas sorriu.
 
 — Que amanhã vai ser interessante.
 
-A Rias olhou para o dragão pequeno. A Sylvie abriu um olho dourado e fechou de novo. Como quem pisca.
+Rias olhou para Sylvie. Um olho dourado se abriu e tornou a se fechar, quase uma piscadela.
 
 ### O Azazel e o Price
 
-Naquela tarde, o Azazel foi tomar chá na sala do Price sem ser convidado. Sentou no sofá gasto, cruzou as pernas e esperou a chaleira apitar.
+À tarde, Azazel se convidou para o chá na sala de Price. Acomodou-se no sofá gasto, cruzou as pernas e esperou pelo apito da chaleira.
 
 **Azazel:**
 
@@ -173489,7 +173491,7 @@ Naquela tarde, o Azazel foi tomar chá na sala do Price sem ser convidado. Sento
 
 — Você estava lá? Quando ele foi?
 
-O Price serviu o chá. Passou a xícara. Esperou o Azazel pegar.
+Price serviu o chá e só respondeu quando Azazel já tinha a xícara na mão.
 
 **Price:**
 
@@ -173499,17 +173501,17 @@ O Price serviu o chá. Passou a xícara. Esperou o Azazel pegar.
 
 — E foi como?
 
-O Price sentou na cadeira dele. Tirou o chapéu. Pôs no joelho. Ficou olhando para a janela pequena, quadrada, para o céu, um tempo comprido.
+O capitão se acomodou na cadeira, tirou o chapéu e o deixou no joelho. Passou um bom tempo contemplando o pedaço de céu emoldurado pela janela quadrada.
 
 **Price:**
 
 — Foi como ver uma tempestade andando contra o vento.
 
-O Azazel não disse nada.
+Azazel esperou pelo resto.
 
 **Price:**
 
-— Eu não vou contar mais que isso. Não é meu para contar. Mas eu vou te dizer uma coisa, porque você tomou três chás na minha casa e não roubou nenhuma xícara.
+— Essa história cabe a ele contar. Mas, como você já tomou chá três vezes na minha casa sem roubar uma única xícara, vou te dizer uma coisa.
 
 **Azazel:**
 
@@ -173519,19 +173521,19 @@ O Azazel não disse nada.
 
 — Eu sei. Eu contei as xícaras toda vez.
 
-O Azazel riu. O Price não.
+Só Azazel riu.
 
 **Price:**
 
-— Os demônios de lá não pediram para ele ir. Não convidaram. Não deram chá. Não pintaram brasão na porta. Eles foram até o mundo dele e começaram a comer gente. Ele foi atrás.
+— Os demônios de lá não mandaram convite, não serviram chá, não pintaram brasão nenhum na porta. Foram ao mundo dele e começaram a comer gente. Ele foi atrás.
 
-Ele pôs o chapéu de volta.
+Price recolocou o chapéu.
 
 **Price:**
 
-— O presidente de vocês está fazendo uma coisa que ninguém fez com ele em muito tempo. Está convidando. Isso conta. Eu não sei quanto. Mas conta.
+— Faz muito tempo que ninguém oferece a ele o que o presidente de vocês ofereceu hoje de manhã. Um convite. Não sei quanto isso pesa, mas pesa.
 
-O Azazel olhou para a xícara. Chá do mercado da esquina.
+Azazel baixou os olhos para o chá do mercado da esquina.
 
 **Azazel:**
 
@@ -173549,13 +173551,13 @@ O Azazel olhou para a xícara. Chá do mercado da esquina.
 
 — Garantir o quê?
 
-O Azazel pensou. Não soube responder. Tomou o chá.
+Azazel procurou uma resposta. Acabou tomando o chá.
 
 ### A nave fica sabendo
 
-A notícia de que talvez a nave fosse para o Submundo correu a Infinity em quarenta minutos. Era um recorde. O Soap disse que o recorde anterior era a vez que o Kratos riu, e que ninguém tinha certeza se tinha sido riso ou tosse.
+Muito antes do chá de Azazel, a possibilidade de uma viagem ao Submundo já tinha dado a volta à Infinity. Quarenta minutos, um recorde. Segundo Soap, a marca anterior pertencia ao dia em que Kratos rira. E até hoje ninguém sabia ao certo se fora riso ou tosse.
 
-No refeitório do convés seis, na hora do almoço, não se falava de outra coisa.
+Na hora do almoço, no refeitório do seis, a viagem era o único assunto.
 
 **Dante:**
 
@@ -173577,7 +173579,7 @@ No refeitório do convés seis, na hora do almoço, não se falava de outra cois
 
 — Então eu levo.
 
-Na mesa da JULIETT, o Tatsuya já estava fazendo conta num guardanapo. A Miyuki lia por cima do ombro dele.
+Na mesa da JULIETT, Miyuki acompanhava por cima do ombro do irmão as contas que Tatsuya fazia num guardanapo.
 
 **Miyuki:**
 
@@ -173595,7 +173597,7 @@ Na mesa da JULIETT, o Tatsuya já estava fazendo conta num guardanapo. A Miyuki 
 
 — Não sei. Ninguém sabe como é o céu de lá. Ainda.
 
-Do lado deles, a Erika batia o garfo na mesa.
+Ao lado deles, Erika marcava o ritmo da impaciência com o garfo no tampo da mesa.
 
 **Erika:**
 
@@ -173617,13 +173619,13 @@ Do lado deles, a Erika batia o garfo na mesa.
 
 — Eu disse.
 
-Na mesa da MIKE, o Raleigh tinha levantado a mão.
+Na mesa da MIKE, Raleigh levantou a mão.
 
 **Raleigh:**
 
 — Dá para levar um Jaeger?
 
-O Chuck Hansen, do lado, bateu na mesa.
+A pergunta bastou para Chuck Hansen bater na mesa.
 
 **Chuck:**
 
@@ -173637,17 +173639,17 @@ O Chuck Hansen, do lado, bateu na mesa.
 
 — Por que não?
 
-Lá do fundo do refeitório, de pé na porta, uma voz grave, calma, que quase nunca descia, respondeu.
+Uma voz grave e tranquila respondeu da entrada do refeitório. Raramente se ouvia aquela voz ali.
 
 **Pentecost:**
 
 — Porque é uma festa, senhor Hansen.
 
-O refeitório inteiro ficou quieto. O Marechal Pentecost estava na porta, de terno, de mãos para trás. Ele não tinha descido do poço dos Jaegers em uma semana inteira.
+O salão se calou. De terno, mãos às costas, o marechal Pentecost ocupava a entrada. Fazia uma semana que não saía do poço dos Jaegers.
 
 **Pentecost:**
 
-— Os Jaegers ficam. Se o comandante decidir ir, nós vamos como convidados. Convidado não leva oitenta metros de aço para a casa dos outros.
+— Os Jaegers ficam. Se o comandante aceitar, vamos como convidados. E convidado não leva oitenta metros de aço pra casa dos outros.
 
 **Chuck:**
 
@@ -173661,9 +173663,9 @@ O refeitório inteiro ficou quieto. O Marechal Pentecost estava na porta, de ter
 
 — Sim, senhor!
 
-O Pentecost foi embora. O Chuck sentou, contente. O Max, debaixo da mesa, latiu.
+Pentecost se retirou. Chuck voltou a se sentar, satisfeito. Debaixo da mesa, Max latiu.
 
-Na mesa da DELTA, a Rory já estava escolhendo roupa.
+Na mesa da DELTA, Rory já passara à escolha do traje.
 
 **Rory:**
 
@@ -173685,7 +173687,7 @@ Na mesa da DELTA, a Rory já estava escolhendo roupa.
 
 — Eu sei. Eu sinto. Eu sou semideusa. A gente vai.
 
-A Lelei, do lado, anotou alguma coisa no caderno minúsculo. A Tuka espiou e leu em voz alta.
+Lelei fez uma anotação no caderninho. Tuka se inclinou para espiar e leu em voz alta.
 
 **Tuka:**
 
@@ -173695,7 +173697,7 @@ A Lelei, do lado, anotou alguma coisa no caderno minúsculo. A Tuka espiou e leu
 
 — Oitenta e oito. Agora que o Pentecost desceu.
 
-No canto mais escuro do refeitório, os da SIERRA tinham juntado duas mesas e estavam discutindo alto, em quatro línguas. O Thomas Andre queria ir. O Liu Zhigang queria ir. O Christopher Reed achava que alguém tinha que ficar. O Lennart dizia que ia de qualquer jeito, só para ver. O Choi Jong-In perguntava ao Jin-Woo o que ele achava. O Baek Yoonho não dizia nada, só cheirava o ar, como se o Submundo pudesse ter cheiro dali.
+No canto mais escuro do refeitório, a SIERRA juntara duas mesas para debater a questão aos gritos em quatro línguas. Thomas Andre e Liu Zhigang queriam ir. Christopher Reed insistia que alguém tinha de ficar. Lennart iria de qualquer jeito, nem que fosse só pra ver. Baek Yoonho farejava o ar como se pudesse sentir dali o cheiro do Submundo. Choi Jong-In quis ouvir a opinião de Jin-Woo.
 
 **Jin-Woo:**
 
@@ -173705,7 +173707,7 @@ No canto mais escuro do refeitório, os da SIERRA tinham juntado duas mesas e es
 
 — Ela quem?
 
-O Jin-Woo apontou com o queixo para a outra ponta do refeitório. Para a Koneko, sentada com a Shea, comendo sobremesa, na décima quarta bandeja da revanche.
+Com o queixo, Jin-Woo indicou a outra ponta do refeitório. Koneko e Shea ainda levavam a revanche a sério. Dividiam a décima quarta bandeja de sobremesas.
 
 **Thomas Andre:**
 
@@ -173715,17 +173717,21 @@ O Jin-Woo apontou com o queixo para a outra ponta do refeitório. Para a Koneko,
 
 — O cavaleiro gosta dela. Ele não gosta de quase ninguém.
 
-Na porta do salão de pedra, lá no meio da nave, o Titus perguntou ao homem de azul e dourado se os demônios do outro lado eram hereges. O homem de azul e dourado pensou muito tempo e disse que ia decidir quando visse. O Titus disse que ia decidir também. Os dois foram limpar as armas.
+À porta do salão de pedra, Titus quis saber do homem de azul e dourado se os demônios do outro lado eram hereges. Depois de muito pensar, o homem decidiu que esperaria até vê-los. Titus faria o mesmo. Foram os dois limpar as armas.
 
-Na ponte, o Hajime, de pés em cima do painel, mandou uma mensagem de uma linha para toda a frota de fora, a ROMEO, do outro lado da porta deles: *Pode ser que a gente mude de endereço por uns dias. Fiquem onde estão.* A resposta veio em meia hora, de setenta navios ao mesmo tempo: *Entendido. Tragam foto.*
+Na ponte, de pés no painel, Hajime avisou a ROMEO, a frota que ficava do outro lado da porta. *Pode ser que a gente mude de endereço por uns dias. Fiquem onde estão.*
 
-Nas asas da nave, os pilotos da ECHO, FOXTROTT, GOLF e HOTEL discutiam quem ia pousar primeiro no céu de outro mundo. O capitão Nagumo disse que ninguém ia pousar em céu nenhum. Os da FOXTROTT disseram que, se fossem, iam fazer a curva mais fechada da história. Os da HOTEL disseram que iam parar no ar de novo. Os da GOLF disseram que o A-10 aguentava qualquer céu. Os da ECHO não disseram nada, porque eram os que ficavam invisíveis, e acharam que ninguém ia perceber se eles fossem.
+Meia hora depois, setenta navios responderam ao mesmo tempo. *Entendido. Tragam foto.*
 
-Na garagem do quarenta, a mecânica da CHARLIE mandou o Soap não chegar perto de carro nenhum até segunda ordem.
+Nas asas da Infinity, os pilotos da ECHO, FOXTROTT, GOLF e HOTEL já disputavam a ordem de pouso no céu de outro mundo. Nagumo avisou que ninguém ia pousar em céu nenhum.
 
-No salão da QUEBEC, a Iroha pôs todas as God Arcs para comer mais cedo, para o caso de viagem.
+Se fossem, insistiu a FOXTROTT, fariam a curva mais fechada da história. A HOTEL prometeu parar no ar outra vez. Para a GOLF, o A-10 aguentava qualquer céu. Os da ECHO guardaram silêncio. Ficavam invisíveis mesmo. Quem ia notar se fossem?
 
-No refeitório, o Kojou Akatsuki dormia na mesa da KILO, de cabeça em cima dos braços, e a Yukina do lado, de lança no estojo, tomava chá olhando para ele. A Asagi, do outro lado, já tinha aberto uma tela com o mapa de um lugar que nenhum deles conhecia. Um mapa velho. Escaneado. De um céu roxo.
+No convés quarenta, a mecânica da CHARLIE proibiu Soap de chegar perto de qualquer carro até segunda ordem.
+
+Na QUEBEC, por via das dúvidas, Iroha adiantou a refeição de todas as God Arcs.
+
+De volta à mesa da KILO, no refeitório, Kojou Akatsuki dormia de cabeça apoiada nos braços. Yukina, com a lança guardada no estojo, vigiava o sono dele enquanto tomava chá. Do outro lado da mesa, Asagi examinava a cópia digitalizada de um mapa antigo. Um lugar que nenhum deles conhecia, sob um céu roxo.
 
 **Asagi:**
 
@@ -173739,19 +173745,19 @@ No refeitório, o Kojou Akatsuki dormia na mesa da KILO, de cabeça em cima dos 
 
 — Não. Achei educado.
 
-E, no balcão alto do refeitório, o Gilgamesh pediu, em voz alta, para ninguém em especial, um trono novo para a viagem. Ninguém respondeu. O Dante jogou para ele uma fatia de pizza. Ele pegou no ar. E comeu.
+Lá do alto do balcão, Gilgamesh proclamou a necessidade de um trono novo para a viagem. Como de costume, ninguém respondeu. Dante lhe atirou uma fatia de pizza. O rei a apanhou no ar e comeu.
 
 ### O morcego e a armadura
 
-Naquela tarde, o Gasper saiu do quarto sozinho, sem a Asia, sem o Issei, sem caixa, e foi até o fim do corredor do convés quatro, onde tinha a janela redonda que dava para o céu.
+Naquela tarde, Gasper percorreu sozinho o corredor do convés quatro até a janela redonda. Não levou a caixa nem chamou Asia ou Issei.
 
-Ele não sabia direito por que tinha ido. Só sabia que estava com medo e que a janela era o lugar onde o medo ficava menor.
+Não tinha planejado ir até lá. Estava com medo e, perto daquela janela, o medo costumava diminuir.
 
-Ficou ali uns dez minutos, olhando para baixo. Para Kuoh. Para o prédio velho, que dava para ver, pequeno, no meio das árvores da escola. Para a janela da sala onde ele tinha morado numa caixa.
+Passou uns dez minutos procurando em Kuoh o prédio velho entre as árvores da escola. Dali podia distinguir até a janela da sala onde morara dentro de uma caixa.
 
-Os passos pesados vieram do fim do corredor. O Gasper reconheceu. Todo mundo na nave já reconhecia. Ele não correu.
+Do fim do corredor vieram passadas pesadas que, àquela altura, qualquer um na nave saberia reconhecer. Gasper continuou onde estava.
 
-O Slayer parou do lado dele. Na janela redonda. Não disse nada. O Gasper também não. Ficaram os dois olhando.
+Slayer parou a seu lado. Por alguns instantes, olharam juntos para a cidade.
 
 **Gasper:**
 
@@ -173775,9 +173781,9 @@ O Slayer parou do lado dele. Na janela redonda. Não disse nada. O Gasper també
 
 **Slayer:**
 
-— Vocês podem ir com Sirzechs, viajar com a gente ou ficar em Kuoh com quem combinar. A Rias decide pela equipe depois de ouvir cada um, e você pode mudar de ideia antes de partirmos.
+— Podem ir com Sirzechs, viajar com a gente ou combinar com alguém pra ficar em Kuoh. A Rias vai ouvir cada um antes de decidir pela equipe. Até a partida, você pode mudar de ideia.
 
-O Gasper apertou as mãos uma na outra.
+Gasper apertou uma mão contra a outra.
 
 **Gasper:**
 
@@ -173789,15 +173795,15 @@ O Gasper apertou as mãos uma na outra.
 
 **Gasper:**
 
-— Eu quase não conheço o Submundo. Mas eu sei como vão olhar para mim lá. Lá todo mundo olha para quem é metade de alguma coisa como se fosse uma coisa errada.
+— Eu mal conheço o Submundo. Mas sei como vão olhar pra mim. Lá, quando a gente é metade de alguma coisa, olham como se tivesse alguma coisa errada com a gente.
 
-O Slayer ficou quieto um tempo.
+Slayer deixou que o menino terminasse.
 
 **Slayer:**
 
 — Aqui alguém olhou assim para você?
 
-O Gasper pensou. Pensou no V, no degrau, mostrando a tela. No Shockwave, mostrando o pulso. No Kojou, bocejando para mostrar os dentes. No Soap, dizendo que o AC-130 ia voar com os caças. No Bumblebee, tocando a música que ele pedia de baixo da mesa.
+Gasper se lembrou da tela que V lhe mostrara no degrau, do pulso na palma de Shockwave e de Kojou bocejando para exibir os dentes. De Soap dizendo que o AC-130 ainda ia voar com os caças. De Bumblebee tocando os pedidos que ele mandava debaixo da mesa.
 
 **Gasper:**
 
@@ -173805,7 +173811,7 @@ O Gasper pensou. Pensou no V, no degrau, mostrando a tela. No Shockwave, mostran
 
 **Slayer:**
 
-— Então leva essa lembrança junto. Não como ordem para ser corajoso. Como prova de que existe lugar onde você pode respirar sem pedir desculpas por existir.
+— Então leva isso com você. Ninguém está mandando você ser corajoso.
 
 **Gasper:**
 
@@ -173813,15 +173819,15 @@ O Gasper pensou. Pensou no V, no degrau, mostrando a tela. No Shockwave, mostran
 
 **Slayer:**
 
-— Se lá alguém olhar assim, lembra que aqui ninguém olhou. Conta para a Rias, para o Issei ou para mim. E, se precisar sair, a nave vai estar perto. Você não tem que suportar isso sozinho para provar nada a ninguém.
+— A lembrança de como te olharam aqui. Você já conhece um lugar onde dá pra respirar sem pedir desculpas por existir. Se lá alguém te olhar daquele jeito, conta pra Rias, pro Issei ou pra mim. Se quiser sair, a nave vai estar perto. Você não precisa aguentar tudo sozinho só pra provar alguma coisa.
 
-O Gasper olhou para a armadura. Para o visor escuro. Depois para o próprio reflexo no vidro da janela redonda. Um menino de jaqueta verde, de cabelo loiro, de olhos vermelhos, sem caixa.
+Do visor escuro, Gasper passou ao próprio reflexo no vidro redondo. Um menino loiro, de olhos vermelhos e jaqueta verde. Sem caixa.
 
 **Gasper:**
 
 — O senhor tem medo de lugar novo?
 
-O Slayer não respondeu logo.
+Slayer demorou a responder.
 
 **Slayer:**
 
@@ -173833,33 +173839,33 @@ O Slayer não respondeu logo.
 
 **Slayer:**
 
-— Encontrei gente disposta a ir comigo. O medo não desapareceu de uma vez; deixou de decidir por mim. Pode ser assim com você também.
+— Encontrei gente disposta a ir comigo. O medo foi deixando de decidir por mim, um pouco de cada vez. Pode ser assim com você também.
 
-O Gasper ficou quieto. Depois, muito devagar, encostou o ombro no braço da armadura. Só o ombro. De leve. Do jeito que tinha encostado no ombro do V, no degrau da ponte.
+Gasper chegou um pouco mais perto. De leve, encostou o ombro no braço da armadura, como fizera com V no degrau da ponte.
 
-A armadura não se mexeu. Mas também não se afastou.
+Slayer aceitou o contato sem se mover.
 
-Ficaram assim até o sol começar a baixar. Depois o Slayer foi embora, e o Gasper voltou para o quarto, e a Asia perguntou onde ele tinha ido, e ele disse que tinha ido olhar a janela, e a Asia viu que ele estava sorrindo e não perguntou mais nada.
+Ficaram juntos até o sol começar a baixar. Quando Slayer se foi, Gasper voltou ao quarto. Asia quis saber onde ele estivera. Na janela, ele disse. Ao ver o sorriso dele, ela se deu por satisfeita.
 
 ### À noite
 
-Naquela noite, no quarto do convés quatro, o Sirzechs não dormiu.
+Naquela noite, o sono não veio para Sirzechs.
 
-Sentou na cama, de camisa branca, com o celular na mão, e escreveu uma mensagem comprida para a esposa. Apagou. Escreveu de novo, mais curta. Apagou. No fim, mandou uma linha só.
+Sentado na cama do quarto do convés quatro, ainda de camisa branca, escreveu uma mensagem comprida para a esposa. Apagou. Tentou uma versão mais curta e apagou também. Acabou enviando uma única linha.
 
 *Pode ser que eu chegue de um jeito diferente. Não se assuste. E não deixa o Millicas sair na varanda sem você.*
 
-A resposta veio em menos de um minuto.
+Em menos de um minuto, a tela do celular se acendeu.
 
 *Diferente quanto?*
 
-O Sirzechs olhou para a janela. Para o céu que de dentro não parecia céu. Para a cidade lá embaixo.
+Sirzechs contemplou a cidade e o céu que, visto de dentro, nem parecia céu.
 
 *Uns vinte e seis quilômetros.*
 
-Desligou o celular antes de ver a resposta.
+Desligou o celular antes que ela pudesse responder.
 
-E, na ponte, de pé na janela grande, de costas para tudo, alguém ficou a noite inteira sem se mexer. Olhando a cidade. Pensando num lugar onde tinha ido mais de uma vez, e onde não tinha sido legal.
+Na ponte, de costas para o resto da nave, Slayer passou a noite inteira imóvel diante da janela grande. Olhava a cidade e pensava num lugar onde estivera mais de uma vez. Não tinha sido legal.
 
 Para os demônios.
 
