@@ -27154,15 +27154,15 @@ Gasper refletiu sobre aquilo com toda a seriedade e concordou. Xenovia guardou o
 
 ### O céu roxo
 
-A Infinity saiu do corredor às dez e cinquenta e nove, hora de Kuoh.
+Às dez e cinquenta e nove pelo horário de Kuoh, a Infinity saiu do corredor.
 
-Saiu do mesmo jeito que tinha entrado. Sem barulho. Sem tranco. O corredor de cores sem nome, com as formas enormes passando no fundo, simplesmente deixou de estar ali. E, no lugar dele, pela janela enorme do convés quatro, apareceu um céu.
+Issei não ouviu um ruído, não sentiu o piso tremer. Num piscar de olhos, as faixas de cores sem nome e os vultos imensos ao fundo deram lugar, na janela do convés quatro, a um céu aberto.
 
 Roxo.
 
-Não um roxo escuro, de tempestade. Um roxo aberto, com nuvens finas passando devagar. E uma luz que deixava tudo com uma cor que o Issei nunca tinha visto e que, ao mesmo tempo, conhecia. Do mesmo jeito que se conhece uma casa onde se foi pequeno.
+Era um roxo luminoso, de nuvens finas que deslizavam sem pressa, bem diferente do tom sombrio que anunciava tempestade. A luz tingia tudo de uma cor que Issei nunca vira. Estranhamente, reconheceu-a como se reconhece a casa onde se passou a infância.
 
-Ele nunca tinha estado no Submundo. Mas o Ddraig tinha. O Issei sentiu o braço esquentar.
+Issei nunca pisara no Submundo. Ddraig, sim. O braço esquerdo esquentou.
 
 **Ddraig:**
 
@@ -27176,15 +27176,15 @@ Ele nunca tinha estado no Submundo. Mas o Ddraig tinha. O Issei sentiu o braço 
 
 *Eu já voei por esse céu. Muito antes de você nascer.*
 
-O Issei olhou para baixo.
+Issei baixou os olhos.
 
-Montanhas. Florestas escuras. Rios brilhando. Campos. Estradas compridas, cortando os campos. Vilas pequenas. E, longe, no fim de um vale largo, um castelo.
+Entre montanhas e florestas escuras, rios cintilavam. Estradas compridas atravessavam os campos, ligando pequenas vilas. E lá longe, na extremidade de um vale largo, erguia-se um castelo.
 
-Enorme. Com torres altas, pontudas, e bandeiras compridas no alto de cada uma. Jardins em volta, desenhados com régua. Uma cidade inteira em volta dos jardins.
+Bandeiras longas tremulavam no alto das torres pontiagudas. Os jardins pareciam traçados a régua. Para além deles estendia-se uma cidade inteira.
 
-O mesmo castelo do mapa velho do Sirzechs.
+Até de longe se reconhecia o castelo do velho mapa de Sirzechs.
 
-A Rias pôs a mão no vidro.
+Rias encostou a palma da mão no vidro.
 
 **Rias:**
 
@@ -27192,7 +27192,7 @@ A Rias pôs a mão no vidro.
 
 ### Preparar a chegada
 
-O Slayer se afastou da janela e foi até a mesa central. O movimento bastou para a ponte voltar a funcionar: operadores em seus postos, Shockwave revisando leituras, Price abrindo o canal externo. Ninguém precisava correr. A nave estava parada e estável, mas havia milhares de pessoas olhando para cima sem saber se aquilo era uma ameaça.
+Na ponte, Slayer deixou a janela e se aproximou da mesa central. Os operadores assumiram seus postos, Shockwave reviu as leituras e Price abriu o canal externo. A Infinity pairava estável. A preocupação agora eram os milhares de moradores do vale que olhavam para cima sem saber se corriam perigo.
 
 **Slayer:**
 
@@ -27210,7 +27210,9 @@ O Slayer se afastou da janela e foi até a mesa central. O movimento bastou para
 
 — Ajuste concluído.
 
-Na tela, os painéis da nave escureceram até ficarem foscos. A Infinity ainda dominava o céu, mas deixou de parecer uma estrela artificial acesa sobre o vale.
+Na tela, as placas perderam o brilho até ficarem foscas. A Infinity continuava a dominar o céu, mas já não parecia uma estrela acesa sobre o vale.
+
+Pelo canal do convés quatro, Slayer chamou Rias.
 
 **Slayer:**
 
@@ -27218,7 +27220,7 @@ Na tela, os painéis da nave escureceram até ficarem foscos. A Infinity ainda d
 
 **Rias:**
 
-— Meu pai. Minha mãe. Meu irmão. A decisão oficial é do meu pai, mas ele vai deixar o Sirzechs conduzir a recepção.
+— Meu pai, minha mãe e meu irmão. A palavra final é do meu pai, mas ele vai deixar o Sirzechs conduzir a recepção.
 
 **Slayer:**
 
@@ -27226,13 +27228,13 @@ Na tela, os painéis da nave escureceram até ficarem foscos. A Infinity ainda d
 
 **Rias:**
 
-— O castelo administra o vale. Não é uma guarnição militar. Tem famílias, comércio, guardas locais. Eles não esperavam uma nave desse tamanho.
+— O castelo administra o vale. Lá embaixo tem famílias, comércio, guardas locais. É uma cidade civil, e ninguém esperava uma nave desse tamanho.
 
 **Slayer:**
 
 — Então nada de anúncio por alto-falante sem eles pedirem. A gente deixa seu irmão explicar primeiro.
 
-O Issei reparou que o Slayer não perguntou se os demônios eram perigosos. Perguntou quem devia falar por eles. Rias também reparou.
+Ao lado de Rias, Issei reparou na primeira pergunta de Slayer. Em vez de querer saber se os demônios eram perigosos, quis saber quem falava por eles. A resposta de Rias lhe disse que ela também reparara.
 
 **Rias:**
 
@@ -27250,7 +27252,7 @@ O Issei reparou que o Slayer não perguntou se os demônios eram perigosos. Perg
 
 — Principalmente quando é um castelo.
 
-O Price acionou um canal de comunicação. O painel mostrou uma sequência de opções de sinal luminoso, pictogramas e frequências abertas.
+Na ponte, Price abriu no painel as opções de comunicação. Sinais luminosos, pictogramas, frequências abertas.
 
 **Price:**
 
@@ -27280,7 +27282,7 @@ O Price acionou um canal de comunicação. O painel mostrou uma sequência de op
 
 — Água, copos e zero confete. Entendido.
 
-O Azazel levantou as mãos, aceitando a resposta. Depois começou a rabiscar no próprio caderno, mas virou a página para que ninguém achasse que estava copiando dados da tela.
+Azazel se deu por satisfeito e ergueu as mãos. Logo voltou a rabiscar no caderno. Por via das dúvidas, virou a página para deixar bem claro que não estava copiando os dados do painel.
 
 **Azazel:**
 
@@ -27288,13 +27290,13 @@ O Azazel levantou as mãos, aceitando a resposta. Depois começou a rabiscar no 
 
 **Slayer:**
 
-— O desenho é seu. Os dados, pergunta antes.
+— Desenhar, pode. Pros dados, peça antes.
 
 **Azazel:**
 
 — Justo.
 
-A Rias voltou para a janela. Do alto, as pessoas pareciam pontos escuros que se espalhavam pelos jardins. Algumas tinham asas abertas. Outras estavam reunidas em portas e varandas. Ninguém avançava. O vale inteiro esperava que alguém desse o primeiro passo.
+Rias voltou à janela do quatro. Pontinhos escuros se espalhavam pelos jardins lá embaixo. Alguns já tinham aberto as asas. Outros se agrupavam às portas e nas varandas. Ninguém avançava. O vale parecia à espera do primeiro passo.
 
 **Rias:**
 
@@ -27302,7 +27304,7 @@ A Rias voltou para a janela. Do alto, as pessoas pareciam pontos escuros que se 
 
 **Slayer:**
 
-— Eu fico na nave por enquanto. O grupo de vocês faz a apresentação. A gente não precisa transformar o primeiro encontro numa parada militar.
+— Por enquanto, fico a bordo. Vocês fazem as apresentações. Podemos dispensar a parada militar no primeiro encontro.
 
 **Issei:**
 
@@ -27320,11 +27322,11 @@ A Rias voltou para a janela. Do alto, as pessoas pareciam pontos escuros que se 
 
 — Então nos conhecemos depois da sua chegada.
 
-O Sirzechs se aproximou da mesa e indicou um platô amplo no lado leste do castelo. Não era o jardim principal nem a praça cheia de gente. Um lugar aberto, sem casas por perto, usado para pousos cerimoniais e exercícios de voo.
+Sirzechs indicou na mesa um platô amplo a leste do castelo, reservado a pousos cerimoniais e exercícios de voo. Ficava longe tanto da praça cheia de gente quanto do jardim principal. Não havia casas por perto.
 
 **Sirzechs:**
 
-— Se a nave baixar até ali, vocês podem descer sem sobrevoar a multidão. Meu pai vai recebê-los na varanda.
+— Se fizermos a aproximação por ali, podemos descer sem passar por cima da multidão. Meu pai vai nos receber na varanda.
 
 **Slayer:**
 
@@ -27340,19 +27342,19 @@ O Sirzechs se aproximou da mesa e indicou um platô amplo no lado leste do caste
 
 **Slayer:**
 
-— Fazemos assim. Mas a nave continua alta. Só movemos depois que a Rias confirmar com a família.
+— Combinado. A Infinity continua no alto. Antes de mudar de posição, quero a confirmação da família da Rias.
 
 **Sirzechs:**
 
 — Eu confirmo agora.
 
-Ele foi até uma tela menor para abrir o canal do castelo. As mãos tremiam menos do que na travessia. A voz, quando falou, veio calma e firme. A mensagem voltou em poucos instantes: o platô estava livre, a família aguardava na varanda, os guardas manteriam distância.
+Sirzechs abriu o canal do castelo numa tela menor. As mãos ainda tremiam um pouco depois do esforço da travessia, mas a voz saiu firme. Em instantes veio a confirmação. O platô estava livre, a família esperava na varanda e os guardas ficariam à distância.
 
 **Sirzechs:**
 
 — Está autorizado.
 
-O Slayer olhou para a Rias, não para o Sirzechs.
+A pergunta seguinte de Slayer foi para Rias, no convés quatro.
 
 **Slayer:**
 
@@ -27366,7 +27368,7 @@ O Slayer olhou para a Rias, não para o Sirzechs.
 
 — Não foi o que perguntei.
 
-Ela respirou, observou o castelo e as pessoas reunidas no vale.
+Rias respirou fundo, os olhos no castelo e nas pessoas reunidas no vale.
 
 **Rias:**
 
@@ -27376,7 +27378,7 @@ Ela respirou, observou o castelo e as pessoas reunidas no vale.
 
 — Então a nave espera vocês. Se a recepção mudar, voltam para cá. A porta fica aberta e o Price sabe onde encontrar todo mundo.
 
-O Price ergueu dois dedos em confirmação.
+Price ergueu dois dedos, confirmando a promessa.
 
 **Price:**
 
@@ -27384,29 +27386,29 @@ O Price ergueu dois dedos em confirmação.
 
 **Rias:**
 
-— Vocês deixam a gente ir sozinha?
+— Vocês vão deixar a gente descer sem companhia?
 
 **Slayer:**
 
 — Vocês não estão sozinhos. Só vão na frente porque é a casa de vocês.
 
-O Sirzechs abaixou os olhos por um instante. Depois dobrou o paletó sobre o braço e abriu as asas.
+Sirzechs baixou os olhos por um instante. Dobrou o paletó sobre o braço e voltou ao mapa.
 
 ### Vinte e seis quilômetros
 
-A nave não parou longe.
+Faltava acertar a posição final da nave.
 
-O Sirzechs, na ponte, com as duas mãos no mapa e o círculo vermelho apagando devagar embaixo delas, disse "ali", e apontou para o vale, e o Shockwave levou a Infinity até ali. Até o céu em cima do vale. Até o céu em cima do castelo.
+Na ponte, Sirzechs tornou a apoiar as mãos no mapa. O círculo vermelho perdia intensidade sob seus dedos. “Ali”, indicou, apontando o vale. Shockwave conduziu a Infinity pela aproximação que acabavam de combinar.
 
-E parou.
+A nave parou no alto, sobre o castelo.
 
-Vinte e seis quilômetros de casco escuro. Sem camuflagem. O Slayer tinha mandado desligar quando eles saíram do corredor. "Aqui eles vão ver", ele tinha dito ao Shockwave, e o Shockwave tinha desligado sem perguntar.
+Vinte e seis quilômetros de casco escuro à vista de todos. Na saída do corredor, Slayer dissera a Shockwave que desligasse a camuflagem. “Aqui eles vão ver.” Shockwave obedecera sem fazer perguntas.
 
-A sombra da nave caiu em cima do vale inteiro.
+A sombra cobriu o vale de ponta a ponta.
 
-Não era bem uma sombra. Era mais um escurecer. Como quando uma nuvem muito grande passa. Só que a nuvem não passava. Ficava.
+Foi como se uma nuvem imensa tivesse passado diante do sol. Só que, em vez de seguir adiante, ela ficou.
 
-A Akeno, do lado da Rias, olhou para baixo.
+Junto a Rias, Akeno espiou o vale pela janela.
 
 **Akeno:**
 
@@ -27428,29 +27430,29 @@ A Akeno, do lado da Rias, olhou para baixo.
 
 — O castelo está bem no meio.
 
-A Rias não respondeu. Estava olhando para os jardins. Para as torres. Para uma varanda grande, no alto da torre principal, onde ela tinha tomado café da manhã quase todos os dias da infância.
+Rias já tinha reconhecido os jardins e as torres. Agora só tinha olhos para a ampla varanda no alto da torre principal, onde tomara café da manhã quase todos os dias da infância.
 
 ### Lá embaixo
 
-Lá embaixo, na cidade em volta do castelo, um vendedor de frutas estava arrumando a banca quando o céu escureceu.
+Na cidade em torno do castelo, um vendedor de frutas arrumava a banca quando o dia escureceu.
 
-Ele olhou para cima. Deixou cair uma maçã. A maçã rolou pela calçada e ninguém pegou, porque ninguém estava olhando para a calçada.
+Ao erguer o rosto, deixou escapar uma maçã. Ela rolou pela calçada sem que ninguém a recolhesse. Não havia um olhar sequer voltado para o chão.
 
-Na rua, uma mulher que carregava um cesto de pão parou. Um velho, sentado num banco, tirou o chapéu e ficou com ele na mão. Duas crianças, que corriam atrás de um cachorro, pararam de correr. O cachorro também parou. Latiu uma vez para o céu. Depois sentou e ficou olhando, de boca aberta, igual às crianças.
+Uma mulher parou no meio da rua com um cesto de pão. No banco, um velho tirou o chapéu e ficou segurando-o na mão. Duas crianças desistiram de perseguir um cachorro. O cachorro também parou. Latiu uma vez para o céu, sentou e ficou de boca aberta, igual às crianças.
 
-Nas vilas do vale, gente saiu das casas. Nos campos, gente largou a enxada. Nas estradas, carroças pararam. Nas torres do castelo, os guardas que estavam fazendo a ronda da manhã pararam no meio do passo e ficaram olhando para cima, sem saber se deviam tocar o sino.
+Nas vilas, os moradores saíram à rua. Nos campos, os lavradores largaram as enxadas. Carroças pararam nas estradas. Do alto das torres, os guardas da ronda da manhã tentavam decidir se deviam tocar o sino.
 
-Um deles tocou. Uma vez. Depois parou, porque não sabia que toque era. Não tinha toque para aquilo.
+Um guarda arriscou uma badalada. Não soube como continuar. Nunca lhe tinham ensinado o toque para aquilo.
 
-Asas apareceram. Pretas, de morcego, as asas de demônio. Muitas. Gente subindo dos telhados, das ruas, das torres, para ver mais de perto. Parando no ar, a uma distância segura, ninguém chegando muito perto. Uma nuvem de asas pretas, pequenas, embaixo de um casco escuro de vinte e seis quilômetros.
+Dos telhados, das ruas e das torres, demônios abriram as asas negras de morcego e ganharam altura para ver melhor. Mesmo os mais curiosos mantiveram distância. Logo uma nuvem de asas minúsculas pairava sob os vinte e seis quilômetros de casco.
 
-Ninguém atacou. Ninguém sabia o que atacar.
+Ninguém atacou. O que, afinal, iam atacar?
 
-Na torre principal do castelo, na varanda grande, uma mulher de cabelo castanho, preso alto, de vestido, saiu correndo pela porta e parou na grade. Olhou para cima. Ficou com a mão no peito.
+Uma mulher de vestido e cabelos castanhos presos no alto da cabeça saiu correndo para a varanda da torre principal. Agarrou a grade com uma das mãos e, ao erguer os olhos, levou a outra ao peito.
 
-Atrás dela, saiu um homem de cabelo vermelho, igual ao do Sirzechs e ao da Rias. Andando devagar. Sem correr. Parou do lado da mulher. Olhou para cima também.
+Atrás dela veio, sem correr, um homem de cabelos tão vermelhos quanto os de Rias e Sirzechs. Parou ao lado da esposa e acompanhou o olhar dela.
 
-Ficou olhando muito tempo.
+Por um longo tempo, nenhum dos dois falou.
 
 **Venelana:**
 
@@ -27472,7 +27474,7 @@ Ficou olhando muito tempo.
 
 — Eu achei que era modo de falar.
 
-O Lorde Gremory continuou olhando para o casco escuro que cobria o céu do território dele de ponta a ponta. Depois, devagar, tirou um lenço do bolso e enxugou a testa.
+Sem tirar os olhos do casco que cobria o céu de seu território, lorde Gremory buscou um lenço no bolso e enxugou a testa.
 
 **Zeoticus:**
 
@@ -27480,7 +27482,7 @@ O Lorde Gremory continuou olhando para o casco escuro que cobria o céu do terri
 
 ### A descida
 
-Na ponte, o Sirzechs tirou as mãos do mapa. O círculo vermelho apagou. Ele sentou no degrau, suado, de camisa grudada nas costas, e respirou fundo.
+Na ponte, o círculo se apagou de vez quando Sirzechs retirou as mãos do mapa. Com a camisa colada às costas de suor, sentou-se no degrau para recuperar o fôlego.
 
 **Sirzechs:**
 
@@ -27490,7 +27492,7 @@ Na ponte, o Sirzechs tirou as mãos do mapa. O círculo vermelho apagou. Ele sen
 
 — Chegamos.
 
-O Sirzechs olhou para o Slayer. Na janela grande. De costas. Olhando para baixo. Para o vale. Para o castelo. Para as asas pretas paradas no ar, longe, com medo de chegar perto.
+Slayer já estava de volta à janela grande. Sirzechs acompanhou a direção do visor até o castelo e as pequenas asas negras suspensas no ar, longe demais para que se distinguissem os rostos.
 
 **Sirzechs:**
 
@@ -27504,19 +27506,19 @@ O Sirzechs olhou para o Slayer. Na janela grande. De costas. Olhando para baixo.
 
 — Isso é bom?
 
-O Price pensou.
+Price considerou a pergunta.
 
 **Price:**
 
 — Em Kuoh, ele ficou um mês olhando antes de deixar alguém subir. Aqui, ele desligou a camuflagem no primeiro minuto.
 
-O Sirzechs ficou quieto. Depois riu, cansado.
+Sirzechs deixou escapar uma risada cansada.
 
 **Sirzechs:**
 
 — Então é bom.
 
-Ele levantou. Pegou o paletó. Vestiu. Ajeitou a gola. Passou a mão no cabelo vermelho. Virou para o Price.
+Levantou-se, vestiu o paletó e ajeitou a gola. Depois de passar a mão pelos cabelos vermelhos, virou-se para Price.
 
 **Sirzechs:**
 
@@ -27526,7 +27528,7 @@ Ele levantou. Pegou o paletó. Vestiu. Ajeitou a gola. Passou a mão no cabelo v
 
 — Como o senhor desce?
 
-O Sirzechs olhou para ele. Depois, pela primeira vez desde que tinha subido a rampa do avião no hangar, abriu as asas. Pretas. Grandes.
+Em resposta, Sirzechs abriu as enormes asas negras pela primeira vez desde que desembarcara no hangar.
 
 **Sirzechs:**
 
@@ -27534,9 +27536,9 @@ O Sirzechs olhou para ele. Depois, pela primeira vez desde que tinha subido a ra
 
 ### A Rias
 
-A Rias desceu com ele.
+Rias já decidira que ia com ele.
 
-Não pediu licença. Subiu do convés quatro para a ponte pelo elevador, com o grupo atrás, e, quando chegou, o irmão estava de asas abertas na frente de uma porta lateral, alta, que dava para uma plataforma do lado de fora do casco. A porta estava aberta. O vento do Submundo entrava, morno, com cheiro de grama e de pedra.
+Subiu do quatro pelo elevador com todo o grupo. Encontrou o irmão de asas abertas diante de uma porta lateral alta que dava para uma plataforma externa. Entrava por ali um vento morno com cheiro de grama e pedra.
 
 **Rias:**
 
@@ -27554,15 +27556,15 @@ Não pediu licença. Subiu do convés quatro para a ponte pelo elevador, com o g
 
 — Foi.
 
-A Rias virou para o grupo.
+Rias se voltou para a equipe.
 
 **Rias:**
 
 — Todo mundo.
 
-O Issei. A Akeno. O Kiba. A Koneko. A Xenovia, com a Durandal. A Asia. O Gasper, dentro da caixa, que a Koneko carregava debaixo do braço. As asas pretas apareceram nas costas de todos, uma depois da outra, como quem abre o guarda-chuva na saída da escola.
+Issei, Akeno, Kiba, Koneko, Xenovia com a Durandal, Asia e Gasper, acomodado na caixa que Koneko levava sob o braço. As asas negras foram se abrindo uma a uma, como guarda-chuvas na saída da escola.
 
-O Azazel ficou na ponte. Disse que o Submundo já o conhecia bem demais, e que ia ficar olhando as telas, porque nunca tinha visto o castelo dos Gremory de cima e queria tirar umas medidas.
+Azazel preferiu ficar na ponte. Alegou que o Submundo já o conhecia bem demais e que ele, por sua vez, nunca vira o castelo dos Gremory de cima. Queria aproveitar as telas para tirar umas medidas.
 
 **Slayer:**
 
@@ -27584,11 +27586,11 @@ O Azazel ficou na ponte. Disse que o Submundo já o conhecia bem demais, e que i
 
 — O senhor pensou.
 
-O Issei riu enquanto seguia a Rias. O Slayer não foi atrás deles, mas acompanhou o grupo até a porta e ficou ali até todos atravessarem. Não tentou apressar ninguém. Quando o Gasper hesitou diante da plataforma aberta, a Koneko parou ao lado dele.
+Issei riu ao seguir Rias. Slayer acompanhou o grupo até a porta, dando a cada um o tempo de atravessar a soleira. Diante da plataforma aberta, Gasper hesitou. Koneko parou com ele.
 
 **Slayer:**
 
-— A caixa pode ir com vocês. Ou pode ficar aqui com o Price e vocês voltam juntos. Vocês decidem.
+— Podem levar a caixa. Se preferirem, ela fica aqui com o Price e vocês voltam juntos pra buscar. Vocês decidem.
 
 **Gasper:**
 
@@ -27598,7 +27600,7 @@ O Issei riu enquanto seguia a Rias. O Slayer não foi atrás deles, mas acompanh
 
 — Certo.
 
-Ele não fez piada nem insistiu. Só esperou a Koneko ajeitar a caixa e conferir o fecho. A Rias olhou para ele por cima do ombro.
+Sem insistir, Slayer esperou Koneko acomodar melhor a caixa e conferir o fecho. Rias olhou por cima do ombro.
 
 **Rias:**
 
@@ -27608,17 +27610,17 @@ Ele não fez piada nem insistiu. Só esperou a Koneko ajeitar a caixa e conferir
 
 — Depois.
 
-Antes de sair, a Rias olhou para a janela grande.
+Antes de se lançar no ar, Rias se voltou mais uma vez.
 
-O Slayer continuava lá. De costas.
+Slayer continuava junto à porta, agora de costas para a plataforma.
 
 **Rias:**
 
 — Vocês vêm?
 
-Silêncio.
+O vento soprou pela abertura.
 
-Depois o capacete virou um pouco. Para ela.
+O capacete girou um pouco para ela.
 
 **Slayer:**
 
@@ -27632,19 +27634,19 @@ Depois o capacete virou um pouco. Para ela.
 
 — Quando a festa estiver pronta.
 
-A Rias sorriu. Fez uma reverência pequena. E saiu pela porta, para a plataforma, para o vento morno, para o céu roxo.
+Rias sorriu e fez uma reverência breve. Avançou pela plataforma e se entregou ao vento morno do céu roxo.
 
 ### A varanda
 
-O Sirzechs pousou primeiro. Na varanda grande, no alto da torre principal. Na frente da mãe e do pai.
+Sirzechs foi o primeiro a tocar o piso da varanda, bem diante dos pais.
 
-A Venelana abraçou ele. Depois deu um tapa no ombro dele. Depois abraçou de novo.
+Venelana o abraçou, deu-lhe um tapa no ombro e o abraçou outra vez.
 
 **Venelana:**
 
 — Doze dias! Doze dias sem dar notícia direito! E aparece com isso!
 
-Ela apontou para cima, com a mão inteira.
+Abriu a mão inteira para indicar o vulto no céu.
 
 **Sirzechs:**
 
@@ -27658,7 +27660,7 @@ Ela apontou para cima, com a mão inteira.
 
 — Ela é muito discreta.
 
-A Rias pousou em seguida. Do lado do irmão. A Venelana largou o Sirzechs na hora e abraçou a filha tão forte que as asas da Rias dobraram.
+Assim que Rias pousou ao lado do irmão, Venelana largou o filho e apertou a filha num abraço forte o bastante para lhe dobrar as asas.
 
 **Venelana:**
 
@@ -27672,11 +27674,11 @@ A Rias pousou em seguida. Do lado do irmão. A Venelana largou o Sirzechs na hor
 
 — Eu tenho tempo.
 
-Depois pousou o grupo. Um por um. Na varanda grande. O Issei por último, aterrissando meio torto, com as asas ainda pouco acostumadas, quase batendo na grade.
+Os outros pousaram um a um. Issei chegou por último, ainda pouco acostumado às asas. Desceu meio de lado e por um triz não se chocou contra a grade.
 
-O Lorde Gremory não tinha se mexido. Continuava de pé na grade, com o lenço na mão, olhando para cima. Para o casco. Para a plataforma de onde eles tinham saído, lá no alto, pequenininha.
+Lorde Gremory continuava junto à grade, de lenço na mão, olhando para a pequena saliência no casco de onde os filhos tinham saltado.
 
-Só então baixou os olhos. Para os filhos. Para o grupo da filha.
+Só então baixou os olhos para os dois e para os companheiros da filha.
 
 **Zeoticus:**
 
@@ -27690,13 +27692,13 @@ Só então baixou os olhos. Para os filhos. Para o grupo da filha.
 
 — Quem está lá em cima?
 
-O Sirzechs olhou para a Rias. A Rias olhou para o pai.
+Sirzechs cedeu a palavra à irmã com um olhar.
 
 **Rias:**
 
 — Os nossos convidados, pai. Eles se chamam Baluarte.
 
-O Zeoticus repetiu o nome em voz baixa, como quem tentava descobrir a pronúncia certa antes de responder. Não olhou só para o casco no céu. Olhou para a filha, para os jovens que tinham descido com ela e para o Sirzechs, cuja roupa ainda trazia marcas de uma viagem longa.
+Zeoticus experimentou o nome em voz baixa. Examinou o grupo de jovens que acompanhara a filha e reparou nas marcas que a travessia deixara na roupa de Sirzechs.
 
 **Zeoticus:**
 
@@ -27722,7 +27724,7 @@ O Zeoticus repetiu o nome em voz baixa, como quem tentava descobrir a pronúncia
 
 — O Slayer quer que a gente faça isso com calma. Ele não quer que as pessoas do vale achem que precisam se aproximar da nave.
 
-Venelana ainda olhava para a filha, como se estivesse tentando compensar em poucos segundos os dias sem notícias.
+Venelana parecia querer recuperar em poucos segundos, olhando para a filha, todos aqueles dias sem notícias.
 
 **Venelana:**
 
@@ -27730,7 +27732,7 @@ Venelana ainda olhava para a filha, como se estivesse tentando compensar em pouc
 
 **Rias:**
 
-— Estou. E não precisa se preocupar com o tamanho da nave. Eles são barulhentos, fazem piada de tudo e discutem por causa de comida, mas cuidaram de nós.
+— Estou, mãe. Não se deixe assustar pelo tamanho da nave. Eles são barulhentos, fazem piada de tudo e brigam por comida, mas cuidaram bem da gente.
 
 **Issei:**
 
@@ -27744,7 +27746,7 @@ Venelana ainda olhava para a filha, como se estivesse tentando compensar em pouc
 
 — Então já temos algo em comum. Nesta casa, ninguém acredita na primeira explicação do cozinheiro.
 
-A Asia sorriu. A Venelana percebeu a caixa que a Koneko carregava e baixou o tom.
+Asia sorriu. Ao notar a caixa sob o braço de Koneko, Venelana baixou a voz.
 
 **Venelana:**
 
@@ -27758,17 +27760,17 @@ A Asia sorriu. A Venelana percebeu a caixa que a Koneko carregava e baixou o tom
 
 — Claro. A casa é grande. Podemos preparar o que ele precisar.
 
-O Zeoticus assentiu para a filha.
+Zeoticus fez um aceno para a filha.
 
 **Zeoticus:**
 
-— Não precisamos resolver tudo nesta varanda. A nave pode ficar no platô até sabermos como acomodar todos com segurança. E o seu amigo pode vir quando quiser.
+— Podemos resolver o resto lá dentro. Até sabermos como acomodar todos com segurança, a nave pode ficar no alto, na área do platô. E seu amigo será bem-vindo quando quiser.
 
 **Rias:**
 
 — Obrigada, pai.
 
-O Issei olhou para o vale. A multidão ainda estava reunida, assustada e curiosa. A nave permanecia alta no céu, quieta, sem abrir portas nem lançar luzes sobre o castelo. A Baluarte esperava que a família de Rias conduzisse o próprio encontro.
+Lá embaixo a multidão continuava reunida, dividida entre o medo e a curiosidade. Issei olhou para a Infinity. Nenhuma porta nova se abrira, nenhum facho de luz varria o castelo. Como prometido, a Baluarte deixava a família de Rias conduzir a recepção.
 
 **Issei:**
 
@@ -27790,11 +27792,11 @@ O Issei olhou para o vale. A multidão ainda estava reunida, assustada e curiosa
 
 — Talvez deixemos que ele termine de receber os convidados primeiro.
 
-O sorriso da Venelana dizia que ela não pretendia esperar muito.
+Pelo sorriso de Venelana, a espera não seria longa.
 
 ### A primeira mensagem
 
-No alto, a voz do Price chegou pelo comunicador preso ao pulso da Rias.
+A voz de Price soou na pulseira de Rias.
 
 **Price (pelo comunicador):**
 
@@ -27804,7 +27806,7 @@ No alto, a voz do Price chegou pelo comunicador preso ao pulso da Rias.
 
 — Entendido. Estamos com a minha família.
 
-Antes de guardar a pulseira, Rias escreveu a Sona: *Chegamos. Todos bem. O céu é roxo mesmo.* Pediu a Sirzechs que a enviasse pelo canal do castelo para Kuoh. Não queria deixar a amiga esperando apenas uma confirmação da nave.
+Rias aproveitou para escrever a Sona. *Chegamos. Todos bem. O céu é roxo mesmo.* Pediu a Sirzechs que encaminhasse a mensagem para Kuoh pelo canal do castelo. Sona merecia ouvir a notícia dela, sem depender do sinal da nave.
 
 **Slayer (pelo comunicador):**
 
@@ -27818,7 +27820,7 @@ Antes de guardar a pulseira, Rias escreveu a Sona: *Chegamos. Todos bem. O céu 
 
 — E se ficar demais, fala. A gente pode buscar vocês sem descer a nave.
 
-Zeoticus ouviu a voz pelo comunicador. Em vez de perguntar como funcionava, olhou para a filha.
+Ao ouvir a voz no comunicador, Zeoticus pareceu esquecer toda a curiosidade que tinha pelo aparelho. Olhou para a filha.
 
 **Zeoticus:**
 
@@ -27836,7 +27838,7 @@ Zeoticus ouviu a voz pelo comunicador. Em vez de perguntar como funcionava, olho
 
 — A gente está aprendendo.
 
-O Issei apertou o botão do comunicador.
+Issei acionou o próprio comunicador.
 
 **Issei:**
 
@@ -27850,45 +27852,45 @@ O Issei apertou o botão do comunicador.
 
 — Certo. Aproveitem o reencontro. A ponte continua aqui.
 
-O canal fechou sem despedida formal. Não precisava de mais. Rias guardou a pulseira e virou-se para a família. O Sirzechs já esperava junto à porta, e Venelana segurou a mão da filha como se quisesse confirmar que ela voltara inteira.
+O canal se fechou sem cerimônia. Rias baixou o pulso e se voltou para a família. Sirzechs já a esperava à porta. Venelana tomou a mão da filha, como se ainda precisasse se convencer de que ela voltara inteira.
 
 ### Os nobres
 
-O sino da torre tocou de novo. Dessa vez de verdade. O toque de chamada.
+O sino tornou a soar. Dessa vez, os guardas sabiam qual toque dar. Era a chamada.
 
-E, de todos os lados do vale, começaram a chegar. Círculos mágicos acendendo nos jardins, nas escadarias, nas outras torres. De cores diferentes. Cada um com um brasão diferente no meio. E de cada círculo, gente saindo. Gente bem vestida. Casacas. Vestidos. Capas com bordado. Rostos velhos e rostos jovens. Famílias inteiras.
+Círculos mágicos de todas as cores se acenderam nos jardins, nas escadarias e nas outras torres. Cada um trazia no centro um brasão diferente. Deles saíam jovens e velhos de casaca, vestido, capa bordada. Famílias inteiras.
 
-As famílias que tinham vindo para a festa um mês antes e voltado para casa sem festa. As que estavam perguntando. As que estavam começando a perguntar alto.
+Eram as mesmas que tinham vindo à festa um mês antes e voltado para casa sem festa. As mesmas que cobravam explicações, cada vez mais alto.
 
-Elas apareciam nos jardins, olhavam para cima, e ficavam paradas. Uma depois da outra. Cada família no seu canto. Ninguém falando. Todo mundo olhando para o casco escuro de vinte e seis quilômetros em cima do castelo dos Gremory.
+Agora, uma após outra, chegavam aos jardins, erguiam os olhos para os vinte e seis quilômetros de casco sobre o castelo dos Gremory e emudeciam.
 
-Um velho de barba branca, de capa preta com bordado dourado, que tinha aparecido no jardim mais perto da torre, levantou a voz. Não para ninguém em especial. Para todos.
+No jardim mais próximo da torre, um velho de barba branca e capa preta bordada a ouro levantou a voz o suficiente para que todos ouvissem.
 
 **Velho:**
 
 — O que é isso, Gremory?
 
-O Lorde Gremory olhou para baixo, da varanda. Para o velho. Para os jardins cheios. Para as famílias todas, olhando para cima.
+Da varanda, lorde Gremory olhou para o velho e para as famílias espalhadas pelos jardins.
 
-Depois olhou para o filho.
+Depois, para o filho.
 
-O Sirzechs deu um passo à frente. Até a grade. Para que todo mundo nos jardins visse o cabelo vermelho, o paletó, as asas abertas. O Lúcifer. O que tinha sumido dentro de uma coisa no céu.
+Sirzechs avançou até a grade. Que vissem os cabelos vermelhos, o paletó, as asas abertas. Ali estava o Lúcifer que, segundo diziam, sumira dentro de uma coisa no céu.
 
-E sorriu.
+Ele sorriu.
 
 **Sirzechs:**
 
 — Senhores. Senhoras. Desculpem a demora.
 
-Ele apontou para cima, com a mão aberta, como quem apresenta um convidado numa festa.
+De mão aberta, apontou para o céu com a naturalidade de quem apresenta um convidado numa festa.
 
 **Sirzechs:**
 
 — A festa espera mais um pouco. Primeiro, eu queria que vocês conhecessem quem chegou com a minha irmã.
 
-Lá em cima, na ponte, de pé na janela grande, de costas para tudo, olhando para baixo, para os jardins cheios de demônios olhando para cima, o Slayer não se mexeu.
+Na ponte, Slayer estava outra vez imóvel diante da janela. Dos jardins apinhados de demônios, centenas de rostos se voltavam para ele.
 
-Mas, pela primeira vez em muito tempo, num lugar de demônios, ele não estava ali para eles pararem.
+Pela primeira vez em muito tempo, estava num lugar de demônios sem ter ido lá para fazê-los parar.
 
 <!-- fim do capítulo 43 -->
 
@@ -27896,33 +27898,33 @@ Mas, pela primeira vez em muito tempo, num lugar de demônios, ele não estava a
 
 ### A manhã seguinte
 
-A Infinity continuava lá no dia seguinte.
+No dia seguinte, a primeira coisa que os moradores do vale fizeram foi conferir se a Infinity continuava lá.
 
-Ninguém no território Gremory tinha dormido direito. As famílias que tinham aparecido nos jardins na véspera tinham ficado até tarde, olhando para cima, cochichando em grupos, mandando servos para lá e para cá com recados. Algumas tinham ido embora pelos círculos mágicos. Outras tinham pedido quartos no castelo. O mordomo da casa passou a noite inteira arrumando quartos.
+Quase ninguém nas terras dos Gremory dormira direito. Até tarde da noite, famílias inteiras tinham permanecido nos jardins, cochichando em pequenos grupos e despachando servos com recados. Algumas voltaram para casa pelos círculos mágicos. As que decidiram ficar deram ao mordomo trabalho bastante para passar a madrugada inteira arranjando quartos.
 
-De manhã, quando a luz roxa voltou a clarear o vale, o casco escuro de vinte e seis quilômetros ainda estava ali, parado, em cima do castelo. Sem barulho. Sem fumaça. Sem nenhuma luz acesa do lado de fora. Só ali.
+Quando a luz roxa da manhã voltou a banhar o castelo, lá estavam os vinte e seis quilômetros de casco escuro. Nem ruído, nem fumaça, nem uma luz acesa por fora.
 
-Na cozinha do castelo, as cozinheiras faziam o pão olhando pela janela. Nos estábulos, os cavalariços escovavam os animais olhando para cima. No jardim, um jardineiro velho, que cuidava das roseiras da Lady Gremory fazia trezentos anos, cortou uma rosa errada porque estava olhando para o céu. Ficou com ela na mão, sem saber o que fazer, até uma criada passar e pôr a rosa num vaso.
+Na cozinha, as cozinheiras amassavam o pão de olho na janela. Nos estábulos, os cavalariços escovavam os animais de queixo erguido. O velho jardineiro que cuidava das roseiras de lady Gremory havia trezentos anos se distraiu com o céu e cortou a rosa errada. Ficou com a flor na mão, sem saber o que fazer, até que uma criada passou e a pôs num vaso.
 
-Ninguém conseguia parar de olhar.
+Ninguém conseguia tirar os olhos da nave.
 
 ### O Price faz as honras
 
-Às dez da manhã, uma luz azul piscou no gramado na frente da escadaria principal do castelo.
+Às dez, um clarão azul chamou a atenção de quem esperava na escadaria principal.
 
-Não era círculo mágico. Era outra coisa. Uma coluna de luz fina, que desceu do céu, tocou a grama e sumiu. E, no lugar onde ela tinha tocado, estavam de pé seis pessoas.
+Em vez do círculo mágico de costume, um fio de luz desceu do céu e tocou o gramado. Quando a coluna se desfez, seis pessoas estavam de pé na grama.
 
-O Price, de chapéu de pescador e colete. O Arthur, de farda, com a Sylvie no ombro. A Tessia, do lado dele, de farda também, com a linha verde costurada na manga. O Anos, de uniforme da Kuoh, porque ainda gostava do corte. O Kezess, de túnica clara, de mãos nas costas. E o Windsom, com o vaso da planta prateada nos braços.
+Price viera de colete e chapéu de pescador. Arthur, com Sylvie no ombro, e Tessia usavam farda. Na manga dela se via a linha verde. Anos continuava fiel ao corte do uniforme da Kuoh. Kezess, de túnica clara, mantinha as mãos às costas. As de Windsom estavam ocupadas com o vaso da planta prateada.
 
-Na escadaria, esperando, estava a família Gremory inteira. O Lorde Zeoticus, de casaca. A Lady Venelana, de vestido. O Sirzechs, de paletó. A esposa dele, de uniforme de criada, de cabelo prateado preso, com um menino pequeno de cabelo vermelho segurando a mão dela. E a Rias, com o grupo atrás.
+A família Gremory os aguardava nos degraus. Lorde Zeoticus de casaca, lady Venelana de vestido, Sirzechs de paletó. Ao lado dele, a esposa, de cabelos prateados presos e uniforme de criada, segurava a mão de um garotinho ruivo. Atrás de Rias se alinhavam os companheiros dela.
 
-O Price subiu os degraus. Parou dois degraus abaixo do Lorde Gremory. Tirou o chapéu. Fez uma reverência curta, de soldado.
+Price subiu até dois degraus abaixo do anfitrião, tirou o chapéu e fez uma reverência breve, de soldado.
 
 **Price:**
 
 — Capitão John Price. Em nome da Baluarte, obrigado pelo convite.
 
-O Lorde Gremory olhou para ele. Para o chapéu na mão. Para o colete com o remendo do 141 no ombro. Para o rosto de quem já tinha visto muita coisa e não tinha pressa nenhuma.
+Zeoticus reparou no chapéu que o visitante segurava, no emblema da 141 junto ao ombro do colete e na expressão tranquila de quem já tinha visto muita coisa na vida.
 
 **Zeoticus:**
 
@@ -27932,7 +27934,7 @@ O Lorde Gremory olhou para ele. Para o chapéu na mão. Para o colete com o reme
 
 — Do mercado da esquina.
 
-O Lorde Gremory piscou.
+Zeoticus piscou.
 
 **Zeoticus:**
 
@@ -27942,7 +27944,7 @@ O Lorde Gremory piscou.
 
 — É uma longa história, milorde.
 
-A Rias, atrás dos pais, cobriu a boca. O Sirzechs olhou para o céu roxo com cara de inocente.
+Atrás dos pais, Rias cobriu a boca com a mão. Sirzechs se pôs a admirar o céu roxo com a maior inocência.
 
 **Venelana:**
 
@@ -27952,7 +27954,7 @@ A Rias, atrás dos pais, cobriu a boca. O Sirzechs olhou para o céu roxo com ca
 
 — Ele não desce, milady.
 
-A Lady Gremory ficou séria por um instante.
+Por um instante, o semblante de Venelana se fechou.
 
 **Venelana:**
 
@@ -27962,19 +27964,19 @@ A Lady Gremory ficou séria por um instante.
 
 — Ele está conhecendo. Lá de cima.
 
-A Lady Gremory olhou para o céu. Para o casco. Não tinha janela nenhuma visível do lado de fora. Mas ela teve, de repente, a sensação muito clara de estar sendo olhada.
+Venelana procurou uma janela na extensão escura do casco. Não viu nenhuma. Ainda assim, teve a nítida sensação de que alguém a observava.
 
-Ela endireitou os ombros. Fez uma reverência pequena, para o céu, como uma dama de casa antiga faz para um convidado que chega tarde.
+Aprumou os ombros e saudou o céu com a pequena reverência que uma dama de casa antiga reserva a um convidado atrasado.
 
 **Venelana:**
 
 — Então seja bem-vindo também.
 
-O Price, do lado dela, não disse nada. Mas o Arthur viu ele sorrir debaixo do bigode.
+Price manteve o silêncio. Arthur, porém, viu o sorriso sob o bigode.
 
 ### O menino
 
-O menino de cabelo vermelho soltou a mão da mãe e desceu dois degraus. Parou na frente do Arthur. Olhou para cima. Para a Sylvie.
+O menino ruivo soltou a mão da mãe, desceu dois degraus e parou bem diante de Arthur, os olhos fixos em Sylvie.
 
 **Millicas:**
 
@@ -27988,25 +27990,25 @@ O menino de cabelo vermelho soltou a mão da mãe e desceu dois degraus. Parou n
 
 — Ele morde?
 
-*Diz para ele que eu só mordo tio chato*, disse a Sylvie na cabeça do Arthur.
+*Diz a ele que eu só mordo tio chato*, pediu Sylvie, direto à mente de Arthur.
 
 **Arthur:**
 
 — Ela disse que só morde tio chato.
 
-O Millicas pensou nisso muito seriamente. Depois virou e olhou para o Sirzechs.
+Millicas ponderou a informação com toda a seriedade antes de se virar para Sirzechs.
 
 **Millicas:**
 
 — Pai. O tio Ajuka é chato?
 
-O Sirzechs riu tão alto que um pombo voou do telhado. A esposa dele, de uniforme de criada, fechou os olhos devagar, como quem conta até dez.
+A gargalhada de Sirzechs espantou um pombo no telhado. A esposa fechou os olhos com a lentidão de quem começava a contar até dez.
 
 ### A sala de visitas
 
-O Lorde Gremory levou os convidados para a sala de visitas grande, a do primeiro andar, com janelas altas que davam para o vale. Os criados serviram chá. Não do mercado da esquina. Chá do Submundo, numa porcelana tão fina que a luz passava por ela.
+Zeoticus conduziu a comitiva à sala de visitas do primeiro andar. Pelas janelas altas via-se o vale. Os criados trouxeram chá do Submundo, bem diferente do que se comprava no mercado da esquina. A porcelana era tão fina que deixava passar a luz.
 
-O Price provou. Pensou.
+Price provou e refletiu sobre o sabor.
 
 **Price:**
 
@@ -28018,9 +28020,9 @@ O Price provou. Pensou.
 
 **Price:**
 
-— Muito bom. Mas não é o chá que deixa alguém falar. É o chá que deixa alguém impressionado.
+— Muito bom. É o tipo de chá que impressiona uma visita. Eu costumo servir o que faz a visita conversar.
 
-O Lorde Gremory ficou olhando para ele.
+Zeoticus estudou o rosto do capitão.
 
 **Zeoticus:**
 
@@ -28030,11 +28032,11 @@ O Lorde Gremory ficou olhando para ele.
 
 — O primeiro. Sempre.
 
-O Lorde Gremory pensou. Depois chamou o mordomo com um gesto e falou alguma coisa baixinho no ouvido dele. O mordomo saiu. Voltou cinco minutos depois com outro bule. Simples. De barro. Sem desenho nenhum.
+Depois de pensar um pouco, Zeoticus chamou o mordomo com um gesto e lhe deu uma instrução ao ouvido. Cinco minutos depois, o homem regressou com um bule de barro liso, sem um único enfeite.
 
 **Zeoticus:**
 
-— É o chá que eu tomo de manhã. Sozinho. Na cozinha. Ninguém da família sabe.
+— É o que tomo de manhã, sozinho na cozinha. Ninguém na família sabe.
 
 **Venelana:**
 
@@ -28044,19 +28046,19 @@ O Lorde Gremory pensou. Depois chamou o mordomo com um gesto e falou alguma cois
 
 — Quase ninguém da família sabe.
 
-O Price provou o chá do bule de barro. Ficou quieto um tempo.
+Price provou o chá do bule de barro. Demorou um pouco a dar o veredicto.
 
 **Price:**
 
 — Esse.
 
-Os dois homens tomaram chá em silêncio por um tempo. E a Rias, olhando os dois de longe, entendeu que alguma coisa tinha sido decidida ali, sem ninguém falar nada.
+Os dois beberam em silêncio. Observando-os de longe, Rias entendeu que, entre um bule e outro, alguma coisa importante acabara de ser decidida.
 
 ### Dragão de uniforme
 
-Do outro lado da sala, perto da janela alta, a conversa não estava tão tranquila.
+Junto a uma das janelas altas, a conversa seguia por um caminho bem menos tranquilo.
 
-Dois nobres velhos da família Gremory, tios distantes, primos de primos, que tinham ficado no castelo desde a véspera, tinham encostado no Kezess. Um de bigode branco. Outro de monóculo.
+Dois nobres idosos, parentes tão distantes dos Gremory que ninguém sabia bem se eram tios ou primos de primos, tinham cercado Kezess. Ambos haviam passado a noite no castelo. Um usava monóculo, o outro ostentava um bigode branco.
 
 **Nobre de monóculo:**
 
@@ -28074,15 +28076,15 @@ Dois nobres velhos da família Gremory, tios distantes, primos de primos, que ti
 
 — Eu falo como quem foi líder. É diferente.
 
-O nobre de bigode olhou para ele de cima a baixo. Para a túnica clara. Para as mãos nas costas. Para os olhos, que tinham uma cor que nenhum demônio tinha.
+O do bigode examinou a túnica clara, as mãos às costas, os olhos de uma cor que nunca vira em demônio algum.
 
 **Nobre de bigode:**
 
 — O que o senhor é, exatamente?
 
-O Kezess olhou para ele. Não disse nada. Mas a temperatura da sala, perto da janela, mudou. Não muito. Um pouco. Como quando uma nuvem passa na frente de um sol que não existe.
+Kezess o encarou em silêncio. Perto da janela, a temperatura caiu de leve, como se uma nuvem tivesse encoberto um sol que nem existia ali.
 
-Os dois nobres sentiram. Deram meio passo para trás sem perceber.
+Sem dar por isso, os dois nobres recuaram meio passo.
 
 **Kezess:**
 
@@ -28094,33 +28096,33 @@ Os dois nobres sentiram. Deram meio passo para trás sem perceber.
 
 **Kezess:**
 
-— Senhor de dragões, para ser exato. De onde eu venho.
+— De onde venho, senhor de dragões, para ser exato.
 
-O nobre de bigode olhou para o Kezess de novo. Para a túnica. Depois, por algum motivo, para o Anos, que estava sentado no braço de uma poltrona ali do lado, de uniforme de escola, comendo um biscoito do Submundo com muita atenção.
+O homem de bigode voltou a examinar a túnica. Por alguma razão, seus olhos acabaram em Anos, que, de uniforme escolar, ocupava o braço de uma poltrona ali perto e dedicava toda a atenção a um biscoito do Submundo.
 
 **Nobre de bigode:**
 
 — E aquele?
 
-O Anos levantou os olhos do biscoito.
+Anos levantou os olhos do biscoito.
 
 **Anos:**
 
 — Rei de demônios. De onde eu venho.
 
-O nobre de monóculo deixou o monóculo cair. Ficou pendurado na corrente, balançando.
+O monóculo escapou e ficou balançando na ponta da corrente.
 
 **Anos:**
 
 — Aposentado. Mais ou menos.
 
-Ele olhou para o Kezess. Sorriu. O mesmo sorriso da reunião da Baluarte, um mês antes.
+Anos dirigiu a Kezess o mesmo sorriso da reunião da Baluarte, um mês antes.
 
 **Anos:**
 
 — Não liguem para ele. Ele é só um dragão de uniforme de escola. Na Kuoh ele usava gravata.
 
-O Kezess virou a cabeça devagar para o Anos. A temperatura perto da janela caiu mais um grau.
+Kezess virou lentamente a cabeça para Anos. Junto à janela, a temperatura baixou mais um grau.
 
 **Kezess:**
 
@@ -28130,17 +28132,17 @@ O Kezess virou a cabeça devagar para o Anos. A temperatura perto da janela caiu
 
 — Usava. Eu tenho foto. A Misha tirou.
 
-O Kezess não respondeu. Mas os dois nobres, que tinham começado a conversa achando que iam descobrir quem mandava na nave, terminaram a conversa sem saber se deviam ter medo do dragão ou rir dele. Escolheram sair de perto dos dois.
+Kezess preferiu não responder. Os dois nobres tinham vindo descobrir quem mandava na Infinity. Agora tentavam decidir se deviam temer o dragão ou rir dele. Por segurança, afastaram-se dos dois.
 
 ### A planta
 
-O Windsom não tinha onde pôr o vaso.
+Windsom ainda procurava um lugar para o vaso.
 
-Tinha ficado de pé, do lado da porta, com a planta prateada nos braços, a manhã inteira. Os criados tinham oferecido uma mesa três vezes. Ele tinha recusado três vezes, educado.
+Passara a manhã de pé junto à porta, a planta prateada nos braços. Três vezes os criados lhe ofereceram uma mesa. Três vezes ele agradeceu e recusou.
 
-Na quarta, quem ofereceu foi a Lady Venelana.
+A quarta oferta veio de Venelana.
 
-Ela chegou do lado dele, sem pressa, e olhou para a planta. As folhas finas, prateadas, que brilhavam um pouco.
+A anfitriã se aproximou sem pressa e se demorou a admirar o brilho suave das folhas finas e prateadas.
 
 **Venelana:**
 
@@ -28158,23 +28160,23 @@ Ela chegou do lado dele, sem pressa, e olhou para a planta. As folhas finas, pra
 
 — De um lugar que não existe mais.
 
-A Lady Gremory ficou quieta um instante.
+Venelana respeitou por um instante o silêncio que se seguiu.
 
 **Venelana:**
 
 — Entendo.
 
-Ela olhou em volta. Para a sala. Para as janelas altas. Depois apontou para uma janela do lado leste, onde a luz roxa da manhã batia mais forte.
+Examinou as janelas da sala e escolheu a que dava para o leste, onde a luz roxa da manhã entrava com mais força.
 
 **Venelana:**
 
-— Ali. A luz é melhor. As minhas rosas brancas preferem aquela janela. Talvez a sua planta também prefira.
+— Ali a luz é melhor. Minhas rosas brancas preferem aquela janela. Quem sabe ela também goste?
 
-O Windsom olhou para a janela. Depois para ela.
+Windsom olhou da janela para a dona da casa.
 
-E, pela primeira vez desde que tinha descido da nave, pôs o vaso em algum lugar. No parapeito da janela do leste. Na luz.
+Pela primeira vez desde o desembarque, tirou o peso do vaso dos braços. Acomodou a planta no parapeito da janela leste, em plena luz.
 
-A planta prateada brilhou um pouco mais.
+O brilho das folhas se intensificou.
 
 **Venelana:**
 
@@ -28184,13 +28186,13 @@ A planta prateada brilhou um pouco mais.
 
 — Vi, milady.
 
-Do outro lado da sala, o Kezess viu também. E não disse nada.
+Da outra ponta da sala, Kezess também viu. Guardou o comentário para si.
 
 ### O que os criados viam
 
-No fim da tarde, quando os convidados voltaram para a nave pela mesma coluna de luz azul, os criados do castelo Gremory se juntaram na cozinha, como faziam todo fim de tarde, para comer o que tinha sobrado do dia.
+No fim da tarde, os criados viram a coluna de luz azul recolher os convidados no gramado. Como faziam todos os dias, reuniram-se na cozinha para comer o que sobrara das refeições.
 
-Ninguém comeu muito. Ficaram todos na janela.
+Comeu-se pouco. Até na cozinha, o melhor lugar era junto à janela.
 
 **Cozinheira:**
 
@@ -28204,13 +28206,13 @@ Ninguém comeu muito. Ficaram todos na janela.
 
 — E depois?
 
-O mordomo não respondeu. Ficou olhando o casco escuro. Lá em cima, num ponto que ninguém conseguia ver direito, uma luzinha pequena acendeu. Uma só. Como uma janela de casa que alguém acende de noite.
+O mordomo ficou devendo a resposta. Muito acima deles, um pontinho se acendeu na escuridão do casco. Uma única luz, como a de um quarto à noite.
 
-E, do lado do castelo, numa varanda pequena do terceiro andar, o Millicas, de pijama, fugido da cama, acenou para ela.
+Numa varanda lateral do terceiro andar, Millicas escapara da cama de pijama. Acenou para a luz.
 
 ### O relatório do dia
 
-O grupo voltou ao platô antes do pôr do sol. Não havia coluna de luz dessa vez; a equipe atravessou a rampa a pé, com a caixa de ferramentas vazia e dois cestos de pão que Venelana mandara para a nave.
+Antes do pôr do sol, a comitiva que deixara o gramado já estava de volta ao platô. Dali em diante, dispensaram a coluna azul. Cruzaram a rampa a pé, levando uma caixa de ferramentas vazia e dois cestos de pão que Venelana mandara para a nave.
 
 **Price:**
 
@@ -28224,7 +28226,7 @@ O grupo voltou ao platô antes do pôr do sol. Não havia coluna de luz dessa ve
 
 — Isso costuma ser um bom sinal.
 
-Rias ainda estava com eles. O Sirzechs tinha ficado no castelo, e ela queria ajudar a tripulação a entender como seria a recepção dos outros Maous no dia seguinte. No caminho até a ponte, o Slayer fez perguntas sobre cada pessoa que aparecera no jardim: quem tinha autoridade, quem só estava curioso, quem podia se assustar com a presença de tantos visitantes.
+Sirzechs ficara no castelo. Rias acompanhara a comitiva para ajudar na recepção dos outros Maous, prevista para o dia seguinte. A caminho da ponte, Slayer quis saber quem era quem entre as pessoas reunidas nos jardins. Quem tinha autoridade, quem viera por curiosidade, quem poderia se assustar com tantos visitantes.
 
 **Rias:**
 
@@ -28234,15 +28236,15 @@ Rias ainda estava com eles. O Sirzechs tinha ficado no castelo, e ela queria aju
 
 — Não preciso. Quero saber quem pode precisar de ajuda.
 
-Ela tocou a pulseira, lembrando da conversa com Sam Fisher.
+Ao tocar a pulseira, Rias se lembrou da promessa de Sam Fisher no refeitório.
 
 **Rias:**
 
-— A BRAVO me enviou a lista das fotos. Quero que apaguem as pessoais. Guardem apenas os registros necessários para explicar o que observaram em Kuoh, e quero saber quem tem acesso.
+— A BRAVO me mandou a lista das fotos. Quero que apaguem as pessoais. Guardem só o necessário pra explicar o que observaram em Kuoh. Também quero saber quem pode ver essas imagens.
 
 **Slayer:**
 
-— É justo. Sam vai confirmar cada exclusão com você. Eu autorizei a vigilância; a responsabilidade por ela é minha também. Se houver outra preocupação, me diga diretamente.
+— É justo. Sam vai confirmar com você cada foto apagada. Fui eu que autorizei a vigilância e também respondo por ela. Se mais alguma coisa te preocupar, pode falar direto comigo.
 
 **Rias:**
 
@@ -28264,7 +28266,7 @@ Ela tocou a pulseira, lembrando da conversa com Sam Fisher.
 
 — Então essa é a resposta.
 
-O Price deixou os dois conversarem um passo atrás. Não era uma reunião de comando. O Slayer não precisava transformar cada pergunta numa ordem, e Rias não precisava representar o irmão ou os pais. Por alguns minutos, conversaram como pessoas que tentavam deixar uma visita menos estranha.
+Price diminuiu o passo para deixar os dois à vontade. Por alguns minutos, Rias pôde deixar de lado o que o irmão e os pais esperavam dela. Queria saber como sua família parecera aos olhos de um visitante.
 
 **Rias:**
 
@@ -28282,7 +28284,7 @@ O Price deixou os dois conversarem um passo atrás. Não era uma reunião de com
 
 — Ele oferece chá quando não sabe por onde começar.
 
-Rias riu.
+Rias caiu na risada.
 
 **Rias:**
 
@@ -28292,7 +28294,7 @@ Rias riu.
 
 — Funcionou.
 
-Na ponte, o Price levou um dos cestos para a mesa de operações. Um cheiro de pão quente espalhou-se pelo convés, atraindo gente de três corredores diferentes. A Tessia cortou os pães, o Arthur trouxe manteiga, e o Deadpool apareceu perguntando se os anfitriões tinham mandado sobremesa.
+Já na ponte, Price pousou um dos cestos na mesa de operações. O cheiro de pão quente atraiu gente de três corredores diferentes. Tessia cortou os pães, Arthur apareceu com manteiga e Deadpool quis saber se os anfitriões tinham mandado sobremesa.
 
 **Slayer:**
 
@@ -28314,7 +28316,7 @@ Na ponte, o Price levou um dos cestos para a mesa de operações. Um cheiro de p
 
 — Come primeiro. Declara tradições depois.
 
-Rias pegou um pedaço e provou. O grupo ao redor da mesa falava ao mesmo tempo, mas ninguém parecia disputar espaço. O Price puxou uma cadeira para ela.
+Rias provou uma fatia. Todos falavam ao mesmo tempo em volta da mesa e, quando Price puxou uma cadeira para ela, ninguém precisou se apertar.
 
 **Price:**
 
@@ -28328,7 +28330,7 @@ Rias pegou um pedaço e provou. O grupo ao redor da mesa falava ao mesmo tempo, 
 
 — Então a gente dá tempo para isso acontecer.
 
-A Rias ficou mais um pouco. O Price puxou o quadro de turnos para perto e anotou os nomes dos visitantes previstos para o dia seguinte. Ela apontou para Serafall, Ajuka e Falbium, explicando quem costumava perguntar primeiro e quem preferia observar antes de falar.
+Rias ficou mais um pouco. Price trouxe para perto o quadro de turnos e anotou os visitantes do dia seguinte. Ela indicou os nomes de Serafall, Ajuka e Falbium, explicando quem costumava fazer a primeira pergunta e quem preferia observar antes de falar.
 
 **Price:**
 
@@ -28336,7 +28338,7 @@ A Rias ficou mais um pouco. O Price puxou o quadro de turnos para perto e anotou
 
 **Rias:**
 
-— A Serafall gosta de festa, mas não tratem como se ela não fosse uma líder. O Ajuka vai fazer perguntas sobre os sistemas. Ele não está tentando roubar nada; é curiosidade. O Falbium pode parecer desinteressado, mas está prestando atenção.
+— A Serafall adora uma festa. Só não esqueçam que ela é uma líder. O Ajuka vai querer saber tudo sobre os sistemas. É curioso, não está tentando roubar nada. E o Falbium presta muita atenção, por mais entediado que pareça.
 
 **Slayer:**
 
@@ -28358,7 +28360,11 @@ A Rias ficou mais um pouco. O Price puxou o quadro de turnos para perto e anotou
 
 — Eu não disse quem.
 
-A Tessia empurrou um prato de pão para o centro da mesa. O Arthur estava contando ao Kiba que o trenzinho do convés quatro era usado para levar ferramentas, não passageiros. O Issei queria saber se podia andar nele mesmo assim. O Price respondeu que, depois de perguntar ao responsável pelo setor. O Slayer acrescentou que o responsável era o Arthur.
+Tessia passou um prato de pão para o centro da mesa. Arthur explicava a Kiba que o trenzinho de serviço do convés quatro transportava ferramentas. Issei quis saber se, mesmo assim, podia dar uma volta. Price mandou que pedisse licença ao responsável pelo setor.
+
+**Slayer:**
+
+— Que é o Arthur.
 
 **Arthur:**
 
@@ -28400,7 +28406,7 @@ A Tessia empurrou um prato de pão para o centro da mesa. O Arthur estava contan
 
 — O cinto, sim.
 
-O grupo riu. O Slayer também, num sopro breve, mas suficiente para Rias notar. Ela tinha passado o dia vendo-o como comandante: avaliando riscos, escolhendo quando falar e deixando a equipe executar. Na mesa, havia mais do que isso. Ele lembrava quem precisava de uma pausa, quem tinha exagerado no pão e quem tinha deixado ferramenta fora do lugar.
+No meio das gargalhadas, Rias distinguiu um sopro de riso vindo de Slayer. Até ali, prestara atenção sobretudo às decisões dele como comandante. À mesa, percebeu quantos outros detalhes ele guardava. Sabia quem precisava de uma pausa, quem exagerara no pão e até quem deixara uma ferramenta fora do lugar.
 
 **Rias:**
 
@@ -28430,7 +28436,7 @@ O grupo riu. O Slayer também, num sopro breve, mas suficiente para Rias notar. 
 
 — Alguém tem que fazer esse trabalho.
 
-Rias olhou o quadro de turnos. Havia nomes, horários e observações escritas à mão. Ao lado do turno de visita, o Slayer tinha anotado “não lotar a ponte” e, logo abaixo, o Price escrevera “a menos que o Ajuka peça com educação”.
+No quadro de turnos, entre nomes e horários, Rias descobriu observações escritas à mão. Ao lado da visita, Slayer anotara “não lotar a ponte”. Logo abaixo, na letra de Price, vinha a ressalva “a menos que o Ajuka peça com educação”.
 
 **Rias:**
 
@@ -28452,9 +28458,9 @@ Rias olhou o quadro de turnos. Havia nomes, horários e observações escritas �
 
 — Então conta para ele. E, se ele ainda estiver preocupado, a gente conversa de novo.
 
-O relógio da ponte marcou o fim do turno. A Rias olhou para as luzes do castelo pela janela e depois para a mesa cheia de gente da Baluarte, dividindo o pão como se a visita já tivesse começado.
+O relógio da ponte marcou o fim do turno. Rias olhou das luzes do castelo à mesa onde a tripulação repartia o pão. Tinha a impressão de que a visita já começara.
 
-Ela percebeu que ainda segurava a pulseira entre os dedos. O círculo de transporte estava liberado; podia voltar ao castelo sozinha, sem pedir escolta. Mesmo assim, o Price se levantou para acompanhá-la até a rampa.
+Ainda segurava a pulseira entre os dedos. Com o círculo de transporte liberado, podia voltar sozinha para o castelo. Mesmo assim, Price se levantou para acompanhá-la à rampa.
 
 **Rias:**
 
@@ -28472,7 +28478,11 @@ Ela percebeu que ainda segurava a pulseira entre os dedos. O círculo de transpo
 
 — Até a porta. Depois você escolhe.
 
-O Slayer veio junto, mas não tomou a frente. Caminhou ao lado dela, com as mãos livres e sem o capacete. No corredor, cruzaram com um grupo que voltava do turno de manutenção. Alguém perguntou se a visitante queria conhecer a oficina. A Rias respondeu que talvez no dia seguinte. A pessoa disse que deixaria a bancada limpa e seguiu caminho.
+Sem capacete e de mãos livres, Slayer também os acompanhou, caminhando ao lado de Rias. No corredor, cruzaram com o pessoal que saía do turno de manutenção. Alguém convidou Rias para conhecer a oficina. Ela sugeriu que talvez pudesse ir no dia seguinte.
+
+— Então vou deixar a bancada limpa pra você.
+
+E a pessoa seguiu caminho.
 
 **Rias:**
 
@@ -28480,7 +28490,7 @@ O Slayer veio junto, mas não tomou a frente. Caminhou ao lado dela, com as mão
 
 **Slayer:**
 
-— A gente se preocupa se alguém precisa de respeito. Título ajuda a saber como começar, não como terminar uma conversa.
+— O respeito importa. O título ajuda a saber como começar uma conversa. O resto a gente descobre conversando.
 
 **Rias:**
 
@@ -28490,7 +28500,7 @@ O Slayer veio junto, mas não tomou a frente. Caminhou ao lado dela, com as mão
 
 — Você pediu ajuda. A gente ouviu.
 
-Ela não tinha resposta pronta. Chegaram à rampa, de onde se via o platô e, além dele, a muralha do castelo. A luz roxa do vale já estava diminuindo.
+Rias ainda procurava uma resposta quando chegaram à rampa. Dali se avistava o platô e, mais além, a muralha do castelo. A luz roxa do vale já perdia força.
 
 **Rias:**
 
@@ -28508,7 +28518,7 @@ Ela não tinha resposta pronta. Chegaram à rampa, de onde se via o platô e, al
 
 — Eu não disse que seria ruim. Só que ninguém precisa acertar tudo de primeira.
 
-Ela sorriu, acionou a pulseira e aguardou o círculo azul formar-se no chão.
+Rias sorriu e acionou a pulseira. Um círculo azul começou a se desenhar no piso.
 
 **Rias:**
 
@@ -28522,7 +28532,7 @@ Ela sorriu, acionou a pulseira e aguardou o círculo azul formar-se no chão.
 
 — Até amanhã.
 
-Ela atravessou o portal. Quando a luz se apagou, o Slayer ficou olhando a rampa vazia por um instante.
+Ela atravessou. Mesmo depois de a luz se apagar, Slayer ficou olhando por um instante para a rampa vazia.
 
 **Price:**
 
@@ -28534,15 +28544,15 @@ Ela atravessou o portal. Quando a luz se apagou, o Slayer ficou olhando a rampa 
 
 ### A primeira pergunta
 
-Naquela noite, o Sirzechs subiu sozinho.
+Mais tarde, Sirzechs fez o caminho inverso, sozinho.
 
-Não pediu coluna de luz. Abriu um círculo mágico pequeno, vermelho, na varanda do quarto dele no castelo, e apareceu no hangar do convés doze, do lado do AC-130. O BT virou a luz azul para ele. Não disse nada. Só acompanhou com a cabeça enquanto ele atravessava o hangar até o elevador.
+Em vez de pedir a coluna de luz, abriu um pequeno círculo mágico vermelho na varanda do quarto e surgiu ao lado do AC-130, no hangar do doze. A luz azul de BT se voltou para ele. Em silêncio, o Titã o acompanhou com a cabeça até o elevador.
 
-O elevador subiu sem ele apertar o botão. Ele já esperava por isso.
+Como esperava, a cabine subiu antes que ele apertasse um botão.
 
-Na ponte, quase escura, o Slayer estava na janela grande. Em cima da marca. Olhando para baixo. Para o vale roxo. Para as luzes do castelo, pequenas.
+A ponte estava quase às escuras. De pé nas marcas diante da janela, Slayer contemplava as luzes minúsculas do castelo no vale roxo.
 
-O Sirzechs desceu os degraus e parou a três metros.
+Sirzechs desceu os degraus até a distância habitual de três metros.
 
 **Sirzechs:**
 
@@ -28552,7 +28562,7 @@ O Sirzechs desceu os degraus e parou a três metros.
 
 — Boa noite.
 
-O Sirzechs sorriu. No hangar de Kuoh, duas semanas antes, ele teria dado qualquer coisa por um "boa noite" daquela voz.
+Sirzechs sorriu. Duas semanas antes, no hangar sobre Kuoh, teria dado qualquer coisa por um “boa noite” daquela voz.
 
 **Sirzechs:**
 
@@ -28564,23 +28574,23 @@ O Sirzechs sorriu. No hangar de Kuoh, duas semanas antes, ele teria dado qualque
 
 **Sirzechs:**
 
-— Há séculos, a gente construiu os trilhos. Do mundo humano para cá. Um trem só. Uma linha só. Porque o corredor entre os mundos não aceita nada que não seja o trem. Já tentaram. Navios de guerra dos anjos caídos. Portais dos deuses do Norte. Dragões jovens. Tudo que tentou entrar sem trilho voltou em pedaços. Ou não voltou.
+— Há séculos construímos uma linha de trem entre o mundo humano e o nosso. Uma linha, um trem. O corredor nunca aceitou outra coisa. Já tentaram passar navios de guerra dos anjos caídos, portais dos deuses do Norte, até dragões jovens. Tudo que entrou sem seguir os trilhos voltou em pedaços. Quando voltou.
 
-Ele olhou para a janela. Para o casco escuro, comprido, que ele sabia que se estendia por vinte e seis quilômetros para trás deles.
+Pela janela, tentou imaginar os vinte e seis quilômetros de casco escuro que se estendiam atrás deles.
 
 **Sirzechs:**
 
 — E a sua nave passou. Eu estava aqui dentro. Eu senti o corredor apertar o casco. E ele não quebrou. Como?
 
-O Slayer ficou quieto um tempo comprido. O Sirzechs esperou. Tinha aprendido com a irmã.
+Sirzechs esperou em silêncio. Aprendera com a irmã a dar tempo ao comandante.
 
 **Slayer:**
 
-— Ela não passou sozinha. Você trouxe a direção. Shockwave percebeu quando a corrente mudou e a Infinity ajustou o casco. Eu só decidi confiar em vocês dois e manter a travessia.
+— Ela teve ajuda. Você deu a direção. Shockwave acompanhou a mudança da corrente e a Infinity ajustou o casco. Minha parte foi confiar nos dois e seguir em frente.
 
 **Sirzechs:**
 
-— Eu guiei. Com a mão esquerda. Eu sei. Mas eu já guiei outras coisas antes. Nenhuma passou.
+— Sei que guiei. Foi com a mão esquerda que dei a direção no mapa. Mas já guiei outras coisas antes e nenhuma passou.
 
 **Slayer:**
 
@@ -28590,7 +28600,7 @@ O Slayer ficou quieto um tempo comprido. O Sirzechs esperou. Tinha aprendido com
 
 — Então o que foi?
 
-O capacete virou um pouco. Para o fundo da ponte. Para o lugar entre as duas colunas, onde o olho amarelo brilhava no escuro.
+O capacete se voltou um pouco para as colunas no fundo da ponte. Entre elas, o olho amarelo brilhava na penumbra.
 
 **Slayer:**
 
@@ -28608,7 +28618,7 @@ O capacete virou um pouco. Para o fundo da ponte. Para o lugar entre as duas col
 
 — Uma parte. Ele sempre responde uma parte.
 
-O Sirzechs riu. Baixinho. O mesmo jeito que o Anos tinha falado do Slayer na galeria.
+Sirzechs riu baixinho. Na galeria, Anos usara quase as mesmas palavras ao falar do próprio Slayer.
 
 **Sirzechs:**
 
@@ -28618,7 +28628,7 @@ O Sirzechs riu. Baixinho. O mesmo jeito que o Anos tinha falado do Slayer na gal
 
 — A outra parte você já sabe. Só não percebeu ainda.
 
-O Sirzechs ficou olhando para as costas da armadura. Depois fez uma reverência pequena e voltou para o elevador. Na porta, virou.
+Depois de contemplar as costas da armadura por mais um instante, Sirzechs inclinou a cabeça e voltou ao elevador. Na porta, virou-se.
 
 **Sirzechs:**
 
