@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11353306,
-      "linhas": 210795,
-      "sha256": "df038965f5a40c672ee776fdeacbfb233311c22af0350fdf8967e04d4be4f645",
+      "bytes": 11471038,
+      "linhas": 216515,
+      "sha256": "3419202d4a0b00e3e146653e808d7b276edb3f4796bdb2deaf34a95f47b3b9ba",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -8751,94 +8751,190 @@
         {
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
-          "bytes": 154486,
-          "linhas": 1941,
+          "bytes": 272218,
+          "linhas": 7661,
           "linha_inicial": 208855,
-          "sha256": "51c4d8ea65fd1c2876e3fa337d4b3c11834638618922f11a0a17c75cf4c0f991",
+          "sha256": "bc28119d9973dbb03a9768cf1dd39b5b96466442737414496a1d1515e5e77a3a",
           "extra": false,
           "capitulos": [
             {
-              "t": "Capítulo 1 — O espaço entre os prédios",
+              "t": "Capítulo 1 — Uma nova travessia",
               "n": "1",
-              "p": 3343,
+              "p": 2153,
               "x": false
             },
             {
-              "t": "Capítulo 2 — A cidade que não esperava",
+              "t": "Capítulo 2 — Uma cidade aparentemente normal",
               "n": "2",
-              "p": 3340,
+              "p": 1563,
               "x": false
             },
             {
-              "t": "Capítulo 3 — Os endereços no papel",
+              "t": "Capítulo 3 — Os novos proprietários",
               "n": "3",
-              "p": 3338,
+              "p": 1787,
               "x": false
             },
             {
-              "t": "Capítulo 4 — A vitrine em frente",
+              "t": "Capítulo 4 — Do outro lado da rua",
               "n": "4",
-              "p": 3346,
+              "p": 1387,
               "x": false
             },
             {
-              "t": "Capítulo 5 — Duas salas sob a cidade",
+              "t": "Capítulo 5 — A cidade sob a cidade",
               "n": "5",
-              "p": 3340,
+              "p": 1645,
               "x": false
             },
             {
-              "t": "Capítulo 6 — O turno que mantém a nave no céu",
+              "t": "Capítulo 6 — Aparências",
               "n": "6",
-              "p": 3343,
+              "p": 1255,
               "x": false
             },
             {
-              "t": "Capítulo 7 — O preço de uma aparência",
+              "t": "Capítulo 7 — Uma xícara de café",
               "n": "7",
-              "p": 811,
+              "p": 2796,
               "x": false
             },
             {
-              "t": "Capítulo 8 — Uma xícara para um desconhecido",
+              "t": "Capítulo 8 — O significado de ghoul",
               "n": "8",
-              "p": 541,
+              "p": 1003,
               "x": false
             },
             {
-              "t": "Capítulo 9 — Rostos conhecidos, nomes desconhecidos",
+              "t": "Capítulo 9 — O estudante universitário",
               "n": "9",
-              "p": 588,
+              "p": 1358,
               "x": false
             },
             {
-              "t": "Capítulo 10 — O peso de uma palavra",
+              "t": "Capítulo 10 — Rostos conhecidos",
               "n": "10",
-              "p": 543,
+              "p": 1079,
               "x": false
             },
             {
-              "t": "Capítulo 11 — O mundo além das páginas",
+              "t": "Capítulo 11 — Rize",
               "n": "11",
-              "p": 552,
+              "p": 1460,
               "x": false
             },
             {
-              "t": "Capítulo 12 — Antes que a cidade mudasse",
+              "t": "Capítulo 12 — O acidente",
               "n": "12",
-              "p": 502,
+              "p": 1847,
               "x": false
             },
             {
-              "t": "Capítulo 13 — A notícia da madrugada",
+              "t": "Capítulo 13 — O despertar",
               "n": "13",
-              "p": 481,
+              "p": 1102,
               "x": false
             },
             {
-              "t": "Capítulo 14 — O gosto do desconhecido",
+              "t": "Capítulo 14 — A fome",
               "n": "14",
-              "p": 505,
+              "p": 1011,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — O retorno à universidade",
+              "n": "15",
+              "p": 1215,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — Uma amizade ameaçada",
+              "n": "16",
+              "p": 2379,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — O refúgio",
+              "n": "17",
+              "p": 1704,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — A primeira escolha",
+              "n": "18",
+              "p": 1753,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — Informações contraditórias",
+              "n": "19",
+              "p": 1224,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — Um lugar à mesa",
+              "n": "20",
+              "p": 1473,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — Aprendendo a trabalhar",
+              "n": "21",
+              "p": 1608,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — Hinami",
+              "n": "22",
+              "p": 1617,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — Os investigadores",
+              "n": "23",
+              "p": 1723,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — Os vizinhos misteriosos",
+              "n": "24",
+              "p": 1535,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — Duas versões da mesma cidade",
+              "n": "25",
+              "p": 1400,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — O convite",
+              "n": "26",
+              "p": 1438,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — Além das aparências",
+              "n": "27",
+              "p": 1144,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — Baluarte",
+              "n": "28",
+              "p": 1445,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — Doom Slayer",
+              "n": "29",
+              "p": 1559,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — Uma humanidade diferente",
+              "n": "30",
+              "p": 1492,
               "x": false
             }
           ]
@@ -10155,14 +10251,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-19T04:20:53.818Z",
+    "quando": "2026-12-19T20:10:59.243Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11353306,
-        "sha256": "df038965f5a40c672ee776fdeacbfb233311c22af0350fdf8967e04d4be4f645",
+        "bytes": 11471038,
+        "sha256": "3419202d4a0b00e3e146653e808d7b276edb3f4796bdb2deaf34a95f47b3b9ba",
         "partes": 27
       },
       {
