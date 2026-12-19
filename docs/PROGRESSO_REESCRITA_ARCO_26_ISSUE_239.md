@@ -6,16 +6,18 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 
 - Base da fase 1: `a9e85e3`, após os PRs #238 e #241.
 - Fases 1 e 2 incorporadas à main pelos PRs #253 e #263. A fase 3 parte de `e6802ad`.
-- Branch: `codex/issue-239-fase-3`.
+- Branch: `codex/issue-239-fase-4`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
-- Acumulado de 90/90 capítulos reescritos e conferidos.
-- A issue #239 reserva os capítulos 91–120 para a fase 4 e os capítulos 121–150 para a fase 5.
+- Fase 3 concluída com 30/30 capítulos (61–90) e incorporada à main pelo [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
+- Fase 4 concluída com 30/30 capítulos (91–120) no [PR #292](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/292), a partir de `ca346e6`.
+- Acumulado de 120/120 capítulos reescritos e conferidos.
+- Progresso geral de 120/150 capítulos do Arco 26.
+- Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
 
-Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e identificação de falas, compatível com a convenção de `contarPalavras` da biblioteca. Original: commit `dea9908`, anterior à execução da issue #237. A contagem não é uma meta de duração.
+Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e identificação de falas, compatível com a convenção de `contarPalavras` da biblioteca. Original: commit `dea9908`, anterior à execução da issue #237. A contagem não é uma meta de duração. A tabela começa no título de cada capítulo. No catálogo, a primeira entrada inclui também o cabeçalho do arco, `# O Outro Lado`, que acrescenta quatro itens à contagem do capítulo 1.
 
 | Capítulo e título | Original | Atual | Status | Commit da versão |
 | --- | ---: | ---: | --- | --- |
@@ -109,6 +111,36 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 88 — Antes da noite mais alta | 2521 | 2400 | Reescrito e conferido | `7ab44de` |
 | Capítulo 89 — A noite antes da última volta | 2712 | 2651 | Reescrito e conferido | `7ab44de` |
 | Capítulo 90 — Quer conhecer? | 3220 | 3248 | Reescrito e conferido | `43b2de3` |
+| Capítulo 91 — Quinze minutos | 3100 | 3067 | Reescrito e conferido | `3811c0a` |
+| Capítulo 92 — O nome não explica o lugar | 3123 | 3431 | Reescrito e conferido | `ba94b7b` |
+| Capítulo 93 — O caminho de volta | 3140 | 3278 | Reescrito e conferido | `3811c0a` |
+| Capítulo 94 — O irmão que voltou à praça | 3107 | 3241 | Reescrito e conferido | `3811c0a` |
+| Capítulo 95 — Perguntem para mim | 3664 | 3867 | Reescrito e conferido | `3811c0a` |
+| Capítulo 96 — Dois pedidos | 3667 | 3762 | Reescrito e conferido | `3811c0a` |
+| Capítulo 97 — Guerra sem fim | 3134 | 3116 | Reescrito e conferido | `9e072db` |
+| Capítulo 98 — Todos aos postos | 3132 | 3301 | Reescrito e conferido | `9e072db` |
+| Capítulo 99 — O tamanho da pergunta | 3066 | 3443 | Reescrito e conferido | `9e072db` |
+| Capítulo 100 — Dez minutos | 3055 | 3114 | Reescrito e conferido | `3811c0a` |
+| Capítulo 101 — Aqui estamos | 3050 | 3145 | Reescrito e conferido | `2f62e58` |
+| Capítulo 102 — Antes do nome | 2734 | 2937 | Reescrito e conferido | `3811c0a` |
+| Capítulo 103 — Antes de Marte | 3000 | 2945 | Reescrito e conferido | `205b02d` |
+| Capítulo 104 — O chamado de Phobos | 2680 | 2810 | Reescrito e conferido | `205b02d` |
+| Capítulo 105 — A lua que estava sobre o Inferno | 2547 | 2731 | Reescrito e conferido | `f30c993` |
+| Capítulo 106 — A Terra também ardia | 2604 | 2612 | Reescrito e conferido | `f30c993` |
+| Capítulo 107 — A porta que ele não fechou | 2543 | 2570 | Reescrito e conferido | `39f5ef3` |
+| Capítulo 108 — O estrangeiro diante dos portões | 2569 | 2649 | Reescrito e conferido | `39f5ef3` |
+| Capítulo 109 — A língua que se aprende ficando | 2532 | 2704 | Reescrito e conferido | `8b20221` |
+| Capítulo 110 — A primeira porta dos Sentinelas | 2560 | 2786 | Reescrito e conferido | `8b20221` |
+| Capítulo 111 — A força oferecida | 2656 | 2565 | Reescrito e conferido | `e0ef90a` |
+| Capítulo 112 — O gigante que ainda não era o DEUS IRAE | 2526 | 2287 | Reescrito e conferido | `e0ef90a` |
+| Capítulo 113 — Metal, asas e gente no chão | 2557 | 2406 | Reescrito e conferido | `3811c0a` |
+| Capítulo 114 — Os que abriram a porta | 2414 | 2276 | Reescrito e conferido | `538a3a2` |
+| Capítulo 115 — O que a prisão não explica | 2037 | 1945 | Reescrito e conferido | `538a3a2` |
+| Capítulo 116 — A mesa de pedra | 1989 | 1933 | Reescrito e conferido | `e7f95a0` |
+| Capítulo 117 — O preço de uma fonte | 1869 | 1834 | Reescrito e conferido | `e7f95a0` |
+| Capítulo 118 — A vitória que não pertenceu a Hayden | 1841 | 1824 | Reescrito e conferido | `eb93cef` |
+| Capítulo 119 — O trecho sem registro | 1820 | 1802 | Reescrito e conferido | `eb93cef` |
+| Capítulo 120 — Uma Terra que ainda lutava | 2126 | 2196 | Reescrito e conferido | `eb93cef` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -298,6 +330,75 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **89** — A classificação retoma em lembrança a manhã do nono dia, véspera da final. Preservadas as baterias, a desistência, a volta com Issei, a placa do Setor 4, as lanternas e o bilhete com o quarto assento. Ajustada a migalha que confirma o lanche. A pergunta sobre o Inferno parte da conversa de Rias e Sirzechs e conduz à churrasqueira do 90.
 - **90** — Preservados o humor da churrasqueira, o convite na ponte, a escolha de Rias, o cuidado dos amigos e de Price, as proteções e a travessia. Recuperada a frase “Para os demônios” e unificadas as duas descrições da abertura. A pedra, o tempo da nave e os olhos fechados de Rias preparam a chegada do 91.
 
+## Comparação editorial dos capítulos 91–92
+
+- **91** — Da pedra branca à volta de Slayer, o relógio da Infinity marca os quinze minutos e a voz no comunicador retoma o acordo do 90. Preservados os movimentos no vale, a lembrança de Loki e dos treinos, o aviso a Price, o reconhecimento, a água e a pergunta sobre Anos. A voz no oitavo minuto soa uma única vez. O limite nas colinas distingue a posição isolada da região que a nave visitará.
+- **92** — A lembrança da luva recupera o “Ainda não” do hangar no 31 e o aperto de mão do 60. A guerra levou Slayer ao Inferno, sem fazer dele seu lugar de nascimento, como nos arcos 1 e 3. Preservados a panela, os limites da magia, a leitura da estrada, os problemas do Submundo, o reino, Azazel e o carrinho do pão. A visita ocorre à noite, e a chegada ao arco só acontece uma vez.
+
+## Comparação editorial dos capítulos 93–94
+
+- **93** — As marcas e o clarão separam o que Rias viu do que pode concluir. Mantidos o convite retribuído, o medo de Slayer, a alternativa de retorno, o módulo de Price do 90 e os limites do relato. A brincadeira respeita a autorização dada no 92. A subida à pedra não se repete. O vale fica para trás sem criar uma ameaça ao Submundo.
+- **94** — A volta pela câmara e pelo transporte aparece na memória de Rias, entre os boxes e o reencontro com Issei. Corrigida a luz da tarde para a noite do 90. Mantidos os dois microfones de Wade, a lembrança do carro azul, as doze perguntas, a escuta de Sirzechs, Grayfia e o abraço. O relato ao irmão começa uma só vez e distingue os quinze minutos da espera. Akeno ajuda a reunir o grupo da primeira visita.
+
+## Comparação editorial dos capítulos 95–96
+
+- **95** — A cadeira, o prato e o caderno acompanham perguntas distintas de Kiba, Asia, Xenovia, Azazel, Issei, Ddraig, Akeno e Gasper. Corrigida a referência a Sirzechs como irmão de Rias ao responder a Kiba. As anotações de Azazel acompanham as mudanças de assunto. Preservados o humor de Price e Wade, o direito de Gasper de só ouvir e o primeiro pedido na cozinha, com referência aos relatos a Pentecost e Shirou nos arcos 1 e 3.
+- **96** — Os dois pedidos se distinguem entre a cozinha e a arquibancada. A volta breve à sala resolve a repetição da despedida e do prato. Mantidos a escolha de Gasper, a ajuda de Asia, os acenos de Issei à nave, a conversa dos irmãos à janela, Sona e o humor da cadeira, do molho e do nome do carro. A bateria é de exibição na véspera. Grayfia ouve Sirzechs e ainda decide. O rádio de Price prepara a chamada reservada.
+
+## Comparação editorial dos capítulos 97–99
+
+- **97** — O som da chamada liga a praça aos conveses sem duplicar o anúncio. Chief pede meios de resgate como estrategista da ALFA, preservado o comando de Slayer conforme a ficha da equipe. A mobilização até a TANGO (Arco 25) mantém a guarda das 27 quadras. Gasper escolhe ficar, Grayfia exige contato e Price pergunta a Slayer se conseguirá partir por vontade própria.
+- **98** — O despertar após uma pausa mantém a noite do 90 e reserva a manhã do décimo dia ao 132. A visita alterna cápsula, triagem, cozinha e alojamento da TANGO, formada no fim do Arco 25. A foto da bateria e a chamada interrompida aproximam o custo de levar os moradores. Koneko esclarece a autoridade de retirada, e a terceira saída segue em estudo.
+- **99** — A pergunta de Sirzechs passa pela terceira travessia da rua e pelas vozes sob o chão. Grayfia distingue ataque de queda, Xenovia esclarece o uso de “demônio” e Issei cobra o custo de levar a Infinity. Conservados a véspera, o Inferno dos Arcos 1 e 3 distinto do Submundo, os quinze minutos da primeira visita e o relato anterior ao título, sem total fictício de mundos.
+
+## Comparação editorial dos capítulos 100–102
+
+- **100** — A contagem segue em ordem, com o ensaio das portas antes da partida e o paciente protegido antes da confirmação. A despedida de Grayfia em Kuoh é uma lembrança anterior à contagem. Preservados os três testes da CHARLIE, as delegações e o selo de Grayfia, Gasper em Kuoh e os nove passageiros. Mantêm-se a autonomia das equipes até a TANGO (Arco 25) e a recusa de Slayer em partir só porque o relógio zerou.
+- **101** — A primeira dobra retoma a véspera. A parada de Shockwave e o teste com carga dão consequência à autonomia da ponte. Preservadas ALFA a TANGO, a guarnição em Kuoh e a escala provisória dos titãs, sem confundi-los com o Campeão do Arco 1. Slayer marca o sinal incerto, adia qualquer descida e espera a mensagem a Gasper antes do relato.
+- **102** — A avenida, o símbolo e o tempo de recolher a sonda mantêm a observação sem desembarque. Identificadas as falas e retomados o carro azul, o semáforo e as fitas do Evento Histórico (88–90). A soldada orienta a menina sem tirar o semáforo das mãos dela, como no 88. A TANGO do Arco 25 tem planos em Kuoh. Slayer separa a vida em casa do título e chega à ordem injusta, sem adiantar a decisão do 103.
+
+## Comparação editorial dos capítulos 103–104
+
+- **103** — A pergunta de Rias abre espaço para a cozinha, Daisy, o vizinho e a garagem. Corrigidos o pronome da coelha e o peso sobre a cadeira. O exercício do ferido e o relato de Price substituem explicações repetidas sobre liderança. Mantidos os civis, o soco, a investigação e a transferência do fuzileiro terrestre do Arco 1. A UAC, Phobos e o sumiço de Deimos preparam o chamado.
+- **104** — A ordem das notícias recebidas no 103 se distingue da ordem do desaparecimento de Deimos e do chamado. Os sons conduzem a busca em Phobos. Mantidos o trabalhador transformado, o equipamento anterior à Praetor do Arco 1, a falsa confirmação, os dois nomes, o recuo do posto e o sinal além da moldura. A comparação com a Infinity evita repetir a explicação de cada risco e sustenta o primeiro passo.
+
+## Comparação editorial dos capítulos 105–106
+
+- **105** — A busca pelo dono do rádio liga os crachás, a enfermaria, as quatro assinaturas ausentes e os dois companheiros na escada. Preservados os limites da reconstrução, o corte parcial do transporte e o operador de Phobos. A incerteza sobre os desaparecidos passa pelas respostas a Asia e pelo relatório sem estimativa. Price reconhece o gesto que antecede os contatos após a vitória na baía do Arco 1.
+- **106** — A pergunta que Issei guarda diante da perda de Daisy fecha a volta à Terra. Retirada a menção externa aos jogos. A rua da água, o posto, a fotografia, a operadora, a manutenção e o técnico sustentam a evacuação e a queda da barreira. Preservados os ecos do Setor 6 e do piloto no 89, a referência à PPDC do Arco 1 e o limite da vitória. A escolha de permanecer no Inferno continua reservada à campanha seguinte.
+
+## Comparação editorial dos capítulos 107–108
+
+- **107** — Reordenados a oferta de retirada, a recusa do técnico, o envio do mapa e o único fechamento da comporta, antes narrado duas vezes. Mantidos a quarentena, o vídeo, a conferência do ferido, a Mãe dos Demônios e a decisão de continuar lutando. A conversa com Sirzechs evita atribuir categorias do Submundo ao Inferno. A perda da noção de tempo conduz aos Sentinelas do Arco 1 sem antecipar título ou transformação.
+- **108** — A passagem da fronteira, a patrulha e o curador aparecem pelos sentidos do estrangeiro ferido. As três versões do relatório, o lacre, o aprendiz, o desenho e a troca de nomes desenvolvem a confiança sem repetir juízos sobre a cidade. Mantidos o equipamento humano anterior à Praetor, os limites do corpo, a patrulha deslocada e a prova contestada. O acolhimento gradual amplia o encontro com os Sentinelas relatado no Arco 1.
+
+## Comparação editorial dos capítulos 109–110
+
+- **109** — A arena e a custódia levam ao alojamento, ao mercado, às lições de Tarek e Mara e à festa de Argent D’Nur. O jantar começa pelo convite e o comentário sobre o pão de Soap agora pertence à conversa na Infinity. Mantidos o mapa, a desconfiança do soldado, a fita, a objeção do curador e o desejo de regressar à Terra. O vínculo com os Sentinelas do Arco 1 precede a autoridade e as três perguntas de Mara preparam a patrulha.
+- **110** — A escolta, o segundo selo e o relatório delimitam quem comandava, quem interpretava a pedra e quem só observava. A comparação com Kuoh retoma as assembleias dos capítulos 63 e 68. Mantidos o guarda na enfermaria, o adiamento da incursão, os testes, a mãe, a bota e a carga dividida com Mara. A desconfiança persiste e a força continua humana até a proposta do 111, conforme os Arcos 1 e 3.
+
+## Comparação editorial dos capítulos 111–113
+
+- **111** — Os três pedidos do posto passam a soar já na oferta. Reunidas as lembranças da Máquina da Divindade e preservados o transporte, os dezessete retirados, as duas ações, as objeções de Tarek, Lira e Hadrik e a origem do título. A dádiva do Seraphim retoma o Arco 3. Rias reconhece a participação da nave e das equipes em Kuoh.
+- **112** — O percurso da ponte liga o treino com Hadrik à defesa do reservatório, à ação da infantaria e ao desenho da menina. Reunidas as descrições da queda. O Atlan original precede as modificações e os 160 metros da baía no Arco 1. A roda do carro azul e os caminhos de Kuoh ligam a missão à festa.
+- **113** — O movimento das asas liga o ensaio ao voo e a ponte deslocada leva ao novo mapa de queda. Preservados o gerador, os voos afetados, o caminhão, a junta, a seta e os dois relatos. Mantida a autonomia de Serrat, ligado ao Slayer no Arco 25 e no capítulo 6, sem antecipar a restauração do Atlan do Arco 1. A referência ao estudo das modificações usa a rede de aliados, conforme a cronologia dos capítulos 126–130.
+
+## Comparação editorial dos capítulos 114–115
+
+- **114** — A investigação de Mara desemboca numa única sequência no portão interno. Mantidos os três mapas, a voz sem identificação, o resgate, o julgamento e as pistas sem resposta. Recuperada a conversa da festa sem citar o número do capítulo. A fala a Shirou no Arco 3 se refere aos traidores, preservando os Sentinelas que resistiram e a vigilância na Infinity.
+- **115** — A suspensão da partida do Atlan conduz à campanha de Thira e Valen. Mantidos o julgamento infernal, Daisy, a corrente, Novik, Marok, a Khan Maykr, o Arquiteto e a história da Praetor. Separados o fim da campanha, o desabamento posterior e o selo após Davoth, sem criar datas ou atribuir a captura a Revelations. A mesa prepara o despertar em Marte.
+
+## Comparação editorial dos capítulos 116–117
+
+- **116** — O alarme e o movimento do ombro ligam a captura ao despertar. Distinguidos o desconhecimento da instalação e a UAC já vista no capítulo 104. Preservados Hayden, a primeira colaboração com VEGA, os dois arquivos, o cientista, as técnicas, os três sobreviventes de destino incerto e a perseguição a Olivia. A leitura duplicada retoma a cautela na Infinity.
+- **117** — O pacto verificável com Hayden e VEGA passa pelo operador da fundição, os relatórios e a válvula. Esclarecida a contagem dos quatro procurados e dos quatro encontrados sem inventar baixas. Mantidos o atalho da funcionária, a observação de Koneko, o paralelo com a PPDC do Arco 1 e a chegada de Olivia à torre.
+
+## Comparação editorial dos capítulos 118–120
+
+- **118** — A porta do elevador e a lembrança da primeira falha de VEGA dão peso ao resgate e à cópia. Preservados a torre, Lazarus, o Cyberdemon, a retirada médica, a Spider Mastermind e o uso da ligação por Hayden. A consulta a Chief e Shockwave contrasta a retirada forçada com o comando a bordo. A partida permanece distinta dos dois selos.
+- **119** — A linha interrompida separa a expulsão por Hayden da chegada à Terra. A distinção entre DOOM II e Eternal passa pelas redes da nova invasão. Preservados o técnico da rota aliada, a integração de VEGA, a porta, os limites da fortaleza e os sobreviventes sem sinal. As modificações do Atlan continuam posteriores. A escada e Arun preparam a estação do 120.
+- **120** — A luz da estação conduz da barcaça de Nilox à escada de Arun, à água, à escola e à triagem. Preservados a dúvida sobre a Terra natal, as 27 quadras, a sabotagem, os dois relatórios e o alerta do Ícone. A rota necessária para ajudar a Terra prepara Exultia no 121 sem antecipar as decisões dos outros sacerdotes.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -305,7 +406,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 91–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–90 e 121–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -326,4 +427,30 @@ Os capítulos 61–90 passaram de 95.781 para 94.690 palavras conforme a tabela.
 
 A chegada a Kuoh no 61 retoma o voo de volta do 60. No nono dia, a investigação do carro e a classificação da corrida retomam a manhã, enquanto outras atrações avançam até a noite. A conversa de Rias com Sirzechs leva à pergunta que ela faz a Slayer na churrasqueira. O 90 termina quando Rias fecha os olhos ao cruzar a passagem. O 91 começa quando ela os abre e percebe o calor através do campo de proteção.
 
-A integração da revisão do Arco 27 que chegou à `main` pelo PR #289 exigiu recalcular o manifesto. O conteúdo do Arco 27 foi conferido contra `9a1b3d4`. A única mudança no texto consolidado em relação a essa base está nos capítulos 61–90 do Arco 26.
+A integração da revisão do Arco 27 que chegou à `main` pelo PR #289 exigiu recalcular o manifesto. O conteúdo do Arco 27 foi conferido contra `9a1b3d4`. Na fase 3, somente os capítulos 61–90 do Arco 26 mudaram no texto consolidado em relação a essa base.
+
+## Continuidade da fase 4
+
+O [plano da origem do Slayer](PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md) orienta a sequência atual. A primeira visita começa na noite anterior à final. A pedra branca, o comunicador e a proteção retomam a saída da Infinity no 90. A vida em Kuoh prossegue durante a conversa. O plano arquivado das duas viagens usa a numeração antiga.
+
+Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o selamento. O arco 25 retoma a Máquina Divina e Serrat. A lembrança do Atlan precede o DEUS IRAE de 160 metros visto em Hong Kong. O aprisionamento anterior ao despertar em Marte e o selo posterior a Davoth são episódios distintos.
+
+## Fechamento da fase 4
+
+Os 30 capítulos passaram de 80.842 para 82.577 palavras. A contagem inclui os títulos e a identificação das 1.301 falas diretas. A tabela por capítulo aponta para a última versão do texto. O commit `3811c0a` reúne os ajustes finais de continuidade e de linguagem.
+
+| Capítulos | Original | Atual | Continuidade verificada |
+| --- | ---: | ---: | --- |
+| 91–96 | 19.801 | 20.646 | Da pedra branca à volta a Kuoh. Rias fala por si. Gasper pode ouvir a história sem atravessar. |
+| 97–102 | 18.171 | 19.056 | A Infinity leva nove visitantes. Grayfia e Gasper ficam em Kuoh. A festa segue sob a guarda das equipes de terra. |
+| 103–110 | 21.035 | 21.807 | O fuzileiro, Daisy, Phobos e Deimos, a retirada da Terra e o acolhimento pelos Sentinelas. |
+| 111–115 | 12.190 | 11.479 | A transformação de Slayer, o Atlan, Serrat, a traição e as lacunas na memória anterior ao despertar em Marte. |
+| 116–120 | 9.645 | 9.589 | Hayden, VEGA, Olivia, a volta à Terra e a busca pelos sacerdotes. |
+
+O catálogo foi regenerado a partir das partes publicadas. A conferência abrangeu as contagens, a numeração, as identificações de falas e a comparação do texto consolidado com o da base da fase. Os 14 testes do site e a geração das quatro coleções passaram.
+
+### Passagem para a fase 5
+
+Retomar no **capítulo 121 — A cidade que o reconheceu**. No fim do 120, a estação de Arun e o hospital dão sentido à urgência de chegar aos outros dois sacerdotes. O caminho leva a Exultia, onde o reconhecimento dos símbolos de Tarek, das marcações de Mara e do trabalho da oficina de Hadrik retoma a convivência em Argent D’Nur.
+
+Na conversa a bordo, a Infinity permanece em observação. A procura pelos sacerdotes pertence ao passado de Slayer. A promessa de contar a história a Gasper continua de pé, e a final em Kuoh ainda está por acontecer. A reconstrução do Atlan, a chegada a Hong Kong e a formação da Baluarte ficam para a sequência já existente. Nenhum capítulo de 121 a 150 foi reescrito nesta fase.
