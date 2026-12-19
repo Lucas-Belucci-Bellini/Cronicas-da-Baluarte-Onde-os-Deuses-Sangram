@@ -11,9 +11,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 2 concluída: 30/30 (31–60).
 - Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
 - Fase 3 incorporada à main pelo PR #288. Base da fase 4 em `ca346e6`.
-- Fase 4 em andamento com 9/30 capítulos (91–120).
-- Acumulado de 99/120 capítulos reescritos e conferidos.
-- Progresso geral de 99/150 capítulos do Arco 26.
+- Fase 4 em andamento com 12/30 capítulos (91–120).
+- Acumulado de 102/120 capítulos reescritos e conferidos.
+- Progresso geral de 102/150 capítulos do Arco 26.
 - Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
@@ -121,6 +121,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 97 — Guerra sem fim | 3134 | 3116 | Reescrito e conferido | `9e072db` |
 | Capítulo 98 — Todos aos postos | 3132 | 3301 | Reescrito e conferido | `9e072db` |
 | Capítulo 99 — O tamanho da pergunta | 3066 | 3443 | Reescrito e conferido | `9e072db` |
+| Capítulo 100 — Dez minutos | 3055 | 3062 | Reescrito e conferido | `2f62e58` |
+| Capítulo 101 — Aqui estamos | 3050 | 3145 | Reescrito e conferido | `2f62e58` |
+| Capítulo 102 — Antes do nome | 2734 | 2926 | Reescrito e conferido | `2f62e58` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -331,6 +334,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **98** — O despertar após uma pausa mantém a noite do 90 e reserva a manhã do décimo dia ao 132. A visita alterna cápsula, triagem, cozinha e alojamento da TANGO, formada no fim do Arco 25. A foto da bateria e a chamada interrompida aproximam o custo de levar os moradores. Koneko esclarece a autoridade de retirada, e a terceira saída segue em estudo.
 - **99** — A pergunta de Sirzechs passa pela terceira travessia da rua e pelas vozes sob o chão. Grayfia distingue ataque de queda, Xenovia esclarece o uso de “demônio” e Issei cobra o custo de levar a Infinity. Conservados a véspera, o Inferno dos Arcos 1 e 3 distinto do Submundo, os quinze minutos da primeira visita e o relato anterior ao título, sem total fictício de mundos.
 
+## Comparação editorial dos capítulos 100–102
+
+- **100** — A contagem segue em ordem, com o ensaio das portas antes da partida e o paciente protegido antes da confirmação. Preservados os três testes da CHARLIE, as delegações e o selo de Grayfia, Gasper em Kuoh e os nove passageiros. Mantêm-se a autonomia das equipes até a TANGO (Arco 25) e a recusa de Slayer em partir só porque o relógio zerou.
+- **101** — A primeira dobra retoma a véspera. A parada de Shockwave e o teste com carga dão consequência à autonomia da ponte. Preservadas ALFA a TANGO, a guarnição em Kuoh e a escala provisória dos titãs, sem confundi-los com o Campeão do Arco 1. Slayer marca o sinal incerto, adia qualquer descida e espera a mensagem a Gasper antes do relato.
+- **102** — A avenida, o símbolo e o tempo de recolher a sonda mantêm a observação sem desembarque. Identificadas as falas e retomados o carro azul, o semáforo e as fitas do Evento Histórico (88–90). A TANGO do Arco 25 tem planos em Kuoh. Slayer separa a vida em casa do título e chega à ordem injusta, sem adiantar a decisão do 103.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -338,7 +347,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–90 e 100–150 idênticos byte a byte à base da fase 4 `ca346e6`.
+- Capítulos 1–90 e 103–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -369,4 +378,4 @@ Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o se
 
 ## Próximo capítulo da fase 4
 
-Retomar pelo Capítulo 100 — Dez minutos. Conferir a transição do 120 ao 121 sem alterar o 121.
+Retomar pelo Capítulo 103 — Antes de Marte. Conferir a transição do 120 ao 121 sem alterar o 121.

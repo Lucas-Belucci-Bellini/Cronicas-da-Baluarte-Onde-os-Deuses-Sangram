@@ -205029,7 +205029,9 @@ Sirzechs confessou à irmã que, para quem respondia por um governo, era duro ou
 
 ### A terceira resposta
 
-Shockwave não chamou os visitantes quando o último módulo de transporte ficou pronto. Chamou Chief e Price. Os três se encontraram diante do painel de retirada, onde duas rotas apareciam em verde e uma terceira permanecia cinza. A ancoragem de reserva tinha estabilidade suficiente para enviar um sinal, mas ainda não para sustentar o retorno de todos.
+Quando o último módulo de transporte ficou pronto, Shockwave mandou chamar Chief e Price. Os visitantes teriam de esperar.
+
+Diante dos três, no painel de retirada, duas rotas em verde. A terceira continuava cinza. A ancoragem de reserva já sustentava a transmissão de um sinal. Faltava saber se aguentaria a volta de todos.
 
 **Chief:**
 
@@ -205037,191 +205039,245 @@ Shockwave não chamou os visitantes quando o último módulo de transporte ficou
 
 **Shockwave:**
 
-— Concordo. Quero testar o caminho de retorno com massa equivalente à de todos os passageiros. Sem pessoas no teste.
+— De acordo. Quero a massa equivalente à de todos os passageiros no teste de retorno. Sem ninguém dentro do módulo.
 
-Price entregou a lista de equipamentos que podiam simular o peso. Um grupo da CHARLIE levou as caixas até o módulo vazio. O teste não foi bonito: a primeira tentativa devolveu duas caixas na posição correta e uma girada, presa pela alça. A mecânica anotou a falha antes que alguém sugerisse chamá-la de tolerável.
+Price passou à CHARLIE a relação do equipamento que, junto, daria o peso necessário. Levaram as caixas para o módulo vazio.
+
+Na primeira tentativa voltaram duas sobre as marcas. A terceira apareceu de lado, presa pela alça. A mecânica já tinha registrado a falha quando se começou a falar em margem de tolerância.
 
 **Mecânica:**
 
-— Uma pessoa teria batido no anteparo. De novo.
+— Se fosse uma pessoa, tinha batido no anteparo. De novo.
 
-No segundo teste, Shockwave mudou a sequência de estabilização. Todas as caixas voltaram ao ponto marcado. No terceiro, apagou a energia da rota principal no meio do processo. O sistema de reserva assumiu e devolveu a carga sem perder a contagem. Só então o painel mostrou três caminhos utilizáveis.
+Shockwave alterou a sequência de estabilização. Na segunda tentativa, as caixas pousaram nas marcas. Na terceira, com a carga a meio caminho, ele cortou a energia da rota principal. A reserva assumiu. A carga voltou completa e a contagem se manteve até o fim.
+
+O cinza no painel deu lugar ao verde.
 
 **Price:**
 
-— Agora podemos chamar o comandante.
+— Agora dá pra chamar o comandante.
 
 **Shockwave:**
 
-— Agora podemos perguntar se a entrada ainda vale o risco. Não confunda as duas coisas.
+— Agora podemos perguntar se a entrada ainda vale o risco, capitão. Há uma diferença.
 
-O Slayer recebeu os resultados e quis saber da falha inicial. A mecânica descreveu o giro da caixa, o ajuste e a repetição. Não era um relatório feito para agradá-lo. Era justamente por isso que ele confiava nele.
+A primeira coisa que Slayer quis saber quando recebeu os resultados foi como a caixa tinha ficado naquela posição. A mecânica lhe mostrou o giro, o ajuste que fizeram e o resultado das duas repetições. Começou justamente por onde um sujeito ansioso por lhe agradar teria passado depressa.
 
 **Slayer:**
 
-— Mantém a pessoa que apontou a falha na equipe de retirada. Quero alguém disposto a parar o processo se o painel disser uma coisa e ela vir outra.
+— Mantém essa mecânica na equipe de retirada. Se o painel disser uma coisa e ela enxergar outra, quero alguém ali que mande parar.
 
 ### O que cada um leva
 
-Rias recebeu uma pulseira de comunicação, uma indicação de saída e uma instrução simples: se perdesse a voz no rádio, mostraria o sinal luminoso. O equipamento não lhe deu patente nem função militar. Akeno verificou o próprio canal e fez Rias repetir a frequência em voz alta. Issei tentou brincar que havia estudado para provas menos difíceis; Koneko respondeu que nesta pelo menos ele podia pedir ajuda.
+Assim que recebeu a pulseira de comunicação, Rias foi conferir a saída que lhe indicaram. Se perdesse a voz no rádio, bastava erguer o pulso e mostrar a luz. Mesmo equipada, continuava sendo uma convidada. Nenhum posto militar a assumir.
+
+Akeno testou o canal dela e fez Rias repetir a frequência em voz alta. Issei comentou que já tinha estudado para provas mais fáceis. Koneko lembrou que pelo menos naquela ele podia pedir ajuda.
 
 **Issei:**
 
-— Vou pedir. Não vou fingir que entendi o mapa inteiro.
+— Pois vou pedir mesmo. Acha que eu entendi aquele mapa inteiro?
 
 **Koneko:**
 
 — Progresso de novo.
 
-Sirzechs examinou o documento de delegação antes de entregá-lo a Grayfia. Não havia escrito que ela ficaria “no lugar dele” em tudo. Listava decisões urgentes, canais de comunicação e o ponto em que uma demora significaria que ela deveria agir sem esperar uma resposta da Infinity. Ela leu duas vezes e encontrou uma lacuna.
+Sirzechs fez uma última leitura antes de passar a Grayfia o documento que lhe delegava parte de suas atribuições. Indicara o que ela podia decidir em caso de urgência, por onde entrar em contato com ele e, sobretudo, quanto podia esperar por uma resposta da Infinity antes de agir por conta própria.
+
+Grayfia releu a folha. Na segunda vez, achou uma lacuna.
 
 **Grayfia:**
 
-— E se o contato cair antes de vocês chegarem?
+— E se perdermos contato antes de vocês chegarem?
 
 **Sirzechs:**
 
-— Então a operação é considerada interrompida até que eu confirme o contrário. Você continua com o governo. Não envia reforços para uma passagem que não conhece.
+— Considere a operação interrompida até que eu diga o contrário. Você continua à frente do governo. E nada de enviar reforços por uma passagem que não conhecemos.
 
-Ela concordou, não porque a resposta afastasse a preocupação, mas porque lhe dava uma ação possível caso a preocupação se tornasse real. Depois ajustou o comunicador na gola do irmão, num gesto tão familiar que Rias precisou desviar o olhar por um instante.
+Grayfia assentiu. Ainda a preocupava que isso pudesse acontecer. Ao menos, se acontecesse, sabia o que fazer.
 
-Gasper ajudou Asia a separar um pequeno estojo de água e comida. Não iria junto. Tinha escolhido ficar com Grayfia e com os soldados responsáveis pelo retorno dos visitantes. Asia agradeceu sem dizer que ele era corajoso por encontrar um “papel” alternativo. Ele não precisava de uma função para justificar o não.
+Ajeitou o comunicador na gola de Sirzechs. Havia tanta intimidade naquele gesto distraído que Rias achou melhor olhar para outro lado.
+
+Gasper estava ajudando Asia a acomodar água e comida num estojo pequeno. Escolhera ficar perto de Grayfia, com os soldados que orientavam os visitantes na volta. Asia lhe agradeceu a ajuda e guardou o estojo. Nem uma palavra sobre a decisão dele. Já tinham conversado o que havia para conversar.
 
 ### A festa vê a porta fechar
 
-Nos setores de Kuoh, a sargento dos alojamentos fez uma última ronda. As grelhas que permaneceriam abertas tinham responsáveis; as que não tinham foram apagadas. O portal público da Infinity recebeu seus últimos visitantes de volta. Deadpool tentou propor um anúncio de despedida para a nave. Price vetou o microfone, mas deixou que ele entregasse comida a quem estava de serviço.
+Na última ronda pelos alojamentos de Kuoh, a sargento mandou apagar toda grelha que não tivesse quem tomasse conta. As outras podiam continuar acesas. Pelo portal público da Infinity voltavam os últimos visitantes.
+
+Deadpool ofereceu seus préstimos para um discurso de despedida. Pelo rádio, Price vetou o microfone. Se Wade queria ajudar, podia distribuir comida a quem estava de serviço.
 
 **Deadpool:**
 
-— Isso é censura gastronômica. Meu discurso vinha com pão.
+— Isso é censura gastronômica! Meu discurso vinha com pão!
 
 **Price:**
 
 — O pão pode embarcar. O discurso fica.
 
-Dante pegou um pedaço e perguntou ao Slayer se ele precisava de companhia. O comandante não transformou a pergunta em desafio. Disse que as unidades escolhidas já tinham funções definidas e que Dante teria um posto útil na reserva. Vergil, ao lado dele, ergueu a sobrancelha: no caso do irmão, “reserva” provavelmente significaria passar o tempo tentando descobrir onde a luta começaria. Price garantiu que a lista tinha tarefas suficientes para impedir isso.
+Dante pegou um pedaço e quis saber se Slayer precisava de companhia. As unidades já tinham suas tarefas, respondeu ele, mas tinha um trabalho bom para Dante na reserva.
 
-Rias atravessou a praça uma última vez. Os soldados alojados continuavam com uniformes, armas e rádios como na noite anterior. O cheiro de carne parecia pertencer a outra escala de tempo. Uma criança visitante pediu que a mãe guardasse para ela um lugar perto da pista quando as corridas voltassem. A mãe respondeu que guardaria, mas não adivinharia a hora.
+Vergil ergueu uma sobrancelha. Conhecendo o irmão, passar o tempo na reserva ia consistir em descobrir onde a briga começaria.
 
-Rias gostou da resposta. Não prometia uma volta imediata. Preservava a possibilidade de uma volta.
+Price garantiu aos dois que, com a lista que tinha em mãos, tempo livre era a última coisa com que Dante precisava se preocupar.
+
+Antes de subir de vez, Rias fez uma última travessia da praça. Ali continuavam os soldados dos alojamentos, de uniforme, armas e rádios a postos como no começo da noite. Tão familiar, o cheiro da carne na grelha. Parecia fazer dias que se sentara para comer com os amigos.
+
+Uma criança que viera de visita pediu à mãe que lhe guardasse um lugar junto à pista quando as corridas recomeçassem. A mãe garantiu o lugar. Agora, a hora, essa não ia adivinhar.
+
+Rias gostou da resposta. A menina podia contar com um lugar, mesmo que ninguém soubesse dizer quando.
+
+Já a bordo, uma técnica do posto de retorno marcou no painel de saída a posição de cada visitante. Rias quis saber por que mantinha duas portas à disposição se iam ficar todos juntos.
+
+**Técnica:**
+
+— Às vezes uma rota falha só pra uma parte do grupo. Quer deixar pra descobrir a outra porta na hora de correr?
+
+Issei repetiu o caminho até conseguir indicá-lo sem recorrer à tela. Kiba fez o mesmo e depois pediu que ela apagasse a iluminação de teste. Os dois ainda encontraram a faixa no chão.
 
 ### Dez minutos
 
-Na ponte, Shockwave anunciou o resultado da última verificação. Não havia visitantes civis fora dos pontos de acolhimento, a guarnição de Kuoh permanecia em terra, todas as equipes de ALFA a TANGO e todo o pessoal residente da Infinity tinham confirmado seus postos a bordo, os canais de retirada tinham sido testados com carga e cada passageiro visitante tinha uma confirmação individual. O Slayer ouviu o relatório inteiro.
+Na ponte, Slayer acompanhou a verificação de Shockwave até o fim. Os últimos visitantes civis já estavam nos pontos de acolhimento. A guarnição de Kuoh permanecia em terra. Da ALFA à TANGO, todas as equipes tinham confirmado seus postos a bordo, assim como o pessoal que morava na Infinity. Os canais de retirada tinham passado nos testes com carga. De cada convidado que faria a viagem havia uma confirmação individual.
 
 **Shockwave:**
 
-— A partir daqui, o tempo de entrada é uma escolha, não uma necessidade técnica.
+— Do ponto de vista técnico, podemos entrar. A hora fica a seu critério.
 
-O Slayer olhou para os rostos reunidos. Rias, Sirzechs, Issei, Akeno, Kiba, Koneko, Asia, Xenovia e Azazel. Cada um confirmara outra vez. Grayfia e Gasper permaneceriam. Price, Chief e os técnicos tinham seus próprios postos; não eram passageiros de uma visita guiada, mas responsáveis por trazê-los de volta.
+Slayer correu os olhos pelos nove rostos à sua frente. Rias e Sirzechs. Issei, Akeno, Kiba e Koneko. Asia, Xenovia e Azazel. Cada um deles voltara a dizer que sim. Grayfia e Gasper ficariam em Kuoh.
+
+Price, Chief e os técnicos já estavam nos postos de onde cuidariam de trazer todos de volta.
 
 **Slayer:**
 
 — Em dez minutos vamos para o Inferno de Doom. Preparem-se para o pior.
 
-Issei abriu a boca para perguntar o que significava “pior”. Fechou-a quando viu que o Slayer não havia dito aquilo para assustá-los. Era uma instrução sem detalhes falsos: ninguém ali sabia qual mudança o lugar apresentaria desta vez.
+Issei abriu a boca. Queria saber até onde ia aquele “pior”. Viu a expressão de Slayer e a pergunta morreu antes de sair. Quem ali podia adivinhar o que teria mudado desde a última vez que ele passara por lá?
 
 **Sirzechs:**
 
-— Se ainda podemos desistir, quero que isso seja dito agora, diante de todos.
+— Se ainda podemos desistir, gostaria que dissesse agora, diante de todos.
 
 **Slayer:**
 
-— Podem. Até a travessia começar. Depois dela, podem pedir a retirada. Não há vergonha nas duas escolhas.
+— Podem. Até começar a travessia. Depois é pedir a retirada. Ninguém aqui precisa ter vergonha de fazer uma coisa ou outra.
 
-Ele não perguntou se tinham certeza outra vez. Já tinham respondido. Repetir a pergunta a cada corredor faria da escolha deles um exame que nunca terminaria.
+Deixou a resposta com eles. Já os ouvira dizer o que queriam e não ia cobrar de ninguém, a cada corredor que atravessasse, nova prova de que tinha certeza.
 
 ### O intervalo que ninguém encurtou
 
-Faltavam dez minutos, mas a frase do Slayer não transformou a ponte em corrida. Shockwave enviou a ordem de espera aos conveses. Cada posto responderia a uma pergunta diferente; se alguma resposta não chegasse, a janela seria perdida sem discussão. O Inferno não precisava receber uma nave que estivesse atrasada para si mesma.
+A primeira ordem de Shockwave aos conveses foi de espera. Nos dez minutos que tinham, cada posto devia lhe dar uma resposta. Se faltasse uma só, deixariam passar a oportunidade de entrar.
 
-No nono minuto, a enfermaria repetiu os nomes dos passageiros. Um nome a mais seria investigado; um a menos interromperia a contagem. Asia ouviu seu nome junto aos de Rias e Issei, não como paciente presumida, mas como pessoa com canal e ponto de retorno próprios. O médico perguntou se ela ainda queria embarcar. Ela respondeu sim depois de conferir que Gasper permanecia com Grayfia.
+Naquele primeiro minuto, a responsável pelo refeitório recebeu os horários dos turnos e o intervalo em que poderia distribuir comida sem atrapalhar a circulação da equipe médica. A cozinha ficava aberta. Com Price, acertou onde deixar as caixas dos convidados. Mostrou a Issei a que estava guardada para a volta.
 
-No oitavo, Chief testou o contato entre ponte e hangar. Uma das linhas falhou por dois segundos. Isso bastou para que ele exigisse repetição. A TANGO transmitiu uma confirmação pelo circuito secundário enquanto a ALFA aguardava no principal. Rias ouviu os nomes das equipes, de ALFA até TANGO, espalhados pela nave como respostas de uma casa que checava seus cômodos antes de viajar.
+Ele se ofereceu para ajudar. Enquanto prendiam as caixas aos suportes, a mulher o pôs a ler os rótulos em voz alta. Ao terminar, Issei já sabia dizer, mesmo que a luz faltasse, quantas refeições havia ali e em que setor estavam.
 
-No sétimo, a cozinha registrou água e refeições nos pontos de espera. Issei se ofereceu para levar uma caixa e foi informado de que aquele corredor precisava ficar livre. O rapaz aceitou a negativa sem fazer dela um desafio. Ajudaria melhor mantendo o próprio caminho de retirada desobstruído.
+Faltavam nove minutos quando a enfermaria leu de volta os nomes dos passageiros. Se sobrasse um, iam apurar de quem se tratava. Se faltasse, a contagem parava ali.
 
-No sexto, a guarnição terrestre confirmou a situação dos vinte e sete quarteirões. Nada indicava ataque. Os soldados alojados em Kuoh estavam em seus postos e não receberiam ordem de embarque. A sargento pediu que Shockwave registrasse também as pessoas que continuariam cuidando da festa. A nave não era a única parte da Baluarte com tarefas naquela noite.
+Asia ouviu seu nome perto dos de Issei e Rias. A cada um correspondia um canal e um ponto de retorno. O médico quis ouvir dela se ainda queria ir. Depois de conferir que Gasper continuava com Grayfia, Asia disse que sim.
 
-No quinto, Azazel perguntou a Shockwave se podia fazer uma cópia privada do mapa parcial. Recebeu uma recusa. Ainda não tinham dados suficientes para distinguir rota de hipótese, e uma imagem separada da explicação poderia circular como certeza. Ele guardou o caderno sem protestar. Poderia perguntar ao Slayer sobre o que viveu; não precisava levar coordenadas para casa.
+A oito minutos da travessia, no teste de Chief entre a ponte e o hangar, uma linha caiu por dois segundos. Ele mandou repetir. A TANGO respondeu pelo circuito secundário enquanto a ALFA aguardava no principal. Rias começava a conhecer, de uma ponta à outra da lista, a voz de quem respondia por cada equipe.
 
-No quarto, Price se aproximou de Rias e Sirzechs. Repetiu o procedimento de retirada em frases curtas. Se uma pessoa quisesse sair, diria seu nome e “retirada”. Não seria preciso justificar o motivo pelo rádio. Se o grupo se separasse, ninguém iria procurar um amigo fora da rota sem informar o posto. Sirzechs repetiu as instruções para mostrar que as entendera.
+Faltavam sete. A cozinha confirmou a distribuição de água e refeições nos pontos de espera. Issei se ofereceu para carregar uma caixa. A responsável pelo refeitório lhe explicou que precisava do corredor livre.
+
+Dessa vez ele ficou bem onde estava. Dali a pouco, se houvesse uma retirada, era por ali mesmo que ia precisar passar.
+
+A seis minutos da partida, Kuoh respondeu pelos vinte e sete quarteirões. Nenhum sinal de ataque. Os soldados dos alojamentos mantinham seus postos em terra, dispensados do embarque. A sargento fez questão de pedir a Shockwave que incluísse no registro o pessoal que ficaria cuidando da festa. Também eles estavam em serviço naquela noite.
+
+Na metade da espera, Azazel tentou obter uma cópia particular do mapa. Shockwave negou. Em certos trechos ainda era cedo para distinguir uma rota de uma hipótese. Bastava a imagem circular sem as explicações para alguém resolver que o caminho existia.
+
+Azazel guardou o caderno. Ainda teria a quem fazer perguntas, mesmo que voltasse para casa sem uma coordenada sequer.
+
+Aos quatro minutos, Price foi falar com os irmãos Gremory. Fez Sirzechs repetir a instrução que acabara de dar aos dois.
 
 **Sirzechs:**
 
-— Eu pediria para buscar minha irmã.
+— Meu nome e a palavra “retirada”. Sem precisar explicar pelo rádio. Se nos separarmos, aviso o posto antes de sair da rota atrás de alguém.
+
+Hesitou um instante.
+
+**Sirzechs:**
+
+— Se fosse a Rias, eu ia pedir pra ir buscá-la.
 
 **Price:**
 
-— E eu precisaria saber para onde você foi. Não é uma proibição de ajudar. É a diferença entre dois perdidos e uma busca coordenada.
+— E eu ia precisar saber pra onde você foi. Pode ajudar, Sirzechs. Desde que, no fim, eu tenha uma equipe procurando sua irmã, em vez de dois perdidos pra procurar.
 
-Rias fez o mesmo acordo com Akeno. Nenhuma delas gostou de imaginar a outra sozinha, mas as duas conheciam o perigo de correr em direção a um grito sem entender de onde vinha.
-
-No terceiro, a última leitura da ancoragem permaneceu verde. A mecânica da CHARLIE pediu mais uma verificação manual. Shockwave autorizou. Um sensor podia estar certo enquanto uma peça vibrava no lugar errado; a mulher examinou a peça, confirmou a fixação e voltou ao posto. O Slayer agradeceu sem transformar o gesto em cerimônia. Um “obrigado” bastou para que ela soubesse que ele aguardara sua resposta.
-
-No segundo, Grayfia enviou uma mensagem privada a Sirzechs. Não escreveu “volte logo”. Escreveu que recebera as delegações, que o Submundo teria quem respondesse e que ele podia desistir até o último instante. Ele leu e mostrou a Rias somente a última parte. A irmã sorriu sem precisar ver o resto.
-
-No primeiro, não houve nova ordem. O Slayer ficou diante da janela e ouviu o som da ventilação. Já entrara naquele mundo quando não tinha ponte, equipe, comida nem uma pessoa perguntando se queria parar. A diferença não lhe garantia vitória. Dava-lhe uma responsabilidade que antes não podia dividir: voltar com gente viva, incluindo os que só haviam aceitado ouvir sua história.
+Rias fez o mesmo acordo com Akeno. Custava pensar na amiga sozinha, precisando dela. Mas ambas sabiam o perigo de sair correndo na direção de um grito sem saber ao certo de onde ele vinha.
 
 ### A conversa que coube no intervalo
 
-Rias encontrou o Slayer na passagem da ponte quando faltavam poucos minutos. Ele verificava uma presilha da armadura que não precisava de ajuste. Ela conhecia o gesto: precisava fazer alguma coisa com as mãos enquanto esperava que o resto da nave concluísse o trabalho. Não lhe pediu outra promessa de segurança.
+Com poucos minutos de sobra, Rias encontrou Slayer na passagem para a ponte. Já o vira conferir aquela presilha da armadura. Estava no lugar. Ele tornou a mexer nela.
+
+Rias conhecia o gesto. O resto da nave ainda tinha serviço e ele precisava ocupar as mãos.
 
 **Rias:**
 
-— Você está arrependido de ter aceitado nosso segundo pedido?
+— Você se arrependeu de dizer que sim ao nosso segundo pedido?
 
 **Slayer:**
 
-— Estou calculando o custo. Se eu estivesse arrependido, diria para vocês e cancelaríamos. O que me incomoda é não poder colocar o lugar numa caixa com tamanho e tampa conhecidos.
+— Estou fazendo as contas. Se eu tivesse me arrependido, dizia pra vocês e a gente cancelava. Sabe o que me incomoda? Queria poder pegar aquele lugar, pôr numa caixa, saber o tamanho dela e onde fica a tampa.
 
 **Rias:**
 
-— Foi assim para mim depois da pedra. Eu sabia onde tinha ficado. Não sabia onde guardar o que vi.
+— Quando voltei da pedra, me senti um pouco assim. Sabia direitinho onde tinha ficado. Não sabia onde guardar o que vi.
 
-Ele soltou a presilha e olhou para ela.
+A mão dele deixou a presilha. Slayer se voltou para ela.
 
 **Slayer:**
 
-— Eu devia ter dado mais tempo antes de perguntar se era igual ao seu mundo. Para mim o combate tinha acabado. Para você a comparação estava começando.
+— Eu podia ter esperado mais pra perguntar se era igual ao seu mundo. Pra mim, tinha acabado a luta. Você ainda estava começando a comparar.
 
 **Rias:**
 
-— Nós conversamos sobre isso. Eu continuo podendo estar assustada e querer ir hoje.
+— Nós conversamos sobre isso, lembra? Eu posso continuar assustada e ainda querer ir hoje.
 
 **Slayer:**
 
-— Eu sei. Não vou usar o seu medo como motivo para decidir por você.
+— Sei. Não é porque você me contou do seu medo que eu vou decidir por você.
 
-Issei apareceu no fim do corredor, trazendo a garrafa de água que Rias deixara na sala. Não interrompeu. Ela agradeceu e o chamou para ficar. O Slayer confirmou que os dois tinham canais separados; se um pedisse retirada, o outro não seria automaticamente puxado junto sem poder falar. Rias gostou da regra, embora soubesse que na hora seria difícil aceitar partir sem um amigo.
+Issei esperava no fim do corredor com a garrafa de água que Rias esquecera na sala. Ela agradeceu e o chamou para perto dos dois.
+
+Slayer aproveitou para confirmar que cada um tinha seu canal. Se um deles pedisse retirada, o outro teria tempo de se manifestar antes que alguém decidisse por ele. Rias ficou contente com a regra. Tinha suas dúvidas sobre como se sentiria se precisasse partir deixando um amigo para trás.
 
 **Issei:**
 
-— Eu vou tentar não fazer nenhuma pergunta idiota pelo rádio.
+— Vou tentar não fazer pergunta idiota pelo rádio.
 
 **Slayer:**
 
-— Faça perguntas úteis. A que você acha idiota pode ser a que impede alguém de seguir o corredor errado.
+— Pergunta o que você precisar saber. Vai ver a pergunta que você acha idiota é a que salva alguém de entrar no corredor errado.
 
-Issei se surpreendeu. O conselho era mais generoso que a provocação que esperara. A voz do Slayer no rádio continuava firme, mas não tratava dúvida como falha.
+Issei, já à espera da gozação, demorou um instante a perceber que Slayer falava a sério. Até pelo rádio, com a voz de quem dava ordens, o comandante podia ouvir uma dúvida daquelas.
 
 ### O último lugar antes da porta
 
-Grayfia pediu acesso à sala de preparação para entregar a Sirzechs um selo de comunicação próprio. Não era uma arma nova nem garantia de que falariam durante toda a viagem; permitiria verificar se uma mensagem realmente viera dele quando a Infinity retornasse. O irmão testou o selo e a olhou por tempo suficiente para que Rias decidisse sair da frente.
+Na sala de preparação, Grayfia pedira acesso para uma última entrega a Sirzechs. O selo de comunicação pessoal não garantia que se falariam durante a viagem. Quando a Infinity voltasse, porém, ela teria como verificar se uma mensagem viera mesmo dele.
+
+Sirzechs testou o selo e ficou olhando para Grayfia. Rias achou por bem sair do caminho.
 
 **Grayfia:**
 
-— Você está indo porque Rias pediu ou porque não quer que ela vá sem você?
+— Você vai porque Rias pediu ou porque não quer deixar que ela vá sem você?
 
 **Sirzechs:**
 
-— As duas coisas me trouxeram até a porta. A decisão de atravessar é minha. Se eu ficar tentando chamar proteção de escolha, vou fazer da experiência dela um problema meu.
+— As duas coisas me trouxeram até essa porta. Daqui pra frente, sou eu que quero ir. Se usar a vontade de proteger minha irmã pra justificar a viagem, vou acabar fazendo do que ela viveu um problema meu.
 
-Ela aceitou a resposta. Não disse que gostava da partida. Lembrou que o governo continuaria funcionando sem ele e que Gasper ficaria perto da equipe de retorno. Sirzechs agradeceu por ela ter visto a responsabilidade política antes da coragem que a viagem poderia aparentar.
+Grayfia aceitou a resposta. Por mais que lhe custasse vê-lo partir, o governo continuaria funcionando e Gasper ficaria com ela, perto da equipe de retorno. Sirzechs lhe agradeceu por pensar, antes que alguém o elogiasse pela coragem de ir, em quem assumiria os compromissos que ele deixava em Kuoh e no Submundo.
 
-Do lado de fora, Gasper acenou para Asia e Xenovia. Asia devolveu o gesto com a mão livre; Xenovia disse que lhe contaria o que visse sem transformar a paisagem numa prova de valentia. O rapaz respondeu que preferia começar pela história do Slayer quando voltassem. Elas concordaram.
+Sirzechs ficou com ela até o último aviso de embarque. Quando a porta se fechou entre os dois e ele se viu refletido no metal, voltou a pensar no tamanho do Inferno. De tanto pedir medidas antes de tomar decisões, tinha ele próprio arriscado um número. Ali, talvez precisasse descobrir primeiro que decisões ainda lhe cabiam.
 
-No posto médico, um profissional conferiu o estado de cada visitante com perguntas simples. Quem estava tonto? Quem tinha tomado água? Quem precisava de mais tempo? Azazel quase respondeu que estava ótimo antes de ouvir a pergunta inteira. O médico o fez repetir o nome e o canal de retirada. Ele acertou e recebeu a pulseira.
+Do lado de fora, Gasper acenou para Asia e Xenovia. Asia retribuiu com a mão livre. Xenovia prometeu que lhe descreveria o lugar sem transformar o que visse numa prova de valentia.
+
+**Gasper:**
+
+— Quando vocês voltarem, a gente pode começar pela história do Slayer?
+
+As duas concordaram.
+
+No posto médico, os visitantes ouviram as mesmas perguntas. Alguma tontura? Tinham bebido água? Alguém precisava de mais tempo?
+
+Azazel quase respondeu que estava ótimo antes de o médico acabar a primeira. Teve de repetir o próprio nome e o canal de retirada antes de receber a pulseira. Acertou os dois.
 
 **Azazel:**
 
@@ -205229,15 +205285,33 @@ No posto médico, um profissional conferiu o estado de cada visitante com pergun
 
 **Médico:**
 
-— A operação existe justamente porque você pode voltar para casa e chamar de visita depois.
+— É pra quando o senhor chegar em casa ainda poder dizer que foi só uma visita.
 
-Rias guardou a frase. Mais cedo pensara que a mobilização talvez fosse uma reação excessiva ao pedido. Agora via que os detalhes não prometiam sucesso; protegiam a possibilidade de admitir um problema a tempo de agir.
+Rias guardou a frase. Poucas horas antes, a primeira coisa que lhe viera à cabeça ao ouvir o alerta era que tinham exagerado. E se a mecânica tivesse deixado passar aquela caixa presa pela alça? Em que hora da viagem iam descobrir o erro?
 
 ### A contagem no vidro
 
-Shockwave iniciou uma contagem que só os postos podiam ver. No observatório, o céu sobre Kuoh deslizou lentamente pela janela. A Infinity saiu do ponto de permanência sem abrir um portal sobre as casas. A conexão com o bairro passou para a equipe de superfície, e os semáforos da festa permaneceram vermelhos. Deadpool, lá embaixo, viu a luz da nave mudar e guardou o comentário que faria no palco.
+Quando o vidro marcou três minutos, a última leitura da ancoragem continuava verde. A mecânica da CHARLIE pediu licença para conferir à mão. Mesmo com o sensor dando a leitura certa, uma peça podia estar vibrando onde não devia.
 
-Rias sentiu a mão de Akeno tocar seu braço. Nenhuma das duas disse que ficaria tudo bem. Era uma promessa grande demais. Disseram apenas que se manteriam no mesmo canal e que, se uma perdesse a outra no corredor, procuraria primeiro o ponto combinado.
+Shockwave autorizou. A mulher examinou a peça, confirmou a fixação e voltou ao posto. Só quando ouviu Slayer lhe agradecer pelo rádio soube que ele estivera à espera da resposta.
+
+Faltavam dois minutos quando Sirzechs recebeu uma mensagem particular de Grayfia. As delegações estavam em mãos, o Submundo tinha quem respondesse por ele. Em vez de um pedido para voltar logo, vinha no fim um lembrete. Ainda podia desistir.
+
+Sirzechs mostrou à irmã só a última linha. Rias sorriu. Bastava aquela.
+
+No convés inferior, a ALFA conferiu o canal de resposta da BRAVO. O teste passou de equipe em equipe até chegar à TANGO. Cada qual no seu lugar, os moradores da Infinity continuavam a fazer o trabalho de sempre, agora com a obrigação de prestar contas à ponte a cada passo.
+
+Shockwave leu os setores que tinham respondido e os que faltava ouvir. Por fim, no painel que Rias acompanhava, sobrou uma luz âmbar.
+
+Uma enfermeira mudava de posto para acompanhar um paciente.
+
+No último minuto, Slayer foi para a janela. Em meio à espera por aquela confirmação, ouvia o sopro da ventilação.
+
+Já tinha entrado ali sem uma ponte de comando, sem equipe, sem comida. Sem ninguém que lhe perguntasse se queria parar. Ter tudo isso agora não lhe assegurava uma vitória. Dava-lhe com quem dividir a responsabilidade de voltar com aquelas pessoas vivas, até as que só queriam ouvir uma história.
+
+A luz continuou âmbar por quase um minuto. Slayer esperou. Só quando o paciente entrou na cabine protegida veio a confirmação da enfermeira.
+
+Rias sentiu o toque de Akeno no braço. Combinaram ficar no mesmo canal e, se se perdessem no corredor, ir primeiro ao ponto marcado. Aquilo, sim, podiam prometer uma à outra.
 
 **Akeno:**
 
@@ -205245,17 +205319,17 @@ Rias sentiu a mão de Akeno tocar seu braço. Nenhuma das duas disse que ficaria
 
 **Rias:**
 
-— Não vou. Você também não.
+— Não vou. Nem você.
 
-Sirzechs ficou perto de Grayfia até o último aviso de embarque. Quando a porta separou os dois, ele viu o próprio reflexo no metal e pensou na pergunta que fizera sobre o tamanho do Inferno. Tinha oferecido um número porque estava habituado a pedir medidas antes de tomar decisões. Naquele lugar, talvez tivesse de aprender primeiro quais decisões ainda cabiam a ele.
+A mão da amiga ainda estava em seu braço quando Rias pensou nos soldados que ficavam nas quadras. Uma parte da Baluarte continuava lá embaixo, cuidando de Kuoh. Ali a bordo seguiam os que mantinham a Infinity viva.
 
-A dez minutos da travessia, a responsável pelo refeitório não recebeu uma ordem para fechar a cozinha. Recebeu a posição de cada turno e uma janela para distribuir comida sem bloquear a circulação médica. Ela conferiu com Price onde deixaria as caixas destinadas aos visitantes e indicou a Issei qual delas estava reservada para depois da volta. Issei ofereceu ajuda; ela lhe deu a tarefa de ler os rótulos em voz alta enquanto as caixas eram presas aos suportes. A função era pequena e real. Quando terminou, percebeu que conseguia repetir o número de refeições e o setor onde seriam encontradas se a iluminação falhasse.
+A contagem final de Shockwave aparecia só para quem estava nos postos. No observatório, Rias viu o céu de Kuoh deslizar pelo vidro. A Infinity deixou a posição que ocupara sobre a cidade sem abrir uma passagem por cima das casas. A equipe de terra assumiu a ligação com o bairro. Na praça, os semáforos continuaram vermelhos.
 
-No convés inferior, a ALFA conferiu o canal de resposta da BRAVO e passou o teste adiante até a TANGO. Não estavam marchando em fila para um combate que ninguém tinha autorizado. Cada equipe verificava a parte da nave que lhe cabia, e as pessoas que moravam ali continuavam exercendo os ofícios de sempre sob um protocolo mais rígido. Shockwave não usou “todos prontos” como atalho. Disse os setores que responderam e os que ainda precisavam de confirmação. O Slayer esperou o último deles. Rias acompanhou a espera no painel e viu uma luz âmbar permanecer acesa por quase um minuto. Era uma enfermeira trocando de posto para acompanhar um paciente. A confirmação chegou depois que o paciente entrou na cabine protegida. O comandante não pediu que acelerassem aquele cuidado para cumprir a contagem.
+Deadpool viu mudar a luz da nave. Dessa vez, guardou para si o comentário que tinha preparado para o palco.
 
-Rias pensou nos soldados que tinham ficado nos quarteirões. A Infinity não levava todo o poder da Baluarte para provar que podia. Levava quem pertencia à nave e precisava mantê-la viva; a defesa de Kuoh continuava com quem vivia e servia em terra.
+Com a armadura, as armas e os comunicadores de sempre, Slayer atravessou o corredor e foi se pôr ao lado de Shockwave. Pediu uma última leitura das três rotas.
 
-O Slayer passou pelo corredor com a armadura, as armas e os comunicadores de sempre. Não havia roupa de cerimônia para a ocasião, nem gesto solene que a transformasse em aventura. Parou ao lado de Shockwave e pediu uma última leitura das três rotas. Todas responderam.
+As três responderam.
 
 **Shockwave:**
 
@@ -205265,13 +205339,15 @@ O Slayer passou pelo corredor com a armadura, as armas e os comunicadores de sem
 
 — Espera a minha ordem.
 
-A contagem chegou a zero sem que ele a desse. Por alguns segundos, todos permaneceram exatamente onde estavam. Então o comandante olhou para Price, para Chief e para os visitantes. Viu os sinais de confirmação. Só então falou.
+A contagem chegou a zero.
+
+Passaram-se alguns segundos. A ordem não veio. Slayer olhou para Price, para Chief e por último para os convidados. Recebeu de cada um o sinal de confirmação.
+
+Só então falou.
 
 **Slayer:**
 
 — Abrir.
-
-No posto de retorno, uma técnica marcou a posição de cada visitante no painel de saída. Rias perguntou por que o mapa mantinha duas portas disponíveis mesmo se todos estivessem juntos. A técnica explicou que uma rota podia falhar apenas para um grupo, e que ninguém deveria descobrir a alternativa enquanto corria. Issei repetiu o caminho até conseguir indicá-lo sem apontar para a tela. Kiba fez o mesmo, depois pediu que a técnica apagasse a iluminação de teste. Ainda encontraram a faixa no chão. O pequeno exercício não tornou o Inferno menos perigoso; tornou uma escolha possível caso a luz se apagasse.
 
 <!-- fim do capítulo 100 -->
 
@@ -205279,81 +205355,107 @@ No posto de retorno, uma técnica marcou a posição de cada visitante no painel
 
 ### O último céu conhecido
 
-A janela da ponte deixou de mostrar Kuoh antes de mostrar qualquer outro lugar. Por um instante, nela havia apenas uma profundidade escura atravessada por linhas de luz que não obedeciam às estrelas. Rias reconheceu a sensação da primeira travessia, mas não o caminho. Na tarde anterior, ela passara por uma câmara isolada e chegara à pedra branca. Agora a Infinity inteira mudava de posição, com todos os seus moradores e todas as equipes de ALFA a TANGO a bordo.
+Kuoh sumiu da janela da ponte. Por um instante, Rias teve a impressão de que ainda distinguia algumas estrelas. Então a luz delas se esticou em riscos que se cruzavam no escuro em direções impossíveis.
 
-Os soldados alojados nos vinte e sete quarteirões permaneceram em terra. Shockwave confirmou a separação mais uma vez, para que ninguém imaginasse que o alerta total havia arrancado a defesa do bairro. A festa tinha sido pausada, não abandonada. As equipes terrestres não seguiriam a nave só porque pertenciam à Baluarte.
+Reconheceu a sensação da passagem. Do caminho, nada. Horas antes, bastara atravessar uma câmara para pôr o pé na pedra branca. Agora, junto com ela, mudava de posição a Infinity inteira, com seus moradores e todas as equipes de ALFA a TANGO.
+
+A última notícia que receberam antes da dobra veio dos soldados que tinham ficado nos vinte e sete quarteirões. A pista continuava em pausa, a festa aos cuidados de quem vivia ali. Shockwave confirmou a separação das equipes.
 
 **Shockwave:**
 
-— Comunicação com Kuoh preservada até a primeira dobra. Equipes de superfície confirmam controle dos portões, clínica e praça. A partir daqui, o atraso do sinal pode variar.
+— Mantemos contato com Kuoh até a primeira dobra. O pessoal de superfície confirma o controle dos portões, da clínica e da praça. Daqui em diante, o tempo de transmissão pode variar.
 
 **Price:**
 
-— Registrado. Nenhuma ordem de mobilização para quem está em terra.
+— Registrado. O pessoal da Baluarte em terra continua onde está. Nenhuma ordem de mobilização.
 
-O Slayer permanecia ao lado do painel de rota. Não parecia esperar uma recepção. Rias percebeu que ele contava intervalos entre os sinais, do mesmo modo que contara quinze minutos na região da pedra. A diferença era que agora cada intervalo era respondido por várias pessoas: Shockwave na ponte, Chief nas equipes, médicos na enfermaria, mecânicos no hangar, cozinheiros nos conveses de apoio. A nave não estava cheia de espectadores.
+Junto ao painel de rota, Slayer contava os intervalos entre os sinais. Rias reconheceu nele a concentração com que acompanhara os quinze minutos na pedra.
+
+Dessa vez, a cada intervalo, alguém lhe respondia. A voz de Shockwave vinha dali mesmo, da ponte. A de Chief, do meio das equipes. Dos outros conveses chegavam as respostas dos médicos da enfermaria, dos mecânicos no hangar e até dos cozinheiros nos setores de apoio.
 
 ### A passagem
 
-A primeira dobra teve uma vibração breve. Copos presos às mesas não se moveram; os visitantes, sim. Issei segurou a barra do assento e recebeu de Koneko um olhar que dizia que ela fizera a mesma coisa. Sirzechs manteve a mão sobre o comunicador de Grayfia até a luz indicar perda temporária de sinal. Não tentou ligar de novo imediatamente. O protocolo dizia que insistir durante a dobra consumiria o canal de emergência.
+Na primeira dobra, a nave vibrou de leve. Os copos, presos às mesas, ficaram no lugar. Os passageiros deram um pulo nos assentos.
 
-Akeno observou Rias, que examinava a cor do corredor. A luz era mais quente que na viagem anterior. Shockwave havia escolhido um modo de iluminação que não se confundisse com o brilho usado para avisar falha de contenção. Parecia um detalhe pequeno; no hangar, Chief explicara quantos erros nascem quando pessoas cansadas precisam adivinhar uma cor.
+Issei agarrou a barra da cadeira. Pegou Koneko olhando para ele e já ia se explicar quando viu onde estavam as mãos dela. Bem apertadas em torno da mesma barra, no assento ao lado.
+
+Sirzechs ficou com a mão sobre o comunicador que Grayfia lhe ajustara à gola. Quando a luz acusou a perda temporária de sinal, conteve a vontade de tentar uma chamada. Durante a dobra, uma insistência daquelas ia ocupar o canal de emergência.
+
+Akeno seguiu o olhar de Rias até o corredor. A luz estava mais quente que na primeira viagem. Shockwave escolhera um tom bem diferente do brilho que avisava de uma falha de contenção. No hangar, Chief lhes explicara quanta coisa podia dar errado quando se deixava a cargo de uma pessoa cansada adivinhar que cor estava vendo.
 
 **Akeno:**
 
-— Você reconhece alguma coisa?
+— Reconhece alguma coisa, Rias?
 
 **Rias:**
 
-— A mudança de pressão. O resto é diferente. Até o silêncio parece diferente.
+— A pressão, quando muda. De resto… Até o silêncio é diferente.
 
-O Slayer ouviu. Não corrigiu a impressão dela.
+Slayer, perto o bastante para ouvir, virou-se para as duas.
 
 **Slayer:**
 
-— Porque estamos levando a nave. A outra passagem abriu e fechou ao redor de duas pessoas. Esta precisa deixar espaço para todos que vivem aqui.
+— É por causa da nave. A outra passagem abriu e fechou em volta de nós dois. Nesta tem que caber todo mundo que mora aqui.
 
-Atrás deles, uma mensagem do setor médico confirmou prontidão. A TANGO respondeu logo depois, seguida pelas outras equipes. Os nomes não vieram como uma parada de guerra; eram confirmações de que cada uma sabia qual parte da nave protegeria se a rota mudasse. Nem todos iriam pisar no solo do Inferno. Alguns ficariam com os motores, outros com a retirada, outros com as pessoas que não tinham pedido para estar em combate.
+Às costas dele, a enfermaria deu o sinal de prontidão. Veio a resposta da TANGO, depois as das outras equipes, cada qual confirmando o setor que ficaria sob sua responsabilidade se a Infinity precisasse mudar de rumo. Havia gente para cuidar dos motores, gente para conduzir a retirada e gente encarregada de quem não pedira para ir a combate. Muitos iam fazer a viagem inteira sem pôr o pé no solo do Inferno.
 
 **Issei:**
 
-— Tem gente demais para uma visita.
+— É muita gente pra uma visita.
 
 **Price:**
 
-— Tem uma cidade inteira dentro da nave. Ela não deixa de precisar de cozinha e ar porque você chamou a viagem de visita.
+— Tem uma cidade inteira aqui dentro, Hyoudou. Pode chamar a viagem de visita à vontade. Todo mundo vai continuar precisando de ar e de uma cozinha.
 
-Issei assentiu. O comentário lhe tirou a fantasia de uma esquadra criada apenas para impressionar o grupo de Rias. Se a Infinity partia, todos os que moravam nela partiam também.
+Issei assentiu. Ainda tinha sobrado nele a suspeita de que toda aquela força fora reunida, pelo menos em parte, pra impressionar o grupo de Rias. Olhando em volta, tentou decidir quem, daquelas pessoas, podia ter ficado em casa.
+
+Ora, já estavam em casa.
 
 ### A primeira falha que não virou desastre
 
-Na segunda dobra, uma das linhas do mapa perdeu nitidez. Shockwave suspendeu a progressão. Não foi necessário que o Slayer ordenasse. A rota principal permaneceu aberta, mas a reserva aparecia um pouco deslocada em relação ao ponto calculado.
+Na segunda dobra, uma linha do mapa começou a borrar nas bordas. Antes que Slayer dissesse uma palavra, Shockwave deteve o avanço. A rota principal permanecia aberta. A de reserva aparecia um pouco fora do ponto calculado.
 
 **Shockwave:**
 
-— Contenção estável. Retorno secundário fora de tolerância. Ninguém avança.
+— Contenção estável. Desvio no retorno secundário acima da tolerância. Ninguém avança.
 
-Chief confirmou que as cápsulas podiam aguardar. Price comunicou aos visitantes a diferença entre uma falha de equipamento e uma ameaça do lado de fora: naquele momento tinham a primeira. O silêncio após a mensagem foi mais curto do que Rias esperava. A mecânica ajustou a referência, repetiu o teste com carga e devolveu a linha ao lugar. Shockwave ainda esperou uma segunda leitura.
+Chief confirmou que as cápsulas podiam aguardar. Price fez questão de avisar aos convidados que a falha era no equipamento da nave. Até o momento não havia sinal de ameaça lá fora.
+
+Rias se aprontou para uma longa espera. Mal o rádio se calou, a mecânica corrigiu a referência e repetiu o teste com carga. A linha voltou ao lugar.
+
+Shockwave pediu uma segunda leitura.
 
 **Sirzechs:**
 
-— Vocês fariam isso mesmo se o Slayer dissesse que conhece um atalho?
+— Se o Slayer lhe dissesse que conhece um atalho, o senhor ainda faria tudo isso?
 
 **Shockwave:**
 
-— Ele disse que conhece um lugar. Não disse que controla as condições de chegada da Infinity. Esse cálculo é meu.
+— Ele me disse que conhece o lugar. Quanto às condições em que a Infinity chega lá, o cálculo é meu.
 
-O Slayer inclinou a cabeça em concordância. Sirzechs não se desculpou pela pergunta. Precisava ouvir como aquela ponte distribuía autoridade antes de confiar nela para carregar a irmã.
+Slayer concordou com um movimento de cabeça. Sirzechs sustentou o olhar de Shockwave. Tinha entregue a segurança da irmã àquela tripulação. Queria saber a quem, entre eles, cabia mandar parar. Agora sabia.
 
-A linha estabilizou. Um setor respondeu ao outro; a nave avançou. Rias se lembrou de uma frase que ouvira do Slayer: quando se luta sozinho por tempo demais, começa-se a confundir continuar com vencer. Naquela ponte, continuar dependia de gente capaz de dizer que a rota não estava pronta.
+A linha se firmou. Só depois que os setores voltaram a responder uns aos outros é que a nave avançou.
+
+Rias se lembrou do que ouvira de Slayer sobre o perigo de lutar sozinho por muito tempo. Acabava-se confundindo continuar com vencer. Para poder seguir viagem, ele precisara esperar que a mecânica e Shockwave estivessem de acordo.
 
 ### Não era a pedra
 
-O primeiro sinal do destino apareceu como uma diferença no vidro. Havia cor, mas não a cor branca da elevação visitada por Rias. Era um horizonte profundo, cortado por estruturas que pareciam montanhas até se moverem. Nuvens atravessavam a janela em várias direções. Algumas avançavam contra o vento visível nas torres; outras saíam de fendas no chão como fumaça que ainda não decidira subir.
+A primeira cor voltou ao vidro bem longe de onde Rias procurava o branco da elevação. Lá no fundo, no limite do que a vista alcançava, recortou-se uma cadeia de montanhas.
 
-Shockwave manteve a Infinity distante do solo. As defesas estavam prontas, mas nenhuma arma recebeu ordem de disparo. O objetivo inicial era observar. A imagem chegou em etapas para não confundir a tripulação com um choque de contraste. Primeiro o terreno. Depois as passagens. Por fim, os objetos que caminhavam entre as ruínas.
+Uma das montanhas se mexeu.
 
-Rias pensou que eram edifícios mudando de lugar. Na visita anterior, havia visto criaturas e um portão. Nenhum deles alterava a escala da paisagem inteira. Aqui, uma figura passou por trás de uma fileira de torres e a cobriu com o corpo. Outra cruzou uma garganta no horizonte, tão distante que o movimento deveria ter sido invisível — e mesmo assim todos na ponte o viram.
+Pela janela corriam nuvens em várias direções. Algumas iam contra o vento que se via bater nas torres. Outras escapavam de fendas no chão e ficavam por lá mesmo, como fumaça pesada demais para subir.
+
+Shockwave conservou a Infinity bem acima do solo. As defesas estavam prontas. A ordem continuava sendo observar. Ninguém abriu fogo.
+
+Para poupar os olhos da tripulação de uma mudança brusca de contraste, a imagem foi clareando aos poucos. Veio o relevo do terreno. Depois, as passagens. Por fim, aquilo que andava entre as ruínas.
+
+Por um instante Rias achou que eram prédios saindo do lugar. Na primeira visita vira criaturas, um portão. Por maiores que fossem, ainda dava para ver o vale à volta deles.
+
+Uma figura avançou por trás de uma fileira de torres. Preencheu o espaço entre a primeira e a última com o próprio corpo. No horizonte, outra cruzou uma garganta. Estava tão longe que, a rigor, nem devia dar para ver o movimento de lá.
+
+A ponte inteira viu.
 
 **Rias:**
 
@@ -205363,91 +205465,105 @@ Rias pensou que eram edifícios mudando de lugar. Na visita anterior, havia vist
 
 — Sim.
 
-Ela esperou uma medida. Shockwave mostrou uma referência de altura tirada de prédios japoneses de dez andares, escolhida porque Rias e Issei poderiam imaginá-la sem esforço. O menor dos titãs visíveis ultrapassava aquela referência muitas vezes. Os maiores que atravessavam o campo distante pareciam cerca de dez vezes mais altos que um edifício de dez andares. A perspectiva ainda podia enganar; o fato de estarem longe só tornava a comparação pior.
+Rias esperou que ele dissesse a altura. No lugar de um número, Shockwave pôs na tela a imagem de um prédio japonês de dez andares, desses que tanto ela quanto Issei conheciam de vista.
+
+Mesmo o menor dos titãs visíveis tinha várias vezes a altura do prédio. Para alcançar os maiores, lá no fundo, seria preciso empilhar uns dez edifícios daqueles. A distância podia enganar. O difícil era aceitar que estivessem tão longe e ainda assim ocupassem tanto espaço no vidro.
 
 **Issei:**
 
-— Um prédio de dez andares não chegaria ao joelho daquele.
+— Um prédio de dez andares não chegava no joelho daquele ali.
 
 **Sirzechs:**
 
 — Se a distância estiver certa, não.
 
-Azazel, que já havia preparado outra pergunta, fechou o caderno. Não porque desistira de entender; a primeira tarefa era aceitar que o que via não obedecia às medidas que trouxera de casa.
+Azazel, que até um instante antes tinha outra pergunta na ponta da língua, fechou o caderno. Queria muito saber como Shockwave chegara àquela medida. Por ora, tentava acomodar na paisagem um prédio de dez andares.
 
 ### A sombra que ainda estava longe
 
-Um dos titãs parou no vale. A distância dificultava qualquer medida, mas a sombra que ele projetou atravessou três estruturas que pareciam fortalezas. A criatura não se voltou para a Infinity. Mesmo assim, as luzes da ponte mudaram de cor: não indicavam ataque, apenas a possibilidade de que um movimento àquela escala alterasse o terreno de chegada.
+Um dos titãs parou no vale. A sombra dele atravessou três construções com jeito de fortalezas. A criatura nem sequer virou a cabeça para a Infinity, mas as luzes da ponte mudaram de cor.
+
+Era um aviso sobre o terreno. Um movimento daquele porte podia mudar as condições no ponto de chegada.
 
 **Shockwave:**
 
-— Sem aproximação. O vetor atual nos mantém fora da passagem dele.
+— Sem aproximação. No rumo em que estamos, ficamos fora do caminho dele.
 
 **Chief:**
 
-— E se mudar de direção?
+— E se ele virar?
 
 **Shockwave:**
 
-— Temos retirada. Não temos razão para testar uma perseguição.
+— Temos como sair. Prefiro não descobrir se ele viria atrás.
 
-Slayer não reclamou da cautela. Rias viu o punho dele fechar e abrir uma vez, como se uma parte mais antiga de sua história ainda esperasse o momento de avançar. Depois a mão voltou ao corrimão. A nave inteira estava ali; a escolha não podia ser feita apenas pelo impulso de uma pessoa.
+Rias viu a mão de Slayer se fechar e abrir uma vez. Por um segundo, esperou que ele desse um passo à frente, como na pedra, ao reconhecer o que vinha em sua direção.
 
-Na tela, a figura do titã continuou em direção a um conjunto de torres partidas. Uma delas se desfez quando o chão tremeu sob o passo. Rias pensou nas ruas de Kuoh, onde um teste de carro exigira que a passagem para a clínica permanecesse livre. Ali, uma pegada podia bloquear o equivalente a várias rotas. A comparação era imperfeita, mas foi a única maneira de manter a imagem dentro de alguma medida humana.
+A mão voltou ao corrimão. A nave manteve o rumo.
+
+Na tela, o titã retomou a marcha em direção a um grupo de torres partidas. Bastou o tremor de um passo para uma delas desabar.
+
+Rias pensou no trabalho que dera manter a passagem da clínica desimpedida durante o teste de um carro em Kuoh. Quantos caminhos daqueles cabiam na marca de um pé ali embaixo? Era uma conta meio torta. Naquele instante, era a única que lhe permitia imaginar o que acontecia no chão.
 
 **Rias:**
 
-— Você lutou contra coisas desse tamanho?
+— Você já lutou contra alguma coisa desse tamanho?
 
 **Slayer:**
 
-— Contra algumas. Fugi de outras enquanto havia alguém para retirar. Tamanho não me diz sozinho qual decisão salvou mais gente.
+— Já. De outras eu fugi, com gente pra tirar do caminho. Só pelo tamanho você não vai saber qual das duas decisões salvou mais gente.
 
-A resposta surpreendeu Issei, que esperara uma história sobre um golpe impossível. O Slayer notou o olhar e explicou sem esperar que o rapaz se desculpasse.
+Issei, que se preparara para ouvir a história de um golpe impossível, deve ter deixado escapar a surpresa. Slayer se dirigiu a ele.
 
 **Slayer:**
 
-— Um monstro desse tamanho faz todos olharem para cima. Às vezes o perigo está embaixo, na porta que ele deixou aberta ou na tropa pequena que passou enquanto você contava passos. Aprendi isso perdendo tempo onde não podia perder.
+— Olha pra onde todo mundo está olhando, Issei. Pra cima. E se o perigo estiver embaixo? Na porta que ele deixou aberta, na tropa pequena que passou por ela enquanto você contava os passos do bruto? Eu perdi tempo demais até aprender isso. Tempo que fez falta.
 
-Rias compreendeu que os titãs não seriam apenas cenário para a biografia do comandante. Eram parte do que o obrigara a escolher entre uma vitória visível e pessoas que ninguém veria se não procurasse.
+Rias baixou os olhos para a base das torres. Se houvesse alguém lá, ela teria passado todo aquele tempo sem ver. E andara tão certa de que, para entender a vida de Slayer, precisava ver o tamanho do que ele enfrentara.
 
 ### A sala dos visitantes
 
-Price levou os convidados para uma sala ligada à ponte por uma janela protegida. Não era um esconderijo onde fingiriam que não havia risco; era um lugar onde podiam sentar, ouvir os avisos e sair pela rota preparada. Gasper teria preferido ficar em Kuoh. Rias respeitava a escolha dele mais a cada minuto.
+Price conduziu os convidados a uma sala ligada à ponte por uma janela protegida. Dali podiam sentar, ouvir os avisos e, se fosse preciso, alcançar a rota de retirada que tinham percorrido no ensaio.
 
-Sirzechs ficou de pé até perceber que Grayfia faria uma observação se o visse ignorar uma cadeira preparada. Sentou-se. Akeno escolheu a posição ao lado de Rias, Kiba verificou a porta e Issei colocou a garrafa de água perto de Asia. Xenovia examinou o selo do vidro. Azazel se aproximou da tela que mostrava a posição da nave, mas não tocou nela.
+Gasper ficara em Kuoh por vontade própria. A cada minuto ali, Rias respeitava mais a decisão dele.
 
-**Azazel:**
-
-— Uma cidade deste tamanho teria quantas frentes?
-
-**Price:**
-
-— Não sabemos se aquelas estruturas ainda são cidade. Chamar de frente pressupõe que sabemos onde estão os lados. Primeiro observamos.
+Sirzechs continuou de pé até imaginar o que Grayfia lhe diria se o visse ignorar a cadeira preparada para ele. Sentou. Akeno se acomodou junto de Rias, Kiba foi conferir a porta e Issei deixou a garrafa de água ao alcance de Asia. Enquanto Xenovia examinava o selo do vidro, Azazel chegou bem perto da tela que indicava a posição da nave. Manteve as mãos longe dela.
 
 **Azazel:**
 
-— Estou começando a notar um padrão nas respostas desta nave.
+— Uma cidade desse tamanho teria quantas frentes?
 
 **Price:**
 
-— É o padrão que mantém a nave inteira em condições de dar a próxima resposta.
+— Ainda estamos tentando descobrir se aquilo lá continua sendo uma cidade. Pra falar em frente, eu ia precisar saber onde começa cada lado. Por enquanto, a gente olha.
 
-Rias encontrou no visor uma imagem da pedra branca, registrada pela câmara da primeira visita. Parecia pequena, quase tranquila. Shockwave a colocara ao lado de uma vista atual para que os visitantes não misturassem as duas posições. A comparação não dizia que ela exagerara o medo naquele dia. Dizia que havia outros tamanhos de perigo, ainda não conhecidos.
+**Azazel:**
+
+— Começo a perceber certo padrão nas respostas que recebo nesta nave.
+
+**Price:**
+
+— Graças a ele a nave continua inteira pra responder à próxima.
+
+No visor, Rias reconheceu uma imagem que a câmara registrara durante a primeira visita. A pedra branca, pequena e quase tranquila. Shockwave a pusera junto da vista atual para que distinguissem as duas posições.
+
+Era estranho poder cobrir com a palma da mão o lugar onde sentira tanto medo. Lembrava perfeitamente o que lhe custara ficar ali em cima.
 
 **Asia:**
 
-— A região onde eu vi a Rias voltar ainda existe naquele mapa?
+— Aquele lugar de onde eu vi a Rias voltar ainda aparece no mapa?
 
 **Shockwave, pelo comunicador:**
 
-— Existe como referência. Não posso afirmar o estado atual sem observar de novo. A passagem que usamos lá foi fechada.
+— Como referência, sim. A passagem que usamos está fechada. Para informar em que estado a região se encontra, teríamos de observá-la de novo.
 
-Asia não pediu para abri-la. Queria apenas saber se a lembrança da amiga correspondia a um lugar real, não a uma visão feita para assustá-la. A resposta de Shockwave bastou.
+Asia não pediu que reabrissem a passagem. Bastava saber que aquele pedacinho do que Rias descrevera tinha um lugar certo no mapa, que o medo da amiga tinha vindo de algo real.
 
 ### O primeiro sinal de vida
 
-Uma luz apareceu numa das torres distantes. Era fraca, repetida três vezes em intervalos irregulares. Shockwave suspendeu a identificação automática. O sistema poderia classificá-la como energia residual, mas alguém a acendera numa estrutura que o mapa marcava como ruína.
+Numa torre ao longe, acendeu-se uma luzinha. Três lampejos fracos, a intervalos desiguais. Antes que o sistema os classificasse como energia residual, Shockwave suspendeu a identificação automática.
+
+O mapa dava a torre por arruinada.
 
 **Rias:**
 
@@ -205455,93 +205571,125 @@ Uma luz apareceu numa das torres distantes. Era fraca, repetida três vezes em i
 
 **Shockwave:**
 
-— Não sabemos. Pode ser máquina, criatura ou sinal antigo refletido. Vou observar antes de nomear.
+— Ainda não sei. Pode ser uma máquina, uma criatura, até o reflexo de um sinal antigo. Vou observar mais um pouco.
 
-O Slayer reconheceu a forma do intervalo. Não era o mesmo código que conhecera séculos antes, mas lembrava a tentativa de gente isolada de chamar atenção sem atrair o que passava no vale. Pediu que a nave registrasse a posição. Não pediu uma descida imediata.
+Havia algo de familiar na demora entre os lampejos. Slayer conhecera um código, séculos atrás, em que o intervalo era outro. Mas lembrava bem como gente isolada tentava chamar a atenção de alguém sem atrair também o que passava no vale.
+
+Pediu que registrassem a posição. Quanto a descer, por ora ficavam ali.
 
 **Slayer:**
 
-— Se houver sobreviventes, voltamos com um plano para alcançá-los. Não confundam ficar olhando com decidir abandoná-los.
+— Se tiver sobrevivente, a gente volta com um plano pra chegar até eles. Se vocês me virem aqui parado olhando praquela torre, não pensem que desisti de quem pode estar lá dentro.
 
-Sirzechs quis perguntar se o comandante sempre conseguia adiar uma resposta assim. O movimento do titã ao fundo respondeu antes dele: não, talvez nunca tivesse conseguido antes de ter uma nave cheia de gente capaz de medir o risco junto com ele.
+Sirzechs quis perguntar se ele sempre fora capaz de esperar assim. Viu o titã se mover ao fundo e se perguntou se, antes de ter uma nave cheia de gente com quem medir o risco, Slayer alguma vez pudera se dar ao luxo de esperar.
 
-A luz piscou mais uma vez e desapareceu. Na praça de Kuoh, um semáforo verde significava que alguém podia avançar. Naquele vale, nenhuma cor bastava. O Slayer deixou a marca no mapa e continuou atento. A história que os visitantes pediram tinha começado antes de qualquer relato, no modo como ele escolhia não perder de vista uma possível pessoa entre as ruínas.
+A luz piscou mais uma vez e sumiu.
+
+Na praça, quando o semáforo ficasse verde, todo mundo ia saber que podia avançar. Ali, por mais que Rias olhasse, luz nenhuma lhe daria aquela resposta.
+
+A marca continuou no mapa. Slayer não tirou os olhos dela. Ainda nem começara a contar sua história e Rias já sabia como era fácil perder de vista uma pessoa no meio daquelas ruínas. Sabia também quem ia continuar procurando.
 
 ### Uma medida que não cabia no visor
 
-Shockwave afastou a imagem até incluir três titãs no mesmo quadro. Um ocupava o centro do vale; outro aparecia além das torres; o terceiro era quase uma linha em movimento no limite do horizonte. A escala não tornou nenhum deles menor. Quanto mais a tela mostrava, mais Rias percebia que a pedra branca fora um ponto escolhido para permanecer isolado do resto.
+Shockwave reduziu a imagem até caberem três titãs no mesmo quadro. O primeiro no centro do vale, o segundo além das torres, o terceiro reduzido a um risco que se movia na beira do horizonte.
+
+A cada ajuste, Rias via melhor o cuidado que Slayer tivera ao escolher uma posição que pudesse manter isolada do resto.
 
 **Sirzechs:**
 
-— Há alguém vivendo perto deles?
+— Há gente morando perto deles?
 
 **Shockwave:**
 
-— Não temos confirmação nesta área. Há estruturas, mas não vou chamar uma janela iluminada de casa sem sinal de ocupação. Também não vou declarar o vale desabitado com base numa varredura curta.
+— Ainda não confirmamos a presença de moradores nesta área. Temos construções. Para chamar uma delas de casa, preciso de mais que uma janela acesa. E, para declarar o vale desabitado, de mais que uma varredura tão curta.
 
-Rias pensou na mão que o Slayer encontrara atrás de uma porta quando o relatório dizia “vazio”. A prudência de Shockwave vinha de uma história que a nave aprendera a carregar. Não era demora por falta de coragem.
+Rias pensou naquela rua que Slayer tivera de percorrer três vezes. Tentou imaginar o que era encontrar, como ele encontrara, uma mão atrás de uma porta onde o relatório dizia “vazio”. Entendia por que, na nave dele, Shockwave preferia gastar mais tempo olhando.
 
-Um dos titãs se inclinou. O movimento empurrou poeira numa faixa tão larga que cobriu parte das torres. Issei tentou seguir a cabeça da criatura e perdeu a referência do chão. Koneko apontou uma linha estável no mapa para ajudá-lo a perceber a distância real. Ele agradeceu sem fazer piada.
+Um dos titãs se curvou. O deslocamento de ar empurrou uma faixa de poeira larga o bastante para encobrir parte das torres. Issei tentou acompanhar o movimento da cabeça, perdeu o chão de vista e só recuperou a noção da distância quando Koneko lhe mostrou uma linha fixa no mapa. Agradeceu baixinho.
 
 **Issei:**
 
-— Eu achei que o que Rias descreveu já era o pior quadro possível.
+— Eu achei que o que você contou pra gente já era a pior coisa que dava pra ver.
 
 **Rias:**
 
-— Era o pior que eu tinha visto. Ainda foi suficiente para me assustar. Isto não apaga aquilo.
+— Era a pior coisa que eu tinha visto, Issei. E eu morri de medo. Olhar pra isso aqui não muda o que eu senti lá.
 
-Ela dizia tanto para si quanto para ele. O Slayer, ouvindo, não corrigiu a palavra “pior”. Ele também tinha aprendido que comparar tamanhos de sofrimento podia roubar das pessoas o direito de falar do que viveram.
+Era bom ouvir a própria voz dizer aquilo. Slayer a deixou terminar. Também ele conhecia o risco de, à força de comparar dores, acabar convencendo alguém de que a sua era pequena demais para merecer ser contada.
 
 **Slayer:**
 
-— A região da pedra tinha um problema que eu podia fechar. Aqui, qualquer decisão nossa toca um lugar que não conhecemos inteiro. Se a Infinity precisar sair, saímos. Não vamos transformar a vista numa obrigação de provar que aguentamos ficar.
+— Na região da pedra eu podia fechar o caminho e acabar com o problema. Aqui, qualquer coisa que a gente resolva fazer vai mexer num lugar que mal conhecemos. Se a Infinity precisar sair, saímos. Ninguém tem que ficar só pra mostrar que aguenta.
 
-Akeno ouviu a frase e conferiu o indicador de retorno no próprio pulso. A luz continuava estável. O gesto não era vergonha; era o modo como a Baluarte lhes ensinara a continuar fazendo perguntas enquanto olhavam.
+Akeno ergueu o pulso e conferiu o indicador de retorno. Estável. Só então voltou a olhar para o vale.
 
 ### O lugar onde ele ficou
 
-O Slayer aproximou-se da janela. Por trás do visor, Rias não via o rosto dele, mas reconheceu uma mudança na postura: não a tensão de quem encontrava algo inesperado, e sim a atenção de quem voltava a ler uma estrada antiga. Ele indicou uma linha escura atravessando o vale.
+Slayer se aproximou da janela. Pelo visor, Rias não podia ver o rosto dele. Conhecia, porém, aquele jeito de se inclinar, atento, de quem procura numa estrada velha um desvio de que ainda se lembra.
+
+O dedo dele acompanhou uma linha escura de um lado a outro do vale.
 
 **Slayer:**
 
-— Já passei por ali. A rota não tinha essas torres da última vez. A região da pedra fica longe daqui.
+— Passei por ali. Da última vez não tinha essas torres no caminho. A pedra onde você ficou, Rias, fica bem longe daqui.
 
 **Rias:**
 
-— O que eu vi parecia ruim o bastante para não terminar.
+— Lá de cima parecia que aquilo não ia ter fim de tão ruim que era.
 
 **Slayer:**
 
-— Era ruim. Não vou diminuir aquilo porque isto é maior.
+— E era ruim mesmo. Não ficou melhor só porque aqui é maior.
 
-A resposta evitou uma competição de horrores. Ainda assim, ela entendeu por que a primeira visita não servia de medida. Lá, ele conseguira isolar a área, descer e voltar em quinze minutos. Aqui, o movimento no horizonte não parecia ter um começo nem uma borda. Uma nave inteira podia proteger os passageiros; não podia fingir que todo o céu à frente era seu.
+Quinze minutos. Na primeira visita, Slayer conseguira isolar uma área, descer e voltar nesse tempo. Dali da janela, Rias tentava achar o começo do movimento no horizonte. Já teria se contentado em achar uma das bordas.
 
-Sirzechs permaneceu ao lado da irmã. Não repetiu a comparação entre o Submundo e um paraíso. O lugar diante deles lhe dava vontade de proteger o próprio mundo, não de diminuir os conflitos que existiam nele. Grayfia estava longe, em segurança relativa, com um governo para conduzir. Saber disso não apagava sua preocupação, mas lhe lembrava por que ela ficara.
+A Infinity podia lhes dar abrigo. Quanto daquele céu todo ela tinha condições de guardar?
+
+Ao lado da irmã, Sirzechs pensou no Submundo. Não voltou a chamá-lo de paraíso. Sabia o preço das guerras de seu povo e, diante daquele vale, sentia uma vontade imensa de proteger o que ainda tinham.
+
+Grayfia ficara longe dali, relativamente a salvo, com um governo nas mãos. Lembrar o motivo de ela ter ficado ajudava um pouco com a preocupação.
 
 **Sirzechs:**
 
-— Você passou a maior parte do tempo lutando aqui?
+— Foi aqui que passou a maior parte do tempo lutando?
 
 **Slayer:**
 
-— Aqui e nas passagens ligadas a este lugar. Não numa única colina. Não num único século.
+— Aqui e nas passagens que dão neste lugar. Não foi tudo na mesma colina, Sirzechs. Nem no mesmo século.
 
-A Infinity estabilizou no ponto de observação. Shockwave confirmou as três rotas de retirada, a posição das equipes embarcadas e a ausência de contato direto com os titãs. Price autorizou os visitantes a se aproximarem da janela, sem abrir o convés exterior. Ninguém precisava pisar no chão para reconhecer que havia entrado em outro tipo de guerra.
+A Infinity se estabilizou no ponto de observação. Shockwave confirmou as três rotas de retirada e a posição das equipes a bordo. Nenhum contato direto com os titãs. Price deu licença para que se aproximassem da janela. O convés exterior continuou fechado.
 
-O Slayer olhou para Rias, para Sirzechs e para os amigos que tinham feito o pedido. Não esperou que dissessem que estavam prontos para ouvir tudo. Ninguém estaria.
+Slayer se virou para Rias, Sirzechs e os amigos que lhe tinham feito os dois pedidos. De que adiantava perguntar se estavam prontos para ouvir tudo? Nem ele saberia dizer que sim.
 
 **Slayer:**
 
 — Aqui estamos.
 
-Rias voltou os olhos ao horizonte. Um dos titãs passou por trás de uma torre que, em Kuoh, seria um bairro inteiro. O céu pareceu escurecer por um momento. Ela pensou na pedra branca, no portão e nos quinze minutos da primeira visita. Se aquilo já a fizera perguntar como o Slayer tinha sobrevivido, o lugar diante dela dava à pergunta outra dimensão.
+Um dos titãs passou atrás de uma torre que em Kuoh ocuparia um bairro inteiro. Por um momento, pareceu a Rias que o céu escurecia.
 
-Ela não a fez ainda. O comandante começaria a contar quando pudesse separar o primeiro dia de todos os séculos que vieram depois.
+Depois do portão e dos quinze minutos na pedra branca, ela já quisera perguntar como Slayer sobrevivera. Só agora começava a entender o que estava perguntando.
 
-Rias pediu a Shockwave que mantivesse a comparação com os prédios visível por mais alguns segundos. Não queria transformar os titãs em números, mas precisava guardar uma referência que pudesse contar a Gasper depois sem dizer apenas “enormes”. Issei observou que dez edifícios de dez andares empilhados ainda não transmitiriam o movimento de uma criatura daquela altura. Sirzechs concordou: a escala estática era só o começo. O Slayer lembrou que a primeira vista também o deixara procurando bordas onde não havia. Não ofereceu uma história de coragem imediata. Disse que precisara parar, observar o caminho das sombras e aprender por onde aquelas massas passavam antes de tentar cruzar qualquer vale. Rias notou que o homem conhecido por avançar tinha começado, outra vez, aprendendo a esperar.
+Esperou. Antes de responder, ele teria de encontrar, entre todos aqueles séculos, o primeiro dia.
 
-Koneko pediu à operadora uma informação mais simples que a altura dos titãs: quantas portas separavam a sala de observação da rota de retirada. A operadora respondeu e deixou que ela conferisse no mapa. Eram as mesmas portas indicadas antes da partida. A continuidade daquele detalhe ajudou mais que uma nova descrição do vale. Asia perguntou se podia enviar a Gasper uma mensagem sem imagens, apenas confirmando que todos tinham chegado. Shockwave liberou o texto pelo canal protegido, com aviso de atraso. O grupo tivera o direito de escolher a viagem; Gasper também tinha o direito de saber que os amigos continuavam juntos. O Slayer aguardou a confirmação de envio antes de levar todos para a sala onde contaria sua história.
+Rias pediu a Shockwave que deixasse mais um pouco a imagem dos prédios na tela. Queria levar a Gasper uma comparação melhor que “enormes”.
+
+**Issei:**
+
+— Mesmo se a gente pusesse dez prédios de dez andares um em cima do outro, ainda faltava mostrar como é que aquilo se mexe.
+
+Sirzechs concordou. A altura era só o começo.
+
+**Slayer:**
+
+— A primeira vez eu também fiquei procurando onde acabava. Tive que parar e olhar pra onde iam as sombras. Antes de me meter em qualquer vale, eu precisava aprender por onde eles passavam.
+
+Era a segunda vez naquela noite que Rias descobria quanto Slayer precisara aprender a esperar para poder avançar.
+
+Koneko queria uma medida mais simples. Pediu à operadora o número de portas entre a sala de observação e a rota de retirada. Ouviu a resposta e pôde conferi-la no mapa. Eram as mesmas portas de antes da partida. Fez-lhe bem reconhecer alguma coisa ali.
+
+Asia pediu licença para mandar uma mensagem a Gasper. Só texto, sem imagens. Queria que ele soubesse que tinham chegado e estavam todos juntos.
+
+Shockwave liberou o envio pelo canal protegido e avisou que podia demorar a chegar. Slayer esperou a confirmação de que a mensagem tinha saído antes de conduzi-los à sala onde contaria sua história.
 
 <!-- fim do capítulo 101 -->
 
@@ -205549,91 +205697,271 @@ Koneko pediu à operadora uma informação mais simples que a altura dos titãs:
 
 ### Uma janela grande demais
 
-A sala protegida ficava a poucos passos da ponte, mas Rias atravessou o corredor como se ainda estivesse viajando. A janela mostrava a mesma extensão que vira ao chegar: terreno quebrado, um céu sem direção familiar e ruínas cujo tamanho não podia calcular até encontrar, entre elas, a silhueta de uma avenida. Uma avenida significava gente que antes precisara ir de um lugar a outro. A cidade não era uma formação natural que o Inferno moldara para impressionar visitantes. Alguém a construíra para viver.
+Da ponte à sala protegida eram poucos passos. Rias chegou ao outro lado do corredor com a sensação de que a viagem continuava. Para onde quer que virasse os olhos, lá estava o mesmo céu em que não sabia se orientar, o mesmo terreno partido, os prédios semienterrados entre os quais custava a distinguir até onde iam as ruínas.
 
-O Slayer não pediu que se sentassem imediatamente. Deixou a imagem diante deles e esperou que cada um achasse uma referência. Sirzechs apontou para uma estrutura alta no horizonte. Pensara que fosse uma torre. Quando um titã passou atrás dela, percebeu que a estrutura era apenas parte de um edifício enterrado. O corpo da criatura ultrapassava várias vezes a altura dos prédios japoneses de dez andares que ele usara para imaginar a escala. Mesmo assim, havia outras formas mais distantes que tornavam aquele titã pequeno na janela.
+Foi então que reconheceu uma avenida.
 
-Issei deu um passo para trás. Akeno percebeu e ficou ao lado dele sem comentar. Koneko encontrou a linha luminosa da rota de retirada no chão; seguiu-a com os olhos até a porta e voltou a olhar para fora. Asia perguntou se podia manter a mão sobre o comunicador que levava para falar com Gasper. Price respondeu que sim, desde que não tentasse transmitir imagens pela rede aberta. Ela já sabia da regra. Queria ouvir que ainda podia enviar uma mensagem simples caso precisasse.
+Seguiu o traçado até onde pôde. Pela primeira vez desde a chegada, tentou imaginar aquele lugar de manhã, com gente saindo de casa, cada qual com seu destino. Alguém tivera o trabalho de abrir uma rua daquela largura para dar passagem a tanta gente.
 
-A sala parecia quieta porque a Infinity mantinha camadas de isolamento. Não havia silêncio no vale. Os sensores traduziam vibrações longas, choques distantes e uma frequência repetida que Shockwave ainda não atribuía a nenhuma fonte. Ele não a chamou de voz apenas porque soava quase como uma. Também não desligou o registro para aliviar os visitantes. Mostrou num painel a diferença entre o que viam, o que os instrumentos mediam e o que ainda era interpretação.
+Slayer os deixou à vontade diante do vidro. Os assentos podiam esperar. Um a um, foram encontrando na paisagem alguma coisa pela qual se guiar.
 
-— Esta parte não é uma visita turística — disse o Slayer. — Foi o que vocês pediram para conhecer. Podem decidir parar de olhar.
+Sirzechs apontou uma torre. À passagem de um titã por trás dela, conseguiu distinguir o contorno do prédio enterrado de que a torre era apenas um pedaço. Tomou por medida de novo os dez andares do edifício japonês. A criatura tinha várias vezes aquela altura. E no entanto, ao lado das formas que andavam ainda mais longe, parecia pequena.
 
-Sirzechs perguntou se o titã sabia da presença da nave. O comandante respondeu que não havia evidência disso. A Infinity fora posicionada fora das rotas de patrulha conhecidas, mas uma rota conhecida não era garantia. Price e Chief mantinham as equipes de prontidão por essa diferença. O grupo de Rias tinha o direito de ouvir a resposta inteira, inclusive a parte incerta.
+Issei recuou um passo. Akeno foi ficar junto dele, sem dizer nada. Koneko seguiu com os olhos a faixa luminosa no chão, localizou a porta da retirada e só então tornou a olhar pela janela.
+
+Asia quis saber se podia ficar com a mão no comunicador que usara para escrever a Gasper. Price deu licença, lembrando que não transmitisse imagens pela rede aberta. Essa parte ela já sabia. Só queria ouvir que, se precisasse mandar outra mensagem simples, ainda podia.
+
+De fora chegava tão pouco som que Rias estranhou o tanto que os sensores da Infinity registravam no vale. Por trás das camadas de isolamento da sala, vibrações compridas, impactos ao longe e, a intervalos, a mesma frequência voltando.
+
+Quase parecia uma voz.
+
+Shockwave deixou o registro correr. Num painel, mostrou o que se via pela janela e, ao lado, o que os instrumentos conseguiam medir. Quanto à origem do som, por enquanto só podiam fazer conjecturas.
+
+**Slayer:**
+
+— Foi esse o lugar que vocês pediram pra conhecer. A gente não veio fazer turismo. Quem já viu o bastante pode parar de olhar.
+
+**Sirzechs:**
+
+— Aquele titã sabe que estamos aqui?
+
+**Slayer:**
+
+— Até agora nada indica que saiba. O Shockwave pôs a Infinity fora de todas as rotas de patrulha que a gente conhece. O problema está nas que a gente não conhece.
+
+Price e Chief mantinham as equipes de prontidão por causa daquela última frase. Slayer fez questão de que os convidados também a ouvissem.
 
 ### O vale e o que ele escondia
 
-Shockwave ampliou uma seção do terreno, sem aproximar a nave. O que Rias tomara por uma parede era a fachada de uma estação; sob ela havia vias que terminavam abruptamente. Em outro ponto, uma passarela atravessava um vazio e desaparecia numa camada de rocha. Não apareciam pessoas. A ausência não provava que ninguém tivesse sobrevivido, e o Slayer se recusou a chamar aquele lugar de túmulo de uma população cujo destino não conheciam.
+Shockwave ampliou um trecho do terreno. A nave ficou onde estava.
 
-Azazel quis identificar as marcas de energia numa estrutura circular. Shockwave explicou que os sensores encontravam resíduos de várias origens, mas que uma leitura naquele instante não datava a construção. Parte podia ter vindo de tecnologia anterior à invasão; outra, de máquinas implantadas depois. O Slayer confirmou que o Inferno reaproveitava espaços e corpos de mundos diferentes. Não prometeu que cada ruína na janela caberia numa cronologia limpa.
+O paredão que Rias enxergara ganhou o recorte das aberturas de uma estação. Corriam vias por baixo da fachada, todas interrompidas de repente. Mais adiante, uma passarela atravessava o vazio para sumir dentro de uma camada de rocha.
 
-— Você passou a maior parte do tempo lutando aqui? — perguntou Rias.
+Nem na estação, nem na passarela se via uma pessoa. Slayer se recusou a chamar de túmulo aquela cidade. Ainda não sabiam o que acontecera aos moradores.
 
-— Em lugares como este. E em outros que não parecem com este vale. Quando disse "o Inferno", eu falei de uma guerra que atravessou mais de um chão.
+Azazel pediu que Shockwave examinasse as marcas de energia numa estrutura circular. Os resíduos vinham de fontes distintas. Se a intenção de Azazel era descobrir a idade da construção, avisou o cientista, aquela leitura ia servir de pouco. Podiam estar medindo ao mesmo tempo o que sobrara de uma tecnologia anterior à invasão e o rastro de máquinas instaladas depois.
 
-A resposta tornou a pergunta dela mais difícil. Rias imaginara uma extensão horrível, mas localizável, com uma entrada e uma saída. A própria nave, preparada como se pudesse ficar presa durante uma campanha, já contestava essa imagem. Sirzechs tentou pensar nos mundos que governantes do Submundo incluíam em suas preocupações. Não sabia quantos seriam. O Slayer não lhe deu um número de ruínas para transformar o espanto em aritmética.
+**Slayer:**
 
-No painel operacional, um ponto móvel surgiu perto da estrutura circular. Não era um titã. Era pequeno o suficiente para parecer uma falha no mapa e grande o suficiente para obrigar um oficial a confirmar a leitura. Chief pediu uma segunda medição. O ponto seguiu sua trajetória, sem mudar em direção à nave. As equipes ALFA a TANGO, todas as que viviam na Infinity, continuaram nos postos da nave. Os soldados alojados nos vinte e sete quarteirões tinham permanecido em terra. O alerta total não significava que todos correriam para combater a primeira forma vista pela janela; significava que cada equipe já sabia aonde ir se a posição da nave deixasse de ser segura.
+— O Inferno aproveita o que encontra nos mundos por onde passa. Já vi fazerem isso com os lugares e com os corpos. Nem sempre dá pra pôr o que sobrou em ordem e dizer o que veio primeiro.
 
-Price apareceu à porta para falar com o Slayer. Não entrou na sala dos visitantes como se a reunião fosse sua. Informou que as rotas de retirada estavam estáveis e que a equipe de observação queria mudar a janela para uma seção menos exposta. O comandante olhou o mapa e concordou. A Infinity deslocou-se pouco, mas as ruínas mudaram de ângulo. A passarela que parecia terminar no vazio ligava-se a outra avenida, quase toda coberta por cinzas. Rias percebeu o perigo de tirar uma conclusão de uma imagem parcial. Aquilo não reduzia o horror. Tornava a tarefa de descrevê-lo mais honesta.
+**Rias:**
+
+— Você disse ao meu irmão que passou a maior parte do tempo lutando aqui. Foi nessa cidade?
+
+**Slayer:**
+
+— Em lugares assim. E em outros, ligados a este, que não têm nada a ver com esse vale. Quando eu disse “o Inferno”, Rias, falei de uma guerra. E essa guerra passou por muito mais de um chão.
+
+Desde a pedra, Rias vinha imaginando um lugar terrível, enorme, mas com uma entrada e uma saída que alguém saberia lhe apontar. E a Baluarte preparara uma nave para ficar presa ali pelo tempo de uma campanha.
+
+Sirzechs tentou passar em revista os mundos que ele e os outros governantes do Submundo tinham por hábito considerar antes de uma decisão. Quantos faltariam? Dessa vez não arriscou um palpite. Slayer tampouco lhe ofereceu uma conta das ruínas.
+
+Um ponto se moveu junto à estrutura circular no painel de operações. Pequeno demais para ser um titã. Por um instante pareceu até um defeito na imagem, mas um oficial confirmou a leitura. Chief pediu outra medição. O ponto seguiu seu caminho sem se desviar para a nave.
+
+Da ALFA à TANGO, cada equipe continuou no posto que lhe cabia a bordo da Infinity. Os soldados dos vinte e sete quarteirões tinham ficado em terra. Mesmo em alerta total, a primeira coisa que aquelas equipes fariam, caso a posição se tornasse insegura, seria acudir aos setores da nave sob sua responsabilidade.
+
+Price apareceu à porta e chamou Slayer. As rotas de retirada continuavam estáveis. O pessoal da observação pedia para mudar o ângulo da janela, aproveitando uma posição menos exposta.
+
+Slayer consultou o mapa e deu licença. A Infinity se deslocou tão pouco que Rias só percebeu pela mudança nas ruínas. Olhando de novo para a passarela, viu onde ela ia dar. Havia outra avenida lá embaixo, quase toda coberta de cinza.
+
+Se houvesse contado a Gasper o que vira um minuto antes, teria jurado que a passarela acabava no vazio.
 
 ### O direito de interromper
 
-O Slayer pediu que apagassem a ampliação e deixassem a janela na escala normal. Convidou todos a sentar. Havia água, um corredor livre até a saída e uma pessoa da equipe médica de plantão fora da sala. Não apresentou isso como tratamento para medo. Era a mesma preparação que fizera para qualquer conversa longa em território perigoso: garantir que ninguém precisasse escolher entre ouvir e procurar ajuda.
+Slayer pediu que desfizessem a ampliação e os convidou a sentar. Na mesa havia água, o corredor até a saída estava livre e, do lado de fora, alguém da equipe médica ficara de plantão. Podiam levar horas naquela conversa. Se precisassem de ajuda no meio dela, bastava ir até a porta.
 
-— Antes de eu começar — disse —, quero uma regra. Se alguém perguntar, eu paro para responder. Se alguém quiser sair, Price acompanha até o lugar combinado. Não preciso que vocês provem resistência ficando aqui por educação.
+**Slayer:**
 
-Xenovia perguntou se havia perguntas que ele não responderia. Ele disse que sim. Algumas porque não sabia, outras porque contá-las naquele momento prejudicaria operações em curso, e algumas porque ainda escolheria como dizer. Rias esperava uma recusa fria; ouviu uma distinção que a deixava livre para insistir quando fosse importante. Sirzechs declarou que a primeira pergunta dele seria sobre escala, mas guardaria para quando a memória do Slayer alcançasse a guerra maior. O comandante aceitou.
+— Vamos combinar uma coisa antes de eu começar. Se alguém fizer uma pergunta, eu paro pra responder. Se quiser sair, o Price acompanha até o lugar que a gente marcou. Nada de ficar aqui aguentando firme só por educação.
 
-Issei olhou a própria mão apoiada na mesa. Na festa, perguntara por motores, peças e caminhos até a oficina. Ali parecia difícil escolher por onde entrar numa vida inteira.
+**Xenovia:**
 
-— Você já era assim antes de tudo? — perguntou. — Quero dizer, antes da armadura, antes da Baluarte.
+— Tem alguma coisa que você não vai responder?
 
-O Slayer ficou quieto tempo suficiente para que Issei pensasse em retirar a pergunta. Então respondeu que não. Aprendera muito do que Issei conhecia dele tentando sobreviver, e outra parte tentando impedir que outras pessoas passassem pelo mesmo. Nenhuma das duas explicações dizia quem ele fora antes. Issei assentiu. A pergunta não tinha sido inconveniente; tinha encontrado o começo.
+**Slayer:**
 
-Kiba perguntou por que o comandante escolhera aquele vale para iniciar uma história que começara em outro mundo. O Slayer apontou para a avenida quase enterrada. Se começasse pelo monstro, eles veriam uma ameaça e logo esqueceriam quem fizera a rua. Se começasse por uma batalha, conheceriam o soldado que lutou, mas não o homem a quem tinham ensinado que proteger gente era uma ordem simples. O vale lhe lembrava o preço de inverter essa ordem. Por isso precisava deixá-los olhar antes de voltar à Terra de onde viera.
+— Tem. Há coisa que eu não sei. Tem pergunta que, se eu responder hoje, atrapalho o trabalho de gente que ainda está em campo. E outras… Bom, tem coisa que eu ainda estou escolhendo como contar.
 
-Rias pensou no pequeno trecho de Inferno que visitara com ele. Ele levara cerca de quinze minutos para limpar a região em torno dela; quando voltou, perguntara se aquele lugar se parecia com o Submundo dela. Na ocasião, ela respondera que não. Agora entendeu que ele não tinha mostrado tudo, nem afirmado que a pedra era o centro de sua guerra. A pergunta que fizera naquela primeira visita tinha sido honesta e pequena. A janela da Infinity mostrava por que a resposta precisava crescer.
+Rias se preparara para ver o assunto morrer no primeiro “tem”. Agora sabia que, em certos casos, podia valer a pena insistir.
+
+A primeira pergunta de Sirzechs ainda era sobre a extensão da guerra. Queria guardá-la para quando Slayer chegasse à época em que começara a ver mais do que um mundo em combate. O comandante concordou.
+
+Issei olhava para a mão espalmada sobre a mesa. Na festa, bastava ver alguém passar com uma peça para lhe ocorrerem dez perguntas sobre o motor, o carro, o caminho da oficina. Com a vida inteira de um homem pela frente, custava a achar uma.
+
+**Issei:**
+
+— Você já era assim antes de tudo? Quer dizer… antes da armadura, da Baluarte.
+
+Slayer demorou. Issei já ensaiava pedir que esquecesse a pergunta quando veio a resposta.
+
+**Slayer:**
+
+— Não. Muita coisa que você conhece de mim eu aprendi tentando sobreviver. Outra parte foi tentando evitar que os outros passassem pelo mesmo que eu. Agora, se quer saber quem eu era antes, ainda não te respondi nada.
+
+Issei assentiu, aliviado. Tinha achado por onde começar.
+
+**Kiba:**
+
+— Se a sua história começa em outro mundo, por que escolheu esse vale pra contar?
+
+Slayer apontou a avenida que a cinza quase escondera.
+
+**Slayer:**
+
+— Se eu começasse pelo monstro, quanto tempo ia levar pra vocês esquecerem de quem fez aquela rua? Se começasse por uma batalha, iam conhecer o soldado que lutou nela. E eu queria que conhecessem também o sujeito que um dia aprendeu que proteger gente era uma ordem simples.
+
+Ficou um instante acompanhando o desenho da avenida com o dedo.
+
+**Slayer:**
+
+— Aqui eu lembro o que custa botar a batalha em primeiro lugar. Queria que vocês olhassem bem antes de a gente voltar pra minha Terra.
+
+Rias recordou os quinze minutos que ele levara para limpar a área em torno da pedra branca. Ao voltar, quisera saber se o lugar era igual ao Submundo dela. Ela lhe dissera que não.
+
+Podia ter dado a mesma resposta ali, em uma sílaba. Mas ele lhe fizera uma pergunta sobre o trecho que ela vira. Nunca dissera que no centro da guerra dele havia uma pedra branca. Agora, diante da janela da Infinity, Rias já nem sabia por qual das diferenças começar.
 
 ### Uma imagem que não virava prova
 
-Shockwave recebeu de uma das sondas a fotografia de uma marca na estrutura circular. Parecia um símbolo repetido, gravado sobre uma porta e numa peça caída ao lado. Azazel quis compará-lo com símbolos que estudara. O Slayer pediu que a imagem fosse guardada junto dos dados, sem atribuir origem à primeira semelhança. Ele já vira mundos confundirem familiaridade com conhecimento e pagarem por isso. Azazel aceitou a cautela; queria aprender, não reivindicar a ruína como se a reconhecesse.
+Uma das sondas transmitiu a Shockwave a fotografia de uma marca na estrutura circular. O desenho gravado sobre uma porta parecia se repetir numa peça caída ao lado. Azazel quis compará-lo com símbolos que estudara.
 
-Uma sombra larga passou por cima da avenida. A sala inteira se voltou para o vidro. O titã que Sirzechs observara não vinha na direção deles. Outro, muito mais distante, cruzava uma elevação além da janela. Seu passo deslocou poeira sobre estruturas que pareciam pequenas por causa da distância. A Infinity manteve a posição. Do lado de fora, não houve ataque. O alarme da ponte não tocou. Ainda assim, Issei sentiu a diferença entre saber que a nave podia fugir e ver algo tão grande que levaria minutos para sair do campo de visão.
+Slayer pediu que guardassem a imagem junto com as leituras e deixassem a origem em aberto, por mais familiar que fosse o desenho. Tinha visto mundos pagarem caro por tomar uma semelhança por certeza.
 
-— Se eles não estão vindo, por que parece que estamos esperando uma batalha? — perguntou ele.
+Azazel concordou. Queria tempo para estudar aquela marca. De onde ela vinha era justamente o que esperava descobrir.
 
-— Porque vi muitas batalhas começarem depois de alguém dizer que o inimigo estava longe — respondeu o Slayer. — Mas também vi gente morrer por atacar uma sombra antes de descobrir o que era. Hoje nós observamos e voltamos com todos. Essa é a missão.
+Uma sombra cobriu a avenida e todos se viraram para o vidro.
 
-Chief confirmou pelo comunicador que a movimentação do vale permanecia dentro do padrão registrado. Rias notou que a expressão "padrão" podia conviver com criaturas que tornavam arranha-céus pequenos. A Baluarte não ficara tranquila por ter calculado tudo. Criara procedimentos para não precisar fingir tranquilidade. As armas e os equipamentos continuavam com os soldados; ninguém trocara o uniforme por roupa de cerimônia para contar uma história antiga. A lembrança da festa, ainda recente em Kuoh, não tinha dissolvido essa parte deles.
+O titã que Sirzechs acompanhara continuava longe da nave. A sombra vinha de outro, bem mais distante, que cruzava uma elevação. A poeira que o passo levantou desceu sobre estruturas miúdas demais, àquela distância, para que Issei reconhecesse alguma delas.
 
-Sirzechs quis saber se poderia levar um registro da paisagem ao Submundo. O Slayer perguntou para quê. Ele respondeu que governava pessoas que pensariam no Inferno de DOOM como um nome dramático para o reino que já conheciam. Queria mostrar a diferença. Rias lembrou o grupo reunido em torno da decisão de vir, e perguntou ao irmão se uma imagem sem contexto ensinaria algo ou apenas produziria medo. Sirzechs guardou o aparelho. Escreveria primeiro o que vira e ouviria a história antes de decidir o que compartilhar. Grayfia, que permanecera em Kuoh, receberia por enquanto apenas a confirmação de que todos estavam seguros.
+A Infinity se manteve no lugar. Nenhum ataque, nenhum alarme na ponte. Issei sabia que tinham como sair dali. Ainda assim, passariam minutos antes que aquela coisa acabasse de atravessar o campo de visão da janela.
+
+**Issei:**
+
+— Se eles não estão vindo pra cá, por que parece que a gente está esperando uma batalha?
+
+**Slayer:**
+
+— Já vi muita batalha começar logo depois que alguém disse que o inimigo estava longe. E já vi gente morrer porque resolveu atacar uma sombra antes de descobrir o que era. Hoje a gente observa e volta com todo mundo. Essa é a missão.
+
+Pelo comunicador, Chief confirmou que a movimentação no vale seguia o padrão registrado. Rias olhou outra vez para o que passava lá fora. Pela primeira vez na vida ouvia falar em “dentro do padrão” a respeito de criaturas que faziam um arranha-céu parecer pequeno.
+
+De uniforme, com as armas e o equipamento de sempre, os soldados seguiam nos postos. Tinha acabado de ver muitos deles na praça de Kuoh. Agora entendia um pouco melhor como conseguiam trabalhar com o medo que deviam sentir. Sabiam o que fazer mesmo sem a certeza de que tudo ia correr bem.
+
+Sirzechs quis levar um registro da paisagem ao Submundo. Slayer perguntou para quê.
+
+**Sirzechs:**
+
+— Governo pessoas que, ao ouvirem falar no Inferno de Doom, vão pensar que é um nome dramático pro reino em que vivem. Queria mostrar a diferença.
+
+Rias se lembrou de quanta conversa tivera com os amigos até que cada um resolvesse se queria olhar pela janela.
+
+**Rias:**
+
+— Se você mostrar só a imagem, sem nada do que a gente ouviu aqui, o que acha que eles vão entender? Será que vai sobrar espaço pra alguma coisa além do medo?
+
+O irmão guardou o aparelho. Escreveria o que vira e ouviria a história antes de decidir o que levar aos outros. Por enquanto, Grayfia receberia em Kuoh apenas a confirmação de que estavam todos em segurança.
 
 ### Uma origem que não começou no Inferno
 
-Antes de falar, o Slayer pediu que Shockwave mostrasse uma medição feita pela própria nave. Não era a posição dos titãs. Era o tempo que a equipe levaria para recolher uma sonda se ela descesse até a avenida. A primeira estimativa parecia curta até incluir a poeira suspensa, os pontos sem contato visual e a necessidade de manter uma segunda rota de retirada. A estimativa triplicou. Ninguém na ponte propôs descer para conseguir uma amostra só porque já tinham viajado tão longe. Sirzechs percebeu que a prudência da Baluarte não diminuía a curiosidade; obrigava a curiosidade a responder pelo risco que impunha aos outros.
+Antes de começar, Slayer pediu a Shockwave que mostrasse ao grupo um cálculo da Infinity. Quanto tempo levariam para recolher uma sonda que descesse até a avenida?
 
-Azazel disse que uma única peça da estação poderia esclarecer se alguém construíra um portal naquele lugar. O Slayer concordou que seria útil. Depois perguntou quem desceria para buscá-la e qual informação justificaria deixar essa pessoa no chão se a saída falhasse. Azazel não tinha resposta. Fechou o caderno por um momento e disse que podia trabalhar primeiro com os registros obtidos à distância. Não era uma rendição intelectual. Era uma escolha de sequência, a mesma que a equipe tinha feito ao reparar a roda azul antes de tentar vencer a corrida.
+Pelo primeiro resultado, pouco. Depois entraram na conta a poeira em suspensão, os trechos sem contato visual e o tempo de manter uma segunda via de retirada. A estimativa triplicou.
 
-Rias reparou que a comparação lhe viera da festa, não do treinamento. Isso a incomodou e ajudou ao mesmo tempo. Tinham passado dias tratando veículos, comida e mapas como assuntos dignos de discussão; agora os mesmos hábitos impediam que uma missão de observação virasse uma incursão por orgulho. Ela disse ao Slayer que começava a entender por que ele exigia que a Baluarte fosse capaz de interromper uma tarefa. Ele respondeu que nunca gostara de ser interrompido no meio de uma batalha, mas aprendera a ouvir quem enxergava o que ele não via. A frase não apagava os erros anteriores. Prometia apenas que ele os reconheceria quando chegasse a essa parte da história.
+Na ponte, ninguém propôs descer nem que fosse para colher uma amostra, já que tinham vindo de tão longe. Sirzechs olhou para Azazel. Sabia que a curiosidade dele continuava intacta. Agora, para satisfazê-la, teriam de responder pelo risco que outra pessoa ia correr.
 
-No corredor, Price encontrou uma soldado da TANGO levando uma peça de comunicação para a ponte. Ela morava na Infinity e, quando a nave estava em casa, costumava visitar parentes em Kuoh. Perguntou se a praça ainda estaria aberta quando voltassem. Price disse que os bancos e o ponto de água ficariam, mas a pista talvez já tivesse sido desmontada. A soldado pareceu aliviada: queria mostrar a praça à mãe sem precisar explicar por que havia carros correndo ao lado das churrasqueiras. O Slayer ouviu a conversa pela porta entreaberta. A guerra sem fim diante da janela não tornava aquela visita futura menos importante. Era uma das razões para planejar a volta.
+**Azazel:**
 
-A luz da sala foi reduzida para que o painel não encobrisse a janela. O Slayer retirou o capacete e o colocou sobre a mesa, virado para baixo. Rias conhecia seu rosto, mas o gesto ainda mudou o modo como a sala o via. Sem o visor, ele não podia transformar uma hesitação em silêncio impenetrável. Olhou para cada pessoa e não começou com uma vitória.
+— Uma peça daquela estação, uma só, talvez bastasse pra saber se alguém construiu um portal ali.
 
-— Eu não nasci aqui. Não nasci sabendo matar essas coisas. Antes de Marte, antes de Phobos, eu tinha uma casa e uma vida que não cabem numa lista de batalhas.
+**Slayer:**
 
-Issei perguntou se ele sentia falta daquela casa. O Slayer respondeu que sim, mas que sentir falta não significava desejar apagar as pessoas que conhecera depois. A casa antiga e a Infinity não competiam por um único lugar na memória. A resposta surpreendeu Rias porque ela esperara uma história de perda sem espaço para algo construído mais tarde. O comandante encontrou a fita colorida presa ao rádio, lembrança da menina do bairro, e a pousou ao lado do capacete. Não a usou para explicar o passado. Deixou que ela mostrasse o presente no qual escolhera contar.
+— Ia ajudar bastante. Quem desce pra buscar? E se a saída falhar, o que a gente vai descobrir com essa peça que valha deixar alguém lá embaixo?
 
-Price voltou à porta e informou que o posto de observação manteria uma janela de segurança longa o bastante para a conversa. Caso algo mudasse, interromperia sem pedir desculpas. O Slayer agradeceu. A operação e a memória não precisavam disputar prioridade: uma permitia que a outra existisse. Shockwave escureceu os dados mais técnicos no painel, deixando acessíveis apenas a posição da nave e a rota de retirada. Ninguém precisaria interpretar sensores enquanto escutava; alguém treinado continuaria fazendo isso na ponte.
+Azazel ficou sem resposta. Fechou o caderno por um momento.
 
-Rias pediu uma última coisa antes que ele voltasse ao começo. Não queria que ele contasse só os fatos que o tornavam forte. Queria entender por que a Baluarte, formada por gente capaz de guerra, escolhera ouvir um piloto desistir, uma moradora reclamar da luz e uma criança exigir de volta um semáforo de brinquedo. O Slayer pensou por um instante. Disse que não aprendera tudo isso sozinho e que alguns daqueles gestos vieram de erros que preferiria não repetir. A história teria lugares onde ele falhara em proteger pessoas. Rias respondeu que estava pronta para ouvi-los como parte dele, sem pedir uma lenda sem falhas.
+**Azazel:**
 
-O titã desapareceu atrás da elevação. A avenida continuou na janela, vazia e marcada por caminhos que alguém fizera antes da invasão. O Slayer puxou a cadeira, mas ainda não se sentou. Por um momento pareceu procurar um nome que não fosse o que os mundos tinham lhe dado depois. Quando falou, sua voz não veio de um campo de batalha.
+— Tenho por onde começar com o que as sondas trouxeram daqui de cima.
 
-— Eu era fuzileiro. E antes de me mandarem para Marte, recebi uma ordem que não deveria ter sido dada.
+Rias pensou no pessoal da oficina, que primeiro pusera em ordem a roda do carro azul para só depois pensar em ganhar a corrida.
 
-Rias abriu a boca para perguntar. Ele ergueu uma mão, não para impedi-la, mas para indicar que chegara exatamente ao ponto sobre o qual ela poderia interromper. A guerra ainda estava longe daquela sala. A escolha que a precedera estava prestes a ser contada.
+Estranhou que a comparação lhe viesse da festa, de todos os lugares. E sentiu certo alívio. Tinham passado dias discutindo a sério por causa de comida, mapas, carros. Sabiam parar um serviço pela metade antes que o orgulho levasse alguém a insistir num erro. Até ali, diante daquela estação.
+
+**Rias:**
+
+— Estou começando a entender por que, na Baluarte, você faz tanta questão de que alguém possa interromper um trabalho pela metade. Até quando é você que está fazendo.
+
+**Slayer:**
+
+— Nunca gostei de ser interrompido no meio de uma briga. Demorei a aprender que o sujeito que me interrompia podia estar vendo uma coisa que eu não via.
+
+Pela maneira como desviou os olhos da avenida, Rias suspeitou que ainda ouviriam falar do que acontecera enquanto ele aprendia.
+
+No corredor, Price cruzou com uma soldada da TANGO que levava uma peça de comunicação para a ponte. Morava na Infinity e, quando estavam em Kuoh, costumava visitar os parentes no bairro. Queria saber se na volta ainda iam encontrar a praça aberta.
+
+**Price:**
+
+— Os bancos e o ponto de água ficam. Agora, dependendo de quando a gente voltar, a pista é capaz de já ter sido desmontada.
+
+**Soldada da TANGO:**
+
+— Que bom. Quero mostrar a praça pra minha mãe. Vai ser bem mais fácil se eu não tiver que explicar por que tem carro de corrida passando do lado das churrasqueiras.
+
+Pela porta entreaberta, Slayer ouviu o alívio na voz dela. Do lado da janela, a guerra sem fim. Do lado do corredor, uma filha fazendo planos para um passeio com a mãe.
+
+Era para isso também que precisava trazê-los de volta.
+
+Baixaram a luz da sala até o reflexo do painel deixar de encobrir a janela. Slayer tirou o capacete e o pôs de boca para baixo na mesa.
+
+Rias já lhe conhecia o rosto. Ainda assim, o gesto mudou alguma coisa na sala. Quando ele passou os olhos de um a um, procurando as primeiras palavras, puderam vê-lo hesitar.
+
+**Slayer:**
+
+— Eu não nasci aqui. Não nasci sabendo matar essas coisas. Antes de Marte, antes de Phobos, eu tinha uma casa. Uma vida que não cabe numa lista de batalhas.
+
+**Issei:**
+
+— Você sente falta daquela casa?
+
+**Slayer:**
+
+— Sinto. E posso sentir saudade de lá sem querer apagar da minha vida quem eu conheci depois. Tem lugar pra ela e pra Infinity.
+
+Rias esperara que a saudade daquela casa antiga ocupasse todo o espaço da história. Viu os dedos dele encontrarem a fita colorida presa ao rádio, lembrança da menina do bairro. Slayer a soltou e pousou ao lado do capacete.
+
+Não precisou dizer a ninguém de onde vinha a fita.
+
+Price voltou à porta. O posto de observação calculava que teriam tempo de sobra para conversar ali em segurança. Se alguma coisa mudasse, ia interromper sem pedir licença.
+
+Slayer agradeceu. Shockwave escureceu a parte mais técnica do painel, deixando à vista a posição da Infinity e a rota de retirada. Na ponte, gente treinada continuaria de olho nos sensores. Na sala, podiam escutar.
+
+Rias tinha um último pedido antes de voltarem ao começo.
+
+**Rias:**
+
+— Se você me contar só como ficou tão forte, vai faltar uma coisa que eu quero muito saber. Conheci um monte de gente na Baluarte que sabe fazer guerra. Queria entender como essa mesma gente aprendeu a escutar um piloto dizer que desistiu, uma moradora reclamar da luz e uma criança exigir que devolvessem o semáforo de brinquedo dela.
+
+Slayer pensou um pouco.
+
+**Slayer:**
+
+— Tem coisa aí que me ensinaram. Outras eu aprendi errando e espero nunca ter que aprender de novo. Se quer que eu conte essa parte, vai ouvir falar de gente que eu não consegui proteger.
+
+**Rias:**
+
+— Quero ouvir essa parte também. Foi a você que eu pedi pra contar, lembra?
+
+O titã desapareceu atrás da elevação. Na janela ficou a avenida vazia, cortada pelos caminhos que alguém abrira antes da invasão.
+
+Slayer puxou a cadeira. Continuou de pé, como se buscasse na memória um nome mais antigo que todos os que lhe tinham dado pelos mundos por onde passara. Quando falou, Rias ouviu a voz do homem que acabara de admitir que sentia falta de casa.
+
+**Slayer:**
+
+— Eu era fuzileiro. E, antes de me mandarem pra Marte, recebi uma ordem que nunca devia ter sido dada.
+
+Rias abriu a boca para perguntar. Ele ergueu a mão. Pelo olhar que lhe dirigiu, ela soube que podia interrompê-lo ali mesmo, como tinham combinado.
+
+Antes daquela guerra toda, tinha havido uma escolha.
 
 <!-- fim do capítulo 102 -->
 
