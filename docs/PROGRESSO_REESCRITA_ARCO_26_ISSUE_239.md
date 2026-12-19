@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 4/30 (31–60).
-- Acumulado de 34/60 capítulos reescritos e conferidos.
+- Fase 2: 6/30 (31–60).
+- Acumulado de 36/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -52,6 +52,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 32 — O chá a bordo | 4773 | 4444 | Reescrito e conferido | `1179417` |
 | Capítulo 33 — O convés doze | 4661 | 4797 | Reescrito e conferido | `2b685ce` |
 | Capítulo 34 — A ponte | 4359 | 4285 | Reescrito e conferido | `2b685ce` |
+| Capítulo 35 — De onde eles vêm | 4891 | 4575 | Reescrito e conferido | `1a340ea` |
+| Capítulo 36 — O Ghost e o irmão | 4737 | 4470 | Reescrito e conferido | `1a340ea` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -113,6 +115,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **34** — Mantidas as 12 seções, incluindo as vinte equipes, os quatro milhões e meio a bordo, Freeman, o arquivo, o caderno, Gasper com V e Shockwave, os 41 acenos de fora e o 42º por dentro, Sirzechs e o diálogo de Kiba com Slayer. A confirmação de Shockwave sobre “Canhões vazios” esclarece a impressão de Rias no 31. Retirada a referência a “ontem” no anúncio do fim do esconderijo, feito no primeiro dia.
 - **Continuidade em aberto** — Erika convida Kiba para a tarde do segundo dia no 33. No terceiro dia, Slayer menciona treino para o dia seguinte. Mantidas as duas referências sem presumir cancelamento, remarcação ou realização fora de cena.
 
+## Comparação editorial dos capítulos 35–36
+
+- **35** — Preservadas as 14 seções, o encontro com a PAPA, o relato de Arthur, a voz de Sylvie, os dois globos, a conversa dos reis, o gesto de Kezess, a chegada da LIMA, Reno, La Folia e a avaliação na ponte. Diferenciadas as vozes de Rokuro e Benio e retomado o traço torto do brasão no ponto de Kuoh. O conserto mencionado no convés cinco não foi identificado como o do sete.
+- **36** — Preservados os treinos, o limite de Koneko, a aposta do sundae, as orações, Kanon, as quatro equipes aéreas, o acordo entre Ghost e Sirzechs e as testemunhas. Reforçada a passagem do barulho da sala à quietude de Asia. Issei já ouviu falar nas asas no 34. Price está com o chapéu no colo antes de colocá-lo.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -120,7 +127,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 35–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 37–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -129,4 +136,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar pelo capítulo 35, De onde eles vêm, no encontro com os exorcistas às 8h10 no convés cinco. Conferir a referência à máquina de café de Asagi com o convés sete no 32, sem presumir que seja a mesma. Prosseguir até a transição 60–61.
+Continuar pelo 37, Sombras e balanços, no café do sexto dia. Conferir a passagem ao 38 e prosseguir até 60–61.
