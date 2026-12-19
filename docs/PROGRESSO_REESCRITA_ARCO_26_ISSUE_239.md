@@ -2,13 +2,14 @@
 
 Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/239) e [#237](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/237).
 
-## Estado em 18/12/2026
+## Estado da reescrita
 
 - Base deste lote: `a9e85e3`, após os PRs #238 e #241.
+- Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 0/30 (31–60).
-- Acumulado de 30/60 capítulos reescritos e conferidos.
+- Fase 2 concluída: 30/30 (31–60).
+- Acumulado de 60/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -47,6 +48,36 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 28 — Aqui é Rias Gremory | 3244 | 2068 | Reescrito e comparado com original | `297b9de` |
 | Capítulo 29 — Deixa pousar | 3228 | 1942 | Reescrito e comparado com original | `73aab88` |
 | Capítulo 30 — O atracador | 3479 | 1978 | Reescrito e comparado com original | `73aab88` |
+| Capítulo 31 — Os primeiros minutos | 4992 | 4554 | Reescrito e conferido | `1179417` |
+| Capítulo 32 — O chá a bordo | 4773 | 4444 | Reescrito e conferido | `1179417` |
+| Capítulo 33 — O convés doze | 4661 | 4797 | Reescrito e conferido | `2b685ce` |
+| Capítulo 34 — A ponte | 4359 | 4285 | Reescrito e conferido | `2b685ce` |
+| Capítulo 35 — De onde eles vêm | 4891 | 4575 | Reescrito e conferido | `1a340ea` |
+| Capítulo 36 — O Ghost e o irmão | 4737 | 4470 | Reescrito e conferido | `1a340ea` |
+| Capítulo 37 — Sombras e balanços | 4731 | 4322 | Reescrito e conferido | `9200853` |
+| Capítulo 38 — A porta do porão | 4944 | 4760 | Reescrito e conferido | `9200853` |
+| Capítulo 39 — O dragão e o Slayer | 4494 | 4035 | Reescrito e conferido | `5d83d90` |
+| Capítulo 40 — O convite | 3823 | 3516 | Reescrito e conferido | `5d83d90` |
+| Capítulo 41 — Vamos | 3587 | 3224 | Reescrito e conferido | `ddd4d41` |
+| Capítulo 42 — A travessia | 3597 | 3350 | Reescrito e conferido | `ddd4d41` |
+| Capítulo 43 — A chegada | 3556 | 3346 | Reescrito e conferido | `bd6a3b3` |
+| Capítulo 44 — A casa Gremory | 3486 | 3285 | Reescrito e conferido | `bd6a3b3` |
+| Capítulo 45 — Os Maous | 3522 | 3375 | Reescrito e conferido | `05e0cca` |
+| Capítulo 46 — O treino com o Tannin | 3401 | 3195 | Reescrito e conferido | `05e0cca` |
+| Capítulo 47 — A irmã da Koneko | 3327 | 3149 | Reescrito e conferido | `85d5fa9` |
+| Capítulo 48 — Os jovens demônios | 3359 | 3179 | Reescrito e conferido | `85d5fa9` |
+| Capítulo 49 — A festa | 3521 | 3265 | Reescrito e conferido | `e847251` |
+| Capítulo 50 — Balance Breaker | 3267 | 3159 | Reescrito e conferido | `e847251` |
+| Capítulo 51 — Zeus e Kratos | 3628 | 3343 | Reescrito e conferido | `ddda761` |
+| Capítulo 52 — A Baluarte se enturma | 3461 | 3356 | Reescrito e conferido | `ddda761` |
+| Capítulo 53 — A área dos deuses | 3286 | 3110 | Reescrito e conferido | `a3abe2c` |
+| Capítulo 54 — Os jovens e as equipes | 3452 | 3229 | Reescrito e conferido | `a3abe2c` |
+| Capítulo 55 — Contagem zero | 3505 | 3471 | Reescrito e conferido | `d97cd5a` |
+| Capítulo 56 — O que o Shockwave sente | 3329 | 3233 | Reescrito e conferido | `d97cd5a` |
+| Capítulo 57 — Antes do lobo | 3091 | 3001 | Reescrito e conferido | `9b07997` |
+| Capítulo 58 — O Loki e o Fenrir | 3506 | 3216 | Reescrito e conferido | `9b07997` |
+| Capítulo 59 — Uma cerveja | 3260 | 3153 | Reescrito e conferido | `f142da6` |
+| Capítulo 60 — Todo mundo fica sabendo | 3163 | 3174 | Reescrito e conferido | `f142da6` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -97,21 +128,96 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 | 29 | Conversas no refeitório, chá de Price, autorização, todas as reações, preparação/teste do hangar, recepção, quarto voo, resposta noturna e a vigília individual de todos. | Eliminada previsão de decolagem às seis feita às sete; preservada preparação às oito e estimativa de 35 minutos. A fala sobre aguardar não presume que o avião já esteja no ar. |
 | 30 | Decolagem, todos os postos, nova posição da nave, revelação do casco, breve avistamento civil, abertura do hangar, captura, humor, recepção, reconhecimentos e apresentação. | “Ninguém armado” corrigido para nenhuma arma apontada: Price tem arma na coxa e Dante tem espada. Mão de Rias estendida no fim, preparando o início já existente do capítulo 31. |
 
+## Comparação editorial dos capítulos 31–32
+
+- **31** — Preservadas as 14 cenas, do aperto de mão às observações de Kezess e Windsom, incluindo as regras de Price, o contato com Sona e o encontro com G-Man. Reorganizados os deslocamentos de Gasper e Ghost e explicitado o convite para o chá. Rias reconhece a voz que ouviu pelo rádio. A narração mantém em aberto quem operou o canal em 29–30.
+- **32** — Preservadas as 13 cenas, incluindo a hierarquia a bordo, o pedido de Gasper, a conversa de Kiba com Arthur, a cozinha, a fila, Kojou, Asagi e a ronda de Xenovia. Diferenciadas as falas mentais de Sylvie. A tela de Asagi mostra dez visitantes, de acordo com o embarque, em vez de onze.
+
+## Comparação editorial dos capítulos 33–34
+
+- **33** — Mantidas as 12 seções, do café e da disputa de Koneko com Shea à conversa com Dante. Preservados os encontros com Cooper, BT, Optimus e os demais, as baias, os pilotos, o convite do Slayer, Saber e a estufa. Explicitado o retorno ao hangar após o convés oito e formulada a pergunta de Issei sobre quantas vezes o Jaeger acordou, implícita na resposta original.
+- **34** — Mantidas as 12 seções, incluindo as vinte equipes, os quatro milhões e meio a bordo, Freeman, o arquivo, o caderno, Gasper com V e Shockwave, os 41 acenos de fora e o 42º por dentro, Sirzechs e o diálogo de Kiba com Slayer. A confirmação de Shockwave sobre “Canhões vazios” esclarece a impressão de Rias no 31. Retirada a referência a “ontem” no anúncio do fim do esconderijo, feito no primeiro dia.
+- **Continuidade em aberto** — Erika convida Kiba para a tarde do segundo dia no 33. No terceiro dia, Slayer menciona treino para o dia seguinte. Mantidas as duas referências sem presumir cancelamento, remarcação ou realização fora de cena.
+
+## Comparação editorial dos capítulos 35–36
+
+- **35** — Preservadas as 14 seções, o encontro com a PAPA, o relato de Arthur, a voz de Sylvie, os dois globos, a conversa dos reis, o gesto de Kezess, a chegada da LIMA, Reno, La Folia e a avaliação na ponte. Diferenciadas as vozes de Rokuro e Benio e retomado o traço torto do brasão no ponto de Kuoh. O conserto mencionado no convés cinco não foi identificado como o do sete.
+- **36** — Preservados os treinos, o limite de Koneko, a aposta do sundae, as orações, Kanon, as quatro equipes aéreas, o acordo entre Ghost e Sirzechs e as testemunhas. Reforçada a passagem do barulho da sala à quietude de Asia. Issei já ouviu falar nas asas no 34. Price está com o chapéu no colo antes de colocá-lo.
+
+## Comparação editorial dos capítulos 37–38
+
+- **37** — Preservadas a cobrança de Rias à BRAVO, a saudação de Igris, a partilha do chocolate com Jin-Woo e Baek, a SIERRA, o Laço, Elijah, a oração por Kratos e a conversa de Arthur e Sylvie. A visita dos caçadores é situada antes da saída com Kiba. O chamado de Ellie e a volta da aula coincidem. Ajustada a direção da travessia da rampa de Rias.
+- **38** — Mantidos o salão da OSCAR, a CHARLIE, a QUEBEC, a DELTA, a Terra Oca, o mangá, o armário dos 68, o jantar e o registro de Sona às 9h04. Distinguidos os dois portais pela experiência de Issei. Corrigida a lembrança do treino conforme o 36, em que Issei enfrentou Dante sem espada.
+
+## Comparação editorial dos capítulos 39–40
+
+- **39** — Preservadas a festa e a acolhida de Gasper, a vigília, as perguntas de Ddraig, o aceno lembrado, as dúvidas sobre Kuoh e a promessa de compartilhar provas. Diferenciados reconhecimento do cheiro e desconhecimento de sua origem. O elevador sobe do quatro sem passar pelos andares inferiores e Rias pergunta se Slayer voltará ao salão após ter entrado.
+- **40** — Mantidas a ligação, a distinção entre convite e decisão, a reação de Slayer, a explicação de Price, as conversas das equipes, o direito de Gasper escolher e a mensagem à esposa. A notícia no almoço é marcada como anterior ao chá da tarde. Ajustadas a concordância da contagem de dias e a participação de Sirzechs no aluguel.
+
+## Comparação editorial dos capítulos 41–42
+
+- **41** — Preservados o mapa, a comparação dos mundos, o “Blz”, as reações, a devolução das armas e objetos, o círculo dos Gremory, as orientações e o 43º aceno. Explicitada a ligação entre a descida de Issei pelo armário e a entrega do pergaminho. Sem alteração da hierarquia.
+- **42** — Mantidos os passageiros, as formas ao longe, Sirzechs como guia, as duas correntes, Optimus e BT, o lanche, a escuta de Sona e o aviso de dois minutos. Situado Arthur no painel do quatro em contato com a ponte para evitar sua presença simultânea nos dois locais. Marcada a descida dos visitantes após o aceno.
+
+## Comparação editorial dos capítulos 43–44
+
+- **43** — Preservados o reconhecimento do céu por Ddraig, o contato com a família, a reação do vale, a descida, a mensagem a Sona e a convocação dos nobres. As falas iniciais de Rias chegam pelo canal do quatro. Sirzechs abre as asas uma vez e Slayer acompanha a saída junto à porta. Mantida a menção de Akeno à mãe sem afirmar que houve reencontro.
+- **44** — Preservadas a delegação dos seis, a recepção, Millicas, os dois chás, os nobres, a planta, os criados, o pão, a visita dos Maous em preparação e a pergunta de Sirzechs. A coluna azul e a rampa passam a representar etapas do retorno. Diferenciado o trenzinho de serviço. A lista da BRAVO chega a Rias, que pede a exclusão das fotos pessoais, ainda por confirmar.
+
+## Comparação editorial dos capítulos 45–46
+
+- **45** — Preservados os três Maous, BT, a excursão de Serafall, a peça e a descoberta de Ajuka, a pressão no casco, a linha vermelha, Ghost com Falbium e a conversa política durante a refeição. Ajustada a data dos sanduíches à travessia e o avião ao aluguel. Mantida a duração relatada por Shockwave sem igualar o início da pressão ao instante em que Sona perdeu o sinal.
+- **46** — Preservados o plano de Azazel, a escolha de Issei, os dragões, Sylvie, o apoio na montanha, o conselho, os dez minutos ganhos e a explicação de Tannin a Sirzechs. Diferenciado o treino coletivo para o jogo dos duelos no 36. Arthur se aproxima uma única vez e permanece junto de Issei até dar o conselho.
+
+## Comparação editorial dos capítulos 47–48
+
+- **47** — Mantidos o desmaio, a história de Kuroka como Koneko a conhece, a notícia de Igris, a escolha do novo treino, as duas visitas de Akeno a Price e o convite como condição da travessia. Explicitado o trajeto do oito ao quatro. Diferenciados o relato de Koneko e a incerteza quanto à presença na floresta.
+- **48** — Preservados o contato visual de Sona, a recepção, Sairaorg, os dois olhares de Diodora, o acordo de observação, os sonhos, a escola, a resposta ao ancião, a confirmação da travessia e as duas festas. Corrigida a saída prematura de Sirzechs antes da conversa sobre a lista, assim como a contagem de palavras no aviso de Ghost.
+
+## Comparação editorial dos capítulos 49–50
+
+- **49** — Preservados os trajes, as apresentações no hotel, o rádio de Sona, o diálogo com Sairaorg, a dança de Price, a vigilância e a chegada de Kuroka e Bikou. Unificadas as duas versões da saída de Issei e Rias atrás de Koneko.
+- **50** — Mantidos o relato de Kuroka, a escolha de Koneko diante do ki, o despertar do Balance Breaker, o aceno de Slayer, o recuo, a volta, a apresentação ao conselho e o aviso sobre Odin e Zeus. A confirmação de que a ameaça acabou vem após a retirada e o atendimento de Asia. Price distingue a ausência de intervenção na luta do socorro posterior.
+
+## Comparação editorial dos capítulos 51–52
+
+- **51** — Mantidos o desembarque, as posições da Baluarte, os convidados, a tensão entre Kratos e Zeus, a intervenção de Slayer, Loki, o chapéu de Millicas, a conversa com Ddraig e a maçã. Ajustadas a posição das lâminas, que não chegaram a sair das costas, e a volta de Slayer à escada.
+- **52** — Preservados os trinta ensaios, o café, a decisão de Issei, as interações das equipes com cada família, o truco, Odin e Rossweisse, a provocação de Loki e o chá. O baralho fica com o nobre, e a conferência distingue a lista do palácio das mensagens de retorno.
+
+## Comparação editorial dos capítulos 53–54
+
+- **53** — Preservados Arthur, Sylvie, a resposta conjunta de Issei e Ddraig, os 22 segundos, o chá na varanda, as fotos, os dois irmãos e o teste de Loki. Separado o fim dos exercícios de duração da prática de dispensar a armadura. Slayer já estava no pátio ao buscar as toalhas.
+- **54** — Mantidas as mesas e respectivas equipes, a autonomia de Asia, a antena de Sona, a conversa sobre paternidade, o treino discreto de Issei e o registro. Sairaorg fica na terceira noite e combina o treino na quarta, véspera do 55. Identificado Kratos como quem volta à mesa da Baluarte enquanto Zeus fica no bufê.
+
+## Comparação editorial dos capítulos 55–56
+
+- **55** — Preservados o direito de interromper o exercício, os treinos simultâneos, a respiração de Ddraig, a espada quebrada, a contagem zero, a conversa com Kiba, o ensaio e a torta. O capacete sai uma única vez. A conversa no pátio é retomada em lembrança. O treino ficou na madrugada após a quarta festa, antes das horas de sono e da reunião matinal.
+- **56** — Mantidos praça, crianças, valsa, dança, chá para Baraqiel, escolha e privacidade de Akeno, taça de Sirzechs, horários, distâncias, equipes e suspeita de Kratos. A vigília e a leitura das 3h04 retomam a quarta noite, como exigem a taça e o conhecimento do lobo na manhã do 57. A xícara permanece com o pai.
+
+## Comparação editorial dos capítulos 57–58
+
+- **57** — Mantidas as posições e iniciativas de cada equipe, o café, a inspeção, Kratos na ponte, a demonstração de Issei, o discurso improvisado e o uivo às 22h15. Marcados os retornos às 11h, às 19h e ao minuto anterior ao ataque. Identificada a fala de Price que estava sem indicação de interlocutor.
+- **58** — Mantidos o salto de Fenrir, o soco único, o combate e a morte de Loki, as equipes no resgate, G-Man, a avaliação dos jovens e o diálogo final. Explicitado o arranhão observado por Rossweisse. A releitura das quatro horas ocorre após a assinatura à meia-noite narrada no 59.
+
+## Comparação editorial dos capítulos 59–60
+
+- **59** — Preservadas a mesa de Kratos, as duas conversas de Odin, a ordem das assinaturas, o bar, a manta, a companhia de Asia, o bilhete e a caixa de frutas. Marcado o recuo à decisão anterior à cerimônia para evitar uma segunda assinatura. Harmonizados o volume de cerveja no copo e o lugar de Issei no bar.
+- **60** — Mantidos os rumores, os visitantes e o desafio de Sairaorg, as perguntas e o aceno, a revisão da evacuação, o treino, o convite, o embarque, a carta e a condição para simular o risco de Fenrir. Esclarecido que Slayer traz a manta para devolvê-la a Issei. A referência ao meio segundo remete ao treino de madrugada.
+
 ## Pendências de continuidade
 
-- Capítulo 31 chama a voz do Slayer de “a mesma voz do rádio”, embora os capítulos 29–30 atribuam a transmissão operacional ao controle da nave e a preparação a Shockwave. Conferir o restante do contexto ao iniciar a fase 2; não alterar silenciosamente a identidade do transmissor.
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
 
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 61–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
 - `npm run build --prefix site`: passou, incluindo preparação, TypeScript e Vite; quatro coleções com integridade confirmada. Catálogo e estimativas regenerados em `site/public/dados` (saída de build ignorada pelo Git).
 - Original consolidado das Crônicas reconstruído a partir das partes. Atualização de manifesto acompanha os bytes canônicos LF.
 
-## Retomada exata
+## Fechamento da fase 2
 
-Iniciar a Fase 2 pelo capítulo 31, com Rias de mão estendida diante do Slayer. Conferir a voz do rádio em 29–31 e manter a posição do grupo na rampa. Avançar até 60 em lotes de dois ou três e verificar a passagem ao 61.
+Concluídos os capítulos 31–60. A fase passou de 114.709 para 108.571 palavras pela convenção da tabela. A Infinity deixa o Submundo com os convidados a bordo e rota para a Terra confirmada. O 61 retoma a viagem acima das nuvens e faz o desembarque em transporte menor. Os capítulos 61–150 foram preservados.
