@@ -211873,3 +211873,1613 @@ Hide fez que sim com a cabeça, agradeceu e foi embora correndo, na direção do
 Kaneki Ken continuava na mesa de operação.
 
 <!-- fim do capítulo 12 -->
+
+## Capítulo 13 — O despertar
+
+### Teto branco
+
+O teto era branco, com uma mancha de umidade no canto que parecia um mapa.
+
+Kaneki olhou para a mancha por muito tempo antes de entender que estava olhando para alguma coisa. Depois entendeu que estava deitado. Depois entendeu que havia um tubo no braço dele, um aparelho apitando devagar do lado da cama e uma dor surda, enorme, espalhada pelo corpo inteiro como uma maré.
+
+Depois ouviu a voz.
+
+**Hide:**
+
+— Ele piscou. Enfermeira! Ele piscou! Não, espera, ele piscou de novo. Enfermeira, ele tá piscando muito, isso é bom ou ruim?
+
+Kaneki virou a cabeça. Doeu. Hide estava na cadeira ao lado da cama, de casaco amassado, cabelo loiro em todas as direções, com olheiras tão fundas que pareciam pintadas.
+
+**Kaneki:**
+
+— Hide.
+
+A voz saiu rouca, quase nada. Hide ficou parado. Depois começou a rir, um riso estranho, molhado, e esfregou o rosto com a manga.
+
+**Hide:**
+
+— Seu idiota. Seu idiota completo. Quatro dias. Você ficou quatro dias apagado. Eu tive que comer sozinho na cantina quatro dias. Você sabe o que é isso? É horrível. As pessoas ficam olhando.
+
+**Kaneki:**
+
+— Desculpa.
+
+**Hide:**
+
+— Não pede desculpa. Fica acordado. É só isso que eu peço.
+
+Uma enfermeira entrou, conferiu o aparelho, sorriu para Kaneki e saiu para chamar o médico. Hide puxou a cadeira para mais perto.
+
+**Kaneki:**
+
+— O que aconteceu?
+
+Hide ficou sério.
+
+**Hide:**
+
+— Você não lembra?
+
+Kaneki lembrava. Lembrava do sebo, da capa preta, do restaurante. Lembrava da rua escura, da obra, do beco. Lembrava dos olhos. Lembrava dos dentes.
+
+**Kaneki:**
+
+— Eu lembro de uma obra.
+
+**Hide:**
+
+— Caíram umas vigas. De uma grua. Em cima de vocês. Você e a moça do cabelo roxo.
+
+Kaneki fechou os olhos.
+
+**Kaneki:**
+
+— E ela?
+
+Hide demorou.
+
+**Hide:**
+
+— Ela não sobreviveu, Kaneki. Sinto muito.
+
+Kaneki não disse nada. Hide achou que era tristeza. Era outra coisa, e Kaneki não sabia o nome.
+
+### O médico
+
+O médico que veio não era o que tinha operado. Era um homem jovem, de óculos, que explicou tudo com a paciência de quem já explicara muitas vezes.
+
+Kaneki tinha chegado com o abdome aberto, os rins destruídos, o fígado rompido e as pernas fraturadas. O cirurgião de plantão daquela noite tinha feito uma operação que, nas palavras do médico jovem, *não estava em nenhum livro*: transplantara vários órgãos de uma só vez, de uma doadora que morrera no mesmo acidente.
+
+**Kaneki:**
+
+— Dela?
+
+**Médico:**
+
+— Da moça que estava com você, sim. Ela não tinha documento, e a família não foi encontrada ainda. Mas o cirurgião avaliou que era a única chance. E ele estava certo. Você está aqui.
+
+**Kaneki:**
+
+— Quem foi o cirurgião?
+
+**Médico:**
+
+— O doutor Kanou. Ele não trabalha mais aqui. Foi transferido para outro hospital na semana passada. Mas deixou o seu caso documentado, e eu vou acompanhar sua recuperação.
+
+**Hide:**
+
+— Ele salvou a vida do meu amigo e foi embora? Sem nem esperar ele acordar?
+
+**Médico:**
+
+— Médicos são transferidos, às vezes.
+
+O médico disse isso com um sorriso que não convenceu nem a si mesmo. Kaneki olhou para a própria barriga, coberta pelo lençol, e imaginou o que havia por baixo. Pedaços de Rize. Dentro dele.
+
+O aparelho apitou mais rápido. A enfermeira olhou da porta. Kaneki respirou fundo, devagar, até o apito acalmar.
+
+### Comida de hospital
+
+No sexto dia, deram a ele a primeira refeição sólida.
+
+Era uma tigela de arroz, um caldo de missô, um pedaço de peixe cozido e uma gelatina de laranja. Comida de hospital, sem sal, que nenhum paciente elogiava. Kaneki pegou o arroz com os palitinhos e levou à boca.
+
+Tinha gosto de borracha.
+
+Não gosto ruim. Não gosto sem sal. Gosto de borracha velha, de pneu, de uma coisa que não era comida. Ele mastigou duas vezes e engoliu com esforço. O estômago se contraiu como se tivesse recebido uma pedra.
+
+**Hide:**
+
+— Tá ruim, né? Comida de hospital é crime. Eu trouxe pão da padaria do lado, se você quiser.
+
+**Kaneki:**
+
+— Daqui a pouco.
+
+Ele tentou o caldo. Tinha cheiro de água de lavar louça. Tentou o peixe. Tinha gosto de alguma coisa morta havia muito tempo. Tentou a gelatina. Era como mastigar sabão.
+
+Kaneki largou os palitinhos.
+
+**Hide:**
+
+— Sem fome?
+
+**Kaneki:**
+
+— Acho que são os remédios. O médico disse que os remédios mexem com o paladar.
+
+**Hide:**
+
+— Faz sentido. Meu tio tomou um remédio uma vez e passou um mês achando que tudo tinha gosto de moeda.
+
+**Kaneki:**
+
+— Deve ser isso.
+
+Deve ser isso, ele repetiu na cabeça. Os remédios. A cirurgia. O corpo se recuperando. Estava tudo bem. Era normal.
+
+### Os sons
+
+Na sétima noite, ele não conseguiu dormir.
+
+O quarto era silencioso, mas Kaneki ouvia tudo. O aparelho do paciente da cama ao lado. Os passos da enfermeira no corredor, três quartos depois. Uma torneira pingando no banheiro do fim do andar. O coração do paciente da cama ao lado, batendo devagar, lento, compassado.
+
+Kaneki nunca tinha ouvido o coração de outra pessoa sem encostar o ouvido no peito dela.
+
+Ficou deitado, de olhos abertos, ouvindo. Disse a si mesmo que era a anestesia. Que era o silêncio. Que era o hospital, que deixava todo mundo estranho.
+
+Às três da manhã, a enfermeira do turno da noite entrou para conferir o soro dele. Era uma mulher de uns trinta anos, cabelo preso, cheiro de sabonete e café. Inclinou-se sobre a cama para ajustar o tubo.
+
+E Kaneki sentiu o cheiro dela.
+
+Não o sabonete. Não o café. Uma coisa por baixo, quente, doce, viva. Um cheiro que entrou pelo nariz dele e foi direto para o estômago, e o estômago, que não aceitava arroz, nem peixe, nem gelatina, se abriu como uma boca.
+
+A boca dele se encheu de saliva.
+
+**Enfermeira:**
+
+— Tudo bem? Você está suando.
+
+Kaneki virou o rosto para a parede.
+
+**Kaneki:**
+
+— Tudo bem. Foi um pesadelo.
+
+**Enfermeira:**
+
+— Quer que eu chame o médico?
+
+**Kaneki:**
+
+— Não. Obrigado. Já passou.
+
+Ela saiu. Kaneki ficou olhando a parede, as mãos fechadas no lençol, o coração batendo no pescoço. A saliva continuava na boca. Ele engoliu. Ela voltou.
+
+Não era o remédio. Não era a cirurgia. Ele não sabia o que era, mas sabia, com uma certeza que vinha do fundo do corpo, que alguma coisa nele tinha mudado de um jeito que não tinha volta.
+
+<!-- fim do capítulo 13 -->
+
+## Capítulo 14 — A fome
+
+### O apartamento
+
+Recebeu alta no décimo segundo dia, numa manhã de chuva fina.
+
+Hide o levou para casa de táxi, carregou a mochila, abriu a porta do apartamento e entrou primeiro para abrir a janela, porque o lugar cheirava a fechado. Estava tudo como Kaneki tinha deixado. O livro de Takatsuki sobre a mesa. A caneca na pia. A cama desarrumada. A camisa nova, que Hide tinha escolhido, não estava lá. Tinha ficado no hospital, rasgada e manchada, e Kaneki não tinha pedido para trazer.
+
+**Hide:**
+
+— Eu comprei umas coisas.
+
+Ele abriu a geladeira. Havia leite, ovos, pão de forma, presunto, uma caixa de suco e três potes de comida pronta de uma loja de conveniência.
+
+**Hide:**
+
+— Para você não ter que sair nos primeiros dias. E tem curry instantâneo no armário. Do bom.
+
+**Kaneki:**
+
+— Obrigado, Hide.
+
+**Hide:**
+
+— Quer que eu fique?
+
+**Kaneki:**
+
+— Não precisa. Eu vou dormir.
+
+**Hide:**
+
+— Tá. Mas me manda mensagem. Toda noite. Se não mandar, eu venho aqui e arrombo a porta.
+
+**Kaneki:**
+
+— Você não sabe arrombar porta.
+
+**Hide:**
+
+— Eu aprendo. Tem vídeo para tudo.
+
+Hide foi embora. Kaneki trancou a porta, encostou as costas nela e ficou um tempo parado no apartamento vazio, ouvindo. O vizinho de cima andando de chinelo. A televisão do vizinho de baixo. Uma criança chorando dois prédios adiante. O coração de alguém, fraco, no corredor.
+
+Ele foi até a geladeira.
+
+### Tudo
+
+Começou pelo pão.
+
+Uma fatia de pão de forma, sem nada. Pão era a coisa mais simples do mundo. Kaneki mordeu, mastigou, e o pão virou na boca dele uma massa de argila molhada, com gosto de terra e mofo. Ele cuspiu na pia.
+
+Tentou o presunto. Cheirava a carne podre. Tentou o ovo, cozido. Tinha gosto de borracha queimada. Tentou o suco. Era ácido como vinagre misturado com sabão. Tentou o leite. O leite desceu, e voltou, e ele passou dez minutos ajoelhado no chão do banheiro, segurando o vaso, até não ter mais nada para pôr para fora.
+
+Levantou-se. Lavou o rosto. Foi até o armário. Esquentou o curry instantâneo, o do bom, que tinha comido mil vezes com Hide depois da aula, sentados no chão daquele mesmo apartamento, vendo filme ruim na televisão. Colocou no prato. Sentou à mesa.
+
+O cheiro do curry encheu a cozinha. Antes, aquele cheiro dava fome. Agora dava náusea.
+
+Ele comeu mesmo assim. Uma colher. Duas. Três. Cada uma descia como vidro moído. Na quarta, vomitou de novo, ali mesmo, no prato.
+
+Kaneki ficou sentado diante do prato sujo, tremendo.
+
+### Três dias
+
+Não comeu nada por três dias.
+
+Bebia água, que descia sem gosto. Mandava mensagem para Hide toda noite: *tudo bem, cansado, dormindo muito.* Hide respondia com piadas, fotos da cantina, reclamações sobre a prova de inglês. Kaneki respondia com uma palavra só.
+
+No segundo dia, a fome começou de verdade.
+
+Não era a fome que ele conhecia. A fome que ele conhecia era um incômodo, um vazio, um barulho na barriga. Esta era uma coisa viva. Começava no estômago e subia pelo peito, pela garganta, pela cabeça, até ocupar tudo. Ele não conseguia ler. Não conseguia dormir. Andava pelo apartamento de um lado para o outro, com as mãos tremendo.
+
+No terceiro dia, ele abriu a janela para respirar, e o cheiro da rua entrou.
+
+Gente. Centenas de pessoas. Andando, suando, vivendo, passando debaixo da janela dele. Cada uma com aquele cheiro que a enfermeira tinha, quente, doce, vivo. A boca dele encheu de saliva tão depressa que ele engasgou.
+
+Fechou a janela com força. O vidro rachou num canto.
+
+Kaneki olhou para a rachadura. Ele não tinha batido forte. Tinha certeza de que não tinha batido forte.
+
+### O computador
+
+Na quarta noite, ele abriu o computador e digitou uma palavra que tinha evitado por quatro dias.
+
+*Ghoul.*
+
+Os resultados vieram aos milhares. Notícias de ataques. Páginas da CCG. Fóruns de gente com medo, gente com raiva, gente que dizia ter visto um. Uma página de perguntas frequentes, publicada pela própria CCG, com um desenho do olho vermelho e preto no topo.
+
+Kaneki leu.
+
+*Ghouls não conseguem digerir alimentos humanos comuns. Para eles, a comida humana tem sabor repugnante e provoca vômitos.*
+
+*Ghouls se alimentam exclusivamente de carne humana.*
+
+*Ghouls têm sentidos mais aguçados que os humanos, em especial o olfato e a audição.*
+
+*Ghouls são muito mais fortes que humanos.*
+
+*Ghouls conseguem beber água e café.*
+
+Ele leu tudo duas vezes. Depois fechou o computador. Depois abriu de novo e leu de novo, procurando alguma frase que dissesse que nada daquilo podia acontecer com alguém que tinha nascido humano. Não achou. Não achou nenhuma frase sobre alguém como ele, porque, até onde a internet sabia, não existia alguém como ele.
+
+**Kaneki:**
+
+— Não.
+
+Disse em voz alta, para o apartamento vazio.
+
+**Kaneki:**
+
+— Não. Não pode ser. Eu sou humano. Eu nasci humano. Eu tenho certidão. Eu tenho mãe. Eu tinha mãe.
+
+A voz falhou. Ele se levantou, foi ao banheiro, abriu a torneira e enfiou a cabeça debaixo da água fria.
+
+### O espelho
+
+Quando levantou a cabeça, olhou no espelho.
+
+Viu o próprio rosto. Pálido, magro, com olheiras fundas e o cabelo pingando. O rosto de sempre, de um estudante tímido de dezoito anos que gostava de livros.
+
+O olho direito era o dele. Castanho, normal.
+
+O olho esquerdo era preto.
+
+A parte branca tinha escurecido até virar tinta. No meio, a íris brilhava vermelha, como brasa. Como os olhos de Rize no beco. Como o desenho dos cartazes da CCG que ele tinha visto mil vezes em toda loja de conveniência da cidade.
+
+Kaneki cobriu o olho com a mão. Tirou a mão. O olho continuava lá.
+
+Ele cobriu de novo. Ficou parado, com a mão sobre o rosto, respirando depressa, até as pernas cederem e ele sentar no chão do banheiro, encostado na banheira, com a água da torneira ainda correndo.
+
+Não chorou. Achou que ia chorar e não chorou. Ficou só sentado, segurando o próprio olho, ouvindo o vizinho de cima andar de chinelo, a televisão do vizinho de baixo, a criança que chorava dois prédios adiante. Ouvindo o coração de todos eles.
+
+Ele tinha os órgãos de Rize dentro dele. Rize tinha os olhos dos cartazes. Rize comia gente. Rize tinha tentado comê-lo.
+
+Agora ele tinha fome.
+
+Kaneki entendeu, sentado no chão do banheiro, às duas da manhã, que tinha deixado de ser apenas humano, e que não sabia o que tinha virado no lugar.
+
+<!-- fim do capítulo 14 -->
+
+## Capítulo 15 — O retorno à universidade
+
+### Quinze dias
+
+Kaneki voltou à universidade depois de quinze dias. Não porque estivesse melhor. Porque não aguentava mais o apartamento.
+
+Tinha descoberto algumas coisas sozinho, do jeito difícil. Que conseguia beber café, e que o café era a única coisa que tinha o gosto certo. Que conseguia fingir que comia, se mastigasse devagar e cuspisse depois, escondido. Que a fome ia e voltava em ondas, e que nas piores ondas o olho esquerdo escurecia sozinho, e ele precisava cobri-lo com a mão até passar. Que tinha comprado um tapa-olho de farmácia, de gaze branca, e que ninguém achava estranho um estudante que tinha sofrido um acidente usar tapa-olho.
+
+Tinha descoberto também que estava ficando mais fraco. Que a fome não era uma coisa que ia passar.
+
+**Hide:**
+
+— Kaneki!
+
+Hide atravessou o pátio correndo e quase o derrubou com um abraço. Kaneki sentiu o cheiro dele. Cheiro de Hide: desodorante barato, sol, o curry da cantina. E, por baixo, aquele outro cheiro.
+
+Kaneki prendeu a respiração e devolveu o abraço.
+
+**Hide:**
+
+— Você voltou! E está de pirata! Que estilo.
+
+**Kaneki:**
+
+— É só um tapa-olho. O médico mandou.
+
+**Hide:**
+
+— O olho foi afetado?
+
+**Kaneki:**
+
+— Um pouco. Vai melhorar.
+
+Hide se afastou e olhou para ele com mais atenção. O sorriso diminuiu um pouco.
+
+**Hide:**
+
+— Você emagreceu. Muito.
+
+**Kaneki:**
+
+— Hospital.
+
+**Hide:**
+
+— Faz duas semanas que você saiu do hospital.
+
+**Kaneki:**
+
+— Recuperação. O médico disse que demora.
+
+**Hide:**
+
+— Você está comendo?
+
+**Kaneki:**
+
+— Estou.
+
+Hide ficou olhando para ele um segundo a mais do que o normal. Depois sorriu de novo, passou o braço pelo ombro do amigo e o arrastou para a aula.
+
+**Hide:**
+
+— Bom. Porque hoje é dia de hambúrguer na cantina e eu vou ficar muito ofendido se você não comer.
+
+### A cantina
+
+Kaneki comeu o hambúrguer.
+
+Comeu inteiro, mordida por mordida, sentado diante de Hide, enquanto Hide contava sobre a prova de inglês, sobre a menina do curso de letras que tinha voltado com o namorado, sobre o professor de sociologia que tinha caído da cadeira. Cada mordida tinha gosto de carne podre e papelão. Kaneki mastigava, sorria, fazia que sim com a cabeça e engolia.
+
+Quando acabou, pediu licença para ir ao banheiro. Vomitou tudo, trancado num reservado, com a mão na boca para não fazer barulho. Lavou a boca na pia. Olhou no espelho. O olho esquerdo, por baixo do tapa-olho, latejava.
+
+Quando voltou à mesa, Hide estava olhando para o celular.
+
+**Hide:**
+
+— Demorou.
+
+**Kaneki:**
+
+— Fila.
+
+**Hide:**
+
+— No banheiro masculino da cantina, às duas da tarde, numa quarta-feira.
+
+**Kaneki:**
+
+— Era um dia estranho.
+
+Hide guardou o celular e não disse mais nada. Mas Kaneki o pegou olhando, mais de uma vez, durante a aula da tarde. Um olhar que não era de piada.
+
+### O veterano
+
+Foi no dia seguinte que Hide falou do veterano.
+
+**Hide:**
+
+— Tem um cara do segundo ano de farmácia. Nishio. Nishio Nishiki. Ele tem as anotações de química orgânica de quando ele fez a matéria, e dizem que são as melhores da universidade. Eu vou pedir emprestado. Você vem?
+
+**Kaneki:**
+
+— Eu não faço química orgânica.
+
+**Hide:**
+
+— Eu também não. Mas eu vou fazer semestre que vem e quero me preparar. Isso se chama visão de futuro.
+
+**Kaneki:**
+
+— Isso se chama não querer estudar.
+
+**Hide:**
+
+— As duas coisas podem ser verdade.
+
+Encontraram Nishiki no pátio do prédio de farmácia, sentado num banco com uma moça de cabelo curto. Era um rapaz de óculos, cabelo castanho bagunçado, que olhou para eles com a expressão de quem já estava entediado antes da conversa começar.
+
+Kaneki o reconheceu. Era o mesmo rapaz que tinha olhado para eles no pátio, no dia em que ele e Hide tinham saído da biblioteca, semanas antes. Antes de tudo.
+
+**Hide:**
+
+— Nishio-senpai! Desculpa incomodar. Eu sou Nagachika, do primeiro ano. Disseram que o senhor tem as melhores anotações de química orgânica.
+
+**Nishiki:**
+
+— Disseram, é?
+
+**Hide:**
+
+— Disseram. E eu acredito em tudo que me dizem.
+
+A moça de cabelo curto riu. Nishiki não. Ele ia responder, mas parou. Virou a cabeça devagar, na direção de Kaneki. Ficou olhando para ele.
+
+Depois aspirou o ar. Uma vez. Discretamente. Como quem sente um cheiro conhecido num lugar onde não esperava.
+
+Os olhos dele se estreitaram atrás dos óculos.
+
+**Nishiki:**
+
+— E você?
+
+**Kaneki:**
+
+— Kaneki. Do primeiro ano também.
+
+**Nishiki:**
+
+— Kaneki.
+
+Ele repetiu o nome como quem o guarda num bolso. Depois voltou-se para Hide com um sorriso que não existia antes.
+
+**Nishiki:**
+
+— Claro que eu empresto. Passa no laboratório amanhã, no fim da tarde. Traz seu amigo.
+
+### A escada
+
+Kaneki o encontrou sozinho uma hora depois.
+
+Tinha ido ao prédio de letras devolver um livro na biblioteca setorial e estava descendo a escada de emergência, que ninguém usava, porque era o caminho mais curto. No patamar do segundo andar, Nishiki estava encostado na parede. Esperando.
+
+**Nishiki:**
+
+— Kaneki-kun.
+
+Kaneki parou dois degraus acima.
+
+**Kaneki:**
+
+— Nishio-senpai.
+
+**Nishiki:**
+
+— Você tem um cheiro interessante. Sabia?
+
+Kaneki não respondeu. O coração acelerou. Ele sabia que Nishiki estava ouvindo o coração dele acelerar, do mesmo jeito que ele ouvia o de Nishiki, calmo, lento, de alguém que não tinha medo de nada naquela escada.
+
+**Nishiki:**
+
+— Cheiro de gente. E por baixo, cheiro de outra coisa. Um cheiro que eu conheço. Que eu conhecia, até umas semanas atrás.
+
+Ele subiu um degrau.
+
+**Nishiki:**
+
+— A Rize sumiu. Uma das pessoas mais irritantes deste distrito, a mais gananciosa, a mais descuidada, simplesmente sumiu. E agora aparece um calouro com tapa-olho, magro como um cabo de vassoura, com o cheiro dela.
+
+Mais um degrau. Kaneki recuou e bateu as costas no corrimão.
+
+**Kaneki:**
+
+— Eu não sei do que você está falando.
+
+**Nishiki:**
+
+— Sabe sim.
+
+Nishiki estendeu a mão e puxou o tapa-olho de Kaneki com dois dedos, devagar. Kaneki tentou segurar e não conseguiu. O olho esquerdo, exposto, estava escuro. Vermelho e preto.
+
+Nishiki olhou. Riu baixo, sem humor.
+
+**Nishiki:**
+
+— Só um. Que coisa esquisita você é.
+
+Os olhos dele, atrás dos óculos, também tinham mudado. Os dois. Preto e vermelho.
+
+**Nishiki:**
+
+— Escuta, Kaneki-kun. Eu não sei o que você é, nem como ficou assim, nem me interessa. Mas este distrito tem regras. A Rize nunca respeitou nenhuma, e olha onde ela foi parar. Esta universidade é minha. Este bairro é meu. Quem come aqui sou eu.
+
+Ele soltou o tapa-olho, que caiu nos degraus.
+
+**Nishiki:**
+
+— E aquele seu amigo loiro, barulhento, que acredita em tudo que dizem? Ele cheira muito bem.
+
+Nishiki desceu a escada assobiando. Kaneki ficou no patamar, sozinho, com o tapa-olho no chão e o olho preto e vermelho pulsando no rosto.
+
+*Passa no laboratório amanhã, no fim da tarde. Traz seu amigo.*
+
+Kaneki pegou o tapa-olho com as mãos tremendo. Tinha uma coisa no mundo que ele não suportaria perder. E acabavam de ameaçá-la na frente dele.
+
+<!-- fim do capítulo 15 -->
+
+## Capítulo 16 — Uma amizade ameaçada
+
+### Não vai
+
+**Kaneki:**
+
+— Não vai.
+
+**Hide:**
+
+— Como assim, não vai?
+
+Era o fim da tarde do dia seguinte. Estavam no portão da universidade. Hide tinha a mochila no ombro e um caderno vazio na mão, pronto para copiar as anotações mais famosas da química orgânica.
+
+**Kaneki:**
+
+— Não vai ao laboratório. Não vai encontrar o Nishio.
+
+**Hide:**
+
+— Por quê?
+
+Kaneki abriu a boca. Fechou. O que ele podia dizer? *Porque ele é um ghoul e disse que você cheira bem. Porque eu também sou alguma coisa parecida e sei que ele está falando sério. Porque eu também sinto o seu cheiro, Hide, e eu tenho tanto medo disso que não consigo dormir.*
+
+**Kaneki:**
+
+— Ele não é boa pessoa.
+
+**Hide:**
+
+— Ele é um veterano mal-humorado que vai me emprestar um caderno. Eu não vou casar com ele.
+
+**Kaneki:**
+
+— Hide, por favor.
+
+Hide ficou olhando para ele. O olhar sério de novo, o mesmo da cantina.
+
+**Hide:**
+
+— Kaneki. Aconteceu alguma coisa com você que você não está me contando.
+
+Não era uma pergunta. Kaneki não respondeu.
+
+**Hide:**
+
+— Tudo bem. Eu não vou perguntar. Você me conta quando quiser. Mas eu prometi que pegava esse caderno, e eu não sou de desmarcar. Vou lá, pego e volto. Dez minutos. Se você quiser, me espera aqui.
+
+**Kaneki:**
+
+— Eu vou com você.
+
+**Hide:**
+
+— Achei que você não queria que eu fosse.
+
+**Kaneki:**
+
+— Não quero. Por isso eu vou junto.
+
+Hide sorriu, e não era o sorriso de piada.
+
+**Hide:**
+
+— Você é muito estranho, Kaneki. Mas é o meu estranho.
+
+### O laboratório
+
+Nishiki não estava no laboratório. Tinha deixado um bilhete preso na porta com fita: *Saí antes. Estou no caminho do rio, debaixo da ponte da avenida. Passa lá que eu te dou.*
+
+**Hide:**
+
+— Que cara mais esquisito.
+
+**Kaneki:**
+
+— Vamos embora, Hide.
+
+**Hide:**
+
+— É pertinho. Cinco minutos.
+
+O caminho do rio era uma trilha de concreto que corria ao longo de um canal, entre o campus e a avenida. De dia, tinha gente correndo e passeando com cachorro. No fim da tarde, quando o sol caía atrás dos prédios, ficava vazio. Debaixo da ponte da avenida, a trilha passava por um túnel curto de concreto, pichado, iluminado por uma lâmpada amarela que piscava.
+
+Nishiki estava no meio do túnel, encostado na parede, com as mãos nos bolsos.
+
+**Hide:**
+
+— Nishio-senpai! Desculpa a demora. O senhor deixou o bilhete e…
+
+Nishiki se moveu.
+
+Foi tão depressa que Kaneki não viu. Num segundo, Nishiki estava encostado na parede. No outro, estava diante de Hide, e o joelho dele afundava no estômago de Hide com um barulho de saco de areia. Hide dobrou, sem ar. Nishiki o pegou pela gola e o atirou contra a parede do túnel. A cabeça de Hide bateu no concreto. Ele escorregou até o chão e não se levantou.
+
+**Kaneki:**
+
+— Hide!
+
+**Nishiki:**
+
+— Relaxa. Ainda está vivo. Eu gosto de comer fresco.
+
+### O túnel
+
+Kaneki correu para Hide. Não chegou. Nishiki o acertou no meio do caminho, um chute nas costelas que o jogou do outro lado do túnel. Kaneki sentiu as costelas cederem, sentiu o ar sumir, sentiu o gosto de sangue.
+
+E sentiu, um segundo depois, as costelas voltando para o lugar.
+
+**Nishiki:**
+
+— Ah, você regenera. Pelo menos isso a Rize te deixou.
+
+Ele andou até Kaneki devagar, sem pressa nenhuma.
+
+**Nishiki:**
+
+— Eu podia ter pegado o loiro sozinho, sabe. A qualquer hora. Mas eu queria que você visse. Queria que você entendesse o que acontece com quem entra no território dos outros. A Rize entrava no meu o tempo todo. Comia aqui, comia ali, deixava sujeira. Eu odiava ela. E agora ela morreu e me deixou você de lembrança.
+
+Nishiki chutou de novo. E de novo. Kaneki tentou se levantar e não conseguiu. Cada chute quebrava alguma coisa, e cada coisa quebrada voltava ao lugar, devagar, dolorosamente, só para quebrar de novo.
+
+**Nishiki:**
+
+— Você não sabe lutar. Não sabe comer. Não sabe nada. Você é um humano com dentes de ghoul. É a coisa mais patética que eu já vi.
+
+Das costas de Nishiki, logo acima da cintura, alguma coisa saiu. Uma cauda longa, segmentada, vermelha e brilhante, que se ergueu no ar como um escorpião.
+
+**Nishiki:**
+
+— Agora assiste. Eu vou começar pelo seu amigo.
+
+Ele virou as costas para Kaneki e caminhou até Hide.
+
+### Uma coisa vermelha
+
+Kaneki não decidiu nada.
+
+Viu Nishiki se inclinar sobre Hide. Viu a cauda vermelha se erguer. Viu o rosto de Hide, desacordado, com um fio de sangue escorrendo da testa até o queixo. Lembrou-se de Hide sentado no degrau da casa da tia, depois do enterro da mãe, oferecendo metade do sorvete.
+
+E alguma coisa nas costas de Kaneki se rasgou.
+
+Doeu mais que tudo, mais que o beco, mais que as vigas. Uma dor que começava na base da coluna e explodia para fora. Ele sentiu o próprio corpo se abrir e alguma coisa sair dele. Duas coisas. Três. Longas, vermelhas, vivas. Se moveram sozinhas, antes que ele mandasse.
+
+Atravessaram o túnel.
+
+Acertaram Nishiki nas costas e o jogaram contra o teto de concreto. O concreto rachou. Nishiki caiu de quatro, tossindo sangue, e virou o rosto para Kaneki com uma expressão que não era mais de tédio.
+
+Kaneki estava de pé. Não sabia como. Atrás dele, três tentáculos vermelhos, iguais aos de Rize, se agitavam como coisas famintas. O olho esquerdo ardia. A boca estava cheia de saliva.
+
+E ele sentiu o cheiro de sangue.
+
+O sangue de Nishiki, no chão do túnel. O sangue de Hide, escorrendo da testa. Os dois cheiros entraram nele ao mesmo tempo e a fome, a fome de duas semanas, a fome que ele tinha segurado com café e água e vômito, subiu de uma vez e tomou conta de tudo.
+
+Kaneki deu um passo na direção do sangue. Não sabia de qual.
+
+**Kaneki:**
+
+— Não.
+
+Deu outro passo.
+
+**Kaneki:**
+
+— Não, não, não, não.
+
+### Touka
+
+Ela caiu do teto do túnel. Ou da ponte acima. Kaneki nunca soube.
+
+Num segundo, não havia ninguém. No outro, havia uma garota de capuz e máscara de coelho entre ele e Nishiki, e das costas dela saíam duas asas que não eram asas, feitas de luz vermelha, cristalina, que estalavam no ar como faíscas.
+
+**Touka:**
+
+— Nishiki.
+
+Nishiki se levantou, cambaleando.
+
+**Nishiki:**
+
+— Kirishima. O que você faz aqui?
+
+**Touka:**
+
+— Você matou gente no território do Anteiku duas vezes este mês. O velho mandou avisar. Eu vim avisar.
+
+**Nishiki:**
+
+— Este território é meu.
+
+**Touka:**
+
+— Não é. Nunca foi.
+
+Ela se moveu. Kaneki não viu o movimento. Ouviu o barulho, uma série de estalos e pancadas, e quando conseguiu olhar de novo, Nishiki estava no chão, encostado na parede, com a cauda vermelha estraçalhada e um braço dobrado num ângulo errado. Touka estava de pé diante dele, com uma das asas erguida, as pontas brilhando.
+
+**Touka:**
+
+— Eu te avisei. Mais de uma vez.
+
+Ela ergueu a asa.
+
+**Kaneki:**
+
+— Espera!
+
+Touka parou. Virou a cabeça. A máscara de coelho olhou para ele.
+
+**Kaneki:**
+
+— Não mata ele. Por favor.
+
+**Touka:**
+
+— Ele ia comer seu amigo. Ia comer você.
+
+**Kaneki:**
+
+— Eu sei. Mas não mata.
+
+**Touka:**
+
+— Por quê?
+
+Kaneki não tinha resposta. Só tinha a imagem da moça de cabelo curto rindo no banco do pátio, ao lado de Nishiki. Só tinha a certeza de que, se visse alguém morrer naquele túnel, não ia conseguir parar de ver.
+
+**Kaneki:**
+
+— Porque eu não quero.
+
+Touka ficou olhando para ele. Um longo momento. Depois baixou a asa, e as asas sumiram nas costas dela.
+
+**Touka:**
+
+— Idiota.
+
+Ela chutou Nishiki uma última vez, no estômago, com força suficiente para ele apagar.
+
+**Touka:**
+
+— Se ele voltar a dar trabalho, eu não vou perguntar para você.
+
+### A fome
+
+Kaneki deu outro passo. Não para Touka. Para Hide.
+
+Os tentáculos ainda estavam nas costas dele. O olho ainda ardia. O cheiro do sangue de Hide enchia o túnel inteiro. Ele estava a dois metros do amigo, de joelhos, e a boca dele estava aberta, e ele não sabia quando tinha aberto a boca.
+
+Touka o agarrou pela gola e o puxou para trás com uma força que o tirou do chão.
+
+**Touka:**
+
+— Se você encostar nele agora, vai comer ele.
+
+**Kaneki:**
+
+— Eu não…
+
+**Touka:**
+
+— Vai. Você está faminto. Eu sinto daqui. Faz quanto tempo que você não come?
+
+**Kaneki:**
+
+— Duas semanas.
+
+Touka praguejou baixo.
+
+**Touka:**
+
+— Duas semanas e você ainda não comeu ninguém. Você é mais teimoso do que parece.
+
+Ela o arrastou para fora do túnel, para a margem escura do canal, longe do cheiro.
+
+**Kaneki:**
+
+— O Hide. A gente não pode deixar ele lá.
+
+**Touka:**
+
+— Alguém vai achar ele.
+
+**Kaneki:**
+
+— E se não acharem?
+
+Touka olhou para o túnel. Do outro lado, na trilha, à distância, dava para ouvir passos. Alguém correndo. Passos pesados, regulares, rápidos demais.
+
+**Touka:**
+
+— Estão achando. Anda.
+
+Ela o puxou para cima do muro do canal, e os dois sumiram nas sombras do outro lado.
+
+### O corredor da noite
+
+Ghost corria no caminho do rio todas as noites, às sete.
+
+Corria de luva de camuflagem ligada, como um homem alto de agasalho escuro e máscara de pano. Debaixo da projeção, corria de colete, porque não tirava o colete. Corria seis quilômetros, ida e volta, sem ouvir música, porque gostava de ouvir a cidade.
+
+Naquela noite, a seiscentos metros da ponte, ouviu um estrondo. Concreto quebrando. Depois outro. Depois uma série de pancadas secas, rápidas demais para serem uma briga de bar.
+
+Ele acelerou.
+
+Quando chegou ao túnel, não havia ninguém de pé.
+
+Havia um rapaz loiro desacordado, encostado na parede, com sangue na testa. Havia outro rapaz, de óculos, caído do outro lado, com o braço quebrado e a roupa rasgada nas costas, respirando mal. Havia rachaduras no teto de concreto, fundas, que nenhum soco humano teria feito. Havia sangue no chão em quantidade demais para dois feridos. E havia, no muro do canal, duas marcas de sapato no alto, a mais de dois metros e meio do chão, onde alguém tinha subido sem escada.
+
+Ghost olhou para tudo isso em três segundos. Depois se ajoelhou ao lado do rapaz loiro.
+
+Conhecia o rosto. Era o rapaz barulhento do Anteiku, o que vivia ao lado do rapaz quieto de cabelo escuro. O que tinha aparecido na porta do sebo na manhã do acidente, perguntando se o amigo estava feliz.
+
+**Ghost:**
+
+— Ei. Garoto. Consegue me ouvir?
+
+Hide gemeu. Não abriu os olhos. Ghost verificou o pulso, a respiração, as pupilas com a lanterna do relógio. Concussão. Talvez costela quebrada. Vivo.
+
+Ele tirou o telefone e ligou para o número de emergência da cidade. Disse, num japonês sem sotaque graças à luva, que tinha encontrado dois feridos debaixo da ponte da avenida, no caminho do rio. Disse onde. Disse que estava ficando com eles.
+
+Depois ligou para Price, no rádio.
+
+**Ghost:**
+
+— Price. Encontrei dois feridos no caminho do rio. Civis, ou parecem. Já chamei a ambulância da cidade. Fico até chegar.
+
+**Price:**
+
+— O que aconteceu?
+
+Ghost olhou para as rachaduras no teto.
+
+**Ghost:**
+
+— Não sei. Mas não foi um soco.
+
+O rapaz de óculos, do outro lado do túnel, abriu os olhos. Olhou para Ghost. Por um segundo, só um, os olhos dele mudaram de cor. Depois ele fechou os olhos de novo e não se mexeu mais.
+
+Ghost não viu. Estava de costas, segurando a mão de Hide.
+
+### A margem
+
+A ambulância chegou em onze minutos. Levaram Hide primeiro. Quando os paramédicos foram buscar o rapaz de óculos, ele não estava mais lá. Tinha sumido enquanto todos olhavam para a maca, deixando para trás só uma mancha de sangue e a manga rasgada de uma camisa.
+
+Ghost entrou na ambulância com Hide. O paramédico perguntou se era parente. Ghost disse que não. Disse que era um vizinho. Ninguém perguntou de onde.
+
+Do outro lado do canal, escondido no escuro de um terreno baldio, Kaneki viu a ambulância passar na avenida com a sirene ligada. Viu, pela janela de trás, o vulto alto do homem de máscara sentado ao lado da maca.
+
+Os tentáculos tinham sumido. O olho tinha voltado a ser só um olho, por enquanto. Mas a fome continuava ali, enorme, e Kaneki sabia que, sozinho, ela ia vencer. Talvez não naquela noite. Talvez não na seguinte. Mas ia.
+
+Touka estava ao lado dele, de máscara tirada, capuz abaixado. Kaneki a reconheceu e não se surpreendeu. Já não havia nada no mundo que o surpreendesse.
+
+**Kaneki:**
+
+— Você é a garçonete do Anteiku.
+
+**Touka:**
+
+— E você é o cliente que sempre esquece o troco.
+
+**Kaneki:**
+
+— Eu não sei o que fazer.
+
+Disse isso olhando para a avenida, onde a ambulância já tinha sumido. Disse em voz baixa, para ninguém, e para ela.
+
+**Kaneki:**
+
+— Eu não sei o que eu sou. Não sei o que comer. Não sei como parar. Quase comi o meu melhor amigo. Eu… eu preciso de ajuda.
+
+Touka puxou o capuz para cima de novo.
+
+**Touka:**
+
+— Eu sei.
+
+Ela começou a andar. Depois de três passos, parou e olhou para trás.
+
+**Touka:**
+
+— Vem logo. Antes que eu me arrependa.
+
+<!-- fim do capítulo 16 -->
+
+## Capítulo 17 — O refúgio
+
+### A porta dos fundos
+
+O Anteiku tinha uma porta nos fundos que dava para um beco estreito, onde ficavam as latas de lixo e uma bicicleta velha que ninguém usava. Touka bateu duas vezes, esperou, bateu mais uma. A porta abriu.
+
+Yoshimura estava do outro lado, de avental ainda, com a luz da cozinha acesa às costas. Olhou para Touka. Olhou para Kaneki, de roupa rasgada nas costas, sujo de sangue que não era só dele, tremendo.
+
+Não pareceu surpreso. Pareceu triste.
+
+**Yoshimura:**
+
+— Entrem.
+
+A cozinha do Anteiku era pequena, limpa, com uma mesa de madeira no meio e uma janela alta que dava para o beco. Yoshimura puxou uma cadeira. Kaneki sentou sem saber que estava sentando.
+
+**Touka:**
+
+— O Nishiki atacou ele e o amigo debaixo da ponte do rio. O amigo é humano. O loiro, aquele que vem aqui. Está vivo. Alguém chamou ambulância. Esse aqui…
+
+Ela apontou Kaneki com o queixo.
+
+**Touka:**
+
+— Esse aqui soltou um kagune do nada, quase rachou o Nishiki ao meio, depois quase comeu o próprio amigo. E depois me pediu para não matar o Nishiki.
+
+**Yoshimura:**
+
+— E você não matou.
+
+**Touka:**
+
+— Não. Porque ele pediu.
+
+Ela disse isso com tanta raiva que parecia confissão. Yoshimura fez que sim com a cabeça, devagar, e foi até o fogão. Colocou água para ferver.
+
+**Yoshimura:**
+
+— Obrigado, Touka.
+
+**Touka:**
+
+— Não me agradece. Eu devia ter acabado com ele.
+
+**Yoshimura:**
+
+— Talvez. Mas não acabou. E agora o Nishiki vai acordar sabendo que alguém que ele ia matar pediu pela vida dele. Isso também faz alguma coisa com uma pessoa.
+
+Touka não respondeu. Encostou na parede, de braços cruzados, e ficou olhando Kaneki como quem olha um problema.
+
+### Kaneki Ken
+
+**Yoshimura:**
+
+— Você é o rapaz que vinha aqui com a moça de cabelo roxo.
+
+**Kaneki:**
+
+— O senhor… o senhor sabia o que ela era?
+
+**Yoshimura:**
+
+— Sabia.
+
+**Kaneki:**
+
+— E deixava ela vir aqui?
+
+**Yoshimura:**
+
+— Deixava. Aqui é um lugar onde todos podem tomar café. Ela tomava café. Não comia ninguém dentro desta sala.
+
+Kaneki olhou para as próprias mãos. Ainda tinham sangue seco entre os dedos.
+
+**Kaneki:**
+
+— Ela tentou me comer. Numa rua. Depois do sebo. E aí caíram as vigas. E agora eu tenho… eu tenho os órgãos dela. O médico colocou os órgãos dela em mim. E agora eu sou…
+
+Ele não terminou. Não conseguia dizer a palavra.
+
+Touka, da parede, olhou para ele de outro jeito. Não com menos raiva. Com espanto.
+
+**Touka:**
+
+— Os órgãos dela? Um médico pôs os órgãos de um ghoul num humano?
+
+**Kaneki:**
+
+— Foi o que disseram. Um transplante.
+
+**Touka:**
+
+— Isso não existe.
+
+**Yoshimura:**
+
+— Até hoje, eu também achava que não existia.
+
+A água ferveu. Yoshimura moeu o café à mão, como fazia no salão, com o mesmo cuidado, como se fosse uma tarde qualquer. Passou o café. Serviu numa xícara branca e colocou diante de Kaneki.
+
+**Yoshimura:**
+
+— Bebe.
+
+Kaneki bebeu. Tinha o gosto certo. Era a única coisa no mundo que ainda tinha o gosto certo. Ele segurou a xícara com as duas mãos e, sem aviso, começou a chorar.
+
+Não chorou no hospital. Não chorou no banheiro, diante do espelho. Chorou ali, na cozinha do Anteiku, diante de uma xícara de café, com o rosto molhado e os ombros tremendo, como um menino de dez anos no enterro da mãe.
+
+Yoshimura não disse nada. Puxou outra cadeira e sentou do lado dele. Touka olhou para a janela.
+
+### O que é o Anteiku
+
+Quando o choro passou, Yoshimura falou.
+
+**Yoshimura:**
+
+— Kaneki-kun. Eu vou te dizer algumas coisas, e você vai acreditar nelas ou não. A escolha é sua.
+
+Kaneki fez que sim.
+
+**Yoshimura:**
+
+— Você não é humano. Também não é ghoul, não do jeito que a Touka é, ou eu sou. É outra coisa. Uma coisa que eu nunca vi. Mas tem uma parte de você que precisa do que nós precisamos. E essa parte não vai sumir.
+
+**Kaneki:**
+
+— Então eu vou ter que matar gente.
+
+**Yoshimura:**
+
+— Não.
+
+Kaneki levantou os olhos.
+
+**Yoshimura:**
+
+— Neste distrito, existe uma regra que não está escrita em lugar nenhum. Quem segue a regra vem tomar café aqui. Quem não segue, não vem. A regra é simples: ninguém mata para comer.
+
+**Kaneki:**
+
+— Mas como…
+
+**Yoshimura:**
+
+— Esta cidade é grande. Muita gente morre todos os dias. Algumas escolhem morrer. Algumas morrem sozinhas, em lugares onde ninguém vai procurar por muitos dias. Nós encontramos essas pessoas antes que outros as encontrem. Não matamos. Recolhemos. E dividimos entre os que não conseguem ou não querem caçar.
+
+Kaneki ficou em silêncio. Era horrível. Era horrível de um jeito que ele não conseguia nem medir. E era, ao mesmo tempo, a primeira coisa que ele tinha ouvido em quinze dias que parecia uma saída.
+
+**Yoshimura:**
+
+— Não é bonito. Não é limpo. Mas ninguém morre por nossa causa. É o mais perto da decência que nós conseguimos chegar.
+
+**Touka:**
+
+— E não é todo mundo que aceita. O Nishiki não aceita. A Rize nunca aceitou.
+
+**Yoshimura:**
+
+— A Rize comia porque gostava. E comia muito, e sem cuidado. Por causa dela, a CCG começou a olhar para este distrito com mais atenção do que nos últimos dez anos.
+
+Ele se levantou, abriu um armário alto e tirou de lá um pacote embrulhado em papel pardo, amarrado com barbante. Colocou sobre a mesa, diante de Kaneki, sem abrir.
+
+**Yoshimura:**
+
+— Isso é para você. Não precisa comer agora. Não precisa comer hoje. Mas, quando a fome ficar insuportável, e ela vai ficar, prefiro que você coma isto do que o seu amigo.
+
+Kaneki olhou para o pacote. Sentiu o cheiro, através do papel. A boca dele se encheu.
+
+Ele não tocou. Mas também não empurrou.
+
+### Uma manhã de segunda-feira
+
+Kaneki dormiu no quarto pequeno do andar de cima do café, que Touka usava às vezes. Ela dormiu em casa. Antes de ir, disse a Yoshimura que aquilo era uma péssima ideia.
+
+**Touka:**
+
+— Ele não sabe se controlar. Não sabe nada. Vai pôr todo mundo em perigo. Se a CCG pegar ele, vão querer saber de onde ele veio.
+
+**Yoshimura:**
+
+— E se a CCG pegar ele sem ninguém que ensine nada, vai acontecer o quê?
+
+Touka não respondeu.
+
+**Yoshimura:**
+
+— Ele pediu para você não matar alguém que tinha acabado de tentar matá-lo. Eu conheço poucas pessoas, humanas ou não, que fariam isso. Acho que vale a pena ensinar alguém assim.
+
+**Touka:**
+
+— Você acha isso de todo mundo.
+
+**Yoshimura:**
+
+— Achei de você, uma vez.
+
+Touka foi embora batendo a porta dos fundos com mais força do que precisava.
+
+Na manhã seguinte, segunda-feira, o sino da porta da frente tocou às nove e meia. Era o homem de chapéu, o do outro lado da rua, que vinha buscar o quilo de café da semana. Yoshimura o recebeu no balcão com o pacote já pronto.
+
+**Price:**
+
+— Bom dia. Pontual como sempre.
+
+**Yoshimura:**
+
+— É um prazer ter um cliente que vem buscar.
+
+Price guardou o pacote debaixo do braço. Ia sair, mas parou.
+
+**Price:**
+
+— O senhor soube do que aconteceu ontem à noite? No caminho do rio?
+
+Touka, que estava atrás do balcão enxugando xícaras antes de ir para o colégio, parou de enxugar. Yoshimura não parou de nada.
+
+**Yoshimura:**
+
+— Ouvi alguma coisa no rádio. Uma briga?
+
+**Price:**
+
+— Um colega nosso corre ali toda noite. Encontrou um rapaz ferido, desacordado, debaixo da ponte. Chamou a ambulância e foi junto. Era aquele rapaz loiro que vem aqui. O falante.
+
+**Yoshimura:**
+
+— O amigo do rapaz de cabelo escuro.
+
+**Price:**
+
+— Esse mesmo. Achei que o senhor ia querer saber. Ele acordou de madrugada. Concussão e uma costela trincada. Vai ficar bem.
+
+Lá em cima, no quarto pequeno, Kaneki estava acordado, deitado no colchão, olhando o teto. Ouviu cada palavra através do piso de madeira, com a audição que agora era dele. Fechou os olhos e soltou o ar que não sabia que estava prendendo.
+
+**Yoshimura:**
+
+— Obrigado por avisar. E agradeça ao seu colega. Foi muita gentileza.
+
+**Price:**
+
+— Ele não gosta de agradecimento. Mas eu passo o recado.
+
+Price foi embora. O sino tocou. Touka ficou olhando a porta fechada.
+
+**Touka:**
+
+— O colega dele que corre no rio. Foi ele que eu ouvi chegando. Correndo rápido demais.
+
+**Yoshimura:**
+
+— É possível.
+
+**Touka:**
+
+— Ele viu o túnel. As rachaduras. O sangue.
+
+**Yoshimura:**
+
+— Viu. E chamou a ambulância, ficou com o rapaz e veio avisar o café onde o rapaz costuma tomar café. Não chamou a CCG, pelo que parece.
+
+**Touka:**
+
+— Pelo que parece.
+
+Ela pegou a mochila e saiu para o colégio sem dizer mais nada.
+
+### A oferta
+
+Kaneki desceu às dez. Yoshimura estava sozinho no salão, ainda fechado para clientes, arrumando as mesas.
+
+**Kaneki:**
+
+— Eu ouvi. Sobre o Hide.
+
+**Yoshimura:**
+
+— Ele vai ficar bem.
+
+**Kaneki:**
+
+— Por causa do homem que corre no rio.
+
+**Yoshimura:**
+
+— Em parte. E em parte porque você não comeu ele, quando tudo no seu corpo mandava.
+
+Kaneki olhou para o salão vazio. As mesas junto à janela. A mesa do canto, onde os homens do sebo sempre sentavam. A mesa onde Rize lia.
+
+**Kaneki:**
+
+— O que eu faço agora?
+
+Yoshimura terminou de alinhar uma cadeira. Endireitou-se.
+
+**Yoshimura:**
+
+— O que você quiser. Pode ir para casa e tentar sozinho. Ninguém vai te impedir. Ou pode ficar.
+
+**Kaneki:**
+
+— Ficar?
+
+**Yoshimura:**
+
+— O Anteiku precisa de alguém. A Touka estuda de manhã e trabalha de tarde, e eu já não sou tão jovem. Se você quiser trabalhar aqui, eu te ensino a fazer café. A Touka te ensina o resto. Como andar entre os humanos sem que percebam. Como comer sem matar ninguém. Como viver com o que você é agora.
+
+Ele colocou a mão no ombro de Kaneki. Uma mão leve, quente.
+
+**Yoshimura:**
+
+— Ninguém deveria ter que aprender isso sozinho, Kaneki-kun. Nem humano, nem ghoul. Nem o que quer que você seja.
+
+Kaneki olhou para o avental pendurado atrás do balcão. Um avental marrom, igual ao de Touka.
+
+Não disse sim. Não disse não. Mas não foi embora.
+
+<!-- fim do capítulo 17 -->
+
+## Capítulo 18 — A primeira escolha
+
+### O quarto de hospital
+
+Antes de decidir qualquer coisa, Kaneki foi ver Hide.
+
+O hospital era o mesmo onde ele tinha ficado. O mesmo corredor, o mesmo cheiro de desinfetante e, por baixo, o outro cheiro, de dezenas de pessoas vivas e feridas, que agora fazia o estômago dele se contrair. Kaneki tinha tomado três xícaras de café antes de sair. Tinha colocado o tapa-olho. Tinha segurado a respiração no elevador.
+
+Hide estava sentado na cama, com uma faixa na cabeça e um saco de gelo nas costelas, comendo pudim de uma tigela de plástico.
+
+**Hide:**
+
+— Kaneki! O herói chegou! Ou o fugitivo. Eu ainda não decidi.
+
+**Kaneki:**
+
+— Como você está?
+
+**Hide:**
+
+— Incrível. Me deram pudim. Pudim! Eu nunca ganhei pudim na vida e agora ganho todo dia. Vou me machucar mais vezes.
+
+Kaneki sentou na cadeira ao lado da cama. A mesma posição em que Hide tinha ficado, dias antes, esperando ele acordar.
+
+**Kaneki:**
+
+— O que você lembra?
+
+Hide largou a colher.
+
+**Hide:**
+
+— Lembro do Nishio. Lembro que ele me acertou no estômago. Lembro da parede. Depois mais nada. Depois eu acordei na ambulância, e tinha um cara enorme, de máscara, segurando a minha mão.
+
+**Kaneki:**
+
+— Um cara de máscara?
+
+**Hide:**
+
+— Máscara de pano. Preta. Não disse uma palavra a viagem inteira. Quando chegamos, ele foi embora antes de eu conseguir agradecer. A enfermeira disse que ele falou que era um vizinho.
+
+Hide pegou a colher de novo, mexeu o pudim, não comeu.
+
+**Hide:**
+
+— A polícia veio. Perguntou se era assalto. Eu disse que não sei. Perguntaram do Nishio. Ele sumiu, sabia? Não foi à universidade. Ninguém sabe dele.
+
+Ele olhou para Kaneki.
+
+**Hide:**
+
+— E você? Você estava lá, Kaneki. Eu me lembro de você estar lá.
+
+Kaneki sentiu o mundo inteiro se apertar na garganta.
+
+**Kaneki:**
+
+— Eu fugi. Quando ele te acertou, eu… eu corri. Eu fui buscar ajuda e me perdi. Desculpa, Hide. Desculpa mesmo.
+
+Era uma mentira. Era a pior mentira que ele já tinha contado, e ele a contou olhando nos olhos do amigo.
+
+Hide ficou olhando para ele por muito tempo. Kaneki não sabia o que Hide estava vendo. O tapa-olho. A magreza. A roupa nova, que Yoshimura tinha emprestado. Talvez alguma coisa no rosto dele que nem ele mesmo sabia que estava lá.
+
+Hide sorriu. Não o sorriso de piada.
+
+**Hide:**
+
+— Tudo bem. Você voltou. É isso que importa.
+
+Ele voltou a comer o pudim.
+
+**Hide:**
+
+— Mas você me deve um. Um hambúrguer. Na cantina. E dessa vez você não vai ao banheiro no meio.
+
+Kaneki riu. Saiu do hospital meia hora depois com os olhos ardendo e a certeza de que Hide tinha escolhido não perguntar. Não sabia o que doía mais: a mentira ou a gentileza.
+
+### Identidade
+
+Voltou ao Anteiku ao anoitecer, depois do fechamento. Yoshimura estava no salão vazio, com duas xícaras na mesa do canto.
+
+**Kaneki:**
+
+— Eu menti para ele.
+
+**Yoshimura:**
+
+— Para o seu amigo?
+
+**Kaneki:**
+
+— Disse que fugi. Que não vi nada. Ele sabe que é mentira. Eu sei que ele sabe. E ele não perguntou.
+
+Yoshimura empurrou uma das xícaras na direção dele.
+
+**Yoshimura:**
+
+— Senta.
+
+Kaneki sentou.
+
+**Yoshimura:**
+
+— Você acha que mentiu para proteger quem?
+
+**Kaneki:**
+
+— A ele. Se ele souber o que eu sou, a CCG pode… ou outros ghouls podem… Eu não sei. Eu só sei que ele está mais seguro sem saber.
+
+**Yoshimura:**
+
+— E a você?
+
+Kaneki não respondeu de imediato.
+
+**Kaneki:**
+
+— A mim também. Eu tenho medo de que ele olhe para mim e veja um monstro.
+
+**Yoshimura:**
+
+— Você se vê como um monstro?
+
+**Kaneki:**
+
+— Eu quase comi ele, senhor Yoshimura.
+
+**Yoshimura:**
+
+— Quase. Você é a pessoa que quase comeu o amigo e não comeu. Não é a mesma coisa que a pessoa que comeu.
+
+Ele bebeu um gole de café.
+
+**Yoshimura:**
+
+— Eu vou te dizer uma coisa que demorei muito tempo para aprender. Você não é o que precisa comer. Você é o que faz com essa necessidade. Uma pessoa com fome que rouba é diferente de uma pessoa com fome que pede. As duas têm fome. Só uma escolheu.
+
+**Kaneki:**
+
+— E se eu não conseguir escolher? Se a fome ficar maior que eu?
+
+**Yoshimura:**
+
+— Então você vai ter alguém do lado para lembrar você de quem você é. Para isso existe o Anteiku.
+
+Kaneki segurou a xícara. Lá fora, do outro lado da rua, a vitrine do sebo estava iluminada. Dava para ver as violetas e a prateleira de Takatsuki Sen, com a capa preta reservada para visitas.
+
+**Kaneki:**
+
+— A Rize me levou lá. Ao sebo. Ela disse que um livro que alguém amou devia ficar onde foi amado.
+
+**Yoshimura:**
+
+— A Rize dizia coisas bonitas. Nem sempre queria dizer o que dizia.
+
+**Kaneki:**
+
+— Eu sei.
+
+Ele tomou o café inteiro.
+
+**Kaneki:**
+
+— Eu quero ficar.
+
+### Touka
+
+Touka chegou no dia seguinte às quatro da tarde, depois do colégio, e encontrou Kaneki atrás do balcão, de avental marrom, tentando dobrar guardanapos do jeito que Yoshimura tinha mostrado e errando todas as vezes.
+
+Ela olhou para ele. Olhou para Yoshimura, que estava passando café como se nada estivesse acontecendo.
+
+**Touka:**
+
+— Você contratou ele.
+
+**Yoshimura:**
+
+— Contratei.
+
+**Touka:**
+
+— Sem me perguntar.
+
+**Yoshimura:**
+
+— Você teria dito não.
+
+**Touka:**
+
+— Claro que eu teria dito não!
+
+Kaneki dobrou mais um guardanapo. Errou de novo.
+
+**Touka:**
+
+— Não é assim.
+
+Ela tomou o guardanapo da mão dele, dobrou em três movimentos rápidos e devolveu.
+
+**Touka:**
+
+— Assim. Triângulo, triângulo, enfia a ponta. Não é difícil.
+
+**Kaneki:**
+
+— Obrigado.
+
+**Touka:**
+
+— Não me agradece. Eu só não quero que os clientes achem que o Anteiku contrata gente que não sabe dobrar guardanapo.
+
+Ela foi pendurar a mochila. Na volta, parou diante dele, de braços cruzados.
+
+**Touka:**
+
+— O velho disse que eu tenho que te ensinar a viver. Então presta atenção, porque eu não vou repetir.
+
+### Como viver
+
+Ela ensinou naquela noite, depois do fechamento, na cozinha do Anteiku, como quem dá uma aula para um aluno lento.
+
+**Touka:**
+
+— Primeiro. Café. Você pode beber o quanto quiser. Ajuda a segurar a fome. Não resolve, mas ajuda.
+
+**Kaneki:**
+
+— Isso eu descobri sozinho.
+
+**Touka:**
+
+— Ótimo. Pelo menos uma coisa você descobriu. Segundo. Comida humana.
+
+Ela abriu a mochila e tirou uma caixinha de almoço, embrulhada num pano florido.
+
+**Touka:**
+
+— Minha amiga do colégio faz isso para mim. Toda semana. Ela acha que eu não como direito. Ela tem razão, mas não pelo motivo que pensa.
+
+**Kaneki:**
+
+— E você come?
+
+**Touka:**
+
+— Como na frente dela. Mastigo, engulo, sorrio, digo que está ótimo. Depois vou ao banheiro e ponho tudo para fora.
+
+Ela disse isso sem drama. Como quem explica um horário de ônibus.
+
+**Touka:**
+
+— Você vai ter que fazer isso. Na universidade. Com o seu amigo. Mastigar devagar, engolir pouco de cada vez, beber muita água. E nunca, nunca deixar alguém ver você vomitando.
+
+**Kaneki:**
+
+— Você faz isso toda semana? Com a comida que a sua amiga faz?
+
+**Touka:**
+
+— Toda semana.
+
+**Kaneki:**
+
+— Isso não… dói?
+
+Touka ficou um tempo calada, olhando a caixinha florida.
+
+**Touka:**
+
+— Dói. Ela acorda cedo para fazer. E eu jogo fora. Mas se eu recusar, ela vai perguntar por quê. E se ela perguntar muito, um dia vai descobrir. E se ela descobrir…
+
+Ela não terminou. Guardou a caixinha de volta na mochila com cuidado, como se fosse uma coisa frágil.
+
+**Touka:**
+
+— Terceiro. Olhos. Quando você está com fome, ou com raiva, ou com medo, o olho muda. O seu muda sozinho, porque você não sabe controlar. Eu sei. Você vai aprender. Até lá, usa esse tapa-olho e fica longe de espelho em lugar público.
+
+**Kaneki:**
+
+— E o kagune?
+
+**Touka:**
+
+— O kagune você não usa. Nunca. A não ser que alguém esteja tentando te matar. Quem solta kagune na rua chama a CCG. E a CCG não pergunta se você é bonzinho.
+
+### A primeira refeição
+
+Por último, Yoshimura trouxe o pacote de papel pardo.
+
+Não o mesmo da primeira noite, que Kaneki não tinha aberto. Outro, menor. Yoshimura desamarrou o barbante, abriu o papel e colocou sobre a mesa o que havia dentro. Kaneki olhou e desviou os olhos.
+
+**Yoshimura:**
+
+— Você não precisa olhar. Mas precisa comer. Faz dezessete dias, Kaneki-kun. Seu corpo está se consumindo.
+
+**Kaneki:**
+
+— De quem era?
+
+Touka abriu a boca para responder alguma coisa dura. Yoshimura a deteve com um gesto.
+
+**Yoshimura:**
+
+— Um homem de quarenta e oito anos. Pulou de um prédio no décimo primeiro distrito, há três dias. Não deixou carta. Não tinha família que o procurasse. Eu não sei o nome dele. Mas sei que ninguém o matou.
+
+Kaneki ficou olhando para a mesa por muito tempo.
+
+Pensou na mãe. Pensou em Hide. Pensou na enfermeira das três da manhã, no cheiro do sangue no túnel, no próprio rosto no espelho com um olho preto e vermelho. Pensou em Touka, que jogava fora toda semana a comida que a amiga acordava cedo para fazer, e que nunca tinha matado ninguém para comer, até onde ele sabia.
+
+Pegou um pedaço.
+
+Comeu.
+
+Tinha gosto. Pela primeira vez em dezessete dias, uma coisa tinha gosto de comida. O corpo inteiro respondeu, como uma planta que recebe água depois de uma seca. A fome recuou. A cabeça clareou. As mãos pararam de tremer.
+
+E Kaneki chorou de novo, de outra maneira. De vergonha, de alívio e de uma tristeza tão grande que não cabia em nenhum nome.
+
+Touka olhou para a janela. Yoshimura esperou.
+
+Quando acabou, Kaneki limpou o rosto com o avental.
+
+**Kaneki:**
+
+— Eu vou aprender. Tudo. O café, os guardanapos, a comida. Os olhos.
+
+**Yoshimura:**
+
+— Eu sei que vai.
+
+**Kaneki:**
+
+— Mas eu não quero esquecer que era humano.
+
+**Yoshimura:**
+
+— Ninguém aqui vai pedir que você esqueça. Na verdade, eu vou te pedir o contrário. Lembra sempre. É o que vai te manter inteiro.
+
+Touka pegou a mochila e foi para a porta dos fundos. Antes de sair, olhou para trás.
+
+**Touka:**
+
+— Amanhã, às quatro. Não se atrase. E aprende a dobrar a porcaria do guardanapo.
+
+A porta bateu. Kaneki ficou olhando para ela. Depois olhou para Yoshimura.
+
+**Kaneki:**
+
+— Ela me odeia.
+
+**Yoshimura:**
+
+— Ela odiava a mim também, no começo. Dá tempo.
+
+<!-- fim do capítulo 18 -->
