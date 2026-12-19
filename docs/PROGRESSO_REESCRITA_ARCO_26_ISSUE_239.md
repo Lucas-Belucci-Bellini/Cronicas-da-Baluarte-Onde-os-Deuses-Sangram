@@ -6,12 +6,15 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 
 - Base da fase 1: `a9e85e3`, após os PRs #238 e #241.
 - Fases 1 e 2 incorporadas à main pelos PRs #253 e #263. A fase 3 parte de `e6802ad`.
-- Branch: `codex/issue-239-fase-3`.
+- Branch: `codex/issue-239-fase-4`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
 - Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
-- Acumulado de 90/90 capítulos reescritos e conferidos.
-- A issue #239 reserva os capítulos 91–120 para a fase 4 e os capítulos 121–150 para a fase 5.
+- Fase 3 incorporada à main pelo PR #288. Base da fase 4 em `ca346e6`.
+- Fase 4 em andamento com 2/30 capítulos (91–120).
+- Acumulado de 92/120 capítulos reescritos e conferidos.
+- Progresso geral de 92/150 capítulos do Arco 26.
+- Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
 
@@ -109,6 +112,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 88 — Antes da noite mais alta | 2521 | 2400 | Reescrito e conferido | `7ab44de` |
 | Capítulo 89 — A noite antes da última volta | 2712 | 2651 | Reescrito e conferido | `7ab44de` |
 | Capítulo 90 — Quer conhecer? | 3220 | 3248 | Reescrito e conferido | `43b2de3` |
+| Capítulo 91 — Quinze minutos | 3100 | 3064 | Reescrito e conferido | `ba94b7b` |
+| Capítulo 92 — O nome não explica o lugar | 3123 | 3431 | Reescrito e conferido | `ba94b7b` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -298,6 +303,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **89** — A classificação retoma em lembrança a manhã do nono dia, véspera da final. Preservadas as baterias, a desistência, a volta com Issei, a placa do Setor 4, as lanternas e o bilhete com o quarto assento. Ajustada a migalha que confirma o lanche. A pergunta sobre o Inferno parte da conversa de Rias e Sirzechs e conduz à churrasqueira do 90.
 - **90** — Preservados o humor da churrasqueira, o convite na ponte, a escolha de Rias, o cuidado dos amigos e de Price, as proteções e a travessia. Recuperada a frase “Para os demônios” e unificadas as duas descrições da abertura. A pedra, o tempo da nave e os olhos fechados de Rias preparam a chegada do 91.
 
+## Comparação editorial dos capítulos 91–92
+
+- **91** — Da pedra branca à volta de Slayer, o relógio da Infinity marca os quinze minutos e a voz no comunicador retoma o acordo do 90. Preservados os movimentos no vale, a lembrança de Loki e dos treinos, o aviso a Price, o reconhecimento, a água e a pergunta sobre Anos. A voz no oitavo minuto soa uma única vez. O limite nas colinas distingue a posição isolada da região que a nave visitará.
+- **92** — A lembrança da luva recupera o “Ainda não” do hangar no 31 e o aperto de mão do 60. A guerra levou Slayer ao Inferno, sem fazer dele seu lugar de nascimento, como nos arcos 1 e 3. Preservados a panela, os limites da magia, a leitura da estrada, os problemas do Submundo, o reino, Azazel e o carrinho do pão. A visita ocorre à noite, e a chegada ao arco só acontece uma vez.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -305,7 +315,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 91–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–90 e 93–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -327,3 +337,13 @@ Os capítulos 61–90 passaram de 95.781 para 94.690 palavras conforme a tabela.
 A chegada a Kuoh no 61 retoma o voo de volta do 60. No nono dia, a investigação do carro e a classificação da corrida retomam a manhã, enquanto outras atrações avançam até a noite. A conversa de Rias com Sirzechs leva à pergunta que ela faz a Slayer na churrasqueira. O 90 termina quando Rias fecha os olhos ao cruzar a passagem. O 91 começa quando ela os abre e percebe o calor através do campo de proteção.
 
 A integração da revisão do Arco 27 que chegou à `main` pelo PR #289 exigiu recalcular o manifesto. O conteúdo do Arco 27 foi conferido contra `9a1b3d4`. A única mudança no texto consolidado em relação a essa base está nos capítulos 61–90 do Arco 26.
+
+## Continuidade da fase 4
+
+O [plano da origem do Slayer](PLANO_ARCO_26_ORIGEM_DO_SLAYER_90_131.md) orienta a sequência atual. A primeira visita começa na noite anterior à final. A pedra branca, o comunicador e a proteção retomam a saída da Infinity no 90. A vida em Kuoh prossegue durante a conversa. O plano arquivado das duas viagens usa a numeração antiga.
+
+Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o selamento. O arco 25 retoma a Máquina Divina e Serrat. A lembrança do Atlan precede o DEUS IRAE de 160 metros visto em Hong Kong. O aprisionamento anterior ao despertar em Marte e o selo posterior a Davoth são episódios distintos.
+
+## Próximo capítulo da fase 4
+
+Retomar pelo Capítulo 93 — O caminho de volta. Conferir a transição do 120 ao 121 sem alterar o 121.
