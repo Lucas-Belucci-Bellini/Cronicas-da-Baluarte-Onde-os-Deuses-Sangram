@@ -7,8 +7,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Base deste lote: `a9e85e3`, após os PRs #238 e #241.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 0/30 (31–60).
-- Acumulado de 30/60 capítulos reescritos e conferidos.
+- Fase 2: 2/30 (31–60).
+- Acumulado de 32/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -47,6 +47,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 28 — Aqui é Rias Gremory | 3244 | 2068 | Reescrito e comparado com original | `297b9de` |
 | Capítulo 29 — Deixa pousar | 3228 | 1942 | Reescrito e comparado com original | `73aab88` |
 | Capítulo 30 — O atracador | 3479 | 1978 | Reescrito e comparado com original | `73aab88` |
+| Capítulo 31 — Os primeiros minutos | 4992 | 4554 | Reescrito e conferido | `1179417` |
+| Capítulo 32 — O chá a bordo | 4773 | 4444 | Reescrito e conferido | `1179417` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -97,15 +99,19 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 | 29 | Conversas no refeitório, chá de Price, autorização, todas as reações, preparação/teste do hangar, recepção, quarto voo, resposta noturna e a vigília individual de todos. | Eliminada previsão de decolagem às seis feita às sete; preservada preparação às oito e estimativa de 35 minutos. A fala sobre aguardar não presume que o avião já esteja no ar. |
 | 30 | Decolagem, todos os postos, nova posição da nave, revelação do casco, breve avistamento civil, abertura do hangar, captura, humor, recepção, reconhecimentos e apresentação. | “Ninguém armado” corrigido para nenhuma arma apontada: Price tem arma na coxa e Dante tem espada. Mão de Rias estendida no fim, preparando o início já existente do capítulo 31. |
 
+## Comparação editorial dos capítulos 31–32
+
+- **31** — Preservadas as 14 cenas, do aperto de mão às observações de Kezess e Windsom, incluindo as regras de Price, o contato com Sona e o encontro com G-Man. Reorganizados os deslocamentos de Gasper e Ghost e explicitado o convite para o chá. Rias reconhece a voz que ouviu pelo rádio. A narração mantém em aberto quem operou o canal em 29–30.
+- **32** — Preservadas as 13 cenas, incluindo a hierarquia a bordo, o pedido de Gasper, a conversa de Kiba com Arthur, a cozinha, a fila, Kojou, Asagi e a ronda de Xenovia. Diferenciadas as falas mentais de Sylvie. A tela de Asagi mostra dez visitantes, de acordo com o embarque, em vez de onze.
+
 ## Pendências de continuidade
 
-- Capítulo 31 chama a voz do Slayer de “a mesma voz do rádio”, embora os capítulos 29–30 atribuam a transmissão operacional ao controle da nave e a preparação a Shockwave. Conferir o restante do contexto ao iniciar a fase 2; não alterar silenciosamente a identidade do transmissor.
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
 
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 31–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 33–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -114,4 +120,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Iniciar a Fase 2 pelo capítulo 31, com Rias de mão estendida diante do Slayer. Conferir a voz do rádio em 29–31 e manter a posição do grupo na rampa. Avançar até 60 em lotes de dois ou três e verificar a passagem ao 61.
+Continuar pelo capítulo 33, O convés doze. Depois da ronda de Xenovia, Price leva o grupo ao café no convés seis às sete. Conferir a passagem ao 34 e prosseguir em lotes até a transição 60–61.
