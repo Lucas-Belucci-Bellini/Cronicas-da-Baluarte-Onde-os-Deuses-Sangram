@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 6/30 (31–60).
-- Acumulado de 36/60 capítulos reescritos e conferidos.
+- Fase 2: 8/30 (31–60).
+- Acumulado de 38/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -54,6 +54,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 34 — A ponte | 4359 | 4285 | Reescrito e conferido | `2b685ce` |
 | Capítulo 35 — De onde eles vêm | 4891 | 4575 | Reescrito e conferido | `1a340ea` |
 | Capítulo 36 — O Ghost e o irmão | 4737 | 4470 | Reescrito e conferido | `1a340ea` |
+| Capítulo 37 — Sombras e balanços | 4731 | 4322 | Reescrito e conferido | `9200853` |
+| Capítulo 38 — A porta do porão | 4944 | 4760 | Reescrito e conferido | `9200853` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -120,6 +122,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **35** — Preservadas as 14 seções, o encontro com a PAPA, o relato de Arthur, a voz de Sylvie, os dois globos, a conversa dos reis, o gesto de Kezess, a chegada da LIMA, Reno, La Folia e a avaliação na ponte. Diferenciadas as vozes de Rokuro e Benio e retomado o traço torto do brasão no ponto de Kuoh. O conserto mencionado no convés cinco não foi identificado como o do sete.
 - **36** — Preservados os treinos, o limite de Koneko, a aposta do sundae, as orações, Kanon, as quatro equipes aéreas, o acordo entre Ghost e Sirzechs e as testemunhas. Reforçada a passagem do barulho da sala à quietude de Asia. Issei já ouviu falar nas asas no 34. Price está com o chapéu no colo antes de colocá-lo.
 
+## Comparação editorial dos capítulos 37–38
+
+- **37** — Preservadas a cobrança de Rias à BRAVO, a saudação de Igris, a partilha do chocolate com Jin-Woo e Baek, a SIERRA, o Laço, Elijah, a oração por Kratos e a conversa de Arthur e Sylvie. A visita dos caçadores é situada antes da saída com Kiba. O chamado de Ellie e a volta da aula coincidem. Ajustada a direção da travessia da rampa de Rias.
+- **38** — Mantidos o salão da OSCAR, a CHARLIE, a QUEBEC, a DELTA, a Terra Oca, o mangá, o armário dos 68, o jantar e o registro de Sona às 9h04. Distinguidos os dois portais pela experiência de Issei. Corrigida a lembrança do treino conforme o 36, em que Issei enfrentou Dante sem espada.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -127,7 +134,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 37–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 39–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -136,4 +143,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar pelo 37, Sombras e balanços, no café do sexto dia. Conferir a passagem ao 38 e prosseguir até 60–61.
+Retomar em 39, O dragão e o Slayer, na noite do nono dia. O retorno pelo armário no domingo encerra o 38. Seguir até a passagem ao 61.

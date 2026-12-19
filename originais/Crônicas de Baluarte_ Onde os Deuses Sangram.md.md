@@ -170301,13 +170301,13 @@ Longe dali, na ponte, Shockwave fechou a imagem do hangar em seu painel. Na list
 
 ### Os do telhado da padaria
 
-No sexto dia, no café da manhã, uma mesa inteira do refeitório do convés seis levantou ao mesmo tempo e veio até a mesa do Leo.
+No café da manhã do sexto dia, dez homens se levantaram de uma só vez no refeitório do convés seis e vieram na direção da mesa de Leo.
 
-Dez homens. Nenhum de uniforme igual. Uns de farda, uns de jaqueta, uns de roupa comum, de mercado. E todos com o mesmo jeito de andar, que o Issei demorou para entender o que era. Eles não faziam barulho. Nenhum. Dez homens adultos, de bota, atravessaram o refeitório e o Issei não ouviu um passo.
+Issei tentou descobrir o que havia de tão parecido no jeito de andarem. Alguns vestiam farda, outros jaqueta, outros pareciam prontos para ir ao mercado. Só quando chegaram perto é que ele entendeu. Dez homens adultos tinham atravessado o refeitório de botas e ele não ouvira um único passo.
 
-Pararam na frente da Rias.
+Pararam diante de Rias.
 
-O da frente era um homem mais velho, de cabelo grisalho cortado curto, barba por fazer, com uns óculos pendurados no colete. Óculos estranhos. De três lentes verdes, em cima de uma armação de metal.
+À frente vinha um homem mais velho, de barba por fazer e cabelos grisalhos aparados rente à cabeça. Do colete pendiam uns óculos curiosos, com três lentes verdes numa armação de metal.
 
 **Sam Fisher:**
 
@@ -170321,7 +170321,7 @@ O da frente era um homem mais velho, de cabelo grisalho cortado curto, barba por
 
 — Pelo último mês.
 
-A Rias olhou para ele. Para os dez.
+Rias correu os olhos pelos dez rostos.
 
 **Rias:**
 
@@ -170329,23 +170329,23 @@ A Rias olhou para ele. Para os dez.
 
 **Sam Fisher:**
 
-— A gente era a parte que vocês não viam. O capitão Price e a 141 ficavam na casa pequena. O Arthur e a TANGO ficavam na escola. A gente ficava no resto.
+— Lembra da parte que vocês não viam? Éramos nós. Price e a 141 cuidavam da casa pequena. Arthur e a TANGO, da escola. O resto ficava por nossa conta.
 
 **Akeno:**
 
 — No resto onde?
 
-Um homem alto, careca, de terno preto e gravata vermelha, com um código de barras tatuado na nuca, respondeu sem mudar a cara.
+Quem respondeu, impassível, foi um homem alto e careca, de terno preto e gravata vermelha. Tinha um código de barras tatuado na nuca.
 
 **Agente 47:**
 
 — No telhado da padaria em frente ao portão da escola. Na caixa d'água do prédio de seis andares. No terceiro banco do ponto de ônibus. Na banca de jornal, às terças.
 
-O Issei ficou branco.
+Issei sentiu o sangue fugir do rosto.
 
 **Issei:**
 
-— A banca de jornal. O senhor da banca de jornal. Que me dava troco errado toda terça.
+— O senhor da banca... Era o senhor que me dava troco errado toda terça?
 
 **Agente 47:**
 
@@ -170359,7 +170359,7 @@ O Issei ficou branco.
 
 — Nunca. Você precisa conferir o troco.
 
-A mesa inteira caiu na gargalhada. O Soap, de uma mesa vizinha, bateu na mesa com a mão.
+A mesa de Leo caiu na gargalhada. Na mesa ao lado, Soap bateu a palma da mão no tampo.
 
 **Soap:**
 
@@ -170373,25 +170373,29 @@ A mesa inteira caiu na gargalhada. O Soap, de uma mesa vizinha, bateu na mesa co
 
 — A nave inteira sabia, mate. Tinha aposta.
 
-Os outros da BRAVO foram se apresentando. Um homem forte, de cabelo curto e cara séria, de farda da marinha, que se chamava Ford Brody e disse que era especialista em bomba e que tinha passado uma semana desmontando, por curiosidade, o alarme de incêndio do prédio velho do clube, só para ver como era. Um homem mais velho, de bigode, o capitão Hampton, que comandava junto com ele. Um sargento enorme, de braços cruzados, o Morales, que não sorriu e disse que tinha ficado na moita atrás da quadra de esportes três semanas e tinha sido picado por formiga todos os dias.
+Vieram as apresentações do restante da BRAVO. Ford Brody, forte, de cabelo curto e farda da Marinha, contou com a maior seriedade que era especialista em bombas e passara uma semana desmontando o alarme de incêndio do prédio velho do clube. Pura curiosidade.
 
-E outros, que falaram menos. Um de barba, de jaqueta de campanha, o Troska, que só disse o nome. Um rapaz de capacete pendurado no cinto, o Kerry. Um homem mais velho, de cabelo branco e olhar de quem já viu guerra de verdade, o Armstrong. Um atirador magro, quieto, o Cooper, que não era o Jack Cooper, e por isso todo mundo chamava de Matthew para não confundir. E um rapaz baixo, de olhos espertos, o MacDade, que disse que era ele quem tirava as fotos.
+Dividia o comando com o capitão Hampton, um senhor de bigode. Ao lado deles, o sargento Morales, enorme, de braços cruzados, contou sem esboçar um sorriso que passara três semanas na moita atrás da quadra de esportes. As formigas o tinham picado todos os dias.
+
+Troska, de barba e jaqueta de campanha, só disse o nome. Kerry trazia o capacete preso ao cinto. Armstrong tinha os cabelos brancos e o olhar de quem conhecia uma guerra de perto. Havia ainda um atirador magro, calado, que todos chamavam de Matthew para evitar confusão com o outro Cooper, o Jack.
+
+O último a falar foi MacDade, um rapaz baixo de olhos vivos.
 
 **MacDade:**
 
-— Fui eu que tirei as fotos de observação. Inclusive a da Buchou comendo o bolinho de arroz. Devia ter pedido antes de mostrar para alguém.
+— As fotos de observação são minhas. Até a da Buchou comendo o bolinho de arroz. Devia ter pedido licença antes de mostrar pra alguém.
 
-A Rias ficou vermelha. Não riu.
+Rias corou. Dessa vez, não achou graça.
 
 **Rias:**
 
-— Um mês vocês me seguiram, fotografaram meus amigos e acharam que um pedido de desculpas resolvia tudo?
+— Vocês passaram um mês me seguindo, tirando fotos dos meus amigos, e acharam que bastava vir aqui pedir desculpa?
 
-Sam não desviou os olhos.
+Sam sustentou o olhar dela.
 
 **Sam Fisher:**
 
-— Não resolve. As imagens privadas ficam restritas à investigação e vamos apagar as que não têm valor de segurança. Eu devia ter explicado isso antes de pedir que nos recebesse.
+— Não basta. Só quem participa da investigação tem acesso às imagens privadas. Vamos apagar tudo que não tiver valor pra segurança. Devia ter explicado isso antes de pedir que nos recebesse.
 
 **Rias:**
 
@@ -170403,15 +170407,15 @@ Sam não desviou os olhos.
 
 **Sam Fisher:**
 
-— A gente viu muita coisa. A gente viu a senhorita voltar para o prédio velho às dez da noite, sozinha, toda noite, para conferir se as janelas estavam fechadas. A gente viu o rapaz acenar para o céu. A gente viu a menina loira levar comida para o menino da caixa. A gente viu a senhorita de óculos ficar na sala do rádio até meia-noite.
+— Sei a que horas a senhorita voltava sozinha ao prédio velho pra conferir as janelas. Dez da noite, todo dia. Vi o rapaz acenar pro céu, a menina loira levar comida pro menino da caixa, a moça de óculos ficar na sala do rádio até meia-noite.
 
-Ele fez uma pausa.
+Sam hesitou antes de prosseguir.
 
 **Sam Fisher:**
 
-— A gente estava lá para avaliar o risco. Depois de uma semana, eu já não achava que vocês eram perigosos. Devia ter pedido para encerrar a vigilância antes.
+— Nosso trabalho era avaliar o risco. Na primeira semana eu já tinha me convencido de que vocês não eram perigosos. Devia ter pedido o fim da vigilância ali mesmo.
 
-Rias cruzou os braços. Ainda queria a lista, mas ouviu a resposta.
+Rias cruzou os braços. Ainda queria ver aquela lista.
 
 **Rias:**
 
@@ -170419,7 +170423,7 @@ Rias cruzou os braços. Ainda queria a lista, mas ouviu a resposta.
 
 **Sam Fisher:**
 
-— Com a senhorita subindo uma rampa de avião e apertando a mão do chefe. Mais ou menos.
+— Com a senhorita descendo a rampa de um avião e apertando a mão do chefe. Mais ou menos.
 
 **Rias:**
 
@@ -170429,41 +170433,41 @@ Rias cruzou os braços. Ainda queria a lista, mas ouviu a resposta.
 
 — Mais ou menos.
 
-Ele pôs os óculos de três lentes de volta no colete. Os dez fizeram uma continência pequena, quase todos ao mesmo tempo, menos o 47, que só inclinou a cabeça. E foram embora. Sem um passo de barulho.
+Sam ajeitou os óculos de três lentes no colete. Nove homens bateram uma continência discreta, quase em uníssono. O 47 se limitou a inclinar a cabeça. Foram embora no mesmo silêncio em que tinham chegado.
 
-A Koneko ficou olhando para as costas deles. Ela não tinha sentido nenhum deles. Um mês. Nenhum.
+Koneko os acompanhou com os olhos. Um mês inteiro e ela não sentira a presença de um só deles.
 
-Ela levantou da mesa sem dizer nada a ninguém. Tinha sentido outra coisa, agora. Um cheiro. Vindo de longe, pelo corredor. Frio. E foi atrás.
+Agora, porém, vinha pelo corredor um cheiro frio, distante. Koneko se levantou sem avisar ninguém e foi atrás dele.
 
 ### O corredor escuro
 
-A Koneko se perdeu no sexto dia.
+Dois corredores e uma escada depois, Koneko já não sabia voltar ao refeitório.
 
-Não de verdade. A pulseira de visitante continuava verde no pulso dela, e o Price tinha dito que, se alguém se perdesse, eles achavam. Mas ela tinha saído do refeitório do convés seis atrás de um cheiro, sem avisar ninguém, e o cheiro tinha levado ela por um corredor, depois por outro, depois por uma escada, e agora ela estava num lugar que não conhecia.
+A luz verde da pulseira continuava acesa. Price garantira que, se alguém se perdesse, eles saberiam onde procurar. Por enquanto, era o bastante.
 
-Um corredor comprido, mais escuro que os outros. As linhas de luz no teto estavam fracas, quase apagadas. O chão não abafava os passos como no resto da nave. Fazia um barulho pequeno, seco, a cada passo dela.
+As linhas no teto do corredor comprido mal iluminavam o caminho. Ali o piso não abafava o som dos passos como no resto da nave. A cada passada, Koneko ouvia uma batida seca.
 
-E o cheiro estava mais forte.
+O cheiro se intensificou.
 
-Não era cheiro ruim. Era estranho. Frio. Parecido com o cheiro de uma sala que ficou fechada muito tempo. Parecido com o cheiro de pedra molhada no fundo de um poço. E, por baixo, alguma coisa que ela não sabia dizer o que era. Alguma coisa que fazia os pelos do braço dela ficarem de pé.
+Lembrava o ar de uma sala fechada havia muito tempo, ou a pedra molhada no fundo de um poço. Não chegava a ser desagradável. Mas havia outra coisa por baixo, algo que Koneko não sabia nomear e que lhe arrepiava os braços.
 
-A Koneko parou.
+Parou.
 
-No fim do corredor, encostado na parede, tinha um rapaz.
+No fim do corredor, um rapaz estava sentado no chão, de costas para a parede, um braço apoiado no joelho dobrado.
 
-Não muito alto. Magro. Cabelo preto, curto, meio bagunçado. De jaqueta preta. Sentado no chão, com uma perna dobrada e o braço apoiado no joelho. Olhando para ela. Com olhos que, no escuro, pareciam brilhar um pouco.
+Magro, de estatura mediana, usava uma jaqueta tão preta quanto o cabelo curto e despenteado. Na penumbra, os olhos que a observavam pareciam brilhar.
 
-Ela conheceu. Sung Jin-Woo. O do terceiro ano. O número sete da lista do quadro da Rias. O que ela tinha visto no corredor da escola, com a sombra comprida no chão, cheia de gente dentro. O que ela tinha seguido pelos telhados, numa quinta-feira, até um portãozinho baixo.
+Sung Jin-Woo, do terceiro ano. Número sete na lista do quadro de Rias. Koneko se lembrava da sombra comprida no corredor da escola, cheia de gente lá dentro. Numa quinta-feira, seguira o dono daquela sombra pelos telhados até um portãozinho baixo.
 
 **Jin-Woo:**
 
 — Você é a do telhado da lavanderia.
 
-A Koneko não respondeu.
+Koneko esperou.
 
 **Jin-Woo:**
 
-— A do primeiro ano. Que pulou do muro atrás da loja de conveniência para o telhado da lavanderia e depois para o telhado do lado. Achando que ninguém olhava para os telhados.
+— Primeiro ano. Pulou do muro atrás da loja de conveniência pro telhado da lavanderia e de lá pro telhado vizinho. Achou que ninguém olhava pra cima.
 
 **Koneko:**
 
@@ -170473,7 +170477,7 @@ A Koneko não respondeu.
 
 — Eles olham.
 
-Ele apontou com o queixo para a própria sombra no chão.
+Com o queixo, indicou a própria sombra.
 
 **Koneko:**
 
@@ -170481,9 +170485,9 @@ Ele apontou com o queixo para a própria sombra no chão.
 
 **Jin-Woo:**
 
-— Desde o corredor. Eles viraram a cabeça para você. Eles não viram a cabeça para quase ninguém.
+— Desde o corredor da escola. Eles viraram a cabeça pra olhar pra você. É raro fazerem isso.
 
-O rapaz sorriu. Pequeno. De lado.
+Um canto da boca dele subiu.
 
 ### As sombras
 
@@ -170491,7 +170495,7 @@ O rapaz sorriu. Pequeno. De lado.
 
 — O cheiro. É você?
 
-O Jin-Woo pensou.
+Jin-Woo ponderou a pergunta.
 
 **Jin-Woo:**
 
@@ -170501,7 +170505,7 @@ O Jin-Woo pensou.
 
 — Então o que é?
 
-Ele olhou para ela um tempo. Depois olhou para o chão do corredor. Para a própria sombra, que estava ali, encostada na parede, do lado dele, do jeito que sombra fica.
+Depois de estudar o rosto de Koneko, ele olhou para a sombra que se projetava no chão e subia um pouco pela parede, como qualquer outra.
 
 **Jin-Woo:**
 
@@ -170519,29 +170523,29 @@ Ele olhou para ela um tempo. Depois olhou para o chão do corredor. Para a próp
 
 — Do que sair da sombra.
 
-O Jin-Woo levantou as sobrancelhas. Depois riu. Uma risada curta, de surpresa, de quem não esperava aquela resposta.
+As sobrancelhas dele se ergueram. Escapou-lhe uma risada curta, surpresa.
 
 **Jin-Woo:**
 
 — Você é boa.
 
-Ele não se mexeu. Não fez nenhum gesto. Só falou, baixo, uma palavra só.
+Sem mover um dedo, murmurou um nome.
 
 **Jin-Woo:**
 
 — Igris.
 
-A sombra dele mexeu.
+Jin-Woo continuou imóvel.
 
-Não a sombra do jeito que sombra mexe quando a pessoa mexe. A sombra se mexeu sozinha. Se esticou pelo chão do corredor, comprida, escura, como tinta derramada. E, do meio dela, alguma coisa começou a subir.
+A sombra, por sua vez, se espalhou pelo chão como tinta derramada. Do centro da mancha escura começou a emergir uma figura.
 
-Primeiro um capacete. Preto, com um penacho vermelho, comprido, que caía para trás. Depois os ombros. Uma armadura inteira, preta e vermelha, de cavaleiro antigo. Uma capa vermelha. Uma espada comprida, fina, presa na cintura. E, no lugar dos olhos, dentro do capacete, duas luzes vermelhas, pequenas, frias.
+Veio primeiro um elmo negro, de longo penacho vermelho caído para trás. Depois os ombros e o restante da armadura preta e vermelha de um cavaleiro antigo. Uma capa rubra descia pelas costas e uma espada longa e fina pendia da cintura. Dentro do elmo, duas luzes vermelhas e frias faziam as vezes de olhos.
 
-O cavaleiro saiu inteiro da sombra e ficou de pé do lado do Jin-Woo. Alto. Imóvel. Olhando para a Koneko.
+De pé ao lado de Jin-Woo, o cavaleiro fitava Koneko do alto.
 
-A Koneko não correu.
+Ela ouvia o próprio coração bater.
 
-Ela ficou parada, com os punhos fechados do lado do corpo, olhando para cima, para as duas luzes vermelhas. O coração dela estava batendo tão forte que ela ouvia. Mas não correu.
+Manteve os punhos fechados junto ao corpo e ergueu o rosto para as duas luzes. Ficou.
 
 **Koneko:**
 
@@ -170569,19 +170573,19 @@ Ela ficou parada, com os punhos fechados do lado do corpo, olhando para cima, pa
 
 ### O cavaleiro
 
-O Igris deu um passo para a frente.
+Igris avançou um passo.
 
-A Koneko não recuou.
+Koneko sustentou a posição.
 
-O Igris deu outro. Agora estava perto. Muito perto. A Koneko via os detalhes da armadura. Os arranhões. Os amassados. Um corte comprido no peitoral, antigo, que alguém tinha consertado mal. Uma armadura de quem tinha lutado muito.
+Ao segundo passo, já podia distinguir cada amassado da armadura, cada arranhão. No peitoral, alguém remendara mal um corte antigo e comprido. Aquele cavaleiro tinha lutado muito.
 
-O cavaleiro olhou para ela de cima. Depois, devagar, muito devagar, dobrou um joelho. Apoiou a mão no punho da espada. E abaixou a cabeça.
+Sem desviar os olhos dela, Igris desceu devagar sobre um joelho, apoiou a mão no punho da espada e baixou a cabeça.
 
-Uma reverência.
+Koneko conhecia aquela reverência.
 
-Igual à da Saber na escada. Igual à da Xenovia de volta.
+Na escada da escola, vira Saber cumprimentar Xenovia daquele jeito e Xenovia responder na mesma moeda.
 
-A Koneko ficou olhando para o capacete abaixado, com o penacho vermelho caindo para a frente. Não sabia o que fazer. Olhou para o Jin-Woo.
+O penacho vermelho tombou para a frente. Sem saber o que fazer, Koneko procurou ajuda no rosto de Jin-Woo.
 
 **Jin-Woo:**
 
@@ -170595,13 +170599,13 @@ A Koneko ficou olhando para o capacete abaixado, com o penacho vermelho caindo p
 
 — Porque ele também não correu. Nunca. Nem quando devia.
 
-A Koneko olhou para o cavaleiro de novo. Depois, sem pensar muito, fez a única coisa que veio na cabeça. Abaixou a cabeça também. Uma reverência pequena, curta, do jeito que se faz no Japão para alguém mais velho.
+Koneko voltou a olhar para o elmo inclinado. Acabou agradecendo como faria no Japão diante de alguém mais velho, com uma reverência breve e respeitosa.
 
-As duas luzes vermelhas dentro do capacete piscaram uma vez.
+As duas luzes piscaram uma vez.
 
-E o Igris levantou, deu um passo para trás e afundou de novo na sombra do Jin-Woo, como quem afunda num lago. A sombra voltou ao tamanho normal. Encostada na parede. Quieta. Como qualquer sombra.
+Igris se ergueu, recuou um passo e afundou na sombra de Jin-Woo como se entrasse num lago. A mancha escura se recolheu até voltar a acompanhar os contornos do rapaz.
 
-O corredor ficou silencioso de novo.
+O corredor tornou a ficar em silêncio.
 
 **Koneko:**
 
@@ -170619,9 +170623,9 @@ O corredor ficou silencioso de novo.
 
 — Sempre.
 
-A Koneko olhou para a sombra no chão. Depois, devagar, deu dois passos e sentou do lado do Jin-Woo, encostada na parede também. Não perto. Com um espaço entre os dois. Mas sentou.
+De olho na sombra, Koneko avançou dois passos e se sentou de costas para a parede, deixando algum espaço entre ela e Jin-Woo.
 
-Ficaram um tempo assim, quietos, olhando para o corredor escuro.
+Ficaram assim por um tempo, contemplando o corredor escuro.
 
 **Koneko:**
 
@@ -170635,19 +170639,19 @@ Ficaram um tempo assim, quietos, olhando para o corredor escuro.
 
 — É triste. Mas não é ruim.
 
-O Jin-Woo não respondeu. Mas a Koneko viu, pelo canto do olho, ele abaixar a cabeça um pouco. Como quem ouviu uma coisa que não ouvia fazia muito tempo.
+Pelo canto do olho, Koneko viu Jin-Woo baixar um pouco a cabeça, como se fizesse muito tempo que ninguém lhe dizia algo assim.
 
 ### Doce
 
-Depois de um tempo, o Jin-Woo enfiou a mão no bolso da jaqueta e tirou um pacotinho.
+Passado um tempo, Jin-Woo tirou um pacotinho do bolso da jaqueta.
 
-Doce. De chocolate. Daqueles da loja de conveniência do lado da estação de Kuoh.
+Koneko reconheceu a embalagem. Era um doce de chocolate da loja de conveniência ao lado da estação de Kuoh.
 
 **Jin-Woo:**
 
 — Quer?
 
-A Koneko olhou para o pacote. Depois para ele.
+Ela olhou do pacote para o rosto dele.
 
 **Koneko:**
 
@@ -170661,27 +170665,27 @@ A Koneko olhou para o pacote. Depois para ele.
 
 — Sua irmã está aqui?
 
-O Jin-Woo ficou quieto um instante.
+O rapaz demorou um instante a responder.
 
 **Jin-Woo:**
 
-— Não. Ela está em casa. Na minha casa. Longe.
+— Não. Ficou em casa. Na minha casa, bem longe daqui.
 
 **Koneko:**
 
 — Então para que o segundo?
 
-Ele olhou para o pacote na mão.
+Jin-Woo virou o pacote entre os dedos.
 
 **Jin-Woo:**
 
 — Costume.
 
-A Koneko pegou o doce. Abriu. Comeu um pedaço. Depois, sem dizer nada, quebrou o resto no meio e deu metade de volta para ele.
+Koneko aceitou o doce, desembrulhou-o e deu uma mordida. Em silêncio, partiu o que restava em dois e devolveu metade a Jin-Woo.
 
-O Jin-Woo olhou para a metade do doce na mão dele um tempo. Depois comeu.
+Ele ficou um tempo olhando para o pedaço que recebera. Depois provou.
 
-Quando o Kiba achou a Koneko, meia hora depois, seguindo a luzinha verde da pulseira no mapa que o Price tinha mostrado, ela estava sentada no corredor escuro do lado do rapaz quieto do terceiro ano, os dois comendo doce de chocolate em silêncio.
+Meia hora depois, Kiba encontrou os dois sentados no chão do corredor escuro, comendo chocolate em silêncio. Tinha seguido o pontinho verde da pulseira de Koneko no mapa que Price lhe mostrara.
 
 **Kiba:**
 
@@ -170691,7 +170695,7 @@ Quando o Kiba achou a Koneko, meia hora depois, seguindo a luzinha verde da puls
 
 — Já vou.
 
-Ela levantou. Bateu a poeira da saia. Olhou para o Jin-Woo.
+Koneko se levantou, sacudiu a poeira da saia e se voltou para Jin-Woo.
 
 **Koneko:**
 
@@ -170701,9 +170705,9 @@ Ela levantou. Bateu a poeira da saia. Olhou para o Jin-Woo.
 
 — Obrigado pela metade.
 
-A Koneko foi andando com o Kiba pelo corredor. No meio do caminho, ela virou para trás uma vez. O Jin-Woo ainda estava lá, sentado. E, na parede do lado dele, a sombra do cavaleiro estava de pé de novo, por um instante só, fazendo uma reverência pequena na direção dela.
+Já ia a meio caminho com Kiba quando olhou para trás. Jin-Woo continuava sentado. Na parede ao lado dele, por um breve instante, a sombra do cavaleiro tornou a se erguer e fez uma pequena reverência em sua direção.
 
-Depois sumiu.
+Depois desapareceu.
 
 **Kiba:**
 
@@ -170713,7 +170717,7 @@ Depois sumiu.
 
 — Um amigo.
 
-O Kiba olhou para ela de lado. A Koneko não costumava chamar ninguém de amigo assim, de cara.
+Kiba lançou um olhar de esguelha à companheira. Koneko raramente chamava alguém de amigo tão depressa.
 
 **Kiba:**
 
@@ -170725,15 +170729,15 @@ O Kiba olhou para ela de lado. A Koneko não costumava chamar ninguém de amigo 
 
 ### Os caçadores
 
-O corredor escuro não ficou escuro muito tempo.
+Pouco antes de Kiba chegar, enquanto os dois ainda dividiam o chocolate, Koneko descobrira que aquele corredor não ficava sempre às escuras.
 
-Do outro lado, de onde a Koneko tinha vindo, uma luz acendeu. Depois outra. E vozes. Altas. Em inglês, em chinês, em coreano, em alemão, tudo misturado.
+Na ponta por onde ela entrara, as luzes foram se acendendo uma a uma. Um coro de vozes misturava inglês, chinês, coreano e alemão.
 
 **Thomas Andre:**
 
 — JIN-WOO! Você sumiu do treino de novo!
 
-Um homem enorme. Maior que o Leo. Loiro, de cabelo curto, de regata, com os braços do tamanho das pernas da Koneko. Ele entrou no corredor falando alto, de mãos abertas, e parou quando viu a Koneko sentada do lado do Jin-Woo, com o doce na mão.
+À frente do grupo vinha um loiro de cabelo curto e regata, maior até que Leo, com braços da grossura das pernas de Koneko. Avançou de mãos abertas e só parou de gritar quando viu a menina sentada ao lado de Jin-Woo, doce na mão.
 
 **Thomas Andre:**
 
@@ -170751,11 +170755,13 @@ Um homem enorme. Maior que o Leo. Loiro, de cabelo curto, de regata, com os bra�
 
 — Ela não se perdeu. Gostei dela.
 
-Atrás dele, entraram outros. Cinco. Todos diferentes. Um homem alto, magro, de cabelo preto e cara séria, com uma postura de quem nunca relaxa, que o Thomas apresentou como Liu Zhigang e que não disse nada. Um homem mais velho, de terno, de cabelo grisalho, educado, que fez uma reverência pequena para a Koneko e disse que se chamava Christopher Reed. Um alemão de óculos, de jaqueta de couro, sorridente, o Lennart. Um coreano de barba curta e olhos amarelados, que olhou para a Koneko de um jeito estranho, como um bicho olha para outro bicho, e disse que se chamava Baek Yoonho. E outro coreano, de óculos e cabelo arrumado, que cumprimentou o Jin-Woo como quem cumprimenta um chefe e se chamava Choi Jong-In.
+Outros cinco vieram atrás de Thomas. O primeiro, alto e magro, de cabelo preto, parecia incapaz de relaxar um músculo. Thomas o apresentou como Liu Zhigang. Ele não disse uma palavra. Christopher Reed, um senhor grisalho de terno, saudou Koneko com uma reverência cortês. Lennart, o alemão de óculos e jaqueta de couro, abriu um sorriso.
+
+Os dois últimos eram coreanos. Baek Yoonho, de barba curta e olhos amarelados, examinou Koneko como um bicho diante de outro. Choi Jong-In, de óculos e cabelo bem penteado, cumprimentou Jin-Woo com a deferência que se reserva a um chefe.
 
 **Thomas Andre:**
 
-— SIERRA. A gente caça. Cada um de nós tem a sua guilda. Somos mais de mil, lá embaixo, nos alojamentos do trinta. Mas o mais forte é esse aqui, que fica sentado no escuro comendo doce.
+— SIERRA. Somos caçadores. Cada um tem sua guilda. Lá embaixo, nos alojamentos do trinta, somos mais de mil. E o mais forte de todos é esse aí sentado no escuro comendo doce.
 
 **Jin-Woo:**
 
@@ -170769,7 +170775,7 @@ Atrás dele, entraram outros. Cinco. Todos diferentes. Um homem alto, magro, de 
 
 — Hoje é diferente.
 
-O Baek Yoonho agachou na frente da Koneko. Cheirou o ar. A Koneko cheirou de volta, sem querer.
+Baek Yoonho se agachou à frente de Koneko e farejou o ar. Sem perceber, ela fez o mesmo.
 
 **Baek Yoonho:**
 
@@ -170783,15 +170789,15 @@ O Baek Yoonho agachou na frente da Koneko. Cheirou o ar. A Koneko cheirou de vol
 
 — Eu sou de tigre. Mais ou menos. A gente se entende pelo nariz.
 
-A Koneko olhou para ele um tempo. Depois, devagar, partiu o doce dela no meio e deu metade para ele.
+Depois de encará-lo por alguns instantes, Koneko dividiu o pedaço de chocolate que lhe restava e ofereceu metade a Baek.
 
-O Baek Yoonho pegou, sério, como quem recebe uma coisa importante.
+Ele aceitou com a solenidade de quem recebe algo precioso.
 
 **Baek Yoonho:**
 
 — Obrigado.
 
-O Thomas Andre olhou para aquilo. Olhou para o Jin-Woo.
+Thomas se voltou para Jin-Woo, impressionado.
 
 **Thomas Andre:**
 
@@ -170805,25 +170811,25 @@ O Thomas Andre olhou para aquilo. Olhou para o Jin-Woo.
 
 — Então são dois. Isso é um recorde.
 
-A Koneko ficou vermelha. Pela primeira vez desde que tinha subido a rampa, ficou vermelha na frente de alguém. E não se levantou para ir embora.
+Pela primeira vez desde que descera a rampa do avião, Koneko sentiu o rosto esquentar na frente de alguém. Mesmo assim, continuou sentada.
 
 ### O balanço
 
-A Asia achou a Ellie na estufa.
+Na estufa, Asia encontrou Ellie quando menos esperava.
 
-Não tinha procurado. Tinha ido com a Misha regar as flores pequenas e brancas da escola, as do miolo amarelo, e, quando chegou no canteiro, tinha uma menina sentada na beira dele, de pernas cruzadas, mexendo na terra com um graveto.
+Tinha ido com Misha regar as flores da escola, aquelas pequenas, brancas, de miolo amarelo. À beira do canteiro, uma menina de pernas cruzadas remexia a terra com um graveto.
 
-Cabelo castanho-claro, preso de qualquer jeito. Uns dez anos. De short e camiseta. Com a fita rosa amarrada no pulso, a mesma do parquinho.
+Devia ter uns dez anos. Usava short e camiseta, o cabelo castanho-claro preso de qualquer jeito. No pulso, a mesma fita rosa do parquinho.
 
-A menina levantou a cabeça. Viu a Asia. E abriu um sorriso enorme.
+Ao levantar os olhos e ver Asia, a menina abriu um sorriso enorme.
 
 **Ellie:**
 
 — Asia-nee!
 
-Ela levantou tão rápido que o graveto voou. Correu e abraçou a Asia pela cintura, do jeito que tinha abraçado no parquinho, na última tarde antes das férias.
+Levantou-se tão depressa que o graveto voou. Correu para abraçar Asia pela cintura, como fizera no parquinho na última tarde antes das férias.
 
-A Asia abraçou de volta. Rindo.
+Rindo, Asia a apertou nos braços.
 
 **Asia:**
 
@@ -170839,19 +170845,19 @@ A Asia abraçou de volta. Rindo.
 
 **Ellie:**
 
-— Eu descia para o parquinho. Pela casa pequena. O Arthur deixava se a Tessia fosse junto.
+— Eu descia pela casa pequena. O Arthur deixava, desde que a Tessia fosse junto.
 
-A Asia parou.
+Asia parou de rir.
 
 **Asia:**
 
 — O Arthur.
 
-Ela pensou no chá na sala do capitão. No rapaz ruivo de pé na janela, com o dragão pequeno no ombro. Nos olhos dele, que eram parecidos com os da menina do parquinho. Ela tinha pensado naquilo durante o chá inteiro. E não tinha tido coragem de perguntar.
+Lembrou-se do ruivo junto à janela da sala do capitão, um pequeno dragão no ombro. Passara o chá inteiro tentando decidir se tinha coragem de perguntar por que os olhos dele se pareciam tanto com os da menina do parquinho.
 
 **Asia:**
 
-— O seu irmão. O ruivo do intercâmbio. É o Arthur-san. O que comanda a equipe que foi para a nossa escola.
+— Então o seu irmão é o Arthur-san, o ruivo do intercâmbio! Ele comanda a equipe que foi pra nossa escola.
 
 **Ellie:**
 
@@ -170865,13 +170871,13 @@ Ela pensou no chá na sala do capitão. No rapaz ruivo de pé na janela, com o d
 
 — Ele não comanda nem a hora que eu vou dormir.
 
-A Asia riu. Abraçou a menina de novo.
+Asia caiu na risada e puxou Ellie para outro abraço.
 
 **Ellie:**
 
 — Ele não fala muito de mim para os outros. Diz que é para me proteger. Eu acho que é porque eu falo demais.
 
-A Misha, que estava do lado, regando as flores, riu baixinho.
+Ao lado delas, Misha regava as flores. Asia a ouviu rir baixinho.
 
 **Misha:**
 
@@ -170883,33 +170889,33 @@ A Misha, que estava do lado, regando as flores, riu baixinho.
 
 ### O irmão mais velho
 
-As duas sentaram na beira do canteiro. A Ellie mostrou as flores que tinha plantado. Mostrou uma minhoca. Mostrou um buraco na terra onde ela jurava que morava um bicho que ninguém nunca tinha visto.
+Sentadas à beira do canteiro, as duas fizeram um inventário das descobertas de Ellie. As flores que ela mesma plantara, uma minhoca, um buraco onde a menina jurava morar um bicho que ninguém jamais vira.
 
-A Asia ouviu tudo. Sorrindo. Do jeito que sempre ouvia as crianças da igreja, antes.
+Asia ouviu tudo com o mesmo sorriso que reservava, antigamente, às histórias das crianças da igreja.
 
 **Asia:**
 
 — Ellie-chan. Como é ter o Arthur-san como irmão?
 
-A Ellie pensou. Mexeu na terra com o dedo.
+Ellie remexeu a terra com o dedo enquanto pensava.
 
 **Ellie:**
 
-— É chato às vezes. Ele é muito sério. Ele se preocupa com tudo. Quando eu era pequena, ele sumiu um tempão. Todo mundo achou que... que ele não ia voltar.
+— Às vezes é chato. Ele leva tudo a sério, se preocupa com tudo. Quando eu era pequena, ele sumiu por tanto tempo que todo mundo achou que... que ele não ia voltar.
 
-Ela parou de mexer na terra.
+O dedo parou de riscar a terra.
 
 **Ellie:**
 
 — Mas ele voltou. Ele sempre volta. Ele prometeu.
 
-A Asia olhou para ela. Para a linha verde na manga.
+O olhar de Asia desceu da linha verde na manga da menina até o pulso.
 
 **Asia:**
 
 — Essa fita. Você usava no parquinho.
 
-A Ellie olhou para o pulso. A fita rosa mexeu sozinha. Um pouco. Como um bicho que acorda.
+Ellie baixou os olhos. A fita rosa se mexeu sozinha, de leve, como um bichinho despertando.
 
 **Ellie:**
 
@@ -170921,23 +170927,23 @@ A Ellie olhou para o pulso. A fita rosa mexeu sozinha. Um pouco. Como um bicho q
 
 **Ellie:**
 
-— O Arthur tem uma igual. Gêmea da minha. Quando eu aperto a minha, ele sente.
+— O Arthur tem a gêmea dessa aqui. Quando aperto a minha, ele sente.
 
-Ela apertou a fita duas vezes. Devagar.
+Devagar, Ellie deu dois apertões na fita.
 
 **Ellie:**
 
 — Assim. Duas vezes quer dizer "estou bem".
 
-Os olhos dela, que eram castanhos como os do Arthur, ficaram mais sérios por um instante. Muito mais sérios do que devia ter uma menina de dez anos.
+Os olhos castanhos, tão parecidos com os de Arthur, ganharam uma seriedade que Asia não esperava encontrar no rosto de uma menina de dez anos.
 
 **Ellie:**
 
 — Teve uma época em que eu apertava todo dia e ninguém apertava de volta.
 
-A Asia não perguntou mais nada. Só pegou a mão da Ellie e segurou.
+Asia guardou as perguntas para si e tomou a mão de Ellie entre as suas.
 
-A Ellie apertou de volta. E, depois de um tempo, voltou a sorrir.
+Dessa vez foi a mão de Asia que a menina apertou. Aos poucos, o sorriso voltou.
 
 **Ellie:**
 
@@ -170945,11 +170951,11 @@ A Ellie apertou de volta. E, depois de um tempo, voltou a sorrir.
 
 ### O Elijah
 
-Um rapaz apareceu no caminho da estufa, entre as árvores de folha roxa.
+Entre as árvores de folhas roxas surgiu um rapaz que devia ter a idade de Arthur.
 
-Mais ou menos da idade do Arthur. Cabelo preto, liso, olhos escuros. Com um livro debaixo do braço e uma fita rosa no pulso, parecida com a da Ellie.
+Tinha cabelos pretos e lisos, olhos escuros e um livro debaixo do braço. No pulso usava uma fita rosa parecida com a de Ellie.
 
-Ele parou quando viu a Ellie com a Asia.
+Ao ver as duas juntas, parou no caminho.
 
 **Elijah:**
 
@@ -170967,7 +170973,7 @@ Ele parou quando viu a Ellie com a Asia.
 
 — A Asia-nee é mais importante que matemática.
 
-O rapaz suspirou. Um suspiro de quem já tinha tido essa conversa muitas vezes. Depois olhou para a Asia e fez uma reverência educada.
+Pelo suspiro do rapaz, aquela discussão era antiga. Ele se inclinou numa reverência educada para Asia.
 
 **Elijah:**
 
@@ -170989,7 +170995,7 @@ O rapaz suspirou. Um suspiro de quem já tinha tido essa conversa muitas vezes. 
 
 — Porque ela não para de falar de você.
 
-A Ellie ficou vermelha.
+Ellie corou.
 
 **Ellie:**
 
@@ -170999,11 +171005,11 @@ A Ellie ficou vermelha.
 
 — É verdade. Ela contou para o refeitório inteiro que a moça loira do parquinho sabia rezar de um jeito que fazia o joelho ralado parar de doer.
 
-A Asia olhou para a Ellie. A Ellie escondeu o rosto nas mãos.
+Bastou Asia olhar para Ellie e a menina escondeu o rosto nas mãos.
 
-No primeiro dia no parquinho, semanas atrás, a Ellie tinha caído e ralado o joelho. E a Asia, sem pensar, tinha posto a mão em cima. Uma luzinha verde, pequena, só um instante. E o joelho tinha parado de doer.
+Semanas antes, no primeiro dia no parquinho, Ellie caíra e ralara o joelho. Por instinto, Asia cobrira o ferimento com a mão. Um breve clarão verde e a dor passara.
 
-A Asia tinha achado que a menina tinha pensado que era um truque. Uma lanterna na mão. Uma coisa de criança.
+Sempre achara que a menina tivesse tomado aquela luz por um truque qualquer, uma lanterninha escondida na palma da mão.
 
 **Asia:**
 
@@ -171013,9 +171019,9 @@ A Asia tinha achado que a menina tinha pensado que era um truque. Uma lanterna n
 
 — Sabia. Mas eu não contei para ninguém da escola. Só para o pessoal daqui. Daqui pode.
 
-A Asia riu. Baixinho. E abraçou a Ellie de novo.
+Com uma risada baixa, Asia abraçou Ellie mais uma vez.
 
-O Elijah esperou, educado, com o livro debaixo do braço, até as duas se soltarem. Depois estendeu a mão para a Ellie.
+De livro debaixo do braço, Elijah esperou pacientemente pelo fim do abraço antes de oferecer a mão a Ellie.
 
 **Elijah:**
 
@@ -171029,7 +171035,7 @@ O Elijah esperou, educado, com o livro debaixo do braço, até as duas se soltar
 
 — Eu não sou o Arthur. Eu não prometo. Mas eu deixo.
 
-A Ellie pegou a mão dele. No caminho, virou e acenou para a Asia com o braço inteiro, igual ao Leo no refeitório.
+Ellie aceitou a mão dele. Já no caminho, virou-se e acenou com o braço inteiro, igualzinho a Leo no refeitório.
 
 **Ellie:**
 
@@ -171041,25 +171047,25 @@ A Ellie pegou a mão dele. No caminho, virou e acenou para a Asia com o braço i
 
 ### O homem da árvore
 
-Enquanto a Ellie estava na aula, a Asia ficou andando pela estufa.
+Enquanto Ellie estava na aula, Asia aproveitou para explorar a estufa.
 
-Era maior do que ela tinha visto da primeira vez. Tinha uma parte com flores da Terra, as da escola, e uma parte com plantas de outros lugares. Árvores de folha roxa. Arbustos que brilhavam fraco no escuro. Uma flor azul, enorme, que se fechava quando alguém passava perto e abria de novo depois.
+Era bem maior do que parecera na primeira visita. Para além das flores da Terra, entre elas as da escola, cresciam árvores de folhas roxas e arbustos que emitiam um brilho fraco nos cantos escuros. Uma enorme flor azul se fechou à passagem de Asia e tornou a se abrir assim que ela se afastou.
 
-E, no fundo, sentado no chão, encostado no tronco de uma árvore muito velha, muito grossa, de folha verde-escura, um homem.
+No fundo da estufa, um homem descansava contra o tronco grosso de uma árvore muito antiga, de folhagem verde-escura.
 
-O careca. O do hangar. O da tatuagem vermelha atravessando o rosto e o corpo. Sentado de pernas cruzadas, de mãos no colo, de olhos fechados. Quieto como uma pedra.
+Asia reconheceu o homem careca do hangar pela tatuagem vermelha que lhe cruzava o rosto e o corpo. Sentado de pernas cruzadas, mãos no colo e olhos fechados, parecia talhado em pedra.
 
-A Asia parou. Lembrou do que o Issei tinha contado. Que o dragão do braço dele tinha medo daquele homem. Que o dragão tinha dito que ele matou deuses.
+Lembrou-se do que Issei lhe contara. Até o dragão que morava no braço dele tinha medo daquele homem. Segundo o dragão, ele matara deuses.
 
-Ela não foi embora. Ela não sabia por quê. Ela só ficou parada, olhando.
+Asia não soube explicar a si mesma por que continuou ali.
 
-O homem abriu os olhos.
+Kratos abriu os olhos.
 
 **Kratos:**
 
 — Você está com medo.
 
-A voz era funda. Rouca. Lenta. Como uma pedra rolando.
+A voz grave e rouca veio devagar, com o rumor de pedra rolando.
 
 **Asia:**
 
@@ -171069,13 +171075,13 @@ A voz era funda. Rouca. Lenta. Como uma pedra rolando.
 
 — Então por que não foi embora?
 
-A Asia pensou.
+Só ao tentar responder Asia entendeu por que tinha ficado.
 
 **Asia:**
 
 — Porque o senhor estava sozinho.
 
-O Kratos olhou para ela um tempo. Depois fechou os olhos de novo.
+Kratos a examinou por alguns instantes e fechou os olhos de novo.
 
 **Kratos:**
 
@@ -171089,7 +171095,7 @@ O Kratos olhou para ela um tempo. Depois fechou os olhos de novo.
 
 — Pode sentar.
 
-A Asia sentou. Longe. No banco de pedra do outro lado do caminho. Os dois ficaram quietos um tempo. A flor azul abria e fechava.
+Asia escolheu o banco de pedra do outro lado do caminho, a uma distância respeitosa. No silêncio entre os dois, a flor azul se abria e se fechava.
 
 **Asia:**
 
@@ -171107,13 +171113,13 @@ A Asia sentou. Longe. No banco de pedra do outro lado do caminho. Os dois ficara
 
 — Do lugar, não. De quem estava lá.
 
-A Asia não perguntou quem. Ela conhecia aquele tom. Era o tom do Price na sala quieta. O tom do Arthur falando do mundo dele. O tom de todo mundo daquela nave quando falava de casa.
+Asia não perguntou de quem. Era assim que as pessoas naquela nave falavam de casa. Pensou em Arthur, tão longe do mundo dele. Até no silêncio de Price, na sala da claraboia, ela sentira algo parecido.
 
 **Asia:**
 
 — Eu posso rezar por eles. Se o senhor quiser.
 
-O Kratos abriu os olhos de novo. Olhou para ela de um jeito que ela não soube ler. Não era bravo. Era cansado. E, embaixo do cansado, uma coisa parecida com surpresa.
+Quando Kratos reabriu os olhos, Asia teve dificuldade em decifrar a expressão dele. Por baixo do cansaço, pareceu distinguir um traço de surpresa.
 
 **Kratos:**
 
@@ -171131,19 +171137,21 @@ O Kratos abriu os olhos de novo. Olhou para ela de um jeito que ela não soube l
 
 — Então eu rezo de qualquer jeito. Se ninguém ouvir, pelo menos eu disse.
 
-O Kratos ficou quieto muito tempo. Tanto tempo que a Asia achou que ele tinha dormido.
+O silêncio durou tanto que Asia chegou a pensar que Kratos tivesse adormecido.
 
 **Kratos:**
 
 — Reza.
 
-Só isso. E fechou os olhos.
+E tornou a fechar os olhos.
 
-A Asia juntou as mãos ali mesmo, no banco de pedra, e rezou. Por gente que ela não conhecia, num lugar que ela não sabia onde ficava, porque um homem que matou deuses tinha dito "reza". Quando ela abriu os olhos, o Kratos ainda estava de olhos fechados. Mas as mãos dele, no colo, tinham se juntado também. Não do jeito dela. Do jeito dele. Uma por cima da outra.
+Ali no banco de pedra, Asia juntou as mãos e rezou por desconhecidos de um lugar que nem saberia apontar no mapa, a pedido de um homem que matara deuses.
 
-Depois a Ellie chamou do outro lado da estufa, e a Asia levantou, e fez uma reverência pequena para o homem da árvore, e foi.
+Quando abriu os olhos, os de Kratos continuavam fechados. No colo, ele também juntara as mãos. À maneira dele, uma sobre a outra.
 
-Kratos abriu os olhos quando ela sumiu entre as plantas. O Slayer estava parado no caminho, com duas canecas de metal na mão. Estendeu uma.
+Do outro lado da estufa, Ellie chamou por ela. Asia se ergueu, fez uma pequena reverência ao homem sob a árvore e seguiu a voz da menina.
+
+Assim que Asia desapareceu entre as plantas, Kratos abriu os olhos. Slayer esperava no caminho com duas canecas de metal. Estendeu uma a ele.
 
 **Slayer:**
 
@@ -171157,7 +171165,7 @@ Kratos abriu os olhos quando ela sumiu entre as plantas. O Slayer estava parado 
 
 — Eu sei. Se não quiser, fico com as duas. Só não diga que invadi o seu momento de paz para cumprir uma missão diplomática da estufa.
 
-Kratos pegou a caneca. Provou. Não reclamou, o que naquela nave já valia como elogio.
+Kratos aceitou a caneca. Provou o chá e não reclamou. Naquela nave, isso já valia por um elogio.
 
 **Slayer:**
 
@@ -171171,19 +171179,19 @@ Kratos pegou a caneca. Provou. Não reclamou, o que naquela nave já valia como 
 
 — Você podia ter pedido companhia. Eu estava na ponte com uma pilha de relatórios, procurando uma desculpa para descer.
 
-Kratos olhou para ele por cima da caneca.
+Por cima da caneca, Kratos o encarou.
 
 **Kratos:**
 
 — E você podia sentar na sala comum.
 
-O capacete inclinou um pouco. O Slayer soltou um som baixo, quase uma risada.
+O capacete se inclinou um pouco. De dentro dele veio um som baixo, quase uma risada.
 
 **Slayer:**
 
-— Toque justo. A sala comum pode esperar; os relatórios, infelizmente, também.
+— Bem lembrado. A sala comum pode esperar. Os relatórios, infelizmente, também.
 
-Ficaram em silêncio por alguns instantes. O Slayer não tentou preencher o espaço; sabia quando uma conversa já tinha dito o bastante.
+Por alguns instantes, nenhum dos dois falou. Slayer sabia quando já tinha dito o suficiente.
 
 **Kratos:**
 
@@ -171201,29 +171209,29 @@ Ficaram em silêncio por alguns instantes. O Slayer não tentou preencher o espa
 
 — Confio.
 
-Kratos olhou para a caneca. Dessa vez, bebeu de novo.
+Kratos baixou os olhos para o chá e tomou outro gole.
 
 ### O balanço de novo
 
-A Asia esperou.
+Asia tinha cumprido a promessa de esperar.
 
-Esperou na estufa, ajudando a Misha com as flores. Esperou na beira do canteiro, mexendo na terra com o graveto que a Ellie tinha largado. E, perto das três da tarde, a Ellie voltou correndo pelo caminho, sozinha, com um caderno debaixo do braço.
+Antes de chegar à árvore de Kratos, ajudara Misha com as flores e passara um tempo à beira do canteiro, riscando a terra com o graveto esquecido por Ellie. Eram quase três horas quando ouvira o chamado. Agora a menina corria sozinha ao encontro dela, caderno debaixo do braço.
 
 **Ellie:**
 
 — Acabou! Vem!
 
-Ela puxou a Asia pela mão. Para o fundo da estufa. Para um lugar onde a Asia ainda não tinha ido, depois das árvores de folha roxa.
+Puxou Asia pela mão até um recanto que ela ainda não conhecia, além das árvores de folhas roxas.
 
-Ali, pendurado num galho grosso de uma árvore enorme, tinha um balanço.
+Do galho grosso de uma árvore imensa pendia um balanço.
 
-Um balanço simples. Uma tábua de madeira e duas cordas. Igual ao do parquinho de Kuoh.
+Uma tábua de madeira, duas cordas. Igualzinho ao do parquinho de Kuoh.
 
 **Ellie:**
 
 — O Arthur fez. Quando eu disse que sentia falta do parquinho nas férias.
 
-A Asia olhou para o balanço. Para as cordas novas, ainda claras. Para a tábua lixada à mão.
+As cordas ainda tinham a cor clara de novas. Asia reconheceu na tábua o cuidado de quem a lixara à mão.
 
 **Asia:**
 
@@ -171233,9 +171241,9 @@ A Asia olhou para o balanço. Para as cordas novas, ainda claras. Para a tábua 
 
 — Anteontem. Ele ficou acordado de noite. Achou que eu não vi.
 
-A Ellie sentou no balanço. A Asia foi para trás dela e empurrou. Devagar. Depois mais alto. A Ellie riu, com as tranças voando, e a luz amarela da estufa batia no rosto dela.
+Ellie se acomodou na tábua e Asia começou a empurrá-la. Devagar no começo, depois cada vez mais alto. As tranças voavam e, a cada volta, a luz amarela da estufa iluminava o rosto risonho de Ellie.
 
-Lá de cima, de uma passarela de metal que corria por cima das árvores, o Arthur olhava. A Sylvie, no ombro dele, mexia a cauda devagar.
+Na passarela de metal acima das copas, Arthur acompanhava o vaivém do balanço. Em seu ombro, Sylvie movia a cauda devagar.
 
 *Ela está contente*, disse a Sylvie.
 
@@ -171247,11 +171255,11 @@ Lá de cima, de uma passarela de metal que corria por cima das árvores, o Arthu
 
 *Então por que fez escondido?*
 
-O Arthur ficou olhando a irmã subir e descer no balanço, empurrada por uma moça de cabelo loiro que rezava de um jeito que fazia joelho ralado parar de doer.
+Arthur viu a irmã subir mais uma vez, embalada por uma moça loira que sabia rezar de um jeito que fazia joelho ralado parar de doer.
 
 *Porque é mais bonito quando a pessoa finge que não viu.*
 
-A Sylvie não respondeu. Mas encostou a cabeça no rosto dele. Do jeito que fazia quando concordava e não queria dizer.
+Sylvie encostou a cabeça na bochecha dele. Era o que fazia quando concordava e não queria admitir.
 
 <!-- fim do capítulo 37 -->
 
@@ -171259,13 +171267,13 @@ A Sylvie não respondeu. Mas encostou a cabeça no rosto dele. Do jeito que fazi
 
 ### A pergunta do Kiba
 
-Foi o Kiba quem perguntou, no café da manhã do sétimo dia.
+Kiba aguentou até o café da manhã do sétimo dia.
 
 **Kiba:**
 
 — Capitão. Posso fazer uma pergunta que está me incomodando faz um mês?
 
-O Price estava passando manteiga no pão. Não levantou o olho.
+Price continuou passando manteiga no pão, sem erguer os olhos.
 
 **Price:**
 
@@ -171281,9 +171289,9 @@ O Price estava passando manteiga no pão. Não levantou o olho.
 
 **Kiba:**
 
-— Eu contei. Na primeira semana. Eu fiquei na esquina, de manhã, e contei quantas pessoas saíam de lá para a escola. Sessenta e oito. Todo dia. A casa tem dois andares. Três quartos, no máximo. Talvez quatro.
+— Na primeira semana eu ficava na esquina de manhã, contando quantas pessoas saíam de lá pra escola. Sessenta e oito, capitão. Todo dia. Em dois andares, aquela casa deve ter uns três quartos. Quatro, se tanto.
 
-O Price deu uma mordida no pão.
+Price mordeu o pão.
 
 **Kiba:**
 
@@ -171297,7 +171305,7 @@ O Price deu uma mordida no pão.
 
 — Então como?
 
-O Price terminou o pão. Limpou a boca com o guardanapo. Pegou a xícara de chá.
+Kiba teve de esperar que o capitão acabasse de comer, passasse o guardanapo na boca e pegasse a xícara de chá.
 
 **Price:**
 
@@ -171305,25 +171313,25 @@ O Price terminou o pão. Limpou a boca com o guardanapo. Pegou a xícara de chá
 
 ### O salão das bandeiras
 
-O trenzinho não foi direto.
+Para surpresa de Kiba, a primeira parada do trenzinho ainda não tinha nada a ver com a casa.
 
-Price desviou o trenzinho para uma estação desconhecida: *OSCAR*.
+Price escolhera uma estação que nenhum deles conhecia. *OSCAR*.
 
 **Price:**
 
-— Uma parada. Rápida. Vocês vão passar por aqui um dia de qualquer jeito. Melhor que seja comigo.
+— Vamos fazer uma parada rápida. Mais cedo ou mais tarde vocês iam passar por aqui. Melhor que seja comigo.
 
-As portas abriram para um salão.
+Pelas portas abertas, Issei viu primeiro as bandeiras.
 
-Era um salão de pedra alto como uma catedral, com bandeiras entre as colunas.
+Pendiam entre as colunas de um salão de pedra alto como uma catedral.
 
-Havia espadas, raios, lobos, punhos, dragões e corvos bordados no tecido. No fim, sozinha, uma bandeira prateada trazia um livro e uma espada.
+No tecido, distinguiu espadas, raios, lobos, punhos, dragões e corvos bordados. Bem no fim, separada das demais, uma bandeira prateada trazia um livro e uma espada.
 
-E, embaixo das bandeiras, gente.
+Então baixou os olhos.
 
-Homens de armadura, com mais de dois metros e meio, ocupavam o espaço sob cada bandeira. Alguns rezavam; outros limpavam armas. Todos ficaram em silêncio quando o trenzinho abriu as portas.
+Sob cada bandeira havia homens de armadura com mais de dois metros e meio de altura. Alguns rezavam, outros limpavam armas. A chegada do trenzinho fez o salão inteiro se calar.
 
-O grupo da Rias parou na porta do trenzinho. Ninguém conseguiu dar o primeiro passo.
+Ninguém no grupo de Rias se animou a cruzar a soleira.
 
 **Xenovia (num sussurro):**
 
@@ -171331,25 +171339,25 @@ O grupo da Rias parou na porta do trenzinho. Ninguém conseguiu dar o primeiro p
 
 **Price:**
 
-— Mais ou menos. É o lugar deles. A OSCAR. Eles vêm de um mundo onde a guerra nunca acaba. Faz dez mil anos que não acaba. Cada bandeira é uma legião. Cada legião tem milhares.
+— Quase isso. É o lugar da OSCAR. No mundo deles, a guerra já dura dez mil anos. Cada bandeira representa uma legião. E em cada legião há milhares deles.
 
-O Titus, o gigante azul do hangar, estava debaixo da bandeira azul, de pé. Ele viu o grupo na porta. Não sorriu. Mas fez uma coisa que o Issei não esperava: bateu o punho fechado no peito, uma vez, com um barulho de metal que ecoou pelo salão inteiro.
+Sob a bandeira azul, Issei reconheceu Titus, o gigante do hangar. Ao vê-los parados na porta, Titus os saudou sem um sorriso. Bateu uma única vez com o punho fechado no peito. O som do metal reverberou entre as colunas.
 
-Todos os outros gigantes, debaixo de todas as bandeiras, viraram a cabeça para a porta ao mesmo tempo.
+De uma ponta à outra do salão, todos os rostos se voltaram para os visitantes ao mesmo tempo.
 
-A Asia segurou a mão do Issei com tanta força que doeu.
+A mão de Asia apertou a de Issei até doer.
 
-E então um homem saiu de trás da bandeira azul. Maior que o Titus. Maior que todos. De armadura azul e dourada, sem capacete, de cabelo claro, de rosto que parecia esculpido em pedra por alguém que gostava muito de pedra. Ele olhou para o grupo. Para a Rias, demorado.
+De trás da bandeira azul saiu um homem ainda maior que Titus, maior que qualquer outro ali. A armadura azul e dourada deixava a cabeça descoberta. Tinha cabelos claros e feições que pareciam talhadas na própria pedra do salão. Ao percorrer o grupo com os olhos, deteve-se em Rias.
 
-Não disse nada. Inclinou a cabeça. Um centímetro.
+Sem uma palavra, inclinou a cabeça um centímetro.
 
-E todos os gigantes do salão, debaixo de todas as bandeiras, inclinaram a cabeça também.
+Sob todas as bandeiras, os gigantes repetiram o gesto.
 
-O Price fez uma reverência curta para o homem de azul e dourado, voltou para dentro do trenzinho e apertou o botão.
+Price respondeu ao homem de azul e dourado com uma reverência curta, voltou ao trenzinho e apertou o botão.
 
-As portas fecharam.
+As portas se fecharam.
 
-Ninguém falou nada por um minuto inteiro.
+Passou um minuto inteiro até Rias quebrar o silêncio.
 
 **Rias:**
 
@@ -171357,7 +171365,7 @@ Ninguém falou nada por um minuto inteiro.
 
 **Price:**
 
-— O pai do Titus. De certo jeito. Um dos filhos de um imperador que eu nunca conheci. Ele não desce muito.
+— De certo modo, o pai do Titus. Um dos filhos de um imperador que nunca cheguei a conhecer. É raro ele descer.
 
 **Rias:**
 
@@ -171369,23 +171377,23 @@ Ninguém falou nada por um minuto inteiro.
 
 ### As garagens
 
-O trenzinho desceu. Os números dos conveses passavam na telinha. Trinta. Trinta e cinco. Quarenta.
+Na telinha do trenzinho, Kiba acompanhou a descida pelos números dos conveses. Trinta, trinta e cinco, quarenta.
 
-Parou no quarenta.
+No quarenta, os números pararam de mudar.
 
-E o Issei ouviu motor.
+Mesmo de portas fechadas, Issei já ouvia os motores.
 
-Muitos motores. Ligando, desligando, acelerando, freando. O barulho de uma oficina do tamanho de uma cidade. Quando as portas abriram, o cheiro entrou primeiro. Óleo, borracha, metal quente, café velho.
+Davam partida, aceleravam, freavam, desligavam. Parecia uma oficina do tamanho de uma cidade. Quando as portas se abriram, entrou de uma vez o cheiro de óleo, borracha, metal quente e café velho.
 
 **Price:**
 
 — As garagens. Do quarenta ao quarenta e quatro. Tudo o que tem roda mora aqui.
 
-Era um prédio de estacionamento. Só que de cinco andares, cada um com um quilômetro de comprimento, cheio de veículos em fila, e rampas descendo e subindo entre os andares, e gente de macacão andando de um lado para o outro com prancheta, chave inglesa, copo de café.
+Issei conhecia edifícios de estacionamento. Tentou imaginar um com cinco andares de um quilômetro de comprimento cada um. Rampas ligavam os pisos e, entre as filas de veículos, circulava gente de macacão carregando pranchetas, chaves inglesas e copos de café.
 
-Jipes. Centenas de jipes, largos, baixos, de cor de areia. Caminhões enormes, de seis rodas, de oito rodas. Carros blindados, de nariz pontudo, altos, com o fundo em V. Tanques, mais no fundo, em fileiras que não acabavam.
+Havia centenas de jipes baixos e largos cor de areia. Caminhões enormes de seis e de oito rodas ocupavam as fileiras seguintes, junto de blindados altos de frente pontuda e fundo em V. Mais longe, as filas de tanques se perdiam de vista.
 
-Uma moça de macacão cinza, de cabelo preso, passou com uma prancheta, parou, olhou para o Price e bateu continência com a prancheta.
+Uma moça de macacão cinza e cabelo preso passou por eles, reconheceu Price e bateu continência com a própria prancheta.
 
 **Price:**
 
@@ -171403,11 +171411,11 @@ Uma moça de macacão cinza, de cabelo preso, passou com uma prancheta, parou, o
 
 — O de sempre.
 
-O Price suspirou.
+O suspiro de Price dispensou explicações.
 
 **Price (para a Rias):**
 
-— A CHARLIE cuida de tudo que transporta gente. Os blindados, os helicópteros, os caminhões. Se alguém precisar descer para algum lugar no chão, são eles que levam.
+— A CHARLIE cuida do transporte de pessoal. Blindados, helicópteros, caminhões... Precisa descer em algum lugar lá embaixo? É com eles.
 
 **Rias:**
 
@@ -171417,9 +171425,9 @@ O Price suspirou.
 
 — Um carro. Sempre o mesmo. Ele diz que o carro tem alguma coisa contra ele.
 
-Andaram por uma passarela que corria por cima do primeiro andar da garagem. No fim, separada das outras por uma grade, tinha uma parte menor. Mais velha. Com um letreiro pintado à mão numa placa de madeira pendurada na grade: *141*.
+Seguiram por uma passarela acima do primeiro piso. No fim dela, uma grade isolava uma área menor e mais antiga. Numa tabuleta de madeira pendurada na grade, alguém pintara à mão o número *141*.
 
-Dentro, uns poucos veículos. Jipes velhos, de lataria remendada. Duas motos. Um caminhão de carga verde, antigo, de para-choque amassado, que parecia ter atravessado três guerras.
+O espaço abrigava alguns jipes de lataria remendada, duas motos e um velho caminhão de carga verde que, a julgar pelo para-choque amassado, sobrevivera a umas três guerras.
 
 **Price:**
 
@@ -171441,23 +171449,23 @@ Dentro, uns poucos veículos. Jipes velhos, de lataria remendada. Duas motos. Um
 
 — Porque ele já me tirou de lugar ruim vezes demais para eu deixar alguém bater nele.
 
-Ele passou a mão no para-choque amassado. Do jeito que o Issei tinha visto o Chuck Hansen passar a mão na cabeça do cachorro.
+A mão de Price deslizou pelo amassado com o mesmo carinho que Issei vira Chuck Hansen dispensar à cabeça de Max.
 
 ### Os das armas vivas
 
-No andar de baixo, numa parte das garagens que não tinha carro nenhum, tinha uma oficina diferente. Com bancadas compridas, e, em cima das bancadas, armas.
+Um piso abaixo, encontraram uma oficina sem um carro sequer. Em vez deles, longas bancadas cobertas de armas.
 
-Mas as armas se mexiam.
+Issei viu uma delas respirar.
 
-O Issei viu primeiro uma espada enorme, de lâmina larga, apoiada numa bancada, que respirava. A lâmina subia e descia, devagar, como uma barriga. E, no meio do cabo, tinha uma coisa que parecia um olho.
+Era uma espada enorme de lâmina larga. Deitada na bancada, subia e descia devagar, como a barriga de alguém adormecido. No meio do cabo havia algo muito parecido com um olho.
 
-A Akeno parou de andar. A Koneko também. O Gasper se escondeu atrás do Kiba tão rápido que o Kiba quase caiu.
+Akeno e Koneko estacaram. Gasper se escondeu atrás de Kiba com tanta pressa que quase o derrubou.
 
 **Kota:**
 
 — Ah, vocês chegaram! Bem-vindos à QUEBEC!
 
-O Kota, de boné, sem pão nenhum na mão pela primeira vez, veio correndo de trás de uma bancada. Atrás dele, devagar, um rapaz alto, de casaco azul com capuz branco, de rosto sério, de cabelo branco, com a espada que respirava apoiada no ombro.
+De trás de uma bancada saiu correndo Kota, de boné e, pela primeira vez, sem um pão na mão. Seguia-o com bem mais calma um rapaz alto, de cabelo branco e expressão séria. Trazia a espada que respirava apoiada no ombro, junto ao capuz branco do casaco azul.
 
 **Kota:**
 
@@ -171471,7 +171479,7 @@ O Kota, de boné, sem pão nenhum na mão pela primeira vez, veio correndo de tr
 
 — Viu? Ele falou!
 
-O Soma olhou para o Kota com uma cara de quem tinha muita paciência e estava usando toda.
+Pela expressão de Soma, Kota estava consumindo as últimas reservas de uma paciência considerável.
 
 **Akeno (baixinho):**
 
@@ -171479,7 +171487,7 @@ O Soma olhou para o Kota com uma cara de quem tinha muita paciência e estava us
 
 **Kota:**
 
-— Está! São God Arcs. A gente chama assim. São feitas de um bicho do nosso mundo. Um bicho que come tudo. A gente pega o bicho e transforma em arma. Ela continua com fome, mas a gente ensina ela a comer só o inimigo.
+— Está! A gente chama de God Arcs. No nosso mundo tem um bicho que come tudo. Mesmo depois de virar arma, ele continua com fome. A gente ensina a comer só o inimigo.
 
 **Issei:**
 
@@ -171489,7 +171497,7 @@ O Soma olhou para o Kota com uma cara de quem tinha muita paciência e estava us
 
 — Aí dá ruim.
 
-Uma moça de cabelo claro, quase branco, de sotaque russo, de chapéu vermelho, apareceu atrás deles com uma arma comprida que era espada e era fuzil ao mesmo tempo, e bateu de leve na cabeça do Kota com o cabo.
+Uma moça de chapéu vermelho e cabelo quase branco surgiu por trás de Kota. Trazia uma arma comprida, misto de espada e fuzil. Deu uma batidinha com o cabo na cabeça dele e falou com sotaque russo.
 
 **Alisa:**
 
@@ -171507,7 +171515,7 @@ Uma moça de cabelo claro, quase branco, de sotaque russo, de chapéu vermelho, 
 
 — ...Eu assustei.
 
-Atrás dela, chegaram outros. Um homem de cabelo escuro, de cara tranquila, com o braço direito coberto por uma luva grossa, preta, que ia até o ombro, e que cumprimentou o Price como velho amigo.
+Quem chegou em seguida foi um homem de cabelo escuro e semblante tranquilo. Uma luva preta e grossa lhe cobria o braço direito até o ombro. Cumprimentou Price com a familiaridade de um velho amigo.
 
 **Lindow:**
 
@@ -171521,13 +171529,13 @@ Atrás dela, chegaram outros. Um homem de cabelo escuro, de cara tranquila, com 
 
 — A Iroha comanda tudo, na verdade. Eu só vou na frente.
 
-Uma moça de cabelo curto, escuro, de traje justo prateado que brilhava em linhas finas, levantou a mão de uma bancada lá do fundo, sem parar de mexer numa arma aberta.
+No fundo da oficina, uma moça de cabelo escuro e curto ergueu a mão sem interromper o trabalho na bancada. Linhas finas brilhavam no traje prateado justo ao corpo.
 
 **Iroha:**
 
 — Oi! Eu estou ocupada! Não encosta em nada!
 
-E, do lado dela, um rapaz de traje igual, com uma espada do mesmo modelo da que estava aberta na bancada da Iroha.
+Ao lado dela havia um rapaz de traje igual. A espada dele era do mesmo modelo da que estava aberta sobre a bancada de Iroha.
 
 **Lindow:**
 
@@ -171537,7 +171545,7 @@ E, do lado dela, um rapaz de traje igual, com uma espada do mesmo modelo da que 
 
 — Oi.
 
-E uma moça mais velha, de cabelo escuro, comprido, de jaqueta, com uma arma de cano comprido nas costas e uma maleta branca de cruz vermelha na mão, chegou do lado da Asia sem ninguém ver.
+Asia só percebeu a mulher ao lado dela quando ouviu sua voz. Era um pouco mais velha, de cabelo escuro e comprido, e usava jaqueta. Levava uma arma de cano longo às costas e uma maleta branca com uma cruz vermelha na mão.
 
 **Sakuya:**
 
@@ -171549,7 +171557,7 @@ E uma moça mais velha, de cabelo escuro, comprido, de jaqueta, com uma arma de 
 
 **Sakuya:**
 
-— A nave é grande, mas fofoca anda rápido. Eu sou médica da QUEBEC. Quando o Kota se machuca, o que é toda semana, sou eu. Se um dia você quiser trocar receita, me procura.
+— A nave é grande, a fofoca é rápida. Sou a médica da QUEBEC. Toda vez que o Kota se machuca, o que acontece toda semana, sobra pra mim. Se quiser trocar receitas, me procura.
 
 **Asia:**
 
@@ -171559,13 +171567,13 @@ E uma moça mais velha, de cabelo escuro, comprido, de jaqueta, com uma arma de 
 
 — De curar. Cada um tem a sua. Eu tenho dardo. Você tem luz. A gente pode aprender uma com a outra.
 
-A Asia sorriu. Mais um nome para a lista. Mais um lugar para voltar.
+Asia sorriu. Sua lista acabava de ganhar mais um nome e mais um lugar ao qual queria voltar.
 
 ### O portal de baixo
 
-A última parada antes do porão era no fim das garagens.
+A caminho do porão, ainda fizeram uma parada no fim das garagens.
 
-O trenzinho atravessou uma porta blindada e parou diante de guardas japoneses de farda verde-oliva. Issei reconheceu a bandeira nos ombros.
+Depois de atravessar uma porta blindada, o trenzinho parou diante de guardas de farda verde-oliva. Issei reconheceu nos ombros deles a bandeira do Japão.
 
 **Issei:**
 
@@ -171579,13 +171587,13 @@ O trenzinho atravessou uma porta blindada e parou diante de guardas japoneses de
 
 — Isso o quê?
 
-O Price não respondeu. Desceu. Todo mundo desceu atrás.
+Em resposta, Price desembarcou. O grupo foi atrás.
 
-A estação dava para uma sala redonda. No centro, girava um redemoinho azul.
+No centro da sala redonda que se abria diante da estação girava um redemoinho azul.
 
-Era do tamanho de uma casa, suspenso no ar. Uma luz esverdeada brilhava no fundo, como sol através de água funda.
+Flutuava no ar e tinha o tamanho de uma casa. Bem no fundo brilhava uma luz esverdeada, como o sol visto debaixo de águas profundas.
 
-Não se via corredor do outro lado, apenas uma profundidade sem fim.
+Por mais que Rias procurasse distinguir uma passagem do outro lado, só via aquela profundidade sem fim.
 
 **Rias:**
 
@@ -171599,13 +171607,13 @@ Não se via corredor do outro lado, apenas uma profundidade sem fim.
 
 — Para onde?
 
-Uma voz respondeu de trás deles. Uma voz de homem, cansada, simpática, de alguém que tinha acabado de acordar de uma soneca.
+Atrás deles, um homem respondeu com a simpatia sonolenta de quem acabara de acordar de uma soneca.
 
 **Itami:**
 
 — Para casa. Pelo menos, a gente chama assim.
 
-Um homem de uns trinta anos, de farda verde amarrotada, de cabelo meio bagunçado, de cara de quem preferia estar fazendo outra coisa, estava encostado na parede do lado da porta. Com um mangá aberto na mão.
+Encostado à parede junto à porta, o sujeito aparentava uns trinta anos. A farda verde amarrotada e o cabelo em desalinho reforçavam a impressão de sono. Pelo mangá aberto na mão, dava para adivinhar o que preferia estar fazendo.
 
 **Price:**
 
@@ -171615,7 +171623,7 @@ Um homem de uns trinta anos, de farda verde amarrotada, de cabelo meio bagunçad
 
 — Oi. Desculpa o mangá. É a minha hora de descanso.
 
-O Issei olhou para o mangá. Era um que ele conhecia. Um que tinha acabado de sair em Kuoh, na semana passada.
+Issei reconheceu a capa. Aquele volume acabara de chegar às livrarias de Kuoh.
 
 **Issei:**
 
@@ -171641,7 +171649,7 @@ O Issei olhou para o mangá. Era um que ele conhecia. Um que tinha acabado de sa
 
 — Né?!
 
-Os dois ficaram se olhando, com a mesma cara, e o resto do grupo da Rias ficou olhando para os dois sem entender nada.
+Os dois trocaram um olhar de perfeito entendimento. Aos demais, o fim do capítulo doze continuava sendo um mistério.
 
 **Rias:**
 
@@ -171653,13 +171661,13 @@ Os dois ficaram se olhando, com a mesma cara, e o resto do grupo da Rias ficou o
 
 **Itami:**
 
-— Desculpa, senhorita. É que faz meses que eu não acho ninguém para falar disso. O pessoal daqui não lê mangá.
+— Desculpe, senhorita. Faz meses que procuro alguém pra conversar sobre isso. Ninguém aqui lê mangá.
 
-Do fundo da sala, alguém riu. Uma risada fina, de menina.
+Do fundo da sala veio uma risadinha aguda.
 
-Uma menina pequena, de cabelo preto, comprido, de vestido preto cheio de babado e renda, como uma boneca, vinha andando do redemoinho. Carregando nas costas uma alabarda. Uma alabarda enorme, de lâmina preta, maior que ela, do tamanho de um poste, que ela segurava com uma mão só como se fosse um guarda-chuva.
+Uma menina de longos cabelos negros se aproximava, vinda do redemoinho. Com aquele vestido preto cheio de rendas e babados, parecia uma boneca. Às costas trazia uma alabarda de lâmina negra, maior que ela, comprida como um poste. Segurava-a com uma das mãos, à vontade como quem leva um guarda-chuva.
 
-Ela parou na frente da Rias. Olhou para ela de cima a baixo, devagar, com os olhos vermelhos, e sorriu.
+Parou diante de Rias. Os olhos vermelhos a examinaram dos pés à cabeça antes que a menina sorrisse.
 
 **Rory:**
 
@@ -171681,7 +171689,7 @@ Ela parou na frente da Rias. Olhou para ela de cima a baixo, devagar, com os olh
 
 — Eu tenho novecentos e sessenta e um. Tudo que tem menos de quinhentos é fofo.
 
-Ela deu uma volta em torno da Rias, cheirando o ar, do jeito que a Annette tinha feito com a Akeno. Depois parou, satisfeita.
+Deu uma volta em torno de Rias, farejando o ar como Annette fizera com Akeno. Terminada a inspeção, parecia satisfeita.
 
 **Rory:**
 
@@ -171703,7 +171711,7 @@ Ela deu uma volta em torno da Rias, cheirando o ar, do jeito que a Annette tinha
 
 — É, sim.
 
-Atrás dela, vieram mais duas. Uma moça loira, de orelhas pontudas, compridas, de arco nas costas, que olhou para a Rias e depois procurou com os olhos alguém no grupo, como quem procura outro elfo, e não achou.
+Outras duas visitantes vieram atrás de Rory. A primeira, loira, de longas orelhas pontudas e arco às costas, mal olhou para Rias antes de vasculhar o grupo à procura de outra elfa.
 
 **Tuka:**
 
@@ -171717,11 +171725,11 @@ Atrás dela, vieram mais duas. Uma moça loira, de orelhas pontudas, compridas, 
 
 — Que pena. Eu queria comparar orelha.
 
-E uma menina pequena, de cabelo azul-claro, curto, de olhar parado, com um cajado de madeira na mão, que não disse nada. Só olhou para o redemoinho, depois para a Rias, depois para o redemoinho de novo, e anotou alguma coisa num caderno minúsculo.
+A segunda era miúda, de cabelos curtos azul-claros e olhar fixo. Segurava um cajado de madeira. Calada, olhou do redemoinho para Rias e de volta para o redemoinho. Fez uma anotação num caderno minúsculo.
 
 **Itami:**
 
-— Lelei. Ela é maga. Ela não fala muito. Ela está medindo o redemoinho desde que vocês chegaram. Ele mexeu quando vocês entraram.
+— Essa é Lelei, nossa maga. É de poucas palavras. Desde que vocês chegaram está medindo o redemoinho. Ele se mexeu na hora em que vocês entraram.
 
 **Rias:**
 
@@ -171731,9 +171739,9 @@ E uma menina pequena, de cabelo azul-claro, curto, de olhar parado, com um cajad
 
 — Dois por cento. Para a esquerda.
 
-Foi a única coisa que ela disse.
+Foi tudo o que conseguiram arrancar dela.
 
-Perto da porta, os outros da DELTA aguardavam em fila: o sargento Kuwahara, Kurokawa com a maleta médica, Tomita de farda impecável e Kurata, que acenou para Rory e levou uma bronca. Itami apresentou Nishina, Azuma, Tozu, Katsumoto, Sasagawa, Furuta e Higashi; ninguém deixou o posto.
+Junto à porta, a DELTA permanecia em fila. Estavam ali o sargento Kuwahara, Kurokawa com a maleta médica, Tomita de farda impecável e Kurata, que ganhou uma bronca ao acenar para Rory. Itami apresentou também Nishina, Azuma, Tozu, Katsumoto, Sasagawa, Furuta e Higashi. Ninguém deixou o posto.
 
 **Itami:**
 
@@ -171743,19 +171751,19 @@ Perto da porta, os outros da DELTA aguardavam em fila: o sargento Kuwahara, Kuro
 
 — A casa do outro lado é onde?
 
-O Itami olhou para o Price. O Price olhou para o redemoinho.
+Itami procurou o olhar de Price. O capitão, por sua vez, olhava para o redemoinho.
 
-E quem respondeu foi a voz funda, seca, que vinha do fundo do redemoinho.
+Lá do fundo veio uma voz grave e seca.
 
 **Slayer:**
 
 — Embaixo.
 
-A luz esverdeada do fundo ficou mais forte. Uma sombra grande apareceu dentro dela. Subindo. E a armadura verde-escura saiu do redemoinho do mesmo jeito que alguém sai de uma piscina, um passo, outro, pingando uma luz azul que sumia antes de tocar o chão.
+A luz verde se intensificou. Uma sombra enorme subiu por dentro dela e a armadura verde-escura emergiu passo a passo, como alguém saindo de uma piscina. Gotas de luz azul se desprendiam do metal e sumiam antes de tocar o chão.
 
-Os soldados da DELTA bateram continência ao mesmo tempo. A Rory fez uma reverência exagerada, de vestido. O Itami escondeu o mangá atrás das costas.
+A DELTA inteira bateu continência. Rory abriu a saia numa reverência exagerada e Itami escondeu o mangá atrás das costas.
 
-O Slayer parou na frente da Rias.
+Slayer veio até Rias.
 
 **Rias:**
 
@@ -171763,7 +171771,7 @@ O Slayer parou na frente da Rias.
 
 **Slayer:**
 
-— Do mundo. Tem um mundo embaixo do mundo. Oco. Grande. Com sol próprio. A gente achou faz tempo. Fizemos casa lá.
+— Do mundo. Existe um mundo inteiro debaixo do nosso. Oco, imenso, com sol próprio. Encontramos faz tempo e fizemos nossa casa lá.
 
 **Rias:**
 
@@ -171771,9 +171779,9 @@ O Slayer parou na frente da Rias.
 
 **Slayer:**
 
-— A Terra Oca. A gente chama de HQ. Lá ficam os feridos, os velhos, quem precisa de chão. Tem oficinas, cozinhas, crianças correndo onde não passa um caça por cima. Não construímos aquilo para guardar armas. Construímos para alguém poder voltar para casa.
+— Terra Oca. A gente chama de HQ. É onde ficam os feridos, os mais velhos, quem precisa de chão. Tem oficinas, cozinhas, crianças correndo sem um caça passar por cima delas. Se fosse pra guardar armas, bastava um depósito. Queríamos um lugar pra onde as pessoas pudessem voltar.
 
-A Rias olhou para o redemoinho. Para a luz verde no fundo.
+Rias tentou enxergar alguma coisa além da luz verde.
 
 **Rias:**
 
@@ -171783,17 +171791,17 @@ A Rias olhou para o redemoinho. Para a luz verde no fundo.
 
 — Embaixo de todos. É o mesmo embaixo.
 
-A Rias não entendeu. Ela achou que não era para entender ainda.
+Rias não entendeu. Talvez ainda fosse cedo para entender.
 
 **Rias:**
 
 — Posso ir um dia?
 
-O visor ficou parado nela.
+O visor permaneceu voltado para ela.
 
 **Slayer:**
 
-— Um dia. Primeiro quero que conheça as pessoas daqui. Depois conversamos com quem mora lá e marcamos a visita direito. Não vou levar um grupo inteiro de surpresa para a sala de jantar de ninguém.
+— Um dia. Primeiro quero que conheça as pessoas daqui. Depois a gente conversa com quem mora lá e combina uma visita. Não vou aparecer de surpresa na sala de jantar de ninguém com um grupo desse tamanho.
 
 **Rias:**
 
@@ -171809,9 +171817,9 @@ O visor ficou parado nela.
 
 **Slayer:**
 
-— Todo mundo precisa um dia. Eu demorei demais para admitir o meu.
+— Todo mundo precisa. Eu demorei demais pra admitir que era a minha vez.
 
-Ele passou por ela. Passou pela fila da DELTA, que continuava em continência. Na porta blindada, parou. Virou o visor para o Itami. Para o mangá escondido atrás das costas.
+Slayer passou por Rias e pela fila de soldados ainda em continência. À porta blindada, parou. Virou o visor na direção de Itami, bem onde o tenente tentava esconder o mangá.
 
 **Slayer:**
 
@@ -171825,9 +171833,9 @@ Ele passou por ela. Passou pela fila da DELTA, que continuava em continência. N
 
 — Não conta o final para ninguém. Eu ainda não li.
 
-E saiu.
+A armadura desapareceu pela porta.
 
-O Itami ficou parado, de boca aberta, com o mangá na mão. A Rory começou a rir tão alto que a Lelei parou de anotar.
+Itami ficou de boca aberta, o mangá ainda na mão. Rory deu uma gargalhada tão alta que Lelei interrompeu as anotações.
 
 **Issei:**
 
@@ -171835,41 +171843,41 @@ O Itami ficou parado, de boca aberta, com o mangá na mão. A Rory começou a ri
 
 **Itami:**
 
-— Ele lê tudo que eu deixo no refeitório. Eu achava que ninguém lia. Eu achava que sumia.
+— Ele lê tudo que eu deixo no refeitório? Eu achava que ninguém lia, que as revistas simplesmente sumiam.
 
 **Price:**
 
 — Não some. Ele leva para a ponte.
 
-O Issei olhou para a porta por onde a armadura tinha saído. Tentou imaginar o Slayer de pé na janela grande, de noite, lendo mangá. Não conseguiu. E depois conseguiu. E foi pior.
+Issei ficou olhando para a porta. Tentou imaginar Slayer à noite, de pé diante da janela grande da ponte, lendo mangá. A princípio não conseguiu. Depois conseguiu, o que foi muito pior.
 
 ### O porão
 
-Depois do portal, o trenzinho desceu até o fundo da nave.
+Dali o trenzinho seguiu até o fundo da Infinity.
 
-Parou diante de uma porta de metal tão grande que o trenzinho parecia um brinquedo.
+Diante da porta de metal onde parou, parecia um brinquedo.
 
 **Price:**
 
 — O porão.
 
-A porta abriu.
+A porta se abriu para um espaço tão alto que o teto se perdia na escuridão.
 
-O teto sumia no escuro. Caixas numeradas ocupavam as paredes; Issei não tentou adivinhar o que havia nelas.
+Pilhas de caixas numeradas cobriam as paredes. Issei preferiu nem tentar adivinhar o conteúdo delas.
 
-No centro havia uma porta solitária.
+No meio de todo aquele espaço, sem parede alguma à volta, havia outra porta.
 
-Só que não era uma porta. Era um arco. Um arco de pedra, escura, lisa, com desenhos finos gravados nas bordas, que o Issei não conseguia ler. E alto. Muito alto. Quinze metros, talvez mais. Do tamanho de um prédio de cinco andares.
+Vista de perto, era um arco de pedra escura, lisa, com sinais delicados gravados nas bordas. Issei não sabia lê-los. Calculou que o arco tivesse uns quinze metros de altura, talvez mais. Um prédio de cinco andares caberia ali.
 
-E, dentro do arco, nada. Só ar. Só a sala do outro lado, igual.
+Através dele, via as mesmas pilhas de caixas do outro lado do porão.
 
-Até que o Price chegou perto.
+Então Price se aproximou.
 
-O ar dentro do arco tremeu. Como água quando alguém joga uma pedra. Uma onda. Depois outra. E o outro lado da sala sumiu. No lugar dele, dentro do arco, apareceu outra coisa.
+O ar dentro do arco ondulou como a superfície de um lago atingida por uma pedrinha. Veio uma segunda onda e as caixas sumiram.
 
-Um corredor. Estreito. De madeira. Com um tapete velho no chão, um quadro torto na parede, uma lâmpada pendurada no teto por um fio.
+Em seu lugar apareceu um corredor estreito de madeira. Um tapete velho no piso, um quadro torto na parede e uma lâmpada pendurada por um fio no teto.
 
-O Issei conheceu na hora.
+Issei o reconheceu de imediato.
 
 **Issei:**
 
@@ -171885,25 +171893,25 @@ O Issei conheceu na hora.
 
 **Price:**
 
-— Do armário do fim do corredor do segundo andar da casa pequena. Isso aqui é o outro lado.
+— Mais precisamente, do armário no fim do corredor do segundo andar da casa pequena. Vocês estão olhando pelo lado de dentro.
 
 ### O estalo
 
-A Rias deu um passo à frente. Devagar. Parou na frente do arco gigante. Olhou para cima, para a pedra escura, para os desenhos. Depois para o corredor estreito do outro lado.
+Rias avançou até a base do arco. Acompanhou com os olhos os sinais que subiam pela pedra e tornou a olhar para o corredor que mal ocupava uma fração daquele espaço.
 
 **Rias:**
 
 — O estalo.
 
-O Gasper, atrás dela, segurou a manga do Kiba.
+Atrás dela, Gasper se agarrou à manga de Kiba.
 
 **Gasper:**
 
-— É isso. Buchou. É isso. É isso que faz o estalo.
+— Buchou, é isso! É daqui que vem o estalo!
 
 **Price:**
 
-— Toda vez que alguém passa. Uma vez. Rápido. Os seus rádios pegam.
+— Um estalo curto a cada pessoa que atravessa. Os rádios de vocês captam o som.
 
 **Rias:**
 
@@ -171911,9 +171919,9 @@ O Gasper, atrás dela, segurou a manga do Kiba.
 
 **Price:**
 
-— Turnos. Gente subindo para dormir. Gente descendo para a escola. Gente indo comprar chá no mercado da esquina.
+— Mudança de turno. Gente subindo pra dormir, descendo pra escola ou indo comprar chá no mercado da esquina.
 
-O Azazel tinha ficado para trás. Estava parado, olhando para os desenhos gravados no arco, com uma cara que o Issei já conhecia. A cara de quem está tentando decorar tudo para analisar depois.
+Azazel ficara alguns passos atrás. Issei conhecia bem aquela expressão. Tentava gravar na memória cada sinal da pedra para estudar depois.
 
 **Azazel:**
 
@@ -171947,7 +171955,7 @@ O Azazel tinha ficado para trás. Estava parado, olhando para os desenhos gravad
 
 **Price:**
 
-— Mora. Eu moro. Às vezes. Quando quero tomar chá olhando a rua. O Arthur fica lá quando tem prova no dia seguinte, porque diz que estuda melhor perto da escola. A Tessia também. E tem sempre alguém de plantão na sala.
+— Eu moro. De vez em quando, se me dá vontade de tomar chá olhando a rua. Em véspera de prova o Arthur fica lá. Diz que estuda melhor perto da escola. A Tessia também fica. E a sala nunca fica sem alguém de plantão.
 
 **Kiba:**
 
@@ -171955,9 +171963,9 @@ O Azazel tinha ficado para trás. Estava parado, olhando para os desenhos gravad
 
 **Price:**
 
-— Moram aqui. Dormem aqui. Comem aqui. De manhã, descem pelo armário, saem pela porta da frente e vão para a escola. De tarde, voltam pela porta da frente, sobem a escada e entram no armário.
+— Moram, dormem e comem aqui. De manhã descem pelo armário e saem pela porta da frente pra ir à escola. À tarde entram pela porta da frente, sobem a escada e entram no armário.
 
-O Kiba ficou parado. Fez a conta na cabeça. Sessenta e oito pessoas. Um armário. Toda manhã. Toda tarde.
+Kiba refez a conta de cabeça. Sessenta e oito pessoas passando pelo mesmo armário todo santo dia, de manhã e à tarde.
 
 **Kiba:**
 
@@ -171967,7 +171975,7 @@ O Kiba ficou parado. Fez a conta na cabeça. Sessenta e oito pessoas. Um armári
 
 — A senhora do mercado reparou que a gente compra muito pão. Só isso.
 
-O Kiba começou a rir. Não aguentou. Riu com a mão na testa.
+Kiba levou a mão à testa e se entregou ao riso.
 
 **Kiba:**
 
@@ -171987,7 +171995,7 @@ O Kiba começou a rir. Não aguentou. Riu com a mão na testa.
 
 — Querem ir?
 
-A Rias olhou para ele.
+Rias se virou para o capitão.
 
 **Rias:**
 
@@ -171995,9 +172003,9 @@ A Rias olhou para ele.
 
 **Price:**
 
-— Vocês estão aqui faz uma semana. A senhorita Sitri disse para a mãe do garoto que era acampamento de aeromodelismo. Acampamento termina. Hoje é sábado. Acho que alguém vai querer jantar em casa.
+— Já faz uma semana que estão aqui. A senhorita Sitri disse à mãe do garoto que vocês tinham ido a um acampamento de aeromodelismo. Uma hora o acampamento acaba. Hoje é sábado. Aposto que tem gente querendo jantar em casa.
 
-O Issei sentiu o estômago dar uma volta. Pensou na mãe dele. Na cozinha. No pai lendo jornal. Uma semana. Ele tinha passado uma semana dentro de uma nave de vinte e seis quilômetros, comendo sundae com um meio-demônio e levando surra de uma espada de madeira, e a mãe dele achava que ele estava num acampamento de aeromodelismo.
+O estômago de Issei deu uma volta. Viu a mãe na cozinha e o pai lendo o jornal. Passara uma semana numa nave de vinte e seis quilômetros, tomando sundae com um meio-demônio e vendo os amigos apanharem de espadas de madeira. E a mãe achando que ele estava num acampamento de aeromodelismo.
 
 **Issei:**
 
@@ -172011,7 +172019,7 @@ O Issei sentiu o estômago dar uma volta. Pensou na mãe dele. Na cozinha. No pa
 
 — Desculpa, Buchou. Mas eu quero. Minha mãe vai fazer hambúrguer. Ela sempre faz hambúrguer no sábado.
 
-A Rias olhou para ele. Depois sorriu.
+Rias olhou para ele e abriu um sorriso.
 
 **Rias:**
 
@@ -172019,19 +172027,19 @@ A Rias olhou para ele. Depois sorriu.
 
 **Price:**
 
-— A volta é amanhã de manhã. Pelo mesmo armário. O Arthur vai estar na sala da casa pequena às nove. Ele traz vocês de volta.
+— Amanhã de manhã vocês voltam pelo mesmo armário. Às nove, Arthur vai estar na sala da casa pequena pra trazer vocês.
 
 **Sirzechs:**
 
 — E eu?
 
-O Price olhou para ele.
+Price se voltou para Sirzechs.
 
 **Price:**
 
 — O senhor está hospedado na casa de seis andares. O senhor também janta em casa.
 
-O Sirzechs riu.
+Sirzechs soltou uma risada.
 
 **Sirzechs:**
 
@@ -172039,41 +172047,41 @@ O Sirzechs riu.
 
 ### O armário
 
-Atravessar foi estranho.
+O mais estranho, para Issei, foi ver a distância mudar de uma hora para outra.
 
-O Price foi primeiro. Andou até o arco e entrou, e, no meio do caminho, o corpo dele ficou pequeno. Não pequeno de verdade. Pequeno como fica uma coisa que está longe. Num passo, ele estava no porão gigante. No outro, ele estava no corredor estreito de madeira, do tamanho normal, olhando de volta para eles.
+Price foi primeiro. A meio caminho sob o arco, a figura dele encolheu como se o capitão tivesse se afastado dezenas de metros num único passo. No passo seguinte, lá estava ele de tamanho normal, olhando para trás do corredor de madeira.
 
-Um estalo. Rápido. Como unha no copo.
+Um estalo curto, como unha no copo.
 
-O Gasper apertou a mão do Kiba tão forte que o Kiba fez uma careta.
+Gasper apertou a mão de Kiba até arrancar dele uma careta.
 
-A Rias foi a segunda. Respirou fundo e andou. O Issei viu ela ficar pequena, depois normal, do outro lado. Ela virou e olhou para eles, com os olhos arregalados.
+Rias respirou fundo e foi a segunda. Issei a viu diminuir e recuperar o tamanho do outro lado. Ao se virar para os demais, ela estava de olhos arregalados.
 
 **Rias (do outro lado):**
 
 — É... é só andar.
 
-Um por um, todo mundo passou.
+O grupo atravessou um de cada vez.
 
-O Issei foi o último. Antes de entrar, olhou para trás. Para o porão gigante, com as caixas empilhadas e o teto que sumia no escuro. Depois para a frente. Para o corredor do segundo andar da casa pequena, com o tapete velho e a lâmpada pendurada.
+Issei ficou por último. Despediu-se com um olhar do porão imenso, das pilhas de caixas e do teto perdido no escuro. À frente esperavam o tapete velho e a lâmpada pendurada no segundo andar da casa pequena.
 
-Andou.
+Deu um passo.
 
-Foi como passar por uma cortina de água morna. Não molhou. Só fez cócegas na pele. E o barulho, dentro do ouvido, um estalo, rápido.
+Sentiu na pele as cócegas de uma cortina de água morna que não molhava. O estalo soou dentro do ouvido.
 
-E ele estava no armário.
+E pronto. Estava no armário.
 
-Era um armário de verdade. Pequeno. Com cabides vazios pendurados numa barra de madeira e uma caixa de sapatos velha no chão. A porta estava aberta. Do lado de fora, o corredor estreito, com a Rias e o resto apertados, olhando para ele.
+Um armário pequeno, de verdade. Cabides vazios pendiam de uma barra de madeira e uma velha caixa de sapatos ocupava um canto do chão. Pela porta aberta viu Rias e os outros espremidos no corredor, à espera dele.
 
-O Issei olhou para trás.
+Virou-se para ver a nave.
 
-Atrás dele, a parede do fundo do armário. Madeira. Comum. Com um prego torto.
+Deu de cara com o fundo de madeira do armário e um prego torto.
 
-Ele pôs a mão. Era madeira de verdade. Dura. Fria.
+Encostou a mão ali. Madeira dura, fria.
 
 **Price:**
 
-— Do lado de cá, só abre para quem tem pulseira. Ou Data Glove. Ou para quem o Shockwave deixa.
+— Deste lado, só abre pra quem usa pulseira ou Data Glove. E pra quem o Shockwave autorizar.
 
 **Issei:**
 
@@ -172085,11 +172093,11 @@ Ele pôs a mão. Era madeira de verdade. Dura. Fria.
 
 ### A sala da casa pequena
 
-Desceram a escada estreita. Rangia em todos os degraus.
+A escada estreita rangeu a cada degrau da descida.
 
-A sala de baixo era a mesma sala do chá. A mesma mesa baixa, as mesmas cadeiras de madeira, o mesmo sofá gasto com a manta xadrez. Agora o Issei sabia que era uma cópia. Uma cópia tão boa que, sentado nela, ninguém percebia.
+Lá embaixo, Issei reconheceu a sala onde tinham tomado chá. A mesa baixa, as cadeiras de madeira, o sofá gasto sob a manta xadrez. Uma sala era cópia da outra e ele duvidava que, sentado em qualquer dos dois sofás, soubesse dizer em qual delas estava.
 
-No sofá, de plantão, estava o Leo, com os pés na mesinha, lendo um mangá. Ele levantou quando viu o grupo descendo.
+O plantonista da vez era Leo. Lia um mangá com os pés na mesinha e se levantou assim que viu o grupo.
 
 **Leo:**
 
@@ -172103,9 +172111,9 @@ No sofá, de plantão, estava o Leo, com os pés na mesinha, lendo um mangá. El
 
 — Bom jantar, pessoal. Amanhã às nove eu passo a vez para o Arthur.
 
-A Rias parou no pé da escada. Olhou a sala inteira. A janela pequena, quadrada, que dava para a rua. A rua estreita lá fora, com o sol da tarde batendo no asfalto. Do outro lado, a casa da vizinha, com o vaso de flores na janela.
+Ao pé da escada, Rias parou. Pela pequena janela quadrada, via o sol da tarde no asfalto da rua estreita. Do outro lado, na casa da vizinha, um vaso de flores enfeitava a janela.
 
-Era a janela que ela tinha olhado da sacada do prédio velho durante um mês inteiro, com a xícara de chá na mão, tentando adivinhar o que tinha atrás.
+Durante um mês, de xícara na mão na sacada do prédio velho, Rias tentara adivinhar o que havia do lado de cá daquele vidro.
 
 **Rias (baixinho):**
 
@@ -172115,11 +172123,11 @@ Era a janela que ela tinha olhado da sacada do prédio velho durante um mês int
 
 — É só uma sala. Com um armário em cima.
 
-A Rias riu. Uma risada pequena, de quem passou um mês montando um quadro na parede com barbante vermelho para descobrir uma coisa e, quando descobre, a coisa é um armário.
+Escapou-lhe uma risada. Um mês inteiro ligando pistas com barbante vermelho na parede para chegar a um armário.
 
 **Rias:**
 
-— Eu tinha um alfinete vermelho nessa casa. No meu mapa. Com "porque" escrito do lado.
+— No meu mapa, eu tinha um alfinete vermelho nessa casa. Escrevi “por quê?” do lado.
 
 **Price:**
 
@@ -172129,7 +172137,7 @@ A Rias riu. Uma risada pequena, de quem passou um mês montando um quadro na par
 
 — Agora eu sei como. O porquê eu ainda não sei.
 
-O Price olhou para ela. Pôs o chapéu.
+Price a observou enquanto punha o chapéu.
 
 **Price:**
 
@@ -172137,13 +172145,13 @@ O Price olhou para ela. Pôs o chapéu.
 
 ### Hambúrguer
 
-A mãe do Issei abriu a porta da casa de seis andares e deu um grito.
+Assim que abriu a porta da casa de seis andares, a mãe de Issei deu um grito.
 
 **Mãe do Issei:**
 
 — Ise!
 
-Ela abraçou o Issei tão forte que ele perdeu o ar. Depois soltou, segurou ele pelos ombros, olhou de cima a baixo.
+O abraço tirou o fôlego dele. Quando enfim o soltou, ela ainda o segurou pelos ombros para examiná-lo dos pés à cabeça.
 
 **Mãe do Issei:**
 
@@ -172165,7 +172173,7 @@ Ela abraçou o Issei tão forte que ele perdeu o ar. Depois soltou, segurou ele 
 
 — E os aviõezinhos? Vocês soltaram os aviõezinhos?
 
-O Issei olhou para a Rias. A Rias olhou para o Kiba. O Kiba olhou para o Azazel. O Azazel olhou para o teto.
+Issei passou o pedido de socorro a Rias com um olhar. Dela, o pedido seguiu para Kiba e de Kiba para Azazel, que se interessou de repente pelo teto.
 
 **Rias:**
 
@@ -172175,7 +172183,9 @@ O Issei olhou para a Rias. A Rias olhou para o Kiba. O Kiba olhou para o Azazel.
 
 — Que bom! O Ise sempre quis um hobby! Entrem, entrem, eu fiz hambúrguer!
 
-E fez. Uma montanha de hambúrguer. Com queijo, com tomate, com alface, com o molho especial que ela não contava a receita para ninguém. Todo mundo sentou na mesa grande da cozinha da casa de seis andares. A Rias, a Akeno, o Kiba, a Koneko, a Xenovia, a Asia, o Gasper (que tinha trazido uma caixa do clube e estava sentado dentro dela, do lado da mesa, comendo), o Azazel, o Sirzechs. E o pai do Issei, lendo jornal na ponta da mesa, que só baixou o jornal uma vez para perguntar ao Sirzechs se o trabalho dele era muito puxado.
+Na cozinha, uma montanha de hambúrgueres esperava por eles. Queijo, tomate, alface e aquele molho especial cuja receita a mãe de Issei não dava a ninguém.
+
+Rias, Akeno, Kiba, Koneko, Xenovia, Asia, Azazel e Sirzechs se acomodaram com Issei em torno da mesa grande. Gasper preferiu comer dentro de uma caixa que trouxera do clube e instalara junto à mesa. Na cabeceira, o pai de Issei só baixou o jornal uma vez, para perguntar a Sirzechs se o trabalho dele era muito puxado.
 
 **Sirzechs:**
 
@@ -172191,13 +172201,13 @@ E fez. Uma montanha de hambúrguer. Com queijo, com tomate, com alface, com o mo
 
 ### A pergunta da mãe
 
-No meio do jantar, a mãe do Issei, servindo mais suco, parou do lado do Issei e falou baixinho, só para ele.
+No meio do jantar, enquanto enchia os copos de suco, a mãe de Issei se inclinou ao lado dele e perguntou baixinho, só para ele ouvir.
 
 **Mãe do Issei:**
 
 — Ise. Esse acampamento. Você se divertiu?
 
-O Issei pensou. Pensou no hangar. No Optimus abaixado. No BT contando as curvas do Azazel. No sundae. No Dante desviando andando. No risco de poeira na manga do casaco vermelho. Na sala de pedra com a claraboia, onde a Asia tinha rezado. No balanço na estufa. Na marca gasta no chão da ponte, do lado de onde ele tinha acenado pela quadragésima segunda vez.
+Por onde começar? Optimus de joelho no hangar. BT contando as curvas de Azazel. O sundae, os passos de dança de Dante, aquele risquinho de poeira na manga vermelha. Lembrou também da sala de pedra com a claraboia onde Asia rezara, do balanço na estufa e das marcas gastas no chão da ponte. Fora ali ao lado delas que ele acenara pela quadragésima segunda vez.
 
 **Issei:**
 
@@ -172215,25 +172225,25 @@ O Issei pensou. Pensou no hangar. No Optimus abaixado. No BT contando as curvas 
 
 — Diferentes como?
 
-O Issei sorriu.
+Issei sorriu.
 
 **Issei:**
 
 — Um deles come mais sundae que eu.
 
-A mãe dele riu, bagunçou o cabelo dele e foi servir o Kiba.
+Ela riu, bagunçou o cabelo do filho e foi servir Kiba.
 
-Do outro lado da mesa, a Rias tinha ouvido. Ficou olhando para o Issei um tempo, com o hambúrguer na mão, sem comer.
+Rias ouvira a conversa do outro lado da mesa. Ficou olhando para Issei, o hambúrguer suspenso a meio caminho da boca.
 
-Depois olhou pela janela da cozinha. Para o céu. Estava escurecendo. As primeiras estrelas.
+Da janela da cozinha já se viam as primeiras estrelas.
 
-E lá em cima, muito alto, invisível de novo, camuflada, a nave. Que agora ela sabia onde estava.
+Muito acima de Kuoh, a Infinity voltara a se esconder sob a camuflagem. Dessa vez Rias sabia onde procurar.
 
 ### Amanhã às nove
 
-Às nove da manhã do dia seguinte, o grupo inteiro estava na frente da casa pequena de dois andares, na rua estreita.
+Às nove da manhã de domingo, o grupo inteiro estava de volta à rua estreita, diante da casa de dois andares.
 
-O Arthur abriu a porta antes de eles baterem. Com a Sylvie no ombro e uma xícara de chá na mão.
+Antes da primeira batida, Arthur abriu a porta com Sylvie no ombro e uma xícara de chá na mão.
 
 **Arthur:**
 
@@ -172241,7 +172251,7 @@ O Arthur abriu a porta antes de eles baterem. Com a Sylvie no ombro e uma xícar
 
 **Rias:**
 
-— Muito. Na minha cama. Faz uma semana.
+— Muito. Fazia uma semana que eu não dormia na minha cama.
 
 **Arthur:**
 
@@ -172251,29 +172261,29 @@ O Arthur abriu a porta antes de eles baterem. Com a Sylvie no ombro e uma xícar
 
 — Como você sabe do hambúrguer?
 
-O Arthur sorriu.
+Arthur sorriu por cima da xícara.
 
 **Arthur:**
 
 — O cheiro chegou até a esquina. A senhora do mercado comentou.
 
-Eles entraram. Subiram a escada estreita, que rangia em todos os degraus. Foram até o fim do corredor do segundo andar. O Arthur abriu a porta do armário. Os cabides vazios. A caixa de sapatos velha. A parede do fundo com o prego torto.
+A escada rangeu outra vez, degrau por degrau. No fim do corredor do segundo andar, Arthur abriu o armário. Os cabides vazios, a velha caixa de sapatos, o prego torto na madeira. Tudo como Issei deixara.
 
-O Arthur pôs a mão na parede.
+Arthur encostou a mão na parede do fundo.
 
-A madeira tremeu. Como água. E, do outro lado, o porão gigante, com o teto que sumia no escuro.
+A madeira ondulou como água e revelou o porão imenso, com o teto perdido na escuridão.
 
-O Issei olhou para a rua uma última vez, pela janelinha do corredor. A vizinha estava regando o vaso de flores. Um gato passava no muro. Lá longe, no fim da rua, dava para ver o portão da escola, fechado, porque era domingo e eram férias.
+Pela janelinha do corredor, Issei deu uma última olhada na rua. A vizinha regava o vaso de flores. Um gato passeava pelo muro. Ao longe, o portão da escola permanecia fechado. Domingo de férias.
 
-Depois entrou no armário.
+Entrou no armário.
 
-Um estalo. Rápido. Como unha no copo.
+Um estalo curto, como unha no copo.
 
-Na sala do rádio do prédio velho, a Sona Sitri, que tinha ido lá de manhã só para conferir, viu a agulha do painel pular uma vez. Ela anotou no caderno, com a letra certinha dela:
+Na sala do rádio do prédio velho, Sona Sitri, que passara ali naquela manhã só para conferir, viu a agulha do painel dar um salto. Abriu o caderno e registrou com a sua letra impecável.
 
 *9:04. Estalo. Uma vez. Eles voltaram.*
 
-Depois desligou o rádio e foi tomar café.
+Desligou o rádio e foi tomar café.
 
 <!-- fim do capítulo 38 -->
 
