@@ -9,8 +9,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3: 24/30 (61–90).
-- Acumulado de 84/90 capítulos reescritos e conferidos.
+- Fase 3: 27/30 (61–90).
+- Acumulado de 87/90 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -103,6 +103,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 82 — Dois portais, mil caminhos | 3008 | 2890 | Reescrito e conferido | `3248336` |
 | Capítulo 83 — O pátio dos gigantes | 3294 | 3232 | Reescrito e conferido | `3248336` |
 | Capítulo 84 — A arena das impossibilidades | 3008 | 2890 | Reescrito e conferido | `3248336` |
+| Capítulo 85 — O caso do carro desaparecido | 3306 | 3114 | Reescrito e conferido | `e46ba6e` |
+| Capítulo 86 — Uma mesa para Kratos | 3000 | 2987 | Reescrito e conferido | `e46ba6e` |
+| Capítulo 87 — O céu cabe no mirante | 3354 | 3036 | Reescrito e conferido | `e46ba6e` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -280,6 +283,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **83** — O Jaeger parado ganha escala pelo barulho dos Autobots e pela sombra na horta. Mantidas a memória da PPDC, a distinção entre Atlan e DEUS IRAE, a escolha de Optimus, os créditos, a entrega, as duplas e o convite à arena. A fila agora se forma antes da distribuição de fotos, e a falha da maquete vem antes do reparo e da identificação do tio.
 - **84** — A proposta de Mako se concretiza na dupla de Rias e Slayer. Preservados o cubo, a ponte, as gotas, o rumor, o troféu e o carro da homenagem. A falha de leitura agora precede sua explicação, e a destinação do prêmio vem depois do resultado. A soldada ganha voz sem repetir a lição de cada prova. A imagem do carro sob a cobertura é uma lembrança da véspera.
 
+## Comparação editorial dos capítulos 85–87
+
+- **85** — As três pistas chegam antes da foto datada e da ficha de iluminação. Mantidos os sósias, o boato, as trocas de turno, a homenagem, o chapéu, a correção para o Submundo e o novo horário na ficha. A menina chega ao palco à tarde, e a volta ao box antecede a cerimônia. A conclusão do caso já não se repete fora de ordem. O caso volta à manhã do nono dia, e a placa da noite seguinte aparece em antecipação.
+- **86** — Reordenadas a busca de Kratos por sossego, a identificação do molho e a abertura da mesa extra. Preservadas as três derrotas, a pergunta de Sirzechs, as lembranças do piloto, o baralho, a receita e a votação dos residentes. A ajuda com as bandejas prepara o mirante sem repetir a despedida. A pergunta sobre o Inferno cabe a Rias, como mostram o 89 e o 90.
+- **87** — Mantidos a janela do morador, o teste remoto, os nove setores, as constelações de faróis, a luneta, a buzina e o aplauso entre mãe e filha. O aviso escrito antecede a pausa. O salto de Wade na contagem e a partida formam uma única sequência. A avaliação técnica segue em aberto pela manhã.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -287,7 +296,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 85–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–60 e 88–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -304,4 +313,4 @@ A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO
 
 ## Próximo capítulo da fase 3
 
-Retomar pelo Capítulo 85 — O caso do carro desaparecido. Conferir a transição do 90 ao 91 sem alterar o 91.
+Retomar pelo Capítulo 88 — Antes da noite mais alta. Conferir a transição do 90 ao 91 sem alterar o 91.

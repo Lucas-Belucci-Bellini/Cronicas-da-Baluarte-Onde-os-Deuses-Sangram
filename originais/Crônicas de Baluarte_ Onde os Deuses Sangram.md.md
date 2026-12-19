@@ -198489,29 +198489,69 @@ Na volta para a casa Hyoudou naquela noite, Rias levara bem nítida a imagem do 
 
 ### Uma vaga vazia demais
 
-O carro do prêmio não estava no lugar onde a fotografia oficial seria feita. Não era um veículo de corrida, e ninguém poderia sair com ele sem atravessar três postos. Tinha uma pintura que reunia as cores das equipes e placas com nomes dos mecânicos que prepararam o circuito. Deadpool descobriu a vaga vazia cinco minutos antes de entrar no palco. Anunciou que havia um mistério. Price tirou o microfone da mão dele antes que a palavra “sequestro” se transformasse em manchete.
+Na manhã do nono dia, horas antes das provas na arena, Wade deu pela falta do carro do prêmio. Faltavam cinco minutos para ele subir ao palco. Na praça, sob a cobertura onde fariam a foto oficial, sobrava uma vaga inteira.
 
-Arthur consultou o registro de movimentação. O carro tinha sido liberado pela oficina naquela manhã, sem indicação de destino. Kezess, que aguardava perto da exposição, perguntou por que uma organização capaz de rastrear portais não sabia onde estava um automóvel. Arthur respondeu que era exatamente a pergunta que tentava resolver. O Slayer disse que não chamaria uma equipe de combate por causa de uma vaga. Pediu aos responsáveis que conferissem as rotas de exposição e avisassem se algum acesso estava comprometido.
+Era um carro difícil de perder de vista. Tinha na pintura as cores de todas as equipes e, nas placas, os nomes dos mecânicos que haviam preparado o circuito. Nem era de corrida. Para sair dali com ele, só passando por três postos.
 
-Wade e Issei ofereceram ajuda. Price aceitou com a condição de que não improvisassem interrogatórios. Wade perguntou se podia ao menos usar um chapéu de detetive. Ninguém proibiu o chapéu. Kezess acompanhou os dois porque queria entender por que o objeto importava tanto se existiam carros mais rápidos e armas maiores no pátio. Issei explicou que as placas tinham nomes de gente que raramente aparecia em fotos. O carro era um jeito de colocar a oficina no centro do festival por um dia.
+Deadpool anunciou ao microfone que tinham um mistério. Price tomou o aparelho bem a tempo de evitar que a palavra “sequestro” virasse manchete.
 
-Antes que chegassem à primeira esquina, Wade pôs na tela da praça um retrato falado do carro com a palavra **PROCURADO**. Era uma piada; o sistema da Infinity, recebendo apenas a imagem e a palavra, lançou o retrato também nos painéis dos portais. Os visitantes começaram a apontar para qualquer veículo com mais de duas cores. Uma oficina da Terra Oca mandou pelo Setor 9 um carro pintado de maneira parecida, só para dizer que não era aquele. Atrás dele vieram mais três, cada qual querendo provar que sua pintura era pior. Em minutos, a investigação tinha uma fila de sósias motorizados e um júri espontâneo que gritava notas da calçada.
+No registro que Arthur consultou, a oficina liberara o carro naquela manhã. O campo do destino estava vazio.
 
-Jin-Woo enviou sombras para manter a fila longe da rota residencial. Wade anunciou que os suspeitos tinham ganhado escolta sobrenatural. Uma sombra, instruída apenas a procurar o desenho, voltou carregando uma miniatura do carro sobre a palma da mão. Issei tentou explicar a diferença. Outra sombra entregou a ele um carrinho de brinquedo da área infantil. Kezess olhou para os dois e, pela primeira vez naquela semana, perguntou a Arthur se havia alguma chance de os soldados estarem fazendo aquilo de propósito. Arthur apontou para o cartaz de Wade. Havia uma chance enorme.
+— Vocês conseguem rastrear um portal — observou Kezess, que esperava junto à exposição. — Como perdem um automóvel?
 
-O Slayer mandou retirar **PROCURADO** dos painéis de viagem, mas deixou a fila de carros semelhantes desfilar uma vez no trecho de exposição; os pilotos já tinham entrado e a plateia queria vê-los. Deu a Wade uma condição: anunciar em voz alta que nenhum daqueles veículos era o prêmio e que a busca real cabia a Arthur e aos registros. Wade aceitou. No microfone, apresentou cada sósia como “absolvido por excesso de personalidade”. Rias viu um homem que podia convocar exércitos resolver o tumulto fazendo espaço para a brincadeira sem transformar a brincadeira em informação falsa.
+— É exatamente o que eu estou tentando descobrir.
+
+Slayer dispensou a ideia de mobilizar uma equipe de combate por causa de uma vaga. Pediu aos responsáveis pela exposição que conferissem os trajetos e o avisassem se houvesse algum acesso comprometido.
+
+Price aceitou a ajuda de Issei e Wade com uma condição. Nada de improvisar interrogatórios.
+
+— Posso pelo menos usar um chapéu de detetive?
+
+Quanto ao chapéu, ninguém se opôs.
+
+Kezess resolveu ir junto. Havia carros mais rápidos e armas muito maiores no pátio. Por que tanta preocupação com aquele, em especial? Issei lhe falou dos nomes nas placas. Se o convidado procurasse os donos daqueles nomes nas fotos das festas, dificilmente acharia algum. Por um dia, o pessoal da oficina ia estar bem no meio da foto.
+
+Antes da primeira esquina, Wade já tinha posto na tela da praça um retrato falado do carro. Por cima, em letras garrafais, **PROCURADO**. A Infinity recebeu a imagem e a palavra. O espírito da brincadeira ficou em Kuoh.
+
+Assim que o cartaz apareceu também nos painéis dos portais, qualquer veículo com mais de duas cores passou a ser apontado na rua. Uma oficina da Terra Oca mandou pelo Setor 9 um carro de pintura parecida só para demonstrar que aquele ali, com certeza, não era. Vieram mais três atrás, cada qual disposto a provar que a própria pintura era pior. A fila de sósias mal começara a se formar e já tinha júri gritando notas da calçada.
+
+Jin-Woo mandou suas sombras afastarem a fila da rota residencial. Segundo Wade, os suspeitos acabavam de ganhar escolta sobrenatural. Uma das sombras, encarregada de procurar o desenho, voltou com uma miniatura do carro na palma da mão. Issei ainda tentava explicar a diferença quando outra lhe entregou um carrinho da área infantil.
+
+Pela primeira vez naquela semana, Kezess deu voz a uma suspeita.
+
+— Arthur, há alguma possibilidade de esses soldados estarem fazendo isso de propósito?
+
+Arthur apontou o cartaz de Wade.
+
+— Enorme.
+
+Slayer mandou tirar o **PROCURADO** dos painéis de viagem. Quanto aos pilotos, já tinham passado pelo portal e o público queria vê-los. Podiam desfilar uma vez pelo trecho de exposição, desde que Wade avisasse em alto e bom som que nenhum daqueles era o carro do prêmio e que a busca de verdade estava a cargo de Arthur, com os registros.
+
+Wade cumpriu a parte dele. Apresentou cada sósia ao microfone como “absolvido por excesso de personalidade”. Rias assistiu ao desfile pensando que, com exércitos à disposição, Slayer resolvera a confusão abrindo espaço para uma volta de carro.
 
 ### O boato chega primeiro
 
-Rias lembrava de ter visto o carro sob a cobertura ao sair da arena. Disse a Price a hora aproximada e a posição. Não era prova de onde a máquina estava agora, mas impedia que a busca começasse como lenda. Wade já tinha desenhado um chapéu de detetive no papelão quando um visitante afirmou que o veículo fora levado por um portal. Outro disse que o vira passar no circuito. Um terceiro garantiu que pertencera a um piloto da PPDC. Rias pediu que repetissem apenas o que tinham visto com os próprios olhos. O homem do portal admitiu que não vira carro nenhum, só uma plataforma vazia. O da pista confundira a pintura com a do azul da CHARLIE. O último tinha lido a placa de homenagem, não a ficha do veículo.
+Rias deu a Price o lugar exato e a hora aproximada em que vira o carro, sob a cobertura, na saída da arena, na véspera. Pelo menos sabiam de onde partir.
 
-Sirzechs recebeu no telefone uma fotografia da vaga vazia com a pergunta “a Baluarte perdeu um carro?”. Grayfia, ao lado, recomendou que não respondessem com uma certeza que ainda não tinham. Sirzechs escreveu que a equipe verificava um deslocamento interno e que ninguém informara furto ou ameaça. Wade achou a mensagem sem graça. Grayfia respondeu que uma mensagem oficial não precisava competir com ele.
+Wade já desenhara no papelão um chapéu de detetive quando chegou a primeira testemunha de uma fuga pelo portal. A segunda vira o carro na pista. A terceira conhecia até o antigo dono, um piloto da PPDC.
 
-A soldada residente responsável pelo corredor de carga apontou outra consequência: curiosos paravam diante da oficina procurando pistas e fechavam a passagem das entregas. O Slayer pediu a dois soldados de folga que orientassem os visitantes de volta à praça, sem transformar a busca em operação de guerra. Um deles queria ajudar a procurar o carro de verdade; o comandante disse que o registro da plataforma e as pessoas que a usaram seriam mais úteis que vinte pessoas espalhadas pelos quarteirões. O soldado aceitou e levou a fila consigo.
+— Um instante — pediu Rias. — O que cada um de vocês viu? Com os próprios olhos?
+
+Uma plataforma vazia. Uma faixa de tinta que, pensando bem, era do azul da CHARLIE. E uma placa de homenagem, que o terceiro visitante tomara pela ficha do carro.
+
+No telefone de Sirzechs chegou uma foto da vaga vazia. “A Baluarte perdeu um carro?” Grayfia, a seu lado, aconselhou que se limitasse ao que sabiam. Ele escreveu que a equipe verificava um deslocamento interno e que, até o momento, ninguém comunicara furto ou ameaça.
+
+Wade achou a resposta sem graça.
+
+— É uma mensagem oficial — disse Grayfia. — Não precisa competir com você.
+
+A soldada que morava ali e cuidava do corredor de carga veio avisar que os caçadores de pistas tinham parado à porta da oficina. Os entregadores já não conseguiam passar.
+
+Slayer pediu a dois soldados de folga que levassem os curiosos de volta à praça. Um deles se ofereceu para sair à procura do carro. O comandante explicou que a ficha da plataforma e uma conversa com quem a usara valeriam mais que vinte soldados espalhados pelos quarteirões. Convencido, o rapaz partiu com a fila.
 
 **Slayer:**
 
-— Se o carro estiver no bairro, encontramos quem o moveu. Se estiver fora, os portões têm registro. Primeiro, cada um diga o que sabe.
+— Se o carro ainda está no bairro, a gente acha quem o levou. Se saiu, tem registro nos portões. Primeiro quero ouvir o que cada um sabe.
 
 **Deadpool:**
 
@@ -198519,23 +198559,51 @@ A soldada residente responsável pelo corredor de carga apontou outra consequên
 
 **Slayer:**
 
-— Pode. Mas separado, e com um chapéu bem grande para ninguém confundir.
+— Pode. Em separado. E usa um chapéu bem grande, que é pra ninguém confundir.
 
-Wade colocou o chapéu. Rias percebeu que o comandante não o mandara calar; dera à brincadeira um lugar onde não atrapalhasse a investigação. Era um gesto pequeno, e naquele bairro gestos pequenos já tinham salvado ruas inteiras de boatos maiores.
+Wade pôs o chapéu. Rias começava a entender a utilidade daquela distinção. Só no tempo que Price levara para tirar o microfone das mãos dele, uma vaga vazia quase rendera um sequestro.
 
 ### Três versões da mesma autorização
 
-Wade montou um quadro de pistas numa bancada que ainda tinha marcas de tinta. Escreveu “quem”, “por quê” e “café” em três colunas. Arthur riscou a terceira e acrescentou “última posição confirmada”. Kezess examinou a fotografia da criança e perguntou por que todos tinham assumido que a imagem era recente. A menina, chamada para confirmar, mostrou que o relógio do telão aparecia num canto. O detalhe deu a primeira hora confiável da manhã. Wade declarou que a pequena testemunha estava contratada. A mãe respondeu que ela tinha uma apresentação de música à tarde e não largaria o grupo para caçar um carro o dia inteiro.
+Numa bancada ainda manchada de tinta, Wade instalou o quadro de pistas. Dividiu-o em três colunas. “Quem”, “por quê” e “café”. Arthur riscou a terceira e escreveu “última posição confirmada”.
 
-No trajeto até o Pátio dos Gigantes, encontraram um tapete de proteção deslocado. Arthur quase o incluiu como prova. Um trabalhador explicou que havia sido movido para limpar o piso depois de uma criança derramar suco. A cena não tinha relação com o carro. Kezess perguntou se uma investigação precisava registrar também as pistas descartadas. Arthur disse que sim, para não voltar a acusar o tapete meia hora depois. Wade anotou “suco inocente” no quadro. Price, ao ver a foto enviada por Arthur, perguntou se aquilo era mesmo a melhor forma de usar um terminal da Baluarte. A resposta honesta era que ainda não tinham um método melhor que conversar com quem estava ali.
+No primeiro setor, uma atendente os encaminhou às mesas. No segundo, um mecânico jurou ter visto o carro perto do palco. No terceiro, uma menina mostrou a pintura aparecendo atrás de Optimus numa foto.
 
-Uma senhora reconheceu a plataforma baixa usada para transportar o carro. Trabalhava numa barraca de bebidas e lembrava do barulho de uma roda que rangia. Indicou a direção do mirante. Não precisava saber o nome da técnica de iluminação para ser útil. Wade quis agradecer com uma fala grandiosa sobre cidadãos que salvam o dia. Ela pediu que ele apenas afastasse o quadro de pistas da entrada da barraca. Arthur fez isso. Kezess observou que, no festival, até a investigação de um objeto perdido era reorganizada por alguém que precisava atender uma fila.
+— Três carros idênticos — concluiu Wade. — O prêmio aprendeu a se multiplicar.
 
-Quando encontraram a ficha assinada, Arthur não concluiu que a técnica havia agido sem autorização. A assinatura mostrava autorização real, com instrução de retorno ambígua. Kezess pareceu decepcionado com a falta de um culpado. Não porque quisesse punição, explicou, mas porque uma causa sem intenção era mais difícil de encerrar. Arthur disse que a solução seria melhorar a frase e a comunicação entre palco e oficina. Wade perguntou se poderiam ao menos chamar o erro de “o vilão do dia”. A técnica, já avisada, respondeu que aceitaria esse título para a palavra “depois”, desde que não fosse impresso no crachá dela.
+Arthur pôs as fotos em ordem. A das mesas era da época da preparação. No palco havia um carro com uma faixa parecida. Restou a da menina.
 
-No primeiro setor, uma atendente disse que o carro seguira para as mesas. No segundo, um mecânico jurou tê-lo visto perto do palco. No terceiro, uma criança mostrou uma fotografia em que a pintura aparecia atrás de Optimus. Wade concluiu que havia três carros idênticos e que o prêmio aprendera a se multiplicar. Arthur colocou as fotos em ordem. A imagem das mesas era antiga, tirada na preparação; a do palco mostrava outro veículo com uma faixa parecida; a da criança era atual. O carro passara pelo Pátio dos Gigantes.
+— E por que vocês acham que essa é de hoje? — perguntou Kezess.
 
-Optimus reconheceu a pintura. Vira o carro ser levado numa plataforma baixa, sem motor ligado. O condutor apresentara uma ficha de deslocamento assinada. Kezess quis saber por quem. O nome era de uma técnica de iluminação. Encontraram-na no Mirante das Estrelas, cercada de cabos e profundamente surpresa ao descobrir que alguém procurava o carro. Ela tinha pedido a peça central da fotografia do espetáculo daquela noite. Na ficha, “retornar ao box antes da apresentação” fora digitado como “retornar depois da apresentação”. Uma palavra transformara o prêmio em desaparecido.
+Chamaram a fotógrafa. Ela apontou um canto da imagem em que se podia ler o relógio do telão. Tinham a primeira hora confiável da manhã e um destino, o Pátio dos Gigantes.
+
+Wade deu a pequena testemunha por contratada. A mãe avisou que a menina tinha uma apresentação de música à tarde. O grupo dela não ia perder uma integrante por um dia inteiro só para caçar um carro.
+
+No caminho do pátio, Arthur quase acrescentou às provas um tapete de proteção fora do lugar. Um trabalhador explicou que o afastara para limpar o suco que uma criança derramara no chão.
+
+— Registram também o que descartam? — quis saber Kezess.
+
+— Claro. Daqui a meia hora a gente estaria acusando o tapete outra vez.
+
+Wade anotou “suco inocente”. À vista da foto que Arthur lhe mandou, Price quis saber se era mesmo aquele o melhor uso que podiam dar a um terminal da Baluarte. Para ser honesto, até ali Arthur não descobrira método mais eficiente do que parar e conversar com quem estava por perto.
+
+Optimus reconheceu a pintura. Vira o carro passar de motor desligado, numa plataforma baixa. O condutor lhe apresentara uma ficha de deslocamento assinada.
+
+— Por quem? — perguntou Kezess.
+
+Por uma técnica de iluminação.
+
+A senhora de uma barraca de bebidas também reconheceu a plataforma. Lembrava do rangido de uma roda e apontou para o mirante. Wade ensaiou um agradecimento solene aos cidadãos que salvam o dia. A senhora preferia que tirassem o quadro de pistas da entrada da barraca. Arthur tratou disso. Kezess observou que, naquela festa, até o rumo de uma investigação dependia de quem tinha uma fila para atender.
+
+Encontraram a técnica no Mirante das Estrelas, no meio de um emaranhado de cabos. Ficou espantada ao saber que procuravam o carro. Pedira justamente aquele para o centro da fotografia do espetáculo daquela noite, e ali estava ele.
+
+Arthur conferiu a ficha. A assinatura valia. Já na instrução de retorno, onde devia estar escrito “retornar ao box antes da apresentação”, alguém digitara “retornar depois da apresentação”. Por uma palavra o carro passara à condição de desaparecido.
+
+Kezess pareceu decepcionado com a falta de um culpado. Explicou que não fazia questão de castigar ninguém. Só achava mais difícil dar por encerrado um problema que ninguém quisera causar.
+
+Arthur propôs mudar a frase e acertar como palco e oficina avisariam um ao outro. Wade ainda reivindicou o direito de eleger o “vilão do dia”.
+
+— Por mim, pode dar o título ao “depois” — disse a técnica. — Só não vá imprimir no meu crachá.
 
 **Deadpool:**
 
@@ -198551,47 +198619,97 @@ Optimus reconheceu a pintura. Vira o carro ser levado numa plataforma baixa, sem
 
 ### A pintura tinha donos
 
-No mirante, Rias encontrou os mecânicos que prepararam o carro. Um deles estava aborrecido por descobrir o deslocamento pela voz de Wade. Não achava que o veículo fora roubado; achava que tinham transformado meses de trabalho em acessório de uma projeção sem perguntar à equipe. A técnica de iluminação mostrou a autorização assinada. O mecânico não contestou a assinatura. Contestou que ninguém o avisara quando mudaram a hora da fotografia.
+No mirante, Rias encontrou os mecânicos que tinham preparado o carro. Um deles ainda custava a admitir que precisara ouvir a voz de Wade para saber do deslocamento. Roubo nem lhe passara pela cabeça. O que doía era ver meses de trabalho da oficina virarem acessório de uma projeção sem que ninguém os consultasse.
 
-Kezess perguntou por que não bastava tirar uma imagem nova. O mecânico apontou os nomes pintados nas laterais. Algumas pessoas não estariam presentes no fim do dia porque seus turnos acabariam antes. Tinham combinado a fotografia no pátio para que todos aparecessem com o veículo. Se o carro voltasse tarde, a equipe seria substituída por um cenário vazio. Arthur ouviu e propôs fotografar primeiro os trabalhadores no mirante, onde o carro estava agora, depois levar a máquina ao pátio para quem chegasse mais tarde. A técnica concordou em ceder a luz natural antes de ligar qualquer projeção.
+A técnica mostrou a autorização.
 
-Rias chamou a soldada da CHARLIE, que estava na oficina, e explicou a mudança sem prometer em nome dela. A soldada tinha uma pausa marcada. Disse que podia subir se alguém cobrisse a bancada por meia hora; não deixaria uma máquina aberta para cumprir uma fotografia. O Slayer encontrou a pessoa do turno seguinte e perguntou se queria antecipar a troca. Ela aceitou. Os dois mecânicos restantes vieram a pé, discutindo se o farol esquerdo do carro precisava estar aceso na imagem. Wade quis decidir por votação pública. A soldada disse que a equipe escolheria. Ele ganhou o cargo de segurar uma caixa de peças fora do enquadramento.
+— Eu sei que assinaram. Só queria que alguém tivesse me avisado quando mudaram a hora da foto.
 
-A fotografia saiu com tinta, suor, uniforme e uma pessoa que insistira em trazer um pano para limpar a última marca do para-brisa. Kezess olhou o resultado e percebeu por que a placa de homenagem não era adereço. Os nomes não davam brilho ao carro; apontavam para quem teria de consertá-lo quando a projeção acabasse. Pediu uma cópia, mas o mecânico perguntou primeiro se todos na imagem concordavam. O convidado aceitou esperar a resposta. Para Wade, isso foi o ponto mais improvável do caso.
+A Kezess parecia simples tirar outra foto. O mecânico passou o dedo pelos nomes nas laterais do carro. Alguns daqueles turnos acabavam cedo. Tinham combinado a foto no pátio para caberem todos nela. Se esperassem o carro voltar, iam fotografar o cenário vazio.
+
+— E se a gente começar aqui? — propôs Arthur. — Pega o pessoal que sai cedo e depois leva o carro pro pátio pra quem chegar mais tarde.
+
+A técnica cedeu o espaço. Aproveitariam a luz natural antes de ligar as projeções.
+
+Rias chamou a soldada da CHARLIE na oficina. Explicou a mudança e deixou que ela dissesse se dava para vir. Tinha uma pausa marcada, mas precisava de alguém na bancada por meia hora. Não ia largar uma máquina aberta por uma foto.
+
+Slayer perguntou à pessoa do turno seguinte se poderia antecipar a troca. Ela aceitou. Os outros dois mecânicos vieram a pé, discutindo se o farol esquerdo devia aparecer aceso. Wade propôs votação popular. A soldada reservou a decisão à equipe e deu a ele uma incumbência à altura. Segurar uma caixa de peças bem longe do enquadramento.
+
+Na foto saíram o suor, os uniformes manchados de tinta e até o pano de quem insistira em limpar a última marca do para-brisa. Kezess pôde finalmente ligar os nomes das placas aos rostos de quem, apagadas as luzes do espetáculo, teria de consertar aquele carro. Pediu uma cópia. O mecânico quis consultar primeiro todo mundo que aparecia na imagem. Kezess concordou em esperar.
+
+Para Wade, de tudo que acontecera desde a manhã, aquilo era o menos provável.
 
 ### O problema que não era só uma palavra
 
-Quando a notícia do carro reaparecido chegou ao palco, Wade já havia prometido ao público que resolveria o caso antes do pôr do sol. Poderia simplesmente anunciar que encontraram o veículo no mirante. Pediu, porém, que Arthur e a técnica subissem com ele para explicar a confusão. A técnica recusou ser transformada em culpada de uma piada. Arthur propôs mostrar o formulário com a palavra ambígua e a correção feita por todos, sem nomes. Wade aceitou. No palco, disse que o carro não fugira, não fora roubado e, para sua decepção, não aprendera a dirigir sozinho. Estivera onde uma equipe o colocara para uma apresentação autorizada. O erro fora não dizer à oficina quando voltaria.
+Ainda restava levar o carro de volta. A equipe do palco ajustara as luzes para projetar sobre a pintura. O mecânico queria revisar as placas antes de mover o veículo outra vez. Price reuniu os dois. Com a foto do mirante pronta, dava para voltar pelo caminho curto a tempo da cerimônia e usar uma maquete nos testes seguintes.
 
-A plateia riu da primeira frase e ouviu a segunda. Um mecânico levantou o braço para mostrar que a placa de homenagem seria vista na cerimônia como previsto. A técnica ficou fora do palco, acompanhando o teste de luz. Kezess perguntou a Arthur por que era importante explicar um equívoco tão pequeno a tanta gente. Arthur apontou para o mecânico: durante uma hora, alguém achara que uma homenagem feita por meses talvez não acontecesse. O tamanho do público não tornava o problema maior, mas podia ajudar a corrigir a versão que circulava entre ele.
+— Da próxima vez, antes de prometerem um carro ao palco, falem com a oficina — pediu o mecânico.
 
-No corredor, a criança fotógrafa encontrou Wade sem o chapéu e disse que ele parecia menos detetive. Wade respondeu que o caso terminara e que aposentara o personagem invicto. Ela perguntou quantos casos havia resolvido. Ele começou a contar a história do carro; Arthur lembrou que a criança tinha feito a fotografia decisiva. Wade corrigiu o título para “assistente do detetive mirim”. A menina exigiu que seu nome viesse primeiro. Kezess, ouvindo, sugeriu que todos fossem simplesmente chamados pelo nome. Wade disse que isso acabaria com metade da diversão. A criança respondeu que ainda seria mais fácil encontrá-la nas fotos.
+A técnica concordou. Wade quis aquilo por escrito numa placa enorme, para poder ignorá-la com todo o drama que merecia. Price garantiu que ele seria o primeiro a ler.
 
-Rias percebeu que ninguém esquecera o erro, mas também ninguém precisava carregá-lo como vergonha. A Baluarte consertara a ficha, devolvera o carro e ganhara uma história ridícula o bastante para ser contada na mesa. Arthur guardou uma cópia do formulário antigo para lembrar por que “depois” não serve como horário. Wade guardou a fotografia da equipe de investigação. Kezess pediu que a dele não fosse usada como cartaz sem perguntar antes. Wade, surpreendentemente, prometeu perguntar.
+Durante o teste de luz, Kezess viu os nomes dos mecânicos se espalharem enormes pelo chão do mirante. Enfim entendeu a gravidade daquela ausência. Era tão fácil organizar uma homenagem e esquecer de trazer os homenageados.
 
-A técnica não podia simplesmente devolvê-lo. O palco usaria a pintura como superfície de projeção, e toda a equipe tinha ajustado a luz a partir dela. O mecânico do prêmio, depois da fotografia, também não queria que o carro fosse movimentado de novo antes de revisar as placas. Price juntou os dois. A fotografia no mirante já tinha sido feita. Havia tempo para levar o veículo de volta por uma rota curta antes da cerimônia; a projeção poderia ser testada com uma maquete depois. O mecânico pediu que ninguém prometesse o carro ao palco sem consultar a oficina na próxima vez. A técnica concordou. Wade pediu que escrevessem isso numa placa enorme, para que ele pudesse ignorá-la de modo dramático. Price respondeu que o primeiro a ler seria ele.
+O carro chegou ao box com uma hora de folga. Nenhum portal o escondera, ninguém o apostara numa corrida secreta e Wade se lembrava perfeitamente da noite anterior. Começava a circular pela festa uma foto dele de chapéu, entre Arthur e Kezess, com a legenda “equipe de investigação”.
 
-Kezess observou o carro durante o teste de luz. Os nomes dos mecânicos apareceram ampliados sobre o chão. Entendeu, enfim, por que a ausência importara. Não se tratava do preço da máquina. Uma homenagem podia falhar se quem a organizava esquecesse para quem era feita.
+Kezess pediu que a tirassem de circulação. A menina que fizera a foto ofereceu outra, com todos olhando para a câmera. Ele aceitou a segunda, mas fez questão de dizer que a primeira continuava ruim. Wade declarou que nunca ninguém fora tão honesto sobre as fotos dele.
+
+Rias encontrou Slayer junto ao carro, conferindo a grafia dos nomes nas placas. Ele quis saber se ela tinha gostado do caso.
+
+— Sobretudo do fim. Sem inimigo secreto.
+
+Estavam tão acostumados a ameaças descomunais, pensou Rias. E por pouco uma frase mal escrita não sumia com uma homenagem no meio da própria festa.
+
+Wade prometera ao público uma solução antes do pôr do sol. Quando a notícia de que o carro reaparecera chegou ao palco, pediu que Arthur e a técnica subissem com ele. Ela recusou o papel de culpada da piada. Arthur sugeriu que mostrassem a ficha corrigida em conjunto, com o “depois” em destaque e sem nomes. Wade aceitou.
+
+— O carro não fugiu, não foi roubado e, para minha decepção, ainda não aprendeu a dirigir sozinho. Estava no lugar onde a equipe o pôs, com autorização, para uma apresentação. Faltou avisar à oficina a que horas ele ia voltar.
+
+A plateia riu do começo e ouviu o resto. Um mecânico levantou o braço para mostrar que a placa de homenagem estaria na cerimônia como previsto. A técnica acompanhava o teste de luz fora do palco.
+
+Kezess quis saber por que dar tanta publicidade a um engano tão pequeno. Arthur indicou o mecânico. Durante uma hora aquele homem achara que o trabalho de meses talvez nem chegasse à festa. E ali estava uma boa parte das pessoas que tinham ouvido a versão errada.
 
 ### O detetive sem caso
 
-Na noite seguinte, a placa corrigida continuava na oficina. Um piloto perguntou quem havia decidido colocá-la ali. O mecânico explicou o caso sem aumentar a história: um carro autorizado para dois usos, uma palavra ambígua e uma equipe que perdera uma hora procurando o que estava à vista. O piloto leu a ficha nova e disse que usaria o mesmo campo de horário para o próprio veículo. A graça da investigação não impedira que deixasse uma melhoria concreta.
+No corredor, a menina encontrou Wade de cabeça descoberta e disse que ele parecia menos detetive. Wade explicava que aposentara invicto o personagem quando ela quis saber quantos casos ele resolvera. Começou pelo do carro. Arthur lembrou quem fizera a fotografia decisiva.
 
-Mais tarde, Rias encontrou a técnica e o mecânico revisando juntos o formulário usado para pedir veículos de exposição. Não eram amigos de longa data. Tinham se irritado um com o outro naquela manhã e ainda discordavam sobre quanto tempo o carro poderia ficar sob as luzes. Mesmo assim, escreveram dois horários claros e um campo para a pessoa que autorizaria cada movimento. A criança da fotografia trouxe seu aparelho e pediu que posassem ao lado do carro. Os dois recusaram no começo. Kezess apontou que, se a imagem mostrasse apenas o prêmio, a história do dia voltaria a perder quem o manteve no lugar certo. A técnica aceitou. O mecânico ficou ao lado, segurando o formulário como se fosse um troféu estranho.
+— Retifico. Assistente da detetive mirim.
 
-O Slayer viu a foto no telão pequeno da oficina e perguntou a Price se a investigação mobilizara algum posto que deveria estar em outra área. Não. Chief mantivera os turnos; Arthur e Wade eram visitantes disponíveis naquele intervalo, e Kezess participara por curiosidade. O comandante pareceu satisfeito. Não queria que um mistério cômico se tornasse desculpa para retirar gente da segurança do circuito. Price respondeu que, para uma vez, Wade tinha seguido o limite estabelecido. Wade apareceu e exigiu que a frase fosse colocada no relatório oficial. Price disse que faria isso se ele devolvesse o chapéu emprestado ao setor de figurino. Wade retirou-o lentamente, como alguém entregando uma condecoração.
+A menina exigiu que o nome dela viesse primeiro.
 
-Arthur guardou uma cópia da fotografia. Kezess perguntou por quê. Não era a prova de uma ameaça superada, disse Arthur; era a prova de que três pessoas com poderes e posições desproporcionais tinham passado uma manhã seguindo um carro porque os mecânicos mereciam aparecer na cerimônia. Kezess respondeu que o resumo soava ridículo. Arthur concordou. Era uma das melhores lembranças do festival até ali.
+— Por que não chamam cada um pelo nome? — sugeriu Kezess.
 
-O carro voltou ao box com uma hora de folga. Nenhum portal fora usado para escondê-lo, ninguém havia apostado a máquina numa corrida secreta e Wade não perdera a memória de uma noite anterior. Ainda assim, uma foto dele usando chapéu ao lado de Kezess e Arthur começou a circular pela festa com a legenda “equipe de investigação”. Kezess pediu a retirada da imagem. A criança que a tirara ofereceu outra, desta vez com todos olhando para a câmera. Ele aceitou a segunda e disse que a primeira continuava ruim. Wade declarou que isso era a coisa mais honesta que alguém dissera sobre suas fotos.
+— Aí acaba metade da graça!
 
-Rias encontrou o Slayer junto ao carro, conferindo se os nomes nas placas estavam corretos. Ele perguntou se ela achara o caso interessante. Ela respondeu que sim, sobretudo por ter terminado sem um inimigo secreto. A Baluarte estava acostumada a ameaças imensas. Precisava também aprender a corrigir uma autorização mal escrita antes que uma homenagem desaparecesse no meio da própria festa.
+— Mas fica bem mais fácil me achar nas fotos — disse a menina.
 
-À noite, Sona mostrou a Rias duas imagens que circulavam em grupos diferentes. A primeira era a vaga vazia com uma legenda alarmada. A segunda mostrava os mecânicos ao lado do carro, no mirante, com a hora da fotografia. Quem recebera apenas a primeira ainda perguntava pelo “desaparecimento”. Grayfia ajudou a enviar a segunda aos contatos do Submundo que tinham visto a pergunta inicial, acompanhada de uma frase curta: deslocamento autorizado, horário corrigido, equipe fotografada. Não era controle sobre todas as histórias que os convidados contariam. Era uma forma de não deixar uma suspeita ocupar o lugar de um fato conhecido.
+Quando Wade quis anexar ao relato a foto com o chapéu, a menina disse que podia mostrar aos amigos, desde que não fingisse ter resolvido tudo sozinho. Arthur concordou. Para surpresa dos dois, Kezess pediu que incluíssem a imagem da menina apontando o relógio no telão. Era a ela que deviam a primeira hora confirmada.
 
-Deadpool quis anexar sua fotografia com o chapéu. A criança que a tirara disse que ele podia mostrar a amigos, mas não fingir que resolvera o caso sozinho. Arthur concordou. Kezess, surpreendendo os dois, pediu que incluíssem a imagem da menina apontando o relógio no telão. Ela era a pessoa que dera a primeira hora confiável. Wade respondeu que a promoção de assistente para investigadora principal estava aprovada, embora ninguém lhe tivesse pedido a aprovação.
+Wade aprovou a promoção de assistente a investigadora principal, embora ninguém lhe tivesse pedido aprovação. Slayer, que ouvira a conversa, quis saber o que a menina desejava ganhar. Chegar a tempo da apresentação de música. Ele lhe indicou o caminho mais curto até o palco por fora do corredor de carga. Para Rias, era a recompensa mais justa. A menina podia voltar à própria festa depois de ajudar os adultos a procurar um carro que nem saíra de lá.
 
-O Slayer ouviu a conversa e perguntou à menina o que desejava como prêmio. Ela queria chegar a tempo da apresentação de música. Ele mostrou a rota mais curta até o palco, sem cortá-la pelo corredor de carga. Rias ficou com a impressão de que aquela era a única recompensa que fazia sentido: a criança voltaria à própria festa depois de ajudar os adultos a encontrar um carro que nunca saíra da festa da Baluarte.
+Mais tarde, Rias viu a técnica e o mecânico inclinados sobre a ficha de requisição de veículos da exposição. Tinham se irritado um com o outro de manhã e ainda discordavam sobre quanto tempo a pintura podia ficar sob as luzes. Mesmo assim, já haviam estipulado dois horários precisos e reservado um campo para quem autorizasse cada movimento.
+
+A pequena fotógrafa reapareceu de aparelho na mão e pediu que posassem junto ao carro. Os dois recusaram. Kezess observou que, se na imagem saísse apenas o prêmio, outra vez ficariam de fora as pessoas que o tinham posto no lugar certo. A técnica acabou cedendo. O mecânico ficou ao lado dela com a ficha erguida feito um troféu dos mais estranhos.
+
+Ao ver a foto na tela pequena da oficina, Slayer quis saber de Price se algum posto ficara descoberto. Chief mantivera todos os turnos. Arthur e Wade estavam livres naquele intervalo, e Kezess se juntara a eles por curiosidade. Slayer se deu por satisfeito. A segurança do circuito tinha mais o que fazer do que correr atrás de mistérios.
+
+— Pela primeira vez, Wade respeitou o limite combinado — admitiu Price.
+
+Wade surgiu na mesma hora, exigindo a frase no relatório oficial. Price aceitou, assim que ele devolvesse ao figurino o chapéu emprestado. Com a solenidade de quem entrega uma condecoração, Wade o retirou devagar.
+
+Arthur guardou uma cópia da foto. Quando Kezess lhe perguntou a razão, explicou que ali estava a prova de que três sujeitos com poderes e cargos fora de proporção tinham passado uma manhã inteira atrás de um carro para que os mecânicos aparecessem na cerimônia.
+
+— Dito assim, soa ridículo.
+
+Arthur concordou. Já era uma de suas melhores lembranças da festa.
+
+À noite, Sona mostrou a Rias duas imagens que rodavam em grupos diferentes. Uma trazia a vaga vazia sob uma legenda alarmada. Na outra, com a hora da foto, os mecânicos posavam junto ao carro no mirante. Quem só recebera a primeira continuava perguntando pelo “desaparecimento”.
+
+Grayfia ajudou a fazer a segunda chegar aos mesmos contatos do Submundo que tinham recebido a pergunta inicial. Acompanhava a foto um recado curto. “Deslocamento autorizado, horário corrigido, equipe fotografada.” Dali em diante, cada convidado contaria sua história. Ao menos sabiam como a busca terminara.
+
+Rias ainda ouvia falar do erro. Agora rendia uma boa história à mesa, sem que ninguém tivesse de baixar a cabeça. Arthur guardou uma cópia da ficha antiga para se lembrar de que “depois” não serve como horário. Wade ficou com a foto da equipe de investigação. Kezess fez um único pedido. Se a quisesse para um cartaz, que perguntasse antes. Wade, para surpresa geral, prometeu perguntar.
+
+Na noite seguinte, a placa corrigida ainda estaria na oficina. Um piloto ia perguntar de quem fora a ideia de pôr aquilo ali. O mecânico contaria, sem aumentar um ponto, a história de um carro autorizado para dois usos, uma palavra ambígua e uma hora inteira procurando o que estava à vista.
+
+Depois de ler a ficha nova, o piloto faria um único comentário. Ia usar aquele mesmo campo de horário na do carro dele.
 
 <!-- fim do capítulo 85 -->
 
@@ -198599,13 +198717,25 @@ O Slayer ouviu a conversa e perguntou à menina o que desejava como prêmio. Ela
 
 ### Onde a música não chegava inteira
 
-O corredor da cozinha também era passagem para quem voltava do turno. Uma soldado entrou com o uniforme manchado de poeira de oficina e perguntou se ainda havia jantar. A cozinheira disse que guardara uma porção, como fazia nos dias comuns. A mulher estranhou ver Kratos sentado ali; ele respondeu que a mesa não tinha reserva em seu nome. Ela se sentou com colegas e começou a contar que uma criança da exposição de Jaegers lhe ensinara a usar a maquete antes que ela encontrasse a própria equipe. Kratos ouviu sem transformar a história em lição. Quando a soldado disse que se sentira embaraçada, respondeu que quem aprende algo numa festa pode agradecer em vez de fingir que já sabia.
+Na hora do jantar do nono dia, Kratos levou algum tempo para achar um lugar onde pudesse se sentar sem ouvir ao mesmo tempo o palco, o circuito e o microfone de Deadpool. Acabou atrás da cozinha, numa mesa onde as panelas abafavam o pior do barulho. Gostava até de companhia. Queria só terminar uma refeição antes que alguém pedisse uma foto com o homem que carregava nas costas tantas histórias de deuses.
 
-Rias chegou justamente quando a mulher contava a parte da maquete em que perdera o equilíbrio virtual. A soldado achou que a princesa do Submundo talvez não quisesse ouvir uma conversa de oficina. Rias pediu que terminasse. Ela também errara o teste com Issei. As duas compararam os momentos em que olharam para o lado errado e acabaram rindo da mesma falha. Kratos continuou comendo. Era o lugar mais quieto que encontrara, mas não precisava ser vazio.
+Pelo corredor da cozinha voltava o pessoal do turno. Uma soldada com o uniforme encardido de poeira da oficina espiou pela porta. Ainda dava tempo de jantar? A cozinheira tinha guardado uma porção, como em qualquer dia de trabalho. Já a presença de Kratos à mesa era novidade, e a mulher deixou transparecer o espanto.
 
-Kratos procurou um lugar para sentar sem precisar ouvir o palco, o circuito e o microfone de Deadpool ao mesmo tempo. Encontrou uma mesa atrás da cozinha, onde o som da festa chegava suavizado pelo ruído das panelas. Não estava tentando fugir dos convidados. Queria terminar uma refeição antes que alguém pedisse uma fotografia com o homem que carregava histórias de deuses nas costas.
+— A mesa não está reservada em meu nome — disse ele.
 
-Uma família de soldados pediu licença para ocupar a mesa ao lado. A criança reconheceu Kratos como o homem que lhe oferecera pão no dia anterior. Quis saber se ele mesmo preparara o prato. Ele respondeu que ajudara a grelha, não a receita. A mãe pediu que a menina deixasse o visitante comer. Kratos disse que a pergunta não atrapalhava. O que atrapalhava era Wade aparecer com uma câmera grande demais para o corredor.
+Ela se sentou com os colegas e começou a contar como, na exposição dos Jaegers, antes mesmo de achar sua equipe, uma criança já lhe ensinara a usar a maquete. Morrera de vergonha.
+
+— Quando alguém lhe ensina alguma coisa numa festa, pode agradecer — disse Kratos. — Dá menos trabalho que fingir que já sabia.
+
+Rias chegou na parte em que a soldada perdia o equilíbrio na simulação. A mulher interrompeu a história, sem saber se uma princesa do Submundo teria paciência para conversa de oficina.
+
+— Agora termina. Eu também errei quando fiz o teste com o Ise.
+
+Ao comparar o momento exato em que cada uma olhara para o lado errado, as duas caíram na risada. Kratos continuou comendo. Ainda era a mesa mais sossegada que encontrara.
+
+Uma família de militares pediu licença para ocupar a mesa vizinha. A menina reconheceu o homem que lhe dera pão na véspera. Ele mesmo tinha feito o prato? Kratos explicou que ajudara na grelha. A receita era de outra pessoa.
+
+A mãe pediu à filha que o deixasse comer em paz. Kratos garantiu que uma pergunta daquelas não incomodava. Incomodava, por exemplo, Wade entrando no corredor com uma câmera mais larga que a passagem.
 
 **Deadpool:**
 
@@ -198615,13 +198745,33 @@ Uma família de soldados pediu licença para ocupar a mesa ao lado. A criança r
 
 — Então fale baixo para que continue secreto.
 
-Wade baixou a voz por quatro segundos. A cozinheira o colocou para levar pratos a uma mesa distante. Jin-Woo, passando pelo corredor com uma caixa de ingredientes, enviou uma sombra para ajudá-lo. Wade tentou conversar com ela; a sombra não respondeu, o que o deixou mais falante ainda. Kratos viu os dois desaparecerem e voltou ao prato. A criança perguntou se isso acontecia sempre. Ele disse que, naquela organização, o silêncio era uma atração mais rara que qualquer nave.
+Wade falou baixo por quatro segundos. A cozinheira o despachou com uma pilha de pratos para a mesa mais distante que encontrou. Jin-Woo passou por ali carregado de ingredientes e mandou uma sombra ajudar. Wade puxou conversa. Faltou só a sombra se recusar a responder para ele desandar a falar.
+
+Quando a dupla sumiu de vista, Kratos retomou o jantar.
+
+— É sempre assim? — quis saber a menina.
+
+— Nesta organização, o silêncio é uma atração mais rara do que qualquer nave.
 
 ### A receita que não tinha dono
 
-A dúvida sobre o molho alcançou outra mesa. Um visitante de Dicathen dizia que reconhecia a especiaria e que, no mundo dele, ela era usada em quantidades menores. O cozinheiro respondeu que a própria receita já a diluía. A cozinheira da Baluarte pediu que os dois provassem a versão servida antes de continuar a discussão. Eles experimentaram, fizeram caretas diferentes e acabaram concordando em oferecer um aviso de sabor forte além do aviso de ingrediente. A placa ganhou duas linhas. Ninguém precisou decidir qual tradição culinária estava correta para permitir que uma família escolhesse o prato.
+Vinham à cozinha pratos de várias realidades. Um deles tinha parado na bancada. A responsável conhecia os ingredientes que iam na bandeja, mas, com aquela identificação, como ia saber a quem podia servir o molho?
 
-Kratos ajudou a colocar as travessas em ordem. Um soldado que o reconhecera de campanhas antigas perguntou se ele se sentia estranho servindo comida enquanto naves e Jaegers estavam expostos a poucos quarteirões. Kratos respondeu que já vira cidades arruinadas por guerras em que todos sabiam brandir uma arma e poucos sabiam manter uma mesa disponível depois. O soldado esperara uma resposta mais curta; recebeu ainda uma instrução para levar água ao cozinheiro, que trabalhava perto do calor havia horas.
+A chamado de Kratos, veio o cozinheiro visitante. Ofendeu-se. Desde quando a comida dele oferecia perigo?
+
+— Sei que o molho é gostoso — disse a cozinheira da Baluarte. — Preciso saber o que o senhor pôs nele. Pode ter alguém com alergia na fila.
+
+Repassaram a receita. Encontraram uma especiaria que precisava constar do aviso e fizeram uma placa com letras que se liam de longe. Ao lado da travessa original puseram outra, sem a especiaria.
+
+A discussão chegou à mesa de um visitante de Dicathen. Conhecia bem o tempero. Em seu mundo, uma pitadinha bastava. O cozinheiro protestou que já o diluía na receita. Antes de mais nada, sugeriu a cozinheira, que tal provarem o molho como vinha à mesa?
+
+Cada um fez uma careta diferente. Pelo menos quanto à necessidade de avisar que o sabor era forte, chegaram a um acordo. A placa ganhou duas linhas e as famílias puderam escolher o jantar enquanto as tradições culinárias dos dois mundos seguiam em desacordo.
+
+Kratos ajudava a pôr as travessas em ordem quando um soldado o reconheceu dos tempos de campanha. A poucos quarteirões dali estavam em exposição naves e Jaegers. Ele não se sentia estranho ali, servindo comida?
+
+— Já vi cidades em ruínas depois de guerras em que todos sabiam brandir uma arma. Quando a guerra acabava, poucos sabiam pôr uma mesa. Leve água àquele cozinheiro. Faz horas que ele está no calor.
+
+O soldado contava com uma resposta de duas palavras.
 
 **Soldado:**
 
@@ -198631,63 +198781,125 @@ Kratos ajudou a colocar as travessas em ordem. Um soldado que o reconhecera de c
 
 — Estou lhe mostrando uma pessoa com sede.
 
-O soldado levou a jarra. Voltou com outra para a mesa. Rias notou que a fala de Kratos não transformava a cozinha em campo de batalha. Dava peso ao que a cozinha já fazia, sem tomar o trabalho dos responsáveis para si.
+A jarra foi para o cozinheiro. Na volta, o soldado trouxe outra para a mesa. Rias tinha visto o homem entrar de olho em Kratos. Agora, ao menos, mais uma pessoa ali reparara em quem passava a noite ao fogo.
 
-A cozinha recebia pratos de várias realidades, mas uma bandeja chegara sem identificação suficiente para ser servida. A responsável sabia o nome dos ingredientes, não as restrições alimentares de quem os preparara. Kratos chamou o cozinheiro visitante. O homem ficou ofendido por pensarem que sua comida era perigosa. A cozinheira explicou que não julgava o sabor; precisava saber o que havia no molho antes de oferecer a alguém que podia ser alérgico. O visitante descreveu a receita. Encontraram uma especiaria que exigia aviso. Fizeram uma placa legível e serviram o prato ao lado de uma versão sem ela.
+O visitante ainda examinava a placa perto do molho. Kratos terminou de arrumar as travessas e se dirigiu a ele.
 
 **Kratos:**
 
 — Se quer que o prato seja lembrado, permita que as pessoas saibam o que estão escolhendo.
 
-O cozinheiro concordou. A menina escolheu a versão simples e depois voltou para provar a outra com autorização da mãe. Gostou de ambas. Kratos não proclamou vencedor. Disse que uma mesa capaz de oferecer escolha era melhor que um desafio feito para envergonhar quem recusasse.
+O cozinheiro assentiu. A menina começou pela versão simples. Com a permissão da mãe, voltou para provar a outra. Gostou das duas. Kratos se recusou a eleger uma vencedora. Preferia uma mesa em que se pudesse escolher a uma em que recusar um desafio fosse motivo de vergonha.
 
-Rias chegou com Sirzechs, recém-chegado ao distrito. Ele esperava encontrar o Slayer num salão de recepção e acabou ao lado de Kratos, uma família e travessas empilhadas. Perguntou se havia assentos livres. A cozinheira apontou dois. Nenhuma pessoa da Baluarte trocou o uniforme por traje formal para recebê-lo; Sirzechs tampouco pediu isso. Conversaram enquanto uma soldado de plantão conferia a fila e um músico se preparava para tocar no setor seguinte.
+Rias foi receber Sirzechs, que acabava de chegar ao distrito. O irmão esperava ser conduzido a algum salão de recepção onde encontraria Slayer. Acabou entre uma pilha de travessas, Kratos e uma família jantando.
+
+— Sobrou lugar para nós?
+
+A cozinheira indicou dois assentos. O pessoal da Baluarte continuou de uniforme e Sirzechs se deu muito bem sem recepção de gala. Conversaram enquanto uma soldada de plantão conferia a fila e um músico se preparava para tocar no setor vizinho.
 
 ### O jogo que Kratos não conhecia
 
-A filha de uma soldado da MIKE deixou um pequeno baralho sobre a mesa. Queria ensinar à mãe um jogo de cartas aprendido na Infinity, mas a mulher ainda estava no turno. Kratos perguntou se a menina precisava de alguém para guardar o lugar. Ela disse que precisava de um adversário. Ele examinou as cartas e respondeu que não conhecia as regras. A menina sorriu como se fosse a melhor notícia da noite.
+A filha de uma soldada da MIKE abriu sobre a mesa um baralhinho. Queria ensinar à mãe um jogo que aprendera na Infinity. Ainda faltava um pouco para a mulher sair do turno.
 
-Issei sentou ao lado para explicar. Fez isso rápido demais, pulando a parte em que uma carta podia trocar de valor conforme o que acontecesse na rodada. Kratos jogou uma peça aparentemente forte e perdeu para a menor. A menina ergueu os braços; Wade, que passava levando pratos, anunciou uma vitória histórica da infância sobre os panteões. Kratos perguntou pela regra omitida. Issei admitiu que também a esquecera. A menina mostrou o desenho no verso da carta. O jogo recomeçou, agora com todos sabendo o mesmo.
+— Precisa de alguém para guardar o lugar? — perguntou Kratos.
 
-Rias chegou antes da terceira rodada. Viu Kratos demorar a escolher uma carta e perguntou se precisava de ajuda. Ele respondeu que a menina tinha construído uma armadilha honesta e que pretendia entendê-la. Não havia constrangimento em perder num jogo que acabara de aprender. Quando a mãe terminou o turno, encontrou a filha ensinando Kratos a vencer a própria primeira jogada. Pediu licença para entrar. A menina passou a carta da vez à mãe; Kratos ficou com as duas adversárias e perdeu de novo.
+— Preciso de um adversário.
+
+Ele examinou as cartas.
+
+— Não conheço as regras.
+
+A menina deu um sorriso de quem acabara de receber a melhor notícia da noite.
+
+Issei puxou um banco e se apressou a explicar o jogo. Em sua pressa, pulou a regra que mudava o valor de uma carta conforme o andamento da rodada. Kratos apostou na que parecia mais forte e perdeu para a menor de todas.
+
+A menina ergueu os braços. De passagem com os pratos, Wade proclamou a vitória histórica da infância sobre os panteões. Kratos quis saber de onde saíra aquela regra. Issei admitiu que até ele tinha esquecido. A menina virou a carta e mostrou o desenho no verso.
+
+Recomeçaram em igualdade de condições.
+
+Antes da terceira rodada, Rias passou por lá e viu Kratos ponderar demoradamente a próxima jogada.
+
+— Quer ajuda?
+
+— Ela armou uma armadilha honesta. Quero entender como fez.
+
+Já tinha perdido e sobrevivera à experiência de aprender um jogo. Quando a soldada da MIKE chegou do turno, encontrou a filha ensinando Kratos a desmanchar a primeira jogada que ela mesma fizera. Pediu para entrar. A menina passou a carta da vez à mãe. Agora contra as duas, Kratos perdeu de novo.
 
 **Deadpool:**
 
-— Registro oficial: duas derrotas e nenhum reino incendiado.
+— Para o registro oficial, duas derrotas e nenhum reino incendiado.
 
 **Kratos:**
 
 — Registro incorreto. Foram três derrotas.
 
-Wade conferiu com a criança e corrigiu no papelão. Um soldado que conhecera Kratos apenas de histórias de guerra pediu para ver o baralho. A menina ofereceu uma partida, não uma fotografia. Ele aceitou. O deus saiu da mesa com menos silêncio do que procurara, mas com a satisfação de ter sido tratado como alguém capaz de aprender regras novas sem que isso diminuísse nada do que vivera.
+Wade consultou a menina e corrigiu a conta no papelão. Um soldado que só conhecia Kratos das histórias de guerra quis ver o baralho. A menina ofereceu a ele uma partida, em lugar de uma foto. Ele aceitou.
+
+Kratos deixou o lugar para o próximo jogador. Tivera bem menos sossego do que procurara. Em compensação, ninguém se espantara de vê-lo aprender uma regra nova e perder com absoluta regularidade.
 
 ### A pergunta do irmão
 
-Sirzechs perguntou a Kratos se ele confiava no modo como a Baluarte misturava celebração e prontidão. Kratos respondeu que não confiava em um nome ou em uma festa. Confiava nas decisões que vira naquele dia: a arena parara por uma peça fora de lugar, a cozinha identificara ingredientes antes de servir e o Slayer aceitara que outros comandassem setores que conheciam melhor. Essas escolhas podiam falhar amanhã; por isso eram repetidas. Sirzechs reconheceu a resposta de alguém que já enfrentara promessas grandiosas demais.
+Entre uma partida e outra, Sirzechs quisera saber até que ponto Kratos confiava naquela mistura de festa e prontidão da Baluarte.
 
-Rias perguntou se Kratos realmente viera ao festival para descansar. Ele disse que sim e que quase conseguira. A cozinheira ofereceu mais pão sem perguntar pelo passado dele, e a menina queria saber se o molho tinha pimenta. Era o tipo de conversa que podia ter em qualquer mundo onde pessoas ainda dividissem comida. Não pretendia fazer da mesa um símbolo de redenção. Queria terminar o prato enquanto estava quente. Sirzechs deixou o assunto onde estava e pediu uma porção da receita sem especiaria forte.
+— Não confio num nome. Muito menos numa festa. Na arena, pararam a prova por causa de uma peça fora do lugar. Aqui esperaram para saber o que havia na comida antes de servir. Slayer deixa no comando de cada setor quem conhece o trabalho melhor do que ele. Nisso confio. Amanhã podem errar. Por isso fazem tudo outra vez.
 
-Sirzechs observara o desfile de carros de longe e perguntara a Rias se ela entendia por que o Slayer montara uma celebração daquele tamanho. Ela respondeu que tinha hipóteses: agradecer às equipes, oferecer aos aliados um lugar para conversar fora da guerra, mostrar ao bairro que pertencia a quem morava ali. Talvez o comandante quisesse também provar a si mesmo que conseguia organizar uma coisa cujo objetivo era apenas ser vivida. Kratos ouviu essa última parte e olhou para a mesa, onde a criança tentava cortar o pão com uma faca sem fio. Não comentou a análise. Ajudou-a a escolher uma peça que funcionasse.
+Sirzechs reconheceu a cautela de quem já escutara promessas grandes demais.
+
+— Veio mesmo descansar, Kratos? — perguntou Rias.
+
+— Vim. Quase consegui.
+
+A cozinheira lhe ofereceu mais pão sem querer saber do passado dele. A menina perguntou se o molho tinha pimenta. Aquele tipo de conversa Kratos podia ter em qualquer mundo onde as pessoas ainda se reunissem para comer. Deixava as questões de redenção para outra hora. Queria acabar o prato quente.
+
+Sirzechs entendeu o recado e pediu uma porção sem a especiaria forte.
+
+Tinha visto o desfile de carros de longe e perguntou à irmã se ela entendia por que Slayer fizera uma festa daquele tamanho.
+
+— Pra agradecer ao pessoal. Pra dar aos aliados uma chance de conversar sem uma guerra no meio. Pro bairro ver que isso tudo pertence a quem mora aqui. Sei lá, tenho um monte de palpites. Às vezes acho que ele quis ver se dava conta de organizar uma coisa só pelo prazer de estar nela.
+
+Kratos ouviu a última parte. À mesa, a faca sem fio da menina ia amassando o pão. Ajudou-a a escolher outra que cortasse e guardou para si sua opinião sobre os palpites de Rias.
 
 — Vocês o conhecem há mais tempo — disse Sirzechs a Kratos. — Ele sempre falou tanto quanto agora?
 
 — Quando tinha com quem falar e achava que valia a pena ser ouvido, sim. Também passou tempo demais respondendo apenas ao perigo. A Baluarte lhe dá outros assuntos.
 
-Rias lembrou do Slayer discutindo uma churrasqueira e o nome de uma peça de carro com a mesma intensidade que usava ao explicar uma rota de retirada. Não era que ele mudasse de personalidade ao sair da armadura; continuava vestido para agir se precisasse. O que mudava era o tipo de pergunta que as pessoas ao redor faziam. Sirzechs guardou a resposta, ainda sem saber que, naquela noite, ouviria uma pergunta do próprio comandante sobre o Inferno.
+Rias lembrou de vê-lo discutir uma churrasqueira e o nome de uma peça de carro com o mesmo empenho que dedicava a explicar uma retirada. Continuava ali de armadura, pronto para agir. O que mudava eram as perguntas que lhe faziam.
 
-Uma música começou no palco distante. A criança reconheceu a melodia que ouvira mais cedo na arena e perguntou se Kratos sabia dançar. Ele disse que não daria demonstração. A mãe respondeu que ninguém pedira uma. A menina queria apenas saber se a música lhe agradava. Kratos considerou por um instante e disse que sim, sobretudo porque dali podia ouvi-la sem perder a conversa. Rias achou a resposta mais franca que uma demonstração de dança teria sido.
+Sirzechs guardou a resposta. Entre as perguntas que a irmã ainda faria ao comandante, havia uma que custaria mais a sair. Era sobre o Inferno.
 
-Sirzechs quis saber como Rias se sentia depois de tantos dias entre aliados que podiam alterar uma cidade inteira para celebrar. Ela respondeu que o tamanho já não era a parte mais surpreendente. O que a impressionava era o modo como uma cozinheira podia dizer não a um monarca, um mecânico podia parar um carro que todos queriam ver e Kratos podia encontrar um canto tranquilo sem que o bairro parasse por causa dele.
+Do palco mais distante veio a melodia que a menina ouvira na arena. Reconheceu a música e quis saber se Kratos sabia dançar.
 
-Kratos ouviu seu nome e disse que o canto não era tão tranquilo agora. Sirzechs pediu desculpas. Kratos respondeu que não queria expulsá-los; apenas apreciava uma conversa em que ninguém exigia uma lição sobre guerra a cada frase. A criança ofereceu-lhe mais pão. Ele aceitou. Rias entendeu que a pergunta de Sirzechs merecia uma resposta posterior, longe da mesa. Por enquanto, estar ali era a resposta suficiente.
+— Não farei demonstrações.
+
+— Ninguém pediu uma — disse a mãe.
+
+A menina só queria saber se ele gostava da música. Kratos pensou um pouco. Gostava, sobretudo porque daquela distância podia ouvi-la sem perder a conversa. Qualquer passo de dança teria dito menos a Rias que aquela resposta.
+
+Como era, perguntou Sirzechs à irmã, passar tanto tempo entre aliados capazes de transformar uma cidade inteira para uma festa?
+
+— Já me acostumei com o tamanho. Ainda acho incrível uma cozinheira poder dizer não a um monarca. Ou um mecânico parar o carro que todo mundo quer ver. Ou o Kratos achar um canto sossegado e o bairro continuar a vida dele.
+
+— Já foi mais sossegado — observou Kratos ao ouvir seu nome.
+
+Sirzechs se desculpou.
+
+— Não estou mandando ninguém embora. Aprecio conversar sem que a cada frase me peçam uma lição sobre a guerra.
+
+A menina ofereceu mais pão e Kratos aceitou. Rias combinou com o irmão que dariam à pergunta dele o tempo que merecia longe daquela mesa. Ali, bastava olhar em volta.
 
 ### A mesa não era de Kratos
 
-Quando Sirzechs e Rias saíram para falar com uma equipe do portal, a cozinheira perguntou à representante dos soldados residentes se a mesa sombreada deveria continuar montada depois da festa. Tinham usado o canto por anos para caixas e descanso rápido. Com mais bancos, virara um lugar onde famílias conversavam longe do palco. A representante disse que a decisão cabia aos moradores do setor, não a Kratos nem ao conselho de visitantes. Marcou uma conversa curta para o fim do turno.
+Enquanto os irmãos foram conversar com uma equipe do portal, a cozinheira procurou a representante dos soldados que moravam no setor. Podia ficar a mesa à sombra depois da festa? Durante anos aquele canto servira para empilhar caixas e dar um descanso breve a quem trabalhava na cozinha. Bastara pôr mais bancos para as famílias descobrirem ali um refúgio longe do palco.
 
-Kratos ouviu seu nome e perguntou por que o tinham associado à mesa. A cozinheira respondeu que Wade a chamava de “refúgio do deus rabugento”. A soldada residente que acabara de chegar do trabalho disse que também gostava do canto antes de saber quem sentava ali. Wade apareceu para defender o apelido. Ela lhe pediu outro que sobrevivesse quando os convidados partissem. Ele escreveu três sugestões e as deixou sobre a bancada, sem exigir que escolhessem nenhuma.
+A representante marcou uma conversa para o fim do turno. Quem ia decidir eram os moradores do setor. Nem Kratos nem o conselho de visitantes tinham voto por eles.
 
-A família da menina do baralho participou da conversa. A mãe queria uma mesa para visitas fora do horário de festa; a filha, um lugar onde pudesse ensinar o jogo sem que um microfone interrompesse. Outro soldado precisava da passagem livre para entregar comida à enfermaria. Moveram os bancos alguns passos e testaram com um carrinho. O canto continuava tranquilo e a rota, aberta. O Slayer passou, observou o teste e perguntou à representante se precisavam de material para fixar a cobertura depois do evento. Ela respondeu que primeiro decidiriam se queriam a cobertura permanente. Ele concordou e foi buscar outra mesa para quem chegava.
+Mas o que tinha ele a ver com a mesa? Kratos ouviu da cozinheira que Wade a batizara de “refúgio do deus rabugento”. Uma soldada recém-chegada do trabalho comentou que já gostava daquele canto muito antes de saber quem sentava ali.
+
+Wade apareceu para defender o apelido. Ela lhe encomendou outro que continuasse a fazer sentido depois que as visitas partissem. Ele deixou três sugestões por escrito na bancada. Podiam até recusar todas, se quisessem.
+
+A mãe da menina do baralho queria trazer visitas fora do horário da festa. A filha só pedia um lugar onde nenhum microfone lhe interrompesse a explicação do jogo. Um soldado lembrou que por ali passava a comida da enfermaria. Arrastaram os bancos alguns passos e fizeram a experiência com um carrinho. Passava bem. O canto continuava sossegado.
+
+Slayer viu o teste e ofereceu material para fixar a cobertura depois do evento. A representante pediu que primeiro os deixasse decidir se queriam uma cobertura permanente. Ele concordou e foi buscar outra mesa para o pessoal que chegava.
 
 **Kratos:**
 
@@ -198697,27 +198909,65 @@ A família da menina do baralho participou da conversa. A mãe queria uma mesa p
 
 — Você pode voltar amanhã. A mesa será de quem estiver aqui.
 
-Ele aceitou o convite sem pedir reserva. Rias, de volta, percebeu que a melhor consequência da presença de Kratos não era uma placa com seu nome. Era a conversa que os residentes fariam mesmo se ele estivesse em outro mundo no dia seguinte.
+Aceitou o convite sem pedir reserva. De volta à cozinha, Rias pensou que era bem melhor assim. Uma placa com o nome de Kratos ficaria na mesa. Aquela conversa os moradores levariam adiante mesmo se amanhã ele estivesse em outro mundo.
 
 ### Quando a mesa cresceu
 
-A menina voltou antes de ir embora para agradecer a Kratos pelo pão. Ele disse que a cozinha o fizera. Ela respondeu que ele soubera qual prato oferecer sem decidir por ela. Kratos não encontrou uma resposta rápida. A mãe chamou a filha, e ele apenas desejou que aproveitasse a música. Rias viu que uma escolha pequena podia ser lembrada por quem a recebera de um modo que ninguém previra ao abrir a mesa.
+Wade reapareceu com os pratos vazios e a notícia de que tinham descoberto a mesa secreta.
 
-No canto da mesa, uma visitante anotava receitas que encontrara nos nove setores. Perguntou a Kratos o nome do pão que a criança escolhera. Ele não sabia. A menina sabia e foi buscar a cozinheira para escrever corretamente. O caderno ganhou uma página com ingredientes, origem e uma observação sobre quem o preparara naquela noite. Wade quis acrescentar uma classificação de “nível de caos” a cada prato. A cozinheira disse que poderia fazer isso no próprio caderno, não no das receitas que seriam publicadas pela biblioteca. Ele aceitou, com a condição de que Kratos experimentasse a sobremesa mais alta da escala. Kratos respondeu que sobremesa não precisava de escala. Mesmo assim provou um pedaço e pediu outro para a criança, depois de confirmar com a mãe que podia.
+— Metade desse pessoal veio porque você contou no microfone — corrigiu a cozinheira.
 
-Quando Rias deixou a cozinha, a música parecia menos distante. O setor não tinha ficado silencioso; ela é que aprendera a reconhecer as vozes entre o som dos palcos. Sirzechs a acompanhou sem exigir a resposta longa prometida. A noite ainda teria carros, luzes e perguntas. Naquela mesa, por enquanto, ninguém precisava ser maior que a própria fome.
+Kratos se levantou para ceder o lugar. A família insistiu que ficasse até acabar de comer. A cozinha abriu ao lado a mesa que Slayer fora buscar.
 
-A cozinha organizou uma segunda mesa sem transformar Kratos em anfitrião obrigatório. Ele ficou porque queria terminar a sobremesa. Um velho piloto da PPDC sentou-se perto e perguntou se o homem enorme também tivera dificuldade para encontrar sossego numa nave. Kratos respondeu que a Infinity tinha lugares tranquilos; o problema era Wade encontrá-los antes. O piloto contou que, em Hong Kong, técnicos também aprendiam a reconhecer o som de uma pessoa que traria uma ideia capaz de atrasar a manutenção. Trocaram histórias sem comparar qual guerra fora pior. A menina, satisfeita, decidiu que homens assustadores podiam conversar sobre gente inconveniente como qualquer vizinho.
+Na ponta, uma visitante recolhia receitas dos nove setores para um caderno. Como se chamava o pão que a menina escolhera? Kratos não fazia ideia. A menina sabia até o nome e foi buscar a cozinheira para garantir que saísse escrito direito. Ganharam uma página com os ingredientes, a origem do pão e o nome de quem o fizera naquela noite.
 
-No fim do turno, a cozinheira pediu que levassem pratos ao ponto de lavagem. Kratos ergueu uma pilha; o piloto levou outra menor. Wade tentou recolher todas as travessas para provar que era útil e quase bloqueou a passagem. A cozinheira distribuiu cargas menores. Ninguém discutiu a capacidade de Wade. O corredor tinha largura limitada, e a água precisava continuar chegando. O Slayer passou no momento em que Kratos carregava a última bandeja e perguntou se alguém o convocara para trabalho. Kratos respondeu que ajudara porque estava ali. O comandante aceitou, sem transformar a cena em prova de humildade para uma plateia que não existia.
+À proposta de Wade de classificar cada prato por “nível de caos”, a cozinheira recomendou a ele um caderno próprio. Aquele ia sair pela biblioteca. Wade aceitou, se Kratos provasse a sobremesa do topo da escala.
 
-Wade voltou com pratos vazios e anunciou que a mesa secreta tinha sido descoberta. A cozinheira corrigiu: ele trouxera metade dos convidados até ali por falar dela no microfone. Kratos levantou-se para ceder lugar a quem chegava, mas a família pediu que terminasse de comer. A cozinha abriu outra mesa ao lado. O espaço tranquilo perdeu parte do silêncio e ganhou uma conversa em que ninguém precisava representar uma lenda.
+— Sobremesa dispensa escala.
 
-Ao sair, Kratos encontrou o Slayer na porta. O comandante perguntou se precisava de alguma coisa. Kratos respondeu que a comida fora boa e a música, tolerável à distância. Slayer disse que registraria o elogio como aprovação do setor. Kratos ameaçou negar ter dito qualquer coisa se Wade transformasse a frase em cartaz. O Slayer prometeu mantê-la fora do alcance do microfone. Foi uma promessa pequena que a Baluarte podia cumprir.
+Provou um pedaço. Depois de consultar a mãe da menina, pediu outro para a pequena.
 
-Na saída, uma soldada do mirante pediu uma porção de comida para a equipe que preparava a apresentação do céu. A cozinheira guardara pratos para eles, mas não sabia se o turno acabaria antes de a comida esfriar. Kratos ajudou a levar as bandejas até o carrinho sem perguntar que máquina seria lançada. A soldada explicou que nenhuma sairia de Kuoh: o bairro veria uma transmissão distante, luzes cenográficas e uma parte do céu que continuaria escura. Ele respondeu que preferia conhecer primeiro essa parte escura. A soldada apontou o caminho de um canto sem projeção, criado a pedido dos residentes.
+Kratos ficou para terminar a sobremesa. A segunda mesa podia se virar muito bem sem um anfitrião. Um veterano da PPDC sentou perto dele e quis saber se o grandalhão também tinha dificuldade para achar sossego a bordo de uma nave.
 
-Rias acompanhou Kratos até a porta. Ele disse que talvez fosse ao mirante, desde que Wade não anunciasse sua chegada como evento. Ela prometeu não contar. Depois o viu parar para esperar a menina do baralho e a mãe passarem com suas cartas. Ele as cumprimentou pelo nome. O céu podia ser enorme naquela noite; aquela mesa já tinha deixado nele uma lembrança pequena do tamanho certo.
+— A Infinity tem bons lugares. O problema é Wade chegar primeiro.
+
+O velho piloto contou como, em Hong Kong, os técnicos aprendiam a reconhecer pelo som dos passos quem vinha com uma ideia para atrasar a manutenção. Trocaram histórias sem entrar no mérito de qual guerra fora pior. A menina do baralho ficou satisfeita em descobrir que homens assustadores falavam de gente inconveniente como qualquer vizinho.
+
+Antes de ir embora, a menina voltou para agradecer a Kratos pelo pão. Ele fez questão de dar o crédito à cozinha.
+
+— Mas o senhor soube qual me oferecer. E deixou que eu escolhesse.
+
+Dessa vez Kratos demorou a encontrar resposta. A mãe chamou e ele só teve tempo de desejar à menina que aproveitasse a música. Quem teria imaginado, pensou Rias, que de tudo naquela mesa ela ia se lembrar justamente da maneira como lhe deram o pão?
+
+No fim do turno, a cozinheira pediu ajuda para levar a louça à lavagem. Kratos ergueu uma pilha de pratos, o piloto outra um pouco menor. Wade, ansioso por ser útil, tentou apanhar todas as travessas e por pouco não fechou a passagem. A cozinheira repartiu a carga. Por mais que ele aguentasse, o corredor não ia ficar mais largo e a água precisava continuar chegando.
+
+Slayer cruzou com Kratos na última bandeja e quis saber se o tinham convocado para trabalhar.
+
+— Estava aqui. Ajudei.
+
+Para Slayer, a explicação bastou.
+
+À porta, o comandante ainda perguntou se lhe faltava alguma coisa. Kratos declarou a comida boa e a música tolerável àquela distância.
+
+— Vou registrar o elogio como aprovação do setor.
+
+— Se Wade fizer disso um cartaz, negarei cada palavra.
+
+Slayer prometeu manter a frase longe do microfone. Uma promessa que a Baluarte estava em condições de cumprir.
+
+Uma soldada do mirante veio buscar comida para a equipe que preparava a apresentação do céu. A cozinheira guardara as porções, mas duvidava que ainda estivessem quentes quando terminasse o turno. Kratos ajudou a pôr as bandejas no carrinho. Nem chegou a perguntar que máquina iam lançar.
+
+A soldada se adiantou. De Kuoh não sairia nenhuma. Do bairro se veriam uma transmissão distante, luzes cenográficas e ainda um pedaço de céu no escuro.
+
+— Começaria pela parte escura — disse Kratos.
+
+A soldada indicou o caminho de um recanto sem projeções que os moradores tinham pedido.
+
+Rias acompanhou Kratos até a porta. Talvez fosse ao mirante, ele lhe confidenciou, desde que Wade não anunciasse a chegada dele como atração. Ela prometeu segredo.
+
+A menina do baralho e a mãe vinham com as cartas. Kratos parou para lhes dar passagem e cumprimentou as duas pelo nome. Por maior que fosse o céu naquela noite, da mesa já levava ao menos duas lembranças.
+
+Ao sair da cozinha com Sirzechs, Rias teve a impressão de que a música soava mais perto. Agora conseguia distinguir as vozes entre um palco e outro. O irmão deixou para depois a resposta longa que ela prometera. Ainda teriam carros, luzes e perguntas pela frente. Naquela mesa ninguém precisara ser maior que a própria fome.
 
 <!-- fim do capítulo 86 -->
 
@@ -198725,37 +198975,57 @@ Rias acompanhou Kratos até a porta. Ele disse que talvez fosse ao mirante, desd
 
 ### Um lançamento que não sairia dali
 
-Antes da abertura ao público, uma equipe testou a projeção sobre o mirante vazio. As luzes cobriram a fachada de uma casa próxima por alguns segundos. O morador saiu à janela e perguntou se veria aquela claridade durante a noite inteira. Shockwave conferiu o ângulo; não deveria alcançar a residência. A lente havia sido colocada na marca do ensaio anterior, deslocada quando moveram as cadeiras. Ajustaram o suporte. O teste seguinte deixou a janela escura e a trajetória inteira sobre a área prevista.
+Enquanto a cozinha separava o jantar do pessoal do mirante, os técnicos testavam a projeção no Mirante das Estrelas ainda vazio. A primeira pessoa a ver o espetáculo foi um vizinho, da janela de casa. Durante alguns segundos a luz tomou a fachada inteira.
 
-O Slayer agradeceu ao morador por ter avisado. O homem respondeu que não se incomodava com a música, mas tinha turno cedo e preferia escolher quando olhar para o céu. A frase acompanhou Rias pelo resto da noite. A festa da Baluarte podia parecer capaz de mudar o horizonte; ainda precisava pedir licença à janela de quem morava nela.
+— Vai ficar assim a noite toda?
 
-O espetáculo aeroespacial começaria no Mirante das Estrelas, mas nenhum foguete seria lançado sobre Kuoh. Shockwave mostrou a Rias as três camadas da apresentação: uma transmissão de uma plataforma remota, uma projeção da Infinity que indicaria a trajetória e luzes cenográficas no bairro. O público poderia acompanhar um teste real sem que uma máquina atravessasse o espaço das casas. Deadpool lamentou que o título “lançamento do quintal” tivesse sido rejeitado. Chief respondeu que o título não era o único problema da proposta.
+Pelo ângulo que Shockwave tinha calculado, aquela luz nem devia chegar à casa. A lente estava no lugar marcado no ensaio anterior. A marca é que saíra do lugar quando mudaram as cadeiras. Acertaram o suporte e repetiram o teste. Dessa vez a trajetória apareceu inteira dentro da área prevista. Na janela do vizinho, escuridão.
 
-Os técnicos ainda ajustavam a trajetória quando os pilotos da oficina apareceram com outra ideia. Queriam desenhar no circuito, com faróis e pintura de luz, o primeiro trecho da viagem do foguete. A tela do mirante mostraria a partida real; lá embaixo, carros de nove setores fariam um desenho em movimento que só seria legível visto de cima. Rias subiu na plataforma de observação da Infinity e encontrou o bairro inteiro transformado numa constelação de motores. O vermelho de Dante era a estrela mais impaciente. O rosa de Wade não parava no ponto designado porque Wade insistia que sua estrela precisava de nome próprio.
+Slayer agradeceu o aviso.
 
-Quando a contagem começou, Jin-Woo apagou por um instante as sombras do circuito, deixando apenas os faróis. Bumblebee entrou no desenho em forma de carro, mudou de lugar duas vezes e completou a linha que faltava. Optimus ergueu a cabeça no pátio e viu a figura surgir entre casas habitadas, sem que nenhuma delas tivesse sido transformada em cenário. A engenheira do foguete recebeu a imagem e perguntou quem autorizara a segunda apresentação. A resposta veio de nove rádios diferentes. Tinham confirmado o uso da pista, mas ninguém percebera que, juntos, os pilotos tinham feito um mapa maior que todos os telões.
+— Até gosto da música — disse o morador. — Mas pego cedo no serviço. Prefiro escolher a hora de olhar pro céu.
 
-Wade gritou “agora!” antes do sinal remoto. O foguete ainda não partira. Dante respondeu com a buzina, a plateia antecipou a comemoração e Price já ia tomar o microfone quando o Slayer falou por cima de todos:
+Rias ia se lembrar daquilo a noite toda. Para mexer no horizonte, a Baluarte ainda precisava pedir licença a um homem à janela.
 
-**Slayer:**
+Nenhum foguete ia decolar sobre Kuoh. Shockwave mostrou a Rias como, ali do mirante, o público acompanharia um teste de verdade. De uma plataforma distante chegariam as imagens da partida. A Infinity projetaria a trajetória e o pessoal do distrito cuidaria das luzes cenográficas.
 
-— Respirem. O céu não vai embora porque Wade perdeu a conta. Os carros ficam na marca; o lançamento vem quando vier.
+Deadpool ainda lamentava o veto ao título “Lançamento do quintal”. Segundo Chief, aquele era só um dos problemas com a proposta.
 
-Houve risos, depois uma espera atravessada pelo ronco baixo dos motores. Quando o veículo enfim saiu da plataforma distante, a imagem subiu no céu projetado de Kuoh e os pilotos acenderam os faróis na ordem combinada. Vista de cima, a rua pareceu lançar a própria estrela. No chão, continuava sendo uma pista, com gente nos postos e moradores assistindo das janelas. Rias preferiu as duas visões ao mesmo tempo: o absurdo da Baluarte e a capacidade de seus soldados de produzir algo que nenhum deles teria imaginado sozinho.
+Uma engenheira da UNSC e os técnicos da Terra Oca conferiram o sinal. Conforme a conexão, variava em alguns segundos o tempo que a imagem levava para chegar da plataforma aos telões. Se o pessoal do palco olhasse para o relógio do bairro, era bem capaz de gritar “zero” diante de um foguete imóvel. Ficou combinado que no mirante se contaria de acordo com o sinal recebido.
 
-Uma engenheira da UNSC conferiu o sinal com técnicos da Terra Oca. O atraso entre a plataforma remota e os telões mudava alguns segundos conforme a conexão. Se fizessem uma contagem regressiva rígida no bairro, o público poderia gritar “zero” antes de a transmissão mostrar o veículo partir. A solução parecia pequena: avisar que a contagem no mirante acompanharia o sinal recebido, não um relógio local. Wade disse que poderia improvisar. A engenheira disse que essa era a razão para lhe entregar o texto por escrito.
+Wade se prontificou a improvisar.
+
+— Justamente por isso — disse a engenheira, entregando a ele o aviso por escrito.
+
+Ainda ajustavam o traçado quando apareceram os pilotos da oficina com uma proposta. Se a tela do mirante ia mostrar a partida, podiam desenhar com os faróis e a pintura de luz o primeiro trecho da viagem lá embaixo no circuito. Carros dos nove setores fariam juntos uma figura em movimento. Só de cima se veria o desenho inteiro.
+
+Rias subiu à plataforma de observação da Infinity. Lá embaixo, uma constelação de motores se estendia pelo bairro. O vermelho de Dante era a estrela mais impaciente. Já o rosa de Wade não se firmava nas coordenadas. Wade insistia que a estrela dele merecia nome próprio.
 
 ### O céu que todos viam de lugares diferentes
 
-Um mapa do mirante mostrava a trajetória de foguete como linha simples. Uma mulher perguntou se a nave cruzaria o céu de Kuoh de verdade. A engenheira explicou que a linha era uma projeção e que o teste partia de uma plataforma distante, escolhida para não levar riscos ao bairro. A mulher parecia desapontada. Queria mostrar ao filho algo que tivesse acontecido diante deles, não um filme. O Slayer pediu que a engenheira explicasse o que era real em cada camada: a partida transmitida, os dados recebidos pela Infinity e a arte de luz criada no distrito. O menino ouviu e decidiu que queria ver as três. A mãe disse que ele passaria a noite perguntando qual ponto do céu pertencia a qual sistema. A engenheira ofereceu um cartão com a legenda.
+Já de volta a Kuoh, Rias subiu ao mirante com Issei. À primeira olhada no mapa celeste, perceberam que tinham chegado a uma reunião de gente que dava às estrelas nomes irreconciliáveis. Uma família de Dicathen procurava uma constelação que não se via de Kuoh. Um piloto da PPDC indicou uma linha parecida e mostrou onde o desenho mudava. Optimus, tão pequeno na projeção em comparação com o gigante no pátio, achou que essa devia ser a graça de olhar para o mesmo céu. Cada um podia trazer seu mapa.
 
-No outro lado da plataforma, um soldado que morava no setor mantinha uma pequena luneta para os visitantes. Não apontava para o foguete remoto; mostrava uma faixa do céu local sem projeção. Alguns reclamaram que não viam nada grandioso. A família de Dicathen ficou por vários minutos procurando a constelação que não encontrara no mapa. O soldado lhes mostrou como identificar um conjunto de estrelas diferente, e eles o compararam ao desenho de casa. Rias pensou que a Baluarte poderia ter preenchido todo o céu com luzes. Deixara um canto escuro para quem quisesse lembrar que havia coisas acima das próprias máquinas.
+Num canto da plataforma, um soldado que morava no setor emprestava aos visitantes uma luneta apontada para a faixa do céu local que ficaria livre das projeções. Houve quem reclamasse de não ver nada de extraordinário. A família de Dicathen ficou ali vários minutos à procura da constelação perdida. Com a ajuda do soldado, aprenderam a reconhecer outro conjunto de estrelas e puderam comparar os traços aos de casa.
 
-Optimus apareceu no mirante e foi recebido por um menino que trazia uma miniatura de nave. Queria saber se poderia construir uma parecida quando crescesse. Optimus perguntou o que a nave deveria fazer. O garoto disse que levaria pessoas a ver outros mundos e depois as traria de volta para o jantar. A resposta fez o Slayer erguer o visor. A engenheira da UNSC explicou que construir um veículo começa por perguntas assim, antes da forma das asas. Wade sugeriu que a miniatura tivesse uma buzina. O menino respondeu que, no espaço, ninguém precisaria ouvi-la. Wade passou o resto da subida tentando inventar uma razão.
+Rias pensou no vizinho que queria poder escolher. A Baluarte tinha luz para cobrir o céu de ponta a ponta. Naquele pedaço escuro ainda dava para ver o que havia acima das máquinas.
 
-Rias subiu ao mirante com Issei e encontrou visitantes de mundos que nomeavam as estrelas de maneiras incompatíveis. Uma família de Dicathen procurava no mapa celeste uma constelação que não existia acima de Kuoh. Um piloto da PPDC apontou para uma linha parecida e explicou que era outro desenho. Optimus, menor na projeção do que no pátio real, comentou que talvez a graça estivesse em poder olhar para o mesmo céu sem exigir que todos trouxessem o mesmo mapa.
+Junto ao mapa da trajetória, uma mulher acompanhou a linha com o dedo e perguntou à engenheira se a nave atravessaria mesmo o céu de Kuoh. Pareceu decepcionada ao saber que o teste seria longe dali, a uma distância segura das casas. Queria mostrar ao filho uma coisa acontecendo diante deles. Filme os dois podiam ver em casa.
 
-O Slayer chegou para verificar a rota de saída. A multidão ocupava a faixa que ele esperara manter livre. Não mandou todos descer. Perguntou à responsável pelo setor quantas pessoas ainda viriam e onde poderiam ficar sem bloquear a escada. Ela abriu uma segunda plataforma, já inspecionada, e enviou metade do fluxo para lá. Sirzechs observou que a Baluarte tinha construído um mirante para um espetáculo distante e ainda assim precisava resolver o velho problema de gente parada diante da porta.
+A pedido de Slayer, a engenheira mostrou à dupla onde procurar a partida ao vivo, o que vinha dos dados recebidos pela Infinity e o que era obra dos artistas de luz no distrito. O menino decidiu que ia querer ver os três. A mãe previu uma noite inteira de perguntas sobre qual ponto pertencia a qual sistema. A engenheira arranjou um cartão com a legenda para os dois.
+
+O menino trazia uma miniatura de nave. Assim que Optimus chegou ao mirante, foi recebê-lo com uma pergunta. Quando crescesse, conseguiria construir uma igual?
+
+— O que ela precisa fazer? — perguntou Optimus.
+
+— Levar o pessoal pra conhecer outros mundos e trazer todo mundo de volta a tempo do jantar.
+
+Slayer levantou o visor. A engenheira da UNSC contou ao menino que era por perguntas assim que se começava a construir uma nave. O desenho das asas vinha depois.
+
+Wade recomendou uma buzina para a miniatura. O menino não via quem pudesse precisar ouvi-la no espaço. Wade gastou o resto da subida pensando numa justificativa.
+
+Ao conferir a saída, Slayer descobriu o público bem em cima da faixa que devia ficar livre. Antes de mandar aquela gente toda de volta escada abaixo, perguntou à responsável pelo setor quantos ainda viriam e onde caberiam. Ela abriu outra plataforma que já passara por inspeção e encaminhou metade do pessoal para lá.
+
+Mais tarde, ao chegar com Grayfia, Sirzechs achou graça. A Baluarte erguera um mirante para ver um espetáculo em outro mundo e continuava às voltas com o velho problema de gente parada na porta.
 
 **Slayer:**
 
@@ -198771,59 +199041,131 @@ O Slayer chegou para verificar a rota de saída. A multidão ocupava a faixa que
 
 ### Estrelas na lataria
 
-Enquanto a equipe remota conferia os dados, o técnico de luz percebeu que a projeção desenhava uma faixa sobre a lataria dos carros estacionados perto do mirante. O vermelho de Dante parecia coberto por constelações; o azul da CHARLIE devolvia pontos de luz em outra direção. Wade anunciou que a festa inventara uma exposição automotiva celeste. A mecânica da CHARLIE pediu que primeiro confirmassem se a luz interferia nas placas de orientação. Não interferia. Os carros estavam parados e os pilotos já tinham encerrado as demonstrações naquela área.
+Durante uma das conferências da equipe remota, o técnico de luz reparou numa faixa de projeção sobre os carros estacionados junto ao mirante. Constelações inteiras cobriam o vermelho de Dante. O azul da CHARLIE devolvia os pontos luminosos em outra direção. Wade anunciou a inauguração da exposição automotiva celeste.
 
-Dante chamou o dono da caminhonete de faróis diferentes para comparar reflexos. O homem disse que seu veículo parecia ter vindo de dois céus, um em cada farol. Wade escreveu “melhor carro intergaláctico que ainda precisa de revisão” no papelão. O piloto respondeu que a revisão acabara naquela manhã; queria apenas ficar ali com os colegas. Optimus observou a rua iluminada e disse que os veículos carregavam histórias de viagem mesmo sem sair do bairro. Dante, pela primeira vez no dia, não tentou transformar a frase em disputa.
+A mecânica da CHARLIE quis saber primeiro se ainda se liam as placas de orientação. Liam-se. Os pilotos tinham encerrado as demonstrações naquela área e os carros estavam parados.
 
-Rias chamou Issei para ver a luz sobre o carro da BRAVO. A porta de cor diferente devolvia estrelas mais fracas que o resto da carroceria. Issei disse que preferia assim: dava para reconhecer o reparo. A soldada que dirigia o veículo chegou com uma caixa de comida para o turno da noite e pediu que não fizessem dele peça de exposição permanente. Ficaria mais alguns minutos e depois voltaria ao trabalho. Wade anotou no quadro que o “céu móvel” tinha hora para ir embora. A soldada aprovou o título apenas porque ele lembrava aos visitantes que o carro ainda pertencia à rotina de alguém.
+Dante chamou o dono da caminhonete de faróis diferentes para comparar os reflexos.
 
-O Slayer chegou ao mirante enquanto a praça tentava escolher o reflexo mais bonito. Rias perguntou qual ele preferia. Ele apontou para uma janela da casa próxima, agora fora do alcance da projeção. Lá alguém podia decidir se veria as luzes ou fecharia a cortina. Não era uma resposta contra os carros; era a condição que permitia aos carros brilhar sem tomar a noite de todo mundo. Em seguida escolheu a caminhonete, porque os dois faróis continuavam diferentes mesmo sob o mesmo céu. Dante protestou que o comandante escolhera por simpatia. Ele respondeu que toda votação de Wade era assim.
+— Parece que a minha veio de dois céus. Um em cada farol.
+
+Wade escreveu no papelão “melhor carro intergaláctico que ainda precisa de revisão”. O piloto avisou que a revisão terminara de manhã. Estava ali mesmo era para fazer companhia aos colegas.
+
+Ao ver a rua iluminada, Optimus disse que os veículos sabiam contar histórias de viagem até sem sair do bairro. Pela primeira vez no dia, Dante deixou passar uma ótima oportunidade de inventar uma disputa.
+
+Rias chamou Issei para espiar o carro da BRAVO. Na porta de outra cor, as estrelas brilhavam mais fracas.
+
+— Gosto mais assim — disse Issei. — Ainda dá pra ver onde consertaram.
+
+A soldada que dirigia o carro apareceu com uma caixa de comida para o turno da noite. Por favor, que ninguém tomasse o carro por peça de exposição permanente. Em poucos minutos precisava voltar ao serviço. Wade anotou no quadro que o “céu móvel” tinha hora de ir embora. A soldada aprovou o título. Pelo menos iam lembrar que alguém ainda trabalhava com aquele carro.
+
+Quando Slayer voltou ao mirante, a praça elegia o reflexo mais bonito. Rias pediu o voto dele. O comandante apontou a janela que tinham deixado no escuro. O dono podia abrir a cortina e ver as luzes se quisesse.
+
+Entre os carros, escolheu a caminhonete. Mesmo debaixo de um céu só os faróis continuavam diferentes. Dante protestou que ele votara por simpatia.
+
+— E desde quando uma votação do Wade funciona de outro jeito?
 
 ### A contagem que parou
 
-Enquanto aguardavam o sinal remoto, um coro improvisado começou a repetir os últimos números da contagem, apesar de Wade ter anunciado a pausa. Chief pediu ao locutor que explicasse novamente. Wade fez sem ironia: a equipe havia parado por conferência, a transmissão continuava ativa, e ninguém deveria interpretar o silêncio como acidente. A plateia reduziu a voz. Uma criança perguntou se o foguete também esperava as pessoas terminarem de contar. Shockwave respondeu pelo telão que era o contrário: as pessoas esperavam o sistema estar pronto. Houve risos discretos. O menino da miniatura disse que preferia assim, porque não queria que sua nave imaginária partisse antes de todos embarcarem.
+Na tela, a plataforma distante surgiu como um ponto branco cercado de escuridão. A engenheira explicou as etapas da partida até onde tinha autorização para contar. Faltava pouco quando uma confirmação deixou de chegar. A contagem parou.
 
-Na plataforma remota, a equipe encontrou uma leitura fora da faixa e repetiu o teste. O atraso durou mais do que o previsto na programação do palco. Price perguntou se deveriam passar à atração seguinte. A engenheira disse que ainda não tinham uma previsão confiável. O Slayer propôs manter as telas mostrando o estado verdadeiro e liberar as pessoas para circular, sem prender todos à contagem. Alguns foram comer, outros permaneceram. Quando o sinal chegou, VEGA avisou os setores com antecedência suficiente para quem quisesse voltar ao mirante. A apresentação não fingiu que o espera fora parte do roteiro. Isso fez a partida, quando veio, parecer uma conquista de pessoas trabalhando, não um truque de luz infalível.
+Seria parte do show? Uma falha? Antes que o murmúrio crescesse, Wade abriu o papel da engenheira e leu o aviso ao microfone. Aguardavam confirmação. Não havia emergência no mirante.
 
-Quando a transmissão iniciou, a plataforma remota apareceu como um ponto branco cercado de escuridão. A engenheira contou os estágios do teste sem revelar informações que a equipe não autorizara compartilhar. Faltando pouco para a partida, o sinal de confirmação demorou. A contagem parou. Algumas pessoas acharam que era parte do show; outras começaram a murmurar que havia ocorrido uma falha. Wade ergueu o microfone, leu o aviso que recebera e disse a verdade: aguardavam uma confirmação, sem emergência no mirante. A plateia esperou.
+Mesmo depois do aviso, alguém puxou um coro com os últimos números. A pedido de Chief, Wade explicou outra vez, agora com suas palavras e sem sombra de ironia. A transmissão continuava no ar. A equipe parara para conferir uma leitura. Podiam ficar tranquilos com o silêncio.
 
-Shockwave enviou a liberação. O veículo partiu na plataforma remota, visto nos telões e convertido em trilhas de luz acima do distrito. Não houve onda de choque em Kuoh. A projeção atravessou os nove setores, passando pelo Pátio dos Gigantes e pela Praça dos Portais antes de se dissolver sobre o circuito. Jin-Woo usou sombras para mostrar, sobre uma parede, as diferentes formas como crianças haviam desenhado a mesma trajetória. Nenhuma substituía a transmissão. Juntas, faziam o bairro participar dela.
+As vozes baixaram. Uma criança perguntou se o foguete também esperava todo mundo acabar de contar. Shockwave explicou pelo telão que era o contrário. As pessoas esperavam o sistema ficar pronto. Alguns riram. O menino da miniatura preferia assim. Já pensou se a nave dele partisse antes de todo mundo embarcar?
+
+Na plataforma remota, uma medição saíra da faixa prevista e os técnicos repetiam o teste. Já passara da hora combinada com o palco. Price quis saber se podiam chamar a próxima atração. A engenheira ainda não arriscava previsão.
+
+Por sugestão de Slayer, deixaram à vista nas telas o andamento da conferência. Quem quisesse podia dar uma volta. Parte da plateia foi comer, parte ficou por ali. Quando enfim veio a confirmação, VEGA avisou os setores a tempo de quem saíra voltar ao mirante.
+
+Na retomada da contagem, Jin-Woo recolheu por um instante as sombras do circuito. Só os faróis ficaram. Bumblebee entrou no desenho em forma de carro, trocou de lugar duas vezes e fechou a linha que faltava. No pátio, Optimus ergueu a cabeça. A figura nascera entre as casas sem tomar uma única fachada.
+
+Ao receber a imagem, a engenheira quis saber quem autorizara aquela segunda apresentação. Nove rádios responderam. Cada um confirmara o uso da pista. Visto em conjunto, o que os pilotos tinham feito excedia o tamanho de todos os telões.
+
+— Agora! — gritou Wade.
+
+O foguete nem se mexera. Dante respondeu com a buzina. A arquibancada ensaiou uma comemoração e Price já estendia a mão para o microfone quando a voz de Slayer cobriu a dos outros.
+
+**Slayer:**
+
+— Respirem. O céu não vai embora porque o Wade perdeu a conta. Carros na marca. A gente espera o lançamento.
+
+Houve risos, depois uma espera curta ao ronco baixo dos motores. Quando enfim veio a imagem da partida, os faróis se acenderam na ordem combinada. Vista de cima, a rua parecia lançar uma estrela própria. Ao rés do chão, ainda se viam as pessoas em seus postos e os moradores às janelas. Rias queria poder guardar as duas vistas de uma vez. Cada piloto conhecia o pedaço que lhe cabia, mas qual deles teria imaginado aquilo tudo sozinho?
 
 ### O mesmo instante em dois lugares
 
-Na Infinity, uma soldada acompanhava a transmissão durante a troca do turno. Sua mãe estava no mirante de Kuoh e enviara uma mensagem dizendo onde se sentara, sem exigir resposta imediata. Milo mostrou à soldada um quadro com o atraso esperado entre a plataforma remota, a nave e o bairro. Não era uma falha se os aplausos chegassem em tempos diferentes. Cada lugar recebia a notícia pelo caminho que podia manter.
+Na Infinity, uma soldada acompanhou a transmissão na troca de turno. A mãe, no mirante de Kuoh, mandara por mensagem o número do assento. Podia responder quando desse. Milo abriu para a soldada um quadro com o tempo que o sinal levaria entre a plataforma, a nave e o bairro. Se os aplausos chegassem com segundos de diferença, estava tudo certo. Tinham caminhos diferentes a percorrer.
 
-A soldada enviou uma fotografia do corredor da Infinity para a mãe. Na imagem, três colegas de uniforme seguravam copos de café e olhavam para uma tela muito menor que o céu projetado de Kuoh. A mãe respondeu com uma fotografia da própria cadeira, vazia ao lado dela. Escreveu que guardaria o lugar para outra noite. A soldada estava de serviço; não fingiu que poderia atravessar o portal só porque a festa parecia próxima. Disse que queria ouvir depois como o filho de uma visitante descrevera o foguete. O menino da miniatura, ao descobrir que alguém na nave queria sua explicação, ensaiou uma frase e depois decidiu que falaria como tinha visto, não como a engenheira falara.
+A soldada mandou à mãe uma foto do corredor da Infinity. Três colegas de uniforme, café na mão, apertados diante de uma tela minúscula perto do céu de Kuoh. Recebeu em troca a imagem de uma cadeira vazia ao lado da mãe. “Guardo pra você na próxima.”
 
-Sirzechs chegou ao mirante com Grayfia quando a contagem estava parada. Achou graça de encontrar o Slayer esperando um sinal de outro mundo com a mesma paciência que dedicara à placa de um banco. Perguntou se a demora o preocupava. O comandante disse que uma pausa anunciada era melhor que uma partida em que ninguém soubesse por que avançava. Grayfia concordou, mas observou que o público precisava de uma explicação, não só de uma luz vermelha. Wade estava dando essa explicação. Pela primeira vez, Sirzechs ouviu o mercenário usar o microfone para reduzir a ansiedade, não ampliá-la.
+Mesmo com a festa ali do outro lado do portal, a filha estava de serviço. Pediu que depois lhe contasse como o filho de uma visitante iria descrever o foguete. Ao saber que esperavam na nave uma explicação sua, o menino da miniatura ensaiou uma frase. Depois decidiu contar do jeito que vira. A engenheira que contasse do dela.
 
-Quando a confirmação chegou, Kuoh viu a transmissão antes de ouvir a reação da Infinity. A mãe da soldada aplaudiu e, segundos depois, recebeu no telefone o som dos colegas da filha comemorando no corredor. Não era sincronismo perfeito. Era uma resposta atravessando distâncias reais e fictícias. Rias percebeu que a Baluarte não precisava projetar um único céu sobre todos para fazer da noite uma lembrança compartilhada.
+Enquanto a contagem estava parada, Sirzechs e Grayfia tinham encontrado Slayer esperando um sinal de outro mundo com a paciência que dedicara à placa de um banco. Sirzechs achou graça, mas quis saber se a demora o preocupava.
+
+— Prefiro uma pausa avisada a uma partida que ninguém sabe por que autorizou.
+
+Grayfia concordou. Restava explicar à plateia o que significava aquela luz vermelha. E lá estava Wade fazendo justamente isso. Pela primeira vez Sirzechs tinha ouvido o mercenário usar o microfone para acalmar os ânimos.
+
+Da liberação de Shockwave à imagem do foguete subindo na plataforma remota, cada tela recebera o sinal a seu tempo. Em Kuoh, nem sinal de onda de choque. Dos dados da Infinity nasceram trilhas de luz que cruzaram os nove setores, passaram pelo Pátio dos Gigantes e pela Praça dos Portais e se desfizeram sobre o circuito. Numa parede, Jin-Woo deu a cada sombra o formato da trajetória que uma das crianças havia desenhado. Um foguete só, e quantos caminhos pelo céu.
+
+A mãe da soldada aplaudiu a partida no mirante. Segundos depois, no telefone, ouviu os colegas da filha comemorando no corredor da nave. Rias conseguia ouvir as duas festas, cada uma no seu tempo.
 
 ### O aplauso que chegou atrasado
 
-O cartão do menino ganhou outra pergunta no verso: “o que ficou invisível na transmissão?”. Ele escreveu que havia técnicos trabalhando longe das câmeras, um morador pedindo sombra na janela e gente esperando a confirmação correta antes de contar até zero. A engenheira leu a resposta e pediu que ele a deixasse copiar para o mural da equipe remota. O garoto aceitou, desde que a buzina de Wade não aparecesse como parte do foguete. A condição foi fácil de cumprir.
+No verso do cartão da engenheira, o menino ganhou outra pergunta. “O que ficou invisível na transmissão?” Escreveu sobre os técnicos fora do alcance das câmeras, o morador que pedira sombra na janela e quem esperara pela confirmação antes de contar até zero.
 
-O menino da miniatura trouxe o cartão com as três camadas de espetáculo para mostrar a uma amiga que chegara tarde. Explicou a diferença entre transmissão, dados e projeção sem repetir palavra por palavra a fala da engenheira. Disse que o foguete remoto era real e que as luzes de Kuoh eram uma forma de acompanhá-lo, não uma cópia mentirosa. A amiga perguntou qual dos dois preferia. Ele respondeu que gostava de saber onde cada coisa acontecera. A engenheira ouviu e pediu permissão para usar a explicação na apresentação do dia seguinte. O menino quis que seu nome aparecesse no cartão novo. Ela concordou.
+A engenheira quis copiar a resposta para o mural da equipe remota. O menino concordou sob uma condição. A buzina de Wade não podia aparecer como peça do foguete. Fácil de cumprir.
 
-No painel de dados, Shockwave registrou a medição que causara a pausa da contagem. Não foi uma falha grave, mas teria sido se ignorada. Chief perguntou se a informação deveria aparecer no resumo público. A engenheira respondeu que sim, com contexto: a equipe conferira a leitura, repetira o teste e só então prosseguira. O Slayer aprovou. A Baluarte tinha poder para fazer uma projeção atravessar 27 quarteirões; não precisava fingir que um teste real nunca exigia espera.
+Uma amiga chegou tarde e ele lhe mostrou o cartão. Explicou à sua maneira a diferença entre a transmissão, os dados e a projeção. O foguete existia de verdade. As luzes eram o jeito que Kuoh tinha arranjado de ir junto.
 
-Rias viu o último grupo descer pela rota escura. Alguns carregavam cartões, outros fotografias de estrelas que não conheciam. Kezess parou diante da placa com os nomes dos técnicos. Arthur perguntou se ele levaria alguma lembrança. Disse que lembraria da contagem interrompida. Arthur achou que seria crítica. Kezess explicou que se impressionara menos com a partida que com a decisão coletiva de esperar por uma medida correta diante de uma plateia impaciente. O lançamento remoto podia ter sido visto de qualquer tela. Aquela decisão ele observara ali.
+— E de qual você gostou mais?
 
-No fim, Wade apareceu no mirante com a buzina que havia prometido ao menino. Era apenas uma peça cenográfica, sem ligação com qualquer nave. O garoto apertou o botão e ouviu um som ridículo. Disse que não a colocaria no espaço, mas talvez no carrinho que construía com os amigos. Wade considerou isso uma vitória. A engenheira pediu que a buzina não fosse testada perto dos instrumentos. O menino obedeceu; Wade precisou de um segundo lembrete.
+— Gostei de saber onde aconteceu cada coisa.
 
-Depois da transmissão, a engenheira recebeu uma mensagem da equipe remota. Havia uma lista longa de verificações que só começariam de manhã. Wade perguntou se podia anunciar que “o futuro tinha sido inaugurado”. Ela respondeu que podia anunciar o teste concluído, o que já era bastante. Ele repetiu exatamente isso no microfone, com uma pausa dramática antes de “concluído”. A plateia aplaudiu de novo. Talvez, pensou Rias, não fosse preciso prometer o futuro inteiro para tornar uma noite memorável.
+A engenheira ouviu e pediu a frase emprestada para a apresentação do dia seguinte. Dessa vez ele quis o nome no cartão novo. Ela concordou.
 
-Chief mandou desmontar somente as luzes que atrapalhariam o caminho dos moradores. As demais ficaram para a noite de encerramento. O soldado da luneta pediu que uma projeção sobre sua plataforma fosse apagada por alguns minutos para mostrar outra vez o céu local. Shockwave atendeu. Kezess olhou por último. Não reconheceu o desenho de estrelas que vira em seu mundo, mas não pediu que o substituíssem. Anotou o nome de duas que Arthur lhe mostrara. O grande espetáculo interdimensional terminava com alguém aprendendo a nomear um ponto pequeno de luz.
+Shockwave registrou no painel a medição que tinha interrompido a contagem. Um desvio pequeno que poderia ter sido grave se passasse em branco. Chief consultou a engenheira sobre o resumo para o público. Devia incluir aquilo?
 
-O teste terminou antes de a última projeção se apagar. A engenheira recebeu os dados e sorriu pela primeira vez naquela noite. Rias perguntou se tudo tinha funcionado. Ela respondeu que a parte pública sim; a avaliação técnica ainda levaria tempo. Não prometeu que cada medição fora perfeita para não estragar a festa. Disse que o veículo havia completado o percurso previsto e que a equipe teria trabalho pela manhã. A plateia aplaudiu essa notícia suficiente.
+— Sim. Contem também que conferimos a leitura, repetimos o teste e só aí seguimos em frente.
 
-Kezess ficou perto da borda do mirante olhando o lugar onde a trilha sumira. Arthur perguntou o que achara. Ele respondeu que um povo capaz de fazer o céu parecer próximo para quem nunca viajaria nele precisava lembrar que a proximidade era construída por muita gente. Arthur achou a fala inesperadamente gentil. Wade achou longa demais para um cartaz. O Slayer disse que, desta vez, o cartaz não era necessário.
+Slayer aprovou o texto. Podiam fazer a luz atravessar vinte e sete quarteirões sem precisar inventar um teste perfeito.
 
-Na descida, Rias encontrou uma soldado recolhendo fitas de orientação para que não soltassem durante a noite. O espetáculo mais distante do festival terminava com alguém cuidando do chão sob os pés da plateia. Ela ajudou a enrolar uma das fitas antes de voltar para a música.
+Antes de a última projeção se apagar, chegaram os dados. A engenheira sorriu pela primeira vez na noite. Rias quis saber se tinha dado tudo certo.
 
-No chão da praça, Wade tentava convencer os pilotos a deixarem os carros sob a última luz por uma fotografia. A soldada da BRAVO precisava sair com a entrega da noite; Dante queria buscar uma peça antes de cobrir o vermelho; a mecânica da CHARLIE tinha desligado o azul e ido descansar. Wade percebeu que seu grande quadro de veículos celestes durara apenas alguns minutos. Tirou uma fotografia dos espaços vazios ao lado dos carros que ficaram. Para ele, parecia a prova de que a melhor festa nunca parava no enquadramento que planejara.
+— O que vocês vieram ver, sim. Completou o percurso previsto. Sobre o resto a gente vai trabalhar de manhã.
 
-Rias enviou à soldada da Infinity a frase do menino sobre o lançamento. A resposta veio com atraso: ela agradecia a explicação e dizia que, da nave, o foguete parecera menor que o trabalho de quem esperara por ele. Rias mostrou a mensagem ao Slayer. Ele leu, guardou o telefone e olhou para o canto escuro do mirante, ainda visível entre as projeções que se apagavam. A música dos outros setores voltava a ser o som mais forte. Na manhã seguinte haveria novas perguntas, outras rodas e talvez outra disputa por uma vaga na pista. Aquela noite, ao menos, podia terminar sem que ninguém precisasse declarar vencedor o céu.
+A equipe remota já mandava uma lista comprida de verificações. Wade pediu licença para anunciar que “o futuro tinha sido inaugurado”. Podia anunciar o teste concluído, disse a engenheira. Dava de sobra.
+
+— Teste... — Wade fez uma pausa à altura do futuro inteiro. — Concluído!
+
+A plateia voltou a aplaudir.
+
+A buzina que Wade prometera ao menino acabou chegando ao mirante. Uma peça de cena, sem ligação com nave nenhuma. Ao toque de um botão, soltou um som ridículo. O menino ainda se recusava a mandá-la ao espaço, mas talvez servisse para o carrinho que montava com os amigos. Wade deu a batalha por ganha.
+
+A engenheira pediu que evitassem os testes perto dos instrumentos. Ao menino bastou dizer uma vez. A Wade, duas.
+
+Perto da borda do mirante, Kezess fitava o ponto onde a trilha sumira. Arthur quis saber o que achara.
+
+— Um povo capaz de trazer o céu para perto de quem nunca vai viajar por ele deve se lembrar de quanta gente trabalhou para diminuir essa distância.
+
+Arthur achou de uma gentileza inesperada. Wade achou comprido para um cartaz. Slayer disse que dessa vez o cartaz era dispensável.
+
+Na placa com os nomes dos técnicos, Kezess parou de novo. O que levaria de lembrança, perguntou Arthur. A contagem interrompida. Arthur já esperava uma crítica.
+
+— A partida eu poderia ter visto em qualquer tela. Para ver todos decidirem esperar por uma medida correta, com aquela gente impaciente na arquibancada, precisei vir até aqui.
+
+Chief pediu que só recolhessem as luzes que pudessem estorvar a passagem dos moradores. As outras ficariam para a noite de encerramento. A pedido do soldado da luneta, Shockwave apagou por uns minutos uma projeção na plataforma e o céu local voltou a aparecer.
+
+Kezess foi o último a espiar pela luneta. Procurou o desenho familiar de seu mundo e não o achou. Tampouco pediu que o pusessem ali. Anotou o nome de duas estrelas que Arthur lhe mostrou.
+
+Rias viu o último grupo descer pelo caminho escuro. Levavam cartões e fotografias de estrelas até então desconhecidas. No caminho, uma soldada recolhia as fitas de orientação antes que o vento da noite as soltasse. Rias parou para ajudar a enrolar uma delas. Depois de tanto olhar para cima, quase esquecera o trabalho que dava cuidar do chão onde pisavam.
+
+Na praça, Wade tentava reunir os carros sob o que sobrara das luzes para uma foto. A soldada da BRAVO precisava sair com a entrega. Dante queria buscar uma peça antes de cobrir o vermelho. A mecânica da CHARLIE já desligara o azul e fora descansar. A exposição automotiva celeste toda durara uns minutos. Wade enquadrou os carros que ficaram junto com as vagas vazias. A melhor festa do mundo, concluiu, nunca parava quieta onde ele queria tirar a foto.
+
+Rias mandou à soldada da Infinity a frase do menino. A resposta também chegou com atraso. A soldada agradecia a explicação. Da nave, escrevera, o foguete parecera menor que o trabalho de quem esperara por ele.
+
+Slayer leu o recado que Rias lhe mostrou, guardou o telefone e olhou a faixa de céu escuro entre as projeções que se apagavam. A música dos outros setores voltava a cobrir as vozes. De manhã haveria mais perguntas, outras rodas, talvez nova disputa por uma vaga na pista. Podiam terminar a noite sem dar ao céu um vencedor.
 
 <!-- fim do capítulo 87 -->
 
