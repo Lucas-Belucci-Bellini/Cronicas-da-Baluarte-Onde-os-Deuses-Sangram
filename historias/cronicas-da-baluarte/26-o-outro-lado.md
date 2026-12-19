@@ -47176,9 +47176,9 @@ Na segunda passagem, nenhum dos dois grupos precisou parar. A representante assi
 
 ### A revelação
 
-Rias percebeu a mudança pela manhã. A rua em frente à propriedade da Baluarte estava fechada ao trânsito e cheia de trabalhadores. Os últimos painéis da praça foram instalados; as churrasqueiras ao ar livre já tinham cobertura, pia e área de segurança. A oficina de tunagem exibia carros preparados para demonstração, cada um com velocidade limitada e identificações dos donos.
+Foi preciso chegar à frente da casa de Slayer naquela manhã para Rias entender o que acabara de ver no mapa. Na rua fechada ao trânsito, os trabalhadores encaixavam os últimos painéis da praça. Cada churrasqueira ao ar livre ganhara cobertura, pia e um bom espaço livre à volta. Na oficina de tunagem, os carros de demonstração já traziam a identificação dos donos e o limite de velocidade ajustado.
 
-No meio da praça havia semáforos novos. Um conjunto controlava o acesso dos veículos de serviço. Outro, vermelho e verde, era exclusivo para a pista fechada de demonstração.
+E, no meio da praça, semáforos. Rias acompanhou os veículos de serviço até descobrir a que sinal obedeciam. Sobrava um conjunto de luzes vermelhas e verdes só para a pista fechada.
 
 **Rias:**
 
@@ -47190,11 +47190,11 @@ No meio da praça havia semáforos novos. Um conjunto controlava o acesso dos ve
 
 **Rias:**
 
-— Esse está escrito “RASSHAS”.
+— Naquele ali está escrito “RASSHAS”.
 
 **Deadpool:**
 
-— Era para ser “rachas”, mas o letreiro ficou assim. O Shockwave disse que corrigia e depois declarou que a palavra era uma classificação técnica.
+— Eu pedi “rachas”. Veio assim. O Shockwave ia consertar, aí resolveu que “Rasshas” era uma classificação técnica.
 
 **Shockwave:**
 
@@ -47202,7 +47202,7 @@ No meio da praça havia semáforos novos. Um conjunto controlava o acesso dos ve
 
 ### A praça transformada
 
-As mesas de churrasco ficavam numa área aberta, separadas das oficinas e dos carros. Havia bancadas de comida, bebedouros, lixeiras e uma enfermaria temporária. O portal para a Infinity estava dentro de um galpão sinalizado, com guardas e uma lista de acesso.
+Para chegar às mesas do churrasco era preciso deixar para trás os carros e as oficinas. Rias passou pelas bancadas de comida, bebedouros e lixeiras e viu até uma enfermaria provisória. No galpão, uma placa anunciava a passagem para a Infinity. À porta, guardas com uma lista de acesso.
 
 **Issei:**
 
@@ -47220,7 +47220,7 @@ As mesas de churrasco ficavam numa área aberta, separadas das oficinas e dos ca
 
 — Confirmado.
 
-Deadpool subiu num caixote para apresentar o espaço, mas Price o puxou para baixo antes que ele usasse o megafone.
+Wade escalou um caixote para fazer as honras da casa. Price o trouxe de volta ao chão antes que ele pusesse a boca no megafone. Teve de anunciar a plenos pulmões.
 
 **Deadpool:**
 
@@ -47232,17 +47232,17 @@ Deadpool subiu num caixote para apresentar o espaço, mas Price o puxou para bai
 
 **Deadpool:**
 
-— Tecnicamente, sim. A rua, a praça, a oficina e o portal ficam na frente.
+— Tecnicamente, sim. Sai pela porta da frente e o que você vê? A rua, a praça, a oficina e o portal.
 
 ### O nome do projeto
 
-Um banner cobria a fachada. Quando os trabalhadores o puxaram, apareceu a inscrição: “CENTRO DE CONVIVÊNCIA E MANUTENÇÃO DOS SETORES”. Debaixo, em letras menores, alguém acrescentara: “pré-evento histórico, talvez”.
+Os trabalhadores esticaram a faixa que cobria a fachada. “CENTRO DE CONVIVÊNCIA E MANUTENÇÃO DOS SETORES”, leu Rias. Aí viu o acréscimo em letras miúdas. “Pré-evento histórico, talvez.”
 
 **Slayer:**
 
 — Quem escreveu isso?
 
-Deadpool apontou para Dante. Dante apontou para Soap. Soap apontou para o vento.
+O dedo de Wade apontou para Dante. O de Dante, para Soap. O de Soap, para o vento.
 
 **Price:**
 
@@ -47250,33 +47250,33 @@ Deadpool apontou para Dante. Dante apontou para Soap. Soap apontou para o vento.
 
 **Deadpool:**
 
-— A gente não está fazendo o evento. Está deixando o lugar pronto para o caso de alguém querer fazer.
+— Só estamos garantindo que, se um dia alguém quiser fazer um evento, já vai ter onde.
 
-Rias olhou para as churrasqueiras, a carne já temperada, as bancadas, a oficina aberta e os semáforos. O pátio inteiro tinha sido preparado para uma festa muito maior do que a aprovada.
+Pelo tanto de carne temperada junto às churrasqueiras, Rias diria que esse dia estava próximo. Fez a conta das bancadas. Somou a oficina aberta, o pátio inteiro à disposição, os semáforos. Dava para uma festa muitas vezes maior do que a assembleia aprovara.
 
 **Rias:**
 
 — Vocês estão preparando alguma coisa.
 
-O Slayer não respondeu por Deadpool. Olhou para a equipe, depois para os moradores reunidos.
+Slayer deixou Wade responder por seus atos. Antes de falar por si, olhou dos colegas para os moradores que tinham vindo ver a montagem.
 
 **Slayer:**
 
-— Estamos preparando o espaço. A decisão de fazer um evento ainda não foi tomada.
+— Até aqui, preparamos o espaço. Sobre um evento desse tamanho, ainda falta decidir.
 
-Deadpool inclinou a cabeça.
+Wade inclinou a cabeça na direção dela.
 
 **Deadpool:**
 
 — Mas se for tomada, vai ser histórico.
 
-Rias viu a troca de olhares entre os soldados. Não era uma surpresa improvisada. Era uma ideia guardada, esperando uma chance.
+Àquela troca de olhares entre os soldados, Rias teve a impressão de que a ideia já circulava entre eles havia tempo. Só esperavam uma oportunidade.
 
 **Rias:**
 
 — O que significa “histórico” para vocês?
 
-O Slayer olhou para ela.
+Slayer encarou Rias.
 
 **Slayer:**
 
@@ -47286,9 +47286,9 @@ O Slayer olhou para ela.
 
 — E que ninguém leu a lista de compras inteira.
 
-Price pegou a lista do bolso do Slayer. Ela se desenrolou pelo chão, atravessou a praça e ainda continuou pela calçada.
+Price tirou do bolso de Slayer a lista que ele confiscara. A folha se desenrolou até o chão, atravessou a praça, ganhou a calçada.
 
-Rias olhou para a ponta que desaparecia atrás da oficina.
+Rias viu a ponta sumir atrás da oficina.
 
 **Rias:**
 
@@ -47298,13 +47298,13 @@ Rias olhou para a ponta que desaparecia atrás da oficina.
 
 — É a estimativa conservadora.
 
-O Slayer recolheu o papel.
+Enquanto recolhia os metros de papel, Slayer deu a sentença.
 
 **Slayer:**
 
 — Reunião. Hoje à noite. Sem comprar mais nada.
 
-Deadpool guardou o megafone.
+O megafone sumiu nas dobras da roupa de Wade.
 
 **Deadpool:**
 
@@ -47322,13 +47322,11 @@ Deadpool guardou o megafone.
 
 — Sem executar.
 
-Rias observou a frente da casa transformada numa praça que parecia pronta para receber metade de um mundo. Ainda não era o Evento Histórico Parte 3. Mas tudo ao redor parecia estar se preparando para que ele acontecesse.
-
-
+Da frente da casa sobrara uma praça onde, aos olhos de Rias, cabia meio mundo. O Evento Histórico Parte 3 ainda precisava de um voto. O lugar para recebê-lo estava ali.
 
 ### Conferência preliminar
 
-Antes da assembleia de autorização, Price reuniu todos os responsáveis para uma última inspeção. A clínica tinha a equipe escalada. As churrasqueiras tinham extintores e bancadas separadas. A oficina tinha seus horários. O acesso ao portal estava limitado e os semáforos tinham instruções visíveis.
+Na inspeção que antecedeu a assembleia, Price fez os responsáveis percorrerem juntos o caminho dos visitantes. Conferiram a escala da clínica e os horários da oficina, viram os extintores junto às churrasqueiras e a distância entre as bancadas. Na entrada do portal valia a lista e nos semáforos já se liam as instruções.
 
 **Price:**
 
@@ -47350,11 +47348,11 @@ Antes da assembleia de autorização, Price reuniu todos os responsáveis para u
 
 — Tecnicamente, está escrito errado.
 
-A mecânica trocou o letreiro por “Pista de demonstração — velocidade controlada”. Deadpool guardou a placa antiga como lembrança.
+A mecânica substituiu a brincadeira por “Pista de demonstração — velocidade controlada”. Wade ficou com o letreiro velho de lembrança.
 
 ### A última conversa do dia
 
-Rias e Issei observaram a equipe montar as últimas mesas. O movimento era intenso, mas cada grupo sabia aonde ir. A Baluarte não estava escondendo o que fazia; estava construindo na frente de todos, setor por setor.
+Rias e Issei acompanharam a montagem das últimas mesas. Aonde quer que olhassem, havia gente se cruzando, cada qual seguindo o próprio caminho sem hesitar. Tinham visto a Baluarte construir tudo aquilo em plena rua, um setor por vez.
 
 **Issei:**
 
@@ -47362,21 +47360,21 @@ Rias e Issei observaram a equipe montar as últimas mesas. O movimento era inten
 
 **Rias:**
 
-— Apareceu aos poucos. A gente só começou a notar agora.
+— A gente viu cada pedacinho nascer. Só agora dá pra ver inteiro.
 
 **Issei:**
 
-— E amanhã a praça abre.
+— E amanhã a praça abre?
 
 **Rias:**
 
-— Amanhã começa uma confraternização. O tamanho que ela terá depende deles.
+— Amanhã é a votação. Depois começa a confraternização. Até onde vai, aí é com eles.
 
-O Slayer chegou perto com o capacete e a armadura de sempre.
+No meio daquele vaivém, era fácil reconhecer o capacete e a armadura de sempre. Slayer veio até os dois.
 
 **Slayer:**
 
-— Amanhã vocês são convidados. Não precisam trabalhar.
+— Quando a praça abrir, vocês vêm como convidados. Estão de folga.
 
 **Rias:**
 
@@ -47386,13 +47384,13 @@ O Slayer chegou perto com o capacete e a armadura de sempre.
 
 — A gente encontra uma tarefa. Mas primeiro vocês aproveitam.
 
-Issei sorriu. A Rias perguntou se o Slayer também conseguiria aproveitar.
+Issei abriu um sorriso. Rias quis saber se a folga se estendia ao próprio comandante.
 
 **Slayer:**
 
 — Vou tentar.
 
-Price, passando com uma caixa, ouviu.
+Price, de passagem com uma caixa nos braços, ouviu a resposta.
 
 **Price:**
 
@@ -47400,16 +47398,13 @@ Price, passando com uma caixa, ouviu.
 
 **Slayer:**
 
-— Amanhã você confere.
+— Amanhã você pode começar a conferir.
 
-A noite terminou com a praça pronta, as luzes apagadas e a equipe reunida para jantar. Do outro lado da rua, Issei viu Deadpool colar no portão uma pequena placa: “Amanhã. Tragam fome.”
-
-
-
+À noite, a equipe se reuniu para jantar. Só depois de apagarem as luzes da praça é que Issei viu, do outro lado da rua, Wade colar no portão uma plaquinha para o pessoal da votação. “Amanhã. Tragam fome.”
 
 ### A chave do semáforo
 
-No portão do circuito, Shockwave entregou à representante dos moradores uma chave de interrupção. Ela não controlava as largadas; servia para parar os carros se a passagem da clínica fosse bloqueada ou se alguém entrasse onde não devia. Price demonstrou o mesmo comando no rádio da equipe médica.
+Entre os preparativos daquela tarde, um intrigara Rias em especial. Junto ao portão do circuito, Shockwave entregara à representante dos moradores uma chave. Com ela não se dava a largada, mas a representante podia interromper a volta se alguém entrasse na pista ou o caminho da clínica ficasse bloqueado. Price mostrou a mesma opção no rádio do pessoal da saúde.
 
 **Representante:**
 
@@ -47419,7 +47414,7 @@ No portão do circuito, Shockwave entregou à representante dos moradores uma ch
 
 — Foi a sua rua antes de ser nossa pista. Se vir um problema, aperta.
 
-Deadpool tentou colar uma etiqueta “botão do drama”. A representante retirou e escreveu “parada” em letras grandes. Rias fez o teste a pé com Issei: ele atravessou o corredor errado de propósito, a chave foi acionada, o semáforo ficou vermelho e a mecânica confirmou que nenhum carro poderia partir.
+A etiqueta “botão do drama” que Wade quis pôr ali durou só até a representante escrever “PARADA” em letras grandes. Rias e Issei se ofereceram para o teste a pé. Ele entrou de propósito no corredor errado. Ao toque da chave, o vermelho se acendeu. A mecânica confirmou que nenhum carro tinha como sair.
 
 **Issei:**
 
@@ -47429,11 +47424,13 @@ Deadpool tentou colar uma etiqueta “botão do drama”. A representante retiro
 
 — Tarde demais. Seu cargo já saiu no cartaz.
 
-A risada acabou quando Price mostrou o tempo que a clínica levaria para atravessar a mesma rota. Cortaram mais uma curva do traçado. O teste tinha custado alguns metros à pista e dado à festa uma saída que todos conseguiam usar.
+Ainda riam quando Price mostrou quanto tempo o pessoal da clínica levaria naquele percurso. A graça passou. A pista perdeu mais uma curva e alguns metros de extensão. Em troca, até quem vinha da clínica ganhou uma saída que podia usar.
 
 ### Nove setores, nove jeitos de ajudar
 
-Rias passou pelo Setor 1 com a representante. Uma família oferecia água a quem montava as placas. No Setor 2, a mecânica revisava o carro de um morador que só queria expor as rodas novas. No 3, Soap discutia tempero com duas cozinheiras; no 4, a clínica verificava os corredores. O 5 recebia as mesas, o 6 guardava veículos de apoio, o 7 hospedaria visitantes, o 8 seria área de descanso e o 9 permanecia com o portal fechado até a primeira autorização.
+Rias fizera uma volta com a representante. No Setor 1 uma família distribuía água a quem pendurava as placas. A poucos quarteirões, no 2, a mecânica examinava o carro de um morador interessado unicamente em exibir as rodas novas. Do 3 veio a voz de Soap, discutindo tempero com duas cozinheiras.
+
+No 4, o pessoal da clínica conferia os corredores. As mesas se juntavam na praça do 5 e os veículos de apoio esperavam no 6. No 7 haveria lugar para os visitantes se hospedarem, no 8 um canto para descansar. Até sair a primeira autorização, a passagem do 9 ficaria fechada.
 
 **Rias:**
 
@@ -47441,9 +47438,9 @@ Rias passou pelo Setor 1 com a representante. Uma família oferecia água a quem
 
 **Slayer:**
 
-— Ainda tem gente da equipe que acha isso. Conversa com as cozinheiras antes de chamar de quartel.
+— Tem gente nossa que também acha. Experimenta chamar isso de quartel na frente das cozinheiras.
 
-Ela olhou para ele. O comentário não era defesa de um território; era um convite a conhecer quem o mantinha. Issei apareceu carregando uma caixa de copos que não constava no inventário.
+A julgar pelo tom de Slayer, Rias estava convidada a conhecer melhor quem cuidava do lugar. Issei apareceu com uma caixa de copos nos braços. Daquela caixa, nem vestígio no inventário.
 
 **Issei:**
 
@@ -47453,11 +47450,11 @@ Ela olhou para ele. O comentário não era defesa de um território; era um conv
 
 — Se começou, você está escalado para lavar a louça.
 
-Issei devolveu a caixa a Deadpool imediatamente. Rias riu, mas continuou olhando para as rotas entre as casas. A baderna tinha tamanho; também tinha vizinhos.
+A caixa voltou no ato para as mãos de Wade. Rias riu. Ainda tinha nos olhos os caminhos que ligavam as casas e começava a conhecer os vizinhos que cada um daqueles caminhos punha no meio da baderna.
 
 ### O que significa histórico
 
-Na porta da oficina, Issei perguntou por que Deadpool insistia em chamar a festa de “Evento Histórico Parte 3”. Não havia esse nome no documento que os moradores votariam. Deadpool apontou para o banner e baixou a voz como se fosse revelar um segredo militar.
+À porta da oficina, Issei quis saber de onde vinha o tal “Evento Histórico Parte 3”. Vasculhara o documento que os moradores iam votar e não achara uma menção àquilo. Apontando para a faixa, Wade baixou a voz ao tom de quem entrega um segredo militar.
 
 **Deadpool:**
 
@@ -47475,17 +47472,17 @@ Na porta da oficina, Issei perguntou por que Deadpool insistia em chamar a festa
 
 — Nosso comandante aprendeu a fazer convite. Registrem a data.
 
-Slayer pegou o rádio de Deadpool e o usou para chamar Price. Quando devolveu, acrescentou:
+Slayer tomou o rádio de Wade para chamar Price. Ao devolvê-lo, aproveitou para responder.
 
 **Slayer:**
 
-— Se vamos usar o nome, a terceira parte precisa ser melhor que a história que contam das primeiras. Não maior só por fazer mais barulho.
+— Se o nome pegar, quero que a terceira parte seja melhor que as histórias que vocês contam das outras duas. Mais barulho qualquer um faz.
 
-Deadpool abriu a boca para protestar, viu uma criança esperando para atravessar e ergueu a faixa que bloqueava o caminho. A conversa continuou do outro lado, entre carros ainda cobertos e cheiro de carne começando a sair da cozinha.
+Wade já ia protestar quando viu uma criança à espera de atravessar. Levantou a faixa para ela passar. A conversa seguiu do outro lado, entre carros cobertos e o cheiro de carne que começava a vir da cozinha.
 
 ### A revelação da praça
 
-Na manhã da votação final, a praça amanheceu coberta por lonas. Issei achou que a equipe ainda estivesse protegendo as ferramentas da chuva. Rias reparou que as lonas formavam nove corredores, cada um com uma placa de setor. Atrás delas havia bancadas de churrasqueira, boxes móveis, um palco desmontável e estruturas para os semáforos.
+Na manhã da votação final, Issei encontrou a praça escondida debaixo de lonas. Devia ser por causa da chuva, pensou. Haviam deixado ferramenta demais lá fora. Rias foi quem notou os nove corredores que as lonas desenhavam, um para cada placa de setor. Lá atrás distinguiam-se bancadas de churrasqueira, boxes móveis, um palco desmontável e os suportes dos semáforos.
 
 **Rias:**
 
@@ -47499,7 +47496,9 @@ Na manhã da votação final, a praça amanheceu coberta por lonas. Issei achou 
 
 — E foi aprovada pelo conselho ontem à noite.
 
-O Slayer confirmou que os soldados alojados de cada setor escolheram representantes e que o circuito só funcionaria durante horários definidos. O acesso à clínica permaneceria livre; não haveria carros na passagem dos alojamentos. Os setores poderiam interromper música e motores se um alerta real não fosse ouvido ou se surgisse som de explosão sem identificação. Rias percorreu o espaço com Issei e viu saídas, extintores, água, equipe médica e pontos de encontro.
+O conselho dera o aval à planta. Aos representantes escolhidos pelos soldados de cada setor caberia decidir as condições de uso. Slayer confirmou os horários limitados do circuito e a separação dos carros dos caminhos da clínica e dos alojamentos. Um alerta de verdade tinha que se fazer ouvir acima da música e dos motores. Se não desse, ou se ouvissem barulho de explosão sem saber a origem, qualquer setor podia pedir silêncio imediato.
+
+Na caminhada com Issei, Rias foi conferindo as saídas e os pontos de encontro pelo caminho. Sabia onde encontrar água, extintores e socorro médico.
 
 **Rias:**
 
@@ -47507,7 +47506,7 @@ O Slayer confirmou que os soldados alojados de cada setor escolheram representan
 
 **Slayer:**
 
-— Aprovamos o uso dos espaços, não uma sequência de atrações. Quando as equipes se juntarem, ninguém vai conseguir escrever a noite antes de ela acontecer.
+— Até agora, só combinamos onde cabe o quê. Quero ver quem é capaz de escrever o que vai acontecer quando essas equipes se juntarem.
 
 **Issei:**
 
@@ -47519,9 +47518,9 @@ O Slayer confirmou que os soldados alojados de cada setor escolheram representan
 
 ### A regra do último voto
 
-Na assembleia, cada setor apresentou sua condição. O Setor 4 queria silêncio depois das dez. O Setor 6 pediu que a passagem junto aos jardins não fosse bloqueada. A oficina exigiu que nenhum participante mexesse num carro alheio sem autorização. A equipe médica pediu acesso livre à clínica durante todo o evento.
+Para o Setor 4, as dez da noite eram a hora de fazer silêncio. O 6 só pedia livre a passagem dos jardins. Na oficina, ninguém poria a mão em carro alheio sem o dono deixar. Da equipe médica veio a exigência de acesso à clínica do começo ao fim da festa.
 
-Deadpool ouviu, anotou e ajustou a planta. Quando a votação chegou, o plano foi aprovado por maioria, com uma revisão obrigatória no fim de cada noite. Quem não aprovou pôde registrar o motivo e receber resposta antes da montagem.
+Deadpool recebeu cada condição de lápis na mão, fazendo emendas na planta. A maioria aprovou o plano, sujeito a revisão ao fim de cada noite. Antes da montagem definitiva, quem votara contra ainda podia registrar o motivo e cobrar uma resposta.
 
 **Moradora:**
 
@@ -47539,11 +47538,11 @@ Deadpool ouviu, anotou e ajustou a planta. Quando a votação chegou, o plano fo
 
 — Também param na hora combinada.
 
-Deadpool fez uma continência teatral. Ninguém riu até ele abaixar a mão e começar a carregar as lonas. A partir dali, a vizinhança sabia o que estava sendo preparado e podia cobrar cada promessa.
+Wade fez uma continência espalhafatosa. Só quando baixou a mão e pegou no pesado, carregando as lonas, é que riram. Agora os vizinhos sabiam tanto quanto ele o que vinha pela frente e a quem cobrar cada promessa.
 
 ### O nome oficial
 
-O cartaz autorizado foi revelado no portão: “Abertura da praça e das oficinas”. Abaixo, em letras menores, estavam os horários de uso dos espaços, os contatos de plantão e as regras de convivência. Deadpool tinha feito outra versão, com “Evento Histórico Parte 3 — Baderna de Bairro sobre Rodas” em letras enormes. Os moradores guardaram essa folha no mural de propostas. Ninguém havia votado uma programação capaz de sustentar aquele nome.
+No portão apareceu o cartaz autorizado. “Abertura da praça e das oficinas”. Mais abaixo, em letra menor, horários, contatos do plantão e regras de convivência. A versão de Wade, “Evento Histórico Parte 3 — Baderna de Bairro sobre Rodas”, em letras descomunais, ganhou um lugar no mural de propostas dos moradores. Para merecer tanto nome, a abertura teria de render muito mais do que constava na votação.
 
 **Issei:**
 
@@ -47557,12 +47556,11 @@ O cartaz autorizado foi revelado no portão: “Abertura da praça e das oficina
 
 — Amanhã a praça abre. Se alguma coisa mudar, avisamos.
 
-Do outro lado do portão, a oficina ligou um motor apenas para a checagem técnica. O som percorreu a rua, grave e breve. Os vizinhos ouviram, olharam para o cartaz e voltaram às suas tarefas. A Baluarte não tinha escondido o tamanho da ideia. Tinha colocado a ideia em público, com espaço para o bairro dizer sim, pedir ajustes ou exigir que parasse.
-
+De dentro da oficina veio um ronco grave que durou o tempo de uma checagem de motor. Quem passava levantou os olhos para o cartaz e seguiu caminho. Ali na rua, qualquer um podia conferir o que tinha aprovado, pedir uma mudança ou mandar parar.
 
 ### A inspeção dos boxes
 
-No fim da tarde, a equipe médica e os moradores fizeram a inspeção final. Cada box recebeu um número; cada carro teve um responsável; as ferramentas ficaram presas ou guardadas quando não estavam em uso. A mecânica recusou a entrada de um carro cujo pneu estava rachado.
+Na vistoria dos boxes, ao fim da tarde, moradores e equipe médica encontraram os números nos lugares, os responsáveis junto aos carros e as ferramentas guardadas ou presas assim que acabava o serviço. Ao ver a rachadura num pneu, a mecânica barrou um carro.
 
 **Piloto:**
 
@@ -47572,17 +47570,17 @@ No fim da tarde, a equipe médica e os moradores fizeram a inspeção final. Cad
 
 — O pneu não sabe disso.
 
-Deadpool tentou argumentar que o carro fazia parte da apresentação. O Slayer olhou para a ficha e depois para o piloto.
+Wade ainda alegou que aquele carro fazia parte da apresentação. Slayer conferiu a ficha antes de se dirigir ao piloto.
 
 **Slayer:**
 
 — Você pode expor o carro parado. Não vai para o circuito.
 
-O piloto ficou frustrado, mas concordou. Um morador ofereceu um pneu adequado para o dia seguinte, e a mecânica marcou uma nova vistoria. A decisão não encerrou a participação dele; apenas definiu o que era seguro fazer.
+O rapaz engoliu a frustração e aceitou. Um morador podia trazer um pneu adequado na manhã seguinte. A mecânica reservou ao piloto mais uma vistoria.
 
 ### A última conversa de Issei
 
-À noite, Issei encontrou Rias perto da casa do Slayer. A rua estava quase vazia, mas as estruturas da praça projetavam sombras sobre o muro.
+Já era noite quando Issei encontrou Rias perto da casa de Slayer. Na rua quase deserta, as estruturas da praça desenhavam sombras compridas no muro.
 
 **Issei:**
 
@@ -47596,7 +47594,7 @@ O piloto ficou frustrado, mas concordou. Um morador ofereceu um pneu adequado pa
 
 — Isso não responde.
 
-O Slayer saiu pelo portão e ouviu a pergunta.
+Slayer pegou o fim da conversa ao sair pelo portão.
 
 **Slayer:**
 
@@ -47610,7 +47608,7 @@ O Slayer saiu pelo portão e ouviu a pergunta.
 
 — Ele tem mais coisas para carregar.
 
-Rias sorriu. O Slayer também deixou escapar um breve riso, quase coberto pelo motor de teste que soou ao longe. Os três ficaram observando a praça sem lona pela primeira vez. Churrasqueiras a céu aberto, boxes, semáforos e o corredor do portal ocupavam a frente da propriedade.
+Rias sorriu. Sob o ronco distante de outro teste de motor, quase se perdeu uma risada curta de Slayer. Era a primeira vez que os três viam a praça toda sem lona. Dali se enxergavam as churrasqueiras ao ar livre, os boxes, os sinais e, ao fundo, o corredor que levava ao portal. Tudo isso na frente de uma casa.
 
 **Rias:**
 
@@ -47630,9 +47628,9 @@ Rias sorriu. O Slayer também deixou escapar um breve riso, quase coberto pelo m
 
 ### O bairro apaga as luzes
 
-Na noite do ensaio, pouco antes da meia-noite, a equipe terminou a montagem e desligou o palco. As luzes de orientação continuaram acesas, voltadas para o chão. Cada setor recebeu uma cópia do contato de plantão. O circuito ficou bloqueado até a inspeção da manhã.
+Pouco antes da meia-noite, ao fim do ensaio, o pessoal deu a montagem por encerrada. No palco, apagaram-se as luzes. As de orientação continuaram a iluminar o chão. Cada setor tinha consigo o contato do plantão. Na pista, o bloqueio valia até a vistoria da manhã.
 
-Price fez a última ronda com o Slayer. Não precisaram conversar muito. Na esquina, ouviram risadas vindas da casa de Issei; no pátio, Soap fechou a última churrasqueira; perto do portão, Deadpool contou as cadeiras pela terceira vez.
+Na última ronda com Price, Slayer pôde ouvir, já da esquina, as risadas na casa de Issei. No pátio, Soap fechava a última churrasqueira. Perto do portão, Wade contava as cadeiras. Pela terceira vez.
 
 **Price:**
 
@@ -47642,11 +47640,11 @@ Price fez a última ronda com o Slayer. Não precisaram conversar muito. Na esqu
 
 — Tudo preparado. Pronto a gente descobre amanhã.
 
-Price assentiu. O bairro ficou quieto, não vazio. Atrás das janelas, moradores descansavam antes de uma semana que nenhum deles esqueceria.
+Price assentiu. As casas estavam cheias de gente que aproveitava as últimas horas de sossego antes de uma semana que ninguém ali esqueceria.
 
 ### O acordo da véspera
 
-Na véspera da abertura, os representantes se reuniram mais uma vez. A pauta era curta: ruído, trânsito, alimentação, acesso e encerramento diário. O morador que se opusera continuava contra a festa, mas confirmou que a saída de seu setor estava livre.
+Naquela ronda, os dois ainda tinham em mente o acordo fechado pelos representantes na véspera da abertura. Bastara repassar o barulho, o trânsito, a comida, os acessos e a hora de encerrar todo dia. O vizinho contrário à festa fizera questão de confirmar em pessoa que a saída do setor estava livre.
 
 **Morador:**
 
@@ -47660,11 +47658,11 @@ Na véspera da abertura, os representantes se reuniram mais uma vez. A pauta era
 
 — Só estou dizendo que a equipe cumpriu o combinado até agora.
 
-O Slayer agradeceu sem pedir que ele apoiasse o evento. A representante assinou a autorização, com a revisão noturna e o poder de suspender uma atividade por risco. Price distribuiu os contatos de plantão.
+Slayer lhe agradecera sem tentar arrancar dele um voto favorável. Com a revisão noturna e o direito de suspender qualquer atividade arriscada por escrito, a representante assinara a autorização. Coubera a Price distribuir os contatos do plantão.
 
 ### A cidade recebe os visitantes
 
-Uma pequena equipe do Submundo chegou para conferir a rota dos visitantes antes da abertura. O portal ficou em modo de acesso supervisionado; primeiro, Rias mostrou as regras e a representante explicou a diferença entre setores residenciais e espaços comuns. Sirzechs acompanhara a equipe e perguntou à moradora se podia ajudar a levar caixas.
+À tarde, para conferir o caminho dos visitantes, uma pequena equipe vinda do Submundo estreara o acesso supervisionado pelo portal. Depois das instruções de Rias, a representante explicou onde terminava a área comum e começavam as casas. Sirzechs, que acompanhava o grupo, quis saber se a moradora precisava de ajuda com as caixas.
 
 **Moradora:**
 
@@ -47674,17 +47672,17 @@ Uma pequena equipe do Submundo chegou para conferir a rota dos visitantes antes 
 
 — Entendido.
 
-Deadpool viu Sirzechs carregando caixas e cochichou para Price que aquela seria a foto oficial da abertura. Price mandou guardar o celular até o visitante permitir.
+Ao ver Sirzechs de braços cheios, Wade cochichou a Price que ali estava a foto oficial da abertura. O capitão mandou guardar o celular enquanto não tivesse a permissão do visitante.
 
 **Slayer:**
 
 — Primeiro recebemos as pessoas. Depois tiramos fotos.
 
-Os integrantes da equipe receberam os mapas, testaram o caminho de volta e saíram pelo portal ainda naquela tarde. A praça esvaziou de novo. Sirzechs combinou de retornar quando estivesse aberta ao público; ninguém lhe prometeu uma atração específica para assistir.
+De mapas na mão, os visitantes experimentaram a volta. Saíram pelo portal ainda naquela tarde e a praça se esvaziou. Sirzechs ficou de voltar com o público. O que ia ver então era surpresa até para quem o convidara.
 
 ### A noite antes da abertura
 
-No fim da tarde, Rias e Issei caminharam pelo corredor que ligava as casas à praça. O portal estava fechado; os carros, cobertos; as churrasqueiras, vazias. Ainda assim, era possível imaginar como tudo ficaria no dia seguinte.
+Antes que escurecesse, Rias e Issei tinham passado pelo corredor entre a praça e as casas. Outra vez o portal fechado, os carros sob as capas, as grelhas vazias. Issei tentou imaginar tudo aquilo em uso ao mesmo tempo.
 
 **Issei:**
 
@@ -47694,7 +47692,7 @@ No fim da tarde, Rias e Issei caminharam pelo corredor que ligava as casas à pr
 
 — Cabe porque abriram espaço para cada coisa.
 
-O Slayer aproximou-se com uma prancheta e perguntou se os dois tinham visto a saída acessível. Issei confirmou. Rias lembrou que a placa da clínica estava baixa demais para ser vista acima das pessoas.
+De prancheta na mão, Slayer veio perguntar se os dois tinham achado a saída acessível. Issei confirmou. Difícil mesmo, lembrou Rias, seria achar a clínica quando a praça enchesse. A placa ia sumir atrás da primeira fila de gente.
 
 **Slayer:**
 
@@ -47708,11 +47706,11 @@ O Slayer aproximou-se com uma prancheta e perguntou se os dois tinham visto a sa
 
 — Não estou. Estou conferindo o que me apontaram.
 
-Ele passou a prancheta a Price e levou a placa para o novo suporte. A praça ficou pronta ao anoitecer. Não houve fogos, anúncio secreto nem portal surpresa: apenas uma equipe conferindo o combinado com os moradores.
+A prancheta passou às mãos de Price e Slayer levou a placa para o suporte mais alto. A praça ficou pronta ao anoitecer, sem fogos, anúncio secreto ou surpresa no portal. A última coisa que se viu por ali foi a equipe conferindo as promessas feitas à vizinhança.
 
 ### A mesa dos horários
 
-Antes da abertura da área comum, Rias pediu para conferir os horários de serviço com os moradores que trabalhariam durante a semana. A cozinheira queria um intervalo sem fila; os técnicos precisavam de duas horas para revisão; a equipe de limpeza precisava que as grelhas esfriassem antes de desmontá-las.
+A pedido de Rias, antes de abrirem a área comum os moradores que iam trabalhar naquela semana levaram à mesa os horários de serviço. A cozinheira queria uma pausa sem fila à porta, os técnicos duas horas para revisão e o pessoal da limpeza precisava esperar que as grelhas esfriassem para desmontá-las.
 
 **Rias:**
 
@@ -47722,11 +47720,11 @@ Antes da abertura da área comum, Rias pediu para conferir os horários de servi
 
 — Então os limites de trabalho ficam. Ninguém estica turno porque o público pediu bis.
 
-Deadpool entregou o quadro de plantões, com pausas, saídas e contatos destacados. O conselho aprovou e colocou cópias em cada setor. Os moradores sabiam quando a pista podia funcionar e a quem pedir ajuda; ninguém fixou a ordem das brincadeiras.
+No quadro que Wade entregou, saltavam à vista as pausas, as saídas e os contatos. O conselho aprovou e mandou cópias aos nove setores. Qualquer um podia consultar o horário da pista e o nome de quem chamar numa emergência. Para a ordem das brincadeiras, nem uma linha.
 
 ### O primeiro convidado da manhã
 
-Um senhor chegou cedo para ver a montagem. Não queria entrar no circuito; queria saber se o caminho para o mercado estaria aberto. O Slayer mostrou o desvio e o acompanhou até a esquina.
+O primeiro visitante da véspera tinha aparecido logo cedo, ainda na montagem. O senhor nem queria saber da pista. Dava para ir ao mercado? Slayer caminhou com ele até a esquina para mostrar o desvio.
 
 **Senhor:**
 
@@ -47736,7 +47734,7 @@ Um senhor chegou cedo para ver a montagem. Não queria entrar no circuito; queri
 
 — Dá. Se fechar, vai ter alguém aqui para orientar.
 
-O senhor seguiu para o mercado e voltou com uma sacola de pão. Deixou alguns na mesa da equipe.
+Na volta do mercado, o senhor tirou alguns pães da sacola e os deixou na mesa da equipe.
 
 **Senhor:**
 
@@ -47746,11 +47744,11 @@ O senhor seguiu para o mercado e voltou com uma sacola de pão. Deixou alguns na
 
 — Obrigado. A cozinha vai dividir com o pessoal da limpeza.
 
-O evento começava antes da música: um morador verificando se a própria rotina ainda cabia ali.
+Muito antes da primeira música, o homem já tinha feito seu próprio teste. No meio da festa cabia a caminhada diária até o mercado.
 
 ### O aviso na casa de Issei
 
-Issei colocou uma cópia dos horários de silêncio na janela da sala para que os vizinhos soubessem quando o som amplificado terminaria. Rias acrescentou o contato de plantão e a rota silenciosa. O cartaz ficou torto; o Slayer endireitou com fita adesiva.
+Na janela da sala dos Hyoudou, Issei prendeu uma cópia dos horários de silêncio. Os vizinhos podiam consultar até que horas ia o som amplificado. Rias acrescentou o contato do plantão e o caminho mais sossegado. Ficou torto. Com um pouco de fita adesiva, Slayer endireitou o cartaz.
 
 **Issei:**
 
@@ -47764,11 +47762,11 @@ Issei colocou uma cópia dos horários de silêncio na janela da sala para que o
 
 — Então põe também onde fica a área de descanso.
 
-Issei escreveu a informação à mão. A festa ainda nem começara, mas a casa ao lado já era parte da orientação.
+Issei acrescentou à mão a localização. Quem procurasse o caminho da festa já podia começar pela casa ao lado.
 
 ### O sinal de abertura
 
-Shockwave testou a sequência dos semáforos sem veículos. O vermelho acendeu, depois o amarelo, e por fim o verde. A sequência era a mesma do exercício de oficina, mas as luzes agora percorriam a praça inteira.
+Na pista vazia, Shockwave ensaiou as luzes. Primeiro o vermelho, depois o amarelo e enfim o verde. Issei conhecia a sequência da oficina. Ali, o verde se espalhou de uma ponta à outra da praça.
 
 **Deadpool:**
 
@@ -47778,11 +47776,11 @@ Shockwave testou a sequência dos semáforos sem veículos. O vermelho acendeu, 
 
 — O bairro já começou há muito tempo.
 
-Os moradores escutaram a frase e bateram palmas. O Slayer olhou para eles, surpreso, e não desviou o assunto. No dia seguinte, o primeiro verde liberaria a pista quando ela estivesse pronta; os vinte e sete quarteirões já tinham suas próprias histórias.
+Para surpresa de Slayer, os moradores aplaudiram. Dessa vez ele deixou que a atenção ficasse nele. O primeiro verde só liberaria os carros no dia seguinte, se a pista passasse na vistoria. Cada um daqueles vinte e sete quarteirões já tinha o que contar.
 
 ### A véspera acaba
 
-Perto da meia-noite, o Slayer conferiu o quadro da praça uma última vez. Os horários estavam visíveis, o contato do plantão funcionava e a saída da clínica permanecia livre. Ele deixou a caneta no suporte e foi até o portão.
+Agora, com a meia-noite chegando, Slayer deu uma última olhada no quadro da praça. Horários à vista. O plantão atendia. A saída da clínica continuava livre. Devolveu a caneta ao suporte e foi se juntar a Price no portão.
 
 **Price:**
 
@@ -47800,7 +47798,7 @@ Perto da meia-noite, o Slayer conferiu o quadro da praça uma última vez. Os ho
 
 — Então a gente resolve amanhã.
 
-As luzes do circuito se apagaram na sequência. Só as lanternas de orientação ficaram acesas. O bairro estava pronto para abrir a praça e as oficinas, não para executar a folha de atrações que Wade imaginara. As casas continuavam iluminadas, as cozinhas fechavam e os moradores sabiam onde encontrar ajuda. Ninguém ali previa que uma provocação entre mecânicos bastaria para fazer a primeira noite crescer muito além do cartaz.
+Uma a uma, as luzes do circuito se apagaram. Restaram as lanternas de orientação e as janelas acesas das casas onde as cozinhas fechavam. Na manhã seguinte abririam a praça e as oficinas. A folha de atrações que Wade imaginara continuava no mural, e ninguém ali adivinhava que uma provocação entre mecânicos bastaria para a primeira noite crescer muito além do cartaz.
 
 <!-- fim do capítulo 70 -->
 
@@ -47808,9 +47806,9 @@ As luzes do circuito se apagaram na sequência. Só as lanternas de orientação
 
 ### A manhã que parecia pequena
 
-O primeiro dia começou com uma mesa de café na praça e uma discussão sobre quem tinha deixado o carvão no depósito errado. Não houve discurso. Os portais permaneceram fechados até a troca dos plantões, e os carros ficaram nos boxes enquanto a equipe médica conferia as rotas. A placa do Setor 1 dizia apenas que a área comum estava aberta aos convidados.
+A inauguração amanheceu com uma mesa de café na praça e uma discussão sobre quem tinha guardado o carvão no depósito errado. Aquilo foi o mais perto que chegaram de um discurso. Os portais só abririam na troca do plantão. Enquanto o pessoal da saúde conferia as rotas, os carros esperavam nos boxes. A placa do Setor 1 avisava, com toda a simplicidade, que os convidados já podiam usar a área comum.
 
-Rias passou por ali com Issei depois de uma noite curta de reuniões. Ela conhecia o desenho dos nove setores, as oficinas, as churrasqueiras, a pista fechada e o galpão que dava acesso à Infinity. Tinha visto a Baluarte gastar o equivalente a uma pequena cidade para preparar vinte e sete quarteirões. Mesmo assim, naquela manhã, tudo parecia uma confraternização de soldados que haviam decidido compartilhar o próprio bairro.
+Rias e Issei passaram por lá depois de uma noite curta, encurtada ainda mais pelas reuniões. A essa altura, ela sabia desenhar os nove setores de memória. As oficinas, as churrasqueiras, a pista fechada, até o galpão por onde se chegava à Infinity. Vira a Baluarte gastar o equivalente a uma cidade pequena naqueles vinte e sete quarteirões. E ali estavam os soldados, recebendo os convidados para tomar café no bairro deles.
 
 **Rias:**
 
@@ -47818,9 +47816,9 @@ Rias passou por ali com Issei depois de uma noite curta de reuniões. Ela conhec
 
 **Slayer:**
 
-— Para termos espaço quando todos resolvessem aparecer. O resto ninguém consegue marcar num quadro.
+— Pra ter onde pôr todo mundo quando resolverem aparecer. O resto eu quero ver quem consegue marcar num quadro.
 
-Ele apontou para dois mecânicos que carregavam uma bancada de volta à oficina. Tinham discutido durante dez minutos sobre a melhor posição para ela, e nenhum dos dois esperara uma ordem do comandante. Price acompanhava a mudança com um mapa dobrado. Quando a bancada ameaçou ocupar a passagem da clínica, mandou que recuassem. Os mecânicos obedeceram, ainda discutindo.
+O comandante apontou para dois mecânicos de volta à oficina com uma bancada nos braços. Fazia dez minutos que discutiam o melhor lugar para ela, sem que ocorresse a nenhum dos dois pedir a opinião de Slayer. Price acompanhava o trajeto, mapa dobrado na mão. Quando a bancada ameaçou fechar o caminho da clínica, mandou recuar. Os dois deram meia-volta sem perder o fio da discussão.
 
 **Price:**
 
@@ -47834,19 +47832,19 @@ Ele apontou para dois mecânicos que carregavam uma bancada de volta à oficina.
 
 — E reprovada. Tenta do outro lado.
 
-Rias reparou que nenhum dos três usava roupa de festa. Mesmo os soldados de folga continuavam reconhecíveis pelo uniforme; os de plantão traziam o equipamento correspondente à função. Não precisavam se vestir como os convidados para oferecer comida ou discutir um motor. Issei perguntou se podia voltar mais tarde para ver os carros. O Slayer disse que a oficina aceitaria visitantes depois da inspeção, desde que ninguém tocasse numa peça sem perguntar ao dono.
+Nenhum dos três estava vestido para uma festa. Rias reconhecia pelos uniformes até quem estava de folga. Quem fazia o plantão carregava o equipamento da função e, com ele e tudo, servia comida, discutia motor. Quando Issei pediu licença para voltar mais tarde e ver os carros, Slayer explicou que a oficina abriria às visitas depois da inspeção. Para pôr a mão em qualquer peça, só perguntando primeiro ao dono.
 
-À tarde, Rias voltou à casa dos Hyoudou. O cansaço das últimas semanas a alcançara no meio de uma conversa com Asia. A senhora Hyoudou insistiu para que ambas comessem antes de subir. Issei ficou à mesa apenas o suficiente para terminar o prato, avisou à mãe que passaria na praça e saiu com o telefone carregado. Asia o lembrou de levar um casaco. Ele voltou para pegá-lo, protestando que não estava tão frio.
+De volta à casa dos Hyoudou à tarde, Rias sentiu o peso das últimas semanas no meio de uma conversa com Asia. A senhora Hyoudou insistiu que as duas comessem antes de subir. Issei raspou o prato, avisou à mãe que ia à praça e saiu de telefone carregado. Da mesa, Asia lembrou o casaco. Ele voltou para buscar, protestando que nem estava tão frio assim.
 
-Quando Rias se recolheu, a rua ainda tinha o barulho habitual das ferramentas. Era o som do bairro funcionando. Ela adormeceu pensando que, talvez, o Evento Histórico Parte 3 fosse menor do que Deadpool prometera.
+As ferramentas ainda batiam na oficina quando Rias se deitou. Já se acostumara àquele som, que lhe dizia que tudo corria como de costume lá fora. Adormeceu com a suspeita de que o Evento Histórico Parte 3 ia ficar aquém das promessas de Wade.
 
 ### A primeira provocação
 
-Perto das oito da noite, a mecânica da CHARLIE tirou um carro azul da oficina para testar o alinhamento no circuito. Dante, encostado num veículo vermelho de exposição, perguntou por que ela demorava tanto para completar uma volta sem competir. Ela respondeu que fazer uma volta direito era mais interessante que atravessar uma reta fazendo barulho.
+Pouco antes das oito da noite, a mecânica da CHARLIE saiu com o carro azul para conferir o alinhamento no circuito. Na volta, encontrou Dante encostado no carro vermelho da exposição, curioso para saber como ela conseguia demorar tanto numa volta que nem valia ponto. A mecânica achava bem mais interessante dar uma volta direito do que fazer barulho numa reta.
 
-Soap ouviu apenas a última frase. Ofereceu-se para apostar um prato de churrasco em quem conseguiria preparar primeiro o próprio carro para uma inspeção. A mecânica aceitou, desde que ele não encostasse no azul. Um soldado da BRAVO, de folga, trouxe um cronômetro. Outros dois apareceram com cadeiras. Ninguém tinha anunciado uma competição; cinco minutos depois, havia uma plateia discutindo se o prêmio era o prato ou o direito de escolher o molho.
+Soap pegou a conversa na parte do barulho. Apostava um prato de churrasco em quem aprontasse primeiro o próprio carro para a vistoria. Ela topava, contanto que ele mantivesse as mãos longe do azul. Um soldado da BRAVO de folga apareceu com um cronômetro. Outros dois trouxeram cadeiras. Cinco minutos bastaram para formar uma plateia dividida entre os que entendiam que o prêmio era o prato e os que defendiam o direito de escolher o molho.
 
-Deadpool surgiu com um papelão encontrado atrás do palco. Escreveu nele uma classificação inventada: CHARLIE, Dante, Soap e uma categoria chamada “veículos que ainda não chegaram, mas têm potencial”.
+Deadpool desencavou um pedaço de papelão atrás do palco e inaugurou a classificação. CHARLIE, Dante, Soap e, numa categoria à parte, “veículos que ainda não chegaram, mas têm potencial”.
 
 **Price:**
 
@@ -47860,23 +47858,27 @@ Deadpool surgiu com um papelão encontrado atrás do palco. Escreveu nele uma cl
 
 — Apaga meu nome se vai marcar pontos antes de eu dirigir.
 
-Deadpool apagou. Acrescentou “reclamação aceita” no rodapé e deu a ela o giz. A mecânica desenhou uma linha entre oficina e pista, lembrando que nenhum carro sairia do circuito. O soldado com o cronômetro pediu a Price uma conferência rápida das barreiras. Price fez a conferência, não porque Wade o convencera, mas porque o bairro inteiro já sabia que uma provocação pequena podia virar uma fila de motores.
+Wade apagou o nome, registrou “reclamação aceita” no rodapé e passou o giz a ela. A mecânica traçou uma linha entre a oficina e a pista. A partir dali, os carros ficavam no circuito. A pedido do soldado do cronômetro, Price foi dar uma olhada nas barreiras. Conhecia bem a vizinhança. Entre uma alfinetada dessas e uma fila de motores podia haver menos de cinco minutos.
 
-No Setor 3, uma cozinheira da ALFA desafiou Soap a encontrar alguém que preferisse o molho dele ao dela. A disputa saiu do papelão de Wade e foi parar nas mesas. Um técnico da MIKE escreveu etiquetas para que ninguém confundisse ingredientes. A cozinheira pediu que os visitantes provassem antes de votar. Soap reclamou da burocracia até ver uma criança escolher os dois molhos para misturar. Aceitou a derrota daquela rodada sem saber qual dos dois tinha vencido.
+No Setor 3, uma cozinheira da ALFA desafiou Soap a achar uma pessoa que preferisse o molho dele ao dela. Do papelão de Wade a disputa passou às mesas. Um técnico da MIKE se encarregou das etiquetas dos ingredientes. A cozinheira exigia que os visitantes provassem antes de votar. Soap protestou contra a burocracia até uma criança pedir os dois molhos para misturar. Nem sabia quem tinha ganhado, mas dava aquela por perdida.
 
-Os adultos que escolheram cerveja deixaram os copos numa mesa separada da oficina. Dante pegou um deles depois de estacionar o carro vermelho. Quando Soap o chamou para a pista, ele apontou para o copo e entregou a chave à mecânica da CHARLIE. Ela não aceitou dirigir o carro alheio sem uma inspeção; a demonstração ficou para o dia seguinte. Deadpool anotou no papelão “Dante perdeu para uma bebida e uma assinatura”. Dante reclamou dos pontos, mas não pediu a chave de volta. Um soldado da BRAVO que também tinha bebido foi ajudar na cozinha, onde acabou responsável por lavar uma montanha de travessas que não esperava encontrar. No fim da noite, prometeu chegar mais tarde ao café da manhã e avisou quem cobriria seu turno. A festa mudava planos pequenos antes de mudar qualquer destino grandioso.
+Os adultos que quiseram cerveja ganharam uma mesa à parte, longe da oficina. Depois de estacionar o vermelho, Dante pegou um copo. Soap ainda o chamou para a pista. Em resposta, mostrou a cerveja e entregou a chave à mecânica. Ela também não ia sair com o carro dos outros sem vistoria. A demonstração ficou para o dia seguinte. No papelão, Wade escreveu “Dante perdeu para uma bebida e uma assinatura”. Dante contestou a pontuação. A chave, deixou com ela.
 
-O Slayer passou entre as mesas com a armadura ainda marcada pelo trabalho da manhã. Um soldado lhe ofereceu uma cadeira. Ele sentou por três minutos e foi chamado para resolver uma divergência sobre a posição do carro de Dante. Não falou como juiz de uma festa oficial; perguntou ao dono do box e à responsável pela passagem se ambos ainda conseguiam trabalhar. A resposta foi não. Dante moveu o carro, resmungando que perdera a vista melhor. A soldado que precisava passar agradeceu e depois lhe trouxe comida. A discussão terminou ali; a rivalidade, não.
+Outro que acabara de beber, um soldado da BRAVO, se ofereceu para ajudar na cozinha. Descobriu a montanha de travessas da qual acabara de se tornar responsável. Até o fim da noite, já tinha combinado chegar mais tarde para o café da manhã e avisado quem cobriria seu turno.
+
+Com as marcas do serviço da manhã na armadura, Slayer aceitou a cadeira que um soldado lhe ofereceu entre as mesas. Descansou três minutos. Havia uma divergência sobre a posição do carro de Dante. Para resolvê-la, fez uma pergunta ao dono do box e à soldado responsável pela passagem. Dava para trabalhar com o vermelho ali? Os dois disseram que não. Dante providenciou a mudança do carro, resmungando que perdera a melhor vista. A soldado lhe agradeceu e mais tarde levou comida para ele. Pelo menos quanto à vaga, estavam em paz.
 
 ### A casa que ficou quieta
 
-VEGA ativou um isolamento dimensional em torno da residência Hyoudou para que a família pudesse descansar. O acordo com a casa era simples: o som da confraternização não entraria nos quartos, mas quem saísse poderia retornar sem pedir acesso à Baluarte. Issei já estava na praça quando o efeito começou. A senhora Hyoudou dormia; seu marido deixara a televisão baixa antes de apagar a luz.
+Issei já estava na praça quando VEGA isolou a casa dos Hyoudou com uma dobra dimensional. Pelo acordo com a família, o som da confraternização ficava de fora dos quartos. A porta continuava livre para quem quisesse sair e voltar, sem precisar pedir acesso à Baluarte. A senhora Hyoudou dormia. O marido baixara o volume da televisão antes de apagar a luz.
 
-Duas horas depois do início das primeiras disputas, Rias acordou. A princípio, não soube por quê. O relógio marcava pouco depois das dez. Pela janela vinham os grilos e um vento leve; não vinha o ruído das oficinas. Naquele bairro, uma ferramenta batendo em metal era quase parte da noite. Ela esperou alguns segundos. Nem uma voz, nem um motor.
+Rias acordou sem saber o que a despertara. Passava um pouco das dez. Duas horas desde o começo das disputas. Ouviu os grilos, o vento leve na janela. Esperou pelo toque de metal contra metal que, àquela altura, fazia tanta parte das noites do bairro quanto os grilos.
 
-Rias abriu a porta. O corredor da casa estava escuro e familiar. Passou pelo quarto de Issei para perguntar se ele ouvira o mesmo silêncio. A cama estava vazia; o casaco não estava na cadeira. Ela encontrou a mensagem que ele enviara antes de começar a confusão: *Estou na praça, volto mais tarde*. Tinha sido entregue havia duas horas.
+Nada. Nem voz. Nem motor.
 
-Rias acordou Akeno primeiro, depois Kiba, Koneko, Asia e Xenovia. Todos estavam na mesma casa, em quartos diferentes. Koneko foi até a janela e ouviu os grilos. Akeno observou que o som parecia terminar exatamente onde começava a rua. Asia conferiu o telefone: Issei não enviara outra mensagem.
+Abriu a porta para o escuro familiar do corredor. Foi perguntar a Issei se também estranhava o silêncio. No quarto, cama vazia. Na cadeira, nem sinal do casaco. No telefone encontrou o recado que ele enviara antes de se meter na confusão. *Estou na praça, volto mais tarde.* Entregue havia duas horas.
+
+De quarto em quarto, Rias acordou primeiro Akeno, depois Kiba, Koneko, Asia e Xenovia. Koneko foi à janela e confirmou os grilos. Akeno achou curioso que o som acabasse exatamente onde começava a rua. Asia conferiu o telefone. Nenhum outro recado de Issei.
 
 **Kiba:**
 
@@ -47884,29 +47886,43 @@ Rias acordou Akeno primeiro, depois Kiba, Koneko, Asia e Xenovia. Todos estavam 
 
 **Rias:**
 
-— Acho que ele entrou em alguma coisa sem nos chamar. Quero ver com meus olhos antes de decidir qual das duas possibilidades me irrita mais.
+— Acho que ele se meteu em alguma coisa e esqueceu de chamar a gente. Quero ver com os meus olhos antes de decidir com qual das duas coisas vou ficar mais brava.
 
-Desceram sem acordar os Hyoudou. Rias deixou um bilhete junto à porta dizendo que todos estavam na praça e que voltariam. O portão da residência abriu normalmente. Por um passo, a rua continuou quieta. No seguinte, o ar pareceu ganhar profundidade. A música veio primeiro, depois vozes, motores e o som curto de pneus sobre a pista. Nada explodira. Tudo acontecia ao mesmo tempo.
+Desceram na ponta dos pés, sem acordar os Hyoudou. Rias deixou junto à porta um bilhete avisando que estavam todos na praça e voltariam. O portão abriu como sempre. Ela deu um passo. Grilos.
+
+No passo seguinte, a música bateu em cheio no peito. Atrás dela vieram vozes, o ronco dos motores e um guincho breve de pneus na pista. Nada tinha explodido. Era tudo ao mesmo tempo.
 
 ### Os vinte e sete quarteirões
 
-A praça que Rias vira de manhã já não cabia no seu campo de visão. Luzes cruzavam as coberturas temporárias. A churrascaria improvisada ocupava duas esquinas, com mesas levadas por soldados de folga. No Setor 2, oficinas mantinham portas abertas para carros e motos personalizados. Havia uma fila diante do carro azul e outra, maior, diante de uma motocicleta cujo proprietário explicava por que a pintura mudava de cor. Mais ao longe, um veículo atravessou a curva do circuito fechado de lado; a arquibancada reagiu antes que Rias conseguisse localizar a pista.
+De manhã, Rias conseguia ver a praça inteira dali. Agora, quando tentava acompanhar as luzes que se cruzavam sobre as coberturas provisórias, perdia de vista as mesas que os soldados de folga carregavam para a churrascaria improvisada. Já tomava duas esquinas. Nas oficinas abertas do Setor 2 se espremiam carros e motos personalizados. Havia fila diante do carro azul. Maior ainda era a do dono de uma moto, que explicava por que a pintura mudava de cor. Um carro fez a curva de lado no circuito fechado. Rias ouviu a arquibancada comemorar antes mesmo de localizar a pista.
 
-No Pátio dos Gigantes, um Jaeger inerte servia de fundo para uma fotografia de grupo. Optimus conversava com dois mecânicos ao lado de um caminhão que tentaram fazer parecer maior que ele. No alto, a Infinity aparecia numa transmissão distante, sem transformar o céu de Kuoh num hangar. Uma banda começava uma canção no palco; outra, que não tinha sido convidada para aquela hora, respondia da oficina com instrumentos emprestados. O público ia e voltava entre as duas.
+No Pátio dos Gigantes o pessoal se apertava para caber numa foto com um Jaeger desligado ao fundo. Ao lado de um caminhão que dois mecânicos tinham tentado fazer parecer maior que Optimus, o próprio Optimus conversava com eles. Nas telas lá em cima aparecia a Infinity, em transmissão de longe, com o céu de Kuoh livre ao redor. Do palco vieram os primeiros acordes de uma canção. Outra banda respondeu da oficina. Para aquela hora ninguém a tinha convidado. Até os instrumentos eram emprestados, e o público já ia e vinha entre as duas.
 
-Rias reconheceu soldados que vira em reuniões formais. Um carregava bancos enquanto discutia com um piloto sobre a próxima volta. Uma médica de folga ajudava a organizar uma mesa e parava a conversa toda vez que alguém bloqueava a saída da clínica. A festa não tinha apagado o cuidado deles com o bairro. Tinha tornado visível quantos deles viviam ali.
+Rias começou a reconhecer rostos das reuniões formais. Um dos soldados discutia a próxima volta com um piloto enquanto carregava bancos. Uma médica de folga ajudava a pôr a mesa, interrompendo a conversa cada vez que alguém parava no caminho da clínica. Rias sabia quantas casas havia ali. Só agora tinha uma ideia de quanta gente voltava para elas depois do trabalho.
 
-Então um semáforo acendeu onde, pela manhã, havia apenas uma faixa no asfalto. Do portal autorizado do Setor 9 saiu uma fila de carros personalizados da Terra Oca, cada um com uma pintura impossível de ignorar. Os primeiros foram diretamente para os boxes. Os seguintes tocaram a buzina em ritmos diferentes, e a banda da oficina respondeu como se aquilo fosse parte de uma música que ensaiara havia semanas. Não era. O baterista errou a entrada, riu e continuou. Uma motocicleta apareceu por último com rodas luminosas; seu piloto desceu, entregou a chave e correu para abraçar uma soldada que não via desde a última campanha. Wade gritou que aquilo valia “dez pontos por entrada dramática e vinte por não derrubar ninguém”.
+Onde naquela manhã só vira uma faixa no asfalto, acendeu-se um semáforo. Pela passagem autorizada do Setor 9 começaram a sair os carros personalizados da Terra Oca, cada pintura mais vistosa que a anterior. Os primeiros tomaram o rumo dos boxes. Os seguintes vieram buzinando, cada um num ritmo, e a banda da oficina entrou junto. Podia passar por coisa ensaiada havia semanas se o baterista não tivesse errado a entrada e caído na risada sem parar de tocar.
 
-No circuito fechado, Bumblebee assumiu a forma de carro para provar a Dante que podia fazer uma curva sem derrapar. Dante respondeu que uma curva sem derrapagem não era argumento, era desculpa. A mecânica da CHARLIE se recusou a dar largada enquanto dois carrinhos de comida cruzavam a faixa de retorno. Os condutores eram sombras de Jin-Woo, cada uma segurando uma bandeja maior do que seu próprio corpo. Jin-Woo as chamou de volta. Uma delas voltou com uma torta inteira e a colocou aos pés de Kratos, confundindo-o com o responsável pela cozinha. Kratos ergueu a torta e procurou o nome escrito na caixa. Wade anunciou “campeão interdimensional de entregas ao destinatário errado”. A cozinheira tomou a caixa antes que a disputa virasse um campeonato de sobremesas perdidas.
+Por último veio uma moto de rodas luminosas. O piloto apeou, entregou a chave e saiu correndo para abraçar uma soldado que não via desde a última campanha. Wade deu aos berros “dez pontos por entrada dramática e vinte por não derrubar ninguém”.
 
-Uma projeção gigantesca do Jaeger inerte surgiu acima do Pátio dos Gigantes, dançando os movimentos de uma equipe que testava o sistema de exibição. A máquina verdadeira permaneceu desligada. O holograma, porém, pareceu dar um passo sobre a praça. Metade dos visitantes levantou os braços; a outra metade se abaixou. Optimus, que rebocava três churrasqueiras móveis para fora da passagem, parou no exato ponto em que a sombra projetada atravessava o asfalto. Wade marcou a sombra do Jaeger como “primeiro veículo a cruzar a linha de chegada sem sair do lugar”. Os pilotos exigiram revisão do placar. Não havia placar oficial. Houve uma discussão enorme mesmo assim.
+Na pista fechada, Bumblebee virou carro para provar a Dante que podia fazer a curva sem derrapar. Dante achava que fazer curva sem derrapar era desculpa de quem ficou sem argumento. A mecânica da CHARLIE segurou a largada. Dois carrinhos de comida atravessavam a faixa de retorno, conduzidos por sombras de Jin-Woo que equilibravam bandejas maiores do que elas.
 
-No mirante, técnicos que ainda montavam uma tela transmitiram por engano os pontos inventados de Wade para os nove setores. Em segundos, uma equipe do refeitório perguntou por que a cozinha tinha menos pontos que um carro parado. Uma soldada da FOXTROT respondeu pelo rádio que tinha transportado mais mesas que qualquer piloto. Wade criou outra categoria; Soap passou a narrá-la sem consultar ninguém. Rias viu nomes, números e desenhos mudarem nos telões depressa demais para acompanhar. O Slayer apareceu no meio da praça e perguntou quem ligara o placar à rede de exibição. Tony levantou a mão com a expressão de quem tinha acabado de descobrir que um teste inofensivo podia virar uma convocação coletiva.
+Jin-Woo chamou as duas de volta. Uma trouxe uma torta inteira e, tomando Kratos pelo encarregado da cozinha, depositou a encomenda aos pés dele. Enquanto Kratos erguia a caixa à procura de um nome, Wade já proclamava o “campeão interdimensional de entregas ao destinatário errado”. A cozinheira resgatou a torta a tempo de evitar um campeonato de sobremesas perdidas.
+
+Acima do Pátio dos Gigantes, um segundo Jaeger começou a dançar. A equipe em teste no sistema de exibição ensaiava uns passos e o holograma gigantesco os repetia. O de verdade continuava desligado. Quando a projeção pareceu avançar sobre a praça, metade do público levantou os braços e a outra metade se abaixou.
+
+Optimus vinha tirando três churrasqueiras móveis do caminho a reboque. Parou bem onde a sombra do Jaeger cruzava o asfalto. Wade registrou a sombra como “primeiro veículo a cruzar a linha de chegada sem sair do lugar”. Os pilotos exigiram revisão do placar. A inexistência de um placar oficial em nada diminuiu o tamanho da discussão.
+
+No mirante, os técnicos ainda montavam uma tela quando transmitiram por engano os pontos de Wade para os nove setores. O refeitório queria uma explicação para a cozinha ter menos pontos que um carro parado. Pelo rádio, uma soldado da FOXTROTT lembrou que transportara mais mesas que qualquer piloto. Wade inventou outra categoria e Soap, por conta própria, passou a narrar.
+
+Nos telões se atropelavam nomes, números e desenhos. Rias desistiu de acompanhar. No meio da praça, Slayer perguntou quem tinha ligado o placar à rede de exibição. Tony ergueu a mão com a cara de quem acabara de descobrir que convocara a vizinhança inteira para um teste inocente.
 
 — Desliga a pontuação dos canais de serviço — disse o Slayer. — A brincadeira fica na festa.
 
-Tony cortou a ligação com os painéis operacionais. Os telões da praça continuaram mostrando os pontos falsos porque as equipes pediram que não os apagasse. Não havia prêmio real nem ordem de competir; ainda assim, cada setor parecia disposto a inventar uma prova antes que o vizinho pensasse numa melhor. A bandeja da torta errada voltou à cozinha, o Jaeger parou de dançar, e Bumblebee enfim recebeu autorização para a curva. Tudo isso aconteceu antes de Rias terminar de atravessar a praça.
+Tony desligou a transmissão nos painéis de serviço. A pedido das equipes, os pontos continuaram correndo nas telas da praça. Ninguém disputava um prêmio de verdade. O que parecia importar a cada setor era inventar uma prova melhor antes que o vizinho tivesse a mesma ideia.
+
+A bandeja da torta voltou à cozinha. O Jaeger parou de dançar. Bumblebee enfim teve sinal verde para fazer a curva.
+
+Rias ainda não acabara de atravessar a praça.
 
 **Rias:**
 
@@ -47920,13 +47936,13 @@ Tony cortou a ligação com os painéis operacionais. Os telões da praça conti
 
 — Primeiro, onde está Issei?
 
-Deadpool respondeu antes de Akeno. Sua voz vinha de um pequeno alto-falante preso a um carrinho de ferramentas. Não havia palco principal para ele; havia uma roleta improvisada com cartões coloridos presos a uma roda de oficina. Issei ajudava a girá-la e a descartar desafios que exigissem dirigir, beber ou mexer em equipamento de serviço. Restaram provas de improviso, desenhos de carros impossíveis e tarefas cômicas que qualquer visitante podia recusar.
+A voz de Wade chegou antes da resposta de Akeno. Vinha de um alto-falante pequeno preso a um carrinho de ferramentas. Para tocar a festa dali bastava uma roda de oficina com cartões coloridos presos à volta, a roleta. Issei ajudava a girar e a descartar qualquer desafio que exigisse dirigir, beber ou mexer no equipamento de serviço. Sobraram improvisos, desenhos de carros impossíveis e tarefas ridículas que qualquer visitante podia recusar.
 
 **Deadpool:**
 
-— Próximo desafio: explicar para um mecânico por que seu carro imaginário é mais rápido que o dele. Prêmio: um troféu que ainda não existe e o direito de desistir assim que ouvir a resposta!
+— Próximo desafio! Convença um mecânico de que seu carro imaginário é mais rápido que o dele. Vale um troféu que ainda não existe e o direito de desistir assim que ouvir a resposta!
 
-Issei estava no meio da roda, segurando um cartão em branco. Tinha passado a última meia hora ajudando a separar tarefas ridículas de tarefas que exigiam oficina de verdade. Havia refrigerante e água na mesa. Quando viu Rias, levantou a mão com a expressão de quem percebe tarde demais que devia ter mandado uma segunda mensagem.
+Depois de meia hora separando o que era brincadeira do que exigia uma oficina de verdade, Issei segurava um cartão em branco no meio da roda. Na mesa só havia refrigerante e água. Quando viu Rias, acenou com a expressão de quem acabava de lembrar que devia ter mandado uma segunda mensagem.
 
 **Issei:**
 
@@ -47934,13 +47950,15 @@ Issei estava no meio da roda, segurando um cartão em branco. Tinha passado a ú
 
 **Koneko:**
 
-— Você disse isso duas horas atrás.
+— Faz duas horas que você disse isso, senpai.
 
 **Issei:**
 
 — A primeira rodada cresceu.
 
-Wade ergueu um troféu feito de uma peça cenográfica e uma fita dourada. Uma soldado da TANGO o interrompeu para avisar que a peça pertencia ao estoque e precisava voltar antes do amanhecer. Wade mudou o nome do prêmio para “Troféu Temporário de Responsabilidade Patrimonial”. Rias pegou o telefone de Issei, mostrou a hora e o devolveu. Ele pediu desculpas. Ela aceitou, sem deixar de apontar para a casa atrás deles.
+Wade ergueu um troféu feito de uma peça cenográfica e uma fita dourada. Uma soldado da TANGO avisou que a peça era do estoque e precisava estar de volta antes do amanhecer. Prontamente, ele rebatizou o prêmio de “Troféu Temporário de Responsabilidade Patrimonial”.
+
+Rias tomou o telefone de Issei, mostrou-lhe a hora e o devolveu. Ele se desculpou. Ela aceitou e apontou para a casa atrás deles.
 
 **Rias:**
 
@@ -47952,15 +47970,15 @@ Wade ergueu um troféu feito de uma peça cenográfica e uma fita dourada. Uma s
 
 ### A explicação que não resolvia tudo
 
-Tony apareceu com um copo de café e um relatório que não parecia ter sido aberto. Rias perguntou como uma cidade inteira podia continuar quieta do outro lado da rua. Ele apontou para a casa Hyoudou, depois para os setores iluminados.
+Tony apareceu com um café e um relatório que tinha toda a pinta de ainda não ter sido aberto. Rias quis saber como uma cidade podia estar em festa e do outro lado da rua só se ouvirem grilos. Ele indicou a casa dos Hyoudou e os setores acesos à volta.
 
 **Tony:**
 
-— Uma dobra dimensional de som. Para quem está fora, parece uma noite comum. Para quem atravessa, a festa está aqui. É tecnologia dimensional da Baluarte; não peça que eu a resuma como se fosse uma parede mais grossa.
+— Uma dobra dimensional de som. Daquele lado, noite comum. De cá, isso que você está ouvindo. Tecnologia dimensional da Baluarte. E, por favor, não me peça pra explicar em termos de espessura de parede.
 
-VEGA informou pelo comunicador que o efeito estava estável. Logo em seguida, uma soldado do Setor 5 o corrigiu: uma família externa perguntara por que as placas da rua estavam indicando caminhos diferentes do mapa público. Silêncio não escondia fluxo de pessoas nem resolvia sinalização. Tony guardou o relatório e foi com a soldado conferir a esquina.
+VEGA confirmou no comunicador que a dobra estava estável. Uma soldado do Setor 5 tinha uma ressalva. Lá fora, uma família queria saber por que as placas indicavam caminhos diferentes dos do mapa público. A dobra deixava passar perfeitamente as pessoas e toda a confusão com as placas. Tony guardou o relatório e foi com ela conferir a esquina.
 
-Rias viu um funcionário da limpeza parado diante de uma lixeira cheia de peças que não eram lixo. A mecânica da CHARLIE tirou as peças dali e escreveu os nomes dos donos. No circuito, um piloto reclamava que a fila improvisada de motos atravessava sua rota de retorno. Price interrompeu a próxima largada até que os veículos fossem para outro pátio. A festa continuou, mas cada correção custou tempo, mãos e boa vontade.
+À frente de um funcionário da limpeza, a mecânica da CHARLIE tirou de uma lixeira cheia um monte de peças que ainda tinham dono e anotou os nomes de cada um. Na pista, um piloto reclamou da fila de motos atravessada no retorno. Até levarem as motos para outro pátio, Price suspendeu a largada. A cada novo acerto, alguém tinha de largar o que estava fazendo no meio da festa.
 
 **Rias:**
 
@@ -47968,13 +47986,13 @@ Rias viu um funcionário da limpeza parado diante de uma lixeira cheia de peças
 
 **Slayer:**
 
-— A mudança levou meses. A discussão levou dez minutos. Se eu tentasse planejar cada uma delas, ninguém teria folga.
+— A mudança levou meses. Eles levaram dez minutos pra arrumar a discussão. Se eu tivesse que planejar cada uma, quem ia ter folga?
 
-Ele estava ao lado dela havia alguns instantes, com a mesma roupa e o mesmo equipamento da manhã. Rias perguntou se aquela era sua ideia de descansar. O Slayer respondeu que estava tentando. Depois acrescentou que já tinha sentado três minutos e pretendia superar a marca antes do fim da noite. Issei apostou que ele não conseguiria. O comandante anotou o desafio no papelão de Deadpool, abaixo das categorias inventadas.
+Slayer já estava ali ao lado havia alguns instantes, no mesmo traje e com o equipamento da manhã. Rias quis saber se era assim que ele descansava. Estava tentando, disse ele. Tinha conseguido três minutos sentado e pretendia bater a marca ainda naquela noite. Issei apostou que ele não conseguiria. O próprio comandante anotou o desafio no papelão, logo abaixo das categorias de Wade.
 
 ### O irmão no meio
 
-Rias encontrou Sirzechs perto do carro azul. Ele chegara mais cedo, ajudara a levar bancos para a cozinha e agora discutia com a mecânica se uma curva podia ser bonita sem ser rápida. Não usava traje formal. A soldado o tratava como mais uma pessoa que precisava sair da frente para ela trabalhar.
+Junto ao carro azul, Sirzechs discutia com a mecânica se uma curva precisava ser rápida para ser bonita. Chegara mais cedo, ajudara a levar bancos para a cozinha e agora, à paisana, recebia da soldado o mesmo tratamento de qualquer um que precisasse sair da frente para ela trabalhar.
 
 **Rias:**
 
@@ -47996,7 +48014,7 @@ Rias encontrou Sirzechs perto do carro azul. Ele chegara mais cedo, ajudara a le
 
 — Não havia. Agora há. Vossa Alteza está em segundo lugar na categoria mobiliário!
 
-Sirzechs recusou o título sem conseguir impedir que Wade o escrevesse. Rias riu antes de perceber que estava rindo. O irmão perguntou o que ela tinha esperado ver. Ela pensou nas salas de comando da Infinity, nas rotas de retirada e no modo como Slayer falava de guerra. Havia disciplina ali. Também havia pessoas que voltavam para casa, discutiam uma peça de carro e queriam que seus amigos ficassem um pouco mais.
+O título entrou para o placar apesar dos protestos de Sirzechs. Rias se pegou rindo com o irmão. O que ela esperava encontrar ali, quis saber ele. Vieram à lembrança as salas de comando da Infinity, as rotas de retirada, a voz de Slayer falando de guerra. A disciplina toda ainda estava à vista. Só que agora Rias via também a volta para casa, a discussão por uma peça de carro, a vontade de segurar os amigos um pouquinho mais.
 
 **Rias:**
 
@@ -48004,15 +48022,15 @@ Sirzechs recusou o título sem conseguir impedir que Wade o escrevesse. Rias riu
 
 **Sirzechs:**
 
-— Talvez seja. A diferença é que hoje eles estão deixando a gente ver o trabalho de manter a folga possível.
+— Talvez até sejam. Hoje estão deixando a gente ver o trabalho que dá ter uma noite de folga.
 
-Uma mensagem chegou ao comunicador de Sona: a rua externa precisava de novas placas antes da manhã, e duas coberturas temporárias atrapalhavam a passagem de uma equipe de manutenção. Sirzechs leu por cima do ombro da irmã e ofereceu ajuda. Rias disse que iria junto. Não queria conhecer a Baluarte apenas pelo espetáculo; queria ver o que acontecia quando uma ideia boa deixava um problema para o dia seguinte.
+Sona recebeu no comunicador um aviso sobre a rua de fora. Precisavam trocar as placas antes de amanhecer e havia duas coberturas provisórias no caminho da manutenção. Sirzechs leu por cima do ombro da irmã e se ofereceu para ajudar. Rias ia junto. Queria ver o que fazia aquela gente toda quando uma boa ideia de hoje deixava um problema para amanhã.
 
 ### A rua que não estava no placar
 
-A esquina indicada por Sona ficava na borda do perímetro adquirido. Ali, a luz da festa não chegava ao asfalto, mas os visitantes chegavam. Uma cobertura provisória instalada para proteger ferramentas avançava sobre a calçada externa. Dois moradores que não pertenciam à Baluarte precisaram descer para a rua para passar. Um deles segurava uma sacola de compras e queria apenas voltar para casa. Não perguntou quem venceria a corrida.
+Na esquina indicada por Sona, bem na divisa das terras compradas, a luz da festa já não alcançava o asfalto. Os visitantes, sim. Uma das coberturas de proteção das ferramentas avançava sobre a calçada externa. Para passar por ali, dois vizinhos de fora da Baluarte tiveram de descer à rua. Um equilibrava uma sacola de compras. Para ele, pouco importava quem ganhasse a corrida. Queria chegar em casa.
 
-Rias pediu desculpas antes de pedir a qualquer um que esperasse. Sirzechs segurou a estrutura enquanto a soldado da manutenção soltava os suportes. O Slayer chegou com Price e três integrantes da BRAVO, chamados pela mesma mensagem. Não ordenou que os vizinhos fossem pelo caminho mais longo. Perguntou à soldado se a cobertura podia ser recolhida sem derrubar a alimentação elétrica da oficina.
+Antes de pedir um instante a eles, Rias pediu desculpas. Sirzechs sustentou a armação enquanto a soldado da manutenção soltava os suportes. Pelo mesmo aviso, vieram Slayer, Price e três integrantes da BRAVO. Em vez de mandar os vizinhos dar a volta, o comandante quis saber se dava para recolher a cobertura sem cortar a energia da oficina.
 
 **Soldado da manutenção:**
 
@@ -48026,13 +48044,15 @@ Rias pediu desculpas antes de pedir a qualquer um que esperasse. Sirzechs seguro
 
 — Posso dar pontos para a operação? É uma virada impressionante na categoria calçada.
 
-A soldado, sem soltar o suporte, pediu que ele segurasse a outra ponta em vez de narrar. Wade obedeceu e ficou quieto por quase meio minuto. O morador das compras observou o grupo trabalhar. Quando a calçada ficou livre, passou por eles e disse que não se importava com música ou carros se ainda conseguisse abrir a própria porta. Price anotou a frase no relatório. Não havia tecnologia dimensional capaz de transformá-la em elogio automático.
+Sem largar o suporte, a soldado pediu que ele segurasse a outra ponta no lugar de narrar. Wade obedeceu. Passou quase meio minuto calado.
 
-Ao voltar, Rias viu a mecânica da CHARLIE explicar a Dante por que o carro vermelho passaria a noite parado. Ele não estava bravo com ela; estava contrariado por ter perdido uma disputa que começara com a própria provocação. Uma soldado que morava no Setor 2 ofereceu-lhe outra tarefa: pintar uma placa para a bancada deslocada. Dante aceitou e escreveu o nome grande demais. O resultado ficou torto. A mecânica disse que era uma melhoria, porque ninguém poderia afirmar depois que a placa fizera parte de um plano perfeito.
+O homem da sacola ficou vendo o pessoal trabalhar. Ao passar pela calçada enfim livre, disse que podiam fazer a música e mexer nos carros à vontade, desde que ele conseguisse abrir a porta de casa. Price copiou a frase no relatório. Nem com tecnologia dimensional dava para fazer daquilo um elogio.
 
-Sona comparou o mapa público com a rua já corrigida. Uma cobertura temporária tinha saído; as novas placas, para não confundirem visitantes amanhã, permaneceriam até o fim da festa. Depois, os soldados residentes decidiriam quais caminhos mereciam sinalização definitiva. Rias percebeu que o bairro não voltaria exatamente ao que fora antes. Algumas estruturas seriam desmontadas; outras mudanças, pequenas ou grandes, sobreviveriam porque as pessoas que moravam ali passariam a usá-las.
+De volta, Rias ainda pegou o fim da explicação da mecânica a Dante sobre a noite de folga do carro vermelho. O que doía era ter perdido uma disputa que ele mesmo provocara. Uma soldado do Setor 2 lhe arranjou outra ocupação, pintar uma placa para a bancada transferida. Dante caprichou tanto no tamanho das letras que o nome saiu torto. Melhor assim, disse a mecânica. Agora ninguém podia alegar que a placa viera de um plano perfeito.
 
-O Slayer se aproximou quando ela terminava de prender a última placa.
+Sona comparou a rua corrigida com o mapa público. Uma das coberturas já tinha saído. As placas novas ficariam até o fim da festa. E depois? Caberia aos soldados que moravam ali escolher que caminhos valia a pena sinalizar de vez. Rias suspeitava que, por mais coisas que desmontassem ao fim da semana, algumas iam ficar pelo simples fato de que os vizinhos já as usavam.
+
+Ela acabava de prender a última placa quando Slayer se aproximou.
 
 **Slayer:**
 
@@ -48046,9 +48066,9 @@ O Slayer se aproximou quando ela terminava de prender a última placa.
 
 — Então a gente abre a calçada. Amanhã alguém vai encontrar outro problema. Não vou fingir que isso estraga a festa.
 
-Rias lhe entregou a fita que sobrara. Ele prendeu uma ponta da placa antes que o vento a virasse. A conversa era menos grandiosa que os portais e os Jaegers. Ela suspeitou que fosse por isso que se lembraria dela.
+Rias passou a ele o resto da fita. Slayer firmou uma das pontas da placa antes que o vento a virasse. Era de uma conversa assim, bem longe dos portais e dos Jaegers, que ela suspeitava que iria se lembrar.
 
-Ao voltar à praça, ouviu Deadpool anunciar que a disputa de molho estava empatada, embora ninguém soubesse quantos votos tinham sido contados. A cozinheira ameaçou confiscar o papelão. Ele entregou o giz e foi ajudar a mover uma cobertura. Os motores continuavam no circuito, a música mudava de ritmo e os grilos permaneciam do outro lado da residência Hyoudou. Rias levou a placa nova até a esquina. Aquela seria a primeira consequência de muitas que o bairro teria de resolver junto.
+Na volta da esquina para a praça, Rias ouviu Wade anunciar um empate na disputa dos molhos. Quantos votos? Ninguém sabia. A cozinheira ameaçou tomar o papelão dele. Wade cedeu o giz e foi ajudar a mover a outra cobertura. Na pista roncavam motores. Mudou a batida da música e, do outro lado do portão dos Hyoudou, os grilos continuaram a cantar.
 
 <!-- fim do capítulo 71 -->
 
@@ -48056,11 +48076,11 @@ Ao voltar à praça, ouviu Deadpool anunciar que a disputa de molho estava empat
 
 ### O dia seguinte não espera
 
-A primeira coisa que Rias viu na manhã seguinte foi a placa que ajudara a prender durante a madrugada. Continuava no lugar, mas a fita de uma das pontas não resistira ao vento. Uma soldado da Baluarte, ainda de uniforme e com uma caneca na mão, a endireitava antes de seguir para o próprio turno. Atrás dela, a cobertura recolhida deixava a calçada livre. O bairro parecia menos impossível à luz do dia. Ainda assim, alguém tinha trabalhado enquanto Rias dormia.
+De manhã, a primeira coisa que Rias procurou foi a placa que ajudara a prender na madrugada. Estava lá, pendurada por uma ponta. Na outra o vento vencera a fita. Uma soldado de caneca na mão aproveitava a passagem a caminho do turno, já de uniforme, para endireitá-la. Atrás dela, a calçada livre, a cobertura recolhida. À luz do dia, tudo parecia bem mais simples. Bastava olhar de perto para ver o quanto alguém tinha trabalhado enquanto Rias dormia.
 
-Na praça, a cozinheira da ALFA encontrara o papelão de Deadpool sob uma mesa. O empate na disputa de molhos estava anotado com duas grafias diferentes para o nome de Soap. Ela o pendurou na cozinha como lembrança e escreveu ao lado a única informação confiável daquela noite: a segunda panela acabara antes da primeira. Soap contestou que isso provava uma vitória. Ela disse que provava apenas que alguém deveria lavar as duas.
+Na praça, a cozinheira da ALFA achou o papelão de Wade debaixo de uma mesa. No registro do empate dos molhos, o nome de Soap aparecia com duas grafias diferentes. A cozinheira pendurou a lembrança na cozinha e acrescentou o único dado que podia garantir. A segunda panela acabara antes da primeira. Soap alegou que aquilo provava uma vitória. Para ela, provava que alguém tinha de lavar as duas.
 
-Um soldado da BRAVO, que prometera chegar mais tarde depois de beber na noite anterior, apareceu no horário combinado para receber a troca de plantão. Não dirigiria nem operaria a pista até o próximo turno. Levou as travessas limpas para a cozinha e descobriu que faltava uma. Deadpool afirmava tê-la transformado num escudo de campeonato; Price a encontrou apoiada atrás da mesa de som. O título fictício foi cancelado e a travessa voltou antes do almoço.
+O soldado da BRAVO que bebera na noite anterior apareceu mais tarde, à hora combinada para a rendição. Só voltaria a dirigir ou trabalhar na pista no turno seguinte. Levou as travessas limpas à cozinha. Na conta, faltou uma. Segundo Wade, virara escudo de campeonato. Segundo Price, estava atrás da mesa de som. Antes do almoço, o campeonato já tinha um título a menos e a cozinha recuperara a travessa.
 
 **Rias:**
 
@@ -48068,15 +48088,15 @@ Um soldado da BRAVO, que prometera chegar mais tarde depois de beber na noite an
 
 **Slayer:**
 
-— Cidades fazem isso. A nossa também tem de limpar o que usou.
+— Acontece nas melhores cidades. Aqui, quem usa também limpa.
 
-Ele estava sentado num banco, com café e uma lista de reparos. Rias contou os minutos por brincadeira. O comandante já passara da marca que prometera superar na noite anterior. Quando ela anunciou a vitória, ele disse que tinha levado um relatório ao banco de propósito. Ela não aceitou a trapaça. Deadpool apareceu a tempo de registrar “Slayer, quatro minutos sentado, contestação em andamento”.
+Sentado num banco, Slayer tomava café com uma lista de reparos à mão. De brincadeira, Rias marcou o tempo. Ao anunciar que ele vencera a aposta da véspera, ouviu do comandante que trouxera o relatório de propósito para ter o que fazer no banco. Isso era trapaça. Wade chegou a tempo de registrar a súmula. “Slayer, quatro minutos sentado, contestação em andamento.”
 
 ### Chegadas sem fanfarra
 
-Os portais trouxeram novos integrantes da Baluarte e aliados em pequenos grupos. Algumas equipes moravam na Infinity e desceram apenas para um dia; outras chegavam de mundos onde a festa parecia uma história exagerada. Cada grupo recebeu informação de acesso, localização da enfermaria e rota de retorno. O resto descobriu perguntando a quem estava ali.
+Pelos portais chegavam aos poucos outros integrantes da Baluarte e seus aliados. Da Infinity desceram equipes que moravam a bordo e só tinham um dia para ficar. De outros mundos vinha gente para quem a fama da festa já tinha ares de exagero. Na chegada, todos ficavam sabendo onde podiam entrar, onde se atendiam os feridos e por onde voltar. O resto descobriam perguntando por aí.
 
-Deadpool tentou anunciar a chegada de uma equipe como se fosse uma final esportiva. Price retirou o alto-falante antes que os visitantes descarregassem as malas.
+Wade ainda tentou receber uma das equipes no tom de quem anuncia a final de um campeonato. Nem tinham descarregado as malas e Price já estava de posse do alto-falante.
 
 **Price:**
 
@@ -48090,29 +48110,29 @@ Deadpool tentou anunciar a chegada de uma equipe como se fosse uma final esporti
 
 — Se perguntarem por você.
 
-Um soldado de folga da TANGO ouviu a conversa e perguntou a Wade se havia pontuação por carregar as malas dos outros. Wade inventou uma categoria; Price respondeu que ajudar sem anúncio valia mais. O soldado levou duas malas de qualquer modo. A equipe recém-chegada descobriu que o homem que os ajudara também morava na esquina e precisava passar no mercado antes de voltar ao plantão. Não era figurante de uma festa montada para impressioná-los.
+Um rapaz de folga da TANGO ouviu a conversa e quis saber quantos pontos rendia levar as malas dos outros. Wade abriu uma categoria. Price achou que rendia mais sem anúncio. De um jeito ou de outro, o soldado pegou duas malas. No caminho, os recém-chegados descobriram que o carregador improvisado morava ali na esquina e precisava aproveitar a folga para passar no mercado antes de voltar ao plantão.
 
-Sona recebeu uma reclamação de quem usava a rua externa: as placas corrigidas durante a madrugada ainda apontavam para a praça, mas não indicavam com clareza onde terminava o acesso livre. A fronteira entre o distrito da Baluarte e o bairro civil podia ser óbvia no contrato de compra; a pé, com uma sacola de compras, não era. Ela chamou Rias para conferir o percurso. As duas atravessaram quatro esquinas com os olhos de quem nunca vira o mapa.
+Da rua de fora chegou uma queixa a Sona. As placas corrigidas de madrugada levavam à praça, mas até onde se podia passar à vontade? No contrato de compra se via com toda a clareza onde acabava a rua dos civis e começava o distrito. Da calçada, sacola na mão, era outra história. Sona chamou Rias para refazer o caminho. Andaram quatro esquinas tentando esquecer o mapa que conheciam de cor.
 
-Na terceira, uma senhora perguntou se precisaria pedir autorização para chegar à farmácia. Rias respondeu que não e percebeu que a placa não dizia isso. Sona pediu uma versão nova. Uma oficina ofereceu imprimir setas luminosas; a senhora preferiu uma indicação comum, legível de dia. A soldado residente que participara da montagem escolheu a parede onde o aviso ficaria sem ocupar a vitrine de ninguém.
+Na terceira, uma senhora lhes perguntara se precisava de autorização para chegar à farmácia. Rias tinha respondido que não. Consultou a placa. Como é que a senhora ia saber? Sona pediu outro aviso. A oficina até se ofereceu para imprimir setas luminosas. A senhora preferia uma placa comum que desse para ler de dia. Uma das soldados que tinham ajudado na montagem morava ali e sabia em que parede o aviso caberia sem tapar a vitrine de ninguém.
 
 ### O mapa que não cabia nas mãos
 
-A placa da farmácia não foi a única descoberta. Uma equipe recém-chegada da Infinity seguiu o mapa distribuído no portal e parou diante de uma rua fechada por mesas. O desenho mostrava a passagem aberta porque, na manhã anterior, ela ainda estava. A responsável pela mesa disse que a montara onde os soldados costumavam almoçar. Era uma boa ideia para comer; era uma ideia ruim para atravessar com caixas.
+Nem o mapa do portal durou um dia inteiro. Uma equipe da Infinity seguiu à risca a rota impressa e deu com a rua fechada por mesas. Ontem àquela hora ainda dava para passar. A responsável pela montagem explicou que os soldados sempre almoçavam ali. Para quem trazia caixas e precisava chegar ao outro lado, o lugar parecia bem menos convidativo.
 
-Sona chamou dois soldados residentes para decidir com ela. Um conhecia o trajeto das entregas, outro sabia onde a sombra ficava depois das quatro. Mudaram metade das mesas para um pátio que não constava do mapa inicial. A cozinheira aprovou depois de conferir que os pratos chegariam quentes. Rias ajudou a carregar as cadeiras e ouviu um visitante perguntar por que não havia uma planta definitiva dos setores.
+Sona recorreu a dois soldados que moravam naquelas ruas. Um conhecia o caminho das entregas, o outro sabia onde batia sombra depois das quatro. Transferiram metade das mesas para um pátio que nem aparecia na primeira planta. A cozinheira conferiu se a comida chegava quente e deu o aval. De cadeira nos braços, Rias ouviu um visitante perguntar se não tinham um mapa definitivo dos setores.
 
 **Rias:**
 
-— Porque o que cabe no desenho de ontem pode não caber nas pessoas de hoje.
+— Ontem cabia todo mundo aqui. Hoje você viu a gente tentando passar com as caixas?
 
-Sona ouviu e corrigiu a frase: o mapa precisava ser atualizado mesmo assim. Pediu a VEGA uma versão simples, datada, com as rotas que mudariam até a noite. Não queria um milagre que antecipasse cada improviso. Queria que ninguém precisasse adivinhar se uma mesa podia ser movida ou uma rua estava fechada.
+Mesmo assim, lembrou Sona, era hora de atualizar a planta. Pediu a VEGA uma versão simples, com data e as mudanças de rota previstas até a noite. Ninguém ia adivinhar o próximo improviso da vizinhança. Já saber se a rua estava fechada e quem podia tirar uma mesa do lugar devia estar ao alcance de qualquer um.
 
-No Pátio dos Gigantes, Optimus recebeu a mesma equipe. Os visitantes tinham ido atrás de um Jaeger, mas encontraram dois mecânicos discutindo uma pequena peça de reposição. Optimus os deixou terminar antes de falar da máquina enorme atrás deles. Para quem morava nos quarteirões, a peça importava naquele momento; o gigante podia esperar. Um dos recém-chegados pediu para ajudar. Saiu com as mãos sujas e uma história melhor do que a fotografia que planejava tirar.
+No Pátio dos Gigantes, Optimus recebeu o grupo da Infinity. Vinham ver um Jaeger e encontraram dois mecânicos às voltas com uma pecinha de reposição. Optimus esperou que terminassem a discussão antes de apresentar a máquina imensa às costas deles. Para quem morava ali, a pecinha tinha urgência. O gigante podia esperar. Um dos visitantes pediu para ajudar. Saiu de mãos imundas, com uma história bem melhor que a foto que pretendia tirar.
 
 ### Uma música chama outra
 
-Perto do fim da tarde, músicos do Submundo pediram uma tomada para testar instrumentos. A banda da Terra que guardava caixas no palco ofereceu o próprio equipamento. Os dois grupos discutiram o ritmo; Bumblebee, estacionado perto o bastante para ouvir, reproduziu uma sequência que misturava ambos. Um baterista respondeu por reflexo. Outro entrou porque não queria deixar o primeiro sozinho. Em menos de dez minutos havia pessoas dançando onde antes passavam carrinhos de carga.
+O pedido dos músicos do Submundo, já perto do fim da tarde, foi por uma tomada para testar os instrumentos. A banda da Terra, que guardava as caixas no palco, emprestou o equipamento todo. Os dois grupos divergiram no ritmo. Estacionado ali perto, Bumblebee ouviu um, ouviu o outro e devolveu os dois misturados pelo rádio. Um baterista respondeu por reflexo. O outro achou que seria uma pena deixá-lo tocar sozinho. Nem dez minutos depois já dançavam onde há pouco passavam carrinhos de carga.
 
 **Bumblebee:**
 
@@ -48126,11 +48146,11 @@ Perto do fim da tarde, músicos do Submundo pediram uma tomada para testar instr
 
 — A diplomacia também começa com testes.
 
-Optimus ficou ao lado da passagem para que os menores pudessem circular sem entrar no fluxo de equipamentos. Não ditou a música. Uma criança perguntou se ele poderia dançar. Ele disse que o espaço entre o palco e a cozinha era estreito demais para o seu tamanho. A criança respondeu que havia uma praça maior no setor seguinte. Optimus considerou a informação com seriedade e prometeu visitá-la quando não houvesse carros atravessando a rota.
+Junto à passagem, Optimus garantia aos pequenos um caminho longe do vaivém dos equipamentos. Das escolhas musicais, ficou de fora. Uma criança quis saber se ele podia dançar. Entre o palco e a cozinha, explicou, não havia largura bastante para um passo do tamanho dele. A criança conhecia uma praça maior no setor seguinte. Optimus pesou a informação com toda a seriedade e prometeu uma visita assim que os carros deixassem de cruzar aquele caminho.
 
-Rias chegou depois de ajudar Sona com as placas. Issei a encontrou na borda da roda e ofereceu a mão. Ela aceitou, ainda olhando para os músicos. Akeno chamou Kiba; Koneko ficou perto da mesa e entrou quando a canção deixou de exigir que todos soubessem os passos. Asia e Xenovia tentaram copiar o grupo da cozinha, erraram a primeira volta e riram juntas. Ninguém precisava ser excelente numa coisa para permanecer ali.
+De volta do serviço das placas com Sona, Rias ainda tentava descobrir qual dos músicos tocava o quê quando Issei lhe estendeu a mão à beira da roda. Aceitou, os olhos no palco. Akeno chamou Kiba. Koneko assistiu de junto da mesa até ninguém mais fazer questão de acertar os passos. Aí entrou. Asia e Xenovia tentaram uma imitação do pessoal da cozinha, erraram a primeira volta e riram juntas.
 
-O Slayer observava perto de uma saída. Rias veio buscá-lo antes que pudesse alegar uma inspeção.
+Slayer assistia de perto de uma saída. Rias tratou de buscá-lo antes que ele pudesse alegar alguma inspeção.
 
 **Rias:**
 
@@ -48148,21 +48168,25 @@ O Slayer observava perto de uma saída. Rias veio buscá-lo antes que pudesse al
 
 — Também estou ouvindo a música.
 
-Ela esperou. Ele entregou a Price o comunicador por uma canção, sem tirar o uniforme nem deixar o equipamento com alguém que não soubesse usá-lo. Não dançou bem. Uma soldado que o vira liderar operações por anos aplaudiu mais pela tentativa do que pelo resultado. Wade ergueu o papelão de pontos; o Slayer apontou para ele sem interromper o passo. O mercenário virou o quadro, deixando o lado em branco à mostra. Rias percebeu que até aquela brincadeira tinha um limite que Wade escolhera respeitar.
+Rias esperou. O comunicador passou para as mãos de Price pelo tempo de uma canção. De uniforme e com o equipamento a salvo, Slayer entrou na roda.
 
-Quando a música acabou, o Slayer não fugiu de volta à saída. Perguntou à soldado que aplaudira se ela conhecia os músicos do Submundo. Ela disse que os encontrara naquela tarde, carregando caixas sem saber onde guardar os instrumentos. Ele perguntou qual dos dois grupos escolhera a canção. “Nenhum”, respondeu ela. “Começaram uma coisa e o outro completou.” O comandante olhou para a roda que ainda se movia e disse que passara anos ouvindo ordens de ataque repetidas até parecerem uma única voz. Aquela resposta diferente, sem ninguém comandar, era mais difícil para ele acompanhar. A soldado lhe ofereceu a próxima canção como treino. Ele recusou a coreografia, aceitou ficar para ouvir e perguntou o nome da música. Ela também não sabia; os músicos ainda a estavam inventando.
+Dançava mal. Uma soldado que o vira à frente de operações durante anos bateu palmas, sobretudo pelo esforço. Quando Wade ergueu o papelão dos pontos, Slayer apontou para ele sem sair do passo. O quadro deu meia-volta. Rias viu o verso em branco e gostou de saber que Wade entendia até onde podia levar a brincadeira.
 
-Rias ouviu a conversa sem transformá-la numa revelação sobre o passado dele. Sabia que perguntas maiores esperavam outra hora. Por enquanto, o Slayer tinha feito uma pergunta simples à própria equipe e ficado para receber a resposta. Era mais do que os três minutos no banco.
+Ao fim da música, Slayer ainda ficou para perguntar à soldado que o aplaudira se conhecia os músicos do Submundo. Desde aquela tarde, contou ela. Encontrara o grupo carregando caixas, à procura de onde guardar os instrumentos. Qual das bandas tinha escolhido a canção? “Nenhuma. Uma começou uma coisa e a outra completou.”
+
+O comandante acompanhou com o olhar o movimento da roda. Contou que passara anos ouvindo ordens de ataque repetidas até soarem como uma só voz. Ali, sem ninguém dando ordens e com uma resposta diferente a cada vez, ele tinha mais dificuldade de acompanhar. A soldado ofereceu a próxima dança como treino. Ele dispensou a coreografia, aceitou ficar para ouvir e quis saber como se chamava a música. Nem ela sabia. Os músicos ainda estavam compondo.
+
+Rias guardou para outra hora as perguntas sobre aqueles anos. Por enquanto, bastava ver Slayer puxar conversa com alguém da equipe e ficar para ouvir a resposta. Valia mais que os três minutos no banco.
 
 ### A faixa que ninguém tinha combinado
 
-No fim da segunda canção, uma dupla da oficina respondeu à bateria com o ritmo de uma ferramenta batendo em metal. Um mecânico acompanhou pelo rádio de um carro parado. O som atravessou a praça, e o público achou que fazia parte da apresentação. Não fazia. A banda parou para ouvir; em seguida retomou a música sobre o ruído. A competição durou uma faixa inteira, inventada por pessoas que não se conheciam pela manhã.
+A segunda canção ia acabando quando duas pessoas na oficina responderam à bateria batendo com uma ferramenta em metal. Um mecânico entrou com o rádio de um carro parado. O som cruzou a praça. Quem ouvia jurava que era combinado. A banda teve de parar para escutar e, quando voltou, trouxe junto o ritmo da oficina. A disputa rendeu uma faixa inteira entre gente que de manhã nem se conhecia.
 
-Deadpool deu à oficina sete pontos imaginários e à banda oito, justificando que a banda tinha instrumentos com nomes melhores. A mecânica da CHARLIE contestou. Ele ofereceu a ela um giz para alterar o placar. Ela escreveu “todos precisam guardar o equipamento depois”. Metade da plateia saiu para ajudá-la quando a canção terminou.
+Sete pontos para a oficina, oito para a banda. Segundo Wade, a diferença se devia aos nomes mais interessantes dos instrumentos da banda. Ante o protesto da mecânica da CHARLIE, ofereceu-lhe o giz para corrigir o placar. Ela escreveu “todos precisam guardar o equipamento depois”. Ao fim da música, metade da plateia foi ajudá-la.
 
-Dante queria repetir o desafio com o carro vermelho. A mecânica lembrou que a inspeção fora adiada. Ele aceitou tocar com duas chaves antigas, sem ligar o motor. Soap trouxe uma panela vazia; a cozinheira ameaçou devolvê-lo ao serviço de lavagem se amassasse a peça. Ele entregou a panela e encontrou um tambor de verdade. A banda ganhou mais dois músicos e perdeu a possibilidade de terminar no horário que imaginara.
+Dante quis responder com o carro vermelho. Lembrado pela mecânica de que a vistoria ficara para depois, contentou-se em tocar com duas chaves velhas, motor desligado. Soap trouxe uma panela vazia. Ao saber pela cozinheira que um único amassado lhe custaria a volta ao tanque, devolveu a panela e arranjou um tambor de verdade. Com dois músicos a mais, a banda perdeu de vez a esperança de terminar na hora que imaginara.
 
-A equipe de som conferiu o limite de volume. O isolamento dimensional protegia a casa Hyoudou do ruído, mas uma soldado residente no Setor 5 avisou que sua janela ficava na direção de uma caixa nova. Ela morava dentro dos quarteirões da Baluarte e queria dormir antes do turno da manhã. A caixa foi girada. Ninguém lhe respondeu que soldados deveriam aceitar qualquer barulho por pertencerem à organização. Ela gostava de música; também precisava descansar.
+O som ainda estava dentro do limite quando veio um aviso do Setor 5. A janela de uma soldado dava de frente para uma das caixas novas. A casa dos Hyoudou tinha isolamento dimensional. Ela, que morava bem no meio do distrito, só tinha umas poucas horas para dormir antes do turno da manhã. Gostava da música. Precisava do sono. O pessoal do som girou a caixa.
 
 **Price:**
 
@@ -48176,15 +48200,15 @@ A equipe de som conferiu o limite de volume. O isolamento dimensional protegia a
 
 — É o horário da soldado que mora atrás da caixa.
 
-Wade anunciou a última faixa com uma solenidade ridícula e não pediu bis. A soldado fechou a janela quando terminou. Mais tarde mandou uma mensagem dizendo que a caixa nova tinha ficado melhor para todos, inclusive para quem continuara na praça.
+Com toda a solenidade de que foi capaz, Wade anunciou a última música. Dispensou até o bis. Quando a canção acabou, a soldado fechou a janela. Mandou dizer mais tarde que a caixa naquela posição ficara melhor até para quem continuava na praça.
 
 ### A pista não acompanha a música
 
-Do outro lado do distrito, o circuito abria uma bateria curta de demonstração. A arquibancada ainda cantava parte do refrão quando dois carros entraram nos boxes. Um era o azul da CHARLIE; o outro tinha uma pintura rosa que Wade afirmava ser uma ofensa pessoal a qualquer noção de discrição. O dono do rosa pediu que ele parasse de narrar antes da vistoria. Wade concordou por quase um minuto.
+Na outra ponta do distrito começava uma bateria curta de demonstração. A arquibancada ainda cantava uns pedaços do refrão quando chegaram aos boxes o azul da CHARLIE e um carro de um rosa que Wade considerava uma ofensa pessoal a qualquer noção de discrição. O dono do rosa pediu ao narrador que se calasse pelo menos até a vistoria. Wade atendeu por quase um minuto.
 
-A inspeção encontrou um suporte de câmera mal preso no carro azul. Era um detalhe pequeno até uma peça cair numa curva. A mecânica retirou a câmera, e o piloto perdeu a transmissão que queria mostrar no telão. Ele ficou contrariado. A soldado que conferira o suporte explicou que não precisava vencer a discussão: bastava que a peça não caísse sobre ninguém. O piloto aceitou dirigir sem imagem.
+A soldado da vistoria descobriu uma folga no suporte da câmera do carro azul. A mecânica tirou a câmera e lá se foi a transmissão que o piloto queria mostrar no telão. Quando ele reclamou, a soldado explicou que podia até perder a discussão, contanto que aquela peça não caísse em cima de ninguém numa curva. O piloto aceitou fazer a volta sem imagem.
 
-Issei assistiu à conversa da arquibancada. Perguntou ao Slayer se ele nunca se cansava de interromper uma coisa boa por um problema pequeno.
+Da arquibancada, Issei acompanhou a conversa. Quis saber se Slayer nunca se cansava de interromper uma coisa boa por causa de um detalhe.
 
 **Slayer:**
 
@@ -48196,15 +48220,17 @@ Issei assistiu à conversa da arquibancada. Perguntou ao Slayer se ele nunca se 
 
 **Slayer:**
 
-— Porque eles queriam correr juntos. A gente construiu um lugar onde podem fazer isso e voltar para jantar. Se uma parte falha, paramos aquela parte, não a vida inteira.
+— Eles queriam correr juntos. Aqui podem correr e voltar pra jantar. Se o problema é a câmera, para a câmera. O resto segue.
 
-O carro azul completou a volta limpa. O rosa tentou alcançar o tempo, errou uma entrada e terminou atrás sem que ninguém tivesse anunciado um duelo. Wade os declarou rivais por decreto. Ambos protestaram. A arquibancada adotou a rivalidade de qualquer forma, mas a mecânica avisou que o carro azul não faria outra bateria naquela noite. Tinha trabalhado desde cedo e precisava de uma mesa, não de uma revanche. O piloto do rosa pediu o mesmo para si, mais por orgulho do que por cansaço. Os dois foram jantar na mesma praça.
+O azul fez uma volta limpa. Na tentativa de alcançar o mesmo tempo, o rosa errou uma entrada e terminou atrás. Daquilo que nem chegara a ser um duelo, Wade fez nascer dois rivais por decreto. Ambos protestaram. A arquibancada adorou a rivalidade.
+
+A mecânica deu a noite do carro azul por encerrada. Estava de pé desde cedo e o que queria agora era uma mesa para jantar. O piloto do rosa, mais por orgulho que por cansaço, quis uma também. Os dois foram comer na mesma praça.
 
 ### Uma vitória que não saiu da pista
 
-Antes que o último carro fosse guardado, uma roda se formou nos boxes. Não havia cronômetro. A mecânica da CHARLIE queria resolver quem conseguiria trocar uma peça de demonstração sem perder nenhuma ferramenta; uma soldado da ALFA dizia que velocidade sem organização não provava habilidade. Wade anunciou uma competição imediatamente. A mecânica disse que ele podia observar, desde que não inventasse regras depois da primeira tentativa.
+Ainda faltava guardar o último carro quando se formou uma roda nos boxes. Dessa vez sem cronômetro. A mecânica da CHARLIE queria ver quem trocava uma peça de demonstração sem perder nenhuma ferramenta. Uma soldado da ALFA sustentava que rapidez sem organização dizia pouco sobre habilidade. Wade anunciou a competição. Podia até ficar para ver, disse a mecânica, se prometesse não mudar as regras depois da primeira tentativa.
 
-Issei se ofereceu para contar as ferramentas. Kiba quis participar; a soldado da ALFA lhe deu uma bancada vazia e pediu que repetisse o processo que acabara de ver. Ele esqueceu uma peça pequena. Em vez de fingir que não fazia falta, parou e perguntou onde devia procurá-la. A mecânica mostrou o recipiente ao lado do banco. A plateia, que esperava uma corrida de mãos, ficou em silêncio enquanto ele refazia o passo.
+Issei se ofereceu para contar as ferramentas. A pedido de Kiba, a soldado da ALFA lhe cedeu uma bancada vazia para repetir o que acabara de ver. Faltou uma peça pequena. Kiba parou e perguntou onde procurá-la. A mecânica mostrou o recipiente junto ao banco. Quem tinha vindo à espera de uma corrida de mãos assistiu calado enquanto ele refazia o passo.
 
 **Deadpool:**
 
@@ -48214,17 +48240,17 @@ Issei se ofereceu para contar as ferramentas. Kiba quis participar; a soldado da
 
 — A peça está aqui. O que destrói reputação é montar sem conferir.
 
-A soldado da ALFA terminou primeiro, mas havia deixado uma ferramenta sob um pano. A mecânica levou mais tempo e devolveu tudo ao lugar. Wade tentou declarar empate porque a história ficaria melhor. As duas recusaram. A vencedora da rodada era quem tinha a bancada completa; na próxima, as posições seriam trocadas. O prêmio não era um troféu. Era escolher o tema da aula aberta de oficina no dia seguinte. A mecânica escolheu manutenção básica para quem nunca entrara num box.
+A soldado da ALFA acabou primeiro. Debaixo de um pano, porém, ficou uma ferramenta. A mecânica demorou mais e pôs tudo de volta no lugar. Por amor à história, Wade tentou declarar empate. Nenhuma das duas aceitou. A bancada completa dava a vitória à mecânica e na rodada seguinte trocariam de posição. Como prêmio, ela podia escolher a aula aberta do dia seguinte. Escolheu manutenção básica para quem nunca pisara num box.
 
-Rias perguntou ao Slayer se a Baluarte transformava toda tarefa em disputa. Ele respondeu que não. Às vezes transformava a disputa em tarefa útil. Ela esperou que acrescentasse uma piada; ele preferiu ajudar Issei a guardar o recipiente de peças. A resposta parecia engraçada justamente porque era verdade.
+Rias perguntou a Slayer se a Baluarte transformava todo serviço numa disputa. Ele disse que não. Às vezes transformavam a disputa em serviço útil. Rias esperou a piada. Slayer foi ajudar Issei a guardar o recipiente. Pensando bem, a graça estava em ele ter falado a verdade.
 
-A oficina fechou uma de suas portas para descanso. Do lado de fora, Wade desenhou no papelão o troféu que ninguém pedira. A soldado da ALFA acrescentou uma observação: “não vale usar a peça verdadeira”. Uma criança visitante quis saber se podia pintá-lo. A mecânica entregou giz, não tinta, e explicou que aquela placa serviria de aviso pela manhã. Wade deixou que a criança mudasse a cor da categoria imaginária. O placar continuava inventado; o trabalho para manter a oficina aberta, não.
+A oficina fechou uma das portas para o descanso do pessoal. Lá fora, Wade desenhou no papelão o troféu que ninguém pedira. A soldado da ALFA fez questão de incluir a ressalva “não vale usar a peça verdadeira”. Uma criança de visita pediu para pintar o desenho. A mecânica ofereceu giz. Tinta ia complicar as coisas, já que de manhã precisariam da placa para um aviso. Wade deixou à escolha da criança a cor da categoria que inventara.
 
 ### O preço de uma noite boa
 
-Uma equipe de manutenção começou a desmontar o equipamento temporário perto da borda do distrito. As novas placas permaneceriam. As coberturas que protegiam ferramentas voltariam no dia seguinte apenas onde não bloqueassem a calçada. O banco construído para a espera da oficina talvez ficasse depois do evento; os soldados residentes queriam discutir o lugar antes de prometer qualquer coisa a visitantes.
+Na divisa do distrito, a manutenção começou a desmontar o equipamento provisório. As placas novas ficavam. As coberturas das ferramentas voltariam no dia seguinte onde houvesse espaço sem tomar a calçada. Quanto ao banco feito para a espera na oficina, os soldados que moravam ali queriam discutir o lugar dele antes de prometer aos visitantes que ia ficar depois da festa.
 
-Rias acompanhou a lista com Sona. Ao lado das correções, havia pedidos que ninguém esperara: uma torneira mais baixa para quem usava o banco, uma rota melhor entre a cozinha e a enfermaria, um quadro claro de horários de descanso. A festa tinha feito as pessoas andar por caminhos que antes não usavam juntas. Algumas falhas só apareciam quando muita gente precisava da mesma cidade.
+Rias acompanhou com Sona a lista de correções. Entre elas, pedidos inesperados. Uma torneira mais baixa para quem usava o banco. Um caminho melhor entre cozinha e enfermaria. Um quadro com horários de descanso que se pudesse ler à primeira vista. A festa pusera para andar juntas, pelos mesmos caminhos, pessoas que antes mal se cruzavam. Agora elas descobriam onde a cidade apertava.
 
 **Rias:**
 
@@ -48232,23 +48258,25 @@ Rias acompanhou a lista com Sona. Ao lado das correções, havia pedidos que nin
 
 **Slayer:**
 
-— A infraestrutura estava aqui quando você passou de manhã. O evento começou quando alguém desafiou outra pessoa por causa de uma volta.
+— De manhã, quando você passou, já estava tudo montado. A festa começou quando resolveram se desafiar por causa de uma volta.
 
 **Rias:**
 
 — E terminou quando?
 
-Ele olhou para a oficina, onde uma soldado apagava a luz depois de guardar a última ferramenta. Ainda havia conversa nas mesas e uma canção baixa perto do portal.
+Na oficina, uma soldado guardava a última ferramenta e apagava a luz. Ainda havia conversa nas mesas. Do lado do portal vinha uma canção baixinha.
 
 **Slayer:**
 
 — Essa parte, a gente descobre amanhã.
 
-A soldado que pedira para virar a caixa de som passou por eles a caminho de casa. Disse que o turno seguinte começaria cedo e que a música finalmente estava num volume que podia escolher ouvir, mesmo com a janela aberta. Agradeceu a quem fizera o ajuste. O Slayer lhe perguntou se a rota para a residência continuava livre. Ela respondeu que sim, por enquanto. “Por enquanto” era suficiente para ele voltar a conferir o caminho antes de sentar outra vez.
+Slayer ainda lembrava de um encontro mais cedo com a soldado que pedira o ajuste do som. De volta para casa, ela agradecera a quem girara a caixa. Tinha de acordar cedo e agora podia escolher se queria ouvir a música, mesmo de janela aberta. A pergunta dele sobre o caminho até a casa, se continuava livre, merecera um “por enquanto”. Fora o suficiente para ele ir conferir a passagem antes de se sentar outra vez.
 
-Do lado da praça, Sirzechs ajudava a levar os últimos bancos. Rias reparou que ele perdera completamente a conta dos pontos que Wade lhe atribuía desde a noite anterior. Perguntou se o irmão se arrependera de entrar na brincadeira. Ele disse que continuava sem entender a categoria mobiliário, mas aprendera onde os bancos precisavam ficar para não bloquear a cozinha. Grayfia enviara uma mensagem perguntando se ele havia passado o dia numa recepção diplomática. Sirzechs respondeu que não, e que isso talvez fosse a parte mais útil da visita. Prometeu explicar sem atribuir à Baluarte uma intenção política que ninguém ali anunciara.
+Na praça, Sirzechs carregava os últimos bancos. Pelo que Rias pôde apurar, o irmão já perdera a conta dos pontos desde a véspera. Estaria arrependido de entrar na brincadeira? Ele continuava sem entender a categoria mobiliário, admitiu, mas aprendera onde deixar os bancos para não trancar a cozinha.
 
-Deadpool tentou registrar a frase como anúncio oficial do terceiro dia. Price riscou “oficial” no papelão. Rias ficou com o giz por um momento e escreveu abaixo: “calçada livre, música ouvida, câmera guardada”. Eram três coisas pequenas. Para um bairro transformado em festa, já davam trabalho suficiente para merecer memória.
+Grayfia lhe escrevera perguntando se passara o dia numa recepção diplomática. Respondera que não, e que talvez aí estivesse a parte mais útil da visita. Prometera explicar, com o cuidado de não atribuir à Baluarte intenções políticas que ninguém ali manifestara.
+
+Wade tentou registrar a resposta de Sirzechs como anúncio oficial do terceiro dia. Price riscou “oficial”. Rias tomou o giz por um instante e acrescentou no papelão “calçada livre, música ouvida, câmera guardada”. Três coisas pequenas que, numa vizinhança metida a festa, tinham dado trabalho suficiente para merecer lembrança.
 
 <!-- fim do capítulo 72 -->
 
