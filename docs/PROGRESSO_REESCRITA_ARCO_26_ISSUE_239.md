@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 12/30 (31–60).
-- Acumulado de 42/60 capítulos reescritos e conferidos.
+- Fase 2: 14/30 (31–60).
+- Acumulado de 44/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -60,6 +60,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 40 — O convite | 3823 | 3516 | Reescrito e conferido | `5d83d90` |
 | Capítulo 41 — Vamos | 3587 | 3224 | Reescrito e conferido | `ddd4d41` |
 | Capítulo 42 — A travessia | 3597 | 3350 | Reescrito e conferido | `ddd4d41` |
+| Capítulo 43 — A chegada | 3556 | 3346 | Reescrito e conferido | `bd6a3b3` |
+| Capítulo 44 — A casa Gremory | 3486 | 3285 | Reescrito e conferido | `bd6a3b3` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -141,6 +143,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **41** — Preservados o mapa, a comparação dos mundos, o “Blz”, as reações, a devolução das armas e objetos, o círculo dos Gremory, as orientações e o 43º aceno. Explicitada a ligação entre a descida de Issei pelo armário e a entrega do pergaminho. Sem alteração da hierarquia.
 - **42** — Mantidos os passageiros, as formas ao longe, Sirzechs como guia, as duas correntes, Optimus e BT, o lanche, a escuta de Sona e o aviso de dois minutos. Situado Arthur no painel do quatro em contato com a ponte para evitar sua presença simultânea nos dois locais. Marcada a descida dos visitantes após o aceno.
 
+## Comparação editorial dos capítulos 43–44
+
+- **43** — Preservados o reconhecimento do céu por Ddraig, o contato com a família, a reação do vale, a descida, a mensagem a Sona e a convocação dos nobres. As falas iniciais de Rias chegam pelo canal do quatro. Sirzechs abre as asas uma vez e Slayer acompanha a saída junto à porta. Mantida a menção de Akeno à mãe sem afirmar que houve reencontro.
+- **44** — Preservadas a delegação dos seis, a recepção, Millicas, os dois chás, os nobres, a planta, os criados, o pão, a visita dos Maous em preparação e a pergunta de Sirzechs. A coluna azul e a rampa passam a representar etapas do retorno. Diferenciado o trenzinho de serviço. A lista da BRAVO chega a Rias, que pede a exclusão das fotos pessoais, ainda por confirmar.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -148,7 +155,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 43–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 45–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -157,4 +164,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Retomar no capítulo 43, A chegada. São 10h59 em Kuoh na saída do corredor, dois minutos após o aviso do 42. Prosseguir até a passagem ao 61.
+Retomar no capítulo 45, Os Maous, às oito da manhã do terceiro dia no Submundo. Prosseguir até a passagem ao 61.
