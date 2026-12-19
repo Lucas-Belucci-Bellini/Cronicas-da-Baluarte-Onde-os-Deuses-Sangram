@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 28/30 (31–60).
-- Acumulado de 58/60 capítulos reescritos e conferidos.
+- Fase 2 concluída: 30/30 (31–60).
+- Acumulado de 60/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -76,6 +76,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 56 — O que o Shockwave sente | 3329 | 3233 | Reescrito e conferido | `d97cd5a` |
 | Capítulo 57 — Antes do lobo | 3091 | 3001 | Reescrito e conferido | `9b07997` |
 | Capítulo 58 — O Loki e o Fenrir | 3506 | 3216 | Reescrito e conferido | `9b07997` |
+| Capítulo 59 — Uma cerveja | 3260 | 3153 | Reescrito e conferido | `f142da6` |
+| Capítulo 60 — Todo mundo fica sabendo | 3163 | 3174 | Reescrito e conferido | `f142da6` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -197,6 +199,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **57** — Mantidas as posições e iniciativas de cada equipe, o café, a inspeção, Kratos na ponte, a demonstração de Issei, o discurso improvisado e o uivo às 22h15. Marcados os retornos às 11h, às 19h e ao minuto anterior ao ataque. Identificada a fala de Price que estava sem indicação de interlocutor.
 - **58** — Mantidos o salto de Fenrir, o soco único, o combate e a morte de Loki, as equipes no resgate, G-Man, a avaliação dos jovens e o diálogo final. Explicitado o arranhão observado por Rossweisse. A releitura das quatro horas ocorre após a assinatura à meia-noite narrada no 59.
 
+## Comparação editorial dos capítulos 59–60
+
+- **59** — Preservadas a mesa de Kratos, as duas conversas de Odin, a ordem das assinaturas, o bar, a manta, a companhia de Asia, o bilhete e a caixa de frutas. Marcado o recuo à decisão anterior à cerimônia para evitar uma segunda assinatura. Harmonizados o volume de cerveja no copo e o lugar de Issei no bar.
+- **60** — Mantidos os rumores, os visitantes e o desafio de Sairaorg, as perguntas e o aceno, a revisão da evacuação, o treino, o convite, o embarque, a carta e a condição para simular o risco de Fenrir. Esclarecido que Slayer traz a manta para devolvê-la a Issei. A referência ao meio segundo remete ao treino de madrugada.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -204,13 +211,13 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 59–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 61–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
 - `npm run build --prefix site`: passou, incluindo preparação, TypeScript e Vite; quatro coleções com integridade confirmada. Catálogo e estimativas regenerados em `site/public/dados` (saída de build ignorada pelo Git).
 - Original consolidado das Crônicas reconstruído a partir das partes. Atualização de manifesto acompanha os bytes canônicos LF.
 
-## Retomada exata
+## Fechamento da fase 2
 
-Concluir com os capítulos 59 e 60. Conferir o início do 61 sem modificá-lo.
+Concluídos os capítulos 31–60. A fase passou de 114.709 para 108.571 palavras pela convenção da tabela. A Infinity deixa o Submundo com os convidados a bordo e rota para a Terra confirmada. O 61 retoma a viagem acima das nuvens e faz o desembarque em transporte menor. Os capítulos 61–150 foram preservados.
