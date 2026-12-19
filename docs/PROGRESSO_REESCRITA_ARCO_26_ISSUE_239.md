@@ -11,9 +11,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 2 concluída: 30/30 (31–60).
 - Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
 - Fase 3 incorporada à main pelo PR #288. Base da fase 4 em `ca346e6`.
-- Fase 4 em andamento com 16/30 capítulos (91–120).
-- Acumulado de 106/120 capítulos reescritos e conferidos.
-- Progresso geral de 106/150 capítulos do Arco 26.
+- Fase 4 em andamento com 18/30 capítulos (91–120).
+- Acumulado de 108/120 capítulos reescritos e conferidos.
+- Progresso geral de 108/150 capítulos do Arco 26.
 - Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
@@ -128,6 +128,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 104 — O chamado de Phobos | 2680 | 2810 | Reescrito e conferido | `205b02d` |
 | Capítulo 105 — A lua que estava sobre o Inferno | 2547 | 2731 | Reescrito e conferido | `f30c993` |
 | Capítulo 106 — A Terra também ardia | 2604 | 2612 | Reescrito e conferido | `f30c993` |
+| Capítulo 107 — A porta que ele não fechou | 2543 | 2570 | Reescrito e conferido | `39f5ef3` |
+| Capítulo 108 — O estrangeiro diante dos portões | 2569 | 2649 | Reescrito e conferido | `39f5ef3` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -354,6 +356,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **105** — A busca pelo dono do rádio liga os crachás, a enfermaria, as quatro assinaturas ausentes e os dois companheiros na escada. Preservados os limites da reconstrução, o corte parcial do transporte e o operador de Phobos. A incerteza sobre os desaparecidos passa pelas respostas a Asia e pelo relatório sem estimativa. Price reconhece o gesto que antecede os contatos após a vitória na baía do Arco 1.
 - **106** — A pergunta que Issei guarda diante da perda de Daisy fecha a volta à Terra. Retirada a menção externa aos jogos. A rua da água, o posto, a fotografia, a operadora, a manutenção e o técnico sustentam a evacuação e a queda da barreira. Preservados os ecos do Setor 6 e do piloto no 89, a referência à PPDC do Arco 1 e o limite da vitória. A escolha de permanecer no Inferno continua reservada à campanha seguinte.
 
+## Comparação editorial dos capítulos 107–108
+
+- **107** — Reordenados a oferta de retirada, a recusa do técnico, o envio do mapa e o único fechamento da comporta, antes narrado duas vezes. Mantidos a quarentena, o vídeo, a conferência do ferido, a Mãe dos Demônios e a decisão de continuar lutando. A conversa com Sirzechs evita atribuir categorias do Submundo ao Inferno. A perda da noção de tempo conduz aos Sentinelas do Arco 1 sem antecipar título ou transformação.
+- **108** — A passagem da fronteira, a patrulha e o curador aparecem pelos sentidos do estrangeiro ferido. As três versões do relatório, o lacre, o aprendiz, o desenho e a troca de nomes desenvolvem a confiança sem repetir juízos sobre a cidade. Mantidos o equipamento humano anterior à Praetor, os limites do corpo, a patrulha deslocada e a prova contestada. O acolhimento gradual amplia o encontro com os Sentinelas relatado no Arco 1.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -361,7 +368,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–90 e 107–150 idênticos byte a byte à base da fase 4 `ca346e6`.
+- Capítulos 1–90 e 109–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -392,4 +399,4 @@ Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o se
 
 ## Próximo capítulo da fase 4
 
-Retomar pelo Capítulo 107 — A porta que ele não fechou. Conferir a transição do 120 ao 121 sem alterar o 121.
+Retomar pelo Capítulo 109 — A língua que se aprende ficando. Conferir a transição do 120 ao 121 sem alterar o 121.
