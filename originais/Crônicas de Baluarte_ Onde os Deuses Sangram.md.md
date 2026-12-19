@@ -208043,161 +208043,275 @@ Rias guardou a resposta. Pelo que começava a entender de Argent D’Nur, a pró
 
 ### A promessa
 
-Tarek e Mara já conseguiam discutir uma patrulha inteira com ele na língua dos Sentinelas. Hadrik, ferreiro da unidade, ajustava as placas de sua armadura terrestre desde os primeiros meses; Lira, curadora, conhecia os limites da perna ferida melhor do que o próprio soldado gostava de admitir. Nenhum deles passara a tratá-lo como resposta automática a cada ruptura. Essa relação construída tornou mais difícil ouvir a oferta seguinte: se o corpo dele mudasse, a cidade talvez esquecesse que as pessoas ao lado dele ainda tinham direito de dizer quando uma missão precisava parar.
+**Slayer:**
 
-Muitas campanhas separavam a primeira patrulha de fronteira da oferta que mudaria o corpo do Slayer. Os Sentinelas haviam perdido muralhas e recuperado rotas, discutido sacerdotes e fronteiras, e aprendido a pedir sua opinião sem entregar a ele todo o comando. Então alguém ofereceu um poder capaz de mudar a escala da guerra. O emissário do Seraphim falou da Máquina da Divindade, de capacidade, permanência e de uma força que não se esgotaria como o corpo de um soldado comum. O Slayer ouviu a parte sobre salvar mais pessoas e quase deixou de ouvir o restante.
+— Tinha três pedidos de socorro na sala quando me ofereceram a força que tenho hoje.
+
+Rias olhou para a mão pousada sobre a mesa. Tentou imaginar a quem aquele homem precisara recorrer um dia, o que alguém teria de lhe oferecer para que aceitasse depender dele.
 
 **Slayer:**
 
-— Eu estava cansado de chegar tarde. Quando alguém disse que eu poderia atravessar uma posição inteira sem parar, a proposta encontrou exatamente a fraqueza que eu tinha.
+— Os três vinham do mesmo posto avançado, cada um num canal. Tinha caído uma muralha. A enfermaria precisava de transporte. Do terceiro eu só entendi duas palavras. O resto era chiado. Enquanto o emissário do Seraphim falava, eu contava os minutos que levavam pra responder pelo rádio.
+
+Desde a primeira patrulha na fronteira, os Sentinelas tinham perdido muralhas, retomado caminhos e passado campanhas inteiras discutindo o alcance da autoridade dos sacerdotes. Já consultavam o estrangeiro antes de decidir para onde mandar os homens. E ele já sabia discutir com Tarek e Mara, na língua deles, uma patrulha do começo ao fim.
+
+Hadrik, o ferreiro da unidade, vinha ajustando as placas da armadura que ele trouxera da Terra desde os primeiros meses. Lira, a curadora, sabia com uma precisão irritante em que ponto de uma marcha a perna ferida ia começar a falhar. Se um deles dissesse que era hora de interromper uma missão, a unidade ouvia.
+
+O emissário falava de um corpo ao qual os limites de um soldado comum deixariam de se aplicar. A mudança seria permanente. Chamavam o instrumento que a tornava possível de Máquina da Divindade.
+
+O que aconteceria com a palavra de Lira no dia em que a perna aguentasse qualquer marcha? Slayer quase deixou passar essa parte da conversa. Ainda estava na que dizia quanta gente a mais ele poderia salvar.
+
+**Slayer:**
+
+— Eu estava cansado de chegar tarde. Queriam saber se eu gostaria de atravessar uma posição inteira sem precisar parar. Acertaram bem onde doía.
 
 **Sirzechs:**
 
-— Você sabia o que receberia?
+— E você sabia o que ia receber?
 
 **Slayer:**
 
-— Sabia o que me prometeram. Não sabia todos os efeitos. Eles também não me disseram tudo o que pensavam fazer com a guerra depois.
-
-Rias observou a mão dele sobre a mesa. Era fácil imaginar que uma figura como o Slayer jamais precisara aceitar ajuda de alguém mais poderoso. Mais difícil era vê-lo como uma pessoa em posição vulnerável diante de uma promessa construída para tocar sua culpa.
+— Sabia o que me prometeram. Parte dos efeitos eu ia descobrir sozinho. E guardaram pra eles uma boa parte dos planos que tinham pra guerra.
 
 ### A pergunta que ninguém gostou
 
-Rias perguntou como o Seraphim se apresentara. O Slayer disse que lembrava a voz, o modo como a luz lhe escondia o rosto e a insistência em falar de destino. Não repetiria uma frase palavra por palavra depois de tanto tempo; podia descrever a escolha que lhe ofereceram. Quem estava na sala chamava a guerra de inevitável. Hadrik perguntou por que, se era inevitável, as condições da transformação não podiam ser escritas com clareza. A resposta mudou de assunto.
+**Rias:**
 
-— Foi quando você desconfiou? — perguntou Rias.
-
-— Eu já desconfiava. O erro foi achar que desconfiança, por si só, me protegeria. Eu assinaria a decisão com perguntas pendentes e continuaria responsável por ela.
-
-Sirzechs pediu uma pausa curta. Não por cansaço: queria que o grupo entendesse a distinção entre uma oferta feita sob urgência real e uma oferta honesta. Ele próprio já ouvira propostas que usavam um desastre verdadeiro para esconder termos que ninguém aceitaria em tempo de paz. Não comparou diretamente os mundos. Disse apenas que a pergunta de Hadrik tinha sido boa e que teria gostado de vê-la respondida antes do procedimento.
-
-O Slayer concordou. Pela primeira vez no relato, pareceu menos interessado em defender a decisão antiga do que em dar aos ouvintes condições de reconhecer uma decisão semelhante se alguém a colocasse diante deles.
-
-Antes de aceitar, ele perguntou se a força pertenceria a ele ou a quem a concedia. Recebeu respostas sobre dever, destino e necessidade. Nenhuma foi simples. Um Sentinela em quem confiava o aconselhou a esperar; outro disse que cada dia de espera custava uma muralha. O conselho não estava unido.
+— Como o Seraphim se apresentou a você?
 
 **Slayer:**
 
-— Eu gostaria de dizer que decidi depois de entender tudo. Decidi depois de entender o suficiente para saber que a demora também tinha custo. Isso não transforma o que esconderam numa coisa aceitável.
+— Lembro da voz. Tinha uma luz que me impedia de ver o rosto dele. E ele voltava sempre ao destino. Se você me pedir pra repetir as palavras, vou errar. Agora, o que me deram pra escolher, isso eu lembro bem.
 
-Azazel pediu que ele separasse o que descobriu depois do que sabia na sala da decisão. O Slayer agradeceu a pergunta. Naquele momento, conhecia a ameaça imediata e a promessa de suportar mais do que suportava. Depois compreenderia melhor a relação entre Argent, as estruturas do Inferno e os interesses de quem apresentara a oferta.
-
-**Azazel:**
-
-— Você se arrepende de ter aceitado?
-
-**Slayer:**
-
-— Arrependo-me de não ter podido fazer perguntas melhores a pessoas mais independentes. O poder salvou gente. Também virou argumento para que outros me tratassem como resposta única. Eu participei disso quando gostei de não precisar esperar.
-
-Akeno pensou na conversa sobre a Infinity: uma nave cheia de residentes entrara em alerta por causa de um pedido dos visitantes. Se o Slayer tivesse mantido a crença de que a própria força bastava, talvez tivesse aberto um portal pequeno e arrastado Rias para outro vale. A preparação atual mostrava que aprendera a distribuir decisões.
-
-### O que mudou no corpo
-
-O encontro com o emissário não aconteceu numa sala silenciosa. Um posto avançado acabara de enviar três pedidos de socorro em canais diferentes. O primeiro descrevia uma muralha partida; o segundo, uma enfermaria sem transporte; o terceiro só trazia ruído e duas palavras reconhecíveis. Enquanto os líderes discutiam a proposta, o Slayer ouvia o rádio e contava quantos minutos levava para alguém responder. A urgência foi usada como argumento pelos que queriam uma decisão rápida. Não precisava ser inventada: era verdadeira.
-
-Tarek encontrou o Slayer num corredor e tentou impedir que entrasse sozinho na câmara.
-
-— Se lhe oferecem força para salvar o posto, peça que enviem transporte enquanto decidem — disse. — Quem pode fazer uma coisa não deve usar a outra como preço.
-
-O Slayer voltou à mesa e fez o pedido. O transporte saiu. Essa pequena concessão não provou que a oferta fosse honesta, mas lhe deu espaço para exigir testemunhas. Hadrik quis examinar o equipamento; Lira, os efeitos sobre o corpo; uma sentinela do conselho, o vínculo que poderia existir entre o poder e quem o concedia. Não obtiveram todas as respostas. Conseguiram registrar as perguntas que não haviam sido respondidas.
+Na sala, todos pareciam de acordo em que aquela guerra era inevitável. Hadrik quis saber que dificuldade havia, nesse caso, em pôr por escrito, em termos que todos entendessem, as condições da transformação. Quem tomou a palavra a seguir preferiu falar de outra coisa.
 
 **Rias:**
 
-— Você contou isso aos outros depois?
+— Foi aí que você desconfiou?
 
 **Slayer:**
 
-— Contei. Por muito tempo preferi dizer que aceitei sem hesitar, porque parecia corajoso. Na verdade hesitei e fui pressionado. Havia pessoas tentando me dar o direito de hesitar mais um pouco. Eu as ouvi menos do que devia.
+— Já desconfiava. Achei que isso bastava pra me proteger. Ia pôr meu nome numa decisão com metade das perguntas em aberto e depois ia ter de responder por ela.
 
-O emissário descreveu a transformação como uma dádiva. Lira recusou essa palavra no registro: uma dádiva não deveria impedir o recebedor de saber o que entraria em seu corpo. O Slayer não esqueceu a correção. Mais tarde, quando técnicos da Baluarte ofereciam a alguém uma tecnologia experimental, exigia uma lista de riscos justamente porque lembrava o vazio daquela página.
+Sirzechs pediu que esperassem um instante. Tinha ouvido propostas assim no exercício do governo. Quem chegava com elas podia descrever com inteira honestidade uma catástrofe em curso. Ao cabo da descrição, até um homem prudente estava disposto a aceitar condições que em tempo de paz o fariam expulsar o emissário da sala.
 
-O processo na Máquina da Divindade começou enquanto, longe dali, os Sentinelas ainda evacuavam o posto. O Slayer ouviu o som da porta fechando e pensou em todas as pessoas que não alcançaria se saísse tarde. Depois a sensação de tempo se desfez. Havia calor sob as costelas, luz onde não havia lâmpada, vozes que ora pareciam ao lado dele, ora vinham de uma distância impossível. Lira chamava seu nome. Hadrik discutia uma medição. Tarek dizia para manter os olhos abertos e depois, pela primeira vez, mandou que os fechasse.
+**Sirzechs:**
 
-Quando acordou, não perguntou quanto poder tinha. Perguntou se o transporte chegara. Tinha chegado, mas não bastara. A enfermaria estava de pé; a muralha, não. Dezessete pessoas haviam sido retiradas; outras continuavam desaparecidas. A primeira coisa que ele fez com a força nova foi tentar ficar de pé antes de Lira terminar o exame. Ela o empurrou de volta à maca.
-
-— Posso ir — disse.
-
-— Poder ir e estar pronto são perguntas diferentes — respondeu ela.
-
-Ele foi depois que Hadrik ajustou a armadura ao corpo alterado e depois que Tarek lhe mostrou o mapa atualizado. Esse intervalo lhe pareceu uma eternidade. A operação de resgate durou horas e teria fracassado se ele usasse o mapa de antes da transformação.
-
-Sirzechs interrompeu para perguntar se, naquele momento, o Slayer percebeu alguma influência do Seraphim sobre suas decisões. Não, respondeu. Sentia força e uma percepção diferente da energia. A influência que reconheceu primeiro vinha de outra fonte: as pessoas passaram a esperar que entrasse onde ninguém mais conseguiria. Algumas tinham motivos bons. Outras descobriram que era mais conveniente chamá-lo do que mudar uma ordem ruim.
+— Eu teria gostado de ouvir a resposta que ficaram devendo ao seu ferreiro. Antes de deixarem você chegar perto da máquina.
 
 **Slayer:**
 
-— Eu gostava de conseguir responder. Não quero fingir que fui apenas usado. Em muitas ocasiões escolhi ir porque ninguém me dizia para parar, ou porque eu não queria ouvir quando diziam. Isso salvou pessoas. Também me deixou fácil de apontar para uma brecha sem perguntar quem a abrira.
+— Eu também.
 
-Akeno anotou a diferença. Poder não apagava a autoria das escolhas. Tampouco apagava o trabalho de quem o tornara possível, ou a responsabilidade de quem transformou um guerreiro em solução para qualquer problema.
+Pela primeira vez Rias teve a impressão de que lhe importava mais que eles reconhecessem uma oferta daquelas se um dia a recebessem do que convencê-los de que fizera bem em aceitar.
 
-O processo não foi uma troca de roupa. O Slayer lembrou o calor, um intervalo em que não sabia se as mãos ainda estavam onde as sentia e a voz de alguém chamando seu nome de soldado, não o título que viria depois. Quando saiu, percebia energia e movimento de modo diferente. Sua força aumentara. A fadiga não desaparecera da memória, mas deixara de impor os mesmos limites imediatos.
+Ele próprio quisera saber a quem pertenceria a força uma vez concedida. A ele? A quem a concedera? Ouviu falar de dever, de destino outra vez, de necessidade. No conselho, um Sentinela em quem confiava o aconselhou a esperar. Outro calculou em uma muralha o preço de cada dia de espera.
 
 **Slayer:**
 
-— A primeira coisa que fiz foi tentar carregar peso demais. O ferreiro que ajustara a armadura me mandou colocar no chão. Eu disse que conseguia. Ele disse que isso não respondia à pergunta sobre a estrutura que eu atravessaria com a carga.
+— A essa altura eu já sabia o suficiente pra entender o que custava adiar. Foi com isso que decidi. Continuavam me devendo as respostas.
 
-Issei soltou um riso curto.
+**Azazel:**
+
+— Espera aí. Do que você sabe hoje, quanto já sabia quando estava naquela sala?
+
+**Slayer:**
+
+— Obrigado por perguntar. Sabia o que vinha na nossa direção e que me ofereciam condições de aguentar mais tempo em pé. Fui entender bem depois como a Argent se ligava ao que havia no Inferno e aos interesses de quem queria me pôr na máquina.
+
+**Azazel:**
+
+— Se arrepende de ter aceitado?
+
+**Slayer:**
+
+— Queria ter tido a chance de fazer perguntas melhores a gente que tivesse menos a ganhar com a resposta. A força salvou vidas. Também deu a muita gente uma boa desculpa pra mandar só a mim quando alguma coisa dava errado. E eu gostava de ir sem precisar esperar por ninguém. Facilitei bastante o trabalho deles.
+
+Akeno lembrou o alerta na Infinity. Até quem morava ali tivera de se preparar para atender a um pedido dos convidados. Se Slayer ainda gostasse tanto de dispensar os outros, a essa hora talvez tivesse aberto outra passagem estreita e arrastado Rias para um segundo vale.
+
+### O que mudou no corpo
+
+Havia quem apontasse para o rádio toda vez que a discussão na sala ameaçava se estender. Quando Slayer saiu para entrar sozinho na câmara, Tarek o interceptou no corredor.
+
+**Tarek:**
+
+— Estão te oferecendo força pra salvar o posto? Então manda sair o transporte enquanto eles decidem. Se podem fazer as duas coisas, por que você tem de pagar uma com a outra?
+
+Slayer voltou à mesa. Pediu o transporte. E o transporte saiu.
+
+A facilidade com que atenderam ao pedido lhe deu coragem para exigir testemunhas. Hadrik quis examinar o equipamento. Lira ia acompanhar o que acontecesse ao corpo dele. Uma sentinela do conselho investigaria se ficaria algum vínculo entre o soldado e quem lhe dava o poder. Conseguiram ao menos deixar por escrito tudo que os outros se recusaram a esclarecer.
+
+**Rias:**
+
+— Você contou essa parte aos outros, depois?
+
+**Slayer:**
+
+— Contei. Mas por muito tempo eu preferi dizer que aceitei sem hesitar. Soava corajoso. Eu hesitei, Rias. Me apertaram pra decidir depressa e, dos poucos que tentaram me dar mais um minuto pra pensar, eu devia ter ouvido melhor cada um.
+
+Lira recusou no registro a palavra que o emissário escolhera. Quem recebia uma dádiva tinha o direito de saber o que iam pôr dentro do seu corpo. Anos depois, cada vez que um técnico da Baluarte oferecia a alguém uma tecnologia experimental, Slayer ainda via o espaço em branco naquela página. Exigia a lista de riscos.
+
+A evacuação do posto prosseguia quando a porta da máquina se fechou. Ele ainda tentou calcular quantas pessoas ficariam para trás se demorasse a sair. Perdeu primeiro a noção do tempo. Depois, por um instante, já não soube se as mãos estavam onde as sentia.
+
+Um calor subiu por baixo das costelas. Havia luz de onde ele tinha certeza de que não pendia lâmpada alguma. A voz de Lira chamando seu nome de soldado chegava junto ao ouvido e se afastava até uma distância impossível. Hadrik discutia uma medição. Tarek insistia que mantivesse os olhos abertos.
+
+Pela primeira vez desde que se conheciam, ouviu Tarek mandar que os fechasse.
+
+**Slayer:**
+
+— O transporte chegou?
+
+Foi o que perguntou assim que acordou. Chegara. Tinham tirado dezessete pessoas. A enfermaria resistia, a muralha estava no chão e ainda havia desaparecidos.
+
+Usou a força nova para se levantar no meio do exame. Lira o empurrou de volta à maca.
+
+**Slayer:**
+
+— Já posso ir.
+
+**Lira:**
+
+— Isso eu vi. Estou tentando descobrir se você está pronto.
+
+Teve de esperar ainda que Hadrik acertasse a armadura no corpo alterado e que Tarek lhe mostrasse o novo mapa. Nunca um intervalo tão curto lhe parecera tão comprido. O resgate levaria horas e, com o mapa que conhecia antes de entrar na máquina, teriam fracassado.
+
+**Sirzechs:**
+
+— Quando tentou sair daquela maca, sentiu o Seraphim influir na sua vontade?
+
+**Slayer:**
+
+— Não. Era diferente sentir a energia, acompanhar um movimento. Eu lembrava como era me cansar, mas já tinha passado do ponto em que o cansaço me obrigava a parar e ainda tinha força de sobra. A primeira pressão que senti veio de gente que precisava que eu entrasse onde ninguém conseguia entrar. Às vezes, precisavam mesmo. Outras vezes dava menos trabalho me chamar do que corrigir uma ordem ruim.
+
+Akeno o viu procurar as palavras antes de prosseguir.
+
+**Slayer:**
+
+— Eu gostava de poder dizer que sim. Ia porque ninguém mandava parar. Ou porque eu fazia questão de não ouvir. Salvei gente assim. Também ficou muito fácil apontar uma brecha pra mim e ter certeza de que eu ia entrar sem perguntar quem tinha aberto.
+
+Akeno anotou aquilo. Era curioso como se podia tirar do soldado a responsabilidade pelo que escolhera fazer com a mesma facilidade com que se absolvia quem o transformara em arma. Bastava decidir onde começar a contar a história.
+
+**Slayer:**
+
+— Logo de saída, peguei peso demais. Hadrik mandou pôr no chão. Eu disse que aguentava. Ele quis saber se eu tinha perguntado à estrutura por onde ia passar se ela aguentava também.
+
+Issei soltou uma risada curta.
 
 **Issei:**
 
-— Você encontrou muita gente disposta a dizer não.
+— Você conheceu um bocado de gente disposta a te dizer não.
 
 **Slayer:**
 
-— Não o bastante em alguns dias. Mais do que mereci em outros.
+— Em alguns dias faltou. Em outros tive mais do que merecia.
 
-Rias perguntou se ainda se sentia a mesma pessoa. Ele não respondeu imediatamente. Não havia uma linha nítida entre humano e outra coisa que pudesse apontar sem apagar a continuidade de suas escolhas. Lembrava da cozinha antiga. Lembrava de Mara, dos ferreiros, dos colegas na muralha. O corpo mudara de maneira radical; as obrigações que criara com essas pessoas não sumiram.
+**Rias:**
+
+— E você ainda se sentia a mesma pessoa?
+
+Ele demorou. Se tentasse apontar o instante em que deixara de ser humano e passara a ser outra coisa, onde ficava a lembrança da cozinha de casa? E Mara, os ferreiros, os companheiros de muralha? Devia a cada um deles as mesmas coisas que na hora de entrar na câmara.
 
 **Slayer:**
 
-— Eu não preciso chamar a pessoa de antes de fraca para explicar a de agora. Sem ela, o poder só teria um alvo. Não teria razão para parar quando alguém pedisse ajuda.
+— Não preciso chamar o homem que entrou de fraco pra explicar o que saiu. Sem ele, eu teria força e um alvo. O que ia me fazer parar no caminho se ouvisse alguém pedindo ajuda?
 
 ### A primeira batalha depois
 
-Ele voltou a uma posição que a unidade havia perdido. Avançou mais longe do que qualquer soldado comum conseguiria e abriu caminho para a retirada de feridos. Do lado de fora, a vitória parecia absoluta. Dentro da operação, ainda houve erros: uma porta ficou sem vigia, uma equipe confundiu a posição dele e quase seguiu por uma rota instável. O poder novo não ensinara os demais a adivinhar onde ele estaria.
+A unidade tinha perdido uma posição. Na volta, ele avançou muito além de onde um soldado comum poderia chegar e abriu passagem para a coluna que retirava os feridos. De onde estava, viu o último deles passar e achou que tinham conseguido uma vitória completa.
+
+Só entendeu o que acontecera à retaguarda quando o comandante da unidade lhe mostrou o mapa. Uma porta ficara sem vigia. Na tentativa de acompanhar um homem que já não estava onde imaginavam, uma equipe por pouco não entrara numa rota prestes a ceder.
 
 **Slayer:**
 
-— Saí de lá achando que tinha resolvido tudo. O comandante da unidade me mostrou o mapa. Eu salvei a coluna de retirada; eles salvaram o resto de nós enquanto eu estava longe demais para ouvir.
+— Salvei a coluna. Eles salvaram o resto de nós enquanto eu estava longe demais até pra ouvir.
 
-Sirzechs gostou de ouvir a correção vinda do próprio Slayer. Um governante também podia confundir uma intervenção espetacular com o conjunto de trabalho que a tornara possível.
+Sirzechs apreciou a franqueza. Conhecia bem, do governo, a tentação de olhar só para o trecho do mapa em que sua intervenção dera certo.
 
 ### O título se aproxima
 
-A batalha seguinte não teve uma linha clara de frente. O posto que pedira ajuda estava aberto em três pontos, e cada grupo acreditava estar defendendo o último corredor. O Slayer chegou pela entrada leste e encontrou Lira junto a duas macas. Ela não perguntou se ele conseguia vencer. Apontou os pacientes e disse que precisavam de uma passagem até o transporte. Ele confirmou a rota com Tarek, depois avançou.
+Na batalha seguinte, a do posto que pedira socorro, entrava inimigo por três brechas. Em cada uma, os defensores julgavam guardar o último corredor ainda em mãos dos Sentinelas.
 
-O primeiro demônio caiu contra a parede com o peito aberto pelo disparo. O segundo agarrou a borda da armadura e puxou com força suficiente para deformar uma placa. O Slayer respondeu com um golpe que teria atravessado a parede antes da transformação; agora atingiu mais fundo do que pretendia e fez pedras caírem sobre o corredor. Ele recuou um passo para sustentar o teto enquanto Tarek retirava os feridos. A nova força tinha resolvido um problema e criado outro em segundos.
+Slayer chegou pelo leste. Junto de duas macas, Lira apontou os pacientes. Precisava levá-los até o transporte. Ele conferiu o caminho com Tarek e foi abri-lo.
 
-— À esquerda, não derrube a coluna — gritou Tarek.
+O disparo jogou o primeiro demônio contra a parede, de peito aberto. O segundo o pegou pela borda da armadura. A placa vergou. Slayer reagiu com um golpe que, mesmo antes da máquina, teria varado a parede. A mão entrou muito mais fundo do que pretendia.
 
-— Eu vi — respondeu o Slayer.
+Choveu pedra no corredor. Teve de recuar um passo e sustentar o teto para Tarek tirar os feridos.
 
-— Você disse isso antes de derrubar a primeira.
+**Tarek:**
 
-O comentário irritou o Slayer e o trouxe de volta à escala do lugar. O mapa não mostrava somente inimigos; mostrava estruturas que ainda protegiam pessoas. Ele mudou o ângulo de ataque, esperou que a equipe cruzasse e só então abriu caminho pelo muro externo. Lá fora, o calor do portal fazia a areia se fundir. Criaturas surgiam em grupos pequenos, sem pausa. O Slayer podia continuar lutando quando os outros precisavam revezar. Usou essa vantagem para cobrir duas trocas de turno. Na terceira, Tarek teve de lembrá-lo de que a posição fora evacuada e já não havia motivo para permanecer.
+— À esquerda! Cuidado com a coluna!
+
+**Slayer:**
+
+— Eu vi!
+
+**Tarek:**
+
+— Foi o que você disse antes de derrubar a primeira!
+
+A irritação durou o tempo de olhar para a segunda coluna e ver o que ainda se apoiava nela. Mudou o ângulo, deixou passar a equipe e abriu uma saída pelo muro externo.
+
+Do lado de fora, o calor do portal fundia a areia. Vinham poucas criaturas de cada vez, a intervalos tão curtos que os Sentinelas precisavam se revezar. Slayer cobriu duas trocas de turno. Na terceira, Tarek chamou para avisar que já não havia o que defender. O posto estava vazio.
 
 **Issei:**
 
-— Você ficou porque queria ter certeza de que não voltariam?
+— Você ficou pra ter certeza de que eles não iam voltar?
 
 **Slayer:**
 
-— Fiquei porque podia. Na hora confundi isso com necessidade. Tarek me chamou três vezes. Na terceira entendi que a equipe estava me esperando do lado de fora e que minha ausência mantinha o transporte parado.
+— Fiquei porque podia. Na hora me pareceu motivo suficiente. Tarek me chamou três vezes. Só na terceira entendi que a equipe inteira estava lá fora, com o transporte parado, esperando por mim.
 
-Quando alcançou os outros, Lira mediu sua temperatura e procurou ferimentos que a armadura poderia esconder. Ele disse que estava inteiro. Ela respondeu que não perguntara isso; perguntara se conseguia continuar consciente sem pôr ninguém em risco. O corpo transformado suportava mais, mas a atenção dele ainda podia se estreitar até deixar de ouvir uma ordem. Hadrik acrescentou ao relatório que a armadura precisaria de sinais táteis quando o rádio falhasse no calor. Tarek sugeriu que alguém também pudesse bater no ombro do Slayer com uma chave enorme. A proposta foi recusada pela oficina, mas permaneceu como piada por anos.
-
-Um mensageiro chegou com a versão breve da batalha: o estrangeiro recebera poder, quebrara a linha inimiga e salvara o posto. O Slayer leu a frase diante de Tarek e Lira. A unidade de retirada não aparecia. O transporte não aparecia. A coluna que quase derrubara tampouco. Ele pediu correção. O mensageiro respondeu que as pessoas queriam uma história que pudessem repetir. Lira perguntou se essa história ajudaria a próxima unidade a atravessar o corredor sem matar os próprios feridos. O mensageiro levou a pergunta ao salão, mas a versão curta já corria pela cidade.
-
-Foi assim, disse o Slayer, que o título cresceu. Não numa noite em que a lenda substituiu o homem, mas em muitas mensagens úteis a quem precisava acreditar que a muralha ainda resistia. Ele entendia a necessidade. Também via como cada simplificação tirava uma pessoa do quadro. Em algumas noites repetiu a versão curta porque estava exausto. Em outras, teve forças para corrigir.
-
-Rias reconheceu o perigo para o presente. A Infinity tinha protocolos, equipes e pilotos; um visitante poderia descrever a travessia como “o Slayer levou todos ao Inferno”. Se voltassem, ela contaria que Shockwave mantivera os sistemas, que ALFA a TANGO ocuparam seus postos, que os residentes da nave aceitaram o risco e que os soldados de terra mantiveram os quarteirões seguros. O Slayer ouviu e disse que seria uma história melhor porque permitiria saber a quem agradecer e a quem perguntar caso algo falhasse.
-
-O nome Doom Slayer começou a circular depois dessas campanhas, antes que o homem sentado à mesa o aceitasse. Para os inimigos, era ameaça. Para algumas pessoas defendidas, esperança. Para os Sentinelas, uma arma que podia mudar a guerra e um companheiro que ainda precisava voltar para jantar. Nenhuma dessas versões, isolada, era a história inteira.
+Lira mediu a temperatura dele e procurou por baixo das placas os ferimentos que a armadura podia esconder.
 
 **Slayer:**
 
-— Eu comecei a responder ao título porque quem gritava do outro lado de uma muralha precisava saber que alguém vinha. Não porque esqueci meu nome anterior.
+— Estou inteiro.
 
-Rias não pediu que o revelasse. O que queria entender estava na diferença entre responder a uma chamada e deixar que uma lenda decidisse todas as suas ações. O Slayer olhou para a Infinity, para as confirmações dos postos e para o grupo que tinha pedido a própria história. O poder que recebera naquele tempo ainda estava com ele. Agora havia gente suficiente para lembrar que uma resposta forte não era sempre a resposta certa.
+**Lira:**
+
+— Eu perguntei se você consegue continuar consciente sem pôr ninguém em perigo.
+
+O corpo aguentava. A atenção ainda podia se fechar a ponto de uma ordem nunca chegar até ele. Para as ocasiões em que o calor derrubasse o rádio, Hadrik recomendou no relatório que a armadura transmitisse avisos pelo tato. Tarek sugeriu que deixassem alguém bater no ombro do amigo com uma chave enorme. A oficina recusou a proposta. A piada durou anos.
+
+Um mensageiro trouxe a notícia da batalha. Slayer leu em voz alta para Tarek e Lira. O estrangeiro recebera poder, rompera a linha inimiga e salvara o posto.
+
+Nem uma palavra sobre a unidade de retirada ou o transporte. Muito menos sobre a coluna que por pouco ele não derrubara. Pediu uma correção.
+
+**Mensageiro:**
+
+— O pessoal quer uma história que dê pra repetir.
+
+**Lira:**
+
+— Essa aí vai ensinar a próxima unidade a atravessar o corredor sem matar os próprios feridos?
+
+O mensageiro levou a pergunta ao salão. A notícia já tinha percorrido a cidade.
+
+Veio assim o título, de recado em recado, para o alívio de quem precisava acreditar que a muralha ainda resistia. Slayer entendia. Via também desaparecer mais uma pessoa a cada vez que encurtavam o relato. Quando tinha forças, corrigia. Houve noites em que, exausto, ele mesmo contou a versão curta.
+
+**Rias:**
+
+— “Slayer levou a gente ao Inferno.” Olha como é fácil.
+
+Pensou nos pilotos, em todos os procedimentos que acompanhara até ali.
+
+**Rias:**
+
+— Se a gente voltar, eu vou contar quem manteve os sistemas funcionando. Vou falar de Shockwave, das equipes que assumiram os postos, de ALFA a TANGO, de quem mora a bordo e aceitou correr o risco. E dos soldados que ficaram em terra tomando conta das quadras.
+
+**Slayer:**
+
+— Gosto mais dessa história. Dá pra saber a quem agradecer. E a quem perguntar se alguma coisa der errado.
+
+O nome Doom Slayer já passava de boca em boca depois daquelas campanhas quando ele enfim se dispôs a aceitá-lo. Os inimigos o ouviam como ameaça. Havia quem o repetisse com esperança. Para os Sentinelas, o homem que podia virar uma guerra ainda era o companheiro que faltava voltar para o jantar.
+
+**Slayer:**
+
+— Comecei a responder ao título porque quem gritava do outro lado de uma muralha precisava saber que alguém vinha. Ainda lembro do meu nome.
+
+Rias o deixou guardar o nome para si. Quisera saber como se podia atender àquele chamado sem passar a vida fazendo o que esperavam de uma lenda.
+
+Slayer percorreu com os olhos as confirmações dos postos da Infinity e voltou a atenção para os que lhe tinham pedido a história. Tinha toda a força que trouxera daquela câmara. E, ali à mesa, bastante gente disposta a lhe dizer quando usá-la seria um erro.
 
 <!-- fim do capítulo 111 -->
 
@@ -208205,69 +208319,179 @@ Rias não pediu que o revelasse. O que queria entender estava na diferença entr
 
 ### Uma guerra maior que a muralha
 
-O Slayer tirou da mesa um mapa pequeno que Shockwave projetara para ajudá-lo a manter a ordem do relato. As primeiras patrulhas de Argent D’Nur cabiam numa margem. Depois da transformação, as linhas se espalhavam por fortalezas, florestas, cidades suspensas e passagens infernais. A guerra da era que mais tarde chamariam de Idade das Trevas não se resumia a uma muralha rompida. O inimigo atacava lugares distintos para obrigar os Sentinelas a escolher quais pessoas receberiam ajuda primeiro.
+Slayer ampliou o pequeno mapa que Shockwave projetara sobre a mesa para ajudá-lo a pôr as campanhas em ordem. As primeiras patrulhas de Argent D’Nur cabiam todas numa beirada. Dali em diante, as linhas corriam por florestas e fortalezas, subiam a cidades suspensas, atravessavam passagens para o Inferno.
 
-— Eu tinha mais força — disse. — Isso não aumentou o número de estradas por onde uma família podia fugir.
+Na guerra que depois daria àquela época o nome de Idade das Trevas, o inimigo aprendera a abrir várias frentes a um tempo. Cabia aos Sentinelas escolher a quem socorrer primeiro.
 
-Mara comandava uma das rotas de retirada. Tarek conhecia as patrulhas capazes de segurá-la até os civis passarem. Lira tinha uma enfermaria que nunca recebia todos na ordem em que se feriam. Hadrik reparava placas de armadura e ferramentas de pessoas que voltavam de missões diferentes das descritas no salão. O Slayer conseguia abrir um trecho que antes custaria uma unidade inteira; ainda precisava saber qual trecho serviria a alguém depois que ele saísse. Alguns comandantes aprenderam a perguntar. Outros passaram a enviar seu nome como se fosse um substituto para o mapa.
+**Slayer:**
 
-Rias viu semelhança com a Infinity: a nave carregava equipes de ALFA a TANGO e ainda exigia que cada uma tivesse função clara. O Slayer confirmou. Muito do que agora parecia disciplina da Baluarte nascera de erros daquela era. Quando ele estava no campo, uma ordem podia atravessar vários postos e chegar como "mandem o Slayer". Era preciso devolver perguntas: para onde, por qual razão, com quem, e quem ficaria no caminho quando ele avançasse.
+— Eu estava mais forte. Continuava havendo o mesmo número de estradas pra uma família fugir.
 
-A frente mais perigosa passou a incluir criaturas grandes demais para serem combatidas por tropas no chão. Os Sentinelas já possuíam máquinas capazes de enfrentá-las. O Slayer conheceu o Atlan numa base onde mecânicos trabalhavam em volta de uma perna metálica tão alta que precisavam de plataformas para alcançar a junta. A primeira impressão não foi glória. Foi uma discussão entre dois técnicos sobre como tirar um piloto do cockpit se o sistema principal parasse sob fogo.
+Mara comandava a retirada por uma delas. Tarek sabia quais patrulhas aguentariam até o último civil passar. Na enfermaria de Lira, a ordem em que os feridos chegavam tinha cada vez menos a ver com a ordem em que tombavam. Pelas placas de armadura e ferramentas que lhe traziam para consertar, Hadrik conhecia uma guerra bem diferente da que ouvia descrever no salão.
+
+Onde antes se sacrificava uma unidade inteira, Slayer agora podia abrir caminho sozinho. Restava saber quem ia ter uso para aquele caminho depois que ele fosse embora. Alguns comandantes fizeram dessa pergunta um hábito. Outros aprenderam a despachar o nome dele no lugar de um mapa.
+
+**Rias:**
+
+— Na Infinity, mesmo com todas as equipes de ALFA a TANGO a bordo, eu vi que vocês fazem questão de acertar a função de cada uma antes de sair.
+
+**Slayer:**
+
+— Boa parte da disciplina da Baluarte vem das burradas que fizemos nessa época. Uma ordem passava por tantos postos que, quando chegava ao campo, só tinha sobrado “mandem o Slayer”. Aí precisava fazer o caminho de volta. Pra onde? Pra quê? Com quem? Quem vai estar na minha frente quando eu avançar?
+
+Em uma das frentes, até para ele, a pé, começava a ficar difícil alcançar o inimigo. Os Sentinelas já tinham máquinas à altura daquelas criaturas. Foi numa base deles que viu pela primeira vez uma perna de metal tão alta que os mecânicos trabalhavam em plataformas para alcançar a junta.
+
+Lembrava sobretudo de uma discussão, bem acima da sua cabeça. Dois técnicos queriam saber como, debaixo de fogo, iam tirar o piloto da cabine se o sistema principal parasse.
 
 ### O nome da máquina
 
-Atlan era o nome de um tipo de máquina de guerra dos Sentinelas, não o nome que a Baluarte usaria muito depois. O exemplar que o Slayer pilotou naquela campanha tinha a escala e o desenho próprios daquela era. A versão de 160 metros que cairia na Baía de Hong Kong não existia. Rias, que conhecia a silhueta do DEUS IRAE pelos arquivos da PPDC, tentou encontrar no painel a mesma forma. Viu parentesco no tronco, no modo como os braços protegiam o núcleo e na posição do piloto. Também viu diferenças que nenhuma pintura explicaria.
+Atlan era como os Sentinelas chamavam aquele tipo de máquina. Rias procurou na imagem do painel a silhueta do DEUS IRAE que conhecia dos arquivos da PPDC. Reconheceu o tronco, a posição do piloto, a maneira como os braços guardavam o núcleo. O resto ia exigir bem mais que uma pintura para ficar igual.
 
-— Então você não construiu uma máquina inteiramente nova para Hong Kong? — perguntou.
+**Rias:**
 
-— Não. Também não tirei um Atlan antigo de um depósito e o renomeei. Houve anos de modificações e pessoas que fizeram o trabalho. Chegaremos a isso antes da baía.
+— Então você aproveitou esse mesmo Atlan pra ir a Hong Kong?
 
-Sirzechs perguntou por que a máquina fora criada se os Sentinelas já tinham combatentes capazes de enfrentar o Inferno. O Slayer apontou o terreno. Um titã podia passar por cima de uma linha de soldados e atingir uma cidade antes que o melhor guerreiro a pé alcançasse sua altura. Um Atlan podia impedir esse primeiro passo, dar tempo a outras unidades e enfrentar um inimigo da mesma escala. Não substituía ambulâncias, muralhas ou patrulhas. Se caísse sobre uma rua habitada, o desastre seria de tamanho igualmente extraordinário.
+**Slayer:**
 
-Hadrik levou o Slayer ao posto de manutenção antes de deixá-lo entrar no cockpit. Mostrou zonas onde uma placa cedera, conduítes de energia que precisavam de inspeção e pontos em que o piloto não veria pessoas no chão. Um oficial queria apresentar primeiro a potência dos braços. Hadrik insistiu na saída de emergência. O Slayer concordou com o ferreiro. Tinha aceitado poder para atravessar posições difíceis; não queria repetir a pressa que quase o fizera carregar peso demais sobre uma coluna com feridos atrás.
+— Esse aí. Mas ninguém tirou um Atlan do depósito e só trocou o nome. Pra chegar aos 160 metros que vocês viram na baía, muita gente trabalhou anos nele. Vamos chegar a eles antes de chegar a Hong Kong.
 
-O oficial também perguntou se uma arma de longo alcance resolveria a defesa da cidade mais depressa. Hadrik apontou para a limitação de energia e para o tempo que levariam para verificar uma nova fixação. O Slayer perguntou se o adversário podia ser afastado antes de chegar às casas, sem disparar através do reservatório. Mara tinha uma rota possível, mas dependia de a segunda equipe manter a estrada livre. O comando aceitou testar a rota. Essa conversa não tornou a batalha menos violenta. Colocou a violência no lugar onde ela podia impedir uma perda maior, em vez de usá-la para produzir uma imagem impressionante.
+**Sirzechs:**
 
-Na parede do hangar havia nomes de máquinas desmontadas para manter outras em operação. O Slayer quis saber se as peças daquele Atlan tinham vindo de algum exemplar perdido. Hadrik respondeu que sim e mostrou a marca de um piloto que não voltara de uma campanha anterior. O metal tinha passado por reparos e inspeções antes de chegar ali. O fuzileiro tocou a marca apenas depois de pedir permissão. Entendeu que o Atlan não lhe pertencia como uma extensão nova do corpo. Era uma responsabilidade recebida de uma equipe que conhecia seus mortos e ainda precisava de todos os mecânicos vivos para fazê-lo andar.
+— Com guerreiros capazes de enfrentar o Inferno, o que levou os Sentinelas a construir isso?
 
-Mara trouxe mapas de deslocamento civil. Não entregaria ao Atlan uma avenida só porque ela era larga. Havia casas, pontos de água e um hospital provisório sob estruturas que pareciam vazias vistas de cima. O Slayer percorreu a rota a pé com ela antes da primeira missão. Encontraram uma ponte em que o peso da máquina deslocaria a fundação, mesmo sem pisar diretamente nela. Hadrik recalculou o trajeto. Um desvio acrescentou minutos; a ponte continuou de pé para quem precisava cruzá-la durante a retirada.
+Slayer mostrou no mapa quanto terreno um titã cobria num passo. Podia passar por cima de uma linha de soldados e alcançar as casas antes que o melhor deles chegasse à altura de lhe fazer algum mal. Um Atlan conseguia barrar esse primeiro passo. As patrulhas ganhavam tempo, as ambulâncias podiam sair, a muralha continuava de pé.
+
+**Slayer:**
+
+— Agora imagina o que acontece com uma rua cheia de gente se ele cair.
+
+Hadrik fizera questão de levá-lo à manutenção antes de lhe mostrar a cabine. Passaram pelos pontos onde uma placa tinha cedido, pelos conduítes de energia à espera de inspeção. Vistos lá de baixo, os espaços onde uma pessoa ficava invisível ao piloto eram assustadoramente grandes.
+
+Um oficial queria começar a visita pela potência dos braços. Hadrik preferia a saída de emergência. Ainda com a lembrança da coluna e dos feridos no corredor, Slayer ficou com o ferreiro.
+
+O oficial quis saber se ganhariam tempo na defesa com uma arma de longo alcance. Hadrik lembrou a energia de que dispunham e quanto demoraria verificar uma nova fixação. Slayer tinha outra dúvida.
+
+**Slayer:**
+
+— Dá pra atrair a criatura pra longe das casas antes que chegue lá? Daqui, qualquer disparo pega o reservatório no caminho.
+
+Mara tinha uma rota. Dependia de a segunda equipe manter a estrada livre, e o comando concordou em fazer a experiência. Se desse certo, ao menos o pior da briga se daria longe das casas.
+
+Na parede do hangar, uma lista de nomes chamou a atenção de Slayer. Eram máquinas desmontadas para manter as outras andando. Alguma delas tinha deixado peças ali?
+
+Hadrik mostrou no metal já reparado e inspecionado a marca de um piloto que não voltara de uma campanha anterior. Slayer pediu licença para tocá-la. Ia ocupar um lugar que lhe confiavam homens capazes de reconhecer os seus mortos por um risco no metal. E precisava de cada um deles vivo para dar o primeiro passo.
+
+Nos mapas de circulação de Mara havia uma avenida que, pela largura, parecia feita para o gigante. Mara recusou-se a cedê-la. Sob coberturas que do alto pareciam abandonadas havia casas, pontos de água e até um hospital provisório.
+
+Percorreram juntos a rota a pé. Foi assim que encontraram a ponte. Bastaria o Atlan passar perto para deslocar a fundação. Hadrik refez as contas. Pelo desvio perderiam alguns minutos. Pela ponte ainda poderiam passar famílias inteiras.
 
 ### O primeiro passo
 
-Antes de autorizar a saída, Hadrik fez o Slayer sentar num simulador que não tinha imagem de inimigo. A tela mostrava apenas ruas e pessoas em movimento. A tarefa era atravessar o setor sem tocar numa cobertura de hospital nem cortar o caminho de uma patrulha. O Slayer terminou rápido e descobriu que bloqueara a sombra do posto médico com a própria máquina, apagando uma sinalização que os feridos seguiam. Repetiu o exercício com o sol em outra posição. Na terceira tentativa, um operador de solo mudou o trajeto dos civis no meio da marcha, como aconteceria num combate real. A máquina podia corrigir o próprio passo; não podia exigir que a cidade parasse de existir enquanto ela se movia.
+No simulador de Hadrik não havia um inimigo sequer. Para ganhar autorização de saída, bastava atravessar o setor sem tocar na cobertura do hospital nem cortar o passo de uma patrulha.
 
-Tarek assistiu ao treino e provocou o amigo: um soldado que vencera a arena agora precisava aprender a não pisar numa barraca. O Slayer respondeu que preferia perder uma tarde para a barraca a destruir uma enfermaria por orgulho. Hadrik marcou a frase no quadro, não como lema oficial, mas para lembrar aos próximos pilotos por que o simulador continha gente e não só alvos. O treinamento também revelou um ponto cego junto ao joelho esquerdo. Instalaram uma câmera adicional e designaram um observador de solo. Não chamaram a alteração de vantagem ofensiva, embora talvez salvasse mais pessoas do que uma arma nova.
+Slayer terminou depressa. A sombra do gigante, ao passar pelo posto médico, apagara o sinal que orientava os feridos.
 
-Rias perguntou se a transformação do corpo facilitara pilotar algo daquela escala. Ele disse que conseguia suportar forças que antes o derrubariam, mas isso não lhe dava automaticamente o tato necessário para manejar metal entre casas. Um piloto menos forte e mais paciente poderia fazer melhor uma manobra específica. O Atlan exigia cooperação entre capacidades diferentes; a parte sobre-humana não substituía instrução. Issei lembrou o carro azul parando no box para trocar a roda. Era estranho comparar uma corrida de bairro à guerra dos Sentinelas, mas o mesmo erro de raciocínio aparecia nos dois lugares: acreditar que o piloto sozinho tornava a máquina segura.
+Recomeçou com o sol em outra posição. Na terceira tentativa, um operador em terra mudou o percurso dos civis com o Atlan já em marcha. Ia acontecer em combate. O piloto podia corrigir a passada. Fazer a cidade inteira esperar por ele era outra conversa.
 
-No cockpit, o mundo pareceu menor do que era. A tela juntava sinais de sensores, avisos de equilíbrio e a voz de Hadrik num canal que não se confundia com o do comando. O Slayer pediu que mantivessem o mapa de Mara visível junto da posição dos inimigos. O técnico responsável achou a sobreposição excessiva. Mara respondeu que uma rua não desaparecia porque o piloto estava alto. Mantiveram as duas camadas. Na primeira tentativa de mover o Atlan, o Slayer passou a perna além do ponto marcado e parou antes de transferir o peso. O operador de solo o orientou a corrigir. Ele corrigiu. O público que depois o viu em combate jamais conheceria os minutos em que aprendera a dar um passo sem quebrar um muro amigo.
+**Tarek:**
 
-A missão não era ganhar uma luta de demonstração. Uma criatura de grande porte bloqueava a passagem usada para retirar moradores de uma cidade sob ataque. Outra ameaçava alcançar o reservatório de água. O comando queria que o Atlan enfrentasse a primeira. Mara argumentou que o reservatório, se rompido, fecharia a retirada mesmo que vencessem no corredor. O Slayer pediu a posição das duas e a estimativa de deslocamento. O comandante mudou a ordem: o Atlan iria ao reservatório, enquanto Tarek e a infantaria segurariam a passagem até a equipe de apoio chegar.
+— Venceu a arena e agora está aí aprendendo a não pisar numa barraca.
 
-Quando a criatura atingiu o solo, a vibração apareceu no cockpit antes de o Slayer vê-la inteira. O Atlan suportou o primeiro impacto com o braço, recuou dois passos para longe do reservatório e respondeu onde havia espaço livre. Um golpe espalhou fragmentos da carapaça inimiga. A equipe no chão precisou mudar a rota para não atravessar o campo de destroços. O Slayer ouviu a correção pelo rádio, segurou o próximo ataque e esperou a confirmação de que tinham saído. A máquina lhe dava força suficiente para arrancar a ameaça do caminho; o trabalho em volta dela determinava quando podia usá-la.
+**Slayer:**
 
-Issei perguntou se o Atlan parecia mais difícil de pilotar que um Jaeger. O Slayer não comparou sistemas que surgiram em mundos e épocas diferentes como se obedecessem às mesmas regras. Disse que ambos exigiam atenção ao entorno numa escala que uma pessoa no chão não possui sozinha. A PPDC, quando o conheceu, entenderia melhor que ninguém o perigo de confundir tamanho com controle. Naquela primeira missão, ele só conhecia os sinais dos Sentinelas e a voz de Hadrik pedindo que não compensasse cada impacto com um movimento grande demais.
+— Prefiro perder uma tarde pra barraca a derrubar uma enfermaria por orgulho.
+
+Hadrik pôs a resposta no quadro. Assim os próximos pilotos talvez entendessem por que havia tanta gente andando pela tela. Sobrou da tarde ainda a descoberta de um ponto cego junto ao joelho esquerdo. Ganhou uma câmera e, em terra, um observador. Slayer suspeitava que tivessem salvado mais gente com aquilo do que com uma arma nova.
+
+**Rias:**
+
+— A mudança no seu corpo ajudou a pilotar?
+
+**Slayer:**
+
+— Aguentei coisas que antes teriam me derrubado. Agora, sentir até onde dá pra levar uma perna daquelas entre duas casas, isso me ensinaram. Em certas manobras um piloto com metade da minha força e o dobro da paciência ia se sair melhor.
+
+Issei lembrou do carro azul parado no box para trocar a roda. Comparar uma corrida de bairro à guerra dos Sentinelas parecia ridículo. Ainda assim, bastava olhar para o pessoal em volta daquela roda para ver quanto da segurança do piloto dependia dos outros.
+
+Na cabine tudo parecia perigosamente pequeno. Entre os sinais dos sensores e os avisos de equilíbrio, Slayer pediu que mantivessem à vista o mapa de Mara junto com as posições inimigas. O técnico achou que tinha coisa demais na tela.
+
+**Mara:**
+
+— A rua continua lá embaixo por mais alto que ele esteja.
+
+Ficaram as duas imagens. A voz de Hadrik vinha por um canal próprio, separado do comando.
+
+Na primeira passada, o pé avançou além da marca. Slayer conteve o movimento antes de transferir o peso. Seguiu as indicações do operador em terra para trazer a perna de volta. Quem o visse mais tarde em combate dificilmente adivinharia quantos minutos levara aprendendo a dar um passo sem quebrar um muro amigo.
+
+Duas criaturas ameaçavam a retirada da cidade. Uma já bloqueava a passagem dos moradores. A outra se aproximava do reservatório. A ordem era tirar a primeira do caminho.
+
+**Mara:**
+
+— Se a segunda romper o reservatório, por onde vocês vão tirar o pessoal depois de ganhar a passagem?
+
+Slayer pediu a posição de ambas e uma estimativa de quanto levariam para se deslocar. O comandante reviu a ordem. Tarek seguraria a passagem com a infantaria até chegar o apoio. O Atlan iria ao reservatório.
+
+A pancada da criatura contra o solo fez vibrar a cabine antes que Slayer conseguisse vê-la por inteiro. Recebeu o impacto no braço do Atlan, cedeu dois passos para longe da água e revidou assim que teve espaço.
+
+Voaram pedaços de carapaça. Lá embaixo, uma equipe precisou mudar de rumo para escapar dos destroços. A correção chegou pelo rádio a tempo de Slayer conter o golpe seguinte. Esperou ouvir que tinham saído.
+
+**Issei:**
+
+— Era mais difícil de pilotar que um Jaeger?
+
+**Slayer:**
+
+— São máquinas de épocas e mundos diferentes. A PPDC ia entender bem o perigo de achar que, por ser grande, você tem tudo sob controle. Em qualquer das duas, um homem no chão, sozinho, não dá conta de enxergar tudo a que o piloto precisa prestar atenção. Naquele dia, eu só conhecia os sinais dos Sentinelas. E tinha Hadrik no ouvido pedindo que eu parasse de compensar cada pancada com um movimento do tamanho do mundo.
 
 ### Depois da queda
 
-O impacto final não foi celebrado pelo rádio. A equipe confirmou primeiro se o reservatório continuava íntegro, depois se os trabalhadores que reforçavam a parede tinham saído da zona de risco. Um sensor indicava perda de pressão, e Hadrik temeu que a água começasse a escapar sob o solo. Mara mandou uma equipe verificar a fundação enquanto o Slayer mantinha o Atlan imóvel. Ele podia ver a criatura caída à frente e, ainda assim, não sabia se a missão tinha sido cumprida. Só quando a pressão estabilizou e a equipe voltou com a confirmação ele permitiu que o comando anunciasse a abertura da rota.
+A criatura caiu longe do reservatório. Pelo rádio, antes de qualquer comemoração, quiseram saber do estado da parede e dos trabalhadores que a reforçavam. Tinham saído todos? A parede resistira?
 
-Na cidade, algumas pessoas viram a gravação do golpe e pediram que a repetissem na praça. Os familiares que tinham passado a retirada queriam outra imagem: a ponte inteira e a fila atravessando. O conselho autorizou ambos os registros, mas o segundo quase não existia porque nenhuma câmera militar fora apontada para a saída. Uma moradora tinha feito o desenho de memória. Hadrik o colocou ao lado do relatório técnico. O Slayer disse aos visitantes da Infinity que foi uma das primeiras vezes em que percebeu como a história de uma máquina gigante podia ser contada sem o ponto de vista das pessoas que a máquina defendera.
+Um sensor acusou perda de pressão. Hadrik receou que a água estivesse escapando por baixo da terra. Mara mandou examinar a fundação.
 
-Mara devolveu à criança do desenho um mapa com a ponte marcada. Ela não pediu assinatura do piloto. Perguntou se a passagem continuaria aberta quando os reparos acabassem. Mara verificou com a engenharia antes de responder. O Slayer viu na pergunta uma diferença entre vencer um combate e preservar uma cidade: a segunda exigia que alguém voltasse ao lugar depois que o gigante saísse. Mais tarde, ao planejar o distrito de Kuoh, ainda ouviria moradores perguntarem se bancos, água e caminhos permaneceriam quando a festa acabasse. Nem sempre conseguiria dar a resposta que queriam, mas sabia que mereciam uma resposta exata.
+Slayer manteve o Atlan imóvel. Tinha o inimigo caído bem diante dos olhos e ainda dependia de uma equipe fora do seu campo de visão para saber se vencera. A pressão se estabilizou. A equipe voltou com a confirmação. Só então deu ao comando o sinal para anunciar que o caminho estava livre. A cidade continuava com água.
 
-A criatura caiu longe do reservatório. A vitória foi real: a água permaneceu disponível e a retirada continuou. O Atlan saiu com uma junta danificada e menos capacidade de resposta do que quando entrara. O Slayer quis seguir para a passagem onde Tarek ainda combatia. Hadrik explicou que a perna cederia antes de alcançar o outro lado do vale. O comando enviou reforços por terra. O piloto desligou a máquina num ponto preparado para manutenção e desceu. Sentiu o chão sob os pés parecer pequeno por alguns segundos. Mara o levou até um mapa normal e apontou as rotas que continuavam abertas. Ele perguntou quem faltava. Ela leu nomes, não uma porcentagem.
+Quis atravessar o vale para ajudar Tarek, que ainda lutava na passagem. Já sentia o Atlan mais lento. Hadrik avisou que, com a junta naquele estado, a perna cederia antes da outra encosta.
 
-Tarek chegou mais tarde com os soldados da passagem. Havia feridos e uma carroça que ficara presa atrás de uma parede caída. O Atlan não poderia ter alcançado aquele espaço sem destruir a rua. Uma equipe de pessoas a pé o desobstruíra com ferramentas e cordas. O relatório oficial primeiro chamou o combate do gigante de motivo da evacuação bem-sucedida. O Slayer pediu que incluíssem as equipes de Tarek e Mara. O secretário disse que os nomes não caberiam no resumo. Hadrik levou uma folha maior. O resumo cresceu.
+Os reforços seguiram por terra. Slayer desligou a máquina no ponto de manutenção e desceu. Por alguns segundos, teve a estranha sensação de que até o chão sob seus pés era pequeno.
 
-Sirzechs perguntou se os Sentinelas passaram a tratá-lo como parte da máquina. Em alguns dias, sim. O Slayer lembrava guardas que o chamavam pelo nome apenas quando o Atlan estava pronto para uma missão. Também lembrava Hadrik recusando uma partida porque faltava uma peça, mesmo quando um oficial argumentava que o piloto suportaria o risco. Hadrik respondia que suportar o risco não reparava o mecanismo nem protegia as pessoas que ficariam sob ele. A guerra transformava o Atlan em símbolo; os mecânicos impediam que o símbolo escondesse parafusos, limites e responsabilidades.
+Mara o levou a um mapa de tamanho comum e mostrou quais caminhos permaneciam abertos. Ele perguntou quem faltava. Ela leu os nomes, um a um.
+
+Tarek chegou mais tarde com os soldados da passagem. Traziam feridos. Uma carroça ficara presa atrás de uma parede caída, numa rua que o Atlan teria de destruir para entrar. Uma equipe a pé resolvera o problema com ferramentas e cordas.
+
+O secretário que redigiu o relatório atribuiu ao gigante o êxito da evacuação. Quando Slayer pediu que incluísse as equipes de Tarek e Mara, alegou que os nomes não cabiam no resumo.
+
+Hadrik trouxe uma folha maior.
+
+**Sirzechs:**
+
+— Chegaram a tratar você como uma peça do Atlan?
+
+**Slayer:**
+
+— Tinha guarda que só lembrava meu nome quando a máquina estava pronta pra sair. Também tinha o Hadrik. Uma vez faltou uma peça e ele reteve o Atlan. O oficial insistiu que o piloto aguentava o risco. Hadrik quis saber se isso consertava o mecanismo. E se o pessoal que ia ficar embaixo também aguentava.
+
+Na praça, pediram que repetissem a gravação do golpe. As famílias que haviam feito a travessia queriam ver a ponte inteira e a fila passando por ela. O conselho autorizou a exibição dos dois registros. Por pouco o segundo não existia. Nenhuma câmera militar apontara para a saída. Uma menina que morava ali desenhara a cena de memória.
+
+Hadrik guardou o desenho junto do relatório técnico. Foi uma das primeiras vezes em que ocorreu a Slayer que se podia contar a história inteira do gigante sem ouvir uma pessoa sequer entre as que ele defendera.
+
+Mara devolveu à menina um mapa com a ponte assinalada. Em vez de pedir o autógrafo do piloto, ela quis saber se ainda daria para atravessar ali depois dos reparos. Mara foi consultar a engenharia antes de responder.
+
+Em Kuoh, no planejamento do distrito, Slayer voltaria a ouvir aquela pergunta. Depois da festa, ainda haveria bancos? E água? E os caminhos, ficariam abertos? Nem sempre tinha a resposta que os moradores queriam. Devia a eles a mesma precisão que Mara tivera com a menina.
 
 ### O que ficou no hangar
 
-No fim daquela campanha, o Slayer voltou ao hangar e viu crianças observando a máquina por trás de uma linha de segurança. Uma delas perguntou a Hadrik se o gigante podia trazer de volta uma casa que havia caído. O ferreiro disse que não. Podia impedir que outra caísse se chegasse a tempo e se houvesse lugar para pisar. A criança pareceu desapontada. O Slayer não corrigiu a resposta com uma promessa maior. Mostrou-lhe no mapa a ponte que haviam preservado, por onde as famílias agora cruzavam até a cozinha. O Atlan não reconstruíra tudo; ajudara a manter um caminho.
+Ao fim da campanha, Slayer encontrou um grupo de crianças atrás da linha de segurança do hangar. Uma delas quis saber se o gigante podia trazer de volta uma casa que tinha caído.
 
-Rias voltou os olhos à janela da Infinity. Os titãs distantes se moviam entre ruínas de outras cidades. Já sabia por que uma máquina da altura de prédios havia parecido necessária aos Sentinelas. Também começava a entender por que o Slayer não aceitaria simplesmente apontar o DEUS IRAE para qualquer ameaça sem perguntar quem estava no caminho. A versão modificada que chegara a Hong Kong continuava uma pergunta aberta, mas agora tinha uma origem concreta: metal, pilotos, mecânicos e um primeiro passo dado devagar para não destruir aquilo que pretendia proteger.
+**Hadrik:**
+
+— Essa, não. Se chegar a tempo e tiver onde pisar, pode impedir que caia outra.
+
+Slayer viu o desapontamento no rosto da criança. Resistiu à vontade de fazer uma promessa melhor que a de Hadrik. Mostrou no mapa a ponte por onde as famílias iam agora até a cozinha.
+
+Rias tornou a olhar pela janela da Infinity. Entre as ruínas de outras cidades, os titãs ainda se moviam ao longe. Entendia por que os Sentinelas tinham precisado de um gigante. E por que, se pedisse a Slayer que mandasse o DEUS IRAE contra qualquer um deles, a primeira coisa que ele ia querer saber era quem estava no caminho.
+
+Faltava descobrir como aquele Atlan chegara à Baía de Hong Kong. Mas já conseguia ver o pé de metal suspenso e, lá embaixo, um homem ensinando o piloto a baixá-lo sem derrubar um muro.
 
 <!-- fim do capítulo 112 -->
 
@@ -208275,63 +208499,231 @@ Rias voltou os olhos à janela da Infinity. Os titãs distantes se moviam entre 
 
 ### Duas alturas da mesma guerra
 
-O Atlan não podia estar em todas as frentes. Quando Hadrik retirou a junta danificada da primeira campanha, o comando queria que o Slayer esperasse o reparo para enfrentar outra criatura de grande porte. Mara mostrou um problema que não cabia na escala do gigante: uma cidade suspensa perdera contato com os postos de aproximação e os mensageiros não conseguiam atravessar o céu dominado por forças infernais. A máquina pisaria no chão certo tarde demais. Precisavam de olhos e movimento no alto.
+Hadrik acabava de tirar a junta avariada do Atlan e o comando já tinha outra criatura grande à espera do gigante. Queriam manter o piloto na base até o fim dos reparos. Mara tinha um emprego melhor para ele.
 
-Foi assim que Rias ouviu o nome de Serrat pela primeira vez. O Slayer não o apresentou como acessório ou arma que obedecia a um botão. Serrat era um dragão mecânico com sistemas próprios, temperamento que os técnicos conheciam e uma relação de confiança construída em voos sucessivos. O piloto precisava decidir a rota, mas também respeitar sinais de uma máquina viva o bastante para recusar um ângulo que a faria cair. Issei quis saber se podia compará-lo a um Autobot. O Slayer respondeu que a comparação ajudava a entender que não era veículo descartável, mas cada aliado tinha sua história e sua forma de agir.
+Tinham perdido contato com os postos de aproximação de uma cidade suspensa. Forças infernais ocupavam o céu entre os mensageiros e a cidade. Mesmo que Hadrik devolvesse a perna ao Atlan naquele instante, quando o gigante chegasse à posição certa, o tempo de descobrir o que se passava acima das nuvens já teria acabado.
 
-O primeiro encontro do fuzileiro com Serrat acontecera num hangar aberto ao vento. Os mecânicos verificavam asas, condutos e pontos de acoplamento enquanto uma equipe de reconhecimento trazia informações da cidade suspensa. O Slayer quis partir imediatamente. A responsável pelo voo pediu que repetisse o plano de retorno antes de subir. Ele mostrou três rotas; ela riscou duas, pois os ventos tinham mudado desde o último mapa. Uma máquina capaz de cruzar o céu não tornava o céu imutável. Serrat só saiu quando os observadores confirmaram a terceira passagem.
+Foi aí que Rias ouviu pela primeira vez o nome de Serrat.
 
-Tarek acompanhou o preparo pelo rádio. Ficaria em terra com a unidade que garantiria uma rota para os civis se o voo descobrisse que a cidade já estava sob ataque. Mara coordenava os postos de recepção. Hadrik permanecia junto ao Atlan desmontado, mas emprestara uma peça de comunicação para que as leituras de Serrat e do gigante usassem o mesmo quadro de localização. O Slayer não levaria todos consigo; a operação precisava funcionar se ele retornasse com informações insuficientes.
+**Issei:**
+
+— Um dragão mecânico que escolhe se vai fazer a curva que você pediu? Tipo um Autobot?
+
+**Slayer:**
+
+— Se for pra entender que você não abandona um aliado quando ele deixa de servir de transporte, pode pensar assim. Agora, pergunta a qualquer Autobot se ele ia gostar que eu contasse a história dele no lugar da de Serrat.
+
+Os técnicos conheciam o temperamento do dragão tão bem quanto os sistemas que o mantinham no ar. Slayer precisou de muitos voos com ele para aprender a distinguir, entre os sinais que recebia, o aviso de que certo ângulo de descida ia mandar os dois para o chão.
+
+Conheceram-se num hangar aberto ao vento. Enquanto os mecânicos verificavam asas, condutos e pontos de acoplamento, o pessoal do reconhecimento trouxe notícias da cidade. Slayer quis decolar na hora.
+
+**Responsável pelo voo:**
+
+— Antes de subir, repete pra mim o plano de volta.
+
+Ele mostrou três rotas. Ela riscou duas. Desde o último mapa, o vento tinha mudado. Serrat só sairia com a confirmação da terceira passagem pelos observadores.
+
+Tarek acompanhava os preparativos pelo rádio. Se o ataque à cidade já tivesse começado, caberia à unidade dele garantir uma saída por terra para os civis. Mara coordenava os postos de recepção. Hadrik, às voltas com o Atlan desmontado, emprestara uma peça de comunicação para que as leituras do gigante e as de Serrat aparecessem no mesmo mapa.
+
+Mesmo que o piloto voltasse sem conseguir ver grande coisa, ainda precisariam tirar aquela gente de lá.
 
 ### A cidade acima das nuvens
 
-No ensaio de voo, Serrat fez uma curva antes do sinal do piloto. O Slayer achou que o sistema tinha ignorado o comando e pediu diagnóstico. A responsável pelo hangar mostrou uma mudança de pressão numa faixa de nuvens; o dragão corrigira a trajetória para permanecer estável. O fuzileiro repetiu a manobra com um aviso antecipado e aprendeu a reconhecer o movimento pelas asas antes de vê-lo no visor. A técnica não chamou aquilo de obediência. Disse que o piloto precisava formar uma parceria com um corpo que percebia o ar por meios diferentes dos seus. Se lutassem pela mesma alavanca, perderiam altitude juntos.
+No ensaio de voo, Serrat entrou numa curva antes do sinal. Assim que voltou ao hangar, Slayer pediu um diagnóstico. Queria saber o que fizera o sistema ignorar o comando.
 
-Tarek ouviu a gravação do treino e perguntou se isso significava que Serrat podia desobedecer em batalha. A técnica respondeu que um comando inadequado não ficaria seguro por ser emitido por um homem famoso. O Slayer não gostou de ouvir aquilo diante de outros soldados. Depois pediu que ela repetisse os limites no briefing. Ele já tinha sido tratado como uma arma sem perguntas; não queria fazer de Serrat a extensão silenciosa de uma vontade que podia errar. Mais tarde, quando os Autobots passaram a trabalhar com a Baluarte, lembraria da diferença entre dar uma rota a um aliado e pensar que a própria intenção bastava para guiá-lo.
+A técnica lhe mostrou uma faixa de nuvens onde a pressão mudava. Repetiram a manobra, dessa vez com aviso prévio. Ele viu as asas se moverem bem antes de o visor acusar a alteração. Quando a sentiu, Serrat já se estabilizara.
 
-Na véspera da missão, Mara recebeu dois mapas da cidade suspensa. Um destacava torres de defesa; o outro mostrava mercados, escolas e pontos onde a água era distribuída. O primeiro vinha do comando. O segundo, de uma operadora civil que não queria que os resgates fossem planejados apenas em torno das armas. O Slayer colocou os dois no mesmo painel. Um oficial disse que as informações civis obstruíam a leitura tática. Mara respondeu que uma torre preservada não valeria muito se sua plataforma de água caísse sobre quem estivesse embaixo. A discussão terminou com mais trabalho para os cartógrafos, mas também com uma rota de pouso que ambos os mapas sustentavam.
+**Responsável pelo voo:**
 
-Do alto, as linhas de batalha pareciam simples. Havia um grupo de embarcações infernais aproximando-se da cidade e áreas de pouso ainda livres. Serrat corrigiu o ângulo de voo antes que o Slayer percebesse uma corrente de ar quente que subia das estruturas atacadas. A aproximação direta teria colocado os dois diante de fogo cruzado sem cobertura. Ele aceitou a manobra, reposicionou a arma e enviou a Mara o primeiro mapa atualizado.
+— Você vai ter de aprender a voar com alguém que sente o ar de outro jeito. Se os dois brigarem pela mesma alavanca, vão perder altitude juntos.
 
-A cidade não estava vazia. Pessoas atravessavam passarelas, algumas levando ferramentas, outras procurando parentes que haviam saído para o turno. Uma equipe local tentava preservar um gerador que mantinha plataformas de serviço conectadas. O Slayer poderia destruir o navio infernal mais próximo e produzir uma abertura espetacular, mas os destroços cairiam sobre o gerador. Pediu a Serrat que o levasse pela lateral, atacou o controle da embarcação e a desviou para uma zona sem passarelas antes de terminar o confronto. Mesmo assim, a queda provocou um tremor que deslocou uma ponte. Mara enviou uma equipe para verificar o acesso; a vitória aérea ainda tinha consequências no chão.
+Tarek ouviu a gravação do treino.
 
-Sirzechs perguntou se o dragão entendia que protegiam a cidade, ou se seguia apenas ordens do piloto. O Slayer disse que conhecia sinais pelos quais Serrat apontava perigo, escolhia uma curva ou recusava uma descida. Não projetava pensamentos humanos nele para tornar a história mais agradável. Também não fingia que o animal mecânico era uma ferramenta muda. Quando uma ponte caiu atrás deles, Serrat voltou a cabeça antes de o visor mostrar que havia gente procurando saída. O Slayer mudou o plano e chamou a equipe de resgate.
+**Tarek:**
 
-Na segunda passagem, um ataque atingiu uma asa. Serrat manteve altitude, mas a leitura de temperatura subiu. A responsável pelo hangar mandou voltar. O Slayer viu outra embarcação se aproximando da plataforma central e pediu minutos. A técnica respondeu que tinha estimado os minutos antes de dar a ordem. Se continuassem, o sistema poderia falhar sobre a cidade. O Slayer levou Serrat para a rota de volta e transmitiu a posição do inimigo. Outra unidade assumiu a defesa. Na época, deixar uma luta por terminar o irritava; naquele dia, entendera que insistir poderia transformar o salvador numa segunda queda sobre os civis.
+— Quer dizer que, no meio da briga, Serrat pode desobedecer?
+
+**Responsável pelo voo:**
+
+— Uma ordem ruim fica mais segura só porque quem deu é famoso?
+
+Slayer teria preferido ouvir aquilo longe dos outros soldados. Depois foi pedir à técnica que repetisse os limites na reunião com a equipe inteira. Sabia o que era ser tratado como arma por gente que não admitia perguntas. E acabara de exigir de Serrat que obedecesse calado a um piloto que errava.
+
+Anos mais tarde, quando começou a trabalhar com os Autobots na Baluarte, lembrava-se daquelas asas toda vez que indicava uma rota a um aliado e se via tentado a achar que a indicação bastava.
+
+Na véspera da missão, Mara recebeu do comando um mapa das torres de defesa. Uma operadora civil, receosa de que os resgates se concentrassem em torno das armas, mandou outro com as escolas, os mercados e os pontos de distribuição de água.
+
+Slayer pôs os dois no mesmo painel. Um oficial reclamou da dificuldade de distinguir as posições de combate.
+
+**Mara:**
+
+— De que vai servir salvar a torre se a plataforma de água dela cair em cima do pessoal lá embaixo?
+
+Sobrou serviço para os cartógrafos. Quando terminaram, havia uma aproximação para pouso que dava certo nos dois mapas.
+
+Vistas do alto, as linhas pareciam simples. Um grupo de embarcações infernais se aproximava, ainda com áreas de pouso livres à frente. As asas de Serrat se inclinaram. Só então Slayer percebeu o ar quente que subia das estruturas atingidas. Se insistisse em seguir reto ia entrar em fogo cruzado sem ter onde se abrigar.
+
+Acompanhou a curva, reposicionou a arma e transmitiu a Mara a primeira atualização do mapa.
+
+Havia gente nas passarelas. Uns corriam com ferramentas nas mãos. Outros procuravam parentes que tinham saído para o turno. Uma equipe tentava manter funcionando o gerador que ligava as plataformas de serviço. Bem em cima deles vinha o navio mais próximo.
+
+Destruí-lo ali abriria a passagem e enterraria o gerador sob os destroços.
+
+Slayer pediu a Serrat que se aproximasse pelo lado. Atingiu os controles do navio e o desviou para longe das passarelas antes de acabar com ele. Mesmo àquela distância, o tremor da queda tirou uma ponte do lugar. Mara mandou uma equipe examinar o acesso.
+
+**Sirzechs:**
+
+— Até onde Serrat entendia o que vocês faziam? Sabia que estava protegendo a cidade ou só seguia suas indicações?
+
+**Slayer:**
+
+— Sei quando ele me avisa de um perigo, quando escolhe uma curva e quando não aceita descer. Agora, se eu puser na cabeça dele as palavras que passavam pela minha, fica uma história bonita e você continua sem saber o que ele pensava.
+
+Houve um momento em que uma ponte caiu atrás deles. Serrat virou a cabeça. Slayer acompanhou o olhar dele e o visor ainda demorou a mostrar as pessoas que procuravam uma saída. Mudou o plano e chamou o resgate.
+
+Na segunda passagem, um ataque pegou Serrat na asa. O dragão sustentou a altitude. A temperatura começou a subir.
+
+**Responsável pelo voo:**
+
+— Voltem.
+
+**Slayer:**
+
+— Tem outro navio chegando à plataforma central. Me dá uns minutos.
+
+**Responsável pelo voo:**
+
+— Eu contei esses minutos antes de mandar vocês voltarem.
+
+Se o sistema falhasse, iam cair em cima da cidade. Slayer passou a posição do navio e conduziu Serrat à rota de volta. Outra unidade assumiu a defesa. Ele ainda se irritava com a ideia de deixar uma luta pela metade. Bastou olhar para as passarelas e imaginar uma segunda queda.
 
 ### O Atlan volta ao mapa
 
-O retorno de Serrat não foi triunfal. A asa ferida exigia uma peça que não existia naquele hangar, e transportá-la levaria dias. O Slayer foi até a plataforma para saber se poderia ajudar. A técnica lhe entregou um inventário em vez de uma ferramenta. Precisavam decidir que voos seriam cancelados enquanto o reparo não terminasse. Uma missão de patrulha perderia visão do norte; um transporte médico precisaria de escolta diferente. A avaria sofrida ao defender a cidade tinha preço em outras tarefas, mesmo sem derrubar o dragão. O comando aprovou um veículo menor para o transporte e assumiu que a patrulha cobriria menos terreno. Ninguém ocultou a redução para preservar a história da vitória.
+A peça de que a asa precisava levaria dias para chegar àquele hangar. Ao se oferecer para ajudar na plataforma, Slayer estendeu a mão à espera de uma ferramenta. Recebeu um inventário.
 
-Lira visitou a equipe aérea com uma lista dos feridos que haviam chegado por causa da ponte deslocada. Nenhum tinha sido atingido diretamente pelo ataque do Slayer; o tremor da embarcação abatida bastara para mudar o piso sob seus pés. O piloto pediu desculpas à equipe médica. Lira disse que uma desculpa só seria útil se os próximos mapas incluíssem o alcance dos destroços. Hadrik e a responsável pelo hangar trabalharam juntos nessa estimativa. A próxima operação aérea teria uma área de queda marcada antes da primeira saída, e uma equipe de terra receberia o aviso mesmo quando o piloto achasse improvável que o alvo atingisse a cidade.
+Precisavam cortar voos. Sem Serrat, a patrulha ficaria sem vista para o norte e um transporte médico perderia a escolta prevista. O comando autorizou um veículo menor para acompanhar o transporte e registrou a redução na área coberta pela patrulha. Quem lesse o resultado da vitória também saberia até onde podiam enxergar.
 
-Enquanto Serrat recebia reparos, Hadrik concluiu a revisão do Atlan. A próxima ameaça vinha por terra. Não era a mesma criatura enfrentada junto ao reservatório, nem o mesmo terreno. O comando propôs usá-lo para abrir uma estrada até a cidade suspensa quando ela baixasse as plataformas de suprimentos. Mara apontou que o caminho passava por aldeias ainda habitadas. O Slayer pediu uma rota lateral e tempo para confirmar a resistência do solo. Hadrik acrescentou um limite de passos antes de nova inspeção da junta. Um oficial protestou que ninguém contaria passos num combate. O ferreiro respondeu que justamente por isso o cockpit tinha um contador.
+Lira trouxe ao pessoal do voo a lista dos feridos da ponte deslocada. Nem um deles tinha sido atingido pelo ataque de Slayer. Bastara o piso se mover debaixo dos pés.
 
-O Atlan saiu com outras máquinas de apoio. Não era o DEUS IRAE que Rias conhecia dos arquivos da PPDC. Seu tamanho, seus sistemas e sua forma de deslocamento pertenciam à campanha dos Sentinelas. O Slayer o pilotava com a força recebida na Máquina da Divindade, mas a máquina ainda dependia de energia, manutenção e chão capaz de suportá-la. Hadrik podia ordenar que parasse por falha mecânica. Mara podia fechar uma rota civil. O comandante podia mudar o objetivo. A presença do piloto não aboliu nenhuma dessas responsabilidades.
+Slayer pediu desculpas à equipe médica.
 
-No primeiro vale, uma criatura maior que os edifícios próximos se levantou diante do Atlan. O choque de metal e carapaça lançou fragmentos longe. A equipe de terra já tinha marcado onde ninguém deveria ficar, mas um veículo de suprimentos saíra atrasado e ainda cruzava o trecho. Tarek avisou pelo rádio. O Slayer conteve o próximo golpe em vez de responder imediatamente, mantendo o inimigo voltado para si enquanto o caminhão alcançava a cobertura. O braço do Atlan recebeu dano. Hadrik registrou a perda de força e pediu que evitasse outro bloqueio do mesmo lado. A luta deixou de ser uma sequência de golpes cada vez maiores; tornou-se uma escolha constante de posição para que o vale continuasse atravessável.
+**Lira:**
 
-Depois que a criatura caiu, o Slayer não perseguiu a força menor que recuava além do mapa. O contador de passos e a leitura da junta exigiam retorno. Tarek e Mara ainda tinham trabalho para abrir a estrada. O piloto estacionou o Atlan num terreno preparado, desceu e ajudou a equipe de suprimentos a mudar caixas de um veículo danificado. Um soldado jovem perguntou se alguém que pilotara o gigante precisava carregar caixas. Mara respondeu antes dele: as caixas não tinham aprendido a andar sozinhas.
+— Quer que isso ajude os próximos? Põe no mapa até onde podem chegar os destroços.
+
+Hadrik e a técnica do hangar fizeram juntos a estimativa. Na operação seguinte, a área de queda já estaria desenhada antes da decolagem e o aviso iria para a equipe em terra por mais remota que parecesse ao piloto a possibilidade de atingir a cidade.
+
+Com Serrat ainda em reparos, Hadrik liberou o Atlan. Dessa vez o perigo vinha por terra. Outra criatura, outro terreno. Quando a cidade baixasse as plataformas de suprimentos, o comando queria que o gigante abrisse uma estrada até elas. O traçado cortava várias aldeias.
+
+Mara avisou que as casas ainda estavam ocupadas. Slayer pediu uma rota lateral e tempo para verificar a resistência do solo. Hadrik fixou quantos passos o gigante poderia dar até a próxima inspeção da junta.
+
+**Oficial:**
+
+— Quem é que vai contar passos no meio de uma batalha?
+
+**Hadrik:**
+
+— Foi por isso que puseram um contador na cabine.
+
+O gigante saiu acompanhado de outras máquinas de apoio. Rias procurou imaginar o tamanho, os sistemas e a passada daquele Atlan, ainda tão diferentes dos do DEUS IRAE dos arquivos da PPDC. Toda a força da Máquina da Divindade ia dentro da cabine. Para chegar ao outro lado, continuava precisando de energia, manutenção e chão firme.
+
+O comandante podia mudar o objetivo. Mara tinha autoridade para fechar uma rota por onde saíssem civis. Uma palavra de Hadrik sobre uma falha bastava para deter o gigante.
+
+No primeiro vale, ergueu-se diante deles uma criatura mais alta que os prédios em volta. Do choque entre carapaça e metal voaram fragmentos até longe. Em terra, a equipe já tinha marcado a faixa que devia ficar vazia.
+
+**Tarek:**
+
+— Tem um caminhão de suprimentos atrasado! Ainda está cruzando!
+
+Slayer conteve o golpe. Manteve a criatura de frente para si até o caminhão chegar à cobertura. Pagou a espera com um braço danificado. Hadrik registrou a perda de força e pediu que evitasse outro bloqueio daquele lado.
+
+A cada mudança de posição, precisou pensar onde pôr o gigante para poupar o braço sem fechar o vale. Quando a criatura caiu, a força menor já recuava para além dos limites do mapa. Uma olhada no contador e outra na leitura da junta puseram fim a qualquer ideia de perseguição.
+
+Mara e Tarek ainda trabalhavam para abrir a estrada quando Slayer deixou o Atlan no terreno preparado para recebê-lo. Desceu para ajudar o pessoal dos suprimentos a tirar caixas de um veículo avariado.
+
+**Soldado:**
+
+— Quem pilota um gigante desses ainda precisa carregar caixa?
+
+**Mara:**
+
+— Até agora nenhuma aprendeu a andar sozinha.
 
 ### A memória que sobreviveu às máquinas
 
-Hadrik deixou o Atlan parado até o dia seguinte. O Slayer quis ao menos acompanhar a inspeção e descobriu que uma placa externa fora atingida por um fragmento pequeno demais para aparecer no relato do combate. A peça custaria menos que a junta, mas protegia uma conexão crítica. Um aprendiz perguntou se podia simplesmente cobrir o risco com metal novo. Hadrik mostrou a rachadura sob a superfície e pediu que desmontasse o painel inteiro. A lição não era sobre desobedecer a ordens; era sobre saber quando um dano aparentemente pequeno escondia uma falha que só apareceria na próxima pancada. O Slayer passou a pedir uma leitura completa antes de declarar qualquer máquina pronta porque tinha visto aquele risco com os próprios olhos.
+Hadrik reteve o Atlan até o dia seguinte. Slayer pediu para assistir à inspeção. Viu numa placa externa um risco deixado por um fragmento pequeno demais para merecer menção no relato do combate. A placa custava uma fração do preço da junta. Atrás dela havia uma conexão da qual dependia a máquina.
 
-No refeitório, Tarek contou às crianças uma versão engraçada do gigante: o Slayer tinha estacionado e descido para carregar caixas. Uma delas perguntou se um Atlan podia aprender a fazê-lo sozinho. Tarek disse que talvez, mas então perderiam a desculpa para mandar o piloto ajudar depois da luta. Mara corrigiu a parte técnica: mesmo um sistema capaz de mover suprimentos precisaria de alguém para decidir para onde levá-los. A criança escolheu a caixa de remédios como primeira tarefa e perguntou se podia marcar uma seta nela. Lira aceitou. Na manhã seguinte, a seta estava no depósito, apontando para a enfermaria, pequena contribuição que nenhum comunicado de guerra mencionaria.
+Um aprendiz propôs cobrir o risco com metal novo. Hadrik lhe mostrou a rachadura por baixo e mandou desmontar o painel todo. Era o tipo de coisa que só ia se revelar na próxima pancada. Desde que viu aquele risco, Slayer pedia uma leitura completa antes de dar qualquer máquina por pronta.
 
-Rias perguntou por que contava tanto sobre os reparos. O Slayer disse que, quando a Baluarte estudou modificar um Atlan muito tempo depois, alguns arquivos preservavam combates e quase nada sobre as pessoas que os tornaram possíveis. Hadrik tinha deixado anotações técnicas; Mara, mapas de acesso; Tarek, registros de patrulha. Sem essas fontes, a máquina pareceria uma relíquia pronta para ser ativada. Com elas, era possível descobrir por que uma junta fora reforçada, que limite não devia ser ultrapassado e quem tinha exigido um caminho de fuga para o piloto.
+No refeitório, Tarek fez as crianças rirem com a história do gigante que estacionava e do piloto que descia para carregar caixas.
 
-Sirzechs perguntou se essas pessoas teriam autorizado a transformação futura da máquina. O Slayer respondeu que não podia emprestar consentimento de quem já não estava presente para resolver uma dúvida do presente. Alguns registros diziam como preservar o Atlan; não davam a ele propriedade sobre todo uso que alguém viesse a imaginar. A equipe que o modificou precisou tomar decisões novas, assinar cada alteração e assumir riscos que Hadrik nunca conhecera. O comandante prometeu contar esses nomes quando a história chegasse ao DEUS IRAE. Não usaria o passado dos Sentinelas como uma licença ampla para qualquer coisa que a Baluarte quisesse construir.
+**Criança:**
 
-Rias pensou na primeira imagem da baía: o gigante caindo diante da PPDC, sem que os observadores soubessem se vinha salvá-los ou iniciar outra ameaça. Agora imaginava a camada de trabalho invisível atrás da queda, mas ainda não sabia como ela atravessara os mundos. O Slayer percebeu que ela chegara perto de perguntar e pediu que guardasse a dúvida. Não para escapar; a resposta dependia de uma prisão, de outra saída e de aliados que ela conhecera na Infinity. Contá-la naquele momento faria o Atlan parecer uma peça transportada sem história entre duas cenas espetaculares.
+— E se o Atlan aprendesse a fazer isso sozinho?
 
-Issei queria perguntar se Serrat também voltaria na história da Baluarte. O Slayer respondeu que não inventaria uma continuidade para agradar à pergunta. Serrat participara daquela fase; o que aconteceu depois teria seu próprio lugar no relato. O dragão não era uma peça que ele guardara ao lado do Atlan. A lembrança de um voo feito em conjunto continuava importante mesmo quando a máquina não aparecia no hangar da Infinity.
+**Tarek:**
 
-O episódio chegou aos salões dos Sentinelas em versão comprimida: o Slayer voara, salvara uma cidade e conduzira um Atlan contra uma criatura enorme. Tarek enviou uma segunda versão com o gerador preservado, a asa danificada, o caminhão retirado e o número de pessoas que ainda precisavam de ponte. Não pediu que destruíssem a primeira; pediu que a segunda fosse lida antes de autorizar outra campanha. Um comandante a achou longa demais. Mara respondeu que uma guerra que dependia de pontes não podia ser administrada por frases curtas.
+— Aí a gente perdia a desculpa pra mandar o piloto ajudar depois da briga.
 
-No presente, a Infinity mantinha posição diante do vale. Shockwave informou que uma das formas distantes passara atrás de ruínas, sem mudar a rota de segurança. O Slayer agradeceu e deixou o painel escuro outra vez. Rias viu que as máquinas de guerra em sua história não eram degraus rumo ao DEUS IRAE. Eram escolhas e vínculos em momentos distintos. O Atlan original podia ter sido preservado e transformado, mas a transformação futura ainda exigiria que alguém explicasse o destino do metal e o direito de usá-lo.
+**Mara:**
 
-Issei perguntou se ainda seria possível pilotar o exemplar antigo sem as alterações. O Slayer respondeu que não sabia em que condição estaria a máquina se tivessem deixado todos os sistemas originais imóveis por tanto tempo. A restauração que a Baluarte faria não era uma volta simples ao passado. Precisaram decidir quais peças poderiam ser conservadas, quais já não protegiam ninguém e como testar um corpo de metal que mudara de escala. A resposta completa pertencia ao dia em que ele voltasse à baía em sua memória.
+— Ainda ia faltar alguém pra dizer aonde levar as caixas.
+
+A criança escolheu começar pela de remédios. Podia marcar uma seta nela? Lira deixou. Na manhã seguinte, lá estava a seta, no depósito, apontando para a enfermaria. Nenhum comunicado de guerra dedicou uma linha a ela.
+
+**Rias:**
+
+— Por que você lembra tanto dos consertos?
+
+**Slayer:**
+
+— Porque muito tempo depois, quando a Baluarte começou a estudar o que dava pra mudar num Atlan, encontrei arquivo com batalha do começo ao fim e quase nada de quem tinha posto a máquina em pé. Parecia que bastava ir buscar a relíquia e ligar.
+
+Foram as notas de Hadrik, os mapas de acesso de Mara e os registros das patrulhas de Tarek que lhes permitiram entender por que tinham reforçado uma junta, que limite era perigoso ultrapassar e quem insistira numa saída para o piloto.
+
+**Sirzechs:**
+
+— Acha que eles teriam autorizado o que vocês fizeram depois?
+
+**Slayer:**
+
+— Não posso assinar por eles. Deixaram escrito como conservar o Atlan. Isso me dava o direito de fazer o que bem entendesse com ele? Cada um que mexeu naquela máquina teve de assinar pelo que mudou e assumir riscos que Hadrik nem conheceu. Quando chegar ao DEUS IRAE, eu conto os nomes.
+
+Rias voltou à primeira imagem da baía. Os homens da PPDC vendo o gigante cair, sem saber se vinha ajudá-los ou se tinham mais um inimigo. Já podia imaginar o trabalho que antecedera a queda. Mas como todo aquele metal passara de um mundo a outro?
+
+Slayer viu a pergunta se formando e pediu que a guardasse. Ainda precisavam passar por uma prisão, outra saída e pelo encontro com aliados que ela conhecera na Infinity. Saltar até a baía deixaria entre duas batalhas um gigante sem história.
+
+**Issei:**
+
+— E Serrat? A gente vai ouvir falar dele de novo, na Baluarte?
+
+**Slayer:**
+
+— A história dele continua. Só não vou inventar um atalho pra te contar agora. Acha que eu guardei o dragão numa vaga ao lado do Atlan?
+
+Mesmo sem ver a silhueta de Serrat no hangar da Infinity, Slayer conseguia se lembrar daquela curva pelo movimento das asas.
+
+A notícia que chegara primeiro aos salões dos Sentinelas dizia que Slayer voara, salvara uma cidade e conduzira um Atlan contra uma criatura imensa. Tarek enviou outra, com o gerador preservado, a asa avariada, o caminhão a salvo e o número dos que ainda dependiam de uma ponte. Pediu que conservassem a primeira e lessem a segunda antes de autorizar nova campanha.
+
+Um comandante achou o texto comprido demais.
+
+**Mara:**
+
+— Se a guerra depende de pontes, não dá pra dirigir tudo com duas frases.
+
+A Infinity permanecia diante do vale. Shockwave avisou que uma das formas distantes passara atrás das ruínas. A rota de segurança continuava a mesma. Slayer agradeceu e escureceu o painel.
+
+Para Rias, a pergunta sobre o destino do metal ganhara a companhia de outra, a de Sirzechs. Quem podia decidir o que fazer com ele? Depois de ouvir falar de Serrat e de Hadrik, já lhe parecia impossível ir de uma máquina à seguinte sem fazer essa pergunta.
+
+**Issei:**
+
+— Ainda dava pra pilotar o Atlan se vocês tivessem deixado ele do jeito que era?
+
+**Slayer:**
+
+— Não sei em que estado iam estar os sistemas originais depois de tanto tempo parados. Na restauração tivemos de escolher o que dava pra conservar, o que já não protegia ninguém e como testar um corpo de metal que tinha mudado até de tamanho.
+
+O resto da resposta teria de esperar pela baía.
 
 <!-- fim do capítulo 113 -->
 

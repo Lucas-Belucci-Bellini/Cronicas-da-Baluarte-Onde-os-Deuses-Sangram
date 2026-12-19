@@ -11,9 +11,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 2 concluída: 30/30 (31–60).
 - Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
 - Fase 3 incorporada à main pelo PR #288. Base da fase 4 em `ca346e6`.
-- Fase 4 em andamento com 20/30 capítulos (91–120).
-- Acumulado de 110/120 capítulos reescritos e conferidos.
-- Progresso geral de 110/150 capítulos do Arco 26.
+- Fase 4 em andamento com 23/30 capítulos (91–120).
+- Acumulado de 113/120 capítulos reescritos e conferidos.
+- Progresso geral de 113/150 capítulos do Arco 26.
 - Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
@@ -132,6 +132,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 108 — O estrangeiro diante dos portões | 2569 | 2649 | Reescrito e conferido | `39f5ef3` |
 | Capítulo 109 — A língua que se aprende ficando | 2532 | 2704 | Reescrito e conferido | `8b20221` |
 | Capítulo 110 — A primeira porta dos Sentinelas | 2560 | 2786 | Reescrito e conferido | `8b20221` |
+| Capítulo 111 — A força oferecida | 2656 | 2565 | Reescrito e conferido | `e0ef90a` |
+| Capítulo 112 — O gigante que ainda não era o DEUS IRAE | 2526 | 2287 | Reescrito e conferido | `e0ef90a` |
+| Capítulo 113 — Metal, asas e gente no chão | 2557 | 2405 | Reescrito e conferido | `e0ef90a` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -368,6 +371,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **109** — A arena e a custódia levam ao alojamento, ao mercado, às lições de Tarek e Mara e à festa de Argent D’Nur. O jantar começa pelo convite e o comentário sobre o pão de Soap agora pertence à conversa na Infinity. Mantidos o mapa, a desconfiança do soldado, a fita, a objeção do curador e o desejo de regressar à Terra. O vínculo com os Sentinelas do Arco 1 precede a autoridade e as três perguntas de Mara preparam a patrulha.
 - **110** — A escolta, o segundo selo e o relatório delimitam quem comandava, quem interpretava a pedra e quem só observava. A comparação com Kuoh retoma as assembleias dos capítulos 63 e 68. Mantidos o guarda na enfermaria, o adiamento da incursão, os testes, a mãe, a bota e a carga dividida com Mara. A desconfiança persiste e a força continua humana até a proposta do 111, conforme os Arcos 1 e 3.
 
+## Comparação editorial dos capítulos 111–113
+
+- **111** — Os três pedidos do posto passam a soar já na oferta. Reunidas as lembranças da Máquina da Divindade e preservados o transporte, os dezessete retirados, as duas ações, as objeções de Tarek, Lira e Hadrik e a origem do título. A dádiva do Seraphim retoma o Arco 3. Rias reconhece a participação da nave e das equipes em Kuoh.
+- **112** — O percurso da ponte liga o treino com Hadrik à defesa do reservatório, à ação da infantaria e ao desenho da menina. Reunidas as descrições da queda. O Atlan original precede as modificações e os 160 metros da baía no Arco 1. A roda do carro azul e os caminhos de Kuoh ligam a missão à festa.
+- **113** — O movimento das asas liga o ensaio ao voo e a ponte deslocada leva ao novo mapa de queda. Preservados o gerador, os voos afetados, o caminhão, a junta, a seta e os dois relatos. Mantida a autonomia de Serrat, ligado ao Slayer no Arco 25 e no capítulo 6, sem antecipar a restauração do Atlan do Arco 1.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -375,7 +384,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–90 e 111–150 idênticos byte a byte à base da fase 4 `ca346e6`.
+- Capítulos 1–90 e 114–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -406,4 +415,4 @@ Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o se
 
 ## Próximo capítulo da fase 4
 
-Retomar pelo Capítulo 111 — A força oferecida. Conferir a transição do 120 ao 121 sem alterar o 121.
+Retomar pelo Capítulo 114 — Os que abriram a porta. Conferir a transição do 120 ao 121 sem alterar o 121.
