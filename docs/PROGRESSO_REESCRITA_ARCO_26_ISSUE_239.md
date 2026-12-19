@@ -11,9 +11,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 2 concluída: 30/30 (31–60).
 - Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
 - Fase 3 incorporada à main pelo PR #288. Base da fase 4 em `ca346e6`.
-- Fase 4 em andamento com 6/30 capítulos (91–120).
-- Acumulado de 96/120 capítulos reescritos e conferidos.
-- Progresso geral de 96/150 capítulos do Arco 26.
+- Fase 4 em andamento com 9/30 capítulos (91–120).
+- Acumulado de 99/120 capítulos reescritos e conferidos.
+- Progresso geral de 99/150 capítulos do Arco 26.
 - Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
@@ -118,6 +118,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 94 — O irmão que voltou à praça | 3107 | 3244 | Reescrito e conferido | `39bfbdd` |
 | Capítulo 95 — Perguntem para mim | 3664 | 3866 | Reescrito e conferido | `f9f8b5b` |
 | Capítulo 96 — Dois pedidos | 3667 | 3766 | Reescrito e conferido | `f9f8b5b` |
+| Capítulo 97 — Guerra sem fim | 3134 | 3116 | Reescrito e conferido | `9e072db` |
+| Capítulo 98 — Todos aos postos | 3132 | 3301 | Reescrito e conferido | `9e072db` |
+| Capítulo 99 — O tamanho da pergunta | 3066 | 3443 | Reescrito e conferido | `9e072db` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -322,6 +325,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **95** — A cadeira, o prato e o caderno acompanham perguntas distintas de Kiba, Asia, Xenovia, Azazel, Issei, Ddraig, Akeno e Gasper. Corrigida a referência a Sirzechs como irmão de Rias ao responder a Kiba. O caderno fecha uma vez. Preservados o humor de Price e Wade, o direito de Gasper de só ouvir e o primeiro pedido na cozinha, com referência aos relatos a Pentecost e Shirou nos arcos 1 e 3.
 - **96** — Os dois pedidos se distinguem entre a cozinha e a arquibancada. A volta breve à sala resolve a repetição da despedida e do prato. Mantidos a escolha de Gasper, a ajuda de Asia, os acenos de Issei à nave, a conversa dos irmãos à janela, Sona e o humor da cadeira, do molho e do nome do carro. A bateria é de exibição na véspera. Grayfia ouve Sirzechs e ainda decide. O rádio de Price prepara a chamada reservada.
 
+## Comparação editorial dos capítulos 97–99
+
+- **97** — O som da chamada liga a praça aos conveses sem duplicar o anúncio. Chief pede meios de resgate como estrategista da ALFA, preservado o comando de Slayer conforme a ficha da equipe. A mobilização até a TANGO (Arco 25) mantém a guarda das 27 quadras. Gasper escolhe ficar, Grayfia exige contato e Price pergunta a Slayer se conseguirá partir por vontade própria.
+- **98** — O despertar após uma pausa mantém a noite do 90 e reserva a manhã do décimo dia ao 132. A visita alterna cápsula, triagem, cozinha e alojamento da TANGO, formada no fim do Arco 25. A foto da bateria e a chamada interrompida aproximam o custo de levar os moradores. Koneko esclarece a autoridade de retirada, e a terceira saída segue em estudo.
+- **99** — A pergunta de Sirzechs passa pela terceira travessia da rua e pelas vozes sob o chão. Grayfia distingue ataque de queda, Xenovia esclarece o uso de “demônio” e Issei cobra o custo de levar a Infinity. Conservados a véspera, o Inferno dos Arcos 1 e 3 distinto do Submundo, os quinze minutos da primeira visita e o relato anterior ao título, sem total fictício de mundos.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -329,7 +338,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–90 e 97–150 idênticos byte a byte à base da fase 4 `ca346e6`.
+- Capítulos 1–90 e 100–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -360,4 +369,4 @@ Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o se
 
 ## Próximo capítulo da fase 4
 
-Retomar pelo Capítulo 97 — Guerra sem fim. Conferir a transição do 120 ao 121 sem alterar o 121.
+Retomar pelo Capítulo 100 — Dez minutos. Conferir a transição do 120 ao 121 sem alterar o 121.
