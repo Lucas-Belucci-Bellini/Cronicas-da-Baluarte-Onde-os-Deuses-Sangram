@@ -9,8 +9,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3: 27/30 (61–90).
-- Acumulado de 87/90 capítulos reescritos e conferidos.
+- Fase 3 concluída: 30/30 (61–90).
+- Acumulado de 90/90 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -106,6 +106,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 85 — O caso do carro desaparecido | 3306 | 3114 | Reescrito e conferido | `e46ba6e` |
 | Capítulo 86 — Uma mesa para Kratos | 3000 | 2987 | Reescrito e conferido | `e46ba6e` |
 | Capítulo 87 — O céu cabe no mirante | 3354 | 3036 | Reescrito e conferido | `e46ba6e` |
+| Capítulo 88 — Antes da noite mais alta | 2521 | 2388 | Reescrito e conferido | `43b2de3` |
+| Capítulo 89 — A noite antes da última volta | 2712 | 2666 | Reescrito e conferido | `43b2de3` |
+| Capítulo 90 — Quer conhecer? | 3220 | 3248 | Reescrito e conferido | `43b2de3` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -289,6 +292,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **86** — Reordenadas a busca de Kratos por sossego, a identificação do molho e a abertura da mesa extra. Preservadas as três derrotas, a pergunta de Sirzechs, as lembranças do piloto, o baralho, a receita e a votação dos residentes. A ajuda com as bandejas prepara o mirante sem repetir a despedida. A pergunta sobre o Inferno cabe a Rias, como mostram o 89 e o 90.
 - **87** — Mantidos a janela do morador, o teste remoto, os nove setores, as constelações de faróis, a luneta, a buzina e o aplauso entre mãe e filha. O aviso escrito antecede a pausa. O salto de Wade na contagem e a partida formam uma única sequência. A avaliação técnica segue em aberto pela manhã.
 
+## Comparação editorial dos capítulos 88–90
+
+- **88** — Preservados a volta de observação, o semáforo, o jogo de motores, a correção do aviso, os retratos, a banca de bicicletas, a conversa dos irmãos e a troca de turnos. As fotos agora vêm antes da escolha de quem aparece no painel. O bilhete da banca remete ao 79 sem citar capítulos. A abertura dourada ocorre depois da reunião. A inspeção ao amanhecer será outra, distinta da volta ao entardecer retomada no 89.
+- **89** — A classificação retoma em lembrança a manhã do nono dia, véspera da final. Preservadas as baterias, a desistência, a volta com Issei, a placa do Setor 4, as lanternas e o bilhete com o quarto assento. Ajustada a migalha que confirma o lanche. A pergunta sobre o Inferno parte da conversa de Rias e Sirzechs e conduz à churrasqueira do 90.
+- **90** — Preservados o humor da churrasqueira, o convite na ponte, a escolha de Rias, o cuidado dos amigos e de Price, as proteções e a travessia. Recuperada a frase “Para os demônios” e unificadas as duas descrições da abertura. A pedra, o tempo da nave e os olhos fechados de Rias preparam a chegada do 91.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -296,7 +305,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 88–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–60 e 91–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -311,6 +320,6 @@ Concluídos os capítulos 31–60. A fase passou de 114.709 para 108.571 palavra
 
 A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO_ARCO_26.md). O grupo de Rias e os Hyoudou ficam na mesma casa, fora das 27 quadras. A festa nasce dos encontros entre as equipes. As regras de convivência e as tarefas de manutenção continuam valendo durante o evento.
 
-## Próximo capítulo da fase 3
+## Fechamento da fase 3
 
-Retomar pelo Capítulo 88 — Antes da noite mais alta. Conferir a transição do 90 ao 91 sem alterar o 91.
+Os capítulos 61–90 passaram de 95781 para 94734 palavras conforme a tabela. A transição para o 91 foi conferida. Os capítulos 91–150 permanecem intactos.
