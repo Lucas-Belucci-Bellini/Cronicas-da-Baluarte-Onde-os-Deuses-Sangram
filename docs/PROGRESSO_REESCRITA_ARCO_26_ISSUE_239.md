@@ -9,8 +9,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3: 12/30 (61–90).
-- Acumulado de 72/90 capítulos reescritos e conferidos.
+- Fase 3: 15/30 (61–90).
+- Acumulado de 75/90 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -91,6 +91,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 70 — A frente da casa | 3532 | 3744 | Reescrito e conferido | `41fb2c5` |
 | Capítulo 71 — Duas horas sem barulho | 3731 | 3687 | Reescrito e conferido | `41fb2c5` |
 | Capítulo 72 — A rua começa a dançar | 3025 | 2939 | Reescrito e conferido | `41fb2c5` |
+| Capítulo 73 — A oficina ganha plateia | 3042 | 2968 | Reescrito e conferido | `2a4fecf` |
+| Capítulo 74 — O bairro acorda | 3053 | 3016 | Reescrito e conferido | `2a4fecf` |
+| Capítulo 75 — O palco e a oficina | 3004 | 3014 | Reescrito e conferido | `2a4fecf` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -244,6 +247,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **71** — O silêncio na casa dos Hyoudou contrasta com a festa vista de dentro. Mantidos os horários, a provocação, os molhos, a roleta sem álcool, o portal, o Jaeger desligado e a projeção, o placar, Sirzechs e a calçada. Dante entrega as chaves e providencia a mudança sem voltar a dirigir. A mesma placa segue na esquina até a manhã do 72.
 - **72** — Da placa solta à aula da oficina, mantidos os efeitos da primeira noite, o mapa datado, as visitas, a improvisação entre bandas, a dança de Slayer, a bateria, a bancada e a mensagem de Grayfia. A lembrança da moradora a caminho de casa evita uma segunda chegada depois de fechar a janela. O prêmio prepara o terceiro dia.
 
+## Comparação editorial dos capítulos 73–75
+
+- **73** — Preservados os 23 alunos, a disputa das ferramentas, o veterano da BRAVO, a moto dos remédios, o trinco, a volta e o desenho. O soldado do conserto da placa participa da aula como aluno e depois traz a arruela. A escolha de horários pela mecânica e as perguntas dos visitantes preparam o dia das famílias.
+- **74** — As famílias ganham motivações distintas, do banco azul ao almoço. Preservados o desenho do menino e a história de Kratos, as fotos, o desfile, a mesa da avó, o projeto de Dante e as queixas sobre a árvore e a varanda. A pausa na pista mantém o caminho de casa livre. A peça deslocada leva ao ensaio do dia seguinte.
+- **75** — Mantidos o novo ensaio, o suporte de carga, a volta do rosa, o agradecimento, a caixa extraviada, a lembrança de Itogami e a inspeção pendente. O volume é negociado com as moradoras. O desenho de Wade prepara a orientação sobre quem vive dos dois lados dos portais no 76.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -251,7 +260,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 73–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–60 e 76–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -268,4 +277,4 @@ A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO
 
 ## Próximo capítulo da fase 3
 
-Retomar pelo Capítulo 73 — A oficina ganha plateia. Conferir a transição do 90 ao 91 sem alterar o 91.
+Retomar pelo Capítulo 76 — A noite dos portais. Conferir a transição do 90 ao 91 sem alterar o 91.
