@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 26/30 (31–60).
-- Acumulado de 56/60 capítulos reescritos e conferidos.
+- Fase 2: 28/30 (31–60).
+- Acumulado de 58/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -74,6 +74,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 54 — Os jovens e as equipes | 3452 | 3229 | Reescrito e conferido | `a3abe2c` |
 | Capítulo 55 — Contagem zero | 3505 | 3471 | Reescrito e conferido | `d97cd5a` |
 | Capítulo 56 — O que o Shockwave sente | 3329 | 3233 | Reescrito e conferido | `d97cd5a` |
+| Capítulo 57 — Antes do lobo | 3091 | 3001 | Reescrito e conferido | `9b07997` |
+| Capítulo 58 — O Loki e o Fenrir | 3506 | 3216 | Reescrito e conferido | `9b07997` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -190,6 +192,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **55** — Preservados o direito de interromper o exercício, os treinos simultâneos, a respiração de Ddraig, a espada quebrada, a contagem zero, a conversa com Kiba, o ensaio e a torta. O capacete sai uma única vez. A conversa no pátio é retomada em lembrança. O treino ficou na madrugada após a quarta festa, antes das horas de sono e da reunião matinal.
 - **56** — Mantidos praça, crianças, valsa, dança, chá para Baraqiel, escolha e privacidade de Akeno, taça de Sirzechs, horários, distâncias, equipes e suspeita de Kratos. A vigília e a leitura das 3h04 retomam a quarta noite, como exigem a taça e o conhecimento do lobo na manhã do 57. A xícara permanece com o pai.
 
+## Comparação editorial dos capítulos 57–58
+
+- **57** — Mantidas as posições e iniciativas de cada equipe, o café, a inspeção, Kratos na ponte, a demonstração de Issei, o discurso improvisado e o uivo às 22h15. Marcados os retornos às 11h, às 19h e ao minuto anterior ao ataque. Identificada a fala de Price que estava sem indicação de interlocutor.
+- **58** — Mantidos o salto de Fenrir, o soco único, o combate e a morte de Loki, as equipes no resgate, G-Man, a avaliação dos jovens e o diálogo final. Explicitado o arranhão observado por Rossweisse. A releitura das quatro horas ocorre após a assinatura à meia-noite narrada no 59.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -197,7 +204,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 57–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 59–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -206,4 +213,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar pelo 57, retomando o quinto dia antes do uivo, e conferir a passagem ao 61.
+Concluir com os capítulos 59 e 60. Conferir o início do 61 sem modificá-lo.
