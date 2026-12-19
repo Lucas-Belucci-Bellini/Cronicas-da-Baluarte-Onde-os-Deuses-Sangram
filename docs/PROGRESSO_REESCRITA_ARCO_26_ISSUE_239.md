@@ -9,9 +9,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3 concluída: 30/30 (61–90).
+- Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
 - Acumulado de 90/90 capítulos reescritos e conferidos.
-- Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
+- A issue #239 reserva os capítulos 91–120 para a fase 4 e os capítulos 121–150 para a fase 5.
 
 ## Contagens e commits
 
@@ -89,7 +89,7 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 68 — O barulho atrás do muro | 3290 | 3316 | Reescrito e conferido | `94cee0d` |
 | Capítulo 69 — A cidade que estava escondida | 3282 | 3422 | Reescrito e conferido | `94cee0d` |
 | Capítulo 70 — A frente da casa | 3532 | 3744 | Reescrito e conferido | `41fb2c5` |
-| Capítulo 71 — Duas horas sem barulho | 3731 | 3687 | Reescrito e conferido | `41fb2c5` |
+| Capítulo 71 — Duas horas sem barulho | 3731 | 3683 | Reescrito e conferido | `7ab44de` |
 | Capítulo 72 — A rua começa a dançar | 3025 | 2939 | Reescrito e conferido | `41fb2c5` |
 | Capítulo 73 — A oficina ganha plateia | 3042 | 2968 | Reescrito e conferido | `2a4fecf` |
 | Capítulo 74 — O bairro acorda | 3053 | 3016 | Reescrito e conferido | `2a4fecf` |
@@ -97,17 +97,17 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 76 — A noite dos portais | 3000 | 2859 | Reescrito e conferido | `467da40` |
 | Capítulo 77 — O carro que não entrou | 3045 | 2941 | Reescrito e conferido | `467da40` |
 | Capítulo 78 — A lista que não terminava | 3024 | 3016 | Reescrito e conferido | `467da40` |
-| Capítulo 79 — O distrito acorda | 3346 | 3226 | Reescrito e conferido | `9461888` |
+| Capítulo 79 — O distrito acorda | 3346 | 3207 | Reescrito e conferido | `7ab44de` |
 | Capítulo 80 — Três palcos, uma cidade | 3371 | 3155 | Reescrito e conferido | `9461888` |
-| Capítulo 81 — A rua dos motores | 3014 | 2873 | Reescrito e conferido | `9461888` |
+| Capítulo 81 — A rua dos motores | 3014 | 2864 | Reescrito e conferido | `7ab44de` |
 | Capítulo 82 — Dois portais, mil caminhos | 3008 | 2890 | Reescrito e conferido | `3248336` |
-| Capítulo 83 — O pátio dos gigantes | 3294 | 3232 | Reescrito e conferido | `3248336` |
-| Capítulo 84 — A arena das impossibilidades | 3008 | 2890 | Reescrito e conferido | `3248336` |
-| Capítulo 85 — O caso do carro desaparecido | 3306 | 3114 | Reescrito e conferido | `e46ba6e` |
-| Capítulo 86 — Uma mesa para Kratos | 3000 | 2987 | Reescrito e conferido | `e46ba6e` |
-| Capítulo 87 — O céu cabe no mirante | 3354 | 3036 | Reescrito e conferido | `e46ba6e` |
-| Capítulo 88 — Antes da noite mais alta | 2521 | 2388 | Reescrito e conferido | `43b2de3` |
-| Capítulo 89 — A noite antes da última volta | 2712 | 2666 | Reescrito e conferido | `43b2de3` |
+| Capítulo 83 — O pátio dos gigantes | 3294 | 3234 | Reescrito e conferido | `7ab44de` |
+| Capítulo 84 — A arena das impossibilidades | 3008 | 2892 | Reescrito e conferido | `7ab44de` |
+| Capítulo 85 — O caso do carro desaparecido | 3306 | 3096 | Reescrito e conferido | `7ab44de` |
+| Capítulo 86 — Uma mesa para Kratos | 3000 | 2984 | Reescrito e conferido | `7ab44de` |
+| Capítulo 87 — O céu cabe no mirante | 3354 | 3044 | Reescrito e conferido | `7ab44de` |
+| Capítulo 88 — Antes da noite mais alta | 2521 | 2400 | Reescrito e conferido | `7ab44de` |
+| Capítulo 89 — A noite antes da última volta | 2712 | 2651 | Reescrito e conferido | `7ab44de` |
 | Capítulo 90 — Quer conhecer? | 3220 | 3248 | Reescrito e conferido | `43b2de3` |
 
 ## Comparação editorial dos capítulos 1–4
@@ -314,7 +314,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Fechamento da fase 2
 
-Concluídos os capítulos 31–60. A fase passou de 114.709 para 108.571 palavras pela convenção da tabela. A Infinity deixa o Submundo com os convidados a bordo e rota para a Terra confirmada. O 61 retoma a viagem acima das nuvens e faz o desembarque em transporte menor. Os capítulos 61–150 foram preservados.
+Concluídos os capítulos 31–60. A fase passou de 114.709 para 108.571 palavras pela convenção da tabela. A Infinity deixa o Submundo com os convidados a bordo e rota para a Terra confirmada. O 61 retoma a viagem acima das nuvens e faz o desembarque em transporte menor. Naquela etapa, os capítulos 61–150 permaneceram intactos.
 
 ## Continuidade da fase 3
 
@@ -322,4 +322,8 @@ A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO
 
 ## Fechamento da fase 3
 
-Os capítulos 61–90 passaram de 95781 para 94734 palavras conforme a tabela. A transição para o 91 foi conferida. Os capítulos 91–150 permanecem intactos.
+Os capítulos 61–90 passaram de 95.781 para 94.690 palavras conforme a tabela. A contagem inclui a identificação de quem fala. Na revisão final, o commit `7ab44de` padronizou essas indicações nos capítulos 71, 79, 81 e 84–89 e acertou a ordem das fotografias e do reparo da maquete no capítulo 83. As 1.641 falas diretas da fase têm identificação.
+
+A chegada a Kuoh no 61 retoma o voo de volta do 60. No nono dia, a investigação do carro e a classificação da corrida retomam a manhã, enquanto outras atrações avançam até a noite. A conversa de Rias com Sirzechs leva à pergunta que ela faz a Slayer na churrasqueira. O 90 termina quando Rias fecha os olhos ao cruzar a passagem. O 91 começa quando ela os abre e percebe o calor através do campo de proteção.
+
+A integração da revisão do Arco 27 que chegou à `main` pelo PR #289 exigiu recalcular o manifesto. O conteúdo do Arco 27 foi conferido contra `9a1b3d4`. A única mudança no texto consolidado em relação a essa base está nos capítulos 61–90 do Arco 26.
