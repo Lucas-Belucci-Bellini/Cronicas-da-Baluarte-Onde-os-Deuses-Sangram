@@ -28644,19 +28644,19 @@ Depois de contemplar as costas da armadura por mais um instante, Sirzechs inclin
 
 ### Três visitantes
 
-Os outros três Maous chegaram no terceiro dia.
+Às oito da manhã do terceiro dia, o velho jardineiro levou outro susto.
 
-Chegaram juntos, por um círculo mágico só, grande, de quatro cores, que acendeu no jardim do castelo Gremory às oito da manhã e assustou o jardineiro velho de novo.
+Um círculo mágico enorme, de quatro cores, acendeu-se de uma só vez no jardim do castelo Gremory. Dele saíram os outros três Maous.
 
-A primeira a sair foi uma moça baixa, de cabelo preto preso em duas marias-chiquinhas, com um vestido cor-de-rosa cheio de babado e uma varinha de brinquedo na mão. Saiu pulando.
+A primeira veio aos pulos, agitando uma varinha de brinquedo. Era baixinha, de cabelos pretos presos em duas marias-chiquinhas e vestido cor-de-rosa cheio de babados.
 
 **Serafall:**
 
 — Sirzechs-chan! Cadê? Cadê a coisa? Eu quero ver a coisa!
 
-Atrás dela, um homem de cabelo verde, comprido, de óculos, de roupa simples de pesquisador, com cara de quem não dormia fazia três dias e não ligava. Ajuka Beelzebub. Ele não disse nada. Saiu do círculo, olhou para cima e ficou parado, de boca um pouco aberta, com os olhos brilhando atrás dos óculos.
+Ajuka Beelzebub saiu logo atrás, de óculos e roupa simples de pesquisador, os cabelos verdes compridos. Tinha o ar de quem não dormia havia três dias e não via nisso o menor problema. Bastou olhar para cima e ficou onde estava, os lábios entreabertos, os olhos brilhando atrás das lentes.
 
-E por último, devagar, bocejando, um homem de cabelo castanho bagunçado, de camisa amassada, que parecia ter sido arrancado da cama à força. Falbium Asmodeus. Ele olhou para cima também. Bocejou de novo.
+Falbium Asmodeus, ao contrário, parecia ter sido arrancado da cama à força. Bocejou ao passar pelo círculo, os cabelos castanhos em desalinho e a camisa toda amarrotada. Ergueu o rosto e bocejou outra vez.
 
 **Falbium:**
 
@@ -28670,7 +28670,7 @@ E por último, devagar, bocejando, um homem de cabelo castanho bagunçado, de ca
 
 — Foi o que eu disse.
 
-O Sirzechs desceu a escadaria rindo.
+Sirzechs veio escada abaixo rindo.
 
 **Sirzechs:**
 
@@ -28678,7 +28678,7 @@ O Sirzechs desceu a escadaria rindo.
 
 **Serafall:**
 
-— Depois da festa é muito tempo! Todo mundo no Submundo já sabe! A minha irmã me ligou de Kuoh ontem à noite, chorando!
+— Até lá eu morro de curiosidade! O Submundo inteiro já sabe! Minha irmã me ligou de Kuoh ontem à noite, chorando!
 
 **Sirzechs:**
 
@@ -28690,21 +28690,21 @@ O Sirzechs desceu a escadaria rindo.
 
 ### A subida
 
-O Price autorizou a subida. Com uma condição. O Sirzechs ia junto.
+Price concordou em receber os três desde que Sirzechs os acompanhasse.
 
-A coluna de luz azul desceu no jardim às nove. Os quatro Maous entraram nela. E, um instante depois, estavam no hangar do convés doze.
+Às nove, a coluna de luz azul tocou o jardim. Os quatro Maous entraram juntos e, um instante depois, pisaram no hangar do convés doze.
 
-A Serafall gritou.
+Serafall soltou um grito de alegria.
 
-Não de medo. De alegria. Correu pelo hangar, de vestido cor-de-rosa, olhando para cima, para as lonas, para o AC-130 embaixo da lona fina, para os atracadores no teto, e deu um gritinho para cada coisa.
+Os babados cor-de-rosa voaram enquanto ela corria de uma novidade à outra. As fileiras de lonas, o AC-130 sob a cobertura fina, os atracadores lá no teto. Para cada descoberta, um gritinho.
 
-O BT estava sentado no canto, sem lona. A luz azul dele piscou quando ela passou correndo.
+Sentado num canto, sem a lona, BT piscou a luz azul à passagem dela.
 
 **BT:**
 
 — Bom dia.
 
-A Serafall parou. Virou. Olhou para o BT de cima a baixo.
+Serafall freou, deu meia-volta e mediu BT dos pés à cabeça.
 
 **Serafall:**
 
@@ -28726,7 +28726,7 @@ A Serafall parou. Virou. Olhou para o BT de cima a baixo.
 
 — Posso tirar uma foto com você?
 
-A luz azul piscou devagar. O BT olhou para o Cooper, que estava encostado numa caixa, tentando não rir.
+A luz azul piscou demoradamente. BT consultou com o olhar Cooper, que fazia força para não rir, encostado numa caixa.
 
 **Cooper:**
 
@@ -28736,11 +28736,11 @@ A luz azul piscou devagar. O BT olhou para o Cooper, que estava encostado numa c
 
 — Então pode.
 
-A Serafall tirou a foto. Com a varinha de brinquedo levantada e o dedo fazendo V. O BT ficou parado, de mão aberta do lado do corpo, sem saber o que fazer com ela. No fim, levantou dois dedos também. Do jeito dele.
+Na foto, Serafall ergueu a varinha com uma mão e fez um V com a outra. BT ainda olhava para a própria mão aberta, sem saber o que fazer com ela, quando se decidiu a levantar dois dedos também. À maneira dele.
 
 ### Passeio sem roteiro
 
-O Price apareceu para levar a Serafall até o elevador. Ela já tinha perguntado onde ficava a ponte, onde ficava a cozinha e se a Infinity tinha uma sala de jogos. O Price respondeu na mesma ordem: “não”, “você vai conhecer” e “provavelmente, mas pergunta ao Slayer antes de entrar”.
+Até Price chegar para conduzi-la ao elevador, Serafall já queria saber se podia visitar a ponte, onde ficava a cozinha e se havia uma sala de jogos na Infinity. As respostas do capitão, pela ordem, foram “não”, “você vai conhecer” e “provavelmente, mas pergunte ao Slayer antes de entrar”.
 
 **Serafall:**
 
@@ -28762,7 +28762,7 @@ O Price apareceu para levar a Serafall até o elevador. Ela já tinha perguntado
 
 — Então eu quero conhecê-lo na hora do almoço.
 
-A porta do elevador abriu. Do lado de dentro, Deadpool estava com um rolo de fita adesiva e uma placa escrita à mão: *VISITA GUIADA — O GUIA NÃO SABE PARA ONDE VAI*.
+Quando o elevador se abriu, lá estava Deadpool com um rolo de fita adesiva e uma placa feita à mão. *VISITA GUIADA — O GUIA NÃO SABE PARA ONDE VAI*.
 
 **Price:**
 
@@ -28780,7 +28780,7 @@ A porta do elevador abriu. Do lado de dentro, Deadpool estava com um rolo de fit
 
 — É para a outra visita.
 
-A Serafall levantou a mão.
+Serafall se candidatou de mão levantada.
 
 **Serafall:**
 
@@ -28794,7 +28794,7 @@ A Serafall levantou a mão.
 
 — É assim que começam as melhores excursões.
 
-Deadpool entregou a ela um mapa da nave. O mapa estava de cabeça para baixo e tinha três desenhos de caveiras no canto.
+Deadpool lhe passou um mapa da Infinity. Havia três caveirinhas desenhadas num canto. O mapa estava de cabeça para baixo.
 
 **Deadpool:**
 
@@ -28812,7 +28812,7 @@ Deadpool entregou a ela um mapa da nave. O mapa estava de cabeça para baixo e t
 
 — Com alguém que conheça o caminho.
 
-Deadpool olhou para Price, ofendido.
+Ofendido, Deadpool se virou para o capitão.
 
 **Deadpool:**
 
@@ -28822,9 +28822,9 @@ Deadpool olhou para Price, ofendido.
 
 — Então leva o mapa virado para cima.
 
-Serafall riu tão alto que o BT virou a cabeça para acompanhá-la. O grupo foi pelo corredor principal. O Price corrigia o trajeto, Deadpool narrava cada porta como se fosse atração turística, e a Serafall fazia perguntas de verdade por trás das piadas.
+A risada de Serafall fez BT virar a cabeça. Pelo corredor principal seguiram os três, Price acertando o caminho e Deadpool anunciando cada porta como se fosse atração turística. Entre uma piada e outra, o capitão começou a ouvir as perguntas que de fato interessavam à visitante.
 
-Ela quis saber como as equipes dividiam os turnos, onde os visitantes podiam descansar e o que acontecia se alguém acordasse assustado no meio da noite. O Price respondeu com calma. Havia gente de plantão, luzes de orientação, uma pulseira para chamar ajuda e espaço para qualquer pessoa pedir silêncio.
+Como se dividiam os turnos? Onde os hóspedes descansavam? E se alguém acordasse apavorado de madrugada? Price explicou com calma que sempre havia gente de plantão. As luzes indicavam o caminho, as pulseiras permitiam pedir ajuda e qualquer pessoa podia pedir um pouco de silêncio.
 
 **Serafall:**
 
@@ -28846,7 +28846,7 @@ Ela quis saber como as equipes dividiam os turnos, onde os visitantes podiam des
 
 — Então eu devo um.
 
-Ela parou diante da janela do hangar e olhou para o céu roxo.
+Diante da janela do hangar, Serafall se demorou olhando o roxo do céu.
 
 **Serafall:**
 
@@ -28854,7 +28854,7 @@ Ela parou diante da janela do hangar e olhou para o céu roxo.
 
 **Deadpool:**
 
-— A Rias avisou. Eu me ofereci para mandar uma foto fazendo pose de chegada, mas me disseram que sua irmã prefere informações com horário e local.
+— A Rias avisou. Propus mandar uma foto minha em pose de chegada, mas parece que sua irmã prefere informações com hora e lugar.
 
 **Price:**
 
@@ -28864,27 +28864,27 @@ Ela parou diante da janela do hangar e olhou para o céu roxo.
 
 — Quero. Depois da visita. Ela vai fingir que não estava preocupada, e eu vou fingir que acredito.
 
-Quando voltaram ao hangar, ela devolveu o mapa e cumprimentou o BT outra vez, prometendo mostrar a foto para a irmã. Deadpool pediu uma cópia. O Price disse que ele podia pedir depois do almoço.
+De volta ao hangar, Serafall devolveu o mapa e foi se despedir de BT, prometendo mostrar a foto a Sona. Deadpool quis uma cópia. Price sugeriu que ele voltasse a pedir depois do almoço.
 
 ### O Ajuka e o Shockwave
 
-O Ajuka não quis ver o hangar.
+Ajuka dispensou o passeio pelo hangar.
 
-Pediu, educado, quase tímido, para ver a ponte. O Price levou. O Sirzechs foi junto. Os outros dois ficaram no hangar com o BT e o Cooper.
+Com uma polidez quase tímida, pediu para conhecer a ponte. Price o levou com Sirzechs, deixando Serafall e Falbium na companhia de BT e Cooper.
 
-Na ponte, o Shockwave estava no lugar de sempre. O olho amarelo virou para o elevador quando as portas abriram.
+Assim que as portas do elevador se abriram, o olho amarelo de Shockwave girou na direção deles.
 
-O Ajuka parou. Olhou para o Shockwave. Para o painel. Para as telas com as linhas de luz correndo. Para os números mudando. Para a janela grande, vazia, com a marca gasta no chão.
+O olhar de Ajuka passou de Shockwave ao painel, seguiu as linhas de luz pelas telas, demorou-se nos números que mudavam sem parar e chegou às marcas gastas no piso diante da janela vazia.
 
-Não disse nada por um minuto inteiro.
+Sirzechs contou um minuto inteiro sem ouvir a voz do colega.
 
-Depois andou, devagar, até o painel. Parou do lado do Shockwave. Olhou para uma tela onde uma linha azul subia e descia, regular, como respiração.
+Só então Ajuka se aproximou de Shockwave. Numa das telas, uma linha azul subia e descia com a regularidade de uma respiração.
 
 **Ajuka:**
 
 — Isso é a frequência dos portais.
 
-O olho amarelo desceu até ele.
+O olho amarelo baixou até ele.
 
 **Shockwave:**
 
@@ -28900,13 +28900,13 @@ O olho amarelo desceu até ele.
 
 **Ajuka:**
 
-— Mas faz a mesma coisa que magia faria. Abre uma passagem entre dois pontos. Sem círculo. Sem custo de energia que eu consiga ver.
+— E, no entanto, faz o que a magia faria. Liga dois pontos por uma passagem. Sem círculo, sem nenhum gasto de energia que eu consiga detectar.
 
 **Shockwave:**
 
-— Tem custo. Você não consegue ver.
+— Há um custo. Você não o detecta.
 
-O Ajuka virou para ele. Os olhos dele estavam brilhando atrás dos óculos de um jeito que o Sirzechs conhecia bem. Era o mesmo brilho de quando ele tinha inventado as Evil Pieces.
+Quando Ajuka ergueu o rosto, Sirzechs reconheceu o brilho por trás dos óculos. Tinha visto aquele mesmo olhar nos dias em que o colega inventara as Evil Pieces.
 
 **Ajuka:**
 
@@ -28918,19 +28918,19 @@ O Ajuka virou para ele. Os olhos dele estavam brilhando atrás dos óculos de um
 
 **Ajuka:**
 
-— Não. Como funciona. Por dentro. A matemática.
+— Quero dizer, por dentro. Qual é a matemática disso?
 
-O olho amarelo ficou parado nele.
+O olho amarelo não se desviou.
 
 **Shockwave:**
 
 — Eu não vou contar.
 
-O Ajuka não ficou bravo. Sorriu. Um sorriso pequeno, de cientista.
+Ajuka acolheu a recusa com um pequeno sorriso de cientista.
 
 **Ajuka:**
 
-— Você é lógico. Eu respeito isso. Você não conta porque não tem motivo lógico para contar.
+— Respeito a sua lógica. Ainda não lhe dei um motivo razoável para me contar, certo?
 
 **Shockwave:**
 
@@ -28944,15 +28944,15 @@ O Ajuka não ficou bravo. Sorriu. Um sorriso pequeno, de cientista.
 
 — Qual?
 
-O Ajuka pensou. Tirou do bolso do casaco uma peça pequena. Vermelha. De xadrez. Um peão. Pôs em cima do painel, do lado da mão de três dedos do Shockwave.
+Depois de pensar um momento, Ajuka tirou do bolso do casaco um peão vermelho de xadrez. Pousou-o no painel, junto à mão de três dedos de Shockwave.
 
 **Ajuka:**
 
-— Isso. Uma Evil Piece. O sistema que transforma outras raças em demônios. Fui eu que fiz. Você pode olhar. Desmontar, se quiser. Eu não peço nada em troca. Só quero que você saiba que eu também faço coisas que ninguém entende.
+— Uma Evil Piece. Criei o sistema que permite transformar seres de outras raças em demônios. Pode examinar a peça à vontade. Até desmontá-la, se quiser. Não peço nada em troca. Só queria que você soubesse que eu também faço coisas que ninguém entende.
 
-O olho amarelo desceu até o peão vermelho. Ficou um tempo ali.
+Shockwave examinou o pequeno peão vermelho.
 
-Depois a mão de três dedos pegou o peão. Com cuidado. Levantou até a altura do olho.
+Com todo o cuidado, os três dedos o recolheram do painel e o ergueram à altura do olho.
 
 **Shockwave:**
 
@@ -28974,13 +28974,13 @@ Depois a mão de três dedos pegou o peão. Com cuidado. Levantou até a altura 
 
 — Mas eu vou te contar uma coisa.
 
-O Ajuka esperou.
+Ajuka aguardou.
 
 **Shockwave:**
 
-— O garoto do dragão vermelho. O que carrega uma dessas. Eu vi a peça dele pelos sensores durante um mês. Ela não está do jeito que você fez.
+— O garoto do dragão vermelho carrega uma peça dessas. Durante um mês acompanhei pelos sensores o que aconteceu com ela. Já não é como você a fez.
 
-O Ajuka parou de sorrir.
+O sorriso desapareceu.
 
 **Ajuka:**
 
@@ -28988,9 +28988,9 @@ O Ajuka parou de sorrir.
 
 **Shockwave:**
 
-— Ela mudou. Por dentro. Está se adaptando ao que carrega. Você não previu isso.
+— A estrutura interna mudou. Está se adaptando ao que carrega. Você não previu isso.
 
-O Ajuka ficou parado muito tempo. Depois tirou um caderno pequeno do bolso e anotou alguma coisa, muito rápido.
+Ajuka levou um bom tempo para se mover. Depois, numa pressa súbita, sacou um caderninho do bolso e rabiscou uma nota.
 
 **Ajuka:**
 
@@ -29000,7 +29000,7 @@ O Ajuka ficou parado muito tempo. Depois tirou um caderno pequeno do bolso e ano
 
 — Foi lógico.
 
-O Sirzechs, encostado no corrimão do elevador, olhou para o Price.
+Junto ao corrimão do elevador, Sirzechs se inclinou na direção de Price.
 
 **Sirzechs:**
 
@@ -29014,7 +29014,7 @@ O Sirzechs, encostado no corrimão do elevador, olhou para o Price.
 
 — O Ajuka também não.
 
-O Price pensou.
+O capitão ponderou o argumento.
 
 **Price:**
 
@@ -29022,13 +29022,13 @@ O Price pensou.
 
 ### O que o Shockwave mostrou
 
-O Ajuka ainda estava na ponte, olhando a peça de xadrez que tinha acabado de dar ao Shockwave, quando o Sirzechs perguntou.
+Ajuka ainda contemplava o peão que dera a Shockwave quando Sirzechs aproveitou a oportunidade.
 
 **Sirzechs:**
 
-— Shockwave. Ontem à noite ele disse para eu perguntar para você. Como a nave atravessou o corredor.
+— Shockwave, ontem à noite o comandante me disse pra perguntar a você como a Infinity conseguiu atravessar o corredor.
 
-O olho amarelo piscou. Devagar.
+A luz amarela se apagou e voltou devagar.
 
 **Shockwave:**
 
@@ -29042,11 +29042,11 @@ O olho amarelo piscou. Devagar.
 
 — Então eu mostro uma parte.
 
-A tela grande do painel mudou. Apareceu o corredor entre os mundos, do jeito que o Shockwave tinha gravado. Um túnel de luz parada, sem chão e sem teto, e, dentro dele, o contorno da Infinity, pequeno, em linhas verdes. E, em volta do contorno, uma coisa vermelha. Uma pressão. Apertando o casco de todos os lados.
+Na tela maior surgiu a gravação da travessia. Dentro de um túnel de luz imóvel, sem teto nem chão, a Infinity era um contorno minúsculo em linhas verdes. Ao redor dele, o vermelho da pressão se fechava sobre o casco por todos os lados.
 
 **Shockwave:**
 
-— Isso é o corredor. Ele aperta tudo que entra. Quanto maior a coisa, mais ele aperta. Com o seu trem, ele quase não aperta. Com a nave, ele apertou com força suficiente para dobrar uma montanha.
+— O corredor comprime tudo que entra. Quanto maior o volume, maior a pressão. Sobre o trem de vocês, é quase desprezível. Sobre a Infinity, bastaria para dobrar uma montanha.
 
 **Ajuka:**
 
@@ -29054,9 +29054,9 @@ A tela grande do painel mudou. Apareceu o corredor entre os mundos, do jeito que
 
 **Shockwave:**
 
-— O casco tem três camadas de liga. E uma de cerâmica que vem de um lugar embaixo do nosso mundo. Uma terra oca. Essa cerâmica não gosta de ser apertada. Ela devolve a pressão.
+— Há três camadas de liga no casco e uma de cerâmica, vinda de uma terra oca sob o nosso mundo. Essa cerâmica reage mal à compressão. Devolve a pressão.
 
-O Ajuka chegou perto da tela. Os olhos dele brilhavam do jeito que os do Azazel brilhavam no quadro do Gordon.
+Ajuka quase encostou os óculos na tela. Sirzechs se lembrou de Azazel diante do quadro de Gordon.
 
 **Ajuka:**
 
@@ -29064,7 +29064,7 @@ O Ajuka chegou perto da tela. Os olhos dele brilhavam do jeito que os do Azazel 
 
 **Shockwave:**
 
-— Para o corredor. Que apertou de volta. Que a cerâmica devolveu de novo. Durante quarenta e um minutos, a nave e o corredor ficaram empurrando um ao outro.
+— Ao corredor. Ele tornou a comprimir o casco e a cerâmica respondeu de novo. A nave e o corredor se empurraram mutuamente por quarenta e um minutos.
 
 **Sirzechs:**
 
@@ -29072,31 +29072,31 @@ O Ajuka chegou perto da tela. Os olhos dele brilhavam do jeito que os do Azazel 
 
 **Shockwave:**
 
-— Ninguém. Por isso a nave não quebrou e o corredor não fechou. Mas isso, sozinho, não basta. Se fosse só o casco, o corredor teria cuspido a nave para trás. Para Kuoh.
+— Ninguém. Por isso a nave ficou inteira e o corredor permaneceu aberto. Mas, se dependêssemos apenas do casco, o corredor teria nos mandado direto de volta a Kuoh.
 
 **Sirzechs:**
 
 — Então o que fez a nave andar para a frente?
 
-O olho amarelo ficou parado nele.
+O olho amarelo se deteve em Sirzechs.
 
 **Shockwave:**
 
 — Essa é a outra parte. Ele disse que você já sabe.
 
-O Sirzechs olhou para a tela. Para o contorno verde dentro da pressão vermelha. Para uma linha fina, quase invisível, que saía da frente da nave e seguia pelo corredor, na direção do Submundo. Uma linha da cor do cabelo dele.
+Sirzechs estudou o contorno verde comprimido pelo vermelho. Da proa saía uma linha quase invisível, estendida ao longo do corredor rumo ao Submundo. Uma linha da cor dos cabelos dele.
 
-Ele não disse nada.
+Guardou a descoberta para si.
 
-O Ajuka olhou para a linha. Depois para o Sirzechs. Depois sorriu, do jeito de quem acabou de resolver uma equação e não vai contar o resultado para ninguém.
+Ajuka olhou da linha para Sirzechs com o sorriso de quem acabara de resolver uma equação e não pretendia divulgar o resultado.
 
 ### O Falbium
 
-O Falbium não foi ver nada.
+Falbium não pediu para conhecer setor algum.
 
-Achou uma poltrona no convés quatro, do lado da janela grande, e sentou. Fechou os olhos.
+No convés quatro, descobriu uma poltrona ao lado da janela grande, acomodou-se e fechou os olhos.
 
-O Ghost achou ele ali uma hora depois. Ficou parado, a três metros, olhando.
+Uma hora depois, Ghost o encontrou ali. Parou a três metros da poltrona.
 
 **Falbium (de olho fechado):**
 
@@ -29118,19 +29118,19 @@ O Ghost achou ele ali uma hora depois. Ficou parado, a três metros, olhando.
 
 — Ele contou para todo mundo. Ele está muito orgulhoso disso.
 
-O Ghost não respondeu.
+Ghost deixou passar o comentário.
 
 **Falbium:**
 
-— Eu sou o responsável pela estratégia militar do Submundo. Teoricamente. Na prática, eu durmo muito e deixo os outros fazerem.
+— Em teoria, sou o responsável pela estratégia militar do Submundo. Na prática, durmo bastante e deixo o trabalho pros outros.
 
-Ele abriu um olho. Olhou para o Ghost.
+Abriu um olho para examinar Ghost.
 
 **Falbium:**
 
-— Mas eu sei contar. E eu contei. Vocês têm gente aqui dentro que poderia acabar com o Submundo inteiro numa tarde, se quisessem.
+— Mas ainda sei contar. Pelas minhas contas, vocês têm gente a bordo capaz de acabar com o Submundo inteiro numa tarde, se quiser.
 
-O Ghost não disse nada.
+O silêncio de Ghost se prolongou.
 
 **Falbium:**
 
@@ -29144,25 +29144,25 @@ O Ghost não disse nada.
 
 — Por quê?
 
-O Ghost pensou. Demorou.
+Ghost demorou a escolher a resposta.
 
 **Ghost:**
 
 — Porque ninguém mandou.
 
-O Falbium fechou o olho de novo.
+Satisfeito, Falbium tornou a fechar o olho.
 
 **Falbium:**
 
 — Essa é a melhor resposta que eu ouvi em mil anos. Vou dormir em paz.
 
-E dormiu.
+Cumpriu a promessa na mesma hora.
 
 ### Uma mesa aberta
 
-Quando o Falbium acordou, o grupo foi chamado para a sala de refeições. Ninguém anunciou uma reunião; a cozinha só tinha preparado comida para mais gente do que o turno precisava, e o Price disse que seria estranho deixar os visitantes comerem sozinhos.
+Quando Falbium despertou, chamaram o grupo para comer. A cozinha preparara mais comida do que o turno inteiro daria conta de consumir e, na opinião de Price, seria uma descortesia deixar os visitantes almoçarem sozinhos.
 
-O Slayer estava à mesa com a Rias, o Issei, a Akeno e o Kiba. Continuava de armadura, com o visor do capacete erguido para conversar e comer. O Deadpool tinha se sentado ao lado da Serafall e tentava convencê-la de que a sobremesa precisava de uma votação formal.
+Slayer já estava à mesa com Rias, Issei, Akeno e Kiba. Continuava de armadura, o visor erguido para comer e conversar. Ao lado de Serafall, Deadpool defendia a necessidade de submeter a sobremesa a uma votação formal.
 
 **Serafall:**
 
@@ -29182,7 +29182,7 @@ O Slayer estava à mesa com a Rias, o Issei, a Akeno e o Kiba. Continuava de arm
 
 **Price:**
 
-— O sistema diz que você comeu oito sanduíches ontem.
+— O sistema ainda se lembra dos oito sanduíches que você comeu na travessia.
 
 **Serafall:**
 
@@ -29200,7 +29200,7 @@ O Slayer estava à mesa com a Rias, o Issei, a Akeno e o Kiba. Continuava de arm
 
 — As duas coisas podem ser verdade.
 
-A Serafall riu e pegou a sobremesa que estava no meio da mesa. Falbium sentou ao lado do Ghost. Ajuka guardou o caderno por tempo suficiente para comer, embora olhasse de vez em quando para a mão de três dedos do Shockwave, sentado do outro lado da sala.
+Rindo, Serafall se serviu da sobremesa no centro da mesa. Falbium escolheu o lugar ao lado de Ghost. Ajuka conseguiu guardar o caderno para comer, mas de vez em quando seus olhos escapavam para a mão de três dedos de Shockwave, do outro lado da sala.
 
 **Serafall:**
 
@@ -29212,13 +29212,13 @@ A Serafall riu e pegou a sobremesa que estava no meio da mesa. Falbium sentou ao
 
 **Serafall:**
 
-— Por que vocês deixam tanta gente circular pela nave? Tem guardas, claro. Mas os jovens da Rias podem andar, conversar, escolher onde sentar. Vocês não têm medo de alguém fazer alguma coisa errada?
+— Por que deixam tanta gente à vontade na nave? Eu vi os guardas, mas os jovens da Rias andam por aí, conversam, sentam onde querem. Não têm medo de que alguém faça uma besteira?
 
-O Slayer terminou de mastigar antes de responder.
+Slayer acabou de mastigar.
 
 **Slayer:**
 
-— Tenho. Por isso a gente combina limites e fica perto. Se eu proibir todo mundo de se mexer, ninguém aprende a conviver. Só aprende a obedecer enquanto eu estou olhando.
+— Tenho. Por isso a gente combina os limites e fica por perto. Se eu mandar todo mundo ficar quieto no seu canto, vão aprender a me obedecer enquanto eu estiver olhando. A conviver, não.
 
 **Serafall:**
 
@@ -29226,11 +29226,11 @@ O Slayer terminou de mastigar antes de responder.
 
 **Slayer:**
 
-— A gente para, pergunta o que aconteceu e decide como consertar. Se alguém estiver em perigo, tira do perigo primeiro.
+— Se alguém corre perigo, a prioridade é tirar a pessoa de lá. Depois a gente para, ouve o que aconteceu e vê como reparar o estrago.
 
 **Rias:**
 
-— Foi assim com a gente desde o começo. Eu esperava que vocês decidissem tudo por nós. O Slayer me perguntava o que eu queria fazer.
+— Desde o começo eu esperei que vocês decidissem tudo por nós. E o Slayer vivia me perguntando o que eu queria fazer.
 
 **Sirzechs:**
 
@@ -29254,7 +29254,7 @@ O Slayer terminou de mastigar antes de responder.
 
 **Slayer:**
 
-— Depende do assunto. Em combate, quem está no comando toma a decisão. Na nave, a equipe responsável pelo setor tem voz. Fora disso, a gente conversa.
+— Depende. Em combate, a palavra final é de quem está no comando. A bordo, a equipe que responde pelo setor tem voz. No resto, a gente conversa.
 
 **Falbium:**
 
@@ -29268,7 +29268,7 @@ O Slayer terminou de mastigar antes de responder.
 
 — A patente não dá razão automática a ninguém.
 
-O Falbium olhou para o Ghost, que continuava em silêncio, e depois para o Slayer.
+Falbium consultou o silêncio de Ghost e voltou a olhar para Slayer.
 
 **Falbium:**
 
@@ -29276,15 +29276,15 @@ O Falbium olhou para o Ghost, que continuava em silêncio, e depois para o Slaye
 
 **Slayer:**
 
-— Dá. Mas dá menos trabalho do que fingir que uma ordem ruim ficou boa só porque veio de cima.
+— Dá menos trabalho que fingir que uma ordem ruim virou uma boa ideia só porque veio de cima.
 
-A Serafall parou de brincar com a varinha. O tom dele não tinha mudado, mas havia ali uma experiência que ela reconhecia: o peso de comandar pessoas sem deixar que o comando apagasse quem elas eram.
+A varinha parou entre os dedos de Serafall. Reconhecia naquela voz tranquila uma dificuldade que conhecia bem. De quem dá as ordens se espera que veja o conjunto. Às vezes, a pessoa que vai cumprir uma ordem é justamente a que mais importa no mundo.
 
 **Serafall:**
 
 — Você já teve que mandar alguém que ama para uma missão perigosa?
 
-O Slayer olhou para a mesa. O Issei esperou que ele evitasse a pergunta, mas ele não desviou.
+Slayer baixou os olhos para a mesa. Issei achou que ele ia se esquivar da pergunta.
 
 **Slayer:**
 
@@ -29296,7 +29296,7 @@ O Slayer olhou para a mesa. O Issei esperou que ele evitasse a pergunta, mas ele
 
 **Slayer:**
 
-— Eu não trato como se fosse fácil. A gente revê o plano, pergunta se há outra saída e confirma que a pessoa entendeu o risco. Depois, confia no treino e fica pronto para ajudar.
+— Começo admitindo que é difícil. A gente revê o plano, procura outra saída, confirma se a pessoa entendeu o risco. Depois confia no treino dela e fica pronto pra ajudar.
 
 **Price:**
 
@@ -29308,9 +29308,9 @@ O Slayer olhou para a mesa. O Issei esperou que ele evitasse a pergunta, mas ele
 
 **Slayer:**
 
-— Não é uma coisa só. A gente trabalha junto. Come junto. Discute. Aprende o que cada um não quer repetir. E, quando alguém erra, tenta trazer essa pessoa de volta em vez de jogar fora.
+— Tem muita coisa aí. A gente trabalha junto, come junto, briga. Aprende o que o outro não quer viver de novo. E quando alguém erra, tenta trazer de volta em vez de descartar a pessoa.
 
-O Deadpool baixou a colher. Por um instante, não fez piada.
+Deadpool baixou a colher. A piada levou um instante a vir.
 
 **Deadpool:**
 
@@ -29324,7 +29324,7 @@ O Deadpool baixou a colher. Por um instante, não fez piada.
 
 — Eu sabia que você ia lembrar da parte importante.
 
-O Slayer empurrou a travessa para o lado dele.
+Slayer deslizou a travessa na direção dele.
 
 **Slayer:**
 
@@ -29342,7 +29342,7 @@ O Slayer empurrou a travessa para o lado dele.
 
 — Ainda.
 
-O riso ao redor da mesa soltou o ar que a conversa tinha prendido. O Sirzechs acompanhou o grupo com os olhos. Talvez fosse essa a resposta que os conselhos precisavam ouvir: não uma promessa de que a Baluarte era incapaz de lutar, mas a certeza de que não começaria uma luta para provar que podia.
+Com as risadas, Sirzechs viu os ombros ao redor da mesa relaxarem. Talvez já tivesse o que dizer aos conselhos. A Baluarte era perfeitamente capaz de lutar. O que ele começava a entender era que aquela gente não compraria uma briga só para provar isso.
 
 **Ajuka:**
 
@@ -29350,9 +29350,9 @@ O riso ao redor da mesa soltou o ar que a conversa tinha prendido. O Sirzechs ac
 
 **Price:**
 
-— A gente observa. Faz perguntas. Aprende com o que as pessoas fazem. Mas confiança não é um prêmio que se ganha depois de um exame.
+— Observamos, perguntamos, prestamos atenção no que as pessoas fazem. Confiança não é prêmio por passar numa prova.
 
-O Ajuka ficou quieto. A Serafall olhou para a sala: gente comendo, interrompendo-se, passando pratos, discordando sobre quem tinha escolhido a música baixa demais.
+Enquanto Ajuka refletia, Serafall acompanhou a conversa nas outras mesas. As pessoas se interrompiam, passavam pratos, discutiam de quem fora a ideia de deixar a música tão baixa.
 
 **Serafall:**
 
@@ -29370,7 +29370,7 @@ O Ajuka ficou quieto. A Serafall olhou para a sala: gente comendo, interrompendo
 
 — A gente se protege. Mas não chama todo desconhecido de inimigo para evitar o trabalho de descobrir.
 
-Rias olhou para o Issei. Ele não disse nada, mas reconheceu no tom do Slayer a mesma firmeza que ouvira quando ele tinha prometido levá-los para casa.
+Rias olhou para Issei. Ele reconhecera a firmeza daquela voz. Ouvira o mesmo tom quando Slayer prometera levá-los para casa.
 
 **Serafall:**
 
@@ -29404,7 +29404,7 @@ Rias olhou para o Issei. Ele não disse nada, mas reconheceu no tom do Slayer a 
 
 — A cozinha.
 
-Deadpool suspirou, mas passou a travessa para o Falbium. A conversa da mesa seguiu por alguns minutos, sem que os quatro Maous precisassem fingir que tinham esquecido as perguntas políticas que os trouxeram. Quando terminaram, o Sirzechs pediu um momento com o Price.
+Com um suspiro, Deadpool passou a travessa a Falbium. A conversa prosseguiu mais alguns minutos. Entre piadas e perguntas difíceis, os quatro Maous não tinham perdido de vista o que os trouxera ali. Ao fim da refeição, Sirzechs pediu um momento ao capitão.
 
 **Sirzechs:**
 
@@ -29420,35 +29420,35 @@ Deadpool suspirou, mas passou a travessa para o Falbium. A conversa da mesa segu
 
 — O que a Baluarte quer no Submundo?
 
-O Price tomou um gole de chá. Pôs a xícara no pires.
+Price bebeu um gole de chá e pousou a xícara no pires.
 
 **Price:**
 
 — Nada.
 
-A Serafall parou de mexer na varinha. O Ajuka parou de escrever. O Falbium abriu os olhos.
+Serafall imobilizou a varinha. A caneta de Ajuka parou no papel. Falbium abriu os olhos.
 
 **Price:**
 
-— A gente não quer nada. Não quer território. Não quer acordo. Não quer peça de xadrez. Não quer servo. Não quer guerra. Não quer paz assinada em papel. Não quer nada.
+— Nem terras, nem acordos, nem peças de xadrez. Não viemos buscar servos, declarar guerra ou assinar um tratado de paz. Nada.
 
 **Ajuka:**
 
 — Então por que vieram?
 
-O Price olhou para o Sirzechs.
+O capitão indicou Sirzechs com o olhar.
 
 **Price:**
 
-— Porque foram convidados.
+— Porque ele nos convidou.
 
-Silêncio.
+Os quatro aguardaram o resto.
 
 **Price:**
 
-— Ele subiu num avião emprestado, com a irmã e os canhões vazios, e pediu para a gente vir. Pediu direito. A gente veio. Quando a festa acabar, se ninguém fizer nenhuma besteira, a gente vai embora do mesmo jeito que chegou. Pela porta da frente. Agradecendo o chá.
+— Ele e a irmã subiram num avião alugado, com os canhões vazios. Depois nos pediram que viéssemos. Pediram direito e a gente veio. Quando a festa terminar, se ninguém fizer nenhuma besteira, saímos do mesmo jeito que entramos. Pela porta da frente, agradecendo o chá.
 
-A Serafall olhou para o Sirzechs. O Sirzechs estava olhando para a xícara.
+Serafall procurou o olhar de Sirzechs, ocupado em examinar o fundo da xícara.
 
 **Serafall:**
 
@@ -29462,7 +29462,7 @@ A Serafall olhou para o Sirzechs. O Sirzechs estava olhando para a xícara.
 
 — Ninguém nunca vem para o Submundo só porque foi convidado.
 
-O Sirzechs olhou para os colegas. A Serafall ainda segurava a varinha, mas tinha parado de balançá-la. Ajuka mantinha o caderno fechado no colo. Falbium, acordado por milagre, tinha os dois olhos abertos.
+Ao levantar os olhos, Sirzechs viu a varinha quieta na mão de Serafall e o caderno fechado no colo de Ajuka. Falbium, por milagre, continuava de olhos bem abertos.
 
 **Sirzechs:**
 
@@ -29480,11 +29480,11 @@ O Sirzechs olhou para os colegas. A Serafall ainda segurava a varinha, mas tinha
 
 — Não exagera, Falbium.
 
-O Price deixou que a frase assentasse. Não tentou convencê-los de que a Baluarte era especial. Só tomou outro gole e esperou que decidissem o que fariam com a resposta.
+Price tomou mais um gole, dando tempo aos quatro para decidir o que fariam com a resposta. Então voltou à observação de Serafall.
 
 **Price:**
 
-— Então a gente é o primeiro.
+— Então somos os primeiros.
 
 <!-- fim do capítulo 45 -->
 
@@ -29492,13 +29492,13 @@ O Price deixou que a frase assentasse. Não tentou convencê-los de que a Baluar
 
 ### O plano do Azazel
 
-O Azazel anunciou o treino no quarto dia, no café da manhã, no refeitório do convés seis, com uma folha de papel na mão.
+Às seis da manhã do quarto dia, Azazel apareceu no refeitório do convés seis com uma folha de papel. Esperou que todos estivessem tomando café para anunciar o plano de treino.
 
 **Azazel:**
 
-— Vocês têm duas semanas até a festa. E depois da festa, se as famílias fizerem o que sempre fazem, vai ter jogo. Rating Game. Contra alguém. E vocês vão perder.
+— Faltam duas semanas pra festa. Depois, se as famílias seguirem o costume, vocês vão disputar um Rating Game. Ainda não sei contra quem. Mas já sei quem vai perder.
 
-A Rias pôs o garfo no prato.
+Rias descansou o garfo no prato.
 
 **Rias:**
 
@@ -29506,13 +29506,13 @@ A Rias pôs o garfo no prato.
 
 **Azazel:**
 
-— Não é falta de confiança. É matemática. Vocês passaram um mês olhando para o céu e dez dias comendo sundae numa nave. Ninguém treinou nada.
+— É matemática, Rias. Um mês olhando pro céu e dez dias tomando sundae numa nave. Me digam quanto tempo vocês passaram treinando juntos pra um Rating Game.
 
-Ninguém conseguiu discordar.
+Nem os duelos no convés oito serviam de resposta.
 
-O Azazel leu a folha. Um treino para cada um. A Rias, estudo e estratégia. A Akeno, uma coisa que ela não ia gostar. O Kiba, espada, com um mestre. A Xenovia, a Durandal, com menos força e mais controle. A Asia, alcance da cura. O Gasper, controle do olho. A Koneko, ela sabia o quê.
+Azazel correu o dedo pela folha. Para Rias, estudo e estratégia. Para Akeno, uma coisa de que ela não ia gostar. Kiba estudaria com um mestre de esgrima. Xenovia treinaria com a Durandal, usando menos força e mais controle. Asia trabalharia o alcance da cura. Gasper, o controle do olho. Quanto a Koneko, ela sabia o que precisava fazer.
 
-E o Issei.
+Sobrou um nome.
 
 **Azazel:**
 
@@ -29530,7 +29530,7 @@ E o Issei.
 
 — Que amigo?
 
-O Azazel sorriu.
+Azazel sorriu por cima da folha.
 
 **Azazel:**
 
@@ -29538,7 +29538,7 @@ O Azazel sorriu.
 
 ### Antes de partir
 
-O Issei se levantou da mesa, mas o Slayer chamou seu nome antes que ele chegasse à porta.
+Issei já ia a meio caminho da porta quando ouviu Slayer chamá-lo pelo nome.
 
 **Slayer:**
 
@@ -29556,7 +29556,7 @@ O Issei se levantou da mesa, mas o Slayer chamou seu nome antes que ele chegasse
 
 — Essa não foi a pergunta.
 
-O Azazel perdeu o sorriso por um instante. O Issei olhou para o Slayer. Não era um desafio, nem uma tentativa de impedir o treino. Era uma pergunta de verdade.
+O sorriso de Azazel vacilou. Issei percebeu que Slayer ainda esperava uma resposta dele. Queria saber se Issei entendia a escolha que estava fazendo.
 
 **Issei:**
 
@@ -29564,7 +29564,7 @@ O Azazel perdeu o sorriso por um instante. O Issei olhou para o Slayer. Não era
 
 **Slayer:**
 
-— Tentar não significa ignorar quando seu corpo disser chega.
+— Então tenta. Mas, quando o seu corpo disser que chega, escuta.
 
 **Issei:**
 
@@ -29572,7 +29572,7 @@ O Azazel perdeu o sorriso por um instante. O Issei olhou para o Slayer. Não era
 
 **Slayer:**
 
-— Não estou pedindo para desistir. Estou pedindo para falar se alguma coisa não estiver certa.
+— E se sentir que tem alguma coisa errada, fala. Isso não é desistir.
 
 **Azazel:**
 
@@ -29580,7 +29580,7 @@ O Azazel perdeu o sorriso por um instante. O Issei olhou para o Slayer. Não era
 
 **Slayer:**
 
-— E nós mantemos uma equipe de apoio no ponto de retorno. A montanha fica a duas horas do castelo. Se ele se machucar, quero que vocês consigam voltar rápido.
+— Vamos deixar uma equipe de apoio no ponto de retorno. A montanha fica a duas horas do castelo. Se ele se machucar, vocês precisam conseguir voltar depressa.
 
 **Azazel:**
 
@@ -29588,9 +29588,9 @@ O Azazel perdeu o sorriso por um instante. O Issei olhou para o Slayer. Não era
 
 **Slayer:**
 
-— Ótimo. Avise o Tannin. Sem surpresa e sem transformar a segurança numa disputa de orgulho.
+— Ótimo. Avise o Tannin. Não quero surpresa nem disputa de orgulho quando for hora de voltar.
 
-O Azazel inclinou a cabeça. O Issei agradeceu. O Slayer só apontou para a bandeja de café.
+Azazel assentiu. Em resposta ao agradecimento de Issei, Slayer apontou para a bandeja do café.
 
 **Slayer:**
 
@@ -29604,13 +29604,13 @@ O Azazel inclinou a cabeça. O Issei agradeceu. O Slayer só apontou para a band
 
 — Você vai fazer os dois. O corpo precisa de combustível.
 
-O Price empurrou para ele uma sacola com pão, fruta e uma garrafa de água. O Issei pegou, olhou para a sacola e soltou um “blz” baixo.
+Price empurrou na direção dele uma sacola com pão, fruta e uma garrafa de água. Issei espiou o conteúdo e murmurou um “blz”.
 
 **Slayer:**
 
 — Seis da manhã é cedo demais para reclamar. Come antes.
 
-O Issei enfiou a sacola na mochila e olhou para o capacete apoiado na mesa.
+Enquanto guardava a sacola na mochila, Issei reparou no capacete sobre a mesa.
 
 **Issei:**
 
@@ -29628,7 +29628,7 @@ O Issei enfiou a sacola na mochila e olhou para o capacete apoiado na mesa.
 
 — Estou aqui.
 
-O Issei esperou o resto. O Slayer ajustou a alça da mochila dele.
+Issei esperou pela continuação. Slayer aproveitou para ajeitar a alça da mochila no ombro dele.
 
 **Slayer:**
 
@@ -29642,19 +29642,19 @@ O Issei esperou o resto. O Slayer ajustou a alça da mochila dele.
 
 — E se esquecer, a gente lembra você.
 
-O Issei assentiu. O Price apontou para a saída e disse que o círculo azul estava pronto. A equipe não o acompanharia para controlar cada movimento; estaria ali para garantir que o treino fosse escolha dele e que pudesse voltar quando precisasse.
+Issei assentiu. Price apontou a saída e avisou que o círculo azul estava pronto. Agora Issei entendia por que haveria uma equipe à espera dele. Tinha escolhido ir. Também podia escolher a hora de voltar.
 
 ### O Tannin
 
-O amigo era enorme.
+Issei só conseguiu avaliar o tamanho do amigo de Azazel quando pousou ao lado dele.
 
-Maior que o Optimus de pé. Maior que o BT. Maior que qualquer coisa que o Issei já tinha visto viva. Um dragão violeta, de escamas grossas, de asas que cobriam o sol roxo do Submundo quando abriam, de olhos amarelos, de dentes do tamanho do Issei. Ele estava deitado no alto de uma montanha pelada, de pedra, a duas horas de voo do castelo Gremory, quando o Azazel e o Issei pousaram.
+A duas horas de voo do castelo Gremory, um dragão violeta de escamas grossas descansava no cume de uma montanha de pedra nua. Era maior que BT, maior que Optimus de pé, maior que qualquer criatura viva que Issei já vira. Quando abria as asas, tapava o sol roxo do Submundo. Cada dente tinha o tamanho de Issei.
 
 **Azazel:**
 
 — Tannin. Esse é o garoto.
 
-O dragão abriu um olho. Olhou para o Issei.
+Um olho amarelo se abriu para inspecionar o recém-chegado.
 
 **Tannin:**
 
@@ -29676,7 +29676,7 @@ O dragão abriu um olho. Olhou para o Issei.
 
 — Para um humano.
 
-O Ddraig, dentro do braço do Issei, riu. Alto. O Issei ouviu.
+Uma gargalhada de Ddraig ressoou no braço esquerdo de Issei.
 
 **Ddraig:**
 
@@ -29700,9 +29700,9 @@ O Ddraig, dentro do braço do Issei, riu. Alto. O Issei ouviu.
 
 ### Os dragões que ele não conhecia
 
-O Tannin levantou a cabeça. Devagar. Muito devagar. As narinas abriram. Ele cheirou o ar.
+Tannin ergueu a cabeça muito devagar. As narinas se dilataram enquanto ele farejava o ar.
 
-Depois virou a cabeça para o céu. Para o leste. Para onde, longe, muito longe, depois das montanhas, a sombra escura da Infinity cobria o vale do castelo Gremory.
+Seu olhar se voltou para o leste. Muito além das montanhas, a sombra da Infinity cobria o vale dos Gremory.
 
 **Tannin:**
 
@@ -29722,21 +29722,21 @@ Depois virou a cabeça para o céu. Para o leste. Para onde, longe, muito longe,
 
 **Tannin:**
 
-— Dragões que eu não conheço. Eu conheço todos os dragões deste mundo. E do mundo humano. E de mais uns lugares. Esses eu não conheço.
+— Conheço todos os dragões deste mundo, do mundo humano e de uns tantos outros lugares. Os que estão naquela coisa, nunca encontrei.
 
 **Azazel:**
 
 — Eu sei.
 
-O Tannin ficou olhando para o leste muito tempo.
+Tannin demorou a desviar os olhos do leste.
 
 **Tannin:**
 
 — Um deles é muito velho.
 
-Uma coluna de luz azul desceu do céu e tocou a pedra da montanha, a uns cinquenta metros do dragão. E, quando sumiu, estavam lá de pé três pessoas.
+A uns cinquenta metros da pata dele, uma coluna de luz azul tocou a pedra. Quando se dissipou, revelou três figuras.
 
-O Kezess, de túnica clara, de mãos nas costas. O Windsom, sem o vaso pela primeira vez, com as mãos sem saber onde ficar. E o Arthur, com a Sylvie no ombro.
+Kezess, de túnica clara, mantinha as mãos às costas. Windsom, pela primeira vez sem o vaso, parecia não saber o que fazer com as dele. Arthur trazia Sylvie no ombro.
 
 **Kezess:**
 
@@ -29744,11 +29744,11 @@ O Kezess, de túnica clara, de mãos nas costas. O Windsom, sem o vaso pela prim
 
 ### De dragão para dragão
 
-O Tannin levantou. Inteiro. Ficou de pé em cima da montanha, com as asas meio abertas, com a cabeça bem alta, olhando para baixo, para os três que tinham chegado.
+Tannin se pôs de pé no cume, as asas entreabertas e a cabeça bem erguida. Do alto, contemplou os três visitantes.
 
-O Kezess não olhou para cima. Ficou parado, de mãos nas costas, do mesmo jeito.
+Kezess nem ergueu o queixo. Continuava com as mãos às costas.
 
-Os dois se mediram um tempo comprido. O Issei, no meio, achou que ia acontecer alguma coisa. O Azazel, do lado dele, cruzou os braços, curioso.
+Enquanto os dois se mediam, Issei teve a incômoda impressão de estar bem no meio do que quer que fosse acontecer. Azazel apenas cruzou os braços, curioso.
 
 **Tannin:**
 
@@ -29770,23 +29770,23 @@ Os dois se mediram um tempo comprido. O Issei, no meio, achou que ia acontecer a
 
 — E agora?
 
-O Kezess pensou. Olhou para o Windsom. Para o Arthur. Para a Sylvie.
+Kezess consultou os rostos de Windsom e Arthur. Por último, olhou para Sylvie.
 
 **Kezess:**
 
 — Agora eu sou um dragão numa equipe de escola.
 
-O Tannin ficou quieto. Depois fez um barulho fundo, grave, que fez a montanha inteira tremer um pouco. O Issei levou um tempo para entender que era uma risada.
+Um ronco grave percorreu a pedra sob os pés de Issei. A montanha já tinha tremido inteira quando ele percebeu que Tannin estava rindo.
 
 **Tannin:**
 
-— Eu era um Rei Dragão. Agora eu sou um demônio que cuida de uma reserva de dragões para eles não sumirem. A gente se rebaixa pelas coisas que importam.
+— Eu era um Rei Dragão. Agora sou um demônio e cuido de uma reserva pra que os dragões não desapareçam. A gente se rebaixa pelas coisas que importam.
 
 **Kezess:**
 
 — A gente não se rebaixa. A gente escolhe.
 
-O Tannin parou de rir. Olhou para o Kezess de novo. Com outro olhar.
+A risada cessou. Tannin tornou a examinar o visitante, dessa vez com outro interesse.
 
 **Tannin:**
 
@@ -29794,23 +29794,25 @@ O Tannin parou de rir. Olhou para o Kezess de novo. Com outro olhar.
 
 ### A Sylvie e o Tannin
 
-A Sylvie desceu do ombro do Arthur.
+Sylvie saltou do ombro de Arthur.
 
-Andou pela pedra, pequena, de escamas claras, de chifres pretos, até ficar na frente do Tannin. Na frente da pata dele, que era maior que ela inteira.
+Pequena, de escamas claras e chifres negros, atravessou a pedra até parar diante de uma das patas de Tannin. A pata sozinha era maior que ela.
 
-E olhou para cima.
+Sylvie ergueu o focinho.
 
-O Tannin abaixou a cabeça. Devagar. Até o olho amarelo, enorme, ficar na altura dela.
+Tannin abaixou devagar a cabeça até deixar o enorme olho amarelo no nível dos olhos dela.
 
-Os dois ficaram se encarando. Muito tempo. Sem dizer nada. O Arthur, atrás, sentia a Sylvie pela ligação deles. Ela não estava com medo. Estava atenta. Do jeito que um dragão novo fica na frente de um dragão velho.
+Durante o longo silêncio dos dois, Arthur sentiu pela ligação que mantinha com Sylvie a atenção de um dragão jovem diante de um ancião. Não havia medo ali.
 
 **Tannin:**
 
 — Você é muito pequena.
 
-*Por enquanto*, disse a Sylvie. E disse em voz alta, dessa vez, de dragão para dragão, para o Tannin ouvir.
+*Por enquanto.*
 
-O Tannin piscou.
+Dessa vez Sylvie falou em voz alta, de dragão para dragão, para que Tannin ouvisse.
+
+A pálpebra enorme se fechou e tornou a abrir.
 
 **Tannin:**
 
@@ -29822,21 +29824,21 @@ O Tannin piscou.
 
 — E eu mereço?
 
-A Sylvie pensou.
+Sylvie considerou a pergunta.
 
 *Você cuida de dragões que iam sumir. Merece.*
 
-O Tannin ficou quieto. Depois, devagar, abaixou a cabeça mais um pouco. Uma reverência. De dragão velho para dragão pequeno.
+Tannin baixou a cabeça mais um pouco. Arthur reconheceu o gesto. Era uma reverência do dragão ancião à pequena Sylvie.
 
-A Sylvie fez de volta.
+Ela devolveu a reverência.
 
-E voltou para o ombro do Arthur como quem não fez nada de mais.
+Depois retomou o lugar no ombro de Arthur como se cumprimentasse dragões daquele tamanho todo dia.
 
 ### O treino
 
-O treino começou à tarde. E foi exatamente o que o Azazel tinha dito que ia ser.
+À tarde, Issei descobriu em que consistia a aula.
 
-O Tannin correu atrás do Issei pela montanha. O Issei correu. O Tannin soprou fogo. O Issei pulou. O Tannin bateu com a cauda numa pedra do lado do Issei, e a pedra virou poeira. O Issei rolou montanha abaixo, levantou, correu de novo.
+Tannin disparou atrás dele encosta abaixo. Issei correu. Saltou ao sentir o calor do fogo e viu a cauda do dragão reduzir a pó uma pedra bem ao seu lado. Perdeu o equilíbrio, rolou um trecho da encosta e mal se pôs de pé já teve de sair correndo outra vez.
 
 **Tannin:**
 
@@ -29850,7 +29852,7 @@ O Tannin correu atrás do Issei pela montanha. O Issei correu. O Tannin soprou f
 
 — Então consegue mais!
 
-Durou até escurecer. O Issei caiu de cara no chão de pedra, sem ar, sem força, com a roupa rasgada em três lugares, e não levantou mais.
+Ao escurecer, Issei caiu de cara na pedra. A roupa se rasgara em três lugares. Faltava ar até para falar. Dessa vez ele ficou no chão.
 
 **Tannin:**
 
@@ -29864,17 +29866,17 @@ Durou até escurecer. O Issei caiu de cara no chão de pedra, sem ar, sem força
 
 — Da madrugada, se você reclamar.
 
-O Issei não reclamou.
+Issei guardou a reclamação para si.
 
 ### A equipe na montanha
 
-Uma coluna azul abriu-se no alto da encosta. O Price desceu primeiro, com uma mochila de primeiros socorros. Atrás dele vieram o Slayer, o Dante e a Koneko, que carregava uma garrafa térmica com as duas mãos. O Azazel ficou perto do círculo, conferindo que a passagem continuava estável.
+Uma coluna azul se abriu no alto da encosta. Price saiu primeiro, de mochila de primeiros socorros às costas. Seguiram-se Slayer, Dante e Koneko, que trazia uma garrafa térmica nas duas mãos. Azazel ficou junto ao círculo para conferir a estabilidade da passagem.
 
 **Slayer:**
 
 — Issei, olha para mim. Consegue mexer os dedos?
 
-O Issei mexeu. Devagar. O Slayer verificou os olhos dele, a respiração e os cortes nos braços. Não tocou onde não precisava.
+Um a um, Issei mexeu os dedos. Slayer conferiu os olhos, a respiração e os cortes nos braços do rapaz, tocando nele só o necessário.
 
 **Issei:**
 
@@ -29896,7 +29898,7 @@ O Issei mexeu. Devagar. O Slayer verificou os olhos dele, a respiração e os co
 
 — Amanhã ele vai treinar. A gente ainda não decidiu quanto.
 
-O Tannin olhou para o Slayer. O Issei tentou sentar. A Koneko chegou primeiro e colocou a garrafa perto da mão dele.
+Tannin encarou Slayer. Antes que Issei conseguisse se sentar, Koneko já estava a seu lado, a garrafa ao alcance da mão dele.
 
 **Koneko:**
 
@@ -29922,7 +29924,7 @@ O Tannin olhou para o Slayer. O Issei tentou sentar. A Koneko chegou primeiro e 
 
 — Não espalha isso. A Asia vai negar.
 
-O Tannin soltou uma risada profunda. O Issei bebeu, fazendo careta quando a água gelada atingiu a garganta seca. O Price abriu a sacola que tinham trazido e distribuiu pão e fruta. O Issei comeu devagar, a mão tremendo de cansaço.
+A risada de Tannin fez a pedra vibrar. Issei bebeu e fez uma careta ao sentir a água gelada na garganta seca. Price abriu a sacola que trouxera e repartiu pão e fruta. Issei comeu em pequenas mordidas. A mão ainda tremia de cansaço.
 
 **Tannin:**
 
@@ -29938,9 +29940,9 @@ O Tannin soltou uma risada profunda. O Issei bebeu, fazendo careta quando a águ
 
 **Slayer:**
 
-— Então ensina isso. Não ensina que precisa destruir o corpo para merecer continuar.
+— Então ensina isso. Se ele achar que precisa acabar com o próprio corpo pra merecer outra aula, vai ter aprendido a coisa errada.
 
-O Tannin ficou quieto. A cauda dele se moveu sobre a pedra, levantando poeira. Não pareceu ofendido; pareceu estar pensando.
+A ponta da cauda de Tannin varreu a pedra, levantando poeira. O dragão parecia pensativo.
 
 **Tannin:**
 
@@ -29950,7 +29952,7 @@ O Tannin ficou quieto. A cauda dele se moveu sobre a pedra, levantando poeira. N
 
 — E você aprendeu a voar ou aprendeu que cair era normal?
 
-O dragão abriu a boca, mas não respondeu de imediato.
+Tannin abriu a boca. Levou um instante para encontrar uma resposta.
 
 **Tannin:**
 
@@ -29960,7 +29962,7 @@ O dragão abriu a boca, mas não respondeu de imediato.
 
 — Uma delas ainda serve. A outra você pode deixar para trás.
 
-O Issei olhou para os dois. Não estava acostumado a ver alguém falar com um dragão daquele tamanho sem levantar a voz, e menos ainda a ver o dragão aceitar a conversa sem transformar tudo numa disputa.
+Issei nunca vira alguém falar tão baixo com um dragão daquele tamanho. Mais estranho ainda era ver Tannin levar cada pergunta a sério, sem tentar ganhar a discussão.
 
 **Tannin:**
 
@@ -29968,7 +29970,7 @@ O Issei olhou para os dois. Não estava acostumado a ver alguém falar com um dr
 
 **Slayer:**
 
-— Aprendi. Demorei para perceber que sobreviver não é a mesma coisa que estar bem.
+— Aprendi. E passei tempo demais achando que, se tinha sobrevivido, estava bem.
 
 **Dante:**
 
@@ -29990,7 +29992,7 @@ O Issei olhou para os dois. Não estava acostumado a ver alguém falar com um dr
 
 — Também.
 
-A Koneko sentou perto do Issei. Não fez perguntas. Só ficou ali enquanto ele terminava de comer. A equipe não tinha vindo para assistir ao treino nem para exigir uma demonstração; veio para buscar o amigo e garantir que a montanha não fosse a única coisa esperando por ele.
+Koneko se sentou junto de Issei e fez companhia a ele até a última mordida, sem lhe perguntar nada. Os amigos tinham atravessado a passagem para buscá-lo. Nenhum deles pediu que mostrasse o que aprendera.
 
 **Slayer:**
 
@@ -30004,7 +30006,7 @@ A Koneko sentou perto do Issei. Não fez perguntas. Só ficou ali enquanto ele t
 
 — Eu sei. E você continua amanhã.
 
-Ele falou sem dureza, mas não abriu espaço para o Issei fingir que estava inteiro.
+A voz saiu tranquila e firme. Issei desistiu de fingir que ainda tinha forças.
 
 **Issei:**
 
@@ -30026,7 +30028,7 @@ Ele falou sem dureza, mas não abriu espaço para o Issei fingir que estava inte
 
 — A comida vai com ele. Não tem negociação.
 
-O Tannin olhou para a sacola, depois para o Issei.
+O olhar de Tannin passou da sacola para Issei.
 
 **Tannin:**
 
@@ -30040,11 +30042,11 @@ O Tannin olhou para a sacola, depois para o Issei.
 
 — A gente volta ao amanhecer. Você decide se acompanha.
 
-O Arthur, que tinha ficado mais afastado, observando a montanha, aproximou-se para sentar ao lado do Issei. O Slayer fez um gesto discreto para ele, depois se afastou com o Price e o Tannin. Não precisava escutar cada palavra para saber que o Issei não ficaria sozinho.
+Arthur deixou a pedra de onde acompanhara o treino e veio se sentar junto a Issei. Slayer fez um aceno discreto para ele antes de se afastar com Price e Tannin. O garoto estava em boa companhia.
 
 ### A torcida
 
-A coluna azul ainda estava aberta quando a Rias, a Akeno, a Asia, a Xenovia, o Kiba e o Gasper chegaram à montanha. A Koneko não tinha contado a ninguém que vinha. Trazia a garrafa térmica vazia e a entregou à Asia para encher de novo.
+A coluna azul continuava aberta. Por ela chegaram Rias, Akeno, Asia, Xenovia, Kiba e Gasper. Koneko, que não avisara a ninguém que vinha, entregou a garrafa térmica já vazia a Asia para que a enchesse outra vez.
 
 **Rias:**
 
@@ -30062,7 +30064,7 @@ A coluna azul ainda estava aberta quando a Rias, a Akeno, a Asia, a Xenovia, o K
 
 — Eu sei. Estou perguntando para quem não vai dizer “estou bem” só para continuar treinando.
 
-O Issei tentou responder, mas acabou rindo. A Asia examinou os braços dele com a luz verde. A Xenovia colocou a Durandal no chão e sentou numa pedra, as pernas doloridas depois do próprio treino. O Kiba trouxe uma toalha limpa. O Gasper apareceu com um pacote de biscoitos que tinha guardado no bolso.
+A resposta de Issei virou uma risada. Asia passou a luz verde pelos braços dele. Xenovia, de pernas doloridas do próprio treino, deixou a Durandal no chão e se acomodou numa pedra. Kiba ofereceu uma toalha limpa. Gasper tirou do bolso um pacote de biscoitos.
 
 **Gasper:**
 
@@ -30072,7 +30074,7 @@ O Issei tentou responder, mas acabou rindo. A Asia examinou os braços dele com 
 
 — Vou querer.
 
-O Tannin observou a pequena reunião, sem se aproximar. O Slayer ficou de pé perto dele, os braços cruzados.
+Tannin acompanhava a reunião de longe. Ao lado dele, Slayer cruzou os braços.
 
 **Tannin:**
 
@@ -30090,7 +30092,7 @@ O Tannin observou a pequena reunião, sem se aproximar. O Slayer ficou de pé pe
 
 — E isso te tornou forte. Não quer dizer que seja o único jeito.
 
-O dragão olhou para o grupo. A Akeno estava provocando o Issei por ter caído de cara, mas a mão dela segurava uma garrafa para que ele não precisasse se levantar. A Xenovia dividia os biscoitos com a Koneko. O Gasper ficou perto da Asia, ouvindo o Tannin respirar.
+Tannin observou Akeno provocar Issei por ter caído de cara no chão. Ao mesmo tempo, ela segurava a garrafa para que ele pudesse beber sem precisar se erguer. Xenovia dividia os biscoitos com Koneko. Gasper ficara junto de Asia, atento ao som da respiração do dragão.
 
 **Tannin:**
 
@@ -30108,7 +30110,7 @@ O dragão olhou para o grupo. A Akeno estava provocando o Issei por ter caído d
 
 — Aí a gente tenta comer antes que o Deadpool descubra a comida.
 
-O Deadpool, sentado perto do círculo azul, levantou a mão.
+Junto ao círculo azul, Deadpool levantou a mão.
 
 **Deadpool:**
 
@@ -30122,7 +30124,7 @@ O Deadpool, sentado perto do círculo azul, levantou a mão.
 
 — Então estou inocente.
 
-O Tannin soltou a risada grave de novo. O som correu pela pedra e voltou mais baixo, como um eco da montanha. A Rias se sentou do lado do Issei.
+A risada grave de Tannin correu pela pedra e voltou mais baixa, devolvida pela montanha. Rias se sentou ao lado de Issei.
 
 **Rias:**
 
@@ -30140,17 +30142,15 @@ O Tannin soltou a risada grave de novo. O som correu pela pedra e voltou mais ba
 
 — Mesmo assim. Mas vou tentar não olhar para trás.
 
-O Arthur, que tinha ouvido a resposta, assentiu uma vez. A equipe começou a se preparar para voltar. Não houve aplausos nem discurso. Só uma noite compartilhada numa montanha que, até aquela manhã, Issei pensava que teria de enfrentar sozinho.
+Arthur ouviu e assentiu. Enquanto os outros se preparavam para a volta, Issei lembrou que, naquela manhã, tinha certeza de que enfrentaria a montanha sozinho.
 
 ### O conselho
 
-O Arthur ficou a tarde inteira sentado numa pedra, no alto, olhando. Não disse nada. Não ajudou. Não atrapalhou. O Kezess e o Windsom tinham voltado para a nave no meio da tarde. O Arthur ficou.
+Kezess e Windsom tinham voltado para a Infinity no meio da tarde. Arthur ficara lá em cima, numa pedra, observando cada corrida de Issei sem interferir uma única vez.
 
-Quando escureceu, e o Tannin foi deitar do outro lado da montanha, e o Issei ficou deitado de cara na pedra, sem conseguir mexer nem o dedo, o Arthur desceu. Sentou do lado dele.
+Agora, ao lado dele, esperou Tannin ir se deitar do outro lado da montanha. Exausto, Issei voltara a apoiar o rosto na pedra.
 
-Não disse nada por um tempo.
-
-Depois falou.
+O silêncio se prolongou até Issei quase esquecer que Arthur ainda estava ali.
 
 **Arthur:**
 
@@ -30168,11 +30168,11 @@ Depois falou.
 
 — Diz.
 
-O Arthur olhou para o céu roxo, escurecendo.
+Arthur ergueu os olhos para o céu roxo que escurecia.
 
 **Arthur:**
 
-— Você está correndo dele. O dia inteiro. Fugindo. Olhando para trás para ver onde ele está.
+— Passei a tarde vendo você correr. A cada dois passos olhava pra trás pra ver onde ele estava.
 
 **Issei:**
 
@@ -30180,25 +30180,25 @@ O Arthur olhou para o céu roxo, escurecendo.
 
 **Arthur:**
 
-— Eu sei. Mas ele não está te ensinando a fugir. Ele está te ensinando a aguentar. Amanhã, quando ele vier, para de olhar para trás. Olha para onde você vai. Ele vai estar atrás de você de qualquer jeito. Você não precisa ver.
+— Eu sei. Só que o Tannin quer te ensinar a aguentar. Amanhã, quando ele vier, olha pra onde você vai. Pra saber onde o dragão está, nem precisa virar a cabeça. Ele vai estar atrás de você de qualquer jeito.
 
-O Issei virou a cabeça na pedra. Olhou para o Arthur.
+Issei virou o rosto na pedra para encarar Arthur.
 
 **Issei:**
 
 — Você aprendeu isso com quem?
 
-O Arthur pensou. Sorriu, pequeno.
+Arthur sorriu de leve com a lembrança.
 
 **Arthur:**
 
-— Com um avô velho, numa floresta, há muito tempo. Ele também corria atrás de mim. Não era dragão. Mas era pior.
+— Com um avô, numa floresta, há muito tempo. Ele também corria atrás de mim. Não era dragão. Era pior.
 
-A Sylvie, no ombro dele, fez um barulhinho de quem concorda.
+No ombro de Arthur, Sylvie fez um ruído de aprovação.
 
-O Arthur levantou. Pôs a mão no ombro do Issei, uma vez. E foi embora pela coluna de luz azul que desceu para buscar ele.
+Arthur se ergueu, pousou a mão por um instante no ombro de Issei e voltou pela coluna de luz azul.
 
-O Issei ficou deitado na pedra, olhando o céu, pensando.
+Issei ficou deitado na pedra, pensando no conselho enquanto olhava o céu.
 
 **Ddraig:**
 
@@ -30216,15 +30216,15 @@ O Issei ficou deitado na pedra, olhando o céu, pensando.
 
 — Vou tentar.
 
-No dia seguinte, às seis da madrugada, o Tannin veio. E o Issei correu sem olhar para trás.
+Às seis da manhã seguinte, Tannin veio. Issei correu de olhos na encosta à sua frente.
 
-Durou dez minutos a mais.
+Aguentou dez minutos a mais.
 
 ### O que o dragão velho sabe
 
-Na noite seguinte, Sirzechs apareceu na montanha com uma cesta de comida que a mãe tinha mandado e que ninguém tinha pedido.
+Na noite seguinte, Sirzechs chegou com uma cesta de comida que ninguém pedira e que sua mãe fizera questão de mandar.
 
-O Issei dormia de cara na pedra. O Arthur tinha voltado para a nave. Só o Tannin estava acordado, deitado do outro lado da montanha, com um olho aberto, brilhando no escuro.
+Issei dormia de cara na pedra. Arthur já voltara para a nave. Do outro lado da montanha, um único olho amarelo brilhava na escuridão. Só Tannin estava acordado.
 
 **Tannin:**
 
@@ -30238,13 +30238,13 @@ O Issei dormia de cara na pedra. O Arthur tinha voltado para a nave. Só o Tanni
 
 — Pergunta.
 
-O Sirzechs sentou numa pedra. Olhou para o céu. Para a mancha escura, comprida, parada em cima do vale Gremory.
+Sirzechs escolheu uma pedra para se sentar. Sobre o vale dos Gremory pairava uma mancha comprida e escura.
 
 **Sirzechs:**
 
 — Você é um dos dragões mais velhos que eu conheço. Você já voou entre os mundos sem trem?
 
-O Tannin ficou quieto um tempo. A fumaça saiu devagar das narinas dele.
+Antes de responder, Tannin soltou devagar a fumaça pelas narinas.
 
 **Tannin:**
 
@@ -30256,7 +30256,7 @@ O Tannin ficou quieto um tempo. A fumaça saiu devagar das narinas dele.
 
 **Tannin:**
 
-— Porque o corredor odeia quem não foi chamado. Ele aperta. Ele empurra. Ele faz você esquecer para onde estava indo. Os dragões que atravessam sem ser chamados, quando chegam do outro lado, chegam menores. Às vezes não chegam.
+— O corredor odeia quem entra sem ser chamado. Aperta, empurra, faz você esquecer aonde ia. Quando um dragão atravessa sem convite, chega menor do outro lado. Se chegar.
 
 **Sirzechs:**
 
@@ -30264,11 +30264,11 @@ O Tannin ficou quieto um tempo. A fumaça saiu devagar das narinas dele.
 
 **Tannin:**
 
-— Na segunda vez, eu fui atrás de alguém. Um dragão velho que eu respeitava tinha atravessado antes e me esperava do outro lado. Eu sentia ele lá. Eu fui na direção dele. Foi a única coisa que me fez chegar.
+— Na segunda vez segui um velho dragão que eu respeitava. Ele já tinha atravessado e me esperava do outro lado. Eu sentia a presença dele e segui naquela direção. Foi só por isso que consegui chegar.
 
-O Sirzechs não respondeu.
+Sirzechs ouviu em silêncio.
 
-O Tannin virou o olho aberto para ele. Depois para a nave no céu.
+O olho de Tannin se voltou para ele e depois para a nave.
 
 **Tannin:**
 
@@ -30290,7 +30290,7 @@ O Tannin virou o olho aberto para ele. Depois para a nave no céu.
 
 — Então você foi o dragão velho do outro lado. Para eles.
 
-O Sirzechs ficou parado. A cesta de comida no colo.
+Sirzechs ficou imóvel, a cesta no colo.
 
 **Sirzechs:**
 
@@ -30298,15 +30298,15 @@ O Sirzechs ficou parado. A cesta de comida no colo.
 
 **Tannin:**
 
-— A sua casa estava do outro lado. A sua mulher. O seu filho. O seu pai. Você estava puxando para lá o tempo todo. Eu senti daqui, Lúcifer. O vale inteiro sentiu. Uma linha vermelha esticada pelo céu, do nada até o castelo.
+— Sua casa estava do outro lado. Sua mulher, seu filho, seu pai. Você passou a travessia inteira puxando pra lá. Senti daqui, Lúcifer. O vale inteiro sentiu. Uma linha vermelha esticada pelo céu, do nada até o castelo.
 
-O Sirzechs olhou para a própria mão esquerda. A mesma da linha vermelha que o Shockwave tinha mostrado na tela.
+Sirzechs abriu a mão esquerda. Lembrou-se da linha da cor dos seus cabelos na tela que Shockwave lhe mostrara.
 
 **Tannin:**
 
 — O trem tem trilho. Aquela coisa teve você.
 
-O Sirzechs não disse nada. Pôs a cesta de comida do lado da cabeça do Issei, que dormia, e ficou um tempo comprido olhando para a nave. Depois foi embora pelo círculo vermelho, e o Tannin fechou o olho aberto, e a montanha ficou quieta.
+Em silêncio, Sirzechs deixou a cesta junto à cabeça de Issei adormecido. Ainda contemplou a Infinity por um longo tempo antes de partir pelo círculo vermelho. Tannin fechou o olho e a montanha ficou quieta.
 
 <!-- fim do capítulo 46 -->
 
